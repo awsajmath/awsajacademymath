@@ -36,6 +36,8 @@
     if (dayMemo[wk]) return dayMemo[wk];
     var d = WD()[wk], out = []; if (!d || !d.start) return out;
     for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) out.push(ymd(x));
+    // a short week (weekDates "days": 4, 1, ...) has only its first N school days, as Home's Today counts them (home.js weekInfo / dayOf)
+    if (typeof d.days === "number" && d.days >= 0 && d.days < out.length) out = out.slice(0, d.days);
     return (dayMemo[wk] = out);
   }
   function weekOf(day) {   // the school week of a day, or the next one
@@ -133,27 +135,26 @@
     var byWk = {}; L.lessons.forEach(function (x) { (byWk[x.wk] = byWk[x.wk] || []).push(x); });
     var seen = {};   // two calendar rows can share one built lesson: it is one lesson here
     return (L.sch = L.lessons.map(function (x) { var w = byWk[x.wk], d = daysOf(x.wk), i = w.indexOf(x);
-      return { x: x, key: kOf(x), date: d.length ? d[Math.min(d.length - 1, Math.floor(i * d.length / Math.max(w.length, d.length)))] : "" }; })
+      return { x: x, key: kOf(x), date: d.length ? d[Math.min(d.length - 1, Math.ceil(i * d.length / w.length))] : "" }; })   // the first day of lesson i, as Home spreads a week's lessons (home.js posDay)
       .filter(function (q) { if (seen[q.key]) return false; seen[q.key] = 1; return true; }));
   }
   // the lessons of a block this group still has to teach. Lessons dated before the group was set up do not count:
   // a new group starts where the calendar is (Tim: the current unit follows the calendar unless changed by hand)
   function left(g, L) { return sched(L).filter(function (q) { return !g.marks[q.key] && q.date >= g.since; }); }
-  function examDay(L, G, D) {   // the domain test's day: the end of its week in domain-exams.json, else the block's last day
-    try { var e = window.AwsajAssess && D.as && L.dom ? AwsajAssess.domainExam(D.as.D, G, L.dom) : null, d = e && e.postWeek ? daysOf(e.postWeek) : [];
-      if (d.length && d[d.length - 1] >= L.z) return d[d.length - 1]; } catch (err) { }
-    return L.z;
-  }
+  // The domain assessment's day: the last school day of the block, as Home's Today and the Assessments panel put it
+  // (home.js yearAssessments). domain-exams.json's post_week is NOT used: it can lag the pacing calendar (G3 OA says
+  // W05-W16 while the calendar teaches OA in W05-W15 and starts NF in W16), which put the test a week late on My Teaching.
+  function examDay(L) { return L.z; }
   function testsOf(g, L, D, seq, prev) {
     var iv = g.path === "iv", G = calGrade(g), out = [], sls = iv ? [g.strand] : (L.start || []).map(function (i) { return String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; }).filter(Boolean);
     var T = function (o) { o.date = g.moved[o.key] || o.cal; o.moved = !!g.moved[o.key] && g.moved[o.key] !== o.cal; o.state = g.given[o.key] || ""; o.prev = !!prev; out.push(o); };
-    var xd = examDay(L, G, D);
-    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand test", sub: strandName(D, sl) + " · day 1 · places students", cal: L.a, must: true, slug: sl }); });
+    var xd = examDay(L);
+    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: "Day 1 · places students", cal: L.a, must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
-      if (last && last.date) T({ key: post.key, kind: "unit", name: "End of unit test", sub: r.name, cal: last.date, must: true, unit: r.id }); });
-    if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain test", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
-    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand test again", sub: strandName(D, sl) + " · shows growth since day 1. Give it or skip it.", cal: xd, must: false, slug: sl }); });
+      if (last && last.date) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: last.date, must: true, unit: r.id }); });
+    if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
+    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again · " + strandName(D, sl), sub: "Shows growth since day 1. Give it or skip it.", cal: xd, must: false, slug: sl }); });
     return out;
   }
 
@@ -187,7 +188,7 @@
     var back = [];
     if (!iv) lists.forEach(function (L) { if ((L !== C || stopped) && L.z < t && L.z >= g.since) sched(L).forEach(function (q) { var m = g.marks[q.key]; if (q.date >= g.since && (!m || m[0] === "s")) back.push({ x: q.x, key: q.key, from: m ? "skipped" : L.name }); }); });
     if (!stopped) seq.forEach(function (q) { var m = g.marks[q.key]; if (m && m[0] === "s") back.push({ x: q.x, key: q.key, from: "skipped" }); });
-    return { g: g, lists: lists, C: C, cal: cal, keep: going, stopped: stopped, ended: ended, next: next, seq: seq, live: live, done: done, expected: due0, behind: Math.max(0, due0 - done), tests: tests, due: due, back: back, iv: iv };
+    return { g: g, lists: lists, C: C, cal: cal, keep: going, stopped: stopped, ended: ended, next: next, seq: seq, live: live, done: done, expected: due0, behind: Math.max(0, due0 - done), tests: tests, old: old, due: due, back: back, iv: iv };
   }
 
   // ---------- small pieces
@@ -209,7 +210,7 @@
     return h(MaLessonRow, { gid: L.grade || props.g.grade, st: st, cl: clOf(x), meta: meta ? [meta] : null, lead: h(TS, { key: "ts", g: props.g, k: props.q.key }), attrs: { "data-mt-row": props.q.key } });
   }
   function Dialog(props) {
-    React.useEffect(function () { var k = function (e) { if (e.key === "Escape" && props.onClose) props.onClose(); }; document.addEventListener("keydown", k); return function () { document.removeEventListener("keydown", k); }; }, []);
+    React.useEffect(function () { var k = function (e) { if (e.key === "Escape" && props.onClose) { e.preventDefault(); props.onClose(); } }; document.addEventListener("keydown", k); return function () { document.removeEventListener("keydown", k); }; }, []);
     return h("div", { className: "mt-veil", "data-mt-dialog": props.id }, h("div", { className: "mt-dlg" + (props.wide ? " wide" : ""), role: "dialog", "aria-modal": "true", "aria-label": props.title },
       props.kicker ? h("div", { className: "mt-k mono" }, props.kicker) : null, h("h3", { className: "serif" }, props.title), props.sub ? h("p", { className: "mt-sub" }, props.sub) : null, props.children));
   }
@@ -220,81 +221,348 @@
       props.note ? h("small", null, props.note) : null);
   }
 
-  // ---------- test boxes
-  function testLinks(x, D) {
-    var A = window.AwsajAssess, out = []; if (!A || !D || !D.as) return out;
+  // ---------- the bold look (UX redesign 19 Dec, mockups 36 B, 37 and 38): each group is a band with a colour header
+  // (the pathway colour), a full-width Upcoming assessment strip, "This week" (one big today tile + the other days) and
+  // "Lessons to the end" (numbered milestones on a black band). Groups fold, open and pin; that is saved on this device.
+  var UKEY = "awsaj_my_teaching_ui_v1", UEV = "awsaj-teaching-ui";
+  function uiGet() { try { var o = JSON.parse(localStorage.getItem(UKEY) || "null") || {}; return { open: flags(o.open), fold: flags(o.fold), pin: flags(o.pin) }; } catch (e) { return { open: {}, fold: {}, pin: {} }; } }
+  function uiSet(u) { try { localStorage.setItem(UKEY, JSON.stringify(u)); } catch (e) { } try { window.dispatchEvent(new Event(UEV)); } catch (e) { } }
+  function useUi() { var s = React.useState(0); React.useEffect(function () { var f = function () { s[1](function (v) { return v + 1; }); }; window.addEventListener(UEV, f); return function () { window.removeEventListener(UEV, f); }; }, []); return uiGet(); }
+  // a pinned group is always open; otherwise the teacher's last choice; at first only the first group is open
+  function isOpen(u, id, i) { return !!(u.pin[id] || u.open[id] || (!u.fold[id] && i === 0)); }
+  function setOpen(id, on) { var u = uiGet(); if (on) { u.open[id] = 1; delete u.fold[id]; } else { u.fold[id] = 1; delete u.open[id]; } uiSet(u); }
+  function setPin(id, on) { var u = uiGet(); if (on) { u.pin[id] = 1; u.open[id] = 1; delete u.fold[id]; } else delete u.pin[id]; uiSet(u); }
+  function setAll(ids, on) { var u = uiGet(); ids.forEach(function (id) { if (on) { u.open[id] = 1; delete u.fold[id]; } else if (!u.pin[id]) { u.fold[id] = 1; delete u.open[id]; } }); uiSet(u); }
+
+  // ---------- school days, from the calendar
+  var sdMemo = null;
+  function schoolDays() {
+    if (sdMemo) return sdMemo; var out = [];
+    Object.keys(WD()).filter(function (k) { return WD()[k] && WD()[k].start && !WD()[k].extra; }).sort(function (a, b) { return wn(a) - wn(b); }).forEach(function (k) { out = out.concat(daysOf(k)); });
+    return (sdMemo = out);
+  }
+  function sdBetween(a, b) { var n = 0; schoolDays().forEach(function (s) { if (s > a && s <= b) n++; }); return n; }
+  function whenTxt(d) { var t = today(); if (!d) return ""; if (d === t) return "today"; if (d > t) return "in " + plural(Math.max(1, sdBetween(t, d)), "school day"); return plural(Math.max(1, sdBetween(d, t)), "school day") + " ago"; }
+  function dParts(d) { var x = toD(d); return { dw: DAY[x.getDay()].toUpperCase(), n: x.getDate(), m: MON[x.getMonth()].toUpperCase() }; }
+  function pathCol(v) {   // the band colour: the strand colour (Intervention) or the domain colour (grade level)
+    try { if (v.iv) { var s = (window.AwsajStrandCol || {})[v.g.strand]; if (s && s[0]) return s[0]; }
+      else if (typeof MA_DOM_COL !== "undefined" && v.C && MA_DOM_COL[v.C.dom]) return MA_DOM_COL[v.C.dom]; } catch (e) { }
+    return v.g.color || "#F6C96A";
+  }
+  function codeOf(x) { var L = x.L || {}, c = [].concat((L.st && L.st.c) || [], L.sub || []).filter(function (s) { return /^\d?K?\.?[A-Z]{1,3}\.[A-Z]?\.?\d/.test(String(s)) || /^[0-9K]\.[A-Z]+\./.test(String(s)); }); return c[0] || ""; }
+
+  // ---------- one group's assessments: the calendar's (testsOf) plus the weekly quizzes, each with its files
+  var TAGS = { strand: "Strand", strand2: "Strand", unit: "Unit", domain: "Domain", quiz: "Weekly quiz" };
+  function aLinks(x, D) {   // {paper, key, board}: board = the paper one question per slide (lessons/paper/), when it has one
+    var A = window.AwsajAssess, o = { paper: "", key: "", board: "" }; if (!A || !D || !D.as) return o;
     try {
-      if (x.kind === "strand" || x.kind === "strand2") { var want = x.kind === "strand" ? "Form A" : "Form B"; (A.strandTest(D.as.T || {}, x.slug) || []).forEach(function (l) { if (l.label === want) out.push(l.href); }); }
-      else if (x.kind === "domain") { var e = A.domainExam(D.as.D, x.grade, x.dom); if (e && (e.post || e.pre)) out.push(e.post || e.pre); }
+      if (x.kind === "strand" || x.kind === "strand2") { var f = A.pick(A.strandTest(D.as.T || {}, x.slug)); if (x.kind === "strand") { o.paper = f.A || ""; o.key = f.AKey || ""; } else { o.paper = f.B || f.A || ""; o.key = f.BKey || f.AKey || ""; } }
+      else if (x.kind === "domain") { var e = A.domainExam(D.as.D, x.grade, x.dom); if (e) { o.paper = e.pre || e.post || ""; o.key = (e.pre ? e.preKey : e.postKey) || ""; } }
+      else if (x.kind === "unit") { var u = A.unitTests(D.as.T || {}, x.unit, x.pace)[0] || A.unitTests(D.as.T || {}, x.unit)[0], p = A.pick(u ? u.links : []); o.paper = p.post || p.one || ""; o.key = p.postKey || p.oneKey || ""; }
+      else if (x.kind === "quiz") { o.paper = x.paper || ""; o.key = x.qkey || ""; }
+      o.board = o.paper && A.slidesHref ? A.slidesHref(o.paper) || "" : "";
     } catch (err) { }
+    return o;
+  }
+  function stamp(g, o) { o.date = g.moved[o.key] || o.cal; o.moved = !!g.moved[o.key] && g.moved[o.key] !== o.cal; o.state = g.given[o.key] || ""; return o; }
+  function quizzesOf(v, D) {
+    var g = v.g, C = v.C, A = window.AwsajAssess, W = D && D.as && D.as.W, out = []; if (!C || !C.wks) return out;
+    var qs = {}, used = {};
+    C.wks.forEach(function (wk) {
+      var d = daysOf(wk); if (!d.length) return; var day = d[d.length - 1]; if (day < g.since) return;
+      if (!v.iv) { var q = A && A.weeklyQuiz ? A.weeklyQuiz(W, g.grade, g.pace, wn(wk)) : null;
+        out.push(stamp(g, { key: "wq:" + g.grade + ":" + wk, kind: "quiz", name: "Weekly quiz · Week " + wn(wk), sub: g.pace + (q && q.questions ? " · " + plural(q.questions, "question") : "") + " · covers this week's lessons", cal: day, must: true, paper: q && q.paper, qkey: q && q.key }));
+        return; }
+      if (d.length < 5) return;   // an intervention group's weekly quiz is on the review day: the last day of a full week
+      var at = v.seq.filter(function (s) { return s.date && s.date <= day; }).pop(), G = (at && at.x.L && at.x.L.grade) || g.start || "";
+      if (!qs[G]) qs[G] = A && A.pathQuizzes ? A.pathQuizzes(W, g.strand, G) : [];
+      used[G] = (used[G] || 0) + 1; var n = used[G], pq = qs[G][Math.min(qs[G].length - 1, n - 1)] || null;
+      out.push(stamp(g, { key: "quiz:" + g.strand + ":" + G + ":" + n, kind: "quiz", name: "Weekly pathway quiz · Week " + n, sub: (GN[G] || "") + " · review day", cal: day, must: true, paper: pq && pq.paper, qkey: pq && pq.key }));
+    });
     return out;
   }
-  function TestBox(props) {
-    var x = props.x, g = props.g, t = today(), ed = React.useState(false), href = testLinks(x, props.D)[0];
-    var give = function (s) { return function () { Store.give(g.id, x.key, x.state === s ? "" : s); }; };
-    return h("div", { className: "mt-test" + (props.big ? " big" : "") + (x.must ? "" : " opt") + (x.date === t ? " today" : "") + (x.state ? " " + (x.state === "g" ? "given" : "skipt") : ""), "data-mt-test": x.key },
-      h("div", { className: "mt-th" }, props.n ? h("b", { className: "mt-num" }, props.n) : null,
-        h("div", null, h("span", { className: "mono" }, (x.date === t ? "Today · " : "") + nice(x.date)),
-          h("strong", null, x.name + (x.prev ? " (the last domain)" : ""), " ", x.must ? (props.big ? h("em", { className: "must" }, "Must take") : null) : h("em", null, "Optional")))),
-      h("small", null, x.sub),
-      h("div", { className: "mt-tb ll-lb" },
-        href ? h("a", { className: "ll-b ll-pdf", href: href, target: "_blank", rel: "noreferrer", title: "Open the test (PDF)" }, Ic("play"), "PDF")
-          : h("button", { type: "button", className: "ll-b", onClick: function () { if (window.__goto) window.__goto({ p: "assess" }); }, title: "Open the Assessments page" }, "Assessments"),
-        h("button", { type: "button", className: "mt-given" + (x.state === "g" ? " on" : ""), "aria-pressed": x.state === "g", "data-mt-give": x.key, onClick: give("g") }, x.state === "g" ? "✓ Given" : "Mark given"),
-        !x.must ? h("button", { type: "button", className: "ll-b" + (x.state === "x" ? " pri" : ""), "aria-pressed": x.state === "x", onClick: give("x") }, x.state === "x" ? "Skipped" : "Skip it") : null),
-      x.moved ? h("div", { className: "mt-moved" }, "You moved this. Calendar says " + nice(x.cal) + ". ", h("button", { type: "button", className: "mt-link", onClick: function () { Store.move(g.id, x.key, ""); } }, "Put it back"))
-        : ed[0] ? h("label", { className: "mt-mv" }, "New date ", h("input", { type: "date", defaultValue: x.date, onChange: function (e) { if (e.target.value) { Store.move(g.id, x.key, e.target.value); ed[1](false); } } }))
-          : h("button", { type: "button", className: "mt-link", onClick: function () { ed[1](true); } }, "Change the date for this group"));
+  var KORD = { strand: 0, unit: 1, quiz: 2, domain: 3, strand2: 4 };
+  function assessOf(v, D) {
+    if (!v.C) return { all: [], up: null, next: [], past: [] };
+    var g = v.g, t = today(), all = (v.old || []).concat(v.tests, quizzesOf(v, D));
+    all.forEach(function (x) { x.tag = TAGS[x.kind] || ""; x.files = aLinks(Object.assign({ pace: g.pace }, x), D); });
+    all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : KORD[a.kind] - KORD[b.kind]; });
+    var late = all.filter(function (x) { return !x.state && x.must && x.date < t && x.date >= g.since && x.kind !== "unit" && x.kind !== "quiz"; });   // an optional one (strand again) waits in Past assessments
+    var soon = all.filter(function (x) { return !x.state && x.date >= t; });
+    var up = late[0] || soon[0] || null, next = soon.filter(function (x) { return x !== up; }).slice(0, 3);
+    var past = all.filter(function (x) { return x !== up && next.indexOf(x) < 0 && (x.date < t || x.state); }).reverse();
+    return { all: all, up: up, late: late, next: next, past: past };
   }
 
-  // ---------- one group's card
-  function Card(props) {
-    var v = props.v, g = v.g, D = props.D, t = today(), C = v.C;
-    var wkS = React.useState(true), allS = React.useState(false), backS = React.useState(false), lesS = React.useState(false);
-    if (!C) return h("section", { className: "mt-card", style: { "--gc": g.color } }, h("header", null, h("h3", null, g.name)), h("p", { className: "mt-fine" }, "This group's pathway is not set yet. Open My groups to finish it."));
-    var sub = v.iv ? ["Intervention", strandName(D, g.strand), "starts at " + GN[g.start || "PK"], "follows the " + GN[g.follow] + " calendar"]
-      : ["Grade level", GN[g.grade], g.pace, C.name];
-    var pill = v.stopped ? ["Stopped with the grade · " + plural(v.back.length, "lesson") + " to come back to", "late"] : v.keep ? [plural(left(g, C).length, "lesson") + " left · still teaching", "late"] : v.behind ? [plural(v.behind, "day") + " behind the calendar", "late"] : v.done > v.expected ? [plural(v.done - v.expected, "lesson") + " ahead of the calendar", "ok"] : ["On the calendar", "ok"];
-    // this week's day blocks: past days show what was marked that day; from today on, the next lessons not marked yet
-    var wk = weekOf(t), days = daysOf(wk), queue = v.stopped ? [] : v.seq.filter(function (q) { return !g.marks[q.key] && !q.pre; }), qi = 0, shown = [];
+  // ---------- the three-part button (PRINT Paper | SHOW On the board | CHECK Key). Local `mt-` version in Team 1's look,
+  // so the lead can swap it for the shared one.
+  function Three(props) {
+    var f = props.f || {}, part = function (k, href, word, lab, icon, why) {
+      return href ? h("a", { key: k, className: "mt-3p " + k, href: href, target: "_blank", rel: "noreferrer", title: why }, h("span", { className: "mt-3i", "aria-hidden": "true" }, icon), h("span", { className: "mt-3w" }, h("small", null, word), h("b", null, lab)))
+        : h("span", { key: k, className: "mt-3p " + k + " off", title: "Not ready yet" }, h("span", { className: "mt-3i", "aria-hidden": "true" }, icon), h("span", { className: "mt-3w" }, h("small", null, word), h("b", null, lab)));
+    };
+    return h("span", { className: "mt-3b" + (props.small ? " small" : ""), role: "group", "aria-label": "Paper, on the board, or key" },
+      part("p", f.paper, "Print", "Paper", "▤", "The paper (PDF) to print"),
+      part("b", f.board, "Show", "On the board", "▶", "Show the questions one at a time on the board, with no answers"),
+      part("k", f.key, "Check", "Key", "✓", "The answer key (PDF)"));
+  }
+  function GiveBtn(props) {
+    var x = props.x, g = props.g;
+    return h("button", { type: "button", className: "mt-given" + (x.state === "g" ? " on" : ""), "aria-pressed": x.state === "g", "data-mt-give": x.key, onClick: function (e) { e.stopPropagation(); Store.give(g.id, x.key, x.state === "g" ? "" : "g"); } }, x.state === "g" ? "✓ Given" : "✓ Mark given");
+  }
+  function MoveDate(props) {
+    var x = props.x, g = props.g, ed = React.useState(false);
+    return x.moved ? h("div", { className: "mt-moved" }, "You moved this. Calendar says " + nice(x.cal) + ". ", h("button", { type: "button", className: "mt-link", onClick: function () { Store.move(g.id, x.key, ""); } }, "Put it back"))
+      : ed[0] ? h("label", { className: "mt-mv" }, "New date ", h("input", { type: "date", defaultValue: x.date, onChange: function (e) { if (e.target.value) { Store.move(g.id, x.key, e.target.value); ed[1](false); } } }))
+        : h("button", { type: "button", className: "mt-link", onClick: function () { ed[1](true); } }, "Change the date for this group");
+  }
+  function Tag(props) { return h("em", { className: "mt-tag2 " + props.k }, props.children); }
+  function printIt(href) { return function () { try { if (window.AwsajAssess && AwsajAssess.printPdf) AwsajAssess.printPdf(href); else window.open(href, "_blank"); } catch (e) { } }; }
+  function AssessActs(props) {   // Paper | On the board | Key, Print, Mark given (and Skip it when optional)
+    var x = props.x, g = props.g;
+    return h("div", { className: "mt-aacts" }, h(Three, { f: x.files }),
+      x.files.paper ? h("button", { type: "button", className: "ll-b", onClick: printIt(x.files.paper), title: "Print the paper" }, Ic("print"), "Print") : null,
+      h(GiveBtn, { x: x, g: g }),
+      !x.must ? h("button", { type: "button", className: "ll-b" + (x.state === "x" ? " pri" : ""), "aria-pressed": x.state === "x", onClick: function () { Store.give(g.id, x.key, x.state === "x" ? "" : "x"); } }, x.state === "x" ? "Skipped" : "Skip it") : null);
+  }
+
+  // ---------- pop-ups on the line and the day tiles (mockup 38): hover shows one, a click keeps it open
+  function usePop(boxRef) {
+    var s = React.useState(null), pop = s[0], tm = React.useRef(0);
+    var show = function (o, el, pin) {
+      clearTimeout(tm.current);
+      if (pin && pop && pop.pin && pop.id === o.id) { s[1](null); return; }
+      var B = boxRef.current && boxRef.current.getBoundingClientRect(), R = el.getBoundingClientRect(), w = Math.min(660, (B ? B.width : 700) - 16);
+      var left = B ? Math.max(8, Math.min(R.left - B.left, B.width - w - 8)) : 0;
+      s[1](Object.assign({}, o, { pin: !!pin, top: B ? R.bottom - B.top + 6 : 0, left: left, w: w }));
+    };
+    var leave = function () { clearTimeout(tm.current); tm.current = setTimeout(function () { s[1](function (p) { return p && p.pin ? p : null; }); }, 220); };
+    var stay = function () { clearTimeout(tm.current); };
+    React.useEffect(function () {
+      if (!pop) return;
+      var k = function (e) { if (e.key === "Escape") { e.preventDefault(); s[1](null); } };
+      var d = function (e) { if (pop.pin && !e.target.closest("[data-mt-pop]") && !e.target.closest("[data-mt-popat]")) s[1](null); };
+      document.addEventListener("keydown", k); document.addEventListener("mousedown", d);
+      return function () { document.removeEventListener("keydown", k); document.removeEventListener("mousedown", d); };
+    }, [pop]);
+    React.useEffect(function () { return function () { clearTimeout(tm.current); }; }, []);
+    var at = function (o) { return { "data-mt-popat": o.id, onMouseEnter: function (e) { if (!pop || !pop.pin) show(o, e.currentTarget, false); }, onMouseLeave: leave,
+      onClick: function (e) { show(o, e.currentTarget, true); }, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.id === o.id) }; };
+    return { pop: pop, at: at, stay: stay, leave: leave, close: function () { s[1](null); } };
+  }
+  function Pop(props) {
+    var P = props.P, p = P.pop, v = props.v, g = v.g; if (!p) return null;
+    var head, body;   // look the item up again: a mark, Mark given or a new date re-renders the pop-up with fresh data
+    if (p.q) {
+      var q = v.seq.find(function (y) { return y.key === p.q.key; }) || p.q, i = v.seq.indexOf(q), code = codeOf(q.x);
+      head = [["Lesson " + (i + 1) + " of " + v.seq.length, q.date ? nice(q.date) : "", code].filter(Boolean).join(" · "), h("b", null, q.x.title)];
+      body = h("div", { className: "mt-poprow" }, h(Row, { q: q, g: g }));
+    } else {
+      var x = (props.A.all || []).find(function (y) { return y.key === p.x.key; }) || p.x;
+      head = [nice(x.date) + " · " + whenTxt(x.date), h("b", null, h(Tag, { k: x.kind }, x.tag), " ", x.name, !x.must ? h("em", { className: "mt-opt" }, "Optional") : null)];
+      body = h("div", { className: "mt-popa" }, h("div", { className: "mt-popl mono" }, "Give it"), h(AssessActs, { x: x, g: g }),
+        h("p", { className: "mt-fine" }, x.sub), h(MoveDate, { x: x, g: g }));
+    }
+    return h("div", { className: "mt-pop", role: "dialog", "aria-label": p.q ? p.q.x.title : p.x.name, "data-mt-popkind": p.q ? "lesson" : "assessment", "data-mt-pop": p.id, style: { top: p.top, left: p.left, width: p.w }, onMouseEnter: P.stay, onMouseLeave: function () { if (!p.pin) P.leave(); } },
+      h("div", { className: "mt-poph" }, h("div", null, h("span", { className: "mono" }, head[0]), head[1]),
+        h("button", { type: "button", className: "mt-close", onClick: P.close, "aria-label": "Close" }, "Close ×")),
+      body, !p.pin ? h("div", { className: "mt-pophint" }, "Click to keep this open.") : null);
+  }
+
+  // ---------- one group's band
+  function weekBlocks(v) {   // this week's school days: past days show what was marked that day; from today on, the next lessons not marked yet
+    var g = v.g, t = today(), wk = weekOf(t), days = daysOf(wk), queue = v.stopped ? [] : v.seq.filter(function (q) { return !g.marks[q.key] && !q.pre; }), qi = 0, shown = [];
     var blocks = days.map(function (d) {
       var seen = {}, items = v.seq.filter(function (q) { var m = g.marks[q.key]; if (!m || m[1] !== d || seen[q.key]) return false; seen[q.key] = 1; return true; });   // two calendar rows can share one built lesson
       if (d >= t && !items.length && qi < queue.length) items = [queue[qi++]];
       items.forEach(function (q) { if (!shown.some(function (y) { return y.key === q.key; })) shown.push(q); });
-      return { d: d, items: items, tests: v.tests.filter(function (x) { return x.date === d; }) };
+      return { d: d, items: items };
     });
-    var big = v.due.length > 0, calAt = v.seq.findIndex(function (q) { return q.date >= t; });
-    var fold = function (S2, label, n) { return h("button", { type: "button", className: "mt-fold", "aria-expanded": S2[0], onClick: function () { S2[1](!S2[0]); } }, h("span", { className: "mt-car" + (S2[0] ? " up" : ""), "aria-hidden": "true" }, "▾"), (S2[0] ? "Hide " : "Show ") + label + (n != null ? " (" + n + ")" : "")); };
-    return h("section", { className: "mt-card", style: { "--gc": g.color }, "data-mt-group": g.id },
-      h("header", null, h("h3", null, g.name), h("span", { className: "mt-what" }, sub.join(" · ")), h("span", { className: "mt-pill " + pill[1], "data-mt-status": 1 }, pill[0]),
-        h("button", { type: "button", className: "mt-link", onClick: props.onSetup }, "Change")),
-      big ? h("div", { className: "mt-due", "data-mt-due": 1 }, h("div", { className: "mt-lab mono red" }, "Test days for this group:"),
-        h("div", { className: "mt-tests" }, v.due.map(function (x, i) { return h(TestBox, { key: x.key, x: x, g: g, D: D, big: true, n: i + 1 }); })),
-        fold(lesS, "the lessons")) : null,
-      !big || lesS[0] ? h(React.Fragment, null,
-        h("div", { className: "mt-lab mono" }, "This week · " + (WD()[wk] && typeof maWkDate === "function" ? maWkDate(wk) : wk)),
-        h("div", { className: "mt-days" }, blocks.map(function (b) {
-          return h("div", { key: b.d, className: "mt-day" + (b.d === t ? " today" : b.d < t ? " past" : ""), "data-mt-day": b.d },
-            h("span", { className: "mono" }, (b.d === t ? "Today · " : "") + nice(b.d)),
-            b.tests.map(function (x) { return h("em", { key: x.key, className: "mt-tchip" }, x.name); }),
-            b.items.length ? b.items.map(function (q) { var cl = clOf(q.x);
-              return h("div", { key: q.key, className: "mt-dl" }, h("b", null, q.x.title), g.marks[q.key] ? h("span", { className: "mt-tag " + (g.marks[q.key][0] === "t" ? "taught" : "skipped") }, g.marks[q.key][0] === "t" ? "✓ Taught" : "Skipped") : null,
-                h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null)); })   // Tim 16 Dec: only PDF + Slides here; Taught | Skip is on the rows below
-              : h("small", null, b.d < t ? "Nothing marked" : "No lesson left"));
+    return { wk: wk, days: days, blocks: blocks, shown: shown };
+  }
+  function status(v) {
+    var g = v.g, C = v.C;
+    return v.stopped ? ["Stopped with the grade · " + plural(v.back.length, "lesson") + " to come back to", "late"] : v.keep ? [plural(left(g, C).length, "lesson") + " left · still teaching", "late"]
+      : v.behind ? [plural(v.behind, "day") + " behind", "late"] : v.done > v.expected ? [plural(v.done - v.expected, "lesson") + " ahead", "ok"] : ["On the calendar", "ok"];
+  }
+  function pathSteps(v) {   // Your path: the units of the domain (grade level) or the grades of the strand window (Intervention), then the assessments
+    var g = v.g, first = v.seq.filter(function (q) { return !g.marks[q.key] && !q.pre; })[0], names = [], cur = -1;
+    if (!v.iv) { (v.C.rows || []).forEach(function (r) { if (r.id !== "_" && v.seq.some(function (q) { return q.x.unit === r.id; })) names.push([r.id, r.name]); });
+      if (first) cur = names.findIndex(function (n) { return n[0] === first.x.unit; }); }
+    else { v.seq.forEach(function (q) { var G = q.x.L && q.x.L.grade; if (G && !names.some(function (n) { return n[0] === G; })) names.push([G, GN[G] + " steps"]); });
+      if (first) cur = names.findIndex(function (n) { return n[0] === (first.x.L && first.x.L.grade); }); }
+    if (cur < 0) cur = names.length;
+    names.push(["_a", v.iv ? "Step check and assessments" : "Unit and domain assessments"]);
+    var now = names[cur] || names[names.length - 1], nx = names[cur + 1];
+    return { names: names, cur: cur, now: cur >= names.length - 1 ? "Give the assessments" : (v.iv ? "Teach the steps" : "Teach the unit"), next: nx ? "Next: " + (nx[0] === "_a" ? (v.iv ? "give the step check and domain assessments" : "give the unit and domain assessments") : nx[1]) : "", label: now[1] };
+  }
+  function Folded(props) {
+    var v = props.v, g = v.g, A = props.A, i = props.i, u = props.u, wb = weekBlocks(v), t = today(), st = status(v);
+    var tb = wb.blocks.find(function (b) { return b.d >= t; }), q = tb && tb.items[0], cl = q ? clOf(q.x) : null, x = A.up;
+    return h("section", { className: "mt-band folded", style: { "--pc": pathCol(v), "--gc": g.color }, "data-mt-group": g.id, "data-mt-folded": 1 },
+      h("div", { className: "mt-fhead" }, h("span", { className: "mono" }, "Group " + (i + 1) + " · " + (v.iv ? "Intervention" : "Grade level")), h("h3", null, g.name), h("span", { className: "mt-pill " + st[1], "data-mt-status": 1 }, st[0])),
+      x ? h("div", { className: "mt-dtile" + (x.date === t ? " now" : "") }, h("small", null, dParts(x.date).dw), h("b", null, dParts(x.date).n), h("small", null, dParts(x.date).m)) : h("div", { className: "mt-dtile none" }, "—"),
+      h("div", { className: "mt-fcol" }, h("div", { className: "mt-fk mono" }, h("span", null, "Upcoming assessment"), x ? h("span", { className: "mt-when" }, whenTxt(x.date)) : null),
+        x ? h(React.Fragment, null, h("b", null, x.name), h("div", { className: "mt-frow" }, h(Tag, { k: x.kind }, x.tag),
+          x.files.paper ? h("a", { className: "ll-b ll-pdf mt-paper", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play"), "Paper") : null)) : h("small", null, "None coming up in this " + (v.iv ? "window." : "domain."))),
+      h("div", { className: "mt-fcol today" }, h("div", { className: "mt-fk mono" }, (tb && tb.d === t ? "Today · " : "Next · ") + (tb ? nice(tb.d) : "") + (q ? " · L" + (v.seq.indexOf(q) + 1) : "")),
+        q ? h(React.Fragment, null, h("b", null, q.x.title), h("div", { className: "mt-frow" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null)) : h("small", null, "No lesson left this week.")),
+      h("div", { className: "mt-facts" },
+        h("button", { type: "button", className: "mt-ob", "data-mt-open": g.id, "aria-expanded": "false", onClick: function () { setOpen(g.id, true); } }, "Open ▾"),
+        h("button", { type: "button", className: "mt-pin", "data-mt-pin": g.id, "aria-pressed": "false", onClick: function () { setPin(g.id, true); } }, "📌 Pin open")));
+  }
+  function Band(props) {
+    var v = props.v, g = v.g, D = props.D, i = props.i, u = props.u, t = today(), C = v.C, A = props.A;
+    var box = React.useRef(null), P = usePop(box), pastS = React.useState(false), allS = React.useState(false), backS = React.useState(false), moreS = React.useState(false);
+    if (!C) return h("section", { className: "mt-band", style: { "--pc": g.color }, "data-mt-group": g.id }, h("div", { className: "mt-bhead" }, h("div", null, h("h3", null, g.name))), h("p", { className: "mt-fine mt-pad" }, "This group's pathway is not set yet. Open My groups to finish it."));
+    var st = status(v), pin = !!u.pin[g.id], ps = pathSteps(v), wb = weekBlocks(v);
+    var sub = v.iv ? [strandName(D, g.strand), "starts at " + GN[g.start || "PK"], "follows the " + GN[g.follow] + " calendar"] : [GN[g.grade], g.pace, C.name];
+    return h("section", { className: "mt-band", ref: box, style: { "--pc": pathCol(v), "--gc": g.color }, "data-mt-group": g.id, "data-mt-open-band": 1 },
+      // the colour header + Your path
+      h("div", { className: "mt-bhead" },
+        h("div", { className: "mt-bh1" }, h("span", { className: "mono" }, "Group " + (i + 1) + " · " + (v.iv ? "Intervention pathway" : "Grade level pathway")),
+          h("div", { className: "mt-bname" }, h("h3", null, g.name), h("span", { className: "mt-what" }, sub.join(" · "))),
+          h("div", { className: "mt-bh2" }, h("span", { className: "mt-pill " + st[1], "data-mt-status": 1 }, st[1] === "ok" ? "✓ " + st[0] : st[0]),
+            h("button", { type: "button", className: "mt-link", onClick: props.onSetup }, "Change"),
+            h("button", { type: "button", className: "mt-link", "data-mt-how": g.id, onClick: props.onGuide }, "How this works"))),
+        h("div", { className: "mt-path", "data-mt-path": 1 }, h("div", { className: "mt-pk mono" }, h("span", null, "Your path"), h("span", { className: "gold" }, "Step " + Math.min(ps.cur + 1, ps.names.length) + " of " + ps.names.length)),
+          h("div", { className: "mt-pdots" }, h("span", { className: "mt-dots" }, ps.names.map(function (n, k) { return h("i", { key: n[0], className: k < ps.cur ? "done" : k === ps.cur ? "now" : "", title: n[1] }, k < ps.cur ? "✓" : k + 1); })),
+            h("span", { className: "mt-pt" }, h("b", null, ps.now), h("small", null, ps.label + (ps.next ? ". " + ps.next : ""))))),
+        h("div", { className: "mt-bacts" },
+          h("button", { type: "button", className: "mt-ob", "data-mt-fold": g.id, "aria-expanded": "true", disabled: pin, title: pin ? "Pinned open: unpin it to fold it" : "Fold this group", onClick: function () { setOpen(g.id, false); } }, "Fold ▴"),
+          h("button", { type: "button", className: "mt-pin" + (pin ? " on" : ""), "data-mt-pin": g.id, "aria-pressed": pin, onClick: function () { setPin(g.id, !pin); } }, pin ? "📌 Pinned open" : "📌 Pin open"))),
+      h("div", { className: "mt-bbody" },
+        h(Upcoming, { v: v, A: A, P: P, pastS: pastS, D: D }),
+        h(Week, { v: v, A: A, P: P, wb: wb, moreS: moreS }),
+        h(ToEnd, { v: v, A: A, P: P, allS: allS }),
+        v.back.length ? h("div", { className: "mt-sec" }, h("button", { type: "button", className: "mt-fold", "aria-expanded": backS[0], onClick: function () { backS[1](!backS[0]); } }, h("span", { className: "mt-car" + (backS[0] ? " up" : ""), "aria-hidden": "true" }, "▾"), (backS[0] ? "Hide " : "Show ") + "lessons to come back to (" + v.back.length + ")"),
+          backS[0] ? h("div", { className: "mt-rows", "data-mt-back-rows": 1 }, v.back.map(function (q) { return h(Row, { key: "b" + q.key, q: q, g: g, note: q.from === "skipped" ? "skipped" : "not reached in " + q.from }); })) : null) : null),
+      h(Pop, { P: P, v: v, A: A }));
+  }
+  function Upcoming(props) {
+    var v = props.v, g = v.g, A = props.A, P = props.P, x = A.up, t = today(), pastS = props.pastS;
+    var many = A.late.length > 1 ? A.late.length : 0;
+    return h("div", { className: "mt-up" + (x && x.date <= t ? " due" : ""), "data-mt-up": 1 },
+      x ? h("div", { className: "mt-bigd" }, h("small", null, dParts(x.date).dw), h("b", null, dParts(x.date).n), h("small", null, dParts(x.date).m)) : null,
+      h("div", { className: "mt-upm", "data-mt-due": x && x.date <= t ? 1 : null },
+        h("span", { className: "mt-lbl" }, x && x.date < t ? "Upcoming assessment · not marked given yet" : "Upcoming assessment"),
+        x ? h("div", { "data-mt-test": x.key }, h("div", { className: "mt-upt" }, h(Tag, { k: x.kind }, x.tag), h("strong", null, x.name + (x.prev ? " (the last domain)" : "")), !x.must ? h("em", { className: "mt-opt" }, "Optional") : null),
+          h("div", { className: "mt-upw" }, h("b", null, whenTxt(x.date)), " · " + nice(x.date)),
+          h("small", null, x.sub), h(AssessActs, { x: x, g: g }), h(MoveDate, { x: x, g: g }),
+          many ? h("p", { className: "mt-fine red" }, plural(many - 1, "more assessment") + " not marked given: see Past assessments.") : null)
+          : h("p", { className: "mt-fine" }, "No assessment coming up in this " + (v.iv ? "strand window." : "domain."))),
+      h("div", { className: "mt-coming" }, h("span", { className: "mt-lbl" }, "Coming up"),
+        h("div", { className: "mt-cl" }, A.next.length ? A.next.map(function (y) {
+          return h("button", Object.assign({ key: y.key, type: "button", className: "mt-ci", "data-mt-test": y.key }, P.at({ id: "a:" + y.key, x: y })),
+            h("span", { className: "mono" }, nice(y.date)), h(Tag, { k: y.kind }, y.tag), h("b", null, y.name), h("small", null, y.sub)); }) : h("small", null, "Nothing else in this " + (v.iv ? "window." : "domain."))),
+        h("button", { type: "button", className: "mt-pastb", "aria-expanded": pastS[0], "data-mt-past": 1, onClick: function () { pastS[1](!pastS[0]); } }, "Past assessments (" + A.past.length + ") " + (pastS[0] ? "▴" : "›"))),
+      pastS[0] ? h("div", { className: "mt-past", "data-mt-past-list": 1 }, A.past.length ? A.past.map(function (y) {
+        return h("div", { key: y.key, className: "mt-pi" + (y.state ? " " + (y.state === "g" ? "given" : "skipt") : ""), "data-mt-test": y.key },
+          h("span", { className: "mono" }, nice(y.date)), h(Tag, { k: y.kind }, y.tag), h("b", null, y.name + (y.prev ? " (the last domain)" : "")), !y.must ? h("em", { className: "mt-opt" }, "Optional") : null,
+          h(AssessActs, { x: y, g: g }), h(MoveDate, { x: y, g: g })); }) : h("small", null, "No past assessments.")) : null);
+  }
+  function Week(props) {
+    var v = props.v, g = v.g, A = props.A, P = props.P, wb = props.wb, t = today(), moreS = props.moreS;
+    var tIdx = wb.blocks.findIndex(function (b) { return b.d >= t; }); if (tIdx < 0) tIdx = wb.blocks.length - 1;
+    var big = wb.blocks[tIdx], rest = wb.blocks.filter(function (b, k) { return k !== tIdx; });
+    var testsOn = function (d) { return A.all.filter(function (x) { return x.date === d; }); };
+    var taught = wb.shown.filter(function (q) { var m = g.marks[q.key]; return m && m[0] === "t"; }).length;
+    var lessonAt = function (q) { return "Lesson " + (v.seq.indexOf(q) + 1) + " of " + v.seq.length; };
+    var aChip = function (x) { return h("button", Object.assign({ key: x.key, type: "button", className: "mt-achip " + x.kind + (x.state === "g" ? " given" : "") }, P.at({ id: "a:" + x.key, x: x })), h(Tag, { k: x.kind }, x.tag), x.name + (x.state === "g" ? " · given" : "")); };
+    var rows = wb.shown, nShow = moreS[0] ? rows.length : Math.min(2, rows.length);
+    return h("div", { className: "mt-sec mt-week", "data-mt-week": 1 },
+      h("div", { className: "mt-sech" }, h("span", { className: "serif" }, "This week"), h("span", { className: "mono" }, (WD()[wb.wk] && typeof maWkDate === "function" ? maWkDate(wb.wk) : wb.wk) + " · Week " + wn(wb.wk)),
+        h("span", { className: "mt-sr" }, "Taught " + taught + " of " + plural(wb.shown.length, "lesson"))),
+      big ? h("div", { className: "mt-wgrid" },
+        h("div", { className: "mt-today" + (big.d === t ? "" : " next"), "data-mt-day": big.d, "data-mt-today": 1 },
+          h("div", { className: "mt-tdate" }, h("em", null, big.d === t ? "Today" : "Next"), h("small", null, dParts(big.d).dw), h("b", null, dParts(big.d).n), h("small", null, dParts(big.d).m)),
+          h("div", { className: "mt-tmain" }, big.items.length ? big.items.map(function (q) { var cl = clOf(q.x), m = g.marks[q.key];
+            return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono" }, lessonAt(q) + (codeOf(q.x) ? " · " + codeOf(q.x) : "")),
+              h("button", Object.assign({ type: "button", className: "mt-tt" }, P.at({ id: "l:" + q.key, q: q })), q.x.title),
+              m ? h("span", { className: "mt-tag " + (m[0] === "t" ? "taught" : "skipped") }, m[0] === "t" ? "✓ Taught" : "Skipped") : null,
+              h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "print"]) : null),
+              h("div", { className: "mt-tsr" }, h(TS, { g: g, k: q.key }), h("small", null, "Press Taught after the lesson."))); })
+            : h("p", { className: "mt-fine" }, "No lesson left. A catch-up day: reteach or catch up."),
+            testsOn(big.d).length ? h("div", { className: "mt-dtests" }, testsOn(big.d).map(aChip)) : null)),
+        h("div", { className: "mt-days2" }, rest.map(function (b) {
+          var ts = testsOn(b.d), past = b.d < t, empty = !b.items.length && !ts.length;
+          return h("div", { key: b.d, className: "mt-day2" + (past ? " past" : "") + (empty && !past ? " free" : "") + (ts.some(function (x) { return x.kind !== "quiz"; }) ? " exam" : ts.length ? " quiz" : ""), "data-mt-day": b.d },
+            h("div", { className: "mt-dd" }, h("small", null, dParts(b.d).dw), h("b", null, dParts(b.d).n)),
+            h("div", { className: "mt-dm" },
+              b.items.map(function (q) { var m = g.marks[q.key], cl = clOf(q.x);
+                return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono" }, "Lesson " + (v.seq.indexOf(q) + 1)),
+                  h("button", Object.assign({ type: "button", className: "mt-tt small" }, P.at({ id: "l:" + q.key, q: q })), q.x.title),
+                  m ? h("span", { className: "mt-tag " + (m[0] === "t" ? "taught" : "skipped") }, m[0] === "t" ? "✓ Taught" : "Skipped") : null,
+                  !m ? h("span", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null) : null); }),
+              ts.length ? h("div", { className: "mt-dtests" }, ts.map(aChip)) : null,
+              empty ? h("small", null, past ? "Nothing marked" : "No lesson. Catch-up day: reteach or catch up.") : null));
+        }))) : h("p", { className: "mt-fine mt-pad" }, "No school days this week."),
+      // this week's lessons: the site's shared lesson row with Taught | Skip
+      rows.length ? h("div", { className: "mt-wl" }, h("div", { className: "mt-wlh" }, h("b", null, "This week's lessons"), h("small", null, plural(rows.length, "lesson") + " · Week " + wn(wb.wk)), h("span", { className: "mt-sr" }, "Taught " + taught + " of " + rows.length)),
+        h("div", { className: "mt-rows", "data-mt-week-rows": 1 }, rows.slice(0, nShow).map(function (q) { return h(Row, { key: q.key, q: q, g: g }); })),
+        rows.length > 2 ? h("button", { type: "button", className: "mt-fold", "aria-expanded": moreS[0], onClick: function () { moreS[1](!moreS[0]); } }, h("span", { className: "mt-car" + (moreS[0] ? " up" : ""), "aria-hidden": "true" }, "▾"), moreS[0] ? "Show fewer" : "Show all " + rows.length + " lessons") : null) : null);
+  }
+  function ToEnd(props) {   // "Lessons to the end": numbered milestones on a black band (mockup 37 Option 2)
+    var v = props.v, g = v.g, A = props.A, P = props.P, allS = props.allS, t = today(), C = v.C;
+    var live = v.seq.filter(function (q) { return !q.pre; }), u = live.findIndex(function (q) { return !g.marks[q.key]; }); if (u < 0) u = live.length;
+    var nLeft = live.filter(function (q) { return !g.marks[q.key]; }).length, taught = live.filter(function (q) { var m = g.marks[q.key]; return m && m[0] === "t"; }).length;
+    var tq = live[u];
+    var ms = [];
+    if (u > 0) ms.push({ id: "done", kind: "done", title: "L" + (v.seq.indexOf(live[0]) + 1) + " to " + (v.seq.indexOf(live[u - 1]) + 1), sub: "Taught", n: "✓" });
+    // the lessons left go one a school day from today, as This week shows them (a marked one keeps its day)
+    var end = C.z, evs = [], ahead = schoolDays().filter(function (d) { return d >= t; }), ai = 0;
+    live.slice(u).forEach(function (q) { var m = g.marks[q.key]; evs.push({ d: m ? (m[1] || q.date) : (ahead[ai++] || end), q: q }); });
+    var lastL = evs.length ? evs[evs.length - 1].d : t;
+    A.all.forEach(function (x) { if (x.date >= t && !x.prev && (x.date <= end || x.kind === "domain" || x.kind === "strand2")) evs.push({ d: x.date, x: x }); });
+    // school days from today to the end with nothing on them: catch-up days
+    schoolDays().forEach(function (d) { if (d > lastL && d <= end && !evs.some(function (e) { return e.d === d; })) evs.push({ d: d, free: 1 }); });
+    evs.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : (a.q ? 0 : a.x ? 1 : 2) - (b.q ? 0 : b.x ? 1 : 2); });
+    // merge runs of catch-up days; keep at most 10 milestones: later lessons fold into one "+N lessons"
+    var ev2 = []; evs.forEach(function (e) { var p = ev2[ev2.length - 1]; if (e.free && p && p.free) p.z = e.d; else ev2.push(Object.assign({}, e)); });
+    var nOther = ev2.filter(function (e) { return !e.q; }).length, budget = Math.max(2, 10 - ms.length - nOther - 1), kept = 0, more = null;
+    ev2.forEach(function (e) {
+      if (e.q) { if (kept < budget) { kept++; ms.push({ id: "l:" + e.q.key, q: e.q, kind: g.marks[e.q.key] ? (g.marks[e.q.key][0] === "t" ? "done" : "skip") : e.q === tq ? "today" : "lesson", title: "L" + (v.seq.indexOf(e.q) + 1), sub: e.q.x.title, d: e.d }); }
+        else { if (!more) { more = { id: "more", kind: "more", n0: v.seq.indexOf(e.q) + 1, c: 0, d: e.d }; ms.push(more); } more.c++; more.n1 = v.seq.indexOf(e.q) + 1; more.z = e.d; } }
+      else if (e.x) ms.push({ id: "a:" + e.x.key, x: e.x, kind: e.x.kind, title: e.x.kind === "quiz" ? "Weekly quiz" : e.x.kind === "unit" ? "Unit" : e.x.kind === "domain" ? "Domain" : "Strand", sub: e.x.kind === "quiz" ? "" : "assessment", d: e.d, stop: e.x.kind === "domain" });
+      else if (e.free) ms.push({ id: "f:" + e.d, kind: "free", title: e.z ? "Catch-up days" : "Catch-up", sub: "", d: e.d, z: e.z });
+    });
+    var range = function (m) { return m.z && m.z !== m.d ? nice(m.d) + " to " + nice(m.z) : nice(m.d); };
+    var onPace = !v.behind;
+    return h("div", { className: "mt-sec mt-end", "data-mt-end": 1 },
+      h("div", { className: "mt-endl" }, h("span", { className: "mono" }, v.iv ? "Lessons to the end of this strand window" : "Lessons to the end of this domain"),
+        h("div", { className: "mt-endn" }, h("b", null, nLeft), h("span", { className: "serif" }, nLeft === 1 ? "lesson left" : "lessons left")),
+        h("small", null, (tq ? "Lesson " + (v.seq.indexOf(tq) + 1) + " of " + v.seq.length + (ahead[0] === t ? " today" : " next") + " · " : "") + taught + " taught"),
+        h("span", { className: "mt-pill " + (onPace ? "ok" : "late") }, onPace ? "✓ On pace" : plural(v.behind, "day") + " behind")),
+      h("div", { className: "mt-endr" },
+        h("div", { className: "mt-endk" }, h("span", { className: "mono gold" }, (v.iv ? strandName(props.D || {}, g.strand) + " · from " + GN[g.start || "PK"] : C.name + " · " + GN[g.grade] + " " + g.pace)),
+          h("button", { type: "button", className: "mt-allb", "aria-expanded": allS[0], onClick: function () { allS[1](!allS[0]); } }, (allS[0] ? "Hide every lesson to the end" : "Show every lesson to the end") + " (" + v.seq.length + ") ›")),
+        h("ol", { className: "mt-ms", "aria-label": nLeft + " lessons left" }, ms.map(function (m, k) {
+          var inner = [h("i", { key: "c", className: "mt-mc " + m.kind }, m.kind === "done" ? "✓" : k + 1),
+            h("b", { key: "t" }, m.kind === "more" ? "+" + plural(m.c, "lesson") : m.title), m.kind === "more" ? h("small", { key: "s" }, "L" + m.n0 + " to L" + m.n1) : m.sub ? h("small", { key: "s" }, m.sub) : null,
+            m.kind === "today" ? h("em", { key: "e", className: "mt-tod" }, t === m.d ? "Today" : "Next") : m.stop ? h("em", { key: "e", className: "mt-tod" }, "Stop day") : null,
+            m.d ? h("span", { key: "d", className: "mono" }, m.kind === "more" ? range({ d: m.d, z: m.z }) : range(m)) : m.kind === "done" ? h("span", { key: "d", className: "mono" }, "Taught") : null];
+          return h("li", { key: m.id, className: "mt-m " + m.kind }, (m.q || m.x) ? h("button", Object.assign({ type: "button", className: "mt-mb" }, P.at({ id: m.id, q: m.q, x: m.x })), inner) : h("div", { className: "mt-mb" }, inner));
         })),
-        fold(wkS, "this week's lessons", shown.length),
-        wkS[0] ? h("div", { className: "mt-rows", "data-mt-week-rows": 1 }, shown.map(function (q) { return h(Row, { key: q.key, q: q, g: g }); })) : null,
-        h("div", { className: "mt-lab mono" }, v.iv ? "Lessons to the end of this strand window" : "Lessons to the end of this domain"),
-        h("div", { className: "mt-strip", role: "img", "aria-label": v.done + " of " + v.live.length + " lessons taught or skipped" }, v.seq.map(function (q, i) { var m = g.marks[q.key];
-          return h("i", { key: q.key + i, className: (m ? (m[0] === "t" ? "taught" : "skipped") : q.pre ? "pre" : "") + (i === calAt ? " cal" : ""), title: q.x.title + (m ? (m[0] === "t" ? " · taught" : " · skipped") : q.pre ? " · before this group was set up" : "") }); })),
-        h("div", { className: "mt-fine" }, v.done + " of " + v.live.length + " taught or skipped. " + (calAt >= 0 ? "The calendar is at lesson " + (calAt + 1) + " (▼). " : "") + "This " + (v.iv ? "window" : "domain") + " ends " + nice(C.z) + "."
-          + (v.iv && v.seq.later ? " " + plural(v.seq.later, "more lesson") + " in the strand after this window." : "")),
-        fold(allS, "every lesson to the end", v.seq.length),
-        allS[0] ? h("div", { className: "mt-rows", "data-mt-all-rows": 1 }, v.seq.map(function (q) { return h(Row, { key: q.key, q: q, g: g }); })) : null) : null,
-      !big && v.tests.length ? h(React.Fragment, null, h("div", { className: "mt-lab mono red" }, "Test days: these do not move"),
-        h("div", { className: "mt-tests" }, v.tests.map(function (x) { return h(TestBox, { key: x.key, x: x, g: g, D: D }); }))) : null,
-      v.back.length ? h(React.Fragment, null, fold(backS, "lessons to come back to", v.back.length),
-        backS[0] ? h("div", { className: "mt-rows", "data-mt-back-rows": 1 }, v.back.map(function (q) { return h(Row, { key: "b" + q.key, q: q, g: g, note: q.from === "skipped" ? "skipped" : "not reached in " + q.from }); })) : null) : null);
+        h("div", { className: "mt-fine light" }, "This " + (v.iv ? "window" : "domain") + " ends " + nice(C.z) + "." + (v.iv && v.seq.later ? " " + plural(v.seq.later, "more lesson") + " in the strand after this window." : "") + " Hover or click a lesson or an assessment for its buttons.")),
+      allS[0] ? h("div", { className: "mt-rows mt-allrows", "data-mt-all-rows": 1 }, v.seq.map(function (q) { return h(Row, { key: q.key, q: q, g: g }); })) : null);
+  }
+
+  // ---------- after the strand assessment: how to group (mockup 10c, Tim's guidance wording)
+  function GuidePop(props) {
+    return h(Dialog, { id: "guide", wide: true, title: "How grouping works", onClose: props.onClose },
+      h("div", { className: "mt-gd" },
+        h("div", { className: "mt-gdh" }, h("div", { className: "mt-gdl" }, h("span", { className: "mono" }, "After the strand assessment · 3 steps"), h("b", null, "Make 1 to 3 groups"), h("em", { className: "serif" }, "from what you see in your class.")),
+          h("div", { className: "mt-gdr" }, h("span", { className: "mono" }, "The guide"), h("b", null, "0 or 1 right"), h("p", null, "It is generally best to stop after that grade and use it as the starting place."))),
+        h("div", { className: "mt-gd3" }, [["Look at your class", ["It helps to put the marked papers in order of starting place. ", h("b", { key: "b" }, "Look for natural groupings:"), " students whose starting places sit close together."]],
+          ["Think about class dynamics", ["Scores are one part. ", h("b", { key: "b" }, "Balance them with how your students work together."), " Whole-group learning is generally best when possible: it gives the most direct teaching time."]],
+          ["Choose each group's pathway", ["The guide below can help. Then set each group's pathway and starting place. ", h("b", { key: "b" }, "You can change groups and pathways at any time.")]]].map(function (s, k) {
+            return h("div", { key: k, className: "mt-gdc" }, h("div", { className: "mt-gdch" }, h("i", null, k + 1), s[0]), h("p", null, s[1])); })),
+        h("div", { className: "mt-gd2" },
+          h("div", { className: "mt-gdc gl" }, h("div", { className: "mt-gdch" }, "Grade level pathway", h("span", { className: "mono" }, "Generally best when students can access it")), h("p", null, "A good fit for students who ", h("b", null, "can access the grade level lessons"), ", even if they are low. Priority or Essential pacing and the support lessons can help.")),
+          h("div", { className: "mt-gdc iv" }, h("div", { className: "mt-gdch" }, "Intervention pathway"), h("p", null, "Designed for students who are ", h("b", null, "more than 2 years behind"), " ", h("em", { className: "mt-and" }, "and"), " ", h("b", null, "cannot access the grade level curriculum"), ". Generally, look for both."))),
+        h("div", { className: "mt-acts" }, h("button", { type: "button", className: "pg-btn pri mt-gold", "data-mt-guide-setup": 1, onClick: props.onSetup }, "Set my groups and starting places ›"),
+          h("span", { className: "mt-fine" }, "Opens My groups. This is guidance, not a rule. You know your class best."),
+          h("button", { type: "button", className: "pg-btn", onClick: props.onClose }, "Close"))));
   }
 
   // ---------- My groups (the set-up)
@@ -353,7 +621,7 @@
         h("p", null, "Students reach every domain this year. The " + plural(n, "lesson") + " go on a list to come back to."),
         h("button", { type: "button", className: "pg-btn pri", "data-mt-stop": 1, onClick: function () { Store.flag(g.id, "stop", L.id, true); } }, "Stop with the grade")),
       h("div", { className: "mt-choice" }, h("div", null, h("b", null, "Keep going until finished")),
-        h("p", null, g.name + " teaches the " + plural(n, "lesson") + " first. Its tests and its next domain start later than the other groups."),
+        h("p", null, g.name + " teaches the " + plural(n, "lesson") + " first. Its assessments and its next domain start later than the other groups."),
         h("button", { type: "button", className: "pg-btn", "data-mt-keep": 1, onClick: function () { Store.flag(g.id, "keep", L.id, true); } }, "Keep going")),
       h("p", { className: "mt-fine" }, "You can change this later from My groups."));
   }
@@ -399,32 +667,56 @@
 
   // ---------- the page
   function Page() {
-    useStore(); var D = useData(), s = load();
-    var setupS = React.useState(false), shareS = React.useState(false), laterS = React.useState({}), inS = React.useState(incoming);
+    useStore(); var u = useUi(), D = useData(), s = load();
+    var setupS = React.useState(false), shareS = React.useState(false), guideS = React.useState(false), laterS = React.useState({}), inS = React.useState(incoming);
     if (!D) return h("div", { className: "pg-page", "data-mt-page": 1 }, h("p", { className: "pg-none" }, "Loading…"));
-    var vs = s.groups.map(function (g) { return view(g, D); });
+    var vs = s.groups.map(function (g) { return view(g, D); }), As = vs.map(function (v) { return assessOf(v, D); });
     var stop = !setupS[0] && vs.find(function (v) { return v.ended && !laterS[0]["s" + v.g.id]; });
     var nexts = !setupS[0] && !stop && !laterS[0].next ? vs.filter(function (v) { return v.next; }) : [];
     var later = function (k) { return function () { var o = Object.assign({}, laterS[0]); o[k] = 1; laterS[1](o); }; };
+    var t = today(), wk = weekOf(t), nWk = Object.keys(WD()).filter(function (k) { return WD()[k] && !WD()[k].extra; }).length;
+    // the poster: the soonest assessment of all the groups
+    var soon = vs.map(function (v, i) { return { v: v, x: As[i].up }; }).filter(function (o) { return o.x; }).sort(function (a, b) { return a.x.date < b.x.date ? -1 : a.x.date > b.x.date ? 1 : 0; });
+    var s0 = soon[0], n0 = s0 ? (s0.x.date <= t ? 0 : sdBetween(t, s0.x.date)) : null;
+    var ids = s.groups.map(function (g) { return g.id; }), nOpen = s.groups.filter(function (g, i) { return isOpen(u, g.id, i); }).length, nPin = ids.filter(function (id) { return u.pin[id]; }).length;
+    var foldTxt = !s.groups.length ? "" : nOpen === 0 ? "All " + plural(s.groups.length, "group") + " folded" : nOpen === s.groups.length ? "All " + plural(s.groups.length, "group") + " open" : nOpen + " open · " + (s.groups.length - nOpen) + " folded";
+    var openSetup = function () { guideS[1](false); setupS[1](true); };
     return h("div", { className: "pg-page mt-page", "data-mt-page": 1 },
-      h("div", { className: "pg-head" },
-        h("div", { style: { flex: 1, minWidth: 220 } }, h("div", { className: "pg-k mono" }, "My teaching"), h("h2", { className: "serif" }, s.name || "My groups")),
-        h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only"),
-        h("button", { type: "button", className: "pg-btn", "data-mt-open-setup": 1, onClick: function () { setupS[1](true); } }, Ic("gear"), "My groups"),
-        s.groups.length ? h("button", { type: "button", className: "pg-btn pri", "data-mt-open-share": 1, onClick: function () { shareS[1](true); } }, "Use on another computer") : null),
+      h("div", { className: "mt-poster" },
+        h("div", { className: "mt-pl" }, h("span", { className: "mono" }, [s.name, WD()[wk] ? "Week " + wn(wk) + " of " + nWk : "", typeof maWkDate === "function" ? maWkDate(wk).replace(/ · Q\d$/, "") : ""].filter(Boolean).join(" · ")),
+          h("h2", null, "My teaching"), h("em", { className: "serif" }, "this week."),
+          s.groups.length ? h("div", { className: "mt-gchips" }, vs.map(function (v) { return h("span", { key: v.g.id, style: { "--pc": pathCol(v) } }, h("i", null), v.g.name); })) : null),
+        h("div", { className: "mt-pr" },
+          h("span", { className: "mono" }, "Soonest assessment · " + (s.groups.length > 1 ? "all " + s.groups.length + " groups" : "my group")),
+          s0 ? h("div", { className: "mt-soon" }, n0 === 0 ? h("b", { className: "w" }, "Today.") : h(React.Fragment, null, h("b", null, n0), h("em", { className: "serif" }, n0 === 1 ? "school day." : "school days."))) : h("div", { className: "mt-soon" }, h("em", { className: "serif" }, s.groups.length ? "None coming up." : "Set up your groups.")),
+          soon.map(function (o, k) { return h("div", { key: o.v.g.id, className: "mt-sl" + (k ? "" : " first") }, h("b", null, o.v.g.name), " " + o.x.name + " · " + nice(o.x.date)); }),
+          h("div", { className: "mt-pacts" },
+            h("button", { type: "button", className: "pg-btn", "data-mt-open-setup": 1, onClick: function () { setupS[1](true); } }, Ic("gear"), "My groups"),
+            s.groups.length ? h("button", { type: "button", className: "pg-btn", "data-mt-open-share": 1, onClick: function () { shareS[1](true); } }, "Use on another computer") : null,
+            h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only")))),
       inS[0] ? h("div", { className: "mt-in", "data-mt-incoming": 1 }, h("b", null, "This link carries " + (inS[0].name || "a set-up") + " with " + plural(inS[0].groups.length, "group") + "."), " This computer already has groups. ",
         h("button", { type: "button", className: "pg-btn pri", onClick: function () { Store.replace(inS[0]); incoming = null; inS[1](null); } }, "Use the link's groups here"),
         h("button", { type: "button", className: "pg-btn", onClick: function () { incoming = null; inS[1](null); } }, "Keep what is here")) : null,
       !s.groups.length ? h("div", { className: "pg-empty" }, h("h3", { className: "serif" }, "Set up your groups"),
-        h("p", null, "Type your name, tick the grades you teach, and make your instructional groups. Each group follows the grade level pathway or an intervention strand. This page then shows each group's week, how far it is, and its test days."),
+        h("p", null, "Type your name, tick the grades you teach, and make your instructional groups. Each group follows the grade level pathway or an intervention strand. This page then shows each group's week, how far it is, and its assessment days."),
         h("p", null, "Everything is saved in this browser only. There is no sign-in, and no student names are kept."),
-        h("button", { type: "button", className: "pg-btn pri big", "data-mt-start": 1, onClick: function () { setupS[1](true); } }, "Set up my groups"))
-        : vs.map(function (v) { return h(Card, { key: v.g.id, v: v, D: D, onSetup: function () { setupS[1](true); } }); }),
+        h("div", { className: "mt-acts" }, h("button", { type: "button", className: "pg-btn pri big", "data-mt-start": 1, onClick: function () { setupS[1](true); } }, "Set up my groups"),
+          h("button", { type: "button", className: "pg-btn", "data-mt-how": "start", onClick: function () { guideS[1](true); } }, "How grouping works")))
+        : h(React.Fragment, null,
+          h("div", { className: "mt-gbar", "data-mt-gbar": 1 }, h("span", { className: "mono" }, "Groups"),
+            h("button", { type: "button", className: "mt-ob", "data-mt-fold-all": 1, onClick: function () { setAll(ids, false); } }, "▴ Fold all"),
+            h("button", { type: "button", className: "mt-ob", "data-mt-open-all": 1, onClick: function () { setAll(ids, true); } }, "▾ Open all"),
+            h("span", { className: "mt-gtxt" }, foldTxt + (nPin ? " · " + nPin + " pinned" : "")),
+            h("span", { className: "mt-gpin" }, "📌 Pinned groups stay open")),
+          vs.map(function (v, i) { var o = isOpen(u, v.g.id, i);
+            return o ? h(Band, { key: v.g.id, v: v, A: As[i], D: D, i: i, u: u, onSetup: function () { setupS[1](true); }, onGuide: function () { guideS[1](true); } })
+              : h(Folded, { key: v.g.id, v: v, A: As[i], D: D, i: i, u: u }); })),
       setupS[0] ? h(Setup, { D: D, onClose: function () { setupS[1](false); } }) : null,
       shareS[0] ? h(SharePop, { onClose: function () { shareS[1](false); } }) : null,
+      guideS[0] ? h(GuidePop, { onClose: function () { guideS[1](false); }, onSetup: openSetup }) : null,
       stop ? h(StopPop, { key: stop.g.id, v: stop, onLater: later("s" + stop.g.id) }) : null,
       nexts.length ? h(NextPop, { vs: nexts, D: D, onLater: later("next") }) : null);
   }
 
-  window.AwsajTeaching = { Page: Page, store: Store, view: view, shareLink: shareLink, unpack: unpack, KEY: KEY };
+  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY };
 })();
