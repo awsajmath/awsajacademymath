@@ -77,126 +77,118 @@
   "answer": "The mass is 70 g."
  },
  "exit-0": {
-  "goal": "We find: the total mass of the car and the bus.",
+  "goal": "We find: 40 g + 50 g = ? g",
   "steps": [
-   "Draw a bar model. The parts are 40 g and 50 g.",
-   "The whole is the total.",
-   "Think in tens: 4 tens and 5 tens.",
-   "4 + 5 = 9. 9 tens is 90.",
-   "So 40 g + 50 g = 90 g."
+   "Draw a bar in 2 parts: 40 g and 50 g.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 4 + 5 = 9.",
+   "So 40 g + 50 g = 90 g. The total mass is 90 g."
   ],
   "why": "Total means both together, so we add the parts.",
   "say": [
    "Total means both together.",
-   "40 + 50 = 90.",
+   "4 tens and 5 tens.",
    "The total is 90 g."
   ],
-  "answer": "40 g + 50 g = 90 g. The total mass is 90 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "40 g + 50 g = 90 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "exit-1": {
-  "goal": "We find: the total mass of the bags.",
+  "goal": "We find: 6 bags of 2 kg = ? kg",
   "steps": [
-   "Draw a bar with 6 equal parts. Each part is 2 kg.",
-   "Count in 2s: 2, 4, 6, 8, 10, 12.",
-   "Or find 6 × 2 = 12.",
-   "So the total mass is 12 kg."
+   "Draw a bar in 6 equal parts. Write 2 kg in each part.",
+   "The whole bar is the 6 bags together.",
+   "Count in 2s, one for each part: 2, 4, 6, 8, 10. 1 more part.",
+   "So 6 × 2 = 12. The total mass is 12 kg."
   ],
-  "why": "The bags are equal, so 6 groups of 2 kg make 6 × 2.",
+  "why": "The bags are equal, so we count in 2s, once for each bag.",
   "say": [
    "6 bags of 2 kg.",
    "Count in 2s.",
    "The total is 12 kg."
   ],
-  "answer": "6 × 2 = 12. The total mass is 12 kg.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "6 × 2 = 12 kg.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "ido-0": {
-  "goal": "We find: the total mass of the car and the eraser.",
+  "goal": "We find: 40 g + 20 g = ? g",
   "steps": [
-   "Draw a bar model. The parts are 40 g and 20 g.",
-   "The whole is the total.",
-   "Think in tens: 4 tens and 2 tens.",
-   "4 + 2 = 6. 6 tens is 60.",
-   "So 40 g + 20 g = 60 g."
+   "Draw a bar in 2 parts: 40 g and 20 g.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 4 + 2 = 6.",
+   "So 40 g + 20 g = 60 g. The total mass is 60 g."
   ],
   "why": "Total means both together, so we add the parts.",
   "say": [
    "Total means both together.",
-   "40 + 20 = 60.",
+   "4 tens and 2 tens.",
    "The total is 60 g."
   ],
-  "answer": "40 g + 20 g = 60 g. The total mass is 60 g."
+  "answer": "40 g + 20 g = 60 g."
  },
  "ido-1": {
-  "goal": "We find: how much heavier the car is than the eraser.",
+  "goal": "We find: 40 g − 20 g = ? g",
   "steps": [
-   "Draw 2 bars from the same start: 40 g and 20 g.",
-   "The extra part of the longer bar is the difference.",
+   "Draw a bar for 40 g. Draw a bar for 20 g under it, lined up at the left.",
+   "The extra part of the 40 g bar is the difference.",
    "Think in tens: 4 − 2 = 2.",
-   "2 tens is 20.",
-   "So 40 g − 20 g = 20 g."
+   "So 40 g − 20 g = 20 g. The car is 20 g heavier."
   ],
-  "why": "The difference is the extra part, so we take the smaller from the bigger.",
+  "why": "How much heavier is the extra part. We take the smaller from the bigger.",
   "say": [
    "How much heavier?",
-   "Find the difference.",
-   "40 − 20 = 20.",
-   "It is 20 g heavier."
+   "Find the extra part.",
+   "The car is 20 g heavier."
   ],
-  "answer": "40 g − 20 g = 20 g. The car is 20 g heavier."
+  "answer": "40 g − 20 g = 20 g."
  },
  "ido-2": {
-  "goal": "We find: the next number and the total mass.",
+  "goal": "We find: 4 bags of 5 kg = ? kg",
   "steps": [
-   "Draw a bar with 4 equal parts. Each part is 5 kg.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "Or find 4 × 5 = 20.",
-   "So the next number is 20, and the total is 20 kg."
+   "Draw a bar in 4 equal parts. Write 5 kg in each part.",
+   "The whole bar is the 4 bags together.",
+   "Count in 5s, one for each part: 5, 10, 15. 1 more part.",
+   "So the next number is 20. The total is 20 kg."
   ],
-  "why": "The bags are equal, so 4 groups of 5 kg make 4 × 5.",
+  "why": "The bags are equal, so we count in 5s, once for each bag.",
   "say": [
    "4 bags of 5 kg.",
    "Count in 5s.",
-   "5, 10, 15, 20.",
    "The total is 20 kg."
   ],
   "answer": "5, 10, 15, 20. Total: 20 kg."
  },
  "wedo-0": {
-  "goal": "We find: the total mass of the spoon and the cup.",
+  "goal": "We find: 30 g + 50 g = ? g",
   "steps": [
-   "Draw a bar model. The parts are 30 g and 50 g.",
-   "The whole is the total.",
-   "Think in tens: 3 tens and 5 tens.",
-   "3 + 5 = 8. 8 tens is 80.",
-   "So 30 g + 50 g = 80 g."
+   "Draw a bar in 2 parts: 30 g and 50 g.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 3 + 5 = 8.",
+   "So 30 g + 50 g = 80 g. The total mass is 80 g."
   ],
   "why": "Total means both together, so we add the parts.",
   "say": [
    "Total means both together.",
-   "30 + 50 = 80.",
+   "3 tens and 5 tens.",
    "The total is 80 g."
   ],
-  "answer": "30 g + 50 g = 80 g. The total mass is 80 g."
+  "answer": "30 g + 50 g = 80 g."
  },
  "wedo-1": {
-  "goal": "We find: how much lighter the spoon is than the cup.",
+  "goal": "We find: 50 g − 30 g = ? g",
   "steps": [
-   "Draw 2 bars from the same start: 50 g and 30 g.",
-   "The extra part of the longer bar is the difference.",
+   "Draw a bar for 50 g. Draw a bar for 30 g under it, lined up at the left.",
+   "The extra part of the 50 g bar is the difference.",
    "Think in tens: 5 − 3 = 2.",
-   "2 tens is 20.",
-   "So 50 g − 30 g = 20 g."
+   "So 50 g − 30 g = 20 g. The spoon is 20 g lighter."
   ],
-  "why": "The difference is the extra part, so we take the smaller from the bigger.",
+  "why": "How much lighter is the extra part of the heavier bar.",
   "say": [
    "How much lighter?",
-   "Find the difference.",
-   "50 − 30 = 20.",
-   "It is 20 g lighter."
+   "Find the extra part.",
+   "The spoon is 20 g lighter."
   ],
-  "answer": "50 g − 30 g = 20 g. The spoon is 20 g lighter."
+  "answer": "50 g − 30 g = 20 g."
  },
  "wedo-3": {
   "goal": "We find: how many grams of dates are left.",
@@ -218,55 +210,52 @@
   "answer": "64 g − 23 g = 41 g. 41 g of dates are left."
  },
  "youdo-0": {
-  "goal": "We find: the total mass.",
+  "goal": "We find: 10 g + 70 g = ? g",
   "steps": [
-   "Draw a bar model. The parts are 10 g and 70 g.",
-   "The whole is the total.",
-   "Think in tens: 1 ten and 7 tens.",
-   "1 + 7 = 8. 8 tens is 80.",
+   "Draw a bar in 2 parts: 10 g and 70 g.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 1 + 7 = 8.",
    "So 10 g + 70 g = 80 g."
   ],
   "why": "Total means both together, so we add the parts.",
   "say": [
    "Total means both together.",
-   "10 + 70 = 80.",
+   "1 ten and 7 tens.",
    "The total is 80 g."
   ],
-  "answer": "10 g + 70 g = 80 g. The total mass is 80 g."
+  "answer": "10 g + 70 g = 80 g."
  },
  "youdo-1": {
-  "goal": "We find: how much heavier the car is than the spoon.",
+  "goal": "We find: 50 g − 20 g = ? g",
   "steps": [
-   "Draw 2 bars from the same start: 50 g and 20 g.",
-   "The extra part of the longer bar is the difference.",
+   "Draw a bar for 50 g. Draw a bar for 20 g under it, lined up at the left.",
+   "The extra part of the 50 g bar is the difference.",
    "Think in tens: 5 − 2 = 3.",
-   "3 tens is 30.",
-   "So 50 g − 20 g = 30 g."
+   "So 50 g − 20 g = 30 g. The car is 30 g heavier."
   ],
-  "why": "The difference is the extra part, so we take the smaller from the bigger.",
+  "why": "How much heavier is the extra part. We take the smaller from the bigger.",
   "say": [
    "How much heavier?",
-   "Find the difference.",
-   "50 − 20 = 30.",
-   "It is 30 g heavier."
+   "Find the extra part.",
+   "The car is 30 g heavier."
   ],
-  "answer": "50 g − 20 g = 30 g. The car is 30 g heavier."
+  "answer": "50 g − 20 g = 30 g."
  },
  "youdo-2": {
-  "goal": "We find: the total mass of the bags.",
+  "goal": "We find: 5 bags of 2 kg = ? kg",
   "steps": [
-   "Draw a bar with 5 equal parts. Each part is 2 kg.",
-   "Count in 2s: 2, 4, 6, 8, 10.",
-   "Or find 5 × 2 = 10.",
-   "So the total mass is 10 kg."
+   "Draw a bar in 5 equal parts. Write 2 kg in each part.",
+   "The whole bar is the 5 bags together.",
+   "Count in 2s, one for each part: 2, 4, 6, 8. 1 more part.",
+   "So 5 × 2 = 10. The total mass is 10 kg."
   ],
-  "why": "The bags are equal, so 5 groups of 2 kg make 5 × 2.",
+  "why": "The bags are equal, so we count in 2s, once for each bag.",
   "say": [
    "5 bags of 2 kg.",
    "Count in 2s.",
    "The total is 10 kg."
   ],
-  "answer": "5 × 2 = 10. The total mass is 10 kg."
+  "answer": "5 × 2 = 10 kg."
  },
  "youdo-3": {
   "goal": "We find: the total mass of the rice and dates.",
@@ -318,5 +307,71 @@
    "5 in each group."
   ],
   "answer": "5 in each group."
+ },
+ "wedo-2": {
+  "goal": "We find: 30 g ÷ 5 = ? g",
+  "steps": [
+   "Draw a bar for 30 g. Split it into 5 equal parts.",
+   "1 part is 30 g ÷ 5.",
+   "5 × ? = 30. Count in 5s to 30. Count the jumps.",
+   "So there are 6 jumps. Each part is 6 g."
+  ],
+  "why": "The cube is cut into 5 equal parts, so we share 30 g into 5.",
+  "say": [
+   "5 equal parts.",
+   "Count in 5s to 30.",
+   "Each part is 6 g."
+  ],
+  "answer": "30 ÷ 5 = 6 g."
+ },
+ "youdo-6": {
+  "goal": "We find: the oranges, then the total mass of the 2 bags.",
+  "steps": [
+   "Step 1: draw a bar for 8 kg. Under it, draw a bar 3 kg shorter.",
+   "Step 1: the oranges are 8 kg − 3 kg = 5 kg.",
+   "Step 2: draw a bar in 2 parts: 5 kg and 8 kg.",
+   "Step 2: make 10: 8 + 2 = 10. 3 are left.",
+   "So 10 + 3 = 13. The oranges are 5 kg. The total is 13 kg."
+  ],
+  "why": "Lighter means take away, so we find the oranges first. Then the 2 bags together are the total.",
+  "say": [
+   "First find the oranges.",
+   "8 − 3 = 5.",
+   "Then add both bags.",
+   "The total is 13 kg."
+  ],
+  "answer": "Oranges: 8 − 3 = 5 kg. Total: 5 + 8 = 13 kg."
+ },
+ "youdo-4": {
+  "goal": "We find: 12 kg + 5 kg = ? kg",
+  "steps": [
+   "Draw a bar for 12 kg. Under it, draw a bar 5 kg longer.",
+   "Heavier means add: 12 kg + 5 kg.",
+   "Ones: 2 + 5 = 7. The ten stays.",
+   "So 12 kg + 5 kg = 17 kg. Circle b) 17 kg."
+  ],
+  "why": "The second bag is 5 kg heavier, so it is 12 kg and 5 kg more.",
+  "say": [
+   "Heavier means add.",
+   "2 and 5 make 7.",
+   "Circle 17 kg."
+  ],
+  "answer": "b) 17 kg (12 + 5 = 17)."
+ },
+ "youdo-5": {
+  "goal": "We find: 40 g ÷ 4 = ? g",
+  "steps": [
+   "Draw a bar for 40 g. Split it into 4 equal parts.",
+   "1 part is 40 g ÷ 4.",
+   "Think in tens: 4 tens shared into 4 parts. 1 ten in each part.",
+   "So each part is 10 g."
+  ],
+  "why": "The bar is cut into 4 equal parts, so we share 40 g into 4.",
+  "say": [
+   "4 equal parts.",
+   "1 ten in each part.",
+   "Each part is 10 g."
+  ],
+  "answer": "40 ÷ 4 = 10 g."
  }
 }

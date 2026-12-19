@@ -96,36 +96,34 @@
   "answer": "9 × 7 = 63."
  },
  "youdo-0": {
-  "goal": "We find: how much rice is left, in g.",
+  "goal": "We find: 3 kg − 500 g = ? g",
   "steps": [
-   "Change 3 kg to g: 1 kg is 1,000 g. 3 kg = 3,000 g.",
-   "Draw a bar model. The whole is 3,000 g. One part is 500 g.",
-   "Take away: 3,000 − 500 = 2,500.",
-   "So 2,500 g of rice is left."
+   "Change 3 kg to g: 1 kg is 1,000 g. 3 kg is 3,000 g.",
+   "Draw a bar for 3,000 g. Mark off the 500 g Ali uses.",
+   "Think in hundreds: 30 − 5 = 25.",
+   "So 3,000 g − 500 g = 2,500 g. 2,500 g of rice is left."
   ],
-  "why": "We change to the same unit before we subtract.",
+  "why": "We change 3 kg to g so both masses are in the same unit. Then we take away.",
   "say": [
-   "Same unit first.",
-   "3 kg = 3,000 g.",
-   "3,000 − 500 = 2,500.",
+   "3 kg is 3,000 g.",
+   "30 hundreds take away 5.",
    "2,500 g is left."
   ],
   "answer": "3 kg = 3,000 g. 3,000 − 500 = 2,500 g."
  },
  "youdo-2": {
-  "goal": "We find: how far Sara swims, in m.",
+  "goal": "We find: 8 × 25 m = ? m",
   "steps": [
-   "Draw a bar with 8 equal parts. Each part is 25 m.",
-   "Find 8 × 25.",
-   "4 × 25 = 100.",
-   "Double it: 100 + 100 = 200.",
-   "So Sara swims 8 × 25 = 200 m."
+   "Draw a bar in 8 equal parts. Write 25 m in each part.",
+   "8 × 20 = 160.",
+   "8 × 5 = 40.",
+   "So 160 + 40 = 200. Sara swims 200 m."
   ],
-  "why": "Each length is the same, so we multiply.",
+  "why": "Each length is 25 m. 8 lengths are 8 × 25 m.",
   "say": [
-   "8 equal parts of 25 m.",
-   "4 × 25 = 100.",
-   "8 × 25 = 200 m."
+   "8 lengths of 25 m.",
+   "Multiply each part by 8.",
+   "Sara swims 200 m."
   ],
   "answer": "8 × 25 = 200 m."
  },
@@ -147,5 +145,167 @@
    "3,265 + 1,948 = 5,213."
   ],
   "answer": "3,265 + 1,948 = 5,213."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 400 m = ? m, in m and in km",
+  "steps": [
+   "Draw a bar in 3 equal parts. Write 400 m in each part.",
+   "Think in hundreds: 3 × 4 = 12.",
+   "Write it in km: 1,000 m is 1 km.",
+   "So 3 × 400 m = 1,200 m = 1.2 km. Jassim runs 1,200 m."
+  ],
+  "why": "Each lap is 400 m. 3 laps are 3 × 400 m. 1,000 m make 1 km.",
+  "say": [
+   "3 laps of 400 m.",
+   "12 hundreds.",
+   "1,000 m is 1 km.",
+   "It is 1,200 m, 1.2 km."
+  ],
+  "answer": "3 × 400 = 1,200 m = 1.2 km."
+ },
+ "ido-1": {
+  "goal": "We find: 4 × 426 g = ? g = ? kg",
+  "steps": [
+   "Draw a bar in 4 equal parts. Write 426 g in each part.",
+   "4 × 400 = 1,600.",
+   "4 × 20 = 80. 4 × 6 = 24.",
+   "Write it in kg: 1,000 g is 1 kg.",
+   "So 1,600 + 80 + 24 = 1,704. 4 × 426 g = 1,704 g = 1.704 kg."
+  ],
+  "why": "4 parcels of 426 g is 4 × 426 g. 1,000 g make 1 kg.",
+  "say": [
+   "Multiply each part by 4.",
+   "Add the parts.",
+   "1,000 g is 1 kg.",
+   "It is 1.704 kg."
+  ],
+  "answer": "1,704 g = 1.704 kg."
+ },
+ "wedo-0": {
+  "goal": "We find: how much juice is in each glass.",
+  "steps": [
+   "Change 2 L to mL: 1 L is 1,000 mL. 2 L is 2,000 mL.",
+   "Step 1: draw a bar for 2,000 mL. Mark off the 200 mL Mo drinks.",
+   "Step 1: 2,000 − 200 = 1,800 mL is left.",
+   "Step 2: draw a bar for 1,800 mL. Split it into 6 equal parts.",
+   "Step 2: think in hundreds: 18 ÷ 6 = 3.",
+   "So 1,800 mL ÷ 6 = 300 mL. There is 300 mL in each glass."
+  ],
+  "why": "Mo drinks some first, so we take away. Then the rest is shared into 6 equal parts.",
+  "say": [
+   "2 L is 2,000 mL.",
+   "Take away 200.",
+   "Share 1,800 into 6.",
+   "300 mL in each glass."
+  ],
+  "answer": "2,000 − 200 = 1,800 mL. 1,800 ÷ 6 = 300 mL."
+ },
+ "wedo-1": {
+  "goal": "We find: how much water is left.",
+  "steps": [
+   "Change 1 L to mL: 1 L is 1,000 mL.",
+   "Change 0.5 L to mL: 1 L is 1,000 mL. 0.5 L is 500 mL.",
+   "Step 1: draw a bar for 1,000 mL. Mark off the 250 mL Sara pours out.",
+   "Step 1: 1,000 − 250 = 750 mL.",
+   "Step 2: mark off the 500 mL Sara pours out next. Take it from 750 mL.",
+   "So 750 − 500 = 250. 250 mL is left."
+  ],
+  "why": "Sara pours out water 2 times, so we take away 2 times. We work in mL.",
+  "say": [
+   "0.5 L is 500 mL.",
+   "Take away 250.",
+   "Then take away 500.",
+   "250 mL is left."
+  ],
+  "answer": "0.5 L = 500 mL. 1,000 − 250 − 500 = 250 mL."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 × 1.5 L = ? mL",
+  "steps": [
+   "Change 1.5 L to mL: 1 L is 1,000 mL. 1.5 L is 1,500 mL.",
+   "Draw a bar in 3 equal parts. Write 1,500 mL in each part.",
+   "3 × 1,000 = 3,000.",
+   "3 × 500 = 1,500.",
+   "So 3,000 + 1,500 = 4,500. 3 jugs hold 4,500 mL."
+  ],
+  "why": "We change 1.5 L to mL. 3 jugs are 3 × 1,500 mL.",
+  "say": [
+   "1.5 L is 1,500 mL.",
+   "Multiply each part by 3.",
+   "It is 4,500 mL."
+  ],
+  "answer": "1.5 L = 1,500 mL. 3 × 1,500 = 4,500 mL."
+ },
+ "youdo-3": {
+  "goal": "We find: 12 × 350 g = ? g = ? kg",
+  "steps": [
+   "Draw a bar in 12 equal parts. Write 350 g in each part.",
+   "10 × 350 = 3,500.",
+   "2 × 350 = 700.",
+   "Write it in kg: 1,000 g is 1 kg.",
+   "So 3,500 + 700 = 4,200. 12 × 350 g = 4,200 g = 4.2 kg."
+  ],
+  "why": "The box holds 12 bags of 350 g, so we find 12 × 350 g. 1,000 g make 1 kg.",
+  "say": [
+   "10 bags, then 2 bags.",
+   "Add the parts.",
+   "1,000 g is 1 kg.",
+   "It is 4.2 kg."
+  ],
+  "answer": "12 × 350 = 4,200 g = 4.2 kg."
+ },
+ "exit-0": {
+  "goal": "We find: 3 × 440 g = ? g = ? kg",
+  "steps": [
+   "Draw a bar in 3 equal parts. Write 440 g in each part.",
+   "3 × 400 = 1,200.",
+   "3 × 40 = 120.",
+   "Write it in kg: 1,000 g is 1 kg.",
+   "So 1,200 + 120 = 1,320. 3 × 440 g = 1,320 g = 1.32 kg."
+  ],
+  "why": "3 parcels of 440 g is 3 × 440 g. 1,000 g make 1 kg.",
+  "say": [
+   "Multiply each part by 3.",
+   "Add the parts.",
+   "1,000 g is 1 kg.",
+   "It is 1.32 kg."
+  ],
+  "answer": "3 × 440 = 1,320 g = 1.32 kg.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+ },
+ "exit-1": {
+  "goal": "We find: 296 cm − 1.75 m = ? cm",
+  "steps": [
+   "Change 1.75 m to cm: 1 m is 100 cm. 1.75 m is 175 cm.",
+   "Draw a bar for 296 cm. Mark off the 175 cm Ali cuts off.",
+   "Hundreds: 200 − 100 = 100.",
+   "Tens: 90 − 70 = 20. Ones: 6 − 5 = 1.",
+   "So 100 + 20 + 1 = 121. 121 cm is left."
+  ],
+  "why": "We change 1.75 m to cm so both lengths are in the same unit. Then we take away.",
+  "say": [
+   "1.75 m is 175 cm.",
+   "Take away each place.",
+   "121 cm is left."
+  ],
+  "answer": "1.75 m = 175 cm. 296 − 175 = 121 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+ },
+ "youdo-5": {
+  "goal": "We find: 1.2 kg + 800 g = ? kg",
+  "steps": [
+   "Change 1.2 kg to g: 1 kg is 1,000 g. 1.2 kg is 1,200 g.",
+   "Draw a bar in 2 parts: 1,200 g and 800 g.",
+   "Hundreds: 200 + 800 = 1,000. Add the other 1,000.",
+   "Write it in kg: 1,000 g is 1 kg. Find it in the list.",
+   "So 1,200 g + 800 g = 2,000 g = 2 kg. Circle a) 2 kg."
+  ],
+  "why": "We change 1.2 kg to g so both masses are in the same unit. Then 1,000 g make 1 kg.",
+  "say": [
+   "1.2 kg is 1,200 g.",
+   "Add 800 g.",
+   "Circle 2 kg."
+  ],
+  "answer": "a) 2 kg (1,200 g + 800 g = 2,000 g)."
  }
 }

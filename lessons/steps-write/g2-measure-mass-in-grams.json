@@ -222,38 +222,53 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: how many grams of dates are left.",
+  "goal": "We find: 164 g − 96 g = ? g",
   "steps": [
-   "Draw a bar model. The whole is 164 g. One part is 96 g.",
-   "Ones: 4 − 6? Exchange 1 ten for 10 ones: 14 − 6 = 8.",
-   "Tens: 5 − 9? Exchange 1 hundred for 10 tens: 15 − 9 = 6.",
-   "Hundreds: 0 are left.",
-   "So 164 g − 96 g = 68 g are left."
+   "Draw a bar for 164 g. Mark off the 96 g Noor eats.",
+   "The other part is what is left. Count up from 96.",
+   "96 to 100 is 4. 100 to 164 is 64.",
+   "So 4 + 64 = 68. 68 g are left."
   ],
-  "why": "She eats some, so we subtract; a column with too few needs an exchange.",
+  "why": "Noor eats some dates, so we take away. 96 is close to 100, so we count up from 96.",
   "say": [
-   "She eats some: subtract.",
-   "Exchange 1 ten, then 1 hundred.",
-   "164 − 96 = 68 g."
+   "Eats means take away.",
+   "Count up from 96.",
+   "68 g are left."
   ],
-  "answer": "68 g."
+  "answer": "164 − 96 = 68 g."
  },
  "youdo-7": {
-  "goal": "We find: how much rice Sara has left.",
+  "goal": "We find: how much rice is left.",
   "steps": [
-   "Draw a bar model. First put 250 g and 140 g together.",
-   "250 + 140 = 390 g.",
-   "Then take away 90 g from the total.",
-   "390 − 90 = 300 g.",
-   "So 300 g of rice is left."
+   "Step 1: draw a bar in 2 parts: 250 g and 140 g.",
+   "Step 1: 250 + 100 = 350. 350 + 40 = 390 g.",
+   "Step 2: draw a bar for 390 g. Mark off the 90 g Sara uses.",
+   "Step 2: take away the 90 g from 390 g.",
+   "So 390 − 90 = 300. 300 g of rice is left."
   ],
-  "why": "She buys more, so we add; she uses some, so then we take away.",
+  "why": "Sara buys more, so we add first. Then Sara uses some, so we take away.",
   "say": [
-   "Buy more: add.",
-   "250 + 140 = 390 g.",
-   "Use some: subtract.",
-   "390 − 90 = 300 g."
+   "First add: 390 g.",
+   "Then take away 90.",
+   "300 g is left."
   ],
-  "answer": "250 + 140 = 390 g; 390 − 90 = 300 g. 300 g is left."
+  "answer": "250 + 140 = 390 g; 390 − 90 = 300 g."
+ },
+ "youdo-6": {
+  "goal": "We find: 100 g + 50 g = ? g, then ? g ÷ 3 = ? g",
+  "steps": [
+   "Step 1: draw a bar in 2 parts: 100 g and 50 g.",
+   "Step 1: 100 + 50 = 150 g. That is the 3 boxes.",
+   "Step 2: draw a bar for 150 g. Split it into 3 equal parts.",
+   "Step 2: think in tens: 15 tens ÷ 3. 3 × 5 = 15.",
+   "So 150 g ÷ 3 = 50 g. 1 box is 50 g."
+  ],
+  "why": "The 3 boxes balance the weights, so they have the same total. Then we share into 3 equal parts.",
+  "say": [
+   "The boxes balance 150 g.",
+   "Share 150 into 3.",
+   "1 box is 50 g."
+  ],
+  "answer": "150 g; 150 ÷ 3 = 50 g."
  }
 }

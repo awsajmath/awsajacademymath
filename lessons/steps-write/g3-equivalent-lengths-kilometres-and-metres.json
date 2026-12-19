@@ -183,19 +183,21 @@
   "answer": "1 km 600 m = 1,600 m."
  },
  "wedo-3": {
-  "goal": "We find: 1 part of 1 km split into 4.",
+  "goal": "We find: 1 km ÷ 4 = ? m",
   "steps": [
-   "1 km = 1,000 m.",
-   "Split 1,000 m into 4 equal parts.",
-   "So 1 part is 1,000 ÷ 4 = 250 m."
+   "Change 1 km to m: 1 km is 1,000 m.",
+   "Draw a bar for 1,000 m. Split it into 4 equal parts.",
+   "Think in hundreds: 10 hundreds ÷ 4 is 2 hundreds each. 2 hundreds are left.",
+   "2 hundreds is 20 tens. 20 tens ÷ 4 is 5 tens each.",
+   "So 1 part is 2 hundreds and 5 tens. 1,000 m ÷ 4 = 250 m."
   ],
-  "why": "4 equal parts of 250 m make 1,000 m.",
+  "why": "We change 1 km to m. Then we share 1,000 m into 4 equal parts.",
   "say": [
-   "1 km = 1,000 m.",
-   "4 equal parts.",
+   "1 km is 1,000 m.",
+   "Share into 4 equal parts.",
    "1 part is 250 m."
   ],
-  "answer": "1 part is 1,000 ÷ 4 = 250 m."
+  "answer": "1,000 ÷ 4 = 250 m."
  },
  "youdo-3": {
   "goal": "We decide: True or False for each.",
@@ -214,19 +216,21 @@
   "answer": "Circle False, True, True."
  },
  "youdo-6": {
-  "goal": "We find: how much farther Noor runs.",
+  "goal": "We find: 1 km 200 m = ? m, then how much farther Noor runs.",
   "steps": [
-   "1 km = 1,000 m, so 1 km 200 m = 1,200 m.",
-   "Subtract: 1,200 − 900.",
-   "So 1 km 200 m = 1,200 m. Noor runs 300 m farther."
+   "How many m is 1 km 200 m? 1 km is 1,000 m.",
+   "1,000 + 200 = 1,200 m.",
+   "Draw a bar for 1,200 m. Draw a bar for 900 m under it, lined up at the left.",
+   "The extra part is the difference. Count up from 900: 100 to 1,000, 200 to 1,200.",
+   "So 100 + 200 = 300. 1 km 200 m = 1,200 m. Noor runs 300 m farther."
   ],
-  "why": "1,200 − 900 = 300. Check: 900 + 300 = 1,200.",
+  "why": "We change to m so both runs are in the same unit. Then we find the extra part.",
   "say": [
-   "Change to meters.",
-   "1,200 − 900.",
-   "300 m farther."
+   "1 km 200 m is 1,200 m.",
+   "Count up from 900.",
+   "Noor runs 300 m farther."
   ],
-  "answer": "1 km 200 m = 1,200 m. Noor runs 300 m farther."
+  "answer": "1,200 m; 300 m."
  },
  "youdo-4": {
   "goal": "We find: the length equal to 5,300 m.",

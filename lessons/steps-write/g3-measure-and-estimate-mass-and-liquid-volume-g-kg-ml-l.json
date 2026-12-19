@@ -196,20 +196,20 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
-  "goal": "We find: the total mass of the 2 bags.",
+  "goal": "We find: 5 kg + 3 kg = ? kg",
   "steps": [
-   "Draw a bar model. The parts are 5 kg and 3 kg.",
-   "The whole is the total.",
-   "Both are in kg, so we add: 5 + 3 = 8.",
+   "Draw a bar in 2 parts: 5 kg and 3 kg.",
+   "The whole bar is the total. Add the parts.",
+   "Start at 5. Count on 3: 6, 7, then 1 more.",
    "So 5 kg + 3 kg = 8 kg."
   ],
-  "why": "Both masses are in kg, so we can add them.",
+  "why": "Both bags are in kg, so we add them.",
   "say": [
    "Both are in kg.",
-   "5 + 3 = 8.",
+   "Start at 5.",
    "The total is 8 kg."
   ],
-  "answer": "5 + 3 = 8. The total mass is 8 kg."
+  "answer": "5 + 3 = 8 kg."
  },
  "youdo-5": {
   "goal": "We find: how much juice is left.",
@@ -232,20 +232,20 @@
  "youdo-6": {
   "goal": "We find: how much flour is left.",
   "steps": [
-   "Draw a bar with 4 equal parts. Each part is 2 kg.",
-   "Count in 2s: 2, 4, 6, 8. Or find 4 × 2 = 8.",
-   "The total is 8 kg.",
-   "Then take away 3 kg: 8 − 3 = 5.",
-   "So 5 kg of flour is left."
+   "Step 1: draw a bar in 4 equal parts. Write 2 kg in each part.",
+   "Step 1: 4 × 2 = 8 kg.",
+   "Step 2: draw a bar for 8 kg. Mark off the 3 kg Sara uses.",
+   "Step 2: count back 3 from 8: 7, 6, then 1 more.",
+   "So 8 − 3 = 5. 5 kg of flour is left."
   ],
-  "why": "Equal bags make a total, then using some leaves less.",
+  "why": "We find all the flour first: 4 bags of 2 kg. Then Sara uses some, so we take away.",
   "say": [
-   "Equal bags: I multiply.",
-   "4 × 2 = 8.",
-   "Uses some: I take away.",
-   "8 − 3 = 5 kg."
+   "4 bags of 2 kg.",
+   "That is 8 kg.",
+   "Take away 3 kg.",
+   "5 kg is left."
   ],
-  "answer": "4 × 2 = 8 kg. 8 − 3 = 5 kg. 5 kg of flour is left."
+  "answer": "4 × 2 = 8 kg. 8 − 3 = 5 kg."
  },
  "warm-0": {
   "goal": "We find: 36 + 45 = ?",
@@ -263,5 +263,21 @@
    "36 + 45 = 81."
   ],
   "answer": "36 + 45 = 81."
+ },
+ "youdo-7": {
+  "goal": "We find: 20 L ÷ 4 = ? L",
+  "steps": [
+   "Draw a bar for 20 L. Split it into 4 equal parts.",
+   "1 part is 20 L ÷ 4.",
+   "4 × ? = 20. Count in 4s to 20: 4, 8, 12, 16, 20.",
+   "So there are 5 jumps. 20 ÷ 4 = 5. Each bucket has 5 L."
+  ],
+  "why": "Shared equally into 4 buckets means 4 equal parts.",
+  "say": [
+   "4 equal parts.",
+   "Count in 4s to 20.",
+   "Each bucket has 5 L."
+  ],
+  "answer": "20 ÷ 4 = 5 L."
  }
 }

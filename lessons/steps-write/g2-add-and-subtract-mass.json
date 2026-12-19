@@ -81,38 +81,36 @@
  "exit-0": {
   "goal": "We find: 2 kg 300 g + 1 kg 500 g = ? kg ? g",
   "steps": [
-   "Write the amounts in a chart: kg and g.",
-   "Grams: 300 + 500 = 800 g.",
-   "Kilograms: 2 + 1 = 3 kg.",
+   "Draw a bar in 2 parts: 2 kg 300 g and 1 kg 500 g.",
+   "Add the kg: 2 + 1 = 3 kg.",
+   "Add the g: 300 + 500 = 800 g.",
    "So the total mass is 3 kg 800 g."
   ],
-  "why": "Kilograms and grams are different sizes, so we add each unit on its own.",
+  "why": "We add kg to kg and g to g.",
   "say": [
-   "g with g.",
-   "300 + 500 = 800 g.",
-   "kg with kg.",
-   "2 + 1 = 3 kg."
+   "Add the kg.",
+   "Then add the g.",
+   "It is 3 kg 800 g."
   ],
   "answer": "3 kg 800 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "exit-1": {
-  "goal": "We find: the difference between 200 g and 500 g.",
+  "goal": "We find: 500 g − 200 g = ? g",
   "steps": [
-   "Draw 2 bars from the same start: 500 g and 200 g.",
-   "The extra part of the longer bar is the difference.",
+   "Draw a bar for 500 g. Draw a bar for 200 g under it, lined up at the left.",
+   "The extra part of the 500 g bar is the difference.",
    "Think in hundreds: 5 − 2 = 3.",
-   "3 hundreds is 300.",
    "So the difference is 300 g."
   ],
-  "why": "The difference is the gap between the 2 bars: 5 hundreds − 2 hundreds = 3 hundreds.",
+  "why": "The difference is the extra part. We take the smaller from the bigger.",
   "say": [
-   "The difference is the gap.",
-   "5 − 2 = 3.",
-   "500 − 200 = 300 g."
+   "Line up the bars.",
+   "5 hundreds take away 2.",
+   "The difference is 300 g."
   ],
-  "answer": "300 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "500 − 200 = 300 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
  },
  "ido-2": {
   "goal": "We find: the mass of the juice.",
@@ -134,17 +132,16 @@
  "wedo-1": {
   "goal": "We find: 2 kg 900 g − 1 kg 300 g = ? kg ? g",
   "steps": [
-   "Write the amounts in a chart: kg and g.",
-   "Grams: 900 − 300 = 600 g.",
-   "Kilograms: 2 − 1 = 1 kg.",
+   "Draw a bar for 2 kg 900 g. Draw a bar for 1 kg 300 g under it, lined up at the left.",
+   "Subtract the kg: 2 − 1 = 1 kg.",
+   "Subtract the g: 900 − 300 = 600 g.",
    "So the difference is 1 kg 600 g."
   ],
-  "why": "We take away grams from grams and kilograms from kilograms.",
+  "why": "The difference is the extra part. We take kg from kg and g from g.",
   "say": [
-   "g from g.",
-   "900 − 300 = 600 g.",
-   "kg from kg.",
-   "2 − 1 = 1 kg."
+   "Take away the kg.",
+   "Then take away the g.",
+   "It is 1 kg 600 g."
   ],
   "answer": "1 kg 600 g."
  },
@@ -186,35 +183,67 @@
  "youdo-3": {
   "goal": "We find: 1 kg 250 g + 5 kg 300 g = ? kg ? g",
   "steps": [
-   "Write the amounts in a chart: kg and g.",
-   "Grams: 250 + 300 = 550 g.",
-   "Kilograms: 1 + 5 = 6 kg.",
-   "So the total is 6 kg 550 g."
+   "Draw a bar in 2 parts: 1 kg 250 g and 5 kg 300 g.",
+   "Add the kg: 1 + 5 = 6 kg.",
+   "Add the g: 250 + 300 = 550 g.",
+   "So 1 kg 250 g + 5 kg 300 g = 6 kg 550 g."
   ],
-  "why": "Kilograms and grams are different sizes, so we add each unit on its own.",
+  "why": "We add kg to kg and g to g.",
   "say": [
-   "g with g.",
-   "250 + 300 = 550 g.",
-   "kg with kg.",
-   "1 + 5 = 6 kg."
+   "Add the kg.",
+   "Then add the g.",
+   "It is 6 kg 550 g."
   ],
   "answer": "6 kg 550 g."
  },
  "youdo-4": {
   "goal": "We find: 15 kg 960 g − 11 kg 260 g = ? kg ? g",
   "steps": [
-   "Write the amounts in a chart: kg and g.",
-   "Grams: 960 − 260 = 700 g.",
-   "Kilograms: 15 − 11 = 4 kg.",
-   "So 4 kg 700 g is left."
+   "Draw a bar for 15 kg 960 g. Mark off the 11 kg 260 g taken away.",
+   "Subtract the kg: 15 − 11 = 4 kg.",
+   "Subtract the g: 960 − 260 = 700 g.",
+   "So 15 kg 960 g − 11 kg 260 g = 4 kg 700 g."
   ],
-  "why": "We take away grams from grams and kilograms from kilograms.",
+  "why": "We take kg from kg and g from g.",
   "say": [
-   "g from g.",
-   "960 − 260 = 700 g.",
-   "kg from kg.",
-   "15 − 11 = 4 kg."
+   "Take away the kg.",
+   "Then take away the g.",
+   "It is 4 kg 700 g."
   ],
   "answer": "4 kg 700 g."
+ },
+ "youdo-6": {
+  "goal": "We find: the mass Huda carries now.",
+  "steps": [
+   "Step 1: draw a bar in 2 parts: 2 kg 400 g and 1 kg 300 g.",
+   "Step 1: add the kg: 2 + 1 = 3 kg.",
+   "Step 1: add the g: 400 + 300 = 700 g.",
+   "Step 2: take away the 500 g of apples from the g: 700 − 500.",
+   "So 3 kg 700 g − 500 g = 3 kg 200 g. Huda carries 3 kg 200 g now."
+  ],
+  "why": "Huda carries both boxes, so we add first. Then some apples come out, so we take away from the g.",
+  "say": [
+   "First add both boxes.",
+   "Then take away 500 g.",
+   "It is 3 kg 200 g."
+  ],
+  "answer": "3 kg 200 g."
+ },
+ "youdo-5": {
+  "goal": "We find: 3 kg 200 g + 1 kg 600 g = ? kg ? g",
+  "steps": [
+   "Draw a bar in 2 parts: 3 kg 200 g and 1 kg 600 g.",
+   "Add the kg: 3 + 1 = 4 kg.",
+   "Add the g: 200 + 600 = 800 g.",
+   "Write the kg and the g together. Find it in the list.",
+   "So the total mass is 4 kg 800 g. Circle 4 kg 800 g."
+  ],
+  "why": "We add kg to kg and g to g.",
+  "say": [
+   "Add the kg.",
+   "Then add the g.",
+   "Circle 4 kg 800 g."
+  ],
+  "answer": "4 kg 800 g."
  }
 }

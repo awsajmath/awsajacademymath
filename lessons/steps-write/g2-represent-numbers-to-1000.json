@@ -362,21 +362,18 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: how much longer the pencil is.",
+  "goal": "We find: 14 cm − 9 cm = ? cm",
   "steps": [
-   "Draw 2 bars from the same start: 14 cm and 9 cm.",
-   "The extra part of the longer bar is the difference.",
-   "Count up from 9 to 10: 1. Then 10 to 14: 4.",
-   "1 + 4 = 5.",
-   "So 14 cm − 9 cm = 5 cm."
+   "Start at 9 cm, the shorter length.",
+   "Count up to 10: 1. Then 10 to 14: 4.",
+   "So 1 + 4 = 5. The pencil is 5 cm longer."
   ],
-  "why": "How much longer is the gap between the bars, so we find the difference.",
+  "why": "How much longer is the gap from 9 to 14, so we count up.",
   "say": [
-   "How much longer?",
-   "Find the gap.",
-   "14 − 9 = 5.",
-   "It is 5 cm longer."
+   "Start at 9.",
+   "Count up to 14.",
+   "5 cm longer."
   ],
-  "answer": "14 cm − 9 cm = 5 cm. The pencil is 5 cm longer."
+  "answer": "14 − 9 = 5 cm."
  }
 }

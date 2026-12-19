@@ -264,5 +264,22 @@
    "50 + 3 = 53."
   ],
   "answer": "46 + 7 = 53."
+ },
+ "youdo-7": {
+  "goal": "We find: 5 cm 4 mm − 5 mm = ? cm ? mm",
+  "steps": [
+   "Change 5 cm 4 mm to mm: 5 cm is 50 mm. 50 + 4 = 54 mm.",
+   "Draw a bar for 54 mm. Under it, draw a bar 5 mm shorter.",
+   "Take 5 from 54: take 4 to get to 50, then 1 more.",
+   "Write it in cm and mm: 10 mm is 1 cm.",
+   "So 54 mm − 5 mm = 49 mm. Omar's line is 4 cm and 9 mm."
+  ],
+  "why": "Shorter means take away. We work in mm, then write the answer in cm and mm.",
+  "say": [
+   "Sara's line is 54 mm.",
+   "Take away 5 mm.",
+   "Omar's is 4 cm 9 mm."
+  ],
+  "answer": "4 cm and 9 mm (49 mm)."
  }
 }

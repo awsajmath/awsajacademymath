@@ -212,88 +212,82 @@
  "ido-1": {
   "goal": "We find: 40 mL − 25 mL = ? mL",
   "steps": [
-   "Draw 2 bars from the same start: 40 mL and 25 mL.",
-   "The extra part of the longer bar is the difference.",
-   "Count up from 25 to 30: 5.",
-   "Count up from 30 to 40: 10.",
-   "5 + 10 = 15.",
-   "So 40 mL − 25 mL = 15 mL."
+   "Draw a bar for 40 mL. Draw a bar for 25 mL under it, lined up at the left.",
+   "The extra part of the 40 mL bar is the difference.",
+   "Count up from 25 to 30: 5. Then 30 to 40: 10.",
+   "So 5 + 10 = 15. A has 15 mL more."
   ],
-  "why": "How much more is the gap between the 2 bars, so we count up.",
+  "why": "How much more is the extra part, so we count up from the smaller amount.",
   "say": [
-   "How much more means the gap.",
-   "25 to 30 is 5.",
-   "30 to 40 is 10.",
-   "40 − 25 = 15 mL."
+   "Line up the bars.",
+   "Count up from 25.",
+   "A has 15 mL more."
   ],
   "answer": "40 mL − 25 mL = 15 mL."
  },
  "wedo-0": {
   "goal": "We find: 60 mL + 30 mL = ? mL",
   "steps": [
-   "Draw a bar model. The parts are 60 mL and 30 mL.",
-   "The whole is the total.",
-   "Think in tens: 6 tens and 3 tens.",
-   "6 + 3 = 9. 9 tens is 90.",
+   "Draw a bar in 2 parts: 60 mL and 30 mL.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 6 + 3 = 9.",
    "So 60 mL + 30 mL = 90 mL."
   ],
-  "why": "6 + 3 = 9, so 6 tens + 3 tens = 9 tens.",
+  "why": "We put the 2 amounts together, so we add the parts.",
   "say": [
    "Total means add.",
-   "6 + 3 = 9.",
-   "60 + 30 = 90 mL."
+   "6 tens and 3 tens.",
+   "It is 90 mL."
   ],
   "answer": "60 mL + 30 mL = 90 mL."
  },
  "wedo-2": {
-  "goal": "We find: how much water Rashid has left.",
+  "goal": "We find: how much is left.",
   "steps": [
-   "Draw a bar model. First put 70 mL and 15 mL together.",
-   "70 + 15 = 85 mL.",
-   "Then take away 50 mL from the total.",
-   "85 − 50 = 35 mL.",
-   "So 35 mL is left."
+   "Step 1: draw a bar in 2 parts: 70 mL and 15 mL.",
+   "Step 1: 70 + 15 = 85 mL.",
+   "Step 2: draw a bar for 85 mL. Mark off the 50 mL Rashid drinks.",
+   "Step 2: tens: 80 − 50 = 30. The 5 ones stay.",
+   "So 30 + 5 = 35. 85 mL − 50 mL = 35 mL is left."
   ],
-  "why": "He adds, so we add first; he drinks, so then we take away.",
+  "why": "Rashid adds juice, so we add first. Then Rashid drinks, so we take away.",
   "say": [
    "First add.",
-   "70 + 15 = 85 mL.",
-   "Then take away.",
-   "85 − 50 = 35 mL."
+   "70 + 15 = 85.",
+   "Then take away 50.",
+   "35 mL is left."
   ],
-  "answer": "70 + 15 = 85 mL; 85 − 50 = 35 mL. 35 mL is left."
+  "answer": "70 + 15 = 85 mL; 85 − 50 = 35 mL."
  },
  "youdo-0": {
   "goal": "We find: 30 mL + 50 mL = ? mL",
   "steps": [
-   "Draw a bar model. The parts are 30 mL and 50 mL.",
-   "The whole is the total.",
-   "Think in tens: 3 tens and 5 tens.",
-   "3 + 5 = 8. 8 tens is 80.",
+   "Draw a bar in 2 parts: 30 mL and 50 mL.",
+   "The whole bar is the total. Add the parts.",
+   "Think in tens: 3 + 5 = 8.",
    "So 30 mL + 50 mL = 80 mL."
   ],
-  "why": "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.",
+  "why": "We put the 2 amounts together, so we add the parts.",
   "say": [
    "Total means add.",
-   "3 + 5 = 8.",
-   "30 + 50 = 80 mL."
+   "3 tens and 5 tens.",
+   "It is 80 mL."
   ],
   "answer": "30 mL + 50 mL = 80 mL."
  },
  "youdo-1": {
   "goal": "We find: 70 mL − 20 mL = ? mL",
   "steps": [
-   "Draw 2 bars from the same start: 70 mL and 20 mL.",
-   "The extra part of the longer bar is the difference.",
-   "Think in tens: 7 tens and 2 tens.",
-   "7 − 2 = 5. 5 tens is 50.",
-   "So 70 mL − 20 mL = 50 mL."
+   "Draw a bar for 70 mL. Draw a bar for 20 mL under it, lined up at the left.",
+   "The extra part of the 70 mL bar is the difference.",
+   "Think in tens: 7 − 2 = 5.",
+   "So 70 mL − 20 mL = 50 mL. A has 50 mL more."
   ],
-  "why": "7 − 2 = 5, so 7 tens − 2 tens = 5 tens.",
+  "why": "How much more is the extra part. We take the smaller from the bigger.",
   "say": [
-   "How much more means subtract.",
-   "7 − 2 = 5.",
-   "70 − 20 = 50 mL."
+   "Line up the bars.",
+   "7 tens take away 2 tens.",
+   "A has 50 mL more."
   ],
   "answer": "70 mL − 20 mL = 50 mL."
  },
@@ -316,22 +310,37 @@
   "answer": "45 mL + 32 mL = 77 mL."
  },
  "youdo-6": {
-  "goal": "We find: how much drink Majid has left.",
+  "goal": "We find: how much is left.",
   "steps": [
-   "Draw a bar model. First put 15 mL and 68 mL together.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.",
-   "15 + 68 = 83 mL.",
-   "Then take away 34 mL from the total.",
-   "83 − 34 = 49 mL.",
-   "So 49 mL is left."
+   "Step 1: draw a bar in 2 parts: 15 mL and 68 mL.",
+   "Step 1: tens: 10 + 60 = 70. Ones: 5 + 8 = 13. 70 + 13 = 83 mL.",
+   "Step 2: draw a bar for 83 mL. Mark off the 34 mL Majid drinks.",
+   "Step 2: take away 30: 83 − 30 = 53. Then take away 4 more.",
+   "So 53 − 4 = 49. 49 mL is left."
   ],
-  "why": "He makes the drink, so we add first; he drinks some, so then we take away.",
+  "why": "Majid puts juice and water together, so we add first. Then Majid drinks, so we take away.",
   "say": [
    "First add.",
-   "15 + 68 = 83 mL.",
-   "Then take away.",
-   "83 − 34 = 49 mL."
+   "15 + 68 = 83.",
+   "Then take away 34.",
+   "49 mL is left."
   ],
-  "answer": "15 + 68 = 83 mL; 83 − 34 = 49 mL. 49 mL is left."
+  "answer": "15 + 68 = 83 mL; 83 − 34 = 49 mL."
+ },
+ "wedo-3": {
+  "goal": "We find: 30 mL ÷ 2 = ? mL",
+  "steps": [
+   "Draw a bar for 30 mL. Split it into 2 equal parts.",
+   "1 part is 30 mL ÷ 2.",
+   "Find the double that makes 30: ? + ? = 30.",
+   "So 15 + 15 = 30. Each cup has 15 mL. Circle a) 15 mL."
+  ],
+  "why": "Shared equally into 2 cups means 2 equal parts.",
+  "say": [
+   "2 equal parts.",
+   "Double 15 is 30.",
+   "Circle 15 mL."
+  ],
+  "answer": "a) 15 mL (30 ÷ 2 = 15)."
  }
 }

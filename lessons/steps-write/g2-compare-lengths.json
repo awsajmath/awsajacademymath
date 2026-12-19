@@ -312,21 +312,21 @@
   "note": "Answers vary: each student measures a real desk."
  },
  "youdo-7": {
-  "goal": "We find: how many cm longer the red ribbon is.",
+  "goal": "We find: 2 m − 145 cm = ? cm",
   "steps": [
-   "The red ribbon is 2 m. The blue ribbon is 145 cm.",
-   "1 m = 100 cm.",
-   "2 m is 2 groups of 100 cm: 200 cm.",
-   "Find the difference: 200 − 145.",
-   "Count on from 145 to 150: 5. Then 150 to 200: 50.",
-   "So the red ribbon is 55 cm longer."
+   "Change 2 m to cm: 1 m is 100 cm. 2 m is 200 cm.",
+   "Draw a bar for 200 cm. Draw a bar for 145 cm under it, lined up at the left.",
+   "The extra part of the 200 cm bar is the difference.",
+   "Count up from 145: 5 to 150, 50 to 200.",
+   "So 5 + 50 = 55. The red ribbon is 55 cm longer."
   ],
-  "why": "Use the same unit first: 200 cm − 145 cm = 55 cm.",
+  "why": "We change 2 m to cm so both lengths are in the same unit. Then we find the extra part.",
   "say": [
-   "Same unit first.",
-   "Then compare the numbers."
+   "2 m is 200 cm.",
+   "Count up from 145.",
+   "Red is 55 cm longer."
   ],
-  "answer": "The red ribbon is 55 cm longer."
+  "answer": "2 m = 200 cm. 200 − 145 = 55 cm."
  },
  "warm-2": {
   "goal": "We find: < or > for 405 and 450.",

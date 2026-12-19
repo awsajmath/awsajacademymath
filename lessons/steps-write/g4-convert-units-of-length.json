@@ -238,19 +238,21 @@
   "note": "The numbers are only in the picture; taken from the guide and key."
  },
  "youdo-6": {
-  "goal": "We find: how long the ribbon is now.",
+  "goal": "We find: 2 m = ? cm, then how long the ribbon is now.",
   "steps": [
-   "1 m = 100 cm, so 2 m = 200 cm.",
-   "Noor cuts off 45 cm: 200 − 45.",
-   "So 2 m = 200 cm. The ribbon is 155 cm."
+   "How many cm is 2 m? 1 m is 100 cm.",
+   "2 m is 2 groups of 100 cm: 200 cm.",
+   "Draw a bar for 200 cm. Mark off the 45 cm Noor cuts off.",
+   "Take away 40: 200 − 40 = 160. Then take away 5 more.",
+   "So 160 − 5 = 155. 2 m = 200 cm. The ribbon is 155 cm."
   ],
-  "why": "200 − 45 = 155. Check: 155 + 45 = 200.",
+  "why": "We change 2 m to cm so both lengths are in the same unit. Then we take away.",
   "say": [
-   "2 m = 200 cm.",
-   "Take away 45 cm.",
+   "2 m is 200 cm.",
+   "Take away 45.",
    "The ribbon is 155 cm."
   ],
-  "answer": "2 m = 200 cm. The ribbon is 155 cm."
+  "answer": "200 cm; 155 cm."
  },
  "youdo-4": {
   "goal": "We decide: True or False for each.",
