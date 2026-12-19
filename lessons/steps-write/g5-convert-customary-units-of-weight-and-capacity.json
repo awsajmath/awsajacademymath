@@ -335,35 +335,36 @@
   "answer": "48 ÷ 4 = 12."
  },
  "pre-2": {
-  "goal": "We find: 6 × 16.",
+  "goal": "We find: 6 × 16 = ?",
   "steps": [
-   "6 × 16 is the same as 16 × 6.",
-   "Write 16 with 6 under the ones.",
-   "Ones: 6 × 6 = 36. Write 6, exchange 3 tens.",
-   "Tens: 1 × 6 = 6. Add 3: 9.",
+   "Partition 16: 10 + 6.",
+   "6 × 10 = 60.",
+   "6 × 6 = 36.",
+   "Add the parts: 60 + 36.",
    "So 6 × 16 = 96."
   ],
-  "why": "Each place is multiplied by 6, and 10 of one place make 1 of the next.",
+  "why": "16 is 10 and 6. 6 groups of each make 6 groups of 16.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "6 × 16 = 96."
  },
  "warm-0": {
-  "goal": "We find: 16 × 4.",
+  "goal": "We find: 16 × 4 = ?",
   "steps": [
-   "Write 16 with 4 under the ones.",
-   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
-   "Tens: 1 × 4 = 4. Add 2: 6.",
+   "Partition 16: 10 + 6.",
+   "10 × 4 = 40.",
+   "6 × 4 = 24.",
+   "Add the parts: 40 + 24.",
    "So 16 × 4 = 64."
   ],
-  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "why": "16 is 10 and 6. 4 groups of each make 4 groups of 16.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "16 × 4 = 64."
  },

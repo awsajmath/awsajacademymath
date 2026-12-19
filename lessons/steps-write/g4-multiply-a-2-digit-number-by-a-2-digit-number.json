@@ -65,18 +65,19 @@
   "answer": "84 + 560 = 644."
  },
  "pre-1": {
-  "goal": "We find: 47 × 3 = .",
+  "goal": "We find: 47 × 3 = ?",
   "steps": [
-   "Write 47 with 3 under the ones.",
-   "Ones: 7 × 3 = 21. Write 1, exchange 2 tens.",
-   "Tens: 4 × 3 + 2 = 14. Write 14.",
+   "Partition 47: 40 + 7.",
+   "40 × 3 = 120.",
+   "7 × 3 = 21.",
+   "Add the parts: 120 + 21.",
    "So 47 × 3 = 141."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "47 is 40 and 7. 3 groups of each make 3 groups of 47.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "47 × 3 = 141."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "47 × 3 = 141."
  },

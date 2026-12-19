@@ -434,18 +434,19 @@
   "answer": "8.3 rounds to 8."
  },
  "warm-2": {
-  "goal": "We find: 34 × 6 = .",
+  "goal": "We find: 34 × 6 = ?",
   "steps": [
-   "Write 34 with 6 under the ones.",
-   "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
-   "Tens: 3 × 6 + 2 = 20. Write 20.",
+   "Partition 34: 30 + 4.",
+   "30 × 6 = 180.",
+   "4 × 6 = 24.",
+   "Add the parts: 180 + 24.",
    "So 34 × 6 = 204."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "34 is 30 and 4. 6 groups of each make 6 groups of 34.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "34 × 6 = 204."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "34 × 6 = 204."
  }

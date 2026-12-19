@@ -78,34 +78,35 @@
   "answer": "462 rounds to 500."
  },
  "exit-0": {
-  "goal": "We find: 34 × 6 = .",
+  "goal": "We find: 34 × 6 = ?",
   "steps": [
    "Partition 34: 30 + 4.",
-   "4 × 6 = 24. 30 × 6 = 180.",
-   "24 + 180 = 204.",
+   "30 × 6 = 180.",
+   "4 × 6 = 24.",
+   "Add the parts: 180 + 24.",
    "So 34 × 6 = 204."
   ],
-  "why": "Multiplying each part by 6 and adding gives the same as multiplying all of 34.",
+  "why": "34 is 30 and 4. 6 groups of each make 6 groups of 34.",
   "say": [
-   "Partition 34: 30 + 4.",
-   "Multiply each part by 6.",
-   "Add the parts: 204."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "34 × 6 = 204.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 71 × 3 = .",
+  "goal": "We find: 71 × 3 = ?",
   "steps": [
    "Write 71 with 3 under the ones.",
-   "Ones: 1 × 3 = 3. Write it on the first row.",
-   "Tens: 70 × 3 = 210. Write it on the next row.",
-   "Add the rows: 3 + 210 = 213.",
+   "Ones first: 1 × 3 = 3.",
+   "Then the tens: 70 × 3 = 210.",
+   "Add the rows: 3 + 210.",
    "So 71 × 3 = 213."
   ],
-  "why": "Each row is one part times the number, so the rows add up to the whole answer.",
+  "why": "Each row is one part times 3. The rows add up to 71 × 3.",
   "say": [
-   "Ones first, then tens.",
+   "Ones first.",
    "One row for each part.",
    "Add the rows."
   ],
@@ -113,181 +114,187 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 21 × 4 = .",
+  "goal": "We find: 21 × 4 = ?",
   "steps": [
    "Partition 21: 20 + 1.",
-   "1 × 4 = 4. 20 × 4 = 80.",
-   "4 + 80 = 84.",
+   "20 × 4 = 80.",
+   "1 × 4 = 4.",
+   "Add the parts: 80 + 4.",
    "So 21 × 4 = 84."
   ],
-  "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 21.",
+  "why": "21 is 20 and 1. 4 groups of each make 4 groups of 21.",
   "say": [
-   "Partition 21: 20 + 1.",
-   "Multiply each part by 4.",
-   "Add the parts: 84."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "21 × 4 = 84."
  },
  "ido-1": {
-  "goal": "We find: 32 × 4 = .",
+  "goal": "We find: 32 × 4 = ?",
   "steps": [
    "Write 32 with 4 under the ones.",
-   "Ones: 2 × 4 = 8. Write it on the first row.",
-   "Tens: 30 × 4 = 120. Write it on the next row.",
-   "Add the rows: 8 + 120 = 128.",
+   "Ones first: 2 × 4 = 8.",
+   "Then the tens: 30 × 4 = 120.",
+   "Add the rows: 8 + 120.",
    "So 32 × 4 = 128."
   ],
-  "why": "Each row is one part times the number, so the rows add up to the whole answer.",
+  "why": "Each row is one part times 4. The rows add up to 32 × 4.",
   "say": [
-   "Ones first, then tens.",
+   "Ones first.",
    "One row for each part.",
    "Add the rows."
   ],
   "answer": "32 × 4 = 128."
  },
  "ido-2": {
-  "goal": "We find: 24 × 4 = .",
+  "goal": "We find: 24 × 4 = ?",
   "steps": [
    "Write 24 with 4 under the ones.",
    "Ones: 4 × 4 = 16. Write 6, exchange 1 ten.",
-   "Tens: 2 × 4 + 1 = 9. Write 9.",
+   "Tens: 2 × 4 = 8. Add the 1: 9. Write 9.",
    "So 24 × 4 = 96."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "We multiply each place by 4. 10 of one place make 1 of the next.",
   "say": [
    "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "24 × 4 = 96."
+   "10 or more: exchange.",
+   "Add the small digit."
   ],
   "answer": "24 × 4 = 96."
  },
  "wedo-0": {
-  "goal": "We find: 5 × 32 = .",
+  "goal": "We find: 5 × 32 = ?",
   "steps": [
+   "5 rows of 32 is 5 × 32.",
    "Partition 32: 30 + 2.",
-   "30 × 5 = 150. 2 × 5 = 10.",
-   "150 + 10 = 160.",
+   "30 × 5 = 150.",
+   "2 × 5 = 10.",
+   "Add the parts: 150 + 10.",
    "So 5 × 32 = 160."
   ],
-  "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 32.",
+  "why": "32 is 30 and 2. 5 groups of each make 5 groups of 32.",
   "say": [
-   "Partition 32: 30 + 2.",
-   "Multiply each part by 5.",
-   "Add the parts: 160."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "5 × 32 = 160."
  },
  "wedo-1": {
-  "goal": "We find: 6 × 28 = .",
+  "goal": "We find: 6 × 28 = ?",
   "steps": [
    "Write 28 with 6 under the ones.",
-   "Ones: 8 × 6 = 48. Write it on the first row.",
-   "Tens: 20 × 6 = 120. Write it on the next row.",
-   "Add the rows: 48 + 120 = 168.",
+   "Ones first: 8 × 6 = 48.",
+   "Then the tens: 20 × 6 = 120.",
+   "Add the rows: 48 + 120.",
    "So 6 × 28 = 168."
   ],
-  "why": "Each row is one part times the number, so the rows add up to the whole answer.",
+  "why": "Each row is one part times 6. The rows add up to 28 × 6.",
   "say": [
-   "Ones first, then tens.",
+   "Ones first.",
    "One row for each part.",
    "Add the rows."
   ],
-  "answer": "8 × 6 = 48. 20 × 6 = 120. 6 × 28 = 168."
+  "answer": "6 × 28 = 168."
  },
  "wedo-3": {
   "goal": "We find: how much money 56 tickets at QR 5 make.",
   "steps": [
-   "The story is 56 × 5.",
-   "Partition 56: 50 + 6.",
-   "6 × 5 = 30. 50 × 5 = 250.",
-   "30 + 250 = 280.",
+   "The story is 56 × 5. Partition 56: 50 + 6.",
+   "50 × 5 = 250.",
+   "6 × 5 = 30.",
+   "Add the parts: 250 + 30.",
    "So the tickets make QR 280."
   ],
-  "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 56.",
+  "why": "56 is 50 and 6. 5 groups of each make 5 groups of 56.",
   "say": [
-   "Partition 56: 50 + 6.",
-   "Multiply each part by 5.",
-   "Add the parts: 280."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "56 × 5 = 280. The money is QR 280."
  },
  "youdo-0": {
-  "goal": "We find: 4 × 23 = .",
+  "goal": "We find: 4 × 23 = ?",
   "steps": [
    "Partition 23: 20 + 3.",
-   "3 × 4 = 12. 20 × 4 = 80.",
-   "12 + 80 = 92.",
+   "20 × 4 = 80.",
+   "3 × 4 = 12.",
+   "Add the parts: 80 + 12.",
    "So 4 × 23 = 92."
   ],
-  "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 23.",
+  "why": "23 is 20 and 3. 4 groups of each make 4 groups of 23.",
   "say": [
-   "Partition 23: 20 + 3.",
-   "Multiply each part by 4.",
-   "Add the parts: 92."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "4 × 23 = 92."
  },
  "youdo-1": {
-  "goal": "We find: 3 × 27 = .",
+  "goal": "We find: 3 × 27 = ?",
   "steps": [
    "Write 27 with 3 under the ones.",
-   "Ones: 7 × 3 = 21. Write it on the first row.",
-   "Tens: 20 × 3 = 60. Write it on the next row.",
-   "Add the rows: 21 + 60 = 81.",
+   "Ones first: 7 × 3 = 21.",
+   "Then the tens: 20 × 3 = 60.",
+   "Add the rows: 21 + 60.",
    "So 3 × 27 = 81."
   ],
-  "why": "Each row is one part times the number, so the rows add up to the whole answer.",
+  "why": "Each row is one part times 3. The rows add up to 27 × 3.",
   "say": [
-   "Ones first, then tens.",
+   "Ones first.",
    "One row for each part.",
    "Add the rows."
   ],
-  "answer": "7 × 3 = 21. 20 × 3 = 60. 3 × 27 = 81."
+  "answer": "3 × 27 = 81."
  },
  "youdo-2": {
-  "goal": "We find: 52 × 5 = .",
+  "goal": "We find: 52 × 5 = ?",
   "steps": [
    "Partition 52: 50 + 2.",
-   "50 × 5 = 250. 2 × 5 = 10.",
-   "250 + 10 = 260.",
+   "50 × 5 = 250.",
+   "2 × 5 = 10.",
+   "Add the parts: 250 + 10.",
    "So 52 × 5 = 260."
   ],
-  "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 52.",
+  "why": "52 is 50 and 2. 5 groups of each make 5 groups of 52.",
   "say": [
-   "Partition 52: 50 + 2.",
-   "Multiply each part by 5.",
-   "Add the parts: 260."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "52 × 5 = 260."
  },
  "youdo-3": {
-  "goal": "We find: 38 × 6 = .",
+  "goal": "We find: 38 × 6 = ?",
   "steps": [
    "Partition 38: 30 + 8.",
-   "30 × 6 = 180. 8 × 6 = 48.",
-   "180 + 48 = 228.",
+   "30 × 6 = 180.",
+   "8 × 6 = 48.",
+   "Add the parts: 180 + 48.",
    "So 38 × 6 = 228."
   ],
-  "why": "Multiplying each part by 6 and adding gives the same as multiplying all of 38.",
+  "why": "38 is 30 and 8. 6 groups of each make 6 groups of 38.",
   "say": [
-   "Partition 38: 30 + 8.",
-   "Multiply each part by 6.",
-   "Add the parts: 228."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "38 × 6 = 228."
  },
  "youdo-4": {
-  "goal": "We find: 45 × 9 = .",
+  "goal": "We find: 45 × 9 = ?",
   "steps": [
    "Write 45 with 9 under the ones.",
-   "Ones: 5 × 9 = 45. Write it on the first row.",
-   "Tens: 40 × 9 = 360. Write it on the next row.",
-   "Add the rows: 45 + 360 = 405.",
+   "Ones first: 5 × 9 = 45.",
+   "Then the tens: 40 × 9 = 360.",
+   "Add the rows: 45 + 360.",
    "So 45 × 9 = 405."
   ],
-  "why": "Each row is one part times the number, so the rows add up to the whole answer.",
+  "why": "Each row is one part times 9. The rows add up to 45 × 9.",
   "say": [
-   "Ones first, then tens.",
+   "Ones first.",
    "One row for each part.",
    "Add the rows."
   ],

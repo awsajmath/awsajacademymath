@@ -186,18 +186,19 @@
   "answer": "406 − 158 = 248."
  },
  "warm-1": {
-  "goal": "We find: 34 × 2 = .",
+  "goal": "We find: 34 × 2 = ?",
   "steps": [
    "Partition 34: 30 + 4.",
-   "30 × 2 = 60. 4 × 2 = 8.",
-   "60 + 8 = 68.",
+   "30 × 2 = 60.",
+   "4 × 2 = 8.",
+   "Add the parts: 60 + 8.",
    "So 34 × 2 = 68."
   ],
-  "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 34.",
+  "why": "34 is 30 and 4. 2 groups of each make 2 groups of 34.",
   "say": [
-   "Partition 34: 30 + 4.",
-   "Multiply each part by 2.",
-   "Add the parts: 68."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "34 × 2 = 68."
  },

@@ -248,19 +248,19 @@
   "answer": "562 − 238 = 324."
  },
  "warm-1": {
-  "goal": "We find: 23 × 3 = .",
+  "goal": "We find: 23 × 3 = ?",
   "steps": [
    "Partition 23: 20 + 3.",
    "20 × 3 = 60.",
    "3 × 3 = 9.",
-   "Add the parts: 60 + 9 = 69.",
+   "Add the parts: 60 + 9.",
    "So 23 × 3 = 69."
   ],
-  "why": "23 is 20 and 3, so 3 groups of 23 are 3 groups of 20 and 3 groups of 3.",
+  "why": "23 is 20 and 3. 3 groups of each make 3 groups of 23.",
   "say": [
-   "Partition 23 into 20 and 3.",
-   "Multiply each part by 3.",
-   "60 + 9 = 69."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "23 × 3 = 69."
  },

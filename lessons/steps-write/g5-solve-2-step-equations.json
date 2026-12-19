@@ -31,20 +31,20 @@
   "answer": "False. 2x = 14, x = 7."
  },
  "warm-3": {
-  "goal": "We find: 2,406 × 3 = .",
+  "goal": "We find: 2,406 × 3 = ?",
   "steps": [
-   "Write 2,406 with 3 under the ones.",
-   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
-   "Tens: 0 × 3 + 1 = 1. Write 1.",
-   "Hundreds: 4 × 3 = 12. Write 2, exchange 1 thousand.",
-   "Thousands: 2 × 3 + 1 = 7. Write 7.",
+   "Partition 2,406: 2,000 + 400 + 6.",
+   "2,000 × 3 = 6,000.",
+   "400 × 3 = 1,200.",
+   "6 × 3 = 18.",
+   "Add the parts: 6,000 + 1,200 + 18.",
    "So 2,406 × 3 = 7,218."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "2,406 is 2,000, 400 and 6. 3 groups of each make 3 groups of 2,406.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "2,406 × 3 = 7,218."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "2,406 × 3 = 7,218."
  },

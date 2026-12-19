@@ -76,20 +76,19 @@
   "answer": "6 squares. 3 squares."
  },
  "warm-3": {
-  "goal": "We find: 324 × 6 = .",
+  "goal": "We find: 324 × 6 = ?",
   "steps": [
    "Write 324 with 6 under the ones.",
    "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
-   "Tens: 2 × 6 = 12. 12 + 2 = 14. Write 4, exchange 1.",
-   "Hundreds: 3 × 6 = 18. 18 + 1 = 19.",
+   "Tens: 2 × 6 = 12. Add the 2: 14. Write 4, exchange 1 hundred.",
+   "Hundreds: 3 × 6 = 18. Add the 1: 19. Write 19.",
    "So 324 × 6 = 1,944."
   ],
-  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "why": "We multiply each place by 6. 10 of one place make 1 of the next.",
   "say": [
-   "Multiply each place by 6.",
    "Start with the ones.",
    "10 or more: exchange.",
-   "324 × 6 = 1,944."
+   "Add the small digit."
   ],
   "answer": "324 × 6 = 1,944."
  },

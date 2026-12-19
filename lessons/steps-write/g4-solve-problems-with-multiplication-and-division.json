@@ -202,34 +202,36 @@
   "answer": "3,482 rounds to 3,500."
  },
  "warm-3": {
-  "goal": "We find: 46 × 3 = .",
+  "goal": "We find: 46 × 3 = ?",
   "steps": [
-   "Write 46 with 3 under the ones.",
-   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
-   "Tens: 4 × 3 + 1 = 13. Write 13.",
+   "Partition 46: 40 + 6.",
+   "40 × 3 = 120.",
+   "6 × 3 = 18.",
+   "Add the parts: 120 + 18.",
    "So 46 × 3 = 138."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "46 is 40 and 6. 3 groups of each make 3 groups of 46.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "46 × 3 = 138."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "46 × 3 = 138."
  },
  "youdo-0": {
   "goal": "We find: how many eggs are in 7 boxes of 24.",
   "steps": [
-   "The story is 24 × 7. Write 24 with 7 under the ones.",
-   "Ones: 4 × 7 = 28. Write 8, exchange 2 tens.",
-   "Tens: 2 × 7 + 2 = 16. Write 16.",
+   "The story is 24 × 7. Partition 24: 20 + 4.",
+   "20 × 7 = 140.",
+   "4 × 7 = 28.",
+   "Add the parts: 140 + 28.",
    "So there are 168 eggs."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "24 is 20 and 4. 7 groups of each make 7 groups of 24.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "24 × 7 = 168."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "24 × 7 = 168. There are 168 eggs."
  },

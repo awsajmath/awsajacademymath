@@ -285,18 +285,19 @@
   "answer": "3/5 = 60/100 = 60%. I multiplied by 20."
  },
  "warm-0": {
-  "goal": "We find: 25 × 4.",
+  "goal": "We find: 25 × 4 = ?",
   "steps": [
-   "Write 25 with 4 under the ones.",
-   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
-   "Tens: 2 × 4 = 8. Add 2: 10.",
+   "25 × 4 is 4 groups of 25.",
+   "25 + 25 = 50.",
+   "The other 2 groups make 50 too.",
+   "Add: 50 + 50.",
    "So 25 × 4 = 100."
   ],
-  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "why": "4 groups of 25 is 2 fifties. 2 fifties make 100.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "4 groups of 25.",
+   "Two 25s make 50.",
+   "Add the two 50s."
   ],
   "answer": "25 × 4 = 100."
  },

@@ -359,18 +359,19 @@
   "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: 46 × 3.",
+  "goal": "We find: 46 × 3 = ?",
   "steps": [
-   "Write 46 with 3 under the ones.",
-   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
-   "Tens: 4 × 3 = 12. Add 1: 13.",
+   "Partition 46: 40 + 6.",
+   "40 × 3 = 120.",
+   "6 × 3 = 18.",
+   "Add the parts: 120 + 18.",
    "So 46 × 3 = 138."
   ],
-  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "why": "46 is 40 and 6. 3 groups of each make 3 groups of 46.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "46 × 3 = 138."
  }

@@ -381,18 +381,19 @@
   "answer": "12 × 5 = 60."
  },
  "pre-1": {
-  "goal": "We find: 16 × 3 = .",
+  "goal": "We find: 16 × 3 = ?",
   "steps": [
-   "Write 16 with 3 under the ones.",
-   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
-   "Tens: 1 × 3 + 1 = 4. Write 4.",
+   "Partition 16: 10 + 6.",
+   "10 × 3 = 30.",
+   "6 × 3 = 18.",
+   "Add the parts: 30 + 18.",
    "So 16 × 3 = 48."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "16 is 10 and 6. 3 groups of each make 3 groups of 16.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "16 × 3 = 48."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "16 × 3 = 48."
  }

@@ -204,20 +204,21 @@
   "answer": "485 − 142 = 343."
  },
  "youdo-4": {
-  "goal": "We find: 15 × 3 = .",
+  "goal": "We find: 15 × 3 = ?",
   "steps": [
    "Partition 15: 10 + 5.",
-   "10 × 3 = 30. 5 × 3 = 15.",
-   "30 + 15 = 45.",
+   "10 × 3 = 30.",
+   "5 × 3 = 15.",
+   "Add the parts: 30 + 15.",
    "So 15 × 3 = 45."
   ],
-  "why": "Multiplying each part by 3 and adding gives the same as multiplying all of 15.",
+  "why": "15 is 10 and 5. 3 groups of each make 3 groups of 15.",
   "say": [
-   "Partition 15: 10 + 5.",
-   "Multiply each part by 3.",
-   "Add the parts: 45."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
-  "answer": "10 × 3 = 30. 5 × 3 = 15. 30 + 15 = 45. So 15 × 3 = 45."
+  "answer": "15 × 3 = 45."
  },
  "warm-0": {
   "goal": "We find: 62 + 29 = ?",
@@ -234,5 +235,22 @@
    "62 + 29 = 91."
   ],
   "answer": "62 + 29 = 91."
+ },
+ "ido-1": {
+  "goal": "We find: 19 × 3 = ?",
+  "steps": [
+   "Partition 19: 10 + 9.",
+   "10 × 3 = 30.",
+   "9 × 3 = 27.",
+   "Add the parts: 30 + 27.",
+   "So 19 × 3 = 57."
+  ],
+  "why": "19 is 10 and 9. 3 groups of each make 3 groups of 19.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "19 × 3 = 57."
  }
 }

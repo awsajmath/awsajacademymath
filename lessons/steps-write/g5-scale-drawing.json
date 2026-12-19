@@ -106,20 +106,20 @@
   "answer": "20 ÷ 4 = 5. 8 ÷ 4 = 2. 5 squares by 2 squares."
  },
  "warm-3": {
-  "goal": "We find: 1,205 × 4.",
+  "goal": "We find: 1,205 × 4 = ?",
   "steps": [
-   "Write 1,205 with 4 under the ones.",
-   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
-   "Tens: 0 × 4 = 0. Add 2: 2. Write 2.",
-   "Hundreds: 2 × 4 = 8. Write 8.",
-   "Thousands: 1 × 4 = 4.",
+   "Partition 1,205: 1,000 + 200 + 5.",
+   "1,000 × 4 = 4,000.",
+   "200 × 4 = 800.",
+   "5 × 4 = 20.",
+   "Add the parts: 4,000 + 800 + 20.",
    "So 1,205 × 4 = 4,820."
   ],
-  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "why": "1,205 is 1,000, 200 and 5. 4 groups of each make 4 groups of 1,205.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "1,205 × 4 = 4,820."
  },

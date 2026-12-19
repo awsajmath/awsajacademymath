@@ -61,19 +61,19 @@
   "answer": "The 6 in 365,021 is worth 60,000."
  },
  "pre-0": {
-  "goal": "We find: 147 × 6.",
+  "goal": "We find: 147 × 6 = ?",
   "steps": [
    "Write 147 with 6 under the ones.",
    "Ones: 7 × 6 = 42. Write 2, exchange 4 tens.",
-   "Tens: 4 × 6 = 24. Add 4: 28. Write 8, exchange 2 hundreds.",
-   "Hundreds: 1 × 6 = 6. Add 2: 8.",
+   "Tens: 4 × 6 = 24. Add the 4: 28. Write 8, exchange 2 hundreds.",
+   "Hundreds: 1 × 6 = 6. Add the 2: 8. Write 8.",
    "So 147 × 6 = 882."
   ],
-  "why": "Each place is multiplied by 6, and 10 of one place make 1 of the next.",
+  "why": "We multiply each place by 6. 10 of one place make 1 of the next.",
   "say": [
    "Start with the ones.",
    "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Add the small digit."
   ],
   "answer": "147 × 6 = 882."
  },

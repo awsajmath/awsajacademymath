@@ -62,20 +62,20 @@
   "answer": "12 × 5 = 60."
  },
  "warm-3": {
-  "goal": "We find: 2,508 × 3.",
+  "goal": "We find: 2,508 × 3 = ?",
   "steps": [
    "Write 2,508 with 3 under the ones.",
    "Ones: 8 × 3 = 24. Write 4, exchange 2 tens.",
-   "Tens: 0 × 3 = 0. Add 2: 2. Write 2.",
+   "Tens: 0 × 3 = 0. Add the 2: 2. Write 2.",
    "Hundreds: 5 × 3 = 15. Write 5, exchange 1 thousand.",
-   "Thousands: 2 × 3 = 6. Add 1: 7.",
+   "Thousands: 2 × 3 = 6. Add the 1: 7. Write 7.",
    "So 2,508 × 3 = 7,524."
   ],
-  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "why": "We multiply each place by 3. 10 of one place make 1 of the next.",
   "say": [
    "Start with the ones.",
    "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Add the small digit."
   ],
   "answer": "2,508 × 3 = 7,524."
  },

@@ -233,18 +233,15 @@
  "wedo-3": {
   "goal": "We find: the total minutes of practice in 4 days.",
   "steps": [
-   "The story is 45 × 4.",
-   "Write 45 with 4 under the ones.",
-   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
-   "Tens: 4 × 4 = 16. Add 2: 18.",
-   "60 × 3 = 180, so 180 minutes is 3 hours.",
-   "So 45 × 4 = 180 minutes, which is 3 hours."
+   "The story is 4 groups of 45 minutes.",
+   "Double 45: 45 + 45 = 90.",
+   "Double again: 90 + 90.",
+   "So the total is 180 minutes."
   ],
-  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "why": "4 groups is 2 groups, doubled. Double twice to multiply by 4.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "4 groups of 45.",
+   "Double, then double again."
   ],
   "answer": "45 × 4 = 180 minutes (3 hours)."
  },

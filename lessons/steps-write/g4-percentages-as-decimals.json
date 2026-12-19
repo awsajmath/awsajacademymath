@@ -326,18 +326,19 @@
   "answer": "6 × 8 = 48."
  },
  "warm-3": {
-  "goal": "We find: 34 × 3.",
+  "goal": "We find: 34 × 3 = ?",
   "steps": [
-   "Write 34 with 3 under the ones.",
-   "Ones: 4 × 3 = 12. Write 2, exchange 1 ten.",
-   "Tens: 3 × 3 = 9. Add 1: 10.",
+   "Partition 34: 30 + 4.",
+   "30 × 3 = 90.",
+   "4 × 3 = 12.",
+   "Add the parts: 90 + 12.",
    "So 34 × 3 = 102."
   ],
-  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "why": "34 is 30 and 4. 3 groups of each make 3 groups of 34.",
   "say": [
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "Add the exchanged digit."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "34 × 3 = 102."
  },

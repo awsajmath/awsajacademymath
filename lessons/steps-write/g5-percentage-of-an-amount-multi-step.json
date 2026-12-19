@@ -337,18 +337,19 @@
   "answer": "20% of 500 is 100."
  },
  "warm-0": {
-  "goal": "We find: 6 × 45 = .",
+  "goal": "We find: 6 × 45 = ?",
   "steps": [
-   "Write 45 with 6 under the ones.",
-   "Ones: 5 × 6 = 30. Write 0, exchange 3 tens.",
-   "Tens: 4 × 6 + 3 = 27. Write 27.",
+   "Partition 45: 40 + 5.",
+   "6 × 40 = 240.",
+   "6 × 5 = 30.",
+   "Add the parts: 240 + 30.",
    "So 6 × 45 = 270."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "45 is 40 and 5. 6 groups of each make 6 groups of 45.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "6 × 45 = 270."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "6 × 45 = 270."
  },

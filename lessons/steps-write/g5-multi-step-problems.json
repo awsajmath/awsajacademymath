@@ -65,21 +65,20 @@
   "answer": "3 fifths"
  },
  "warm-2": {
-  "goal": "We find: 1,236 × 4 = .",
+  "goal": "We find: 1,236 × 4 = ?",
   "steps": [
    "Write 1,236 with 4 under the ones.",
    "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
-   "Tens: 3 × 4 = 12. 12 + 2 = 14. Write 4, exchange 1.",
-   "Hundreds: 2 × 4 = 8. 8 + 1 = 9.",
-   "Thousands: 1 × 4 = 4.",
+   "Tens: 3 × 4 = 12. Add the 2: 14. Write 4, exchange 1 hundred.",
+   "Hundreds: 2 × 4 = 8. Add the 1: 9. Write 9.",
+   "Thousands: 1 × 4 = 4. Write 4.",
    "So 1,236 × 4 = 4,944."
   ],
-  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "why": "We multiply each place by 4. 10 of one place make 1 of the next.",
   "say": [
-   "Multiply each place by 4.",
    "Start with the ones.",
    "10 or more: exchange.",
-   "1,236 × 4 = 4,944."
+   "Add the small digit."
   ],
   "answer": "1,236 × 4 = 4,944."
  },

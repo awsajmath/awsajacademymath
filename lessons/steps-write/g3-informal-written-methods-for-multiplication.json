@@ -16,14 +16,15 @@
   "answer": "The time is 9:20."
  },
  "exit-0": {
-  "goal": "We find: 28 × 3.",
+  "goal": "We find: 28 × 3 = ?",
   "steps": [
    "Partition 28: 20 + 8.",
-   "20 × 3 = 60. 8 × 3 = 24.",
-   "60 + 24 = 84.",
+   "20 × 3 = 60.",
+   "8 × 3 = 24.",
+   "Add the parts: 60 + 24.",
    "So 28 × 3 = 84."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "28 is 20 and 8. 3 groups of each make 3 groups of 28.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -35,30 +36,31 @@
  "exit-1": {
   "goal": "We find: the pens in 3 boxes of 46 pens.",
   "steps": [
-   "The story is 46 × 3.",
-   "Partition 46: 40 + 6.",
-   "40 × 3 = 120. 6 × 3 = 18.",
-   "120 + 18 = 138.",
-   "So 46 × 3 = 138 pens."
+   "The story is 46 × 3. Partition 46: 40 + 6.",
+   "40 × 3 = 120.",
+   "6 × 3 = 18.",
+   "Add the parts: 120 + 18.",
+   "So there are 138 pens."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "46 is 40 and 6. 3 groups of each make 3 groups of 46.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
    "Add the parts."
   ],
-  "answer": "46 × 3 = 138 pens.",
+  "answer": "46 × 3 = 138. There are 138 pens.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 24 × 3.",
+  "goal": "We find: 24 × 3 = ?",
   "steps": [
    "Partition 24: 20 + 4.",
-   "20 × 3 = 60. 4 × 3 = 12.",
-   "60 + 12 = 72.",
+   "20 × 3 = 60.",
+   "4 × 3 = 12.",
+   "Add the parts: 60 + 12.",
    "So 24 × 3 = 72."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "24 is 20 and 4. 3 groups of each make 3 groups of 24.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -67,14 +69,15 @@
   "answer": "24 × 3 = 72."
  },
  "wedo-0": {
-  "goal": "We find: 23 × 4.",
+  "goal": "We find: 23 × 4 = ?",
   "steps": [
    "Partition 23: 20 + 3.",
-   "20 × 4 = 80. 3 × 4 = 12.",
-   "80 + 12 = 92.",
+   "20 × 4 = 80.",
+   "3 × 4 = 12.",
+   "Add the parts: 80 + 12.",
    "So 23 × 4 = 92."
   ],
-  "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
+  "why": "23 is 20 and 3. 4 groups of each make 4 groups of 23.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -83,14 +86,15 @@
   "answer": "23 × 4 = 92."
  },
  "youdo-0": {
-  "goal": "We find: 32 × 3.",
+  "goal": "We find: 32 × 3 = ?",
   "steps": [
    "Partition 32: 30 + 2.",
-   "30 × 3 = 90. 2 × 3 = 6.",
-   "90 + 6 = 96.",
+   "30 × 3 = 90.",
+   "2 × 3 = 6.",
+   "Add the parts: 90 + 6.",
    "So 32 × 3 = 96."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "32 is 30 and 2. 3 groups of each make 3 groups of 32.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -99,14 +103,15 @@
   "answer": "32 × 3 = 96."
  },
  "youdo-1": {
-  "goal": "We find: 13 × 4.",
+  "goal": "We find: 13 × 4 = ?",
   "steps": [
    "Partition 13: 10 + 3.",
-   "10 × 4 = 40. 3 × 4 = 12.",
-   "40 + 12 = 52.",
+   "10 × 4 = 40.",
+   "3 × 4 = 12.",
+   "Add the parts: 40 + 12.",
    "So 13 × 4 = 52."
   ],
-  "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
+  "why": "13 is 10 and 3. 4 groups of each make 4 groups of 13.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -115,14 +120,15 @@
   "answer": "13 × 4 = 52."
  },
  "youdo-2": {
-  "goal": "We find: 21 × 4.",
+  "goal": "We find: 21 × 4 = ?",
   "steps": [
    "Partition 21: 20 + 1.",
-   "20 × 4 = 80. 1 × 4 = 4.",
-   "80 + 4 = 84.",
+   "20 × 4 = 80.",
+   "1 × 4 = 4.",
+   "Add the parts: 80 + 4.",
    "So 21 × 4 = 84."
   ],
-  "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
+  "why": "21 is 20 and 1. 4 groups of each make 4 groups of 21.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -131,14 +137,15 @@
   "answer": "21 × 4 = 84."
  },
  "youdo-4": {
-  "goal": "We find: 31 × 7.",
+  "goal": "We find: 31 × 7 = ?",
   "steps": [
    "Partition 31: 30 + 1.",
-   "30 × 7 = 210. 1 × 7 = 7.",
-   "210 + 7 = 217.",
+   "30 × 7 = 210.",
+   "1 × 7 = 7.",
+   "Add the parts: 210 + 7.",
    "So 31 × 7 = 217."
   ],
-  "why": "Each part is multiplied by 7, so the parts add up to the whole answer.",
+  "why": "31 is 30 and 1. 7 groups of each make 7 groups of 31.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -147,14 +154,15 @@
   "answer": "31 × 7 = 217."
  },
  "youdo-5": {
-  "goal": "We find: 36 × 3.",
+  "goal": "We find: 36 × 3 = ?",
   "steps": [
    "Partition 36: 30 + 6.",
-   "30 × 3 = 90. 6 × 3 = 18.",
-   "90 + 18 = 108.",
+   "30 × 3 = 90.",
+   "6 × 3 = 18.",
+   "Add the parts: 90 + 18.",
    "So 36 × 3 = 108."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "36 is 30 and 6. 3 groups of each make 3 groups of 36.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
@@ -165,19 +173,19 @@
  "youdo-6": {
   "goal": "We find: the seats on 6 buses of 35 seats.",
   "steps": [
-   "The story is 35 × 6.",
-   "Partition 35: 30 + 5.",
-   "30 × 6 = 180. 5 × 6 = 30.",
-   "180 + 30 = 210.",
-   "So 35 × 6 = 210 seats."
+   "The story is 35 × 6. Partition 35: 30 + 5.",
+   "30 × 6 = 180.",
+   "5 × 6 = 30.",
+   "Add the parts: 180 + 30.",
+   "So there are 210 seats."
   ],
-  "why": "Each part is multiplied by 6, so the parts add up to the whole answer.",
+  "why": "35 is 30 and 5. 6 groups of each make 6 groups of 35.",
   "say": [
    "Partition the number.",
    "Multiply each part.",
    "Add the parts."
   ],
-  "answer": "35 × 6 = 210 seats."
+  "answer": "35 × 6 = 210. There are 210 seats."
  },
  "warm-1": {
   "goal": "We decide: which is greater, 3/8 or 5/8.",

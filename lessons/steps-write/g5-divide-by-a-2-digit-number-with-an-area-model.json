@@ -48,18 +48,19 @@
   "answer": "5,000 − 1,875 = 3,125."
  },
  "warm-0": {
-  "goal": "We find: 23 × 4 = .",
+  "goal": "We find: 23 × 4 = ?",
   "steps": [
-   "Write 23 with 4 under the ones.",
-   "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
-   "Tens: 2 × 4 + 1 = 9. Write 9.",
+   "Partition 23: 20 + 3.",
+   "20 × 4 = 80.",
+   "3 × 4 = 12.",
+   "Add the parts: 80 + 12.",
    "So 23 × 4 = 92."
   ],
-  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "why": "23 is 20 and 3. 4 groups of each make 4 groups of 23.",
   "say": [
-   "Start with the ones.",
-   "Exchange 10 for 1 of the next.",
-   "23 × 4 = 92."
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "23 × 4 = 92."
  }

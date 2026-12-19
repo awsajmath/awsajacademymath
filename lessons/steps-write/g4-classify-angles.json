@@ -114,19 +114,18 @@
   "answer": "756 − 389 = 367."
  },
  "warm-0": {
-  "goal": "We find: 4 × 25 = .",
+  "goal": "We find: 4 × 25 = ?",
   "steps": [
-   "Write 25 with 4 under the ones.",
-   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
-   "Tens: 2 × 4 = 8. 8 + 2 = 10.",
+   "4 × 25 is 4 groups of 25.",
+   "Count in 25s: 25, 50, 75.",
+   "The fourth 25 comes next.",
    "So 4 × 25 = 100."
   ],
-  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "why": "4 groups of 25 make 100. 4 quarters make 1 whole 100.",
   "say": [
-   "Multiply each place by 4.",
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "4 × 25 = 100."
+   "4 groups of 25.",
+   "Count in 25s.",
+   "Four 25s."
   ],
   "answer": "4 × 25 = 100."
  }

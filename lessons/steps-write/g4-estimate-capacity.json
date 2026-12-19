@@ -105,20 +105,18 @@
   "answer": "600 mL; 400 mL."
  },
  "pre-2": {
-  "goal": "We find: 250 × 4 = .",
+  "goal": "We find: 250 × 4 = ?",
   "steps": [
-   "Write 250 with 4 under the ones.",
-   "Ones: 0 × 4 = 0. Write 0.",
-   "Tens: 5 × 4 = 20. Write 0, exchange 2 hundreds.",
-   "Hundreds: 2 × 4 = 8. 8 + 2 = 10.",
+   "250 × 4 is 4 groups of 250.",
+   "Count in 250s: 250, 500, 750.",
+   "The fourth 250 comes next.",
    "So 250 × 4 = 1,000."
   ],
-  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "why": "4 cups of 250 mL fill 1 L, and 1 L is 1,000 mL.",
   "say": [
-   "Multiply each place by 4.",
-   "Start with the ones.",
-   "10 or more: exchange.",
-   "250 × 4 = 1,000."
+   "4 groups of 250.",
+   "Count in 250s.",
+   "Four 250s."
   ],
   "answer": "250 × 4 = 1,000."
  }
