@@ -11,7 +11,8 @@
 - Two changes are two steps in the card's order: take away twice ("Step 1: take away 167: 852 − 167." / "Step 2: take away 245 from your Step 1 answer.") or add the 2 parts first when the card does ("Step 1: add the 2 parts that go away: 128 + 135." / "Step 2: take your Step 1 answer from 450."); join twice "Step 1: add 2 parts" / "Step 2: add 268 to your Step 1 answer." The story's verb in a step ("Yusuf scores 230 more than Mariam"), never a "has" the story does not say.
 - The way to work it out, after the sum: to 20, addition only, "Start at 9. Count on 7." (the bigger number first; not in make-10 lessons); G1 to 99 "Add the ones. Then add the tens." / "Take away the ones. Then take away the tens." (with "Exchange 1 ten for 10 ones first." when it happens); hundreds only "Add the hundreds: 4 hundreds + 5 hundreds."; past that "Write 371 + 263 in columns. Start with the ones. Exchange when you need to." (the exchange only when it happens). Two steps: one line before Step 1's sum ("Use columns for each step. ..."; "In each step, only 1 digit changes." for 100 more, 1,000 fewer).
 - Make it: the tool comes from the biggest amount made (a whole or a total): cube towers or counters to 20, ten rods and cubes to 99, base 10 blocks to 999, place value counters past that ("Start with the thousands."). "Exchange 1 ten for 10 ones, or 1 hundred for 10 tens, when you need to." only where the take away needs it. The whole is black; parts red, blue, green.
-- Cards where the child picks + or − (+ and − in the card's picture, or "23 14 ="): no step says the sign. "Look at the bar. Is the whole missing, or a part?" (2 steps: "Step 1: is the whole missing, or a part? Circle the sign."); last "So write + or − in the gap. Then ..." / "So work out each step. Then ...".
+- Three parts to 20 (spot-check, 19 Dec): after "Add the parts: 6 + 5 + 4." comes the card's way: "Look for 2 parts that make 10. Add them first." (a pair makes 10) or "Look for a double. Add it first." (2 equal parts).
+- Cards where the child picks + or − (+ and − in the card's picture, or "23 14 ="): no step says the sign. "Look at the bar. Is the whole missing, or a part?" (2 steps: "Step 1: is the whole missing, or a part? Circle the sign."); last "So write + or − in the gap. Then ..." / "So work out each step. Then ...". The work line keeps "Exchange when you need to." when a real step exchanges (G1: "Start with the ones. Exchange when you need to. Then do the tens."); it does not give the sign.
 - "Write the numbers in the bar model." / "Fill in the bar." cards: the same steps; last "So write the numbers in the bar. Then write the total."
 - Two questions on one more-than story ("How many does Khalid have? How many altogether?", or the card's "Khalid: ... Altogether:" lines): last "So write how many Khalid has. Then write the total."
 - The last step starts with "So" and names what to write, never the answer: "So write the total.", "So write how many Tamim has now.", "So write the subtraction: 7 − 2 = ☐.", "So write how many are left: ☐ = 6 − 4.". No other step starts with So. US spelling, no em dashes, "exchange" only.
@@ -23,7 +24,10 @@
 ## Fable design check fixes (19 Dec)
 - From /tmp/review-bm/REPORT.md: all 16 L6 faults fixed as in the Rules above (wrong math in k-subtraction-take-away-how-many-left youdo-6: now take away 2 and 1, adding the parts first as the card does; matcher bugs: "did Joud get" after "got some more", "at a show"). The "So write ..." last step is kept (it names no answer).
 - 26 problems claimed: k-subtraction-finding-the-difference wedo-3, youdo-6; g1-add-two-2-digit-numbers-not-across-a-10 wedo-3, youdo-3; g1-mixed-addition-and-subtraction wedo-3, youdo-5; g1-solve-one-step-word-problems-within-20-using-bar-models exit-0, youdo-5; g1-subtract-two-2-digit-numbers-not-across-a-10 youdo-5; g2-add-up-to-four-two-digit-numbers youdo-5; g2-solve-one-step-word-problems-using-bar-models wedo-1, exit-0, youdo-2; g2-solve-two-step-word-problems-identifying-both-operations wedo-0, wedo-1, wedo-2, wedo-3, youdo-4, exit-0, exit-1; g2-subtract-two-numbers-across-a-10 wedo-2; g2-subtract-two-numbers-across-a-100 wedo-3; g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models exit-1; g3-subtract-two-4-digit-numbers-no-exchange wedo-3; g4-add-whole-numbers-with-more-than-four-digits wedo-3; g4-multi-step-addition-and-subtraction-problems youdo-1.
-- Mockups: wrm-l6-l5/mockups/bar-model-word-problem/ (READ-CIRCLE-before-after.png for Tim's question).
+- Mockups: wrm-l6-l5/mockups/bar-model-word-problem/ (READ-CIRCLE-before-after.png for Tim's question; Tim confirmed Read + Circle first).
+
+## Spot-check fixes (19 Dec)
+- From /tmp/review-bm/SPOTCHECK.md L6 notes: N1 pick-the-sign cards keep "Exchange when you need to." where a real step exchanges (g1-mixed-addition-and-subtraction youdo-5; g2-solve-two-step-word-problems-identifying-both-operations wedo-0, wedo-3, youdo-4, exit-0, exit-1). N2 three parts to 20 get the make-10 or double step (g1-add-three-1-digit-numbers ido-2, wedo-2, youdo-5). 9 problems changed, no claim changed (137).
 
 
 ## g1-add-by-making-10
@@ -47,6 +51,7 @@
   - S: Circle 6, 5 and 4.
   - S: Draw a Put together bar. The parts are 6, 5 and 4. The whole is the ? box.
   - S: Add the parts: 6 + 5 + 4.
+  - S: Look for 2 parts that make 10. Add them first.
   - S: So write the total.
 - **wedo-2** (line): Sara has 3 pens, 5 pencils and 7 crayons. How many does Sara have in all? in all
   - M: Make a tower of 3 cubes for the pens. Make a tower of 5 cubes for the pencils. Make a tower of 7 cubes for the crayons.
@@ -56,6 +61,7 @@
   - S: Circle 3, 5 and 7.
   - S: Draw a Put together bar. The parts are 3, 5 and 7. The whole is the ? box.
   - S: Add the parts: 3 + 5 + 7.
+  - S: Look for 2 parts that make 10. Add them first.
   - S: So write the total.
 - **youdo-5** (line): ★★ Ali has 6 red crayons, 6 blue crayons and 5 green crayons. How many crayons does Ali have? crayons
   - M: Make a tower of 6 cubes for the red crayons. Make a tower of 6 cubes for the blue crayons. Make a tower of 5 cubes for the green crayons.
@@ -65,6 +71,7 @@
   - S: Circle 6, 6 and 5.
   - S: Draw a Put together bar. The parts are 6, 6 and 5. The whole is the ? box.
   - S: Add the parts: 6 + 6 + 5.
+  - S: Look for a double. Add it first.
   - S: So write the total.
 
 ## g1-add-two-2-digit-numbers-not-across-a-10
@@ -124,7 +131,7 @@
   - S: Circle 34 and 17.
   - S: Draw a Take away bar. The whole is 34. One part is 17. The other part is the ? box.
   - S: Look at the bar. Is the whole missing, or a part?
-  - S: Start with the ones. Then do the tens.
+  - S: Start with the ones. Exchange when you need to. Then do the tens.
   - S: So write + or − in the gap. Then write the missing part.
 
 ## g1-solve-one-step-word-problems-within-20-using-bar-models
@@ -527,7 +534,7 @@
   - S: Draw a Take away bar. The whole is 45. 18 and 12 go away. The part that is left is the ? box.
   - S: Step 1: is the whole missing, or a part? Circle the sign.
   - S: Step 2: is the whole missing, or a part? Circle the sign.
-  - S: Use columns for each step. Start with the ones.
+  - S: Use columns for each step. Start with the ones. Exchange when you need to.
   - S: So work out each step. Then write how many are left.
 - **wedo-1** (line): There are 32 red and 26 blue beads. Khadija uses 20 beads. How many beads are left?
   - M: Make 32 with ten rods and cubes for the red beads. Make 26 with ten rods and cubes for the blue beads.
@@ -562,7 +569,7 @@
   - S: Is the whole missing, or a part? Circle the sign.
   - S: Step 2: draw a Take away bar. The whole is your Step 1 answer. 20 go away. The part that is left is the ? box.
   - S: Is the whole missing, or a part? Circle the sign.
-  - S: Use columns for each step. Start with the ones.
+  - S: Use columns for each step. Start with the ones. Exchange when you need to.
   - S: So work out each step. Then write how many there are now.
 - **youdo-0** (line): ★ 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?
   - M: Make 21 with ten rods and cubes for the boys. Make 14 with ten rods and cubes for the girls.
@@ -596,7 +603,7 @@
   - S: Draw a Put together bar. The whole is 90. The parts you know are 38 and 27. The other part is the ? box.
   - S: Step 1: is the whole missing, or a part? Circle the sign.
   - S: Step 2: is the whole missing, or a part? Circle the sign.
-  - S: Use columns for each step. Start with the ones.
+  - S: Use columns for each step. Start with the ones. Exchange when you need to.
   - S: So work out each step. Then write the missing part.
 - **exit-0** (pill): 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?
   - M: Make 46 with ten rods and cubes for the books.
@@ -608,7 +615,7 @@
   - S: Is the whole missing, or a part? Circle the sign.
   - S: Step 2: draw a Put together bar. One part is your Step 1 answer. The other part is 25. The whole is the ? box.
   - S: Is the whole missing, or a part? Circle the sign.
-  - S: Use columns for each step. Start with the ones.
+  - S: Use columns for each step. Start with the ones. Exchange when you need to.
   - S: So work out each step. Then write how many there are now.
 - **exit-1** (line): Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?
   - M: Make 34 with ten rods and cubes for Sara.
@@ -619,7 +626,7 @@
   - S: Draw a Compare bar. Sara’s bar is 34. Amy’s bar is the same and 15 more. Both bars together are the ? box.
   - S: Step 1: is the whole missing, or a part? Circle the sign.
   - S: Step 2: is the whole missing, or a part? Circle the sign.
-  - S: Use columns for each step. Start with the ones.
+  - S: Use columns for each step. Start with the ones. Exchange when you need to.
   - S: So work out each step. Then write the total.
 
 ## g2-subtract-10s-across-a-100
