@@ -9933,8 +9933,10 @@
     const exT = l => { l = [...new Set(l)].sort(); return l.length ? ` Exchange ${l.map(i => `1 ${BM_ONE[i + 1]} for 10 ${BM_PL[i]}`).join(', or ')}${l.length > 1 ? ',' : ''} when you need to.` : ''; };
     const goes = n => `${F(n)} ${n === 1 ? 'goes' : 'go'} away`;
     // the way to work it out: count on to 20 (from the bigger number), tens and ones in G1, columns past that
+    let exAny = false;
     const hint1 = (op, xs) => {
       const all = op === '+' ? xs.concat(sum(xs)) : xs;
+      if (xs.length === 2 && (op === '+' ? bmAddEx(xs) : bmSubEx(xs[0], xs[1]).length > 0)) exAny = true;
       if (Math.max(...all) <= 20) { if (op !== '+' || xs.length !== 2 || /making-10|across-(?:a-)?10/.test(lid)) return null; const b = Math.max(...xs); return `Start at ${b}. Count on ${sum(xs) - b}.`; }
       if (all.every(v => v % 100 === 0) && Math.max(...all) < 1000) return op === '+' ? `Add the hundreds: ${xs.map(v => `${v / 100} hundreds`).join(' + ')}.`.replace(/\b1 hundreds/g, '1 hundred') : `Take ${xs[1] / 100} hundreds from ${xs[0] / 100} hundreds.`.replace(/\b1 hundreds/g, '1 hundred');
       const ex = op === '+' ? bmAddEx(xs) : bmSubEx(xs[0], xs[1]).length > 0;
@@ -9943,8 +9945,9 @@
     };
     const hint2 = pairs => {
       const all = pairs.flatMap(([o, x, y]) => [x, y, o === '+' ? x + y : x - y]);
-      if (Math.max(...all) <= 20) return null;
       const ex = pairs.some(([o, x, y]) => o === '+' ? bmAddEx([x, y]) : bmSubEx(x, y).length > 0);
+      if (ex) exAny = true;
+      if (Math.max(...all) <= 20) return null;
       if (!ex && pairs.every(([, , y], i) => i ? /^10+$/.test(String(y)) : /^10+$/.test(String(y)) || /^10+$/.test(String(pairs[0][1])))) return 'In each step, only 1 digit changes.';   // 100 more, then 1,000 fewer
       if (g1 && Math.max(...all) <= 99) return 'In each step, start with the ones. Then do the tens.';
       return `Use columns for each step. Start with the ones.${ex ? ' Exchange when you need to.' : ''}`;
@@ -9963,7 +9966,9 @@
         { text: ps.slice(1).map((v, i) => `${i ? 'Then put' : 'Put'} ${F(v)} more with them.`).join(' ') }, { text: countAll }];
       see = [{ text: `Draw a ${bn('Put together')}. The parts are ${cmdList(ps.map(F))}. The whole is the ? box.`, pic: () => bmBars([{ segs: ps.map((v, i) => ({ w: ws[i], lab: F(v), col: col(i) })) }], { top: '?' }) }];
       if (two2) { see.push({ text: `Step 1: add 2 parts: ${F(ps[0])} + ${F(ps[1])}.`, op: 1 }, { text: `Step 2: add ${F(ps[2])} to your Step 1 answer.`, op: 2 }); hint = hint2([['+', ps[0], ps[1]], ['+', ps[0] + ps[1], ps[2]]]); }
-      else { see.push({ text: `Add the parts: ${sumT(ps)}.`, op: 1 }); hint = hint1('+', ps); }
+      else { see.push({ text: `Add the parts: ${sumT(ps)}.`, op: 1 }); hint = hint1('+', ps);
+        if (ps.length === 3 && M <= 20) { const pr = [[0, 1], [0, 2], [1, 2]];
+          hint = pr.some(([i, j]) => ps[i] + ps[j] === 10) ? 'Look for 2 parts that make 10. Add them first.' : pr.some(([i, j]) => ps[i] === ps[j]) ? 'Look for a double. Add it first.' : hint; } }
       last = kind === 'total' || q === 'tot' ? 'So write the total.' : 'So write how many there are now.';
     } else if (kind === 'take' || kind === 'take-2' || kind === 'part' || kind === 'part-2') {
       const ps = A.parts, W = A.whole, rest = W - sum(ps), ws = bmW(ps.concat(rest), W), isPart = /^part/.test(kind), two2 = ps.length === 2;
@@ -10079,7 +10084,8 @@
       const nOps = see.filter(s => s.op).length, drawn2 = see.some(s => /^Step 2: draw/.test(s.text));
       see.forEach(s => { if (!s.op) return; s.text = nOps === 1 ? 'Look at the bar. Is the whole missing, or a part?' : `${drawn2 ? '' : `Step ${s.op}: `}${drawn2 ? 'Is' : 'is'} the whole missing, or a part? Circle the sign.`; });
       const big = Math.max(...vals) > 20;
-      hint = !big ? null : g1 && top <= 99 ? (nOps === 1 ? 'Start with the ones. Then do the tens.' : 'In each step, start with the ones. Then do the tens.') : nOps === 1 ? 'Write it in columns. Start with the ones.' : 'Use columns for each step. Start with the ones.';
+      const xT = exAny ? ' Exchange when you need to.' : '';   // the exchange hint does not give the sign
+      hint = !big ? null : g1 && top <= 99 ? (nOps === 1 ? `Start with the ones.${xT} Then do the tens.` : `In each step, start with the ones.${xT} Then do the tens.`) : nOps === 1 ? `Write it in columns. Start with the ones.${xT}` : `Use columns for each step. Start with the ones.${xT}`;
       last = nOps === 1 ? `So write + or − in the gap. Then ${last.replace(/^So /, '')}` : `So work out each step. Then ${last.replace(/^So /, '')}`;
     }
     if (fill) last = `So write the numbers in the bar. Then ${last.replace(/^So /, '')}`;
@@ -10544,13 +10550,25 @@
      object. Kinds: zero (the object starts at 0, count the jumps of 1 unit), not-zero (it starts at another number: count
      the jumps from there), nearest (the end is between 2 whole marks: look at the halfway point), mm (a cm ruler, the length
      in mm), cm-mm (the length in cm and mm), mm-labels (a mm ruler labeled in 10s), inch-fraction (half and quarter inches),
-     units (count the cubes or paper clips under the object). The length is never given before the So line.
-     Make it: the object on a real ruler (one end at 0, or at the number on the card), or cubes or paper clips laid end to end.
-     See it: the ruler drawn again with the object, its start ringed, gold jumps from the start to the end.
+     units (count the cubes, paper clips or meter sticks under the object). The length is never given before the So line.
+     Make it: the object on a real ruler (a measuring tape for meters; one end at 0, or at the number on the card), or cubes,
+     paper clips or meter sticks laid end to end.
+     See it: the ruler drawn again with the object in the card's color, its start ringed, gold jumps from the start to the end
+     (jumps under 28 px are gold dots on the marks counted; the "small steps" picture numbers them). A zoomed ruler has torn
+     ends and says "zoomed in"; inch rulers are never zoomed. One idea a step.
      Left out: claims (says, Is it right, True or False), circle, draw, more than one object, arrows, towers and heights,
-     meter sticks, estimates, compare, and anything not read for sure. */
+     estimates, compare, and anything not read for sure. */
   const ML_RED = new Set(['#d12f2f', '#d62828', '#c0392b']);
   const mlNear = (a, b, t) => Math.abs(a - b) <= t;
+  // the card's object color: the fill of the widest colored box above the ruler or the pieces (y0); a thick colored line counts too
+  function mlFill(own, y0) {
+    const bx = own('rect').map(e => ({ w: +e.getAttribute('width'), b: +e.getAttribute('y') + +e.getAttribute('height'), f: String(e.getAttribute('fill') || '').toLowerCase() }))
+      .filter(r => r.b <= y0 + .5 && /^#[0-9a-f]{3,6}$/.test(r.f) && !/^#(fff|ffffff)$/.test(r.f)).sort((a, b) => b.w - a.w);
+    const ln = own('line').filter(e => +e.getAttribute('stroke-width') >= 4 && Math.abs(+e.getAttribute('y1') - +e.getAttribute('y2')) < .5 && +e.getAttribute('y1') < y0)
+      .map(e => ({ w: Math.abs(+e.getAttribute('x2') - +e.getAttribute('x1')), f: String(e.getAttribute('stroke') || '').toLowerCase() })).sort((a, b) => b.w - a.w);
+    const best = [bx[0], ln[0]].filter(Boolean).sort((a, b) => b.w - a.w)[0];
+    return best && /^#[0-9a-f]{3,6}$/.test(best.f) ? best.f : null;
+  }
   // the card's one picture: {kind: 'ruler', labs, dv, per, unit, s, e} or {kind: 'units', unit, row, a, b, first, n}; null when unsure
   function mlRead(el) {
     if (!el || !el.querySelectorAll) return null;
@@ -10558,10 +10576,24 @@
     if (tops.length !== 1 || tops[0].querySelector('svg, [transform]')) return null;
     const S = tops[0], A = (e, k) => +e.getAttribute(k), col = e => String(e.getAttribute('stroke') || '').toLowerCase();
     const own = sel => [...S.querySelectorAll(sel)].filter(e => !e.closest('defs'));
-    const lines = own('line').map(e => ({ x1: A(e, 'x1'), y1: A(e, 'y1'), x2: A(e, 'x2'), y2: A(e, 'y2'), c: col(e) }));
+    const lines = own('line').map(e => ({ x1: A(e, 'x1'), y1: A(e, 'y1'), x2: A(e, 'x2'), y2: A(e, 'y2'), c: col(e), d: e.hasAttribute('stroke-dasharray') }));
     const texts = own('text').map(e => ({ s: e.textContent.trim(), x: A(e, 'x'), y: A(e, 'y') })).filter(t => t.s);
-    const reds = lines.filter(l => ML_RED.has(l.c) && mlNear(l.x1, l.x2, .3) && Math.abs(l.y2 - l.y1) > 8).map(l => ({ x: l.x1, lo: Math.max(l.y1, l.y2) })).sort((a, b) => a.x - b.x);
+    let reds = lines.filter(l => ML_RED.has(l.c) && mlNear(l.x1, l.x2, .3) && Math.abs(l.y2 - l.y1) > 8).map(l => ({ x: l.x1, lo: Math.max(l.y1, l.y2) })).sort((a, b) => a.x - b.x);
+    if (!reds.length) {   // no red guides: 2 dashed guides in one other color (a blue line with blue dashed ends)
+      const gd = lines.filter(l => l.d && l.c && !/^(#222|#000|black)$/.test(l.c) && mlNear(l.x1, l.x2, .3) && Math.abs(l.y2 - l.y1) > 8);
+      if (gd.length === 2 && gd[0].c === gd[1].c) reds = gd.map(l => ({ x: l.x1, lo: Math.max(l.y1, l.y2) })).sort((a, b) => a.x - b.x);
+    }
     if (lines.some(l => isNaN(l.x1 + l.x2 + l.y1 + l.y2)) || texts.some(t => isNaN(t.x + t.y))) return null;
+    // meter sticks end to end (an outlined bar with "1 m" under each) under the object
+    if (texts.length >= 2 && texts.every(t => t.s === '1 m')) {
+      const row = own('rect').map(e => ({ x: A(e, 'x'), y: A(e, 'y'), w: A(e, 'width'), h: A(e, 'height'), f: String(e.getAttribute('fill') || '').toLowerCase(), c: col(e) }))
+        .filter(r => r.f === 'none' && (r.c === '#222' || r.c === '#000') && r.w > 3 * r.h && r.h > 8).sort((a, b) => a.x - b.x);
+      if (row.length !== texts.length || row.some((r, i) => !mlNear(r.y, row[0].y, .5) || !mlNear(r.w, row[0].w, .5) || i && !mlNear(r.x, row[i - 1].x + row[i - 1].w, .6))) return null;
+      if (row.some(r => !texts.some(t => mlNear(t.x, r.x + r.w / 2, 1))) || reds.length !== 2) return null;
+      const a = reds[0].x, b = reds[1].x, ins = row.filter(r => r.x >= a - 3 && r.x + r.w <= b + 4);
+      if (!ins.length || !mlNear(ins[0].x, a, 3) || !mlNear(ins[ins.length - 1].x + ins[ins.length - 1].w, b, 4)) return null;
+      return { kind: 'units', unit: 'meter stick', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj: false, fill: mlFill(own, row[0].y) };
+    }
     // a ruler: one row of number labels, evenly spaced, going up in equal steps
     const labs = texts.map(t => { const m = /^(\d+)(?:\s*(cm|mm|m|in))?$/.exec(t.s); return m ? Object.assign({}, t, { v: +m[1], u: m[2] || '' }) : null; }).filter(Boolean);
     const rows = []; labs.forEach(l => { const r = rows.find(r => mlNear(r[0].y, l.y, 1)); if (r) r.push(l); else rows.push([l]); });
@@ -10582,9 +10614,18 @@
       const dmin = Math.min(...P.slice(1).map((x, i) => x - P[i])), per = Math.round(dx / dmin);
       if (![1, 2, 4, 10].includes(per) || !mlNear(dx / dmin, per, .05) || P.some(x => { const k = (x - X0) / dmin; return Math.abs(k - Math.round(k)) > .08; })) return null;
       if (P[0] < X0 - 1 || P[P.length - 1] > XN + 1 || P.length !== Math.round((XN - X0) / dmin) + 1) return null;   // every small mark there, none past the ends
+      if (reds.length === 1) {   // one red guide at the far end: the object itself starts right over the 0 mark
+        const ox = own('rect, path, polygon').filter(e => !e.closest('defs')).map(e => { const t = e.tagName.toLowerCase();
+          if (t === 'rect') return A(e, 'y') + A(e, 'height') <= top + .5 ? [A(e, 'x'), A(e, 'x') + A(e, 'width')] : null;
+          const v = String(e.getAttribute(t === 'path' ? 'd' : 'points') || '').replace(/[MLZ]/gi, ' ').trim().split(/[\s,]+/).map(Number);
+          const xs = v.filter((_, i) => !(i % 2)), ys = v.filter((_, i) => i % 2);
+          return v.length >= 4 && !v.some(isNaN) && Math.max(...ys) <= top + .5 ? [Math.min(...xs), Math.max(...xs)] : null; }).filter(Boolean);
+        if (!ox.length || !mlNear(Math.min(...ox.map(o => o[0])), X0, 1) || !mlNear(Math.max(...ox.map(o => o[1])), reds[0].x, 1)) return null;
+        reds = [{ x: X0, lo: top }, reds[0]];
+      }
       if (reds.length !== 2 || reds.some(r => r.x < X0 - 1 || r.x > XN + 1 || r.lo < top - 4) || reds[1].x - reds[0].x < dmin) return null;
       const val = x => row[0].v + (x - X0) / dx * dv;
-      return { kind: 'ruler', labs: row.map(l => l.v), dv, per, unit, s: val(reds[0].x), e: val(reds[1].x) };
+      return { kind: 'ruler', labs: row.map(l => l.v), dv, per, unit, s: val(reds[0].x), e: val(reds[1].x), fill: mlFill(own, top) };
     }
     // cubes or paper clips: one row of equal pieces, end to end, under the object
     if (labs.length) return null;
@@ -10610,42 +10651,66 @@
     if (isNaN(a + b) || !(b > a)) return null;
     const ins = row.filter(r => r.x >= a - 3 && r.x + r.w <= b + 4);
     if (!ins.length || !mlNear(ins[0].x, a, 3) || !mlNear(ins[ins.length - 1].x + ins[ins.length - 1].w, b, 4)) return null;   // the ends line up with the pieces
-    return { kind: 'units', unit: isClip ? 'paper clip' : 'cube', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj };
+    return { kind: 'units', unit: isClip ? 'paper clip' : 'cube', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj, fill: mlFill(own, ry) };
+  }
+  // the object's color from its name ("the green line", "the red ribbon"); a line is drawn as a thick line
+  const ML_COL = { red: '#d62828', blue: '#1f5fbf', green: '#2e9e4f', orange: '#f08c2e', purple: '#7b4bb7', pink: '#e86aa6', brown: '#9a6a3a', black: '#222', yellow: '#F6C945' };
+  const mlLook = (name, fill) => { const w = String(name || '').split(' '); return { col: ML_COL[w[0]] || fill || (w.includes('line') ? INK : '#F6C945'), line: w.includes('line') }; };
+  // the object from xs to xe at height y: a bar, or a thick line; tl/tr: a torn end (the object goes on past the zoomed ruler)
+  function mlObj(xs, xe, y, look, tl, tr) {
+    look = look || {}; const c = look.col || '#F6C945';
+    if (look.line) return `<line x1="${xs.toFixed(1)}" x2="${xe.toFixed(1)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="7"/>`;
+    return `<path d="${mlBox(xs, y - 13, xe, y + 13, tl, tr)}" fill="${c}" stroke="${INK}" stroke-width="2"/>`;
+  }
+  // a box path; tl/tr: a torn (zigzag) left or right edge
+  function mlBox(x1, y1, x2, y2, tl, tr) {
+    const zig = (x, ya, yb) => { const n = Math.max(2, Math.round(Math.abs(yb - ya) / 9)), p = []; for (let i = 1; i <= n; i++) p.push(`${(x + (i % 2 ? 5 : -5)).toFixed(1)} ${(ya + (yb - ya) * i / n).toFixed(1)}`); return p.map(q => 'L' + q).join(''); };
+    return `M${x1.toFixed(1)} ${y1}L${x2.toFixed(1)} ${y1}${tr ? zig(x2, y1, y2) : `L${x2.toFixed(1)} ${y2}`}L${x1.toFixed(1)} ${y2}${tl ? zig(x1, y2, y1) : `L${x1.toFixed(1)} ${y1}`}Z`;
   }
   // a fraction of an inch: 2.25 -> '2 1/4'
   const mlF = v => { const w = Math.floor(v + 1e-9), q = Math.round((v - w) * 4); return q === 0 ? String(w) : `${w ? w + ' ' : ''}${q === 2 ? '1/2' : q + '/4'}`; };
-  // the ruler drawn again: labels, marks, the object (o.obj false: none), o.ring: values to circle, o.jumps [a, b, step] (gold jumps), o.half: a dashed mark
+  // the ruler drawn again: labels, marks, the object (o.obj false: none), o.ring: values to circle, o.jumps [a, b, step] (gold jumps;
+  // under 28 px a gold dot on each mark counted, o.num: numbered), o.half: the halfway mark, o.zoom [lo, hi]: part of the ruler, torn ends
   function mlPic(R, o) {
-    o = o || {}; const zm = o.zoom, lo = zm ? Math.max(R.labs[0], zm[0]) : R.labs[0], hi = zm ? Math.min(R.labs[R.labs.length - 1], zm[1]) : R.labs[R.labs.length - 1];
-    const k = Math.min(zm ? 160 : 110, 600 / (hi - lo)), X = v => 30 + (v - lo) * k, W = X(hi) + 74, fine = R.dv / R.per, labs = R.labs.filter(v => v >= lo - 1e-9 && v <= hi + 1e-9);
-    const yr = 112, ring = o.ring || [];
-    let s = defs + `<rect x="${X(lo) - 14}" y="${yr}" width="${X(hi) - X(lo) + 40}" height="62" rx="4" fill="#fdf3c4" stroke="${INK}" stroke-width="2"/>`;
-    const n = Math.round((hi - lo) / fine), i0 = Math.round((lo - R.labs[0]) / fine);
+    o = o || {}; const zm = o.zoom, L0 = R.labs[0], LN = R.labs[R.labs.length - 1];
+    const lo = zm ? Math.max(L0, zm[0]) : L0, hi = zm ? Math.min(LN, zm[1]) : LN, cutL = lo > L0 + 1e-9, cutR = hi < LN - 1e-9;
+    const k = zm ? Math.min(160, 560 / (hi - lo)) : 560 / (hi - lo), X = v => (cutL ? 44 : 30) + (v - lo) * k, bl = X(lo) - (cutL ? 28 : 14), br = X(hi) + (cutR ? 30 : 26), W = br + 48, fine = R.dv / R.per, labs = R.labs.filter(v => v >= lo - 1e-9 && v <= hi + 1e-9);
+    const yr = 112, ring = o.ring || [], sp = k * R.dv;
+    let s = defs + `<path d="${mlBox(bl, yr, br, yr + 62, cutL, cutR)}" fill="#fdf3c4" stroke="${INK}" stroke-width="2"/>`;
+    const n = Math.round((hi - lo) / fine), i0 = Math.round((lo - L0) / fine);
     for (let i = 0; i <= n; i++) { const v = lo + i * fine, lab = (i + i0) % R.per === 0, mid = !lab && R.per % 2 === 0 && (i + i0) % (R.per / 2) === 0;
       s += `<line x1="${X(v).toFixed(1)}" x2="${X(v).toFixed(1)}" y1="${yr}" y2="${yr + (lab ? 24 : mid ? 17 : 11)}" stroke="${INK}" stroke-width="${lab ? 2.4 : 1.4}"/>`; }
     labs.forEach(v => { const t = String(v), x = X(v);
       if (ring.some(r => mlNear(r, v, 1e-6))) s += `<circle cx="${x}" cy="${yr + 42}" r="${t.length > 2 ? 22 : 17}" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`;
-      s += txt(x, yr + 43, t, { size: t.length > 2 || k < 30 ? 17 : 21 }); });
+      s += txt(x, yr + 43, t, { size: sp < 50 ? 17 : t.length > 2 ? 19 : 21 }); });
     ring.filter(r => !labs.some(v => mlNear(r, v, 1e-6))).forEach(r => { s += `<circle cx="${X(r)}" cy="${yr + 6}" r="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; });
-    if (R.unit) s += txt(X(hi) + 48, yr + 43, R.unit, { size: 18, fill: '#555' });
-    const xs = R.s < lo ? X(lo) - 14 : X(R.s), xe = R.e > hi ? X(hi) + 26 : X(R.e);
-    if (o.obj !== false) s += `<rect x="${xs}" y="26" width="${xe - xs}" height="26" rx="6" fill="#F6C945" stroke="${INK}" stroke-width="2"/>`
-      + [R.s, R.e].filter(v => v >= lo - 1e-9 && v <= hi + 1e-9).map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="39" y2="${yr}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
-    if (o.half != null) s += `<line x1="${X(o.half)}" x2="${X(o.half)}" y1="${yr - 40}" y2="${yr + 26}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="6 4"/>` + txt(X(o.half), yr - 50, 'halfway', { size: 15, fill: GOLD });
-    if (o.jumps) { const [a, b, st] = o.jumps; for (let v = a; v < b - 1e-9; v += st) { const e = Math.min(b, v + st), xa = X(v), xb = X(e), hgt = Math.min(30, (xb - xa) * .8 + 4);
-      s += `<path d="M${(xa + 1.5).toFixed(1)} ${yr - 2}Q${((xa + xb) / 2).toFixed(1)} ${(yr - 2 - hgt).toFixed(1)} ${(xb - 1.5).toFixed(1)} ${yr - 2}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; } }
-    return svg(Math.round(W), yr + 74, s);
+    if (R.unit) s += txt(br + 24, yr + 43, R.unit, { size: 18, fill: '#555' });
+    const xs = R.s < lo ? bl : X(R.s), xe = R.e > hi ? br : X(R.e);
+    if (o.obj !== false) s += mlObj(xs, xe, 39, R.look, R.s < lo, R.e > hi)
+      + [R.s, R.e].filter(v => v >= lo - 1e-9 && v <= hi + 1e-9).map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${R.look && R.look.line ? 43 : 52}" y2="${yr}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
+    if (cutL || cutR) s += txt(o.obj === false ? br : bl, o.obj === false ? yr - 44 : 10, 'zoomed in', { size: 15, w: 400, fill: '#777', anchor: o.obj === false ? 'end' : 'start' });
+    if (o.half != null) s += `<line x1="${X(o.half)}" x2="${X(o.half)}" y1="${yr - 40}" y2="${yr + 66}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="6 4"/>` + txt(X(o.half), yr + 82, 'halfway', { size: 17, fill: GOLD });
+    if (o.jumps) { const [a, b, st] = o.jumps, small = o.num || (X(Math.min(b, a + st)) - X(a)) < 34; let c = 0;
+      for (let v = a; v < b - 1e-9; v += st) { const e = Math.min(b, v + st), xa = X(v), xb = X(e), hgt = Math.min(30, (xb - xa) * .8 + 4); c++;
+        if (small) s += `<circle cx="${xb.toFixed(1)}" cy="${yr - 8}" r="4.5" fill="${GOLD}"/>` + (o.num ? txt(xb.toFixed(1), yr - 24, String(c), { size: 14, fill: GOLD }) : '');
+        else s += `<path d="M${(xa + 1.5).toFixed(1)} ${yr - 2}Q${((xa + xb) / 2).toFixed(1)} ${(yr - 2 - hgt).toFixed(1)} ${(xb - 1.5).toFixed(1)} ${yr - 2}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; } }
+    const H = yr + (o.half != null ? 94 : 74);
+    return o.obj === false ? svgV(Math.round(W), yr - 56, H - (yr - 56), s) : svg(Math.round(W), H, s);
   }
-  // cubes or paper clips drawn again under the object: o.ring: the first piece under the object in gold; o.jumps: a gold jump over each piece under it
+  // cubes, paper clips or meter sticks drawn again under the object: o.ring: the first piece under the object in gold; o.jumps: a gold jump over each piece under it
   function mlUnits(U, o) {
-    o = o || {}; const N = U.row.length, g = Math.min(56, 560 / N), x0 = 24, X = i => x0 + i * g, a = X(U.first), b = X(U.first + U.n);
-    let s = defs + `<rect x="${a}" y="16" width="${b - a}" height="30" rx="6" fill="#F6C945" stroke="${INK}" stroke-width="2"/>`
-      + [a, b].map(x => `<line x1="${x}" x2="${x}" y1="31" y2="${U.unit === 'cube' ? 96 : 104}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
+    o = o || {}; const N = U.row.length, stick = U.unit === 'meter stick', cube = U.unit === 'cube';
+    const g = stick ? Math.min(200, 560 / N) : cube ? Math.min(90, 560 / N) : Math.min(110, 560 / N), x0 = 24, X = i => x0 + i * g, a = X(U.first), b = X(U.first + U.n);
+    const yU = cube ? 96 : 104, hU = cube ? g : stick ? 26 : g * .26;
+    let s = defs + mlObj(a, b, 31, U.look) + [a, b].map(x => `<line x1="${x}" x2="${x}" y1="${U.look && U.look.line ? 35 : 44}" y2="${yU}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
     U.row.forEach((r, i) => { const inn = i >= U.first && i < U.first + U.n, rg = o.ring && i === U.first, x = X(i);
-      if (U.unit === 'cube') s += `<rect x="${x}" y="96" width="${g}" height="${g}" fill="${inn ? '#7cc16b' : '#ececec'}" stroke="${rg ? GOLD : INK}" stroke-width="${rg ? 4 : 1.8}"/>`;
-      else s += `<rect x="${x + 2}" y="${104}" width="${g - 4}" height="${g * .26}" rx="${g * .13}" fill="none" stroke="${rg ? GOLD : '#6b7480'}" stroke-width="${rg ? 4.5 : 3.5}"/><rect x="${x + 9}" y="${104 + g * .07}" width="${g - 18}" height="${g * .12}" rx="${g * .06}" fill="none" stroke="#6b7480" stroke-width="2.5"/>`; });
+      if (cube) s += `<rect x="${x}" y="${yU}" width="${g}" height="${g}" fill="${inn ? '#7cc16b' : '#ececec'}" stroke="${rg ? GOLD : INK}" stroke-width="${rg ? 4 : 1.8}"/>`;
+      else if (stick) { const cs = i % 2 ? ['#2f6fd1', '#ffffff'] : ['#d62828', '#f2c300'];
+        for (let j = 0; j < 10; j++) s += `<rect x="${(x + j * g / 10).toFixed(1)}" y="${yU}" width="${(g / 10).toFixed(1)}" height="${hU}" fill="${cs[j % 2]}"/>`;
+        s += `<rect x="${x}" y="${yU}" width="${g}" height="${hU}" fill="none" stroke="${rg ? GOLD : INK}" stroke-width="${rg ? 4.5 : 2.6}"/>` + txt(x + g / 2, yU + hU + 20, '1 m', { size: 20 }); }
+      else s += `<rect x="${x + 2}" y="${yU}" width="${g - 4}" height="${hU}" rx="${g * .13}" fill="none" stroke="${rg ? GOLD : '#6b7480'}" stroke-width="${rg ? 4.5 : 3.5}"/><rect x="${x + 9}" y="${yU + g * .07}" width="${g - 18}" height="${g * .12}" rx="${g * .06}" fill="none" stroke="#6b7480" stroke-width="2.5"/>`; });
     if (o.jumps) for (let i = 0; i < U.n; i++) { const xa = X(U.first + i), xb = xa + g; s += `<path d="M${xa + 3} 90Q${xa + g / 2} ${90 - Math.min(26, g * .5)} ${xb - 3} 90" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; }
-    return svg(Math.round(X(N) + 24), U.unit === 'cube' ? 96 + g + 12 : 104 + g * .26 + 16, s);
+    return svg(Math.round(X(N) + 24), Math.round(yU + hU + (stick ? 42 : cube ? 12 : 16)), s);
   }
   T.push({ id: 'measure-length', match(t, ctx) {
     ctx = ctx || {};
@@ -10654,105 +10719,130 @@
     let w = cmdWords(ctx.el) || t;
     w = w.replace(/^[^\w★]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/says|True|False|Circle|\bYes\b|\bNo\b|right\?|Draw|each|both|\bA\b|\bB\b|arrows?|longer|shorter|Explain|estimate|[Ww]hy|different|tall|height|1\/2|Which|compare|order/.test(w)) return null;
-    const NM = String.raw`([a-z]+(?: [a-z]+)?)`, UNIT = String.raw`(?:cm|mm|m|inches|in|cubes|paper clips)`;
-    const NEAR = String.raw`(?: to the nearest (half inch|quarter inch|inch|centimeter|cm|meter))?`;
-    let name = null, near = null, inMM = false, cubesQ = false, notZero = false, startAt = null, between = false;
+    const NM = String.raw`([a-z]+(?: [a-z]+)?)`, UNIT = String.raw`(?:cm|mm|m|inches|in|cubes|paper clips)`, FU = String.raw`(?:cm|inches|in|m)`;
+    const NEAR = String.raw`(?:,? to the nearest (half inch|quarter inch|inch|centimeter|cm|meter))?`, INU = String.raw`(?: in (millimeters|centimeters|inches|meters))?`;
+    let name = null, near = null, inMM = false, inU = null, cubesQ = false, notZero = false, startAt = null, between = false, overCube = null, frame = null, fs = null, fe = null;
     const ok = [
-      [String.raw`(?:Find|Measure) the length of the ${NM}(?: in (millimeters))?${NEAR}\.`, m => { name = m[1]; inMM = !!m[2]; near = m[3] || null; }],
+      [String.raw`(?:Find|Measure) the length of the ${NM}${INU}${NEAR}[.:]`, m => { name = m[1]; inU = m[2] || null; near = m[3] || null; }],
       [String.raw`Measure the ${NM}${NEAR}\.`, m => { name = m[1]; near = m[2] || null; }],
-      [String.raw`How long is (?:the ${NM}|it)${NEAR}\?`, m => { name = m[1] || name; near = m[2] || near; }],
+      [String.raw`How long is (?:the ${NM}|it)${INU}${NEAR}\?`, m => { name = m[1] || name; inU = m[2] || inU; near = m[3] || near; }],
       [String.raw`How many (cubes|paper clips) long is (?:the ${NM}|it)\?`, m => { cubesQ = m[1]; name = m[2] || name; }],
       [String.raw`Count the (cubes|paper clips)\.`, m => { cubesQ = m[1]; }],
       [String.raw`Now measure the same ${NM} with paper clips\.`, m => { name = m[1]; cubesQ = 'paper clips'; }],
       [String.raw`Count the (?:inches|centimeters)\.`, () => {}],
       [String.raw`The ${NM} does not start at (?:0|the first cube)\.`, m => { name = m[1]; notZero = true; }],
-      [String.raw`The ${NM} starts at (\d+)\.`, m => { name = m[1]; notZero = true; startAt = +m[2]; }],
+      [String.raw`The ${NM} starts over cube (\d+)\.`, m => { name = m[1]; notZero = true; overCube = +m[2]; }],
+      [String.raw`The ${NM} starts at (\d+)\.`, m => { name = m[1]; startAt = +m[2]; notZero = startAt > 0; }],
       [String.raw`The end is between 2 marks\.`, () => { between = true; }],
       [String.raw`Find its length${NEAR}\.`, m => { near = m[1] || near; }],
+      [String.raw`Start: ${FU}? ?End: ${FU}? ?(\d+) − (\d+) = ${FU}`, m => { frame = 'full'; fe = +m[1]; fs = +m[2]; }],
+      [String.raw`^\s*− = ${FU}\s*$`, () => { frame = 'sub'; }],
       [String.raw`(?:The ${NM}|It) is (?:about )?${UNIT}(?: long)?\.`, () => {}]];
     let rest = w;
     for (const [r, f] of ok) rest = rest.replace(new RegExp(r, 'g'), (...m) => { f(m); return ' '; });
     if (rest === w || !/^[\s.]*(?:(?:about|and|cm|mm|m|inches|in|cubes|paper clips)[\s.]*)*$/.test(rest)) return null;
-    const wantCMM = /\bcm and mm\b/.test(rest), wantMM = inMM || /^\s*mm[\s.]*$/.test(rest), tU = (/\b(cm|mm|m|inches|in)\b/.exec(rest.replace(/cm and mm/, '')) || [])[1];
+    if (inU === 'millimeters') inMM = true;
+    const wantCMM = /\bcm and mm\b/.test(rest), wantMM = inMM || /^\s*mm[\s.]*$/.test(rest);
+    const tU = (/\b(cm|mm|m|inches|in)\b/.exec(rest.replace(/cm and mm/, '')) || [])[1] || { millimeters: 'mm', centimeters: 'cm', inches: 'in', meters: 'm' }[inU];
     const M = mlRead(ctx.el); if (!M) return null;
     if (name === 'same') return null;
-    const nm = name ? `the ${name}` : 'the object', Nm = nm.charAt(0).toUpperCase() + nm.slice(1);
+    const nm = name ? `the ${name}` : 'the object', Nm = nm.charAt(0).toUpperCase() + nm.slice(1), look = mlLook(name, M.fill);
     let kind, make, see, qk;
     if (M.kind === 'units') {
-      if (!cubesQ && !/cubes|paper clips/.test(rest)) return null;
-      const one = M.unit, many = one + 's';
-      if ((cubesQ || (/cubes|paper clips/.exec(rest) || [])[0]) !== many || near || between || startAt != null || inMM || wantCMM) return null;
+      if (frame) return null;
+      const one = M.unit, many = one + 's', stick = one === 'meter stick';
+      if (stick) { if (cubesQ || tU !== 'm' || near || between || startAt != null || notZero || M.first > 0) return null; }
+      else {
+        if (!cubesQ && !/cubes|paper clips/.test(rest)) return null;
+        if ((cubesQ || (/cubes|paper clips/.exec(rest) || [])[0]) !== many || near || between || startAt != null || inMM || wantCMM) return null;
+      }
       if (M.noObj && name !== 'cube train') return null;
-      if (notZero !== (M.first > 0) || !name && M.first === 0 && !/cube train/.test(w) && !/\bit\b/.test(w)) return null;
+      if (notZero !== (M.first > 0) || overCube != null && overCube !== M.first + 1 || !name && M.first === 0 && !/cube train/.test(w) && !/\bit\b/.test(w)) return null;
       kind = 'units';
-      const pic = o => () => mlUnits(M, o);
-      make = [{ text: `Put ${many} in a line along ${nm}. Start at one end. Leave no gaps.`, pic: pic({}) }, { text: `Touch each ${one} under ${nm} and count.` }];
-      const s1 = M.first ? { text: `${Nm} does not start at the first ${one}. Find the ${one} under the start of ${nm}.`, pic: pic({ ring: true }) }
-        : { text: `The ${many} start at one end of ${nm}. There are no gaps.`, pic: pic({ ring: true }) };
-      const s2 = { text: `Count ${M.first ? 'only ' : ''}the ${many} under ${nm}, from one end to the other. Touch each one once.`, pic: pic({ jumps: true }) };
-      see = [s1, s2, { text: `So write how many ${many} long it is.` }];
-      qk = [{ text: `${M.first ? `${Nm} does not start at the first ${one}. ` : ''}Count the ${many} under ${nm}, from one end to the other.`, pic: pic({ jumps: true }) }];
+      const U = Object.assign({}, M, { look }), pic = o => () => mlUnits(U, o);
+      if (stick) {
+        make = [{ text: `Lay meter sticks end to end along ${nm}. Leave no gaps.`, pic: pic({}) }, { text: 'Touch each meter stick and count.' }];
+        see = [{ text: `The meter sticks start at one end of ${nm}. They go end to end with no gaps.`, pic: pic({ ring: true }) },
+          { text: 'Count the meter sticks, from one end to the other. Each one is 1 m.', pic: pic({ jumps: true }) }, { text: 'So write the length in meters.' }];
+        qk = [{ text: 'Count the meter sticks, from one end to the other. Each one is 1 m.', pic: pic({ jumps: true }) }];
+      } else {
+        make = M.first ? [{ text: `Put ${nm} on a row of ${many}. It does not start at the first ${one}.`, pic: pic({}) }, { text: `Touch only the ${many} under ${nm} and count.` }]
+          : [{ text: `Put ${many} in a line along ${nm}. Start at one end. Leave no gaps.`, pic: pic({}) }, { text: `Touch each ${one} under ${nm} and count.` }];
+        const s1 = M.first ? { text: overCube ? `${Nm} starts over ${one} ${overCube}, not the first ${one}.` : `${Nm} does not start at the first ${one}. Find the ${one} under the start of ${nm}.`, pic: pic({ ring: true }) }
+          : { text: `The ${many} start at one end of ${nm}. There are no gaps.`, pic: pic({ ring: true }) };
+        const s2 = { text: `Count ${M.first ? 'only ' : ''}the ${many} under ${nm}, from one end to the other. Touch each one once.`, pic: pic({ jumps: true }) };
+        see = [s1, s2, { text: `So write how many ${many} long it is.` }];
+        qk = [{ text: `${M.first ? `${Nm} does not start at the first ${one}. ` : ''}Count the ${many} under ${nm}, from one end to the other.`, pic: pic({ jumps: true }) }];
+      }
     } else {
       if (cubesQ || /cubes|paper clips/.test(rest)) return null;
-      const R = M, s = R.s, e = R.e, fine = R.dv / R.per, onG = (v, st) => Math.abs(v / st - Math.round(v / st)) < .06;
-      const unit = R.unit || (tU === 'inches' ? 'in' : tU) || ''; if (!unit) return null;
+      const s = M.s, e = M.e, onG = (v, st) => Math.abs(v / st - Math.round(v / st)) < .06;
+      const nearU = near ? { 'half inch': 'in', 'quarter inch': 'in', inch: 'in', centimeter: 'cm', cm: 'cm', meter: 'm' }[near] : '';
+      const unit = M.unit || (tU === 'inches' ? 'in' : tU) || nearU || (/inch/.test(String((window.LESSON || {}).id || '')) ? 'in' : ''); if (!unit) return null;
       if (tU && (tU === 'inches' ? 'in' : tU) !== unit && !(tU === 'mm' && unit === 'cm')) return null;
       if (wantMM && unit !== 'cm' && unit !== 'mm' || wantCMM && unit !== 'cm') return null;
-      if (near && !{ 'half inch': 'in', 'quarter inch': 'in', inch: 'in', centimeter: 'cm', cm: 'cm', meter: 'm' }[near].includes(unit)) return null;
-      const U1 = unit === 'in' ? 'inch' : unit;
+      if (near && nearU !== unit) return null;
+      const R = Object.assign({}, M, { unit, look }), U1 = unit === 'in' ? 'inch' : unit, tool = unit === 'm' ? 'measuring tape' : 'ruler';
       if (!onG(s, R.dv === 1 ? 1 : R.dv) || !(e > s) || startAt != null && Math.abs(startAt - s) > 1e-6 || notZero !== (s > 0)) return null;
+      if (frame && (!s || !onG(e, 1) || frame === 'full' && (fe !== e || fs !== s))) return null;
       const pic = o => () => mlPic(R, o), start = s === 0 ? `One end of ${nm} is lined up with 0.` : `${Nm} does not start at 0. It starts at ${s}.`;
-      const mkLine = s === 0 ? `Put a ruler along ${nm}. Line up 0 with one end.` : `Put a ruler along ${nm}. Look: one end is at ${s}, not at 0.`;
+      const mkLine = s === 0 ? `Put a ${tool} along ${nm}. Line up 0 with one end.` : `Put a ${tool} along ${nm}. Look: one end is at ${s}, not at 0.`;
       const nearWhole = near && !/half|quarter/.test(near) || between;
       if (R.dv !== 1 && !(unit === 'mm' && R.dv === 10 && R.per === 10)) return null;
       if (nearWhole) {
-        if (R.dv !== 1 || onG(e, 1) || onG(e - .5, 1) || wantMM || wantCMM) return null;
+        if (R.dv !== 1 || onG(e, 1) || onG(e - .5, 1) || wantMM || wantCMM || frame) return null;
         kind = 'nearest'; const a = Math.floor(e), b = a + 1;
         make = [{ text: mkLine, pic: pic({}) }, { text: `Look at the other end. Find the 2 whole numbers it is between.` }];
-        see = [{ text: `${start} The other end is between ${a} and ${b}.`, pic: pic({ ring: s ? [s, a, b] : [a, b] }) },
-          { text: `The halfway mark is ${a} and a half. Before it, the end is nearer to ${a}. Past it, the end is nearer to ${b}.`, pic: pic({ ring: [a, b], half: a + .5 }) }];
-        if (s) see.push({ text: `${Nm} starts at ${s}, not 0. Take ${s} away from the nearer number.` });
+        see = [{ text: start, pic: pic({ ring: [s] }) }, { text: `The other end is between ${a} and ${b}.`, pic: pic({ ring: [a, b] }) },
+          { text: `Find the halfway mark: ${a} and a half.`, pic: pic({ ring: [a, b], half: a + .5 }) },
+          { text: `Is the end before the halfway mark, or past it? Before: nearer to ${a}. Past: nearer to ${b}.` }];
+        if (s) see.push({ text: `Take ${s} away from the nearer number.` });
         see.push({ text: `So write the length to the nearest ${unit === 'in' ? 'inch' : unit === 'cm' ? 'centimeter' : 'meter'}.` });
         qk = [{ text: `The end is between ${a} and ${b}. Is it before or past the halfway mark?${s ? ` Then take away ${s}.` : ''}`, pic: pic({ ring: [a, b], half: a + .5 }) }];
       } else if (unit === 'mm') {   // a mm ruler labeled 0, 10, 20 ...
-        if (s !== 0 || !onG(e, 1) || wantCMM || tU && tU !== 'mm') return null;
+        if (s !== 0 || !onG(e, 1) || wantCMM || tU && tU !== 'mm' || frame) return null;
         kind = 'mm-labels'; const k0 = Math.floor(e / 10 + 1e-9) * 10, r = Math.round(e - k0);
-        make = [{ text: mkLine, pic: pic({}) }, { text: 'Find the labeled mark just before the other end. Touch each small mark after it, up to the end, and count.' }];
-        see = [{ text: `The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.`, pic: pic({ ring: [0, 10], jumps: [0, 10, 1], obj: false, zoom: [0, 20] }) },
+        make = [{ text: mkLine, pic: pic({}) }, { text: r ? 'Find the labeled mark just before the other end. Touch each small mark after it, up to the end, and count.' : 'Look at the other end. Is it right on a labeled mark?' }];
+        see = [{ text: `The labels go up in 10s. Between 2 labels there are 10 small steps. Each step is 1 mm.`, pic: pic({ ring: [0, 10], jumps: [0, 10, 1], obj: false, zoom: [0, 20], num: true }) },
           r ? { text: `${start} The last labeled mark before the other end is ${k0} mm.`, pic: pic({ ring: [k0] }) } : { text: `${start} The other end is right on a labeled mark. Read the label.`, pic: pic({}) }];
         if (r) see.push({ text: `Count on the small marks from ${k0} mm to the end, 1 mm each.`, pic: pic({ ring: [k0], jumps: [k0, e, 1], zoom: [k0 - 10, k0 + 20] }) });
         see.push({ text: 'So write the length.' });
         qk = [{ text: r ? `Start at ${k0} mm, the last labeled mark before the end. Count on the small marks, 1 mm each.` : 'The end is right on a labeled mark. Read the label.', pic: pic(r ? { ring: [k0], jumps: [k0, e, 1], zoom: [k0 - 10, k0 + 20] } : {}) }];
       } else if (wantMM || wantCMM) {   // a cm ruler with mm marks
-        if (R.per !== 10 || s !== 0 || !onG(e, .1) || tU && tU !== 'mm' && !wantCMM) return null;
+        if (R.per !== 10 || s !== 0 || !onG(e, .1) || tU && tU !== 'mm' && !wantCMM || frame) return null;
         const ec = Math.floor(e + 1e-9), r = Math.round((e - ec) * 10);
         if (wantCMM && (!r || !ec)) return null;
         kind = wantCMM ? 'cm-mm' : 'mm';
         make = [{ text: mkLine, pic: pic({}) }, { text: 'Count the cm first. Then count the small marks after the last cm. Each small mark is 1 mm.' }];
-        see = [{ text: wantCMM ? 'Each cm has 10 small steps. Each step is 1 mm.' : 'Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.', pic: pic({ ring: [0, 1], jumps: [0, 1, .1], obj: false, zoom: [0, 2] }) }];
+        see = [{ text: wantCMM ? 'Each cm has 10 small steps. Each step is 1 mm.' : 'Each cm has 10 small steps. Each step is 1 mm, and 1 cm = 10 mm.', pic: pic({ ring: [0, 1], jumps: [0, 1, .1], obj: false, zoom: [0, 2], num: true }) }];
         if (!r) see.push({ text: `${start} The other end is right on a cm mark. Jump 10 mm for each cm, from 0 to the end.`, pic: pic({ jumps: [0, e, 1] }) });
-        else see.push({ text: `${start} The last cm mark before the other end is ${ec} cm.${wantMM && ec ? ` ${ec} cm = ${ec * 10} mm.` : ''}`, pic: pic({ ring: [ec] }) },
+        else if (wantCMM) see.push({ text: `${start} Find the last cm mark before the other end.`, pic: pic({ ring: [ec] }) },
+          { text: 'Count the small marks from that cm mark to the end, 1 mm each.', pic: pic({ ring: [ec], jumps: [ec, e, .1], zoom: [ec - 1, ec + 2] }) });
+        else see.push({ text: `${start} The last cm mark before the other end is ${ec} cm.${ec ? ` ${ec} cm = ${ec * 10} mm.` : ''}`, pic: pic({ ring: [ec] }) },
           { text: `Count the small marks from ${ec} cm to the end, 1 mm each.`, pic: pic({ ring: [ec], jumps: [ec, e, .1], zoom: [ec - 1, ec + 2] }) });
         see.push({ text: wantCMM ? 'So write the cm and the mm.' : r && ec ? 'So add the mm and write the length in mm.' : 'So write the length in mm.' });
         qk = [{ text: r ? `Find the last cm mark before the end. Then count the small marks after it, 1 mm each.` : 'Jump 10 mm for each cm, from 0 to the end.', pic: pic(r ? { ring: [ec], jumps: [ec, e, .1], zoom: [ec - 1, ec + 2] } : { jumps: [0, e, 1] }) }];
-      } else if (!onG(e, 1) || !onG(s, 1)) {   // half and quarter inches
-        if (unit !== 'in' || R.per === 10 || near === 'inch') return null;
+      } else if (!onG(e, 1) || !onG(s, 1)) {   // half and quarter inches (never zoomed: a quarter inch reads well at full size)
+        if (unit !== 'in' || R.per === 10 || near === 'inch' || frame) return null;
         const half = near === 'half inch' || R.per === 2, st = half ? .5 : .25, pp = half ? 2 : 4;
         if (!onG(e, st) || !onG(s, 1) || R.per % pp) return null;
-        kind = 'inch-fraction'; const ew = Math.floor(e + 1e-9);
+        kind = 'inch-fraction'; const ew = Math.floor(e + 1e-9), q = Math.round((e - ew) / st);
         make = [{ text: mkLine, pic: pic({}) }, { text: `Count the whole inches. Then count the small ${half ? 'half' : 'quarter'} inch steps after the last whole inch.` }];
-        see = [{ text: `Each inch has ${pp} equal parts. Each small step is 1/${pp} inch.`, pic: pic({ ring: [s, s + 1], jumps: [s, s + 1, st], obj: false, zoom: [s, s + 2] }) },
-          { text: s ? `${start} Jump 1 inch at a time from ${s} to ${ew}, the last whole inch before the other end.` : `${start} The last whole inch before the other end is ${ew}.`, pic: pic(s ? { ring: [s, ew], jumps: [s, ew, 1] } : { ring: [ew] }) },
-          { text: `Count on the small steps from ${ew} to the end, 1/${pp} inch each.`, pic: pic({ ring: [ew], jumps: [ew, e, st], zoom: [ew - 1, ew + 2] }) },
-          { text: s ? 'So write how long it is from the start to the end, as a mixed number.' : 'So write the length as a mixed number.' }];
-        qk = [{ text: `Each small step is 1/${pp} inch. ${s ? `Start at ${s}. ` : ''}Count the whole inches, then the small steps to the end.`, pic: pic({ ring: [ew], jumps: [ew, e, st], zoom: [ew - 1, ew + 2] }) }];
+        see = [{ text: `Each inch has ${pp} equal parts. Each small step is 1/${pp} inch.`, pic: pic({ ring: [s, s + 1], jumps: [s, s + 1, st], obj: false, num: true }) }];
+        if (s) see.push({ text: start, pic: pic({ ring: [s] }) }, { text: `Jump 1 inch at a time from ${s} to ${ew}. Count the jumps.`, pic: pic({ ring: [s, ew], jumps: [s, ew, 1] }) });
+        else see.push({ text: `${start} The last whole inch before the other end is ${ew}.`, pic: pic({ ring: [ew] }) });
+        see.push({ text: `Count on the small steps from ${ew} to the end, 1/${pp} inch each.`, pic: pic({ ring: [ew], jumps: [ew, e, st] }) });
+        if (pp === 4 && q === 2) see.push({ text: '2 quarter steps are the same as 1 half inch.' });
+        see.push({ text: s ? 'So write how long it is from the start to the end: the whole inches and the part of an inch.' : 'So write the whole inches and the part of an inch.' });
+        qk = [{ text: `Each small step is 1/${pp} inch. ${s ? `Start at ${s}. ` : ''}Count the whole inches, then the small steps to the end.`, pic: pic({ ring: [ew], jumps: [ew, e, st] }) }];
       } else {   // whole units
         if (R.dv !== 1 || tU === 'mm') return null;
         kind = s ? 'not-zero' : 'zero';
-        make = [{ text: mkLine, pic: pic({}) }, { text: `Put a finger on ${s}. Jump along the ruler 1 ${U1} at a time to the other end, and count.` }];
-        see = [{ text: start, pic: pic({ ring: [s] }) },
-          { text: `Jump 1 ${U1} at a time from ${s} to the other end of ${nm}. Count the jumps.${s ? ` Do not start from 0. You can also take ${s} away from the number at the other end.` : ''}`, pic: pic({ ring: [s], jumps: [s, e, 1] }) },
-          { text: 'So write the length.' }];
+        make = [{ text: mkLine, pic: pic({}) }, { text: `Put a finger on ${s}. Jump along the ${tool} 1 ${U1} at a time to the other end, and count.` }];
+        see = [{ text: start, pic: pic({ ring: [s] }) }];
+        if (s) see.push({ text: `Jump 1 ${U1} at a time from ${s} to the other end. Count the jumps.`, pic: pic({ ring: [s], jumps: [s, e, 1] }) }, { text: `Check: read the number at the other end. Take ${s} away.` });
+        else see.push({ text: `Jump 1 ${U1} at a time from 0 to the other end of ${nm}. Count the jumps.`, pic: pic({ ring: [s], jumps: [s, e, 1] }) });
+        see.push({ text: frame === 'full' ? 'So write the start, the end and the length.' : frame === 'sub' ? 'So write the subtraction.' : 'So write the length.' });
         qk = [{ text: `${s ? `${Nm} starts at ${s}, not 0. ` : `${Nm} starts at 0. `}Jump 1 ${U1} at a time to the other end, and count.`, pic: pic({ ring: [s], jumps: [s, e, 1] }) }];
       }
     }
