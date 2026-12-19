@@ -149,12 +149,12 @@
     var iv = g.path === "iv", G = calGrade(g), out = [], sls = iv ? [g.strand] : (L.start || []).map(function (i) { return String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; }).filter(Boolean);
     var T = function (o) { o.date = g.moved[o.key] || o.cal; o.moved = !!g.moved[o.key] && g.moved[o.key] !== o.cal; o.state = g.given[o.key] || ""; o.prev = !!prev; out.push(o); };
     var xd = examDay(L);
-    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment", sub: strandName(D, sl) + " · day 1 · places students", cal: L.a, must: true, slug: sl }); });
+    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: "Day 1 · places students", cal: L.a, must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
       if (last && last.date) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: last.date, must: true, unit: r.id }); });
     if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
-    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again", sub: strandName(D, sl) + " · shows growth since day 1. Give it or skip it.", cal: xd, must: false, slug: sl }); });
+    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again · " + strandName(D, sl), sub: "Shows growth since day 1. Give it or skip it.", cal: xd, must: false, slug: sl }); });
     return out;
   }
 
@@ -287,7 +287,7 @@
     var g = v.g, t = today(), all = (v.old || []).concat(v.tests, quizzesOf(v, D));
     all.forEach(function (x) { x.tag = TAGS[x.kind] || ""; x.files = aLinks(Object.assign({ pace: g.pace }, x), D); });
     all.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : KORD[a.kind] - KORD[b.kind]; });
-    var late = all.filter(function (x) { return !x.state && x.date < t && x.date >= g.since && x.kind !== "unit" && x.kind !== "quiz"; });
+    var late = all.filter(function (x) { return !x.state && x.must && x.date < t && x.date >= g.since && x.kind !== "unit" && x.kind !== "quiz"; });   // an optional one (strand again) waits in Past assessments
     var soon = all.filter(function (x) { return !x.state && x.date >= t; });
     var up = late[0] || soon[0] || null, next = soon.filter(function (x) { return x !== up; }).slice(0, 3);
     var past = all.filter(function (x) { return x !== up && next.indexOf(x) < 0 && (x.date < t || x.state); }).reverse();
@@ -352,18 +352,18 @@
   }
   function Pop(props) {
     var P = props.P, p = P.pop, v = props.v, g = v.g; if (!p) return null;
-    var head, body;
+    var head, body;   // look the item up again: a mark, Mark given or a new date re-renders the pop-up with fresh data
     if (p.q) {
-      var q = p.q, i = v.seq.indexOf(q), code = codeOf(q.x);
+      var q = v.seq.find(function (y) { return y.key === p.q.key; }) || p.q, i = v.seq.indexOf(q), code = codeOf(q.x);
       head = [["Lesson " + (i + 1) + " of " + v.seq.length, q.date ? nice(q.date) : "", code].filter(Boolean).join(" · "), h("b", null, q.x.title)];
       body = h("div", { className: "mt-poprow" }, h(Row, { q: q, g: g }));
     } else {
-      var x = p.x;
-      head = [nice(x.date) + " · " + whenTxt(x.date), h("b", null, h(Tag, { k: x.kind }, x.tag), " ", x.name)];
+      var x = (props.A.all || []).find(function (y) { return y.key === p.x.key; }) || p.x;
+      head = [nice(x.date) + " · " + whenTxt(x.date), h("b", null, h(Tag, { k: x.kind }, x.tag), " ", x.name, !x.must ? h("em", { className: "mt-opt" }, "Optional") : null)];
       body = h("div", { className: "mt-popa" }, h("div", { className: "mt-popl mono" }, "Give it"), h(AssessActs, { x: x, g: g }),
         h("p", { className: "mt-fine" }, x.sub), h(MoveDate, { x: x, g: g }));
     }
-    return h("div", { className: "mt-pop", role: "dialog", "aria-label": p.q ? p.q.x.title : p.x.name, "data-mt-pop": p.id, style: { top: p.top, left: p.left, width: p.w }, onMouseEnter: P.stay, onMouseLeave: function () { if (!p.pin) P.leave(); } },
+    return h("div", { className: "mt-pop", role: "dialog", "aria-label": p.q ? p.q.x.title : p.x.name, "data-mt-popkind": p.q ? "lesson" : "assessment", "data-mt-pop": p.id, style: { top: p.top, left: p.left, width: p.w }, onMouseEnter: P.stay, onMouseLeave: function () { if (!p.pin) P.leave(); } },
       h("div", { className: "mt-poph" }, h("div", null, h("span", { className: "mono" }, head[0]), head[1]),
         h("button", { type: "button", className: "mt-close", onClick: P.close, "aria-label": "Close" }, "Close ×")),
       body, !p.pin ? h("div", { className: "mt-pophint" }, "Click to keep this open.") : null);
@@ -437,7 +437,7 @@
         h(ToEnd, { v: v, A: A, P: P, allS: allS }),
         v.back.length ? h("div", { className: "mt-sec" }, h("button", { type: "button", className: "mt-fold", "aria-expanded": backS[0], onClick: function () { backS[1](!backS[0]); } }, h("span", { className: "mt-car" + (backS[0] ? " up" : ""), "aria-hidden": "true" }, "▾"), (backS[0] ? "Hide " : "Show ") + "lessons to come back to (" + v.back.length + ")"),
           backS[0] ? h("div", { className: "mt-rows", "data-mt-back-rows": 1 }, v.back.map(function (q) { return h(Row, { key: "b" + q.key, q: q, g: g, note: q.from === "skipped" ? "skipped" : "not reached in " + q.from }); })) : null) : null),
-      h(Pop, { P: P, v: v }));
+      h(Pop, { P: P, v: v, A: A }));
   }
   function Upcoming(props) {
     var v = props.v, g = v.g, A = props.A, P = props.P, x = A.up, t = today(), pastS = props.pastS;
@@ -506,14 +506,16 @@
     var v = props.v, g = v.g, A = props.A, P = props.P, allS = props.allS, t = today(), C = v.C;
     var live = v.seq.filter(function (q) { return !q.pre; }), u = live.findIndex(function (q) { return !g.marks[q.key]; }); if (u < 0) u = live.length;
     var nLeft = live.filter(function (q) { return !g.marks[q.key]; }).length, taught = live.filter(function (q) { var m = g.marks[q.key]; return m && m[0] === "t"; }).length;
-    var tq = live.find(function (q) { return !g.marks[q.key] && q.date >= t; }) || live[u];
+    var tq = live[u];
     var ms = [];
     if (u > 0) ms.push({ id: "done", kind: "done", title: "L" + (v.seq.indexOf(live[0]) + 1) + " to " + (v.seq.indexOf(live[u - 1]) + 1), sub: "Taught", n: "✓" });
-    var end = C.z, evs = [];
-    live.slice(u).forEach(function (q) { evs.push({ d: q.date || end, q: q }); });
+    // the lessons left go one a school day from today, as This week shows them (a marked one keeps its day)
+    var end = C.z, evs = [], ahead = schoolDays().filter(function (d) { return d >= t; }), ai = 0;
+    live.slice(u).forEach(function (q) { var m = g.marks[q.key]; evs.push({ d: m ? (m[1] || q.date) : (ahead[ai++] || end), q: q }); });
+    var lastL = evs.length ? evs[evs.length - 1].d : t;
     A.all.forEach(function (x) { if (x.date >= t && !x.prev && (x.date <= end || x.kind === "domain" || x.kind === "strand2")) evs.push({ d: x.date, x: x }); });
     // school days from today to the end with nothing on them: catch-up days
-    schoolDays().forEach(function (d) { if (d >= t && d <= end && !evs.some(function (e) { return e.d === d; })) evs.push({ d: d, free: 1 }); });
+    schoolDays().forEach(function (d) { if (d > lastL && d <= end && !evs.some(function (e) { return e.d === d; })) evs.push({ d: d, free: 1 }); });
     evs.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : (a.q ? 0 : a.x ? 1 : 2) - (b.q ? 0 : b.x ? 1 : 2); });
     // merge runs of catch-up days; keep at most 10 milestones: later lessons fold into one "+N lessons"
     var ev2 = []; evs.forEach(function (e) { var p = ev2[ev2.length - 1]; if (e.free && p && p.free) p.z = e.d; else ev2.push(Object.assign({}, e)); });
@@ -527,9 +529,9 @@
     var range = function (m) { return m.z && m.z !== m.d ? nice(m.d) + " to " + nice(m.z) : nice(m.d); };
     var onPace = !v.behind;
     return h("div", { className: "mt-sec mt-end", "data-mt-end": 1 },
-      h("div", { className: "mt-endl" }, h("span", { className: "mono" }, v.iv ? "Lessons to the end of this strand window" : "Lessons to the end of " + (C.dom || "this domain")),
+      h("div", { className: "mt-endl" }, h("span", { className: "mono" }, v.iv ? "Lessons to the end of this strand window" : "Lessons to the end of this domain"),
         h("div", { className: "mt-endn" }, h("b", null, nLeft), h("span", { className: "serif" }, nLeft === 1 ? "lesson left" : "lessons left")),
-        h("small", null, (tq ? "Lesson " + (v.seq.indexOf(tq) + 1) + " of " + v.seq.length + (tq.date === t ? " today" : " next") + " · " : "") + taught + " taught"),
+        h("small", null, (tq ? "Lesson " + (v.seq.indexOf(tq) + 1) + " of " + v.seq.length + (ahead[0] === t ? " today" : " next") + " · " : "") + taught + " taught"),
         h("span", { className: "mt-pill " + (onPace ? "ok" : "late") }, onPace ? "✓ On pace" : plural(v.behind, "day") + " behind")),
       h("div", { className: "mt-endr" },
         h("div", { className: "mt-endk" }, h("span", { className: "mono gold" }, (v.iv ? strandName(props.D || {}, g.strand) + " · from " + GN[g.start || "PK"] : C.name + " · " + GN[g.grade] + " " + g.pace)),
