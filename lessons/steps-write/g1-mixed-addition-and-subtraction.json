@@ -111,5 +111,36 @@
    "72 − 46 = 26."
   ],
   "answer": "72 − 46 = 26."
+ },
+ "ido-0": {
+  "goal": "We find: 58 + 5 = ? and 61 − 6.",
+  "steps": [
+   "58 + 5: start at 58. Jump 2 to 60. Then jump 3 more: 63.",
+   "61 − 6: start at 61. Back 1 to 60. Then back 5 more: 55.",
+   "So 58 + 5 = 63 and 61 − 6 = 55."
+  ],
+  "why": "Adding makes more, so we jump on. Subtracting makes less, so we jump back.",
+  "say": [
+   "Add makes it more: jump on.",
+   "Subtract makes it less.",
+   "Jump back."
+  ],
+  "answer": "58 + 5 = 63. 61 − 6 = 55."
+ },
+ "wedo-0": {
+  "goal": "We find: 37 + 6 = ? and 44 − 7.",
+  "steps": [
+   "37 + 6: start at 37. Jump 3 to 40. Then jump 3 more: 43.",
+   "44 − 7: start at 44. Back 4 to 40. Then back 3 more: 37.",
+   "So 37 + 6 = 43 and 44 − 7 = 37."
+  ],
+  "why": "We read the symbol first: + means jump on, − means jump back.",
+  "say": [
+   "I read the symbol,",
+   "then I jump.",
+   "37 + 6 = 43.",
+   "44 − 7 = 37."
+  ],
+  "answer": "37 + 6 = 43. 44 − 7 = 37."
  }
 }

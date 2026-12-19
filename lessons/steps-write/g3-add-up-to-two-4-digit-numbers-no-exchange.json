@@ -325,5 +325,21 @@
    "3,007 + 560 = 3,567."
   ],
   "answer": "3,007 + 560 = 3,567."
+ },
+ "warm-1": {
+  "goal": "We find: XIV as a number.",
+  "steps": [
+   "Split XIV into parts: X and IV.",
+   "X is 10. IV is 5 − 1 = 4.",
+   "Add the parts: 10 + 4 = 14.",
+   "So XIV = 14."
+  ],
+  "why": "I before V is 1 less than 5, and X after adds 10.",
+  "say": [
+   "X is 10.",
+   "I before V is 1 less.",
+   "IV is 4. XIV is 14."
+  ],
+  "answer": "XIV = 14."
  }
 }

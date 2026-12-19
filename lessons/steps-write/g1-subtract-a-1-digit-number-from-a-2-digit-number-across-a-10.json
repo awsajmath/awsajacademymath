@@ -183,5 +183,21 @@
    "24, 55, 24 and 65."
   ],
   "answer": "31 − 7 = 24. 64 − 9 = 55. 32 − 8 = 24. 74 − 9 = 65."
+ },
+ "wedo-1": {
+  "goal": "We find: 32 − 2 = ? and 32 − 5.",
+  "steps": [
+   "32 − 2: start at 32. Jump back 2 to the ten: 30.",
+   "32 − 5: 5 is 2 and 3. Jump back 2 to 30.",
+   "Then jump back 3 more: 30 − 3 = 27.",
+   "So 32 − 2 = 30 and 32 − 5 = 27."
+  ],
+  "why": "We jump back to the ten first, then take away the rest.",
+  "say": [
+   "I jump back to the ten.",
+   "5 is 2 and 3.",
+   "30 − 3 = 27."
+  ],
+  "answer": "32 − 2 = 30. 32 − 5 = 27."
  }
 }

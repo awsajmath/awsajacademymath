@@ -129,5 +129,20 @@
    "4 red cubes."
   ],
   "answer": "4 red cubes (12 ÷ 3 = 4 groups)"
+ },
+ "pre-0": {
+  "goal": "We find: how many times as many 12 is as 4.",
+  "steps": [
+   "Draw a long bar for 12. Draw a bar for 4.",
+   "Count in 4s to 12: 4, 8, 12. That is 3.",
+   "So 12 is 3 times as many as 4."
+  ],
+  "why": "4 × 3 = 12.",
+  "say": [
+   "Times as many means multiply.",
+   "4 × 3 = 12.",
+   "12 is 3 times as many."
+  ],
+  "answer": "12 is 3 times as many as 4."
  }
 }

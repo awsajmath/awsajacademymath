@@ -86,5 +86,41 @@
    "48 + 27 = 75."
   ],
   "answer": "48 + 27 = 75."
+ },
+ "youdo-8": {
+  "goal": "We find: how long the hose is.",
+  "steps": [
+   "Rope: 1 bar of 6 m.",
+   "Hose: 3 bars of 6 m.",
+   "3 × 6 = 18.",
+   "Check: 18 ÷ 6 = 3.",
+   "So the hose is 18 m."
+  ],
+  "why": "3 times as many means 3 equal bars of 6.",
+  "say": [
+   "3 times as many",
+   "is 3 equal bars.",
+   "3 × 6 = 18.",
+   "The hose is 18 m."
+  ],
+  "answer": "3 × 6 = 18. The hose is 18 m."
+ },
+ "youdo-9": {
+  "goal": "We find: how many marbles Omar has.",
+  "steps": [
+   "Ali: 1 bar of 8 marbles.",
+   "Omar: 4 bars of 8 marbles.",
+   "4 × 8 = 32.",
+   "Check: 32 ÷ 8 = 4.",
+   "So Omar has 32 marbles."
+  ],
+  "why": "4 times as many means 4 equal bars of 8.",
+  "say": [
+   "4 times as many",
+   "is 4 equal bars.",
+   "4 × 8 = 32.",
+   "Omar has 32 marbles."
+  ],
+  "answer": "4 × 8 = 32. Omar has 32 marbles."
  }
 }

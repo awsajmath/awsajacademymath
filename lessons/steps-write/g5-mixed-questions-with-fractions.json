@@ -158,5 +158,22 @@
    "3/4 × 5/6 is 5/8."
   ],
   "answer": "The comic is 15/24 = 5/8 of an hour."
+ },
+ "youdo-1": {
+  "goal": "We find: 3/4 ÷ 3.",
+  "steps": [
+   "Draw a bar of 4 equal parts. Shade 3 parts: 3/4.",
+   "Share the 3 shaded parts into 3 equal groups.",
+   "Each group has 3 ÷ 3 = 1 part.",
+   "The parts are still fourths. The denominator stays 4.",
+   "So 3 fourths ÷ 3 = 1 fourth: 1/4."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Share the shaded parts.",
+   "The denominator stays 4.",
+   "3 fourths ÷ 3 = 1 fourth."
+  ],
+  "answer": "3 fourths ÷ 3 = 1 fourth (1/4)."
  }
 }

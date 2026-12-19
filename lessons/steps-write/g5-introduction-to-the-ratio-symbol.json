@@ -80,5 +80,20 @@
   ],
   "answer": "red : yellow = 4 : 5; yellow : red = 5 : 4",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many times as many 8 is as 4.",
+  "steps": [
+   "Draw a long bar for 8. Draw a bar for 4.",
+   "Count in 4s to 8: 4, 8. That is 2.",
+   "So 8 is 2 times as many as 4."
+  ],
+  "why": "4 × 2 = 8.",
+  "say": [
+   "Times as many means multiply.",
+   "4 × 2 = 8.",
+   "8 is 2 times as many."
+  ],
+  "answer": "8 is 2 times as many as 4."
  }
 }

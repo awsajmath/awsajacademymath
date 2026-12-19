@@ -105,5 +105,22 @@
    "The answer is 3/8."
   ],
   "answer": "3/8"
+ },
+ "wedo-3": {
+  "goal": "We find: the length of the blue rope.",
+  "steps": [
+   "Red rope: 1 bar of 8 m.",
+   "Blue rope: 3 bars of 8 m.",
+   "3 × 8 = 24.",
+   "So the blue rope is 24 m."
+  ],
+  "why": "3 times as many means 3 equal bars of 8.",
+  "say": [
+   "3 times as many",
+   "is 3 equal bars.",
+   "3 × 8 = 24.",
+   "The blue rope is 24 m."
+  ],
+  "answer": "3 × 8 = 24. The blue rope is 24 m."
  }
 }

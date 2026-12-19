@@ -167,5 +167,105 @@
    "458 + 375 = 833."
   ],
   "answer": "458 + 375 = 833."
+ },
+ "exit-1": {
+  "goal": "We find: how much the big dog weighs.",
+  "steps": [
+   "Puppy: 1 bar of 9 pounds.",
+   "Big dog: 4 bars of 9 pounds. d = 4 × 9.",
+   "4 × 9 = 36.",
+   "So d = 36. The big dog weighs 36 pounds."
+  ],
+  "why": "4 times as many means 4 equal bars of 9.",
+  "say": [
+   "4 times as many",
+   "is 4 equal bars.",
+   "4 × 9 = 36.",
+   "d = 36 pounds."
+  ],
+  "answer": "d = 4 × 9 = 36. The big dog weighs 36 pounds.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the equation for 24 is 6 times as many as 4.",
+  "steps": [
+   "Draw a bar for 4. Under it, draw 6 bars of 4.",
+   "6 × 4 = 24.",
+   "\"Is\" means =. \"6 times as many as 4\" means 6 × 4.",
+   "So the equation is 24 = 6 × 4."
+  ],
+  "why": "6 bars of 4 make 24, so 24 is 6 times 4.",
+  "say": [
+   "Is means =.",
+   "Times as many as means ×.",
+   "24 = 6 × 4."
+  ],
+  "answer": "24 = 6 × 4"
+ },
+ "wedo-0": {
+  "goal": "We find: how many times as many 10 is as 2.",
+  "steps": [
+   "Draw a long bar for 10. Draw a bar for 2.",
+   "How many bars of 2 make 10? 10 ÷ 2 = 5.",
+   "10 is 5 times as many as 2.",
+   "So 10 = 5 × 2."
+  ],
+  "why": "5 bars of 2 make 10, so 10 is 5 times 2.",
+  "say": [
+   "10 is 5 copies of 2.",
+   "10 is 5 times as many.",
+   "10 = 5 × 2."
+  ],
+  "answer": "10 is 5 times as many as 2. 10 = 5 × 2."
+ },
+ "wedo-2": {
+  "goal": "We find: how much the book costs.",
+  "steps": [
+   "Pen: 1 bar of QR 4.",
+   "Book: 5 bars of QR 4. b = 5 × 4.",
+   "5 × 4 = 20.",
+   "So b = 20. The book costs QR 20."
+  ],
+  "why": "5 times as many means 5 equal bars of 4.",
+  "say": [
+   "5 times as many",
+   "is 5 equal bars.",
+   "5 × 4 = 20.",
+   "The book costs QR 20."
+  ],
+  "answer": "b = 5 × 4 = 20. The book costs QR 20."
+ },
+ "youdo-4": {
+  "goal": "We find: how much money Jaber has.",
+  "steps": [
+   "Khadija: 1 bar of QR 8.",
+   "Jaber: 4 bars of QR 8. j = 4 × 8.",
+   "4 × 8 = 32.",
+   "So j = 32. Jaber has QR 32."
+  ],
+  "why": "4 times as many means 4 equal bars of 8.",
+  "say": [
+   "4 times as many",
+   "is 4 equal bars.",
+   "4 × 8 = 32.",
+   "Jaber has QR 32."
+  ],
+  "answer": "j = 4 × 8 = 32. Jaber has QR 32."
+ },
+ "youdo-7": {
+  "goal": "We find: both missing numbers for 56.",
+  "steps": [
+   "How many bars of 8 make 56? 56 ÷ 8 = 7.",
+   "How many bars of 7 make 56? 56 ÷ 7 = 8.",
+   "One fact: 7 × 8 = 56.",
+   "So 56 is 7 times as many as 8, and 8 times as many as 7."
+  ],
+  "why": "56 = 7 × 8, so it is 7 eights and also 8 sevens.",
+  "say": [
+   "I find the fact.",
+   "7 × 8 = 56.",
+   "One equation, two ways."
+  ],
+  "answer": "56 is 7 times as many as 8. 56 is 8 times as many as 7."
  }
 }

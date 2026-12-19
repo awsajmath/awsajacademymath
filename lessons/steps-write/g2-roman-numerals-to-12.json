@@ -171,5 +171,85 @@
    "56 + 37 = 93."
   ],
   "answer": "56 + 37 = 93."
+ },
+ "exit-0": {
+  "goal": "We find: IX = ? and XI.",
+  "steps": [
+   "IX: I is before X, so take away: 10 − 1 = 9.",
+   "XI: split into X and I. I is after X: 10 + 1 = 11.",
+   "So IX = 9 and XI = 11."
+  ],
+  "why": "A smaller one before a bigger one takes away; after, it adds.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "IX is 9. XI is 11."
+  ],
+  "answer": "IX = 9. XI = 11.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 4 and 6 in Roman numerals.",
+  "steps": [
+   "4 is 5 − 1: I before V. 4 is IV.",
+   "6 is 5 + 1: I after V. 6 is VI.",
+   "So 4 = IV and 6 = VI."
+  ],
+  "why": "I before V takes 1 away; I after V adds 1.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "4 is IV. 6 is VI."
+  ],
+  "answer": "4 = IV. 6 = VI."
+ },
+ "ido-1": {
+  "goal": "We find: IV = ? and VI.",
+  "steps": [
+   "IV: the I is before the V. 5 − 1 = 4.",
+   "VI: the I is after the V. 5 + 1 = 6.",
+   "So IV = 4 and VI = 6."
+  ],
+  "why": "The place of the I changes the value: before takes away, after adds.",
+  "say": [
+   "The place of the I",
+   "changes the value.",
+   "IV is 4. VI is 6."
+  ],
+  "answer": "IV = 4. VI = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: VIII.",
+  "steps": [
+   "V is 5. Each I is 1.",
+   "The 3 I's are after the V, so add.",
+   "VIII is 5 + 1 + 1 + 1 = 8.",
+   "So VIII = 8."
+  ],
+  "why": "Smaller numerals after a bigger one add on.",
+  "say": [
+   "After adds.",
+   "V is 5.",
+   "VIII is 8."
+  ],
+  "answer": "VIII = 8."
+ },
+ "youdo-3": {
+  "goal": "We find: 4, 6 and 11 in Roman numerals.",
+  "steps": [
+   "4 is 5 − 1: I before V. 4 is IV.",
+   "6 is 5 + 1: I after V. 6 is VI.",
+   "11 is 10 + 1: X and I. 11 is XI.",
+   "So 4 = IV, 6 = VI and 11 = XI."
+  ],
+  "why": "Before takes away and after adds, so we never write 4 I's in a row.",
+  "say": [
+   "Before takes away.",
+   "After adds.",
+   "4 is IV. 6 is VI.",
+   "11 is XI."
+  ],
+  "answer": "4 = IV, 6 = VI, 11 = XI.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

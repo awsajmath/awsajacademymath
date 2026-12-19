@@ -353,5 +353,21 @@
    "Add the exchanged digit."
   ],
   "answer": "154 × 2 = 308."
+ },
+ "pre-2": {
+  "goal": "We find: how far Eman ran.",
+  "steps": [
+   "Ali: 1 bar of 5 km.",
+   "Eman: 2 bars of 5 km.",
+   "2 × 5 = 10.",
+   "So Eman ran 10 km."
+  ],
+  "why": "2 times as far means 2 equal bars of 5 km.",
+  "say": [
+   "2 times as far",
+   "is 2 × 5.",
+   "Eman ran 10 km."
+  ],
+  "answer": "2 × 5 = 10. Eman ran 10 km."
  }
 }

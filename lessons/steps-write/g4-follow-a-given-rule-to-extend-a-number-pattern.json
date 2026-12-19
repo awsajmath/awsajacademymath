@@ -384,5 +384,21 @@
    "90, 80, 70, 60, 50."
   ],
   "answer": "90, 80, 70, 60, 50. The missing numbers are 70, 60 and 50."
+ },
+ "pre-1": {
+  "goal": "We find: 47 + 6.",
+  "steps": [
+   "Start at 47. 47 needs 3 to make 50.",
+   "6 is 3 and 3. Jump 3 to 50.",
+   "Then jump 3 more: 50 + 3 = 53.",
+   "So 47 + 6 = 53."
+  ],
+  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "say": [
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "50 + 3 = 53."
+  ],
+  "answer": "47 + 6 = 53."
  }
 }

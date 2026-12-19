@@ -248,5 +248,21 @@
   ],
   "answer": "The marker is 3 cm and 2 mm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 46 + 7.",
+  "steps": [
+   "Start at 46. 46 needs 4 to make 50.",
+   "7 is 4 and 3. Jump 4 to 50.",
+   "Then jump 3 more: 50 + 3 = 53.",
+   "So 46 + 7 = 53."
+  ],
+  "why": "We made the next ten first: 46 + 4 = 50. Then 3 more is 53.",
+  "say": [
+   "46 needs 4 to make 50.",
+   "7 is 4 and 3.",
+   "50 + 3 = 53."
+  ],
+  "answer": "46 + 7 = 53."
  }
 }

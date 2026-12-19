@@ -60,5 +60,180 @@
    "605 − 287 = 318."
   ],
   "answer": "605 − 287 = 318."
+ },
+ "exit-0": {
+  "goal": "We find: 683 in Roman numerals.",
+  "steps": [
+   "Split 683 into parts: 600, 80 and 3.",
+   "600 is 500 + 100: DC.",
+   "80 is 50 + 10 + 10 + 10: LXXX.",
+   "3 is 1 + 1 + 1: III.",
+   "Join them, biggest part first: DC, LXXX, III.",
+   "So 683 = DCLXXXIII."
+  ],
+  "why": "We partition 683, write each part, then join the parts in order.",
+  "say": [
+   "I partition first:",
+   "600 + 80 + 3.",
+   "DC, LXXX, III.",
+   "683 is DCLXXXIII."
+  ],
+  "answer": "683 = DCLXXXIII.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: DCX = ? and CDX.",
+  "steps": [
+   "DCX: split into DC and X. 500 + 100 + 10 = 610.",
+   "CDX: split into CD and X. C is before D: 500 − 100 = 400.",
+   "Then 400 + 10 = 410.",
+   "So DCX = 610 and CDX = 410."
+  ],
+  "why": "Smaller after larger adds; smaller before larger subtracts.",
+  "say": [
+   "Smaller after larger: add.",
+   "Smaller before larger: subtract.",
+   "DCX is 610. CDX is 410."
+  ],
+  "answer": "DCX = 610. CDX = 410.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: DC = ? and CD.",
+  "steps": [
+   "D is 500. C is 100.",
+   "DC: C is after D, so add: 500 + 100 = 600.",
+   "CD: C is before D, so take away: 500 − 100 = 400.",
+   "So DC = 600 and CD = 400."
+  ],
+  "why": "Same symbols, different order: after adds, before subtracts.",
+  "say": [
+   "Smaller after larger: add.",
+   "Smaller before larger: subtract.",
+   "DC is 600. CD is 400."
+  ],
+  "answer": "DC = 600. CD = 400."
+ },
+ "ido-1": {
+  "goal": "We find: 974 in Roman numerals.",
+  "steps": [
+   "Split 974 into parts: 900, 70 and 4.",
+   "900 is 1,000 − 100: C before M. 900 is CM.",
+   "70 is 50 + 10 + 10: LXX.",
+   "4 is 5 − 1: I before V. 4 is IV.",
+   "Join them, biggest part first: CM, LXX, IV.",
+   "So 900 = CM, 70 = LXX, 4 = IV and 974 = CMLXXIV."
+  ],
+  "why": "Each part has its own Roman numeral, and we join them in order.",
+  "say": [
+   "I partition first,",
+   "then write each part.",
+   "900 is CM. 70 is LXX.",
+   "974 is CMLXXIV."
+  ],
+  "answer": "900 = CM. 70 = LXX. 4 = IV. 974 = CMLXXIV."
+ },
+ "wedo-0": {
+  "goal": "We find: CCL = ? and XC.",
+  "steps": [
+   "CCL: split into CC and L. CC is 100 + 100 = 200.",
+   "L is 50. 200 + 50 = 250.",
+   "XC: X is before C, so take away: 100 − 10 = 90.",
+   "So CCL = 250 and XC = 90."
+  ],
+  "why": "Smaller after larger adds; smaller before larger subtracts.",
+  "say": [
+   "Smaller after larger: add.",
+   "Smaller before larger: subtract.",
+   "CCL is 250. XC is 90."
+  ],
+  "answer": "CCL = 250. XC = 90."
+ },
+ "wedo-1": {
+  "goal": "We find: 238 in Roman numerals.",
+  "steps": [
+   "Split 238 into parts: 200, 30 and 8.",
+   "200 is 100 + 100: CC.",
+   "30 is 10 + 10 + 10: XXX.",
+   "8 is 5 + 1 + 1 + 1: VIII.",
+   "Join them, biggest part first: CC, XXX, VIII.",
+   "So 200 = CC, 30 = XXX, 8 = VIII and 238 = CCXXXVIII."
+  ],
+  "why": "Each part has its own Roman numeral, and we join them in order.",
+  "say": [
+   "I partition first,",
+   "then write each part.",
+   "CC, XXX, VIII.",
+   "238 is CCXXXVIII."
+  ],
+  "answer": "200 = CC. 30 = XXX. 8 = VIII. 238 = CCXXXVIII."
+ },
+ "wedo-3": {
+  "goal": "We find: 456 in Roman numerals.",
+  "steps": [
+   "Split 456 into parts: 400, 50 and 6.",
+   "400 is 500 − 100: C before D. 400 is CD.",
+   "50 is L.",
+   "6 is 5 + 1: VI.",
+   "Join them, biggest part first: CD, L, VI.",
+   "So 400 = CD, 50 = L, 6 = VI and 456 = CDLVI."
+  ],
+  "why": "Each part has its own Roman numeral, and we join them in order.",
+  "say": [
+   "I partition first,",
+   "then write each part.",
+   "CD, L, VI.",
+   "456 is CDLVI."
+  ],
+  "answer": "400 = CD. 50 = L. 6 = VI. 456 = CDLVI."
+ },
+ "youdo-0": {
+  "goal": "We find: XL = ? and LX.",
+  "steps": [
+   "X is 10. L is 50.",
+   "XL: X is before L, so take away: 50 − 10 = 40.",
+   "LX: X is after L, so add: 50 + 10 = 60.",
+   "So XL = 40 and LX = 60."
+  ],
+  "why": "Before subtracts and after adds.",
+  "say": [
+   "Smaller after larger: add.",
+   "Smaller before larger: subtract.",
+   "XL is 40. LX is 60."
+  ],
+  "answer": "XL = 40. LX = 60."
+ },
+ "youdo-2": {
+  "goal": "We find: DCC = ? and CM.",
+  "steps": [
+   "DCC: both C's are after D, so add: 500 + 100 + 100 = 700.",
+   "CM: C is before M, so take away: 1,000 − 100 = 900.",
+   "So DCC = 700 and CM = 900."
+  ],
+  "why": "Smaller after larger adds; smaller before larger subtracts.",
+  "say": [
+   "Smaller after larger: add.",
+   "Smaller before larger: subtract.",
+   "DCC is 700. CM is 900."
+  ],
+  "answer": "DCC = 700. CM = 900."
+ },
+ "youdo-5": {
+  "goal": "We decide: CCXL <, > or = CCLX.",
+  "steps": [
+   "CCXL: CC is 100 + 100 = 200. XL is 50 − 10 = 40.",
+   "200 + 40 = 240.",
+   "CCLX: CC is 200. LX is 50 + 10 = 60.",
+   "200 + 60 = 260.",
+   "240 is less than 260.",
+   "So CCXL < CCLX."
+  ],
+  "why": "We change each numeral to a number, then compare the numbers.",
+  "say": [
+   "CCXL is 240.",
+   "CCLX is 260.",
+   "240 is less than 260."
+  ],
+  "answer": "CCXL < CCLX (240 < 260)."
  }
 }

@@ -63,5 +63,21 @@
    "4,358 + 2,764 = 7,122."
   ],
   "answer": "4,358 + 2,764 = 7,122."
+ },
+ "ido-1": {
+  "goal": "We find: how many times the size of 2 is 8.",
+  "steps": [
+   "Draw a long bar for 8. Draw a bar for 2.",
+   "How many bars of 2 make 8? 8 ÷ 2 = 4.",
+   "Check: 2 × 4 = 8.",
+   "So 8 is 4 times the size of 2."
+  ],
+  "why": "4 bars of 2 make 8.",
+  "say": [
+   "How many 2s fit in 8?",
+   "2 × 4 = 8.",
+   "8 is 4 times the size."
+  ],
+  "answer": "8 is 4 times the size of 2."
  }
 }
