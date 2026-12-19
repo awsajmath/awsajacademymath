@@ -258,6 +258,8 @@ function problemHTML(p, opts) {
     (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
       p.choices && p.choices.style === 'picture' ? '' /* circle the picture (compare.js): the key picture loops it */ : p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
+    // an open answer (meta.keyNote, round 10): the box shows one right answer; the note says it is an example and lists every right one
+    (opts.key && p.meta && p.meta.keyNote ? '<div class="keynote">' + esc(p.meta.keyNote) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }
 // lettered choices (the Easier rung of the answer-style ladder): a letter circle and the choice, one per line; the key rings the right one
