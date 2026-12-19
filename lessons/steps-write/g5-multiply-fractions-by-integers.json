@@ -32,5 +32,20 @@
    "3.45 + 1.2 = 4.65."
   ],
   "answer": "3.45 + 1.2 = 4.65."
+ },
+ "pre-1": {
+  "goal": "We find: 13/5 as a mixed number.",
+  "steps": [
+   "13 fifths: 5 fifths make 1 whole.",
+   "2 wholes use 10 fifths; 3 fifths are left.",
+   "So 13/5 = 2 3/5."
+  ],
+  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "2 wholes, 3 left.",
+   "13/5 = 2 3/5."
+  ],
+  "answer": "13/5 = 2 3/5."
  }
 }

@@ -184,5 +184,37 @@
    "Add both: 2 + 5 = 7."
   ],
   "answer": "Khawla has 5. 2 + 5 = 7 pens in total."
+ },
+ "youdo-1": {
+  "goal": "We find: how many marbles in total.",
+  "steps": [
+   "The parts are 6 and 1.",
+   "Draw 6 red dots and 1 blue dot.",
+   "Count the 6 red. Count on the 1 blue: 7.",
+   "So 6 + 1 = 7. There are 7 marbles."
+  ],
+  "why": "The whole is both parts together: 6 and 1 make 7.",
+  "say": [
+   "The parts are 6 and 1.",
+   "Count all the dots.",
+   "The whole is 7."
+  ],
+  "answer": "6 + 1 = 7. There are 7 marbles."
+ },
+ "youdo-5": {
+  "goal": "We find: how many points in total.",
+  "steps": [
+   "Start at 7 on the number track.",
+   "Make 2 jumps of 1: 8, 9.",
+   "You land on 9.",
+   "So 7 + 2 = 9. There are 9 points."
+  ],
+  "why": "Each jump is 1 more, so 2 jumps from 7 lands on 9.",
+  "say": [
+   "Start at 7.",
+   "Count on 2: 8, 9.",
+   "7 + 2 = 9."
+  ],
+  "answer": "7 + 2 = 9. Joud has 9 points."
  }
 }

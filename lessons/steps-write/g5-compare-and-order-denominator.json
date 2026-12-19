@@ -376,5 +376,20 @@
   ],
   "answer": "4/5 > 7/10",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: (12 − 4) × 3.",
+  "steps": [
+   "Work out 12 − 4 first. It is inside the ( ): 8.",
+   "Then 8 × 3 = 24.",
+   "So (12 − 4) × 3 = 24."
+  ],
+  "why": "The ( ) is a group we work out first, so we make 3 groups of 8.",
+  "say": [
+   "Parentheses first.",
+   "12 − 4 = 8.",
+   "8 × 3 = 24."
+  ],
+  "answer": "(12 − 4) × 3 = 24."
  }
 }

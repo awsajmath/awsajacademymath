@@ -1,0 +1,33 @@
+{
+ "exit-0": {
+  "goal": "We find: how many fourths are in 3 wholes.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "Count the fourths in 3 wholes: 4, 8, 12.",
+   "So there are 12 fourths in 3 wholes: 12/4."
+  ],
+  "why": "Each whole has 4 fourths, so we count 4 for each whole.",
+  "say": [
+   "4 fourths in 1 whole.",
+   "4, 8, 12.",
+   "12 fourths in 3 wholes."
+  ],
+  "answer": "12 fourths (12/4).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many thirds are in 4 wholes.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "Count the thirds in 4 wholes: 3, 6, 9, 12.",
+   "So there are 12 thirds in 4 wholes: 12/3."
+  ],
+  "why": "Each whole has 3 thirds, so we count 3 for each whole.",
+  "say": [
+   "3 thirds in 1 whole.",
+   "3, 6, 9, 12.",
+   "12 thirds in 4 wholes."
+  ],
+  "answer": "12 thirds (12/3)."
+ }
+}

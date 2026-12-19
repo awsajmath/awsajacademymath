@@ -33,5 +33,20 @@
    "702 − 348 = 354."
   ],
   "answer": "702 − 348 = 354."
+ },
+ "pre-2": {
+  "goal": "We find: 6/5 as a mixed number.",
+  "steps": [
+   "6 fifths: 5 fifths make 1 whole.",
+   "6 − 5 = 1. 1 fifth is left.",
+   "So 6/5 = 1 1/5."
+  ],
+  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "1 whole, 1 left.",
+   "6/5 = 1 1/5."
+  ],
+  "answer": "6/5 = 1 1/5."
  }
 }

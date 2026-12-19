@@ -207,5 +207,20 @@
    "The answer is 3 3/5 m."
   ],
   "answer": "The plank is 3 3/5 m long. 4 2/5 − 4/5 = 3 3/5."
+ },
+ "pre-0": {
+  "goal": "We find: the whole and the fraction in 3 and 2 sixths.",
+  "steps": [
+   "The 3 whole bars make the whole number: 3.",
+   "The part bar has 2 of 6 parts shaded: 2/6.",
+   "So 3 2/6 is the whole 3 and the fraction 2/6."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "The whole number is 3.",
+   "The fraction is 2/6.",
+   "3 and 2 sixths."
+  ],
+  "answer": "Whole 3 and fraction 2/6 (3 2/6)."
  }
 }

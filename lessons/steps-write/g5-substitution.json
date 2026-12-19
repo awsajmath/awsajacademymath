@@ -44,5 +44,83 @@
    "12 blue beads."
   ],
   "answer": "12 blue beads"
+ },
+ "exit-1": {
+  "goal": "We find: 2b and 2b − a when a = 5 and b = 12.",
+  "steps": [
+   "2b means 2 × b. 2b − a becomes 2 × 12 − 5.",
+   "× first: 2 × 12 = 24. So 2b = 24.",
+   "Then 24 − 5 = 19.",
+   "So 2b = 24 and 2b − a = 19."
+  ],
+  "why": "A number next to a letter means multiply, and × comes before −.",
+  "say": [
+   "2b means 2 × b.",
+   "2 × 12 = 24.",
+   "24 − 5 = 19."
+  ],
+  "answer": "2b = 24; 2b − a = 19.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: x + 4 and 2x + 1 when x = 10.",
+  "steps": [
+   "x + 4 becomes 10 + 4 = 14.",
+   "2x means 2 × x. 2x + 1 becomes 2 × 10 + 1.",
+   "× first: 2 × 10 = 20.",
+   "Then 20 + 1 = 21.",
+   "So x + 4 = 14 and 2x + 1 = 21."
+  ],
+  "why": "We put 10 in place of x each time; 2x means 2 × x.",
+  "say": [
+   "Write 10 for x.",
+   "10 + 4 = 14.",
+   "2 × 10 + 1 = 21."
+  ],
+  "answer": "x + 4 = 14; 2x + 1 = 21."
+ },
+ "youdo-0": {
+  "goal": "We find: a + 9 when a = 6.",
+  "steps": [
+   "Put in the number: a + 9 becomes 6 + 9.",
+   "6 + 9 = 15.",
+   "So a + 9 = 15."
+  ],
+  "why": "We put the value of the letter in its place.",
+  "say": [
+   "Write 6 for a.",
+   "6 + 9 = 15."
+  ],
+  "answer": "a + 9 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: 4a when a = 6.",
+  "steps": [
+   "4a means 4 × a. It becomes 4 × 6.",
+   "4 × 6 = 24.",
+   "So 4a = 24."
+  ],
+  "why": "A number next to a letter means multiply.",
+  "say": [
+   "4a means 4 × a.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4a = 24."
+ },
+ "youdo-5": {
+  "goal": "We find: 2p + q when p = 7 and q = 3.",
+  "steps": [
+   "2p means 2 × p. 2p + q becomes 2 × 7 + 3.",
+   "× first: 2 × 7 = 14.",
+   "Then 14 + 3 = 17.",
+   "So 2p + q = 17."
+  ],
+  "why": "A number next to a letter means multiply, and × comes before +.",
+  "say": [
+   "2p means 2 × p.",
+   "2 × 7 = 14.",
+   "14 + 3 = 17."
+  ],
+  "answer": "2p + q = 17 (14 + 3)."
  }
 }

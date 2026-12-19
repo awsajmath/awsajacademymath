@@ -64,5 +64,21 @@
    "456 + 238 = 694."
   ],
   "answer": "456 + 238 = 694."
+ },
+ "exit-0": {
+  "goal": "We find: the whole number and the fraction in 4 2/3.",
+  "steps": [
+   "The 4 full bars make the whole number: 4.",
+   "The part bar has 2 of 3 parts shaded: 2/3.",
+   "So 4 2/3 = 4 + 2/3."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "The whole number is 4.",
+   "The fraction is 2/3.",
+   "4 2/3 = 4 + 2/3."
+  ],
+  "answer": "Whole number 4, fraction 2/3: 4 2/3 = 4 + 2/3.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

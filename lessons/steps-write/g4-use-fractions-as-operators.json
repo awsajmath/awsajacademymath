@@ -64,5 +64,20 @@
    "400 − 165 = 235."
   ],
   "answer": "400 − 165 = 235."
+ },
+ "warm-2": {
+  "goal": "We find: 9 fourths as a mixed number.",
+  "steps": [
+   "9 fourths: 4 fourths make 1 whole.",
+   "2 wholes use 8 fourths; 1 fourth is left.",
+   "So 9/4 = 2 1/4."
+  ],
+  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "2 wholes, 1 left.",
+   "9/4 = 2 1/4."
+  ],
+  "answer": "9/4 = 2 1/4 (2 and 1 fourth)."
  }
 }

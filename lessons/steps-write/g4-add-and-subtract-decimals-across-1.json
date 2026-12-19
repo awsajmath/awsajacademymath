@@ -257,5 +257,21 @@
    "0.8 − 0.5 = 0.3."
   ],
   "answer": "1.4 − 0.6 = 0.8, then 0.8 − 0.5 = 0.3. The ribbon is 0.3 m long."
+ },
+ "pre-1": {
+  "goal": "We find: 8 + 5.",
+  "steps": [
+   "5 is 2 and 3.",
+   "8 + 2 = 10. That fills the ten.",
+   "Then add the 3 left: 10 + 3 = 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 + 3 = 13."
+  ],
+  "answer": "8 + 5 = 13."
  }
 }

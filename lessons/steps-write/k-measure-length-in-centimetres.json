@@ -247,5 +247,20 @@
   ],
   "answer": "The glue stick is about 7 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 4 and 3 more, how many.",
+  "steps": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "So 4 and 3 more is 7. 4 + 3 = 7."
+  ],
+  "why": "Each jump is 1 more, so 3 jumps from 4 lands on 7.",
+  "say": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
  }
 }

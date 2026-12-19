@@ -45,5 +45,102 @@
    "5,236 − 1,415 = 3,821."
   ],
   "answer": "5,236 − 1,415 = 3,821."
+ },
+ "exit-0": {
+  "goal": "We find: 2 3/5 as an improper fraction.",
+  "steps": [
+   "Each whole is 5 fifths.",
+   "2 wholes: 2 × 5 = 10 fifths.",
+   "Add the 3 fifths: 10 + 3 = 13.",
+   "So 2 3/5 = 13/5."
+  ],
+  "why": "Each whole is 5 fifths, so we multiply, then add the extra fifths.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 + 3 = 13.",
+   "The denominator stays 5."
+  ],
+  "answer": "2 3/5 = 13/5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 1 2/3 as an improper fraction.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "1 whole is 3 thirds.",
+   "3 thirds and 2 thirds make 5 thirds.",
+   "So 1 2/3 = 5/3."
+  ],
+  "why": "Each whole is 3 thirds, so we count all the thirds in the wholes and the part.",
+  "say": [
+   "Each whole is 3 thirds.",
+   "3 and 2 make 5.",
+   "1 2/3 = 5/3."
+  ],
+  "answer": "1 2/3 = 5/3."
+ },
+ "ido-2": {
+  "goal": "We find: 3 4/5 as an improper fraction.",
+  "steps": [
+   "Each whole is 5 fifths.",
+   "3 wholes: 3 × 5 = 15 fifths.",
+   "Add the 4 fifths: 15 + 4 = 19.",
+   "So 3 4/5 = 19/5."
+  ],
+  "why": "Each whole is 5 fifths, so we multiply, then add the extra fifths.",
+  "say": [
+   "3 × 5 = 15.",
+   "15 + 4 = 19.",
+   "The denominator stays 5."
+  ],
+  "answer": "3 4/5 = 19/5."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 3/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "2 wholes: 2 × 6 = 12 sixths.",
+   "Add the 3 sixths: 12 + 3 = 15.",
+   "So 2 3/6 = 15/6."
+  ],
+  "why": "Each whole is 6 sixths, so we multiply, then add the extra sixths.",
+  "say": [
+   "2 × 6 = 12.",
+   "12 + 3 = 15.",
+   "The denominator stays 6."
+  ],
+  "answer": "2 3/6 = 15/6."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 1/4 as an improper fraction.",
+  "steps": [
+   "Each whole is 4 fourths.",
+   "2 wholes: 2 × 4 = 8 fourths.",
+   "Add the 1 fourth: 8 + 1 = 9.",
+   "So 2 1/4 = 9/4."
+  ],
+  "why": "Each whole is 4 fourths, so we multiply, then add the extra fourth.",
+  "say": [
+   "2 × 4 = 8.",
+   "8 + 1 = 9.",
+   "The denominator stays 4."
+  ],
+  "answer": "2 1/4 = 9/4."
+ },
+ "youdo-4": {
+  "goal": "We find: 3 1/6 as an improper fraction.",
+  "steps": [
+   "Each whole is 6 sixths.",
+   "3 wholes: 3 × 6 = 18 sixths.",
+   "Add the 1 sixth: 18 + 1 = 19.",
+   "So 3 1/6 = 19/6."
+  ],
+  "why": "Each whole is 6 sixths, so we multiply, then add the extra sixth.",
+  "say": [
+   "3 × 6 = 18.",
+   "18 + 1 = 19.",
+   "The denominator stays 6."
+  ],
+  "answer": "3 1/6 = 19/6."
  }
 }

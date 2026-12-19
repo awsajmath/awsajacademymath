@@ -14,5 +14,54 @@
    "3/4 of 20 is 15."
   ],
   "answer": "3/4 of 20 = 15."
+ },
+ "exit-1": {
+  "goal": "We find: 3a + 2 + a + a in its simplest form.",
+  "steps": [
+   "Find the a terms: 3a, a and a. Find the ones: 2.",
+   "Put the a terms together: 3a + a + a is 5a.",
+   "The 2 ones stay apart. a and 1 are not the same.",
+   "So 3a + 2 + a + a = 5a + 2."
+  ],
+  "why": "We can only put like terms together: a terms with a terms, ones with ones.",
+  "say": [
+   "a terms with a terms.",
+   "3a, a and a make 5a.",
+   "The ones stay apart."
+  ],
+  "answer": "3a + 2 + a + a = 5a + 2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: 3y + 4 + 2y in its simplest form.",
+  "steps": [
+   "Find the y terms: 3y and 2y. Find the ones: 4.",
+   "Put the y terms together: 3y and 2y make 5y.",
+   "The 4 ones stay apart. y and 1 are not the same.",
+   "So 3y + 4 + 2y = 5y + 4."
+  ],
+  "why": "We can only put like terms together: cubes with cubes, ones with ones.",
+  "say": [
+   "Cubes with cubes.",
+   "Ones with ones.",
+   "3y and 2y make 5y."
+  ],
+  "answer": "3y + 4 + 2y = 5y + 4."
+ },
+ "youdo-4": {
+  "goal": "We find: 4b + 1 + 2b in its simplest form.",
+  "steps": [
+   "Find the b terms: 4b and 2b. Find the ones: 1.",
+   "Put the b terms together: 4b and 2b make 6b.",
+   "The 1 stays apart. b and 1 are not the same.",
+   "So 4b + 1 + 2b = 6b + 1."
+  ],
+  "why": "We can only put like terms together: cubes with cubes, ones with ones.",
+  "say": [
+   "Cubes with cubes.",
+   "The 1 stays apart.",
+   "4b and 2b make 6b."
+  ],
+  "answer": "4b + 1 + 2b = 6b + 1."
  }
 }

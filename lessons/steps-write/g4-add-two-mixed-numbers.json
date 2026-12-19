@@ -324,5 +324,20 @@
    "9 sixths is 1 and 3 sixths."
   ],
   "answer": "2 5/6 + 1 2/3 = 4 3/6."
+ },
+ "pre-2": {
+  "goal": "We find: 13/9 as a mixed number.",
+  "steps": [
+   "13 ninths: 9 ninths make 1 whole.",
+   "13 − 9 = 4. 4 ninths are left.",
+   "So 13/9 = 1 4/9."
+  ],
+  "why": "9 ninths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "9 ninths make 1 whole.",
+   "1 whole, 4 left.",
+   "13/9 = 1 4/9."
+  ],
+  "answer": "13/9 = 1 4/9."
  }
 }

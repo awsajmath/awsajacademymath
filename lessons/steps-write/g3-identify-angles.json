@@ -60,5 +60,22 @@
    "It is a quarter turn."
   ],
   "answer": "A quarter turn."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter, 2 × (7 + 2).",
+  "steps": [
+   "Work out 7 + 2 first. It is inside the ( ): 9.",
+   "There are 2 long sides and 2 short sides.",
+   "Then 2 × 9 = 18.",
+   "So the perimeter is 18 cm."
+  ],
+  "why": "The ( ) tell us to add 1 long and 1 short side first, then double.",
+  "say": [
+   "Do the ( ) first.",
+   "7 + 2 = 9.",
+   "2 × 9 = 18.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "2 × (7 + 2) = 18 cm."
  }
 }

@@ -49,5 +49,166 @@
    "Double 9 is 18."
   ],
   "answer": "Double 9 is 18."
+ },
+ "exit-0": {
+  "goal": "We find: an expression for 'add 9 and 6, then multiply by 5'.",
+  "steps": [
+   "Step 1: add 9 and 6: 9 + 6.",
+   "Step 2: multiply by 5. × comes before +.",
+   "Put step 1 in ( ) so it comes first: (9 + 6).",
+   "So the expression is 5 × (9 + 6)."
+  ],
+  "why": "Brackets make the first step happen first.",
+  "say": [
+   "The first step goes in ( ).",
+   "The second step goes outside.",
+   "5 × (9 + 6)."
+  ],
+  "answer": "5 × (9 + 6).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: an expression for 'add 8 and 7, then multiply by 2'.",
+  "steps": [
+   "Step 1: add 8 and 7: 8 + 7.",
+   "Step 2: multiply by 2. × comes before +.",
+   "Put step 1 in ( ) so it comes first: (8 + 7).",
+   "So the expression is 2 × (8 + 7)."
+  ],
+  "why": "Brackets make the first step happen first.",
+  "say": [
+   "The first step goes in ( ).",
+   "The second step goes outside.",
+   "2 × (8 + 7)."
+  ],
+  "answer": "2 × (8 + 7) (or (8 + 7) × 2)."
+ },
+ "wedo-0": {
+  "goal": "We find: an expression for 'subtract 3 from 10, then multiply by 4'.",
+  "steps": [
+   "Step 1: subtract 3 from 10: 10 − 3.",
+   "Step 2: multiply by 4. × comes before −.",
+   "Put step 1 in ( ) so it comes first: (10 − 3).",
+   "So the expression is 4 × (10 − 3)."
+  ],
+  "why": "Brackets make the first step happen first.",
+  "say": [
+   "The first step goes in ( ).",
+   "The second step goes outside.",
+   "4 × (10 − 3)."
+  ],
+  "answer": "4 × (10 − 3) (or (10 − 3) × 4)."
+ },
+ "wedo-1": {
+  "goal": "We find: an expression for 'add 6 and 9, then divide by 3'.",
+  "steps": [
+   "Step 1: add 6 and 9: 6 + 9.",
+   "Step 2: divide by 3. ÷ comes before +.",
+   "Put step 1 in ( ) so it comes first: (6 + 9).",
+   "So the expression is (6 + 9) ÷ 3."
+  ],
+  "why": "Brackets make the first step happen first.",
+  "say": [
+   "The first step goes in ( ).",
+   "The second step goes outside.",
+   "(6 + 9) ÷ 3."
+  ],
+  "answer": "(6 + 9) ÷ 3."
+ },
+ "youdo-0": {
+  "goal": "We find: an expression for 'add 4 and 5, then multiply by 3'.",
+  "steps": [
+   "Step 1: add 4 and 5: 4 + 5.",
+   "Step 2: multiply by 3. × comes before +.",
+   "Put step 1 in ( ) so it comes first: (4 + 5).",
+   "So the expression is 3 × (4 + 5)."
+  ],
+  "why": "Brackets make the first step happen first.",
+  "say": [
+   "The first step goes in ( ).",
+   "The second step goes outside.",
+   "3 × (4 + 5)."
+  ],
+  "answer": "3 × (4 + 5)."
+ },
+ "youdo-1": {
+  "goal": "We find: an expression for 'subtract 2 from 9, then multiply by 6'.",
+  "steps": [
+   "Step 1: subtract 2 from 9: 9 − 2.",
+   "Step 2: multiply by 6. × comes before −.",
+   "Put step 1 in ( ) so it comes first: (9 − 2).",
+   "So the expression is 6 × (9 − 2)."
+  ],
+  "why": "Brackets make the first step happen first.",
+  "say": [
+   "The first step goes in ( ).",
+   "The second step goes outside.",
+   "6 × (9 − 2)."
+  ],
+  "answer": "6 × (9 − 2)."
+ },
+ "exit-1": {
+  "goal": "We find: how many times as large 2 × (3,456 + 128) is.",
+  "steps": [
+   "Look inside the ( ): 3,456 + 128. It is the same in both.",
+   "Do not work it out.",
+   "2 × (3,456 + 128) means 2 groups of 3,456 + 128.",
+   "So it is 2 times as large."
+  ],
+  "why": "2 groups of the same amount is 2 times as much.",
+  "say": [
+   "It is 2 groups.",
+   "I do not work it out.",
+   "It is 2 times as large."
+  ],
+  "answer": "2 × (3,456 + 128) is 2 times as large as 3,456 + 128.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many times as large 3 × (18,932 + 921) is.",
+  "steps": [
+   "Look inside the ( ): 18,932 + 921. It is the same in both.",
+   "Do not work it out.",
+   "3 × (18,932 + 921) means 3 groups of 18,932 + 921.",
+   "So it is 3 times as large."
+  ],
+  "why": "3 groups of the same amount is 3 times as much.",
+  "say": [
+   "It is 3 groups.",
+   "I do not work it out.",
+   "It is 3 times as large."
+  ],
+  "answer": "3 × (18,932 + 921) is 3 times as large as 18,932 + 921."
+ },
+ "youdo-4": {
+  "goal": "We find: how many times as large 4 × (2,345 + 678) is.",
+  "steps": [
+   "Look inside the ( ): 2,345 + 678. It is the same in both.",
+   "Do not work it out.",
+   "4 × (2,345 + 678) means 4 groups of 2,345 + 678.",
+   "So it is 4 times as large."
+  ],
+  "why": "4 groups of the same amount is 4 times as much.",
+  "say": [
+   "It is 4 groups.",
+   "I do not work it out.",
+   "It is 4 times as large."
+  ],
+  "answer": "4 × (2,345 + 678) is 4 times as large as 2,345 + 678."
+ },
+ "pre-0": {
+  "goal": "We find: (5 + 7) × 2.",
+  "steps": [
+   "Work out 5 + 7 first. It is inside the ( ): 12.",
+   "Then 12 × 2 = 24.",
+   "So (5 + 7) × 2 = 24."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "5 + 7 = 12.",
+   "12 × 2 = 24."
+  ],
+  "answer": "(5 + 7) × 2 = 24."
  }
 }

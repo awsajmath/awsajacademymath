@@ -319,5 +319,20 @@
    "Circle the ones that are."
   ],
   "answer": "The numbers that round to 3,000: 2,500, 2,950, 3,499."
+ },
+ "warm-2": {
+  "goal": "We find: 7 fourths as a mixed number.",
+  "steps": [
+   "7 fourths: 4 fourths make 1 whole.",
+   "7 − 4 = 3. 3 fourths are left.",
+   "So 7/4 = 1 3/4."
+  ],
+  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "1 whole, 3 left.",
+   "7/4 = 1 3/4."
+  ],
+  "answer": "7/4 = 1 3/4 (1 and 3 fourths)."
  }
 }

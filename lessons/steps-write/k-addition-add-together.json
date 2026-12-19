@@ -109,5 +109,86 @@
    "18 is bigger than 12."
   ],
   "answer": "18 is bigger than 12. Circle 18."
+ },
+ "exit-0": {
+  "goal": "We find: 5 + 3.",
+  "steps": [
+   "The parts are 5 and 3.",
+   "Draw 5 red dots and 3 yellow dots.",
+   "Count the 5 red. Count on the 3 yellow: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "The whole is both parts together: 5 and 3 make 8.",
+  "say": [
+   "The parts are 5 and 3.",
+   "Count all the dots.",
+   "The whole is 8."
+  ],
+  "answer": "5 + 3 = 8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many candies in all.",
+  "steps": [
+   "The parts are 6 and 1.",
+   "Draw 6 yellow dots and 1 green dot.",
+   "Count the 6 yellow. Count on the 1 green: 7.",
+   "So 6 + 1 = 7. There are 7 candies."
+  ],
+  "why": "The whole is both parts together: 6 and 1 make 7.",
+  "say": [
+   "The parts are 6 and 1.",
+   "Count all the dots.",
+   "The whole is 7."
+  ],
+  "answer": "6 + 1 = 7. There are 7 candies."
+ },
+ "youdo-2": {
+  "goal": "We find: 6 + 2.",
+  "steps": [
+   "The parts are 6 and 2.",
+   "Draw 6 red dots and 2 blue dots.",
+   "Count the 6 red. Count on the 2 blue: 7, 8.",
+   "So 6 + 2 = 8. Write 8 in the top circle."
+  ],
+  "why": "The whole is both parts together: 6 and 2 make 8.",
+  "say": [
+   "The parts are 6 and 2.",
+   "Count all the dots.",
+   "The whole is 8."
+  ],
+  "answer": "6 + 2 = 8. Write 8 in the top circle."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars in all.",
+  "steps": [
+   "The parts are 1 and 8.",
+   "Draw 1 blue dot and 8 red dots.",
+   "Start at 1. Count on 8: 2, 3, 4, 5, 6, 7, 8, 9.",
+   "So 1 + 8 = 9. There are 9 cars."
+  ],
+  "why": "The whole is both parts together: 1 and 8 make 9.",
+  "say": [
+   "The parts are 1 and 8.",
+   "Count all the dots.",
+   "The whole is 9."
+  ],
+  "answer": "1 + 8 = 9. There are 9 cars."
+ },
+ "youdo-5": {
+  "goal": "We find: how many pets Rashid has.",
+  "steps": [
+   "The parts are 1 and 4.",
+   "Draw 1 red dot and 4 blue dots.",
+   "Count the 1 red. Count on the 4 blue: 2, 3, 4, 5.",
+   "So 1 + 4 = 5. Rashid has 5 pets."
+  ],
+  "why": "The whole is both parts together: 1 and 4 make 5.",
+  "say": [
+   "The parts are 1 and 4.",
+   "Count all the dots.",
+   "The whole is 5."
+  ],
+  "answer": "1 + 4 = 5. Rashid has 5 pets."
  }
 }

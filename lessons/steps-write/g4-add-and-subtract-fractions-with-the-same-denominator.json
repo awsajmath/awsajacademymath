@@ -234,5 +234,20 @@
    "7/4 is less than 9/4."
   ],
   "answer": "7/4 < 9/4 (7/4 is less than 9/4)."
+ },
+ "pre-1": {
+  "goal": "We find: 6/5 as a mixed number.",
+  "steps": [
+   "6 fifths: 5 fifths make 1 whole.",
+   "6 − 5 = 1. 1 fifth is left.",
+   "So 6/5 = 1 1/5."
+  ],
+  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "1 whole, 1 left.",
+   "6/5 = 1 1/5."
+  ],
+  "answer": "6/5 = 1 1/5."
  }
 }

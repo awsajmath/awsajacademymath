@@ -14,5 +14,20 @@
    "29 is prime."
   ],
   "answer": "Yes, 29 is prime. Its only factors are 1 and 29."
+ },
+ "pre-2": {
+  "goal": "We find: 8/7 as a mixed number.",
+  "steps": [
+   "8 sevenths: 7 sevenths make 1 whole.",
+   "8 − 7 = 1. 1 seventh is left.",
+   "So 8/7 = 1 1/7."
+  ],
+  "why": "7 sevenths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "7 sevenths make 1 whole.",
+   "1 whole, 1 left.",
+   "8/7 = 1 1/7."
+  ],
+  "answer": "8/7 = 1 1/7."
  }
 }

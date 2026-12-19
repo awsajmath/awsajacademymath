@@ -173,5 +173,68 @@
    "6.4 + 2.75 = 9.15."
   ],
   "answer": "6.4 + 2.75 = 9.15."
+ },
+ "exit-0": {
+  "goal": "We find: (6 + 9) ÷ 3.",
+  "steps": [
+   "Work out 6 + 9 first. It is inside the ( ): 15.",
+   "Then 15 ÷ 3 = 5.",
+   "So (6 + 9) ÷ 3 = 5."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "6 + 9 = 15.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "(6 + 9) ÷ 3 = 5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: (8 + 4) × 3.",
+  "steps": [
+   "Work out 8 + 4 first. It is inside the ( ): 12.",
+   "Then 12 × 3 = 36.",
+   "So (8 + 4) × 3 = 36."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "8 + 4 = 12.",
+   "12 × 3 = 36."
+  ],
+  "answer": "(8 + 4) × 3 = 36."
+ },
+ "wedo-0": {
+  "goal": "We find: 20 − (3 + 5) × 2.",
+  "steps": [
+   "Work out 3 + 5 first. It is inside the ( ): 8.",
+   "Then 8 × 2 = 16. × comes before −.",
+   "Then 20 − 16 = 4.",
+   "So 20 − (3 + 5) × 2 = 4."
+  ],
+  "why": "We do the ( ) first, then × before −.",
+  "say": [
+   "( ) first, then ×.",
+   "Then take away.",
+   "8 × 2 = 16.",
+   "20 − 16 = 4."
+  ],
+  "answer": "20 − (3 + 5) × 2 = 4."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 × (5 + 2).",
+  "steps": [
+   "Work out 5 + 2 first. It is inside the ( ): 7.",
+   "Then 3 × 7 = 21.",
+   "So 3 × (5 + 2) = 21."
+  ],
+  "why": "The ( ) tell us what to do first.",
+  "say": [
+   "Do the ( ) first.",
+   "5 + 2 = 7.",
+   "3 × 7 = 21."
+  ],
+  "answer": "3 × (5 + 2) = 21."
  }
 }

@@ -271,5 +271,20 @@
    "18/10 is equal to 9/5."
   ],
   "answer": "7/4 < 22/12 and 18/10 = 9/5."
+ },
+ "pre-1": {
+  "goal": "We find: how many wholes are in 9/4.",
+  "steps": [
+   "9 fourths: 4 fourths make 1 whole.",
+   "2 wholes use 8 fourths; 1 fourth is left.",
+   "So there are 2 wholes in 9/4 (9/4 = 2 1/4)."
+  ],
+  "why": "4 fourths make 1 whole, so we count the full groups of 4 fourths.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "8 fourths make 2 wholes.",
+   "There are 2 wholes."
+  ],
+  "answer": "2 wholes (9/4 = 2 1/4)."
  }
 }
