@@ -275,5 +275,35 @@
    "456 − 120 = 336."
   ],
   "answer": "456 − 120 = 336."
+ },
+ "warm-2": {
+  "goal": "We find: 5 + 5 + 5 = ? × 5",
+  "steps": [
+   "Draw a jump of 5 for each 5 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
+   "So 5 + 5 + 5 = 3 × 5."
+  ],
+  "why": "Each 5 is one group of 5. The number of 5s is the number of groups.",
+  "say": [
+   "One jump for each 5.",
+   "Count the jumps.",
+   "3 groups of 5."
+  ],
+  "answer": "5 + 5 + 5 = 3 × 5"
+ },
+ "pre-0": {
+  "goal": "We find: 3 rows of 4: 4 + 4 + 4 = ?",
+  "steps": [
+   "Make 1 jump of 4 for each 4: 3 jumps from 0.",
+   "Count in 4s: 4, 8. 1 more jump.",
+   "So 4 + 4 + 4 = 12."
+  ],
+  "why": "Each 4 is one group. Counting in 4s adds the groups.",
+  "say": [
+   "3 groups of 4.",
+   "Count in 4s.",
+   "3 groups of 4 is 12."
+  ],
+  "answer": "4 + 4 + 4 = 12"
  }
 }

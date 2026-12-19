@@ -143,5 +143,170 @@
    "Plate A has more."
   ],
   "answer": "Plate A has more. Circle A."
+ },
+ "ido-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each plate: 4, 4, 4, 3.",
+   "One plate has 3, not 4. They are not all the same.",
+   "So the groups are not equal. Circle No."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "One plate has 3.",
+   "Not equal. Circle No."
+  ],
+  "answer": "No. One plate has 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Spread out or close, it does not matter. Only the number counts.",
+   "Write the number under each ring: 6, 6, 6.",
+   "All the numbers are the same: 6 in each.",
+   "Count the rings: 3.",
+   "So Yes, they are equal: 3 equal groups of 6."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "They look different.",
+   "Each has 6.",
+   "3 equal groups of 6."
+  ],
+  "answer": "Yes. 3 equal groups of 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each ring: 3, 4, 3.",
+   "One ring has 4, not 3. They are not all the same.",
+   "So the groups are not equal. Circle No."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each ring.",
+   "One has 4.",
+   "Not equal. Circle No."
+  ],
+  "answer": "No. The middle group has 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Amal right?",
+  "steps": [
+   "Spread out or close, it does not matter. Only the number counts.",
+   "Write the number under each plate: 4, 4, 4.",
+   "All the numbers are the same: 4 in each.",
+   "So Amal is wrong: the groups are equal. Circle False."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "They look different.",
+   "Each plate has 4.",
+   "Equal. Circle False."
+  ],
+  "answer": "False. Each plate has 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: where to draw 1 more counter.",
+  "steps": [
+   "Write the number under each plate: 3, 3, 2.",
+   "A full plate has 3. One plate has 2.",
+   "2 and 1 more make 3.",
+   "So draw 1 on the plate with 2: 3 equal groups of 3."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "One plate has 2.",
+   "Draw 1 more.",
+   "3 equal groups of 3."
+  ],
+  "answer": "Draw 1 on the plate with 2: 3 equal groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each plate: 5, 5, 5.",
+   "All the numbers are the same: 5 in each.",
+   "So the groups are equal. Circle Yes."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "Each plate has 5.",
+   "Equal. Circle Yes."
+  ],
+  "answer": "Yes",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each ring: 2, 2, 3.",
+   "One ring has 3, not 2. They are not all the same.",
+   "So the groups are not equal. Circle No."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each ring.",
+   "One has 3.",
+   "Not equal. Circle No."
+  ],
+  "answer": "No",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Write the number under each plate: 5, 4, 5.",
+   "One plate has 4, not 5. They are not all the same.",
+   "So the groups are not equal. Circle No."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "One plate has 4.",
+   "Not equal. Circle No."
+  ],
+  "answer": "No. The middle plate has 4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how to make 3 equal groups of 2.",
+  "steps": [
+   "Count the plates: 3.",
+   "Draw 2 dots on the first plate.",
+   "Draw 2 dots on each plate after it.",
+   "So there are 2 dots on each plate: 3 equal groups of 2."
+  ],
+  "why": "3 groups means 3 rings. 2 in each means 2 dots in every ring.",
+  "say": [
+   "3 rings.",
+   "2 dots in each ring.",
+   "3 equal groups of 2."
+  ],
+  "answer": "2 dots on each plate"
+ },
+ "youdo-6": {
+  "goal": "We decide: are the groups equal?",
+  "steps": [
+   "Spread out or close, it does not matter. Only the number counts.",
+   "Write the number under each plate: 5, 5, 5.",
+   "All the numbers are the same: 5 in each.",
+   "So the groups are equal. Circle Yes."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "They look different.",
+   "Each plate has 5.",
+   "Equal. Circle Yes."
+  ],
+  "answer": "Yes. Each has 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -209,5 +209,34 @@
    "Ebtisam has 20 apples."
   ],
   "answer": "5 × 4 = 20. Ebtisam has 20 apples."
+ },
+ "pre-0": {
+  "goal": "We find: 2 groups of 5 = ?",
+  "steps": [
+   "Draw 2 jumps of 5 from 0.",
+   "So 2 groups of 5 = 10."
+  ],
+  "why": "Each jump of 5 is one group. 2 jumps make 2 groups.",
+  "say": [
+   "2 groups of 5.",
+   "Count in 5s.",
+   "2 groups of 5 is 10."
+  ],
+  "answer": "2 groups of 5 = 10"
+ },
+ "pre-1": {
+  "goal": "We find: 3 groups of 10 = ?",
+  "steps": [
+   "Draw 3 jumps of 10 from 0.",
+   "Count in 10s: 10, 20. 1 more jump.",
+   "So 3 groups of 10 = 30."
+  ],
+  "why": "Each jump of 10 is one group. 3 jumps make 3 groups.",
+  "say": [
+   "3 groups of 10.",
+   "Count in 10s.",
+   "3 groups of 10 is 30."
+  ],
+  "answer": "3 groups of 10 = 30"
  }
 }

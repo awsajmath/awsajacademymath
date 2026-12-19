@@ -80,33 +80,33 @@
   "goal": "We find: how many groups of 3?",
   "steps": [
    "Each group has 3.",
-   "Count the groups, not the counters: 1, 2, 3, 4.",
+   "Draw a ring for each group of 3. Count the rings, not the counters.",
    "So there are 4 groups of 3."
   ],
-  "why": "We count groups, not counters. There are 4 groups of 3.",
+  "why": "Each ring is one group. The number of groups is not the total.",
   "say": [
-   "Count the groups.",
-   "Not the counters.",
-   "There are 4 groups of 3."
+   "Each group has 3.",
+   "Count the rings.",
+   "4 groups of 3."
   ],
-  "answer": "There are 4 groups of 3."
+  "answer": "There are 4 groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
   "goal": "We find: how many altogether in 5 groups of 3?",
   "steps": [
-   "There are 5 groups of 3.",
-   "Add one 3 for each group: 3 + 3 + 3 + 3 + 3.",
-   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
-   "5 groups of 3 is 5 × 3.",
-   "So 3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+   "Make 1 jump of 3 for each 3 in the addition.",
+   "Count the jumps: 5. The number of jumps comes first in the ×.",
+   "Count in 3s: 3, 6, 9, 12. 1 more jump.",
+   "So 5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15."
   ],
-  "why": "5 jumps of 3 land on 15.",
+  "why": "5 × 3 is a short way to write 3 + 3 + 3 + 3 + 3.",
   "say": [
-   "5 equal groups of 3.",
-   "3, 6, 9, 12, 15.",
+   "5 jumps of 3.",
+   "Count in 3s.",
    "5 × 3 = 15."
   ],
-  "answer": "3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+  "answer": "5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15"
  },
  "wedo-0": {
   "goal": "We find: 8 boxes, 3 counters in each box. How many counters?",
@@ -211,21 +211,20 @@
   "answer": "The missing numbers are 9, 15, 18, 24."
  },
  "youdo-2": {
-  "goal": "We find: the addition and the multiplication for the groups of 3.",
+  "goal": "We find: the addition and the × for 3 + 3 + 3.",
   "steps": [
-   "Count the groups: 3. Each group has 3.",
-   "Write one 3 for each group: 3 + 3 + 3.",
-   "Count in 3s, 3 times: 3, 6, 9.",
-   "3 groups of 3 is 3 × 3.",
-   "So 3 + 3 + 3 = 9 and 3 × 3 = 9."
+   "Make 1 jump of 3 for each 3 in the addition.",
+   "Count the jumps: 3. The number of jumps comes first in the ×.",
+   "Count in 3s: 3, 6. 1 more jump.",
+   "So 3 + 3 + 3 = 9. 3 × 3 = 9."
   ],
-  "why": "3 jumps of 3 land on 9.",
+  "why": "3 groups of 3 is 3 added 3 times.",
   "say": [
-   "3 equal groups of 3.",
-   "3 + 3 + 3 = 9.",
+   "3 jumps of 3.",
+   "Count in 3s.",
    "3 × 3 = 9."
   ],
-  "answer": "3 + 3 + 3 = 9 and 3 × 3 = 9."
+  "answer": "3 + 3 + 3 = 9. 3 × 3 = 9"
  },
  "youdo-3": {
   "goal": "We find: two multiplication sentences for the bar model.",
@@ -263,21 +262,21 @@
   "answer": "The missing numbers are 9, 15, 21, 30, and 10 × 3 = 30."
  },
  "youdo-5": {
-  "goal": "We find: draw 6 equal groups of 3. How many in all?",
+  "goal": "We find: 6 equal groups of 3, and the ×.",
   "steps": [
-   "Draw 6 circles.",
-   "Put 3 dots in each circle.",
-   "Add: 3 + 3 + 3 + 3 + 3 + 3.",
-   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
-   "So 3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
+   "Draw 6 rings, 1 for each group.",
+   "Draw 3 dots in each ring.",
+   "Write one 3 for each ring in the addition.",
+   "The groups come first in the ×: 6 × 3.",
+   "So 3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18."
   ],
-  "why": "6 jumps of 3 land on 18.",
+  "why": "6 groups means 6 rings. 3 in each means 3 dots in every ring.",
   "say": [
-   "6 equal groups of 3.",
-   "3, 6, 9, 12, 15, 18.",
+   "6 rings.",
+   "3 dots in each ring.",
    "6 × 3 = 18."
   ],
-  "answer": "3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
+  "answer": "3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18"
  },
  "youdo-6": {
   "goal": "We decide: Dana says 6 groups of 3 is 6 more than 5 groups of 3. Is Dana correct?",
@@ -316,20 +315,21 @@
   "answer": "12 × 3 = 36."
  },
  "exit-0": {
-  "goal": "We find: the addition and the multiplication for 4 equal groups of 3.",
+  "goal": "We find: the addition and the × for 4 equal groups of 3.",
   "steps": [
-   "There are 4 groups of 3.",
-   "Write one 3 for each group: 3 + 3 + 3 + 3.",
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "Make 1 jump of 3 for each 3 in the addition.",
+   "Count the jumps: 4. The number of jumps comes first in the ×.",
+   "Count in 3s: 3, 6, 9. 1 more jump.",
    "So 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12."
   ],
-  "why": "4 jumps of 3 land on 12.",
+  "why": "4 groups of 3 is 3 added 4 times.",
   "say": [
-   "4 equal groups of 3.",
-   "3, 6, 9, 12.",
+   "4 jumps of 3.",
+   "Count in 3s.",
    "4 × 3 = 12."
   ],
-  "answer": "3 + 3 + 3 + 3 = 12 and 4 × 3 = 12."
+  "answer": "3 + 3 + 3 + 3 = 12 and 4 × 3 = 12.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
   "goal": "We find: the missing numbers when we count in 3s, then 6 × 3.",
@@ -363,5 +363,20 @@
    "3 × 3 = 9."
   ],
   "answer": "3 × 3 = 9."
+ },
+ "pre-2": {
+  "goal": "We find: 3 + 3 + 3 = ?",
+  "steps": [
+   "Make 1 jump of 3 for each 3: 3 jumps from 0.",
+   "Count in 3s: 3, 6. 1 more jump.",
+   "So 3 + 3 + 3 = 9."
+  ],
+  "why": "Each 3 is one group. Counting in 3s adds the groups.",
+  "say": [
+   "3 groups of 3.",
+   "Count in 3s.",
+   "3 groups of 3 is 9."
+  ],
+  "answer": "3 + 3 + 3 = 9"
  }
 }

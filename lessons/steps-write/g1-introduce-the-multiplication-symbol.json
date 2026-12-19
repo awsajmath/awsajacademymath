@@ -93,78 +93,77 @@
  "exit-1": {
   "goal": "We find: 2 + 2 + 2 + 2 + 2 as a multiplication.",
   "steps": [
-   "Make 1 jump of 2 for each 2: 2, 4, 6, 8, 10.",
-   "Count the jumps: 5. That is 5 groups of 2.",
+   "Draw a jump of 2 for each 2 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
    "So 2 + 2 + 2 + 2 + 2 is 5 × 2."
   ],
-  "why": "Each 2 is 1 group, so 5 of them make 5 groups of 2.",
+  "why": "Each 2 is one group of 2. The number of 2s is the number of groups.",
   "say": [
-   "Count the 2s.",
-   "There are 5 groups of 2.",
-   "That is 5 × 2."
+   "One jump for each 2.",
+   "Count the jumps.",
+   "5 groups of 2."
   ],
   "answer": "2 + 2 + 2 + 2 + 2 is 5 × 2."
  },
  "wedo-2": {
   "goal": "We find: 5 + 5 + 5 as a multiplication.",
   "steps": [
-   "Make 1 jump of 5 for each 5: 5, 10, 15.",
-   "Count the jumps: 3. That is 3 groups of 5.",
+   "Draw a jump of 5 for each 5 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
    "So 5 + 5 + 5 is 3 × 5."
   ],
-  "why": "Each 5 is 1 group, so 3 of them make 3 groups of 5.",
+  "why": "Each 5 is one group of 5. The number of 5s is the number of groups.",
   "say": [
-   "Count the 5s.",
-   "There are 3 groups of 5.",
-   "That is 3 × 5."
+   "One jump for each 5.",
+   "Count the jumps.",
+   "3 groups of 5."
   ],
   "answer": "5 + 5 + 5 is 3 × 5."
  },
  "youdo-2": {
   "goal": "We find: 2 + 2 + 2 + 2 as a multiplication.",
   "steps": [
-   "Make 1 jump of 2 for each 2: 2, 4, 6, 8.",
-   "Count the jumps: 4. That is 4 groups of 2.",
+   "Draw a jump of 2 for each 2 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
    "So 2 + 2 + 2 + 2 is 4 × 2."
   ],
-  "why": "Each 2 is 1 group, so 4 of them make 4 groups of 2.",
+  "why": "Each 2 is one group of 2. The number of 2s is the number of groups.",
   "say": [
-   "Count the 2s.",
-   "There are 4 groups of 2.",
-   "That is 4 × 2."
+   "One jump for each 2.",
+   "Count the jumps.",
+   "4 groups of 2."
   ],
   "answer": "2 + 2 + 2 + 2 is 4 × 2."
  },
  "ido-0": {
-  "goal": "We find: the groups, the total, and the multiplication.",
+  "goal": "We find: the groups, 3 + 3 + 3 + 3 = ?, and the ×.",
   "steps": [
-   "There are four 3s in the addition.",
-   "That is 4 equal groups of 3.",
-   "Make 1 jump of 3 for each 3: 3, 6, 9, 12.",
-   "3 + 3 + 3 + 3 = 12.",
-   "So there are 4 equal groups of 3, and 4 × 3 = 12."
+   "Draw a jump of 3 for each 3 in the addition.",
+   "Count the jumps: 4. That is 4 equal groups of 3.",
+   "Count in 3s: 3, 6, 9. 1 more jump.",
+   "The number of jumps comes first in the ×.",
+   "So there are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12. 4 × 3 = 12."
   ],
-  "why": "Each 3 is 1 group, so 4 groups of 3 is 4 × 3.",
+  "why": "× is a short way to write equal groups added. 4 is the groups, 3 is in each.",
   "say": [
-   "4 is the groups.",
-   "3 is in each group.",
-   "3, 6, 9, 12.",
+   "4 jumps of 3.",
+   "Count in 3s.",
    "4 × 3 = 12."
   ],
   "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12. 4 × 3 = 12."
  },
  "ido-1": {
-  "goal": "We find: the total, and the multiplication.",
+  "goal": "We find: 4 + 4 + 4 + 4 + 4 = ?, and the ×.",
   "steps": [
-   "There are five 4s in the addition: 5 groups of 4.",
-   "Make 1 jump of 4 for each 4: 4, 8, 12, 16, 20.",
-   "4 + 4 + 4 + 4 + 4 = 20.",
-   "So the total is 20, and 5 × 4 = 20."
+   "Draw a jump of 4 for each 4 in the addition.",
+   "Count the jumps: 5. The number of jumps comes first in the ×.",
+   "Count in 4s: 4, 8, 12, 16. 1 more jump.",
+   "So 4 + 4 + 4 + 4 + 4 = 20. 5 × 4 = 20."
   ],
-  "why": "Each 4 is 1 group, so 5 groups of 4 is 5 × 4.",
+  "why": "The addition has one 4 for each group. 5 groups of 4 is 5 × 4.",
   "say": [
-   "5 groups of 4.",
-   "4, 8, 12, 16, 20.",
+   "5 jumps of 4.",
+   "Count in 4s.",
    "5 × 4 = 20."
   ],
   "answer": "4 + 4 + 4 + 4 + 4 = 20. 5 × 4 = 20."
@@ -186,124 +185,154 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
-  "goal": "We find: 2 + 2 + 2 = .",
+  "goal": "We find: 2 + 2 + 2 = ?",
   "steps": [
-   "Draw a number line from 0.",
-   "Make 1 jump of 2 for each 2: 2, 4, 6.",
+   "Make 1 jump of 2 for each 2: 3 jumps from 0.",
+   "Count in 2s: 2, 4. 1 more jump.",
    "So 2 + 2 + 2 = 6."
   ],
-  "why": "Each jump adds 2, and 3 jumps of 2 end at 6.",
+  "why": "Each 2 is one group. Counting in 2s adds the groups.",
   "say": [
-   "Add the same number again.",
-   "2, 4, 6.",
-   "2 + 2 + 2 = 6."
+   "3 groups of 2.",
+   "Count in 2s.",
+   "3 groups of 2 is 6."
   ],
-  "answer": "2 + 2 + 2 = 6."
+  "answer": "2 + 2 + 2 = 6"
  },
  "wedo-0": {
-  "goal": "We find: the groups sentence and the multiplication and the addition.",
+  "goal": "We find: the groups, the × and the addition.",
   "steps": [
-   "Count the groups: 2.",
-   "Count in 1 group: 3.",
-   "Count in 3s: 3, 6.",
-   "2 groups of 3: 2 × 3 = 6.",
-   "One 3 for each group: 3 + 3 = 6.",
-   "So 2 groups of 3, 2 × 3 = 6, 3 + 3 = 6."
+   "Count the groups: 2. Each group has 3.",
+   "In the ×, the groups come first, then the number in each.",
+   "Write one 3 for each group: 3 + 3.",
+   "So 2 equal groups of 3. 2 × 3 = 6. 3 + 3 = 6."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "The picture, the addition and the × all show the same groups.",
   "say": [
    "2 groups of 3.",
-   "3, 6.",
+   "Groups first in the ×.",
    "2 × 3 = 6."
   ],
   "answer": "There are 2 equal groups of 3. 2 × 3 = 6. 3 + 3 = 6.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
-  "goal": "We find: the groups sentence and the multiplication and the addition.",
+  "goal": "We find: the groups, the × and the addition.",
   "steps": [
-   "Count the groups: 3.",
-   "Count in 1 group: 6.",
-   "Count in 6s: 6, 12, 18.",
-   "3 groups of 6: 3 × 6 = 18.",
-   "One 6 for each group: 6 + 6 + 6 = 18.",
-   "So 3 groups of 6, 3 × 6 = 18, 6 + 6 + 6 = 18."
+   "Count the boxes: 3. Each box has 6.",
+   "Each box is 1 group. Groups come first in the ×.",
+   "Write one 6 for each box: 6 + 6 + 6.",
+   "Count in 6s: 6, 12. 1 more jump.",
+   "So 3 equal groups of 6. 3 × 6 = 18. 6 + 6 + 6 = 18."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "A box is a group too. 3 boxes with 6 in each is 3 × 6.",
   "say": [
-   "3 groups of 6.",
-   "6, 12, 18.",
+   "3 boxes of 6.",
+   "Count in 6s.",
    "3 × 6 = 18."
   ],
   "answer": "There are 3 equal groups of 6. 3 × 6 = 18. 6 + 6 + 6 = 18.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
-  "goal": "We find: the groups sentence and the multiplication.",
+  "goal": "We find: the groups and the ×.",
   "steps": [
-   "Count the groups: 4.",
-   "Count in 1 group: 5.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "4 groups of 5: 4 × 5 = 20.",
-   "So there are 4 equal groups of 5, and 4 × 5 = 20."
+   "Count the plates: 4. Each plate has 5.",
+   "In the ×, the groups come first, then the number in each.",
+   "Count in 5s: 5, 10, 15. 1 more jump.",
+   "So there are 4 equal groups of 5. 4 × 5 = 20."
   ],
-  "why": "The first number is the groups, the second is how many in each.",
+  "why": "The first number is the groups. The second is how many in each.",
   "say": [
    "4 groups of 5.",
-   "5, 10, 15, 20.",
+   "Count in 5s.",
    "4 × 5 = 20."
   ],
   "answer": "There are 4 equal groups of 5. 4 × 5 = 20.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: the addition and the multiplication.",
+  "goal": "We find: the addition and the ×.",
   "steps": [
-   "Count the groups: 2.",
-   "Count in 1 group: 4.",
-   "One 4 for each group: 4 + 4 = 8.",
-   "So 4 + 4 = 8, and 2 × 4 = 8."
+   "Count the plates: 2. Each plate has 4.",
+   "Write one 4 for each plate: 4 + 4.",
+   "The groups come first in the ×: 2 × 4.",
+   "So 4 + 4 = 8. 2 × 4 = 8."
   ],
-  "why": "2 groups of 4 is 4 + 4, and that is 2 × 4.",
+  "why": "The addition and the × show the same 2 groups of 4.",
   "say": [
    "2 groups of 4.",
-   "4 + 4 = 8.",
+   "4 and 4.",
    "2 × 4 = 8."
   ],
   "answer": "4 + 4 = 8. 2 × 4 = 8.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: the missing number in 3 × ? = 12.",
+  "goal": "We find: 3 × ? = 12",
   "steps": [
-   "3 equal groups make 12.",
-   "Draw a bar for 12. Split it into 3 equal parts.",
-   "Share 12 into 3 equal groups: 4 in each.",
-   "Check: 4 + 4 + 4 = 12.",
+   "3 is the groups. 12 is the total.",
+   "Put out 3 plates. Count out 12 counters.",
+   "Put 1 counter on each plate in turn, until none are left.",
+   "Count the counters on 1 plate.",
    "So 3 × 4 = 12. The missing number is 4."
   ],
-  "why": "Sharing 12 equally into 3 groups gives how many in each group.",
+  "why": "3 groups make 12. Sharing 12 onto 3 plates shows how many in each.",
   "say": [
-   "3 groups, 12 in all.",
-   "Share 12 equally.",
-   "3 × 4 = 12."
+   "3 plates, 12 counters.",
+   "1 on each plate in turn.",
+   "The missing number is 4."
   ],
   "answer": "3 × 4 = 12. The missing number is 4."
  },
  "youdo-5": {
-  "goal": "We find: the missing number in ? × 4 = 8.",
+  "goal": "We find: ? × 4 = 8",
   "steps": [
    "Each group has 4. There are 8 in all.",
-   "Count up in 4s to 8: 4, 8.",
-   "That is 2 jumps, so 2 groups of 4.",
-   "So 2 × 4 = 8. The missing number is 2."
+   "Count up in 4s to 8 on a number line: 4, 8.",
+   "Count the jumps. Each jump is 1 group.",
+   "So 2 jumps: 2 × 4 = 8. The missing number is 2."
   ],
-  "why": "Each jump of 4 is 1 group, so the jumps tell how many groups.",
+  "why": "Each jump of 4 is one group of 4. The jumps count the groups.",
   "say": [
-   "4 in each group.",
-   "Count in 4s: 4, 8.",
-   "2 × 4 = 8."
+   "Count up in 4s to 8.",
+   "Count the jumps.",
+   "The missing number is 2."
   ],
   "answer": "2 × 4 = 8. The missing number is 2."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 groups of 5, and the ×.",
+  "steps": [
+   "Draw 2 rings. Draw 5 dots in each ring.",
+   "Draw 2 jumps of 5 on a number line from 0.",
+   "The groups come first in the ×: 2 × 5.",
+   "So 2 groups of 5. 2 × 5 = 10."
+  ],
+  "why": "2 groups with 5 in each is 2 × 5.",
+  "say": [
+   "2 rings of 5.",
+   "2 jumps of 5.",
+   "2 × 5 = 10."
+  ],
+  "answer": "2 groups of 5 · 2 × 5 = 10"
+ },
+ "exit-0": {
+  "goal": "We find: the addition and the ×.",
+  "steps": [
+   "Count the plates: 3. Each plate has 4.",
+   "Write one 4 for each plate: 4 + 4 + 4.",
+   "Count in 4s: 4, 8. 1 more jump.",
+   "The groups come first in the ×: 3 × 4.",
+   "So 4 + 4 + 4 = 12. 3 × 4 = 12."
+  ],
+  "why": "The addition and the × show the same 3 groups of 4.",
+  "say": [
+   "3 groups of 4.",
+   "Count in 4s.",
+   "3 × 4 = 12."
+  ],
+  "answer": "4 + 4 + 4 = 12. 3 × 4 = 12.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

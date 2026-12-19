@@ -77,200 +77,205 @@
   "answer": "The time is 7:30 (half past 7)."
  },
  "exit-0": {
-  "goal": "We find: how many combinations.",
+  "goal": "We find: how many combinations?",
   "steps": [
+   "For every hat, there are 2 scarves.",
    "Draw a table: 3 hats down the side, 2 scarves across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6.",
+   "Draw a dot in every box. Each dot is 1 combination.",
+   "Count in 2s, row by row: 2, 4. 1 more row.",
    "So 3 × 2 = 6. There are 6 combinations."
   ],
-  "why": "For every hat, there are 2 scarves, so we multiply.",
+  "why": "Each hat goes with every one of the 2 scarves. That makes 3 rows of 2.",
   "say": [
-   "For every hat, 2 scarves.",
-   "Multiply is equal groups.",
-   "3 × 2 = 6 combinations."
+   "3 rows of 2.",
+   "Count in 2s.",
+   "There are 6 combinations."
   ],
   "answer": "3 × 2 = 6 combinations",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
-  "goal": "We find: how many ways.",
+  "goal": "We find: how many ways?",
   "steps": [
    "For every hat, there are 3 scarves.",
    "Draw a table: 4 hats down the side, 3 scarves across the top.",
-   "Each box is 1 way. Each row has 3 ways.",
-   "Count in 3s, row by row: 3, 6, 9, 12.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count in 3s, row by row: 3, 6, 9. 1 more row.",
    "So 4 × 3 = 12. There are 12 ways."
   ],
-  "why": "For every hat, there are 3 scarves, so we multiply.",
+  "why": "Each hat goes with every one of the 3 scarves. That makes 4 rows of 3.",
   "say": [
-   "For every hat, 3 scarves.",
-   "Multiply is equal groups.",
-   "4 × 3 = 12 ways."
+   "4 rows of 3.",
+   "Count in 3s.",
+   "There are 12 ways."
   ],
   "answer": "For every hat, there are 3 scarves. 4 × 3 = 12 ways."
  },
  "wedo-0": {
-  "goal": "We find: how many ways.",
+  "goal": "We find: how many ways?",
   "steps": [
    "For every fruit, there are 2 drinks.",
    "Draw a table: 4 fruits down the side, 2 drinks across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6, 8.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count in 2s, row by row: 2, 4, 6. 1 more row.",
    "So 4 × 2 = 8. There are 8 ways."
   ],
-  "why": "For every fruit, there are 2 drinks, so we multiply.",
+  "why": "Each fruit goes with every one of the 2 drinks. That makes 4 rows of 2.",
   "say": [
-   "For every fruit, 2 drinks.",
-   "Multiply is equal groups.",
-   "4 × 2 = 8 ways."
+   "4 rows of 2.",
+   "Count in 2s.",
+   "There are 8 ways."
   ],
   "answer": "For every fruit, there are 2 drinks. 4 × 2 = 8 ways."
  },
  "wedo-1": {
-  "goal": "We find: how many outfits.",
+  "goal": "We find: how many outfits?",
   "steps": [
+   "For every shirt, there are 2 shorts.",
    "Draw a table: 3 shirts down the side, 2 shorts across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6.",
+   "Draw a dot in every box. Each dot is 1 outfit.",
+   "Count in 2s, row by row: 2, 4. 1 more row.",
    "So 3 × 2 = 6. There are 6 outfits."
   ],
-  "why": "For every shirt, there are 2 shorts, so we multiply.",
+  "why": "Each shirt goes with every one of the 2 shorts. That makes 3 rows of 2.",
   "say": [
-   "For every shirt, 2 shorts.",
-   "Multiply is equal groups.",
-   "3 × 2 = 6 outfits."
+   "3 rows of 2.",
+   "Count in 2s.",
+   "There are 6 outfits."
   ],
   "answer": "3 × 2 = 6 outfits"
  },
  "youdo-0": {
-  "goal": "We find: how many ways.",
+  "goal": "We find: how many ways?",
   "steps": [
+   "For every hat, there are 2 scarves.",
    "Draw a table: 2 hats down the side, 2 scarves across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count the first row: 2. 1 more row.",
    "So 2 × 2 = 4. There are 4 ways."
   ],
-  "why": "For every hat, there are 2 scarves, so we multiply.",
+  "why": "Each hat goes with every one of the 2 scarves. That makes 2 rows of 2.",
   "say": [
-   "For every hat, 2 scarves.",
-   "Multiply is equal groups.",
-   "2 × 2 = 4 ways."
+   "2 rows of 2.",
+   "Count in 2s.",
+   "There are 4 ways."
   ],
   "answer": "2 × 2 = 4 ways"
  },
  "youdo-1": {
-  "goal": "We find: how many ways.",
+  "goal": "We find: how many ways?",
   "steps": [
+   "For every fruit, there are 2 drinks.",
    "Draw a table: 3 fruits down the side, 2 drinks across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count in 2s, row by row: 2, 4. 1 more row.",
    "So 3 × 2 = 6. There are 6 ways."
   ],
-  "why": "For every fruit, there are 2 drinks, so we multiply.",
+  "why": "Each fruit goes with every one of the 2 drinks. That makes 3 rows of 2.",
   "say": [
-   "For every fruit, 2 drinks.",
-   "Multiply is equal groups.",
-   "3 × 2 = 6 ways."
+   "3 rows of 2.",
+   "Count in 2s.",
+   "There are 6 ways."
   ],
   "answer": "3 × 2 = 6 ways"
  },
  "youdo-3": {
-  "goal": "We find: how many outfits.",
+  "goal": "We find: how many outfits?",
   "steps": [
+   "For every shirt, there are 2 shorts.",
    "Draw a table: 4 shirts down the side, 2 shorts across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6, 8.",
+   "Draw a dot in every box. Each dot is 1 outfit.",
+   "Count in 2s, row by row: 2, 4, 6. 1 more row.",
    "So 4 × 2 = 8. There are 8 outfits."
   ],
-  "why": "For every shirt, there are 2 shorts, so we multiply.",
+  "why": "Each shirt goes with every one of the 2 shorts. That makes 4 rows of 2.",
   "say": [
-   "For every shirt, 2 shorts.",
-   "Multiply is equal groups.",
-   "4 × 2 = 8 outfits."
+   "4 rows of 2.",
+   "Count in 2s.",
+   "There are 8 outfits."
   ],
   "answer": "4 × 2 = 8 outfits"
  },
  "youdo-4": {
-  "goal": "We find: how many ways.",
+  "goal": "We find: how many ways?",
   "steps": [
+   "For every sandwich, there are 3 juices.",
    "Draw a table: 5 sandwiches down the side, 3 juices across the top.",
-   "Each box is 1 way. Each row has 3 ways.",
-   "Count in 3s, row by row: 3, 6, 9, 12, 15.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count in 3s, row by row: 3, 6, 9, 12. 1 more row.",
    "So 5 × 3 = 15. There are 15 ways."
   ],
-  "why": "For every sandwich, there are 3 juices, so we multiply.",
+  "why": "Each sandwich goes with every one of the 3 juices. That makes 5 rows of 3.",
   "say": [
-   "For every sandwich, 3 juices.",
-   "Multiply is equal groups.",
-   "5 × 3 = 15 ways."
+   "5 rows of 3.",
+   "Count in 3s.",
+   "There are 15 ways."
   ],
   "answer": "5 × 3 = 15 ways"
  },
  "ido-2": {
-  "goal": "We find: how many sauces.",
+  "goal": "We find: how many sauces? 8 × ? = 24",
   "steps": [
    "There are 24 ways in all.",
-   "Each one of the sauces gives 8 ways.",
-   "Count up in 8s to 24: 8, 16, 24.",
-   "That is 3 jumps.",
-   "So 8 × 3 = 24. There are 3 sauces."
+   "Each sauce makes 8 ways, 1 with each flavor.",
+   "Count up in 8s to 24 on a number line: 8, 16, 24.",
+   "Count the jumps. Each jump is 1 more sauce.",
+   "So 3 jumps: 8 × 3 = 24. There are 3 sauces."
   ],
-  "why": "Each one of the sauces makes 8 ways, so the jumps of 8 count the sauces.",
+  "why": "Each sauce adds 8 more ways. The jumps count the sauces.",
   "say": [
-   "8 times what is 24?",
-   "8, 16, 24.",
+   "Count up in 8s to 24.",
+   "Count the jumps.",
    "There are 3 sauces."
   ],
   "answer": "3 sauces (8 × 3 = 24)"
  },
  "wedo-3": {
-  "goal": "We find: how many fillings.",
+  "goal": "We find: how many fillings? 2 × ? = 10",
   "steps": [
    "There are 10 ways in all.",
-   "Each one of the fillings gives 2 ways.",
-   "Count up in 2s to 10: 2, 4, 6, 8, 10.",
-   "That is 5 jumps.",
-   "So 2 × 5 = 10. There are 5 fillings."
+   "Each filling makes 2 ways, 1 with each bread.",
+   "Count up in 2s to 10 on a number line: 2, 4, 6, 8, 10.",
+   "Count the jumps. Each jump is 1 more filling.",
+   "So 5 jumps: 2 × 5 = 10. There are 5 fillings."
   ],
-  "why": "Each one of the fillings makes 2 ways, so the jumps of 2 count the fillings.",
+  "why": "Each filling adds 2 more ways. The jumps count the fillings.",
   "say": [
-   "2 times what is 10?",
-   "2, 4, 6, 8, 10.",
+   "Count up in 2s to 10.",
+   "Count the jumps.",
    "There are 5 fillings."
   ],
   "answer": "5 fillings (2 × 5 = 10)"
  },
  "youdo-5": {
-  "goal": "We find: how many scarves.",
+  "goal": "We find: how many scarves? 3 × ? = 12",
   "steps": [
    "There are 12 ways in all.",
-   "Each one of the scarves gives 3 ways.",
-   "Count up in 3s to 12: 3, 6, 9, 12.",
-   "That is 4 jumps.",
-   "So 3 × 4 = 12. There are 4 scarves."
+   "Each scarf makes 3 ways, 1 with each hat.",
+   "Count up in 3s to 12 on a number line: 3, 6, 9, 12.",
+   "Count the jumps. Each jump is 1 more scarf.",
+   "So 4 jumps: 3 × 4 = 12. There are 4 scarves."
   ],
-  "why": "Each one of the scarves makes 3 ways, so the jumps of 3 count the scarves.",
+  "why": "Each scarf adds 3 more ways. The jumps count the scarves.",
   "say": [
-   "3 times what is 12?",
-   "3, 6, 9, 12.",
+   "Count up in 3s to 12.",
+   "Count the jumps.",
    "There are 4 scarves."
   ],
-  "answer": "4 scarves"
+  "answer": "4 scarves (3 × 4 = 12)"
  },
  "pre-0": {
-  "goal": "We find: 2 + 2 + 2 = .",
+  "goal": "We find: 2 + 2 + 2 = ?",
   "steps": [
-   "Draw a number line from 0.",
-   "Make 1 jump of 2 for each 2: 3 jumps.",
-   "Count in 2s: 2, 4, 6.",
+   "Make 1 jump of 2 for each 2: 3 jumps from 0.",
+   "Count in 2s: 2, 4. 1 more jump.",
    "So 2 + 2 + 2 = 6."
   ],
-  "why": "There are 3 groups of 2, so we count in 2s 3 times.",
+  "why": "Each 2 is one group. Counting in 2s adds the groups.",
   "say": [
    "3 groups of 2.",
    "Count in 2s.",
-   "2, 4, 6."
+   "3 groups of 2 is 6."
   ],
   "answer": "2 + 2 + 2 = 6"
  },
@@ -289,5 +294,75 @@
    "34 + 25 = 59."
   ],
   "answer": "34 + 25 = 59."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Mo correct?",
+  "steps": [
+   "For every shirt, there are 3 shorts.",
+   "Draw a table: 4 shirts down the side, 3 shorts across the top.",
+   "Draw a dot in every box. Each dot is 1 outfit.",
+   "Count in 3s, row by row: 3, 6, 9. 1 more row.",
+   "So 4 × 3 = 12 outfits, not 7. Mo is not correct. Circle No."
+  ],
+  "why": "Each shirt goes with every one of the 3 shorts. We multiply, we do not add.",
+  "say": [
+   "4 rows of 3.",
+   "4 × 3 = 12.",
+   "Mo is not correct."
+  ],
+  "answer": "No. For every shirt there are 3 shorts. 4 × 3 = 12 outfits."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Saad correct?",
+  "steps": [
+   "For every shirt, there are 5 shorts.",
+   "Draw a table: 4 shirts down the side, 5 shorts across the top.",
+   "Draw a dot in every box. Each dot is 1 outfit.",
+   "Count in 5s, row by row: 5, 10, 15. 1 more row.",
+   "So 4 × 5 = 20 outfits, not 9. Saad is not correct. Circle No."
+  ],
+  "why": "Each shirt goes with every one of the 5 shorts. We multiply, we do not add.",
+  "say": [
+   "4 rows of 5.",
+   "4 × 5 = 20.",
+   "Saad is not correct."
+  ],
+  "answer": "No. 4 × 5 = 20 outfits. We multiply, we do not add."
+ },
+ "exit-1": {
+  "goal": "We decide: is Ali correct?",
+  "steps": [
+   "For every fruit, there are 3 drinks.",
+   "Draw a table: 5 fruits down the side, 3 drinks across the top.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count in 3s, row by row: 3, 6, 9, 12. 1 more row.",
+   "So 5 × 3 = 15 ways, not 8. Ali is not correct. Circle No."
+  ],
+  "why": "Each fruit goes with every one of the 3 drinks. We multiply, we do not add.",
+  "say": [
+   "5 rows of 3.",
+   "5 × 3 = 15.",
+   "Ali is not correct."
+  ],
+  "answer": "No. 5 × 3 = 15 ways. We multiply, we do not add.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the rest of the table, and how many ways.",
+  "steps": [
+   "Draw a table: 2 hats down the side, 3 scarves across the top.",
+   "Keep the blue hat. Pair it with each scarf: green, yellow, purple.",
+   "Draw a dot in every box. Each dot is 1 way.",
+   "Count the first row: 3. 1 more row.",
+   "So the rows are blue + green, blue + yellow, blue + purple. 2 × 3 = 6 ways."
+  ],
+  "why": "A table lists every way once. Each hat goes with all 3 scarves.",
+  "say": [
+   "Keep the blue hat.",
+   "Green, yellow, purple.",
+   "2 × 3 = 6 ways."
+  ],
+  "answer": "blue + green, blue + yellow, blue + purple. 6 ways (2 × 3 = 6).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

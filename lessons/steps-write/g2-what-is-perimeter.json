@@ -217,5 +217,20 @@
    "47 is odd."
   ],
   "answer": "47 is odd."
+ },
+ "warm-0": {
+  "goal": "We find: 5 + 5 + 5 + 5 = ?",
+  "steps": [
+   "Make 1 jump of 5 for each 5: 4 jumps from 0.",
+   "Count in 5s: 5, 10, 15. 1 more jump.",
+   "So 5 + 5 + 5 + 5 = 20."
+  ],
+  "why": "Each 5 is one group. Counting in 5s adds the groups.",
+  "say": [
+   "4 groups of 5.",
+   "Count in 5s.",
+   "4 groups of 5 is 20."
+  ],
+  "answer": "5 + 5 + 5 + 5 = 20"
  }
 }

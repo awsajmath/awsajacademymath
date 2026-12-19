@@ -50,16 +50,16 @@
   "steps": [
    "Count the groups: 3.",
    "Count in 1 group: 5. Every group has 5.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s: 5, 10. 1 more jump.",
    "So there are 3 equal groups of 5. There are 15 altogether."
   ],
-  "why": "Every group has 5, so we count in 5s once for each group.",
+  "why": "Every plate has 5, so the groups are equal. Counting in 5s adds them.",
   "say": [
-   "Every plate has 5.",
-   "3 equal groups of 5.",
-   "5, 10, 15."
+   "3 equal groups.",
+   "5 in each.",
+   "15 altogether."
   ],
-  "answer": "There are 3 equal groups of 5. There are 15 altogether.",
+  "answer": "3 equal groups of 5. 15 altogether",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
@@ -67,32 +67,36 @@
   "steps": [
    "There are 5 dice. Each die has 4 spots.",
    "That is 5 equal groups of 4.",
-   "Make 1 jump of 4 for each die: 4, 8, 12, 16, 20.",
-   "So 5 equal groups of 4. 4 + 4 + 4 + 4 + 4 = 20."
+   "Make 1 jump of 4 for each 4 in the addition.",
+   "Count in 4s: 4, 8, 12, 16. 1 more jump.",
+   "So 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20."
   ],
-  "why": "Each die is a group of 4, so we write one 4 for each die.",
+  "why": "Each die is a group of 4. The addition has one 4 for each die.",
   "say": [
-   "Each die is a group of 4.",
-   "4, 8, 12, 16, 20.",
+   "5 dice of 4.",
+   "Count in 4s.",
    "20 altogether."
   ],
-  "answer": "There are 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20."
+  "answer": "5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
   "goal": "We find: how to describe the bags, and the addition.",
   "steps": [
    "There are 4 bags. Each bag has 3.",
    "That is 4 equal groups of 3.",
-   "Make 1 jump of 3 for each bag: 3, 6, 9, 12.",
+   "Make 1 jump of 3 for each 3 in the addition.",
+   "Count in 3s: 3, 6, 9. 1 more jump.",
    "So 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
   ],
-  "why": "Each bag is a group of 3, so we write one 3 for each bag.",
+  "why": "Each bag is a group of 3. The addition has one 3 for each bag.",
   "say": [
-   "Each bag is a group of 3.",
-   "3, 6, 9, 12.",
+   "4 bags of 3.",
+   "Count in 3s.",
    "12 altogether."
   ],
-  "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
+  "answer": "4 equal groups of 3. 3 + 3 + 3 + 3 = 12",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
   "goal": "We find: how many equal groups, and how many in each.",
@@ -176,5 +180,54 @@
    "2 coins in each group."
   ],
   "answer": "There are 2 coins in each group."
+ },
+ "pre-1": {
+  "goal": "We decide: are the groups equal or not equal?",
+  "steps": [
+   "Write the number under each ring: 4, 4, 3.",
+   "One ring has 3, not 4. They are not all the same.",
+   "So the groups are not equal."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each ring.",
+   "One ring has 3.",
+   "Not equal."
+  ],
+  "answer": "not equal (4, 4 and 3)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: 5 groups of 0 = ?",
+  "steps": [
+   "Count the plates: 5.",
+   "There are 0 on each plate.",
+   "Count the counters on all the plates.",
+   "So 5 groups of 0 is 0. Circle a) 0."
+  ],
+  "why": "Empty groups have nothing in them. The number of groups is not the total.",
+  "say": [
+   "5 plates.",
+   "0 on each plate.",
+   "Circle 0."
+  ],
+  "answer": "a) 0 (5 groups of 0 is 0)"
+ },
+ "exit-0": {
+  "goal": "We find: 4 equal groups of 3, and how many altogether.",
+  "steps": [
+   "Draw 4 rings. Draw 3 dots in each ring.",
+   "Draw 4 jumps of 3 on a number line from 0.",
+   "Count in 3s: 3, 6, 9. 1 more jump.",
+   "So there are 12 altogether."
+  ],
+  "why": "4 groups means 4 rings. Counting in 3s adds the groups.",
+  "say": [
+   "4 rings of 3.",
+   "Count in 3s.",
+   "12 altogether."
+  ],
+  "answer": "There are 12 altogether.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

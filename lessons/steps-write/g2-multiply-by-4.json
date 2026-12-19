@@ -97,32 +97,34 @@
   "goal": "We find: how many groups of 4?",
   "steps": [
    "Each group has 4.",
-   "Count the groups, not the counters: 1, 2, 3.",
+   "Draw a ring for each group of 4. Count the rings, not the counters.",
    "So there are 3 groups of 4."
   ],
-  "why": "We count groups, not counters. There are 3 groups of 4.",
+  "why": "Each ring is one group. The number of groups is not the total.",
   "say": [
-   "Count the groups.",
-   "Not the counters.",
-   "There are 3 groups of 4."
+   "Each group has 4.",
+   "Count the rings.",
+   "3 groups of 4."
   ],
-  "answer": "There are 3 groups of 4."
+  "answer": "There are 3 groups of 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
   "goal": "We find: how many counters?",
   "steps": [
-   "There are 8 groups of 4.",
+   "Count the boxes: 8. Each box has 4.",
    "8 groups of 4 is 8 × 4.",
-   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "Count in 4s: 4, 8, 12, 16, 20, 24, 28. 1 more jump.",
    "So there are 32 counters. 8 × 4 = 32."
   ],
-  "why": "8 jumps of 4 land on 32.",
+  "why": "Each box is one group of 4. Counting in 4s adds the groups.",
   "say": [
    "8 groups of 4.",
    "Count in 4s.",
    "8 × 4 = 32."
   ],
-  "answer": "There are 32 counters."
+  "answer": "8 groups of 4. 8 × 4 = 32",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
   "goal": "We find: double, then double again: 7 × 4.",
@@ -179,17 +181,18 @@
   "goal": "We find: how many boxes, how many in each box, and how many in total.",
   "steps": [
    "Count the boxes: 5.",
-   "Count in one box: 4.",
-   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
-   "So there are 5 boxes, 4 in each box, 20 in total."
+   "Count in 1 box: 4.",
+   "Count in 4s: 4, 8, 12, 16. 1 more jump.",
+   "So 5 boxes, 4 in each box, 20 in total."
   ],
-  "why": "5 jumps of 4 land on 20. 5 × 4 = 20.",
+  "why": "5 boxes with 4 in each is 5 equal groups of 4.",
   "say": [
-   "5 boxes, 4 in each.",
-   "4, 8, 12, 16, 20.",
+   "5 boxes.",
+   "4 in each box.",
    "20 in total."
   ],
-  "answer": "There are 5 boxes, 4 in each box, and 20 in total."
+  "answer": "5 boxes · 4 in each box · 20 in total",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
   "goal": "We find: 4 towers of 3 cubes. How many cubes?",

@@ -165,17 +165,17 @@
   "goal": "We find: how many apples on 7 plates with 4 on each.",
   "steps": [
    "There are 7 plates. Each plate has 4 apples.",
-   "7 groups of 4 means multiply: 7 × 4.",
-   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
-   "So there are 28 apples. 7 × 4 = 28."
+   "Draw 7 jumps of 4 on a number line from 0.",
+   "Count in 4s: 4, 8, 12, 16, 20, 24. 1 more jump.",
+   "So 7 × 4 = 28. There are 28 apples."
   ],
-  "why": "7 plates of 4 apples make 28.",
+  "why": "Each plate is one group of 4. 7 groups of 4 is 7 × 4.",
   "say": [
-   "7 plates, 4 on each.",
+   "7 plates of 4.",
    "Count in 4s.",
-   "7 × 4 = 28."
+   "There are 28 apples."
   ],
-  "answer": "There are 28 apples."
+  "answer": "7 × 4 = 28"
  },
  "wedo-2": {
   "goal": "We find: 4 facts for the array.",
@@ -214,20 +214,21 @@
   "answer": "11 × 2 = 22 and 11 × 4 = 44."
  },
  "youdo-0": {
-  "goal": "We find: how many in the groups of 4? We write the × fact.",
+  "goal": "We find: how many in the groups of 4, and the × fact.",
   "steps": [
-   "Count the groups: 5.",
-   "Each group has 4.",
-   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "Count the groups: 5. Each group has 4.",
+   "Count in 4s: 4, 8, 12, 16. 1 more jump.",
+   "The groups come first in the ×.",
    "So 5 groups of 4 = 20. 5 × 4 = 20."
   ],
-  "why": "5 jumps of 4 land on 20.",
+  "why": "5 equal groups with 4 in each is 5 × 4.",
   "say": [
-   "5 groups, 4 in each.",
-   "4, 8, 12, 16, 20.",
+   "5 groups of 4.",
+   "Count in 4s.",
    "5 × 4 = 20."
   ],
-  "answer": "5 groups of 4 = 20, so 5 × 4 = 20."
+  "answer": "5 groups of 4 = 20. 5 × 4 = 20",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
   "goal": "We find: the missing numbers when we count in 4s from 0.",

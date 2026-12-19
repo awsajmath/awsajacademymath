@@ -164,5 +164,20 @@
   ],
   "answer": "6/5 = 1 1/5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: 3 + 3 + 3 + 3 = ? × 3",
+  "steps": [
+   "Draw a jump of 3 for each 3 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
+   "So 3 + 3 + 3 + 3 = 4 × 3. Write 4."
+  ],
+  "why": "Each 3 is one group of 3. The number of 3s is the number of groups.",
+  "say": [
+   "One jump for each 3.",
+   "Count the jumps.",
+   "4 groups of 3."
+  ],
+  "answer": "4"
  }
 }

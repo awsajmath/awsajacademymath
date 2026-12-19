@@ -315,102 +315,123 @@
   "answer": "The time is 2:25. Circle 2:25."
  },
  "exit-0": {
-  "goal": "We find: how many sandwiches.",
+  "goal": "We find: how many sandwiches?",
   "steps": [
+   "For every bread, there are 5 fillings.",
    "Draw a table: 4 breads down the side, 5 fillings across the top.",
-   "Each box is 1 way. Each row has 5 ways.",
-   "Count in 5s, row by row: 5, 10, 15, 20.",
+   "Draw a dot in every box. Each dot is 1 sandwich.",
+   "Count in 5s, row by row: 5, 10, 15. 1 more row.",
    "So 4 × 5 = 20. There are 20 sandwiches."
   ],
-  "why": "For each one of the breads, there are 5 fillings.",
+  "why": "Each bread goes with every one of the 5 fillings. That makes 4 rows of 5.",
   "say": [
-   "For each one, 5 ways.",
-   "5, 10, 15, 20.",
-   "4 × 5 = 20."
+   "4 rows of 5.",
+   "Count in 5s.",
+   "There are 20 sandwiches."
   ],
-  "answer": "4 × 5 = 20. There are 20 sandwiches.",
+  "answer": "4 × 5 = 20 sandwiches",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "wedo-3": {
-  "goal": "We find: how many outfits.",
+  "goal": "We find: how many outfits?",
   "steps": [
+   "For every shirt, there are 2 shorts.",
    "Draw a table: 5 shirts down the side, 2 shorts across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6, 8, 10.",
+   "Draw a dot in every box. Each dot is 1 outfit.",
+   "Count in 2s, row by row: 2, 4, 6, 8. 1 more row.",
    "So 5 × 2 = 10. There are 10 outfits."
   ],
-  "why": "For each one of the shirts, there are 2 shorts.",
+  "why": "Each shirt goes with every one of the 2 shorts. That makes 5 rows of 2.",
   "say": [
-   "For each one, 2 ways.",
-   "2, 4, 6, 8, 10.",
-   "5 × 2 = 10."
+   "5 rows of 2.",
+   "Count in 2s.",
+   "There are 10 outfits."
   ],
-  "answer": "5 × 2 = 10. There are 10 outfits."
+  "answer": "5 × 2 = 10 outfits"
  },
  "youdo-10": {
-  "goal": "We find: how many combinations.",
+  "goal": "We find: how many combinations?",
   "steps": [
+   "For every shirt, there are 3 caps.",
    "Draw a table: 5 shirts down the side, 3 caps across the top.",
-   "Each box is 1 way. Each row has 3 ways.",
-   "Count in 3s, row by row: 3, 6, 9, 12, 15.",
+   "Draw a dot in every box. Each dot is 1 combination.",
+   "Count in 3s, row by row: 3, 6, 9, 12. 1 more row.",
    "So 5 × 3 = 15. There are 15 combinations."
   ],
-  "why": "For each one of the shirts, there are 3 caps.",
+  "why": "Each shirt goes with every one of the 3 caps. That makes 5 rows of 3.",
   "say": [
-   "For each one, 3 ways.",
-   "3, 6, 9, 12, 15.",
-   "5 × 3 = 15."
+   "5 rows of 3.",
+   "Count in 3s.",
+   "There are 15 combinations."
   ],
-  "answer": "5 × 3 = 15. There are 15 combinations."
+  "answer": "5 × 3 = 15 combinations"
  },
  "youdo-3": {
-  "goal": "We find: how many meals.",
+  "goal": "We find: how many meals?",
   "steps": [
+   "For every sandwich, there are 2 drinks.",
    "Draw a table: 6 sandwiches down the side, 2 drinks across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6, 8, 10, 12.",
+   "Draw a dot in every box. Each dot is 1 meal.",
+   "Count in 2s, row by row: 2, 4, 6, 8, 10. 1 more row.",
    "So 6 × 2 = 12. There are 12 meals."
   ],
-  "why": "For each one of the sandwiches, there are 2 drinks.",
+  "why": "Each sandwich goes with every one of the 2 drinks. That makes 6 rows of 2.",
   "say": [
-   "For each one, 2 ways.",
+   "6 rows of 2.",
    "Count in 2s.",
-   "6 × 2 = 12."
+   "There are 12 meals."
   ],
-  "answer": "6 × 2 = 12. There are 12 meals."
+  "answer": "6 × 2 = 12 meals"
  },
  "youdo-11": {
-  "goal": "We find: the missing number in 5 × ? = 10.",
+  "goal": "We find: 5 × ? = 10",
   "steps": [
-   "There are 10 ways in all.",
-   "Each one of the drinks gives 5 ways.",
-   "Count up in 5s to 10: 5, 10.",
-   "That is 2 jumps.",
-   "So 5 × 2 = 10. There are 2 drinks."
+   "There are 10 combinations in all.",
+   "Each drink makes 5 combinations, 1 with each sandwich.",
+   "Count up in 5s to 10 on a number line: 5, 10.",
+   "Count the jumps. Each jump is 1 more drink.",
+   "So 2 jumps: 5 × 2 = 10. There are 2 drinks."
   ],
-  "why": "Each jump of 5 is 1 more of the drinks.",
+  "why": "Each drink adds 5 more combinations. The jumps count the drinks.",
   "say": [
-   "Count in 5s to 10.",
-   "5, 10.",
-   "5 × 2 = 10."
+   "Count up in 5s to 10.",
+   "Count the jumps.",
+   "There are 2 drinks."
   ],
-  "answer": "5 × 2 = 10. There are 2 drinks. The missing number is 2."
+  "answer": "5 × 2 = 10. There are 2 drinks."
  },
  "youdo-4": {
-  "goal": "We find: the missing number in 4 × ? = 12.",
+  "goal": "We find: 4 × ? = 12",
   "steps": [
-   "There are 12 ways in all.",
-   "Each one of the caps gives 4 ways.",
-   "Count up in 4s to 12: 4, 8, 12.",
-   "That is 3 jumps.",
-   "So 4 × 3 = 12. There are 3 caps."
+   "There are 12 combinations in all.",
+   "Each cap makes 4 combinations, 1 with each shirt.",
+   "Count up in 4s to 12 on a number line: 4, 8, 12.",
+   "Count the jumps. Each jump is 1 more cap.",
+   "So 3 jumps: 4 × 3 = 12. There are 3 caps."
   ],
-  "why": "Each jump of 4 is 1 more of the caps.",
+  "why": "Each cap adds 4 more combinations. The jumps count the caps.",
   "say": [
-   "Count in 4s to 12.",
-   "4, 8, 12.",
-   "4 × 3 = 12."
+   "Count up in 4s to 12.",
+   "Count the jumps.",
+   "There are 3 caps."
   ],
-  "answer": "4 × 3 = 12. There are 3 caps. The missing number is 3."
+  "answer": "4 × 3 = 12. There are 3 caps."
+ },
+ "youdo-5": {
+  "goal": "We find: how many ice creams?",
+  "steps": [
+   "For every cone, there are 6 flavors.",
+   "Draw a table: 3 cones down the side, 6 flavors across the top.",
+   "Draw a dot in every box. Each dot is 1 ice cream.",
+   "Count in 6s, row by row: 6, 12. 1 more row.",
+   "So circle 3 × 6. 3 × 6 = 18 ice creams."
+  ],
+  "why": "Each cone goes with every flavor. We multiply, we do not add.",
+  "say": [
+   "3 rows of 6.",
+   "We multiply.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18 ice creams"
  }
 }

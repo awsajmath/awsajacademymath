@@ -84,49 +84,49 @@
   "goal": "We find: how many groups of 2?",
   "steps": [
    "Each plate has 2.",
-   "Touch each plate and count: 1, 2, 3, 4.",
+   "Draw a ring for each group of 2. Count the rings.",
    "So there are 4 groups of 2."
   ],
-  "why": "There are 4 plates, with 2 on each plate.",
+  "why": "Each ring is one group. We count the groups, not the counters.",
   "say": [
-   "Each plate is a group of 2.",
-   "Count the plates: 1, 2, 3, 4.",
-   "There are 4 groups of 2."
+   "Each plate has 2.",
+   "Count the rings.",
+   "4 groups of 2."
   ],
-  "answer": "There are 4 groups of 2."
+  "answer": "There are 4 groups of 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
   "goal": "We find: 2 + 2 + 2 written with ×.",
   "steps": [
-   "Count the 2s: 1, 2, 3.",
-   "That is 3 groups of 2.",
-   "So 2 + 2 + 2 = 3 × 2."
+   "Draw a jump of 2 for each 2 in the addition.",
+   "Count the jumps. The number of jumps comes first in the ×.",
+   "So 2 + 2 + 2 is 3 × 2."
   ],
-  "why": "3 twos added is 3 groups of 2.",
+  "why": "Each 2 is one group of 2. The number of 2s is the number of groups.",
   "say": [
-   "Multiply is equal groups.",
-   "Count the 2s: 3.",
-   "That is 3 groups of 2.",
-   "We write 3 × 2."
+   "One jump for each 2.",
+   "Count the jumps.",
+   "3 groups of 2."
   ],
-  "answer": "2 + 2 + 2 = 3 × 2."
+  "answer": "2 + 2 + 2 is 3 × 2."
  },
  "ido-0": {
   "goal": "We find: the fact for the plates.",
   "steps": [
-   "Touch each plate: 3 groups.",
-   "Each plate has 2.",
-   "Count in 2s, 3 times: 2, 4, 6.",
+   "Count the plates: 3. Each plate has 2.",
+   "Count in 2s: 2, 4. 1 more jump.",
+   "The groups come first in the ×.",
    "So 3 × 2 = 6."
   ],
-  "why": "3 groups of 2 make 6.",
+  "why": "Each plate is one group of 2. Counting in 2s adds the groups.",
   "say": [
-   "3 plates, 2 on each.",
    "3 groups of 2.",
-   "2, 4, 6.",
+   "Count in 2s.",
    "3 × 2 = 6."
   ],
-  "answer": "3 × 2 = 6."
+  "answer": "3 × 2 = 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
   "goal": "We find: the fact for the array.",
@@ -150,17 +150,17 @@
   "steps": [
    "A pair of shoes is a group of 2.",
    "Count the pairs: 7.",
-   "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
+   "Count in 2s: 2, 4, 6, 8, 10, 12. 1 more jump.",
    "So there are 14 shoes. 7 × 2 = 14."
   ],
-  "why": "7 pairs of 2 make 14.",
+  "why": "Each pair is one group of 2. Counting in 2s adds the pairs.",
   "say": [
-   "A pair is a group of 2.",
-   "7 groups of 2.",
-   "7 × 2 = 14.",
-   "There are 14 shoes."
+   "7 pairs of 2.",
+   "Count in 2s.",
+   "7 × 2 = 14."
   ],
-  "answer": "There are 14 shoes. 7 × 2 = 14."
+  "answer": "There are 14 shoes. 7 × 2 = 14.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
   "goal": "We find: the missing numbers on the number line.",
@@ -217,19 +217,19 @@
  "youdo-0": {
   "goal": "We find: the fact for the plates.",
   "steps": [
-   "Count the plates: 5.",
-   "Each plate has 2.",
-   "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "Count the plates: 5. Each plate has 2.",
+   "Count in 2s: 2, 4, 6, 8. 1 more jump.",
+   "The groups come first in the ×.",
    "So 5 × 2 = 10."
   ],
-  "why": "5 groups of 2 make 10.",
+  "why": "Each plate is one group of 2. Counting in 2s adds the groups.",
   "say": [
-   "Each plate is a group of 2.",
    "5 groups of 2.",
-   "2, 4, 6, 8, 10.",
+   "Count in 2s.",
    "5 × 2 = 10."
   ],
-  "answer": "5 × 2 = 10."
+  "answer": "5 × 2 = 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
   "goal": "We find: 3 × 2 = ?",

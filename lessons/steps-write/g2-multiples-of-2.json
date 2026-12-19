@@ -164,5 +164,53 @@
    "19 is odd."
   ],
   "answer": "True. False (2 × 9 = 18). 19 is odd, so it is not a multiple of 2."
+ },
+ "pre-0": {
+  "goal": "We find: 2 + 2 + 2 = ?",
+  "steps": [
+   "Make 1 jump of 2 for each 2: 3 jumps from 0.",
+   "Count in 2s: 2, 4. 1 more jump.",
+   "So 2 + 2 + 2 = 6."
+  ],
+  "why": "Each 2 is one group. Counting in 2s adds the groups.",
+  "say": [
+   "3 groups of 2.",
+   "Count in 2s.",
+   "3 groups of 2 is 6."
+  ],
+  "answer": "2 + 2 + 2 = 6"
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 2?",
+  "steps": [
+   "Each plate has 2.",
+   "Draw a ring for each group of 2. Count the rings.",
+   "So there are 4 groups of 2."
+  ],
+  "why": "Each ring is one group. We count the groups, not the counters.",
+  "say": [
+   "Each plate has 2.",
+   "Count the rings.",
+   "4 groups of 2."
+  ],
+  "answer": "There are 4 groups of 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups of 2, and the fact.",
+  "steps": [
+   "Count the groups: 6. Each group has 2.",
+   "Count in 2s: 2, 4, 6, 8, 10. 1 more jump.",
+   "The groups come first in the ×.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "Each group has 2. Counting in 2s adds the groups.",
+  "say": [
+   "6 groups of 2.",
+   "Count in 2s.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
