@@ -1,6 +1,6 @@
 # equal-groups: the problems (L6 type, CATALOG #38, other account)
 
-169 problems (built 19 Dec by the other account's L6 builder on branch work/t12 from 9a1f12cbd): K 31, G1 77, G2 47, G3 13, G4 1. Modes: line 92, quick 33, full 31, pill 13. Catalog estimate 207 (K 34, G1 93, G2 50, G3 24, G4 3, G5 3): the difference is cards left to other types (sharing and grouping, doubles, money, arrays, tens) and picture-choice cards (below). No problem changed type and no other type's steps changed (all 19,798 problems dumped one grade at a time and diffed against /tmp/base: only untyped -> equal-groups).
+180 problems after the design check fixes (19 Dec; 169 at the build): K 33, G1 79, G2 50, G3 15, G4 3. Modes: line 94, quick 40, full 33, pill 13. Catalog estimate 207 (K 34, G1 93, G2 50, G3 24, G4 3, G5 3): the difference is cards left to other types (sharing and grouping, doubles, money, arrays, tens) and picture-choice cards (below). No problem changed type and no other type's steps changed (all 19,798 problems dumped one grade at a time and diffed against /tmp/base: only untyped -> equal-groups).
 
 The block sits in the TYPES 11-20 slot of lessons/player/cpa_types.js, so it only sees problems no earlier type takes (times-table-array keeps every card with a written fact such as 3 × 2 =).
 
@@ -203,7 +203,36 @@ The block sits in the TYPES 11-20 slot of lessons/player/cpa_types.js, so it onl
 - No wrong answer keys found: every picture read (78 cards) agrees with its key.
 
 ## Doubtful (kept)
-- Quick picture cards in times-table lessons ("How many groups of 2?", 6): See it rings only.
-- k-equal-parts youdo-1, youdo-3, exit-1 ("Are the groups equal?" with plates) are claimed though the lesson is about equal parts.
+- Quick picture cards in times-table lessons ("How many groups of 2?", 6): See it rings only. Coordinator ruling (19 Dec): the same "How many groups of N?" picture cards in division and grouping lessons (g1-divide-by-5 pre-2, g1-make-equal-groups-grouping pre-2, g2-divide-by-8 warm-2, g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders pre-0, g5-use-ratio-language pre-1, g2-sharing-and-grouping warm-2) stay untyped and are left to share-group-divide; the times-table ones stay here.
+- k-equal-parts: the "Are the groups equal?" plate cards are claimed though the lesson is about equal parts (coordinator ruling: the "share" cards ido-1 and wedo-2 only ask equal or not, so they are claimed too). wedo-0 stays untyped: its card picture is 3 method panels (MAKE IT / SEE IT / WRITE IT), which egRead now refuses.
 - g3-count-squares pre-0 "3 rows of 4 counters: 4 + 4 + 4 =" is drawn as plates and jumps, not rows.
 - The says-cards end with "Is it what Jassim says?"; Write it gives the verdict.
+
+## Added by the design check fixes (19 Dec)
+| lesson | q | mode | problem |
+|---|---|---|---|
+| k-equal-parts | ido-1 | full | Sara and Omar share 6 dates. Are the groups equal? equalnot equal |
+| k-equal-parts | wedo-2 | line | Ali and Noor share 6 grapes. Are the groups equal? equalnot equal |
+| g1-add-equal-groups | youdo-7 | line | ★★★ Are 2, 2, 2 and 3 equal groups? Circle Yes or No. Explain why. Yes No One group has , not 2. |
+| g1-odd-and-even-numbers | pre-0 | quick | 2 + 2 + 2 = |
+| g2-partition-a-rectangle-into-rows-and-columns-of-squares | pre-1 | quick | 4 + 4 + 4 = |
+| g2-sharing-and-grouping | pre-1 | quick | Are the groups equal? 3, 3 and 2 |
+| g2-what-is-perimeter | warm-0 | quick | Add 5 + 5 + 5 + 5 = |
+| g3-multiply-and-divide-by-7 | pre-2 | quick | 5 + 5 + 5 = × 5 |
+| g3-multiply-by-1-and-0 | ido-1 | full | There are 4 plates. There are 0 strawberries on each plate. 4 × 0 = |
+| g4-multiply-a-non-unit-fraction-by-an-integer | pre-1 | quick | 2 + 2 + 2 is lots of 2. |
+| g4-multiply-a-unit-fraction-by-an-integer | pre-2 | quick | 3 + 3 + 3 + 3 = × 3 |
+
+## Design check fixes (19 Dec)
+From the Fable design check (/tmp/review-equal-groups/REPORT.md, 21 faults):
+- Words: correspondence takes the "what" word only from "How many ...?" and never one of the two item words (a pair is a way or a meal, not a sandwich); missing-number cards keep "combinations"; "Put out 4 red counters" (not "Make"); the table has 1 dot a box ("Each dot is 1 way" now matches the picture).
+- Totals: "There are altogether." counts as an ask (only "12 altogether." tells); repeated additions that ask both the groups and the total end with "Write the number where the last jump lands." (quick: "... Count the jumps. Write where you land."); "5 + 5 + 5 = ×" no longer counts a total.
+- Make it is two steps everywhere: "Put out 4 plates." (empty plates) / "Put 5 counters on each plate."; See it "Draw 3 rings." / "Draw 2 dots in each ring.".
+- K See it follows the K cards: rings, then "Count in 5s. Write the number under each ring." (running count, last in a box). G1 up keep the number line.
+- Tens (a = 10) are ten rods (egRods), in Make it and in K See it, also in the two-sum cards.
+- Picture choice: "Count the plates: that is the number of groups. Count 1 plate: ..." / "Under each picture, write how many groups and how many in each group." / "Find the picture (every picture) with 5 groups and 3 in each group.".
+- Make-equal: "Put the same number on the empty plate" when a plate is empty; the "groups of" sentence gets its steps.
+- Quick "4 equal groups": no "Count the rings.".
+- Pictures: number line view box 14 px taller (the next step no longer touches the box), jump labels (+10, +5) on the two-line picture, row name of the table on the title row, 6 to 9 plates as two even rows (3 + 3, 4 + 3 ...), missing-number correspondence: last step has a picture with the running count of ways under each blue column (8, 16, 24, the given 24 in red), no red-only picture when there are 6 or more, no step 3 picture when it would be the end state, headings on one line and apart; blue counters set aside level with the first red one.
+- Claims: lesson filter `(?:^|-)angles?(?:-|$)` (rectangle and triangle lessons pass); a bare repeated addition in quick mode passes the lesson filter (not money, angle or time lessons); "4 plates, 0 on each, 4 × 0 =" passes the × test; "Are 2, 2, 2 and 3 equal groups?" and "Are the groups equal? 3, 3 and 2" are read from the words; "share ... Are the groups equal?" with a plate picture is claimed (k-equal-parts).
+- Not done: k-recognise-equal-groups youdo-7 (2 hands: the fingers picture cannot be read), g2-sharing-and-grouping warm-2 (quick picture card in a grouping lesson, left to share-group-divide by the ruling), recommendations 1 to 6 (wording, fewer correspondence pictures, card nouns, rows for "rows of", running count under G1-G2 rings, plate marks on rows).
