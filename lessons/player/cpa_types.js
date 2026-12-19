@@ -9655,9 +9655,9 @@
       return { type: 'read-scales', kind, make, see };
     }
     const cnt = back ? k0 - S.f : S.f - k0, whole = Math.floor(cnt), halfStep = cnt % 1 !== 0, onLab = cnt === 0;
-    // the skip count, unless it would say the reading (a count from 0): then "up to 20"
+    // the skip count, unless it would say the reading (a count from 0, or the grams past a kilogram): then "up to 20"
     const rdg = V.v[k0] + (back ? -1 : 1) * cnt * st, cNums = Array.from({ length: gap }, (_, i) => st * (i + 1));
-    const cList = cNums.some(x => Math.abs(x) === Math.abs(rdg)) ? ` up to ${F(tot)}` : `: ${gap > 5 ? `${seq(st, 3)} ... ${F(tot)}` : seq(st, gap)}`;
+    const cList = cNums.some(x => Math.abs(x) === Math.abs(rdg) || (V.k > 1 && x === rdg - V.v[k0])) ? ` up to ${F(tot)}` : `: ${gap > 5 ? `${seq(st, 3)} ... ${F(tot)}` : seq(st, gap)}`;
     const valTxt = blankInt ? (gap === 1 ? `From ${lab(ka)} to ${lab(kb)} is what 1 ${iw} is worth.` : divOK || G !== 'G1' ? `${conv}Share ${uu(F(tot))} into ${gap} equal steps. That is what 1 ${iw} is worth.` : `${conv}${gap} steps make ${uu(F(tot))}. Count in equal jumps until you land on ${F(tot)}.`)
       : gap === 1 ? `${conv}Each step is ${uu(F(st))}.` : st === 1 ? `${conv}${gap} steps make ${uu(F(tot))}. Each step is ${uu(F(st))}.`
       : divOK ? `${conv}${F(tot)} ÷ ${gap} = ${F(st)}. Each step is ${uu(F(st))}.` : `${conv}${gap} steps make ${uu(F(tot))}. Count in ${F(st)}s${cList}. Each step is ${uu(F(st))}.`;
