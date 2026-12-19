@@ -62,5 +62,20 @@
    "52 is greater."
   ],
   "answer": "52 is the greater number."
+ },
+ "pre-2": {
+  "goal": "We find: which is more, 10 or 1.",
+  "steps": [
+   "Draw 10 dots in one row. Draw 1 under them, lined up.",
+   "Match each dot with a partner. 9 of the 10 dots have no partner.",
+   "So 10 is more. Circle 10."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "9 dots have no partner.",
+   "10 is more."
+  ],
+  "answer": "10 is more than 1. Circle 10."
  }
 }

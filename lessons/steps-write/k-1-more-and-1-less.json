@@ -379,15 +379,14 @@
  "warm-2": {
   "goal": "We find: the bigger number, 12 or 17.",
   "steps": [
-   "Line up 12 dots and 17 dots, one under the other.",
-   "Match each dot with a partner. 5 of the 17 dots have no partner.",
-   "17 is more than 12.",
+   "Draw a number line from 10 to 20. Ring 12 and 17.",
+   "12 comes first. 17 is further along.",
    "So 17 is bigger. Circle 17."
   ],
-  "why": "The row with dots left over has more, so its number is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "5 dots have no partner.",
+   "12 comes first.",
+   "17 is further along.",
    "17 is bigger."
   ],
   "answer": "17 is bigger than 12. Circle 17."

@@ -210,15 +210,14 @@
  "warm-1": {
   "goal": "We find: the smaller number, 16 or 13.",
   "steps": [
-   "Line up 16 dots and 13 dots, one under the other.",
-   "Match each dot with a partner. 3 of the 16 dots have no partner.",
-   "13 is less than 16. 13 comes first when we count.",
+   "Draw a number line from 10 to 20. Ring 16 and 13.",
+   "13 comes first. 16 is further along.",
    "So 13 is smaller. Circle 13."
   ],
-  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "16 has dots left over.",
+   "13 comes first.",
+   "16 is further along.",
    "13 is smaller."
   ],
   "answer": "13 is smaller than 16. Circle 13."

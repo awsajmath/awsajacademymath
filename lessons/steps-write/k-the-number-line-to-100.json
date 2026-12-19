@@ -322,17 +322,16 @@
  "warm-1": {
   "goal": "We find: the bigger number, 18 or 12.",
   "steps": [
-   "Line up 18 dots and 12 dots, one under the other.",
-   "Match each dot with a partner.",
-   "6 of the 18 dots have no partner.",
+   "Draw a number line from 10 to 20. Ring 18 and 12.",
+   "12 comes first. 18 is further along.",
    "So 18 is bigger. Circle 18."
   ],
-  "why": "The row with dots left over has more, so its number is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "6 dots have no partner.",
+   "12 comes first.",
+   "18 is further along.",
    "18 is bigger."
   ],
-  "answer": "18 is bigger. Circle 18."
+  "answer": "18 is bigger than 12. Circle 18."
  }
 }

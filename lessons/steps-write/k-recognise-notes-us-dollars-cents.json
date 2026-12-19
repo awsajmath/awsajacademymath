@@ -47,19 +47,17 @@
   "answer": "10 is the smaller number."
  },
  "pre-0": {
-  "goal": "We decide: which number is greater, 5 or 10.",
+  "goal": "We find: the greater number, 5 or 10.",
   "steps": [
-   "Line up 5 dots and 10 dots, one under the other.",
-   "Match each dot with a partner.",
-   "5 of the 10 dots have no partner.",
-   "10 is more than 5.",
-   "So 10 is the greater number. Circle 10."
+   "Draw a number line from 0 to 10. Ring 5 and 10.",
+   "5 comes first. 10 is further along.",
+   "So 10 is greater. Circle 10."
   ],
-  "why": "The row with dots left over has more, so 10 is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "10 has dots left over.",
-   "10 is greater than 5."
+   "5 comes first.",
+   "10 is further along.",
+   "10 is greater."
   ],
   "answer": "10 is greater than 5. Circle 10."
  }

@@ -143,33 +143,31 @@
  "youdo-0": {
   "goal": "We find: the sign for 10 ○ 7.",
   "steps": [
-   "Draw 10 dots in a row. Draw 7 dots under them.",
-   "Match each dot with a partner.",
-   "3 of the 10 dots have no partner.",
-   "10 is more than 7.",
+   "Draw a number line from 0 to 10. Ring 10 and 7.",
+   "7 comes first. 10 is further along.",
    "So the open side faces 10: 10 > 7."
   ],
-  "why": "The row with dots left over has more, so its number is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "3 dots have no partner.",
    "10 is greater than 7.",
+   "The open side faces 10.",
    "10 > 7."
   ],
-  "answer": "10 > 7"
+  "answer": "10 > 7. 10 is greater than 7."
  },
  "youdo-2": {
   "goal": "We find: the sign for 15 ○ 15.",
   "steps": [
-   "Draw 15 dots in a row. Draw 15 dots under them.",
-   "Every dot has a partner. No dots are left over.",
+   "Draw a number line from 10 to 20. Ring 15.",
+   "15 and 15 are at the same place on the line.",
    "So they are equal: 15 = 15."
   ],
-  "why": "Every dot has a partner, so the two numbers are the same.",
+  "why": "Two numbers at the same place on the line are equal.",
   "say": [
-   "Every dot has a partner.",
+   "They are the same.",
    "15 is equal to 15.",
    "15 = 15."
   ],
-  "answer": "15 = 15"
+  "answer": "15 = 15. 15 is equal to 15."
  }
 }

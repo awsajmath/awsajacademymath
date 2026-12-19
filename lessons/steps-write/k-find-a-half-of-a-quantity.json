@@ -266,19 +266,17 @@
   "answer": "There are 6 stars."
  },
  "warm-2": {
-  "goal": "We decide: which number is smaller, 13 or 16.",
+  "goal": "We find: the smaller number, 13 or 16.",
   "steps": [
-   "Line up 13 dots and 16 dots, one under the other.",
-   "Match each dot with a partner.",
-   "3 of the 16 dots have no partner.",
-   "The 13 row runs out first. 13 is less than 16.",
-   "So 13 is the smaller number. Circle 13."
+   "Draw a number line from 10 to 20. Ring 13 and 16.",
+   "13 comes first. 16 is further along.",
+   "So 13 is smaller. Circle 13."
   ],
-  "why": "The row that runs out first has fewer dots, so 13 is less.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "13 runs out first.",
-   "13 is smaller than 16."
+   "13 comes first.",
+   "16 is further along.",
+   "13 is smaller."
   ],
   "answer": "13 is smaller than 16. Circle 13."
  },

@@ -79,15 +79,14 @@
  "warm-2": {
   "goal": "We find: the biggest number, 13, 20 or 8.",
   "steps": [
-   "Draw a row of dots for 13, 20 and 8.",
-   "Start each row at the left.",
-   "The row of 20 is the longest.",
+   "Draw a number line from 5 to 20. Ring 13, 20 and 8.",
+   "8 is nearest the start. 20 is furthest along.",
    "So 20 is the biggest. Circle 20."
   ],
-  "why": "The longest row has the most dots, so its number is the biggest.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Line up the rows.",
-   "The row of 20 is longest.",
+   "Ring them on the line.",
+   "20 is furthest along.",
    "20 is the biggest."
   ],
   "answer": "20 is the biggest. Circle 20."

@@ -85,19 +85,17 @@
   "answer": "The difference between 15 and 12 is 3."
  },
  "warm-2": {
-  "goal": "We decide: which number is smaller, 17 or 12.",
+  "goal": "We find: the smaller number, 17 or 12.",
   "steps": [
-   "Line up 17 dots and 12 dots, one under the other.",
-   "Match each dot with a partner.",
-   "5 of the 17 dots have no partner.",
-   "The 12 row runs out first. 12 is less than 17.",
-   "So 12 is the smaller number. Circle 12."
+   "Draw a number line from 10 to 20. Ring 17 and 12.",
+   "12 comes first. 17 is further along.",
+   "So 12 is smaller. Circle 12."
   ],
-  "why": "The row that runs out first has fewer dots, so 12 is less.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "12 runs out first.",
-   "12 is smaller than 17."
+   "12 comes first.",
+   "17 is further along.",
+   "12 is smaller."
   ],
   "answer": "12 is smaller than 17. Circle 12."
  },
@@ -164,5 +162,20 @@
    "The difference is 3."
   ],
   "answer": "The difference between 10 and 7 is 3. 10 − 7 = 3."
+ },
+ "pre-1": {
+  "goal": "We find: the row with more.",
+  "steps": [
+   "Draw the rows again as dots, lined up from the left: 3 in row A, 5 in row B.",
+   "Match the dots 1 to 1. Row B has 2 dots with no partner.",
+   "So row B has more. Circle B."
+  ],
+  "why": "Match 1 to 1. The row with dots left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "Row B has some left over.",
+   "Row B has more."
+  ],
+  "answer": "Row B has more. Circle B."
  }
 }

@@ -94,19 +94,17 @@
   "answer": "3 + 6 = 9 cars."
  },
  "warm-2": {
-  "goal": "We decide: which number is bigger, 12 or 18.",
+  "goal": "We find: the bigger number, 12 or 18.",
   "steps": [
-   "Line up 12 dots and 18 dots, one under the other.",
-   "Match each dot with a partner.",
-   "6 of the 18 dots have no partner.",
-   "18 is more than 12.",
-   "So 18 is the bigger number. Circle 18."
+   "Draw a number line from 10 to 20. Ring 12 and 18.",
+   "12 comes first. 18 is further along.",
+   "So 18 is bigger. Circle 18."
   ],
-  "why": "The row with dots left over has more, so 18 is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "18 has dots left over.",
-   "18 is bigger than 12."
+   "12 comes first.",
+   "18 is further along.",
+   "18 is bigger."
   ],
   "answer": "18 is bigger than 12. Circle 18."
  },

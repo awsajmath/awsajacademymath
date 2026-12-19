@@ -15,18 +15,19 @@
   "answer": "There are 6 dots."
  },
  "warm-1": {
-  "goal": "We find: which is greater, 12 or 17?",
+  "goal": "We find: the greater number, 12 or 17.",
   "steps": [
-   "Find 12 and 17 on a number track.",
-   "17 comes later when we count.",
+   "Draw a number line from 10 to 20. Ring 12 and 17.",
+   "12 comes first. 17 is further along.",
    "So 17 is greater. Circle 17."
   ],
-  "why": "17 comes after 12 when we count.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "17 comes later when we count.",
-   "17 is greater than 12."
+   "12 comes first.",
+   "17 is further along.",
+   "17 is greater."
   ],
-  "answer": "17 is the greater number."
+  "answer": "17 is greater than 12. Circle 17."
  },
  "warm-2": {
   "goal": "We find: 1 more than 46",

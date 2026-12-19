@@ -35,18 +35,17 @@
  "warm-2": {
   "goal": "We find: the greater number, 15 or 18.",
   "steps": [
-   "Line up 15 dots and 18 dots, one under the other.",
-   "Match each dot with a partner.",
-   "3 of the 18 dots have no partner.",
+   "Draw a number line from 10 to 20. Ring 15 and 18.",
+   "15 comes first. 18 is further along.",
    "So 18 is greater. Circle 18."
   ],
-  "why": "The row with dots left over has more, so its number is greater.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "3 dots have no partner.",
+   "15 comes first.",
+   "18 is further along.",
    "18 is greater."
   ],
-  "answer": "18 is greater. Circle 18."
+  "answer": "18 is greater than 15. Circle 18."
  },
  "pre-2": {
   "goal": "We find: double 4.",

@@ -309,18 +309,19 @@
   "answer": "From 1 to 5 is 4 jumps."
  },
  "youdo-7": {
-  "goal": "We find: the greatest number of 4, 9 and 6.",
+  "goal": "We find: the greatest number, 4, 9 or 6.",
   "steps": [
-   "Find 4, 9 and 6 on the line.",
-   "9 is furthest along.",
-   "So circle 9."
+   "Draw a number line from 0 to 10. Ring 4, 9 and 6.",
+   "4 is nearest the start. 9 is furthest along.",
+   "So 9 is the greatest. Circle 9."
   ],
-  "why": "The number furthest along is the greatest.",
+  "why": "The further along the line, the greater the number.",
   "say": [
-   "Greatest is furthest along.",
-   "Circle 9."
+   "Ring them on the line.",
+   "9 is furthest along.",
+   "9 is the greatest."
   ],
-  "answer": "9 is the greatest."
+  "answer": "9 is the greatest. Circle 9."
  },
  "youdo-8": {
   "goal": "We decide: is it 6 jumps from 8 to 2?",

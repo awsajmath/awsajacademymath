@@ -260,5 +260,20 @@
    "There are 7 stars."
   ],
   "answer": "There are 7 stars."
+ },
+ "warm-3": {
+  "goal": "We find: the group with more apples.",
+  "steps": [
+   "Draw a dot for each apple: 6 for the 1st group, 9 for the 2nd group. Line up the rows.",
+   "Match the dots 1 to 1. The 2nd group has 3 dots with no partner.",
+   "So the 2nd group has more. Circle it."
+  ],
+  "why": "Match 1 to 1. The row with dots left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "The 2nd group has some left over.",
+   "The 2nd group has more."
+  ],
+  "answer": "The 2nd group (9 apples) has more. Circle it."
  }
 }

@@ -316,19 +316,17 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "pre-1": {
-  "goal": "We decide: which number is bigger, 5 or 8.",
+  "goal": "We find: the bigger number, 5 or 8.",
   "steps": [
-   "Line up 5 dots and 8 dots, one under the other.",
-   "Match each dot with a partner.",
-   "3 of the 8 dots have no partner.",
-   "8 is more than 5.",
-   "So 8 is the bigger number. Circle 8."
+   "Draw a number line from 0 to 10. Ring 5 and 8.",
+   "5 comes first. 8 is further along.",
+   "So 8 is bigger. Circle 8."
   ],
-  "why": "The row with dots left over has more, so 8 is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "8 has dots left over.",
-   "8 is bigger than 5."
+   "5 comes first.",
+   "8 is further along.",
+   "8 is bigger."
   ],
   "answer": "8 is bigger than 5. Circle 8."
  },

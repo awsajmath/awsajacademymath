@@ -63,19 +63,17 @@
   "answer": "There are 8 dots."
  },
  "warm-1": {
-  "goal": "We decide: which number is bigger, 4 or 7.",
+  "goal": "We find: the bigger number, 4 or 7.",
   "steps": [
-   "Line up 4 dots and 7 dots, one under the other.",
-   "Match each dot with a partner.",
-   "3 of the 7 dots have no partner.",
-   "7 is more than 4.",
-   "So 7 is the bigger number. Circle 7."
+   "Draw a number line from 0 to 10. Ring 4 and 7.",
+   "4 comes first. 7 is further along.",
+   "So 7 is bigger. Circle 7."
   ],
-  "why": "The row with dots left over has more, so 7 is bigger.",
+  "why": "On a number line, the number further along is greater.",
   "say": [
-   "Match each dot.",
-   "7 has dots left over.",
-   "7 is bigger than 4."
+   "4 comes first.",
+   "7 is further along.",
+   "7 is bigger."
   ],
   "answer": "7 is bigger than 4. Circle 7."
  }

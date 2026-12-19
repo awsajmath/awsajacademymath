@@ -305,19 +305,17 @@
   "answer": "The circle is the 3rd shape."
  },
  "warm-2": {
-  "goal": "We decide: which number is smaller, 16 or 12.",
+  "goal": "We find: the smaller number, 16 or 12.",
   "steps": [
-   "Line up 16 dots and 12 dots, one under the other.",
-   "Match each dot with a partner.",
-   "4 of the 16 dots have no partner.",
-   "The 12 row runs out first. 12 is less than 16.",
-   "So 12 is the smaller number. Circle 12."
+   "Draw a number line from 10 to 20. Ring 16 and 12.",
+   "12 comes first. 16 is further along.",
+   "So 12 is smaller. Circle 12."
   ],
-  "why": "The row that runs out first has fewer dots, so 12 is less.",
+  "why": "The number that comes first on the line is smaller.",
   "say": [
-   "Match each dot.",
-   "12 runs out first.",
-   "12 is smaller than 16."
+   "12 comes first.",
+   "16 is further along.",
+   "12 is smaller."
   ],
   "answer": "12 is smaller than 16. Circle 12."
  }
