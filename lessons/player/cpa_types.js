@@ -9388,10 +9388,12 @@
      measuring jug or beaker (marks up the side, the top of the water), a thermometer (marks, the end of the red bar or an
      arrow) or a straight scale with an arrow (also the number scales of "Use scales"). Kinds: dial, jug, thermometer, line,
      and interval (find what each interval is worth, from 2 labeled marks). The method: count the steps between 2 labeled
-     marks, find what 1 step is worth, then count on from the last labeled mark before the pointer. The reading is never
-     given before the So line; the value of 1 step is not given when the card asks for it.
-     Make it: a kitchen scale, a measuring jug, a thermometer, or the scale on a paper strip. See it: the scale drawn again with
-     gold jumps between the 2 labeled marks, then from the last labeled mark to the pointer. Balances with cubes, capacity
+     marks, find what 1 step is worth (Grade 1 counts, never divides; G2 divides only where the card does), then count on from
+     the last labeled mark before the pointer (halfway: half a step; below 0 on a thermometer: back from 0). The reading is
+     never given; the value of 1 step is not given when the card asks for it. No step starts with So.
+     Make it: a kitchen scale (1 kg bags and small weights), a measuring jug, a thermometer, or the scale on a paper strip
+     (bare number scales). See it: the scale drawn again with gold jumps between the 2 labeled marks, then from the last
+     labeled mark to the pointer. "Circle the mass. a) ..." adds a last step to find it in the list. Balances with cubes, capacity
      (the top mark), 2 scales on one card, drawing or shading, fractions, true or false, circle and explain are left out. */
   const RS_UNIT = { g: 'g', kg: 'kg', ml: 'mL', l: 'L', liter: 'L', liters: 'L', '°c': '°C' };
   // a label: {v, u} (u: 'g' | 'kg' | 'mL' | 'L' | '°C' | ''), or null when it is not a number
@@ -9447,21 +9449,26 @@
           const blue = c => { const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/.exec(c); return !!m && parseInt(m[1], 16) < 0xc0 && parseInt(m[3], 16) >= 0xd0; };
           const water = rects.filter(r => blue(r.f) && r.w > 40 && near(r.x, x0, 2));
           const lvl = lines.filter(l => l.c === '#2f7fc0' && near(l.y1, l.y2, .5));
-          if (water.length !== 1 || lvl.length > 1 || ticks.some(l => !near(Math.min(l.x1, l.x2), x0, 1))) continue;
-          const W = water[0], bottom = W.y + W.h, top = lvl.length ? lvl[0].y1 : W.y;
-          if (lvl.length && !near(lvl[0].y1, W.y, 1)) continue;
+          if (water.length > 1 || lvl.length > 1 || ticks.some(l => !near(Math.min(l.x1, l.x2), x0, 1))) continue;
+          let bottom, top = null;
+          if (water.length) { const W = water[0]; bottom = W.y + W.h; top = lvl.length ? lvl[0].y1 : W.y; if (lvl.length && !near(lvl[0].y1, W.y, 1)) continue; }
+          else {   // an empty jug (to find what each interval is worth): its floor is the lowest corner of its wall at the marks
+            if (lvl.length) continue;
+            const ys = own(S, 'path').flatMap(e => [...String(e.getAttribute('d') || '').matchAll(/(-?[\d.]+)[ ,](-?[\d.]+)/g)].map(m => [+m[1], +m[2]])).filter(([x]) => near(x, x0, 2)).map(([, y]) => y);
+            if (!ys.length) continue; bottom = Math.max(...ys);
+          }
           const labs = nums.filter(t => t.x <= x0 + 2).map(t => ({ L: t.L, p: bottom - (t.y - t.fs * .36) }));
-          M = { orient: 'v', ptr: 'water', pos: ticks.map(l => bottom - l.y1), labs, at: bottom - top, bottom: true };
+          M = { orient: 'v', ptr: 'water', pos: ticks.map(l => bottom - l.y1), labs, at: top == null ? null : bottom - top, bottom: true };
         } else if (!M && vt.length >= 3 && vt.length >= hz.length) {   // a thermometer or a straight scale: marks down from one line, an arrow or the end of the red bar
           const yb = Math.min(...vt.map(l => Math.min(l.y1, l.y2))), ticks = vt.filter(l => near(Math.min(l.y1, l.y2), yb, 7));
-          const arrows = polys.filter(p => { const v = String(p.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); return v.length === 6 && near(v[0], (v[2] + v[4]) / 2, 1) && v[1] > v[3]; })
-            .map(p => +String(p.getAttribute('points')).trim().split(/[\s,]+/)[0]);
+          const arrowEls = polys.filter(p => { const v = String(p.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); return v.length === 6 && near(v[0], (v[2] + v[4]) / 2, 1) && v[1] > v[3]; });
+          const arrows = arrowEls.map(p => +String(p.getAttribute('points')).trim().split(/[\s,]+/)[0]);
           const bulb = own(S, 'circle').some(e => fill(e) === '#d62828' || A(e, 'r') >= 20);
           const bars = rects.filter(r => r.f === '#d62828' && r.h < 30 && r.w > 0);
           if (arrows.length > 1 || bars.length > 1 || (arrows.length && bars.length)) continue;
           const labs = nums.filter(t => t.y > yb).map(t => ({ L: t.L, p: t.x }));
           const at = arrows.length ? arrows[0] : bars.length ? bars[0].x + bars[0].w : null;
-          M = { orient: 'h', ptr: arrows.length ? 'arrow' : 'bar', thermo: bulb, pos: ticks.map(l => l.x1), labs, at };
+          M = { orient: 'h', ptr: arrows.length ? 'arrow' : 'bar', thermo: bulb, pos: ticks.map(l => l.x1), labs, at, acol: arrowEls.length ? fill(arrowEls[0]) : '' };
         }
       }
       if (!M) continue;
@@ -9485,7 +9492,7 @@
     if (ks.filter(k => !labs[k].virt).length < 1 || ks.length < 2) return null;
     let f = null;
     if (M.at != null) { const k = (M.at - p0) / d; if (k < -.02 || k > n + .02) return null; const r2 = Math.round(k * 2) / 2; if (Math.abs(k - r2) > .1) return null; f = Math.max(0, r2); }
-    return { orient: M.orient, ptr: M.ptr, thermo: !!M.thermo, n, labs, f, unit: M.unit, zero, d };
+    return { orient: M.orient, ptr: M.ptr, thermo: !!M.thermo, n, labs, f, unit: M.unit, zero, d, acol: /^#[0-9a-f]{6}$/.test(M.acol || '') ? M.acol : '' };
   }
   // values in one unit: g for kg and g, mL for L and mL (big: the labels are in kg or L but the answer needs g or mL)
   function rsValues(S, big) {
@@ -9495,62 +9502,81 @@
     const unit = k > 1 ? (units.has('kg') ? 'g' : 'mL') : [...units][0] || S.unit || '';
     return { v: out, unit, k };
   }
-  // draw the scale: the marks, the card's labels, the pointer (o.hide: no pointer); o.jumps [a, b]: gold jumps from mark a to mark b (b may be x.5);
-  // o.ring: marks to circle in gold
+  // draw the scale: the marks, the card's labels, the pointer (o.hide: no pointer); o.jumps [a, b]: gold jumps from mark a to mark b (b may be x.5;
+  // o.back: the jumps go back from b to a); o.ring: marks to circle in gold; o.half [a, b]: a gold bracket from mark a to mark b with a tick at its middle.
+  // Small jumps (under 34 px, or under 15 degrees on a dial) are plain gold arcs with a dot on each mark they land on and 1, 2, 3 ... beside them.
   function rsPic(S, o) {
     o = o || {}; const n = S.n, L = S.labs, jumps = o.jumps, ring = new Set(o.ring || []), lab = k => { const l = L[k]; return l && !l.virt ? `${l.v < 0 ? '−' : ''}${fmt(Math.abs(l.v))}${l.u ? ' ' + l.u : ''}` : l && l.virt ? '0' : ''; };
-    const big = k => L[k] != null;
+    const big = k => L[k] != null, hops = () => { const out = []; if (!jumps) return out; const [a, b] = jumps; let i = 0; for (let k = a; k < b; k += Math.min(1, b - k)) { const e = Math.min(b, k + 1); out.push({ k, e, num: e - k === 1 ? ++i : 0 }); } return out; };
+    const arc = (d, dots) => `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="3.5"${dots ? '' : ' marker-end="url(#cpaAh)"'}/>`;
+    const dot = (x, y) => `<circle cx="${(+x).toFixed(1)}" cy="${(+y).toFixed(1)}" r="4.5" fill="${GOLD}"/>`, num = (x, y, i) => txt((+x).toFixed(1), (+y).toFixed(1), String(i), { size: 15, fill: GOLD });
+    const gold = `stroke="${GOLD}" stroke-width="4" stroke-linecap="round" fill="none"`;
     let s = defs;
     if (S.orient === 'dial') {
-      const R = 150, cx = 220, cy = 220, step = S.d, A = k => k * step * Math.PI / 180, P = (k, r) => [cx + r * Math.sin(A(k)), cy - r * Math.cos(A(k))];
+      const R = 150, cx = 230, cy = 250, step = S.d, A = k => k * step * Math.PI / 180, P = (k, r) => [cx + r * Math.sin(A(k)), cy - r * Math.cos(A(k))], dots = step < 15;
+      s += `<rect x="${cx - 95}" y="38" width="190" height="16" rx="8" fill="#c9d3de" stroke="${INK}" stroke-width="2.5"/><rect x="${cx - 12}" y="54" width="24" height="34" fill="#c9d3de" stroke="${INK}" stroke-width="2"/>`;
       s += `<circle cx="${cx}" cy="${cy}" r="${R + 14}" fill="#dfe6ee" stroke="${INK}" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       for (let k = 0; k <= n; k++) { const [x1, y1] = P(k, R), [x2, y2] = P(k, big(k) ? R - 20 : R - 11); s += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 1.6}"/>`;
-        if (big(k)) { const [tx, ty] = P(k, R - 42); if (ring.has(k)) s += `<circle cx="${tx.toFixed(1)}" cy="${ty.toFixed(1)}" r="21" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(tx.toFixed(1), ty.toFixed(1), lab(k), { size: lab(k).length > 4 ? 16 : 22 }); } }
+        if (big(k)) { const t = lab(k), [tx, ty] = P(k, t.length >= 3 ? R - 50 : R - 42); if (ring.has(k)) s += `<circle cx="${tx.toFixed(1)}" cy="${ty.toFixed(1)}" r="${t.length >= 3 ? 26 : 21}" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(tx.toFixed(1), ty.toFixed(1), t, { size: t.length > 4 ? 16 : t.length >= 3 ? 19 : 22 }); } }
       if (S.unit) s += txt(cx, cy + 62, S.unit, { size: 24, fill: '#555' });
-      if (jumps) { const [a, b] = jumps; for (let k = a; k < b; k += Math.min(1, b - k)) { const e = Math.min(b, k + 1), [x1, y1] = P(k, R + 20), [x2, y2] = P(e, R + 20), [qx, qy] = P((k + e) / 2, R + 20 + Math.min(22, 4 + (e - k) * step * 1.1));
-        s += `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}Q${qx.toFixed(1)} ${qy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; } }
+      if (o.half) { const [a, b] = o.half, r = R + 24, [x1, y1] = P(a, r), [x2, y2] = P(b, r), [m1, n1] = P((a + b) / 2, r - 8), [m2, n2] = P((a + b) / 2, r + 8), [e1, f1] = P(a, r - 8), [e2, f2] = P(b, r - 8);
+        s += `<path d="M${e1.toFixed(1)} ${f1.toFixed(1)}L${x1.toFixed(1)} ${y1.toFixed(1)}A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}L${e2.toFixed(1)} ${f2.toFixed(1)}M${m1.toFixed(1)} ${n1.toFixed(1)}L${m2.toFixed(1)} ${n2.toFixed(1)}" ${gold}/>`; }
+      for (const h of hops()) { const [x1, y1] = P(h.k, R + 20), [x2, y2] = P(h.e, R + 20), [qx, qy] = P((h.k + h.e) / 2, R + 20 + Math.min(22, 4 + (h.e - h.k) * step * 1.1));
+        s += arc(`M${x1.toFixed(1)} ${y1.toFixed(1)}Q${qx.toFixed(1)} ${qy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`, dots);
+        if (dots) { s += dot(x2, y2); if (h.num) { const [nx, ny] = P((h.k + h.e) / 2, R + 46); s += num(nx, ny, h.num); } } }
       if (!o.hide && S.f != null) { const [px, py] = P(S.f, R - 16); s += `<line x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>`; }
       s += `<circle cx="${cx}" cy="${cy}" r="8" fill="${INK}"/>`;
-      return svg(440, 440, s);
+      return svg(460, 480, s);
     }
     if (S.orient === 'v') {
-      const sp = Math.max(16, Math.min(40, 300 / n)), H = n * sp, x0 = 150, y0 = 30 + H, W = 170, Y = k => y0 - k * sp;
       if (S.thermo) {
-        const tx = 150, Yt = k => 70 + (n - k) * sp, yB = Yt(0) + 44; let b = `<rect x="${tx - 17}" y="${Yt(n) - 24}" width="34" height="${yB - Yt(n) + 4}" rx="17" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${tx}" cy="${yB}" r="28" fill="${o.hide ? '#fff' : RED}" stroke="${INK}" stroke-width="3"/>`;
+        const sp = Math.max(16, Math.min(40, 300 / n)), tx = 150, Yt = k => 70 + (n - k) * sp, yB = Yt(0) + 44, dots = sp < 34; let b = `<rect x="${tx - 17}" y="${Yt(n) - 24}" width="34" height="${yB - Yt(n) + 4}" rx="17" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${tx}" cy="${yB}" r="28" fill="${o.hide ? '#fff' : RED}" stroke="${INK}" stroke-width="3"/>`;
         if (!o.hide && S.f != null) b += `<rect x="${tx - 8}" y="${Yt(S.f)}" width="16" height="${yB - Yt(S.f)}" fill="${RED}"/><circle cx="${tx}" cy="${yB}" r="20" fill="${RED}"/>`;
         for (let k = 0; k <= n; k++) b += `<line x1="${tx + 17}" x2="${tx + 17 + (big(k) ? 30 : 18)}" y1="${Yt(k)}" y2="${Yt(k)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
         for (const k in L) { const t = lab(k); if (ring.has(+k)) b += `<rect x="${tx + 52}" y="${Yt(k) - 17}" width="${t.length * 14 + 14}" height="34" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; b += txt(tx + 58, Yt(k), t, { size: 22, anchor: 'start' }); }
-        if (jumps) { const [a, c] = jumps; for (let k = a; k < c; k += Math.min(1, c - k)) { const e = Math.min(c, k + 1), ya = Yt(k), yb = Yt(e); b += `<path d="M${tx - 22} ${ya - 2}Q${tx - 22 - Math.min(30, (ya - yb) * .9)} ${(ya + yb) / 2} ${tx - 22} ${yb + 3}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; } }
+        if (o.half) { const [a, c] = o.half, bx = tx - 28; b += `<path d="M${bx + 8} ${Yt(a)}H${bx}V${Yt(c)}H${bx + 8}M${bx - 8} ${(Yt(a) + Yt(c)) / 2}H${bx + 8}" ${gold}/>`; }
+        for (const h of hops()) { const ya = Yt(h.k), yb = Yt(h.e), bx = tx - 22 - Math.min(30, (ya - yb) * .9); b += arc(`M${tx - 22} ${ya - 2}Q${bx} ${(ya + yb) / 2} ${tx - 22} ${yb + 3}`, dots);
+          if (dots) { b += dot(tx - 22, yb); if (h.num) b += num(bx - 12, (ya + yb) / 2, h.num); } }
         if (S.unit) b += txt(tx, Yt(n) - 44, S.unit, { size: 22, fill: '#555' });
         return svg(300, yB + 40, defs + b);
       }
+      const sp = Math.max(24, Math.min(48, 400 / n)), H = n * sp, x0 = 160, y0 = 34 + H, W = 220, Y = k => y0 - k * sp, dots = sp < 34;
       if (S.f != null && !o.hide) s += `<rect x="${x0}" y="${Y(S.f)}" width="${W}" height="${S.f * sp}" fill="#9fd0f2"/><line x1="${x0}" x2="${x0 + W}" y1="${Y(S.f)}" y2="${Y(S.f)}" stroke="#2f7fc0" stroke-width="3"/>`;
       s += `<path d="M${x0 - 8} ${Y(n) - 22}L${x0} ${Y(n) - 8}L${x0} ${y0}L${x0 + W} ${y0}L${x0 + W} ${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>`;
       for (let k = S.zero ? 1 : 0; k <= n; k++) s += `<line x1="${x0}" x2="${x0 + (big(k) ? 40 : 22)}" y1="${Y(k)}" y2="${Y(k)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
-      for (const k in L) { const t = lab(k); if (ring.has(+k)) s += `<rect x="${x0 - 18 - t.length * 13}" y="${Y(k) - 17}" width="${t.length * 13 + 12}" height="34" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(x0 - 12, Y(k), t, { size: 22, anchor: 'end' }); }
-      if (S.unit && !Object.values(L).some(l => l.u)) s += txt(x0 + W - 24, y0 - 22, S.unit, { size: 22, fill: '#555' });
-      if (jumps) { const [a, b] = jumps; for (let k = a; k < b; k += Math.min(1, b - k)) { const e = Math.min(b, k + 1), ya = Y(k), yb = Y(e), bx = x0 + 48 + Math.min(30, (ya - yb) * .9);
-        s += `<path d="M${x0 + 44} ${ya - 2}Q${bx} ${(ya + yb) / 2} ${x0 + 44} ${yb + 3}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; } }
-      return svg(x0 + W + 30, y0 + 20, s);
+      for (const k in L) { const t = lab(k); if (ring.has(+k)) s += `<rect x="${x0 - 20 - t.length * 15}" y="${Y(k) - 19}" width="${t.length * 15 + 14}" height="38" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(x0 - 12, Y(k), t, { size: 26, anchor: 'end' }); }
+      if (S.unit && !Object.values(L).some(l => l.u)) s += txt(x0 + W - 12, y0 - 24, S.unit, { size: 24, fill: '#555', anchor: 'end' });
+      if (o.half) { const [a, b] = o.half, bx = x0 + 56; s += `<path d="M${bx - 8} ${Y(a)}H${bx}V${Y(b)}H${bx - 8}M${bx} ${(Y(a) + Y(b)) / 2}H${bx + 16}" ${gold}/>`; }
+      for (const h of hops()) { const ya = Y(h.k), yb = Y(h.e), bx = x0 + 48 + Math.min(30, (ya - yb) * .9);
+        s += arc(`M${x0 + 44} ${ya - 2}Q${bx} ${(ya + yb) / 2} ${x0 + 44} ${yb + 3}`, dots);
+        if (dots) { s += dot(x0 + 44, yb); if (h.num) s += num(bx + 12, (ya + yb) / 2, h.num); } }
+      return svg(x0 + W + 30, y0 + 34, s);
     }
-    const sp = Math.max(22, Math.min(60, 560 / n)), x0 = S.thermo ? 90 : 40, X = k => x0 + k * sp, W = X(n) + 50, yl = jumps && S.ptr === 'arrow' ? 150 : 110, tip = jumps ? 64 : 24;
+    const sp = Math.max(22, Math.min(60, 560 / n)), x0 = S.thermo ? 90 : 40, X = k => x0 + k * sp, W = X(n) + (S.thermo ? 90 : 60), yl = jumps && S.ptr === 'arrow' ? 150 : 110, tip = jumps ? 64 : 24, dots = sp < 34;
     if (S.thermo) { s += `<rect x="40" y="${yl - 30}" width="${X(n) + 20 - 40}" height="30" rx="15" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="40" cy="${yl - 15}" r="28" fill="${S.ptr === 'bar' && !o.hide ? RED : '#fff'}" stroke="${INK}" stroke-width="3"/>`;
       if (S.ptr === 'bar' && !o.hide && S.f != null) s += `<rect x="40" y="${yl - 22}" width="${X(S.f) - 40}" height="14" fill="${RED}"/><circle cx="40" cy="${yl - 15}" r="20" fill="${RED}"/>`; }
     else s += `<line x1="${x0}" x2="${X(n)}" y1="${yl}" y2="${yl}" stroke="${INK}" stroke-width="3.4"/>`;
     for (let k = 0; k <= n; k++) s += `<line x1="${X(k)}" x2="${X(k)}" y1="${S.thermo ? yl : yl - (big(k) ? 20 : 14)}" y2="${yl + (big(k) ? 24 : 14)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
     for (const k in L) { const t = lab(k); if (ring.has(+k)) s += `<rect x="${X(k) - t.length * 8 - 8}" y="${yl + 32}" width="${t.length * 16 + 16}" height="36" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(X(k), yl + 51, t, { size: t.length > 5 ? 20 : 24 }); }
-    if (S.unit && !Object.values(L).some(l => l.u)) s += txt(W - 24, yl - 50, S.unit, { size: 24, fill: '#555' });
-    if (S.ptr === 'arrow' && !o.hide && S.f != null) s += `<line x1="${X(S.f)}" x2="${X(S.f)}" y1="${yl - tip - 48}" y2="${yl - tip - 14}" stroke="${RED}" stroke-width="4.5"/><path d="M${X(S.f)} ${yl - tip}l-10 -16h20z" fill="${RED}"/>`;
-    if (jumps) { const [a, b] = jumps, top = S.thermo ? yl - 34 : yl - 24; for (let k = a; k < b; k += Math.min(1, b - k)) { const e = Math.min(b, k + 1), [xa, xb] = o.back ? [X(e), X(k)] : [X(k), X(e)];
-      s += `<path d="M${xa + (o.back ? -2 : 2)} ${top}Q${(xa + xb) / 2} ${top - Math.min(34, Math.abs(xb - xa) * .8)} ${xb + (o.back ? 2 : -2)} ${top}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; } }
+    if (S.unit && !Object.values(L).some(l => l.u)) s += S.thermo ? txt(X(n) + 30, yl - 15, S.unit, { size: 24, fill: '#555', anchor: 'start' }) : txt(W - 8, yl - 50, S.unit, { size: 24, fill: '#555', anchor: 'end' });
+    const ac = S.acol || RED;
+    if (S.ptr === 'arrow' && !o.hide && S.f != null) s += `<line x1="${X(S.f)}" x2="${X(S.f)}" y1="${yl - tip - 48}" y2="${yl - tip - 14}" stroke="${ac}" stroke-width="4.5"/><path d="M${X(S.f)} ${yl - tip}l-10 -16h20z" fill="${ac}"/>`;
+    const top = S.thermo ? yl - 34 : yl - 24;
+    if (o.half) { const [a, b] = o.half, by = top - 18; s += `<path d="M${X(a)} ${by + 8}V${by}H${X(b)}V${by + 8}M${(X(a) + X(b)) / 2} ${by - 8}V${by + 8}" ${gold}/>`; }
+    for (const h of hops()) { const [xa, xb] = o.back ? [X(h.e), X(h.k)] : [X(h.k), X(h.e)], qy = top - Math.min(34, Math.abs(xb - xa) * .8);
+      s += arc(`M${xa + (o.back ? -2 : 2)} ${top}Q${(xa + xb) / 2} ${qy} ${xb + (o.back ? 2 : -2)} ${top}`, dots);
+      if (dots) { s += dot(xb, top); if (h.num) s += num((xa + xb) / 2, qy - 4, h.num); } }
     return svg(W, yl + 80, s);
   }
   T.push({ id: 'read-scales', match(t, ctx) {
     ctx = ctx || {};
-    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', full = ctx.mode === 'full';
     if (!/^G[1-4]$/.test(G) || !ctx.el) return null;
     let w = cmdWords(ctx.el) || t;
     w = w.replace(/^[^\w★]*/, '').replace(/^(Mass|Capacity|Temperature|Scales?|Measures?)(?=[A-Z★])/, '').replace(/^[^\w]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    // a list to circle from: "Read the scale. Circle the mass. a) 60 g b) 65 g ..."
+    let circ = false;
+    w = w.replace(/\s*Circle the (mass|volume|temperature)\.\s*a\)\s?\S.*$/, () => { circ = true; return ''; });
     if (/True|False|Circle|Explain|\bsays?\b|Which|Draw|Shade|Colou?r|capacity|estimate|balance|cubes?|fraction|total|difference|more|less|heavier|lighter|pours?|adds?|left\b|The pointer is on|arrows\b|numbers on/i.test(w)) return null;
     const UB = String.raw`(?:\s*(?:kg|g|mL|L|°C))*`;
     const ok = [
@@ -9561,6 +9587,7 @@
       String.raw`Find what each interval is worth\.`, String.raw`Each mark is worth the same\.`, String.raw`Count down from 0\.`,
       String.raw`Each line is worth \d+ (?:L|mL|g|kg)\.`, String.raw`The jug has \d+ equal parts\.`,
       String.raw`The (?:arrow|pointer) is halfway between (\d[\d,]*) (g|kg|mL|L) and (\d[\d,]*) \2\.`, String.raw`The (?:water|liquid) is halfway between 2 marks\.`,
+      String.raw`The line goes from \d+ to \d+ in \d+s\.`, String.raw`What number is (?:at the arrow|the arrow pointing to)\?(?: \(\d+ to \d+\))?`,
       String.raw`(?:1 interval|1 mark|Line|Volume|Mass) =${UB}`, String.raw`(?:Each interval is|The volume is|The mass is|It is)${UB}(?:\.|$)`,
       String.raw`(\d[\d,]*)(?: (?:g|mL))? ÷ (\d+) =${UB}`];
     let rest = w, div = null, half = null;
@@ -9577,64 +9604,104 @@
       if (!steps.length || steps.some(x => Math.abs(x - steps[0]) > 1e-9) || !(steps[0] > 0)) return null;
       st = steps[0]; if (st % 1 === 0 || V.k > 1 || S.f != null && S.labs[S.f]) break;
     }
+    const card = ctx.card || {}, cardT = [card.tp || ''].concat(card.make || [], card.see || []).join(' ');
+    // division: G3-G4, and G2 when the card itself divides; Grade 1 counts the steps instead
+    const divOK = /^G[34]$/.test(G) || (G === 'G2' && /÷/.test(cardT));
     const u = V.unit, uu = x => u ? `${x}\u00a0${u}` : x, F = v => `${v < 0 ? '−' : ''}${fmt(Math.abs(v))}`;
     const lab = k => { const l = S.labs[k]; if (l.virt) return '0'; const lu = l.u || S.unit; return `${F(l.v)}${lu && l.v ? '\u00a0' + lu : ''}`; };
     const askInt = /Find what each interval is worth/i.test(w) && !/Read|Write|mass is|volume is|Volume =|Find the (volume|mass)/i.test(w);
+    if (circ && askInt) return null;
     const blankInt = /(1 interval|1 mark|Line) =|Each interval is\s*(kg|g|mL|L|°C)?\s*\.|Find what each interval|Find 1 interval/i.test(w);
     const iw = /Line =/.test(w) ? 'line' : /1 mark =/.test(w) ? 'mark' : 'interval';
-    // the start: the last labeled mark before the pointer (or above it, counting back, for "Count down from 0")
-    const back = /Count down from 0/i.test(w);
+    // the start: the last labeled mark before the pointer; below 0 on a thermometer (or "Count down from 0"): 0, counting back
+    let back = /Count down from 0/i.test(w);
+    const z0 = ks.find(k => V.v[k] === 0 && !S.labs[k].virt);
+    if (!back && !askInt && S.thermo && S.f != null && z0 != null && S.f < z0) back = true;
     let k0 = null;
     if (!askInt) {
       if (S.f == null) return null;
-      k0 = back ? ks.find(k => V.v[k] === 0) : Math.max(...ks.filter(k => k <= S.f));
+      k0 = back ? z0 : Math.max(...ks.filter(k => k <= S.f));
       if (k0 == null || !isFinite(k0) || (back && k0 < S.f)) return null;
     }
-    // the 2 labeled marks: the card's sum, or the start and the next label (else the label before it)
+    // the 2 labeled marks: the problem's sum, else the card's sum ("1,000 ÷ 4"), else the start and the next label (else the label before it)
+    const pairOf = (A, N) => { const pr = []; ks.forEach(a => ks.forEach(b => { if (b - a === +N && V.v[b] - V.v[a] === +String(A).replace(/,/g, '')) pr.push([a, b]); })); return pr[0] || null; };
+    const cm = div ? null : /(\d[\d,]*)\s*(?:mL|g|kg|L)?\s*÷\s*(\d+)/.exec(cardT), cpair = cm ? pairOf(cm[1], cm[2]) : null;
     let ka, kb;
-    if (div) { const pr = []; ks.forEach(a => ks.forEach(b => { if (b - a === +div[1] && V.v[b] - V.v[a] === +div[0].replace(/,/g, '')) pr.push([a, b]); })); if (!pr.length) return null; [ka, kb] = pr[0]; }
-    else if (k0 != null) { const nx = ks.find(k => k > k0), pv = ks.filter(k => k < k0).pop(); [ka, kb] = nx != null && !back ? [k0, nx] : [pv, k0]; if (ka == null) return null;
+    if (div) { const pr = pairOf(div[0], div[1]); if (!pr) return null; [ka, kb] = pr; }
+    else if (cpair) [ka, kb] = cpair;
+    else if (k0 != null) { const nx = ks.find(k => k > k0), pv = ks.filter(k => k < k0).pop(); [ka, kb] = nx != null && !back ? [k0, nx] : pv != null ? [pv, k0] : [k0, nx]; if (ka == null || kb == null) return null;
       if (k0 === S.f) { const o2 = ks.slice(1).map((k, i) => [ks[i], k]).find(([a, b]) => a !== k0 && b !== k0 && !S.labs[a].virt); if (o2) [ka, kb] = o2; } }   // on a label: count the steps away from it
     else { const i = ks.findIndex((k, j) => j && !S.labs[ks[j - 1]].virt); [ka, kb] = i > 0 ? [ks[i - 1], ks[i]] : [ks[0], ks[1]]; }
-    const gap = kb - ka, va = V.v[ka], vb = V.v[kb], conv = V.k > 1 && (S.labs[kb].u || S.unit) !== u ? `From ${lab(ka)} to ${lab(kb)} is ${uu(F(vb - va))}. ` : '';
+    const gap = kb - ka, va = V.v[ka], vb = V.v[kb], tot = vb - va, conv = V.k > 1 && (S.labs[kb].u || S.unit) !== u ? `From ${lab(ka)} to ${lab(kb)} is ${uu(F(tot))}. ` : '';
     const kindOf = S.orient === 'dial' ? 'dial' : S.orient === 'v' ? 'jug' : S.thermo ? 'thermometer' : 'line';
-    const thing = S.orient === 'dial' ? 'kitchen scale' : S.orient === 'v' ? (/beaker/i.test(w) ? 'beaker' : 'measuring jug') : S.thermo ? 'thermometer' : 'scale';
+    const units = new Set(Object.values(S.labs).filter(l => !l.virt).map(l => l.u || S.unit)), kgS = units.has('kg'), massS = kgS || units.has('g');
+    const thing = S.orient === 'dial' || (S.orient === 'h' && !S.thermo && massS) ? 'kitchen scale' : S.orient === 'v' ? (/beaker/i.test(w) ? 'beaker' : 'measuring jug') : S.thermo ? 'thermometer' : 'scale';
     const ptrW = { pointer: 'the pointer', water: 'the top of the water', bar: 'the end of the red bar', arrow: 'the arrow' }[S.ptr], PtrW = ptrW.charAt(0).toUpperCase() + ptrW.slice(1);
     const virt = !!S.labs[ka].virt, pairTxt = virt ? `Find 0 at the bottom of the jug and the first labeled mark, ${lab(kb)}.` : `Find 2 labeled marks: ${lab(ka)} and ${lab(kb)}.`;
     const stepTxt = gap === 1 ? `Every mark has a label. 1 step goes from ${lab(ka)} to ${lab(kb)}.` : `From ${lab(ka)} to ${lab(kb)} there are ${gap} small steps.`;
-    const valTxt = blankInt && gap === 1 ? `The jump from ${lab(ka)} to ${lab(kb)} is what 1 ${iw} is worth.` : blankInt ? `${conv}Share ${uu(F(vb - va))} into ${gap} equal step${gap > 1 ? 's' : ''}. That is what 1 ${iw} is worth.` : gap === 1 ? `${conv}Each step is ${uu(F(st))}.` : `${conv}${F(vb - va)} ÷ ${gap} = ${F(st)}, so each step is ${uu(F(st))}.`;
+    const pairPic = hide => () => rsPic(S, { hide, ring: [ka, kb] }), stepPic = hide => () => rsPic(S, { hide, ring: [ka, kb], jumps: [ka, kb] });
+    // step 1: the 2 labeled marks, then the small steps between them (2 steps in full mode)
+    const first = hide => full && gap > 1 ? [{ text: pairTxt, pic: pairPic(hide) }, { text: stepTxt, pic: stepPic(hide) }] : [{ text: `${pairTxt} ${stepTxt}`, pic: stepPic(hide) }];
+    const seq = (x, m) => Array.from({ length: m }, (_, i) => F(x * (i + 1))).join(', ');
     let make, see, kind = kindOf;
     if (askInt) {
       kind = 'interval'; if (st % 1) return null;
-      make = [{ text: `${S.orient === 'h' && !S.thermo ? 'Make the scale on a paper strip, with the labeled marks and the small marks.' : `Look at a ${thing}.`} Find ${virt ? `0 and ${lab(kb)}` : `${lab(ka)} and ${lab(kb)}`}.`, pic: () => rsPic(S, { hide: true, ring: [ka, kb] }) },
+      make = [{ text: `${S.orient === 'h' && !S.thermo && !massS ? 'Make the scale on a paper strip, with the labeled marks and the small marks.' : `Look at a ${thing}.`} Find ${virt ? `0 and ${lab(kb)}` : `${lab(ka)} and ${lab(kb)}`}.`, pic: () => rsPic(S, { hide: true, ring: [ka, kb] }) },
         { text: `Put a finger on ${lab(ka)}. Move it to ${lab(kb)}, one small mark at a time. Count the steps.` }];
-      see = [{ text: `${pairTxt} ${stepTxt}`, pic: () => rsPic(S, { hide: true, ring: [ka, kb], jumps: [ka, kb] }) },
-        { text: `The jump from ${lab(ka)} to ${lab(kb)} is ${uu(F(vb - va))}. The ${gap} steps are all the same size.` },
-        { text: `So divide ${F(vb - va)} by ${gap} and write what each interval is worth.` }];
-      if (quick) return { type: 'read-scales', kind, make: [], see: [{ text: `${stepTxt} Share ${uu(F(vb - va))} into ${gap} equal steps.`, pic: () => rsPic(S, { hide: true, ring: [ka, kb], jumps: [ka, kb] }) }] };
+      see = [...first(true),
+        { text: `From ${lab(ka)} to ${lab(kb)} is ${uu(F(tot))}. The ${gap} steps are all the same size.` },
+        { text: divOK ? `Divide ${F(tot)} by ${gap}. Write what each interval is worth.` : `Count in equal jumps until you land on ${F(tot)}. Write what each interval is worth.` }];
+      if (quick) return { type: 'read-scales', kind, make: [], see: [{ text: `${stepTxt} Share ${uu(F(tot))} into ${gap} equal steps.`, pic: stepPic(true) }] };
       return { type: 'read-scales', kind, make, see };
     }
+    const valTxt = blankInt ? (gap === 1 ? `From ${lab(ka)} to ${lab(kb)} is what 1 ${iw} is worth.` : divOK || G !== 'G1' ? `${conv}Share ${uu(F(tot))} into ${gap} equal steps. That is what 1 ${iw} is worth.` : `${conv}${gap} steps make ${uu(F(tot))}. Count in equal jumps until you land on ${F(tot)}.`)
+      : gap === 1 ? `${conv}Each step is ${uu(F(st))}.` : st === 1 ? `${conv}${gap} steps make ${uu(F(tot))}. Each step is ${uu(F(st))}.`
+      : divOK ? `${conv}${F(tot)} ÷ ${gap} = ${F(st)}. Each step is ${uu(F(st))}.` : `${conv}${gap} steps make ${uu(F(tot))}. Count in ${F(st)}s: ${gap > 5 ? `${seq(st, 3)} ... ${F(tot)}` : seq(st, gap)}. Each step is ${uu(F(st))}.`;
     const cnt = back ? k0 - S.f : S.f - k0, whole = Math.floor(cnt), halfStep = cnt % 1 !== 0, onLab = cnt === 0;
     if (st % 1 && !(onLab && !blankInt)) return null;   // a step of half a unit: only when the pointer is on a label
+    if (back && halfStep) return null;
     if (half && V.v[k0] + cnt * st !== (+half[0].replace(/,/g, '') + +half[1].replace(/,/g, '')) / 2 * V.k) return null;
     const blanks = (/\b(kg|L)\s+(g|mL)\b/.exec(w) || [])[0];
     const what = S.orient === 'dial' || /mass/i.test(w) ? 'mass' : S.thermo || /temperature|°C/.test(w) ? 'temperature' : S.orient === 'v' ? 'volume' : 'number';
-    const soTxt = blankInt ? `So write what 1 ${iw} is worth, then the ${what}.` : blanks ? `So write the ${what} in ${/kg/.test(blanks) ? 'kilograms and grams' : 'liters and milliliters'}.` : `So write the ${what}.`;
-    const countTxt = onLab ? `${PtrW} is right on a labeled mark. Read the label.`
-      : `Start at ${S.labs[k0].virt ? '0, the bottom of the jug' : back ? `${lab(k0)}, the labeled mark above ${ptrW}` : `${lab(k0)}, the last labeled mark before ${ptrW}`}. Count ${back ? 'back' : 'on'} ${blankInt ? 'one step at a time' : `in steps of ${uu(F(st))}`} to ${ptrW}.${halfStep ? whole ? ' It stops halfway between 2 marks: add half a step.' : ' It stops halfway to the next mark: add half a step.' : ''}`;
+    const soTxt = circ ? `Find the ${what} in the list. Circle it.` : blankInt ? `Write what 1 ${iw} is worth. Then write the ${what}.` : blanks ? `Write the ${what} in ${/kg/.test(blanks) ? 'kilograms and grams' : 'liters and milliliters'}.` : `Write the ${what}.`;
+    // halfway: between 2 labeled marks next to each other (form a), or past the last mark counted (half a step)
+    const nx0 = ks.find(k => k > k0), cHalf = /halfway between (\d[\d,]*)\D{0,4} and (\d[\d,]*)/i.exec(cardT), cv = x => +String(x).replace(/,/g, '') * (V.k > 1 && !/\d{3}/.test(x) ? V.k : 1);
+    const formA = !back && halfStep && !blankInt && nx0 != null && S.f * 2 === k0 + nx0 && !S.labs[k0].virt && (nx0 - k0 === 1 || (!!cHalf && cv(cHalf[1]) === V.v[k0] && cv(cHalf[2]) === V.v[nx0]));
+    const stW = blankInt ? '1 step' : uu(F(st)), startW = S.labs[k0].virt ? '0, the bottom of the jug' : back ? (S.orient === 'h' ? `${lab(k0)}. ${PtrW} is to the left of ${lab(k0)}` : `${lab(k0)}, the labeled mark above ${ptrW}`) : `${lab(k0)}, the last labeled mark before ${ptrW}`;
+    const after = !back && cnt > 0 && !ks.some(k => k > k0) ? ` The steps after ${lab(k0)} are the same size.` : '';
+    const by = blankInt ? 'one step at a time' : `in steps of ${uu(F(st))}`;
+    const ringW = onLab ? [] : [k0];
+    let cntSteps;
+    if (onLab) cntSteps = [{ text: `${PtrW} is right on a labeled mark. Read the label.`, pic: () => rsPic(S, {}) }];
+    else if (formA) cntSteps = [{ text: `${PtrW} is halfway between ${lab(k0)} and ${lab(nx0)}.`, pic: () => rsPic(S, { ring: [k0, nx0], half: [k0, nx0] }) },
+      { text: `From ${lab(k0)} to ${lab(nx0)} is ${uu(F(V.v[nx0] - V.v[k0]))}. Find half of ${uu(F(V.v[nx0] - V.v[k0]))}. Add it to ${lab(k0)}.` }];
+    else if (halfStep && !whole) cntSteps = [{ text: `${PtrW} is halfway between ${lab(k0)} and the next mark.`, pic: () => rsPic(S, { ring: [k0], half: [k0, k0 + 1] }) },
+      { text: `Find half of ${stW}. Add it to ${lab(k0)}.` }];
+    else if (halfStep) cntSteps = [{ text: `Start at ${startW}. Count on ${by} to the last mark before ${ptrW}.${after}`, pic: () => rsPic(S, { ring: ringW, jumps: [k0, k0 + whole] }) },
+      { text: `${PtrW} stops halfway to the next mark. Add half of ${stW}.`, pic: () => rsPic(S, { ring: ringW, jumps: [k0, k0 + whole], half: [k0 + whole, k0 + whole + 1] }) }];
+    else cntSteps = [{ text: `Start at ${startW}. Count ${back ? 'back' : 'on'} ${by} to ${ptrW}.${after}`, pic: () => rsPic(S, { ring: ringW, jumps: back ? (S.orient === 'h' ? [S.f, k0] : null) : [k0, S.f], back }) }];
     const obj = (/(?:mass of|How heavy is) the ([a-z]+(?: [a-z]+)?)/i.exec(w) || [])[1];
-    if (S.orient === 'dial') make = [{ text: `Put ${obj ? 'the ' + obj : 'a toy'} on a kitchen scale. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) },
-      { text: 'Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.' }];
+    const look = S.orient === 'dial' || (thing === 'kitchen scale') ? 'Look where the pointer stops.' : S.orient === 'v' ? 'Look at the top of the water.' : S.thermo ? `Look at ${ptrW}.` : 'Look at the counter.';
+    const onQ = `${look} Is it on a mark with a number?`;
+    if (S.orient === 'dial') make = [{ text: `Put ${obj ? 'the ' + obj : kgS ? 'a heavy bag' : 'a toy'} on ${kgS ? 'a scale' : 'a kitchen scale'}. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) },
+      { text: onLab ? onQ : 'Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.' }];
     else if (S.orient === 'v') make = [{ text: `Pour water into a ${thing}. Look at the top of the water with your eyes level with it.`, pic: () => rsPic(S, {}) },
-      { text: 'Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.' }];
+      { text: onLab ? onQ : 'Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.' }];
     else if (S.thermo) make = [{ text: `Look at a thermometer. Find ${ptrW}.`, pic: () => rsPic(S, {}) },
-      { text: back ? `Find 0. Touch each small mark back from 0 to ${ptrW}, and count.` : `Find the labeled mark just before it. Touch each small mark on to ${ptrW}, and count.` }];
+      { text: onLab ? onQ : back ? `Find 0. Touch each small mark back from 0 to ${ptrW}, and count.` : `Find the labeled mark just before it. Touch each small mark on to ${ptrW}, and count.` }];
+    else if (massS) make = onLab ? [{ text: `Put ${obj ? 'the ' + obj : 'a bag'} on a kitchen scale. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) }, { text: onQ }]
+      : kgS && V.k > 1 ? [{ text: 'Put 1 kg bags on a kitchen scale. Stop at the last whole kilogram.', pic: () => rsPic(S, {}) }, { text: 'Add small weights one at a time. Watch the pointer move one mark each time.' }]
+      : [{ text: `Put ${obj ? 'the ' + obj : kgS ? 'a heavy bag' : 'a bag of rice'} on a kitchen scale. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) }, { text: 'Find the labeled mark just before the pointer. Touch each small mark up to the pointer, and count.' }];
     else make = [{ text: 'Make the scale on a paper strip: the labeled marks and the small marks. Put a counter where the arrow points.', pic: () => rsPic(S, {}) },
-      { text: 'Find the labeled mark just before the counter. Touch each small mark up to the counter, and count.' }];
-    const cntPic = () => rsPic(S, { ring: onLab ? [] : [k0], jumps: onLab ? null : back ? (S.orient === 'h' ? [S.f, k0] : null) : [k0, S.f], back });
-    see = [{ text: `${pairTxt} ${stepTxt}`, pic: () => rsPic(S, { ring: [ka, kb], jumps: [ka, kb] }) }, { text: valTxt }, { text: countTxt, pic: cntPic }, { text: soTxt }];
-    if (onLab && !blankInt) see = [{ text: countTxt, pic: cntPic }, { text: soTxt }];
-    if (quick) return { type: 'read-scales', kind, make: [], see: [{ text: onLab ? countTxt : `${blankInt ? `${stepTxt} Find what 1 step is worth.` : `Each step is ${uu(F(st))}.`} ${countTxt}`, pic: cntPic }] };
+      { text: onLab ? onQ : 'Find the labeled mark just before the counter. Touch each small mark up to the counter, and count.' }];
+    if (formA) make[1] = { text: `Find the 2 labeled marks on each side of ${S.orient === 'h' && !S.thermo && !massS ? 'the counter' : ptrW}. Is it halfway between them?` };
+    if (onLab && !blankInt) see = [...cntSteps, { text: soTxt }];
+    else if (formA) see = [...cntSteps, { text: soTxt }];
+    else see = [...first(false), { text: valTxt }, ...cntSteps, { text: soTxt }];
+    if (quick) {
+      const qc = onLab || formA ? cntSteps.map(x => x.text).join(' ') : `${blankInt ? `${stepTxt} Find what 1 step is worth.` : `Each step is ${uu(F(st))}.`} ${cntSteps.map(x => x.text).join(' ')}`;
+      return { type: 'read-scales', kind, make: [], see: [{ text: qc, pic: cntSteps[cntSteps.length - 1].pic || cntSteps[0].pic }] };
+    }
     return { type: 'read-scales', kind, make, see };
   } });
 
