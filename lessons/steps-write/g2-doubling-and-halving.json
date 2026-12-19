@@ -93,5 +93,37 @@
   ],
   "answer": "half past 7",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: double 4 and double 40.",
+  "steps": [
+   "Double 4 is 4 + 4 = 8.",
+   "40 is 4 tens. Double 4 tens is 8 tens.",
+   "8 tens is 80.",
+   "So double 4 = 8 and double 40 = 80."
+  ],
+  "why": "Doubling tens works like doubling ones: 4 tens doubled is 8 tens.",
+  "say": [
+   "Double tens like ones.",
+   "4 + 4 = 8.",
+   "4 tens doubled is 8 tens."
+  ],
+  "answer": "Double 4 = 8, so double 40 = 80."
+ },
+ "youdo-0": {
+  "goal": "We find: double 5.",
+  "steps": [
+   "Count the group in the picture: 5. Draw 5 more, the same again.",
+   "Draw a double ten frame: 5 on top, 5 below.",
+   "Count all the dots: 10.",
+   "So double 5 = 10."
+  ],
+  "why": "Double 5 is 5 and the same 5 again.",
+  "say": [
+   "Double is the same again.",
+   "5 and 5 more.",
+   "Double 5 is 10."
+  ],
+  "answer": "Double 5 = 10."
  }
 }

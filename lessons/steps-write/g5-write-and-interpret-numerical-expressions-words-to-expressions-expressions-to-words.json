@@ -34,5 +34,20 @@
    "7,003 − 2,648 = 4,355."
   ],
   "answer": "7,003 − 2,648 = 4,355."
+ },
+ "pre-1": {
+  "goal": "We find: double 9.",
+  "steps": [
+   "Double 9 is 9 + 9.",
+   "Count 9 dots, then 9 more: 18.",
+   "So double 9 is 18."
+  ],
+  "why": "Double means the same number again: 9 and 9 more.",
+  "say": [
+   "Double 9 is 9 + 9.",
+   "9 and 9 more.",
+   "Double 9 is 18."
+  ],
+  "answer": "Double 9 is 18."
  }
 }

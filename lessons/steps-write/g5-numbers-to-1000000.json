@@ -399,5 +399,22 @@
    "36 × 4 = 144."
   ],
   "answer": "36 × 4 = 144."
+ },
+ "pre-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each place in the place value chart.",
+   "Thousands group: 3 ten thousands, 1 thousand. Write 31.",
+   "Ones group: no hundreds, 4 tens, 3 ones. Write 043.",
+   "So the number is 31,043."
+  ],
+  "why": "An empty place gets a 0, so each digit keeps its value.",
+  "say": [
+   "I count each place.",
+   "An empty place gets 0.",
+   "The number is 31,043."
+  ],
+  "answer": "31,043",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

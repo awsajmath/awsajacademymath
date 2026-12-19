@@ -78,5 +78,38 @@
    "It is 42 cm."
   ],
   "answer": "82 cm − 40 cm = 42 cm."
+ },
+ "warm-1": {
+  "goal": "We find: double 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "Double 3 is 6.",
+   "Double 3 tens is 6 tens.",
+   "6 tens is 60.",
+   "So double 30 is 60."
+  ],
+  "why": "Double 3 is 6, so double 3 tens is 6 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "Double 3 tens is 6 tens.",
+   "Double 30 is 60."
+  ],
+  "answer": "Double 30 is 60."
+ },
+ "warm-2": {
+  "goal": "We decide: is 47 odd or even.",
+  "steps": [
+   "Look at the ones digit of 47. It is 7.",
+   "The tens are always in pairs.",
+   "Draw 7 dots in pairs: 3 pairs. 1 dot is left over.",
+   "So 7 is odd, and 47 is odd."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 7.",
+   "47 is odd."
+  ],
+  "answer": "47 is odd."
  }
 }

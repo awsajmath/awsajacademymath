@@ -98,5 +98,21 @@
    "3,452 − 1,267 = 2,185."
   ],
   "answer": "3,452 − 1,267 = 2,185."
+ },
+ "pre-1": {
+  "goal": "We decide: is 15 odd or even.",
+  "steps": [
+   "Put 15 dots in pairs.",
+   "Count the pairs: 7 pairs.",
+   "1 dot is left over.",
+   "So 15 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "15 is odd."
+  ],
+  "answer": "15 is odd."
  }
 }

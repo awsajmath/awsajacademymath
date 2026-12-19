@@ -15,5 +15,21 @@
    "2/9 is less than 2/3."
   ],
   "answer": "2/9 (circle 2/9)."
+ },
+ "warm-3": {
+  "goal": "We find: forty thousand, seventy-five in digits.",
+  "steps": [
+   "Use a place value chart in groups of 3 places.",
+   "Forty thousand: 40 in the thousands group.",
+   "Seventy-five: 075 in the ones group. Write 0 in the empty hundreds.",
+   "So the number is 40,075."
+  ],
+  "why": "Zeros hold the empty places, so every place has a digit.",
+  "say": [
+   "Zeros hold the empty places.",
+   "Forty thousand, seventy-five",
+   "is 40,075."
+  ],
+  "answer": "40,075"
  }
 }

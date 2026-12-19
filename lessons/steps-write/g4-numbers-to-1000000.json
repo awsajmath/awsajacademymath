@@ -362,5 +362,22 @@
    "Multiply."
   ],
   "answer": "The area is 12 squares."
+ },
+ "pre-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each place in the place value chart.",
+   "Thousands group: 4 ten thousands, 2 thousands. Write 42.",
+   "Ones group: 3 hundreds, no tens, 5 ones. Write 305.",
+   "So the number is 42,305."
+  ],
+  "why": "The 0 holds the empty tens place, so each digit keeps its value.",
+  "say": [
+   "The 0 holds",
+   "the empty tens.",
+   "The number is 42,305."
+  ],
+  "answer": "42,305",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

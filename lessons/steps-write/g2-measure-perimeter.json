@@ -77,5 +77,20 @@
    "It is 56 cm."
   ],
   "answer": "36 cm + 20 cm = 56 cm."
+ },
+ "warm-3": {
+  "goal": "We decide: is 63 odd or even.",
+  "steps": [
+   "Look at the ones digit of 63: 3.",
+   "Put 3 dots in pairs: 1 pair, 1 left over.",
+   "So 3 is odd. 63 is odd."
+  ],
+  "why": "The tens are always in pairs, so the ones digit tells odd or even.",
+  "say": [
+   "The ones digit tells.",
+   "3 is odd.",
+   "63 is odd."
+  ],
+  "answer": "63 is odd."
  }
 }

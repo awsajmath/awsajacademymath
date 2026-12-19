@@ -30,5 +30,21 @@
    "The perimeter is 24 cm."
   ],
   "answer": "The perimeter is 24 cm."
+ },
+ "pre-0": {
+  "goal": "We decide: is 36 odd or even.",
+  "steps": [
+   "Look at the ones digit of 36. It is 6.",
+   "The tens are always in pairs.",
+   "Draw 6 dots in pairs: 3 pairs. No dot is left over.",
+   "So 6 is even, and 36 is even."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 6.",
+   "36 is even."
+  ],
+  "answer": "36 is even."
  }
 }

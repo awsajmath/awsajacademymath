@@ -219,5 +219,21 @@
    "It is 62 cm."
   ],
   "answer": "1 m = 100 cm. 100 − 38 = 62 cm."
+ },
+ "warm-0": {
+  "goal": "We find: double 6.",
+  "steps": [
+   "Double 6 is 6 + 6.",
+   "Count 6 dots, then 6 more.",
+   "Count on from 6: 7, 8, 9, 10, 11, 12.",
+   "So double 6 is 12."
+  ],
+  "why": "Double means the same again: 6 and 6 more.",
+  "say": [
+   "Double 6 is 6 + 6.",
+   "6 and 6 more.",
+   "Double 6 is 12."
+  ],
+  "answer": "Double 6 is 12."
  }
 }

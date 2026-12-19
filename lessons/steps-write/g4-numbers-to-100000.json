@@ -354,5 +354,22 @@
    "1/3 is greater."
   ],
   "answer": "1/3 is greater."
+ },
+ "pre-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each place in the place value chart.",
+   "Thousands group: 2 thousands. Write 2.",
+   "Ones group: 5 hundreds, 7 tens, 1 one. Write 571.",
+   "So the number is 2,571."
+  ],
+  "why": "Each digit's place gives its value: 2 thousands, 5 hundreds, 7 tens and 1 one.",
+  "say": [
+   "The digit's place",
+   "gives its value.",
+   "The number is 2,571."
+  ],
+  "answer": "2,571",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

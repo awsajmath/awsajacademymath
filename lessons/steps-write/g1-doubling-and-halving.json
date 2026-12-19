@@ -74,5 +74,84 @@
    "1 ten and 7 ones is 17."
   ],
   "answer": "1 ten and 7 ones is 17."
+ },
+ "exit-0": {
+  "goal": "We find: 9 + 9 and double 9.",
+  "steps": [
+   "Draw a double ten frame: 9 on top, 9 below.",
+   "Count all the dots: 18.",
+   "So 9 + 9 = 18. Double 9 = 18."
+  ],
+  "why": "Double 9 is 9 and the same 9 again.",
+  "say": [
+   "Double is the same again.",
+   "9 and 9 more.",
+   "Double 9 is 18."
+  ],
+  "answer": "9 + 9 = 18. Double 9 = 18.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: double 2 and double 20.",
+  "steps": [
+   "Double 2 is 2 + 2 = 4.",
+   "20 is 2 tens. Double 2 tens is 4 tens.",
+   "4 tens is 40.",
+   "So 2 + 2 = 4 and 20 + 20 = 40."
+  ],
+  "why": "Doubling tens works like doubling ones: 2 tens doubled is 4 tens.",
+  "say": [
+   "Double tens like ones.",
+   "2 + 2 = 4.",
+   "2 tens doubled is 4 tens."
+  ],
+  "answer": "2 + 2 = 4, so 20 + 20 = 40."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 + 4.",
+  "steps": [
+   "Count the group in the picture: 4. Draw 4 more, the same again.",
+   "Draw a double ten frame: 4 on top, 4 below.",
+   "Count all the dots: 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "Double 4 is 4 and the same 4 again.",
+  "say": [
+   "Double is the same again.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "youdo-1": {
+  "goal": "We find: 6 + 6.",
+  "steps": [
+   "Draw a double ten frame: 6 on top, 6 below.",
+   "Count all the dots: 12.",
+   "So 6 + 6 = 12."
+  ],
+  "why": "Double 6 is 6 and the same 6 again.",
+  "say": [
+   "Double is the same again.",
+   "6 and 6 more.",
+   "Double 6 is 12."
+  ],
+  "answer": "6 + 6 = 12."
+ },
+ "youdo-5": {
+  "goal": "We find: double 3 and double 30.",
+  "steps": [
+   "Double 3 is 3 + 3 = 6.",
+   "30 is 3 tens. Double 3 tens is 6 tens.",
+   "6 tens is 60.",
+   "So 3 + 3 = 6 and 30 + 30 = 60."
+  ],
+  "why": "Doubling tens works like doubling ones: 3 tens doubled is 6 tens.",
+  "say": [
+   "Double tens like ones.",
+   "3 + 3 = 6.",
+   "3 tens doubled is 6 tens."
+  ],
+  "answer": "3 + 3 = 6, so 30 + 30 = 60."
  }
 }

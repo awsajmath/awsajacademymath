@@ -30,5 +30,22 @@
    "63 − 28 = 35."
   ],
   "answer": "63 − 28 = 35."
+ },
+ "warm-1": {
+  "goal": "We find: double 15.",
+  "steps": [
+   "Double 15 is 15 + 15.",
+   "15 is 10 and 5.",
+   "Double 10 is 20. Double 5 is 10.",
+   "20 + 10 = 30.",
+   "So double 15 is 30."
+  ],
+  "why": "We double the tens and double the ones, then add them.",
+  "say": [
+   "Double 10 is 20.",
+   "Double 5 is 10.",
+   "Double 15 is 30."
+  ],
+  "answer": "Double 15 is 30."
  }
 }

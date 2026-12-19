@@ -73,5 +73,209 @@
    "51 is the bigger."
   ],
   "answer": "51 is the bigger number."
+ },
+ "pre-0": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "Count 4 dots, then 4 more.",
+   "Count on from 4: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "exit-0": {
+  "goal": "We find: 7 + 7 and 7 + 8.",
+  "steps": [
+   "Draw a double ten frame: 7 on top, 7 below.",
+   "7 + 7 = 14. That is double 7.",
+   "7 + 8 is double 7 and 1 more.",
+   "14 and 1 more is 15.",
+   "So 7 + 7 = 14 and 7 + 8 = 15."
+  ],
+  "why": "7 + 8 has just 1 more than double 7, so it is 1 more than 14.",
+  "say": [
+   "Double 7 is 14.",
+   "7 + 8 is 1 more.",
+   "7 + 8 = 15."
+  ],
+  "answer": "7 + 7 = 14. 7 + 8 = 15.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 3 + 3 and 3 + 4.",
+  "steps": [
+   "Draw a double ten frame: 3 on top, 3 below.",
+   "3 + 3 = 6. That is double 3.",
+   "3 + 4 is double 3 and 1 more.",
+   "6 and 1 more is 7.",
+   "So 3 + 3 = 6 and 3 + 4 = 7."
+  ],
+  "why": "3 + 4 has just 1 more than double 3, so it is 1 more than 6.",
+  "say": [
+   "Double 3 is 6.",
+   "3 + 4 is 1 more.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 3 = 6. 3 + 4 = 7."
+ },
+ "ido-1": {
+  "goal": "We find: 5 + 5 and 5 + 6.",
+  "steps": [
+   "Draw a double ten frame: 5 on top, 5 below.",
+   "5 + 5 = 10. That is double 5.",
+   "5 + 6 is double 5 and 1 more.",
+   "10 and 1 more is 11.",
+   "So 5 + 5 = 10 and 5 + 6 = 11."
+  ],
+  "why": "5 + 6 has just 1 more than double 5, so it is 1 more than 10.",
+  "say": [
+   "Double 5 is 10.",
+   "5 + 6 is 1 more.",
+   "5 + 6 = 11."
+  ],
+  "answer": "5 + 5 = 10. 5 + 6 = 11."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 + 2 and 2 + 3.",
+  "steps": [
+   "Draw a double ten frame: 2 on top, 2 below.",
+   "2 + 2 = 4. That is double 2.",
+   "2 + 3 is double 2 and 1 more.",
+   "4 and 1 more is 5.",
+   "So 2 + 2 = 4 and 2 + 3 = 5."
+  ],
+  "why": "2 + 3 has just 1 more than double 2, so it is 1 more than 4.",
+  "say": [
+   "Double 2 is 4.",
+   "2 + 3 is 1 more.",
+   "2 + 3 = 5."
+  ],
+  "answer": "2 + 2 = 4. 2 + 3 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 + 4 and 4 + 5.",
+  "steps": [
+   "Draw a double ten frame: 4 on top, 4 below.",
+   "4 + 4 = 8. That is double 4.",
+   "4 + 5 is double 4 and 1 more.",
+   "8 and 1 more is 9.",
+   "So 4 + 4 = 8 and 4 + 5 = 9."
+  ],
+  "why": "4 + 5 has just 1 more than double 4, so it is 1 more than 8.",
+  "say": [
+   "Double 4 is 8.",
+   "4 + 5 is 1 more.",
+   "4 + 5 = 9."
+  ],
+  "answer": "4 + 4 = 8. 4 + 5 = 9."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 + 1 and 1 + 2.",
+  "steps": [
+   "Draw a double ten frame: 1 on top, 1 below.",
+   "1 + 1 = 2. That is double 1.",
+   "1 + 2 is double 1 and 1 more.",
+   "2 and 1 more is 3.",
+   "So 1 + 1 = 2 and 1 + 2 = 3."
+  ],
+  "why": "1 + 2 has just 1 more than double 1, so it is 1 more than 2.",
+  "say": [
+   "Double 1 is 2.",
+   "1 + 2 is 1 more.",
+   "1 + 2 = 3."
+  ],
+  "answer": "1 + 1 = 2. 1 + 2 = 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 + 2 and 3 + 2.",
+  "steps": [
+   "Draw a double ten frame: 2 on top, 2 below.",
+   "2 + 2 = 4. That is double 2.",
+   "3 + 2 is double 2 and 1 more.",
+   "4 and 1 more is 5.",
+   "So 2 + 2 = 4 and 3 + 2 = 5."
+  ],
+  "why": "3 + 2 has just 1 more than double 2, so it is 1 more than 4.",
+  "say": [
+   "Double 2 is 4.",
+   "3 + 2 is 1 more.",
+   "3 + 2 = 5."
+  ],
+  "answer": "2 + 2 = 4. 3 + 2 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 + 4 and 5 + 4.",
+  "steps": [
+   "Draw a double ten frame: 4 on top, 4 below.",
+   "4 + 4 = 8. That is double 4.",
+   "5 + 4 is double 4 and 1 more.",
+   "8 and 1 more is 9.",
+   "So 4 + 4 = 8 and 5 + 4 = 9."
+  ],
+  "why": "5 + 4 has just 1 more than double 4, so it is 1 more than 8.",
+  "say": [
+   "Double 4 is 8.",
+   "5 + 4 is 1 more.",
+   "5 + 4 = 9."
+  ],
+  "answer": "4 + 4 = 8. 5 + 4 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 8 + 8 and 8 + 9.",
+  "steps": [
+   "Draw a double ten frame: 8 on top, 8 below.",
+   "8 + 8 = 16. That is double 8.",
+   "8 + 9 is double 8 and 1 more.",
+   "16 and 1 more is 17.",
+   "So 8 + 8 = 16 and 8 + 9 = 17."
+  ],
+  "why": "8 + 9 has just 1 more than double 8, so it is 1 more than 16.",
+  "say": [
+   "Double 8 is 16.",
+   "8 + 9 is 1 more.",
+   "8 + 9 = 17."
+  ],
+  "answer": "8 + 8 = 16. 8 + 9 = 17."
+ },
+ "youdo-5": {
+  "goal": "We find: 6 + 6 and 7 + 6.",
+  "steps": [
+   "Draw a double ten frame: 6 on top, 6 below.",
+   "6 + 6 = 12. That is double 6.",
+   "7 + 6 is double 6 and 1 more.",
+   "12 and 1 more is 13.",
+   "So 6 + 6 = 12 and 7 + 6 = 13."
+  ],
+  "why": "7 + 6 has just 1 more than double 6, so it is 1 more than 12.",
+  "say": [
+   "Double 6 is 12.",
+   "7 + 6 is 1 more.",
+   "7 + 6 = 13."
+  ],
+  "answer": "6 + 6 = 12. 7 + 6 = 13."
+ },
+ "youdo-6": {
+  "goal": "We find: 9 + 9 and 9 + 10.",
+  "steps": [
+   "Draw a double ten frame: 9 on top, 9 below.",
+   "9 + 9 = 18. That is double 9.",
+   "9 + 10 is double 9 and 1 more.",
+   "18 and 1 more is 19.",
+   "So 9 + 9 = 18 and 9 + 10 = 19."
+  ],
+  "why": "9 + 10 has just 1 more than double 9, so it is 1 more than 18.",
+  "say": [
+   "Double 9 is 18.",
+   "9 + 10 is 1 more.",
+   "9 + 10 = 19."
+  ],
+  "answer": "9 + 9 = 18. 9 + 10 = 19."
  }
 }

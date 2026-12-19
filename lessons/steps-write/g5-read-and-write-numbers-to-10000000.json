@@ -379,5 +379,22 @@
    "Write each answer on top."
   ],
   "answer": "96 ÷ 4 = 24."
+ },
+ "pre-1": {
+  "goal": "We find: where the commas go in 4326509.",
+  "steps": [
+   "Write 4326509 in a place value chart.",
+   "Count 3 places from the right: 509. Put a comma to the left.",
+   "Count 3 more places: 326. Put a comma to the left.",
+   "4 is left in the millions group.",
+   "So the number is 4,326,509."
+  ],
+  "why": "We group the digits in 3s from the ones, and a comma goes between the groups.",
+  "say": [
+   "From the right,",
+   "a comma every 3 digits.",
+   "4,326,509."
+  ],
+  "answer": "4,326,509"
  }
 }

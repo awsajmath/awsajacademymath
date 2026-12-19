@@ -189,5 +189,71 @@
    "9 is greater."
   ],
   "answer": "9 is greater than 6. Circle 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 10 + 5.",
+  "steps": [
+   "Look at the 2 ten frames.",
+   "The full frame is 1 ten: 10.",
+   "Count on the dots: 11, 12, 13, 14, 15.",
+   "So 10 + 5 = 15."
+  ],
+  "why": "1 full ten frame is 10, and 5 more ones make 15.",
+  "say": [
+   "The full frame is 1 ten.",
+   "5 more ones.",
+   "10 + 5 = 15."
+  ],
+  "answer": "10 + 5 = 15"
+ },
+ "wedo-4": {
+  "goal": "We find: 10 + 4.",
+  "steps": [
+   "10 is 1 ten and 0 ones. 4 is in the ones.",
+   "Start with the ones: 0 + 4 = 4.",
+   "Now the tens: nothing is added. 1 ten.",
+   "So 10 + 4 = 14."
+  ],
+  "why": "10 + 4 is 1 ten and 4 ones, which is 14.",
+  "say": [
+   "Add the ones first.",
+   "0 + 4 = 4.",
+   "10 + 4 = 14."
+  ],
+  "answer": "10 + 4 = 14 (1 ten and 4 ones)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: 16 − 6.",
+  "steps": [
+   "16 is 1 ten and 6 ones. 6 is in the ones.",
+   "Start with the ones: 6 − 6 = 0.",
+   "Now the tens: nothing is taken away. 1 ten.",
+   "So 16 − 6 = 10."
+  ],
+  "why": "We take away the 6 ones, and the 1 ten is left: 10.",
+  "say": [
+   "Take away the ones.",
+   "The ten stays.",
+   "16 − 6 = 10."
+  ],
+  "answer": "16 − 6 = 10",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: Rami's number.",
+  "steps": [
+   "Draw 2 ten frames. Fill the first. Draw 2 dots in the next.",
+   "The full frame is 1 ten: 10.",
+   "Count on the dots: 11, 12.",
+   "So Rami's number is 12."
+  ],
+  "why": "1 full ten frame is 10, and 2 more make 12.",
+  "say": [
+   "A full ten frame",
+   "is 1 ten.",
+   "10 and 2 more is 12."
+  ],
+  "answer": "Rami's number is 12."
  }
 }

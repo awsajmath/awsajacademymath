@@ -298,5 +298,20 @@
    "13 − 6 = 7."
   ],
   "answer": "? + 6 = 13, so ? = 7. There were 7 fish at first."
+ },
+ "warm-1": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "The full frame is 1 ten: 10.",
+   "Count on the dots: 11, 12, 13, 14.",
+   "So there are 14 dots."
+  ],
+  "why": "A full ten frame is 10, so we count on from 10.",
+  "say": [
+   "A full ten frame is 10.",
+   "Count on from 10.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "14"
  }
 }

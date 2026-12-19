@@ -281,5 +281,35 @@
    "13 is smaller than 16."
   ],
   "answer": "13 is smaller than 16. Circle 13."
+ },
+ "pre-2": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 is 3 + 3.",
+   "Count 3 dots, then 3 more: 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same number again: 3 and 3 more.",
+  "say": [
+   "Double 3 is 3 + 3.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
+ },
+ "warm-3": {
+  "goal": "We find: double 5.",
+  "steps": [
+   "Double 5 is 5 + 5.",
+   "Count 5 dots, then 5 more: 10.",
+   "So double 5 is 10."
+  ],
+  "why": "Double means the same number again: 5 and 5 more.",
+  "say": [
+   "Double 5 is 5 + 5.",
+   "5 and 5 more.",
+   "Double 5 is 10."
+  ],
+  "answer": "Double 5 is 10."
  }
 }

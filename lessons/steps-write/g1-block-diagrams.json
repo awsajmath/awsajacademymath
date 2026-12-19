@@ -215,5 +215,21 @@
    "19 children."
   ],
   "answer": "6 + 8 + 5 = 19 children."
+ },
+ "warm-3": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "Count 4 dots, then 4 more.",
+   "Count on from 4: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
  }
 }

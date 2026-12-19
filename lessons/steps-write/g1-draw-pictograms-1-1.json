@@ -125,5 +125,21 @@
    "There are 12 flowers."
   ],
   "answer": "4 + 3 + 5 = 12 flowers."
+ },
+ "pre-1": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 is 3 + 3.",
+   "Count 3 dots, then 3 more.",
+   "Count on from 3: 4, 5, 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same again: 3 and 3 more.",
+  "say": [
+   "Double 3 is 3 + 3.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
  }
 }

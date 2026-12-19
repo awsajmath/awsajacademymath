@@ -79,5 +79,22 @@
    "The denominator stays 5"
   ],
   "answer": "4/5"
+ },
+ "pre-1": {
+  "goal": "We find: double 18.",
+  "steps": [
+   "Split 18 into 10 and 8.",
+   "Double 10 is 20. Double 8 is 16.",
+   "20 + 16 = 36.",
+   "So double 18 is 36."
+  ],
+  "why": "We double the tens and the ones, then add the parts.",
+  "say": [
+   "18 is 10 and 8.",
+   "Double 10 is 20.",
+   "Double 8 is 16.",
+   "Double 18 is 36."
+  ],
+  "answer": "Double 18 is 36."
  }
 }

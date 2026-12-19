@@ -46,5 +46,20 @@
    "20, 40 and 50."
   ],
   "answer": "The missing numbers are 20, 40 and 50."
+ },
+ "warm-1": {
+  "goal": "We find: double 7.",
+  "steps": [
+   "Double 7 is 7 + 7.",
+   "Count 7 dots, then 7 more: 14.",
+   "So double 7 is 14."
+  ],
+  "why": "Double means the same number again: 7 and 7 more.",
+  "say": [
+   "Double 7 is 7 + 7.",
+   "7 and 7 more.",
+   "Double 7 is 14."
+  ],
+  "answer": "Double 7 is 14."
  }
 }
