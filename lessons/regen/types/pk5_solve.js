@@ -89,7 +89,7 @@ module.exports = {
       const big = Math.max(...lines.map(([a, b]) => Math.max(val(a), val(b))));
       const near = lines.some(([a, b]) => Math.abs(val(a) - val(b)) === 1 && String(val(a)).length !== String(val(b)).length) ? 1 : 0;
       const mid = lines.some(([a, b]) => { const x = Math.max(val(a), val(b)); return Math.abs(val(a) - val(b)) === 1 && x % 10 === 0 && String(x).replace(/0+$/, '').length >= 2; }) ? 1 : 0;
-      return { answer: signs, score: [String(big).length, big > 50 ? 1 : 0, near, mid, /0/.test(String(big).slice(1)) ? 1 : 0] };
+      return { answer: signs, score: [String(big).length, big > 50 ? 1 : 0, near, mid, lines.some(([a, b]) => [val(a), val(b)].some((x) => /0/.test(String(x).slice(1)))) ? 1 : 0] };
     },
 
     pk_drawcmp(p, H) {

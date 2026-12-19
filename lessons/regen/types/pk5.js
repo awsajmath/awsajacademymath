@@ -434,7 +434,7 @@
   // + 2), 'sn' (the sum first: 60 + 7 [] 87; G4 mixed order: 4,000 + 10,000 [] 13,000), 'ss' (2 sums: 10 + 20 [] 10 + 16),
   // 'uu' (units: 5 tens 1 one [] 2 tens 8 ones), 'nn' (2 numbers across a boundary: 600,000 [] 599,999; the top G4 tier 640,000 [] 639,999). The sign on each
   // line is drawn (<, > or =; never = for nn); a wrong side differs in one place. params.num: the lesson's biggest number.
-  var CE_TIERS = [{ id: 's', lo: 11, hi: 50 }, { id: 'D2', lo: 21, hi: 99 }, { id: 'G1top', lo: 100, hi: 120 }, { id: 'D3', D: 3 }, { id: 'D3z', D: 3, z: 1 },
+  var CE_TIERS = [{ id: 's', lo: 11, hi: 50 }, { id: 'D2', lo: 51, hi: 99 }, { id: 'G1top', lo: 100, hi: 120 }, { id: 'D3', D: 3 }, { id: 'D3z', D: 3, z: 1 },
     { id: 'D4', D: 4 }, { id: 'D5', D: 5 }, { id: 'D6', D: 6 }, { id: 'D6x', D: 6, x: 1 }, { id: 'D6xm', D: 6, x: 1, m: 1 }];
   var CE_GR = { G1: 's D2 G1top', G2: 's D2 D3 D3z', G4: 'D3 D4 D5 D6 D6x D6xm' };
   var UNITW = [['one', 'ones'], ['ten', 'tens'], ['hundred', 'hundreds']];
@@ -454,7 +454,7 @@
   // the other side's value: = the same; < or > one place changed (a digit up or down by 1 to 3)
   function ceOther(r, a, rel, t) {
     if (rel === '=') return a;
-    var parts = String(a).length, max = t.lo ? Math.max(t.hi, 99) : Math.pow(10, t.D) - 1, min = t.lo ? 10 : Math.pow(10, t.D - 1);
+    var parts = String(a).length, max = t.lo ? t.hi : Math.pow(10, t.D) - 1, min = t.lo ? t.lo : Math.pow(10, t.D - 1);
     for (var i = 0; i < 200; i++) {
       var k = ri(r, 0, parts - 1), d = ri(r, 1, 3) * Math.pow(10, k) * (rel === '<' ? -1 : 1);
       var b = a - d;   // rel is the sign of a [] b: a < b means b is bigger
@@ -462,10 +462,11 @@
       if (b < min || b > max || b === a) continue;
       if (t.D >= 4 && pvAll(b).length > 3) continue;
       if (pvAll(b).length < 2) continue;
+      if (t.D === 3 && !t.z && /0/.test(String(b).slice(1))) continue;   // D3: no zero inside on either side (D3z has one)
       if (Math.floor(b / Math.pow(10, k + 1)) !== Math.floor(a / Math.pow(10, k + 1)) && k < parts - 1) continue;   // only that place changes
       return b;
     }
-    return rel === '<' ? a + 1 : a - 1;
+    return a;   // no fitting number: the sides are equal
   }
   function sumText(n, mix) { var p = pvAll(n); if (p.length === 1) p = [n - n % Math.pow(10, String(n).length - 1) || n]; if (mix && p.length > 1) p = p.slice(1).concat([p[0]]); return p.map(fmt).join(' + '); }
   function unitsText2(n) {
