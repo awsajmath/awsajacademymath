@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -10631,6 +10631,699 @@
       : proper ? [{ text: `Make ${cmdList(names)} with fraction strip pieces, ${k} rows under a 1 whole strip. Start each row at the left.`, pic: () => asfStrips(fs.map((f, i) => Array.from({ length: f.n }, () => ({ d: f.d, col: i % 3 })))) }, { text: mk2 }]
       : [{ text: `Make ${cmdList(names)} with fraction strips: a 1 whole strip for each whole, then the ${cmdList([...new Set(fs.map(f => cfPl(f.d)))])} pieces. Start each row at the left.` }, { text: mk2 }];
     return { type: 'compare-fractions', kind: kind === 'order' ? 'order' : plan.kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- add-sub-mixed: add and subtract mixed numbers (G3-G5)
+     A mixed number plus or minus a whole number, a fraction or a mixed number ("Find 2 3/5 + 5.", "Find 4 1/7 + 4/7 .",
+     "Find 2 1/5 + 3 3/5 .", "Find 3 1/6 − 5/6 .", "3 − 1 1/8 =", "Take away wholes: 3 3/4 − 2.", "Not enough parts:
+     2 4/8 − 7/8 .", "Cross out 6/8 . Find 2 3/8 − 6/8 .", "Rashid finds 1 3/4 − 5/8 . Find the answer.") and 2-number
+     stories (runs ... Then ... more, the total length, cuts off, uses, eats, pours out ... left, how much taller or heavier).
+     The same denominator, or (G4-G5) a common denominator up to 24. Only in the mixed number add and subtract lessons
+     (AM_L); a Warm-up or Check item anywhere in G3-G5. Left out: claims (says, True or False, Yes or No), Circle the answer,
+     missing numbers, number lines and partition methods ("Partition 4/5 to help", "Count on"), 2 sums on one card,
+     stories with 3 numbers or other operations, pictures only (the G3 card sums), more than 10 wholes in all.
+     Make it: fraction circles in 2 piles, whole circles and pieces; pieces of different sizes are covered with smaller ones;
+     a whole circle is exchanged for pieces (take away) or a full circle of pieces for a whole (add).
+     See it: a square for each whole and a bar in equal parts for the fraction (the first number red, the second blue);
+     dashed lines split the parts to a common size; to add, the wholes and the parts are put together (a full bar of parts
+     ringed in gold is 1 more whole); to take away, a whole is broken into a full bar when the parts are not enough, then
+     wholes and parts are crossed out from the end. One So line, no picture. The answer, a new numerator or the number of
+     parts left is never said. */
+  const AM_L = /^(g3-subtract-from-mixed-numbers|g4-add-to-a-mixed-number|g4-add-two-mixed-numbers|g4-subtract-from-a-mixed-number|g4-subtract-from-a-mixed-number-breaking-the-whole|g4-subtract-two-mixed-numbers|g5-add-mixed-numbers|g5-subtract-mixed-numbers)$/;
+  const AM_T = String.raw`(?:\d{1,2} \d{1,2}\/\d{1,2}|\d{1,2}\/\d{1,2}|\d{1,2})`;
+  const AM_FILL = ['#F3A6A6', '#8FBCE6'], AM_COL = [RED, BLUE];
+  const amParse = s => { const m = /^(?:(\d{1,2})(?: (\d{1,2})\/(\d{1,2}))?|(\d{1,2})\/(\d{1,2}))$/.exec(String(s).trim()); if (!m) return null;
+    return m[4] ? { w: 0, n: +m[4], d: +m[5] } : { w: +m[1], n: m[2] ? +m[2] : 0, d: m[3] ? +m[3] : 0 }; };
+  const amS = f => f.n ? `${f.w ? f.w + ' ' : ''}${f.n}/${f.d}` : String(f.w);
+  const amWh = w => `${w} whole${w === 1 ? '' : 's'}`;
+  // rows of wholes and parts. row: {lab, col, wh: [{c (fill index), x (crossed), gone (broken: dashed)}], bars: [{step (D cells in one part),
+  // dash (dashed lines split each part), cells: D x [fill index | null], x: [crossed cell], ring}]}
+  function amPic(rows, D) {
+    const LW = rows.some(r => r.lab) ? 100 : 12, S = 44, GW = 50, PER = 5, BH = 48, BG = 12, RG = 26;
+    const nw = Math.min(PER, Math.max(1, ...rows.map(r => r.wh.length))), BX = LW + nw * GW + 18, BW = Math.max(240, Math.min(330, 640 - 14 - BX)), W = BX + BW + 16;
+    let s = '', y = 12;
+    rows.forEach(r => {
+      const nb = Math.max(1, r.bars.length), ln = Math.max(1, Math.ceil(r.wh.length / PER)), hw = ln * S + (ln - 1) * 8, h = Math.max(hw, nb * BH + (nb - 1) * BG), wy = y + (h - hw) / 2;
+      r.wh.forEach((q, i) => { const x = LW + (i % PER) * GW, qy = wy + Math.floor(i / PER) * (S + 8);
+        if (q.gone) s += `<rect x="${x}" y="${qy}" width="${S}" height="${S}" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+        else s += `<rect x="${x}" y="${qy}" width="${S}" height="${S}" rx="6" fill="${AM_FILL[q.c]}" stroke="${INK}" stroke-width="2.6"/>` + txt(x + S / 2, qy + S / 2 + 1, '1', { size: 20 });
+        if (q.x) s += `<path d="M${x + 8} ${qy + 8}L${x + S - 8} ${qy + S - 8}M${x + S - 8} ${qy + 8}L${x + 8} ${qy + S - 8}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>`; });
+      r.bars.forEach((b, j) => { const by = y + (h - (nb * BH + (nb - 1) * BG)) / 2 + j * (BH + BG), st = b.step || 1, cw = BW / D;
+        for (let i = 0; i < D;) { const f = b.cells[i]; let e = i + 1; while (e < D && b.cells[e] === f) e++;   // one rect for a run of the same fill: no seams
+          s += `<rect x="${BX + i * cw}" y="${by}" width="${(e - i) * cw}" height="${BH}" fill="${f == null ? '#fff' : AM_FILL[f]}"/>`; i = e; }
+        for (let i = 1; i < D; i++) { const xx = BX + i * cw; if (i % st && !b.dash) continue; s += i % st ? `<line x1="${xx}" x2="${xx}" y1="${by}" y2="${by + BH}" stroke="${GOLD}" stroke-width="2" stroke-dasharray="5 4"/>` : `<line x1="${xx}" x2="${xx}" y1="${by}" y2="${by + BH}" stroke="${INK}" stroke-width="2.2"/>`; }
+        s += `<rect x="${BX}" y="${by}" width="${BW}" height="${BH}" fill="none" stroke="${b.ring ? GOLD : INK}" stroke-width="${b.ring ? 6 : 3.5}"/>`;
+        (b.x || []).forEach(i => { const x0 = BX + i * cw, m = Math.min(10, cw * .2); s += `<path d="M${x0 + m} ${by + 10}L${x0 + cw - m} ${by + BH - 10}M${x0 + cw - m} ${by + 10}L${x0 + m} ${by + BH - 10}" stroke="${GOLD}" stroke-width="${cw < 20 ? 2.6 : 4}" stroke-linecap="round"/>`; }); });
+      if (r.lab) s += txt(LW - 14, y + h / 2 + 1, r.lab, { size: 24, anchor: 'end', fill: r.col || INK });
+      y += h + RG; });
+    return svg(W, y - RG + 12, s);
+  }
+  // fraction circles: a row per number, whole circles then 1 circle with d pieces (n of them there)
+  function amCircles(fs) {
+    const R = 28, GP = 66, LW = 100, PER = 7; let s = '', y = 14;
+    const nw = Math.min(PER, Math.max(1, ...fs.map(f => f.w + (f.n ? 1 : 0))));
+    fs.forEach((f, i) => { const m = f.w + (f.n ? 1 : 0), ln = Math.ceil(m / PER), at = k => [LW + R + (k % PER) * GP, y + R + Math.floor(k / PER) * (2 * R + 12)];
+      for (let k = 0; k < f.w; k++) { const [x, cy] = at(k); s += `<circle cx="${x}" cy="${cy}" r="${R}" fill="${AM_FILL[i]}" stroke="${INK}" stroke-width="2.6"/>`; }
+      if (f.n) { const [x, cy] = at(f.w), a = k => -Math.PI / 2 + 2 * Math.PI * k / f.d, P = k => `${(x + R * Math.cos(a(k))).toFixed(1)} ${(cy + R * Math.sin(a(k))).toFixed(1)}`;
+        s += `<circle cx="${x}" cy="${cy}" r="${R}" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="4 3"/>`;
+        for (let k = 0; k < f.n; k++) s += `<path d="M${x} ${cy}L${P(k)}A${R} ${R} 0 0 1 ${P(k + 1)}Z" fill="${AM_FILL[i]}" stroke="${INK}" stroke-width="2"/>`; }
+      const hh = ln * 2 * R + (ln - 1) * 12;
+      s += txt(LW - 18, y + hh / 2 + 1, amS(f), { size: 24, anchor: 'end', fill: AM_COL[i] });
+      y += hh + 18; });
+    return svg(LW + nw * GP + 8, y - 4, s);
+  }
+  T.push({ id: 'add-sub-mixed', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!/^G[3-5]$/.test(G) || !quick && !AM_L.test(L)) return null;
+    let w = (ctx.el ? asfWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Fractions?|Add mixed numbers|Subtract mixed numbers|Mixed numbers)(?=[\dA-Z★])/, '').replace(/^[^\w]*★*\s*/, '').replace(/\s+([.,!?:])(?!\d)/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/True|False|\bYes\b|\bNo\b|Circle|Explain|\bsays?\b|right\?|correct|agree|wrong|mistake|missing|Which|could|cards?\b|number line|Partition|Count on|method|×|÷|%|[<>]|\d\.\d|\beach\b|\btimes\b|half of|recipe|perimeter|impossible|possible/i.test(w)) return null;
+    const T2 = AM_T, OP = '([+−]|-(?= ))';
+    let A, B, op, story = null, unit = '', m, pre = '';
+    if ((m = new RegExp(`^(?:(?:Find|Work out) )?(${T2}) ${OP} (${T2})(?: =)?\\.?$`).exec(w))) { A = m[1]; op = m[2]; B = m[3]; }
+    else if ((m = new RegExp(`^(Take away wholes|Take away a whole|Take away a fraction|Not enough parts): (${T2}) ${OP} (${T2})\\.$`).exec(w))) { pre = m[1]; A = m[2]; op = m[3]; B = m[4]; }
+    else if ((m = new RegExp(`^Cross out (\\d{1,2}\\/\\d{1,2})\\. Find (${T2}) ${OP} (${T2})\\.$`).exec(w))) { pre = 'x' + m[1]; A = m[2]; op = m[3]; B = m[4]; }
+    else if ((m = new RegExp(`^[A-Z][a-z]+ finds (${T2}) ${OP} (${T2})\\. Find the answer\\.$`).exec(w))) { A = m[1]; op = m[2]; B = m[3]; }
+    else if (!quick) {   // a 2-number story
+      const Q = new RegExp(`(?<![\\d\\/])(${T2})(?: (km|cm|m|kg|g|l|ml|in|cups?|bags?)\\b)?`, 'g'), qs = [...w.matchAll(Q)];
+      if (qs.length !== 2 || /\d/.test(w.replace(Q, ''))) return null;
+      if (/\b(share|equal|twice|double|per|groups?|rows?|how many)\b|\?.+\?/i.test(w)) return null;
+      const u1 = qs[0][2] || '', u2 = qs[1][2] || '';
+      if (u1 && u2 && u1.replace(/s$/, '') !== u2.replace(/s$/, '')) return null;
+      if (!u2 && !new RegExp(`^ of a ${u1.replace(/s$/, '')}\\b`).test(w.slice(qs[1].index + qs[1][0].length))) { if (u1) return null; }
+      const add = /\bThen\b[^.]*\bmore\b[^.]*\. Find how far\b|\bFind the total( length| distance| mass)?\.$|\b(in all|altogether|in total)\b/.test(w) && !/\b(cuts? off|uses|eats|pours out|drinks|gives away|left|taller|heavier|longer|shorter|difference)\b/.test(w);
+      const sub = /\b(cuts off|uses|eats|pours out|drinks|gives away)\b/.test(w) && /(Find how much is left\.|How long is the [a-z ]+ now\?( The [a-z ]+ is [a-z]* ?long\.)?)$/.test(w) && !/\b(Then|more|total|in all|altogether)\b/.test(w);
+      const cmp = /^(A|The) [a-z ]+ is .+\. Another [a-z ]+ is .+\. Find how much (taller|longer|heavier) the first [a-z ]+ is\.$|^[A-Z][a-z]+ has .+ and .+\. Find how much (heavier|longer|taller) the [a-z ]+ (are|is)\.$/.test(w);
+      if ([add, sub, cmp].filter(Boolean).length !== 1) return null;
+      if (cmp && /\bhas\b/.test(w) && !new RegExp(`^ of ([a-z]+) and .*how much [a-z]+ the \\1 (are|is)\\.$`).test(w.slice(qs[0].index + qs[0][0].length))) return null;   // the first thing is the heavier one asked about
+      A = qs[0][1]; B = qs[1][1]; op = add ? '+' : '−'; story = add ? 'add' : cmp ? 'compare' : 'sub'; unit = u1 || u2;
+      unit = { cups: 'cups', cup: 'cups', bags: 'bags', bag: 'bags', in: 'inches', m: 'meters', l: 'liters', ml: 'milliliters', g: 'grams' }[unit] || unit;
+    } else return null;
+    op = op === '-' ? '−' : op; const add = op === '+';
+    const a = amParse(A), b = amParse(B); if (!a || !b) return null;
+    const fs = [a, b];
+    if (!fs.some(f => f.w && f.n) || fs.some(f => f.n && (f.n >= f.d || f.d < 2 || !ASF_N[f.d]) || !f.w && !f.n)) return null;
+    const ds = [...new Set(fs.filter(f => f.n).map(f => f.d))], D = ds.reduce(asfLcm, 1);
+    if (ds.length > 1 && (!/^G[45]$/.test(G) || D > 24 || !ASF_N[D])) return null;
+    const k = fs.map(f => f.n ? D / f.d : 1), p = fs.map((f, i) => f.n * k[i]), val = f => f.w + f.n / (f.d || 1);
+    if (!add && val(a) - val(b) < 1e-9) return null;
+    // the said hint must fit
+    const brk = !add && p[0] < p[1];
+    if (/^Take away wholes|^Take away a whole/.test(pre) && (b.n || (pre === 'Take away a whole') !== (b.w === 1)) || /^Take away a fraction/.test(pre) && (b.w || brk) || /^Not enough parts/.test(pre) && !brk) return null;
+    if (/^x/.test(pre) && (b.w || pre.slice(1) !== amS(b))) return null;
+    const over = add && p[0] + p[1] >= D;
+    const Wall = add ? a.w + b.w : a.w;
+    if (Wall > 10 || a.w > 10 || D > 24) return null;
+    if (fs.some(f => f.n && D % f.d)) return null;
+    const pl = asfPl(D), nmF = f => asfNm(f.n, f.d), wp = f => f.n ? (f.w ? `${amWh(f.w)} and ${nmF(f)}` : nmF(f)) : amWh(f.w);
+    const lead = story === 'add' ? `Add: ${amS(a)} + ${amS(b)}. ` : story === 'sub' ? `Take away: ${amS(a)} − ${amS(b)}. ` : story === 'compare' ? `Find the difference: ${amS(a)} − ${amS(b)}. ` : '';
+    const unitT = unit ? ` in ${unit}` : '';
+    // the bar cells for one number: its parts shaded (fill index c)
+    const cellsOf = (n, c) => Array.from({ length: D }, (_, i) => i < n ? c : null);
+    const split = fs.some(f => f.n && f.d !== D), needSplit = fs.map((f, i) => !!f.n && k[i] > 1);
+    const rowOf = (i, dash) => ({ lab: amS(fs[i]), col: AM_COL[i], wh: Array.from({ length: fs[i].w }, () => ({ c: i })), bars: fs[i].n ? [{ step: k[i], dash, cells: cellsOf(p[i], i) }] : [] });
+    const splitT = fs.map((f, i) => needSplit[i] ? `Split each ${asfSg(f.d)} into ${k[i]} equal parts.` : '').filter((x, i, arr) => x && arr.indexOf(x) === i).join(' ');
+    let make, see;
+    if (add) {
+      const rows0 = [0, 1].map(i => rowOf(i, false)), rows1 = [0, 1].map(i => rowOf(i, true));
+      const sumP = p[0] + p[1], cells = Array.from({ length: 2 * D }, (_, i) => i < p[0] ? 0 : i < sumP ? 1 : null);
+      const togBars = ring => { const bs = [{ step: 1, cells: cells.slice(0, D), ring: ring && over }]; if (sumP > D) bs.push({ step: 1, cells: cells.slice(D) }); return bs; };
+      const tog = ring => [{ lab: '', wh: [...Array(a.w).fill(0), ...Array(b.w).fill(1)].map(c => ({ c })), bars: togBars(ring) }];
+      const s1 = { text: `${lead}Draw each number as wholes and parts: a square for each whole, and a bar in equal parts for the fraction. ${amS(a)} is ${wp(a)}. ${amS(b)} is ${wp(b)}.`, pic: () => amPic(rows0, D) };
+      see = [s1];
+      if (split) see.push({ text: `The parts are not the same size. Make the denominators the same: ${D}. ${splitT} Now all the parts are ${pl}.`, pic: () => amPic(rows1, D) });
+      const whT = a.w && b.w ? `Put the wholes together: ${a.w} + ${b.w}.` : `Keep the ${amWh(a.w || b.w)}.`;
+      const ptT = a.n && b.n ? `Put the shaded ${pl} together in one bar${sumP > D ? ', and go on in a new bar' : ''}.` : `Keep the ${pl}.`;
+      see.push({ text: `${whT} ${ptT}`, pic: () => amPic(tog(false), D) });
+      if (over) see.push({ text: `A full bar of ${pl} is 1 whole. Count it as 1 more whole.`, pic: () => amPic(tog(true), D) });
+      see.push({ text: `So count the wholes${over ? ', with the full bar as 1 more,' : ''} and the shaded ${pl}${over ? ' that are left' : ''}. Write the answer${unitT}.` });
+      if (quick) return { type: 'add-sub-mixed', kind: over ? 'add-exchange' : 'add', make: [], see: [{ text: `Draw ${amS(a)} and ${amS(b)} as wholes and parts${split ? ` in ${pl}` : ''}. Put the wholes together and the parts together.${over ? ` A full bar of ${pl} is 1 more whole.` : ''}`, pic: () => amPic(tog(over), D) }] };
+      const pieces = [...new Set(fs.filter(f => f.n).map(f => asfSg(f.d)))];
+      make = [{ text: `Make ${amS(a)} and ${amS(b)} with fraction circles: whole circles for the wholes, and ${cmdList(pieces)} pieces for the parts.`, pic: () => amCircles(fs) }];
+      if (split) make.push({ text: `Cover each ${cmdList(fs.filter((f, i) => needSplit[i]).map(f => asfSg(f.d)).filter((x, i, arr) => arr.indexOf(x) === i))} piece with ${asfSg(D)} pieces. Now all the pieces are the same size.` });
+      make.push({ text: `Put the whole circles in one pile and the pieces in another pile.${over ? ` The pieces fill a whole circle: exchange them for 1 whole circle.` : ''} Count each pile.` });
+      return { type: 'add-sub-mixed', kind: over ? 'add-exchange' : 'add', make, see };
+    }
+    // take away: one row for the first number
+    const A0 = rowOf(0, false), A1 = rowOf(0, true);
+    const A2 = brk ? { lab: A0.lab, col: RED, wh: A0.wh.map((q, i) => i === a.w - 1 ? { gone: true } : q), bars: [{ step: 1, cells: Array(D).fill(0) }].concat(A1.bars) } : A1;
+    // cross out the wholes from the end (not the broken one) and the parts from the end of the shading
+    const seq = []; A2.bars.forEach((bb, j) => bb.cells.forEach((c, i) => { if (c != null) seq.push([j, i]); }));
+    const xs = new Set(seq.slice(seq.length - p[1]).map(q => q.join(','))), live = A2.wh.map((q, i) => i).filter(i => !A2.wh[i].gone), xw = new Set(live.slice(live.length - b.w));
+    const A3 = { lab: amS(a), col: RED, wh: A2.wh.map((q, i) => xw.has(i) ? Object.assign({}, q, { x: true }) : q), bars: A2.bars.map((bb, j) => Object.assign({}, bb, { x: bb.cells.map((c, i) => i).filter(i => xs.has(j + ',' + i)) })) };
+    if (b.w > live.length) return null;
+    const s1 = { text: `${lead}Draw ${amS(a)} as wholes and parts: ${a.w ? `${a.w === 1 ? 'a square for the whole' : `${a.w} squares for the wholes`}` : ''}${a.w && a.n ? ', and ' : ''}${a.n ? `a bar in ${a.d} equal parts with ${a.n} shaded` : ''}.`, pic: () => amPic([A0], D) };
+    see = [s1];
+    if (split) {
+      const t2 = needSplit[0] ? `Split each ${asfSg(a.d)} into ${k[0]} equal parts. Now the bar is in ${pl}.` : '';
+      const t3 = needSplit[1] ? `In ${amS({ w: 0, n: b.n, d: b.d })}, split each ${asfSg(b.d)} into ${k[1]} equal parts too.` : '';
+      see.push({ text: `Make the denominators the same: ${D}. ${[t2, t3].filter(Boolean).join(' ')}`, pic: needSplit[0] ? () => amPic([A1], D) : null });
+    }
+    const bF = b.n ? amS({ w: 0, n: b.n, d: b.d }) : '';
+    if (brk) see.push({ text: `${p[0] ? `There are not enough shaded ${pl} to take away ${bF}.` : `There are no ${pl} to take ${bF} from.`} Break 1 whole into ${D} ${pl}: a new bar with all ${D} parts shaded.`, pic: () => amPic([A2], D) });
+    const xT = [b.w ? `cross out ${b.w === 1 ? '1 whole square' : `${b.w} whole squares`}` : '', b.n ? `${b.w ? '' : 'cross out '}${needSplit[1] ? `the ${pl} that make ${bF}` : asfNm(b.n, b.d)}` : ''].filter(Boolean).join(' and ');
+    see.push({ text: `Take away ${amS(b)}: ${xT}, from the end.`, pic: () => amPic([A3], D) });
+    see.push({ text: story === 'compare' ? `So count the wholes and the shaded ${pl} that are not crossed out. That is the difference. Write it${unitT}.` : `So count the wholes and the shaded ${pl} that are not crossed out. Write the answer${unitT}.` });
+    const kind = brk ? 'subtract-break' : 'subtract';
+    if (quick) return { type: 'add-sub-mixed', kind, make: [], see: [{ text: `Draw ${amS(a)} as wholes and parts${split ? ` in ${pl}` : ''}.${brk ? ` Break 1 whole into ${D} ${pl}.` : ''} Take away ${amS(b)}: ${xT}.`, pic: () => amPic([A3], D) }] };
+    make = [{ text: `Make ${amS(a)} with fraction circles: ${a.w ? `${a.w} whole circle${a.w === 1 ? '' : 's'}` : ''}${a.w && a.n ? ' and ' : ''}${a.n ? `${a.n} ${asfSg(a.d)} piece${a.n === 1 ? '' : 's'}` : ''}.`, pic: () => amCircles([a]) }];
+    if (needSplit[0]) make.push({ text: `Cover each ${asfSg(a.d)} piece with ${asfSg(D)} pieces.` });
+    if (brk) make.push({ text: `There are not enough pieces. Exchange 1 whole circle for ${D} ${asfSg(D)} pieces.` });
+    make.push({ text: `Take away ${b.w ? `${b.w} whole circle${b.w === 1 ? '' : 's'}` : ''}${b.w && b.n ? ' and ' : ''}${b.n ? (needSplit[1] ? `the ${asfSg(D)} pieces that cover ${bF}` : `${b.n} ${asfSg(b.d)} piece${b.n === 1 ? '' : 's'}`) : ''}. Count what is left.` });
+    return { type: 'add-sub-mixed', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- ratio-proportion: ratio, proportion, scale and recipes (G5)
+     Only the G5 ratio lessons (introduction-to-the-ratio-symbol, use-ratio-language, ratio-and-fractions, ratio-problems,
+     solve-ratio-problems-with-a-ratio-table, proportion-problems, recipes, scale-drawing, use-scale-factors, similar-shapes)
+     and "Ratio" Warm-up items in any G4-G5 lesson. The numbers come from the problem text only (the card's own pictures are
+     not read). Kinds: for-every ("For every 2 red beads there are 3 blue beads. There are 8 red beads. Find the blue beads.",
+     "Pens : pencils = 3 : 5. There are 12 pens.", "How many eggs for 10 cups of flour?"), share (a ratio and the total:
+     "Cows : sheep = 2 : 5. There are 35 animals. Find the cows."), unitary ("4 pens cost QR 2.68. Find the cost of 12 pens.",
+     "3 boxes hold 36 pencils."), recipe ("Soup for 4 people uses 2 onions and 600 mL water. Find the amounts for 8 people.",
+     "4 cakes use 50 g sugar. Sara has 200 g sugar. Find the greatest number of cakes"), scale-drawing ("Each square
+     represents 2 cm. A line is 10 cm. Find the squares."), scale-factor ("A rectangle is 5 cm by 3 cm. Enlarge it by scale
+     factor 4.", similar rectangles), ratio-fraction ("boys : girls = 4 : 5. Find the fraction that is girls.", "4/9 of the
+     fruit are apples. The rest are pears. Write apples : pears."), simplify ("12 squares and 6 circles. Divide both by 6.
+     For every squares, there are circles.") and write ("For every 4 red, there are 5 yellow. Write red : yellow.").
+     Left out: claims (says, True or False, Yes or No, Explain), Circle / Which, numbers only in the card's picture (Write the
+     ratio of red to blue, Complete the double number line, plans on a grid), unit changes (0.3 kg ... in grams), 1. 2. parts,
+     fraction scale factors, a ratio and a difference.
+     Make it: two-color counters in repeated groups (only the first group is drawn), a group of counters with a price card,
+     a row of counters over a paper strip folded into equal parts, recipe cards copied or split, squared paper, square tiles.
+     See it: a ratio table (given numbers in colored boxes, × k / ÷ k on gold arrows, the unknown a gold ?), a bar model of
+     equal boxes, the two rectangles with × k. The last step's picture keeps the ?; no step works out the answer. */
+  const RP_L = /^g5-(introduction-to-the-ratio-symbol|use-ratio-language|ratio-and-fractions|ratio-problems|solve-ratio-problems-with-a-ratio-table|proportion-problems|recipes|scale-drawing|use-scale-factors|similar-shapes)$/;
+  const RP_COLW = { red: RED, blue: BLUE, yellow: YEL, green: '#2E7D32', purple: '#6A1B9A', orange: '#EF6C00', white: '#fff', pink: '#E91E63' };
+  const rpGcd = (a, b) => b ? rpGcd(b, a % b) : a;
+  const rpSing = s => String(s).replace(/\bpeople$/, 'person').replace(/ies$/, 'y').replace(/(ch|sh|x|ss|o)es$/, '$1').replace(/(?<!s)s$/, '');
+  const rpKey = s => String(s).toLowerCase().replace(/^(?:the )?(?:number of |cups of )/, '').split(' ').map(rpSing).join(' ');
+  // a noun said again: "red beads" / "red beads", "6 cups of juice" / "Juice", "red counters" / "Red"
+  const rpSame = (g, x) => { const a = rpKey(g).split(' '), b = rpKey(x).split(' ');
+    if (a.join(' ') === b.join(' ')) return true;
+    const thing = /^(counter|cube|bead)$/; return (b.length === 1 && a.length === 2 && a[0] === b[0] && thing.test(a[1])) || (a.length === 1 && b.length === 2 && a[0] === b[0] && thing.test(b[1])); };
+  // counter colors for 2 nouns: their own color word when they have one, else red and blue
+  function rpCols(x, y) { const c = n => RP_COLW[String(n).toLowerCase().split(' ')[0]]; let a = c(x), b = c(y);
+    if (!a || !b || a === b || a === '#fff' || b === '#fff') { a = RED; b = BLUE; }
+    const nm = col => Object.keys(RP_COLW).find(k => RP_COLW[k] === col) || 'red';
+    return { a, b, na: nm(a), nb: nm(b) }; }
+  const rpNum = s => +String(s).replace(/,/g, '');
+  // "2 red counters for the cows", "3 yellow counters" (the thing is a color)
+  const rpCnt = (n, cn, noun) => `${n} ${cn} ${n === 1 ? 'counter' : 'counters'}${String(noun).toLowerCase() === cn ? '' : ` for the ${noun}`}`;
+  const rpCap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  // a ratio table: heads [{s, col}], rows of cells (a value: a colored box; '?': a gold ?; null: an empty box; ''+: plain);
+  // o.left / o.right: gold arrows [{r1, r2, lab}] beside the first / last column
+  function rpTable(heads, rows, o) {
+    o = o || {}; const n = heads.length, cw = Math.max(130, Math.min(190, 20 + 12 * Math.max(...heads.map(h => h.s.length)))), LM = o.left && o.left.length ? 120 : 24, RM = o.right && o.right.length ? 120 : 24;
+    const W = LM + n * cw + RM, hd = 50, rh = 70, y0 = 10, H = y0 + hd + rows.length * rh + 14; let s = defs;
+    heads.forEach((h, j) => { const x = LM + j * cw; s += `<rect x="${x}" y="${y0}" width="${cw}" height="${hd}" fill="#F1F4F8" stroke="${INK}" stroke-width="2.4"/>` + txt(x + cw / 2, y0 + hd / 2 + 1, h.s, { size: h.s.length > 12 ? 17 : 20, fill: h.col || INK }); });
+    rows.forEach((r, i) => { const y = y0 + hd + i * rh;
+      r.forEach((v, j) => { const x = LM + j * cw, cx = x + cw / 2, cy = y + rh / 2;
+        s += `<rect x="${x}" y="${y}" width="${cw}" height="${rh}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+        if (v === '?') s += txt(cx, cy + 1, '?', { size: 34, w: 800, fill: GOLD });
+        else if (v === null) s += `<rect x="${cx - 40}" y="${cy - 22}" width="80" height="44" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+        else if (v && typeof v === 'object') s += txt(cx, cy + 1, v.s, { size: 26, w: 600, fill: '#5F6B7A' });
+        else s += box(cx, cy, v, heads[j].col || RED, String(v).length > 6 ? 20 : 26); }); });
+    const arc = (side, a) => { const ya = y0 + hd + a.r1 * rh + rh / 2, yb = y0 + hd + a.r2 * rh + rh / 2, d = Math.abs(a.r2 - a.r1), bow = 34 + d * 14;
+      const x = side < 0 ? LM - 6 : LM + n * cw + 6, cx = x + side * bow;
+      return `<path d="M${x} ${ya + 8}Q${cx} ${(ya + yb) / 2} ${x} ${yb - 8}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(x + side * (bow / 2 + 14), (ya + yb) / 2, a.lab, { size: 21, fill: '#6E4300', anchor: side < 0 ? 'end' : 'start' }); };
+    (o.left || []).forEach(a => { s += arc(-1, a); }); (o.right || []).forEach(a => { s += arc(1, a); });
+    return svg(W, H, s);
+  }
+  // groups of counters: k rings, the first f filled with a counters (color ca) and b counters (color cb); a key on top
+  function rpGroups(a, b, ca, cb, la, lb, k, f) {
+    const r = 11, g = 26, per = Math.max(a, b), gw = Math.max(80, per * g + 22), gh = 2 * g + 24, cols = Math.min(k, 4), rows = Math.ceil(k / cols);
+    const bx = 60 + la.length * 11 + 70, W = Math.max(30 + cols * (gw + 18), bx + 60 + lb.length * 11 + 20), H = 70 + rows * (gh + 18) + 6;
+    let s = box(40, 30, a, ca === YEL ? INK : ca, 22) + txt(70, 31, la, { anchor: 'start', size: 19, w: 500 }) + box(bx, 30, b, cb === YEL ? INK : cb, 22) + txt(bx + 30, 31, lb, { anchor: 'start', size: 19, w: 500 });
+    for (let i = 0; i < k; i++) { const x = 20 + (i % cols) * (gw + 18), y = 64 + Math.floor(i / cols) * (gh + 18), on = i < f;
+      s += `<rect x="${x}" y="${y}" width="${gw}" height="${gh}" rx="18" fill="none" stroke="${on ? GOLD : MUTE}" stroke-width="${on ? 3.5 : 2.5}" ${on ? '' : 'stroke-dasharray="7 5"'}/>`;
+      if (on) { for (let j = 0; j < a; j++) s += DOT(x + 22 + j * g, y + 22, r, ca); for (let j = 0; j < b; j++) s += DOT(x + 22 + j * g, y + 22 + g + 2, r, cb); } }
+    return svg(W, H, s);
+  }
+  // a bar model: rows [{lab, n, col, ask}] of equal boxes; o.total: a brace at the right over all the rows
+  function rpBars(rows, o) {
+    o = o || {}; const LW = 30 + Math.max(...rows.map(r => r.lab.length)) * 12, bw = Math.min(64, Math.floor(420 / Math.max(...rows.map(r => r.n)))), bh = 52, gap = 18, y0 = 14;
+    const maxN = Math.max(...rows.map(r => r.n)), xr = LW + maxN * bw, W = xr + (o.total != null ? 130 : 80), H = y0 + rows.length * (bh + gap) + 6; let s = '';
+    rows.forEach((r, i) => { const y = y0 + i * (bh + gap);
+      s += txt(LW - 12, y + bh / 2 + 1, r.lab, { anchor: 'end', size: 20, fill: r.col === YEL ? '#8E6A00' : r.col });
+      for (let j = 0; j < r.n; j++) s += `<rect x="${LW + j * bw}" y="${y}" width="${bw}" height="${bh}" fill="${r.col === RED ? '#FDECEC' : r.col === BLUE ? '#E8F0FB' : r.col === YEL ? '#FFF6D6' : '#EEF6EE'}" stroke="${INK}" stroke-width="2.4"/>`;
+      if (r.ask) s += txt(LW + r.n * bw + 26, y + bh / 2 + 1, '?', { size: 32, w: 800, fill: GOLD }); });
+    if (o.total != null) { const yA = y0, yB = y0 + rows.length * (bh + gap) - gap, x = xr + (rows.some(r => r.ask) ? 52 : 14);
+      s += `<path d="M${x} ${yA}H${x + 12}V${yB}H${x}" fill="none" stroke="${INK}" stroke-width="2.5"/>` + box(x + 54, (yA + yB) / 2, o.total, INK, 22); }
+    return svg(W, H, s);
+  }
+  // one bar in colored parts: segs [{n, col, lab}] (lab under the part); o.white: n more white boxes
+  function rpBar1(segs, o) {
+    o = o || {}; const tot = segs.reduce((p, q) => p + q.n, 0) + (o.white || 0), bw = Math.min(70, Math.floor(560 / tot)), x0 = 20, y = 20, bh = 60, W = x0 * 2 + tot * bw; let s = '', x = x0;
+    const fill = c => c === RED ? '#F5B7B7' : c === BLUE ? '#A9C8F0' : c === YEL ? '#FBE38E' : c === '#2E7D32' ? '#A5D6A7' : c === '#6A1B9A' ? '#D1B3E6' : c === '#EF6C00' ? '#FFCC99' : '#fff';
+    segs.concat(o.white ? [{ n: o.white, col: '#fff', lab: o.wlab || '' }] : []).forEach(g => {
+      for (let j = 0; j < g.n; j++) s += `<rect x="${x + j * bw}" y="${y}" width="${bw}" height="${bh}" fill="${fill(g.col)}" stroke="${INK}" stroke-width="2.4"/>`;
+      if (g.lab) s += `<path d="M${x + 3} ${y + bh + 10}V${y + bh + 18}H${x + g.n * bw - 3}V${y + bh + 10}" fill="none" stroke="${MUTE}" stroke-width="2"/>` + txt(x + g.n * bw / 2, y + bh + 38, g.lab, { size: 19, fill: g.col === '#fff' ? '#5F6B7A' : g.col === YEL ? '#8E6A00' : g.col });
+      x += g.n * bw; });
+    s += `<rect x="${x0}" y="${y}" width="${tot * bw}" height="${bh}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    return svg(Math.max(W, 260), y + bh + 56, s);
+  }
+  // rectangle A (a by b, labeled) and rectangle B k times as big (sides la2 / lb2), with a gold × k arrow
+  function rpRects(a, b, k, lab, o) {
+    o = o || {}; const big = Math.max(a, b) * k, sc = Math.min(300 / Math.max(a, b) / k, 26), wA = a * sc, hA = b * sc, wB = a * k * sc, hB = b * k * sc;
+    const x1 = 80, top = 40, x2 = x1 + Math.max(wA, 60) + 150, W = x2 + wB + 90, H = top + Math.max(hA, hB) + 56; let s = defs;
+    s += txt(x1 + wA / 2, top - 18, o.na || 'A', { size: 22 }) + txt(x2 + wB / 2, top - 18, o.nb || 'B', { size: 22 });
+    s += `<rect x="${x1}" y="${top}" width="${wA}" height="${hA}" fill="#FDECEC" stroke="${INK}" stroke-width="3"/>` + `<rect x="${x2}" y="${top}" width="${wB}" height="${hB}" fill="#E8F0FB" stroke="${INK}" stroke-width="3"/>`;
+    const L = (x, y, v, anchor) => v === '?' ? txt(x, y, '?', { size: 26, w: 800, fill: GOLD, anchor }) : txt(x, y, v, { size: 19, fill: '#333', anchor });
+    s += L(x1 + wA / 2, top + hA + 20, lab[0]) + L(x1 - 8, top + hA / 2, lab[1], 'end') + L(x2 + wB / 2, top + hB + 22, lab[2]) + L(x2 + wB + 10, top + hB / 2, lab[3], 'start');
+    const ay = top + hA / 2, ax = x1 + Math.max(wA, 60) + 30; s += arrow(ax, ay, x2 - 20, ay) + txt((ax + x2) / 2, ay - 22, o.k || `× ${k}`, { size: 22, fill: '#6E4300' });
+    void big; return svg(W, H, s);
+  }
+  // a strip of squared paper: the first f squares labeled with the length each one stands for, then a fading end
+  function rpStrip(S, u, f, n) {
+    const q = 62, x0 = 20, y = 30, W = x0 * 2 + n * q + 40; let s = '';
+    for (let i = 0; i < n; i++) { s += `<rect x="${x0 + i * q}" y="${y}" width="${q}" height="${q}" fill="${i < f ? '#FFF3C4' : '#fff'}" stroke="${i < f ? INK : MUTE}" stroke-width="2.4" ${i < f ? '' : 'stroke-dasharray="6 4"'}/>`;
+      if (i < f) s += txt(x0 + i * q + q / 2, y + q / 2 + 1, `${S} ${u}`, { size: 17, fill: '#6E4300' }); }
+    s += txt(x0 + n * q + 20, y + q / 2, '…', { size: 26, fill: MUTE });
+    return svg(W, y + q + 20, s);
+  }
+  // counters for A things with a paper strip under them; o.folds: the strip folded into that many equal parts; o.card: a price card
+  function rpStripRow(A, lab, o) {
+    o = o || {}; const g = 40, x0 = 30, y = 30, sw = A * g, lw = 16 + lab.length * 11, W = Math.max(320, x0 + sw + 20 + Math.max(lw, o.card ? 150 : 0)); let s = '';
+    for (let i = 0; i < A; i++) s += DOT(x0 + g / 2 + i * g, y, 14, RED);
+    s += txt(x0 + sw + 16, y + 1, lab, { anchor: 'start', size: 19, w: 500 });
+    if (o.card) s += `<rect x="${x0 + sw + 16}" y="${y + 26}" width="120" height="44" rx="6" fill="#FFF8E1" stroke="#B08900" stroke-width="2.6"/>` + txt(x0 + sw + 76, y + 49, o.card, { size: 20 });
+    if (o.strip) { const sy = y + 26; s += `<rect x="${x0}" y="${sy}" width="${sw}" height="40" fill="#FFF3C4" stroke="${INK}" stroke-width="2.4"/>` + txt(x0 + sw + 16, sy + 21, o.strip, { anchor: 'start', size: 20, fill: '#6E4300' });
+      for (let k = 1; k < (o.folds || 1); k++) { const xx = x0 + sw * k / o.folds; s += `<line x1="${xx}" x2="${xx}" y1="${sy - 6}" y2="${sy + 46}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="6 4"/>`; } }
+    return svg(W, y + (o.strip || o.card ? 90 : 34), s);
+  }
+  // recipe cards in a row
+  function rpCards(list, copies) {
+    const cw = 150, ch = 58, gx = 16, n = list.length, k = copies || 1, W = 20 + n * (cw + gx) + 10, H = 20 + k * (ch + 12) + 10; let s = '';
+    for (let c = 0; c < k; c++) list.forEach((it, i) => { const x = 20 + i * (cw + gx), y = 20 + c * (ch + 12);
+      s += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="8" fill="${i ? '#FFF8E1' : '#E8F0FB'}" stroke="${i ? '#B08900' : BLUE}" stroke-width="2.6"/>` + txt(x + cw / 2, y + ch / 2 + 1, it, { size: it.length > 11 ? 16 : 19 }); });
+    return svg(W, H, s);
+  }
+  // the way from A to B: × k, ÷ k, or through g (÷ then ×)
+  function rpPlan(A, B) {
+    if (!(A > 0 && B > 0) || A === B) return null; const g = rpGcd(A, B);
+    if (g === A) return { steps: [{ op: '×', k: B / A, to: B }], rows: [A, B] };
+    if (g === B) return { steps: [{ op: '÷', k: A / B, to: B }], rows: [A, B] };
+    return { steps: [{ op: '÷', k: A / g, to: g }, { op: '×', k: B / g, to: B }], rows: [A, g, B] };
+  }
+  T.push({ id: 'ratio-proportion', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!/^G[45]$/.test(G)) return null;
+    const raw = String(t || '');
+    const warmRatio = quick && /^Ratio(?=[A-Z])/.test(raw.replace(/^[^\w]*/, ''));
+    if (!RP_L.test(L) && !warmRatio) return null;
+    let w = (ctx.el ? asfWords(ctx.el) : raw) || raw;
+    w = w.replace(/^[^\w★]*/, '').replace(/^Ratio(?=[A-Z])/, '').replace(/^[^\w]*★*\s*/, '').replace(/\s+([.,?!])(?=\s|$)/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/True|False|\bYes\b|\bNo\b|says|Explain|because|Circle|Which|which|\bRing\b|Match|Choose|Draw it|on the grid|Complete the (?:double number line|ratio table)|Look at|Count the|picture|(?:^|\s)1\. [A-Z].*\s2\. [A-Z]|[a-d]\)|cheaper|Shop|right\?|notice/.test(w)) return null;
+    const ret = (kind, make, see) => { const all = make.concat(see); if (all.some(x => /undefined|NaN/.test(x.text))) return null;
+      return quick ? { type: 'ratio-proportion', kind, make: [], see: [see[0]] } : { type: 'ratio-proportion', kind, make, see }; };
+    const N = String.raw`(\d{1,3}(?:,\d{3})*(?:\.\d+)?)`, NN = String.raw`([A-Za-z]+(?: [a-z]+){0,3}?)`;
+    const TAIL = String.raw`(?: [A-Za-z]+){0,3}$`;
+    let m;
+
+    /* ---- for-every and share: a ratio of 2 things, then a count of one of them (or the total) */
+    let R = null;
+    if ((m = new RegExp(`^(?:In a class, )?[Ff]or every (\\d+) ${NN},? there (?:are|is) (\\d+) ${NN}\\. `).exec(w))) R = { a: +m[1], x: m[2], b: +m[3], y: m[4], len: m[0].length, sym: false };
+    else if ((m = new RegExp(`^A recipe uses (\\d+) ${NN} for every (\\d+) ${NN}\\. `).exec(w))) R = { a: +m[1], x: m[2], b: +m[3], y: m[4], len: m[0].length, sym: false };
+    else if ((m = new RegExp(`^(\\d+) ${NN} for every (\\d+) ${NN}\\. `).exec(w))) R = { a: +m[1], x: m[2], b: +m[3], y: m[4], len: m[0].length, sym: false };
+    else if ((m = /^([A-Za-z]+) : ([a-z]+) = (\d+) : (\d+)\. /.exec(w))) R = { x: m[1], y: m[2], a: +m[3], b: +m[4], len: m[0].length, sym: true };
+    if (R && !/\d+ (?:more|fewer|less)\b/.test(w) && !/Write|fraction|parts|sentence/.test(w)) {
+      const rest = w.slice(R.len), X = R.x.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase()), Y = R.y;
+      if (R.a < 1 || R.b < 1 || R.a > 12 || R.b > 12 || R.x.toLowerCase() === R.y.toLowerCase()) return null;
+      let C = null, gN = null, aN = null, tot = null;
+      if ((m = new RegExp(`^There (?:are|is) (\\d+) ${NN}(?: in all| altogether)?\\. (?:Find the (?:number of )?${NN}\\.|How many ${NN}\\?)${TAIL}`).exec(rest))) { C = +m[1]; gN = m[2]; aN = m[3] || m[4]; if (/in all|altogether/.test(m[0].slice(0, 60))) tot = true; }
+      else if ((m = new RegExp(`^How (?:many|much) ${NN} for (\\d+) ${NN}\\?${TAIL}`).exec(rest))) { aN = m[1]; C = +m[2]; gN = m[3]; }
+      else if ((m = new RegExp(`^(\\d+) ${NN}: how many ${NN}\\?$`).exec(rest))) { C = +m[1]; gN = m[2]; aN = m[3]; }
+      if (C == null) return null;
+      const gx = rpSame(gN, X), gy = rpSame(gN, Y), axx = rpSame(aN, X) || rpKey(aN) === rpKey(X).split(' ')[0], ayy = rpSame(aN, Y) || rpKey(aN) === rpKey(Y).split(' ')[0];
+      const cols = rpCols(X, Y);
+      if (!gx && !gy && R.sym && (axx !== ayy)) {   // share: the count is the total ("35 animals", "24 counters in all")
+        const s = R.a + R.b; if (C % s || C / s < 2) return null;
+        const ai = axx ? 0 : 1, nm = [X, Y], r = [R.a, R.b], an = nm[ai];
+        const pb = ask => rpBars([{ lab: X, n: R.a, col: cols.a, ask: ask && ai === 0 }, { lab: Y, n: R.b, col: cols.b, ask: ask && ai === 1 }], { total: ask === null ? null : C });
+        return ret('share', [
+          { text: `Make 1 group: ${rpCnt(R.a, cols.na, X)} and ${rpCnt(R.b, cols.nb, Y)}.`, pic: () => rpGroups(R.a, R.b, cols.a, cols.b, X, Y, 1, 1) },
+          { text: `Make more groups the same until there are ${C} counters in all.` }, { text: `Count the ${cols[ai ? 'nb' : 'na']} counters.` }],
+          [{ text: `Draw a bar model: ${R.a} ${R.a === 1 ? 'box' : 'boxes'} for the ${X} and ${R.b} ${R.b === 1 ? 'box' : 'boxes'} for the ${Y}. All the boxes are the same size.`, pic: () => pb(null) },
+            { text: `There are ${R.a} + ${R.b} = ${s} boxes. Together they are ${C}. Find 1 box: ${C} ÷ ${s}.`, pic: () => pb(false) },
+            { text: `So the ${aN} ${r[ai] === 1 ? 'are 1 box' : `are ${r[ai]} boxes`}. Write the ${aN}.`, pic: () => pb(true) }]);
+      }
+      if (gx === gy || axx === ayy || gx !== ayy || tot) return null;
+      const gi = gx ? 0 : 1, ai = 1 - gi, r = [R.a, R.b], nm0 = [X, Y], cl = [cols.a, cols.b];
+      const nm = nm0.map((x, i) => r[i] !== 1 ? x : [gN, aN].find(z => rpSame(z, x) && z.split(' ').length >= x.split(' ').length && z !== x) || x);   // 1 teacher: "teachers" in the table
+      if (C % r[gi]) return null; const k = C / r[gi]; if (k < 2 || k > 12) return null;
+      const kSay = r[ai] !== 1, head = [{ s: X, col: cl[0] === YEL ? '#8E6A00' : cl[0] }, { s: Y, col: cl[1] === YEL ? '#8E6A00' : cl[1] }];
+      const row2 = q => { const v = [null, null]; v[gi] = C; v[ai] = q ? '?' : null; return v; };
+      const arr = (both, lab) => { const a = { r1: 0, r2: 1, lab }; return gi === 0 ? { left: [a], right: both ? [a] : [] } : { right: [a], left: both ? [a] : [] }; };
+      const kl = kSay ? `× ${k}` : '× ?';
+      const quickT = `Draw a ratio table: ${R.a} ${nm0[0]} and ${R.b} ${nm0[1]}. Put ${C} under the ${nm[gi]}. ${kSay ? `${C} is ${k} groups of ${r[gi]}: × ${k}.` : `How many groups of ${r[gi]} make ${C}?`} Do the same to the ${nm[ai]}.`;
+      const see = [
+        { text: `Draw a ratio table. Write ${nm[0]} and ${nm[1]} at the top. Write 1 group under them: ${R.a} and ${R.b}.`, pic: () => rpTable(head, [[R.a, R.b]]) },
+        { text: kSay ? `Write ${C} under the ${nm[gi]}. ${C} ÷ ${r[gi]} = ${k}, so it is ${k} groups. Write × ${k} on the arrow.` : `Write ${C} under the ${nm[gi]}. How many groups of ${r[gi]} make ${C}? Write × ? on the arrow.`, pic: () => rpTable(head, [[R.a, R.b], row2(false)], arr(false, kl)) },
+        { text: kSay ? `So multiply the ${nm[ai]} by ${k} too. Write the ${aN}.` : `So each group has 1 ${nm0[ai]}. Find ${C} ÷ ${r[gi]}. Write the ${aN}.`, pic: () => rpTable(head, [[R.a, R.b], row2(true)], arr(true, kl)) }];
+      if (quick) see[0] = { text: quickT, pic: () => rpTable(head, [[R.a, R.b], row2(true)], arr(true, kl)) };
+      return ret('for-every', [
+        { text: `Make 1 group: ${rpCnt(R.a, cols.na, nm0[0])} and ${rpCnt(R.b, cols.nb, nm0[1])}.`, pic: () => rpGroups(R.a, R.b, cols.a, cols.b, nm0[0], nm0[1], 1, 1) },
+        { text: `Make more groups the same until there are ${C} ${[cols.na, cols.nb][gi]} counters.` },
+        { text: `Count the ${[cols.na, cols.nb][ai]} counters in all the groups.` }], see);
+    }
+
+    /* ---- unitary: "4 pens cost QR 2.68. Find the cost of 12 pens. QR", "3 boxes hold 36 pencils. Find the pencils in 7 boxes." */
+    if (/^g5-(proportion-problems|recipes)$/.test(L) && (m = new RegExp(`^(\\d+) ([a-z]+(?: [a-z]+)?) (costs?|holds?|has|have|needs?) (QR )?${N}(?: ([a-z]+))?\\. (?:Find the (cost|[a-z]+) (?:of|in|for) (\\d+) ([a-z]+(?: [a-z]+)?)\\.|How many ([a-z]+) (?:in|for) (\\d+) ([a-z]+(?: [a-z]+)?)\\?)(?: (QR|[a-z]+))?$`).exec(w))) {
+      const A = +m[1], X = m[2], verb = m[3], qr = !!m[4], Ps = m[5], P = rpNum(Ps), vN = m[6] || '', ask = m[7] || m[10], B = +(m[8] || m[11]), X2 = m[9] || m[12], tl = m[13] || '';
+      if (!rpSame(X2, X) && rpKey(X).split(' ').pop() !== rpKey(X2)) return null;
+      if (qr !== /^cost/.test(verb) || (qr && ask !== 'cost') || (!qr && (!vN || !rpSame(ask, vN)))) return null;
+      if (tl && !(qr ? tl === 'QR' : rpSame(tl, vN))) return null;
+      if (!(P > 0) || P === 1 || A > 12 || B > 20) return null;
+      const pl = rpPlan(A, B); if (!pl) return null;
+      const Pd = qr ? `QR ${Ps}` : `${Ps} ${vN}`, vH = qr ? 'cost (QR)' : vN, head = [{ s: A === 1 && B !== 1 ? X2 : X, col: RED }, { s: vH, col: BLUE }];
+      const rows = q => pl.rows.map((n, i) => i ? [n, q && i === pl.rows.length - 1 ? '?' : q ? '?' : null] : [A, Ps]);
+      const labs = pl.steps.map(s => ({ r1: pl.steps.indexOf(s), r2: pl.steps.indexOf(s) + 1, lab: `${s.op} ${s.k}` }));
+      const ops = pl.steps.map(s => `${s.op} ${s.k}`).join(', then ');
+      const Xs = A === 1 ? X : B === 1 ? X2 : rpSing(X), Xp = A !== 1 ? X : B !== 1 ? X2 : X + 's', thing = n => n === 1 ? Xs : Xp;
+      const see = [{ text: `Draw a ratio table: ${thing(2)} and ${qr ? 'the cost' : vN}. Write the first row: ${A} ${thing(A)}, ${Pd}.`, pic: () => rpTable(head, [[A, Ps]]) }];
+      pl.steps.forEach((s, i) => { const from = pl.rows[i];
+        see.push({ text: `${i ? 'Then go' : 'Go'} from ${from} ${thing(from)} to ${s.to} ${thing(s.to)}: ${from} ${s.op} ${s.k} = ${s.to}. Write ${s.op} ${s.k} on the arrow.`, pic: () => rpTable(head, rows(false).slice(0, i + 2).map((r, j) => j ? [r[0], null] : r), { left: labs.slice(0, i + 1) }) }); });
+      see.push({ text: `So do the same to the ${qr ? 'cost' : vN}: ${ops}. Write the ${qr ? 'cost' : vN}.`, pic: () => rpTable(head, rows(true), { left: labs, right: labs }) });
+      if (quick) see[0] = { text: `Draw a ratio table: ${A} ${thing(A)}, ${Pd}. Go to ${B} ${thing(B)}: ${ops}. Do the same to the ${qr ? 'cost' : vN}.`, pic: () => rpTable(head, rows(true), { left: labs, right: labs }) };
+      const s0 = pl.steps[0], make = s0.op === '×' && pl.steps.length === 1
+        ? [{ text: `Use counters for the ${thing(2)}. Make ${A === 1 ? '1 counter' : `a group of ${A}`}. Put a card with ${Pd} by it.`, pic: () => rpStripRow(A, `${A} ${thing(A)}`, { card: Pd }) },
+          { text: `Make more ${A === 1 ? 'counters' : `groups of ${A}`}, each with a card, until there are ${B} counters.` }, { text: `Count the cards: each card is ${Pd}.` }]
+        : [{ text: `Put ${A} counters in a row for the ${A} ${thing(A)}. Put a paper strip under them for ${Pd}.`, pic: () => rpStripRow(A, `${A} ${thing(A)}`, { strip: Pd }) },
+          { text: `Fold the strip into ${s0.k} equal parts. Each part goes with ${s0.to} ${thing(s0.to)}.`, pic: () => rpStripRow(A, `${A} ${thing(A)}`, { strip: Pd, folds: s0.k }) }]
+          .concat(pl.steps[1] ? [{ text: `Take ${pl.steps[1].k} parts for ${B} ${thing(B)}.` }] : []);
+      return ret('unitary', make, see);
+    }
+
+    /* ---- recipes */
+    if (L === 'g5-recipes') {
+      const ING = String.raw`(\d{1,3}(?:,\d{3})*) ?(g|mL|kg|L)? ([a-z]+(?: [a-z]+)?)`;
+      // "4 carrots feed 2 people. Find the carrots for 1 person. Then for 6 people."
+      if ((m = /^(\d+) ([a-z]+) feeds? (\d+) people\. Find the ([a-z]+) for 1 person\. Then for (\d+) people\.$/.exec(w))) {
+        const n = +m[1], it = m[2], A = +m[3], B = +m[5]; if (m[4] !== it || A < 2 || B < 2 || n % A) return null;
+        const head = [{ s: 'people', col: RED }, { s: it, col: BLUE }], arr = [{ r1: 0, r2: 1, lab: `÷ ${A}` }, { r1: 1, r2: 2, lab: `× ${B}` }];
+        return ret('recipe', [{ text: `Put out a card for ${A} people and a card for ${n} ${it}.`, pic: () => rpCards([`${A} people`, `${n} ${it}`]) }, { text: `Split the ${it} card into ${A} equal parts: 1 part for each person.` }, { text: `Then take ${B} parts for ${B} people.` }],
+          [{ text: `Draw a ratio table: people and ${it}. Write ${A} people, ${n} ${it}.`, pic: () => rpTable(head, [[A, n]]) },
+            { text: `Go from ${A} people to 1 person: ${A} ÷ ${A} = 1. Write ÷ ${A} on the arrow.`, pic: () => rpTable(head, [[A, n], [1, null]], { left: arr.slice(0, 1) }) },
+            { text: `Then go from 1 person to ${B} people: 1 × ${B} = ${B}. Write × ${B} on the arrow.`, pic: () => rpTable(head, [[A, n], [1, null], [B, null]], { left: arr }) },
+            { text: `So do the same to the ${it}: ÷ ${A}, then × ${B}. Write the ${it} for 1 person, then for ${B} people.`, pic: () => rpTable(head, [[A, n], [1, '?'], [B, '?']], { left: arr, right: arr }) }]);
+      }
+      // "4 cakes use 50 g sugar. Sara has 200 g sugar. Find the greatest number of cakes she can make. cakes"
+      if ((m = /^(\d+) ([a-z]+) uses? (\d+) g ([a-z]+(?: [a-z]+)?)\. [A-Z][a-z]+ has (\d+) g(?: ([a-z]+(?: [a-z]+)?))?\. Find the greatest number of ([a-z]+)(?: [a-z]+ can make)?\.(?: [a-z]+)?$/.exec(w))) {
+        const A = +m[1], X = m[2], g1 = +m[3], it = m[4], g2 = +m[5]; if ((m[6] && m[6] !== it) || m[7] !== X || A < 2 || g2 % g1 || g2 / g1 < 2 || g2 / g1 > 12) return null;
+        const k = g2 / g1, head = [{ s: X, col: RED }, { s: `${it} (g)`, col: BLUE }], arr = [{ r1: 0, r2: 1, lab: `× ${k}` }];
+        return ret('recipe', [{ text: `Put out a card for ${A} ${X} and a card for ${g1} g ${it}.`, pic: () => rpCards([`${A} ${X}`, `${g1} g ${it}`]) }, { text: `Make more copies of the ${g1} g card until they make ${g2} g. Make a ${A} ${X} card for each one.` }, { text: `Count the ${X} on the cards.` }],
+          [{ text: `Draw a ratio table: ${X} and ${it}. Write ${A} ${X}, ${g1} g.`, pic: () => rpTable(head, [[A, g1]]) },
+            { text: `Write ${g2} g under the ${it}. ${g2} ÷ ${g1} = ${k}. Write × ${k} on the arrow.`, pic: () => rpTable(head, [[A, g1], [null, g2]], { right: arr }) },
+            { text: `So multiply the ${X} by ${k} too. Write the greatest number of ${X}.`, pic: () => rpTable(head, [[A, g1], ['?', g2]], { left: arr, right: arr }) }]);
+      }
+      // "Soup for 4 people uses 2 onions and 600 mL water. Find the amounts for 8 people."
+      if ((m = new RegExp(`^(?:([A-Z][a-z]+(?: [a-z]+)?) )?for (\\d+)(?: (people|cups))? uses? ${ING}(?:,? and ${ING})?\\. Find the (amounts|[a-z]+) for (\\d+)(?: (people|cups|[a-z]+))?\\.((?: ?(?:\\d+ ?)?(?:g|mL|kg|L|[a-z]+))*)$`).exec(w))) {
+        const dish = (m[1] || '').toLowerCase(), A = +m[2], u1 = m[3] || '', what = m[10], B = +m[11], u2 = m[12] || '';
+        const ings = [[m[4], m[5], m[6]], [m[7], m[8], m[9]]].filter(x => x[0]).map(x => ({ v: x[0], u: x[1] || '', it: x[2] }));
+        const unit = u1 || u2; if (!unit || (u1 && u2 && u1 !== u2) || (!u1 && !(dish === u2 || rpSing(dish) === rpSing(u2)))) return null;
+        if (/\d/.test(m[13] || '')) return null;
+        let use = ings; if (what !== 'amounts') { use = ings.filter(x => x.it === what); if (use.length !== 1) return null; } else if (ings.length < 2) return null;
+        const pl = rpPlan(A, B); if (!pl || A > 24 || B > 24) return null;
+        // the card's own table with no × or ÷ on it: the step may be a blank to fill, so it is not said
+        const cardT = ctx.el && ctx.el.querySelectorAll ? [...ctx.el.querySelectorAll('svg text')].filter(x => !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer'))).map(x => x.textContent).join(' ') : '';
+        const hide = new RegExp(`\\b${unit}\\b`).test(cardT) && !/[×÷]/.test(cardT);
+        if (hide && (pl.steps.length > 1 || quick)) return null;
+        const head = [{ s: unit, col: RED }].concat(use.map(x => ({ s: x.u ? `${x.it} (${x.u})` : x.it, col: BLUE })));
+        const labs = pl.steps.map((s, i) => ({ r1: i, r2: i + 1, lab: hide ? '?' : `${s.op} ${s.k}` })), r0 = [A].concat(use.map(x => x.v));
+        const rows = q => pl.rows.map((n, i) => i ? [n].concat(use.map(() => q ? '?' : null)) : r0);
+        const lst = use.map(x => `${x.v}${x.u ? ` ${x.u}` : ''} ${x.it}`), ops = pl.steps.map(s => `${s.op} ${s.k}`).join(', then ');
+        const see = [{ text: `Draw a ratio table: ${cmdList([unit].concat(use.map(x => x.it)))}. Write the recipe for ${A} ${unit} in the first row: ${cmdList(lst)}.`, pic: () => rpTable(head, [r0]) }];
+        pl.steps.forEach((s, i) => { const from = pl.rows[i]; see.push({ text: hide ? `Go from ${from} ${unit} to ${s.to} ${unit}. Is it × or ÷, and by what number? Write it on the arrow.` : `${i ? 'Then go' : 'Go'} from ${from} ${unit} to ${s.to} ${unit}: ${from} ${s.op} ${s.k} = ${s.to}. Write ${s.op} ${s.k} on the arrow.`, pic: () => rpTable(head, rows(false).slice(0, i + 2), { left: labs.slice(0, i + 1) }) }); });
+        see.push({ text: `So do the same to ${use.length > 1 ? 'every ingredient' : `the ${use[0].it}`}${hide ? '' : `: ${ops}`}. Write the ${use.length > 1 ? 'amounts' : use[0].it} for ${B} ${unit}.`, pic: () => rpTable(head, rows(true), { left: labs }) });
+        if (quick) see[0] = { text: `Draw a ratio table: ${A} ${unit}, ${cmdList(lst)}. Go to ${B} ${unit}: ${ops}. Do the same to ${use.length > 1 ? 'every ingredient' : `the ${use[0].it}`}.`, pic: () => rpTable(head, rows(true), { left: labs }) };
+        const s0 = pl.steps[0], cards = [`${A} ${unit}`].concat(lst);
+        const make = [{ text: `Lay out a card for each part of the recipe for ${A} ${unit}: ${cmdList(lst)}.`, pic: () => rpCards(cards) }];
+        if (hide) make.push({ text: s0.op === '×' ? `How many lots of ${A} ${unit} make ${B} ${unit}? Make that many copies of every card.` : `How many lots of ${B} ${unit} make ${A} ${unit}? Split every card into that many equal parts. Keep 1 part.` });
+        else if (s0.op === '×' && pl.steps.length === 1) make.push({ text: `${B} ${unit} is ${s0.k} times ${A} ${unit}. Make ${s0.k} copies of every card.`, pic: () => rpCards(cards, Math.min(s0.k, 4)) }, { text: 'Add up the copies of each card.' });
+        else { make.push({ text: `Split every card into ${s0.k} equal parts. 1 part is for ${s0.to} ${unit}.` }); if (pl.steps[1]) make.push({ text: `Take ${pl.steps[1].k} of those parts of every card for ${B} ${unit}.` }); }
+        return ret('recipe', make, see);
+      }
+      return null;
+    }
+
+    /* ---- scale drawing: each square stands for S cm */
+    if (L === 'g5-scale-drawing' && (m = /^Each square represents (\d+) (cm|m)\. (.*)$/.exec(w))) {
+      const S = +m[1], u = m[2], rest = m[3], uu = u === 'm' ? 'm' : 'cm'; let Ls = null, mode = '', q;
+      if ((q = new RegExp(`^A line is (\\d+) ${uu}\\. Find the squares\\.(?: squares)?$`).exec(rest))) { Ls = [+q[1]]; mode = 'line'; }
+      else if ((q = new RegExp(`^A square has sides of (\\d+) ${uu}\\. Find the squares on each side\\.(?: squares)?$`).exec(rest))) { Ls = [+q[1]]; mode = 'side'; }
+      else if ((q = new RegExp(`^Draw a square with sides of (\\d+) ${uu}\\. (\\d+) ÷ (\\d+) = squares$`).exec(rest)) && +q[2] === +q[1] && +q[3] === S) { Ls = [+q[1]]; mode = 'draw-square'; }
+      else if ((q = new RegExp(`^Draw a rectangle (\\d+) ${uu} long and (\\d+) ${uu} wide\\. (\\d+) ÷ (\\d+) = squares (\\d+) ÷ (\\d+) = squares$`).exec(rest)) && +q[3] === +q[1] && +q[5] === +q[2] && +q[4] === S && +q[6] === S) { Ls = [+q[1], +q[2]]; mode = 'draw-rect'; }
+      else if ((q = new RegExp(`^A rectangle is (\\d+) squares by (\\d+) squares\\. Find the real perimeter\\.(?: ${uu})?$`).exec(rest))) {
+        const a = +q[1], b = +q[2]; if (a < 2 || b < 2 || a === b) return null;
+        const head = [{ s: 'squares', col: RED }, { s: uu, col: BLUE }], arr = [{ r1: 0, r2: 1, lab: `× ${a}` }, { r1: 0, r2: 2, lab: `× ${b}` }];
+        return ret('scale-drawing', [{ text: `Use squared paper. Each square stands for ${S} ${uu}.`, pic: () => rpStrip(S, uu, 3, 4) }, { text: `Count along ${a} squares for the length and ${b} squares for the width, ${S} ${uu} for each square.` }],
+          [{ text: `Draw a ratio table: squares and ${uu}. Write 1 square, ${S} ${uu}.`, pic: () => rpTable(head, [[1, S]]) },
+            { text: `Write ${a} squares and ${b} squares under it. Write × ${a} and × ${b} on the arrows.`, pic: () => rpTable(head, [[1, S], [a, null], [b, null]], { left: arr }) },
+            { text: `So multiply ${S} by ${a} and by ${b} for the real length and width. Then add the 4 sides: length + width + length + width.`, pic: () => rpTable(head, [[1, S], [a, '?'], [b, '?']], { left: arr, right: arr }) }]);
+      }
+      if (!Ls || Ls.some(x => x % S || x / S < 2 || x / S > 20) || S < 2) return null;
+      const head = [{ s: 'squares', col: RED }, { s: uu, col: BLUE }], arrR = Ls.map((x, i) => ({ r1: 0, r2: i + 1, lab: '× ?' }));
+      const rows = qq => [[1, S]].concat(Ls.map(x => [qq ? '?' : null, x]));
+      const what = mode === 'draw-rect' ? `${Ls[0]} ${uu} and ${Ls[1]} ${uu}` : `${Ls[0]} ${uu}`;
+      const so = mode === 'line' ? 'So write how many squares.' : mode === 'side' ? 'So write the squares on each side.' : mode === 'draw-square' ? 'So write the squares. Draw the square with that many squares on each side.' : 'So write the squares for the length and the width. Draw the rectangle.';
+      const quickT = `1 square is ${S} ${uu}. How many ${S}s make ${what}? Find ${Ls.map(x => `${x} ÷ ${S}`).join(' and ')}.`;
+      const see = [{ text: `Draw a ratio table: squares and ${uu}. Write 1 square, ${S} ${uu}.`, pic: () => rpTable(head, [[1, S]]) },
+        { text: `Write ${what} under the ${uu}. ${Ls.map(x => `${S} × ? = ${x}`).join('. ')}. Find ${Ls.map(x => `${x} ÷ ${S}`).join(' and ')}.`, pic: () => rpTable(head, rows(false), { right: arrR }) },
+        { text: so, pic: () => rpTable(head, rows(true), { left: arrR, right: arrR }) }];
+      if (quick) see[0] = { text: quickT, pic: null };
+      return ret('scale-drawing', [{ text: `Take a strip of squared paper. Write ${S} ${uu} in the first square: it stands for ${S} ${uu}.`, pic: () => rpStrip(S, uu, 1, 4) },
+        { text: `Write ${S} ${uu} in the next square, and the next. Count up in ${S}s until you reach ${Ls[0]} ${uu}.`, pic: () => rpStrip(S, uu, 2, 4) }, { text: 'Count the squares you used.' }], see);
+    }
+
+    /* ---- scale factor */
+    if (/^g5-(use-scale-factors|similar-shapes)$/.test(L)) {
+      let a, b, k, mode = '', q, na = 'A', nb = 'B';
+      if ((q = /^A rectangle is (\d+) cm by (\d+) cm\. Enlarge it by scale factor (\d+)\. (?:Complete the table\.|Find the new sides\.(?: cm by cm)?)$/.exec(w))) { a = +q[1]; b = +q[2]; k = +q[3]; mode = 'up'; }
+      else if ((q = /^A is (\d+) cm by (\d+) cm\. B is similar to A\. The scale factor is (\d+)\. (Find the sides of B\.(?: length = cm width = cm)?|Find the perimeter of B\.(?: cm)?)$/.exec(w))) { a = +q[1]; b = +q[2]; k = +q[3]; mode = /perimeter/.test(q[4]) ? 'perim' : 'up'; }
+      else if ((q = /^A rectangle is enlarged by scale factor (\d+)\. The new rectangle is (\d+) cm by (\d+) cm\. Find the sides of the original rectangle\.$/.exec(w))) { k = +q[1]; a = +q[2]; b = +q[3]; mode = 'down'; if (a % k || b % k) return null; }
+      else if ((q = /^Enlarge the rectangle by scale factor (\d+)\. Multiply every side by \1\. (\d+) × \1 = squares (\d+) × \1 = squares$/.exec(w))) { k = +q[1]; a = +q[2]; b = +q[3]; mode = 'grid'; }
+      else if ((q = /^(\d+) cm, scale factor (\d+)\. New length\?$/.exec(w)) && quick) {
+        const s = +q[1], kk = +q[2]; if (kk < 2) return null;
+        return ret('scale-factor', [], [{ text: `Scale factor ${kk}: the new length is ${kk} times as long. Find ${s} × ${kk}.`, pic: () => rpTable([{ s: 'old (cm)', col: RED }, { s: 'new (cm)', col: BLUE }], [[s, '?']]) }]);
+      }
+      else if ((q = /^(\d+) cm becomes (\d+) cm\. Scale factor\?$/.exec(w)) && quick) {
+        const s = +q[1], t2 = +q[2]; if (t2 % s || t2 / s < 2) return null;
+        return ret('scale-factor', [], [{ text: `The scale factor is the number you multiply by. ${s} × ? = ${t2}. Find ${t2} ÷ ${s}.`, pic: null }]);
+      }
+      else if ((q = /^A is (\d+) cm long and (\d+) cm wide\. B is similar to A\. B is (\d+) cm long\. Find the width of B\.(?: cm)?$/.exec(w)) || (q = /^2 rectangles are similar\. The small one is (\d+) cm wide and (\d+) cm long\. The big one is (\d+) cm wide\. Find its length\.(?: cm)?$/.exec(w))) {
+        const small = /^2 rect/.test(w), l1 = +q[1], w1 = +q[2], l2 = +q[3], s1 = small ? 'wide' : 'long', s2 = small ? 'long' : 'wide';
+        const up = l2 > l1, kk = up ? l2 / l1 : l1 / l2; if (!Number.isInteger(kk) || kk < 2 || (!up && w1 % kk)) return null;
+        const op = up ? '×' : '÷', A0 = small ? 'small' : 'A', B0 = small ? 'big' : 'B', side = small ? ['width', 'length'] : ['length', 'width'];
+        const head = [{ s: '', col: INK }, { s: `${side[0]} (cm)`, col: RED }, { s: `${side[1]} (cm)`, col: BLUE }], arr = [{ r1: 0, r2: 1, lab: `${op} ${kk}` }];
+        const rows = qq => [[{ s: A0 }, l1, w1], [{ s: B0 }, l2, qq ? '?' : null]];
+        const nA = small ? 'the small one' : 'A', nB = small ? 'the big one' : 'B';
+        const rect = up ? () => rpRects(l1, w1, kk, [`${l1} cm`, `${w1} cm`, `${l2} cm`, '?'], { na: A0, nb: B0 }) : () => rpRects(l2, w1 / kk, kk, [`${l2} cm`, '?', `${l1} cm`, `${w1} cm`], { na: B0, nb: A0 });
+        return ret('scale-factor', [{ text: `Draw ${small ? 'the small rectangle' : 'rectangle A'} on squared paper: ${l1} by ${w1}, 1 square for 1 cm.` }, { text: `Draw the ${side[0]} of ${nB}: ${l2} squares. The ${side[1]} must change in the same way.` }],
+          [{ text: `Draw both rectangles. ${rpCap(nA)} is ${l1} cm ${s1} and ${w1} cm ${s2}. ${rpCap(nB)} is ${l2} cm ${s1}.`, pic: rect },
+            { text: `Look at the ${side[0]}s: ${l1} ${op} ${kk} = ${l2}. Write ${op} ${kk} on the arrow.`, pic: () => rpTable(head, rows(false), { right: arr }) },
+            { text: `So ${up ? 'multiply' : 'divide'} the ${side[1]} by ${kk} too. Write the ${side[1]} of ${nB}.`, pic: () => rpTable(head, rows(true), { right: arr }) }]);
+      }
+      if (!mode || !(k >= 2) || a < 1 || b < 1 || (mode !== 'down' && Math.max(a, b) * k > 200)) return null;
+      const big = mode === 'down', o = big ? [a / k, b / k] : [a, b];
+      const lab = big ? ['?', '?', `${a} cm`, `${b} cm`] : mode === 'grid' ? [`${a}`, `${b}`, '?', '?'] : [`${a} cm`, `${b} cm`, '?', '?'];
+      const u = mode === 'grid' ? 'squares' : 'cm';
+      const head = [{ s: '', col: INK }, { s: `length (${u})`, col: RED }, { s: `width (${u})`, col: BLUE }];
+      const arrL = [{ r1: 0, r2: 1, lab: big ? `÷ ${k}` : `× ${k}` }];
+      const rows = qq => big ? [[{ s: 'new' }, a, b], [{ s: 'original' }, qq ? '?' : null, qq ? '?' : null]] : [[{ s: mode === 'grid' ? 'now' : 'A' }, a, b], [{ s: mode === 'grid' ? 'new' : 'B' }, qq ? '?' : null, qq ? '?' : null]];
+      const nm = big ? 'the original rectangle' : mode === 'perim' ? 'B' : 'the new rectangle';
+      const see = [
+        { text: big ? `The new rectangle is ${a} ${u} by ${b} ${u}. Every side is ${k} times as long as in the original. Draw both.` : `Draw the rectangle: ${a} ${u} by ${b} ${u}. Scale factor ${k}: every side of the new one is ${k} times as long.`, pic: () => big ? rpRects(a / k, b / k, k, lab, { na: 'original', nb: 'new' }) : rpRects(a, b, k, lab, { na: mode === 'grid' ? 'now' : 'A', nb: mode === 'grid' ? 'new' : 'B' }) },
+        { text: big ? `Go back from new to original: divide every side by ${k}. Write ÷ ${k} on the arrow.` : `Put the sides in a table. Write × ${k} on the arrow.`, pic: () => rpTable(head, rows(false), { right: arrL }) },
+        { text: big ? `So find ${a} ÷ ${k} and ${b} ÷ ${k}. Write the sides of ${nm}.` : mode === 'perim' ? `So multiply each side by ${k}. Then add the 4 sides of B.` : mode === 'grid' ? `So find ${a} × ${k} and ${b} × ${k}. Draw the new rectangle with those sides.` : `So multiply each side by ${k}. Write the sides of ${nm}.`, pic: () => rpTable(head, rows(true), { right: arrL }) }];
+      void o;
+      const small = Math.max(a, b) <= 8 && !big;
+      const make = small ? [{ text: `Make the rectangle with square tiles: ${a} by ${b}.`, pic: null }, { text: `Make each side ${k} times as long: put ${k} tiles for each tile along each side.` }, { text: 'Count the tiles along each new side.' }] : [];
+      return ret('scale-factor', make, see);
+    }
+
+    /* ---- ratio and fractions */
+    if (L === 'g5-ratio-and-fractions') {
+      const noDig = s => !/\d/.test(s);
+      const bar2 = (a, b, x, y) => { const c = rpCols(x, y); return () => rpBar1([{ n: a, col: c.a, lab: x }, { n: b, col: c.b, lab: y }]); };
+      const mk = (a, b, x, y) => { const c = rpCols(x, y); return [{ text: `Make the ratio with counters in a row: ${rpCnt(a, c.na, x)} and ${rpCnt(b, c.nb, y)}.`, pic: () => rpGroups(a, b, c.a, c.b, x, y, 1, 1) }, { text: 'Count all the counters. They are the whole.' }]; };
+      let q;
+      if ((q = /^(\d+) ([a-z]+) and (\d+) ([a-z]+)\. Write the ratio and the fractions\.(.*)$/.exec(w)) && noDig(q[5])) {
+        const a = +q[1], x = q[2], b = +q[3], y = q[4]; if (a > 12 || b > 12) return null;
+        return ret('ratio-fraction', mk(a, b, x, y), [{ text: `Draw a bar: ${a} boxes for ${x} and ${b} boxes for ${y}.`, pic: bar2(a, b, x, y) },
+          { text: 'Count all the boxes. That is the number of parts altogether: the denominator.' },
+          { text: `So write ${x} : ${y}. Then write the parts altogether. The fraction that is ${x} is the ${x} boxes over all the boxes.` }]);
+      }
+      if ((q = /^([a-z]+) : ([a-z]+) = (\d+) : (\d+)\. (Find the fraction that is ([a-z]+)\.|Find how many parts there are altogether\.|Find the number of parts and the fraction that is ([a-z]+)\.)(.*)$/.exec(w)) && noDig(q[8])) {
+        const x = q[1], y = q[2], a = +q[3], b = +q[4], f = q[6] || q[7]; if (a > 12 || b > 12 || (f && f !== x && f !== y)) return null;
+        const so = !f ? 'So write the number of parts altogether.' : /number of parts/.test(q[5]) ? `So write the parts altogether. The fraction that is ${f} is the ${f} boxes over all the boxes.` : `So write the fraction: the ${f} boxes over all the boxes.`;
+        const see = [{ text: `Draw a bar: ${a} ${a === 1 ? 'box' : 'boxes'} for ${x} and ${b} ${b === 1 ? 'box' : 'boxes'} for ${y}. All the boxes are the same size.`, pic: bar2(a, b, x, y) }];
+        if (f) see.push({ text: 'Count all the boxes. That is the whole: the denominator.' });
+        see.push({ text: f ? so : `So count all the boxes: ${a} + ${b}. Write the number of parts altogether.` });
+        return ret('ratio-fraction', mk(a, b, x, y), see);
+      }
+      if ((q = /^(\d+)\/(\d+) of the ([a-z]+) (?:are|is) ([a-z]+)\. The rest (?:are|is) ([a-z]+)\. Write ([a-z]+) : ([a-z]+)\.(.*)$/.exec(w)) && noDig(q[8]) && q[6] === q[4] && q[7] === q[5]) {
+        const n = +q[1], d = +q[2], x = q[4], y = q[5]; if (n < 1 || n >= d || d > 12) return null; const c = rpCols(x, y);
+        return ret('ratio-fraction', [{ text: `Put out ${d} counters: the whole. Make ${n} of them ${c.na} for the ${RP_COLW[x] ? `${x} ${q[3]}` : x}.` }, { text: `The other counters are the ${RP_COLW[y] ? `${y} ${q[3]}` : y}. Make them ${c.nb}.` }],
+          [{ text: `Draw a bar of ${d} equal boxes: the whole. Shade ${n} boxes for the ${x}.`, pic: () => rpBar1([{ n, col: c.a, lab: x }], { white: d - n, wlab: y }) },
+            { text: `The rest of the boxes are ${y}.` }, { text: `So count the shaded boxes and the white boxes. Write ${x} : ${y}.` }]);
+      }
+      if ((q = /^A : B : C = (\d+) : (\d+) : (\d+)\. Write each fraction of the whole\.(.*)$/.exec(w)) && noDig(q[4])) {
+        const v = [+q[1], +q[2], +q[3]]; if (v.some(x => x < 1 || x > 8)) return null;
+        return ret('ratio-fraction', [{ text: `Make the ratio with counters: ${v[0]} red for A, ${v[1]} blue for B and ${v[2]} yellow for C, in a row.` }, { text: 'Count all the counters. They are the whole.' }],
+          [{ text: `Draw a bar: ${v[0]} for A, ${v[1]} for B and ${v[2]} for C.`, pic: () => rpBar1([{ n: v[0], col: RED, lab: 'A' }, { n: v[1], col: BLUE, lab: 'B' }, { n: v[2], col: YEL, lab: 'C' }]) },
+            { text: 'Count all the boxes. That is the denominator of each fraction.' }, { text: 'So write each part over all the boxes: A, then B, then C.' }]);
+      }
+      if (quick && (q = /^(\d+) : (\d+) has parts altogether\.$/.exec(w))) {
+        const a = +q[1], b = +q[2]; if (a > 12 || b > 12) return null;
+        return ret('ratio-fraction', [], [{ text: `Draw a bar: ${a} boxes, then ${b} boxes. Count all the boxes.`, pic: () => rpBar1([{ n: a, col: RED }, { n: b, col: BLUE }]) }]);
+      }
+      return null;
+    }
+
+    /* ---- ratio words: simplify, describe 2 ways, write a : b */
+    if (/^g5-(use-ratio-language|introduction-to-the-ratio-symbol)$/.test(L)) {
+      let q;
+      if ((q = /^(\d+) ([a-z]+) and (\d+) ([a-z]+)\. (Divide both by (\d+)|Write the simplest sentence)\. For every ([a-z]+), there (?:are|is) ([a-z]+)\.$/.exec(w))) {
+        const a = +q[1], x = q[2], b = +q[3], y = q[4], d = q[6] ? +q[6] : rpGcd(a, b);
+        if (rpSing(q[7]) !== rpSing(x) || rpSing(q[8]) !== rpSing(y) || d < 2 || a % d || b % d || (q[6] && rpGcd(a, b) !== d)) return null;
+        const c = rpCols(x, y), head = [{ s: x, col: c.a === YEL ? '#8E6A00' : c.a }, { s: y, col: c.b === YEL ? '#8E6A00' : c.b }], arr = [{ r1: 0, r2: 1, lab: `÷ ${d}` }];
+        return ret('simplify', [{ text: `Put out ${rpCnt(a, c.na, x)} and ${rpCnt(b, c.nb, y)}.` }, { text: `Share both colors into ${d} equal groups.` }, { text: 'Look at 1 group.' }],
+          [{ text: `Draw a ratio table: ${x} and ${y}. Write ${a} and ${b}.`, pic: () => rpTable(head, [[a, b]]) },
+            { text: `${q[6] ? `Divide both by ${d}.` : `${a} and ${b} can both be divided by ${d}.`} Write ÷ ${d} on each arrow.`, pic: () => rpTable(head, [[a, b], [null, null]], { left: arr, right: arr }) },
+            { text: `So find ${a} ÷ ${d} and ${b} ÷ ${d}. Write the sentence.`, pic: () => rpTable(head, [[a, b], ['?', '?']], { left: arr, right: arr }) }]);
+      }
+      if ((q = /^(\d+) ([a-z]+) and (\d+) ([a-z]+)\. Describe them 2 ways\. For every ([a-z]+), there are ([a-z]+)\. For every ([a-z]+), there are ([a-z]+)\.$/.exec(w))) {
+        const a = +q[1], x = q[2], b = +q[3], y = q[4]; if (q[5] !== x || q[6] !== y || q[7] !== y || q[8] !== x || a > 12 || b > 12) return null; const c = rpCols(x, y);
+        return ret('write', [{ text: `Put out ${rpCnt(a, c.na, x)} and ${rpCnt(b, c.nb, y)}.`, pic: () => rpGroups(a, b, c.a, c.b, x, y, 1, 1) }],
+          [{ text: `Draw ${a} ${x} and ${b} ${y} in 2 rows.`, pic: () => rpGroups(a, b, c.a, c.b, x, y, 1, 1) }, { text: `So write the first sentence with the ${x} first. Then write the second with the ${y} first.` }]);
+      }
+      if ((q = /^For every (\d+) ([a-z]+), there (?:are|is) (\d+) ([a-z]+)\. Write ([a-z]+) : ([a-z]+)\. Then write ([a-z]+) : ([a-z]+)\.(.*)$/.exec(w)) && !/\d/.test(q[9])) {
+        const a = +q[1], x = q[2], b = +q[3], y = q[4]; if (q[5] !== x || q[6] !== y || q[7] !== y || q[8] !== x || a > 12 || b > 12) return null; const c = rpCols(x, y);
+        return ret('write', [{ text: `Put out ${rpCnt(a, c.na, x)} and ${rpCnt(b, c.nb, y)}.`, pic: () => rpGroups(a, b, c.a, c.b, x, y, 1, 1) }],
+          [{ text: `Draw 1 group: ${a} ${x} and ${b} ${y}.`, pic: () => rpGroups(a, b, c.a, c.b, x, y, 1, 1) }, { text: `So write the ${x} number first for ${x} : ${y}. Then write the ${y} number first for ${y} : ${x}.` }]);
+      }
+    }
+    return null;
+  } });
+
+  /* ---------------------------------------------------------------- column-add: column addition with an exchange, 3 or more digits (G3-G5)
+     A bare sum a + b (the bigger number 100 or more, the other 10 or more, the total 999,999 or less) where at least one column
+     makes 10 or more: "Work out 125 + 346.", "Work out 735 + 86.", "Find 25,367 + 14,448. Is there an exchange?", "Add. Use the
+     column method. 52,764 + 8,349 =", Warm-up and Check items ("Add 3-digit numbers356 + 247 =", "Add2,436 + 1,258 =",
+     "4,714 + 4,561 ="), and the cards that give the numbers in their own column chart ("Complete the column addition.", "Add.
+     Use the columns."). Kinds: one-exchange, more-exchanges (columns that make 10 or more). G2 and 2-digit sums belong to
+     add-2-digit-exchange. Left out: no exchange, adding 1, 10, 100 or 1,000 (one place), 3 or more numbers, decimals,
+     claims (says, True or False, Yes or No), Circle/Which, Explain, How many exchanges, missing digits, compare, estimate,
+     the inverse and checks, quick ways in the mental strategy lessons, stories, units, money and any other words.
+     Make it: place value counters: make both numbers, put each column together, a column at a time from the ones ring 10
+     and exchange them for 1 counter of the next column. See it: the column method in a place value chart (add-2-digit-exchange's
+     chart), a column at a time from the ones, the exchanged 1 written small at the top of the next column. The answer row
+     stays empty (a ? in the last step); no step says a column's total. */
+  const CA_TAG = /^(Add|Addition|Add 3-digit numbers|Add 4-digit numbers|Addition \(\d-digit\)|Add and subtract|Column addition|Add in columns)$/;
+  // the card's own column sum: place headers, 2 rows of digits and a + sign (a "=" and empty texts allowed); returns [a, b] or null
+  function caRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const HD = { HTh: 5, TTh: 4, Th: 3, H: 2, T: 1, O: 0 }, got = [];
+    for (const S of csSvgs(el)) {
+      const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x') || 0, y: +x.getAttribute('y') || 0 })).filter(x => x.s && x.s !== '=');
+      if (!T.some(x => x.s in HD)) continue;
+      if (!T.some(x => x.s === '+') || T.some(x => !(x.s in HD) && x.s !== '+' && !/^\d$/.test(x.s))) return null;
+      const H = T.filter(x => x.s in HD), D = T.filter(x => /^\d$/.test(x.s)), rows = [...new Set(D.map(z => Math.round(z.y)))].sort((p, q) => p - q);
+      if (rows.length !== 2 || new Set(H.map(h => h.s)).size !== H.length) return null;
+      const nums = rows.map(ry => { const dig = {};
+        for (const z of D.filter(q => Math.round(q.y) === ry)) { const h = H.find(q => Math.abs(q.x - z.x) < 3 && q.y < z.y); if (!h || dig[HD[h.s]] != null) return null; dig[HD[h.s]] = +z.s; }
+        const ks = Object.keys(dig).map(Number).sort((p, q) => q - p); if (!ks.length || ks[ks.length - 1] !== 0) return null;
+        let v = 0; for (let k = ks[0]; k >= 0; k--) { if (dig[k] == null) return null; v = v * 10 + dig[k]; } return v; });
+      if (nums.some(v => v == null)) return null;
+      got.push(nums);
+    }
+    return got.length === 1 ? got[0] : null;
+  }
+  // the card's pictures hold only this sum: a column layout with the digits of a and b (and a + sign), or place value
+  // counters under place headings that make a and b together; anything else (other numbers, words) and the card is left out
+  function caPics(el, a, b) {
+    if (!el || !el.querySelectorAll) return true;
+    const SH = /^(HTh|TTh|Th|H|T|O)$/, LH = /^(Hundred thousands|Ten thousands|Thousands|Hundreds|Tens|Ones)$/, CN = /^(1|10|100|1,000|10,000|100,000)$/;
+    const want = (String(a) + String(b)).split('').sort().join('');
+    for (const S of csSvgs(el)) {
+      const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => x.textContent.trim()).filter(x => x && x !== '=');
+      if (T.some(x => SH.test(x))) { if (T.some(x => x !== '+' && !SH.test(x) && !/^\d$/.test(x))) return false;
+        if (T.filter(x => /^\d$/.test(x)).sort().join('') !== want) return false; }
+      else { if (T.some(x => x !== '+' && !LH.test(x) && !CN.test(x))) return false;
+        if (T.some(x => LH.test(x)) && T.filter(x => CN.test(x)).reduce((p, q) => p + pnum(q), 0) !== a + b) return false; }
+    }
+    return true;
+  }
+  T.push({ id: 'column-add', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (!/^G[3-5]$/.test(G)) return null;   // G2 (and 2-digit sums) belong to add-2-digit-exchange
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && !CA_TAG.test(tag)) return null;   // a Warm-up review item of another kind (Add 10s, Place value)
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    w = w.replace(/^(Add 3-digit numbers|Add 4-digit numbers|Addition \(\d-digit\)|Add and subtract|Column addition|Add in columns|Addition|Add)(?=\d)/, '');   // the Warm-up tag, run into the sum
+    if (/\d\.\d|\d\/\d|[−×÷<>□]/.test(w)) return null;
+    // the quick-way and place value lessons: only the Warm-up and Check items, or a card that asks for the column method
+    if (!quick && /efficient|checking|inverse|mental|estimat|compare-calc|reason-from|missing-num|round-to-check|numbers-to-|1s-10s-100s/.test(L) && !/column/i.test(w)) return null;
+    const N = '(?:\\d{1,3}(?:,\\d{3})+|\\d+)', pn = s => +s.replace(/,/g, ''), ex = [];
+    w = w.replace(new RegExp(`(^|[^\\d,.])(${N}(?: ?\\+ ?${N})+)(?![\\d,]*\\d|\\.\\d)`, 'g'), (m, p, s) => { ex.push(s.split('+').map(x => pn(x.trim()))); return p + ' E '; });
+    const OK = ['Complete the column addition.', 'Say the stem for each column.', 'Use place value counters.', 'Use the place value chart.', 'Use the column method.', 'Is there an exchange?',
+      'Line up the ones first.', 'Line up the digits.', 'Line up the ones.', 'Start with the ones.', 'Write it in columns.', 'Solve in columns.', 'Use the counters.', 'Use the columns.',
+      'Find the value of', 'Find the value.', '(column method)', 'Ones first.', 'Work out', 'Find', 'Add'];
+    OK.forEach(p => { w = w.split(p).join(' '); });
+    if (!/^[\sE=?.:]*$/.test(w)) return null;
+    let e = null;
+    if (ex.length) { if (ex.some(z => z.length !== 2 || z[0] !== ex[0][0] || z[1] !== ex[0][1])) return null; e = { a: ex[0][0], b: ex[0][1] }; }
+    const rd = ctx.el ? caRead(ctx.el) : null;
+    if (rd) { if (e && (e.a !== rd[0] || e.b !== rd[1])) return null; e = { a: rd[0], b: rd[1] }; }
+    if (!e || !caPics(ctx.el, e.a, e.b)) return null;
+    const a = e.a, b = e.b, tot = a + b;
+    if (Math.max(a, b) < 100 || Math.min(a, b) < 10 || tot > 999999 || onePlace(a) || onePlace(b)) return null;
+    const n = ndig(tot), nd = Math.max(ndig(a), ndig(b)), da = dgt(a, n), db = dgt(b, n);
+    // the column sums with the exchanged 1s: cin[k] = 1 when column k gets a 1 from column k - 1
+    const cols = [], cin = [0]; for (let k = 0, c = 0; k < n; k++) { const s = da[k] + db[k] + c; cols.push(s); c = Math.floor(s / 10); cin.push(c); }
+    const exk = cols.map((s, k) => s > 9 ? k : -1).filter(k => k >= 0);
+    if (!exk.length) return null;
+    const kind = exk.length === 1 ? 'one-exchange' : 'more-exchanges';
+    const A = fmt(a), B = fmt(b), plus = x => x.join(' + ');
+    const pw = (k, m) => `${m} ${m === 1 ? PL1[k] : PLC[k]}`;
+    const partsOf = v => { const d = dgt(v, ndig(v)), p = []; for (let k = ndig(v) - 1; k >= 0; k--) if (d[k]) p.push(pw(k, d[k])); return cmdList(p); };
+    // Make it
+    const raw = Array.from({ length: n }, (_, k) => da[k] + db[k]);
+    const k0 = exk[0];
+    const make = [{ text: `Make ${A} with place value counters: ${partsOf(a)}.`, pic: () => pvPic(dgt(a, n)) },
+      { text: `Add ${B}: put ${partsOf(b)} in with them.`, pic: () => pvPic(raw.slice(), { add: db[k0] ? { k: k0, m: db[k0] } : null }) }];
+    const cnt = raw.slice(); let shown = 0, more = false;
+    for (let k = 0; k < n - 1; k++) {
+      if (cnt[k] < 10) continue;
+      if (shown < 2) { const c = cnt.slice();
+        make.push({ text: `There are 10 or more ${PLC[k]}. Ring 10 ${PLC[k]}. Exchange them for 1 ${PL1[k + 1]}.`, pic: () => pvPic(c, { ring: k }) }); shown++; }
+      else more = true;
+      cnt[k] -= 10; cnt[k + 1] += 1;
+    }
+    if (more) make.push({ text: 'Do the other columns the same way. Exchange 10 for 1 when a column has 10 or more.' });
+    make.push({ text: 'Count what is in each column.' });
+    // See it
+    const pics = o => () => adeChart([a, b], n, o);
+    const exAt = k => cin.slice(1, k + 1).map((c, i) => c ? i + 1 : -1).filter(i => i >= 0);   // the small 1s written after doing columns 0..k-1
+    const colW = k => { const d = [a, b].filter(v => k < ndig(v)).map(v => dgt(v, n)[k]);
+      const parts = plus(d) + (cin[k] ? ' + the exchanged 1' : '');
+      const sz = d.length > 1 || cin[k] ? `Add the ${PLC[k]}: ${parts}.` : `Look at the ${PLC[k]}: ${k >= ndig(a) ? A : B} has no ${PLC[k]}.`;
+      return cols[k] > 9 ? `${sz} That is 10 or more, so exchange 10 ${PLC[k]} for 1 ${PL1[k + 1]}. Write a small 1 at the top of the ${PLC[k + 1]}.` : sz; };
+    const see = [{ text: `Write ${A} and ${B} in a place value chart, one under the other. Line up the ones. Start with the ones.`, pic: pics({}) }];
+    // a step for each column below the top one; with 5 or more columns, the columns with no exchange go together
+    const grp = []; for (let k = 0; k < nd - 1; k++) { const last = grp[grp.length - 1];
+      if (nd >= 5 && last && cols[k] < 10 && cols[last[last.length - 1]] < 10) last.push(k); else grp.push([k]); }
+    grp.forEach(g => { const top = g[g.length - 1]; see.push({ text: g.map(colW).join(' '), pic: pics({ hi: g, ex: exAt(top + 1) }) }); });
+    const lw = colW(nd - 1);
+    see.push({ text: `So ${lw[0].toLowerCase()}${lw.slice(1)} Write the answer in each column.`, pic: pics({ hi: [nd - 1], ex: exAt(nd - 1), ask: true }) });
+    if (quick) { const order = Array.from({ length: nd }, (_, k) => PLC[k]);
+      return { type: 'column-add', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column. Write a small 1 at the top of that column.`, pic: pics({ ask: true }) }] }; }
+    return { type: 'column-add', kind, make, see };
   } });
 
   function words(el) {
