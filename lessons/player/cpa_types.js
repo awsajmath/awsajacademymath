@@ -5697,6 +5697,7 @@
       const main = divs[0];
       if (N != null && main.N !== N) return null;
       N = main.N; if (d != null && main.d !== d) return null; d = main.d;
+      if (N > 99999) return null;   // the charts and short division draw up to 5 digits (1,000,000 ÷ 2 showed undefined)
       const others = divs.slice(1);
       if (others.some(x => x.d !== d)) return null;
       const sub = partsGiven ? [] : others.filter(x => x.N !== N);
