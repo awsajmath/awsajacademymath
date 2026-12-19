@@ -356,5 +356,21 @@
   ],
   "answer": "half past 3 (write 3)",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many on each plate when we share 9 onto 3.",
+  "steps": [
+   "Deal 9 counters onto 3 plates, 1 at a time.",
+   "Each plate has 3.",
+   "Check: 3 + 3 + 3 = 9. The groups are equal.",
+   "So 9 shared onto 3 plates is 3 on each plate."
+  ],
+  "why": "Dealing 1 at a time gives every plate the same number.",
+  "say": [
+   "1 for each plate.",
+   "Again until none are left.",
+   "3 on each plate."
+  ],
+  "answer": "3 on each plate."
  }
 }

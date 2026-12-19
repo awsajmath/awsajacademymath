@@ -302,5 +302,21 @@
    "24 + 12 = 36."
   ],
   "answer": "24 + 12 = 36."
+ },
+ "warm-1": {
+  "goal": "We find: how many in each group when we share 10 onto 2.",
+  "steps": [
+   "Deal 10 counters onto 2 plates, 1 at a time.",
+   "Each plate has 5.",
+   "Check: 5 + 5 = 10. The groups are equal.",
+   "So 10 shared into 2 equal groups is 5 in each."
+  ],
+  "why": "Dealing 1 at a time gives every group the same number.",
+  "say": [
+   "1 for each group.",
+   "Again until none are left.",
+   "5 in each group."
+  ],
+  "answer": "5 in each group."
  }
 }

@@ -1,0 +1,265 @@
+{
+ "exit-0": {
+  "goal": "We find: 2.36 + 1.9.",
+  "steps": [
+   "Line up the decimal points. Write 1.9 as 1.90.",
+   "Hundredths: 6 + 0 = 6.",
+   "Tenths: 3 + 9 = 12. Write 2, exchange 10 tenths for 1 one.",
+   "Ones: 2 + 1 + the exchanged 1 = 4.",
+   "So 2.36 + 1.9 = 4.26."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "Points under points.",
+   "1.9 is the same as 1.90.",
+   "12 tenths: I exchange.",
+   "2.36 + 1.9 = 4.26."
+  ],
+  "answer": "2.36 + 1.9 = 4.26.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 0.59 + 11.9.",
+  "steps": [
+   "Line up the decimal points. Write 11.9 as 11.90.",
+   "Hundredths: 9 + 0 = 9.",
+   "Tenths: 5 + 9 = 14. Write 4, exchange 10 tenths for 1 one.",
+   "Ones: 0 + 1 + the exchanged 1 = 2.",
+   "Tens: 1.",
+   "So 0.59 + 11.9 = 12.49."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "11.9 is the same as 11.90.",
+   "14 tenths: I exchange.",
+   "0.59 + 11.9 = 12.49."
+  ],
+  "answer": "0.59 + 11.9 = 12.49.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 1.4 + 2.53.",
+  "steps": [
+   "Line up the decimal points. Write 1.4 as 1.40.",
+   "Hundredths: 0 + 3 = 3.",
+   "Tenths: 4 + 5 = 9.",
+   "Ones: 1 + 2 = 3.",
+   "So 1.4 + 2.53 = 3.93."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "Points under points.",
+   "1.4 is the same as 1.40.",
+   "1.4 + 2.53 = 3.93."
+  ],
+  "answer": "1.4 + 2.53 = 3.93."
+ },
+ "ido-1": {
+  "goal": "We find: 1.6 + 5.32.",
+  "steps": [
+   "Line up the decimal points. Write a placeholder 0: 1.60.",
+   "Hundredths: 0 + 2 = 2.",
+   "Tenths: 6 + 3 = 9.",
+   "Ones: 1 + 5 = 6.",
+   "So 1.6 + 5.32 = 6.92."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "I write a placeholder 0.",
+   "1.6 is the same as 1.60.",
+   "1.6 + 5.32 = 6.92."
+  ],
+  "answer": "1.6 + 5.32 = 6.92."
+ },
+ "ido-2": {
+  "goal": "We find: 8.95 + 4.1.",
+  "steps": [
+   "Line up the decimal points. Write 4.1 as 4.10.",
+   "Hundredths: 5 + 0 = 5.",
+   "Tenths: 9 + 1 = 10. Write 0, exchange 10 tenths for 1 one.",
+   "Ones: 8 + 4 + exchanged 1 = 13. Write 3, exchange for 1 ten.",
+   "So 8.95 + 4.1 = 13.05."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "4.1 is the same as 4.10.",
+   "10 tenths make 1 one.",
+   "8.95 + 4.1 = 13.05."
+  ],
+  "answer": "8.95 + 4.1 = 13.05."
+ },
+ "pre-1": {
+  "goal": "We find: 3.51 + 1.36.",
+  "steps": [
+   "Line up the decimal points.",
+   "Hundredths: 1 + 6 = 7.",
+   "Tenths: 5 + 3 = 8.",
+   "Ones: 3 + 1 = 4.",
+   "So 3.51 + 1.36 = 4.87."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "Points under points.",
+   "I add each place.",
+   "3.51 + 1.36 = 4.87."
+  ],
+  "answer": "3.51 + 1.36 = 4.87."
+ },
+ "warm-1": {
+  "goal": "We find: 1.2 − 0.5.",
+  "steps": [
+   "Start at 1.2 on a number line.",
+   "0.5 is 0.2 and 0.3.",
+   "Jump back 0.2 to 1.",
+   "Then jump back 0.3 to 0.7.",
+   "So 1.2 − 0.5 = 0.7."
+  ],
+  "why": "Going back to 1 first splits 0.5 into easy parts.",
+  "say": [
+   "Down to 1 first.",
+   "0.5 is 0.2 and 0.3.",
+   "1.2 − 0.5 = 0.7."
+  ],
+  "answer": "1.2 − 0.5 = 0.7."
+ },
+ "wedo-0": {
+  "goal": "We find: 3.02 + 1.6.",
+  "steps": [
+   "Line up the decimal points. Write 1.6 as 1.60.",
+   "Hundredths: 2 + 0 = 2.",
+   "Tenths: 0 + 6 = 6.",
+   "Ones: 3 + 1 = 4.",
+   "So 3.02 + 1.6 = 4.62."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "Points under points.",
+   "1.6 is the same as 1.60.",
+   "3.02 + 1.6 = 4.62."
+  ],
+  "answer": "3.02 + 1.6 = 4.62."
+ },
+ "wedo-2": {
+  "goal": "We find: 14.82 + 3.7.",
+  "steps": [
+   "Line up the decimal points. Write a placeholder 0: 3.70.",
+   "Hundredths: 2 + 0 = 2.",
+   "Tenths: 8 + 7 = 15. Write 5, exchange 10 tenths for 1 one.",
+   "Ones: 4 + 3 + the exchanged 1 = 8.",
+   "Tens: 1.",
+   "So 14.82 + 3.7 = 18.52."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "3.7 is the same as 3.70.",
+   "15 tenths: I exchange.",
+   "14.82 + 3.7 = 18.52."
+  ],
+  "answer": "14.82 + 3.7 = 18.52."
+ },
+ "youdo-0": {
+  "goal": "We find: 2.4 + 3.45.",
+  "steps": [
+   "Line up the decimal points. Write 2.4 as 2.40.",
+   "Hundredths: 0 + 5 = 5.",
+   "Tenths: 4 + 4 = 8.",
+   "Ones: 2 + 3 = 5.",
+   "So 2.4 + 3.45 = 5.85."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "Points under points.",
+   "2.4 is the same as 2.40.",
+   "2.4 + 3.45 = 5.85."
+  ],
+  "answer": "2.4 + 3.45 = 5.85."
+ },
+ "youdo-1": {
+  "goal": "We find: 4.7 + 2.15.",
+  "steps": [
+   "Line up the decimal points. Write a placeholder 0: 4.70.",
+   "Hundredths: 0 + 5 = 5.",
+   "Tenths: 7 + 1 = 8.",
+   "Ones: 4 + 2 = 6.",
+   "So 4.7 + 2.15 = 6.85."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "I write a placeholder 0.",
+   "4.7 is the same as 4.70.",
+   "4.7 + 2.15 = 6.85."
+  ],
+  "answer": "4.7 + 2.15 = 6.85."
+ },
+ "youdo-2": {
+  "goal": "We find: 6.15 + 13.8.",
+  "steps": [
+   "Line up the decimal points. Write a placeholder 0: 13.80.",
+   "Hundredths: 5 + 0 = 5.",
+   "Tenths: 1 + 8 = 9.",
+   "Ones: 6 + 3 = 9.",
+   "Tens: 1.",
+   "So 6.15 + 13.8 = 19.95."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "Points under points.",
+   "13.8 is the same as 13.80.",
+   "6.15 + 13.8 = 19.95."
+  ],
+  "answer": "6.15 + 13.8 = 19.95."
+ },
+ "youdo-3": {
+  "goal": "We find: 0.591 + 1.73.",
+  "steps": [
+   "Line up the decimal points. Write 1.73 as 1.730.",
+   "Thousandths: 1 + 0 = 1.",
+   "Hundredths: 9 + 3 = 12. Write 2, exchange 10 hundredths for 1 tenth.",
+   "Tenths: 5 + 7 + exchanged 1 = 13. Write 3, exchange for 1 one.",
+   "Ones: 0 + 1 + the exchanged 1 = 2.",
+   "So 0.591 + 1.73 = 2.321."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "1.73 is the same as 1.730.",
+   "I exchange 10 for 1.",
+   "0.591 + 1.73 = 2.321."
+  ],
+  "answer": "0.591 + 1.73 = 2.321."
+ },
+ "youdo-4": {
+  "goal": "We find: 3.2 + 1.84 + 0.931.",
+  "steps": [
+   "Line up the points. Write 3.200 and 1.840.",
+   "Thousandths: 0 + 0 + 1 = 1.",
+   "Hundredths: 0 + 4 + 3 = 7.",
+   "Tenths: 2 + 8 + 9 = 19. Write 9, exchange for 1 one.",
+   "Ones: 3 + 1 + 0 + the exchanged 1 = 5.",
+   "So 3.2 + 1.84 + 0.931 = 5.971."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "All 3 points line up.",
+   "I write placeholder 0s.",
+   "The total is 5.971."
+  ],
+  "answer": "3.2 + 1.84 + 0.931 = 5.971."
+ },
+ "youdo-5": {
+  "goal": "We find: the total distance the bus drives.",
+  "steps": [
+   "Bar model: the parts are 72.5 km and 103.64 km.",
+   "Add: 72.5 + 103.64. Write 72.5 as 72.50.",
+   "Hundredths: 0 + 4 = 4. Tenths: 5 + 6 = 11. Exchange 10 tenths.",
+   "Ones: 2 + 3 + the exchanged 1 = 6. Tens: 7. Hundreds: 1.",
+   "So the bus drives 72.5 + 103.64 = 176.14 km."
+  ],
+  "why": "The total distance is the 2 parts put together, so we add.",
+  "say": [
+   "Total means add.",
+   "72.5 is the same as 72.50.",
+   "The bus drives 176.14 km."
+  ],
+  "answer": "72.5 + 103.64 = 176.14. The bus drives 176.14 km."
+ }
+}

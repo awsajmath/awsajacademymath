@@ -78,5 +78,182 @@
    "11 is smaller."
   ],
   "answer": "11 is smaller. Circle 11."
+ },
+ "exit-0": {
+  "goal": "We find: how many groups of 5.",
+  "steps": [
+   "Draw 15 dots.",
+   "Circle 5 dots. Then circle 5 more, until every one is in a ring.",
+   "Count in 5s: 5, 10, 15.",
+   "Count the rings: 3.",
+   "So there are 3 groups of 5."
+  ],
+  "why": "Each ring has 5, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 5.",
+   "5, 10, 15.",
+   "There are 3 groups."
+  ],
+  "answer": "There are 3 groups of 5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many groups of 10.",
+  "steps": [
+   "Draw 30 dots.",
+   "Circle 10 dots. Then circle 10 more, until every one is in a ring.",
+   "Count in 10s: 10, 20, 30.",
+   "Count the rings: 3.",
+   "So there are 3 groups of 10."
+  ],
+  "why": "Each ring has 10, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 10.",
+   "10, 20, 30.",
+   "There are 3 groups."
+  ],
+  "answer": "There are 3 groups of 10."
+ },
+ "ido-0": {
+  "goal": "We find: how many groups of 2.",
+  "steps": [
+   "Draw 8 dots.",
+   "Circle 2 dots. Then circle 2 more, until every one is in a ring.",
+   "Count in 2s: 2, 4, 6, 8.",
+   "Count the rings: 4.",
+   "So there are 4 groups of 2."
+  ],
+  "why": "Each ring has 2, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 2.",
+   "2, 4, 6, 8.",
+   "There are 4 groups."
+  ],
+  "answer": "There are 4 groups of 2."
+ },
+ "wedo-0": {
+  "goal": "We find: how many groups of 3.",
+  "steps": [
+   "Draw 6 dots.",
+   "Circle 3 dots. Then circle 3 more, until every one is in a ring.",
+   "Count in 3s: 3, 6.",
+   "Count the rings: 2.",
+   "So there are 2 groups of 3."
+  ],
+  "why": "Each ring has 3, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 3.",
+   "3, 6.",
+   "There are 2 groups."
+  ],
+  "answer": "There are 2 groups of 3."
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 4.",
+  "steps": [
+   "Count the apples: 8.",
+   "Circle 4 apples. Then circle 4 more, until every one is in a ring.",
+   "Count in 4s: 4, 8.",
+   "Count the rings: 2.",
+   "So there are 2 groups of 4."
+  ],
+  "why": "Each ring has 4, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 4.",
+   "4, 8.",
+   "There are 2 groups."
+  ],
+  "answer": "There are 2 groups of 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many groups of 5.",
+  "steps": [
+   "Count the counters: 20.",
+   "Circle 5 counters. Then circle 5 more, until every one is in a ring.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "Count the rings: 4.",
+   "So there are 4 groups of 5."
+  ],
+  "why": "Each ring has 5, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 5.",
+   "5, 10, 15, 20.",
+   "There are 4 groups."
+  ],
+  "answer": "There are 4 groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 2.",
+  "steps": [
+   "Count the cookies: 6.",
+   "Circle 2 cookies. Then circle 2 more, until every one is in a ring.",
+   "Count in 2s: 2, 4, 6.",
+   "Count the rings: 3.",
+   "So there are 3 groups of 2."
+  ],
+  "why": "Each ring has 2, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 2.",
+   "2, 4, 6.",
+   "There are 3 groups."
+  ],
+  "answer": "There are 3 groups of 2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups of 5.",
+  "steps": [
+   "Count the stars: 10.",
+   "Circle 5 stars. Then circle 5 more, until every one is in a ring.",
+   "Count in 5s: 5, 10.",
+   "Count the rings: 2.",
+   "So there are 2 groups of 5."
+  ],
+  "why": "Each ring has 5, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 5.",
+   "5, 10.",
+   "There are 2 groups."
+  ],
+  "answer": "There are 2 groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many groups of 3.",
+  "steps": [
+   "Count the candies: 12.",
+   "Circle 3 candies. Then circle 3 more, until every one is in a ring.",
+   "Count in 3s: 3, 6, 9, 12.",
+   "Count the rings: 4.",
+   "So there are 4 groups of 3."
+  ],
+  "why": "Each ring has 3, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 3.",
+   "3, 6, 9, 12.",
+   "There are 4 groups."
+  ],
+  "answer": "There are 4 groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: how many groups of 10.",
+  "steps": [
+   "Count the counters: 20.",
+   "Circle 10 counters. Then circle 10 more, until every one is in a ring.",
+   "Count in 10s: 10, 20.",
+   "Count the rings: 2.",
+   "So there are 2 groups of 10."
+  ],
+  "why": "Each ring has 10, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 10.",
+   "10, 20.",
+   "There are 2 groups."
+  ],
+  "answer": "There are 2 groups of 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

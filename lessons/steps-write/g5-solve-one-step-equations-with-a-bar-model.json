@@ -14,5 +14,281 @@
    "15 − 6 = 9."
   ],
   "answer": "15 − 6 = 9."
+ },
+ "pre-2": {
+  "goal": "We find: ? + 6 = 14.",
+  "steps": [
+   "Undo + 6: take 6 away from 14.",
+   "14 − 6 = 8.",
+   "Check: 8 + 6 = 14.",
+   "So the missing number is 8."
+  ],
+  "why": "Subtracting undoes adding, so ? is 14 − 6.",
+  "say": [
+   "Subtract undoes add.",
+   "14 − 6 = 8.",
+   "The missing number is 8."
+  ],
+  "answer": "8 + 6 = 14."
+ },
+ "warm-2": {
+  "goal": "We find: the missing number in ? + 8 = 20.",
+  "steps": [
+   "Undo + 8: take 8 away from 20.",
+   "20 − 8 = 12.",
+   "Check: 12 + 8 = 20.",
+   "So the missing number is 12."
+  ],
+  "why": "Subtracting undoes adding, so ? is 20 − 8.",
+  "say": [
+   "Subtract undoes add.",
+   "20 − 8 = 12.",
+   "The missing number is 12."
+  ],
+  "answer": "12 + 8 = 20."
+ },
+ "exit-0": {
+  "goal": "We find: n in n + 9 = 20.",
+  "steps": [
+   "Draw a bar. 20 is the whole. n and 9 are the parts.",
+   "Undo + 9: 20 − 9 = 11.",
+   "So n = 11. Check: 11 + 9 = 20."
+  ],
+  "why": "20 is the whole, so we take away the part we know.",
+  "say": [
+   "20 is the whole.",
+   "20 − 9 = 11.",
+   "n = 11."
+  ],
+  "answer": "n = 11. Check: 11 + 9 = 20.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: n in 7 × n = 56.",
+  "steps": [
+   "Draw a bar. 56 is the whole. It is 7 equal parts.",
+   "Undo × 7: 56 ÷ 7 = 8.",
+   "So n = 8. Check: 7 × 8 = 56."
+  ],
+  "why": "56 is the whole in 7 equal parts, so we divide.",
+  "say": [
+   "56 is the whole.",
+   "56 ÷ 7 = 8.",
+   "n = 8."
+  ],
+  "answer": "n = 8. Check: 7 × 8 = 56.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: n in n + 4 = 11.",
+  "steps": [
+   "Draw a bar. 11 is the whole. n and 4 are the parts.",
+   "Undo + 4: 11 − 4 = 7.",
+   "So n = 7. Check: 7 + 4 = 11."
+  ],
+  "why": "11 is the whole, so we take away the part we know.",
+  "say": [
+   "11 is the whole.",
+   "11 − 4 = 7.",
+   "n = 7."
+  ],
+  "answer": "n = 7. Check: 7 + 4 = 11."
+ },
+ "ido-1": {
+  "goal": "We find: n in 3 × n = 12.",
+  "steps": [
+   "Draw a bar. 12 is the whole. It is 3 equal parts.",
+   "Undo × 3: 12 ÷ 3 = 4.",
+   "So n = 4. Check: 3 × 4 = 12."
+  ],
+  "why": "12 is the whole in 3 equal parts, so we divide.",
+  "say": [
+   "12 is the whole.",
+   "12 ÷ 3 = 4.",
+   "n = 4."
+  ],
+  "answer": "n = 4. Check: 3 × 4 = 12."
+ },
+ "ido-2": {
+  "goal": "We find: n in n − 5 = 9.",
+  "steps": [
+   "Draw a bar. n is the whole. Take 5 away and 9 is left.",
+   "Undo − 5: 9 + 5 = 14.",
+   "So n = 14. Check: 14 − 5 = 9."
+  ],
+  "why": "n is the whole, so we add the 2 parts: 9 and 5.",
+  "say": [
+   "n is the whole.",
+   "9 + 5 = 14.",
+   "n = 14."
+  ],
+  "answer": "n = 14. Check: 14 − 5 = 9."
+ },
+ "wedo-0": {
+  "goal": "We find: n in n + 6 = 15.",
+  "steps": [
+   "Draw a bar. 15 is the whole. n and 6 are the parts.",
+   "Undo + 6: 15 − 6 = 9.",
+   "So n = 9. Check: 9 + 6 = 15."
+  ],
+  "why": "15 is the whole, so we take away the part we know.",
+  "say": [
+   "15 is the whole.",
+   "15 − 6 = 9.",
+   "n = 9."
+  ],
+  "answer": "n = 9. Check: 9 + 6 = 15."
+ },
+ "wedo-1": {
+  "goal": "We find: n in 4 × n = 20.",
+  "steps": [
+   "Draw a bar. 20 is the whole. It is 4 equal parts.",
+   "Undo × 4: 20 ÷ 4 = 5.",
+   "So n = 5. Check: 4 × 5 = 20."
+  ],
+  "why": "20 is the whole in 4 equal parts, so we divide.",
+  "say": [
+   "20 is the whole.",
+   "20 ÷ 4 = 5.",
+   "n = 5."
+  ],
+  "answer": "n = 5. Check: 4 × 5 = 20."
+ },
+ "wedo-2": {
+  "goal": "We find: n in n ÷ 3 = 6.",
+  "steps": [
+   "Draw a bar. n is the whole: 3 equal parts of 6.",
+   "Undo ÷ 3: 3 × 6 = 18.",
+   "So n = 18. Check: 18 ÷ 3 = 6."
+  ],
+  "why": "n is the whole: 3 equal parts of 6, so we multiply.",
+  "say": [
+   "n is the whole.",
+   "3 × 6 = 18.",
+   "n = 18."
+  ],
+  "answer": "n = 18. Check: 18 ÷ 3 = 6."
+ },
+ "wedo-3": {
+  "goal": "We find: n in 25 = n + 9.",
+  "steps": [
+   "Read it the other way: n + 9 = 25.",
+   "Draw a bar. 25 is the whole. n and 9 are the parts.",
+   "Undo + 9: 25 − 9 = 16.",
+   "So n = 16. Check: 16 + 9 = 25."
+  ],
+  "why": "25 is the whole, so we take away the part we know.",
+  "say": [
+   "25 is the whole.",
+   "25 − 9 = 16.",
+   "n = 16."
+  ],
+  "answer": "n = 16. Check: 16 + 9 = 25."
+ },
+ "youdo-0": {
+  "goal": "We find: n in n + 7 = 12.",
+  "steps": [
+   "Draw a bar. 12 is the whole. n and 7 are the parts.",
+   "Undo + 7: 12 − 7 = 5.",
+   "So n = 5. Check: 5 + 7 = 12."
+  ],
+  "why": "12 is the whole, so we take away the part we know.",
+  "say": [
+   "12 is the whole.",
+   "12 − 7 = 5.",
+   "n = 5."
+  ],
+  "answer": "n = 5. Check: 5 + 7 = 12."
+ },
+ "youdo-1": {
+  "goal": "We find: n in 2 × n = 14.",
+  "steps": [
+   "Draw a bar. 14 is the whole. It is 2 equal parts.",
+   "Undo × 2: 14 ÷ 2 = 7.",
+   "So n = 7. Check: 2 × 7 = 14."
+  ],
+  "why": "14 is the whole in 2 equal parts, so we divide.",
+  "say": [
+   "14 is the whole.",
+   "14 ÷ 2 = 7.",
+   "n = 7."
+  ],
+  "answer": "n = 7. Check: 2 × 7 = 14."
+ },
+ "youdo-2": {
+  "goal": "We find: n in n + 15 = 40.",
+  "steps": [
+   "Draw a bar. 40 is the whole. n and 15 are the parts.",
+   "Undo + 15: 40 − 15 = 25.",
+   "So n = 25. Check: 25 + 15 = 40."
+  ],
+  "why": "40 is the whole, so we take away the part we know.",
+  "say": [
+   "40 is the whole.",
+   "40 − 15 = 25.",
+   "n = 25."
+  ],
+  "answer": "n = 25. Check: 25 + 15 = 40."
+ },
+ "youdo-3": {
+  "goal": "We find: n in n − 8 = 17.",
+  "steps": [
+   "Draw a bar. n is the whole. Take 8 away and 17 is left.",
+   "Undo − 8: 17 + 8 = 25.",
+   "So n = 25. Check: 25 − 8 = 17."
+  ],
+  "why": "n is the whole, so we add the 2 parts: 17 and 8.",
+  "say": [
+   "n is the whole.",
+   "17 + 8 = 25.",
+   "n = 25."
+  ],
+  "answer": "n = 25. Check: 25 − 8 = 17."
+ },
+ "youdo-4": {
+  "goal": "We find: n in 6 × n = 42.",
+  "steps": [
+   "Draw a bar. 42 is the whole. It is 6 equal parts.",
+   "Undo × 6: 42 ÷ 6 = 7.",
+   "So n = 7. Check: 6 × 7 = 42."
+  ],
+  "why": "42 is the whole in 6 equal parts, so we divide.",
+  "say": [
+   "42 is the whole.",
+   "42 ÷ 6 = 7.",
+   "n = 7."
+  ],
+  "answer": "n = 7. Check: 6 × 7 = 42."
+ },
+ "youdo-5": {
+  "goal": "We find: n in n ÷ 5 = 9.",
+  "steps": [
+   "Draw a bar. n is the whole: 5 equal parts of 9.",
+   "Undo ÷ 5: 5 × 9 = 45.",
+   "So n = 45. Check: 45 ÷ 5 = 9."
+  ],
+  "why": "n is the whole: 5 equal parts of 9, so we multiply.",
+  "say": [
+   "n is the whole.",
+   "5 × 9 = 45.",
+   "n = 45."
+  ],
+  "answer": "n = 45. Check: 45 ÷ 5 = 9."
+ },
+ "youdo-6": {
+  "goal": "We find: n in n + 12 = 30.",
+  "steps": [
+   "n is the stickers Sara had first.",
+   "Draw a bar. 30 is the whole. n and 12 are the parts.",
+   "Undo + 12: 30 − 12 = 18.",
+   "So n = 18. Check: 18 + 12 = 30."
+  ],
+  "why": "30 is the whole, so we take away the part we know.",
+  "say": [
+   "30 is the whole.",
+   "30 − 12 = 18.",
+   "n = 18."
+  ],
+  "answer": "n = 18. Check: 18 + 12 = 30."
  }
 }

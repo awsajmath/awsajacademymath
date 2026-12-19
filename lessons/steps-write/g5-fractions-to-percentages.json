@@ -318,5 +318,21 @@
    "1,250 + 3,680 = 4,930."
   ],
   "answer": "1,250 + 3,680 = 4,930."
+ },
+ "warm-2": {
+  "goal": "We find: b in 3b = 21.",
+  "steps": [
+   "3b means 3 groups of b.",
+   "Undo × 3: share 21 into 3 equal parts.",
+   "21 ÷ 3 = 7. Check: 3 × 7 = 21.",
+   "So b = 7."
+  ],
+  "why": "Dividing undoes multiplying, so b is 21 ÷ 3.",
+  "say": [
+   "Divide undoes multiply.",
+   "21 ÷ 3 = 7.",
+   "b = 7."
+  ],
+  "answer": "b = 7."
  }
 }

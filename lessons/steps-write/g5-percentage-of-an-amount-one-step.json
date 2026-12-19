@@ -331,5 +331,21 @@
    "4 + 4 = 8."
   ],
   "answer": "A cube has 8 vertices."
+ },
+ "warm-2": {
+  "goal": "We find: x in x + 15 = 40.",
+  "steps": [
+   "Undo + 15: take 15 away from 40.",
+   "40 − 15 = 25.",
+   "Check: 25 + 15 = 40.",
+   "So x = 25."
+  ],
+  "why": "Subtracting undoes adding, so x is 40 − 15.",
+  "say": [
+   "Subtract undoes add.",
+   "40 − 15 = 25.",
+   "x = 25."
+  ],
+  "answer": "x = 25."
  }
 }

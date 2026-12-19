@@ -14,5 +14,178 @@
    "Say the square units."
   ],
   "answer": "The area is 24 square cm."
+ },
+ "exit-0": {
+  "goal": "We find: 8.4 − 2.15 with the column method.",
+  "steps": [
+   "Write 8.4 as 8.40, over 2.15. Line up the decimal points.",
+   "Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths.",
+   "Now tenths 3 and hundredths 10. 10 − 5 = 5.",
+   "Tenths: 3 − 1 = 2. Ones: 8 − 2 = 6.",
+   "So 8.40 − 2.15 = 6.25."
+  ],
+  "why": "Lining up the decimal points puts each digit under the same place, so we take away like from like.",
+  "say": [
+   "8.4 is the same as 8.40.",
+   "0 − 5: exchange 1 tenth.",
+   "8.40 − 2.15 = 6.25."
+  ],
+  "answer": "8.4 − 2.15 = 6.25.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 9.5 − 3.82.",
+  "steps": [
+   "Write 9.5 as 9.50, over 3.82. Line up the decimal points.",
+   "Hundredths: 0 is less than 2. Exchange 1 tenth: tenths 4, hundredths 10.",
+   "10 − 2 = 8.",
+   "Tenths: 4 is less than 8. Exchange 1 one: ones 8, tenths 14.",
+   "14 − 8 = 6. Ones: 8 − 3 = 5.",
+   "So 9.50 − 3.82 = 5.68."
+  ],
+  "why": "Lining up the decimal points puts each digit under the same place, so we take away like from like.",
+  "say": [
+   "9.5 is the same as 9.50.",
+   "I exchange twice.",
+   "9.50 − 3.82 = 5.68."
+  ],
+  "answer": "9.5 − 3.82 = 5.68."
+ },
+ "ido-0": {
+  "goal": "We find: 6.73 − 1.3, with a placeholder 0.",
+  "steps": [
+   "Write 1.3 as 1.30, under 6.73. Line up the decimal points.",
+   "Hundredths: 3 − 0 = 3.",
+   "Tenths: 7 − 3 = 4. Ones: 6 − 1 = 5.",
+   "So 6.73 − 1.30 = 5.43."
+  ],
+  "why": "The placeholder 0 shows 0 hundredths, so every digit sits under the same place.",
+  "say": [
+   "1.3 is the same as 1.30.",
+   "Points under points.",
+   "6.73 − 1.30 = 5.43."
+  ],
+  "answer": "6.73 − 1.30 = 5.43."
+ },
+ "ido-1": {
+  "goal": "We find: 3.18 − 1.6.",
+  "steps": [
+   "Write 1.6 as 1.60, under 3.18. Line up the decimal points.",
+   "Hundredths: 8 − 0 = 8.",
+   "Tenths: 1 is less than 6. Exchange 1 one for 10 tenths.",
+   "Now ones 2 and tenths 11. 11 − 6 = 5.",
+   "Ones: 2 − 1 = 1.",
+   "So 3.18 − 1.60 = 1.58."
+  ],
+  "why": "There are not enough tenths, so 1 one becomes 10 tenths. The number keeps its value.",
+  "say": [
+   "1.6 is the same as 1.60.",
+   "Exchange 1 one for 10 tenths.",
+   "3.18 − 1.60 = 1.58."
+  ],
+  "answer": "3.18 − 1.60 = 1.58."
+ },
+ "pre-0": {
+  "goal": "We find: 8.6 − 4.3.",
+  "steps": [
+   "Write 8.6 over 4.3. Line up the decimal points.",
+   "Tenths: 6 − 3 = 3.",
+   "Ones: 8 − 4 = 4.",
+   "So 8.6 − 4.3 = 4.3."
+  ],
+  "why": "Lining up the decimal points puts each digit under the same place, so we take away like from like.",
+  "say": [
+   "Points under points.",
+   "Tenths from tenths, ones from ones.",
+   "8.6 − 4.3 = 4.3."
+  ],
+  "answer": "8.6 − 4.3 = 4.3."
+ },
+ "wedo-0": {
+  "goal": "We find: 5.36 − 1.2 with the column method.",
+  "steps": [
+   "Write 1.2 as 1.20, under 5.36. Line up the decimal points.",
+   "Hundredths: 6 − 0 = 6.",
+   "Tenths: 3 − 2 = 1. Ones: 5 − 1 = 4.",
+   "So 5.36 − 1.20 = 4.16."
+  ],
+  "why": "The placeholder 0 shows 0 hundredths, so every digit sits under the same place.",
+  "say": [
+   "1.2 is the same as 1.20.",
+   "Points under points.",
+   "5.36 − 1.20 = 4.16."
+  ],
+  "answer": "5.36 − 1.20 = 4.16."
+ },
+ "youdo-0": {
+  "goal": "We find: 5.36 − 3.5 with the column method.",
+  "steps": [
+   "Write 3.5 as 3.50, under 5.36. Line up the decimal points.",
+   "Hundredths: 6 − 0 = 6.",
+   "Tenths: 3 is less than 5. Exchange 1 one for 10 tenths.",
+   "Now ones 4 and tenths 13. 13 − 5 = 8.",
+   "Ones: 4 − 3 = 1.",
+   "So 5.36 − 3.50 = 1.86."
+  ],
+  "why": "There are not enough tenths, so 1 one becomes 10 tenths. The number keeps its value.",
+  "say": [
+   "3.5 is the same as 3.50.",
+   "Exchange 1 one for 10 tenths.",
+   "5.36 − 3.50 = 1.86."
+  ],
+  "answer": "5.36 − 3.50 = 1.86."
+ },
+ "youdo-1": {
+  "goal": "We find: 4.7 − 1.35 with the column method.",
+  "steps": [
+   "Write 4.7 as 4.70, over 1.35. Line up the decimal points.",
+   "Hundredths: 0 is less than 5. Exchange 1 tenth for 10 hundredths.",
+   "Now tenths 6 and hundredths 10. 10 − 5 = 5.",
+   "Tenths: 6 − 3 = 3. Ones: 4 − 1 = 3.",
+   "So 4.70 − 1.35 = 3.35."
+  ],
+  "why": "The top number needs the placeholder 0 so we can exchange 1 tenth for 10 hundredths.",
+  "say": [
+   "4.7 is the same as 4.70.",
+   "0 − 5: exchange 1 tenth.",
+   "4.70 − 1.35 = 3.35."
+  ],
+  "answer": "4.70 − 1.35 = 3.35."
+ },
+ "youdo-2": {
+  "goal": "We find: 9.59 − 1.8 with the column method.",
+  "steps": [
+   "Write 1.8 as 1.80, under 9.59. Line up the decimal points.",
+   "Hundredths: 9 − 0 = 9.",
+   "Tenths: 5 is less than 8. Exchange 1 one for 10 tenths.",
+   "Now ones 8 and tenths 15. 15 − 8 = 7.",
+   "Ones: 8 − 1 = 7.",
+   "So 9.59 − 1.80 = 7.79."
+  ],
+  "why": "There are not enough tenths, so 1 one becomes 10 tenths. The number keeps its value.",
+  "say": [
+   "1.8 is the same as 1.80.",
+   "Exchange 1 one for 10 tenths.",
+   "9.59 − 1.80 = 7.79."
+  ],
+  "answer": "9.59 − 1.80 = 7.79."
+ },
+ "youdo-5": {
+  "goal": "We find: how long the plank is now.",
+  "steps": [
+   "Bar model: the whole is 2.6 m. Take away 0.52 m.",
+   "Write 2.6 as 2.60, over 0.52. Line up the decimal points.",
+   "Hundredths: 0 is less than 2. Exchange 1 tenth: tenths 5, hundredths 10.",
+   "10 − 2 = 8. Tenths: 5 − 5 = 0.",
+   "Ones: 2 − 0 = 2.",
+   "So 2.60 − 0.52 = 2.08. The plank is 2.08 m long."
+  ],
+  "why": "The part cut off is taken away from the whole plank, so we subtract.",
+  "say": [
+   "2.6 is the same as 2.60.",
+   "Take away the part cut off.",
+   "The plank is 2.08 m."
+  ],
+  "answer": "2.60 − 0.52 = 2.08. The plank is 2.08 m long."
  }
 }

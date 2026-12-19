@@ -13,5 +13,24 @@
    "9 twelfths = 3 fourths."
   ],
   "answer": "9/12 = 3/4 (3 fourths)"
+ },
+ "warm-2": {
+  "goal": "We find: 3.45 + 1.2.",
+  "steps": [
+   "Write 3.45 over 1.2. Line up the decimal points.",
+   "1.2 is 1.20.",
+   "Hundredths: 5 + 0 = 5.",
+   "Tenths: 4 + 2 = 6.",
+   "Ones: 3 + 1 = 4.",
+   "So 3.45 + 1.2 = 4.65."
+  ],
+  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Add each place.",
+   "3.45 + 1.2 = 4.65."
+  ],
+  "answer": "3.45 + 1.2 = 4.65."
  }
 }

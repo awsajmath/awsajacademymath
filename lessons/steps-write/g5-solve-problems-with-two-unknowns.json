@@ -32,5 +32,211 @@
    "6,432 − 2,519 = 3,913."
   ],
   "answer": "6,432 − 2,519 = 3,913."
+ },
+ "exit-0": {
+  "goal": "We find: a and b, when a + b = 13 and a is 5 more than b.",
+  "steps": [
+   "Draw 2 bars. b is the short bar. a is b and 5 more.",
+   "Take away the extra 5: 13 − 5 = 8.",
+   "Share 8 into 2 equal parts: 8 ÷ 2 = 4. b is 4.",
+   "Add 5 to get a: 4 + 5 = 9.",
+   "Check: 4 + 9 = 13.",
+   "So b = 4 and a = 9."
+  ],
+  "why": "Taking away the extra 5 leaves 2 equal bars, so we can share.",
+  "say": [
+   "Take away the difference.",
+   "13 − 5 = 8.",
+   "b = 8 ÷ 2 = 4.",
+   "a = 4 + 5 = 9."
+  ],
+  "answer": "b = 4, a = 9",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: p and q, when p + q = 30 and q is double p.",
+  "steps": [
+   "Draw 2 bars. p is 1 part. q is 2 parts the same size.",
+   "The bars make 30. That is 3 equal parts.",
+   "Share 30 into 3 equal parts: 30 ÷ 3 = 10.",
+   "p is 1 part: 10. q is 2 parts: 20.",
+   "Check: 10 + 20 = 30.",
+   "So p = 10 and q = 20."
+  ],
+  "why": "q is double p, so the sum is 3 equal parts.",
+  "say": [
+   "q is 2 parts.",
+   "30 is 3 parts.",
+   "30 ÷ 3 = 10.",
+   "p = 10, q = 20."
+  ],
+  "answer": "p = 10, q = 20"
+ },
+ "ido-0": {
+  "goal": "We find: a and b, when a + b = 30 and a is 4 more than b.",
+  "steps": [
+   "Draw 2 bars. b is the short bar. a is b and 4 more.",
+   "Take away the extra 4: 30 − 4 = 26.",
+   "Share 26 into 2 equal parts: 26 ÷ 2 = 13. b is 13.",
+   "Add 4 to get a: 13 + 4 = 17.",
+   "Check: 13 + 17 = 30.",
+   "So 30 − 4 = 26, b = 13 and a = 17."
+  ],
+  "why": "Taking away the extra 4 leaves 2 equal bars, so we can share.",
+  "say": [
+   "Take away the difference.",
+   "30 − 4 = 26.",
+   "b = 26 ÷ 2 = 13.",
+   "a = 13 + 4 = 17."
+  ],
+  "answer": "30 − 4 = 26, b = 13, a = 17"
+ },
+ "pre-2": {
+  "goal": "We find: d in 3d + 2 = 32",
+  "steps": [
+   "Undo + 2 first: take 2 away from 32.",
+   "32 − 2 = 30. Now 3d = 30.",
+   "Then share 30 into 3 equal parts: 30 ÷ 3 = 10.",
+   "Check: 3 × 10 + 2 = 32.",
+   "So d = 10."
+  ],
+  "why": "We undo the steps in reverse order: first + 2, then × 3.",
+  "say": [
+   "Undo + 2 first.",
+   "32 − 2 = 30.",
+   "30 ÷ 3 = 10.",
+   "So d = 10."
+  ],
+  "answer": "d = 10"
+ },
+ "wedo-0": {
+  "goal": "We find: c and d, when c + d = 20 and d is 4 less than c.",
+  "steps": [
+   "Draw 2 bars. d is the short bar. c is d and 4 more.",
+   "Take away the extra 4: 20 − 4 = 16.",
+   "Share 16 into 2 equal parts: 16 ÷ 2 = 8. d is 8.",
+   "Add 4 to get c: 8 + 4 = 12.",
+   "Check: 8 + 12 = 20.",
+   "So 20 − 4 = 16, d = 8 and c = 12."
+  ],
+  "why": "Taking away the extra 4 leaves 2 equal bars, so we can share.",
+  "say": [
+   "Take away the difference.",
+   "20 − 4 = 16.",
+   "d = 16 ÷ 2 = 8.",
+   "c = 8 + 4 = 12."
+  ],
+  "answer": "20 − 4 = 16, d = 8, c = 12"
+ },
+ "wedo-1": {
+  "goal": "We find: e and f, when e + f = 51 and e is 13 more than f.",
+  "steps": [
+   "Draw 2 bars. f is the short bar. e is f and 13 more.",
+   "Take away the extra 13: 51 − 13 = 38.",
+   "Share 38 into 2 equal parts: 38 ÷ 2 = 19. f is 19.",
+   "Add 13 to get e: 19 + 13 = 32.",
+   "Check: 19 + 32 = 51.",
+   "So f = 19 and e = 32."
+  ],
+  "why": "Taking away the extra 13 leaves 2 equal bars, so we can share.",
+  "say": [
+   "Take away the difference.",
+   "51 − 13 = 38.",
+   "f = 38 ÷ 2 = 19.",
+   "e = 19 + 13 = 32."
+  ],
+  "answer": "51 − 13 = 38, 38 ÷ 2 = 19: f = 19, e = 32"
+ },
+ "youdo-0": {
+  "goal": "We find: a and b, when a + b = 17 and a is 5 more than b.",
+  "steps": [
+   "Draw 2 bars. b is the short bar. a is b and 5 more.",
+   "Take away the extra 5: 17 − 5 = 12.",
+   "Share 12 into 2 equal parts: 12 ÷ 2 = 6. b is 6.",
+   "Add 5 to get a: 6 + 5 = 11.",
+   "Check: 6 + 11 = 17.",
+   "So 17 − 5 = 12, b = 6 and a = 11."
+  ],
+  "why": "Taking away the extra 5 leaves 2 equal bars, so we can share.",
+  "say": [
+   "Take away the difference.",
+   "17 − 5 = 12.",
+   "b = 12 ÷ 2 = 6.",
+   "a = 6 + 5 = 11."
+  ],
+  "answer": "17 − 5 = 12, b = 6, a = 11"
+ },
+ "youdo-2": {
+  "goal": "We find: r and s, when r + s = 18 and s is half of r.",
+  "steps": [
+   "s is half of r, so r is double s.",
+   "Draw 2 bars. s is 1 part. r is 2 parts the same size.",
+   "The bars make 18. That is 3 equal parts.",
+   "Share 18 into 3 equal parts: 18 ÷ 3 = 6. s is 6.",
+   "r is 2 parts: 12. Check: 6 + 12 = 18.",
+   "So s = 6 and r = 12."
+  ],
+  "why": "r is double s, so the sum is 3 equal parts.",
+  "say": [
+   "r is double s.",
+   "18 is 3 parts.",
+   "18 ÷ 3 = 6.",
+   "s = 6, r = 12."
+  ],
+  "answer": "s = 6, r = 12"
+ },
+ "youdo-3": {
+  "goal": "We find: 2 numbers with a sum of 40 when one is 12 more.",
+  "steps": [
+   "Draw 2 bars. The smaller is the short bar. The larger is 12 more.",
+   "Take away the extra 12: 40 − 12 = 28.",
+   "Share 28 into 2 equal parts: 28 ÷ 2 = 14. The smaller is 14.",
+   "Add 12 to get the larger: 14 + 12 = 26.",
+   "Check: 14 + 26 = 40.",
+   "So the smaller number is 14 and the larger number is 26."
+  ],
+  "why": "Taking away the extra 12 leaves 2 equal bars, so we can share.",
+  "say": [
+   "Take away the difference.",
+   "40 − 12 = 28.",
+   "28 ÷ 2 = 14.",
+   "14 + 12 = 26."
+  ],
+  "answer": "40 − 12 = 28, 28 ÷ 2 = 14: smaller = 14, larger = 26"
+ },
+ "youdo-7": {
+  "goal": "We find: x and y, when x + y = 184 and x − y = 56.",
+  "steps": [
+   "x − y = 56, so x is 56 more than y. Draw 2 bars.",
+   "Take away the extra 56: 184 − 56 = 128.",
+   "Share 128 into 2 equal parts: 128 ÷ 2 = 64. y is 64.",
+   "Add 56 to get x: 64 + 56 = 120.",
+   "Check: 120 + 64 = 184.",
+   "So x = 120 and y = 64."
+  ],
+  "why": "Taking away the extra 56 leaves 2 equal bars, so we can share.",
+  "say": [
+   "x is 56 more.",
+   "184 − 56 = 128.",
+   "y = 128 ÷ 2 = 64.",
+   "x = 64 + 56 = 120."
+  ],
+  "answer": "184 − 56 = 128, 128 ÷ 2 = 64: x = 120, y = 64"
+ },
+ "pre-0": {
+  "goal": "We find: 12 shared into 2 equal parts.",
+  "steps": [
+   "Draw a bar for 12. Split it into 2 equal parts.",
+   "Deal 12 into the parts, 1 at a time. Each part is 6.",
+   "Check: 6 + 6 = 12.",
+   "So each part is 6."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "2 equal parts.",
+   "Each part is 6.",
+   "Half of 12 is 6."
+  ],
+  "answer": "Each part is 6."
  }
 }

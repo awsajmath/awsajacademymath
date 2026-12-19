@@ -47,5 +47,21 @@
    "603 − 257 = 346."
   ],
   "answer": "603 − 257 = 346."
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in ? × 5 = 30",
+  "steps": [
+   "Undo × 5: share 30 into 5 equal parts.",
+   "30 ÷ 5 = 6.",
+   "Check: 6 × 5 = 30.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "Dividing undoes multiplying, so 30 ÷ 5 gives the missing number.",
+  "say": [
+   "What times 5 is 30?",
+   "Divide undoes multiply.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30. The missing number is 6."
  }
 }

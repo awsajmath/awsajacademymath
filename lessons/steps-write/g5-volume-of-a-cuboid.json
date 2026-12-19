@@ -14,5 +14,22 @@
    "Say the square units."
   ],
   "answer": "The area is 24 cm²."
+ },
+ "warm-3": {
+  "goal": "We find: 3.25 − 1.1.",
+  "steps": [
+   "Write 3.25 over 1.1. Line up the decimal points.",
+   "1.1 is 1.10.",
+   "Hundredths: 5 − 0 = 5. Tenths: 2 − 1 = 1.",
+   "Ones: 3 − 1 = 2.",
+   "So 3.25 − 1.1 = 2.15."
+  ],
+  "why": "Writing 0 fills the empty place, so each place takes away from the same place.",
+  "say": [
+   "1.1 is 1.10.",
+   "Take away each column.",
+   "3.25 − 1.1 = 2.15."
+  ],
+  "answer": "3.25 − 1.1 = 2.15."
  }
 }

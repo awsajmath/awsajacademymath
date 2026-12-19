@@ -267,5 +267,21 @@
    "The whole is 18."
   ],
   "answer": "1/3 of 18 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: how many on each plate when we share 12 onto 3.",
+  "steps": [
+   "Draw a bar for 12. Split it into 3 equal parts.",
+   "Deal 12 into the parts, 1 at a time. Each part is 4.",
+   "Check: 4 + 4 + 4 = 12.",
+   "So 12 shared onto 3 plates is 4 on each plate."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "3 equal parts.",
+   "Each part is 4.",
+   "4 on each plate."
+  ],
+  "answer": "4 on each plate."
  }
 }

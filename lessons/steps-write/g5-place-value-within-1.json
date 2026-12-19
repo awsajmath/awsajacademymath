@@ -15,5 +15,21 @@
    "Write each answer on top."
   ],
   "answer": "4,236 ÷ 6 = 706."
+ },
+ "warm-3": {
+  "goal": "We find: 0.3 + 0.4.",
+  "steps": [
+   "0.3 is 3 tenths. 0.4 is 4 tenths.",
+   "3 + 4 = 7. That is 7 tenths.",
+   "7 tenths is 0.7.",
+   "So 0.3 + 0.4 = 0.7."
+  ],
+  "why": "Tenths add like ones: 3 tenths and 4 tenths make 7 tenths.",
+  "say": [
+   "3 tenths and 4 tenths.",
+   "That is 7 tenths.",
+   "0.3 + 0.4 = 0.7."
+  ],
+  "answer": "0.3 + 0.4 = 0.7."
  }
 }

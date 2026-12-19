@@ -13,5 +13,21 @@
    "2 kg = 2,000 g."
   ],
   "answer": "2 kg = 2,000 g."
+ },
+ "pre-1": {
+  "goal": "We find: a in a + 3 = 10",
+  "steps": [
+   "Undo + 3: take 3 away from 10.",
+   "10 − 3 = 7.",
+   "Check: 7 + 3 = 10.",
+   "So a = 7."
+  ],
+  "why": "Subtracting undoes adding, so a is 10 − 3.",
+  "say": [
+   "Subtract undoes add.",
+   "10 − 3 = 7.",
+   "So a = 7."
+  ],
+  "answer": "a = 7"
  }
 }
