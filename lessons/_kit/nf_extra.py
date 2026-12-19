@@ -111,4 +111,29 @@ def extra(g):
         except ImportError:
             continue
         S.extend(m.extra(g))
+    S.extend(coins(g))   # 19 Dec: always last, so the sheet codes of the skills above keep their numbers
     return S
+
+
+def coins(g):
+    """Dirham coins (Tim 19 Dec): Qatar's coins are 1, 5, 10, 25 and 50 dirhams; 100 dh = QR 1.
+    The money picture sits on the left and the answer box on the right."""
+    rng = random.Random('nf-coins-' + g)
+    out, seen = [], set()
+    if g == 'G2':   # CCSS 2.MD.C.8: coins, the cents of Qatar
+        while len(out) < 40:
+            c = sorted((rng.choice([50, 25, 10, 10, 5, 5, 1]) for _ in range(rng.randint(2, 6))), reverse=True)
+            t = sum(c)
+            if t > 99 or tuple(c) in seen: continue
+            seen.add(tuple(c)); out.append({'s': 'G2-x-coins', 't': 'How much money? □ dh', 'a': str(t), 'g': {'k': 'money', 'v': [], 'c': c}})
+        return [skill('G2-x-coins', 'Count the dirhams (coins to 100 dh)', out)]
+    if g == 'G4':   # CCSS 4.MD.A.2: money in decimals
+        while len(out) < 40:
+            v = sorted((rng.choice([10, 5, 1, 1]) for _ in range(rng.randint(1, 3))), reverse=True)
+            c = sorted((rng.choice([50, 25, 25, 10, 5]) for _ in range(rng.randint(1, 3))), reverse=True)
+            if len(v) + len(c) > 6 or (tuple(v), tuple(c)) in seen: continue
+            cents = sum(v) * 100 + sum(c)
+            if cents % 100 == 0: continue
+            seen.add((tuple(v), tuple(c))); out.append({'s': 'G4-x-coins', 't': 'How much money? QR □', 'a': qr(cents), 'g': {'k': 'money', 'v': v, 'c': c}})
+        return [skill('G4-x-coins', 'Count notes and coins (QR 12.75)', out)]
+    return []

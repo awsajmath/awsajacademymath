@@ -124,7 +124,7 @@ for g in ['K', 'G1', 'G2', 'G3', 'G4', 'G5']:
         for f in s['facts']:
             n += 1; t, a, G = f['t'], f['a'], f.get('g')
             if G and G['k'] == 'clock': ok = a == '%d:%02d' % (G['h'], G['m'])
-            elif G and G['k'] == 'money': ok = int(a) == sum(G['v'])
+            elif G and G['k'] == 'money': ok = (int(a) == sum(G['c'])) if not G['v'] else (round(float(a) * 100) == sum(G['v']) * 100 + sum(G.get('c', [])))
             elif G and G['k'] == 'frac':   # n of d equal parts shaded, answer n/d; the shape must have d parts
                 ok = a == '%d/%d' % (G['n'], G['d']) and 0 < G['n'] <= G['d'] and G['sh'] in ('bar', 'circle', 'rect') and (G['sh'] != 'rect' or G['d'] in (4, 6, 8, 9, 10, 12))
             else: ok = check(t, a)
