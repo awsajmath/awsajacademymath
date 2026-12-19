@@ -278,7 +278,7 @@ function common(it, L, tag, msg) {
       { id: 1, created_at: '2026-11-26T09:00:00Z', lesson: 'G2_The_3_times_table', grade: 'G2', title: 'The 3 times-table', view: 'slide', slide: 4, section: 'We Do', kind: 'Mistake/error', note: 'old style note', name: 'Ms C', status: 'open' },
       { id: 4, created_at: '2026-11-25T09:00:00Z', type: 'general', lesson: 'site', view: 'home', tags: '["Idea"]', text: 'dark mode please', note: 'dark mode please', status: 'open' }];
     const { p, rec } = await open(b, { fb: 'ok', items });
-    await p.addInitScript(() => localStorage.setItem('awsaj_trk', JSON.stringify({ token: 'tok', teacher: { id: 't1', name: 'Tim' } })));
+    await p.addInitScript(() => localStorage.setItem('awsaj_trk', JSON.stringify({ token: 'tok', teacher: { id: 1, name: 'Tim' } })));
     await p.goto(`${SITE}/lessons/feedback.html`); await p.waitForTimeout(800);
     const v = await p.evaluate(() => ({ n: document.querySelectorAll('#items .it').length, tools: document.getElementById('byTool').textContent, probs: document.getElementById('byProblem').textContent,
       types: document.getElementById('byType').textContent, who: document.getElementById('who').textContent, banner: document.getElementById('banner').textContent, done: document.querySelectorAll('#items button[data-st="done"]').length }));
@@ -295,13 +295,14 @@ function common(it, L, tag, msg) {
     ok(await p.evaluate(() => document.querySelectorAll('#items .it').length) === 1, 'viewer: grade filter (old-style row)');
     await p.click('#fClear');
     await p.click('#items button[data-st="done"] >> nth=0'); await p.waitForTimeout(300);
-    ok(rec.posts.some(x => x.status && x.status.row === 3 && !('id' in x.status) && x.status.status === 'done'), 'viewer: Mark done posts the status (row, no id field)');
+    ok(rec.posts.some(x => x.status && x.status.row === 3 && x.status.id === 3 && x.status.status === 'done'), 'viewer: Mark done posts the status (id + row: the live tracker reads id)');
     ok(!rec.errs.length, `viewer: errors ${rec.errs.join(' | ')}`);
     await p.close();
   }
   // 10. the viewer when the route is missing: the friendly message and this browser's waiting notes
   {
     const { p, rec } = await open(b, { fb: 'missing' });
+    await p.addInitScript(() => localStorage.setItem('awsaj_trk', JSON.stringify({ token: 'tok', teacher: { id: 1, name: 'Tim' } })));   // Tim only (18 Dec)
     await p.addInitScript(() => localStorage.setItem('awsaj_feedback_queue', JSON.stringify([
       { type: 'problem', lesson: 'G4_Multiples', grade: 'G4', title: 'Multiples', problem: 'youdo-2', problemLabel: 'You Do 3', tags: ['Too hard'], text: 'waiting note', note: 'waiting note', at: '2026-11-27T08:00:00Z', view: 'slide', slide: 12, cid: 'q1' },
       { type: 'tool', lesson: 'G4_Multiples', grade: 'G4', title: 'Multiples', tool: 'pvchart', toolCfg: { k: 'pvchart', digits: 372 }, tags: ['Tool problem'], text: 'chart too small', note: 'chart too small', at: '2026-11-27T08:05:00Z', view: 'slide', slide: 3, cid: 'q2' }])));
