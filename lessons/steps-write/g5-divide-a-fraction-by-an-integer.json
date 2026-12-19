@@ -15,5 +15,21 @@
    "4.7 × 100 = 470."
   ],
   "answer": "4.7 × 100 = 470."
+ },
+ "warm-1": {
+  "goal": "We find: 2 fifths × 3.",
+  "steps": [
+   "2 fifths × 3 is 3 groups of 2/5.",
+   "Multiply the numerator: 2 × 3 = 6. The denominator stays 5.",
+   "5 fifths make 1 whole. 6 fifths is 1 whole and 1 fifth.",
+   "So 2 fifths × 3 is 6/5 = 1 1/5."
+  ],
+  "why": "3 groups of 2 fifths is 6 fifths, and 5 fifths make 1 whole.",
+  "say": [
+   "3 groups of 2 fifths.",
+   "That is 6 fifths.",
+   "6 fifths is 1 1/5."
+  ],
+  "answer": "6/5 (6 fifths) = 1 1/5."
  }
 }

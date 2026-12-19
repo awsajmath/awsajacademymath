@@ -1,0 +1,20 @@
+{
+ "warm-3": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "It is 4 cm long, 3 cm wide and 2 cm tall.",
+   "1 layer: 4 × 3 = 12 cubes.",
+   "There are 2 layers.",
+   "2 layers: 12 × 2 = 24.",
+   "So the volume is 24 cm³."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 4 × 3.",
+   "4 × 3 = 12.",
+   "12 × 2 = 24.",
+   "The volume is 24 cm³."
+  ],
+  "answer": "The volume is 24 cm³."
+ }
+}

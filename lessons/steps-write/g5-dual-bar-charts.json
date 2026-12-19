@@ -17,5 +17,37 @@
    "3,425 + 2,750 = 6,175."
   ],
   "answer": "3,425 + 2,750 = 6,175."
+ },
+ "warm-1": {
+  "goal": "We find: the volume of 4 cm × 3 cm × 2 cm.",
+  "steps": [
+   "1 layer: 4 × 3 = 12 cubes.",
+   "There are 2 layers.",
+   "12 × 2 = 24.",
+   "So the volume is 24 cm³."
+  ],
+  "why": "Volume counts the cubes: 1 layer, times the number of layers.",
+  "say": [
+   "Volume counts the cubes.",
+   "4 × 3 = 12.",
+   "12 × 2 = 24 cm³."
+  ],
+  "answer": "The volume is 24 cm³."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of a 6 cm by 4 cm by 2 cm cuboid.",
+  "steps": [
+   "1 layer: 6 × 4 = 24 cubes.",
+   "There are 2 layers.",
+   "24 × 2 = 48.",
+   "So the volume is 48 cm³."
+  ],
+  "why": "Volume counts the cubes: 1 layer, times the number of layers.",
+  "say": [
+   "Volume counts the cubes.",
+   "6 × 4 = 24.",
+   "24 × 2 = 48 cm³."
+  ],
+  "answer": "The volume is 48 cm³."
  }
 }

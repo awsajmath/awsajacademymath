@@ -48,5 +48,39 @@
    "180 − 132 = 48."
   ],
   "answer": "180 − 132 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: 3/4 × 8.",
+  "steps": [
+   "3/4 × 8 is 8 groups of 3/4.",
+   "Multiply the numerator: 3 × 8 = 24. The denominator stays 4.",
+   "4 fourths make 1 whole: 24 ÷ 4 = 6.",
+   "So 3/4 × 8 is 24/4 = 6."
+  ],
+  "why": "Every group is fourths, so we count fourths: 8 groups of 3 make 24.",
+  "say": [
+   "8 groups of 3/4.",
+   "3 × 8 = 24.",
+   "The answer is 24/4 = 6."
+  ],
+  "answer": "24/4 = 6"
+ },
+ "warm-2": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The cuboid is 6 cm by 2 cm by 3 cm.",
+   "1 layer: 6 × 2 = 12 cubes.",
+   "There are 3 layers.",
+   "3 layers: 12 × 3 = 36.",
+   "So the volume is 36 cubic cm."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 6 × 2.",
+   "6 × 2 = 12.",
+   "12 × 3 = 36.",
+   "The volume is 36 cubic cm."
+  ],
+  "answer": "The volume is 36 cubic cm."
  }
 }

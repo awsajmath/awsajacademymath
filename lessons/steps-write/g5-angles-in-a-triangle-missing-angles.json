@@ -49,5 +49,23 @@
   ],
   "answer": "180° − 125° = 55°, so c = 55°.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The cuboid is 5 cm by 2 cm by 3 cm.",
+   "1 layer: 5 × 2 = 10 cubes.",
+   "There are 3 layers.",
+   "3 layers: 10 × 3 = 30.",
+   "So the volume is 30 cubic cm."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 5 × 2.",
+   "5 × 2 = 10.",
+   "10 × 3 = 30.",
+   "The volume is 30 cubic cm."
+  ],
+  "answer": "The volume is 30 cubic cm."
  }
 }

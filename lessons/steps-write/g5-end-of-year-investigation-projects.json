@@ -82,5 +82,42 @@
    "25 × 4 = 100."
   ],
   "answer": "25 × 4 = 100."
+ },
+ "exit-0": {
+  "goal": "We find: the volume of the box.",
+  "steps": [
+   "The box is 3 cm long, 2 cm wide and 5 cm tall.",
+   "1 layer: 3 × 2 = 6 cubes.",
+   "There are 5 layers.",
+   "5 layers: 6 × 5 = 30.",
+   "So the volume is 30 cm³."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 3 × 2.",
+   "3 × 2 = 6.",
+   "6 × 5 = 30.",
+   "The volume is 30 cm³."
+  ],
+  "answer": "The volume is 30 cm³.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The cuboid is 3 by 2 by 2.",
+   "1 layer: 3 × 2 = 6 cubes.",
+   "There are 2 layers.",
+   "2 layers: 6 × 2 = 12.",
+   "So the volume is 12 cm³."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 3 × 2.",
+   "3 × 2 = 6.",
+   "6 × 2 = 12.",
+   "The volume is 12 cm³."
+  ],
+  "answer": "The volume is 12 cm³."
  }
 }

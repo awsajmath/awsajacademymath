@@ -151,5 +151,21 @@
    "1.75 + 0.8 = 2.55."
   ],
   "answer": "2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)"
+ },
+ "warm-1": {
+  "goal": "We find: the volume of a 2 by 2 by 2 cube.",
+  "steps": [
+   "1 layer: 2 × 2 = 4 cubes.",
+   "There are 2 layers.",
+   "4 × 2 = 8.",
+   "So the volume is 8 cm³."
+  ],
+  "why": "Volume counts the unit cubes: 1 layer, times the number of layers.",
+  "say": [
+   "Volume counts the unit cubes.",
+   "2 × 2 = 4.",
+   "4 × 2 = 8 cm³."
+  ],
+  "answer": "The volume is 8 cm³."
  }
 }

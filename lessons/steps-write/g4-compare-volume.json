@@ -307,5 +307,20 @@
    "438 + 275 = 713."
   ],
   "answer": "438 + 275 = 713."
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes are in the tower.",
+  "steps": [
+   "Start at the bottom cube.",
+   "Touch each cube once and count up: 1, 2, 3, 4.",
+   "So there are 4 cubes in the tower."
+  ],
+  "why": "Touching each cube once means we count every cube one time.",
+  "say": [
+   "I touch each cube once.",
+   "There are 4 cubes."
+  ],
+  "answer": "4 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

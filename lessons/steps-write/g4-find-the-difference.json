@@ -13,5 +13,254 @@
    "3 + 4 = 7."
   ],
   "answer": "3 + 4 = 7."
+ },
+ "exit-0": {
+  "goal": "We find: the difference between 5 and −4.",
+  "steps": [
+   "Mark −4 and 5 on the number line.",
+   "Jump to 0. From −4 up to 0 is 4.",
+   "From 0 up to 5 is 5.",
+   "Add the 2 parts: 4 + 5 = 9.",
+   "So 4 + 5 = 9. The difference is 9."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "4 + 5 = 9.",
+   "The difference is 9."
+  ],
+  "answer": "4 + 5 = 9. The difference is 9.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the difference between −11 and −7.",
+  "steps": [
+   "Mark −11 and −7 on the number line.",
+   "Both are below 0, so we do not cross 0.",
+   "Count the jumps up from −11: −10, −9, −8, −7.",
+   "That is 4 jumps.",
+   "So the difference is 4."
+  ],
+  "why": "Both numbers are on the same side of 0, so we count the jumps between them.",
+  "say": [
+   "Both are below 0.",
+   "I count the jumps.",
+   "−11 to −7: 4 jumps."
+  ],
+  "answer": "The difference is 4."
+ },
+ "ido-0": {
+  "goal": "We find: the difference between 3 and −2.",
+  "steps": [
+   "Mark 3 and −2 on the number line.",
+   "Jump to 0. From −2 up to 0 is 2 jumps.",
+   "From 0 up to 3 is 3 jumps.",
+   "Count the jumps in all: 2 + 3 = 5.",
+   "So it is 5 jumps. The difference is 5."
+  ],
+  "why": "The difference is how many jumps apart the 2 numbers are.",
+  "say": [
+   "I count the jumps.",
+   "−1, 0, 1, 2, 3.",
+   "The difference is 5."
+  ],
+  "answer": "5 jumps. The difference is 5."
+ },
+ "ido-1": {
+  "goal": "We find: the difference between 9 and −8.",
+  "steps": [
+   "Mark −8 and 9 on the number line.",
+   "Jump to 0. From −8 up to 0 is 8.",
+   "From 0 up to 9 is 9.",
+   "Add the 2 parts: 8 + 9 = 17.",
+   "So the difference is 17."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "8 + 9 = 17.",
+   "The difference is 17."
+  ],
+  "answer": "8 + 9 = 17. The difference is 17."
+ },
+ "ido-2": {
+  "goal": "We find: how many degrees warmer London is than Moscow.",
+  "steps": [
+   "Mark 8 °C and −7 °C on the thermometer.",
+   "Jump to 0. From −7 up to 0 is 7 degrees.",
+   "From 0 up to 8 is 8 degrees.",
+   "Add the 2 parts: 7 + 8 = 15.",
+   "So London is 15 °C warmer."
+  ],
+  "why": "Moscow is below 0 and London is above 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "7 + 8 = 15.",
+   "London is 15 °C warmer."
+  ],
+  "answer": "London is 15 °C warmer (7 + 8 = 15)."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number between −4 and −2.",
+  "steps": [
+   "−5, −4: each number is 1 more.",
+   "1 more than −4 is −3.",
+   "1 more than −3 is −2. That fits.",
+   "So the missing number is −3."
+  ],
+  "why": "Counting on, each number is 1 more than the one before.",
+  "say": [
+   "Each number is 1 more.",
+   "−5, −4, −3, −2.",
+   "The missing number is −3."
+  ],
+  "answer": "−3"
+ },
+ "wedo-0": {
+  "goal": "We find: the difference between −1 and 2.",
+  "steps": [
+   "Mark −1 and 2 on the number line.",
+   "Jump to 0. From −1 up to 0 is 1.",
+   "From 0 up to 2 is 2.",
+   "Add the 2 parts: 1 + 2 = 3.",
+   "So the difference is 3."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "1 + 2 = 3.",
+   "The difference is 3."
+  ],
+  "answer": "The difference is 3."
+ },
+ "wedo-1": {
+  "goal": "We find: the difference between −5 and 7.",
+  "steps": [
+   "Mark −5 and 7 on the number line.",
+   "Jump to 0. From −5 up to 0 is 5.",
+   "From 0 up to 7 is 7.",
+   "Add the 2 parts: 5 + 7 = 12.",
+   "So the difference is 12."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "5 + 7 = 12.",
+   "The difference is 12."
+  ],
+  "answer": "5 + 7 = 12. The difference is 12."
+ },
+ "youdo-0": {
+  "goal": "We find: the difference between 2 and −3.",
+  "steps": [
+   "Mark 2 and −3 on the number line.",
+   "Jump to 0. From −3 up to 0 is 3.",
+   "From 0 up to 2 is 2.",
+   "Add the 2 parts: 3 + 2 = 5.",
+   "So the difference is 5."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "3 + 2 = 5.",
+   "The difference is 5."
+  ],
+  "answer": "The difference is 5."
+ },
+ "youdo-1": {
+  "goal": "We find: the difference between −2 and 5.",
+  "steps": [
+   "Mark −2 and 5 on the number line.",
+   "Jump to 0. From −2 up to 0 is 2.",
+   "From 0 up to 5 is 5.",
+   "Add the 2 parts: 2 + 5 = 7.",
+   "So the difference is 7."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "2 + 5 = 7.",
+   "The difference is 7."
+  ],
+  "answer": "The difference is 7."
+ },
+ "youdo-2": {
+  "goal": "We find: the difference between 3 and −3.",
+  "steps": [
+   "Mark 3 and −3 on the number line.",
+   "Jump to 0. From −3 up to 0 is 3.",
+   "From 0 up to 3 is 3.",
+   "Add the 2 parts: 3 + 3 = 6.",
+   "So the difference is 6."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "3 + 3 = 6.",
+   "The difference is 6."
+  ],
+  "answer": "The difference is 6."
+ },
+ "youdo-3": {
+  "goal": "We find: the difference between 8 and −4.",
+  "steps": [
+   "Mark 8 and −4 on the number line.",
+   "Jump to 0. From −4 up to 0 is 4.",
+   "From 0 up to 8 is 8.",
+   "Add the 2 parts: 4 + 8 = 12.",
+   "So the difference is 12."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "4 + 8 = 12.",
+   "The difference is 12."
+  ],
+  "answer": "4 + 8 = 12. The difference is 12."
+ },
+ "youdo-4": {
+  "goal": "We find: how many floors up from floor −3 to floor 18.",
+  "steps": [
+   "Mark −3 and 18 on the number line.",
+   "Jump to 0. From floor −3 up to floor 0 is 3 floors.",
+   "From floor 0 up to floor 18 is 18 floors.",
+   "Add the 2 parts: 3 + 18 = 21.",
+   "So it is 21 floors up."
+  ],
+  "why": "Floor −3 is below 0, so we go up to 0 first, then on up.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "3 + 18 = 21.",
+   "It is 21 floors up."
+  ],
+  "answer": "21 floors up (3 + 18 = 21)."
+ },
+ "youdo-6": {
+  "goal": "We find: the difference between −32 and 65.",
+  "steps": [
+   "Mark −32 and 65 on the number line.",
+   "Jump to 0. From −32 up to 0 is 32.",
+   "From 0 up to 65 is 65.",
+   "Add the 2 parts: 32 + 65 = 97.",
+   "So the difference is 97."
+  ],
+  "why": "The 2 numbers are on each side of 0, so we add the 2 jumps.",
+  "say": [
+   "I jump to 0,",
+   "then from 0.",
+   "32 + 65 = 97.",
+   "The difference is 97."
+  ],
+  "answer": "32 + 65 = 97. The difference is 97."
  }
 }

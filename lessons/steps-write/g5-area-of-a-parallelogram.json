@@ -32,5 +32,21 @@
    "2,645 + 1,378 = 4,023."
   ],
   "answer": "2,645 + 1,378 = 4,023."
+ },
+ "warm-3": {
+  "goal": "We find: 2 thirds × 6.",
+  "steps": [
+   "2 thirds × 6 is 6 groups of 2/3.",
+   "Multiply the numerator: 2 × 6 = 12. That is 12 thirds.",
+   "3 thirds make 1 whole. 12 ÷ 3 = 4.",
+   "So 2 thirds × 6 is 12/3 = 4."
+  ],
+  "why": "6 groups of 2 thirds is 12 thirds, and 3 thirds make 1 whole.",
+  "say": [
+   "6 groups of 2 thirds.",
+   "That is 12 thirds.",
+   "12 thirds is 4 wholes."
+  ],
+  "answer": "2 thirds × 6 is 12/3 = 4."
  }
 }

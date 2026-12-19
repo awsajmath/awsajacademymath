@@ -34,5 +34,211 @@
    "2,450 + 380 = 2,830."
   ],
   "answer": "2,450 + 380 = 2,830."
+ },
+ "exit-0": {
+  "goal": "We find: 2 − 6 and −5 + 8.",
+  "steps": [
+   "2 − 6: from 2, jump down 2 to 0, then 4 more: −4.",
+   "−5 + 8: from −5, jump up 5 to 0, then 3 more: 3.",
+   "So 2 − 6 is −4 and −5 + 8 is 3."
+  ],
+  "why": "We cross 0 in 2 jumps: to 0, then past it.",
+  "say": [
+   "I cross 0",
+   "in 2 jumps:",
+   "to 0, then past it."
+  ],
+  "answer": "2 − 6 is −4; −5 + 8 is 3",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 4 less than 1.",
+  "steps": [
+   "Start at 1. − 4 means jump down 4.",
+   "1 jump takes you to 0.",
+   "3 more jumps down: −3.",
+   "So 1 − 4 = −3."
+  ],
+  "why": "4 is 1 and 3: 1 jump reaches 0 and 3 more land on −3.",
+  "say": [
+   "I cross 0 in 2 jumps.",
+   "1 back to 0.",
+   "3 more back: −3."
+  ],
+  "answer": "−3"
+ },
+ "ido-1": {
+  "goal": "We find: the difference between 9 °C and −4 °C.",
+  "steps": [
+   "Mark 9 and −4 on the number line.",
+   "From −4 up to 0: 4 steps.",
+   "From 0 up to 9: 9 more steps.",
+   "So the difference is 4 + 9 = 13 degrees."
+  ],
+  "why": "We count to 0 and then on from 0, and add the 2 parts.",
+  "say": [
+   "Difference is how far apart.",
+   "I find each part to 0.",
+   "4 + 9 = 13 degrees."
+  ],
+  "answer": "13 degrees"
+ },
+ "ido-2": {
+  "goal": "We find: −3 + 5 and −4 + 4.",
+  "steps": [
+   "−3 + 5: from −3, jump up 3 to 0, then 2 more: 2.",
+   "−4 + 4: from −4, jump up 4. You land on 0.",
+   "So −3 + 5 is 2 and −4 + 4 is 0."
+  ],
+  "why": "Adding moves up the line; we jump to 0 first, then past it.",
+  "say": [
+   "I cross 0",
+   "in 2 jumps:",
+   "to 0, then past it."
+  ],
+  "answer": "−3 + 5 is 2; −4 + 4 is 0"
+ },
+ "pre-0": {
+  "goal": "We find: the missing number in −4, −3, ?, −1, 0.",
+  "steps": [
+   "Each number is 1 more than the number before.",
+   "1 more than −3 is −2.",
+   "So the missing number is −2."
+  ],
+  "why": "The numbers go up by 1, so the box between −3 and −1 is −2.",
+  "say": [
+   "Left of 0",
+   "is negative.",
+   "The missing number is −2."
+  ],
+  "answer": "−2"
+ },
+ "pre-1": {
+  "goal": "We find: 5 − 8 on a number line.",
+  "steps": [
+   "Start at 5. Jump down 8, 1 at a time.",
+   "5 jumps take you to 0.",
+   "3 more jumps down: −3.",
+   "So 5 − 8 = −3."
+  ],
+  "why": "8 is 5 and 3: 5 jumps reach 0 and 3 more land on −3.",
+  "say": [
+   "5 back to 0 is 5.",
+   "3 more back: −3.",
+   "5 − 8 = −3."
+  ],
+  "answer": "−3"
+ },
+ "wedo-0": {
+  "goal": "We find: 5 more than −3.",
+  "steps": [
+   "Start at −3. + 5 means jump up 5.",
+   "3 jumps take you to 0.",
+   "2 more jumps up: 2.",
+   "So −3 + 5 is 2."
+  ],
+  "why": "5 is 3 and 2: 3 jumps reach 0 and 2 more land on 2.",
+  "say": [
+   "−3 to 0 is 3.",
+   "2 more: 2.",
+   "5 more than −3 is 2."
+  ],
+  "answer": "2"
+ },
+ "wedo-2": {
+  "goal": "We find: how tall the ship is.",
+  "steps": [
+   "Sea level is 0. The base is at −5. The top is at 11.",
+   "From −5 up to 0: 5 m.",
+   "From 0 up to 11: 11 m.",
+   "So the ship is 5 + 11 = 16 m tall."
+  ],
+  "why": "The ship goes from 5 m below sea level to 11 m above, so we add the 2 parts.",
+  "say": [
+   "Sea level is 0.",
+   "I add the parts.",
+   "5 + 11 = 16.",
+   "The ship is 16 m tall."
+  ],
+  "answer": "16 m"
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the line.",
+  "steps": [
+   "Read the numbers: −6, −4, −2, 0, 1, 3, 4. Each mark is 1 more.",
+   "1 more than −6 is −5. 1 more than −4 is −3.",
+   "1 less than 0 is −1. 1 more than 1 is 2.",
+   "So the missing numbers are −5, −3, −1, 2."
+  ],
+  "why": "Each mark is 1 more than the mark to its left, on both sides of 0.",
+  "say": [
+   "Left of 0 is negative.",
+   "I count from 0.",
+   "−5, −3, −1 and 2."
+  ],
+  "answer": "−5, −3, −1, 2"
+ },
+ "youdo-1": {
+  "goal": "We find: 3 − 5 and −1 + 3.",
+  "steps": [
+   "3 − 5: from 3, jump down 3 to 0, then 2 more: −2.",
+   "−1 + 3: from −1, jump up 1 to 0, then 2 more: 2.",
+   "So 3 − 5 is −2 and −1 + 3 is 2."
+  ],
+  "why": "We cross 0 in 2 jumps: to 0, then past it.",
+  "say": [
+   "I cross 0",
+   "in 2 jumps:",
+   "to 0, then past it."
+  ],
+  "answer": "3 − 5 is −2; −1 + 3 is 2"
+ },
+ "youdo-3": {
+  "goal": "We find: −1 − 3 and −4 + 7.",
+  "steps": [
+   "−1 − 3: from −1, jump down 3: −2, −3, −4.",
+   "−4 + 7: from −4, jump up 4 to 0, then 3 more: 3.",
+   "So −1 − 3 is −4 and −4 + 7 is 3."
+  ],
+  "why": "Subtracting moves down the line and adding moves up.",
+  "say": [
+   "Add: go up.",
+   "Subtract: go down.",
+   "Cross 0 in 2 jumps."
+  ],
+  "answer": "−1 − 3 is −4; −4 + 7 is 3"
+ },
+ "youdo-4": {
+  "goal": "We find: the floor the lift is on now.",
+  "steps": [
+   "Start at floor 3. The lift goes down 5 floors.",
+   "3 floors down take you to floor 0.",
+   "5 is 3 and 2. Go down 2 more: floor −2.",
+   "So the lift is on floor −2."
+  ],
+  "why": "3 floors down reach floor 0 and 2 more go below 0, to −2.",
+  "say": [
+   "Floor 0 is ground.",
+   "I go down to 0,",
+   "then past it.",
+   "It is on floor −2."
+  ],
+  "answer": "floor −2"
+ },
+ "youdo-5": {
+  "goal": "We find: the difference between −6 °C and 8 °C.",
+  "steps": [
+   "Mark −6 and 8 on the number line.",
+   "From −6 up to 0: 6 steps.",
+   "From 0 up to 8: 8 more steps.",
+   "So the difference is 6 + 8 = 14 degrees."
+  ],
+  "why": "We count to 0 and then on from 0, and add the 2 parts.",
+  "say": [
+   "Difference is how far apart.",
+   "I find each part to 0.",
+   "6 + 8 = 14 degrees."
+  ],
+  "answer": "14 degrees"
  }
 }

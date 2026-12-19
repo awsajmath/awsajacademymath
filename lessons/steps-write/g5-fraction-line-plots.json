@@ -48,5 +48,22 @@
   ],
   "answer": "3 paper strips are 1 inch long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "1 layer has 2 rows of 4 cubes: 4 × 2 = 8.",
+   "There are 2 layers.",
+   "Multiply: 8 × 2 = 16.",
+   "So there are 16 cubes."
+  ],
+  "why": "Counting 1 layer, then the layers, counts every cube once, even hidden ones.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "8 × 2 = 16 cubes."
+  ],
+  "answer": "There are 16 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
