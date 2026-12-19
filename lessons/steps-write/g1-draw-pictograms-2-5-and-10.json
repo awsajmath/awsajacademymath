@@ -93,51 +93,48 @@
   "goal": "We find: how many circles show 12.",
   "steps": [
    "The key says 1 circle = 2.",
-   "Count in 2s up to 12: 2, 4, 6, 8, 10, 12.",
+   "Count in 2s up to 12.",
    "Draw 1 circle for each 2 you say.",
-   "So 6 circles show 12."
+   "So 2, 4, 6, 8, 10, 12. That is 6 counts. 6 circles show 12."
   ],
-  "why": "Each circle is 2, so each count of 2 is 1 circle.",
+  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
   "say": [
    "1 circle is 2.",
-   "I count in 2s.",
-   "2, 4, 6, 8, 10, 12.",
-   "6 circles."
+   "Count in 2s to 12.",
+   "6 circles show 12."
   ],
   "answer": "6 circles.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
  },
  "wedo-0": {
   "goal": "We find: how many circles show 10 votes.",
   "steps": [
    "The key says 1 circle = 2 votes.",
-   "Count in 2s up to 10: 2, 4, 6, 8, 10.",
+   "Count in 2s up to 10.",
    "Draw 1 circle for each 2 you say.",
-   "So 5 circles show 10 votes."
+   "So 2, 4, 6, 8, 10. That is 5 counts. 5 circles show 10 votes."
   ],
-  "why": "Each circle is 2, so each count of 2 is 1 circle.",
+  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
   "say": [
    "1 circle is 2.",
-   "I count in 2s.",
-   "2, 4, 6, 8, 10.",
-   "5 circles."
+   "Count in 2s to 10.",
+   "5 circles show 10 votes."
   ],
-  "answer": "5 circles (2, 4, 6, 8, 10)."
+  "answer": "5 circles."
  },
  "wedo-1": {
   "goal": "We find: how many circles show 30 children.",
   "steps": [
    "The key says 1 circle = 10 children.",
-   "Count in 10s up to 30: 10, 20, 30.",
+   "Count in 10s up to 30.",
    "Draw 1 circle for each 10 you say.",
-   "So 3 circles show 30 children."
+   "So 10, 20, 30. That is 3 counts. 3 circles show 30 children."
   ],
-  "why": "Each circle is 10, so each count of 10 is 1 circle.",
+  "why": "Each circle shows 10, so we count in 10s and draw 1 circle for each count.",
   "say": [
    "1 circle is 10.",
-   "I count in 10s.",
-   "10, 20, 30.",
-   "3 circles."
+   "Count in 10s to 30.",
+   "3 circles show 30 children."
   ],
   "answer": "3 circles."
  },
@@ -145,16 +142,15 @@
   "goal": "We find: how many circles show 15.",
   "steps": [
    "The key says 1 circle = 5.",
-   "Count in 5s up to 15: 5, 10, 15.",
+   "Count in 5s up to 15.",
    "Draw 1 circle for each 5 you say.",
-   "So 3 circles show 15."
+   "So 5, 10, 15. That is 3 counts. 3 circles show 15."
   ],
-  "why": "Each circle is 5, so each count of 5 is 1 circle.",
+  "why": "Each circle shows 5, so we count in 5s and draw 1 circle for each count.",
   "say": [
    "1 circle is 5.",
-   "I count in 5s.",
-   "5, 10, 15.",
-   "3 circles."
+   "Count in 5s to 15.",
+   "3 circles show 15."
   ],
   "answer": "3 circles."
  },
@@ -162,16 +158,15 @@
   "goal": "We find: how many circles show 8.",
   "steps": [
    "The key says 1 circle = 2.",
-   "Count in 2s up to 8: 2, 4, 6, 8.",
+   "Count in 2s up to 8.",
    "Draw 1 circle for each 2 you say.",
-   "So 4 circles show 8."
+   "So 2, 4, 6, 8. That is 4 counts. 4 circles show 8."
   ],
-  "why": "Each circle is 2, so each count of 2 is 1 circle.",
+  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
   "say": [
    "1 circle is 2.",
-   "I count in 2s.",
-   "2, 4, 6, 8.",
-   "4 circles."
+   "Count in 2s to 8.",
+   "4 circles show 8."
   ],
   "answer": "4 circles."
  }

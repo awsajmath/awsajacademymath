@@ -90,5 +90,52 @@
    "The denominator stays 8."
   ],
   "answer": "4/8"
+ },
+ "pre-1": {
+  "goal": "We find: how many X marks are above 2/4.",
+  "steps": [
+   "Find 2/4 on the number line.",
+   "Touch each X above 2/4 and count.",
+   "So there are 3 X marks above 2/4."
+  ],
+  "why": "We count only the Xs in the stack above that number.",
+  "say": [
+   "Find 2/4 on the line.",
+   "Count the Xs above 2/4.",
+   "There are 3 X marks."
+  ],
+  "answer": "There are 3 X marks above 2/4."
+ },
+ "wedo-2": {
+  "goal": "We find: how many leaves are longer than 4/8 inch.",
+  "steps": [
+   "Each X is 1 leaf.",
+   "Longer than 4/8 inch means the numbers to the right of 4/8: 5/8, 6/8 and 7/8.",
+   "Count the Xs above each one.",
+   "So 1 + 2 + 1 = 4. 4 leaves are longer than 4/8 inch."
+  ],
+  "why": "Longer than 4/8 means every number to the right of 4/8, so we add those stacks.",
+  "say": [
+   "Longer than 4/8 is right of 4/8.",
+   "1 + 2 + 1 = 4.",
+   "4 leaves are longer."
+  ],
+  "answer": "4 leaves are longer than 4/8 inch."
+ },
+ "youdo-0": {
+  "goal": "We find: how many shells are 5/8 inch long.",
+  "steps": [
+   "Each X is 1 shell.",
+   "Find 5/8 on the number line.",
+   "Touch each X above 5/8 and count.",
+   "So there are 3 Xs above 5/8. 3 shells are 5/8 inch long."
+  ],
+  "why": "Each X is 1 shell, so the Xs above 5/8 show how many are 5/8 inch long.",
+  "say": [
+   "Each X is 1 shell.",
+   "Count the Xs above 5/8.",
+   "3 shells are 5/8 inch long."
+  ],
+  "answer": "3 shells are 5/8 inch long."
  }
 }

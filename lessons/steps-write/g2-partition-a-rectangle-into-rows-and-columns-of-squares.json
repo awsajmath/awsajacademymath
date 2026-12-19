@@ -129,5 +129,21 @@
    "26 dirhams."
   ],
   "answer": "26 dirhams"
+ },
+ "warm-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 2 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7. There are 7 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 7 tally marks."
+  ],
+  "answer": "There are 7 tally marks."
  }
 }

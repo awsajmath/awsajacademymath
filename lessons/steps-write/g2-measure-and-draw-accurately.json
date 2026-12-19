@@ -148,7 +148,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: how long the line is.",
+  "goal": "We find: how long the line is in mm.",
   "steps": [
    "Each cm has 10 small steps. 1 cm = 10 mm.",
    "The line starts at 0. The last cm mark is 4 cm.",
@@ -166,7 +166,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
-  "goal": "We find: how long the line is.",
+  "goal": "We find: how long the line is in mm.",
   "steps": [
    "Each cm has 10 small steps. 1 cm = 10 mm.",
    "The line starts at 0. The last cm mark is 6 cm.",
@@ -184,7 +184,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: how long the line is.",
+  "goal": "We find: how long the line is in mm.",
   "steps": [
    "Each cm has 10 small steps. 1 cm = 10 mm.",
    "The line starts at 0. The last cm mark is 5 cm.",

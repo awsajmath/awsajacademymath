@@ -254,8 +254,9 @@
   ],
   "why": "We pick the whole number that the end is nearer to.",
   "say": [
-   "The end is between 6 and 7.",
-   "Look at the halfway mark.",
+   "Start at 2, not 0.",
+   "The end is nearer to 6.",
+   "Take 2 away.",
    "It is about 4 inches."
   ],
   "answer": "The pencil is about 4 inches long.",

@@ -270,8 +270,8 @@
   ],
   "why": "We count the jumps from the start, not from 0. Then we count the small steps.",
   "say": [
-   "Count the whole inches first.",
-   "Then count the small steps.",
+   "Start at 1, not 0.",
+   "Count the jumps, then the small steps.",
    "It is 2 1/2 inches."
   ],
   "answer": "It starts at 1 and ends at 3 1/2. The crayon is 2 1/2 inches long.",

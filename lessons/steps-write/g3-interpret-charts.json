@@ -64,14 +64,14 @@
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
    "There are 2 gates and 3 single marks.",
-   "Count the gates in 5s, then the ones: 5, 10, 11, 12, 13.",
-   "So there are 13 tally marks."
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 10, 11, 12, 13. There are 13 tally marks."
   ],
-  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
   "say": [
-   "A gate is 5 marks.",
-   "Count gates in 5s, then 1s.",
-   "5, 10, 11, 12, 13."
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 13 tally marks."
   ],
   "answer": "There are 13 tally marks."
  },
@@ -231,5 +231,143 @@
    "Odd numbers go halfway."
   ],
   "answer": "Bars to Cats 6, Dogs 11 (between 10 and 12), Fish 3 (between 2 and 4) and Birds 9 (between 8 and 10)."
+ },
+ "ido-0": {
+  "goal": "We find: how many T-shirts were sold on Tuesday.",
+  "steps": [
+   "Find the Tue row. The key: 1 circle = 4.",
+   "Half a circle is half of 4. That is 2.",
+   "The Tue row has 2 whole circles and half a circle.",
+   "Count in 4s for the whole circles. Then add 2 for the half.",
+   "So 4, 8. 8 + 2 = 10. 10 T-shirts were sold on Tuesday."
+  ],
+  "why": "Each circle is 4, so we count in 4s. Half a circle is half of 4.",
+  "say": [
+   "1 circle is 4.",
+   "I count in 4s.",
+   "Half a circle is 2.",
+   "10 T-shirts were sold on Tuesday."
+  ],
+  "answer": "10 T-shirts were sold on Tuesday."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose apples.",
+  "steps": [
+   "Find the Apples row. The key: 1 circle = 2.",
+   "The Apples row has 4 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6, 8. 8 children chose apples."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "8 children chose apples."
+  ],
+  "answer": "8 children chose apples."
+ },
+ "youdo-3": {
+  "goal": "We find: how many books Sara read.",
+  "steps": [
+   "Find the Sara row. The key: 1 circle = 2.",
+   "Half a circle is half of 2. That is 1.",
+   "The Sara row has 3 whole circles and half a circle.",
+   "Count in 2s for the whole circles. Then add 1 for the half.",
+   "So 2, 4, 6. 6 + 1 = 7. Sara read 7 books."
+  ],
+  "why": "Each circle is 2, so we count in 2s. Half a circle is half of 2.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "Half a circle is 1.",
+   "Sara read 7 books."
+  ],
+  "answer": "Sara read 7 books."
+ },
+ "youdo-5": {
+  "goal": "We find: how many more children chose dates than pears.",
+  "steps": [
+   "Find the Dates row and the Pears row. The key: 1 circle = 2.",
+   "Count each row in 2s, 1 count for each circle.",
+   "Dates is 6 and Pears is 4.",
+   "Subtract to find how many more.",
+   "So 6 − 4 = 2. 2 more children chose dates than pears."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Dates is 6.",
+   "Pears is 4.",
+   "6 − 4 = 2.",
+   "2 more children chose dates than pears."
+  ],
+  "answer": "2 more children chose dates than pears."
+ },
+ "exit-0": {
+  "goal": "We find: how many children.",
+  "steps": [
+   "Find the Swim row. The key: 1 circle = 2.",
+   "The Swim row has 4 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6, 8. There are 8 children."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "There are 8 children."
+  ],
+  "answer": "There are 8 children.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "youdo-8": {
+  "goal": "We find: how many children chose music.",
+  "steps": [
+   "Find the Music row. The key: 1 circle = 2.",
+   "The Music row has 5 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6, 8, 10. 10 children chose music."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "10 children chose music."
+  ],
+  "answer": "10 children chose music."
+ },
+ "youdo-11": {
+  "goal": "We find: how many cars there were on Tuesday.",
+  "steps": [
+   "Find the Tuesday row. The key: 1 circle = 4.",
+   "Half a circle is half of 4. That is 2.",
+   "The Tuesday row has 1 whole circle and half a circle.",
+   "Count in 4s for the whole circle. Then add 2 for the half.",
+   "So 4 + 2 = 6. There were 6 cars on Tuesday."
+  ],
+  "why": "Each circle is 4, so we count in 4s. Half a circle is half of 4.",
+  "say": [
+   "1 circle is 4.",
+   "I count in 4s.",
+   "Half a circle is 2.",
+   "There were 6 cars on Tuesday."
+  ],
+  "answer": "There were 6 cars on Tuesday."
+ },
+ "youdo-12": {
+  "goal": "We find: how many children in all.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 2.",
+   "Count each row in 2s, 1 count for each circle.",
+   "Red is 8, Blue is 6 and Green is 10.",
+   "Add 2 numbers first. Then add the next one.",
+   "So 8 + 6 = 14 and 14 + 10 = 24. 8 + 6 + 10 = 24 children."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 24 children."
+  ],
+  "answer": "8 + 6 + 10 = 24 children."
  }
 }

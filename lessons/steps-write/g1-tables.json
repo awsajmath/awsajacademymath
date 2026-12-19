@@ -53,14 +53,14 @@
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
    "There are 2 gates and 2 single marks.",
-   "Count the gates in 5s, then the ones: 5, 10, 11, 12.",
-   "So there are 12 tally marks."
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 10, 11, 12. There are 12 tally marks."
   ],
-  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
   "say": [
-   "A gate is 5 marks.",
-   "Count gates in 5s, then 1s.",
-   "5, 10, 11, 12."
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 12 tally marks."
   ],
   "answer": "There are 12 tally marks."
  },
@@ -69,50 +69,46 @@
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
    "There is 1 gate and 2 single marks.",
-   "Count the gates in 5s, then the ones: 5, 6, 7.",
-   "So there are 7 tally marks."
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7. There are 7 tally marks."
   ],
-  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
   "say": [
-   "A gate is 5 marks.",
-   "Count gates in 5s, then 1s.",
-   "5, 6, 7."
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 7 tally marks."
   ],
   "answer": "There are 7 tally marks."
  },
  "ido-1": {
   "goal": "We find: the total for each row of tally marks.",
   "steps": [
-   "Each gate is 5 marks. Count gates in 5s, then single marks.",
-   "Sun: 5, 6, 7, 8, 9. Sun is 9.",
-   "Rain: 5, 6, 7, 8. Rain is 8.",
-   "Cloud: 5, 10, 11, 12, 13, 14. Cloud is 14.",
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
    "So sun is 9, rain is 8 and cloud is 14."
   ],
   "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
   "say": [
    "A gate is 5 marks.",
-   "Count gates, then the ones.",
-   "Sun 9, rain 8,",
-   "cloud 14."
+   "Count in 5s, then count on.",
+   "Sun 9, rain 8, cloud 14."
   ],
   "answer": "Sun 9, rain 8, cloud 14."
  },
  "youdo-5": {
   "goal": "We find: the total for each row of tally marks.",
   "steps": [
-   "Each gate is 5 marks. Count gates in 5s, then single marks.",
-   "Red: 5, 6. Red is 6.",
-   "Blue: 5, 10, 11. Blue is 11.",
-   "Green: 1, 2, 3. Green is 3.",
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
    "So red is 6, blue is 11 and green is 3."
   ],
   "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
   "say": [
    "A gate is 5 marks.",
-   "Count gates, then the ones.",
-   "Red 6, blue 11,",
-   "green 3."
+   "Count in 5s, then count on.",
+   "Red 6, blue 11, green 3."
   ],
   "answer": "Red 6, blue 11, green 3."
  },
