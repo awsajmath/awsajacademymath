@@ -80,7 +80,7 @@
   "answer": "300 − 47 = 253. 253 chairs are not in the hall."
  },
  "warm-3": {
-  "goal": "We find: 45 + 32 = .",
+  "goal": "We find: 45 + 32 = ?",
   "steps": [
    "Write 45 and 32 in columns, ones under ones.",
    "Ones: 5 + 2 = 7.",

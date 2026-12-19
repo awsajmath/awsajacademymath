@@ -280,5 +280,23 @@
    "648 + 275 = 923."
   ],
   "answer": "648 + 275 = 923."
+ },
+ "wedo-0": {
+  "goal": "We find: 346 − 125 = ?",
+  "steps": [
+   "Write 346 in a place value chart. Write 125 under it, ones under ones.",
+   "Ones: 6 − 5 = 1.",
+   "Tens: 4 − 2 = 2.",
+   "Hundreds: 3 − 1 = 2.",
+   "Look at each column. Each top digit is as big as the digit under it, or bigger.",
+   "So 346 − 125 = 221. No exchange is needed. Circle no."
+  ],
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
+  "say": [
+   "Ones under ones.",
+   "Check each column.",
+   "346 − 125 = 221."
+  ],
+  "answer": "No. 346 − 125 = 221."
  }
 }

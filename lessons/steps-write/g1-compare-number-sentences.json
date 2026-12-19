@@ -63,7 +63,7 @@
   "answer": "28 is the greater number."
  },
  "pre-1": {
-  "goal": "We find: 14 + 25 = .",
+  "goal": "We find: 14 + 25 = ?",
   "steps": [
    "Write 14 and 25 in columns, ones under ones.",
    "Ones: 4 + 5 = 9.",

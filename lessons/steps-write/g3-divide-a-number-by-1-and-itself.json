@@ -250,7 +250,7 @@
   "answer": "The time is 4:30."
  },
  "warm-0": {
-  "goal": "We find: 63 + 25 = .",
+  "goal": "We find: 63 + 25 = ?",
   "steps": [
    "Write 63 and 25 in columns, ones under ones.",
    "Ones: 3 + 5 = 8.",

@@ -127,14 +127,14 @@
   "answer": "27 ÷ 3 = 9. 9 + 2 = 11 books."
  },
  "pre-1": {
-  "goal": "We find: 35 − 12 = .",
+  "goal": "We find: 35 − 12 = ?",
   "steps": [
-   "Write 35 and 12 in columns, ones under ones.",
+   "Write 35 in a place value chart. Write 12 under it, ones under ones.",
    "Ones: 5 − 2 = 3.",
-   "Tens: 3 − 1 = 2. That is 20.",
+   "Tens: 3 − 1 = 2.",
    "So 35 − 12 = 23."
   ],
-  "why": "We take away ones from ones and tens from tens.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
    "Ones first, then tens.",

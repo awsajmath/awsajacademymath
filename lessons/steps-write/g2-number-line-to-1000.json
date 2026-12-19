@@ -392,7 +392,7 @@
   "answer": "3 × 4 = 12."
  },
  "warm-3": {
-  "goal": "We find: 64 + 25 = .",
+  "goal": "We find: 64 + 25 = ?",
   "steps": [
    "Write 64 and 25 in columns, ones under ones.",
    "Ones: 4 + 5 = 9.",

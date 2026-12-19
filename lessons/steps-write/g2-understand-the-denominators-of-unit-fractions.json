@@ -361,18 +361,17 @@
   "answer": "The time is 4:15."
  },
  "warm-1": {
-  "goal": "We find: 64 − 23 = .",
+  "goal": "We find: 64 − 23 = ?",
   "steps": [
-   "Write 64 and 23 in columns, ones under ones.",
+   "Write 64 in a place value chart. Write 23 under it, ones under ones.",
    "Ones: 4 − 3 = 1.",
-   "Tens: 6 − 2 = 4. That is 40.",
+   "Tens: 6 − 2 = 4.",
    "So 64 − 23 = 41."
   ],
-  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "4 − 3 = 1.",
-   "6 − 2 = 4 tens.",
+   "Ones first, then tens.",
    "64 − 23 = 41."
   ],
   "answer": "64 − 23 = 41."

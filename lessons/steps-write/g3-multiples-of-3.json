@@ -187,18 +187,18 @@
   "answer": "The time is 4:25."
  },
  "warm-1": {
-  "goal": "We find: 485 − 142 = .",
+  "goal": "We find: 485 − 142 = ?",
   "steps": [
-   "Write 485 and 142 in columns, ones under ones.",
+   "Write 485 in a place value chart. Write 142 under it, ones under ones.",
    "Ones: 5 − 2 = 3.",
    "Tens: 8 − 4 = 4.",
    "Hundreds: 4 − 1 = 3.",
    "So 485 − 142 = 343."
   ],
-  "why": "We take each place from the same place, starting with the ones.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
+   "Start with the ones, then go left.",
    "485 − 142 = 343."
   ],
   "answer": "485 − 142 = 343."

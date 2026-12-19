@@ -94,19 +94,18 @@
   "answer": "286 + 69 = 355. Mona has 355 beads."
  },
  "ido-0": {
-  "goal": "We find: 252 + 23 = .",
+  "goal": "We find: 252 + 23 = ?",
   "steps": [
-   "Write 252 and 23 in a place value chart, ones under ones.",
+   "Write 252 in a place value chart. Write 23 under it, ones under ones.",
    "Ones: 2 + 3 = 5.",
    "Tens: 5 + 2 = 7.",
-   "Hundreds: 2. 23 has no hundreds.",
+   "Hundreds: 2 + 0 = 2.",
    "So 252 + 23 = 275."
   ],
-  "why": "We add each place to the same place; each column makes 9 or less.",
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
-   "Then tens, then hundreds.",
+   "Start with the ones, then go left.",
    "252 + 23 = 275."
   ],
   "answer": "252 + 23 = 275."
@@ -211,5 +210,23 @@
    "845 + 72 = 917."
   ],
   "answer": "845 + 72 = 917."
+ },
+ "wedo-0": {
+  "goal": "We find: 341 + 52 = ?",
+  "steps": [
+   "Write 341 in a place value chart. Write 52 under it, ones under ones.",
+   "Ones: 1 + 2 = 3.",
+   "Tens: 4 + 5 = 9.",
+   "Hundreds: 3 + 0 = 3.",
+   "Look at Dalal's answer: 861. Is it the same as ours?",
+   "So 341 + 52 = 393, not 861. Dalal is not correct. Circle No."
+  ],
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
+  "say": [
+   "Work it out first.",
+   "Then look at the answer.",
+   "341 + 52 = 393."
+  ],
+  "answer": "No. 52 goes under the tens and ones. 341 + 52 = 393."
  }
 }

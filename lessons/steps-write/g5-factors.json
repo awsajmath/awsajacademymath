@@ -335,7 +335,7 @@
   "answer": "3 × 8 = 24."
  },
  "warm-1": {
-  "goal": "We find: 5,316 + 2,450 = .",
+  "goal": "We find: 5,316 + 2,450 = ?",
   "steps": [
    "Write 5,316 and 2,450 in columns, ones under ones.",
    "Ones: 6 + 0 = 6.",

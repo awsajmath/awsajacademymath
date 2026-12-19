@@ -287,7 +287,7 @@
   "answer": "45 kg + 32 kg = 77 kg. The total mass is 77 kg."
  },
  "pre-2": {
-  "goal": "We find: 24 + 12 = .",
+  "goal": "We find: 24 + 12 = ?",
   "steps": [
    "Write 24 and 12 in columns, ones under ones.",
    "Ones: 4 + 2 = 6.",

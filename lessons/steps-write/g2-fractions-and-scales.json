@@ -32,14 +32,14 @@
   "answer": "5 × 4 = 20."
  },
  "warm-3": {
-  "goal": "We find: 68 − 23 = .",
+  "goal": "We find: 68 − 23 = ?",
   "steps": [
-   "Write 68 and 23 in columns, ones under ones.",
+   "Write 68 in a place value chart. Write 23 under it, ones under ones.",
    "Ones: 8 − 3 = 5.",
-   "Tens: 6 − 2 = 4. That is 40.",
+   "Tens: 6 − 2 = 4.",
    "So 68 − 23 = 45."
   ],
-  "why": "We take away ones from ones and tens from tens.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
    "Ones first, then tens.",

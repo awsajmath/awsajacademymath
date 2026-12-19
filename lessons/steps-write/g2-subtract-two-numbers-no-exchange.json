@@ -80,66 +80,66 @@
   "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left."
  },
  "exit-0": {
-  "goal": "We find: 678 − 345 = .",
+  "goal": "We find: 678 − 345 = ?",
   "steps": [
-   "Write 678 and 345 in columns, ones under ones.",
+   "Write 678 in a place value chart. Write 345 under it, ones under ones.",
    "Ones: 8 − 5 = 3.",
    "Tens: 7 − 4 = 3.",
    "Hundreds: 6 − 3 = 3.",
    "So 678 − 345 = 333."
   ],
-  "why": "We take away in each place on its own, ones first.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then each place.",
+   "Start with the ones, then go left.",
    "678 − 345 = 333."
   ],
   "answer": "678 − 345 = 333.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 438 − 325 = .",
+  "goal": "We find: 438 − 325 = ?",
   "steps": [
-   "Write 438 and 325 in columns, ones under ones.",
+   "Write 438 in a place value chart. Write 325 under it, ones under ones.",
    "Ones: 8 − 5 = 3.",
    "Tens: 3 − 2 = 1.",
    "Hundreds: 4 − 3 = 1.",
    "So 438 − 325 = 113."
   ],
-  "why": "We take away in each place on its own, ones first.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then each place.",
+   "Start with the ones, then go left.",
    "438 − 325 = 113."
   ],
   "answer": "438 − 325 = 113."
  },
  "ido-1": {
-  "goal": "We find: 652 − 340 = .",
+  "goal": "We find: 652 − 340 = ?",
   "steps": [
-   "Write 652 and 340 in columns, ones under ones.",
+   "Write 652 in a place value chart. Write 340 under it, ones under ones.",
    "Ones: 2 − 0 = 2.",
    "Tens: 5 − 4 = 1.",
    "Hundreds: 6 − 3 = 3.",
    "So 652 − 340 = 312."
   ],
-  "why": "We take away in each place on its own, ones first.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then each place.",
+   "Start with the ones, then go left.",
    "652 − 340 = 312."
   ],
   "answer": "652 − 340 = 312."
  },
  "pre-2": {
-  "goal": "We find: 79 − 24 = .",
+  "goal": "We find: 79 − 24 = ?",
   "steps": [
-   "Write 79 and 24 in columns, ones under ones.",
+   "Write 79 in a place value chart. Write 24 under it, ones under ones.",
    "Ones: 9 − 4 = 5.",
-   "Tens: 7 − 2 = 5. That is 50.",
+   "Tens: 7 − 2 = 5.",
    "So 79 − 24 = 55."
   ],
-  "why": "We take away ones from ones and tens from tens.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
    "Ones first, then tens.",
@@ -148,7 +148,7 @@
   "answer": "79 − 24 = 55."
  },
  "warm-1": {
-  "goal": "We find: 41 + 36 = .",
+  "goal": "We find: 41 + 36 = ?",
   "steps": [
    "Write 41 and 36 in columns, ones under ones.",
    "Ones: 1 + 6 = 7.",
@@ -164,51 +164,52 @@
   "answer": "41 + 36 = 77."
  },
  "wedo-0": {
-  "goal": "We find: 586 − 243 = .",
+  "goal": "We find: 586 − 243 = ?",
   "steps": [
-   "Write 586 and 243 in columns, ones under ones.",
+   "Write 586 in a place value chart. Write 243 under it, ones under ones.",
    "Ones: 6 − 3 = 3.",
    "Tens: 8 − 4 = 4.",
    "Hundreds: 5 − 2 = 3.",
    "So 586 − 243 = 343."
   ],
-  "why": "We take away in each place on its own, ones first.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then each place.",
+   "Start with the ones, then go left.",
    "586 − 243 = 343."
   ],
   "answer": "586 − 243 = 343."
  },
  "wedo-3": {
-  "goal": "We find: the difference between 365 and 142.",
+  "goal": "We find: 365 − 142 = ?",
   "steps": [
-   "Write 365 and 142 in columns, ones under ones.",
+   "To find the difference, take 142 from 365.",
+   "Write 365 in a place value chart. Write 142 under it, ones under ones.",
    "Ones: 5 − 2 = 3.",
    "Tens: 6 − 4 = 2.",
    "Hundreds: 3 − 1 = 2.",
    "So the difference is 223: 365 − 142 = 223."
   ],
-  "why": "We take away in each place on its own, ones first.",
+  "why": "The difference is the gap between the numbers, so we subtract. We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then each place.",
+   "Start with the ones, then go left.",
    "365 − 142 = 223."
   ],
   "answer": "The difference is 223. 365 − 142 = 223."
  },
  "youdo-1": {
-  "goal": "We find: 58 − 23 and 697 − 254.",
+  "goal": "We find: 58 − 23 = ? and 697 − 254 = ?",
   "steps": [
-   "Write each pair in columns, ones under ones.",
+   "Write each pair in a place value chart, ones under ones.",
    "58 − 23: ones 8 − 3 = 5, tens 5 − 2 = 3.",
-   "697 − 254: ones 3, tens 4, hundreds 4. That is 443.",
+   "697 − 254: ones 7 − 4 = 3, tens 9 − 5 = 4, hundreds 6 − 2 = 4.",
    "So 58 − 23 = 35 and 697 − 254 = 443."
   ],
-  "why": "We work in each place on its own, ones first.",
+  "why": "We work each place on its own: ones with ones, tens with tens. No column needs an exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then tens.",
+   "Start with the ones.",
    "58 − 23 = 35.",
    "697 − 254 = 443."
   ],
@@ -230,5 +231,59 @@
    "The rope is 232 cm."
   ],
   "answer": "386 − 154 = 232 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: 476 − 52 = ?",
+  "steps": [
+   "Write 476 in a place value chart. Write 52 under it, ones under ones.",
+   "Ones: 6 − 2 = 4.",
+   "Tens: 7 − 5 = 2.",
+   "Hundreds: 4 − 0 = 4.",
+   "Look at Maha's answer: 956. Is it the same as ours?",
+   "So 476 − 52 = 424, not 956. Maha is not correct. Circle No."
+  ],
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
+  "say": [
+   "Work it out first.",
+   "Then look at the answer.",
+   "476 − 52 = 424."
+  ],
+  "answer": "No. 52 goes under the tens and ones. 476 − 52 = 424."
+ },
+ "youdo-3": {
+  "goal": "We find: 849 − 36 = ?",
+  "steps": [
+   "Write 849 in a place value chart. Write 36 under it, ones under ones.",
+   "Ones: 9 − 6 = 3.",
+   "Tens: 4 − 3 = 1.",
+   "Hundreds: 8 − 0 = 8.",
+   "Look at the sentence: it says 813. Is that our answer?",
+   "So 849 − 36 = 813. The sentence is true. Circle True."
+  ],
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
+  "say": [
+   "Work it out first.",
+   "Then look at the answer.",
+   "849 − 36 = 813."
+  ],
+  "answer": "True. 849 − 36 = 813."
+ },
+ "exit-1": {
+  "goal": "We find: 579 − 236 = ?",
+  "steps": [
+   "Write 579 in a place value chart. Write 236 under it, ones under ones.",
+   "Ones: 9 − 6 = 3.",
+   "Tens: 7 − 3 = 4.",
+   "Hundreds: 5 − 2 = 3.",
+   "Look at each column: 9 > 6, 7 > 3, 5 > 2.",
+   "So 579 − 236 = 343. Each top digit is bigger than the digit under it, so it needs no exchange."
+  ],
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
+  "say": [
+   "Ones under ones.",
+   "Check each column.",
+   "579 − 236 = 343."
+  ],
+  "answer": "579 − 236 = 343. Each top digit is bigger than the digit under it: 9 > 6, 7 > 3, 5 > 2."
  }
 }

@@ -46,7 +46,7 @@
   "answer": "46,382 rounds to 46,000."
  },
  "ido-0": {
-  "goal": "We find: 26,584 + 13,201 = .",
+  "goal": "We find: 26,584 + 13,201 = ?",
   "steps": [
    "Write 26,584 and 13,201 in columns, ones under ones.",
    "Ones: 4 + 1 = 5. Tens: 8 + 0 = 8.",
@@ -63,7 +63,7 @@
   "answer": "26,584 + 13,201 = 39,785."
  },
  "pre-0": {
-  "goal": "We find: 413 + 203 = .",
+  "goal": "We find: 413 + 203 = ?",
   "steps": [
    "Write 413 and 203 in columns, ones under ones.",
    "Ones: 3 + 3 = 6.",

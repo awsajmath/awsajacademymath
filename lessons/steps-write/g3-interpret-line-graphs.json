@@ -47,7 +47,7 @@
   "answer": "47 rounds to 50."
  },
  "warm-3": {
-  "goal": "We find: 342 + 157 = .",
+  "goal": "We find: 342 + 157 = ?",
   "steps": [
    "Write 342 and 157 in columns, ones under ones.",
    "Ones: 2 + 7 = 9.",

@@ -65,19 +65,18 @@
   "answer": "262 cm − 129 cm = 133 cm. The difference is 133 cm."
  },
  "pre-2": {
-  "goal": "We find: 234 − 123 = .",
+  "goal": "We find: 234 − 123 = ?",
   "steps": [
-   "Write 234 and 123 in columns, ones under ones.",
+   "Write 234 in a place value chart. Write 123 under it, ones under ones.",
    "Ones: 4 − 3 = 1.",
    "Tens: 3 − 2 = 1.",
    "Hundreds: 2 − 1 = 1.",
    "So 234 − 123 = 111."
   ],
-  "why": "We take away each place from the same place. Check: 111 + 123 = 234.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
-   "Then tens, then hundreds.",
+   "Start with the ones, then go left.",
    "234 − 123 = 111."
   ],
   "answer": "234 − 123 = 111."

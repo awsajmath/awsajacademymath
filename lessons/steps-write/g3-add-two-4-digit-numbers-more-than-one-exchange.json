@@ -74,7 +74,7 @@
   "answer": "285 + 346 = 631. 631 + 268 = 899 books."
  },
  "warm-3": {
-  "goal": "We find: 151 + 426 = .",
+  "goal": "We find: 151 + 426 = ?",
   "steps": [
    "Write 151 and 426 in columns, ones under ones.",
    "Ones: 1 + 6 = 7.",

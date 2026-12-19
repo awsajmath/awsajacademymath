@@ -158,5 +158,53 @@
    "40 + 15 = 55."
   ],
   "answer": "Tens: 40. Ones: 15. 40 + 15 = 55."
+ },
+ "ido-0": {
+  "goal": "We find: 23 + 14 + 31 = ?",
+  "steps": [
+   "Write 23, 14 and 31 in a place value chart, ones under ones.",
+   "Tens: 2 + 1 + 3 = 6 tens. That is 60.",
+   "Ones: 3 + 4 + 1 = 8.",
+   "So 23 + 14 + 31 = 60 + 8 = 68."
+  ],
+  "why": "Tens join tens and ones join ones. Then we put them together.",
+  "say": [
+   "Tens first, then ones.",
+   "Put them together.",
+   "23 + 14 + 31 = 68."
+  ],
+  "answer": "Tens 60, ones 8. 23 + 14 + 31 = 68."
+ },
+ "wedo-0": {
+  "goal": "We find: 32 + 15 + 21 = ?",
+  "steps": [
+   "Write 32, 15 and 21 in a place value chart, ones under ones.",
+   "Tens: 3 + 1 + 2 = 6 tens. That is 60.",
+   "Ones: 2 + 5 + 1 = 8.",
+   "So 32 + 15 + 21 = 60 + 8 = 68."
+  ],
+  "why": "Tens join tens and ones join ones. Then we put them together.",
+  "say": [
+   "Tens first, then ones.",
+   "Put them together.",
+   "32 + 15 + 21 = 68."
+  ],
+  "answer": "Tens 60, ones 8. 32 + 15 + 21 = 68."
+ },
+ "youdo-0": {
+  "goal": "We find: 12 + 23 + 31 = ?",
+  "steps": [
+   "Write 12, 23 and 31 in a place value chart, ones under ones.",
+   "Tens: 1 + 2 + 3 = 6 tens. That is 60.",
+   "Ones: 2 + 3 + 1 = 6.",
+   "So 12 + 23 + 31 = 60 + 6 = 66."
+  ],
+  "why": "Tens join tens and ones join ones. Then we put them together.",
+  "say": [
+   "Tens first, then ones.",
+   "Put them together.",
+   "12 + 23 + 31 = 66."
+  ],
+  "answer": "Tens 60, ones 6. 12 + 23 + 31 = 66."
  }
 }

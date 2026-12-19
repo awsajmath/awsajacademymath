@@ -214,24 +214,23 @@
   "answer": "1 + 2 = 3. Saad turned 3 right angles."
  },
  "warm-2": {
-  "goal": "We find: 54 − 23 = .",
+  "goal": "We find: 54 − 23 = ?",
   "steps": [
-   "Write 54 and 23 in columns, ones under ones.",
+   "Write 54 in a place value chart. Write 23 under it, ones under ones.",
    "Ones: 4 − 3 = 1.",
-   "Tens: 5 − 2 = 3. That is 30.",
+   "Tens: 5 − 2 = 3.",
    "So 54 − 23 = 31."
   ],
-  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "4 − 3 = 1.",
-   "5 − 2 = 3 tens.",
+   "Ones first, then tens.",
    "54 − 23 = 31."
   ],
   "answer": "54 − 23 = 31."
  },
  "warm-3": {
-  "goal": "We find: 36 + 42 = .",
+  "goal": "We find: 36 + 42 = ?",
   "steps": [
    "Write 36 and 42 in columns, ones under ones.",
    "Ones: 6 + 2 = 8.",

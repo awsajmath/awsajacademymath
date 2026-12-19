@@ -80,14 +80,14 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
-  "goal": "We find: 65 − 21 = .",
+  "goal": "We find: 65 − 21 = ?",
   "steps": [
-   "Write 65 and 21 in columns, ones under ones.",
+   "Write 65 in a place value chart. Write 21 under it, ones under ones.",
    "Ones: 5 − 1 = 4.",
-   "Tens: 6 − 2 = 4. That is 40.",
+   "Tens: 6 − 2 = 4.",
    "So 65 − 21 = 44."
   ],
-  "why": "We take away ones from ones and tens from tens.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
    "Ones first, then tens.",

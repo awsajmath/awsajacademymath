@@ -93,7 +93,7 @@
   "answer": "46 + 23 = 69 pencils."
  },
  "exit-0": {
-  "goal": "We find: 43 + 25 = .",
+  "goal": "We find: 43 + 25 = ?",
   "steps": [
    "Write 43 and 25 in a place value chart, ones under ones.",
    "Ones: 3 + 5 = 8.",
@@ -111,7 +111,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 34 + 25 = .",
+  "goal": "We find: 34 + 25 = ?",
   "steps": [
    "Write 34 and 25 in a place value chart, ones under ones.",
    "Ones: 4 + 5 = 9.",
@@ -128,7 +128,7 @@
   "answer": "34 + 25 = 59."
  },
  "wedo-0": {
-  "goal": "We find: 41 + 35 = .",
+  "goal": "We find: 41 + 35 = ?",
   "steps": [
    "Write 41 and 35 in a place value chart, ones under ones.",
    "Ones: 1 + 5 = 6.",
@@ -145,7 +145,7 @@
   "answer": "41 + 35 = 76."
  },
  "youdo-0": {
-  "goal": "We find: 32 + 15 = .",
+  "goal": "We find: 32 + 15 = ?",
   "steps": [
    "Write 32 and 15 in a place value chart, ones under ones.",
    "Ones: 2 + 5 = 7.",
@@ -162,20 +162,71 @@
   "answer": "32 + 15 = 47."
  },
  "youdo-1": {
-  "goal": "We find: 21 + 13 = ? and 17 + 32 = .",
+  "goal": "We find: 21 + 13 = ? and 17 + 32 = ?",
   "steps": [
-   "Write each pair in columns, ones under ones.",
-   "21 + 13: ones 1 + 3 = 4. Tens 2 + 1 = 3.",
-   "17 + 32: ones 7 + 2 = 9. Tens 1 + 3 = 4.",
+   "Write each pair in a place value chart, ones under ones.",
+   "21 + 13: ones 1 + 3 = 4, tens 2 + 1 = 3.",
+   "17 + 32: ones 7 + 2 = 9, tens 1 + 3 = 4.",
    "So 21 + 13 = 34 and 17 + 32 = 49."
   ],
-  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "why": "We work each place on its own: ones with ones, tens with tens. No column needs an exchange.",
   "say": [
-   "Ones with ones,",
-   "tens with tens.",
+   "Ones under ones.",
+   "Ones first, then tens.",
    "21 + 13 = 34.",
    "17 + 32 = 49."
   ],
   "answer": "21 + 13 = 34 and 17 + 32 = 49."
+ },
+ "ido-1": {
+  "goal": "We find: 21 + 46 = ?",
+  "steps": [
+   "Write 21 and 46 in a place value chart, ones under ones.",
+   "Ones: 1 + 6 = 7 ones.",
+   "Tens: 2 + 4 = 6 tens.",
+   "Look at Bilal's answer: 58. Is it the same as ours?",
+   "So 21 + 46 = 67, not 58. Bilal is not correct. Circle No."
+  ],
+  "why": "We add ones to ones and tens to tens. No column makes 10 or more, so no exchange.",
+  "say": [
+   "Work it out first.",
+   "Then look at the answer.",
+   "21 + 46 = 67."
+  ],
+  "answer": "No. 21 + 46 = 67."
+ },
+ "wedo-2": {
+  "goal": "We find: 11 + 36 = ? and 36 + 11 = ?",
+  "steps": [
+   "Write each pair in a place value chart, ones under ones.",
+   "11 + 36: ones 1 + 6 = 7, tens 1 + 3 = 4.",
+   "36 + 11: ones 6 + 1 = 7, tens 3 + 1 = 4.",
+   "Both have the same ones and tens.",
+   "So 11 + 36 = 47 and 36 + 11 = 47. The totals are the same: the order does not matter."
+  ],
+  "why": "We add the same numbers, so the total is the same.",
+  "say": [
+   "Ones under ones.",
+   "The parts change places.",
+   "The whole stays the same."
+  ],
+  "answer": "11 + 36 = 47 and 36 + 11 = 47. The order does not matter."
+ },
+ "youdo-2": {
+  "goal": "We find: 31 + 14 = ?",
+  "steps": [
+   "Write 31 and 14 in a place value chart, ones under ones.",
+   "Ones: 1 + 4 = 5 ones.",
+   "Tens: 3 + 1 = 4 tens.",
+   "Look at Amna's answer: 54. Is it the same as ours?",
+   "So 31 + 14 = 45, not 54. Amna is not correct. Circle No."
+  ],
+  "why": "We add ones to ones and tens to tens. No column makes 10 or more, so no exchange.",
+  "say": [
+   "Work it out first.",
+   "Then look at the answer.",
+   "31 + 14 = 45."
+  ],
+  "answer": "No. 31 + 14 = 45."
  }
 }

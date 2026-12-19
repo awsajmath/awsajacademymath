@@ -61,18 +61,19 @@
   "answer": "67,450 rounds to 70,000."
  },
  "ido-0": {
-  "goal": "We find: 36,582 − 13,201 = .",
+  "goal": "We find: 36,582 − 13,201 = ?",
   "steps": [
-   "Write 36,582 and 13,201 in columns, ones under ones.",
-   "Ones: 2 − 1 = 1. Tens: 8 − 0 = 8.",
-   "Hundreds: 5 − 2 = 3. Thousands: 6 − 3 = 3.",
-   "Ten thousands: 3 − 1 = 2.",
+   "Write 36,582 in a place value chart. Write 13,201 under it, ones under ones.",
+   "Ones: 2 − 1 = 1.",
+   "Tens: 8 − 0 = 8.",
+   "Hundreds: 5 − 2 = 3.",
+   "Thousands: 6 − 3 = 3. Ten thousands: 3 − 1 = 2.",
    "So 36,582 − 13,201 = 23,381."
   ],
-  "why": "We take away in each place on its own, ones first.",
+  "why": "We take each place from the same place. Each top digit is big enough, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Ones first, then each place.",
+   "Start with the ones, then go left.",
    "36,582 − 13,201 = 23,381."
   ],
   "answer": "36,582 − 13,201 = 23,381."

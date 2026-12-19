@@ -121,18 +121,17 @@
   "answer": "The time is 10:40."
  },
  "warm-2": {
-  "goal": "We find: 72 − 31 = .",
+  "goal": "We find: 72 − 31 = ?",
   "steps": [
-   "Write 72 and 31 in columns, ones under ones.",
+   "Write 72 in a place value chart. Write 31 under it, ones under ones.",
    "Ones: 2 − 1 = 1.",
-   "Tens: 7 − 3 = 4. That is 40.",
+   "Tens: 7 − 3 = 4.",
    "So 72 − 31 = 41."
   ],
-  "why": "We take away ones from ones and tens from tens. Check: 41 + 31 = 72.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
+   "Ones under ones.",
    "Ones first, then tens.",
-   "2 − 1 = 1 ones.",
-   "7 − 3 = 4 tens.",
    "72 − 31 = 41."
   ],
   "answer": "72 − 31 = 41."

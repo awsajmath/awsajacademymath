@@ -81,7 +81,7 @@
   "answer": "3,123 m + 3,075 m = 6,198 m. He runs 6,198 m."
  },
  "exit-0": {
-  "goal": "We find: 4,135 + 2,614 = .",
+  "goal": "We find: 4,135 + 2,614 = ?",
   "steps": [
    "Write 4,135 and 2,614 in a place value chart, ones under ones.",
    "Ones: 5 + 4 = 9.",
@@ -101,27 +101,26 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 6,214 + 573 = .",
+  "goal": "We find: 6,214 + 573 = ?",
   "steps": [
-   "Write 6,214 and 573 in a place value chart, ones under ones.",
+   "Write 6,214 in a place value chart. Write 573 under it, ones under ones.",
    "Ones: 4 + 3 = 7.",
    "Tens: 1 + 7 = 8.",
    "Hundreds: 2 + 5 = 7.",
-   "Thousands: 6. 573 has no thousands.",
+   "Thousands: 6 + 0 = 6.",
    "So 6,214 + 573 = 6,787."
   ],
-  "why": "We add each place to the same place; each column makes 9 or less.",
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
-   "Then tens, hundreds, thousands.",
+   "Start with the ones, then go left.",
    "6,214 + 573 = 6,787."
   ],
   "answer": "6,214 + 573 = 6,787.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 2,151 + 4,312 = .",
+  "goal": "We find: 2,151 + 4,312 = ?",
   "steps": [
    "Write 2,151 and 4,312 in a place value chart, ones under ones.",
    "Ones: 1 + 2 = 3.",
@@ -140,26 +139,25 @@
   "answer": "2,151 + 4,312 = 6,463."
  },
  "ido-1": {
-  "goal": "We find: 5,231 + 358 = .",
+  "goal": "We find: 5,231 + 358 = ?",
   "steps": [
-   "Write 5,231 and 358 in a place value chart, ones under ones.",
+   "Write 5,231 in a place value chart. Write 358 under it, ones under ones.",
    "Ones: 1 + 8 = 9.",
    "Tens: 3 + 5 = 8.",
    "Hundreds: 2 + 3 = 5.",
-   "Thousands: 5. 358 has no thousands.",
+   "Thousands: 5 + 0 = 5.",
    "So 5,231 + 358 = 5,589."
   ],
-  "why": "We add each place to the same place; each column makes 9 or less.",
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
-   "Then tens, hundreds, thousands.",
+   "Start with the ones, then go left.",
    "5,231 + 358 = 5,589."
   ],
   "answer": "5,231 + 358 = 5,589."
  },
  "pre-0": {
-  "goal": "We find: 327 + 251 = .",
+  "goal": "We find: 327 + 251 = ?",
   "steps": [
    "Write 327 and 251 in columns, ones under ones.",
    "Ones: 7 + 1 = 8.",
@@ -177,24 +175,23 @@
   "answer": "327 + 251 = 578."
  },
  "warm-2": {
-  "goal": "We find: 85 − 42 = .",
+  "goal": "We find: 85 − 42 = ?",
   "steps": [
-   "Write 85 and 42 in columns, ones under ones.",
+   "Write 85 in a place value chart. Write 42 under it, ones under ones.",
    "Ones: 5 − 2 = 3.",
-   "Tens: 8 − 4 = 4. That is 40.",
+   "Tens: 8 − 4 = 4.",
    "So 85 − 42 = 43."
   ],
-  "why": "We take away ones from ones and tens from tens. Check: 43 + 42 = 85.",
+  "why": "We take ones from ones and tens from tens. Each top digit is big enough, so no exchange.",
   "say": [
+   "Ones under ones.",
    "Ones first, then tens.",
-   "5 − 2 = 3 ones.",
-   "8 − 4 = 4 tens.",
    "85 − 42 = 43."
   ],
   "answer": "85 − 42 = 43."
  },
  "wedo-0": {
-  "goal": "We find: 3,214 + 5,122 = .",
+  "goal": "We find: 3,214 + 5,122 = ?",
   "steps": [
    "Write 3,214 and 5,122 in a place value chart, ones under ones.",
    "Ones: 4 + 2 = 6.",
@@ -213,7 +210,7 @@
   "answer": "3,214 + 5,122 = 8,336."
  },
  "wedo-1": {
-  "goal": "We find: 4,122 + 2,605 = .",
+  "goal": "We find: 4,122 + 2,605 = ?",
   "steps": [
    "Write 4,122 and 2,605 in a place value chart, ones under ones.",
    "Ones: 2 + 5 = 7.",
@@ -232,7 +229,7 @@
   "answer": "4,122 + 2,605 = 6,727."
  },
  "youdo-0": {
-  "goal": "We find: 1,423 + 2,354 = .",
+  "goal": "We find: 1,423 + 2,354 = ?",
   "steps": [
    "Write 1,423 and 2,354 in a place value chart, ones under ones.",
    "Ones: 3 + 4 = 7.",
@@ -251,7 +248,7 @@
   "answer": "1,423 + 2,354 = 3,777."
  },
  "youdo-1": {
-  "goal": "We find: 6,105 + 3,452 = .",
+  "goal": "We find: 6,105 + 3,452 = ?",
   "steps": [
    "Write 6,105 and 3,452 in a place value chart, ones under ones.",
    "Ones: 5 + 2 = 7.",
@@ -270,7 +267,7 @@
   "answer": "6,105 + 3,452 = 9,557."
  },
  "youdo-2": {
-  "goal": "We find: 2,312 + 1,431 = .",
+  "goal": "We find: 2,312 + 1,431 = ?",
   "steps": [
    "Write 2,312 and 1,431 in a place value chart, ones under ones.",
    "Ones: 2 + 1 = 3.",
@@ -289,39 +286,37 @@
   "answer": "2,312 + 1,431 = 3,743."
  },
  "youdo-3": {
-  "goal": "We find: 247 + 1,032 = .",
+  "goal": "We find: 247 + 1,032 = ?",
   "steps": [
-   "Write 247 and 1,032 in a place value chart, ones under ones.",
-   "Ones: 7 + 2 = 9.",
-   "Tens: 4 + 3 = 7.",
-   "Hundreds: 2 + 0 = 2.",
-   "Thousands: 1. 247 has no thousands.",
+   "Write 1,032 in a place value chart. Write 247 under it, ones under ones.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 3 + 4 = 7.",
+   "Hundreds: 0 + 2 = 2.",
+   "Thousands: 1 + 0 = 1.",
    "So 247 + 1,032 = 1,279."
   ],
-  "why": "We add each place to the same place; each column makes 9 or less.",
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
-   "Then tens, hundreds, thousands.",
+   "Start with the ones, then go left.",
    "247 + 1,032 = 1,279."
   ],
   "answer": "247 + 1,032 = 1,279."
  },
  "youdo-4": {
-  "goal": "We find: 3,007 + 560 = .",
+  "goal": "We find: 3,007 + 560 = ?",
   "steps": [
-   "Write 3,007 and 560 in a place value chart, ones under ones.",
+   "Write 3,007 in a place value chart. Write 560 under it, ones under ones.",
    "Ones: 7 + 0 = 7.",
    "Tens: 0 + 6 = 6.",
    "Hundreds: 0 + 5 = 5.",
-   "Thousands: 3. 560 has no thousands.",
+   "Thousands: 3 + 0 = 3.",
    "So 3,007 + 560 = 3,567."
   ],
-  "why": "We add each place to the same place; each column makes 9 or less.",
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
   "say": [
    "Ones under ones.",
-   "Start with the ones.",
-   "Then tens, hundreds, thousands.",
+   "Start with the ones, then go left.",
    "3,007 + 560 = 3,567."
   ],
   "answer": "3,007 + 560 = 3,567."
@@ -341,5 +336,23 @@
    "IV is 4. XIV is 14."
   ],
   "answer": "XIV = 14."
+ },
+ "wedo-2": {
+  "goal": "We find: 5,702 + 125 = ?",
+  "steps": [
+   "Write 5,702 in a place value chart. Write 125 under it, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 0 + 2 = 2.",
+   "Hundreds: 7 + 1 = 8. Thousands: 5 + 0 = 5.",
+   "Look at Nouf's answer: 6,952. Is it the same as ours?",
+   "So 5,702 + 125 = 5,827, not 6,952. Nouf is not correct. Circle No."
+  ],
+  "why": "We add each place to the same place. No column makes 10 or more, so no exchange.",
+  "say": [
+   "Work it out first.",
+   "Then look at the answer.",
+   "5,702 + 125 = 5,827."
+  ],
+  "answer": "No. 125 goes under the hundreds, tens and ones. 5,702 + 125 = 5,827."
  }
 }

@@ -280,7 +280,7 @@
   "answer": "2 + 2 + 2 = 6"
  },
  "warm-0": {
-  "goal": "We find: 34 + 25 = .",
+  "goal": "We find: 34 + 25 = ?",
   "steps": [
    "Write 34 and 25 in columns, ones under ones.",
    "Ones: 4 + 5 = 9.",
