@@ -372,5 +372,19 @@
    "It is 40 dirhams."
   ],
   "answer": "The total is 40 dirhams."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 5 hundreds, 2 tens and 6 ones.",
+  "steps": [
+   "Hundreds: 5. Tens: 2. Ones: 6.",
+   "Read the digits from the left.",
+   "So the number is 526."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 6 ones is 526.",
+  "say": [
+   "Each count in its column.",
+   "The number is 526."
+  ],
+  "answer": "The number is 526."
  }
 }

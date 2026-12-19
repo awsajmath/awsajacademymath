@@ -308,5 +308,48 @@
    "45/100 is 0.45."
   ],
   "answer": "45/100 = 0.45."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 1,000 = ?",
+  "steps": [
+   "× 1,000: every digit moves 3 places to the left.",
+   "6 ones become 6 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 6 × 1,000 = 6,000."
+  ],
+  "why": "6 thousands is 6,000.",
+  "say": [
+   "6 thousands.",
+   "6 × 1,000 = 6,000."
+  ],
+  "answer": "6 × 1,000 = 6,000."
+ },
+ "pre-1": {
+  "goal": "We find: 4,000 ÷ 1,000 = ?",
+  "steps": [
+   "How many 1,000s in 4,000?",
+   "4,000 is 4 thousands.",
+   "So 4,000 ÷ 1,000 = 4."
+  ],
+  "why": "4 × 1,000 = 4,000.",
+  "say": [
+   "4,000 has 4 thousands.",
+   "4,000 ÷ 1,000 = 4."
+  ],
+  "answer": "4,000 ÷ 1,000 = 4."
  }
 }

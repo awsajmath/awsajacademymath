@@ -59,5 +59,20 @@
    "It is 30 dh."
   ],
   "answer": "The total is 30 dh."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 56 or 65.",
+  "steps": [
+   "Compare the tens: 5 and 6.",
+   "5 is less than 6.",
+   "So 65 is greater. Circle 65."
+  ],
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "65 is greater."
+  ],
+  "answer": "65 is the greater number."
  }
 }

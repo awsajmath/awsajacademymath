@@ -1,0 +1,81 @@
+{
+ "pre-2": {
+  "goal": "We find: the greater number, 0.5 or 0.45.",
+  "steps": [
+   "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 5 and 4.",
+   "5 is greater than 4.",
+   "So 0.5 is greater. Circle 0.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.5 is greater."
+  ],
+  "answer": "0.5 is the greater number."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 9 m and 7 m. That makes 7 rows of 9 squares.",
+   "7 rows of 9: 9 × 7.",
+   "Count in 9s, 7 jumps: 9, 18, 27, 36, 45, 54.",
+   "So 9 × 7 = 63. The area is 63 m²."
+  ],
+  "why": "7 rows of 9 squares is 9 × 7. Area counts every square inside.",
+  "say": [
+   "7 rows of 9.",
+   "Count in 9s, 7 jumps.",
+   "The area is 63 m²."
+  ],
+  "answer": "The area is 63 m²."
+ },
+ "pre-0": {
+  "goal": "We find: how many tenths are in 3.1.",
+  "steps": [
+   "Draw bars of 10 tenths. Shade 3.1: 3 whole bars and 1 part.",
+   "Each whole bar is 10 tenths. Count the whole bars in 10s: 10, 20, 30.",
+   "Then count on the 1 part.",
+   "So 3.1 = 31 tenths."
+  ],
+  "why": "Each one is 10 tenths, so 3 ones is 30 tenths. 1 more tenth makes 31.",
+  "say": [
+   "Each bar is 10 tenths.",
+   "Count in 10s, then 1s.",
+   "3.1 is 31 tenths."
+  ],
+  "answer": "3.1 = 31 tenths."
+ },
+ "pre-1": {
+  "goal": "We decide: 10 hundredths = 1 one, 1 tenth or 1 ten?",
+  "steps": [
+   "Ring the 10 hundredths. The ring goes to the next column to the left, the tenths.",
+   "One: that is 100 hundredths. No.",
+   "Tenth: one counter in the tenths. Yes.",
+   "Ten: that is 1,000 hundredths. No.",
+   "So 10 hundredths = 1 tenth."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 hundredths.",
+   "The ring goes to the tenths.",
+   "It is 1 tenth."
+  ],
+  "answer": "tenth: 10 hundredths = 1 tenth."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ }
+}

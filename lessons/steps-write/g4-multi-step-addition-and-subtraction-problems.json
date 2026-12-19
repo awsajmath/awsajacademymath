@@ -1,0 +1,31 @@
+{
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ }
+}

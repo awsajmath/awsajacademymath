@@ -63,5 +63,20 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g. Circle 1,000."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
  }
 }

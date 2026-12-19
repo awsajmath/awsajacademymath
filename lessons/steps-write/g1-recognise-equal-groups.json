@@ -28,5 +28,20 @@
    "7 + 3 = 10."
   ],
   "answer": "7 + 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 46 or 64.",
+  "steps": [
+   "Compare the tens: 4 and 6.",
+   "4 is less than 6.",
+   "So 64 is greater. Circle 64."
+  ],
+  "why": "The first different column decides: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "64 is greater."
+  ],
+  "answer": "64 is the greater number."
  }
 }

@@ -27,5 +27,166 @@
    "It is 75 dh."
   ],
   "answer": "The total is 75 dh."
+ },
+ "pre-2": {
+  "goal": "We find: the smallest number.",
+  "steps": [
+   "625 has no thousands. Compare the thousands: 1 and 4.",
+   "So 625 is the smallest. Circle 625."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "625 is the smallest."
+  ],
+  "answer": "625 is the smallest number."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 6, 5 and 5.",
+   "2,540 and 2,595 have the same hundreds. Compare the tens: 4 and 9.",
+   "So 2,600 > 2,595 > 2,540."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "2,600 > 2,595 > 2,540.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-0": {
+  "goal": "We find: the greatest number.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the thousands: 1, 3, 7 and 5.",
+   "So 7,500 is the greatest. Circle 7,500."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "7,500 is the greatest."
+  ],
+  "answer": "7,500 is the greatest number."
+ },
+ "wedo-1": {
+  "goal": "We find: the smallest number.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 3, 4, 0 and 1.",
+   "So 2,089 is the smallest. Circle 2,089."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "2,089 is the smallest."
+  ],
+  "answer": "2,089 is the smallest number."
+ },
+ "wedo-3": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the thousands: 2, 1, 1 and 2.",
+   "1,750 and 1,780 have the same thousands and hundreds. Compare the tens: 5 and 8.",
+   "2,600 and 2,304 have the same thousands. Compare the hundreds: 6 and 3.",
+   "So 1,750 < 1,780 < 2,304 < 2,600."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "1,750 < 1,780 < 2,304 < 2,600.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-3": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "728 has no thousands. Compare the thousands: 8, 1 and 8.",
+   "8,200 and 8,079 have the same thousands. Compare the hundreds: 2 and 0.",
+   "So 8,200 > 8,079 > 1,322 > 728."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "8,200 > 8,079 > 1,322 > 728.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "exit-0": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the thousands: 5, 4 and 5.",
+   "5,407 and 5,074 have the same thousands. Compare the hundreds: 4 and 0.",
+   "So 4,750 < 5,074 < 5,407."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "4,750 < 5,074 < 5,407.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips."
+ },
+ "exit-1": {
+  "goal": "We find: the greatest number.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 0, 9 and 9.",
+   "9,909 and 9,990 have the same hundreds. Compare the tens: 0 and 9.",
+   "So 9,990 is the greatest. The tens tell us. Circle 9,990."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "9,990 is the greatest."
+  ],
+  "answer": "9,990 is the greatest number.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the greatest number.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 3, 6 and 2.",
+   "So 4,632 is the greatest. Circle 4,632."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "4,632 is the greatest."
+  ],
+  "answer": "4,632 is the greatest number."
+ },
+ "youdo-2": {
+  "goal": "We find: the smallest number.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 1, 1, 1 and 2.",
+   "6,180, 6,175 and 6,190 have the same hundreds. Compare the tens: 8, 7 and 9.",
+   "So 6,175 is the smallest. Circle 6,175."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "6,175 is the smallest."
+  ],
+  "answer": "6,175 is the smallest number."
  }
 }

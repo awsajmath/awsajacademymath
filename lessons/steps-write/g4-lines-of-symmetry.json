@@ -12,5 +12,35 @@
    "25 hundredths is 0.25."
   ],
   "answer": "25 hundredths = 0.25."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 5 cm.",
+   "4 sides of 5 cm: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 5 is 4 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 4 jumps.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
  }
 }

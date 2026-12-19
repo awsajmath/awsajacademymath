@@ -14,5 +14,49 @@
    "It is 45 minutes."
   ],
   "answer": "From 1:50 to 2:35 is 45 minutes."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 9, 4, 9 and 4 cm.",
+   "Add: 9 + 4 = 13. 13 + 9 = 22.",
+   "So 22 + 4 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "pre-2": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "That is 5 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "5 jumps of 3 land on 15.",
+  "say": [
+   "Count in 3s, 5 times.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
  }
 }

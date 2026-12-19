@@ -43,5 +43,19 @@
    "4 and 5 make 9."
   ],
   "answer": "4 + 5 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 2 hundreds, 4 tens, 3 ones.",
+  "steps": [
+   "Hundreds: 2. Tens: 4. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 243."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 4 tens and 3 ones is 243.",
+  "say": [
+   "Each count in its column.",
+   "The number is 243."
+  ],
+  "answer": "The number is 243."
  }
 }

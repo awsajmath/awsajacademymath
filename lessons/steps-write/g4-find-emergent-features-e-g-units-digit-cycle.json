@@ -14,5 +14,34 @@
    "350 ÷ 10 = 35."
   ],
   "answer": "350 ÷ 10 = 35."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 7, 5, 7 and 5 cm.",
+   "Add: 7 + 5 = 12. 12 + 7 = 19.",
+   "So 19 + 5 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  }
 }

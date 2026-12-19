@@ -43,5 +43,35 @@
    "1 kg is heavier."
   ],
   "answer": "1 kg = 1,000 g, so 1 kg is heavier than 900 g."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 10 = ?",
+  "steps": [
+   "1,000 is 10 hundreds.",
+   "Split 1,000 into 10 equal parts: 100 in each.",
+   "So 1,000 ÷ 10 = 100."
+  ],
+  "why": "10 × 100 = 1,000.",
+  "say": [
+   "10 hundreds make 1,000.",
+   "1,000 ÷ 10 = 100."
+  ],
+  "answer": "1,000 ÷ 10 = 100."
  }
 }

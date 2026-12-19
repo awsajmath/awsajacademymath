@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Turn it: 5 × 6 = 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: 40 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps: 4.",
+   "So 40 ÷ 10 = 4."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "How many 10s in 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
+ }
+}

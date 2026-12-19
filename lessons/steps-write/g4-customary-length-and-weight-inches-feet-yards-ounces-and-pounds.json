@@ -303,5 +303,34 @@
    "Circle 4 pounds."
   ],
   "answer": "Circle b) 4 pounds."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 12 = ?",
+  "steps": [
+   "Count in 12s, 3 times: 12, 24, 36.",
+   "That is 3 jumps.",
+   "So 3 × 12 = 36."
+  ],
+  "why": "3 jumps of 12 land on 36.",
+  "say": [
+   "Count in 12s, 3 times.",
+   "12, 24, 36.",
+   "3 × 12 = 36."
+  ],
+  "answer": "3 × 12 = 36."
  }
 }

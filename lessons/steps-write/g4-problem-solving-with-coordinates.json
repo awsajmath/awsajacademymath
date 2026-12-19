@@ -14,5 +14,35 @@
    "12 − 4 = 8."
   ],
   "answer": "12 − 4 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 5 cm.",
+   "4 sides of 5 cm: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 5 is 4 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 4 jumps.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
  }
 }

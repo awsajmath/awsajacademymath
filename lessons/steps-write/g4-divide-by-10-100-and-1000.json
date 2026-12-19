@@ -276,5 +276,63 @@
    "It is 9 m."
   ],
   "answer": "The rope is 9 m long (900 ÷ 100)."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 5 in 2,050.",
+  "steps": [
+   "Find the 5 in 2,050.",
+   "The 5 is in the tens column.",
+   "So the 5 is worth 50."
+  ],
+  "why": "The 5 is in the tens column: 5 tens is 50.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 tens is 50."
+  ],
+  "answer": "The 5 is worth 50."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "pre-0": {
+  "goal": "We find: 60 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the jumps: 6.",
+   "So 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "How many 10s in 60?",
+   "10, 20, 30, 40, 50, 60.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "60 ÷ 10 = 6."
  }
 }

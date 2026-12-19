@@ -1,0 +1,16 @@
+{
+ "pre-1": {
+  "goal": "We find: 4 + 4 + 4 = ?",
+  "steps": [
+   "Add three 4s.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "So 4 + 4 + 4 = 12."
+  ],
+  "why": "3 groups of 4 is the same as 3 × 4, which is 12.",
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12."
+  ],
+  "answer": "12"
+ }
+}

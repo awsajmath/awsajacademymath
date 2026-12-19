@@ -150,5 +150,151 @@
    "4 tens is 40."
   ],
   "answer": "4 tens is 40."
+ },
+ "pre-2": {
+  "goal": "We find: the number the hundreds show.",
+  "steps": [
+   "Count the flats in 100s.",
+   "No tens and no ones: write a 0 in each.",
+   "So the number is 300."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 0 ones is 300.",
+  "say": [
+   "Count in 100s.",
+   "The number is 300."
+  ],
+  "answer": "There are 3 hundreds: 300.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: how many tens are in 100 and in 200.",
+  "steps": [
+   "Split 1 hundred into tens. Count the tens: 100 = 10 tens.",
+   "200 is 2 hundreds. Each hundred is 10 tens.",
+   "Count the tens in both hundreds.",
+   "So 100 = 10 tens and 200 = 20 tens."
+  ],
+  "why": "Each hundred is 10 tens. 2 hundreds is 2 groups of 10 tens.",
+  "say": [
+   "Each hundred is 10 tens.",
+   "200 is 20 tens."
+  ],
+  "answer": "100 = 10 tens. 200 = 20 tens."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the hundred flats. Write each count in its box.",
+   "Hundreds: 3. Tens: 0. Ones: 0.",
+   "No tens and ones: write 0.",
+   "Read the digits from the left.",
+   "So the number is 300."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 0 ones is 300.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 300."
+  ],
+  "answer": "The number is 300.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-0": {
+  "goal": "We find: how many tens are in 100 and in 600.",
+  "steps": [
+   "Split 1 hundred into tens. Count the tens: 100 = 10 tens.",
+   "600 is 6 hundreds. Each hundred is 10 tens.",
+   "Count in 10s, 1 hundred at a time.",
+   "So 100 = 10 tens and 600 = 60 tens."
+  ],
+  "why": "Each hundred is 10 tens. 6 hundreds is 6 groups of 10 tens.",
+  "say": [
+   "Each hundred is 10 tens.",
+   "600 is 60 tens."
+  ],
+  "answer": "100 = 10 tens. 600 = 60 tens.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the hundred flats. Write each count in its box.",
+   "Hundreds: 7. Tens: 0. Ones: 0.",
+   "No tens and ones: write 0.",
+   "Read the digits from the left.",
+   "So the number is 700."
+  ],
+  "why": "Each count is the digit in its column: 7 hundreds, 0 tens and 0 ones is 700.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 700."
+  ],
+  "answer": "The number is 700.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-4": {
+  "goal": "We find: how many tens, and how many groups of 100.",
+  "steps": [
+   "Count the ten rods on the card.",
+   "Ring a group of 10 tens. The ring is a group of 100.",
+   "Count the rings. Then count the tens not in a ring.",
+   "So there are 15 tens: 1 group of 100 and 5 tens left."
+  ],
+  "why": "10 tens make 100. 15 tens is 10 tens and 5 more.",
+  "say": [
+   "10 tens make 100.",
+   "1 group of 100.",
+   "5 tens left."
+  ],
+  "answer": "15 tens. 1 group of 100 and 5 tens left.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-6": {
+  "goal": "We find: how many hundreds and tens the tens make.",
+  "steps": [
+   "Count the ten rods on the card.",
+   "Ring a group of 10 tens. The ring is a group of 100.",
+   "Count the rings. Then count the tens not in a ring.",
+   "So the tens make 1 hundred, with 5 tens left."
+  ],
+  "why": "10 tens make 100. 15 tens is 10 tens and 5 more.",
+  "say": [
+   "10 tens make 100.",
+   "1 hundred.",
+   "5 tens left."
+  ],
+  "answer": "1 hundred (1 group of 100) and 5 tens left.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-9": {
+  "goal": "We find: 10 hundreds = ?",
+  "steps": [
+   "Count 10 hundreds in 100s.",
+   "Stop at the 10th hundred.",
+   "So 10 hundreds = 1,000."
+  ],
+  "why": "10 hundreds fill the next column: 10 hundreds is 1 thousand.",
+  "say": [
+   "Count in 100s.",
+   "10 hundreds = 1,000."
+  ],
+  "answer": "10 hundreds = 1,000."
+ },
+ "exit-1": {
+  "goal": "We find: what 10 hundred is.",
+  "steps": [
+   "Count in 100s with Mo: 800, 900, then 1 more hundred.",
+   "Write the number you reach.",
+   "So 10 hundred is 1,000."
+  ],
+  "why": "10 hundreds fill the next column: 10 hundreds is 1 thousand.",
+  "say": [
+   "Count in 100s.",
+   "10 hundred is 1,000."
+  ],
+  "answer": "10 hundred is 1,000."
  }
 }

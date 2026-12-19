@@ -62,5 +62,20 @@
    "1 ten and 6 ones is 16."
   ],
   "answer": "1 ten and 6 ones is 16."
+ },
+ "warm-1": {
+  "goal": "We find: the smaller number, 53 or 35.",
+  "steps": [
+   "Compare the tens: 5 and 3.",
+   "5 is greater than 3.",
+   "So 35 is smaller. Circle 35."
+  ],
+  "why": "The first different column decides: 5 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "35 is smaller."
+  ],
+  "answer": "35 is the smaller number."
  }
 }

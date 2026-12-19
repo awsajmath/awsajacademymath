@@ -14,5 +14,321 @@
    "It is 3/4."
   ],
   "answer": "3/4 is shaded."
+ },
+ "pre-1": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "2 rows of 3 squares.",
+   "Count in 3s, one row at a time. Row 1 ends on 3.",
+   "So the last row ends on 6. There are 6 squares."
+  ],
+  "why": "2 rows of 3 squares. Counting in 3s, one row at a time, counts every square.",
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s.",
+   "There are 6 squares."
+  ],
+  "answer": "There are 6 squares."
+ },
+ "ido-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the rows: 3. Count the squares in one row: 5.",
+   "3 rows of 5: 3 × 5.",
+   "Count in 5s on the number line, 3 jumps: 5, 10.",
+   "So 3 × 5 = 15. The area is 15 square units."
+  ],
+  "why": "3 rows of 5 squares is 3 × 5. Area counts every square inside.",
+  "say": [
+   "3 rows of 5.",
+   "Count in 5s, 3 jumps.",
+   "The area is 15 square units."
+  ],
+  "answer": "The area is 15 square units."
+ },
+ "ido-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s on the number line, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square cm."
+  ],
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 7 m and 3 m. That makes 3 rows of 7 squares.",
+   "3 rows of 7: 3 × 7.",
+   "Count in 7s on the number line, 3 jumps: 7, 14.",
+   "So 3 × 7 = 21. The area is 21 square m."
+  ],
+  "why": "3 rows of 7 squares is 3 × 7. Area counts every square inside.",
+  "say": [
+   "3 rows of 7.",
+   "Count in 7s, 3 jumps.",
+   "The area is 21 square m."
+  ],
+  "answer": "The area is 21 square m."
+ },
+ "wedo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the rows: 5. Count the squares in one row: 4.",
+   "5 rows of 4: 5 × 4.",
+   "Count in 4s on the number line, 5 jumps: 4, 8, 12, 16.",
+   "So 5 × 4 = 20. The area is 20 square units."
+  ],
+  "why": "5 rows of 4 squares is 5 × 4. Area counts every square inside.",
+  "say": [
+   "5 rows of 4.",
+   "Count in 4s, 5 jumps.",
+   "The area is 20 square units."
+  ],
+  "answer": "The area is 20 square units."
+ },
+ "wedo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 cm and 2 cm. That makes 2 rows of 8 squares.",
+   "2 rows of 8: 2 × 8.",
+   "Count in 8s on the number line, 2 jumps. The first jump lands on 8.",
+   "So 2 × 8 = 16. The area is 16 square cm."
+  ],
+  "why": "2 rows of 8 squares is 2 × 8. Area counts every square inside.",
+  "say": [
+   "2 rows of 8.",
+   "Count in 8s, 2 jumps.",
+   "The area is 16 square cm."
+  ],
+  "answer": "The area is 16 square cm."
+ },
+ "wedo-3": {
+  "goal": "We find: the area of the rug.",
+  "steps": [
+   "The sides are 5 m and 4 m. That makes 4 rows of 5 squares.",
+   "4 rows of 5: 4 × 5.",
+   "Count in 5s on the number line, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The area is 20 square m."
+  ],
+  "why": "4 rows of 5 squares is 4 × 5. Area counts every square inside.",
+  "say": [
+   "4 rows of 5.",
+   "Count in 5s, 4 jumps.",
+   "The area is 20 square m."
+  ],
+  "answer": "The area is 20 square m."
+ },
+ "youdo-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "Count the rows: 2. Count the squares in one row: 5.",
+   "2 rows of 5: 2 × 5.",
+   "Count in 5s on the number line, 2 jumps. The first jump lands on 5.",
+   "So 2 × 5 = 10. The area is 10 square units."
+  ],
+  "why": "2 rows of 5 squares is 2 × 5. Area counts every square inside.",
+  "say": [
+   "2 rows of 5.",
+   "Count in 5s, 2 jumps.",
+   "The area is 10 square units."
+  ],
+  "answer": "The area is 10 square units."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 4 cm and 3 cm. That makes 3 rows of 4 squares.",
+   "3 rows of 4: 3 × 4.",
+   "Count in 4s on the number line, 3 jumps: 4, 8.",
+   "So 3 × 4 = 12. The area is 12 square cm."
+  ],
+  "why": "3 rows of 4 squares is 3 × 4. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "The area is 12 square cm."
+  ],
+  "answer": "The area is 12 square cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 7 cm and 2 cm. That makes 2 rows of 7 squares.",
+   "2 rows of 7: 2 × 7.",
+   "Count in 7s on the number line, 2 jumps. The first jump lands on 7.",
+   "So 2 × 7 = 14. The area is 14 square cm."
+  ],
+  "why": "2 rows of 7 squares is 2 × 7. Area counts every square inside.",
+  "say": [
+   "2 rows of 7.",
+   "Count in 7s, 2 jumps.",
+   "The area is 14 square cm."
+  ],
+  "answer": "The area is 14 square cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the shapes with an area of 12 square units.",
+  "steps": [
+   "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12 square units. Yes.",
+   "Shape B: 2 rows of 6. Count in 6s: 6, 12 square units. Yes.",
+   "Shape C: 3 rows of 5. Count in 5s: 5, 10, 15 square units. No.",
+   "So circle A and B."
+  ],
+  "why": "We count the squares in each shape and check if it is 12.",
+  "say": [
+   "Count each shape.",
+   "Is it 12?",
+   "I circle A and B."
+  ],
+  "answer": "Shape A and Shape B have an area of 12 square units."
+ },
+ "exit-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The rectangle has 5 rows of 6 squares.",
+   "5 rows of 6: 5 × 6.",
+   "Count in 6s on the number line, 5 jumps: 6, 12, 18, 24.",
+   "So 5 × 6 = 30. The area is 30 square units."
+  ],
+  "why": "5 rows of 6 squares is 5 × 6. Area counts every square inside.",
+  "say": [
+   "5 rows of 6.",
+   "Count in 6s, 5 jumps.",
+   "The area is 30 square units."
+  ],
+  "answer": "The area is 30 square units.",
+  "note": "The answer key is empty. The answer (30 square units) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the area of the rug.",
+  "steps": [
+   "The sides are 8 feet and 9 feet. That makes 9 rows of 8 squares.",
+   "9 rows of 8: 9 × 8.",
+   "Count in 8s on the number line, 9 jumps: 8, 16, 24, 32, 40, 48, 56, 64.",
+   "So 9 × 8 = 72. The area is 72 square feet."
+  ],
+  "why": "9 rows of 8 squares is 9 × 8. Area counts every square inside.",
+  "say": [
+   "9 rows of 8.",
+   "Count in 8s, 9 jumps.",
+   "The area is 72 square feet."
+  ],
+  "answer": "The area is 72 square feet.",
+  "note": "The answer key is empty. The answer (72 square feet) is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the square.",
+  "steps": [
+   "Count the rows: 4. Count the squares in one row: 4.",
+   "4 rows of 4: 4 × 4.",
+   "Count in 4s on the number line, 4 jumps: 4, 8, 12.",
+   "So 4 × 4 = 16. The area is 16 square units."
+  ],
+  "why": "4 rows of 4 squares is 4 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 4.",
+   "Count in 4s, 4 jumps.",
+   "The area is 16 square units."
+  ],
+  "answer": "The area is 16 square units."
+ },
+ "youdo-4": {
+  "goal": "We find: the area of the garden.",
+  "steps": [
+   "The sides are 7 m and 5 m. That makes 5 rows of 7 squares.",
+   "5 rows of 7: 5 × 7.",
+   "Count in 7s on the number line, 5 jumps: 7, 14, 21, 28.",
+   "So 5 × 7 = 35. The area is 35 square m."
+  ],
+  "why": "5 rows of 7 squares is 5 × 7. Area counts every square inside.",
+  "say": [
+   "5 rows of 7.",
+   "Count in 7s, 5 jumps.",
+   "The area is 35 square m."
+  ],
+  "answer": "The area is 35 square m."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing side length.",
+  "steps": [
+   "The area is 24 square cm. One side is 3 cm.",
+   "3 × ☐ = 24. Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "So that is 8 jumps. 3 × 8 = 24. The side is 8 cm."
+  ],
+  "why": "Area is one side times the other. 3 times what makes 24?",
+  "say": [
+   "3 times what is 24?",
+   "Count up in 3s.",
+   "The side is 8 cm."
+  ],
+  "answer": "The side is 8 cm."
+ },
+ "youdo-7": {
+  "goal": "We find: how many tiles cover the floor.",
+  "steps": [
+   "The sides are 9 m and 6 m. That makes 6 rows of 9 squares.",
+   "6 rows of 9: 6 × 9.",
+   "Count in 9s on the number line, 6 jumps: 9, 18, 27, 36, 45.",
+   "So 6 × 9 = 54. It takes 54 tiles."
+  ],
+  "why": "6 rows of 9 squares is 6 × 9. Area counts every square inside.",
+  "say": [
+   "6 rows of 9.",
+   "Count in 9s, 6 jumps.",
+   "It takes 54 tiles."
+  ],
+  "answer": "It takes 54 tiles."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 4 = ?",
+  "steps": [
+   "Count in 4s to 48: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "Count the jumps: 12.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "12 × 4 = 48.",
+  "say": [
+   "How many 4s in 48?",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 6 = ?",
+  "steps": [
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "So 4 × 6 = 24."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s, 4 times.",
+   "6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4 × 6 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: 3 rows of 5. 3 × 5 = ?",
+  "steps": [
+   "Count the rows: 3. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10, 15.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 make 15.",
+  "say": [
+   "3 rows of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
  }
 }

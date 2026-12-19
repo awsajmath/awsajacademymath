@@ -13,5 +13,135 @@
    "It is 85 dh."
   ],
   "answer": "The total is 85 dh."
+ },
+ "warm-1": {
+  "goal": "We find: 10 ÷ 2 = ?",
+  "steps": [
+   "Count up in 2s to 10: 2, 4, 6, 8, 10.",
+   "Count the jumps: 5.",
+   "So 10 ÷ 2 = 5."
+  ],
+  "why": "5 × 2 = 10.",
+  "say": [
+   "How many 2s in 10?",
+   "2, 4, 6, 8, 10.",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "10 ÷ 2 = 5."
+ },
+ "pre-1": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 12 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 12: 3, 6, 9, 12.",
+   "Count the jumps: 4.",
+   "So 12 ÷ 3 = 4."
+  ],
+  "why": "4 × 3 = 12.",
+  "say": [
+   "How many 3s in 12?",
+   "3, 6, 9, 12.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "12 ÷ 3 = 4."
+ },
+ "ido-0": {
+  "goal": "We find: 4 facts for the array of 3 rows of 4.",
+  "steps": [
+   "Count the rows: 3 rows of 4. Count in 4s: 4, 8, 12. 3 × 4 = 12.",
+   "Count the columns: 4 columns of 3. 4 × 3 = 12.",
+   "12 shared into 3 rows: 4 in each. 12 ÷ 3 = 4.",
+   "12 shared into 4 columns: 3 in each. 12 ÷ 4 = 3.",
+   "So 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3."
+  ],
+  "why": "All 4 facts use the same 12 counters.",
+  "say": [
+   "3 × 4 = 12.",
+   "4 × 3 = 12.",
+   "12 ÷ 3 = 4.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3."
+ },
+ "pre-0": {
+  "goal": "We find: 2 rows of 5. 2 × 5 = ?",
+  "steps": [
+   "Count the rows: 2. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10.",
+   "So 2 × 5 = 10."
+  ],
+  "why": "2 rows of 5 make 10.",
+  "say": [
+   "2 rows of 5.",
+   "5, 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "2 × 5 = 10."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 facts for the array of 2 rows of 6.",
+  "steps": [
+   "Count the rows: 2 rows of 6. Count in 6s: 6, 12. 2 × 6 = 12.",
+   "Count the columns: 6 columns of 2. 6 × 2 = 12.",
+   "12 shared into 2 rows: 6 in each. 12 ÷ 2 = 6.",
+   "12 shared into 6 columns: 2 in each. 12 ÷ 6 = 2.",
+   "So 2 × 6 = 12, 6 × 2 = 12, 12 ÷ 2 = 6, 12 ÷ 6 = 2."
+  ],
+  "why": "All 4 facts use the same 12 counters.",
+  "say": [
+   "2 × 6 = 12.",
+   "6 × 2 = 12.",
+   "12 ÷ 2 = 6.",
+   "12 ÷ 6 = 2."
+  ],
+  "answer": "2 × 6 = 12, 6 × 2 = 12, 12 ÷ 2 = 6, 12 ÷ 6 = 2."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 facts for the array of 5 rows of 4.",
+  "steps": [
+   "5 rows of 4. Count in 4s: 4, 8, 12, 16, 20. 5 × 4 = 20.",
+   "Count the columns: 4 columns of 5. 4 × 5 = 20.",
+   "20 shared into 5 rows: 4 in each. 20 ÷ 5 = 4.",
+   "20 shared into 4 columns: 5 in each. 20 ÷ 4 = 5.",
+   "So 5 × 4 = 20, 4 × 5 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5."
+  ],
+  "why": "All 4 facts use the same 20 counters.",
+  "say": [
+   "5 × 4 = 20.",
+   "4 × 5 = 20.",
+   "20 ÷ 5 = 4.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "5 × 4 = 20, 4 × 5 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5."
+ },
+ "youdo-5": {
+  "goal": "We decide: which facts are true? We use 3 × 6 = 18.",
+  "steps": [
+   "a) 30 × 6: 30 is 10 times 3, so 10 times 18 is 180. True.",
+   "b) 3 × 60: 60 is 10 times 6. 180. True.",
+   "c) 30 × 60: both numbers are 10 times bigger. 1,800, not 180. False.",
+   "d) 6 × 30 = 30 × 6 = 180. True.",
+   "So circle a), b) and d)."
+  ],
+  "why": "One number 10 times bigger gives 180. Both 10 times bigger gives 1,800.",
+  "say": [
+   "One number is 10 times bigger.",
+   "a, b and d are 180."
+  ],
+  "answer": "a), b) and d) are true. 30 × 60 = 1,800."
  }
 }

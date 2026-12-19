@@ -1,0 +1,17 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ }
+}

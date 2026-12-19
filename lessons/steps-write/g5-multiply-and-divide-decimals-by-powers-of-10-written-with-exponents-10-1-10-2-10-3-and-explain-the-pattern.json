@@ -1,0 +1,128 @@
+{
+ "warm-1": {
+  "goal": "We find: < or > for 2.47 and 2.5.",
+  "steps": [
+   "Write 0 in the empty places: 2.50. Now both have 2 decimal places.",
+   "The ones are the same. Compare the tenths: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 2.47 < 2.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "2.5 is greater than 2.47."
+  ],
+  "answer": "2.47 < 2.5."
+ },
+ "warm-3": {
+  "goal": "We find: the length of one side.",
+  "steps": [
+   "The square has 4 equal sides. They make 28 cm.",
+   "Share 28 into 4 equal parts: 28 ÷ 4. Think: 4 × ? = 28.",
+   "Count in 4s to 28: 4, 8, 12, 16, 20, 24, 28.",
+   "So 28 ÷ 4 = 7. One side is 7 cm."
+  ],
+  "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
+  "say": [
+   "4 equal sides make 28.",
+   "Share 28 into 4 parts.",
+   "One side is 7 cm."
+  ],
+  "answer": "One side is 7 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "exit-0": {
+  "goal": "We find: 6.3 × 10².",
+  "steps": [
+   "10² = 10 × 10 = 100.",
+   "× 100: every digit moves 2 places to the left.",
+   "6 ones become 6 hundreds. 3 tenths become 3 tens. Write 0 in the ones.",
+   "So 6.3 × 10² = 630."
+  ],
+  "why": "6.3 × 100 = 630. The point stays still. The digits move.",
+  "say": [
+   "10² = 100.",
+   "Digits move 2 places left.",
+   "6.3 × 100 = 630."
+  ],
+  "answer": "6.3 × 10² = 630.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 6 × 10¹, 6 × 10² and 6 × 10³. We find the pattern.",
+  "steps": [
+   "10¹ = 10, so 6 × 10 = 60.",
+   "10² = 100, so 6 × 100 = 600.",
+   "10³ = 1,000, so 6 × 1,000 = 6,000.",
+   "Count the zeros: 1, 2, 3. They match the exponents.",
+   "So 60, 600, 6,000. The exponent is the number of zeros."
+  ],
+  "why": "10³ is 3 tens multiplied, so the 6 moves 3 places left.",
+  "say": [
+   "6 × 10 = 60.",
+   "6 × 100 = 600.",
+   "The exponent is the zeros."
+  ],
+  "answer": "60, 600, 6,000. The exponent is the number of zeros."
+ },
+ "ido-1": {
+  "goal": "We find: 4.6 × 10². How many places do the digits move?",
+  "steps": [
+   "10² = 100.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 ones become 4 hundreds. 6 tenths become 6 tens. Write 0 in the ones.",
+   "So 4.6 × 100 = 460."
+  ],
+  "why": "The digits move 2 places because 10² = 100.",
+  "say": [
+   "10² = 100.",
+   "Digits move 2 places left.",
+   "4.6 × 100 = 460."
+  ],
+  "answer": "4.6 × 100 = 460."
+ },
+ "pre-0": {
+  "goal": "We find: 10 × 10 × 10. Is it 30, 100 or 1,000?",
+  "steps": [
+   "Multiply 2 tens first: 10 × 10 = 100.",
+   "Then 100 × 10 = 1,000.",
+   "It is not 30. That would be 10 + 10 + 10.",
+   "So 10 × 10 × 10 = 1,000."
+  ],
+  "why": "10 hundreds make 1,000.",
+  "say": [
+   "10 × 10 = 100.",
+   "100 × 10 = 1,000."
+  ],
+  "answer": "10 × 10 × 10 = 1,000."
+ },
+ "youdo-1": {
+  "goal": "We find: 3.4 × 10². We follow the arrows.",
+  "steps": [
+   "10² = 100: every digit moves 2 places to the left.",
+   "The 3 goes from the ones to the hundreds.",
+   "The 4 goes from the tenths to the tens. Write 0 in the ones.",
+   "So 3.4 × 10² = 340."
+  ],
+  "why": "3.4 × 100 = 340.",
+  "say": [
+   "The 3 goes to the hundreds.",
+   "3.4 × 100 = 340."
+  ],
+  "answer": "3.4 × 10² = 340."
+ }
+}

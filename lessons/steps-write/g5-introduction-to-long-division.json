@@ -1,0 +1,61 @@
+{
+ "warm-1": {
+  "goal": "We find: 848 ÷ 4 = ?",
+  "steps": [
+   "8 ÷ 4 = 2. 4 ÷ 4 = 1. 8 ÷ 4 = 2.",
+   "So 848 ÷ 4 = 212."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "848 ÷ 4 = 212."
+  ],
+  "answer": "848 ÷ 4 = 212."
+ },
+ "pre-2": {
+  "goal": "We find: 846 ÷ 3 = ?",
+  "steps": [
+   "8 ÷ 3 = 2 r 2. Exchange: 2 small before the next digit. 24 ÷ 3 = 8.",
+   "6 ÷ 3 = 2.",
+   "So 846 ÷ 3 = 282."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "846 ÷ 3 = 282."
+  ],
+  "answer": "846 ÷ 3 = 282."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 9 cm and 6 cm. That makes 6 rows of 9 squares.",
+   "6 rows of 9: 9 × 6.",
+   "Count in 9s, 6 jumps: 9, 18, 27, 36, 45.",
+   "So 9 × 6 = 54. The area is 54 cm²."
+  ],
+  "why": "6 rows of 9 squares is 9 × 6. Area counts every square inside.",
+  "say": [
+   "6 rows of 9.",
+   "Count in 9s, 6 jumps.",
+   "The area is 54 cm²."
+  ],
+  "answer": "The area is 54 cm²."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ }
+}

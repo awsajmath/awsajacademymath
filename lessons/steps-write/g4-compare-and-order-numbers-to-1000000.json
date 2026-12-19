@@ -12,5 +12,253 @@
    "A hexagon has 6 sides."
   ],
   "answer": "A hexagon has 6 sides."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 110,010 and 102,320.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundred thousands are the same.",
+   "Compare the ten thousands: 1 and 0.",
+   "1 is greater than 0.",
+   "So write >: 110,010 > 102,320."
+  ],
+  "why": "The first different column decides: 1 ten thousand is more than 0 ten thousands.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ten thousands.",
+   "110,010 is greater than 102,320."
+  ],
+  "answer": "110,010 > 102,320."
+ },
+ "ido-1": {
+  "goal": "We find: < or > for 100,001 and 64,032.",
+  "steps": [
+   "Count the digits: 100,001 has 6. 64,032 has 5.",
+   "Line up the digits. 64,032 has no hundred thousands.",
+   "1 hundred thousand is more than none.",
+   "So write >: 100,001 > 64,032."
+  ],
+  "why": "100,001 has hundred thousands and 64,032 has none, so 100,001 is greater.",
+  "say": [
+   "Start at the left.",
+   "64,032 has no hundred thousands.",
+   "100,001 is greater than 64,032."
+  ],
+  "answer": "100,001 > 64,032."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 382,145 and 386,145.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundred thousands and ten thousands are the same.",
+   "Compare the thousands: 2 and 6.",
+   "2 is less than 6.",
+   "So write <: 382,145 < 386,145."
+  ],
+  "why": "The first different column decides: 6 thousands is more than 2 thousands.",
+  "say": [
+   "Start at the left.",
+   "First different column: the thousands.",
+   "386,145 is greater than 382,145."
+  ],
+  "answer": "382,145 < 386,145."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for 477,380 and 477,308.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Every column is the same until the tens.",
+   "Compare the tens: 8 and 0.",
+   "8 is greater than 0.",
+   "So write >: 477,380 > 477,308."
+  ],
+  "why": "The first different column decides: 8 tens is more than 0 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "477,380 is greater than 477,308."
+  ],
+  "answer": "477,380 > 477,308."
+ },
+ "wedo-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "726,189 and 725,189: the same until the thousands, 6 and 5. 726,189 is greater.",
+   "96,121 and 96,211: same ten thousands and thousands. Hundreds: 1 and 2. 96,121 is less.",
+   "So 726,189 > 725,189 and 96,121 < 96,211."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "726,189 > 725,189 and 96,121 < 96,211."
+ },
+ "wedo-3": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "4,923 has no ten thousands.",
+   "The others have the same ten thousands and thousands.",
+   "Compare the hundreds: 9, 0 and 5.",
+   "So 45,985 > 45,590 > 45,006 > 4,923."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "45,985 > 45,590 > 45,006 > 4,923.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 365,008 and 356,008.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundred thousands are the same.",
+   "Compare the ten thousands: 6 and 5.",
+   "6 is greater than 5.",
+   "So write >: 365,008 > 356,008."
+  ],
+  "why": "The first different column decides: 6 ten thousands is more than 5 ten thousands.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ten thousands.",
+   "365,008 is greater than 356,008."
+  ],
+  "answer": "365,008 > 356,008."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "52,400 and 52,040: same ten thousands and thousands. Hundreds: 4 and 0. 52,400 is greater.",
+   "8,999 and 10,000: 8,999 has no ten thousands. 8,999 is less.",
+   "So 52,400 > 52,040 and 8,999 < 10,000."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "52,400 > 52,040 and 8,999 < 10,000."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "538,204 and 538,402: the same until the hundreds. Hundreds: 2 and 4. 538,204 is less.",
+   "87,650 and 87,560: same ten thousands and thousands. Hundreds: 6 and 5. 87,650 is greater.",
+   "So 538,204 < 538,402 and 87,650 > 87,560."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "538,204 < 538,402 and 87,650 > 87,560.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "5,550 has no ten thousands.",
+   "50,500 and 55,000 have the same ten thousands. Compare the thousands: 0 and 5.",
+   "So 5,550 < 50,500 < 55,000."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "5,550 < 50,500 < 55,000.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-3": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 9, 9, 0 and 0.",
+   "7,096 and 7,069 have the same hundreds. Compare the tens: 9 and 6.",
+   "7,906 and 7,960 have the same hundreds. Compare the tens: 0 and 6.",
+   "So 7,069 < 7,096 < 7,906 < 7,960."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "7,069 < 7,096 < 7,906 < 7,960.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-4": {
+  "goal": "We find: the greatest number.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "99,999 and 10,100 have no hundred thousands.",
+   "100,010 and 100,001 are the same until the tens. Compare the tens: 1 and 0.",
+   "So 100,010 is the greatest. Circle 100,010."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "100,010 is the greatest."
+  ],
+  "answer": "100,010 is the greatest number."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "206,000 and 260,000: same hundred thousands. Ten thousands: 0 and 6. 206,000 is less. True.",
+   "54,321 and 543,210: 54,321 has no hundred thousands. 54,321 is less. False.",
+   "1,000,000 and 999,999: 999,999 has no millions. 1,000,000 is greater. True.",
+   "So circle True, then False, then True."
+  ],
+  "why": "Find the first different column. Then read the sign.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Then read the sign."
+  ],
+  "answer": "True; False; True."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-1": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  }
 }

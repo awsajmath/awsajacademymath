@@ -14,5 +14,20 @@
    "10 ones make 1 ten."
   ],
   "answer": "10 ones = 1 ten."
+ },
+ "warm-3": {
+  "goal": "We find: 1,000,000 ÷ 10 = ?",
+  "steps": [
+   "Put 1,000,000 on the place value chart.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "The 1 moves from the millions to the hundred thousands.",
+   "So 1,000,000 ÷ 10 = 100,000."
+  ],
+  "why": "Each digit is 10 times smaller.",
+  "say": [
+   "Each digit moves 1 place right.",
+   "1,000,000 ÷ 10 = 100,000."
+  ],
+  "answer": "1,000,000 ÷ 10 = 100,000."
  }
 }

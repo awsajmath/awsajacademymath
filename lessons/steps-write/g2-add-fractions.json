@@ -49,5 +49,19 @@
    "It is 76 dirhams."
   ],
   "answer": "The total is 76 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: the number for 6 hundreds, 3 tens and 2 ones.",
+  "steps": [
+   "Hundreds: 6. Tens: 3. Ones: 2.",
+   "Read the digits from the left.",
+   "So 6 hundreds, 3 tens and 2 ones = 632."
+  ],
+  "why": "Each count is the digit in its column: 6 hundreds, 3 tens and 2 ones is 632.",
+  "say": [
+   "Each count in its column.",
+   "The number is 632."
+  ],
+  "answer": "6 hundreds, 3 tens and 2 ones = 632."
  }
 }

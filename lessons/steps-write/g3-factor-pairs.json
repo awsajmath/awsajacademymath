@@ -299,5 +299,66 @@
    "It is 2 fifths."
   ],
   "answer": "2/5 (2 fifths) is shaded."
+ },
+ "warm-3": {
+  "goal": "We find: the number for 3 hundreds, 0 tens, 6 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 0. Ones: 6.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 0 tens, 6 ones = 306."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 6 ones is 306.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 306."
+  ],
+  "answer": "3 hundreds, 0 tens, 6 ones = 306."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 6 = ?",
+  "steps": [
+   "Count in 6s, 3 times: 6, 12, 18.",
+   "That is 3 jumps.",
+   "So 3 × 6 = 18."
+  ],
+  "why": "3 jumps of 6 land on 18.",
+  "say": [
+   "Count in 6s, 3 times.",
+   "6, 12, 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18."
+ },
+ "pre-2": {
+  "goal": "We find: 24 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 24: 4, 8, 12, 16, 20, 24.",
+   "Count the jumps: 6.",
+   "So 24 ÷ 4 = 6."
+  ],
+  "why": "6 × 4 = 24.",
+  "say": [
+   "How many 4s in 24?",
+   "4, 8, 12, 16, 20, 24.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "24 ÷ 4 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 2 rows of 5. 2 × 5 = ?",
+  "steps": [
+   "Count the rows: 2. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10.",
+   "So 2 × 5 = 10."
+  ],
+  "why": "2 rows of 5 make 10.",
+  "say": [
+   "2 rows of 5.",
+   "5, 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "2 × 5 = 10."
  }
 }

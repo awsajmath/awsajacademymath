@@ -63,5 +63,34 @@
    "51 is not prime."
   ],
   "answer": "No, 51 is not prime. 3 × 17 = 51."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "youdo-6": {
+  "goal": "We find: 4 × 23 × 5. We choose the best order.",
+  "steps": [
+   "Look for a pair that makes 10, 20 or 100.",
+   "4 × 5 = 20.",
+   "Then 20 × 23: 23 × 2 = 46, and 46 × 10 = 460.",
+   "So 4 × 5 = 20 and 20 × 23 = 460."
+  ],
+  "why": "We can multiply in any order. 4 × 5 first makes it easy.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 23 = 460."
+  ],
+  "answer": "4 × 5 = 20. 20 × 23 = 460."
  }
 }

@@ -307,5 +307,64 @@
    "Eman, by 120."
   ],
   "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120."
+ },
+ "pre-0": {
+  "goal": "We find: the number for 4 hundreds.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 4 hundreds = 400."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 0 ones is 400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 400."
+  ],
+  "answer": "4 hundreds = 400."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 3 in 1,350.",
+  "steps": [
+   "Find the 3 in 1,350.",
+   "The 3 is in the hundreds column.",
+   "So the 3 is worth 300."
+  ],
+  "why": "The 3 is in the hundreds column: 3 hundreds is 300.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 hundreds is 300."
+  ],
+  "answer": "The 3 is worth 300."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 10 × 10 = ?",
+  "steps": [
+   "Count in 10s, 10 times: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "That is 10 jumps.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "10 jumps of 10 land on 100.",
+  "say": [
+   "Count in 10s, 10 times.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
  }
 }

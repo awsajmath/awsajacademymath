@@ -1,0 +1,46 @@
+{
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 15 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 15: 3, 6, 9, 12, 15.",
+   "Count the jumps: 5.",
+   "So 15 ÷ 3 = 5."
+  ],
+  "why": "5 × 3 = 15.",
+  "say": [
+   "How many 3s in 15?",
+   "3, 6, 9, 12, 15.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "15 ÷ 3 = 5."
+ },
+ "pre-2": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ }
+}

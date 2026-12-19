@@ -1,0 +1,16 @@
+{
+ "warm-0": {
+  "goal": "We find: 54 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 54: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "Count the jumps: 9.",
+   "So 54 ÷ 6 = 9."
+  ],
+  "why": "9 × 6 = 54.",
+  "say": [
+   "How many 6s in 54?",
+   "54 ÷ 6 = 9."
+  ],
+  "answer": "54 ÷ 6 = 9."
+ }
+}

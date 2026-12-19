@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 m and 5 m. That makes 5 rows of 8 squares.",
+   "5 rows of 8: 5 × 8.",
+   "Count in 8s, 5 jumps: 8, 16, 24, 32.",
+   "So 5 × 8 = 40. The area is 40 square meters."
+  ],
+  "why": "5 rows of 8 squares is 5 × 8. Area counts every square inside.",
+  "say": [
+   "5 rows of 8.",
+   "Count in 8s, 5 jumps.",
+   "The area is 40 square meters."
+  ],
+  "answer": "The area is 40 square meters."
+ }
+}

@@ -51,5 +51,108 @@
    "900 ÷ 10 = 90."
   ],
   "answer": "900 ÷ 10 = 90."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 4 in 3,482.",
+  "steps": [
+   "Find the 4 in 3,482.",
+   "The 4 is in the hundreds column.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds column: 4 hundreds is 400.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The 4 is worth 400."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens make 1 hundred.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 1 hundred."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "10 tens make 1 hundred."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 9, 4, 9 and 4 cm.",
+   "Add: 9 + 4 = 13. 13 + 9 = 22.",
+   "So 22 + 4 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm.",
+  "note": "The side lengths are only in the card's picture."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "pre-2": {
+  "goal": "We find: 7 × 10 = ?",
+  "steps": [
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "That is 7 jumps.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
+ "ido-1": {
+  "goal": "We find: one tenth of 7,000. 7,000 ÷ 10 = ?",
+  "steps": [
+   "One tenth means ÷ 10: one place to the right.",
+   "The 7 is in the thousands. Move it to the hundreds.",
+   "7 thousands become 7 hundreds.",
+   "So 7,000 ÷ 10 = 700."
+  ],
+  "why": "10 × 700 = 7,000.",
+  "say": [
+   "7 thousands become 7 hundreds.",
+   "7,000 ÷ 10 = 700."
+  ],
+  "answer": "7,000 ÷ 10 = 700."
+ },
+ "wedo-3": {
+  "goal": "We find: one tenth of 2,000. 2,000 ÷ 10 = ?",
+  "steps": [
+   "One tenth means ÷ 10: one place to the right.",
+   "The 2 is in the thousands. Move it to the hundreds.",
+   "2 thousands become 2 hundreds.",
+   "So 2,000 ÷ 10 = 200."
+  ],
+  "why": "1 thousand is 10 hundreds, so 2,000 is 20 hundreds. 20 ÷ 10 = 2.",
+  "say": [
+   "2 thousands become 2 hundreds.",
+   "2,000 ÷ 10 = 200."
+  ],
+  "answer": "2,000 ÷ 10 = 200."
  }
 }

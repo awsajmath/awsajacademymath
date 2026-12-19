@@ -14,5 +14,34 @@
    "3 eighths are shaded."
   ],
   "answer": "3 eighths (3/8) are shaded."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 18, 12, 18 and 12 cm.",
+   "Add: 18 + 12 = 30. 30 + 18 = 48.",
+   "So 48 + 12 = 60. The perimeter is 60 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 60 cm."
+  ],
+  "answer": "The perimeter is 60 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
  }
 }

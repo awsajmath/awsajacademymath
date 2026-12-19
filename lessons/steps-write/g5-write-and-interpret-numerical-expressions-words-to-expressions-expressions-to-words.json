@@ -15,5 +15,19 @@
    "23 is prime."
   ],
   "answer": "23 is prime."
+ },
+ "warm-0": {
+  "goal": "We find: 81 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 81: 9, 18, 27, 36, 45, 54, 63, 72, 81.",
+   "Count the jumps: 9.",
+   "So 81 ÷ 9 = 9."
+  ],
+  "why": "9 × 9 = 81.",
+  "say": [
+   "How many 9s in 81?",
+   "81 ÷ 9 = 9."
+  ],
+  "answer": "81 ÷ 9 = 9."
  }
 }

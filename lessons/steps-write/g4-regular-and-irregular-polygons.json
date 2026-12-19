@@ -258,21 +258,20 @@
   "answer": "It is irregular because the angles must be equal too."
  },
  "youdo-5": {
-  "goal": "We find: the number of sides and the perimeter of the regular octagon.",
+  "goal": "We find: the perimeter of the regular octagon.",
   "steps": [
-   "Octa means 8: an octagon has 8 sides.",
-   "Regular means every side is 4 cm.",
-   "Perimeter: add all the sides, 8 × 4 = 32.",
-   "So it has 8 sides and a perimeter of 32 cm."
+   "The octagon is regular. All 8 sides are equal. Each side is 4 cm.",
+   "8 sides of 4 cm: 8 × 4.",
+   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
+   "So 8 × 4 = 32. It has 8 sides. The perimeter is 32 cm."
   ],
-  "why": "8 equal sides of 4 cm make 8 × 4 = 32 cm.",
+  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
   "say": [
-   "A regular octagon",
-   "has 8 equal sides.",
-   "8 × 4 = 32.",
+   "All the sides are equal.",
+   "Count in 4s, 8 jumps.",
    "The perimeter is 32 cm."
   ],
-  "answer": "It has 8 sides and the perimeter is 32 cm."
+  "answer": "It has 8 sides. The perimeter is 32 cm."
  },
  "youdo-6": {
   "goal": "We decide: how to draw an irregular quadrilateral on the grid.",
@@ -310,5 +309,19 @@
   ],
   "answer": "A rhombus: 4 equal sides, but the angles are not 90°.",
   "note": "Open answer: any rhombus that is not a square is correct; the steps follow the guide's 5-unit rhombus."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
  }
 }

@@ -1,0 +1,63 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 8, 5, 8 and 5 cm.",
+   "Add: 8 + 5 = 13. 13 + 8 = 21.",
+   "So 21 + 5 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 3 in 0.34.",
+  "steps": [
+   "Find the 3 in 0.34.",
+   "Its column is the tenths.",
+   "The digit tells how many tenths.",
+   "So the 3 is worth 3 tenths."
+  ],
+  "why": "The 3 is in the tenths column, so it is worth 3 tenths.",
+  "say": [
+   "Find the 3.",
+   "It is in the tenths.",
+   "It is worth 3 tenths."
+  ],
+  "answer": "b) 3 tenths. The 3 in 0.34 is worth 3 tenths (0.3)."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundredths make 1 tenth.",
+  "steps": [
+   "Think of a hundred square. 1 column is 1 tenth.",
+   "Each small square is 1 hundredth.",
+   "Count the small squares in 1 column.",
+   "So 1 tenth = 10 hundredths."
+  ],
+  "why": "10 hundredths fill 1 column, and 1 column is 1 tenth.",
+  "say": [
+   "1 column is 1 tenth.",
+   "Count the small squares.",
+   "1 tenth is 10 hundredths."
+  ],
+  "answer": "1 tenth = 10 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ }
+}

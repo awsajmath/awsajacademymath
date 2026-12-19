@@ -1,0 +1,48 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 ones and 3 tenths as a decimal.",
+  "steps": [
+   "2 ones: write 2 in the ones column.",
+   "3 tenths: write 3 in the tenths column.",
+   "Put the decimal point after the ones.",
+   "So 2 ones and 3 tenths = 2.3."
+  ],
+  "why": "Ones go before the point. Tenths go after it.",
+  "say": [
+   "Ones before the point.",
+   "Tenths after the point.",
+   "The number is 2.3."
+  ],
+  "answer": "2 ones and 3 tenths = 2.3."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "3 tenths: write 3 in the tenths column.",
+   "No ones: write 0 in the ones.",
+   "Put the decimal point after the ones.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "Tenths are the first place after the decimal point.",
+  "say": [
+   "Tenths come first after the point.",
+   "No ones: write 0.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ }
+}

@@ -31,5 +31,51 @@
    "5 × 6."
   ],
   "answer": "The missing numbers are 15, 10 and 6."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 9 + 6 = 15.",
+   "That is half the way around. Double it: 2 × 15.",
+   "So 2 × 15 = 30. The perimeter is 30 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "exit-1": {
+  "goal": "We decide: is Tamim right to divide 4,320 by 5, then by 10, to find ÷ 15?",
+  "steps": [
+   "Dividing by 5, then 10 is dividing by 5 × 10.",
+   "5 × 10 = 50, not 15.",
+   "15 = 3 × 5, so divide by 3, then by 5.",
+   "4,320 ÷ 3 = 1,440. 1,440 ÷ 5 = 288.",
+   "So circle b). 4,320 ÷ 15 = 288."
+  ],
+  "why": "Use a factor pair of 15: 3 × 5 = 15.",
+  "say": [
+   "15 = 3 × 5.",
+   "I circle b.",
+   "4,320 ÷ 15 = 288."
+  ],
+  "answer": "b) 15 = 3 × 5. 4,320 ÷ 15 = 288."
  }
 }
