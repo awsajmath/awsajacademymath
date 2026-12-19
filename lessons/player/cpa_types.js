@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups, add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, column-subtract, add-2-digit-exchange, multiply-by-1-digit, subtract-2-digit-exchange, position-direction, compare-fractions, add-sub-mixed, ratio-proportion, column-add, place-value-large, doubles-halves, teen-numbers. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -11324,6 +11324,639 @@
     if (quick) { const order = Array.from({ length: nd }, (_, k) => PLC[k]);
       return { type: 'column-add', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column. Write a small 1 at the top of that column.`, pic: pics({ ask: true }) }] }; }
     return { type: 'column-add', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- place-value-large: read and write numbers from 1,000 to 9,999,999 (G4-G5)
+     Kinds: read ("What number is shown?" / "Write the number shown." from the card's own place value chart of counters, with
+     or without the Millions / Thousands / Ones group heads; "Write it in words." may follow), words ("Write 481,384 in words.",
+     "Write 506,101 in words. Then write it in expanded form. 506,101 = 500,000 + + 100 + 1", "Write 58,036 in words. Write the
+     value of the 5."), digits ("Write the numeral for three hundred thousand, forty-two.", "Write in digits: forty thousand,
+     seventy-five."), commas ("Write the number with commas. 4104053 =", "Put commas in 4326509."), value ("What is the value
+     of the 7 in each number? 472,692: 47,964: 23,671:", "In 45,627 the 4 is worth ."), standard (the card's own sum of place
+     values "80,000 + 2,000 + 100 + 60 + 3 =", in any order) and parts ("Complete the part-whole model." with the whole and
+     the parts that are given, each the value of one digit). place-value-3-4-digit types the text-only items it reads first.
+     Left out: claims (says, writes, True or False), Circle/Which, Explain, "in the chart", adding counters, half a million,
+     exchanges (35,462 = 30,000 + 4,000 + __ + 60 + 2), comparing and ordering, G1-G3 and numbers under 1,000.
+     Make it: place value counters on a place value mat with comma groups (one column at a time). See it: a place value chart
+     with the Millions / Thousands / Ones groups and a thick line where each comma goes: dashed boxes to fill, the number's
+     digits with one group shaded, a digit ringed, or dashed boxes under the digits for their values; for digits, the words of
+     each group over its group. One So line. The number asked for, its words, a value or a part is never shown. */
+  const PVL_GR = [['Millions', [6]], ['Thousands', [5, 4, 3]], ['Ones', [2, 1, 0]]];
+  const PVL_N = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  const PVL_T = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+  // the value of a group's words, 1 to 999 ("three hundred seventeen", "forty-two"), or null
+  function pvlChunk(s) {
+    const m = new RegExp(`^(?:(${PVL_N.slice(1, 10).join('|')}) hundred)?\\s*(?:(${PVL_T.slice(2).join('|')})(?:-(${PVL_N.slice(1, 10).join('|')}))?|(${PVL_N.slice(1).join('|')}))?$`).exec(s.trim());
+    if (!m || !s.trim()) return null;
+    return (m[1] ? PVL_N.indexOf(m[1]) * 100 : 0) + (m[2] ? PVL_T.indexOf(m[2]) * 10 + (m[3] ? PVL_N.indexOf(m[3]) : 0) : m[4] ? PVL_N.indexOf(m[4]) : 0);
+  }
+  // number words "two million, forty-six thousand, one hundred forty-three" -> {v, parts: {Millions: words, Thousands: words, Ones: words}} or null
+  function pvlWords(s) {
+    const parts = {}; let v = 0, rest = s.trim().toLowerCase();
+    for (const [g, mul] of [['Millions', 1e6], ['Thousands', 1e3]]) { const re = new RegExp(`^(.*?)\\s*\\b${g === 'Millions' ? 'million' : 'thousand'}\\b,?\\s*`), m = re.exec(rest);
+      if (m) { const c = pvlChunk(m[1]); if (c == null) return null; parts[g] = m[1].trim(); v += c * mul; rest = rest.slice(m[0].length); } }
+    if (rest) { const c = pvlChunk(rest); if (c == null) return null; parts.Ones = rest; v += c; }
+    return v >= 1000 ? { v, parts } : null;
+  }
+  // the card's own place value chart of counters (no digits): {k: count}, or null. Heads M HTh TTh Th H T O in one row, or
+  // the Millions / Thousands / Ones group heads over H T O in each group
+  function pvlRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const HD = { M: 6, HTh: 5, TTh: 4, Th: 3, H: 2, T: 1, O: 0 }, GH = { Millions: 6, Thousands: 3, Ones: 0 };
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0], T = [...S.querySelectorAll('text')].map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x') || 0, y: +x.getAttribute('y') || 0 })).filter(x => x.s);
+    if (!T.length || T.some(x => !(x.s in HD) && !(x.s in GH))) return null;
+    const gh = T.filter(x => x.s in GH), cols = {};
+    if (gh.length) {
+      const sub = T.filter(x => !(x.s in GH)).sort((a, b) => b.x - a.x);
+      if (sub.some(x => x.y <= Math.max(...gh.map(g => g.y)))) return null;
+      for (let k = 0; k < sub.length; k++) { if (sub[k].s !== ['O', 'T', 'H'][k % 3]) return null; cols[k] = sub[k]; }
+      const hi = sub.length - 1; if (gh.length !== Math.floor(hi / 3) + 1 || new Set(gh.map(g => g.s)).size !== gh.length || gh.some(g => GH[g.s] > hi)) return null;
+    } else {
+      for (const x of T) { if (cols[HD[x.s]]) return null; cols[HD[x.s]] = x; }
+      const ks = Object.keys(cols).map(Number); if (Math.min(...ks) !== 0 || ks.length !== Math.max(...ks) + 1) return null;
+    }
+    const ks = Object.keys(cols).map(Number), hi = Math.max(...ks), hy = Math.max(...ks.map(k => cols[k].y));
+    const cs = [...S.querySelectorAll('circle')].map(c => ({ x: +c.getAttribute('cx') || 0, y: +c.getAttribute('cy') || 0, r: +c.getAttribute('r') || 0 }));
+    if (!cs.length || cs.some(c => c.r < 8 || c.r !== cs[0].r || c.y <= hy)) return null;
+    const dx = ks.length > 1 ? Math.abs(cols[0].x - cols[1].x) : 60, cnt = {}; ks.forEach(k => { cnt[k] = 0; });
+    for (const c of cs) { const k = ks.slice().sort((a, b) => Math.abs(cols[a].x - c.x) - Math.abs(cols[b].x - c.x))[0]; if (Math.abs(cols[k].x - c.x) > dx / 2) return null; cnt[k]++; }
+    if (Object.values(cnt).some(n => n > 9) || !cnt[hi]) return null;
+    return cnt;
+  }
+  // a one-row place value chart hi..0 with the comma groups. o.cells {k: digit | '' (dashed box)}; o.cnt {k: counters};
+  // o.groups false: no group heads; o.shade: a group name (its cells light gold); o.ring k; o.ringR [hi, lo] places ringed
+  // together; o.under: dashed boxes under these places; o.words {group: words} over the groups; o.gray: places grayed
+  function pvlChart(hi, o) {
+    o = o || {}; const cols = []; for (let k = hi; k >= 0; k--) cols.push(k);
+    const grp = o.groups !== false, CW = Math.min(88, Math.floor(600 / cols.length)), X0 = 16, xk = k => X0 + (hi - k) * CW, W = X0 * 2 + cols.length * CW;
+    const cr = Math.min(14, Math.floor((CW - 10) / 4) - 1), cg = 2 * cr + 5, mx = o.cnt ? Math.max(1, ...cols.map(k => o.cnt[k] || 0)) : 0;
+    const rh = o.cnt ? Math.max(70, 14 + Math.ceil(mx / 2) * cg) : 70, ring = o.ring != null || o.ringR;
+    const yG = (ring ? 12 : 6) + (o.words ? 40 : 0), yH = yG + (grp ? 30 : 0), yB = yH + 34, H = yB + rh + (o.under ? 76 : ring ? 14 : 8);
+    const GS = PVL_GR.map(([g, ks]) => [g, ks.filter(k => k <= hi)]).filter(([, ks]) => ks.length);
+    let s = '';
+    if (grp) GS.forEach(([g, ks]) => { const x = xk(ks[0]), w = ks.length * CW;
+      s += `<rect x="${x}" y="${yG}" width="${w}" height="30" fill="${o.shade === g ? '#FCE8A6' : '#E4E9F0'}" stroke="${INK}" stroke-width="2"/>` + txt(x + w / 2, yG + 16, g, { size: Math.min(16, Math.floor((w - 6) / (g.length * 0.62))) });
+      if (o.words && o.words[g]) { const wd = o.words[g], sz = Math.max(11, Math.min(17, Math.floor(w / (wd.length * 0.56)))); s += txt(x + w / 2, yG - 18, wd, { size: sz, fill: SEE }); } });
+    cols.forEach(k => { const x = xk(k), v = o.cells ? o.cells[k] : null, g = GS.find(([, ks]) => ks.includes(k))[0], gray = o.gray && o.gray.includes(k);
+      s += `<rect x="${x}" y="${yH}" width="${CW}" height="34" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, yH + 18, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${yB}" width="${CW}" height="${rh}" fill="${gray ? '#EEF1F5' : o.shade === g ? '#FFF6D6' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      if (v === '') s += `<rect x="${x + CW / 2 - 22}" y="${yB + 9}" width="44" height="52" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      else if (v != null) s += txt(x + CW / 2, yB + rh / 2 + 2, v, { size: 38, w: 800, fill: gray ? '#5F6B7A' : INK });
+      if (o.cnt) for (let j = 0; j < (o.cnt[k] || 0); j++) s += `<circle cx="${x + CW / 2 + (j % 2 ? 1 : -1) * (cr + 2.5)}" cy="${yB + 8 + cr + Math.floor(j / 2) * cg}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.4"/>`;
+      if (o.under && o.under.includes(k)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${yB + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; } });
+    if (grp) GS.slice(1).forEach(([, ks]) => { const x = xk(ks[0]); s += `<line x1="${x}" x2="${x}" y1="${yG}" y2="${yB + rh}" stroke="${INK}" stroke-width="6"/>`; });   // where a comma goes
+    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${yH - 8}" width="${CW - 6}" height="${34 + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    if (o.ringR) s += `<rect x="${xk(o.ringR[0]) + 3}" y="${yH - 8}" width="${(o.ringR[0] - o.ringR[1] + 1) * CW - 6}" height="${34 + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    return svg(W, H, s);
+  }
+  T.push({ id: 'place-value-large', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (!/^G[45]$/.test(G) || /decimal|tenth|hundredth|negative|roman|round|compare|order|add|subtract|multipl|divi|money|powers/.test(L)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/★/g, ' ').replace(/_{2,}/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\d\.\d|\d\/\d|[−×÷<>□]|True|False|Yes\s*No|\bsays?\b|\bwrites\b|right\?|correct\?|Agree|Explain|Circle|Which|cards?\b|in the chart|counters to|half|Exchange|round|greater|smaller|more than|less than|order|compare|\bQR\b|\bdh\b|riyals?|\b(cm|m|km|kg|g|mL|L)\b/i.test(w)) return null;
+    const NUM = new RegExp(CMD_NUM, 'g'), nums = s => String(s).match(NUM) || [], dig = n => p10Dig(String(n));
+    const hiOf = n => Math.max(...Object.keys(dig(n)).map(Number)), pwN = (k, n) => P10_W[k][n === 1 ? 0 : 1], big = n => !/\./.test(n) && cmdV(n) >= 1000 && cmdV(n) < 1e7;
+    const grpOf = (n, hi) => PVL_GR.map(([g, ks]) => [g, ks.filter(k => k <= hi)]).filter(([, ks]) => ks.length).map(([g, ks]) => [g, ks.map(k => dig(n)[k]).join('')]);
+    const tool = 'place value counters';
+    let kind = null, n = '', c = null, extra = null, items = [], parts = null, WD = null;
+    const NW = `(?:${PVL_N.slice(1).concat(PVL_T.slice(2)).join('|')}|hundred|thousand|million)`;
+    const wordRun = new RegExp(`\\b${NW}(?:[\\s,-]+${NW})*\\b`, 'gi');
+    let m;
+    if ((m = /^(What number is shown\?|Write the number shown[.:]?)( Write it in words\.)?(?: (?:Millions: \d\. )?Thousands(?: group)?: \d{1,3}\. Ones(?: group)?: \d{3}\.)?(?: The number is\.?)?$/i.exec(w)) && ctx.el) {
+      c = pvlRead(ctx.el); if (!c) return null;
+      const hi = Math.max(...Object.keys(c).map(Number)); if (hi < 3) return null;
+      kind = 'read'; if (m[2]) extra = 'words';
+    } else if ((m = new RegExp(`^Write (${CMD_NUM}) in words\\.(.*)$`, 'i').exec(w)) || (m = new RegExp(`^Write (${CMD_NUM}) in expanded form and in words\\.()$`, 'i').exec(w))) {
+      n = m[1]; if (!big(n) || /\D/.test(n.replace(/,/g, '')) || (cmdV(n) >= 10000 && !/,/.test(n))) return null;
+      const rest = m[2].trim();
+      if (/expanded form and in words/i.test(w)) extra = 'expanded';
+      else if (!rest || new RegExp(`^(?:${NW}|[\\s,-])*$`, 'i').test(rest)) extra = null;
+      else if ((m = new RegExp(`^Then write it in expanded form\\. (${CMD_NUM}) =((?:\\s*(?:${CMD_NUM})?\\s*\\+)+\\s*(?:${CMD_NUM})?)$`, 'i').exec(rest)) && m[1] === n) {
+        const d = dig(n); if (nums(m[2]).some(g => { const gd = dig(g), ks = Object.keys(gd).map(Number).filter(k => gd[k]); return ks.length !== 1 || d[ks[0]] !== gd[ks[0]]; })) return null;
+        extra = 'expanded'; parts = nums(m[2]);
+      } else if ((m = /^Write the value of the (\d)\. The \1 is worth\.?$/i.exec(rest)) && n.replace(/,/g, '').split(m[1]).length === 2) { extra = 'value'; items = [m[1]]; }
+      else return null;
+      kind = 'words';
+    } else if (/^(Write (the number )?in (digits|standard form)|Write the numeral( for)?|Write .* in (digits|standard form)\.?$)/i.test(w) && !nums(w).length && (w.match(wordRun) || []).length) {
+      const runs = w.match(wordRun) || []; if (runs.length !== 1) return null;
+      WD = pvlWords(runs[0].replace(/,\s*$/, '')); if (!WD || WD.v >= 1e7) return null;
+      if (w.replace(runs[0], ' ').replace(/^Write|the numeral|the number|numeral|for|in digits|in standard form|[\s.:,]/gi, '').length) return null;   // other words
+      n = fmt(WD.v); kind = 'digits';
+    } else if ((m = /^(?:Write the number with commas\. (\d{4,7}) =|Put commas in (\d{4,7})\.)$/i.exec(w))) {
+      n = m[1] || m[2]; if (/^0/.test(n)) return null; kind = 'commas';
+    } else if ((m = new RegExp(`^What is the value of the (\\d) in each number\\?((?:\\s*${CMD_NUM}:)+)$`, 'i').exec(w))) {
+      items = nums(m[2]).map(x => [m[1], x]); kind = 'value';
+    } else if ((m = new RegExp(`^(?:Complete\\. )?In (${CMD_NUM}) the (\\d) is worth\\.?$|^The value of the (\\d) in (${CMD_NUM}) is\\.?$`, 'i').exec(w))) {
+      items = [m[1] ? [m[2], m[1]] : [m[3], m[4]]]; kind = 'value';
+    } else if (/^(Write in standard form|Find the total|Complete the part-whole model|Complete\. The missing part is)\.?$/i.test(w) && ctx.el) {
+      const svgs = [...ctx.el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')));
+      if (svgs.length !== 1) return null;
+      const T2 = [...svgs[0].querySelectorAll('text')].map(x => x.textContent.trim()).filter(Boolean);
+      if (T2.some(x => !/^[+=]$/.test(x) && !new RegExp(`^${CMD_NUM}$`).test(x))) return null;
+      const ns = T2.filter(x => !/^[+=]$/.test(x)); if (ns.some(x => !big(x) && cmdV(x) >= 1e7)) return null;
+      const one = x => { const d = dig(x), ks = Object.keys(d).map(Number).filter(k => d[k]); return ks.length === 1 ? ks[0] : null; };
+      if (/standard form|total/i.test(w)) {
+        if (!T2.includes('=') || T2.filter(x => x === '+').length !== ns.length - 1 || ns.length < 3) return null;
+        const ks = ns.map(one); if (ks.some(k => k == null) || new Set(ks).size !== ks.length || Math.max(...ks) < 4) return null;
+        parts = ns; kind = 'standard';
+      } else {
+        if (T2.some(x => /^[+=]$/.test(x))) return null;
+        n = ns[0]; if (!big(n) || cmdV(n) < 10000) return null; const d = dig(n);
+        if (ns.slice(1).some(x => { const k = one(x); return k == null || d[k] !== dig(x)[k] || x === n; })) return null;   // a given part that is not one digit's value
+        parts = ns.slice(1); if (new Set(parts.map(one)).size !== parts.length) return null;
+        if (Object.keys(d).filter(k => d[k]).length <= parts.length) return null;
+        kind = 'parts';
+      }
+    }
+    if (!kind) return null;
+    if (kind === 'value') { if (items.some(([dg, x]) => !big(x) || x.replace(/,/g, '').split(dg).length !== 2)) return null; }
+    let make = [], see = [];
+    const gl = g => g === 'Millions' ? 'millions' : g === 'Thousands' ? 'thousands' : 'ones';
+    const mat = hi => `a place value mat${hi >= 3 ? ' with comma groups' : ''}`;
+    if (kind === 'read') {
+      const hi = Math.max(...Object.keys(c).map(Number)), miss = Object.keys(c).map(Number).filter(k => !c[k]).sort((a, b) => b - a), cells = {}; for (let k = hi; k >= 0; k--) cells[k] = '';
+      make = [{ text: `Put ${tool} on ${mat(hi)}, the same as the chart.`, pic: () => pvlChart(hi, { cnt: c }) },
+        { text: `Count the counters in each place, from the left.${miss.length ? ` The ${cmdList(miss.map(k => pwN(k, 2)))} place${miss.length > 1 ? 's are' : ' is'} empty.` : ''}`, pic: () => pvlChart(hi, { cnt: c, gray: miss }) }];
+      see = [{ text: `Write each count in its place in a place value chart.${miss.length ? ` No ${miss.map(k => pwN(k, 2)).join(' or ')}: write 0 there.` : ''} Each group of 3 places is one part of the number.`, pic: () => pvlChart(hi, { cells }) },
+        { text: `So read the digits from the left and write the number. Put a comma between the groups.${extra ? ' Then write it in words: read each group, then say its group name.' : ''}` }];
+    } else if (kind === 'words') {
+      const hi = hiOf(n), d = dig(n), GR = grpOf(n, hi), nz = Object.keys(d).map(Number).filter(k => d[k]).sort((a, b) => b - a);
+      const mk = o => () => pvlChart(hi, Object.assign({ cnt: d }, o));
+      const say = ([g, s]) => { const v = +s; return g === 'Ones' ? (v === 0 ? 'The ones group is all 0: say nothing for it.' : `Then read the ones group: ${s}${String(v) !== s ? `, read as ${v}` : ''}.`) : `Read the ${gl(g)} group: ${s}${String(+s) !== s ? `, read as ${+s}` : ''}. Say it, then say "${g === 'Millions' ? 'million' : 'thousand'}".`; };
+      make = [{ text: `Make ${n} with ${tool} on ${mat(hi)}. The comma splits the number into groups.`, pic: mk({}) },
+        { text: `Count the counters in the ${GR.map(([g]) => gl(g)).join(', then the ')} group. Each group has hundreds, tens and ones.`, pic: mk({ shade: GR[0][0] }) }];
+      see = GR.map((gr, i) => ({ text: (i ? '' : `Write ${n} in a place value chart. `) + say(gr), pic: () => pvlChart(hi, { cells: d, shade: gr[0] }) }));
+      if (extra === 'expanded') { const giv = (parts || []).map(g => +Object.keys(dig(g)).find(k => dig(g)[k])), un = nz.filter(k => !giv.includes(k));
+        see.push({ text: parts ? 'The given parts are gray. Under each other digit that is not 0, write what it is worth.' : 'Under each digit that is not 0, write what it is worth.', pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) });
+        see.push({ text: parts ? `So write the words. Then write the missing part${un.length > 1 ? 's' : ''}: ${n} = ${nz.map(k => (parts.find(g => dig(g)[k] && +Object.keys(dig(g)).find(q => dig(g)[q]) === k)) || '☐').join(' + ')}.` : `So write ${n} = ${nz.map(() => '☐').join(' + ')}. Then write it in words.` }); }
+      else if (extra === 'value') { const k = +Object.keys(d).find(q => String(d[q]) === items[0]);
+        see.push({ text: `Ring the ${items[0]}. Which place is it in?`, pic: () => pvlChart(hi, { cells: d, ring: k }) });
+        see.push({ text: `So write the words, a comma between the groups. Then write the value of the ${items[0]}.` }); }
+      else { const nzG = GR.filter(([, v]) => +v).map(([g]) => g), cm = nzG.slice(0, -1).map(g => `"${g === 'Millions' ? 'million' : 'thousand'}"`);
+        see.push({ text: `So write the words.${cm.length ? ` Put a comma after ${cm.join(' and after ')}.` : ''}` }); }
+    } else if (kind === 'digits') {
+      const hi = hiOf(n), cells = {}; for (let k = hi; k >= 0; k--) cells[k] = '';
+      const GR = grpOf(n, hi), wd = {}; GR.forEach(([g]) => { wd[g] = WD.parts[g] || '(no words)'; });
+      make = [{ text: `Read the words in parts. Each part goes in its own group: ${cmdList(GR.map(([g]) => 'the ' + gl(g)))}.`, pic: () => pvlChart(hi, { cells: {}, words: wd }) },
+        { text: `Make each part with ${tool} in its own group on a place value mat. Each group has hundreds, tens and ones.`, pic: null }];
+      see = [{ text: `Write each part in its group in a place value chart. Every group has 3 places${GR[0][1].length < 3 ? ' (the first group can have fewer)' : ''}: write 0 in an empty place.${GR.some(([g]) => !WD.parts[g]) ? ' A group with no words is all 0.' : ''}`, pic: () => pvlChart(hi, { cells, words: wd }) },
+        { text: 'So write the number. Put a comma between the groups.' }];
+    } else if (kind === 'commas') {
+      const hi = n.length - 1, d = dig(n);
+      make = [{ text: `Make ${n} with ${tool}, one column for each digit.`, pic: () => pvlChart(hi, { cnt: d, groups: false }) },
+        { text: 'Start at the ones. Ring the ones, tens and hundreds: that is one group of 3.', pic: () => pvlChart(hi, { cnt: d, groups: false, ringR: [2, 0] }) }];
+      see = [{ text: `Write ${n} in a place value chart. Count 3 places from the right. A comma goes to the left of them.`, pic: () => pvlChart(hi, { cells: d, groups: false, ringR: [2, 0] }) },
+        { text: `So count 3 more places for the thousands${hi >= 6 ? ', then put the millions on the left' : ''}. Write the number with a comma between the groups.` }];
+    } else if (kind === 'value') {
+      const [dg, x] = items[0], d = dig(x), hi = hiOf(x), k = +Object.keys(d).find(q => String(d[q]) === dg);
+      make = [{ text: `Make ${x} with ${tool} on ${mat(hi)}.`, pic: () => pvlChart(hi, { cnt: d }) },
+        { text: `Find the ${dg} counters. Which counters are they? What are they worth together?`, pic: () => pvlChart(hi, { cnt: d, ring: k }) }];
+      see = [{ text: `Write ${x} in a place value chart. Ring the ${dg}. Which place is it in?`, pic: () => pvlChart(hi, { cells: d, ring: k }) },
+        { text: `So write the value of the ${dg}.${items.length > 1 ? ` Do ${cmdList(items.slice(1).map(z => z[1]))} the same way.` : ''}` }];
+    } else if (kind === 'standard') {
+      const cc = {}; parts.forEach(p => { const pd = dig(p), k = +Object.keys(pd).find(q => pd[q]); cc[k] = pd[k]; });
+      const hi = Math.max(...Object.keys(cc).map(Number)), cells = {}, cnt = {}, miss = [];
+      for (let k = hi; k >= 0; k--) { cells[k] = cc[k] ? cc[k] : ''; cnt[k] = cc[k] || 0; if (!cc[k]) miss.push(k); }
+      const ks = parts.map(p => +Object.keys(dig(p)).find(q => dig(p)[q])), sorted = ks.every((k, i) => !i || k < ks[i - 1]);
+      const say = parts.slice(0, 3).map(p => { const pd = dig(p), k = +Object.keys(pd).find(q => pd[q]); return `${p} is ${pd[k]} ${pwN(k, pd[k])}`; });
+      make = [{ text: `Make each part with ${tool}: ${say.join(', ')}${parts.length > 3 ? ', and so on' : ''}.`, pic: () => pvlChart(hi, { cnt }) },
+        { text: `Count the counters in each place, from the left.${miss.length ? ` The ${cmdList(miss.map(k => pwN(k, 2)))} place${miss.length > 1 ? 's are' : ' is'} empty.` : ''}`, pic: () => pvlChart(hi, { cnt }) }];
+      see = [{ text: `${sorted ? '' : 'The parts are not in order. '}Write each digit in its place in a place value chart, biggest place on the left.${miss.length ? ` No ${miss.map(k => pwN(k, 2)).join(' or ')}: write 0 there.` : ''}`, pic: () => pvlChart(hi, { cells }) },
+        { text: 'So read the digits from the left and write the number. Put a comma between the groups.' }];
+    } else {   // parts
+      const d = dig(n), hi = hiOf(n), giv = parts.map(g => +Object.keys(dig(g)).find(k => dig(g)[k])), un = Object.keys(d).map(Number).filter(k => d[k] && !giv.includes(k)).sort((a, b) => b - a);
+      const z = Object.keys(d).map(Number).filter(k => !d[k]);
+      make = [{ text: `Make ${n} with ${tool} on ${mat(hi)}.`, pic: () => pvlChart(hi, { cnt: d }) },
+        { text: `Each place is one part. What is each group of counters worth?${parts.length ? ' The given parts are gray.' : ''}`, pic: () => pvlChart(hi, { cnt: d, gray: giv }) }];
+      see = [{ text: `Write ${n} in a place value chart. Under each digit${parts.length ? ' with no part given' : ''}, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) },
+        { text: `So write the missing part${un.length > 1 ? 's' : ''} in the part-whole model.` }];
+    }
+    if (quick) return { type: 'place-value-large', kind, make: [], see: [see[0]] };
+    return { type: 'place-value-large', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- doubles-halves: doubles, near doubles, halves, odd and even (K-G5)
+     The problem's own numbers: "Complete the sentences. Double 5 is . 5 + 5 =", "Make the same again. Complete. Double 3 is .",
+     "Find double 9. 9 + 9 = Double 9 =", Check items ("Double 16 ="), double the tens ("Double 3. Then double 30. 3 + 3 = 30 + 30 ="),
+     a missing double ("Double is 8.", "Write the same number in both boxes. + = 8", "Joud doubles some cookies. Now there are 10.
+     How many were there first?"), near doubles ("Complete the sentences. 3 + 3 = 3 + 4 ="), halves ("Circle half of the crayons.
+     Half of 6 is .", "7 is half of .", "18 is even. Write it as a doubles fact. 18 = +") and odd or even for one number ("Make
+     groups of 2. Is 12 odd or even?", "Circle the pairs. Is 11 odd or even? pairs. left over.", "A number ends in 5. Is it odd or
+     even?"). Facts with × or ÷ are times-table-array. Claims (says, True or False, Yes or No), Circle/Which, Explain, Match,
+     lists of numbers, units, stories other than the doubling one and 2 different questions in one problem are left out.
+     Make it: counters on both sides of a mirror line, then the same again; ten rods and cubes past 10; counters shared into 2
+     equal rows; cubes put in pairs. See it: a double ten frame (top and bottom), 2 equal bars, a bar split into 2 equal parts,
+     dots in pairs (past 20: the ones digit). The total is never shown (a ? in the last step). */
+  // a double ten frame: n red on top, n blue below. o.one: the bottom frame empty; o.more: 'top' or 'bot', 1 more gold counter there; o.ask: a ? for the total
+  function dhTwo(n, o) {
+    o = o || {}; const x = 118, y1 = 22, y2 = 22 + 2 * C + 26, W = x + 5 * C + (o.ask ? 110 : 24), H = y2 + 2 * C + 22;
+    const mt = o.more === 'top', mb = o.more === 'bot';
+    let s = frame(x, y1, i => i < n ? { c: RED } : mt && i === n ? { c: '#F2B705', ring: true } : null)
+      + frame(x, y2, i => o.one ? null : i < n ? { c: BLUE } : mb && i === n ? { c: '#F2B705', ring: true } : null);
+    s += box(56, y1 + C, n, RED, 26);
+    if (!o.one) s += box(56, y2 + C, n, BLUE, 26);
+    if (o.more) s += txt(56, (mt ? y1 : y2) + C + 44, '+1', { size: 22, fill: '#8E5B00' });
+    if (o.ask) { const bx = x + 5 * C + 16; s += `<path d="M${bx} ${y1 + 4}Q${bx + 18} ${y1 + 4} ${bx + 18} ${y1 + 30}L${bx + 18} ${(y1 + y2 + 2 * C) / 2 - 12}L${bx + 32} ${(y1 + y2 + 2 * C) / 2}L${bx + 18} ${(y1 + y2 + 2 * C) / 2 + 12}L${bx + 18} ${y2 + 2 * C - 30}Q${bx + 18} ${y2 + 2 * C - 4} ${bx} ${y2 + 2 * C - 4}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(bx + 60, (y1 + y2 + 2 * C) / 2, '?', { size: 40, w: 800, fill: GOLD }); }
+    return svg(W, H, s);
+  }
+  // counters on both sides of a mirror line: n red on the left, the same n blue on the right (o.one: the left side only)
+  function dhMirror(n, o) {
+    o = o || {}; const g = 34, per = 5, cols = Math.ceil(n / per), mid = 40 + cols * g + 40, W = mid * 2, H = 66 + Math.min(n, per) * g + 20;
+    let s = `<line x1="${mid}" x2="${mid}" y1="14" y2="${H - 10}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="10 7"/>` + box(mid / 2, 32, n, RED, 24);
+    if (!o.one) s += box(mid * 1.5, 32, n, BLUE, 24);
+    for (let i = 0; i < n; i++) { const c = Math.floor(i / per), r = i % per, cy = 80 + r * g, dx = 30 + c * g;
+      s += DOT(mid - dx, cy, 13, RED); if (!o.one) s += DOT(mid + dx, cy, 13, BLUE); }
+    return svg(W, H, s);
+  }
+  // 2 equal bars of n (red, then blue). o.split [a, b]: each bar split into a and b; o.ask: a ? for the whole
+  function dhBars(n, o) {
+    o = o || {}; const x0 = 30, w = 420, h = 56, y1 = 20, y2 = 90, W = x0 + w + (o.ask ? 110 : 30), H = y2 + h + 20;
+    let s = '';
+    [[y1, RED, '#FDECEC'], [y2, BLUE, '#E8F0FB']].forEach(([y, col, bg]) => {
+      s += `<rect x="${x0}" y="${y}" width="${w}" height="${h}" fill="${bg}" stroke="${col}" stroke-width="3"/>`;
+      if (o.split) { const xa = x0 + w * Math.max(.3, Math.min(.75, o.split[0] / n));
+        s += `<line x1="${xa}" x2="${xa}" y1="${y}" y2="${y + h}" stroke="${GOLD}" stroke-width="4"/>` + txt((x0 + xa) / 2, y + h / 2 + 1, o.split[0], { size: 26, fill: col }) + txt((xa + x0 + w) / 2, y + h / 2 + 1, o.split[1], { size: 26, fill: col }); }
+      else s += txt(x0 + w / 2, y + h / 2 + 1, n, { size: 28, fill: col }); });
+    if (o.ask) { const bx = x0 + w + 14; s += `<path d="M${bx} ${y1}Q${bx + 16} ${y1} ${bx + 16} ${y1 + 20}L${bx + 16} ${(y1 + y2 + h) / 2 - 10}L${bx + 28} ${(y1 + y2 + h) / 2}L${bx + 16} ${(y1 + y2 + h) / 2 + 10}L${bx + 16} ${y2 + h - 20}Q${bx + 16} ${y2 + h} ${bx} ${y2 + h}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(bx + 56, (y1 + y2 + h) / 2, '?', { size: 40, w: 800, fill: GOLD }); }
+    return svg(W, H, s);
+  }
+  // each number in ns as ten rods and cubes, one row each (red, then blue)
+  function dhRods(ns) {
+    const rw = 22, rh = 110, cs = 20, rowH = rh + 26, wd = v => Math.floor(v / 10) * (rw + 8) + (v % 10 ? 18 + Math.ceil((v % 10) / 5) * (cs + 4) : 0);
+    const W = Math.max(260, 110 + Math.max(...ns.map(wd)) + 20), H = 14 + ns.length * rowH;
+    let s = '';
+    ns.forEach((v, r) => { const y = 14 + r * rowH, col = r ? BLUE : RED, t = Math.floor(v / 10), u = v % 10;
+      s += box(50, y + rh / 2, v, col, 24);
+      for (let k = 0; k < t; k++) { const x = 110 + k * (rw + 8); s += `<rect x="${x}" y="${y}" width="${rw}" height="${rh}" rx="3" fill="${col}" stroke="${INK}" stroke-width="2"/>`;
+        for (let j = 1; j < 10; j++) s += `<line x1="${x}" x2="${x + rw}" y1="${y + j * rh / 10}" y2="${y + j * rh / 10}" stroke="#fff" stroke-width="1.4"/>`; }
+      const ux = 110 + t * (rw + 8) + 18;
+      for (let k = 0; k < u; k++) s += `<rect x="${ux + Math.floor(k / 5) * (cs + 4)}" y="${y + rh - (k % 5 + 1) * (cs + 2)}" width="${cs}" height="${cs}" rx="2" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; });
+    return svg(W, H, s);
+  }
+  // n dots in pairs: 2 in each column, one on top and one below (o.ask: a ? after the last column)
+  function dhPairs(n, o) {
+    o = o || {}; const g = 44, cols = Math.ceil(n / 2), W = Math.max(200, 60 + cols * g + (o.ask ? 70 : 20)), H = 150;
+    let s = box(48, 28, n, RED, 24) + txt(84, 29, n === 1 ? 'dot' : 'dots', { anchor: 'start', size: 20, w: 500 });
+    for (let i = 0; i < n; i++) s += DOT(50 + Math.floor(i / 2) * g, 76 + (i % 2) * g, 15, i % 2 ? BLUE : RED);
+    if (o.ask) s += txt(50 + cols * g + 20, 98, '?', { size: 40, w: 800, fill: GOLD });
+    return svg(W, H, s);
+  }
+  // a number with its ones digit in a gold box
+  function dhDigit(n) {
+    const d = String(n), W = 60 + d.length * 46 + 40; let s = '';
+    for (let i = 0; i < d.length; i++) { const x = 60 + i * 46, last = i === d.length - 1;
+      if (last) s += `<rect x="${x - 22}" y="14" width="44" height="64" rx="6" fill="#FFF3C4" stroke="${GOLD}" stroke-width="4"/>`;
+      s += txt(x, 47, d[i], { size: 44, w: 800, fill: last ? '#6E4300' : RED }); }
+    s += txt(60 + (d.length - 1) * 46, 100, 'ones', { size: 18, w: 600, fill: '#8E5B00' });
+    return svg(W, 118, s);
+  }
+  const DH_TAG = /^(Doubles|Odd and even|Number|Doubling|Halving|Doubling and halving)$/;
+  T.push({ id: 'doubles-halves', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    if (!/^(K|G[1-5])$/.test(G)) return null;
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && !DH_TAG.test(tag)) return null;   // a Warm-up review item of another kind
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    w = w.replace(/^(Doubles|Odd and even|Number)(?=[A-Z])/, '').replace(/^1\. (.*?) 2\. /, '$1 ');
+    if (/\b(True|False|Explain|Why|Which|Match|Choose|correct|right|wrong|always|sometimes|never|know|says?|thinks?|same number of|not the same|not equal)\b|Yes ?No|[a-d]\)|[×÷\/<>−]|\d\.\d|\b(cm|m|mm|km|kg|g|ml|l|QR|dh|hours?|minutes?)\b/.test(w)) return null;
+    const ret = (kind, make, see) => quick ? { type: 'doubles-halves', kind, make: [], see: [see[0]] } : { type: 'doubles-halves', kind, make, see };
+    const nums = (w.match(/\d+/g) || []).map(Number);
+    const ten = n => n <= 10, cs = (n, x) => `${n} ${x}${n === 1 ? '' : 's'}`;
+    const tensOnes = n => { const tt = Math.floor(n / 10), u = n % 10; return `${tt} ten${tt === 1 ? '' : 's'}${u ? ` and ${u} one${u === 1 ? '' : 's'}` : ''}`; };
+    let m;
+
+    // odd or even for 1 number: "Make groups of 2. Is 12 odd or even? odd even", "Circle the pairs. Is 11 odd or even? pairs. left over. 11 is odd even"
+    m = /\bIs (\d+) (?:odd or even|even or odd)\?/.exec(w);
+    const ends = /^A number ends in (\d)\. Is it odd or even\? odd even$/.exec(w);
+    if (m || ends) {
+      const n = m ? +m[1] : null, d = m ? n % 10 : +ends[1];
+      let r = w;
+      if (m) {
+        if (!nums.every(v => v === n || (v === 2 && /groups of 2/.test(w)))) return null;
+        const N = m[1];
+        ['Make groups of 2.', 'Make pairs.', 'Draw loops round pairs.', 'Circle the pairs.', `Put ${N} cubes in pairs.`, 'The even numbers are shaded.', 'Write a doubles fact.', 'Write the doubles fact.', 'pairs. left over.', 'The ones digit is', m[0]]
+          .forEach(p => { r = r.split(p).join(' '); });
+        r = r.replace(new RegExp(`\\b${N} = \\+`, 'g'), ' ').replace(new RegExp(`\\b${N}( is)?\\b`, 'g'), ' ').replace(/\b(odd ?even|even ?odd)\b/g, ' ');
+        if (!/^[\s.]*$/.test(r)) return null;
+      }
+      const pairs = /pairs\. left over\./.test(w), fact = /doubles fact/.test(w);
+      if (m && (n < 1 || n > 999 || (fact && n % 2) || ((pairs || fact) && n > 20))) return null;
+      const rule = 'No dot left over: even. 1 dot left over: odd.';
+      if (m && n <= 20) {
+        if (quick) return ret('odd-even', [], [{ text: `Put ${n} dots in pairs. Is 1 dot left over?`, pic: () => dhPairs(n, { ask: true }) }]);
+        const last = pairs ? `So count the pairs. Count the dots left over. Write both numbers. ${rule} Circle the answer.`
+          : fact ? `So look at the end. ${rule} Circle the answer. Then write the doubles fact: the top row + the bottom row.`
+          : `So look at the end. ${rule} Circle the answer.`;
+        return ret('odd-even', [{ text: `Count out ${n} counters.`, pic: () => loosePic(n) },
+          { text: 'Put them in pairs: 1 on top, 1 below, then the next pair.' }],
+          [{ text: `Draw ${n} dots in pairs: 2 in each column.`, pic: () => dhPairs(n) },
+            { text: last, pic: () => dhPairs(n, { ask: true }) }]);
+      }
+      // past 20 (or only the ones digit): the tens are always pairs, so the ones decide
+      const dRule = 'So use the ones digit. 0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd. Circle the answer.';
+      if (quick) return ret('odd-even', [], [{ text: `Look at the ones digit: ${d}. Is ${d} odd or even?`, pic: m ? () => dhDigit(n) : null }]);
+      const mk = m ? [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: n < 100 ? () => dhRods([n]) : null },
+        { text: 'Each ten makes 5 pairs, with none left over.' }, { text: d ? `Put the ${d} ones cubes in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d) : null }]
+        : [{ text: `Take ${d} cube${d === 1 ? '' : 's'} for the ones.` }, { text: d ? `Put the ${d} cube${d === 1 ? '' : 's'} in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d) : null }];
+      const sk = [{ text: m ? `Look at the ones digit of ${n}. It is ${d}. The tens are always in pairs.` : `The number ends in ${d}. The ones digit is ${d}. The tens are always in pairs.`, pic: m ? () => dhDigit(n) : null }];
+      if (d) sk.push({ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs.`, pic: () => dhPairs(d, { ask: true }) });
+      sk.push({ text: dRule });
+      return ret('odd-even', mk, sk);
+    }
+
+    // a half: "Circle half of the crayons. Half of 6 is .", "Share 14 counters into 2 equal groups. Draw them. Write the doubles fact. 14 = +", "18 is even. Write it as a doubles fact. 18 = +"
+    m = /^(?:(Circle|Find) half of the ([a-z]+)\. )?Half of (\d+) is\.$/.exec(w);
+    const hf = /^Share (\d+) counters into 2 equal groups\. Draw them\. Write the doubles fact\. \1 = \+$/.exec(w) || /^(\d+) is even\. Write it as a doubles fact\. \1 = \+$/.exec(w);
+    if (m || hf) {
+      const n = m ? +m[3] : +hf[1]; if (n < 2 || n % 2 || n > 20) return null;
+      const thing = m && m[2] ? m[2] : 'counters';
+      const last = hf ? `So write the number in 1 group. Write it in both boxes: ${n} is that number + that number.`
+        : m[1] === 'Circle' ? `So circle that many ${thing}. Write half of ${n}.` : `So write how many are in 1 part. That is half of ${n}.`;
+      return ret(hf ? 'half-fact' : 'half', [{ text: `Count out ${n} counters.`, pic: () => loosePic(n) },
+        { text: 'Put out 2 plates. Put 1 counter on each plate, then 1 more on each. Keep going until all are used.', pic: () => platesPic(n, 2, 2) }],
+        [{ text: `Draw a bar for ${n}. Split it into 2 equal parts.`, pic: () => barPic(n, 2) }, { text: last }]);
+    }
+
+    // the whole from a half: "Find the missing number. 7 is half of ."
+    m = /^Find the missing number\. (\d+) is half of\.$/.exec(w);
+    if (m) {
+      const n = +m[1]; if (n < 1 || n > 10) return null;
+      return ret('half-missing', [{ text: `Put ${cs(n, 'counter')} on a ten frame. That is 1 half.`, pic: () => dhTwo(n, { one: true }) },
+        { text: `The other half is the same. Put ${n} more on a second ten frame.`, pic: () => dhTwo(n) }],
+        [{ text: `Both halves are ${n}. The whole is ${n} + ${n}. Draw a double ten frame: ${n} on top, ${n} below.`, pic: () => dhTwo(n) },
+          { text: `So count all the dots. Write the whole.`, pic: () => dhTwo(n, { ask: true }) }]);
+    }
+
+    // a missing double: "Use counters to help. Complete. Double is 4.", "I double a number. I get 8. Find the number. Double is 8.", "Write the same number in both boxes. + = 8"
+    m = /^(?:Use counters to help\. )?Complete\. Double is (\d+)\.$/.exec(w) || /^I double a number\. I get (\d+)\. Find the number\. Double is \1\.$/.exec(w)
+      || /^Write the same number in both boxes\. \+ = (\d+)$/.exec(w) || /^[A-Z][a-z]+ doubles some [a-z]+\. Now there are (\d+)\. How many were there first\? Double is \1\.$/.exec(w);
+    if (m) {
+      const n = +m[1], boxes = /both boxes/.test(w); if (n < 2 || n % 2 || n > 20) return null;
+      return ret('double-missing', [{ text: `Count out ${n} counters.`, pic: () => loosePic(n) },
+        { text: 'Put out 2 plates. Put 1 counter on each plate, then 1 more on each. Keep going until all are used.', pic: () => platesPic(n, 2, 2) },
+        { text: 'Check that the 2 plates have the same number.' }],
+        [{ text: `Double the number makes ${n}. Draw a bar for ${n}. Split it into 2 equal parts.`, pic: () => barPic(n, 2) },
+          { text: boxes ? 'So write the number in 1 part in both boxes.' : `So write the number in 1 part. Double it to check: it makes ${n}.` }]);
+    }
+
+    // near doubles: "Complete the sentences. 3 + 3 = 3 + 4 =", "2 + 2 = 3 + 2 ="
+    m = /^Complete the sentences\. (\d+) \+ \1 = (\d+) \+ (\d+) =$/.exec(w);
+    if (m) {
+      const a = +m[1], x = +m[2], y = +m[3]; if (a < 1 || a > 9 || !((x === a && y === a + 1) || (x === a + 1 && y === a))) return null;
+      const where = x > y ? 'top' : 'bot';
+      return ret('near-double', [{ text: `Make double ${a}: ${cs(a, 'red counter')} on top, ${cs(a, 'blue counter')} below.`, pic: () => dhTwo(a) },
+        { text: `Add 1 more counter ${where === 'top' ? 'on top' : 'below'}. Now it shows ${x} + ${y}.`, pic: () => dhTwo(a, { more: where }) }],
+        [{ text: `Draw a double ten frame: ${a} on top, ${a} below. That is ${a} + ${a}.`, pic: () => dhTwo(a) },
+          { text: `${x} + ${y} is double ${a} and 1 more. Draw 1 more dot.`, pic: () => dhTwo(a, { more: where }) },
+          { text: `So count the dots for double ${a}. Then count on 1 more. Write both answers.`, pic: () => dhTwo(a, { more: where, ask: true }) }]);
+    }
+
+    // double the tens: "Double 2 is 4. Find double 20. 2 + 2 = 20 + 20 =", "Double 3. Then double 30. 3 + 3 = 30 + 30 =", "Double 4 is 8. So what is double 40? Double 4 = Double 40 ="
+    m = /^Double (\d) is (\d+)\. Find double (\d0)\. \1 \+ \1 = \3 \+ \3 =$/.exec(w) || /^Double (\d)\.()? Then double (\d0)\. \1 \+ \1 = \3 \+ \3 =$/.exec(w)
+      || /^Double (\d) is (\d+)\. So what is double (\d0)\? Double \1 = Double \3 =$/.exec(w);
+    if (m) {
+      const u = +m[1], U = +m[3], given = m[2] ? +m[2] : null; if (u < 1 || U !== u * 10 || (given != null && given !== 2 * u)) return null;
+      return ret('double-tens', [{ text: `Put ${cs(u, 'counter')} on a ten frame. Put ${u} more on a second ten frame.`, pic: () => dhTwo(u) },
+        { text: `Now make ${U}: ${cs(u, 'ten rod')}. Put ${u} more under ${u === 1 ? 'it' : 'them'}.`, pic: () => dhRods([U, U]) }],
+        [{ text: given != null ? `Double ${u} is ${given}: ${u} + ${u}.` : `Double ${u} is ${u} + ${u}. Draw a double ten frame.`, pic: () => dhTwo(u, { ask: given == null }) },
+          { text: `${U} is ${u} tens. Double ${u} tens is like double ${u}, but each one is a ten.`, pic: () => dhBars(U) },
+          { text: given != null ? `So write double ${u}. Then write double ${U}: the same number of tens.` : `So write double ${u}. Then write double ${U} in tens.`, pic: () => dhBars(U, { ask: true }) }]);
+    }
+
+    // double a number: "Complete the sentences. Double 5 is . 5 + 5 =", "Draw the double. Complete. 4 + 4 =", "Find double 9. 9 + 9 = Double 9 =", "Double 16 ="
+    {
+      let r = ' ' + w + ' ', ns = [], fills = 0, draw = false;
+      const take = (rx, fill) => { r = r.replace(rx, (z, a) => { ns.push(+a); if (fill) fills++; return ' '; }); };
+      ['Complete the sentences.', 'Complete the sentence.', 'Complete.', 'Make the same again.', 'Draw the same again in the box.', 'Draw the same on the empty ten frame.', 'Draw the same on the empty plate.', 'Draw the double.']
+        .forEach(p => { if (r.includes(' ' + p + ' ')) { r = r.split(' ' + p + ' ').join(' '); if (/^Draw/.test(p)) draw = true; } });
+      r = r.replace(/ Draw (\d+) counters on top\. Draw \1 below\. /, (z, a) => { ns.push(+a); return ' '; });
+      take(/ (?:Find )?[Dd]ouble (\d+)\. /g, false);
+      take(/ [Dd]ouble (\d+) (?:is\.?|=) /g, true);
+      take(/ (\d+) \+ \1 = /g, true);
+      if (!/^\s*$/.test(r) || !fills || !ns.length || ns.some(v => v !== ns[0]) || nums.some(v => v !== ns[0])) return null;
+      const n = ns[0]; if (n < 1 || n > 50) return null;
+      if (ten(n)) {
+        if (quick) return ret('double', [], [{ text: `Double ${n} is ${n} + ${n}. Count ${n} dots, then ${n} more.`, pic: () => dhTwo(n, { ask: true }) }]);
+        return ret('double', [{ text: draw ? `Look at the ${n} in the picture. Make it with ${cs(n, 'red counter')} on one side of a line.` : `Put ${cs(n, 'red counter')} on one side of a line.`, pic: () => dhMirror(n, { one: true }) },
+          { text: `Put the same again on the other side: ${cs(n, 'blue counter')}, like a mirror.`, pic: () => dhMirror(n) },
+          { text: 'Count them all.' }],
+          [{ text: `Double ${n} means ${n} and ${n} more. Draw a double ten frame: ${n} on top, ${n} below.`, pic: () => dhTwo(n) },
+            { text: `So count all the dots. Write ${fills > 1 ? 'the answer in each box' : `double ${n}`}.`, pic: () => dhTwo(n, { ask: true }) }]);
+      }
+      const tt = Math.floor(n / 10) * 10, u = n % 10;
+      if (quick) return ret('double', [], [{ text: u ? `Double ${n}: double ${tt}, double ${u}, then add.` : `Double ${n}: double ${tt / 10} tens.`, pic: () => dhBars(n, { split: u ? [tt, u] : null, ask: true }) }]);
+      const see = [{ text: `Double ${n} is ${n} + ${n}. Draw 2 equal bars of ${n}.`, pic: () => dhBars(n) }];
+      if (u) see.push({ text: `Split ${n} into ${tt} and ${u}. Double ${tt}. Double ${u}.`, pic: () => dhBars(n, { split: [tt, u] }) });
+      see.push({ text: u ? `So add the 2 doubles. Write double ${n}.` : `So double ${tt / 10} tens. Write the answer.`, pic: () => dhBars(n, { split: u ? [tt, u] : null, ask: true }) });
+      return ret('double', [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: () => dhRods([n]) },
+        { text: `Make ${n} again under it.`, pic: () => dhRods([n, n]) },
+        { text: 'Put the tens together and the ones together. Count them all.' }], see);
+    }
+  } });
+
+  /* ---------------------------------------------------------------- teen-numbers: numbers 10 to 20 as ten and ones (K-G1)
+     Kinds: full ("Is the ten frame full? Circle yes or no." with the card's one ten frame; "There are ." / "more makes 10."),
+     make10 ("Count the counters. 4 and 6 make ." with the card's ten frame in 2 colors), ten ("Count the cubes in the ten.",
+     "How many counters fill a ten frame?", "How many? Is it one ten?"), teen (1 full ten frame and some more: "Count. Use the
+     full ten frame first. ... 10 + 5 =", "Rami has 1 full ten frame. Rami has 2 more counters.", "10 and 6 make", "Count the
+     dots: 1 full ten frame and 4 more.", a bead string of 10 red and some white, a ten rod and cubes), draw ("Draw counters
+     to show 12. 12 has 1 ten and ones.", "Draw 18. Fill the first ten frame. ...", the card shows 1 full and 1 empty frame),
+     column (the card's Tens / Ones chart: 10 + 4, 16 − 6). Claims (says, True or False), Circle the frame / all the ways,
+     word choices and stories are left out.
+     Make it: two ten frames and counters, the first frame filled first (a bead string or ten rods and cubes when the card
+     shows them). See it: two ten frames drawn, the full ten labeled 10 and the ones ticked as they are counted on; no total
+     is written. */
+  const TN_YEL = '#F2B705';
+  // ten frames: cells[f][i] -> color or null; o.ten: "10" under the first frame; o.tick: tick the dots of frame o.tick; o.ask: a gold ? in the last frame
+  function tnFrames(cells, o) {
+    o = o || {}; const fw = 5 * C, gap = 28, n = cells.length, W = 28 + n * fw + (n - 1) * gap, y0 = 14; let s = '';
+    cells.forEach((fc, f) => { const x = 14 + f * (fw + gap);
+      s += frame(x, y0, i => fc[i] ? { c: fc[i] } : null);
+      if (o.tick === f) fc.forEach((c, i) => { if (!c) return; const [cx, cy] = cellC(x, y0, i);
+        s += `<path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`; });
+      if (o.ten && f === 0) s += `<rect x="${x + fw / 2 - 30}" y="${y0 + 2 * C + 12}" width="60" height="38" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.8"/>` + txt(x + fw / 2, y0 + 2 * C + 32, '10', { size: 20, fill: '#6E4300' });
+      if (o.ask && f === n - 1) s += txt(x + fw / 2, y0 + 2 * C + 32, '?', { size: 30, w: 800, fill: GOLD }); });
+    return svg(W, y0 + 2 * C + (o.ten || o.ask ? 62 : 16), s);
+  }
+  const tnTeen = O => [Array(10).fill(RED), Array.from({ length: 10 }, (_, i) => i < O ? TN_YEL : null)];
+  // a bead string: 10 red beads, a gap, then the white beads; o.ten: a gold bracket "10" over the red beads; o.tick: tick the white beads
+  function tnBeads(O, o) {
+    o = o || {}; const r = 15, sp = 34, x0 = 24, y = o.ten ? 62 : 26, W = x0 * 2 + (10 + O) * sp + 20; let s = `<line x1="6" x2="${W - 6}" y1="${y}" y2="${y}" stroke="#555" stroke-width="3"/>`;
+    for (let i = 0; i < 10 + O; i++) { const cx = x0 + i * sp + (i >= 10 ? 20 : 0) + r;
+      s += `<circle cx="${cx}" cy="${y}" r="${r}" fill="${i < 10 ? RED : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      if (o.tick && i >= 10) s += `<path d="M${cx - 8} ${y + 1}l5 6 10 -12" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`; }
+    if (o.ten) { const a = x0, b = x0 + 9 * sp + 2 * r; s += `<path d="M${a} 34V24H${b}V34" fill="none" stroke="${GOLD}" stroke-width="3"/>` + `<rect x="${(a + b) / 2 - 26}" y="4" width="52" height="30" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.4"/>` + txt((a + b) / 2, 20, '10', { size: 18, fill: '#6E4300' }); }
+    return svg(W, y + r + 12, s);
+  }
+  // a rod of 10 cubes lying down; o.tick: tick each cube
+  function tnRod(o) {
+    o = o || {}; const c = 44, x0 = 12, y0 = 12; let s = '';
+    for (let i = 0; i < 10; i++) { const x = x0 + i * c; s += `<rect x="${x}" y="${y0}" width="${c}" height="${c}" fill="#F2C300" stroke="${INK}" stroke-width="2"/>`;
+      if (o.tick) s += `<path d="M${x + c / 2 - 9} ${y0 + c / 2 + 1}l6 7 12 -14" fill="none" stroke="${INK}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`; }
+    return svg(2 * x0 + 10 * c, 2 * y0 + c, s);
+  }
+  // a Tens / Ones chart: top a (2 digits), under it op and c (ones only), an empty answer row
+  function tnCol(a, c, op, o) {
+    o = o || {}; const x0 = 70, cw = 80, rh = 70, y0 = 12, hd = 40; let s = '';
+    [['Tens', BLUE], ['Ones', RED]].forEach(([h, col], k) => { const x = x0 + k * cw, hi = o.hi === k;
+      s += `<rect x="${x}" y="${y0}" width="${cw}" height="${hd}" fill="#F4F6F9" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, y0 + 21, h, { size: 19, fill: col });
+      s += `<rect x="${x}" y="${y0 + hd}" width="${cw}" height="${3 * rh}" fill="${hi ? '#FFF8E1' : '#fff'}" stroke="${hi ? GOLD : INK}" stroke-width="${hi ? 3.4 : 2}"/>`; });
+    const d = String(a).split('');
+    s += txt(x0 + cw / 2, y0 + hd + rh / 2 + 2, d[0], { size: 40, fill: BLUE }) + txt(x0 + cw * 1.5, y0 + hd + rh / 2 + 2, d[1], { size: 40, fill: RED });
+    s += txt(x0 + cw * 1.5, y0 + hd + rh * 1.5 + 2, c, { size: 40, fill: RED }) + txt(x0 - 30, y0 + hd + rh * 1.5 + 2, op, { size: 40 });
+    s += `<line x1="${x0 - 50}" x2="${x0 + 2 * cw + 8}" y1="${y0 + hd + 2 * rh}" y2="${y0 + hd + 2 * rh}" stroke="${INK}" stroke-width="3.5"/>`;
+    [0, 1].forEach(k => { s += `<rect x="${x0 + k * cw + cw / 2 - 26}" y="${y0 + hd + 2 * rh + 12}" width="52" height="46" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`; });
+    return svg(x0 + 2 * cw + 20, y0 + hd + 3 * rh + 12, s);
+  }
+  // the card's bead string: circles on one line, the first 10 one color, the rest white
+  function tnBeadRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1 || svgs[0].querySelector('rect, text, path, polygon, ellipse')) return null;
+    const cs = [...svgs[0].querySelectorAll('circle')].map(c => ({ x: +c.getAttribute('cx'), y: +c.getAttribute('cy'), f: (c.getAttribute('fill') || '').toLowerCase() })).sort((p, q) => p.x - q.x);
+    if (cs.length < 11 || cs.length > 19 || cs.some(c => Math.abs(c.y - cs[0].y) > 1)) return null;
+    if (cs.slice(0, 10).some(c => c.f !== cs[0].f || coPlain(c.f)) || cs.slice(10).some(c => !coPlain(c.f))) return null;
+    return { O: cs.length - 10 };
+  }
+  // the card's one Tens / Ones sum: T O headers, a 2-digit number, an op and a ones digit under it
+  function tnColRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1) return null;
+    const tx = [...svgs[0].querySelectorAll('text')].map(x => ({ s: x.textContent.trim(), x: +x.getAttribute('x'), y: +x.getAttribute('y') })).filter(x => x.s);
+    if (tx.length !== 6) return null;
+    const [hT, hO, t1, o1, o2, op] = tx;
+    if (hT.s !== 'T' || hO.s !== 'O' || !/^[+−]$/.test(op.s) || ![t1, o1, o2].every(z => /^\d$/.test(z.s))) return null;
+    if (Math.abs(t1.x - hT.x) > 3 || Math.abs(o1.x - hO.x) > 3 || Math.abs(o2.x - hO.x) > 3 || Math.abs(t1.y - o1.y) > 2 || !(o2.y > o1.y + 20) || Math.abs(op.y - o2.y) > 2 || !(op.x < hT.x)) return null;
+    return { a: +t1.s * 10 + +o1.s, c: +o2.s, op: op.s };
+  }
+  T.push({ id: 'teen-numbers', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase();
+    if (!/^(K|G1)$/.test(G)) return null;
+    const quick = ctx.mode === 'quick', el = ctx.el;
+    const tagEl = el && el.querySelector ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    const co = () => { const r = coRead(el); return r && r.kind === 'frame' ? r : null; };
+    const cnt = f => f.filter(Boolean).length;
+    let m, K = null;
+    // full: the card's one ten frame
+    if ((m = /^(There are 10 ([a-z]+s)\. )?(?:Is the ten frame full\? Circle (?:yes or no|Yes or No)\.|Does the ten frame show 10\? Circle yes or no\.|Is the ten frame full\? Yes or no\?) ?(?:yes ?no|Yes ?No)?(?: (There are \.|more makes 10\.))?$/.exec(t))) {
+      const r = co(); if (!r || r.frames.length !== 1) return null;
+      const n = cnt(r.frames[0]); if (n < 1) return null;
+      if (m[1] && n !== 10) return null;
+      const c0 = r.frames[0].find(Boolean), cells = r.frames[0].map(c => c ? (c === c0 ? RED : TN_YEL) : null);
+      K = { k: 'full', n, cells, tail: m[3] ? (/^There/.test(m[3]) ? 'count' : 'more') : '', noun: m[2] ? m[2].slice(0, -1) : '', show: /show 10/.test(t) };
+      if (K.tail === 'more' && n === 10) return null;
+    }
+    // make10: "Count the counters. 4 and 6 make ." on the card's one frame, 2 colors
+    else if ((m = /^Count the counters\. (\d) and (\d) make \.$/.exec(t))) {
+      const a = +m[1], b = +m[2], r = co(); if (a + b !== 10 || !a || !b || !r || r.frames.length !== 1 || r.loose) return null;
+      const f = r.frames[0]; if (f.some(c => !c)) return null;
+      const c0 = f[0], na = f.filter(c => c === c0).length; if (na !== a || f.slice(0, a).some(c => c !== c0) || new Set(f.slice(a)).size !== 1) return null;
+      K = { k: 'make10', a, b };
+    }
+    else if (/^Count the cubes in the ten\. There are ones in 1 ten\.$/.test(t)) {
+      const r = toB10Read(el); if (!r || !((r.tens === 1 && r.ones === 0) || (r.tens === 0 && r.ones === 10))) return null;
+      K = { k: 'ten', src: 'rod' };
+    }
+    else if (/^How many counters fill a ten frame\?$/.test(t)) K = { k: 'ten', src: 'frame' };
+    else if (/^How many\? Is it one ten\?$/.test(t)) { const r = co(); if (!r || r.frames.length !== 1 || cnt(r.frames[0]) !== 10 || r.loose) return null; K = { k: 'ten', src: 'card' }; }
+    // teen: 1 full ten and some ones
+    else if ((m = /^Count\. Use the full ten frame first\. Full frame: 10\. (\d) more ones?\. 10 \+ \1 =$/.exec(t))) {
+      const r = co(); if (!r || r.frames.length !== 2 || r.loose || cnt(r.frames[0]) !== 10 || cnt(r.frames[1]) !== +m[1]) return null;
+      K = { k: 'teen', O: +m[1], ask: 'sum' };
+    }
+    else if ((m = /^([A-Z][a-z]+) has 1 full ten frame\. \1 has (\d) more counters?\. What is \1's number\? \1's number is \.$/.exec(t))) K = { k: 'teen', O: +m[2], ask: 'name', name: m[1] };
+    else if ((m = /^Count the dots: 1 full ten frame and (\d) more\.$/.exec(t))) K = { k: 'teen', O: +m[1], ask: 'num' };
+    else if ((m = /^10 and (\d) make$/.exec(t)) && quick) K = { k: 'teen', O: +m[1], ask: 'make' };
+    else if (/^How many beads\? 1 ten and ones\. There are \.$/.test(t)) { const r = tnBeadRead(el); if (!r) return null; K = { k: 'teen', O: r.O, ask: 'beads', beads: true }; }
+    else if (/^1 ten and some ones\. How many single cubes\?$/.test(t)) { const r = toB10Read(el); if (!r || r.tens !== 1 || r.ones < 1 || r.ones > 9) return null; K = { k: 'teen', O: r.ones, ask: 'cubes', cubes: true }; }
+    // draw: the card shows 1 full frame and 1 empty frame
+    else if ((m = /^Draw counters to show (1\d)\. \1 has 1 ten and ones\.$/.exec(t)) || (m = /^Draw (1\d)\. Fill the first ten frame\. Draw the ones in the next frame\.$/.exec(t))) {
+      const r = co(); if (!r || r.frames.length !== 2 || cnt(r.frames[0]) !== 10 || cnt(r.frames[1]) !== 0) return null;
+      K = { k: 'draw', N: +m[1], ones: /has 1 ten and ones/.test(t) };
+    }
+    else if ((m = /^(Add|Subtract)\. Write the answer in the column\.$/.exec(t))) {
+      const r = tnColRead(el); if (!r || (m[1] === 'Add') !== (r.op === '+')) return null;
+      if (r.op === '+' ? !(r.a === 10 && r.c >= 1) : !(r.a > 10 && r.a < 20 && r.c === r.a - 10)) return null;
+      K = Object.assign({ k: 'column' }, r);
+    }
+    if (!K) return null;
+    if (K.k === 'teen' && !(K.O >= 1 && K.O <= 9)) return null;
+    if (K.k === 'draw' && !(K.N >= 11 && K.N <= 19)) return null;
+    const one = cells => [cells];
+    let make = [], see = [], qk = null;
+    if (K.k === 'full') {
+      const pic = o => () => tnFrames(one(K.cells), o);
+      make = [{ text: K.noun ? `Take a ten frame. Put 1 counter in a space for each ${K.noun}.` : 'Take a ten frame and counters. Put a counter in each space where the card has one.', pic: pic({}) },
+        { text: 'Put a finger on each space, 1 at a time. Is any space empty?' }];
+      see = [{ text: `Draw a ten frame: 2 rows of 5 spaces. Draw a dot where the card has a ${K.noun || 'counter'}.`, pic: pic({}) },
+        { text: 'Tick each dot as you touch it. Look for a space with no dot.', pic: pic({ tick: 0 }) }];
+      if (K.tail === 'count') see.push({ text: 'Count the ticked dots, 1 at a time.' });
+      if (K.tail === 'more') see.push({ text: 'Count the empty spaces. Each empty space needs 1 more dot.' });
+      see.push({ text: K.tail === 'count' ? 'So circle yes or no. Then write how many.' : K.tail === 'more' ? 'So circle yes or no. Then write how many more make 10.' : K.show ? 'So does it show 10? Circle yes or no.' : 'So circle yes or no.' });
+      qk = { text: 'Touch each space of the ten frame, 1 at a time. Is any space empty?', pic: pic({}) };
+    } else if (K.k === 'make10') {
+      const A = K.a, B = K.b, cells = i => Array.from({ length: 10 }, (_, k) => k < A ? RED : k < A + i ? TN_YEL : null);
+      make = [{ text: `Put ${A} red counter${A === 1 ? '' : 's'} on a ten frame, 1 in each space.`, pic: () => tnFrames(one(cells(0))) },
+        { text: `Fill the empty spaces with yellow counters: ${B}.`, pic: () => tnFrames(one(cells(B))) }];
+      see = [{ text: `Draw a ten frame. Draw ${A} red dot${A === 1 ? '' : 's'} and ${B} yellow dot${B === 1 ? '' : 's'}.`, pic: () => tnFrames(one(cells(B))) },
+        { text: 'Count the red dots. Then count on the yellow dots. Is any space empty?', pic: () => tnFrames(one(cells(B)), { tick: 0 }) },
+        { text: `So write how many ${A} and ${B} make.` }];
+    } else if (K.k === 'ten') {
+      if (K.src === 'rod') {
+        make = [{ text: 'Snap cubes into a rod, 1 at a time, the same as the card.', pic: () => tnRod() }, { text: 'Touch each cube and count.' }];
+        see = [{ text: 'Draw the rod: a long box split into squares.', pic: () => tnRod() }, { text: 'Tick each square as you count it.', pic: () => tnRod({ tick: true }) }, { text: 'So write how many ones are in 1 ten.' }];
+        qk = { text: 'Touch each cube of the rod and count.', pic: () => tnRod() };
+      } else {
+        const full = K.src === 'card', cells = Array(10).fill(full ? RED : null);
+        make = [{ text: full ? 'Take a ten frame. Put a counter in each space, the same as the card.' : 'Take a ten frame. Put a counter in each space, 1 at a time.', pic: () => tnFrames(one(Array(10).fill(RED))) }, { text: 'Touch each counter and count.' }];
+        see = [{ text: 'Draw a ten frame: 2 rows of 5 spaces.', pic: () => tnFrames(one(cells)) }, { text: 'Draw a dot in each space. Tick each dot as you count it.', pic: () => tnFrames(one(Array(10).fill(RED)), { tick: 0 }) },
+          { text: full ? 'So write how many. Is it 1 ten?' : 'So write how many counters fill a ten frame.' }];
+        qk = { text: full ? 'Touch each counter and count. Is any space empty?' : 'A ten frame has 2 rows of 5 spaces. Touch each space and count.', pic: () => tnFrames(one(cells)) };
+      }
+    } else if (K.k === 'teen') {
+      const O = K.O, os = `${O} counter${O === 1 ? '' : 's'}`, ds = `${O} dot${O === 1 ? '' : 's'}`;
+      const fr = o => () => tnFrames(tnTeen(O), o), fr0 = () => tnFrames(tnTeen(0));
+      const so = { sum: `So write the number for 10 + ${O}.`, name: `So write ${K.name}'s number.`, num: 'So write the number.', make: `So write the number that 10 and ${O} make.`, beads: 'So write how many ones. Then write how many beads.', cubes: 'So write how many single cubes.' }[K.ask];
+      if (K.beads) {
+        make = [{ text: 'Take a bead string. Slide 10 red beads across.' }, { text: `Slide ${O} white bead${O === 1 ? '' : 's'} after them, the same as the card.`, pic: () => tnBeads(O) }, { text: 'Say 10 for the red beads. Then count on the white beads.' }];
+        see = [{ text: `Draw the beads: 10 red, then ${O} white.`, pic: () => tnBeads(O) }, { text: 'The 10 red beads are 1 ten. Say 10. Then tick each white bead as you count on.', pic: () => tnBeads(O, { ten: true, tick: true }) }, { text: so }];
+        qk = { text: 'The red beads are 1 ten. Say 10. Count on the white beads.', pic: () => tnBeads(O, { ten: true }) };
+      } else if (K.cubes) {
+        make = [{ text: 'Take 1 ten rod and some cubes, the same as the card.', pic: () => toB10(1, O) }, { text: 'The rod is 1 ten. Touch each cube that is not in the rod and count.' }];
+        see = [{ text: 'Draw 2 ten frames. Fill the first frame: that is the ten rod. Draw a dot in the next frame for each single cube.', pic: fr({}) }, { text: 'Count the dots in the next frame. Tick each one.', pic: fr({ ten: true, tick: 1 }) }, { text: so }];
+        qk = { text: 'The rod is 1 ten. Count the cubes that are not in the rod.', pic: () => toB10(1, O) };
+      } else {
+        make = [{ text: 'Fill 1 ten frame with 10 counters.', pic: fr0 }, { text: `Put ${os} in the next frame.`, pic: fr({}) }, { text: 'Say 10 for the full frame. Then count on the counters in the next frame.' }];
+        see = [{ text: `Draw 2 ten frames. Fill the first frame. Draw ${ds} in the next frame.`, pic: fr({}) },
+          { text: 'The full frame is 1 ten: say 10. Then tick each dot in the next frame as you count on.', pic: fr({ ten: true, tick: 1 }) }, { text: so }];
+        qk = { text: K.ask === 'make' ? `Think of a full ten frame and ${O} more counter${O === 1 ? '' : 's'}. Say 10. Then count on ${O}.` : 'The full frame is 10. Say 10. Then count on the counters in the next frame.', pic: fr({ ten: true }) };
+      }
+    } else if (K.k === 'draw') {
+      const N = K.N, pic = () => tnFrames(tnTeen(0), { ten: true, ask: true });
+      make = [{ text: `Count out ${N} counters.` }, { text: 'Put 10 of them in a ten frame. It is full: 1 ten.', pic: () => tnFrames(tnTeen(0)) }, { text: 'Put the counters that are left in the next frame.' }];
+      see = [{ text: 'The first frame on the card is full: 10.', pic }, { text: `Say 10. Count on to ${N}. Draw 1 dot in the next frame for each number you say after 10.` },
+        { text: K.ones ? 'So draw the dots. Then write how many ones.' : 'So draw the dots in the next frame.' }];
+    } else if (K.k === 'column') {
+      const add = K.op === '+', A = K.a, Cc = K.c, oa = A % 10;
+      make = add ? [{ text: `Make ${A}: take 1 ten rod.`, pic: () => toB10(1, 0) }, { text: `Put ${Cc} cube${Cc === 1 ? '' : 's'} next to it.`, pic: () => toB10(1, Cc) }, { text: 'Say 10 for the rod. Then count on the cubes.' }]
+        : [{ text: `Make ${A}: take 1 ten rod and ${oa} cube${oa === 1 ? '' : 's'}.`, pic: () => toB10(1, oa) }, { text: `Take away ${Cc} cube${Cc === 1 ? '' : 's'}.` }, { text: 'What is left? Count it.' }];
+      see = [{ text: `Look at the chart. ${A} is 1 ten and ${oa} one${oa === 1 ? '' : 's'}. ${Cc} is in the ones.`, pic: () => tnCol(A, Cc, K.op) },
+        { text: add ? `Start with the ones: ${oa} + ${Cc}.` : `Start with the ones: ${oa} − ${Cc}.`, pic: () => tnCol(A, Cc, K.op, { hi: 1 }) },
+        { text: add ? 'Now the tens. Nothing is added to the tens.' : 'Now the tens. Nothing is taken away from the tens.', pic: () => tnCol(A, Cc, K.op, { hi: 0 }) },
+        { text: 'So write the ones and the tens in the answer row.' }];
+    }
+    if (quick) { if (!qk) return null; return { type: 'teen-numbers', kind: K.k, make: [], see: [qk] }; }
+    return { type: 'teen-numbers', kind: K.k, make, see };
   } });
 
   function words(el) {
