@@ -1,0 +1,239 @@
+{
+ "note": "regen-80 round 7 (19 Dec): CPV rules for types/pk5.js (pk_fingers, pk_drawcmp, pk_drawfor) and more wordings for older types.",
+ "rules": [
+  {
+   "type": "pk_fingers",
+   "match": "^Look at the dots\\. Show how many on your fingers\\. \\|$",
+   "grades": "PK",
+   "answer": "^[1-9](?:\\.|$)",
+   "params": {
+    "ask": "show",
+    "q": "look"
+   },
+   "number": "fingers\\. \\|\\s*\\|\\s*(\\d+)",
+   "nparam": "d",
+   "note": "regen-80 round 7: teacher check, the key draws the hands"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^Show how many candles on your fingers\\. \\|$",
+   "grades": "PK",
+   "answer": "^[1-7](?:\\.|$)",
+   "params": {
+    "ask": "show",
+    "q": "how",
+    "obj": "candles"
+   },
+   "number": "fingers\\. \\|\\s*\\|\\s*(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^Count the dots\\. Show the number on your fingers\\. \\|$",
+   "grades": "PK",
+   "answer": "^[1-9]\\b(?!\\d)",
+   "params": {
+    "ask": "show",
+    "q": "countnum"
+   },
+   "number": "fingers\\. \\|\\s*\\|\\s*(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^\\| Count the cars\\. Show me on your fingers\\.(?: \\[PIC\\])?$",
+   "grades": "PK",
+   "answer": "^[1-9] \\(shows",
+   "params": {
+    "ask": "show",
+    "q": "countme",
+    "obj": "cars"
+   },
+   "number": "\\| (\\d+) \\(shows",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^\\| How many dots\\? Show me on your fingers\\.(?: \\[PIC\\])?$",
+   "grades": "PK",
+   "answer": "^[1-9] \\(shows",
+   "params": {
+    "ask": "show",
+    "q": "howmany"
+   },
+   "number": "\\| (\\d+) \\(shows",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^Show the number on your fingers\\. \\|$",
+   "grades": "PK",
+   "answer": "^[1-9]\\. .*cubes",
+   "params": {
+    "ask": "show",
+    "q": "num",
+    "obj": "cubes"
+   },
+   "number": "fingers\\. \\|\\s*\\|\\s*(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^\\|? ?Count the fingers\\. Circle the number\\.(?: \\|)?(?: ?\\[PIC\\])*$",
+   "grades": "PK",
+   "answer": "^[1-9]$",
+   "params": {
+    "ask": "count",
+    "form": "circle"
+   },
+   "number": "\\| ?(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^\\|? ?Count all the fingers\\. Circle the number\\.(?: \\|)?(?: ?\\[PIC\\])*$",
+   "grades": "PK",
+   "answer": "^[1-9]$",
+   "params": {
+    "ask": "count",
+    "form": "circle",
+    "q": "all"
+   },
+   "number": "\\| ?(\\d+)$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_fingers",
+   "match": "^Show me (\\d) fingers\\. Fold 1 down\\. How many now\\? Circle the number\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "ask": "fold"
+   },
+   "number": "Show me (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawcmp",
+   "match": "^[A-Z][a-z]+ has ([1-9]) cubes\\. Draw more cubes for [A-Z][a-z]+\\. \\|$",
+   "grades": "K",
+   "params": {
+    "q": "more"
+   },
+   "number": "has (\\d+)",
+   "nparam": "d",
+   "note": "regen-80 round 7: many right drawings, the key shows one (for example)",
+   "exclude": "for you\\."
+  },
+  {
+   "type": "pk_drawcmp",
+   "match": "^[A-Z][a-z]+ has ([1-9]) cubes\\. Draw more cubes for you\\. \\|$",
+   "grades": "K",
+   "params": {
+    "q": "you"
+   },
+   "number": "has (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawcmp",
+   "match": "^[A-Z][a-z]+ has ([3-9]) counters\\. Draw fewer counters\\. \\|$",
+   "grades": "K",
+   "params": {
+    "q": "fewer"
+   },
+   "number": "has (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawcmp",
+   "match": "^Draw a group with more dots than this group\\. \\|$",
+   "grades": "PK",
+   "answer": "more than [2-9]\\)",
+   "params": {
+    "q": "moredots"
+   },
+   "number": "more than (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawcmp",
+   "match": "^Draw the same amount of balls\\. \\|$",
+   "grades": "PK",
+   "answer": "^[1-9] balls",
+   "params": {
+    "q": "same",
+    "obj": "balls"
+   },
+   "number": "\\| (\\d+) balls",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawcmp",
+   "match": "^Draw the same number of dots as the dice\\. \\|$",
+   "grades": "PK",
+   "answer": "^[1-6] dots",
+   "params": {
+    "q": "dice"
+   },
+   "number": "\\| (\\d+) dots",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawfor",
+   "match": "^Draw ([2-7]) candles on the cake\\. \\|$",
+   "grades": "PK",
+   "params": {
+    "q": "cake"
+   },
+   "number": "Draw (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawfor",
+   "match": "^Draw 1 worm for each bird\\. \\|$",
+   "grades": "K",
+   "answer": "^[2-8] worms",
+   "params": {
+    "q": "each",
+    "pair": "bird"
+   },
+   "number": "\\| (\\d+) worms",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawfor",
+   "match": "^Draw 1 ball for each cat\\. \\|$",
+   "grades": "K",
+   "answer": "^[2-8] balls",
+   "params": {
+    "q": "each",
+    "pair": "cat"
+   },
+   "number": "\\| (\\d+) balls",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawfor",
+   "match": "^There are ([2-9]) cars\\. Draw \\1 counters\\. \\|$",
+   "grades": "K",
+   "params": {
+    "q": "story",
+    "obj": "cars"
+   },
+   "number": "There are (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_drawfor",
+   "match": "^[A-Z][a-z]+ has ([2-9]) candies\\. Draw \\1 counters\\. \\|$",
+   "grades": "K",
+   "params": {
+    "q": "story",
+    "obj": "candies",
+    "lead2": "has"
+   },
+   "number": "has (\\d+)",
+   "nparam": "d"
+  }
+ ]
+}

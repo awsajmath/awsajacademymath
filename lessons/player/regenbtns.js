@@ -54,7 +54,7 @@
   }
 
   /* ---------------------------------------------------------------- the engine: loaded on the first tap */
-  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js', 'types/pv.js', 'types/pk.js', 'types/pk2.js', 'types/pk3.js', 'types/pk4.js', 'types/yesno.js', 'banks/wp_banks.js', 'types/wp.js'];
+  const ENGINE = ['pictures/objects.js', 'regen.js', 'banks/banks.js', 'types/truefalse.js', 'types/tiny.js', 'types/match.js', 'types/sort.js', 'types/estimate.js', 'types/story.js', 'types/check.js', 'types/pv.js', 'types/pk.js', 'types/pk2.js', 'types/pk3.js', 'types/pk4.js', 'types/pk5.js', 'types/yesno.js', 'banks/wp_banks.js', 'types/wp.js'];
   const STRANDS = ['strands/addsub.js', 'strands/multdiv.js', 'strands/fractions.js', 'strands/grade6.js', 'strands/measure.js', '../paper/clock.js', 'strands/clockmoney.js', 'strands/rulerjug.js', 'strands/charts.js', 'strands/balance.js', 'strands/compare.js', 'strands/timetable.js', 'strands/heavy.js'];
   const loadScript = src => new Promise(res => { const s = document.createElement('script'); s.src = src; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
   let engineP = null;

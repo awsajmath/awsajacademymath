@@ -1,0 +1,335 @@
+/* Regenerate engine, CPV problem family: FINGERS AND DRAW-TO-COMPARE (lessons/regen/types/pk5.js), regen-80 round 7
+ * (19 Dec). The PK and K "not yet" families with a hand picture or a teacher-checked drawing:
+ *
+ *   pk_fingers   params.ask 'show': things to count (dots on cards, candles on a cake, cars, cubes); "Look at the dots.
+ *                Show how many on your fingers." A teacher check: meta.keyPicture draws the hands with that many
+ *                fingers up. params.ask 'count': a picture of hands; "Count the fingers. Circle the number." (params.form
+ *                'circle', 3 numbers) or a box. params.ask 'fold': "Show me 5 fingers. Fold 1 down. How many now?
+ *                Circle the number." (the hands show 5; the answer is 1 less).                                    PK
+ *   pk_drawcmp   Draw more, fewer or the same (a teacher check; the key draws one right group, "for example" when
+ *                more than one number is right). params.q 'more' (Mona has 3 cubes. Draw more cubes for Khalid.),
+ *                'you' (... Draw more cubes for you.), 'fewer' (Omar has 7 counters. Draw fewer counters.),
+ *                'moredots' (Draw a group with more dots than this group.), 'same' (Draw the same amount of balls.),
+ *                'dice' (Draw the same number of dots as the dice.).                                             PK K
+ *   pk_drawfor   Draw it for a set: params.q 'cake' (Draw 5 candles on the cake.), 'each' (Draw 1 worm for each bird.
+ *                / Draw 1 ball for each cat.), 'story' (There are 7 cars. Draw 7 counters. A ten frame to fill.)  PK K
+ *
+ * params.d: the lesson's own number (its tier is Same). The solvers (pk5_solve.js) count the things in the picture
+ * (data-thing="1" in <g data-part="things">), the fingers up (data-finger="1") and what the key picture draws.
+ */
+(function (root) {
+  'use strict';
+  var Regen = (typeof module !== 'undefined' && module.exports) ? require('../regen.js') : root.Regen;
+  var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, svgWrap = K.svgWrap;
+  var RED = '#e04a3a', BLUE = '#2f6fbd', INK = '#222', SKIN = '#f4c59b', SKIN_LINE = '#8a5a3a';
+  function r1(x) { return Math.round(x * 10) / 10; }
+  function tierOfD(list, d, dflt) {
+    if (d == null) return dflt;
+    for (var i = 0; i < list.length; i++) if (list[i].dlo <= d && d <= list[i].dhi) return i;
+    return d < list[0].dlo ? 0 : list.length - 1;
+  }
+  function pl(n, one, many) { return n === 1 ? one : many; }
+
+  // ---------------------------------------------------------------- hands
+  // 3 skin tones (the seed picks one); each hand is a palm and 5 fingers, each finger up or folded
+  var TONES = [['#f4c59b', '#8a5a3a'], ['#d49a6a', '#6e4326'], ['#9c6640', '#4e2c14']];
+  // one hand, 150 wide (with the thumb) and 170 tall, k fingers up (0 to 5): the index finger first, then middle,
+  // ring, little, thumb
+  function hand(x0, y0, k, mirror, tone) {
+    var T = TONES[tone || 0], st = ' fill="' + T[0] + '" stroke="' + T[1] + '" stroke-width="2.5"', body = '';
+    var fx = [34, 54, 74, 94], tops = [14, 4, 12, 30];
+    for (var i = 0; i < 4; i++) {
+      if (i < k) body += '<rect data-finger="1" x="' + (fx[i] - 9) + '" y="' + tops[i] + '" width="18" height="' + (96 - tops[i]) + '" rx="9"' + st + '/>';
+      else body += '<rect data-fold="1" x="' + (fx[i] - 9) + '" y="62" width="18" height="34" rx="9"' + st + '/>';
+    }
+    if (k >= 5) body += '<rect data-finger="1" x="2" y="70" width="18" height="62" rx="9" transform="rotate(-38 11 126)"' + st + '/>';
+    body += '<rect x="22" y="74" width="84" height="88" rx="26"' + st + '/>';
+    if (k < 5) body += '<rect data-fold="1" x="26" y="112" width="48" height="18" rx="9"' + st + '/>';
+    // the thumb reaches 34 to the left of the palm
+    var tr = mirror ? 'translate(' + (x0 + 150 - 34) + ' ' + y0 + ') scale(-1 1)' : 'translate(' + (x0 + 34) + ' ' + y0 + ')';
+    return '<g transform="' + tr + '">' + body + '</g>';
+  }
+  // n fingers (0 to 10): 1 hand to 5 (a left or a right hand), then a full hand and the rest on the other hand
+  function hands(n, x0, y0, look) {
+    look = look || {};
+    if (n <= 5) return { body: hand(x0, y0, n, !!look.mir, look.tone), w: 150 };
+    return { body: hand(x0, y0, 5, false, look.tone) + hand(x0 + 160, y0, n - 5, true, look.tone), w: 310 };
+  }
+
+  // ---------------------------------------------------------------- things to count
+  var DICE = { 1: [[1, 1]], 2: [[0, 0], [2, 2]], 3: [[0, 0], [1, 1], [2, 2]], 4: [[0, 0], [2, 0], [0, 2], [2, 2]],
+    5: [[0, 0], [2, 0], [1, 1], [0, 2], [2, 2]], 6: [[0, 0], [2, 0], [0, 1], [2, 1], [0, 2], [2, 2]] };
+  var DOT_COLS = [RED, BLUE, '#3f9b3a'];
+  function dotC(cx, cy, col) { return '<circle data-thing="1" cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="14" fill="' + col + '" stroke="' + INK + '" stroke-width="1.5"/>'; }
+  function card(x, y, n, col) {
+    var s = 130, body = '<rect x="' + x + '" y="' + y + '" width="' + s + '" height="' + s + '" rx="18" fill="#fff" stroke="' + INK + '" stroke-width="2.5"/>';
+    (DICE[n] || []).forEach(function (q) { body += dotC(x + 27 + q[0] * 38, y + 27 + q[1] * 38, col || RED); });
+    return { body: body, w: s, h: s };
+  }
+  // dots, by look.lay: 'dice' (a dice card to 6; 7 to 10 on 2 cards, 5 and the rest), 'line' (a row; 2 rows of 5 past 5),
+  // 'frame' (a five frame, or a ten frame past 5, filled from the left)
+  function dotCards(n, x0, y0, look) {
+    var col = DOT_COLS[look.col || 0], lay = look.lay || 'dice', body = '', i;
+    if (lay === 'line') {
+      var per = n > 5 ? 5 : n, cw = per * 40 + 20, ch = Math.ceil(n / 5) * 40 + 20;
+      body = '<rect x="' + x0 + '" y="' + y0 + '" width="' + cw + '" height="' + ch + '" rx="16" fill="#fff" stroke="' + INK + '" stroke-width="2.5"/>';
+      for (i = 0; i < n; i++) body += dotC(x0 + 30 + (i % 5) * 40, y0 + 30 + Math.floor(i / 5) * 40, col);
+      return { body: body, w: cw, h: ch };
+    }
+    if (lay === 'frame') {
+      var s = 44, rows = n > 5 ? 2 : 1;
+      for (i = 0; i < 5 * rows; i++) {
+        var x = x0 + (i % 5) * s, y = y0 + Math.floor(i / 5) * s;
+        body += '<rect x="' + x + '" y="' + y + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>';
+        if (i < n) body += dotC(x + s / 2, y + s / 2, col);
+      }
+      return { body: body, w: 5 * s, h: rows * s };
+    }
+    if (n <= 6) return card(x0, y0, n, col);
+    var a = card(x0, y0, 5, col), b = card(x0 + 146, y0, n - 5, col);
+    return { body: a.body + b.body, w: 276, h: 130 };
+  }
+  var CANDLE_COLS = ['#7fb3e8', '#f48fb1', '#a5d6a7'];
+  function candle(cx, base, col) {
+    return '<g data-thing="1"><rect x="' + r1(cx - 6) + '" y="' + (base - 52) + '" width="12" height="52" rx="3" fill="' + (col || CANDLE_COLS[0]) + '" stroke="' + INK + '" stroke-width="1.5"/>' +
+      '<path d="M' + r1(cx) + ' ' + (base - 74) + ' Q' + r1(cx + 9) + ' ' + (base - 62) + ' ' + r1(cx) + ' ' + (base - 55) + ' Q' + r1(cx - 9) + ' ' + (base - 62) + ' ' + r1(cx) + ' ' + (base - 74) + 'Z" fill="#f2b705" stroke="#c77700" stroke-width="1.5"/></g>';
+  }
+  // a cake with room for m candles; n candles drawn (in the key, or the things to count)
+  var ICING = ['#f7d9e3', '#fff3c4', '#dbeafe'];
+  function cake(x0, y0, m, n, col, ice) {
+    var w = Math.max(200, m * 34 + 40), top = y0 + 80, body = '';
+    body += '<rect x="' + x0 + '" y="' + top + '" width="' + w + '" height="76" rx="12" fill="' + ICING[ice || 0] + '" stroke="' + INK + '" stroke-width="2.5"/>';
+    body += '<path d="M' + x0 + ' ' + (top + 22) + ' Q' + (x0 + w / 4) + ' ' + (top + 40) + ' ' + (x0 + w / 2) + ' ' + (top + 22) + ' Q' + (x0 + 3 * w / 4) + ' ' + (top + 40) + ' ' + (x0 + w) + ' ' + (top + 22) + '" fill="none" stroke="#c2185b" stroke-width="3"/>';
+    body += '<rect x="' + (x0 - 14) + '" y="' + (top + 76) + '" width="' + (w + 28) + '" height="10" rx="5" fill="#ddd" stroke="' + INK + '" stroke-width="2"/>';
+    var c = '';
+    for (var i = 0; i < n; i++) c += candle(x0 + w / 2 + (i - (n - 1) / 2) * 34, top, col);
+    return { body: body, candles: c, w: w + 28, h: 166 };
+  }
+  // lesson objects (cars, cubes ...), each one data-thing; lay 0: rows of 5, 1: a zigzag row (rows of 5),
+  // 2: 2 even rows
+  function objRow(kind, n, x0, y0, s, lay) {
+    var body = '', per = lay === 2 && n > 1 ? Math.ceil(n / 2) : Math.min(n, 5), rows = Math.ceil(n / per), zz = lay === 1 && n > 1 ? s * 0.5 : 0;
+    for (var i = 0; i < n; i++) {
+      var dy = zz && (i % 2) ? zz : 0;
+      body += '<g data-thing="1">' + Regen.drawObj(kind, x0 + s / 2 + (i % per) * s, y0 + s / 2 + Math.floor(i / per) * (s + zz) + dy, s * 0.9) + '</g>';
+    }
+    return { body: body, w: per * s, h: rows * (s + zz) };
+  }
+  function things(P, n, look) {
+    var obj = P.obj || 'dots';
+    if (obj === 'dots') return dotCards(n, 4, 4, look);
+    if (obj === 'candles') { var c = cake(18, 4, n, n, CANDLE_COLS[look.col || 0]); return { body: c.body + c.candles, w: c.w + 4, h: c.h }; }
+    return objRow(obj === 'cars' ? 'car' : 'cube', n, 4, 4, 70, look.row || 0);
+  }
+  var OBJ_WORD = { dots: 'dots', candles: 'candles', cars: 'cars', cubes: 'cubes' };
+
+  // ======================================================================== pk_fingers
+  var FG_TIERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (d) { return { dlo: d, dhi: d }; });
+  function fgTiers(P) {
+    var obj = P.obj || 'dots';
+    return FG_TIERS.filter(function (t) {
+      if (P.ask === 'fold' && t.dhi < 2) return false;
+      if (P.ask === 'show' && obj === 'candles' && t.dlo > 7) return false;   // a cake holds 7 candles
+      return true;
+    });
+  }
+  Regen.register('pk_fingers', {
+    label: 'Fingers: show how many, count the fingers', grades: ['PK'], defaults: {},
+    tiers: function (P) { return fgTiers(P); },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
+    pick: function (r, t) { return { n: ri(r, t.dlo, t.dhi), look: { tone: ri(r, 0, 2), mir: ri(r, 0, 1), col: ri(r, 0, 2), lay: pick(r, ['dice', 'line', 'frame']), row: ri(r, 0, 2) } }; },
+    build: function (v, P) {
+      var n = v.n, ask = P.ask || 'show', steps, out;
+      if (ask === 'show') {
+        var obj = P.obj || 'dots', w = OBJ_WORD[obj] || 'dots', q = P.q || 'look', prompt;
+        prompt = q === 'how' ? 'Show how many ' + w + ' on your fingers.' : q === 'countnum' ? 'Count the ' + w + '. Show the number on your fingers.' :
+          q === 'countme' ? 'Count the ' + w + '. Show me on your fingers.' : q === 'howmany' ? 'How many ' + w + '? Show me on your fingers.' :
+          q === 'num' ? 'Show the number on your fingers.' : 'Look at the ' + w + '. Show how many on your fingers.';
+        var th = things(P, n, v.look), hd = hands(n, 0, 0, v.look), gap = 40;
+        var pic = svgWrap(th.w + 8, th.h + 8, '<g data-part="things">' + th.body + '</g>', w);
+        var kh = Math.max(th.h, 170), key = svgWrap(r1(th.w + gap + hd.w + 8), kh + 8,
+          '<g data-part="things">' + th.body + '</g><g data-part="hands" transform="translate(' + (th.w + gap) + ' ' + (kh - 170 + 4) + ')">' + hd.body + '</g>', 'hands showing ' + n);
+        var txt = n + ' ' + pl(n, 'finger', 'fingers') + ' up' + (n > 5 ? ': 5 on one hand and ' + (n - 5) + ' on the other' : '');
+        steps = [{ text: 'Look at the ' + w + '. How many?', change: String(n), say: n <= 5 && obj === 'dots' ? 'Can you see it without counting?' : 'Touch and count each one.' },
+          { text: n > 5 ? 'Show 5 on one hand. Show ' + (n - 5) + ' more.' : 'Hold up ' + n + ' ' + pl(n, 'finger', 'fingers') + '.', change: n + ' ' + pl(n, 'finger', 'fingers'), say: 'Count your fingers to check.' },
+          { text: 'Check: the same number.', change: txt, say: 'There are ' + n + ' ' + w + '. I show ' + n + ' fingers.' }];
+        return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: 'Showing one finger too many or too few: count the ' + w + ' again.',
+          meta: { keyPicture: key, check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: n } };
+      }
+      // count / fold: the picture is the hands
+      var hp = hands(n, 0, 0, v.look), hpic = svgWrap(hp.w + 8, 178, '<g data-part="hands" transform="translate(4 4)">' + hp.body + '</g>', n + ' fingers up');
+      var ansN = ask === 'fold' ? n - 1 : n;
+      if (ask === 'fold') {
+        steps = [{ text: 'Count the fingers: ' + n + '.', change: String(n), say: 'Show me ' + n + ' fingers.' },
+          { text: 'Fold 1 finger down.', change: n + ' − 1', say: '1 less.' },
+          { text: 'Count the fingers up now.', change: String(ansN), say: '1 less than ' + n + ' is ' + ansN + '.' }];
+      } else {
+        steps = [{ text: n > 5 ? 'One hand is full: 5.' : 'Touch each finger that is up.', change: n > 5 ? '5' : 'count', say: n > 5 ? 'A full hand is 5.' : 'Say one number for each finger.' },
+          { text: n > 5 ? 'Count on the other hand.' : 'The last number is how many.', change: n > 5 ? '6 ... ' + n : String(n), say: 'Count on to ' + n + '.' },
+          { text: 'There are ' + n + ' ' + pl(n, 'finger', 'fingers') + '.', change: String(n), say: n + ' fingers up.' }];
+      }
+      var prompt2 = ask === 'fold' ? 'Show me ' + n + ' fingers. Fold 1 down. How many now? Circle the number.' :
+        P.q === 'all' ? 'Count all the fingers. Circle the number.' : P.q === 'how' ? 'How many fingers? Circle the number.' : P.q === 'howmany' ? 'Count the fingers. How many?' :
+        P.form === 'circle' ? 'Count the fingers. Circle the number.' : 'Count the fingers.';
+      out = { prompt: prompt2, frame: '', picture: hpic, ans: [String(ansN)], steps: steps, meta: { max: n } };
+      if (ask === 'fold' || P.form === 'circle') {
+        var lo = Math.max(1, ansN - 1), items = [lo, lo + 1, lo + 2], why = items.map(function (x) {
+          if (x === ansN) return '';
+          if (ask === 'fold') return x === n ? 'forgot to fold 1 down' : x > n ? 'counted on 1, not back' : 'folded 2 down';
+          return x < n ? 'missed a finger' : x === n + 1 ? 'counted a finger twice' : 'counted 2 fingers twice';
+        });
+        out.choices = { style: 'circle', items: items.map(String), right: items.indexOf(ansN), why: why };
+        out.mistake = items.filter(function (x) { return x !== ansN; }).map(function (x) { return x + ' = ' + why[items.indexOf(x)]; }).join('; ') + '.';
+        steps[steps.length - 1] = { text: 'Circle ' + ansN + '.', change: 'circle ' + ansN, say: ansN + ' fingers.' };
+        out.ans = [];
+      } else out.mistake = (n + 1) + ' = counted a finger twice.';
+      return out;
+    }
+  });
+
+  // ======================================================================== pk_drawcmp
+  var DC_TIERS = [{ dlo: 1, dhi: 2 }, { dlo: 3, dhi: 3 }, { dlo: 4, dhi: 4 }, { dlo: 5, dhi: 5 }, { dlo: 6, dhi: 7 }, { dlo: 8, dhi: 8 }, { dlo: 9, dhi: 9 }];
+  function dcTiers(P) {
+    var q = P.q || 'more';
+    return DC_TIERS.filter(function (t) {
+      if (q === 'fewer' && t.dlo < 3) return false;          // fewer than 2: only 1 is right
+      if (q === 'dice' && t.dhi > 6) return false;
+      if (q === 'moredots' && t.dlo < 2) return false;
+      return true;
+    });
+  }
+  var DC_KIND = { cubes: 'cube', counters: 'counter', balls: 'ball', dots: 'counter', apples: 'apple', candies: 'sweet' };
+  var DC_COLS = { counter: [RED, '#f2b705', '#3f9b3a'], cube: ['#3f9b3a', '#f2b705', RED] };
+  function dcThing(kind, cx, cy, s, col) {
+    if (kind === 'counter') return '<circle data-thing="1" cx="' + r1(cx) + '" cy="' + r1(cy) + '" r="' + r1(s * 0.36) + '" fill="' + (col || RED) + '" stroke="' + INK + '" stroke-width="1.5"/>';
+    if (kind === 'cube') return '<rect data-thing="1" x="' + r1(cx - s * 0.38) + '" y="' + r1(cy - s * 0.38) + '" width="' + r1(s * 0.76) + '" height="' + r1(s * 0.76) + '" fill="' + (col || '#3f9b3a') + '" stroke="' + INK + '" stroke-width="1.5"/>';
+    return '<g data-thing="1">' + Regen.drawObj(kind, cx, cy, s * 0.9) + '</g>';
+  }
+  // 2 boxes side by side: the group given (left, its label) and the empty box (right, its label); key: the box filled
+  function dcPic(n, m, kind, labA, labB, key, dice, look) {
+    look = look || {};
+    var s = 46, per = look.per || 5, gcol = DC_COLS[kind] ? DC_COLS[kind][look.col || 0] : null, zz = look.zz && !DC_COLS[kind] ? s * 0.4 : 0, rowsA = Math.max(2, Math.ceil(Math.max(n, m || 0, 5) / per)), bw = per * s + 30, bh = rowsA * (s + zz) + 30, gap = 36, body = '';
+    function box(x, lab, cnt, col, empty, isDice) {
+      var b = '<rect x="' + x + '" y="34" width="' + bw + '" height="' + bh + '" rx="16" fill="#fff" stroke="#4a7a2a" stroke-width="2.5"' + (empty ? ' stroke-dasharray="8 6"' : '') + '/>';
+      if (lab) b += '<text x="' + (x + bw / 2) + '" y="24" text-anchor="middle" font-size="22" font-weight="700" font-family="Andika, sans-serif" fill="#1F4E8C">' + lab + '</text>';
+      if (isDice) { var c = card(x + (bw - 130) / 2, 34 + (bh - 130) / 2, cnt, DOT_COLS[look.col || 0]); return b + c.body; }
+      for (var i = 0; i < cnt; i++) b += dcThing(kind, x + 15 + s / 2 + (i % per) * s, 34 + 15 + s / 2 + Math.floor(i / per) * (s + zz) + (zz && i % 2 ? zz : 0), s, col);
+      return b;
+    }
+    if (dice) bh = Math.max(bh, 150);
+    body += '<g data-part="given">' + box(0, labA, n, gcol, false, dice) + '</g>';
+    body += '<g data-part="drawn">' + box(bw + gap, labB, key ? m : 0, BLUE, true, false) + '</g>';
+    return svgWrap(2 * bw + gap + 4, bh + 40, body, key ? 'the group drawn' : 'draw a group');
+  }
+  Regen.register('pk_drawcmp', {
+    label: 'Draw more, fewer or the same', grades: ['PK', 'K'], defaults: {},
+    tiers: function (P) { return dcTiers(P); },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
+    pick: function (r, t, P) {
+      var n = ri(r, t.dlo, t.dhi), q = P.q || 'more', names = shuffle(r, K.NAMES).slice(0, 2);
+      var m = q === 'fewer' ? n - ri(r, 1, Math.min(2, n - 1)) : q === 'more' || q === 'you' || q === 'moredots' ? n + ri(r, 1, n >= 9 ? 1 : 2) : n;
+      return { n: n, m: m, names: names, col: ri(r, 0, 2), per: pick(r, [5, 4, 3]), zz: ri(r, 0, 1) };
+    },
+    build: function (v, P) {
+      var n = v.n, m = v.m, q = P.q || 'more', obj = P.obj || (q === 'fewer' ? 'counters' : q === 'same' ? 'balls' : q === 'moredots' || q === 'dice' ? 'dots' : 'cubes');
+      var kind = DC_KIND[obj] || 'cube', one = obj.replace(/ies$/, 'y').replace(/s$/, ''), w = function (k) { return k === 1 ? one : obj; };
+      var A = v.names[0], B = v.names[1], prompt, labA = '', labB = '', txt, rule;
+      if (q === 'more' || q === 'you') { prompt = A + ' has ' + n + ' ' + w(n) + '. Draw more ' + obj + ' for ' + (q === 'you' ? 'you' : B) + '.'; labA = A; labB = q === 'you' ? 'You' : B; rule = 'more than ' + n; }
+      else if (q === 'fewer') { prompt = A + ' has ' + n + ' ' + w(n) + '. Draw fewer ' + obj + '.'; labA = A; rule = 'fewer than ' + n; }
+      else if (q === 'moredots') { prompt = 'Draw a group with more dots than this group.'; rule = 'more than ' + n; }
+      else if (q === 'dice') { prompt = 'Draw the same number of dots as the dice.'; rule = 'the same: ' + n; }
+      else { prompt = 'Draw the same amount of ' + obj + '.'; rule = 'the same: ' + n; }
+      var many = q === 'same' || q === 'dice' ? false : true;
+      txt = many ? rule + ' ' + w(n) + ', for example ' + m + ' ' + w(m) : n + ' ' + w(n) + ' drawn';
+      var steps = [{ text: 'Count the ' + (q === 'dice' ? 'dots on the dice' : obj) + ': ' + n + '.', change: String(n), say: 'Touch and count.' },
+        { text: q === 'fewer' ? 'Fewer: draw less than ' + n + '.' : many ? 'More: draw more than ' + n + '.' : 'The same: draw ' + n + '.', change: rule, say: q === 'fewer' ? 'Draw one and count. Stop before ' + n + '.' : many ? 'Draw one and count. Go past ' + n + '.' : 'Draw one and count. Stop at ' + n + '.' },
+        { text: 'Check: count both groups.', change: txt, say: many ? 'Many numbers are right. ' + m + ' is one.' : 'Both groups have ' + n + '.' }];
+      var mistake = q === 'fewer' ? 'Drawing ' + n + ' or more: fewer means less than ' + n + '.' : many ? 'Drawing ' + n + ' (the same) or fewer: more means past ' + n + '.' : 'Drawing one too many or too few: count again.';
+      return { prompt: prompt, frame: '', picture: dcPic(n, m, kind, labA, labB, false, q === 'dice', v), ans: [], steps: steps, mistake: mistake,
+        meta: { keyPicture: dcPic(n, m, kind, labA, labB, true, q === 'dice', v), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.' + (many ? ' Any ' + rule + ' is right.' : ''), max: Math.max(n, m) } };
+    }
+  });
+
+  // ======================================================================== pk_drawfor
+  // 'cake': an empty cake, the key draws the candles. 'each': a row of birds or cats, the key draws a worm or a ball
+  // under each one. 'story': There are 7 cars. Draw 7 counters. (an empty ten frame; the key fills the top row first)
+  var DF_TIERS = { cake: [{ dlo: 1, dhi: 1 }, { dlo: 2, dhi: 2 }, { dlo: 3, dhi: 3 }, { dlo: 4, dhi: 4 }, { dlo: 5, dhi: 5 }, { dlo: 6, dhi: 7 }],
+    each: [{ dlo: 2, dhi: 2 }, { dlo: 3, dhi: 3 }, { dlo: 4, dhi: 4 }, { dlo: 5, dhi: 6 }, { dlo: 7, dhi: 8 }],
+    story: [{ dlo: 2, dhi: 4 }, { dlo: 5, dhi: 5 }, { dlo: 6, dhi: 6 }, { dlo: 7, dhi: 7 }, { dlo: 8, dhi: 9 }, { dlo: 10, dhi: 10 }] };
+  function cat(cx, cy, look) {
+    var c = ['#f0a040', '#b0b0b0', '#8d6e63'][look || 0], st = ' stroke="' + INK + '" stroke-width="2"';
+    return '<g data-thing="1"><polygon points="' + (cx - 24) + ',' + (cy - 6) + ' ' + (cx - 20) + ',' + (cy - 34) + ' ' + (cx - 4) + ',' + (cy - 18) + '" fill="' + c + '"' + st + '/>' +
+      '<polygon points="' + (cx + 24) + ',' + (cy - 6) + ' ' + (cx + 20) + ',' + (cy - 34) + ' ' + (cx + 4) + ',' + (cy - 18) + '" fill="' + c + '"' + st + '/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="24" fill="' + c + '"' + st + '/>' +
+      '<circle cx="' + (cx - 9) + '" cy="' + (cy - 4) + '" r="3.5" fill="' + INK + '"/><circle cx="' + (cx + 9) + '" cy="' + (cy - 4) + '" r="3.5" fill="' + INK + '"/>' +
+      '<polygon points="' + (cx - 4) + ',' + (cy + 4) + ' ' + (cx + 4) + ',' + (cy + 4) + ' ' + cx + ',' + (cy + 9) + '" fill="#c2185b"/>' +
+      '<path d="M' + (cx - 6) + ' ' + (cy + 8) + ' L' + (cx - 26) + ' ' + (cy + 4) + ' M' + (cx - 6) + ' ' + (cy + 11) + ' L' + (cx - 26) + ' ' + (cy + 13) + ' M' + (cx + 6) + ' ' + (cy + 8) + ' L' + (cx + 26) + ' ' + (cy + 4) + ' M' + (cx + 6) + ' ' + (cy + 11) + ' L' + (cx + 26) + ' ' + (cy + 13) + '" stroke="' + INK + '" stroke-width="1.3"/></g>';
+  }
+  function worm(cx, cy) {
+    return '<g data-thing="1"><path d="M' + (cx - 24) + ' ' + cy + ' q6 -12 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#d9668f" stroke-width="9" stroke-linecap="round"/>' +
+      '<circle cx="' + (cx + 22) + '" cy="' + (cy - 2) + '" r="2" fill="' + INK + '"/></g>';
+  }
+  var EACH = { bird: { a: 'bird', b: 'worm' }, cat: { a: 'cat', b: 'ball' } };
+  function dfPic(v, P, key) {
+    var q = P.q || 'cake', n = v.n, body = '', W, H;
+    if (q === 'cake') {
+      var c = cake(18, 4, 7, n, null, v.look);
+      body = c.body + '<g data-part="drawn">' + (key ? c.candles.replace(/#7fb3e8/g, BLUE) : '') + '</g>';
+      W = c.w + 22; H = c.h + 8;
+    } else if (q === 'each') {
+      var e = EACH[P.pair] || EACH.bird, s = 76, top = '', bot = '';
+      for (var i = 0; i < n; i++) {
+        var cx = s / 2 + 8 + i * s;
+        top += e.a === 'cat' ? cat(cx, 44, v.look) : '<g data-thing="1">' + Regen.drawObj('bird', cx, 40 + (v.look === 1 ? (i % 2) * 10 : v.look === 2 ? ((i + 1) % 2) * 10 : 0), s * 0.86) + '</g>';
+        bot += '<rect x="' + (cx - s / 2 + 6) + '" y="92" width="' + (s - 12) + '" height="60" rx="10" fill="#fff" stroke="#4a7a2a" stroke-width="2" stroke-dasharray="6 5"/>';
+        if (key) bot += e.b === 'worm' ? worm(cx, 124) : dcThing('ball', cx, 122, 52);
+      }
+      body = '<g data-part="things">' + top + '</g>' + '<g data-part="drawn">' + bot + '</g>';
+      W = n * s + 16; H = 160;
+    } else {   // story: the things in a row, an empty ten frame below
+      var row = objRow(v.kind, n, 4, 4, 58, v.look), fs = 48, fy = row.h + 24, fr = '';
+      for (var j = 0; j < 10; j++) {
+        var x = 4 + (j % 5) * fs, y = fy + Math.floor(j / 5) * fs;
+        fr += '<rect x="' + x + '" y="' + y + '" width="' + fs + '" height="' + fs + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>';
+        if (key && j < n) fr += '<circle data-thing="1" cx="' + (x + fs / 2) + '" cy="' + (y + fs / 2) + '" r="17" fill="' + BLUE + '" stroke="' + INK + '" stroke-width="1.5"/>';
+      }
+      body = '<g data-part="things">' + row.body + '</g><g data-part="drawn">' + fr + '</g>';
+      W = Math.max(row.w, 5 * fs) + 8; H = fy + 2 * fs + 8;
+    }
+    return svgWrap(r1(W), r1(H), body, key ? 'drawn' : 'draw it');
+  }
+  var STORY_KIND = { cars: 'car', candies: 'sweet', apples: 'apple', balls: 'ball', cookies: 'cookie' };
+  Regen.register('pk_drawfor', {
+    label: 'Draw it: candles, 1 for each, counters for a set', grades: ['PK', 'K'], defaults: {},
+    tiers: function (P) { return DF_TIERS[P.q || 'cake'] || DF_TIERS.cake; },
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
+    pick: function (r, t, P) {
+      return { n: ri(r, t.dlo, t.dhi), name: pick(r, K.NAMES), kind: STORY_KIND[P.obj] || 'car', look: ri(r, 0, 2) };
+    },
+    build: function (v, P) {
+      var q = P.q || 'cake', n = v.n, prompt, txt, steps, mistake;
+      if (q === 'cake') {
+        prompt = 'Draw ' + n + ' ' + pl(n, 'candle', 'candles') + ' on the cake.';
+        txt = n + ' ' + pl(n, 'candle', 'candles') + ' drawn on the cake';
+        steps = [{ text: 'Say the number: ' + n + '.', change: String(n), say: 'We need ' + n + ' ' + pl(n, 'candle', 'candles') + '.' }, { text: 'Draw one candle and count.', change: '1, 2, 3 ...', say: 'Count as you draw.' }, { text: 'Stop at ' + n + '.', change: txt, say: 'The last number is ' + n + '.' }];
+        mistake = 'Drawing one too many or too few: count the candles again.';
+      } else if (q === 'each') {
+        var e = EACH[P.pair] || EACH.bird;
+        prompt = 'Draw 1 ' + e.b + ' for each ' + e.a + '.';
+        txt = n + ' ' + e.b + 's, 1 under each ' + e.a;
+        steps = [{ text: 'Count the ' + e.a + 's: ' + n + '.', change: String(n), say: 'Touch and count.' }, { text: 'Draw 1 ' + e.b + ' under each ' + e.a + '.', change: 'one to one', say: 'One ' + e.a + ', one ' + e.b + '.' }, { text: 'Count the ' + e.b + 's.', change: txt, say: 'The same number: ' + n + '.' }];
+        mistake = 'Drawing 2 for one ' + e.a + ', or missing one: 1 for each.';
+      } else {
+        var obj = P.obj || 'cars', one = obj.replace(/ies$/, 'y').replace(/s$/, ''), w = n === 1 ? one : obj;
+        prompt = (P.lead2 === 'has' ? v.name + ' has ' + n + ' ' + w + '.' : 'There are ' + n + ' ' + w + '.') + ' Draw ' + n + ' counters.';
+        txt = n + ' counters' + (n > 5 ? ': 5 on top, ' + (n - 5) + ' below' : ' in the top row');
+        steps = [{ text: 'Count the ' + obj + ': ' + n + '.', change: String(n), say: 'Touch and count.' }, { text: 'Fill the top row first.', change: Math.min(n, 5) + ' on top', say: 'Draw one counter and count.' }, { text: 'Stop at ' + n + '.', change: txt, say: n + ' ' + obj + ', ' + n + ' counters.' }];
+        mistake = 'Drawing one too many or too few: count the counters again.';
+      }
+      return { prompt: prompt, frame: '', picture: dfPic(v, P, false), ans: [], steps: steps, mistake: mistake,
+        meta: { keyPicture: dfPic(v, P, true), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: n } };
+    }
+  });
+
+  if (typeof module !== 'undefined' && module.exports) module.exports = {};
+})(typeof window !== 'undefined' ? window : this);
