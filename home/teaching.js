@@ -36,6 +36,8 @@
     if (dayMemo[wk]) return dayMemo[wk];
     var d = WD()[wk], out = []; if (!d || !d.start) return out;
     for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) out.push(ymd(x));
+    // a short week (weekDates "days": 4, 1, ...) has only its first N school days, as Home's Today counts them (home.js weekInfo / dayOf)
+    if (typeof d.days === "number" && d.days >= 0 && d.days < out.length) out = out.slice(0, d.days);
     return (dayMemo[wk] = out);
   }
   function weekOf(day) {   // the school week of a day, or the next one
@@ -133,21 +135,20 @@
     var byWk = {}; L.lessons.forEach(function (x) { (byWk[x.wk] = byWk[x.wk] || []).push(x); });
     var seen = {};   // two calendar rows can share one built lesson: it is one lesson here
     return (L.sch = L.lessons.map(function (x) { var w = byWk[x.wk], d = daysOf(x.wk), i = w.indexOf(x);
-      return { x: x, key: kOf(x), date: d.length ? d[Math.min(d.length - 1, Math.floor(i * d.length / Math.max(w.length, d.length)))] : "" }; })
+      return { x: x, key: kOf(x), date: d.length ? d[Math.min(d.length - 1, Math.ceil(i * d.length / w.length))] : "" }; })   // the first day of lesson i, as Home spreads a week's lessons (home.js posDay)
       .filter(function (q) { if (seen[q.key]) return false; seen[q.key] = 1; return true; }));
   }
   // the lessons of a block this group still has to teach. Lessons dated before the group was set up do not count:
   // a new group starts where the calendar is (Tim: the current unit follows the calendar unless changed by hand)
   function left(g, L) { return sched(L).filter(function (q) { return !g.marks[q.key] && q.date >= g.since; }); }
-  function examDay(L, G, D) {   // the domain test's day: the end of its week in domain-exams.json, else the block's last day
-    try { var e = window.AwsajAssess && D.as && L.dom ? AwsajAssess.domainExam(D.as.D, G, L.dom) : null, d = e && e.postWeek ? daysOf(e.postWeek) : [];
-      if (d.length && d[d.length - 1] >= L.z) return d[d.length - 1]; } catch (err) { }
-    return L.z;
-  }
+  // The domain assessment's day: the last school day of the block, as Home's Today and the Assessments panel put it
+  // (home.js yearAssessments). domain-exams.json's post_week is NOT used: it can lag the pacing calendar (G3 OA says
+  // W05-W16 while the calendar teaches OA in W05-W15 and starts NF in W16), which put the test a week late on My Teaching.
+  function examDay(L) { return L.z; }
   function testsOf(g, L, D, seq, prev) {
     var iv = g.path === "iv", G = calGrade(g), out = [], sls = iv ? [g.strand] : (L.start || []).map(function (i) { return String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; }).filter(Boolean);
     var T = function (o) { o.date = g.moved[o.key] || o.cal; o.moved = !!g.moved[o.key] && g.moved[o.key] !== o.cal; o.state = g.given[o.key] || ""; o.prev = !!prev; out.push(o); };
-    var xd = examDay(L, G, D);
+    var xd = examDay(L);
     if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment", sub: strandName(D, sl) + " · day 1 · places students", cal: L.a, must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
