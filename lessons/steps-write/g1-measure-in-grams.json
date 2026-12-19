@@ -110,114 +110,102 @@
  "exit-0": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 40 g and 50 g.",
-   "From 40 g to 50 g there are 5 small steps.",
-   "10 ÷ 5 = 2, so each step is 2 g.",
-   "Start at 40 g. Count on: 40, 42, 44. That is 2 steps.",
-   "So the mass is 44 g."
+   "Find 2 labeled marks: 40 g and 50 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 40 g. Count on 2 steps of 2 g.",
+   "So 42, 44. The mass is 44 g."
   ],
-  "why": "The 5 equal steps share 10 g, so each step is 2 g.",
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
   "say": [
    "Each step is 2 g.",
    "I start at 40.",
-   "42, 44.",
+   "I count on 2 steps.",
    "The mass is 44 g."
   ],
   "answer": "44 g",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
  },
  "ido-1": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 20 g and 30 g.",
-   "From 20 g to 30 g there are 5 small steps.",
-   "10 ÷ 5 = 2, so each step is 2 g.",
-   "Start at 20 g. Count on: 20, 22. That is 1 step.",
-   "So the mass is 22 g."
+   "Find 2 labeled marks: 20 g and 30 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 20 g. Count on 1 step of 2 g.",
+   "So 20 + 2 = 22. The mass is 22 g."
   ],
-  "why": "The 5 equal steps share 10 g, so each step is 2 g.",
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
   "say": [
    "Each step is 2 g.",
    "I start at 20.",
-   "1 step more: 22.",
+   "I count on 1 step.",
    "The mass is 22 g."
   ],
-  "answer": "22 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "22 g"
  },
  "ido-2": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 50 g and 60 g.",
-   "From 50 g to 60 g there are 5 small steps.",
-   "10 ÷ 5 = 2, so each step is 2 g.",
-   "Start at 50 g. Count on: 50, 52, 54. That is 2 steps.",
-   "Halfway to the next mark: add half a step. 54 + 1 = 55.",
-   "So the mass is 55 g."
+   "Find the pointer.",
+   "It is halfway between 50 g and 60 g.",
+   "From 50 g to 60 g is 10 g. Find half of 10 g.",
+   "So half of 10 g is 5 g. 50 + 5 = 55. The mass is 55 g."
   ],
-  "why": "The 5 equal steps share 10 g, so each step is 2 g.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Each step is 2 g.",
-   "I start at 50.",
-   "Then add half a step.",
+   "It is halfway.",
+   "Halfway between 50 and 60 is 55.",
    "The mass is 55 g."
   ],
-  "answer": "55 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "55 g"
  },
  "wedo-1": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 30 g and 40 g.",
-   "From 30 g to 40 g there are 5 small steps.",
-   "10 ÷ 5 = 2, so each step is 2 g.",
-   "Start at 30 g. Count on: 30, 32, 34, 36. That is 3 steps.",
-   "So the mass is 36 g."
+   "Find 2 labeled marks: 30 g and 40 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 30 g. Count on 3 steps of 2 g.",
+   "So 32, 34, 36. The mass is 36 g."
   ],
-  "why": "The 5 equal steps share 10 g, so each step is 2 g.",
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
   "say": [
    "Each step is 2 g.",
    "I start at 30.",
-   "32, 34, 36.",
+   "I count on 3 steps.",
    "The mass is 36 g."
   ],
-  "answer": "36 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "36 g"
  },
  "youdo-3": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 40 g and 50 g.",
-   "From 40 g to 50 g there are 5 small steps.",
-   "10 ÷ 5 = 2, so each step is 2 g.",
-   "Start at 40 g. Count on: 40, 42, 44, 46. That is 3 steps.",
-   "So the mass is 46 g."
+   "Find 2 labeled marks: 40 g and 50 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 40 g. Count on 3 steps of 2 g.",
+   "So 42, 44, 46. The mass is 46 g."
   ],
-  "why": "The 5 equal steps share 10 g, so each step is 2 g.",
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
   "say": [
    "Each step is 2 g.",
    "I start at 40.",
-   "42, 44, 46.",
+   "I count on 3 steps.",
    "The mass is 46 g."
   ],
-  "answer": "46 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "46 g"
  },
  "youdo-1": {
   "goal": "We find: the mass on the scale.",
   "steps": [
    "Find the pointer.",
-   "It is right on a labeled mark. Read the label: 30.",
-   "So the mass is 30 g."
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 30 g."
   ],
   "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "I read the pointer.",
-   "It is on 30.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 30 g."
   ],
-  "answer": "30 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "30 g"
  },
  "warm-3": {
   "goal": "We find: 36 + 22 = .",
@@ -234,5 +222,21 @@
    "36 + 22 = 58."
   ],
   "answer": "36 + 22 = 58."
+ },
+ "youdo-5": {
+  "goal": "We find: the mass, then circle it in the list.",
+  "steps": [
+   "Find the pointer.",
+   "It is halfway between 60 g and 70 g.",
+   "From 60 g to 70 g is 10 g. Find half of 10 g.",
+   "So half of 10 g is 5 g. 60 + 5 = 65. The mass is 65 g. Circle b) 65 g."
+  ],
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
+  "say": [
+   "It is halfway.",
+   "Halfway between 60 and 70 is 65.",
+   "The mass is 65 g."
+  ],
+  "answer": "b) 65 g"
  }
 }

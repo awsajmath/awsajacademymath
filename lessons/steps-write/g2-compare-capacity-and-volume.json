@@ -166,20 +166,21 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-0": {
-  "goal": "We find: how much water is in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 200 and 300 on the jug.",
-   "Each small mark is 50 mL.",
-   "The water line is halfway between 200 and 300.",
-   "So the jug has 250 mL."
+   "Find 2 labeled marks: 200 mL and 300 mL. There are 2 small steps between them.",
+   "2 steps make 100 mL. Count in 50s: 50, 100. Each step is 50 mL.",
+   "Start at 200 mL. Count on 1 step of 50 mL.",
+   "So 200 + 50 = 250. The volume is 250 mL."
   ],
-  "why": "Halfway between 200 and 300 is 250.",
+  "why": "The 2 equal steps share 100 mL. We count on from the last label.",
   "say": [
-   "The water is halfway",
-   "between 200 and 300."
+   "Each step is 50 mL.",
+   "I start at 200.",
+   "I count on 1 step.",
+   "The volume is 250 mL."
   ],
-  "answer": "The jug has 250 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "250 mL"
  },
  "wedo-2": {
   "goal": "We decide: is Tamim right that 500 mL is more than 1 L?",
@@ -197,19 +198,19 @@
   "answer": "False. 1 L = 1,000 mL, so 1 L is more."
  },
  "youdo-0": {
-  "goal": "We find: how much water is in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find the water line.",
-   "Read the number at the water line.",
-   "So the jug has 400 mL."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 400 mL."
   ],
-  "why": "We read the number at the water line.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "I read the number",
-   "at the water line."
+   "The water is on a label.",
+   "I read the label.",
+   "The volume is 400 mL."
   ],
-  "answer": "The jug has 400 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "400 mL"
  },
  "youdo-6": {
   "goal": "We find: <, > or = for half a liter and 600 mL.",
@@ -304,19 +305,19 @@
   "answer": "5 × 3 = 15."
  },
  "pre-2": {
-  "goal": "We find: how many milliliters are in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Each long mark is 100 mL.",
-   "The top of the water is right on a labeled mark. Read the label.",
-   "So the jug has 300 mL."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 300 mL."
   ],
-  "why": "The top of the water is on the 300 mL mark, so we read 300.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "I read the water line.",
-   "The jug has 300 mL."
+   "The water is on a label.",
+   "I read the label.",
+   "The volume is 300 mL."
   ],
-  "answer": "300 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "300 mL"
  },
  "warm-1": {
   "goal": "We find: 56 + 32 = .",

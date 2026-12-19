@@ -48,91 +48,86 @@
  "exit-0": {
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
-   "Find 2 labeled marks: −6 °C and −4 °C.",
-   "From −6 °C to −4 °C there are 2 small steps.",
-   "2 ÷ 2 = 1, so each step is 1 °C.",
-   "Start at −6 °C. Count on: −6, −5. That is 1 step.",
-   "So the temperature is −5 °C."
+   "Find 2 labeled marks: −2 °C and 0. There are 2 small steps between them.",
+   "2 steps make 2 °C. Each step is 1 °C.",
+   "Start at 0. Count back 5 steps of 1 °C.",
+   "So −1, −2, −3, −4, −5. The temperature is −5 °C."
   ],
-  "why": "The 2 equal steps share 2 °C, so each step is 1 °C.",
-  "say": [
-   "Each step is 1 °C.",
-   "I start at −6.",
-   "1 step more: −5.",
-   "The temperature is −5 °C."
-  ],
-  "answer": "−5 °C",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
- "ido-0": {
-  "goal": "We find: the temperature. Count down from 0.",
-  "steps": [
-   "Find 2 labeled marks: −2 °C and 0.",
-   "From −2 °C to 0 there are 2 small steps.",
-   "2 ÷ 2 = 1, so each step is 1 °C.",
-   "Start at 0. Count back: 0, −1, −2, −3. That is 3 steps.",
-   "So the temperature is −3 °C."
-  ],
-  "why": "The 2 equal steps share 2 °C, so each step is 1 °C.",
+  "why": "Below 0, we count back from 0 in equal steps.",
   "say": [
    "Each step is 1 °C.",
    "I start at 0.",
-   "−1, −2, −3.",
+   "I count back 5 steps.",
+   "The temperature is −5 °C."
+  ],
+  "answer": "−5 °C",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+ },
+ "ido-0": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find 2 labeled marks: −2 °C and 0. There are 2 small steps between them.",
+   "2 steps make 2 °C. Each step is 1 °C.",
+   "Start at 0. Count back 3 steps of 1 °C.",
+   "So −1, −2, −3. The temperature is −3 °C."
+  ],
+  "why": "Below 0, we count back from 0 in equal steps.",
+  "say": [
+   "Each step is 1 °C.",
+   "I start at 0.",
+   "I count back 3 steps.",
    "The temperature is −3 °C."
   ],
-  "answer": "−3 °C",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "−3 °C"
  },
  "pre-1": {
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
    "Find the end of the red bar.",
-   "It is right on a labeled mark. Read the label: 6.",
-   "So the temperature is 6 °C."
+   "The end of the red bar is right on a labeled mark.",
+   "So read the label. The temperature is 6 °C."
   ],
   "why": "When the end of the red bar is on a label, the label is the reading.",
   "say": [
-   "I read the red bar.",
-   "It is on 6.",
+   "The bar ends on a label.",
+   "I read the label.",
    "The temperature is 6 °C."
   ],
-  "answer": "6 °C",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "6 °C"
  },
  "wedo-0": {
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
-   "Find 2 labeled marks: −8 °C and −6 °C.",
-   "From −8 °C to −6 °C there are 2 small steps.",
-   "2 ÷ 2 = 1, so each step is 1 °C.",
-   "Start at −8 °C. Count on: −8, −7. That is 1 step.",
-   "So the temperature is −7 °C."
+   "Find 2 labeled marks: −2 °C and 0. There are 2 small steps between them.",
+   "2 steps make 2 °C. Each step is 1 °C.",
+   "Start at 0. Count back 7 steps of 1 °C.",
+   "So −1, −2, −3, −4, −5, −6, −7. The temperature is −7 °C."
   ],
-  "why": "The 2 equal steps share 2 °C, so each step is 1 °C.",
+  "why": "Below 0, we count back from 0 in equal steps.",
   "say": [
    "Each step is 1 °C.",
-   "I start at −8.",
-   "1 step more: −7.",
+   "I start at 0.",
+   "I count back 7 steps.",
    "The temperature is −7 °C."
   ],
-  "answer": "−7 °C",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "−7 °C"
  },
  "youdo-0": {
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
-   "Find the end of the red bar.",
-   "It is right on a labeled mark. Read the label: −4.",
-   "So the temperature is −4 °C."
+   "Find 2 labeled marks: −2 °C and 0. There are 2 small steps between them.",
+   "2 steps make 2 °C. Each step is 1 °C.",
+   "Start at 0. Count back 4 steps of 1 °C.",
+   "So −1, −2, −3, −4. The temperature is −4 °C."
   ],
-  "why": "When the end of the red bar is on a label, the label is the reading.",
+  "why": "Below 0, we count back from 0 in equal steps.",
   "say": [
-   "I read the red bar.",
-   "It is on −4.",
+   "Each step is 1 °C.",
+   "I start at 0.",
+   "I count back 4 steps.",
    "The temperature is −4 °C."
   ],
-  "answer": "−4 °C",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "−4 °C"
  },
  "warm-2": {
   "goal": "We find: 500 − 125 = .",

@@ -76,206 +76,204 @@
  "exit-0": {
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
-   "From 500 mL to 1 L there are 2 small steps.",
-   "From 500 mL to 1 L is 500 mL.",
-   "500 ÷ 2 = 250, so 1 interval is 250 mL.",
-   "Start at 500 mL. Count on 1 step: 500, 750.",
-   "So each interval is 250 mL. The volume is 750 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 4 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. Share 1,000 mL into 4 equal steps.",
+   "Start at 500 mL. Count on 1 step.",
+   "So 1 interval is 250 mL. 500 + 250 = 750. The volume is 750 mL."
   ],
-  "why": "1 L is 1,000 mL, and each equal interval is 250 mL.",
+  "why": "The 4 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
-   "Each interval is 250 mL.",
-   "500, 750.",
+   "1 interval is 250 mL.",
+   "I start at 500 mL.",
+   "I count on 1 step.",
    "The volume is 750 mL."
   ],
   "answer": "Each interval is 250 mL. The volume is 750 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
  },
  "exit-1": {
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
-   "From 1 L to 2 L is 1,000 mL. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so each step is 200 mL.",
-   "Start at 1 L, the last label below the water.",
-   "Count on 1 step: 200.",
-   "So the volume is 1 L 200 mL."
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 1 step of 200 mL.",
+   "So 1 step of 200 mL makes 200 mL past 1 L. The volume is 1 L 200 mL."
   ],
-  "why": "1 L is 1,000 mL, so 5 equal steps are 200 mL each.",
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
    "Each step is 200 mL.",
-   "I count on from 1 L.",
-   "1 L 200 mL."
+   "I start at 1 L.",
+   "I count on 1 step.",
+   "The volume is 1 L 200 mL."
   ],
-  "answer": "The volume is 1 L 200 mL."
+  "answer": "1 L 200 mL"
  },
  "ido-2": {
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
-   "From 1 L to 2 L is 1,000 mL. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so each step is 200 mL.",
-   "Start at 1 L, the last label below the water.",
-   "Count on 2 steps: 200, 400.",
-   "So the volume is 1 L 400 mL."
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 2 steps of 200 mL.",
+   "So 2 steps of 200 mL make 400 mL past 1 L. The volume is 1 L 400 mL."
   ],
-  "why": "1 L is 1,000 mL, so 5 equal steps are 200 mL each.",
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
    "Each step is 200 mL.",
-   "I count on from 1 L.",
-   "1 L 400 mL."
+   "I start at 1 L.",
+   "I count on 2 steps.",
+   "The volume is 1 L 400 mL."
   ],
-  "answer": "The volume is 1 L 400 mL."
+  "answer": "1 L 400 mL"
  },
  "wedo-1": {
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
-   "From 1 L to 2 L is 1,000 mL. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so each step is 200 mL.",
-   "Start at 1 L, the last label below the water.",
-   "Count on 3 steps: 200, 400, 600.",
-   "So the volume is 1 L 600 mL."
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 3 steps of 200 mL.",
+   "So 3 steps of 200 mL make 600 mL past 1 L. The volume is 1 L 600 mL."
   ],
-  "why": "1 L is 1,000 mL, so 5 equal steps are 200 mL each.",
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
    "Each step is 200 mL.",
-   "I count on from 1 L.",
-   "1 L 600 mL."
+   "I start at 1 L.",
+   "I count on 3 steps.",
+   "The volume is 1 L 600 mL."
   ],
-  "answer": "The volume is 1 L 600 mL."
+  "answer": "1 L 600 mL"
  },
  "youdo-4": {
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
-   "From 1 L to 2 L is 1,000 mL. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so each step is 200 mL.",
-   "Start at 1 L, the last label below the water.",
-   "Count on 4 steps: 200, 400, 600, 800.",
-   "So the volume is 1 L 800 mL."
+   "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
+   "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.",
+   "Start at 1 L. Count on 4 steps of 200 mL.",
+   "So 4 steps of 200 mL make 800 mL past 1 L. The volume is 1 L 800 mL."
   ],
-  "why": "1 L is 1,000 mL, so 5 equal steps are 200 mL each.",
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
    "Each step is 200 mL.",
-   "I count on from 1 L.",
-   "1 L 800 mL."
+   "I start at 1 L.",
+   "I count on 4 steps.",
+   "The volume is 1 L 800 mL."
   ],
-  "answer": "The volume is 1 L 800 mL."
+  "answer": "1 L 800 mL"
  },
  "ido-0": {
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
-   "From 0 to 1 L is 1,000 mL. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so 1 interval is 200 mL.",
-   "Start at 0, the bottom of the jug.",
-   "Count on: 200, 400, 600, 800.",
-   "So each interval is 200 mL. The volume is 800 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 5 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. Share 1,000 mL into 5 equal steps.",
+   "Start at 0, the bottom of the jug. Count on 4 steps.",
+   "So 1 interval is 200 mL. 200, 400, 600, 800. The volume is 800 mL."
   ],
-  "why": "1 L is 1,000 mL, so 5 equal intervals are 200 mL each.",
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
-   "5 intervals share 1,000 mL.",
-   "Each interval is 200 mL.",
+   "1 interval is 200 mL.",
+   "I start at 0.",
+   "I count on 4 steps.",
    "The volume is 800 mL."
   ],
   "answer": "Each interval is 200 mL. The volume is 800 mL."
  },
  "ido-1": {
-  "goal": "We find: the volume in mL.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "From 500 mL to 1 L is 500 mL. There are 2 small steps.",
-   "500 ÷ 2 = 250, so each step is 250 mL.",
-   "Start at 500 mL, the last label below the water.",
-   "Count on 1 step: 500, 750.",
-   "So the volume is 750 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 4 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. 1,000 ÷ 4 = 250. Each step is 250 mL.",
+   "Start at 500 mL. Count on 1 step of 250 mL.",
+   "So 500 + 250 = 750. The volume is 750 mL."
   ],
-  "why": "1 L is 1,000 mL, and each equal step is 250 mL.",
+  "why": "The 4 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
    "Each step is 250 mL.",
-   "500, 750.",
+   "I start at 500 mL.",
+   "I count on 1 step.",
    "The volume is 750 mL."
   ],
-  "answer": "The volume is 750 mL."
+  "answer": "750 mL"
  },
  "wedo-0": {
-  "goal": "We find: the volume in mL.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "From 0 to 500 mL there are 5 small steps.",
-   "500 ÷ 5 = 100, so each step is 100 mL.",
-   "Start at 0, the bottom of the jug.",
-   "Count on: 100, 200, 300, 400.",
-   "So the volume is 400 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 10 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. 1,000 ÷ 10 = 100. Each step is 100 mL.",
+   "Start at 0, the bottom of the jug. Count on 4 steps of 100 mL.",
+   "So 100, 200, 300, 400. The volume is 400 mL."
   ],
-  "why": "The 5 steps are all the same size, so each one is 100 mL.",
+  "why": "The 10 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
    "Each step is 100 mL.",
-   "100, 200, 300, 400.",
+   "I start at 0.",
+   "I count on 4 steps.",
    "The volume is 400 mL."
   ],
-  "answer": "The volume is 400 mL."
+  "answer": "400 mL"
  },
  "youdo-0": {
-  "goal": "We find: the volume in mL.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "From 0 to 500 mL there are 5 small steps.",
-   "500 ÷ 5 = 100, so each step is 100 mL.",
-   "Start at 0, the bottom of the jug.",
-   "Count on: 100, 200, 300.",
-   "So the volume is 300 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 500 mL. There are 5 small steps between them.",
+   "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.",
+   "Start at 0, the bottom of the jug. Count on 3 steps of 100 mL.",
+   "So 100, 200, 300. The volume is 300 mL."
   ],
-  "why": "The 5 steps are all the same size, so each one is 100 mL.",
+  "why": "The 5 equal steps share 500 mL. We count on from the last label.",
   "say": [
    "Each step is 100 mL.",
-   "100, 200, 300.",
+   "I start at 0.",
+   "I count on 3 steps.",
    "The volume is 300 mL."
   ],
-  "answer": "The volume is 300 mL."
+  "answer": "300 mL"
  },
  "youdo-1": {
-  "goal": "We find: the volume in mL.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "From 0 to 1 L is 1,000 mL. There are 5 small steps.",
-   "1,000 ÷ 5 = 200, so each step is 200 mL.",
-   "Start at 0, the bottom of the jug.",
-   "Count on: 200, 400, 600.",
-   "So the volume is 600 mL."
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 5 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. 1,000 ÷ 5 = 200. Each step is 200 mL.",
+   "Start at 0, the bottom of the jug. Count on 3 steps of 200 mL.",
+   "So 200, 400, 600. The volume is 600 mL."
   ],
-  "why": "1 L is 1,000 mL, so 5 equal steps are 200 mL each.",
+  "why": "The 5 equal steps share 1,000 mL. We count on from the last label.",
   "say": [
-   "5 steps share 1,000 mL.",
-   "200, 400, 600.",
+   "Each step is 200 mL.",
+   "I start at 0.",
+   "I count on 3 steps.",
    "The volume is 600 mL."
   ],
-  "answer": "The volume is 600 mL."
+  "answer": "600 mL"
  },
  "youdo-3": {
-  "goal": "We find: the volume in mL.",
+  "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
    "The top of the water is right on a labeled mark.",
-   "Read the label: 500 mL.",
-   "So the volume is 500 mL."
+   "So read the label. The volume is 500 mL."
   ],
-  "why": "The water is on a labeled mark, so the label is the reading.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "Each interval is 250 mL.",
-   "250, 500.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 500 mL."
   ],
-  "answer": "The volume is 500 mL."
+  "answer": "500 mL"
  },
  "youdo-6": {
-  "goal": "We find: the volume in mL.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "The labels are 200 mL and 400 mL. Each step is 200 mL.",
-   "The water is halfway between 200 mL and 400 mL.",
-   "Half a step is 100 mL.",
-   "200 + 100 = 300.",
-   "So the volume is 300 mL."
+   "Find the top of the water.",
+   "It is halfway between 200 mL and 400 mL.",
+   "From 200 mL to 400 mL is 200 mL. Find half of 200 mL.",
+   "So half of 200 mL is 100 mL. 200 + 100 = 300. The volume is 300 mL."
   ],
-  "why": "Halfway is half of 1 step, and half of 200 mL is 100 mL.",
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
   "say": [
-   "Each step is 200 mL.",
-   "Halfway is 100 more.",
+   "It is halfway.",
+   "Halfway between 200 and 400 is 300.",
    "The volume is 300 mL."
   ],
-  "answer": "The volume is 300 mL (halfway between 200 mL and 400 mL)."
+  "answer": "300 mL (halfway between 200 and 400)"
  },
  "warm-2": {
   "goal": "We find: 64 + 29 = .",
@@ -293,5 +291,19 @@
    "64 + 29 = 93."
   ],
   "answer": "64 + 29 = 93."
+ },
+ "youdo-2": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 0 at the bottom of the jug and the first labeled mark, 1 L. There are 4 small steps between them.",
+   "From 0 to 1 L is 1,000 mL. The 4 steps are all the same size.",
+   "So 1,000 ÷ 4 = 250. Each interval is worth 250 mL."
+  ],
+  "why": "The 4 equal steps share the jump from 0 to 1 L.",
+  "say": [
+   "I count the steps, not the marks.",
+   "1,000 ÷ 4 = 250."
+  ],
+  "answer": "Each interval is 250 mL."
  }
 }

@@ -47,179 +47,165 @@
  "exit-0": {
   "goal": "We find: what 1 interval is worth, then the mass.",
   "steps": [
-   "Find 2 labeled marks: 0 and 50 g.",
-   "From 0 to 50 g there are 5 small steps.",
-   "50 ÷ 5 = 10, so each step is 10 g.",
-   "Start at 0. Count on: 0, 10, 20, 30, 40. That is 4 steps.",
-   "So 1 interval = 10 g. The mass is 40 g."
+   "Find 2 labeled marks: 0 and 50 g. There are 5 small steps between them.",
+   "Share 50 g into 5 equal steps.",
+   "Start at 0. Count on 4 steps.",
+   "So 1 interval is 10 g. 10, 20, 30, 40. The mass is 40 g."
   ],
-  "why": "The 5 equal steps share 50 g, so each step is 10 g.",
+  "why": "The 5 equal steps share 50 g. We count on from the last label.",
   "say": [
-   "5 steps share 50 g.",
-   "50 ÷ 5 = 10.",
    "1 interval is 10 g.",
+   "I start at 0.",
+   "I count on 4 steps.",
    "The mass is 40 g."
   ],
   "answer": "1 interval = 10 g. The mass is 40 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
  },
  "exit-1": {
-  "goal": "We find: the mass when the arrow is halfway between 600 g and 700 g.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 600 g and 700 g.",
-   "From 600 g to 700 g there are 2 small steps.",
-   "100 ÷ 2 = 50, so each step is 50 g.",
-   "Start at 600 g. Count on: 600, 650. That is 1 step.",
-   "So the mass is 650 g."
+   "Find 2 labeled marks: 600 g and 700 g. There are 2 small steps between them.",
+   "2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.",
+   "Start at 600 g. Count on 1 step of 50 g.",
+   "So 600 + 50 = 650. The mass is 650 g."
   ],
-  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "why": "The 2 equal steps share 100 g. We count on from the last label.",
   "say": [
    "Each step is 50 g.",
    "I start at 600.",
-   "1 step more: 650.",
+   "I count on 1 step.",
    "The mass is 650 g."
   ],
   "answer": "650 g"
  },
  "ido-0": {
-  "goal": "We find: the mass of the melon.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
    "Find the pointer.",
-   "It is right on a labeled mark. Read the label: 300.",
-   "So the melon is 300 g."
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 300 g."
   ],
   "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "I count in 100s.",
-   "It is on 300.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 300 g."
   ],
-  "answer": "300 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "300 g"
  },
  "ido-1": {
-  "goal": "We find: the mass of the apples.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 600 g and 700 g.",
-   "From 600 g to 700 g there are 2 small steps.",
-   "100 ÷ 2 = 50, so each step is 50 g.",
-   "Start at 600 g. Count on: 600, 650. That is 1 step.",
-   "So the apples are 650 g."
+   "Find 2 labeled marks: 600 g and 700 g. There are 2 small steps between them.",
+   "2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.",
+   "Start at 600 g. Count on 1 step of 50 g.",
+   "So 600 + 50 = 650. The mass is 650 g."
   ],
-  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "why": "The 2 equal steps share 100 g. We count on from the last label.",
   "say": [
    "Each step is 50 g.",
    "I start at 600.",
-   "1 step more: 650.",
+   "I count on 1 step.",
    "The mass is 650 g."
   ],
-  "answer": "650 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "650 g"
  },
  "warm-1": {
-  "goal": "We find: how many milliliters are in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
-   "It is right on a labeled mark. Read the label: 300.",
-   "So the jug has 300 mL."
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 300 mL."
   ],
   "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "I read the top of the water.",
-   "It is on 300.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 300 mL."
   ],
-  "answer": "300 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "300 mL"
  },
  "wedo-0": {
-  "goal": "We find: the mass of the rice.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
    "Find the pointer.",
-   "It is right on a labeled mark. Read the label: 800.",
-   "So the rice is 800 g."
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 800 g."
   ],
   "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "I count in 100s.",
-   "It is on 800.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 800 g."
   ],
-  "answer": "800 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "800 g"
  },
  "wedo-1": {
-  "goal": "We find: the mass of the book.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 150 g and 200 g.",
-   "From 150 g to 200 g there are 5 small steps.",
-   "50 ÷ 5 = 10, so each step is 10 g.",
-   "Start at 150 g. Count on: 150, 160, 170. That is 2 steps.",
-   "So the book is 170 g."
+   "Find 2 labeled marks: 150 g and 200 g. There are 5 small steps between them.",
+   "5 steps make 50 g. Count in 10s: 10, 20, 30, 40, 50. Each step is 10 g.",
+   "Start at 150 g. Count on 2 steps of 10 g.",
+   "So 160, 170. The mass is 170 g."
   ],
-  "why": "The 5 equal steps share 50 g, so each step is 10 g.",
+  "why": "The 5 equal steps share 50 g. We count on from the last label.",
   "say": [
    "Each step is 10 g.",
    "I start at 150.",
-   "160, 170.",
+   "I count on 2 steps.",
    "The mass is 170 g."
   ],
-  "answer": "170 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "170 g"
  },
  "youdo-0": {
-  "goal": "We find: the mass of the can.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
    "Find the pointer.",
-   "It is right on a labeled mark. Read the label: 200.",
-   "So the can is 200 g."
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 200 g."
   ],
   "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "I count in 100s.",
-   "It is on 200.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 200 g."
   ],
-  "answer": "200 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "200 g"
  },
  "youdo-1": {
-  "goal": "We find: the mass of the bag.",
+  "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 2 labeled marks: 400 g and 500 g.",
-   "From 400 g to 500 g there are 2 small steps.",
-   "100 ÷ 2 = 50, so each step is 50 g.",
-   "Start at 400 g. Count on: 400, 450. That is 1 step.",
-   "So the bag is 450 g."
+   "Find 2 labeled marks: 400 g and 500 g. There are 2 small steps between them.",
+   "2 steps make 100 g. Count in 50s: 50, 100. Each step is 50 g.",
+   "Start at 400 g. Count on 1 step of 50 g.",
+   "So 400 + 50 = 450. The mass is 450 g."
   ],
-  "why": "The 2 equal steps share 100 g, so each step is 50 g.",
+  "why": "The 2 equal steps share 100 g. We count on from the last label.",
   "say": [
    "Each step is 50 g.",
    "I start at 400.",
-   "1 step more: 450.",
+   "I count on 1 step.",
    "The mass is 450 g."
   ],
-  "answer": "450 g",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "450 g"
  },
  "youdo-2": {
-  "goal": "We find: what 1 interval is worth, then the mass of the eraser.",
+  "goal": "We find: what 1 interval is worth, then the mass.",
   "steps": [
-   "Find 2 labeled marks: 50 g and 100 g.",
-   "From 50 g to 100 g there are 5 small steps.",
-   "50 ÷ 5 = 10, so each step is 10 g.",
-   "Start at 50 g. Count on: 50, 60. That is 1 step.",
-   "So 1 interval = 10 g. The eraser is 60 g."
+   "Find 2 labeled marks: 0 and 50 g. There are 5 small steps between them.",
+   "Share 50 g into 5 equal steps.",
+   "Start at 50 g. Count on 1 step.",
+   "So 1 interval is 10 g. 50 + 10 = 60. The mass is 60 g."
   ],
-  "why": "The 5 equal steps share 50 g, so each step is 10 g.",
+  "why": "The 5 equal steps share 50 g. We count on from the last label.",
   "say": [
-   "5 steps share 50 g.",
    "1 interval is 10 g.",
-   "I start at 50. Then 60.",
+   "I start at 50.",
+   "I count on 1 step.",
    "The mass is 60 g."
   ],
-  "answer": "1 interval = 10 g. The mass is 60 g.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1 interval = 10 g. The mass is 60 g."
  },
  "youdo-4": {
   "goal": "We find: how many grams of dates are left.",
@@ -255,5 +241,22 @@
    "390 − 90 = 300 g."
   ],
   "answer": "250 + 140 = 390 g; 390 − 90 = 300 g. 300 g is left."
+ },
+ "pre-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 10 small steps between them.",
+   "10 steps make 100. Count in 10s up to 100. Each step is 10.",
+   "Start at 0. Count on 6 steps of 10.",
+   "So 10, 20, 30, 40, 50, 60. The arrow points to 60."
+  ],
+  "why": "The 10 equal steps share 100. We count on from the last label.",
+  "say": [
+   "Each step is 10.",
+   "I start at 0.",
+   "I count on 6 steps.",
+   "The arrow points to 60."
+  ],
+  "answer": "60"
  }
 }

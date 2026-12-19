@@ -238,18 +238,17 @@
  "wedo-0": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 0 on the scale.",
-   "Each long mark is 100 g.",
-   "Count the long marks to the pointer: 100, 200, 300, 400.",
-   "So the mass is 400 g."
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 400 g."
   ],
-  "why": "Each long mark is 100 g. The pointer is at the 4th long mark.",
+  "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "Each long mark is 100 g.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 400 g."
   ],
-  "answer": "The mass is 400 g.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "400 g"
  },
  "wedo-3": {
   "goal": "We decide: is Luay right that 900 g is heavier than 1 kg?",
@@ -269,18 +268,17 @@
  "youdo-2": {
   "goal": "We find: the mass on the scale.",
   "steps": [
-   "Find 0 on the scale.",
-   "Each long mark is 100 g.",
-   "Count the long marks to the pointer: 100, 200 ... 600.",
-   "So the mass is 600 g."
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 600 g."
   ],
-  "why": "Each long mark is 100 g. The pointer is at the 6th long mark.",
+  "why": "When the pointer is on a label, the label is the reading.",
   "say": [
-   "Each long mark is 100 g.",
+   "The pointer is on a label.",
+   "I read the label.",
    "The mass is 600 g."
   ],
-  "answer": "The mass is 600 g.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "600 g"
  },
  "youdo-7": {
   "goal": "We find: the words that show why Eman is wrong.",

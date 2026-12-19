@@ -64,204 +64,184 @@
   "answer": "5 tens and 2 ones is 52."
  },
  "exit-0": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
-   "It is right on a labeled mark. Read the label: 20.",
-   "So the volume is 20 mL."
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 20 mL."
   ],
   "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "The lines go up in 10s.",
-   "It is on 20.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 20 mL."
   ],
   "answer": "20 mL",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
  },
  "ido-0": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
-   "It is right on a labeled mark. Read the label: 80.",
-   "So the volume is 80 mL."
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 80 mL."
   ],
   "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "The lines go up in 10s.",
-   "It is on 80.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 80 mL."
   ],
-  "answer": "80 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "80 mL"
  },
  "wedo-0": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
-   "It is right on a labeled mark. Read the label: 60.",
-   "So the volume is 60 mL."
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 60 mL."
   ],
   "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "The lines go up in 10s.",
-   "It is on 60.",
+   "The water is on a label.",
+   "I read the label.",
    "The volume is 60 mL."
   ],
-  "answer": "60 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "60 mL"
  },
  "exit-1": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 80 mL and 100 mL.",
-   "From 80 mL to 100 mL there are 4 small steps.",
-   "20 ÷ 4 = 5, so each step is 5 mL.",
-   "Start at 80 mL. Count on: 80, 85. That is 1 step.",
-   "So the volume is 85 mL."
+   "Find 2 labeled marks: 80 mL and 100 mL. There are 4 small steps between them.",
+   "4 steps make 20 mL. Count in 5s: 5, 10, 15, 20. Each step is 5 mL.",
+   "Start at 80 mL. Count on 1 step of 5 mL.",
+   "So 80 + 5 = 85. The volume is 85 mL."
   ],
-  "why": "The 4 equal steps share 20 mL, so each step is 5 mL.",
+  "why": "The 4 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 5 mL.",
    "I start at 80.",
-   "1 step more: 85.",
+   "I count on 1 step.",
    "The volume is 85 mL."
   ],
-  "answer": "85 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "85 mL"
  },
  "ido-1": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 40 mL and 60 mL.",
-   "From 40 mL to 60 mL there are 4 small steps.",
-   "20 ÷ 4 = 5, so each step is 5 mL.",
-   "Start at 40 mL. Count on: 40, 45. That is 1 step.",
-   "So the volume is 45 mL."
+   "Find 2 labeled marks: 40 mL and 60 mL. There are 4 small steps between them.",
+   "4 steps make 20 mL. Count in 5s: 5, 10, 15, 20. Each step is 5 mL.",
+   "Start at 40 mL. Count on 1 step of 5 mL.",
+   "So 40 + 5 = 45. The volume is 45 mL."
   ],
-  "why": "The 4 equal steps share 20 mL, so each step is 5 mL.",
+  "why": "The 4 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 5 mL.",
    "I start at 40.",
-   "1 step more: 45.",
+   "I count on 1 step.",
    "The volume is 45 mL."
   ],
-  "answer": "45 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "45 mL"
  },
  "ido-2": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 20 mL and 40 mL.",
-   "From 20 mL to 40 mL there are 4 small steps.",
-   "20 ÷ 4 = 5, so each step is 5 mL.",
-   "Start at 20 mL. Count on: 20, 25, 30, 35. That is 3 steps.",
-   "So the volume is 35 mL."
+   "Find 2 labeled marks: 20 mL and 40 mL. There are 4 small steps between them.",
+   "4 steps make 20 mL. Count in 5s: 5, 10, 15, 20. Each step is 5 mL.",
+   "Start at 20 mL. Count on 3 steps of 5 mL.",
+   "So 25, 30, 35. The volume is 35 mL."
   ],
-  "why": "The 4 equal steps share 20 mL, so each step is 5 mL.",
+  "why": "The 4 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 5 mL.",
    "I start at 20.",
-   "25, 30, 35.",
+   "I count on 3 steps.",
    "The volume is 35 mL."
   ],
-  "answer": "35 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "35 mL"
  },
  "wedo-1": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 20 mL and 40 mL.",
-   "From 20 mL to 40 mL there are 4 small steps.",
-   "20 ÷ 4 = 5, so each step is 5 mL.",
-   "Start at 20 mL. Count on: 20, 25. That is 1 step.",
-   "So the volume is 25 mL."
+   "Find 2 labeled marks: 20 mL and 40 mL. There are 4 small steps between them.",
+   "4 steps make 20 mL. Count in 5s: 5, 10, 15, 20. Each step is 5 mL.",
+   "Start at 20 mL. Count on 1 step of 5 mL.",
+   "So 20 + 5 = 25. The volume is 25 mL."
   ],
-  "why": "The 4 equal steps share 20 mL, so each step is 5 mL.",
+  "why": "The 4 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 5 mL.",
    "I start at 20.",
-   "1 step more: 25.",
+   "I count on 1 step.",
    "The volume is 25 mL."
   ],
-  "answer": "25 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "25 mL"
  },
  "youdo-0": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 20 mL and 40 mL.",
-   "From 20 mL to 40 mL there are 2 small steps.",
-   "20 ÷ 2 = 10, so each step is 10 mL.",
-   "Start at 20 mL. Count on: 20, 30. That is 1 step.",
-   "So the volume is 30 mL."
+   "Find 2 labeled marks: 20 mL and 40 mL. There are 2 small steps between them.",
+   "2 steps make 20 mL. Count in 10s: 10, 20. Each step is 10 mL.",
+   "Start at 20 mL. Count on 1 step of 10 mL.",
+   "So 20 + 10 = 30. The volume is 30 mL."
   ],
-  "why": "The 2 equal steps share 20 mL, so each step is 10 mL.",
+  "why": "The 2 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 10 mL.",
    "I start at 20.",
-   "1 step more: 30.",
+   "I count on 1 step.",
    "The volume is 30 mL."
   ],
-  "answer": "30 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "30 mL"
  },
  "youdo-1": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 80 mL and 100 mL.",
-   "From 80 mL to 100 mL there are 2 small steps.",
-   "20 ÷ 2 = 10, so each step is 10 mL.",
-   "Start at 80 mL. Count on: 80, 90. That is 1 step.",
-   "So the volume is 90 mL."
+   "Find 2 labeled marks: 80 mL and 100 mL. There are 2 small steps between them.",
+   "2 steps make 20 mL. Count in 10s: 10, 20. Each step is 10 mL.",
+   "Start at 80 mL. Count on 1 step of 10 mL.",
+   "So 80 + 10 = 90. The volume is 90 mL."
   ],
-  "why": "The 2 equal steps share 20 mL, so each step is 10 mL.",
+  "why": "The 2 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 10 mL.",
    "I start at 80.",
-   "1 step more: 90.",
+   "I count on 1 step.",
    "The volume is 90 mL."
   ],
-  "answer": "90 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "90 mL"
  },
  "youdo-3": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 60 mL and 80 mL.",
-   "From 60 mL to 80 mL there are 2 small steps.",
-   "20 ÷ 2 = 10, so each step is 10 mL.",
-   "Start at 60 mL, the labeled mark just before the top of the water.",
-   "Halfway to the next mark: add half a step. 60 + 5 = 65.",
-   "So the volume is 65 mL."
+   "Find 2 labeled marks: 60 mL and 80 mL. There are 2 small steps between them.",
+   "2 steps make 20 mL. Count in 10s: 10, 20. Each step is 10 mL.",
+   "The top of the water is halfway between 60 mL and the next mark.",
+   "So half of 10 mL is 5 mL. 60 + 5 = 65. The volume is 65 mL."
   ],
-  "why": "The 2 equal steps share 20 mL, so each step is 10 mL.",
+  "why": "Halfway to the next mark is half of one step.",
   "say": [
    "Each step is 10 mL.",
-   "I start at 60.",
    "Then add half a step.",
    "The volume is 65 mL."
   ],
-  "answer": "65 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "65 mL"
  },
  "youdo-4": {
-  "goal": "We find: the volume of water in the jug.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "Find 2 labeled marks: 0 and 20 mL.",
-   "From 0 to 20 mL there are 4 small steps.",
-   "20 ÷ 4 = 5, so each step is 5 mL.",
-   "Start at 0. Count on: 0, 5, 10, 15. That is 3 steps.",
-   "So the volume is 15 mL."
+   "Find 2 labeled marks: 0 and 20 mL. There are 4 small steps between them.",
+   "4 steps make 20 mL. Count in 5s up to 20. Each step is 5 mL.",
+   "Start at 0. Count on 3 steps of 5 mL.",
+   "So 5, 10, 15. The volume is 15 mL."
   ],
-  "why": "The 4 equal steps share 20 mL, so each step is 5 mL.",
+  "why": "The 4 equal steps share 20 mL. We count on from the last label.",
   "say": [
    "Each step is 5 mL.",
    "I start at 0.",
-   "5, 10, 15.",
+   "I count on 3 steps.",
    "The volume is 15 mL."
   ],
-  "answer": "15 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "15 mL"
  }
 }

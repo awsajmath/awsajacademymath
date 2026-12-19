@@ -141,36 +141,34 @@
   "answer": "30 ÷ 2 = 15."
  },
  "pre-0": {
-  "goal": "We find: how much water is in the beaker.",
+  "goal": "We find: the volume of water.",
   "steps": [
-   "The labeled marks go up in 10s: 10, 20, 30, 40.",
-   "The top of the water is right on a labeled mark. Read the label.",
-   "So there is 40 mL of water in the beaker."
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 40 mL."
   ],
-  "why": "The top of the water is on the 40 mL mark, so we read 40.",
+  "why": "When the top of the water is on a label, the label is the reading.",
   "say": [
-   "Each line is 10 mL.",
-   "10, 20, 30, 40.",
-   "There is 40 mL."
+   "The water is on a label.",
+   "I read the label.",
+   "The volume is 40 mL."
   ],
-  "answer": "40 mL",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "40 mL"
  },
  "warm-1": {
   "goal": "We find: the temperature on the thermometer.",
   "steps": [
-   "Each labeled line is 10 degrees more: 10, 20, 30.",
-   "The end of the red bar is right on a labeled mark. Read the label.",
-   "So the thermometer shows 30 °C."
+   "Find the end of the red bar.",
+   "The end of the red bar is right on a labeled mark.",
+   "So read the label. The temperature is 30 °C."
   ],
-  "why": "The red bar stops on the 30 mark, so the temperature is 30 °C.",
+  "why": "When the end of the red bar is on a label, the label is the reading.",
   "say": [
-   "Each line is 10 degrees.",
-   "10, 20, 30.",
-   "It is 30 °C."
+   "The bar ends on a label.",
+   "I read the label.",
+   "The temperature is 30 °C."
   ],
-  "answer": "30 °C",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "30 °C"
  },
  "exit-0": {
   "goal": "We find: the total and the difference of 50 mL and 35 mL.",
