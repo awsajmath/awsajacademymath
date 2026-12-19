@@ -24,7 +24,7 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .si h2{flex-basis:100%;margin:0 0 2px;font-size:18px;color:#1F4E8C}.si p{flex-basis:100%;margin:0 0 4px;color:#555;font-size:14px}
 .si label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
 .si select,.si input{font-size:17px;padding:8px 10px;border:1.5px solid #999;border-radius:8px;min-height:44px;box-sizing:border-box}
-.si input{width:110px;letter-spacing:4px}.si button{min-height:44px;padding:0 20px;border-radius:8px;border:0;background:#1F4E8C;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.si input{width:110px;letter-spacing:4px}.si #siWho{width:170px;letter-spacing:0;background:#eee;color:#333}.si button{min-height:44px;padding:0 20px;border-radius:8px;border:0;background:#1F4E8C;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
 .si .m{flex-basis:100%;color:#7a1d14;font-size:14px;min-height:1em}.who button{margin-left:8px;font-size:13px;padding:3px 10px;border-radius:12px;border:1px solid #888;background:#fff;cursor:pointer}
 .banner.ok{background:#eaf4ec;border-color:#a9d3b1;color:#1d4d27}
 .banner code{background:rgba(0,0,0,.06);padding:1px 4px;border-radius:4px}
@@ -111,25 +111,24 @@ h2.sec{font-size:16px;margin:20px 0 8px}
   /* Sign in here (Tim 18 Dec). The home page lost its My Teaching sign-in on 16 Dec, but the tracker still asks for one
      before it lists the notes. Same tracker calls as the old sign-in: GET /api/roster, POST /api/signin {teacherId, pin};
      the token is kept as before (localStorage awsaj_trk), so Mark done works too. No student data. */
+  /* Tim only (18 Dec): the inbox opens for Tim's own account (teacher id 1, 5TI) and his PIN. No name list.
+     The tracker Worker should also refuse every other teacher (tracker/feedback.js: isTim check). */
+  const TIM_ID = 1;
+  const isTim = t => !!t && (+t.id === TIM_ID || t.isAdmin === true);
   async function showSignIn() {
-    const box = $('signin'); if (A.token || box.dataset.on) return; box.dataset.on = '1';
-    box.innerHTML = '<div class="si"><h2>Sign in to read the feedback</h2><p>Pick your name and type your 4-digit PIN (the same one as the old My Teaching sign-in).</p>' +
-      '<label>Your name<select id="siWho"><option value="">Loading…</option></select></label><label>PIN<input id="siPin" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>' +
-      '<button type="button" id="siGo">Sign in</button><div class="m" id="siMsg"></div></div>';
-    try {
-      const r = await fetch(TRACKER + '/api/roster'); const d = await r.json(); const order = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
-      const ts = (d.teachers || []).slice().sort((a, b) => (order.indexOf(a.grade) - order.indexOf(b.grade)) || String(a.name).localeCompare(b.name));
-      $('siWho').innerHTML = '<option value="">Choose…</option>' + ts.map(t => `<option value="${esc(t.id)}">${esc(t.name)}${t.grade ? ' · ' + esc(t.grade) : ''}</option>`).join('');
-    } catch (e) { $('siMsg').textContent = 'Could not load the names. Check the connection and reload the page.'; }
+    const box = $('signin'); if ((A.token && isTim(A.teacher)) || box.dataset.on) return; box.dataset.on = '1';
+    box.innerHTML = '<div class="si"><h2>Feedback inbox · Tim only</h2><p>Only Tim (5TI) can read the notes. Teachers send feedback with the 💬 Feedback button on any page.</p>' +
+      '<label>Account<input id="siWho" value="Tim · 5TI" disabled></label><label>PIN<input id="siPin" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>' +
+      '<button type="button" id="siGo">Open inbox</button><div class="m" id="siMsg"></div></div>';
     const go = async () => {
-      const id = $('siWho').value, pin = $('siPin').value.trim();
-      if (!id) { $('siMsg').textContent = 'Please choose your name.'; return; }
+      const pin = $('siPin').value.trim();
       if (!/^\d{4}$/.test(pin)) { $('siMsg').textContent = 'Please type a 4-digit PIN.'; return; }
       $('siGo').disabled = true; $('siMsg').textContent = '';
       try {
-        const r = await fetch(TRACKER + '/api/signin', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ teacherId: +id, pin }) });
+        const r = await fetch(TRACKER + '/api/signin', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ teacherId: TIM_ID, pin }) });
         const d = await r.json().catch(() => ({}));
         if (!r.ok || !d.token) throw new Error(d.error || ('error ' + r.status));
+        if (!isTim(d.teacher)) throw new Error('this inbox is for Tim only');
         localStorage.setItem('awsaj_trk', JSON.stringify({ token: d.token, teacher: d.teacher })); location.reload();
       } catch (e) { $('siMsg').textContent = 'Sign-in did not work: ' + e.message; $('siGo').disabled = false; }
     };
@@ -247,6 +246,8 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
   };
   function banner(kind, html) { $('banner').innerHTML = html ? `<div class="banner ${kind}">${html}</div>` : ''; }
   async function load() {
+    if (A.token && !isTim(A.teacher)) { try { localStorage.removeItem('awsaj_trk'); } catch (e) { } A.token = null; A.teacher = null; $('who').textContent = 'Not signed in'; }
+    if (!A.token) { state = 'auth'; banner('', ''); showSignIn(); options(); render(); return; }
     state = 'loading'; render();
     const h = {}; if (A.token) h.authorization = 'Bearer ' + A.token;
     const st = $('fStatus').value;
@@ -272,8 +273,11 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
     const b = e.target.closest('button[data-st]'); if (!b) return;
     b.disabled = true;
     try {
-      const r = await fetch(TRACKER + '/api/feedback/status', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + A.token },
-        body: JSON.stringify({ row: +b.dataset.id, status: b.dataset.st }) });   // 'row', not 'id': the tracker refuses id fields
+      // The live tracker (18 Dec) reads 'id': a 'row'-only call answered ok but saved nothing. The student-data guard in
+      // tracker/DEPLOY.md refuses any 'id' field (400), so if that guard is on, send 'row' alone.
+      const send = body => fetch(TRACKER + '/api/feedback/status', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + A.token }, body: JSON.stringify(body) });
+      let r = await send({ id: +b.dataset.id, row: +b.dataset.id, status: b.dataset.st });
+      if (r.status === 400) r = await send({ row: +b.dataset.id, status: b.dataset.st });
       if (!r.ok) throw new Error('tracker ' + r.status);
       const row = rows.find(x => String(x.id) === b.dataset.id); if (row) row.status = b.dataset.st; render();
     } catch (err) { b.disabled = false; banner('err', 'Could not change it (' + esc(err.message) + ').'); }

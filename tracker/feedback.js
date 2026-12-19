@@ -3,7 +3,7 @@
    this repo: DEPLOY.md says how to paste this in. The "name" column keeps the teacher's name, sent as "teacher".
    POST /api/feedback          store one note
    GET  /api/feedback          list, newest first
-   POST /api/feedback/status   { status, reply } (signed-in teachers; the row is chosen by the "row" field or ?row=) */
+   POST /api/feedback/status   { status, reply } (Tim only; the row is chosen by the "id" or "row" field or ?row=) */
 import { refuseStudentFields } from './student_guard.js';
 
 /* The same allow-list as the Worker's cors() helper (in the dashboard source): the site, the old address, and env.ALLOW_ORIGIN. */
@@ -27,6 +27,8 @@ async function handleFeedback(request, env) {
   let teacher = null;
   if (WHO) { try { teacher = await WHO(request, env); } catch (e) { teacher = null; } }
   const who = t => t ? String(t.name || t.email || t.id || 'teacher') : null;
+  // Tim only (18 Dec): reading and marking notes is for Tim's account (teacher id 1, 5TI). Sending stays open to everyone.
+  const isTim = t => !!t && (Number(t.id) === 1 || t.isAdmin === true || t.is_admin === 1);
   const s = (v, n) => v == null || v === '' ? null : String(v).slice(0, n);
   const j = (v, n) => v == null ? null : (typeof v === 'string' ? v : JSON.stringify(v)).slice(0, n);
   const int = v => Number.isFinite(+v) && v !== null && v !== '' ? Math.round(+v) : null;
@@ -48,6 +50,7 @@ async function handleFeedback(request, env) {
   }
   if (request.method === 'GET' && url.pathname === '/api/feedback') {
     if (WHO && !teacher) return json({ error: 'sign in first' }, 401);
+    if (WHO && !isTim(teacher)) return json({ error: 'Tim only' }, 403);
     const where = [], args = [];
     const add = (col, v) => { if (v) { args.push(v); where.push(`${col} = ?${args.length}`); } };
     const st = url.searchParams.get('status') || 'open';
@@ -60,9 +63,10 @@ async function handleFeedback(request, env) {
   }
   if (request.method === 'POST' && url.pathname === '/api/feedback/status') {
     if (!teacher) return json({ error: 'sign in first' }, 401);
+    if (!isTim(teacher)) return json({ error: 'Tim only' }, 403);
     const b = await request.json().catch(() => ({}));
     const status = ['open', 'done', 'wontfix'].includes(b.status) ? b.status : 'done';
-    await db.prepare('UPDATE feedback SET status = ?1, reply = COALESCE(?2, reply) WHERE id = ?3').bind(status, s(b.reply, 2000), int(b.row != null ? b.row : url.searchParams.get('row'))).run();
+    await db.prepare('UPDATE feedback SET status = ?1, reply = COALESCE(?2, reply) WHERE id = ?3').bind(status, s(b.reply, 2000), int(b.id != null ? b.id : b.row != null ? b.row : url.searchParams.get('row'))).run();
     return json({ ok: true });
   }
   return json({ error: 'not found' }, 404);
