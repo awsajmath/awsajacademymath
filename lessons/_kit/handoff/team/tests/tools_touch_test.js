@@ -19,7 +19,7 @@
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
 //  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it; 12. Bar builder
-//     Show me plans and Try it (tools audit 18 Dec).
+//     Show me plans and Try it; 13. Compare Show me plans and Try it (tools audit 18 Dec).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -719,6 +719,116 @@ async function barBuilderDemo(b) {
   await ctx.close();
 }
 
+// ---------------------------------------------------------------- 13: Compare Show me plans and Try it (tools audit 18 Dec,
+// mockup 21-compare-rebuild): the look comes from the numbers. Cube trains (9 and 7: matched one to one, 2 left over ringed
+// blue), Tens | Ones (47 and 74: the tens decide; 43 and 47: the tens the same, the ones decide), a place-value chart (3,405
+// and 3,450: Th and H the same, the tens decide; 300 and 3: more digits; 7 digits equal), fraction bars (3/8 and 3/5: fewer
+// parts, bigger parts), decimals (0.6 and 0.58: the points lined up, a ghost zero); "=" in every look; no plan for a "?", a
+// negative number, or answers that are not the two numbers. Try it: 1 tap the column that decides (a wrong tap: a toast, no
+// change), 2 tap the sign: the right one goes blue in the box and the sentence shows.
+async function compareDemo(b) {
+  if (!KEYS.includes('compare')) return;
+  console.log('13. Compare Show me plans (the look from the numbers) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'compare');
+  // [text, answers, set-up, want: { look, n steps, last words, sign, pic: what the last picture has } or null]
+  const CASES = [
+    ['Which is more: 9 or 7?', [], { a: 9, b: 7 }, { look: 'A', n: 3, last: '9 is greater than 7: 9 > 7.', sign: '>', pic: 'left' }],
+    ['9 − 7 =', [2], { a: 9, b: 7, towers: false }, { look: 'A', n: 3, last: '9 > 7', sign: '>', pic: 'left' }],
+    ['Compare 20 and 20.', [], { a: 20, b: 20 }, { look: 'A', n: 3, last: 'Every cube has a partner, so they are equal.', sign: '=', pic: 'match' }],
+    ['Compare 47 and 74.', [47, 74], { a: 47, b: 74 }, { look: 'B', n: 2, last: 'Tens first: 4 tens is less than 7 tens. So 47 < 74.', sign: '<', pic: 'T' }],
+    ['Write <, > or =. 43 47', [], { a: 43, b: 47 }, { look: 'B', n: 3, last: 'Ones: 3 is less than 7. So 43 < 47.', sign: '<', pic: 'O' }],
+    ['Write <, > or =. 56 56', [], { a: 56, b: 56 }, { look: 'B', n: 3, last: 'So 56 = 56.', sign: '=', pic: 'same' }],
+    ['Compare 3,405 and 3,450.', [3405, 3450], { a: 3405, b: 3450 }, { look: 'C', n: 3, last: 'Tens: 0 is less than 5. So 3,405 < 3,450.', sign: '<', pic: 'win2' }],
+    ['Compare 300 cm and 3 cm.', [], { a: 300, b: 3 }, { look: 'C', n: 2, last: 'More digits means greater. So 300 > 3.', sign: '>', pic: 'win0' }],
+    ['Compare. 4,597,093 4,597,093', [], { a: '4,597,093', b: '4,597,093' }, { look: 'C', n: 2, last: 'So 4,597,093 = 4,597,093.', sign: '=', pic: 'allsame' }],
+    ['Compare 3/8 and 3/5.', [], { a: '3/8', b: '3/5' }, { look: 'D', n: 3, last: 'Fewer parts in the whole means bigger parts.', sign: '<', pic: 'hib' }],
+    ['Compare 5/8 and 3/8.', [], { a: '5/8', b: '3/8' }, { look: 'D', n: 3, last: 'The parts are the same size, so more parts is greater.', sign: '>', pic: 'hia' }],
+    ['Compare 3/8 and 3/8.', [], { a: '3/8', b: '3/8' }, { look: 'D', n: 3, last: 'So 3/8 = 3/8.', sign: '=', pic: 'marks' }],
+    ['Compare 0.6 and 0.58.', [], { a: 0.6, b: 0.58 }, { look: 'E', n: 3, last: 'Tenths: 6 is greater than 5. So 0.6 > 0.58.', sign: '>', pic: 'win1ghost' }],
+    // a problem with three parts: its answers list each pair, the set-up is the first
+    ['Write <, > or =. 47 91 47 39 47 45', [47, 91, 47, 39, 47, 45], { a: 47, b: 91 }, { look: 'B', n: 2, last: 'So 47 < 91.', sign: '<', pic: 'T' }],
+    ['Draw a group with more dots than 8.', [9], { a: 8, b: '?', answer: 9 }, null],
+    ['Compare −3 and −1.', [], { a: '-3', b: '-1' }, null],
+    ['9 − 7 =', [5], { a: 9, b: 7 }, null],
+    ['Compare 47 and 74.', [12], { a: 47, b: 74 }, null],
+    ['Compare 9 and 7.', [], { a: 9, b: 7, answer: '<' }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.compare, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'compare' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      const L = pics[pics.length - 1], stv = Object.values(L.st || {});
+      const pic = {
+        left: L.left === true && L.match === true, match: L.match === true && L.left === true,
+        T: L.st && L.st.T === 'win', O: L.st && L.st.T === 'same' && L.st.O === 'win', same: L.st && L.st.T === 'same' && L.st.O === 'same',
+        win2: L.st && L.st[0] === 'same' && L.st[1] === 'same' && L.st[2] === 'win' && !L.st[3], win0: L.st && L.st[0] === 'win' && L.ch.cols[0].eb,
+        allsame: L.ch && stv.length === L.ch.cols.length && stv.every(x => x === 'same'),
+        hia: L.hi === 'a' && L.marks, hib: L.hi === 'b' && L.marks, marks: L.marks === true && !L.hi,
+        win1ghost: L.st && L.st[0] === 'same' && L.st[1] === 'win' && L.ch.cols[2].ga === true && L.ghost === true && L.ch.pt === 1,
+      };
+      return { plan: true, look: plan.look, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic, firstNoAns: !/"st":\{[^}]*win/.test(JSON.stringify(pics[0])) && !pics[0].left,
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `compare "${text.slice(0, 40)}" (${JSON.stringify(cfg)})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.look === want.look, `${tag}: look ${want.look} (${r.look})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 240)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    const se = want.sign === '<' ? '&lt;' : want.sign === '>' ? '&gt;' : '=';
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${se}</span>`) && (r.eq1.match(/eq-g/g) || []).length === 2 && r.firstNoAns, `${tag}: the sign box is empty between the two yellow numbers, then ${want.sign} in blue (${r.eq1})`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first glides from the step before`);
+  }
+  // Try it on the live tool: 468 and 486 (a chart: tap the tens column, then <), 9 and 7 (tap a cube with no partner), 3/8 and
+  // 3/5 (tap the greater bar), 20 and 20 (straight to the sign)
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('compare'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(Object.assign({ k: 'compare' }, cfg), c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg > text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(50); return !!el; };
+    const sign = async v => { const bt = [...c.root.querySelectorAll('[data-ck="sign"] button')].find(x => x.dataset.cv === v); if (bt) bt.click(); await sleep(60); return !!bt; };
+    set({ a: 468, b: 486 }, { text: 'Compare 468 and 486.', ans: [], gives: [] }); await sleep(60);
+    out.c1 = [c.s.tr.st, /Step 1 of 2: tap the column that decides/.test(card()), /Hundreds are the same \(4 and 4\)/.test(card()), c.v.box.querySelectorAll('[data-hit="col"]').length, !/eq-a/.test(c.v.mrow.innerHTML)];
+    let n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="col"][data-c="0"]'));
+    out.cWrong = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    await tapEl(d.tryTarget(c)); out.cRight = [c.s.tr.st, (d.tryTarget(c) || { dataset: {} }).dataset.c, /Step 2 of 2/.test(card()), !!c.v.box.querySelector('rect[stroke="#1565C0"]')];
+    n0 = msgs.length; await sign('>'); out.sWrong = [c.s.tr.done, msgs.length > n0, /eq-a/.test(c.v.mrow.innerHTML)];
+    await sign('<'); out.sRight = [c.s.tr.done, c.v.mrow.innerHTML.includes('<span class="eq-a">&lt;</span>'), /468 is less than 486\./.test(card()), d.shows(c).includes('<')];
+    set({ a: 9, b: 7 }, { text: 'Which is more: 9 or 7?', ans: [], gives: [] }); await sleep(60);
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="cube"][data-k="a"][data-i="0"]')); out.aWrong = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    await tapEl(c.v.box.querySelector('[data-hit="cube"][data-k="a"][data-i="8"]')); out.aRight = [c.s.tr.st, !!c.v.box.querySelector('rect[stroke-dasharray="11 8"]')];
+    await sign('>'); out.aDone = [c.s.tr.done, /9 is greater than 7\./.test(card())];
+    set({ a: '3/8', b: '3/5' }, { text: 'Compare 3/8 and 3/5.', ans: [], gives: [] }); await sleep(60);
+    await tapEl(c.v.box.querySelector('[data-hit="bar"][data-k="a"]')); out.dWrong = c.s.tr.st;
+    await tapEl(c.v.box.querySelector('[data-hit="bar"][data-k="b"]')); out.dRight = c.s.tr.st;
+    await sign('<'); out.dDone = c.s.tr.done;
+    set({ a: 20, b: 20 }, { text: 'Compare 20 and 20.', ans: [], gives: [] }); await sleep(60);
+    out.eq = [c.s.tr.st, /tap <, > or =/.test(card())]; await sign('='); out.eq.push(c.s.tr.done, c.v.mrow.innerHTML.includes('<span class="eq-a">=</span>'));
+    // a "?" (pk: more than 8): the plain look, no plan, no crash
+    set({ a: 8, b: '?', answer: 9 }, { text: 'Draw a group with more dots than 8.', ans: [9], gives: [] }); await sleep(60);
+    out.q = [!c.dplan, /more than 8/.test(card()), d.summary(c).tryLook];
+    c.toast = t0; c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.c1[0] === 1 && t.c1[1] && t.c1[2] && t.c1[3] === 3 && t.c1[4], `compare Try it 468 and 486: step 1 card, the hundreds the same, 3 columns to tap, the sign box empty (${t.c1.join(', ')})`);
+  ok(t.cWrong[0] === 1 && /same/.test(t.cWrong[1]), `compare Try it: a tap on a column that is the same stays on step 1 with a gentle toast (${t.cWrong.join(' | ')})`);
+  ok(t.cRight[0] === 2 && t.cRight[2] && t.cRight[3], `compare Try it: a tap on the tens goes to step 2, the column boxed blue (${t.cRight.join(', ')})`);
+  ok(!t.sWrong[0] && t.sWrong[1] && !t.sWrong[2], `compare Try it: a wrong sign gets a toast, the box stays empty (${t.sWrong.join(', ')})`);
+  ok(t.sRight.every(Boolean), `compare Try it: < goes blue in the box, the card says "468 is less than 486." (${t.sRight.join(', ')})`);
+  ok(t.aWrong[0] === 1 && /partner/.test(t.aWrong[1]) && t.aRight[0] === 2 && t.aRight[1] && t.aDone.every(Boolean), `compare Try it 9 and 7: a cube with a partner gets a toast, a cube left over is right (ringed), then > (${[t.aWrong, t.aRight, t.aDone].join(' / ')})`);
+  ok(t.dWrong === 1 && t.dRight === 2 && t.dDone, `compare Try it 3/8 and 3/5: the greater bar is 3/5, then < (${t.dWrong}, ${t.dRight}, ${t.dDone})`);
+  ok(t.eq[0] === 2 && t.eq[1] && t.eq[2] && t.eq[3], `compare Try it 20 and 20: straight to the sign, = goes blue (${t.eq.join(', ')})`);
+  ok(t.q[0] && t.q[1] && t.q[2] === 'P', `compare "?" (more than 8): no plan, the plain look, a talk card (${t.q.join(', ')})`);
+  ok(!p.errs.length, `compare plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -742,7 +852,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
