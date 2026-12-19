@@ -353,22 +353,35 @@
   ],
   "answer": "The total is 50 dirhams."
  },
- "warm-3": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
   "steps": [
-   "Find the long hand. It is at the 5.",
-   "Count in 5s from the 12 to the 5: 5, 10, 15, 20, 25.",
-   "Find the short hand. It has just passed 3: the hour is 3.",
-   "So it is 3:25."
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "5 jumps of 4 land on 20.",
   "say": [
-   "Long hand on 5.",
-   "Count in 5s: 25 minutes.",
-   "The hour is 3.",
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
    "It is 3:25."
   ],
-  "answer": "3:25",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 3:25."
  }
 }

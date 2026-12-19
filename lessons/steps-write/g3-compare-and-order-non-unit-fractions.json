@@ -150,7 +150,7 @@
   "answer": "4/5 > 4/6."
  },
  "wedo-2": {
-  "goal": "We decide: is Dexter right that 5/8 is greater than 5/6?",
+  "goal": "We decide: is Dhiyab right that 5/8 is greater than 5/6?",
   "steps": [
    "Both have numerator 5: 5 parts each.",
    "Compare the bars: the 5/6 shading is longer.",
@@ -333,18 +333,32 @@
  "warm-2": {
   "goal": "We find: the value of the 4 in 247.",
   "steps": [
-   "Write 247 in a place value chart.",
-   "The 4 is in the tens place.",
-   "4 tens is 40.",
+   "Find the 4 in 247.",
+   "The 4 is in the tens column.",
    "So the 4 is worth 40."
   ],
-  "why": "The 4 is in the tens place, so it is worth 4 tens.",
+  "why": "The 4 is in the tens column: 4 tens is 40.",
   "say": [
-   "Find the 4.",
-   "It is in the tens.",
-   "It is worth 40."
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
   ],
-  "answer": "The 4 in 247 is worth 40."
+  "answer": "The 4 is worth 40."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 9 = ?",
+  "steps": [
+   "Count in 9s, 2 times: 9, 18.",
+   "That is 2 jumps.",
+   "So 2 × 9 = 18."
+  ],
+  "why": "2 jumps of 9 land on 18.",
+  "say": [
+   "Count in 9s, 2 times.",
+   "9, 18.",
+   "2 × 9 = 18."
+  ],
+  "answer": "2 × 9 = 18."
  },
  "warm-1": {
   "goal": "We find: 83 − 47.",

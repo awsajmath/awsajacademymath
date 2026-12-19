@@ -15,6 +15,52 @@
   ],
   "answer": "From 9:35 to 10:10 is 35 minutes."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "warm-3": {
+  "goal": "We find: 34,567 rounded to the nearest 1,000.",
+  "steps": [
+   "34,567 is between 34,000 and 35,000.",
+   "Mark halfway: 34,500.",
+   "34,567 is after halfway.",
+   "34,567 is nearer 35,000 than 34,000.",
+   "So 34,567 rounds to 35,000."
+  ],
+  "why": "34,567 is after halfway, 34,500, so it is nearer 35,000.",
+  "say": [
+   "34,567 is between 34,000 and 35,000.",
+   "It is after halfway.",
+   "34,567 rounds to 35,000."
+  ],
+  "answer": "34,567 rounds to 35,000."
+ },
  "warm-1": {
   "goal": "We find: 702 − 348 = .",
   "steps": [

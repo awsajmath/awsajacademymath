@@ -190,7 +190,7 @@
   "say": [
    "Count intervals, not marks.",
    "10,000 ÷ 20 = 500.",
-   "Annie is not correct."
+   "Amna is not correct."
   ],
   "answer": "No. 10,000 ÷ 20 = 500. It goes up in 500s."
  },
@@ -321,6 +321,52 @@
    "There are 5 intervals."
   ],
   "answer": "There are 5 intervals from 0 to 1,000."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 5 = ?",
+  "steps": [
+   "1,000 is 10 hundreds.",
+   "10 ÷ 5 = 2.",
+   "10 hundreds ÷ 5 is 2 hundreds.",
+   "So 1,000 ÷ 5 = 200."
+  ],
+  "why": "5 × 200 = 1,000.",
+  "say": [
+   "10 ÷ 5 = 2.",
+   "1,000 ÷ 5 = 200."
+  ],
+  "answer": "1,000 ÷ 5 = 200."
+ },
+ "warm-2": {
+  "goal": "We find: 460 rounded to the nearest 100.",
+  "steps": [
+   "460 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "460 is after halfway.",
+   "460 is nearer 500 than 400.",
+   "So 460 rounds to 500."
+  ],
+  "why": "460 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "460 is between 400 and 500.",
+   "It is after halfway.",
+   "460 rounds to 500."
+  ],
+  "answer": "460 rounds to 500."
  },
  "warm-1": {
   "goal": "We decide: which is greater, 3/8 or 5/8.",

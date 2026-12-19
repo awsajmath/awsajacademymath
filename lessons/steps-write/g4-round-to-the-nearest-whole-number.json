@@ -383,5 +383,37 @@
    "7.48 rounds to 7."
   ],
   "answer": "False. 7.48 rounds to 7."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: 6,481 rounded to the nearest 100.",
+  "steps": [
+   "6,481 is between 6,400 and 6,500.",
+   "Mark halfway: 6,450.",
+   "6,481 is after halfway.",
+   "6,481 is nearer 6,500 than 6,400.",
+   "So 6,481 rounds to 6,500."
+  ],
+  "why": "6,481 is after halfway, 6,450, so it is nearer 6,500.",
+  "say": [
+   "6,481 is between 6,400 and 6,500.",
+   "It is after halfway.",
+   "6,481 rounds to 6,500."
+  ],
+  "answer": "6,481 rounds to 6,500."
  }
 }

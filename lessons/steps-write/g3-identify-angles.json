@@ -1,18 +1,47 @@
 {
  "warm-2": {
-  "goal": "We find: 72 ÷ 3.",
+  "goal": "We find: 72 ÷ 3 = ?",
   "steps": [
-   "Split 72 into parts that 3 shares: 60 and 12.",
-   "60 ÷ 3 = 20. 12 ÷ 3 = 4.",
-   "So 72 ÷ 3 = 20 + 4 = 24."
+   "7 tens into 3 rows: 2 tens each. 1 ten is left.",
+   "Exchange it: 12 ones into 3 rows, 4 in each row.",
+   "So 72 ÷ 3 = 24."
   ],
-  "why": "Each part is shared by 3, so the part answers add up to 72 ÷ 3.",
+  "why": "We share the tens, exchange the ten left for 10 ones, then share the ones.",
   "say": [
-   "Split into parts 3 shares.",
-   "Divide each part.",
-   "Add the answers."
+   "Share the biggest place first.",
+   "Read one row.",
+   "72 ÷ 3 = 24."
   ],
   "answer": "72 ÷ 3 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 7 + 2 = 9.",
+   "That is half the way around. Double it: 2 × 9.",
+   "So 2 × 9 = 18. The perimeter is 18 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
  },
  "pre-1": {
   "goal": "We find: how many right angles the rectangle has.",
@@ -60,22 +89,5 @@
    "It is a quarter turn."
   ],
   "answer": "A quarter turn."
- },
- "warm-1": {
-  "goal": "We find: the perimeter, 2 × (7 + 2).",
-  "steps": [
-   "Work out 7 + 2 first. It is inside the ( ): 9.",
-   "There are 2 long sides and 2 short sides.",
-   "Then 2 × 9 = 18.",
-   "So the perimeter is 18 cm."
-  ],
-  "why": "The ( ) tell us to add 1 long and 1 short side first, then double.",
-  "say": [
-   "Do the ( ) first.",
-   "7 + 2 = 9.",
-   "2 × 9 = 18.",
-   "The perimeter is 18 cm."
-  ],
-  "answer": "2 × (7 + 2) = 18 cm."
  }
 }

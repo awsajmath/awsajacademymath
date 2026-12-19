@@ -72,32 +72,45 @@
  "pre-0": {
   "goal": "We find: the value of the 4 in 3,456.",
   "steps": [
-   "Write 3,456 in a place value chart.",
-   "The 4 is in the hundreds place.",
-   "4 hundreds is 400.",
+   "Find the 4 in 3,456.",
+   "The 4 is in the hundreds column.",
    "So the 4 is worth 400."
   ],
-  "why": "The 4 is in the hundreds place, so it is worth 4 hundreds.",
+  "why": "The 4 is in the hundreds column: 4 hundreds is 400.",
   "say": [
-   "Find the 4.",
-   "It is in the hundreds.",
-   "It is worth 400."
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 hundreds is 400."
   ],
-  "answer": "The 4 in 3,456 is worth 400."
+  "answer": "The 4 is worth 400."
  },
  "warm-1": {
-  "goal": "We find: 84 ÷ 4.",
+  "goal": "We find: 84 ÷ 4 = ?",
   "steps": [
-   "Tens: 8 ÷ 4 = 2.",
-   "Ones: 4 ÷ 4 = 1.",
+   "8 ÷ 4 = 2. 4 ÷ 4 = 1.",
    "So 84 ÷ 4 = 21."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "We divide each place from the left. Every place shares with nothing left.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "84 ÷ 4 = 21."
   ],
   "answer": "84 ÷ 4 = 21."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
  }
 }

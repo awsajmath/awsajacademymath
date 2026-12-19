@@ -304,7 +304,7 @@
   "answer": "For example, draw a line up and down, a line across and a line corner to corner."
  },
  "youdo-7": {
-  "goal": "We decide: is Max's idea true or false, and are the parts equal?",
+  "goal": "We decide: is Majid's idea true or false, and are the parts equal?",
   "steps": [
    "Look at the 2 parts of the rectangle.",
    "Is one part bigger? Yes.",
@@ -312,11 +312,11 @@
    "Halves must be equal parts.",
    "So circle False, and circle not equal."
   ],
-  "why": "Max's 2 parts are not the same size, so they are not halves.",
+  "why": "Majid's 2 parts are not the same size, so they are not halves.",
   "say": [
    "Halves must be equal.",
-   "Max's parts are not the same size.",
-   "Max is not right."
+   "Majid's parts are not the same size.",
+   "Majid is not right."
   ],
   "answer": "False: the parts are not equal, so the rectangle is not split in half."
  },

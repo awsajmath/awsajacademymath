@@ -15,6 +15,131 @@
   ],
   "answer": "3 quarters of 12 = 9."
  },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "exit-1": {
+  "goal": "We find: c when h = 5. c = 9h + 3.",
+  "steps": [
+   "9h means 9 × h. Put in h = 5.",
+   "9 × 5 = 45.",
+   "Add 3: 45 + 3 = 48.",
+   "So c = 48."
+  ],
+  "why": "9 × 5 + 3 = 48.",
+  "say": [
+   "9 × 5 = 45.",
+   "c = 48."
+  ],
+  "answer": "9 × 5 = 45. c = 48.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: l when s = 5. The formula is l = 8s.",
+  "steps": [
+   "l is the legs. s is the spiders. 8s means 8 × s.",
+   "s = 5: l = 8 × 5.",
+   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
+   "So l = 40. 5 spiders have 40 legs."
+  ],
+  "why": "5 spiders with 8 legs each make 40 legs.",
+  "say": [
+   "s = 5.",
+   "8 × 5 = 40.",
+   "l = 40."
+  ],
+  "answer": "l = 8 × 5 = 40."
+ },
+ "ido-2": {
+  "goal": "We find: the cost c when h = 4. c = 9h + 3.",
+  "steps": [
+   "c is the cost in QR. h is the hours. 9h means 9 × h.",
+   "h = 4: 9 × 4 = 36.",
+   "Add the 3 paid once: 36 + 3 = 39.",
+   "So 9 × 4 = 36 and c = QR 39."
+  ],
+  "why": "The 9 is paid every hour. The 3 is paid once.",
+  "say": [
+   "9 × 4 = 36.",
+   "36 + 3 = 39.",
+   "c = QR 39."
+  ],
+  "answer": "9 × 4 = 36. c = QR 39."
+ },
+ "youdo-11": {
+  "goal": "We find: c when d = 5. c = 4d + 6.",
+  "steps": [
+   "4d means 4 × d. Put in d = 5.",
+   "4 × 5 = 20.",
+   "Add 6: 20 + 6 = 26.",
+   "So 4 × 5 = 20 and c = 26."
+  ],
+  "why": "Multiply first, then add: 20 + 6 = 26.",
+  "say": [
+   "4 × 5 = 20.",
+   "c = 26."
+  ],
+  "answer": "4 × 5 = 20. c = 26."
+ },
+ "youdo-4": {
+  "goal": "We find: c when h = 2. c = 9h + 3.",
+  "steps": [
+   "9h means 9 × h. Put in h = 2.",
+   "9 × 2 = 18.",
+   "Add 3: 18 + 3 = 21.",
+   "So 9 × 2 = 18 and c = 21."
+  ],
+  "why": "Multiply first, then add: 18 + 3 = 21.",
+  "say": [
+   "9 × 2 = 18.",
+   "c = 21."
+  ],
+  "answer": "9 × 2 = 18. c = 21."
+ },
+ "youdo-5": {
+  "goal": "We find: the cost c when p = 10. c = 5p + 20.",
+  "steps": [
+   "c is the cost in QR. p is the students. 5p means 5 × p.",
+   "p = 10: 5 × 10 = 50.",
+   "Add the QR 20 paid once: 50 + 20 = 70.",
+   "So 5 × 10 = 50 and c = QR 70."
+  ],
+  "why": "QR 5 for each of 10 students, and QR 20 once.",
+  "say": [
+   "5 × 10 = 50.",
+   "50 + 20 = 70.",
+   "c = QR 70."
+  ],
+  "answer": "5 × 10 = 50. c = QR 70."
+ },
+ "warm-1": {
+  "goal": "We find: 6,482 rounded to the nearest 100.",
+  "steps": [
+   "6,482 is between 6,400 and 6,500.",
+   "Mark halfway: 6,450.",
+   "6,482 is after halfway.",
+   "6,482 is nearer 6,500 than 6,400.",
+   "So 6,482 rounds to 6,500."
+  ],
+  "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
+  "say": [
+   "6,482 is between 6,400 and 6,500.",
+   "It is after halfway.",
+   "6,482 rounds to 6,500."
+  ],
+  "answer": "6,482 rounds to 6,500."
+ },
  "pre-0": {
   "goal": "We find: 3a + b when a = 10 and b = 4.",
   "steps": [

@@ -35,18 +35,64 @@
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "6 cm along the top, 4 cm down the side.",
-   "That is 4 rows of 6 square cm.",
-   "6 × 4 = 24.",
-   "So the area is 24 square cm."
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square cm."
   ],
-  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
   "say": [
-   "Length times width.",
-   "6 × 4 = 24.",
-   "Say the square units."
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
   ],
   "answer": "The area is 24 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-2": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-2": {
+  "goal": "We find: 6,482 rounded to the nearest 100.",
+  "steps": [
+   "6,482 is between 6,400 and 6,500.",
+   "Mark halfway: 6,450.",
+   "6,482 is after halfway.",
+   "6,482 is nearer 6,500 than 6,400.",
+   "So 6,482 rounds to 6,500."
+  ],
+  "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
+  "say": [
+   "6,482 is between 6,400 and 6,500.",
+   "It is after halfway.",
+   "6,482 rounds to 6,500."
+  ],
+  "answer": "6,482 rounds to 6,500."
  },
  "warm-1": {
   "goal": "We find: 456 + 378.",

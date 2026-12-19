@@ -15,22 +15,35 @@
   ],
   "answer": "The total is QR 1 and 50 dh."
  },
- "warm-1": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
   "steps": [
-   "Find the minute hand. It is at the 9: quarter to, 45 minutes.",
-   "Find the hour hand. It has passed 4 but not reached 5.",
-   "The hour is still 4.",
-   "So it is 4:45, quarter to 5."
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "7 jumps of 6 land on 42.",
   "say": [
-   "Minute hand on 9: 45 minutes.",
-   "The hour is still 4.",
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the minute hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The hour hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:45."
+  ],
+  "why": "The minute hand shows 45 minutes, and the hour hand has gone past 4.",
+  "say": [
+   "Count in 5s to the minute hand.",
+   "The hour hand is past 4.",
    "It is 4:45."
   ],
-  "answer": "4:45",
-  "note": "The card gives the hand positions in words; the answer agrees with the key and guide."
+  "answer": "The time is 4:45."
  },
  "pre-1": {
   "goal": "We find: the sign for 7 ○ 4.",

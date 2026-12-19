@@ -224,7 +224,7 @@
   "answer": "240 seconds = 4 minutes."
  },
  "youdo-6": {
-  "goal": "We decide: is Jo right about 52 days?",
+  "goal": "We decide: is Joud right about 52 days?",
   "steps": [
    "1 week is 7 days. Count in 7s: 7 × 7 = 49.",
    "52 − 49 = 3 days are left over.",
@@ -235,7 +235,7 @@
   "say": [
    "7 × 7 = 49.",
    "3 days are left over.",
-   "Jo is not right."
+   "Joud is not right."
   ],
   "answer": "No. 52 days = 7 weeks and 3 days."
  },
@@ -314,31 +314,61 @@
    "300 + 6 = 306 seconds.",
    "Compare 306 and 298. 298 is less.",
    "Fewer seconds is faster.",
-   "So Eva is faster."
+   "So Eman is faster."
   ],
-  "why": "Mo takes 306 seconds and Eva takes 298, which is less time.",
+  "why": "Mo takes 306 seconds and Eman takes 298, which is less time.",
   "say": [
    "Change to the same unit.",
    "Mo is 306 seconds.",
-   "Eva is faster."
+   "Eman is faster."
   ],
-  "answer": "Eva is faster: 298 seconds is less than 306 seconds."
+  "answer": "Eman is faster: 298 seconds is less than 306 seconds."
  },
  "warm-2": {
-  "goal": "We find: the perimeter of a 7 cm by 2 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 7, 2, 7 and 2 cm.",
-   "Add the length and the width: 7 + 2 = 9.",
-   "Double it: 2 × 9 = 18.",
-   "So the perimeter is 18 cm."
+   "Label every side: 7, 2, 7 and 2 cm.",
+   "Add: 7 + 2 = 9. 9 + 7 = 16.",
+   "So 16 + 2 = 18. The perimeter is 18 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
    "The perimeter is 18 cm."
   ],
   "answer": "The perimeter is 18 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 647 rounded to the nearest ten.",
+  "steps": [
+   "647 is between 640 and 650.",
+   "Mark halfway: 645.",
+   "647 is after halfway.",
+   "647 is nearer 650 than 640.",
+   "So 647 rounds to 650."
+  ],
+  "why": "647 is after halfway, 645, so it is nearer 650.",
+  "say": [
+   "647 is between 640 and 650.",
+   "It is after halfway.",
+   "647 rounds to 650."
+  ],
+  "answer": "647 rounds to 650."
  },
  "warm-3": {
   "goal": "We find: 702 − 358 = .",

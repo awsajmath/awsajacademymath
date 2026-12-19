@@ -275,7 +275,7 @@
   "answer": "55% of 1,000 is b) 550."
  },
  "youdo-5": {
-  "goal": "We find: why Dora is right about 5%.",
+  "goal": "We find: why Dana is right about 5%.",
   "steps": [
    "10% is 2 parts of 5%.",
    "That means 5% is half of 10%.",
@@ -286,7 +286,7 @@
   "say": [
    "5% + 5% = 10%.",
    "5% is half of 10%.",
-   "Dora is right."
+   "Dana is right."
   ],
   "answer": "5% is half of 10%, so halving 10% gives 5%."
  },

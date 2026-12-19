@@ -15,20 +15,95 @@
   "answer": "Half of 16 is 8."
  },
  "warm-3": {
-  "goal": "We find: 1,248 ÷ 4.",
+  "goal": "We find: 1,248 ÷ 4 = ?",
   "steps": [
-   "Thousands: 1 ÷ 4 = 0 r 1. Exchange 1 thousand for 10 hundreds.",
-   "Hundreds: 12 ÷ 4 = 3.",
-   "Tens: 4 ÷ 4 = 1.",
-   "Ones: 8 ÷ 4 = 2.",
+   "1 is less than 4: start with 12. 12 ÷ 4 = 3. 4 ÷ 4 = 1.",
+   "8 ÷ 4 = 2.",
    "So 1,248 ÷ 4 = 312."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "We divide each place from the left. Every place shares with nothing left.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "1,248 ÷ 4 = 312."
   ],
   "answer": "1,248 ÷ 4 = 312."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 3 cm. That makes 3 rows of 6 squares.",
+   "3 rows of 6: 6 × 3.",
+   "Count in 6s, 3 jumps: 6, 12.",
+   "So 6 × 3 = 18. The area is 18 square cm."
+  ],
+  "why": "3 rows of 6 squares is 6 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 6.",
+   "Count in 6s, 3 jumps.",
+   "The area is 18 square cm."
+  ],
+  "answer": "The area is 18 square cm."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "3 rows of 4: 4 × 3.",
+   "Count in 4s, 3 jumps: 4, 8.",
+   "So 4 × 3 = 12. There are 12 squares."
+  ],
+  "why": "3 rows of 4 squares is 4 × 3. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the square, then the area of the triangle.",
+  "steps": [
+   "The square is 4 by 4: 4 × 4 = 16.",
+   "The diagonal cuts the square into 2 equal triangles.",
+   "The triangle is half: 16 ÷ 2 = 8.",
+   "So the square is 16 square cm. The triangle is 8 square cm."
+  ],
+  "why": "The triangle is half of the square.",
+  "say": [
+   "4 × 4 = 16.",
+   "16 ÷ 2 = 8 square cm."
+  ],
+  "answer": "16 square cm. 8 square cm."
+ },
+ "warm-2": {
+  "goal": "We find: 3,650 rounded to the nearest thousand.",
+  "steps": [
+   "3,650 is between 3,000 and 4,000.",
+   "Mark halfway: 3,500.",
+   "3,650 is after halfway.",
+   "3,650 is nearer 4,000 than 3,000.",
+   "So 3,650 rounds to 4,000."
+  ],
+  "why": "3,650 is after halfway, 3,500, so it is nearer 4,000.",
+  "say": [
+   "3,650 is between 3,000 and 4,000.",
+   "It is after halfway.",
+   "3,650 rounds to 4,000."
+  ],
+  "answer": "3,650 rounds to 4,000."
  }
 }

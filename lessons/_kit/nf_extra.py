@@ -104,4 +104,11 @@ def extra(g):
                 f.append({'s': 'G5-x-units', 't': '%s %s = □ %s' % (txt, big, small), 'a': '{:,}'.format(small_n)})
                 f.append({'s': 'G5-x-units', 't': '{:,} {} = □ {}'.format(small_n, small, big), 'a': txt})
         S.append(skill('G5-x-units', 'Convert units both ways (2.5 m = 250 cm)', f))
+    # wave 2 (fractions, decimals, percents) and wave 3 (place value and counting) live in their own files
+    for mod in ('nf_extra_fdp', 'nf_extra_pv'):
+        try:
+            m = __import__(mod)
+        except ImportError:
+            continue
+        S.extend(m.extra(g))
     return S

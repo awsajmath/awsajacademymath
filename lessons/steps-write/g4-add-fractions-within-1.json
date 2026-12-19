@@ -17,6 +17,35 @@
   ],
   "answer": "17 is prime."
  },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-2": {
+  "goal": "We find: 20 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 20: 5, 10, 15, 20.",
+   "Count the jumps: 4.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "why": "4 × 5 = 20.",
+  "say": [
+   "How many 5s in 20?",
+   "5, 10, 15, 20.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "20 ÷ 5 = 4."
+ },
  "pre-1": {
   "goal": "We find: 2 sixths + 1 sixth.",
   "steps": [

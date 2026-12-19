@@ -15,14 +15,13 @@
   "answer": "3 feet = 36 inches."
  },
  "pre-1": {
-  "goal": "We find: the perimeter of a 5 cm by 4 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 5, 4, 5 and 4 cm.",
-   "Add the length and the width: 5 + 4 = 9.",
-   "Double it: 2 × 9 = 18.",
-   "So the perimeter is 18 cm."
+   "Label every side: 5, 4, 5 and 4 cm.",
+   "Add: 5 + 4 = 9. 9 + 5 = 14.",
+   "So 14 + 4 = 18. The perimeter is 18 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
@@ -30,21 +29,202 @@
   ],
   "answer": "The perimeter is 18 cm."
  },
+ "wedo-2": {
+  "goal": "We decide: which rectangle has the longer perimeter?",
+  "steps": [
+   "Rectangle A: 6 + 2 + 6 + 2 = 16 cm.",
+   "Rectangle B: 4 + 3 + 4 + 3 = 14 cm.",
+   "Compare: 16 cm and 14 cm.",
+   "So rectangle A has the longer perimeter. Circle a) A."
+  ],
+  "why": "We find each perimeter, then compare the two numbers.",
+  "say": [
+   "Find each perimeter.",
+   "Compare the two numbers.",
+   "Rectangle A is longer."
+  ],
+  "answer": "Rectangle A has the longer perimeter."
+ },
  "pre-0": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "5 cm along the top, 4 cm down the side.",
-   "That is 4 rows of 5 square cm.",
-   "5 × 4 = 20.",
-   "So the area is 20 square cm."
+   "The sides are 5 cm and 4 cm. That makes 4 rows of 5 squares.",
+   "4 rows of 5: 5 × 4.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 5 × 4 = 20. The area is 20 square cm."
   ],
-  "why": "Each row has 5 squares and there are 4 rows, so multiply.",
+  "why": "4 rows of 5 squares is 5 × 4. Area counts every square inside.",
   "say": [
-   "Length times width.",
-   "5 × 4 = 20.",
-   "Say the square units."
+   "4 rows of 5.",
+   "Count in 5s, 4 jumps.",
+   "The area is 20 square cm."
   ],
   "answer": "The area is 20 square cm."
+ },
+ "ido-0": {
+  "goal": "We find: the area and the perimeter.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s on the number line, 4 jumps: 6, 12, 18.",
+   "6 × 4 = 24. The area is 24 square cm.",
+   "Now the perimeter. Start at the dot. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm. The area is 24 square cm."
+  ],
+  "why": "Area counts the squares inside: 6 × 4. Perimeter adds every side once.",
+  "say": [
+   "4 rows of 6.",
+   "Area is 24 square cm.",
+   "Add each side once.",
+   "Perimeter is 20 cm."
+  ],
+  "answer": "The area is 24 square cm. The perimeter is 20 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the width, then the perimeter.",
+  "steps": [
+   "The area is 32 square cm. The length is 8 cm.",
+   "8 × ☐ = 32. Count up in 8s to 32: 8, 16, 24, 32.",
+   "That is 4 jumps. The width is 4 cm.",
+   "Now the perimeter. Add each side once: 8 + 4 = 12. 12 + 8 = 20.",
+   "So 20 + 4 = 24. The perimeter is 24 cm. The width is 4 cm."
+  ],
+  "why": "8 × 4 = 32, so the width is 4 cm. The perimeter adds all 4 sides.",
+  "say": [
+   "8 times what is 32?",
+   "The width is 4 cm.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The width is 4 cm. The perimeter is 24 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the area and the perimeter.",
+  "steps": [
+   "The sides are 7 cm and 5 cm. That makes 5 rows of 7 squares.",
+   "5 rows of 7: 7 × 5.",
+   "Count in 7s on the number line, 5 jumps: 7, 14, 21, 28.",
+   "7 × 5 = 35. The area is 35 square cm.",
+   "Now the perimeter. Start at the dot. Add each side once: 7 + 5 = 12. 12 + 7 = 19.",
+   "So 19 + 5 = 24. The perimeter is 24 cm. The area is 35 square cm."
+  ],
+  "why": "Area counts the squares inside: 7 × 5. Perimeter adds every side once.",
+  "say": [
+   "5 rows of 7.",
+   "Area is 35 square cm.",
+   "Add each side once.",
+   "Perimeter is 24 cm."
+  ],
+  "answer": "The area is 35 square cm. The perimeter is 24 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the area and the perimeter.",
+  "steps": [
+   "The sides are 8 cm and 3 cm. That makes 3 rows of 8 squares.",
+   "3 rows of 8: 8 × 3.",
+   "Count in 8s on the number line, 3 jumps: 8, 16.",
+   "8 × 3 = 24. The area is 24 square cm.",
+   "Now the perimeter. Start at the dot. Add each side once: 8 + 3 = 11. 11 + 8 = 19.",
+   "So 19 + 3 = 22. The perimeter is 22 cm. The area is 24 square cm."
+  ],
+  "why": "Area counts the squares inside: 8 × 3. Perimeter adds every side once.",
+  "say": [
+   "3 rows of 8.",
+   "Area is 24 square cm.",
+   "Add each side once.",
+   "Perimeter is 22 cm."
+  ],
+  "answer": "The area is 24 square cm. The perimeter is 22 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the area and the perimeter.",
+  "steps": [
+   "The sides are 7 cm and 4 cm. That makes 4 rows of 7 squares.",
+   "4 rows of 7: 7 × 4.",
+   "Count in 7s on the number line, 4 jumps: 7, 14, 21.",
+   "7 × 4 = 28. The area is 28 square cm.",
+   "Now the perimeter. Start at the dot. Add each side once: 7 + 4 = 11. 11 + 7 = 18.",
+   "So 18 + 4 = 22. The perimeter is 22 cm. The area is 28 square cm."
+  ],
+  "why": "Area counts the squares inside: 7 × 4. Perimeter adds every side once.",
+  "say": [
+   "4 rows of 7.",
+   "Area is 28 square cm.",
+   "Add each side once.",
+   "Perimeter is 22 cm."
+  ],
+  "answer": "The area is 28 square cm. The perimeter is 22 cm.",
+  "note": "The answer key is empty. The answer (28 square cm; perimeter 22 cm) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the area and the perimeter of the square.",
+  "steps": [
+   "Each side is 5 m. That makes 5 rows of 5 squares.",
+   "5 rows of 5: 5 × 5.",
+   "Count in 5s on the number line, 5 jumps: 5, 10, 15, 20.",
+   "5 × 5 = 25. The area is 25 square m.",
+   "Now the perimeter. 4 sides of 5 m: 4 × 5. Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 m. The area is 25 square m."
+  ],
+  "why": "Area counts the squares inside: 5 × 5. The square has 4 equal sides, so the perimeter is 4 × 5.",
+  "say": [
+   "5 rows of 5.",
+   "Area is 25 square m.",
+   "4 sides of 5 m.",
+   "Perimeter is 20 m."
+  ],
+  "answer": "The area is 25 square m. The perimeter is 20 m."
+ },
+ "youdo-4": {
+  "goal": "We find: the width, then the perimeter.",
+  "steps": [
+   "The area is 36 square cm. The length is 9 cm.",
+   "9 × ☐ = 36. Count up in 9s to 36: 9, 18, 27, 36.",
+   "That is 4 jumps. The width is 4 cm.",
+   "Now the perimeter. Add each side once: 9 + 4 = 13. 13 + 9 = 22.",
+   "So 22 + 4 = 26. The perimeter is 26 cm. The width is 4 cm."
+  ],
+  "why": "9 × 4 = 36, so the width is 4 cm. The perimeter adds all 4 sides.",
+  "say": [
+   "9 times what is 36?",
+   "The width is 4 cm.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The width is 4 cm. The perimeter is 26 cm."
+ },
+ "youdo-7": {
+  "goal": "We find: the area and the perimeter of the classroom.",
+  "steps": [
+   "The sides are 9 feet and 8 feet. That makes 8 rows of 9 squares.",
+   "8 rows of 9: 9 × 8.",
+   "Count in 9s on the number line, 8 jumps: 9, 18, 27, 36, 45, 54, 63.",
+   "9 × 8 = 72. The area is 72 square feet.",
+   "Now the perimeter. Start at the dot. Add each side once: 9 + 8 = 17. 17 + 9 = 26.",
+   "So 26 + 8 = 34. The perimeter is 34 feet. The area is 72 square feet."
+  ],
+  "why": "Area counts the squares inside: 9 × 8. Perimeter adds every side once.",
+  "say": [
+   "8 rows of 9.",
+   "Area is 72 square feet.",
+   "Add each side once.",
+   "Perimeter is 34 feet."
+  ],
+  "answer": "The area is 72 square feet. The perimeter is 34 feet."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 7 = ?",
+  "steps": [
+   "Count in 7s, 12 times: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84.",
+   "That is 12 jumps.",
+   "So 12 × 7 = 84."
+  ],
+  "why": "12 jumps of 7 land on 84.",
+  "say": [
+   "Count in 7s, 12 times.",
+   "12 × 7 = 84."
+  ],
+  "answer": "12 × 7 = 84."
  },
  "warm-3": {
   "goal": "We find: 345 × 6 = .",

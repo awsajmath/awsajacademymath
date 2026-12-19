@@ -290,21 +290,51 @@
   ],
   "answer": "The total is 90 dirhams."
  },
- "warm-1": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
   "steps": [
-   "Find the long hand. It is at the 6: 30 minutes, half past.",
-   "Find the short hand. It has just passed 7.",
-   "So it is 7:30, half past 7."
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "4 jumps of 5 land on 20.",
   "say": [
-   "Long hand on 6: half past.",
-   "Short hand just past 7.",
-   "It is half past 7."
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
   ],
-  "answer": "7:30",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "4 × 5 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 12 ÷ 4 = ? Is it 3, 8 or 16?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3. It is 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:30."
+  ],
+  "answer": "The time is 7:30."
  },
  "warm-2": {
   "goal": "We find: 45 + 32 = .",

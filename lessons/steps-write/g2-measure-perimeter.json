@@ -15,35 +15,157 @@
   ],
   "answer": "7 + 7 = 14."
  },
- "youdo-3": {
-  "goal": "We find: the perimeter of an 8 cm by 5 cm rectangle.",
+ "ido-0": {
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 8, 5, 8 and 5 cm.",
-   "8 + 5 = 13. 13 + 8 = 21. 21 + 5 = 26.",
-   "So the perimeter is 26 cm."
+   "Read the rulers: 6 cm and 4 cm. The sides across are the same.",
+   "Start at the dot. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "All 4 sides are equal. Each side is 6 m.",
+   "Start at the dot. Add each side once: 6 + 6 = 12. 12 + 6 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 m."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 24 m."
+  ],
+  "answer": "The perimeter is 24 m."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Read the rulers: 5 cm and 3 cm. The sides across are the same.",
+   "Start at the dot. Add each side once: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "wedo-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "All 4 sides are equal. Each side is 4 cm.",
+   "Start at the dot. Add each side once: 4 + 4 = 8. 8 + 4 = 12.",
+   "So 12 + 4 = 16. The perimeter is 16 cm. Circle c) 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm. Circle c) 16 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Read the rulers: 4 cm and 2 cm. The sides across are the same.",
+   "Start at the dot. Add each side once: 4 + 2 = 6. 6 + 4 = 10.",
+   "So 10 + 2 = 12. The perimeter is 12 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "The 2 long sides are 8 cm. The 2 short sides are 5 cm.",
+   "Start at the dot. Add each side once: 8 + 5 = 13. 13 + 8 = 21.",
+   "So 21 + 5 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 26 cm."
   ],
   "answer": "The perimeter is 26 cm."
  },
- "youdo-2": {
-  "goal": "We find: 7 + 3 + 7 + 3, the perimeter.",
+ "exit-0": {
+  "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Opposite sides are equal: 7, 3, 7 and 3.",
-   "7 + 3 = 10. 10 + 7 = 17. 17 + 3 = 20.",
-   "So the perimeter is 20."
+   "Read the rulers: 5 cm and 2 cm. The sides across are the same.",
+   "Start at the dot. Add each side once: 5 + 2 = 7. 7 + 5 = 12.",
+   "So 12 + 2 = 14. The perimeter is 14 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
-   "The perimeter is 20."
+   "The perimeter is 14 cm."
   ],
-  "answer": "The perimeter is 20."
+  "answer": "The perimeter is 14 cm.",
+  "note": "The answer key is empty. The answer (14 cm) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: one side of the square.",
+  "steps": [
+   "4 equal sides make 16 cm: ? + ? + ? + ? = 16.",
+   "Try 3: 3 + 3 + 3 + 3 = 12. Too short. Try 4.",
+   "So 4 + 4 + 4 + 4 = 16. One side is 4 cm."
+  ],
+  "why": "A square has 4 equal sides. The 4 sides add to the perimeter.",
+  "say": [
+   "A square has 4 equal sides.",
+   "Try a number 4 times.",
+   "One side is 4 cm."
+  ],
+  "answer": "One side is 4 cm.",
+  "note": "The answer key is empty. The answer (4 cm) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Read the ruler: 3 cm. All the sides are equal.",
+   "Start at the dot. Add each side once: 3 + 3 = 6. 6 + 3 = 9.",
+   "So 9 + 3 = 12. The perimeter is 12 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: 7 + 3 + 7 + 3 = ?",
+  "steps": [
+   "The 2 long sides are 7. The 2 short sides are 3.",
+   "Start at the dot. Add each side once: 7 + 3 = 10. 10 + 7 = 17.",
+   "So 17 + 3 = 20. 7 + 3 + 7 + 3 = 20."
+  ],
+  "why": "The sides go all the way around. We add each side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The sides add to 20."
+  ],
+  "answer": "7 + 3 + 7 + 3 = 20."
  },
  "pre-1": {
   "goal": "We find: 22 + 22 = .",

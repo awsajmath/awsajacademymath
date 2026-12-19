@@ -343,6 +343,22 @@
   ],
   "answer": "250 is less than halfway. Draw the arrow halfway between 0 and 500."
  },
+ "pre-2": {
+  "goal": "We find: 1,000 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means half.",
+   "1,000 is 10 hundreds.",
+   "Half of 10 hundreds is 5 hundreds.",
+   "So 1,000 ÷ 2 = 500."
+  ],
+  "why": "500 + 500 = 1,000.",
+  "say": [
+   "1,000 is 10 hundreds.",
+   "Half is 5 hundreds.",
+   "1,000 ÷ 2 = 500."
+  ],
+  "answer": "1,000 ÷ 2 = 500."
+ },
  "pre-1": {
   "goal": "We find: 100 ÷ 2.",
   "steps": [

@@ -2,18 +2,32 @@
  "warm-1": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "6 cm along the top, 4 cm down the side.",
-   "That is 4 rows of 6 square cm.",
-   "6 × 4 = 24.",
-   "So the area is 24 square cm."
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 square cm."
   ],
-  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
   "say": [
-   "Length times width.",
-   "6 × 4 = 24.",
-   "Say the square units."
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
   ],
   "answer": "The area is 24 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "Count the jumps: 7.",
+   "So 56 ÷ 8 = 7."
+  ],
+  "why": "7 × 8 = 56.",
+  "say": [
+   "How many 8s in 56?",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
  },
  "warm-3": {
   "goal": "We find: 5,031 − 2,784 = .",

@@ -606,7 +606,10 @@
   const SUP_ORDER = ['ell', 'tier2', 'np', 'cv', 'stuck'];
   function supHead(label) {
     const d = document.createElement('div'); d.className = 'g3own g3suph';
-    d.innerHTML = `<span class="g3pn" role="heading" aria-level="3">Support</span><small>Always open</small>` + (label ? `<span class="g3sup-lab">${esc(label)}</span>` : '');
+    d.innerHTML = `<span class="g3pn" role="heading" aria-level="3">Support</span><small>Always open</small>` + (label ? `<span class="g3sup-lab">${esc(label)}</span>` : '') +
+      `<button type="button" class="g3supfb" title="Feedback on the Support tab: tell us what is wrong or what you need"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>Feedback</button>`;
+    // Feedback on the Support tab (Tim 18 Dec: every new panel has feedback): the player's Feedback box, part "Support"
+    d.querySelector('.g3supfb').onclick = e => { e.stopPropagation(); const P = window.AwsajPlayer; if (P && P.feedback) P.feedback({ part: 'Support' + (label ? ' · ' + label : '') }); };
     return d;
   }
   function supBadge(n) {

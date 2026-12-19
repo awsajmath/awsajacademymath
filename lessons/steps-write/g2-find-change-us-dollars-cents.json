@@ -31,6 +31,21 @@
   ],
   "answer": "The total is 90 dh."
  },
+ "warm-3": {
+  "goal": "We find: 5 × 10 = ?",
+  "steps": [
+   "Count in 10s, 5 times: 10, 20, 30, 40, 50.",
+   "That is 5 jumps.",
+   "So 5 × 10 = 50."
+  ],
+  "why": "5 jumps of 10 land on 50.",
+  "say": [
+   "Count in 10s, 5 times.",
+   "10, 20, 30, 40, 50.",
+   "5 × 10 = 50."
+  ],
+  "answer": "5 × 10 = 50."
+ },
  "exit-0": {
   "goal": "We find: the change from QR 10.",
   "steps": [

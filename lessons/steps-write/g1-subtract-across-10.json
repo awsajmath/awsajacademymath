@@ -202,11 +202,11 @@
   "answer": "16 − 7 = 9."
  },
  "wedo-3": {
-  "goal": "We decide: is Jo right? True or false.",
+  "goal": "We decide: is Joud right? True or false.",
   "steps": [
    "9 is 3 and 6.",
    "13 − 3 = 10.",
-   "Jo added 6. We take away 6.",
+   "Joud added 6. We take away 6.",
    "10 − 6 = 4.",
    "So it is False. 13 − 9 = 4, not 16."
   ],

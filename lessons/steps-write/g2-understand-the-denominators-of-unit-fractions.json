@@ -333,34 +333,32 @@
  "warm-0": {
   "goal": "We find: 300 + 40 + 6 = ?",
   "steps": [
-   "Write each part in its place in a place value chart.",
    "300 is 3 hundreds. 40 is 4 tens. 6 is 6 ones.",
+   "Read the digits from the left.",
    "So 300 + 40 + 6 = 346."
   ],
-  "why": "Each part fills one place.",
+  "why": "Each part is one column's value. Together they make 346.",
   "say": [
-   "Each part fills one place.",
-   "Read the digits in order.",
-   "346."
+   "Each part in its column.",
+   "300 + 40 + 6 = 346."
   ],
   "answer": "300 + 40 + 6 = 346."
  },
  "warm-3": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 3: quarter past.",
-   "Count in 5s from the 12 to the 3: 5, 10, 15.",
-   "Find the short hand. It has just passed 4: the hour is 4.",
-   "So it is 4:15, quarter past 4."
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:15."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 4.",
   "say": [
-   "Long hand on 3: quarter past.",
-   "Short hand just past 4.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
    "It is 4:15."
   ],
-  "answer": "4:15",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 4:15."
  },
  "warm-1": {
   "goal": "We find: 64 − 23 = .",

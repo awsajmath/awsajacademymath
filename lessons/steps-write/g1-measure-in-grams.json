@@ -92,6 +92,21 @@
   "answer": "C is the lightest: 38 g.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
+ "warm-2": {
+  "goal": "We find: < or > for 45 and 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 45 < 54."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater than 45."
+  ],
+  "answer": "45 < 54."
+ },
  "exit-0": {
   "goal": "We find: the mass on the scale.",
   "steps": [

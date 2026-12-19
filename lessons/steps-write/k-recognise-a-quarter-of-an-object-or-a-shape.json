@@ -160,21 +160,21 @@
   "answer": "Cake A is cut into 4 equal parts."
  },
  "youdo-1": {
-  "goal": "We decide: is Max right that 4 parts show fourths?",
+  "goal": "We decide: is Majid right that 4 parts show fourths?",
   "steps": [
    "Count the parts: 4.",
    "Check: are the parts the same size?",
    "No. A thin part and a wide part are not equal.",
    "Not equal parts are not fourths.",
-   "So Max is not right: circle No."
+   "So Majid is not right: circle No."
   ],
   "why": "The shape has 4 parts, but they are not equal, so they are not fourths.",
   "say": [
    "Fourths must be 4 equal parts.",
    "4 parts, but not equal.",
-   "Max is not right."
+   "Majid is not right."
   ],
-  "answer": "Max is not right, because the 4 parts are not equal."
+  "answer": "Majid is not right, because the 4 parts are not equal."
  },
  "youdo-2": {
   "goal": "We find: the bar split into fourths.",

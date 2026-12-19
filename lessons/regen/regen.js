@@ -1009,7 +1009,7 @@
     label: 'Count in steps: complete the number track', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
     // Same is the plain count-on tier (not from 0, not the PK to-5 tier)
-    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (list[i].simple && !list[i].from0 && !list[i].upto) return i; return 1; },
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if ((list[i].simple || P.dir === 'back') && !list[i].from0 && !list[i].upto) return i; return 1; },
     tiers: function (P) {
       var all = [{ back: false, upto: 5, len: 5, grades: 'PK', simple: 1 }, { from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
         { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' },
@@ -1018,9 +1018,9 @@
       // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
       var key = P.grade + '|' + (P.step || 1);
       if (!SEQ_OK[key]) SEQ_OK[key] = all.map(function (t) { try { T.sequence.pick(mulberry(7), t, P); return true; } catch (e) { return false; } });
-      // params.dir 'on' (the lesson counts on): keep only the tiers that count on
+      // params.dir 'on' (the lesson counts on) or 'back' (it counts back): keep only the tiers that count that way
       var ok = all.filter(function (t, i) { return SEQ_OK[key][i]; }), way = ok.filter(function (t) { return !!t.back === (P.dir === 'back'); });
-      return P.dir === 'on' && way.length >= 2 ? way : ok;
+      return (P.dir === 'on' && way.length >= 2) || (P.dir === 'back' && way.length) ? way : ok;
     },
     pick: function (r, t, P) {
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = t.len || 6;
@@ -1036,7 +1036,8 @@
       }
       var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
       for (var tries = 0; tries < 600; tries++) {
-        var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
+        // a track that counts back may end at 0 (5, 4, 3, 2, 1, 0), as the lessons do
+        var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : t.back ? 0 : 3, Math.floor(cap / s) - len) * s;
         if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
         var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
         if (seq[len - 1] > cap) continue;
@@ -1310,6 +1311,15 @@
     }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
+    // choices.boxes (round 8): a row to circle AND answer boxes in one problem ("Saad says: 47 has 7 tens." Circle True or
+    // False, then "47 has [] tens."). Circle style only. core.ans are the boxes' answers (one per [] in the frame); the
+    // circled item is choices.right. p.answer = "False; 4"; answerParts, answerDigits and boxes stay the boxes' own.
+    var bx = null;
+    if (ch.boxes) {
+      if (ch.style !== 'circle' || ch.pre != null || ch.post != null) throw new Error('choices.boxes: a plain circle row only');
+      if (!p.boxes.length || (p.frame.match(/\[\]/g) || []).length !== p.boxes.length) throw new Error('choices.boxes: one [] in the frame for each box');
+      bx = { answer: p.answer, parts: p.answerParts, digits: p.answerDigits, boxes: p.boxes };
+    }
     if (ch.style === 'circle' || ch.style === 'picture') {
       // style 'picture' (strands/compare.js): the things drawn in the picture ARE the choices (PK cannot read words); the
       // child circles one in the picture, the items only name them for the key ("the pink worm (top)", or the letter A)
@@ -1323,6 +1333,12 @@
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
       if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
+      if (bx) {
+        p.choices.boxes = true;
+        p.answer = right + '; ' + bx.answer; p.answerParts = bx.parts; p.answerDigits = bx.digits; p.boxes = bx.boxes;
+        p.key.answer = right + ' (circled); ' + bx.answer; p.key.parts = bx.parts;
+        p.readAloud = [p.story, p.prompt, it.join(' or ') + '.', p.frame.replace(/\[\]/g, 'blank')].filter(Boolean).join(' ');
+      }
       return;
     }
     var L = LETTERS[ch.right];
@@ -1366,7 +1382,10 @@
   }
   // a choice problem with no frame keeps its claim in the story (Saad says: "..."), so the story counts there
   // a rows card (True or False on each line) is told apart by its lines too: two cards with new sentences are new problems
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') : ''); }
+  // a word circled in a sentence (choices.pre / post: "4 is [less than] 5.") is told apart by its sentence, and a drawing the
+  // teacher checks (meta.check 'teacher', types/pk.js) by its picture: the things given to copy or count on from
+  // a claim to circle with boxes after it (choices.boxes) is told apart by its claim (the story) too
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && p.meta.check === 'teacher' ? '|' + p.picture : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {

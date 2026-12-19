@@ -43,6 +43,23 @@
   ],
   "answer": "2 feet = 24 inches."
  },
+ "warm-0": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "3 o’clock: yes.",
+   "Half past 3: no. The long hand is not on 6.",
+   "So circle 3 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The time is 3 o’clock. Circle 3 o’clock."
+ },
  "exit-1": {
   "goal": "We find: how long the crayon is in inches.",
   "steps": [

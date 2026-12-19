@@ -1,20 +1,34 @@
 {
- "warm-1": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 3 × 10 = ?",
   "steps": [
-   "The long hand is at the 6: half past.",
-   "The short hand has just passed 4.",
-   "4:30 is 30 minutes past 4: half past 4.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 3 × 10 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "3 × 10 = 30."
+  ],
+  "answer": "3 × 10 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 4 and 5. It has gone past 4.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 4:30."
   ],
-  "why": "Half past means the long hand has gone halfway round, to the 6.",
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 4.",
   "say": [
-   "Long hand on 6: half past.",
-   "Short hand past 4.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
    "It is 4:30."
   ],
-  "answer": "4:30",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 4:30."
  },
  "ido-0": {
   "goal": "We find: the fourths in line with 1/2.",

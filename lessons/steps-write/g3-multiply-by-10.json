@@ -282,20 +282,20 @@
   "answer": "14 and 67."
  },
  "youdo-7": {
-  "goal": "We find: how much farther Ben walks than Eva.",
+  "goal": "We find: how much farther Bilal walks than Eman.",
   "steps": [
-   "Ben walks 10 times as far: 60 × 10.",
+   "Bilal walks 10 times as far: 60 × 10.",
    "× 10: digits move 1 place left. 600 m.",
    "Compare: 600 − 60 = 540.",
-   "So Ben walks 540 m farther."
+   "So Bilal walks 540 m farther."
   ],
-  "why": "Ben walks 600 m and Eva 60 m: 600 − 60 = 540.",
+  "why": "Bilal walks 600 m and Eman 60 m: 600 − 60 = 540.",
   "say": [
    "60 × 10 = 600.",
    "600 − 60 = 540.",
    "540 m farther."
   ],
-  "answer": "Ben walks 540 m farther (600 − 60 = 540)."
+  "answer": "Bilal walks 540 m farther (600 − 60 = 540)."
  },
  "pre-0": {
   "goal": "We find: 5 tens = ?",
@@ -315,37 +315,48 @@
  "pre-2": {
   "goal": "We find: the value of the 4 in 142.",
   "steps": [
-   "Write 142 in a place value chart.",
-   "The 4 is in the tens place.",
-   "4 tens is 40.",
+   "Find the 4 in 142.",
+   "The 4 is in the tens column.",
    "So the 4 is worth 40."
   ],
-  "why": "The 4 is in the tens place, so it is worth 4 tens.",
+  "why": "The 4 is in the tens column: 4 tens is 40.",
   "say": [
-   "Find the 4.",
-   "It is in the tens.",
-   "It is worth 40."
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
   ],
-  "answer": "The 4 in 142 is worth 40."
+  "answer": "The 4 is worth 40."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
  },
  "warm-3": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 7.",
-   "The 6 is 30 minutes.",
-   "Count on in 5s to the 7: 35.",
-   "Find the short hand. It has just passed 11: the hour is 11.",
-   "So it is 11:35."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 11 and 12. It has gone past 11. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 11:35."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 11.",
   "say": [
-   "Long hand on 7.",
-   "Count in 5s: 35 minutes.",
-   "The hour is 11.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 11.",
    "It is 11:35."
   ],
-  "answer": "11:35",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 11:35."
  },
  "warm-1": {
   "goal": "We find: 472 + 156.",

@@ -31,22 +31,36 @@
   ],
   "answer": "The total is QR 15 and 75 dh."
  },
- "warm-1": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
   "steps": [
-   "Find the long hand. It is at the 9: quarter to.",
-   "Count in 5s to the 9: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
-   "Find the short hand. It is just before 4, so the hour is 3.",
-   "So it is 3:45, quarter to 4."
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
   ],
-  "why": "The short hand has not reached 4 yet, so the hour is still 3.",
+  "why": "6 jumps of 8 land on 48.",
   "say": [
-   "Long hand on 9: 45 minutes.",
-   "The hour is 3.",
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
    "It is 3:45."
   ],
-  "answer": "3:45 (quarter to 4)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 3:45 (quarter to 4)."
  },
  "ido-2": {
   "goal": "We find: how many more steps Ali walks than Huda.",

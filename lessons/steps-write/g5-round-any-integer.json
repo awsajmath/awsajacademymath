@@ -318,6 +318,52 @@
   ],
   "answer": "The greatest is 74,999."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 10,000 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means half.",
+   "10,000 is 10 thousands. Half of 10 is 5.",
+   "Half of 10 thousands is 5 thousands.",
+   "So 10,000 ÷ 2 = 5,000."
+  ],
+  "why": "5,000 + 5,000 = 10,000.",
+  "say": [
+   "Half of 10 is 5.",
+   "10,000 ÷ 2 = 5,000."
+  ],
+  "answer": "10,000 ÷ 2 = 5,000."
+ },
+ "warm-3": {
+  "goal": "We find: 46 rounded to the nearest 10.",
+  "steps": [
+   "46 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "46 is after halfway.",
+   "46 is nearer 50 than 40.",
+   "So 46 rounds to 50."
+  ],
+  "why": "46 is after halfway, 45, so it is nearer 50.",
+  "say": [
+   "46 is between 40 and 50.",
+   "It is after halfway.",
+   "46 rounds to 50."
+  ],
+  "answer": "46 rounds to 50."
+ },
  "warm-2": {
   "goal": "We find: 45,662 − 28,915 = .",
   "steps": [

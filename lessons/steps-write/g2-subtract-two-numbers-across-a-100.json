@@ -16,6 +16,36 @@
   ],
   "answer": "90 − 40 = 50."
  },
+ "pre-1": {
+  "goal": "We find: the missing part in 537 = 400 + ? + 7.",
+  "steps": [
+   "400 uses 4 of the 5 hundreds. Exchange the last one for 10 tens.",
+   "10 tens and 3 tens make 13 tens.",
+   "So 537 = 400 + 130 + 7."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 13 tens."
+  ],
+  "answer": "The missing part is 130. 537 = 400 + 130 + 7."
+ },
+ "warm-1": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
+ },
  "warm-2": {
   "goal": "We find: what is left when 20 dh is taken from 50 dh.",
   "steps": [

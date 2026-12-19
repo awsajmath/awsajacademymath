@@ -16,6 +16,54 @@
   ],
   "answer": "12 − 3 = 9, then 9 − 0.6 = 8.4. 12 − 3.6 = 8.4."
  },
+ "pre-0": {
+  "goal": "We find: the missing part in 2.3 = 2 + ?.",
+  "steps": [
+   "Write 2.3 in a place value chart.",
+   "The 2 is the ones part.",
+   "The 3 is in the tenths: write 0, the decimal point, then the digit.",
+   "So 2.3 = 2 + 0.3."
+  ],
+  "why": "2.3 is 2 ones and 3 tenths.",
+  "say": [
+   "2 is the ones.",
+   "3 is in the tenths.",
+   "2.3 = 2 + 0.3."
+  ],
+  "answer": "2.3 = 2 + 0.3."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 682 rounded to the nearest 10.",
+  "steps": [
+   "682 is between 680 and 690.",
+   "Mark halfway: 685.",
+   "682 is before halfway.",
+   "682 is nearer 680 than 690.",
+   "So 682 rounds to 680."
+  ],
+  "why": "682 is before halfway, 685, so it is nearer 680.",
+  "say": [
+   "682 is between 680 and 690.",
+   "It is before halfway.",
+   "682 rounds to 680."
+  ],
+  "answer": "682 rounds to 680."
+ },
  "youdo-6": {
   "goal": "We find: the total cost, then Sara's change.",
   "steps": [

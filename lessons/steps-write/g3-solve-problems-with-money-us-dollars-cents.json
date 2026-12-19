@@ -13,6 +13,35 @@
   ],
   "answer": "1 m = 100 cm."
  },
+ "warm-0": {
+  "goal": "We find: 4 × 9 = ?",
+  "steps": [
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "That is 4 jumps.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "4 jumps of 9 land on 36.",
+  "say": [
+   "Count in 9s, 4 times.",
+   "9, 18, 27, 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36."
+ },
+ "warm-3": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
  "exit-0": {
   "goal": "We find: the difference between the two amounts.",
   "steps": [

@@ -14,20 +14,49 @@
   "answer": "B, the melon, is heavier."
  },
  "warm-2": {
-  "goal": "We find: the perimeter of a 6 cm by 2 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 6, 2, 6 and 2 cm.",
-   "Add the length and the width: 6 + 2 = 8.",
-   "Double it: 2 × 8 = 16.",
-   "So the perimeter is 16 cm."
+   "Label every side: 6, 2, 6 and 2 cm.",
+   "Add: 6 + 2 = 8. 8 + 6 = 14.",
+   "So 14 + 2 = 16. The perimeter is 16 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 5 cm and 4 cm. That makes 4 rows of 5 squares.",
+   "4 rows of 5: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The area is 20 square cm."
+  ],
+  "why": "4 rows of 5 squares is 4 × 5. Area counts every square inside.",
+  "say": [
+   "4 rows of 5.",
+   "Count in 5s, 4 jumps.",
+   "The area is 20 square cm."
+  ],
+  "answer": "The area is 20 square cm."
+ },
+ "warm-3": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
  },
  "exit-0": {
   "goal": "We find: the mass on the scale.",

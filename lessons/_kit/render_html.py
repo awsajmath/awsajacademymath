@@ -328,7 +328,9 @@ def slide_text(t, has_pic):
     m = re.match(r"^((?:circle|choose|tick)\b[^:?]*?)\s*:\s*(.+?)\s*[.?]?$", t, re.I)
     if m and "___" not in t:                                     # "Circle the time: 2 o'clock or half past 2?" (Tim, 4 Dec)
         o = _opts(m.group(2))
-        if o and re.search(r"\bor\b", m.group(2)): return esc(m.group(1)) + ".", _boxes(o)
+        # a list with "or", or a comma list ("Circle the greatest: 0.6, 0.06, 0.66.", "Circle the greater number: 17, 13.";
+        # Tim's feedback #6, 18 Dec: the slide showed the numbers as one line of text, nothing to circle)
+        if o and (re.search(r"\bor\b", m.group(2)) or "," in m.group(2)): return esc(m.group(1)) + ".", _boxes(o)
     if re.match(r"which\b", t, re.I) and not _HOW.search(t) and "___" not in t:
         m = re.match(r"^(Which\b[^:?]*?)\s*:\s*(.+?)\?$", t) or re.match(r"^(Which\b[^:?]*?),\s*(.+\bor\b.+?)\?$", t)
         if m:

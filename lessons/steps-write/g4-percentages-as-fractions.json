@@ -325,6 +325,20 @@
   ],
   "answer": "No. It works only when the denominator is 100: 3/10 is 30%, not 3%."
  },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
  "warm-3": {
   "goal": "We find: 532 − 164 = .",
   "steps": [

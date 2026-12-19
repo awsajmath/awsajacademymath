@@ -1,19 +1,32 @@
 {
  "warm-1": {
-  "goal": "We find: the perimeter of a 6 cm by 4 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 6, 4, 6 and 4 cm.",
-   "Add the length and the width: 6 + 4 = 10.",
-   "Double it: 2 × 10 = 20.",
-   "So the perimeter is 20 cm."
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  },
  "warm-3": {
   "goal": "We find: 604 − 275 = .",

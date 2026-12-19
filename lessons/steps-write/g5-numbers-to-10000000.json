@@ -1,4 +1,20 @@
 {
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 m and 5 m. That makes 5 rows of 8 squares.",
+   "5 rows of 8: 5 × 8.",
+   "Count in 8s, 5 jumps: 8, 16, 24, 32.",
+   "So 5 × 8 = 40. The area is 40 square meters."
+  ],
+  "why": "5 rows of 8 squares is 5 × 8. Area counts every square inside.",
+  "say": [
+   "5 rows of 8.",
+   "Count in 8s, 5 jumps.",
+   "The area is 40 square meters."
+  ],
+  "answer": "The area is 40 square meters."
+ },
  "exit-0": {
   "goal": "We find: the numeral for three million, twenty thousand, five hundred three.",
   "steps": [
@@ -322,22 +338,6 @@
    "Or the 2 moves."
   ],
   "answer": "hundred thousands and ten thousands. Without the zeros the 2 moves to the wrong place (fifty-two thousand)."
- },
- "warm-1": {
-  "goal": "We find: the area of the rectangle.",
-  "steps": [
-   "8 m along the top, 5 m down the side.",
-   "That is 5 rows of 8 square m.",
-   "8 × 5 = 40.",
-   "So the area is 40 square m."
-  ],
-  "why": "Each row has 8 squares and there are 5 rows, so multiply.",
-  "say": [
-   "Length times width.",
-   "8 × 5 = 40.",
-   "Say the square units."
-  ],
-  "answer": "The area is 40 square m."
  },
  "warm-3": {
   "goal": "We find: the total of QR 4.75 and QR 2.50.",

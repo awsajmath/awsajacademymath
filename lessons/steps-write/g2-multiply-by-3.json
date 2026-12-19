@@ -16,17 +16,15 @@
   "answer": "50 − 20 = 30."
  },
  "warm-1": {
-  "goal": "We find: the number with 1 hundred, 4 tens, 9 ones.",
+  "goal": "We find: the number for 1 hundred, 4 tens, 9 ones.",
   "steps": [
-   "1 hundred is 100.",
-   "4 tens: count on 110, 120, 130, 140.",
-   "9 ones: count on 141, 142, 143, 144, 145, 146, 147, 148, 149.",
+   "Hundreds: 1. Tens: 4. Ones: 9.",
+   "Read the digits from the left.",
    "So the number is 149."
   ],
-  "why": "1 is in the hundreds, 4 in the tens, 9 in the ones.",
+  "why": "Each count is the digit in its column: 1 hundred, 4 tens and 9 ones is 149.",
   "say": [
-   "1 hundred is 100.",
-   "4 tens, 9 ones.",
+   "Each count in its column.",
    "The number is 149."
   ],
   "answer": "The number is 149."
@@ -47,17 +45,18 @@
   "answer": "The money is 55 dirhams."
  },
  "warm-3": {
-  "goal": "We decide: is it half past 5 or 5 o’clock?",
+  "goal": "We decide: which time the clock shows.",
   "steps": [
-   "Look at the long hand. It is on 6.",
-   "The long hand on 6 means half past.",
-   "The short hand is just past 5.",
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 5 and 6. It has gone past 5.",
+   "Half past 5: yes.",
+   "5 o’clock: no. The long hand is not on 12.",
    "So the time is half past 5."
   ],
-  "why": "The long hand on 6 is half way round, and the short hand is past 5.",
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
   "say": [
    "The long hand is on 6.",
-   "That is half past.",
+   "That means half past.",
    "It is half past 5."
   ],
   "answer": "The time is half past 5."
@@ -161,9 +160,9 @@
   "answer": "The missing numbers are 15, 18, 21, 24, 27, and 9 × 3 = 27."
  },
  "wedo-3": {
-  "goal": "We find: Jack knows 5 × 3 = 15. Use it to find 6 × 3.",
+  "goal": "We find: Jassim knows 5 × 3 = 15. Use it to find 6 × 3.",
   "steps": [
-   "Jack knows 5 × 3 = 15.",
+   "Jassim knows 5 × 3 = 15.",
    "6 × 3 is 1 more group of 3.",
    "Add 3: 15 + 3 = 18.",
    "So 6 × 3 = 15 + 3 = 18."
@@ -281,22 +280,22 @@
   "answer": "3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
  },
  "youdo-6": {
-  "goal": "We decide: Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct?",
+  "goal": "We decide: Dana says 6 groups of 3 is 6 more than 5 groups of 3. Is Dana correct?",
   "steps": [
    "Find 5 × 3: 3, 6, 9, 12, 15.",
    "Find 6 × 3: one more 3 makes 18.",
    "From 15 to 18 is 3 more.",
-   "Dora said 6 more. That is not right.",
-   "So No, Dora is not correct. It is 3 more."
+   "Dana said 6 more. That is not right.",
+   "So No, Dana is not correct. It is 3 more."
   ],
   "why": "One more group of 3 adds 3, not 6: 15, then 18.",
   "say": [
    "One more group of 3.",
    "15, then 18.",
    "It is 3 more, not 6.",
-   "Dora is not correct."
+   "Dana is not correct."
   ],
-  "answer": "No, Dora is not correct, because it is 3 more."
+  "answer": "No, Dana is not correct, because it is 3 more."
  },
  "youdo-7": {
   "goal": "We find: use 10 × 3 = 30 to find 12 × 3.",
@@ -348,5 +347,21 @@
    "6 × 3 = 18."
   ],
   "answer": "The missing numbers are 9, 12, 15, 18, and 6 × 3 = 18."
+ },
+ "ido-1": {
+  "goal": "We find: 3 × 3 three ways.",
+  "steps": [
+   "Array: 3 rows of 3 dots.",
+   "Number line: 3 jumps of 3: 3, 6, 9.",
+   "Bar: 3 equal parts of 3.",
+   "So 3 × 3 = 9."
+  ],
+  "why": "The array, the number line and the bar all show 3 groups of 3.",
+  "say": [
+   "Each jump is 3.",
+   "3, 6, 9.",
+   "3 × 3 = 9."
+  ],
+  "answer": "3 × 3 = 9."
  }
 }

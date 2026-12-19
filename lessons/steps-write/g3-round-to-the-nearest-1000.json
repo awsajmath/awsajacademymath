@@ -320,6 +320,34 @@
   ],
   "answer": "The numbers that round to 3,000: 2,500, 2,950, 3,499."
  },
+ "warm-0": {
+  "goal": "We find: 8 × 5 = ?",
+  "steps": [
+   "Count in 5s, 8 times: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "That is 8 jumps.",
+   "So 8 × 5 = 40."
+  ],
+  "why": "8 jumps of 5 land on 40.",
+  "say": [
+   "Count in 5s, 8 times.",
+   "8 × 5 = 40."
+  ],
+  "answer": "8 × 5 = 40."
+ },
+ "warm-3": {
+  "goal": "We find: 2 × 3 × 4 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 2 × 3 = 6.",
+   "Then 6 × 4: count in 6s, 4 times: 6, 12, 18, 24.",
+   "So 2 × 3 × 4 = 24."
+  ],
+  "why": "2 × 3 = 6 and 6 × 4 = 24.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 4 = 24."
+  ],
+  "answer": "2 × 3 × 4 = 24."
+ },
  "warm-2": {
   "goal": "We find: 7 fourths as a mixed number.",
   "steps": [

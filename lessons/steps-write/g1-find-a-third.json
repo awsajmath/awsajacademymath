@@ -341,21 +341,19 @@
   "answer": "The total is 21 dh."
  },
  "warm-2": {
-  "goal": "We find: the hour for half past.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand first.",
-   "The long hand is at the 6: half past.",
-   "The short hand has just passed 3.",
-   "So it is half past 3. Write 3."
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "So the time is half past 3."
   ],
-  "why": "The long hand shows the minutes; the short hand shows the hour.",
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
   "say": [
-   "Long hand on 6.",
-   "Half past.",
-   "The short hand tells the hour."
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 3."
   ],
-  "answer": "half past 3 (write 3)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is half past 3."
  },
  "pre-1": {
   "goal": "We find: how many on each plate when we share 9 onto 3.",

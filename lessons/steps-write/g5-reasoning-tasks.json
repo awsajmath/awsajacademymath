@@ -34,6 +34,37 @@
   ],
   "answer": "A rectangle is sometimes a square, only when all 4 sides are equal."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Khadija right that 3.4 × 10 = 3.40?",
+  "steps": [
+   "Put 3.4 on a place value chart.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 ones become 3 tens. 4 tenths become 4 ones.",
+   "3.40 is the same as 3.4. It did not change.",
+   "So circle False. 3.4 × 10 = 34."
+  ],
+  "why": "Each digit is 10 times bigger.",
+  "say": [
+   "Digits move 1 place left.",
+   "3.4 × 10 = 34.",
+   "It is false."
+  ],
+  "answer": "False. 3.4 × 10 = 34."
+ },
  "exit-1": {
   "goal": "We decide: is 0.6 greater than 0.58?",
   "steps": [

@@ -1,4 +1,49 @@
 {
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 12, 5, 12 and 5 cm.",
+   "Add: 12 + 5 = 17. 17 + 12 = 29.",
+   "So 29 + 5 = 34. The perimeter is 34 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 34 cm."
+  ],
+  "answer": "The perimeter is 34 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Eman right that 3,257 × 4 = 13,024 is wrong?",
+  "steps": [
+   "Only the ones digits make the ones.",
+   "7 × 4 = 28, so the ones digit is 8.",
+   "13,024 ends in 4, not 8.",
+   "So circle True. 7 × 4 = 28, so the ones digit is 8."
+  ],
+  "why": "3,257 × 4 = 13,028, which ends in 8.",
+  "say": [
+   "7 × 4 = 28.",
+   "It ends in 8.",
+   "It is true."
+  ],
+  "answer": "True. 7 × 4 = 28, so the ones digit is 8."
+ },
  "warm-1": {
   "goal": "We find: the value of the 6 in 365,021.",
   "steps": [
@@ -14,22 +59,6 @@
    "It is worth 60,000."
   ],
   "answer": "The 6 in 365,021 is worth 60,000."
- },
- "warm-2": {
-  "goal": "We find: the perimeter of a 12 cm by 5 cm rectangle.",
-  "steps": [
-   "Opposite sides are equal: 12, 5, 12 and 5 cm.",
-   "Add the length and the width: 12 + 5 = 17.",
-   "Double it: 2 × 17 = 34.",
-   "So the perimeter is 34 cm."
-  ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
-  "say": [
-   "Label every side.",
-   "Add each side once.",
-   "The perimeter is 34 cm."
-  ],
-  "answer": "The perimeter is 34 cm."
  },
  "pre-0": {
   "goal": "We find: 147 × 6.",

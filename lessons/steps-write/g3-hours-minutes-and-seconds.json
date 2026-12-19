@@ -289,14 +289,13 @@
   "answer": "2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes."
  },
  "warm-2": {
-  "goal": "We find: the perimeter of a 6 cm by 4 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 6, 4, 6 and 4 cm.",
-   "Add the length and the width: 6 + 4 = 10.",
-   "Double it: 2 × 10 = 20.",
-   "So the perimeter is 20 cm."
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
@@ -304,40 +303,52 @@
   ],
   "answer": "The perimeter is 20 cm."
  },
- "pre-2": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
   "steps": [
-   "Find the long hand. It is on the 2.",
-   "Count in 5s to the 2: 5, 10.",
-   "Find the short hand. It has passed 3 but not 4.",
-   "So it is 3:10."
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
   ],
-  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "why": "6 jumps of 7 land on 42.",
   "say": [
-   "The hour is 3.",
-   "The minutes are 10.",
-   "It is 3:10."
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
   ],
-  "answer": "3:10",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "6 × 7 = 42."
  },
  "warm-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is on the 7.",
-   "Count in 5s to the 7: 5, 10, 15, 20, 25, 30, 35.",
-   "Find the short hand. It has passed 4 but not 5.",
-   "Check: count back from the 12. It is 25 minutes to 5.",
-   "So it is 4:35."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
   ],
-  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
   "say": [
-   "The hour is 4.",
-   "The minutes are 35.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
    "It is 4:35."
   ],
-  "answer": "4:35",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 4:35."
+ },
+ "pre-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:10."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:10."
+  ],
+  "answer": "The time is 3:10."
  },
  "warm-3": {
   "goal": "We find: 456 + 275.",

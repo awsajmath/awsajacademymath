@@ -236,18 +236,18 @@
  "youdo-3": {
   "goal": "We find: the number for each number name.",
   "steps": [
-   "One hundred twelve is 100 and 12: 112.",
-   "One hundred twenty is 100 and 20: 120.",
-   "One hundred five is 100 and 5. No tens: 105.",
+   "One hundred twelve: 1 hundred. \"Twelve\" goes over the tens and ones together.",
+   "One hundred twenty: 1 hundred. \"Twenty\" is 2 tens. No ones: write 0.",
+   "One hundred five: 1 hundred. No tens: write 0. \"Five\" is 5 ones.",
    "So one hundred twelve: 112. One hundred twenty: 120. One hundred five: 105."
   ],
-  "why": "Each number has 1 hundred, then its tens and ones.",
+  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
   "say": [
-   "One hundred twelve is 112.",
-   "One hundred twenty is 120.",
-   "One hundred five is 105."
+   "Hundred goes in the hundreds.",
+   "Twelve fills the tens and ones.",
+   "No part? Write 0."
   ],
-  "answer": "The numbers are 112, 120 and 105."
+  "answer": "112, 120 and 105."
  },
  "youdo-4": {
   "goal": "We find: the missing numbers when we count back from 120.",
@@ -381,16 +381,16 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
-  "goal": "We find: the greatest of 46, 64 and 40.",
+  "goal": "We find: the greatest number, 46, 64 or 40.",
   "steps": [
-   "Tens: 4, 6 and 4.",
-   "46 and 40: ones 6 and 0.",
-   "So circle 64."
+   "Compare the tens: 4, 6 and 4.",
+   "6 tens is the most. 46 and 40 have only 4 tens.",
+   "So 64 is the greatest. Circle 64."
   ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "why": "The tens decide first: 6 tens is more than 4 tens.",
   "say": [
+   "Start at the left.",
    "Compare the tens first.",
-   "The first different place decides.",
    "64 is the greatest."
   ],
   "answer": "64 is the greatest number."

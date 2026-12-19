@@ -1,19 +1,49 @@
 {
  "warm-3": {
-  "goal": "We find: the perimeter of a 6 cm by 4 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 6, 4, 6 and 4 cm.",
-   "Add the length and the width: 6 + 4 = 10.",
-   "Double it: 2 × 10 = 20.",
-   "So the perimeter is 20 cm."
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ },
+ "warm-1": {
+  "goal": "We find: 6.47 rounded to the nearest whole number.",
+  "steps": [
+   "6.47 is between 6 and 7.",
+   "Mark halfway: 6.5.",
+   "6.47 is before halfway.",
+   "6.47 is nearer 6 than 7.",
+   "So 6.47 rounds to 6."
+  ],
+  "why": "6.47 is before halfway, 6.5, so it is nearer 6.",
+  "say": [
+   "6.47 is between 6 and 7.",
+   "It is before halfway.",
+   "6.47 rounds to 6."
+  ],
+  "answer": "6.47 rounds to 6."
  },
  "exit-0": {
   "goal": "We find: the temperature on the thermometer.",

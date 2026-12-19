@@ -286,37 +286,53 @@
   "note": "The card's choice list runs together in the lesson text (6448). The numbers 64 and 48 are read from the guide and key."
  },
  "youdo-7": {
-  "goal": "We find: Eva's number between 20 and 25 with only two factors.",
+  "goal": "We find: Eman's number between 20 and 25 with only two factors.",
   "steps": [
    "Only 2 factors means 1 and itself.",
    "21 = 3 × 7. More factors.",
    "22 = 2 × 11. More factors.",
    "24 = 2 × 12. More factors.",
    "23: only 1 × 23.",
-   "So Eva's number is 23."
+   "So Eman's number is 23."
   ],
   "why": "23 has only 2 factors: 1 and 23.",
   "say": [
    "Only 2 factors means prime.",
    "21, 22 and 24 have more.",
-   "Eva's number is 23."
+   "Eman's number is 23."
   ],
-  "answer": "Eva's number is 23."
+  "answer": "Eman's number is 23."
  },
  "warm-0": {
   "goal": "We find: 4,000 + 300 + 6 = ?",
   "steps": [
    "4,000 is 4 thousands. 300 is 3 hundreds. 6 is 6 ones.",
-   "No tens: write 0 there.",
+   "There are no tens. Write 0 in that column.",
+   "Read the digits from the left.",
    "So 4,000 + 300 + 6 = 4,306."
   ],
-  "why": "Each part fills one place; 0 holds the tens.",
+  "why": "Each part is one column's value. Together they make 4,306.",
   "say": [
-   "Each part fills one place.",
-   "Write 0 in an empty place.",
-   "4,306."
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "4,000 + 300 + 6 = 4,306."
   ],
   "answer": "4,000 + 300 + 6 = 4,306."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 8 = ?",
+  "steps": [
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "That is 3 jumps.",
+   "So 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "Count in 8s, 3 times.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 8 = 24."
  },
  "warm-1": {
   "goal": "We find: 5,316 + 2,450 = .",

@@ -35,20 +35,32 @@
  "warm-3": {
   "goal": "We find: the greater number, 0.45 or 0.5.",
   "steps": [
-   "Line up the decimal points.",
-   "Write 0.5 as 0.50. A 0 at the end keeps the value.",
-   "Ones: 0 and 0. The same.",
-   "Tenths: 4 and 5. 4 tenths is less than 5 tenths.",
-   "So circle 0.5."
+   "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 4 and 5.",
+   "4 is less than 5.",
+   "So 0.5 is greater. Circle 0.5."
   ],
-  "why": "The tenths decide: 5 tenths is more than 4 tenths, so 0.5 is greater.",
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
   "say": [
-   "Start at the greatest place.",
-   "The first different place decides.",
-   "0.5 is the greater."
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.5 is greater."
   ],
-  "answer": "0.5 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "0.5 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "9 ÷ 4 = 2 r 1. Exchange: 1 small before the next digit. 16 ÷ 4 = 4.",
+   "So 96 ÷ 4 = 24."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
  },
  "exit-0": {
   "goal": "We find: two million, eighty-three thousand, twelve in digits, and half a million.",
@@ -364,21 +376,6 @@
    "1,070,012."
   ],
   "answer": "False: 1,070,012. Seventy thousand is 070 in the thousands part."
- },
- "warm-0": {
-  "goal": "We find: 96 ÷ 4.",
-  "steps": [
-   "Tens: 9 ÷ 4 = 2 r 1. Exchange 1 ten for 10 ones.",
-   "Ones: 16 ÷ 4 = 4.",
-   "So 96 ÷ 4 = 24."
-  ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
-  "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
-  ],
-  "answer": "96 ÷ 4 = 24."
  },
  "pre-1": {
   "goal": "We find: where the commas go in 4326509.",

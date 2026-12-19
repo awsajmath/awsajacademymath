@@ -30,13 +30,13 @@
   "answer": "1 minute = 60 seconds."
  },
  "ido-0": {
-  "goal": "We find: how long Eva walks.",
+  "goal": "We find: how long Eman walks.",
   "steps": [
    "Start at 3:06.",
    "Jump to 3:10: 4 minutes.",
    "Jump to 3:45: 35 minutes.",
    "Add the jumps: 4 + 35 = 39 minutes.",
-   "So Eva walks 39 minutes."
+   "So Eman walks 39 minutes."
   ],
   "why": "The jumps 4 minutes + 35 minutes make 39 minutes.",
   "say": [
@@ -44,7 +44,7 @@
    "Jump to 3:10 first.",
    "It is 39 minutes."
   ],
-  "answer": "Eva walks 39 minutes."
+  "answer": "Eman walks 39 minutes."
  },
  "ido-1": {
   "goal": "We find: the end time of the film.",
@@ -113,13 +113,13 @@
   "answer": "The PE lesson lasts 35 minutes."
  },
  "wedo-2": {
-  "goal": "We find: how long Sam watches TV.",
+  "goal": "We find: how long Saad watches TV.",
   "steps": [
    "Homework: start at 3:45. Jump 15 minutes to 4:00.",
    "Jump 35 more minutes to 4:35. Homework ends.",
    "TV: 4:35 to 5:00 is 25 minutes.",
    "5:00 to 5:15 is 15 minutes. 25 + 15 = 40.",
-   "So Sam watches TV for 40 minutes."
+   "So Saad watches TV for 40 minutes."
   ],
   "why": "TV is the gap from 4:35, when homework ends, to 5:15.",
   "say": [
@@ -127,7 +127,7 @@
    "TV is the gap to 5:15.",
    "25 + 15 = 40 minutes."
   ],
-  "answer": "Sam watches TV for 40 minutes."
+  "answer": "Saad watches TV for 40 minutes."
  },
  "wedo-3": {
   "goal": "We find: the time the cake comes out.",
@@ -165,18 +165,18 @@
  "youdo-1": {
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
-   "The long hand counts minutes in 5s.",
-   "Count in 5s to 40: 5, 10 ... 40. That is the 8.",
-   "The short hand is between 10 and 11.",
-   "So draw the long hand on 8 and the short hand between 10 and 11."
+   "10:40 is 40 minutes past 10.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."
   ],
-  "why": "40 minutes is 8 jumps of 5, and 10:40 is after 10 but before 11.",
+  "why": "40 minutes past 10: the long hand counts the minutes, and the short hand has gone past 10.",
   "say": [
-   "The long hand shows minutes.",
-   "40 minutes is on the 8.",
-   "The short hand is past 10."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10:40."
   ],
-  "answer": "The long hand is on 8. The short hand is between 10 and 11."
+  "answer": "The long hand points to 8. The short hand is between 10 and 11."
  },
  "youdo-3": {
   "goal": "We find: the minutes in three quarters of an hour, and the end time.",
@@ -197,7 +197,7 @@
   "answer": "It is 45 minutes. The show ends at 8:15 p.m."
  },
  "youdo-6": {
-  "goal": "We find: how long Annie’s homework lasts.",
+  "goal": "We find: how long Amna’s homework lasts.",
   "steps": [
    "90 minutes is 60 + 30: 1 hour and 30 minutes.",
    "Film: start at 3:30. Jump 1 hour to 4:30.",
@@ -326,5 +326,51 @@
    "Half of 30 is 15."
   ],
   "answer": "Half of 30 = 15."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 5 = ?",
+  "steps": [
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 7 × 5 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "7 × 5 = 35."
+  ],
+  "answer": "7 × 5 = 35."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:35."
+  ],
+  "answer": "The time is 4:35."
+ },
+ "pre-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 10 and 11. It has gone past 10. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 10:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 10.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 10.",
+   "It is 10:20."
+  ],
+  "answer": "The time is 10:20."
  }
 }

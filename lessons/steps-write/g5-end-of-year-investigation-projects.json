@@ -1,20 +1,18 @@
 {
  "youdo-1": {
-  "goal": "We find: the perimeter of the rectangle.",
+  "goal": "We find: the perimeter of the garden bed.",
   "steps": [
-   "Opposite sides are equal: 6, 4, 6 and 4 m.",
-   "Add the length and the width: 6 + 4 = 10.",
-   "Double it: 2 × 10 = 20.",
-   "So the perimeter is 20 m."
+   "A rectangle has 2 long sides and 2 short sides: 6 m and 4 m.",
+   "Start at the dot. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 m."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 20 m."
   ],
-  "answer": "The perimeter is 20 m.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 20 m."
  },
  "pre-1": {
   "goal": "We find: the area of the rectangle.",

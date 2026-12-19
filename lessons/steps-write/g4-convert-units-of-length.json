@@ -313,6 +313,34 @@
   ],
   "answer": "6/10 = 0.6."
  },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "pre-0": {
+  "goal": "We find: 7 × 10 = ?",
+  "steps": [
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "That is 7 jumps.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
  "warm-3": {
   "goal": "We find: 508 + 294.",
   "steps": [

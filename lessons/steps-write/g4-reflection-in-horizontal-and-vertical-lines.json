@@ -1,4 +1,35 @@
 {
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ },
+ "warm-3": {
+  "goal": "We find: 6,482 rounded to the nearest 1,000.",
+  "steps": [
+   "6,482 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,482 is before halfway.",
+   "6,482 is nearer 6,000 than 7,000.",
+   "So 6,482 rounds to 6,000."
+  ],
+  "why": "6,482 is before halfway, 6,500, so it is nearer 6,000.",
+  "say": [
+   "6,482 is between 6,000 and 7,000.",
+   "It is before halfway.",
+   "6,482 rounds to 6,000."
+  ],
+  "answer": "6,482 rounds to 6,000."
+ },
  "ido-0": {
   "goal": "We find: the coordinates of the image of A.",
   "steps": [

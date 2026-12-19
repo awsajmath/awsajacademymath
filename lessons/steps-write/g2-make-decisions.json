@@ -33,18 +33,31 @@
  "warm-2": {
   "goal": "We find: the greater number, 409 or 490.",
   "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 4 and 4. The same.",
-   "Tens: 0 and 9. 0 tens is less than 9 tens.",
-   "So circle 490."
+   "The hundreds are the same. Compare the tens: 0 and 9.",
+   "0 is less than 9.",
+   "So 490 is greater. Circle 490."
   ],
-  "why": "The tens decide: 9 tens is more than 0 tens, so 490 is greater.",
+  "why": "The first different column decides: 9 tens is more than 0 tens.",
   "say": [
-   "Start at the greatest place.",
-   "The first different place decides.",
-   "490 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "490 is greater."
   ],
-  "answer": "490 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "490 is the greater number."
+ },
+ "warm-3": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
  }
 }

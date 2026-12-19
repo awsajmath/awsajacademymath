@@ -30,6 +30,167 @@
   ],
   "answer": "1 fourth (quarter) is shaded."
  },
+ "pre-0": {
+  "goal": "We find: the smaller number, 45 or 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So 45 is smaller. Circle 45."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "45 is smaller."
+  ],
+  "answer": "45 is the smaller number."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 38 or 83.",
+  "steps": [
+   "Compare the tens: 3 and 8.",
+   "3 is less than 8.",
+   "So 83 is greater. Circle 83."
+  ],
+  "why": "The first different column decides: 8 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "83 is greater."
+  ],
+  "answer": "83 is the greater number."
+ },
+ "ido-2": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 9, 5 and 7.",
+   "So 45 < 47 < 49."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "45 < 47 < 49."
+ },
+ "wedo-2": {
+  "goal": "We find: 87, 78 and 83 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 8, 7 and 8.",
+   "87 and 83 have the same tens. Compare the ones: 7 and 3.",
+   "So the order is 78, 83, 87."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 78, 83, 87.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-4": {
+  "goal": "We find: 57, 12, 49, 75 and 59 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5, 1, 4, 7 and 5.",
+   "57 and 59 have the same tens. Compare the ones: 7 and 9.",
+   "So the order is 12, 49, 57, 59, 75."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 12, 49, 57, 59, 75.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "exit-0": {
+  "goal": "We find: 73, 37 and 70 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 7, 3 and 7.",
+   "73 and 70 have the same tens. Compare the ones: 3 and 0.",
+   "So the order is 73, 70, 37."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 73, 70, 37.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "exit-1": {
+  "goal": "We find: 58, 85 and 8 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "8 has no tens. Compare the tens: 5 and 8.",
+   "So the order is 8, 58, 85."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 8, 58, 85.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-4": {
+  "goal": "We find: 50, 15 and 35 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5, 1 and 3.",
+   "So the order is 50, 35, 15."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 50, 35, 15.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-5": {
+  "goal": "We find: 68, 61 and 64 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 8, 1 and 4.",
+   "So the order is 68, 64, 61."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 68, 64, 61.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-7": {
+  "goal": "We find: 31, 42, 29, 36 and 9 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "9 has no tens. Compare the tens: 3, 4, 2 and 3.",
+   "31 and 36 have the same tens. Compare the ones: 1 and 6.",
+   "So the order is 9, 29, 31, 36, 42."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 9, 29, 31, 36, 42.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
  "ido-0": {
   "goal": "We find: who has the most balloons and who has the fewest.",
   "steps": [
@@ -61,21 +222,6 @@
    "58, 64, 68."
   ],
   "answer": "From smallest to greatest: 58, 64, 68."
- },
- "ido-2": {
-  "goal": "We find: 49, 45 and 47 in order from smallest to greatest.",
-  "steps": [
-   "All have 4 tens.",
-   "Ones: 9, 5 and 7.",
-   "So smallest first: 45 < 47 < 49."
-  ],
-  "why": "Same tens, so the ones decide: 5 ones, then 7, then 9.",
-  "say": [
-   "Same tens.",
-   "The ones decide.",
-   "45 < 47 < 49."
-  ],
-  "answer": "From smallest to greatest: 45 < 47 < 49."
  },
  "wedo-0": {
   "goal": "We find: who has the fewest balloons.",
@@ -111,22 +257,6 @@
   "answer": "C is the greatest (56). B is the smallest (19). A is 54.",
   "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
- "wedo-2": {
-  "goal": "We find: the 3 number cards in order from smallest to greatest.",
-  "steps": [
-   "Tens: 8, 7 and 8.",
-   "83 and 87: ones 3 and 7.",
-   "So smallest first: 78, 83, 87."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Smallest first."
-  ],
-  "answer": "From smallest to greatest: 78, 83, 87.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
  "wedo-3": {
   "goal": "We find: forty-eight, fourteen and eighty-four in order from smallest to greatest.",
   "steps": [
@@ -141,24 +271,6 @@
    "14, 48, 84."
   ],
   "answer": "From smallest to greatest: 14, 48, 84."
- },
- "wedo-4": {
-  "goal": "We find: the 5 numbers in order from smallest to greatest.",
-  "steps": [
-   "Find the fewest tens: 12. Cross it out.",
-   "Next is 4 tens: 49.",
-   "57 and 59 have 5 tens. Ones: 7 and 9.",
-   "7 tens is the most.",
-   "So smallest first: 12, 49, 57, 59, 75."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Find the smallest.",
-   "Cross it out.",
-   "Then find the next."
-  ],
-  "answer": "From smallest to greatest: 12, 49, 57, 59, 75.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
  "youdo-0": {
   "goal": "We find: the 3 groups in order from smallest to greatest.",
@@ -210,38 +322,6 @@
   "answer": "From smallest to greatest: 47, 51, 55.",
   "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
- "exit-0": {
-  "goal": "We find: 73, 37 and 70 in order from greatest to smallest.",
-  "steps": [
-   "Tens: 7, 3 and 7.",
-   "73 and 70: ones 3 and 0.",
-   "So greatest first: 73, 70, 37."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Greatest first."
-  ],
-  "answer": "From greatest to smallest: 73, 70, 37.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
- "exit-1": {
-  "goal": "We find: 58, 85 and 8 in order from smallest to greatest.",
-  "steps": [
-   "8 has no tens, so it is the smallest.",
-   "58 and 85: tens 5 and 8.",
-   "So smallest first: 8, 58, 85."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Smallest first."
-  ],
-  "answer": "From smallest to greatest: 8, 58, 85.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
  "youdo-3": {
   "goal": "We find: 27, 22 and 30 in order from smallest to greatest.",
   "steps": [
@@ -256,37 +336,6 @@
    "22, 27, 30."
   ],
   "answer": "From smallest to greatest: 22, 27, 30."
- },
- "youdo-4": {
-  "goal": "We find: the numbers in order, greatest first.",
-  "steps": [
-   "Tens: 3, 5 and 1.",
-   "So greatest first: 50, 35, 15."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Greatest first."
-  ],
-  "answer": "From greatest to smallest: 50, 35, 15.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "youdo-5": {
-  "goal": "We find: the numbers in order from greatest to smallest.",
-  "steps": [
-   "All have 6 tens.",
-   "Ones: 4, 1 and 8.",
-   "So greatest first: 68, 64, 61."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Greatest first."
-  ],
-  "answer": "From greatest to smallest: 68, 64, 61.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
  "youdo-6": {
   "goal": "We find: the smallest number and the greatest number.",
@@ -304,23 +353,6 @@
   ],
   "answer": "The pictures show 23, 45, 55 and 18. Smallest: 18 (D). Greatest: 55 (C).",
   "note": "The numbers are only in the card's picture; taken from the key and guide. The letters follow the key order."
- },
- "youdo-7": {
-  "goal": "We find: the 5 numbers in order from smallest to greatest.",
-  "steps": [
-   "9 has no tens, so it is the smallest.",
-   "31, 42, 29 and 36: tens 3, 4, 2 and 3.",
-   "31 and 36: ones 1 and 6.",
-   "So smallest first: 9, 29, 31, 36, 42."
-  ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
-  "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Smallest first."
-  ],
-  "answer": "From smallest to greatest: 9, 29, 31, 36, 42.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
  "youdo-8": {
   "goal": "We decide: is the number with more ones always the greatest?",
@@ -354,38 +386,6 @@
   ],
   "answer": "For example 24, 49, 92 (any 3 numbers from the cards, in order).",
   "note": "The cards are only in the card's picture; the key gives 24, 49, 92 as one answer of many."
- },
- "pre-0": {
-  "goal": "We find: the smaller number, 45 or 54.",
-  "steps": [
-   "Compare the tens first: 4 and 5.",
-   "4 tens is less than 5 tens.",
-   "So circle 45."
-  ],
-  "why": "The tens decide: 5 tens is more than 4 tens, so 54 is greater.",
-  "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "45 is the smaller."
-  ],
-  "answer": "45 is the smaller number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
- },
- "pre-1": {
-  "goal": "We find: the greater number, 38 or 83.",
-  "steps": [
-   "Compare the tens first: 3 and 8.",
-   "3 tens is less than 8 tens.",
-   "So circle 83."
-  ],
-  "why": "The tens decide: 8 tens is more than 3 tens, so 83 is greater.",
-  "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "83 is the greater."
-  ],
-  "answer": "83 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  },
  "warm-0": {
   "goal": "We find: 6 + 4 + 3.",

@@ -298,6 +298,21 @@
   ],
   "answer": "Kilograms are heavier than grams. So 50 kg is heavier than 750 g."
  },
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
  "warm-1": {
   "goal": "We find: 75 − 32 = .",
   "steps": [

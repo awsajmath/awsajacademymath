@@ -288,6 +288,20 @@
   ],
   "answer": "Sara: 43 gems. Yousef: 8 gems. They have 51 gems in total."
  },
+ "pre-0": {
+  "goal": "We find: 1,000 = ? hundreds.",
+  "steps": [
+   "Split 1 thousand into hundreds. Each strip is 1 hundred.",
+   "Count the strips.",
+   "So 1,000 = 10 hundreds."
+  ],
+  "why": "1 thousand is the same as 10 hundreds. We can exchange 1 thousand for 10 hundreds.",
+  "say": [
+   "Split 1 thousand into hundreds.",
+   "1,000 = 10 hundreds."
+  ],
+  "answer": "1,000 = 10 hundreds."
+ },
  "warm-0": {
   "goal": "We find: 47 + 38 = .",
   "steps": [

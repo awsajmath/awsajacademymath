@@ -47,6 +47,21 @@
   ],
   "answer": "1 kg = 1,000 g."
  },
+ "warm-1": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
  "pre-0": {
   "goal": "We find: how many milliliters are in the jug.",
   "steps": [

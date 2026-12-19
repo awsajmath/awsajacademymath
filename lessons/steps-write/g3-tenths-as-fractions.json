@@ -292,21 +292,19 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "warm-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand is at the 9.",
-   "Count in 5s from the 12 to the 9: 9 fives is 45.",
-   "The short hand is between 3 and 4: the hour is 3.",
-   "3:45 is quarter to 4.",
-   "So the time is 3:45, quarter to 4."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:45."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 3.",
   "say": [
-   "Long hand on 9: 45 minutes.",
-   "Short hand past 3.",
-   "It is quarter to 4."
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:45."
   ],
-  "answer": "3:45 (quarter to 4)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 3:45 (quarter to 4)."
  }
 }

@@ -1,4 +1,68 @@
 {
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 9 cm.",
+   "4 sides of 9 cm: 4 × 9.",
+   "Count in 9s, 4 jumps: 9, 18, 27.",
+   "So 4 × 9 = 36. The perimeter is 36 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 9 is 4 × 9.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 9s, 4 jumps.",
+   "The perimeter is 36 cm."
+  ],
+  "answer": "The perimeter is 36 cm."
+ },
+ "pre-2": {
+  "goal": "We find: how many ones 10 tenths make.",
+  "steps": [
+   "Take 10 tenth counters. Ring the 10.",
+   "Exchange the ring for a counter in the ones column.",
+   "Count the ones counters.",
+   "So 10 tenths = 1 one."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 tenths.",
+   "The ring goes to the ones.",
+   "10 tenths is 1 one."
+  ],
+  "answer": "10 tenths = 1 one."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 12.5 rounded to the nearest whole number.",
+  "steps": [
+   "12.5 is between 12 and 13.",
+   "Mark halfway: 12.5.",
+   "12.5 is exactly halfway.",
+   "Halfway rounds up to 13.",
+   "So 12.5 rounds to 13."
+  ],
+  "why": "12.5 is exactly halfway between 12 and 13, and halfway rounds up.",
+  "say": [
+   "12.5 is between 12 and 13.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "12.5 rounds to 13."
+  ],
+  "answer": "12.5 rounds to 13."
+ },
  "exit-0": {
   "goal": "We find: 2.36 + 1.9.",
   "steps": [

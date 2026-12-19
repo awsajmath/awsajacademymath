@@ -18,18 +18,45 @@
  "warm-3": {
   "goal": "We find: the value of the 6 in 682.",
   "steps": [
-   "Write 682 in a place value chart.",
-   "The 6 is in the hundreds place.",
-   "6 hundreds is 600.",
+   "Find the 6 in 682.",
+   "The 6 is in the hundreds column.",
    "So the 6 is worth 600."
   ],
-  "why": "The 6 is in the hundreds place, so it is worth 6 hundreds.",
+  "why": "The 6 is in the hundreds column: 6 hundreds is 600.",
   "say": [
-   "Find the 6.",
-   "It is in the hundreds.",
-   "It is worth 600."
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 hundreds is 600."
   ],
-  "answer": "The 6 in 682 is worth 600."
+  "answer": "The 6 is worth 600."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens make 1 hundred.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 1 hundred."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "10 tens make 1 hundred."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  },
  "youdo-3": {
   "goal": "We find: how many books the school has now.",

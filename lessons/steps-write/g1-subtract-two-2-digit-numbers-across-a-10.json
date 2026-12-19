@@ -47,16 +47,17 @@
   "answer": "15 − 6 = 9."
  },
  "warm-1": {
-  "goal": "We find: the greatest of 58, 85 and 80.",
+  "goal": "We find: the greatest number, 58, 85 or 80.",
   "steps": [
-   "Tens: 5, 8 and 8.",
-   "85 and 80: ones 5 and 0.",
-   "So circle 85."
+   "Compare the tens: 5, 8 and 8.",
+   "58 has only 5 tens. 85 and 80 both have 8 tens.",
+   "Compare the ones of 85 and 80: 5 and 0. 0 is less than 5.",
+   "So 85 is the greatest. Circle 85."
   ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "why": "The tens decide first. When the tens are the same, the ones decide: 5 ones is more than 0 ones.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
+   "Start at the left.",
+   "Same tens? Look at the ones.",
    "85 is the greatest."
   ],
   "answer": "85 is the greatest number."

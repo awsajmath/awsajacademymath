@@ -17,22 +17,22 @@
   "note": "Answer key is blank; answer (a, triangle) taken from the guide. The Make it and See it steps describe a square with 4 sides, which does not match the guide."
  },
  "exit-1": {
-  "goal": "We decide: is Kay right?",
+  "goal": "We decide: is Khawla right?",
   "steps": [
    "Count the sides of each shape in the triangles group.",
    "Each one has 3 sides. They fit.",
    "Count the sides of each shape in the hexagons group.",
    "Each one has 6 sides. They fit.",
-   "So Kay is right. Circle Yes."
+   "So Khawla is right. Circle Yes."
   ],
   "why": "Every shape in the triangles group has 3 sides and every shape in the hexagons group has 6.",
   "say": [
    "Triangles have 3 sides.",
    "Hexagons have 6 sides.",
-   "Kay is right.",
+   "Khawla is right.",
    "I circle Yes."
   ],
-  "answer": "Yes, Kay is right: the triangles have 3 sides and the hexagons have 6 sides."
+  "answer": "Yes, Khawla is right: the triangles have 3 sides and the hexagons have 6 sides."
  },
  "ido-0": {
   "goal": "We find: which shapes are triangles and which are squares.",
@@ -241,12 +241,12 @@
   "answer": "The rule is squares and circles."
  },
  "youdo-3": {
-  "goal": "We decide: is Kay right?",
+  "goal": "We decide: is Khawla right?",
   "steps": [
    "Read the label: 3 sides.",
    "Count the sides of every shape in the group.",
    "The kite has 4 sides. It does not fit.",
-   "So Kay is not right. Circle No. One shape has 4 sides."
+   "So Khawla is not right. Circle No. One shape has 4 sides."
   ],
   "why": "The kite has 4 sides, so it does not belong in the 3 sides group.",
   "say": [
@@ -255,7 +255,7 @@
    "The kite has 4 sides.",
    "I circle No."
   ],
-  "answer": "No, Kay is not right: one shape, the kite, has 4 sides.",
+  "answer": "No, Khawla is not right: one shape, the kite, has 4 sides.",
   "note": "Key text is garbled: it fills the blank as 'One shape has 3 sides.' but then says the kite has 4 sides; the guide's echo gives 4. Entry uses 4 (the kite)."
  },
  "youdo-4": {

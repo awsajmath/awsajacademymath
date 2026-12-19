@@ -386,20 +386,19 @@
   "answer": "False. 2 tens and 13 ones is 33."
  },
  "warm-3": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 6: half past.",
-   "Find the short hand. It has just passed 9.",
-   "So it is half past 9."
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 9 and 10. It has gone past 9.",
+   "So the time is half past 9."
   ],
-  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 9.",
   "say": [
-   "Long hand on 6: half past.",
-   "Short hand just past 9.",
+   "The long hand is on 6.",
+   "That means half past.",
    "It is half past 9."
   ],
-  "answer": "9 (half past 9)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is half past 9."
  },
  "warm-1": {
   "goal": "We find: double 8.",

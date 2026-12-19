@@ -61,113 +61,159 @@
   ],
   "answer": "1 ten and 7 ones is 17."
  },
- "exit-0": {
-  "goal": "We find: the time on the clock.",
+ "ido-0": {
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 12: o'clock.",
-   "Find the short hand. It is on the 2.",
-   "So it is 2 o'clock. Write 2."
+   "The minute hand points to 12. That means o’clock.",
+   "The hour hand points to 3. That is the hour.",
+   "So the hour hand points to 3. It is 3 o’clock."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "The minute hand on 12 means o’clock, and the hour hand shows the hour.",
   "say": [
-   "Long hand on 12: o'clock.",
-   "Short hand on 2.",
-   "It is 2 o'clock."
+   "The minute hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
   ],
-  "answer": "2 (It is 2 o'clock.)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "The hour hand points to 3. It is 3 o’clock."
  },
  "ido-1": {
-  "goal": "We find: where to draw the hands for 10 o'clock.",
+  "goal": "We find: where the hands go for 10 o’clock.",
   "steps": [
-   "Long hand first: for o'clock it points straight up to the 12.",
-   "Then the short hand: it points to the 10.",
-   "So the long hand points to 12, the short hand to 10."
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 10."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
   "say": [
-   "Long hand to 12.",
-   "Short hand to 10.",
-   "It is 10 o'clock."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10 o’clock."
   ],
-  "answer": "Long hand to 12, short hand to 10 (10 o'clock)."
+  "answer": "The long hand points to 12. The short hand points to 10."
  },
  "wedo-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 12: o'clock.",
-   "Find the short hand. It is on the 8.",
-   "So it is 8 o'clock. Write 8."
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 8. That is the hour.",
+   "So the time is 8 o’clock."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
-   "Long hand on 12: o'clock.",
-   "Short hand on 8.",
-   "It is 8 o'clock."
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 8 o’clock."
   ],
-  "answer": "8 (It is 8 o'clock.)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 8 o’clock."
  },
  "wedo-2": {
-  "goal": "We find: where to draw the hands for 4 o'clock.",
+  "goal": "We find: where the hands go for 4 o’clock.",
   "steps": [
-   "Long hand first: for o'clock it points straight up to the 12.",
-   "Then the short hand: it points to the 4.",
-   "So the long hand points to 12, the short hand to 4."
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 4."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
   "say": [
-   "Long hand to 12.",
-   "Short hand to 4.",
-   "It is 4 o'clock."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 4 o’clock."
   ],
-  "answer": "Long hand to 12, short hand to 4 (4 o'clock)."
+  "answer": "The long hand points to 12. The short hand points to 4."
  },
  "youdo-0": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 12: o'clock.",
-   "Find the short hand. It is on the 2.",
-   "So it is 2 o'clock. Write 2."
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 2. That is the hour.",
+   "So the time is 2 o’clock."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
-   "Long hand on 12: o'clock.",
-   "Short hand on 2.",
-   "It is 2 o'clock."
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 2 o’clock."
   ],
-  "answer": "2 (It is 2 o'clock.)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 2 o’clock."
  },
  "youdo-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 12: o'clock.",
-   "Find the short hand. It is on the 6.",
-   "So it is 6 o'clock. Write 6."
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 6. That is the hour.",
+   "So the time is 6 o’clock."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
-   "Long hand on 12: o'clock.",
-   "Short hand on 6.",
-   "It is 6 o'clock."
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 6 o’clock."
   ],
-  "answer": "6 (It is 6 o'clock.)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 6 o’clock."
  },
  "youdo-3": {
-  "goal": "We find: where to draw the hands for 1 o'clock.",
+  "goal": "We find: where the hands go for 1 o’clock.",
   "steps": [
-   "Long hand first: for o'clock it points straight up to the 12.",
-   "Then the short hand: it points to the 1.",
-   "So the long hand points to 12, the short hand to 1."
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 1."
   ],
-  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
   "say": [
-   "Long hand to 12.",
-   "Short hand to 1.",
-   "It is 1 o'clock."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 1 o’clock."
   ],
-  "answer": "Long hand to 12, short hand to 1 (1 o'clock)."
+  "answer": "The long hand points to 12. The short hand points to 1."
+ },
+ "exit-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 2. That is the hour.",
+   "So the time is 2 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 2 o’clock."
+  ],
+  "answer": "The time is 2 o’clock.",
+  "note": "Exit key is empty on the card; the time 2:00 is read from the card’s clock."
+ },
+ "youdo-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 11. That is the hour.",
+   "11 o’clock: yes.",
+   "12 o’clock: no. The short hand points to 11, not 12.",
+   "So circle 11 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 11 o’clock."
+  ],
+  "answer": "The time is 11 o’clock. Circle 11 o’clock."
+ },
+ "exit-1": {
+  "goal": "We decide: where the minute hand points at 5 o’clock.",
+  "steps": [
+   "O’clock: the minute hand goes all the way round, back to the top.",
+   "5: no. That is where the hour hand points.",
+   "12: yes. It is at the top.",
+   "6: no. That is half past.",
+   "So circle 12."
+  ],
+  "why": "At o’clock the minute hand is on 12. The hour hand shows the hour.",
+  "say": [
+   "It is o’clock.",
+   "The minute hand is at the top.",
+   "It points to 12."
+  ],
+  "answer": "At 5 o’clock, the minute hand points to 12."
  }
 }

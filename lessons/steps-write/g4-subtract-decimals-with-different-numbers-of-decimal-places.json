@@ -2,18 +2,65 @@
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "6 cm along the top, 4 cm down the side.",
-   "That is 4 rows of 6 square cm.",
-   "6 × 4 = 24.",
-   "So the area is 24 square cm."
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 square cm."
   ],
-  "why": "Each row has 6 squares and there are 4 rows, so multiply.",
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
   "say": [
-   "Length times width.",
-   "6 × 4 = 24.",
-   "Say the square units."
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
   ],
   "answer": "The area is 24 square cm."
+ },
+ "pre-2": {
+  "goal": "We find: 0.1 as hundredths.",
+  "steps": [
+   "0.1 is 1 tenth. Think of a hundred square. 1 column is 1 tenth.",
+   "Each small square is 1 hundredth.",
+   "Count the small squares in 1 column.",
+   "So 0.1 = 10 hundredths."
+  ],
+  "why": "10 hundredths fill 1 column, and 1 column is 1 tenth.",
+  "say": [
+   "1 column is 1 tenth.",
+   "Count the small squares.",
+   "1 tenth is 10 hundredths."
+  ],
+  "answer": "1 tenth = 10 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 63 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 63: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "Count the jumps: 9.",
+   "So 63 ÷ 7 = 9."
+  ],
+  "why": "9 × 7 = 63.",
+  "say": [
+   "How many 7s in 63?",
+   "63 ÷ 7 = 9."
+  ],
+  "answer": "63 ÷ 7 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 367 rounded to the nearest 10.",
+  "steps": [
+   "367 is between 360 and 370.",
+   "Mark halfway: 365.",
+   "367 is after halfway.",
+   "367 is nearer 370 than 360.",
+   "So 367 rounds to 370."
+  ],
+  "why": "367 is after halfway, 365, so it is nearer 370.",
+  "say": [
+   "367 is between 360 and 370.",
+   "It is after halfway.",
+   "367 rounds to 370."
+  ],
+  "answer": "367 rounds to 370."
  },
  "exit-0": {
   "goal": "We find: 8.4 − 2.15 with the column method.",

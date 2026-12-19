@@ -1,4 +1,36 @@
 {
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 462 rounded to the nearest 100.",
+  "steps": [
+   "462 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "462 is after halfway.",
+   "462 is nearer 500 than 400.",
+   "So 462 rounds to 500."
+  ],
+  "why": "462 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "462 is between 400 and 500.",
+   "It is after halfway.",
+   "462 rounds to 500."
+  ],
+  "answer": "462 rounds to 500."
+ },
  "warm-2": {
   "goal": "We find: 534 − 245 = .",
   "steps": [

@@ -21,8 +21,12 @@
   const W = 1000, X0 = 160, X1 = 955, GAP = 200;
   // the two lines' heights: room above and below for jumps only when there are jumps (no empty bands)
   // and the lines further apart when the room is tall (fluid 'both': the picture fills its room)
+  // a pair value between two ticks (9.5 cm) has its box out past the tick numbers (onTk), so the 9 and 10 stay readable
+  // (tool audit 18 Dec): the band above / below the lines grows for it
+  const onTk = (L, v) => ticks(L).some(t => Math.abs(X(L, t) - X(L, v)) < 1);
+  const offTk = s => (s.pairs || []).some(p => !onTk(s.top, p.t) || !onTk(s.bot, p.b));
   const geo = (s, rm) => {
-    const pad = s.jumps && s.jumps.length ? 166 : 92, want = rm && rm.w > 60 && rm.h > 60 ? W * rm.h / rm.w - 2 * pad : 0;
+    const pad = Math.max(s.jumps && s.jumps.length ? 166 : 92, offTk(s) ? 146 : 0), want = rm && rm.w > 60 && rm.h > 60 ? W * rm.h / rm.w - 2 * pad : 0;
     const TY = pad, BY = TY + Math.round(clamp(want, GAP, GAP * 2)); return { TY, BY, H: BY + pad };
   };
   const PRESETS = [
@@ -195,7 +199,7 @@
       let g = '';
       const LS = [s.top, s.bot], LY = [TY, BY], dir = [-1, 1];
       const used = [new Set(), new Set()];           // tick labels a pair label covers
-      s.pairs.forEach(p => [0, 1].forEach(side => { const L = LS[side], x = X(L, side ? p.b : p.t); ticks(L).forEach((t, i) => { if (Math.abs(X(L, t) - x) < 62) used[side].add(i); }); }));
+      s.pairs.forEach(p => [0, 1].forEach(side => { const L = LS[side], x = X(L, side ? p.b : p.t); ticks(L).forEach((t, i) => { if (Math.abs(X(L, t) - x) < 1) used[side].add(i); }); }));
       // the lines, ticks and numbers
       LS.forEach((L, side) => {
         const y = LY[side], d = dir[side], ts = ticks(L), gapPx = (X1 - X0) / Math.max(1, ts.length - 1), fs = 32;
@@ -232,7 +236,9 @@
           `<polygon class="pa-hit" points="${x1 - 26},${TY + 18} ${x1 + 26},${TY + 18} ${x2 + 26},${BY - 18} ${x2 - 26},${BY - 18}"/>` +
           `<circle class="pa-dot" cx="${x1}" cy="${TY}" r="11"${c ? ` style="fill:${c}"` : ''}/><circle class="pa-dot" cx="${x2}" cy="${BY}" r="11"${c ? ` style="fill:${c}"` : ''}/></g>`;
         [0, 1].forEach(side => {
-          const L = LS[side], x = side ? x2 : x1, y = LY[side] + dir[side] * 50, k = qk(p, side), q = pq(p, side), hid = q && !ctx.shown(k);
+          const L = LS[side], x = side ? x2 : x1, out = !onTk(L, side ? p.b : p.t), y = LY[side] + dir[side] * (out ? 106 : 50), k = qk(p, side), q = pq(p, side), hid = q && !ctx.shown(k);
+          // out past the tick numbers: a dashed lead from the box down (up) to its dot on the line, between the numbers
+          if (out) g += `<line class="pa-link" pointer-events="none" x1="${x}" x2="${x}" y1="${y - dir[side] * 30}" y2="${LY[side] + dir[side] * 12}"${s.col['p' + p.id] ? ` style="stroke:${s.col['p' + p.id]}"` : ''}/>`;
           const t = String(txt(L, pv(s, p, side))), w = Math.min(260, Math.max(76, t.replace(/\d+\/\d+/, 'xx').length * 19 + 28)), xc = clamp(x, w / 2 + 6, W - w / 2 - 6);
           if (!hid) SH.push(t);
           g += `<g data-pv="${p.id}_${side}">` + (hid ? `<rect class="qbox" x="${x - 40}" y="${y - 30}" width="80" height="60" rx="12"/>` + `<text x="${x}" y="${y + 2}" font-size="36" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`

@@ -252,15 +252,18 @@
  "youdo-4": {
   "goal": "We decide: which is 3 tenths?",
   "steps": [
-   "3 tenths: 0 ones and 3 in the tenths place.",
-   "3 and 30 are whole numbers. No.",
-   "0.03 is 3 hundredths. No.",
+   "3 tenths: write 0 in the ones and 3 in the tenths.",
+   "3: a whole number. No.",
+   "0.3: 3 in the tenths. Yes.",
+   "30: a whole number. No.",
+   "0.03: 3 in the hundredths. No.",
    "So circle 0.3."
   ],
   "why": "0.3 has 3 in the tenths place.",
   "say": [
    "0 ones.",
-   "3 in the tenths place."
+   "3 in the tenths place.",
+   "It is 0.3."
   ],
   "answer": "0.3 is 3 tenths.",
   "note": "The card's choice list runs together in the lesson text (\"30.3300.03\"); read with the key as 3, 0.3, 30, 0.03."
@@ -300,17 +303,33 @@
  "exit-1": {
   "goal": "We decide: is 10 tenths 0.10 or 1?",
   "steps": [
-   "10 tenths fill all 10 parts of the whole.",
-   "A full whole is 1.",
-   "0.10 is only 1 tenth.",
+   "Take 10 tenth counters. Ring the 10.",
+   "Exchange the ring for a counter in the ones column.",
+   "0.10: the 1 is in the tenths. That is only 1 tenth. No.",
+   "1: one counter in the ones column. Yes.",
    "So circle 1."
   ],
   "why": "10 tenths make 1 whole.",
   "say": [
-   "10 tenths fill the whole.",
+   "Ring the 10 tenths.",
+   "The ring goes to the ones.",
    "10 tenths is 1."
   ],
   "answer": "10 tenths is 1."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
  },
  "warm-2": {
   "goal": "We decide: which is greater, 4 sevenths or 4 ninths.",

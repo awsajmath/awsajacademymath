@@ -361,21 +361,34 @@
   ],
   "answer": "There are 4 intervals from 0 to 20."
  },
- "warm-3": {
-  "goal": "We find: the time on the clock.",
+ "pre-1": {
+  "goal": "We find: 100 ÷ 10 = ?",
   "steps": [
-   "Find the long hand. It is at the 9: quarter to.",
-   "Count in 5s to the 9: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
-   "Find the short hand. It is just before 4, so the hour is 3.",
-   "So it is 3:45, quarter to 4."
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the jumps: 10.",
+   "So 100 ÷ 10 = 10."
   ],
-  "why": "The short hand has not reached 4 yet, so the hour is still 3.",
+  "why": "10 × 10 = 100.",
   "say": [
-   "Long hand on 9: 45 minutes.",
-   "The hour is 3.",
+   "How many 10s in 100?",
+   "100 ÷ 10 = 10."
+  ],
+  "answer": "100 ÷ 10 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
    "It is 3:45."
   ],
-  "answer": "3:45 (quarter to 4)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 3:45 (quarter to 4)."
  }
 }

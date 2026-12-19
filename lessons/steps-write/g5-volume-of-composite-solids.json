@@ -15,6 +15,51 @@
   ],
   "answer": "3/4 of 20 = 15."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 5 × 2 × 6 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 5 × 2 = 10.",
+   "Then multiply by the third: 10 × 6 = 60.",
+   "So 5 × 2 × 6 = 60."
+  ],
+  "why": "The order does not change the product.",
+  "say": [
+   "5 × 2 = 10.",
+   "10 × 6 = 60."
+  ],
+  "answer": "5 × 2 × 6 = 60."
+ },
+ "youdo-7": {
+  "goal": "We find: the correct volume. Omar says it is 7 × 3 × 5 = 105 cm³.",
+  "steps": [
+   "The solid is not one full box. 7 × 3 × 5 counts empty space.",
+   "Split it. Part A: 4 × 3 × 5 = 60.",
+   "Part B: 3 × 3 × 2 = 18.",
+   "Add: 60 + 18 = 78.",
+   "So the volume is 78 cm³."
+  ],
+  "why": "Omar's box is 5 cm tall all the way, but part B is only 2 cm tall.",
+  "say": [
+   "4 × 3 × 5 = 60.",
+   "3 × 3 × 2 = 18.",
+   "60 + 18 = 78."
+  ],
+  "answer": "The volume is 78 cm³."
+ },
  "warm-3": {
   "goal": "We find: 6,003 − 2,478 = .",
   "steps": [

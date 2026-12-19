@@ -15,21 +15,64 @@
   ],
   "answer": "2 hours = 120 minutes."
  },
+ "pre-0": {
+  "goal": "We find: <, > or = for 24 and 42.",
+  "steps": [
+   "Compare the tens: 2 and 4.",
+   "2 is less than 4.",
+   "So write <: 24 < 42."
+  ],
+  "why": "The first different column decides: 4 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "42 is greater than 24."
+  ],
+  "answer": "24 < 42."
+ },
+ "pre-2": {
+  "goal": "We find: the greatest number, 35, 53 or 5.",
+  "steps": [
+   "5 has no tens. Compare the tens: 3 and 5.",
+   "So 53 is the greatest. Circle 53."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "53 is the greatest."
+  ],
+  "answer": "53 is the greatest number."
+ },
  "warm-2": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "5 cm along the top, 3 cm down the side.",
-   "That is 3 rows of 5 square cm.",
-   "5 × 3 = 15.",
-   "So the area is 15 square cm."
+   "The sides are 5 cm and 3 cm. That makes 3 rows of 5 squares.",
+   "3 rows of 5: 3 × 5.",
+   "Count in 5s, 3 jumps: 5, 10.",
+   "So 3 × 5 = 15. The area is 15 square cm."
   ],
-  "why": "Each row has 5 squares and there are 3 rows, so multiply.",
+  "why": "3 rows of 5 squares is 3 × 5. Area counts every square inside.",
   "say": [
-   "Length times width.",
-   "5 × 3 = 15.",
-   "Say the square units."
+   "3 rows of 5.",
+   "Count in 5s, 3 jumps.",
+   "The area is 15 square cm."
   ],
   "answer": "The area is 15 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
  },
  "warm-3": {
   "goal": "We find: 345 + 278 = .",

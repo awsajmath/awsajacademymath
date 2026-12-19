@@ -37,36 +37,154 @@
  "warm-2": {
   "goal": "We find: the greater number, 468 or 486.",
   "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 4 and 4. The same.",
-   "Tens: 6 and 8. 6 tens is less than 8 tens.",
-   "So circle 486."
+   "The hundreds are the same. Compare the tens: 6 and 8.",
+   "6 is less than 8.",
+   "So 486 is greater. Circle 486."
   ],
-  "why": "The tens decide: 8 tens is more than 6 tens, so 486 is greater.",
+  "why": "The first different column decides: 8 tens is more than 6 tens.",
   "say": [
-   "Start at the greatest place.",
-   "The first different place decides.",
-   "486 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "486 is greater."
   ],
-  "answer": "486 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "486 is the greater number."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 12 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 12: 3, 6, 9, 12.",
+   "Count the jumps: 4.",
+   "So 12 ÷ 3 = 4."
+  ],
+  "why": "4 × 3 = 12.",
+  "say": [
+   "How many 3s in 12?",
+   "3, 6, 9, 12.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "12 ÷ 3 = 4."
+ },
+ "exit-0": {
+  "goal": "We find: 4 × 3 + 1 × 3.",
+  "steps": [
+   "4 × 3 = 12.",
+   "1 × 3 = 3.",
+   "Add: 12 + 3 = 15.",
+   "So 4 × 3 + 1 × 3 = 15."
+  ],
+  "why": "4 groups of 3 and 1 more group of 3 is 5 groups of 3: 15.",
+  "say": [
+   "12 + 3 = 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "4 × 3 + 1 × 3 = 15.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 4 groups of 3. 4 × 3 = ?",
+  "steps": [
+   "Each group is 3. Count in 3s, not in 1s.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 4 groups of 3 = 12. 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Each group is 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 groups of 3 = 12. 4 × 3 = 12."
+ },
+ "wedo-2": {
+  "goal": "We find: Eman's number. Her number × 3 = 33.",
+  "steps": [
+   "The number is missing: ? × 3 = 33.",
+   "Use the inverse: 33 ÷ 3.",
+   "33 is 30 and 3. 30 ÷ 3 = 10. 3 ÷ 3 = 1.",
+   "So 33 ÷ 3 = 11. Eman's number is 11."
+  ],
+  "why": "11 × 3 = 33.",
+  "say": [
+   "33 ÷ 3 = 11.",
+   "11 × 3 = 33.",
+   "Eman's number is 11."
+  ],
+  "answer": "33 ÷ 3 = 11. Eman's number is 11."
+ },
+ "youdo-0": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
+ },
+ "youdo-3": {
+  "goal": "We find: 5 × 3 + 1 × 3. We circle the answer.",
+  "steps": [
+   "5 × 3 = 15.",
+   "1 × 3 = 3, not 1.",
+   "Add: 15 + 3 = 18.",
+   "So the answer is c) 18."
+  ],
+  "why": "5 groups of 3 and 1 more group make 6 groups of 3: 18.",
+  "say": [
+   "15 + 3 = 18.",
+   "I circle c."
+  ],
+  "answer": "c) 18."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "8 × 3: count in 3s, 8 times to 24. True.",
+   "10 × 3 + 2 × 3 is 12 groups of 3: 30 + 6 = 36. True.",
+   "21 × 3: 20 × 3 = 60 and 1 × 3 = 3. 63, not 60. False.",
+   "So 8 × 3: True. 10 × 3 + 2 × 3: True. 21 × 3: False."
+  ],
+  "why": "21 groups of 3 is 63.",
+  "say": [
+   "True, true, false.",
+   "21 × 3 = 63, not 60."
+  ],
+  "answer": "True. True. False (21 × 3 = 63)."
  },
  "warm-3": {
-  "goal": "We find: the time the clock shows.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is on the 5.",
-   "Count in 5s from the 12 to the 5: 5, 10, 15, 20, 25.",
-   "The short hand has just passed 4.",
-   "So it is 25 minutes past 4: 4:25."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:25."
   ],
-  "why": "The long hand shows the minutes past; the short hand shows the hour.",
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",
   "say": [
-   "Long hand on 5: 25.",
-   "Short hand past 4.",
-   "Write 4:25."
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:25."
   ],
-  "answer": "4:25",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 4:25."
  },
  "warm-1": {
   "goal": "We find: 485 − 142 = .",

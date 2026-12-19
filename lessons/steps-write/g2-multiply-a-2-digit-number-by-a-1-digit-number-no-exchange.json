@@ -1,4 +1,96 @@
 {
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 30 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 30: 10, 20, 30.",
+   "Count the jumps: 3.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "why": "3 × 10 = 30.",
+  "say": [
+   "How many 10s in 30?",
+   "10, 20, 30.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × 4 = ?",
+  "steps": [
+   "Count in 4s, 2 times: 4, 8.",
+   "That is 2 jumps.",
+   "So 2 × 4 = 8."
+  ],
+  "why": "2 jumps of 4 land on 8.",
+  "say": [
+   "Count in 4s, 2 times.",
+   "4, 8.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2 × 4 = 8."
+ },
+ "youdo-2": {
+  "goal": "We find: 43 × 2 and 12 × 4.",
+  "steps": [
+   "43 is 40 and 3. 40 × 2 = 80. 3 × 2 = 6.",
+   "80 + 6 = 86.",
+   "12 is 10 and 2. 10 × 4 = 40. 2 × 4 = 8. 40 + 8 = 48.",
+   "So 43 × 2 = 86 and 12 × 4 = 48."
+  ],
+  "why": "Multiply each part, then add the parts.",
+  "say": [
+   "80 + 6 = 86.",
+   "40 + 8 = 48."
+  ],
+  "answer": "43 × 2 = 86 and 12 × 4 = 48."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "11 × 5: 10 × 5 = 50, 1 × 5 = 5. 55. True.",
+   "41 × 2: 40 × 2 = 80, 1 × 2 = 2. 82. True.",
+   "23 × 3: 20 × 3 = 60, 3 × 3 = 9. 69, not 66. False.",
+   "So 11 × 5 = 55: True. 41 × 2 = 82: True. 23 × 3 is 69: False."
+  ],
+  "why": "23 × 3 is 60 + 9 = 69.",
+  "say": [
+   "11 × 5 = 55: true.",
+   "41 × 2 = 82: true.",
+   "23 × 3 = 69: false."
+  ],
+  "answer": "True, True, False (23 × 3 = 69)."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing digit in 2? × 3 = 69.",
+  "steps": [
+   "Do the tens first: 20 × 3 = 60.",
+   "69 − 60 = 9. The ones must make 9.",
+   "? × 3 = 9. 3 × 3 = 9.",
+   "So the missing digit is 3. 23 × 3 = 69."
+  ],
+  "why": "20 × 3 = 60 and 3 × 3 = 9. 60 + 9 = 69.",
+  "say": [
+   "3 × 3 = 9.",
+   "The digit is 3.",
+   "23 × 3 = 69."
+  ],
+  "answer": "The missing digit is 3. 23 × 3 = 69."
+ },
  "exit-0": {
   "goal": "We find: 23 × 2 = .",
   "steps": [

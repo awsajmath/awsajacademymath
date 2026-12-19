@@ -31,17 +31,48 @@
  "youdo-6": {
   "goal": "We find: < or > for 99,999 and 100,000.",
   "steps": [
-   "Count the digits: 99,999 has 5. 100,000 has 6.",
-   "More digits means a greater whole number.",
-   "So 99,999 < 100,000."
+   "Line up the digits. Start at the left.",
+   "Compare the hundred thousands: 99,999 has no hundred thousands.",
+   "None is less than 1 hundred thousand.",
+   "So write <: 99,999 < 100,000."
   ],
-  "why": "100,000 has more digits, so 100,000 is greater.",
+  "why": "100,000 has hundred thousands and 99,999 has none, so 100,000 is greater.",
   "say": [
-   "Count the digits first.",
-   "More digits is greater.",
-   "99,999 < 100,000."
+   "Start at the left.",
+   "99,999 has no hundred thousands.",
+   "100,000 is greater than 99,999."
   ],
-  "answer": "99,999 < 100,000: 99,999 is less than 100,000."
+  "answer": "99,999 < 100,000."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 4 and 3. That makes 3 rows of 4 squares.",
+   "3 rows of 4: 3 × 4.",
+   "Count in 4s, 3 jumps: 4, 8.",
+   "So 3 × 4 = 12. The area is 12 squares."
+  ],
+  "why": "3 rows of 4 squares is 3 × 4. Area counts every square inside.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s, 3 jumps.",
+   "The area is 12 squares."
+  ],
+  "answer": "The area is 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
  },
  "exit-0": {
   "goal": "We find: the value of the 4 in 245,812.",
@@ -346,22 +377,6 @@
    "All are greater."
   ],
   "answer": "100,000. It is 1 more than 99,999, so every 6-digit number is greater than 99,999."
- },
- "warm-2": {
-  "goal": "We find: the area of the rectangle.",
-  "steps": [
-   "Count the squares in the top row: 4.",
-   "Count the rows: 3. Every row has 4 squares.",
-   "3 × 4 = 12.",
-   "So the area is 12 squares."
-  ],
-  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
-  "say": [
-   "Count one row.",
-   "Count the rows.",
-   "Multiply."
-  ],
-  "answer": "The area is 12 squares."
  },
  "pre-0": {
   "goal": "We find: the number shown.",

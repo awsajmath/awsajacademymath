@@ -31,104 +31,273 @@
   ],
   "answer": "73 = 60 + 13."
  },
- "exit-0": {
-  "goal": "We find: 47 ÷ 3.",
+ "pre-0": {
+  "goal": "We find: 72 ÷ 3 = ?",
   "steps": [
-   "Split 47 into parts: 30 and 17.",
-   "30 ÷ 3 = 10. 17 ÷ 3 = 5 r 2.",
-   "So 47 ÷ 3 = 15 r 2."
+   "7 tens into 3 rows: 2 tens each. 1 ten is left.",
+   "Exchange it: 12 ones into 3 rows, 4 in each row.",
+   "So 72 ÷ 3 = 24. Circle 24."
   ],
-  "why": "Each part is shared by 3, so the part answers add up to 47 ÷ 3. What is left over is the remainder.",
+  "why": "We share the tens, exchange the ten left for 10 ones, then share the ones.",
   "say": [
-   "Split into parts 3 shares.",
-   "Divide each part.",
-   "Add the answers.",
-   "Write what is left as r."
+   "Share the biggest place first.",
+   "Read one row.",
+   "72 ÷ 3 = 24."
   ],
-  "answer": "47 ÷ 3 = 15 r 2.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "72 ÷ 3 = 24."
+ },
+ "ido-0": {
+  "goal": "We find: 16 ÷ 5 = ? r ?",
+  "steps": [
+   "Draw 16 dots. Ring 5 at a time.",
+   "Count in 5s as you ring: 5, 10, 15.",
+   "The dots left cannot make a group of 5.",
+   "So 3 rings, 1 left over. 16 ÷ 5 = 3 r 1."
+  ],
+  "why": "Each ring is a group of 5. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the rings.",
+   "Count the dots left.",
+   "16 ÷ 5 = 3 r 1."
+  ],
+  "answer": "16 ÷ 5 = 3 r 1."
+ },
+ "ido-1": {
+  "goal": "We find: 73 ÷ 3 = ? r ?",
+  "steps": [
+   "Share the 7 tens into 3 rows: 2 tens in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 13 ones.",
+   "Share the 13 ones into 3 rows: 4 ones each. 1 one is left over.",
+   "So one row is 2 tens and 4 ones, with 1 left over. 73 ÷ 3 = 24 r 1."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "73 ÷ 3 = 24 r 1."
+  ],
+  "answer": "73 ÷ 3 = 24 r 1."
  },
  "ido-2": {
-  "goal": "We find: 87 ÷ 4.",
+  "goal": "We find: 87 ÷ 4 = ? r ?",
   "steps": [
-   "Split 87 into parts: 80 and 7.",
-   "80 ÷ 4 = 20. 7 ÷ 4 = 1 r 3.",
-   "So 87 ÷ 4 = 21 r 3."
+   "87 is 80 and 7.",
+   "80 is 8 tens. Count in 4s to 8: 4, 8.",
+   "7 ÷ 4: count in 4s: 4. The rest is left over.",
+   "So 80 ÷ 4 = 20 and 7 ÷ 4 = 1 r 3. 87 ÷ 4 = 21 r 3."
   ],
-  "why": "Each part is shared by 4, so the part answers add up to 87 ÷ 4. What is left over is the remainder.",
+  "why": "We split 87 into parts. We divide each part and add. The last part leaves the remainder.",
   "say": [
-   "Split into parts 4 shares.",
-   "Divide each part.",
+   "Split into parts.",
+   "Divide each part by 4.",
    "Add the answers.",
-   "Write what is left as r."
+   "87 ÷ 4 = 21 r 3."
   ],
   "answer": "87 ÷ 4 = 21 r 3."
  },
- "youdo-2": {
-  "goal": "We find: 65 ÷ 2.",
+ "wedo-0": {
+  "goal": "We find: 23 ÷ 4 = ? r ?",
   "steps": [
-   "Split 65 into parts: 60 and 5.",
-   "60 ÷ 2 = 30. 5 ÷ 2 = 2 r 1.",
-   "So 65 ÷ 2 = 32 r 1."
+   "Draw 23 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8, 12, 16, 20.",
+   "The dots left cannot make a group of 4.",
+   "So 5 rings, 3 left over. 23 ÷ 4 = 5 r 3."
   ],
-  "why": "Each part is shared by 2, so the part answers add up to 65 ÷ 2. What is left over is the remainder.",
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
   "say": [
-   "Split into parts 2 shares.",
-   "Divide each part.",
-   "Add the answers.",
-   "Write what is left as r."
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "23 ÷ 4 = 5 r 3."
   ],
-  "answer": "65 ÷ 2 = 32 r 1."
+  "answer": "23 ÷ 4 = 5 r 3."
+ },
+ "wedo-1": {
+  "goal": "We find: 58 ÷ 3 = ? r ?",
+  "steps": [
+   "Share the 5 tens into 3 rows: 1 ten in each row. 2 tens are left.",
+   "Exchange the 2 tens for 20 ones. Now there are 28 ones.",
+   "Share the 28 ones into 3 rows: 9 ones each. 1 one is left over.",
+   "So one row is 1 ten and 9 ones, with 1 left over. 58 ÷ 3 = 19 r 1."
+  ],
+  "why": "We share the tens first. The tens left are exchanged for ones, then we share the ones. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "58 ÷ 3 = 19 r 1."
+  ],
+  "answer": "58 ÷ 3 = 19 r 1."
+ },
+ "youdo-0": {
+  "goal": "We find: 17 ÷ 5 = ? r ?",
+  "steps": [
+   "Draw 17 dots. Ring 5 at a time.",
+   "Count in 5s as you ring: 5, 10, 15.",
+   "The dots left cannot make a group of 5.",
+   "So 3 rings, 2 left over. 17 ÷ 5 = 3 r 2."
+  ],
+  "why": "Each ring is a group of 5. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the rings.",
+   "Count the dots left.",
+   "17 ÷ 5 = 3 r 2."
+  ],
+  "answer": "17 ÷ 5 = 3 r 2."
  },
  "youdo-3": {
-  "goal": "We find: 74 ÷ 3.",
+  "goal": "We find: 74 ÷ 3 = ? r ?",
   "steps": [
-   "Split 74 into parts: 60 and 14.",
-   "60 ÷ 3 = 20. 14 ÷ 3 = 4 r 2.",
-   "So 74 ÷ 3 = 24 r 2."
+   "74 has 7 tens. Count in 3s up to 7: 3, 6. One part is 60.",
+   "The last part is 74 − 60 = 14.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "14 ÷ 3: count in 3s: 3, 6, 9, 12. The rest is left over.",
+   "So 60 ÷ 3 = 20 and 14 ÷ 3 = 4 r 2. 74 ÷ 3 = 24 r 2."
   ],
-  "why": "Each part is shared by 3, so the part answers add up to 74 ÷ 3. What is left over is the remainder.",
+  "why": "We split 74 into parts. We divide each part and add. The last part leaves the remainder.",
   "say": [
-   "Split into parts 3 shares.",
-   "Divide each part.",
+   "Split into parts.",
+   "Divide each part by 3.",
    "Add the answers.",
-   "Write what is left as r."
+   "74 ÷ 3 = 24 r 2."
   ],
   "answer": "74 ÷ 3 = 24 r 2."
  },
- "youdo-4": {
-  "goal": "We find: 89 ÷ 4.",
+ "youdo-6": {
+  "goal": "We find: how many boxes Amna can fill and how many eggs are left over.",
   "steps": [
-   "Split 89 into parts: 80 and 9.",
-   "80 ÷ 4 = 20. 9 ÷ 4 = 2 r 1.",
-   "So 89 ÷ 4 = 22 r 1."
+   "The most tens that make full groups of 6: 6 tens. One part is 60.",
+   "The last part is 75 − 60 = 15.",
+   "60: count in 6s to 60: 6, 12, 18 ... 60.",
+   "15 ÷ 6: count in 6s: 6, 12. The rest is left over.",
+   "Do the eggs left over fill a box? No. They are left over.",
+   "So 60 ÷ 6 = 10 and 15 ÷ 6 = 2 r 3. 75 ÷ 6 = 12 r 3. Amna can fill 12 boxes. 3 eggs are left over."
   ],
-  "why": "Each part is shared by 4, so the part answers add up to 89 ÷ 4. What is left over is the remainder.",
+  "why": "We split 75 into parts. We divide each part and add. The last part leaves the remainder.",
   "say": [
-   "Split into parts 4 shares.",
-   "Divide each part.",
+   "Split into parts.",
+   "Divide each part by 6.",
    "Add the answers.",
-   "Write what is left as r."
+   "75 ÷ 6 = 12 r 3."
+  ],
+  "answer": "75 ÷ 6 = 12 r 3. Amna can fill 12 boxes. 3 eggs are left over."
+ },
+ "exit-0": {
+  "goal": "We find: 47 ÷ 3 = ? r ?",
+  "steps": [
+   "Share the 4 tens into 3 rows: 1 ten in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 17 ones.",
+   "Share the 17 ones into 3 rows: 5 ones each. 2 ones are left over.",
+   "So one row is 1 ten and 5 ones, with 2 left over. 47 ÷ 3 = 15 r 2."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "47 ÷ 3 = 15 r 2."
+  ],
+  "answer": "47 ÷ 3 = 15 r 2.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: how many boxes Sara can fill.",
+  "steps": [
+   "Draw a number line from 0 to 50.",
+   "Jump 6 at a time: 6, 12, 18 ... 48.",
+   "The next jump, 54, passes 50. The gap from 48 to 50 is left over.",
+   "Do the dates left over fill a box? No. Do not count them.",
+   "So 50 ÷ 6 = 8 r 2. Sara can fill 8 boxes."
+  ],
+  "why": "Each jump is a group of 6. The gap at the end is the remainder.",
+  "say": [
+   "Jump 6 at a time.",
+   "Stop before you pass 50.",
+   "Count the jumps.",
+   "Sara can fill 8 boxes."
+  ],
+  "answer": "50 ÷ 6 = 8 r 2. Sara can fill 8 boxes.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: 79 ÷ 3 = ? r ?",
+  "steps": [
+   "Share the 7 tens into 3 rows: 2 tens in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 19 ones.",
+   "Share the 19 ones into 3 rows: 6 ones each. 1 one is left over.",
+   "So one row is 2 tens and 6 ones, with 1 left over. 79 ÷ 3 = 26 r 1."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "79 ÷ 3 = 26 r 1."
+  ],
+  "answer": "79 ÷ 3 = 26 r 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 65 ÷ 2 = ? r ?",
+  "steps": [
+   "Share the 6 tens into 2 rows: 3 tens in each row.",
+   "Share the 5 ones into 2 rows: 2 ones each. 1 one is left over.",
+   "So one row is 3 tens and 2 ones, with 1 left over. 65 ÷ 2 = 32 r 1."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "65 ÷ 2 = 32 r 1."
+  ],
+  "answer": "65 ÷ 2 = 32 r 1."
+ },
+ "youdo-4": {
+  "goal": "We find: 89 ÷ 4 = ? r ?",
+  "steps": [
+   "Share the 8 tens into 4 rows: 2 tens in each row.",
+   "Share the 9 ones into 4 rows: 2 ones each. 1 one is left over.",
+   "So one row is 2 tens and 2 ones, with 1 left over. 89 ÷ 4 = 22 r 1."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "89 ÷ 4 = 22 r 1."
   ],
   "answer": "89 ÷ 4 = 22 r 1."
  },
- "warm-3": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
   "steps": [
-   "Find the long hand. It is on the 8.",
-   "Count in 5s to the 8: 5, 10, 15, 20, 25, 30, 35, 40.",
-   "Find the short hand. It has passed 9 but not 10.",
-   "Check: count back from the 12. It is 20 minutes to 10.",
-   "So it is 9:40."
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
   ],
-  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "why": "8 jumps of 7 land on 56.",
   "say": [
-   "The hour is 9.",
-   "The minutes are 40.",
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
    "It is 9:40."
   ],
-  "answer": "9:40",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 9:40."
  },
  "warm-2": {
   "goal": "We find: 2,345 + 1,236.",

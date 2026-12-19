@@ -75,6 +75,130 @@
   ],
   "answer": "1 ten and 7 ones is 17."
  },
+ "pre-1": {
+  "goal": "We find: 4 × 2 = ?",
+  "steps": [
+   "Count in 2s, 4 times: 2, 4, 6, 8.",
+   "That is 4 jumps.",
+   "So 4 × 2 = 8."
+  ],
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "Count in 2s, 4 times.",
+   "2, 4, 6, 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
+ },
+ "ido-0": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double means the same amount again.",
+   "Start with 3. Add 3 more: 3 + 3 = 6.",
+   "2 groups of 3: 3 × 2 = 6.",
+   "So double 3 is 6. 3 + 3 = 6 and 3 × 2 = 6."
+  ],
+  "why": "3 and 3 more make 6.",
+  "say": [
+   "Double is the same again.",
+   "3 + 3 = 6.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6. 3 + 3 = 6 and 3 × 2 = 6."
+ },
+ "ido-1": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 10 counters into 2 boxes, 1 at a time.",
+   "Count 1 box: 5.",
+   "So half of 10 is 5. 10 ÷ 2 = 5."
+  ],
+  "why": "5 and 5 make 10.",
+  "say": [
+   "Half is 2 equal parts.",
+   "10 ÷ 2 = 5.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 is 5. 10 ÷ 2 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: double 5.",
+  "steps": [
+   "Double means the same amount again.",
+   "Start with 5. Add 5 more: 5 + 5 = 10.",
+   "2 groups of 5: 5 × 2 = 10.",
+   "So double 5 is 10. 5 + 5 = 10 and 5 × 2 = 10."
+  ],
+  "why": "5 and 5 more fill the ten frame: 10.",
+  "say": [
+   "Double 5 is 5 and 5.",
+   "5 + 5 = 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "Double 5 is 10. 5 + 5 = 10 and 5 × 2 = 10."
+ },
+ "youdo-2": {
+  "goal": "We find: half of 8. We draw counters.",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Draw 1 in each box. Go around again until 8 are drawn.",
+   "Count 1 box: 4.",
+   "So half of 8 is 4. 8 ÷ 2 = 4."
+  ],
+  "why": "4 and 4 make 8.",
+  "say": [
+   "4 and 4.",
+   "8 ÷ 2 = 4.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4. 8 ÷ 2 = 4."
+ },
+ "youdo-3": {
+  "goal": "We decide: is Majid right that half of 12 is 10?",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 12 into 2 parts, 1 at a time. Count 1 part: 6.",
+   "Majid says 10. 10 is 12 take away 2, not half.",
+   "So circle No. Half of 12 is 6. 12 ÷ 2 = 6."
+  ],
+  "why": "6 and 6 make 12. 10 and 10 make 20.",
+  "say": [
+   "Half of 12 is 6.",
+   "Majid is not right."
+  ],
+  "answer": "No. Half of 12 is 6. 12 ÷ 2 = 6."
+ },
+ "youdo-4": {
+  "goal": "We find: 16 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means 2 equal parts: half.",
+   "Look at the 2 boxes. Count 1 box: 8.",
+   "Check: 8 and 8 make 16.",
+   "So 16 ÷ 2 = 8."
+  ],
+  "why": "Half of 16 is 8, and 8 + 8 = 16.",
+  "say": [
+   "16 ÷ 2 = 8.",
+   "Half of 16 is 8."
+  ],
+  "answer": "16 ÷ 2 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The minute hand points to 12. That means o’clock.",
+   "The hour hand points to 4. That is the hour.",
+   "So the time is 4 o’clock."
+  ],
+  "why": "The minute hand on 12 means o’clock, and the hour hand shows the hour.",
+  "say": [
+   "The minute hand is on 12.",
+   "That means o’clock.",
+   "It is 4 o’clock."
+  ],
+  "answer": "The time is 4 o’clock."
+ },
  "exit-0": {
   "goal": "We find: 9 + 9 and double 9.",
   "steps": [

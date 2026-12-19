@@ -33,15 +33,15 @@
  "warm-3": {
   "goal": "We find: the greater number, 15 or 51.",
   "steps": [
-   "Count the tens: 1 ten and 5 tens.",
-   "1 ten is less than 5 tens.",
-   "So circle 51."
+   "Compare the tens: 1 and 5.",
+   "1 is less than 5.",
+   "So 51 is greater. Circle 51."
   ],
-  "why": "The tens decide: 5 tens is more than 1 ten, so 51 is greater.",
+  "why": "The first different column decides: 5 tens is more than 1 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "51 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "51 is greater."
   ],
   "answer": "51 is the greater number."
  }

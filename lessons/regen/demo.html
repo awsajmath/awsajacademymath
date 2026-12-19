@@ -259,6 +259,12 @@ function frameHTML(p, key, cm, avail) {
 function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(kindOf(p)) >= 0; }
 function problemHTML(p, opts) {
   opts = opts || {};
+  // a row to circle AND answer boxes (choices.boxes, regen.js; round 8): the claim and the row to circle, then the frame with its boxes
+  if (p.choices && p.choices.boxes) {
+    const item = p.choices.items[p.choices.right];
+    return problemHTML(Object.assign({}, p, { choices: Object.assign({}, p.choices, { boxes: false }), frame: '', boxes: [], answerParts: [item], answer: item, key: Object.assign({}, p.key, { mistake: '' }) }), opts) +
+      problemHTML(Object.assign({}, p, { choices: null, story: '', prompt: '', picture: '', focus: '', answer: p.answer.slice(item.length + 2) }), opts).replace('<div class="prompt"></div>', '');
+  }
   const cm = opts.scale || 1;
   // with no picture, the numbers are the focus: big and centered (DESIGN_RULES 3)
   const big = !p.picture;

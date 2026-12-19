@@ -14,6 +14,38 @@
   ],
   "answer": "1 fourth of 20 is 5."
  },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 47 rounded to the nearest 10.",
+  "steps": [
+   "47 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "47 is after halfway.",
+   "47 is nearer 50 than 40.",
+   "So 47 rounds to 50."
+  ],
+  "why": "47 is after halfway, 45, so it is nearer 50.",
+  "say": [
+   "47 is between 40 and 50.",
+   "It is after halfway.",
+   "47 rounds to 50."
+  ],
+  "answer": "47 rounds to 50."
+ },
  "warm-3": {
   "goal": "We find: 342 + 157 = .",
   "steps": [

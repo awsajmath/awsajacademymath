@@ -65,19 +65,19 @@
   "answer": "43 − 3 = 40 and 40 − 4 = 36, so 43 − 7 = 36."
  },
  "warm-2": {
-  "goal": "We find: the missing part of 520.",
+  "goal": "We find: the missing part in 520 = 500 + ?.",
   "steps": [
-   "Write 520 in a place value chart.",
-   "The 2 is in the tens: 2 tens is 20.",
+   "Write 520 in a place value chart. Hundreds: 5. Tens: 2. Ones: 0.",
+   "500 is given. The tens part is missing.",
    "So 520 = 500 + 20."
   ],
-  "why": "Each digit is worth its place: 2 tens.",
+  "why": "The 2 is in the tens column: 2 tens is 20.",
   "say": [
-   "Find each digit.",
-   "Say its place.",
-   "Write what it is worth."
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 20."
   ],
-  "answer": "The missing part is 20."
+  "answer": "520 = 500 + 20."
  },
  "warm-3": {
   "goal": "We find: what is left when 20 dh is taken from 50 dh.",

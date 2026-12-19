@@ -13,21 +13,248 @@
   ],
   "answer": "1 kg is heavier than 800 g."
  },
- "exit-0": {
-  "goal": "We find: the number for 3 hundred, 0 ten, 6 one.",
+ "pre-1": {
+  "goal": "We find: the number for 4 hundreds.",
   "steps": [
-   "Write each count in its place in a place value chart.",
+   "Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 4 hundreds = 400."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 0 ones is 400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 400."
+  ],
+  "answer": "4 hundreds = 400."
+ },
+ "ido-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 2. Tens: 5. Ones: 8.",
+   "Read the digits from the left.",
+   "So the number is 258."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 8 ones is 258.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 258."
+  ],
+  "answer": "2 hundreds, 5 tens and 8 ones. The number is 258.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 2. Tens: 0. Ones: 4.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 204."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 0 tens and 4 ones is 204.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 204."
+  ],
+  "answer": "2 hundreds, 0 tens and 4 ones. The number is 204.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: the number for 4 hundreds, 2 tens and 5 ones.",
+  "steps": [
+   "Write each count in its column.",
+   "Hundreds: 4. Tens: 2. Ones: 5.",
+   "Read the digits from the left.",
+   "Check with the parts: 400 + 20 + 5.",
+   "So the number is 425."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 2 tens and 5 ones is 425.",
+  "say": [
+   "Each count in its column.",
+   "The number is 425."
+  ],
+  "answer": "The number is 425."
+ },
+ "wedo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The pieces are mixed up. Put each kind in its own column.",
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 3. Tens: 4. Ones: 7.",
+   "Read the digits from the left.",
+   "So the number is 347."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 7 ones is 347.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 347."
+  ],
+  "answer": "3 hundreds, 4 tens and 7 ones. The number is 347.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-3": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of counter. Write each count in its box.",
+   "Hundreds: 5. Tens: 2. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 523."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 3 ones is 523.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 523."
+  ],
+  "answer": "5 hundreds, 2 tens and 3 ones. The number is 523.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-4": {
+  "goal": "We find: how to draw 340.",
+  "steps": [
+   "Write 340 in a place value chart.",
+   "Hundreds: 3. Tens: 4. Ones: 0.",
+   "Draw squares for hundreds, lines for tens and dots for ones.",
+   "The ones digit is 0. Draw nothing in that column.",
+   "So draw 3 squares and 4 lines."
+  ],
+  "why": "340 is 3 hundreds, 4 tens and 0 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column.",
+   "A 0 column stays empty."
+  ],
+  "answer": "Draw 3 squares and 4 lines: 3 hundreds, 4 tens and 0 ones."
+ },
+ "exit-0": {
+  "goal": "We find: the number for 3 hundred counters, 0 ten counters and 6 one counters.",
+  "steps": [
+   "Write each count in its column.",
    "Hundreds: 3. Tens: 0. Ones: 6.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left. Check: 300 + 6.",
    "So the number is 306."
   ],
-  "why": "Each digit sits in its own place; a 0 holds the empty tens.",
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 6 ones is 306.",
   "say": [
-   "One digit for each place.",
-   "Write 0 in an empty place.",
+   "Each count in its column.",
+   "The 0 holds the place.",
    "The number is 306."
   ],
   "answer": "The number is 306.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-3": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 2. Tens: 3. Ones: 6.",
+   "Read the digits from the left.",
+   "So the number is 236."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 3 tens and 6 ones is 236.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 236."
+  ],
+  "answer": "2 hundreds, 3 tens and 6 ones. The number is 236.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of counter. Write each count in its box.",
+   "Hundreds: 4. Tens: 1. Ones: 7.",
+   "Read the digits from the left.",
+   "So the number is 417."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 1 ten and 7 ones is 417.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 417."
+  ],
+  "answer": "The number is 417.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-5": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 3. Tens: 1. Ones: 0.",
+   "No ones: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 310."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 1 ten and 0 ones is 310.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 310."
+  ],
+  "answer": "3 hundreds, 1 ten and 0 ones. The number is 310.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-6": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The counters are mixed up. Put each kind in its own column.",
+   "Count each kind of counter. Write each count in its box.",
+   "Hundreds: 5. Tens: none, write 0. Ones: 8.",
+   "Read the digits from the left.",
+   "So the number is 508."
+  ],
+  "why": "Each count is the digit in its column: 5 hundreds, 0 tens and 8 ones is 508.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 508."
+  ],
+  "answer": "The number is 508.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-7": {
+  "goal": "We find: how to draw 606.",
+  "steps": [
+   "Write 606 in a place value chart.",
+   "Hundreds: 6. Tens: 0. Ones: 6.",
+   "Draw that many counters in each column. Write the value on each.",
+   "The tens digit is 0. Draw nothing in that column.",
+   "So draw 6 hundred counters and 6 one counters."
+  ],
+  "why": "606 is 6 hundreds, 0 tens and 6 ones.",
+  "say": [
+   "The digit tells how many.",
+   "Draw them in its column.",
+   "A 0 column stays empty."
+  ],
+  "answer": "Draw 6 hundred counters and 6 one counters: 6 hundreds, 0 tens and 6 ones."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 6:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 6.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
+   "It is 6:30."
+  ],
+  "answer": "The time is 6:30."
  },
  "exit-1": {
   "goal": "We find: the counters Rami still needs to make 634.",
@@ -63,71 +290,6 @@
   "answer": "3 hundreds, 6 tens, 4 ones. 364 candies.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
- "ido-1": {
-  "goal": "We find: the number shown by the base 10 pieces.",
-  "steps": [
-   "Flats: 2 hundreds.",
-   "Rods: 5 tens.",
-   "Cubes: 8 ones.",
-   "So the number is 258."
-  ],
-  "why": "Each kind of piece is worth its place.",
-  "say": [
-   "Count each kind.",
-   "Write one digit each.",
-   "The number is 258."
-  ],
-  "answer": "2 hundreds, 5 tens, 8 ones. 258.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "ido-2": {
-  "goal": "We find: the number shown when there are no tens.",
-  "steps": [
-   "2 hundreds.",
-   "No tens: write 0.",
-   "4 ones.",
-   "So the number is 204."
-  ],
-  "why": "The 0 holds the tens place, so the 2 stays in the hundreds.",
-  "say": [
-   "Count each kind.",
-   "No tens: write 0.",
-   "The number is 204."
-  ],
-  "answer": "2 hundreds, 0 tens, 4 ones. 204.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "wedo-0": {
-  "goal": "We find: the number for 4 hundreds, 2 tens, 5 ones.",
-  "steps": [
-   "Write each count in its place in a place value chart.",
-   "Hundreds: 4. Tens: 2. Ones: 5.",
-   "So the number is 425."
-  ],
-  "why": "Each digit sits in its own place.",
-  "say": [
-   "One digit for each place.",
-   "Biggest place on the left.",
-   "The number is 425."
-  ],
-  "answer": "The number is 425."
- },
- "wedo-1": {
-  "goal": "We find: the number shown by the mixed-up pieces.",
-  "steps": [
-   "Sort: flats, rods, cubes.",
-   "Count each: 3 hundreds, 4 tens, 7 ones.",
-   "So the number is 347."
-  ],
-  "why": "Sorting puts each piece in its place.",
-  "say": [
-   "Sort the pieces.",
-   "Count each kind.",
-   "The number is 347."
-  ],
-  "answer": "3 hundreds, 4 tens, 7 ones. 347.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
  "wedo-2": {
   "goal": "We find: how many candies there are.",
   "steps": [
@@ -144,38 +306,6 @@
   ],
   "answer": "6 hundreds, 5 tens, 0 ones. 650.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "wedo-3": {
-  "goal": "We find: the number shown by the counters.",
-  "steps": [
-   "Read the value on each counter.",
-   "100s: 5. 10s: 2.",
-   "1s: 3.",
-   "So the number is 523."
-  ],
-  "why": "The label on a counter tells its value.",
-  "say": [
-   "Read each label.",
-   "Count each kind.",
-   "The number is 523."
-  ],
-  "answer": "5 hundreds, 2 tens, 3 ones. 523.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "wedo-4": {
-  "goal": "We find: the base 10 to draw for 340.",
-  "steps": [
-   "340 is 3 hundreds, 4 tens, 0 ones.",
-   "Draw 3 squares and 4 lines.",
-   "So draw nothing for the 0 ones."
-  ],
-  "why": "The 0 means no ones, so no cubes.",
-  "say": [
-   "3 squares for hundreds.",
-   "4 lines for tens.",
-   "Nothing for ones."
-  ],
-  "answer": "3 flats (squares), 4 rods (lines), 0 cubes."
  },
  "youdo-0": {
   "goal": "We find: how many candies there are.",
@@ -228,89 +358,6 @@
   "answer": "327",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
- "youdo-3": {
-  "goal": "We find: the number shown by the base 10 pieces.",
-  "steps": [
-   "Count the flats: 2 hundreds.",
-   "Count the rods: 3 tens.",
-   "Count the cubes: 6 ones.",
-   "So the number is 236."
-  ],
-  "why": "Each kind of piece is worth its place.",
-  "say": [
-   "Count each kind.",
-   "Write one digit each.",
-   "The number is 236."
-  ],
-  "answer": "2 hundreds, 3 tens, 6 ones. 236.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-4": {
-  "goal": "We find: the number shown by the counters.",
-  "steps": [
-   "Find the 100 counters: 4.",
-   "Find the 10 counters: 1.",
-   "Find the 1 counters: 7.",
-   "So the number is 417."
-  ],
-  "why": "The label on a counter tells its value.",
-  "say": [
-   "Read each label.",
-   "Count each kind.",
-   "The number is 417."
-  ],
-  "answer": "417",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-5": {
-  "goal": "We find: the number shown by the base 10 pieces.",
-  "steps": [
-   "Count the flats: 3.",
-   "Count the rods: 1.",
-   "Count the cubes: none, so 0.",
-   "So the number is 310."
-  ],
-  "why": "The 0 holds the ones place.",
-  "say": [
-   "Count each kind.",
-   "No cubes: write 0.",
-   "The number is 310."
-  ],
-  "answer": "3 hundreds, 1 ten, 0 ones. 310.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-6": {
-  "goal": "We find: the number shown by the mixed-up counters.",
-  "steps": [
-   "Sort the counters: 100s, 10s, 1s.",
-   "Count the 100s: 5. 10s: none, write 0.",
-   "1s: 8.",
-   "So the number is 508."
-  ],
-  "why": "The 0 holds the tens place.",
-  "say": [
-   "Sort the counters.",
-   "No tens: write 0.",
-   "The number is 508."
-  ],
-  "answer": "508",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-7": {
-  "goal": "We find: the counters to draw for 606.",
-  "steps": [
-   "606 is 6 hundreds, 0 tens, 6 ones.",
-   "Draw 6 hundred counters. Leave the tens column empty.",
-   "So draw 6 one counters."
-  ],
-  "why": "The 0 means the tens column stays empty.",
-  "say": [
-   "Read each digit.",
-   "Leave tens empty.",
-   "6 and 6."
-  ],
-  "answer": "6 hundred-counters, 0 ten-counters, 6 one-counters."
- },
  "youdo-8": {
   "goal": "We decide: who is right, Mona (64), Amir (406) or Noor (460)?",
   "steps": [
@@ -344,21 +391,5 @@
   ],
   "answer": "2 hundreds, 0 tens, 1 one are missing.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "warm-2": {
-  "goal": "We find: the time on the clock.",
-  "steps": [
-   "The long hand is at the 6: 30 minutes.",
-   "The short hand is between 6 and 7: the hour is 6.",
-   "So the time is 6:30."
-  ],
-  "why": "Half past means the long hand has gone halfway round, to the 6.",
-  "say": [
-   "Long hand on 6: 30 minutes.",
-   "Short hand past 6.",
-   "It is 6:30."
-  ],
-  "answer": "6:30",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

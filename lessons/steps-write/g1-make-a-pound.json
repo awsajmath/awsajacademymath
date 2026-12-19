@@ -230,13 +230,13 @@
   "note": "Exit answer key is empty; 10 coins is worked out (count in 10s to 100)."
  },
  "exit-1": {
-  "goal": "We find: how much more Ben needs to make QR 1.",
+  "goal": "We find: how much more Bilal needs to make QR 1.",
   "steps": [
    "Start at 58 dh.",
    "Jump 2 to the next ten: 60.",
    "Jump in tens from 60 to 100: 40.",
    "Add the jumps: 2 + 40 = 42.",
-   "So Ben needs 42 dh more: 58 dh + 42 dh = 100 dh."
+   "So Bilal needs 42 dh more: 58 dh + 42 dh = 100 dh."
   ],
   "why": "58 + 42 = 100, and 100 dh is QR 1.",
   "say": [
@@ -245,7 +245,7 @@
    "Then to 100.",
    "42 dh more."
   ],
-  "answer": "Ben needs 42 dh more: 58 dh + 42 dh = 100 dh.",
+  "answer": "Bilal needs 42 dh more: 58 dh + 42 dh = 100 dh.",
   "note": "Exit answer key is empty; 42 dh is worked out (to 60: 2, to 100: 40)."
  },
  "youdo-2": {

@@ -1,4 +1,294 @@
 {
+ "pre-0": {
+  "goal": "We find: the greater number, 46 or 64.",
+  "steps": [
+   "Compare the tens: 4 and 6.",
+   "4 is less than 6.",
+   "So 64 is greater. Circle 64."
+  ],
+  "why": "The first different column decides: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "64 is greater."
+  ],
+  "answer": "64 is the greater number.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "pre-2": {
+  "goal": "We find: < or > for 38 and 83.",
+  "steps": [
+   "Compare the tens: 3 and 8.",
+   "3 is less than 8.",
+   "So write <: 38 < 83."
+  ],
+  "why": "The first different column decides: 8 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "83 is greater than 38."
+  ],
+  "answer": "38 < 83."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 401 and 426.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 0 and 2.",
+   "0 is less than 2.",
+   "So write <: 401 < 426."
+  ],
+  "why": "The first different column decides: 2 tens is more than 0 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "426 is greater than 401."
+  ],
+  "answer": "401 < 426.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 531 and 517.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 3 and 1.",
+   "3 is greater than 1.",
+   "So write >: 531 > 517."
+  ],
+  "why": "The first different column decides: 3 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "531 is greater than 517."
+  ],
+  "answer": "531 > 517.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for 476 and 467.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 7 and 6.",
+   "7 is greater than 6.",
+   "So write >: 476 > 467."
+  ],
+  "why": "The first different column decides: 7 tens is more than 6 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "476 is greater than 467."
+  ],
+  "answer": "476 > 467.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-2": {
+  "goal": "We find: all the numbers greater than 350.",
+  "steps": [
+   "Line up each number under 350. Start at the left.",
+   "700: hundreds 7 and 3. Greater. 396: tens 9 and 5. Greater.",
+   "299: hundreds 2 and 3. Less. 167: hundreds 1 and 3. Less.",
+   "342: tens 4 and 5. Less. 400: hundreds 4 and 3. Greater.",
+   "So circle 700, 396 and 400."
+  ],
+  "why": "Compare each number with 350, from the left. The first different column decides.",
+  "say": [
+   "Line up under 350.",
+   "Start at the left.",
+   "Circle each one greater than 350."
+  ],
+  "answer": "700, 396 and 400.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 328 less than or greater than 344?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 2 and 4.",
+   "2 is less than 4.",
+   "So 328 is less than 344. Circle is less than."
+  ],
+  "why": "The first different column decides: 4 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "344 is greater than 328."
+  ],
+  "answer": "328 is less than 344."
+ },
+ "wedo-4": {
+  "goal": "We find: <, > or = for 153 and 160.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 5 and 6.",
+   "5 is less than 6.",
+   "So write <: 153 < 160."
+  ],
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "160 is greater than 153."
+  ],
+  "answer": "153 < 160."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 295 and 372.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 2 and 3.",
+   "2 is less than 3.",
+   "So write <: 295 < 372."
+  ],
+  "why": "The first different column decides: 3 hundreds is more than 2 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "372 is greater than 295."
+  ],
+  "answer": "295 < 372.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 757 and 747.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 5 and 4.",
+   "5 is greater than 4.",
+   "So write >: 757 > 747."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "757 is greater than 747."
+  ],
+  "answer": "757 > 747."
+ },
+ "youdo-2": {
+  "goal": "We find: <, > or = for 614 and 641.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 1 and 4.",
+   "1 is less than 4.",
+   "So write <: 614 < 641."
+  ],
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "641 is greater than 614."
+  ],
+  "answer": "614 < 641."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 538 and 583.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 3 and 8.",
+   "3 is less than 8.",
+   "So write <: 538 < 583."
+  ],
+  "why": "The first different column decides: 8 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "583 is greater than 538."
+  ],
+  "answer": "538 < 583.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "exit-1": {
+  "goal": "We find: all the numbers greater than 450.",
+  "steps": [
+   "Line up each number under 450. Start at the left.",
+   "405: same hundreds, tens 0 and 5. It is less.",
+   "540: hundreds 5 and 4. It is greater.",
+   "454: same hundreds and tens, ones 4 and 0. It is greater.",
+   "445: same hundreds, tens 4 and 5. It is less.",
+   "So circle 540 and 454."
+  ],
+  "why": "Compare each number with 450, from the left. The first different column decides.",
+  "say": [
+   "Line up under 450.",
+   "Start at the left.",
+   "Circle each one greater than 450."
+  ],
+  "answer": "540 and 454.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-4": {
+  "goal": "We find: all the numbers less than 718.",
+  "steps": [
+   "Line up each number under 718. Start at the left.",
+   "634: hundreds 6 and 7. Less. 800: hundreds 8 and 7. Greater.",
+   "715: ones 5 and 8. Less. 720: tens 2 and 1. Greater.",
+   "66: no hundreds. Less. 1,000: 718 has no thousands. Greater.",
+   "So circle 634, 715 and 66."
+  ],
+  "why": "Compare each number with 718, from the left. The first different column decides.",
+  "say": [
+   "Line up under 718.",
+   "Start at the left.",
+   "Circle each one less than 718."
+  ],
+  "answer": "634, 715 and 66.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-6": {
+  "goal": "We find: the greatest number, 489, 498, 849 or 839.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 4, 4, 8 and 8.",
+   "849 and 839 have the same hundreds. Compare the tens: 4 and 3.",
+   "So 849 is the greatest. Circle 849."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "849 is the greatest."
+  ],
+  "answer": "849 is the greatest number."
+ },
+ "pre-1": {
+  "goal": "We find: the number for 3 hundreds, 0 tens, 5 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 0. Ones: 5.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 305."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 5 ones is 305.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 305."
+  ],
+  "answer": "The number is 305."
+ },
+ "warm-1": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
  "ido-0": {
   "goal": "We find: the greater number, A or B.",
   "steps": [
@@ -14,186 +304,6 @@
   ],
   "answer": "A. 324 is greater than 267.",
   "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "ido-1": {
-  "goal": "We find: <, > or = for 401 and 426.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 4 and 4. The same.",
-   "Tens: 0 and 2. 0 tens is less than 2 tens.",
-   "So 401 < 426."
-  ],
-  "why": "The tens decide: 2 tens is more than 0 tens, so 426 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "2 tens is more.",
-   "401 < 426."
-  ],
-  "answer": "401 < 426: 401 is less than 426.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "wedo-0": {
-  "goal": "We find: <, > or = for 531 and 517.",
-  "steps": [
-   "Read the lines: hundreds 5 and 5. The same.",
-   "Tens: 3 and 1. 3 tens is more than 1 ten.",
-   "So 531 > 517."
-  ],
-  "why": "The tens decide: 3 tens is more than 1 ten, so 531 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "3 tens is more.",
-   "531 > 517."
-  ],
-  "answer": "531 > 517: 531 is greater than 517."
- },
- "wedo-1": {
-  "goal": "We find: <, > or = for 476 and 467.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 4 and 4. The same.",
-   "Tens: 7 and 6. 7 tens is more than 6 tens.",
-   "So 476 > 467."
-  ],
-  "why": "The tens decide: 7 tens is more than 6 tens, so 476 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "7 tens is more.",
-   "476 > 467."
-  ],
-  "answer": "476 > 467: 476 is greater than 467.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "wedo-2": {
-  "goal": "We find: all the numbers greater than 350.",
-  "steps": [
-   "350 has 3 hundreds and 5 tens.",
-   "4 or more hundreds: greater. 1 or 2 hundreds: less.",
-   "3 hundreds: the tens must be more than 5.",
-   "So circle 700, 396 and 400."
-  ],
-  "why": "700 and 400 have more hundreds. 396 has 3 hundreds and 9 tens.",
-  "say": [
-   "Check the hundreds first.",
-   "Same hundreds? Check the tens.",
-   "Circle 700, 396 and 400."
-  ],
-  "answer": "700, 396 and 400 are greater than 350.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "wedo-3": {
-  "goal": "We find: is 328 less than or greater than 344?",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 3 and 3. The same.",
-   "Tens: 2 and 4. 2 tens is less than 4 tens.",
-   "So 328 is less than 344."
-  ],
-  "why": "The tens decide: 4 tens is more than 2 tens, so 344 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "4 tens is more.",
-   "328 < 344."
-  ],
-  "answer": "328 is less than 344."
- },
- "wedo-4": {
-  "goal": "We find: <, > or = for 153 and 160.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 1 and 1. The same.",
-   "Tens: 5 and 6. 5 tens is less than 6 tens.",
-   "So 153 < 160."
-  ],
-  "why": "The tens decide: 6 tens is more than 5 tens, so 160 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "6 tens is more.",
-   "153 < 160."
-  ],
-  "answer": "153 < 160: 153 is less than 160."
- },
- "youdo-0": {
-  "goal": "We find: <, > or = for 295 and 372.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 2 and 3. 2 hundreds is less than 3 hundreds.",
-   "So 295 < 372."
-  ],
-  "why": "The hundreds decide: 3 hundreds is more than 2 hundreds, so 372 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "3 hundreds is more.",
-   "295 < 372."
-  ],
-  "answer": "295 < 372: 295 is less than 372.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "youdo-1": {
-  "goal": "We find: <, > or = for 757 and 747.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 7 and 7. The same.",
-   "Tens: 5 and 4. 5 tens is more than 4 tens.",
-   "So 757 > 747."
-  ],
-  "why": "The tens decide: 5 tens is more than 4 tens, so 757 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "5 tens is more.",
-   "757 > 747."
-  ],
-  "answer": "757 > 747: 757 is greater than 747."
- },
- "youdo-2": {
-  "goal": "We find: <, > or = for 614 and 641.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 6 and 6. The same.",
-   "Tens: 1 and 4. 1 ten is less than 4 tens.",
-   "So 614 < 641."
-  ],
-  "why": "The tens decide: 4 tens is more than 1 ten, so 641 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "4 tens is more.",
-   "614 < 641."
-  ],
-  "answer": "614 < 641: 614 is less than 641."
- },
- "exit-0": {
-  "goal": "We find: <, > or = for 538 and 583.",
-  "steps": [
-   "Line up the places. Start at the greatest place.",
-   "Hundreds: 5 and 5. The same.",
-   "Tens: 3 and 8. 3 tens is less than 8 tens.",
-   "So 538 < 583."
-  ],
-  "why": "The tens decide: 8 tens is more than 3 tens, so 583 is greater.",
-  "say": [
-   "Start at the greatest place.",
-   "8 tens is more.",
-   "538 < 583."
-  ],
-  "answer": "538 < 583: 538 is less than 583.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
- "exit-1": {
-  "goal": "We find: all the numbers greater than 450.",
-  "steps": [
-   "450 has 4 hundreds and 5 tens.",
-   "Check the hundreds of each number first.",
-   "Same hundreds? Check the tens.",
-   "So circle 540 and 454."
-  ],
-  "why": "540 has more hundreds. 454 has the same hundreds and tens, and 4 ones.",
-  "say": [
-   "Check the hundreds first.",
-   "Same hundreds? Check the tens.",
-   "Circle 540 and 454."
-  ],
-  "answer": "540 and 454 are greater than 450.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; taken from the key and guide."
  },
  "youdo-3": {
   "goal": "We find: the greater number, A or B.",
@@ -211,23 +321,6 @@
   "answer": "A. 203 > 198.",
   "note": "The numbers are only in the card's picture; taken from the key and guide."
  },
- "youdo-4": {
-  "goal": "We find: all the numbers less than 718.",
-  "steps": [
-   "718 has 7 hundreds, 1 ten and 8 ones.",
-   "66 has no hundreds. 634 has 6 hundreds. Both are less.",
-   "715: same hundreds and tens. 5 ones is less than 8 ones.",
-   "So circle 634, 715 and 66."
-  ],
-  "why": "66 and 634 have fewer hundreds. 715 has fewer ones.",
-  "say": [
-   "Check the hundreds first.",
-   "Then the tens, then the ones.",
-   "Circle 634, 715 and 66."
-  ],
-  "answer": "634, 715 and 66 are less than 718.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
  "youdo-5": {
   "goal": "We find: <, > or = for 392 and 300 + 90 + 2.",
   "steps": [
@@ -242,23 +335,6 @@
    "392 = 392."
   ],
   "answer": "392 = 300 + 90 + 2."
- },
- "youdo-6": {
-  "goal": "We find: the greatest of 489, 498, 849 and 839.",
-  "steps": [
-   "Line up the places. Start at the hundreds.",
-   "Hundreds: 4, 4, 8, 8.",
-   "849 and 839: tens 4 and 3.",
-   "So circle 849."
-  ],
-  "why": "849 has 8 hundreds and more tens than 839.",
-  "say": [
-   "Compare the hundreds first.",
-   "Same hundreds? Compare the tens.",
-   "849 is the greatest."
-  ],
-  "answer": "849 is the greatest.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  },
  "youdo-7": {
   "goal": "We find: which film is longer.",
@@ -291,35 +367,5 @@
    "Write 0 or 1."
   ],
   "answer": "The digit is 0 or 1: 621 > 604 and 621 > 614."
- },
- "pre-2": {
-  "goal": "We find: < or > for 38 and 83.",
-  "steps": [
-   "Compare the tens first: 3 and 8.",
-   "3 tens is less than 8 tens.",
-   "So 38 < 83."
-  ],
-  "why": "The tens decide: 8 tens is more than 3 tens, so 83 is greater.",
-  "say": [
-   "Compare the tens first.",
-   "8 tens is more.",
-   "38 < 83."
-  ],
-  "answer": "38 < 83: 38 is less than 83."
- },
- "pre-1": {
-  "goal": "We find: the number for 3 hundreds, 0 tens, 5 ones.",
-  "steps": [
-   "Write each count in its place in a place value chart.",
-   "Hundreds: 3. Tens: 0. Ones: 5.",
-   "So the number is 305."
-  ],
-  "why": "Each digit sits in its own place; a 0 holds the empty tens.",
-  "say": [
-   "One digit for each place.",
-   "Write 0 in an empty place.",
-   "The number is 305."
-  ],
-  "answer": "The number is 305."
  }
 }

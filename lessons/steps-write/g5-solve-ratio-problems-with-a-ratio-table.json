@@ -1,4 +1,78 @@
 {
+ "warm-0": {
+  "goal": "We find: 3 × 6 = ?",
+  "steps": [
+   "Count in 6s, 3 times: 6, 12, 18.",
+   "That is 3 jumps.",
+   "So 3 × 6 = 18."
+  ],
+  "why": "3 jumps of 6 land on 18.",
+  "say": [
+   "Count in 6s, 3 times.",
+   "6, 12, 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18."
+ },
+ "warm-1": {
+  "goal": "We find: 4 × 7 = ?",
+  "steps": [
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 4 × 7 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "4 × 7 = 28."
+  ],
+  "answer": "4 × 7 = 28."
+ },
+ "warm-2": {
+  "goal": "We find: 24 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 24 ÷ 3 = 8."
+  ],
+  "why": "8 × 3 = 24.",
+  "say": [
+   "How many 3s in 24?",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 2 × 4 = ?",
+  "steps": [
+   "Count in 4s, 2 times: 4, 8.",
+   "That is 2 jumps.",
+   "So 2 × 4 = 8."
+  ],
+  "why": "2 jumps of 4 land on 8.",
+  "say": [
+   "Count in 4s, 2 times.",
+   "4, 8.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2 × 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "That is 5 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "5 jumps of 6 land on 30.",
+  "say": [
+   "Count in 6s, 5 times.",
+   "6, 12, 18, 24, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
  "exit-0": {
   "goal": "We find: the yellow cubes for 15 red cubes.",
   "steps": [

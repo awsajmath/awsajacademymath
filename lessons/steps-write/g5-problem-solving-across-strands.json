@@ -31,36 +31,65 @@
   "answer": "1 kg = 1,000 g."
  },
  "warm-2": {
-  "goal": "We find: 250 ÷ 5.",
+  "goal": "We find: 250 ÷ 5 = ?",
   "steps": [
-   "Hundreds: 2 ÷ 5 = 0 r 2. Exchange 2 hundreds for 20 tens.",
-   "Tens: 25 ÷ 5 = 5.",
-   "Ones: 0 ÷ 5 = 0.",
+   "2 is less than 5: start with 25. 25 ÷ 5 = 5. 0 ÷ 5 = 0.",
    "So 250 ÷ 5 = 50."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "We divide each place from the left. Every place shares with nothing left.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "250 ÷ 5 = 50."
   ],
   "answer": "250 ÷ 5 = 50."
  },
  "pre-2": {
-  "goal": "We find: the perimeter of a 5 cm by 3 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 5, 3, 5 and 3 cm.",
-   "Add the length and the width: 5 + 3 = 8.",
-   "Double it: 2 × 8 = 16.",
-   "So the perimeter is 16 cm."
+   "Label every side: 5, 3, 5 and 3 cm.",
+   "Add: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "The area is 48 cm². The length is 8 cm.",
+   "8 × ☐ = 48. Count up in 8s to 48: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps. The width is 6 cm.",
+   "Now the perimeter. Add each side once: 8 + 6 = 14. 14 + 8 = 22.",
+   "So 22 + 6 = 28. The perimeter is 28 cm."
+  ],
+  "why": "8 × 6 = 48, so the width is 6 cm. The perimeter adds all 4 sides.",
+  "say": [
+   "8 times what is 48?",
+   "The width is 6 cm.",
+   "Add each side once.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  },
  "youdo-0": {
   "goal": "We find: how much money Ali has left.",

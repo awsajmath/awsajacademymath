@@ -108,19 +108,21 @@
  "wedo-2": {
   "goal": "We decide: which decimal do the counters show?",
   "steps": [
-   "Read each counter: 0.1 is 1 tenth, 0.01 is 1 hundredth.",
-   "Count the 0.1 counters, then the 0.01 counters.",
-   "0.41 has the digits the wrong way round.",
+   "Count the counters in each column. Tenths: 1. Hundredths: 4.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "0.41: 4 tenths and 1 hundredth. No.",
+   "0.14: 1 tenth and 4 hundredths. Yes.",
+   "0.5: 5 tenths. No.",
    "So circle 0.14."
   ],
-  "why": "The tenths digit comes first after the point.",
+  "why": "The tenths digit comes first after the point: 1 tenth and 4 hundredths is 0.14.",
   "say": [
-   "Tenths first.",
-   "Then hundredths.",
+   "Count each column.",
+   "Tenths come first after the point.",
    "It is 0.14."
   ],
   "answer": "The counters show 0.14.",
-  "note": "The counters are only in the picture; taken from the key (0.14 is 1 tenth and 4 hundredths). The card's choice list runs together in the lesson text (\"0.410.140.5\")."
+  "note": "The counters are only in the picture; read from the card (1 tenth, 4 hundredths) and checked against the key. The card's choice list runs together in the lesson text (\"0.410.140.5\")."
  },
  "wedo-3": {
   "goal": "We find: 0.48 as tenths and hundredths.",
@@ -220,18 +222,19 @@
  "exit-1": {
   "goal": "We find: 0.36 as tenths and hundredths.",
   "steps": [
-   "0.36 is 3 tenths and 6 hundredths.",
-   "The 6 hundredths is 0.06.",
-   "Read the tenths: the 3 in the tenths place.",
+   "Write 0.36 in a place value chart.",
+   "One part is 0.06: the 6 in the hundredths.",
+   "The 3 is in the tenths: write 0, the point, then the digit.",
    "So 0.36 = 0.3 + 0.06."
   ],
-  "why": "A decimal is its tenths plus its hundredths.",
+  "why": "Each digit is worth that many of its column: 0.36 = 0.3 + 0.06.",
   "say": [
-   "3 tenths and 6 hundredths.",
-   "0.3 and 0.06."
+   "Find the part you know.",
+   "Find the digit left.",
+   "0.36 = 0.3 + 0.06."
   ],
   "answer": "0.36 = 0.3 + 0.06.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the card."
  },
  "youdo-2": {
   "goal": "We find: the decimal the counters show.",
@@ -312,34 +315,46 @@
  "warm-1": {
   "goal": "We find: the value of the 7 in 572.",
   "steps": [
-   "Write 572 in a place value chart.",
-   "The 7 is in the tens place.",
-   "7 tens is 70.",
+   "Find the 7 in 572.",
+   "The 7 is in the tens column.",
    "So the 7 is worth 70."
   ],
-  "why": "The 7 is in the tens place, so it is worth 7 tens.",
+  "why": "The 7 is in the tens column: 7 tens is 70.",
   "say": [
-   "Find the 7.",
-   "It is in the tens.",
-   "It is worth 70."
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
   ],
-  "answer": "The 7 in 572 is worth 70."
+  "answer": "The 7 is worth 70."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
  },
  "warm-3": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand is at the 3: 15 minutes.",
-   "The short hand has just passed 9.",
-   "9:15 is 15 minutes past 9: quarter past 9.",
-   "So the time is 9:15, quarter past 9."
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:15."
   ],
-  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 9.",
   "say": [
-   "Long hand on 3: 15 minutes.",
-   "Short hand past 9.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
    "It is 9:15."
   ],
-  "answer": "9:15",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 9:15."
  }
 }

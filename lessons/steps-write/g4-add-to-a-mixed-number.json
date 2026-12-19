@@ -2,18 +2,33 @@
  "warm-2": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "Count the squares in the top row: 6.",
-   "Count the rows: 4. Every row has 6 squares.",
-   "4 × 6 = 24.",
-   "So the area is 24 square units."
+   "The sides are 6 and 4. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square units."
   ],
-  "why": "Every row has the same number of squares, so rows × squares in a row gives the area.",
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
   "say": [
-   "Count one row.",
-   "Count the rows.",
-   "Multiply."
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square units."
   ],
   "answer": "The area is 24 square units."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
  },
  "pre-2": {
   "goal": "We find: the missing numerator in 1/5 = ?/10.",

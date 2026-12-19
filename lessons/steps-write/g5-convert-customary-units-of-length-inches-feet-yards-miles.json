@@ -322,6 +322,35 @@
   ],
   "answer": "There are 4 laps in 1 mile."
  },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 12 = ?",
+  "steps": [
+   "Count in 12s, 4 times: 12, 24, 36, 48.",
+   "That is 4 jumps.",
+   "So 4 × 12 = 48."
+  ],
+  "why": "4 jumps of 12 land on 48.",
+  "say": [
+   "Count in 12s, 4 times.",
+   "12, 24, 36, 48.",
+   "4 × 12 = 48."
+  ],
+  "answer": "4 × 12 = 48."
+ },
  "warm-2": {
   "goal": "We find: 3,508 − 1,276 = .",
   "steps": [

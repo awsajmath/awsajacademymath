@@ -122,11 +122,11 @@
   "note": "Card text shows only 'Complete the table'; the given values (radius 8 cm, diameter 8.4 m, radius 16 km, diameter 14 mm) are taken from the guide."
  },
  "wedo-2": {
-  "goal": "We decide: is Max right that the diameter is 6 cm? We find the diameter.",
+  "goal": "We decide: is Majid right that the diameter is 6 cm? We find the diameter.",
   "steps": [
    "Diameter = 2 × radius.",
    "2 × 12 = 24, so the diameter is 24 cm.",
-   "Max says 6 cm. Max halved the radius.",
+   "Majid says 6 cm. Majid halved the radius.",
    "So circle False. The diameter is 24 cm."
   ],
   "why": "The diameter is 2 radii, so it is 2 × 12 = 24 cm, not 6 cm.",
@@ -290,6 +290,37 @@
    "1 fifth of 40 is 8."
   ],
   "answer": "1 fifth of 40 = 8."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "warm-3": {
+  "goal": "We find: 3.47 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 3.47 is between 3.4 and 3.5.",
+   "Mark halfway: 3.45.",
+   "3.47 is after halfway.",
+   "3.47 is nearer 3.5 than 3.4.",
+   "So 3.47 rounds to 3.5."
+  ],
+  "why": "3.47 is after halfway, 3.45, so it is nearer 3.5.",
+  "say": [
+   "3.47 is between 3.4 and 3.5.",
+   "It is after halfway.",
+   "3.47 rounds to 3.5."
+  ],
+  "answer": "3.47 rounds to 3.5."
  },
  "pre-1": {
   "goal": "We find: 74 ÷ 2.",

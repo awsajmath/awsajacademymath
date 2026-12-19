@@ -326,22 +326,49 @@
   ],
   "answer": "Each interval is 100 g. Draw the arrow on the 3rd mark after 0 g."
  },
- "warm-3": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
   "steps": [
-   "Find the long hand. It is on the 8.",
-   "Count in 5s from the 12 to the 8: 40 minutes.",
-   "The short hand is between 3 and 4. It has passed 3.",
-   "So it is 40 minutes past 3: 3:40."
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
   ],
-  "why": "The long hand shows the minutes past; the short hand shows the hour.",
+  "why": "7 jumps of 4 land on 28.",
   "say": [
-   "Long hand on 8: 40.",
-   "Short hand past 3.",
-   "Write 3:40."
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
   ],
-  "answer": "3:40",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "7 × 4 = 28."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 10 = ?",
+  "steps": [
+   "1,000 is 10 hundreds.",
+   "Share 1,000 into 10 equal groups: 100 in each.",
+   "So 1,000 ÷ 10 = 100."
+  ],
+  "why": "10 × 100 = 1,000.",
+  "say": [
+   "10 groups of 100.",
+   "1,000 ÷ 10 = 100."
+  ],
+  "answer": "1,000 ÷ 10 = 100."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:40."
+  ],
+  "answer": "The time is 3:40."
  },
  "warm-1": {
   "goal": "We find: 84 − 37.",

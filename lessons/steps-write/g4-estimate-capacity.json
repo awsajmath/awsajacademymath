@@ -43,6 +43,50 @@
   ],
   "answer": "1 L = 1,000 mL. Circle c) 1,000."
  },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square cm."
+  ],
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means half.",
+   "1,000 is 10 hundreds. Half of 10 hundreds is 5 hundreds.",
+   "So 1,000 ÷ 2 = 500."
+  ],
+  "why": "500 + 500 = 1,000.",
+  "say": [
+   "Half of 1,000 is 500.",
+   "1,000 ÷ 2 = 500."
+  ],
+  "answer": "1,000 ÷ 2 = 500."
+ },
  "youdo-6": {
   "goal": "We find: how much water is left in the bottle.",
   "steps": [

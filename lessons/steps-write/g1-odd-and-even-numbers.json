@@ -45,6 +45,39 @@
   ],
   "answer": "The ones digit is 7."
  },
+ "warm-0": {
+  "goal": "We find: 10 × 3 = ?",
+  "steps": [
+   "Turn it: 10 × 3 = 3 × 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 10 × 3 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "10 × 3 = 30."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
+   "6 o’clock: no. The long hand is not on 12.",
+   "Half past 6: yes.",
+   "So circle half past 6."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 6."
+  ],
+  "answer": "The time is half past 6. Circle half past 6."
+ },
  "exit-0": {
   "goal": "We decide: is 18 odd or even.",
   "steps": [

@@ -49,15 +49,15 @@
  "warm-3": {
   "goal": "We find: the smaller number, 12 or 21.",
   "steps": [
-   "Count the tens: 1 ten and 2 tens.",
-   "1 ten is less than 2 tens.",
-   "So circle 12."
+   "Compare the tens: 1 and 2.",
+   "1 is less than 2.",
+   "So 12 is smaller. Circle 12."
   ],
-  "why": "The tens decide: 2 tens is more than 1 ten, so 21 is greater.",
+  "why": "The first different column decides: 2 tens is more than 1 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "12 is the smaller."
+   "Start at the left.",
+   "First different column: the tens.",
+   "12 is smaller."
   ],
   "answer": "12 is the smaller number."
  },

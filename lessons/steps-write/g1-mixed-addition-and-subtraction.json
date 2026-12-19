@@ -31,20 +31,19 @@
   "answer": "1 ten = 10 ones."
  },
  "warm-1": {
-  "goal": "We find: the hour for o'clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 12: o'clock.",
-   "Find the short hand. It is on the 3.",
-   "So it is 3 o'clock."
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "So the time is 3 o’clock."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
-   "Long hand on 12: o'clock.",
-   "Short hand on 3.",
-   "It is 3 o'clock."
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
   ],
-  "answer": "3 o'clock",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 3 o’clock."
  },
  "pre-1": {
   "goal": "We find: 31 + 26 = .",

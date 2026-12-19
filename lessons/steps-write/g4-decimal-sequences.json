@@ -17,6 +17,50 @@
   ],
   "answer": "42 is a multiple of 6."
  },
+ "pre-2": {
+  "goal": "We find: 0.7 as hundredths.",
+  "steps": [
+   "Shade 0.7 on a hundred square: 7 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.7 = 70 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.7 is 70 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 70 hundredths."
+  ],
+  "answer": "0.7 = 70 hundredths.",
+  "note": "The key reads \"70100\" (70/100 run together); the answer is 70 hundredths, as the card's teaching point says."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
  "warm-2": {
   "goal": "We find: the sign between 3/8 and 5/8.",
   "steps": [

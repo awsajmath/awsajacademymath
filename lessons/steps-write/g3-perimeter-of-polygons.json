@@ -32,83 +32,208 @@
  "ido-1": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Touch each side once: 3, 6, 10 and 10 cm.",
-   "3 + 6 = 9. 9 + 10 = 19. 19 + 10 = 29.",
-   "So the perimeter is 29 cm."
+   "Label every side: 3, 10, 6 and 10 cm.",
+   "Start at the dot. Add each side once: 3 + 10 = 13. 13 + 6 = 19.",
+   "So 19 + 10 = 29. The perimeter is 29 cm."
   ],
-  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 29 cm."
   ],
-  "answer": "The perimeter is 29 cm.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 29 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the missing side.",
+  "steps": [
+   "Add the sides you know: 9 + 5 = 14. 14 + 6 = 20.",
+   "Keep going: 20 + 4 = 24. 24 + 10 = 34.",
+   "The perimeter is 38 cm. Take 34 away from 38.",
+   "So 38 − 34 = 4. The missing side is 4 cm."
+  ],
+  "why": "The perimeter is all the sides added. Take away the sides we know. What is left is the missing side.",
+  "say": [
+   "Add the sides we know.",
+   "Take that from the perimeter.",
+   "The missing side is 4 cm."
+  ],
+  "answer": "The missing side is 4 cm."
  },
  "wedo-0": {
   "goal": "We find: the perimeter of the pentagon.",
   "steps": [
-   "Touch each side once: 8, 6, 6, 4 and 4 cm.",
-   "8 + 6 = 14. 14 + 6 = 20. 20 + 4 = 24.",
-   "24 + 4 = 28.",
-   "So the perimeter is 28 cm."
+   "Label every side: 6, 4, 8, 4 and 6 cm.",
+   "Start at the dot. Add each side once: 6 + 4 = 10. 10 + 8 = 18.",
+   "Keep going: 18 + 4 = 22.",
+   "So 22 + 6 = 28. The perimeter is 28 cm."
   ],
-  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 28 cm."
   ],
-  "answer": "The perimeter is 28 cm.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 28 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter of the regular hexagon.",
+  "steps": [
+   "The hexagon is regular. All 6 sides are equal. Each side is 5 cm.",
+   "6 sides of 5 cm: 6 × 5.",
+   "Count in 5s, 6 jumps: 5, 10, 15, 20, 25.",
+   "So 6 × 5 = 30. The perimeter is 30 cm."
+  ],
+  "why": "All 6 sides are the same length. 6 sides of 5 is 6 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 6 jumps.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: the width of the rectangle.",
+  "steps": [
+   "The 2 long sides: 9 + 9 = 18 cm.",
+   "Take them from the perimeter: 30 − 18 = 12 cm. That is the other 2 sides.",
+   "So half of 12 is 6. The width is 6 cm."
+  ],
+  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
+  "say": [
+   "Take away the 2 sides we know.",
+   "Halve what is left.",
+   "The width is 6 cm."
+  ],
+  "answer": "The width is 6 cm."
  },
  "youdo-0": {
   "goal": "We find: the perimeter of the triangle.",
   "steps": [
-   "Touch each side once: 5, 7 and 7 cm.",
-   "5 + 7 = 12. 12 + 7 = 19.",
-   "So the perimeter is 19 cm."
+   "Label every side: 7, 5 and 7 cm.",
+   "Start at the dot. Add each side once: 7 + 5 = 12.",
+   "So 12 + 7 = 19. The perimeter is 19 cm."
   ],
-  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 19 cm."
   ],
-  "answer": "The perimeter is 19 cm.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 19 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing side.",
+  "steps": [
+   "Add the sides you know: 8 + 5 = 13. 13 + 6 = 19.",
+   "Keep going: 19 + 3 = 22. 22 + 9 = 31.",
+   "The perimeter is 34 cm. Take 31 away from 34.",
+   "So 34 − 31 = 3. The missing side is 3 cm."
+  ],
+  "why": "The perimeter is all the sides added. Take away the sides we know. What is left is the missing side.",
+  "say": [
+   "Add the sides we know.",
+   "Take that from the perimeter.",
+   "The missing side is 3 cm."
+  ],
+  "answer": "The missing side is 3 cm."
  },
  "exit-0": {
   "goal": "We find: the perimeter of the triangle.",
   "steps": [
-   "Touch each side once: 6, 8 and 8 cm.",
-   "6 + 8 = 14. 14 + 8 = 22.",
-   "So the perimeter is 22 cm."
+   "Label every side: 8, 6 and 8 cm.",
+   "Start at the dot. Add each side once: 8 + 6 = 14.",
+   "So 14 + 8 = 22. The perimeter is 22 cm."
   ],
-  "why": "Perimeter is the distance all the way around, so add every side once.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the width of the rectangle.",
+  "steps": [
+   "The 2 long sides: 8 + 8 = 16 cm.",
+   "Take them from the perimeter: 26 − 16 = 10 cm. That is the other 2 sides.",
+   "So 10 ÷ 2 = 5. The width is 5 cm."
+  ],
+  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
+  "say": [
+   "Take away the 2 sides we know.",
+   "Halve what is left.",
+   "The width is 5 cm."
+  ],
+  "answer": "The width is 5 cm.",
+  "note": "The answer key is empty. The answer (5 cm) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the regular pentagon.",
+  "steps": [
+   "The pentagon is regular. All 5 sides are equal. Each side is 9 cm.",
+   "5 sides of 9 cm: 5 × 9.",
+   "Count in 9s, 5 jumps: 9, 18, 27, 36.",
+   "So 5 × 9 = 45. The perimeter is 45 cm. Circle c) 45 cm."
+  ],
+  "why": "All 5 sides are the same length. 5 sides of 9 is 5 × 9.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 9s, 5 jumps.",
+   "The perimeter is 45 cm."
+  ],
+  "answer": "The perimeter is 45 cm. Circle c) 45 cm."
  },
  "youdo-4": {
-  "goal": "We find: the perimeter of a 47 cm by 28 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 47, 28, 47 and 28 cm.",
-   "Add the length and the width: 47 + 28 = 75.",
-   "Double it: 75 + 75 = 150.",
-   "So the perimeter is 150 cm."
+   "A rectangle has 2 long sides and 2 short sides: 47 cm and 28 cm.",
+   "Add in columns. Ones: 7 + 8 = 15. Write 5, exchange 10 ones for 1 ten.",
+   "Tens: 4 + 2 + 1 = 7. 47 + 28 = 75.",
+   "That is half the way around. Double it: 2 × 75 = 75 + 75.",
+   "So 75 + 75 = 150. The perimeter is 150 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
   "say": [
-   "Label every side.",
-   "Add each side once.",
+   "Add the length and the width.",
+   "Double it.",
    "The perimeter is 150 cm."
   ],
   "answer": "The perimeter is 150 cm."
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeter, then the fence left.",
+  "steps": [
+   "The pentagon is regular. All 5 sides are equal. Each side is 6 m.",
+   "5 sides of 6 m: 5 × 6.",
+   "Count in 6s, 5 jumps: 6, 12, 18, 24, 30.",
+   "The perimeter is 30 m. Take it from the 40 m of fence: 40 − 30.",
+   "So 40 − 30 = 10. The perimeter is 30 m. 10 m of fence is left."
+  ],
+  "why": "The fence goes all the way around the garden. What is not used is left.",
+  "say": [
+   "Find the perimeter first.",
+   "Take it from the fence.",
+   "10 m is left."
+  ],
+  "answer": "The perimeter is 30 m. 10 m of fence is left."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
  },
  "warm-3": {
   "goal": "We find: 356 + 248 = .",

@@ -257,7 +257,7 @@
   "answer": "Circle b) 360."
  },
  "youdo-6": {
-  "goal": "We decide: is Kim right that 14.3 × 200 = 28.600?",
+  "goal": "We decide: is Khadija right that 14.3 × 200 = 28.600?",
   "steps": [
    "× 200 is × 2, then × 100.",
    "14.3 × 2 = 28.6.",
@@ -271,7 +271,7 @@
    "× 100: 2 places left.",
    "The answer is 2,860."
   ],
-  "answer": "No. Kim is not correct. 14.3 × 200 = 2,860."
+  "answer": "No. Khadija is not correct. 14.3 × 200 = 2,860."
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
@@ -290,20 +290,50 @@
   "answer": "True. False (0.4 × 100 = 40). True."
  },
  "warm-3": {
-  "goal": "We find: the perimeter of a 9 cm by 4 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 9, 4, 9 and 4 cm.",
    "Add the length and the width: 9 + 4 = 13.",
-   "Double it: 2 × 13 = 26.",
-   "So the perimeter is 26 cm."
+   "That is half the way around. Double it: 2 × 13.",
+   "So 2 × 13 = 26. The perimeter is 26 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
   "say": [
-   "Label every side.",
-   "Add each side once.",
+   "Add the length and the width.",
+   "Double it.",
    "The perimeter is 26 cm."
   ],
   "answer": "The perimeter is 26 cm."
+ },
+ "pre-1": {
+  "goal": "We decide: what is the 4 in 2.41 worth?",
+  "steps": [
+   "Find the 4 in 2.41. It is in the tenths column.",
+   "4 is 4 ones. No.",
+   "0.4 is 4 tenths. Yes.",
+   "0.04 is 4 hundredths. No.",
+   "So the 4 is worth 0.4."
+  ],
+  "why": "The 4 is in the tenths column, so it is worth 4 tenths.",
+  "say": [
+   "Find the 4.",
+   "It is in the tenths.",
+   "It is worth 0.4."
+  ],
+  "answer": "The 4 in 2.41 is worth 0.4 (4 tenths)."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
  },
  "warm-2": {
   "goal": "We find: 6,203 − 2,875 = .",

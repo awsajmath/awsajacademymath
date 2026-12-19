@@ -30,21 +30,51 @@
   ],
   "answer": "The total is 26 dirhams."
  },
- "warm-3": {
-  "goal": "We find: the time on the clock.",
+ "pre-1": {
+  "goal": "We find: 3 × 2 = ?",
   "steps": [
-   "Find the long hand. It is at the 6: half past.",
-   "Find the short hand. It has just passed 7.",
-   "So it is 7:30, half past 7."
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "That is 3 jumps.",
+   "So 3 × 2 = 6."
   ],
-  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "why": "3 jumps of 2 land on 6.",
   "say": [
-   "Long hand on 6: half past.",
-   "Short hand just past 7.",
+   "Count in 2s, 3 times.",
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: how many ways to pick 1 hat and 1 scarf. 3 hats, 2 scarves.",
+  "steps": [
+   "Each hat goes with 2 scarves.",
+   "There are 3 hats: 3 equal groups of 2.",
+   "Add: 2 + 2 + 2. Count in 2s: 2, 4, 6.",
+   "So 3 × 2 = 6. There are 6 ways."
+  ],
+  "why": "3 hats, 2 ways each: 3 groups of 2 make 6.",
+  "say": [
+   "2 scarves for every hat.",
+   "3 × 2 = 6 ways."
+  ],
+  "answer": "2 + 2 + 2 = 6. 3 × 2 = 6. There are 6 ways."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
    "It is 7:30."
   ],
-  "answer": "7:30 (half past 7)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 7:30 (half past 7)."
  },
  "exit-0": {
   "goal": "We find: how many combinations.",

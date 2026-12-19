@@ -284,6 +284,36 @@
   ],
   "answer": "3/10 = 30%, so 3/10 is larger."
  },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 5 cm.",
+   "4 sides of 5 cm: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 5 is 4 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 4 jumps.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
  "warm-3": {
   "goal": "We find: 452 − 178 = .",
   "steps": [

@@ -80,70 +80,65 @@
  "ido-1": {
   "goal": "We find: <, > or = for 17 and 21.",
   "steps": [
-   "Count A and count B: 17 and 21.",
-   "Compare the tens first: 1 and 2.",
-   "1 ten is less than 2 tens.",
-   "So 17 < 21."
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 1 and 2.",
+   "1 is less than 2.",
+   "So write <: 17 < 21."
   ],
-  "why": "The tens decide: 2 tens is more than 1 ten, so 21 is greater.",
+  "why": "The first different column decides: 2 tens is more than 1 ten.",
   "say": [
-   "Compare the tens first.",
-   "2 tens is more.",
-   "17 < 21."
+   "Start at the left.",
+   "First different column: the tens.",
+   "21 is greater than 17."
   ],
-  "answer": "17 < 21: 17 is less than 21.",
-  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+  "answer": "17 < 21."
  },
  "ido-2": {
   "goal": "We find: <, > or = for 32 and 32.",
   "steps": [
-   "Count A and count B: 32 and 32.",
-   "Tens: 3 and 3. The same.",
-   "Ones: 2 and 2. The same.",
-   "So 32 = 32."
+   "Line up the digits. Start at the left.",
+   "Every column is the same.",
+   "So write =: 32 = 32."
   ],
-  "why": "Every place is the same, so the numbers are equal.",
+  "why": "Every column has the same digit, so the numbers are equal.",
   "say": [
-   "Compare the tens first.",
-   "Every place is the same.",
-   "32 = 32."
+   "Start at the left.",
+   "Every column is the same.",
+   "32 equals 32."
   ],
-  "answer": "32 = 32: 32 is equal to 32.",
-  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+  "answer": "32 = 32."
  },
  "wedo-2": {
   "goal": "We find: <, > or = for 45 and 54.",
   "steps": [
-   "Count A and count B: 45 and 54.",
-   "Compare the tens first: 4 and 5.",
-   "4 tens is less than 5 tens.",
-   "So 45 < 54."
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 45 < 54."
   ],
-  "why": "The tens decide: 5 tens is more than 4 tens, so 54 is greater.",
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
   "say": [
-   "Compare the tens first.",
-   "5 tens is more.",
-   "45 < 54."
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater than 45."
   ],
-  "answer": "45 < 54: 45 is less than 54.",
-  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+  "answer": "45 < 54."
  },
  "youdo-1": {
   "goal": "We find: <, > or = for 26 and 31.",
   "steps": [
-   "Count A and count B: 26 and 31.",
-   "Compare the tens first: 2 and 3.",
-   "2 tens is less than 3 tens.",
-   "So 26 < 31."
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 2 and 3.",
+   "2 is less than 3.",
+   "So write <: 26 < 31."
   ],
-  "why": "The tens decide: 3 tens is more than 2 tens, so 31 is greater.",
+  "why": "The first different column decides: 3 tens is more than 2 tens.",
   "say": [
-   "Compare the tens first.",
-   "3 tens is more.",
-   "26 < 31."
+   "Start at the left.",
+   "First different column: the tens.",
+   "31 is greater than 26."
   ],
-  "answer": "26 < 31: 26 is less than 31.",
-  "note": "The numbers are in the card's picture (A and B); the card text and key give them."
+  "answer": "26 < 31."
  },
  "youdo-0": {
   "goal": "We find: the sign for 10 ○ 7.",

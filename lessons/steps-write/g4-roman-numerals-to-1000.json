@@ -15,19 +15,33 @@
   "answer": "2 feet = 24 inches."
  },
  "pre-1": {
-  "goal": "We find: 346 in parts by place.",
+  "goal": "We find: the parts of 346.",
   "steps": [
-   "Write 346 in a place value chart.",
-   "3 hundreds is 300. 4 tens is 40. 6 ones is 6.",
+   "Write 346 in a place value chart. Hundreds: 3. Tens: 4. Ones: 6.",
+   "Write the value of each digit.",
    "So 346 = 300 + 40 + 6."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 346.",
+  "why": "Each part is a digit's value: 3 hundreds, 4 tens and 6 ones.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
+   "Each digit has a column.",
+   "The column gives its value.",
    "346 = 300 + 40 + 6."
   ],
   "answer": "346 = 300 + 40 + 6."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
  },
  "warm-3": {
   "goal": "We find: 605 − 287 = .",

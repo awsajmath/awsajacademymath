@@ -15,6 +15,317 @@
   ],
   "answer": "9 + 6 = 15."
  },
+ "pre-2": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "exit-0": {
+  "goal": "We decide: <, > or = for 4 × 5 and 5 × 4. We explain.",
+  "steps": [
+   "4 × 5 is 4 groups of 5: 20.",
+   "5 × 4 is 5 groups of 4: 20.",
+   "The numbers change places. The total stays the same.",
+   "So 4 × 5 = 5 × 4. Write =."
+  ],
+  "why": "Both make 20: the factors change places.",
+  "say": [
+   "20 = 20.",
+   "4 × 5 = 5 × 4."
+  ],
+  "answer": "4 × 5 = 5 × 4. I know because both are 20.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: <, > or = for 20 ÷ 4 and 20 ÷ 5.",
+  "steps": [
+   "Same whole: 20.",
+   "20 ÷ 4 = 5. 20 ÷ 5 = 4.",
+   "Fewer parts means bigger parts. 5 is more than 4.",
+   "So 20 ÷ 4 > 20 ÷ 5."
+  ],
+  "why": "20 shared into 4 gives 5 each. Into 5 gives 4 each.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "20 ÷ 5 = 4.",
+   "20 ÷ 4 > 20 ÷ 5."
+  ],
+  "answer": "20 ÷ 4 > 20 ÷ 5."
+ },
+ "ido-0": {
+  "goal": "We decide: <, > or = for 4 × 3 and 3 × 4.",
+  "steps": [
+   "4 × 3 = 12. 3 × 4 = 12.",
+   "The numbers change places. The total stays the same.",
+   "So 4 × 3 = 3 × 4. Write =."
+  ],
+  "why": "12 = 12.",
+  "say": [
+   "The factors change places.",
+   "12 = 12.",
+   "4 × 3 = 3 × 4."
+  ],
+  "answer": "4 × 3 = 3 × 4."
+ },
+ "ido-1": {
+  "goal": "We decide: <, > or = for 2 × 6 and 7 × 2.",
+  "steps": [
+   "Same factor: 2.",
+   "Compare the other numbers: 6 is less than 7.",
+   "2 × 6 = 12 and 7 × 2 = 14. 12 is less than 14.",
+   "So 2 × 6 < 7 × 2."
+  ],
+  "why": "6 twos are fewer than 7 twos.",
+  "say": [
+   "Same factor: 2.",
+   "12 is less than 14.",
+   "2 × 6 < 7 × 2."
+  ],
+  "answer": "2 × 6 < 7 × 2."
+ },
+ "ido-2": {
+  "goal": "We decide: <, > or = for 15 ÷ 3 and 15 ÷ 5.",
+  "steps": [
+   "Same whole: 15.",
+   "15 ÷ 3 = 5. 15 ÷ 5 = 3.",
+   "More parts means smaller parts. 5 is more than 3.",
+   "So 15 ÷ 3 > 15 ÷ 5."
+  ],
+  "why": "15 shared into 3 gives 5 each. Into 5 gives 3 each.",
+  "say": [
+   "15 ÷ 3 = 5.",
+   "15 ÷ 5 = 3.",
+   "15 ÷ 3 > 15 ÷ 5."
+  ],
+  "answer": "15 ÷ 3 > 15 ÷ 5."
+ },
+ "pre-0": {
+  "goal": "We decide: what does 5 × 4 mean? 5 groups of 4, or 5 + 4?",
+  "steps": [
+   "Read × as groups of.",
+   "5 × 4 is 5 groups of 4.",
+   "5 + 4 is 5 and 4 more. That is not ×.",
+   "So 5 × 4 means 5 groups of 4."
+  ],
+  "why": "× means equal groups. 5 groups of 4 is 20, but 5 + 4 is 9.",
+  "say": [
+   "× means groups of.",
+   "5 × 4 is 5 groups of 4."
+  ],
+  "answer": "5 × 4 means 5 groups of 4."
+ },
+ "pre-1": {
+  "goal": "We decide: which shows 2 rows of 5: 2 × 5 or 2 × 4?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count in each row: 5.",
+   "2 rows of 5 is 2 × 5.",
+   "So the array shows 2 × 5."
+  ],
+  "why": "2 rows with 5 in each row is 2 × 5 = 10.",
+  "say": [
+   "2 rows of 5.",
+   "The array is 2 × 5."
+  ],
+  "answer": "The array shows 2 × 5."
+ },
+ "wedo-0": {
+  "goal": "We decide: <, > or = for 3 × 5 and 5 × 3.",
+  "steps": [
+   "3 × 5 = 15. 5 × 3 = 15.",
+   "The array is turned round. The total stays the same.",
+   "So 3 × 5 = 5 × 3. Write =."
+  ],
+  "why": "15 = 15.",
+  "say": [
+   "The factors change places.",
+   "15 = 15.",
+   "3 × 5 = 5 × 3."
+  ],
+  "answer": "3 × 5 = 5 × 3."
+ },
+ "wedo-1": {
+  "goal": "We decide: <, > or = for 5 × 6 and 4 × 6.",
+  "steps": [
+   "Same factor: 6.",
+   "5 groups of 6 is more than 4 groups of 6.",
+   "5 × 6 = 30 and 4 × 6 = 24. 30 is more than 24.",
+   "So 5 × 6 > 4 × 6."
+  ],
+  "why": "5 sixes are more than 4 sixes.",
+  "say": [
+   "Same factor: 6.",
+   "30 > 24.",
+   "5 × 6 > 4 × 6."
+  ],
+  "answer": "5 × 6 > 4 × 6."
+ },
+ "wedo-2": {
+  "goal": "We decide: <, > or = for 18 ÷ 2 and 18 ÷ 3.",
+  "steps": [
+   "Same whole: 18.",
+   "18 ÷ 2 = 9. 18 ÷ 3 = 6.",
+   "Fewer parts means bigger parts. 9 is more than 6.",
+   "So 18 ÷ 2 > 18 ÷ 3."
+  ],
+  "why": "18 shared into 2 gives 9 each. Into 3 gives 6 each.",
+  "say": [
+   "18 ÷ 2 = 9.",
+   "18 ÷ 3 = 6.",
+   "18 ÷ 2 > 18 ÷ 3."
+  ],
+  "answer": "18 ÷ 2 > 18 ÷ 3."
+ },
+ "wedo-3": {
+  "goal": "We find: a number to make it true. 3 × 8 > 8 × ?",
+  "steps": [
+   "Same factor: 8.",
+   "3 × 8 is 3 groups of 8. We need fewer than 3 groups.",
+   "Try 2: 8 × 2 = 16. 24 is more than 16.",
+   "So 3 × 8 > 8 × 2. 0, 1 or 2 makes it true."
+  ],
+  "why": "Any number less than 3 gives fewer than 3 eights.",
+  "say": [
+   "Same factor: 8.",
+   "Fewer than 3 groups.",
+   "0, 1 or 2."
+  ],
+  "answer": "0, 1 or 2 (any number less than 3)."
+ },
+ "youdo-0": {
+  "goal": "We decide: <, > or = for 3 × 6 and 6 × 3.",
+  "steps": [
+   "Look at the numbers: 3 and 6 on both sides.",
+   "The factors change places. The total stays the same.",
+   "So 3 × 6 = 6 × 3. Write =."
+  ],
+  "why": "3 × 6 = 18 and 6 × 3 = 18.",
+  "say": [
+   "Same factors, other way round.",
+   "3 × 6 = 6 × 3."
+  ],
+  "answer": "3 × 6 = 6 × 3."
+ },
+ "youdo-1": {
+  "goal": "We decide: <, > or = for 5 × 2 and 4 × 2.",
+  "steps": [
+   "Same factor: 2.",
+   "Compare the other numbers: 5 is more than 4.",
+   "5 × 2 = 10 and 4 × 2 = 8.",
+   "So 5 × 2 > 4 × 2."
+  ],
+  "why": "5 twos are more than 4 twos.",
+  "say": [
+   "Same factor: 2.",
+   "10 > 8.",
+   "5 × 2 > 4 × 2."
+  ],
+  "answer": "5 × 2 > 4 × 2."
+ },
+ "youdo-2": {
+  "goal": "We decide: <, > or = for 3 pairs of facts.",
+  "steps": [
+   "6 × 5 and 5 × 6: the factors change places. =.",
+   "3 × 4 and 3 × 5: same factor 3. 4 is less than 5. <.",
+   "9 × 2 and 8 × 2: same factor 2. 9 is more than 8. >.",
+   "So 6 × 5 = 5 × 6, 3 × 4 < 3 × 5, 9 × 2 > 8 × 2."
+  ],
+  "why": "30 = 30, 12 < 15 and 18 > 16.",
+  "say": [
+   "Changed places means equal.",
+   "Same factor: compare the other."
+  ],
+  "answer": "6 × 5 = 5 × 6, 3 × 4 < 3 × 5, 9 × 2 > 8 × 2."
+ },
+ "youdo-3": {
+  "goal": "We decide: <, > or = for 3 more pairs of facts.",
+  "steps": [
+   "4 × 3 = 12 and 2 × 6 = 12. 12 = 12, so write =.",
+   "8 × 3 = 24 and 4 × 6 = 24. 24 = 24, so write =.",
+   "5 × 3 = 15 and 3 × 4 = 12. 15 > 12, so write >.",
+   "So 4 × 3 = 2 × 6, 8 × 3 = 4 × 6, 5 × 3 > 3 × 4."
+  ],
+  "why": "12 = 12 and 24 = 24, but 15 is more than 12.",
+  "say": [
+   "12 = 12.",
+   "24 = 24.",
+   "15 > 12."
+  ],
+  "answer": "4 × 3 = 2 × 6, 8 × 3 = 4 × 6, 5 × 3 > 3 × 4."
+ },
+ "youdo-4": {
+  "goal": "We decide: <, > or = for 3 pairs of divisions.",
+  "steps": [
+   "24 ÷ 2 = 12 and 24 ÷ 3 = 8. Fewer parts, bigger parts: >.",
+   "30 ÷ 10 = 3 and 30 ÷ 6 = 5. More parts, smaller parts: <.",
+   "16 ÷ 2 = 8 and 16 ÷ 4 = 4: >.",
+   "So 24 ÷ 2 > 24 ÷ 3, 30 ÷ 10 < 30 ÷ 6, 16 ÷ 2 > 16 ÷ 4."
+  ],
+  "why": "A bigger number after ÷ makes a smaller answer.",
+  "say": [
+   "Same whole.",
+   "More parts, smaller parts."
+  ],
+  "answer": "24 ÷ 2 > 24 ÷ 3, 30 ÷ 10 < 30 ÷ 6, 16 ÷ 2 > 16 ÷ 4."
+ },
+ "youdo-5": {
+  "goal": "We decide: which has more, a bowl or a plate? 12 slices into 4 bowls, or onto 3 plates.",
+  "steps": [
+   "Share 12 into 4 bowls: 12 ÷ 4 = 3 in each bowl.",
+   "Share 12 onto 3 plates: 12 ÷ 3 = 4 on each plate.",
+   "4 is more than 3.",
+   "So 12 ÷ 4 = 3 and 12 ÷ 3 = 4. Circle plate."
+  ],
+  "why": "Fewer places to share into means more in each.",
+  "say": [
+   "12 ÷ 4 = 3.",
+   "12 ÷ 3 = 4.",
+   "A plate has more."
+  ],
+  "answer": "12 ÷ 4 = 3, 12 ÷ 3 = 4. A plate has more."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Laith right that 8 × 4 is more than 4 × 8?",
+  "steps": [
+   "8 × 4 is 8 groups of 4: 32.",
+   "4 × 8 is 4 groups of 8: 32.",
+   "The factors change places. 32 = 32.",
+   "So circle No. 8 × 4 = 4 × 8."
+  ],
+  "why": "The first number does not decide. Both totals are 32.",
+  "say": [
+   "The factors change places.",
+   "32 = 32.",
+   "Laith is not right."
+  ],
+  "answer": "No. 8 × 4 = 4 × 8 = 32."
+ },
+ "youdo-7": {
+  "goal": "We find: numbers to make each one true.",
+  "steps": [
+   "7 × 3 > ? × 3: same factor 3. Use fewer than 7 threes: 0 to 6.",
+   "6 × 4 = 4 × ?: the factors change places. 6.",
+   "2 × 9 < ? × 2: 2 × 9 = 18 = 9 × 2. Use more than 9: 10 or more.",
+   "So 0 to 6, then 6, then 10 or more."
+  ],
+  "why": "Same factor: compare the other numbers.",
+  "say": [
+   "7 × 3 > 6 × 3.",
+   "6 × 4 = 4 × 6.",
+   "2 × 9 < 10 × 2."
+  ],
+  "answer": "Any number 0 to 6; 6; 10 or more."
+ },
  "warm-3": {
   "goal": "We find: 73 − 28.",
   "steps": [

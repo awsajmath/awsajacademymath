@@ -133,9 +133,9 @@
   "goal": "We find: how many balloons now, and how many are left.",
   "steps": [
    "4 packs of 10 is 40.",
-   "Alex buys 2 packs: 40 + 20 = 60.",
-   "Alex uses 3 packs: 60 − 30 = 30.",
-   "So Alex has 60 balloons, then 30 are left."
+   "Ahmed buys 2 packs: 40 + 20 = 60.",
+   "Ahmed uses 3 packs: 60 − 30 = 30.",
+   "So Ahmed has 60 balloons, then 30 are left."
   ],
   "why": "We add 2 tens, then take away 3 tens: 4 + 2 − 3 = 3 tens.",
   "say": [
@@ -143,7 +143,7 @@
    "40 + 20 = 60.",
    "60 − 30 = 30."
   ],
-  "answer": "Alex has 60 balloons, then 30 balloons are left."
+  "answer": "Ahmed has 60 balloons, then 30 balloons are left."
  },
  "exit-0": {
   "goal": "We find: 24 + 20 and 57 − 20.",
@@ -164,19 +164,19 @@
   "note": "Exit answer key is empty; 44 and 37 are from the guide."
  },
  "youdo-1": {
-  "goal": "We find: how many marbles Kim has now.",
+  "goal": "We find: how many marbles Khadija has now.",
   "steps": [
    "Count the boxes in tens: 10, 20, 30, 40.",
-   "Kim buys 3 more boxes. Count on 3 tens: 50, 60, 70.",
-   "So 40 + 30 = 70. Kim has 70 marbles."
+   "Khadija buys 3 more boxes. Count on 3 tens: 50, 60, 70.",
+   "So 40 + 30 = 70. Khadija has 70 marbles."
   ],
   "why": "4 tens and 3 tens make 7 tens.",
   "say": [
    "4 tens and 3 tens.",
    "40 + 30 = 70.",
-   "Kim has 70 marbles."
+   "Khadija has 70 marbles."
   ],
-  "answer": "Kim has 70 marbles."
+  "answer": "Khadija has 70 marbles."
  },
  "youdo-4": {
   "goal": "We find: the answers with the shape values.",
@@ -261,17 +261,16 @@
  "warm-1": {
   "goal": "We find: the greater number, 47 or 74.",
   "steps": [
-   "Compare the tens first: 4 and 7.",
-   "4 tens is less than 7 tens.",
-   "So circle 74."
+   "Compare the tens: 4 and 7.",
+   "4 is less than 7.",
+   "So 74 is greater. Circle 74."
   ],
-  "why": "The tens decide: 7 tens is more than 4 tens, so 74 is greater.",
+  "why": "The first different column decides: 7 tens is more than 4 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "74 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "74 is greater."
   ],
-  "answer": "74 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "74 is the greater number."
  }
 }

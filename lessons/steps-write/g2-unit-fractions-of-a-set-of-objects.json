@@ -2,7 +2,7 @@
  "ido-0": {
   "goal": "We find: 1 fourth of the 12 cars.",
   "steps": [
-   "Eva has 12 cars. The bottom number, 4, tells 4 equal parts.",
+   "Eman has 12 cars. The bottom number, 4, tells 4 equal parts.",
    "Draw a bar for 12 in 4 equal parts.",
    "1 fourth is 1 part. Find 12 ÷ 4 = 3.",
    "So 12 ÷ 4 = 3. 1 fourth of 12 is 3."
@@ -80,7 +80,7 @@
   "note": "Card text shows only 'Complete the table'; the row 1 fourth of 8 is from the key and guide."
  },
  "wedo-2": {
-  "goal": "We decide: does Dexter find 1 half by dividing by 2?",
+  "goal": "We decide: does Dhiyab find 1 half by dividing by 2?",
   "steps": [
    "1 half means 2 equal parts.",
    "Try 6: share 6 onto 2 plates. 3 on each plate.",
@@ -91,7 +91,7 @@
   "say": [
    "Half means 2 equal parts.",
    "Divide by 2.",
-   "Dexter is right."
+   "Dhiyab is right."
   ],
   "answer": "Yes. Half means 2 equal parts, so divide by 2."
  },
@@ -267,6 +267,51 @@
    "The whole is 18."
   ],
   "answer": "1/3 of 18 = 6."
+ },
+ "warm-0": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "pre-0": {
+  "goal": "We find: 12 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
  },
  "pre-1": {
   "goal": "We find: how many on each plate when we share 12 onto 3.",

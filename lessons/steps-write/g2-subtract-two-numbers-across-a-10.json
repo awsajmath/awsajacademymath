@@ -31,6 +31,20 @@
   ],
   "answer": "One half (1/2) is shaded."
  },
+ "pre-1": {
+  "goal": "We find: the missing part in 562 = 500 + 50 + ?.",
+  "steps": [
+   "50 uses 5 of the 6 tens. Exchange the last ten for 10 ones.",
+   "Add the 10 ones to the 2 ones.",
+   "So 562 = 500 + 50 + 12."
+  ],
+  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "Now 12 ones."
+  ],
+  "answer": "The missing part is 12. 562 = 500 + 50 + 12."
+ },
  "youdo-5": {
   "goal": "We find: the difference between the 2 ribbons.",
   "steps": [

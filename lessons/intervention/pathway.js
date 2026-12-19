@@ -198,6 +198,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const clipsOf = root => getJson(root + 'lessons/intervention/clips.json').then(d => (d && d.clips) || {});
   const hwOf = root => getJson(root + 'home/hw_index.json').then(d => (d && d.hw) || {});
   const supOf = root => getJson(root + 'home/support_chains.json').then(d => d || {});
+  // lessons with no Number Fluency level: no Fluency chip on their row (lessons/_kit/build_number_fluency.py writes the list)
+  const nfOf = root => getJson(root + 'home/nf_index.json').then(d => { const o = {}; ((d && d.none) || []).forEach(k => { o[k] = 1; }); return o; });
+  const NF_ZAP = 'M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z';
   const xpOf = root => getJson(root + 'home/xp_index.json').then(d => { const o = {}; ((d && d.xp) || []).forEach(k => { o[k] = 1; }); return o; });
 
   // ---- the paperclip: the lesson's outside resources from the grade level Weekly Pacing (Tim, 5 Dec). Not here: the
@@ -345,13 +348,15 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const supChips = k => { const ch = (ctx.sup || {})[k] || []; if (!ch.length) return '';
       return `<span class="ll-sup" data-support-chain="${esc(k)}"><small>Support</small>${ch.map(([g, s2, t]) => { const c = SUP_COL[g] || ['#EDE8DE', '#1A1614'];
         return `<button type="button" class="ll-sc" data-sup-grade="${g}" data-sup-lesson="${esc(s2)}" data-sup-title="${esc(t || s2)}" aria-haspopup="dialog" aria-expanded="false" style="background:${c[0]};color:${c[1]}" title="${esc('Support lesson, ' + (SUP_NM[g] || g) + ': ' + (t || s2) + ' (opens its lesson row)')}">${g === 'PK' ? 'P' : g.replace('G', '')}</button>`; }).join('')}</span>`; };
-    // a lesson's buttons: PDF, Slides, Print, Group, HW, Extra Practice, More resources
+    // a lesson's buttons: PDF, Slides, Print, Fluency, Group, HW, Extra Practice, Answer key, More resources
     const btns = (l, grade, pw, id) => {
       const p = root + l.path, k = slugOf(l.path), hw = ctx.hw[k], xp = (ctx.xp || {})[k];     // the lesson's sequence timeline follows this strand (lessons/player/seqbar.js)
       // the grade level row (Tim 16 Dec): green PDF, Slides, Print, Group, HW (print view), Extra Practice (PDF), More resources
       const b = (l.sheet ? lb(p + '#sheet' + pw, 'play', 'PDF', 'The student sheet PDF, in the lesson', 'll-pdf', ` data-sheet-lesson="${esc(l.path)}"`) : '') +
         lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`) +
         lb(p + '#print', 'print', 'Print', 'Print: tick the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`) +
+        // the daily Number Fluency chip (index.html MA_ROW_BTNS "nf"): the lesson opens with the panel on This lesson's mix
+        (ctx.nf && ctx.nf[k] ? '' : `<a class="ll-b ll-nf" href="${esc(p + '?nf=1#slides' + pw)}" target="_blank" rel="noreferrer" title="Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)" data-nf-lesson="${esc(l.path)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="${NF_ZAP}"/></svg>Fluency · 2 min</a>`) +
         lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', ` data-group-view="${esc(l.path)}"`) +
         (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, ready to print or save as PDF", '', ` data-hw-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW · coming</span>`) +
@@ -600,12 +605,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const got = {};
   function mount(el, ctx) {
     const root = ctx.root || '', key = el.__pwlKey = {};
-    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, sup: got['s' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
+    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, sup: got['s' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
       el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); };
-    const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root]);
+    const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root] && got['n' + root]);
     draw();
-    return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root)]).then(([clips, hw, xp, sup]) => {
-      got['c' + root] = clips; got['h' + root] = hw; got['x' + root] = xp; got['s' + root] = sup;
+    return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root), nfOf(root)]).then(([clips, hw, xp, sup, nf]) => {
+      got['c' + root] = clips; got['h' + root] = hw; got['x' + root] = xp; got['s' + root] = sup; got['n' + root] = nf;
       if (!had && el.__pwlKey === key) draw();
       goStep(el);
       return el;

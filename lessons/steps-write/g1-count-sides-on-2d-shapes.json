@@ -33,7 +33,7 @@
   "note": "Answer key is blank; answer (5 sides, pentagon) taken from the guide."
  },
  "exit-1": {
-  "goal": "We decide: is Kim right that it is a square?",
+  "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
    "Put a dot at one corner. Mark each side as you count.",
    "Count: 6 sides.",
@@ -141,7 +141,7 @@
   "answer": "No, Majid is not right: it has 6 sides."
  },
  "wedo-3": {
-  "goal": "We decide: is Kim right that it is a square?",
+  "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
    "Put a dot at one corner.",
    "Mark and count each side: 5.",
@@ -347,17 +347,16 @@
  "warm-2": {
   "goal": "We find: the greater number, 35 or 53.",
   "steps": [
-   "Compare the tens first: 3 and 5.",
-   "3 tens is less than 5 tens.",
-   "So circle 53."
+   "Compare the tens: 3 and 5.",
+   "3 is less than 5.",
+   "So 53 is greater. Circle 53."
   ],
-  "why": "The tens decide: 5 tens is more than 3 tens, so 53 is greater.",
+  "why": "The first different column decides: 5 tens is more than 3 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "53 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "53 is greater."
   ],
-  "answer": "53 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "53 is the greater number."
  }
 }

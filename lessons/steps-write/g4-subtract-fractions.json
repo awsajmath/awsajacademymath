@@ -1,4 +1,50 @@
 {
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: 2,486 rounded to the nearest 10.",
+  "steps": [
+   "2,486 is between 2,480 and 2,490.",
+   "Mark halfway: 2,485.",
+   "2,486 is after halfway.",
+   "2,486 is nearer 2,490 than 2,480.",
+   "So 2,486 rounds to 2,490."
+  ],
+  "why": "2,486 is after halfway, 2,485, so it is nearer 2,490.",
+  "say": [
+   "2,486 is between 2,480 and 2,490.",
+   "It is after halfway.",
+   "2,486 rounds to 2,490."
+  ],
+  "answer": "2,486 rounds to 2,490."
+ },
  "exit-0": {
   "goal": "We find: 4/6 − 1/3.",
   "steps": [

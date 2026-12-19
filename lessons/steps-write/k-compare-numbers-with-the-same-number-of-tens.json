@@ -63,80 +63,202 @@
  "ido-0": {
   "goal": "We find: the greater number, 52 or 55.",
   "steps": [
-   "Count the tens: 5 tens and 5 tens. The same.",
-   "Ones: 2 and 5. 5 ones is more than 2 ones.",
-   "So 55 is greater than 52."
-  ],
-  "why": "The tens are the same, so the ones decide: 5 ones is more.",
-  "say": [
+   "Line up the digits. Start at the left.",
    "The tens are the same.",
-   "Compare the ones.",
+   "Compare the ones: 2 and 5.",
+   "2 is less than 5.",
+   "So 55 is greater than 52. Write 55, then 52."
+  ],
+  "why": "The first different column decides: 5 ones is more than 2 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
    "55 is greater than 52."
   ],
   "answer": "55 is greater than 52.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "ido-1": {
   "goal": "We find: <, > or = for 68 and 66.",
   "steps": [
-   "Count the bundles of 10. They are the tens.",
-   "Count the tens: 6 tens and 6 tens. The same.",
-   "Ones: 8 and 6. 8 ones is more than 6 ones.",
-   "So 68 > 66."
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 8 and 6.",
+   "8 is greater than 6.",
+   "So write >: 68 > 66."
   ],
-  "why": "The ones decide: 8 ones is more than 6 ones, so 68 is greater.",
+  "why": "The first different column decides: 8 ones is more than 6 ones.",
   "say": [
-   "Compare the tens first.",
-   "8 ones is more.",
-   "68 > 66."
+   "Start at the left.",
+   "First different column: the ones.",
+   "68 is greater than 66."
   ],
-  "answer": "68 > 66: 68 is greater than 66."
+  "answer": "68 > 66."
  },
  "ido-2": {
   "goal": "We find: <, > or = for 55 and 55.",
   "steps": [
-   "Count the tens: 5 tens and 5 tens. The same.",
-   "Ones: 5 and 5. The same.",
-   "So 55 = 55."
+   "Line up the digits. Start at the left.",
+   "Every column is the same.",
+   "So write =: 55 = 55."
   ],
-  "why": "Every place is the same, so the numbers are equal.",
+  "why": "Every column has the same digit, so the numbers are equal.",
   "say": [
-   "Compare the tens first.",
-   "Every place is the same.",
-   "55 = 55."
+   "Start at the left.",
+   "Every column is the same.",
+   "55 equals 55."
   ],
-  "answer": "55 = 55: 55 is equal to 55."
+  "answer": "55 = 55."
  },
  "wedo-0": {
   "goal": "We find: <, > or = for 43 and 47.",
   "steps": [
-   "Count the tens: 4 tens and 4 tens. The same.",
-   "Ones: 3 and 7. 3 ones is less than 7 ones.",
-   "So 43 < 47."
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 3 and 7.",
+   "3 is less than 7.",
+   "So write <: 43 < 47."
   ],
-  "why": "The ones decide: 7 ones is more than 3 ones, so 47 is greater.",
+  "why": "The first different column decides: 7 ones is more than 3 ones.",
   "say": [
-   "Compare the tens first.",
-   "7 ones is more.",
-   "43 < 47."
+   "Start at the left.",
+   "First different column: the ones.",
+   "47 is greater than 43."
   ],
-  "answer": "43 < 47: 43 is less than 47."
+  "answer": "43 < 47."
  },
  "wedo-1": {
   "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "The tens are the same. Compare the ones.",
-   "26 and 29: 6 ones is less than 9 ones.",
-   "93 and 92: 3 ones is more than 2 ones.",
+   "Line up the digits. Start at the left.",
+   "26 and 29: same tens. Ones: 6 and 9. 26 is less.",
+   "93 and 92: same tens. Ones: 3 and 2. 93 is greater.",
    "So 26 < 29 and 93 > 92."
   ],
-  "why": "In each pair, the first place that is different decides.",
+  "why": "In each pair, the first different column decides.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "Then write the sign."
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
   ],
   "answer": "26 < 29 and 93 > 92."
+ },
+ "wedo-3": {
+  "goal": "We find: the smallest number, 74, 79 or 77.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 4, 9 and 7.",
+   "So 74 is the smallest. Circle 74."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "74 is the smallest."
+  ],
+  "answer": "74 is the smallest number."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 32 and 35.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 2 and 5.",
+   "2 is less than 5.",
+   "So write <: 32 < 35."
+  ],
+  "why": "The first different column decides: 5 ones is more than 2 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "35 is greater than 32."
+  ],
+  "answer": "32 < 35."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 46 and 43.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 6 and 3.",
+   "6 is greater than 3.",
+   "So write >: 46 > 43."
+  ],
+  "why": "The first different column decides: 6 ones is more than 3 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "46 is greater than 43."
+  ],
+  "answer": "46 > 43."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 27 or 24.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 7 and 4.",
+   "7 is greater than 4.",
+   "So 27 is greater. Circle 27."
+  ],
+  "why": "The first different column decides: 7 ones is more than 4 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "27 is greater."
+  ],
+  "answer": "27 is the greater number."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "54 and 58: same tens. Ones: 4 and 8. 54 is less.",
+   "71 and 71: every column is the same. They are equal.",
+   "So 54 < 58 and 71 = 71."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "54 < 58 and 71 = 71."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "85 and 87: same tens. Ones: 5 and 7. 85 is less.",
+   "99 and 91: same tens. Ones: 9 and 1. 99 is greater.",
+   "So 85 < 87 and 99 > 91."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "85 < 87 and 99 > 91.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers that make 63 < ? true.",
+  "steps": [
+   "Line up each number under 63. Start at the left.",
+   "65: same tens, ones 5 and 3. It is greater.",
+   "61: same tens, ones 1 and 3. It is less.",
+   "68: same tens, ones 8 and 3. It is greater.",
+   "62: same tens, ones 2 and 3. It is less.",
+   "So circle 65 and 68."
+  ],
+  "why": "Compare each number with 63, from the left. The first different column decides.",
+  "say": [
+   "Line up under 63.",
+   "Start at the left.",
+   "Circle each one greater than 63."
+  ],
+  "answer": "65 and 68."
  },
  "wedo-2": {
   "goal": "We decide: is Amna right? Same tens, compare the ones.",
@@ -154,86 +276,6 @@
   ],
   "answer": "True. 34 and 36 both have 3 tens, and 4 ones < 6 ones.",
   "note": "The numbers are only in the card's picture; taken from the key and guide."
- },
- "wedo-3": {
-  "goal": "We find: the number that is less, 74, 79 or 77.",
-  "steps": [
-   "All have 7 tens.",
-   "Ones: 4, 9 and 7.",
-   "4 ones is the fewest.",
-   "So circle a) 74."
-  ],
-  "why": "The tens are the same, so the fewest ones is the least: 74.",
-  "say": [
-   "All have 7 tens.",
-   "Compare the ones.",
-   "74 is less."
-  ],
-  "answer": "a) 74 is the number that is less.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
- },
- "youdo-0": {
-  "goal": "We find: <, > or = for 32 and 35.",
-  "steps": [
-   "Count the tens: 3 tens and 3 tens. The same.",
-   "Ones: 2 and 5. 2 ones is less than 5 ones.",
-   "So 32 < 35."
-  ],
-  "why": "The ones decide: 5 ones is more than 2 ones, so 35 is greater.",
-  "say": [
-   "Compare the tens first.",
-   "5 ones is more.",
-   "32 < 35."
-  ],
-  "answer": "32 < 35: 32 is less than 35."
- },
- "youdo-1": {
-  "goal": "We find: <, > or = for 46 and 43.",
-  "steps": [
-   "Count the bundles of 10. They are the tens.",
-   "Count the tens: 4 tens and 4 tens. The same.",
-   "Ones: 6 and 3. 6 ones is more than 3 ones.",
-   "So 46 > 43."
-  ],
-  "why": "The ones decide: 6 ones is more than 3 ones, so 46 is greater.",
-  "say": [
-   "Compare the tens first.",
-   "6 ones is more.",
-   "46 > 43."
-  ],
-  "answer": "46 > 43: 46 is greater than 43."
- },
- "youdo-2": {
-  "goal": "We find: the greater number, 27 or 24.",
-  "steps": [
-   "Count the tens: 2 tens and 2 tens. The same.",
-   "Ones: 7 and 4. 7 ones is more than 4 ones.",
-   "So circle 27."
-  ],
-  "why": "Same tens, so the ones decide: 7 ones is more than 4 ones.",
-  "say": [
-   "The tens are the same.",
-   "7 ones is more.",
-   "27 is greater."
-  ],
-  "answer": "27 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
- },
- "youdo-3": {
-  "goal": "We find: <, > or = for each pair.",
-  "steps": [
-   "The tens are the same. Compare the ones.",
-   "54 and 58: 4 ones is less than 8 ones.",
-   "71 and 71: same tens, same ones.",
-   "So 54 < 58 and 71 = 71."
-  ],
-  "why": "In each pair, the first place that is different decides.",
-  "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "Then write the sign."
-  ],
-  "answer": "54 < 58 and 71 = 71."
  },
  "youdo-4": {
   "goal": "We find: <, > or = for 72 and 7 tens 5 ones.",
@@ -265,42 +307,6 @@
    "It is False."
   ],
   "answer": "False. 8 ones is less than 9 ones, so 38 < 39."
- },
- "exit-0": {
-  "goal": "We find: <, > or = for each pair.",
-  "steps": [
-   "The tens are the same. Compare the ones.",
-   "85 and 87: 5 ones is less than 7 ones.",
-   "99 and 91: 9 ones is more than 1 one.",
-   "So 85 < 87 and 99 > 91."
-  ],
-  "why": "In each pair, the first place that is different decides.",
-  "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "Then write the sign."
-  ],
-  "answer": "85 < 87 and 99 > 91.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
- "youdo-6": {
-  "goal": "We find: all the numbers that make 63 < ? true.",
-  "steps": [
-   "63 has 6 tens and 3 ones.",
-   "65: same tens, 5 ones. More than 3. Yes.",
-   "61: 1 one. No.",
-   "68: 8 ones. Yes.",
-   "62: 2 ones. No.",
-   "So circle 65 and 68."
-  ],
-  "why": "65 and 68 have the same tens as 63 and more ones.",
-  "say": [
-   "The tens are the same.",
-   "More ones than 3?",
-   "Circle 65 and 68."
-  ],
-  "answer": "63 < 65 and 63 < 68 are true.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
  },
  "youdo-7": {
   "goal": "We find: a number between 54 and 58.",

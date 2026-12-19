@@ -2,17 +2,32 @@
  "warm-3": {
   "goal": "We find: the value of the 6 in 3.164.",
   "steps": [
-   "Write 3.164 in a place value chart.",
-   "The 6 is in the hundredths place.",
-   "So the 6 is worth 6 hundredths, 0.06."
+   "Find the 6 in 3.164.",
+   "Its column is the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 6 is worth 0.06."
   ],
-  "why": "A digit is worth its place.",
+  "why": "The 6 is in the hundredths column, so it is worth 6 hundredths.",
   "say": [
    "Find the 6.",
-   "Name its place.",
+   "It is in the hundredths.",
    "It is worth 0.06."
   ],
   "answer": "The 6 in 3.164 is worth 0.06 (6 hundredths)."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
  },
  "ido-1": {
   "goal": "We find: the coordinates of B and C.",

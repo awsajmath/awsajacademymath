@@ -34,18 +34,32 @@
  "pre-0": {
   "goal": "We find: the value of the 5 in 252.",
   "steps": [
-   "Write 252 in a place value chart.",
-   "The 5 is in the tens place.",
-   "5 tens is 50.",
+   "Find the 5 in 252.",
+   "The 5 is in the tens column.",
    "So the 5 is worth 50."
   ],
-  "why": "The 5 is in the tens place, so it is worth 5 tens.",
+  "why": "The 5 is in the tens column: 5 tens is 50.",
   "say": [
-   "Find the 5.",
-   "It is in the tens.",
-   "It is worth 50."
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 tens is 50."
   ],
-  "answer": "The 5 in 252 is worth 50."
+  "answer": "The 5 is worth 50."
+ },
+ "warm-1": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
  },
  "wedo-4": {
   "goal": "We find: how many dates the shop has now.",

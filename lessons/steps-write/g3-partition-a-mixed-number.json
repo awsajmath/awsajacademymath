@@ -31,22 +31,36 @@
   ],
   "answer": "52 = 50 + 2."
  },
- "warm-3": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
   "steps": [
-   "Find the long hand. It is at the 9: quarter to, 45 minutes.",
-   "Find the short hand. It has passed 7 but not reached 8.",
-   "The hour is still 7.",
-   "So it is 7:45, quarter to 8."
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "6 jumps of 8 land on 48.",
   "say": [
-   "Long hand on 9: 45 minutes.",
-   "The hour is still 7.",
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
    "It is 7:45."
   ],
-  "answer": "7:45",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 7:45."
  },
  "warm-2": {
   "goal": "We find: 456 + 238.",

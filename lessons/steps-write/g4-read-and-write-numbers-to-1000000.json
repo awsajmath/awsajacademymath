@@ -13,6 +13,36 @@
   ],
   "answer": "1 meter = 100 centimeters."
  },
+ "pre-2": {
+  "goal": "We find: 4,000 + 10 = ?",
+  "steps": [
+   "4,000 is 4 thousands. 10 is 1 ten.",
+   "There are no hundreds and no ones. Write 0 in those columns.",
+   "Read the digits from the left.",
+   "So 4,000 + 10 = 4,010."
+  ],
+  "why": "Each part is one column's value. Together they make 4,010.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "4,000 + 10 = 4,010."
+  ],
+  "answer": "4,000 + 10 = 4,010."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
  "exit-0": {
   "goal": "We find: 207,045 in expanded form and in words.",
   "steps": [
@@ -79,21 +109,6 @@
    "Say thousand."
   ],
   "answer": "five hundred six thousand, one hundred one; 6,000"
- },
- "pre-2": {
-  "goal": "We find: 4,000 + 10 = ?",
-  "steps": [
-   "4,000 is 4 thousands. 10 is 1 ten.",
-   "No hundreds and ones: write 0 there.",
-   "So 4,000 + 10 = 4,010."
-  ],
-  "why": "Each part fills one place; 0 holds the hundreds and ones.",
-  "say": [
-   "Each part fills one place.",
-   "Write 0 in an empty place.",
-   "4,010."
-  ],
-  "answer": "4,000 + 10 = 4,010."
  },
  "wedo-0": {
   "goal": "We find: 352,619 in words.",

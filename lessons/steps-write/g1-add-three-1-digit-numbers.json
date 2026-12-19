@@ -126,18 +126,17 @@
  "warm-2": {
   "goal": "We find: the greater number, 56 or 65.",
   "steps": [
-   "Compare the tens first: 5 and 6.",
-   "5 tens is less than 6 tens.",
-   "So circle 65."
+   "Compare the tens: 5 and 6.",
+   "5 is less than 6.",
+   "So 65 is greater. Circle 65."
   ],
-  "why": "The tens decide: 6 tens is more than 5 tens, so 65 is greater.",
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "65 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "65 is greater."
   ],
-  "answer": "65 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "65 is the greater number."
  },
  "ido-2": {
   "goal": "We find: how many crayons Ali has.",

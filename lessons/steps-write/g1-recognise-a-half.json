@@ -326,18 +326,17 @@
  "warm-2": {
   "goal": "We find: the greater number, 43 or 34.",
   "steps": [
-   "Compare the tens first: 4 and 3.",
-   "4 tens is more than 3 tens.",
-   "So circle 43."
+   "Compare the tens: 4 and 3.",
+   "4 is greater than 3.",
+   "So 43 is greater. Circle 43."
   ],
-  "why": "The tens decide: 4 tens is more than 3 tens, so 43 is greater.",
+  "why": "The first different column decides: 4 tens is more than 3 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "43 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "43 is greater."
   ],
-  "answer": "43 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "43 is the greater number."
  },
  "pre-2": {
   "goal": "We find: how many on each plate when we share 10 onto 2.",

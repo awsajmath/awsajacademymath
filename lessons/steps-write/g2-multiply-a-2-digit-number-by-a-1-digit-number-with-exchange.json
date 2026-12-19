@@ -17,17 +17,67 @@
  "warm-1": {
   "goal": "We find: the number for 4 hundreds, 0 tens, 6 ones.",
   "steps": [
-   "Write each count in its place in a place value chart.",
    "Hundreds: 4. Tens: 0. Ones: 6.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
    "So the number is 406."
   ],
-  "why": "Each digit sits in its own place; a 0 holds the empty tens.",
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 6 ones is 406.",
   "say": [
-   "One digit for each place.",
-   "Write 0 in an empty place.",
+   "Each count in its column.",
+   "The 0 holds the place.",
    "The number is 406."
   ],
   "answer": "The number is 406."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 × 15.",
+  "steps": [
+   "15 is 10 and 5.",
+   "Ones: 4 × 5 = 20. 20 ones exchange for 2 tens.",
+   "Tens: 4 × 10 = 40.",
+   "Add: 40 + 20 = 60.",
+   "So 4 × 15 = 60."
+  ],
+  "why": "4 × 5 = 20 and 4 × 10 = 40 make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "4 × 10 = 40.",
+   "40 + 20 = 60."
+  ],
+  "answer": "4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60."
+ },
+ "warm-3": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
+   "Half past 2: yes.",
+   "2 o’clock: no. The long hand is not on 12.",
+   "So the time is half past 2."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 2."
+  ],
+  "answer": "The time is half past 2."
  },
  "exit-0": {
   "goal": "We find: 7 × 3, 20 × 3 and 27 × 3.",

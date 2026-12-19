@@ -292,23 +292,23 @@
   "answer": "The unit fraction is 1/6, and a non-unit fraction is 2/6, 3/6, 4/6, 5/6 or 6/6."
  },
  "youdo-6": {
-  "goal": "We decide: who is right, Reem, Whitney or Dexter?",
+  "goal": "We decide: who is right, Reem, Wafa or Dhiyab?",
   "steps": [
    "Count all the equal parts: 8. Count the shaded parts: 3.",
    "The shaded fraction is 3/8.",
    "Reem, 3/5: used the 5 white parts on the bottom. Not right.",
-   "Whitney, 3/8: 3 shaded of 8 equal parts. Right.",
-   "Dexter, 5/8: counted the 5 white parts on top. Not right.",
-   "So circle Whitney: Whitney is right, 3/8 is shaded."
+   "Wafa, 3/8: 3 shaded of 8 equal parts. Right.",
+   "Dhiyab, 5/8: counted the 5 white parts on top. Not right.",
+   "So circle Wafa: Wafa is right, 3/8 is shaded."
   ],
-  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8, and only Whitney said 3/8.",
+  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8, and only Wafa said 3/8.",
   "say": [
    "The denominator counts all the parts.",
    "8 equal parts, 3 shaded.",
    "It is 3 eighths.",
-   "Whitney is right."
+   "Wafa is right."
   ],
-  "answer": "Whitney is right: 3/8 is shaded."
+  "answer": "Wafa is right: 3/8 is shaded."
  },
  "youdo-7": {
   "goal": "We find: the fraction shaded in each circle, and what is the same and different.",
@@ -345,18 +345,32 @@
  "warm-2": {
   "goal": "We find: the value of the 3 in 836.",
   "steps": [
-   "Write 836 in a place value chart.",
-   "The 3 is in the tens place.",
-   "3 tens is 30.",
+   "Find the 3 in 836.",
+   "The 3 is in the tens column.",
    "So the 3 is worth 30."
   ],
-  "why": "The 3 is in the tens place, so it is worth 3 tens.",
+  "why": "The 3 is in the tens column: 3 tens is 30.",
   "say": [
-   "Find the 3.",
-   "It is in the tens.",
-   "It is worth 30."
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 tens is 30."
   ],
-  "answer": "The 3 in 836 is worth 30."
+  "answer": "The 3 is worth 30."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 7 = ?",
+  "steps": [
+   "Turn it: 5 × 7 = 7 × 5.",
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 5 × 7 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "5 × 7 = 35."
+  ],
+  "answer": "5 × 7 = 35."
  },
  "warm-1": {
   "goal": "We find: 73 − 28.",

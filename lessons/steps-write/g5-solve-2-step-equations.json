@@ -1,4 +1,35 @@
 {
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Ebtisam right that x = 4 in 2x + 6 = 20?",
+  "steps": [
+   "Check Ebtisam: 2 × 4 + 6 = 14. 14 is not 20.",
+   "6 was added last, so take away 6 first: 20 − 6 = 14. 2x = 14.",
+   "Then divide by 2: 14 ÷ 2 = 7. x = 7.",
+   "Check: 2 × 7 + 6 = 20.",
+   "So circle False. 2x = 14 and x = 7."
+  ],
+  "why": "Undo the steps in the opposite order: − 6, then ÷ 2.",
+  "say": [
+   "2x = 14.",
+   "x = 7.",
+   "Ebtisam is not right."
+  ],
+  "answer": "False. 2x = 14, x = 7."
+ },
  "warm-3": {
   "goal": "We find: 2,406 × 3 = .",
   "steps": [

@@ -34,18 +34,33 @@
  "warm-2": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "7 cm along the top, 3 cm down the side.",
-   "That is 3 rows of 7 square cm.",
-   "7 × 3 = 21.",
-   "So the area is 21 square cm."
+   "The sides are 7 cm and 3 cm. That makes 3 rows of 7 squares.",
+   "3 rows of 7: 7 × 3.",
+   "Count in 7s, 3 jumps: 7, 14.",
+   "So 7 × 3 = 21. The area is 21 square cm."
   ],
-  "why": "Each row has 7 squares and there are 3 rows, so multiply.",
+  "why": "3 rows of 7 squares is 7 × 3. Area counts every square inside.",
   "say": [
-   "Length times width.",
-   "7 × 3 = 21.",
-   "Say the square units."
+   "3 rows of 7.",
+   "Count in 7s, 3 jumps.",
+   "The area is 21 square cm."
   ],
   "answer": "The area is 21 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
  },
  "warm-3": {
   "goal": "We find: 58 × 4.",

@@ -1,4 +1,47 @@
 {
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 20 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 20: 4, 8, 12, 16, 20.",
+   "Count the jumps: 5.",
+   "So 20 ÷ 4 = 5."
+  ],
+  "why": "5 × 4 = 20.",
+  "say": [
+   "How many 4s in 20?",
+   "4, 8, 12, 16, 20.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "20 ÷ 4 = 5."
+ },
+ "pre-2": {
+  "goal": "We find: 7 × 5 = ?",
+  "steps": [
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 7 × 5 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "7 × 5 = 35."
+  ],
+  "answer": "7 × 5 = 35."
+ },
  "exit-0": {
   "goal": "We find: the oranges for 10 apples.",
   "steps": [

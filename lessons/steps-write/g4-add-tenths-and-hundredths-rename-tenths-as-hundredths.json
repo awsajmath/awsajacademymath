@@ -14,6 +14,35 @@
   ],
   "answer": "1/5 of 30 is 6."
  },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 6 × 10, then that answer × 10.",
+  "steps": [
+   "× 10: every digit moves 1 place to the left.",
+   "6 ones become 6 tens: 6 × 10 = 60.",
+   "6 tens become 6 hundreds: 60 × 10 = 600.",
+   "So 6 × 10 = 60, then 60 × 10 = 600."
+  ],
+  "why": "Each × 10 makes the number 10 times bigger. The 0s hold the empty places.",
+  "say": [
+   "6 × 10 = 60.",
+   "60 × 10 = 600."
+  ],
+  "answer": "6 × 10 = 60. 60 × 10 = 600."
+ },
  "warm-2": {
   "goal": "We find: 476 + 358 = .",
   "steps": [

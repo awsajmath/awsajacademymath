@@ -31,239 +31,299 @@
   ],
   "answer": "24 = 20 + 4."
  },
- "exit-0": {
-  "goal": "We find: 518 in parts by place.",
+ "pre-2": {
+  "goal": "We find: the number for 1 hundred, 2 tens, 5 ones.",
   "steps": [
-   "Write 518 in a place value chart.",
-   "5 hundreds is 500. 1 ten is 10. 8 ones is 8.",
-   "So 518 = 500 + 10 + 8."
+   "Hundreds: 1. Tens: 2. Ones: 5.",
+   "Read the digits from the left.",
+   "So the number is 125. Circle 125."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 518.",
+  "why": "Each count is the digit in its column: 1 hundred, 2 tens and 5 ones is 125.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
-   "518 = 500 + 10 + 8."
+   "Each count in its column.",
+   "The number is 125."
   ],
-  "answer": "518 = 500 + 10 + 8.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
- "exit-1": {
-  "goal": "We find: the value of the 3 in 390.",
-  "steps": [
-   "Write 390 in a place value chart.",
-   "The 3 is in the hundreds place.",
-   "3 hundreds is 300.",
-   "So circle 300."
-  ],
-  "why": "The 3 is in the hundreds place, so it is worth 3 hundreds.",
-  "say": [
-   "Find the 3.",
-   "It is in the hundreds.",
-   "It is worth 300."
-  ],
-  "answer": "The 3 in 390 is worth 300."
+  "answer": "Circle 125."
  },
  "ido-0": {
-  "goal": "We find: 343 in parts by place.",
+  "goal": "We find: the parts of 343.",
   "steps": [
    "Write 343 in a place value chart.",
-   "3 hundreds is 300. 4 tens is 40. 3 ones is 3.",
+   "Hundreds: 3. Tens: 4. Ones: 3.",
+   "Write each value: the digit, then a 0 for each place after it.",
    "So 343 = 300 + 40 + 3."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 343.",
+  "why": "Each part is a digit's value: 3 hundreds, 4 tens and 3 ones.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
+   "Each digit has a column.",
+   "The column gives its value.",
    "343 = 300 + 40 + 3."
   ],
-  "answer": "343 = 300 + 40 + 3."
+  "answer": "3 hundreds, 4 tens and 3 ones. 343 = 300 + 40 + 3."
  },
  "ido-1": {
-  "goal": "We find: the parts of 257 by place.",
+  "goal": "We find: the parts of 257.",
   "steps": [
-   "Write 257 on top: the whole.",
-   "The 2 is worth 200. The 5 is worth 50.",
-   "So the 7 is worth 7: 257 = 200 + 50 + 7."
+   "Write 257 in a place value chart.",
+   "Hundreds: 2. Tens: 5. Ones: 7.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 200, 50 and 7: 257 = 200 + 50 + 7."
   ],
-  "why": "Each digit is worth its place, so the parts add to 257.",
+  "why": "Each part is a digit's value: 2 hundreds, 5 tens and 7 ones.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
+   "Each digit has a column.",
+   "The column gives its value.",
    "257 = 200 + 50 + 7."
   ],
-  "answer": "200, 50 and 7. 257 = 200 + 50 + 7."
+  "answer": "257 = 200 + 50 + 7."
  },
  "ido-2": {
-  "goal": "We find: 406 in parts by place.",
+  "goal": "We find: the parts of 406.",
   "steps": [
    "Write 406 in a place value chart.",
-   "4 hundreds is 400. 6 ones is 6.",
-   "A 0 digit gets no part: tens.",
+   "Hundreds: 4. Tens: 0. Ones: 6.",
+   "The tens digit is 0. There is no tens part.",
+   "Write each value: the digit, then a 0 for each place after it.",
    "So 406 = 400 + 6."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 406.",
+  "why": "Each part is a digit's value: 4 hundreds and 6 ones.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
    "406 = 400 + 6."
   ],
   "answer": "406 = 400 + 6."
  },
  "wedo-0": {
-  "goal": "We find: the last part of 425 when 400 and 20 are done.",
+  "goal": "We find: the parts of 425.",
   "steps": [
-   "Read the parts that are done: 400 and 20.",
-   "The 5 is in the ones: it is worth 5.",
-   "So 425 = 400 + 20 + 5."
+   "Write 425 in a place value chart.",
+   "Hundreds: 4. Tens: 2. Ones: 5.",
+   "400 and 20 are given. Find the part left.",
+   "So the missing part is 5: 425 = 400 + 20 + 5."
   ],
-  "why": "Each digit is worth its place.",
+  "why": "Each part is a digit's value: 4 hundreds, 2 tens and 5 ones.",
   "say": [
-   "400 and 20 are done.",
-   "The 5 is 5 ones.",
+   "Each digit has a column.",
+   "The column gives its value.",
    "425 = 400 + 20 + 5."
   ],
   "answer": "The missing part is 5. 425 = 400 + 20 + 5."
  },
  "wedo-1": {
-  "goal": "We find: the number shown and its parts.",
+  "goal": "We find: the number shown.",
   "steps": [
-   "Count the 100s: 2. Count the 10s: 6.",
-   "Count the 1s: 1.",
-   "So the number is 261 = 200 + 60 + 1."
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 2. Tens: 6. Ones: 1.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 261. 261 = 200 + 60 + 1."
   ],
-  "why": "Each count is worth its place.",
+  "why": "Each count is the digit in its column: 2 hundreds, 6 tens and 1 one is 261.",
   "say": [
-   "Count each kind.",
-   "The whole goes on top.",
-   "261 = 200 + 60 + 1."
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 261."
   ],
-  "answer": "261. 261 = 200 + 60 + 1.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The number is 261. 261 = 200 + 60 + 1.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-2": {
   "goal": "We find: the value of the 6 in 462.",
   "steps": [
-   "Write 462 in a place value chart.",
-   "The 6 is in the tens place.",
-   "6 tens is 60.",
-   "So circle 60."
+   "Write 462 in a place value chart. Find the 6.",
+   "The 6 is in the tens column.",
+   "A digit there is worth that many tens.",
+   "So the 6 is worth 60. Circle 60."
   ],
-  "why": "The 6 is in the tens place, so it is worth 6 tens.",
+  "why": "The 6 is in the tens column: 6 tens is 60.",
   "say": [
-   "Find the 6.",
-   "It is in the tens.",
-   "It is worth 60."
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 tens is 60."
   ],
-  "answer": "The 6 in 462 is worth 60."
+  "answer": "Circle 60. The 6 is worth 60."
  },
  "wedo-3": {
-  "goal": "We find: the missing part of 738.",
+  "goal": "We find: the missing part in 738 = 700 + ? + 8.",
   "steps": [
    "Write 738 in a place value chart.",
-   "The 3 is in the tens: 3 tens is 30.",
+   "Hundreds: 7. Tens: 3. Ones: 8.",
+   "700 and 8 are given. The tens part is missing.",
    "So 738 = 700 + 30 + 8."
   ],
-  "why": "Each digit is worth its place: 3 tens.",
+  "why": "The 3 is in the tens column: 3 tens is 30.",
   "say": [
-   "Find each digit.",
-   "Say its place.",
-   "Write what it is worth."
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 30."
   ],
-  "answer": "The missing part is 30."
+  "answer": "738 = 700 + 30 + 8."
  },
  "youdo-0": {
-  "goal": "We find: the missing parts of 157.",
+  "goal": "We find: the parts of 157.",
   "steps": [
-   "157 is 1 hundred, 5 tens, 7 ones.",
-   "The 5 is worth 50.",
-   "So the 7 is worth 7: write 50 and 7."
+   "Write 157 in a place value chart.",
+   "Hundreds: 1. Tens: 5. Ones: 7.",
+   "100 is given. Find the parts left.",
+   "So the missing parts are 50 and 7: 157 = 100 + 50 + 7."
   ],
-  "why": "100 + 50 + 7 = 157.",
+  "why": "Each part is a digit's value: 1 hundred, 5 tens and 7 ones.",
   "say": [
-   "The 5 is 5 tens.",
-   "It is worth 50.",
-   "Write 50 and 7."
+   "Each digit has a column.",
+   "The column gives its value.",
+   "157 = 100 + 50 + 7."
   ],
-  "answer": "The parts are 50 and 7.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The missing parts are 50 and 7. 157 = 100 + 50 + 7."
  },
  "youdo-1": {
-  "goal": "We find: the number shown and its parts.",
+  "goal": "We find: the number shown.",
   "steps": [
-   "Count each column: 3 hundreds, 1 ten, 5 ones.",
-   "Write the whole on top: 315.",
-   "So the parts are 300, 10 and 5."
+   "Count the counters in each column. Write each count in its box.",
+   "Hundreds: 3. Tens: 1. Ones: 5.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 315. 315 = 300 + 10 + 5."
   ],
-  "why": "Each count is worth its place.",
+  "why": "Each count is the digit in its column: 3 hundreds, 1 ten and 5 ones is 315.",
   "say": [
    "Count each column.",
-   "The whole is 315.",
-   "300, 10 and 5."
+   "Read the digits from the left.",
+   "The number is 315."
   ],
-  "answer": "315. The parts are 300, 10 and 5.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "The number is 315. 315 = 300 + 10 + 5.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-2": {
-  "goal": "We find: 234 in parts by place.",
+  "goal": "We find: the parts of 234.",
   "steps": [
    "Write 234 in a place value chart.",
-   "2 hundreds is 200. 3 tens is 30. 4 ones is 4.",
-   "So 234 = 200 + 30 + 4."
+   "Hundreds: 2. Tens: 3. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 200, 30 and 4: 234 = 200 + 30 + 4."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 234.",
+  "why": "Each part is a digit's value: 2 hundreds, 3 tens and 4 ones.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
+   "Each digit has a column.",
+   "The column gives its value.",
    "234 = 200 + 30 + 4."
   ],
   "answer": "234 = 200 + 30 + 4."
  },
+ "exit-0": {
+  "goal": "We find: the parts of 518.",
+  "steps": [
+   "Write 518 in a place value chart.",
+   "Hundreds: 5. Tens: 1. Ones: 8.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 518 = 500 + 10 + 8."
+  ],
+  "why": "Each part is a digit's value: 5 hundreds, 1 ten and 8 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "518 = 500 + 10 + 8."
+  ],
+  "answer": "518 = 500 + 10 + 8.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
  "youdo-3": {
-  "goal": "We find: the missing part of 673.",
+  "goal": "We find: the missing part in 673 = 600 + ? + 3.",
   "steps": [
    "Write 673 in a place value chart.",
-   "The 7 is in the tens: 7 tens is 70.",
+   "Hundreds: 6. Tens: 7. Ones: 3.",
+   "600 and 3 are given. The tens part is missing.",
    "So 673 = 600 + 70 + 3."
   ],
-  "why": "Each digit is worth its place: 7 tens.",
+  "why": "The 7 is in the tens column: 7 tens is 70.",
   "say": [
-   "Find each digit.",
-   "Say its place.",
-   "Write what it is worth."
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 70."
   ],
-  "answer": "The missing part is 70."
+  "answer": "673 = 600 + 70 + 3."
  },
  "youdo-4": {
-  "goal": "We find: 206 in parts by place.",
+  "goal": "We find: the parts of 206.",
   "steps": [
    "Write 206 in a place value chart.",
-   "2 hundreds is 200. 6 ones is 6.",
-   "A 0 digit gets no part: tens.",
-   "So 206 = 200 + 6."
+   "Hundreds: 2. Tens: 0. Ones: 6.",
+   "The tens digit is 0. There is no tens part.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 200 and 6: 206 = 200 + 6."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 206.",
+  "why": "Each part is a digit's value: 2 hundreds and 6 ones.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
    "206 = 200 + 6."
   ],
   "answer": "206 = 200 + 6."
  },
  "youdo-5": {
-  "goal": "We find: the value of the 3 in 137 and in 390.",
+  "goal": "We find: the value of the 3 in each number.",
   "steps": [
-   "Write each number in a place value chart.",
-   "137: the 3 is in the tens. 3 tens is 30.",
-   "390: the 3 is in the hundreds. 3 hundreds is 300.",
+   "137: the 3 is in the tens column.",
+   "390: the 3 is in the hundreds column.",
    "So the 3 is worth 30 in 137 and 300 in 390."
   ],
-  "why": "The same digit is worth more in a bigger place.",
+  "why": "A digit's column tells its value. The same 3 is worth more in a bigger column.",
   "say": [
-   "Find the 3.",
-   "Say its place.",
-   "30, then 300."
+   "Find the digit.",
+   "Its column tells its value."
   ],
-  "answer": "The 3 is worth 30 in 137 and 300 in 390."
+  "answer": "137: 30. 390: 300."
+ },
+ "youdo-7": {
+  "goal": "We find: the whole for each set of parts.",
+  "steps": [
+   "700 + 5: 7 hundreds, no tens, 5 ones. Write 0 for the tens.",
+   "60 + 2 + 400: put each one in its column, biggest on the left.",
+   "That is 4 hundreds, 6 tens, 2 ones.",
+   "So 705 = 700 + 5 and 462 = 60 + 2 + 400."
+  ],
+  "why": "Each part is one column's value. A 0 holds a place with no part.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "Biggest place on the left."
+  ],
+  "answer": "705 = 700 + 5. 462 = 60 + 2 + 400."
+ },
+ "exit-1": {
+  "goal": "We find: the value of the 3 in 390.",
+  "steps": [
+   "Write 390 in a place value chart. Find the 3.",
+   "The 3 is in the hundreds column.",
+   "A digit there is worth that many hundreds.",
+   "So the 3 is worth 300. Circle 300."
+  ],
+  "why": "The 3 is in the hundreds column: 3 hundreds is 300.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 hundreds is 300."
+  ],
+  "answer": "Circle 300. The 3 is worth 300."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "3 o’clock: no. The long hand is not on 12.",
+   "Half past 3: yes.",
+   "So circle half past 3."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 3."
+  ],
+  "answer": "The time is half past 3. Circle half past 3."
  },
  "youdo-6": {
   "goal": "We decide: is 538 = 500 + 3 + 8 true or false?",
@@ -279,21 +339,5 @@
    "Circle False."
   ],
   "answer": "False · 538 = 500 + 30 + 8"
- },
- "youdo-7": {
-  "goal": "We find: the whole for 700 + 5 and for 60 + 2 + 400.",
-  "steps": [
-   "700 + 5: 7 hundreds, 0 tens, 5 ones: 705.",
-   "60 + 2 + 400: find the hundreds first: 400.",
-   "4 hundreds, 6 tens, 2 ones: 462.",
-   "So the wholes are 705 and 462."
-  ],
-  "why": "Each part fills its place, even out of order; 0 holds an empty place.",
-  "say": [
-   "Find the hundreds first.",
-   "Write 0 in an empty place.",
-   "705 and 462."
-  ],
-  "answer": "705 and 462."
  }
 }

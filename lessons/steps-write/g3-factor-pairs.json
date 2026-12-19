@@ -303,34 +303,79 @@
  "warm-3": {
   "goal": "We find: the number for 3 hundreds, 0 tens, 6 ones.",
   "steps": [
-   "Write each count in its place in a place value chart.",
    "Hundreds: 3. Tens: 0. Ones: 6.",
-   "So the number is 306."
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 0 tens, 6 ones = 306."
   ],
-  "why": "Each digit sits in its own place; a 0 holds the empty tens.",
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 6 ones is 306.",
   "say": [
-   "One digit for each place.",
-   "Write 0 in an empty place.",
+   "Each count in its column.",
+   "The 0 holds the place.",
    "The number is 306."
   ],
-  "answer": "The number is 306."
+  "answer": "3 hundreds, 0 tens, 6 ones = 306."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 6 = ?",
+  "steps": [
+   "Count in 6s, 3 times: 6, 12, 18.",
+   "That is 3 jumps.",
+   "So 3 × 6 = 18."
+  ],
+  "why": "3 jumps of 6 land on 18.",
+  "say": [
+   "Count in 6s, 3 times.",
+   "6, 12, 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18."
+ },
+ "pre-2": {
+  "goal": "We find: 24 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 24: 4, 8, 12, 16, 20, 24.",
+   "Count the jumps: 6.",
+   "So 24 ÷ 4 = 6."
+  ],
+  "why": "6 × 4 = 24.",
+  "say": [
+   "How many 4s in 24?",
+   "4, 8, 12, 16, 20, 24.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "24 ÷ 4 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 2 rows of 5. 2 × 5 = ?",
+  "steps": [
+   "Count the rows: 2. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10.",
+   "So 2 × 5 = 10."
+  ],
+  "why": "2 rows of 5 make 10.",
+  "say": [
+   "2 rows of 5.",
+   "5, 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "2 × 5 = 10."
  },
  "warm-2": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand is at the 3: 15 minutes, quarter past.",
-   "Count in 5s from the 12 to the 3: 5, 10, 15.",
-   "The short hand has just passed 9.",
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 9:15."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 9.",
   "say": [
-   "Long hand on 3: 15 minutes.",
-   "Short hand past 9.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
    "It is 9:15."
   ],
-  "answer": "9:15",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 9:15."
  },
  "warm-0": {
   "goal": "We find: 90 − 36.",

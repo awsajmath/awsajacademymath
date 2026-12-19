@@ -33,6 +33,51 @@
   ],
   "answer": "The common factors of 20 and 24 are 1, 2 and 4."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 6,750 rounded to the nearest 1,000.",
+  "steps": [
+   "6,750 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,750 is after halfway.",
+   "6,750 is nearer 7,000 than 6,000.",
+   "So 6,750 rounds to 7,000."
+  ],
+  "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
+  "say": [
+   "6,750 is between 6,000 and 7,000.",
+   "It is after halfway.",
+   "6,750 rounds to 7,000."
+  ],
+  "answer": "6,750 rounds to 7,000."
+ },
  "pre-0": {
   "goal": "We find: the missing numerator in 1/2 = ?/6.",
   "steps": [

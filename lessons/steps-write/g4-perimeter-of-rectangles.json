@@ -16,15 +16,15 @@
   "answer": "8 + 3 + 8 + 3 = 22."
  },
  "ido-0": {
-  "goal": "We find: the perimeter of an 8 cm by 5 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 8, 5, 8 and 5 cm.",
-   "8 + 5 = 13. 13 + 8 = 21. 21 + 5 = 26.",
-   "So the perimeter is 26 cm."
+   "Opposite sides of a rectangle are equal: 8, 5, 8 and 5 cm.",
+   "Start at the dot. Add each side once: 8 + 5 = 13. 13 + 8 = 21.",
+   "So 21 + 5 = 26. The perimeter is 26 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 26 cm."
   ],
@@ -33,30 +33,59 @@
  "wedo-0": {
   "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 10, 2, 10 and 2 cm.",
-   "Add the length and the width: 10 + 2 = 12.",
-   "Double it: 2 × 12 = 24.",
-   "So the perimeter is 24 cm."
+   "A rectangle has 2 long sides and 2 short sides: 10 cm and 2 cm.",
+   "Start at the dot. Add each side once: 10 + 2 = 12. 12 + 10 = 22.",
+   "So 22 + 2 = 24. The perimeter is 24 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 24 cm."
   ],
-  "answer": "The perimeter is 24 cm.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 24 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "All 4 sides are equal. Each side is 9 m.",
+   "4 sides of 9 m: 4 × 9.",
+   "Count in 9s, 4 jumps: 9, 18, 27.",
+   "So 4 × 9 = 36. The perimeter is 36 m."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 9 is 4 × 9.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 9s, 4 jumps.",
+   "The perimeter is 36 m."
+  ],
+  "answer": "The perimeter is 36 m."
+ },
+ "wedo-2": {
+  "goal": "We find: the width of the rectangle.",
+  "steps": [
+   "The 2 long sides: 10 + 10 = 20 cm.",
+   "Take them from the perimeter: 26 − 20 = 6 cm. That is the other 2 sides.",
+   "So 6 ÷ 2 = 3. The width is 3 cm."
+  ],
+  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
+  "say": [
+   "Take away the 2 sides we know.",
+   "Halve what is left.",
+   "The width is 3 cm."
+  ],
+  "answer": "The width is 3 cm."
  },
  "youdo-0": {
-  "goal": "We find: the perimeter of a 6 cm by 3 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 6, 3, 6 and 3 cm.",
-   "6 + 3 = 9. 9 + 6 = 15. 15 + 3 = 18.",
-   "So the perimeter is 18 cm."
+   "A rectangle has 2 long sides and 2 short sides: 6 cm and 3 cm.",
+   "Start at the dot. Add each side once: 6 + 3 = 9. 9 + 6 = 15.",
+   "So 15 + 3 = 18. The perimeter is 18 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 18 cm."
   ],
@@ -65,70 +94,189 @@
  "youdo-3": {
   "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 9, 3, 9 and 3 cm.",
-   "Add the length and the width: 9 + 3 = 12.",
-   "Double it: 2 × 12 = 24.",
-   "So the perimeter is 24 cm."
+   "A rectangle has 2 long sides and 2 short sides: 9 cm and 3 cm.",
+   "Start at the dot. Add each side once: 9 + 3 = 12. 12 + 9 = 21.",
+   "So 21 + 3 = 24. The perimeter is 24 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 24 cm."
   ],
-  "answer": "The perimeter is 24 cm.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 24 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the length of 1 side.",
+  "steps": [
+   "The square has 4 equal sides. They make 100 mm.",
+   "Share 100 into 4 equal parts: 100 ÷ 4. Think: 4 × ? = 100.",
+   "Split 100 into 80 and 20. 80 ÷ 4 = 20.",
+   "Count in 4s to 20: 4, 8, 12, 16, 20.",
+   "20 ÷ 4 = 5. Add the parts: 20 + 5.",
+   "So 100 ÷ 4 = 25. 1 side is 25 mm."
+  ],
+  "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
+  "say": [
+   "4 equal sides make 100.",
+   "Share 100 into 4 parts.",
+   "1 side is 25 mm."
+  ],
+  "answer": "1 side is 25 mm."
  },
  "exit-0": {
   "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 7, 4, 7 and 4 cm.",
-   "Add the length and the width: 7 + 4 = 11.",
-   "Double it: 2 × 11 = 22.",
-   "So the perimeter is 22 cm."
+   "A rectangle has 2 long sides and 2 short sides: 7 cm and 4 cm.",
+   "Start at the dot. Add each side once: 7 + 4 = 11. 11 + 7 = 18.",
+   "So 18 + 4 = 22. The perimeter is 22 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the length of 1 side.",
+  "steps": [
+   "The square has 4 equal sides. They make 36 cm.",
+   "Share 36 into 4 equal parts: 36 ÷ 4. Think: 4 × ? = 36.",
+   "Count in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "So 36 ÷ 4 = 9. 1 side is 9 cm."
+  ],
+  "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
+  "say": [
+   "4 equal sides make 36.",
+   "Share 36 into 4 parts.",
+   "1 side is 9 cm."
+  ],
+  "answer": "1 side is 9 cm.",
+  "note": "The answer key is empty. The answer (9 cm) is worked out from the card's numbers."
  },
  "youdo-2": {
   "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 4, 2, 4 and 2 cm.",
-   "Add the length and the width: 4 + 2 = 6.",
-   "Double it: 2 × 6 = 12.",
-   "So the perimeter is 12 cm."
+   "A rectangle has 2 long sides and 2 short sides: 4 cm and 2 cm.",
+   "Start at the dot. Add each side once: 4 + 2 = 6. 6 + 4 = 10.",
+   "So 10 + 2 = 12. The perimeter is 12 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 12 cm."
   ],
-  "answer": "The perimeter is 12 cm.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 12 cm."
  },
  "youdo-4": {
   "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 15, 4, 15 and 4 m.",
-   "Add the length and the width: 15 + 4 = 19.",
-   "Double it: 2 × 19 = 38.",
-   "So the perimeter is 38 m."
+   "A rectangle has 2 long sides and 2 short sides: 15 m and 4 m.",
+   "Start at the dot. Add each side once: 15 + 4 = 19. 19 + 15 = 34.",
+   "So 34 + 4 = 38. The perimeter is 38 m."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "Label every side.",
+   "Start at the dot.",
    "Add each side once.",
    "The perimeter is 38 m."
   ],
-  "answer": "The perimeter is 38 m.",
-  "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+  "answer": "The perimeter is 38 m."
+ },
+ "youdo-5": {
+  "goal": "We decide: which shapes have a perimeter of 20 cm?",
+  "steps": [
+   "a) 6 + 4 + 6 + 4 = 20 cm. Yes, 20 cm.",
+   "b) 8 + 2 + 8 + 2 = 20 cm. Yes, 20 cm.",
+   "c) 5 + 5 + 5 + 5 = 20 cm. Yes, 20 cm.",
+   "d) 10 + 10 + 10 + 10 = 40 cm. Not 20 cm.",
+   "So circle a), b) and c)."
+  ],
+  "why": "We add the 4 sides of each shape. Only the shapes that make the number get a circle.",
+  "say": [
+   "Add the 4 sides of each.",
+   "Look for 20 cm.",
+   "Circle a), b) and c)."
+  ],
+  "answer": "Circle a), b) and c)."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × 7 = ?",
+  "steps": [
+   "Count in 7s, 2 times: 7, 14.",
+   "That is 2 jumps.",
+   "So 2 × 7 = 14."
+  ],
+  "why": "2 jumps of 7 land on 14.",
+  "say": [
+   "Count in 7s, 2 times.",
+   "7, 14.",
+   "2 × 7 = 14."
+  ],
+  "answer": "2 × 7 = 14."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter 2 ways.",
+  "steps": [
+   "Add all 4 sides: 12 + 3 + 12 + 3 = 30.",
+   "Short cut: 2 long sides: 2 × 12 = 24.",
+   "2 short sides: 2 × 3 = 6. 24 + 6 = 30.",
+   "So the perimeter is 30 cm both ways."
+  ],
+  "why": "2 × 12 + 2 × 3 adds the same 4 sides.",
+  "say": [
+   "2 × 12 = 24.",
+   "2 × 3 = 6.",
+   "24 + 6 = 30 cm."
+  ],
+  "answer": "30 cm both ways."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides of 7 cm.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "So 4 × 7 = 28. The perimeter is 28 cm."
+  ],
+  "why": "4 sides of 7 cm make 28 cm.",
+  "say": [
+   "4 sides of 7.",
+   "4 × 7 = 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides of 5 cm.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "4 sides of 5 cm make 20 cm.",
+  "say": [
+   "4 equal sides.",
+   "4 × 5 = 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
  },
  "warm-1": {
   "goal": "We find: how many degrees in a right angle.",

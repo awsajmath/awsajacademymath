@@ -66,21 +66,34 @@
   "answer": "1 half of a liter = 500 mL."
  },
  "warm-3": {
-  "goal": "We find: 1,704 ÷ 4.",
+  "goal": "We find: 1,704 ÷ 4 = ?",
   "steps": [
-   "Thousands: 1 ÷ 4 = 0 r 1. Exchange 1 thousand for 10 hundreds.",
-   "Hundreds: 17 ÷ 4 = 4 r 1. Exchange 1 hundred for 10 tens.",
-   "Tens: 10 ÷ 4 = 2 r 2. Exchange 2 tens for 20 ones.",
-   "Ones: 24 ÷ 4 = 6.",
+   "1 is less than 4: start with 17.",
+   "17 ÷ 4 = 4 r 1. Exchange: 1 small before the next digit.",
+   "10 ÷ 4 = 2 r 2. Exchange: 2 small before the next digit. 24 ÷ 4 = 6.",
    "So 1,704 ÷ 4 = 426."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "1,704 ÷ 4 = 426."
   ],
   "answer": "1,704 ÷ 4 = 426."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
  },
  "youdo-0": {
   "goal": "We find: how much rice is left, in g.",

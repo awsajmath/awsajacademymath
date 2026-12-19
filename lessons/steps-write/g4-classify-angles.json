@@ -13,6 +13,23 @@
   ],
   "answer": "3 tenths = 0.3."
  },
+ "warm-1": {
+  "goal": "We find: 682 rounded to the nearest hundred.",
+  "steps": [
+   "682 is between 600 and 700.",
+   "Mark halfway: 650.",
+   "682 is after halfway.",
+   "682 is nearer 700 than 600.",
+   "So 682 rounds to 700."
+  ],
+  "why": "682 is after halfway, 650, so it is nearer 700.",
+  "say": [
+   "682 is between 600 and 700.",
+   "It is after halfway.",
+   "682 rounds to 700."
+  ],
+  "answer": "682 rounds to 700."
+ },
  "pre-0": {
   "goal": "We find: how many degrees in a right angle.",
   "steps": [

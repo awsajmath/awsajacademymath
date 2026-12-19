@@ -30,24 +30,36 @@
   ],
   "answer": "Half of 20 = 10."
  },
- "warm-1": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
   "steps": [
-   "Find the long hand. It is just past the 9.",
-   "Count in 5s to the 9: 45.",
-   "Count on in 1s: 46, 47. That is 47 minutes.",
-   "Find the short hand. It has passed 3 but not 4.",
-   "Check: count back from the 12. It is 13 minutes to 4.",
-   "So it is 3:47."
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
   ],
-  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "why": "6 jumps of 4 land on 24.",
   "say": [
-   "The hour is 3.",
-   "The minutes are 47.",
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45. Then count on the small marks in 1s: 46, 47.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:47."
+  ],
+  "why": "The long hand shows 47 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s, then in 1s.",
+   "The short hand is past 3.",
    "It is 3:47."
   ],
-  "answer": "3:47",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 3:47."
  },
  "warm-2": {
   "goal": "We find: 532 − 127 = .",

@@ -321,17 +321,16 @@
  "warm-3": {
   "goal": "We find: the greater number, 45 or 54.",
   "steps": [
-   "Compare the tens first: 4 and 5.",
-   "4 tens is less than 5 tens.",
-   "So circle 54."
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So 54 is greater. Circle 54."
   ],
-  "why": "The tens decide: 5 tens is more than 4 tens, so 54 is greater.",
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "54 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater."
   ],
-  "answer": "54 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "54 is the greater number."
  }
 }

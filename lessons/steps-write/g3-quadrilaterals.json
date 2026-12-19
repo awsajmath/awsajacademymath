@@ -305,6 +305,51 @@
   ],
   "answer": "The shape is a rectangle."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of a square. 4 × 5 cm = ?",
+  "steps": [
+   "A square has 4 equal sides of 5 cm.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 4 × 5 cm = 20 cm."
+  ],
+  "why": "4 sides of 5 cm make 20 cm.",
+  "say": [
+   "4 equal sides.",
+   "4 × 5 cm = 20 cm."
+  ],
+  "answer": "4 × 5 cm = 20 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 4,385 rounded to the nearest 100.",
+  "steps": [
+   "4,385 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,385 is after halfway.",
+   "4,385 is nearer 4,400 than 4,300.",
+   "So 4,385 rounds to 4,400."
+  ],
+  "why": "4,385 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,385 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,385 rounds to 4,400."
+  ],
+  "answer": "4,385 rounds to 4,400."
+ },
  "warm-1": {
   "goal": "We find: 1,000 dh take away 650 dh.",
   "steps": [

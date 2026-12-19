@@ -51,17 +51,16 @@
  "warm-3": {
   "goal": "We find: the greater number, 25 or 52.",
   "steps": [
-   "Count the tens: 2 tens and 5 tens.",
-   "2 tens is less than 5 tens.",
-   "So circle 52."
+   "Compare the tens: 2 and 5.",
+   "2 is less than 5.",
+   "So 52 is greater. Circle 52."
   ],
-  "why": "The tens decide: 5 tens is more than 2 tens, so 52 is greater.",
+  "why": "The first different column decides: 5 tens is more than 2 tens.",
   "say": [
-   "Compare the tens first.",
-   "The first different place decides.",
-   "52 is the greater."
+   "Start at the left.",
+   "First different column: the tens.",
+   "52 is greater."
   ],
-  "answer": "52 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "52 is the greater number."
  }
 }

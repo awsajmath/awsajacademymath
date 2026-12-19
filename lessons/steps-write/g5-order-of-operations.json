@@ -32,6 +32,132 @@
   ],
   "answer": "2 km 80 m = 2,080 m."
  },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "exit-1": {
+  "goal": "We find: where to draw brackets so 5 + 5 × 5 = 50.",
+  "steps": [
+   "Without brackets: 5 × 5 = 25, then 5 + 25 = 30.",
+   "Try brackets round 5 + 5: (5 + 5) × 5.",
+   "10 × 5 = 50.",
+   "So (5 + 5) × 5 = 50."
+  ],
+  "why": "Brackets tell us to add first.",
+  "say": [
+   "(5 + 5) × 5.",
+   "10 × 5 = 50."
+  ],
+  "answer": "(5 + 5) × 5 = 50.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 2 + 5 × 2. × is higher on the pyramid than +.",
+  "steps": [
+   "× has greater priority than +.",
+   "Step 1: 5 × 2 = 10.",
+   "Step 2: 2 + 10 = 12.",
+   "So 5 × 2 = 10 and 2 + 10 = 12."
+  ],
+  "why": "We multiply first, then add.",
+  "say": [
+   "5 × 2 = 10.",
+   "2 + 10 = 12."
+  ],
+  "answer": "5 × 2 = 10, 2 + 10 = 12."
+ },
+ "pre-0": {
+  "goal": "We decide: which calculation matches 2 rows of 4 counters?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count in each row: 4.",
+   "2 rows of 4 is 2 × 4 = 8.",
+   "So circle 2 × 4."
+  ],
+  "why": "An array is rows × the number in each row.",
+  "say": [
+   "2 rows of 4.",
+   "It is 2 × 4 = 8."
+  ],
+  "answer": "2 × 4 (2 rows of 4 = 8)."
+ },
+ "pre-1": {
+  "goal": "We find: 5 × 4, then add 4 more.",
+  "steps": [
+   "Build 5 rows of 4: count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "5 × 4 = 20.",
+   "Add 4 more: 20 + 4 = 24.",
+   "So there are 24."
+  ],
+  "why": "5 × 4 + 4 = 24. It is the same as 6 × 4.",
+  "say": [
+   "5 × 4 = 20.",
+   "20 + 4 = 24."
+  ],
+  "answer": "24."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add brackets to make 32.",
+  "steps": [
+   "× has priority: 6 × 2 = 12.",
+   "Then 10 + 12 = 22, not 32.",
+   "Lulwa added first. Brackets do that: (10 + 6) × 2.",
+   "16 × 2 = 32.",
+   "So circle No. 10 + 6 × 2 = 22, and (10 + 6) × 2 = 32."
+  ],
+  "why": "Brackets change the order, so they change the value.",
+  "say": [
+   "6 × 2 = 12.",
+   "10 + 12 = 22, not 32.",
+   "Lulwa is not right."
+  ],
+  "answer": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 18 − 2 × 6 = 96 true or false?",
+  "steps": [
+   "× comes before −.",
+   "2 × 6 = 12.",
+   "18 − 12 = 6.",
+   "6 is not 96.",
+   "So circle False. 18 − 2 × 6 = 6."
+  ],
+  "why": "Doing 18 − 2 first gives 16 × 6 = 96, the wrong order.",
+  "say": [
+   "2 × 6 = 12.",
+   "18 − 12 = 6, not 96.",
+   "It is false."
+  ],
+  "answer": "False. 2 × 6 = 12, 18 − 12 = 6."
+ },
+ "youdo-5": {
+  "goal": "We decide: which calculation matches the counters? We work it out.",
+  "steps": [
+   "Count the rows: 4.",
+   "Look at one row: 1 yellow and 2 blue. That is 1 + 2 = 3.",
+   "4 rows of (1 + 2): 4 × (1 + 2).",
+   "Work it out: 4 × 3 = 12.",
+   "So circle b) 4 × (1 + 2) = 12."
+  ],
+  "why": "The brackets keep each row together: 4 rows of 3.",
+  "say": [
+   "4 rows of 3.",
+   "4 × (1 + 2) = 12.",
+   "I circle b."
+  ],
+  "answer": "b) 4 × (1 + 2) = 12."
+ },
  "warm-2": {
   "goal": "We find: 3,000 − 1,275 = .",
   "steps": [

@@ -18,34 +18,46 @@
  "warm-3": {
   "goal": "We find: the number for 5 hundreds, 2 tens, 4 ones.",
   "steps": [
-   "Write each count in its place in a place value chart.",
    "Hundreds: 5. Tens: 2. Ones: 4.",
-   "So the number is 524."
+   "Read the digits from the left.",
+   "So 5 hundreds, 2 tens, 4 ones = 524."
   ],
-  "why": "Each digit sits in its own place.",
+  "why": "Each count is the digit in its column: 5 hundreds, 2 tens and 4 ones is 524.",
   "say": [
-   "One digit for each place.",
-   "Biggest place on the left.",
+   "Each count in its column.",
    "The number is 524."
   ],
-  "answer": "The number is 524."
+  "answer": "5 hundreds, 2 tens, 4 ones = 524."
+ },
+ "warm-0": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
  },
  "warm-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 3: quarter past.",
-   "Count in 5s from the 12 to the 3: 5, 10, 15.",
-   "Find the short hand. It has just passed 6: the hour is 6.",
-   "So it is 6:15, quarter past 6."
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 6:15."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 6.",
   "say": [
-   "Long hand on 3: quarter past.",
-   "Short hand just past 6.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
    "It is 6:15."
   ],
-  "answer": "6:15",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 6:15."
  },
  "exit-0": {
   "goal": "We find: 2/3 = ?/9.",

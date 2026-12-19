@@ -1,4 +1,32 @@
 {
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "pre-1": {
+  "goal": "We find: the parts in 5 wholes of 6 parts. 5 × 6 = ?",
+  "steps": [
+   "Each whole is 6 parts. There are 5 wholes.",
+   "Count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "5 groups of 6 parts make 30 parts.",
+  "say": [
+   "Each whole is 6 parts.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
  "warm-3": {
   "goal": "We find: 300,000 + 40,000 + 5,000 + 20 = ?",
   "steps": [

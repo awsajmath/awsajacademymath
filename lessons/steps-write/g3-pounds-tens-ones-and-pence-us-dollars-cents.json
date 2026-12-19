@@ -279,17 +279,62 @@
  "pre-2": {
   "goal": "We find: the value of the 7 in 376.",
   "steps": [
-   "Write 376 in a place value chart.",
-   "The 7 is in the tens place.",
-   "7 tens is 70.",
+   "Find the 7 in 376.",
+   "The 7 is in the tens column.",
    "So the 7 is worth 70."
   ],
-  "why": "The 7 is in the tens place, so it is worth 7 tens.",
+  "why": "The 7 is in the tens column: 7 tens is 70.",
   "say": [
-   "Find the 7.",
-   "It is in the tens.",
-   "It is worth 70."
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
   ],
-  "answer": "The 7 in 376 is worth 70."
+  "answer": "The 7 is worth 70."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 6, 6, 6 and 6 cm.",
+   "Add: 6 + 6 = 12. 12 + 6 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 4,362 rounded to the nearest 100.",
+  "steps": [
+   "4,362 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,362 is after halfway.",
+   "4,362 is nearer 4,400 than 4,300.",
+   "So 4,362 rounds to 4,400."
+  ],
+  "why": "4,362 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,362 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,362 rounds to 4,400."
+  ],
+  "answer": "4,362 rounds to 4,400."
  }
 }

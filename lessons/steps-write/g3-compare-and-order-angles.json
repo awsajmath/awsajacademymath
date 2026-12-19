@@ -1,4 +1,35 @@
 {
+ "warm-2": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "3 rows of 4 squares.",
+   "Count in 4s, one row at a time: 4, 8.",
+   "So the last row ends on 12. There are 12 squares."
+  ],
+  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Turn it: 8 × 6 = 6 × 8.",
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
  "warm-1": {
   "goal": "We find: QR 3 + QR 2 and 50 dh.",
   "steps": [

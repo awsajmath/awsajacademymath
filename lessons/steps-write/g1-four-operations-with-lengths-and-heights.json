@@ -60,6 +60,66 @@
   ],
   "answer": "B is the shortest."
  },
+ "pre-2": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "ido-2": {
+  "goal": "We find: how tall is a tower of 3 cubes, 5 cm each?",
+  "steps": [
+   "There are 3 cubes. Each cube is 5 cm tall.",
+   "Add the cubes: 5 + 5 + 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "So 3 × 5 = 15. The tower is 15 cm tall."
+  ],
+  "why": "3 equal cubes of 5 cm make 15 cm.",
+  "say": [
+   "5, 10, 15.",
+   "The tower is 15 cm."
+  ],
+  "answer": "The tower is 15 cm tall."
+ },
+ "pre-1": {
+  "goal": "We find: half of 6. 6 ÷ 2 = ?",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 6 cubes into 2 groups, 1 at a time.",
+   "Count 1 group: 3.",
+   "So half of 6 is 3. 6 ÷ 2 = 3."
+  ],
+  "why": "3 and 3 make 6.",
+  "say": [
+   "3 and 3 make 6.",
+   "Half of 6 is 3."
+  ],
+  "answer": "6 ÷ 2 = 3."
+ },
+ "wedo-3": {
+  "goal": "We find: how tall is each block? The wall is 12 cm. It has 6 equal blocks.",
+  "steps": [
+   "The wall is 12 cm tall. It has 6 equal blocks.",
+   "Split 12 into 6 equal parts.",
+   "Try 2 in each part: 2, 4, 6, 8, 10, 12.",
+   "So 12 ÷ 6 = 2. Each block is 2 cm tall."
+  ],
+  "why": "6 blocks of 2 cm make 12 cm: 6 × 2 = 12.",
+  "say": [
+   "12 ÷ 6 = 2.",
+   "Each block is 2 cm."
+  ],
+  "answer": "Each block is 2 cm tall."
+ },
  "warm-3": {
   "goal": "We find: 37 − 12 = .",
   "steps": [

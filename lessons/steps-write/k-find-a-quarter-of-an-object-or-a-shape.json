@@ -306,21 +306,21 @@
   "answer": "For example, color 1 of 4 small squares in one square and 1 of 4 triangles in the other."
  },
  "youdo-7": {
-  "goal": "We decide: is Max right, and are the parts equal?",
+  "goal": "We decide: is Majid right, and are the parts equal?",
   "steps": [
    "Count the parts: 4.",
    "Check the size: the parts are not the same.",
    "Not equal parts are not fourths.",
    "So circle False and not equal."
   ],
-  "why": "Max's 4 parts are not the same size, so 1 part is not a fourth.",
+  "why": "Majid's 4 parts are not the same size, so 1 part is not a fourth.",
   "say": [
    "4 parts, but not equal,",
    "is not a fourth.",
    "I circle False",
    "and not equal."
   ],
-  "answer": "Circle False and not equal, because Max's parts are not equal."
+  "answer": "Circle False and not equal, because Majid's parts are not equal."
  },
  "warm-0": {
   "goal": "We find: 4 + 4 = ?",

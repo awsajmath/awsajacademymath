@@ -1,4 +1,35 @@
 {
+ "warm-0": {
+  "goal": "We find: 7 × 12 = ?",
+  "steps": [
+   "Count in 12s, 7 times: 12, 24, 36, 48, 60, 72, 84.",
+   "That is 7 jumps.",
+   "So 7 × 12 = 84."
+  ],
+  "why": "7 jumps of 12 land on 84.",
+  "say": [
+   "Count in 12s, 7 times.",
+   "7 × 12 = 84."
+  ],
+  "answer": "7 × 12 = 84."
+ },
+ "warm-3": {
+  "goal": "We find: 4.67 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 4.67 is between 4.6 and 4.7.",
+   "Mark halfway: 4.65.",
+   "4.67 is after halfway.",
+   "4.67 is nearer 4.7 than 4.6.",
+   "So 4.67 rounds to 4.7."
+  ],
+  "why": "4.67 is after halfway, 4.65, so it is nearer 4.7.",
+  "say": [
+   "4.67 is between 4.6 and 4.7.",
+   "It is after halfway.",
+   "4.67 rounds to 4.7."
+  ],
+  "answer": "4.67 rounds to 4.7."
+ },
  "warm-2": {
   "goal": "We find: the coordinates of B.",
   "steps": [

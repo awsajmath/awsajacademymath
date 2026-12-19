@@ -253,7 +253,7 @@
   "answer": "The smallest is 4.25. The largest is 4.34."
  },
  "youdo-7": {
-  "goal": "We decide: is Max right that 9.96 rounds to 9.10?",
+  "goal": "We decide: is Majid right that 9.96 rounds to 9.10?",
   "steps": [
    "Count in tenths: 9.96 is between 9.9 and 10.0.",
    "Mark halfway: 9.95. 9.96 is after halfway.",
@@ -401,6 +401,37 @@
    "7 tenths is 0.7."
   ],
   "answer": "7 tenths = 0.7."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: 8.3 rounded to the nearest whole number.",
+  "steps": [
+   "8.3 is between 8 and 9.",
+   "Mark halfway: 8.5.",
+   "8.3 is before halfway.",
+   "8.3 is nearer 8 than 9.",
+   "So 8.3 rounds to 8."
+  ],
+  "why": "8.3 is before halfway, 8.5, so it is nearer 8.",
+  "say": [
+   "8.3 is between 8 and 9.",
+   "It is before halfway.",
+   "8.3 rounds to 8."
+  ],
+  "answer": "8.3 rounds to 8."
  },
  "warm-2": {
   "goal": "We find: 34 × 6 = .",

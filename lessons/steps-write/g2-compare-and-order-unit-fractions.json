@@ -343,17 +343,16 @@
  "warm-2": {
   "goal": "We find: the number for 3 hundreds, 5 tens, 2 ones.",
   "steps": [
-   "Write each count in its place in a place value chart.",
    "Hundreds: 3. Tens: 5. Ones: 2.",
-   "So the number is 352."
+   "Read the digits from the left.",
+   "So 3 hundreds, 5 tens, 2 ones = 352."
   ],
-  "why": "Each digit sits in its own place.",
+  "why": "Each count is the digit in its column: 3 hundreds, 5 tens and 2 ones is 352.",
   "say": [
-   "One digit for each place.",
-   "Biggest place on the left.",
+   "Each count in its column.",
    "The number is 352."
   ],
-  "answer": "The number is 352."
+  "answer": "3 hundreds, 5 tens, 2 ones = 352."
  },
  "warm-3": {
   "goal": "We find: 63 − 28.",

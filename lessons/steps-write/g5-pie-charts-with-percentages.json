@@ -45,6 +45,36 @@
   ],
   "answer": "40% of 150 = 60. 60 children chose strawberry."
  },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 6 cm.",
+   "4 sides of 6 cm: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 6 is 4 × 6.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 6s, 4 jumps.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
  "warm-2": {
   "goal": "We find: x in x + 7 = 15.",
   "steps": [

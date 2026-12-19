@@ -226,7 +226,7 @@
   "answer": "65 and 30."
  },
  "youdo-6": {
-  "goal": "We find: Kim's number.",
+  "goal": "We find: Khadija's number.",
   "steps": [
    "Try 34: 34 × 100 = 3,400. Too small.",
    "35 is odd. No.",
@@ -295,51 +295,92 @@
  "youdo-7": {
   "goal": "We find: who has the bigger number, and how much bigger.",
   "steps": [
-   "Eva: 17 hundreds = 17 × 100 = 1,700.",
-   "Ron: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
+   "Eman: 17 hundreds = 17 × 100 = 1,700.",
+   "Rashid: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
    "1,700 is bigger. 1,700 − 1,580 = 120.",
-   "So Eva has the bigger number, by 120."
+   "So Eman has the bigger number, by 120."
   ],
   "why": "1,700 − 1,580 = 120.",
   "say": [
-   "Eva: 1,700.",
-   "Ron: 1,580.",
-   "Eva, by 120."
+   "Eman: 1,700.",
+   "Rashid: 1,580.",
+   "Eman, by 120."
   ],
-  "answer": "Eva: 1,700. Ron: 1,580. Eva by 120."
+  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120."
+ },
+ "pre-0": {
+  "goal": "We find: the number for 4 hundreds.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 4 hundreds = 400."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 0 ones is 400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 400."
+  ],
+  "answer": "4 hundreds = 400."
  },
  "pre-2": {
   "goal": "We find: the value of the 3 in 1,350.",
   "steps": [
-   "Write 1,350 in a place value chart.",
-   "The 3 is in the hundreds place.",
-   "3 hundreds is 300.",
+   "Find the 3 in 1,350.",
+   "The 3 is in the hundreds column.",
    "So the 3 is worth 300."
   ],
-  "why": "The 3 is in the hundreds place, so it is worth 3 hundreds.",
+  "why": "The 3 is in the hundreds column: 3 hundreds is 300.",
   "say": [
-   "Find the 3.",
-   "It is in the hundreds.",
-   "It is worth 300."
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 hundreds is 300."
   ],
-  "answer": "The 3 in 1,350 is worth 300."
+  "answer": "The 3 is worth 300."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 10 × 10 = ?",
+  "steps": [
+   "Count in 10s, 10 times: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "That is 10 jumps.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "10 jumps of 10 land on 100.",
+  "say": [
+   "Count in 10s, 10 times.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
  },
  "warm-3": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is on the 10.",
-   "10 fives is 50: 50 minutes past.",
-   "Find the short hand. It has passed 2 but not 3.",
-   "Check: count back from the 12. It is 10 minutes to 3.",
-   "So it is 2:50."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "The short hand is nearly at 3, but not there yet. It has gone past 2. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:50."
   ],
-  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "why": "The long hand shows 50 minutes, and the short hand has gone past 2.",
   "say": [
-   "The hour is 2.",
-   "The minutes are 50.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
    "It is 2:50."
   ],
-  "answer": "2:50",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 2:50."
  }
 }

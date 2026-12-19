@@ -1,4 +1,46 @@
 {
+ "pre-0": {
+  "goal": "We find: how many tens make 1 hundred.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 1 hundred."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "10 tens make 1 hundred."
+ },
+ "pre-1": {
+  "goal": "We find: 16 tens is 1 hundred and ? tens.",
+  "steps": [
+   "Ring a group of 10 tens. The ring is a hundred.",
+   "Count the tens left.",
+   "So 16 tens is 1 hundred and 6 tens."
+  ],
+  "why": "10 tens make 1 hundred. 16 tens is 10 tens and 6 more.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "16 tens: 1 hundred and 6 tens."
+  ],
+  "answer": "16 tens is 1 hundred and 6 tens."
+ },
+ "warm-0": {
+  "goal": "We find: 42 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 42: 6, 12, 18, 24, 30, 36, 42.",
+   "Count the jumps: 7.",
+   "So 42 ÷ 6 = 7."
+  ],
+  "why": "7 × 6 = 42.",
+  "say": [
+   "How many 6s in 42?",
+   "42 ÷ 6 = 7."
+  ],
+  "answer": "42 ÷ 6 = 7."
+ },
  "wedo-3": {
   "goal": "We find: how many birds there are altogether.",
   "steps": [

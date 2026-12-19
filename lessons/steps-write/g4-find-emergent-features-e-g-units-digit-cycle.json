@@ -16,20 +16,50 @@
   "answer": "350 ÷ 10 = 35."
  },
  "warm-3": {
-  "goal": "We find: the perimeter of a 7 cm by 5 cm rectangle.",
+  "goal": "We find: the perimeter of the rectangle.",
   "steps": [
-   "Opposite sides are equal: 7, 5, 7 and 5 cm.",
-   "Add the length and the width: 7 + 5 = 12.",
-   "Double it: 2 × 12 = 24.",
-   "So the perimeter is 24 cm."
+   "Label every side: 7, 5, 7 and 5 cm.",
+   "Add: 7 + 5 = 12. 12 + 7 = 19.",
+   "So 19 + 5 = 24. The perimeter is 24 cm."
   ],
-  "why": "Perimeter is the distance all the way around; opposite sides of a rectangle are equal.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
    "Label every side.",
    "Add each side once.",
    "The perimeter is 24 cm."
   ],
   "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 3,749 rounded to the nearest 10.",
+  "steps": [
+   "3,749 is between 3,740 and 3,750.",
+   "Mark halfway: 3,745.",
+   "3,749 is after halfway.",
+   "3,749 is nearer 3,750 than 3,740.",
+   "So 3,749 rounds to 3,750."
+  ],
+  "why": "3,749 is after halfway, 3,745, so it is nearer 3,750.",
+  "say": [
+   "3,749 is between 3,740 and 3,750.",
+   "It is after halfway.",
+   "3,749 rounds to 3,750."
+  ],
+  "answer": "3,749 rounds to 3,750."
  },
  "pre-0": {
   "goal": "We decide: is 36 odd or even.",

@@ -14,266 +14,279 @@
   ],
   "answer": "1 hour = 60 minutes."
  },
- "exit-0": {
-  "goal": "We find: the time to write on the digital clock.",
+ "warm-0": {
+  "goal": "We find: 6 × 5 = ?",
   "steps": [
-   "Find the long hand. It is at the 9.",
-   "Count in 5s back from the 12 to the 9: 15 minutes to 10.",
-   "60 − 15 = 45, so it is 45 minutes past 9.",
-   "Find the short hand. It is past 9, nearly at 10: the hour is 9.",
-   "So the time is 9:45."
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "6 jumps of 5 land on 30.",
   "say": [
-   "Long hand: 45 minutes.",
-   "Short hand: past 9.",
-   "It is 9:45."
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
   ],
-  "answer": "9:45",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
- },
- "exit-1": {
-  "goal": "We find: where to draw the hands for the time.",
-  "steps": [
-   "The time is 10:40: 40 minutes past 10.",
-   "Count in 5s from the 12 to 40: 8 fives.",
-   "40 minutes is the 8: draw the long hand to the 8.",
-   "The short hand goes past the 10, between 10 and 11.",
-   "So the long hand points to 8, the short hand between 10 and 11."
-  ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
-  "say": [
-   "40 minutes: long hand to 8.",
-   "Short hand past 10."
-  ],
-  "answer": "Long hand on 8; short hand between 10 and 11 (10:40).",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
- },
- "ido-0": {
-  "goal": "We find: the time to write on the digital clock.",
-  "steps": [
-   "Find the long hand. It is at the 4.",
-   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
-   "Find the short hand. It has just passed 3.",
-   "So the time is 3:20."
-  ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
-  "say": [
-   "Long hand: 20 minutes.",
-   "Short hand: past 3.",
-   "It is 3:20."
-  ],
-  "answer": "3:20",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
- },
- "ido-1": {
-  "goal": "We find: the time to write on the digital clock.",
-  "steps": [
-   "Find the long hand. It is 2 small marks past the 1.",
-   "Count in 5s, then in 1s, from the 12: 5, 6, 7.",
-   "Find the short hand. It has just passed 8.",
-   "7 minutes is written 07, with 2 digits.",
-   "So the time is 8:07."
-  ],
-  "why": "Each number is 5 minutes and each small mark is 1 minute.",
-  "say": [
-   "Long hand: 7 minutes.",
-   "Write it 07.",
-   "It is 8:07."
-  ],
-  "answer": "8:07",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
- },
- "ido-2": {
-  "goal": "We find: the time to write on the digital clock.",
-  "steps": [
-   "Find the long hand. It is at the 11.",
-   "Count in 5s back from the 12 to the 11: 5 minutes to 6.",
-   "60 − 5 = 55, so it is 55 minutes past 5.",
-   "Find the short hand. It has not reached 6: the hour is 5.",
-   "So the time is 5:55."
-  ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
-  "say": [
-   "Long hand: 55 minutes.",
-   "Short hand: past 5.",
-   "It is 5:55."
-  ],
-  "answer": "5:55",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
- },
- "pre-0": {
-  "goal": "We decide: which time the clock shows.",
-  "steps": [
-   "Find the long hand. It is at the 3: quarter past.",
-   "Find the short hand. It has just passed 9.",
-   "So circle quarter past 9."
-  ],
-  "why": "Quarter past means the long hand has gone a quarter of the way round.",
-  "say": [
-   "Long hand on 3: quarter past.",
-   "Short hand past 9.",
-   "Quarter past 9."
-  ],
-  "answer": "quarter past 9",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "6 × 5 = 30."
  },
  "warm-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 4.",
-   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
-   "The short hand has just passed 4.",
-   "So it is 20 minutes past 4."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "So the time is 20 minutes past 4."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 4.",
   "say": [
-   "Long hand on 4.",
-   "5, 10, 15, 20.",
-   "20 minutes past 4."
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 20 minutes past 4."
   ],
-  "answer": "20 minutes past 4",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 20 minutes past 4."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The short hand is between 9 and 10. It has gone past 9.",
+   "So the time is quarter past 9."
+  ],
+  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 9.",
+  "say": [
+   "The long hand is on 3.",
+   "That means quarter past.",
+   "It is quarter past 9."
+  ],
+  "answer": "The time is quarter past 9."
+ },
+ "ido-0": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:20."
+  ],
+  "answer": "The time is 3:20."
+ },
+ "ido-1": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12: 5. Then count on the small marks in 1s: 6, 7.",
+   "The short hand has just gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:07."
+  ],
+  "why": "The long hand shows 7 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s, then in 1s.",
+   "The short hand is past 8.",
+   "It is 8:07."
+  ],
+  "answer": "The time is 8:07."
+ },
+ "ido-2": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "The short hand is nearly at 6, but not there yet. It has gone past 5. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 5:55."
+  ],
+  "why": "The long hand shows 55 minutes, and the short hand has gone past 5.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 5.",
+   "It is 5:55."
+  ],
+  "answer": "The time is 5:55."
  },
  "wedo-0": {
-  "goal": "We find: the time to write on the digital clock.",
+  "goal": "We find: the digital time.",
   "steps": [
-   "Find the long hand. It is at the 6.",
-   "Count in 5s from the 12 to the 6: 5, 10, 15, 20, 25, 30.",
-   "Find the short hand. It has just passed 11.",
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 11 and 12. It has gone past 11.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 11:30."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 11.",
   "say": [
-   "Long hand: 30 minutes.",
-   "Short hand: past 11.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 11.",
    "It is 11:30."
   ],
-  "answer": "11:30",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 11:30."
  },
  "wedo-1": {
-  "goal": "We find: the time to write on the digital clock.",
+  "goal": "We find: the digital time.",
   "steps": [
-   "Find the long hand. It is at the 9.",
-   "Count in 5s back from the 12 to the 9: 15 minutes to 7.",
-   "60 − 15 = 45, so it is 45 minutes past 6.",
-   "Find the short hand. It is past 6, nearly at 7: the hour is 6.",
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 6:45."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 6.",
   "say": [
-   "Long hand: 45 minutes.",
-   "Short hand: past 6.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
    "It is 6:45."
   ],
-  "answer": "6:45",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 6:45."
  },
  "wedo-2": {
-  "goal": "We find: where to draw the hands for the time.",
+  "goal": "We find: where the hands go for 10:40.",
   "steps": [
-   "The time is 10:40: 40 minutes past 10.",
-   "Count in 5s from the 12 to 40: 8 fives.",
-   "40 minutes is the 8: draw the long hand to the 8.",
-   "The short hand goes past the 10, between 10 and 11.",
-   "So the long hand points to 8, the short hand between 10 and 11."
+   "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
+   "10:40 is 40 minutes past 10.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "40 minutes past 10: the long hand counts the minutes, and the short hand has gone past 10.",
   "say": [
-   "40 minutes: long hand to 8.",
-   "Short hand past 10."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10:40."
   ],
-  "answer": "Long hand on 8; short hand between 10 and 11 (10:40).",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The long hand points to 8. The short hand is between 10 and 11."
  },
  "youdo-0": {
-  "goal": "We find: the time to write on the digital clock.",
+  "goal": "We find: the digital time.",
   "steps": [
-   "Find the long hand. It is at the 2.",
-   "Count in 5s from the 12 to the 2: 5, 10.",
-   "Find the short hand. It has just passed 7.",
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 7:10."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 7.",
   "say": [
-   "Long hand: 10 minutes.",
-   "Short hand: past 7.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
    "It is 7:10."
   ],
-  "answer": "7:10",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
- },
- "youdo-1": {
-  "goal": "We find: the time to write on the digital clock.",
-  "steps": [
-   "Find the long hand. It is at the 6.",
-   "Count in 5s from the 12 to the 6: 5, 10, 15, 20, 25, 30.",
-   "Find the short hand. It has just passed 2.",
-   "Half past is 30 minutes past.",
-   "So the time is 2:30."
-  ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
-  "say": [
-   "Long hand: 30 minutes.",
-   "Short hand: past 2.",
-   "It is 2:30."
-  ],
-  "answer": "2:30",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 7:10."
  },
  "youdo-3": {
-  "goal": "We find: the time to write on the digital clock.",
+  "goal": "We find: the digital time.",
   "steps": [
-   "Find the long hand. It is at the 1.",
-   "Count in 5s from the 12 to the 1: 5.",
-   "Find the short hand. It has just passed 8.",
-   "5 minutes is written 05: keep the zero.",
+   "Count in 5s from 12 to the long hand: 5.",
+   "The short hand has just gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 8:05."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 5 minutes, and the short hand has gone past 8.",
   "say": [
-   "Long hand: 5 minutes.",
-   "Short hand: past 8.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
    "It is 8:05."
   ],
-  "answer": "8:05",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 8:05."
+ },
+ "exit-0": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:45."
+  ],
+  "answer": "The time is 9:45.",
+  "note": "Exit key is empty on the card; the time 9:45 is read from the card’s clock."
+ },
+ "youdo-1": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:30."
+  ],
+  "answer": "The time is 2:30."
+ },
+ "youdo-2": {
+  "goal": "We decide: which words say the digital time 9:15.",
+  "steps": [
+   "The number before the : is the hour: 9. The number after it is the minutes past: 15.",
+   "a) 15 minutes past 9: yes.",
+   "b) 9 minutes past 15: no. The hour and the minutes are mixed up.",
+   "c) 15 minutes to 9: no. 9:15 is after 9 o’clock, not before it.",
+   "So circle a) 15 minutes past 9."
+  ],
+  "why": "The hour comes before the :, and the minutes past come after it.",
+  "say": [
+   "The hour is before the :.",
+   "The minutes are after it.",
+   "It is 15 minutes past 9."
+  ],
+  "answer": "9:15 is 15 minutes past 9. Circle a)."
  },
  "youdo-4": {
-  "goal": "We find: the time to write on the digital clock.",
+  "goal": "We find: the digital time.",
   "steps": [
-   "Find the long hand. It is at the 10.",
-   "Count in 5s back from the 12 to the 10: 10 minutes to 11.",
-   "60 − 10 = 50, so it is 50 minutes past 10.",
-   "Find the short hand. It is past 10, nearly at 11: the hour is 10.",
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "The short hand is nearly at 11, but not there yet. It has gone past 10. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 10:50."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "The long hand shows 50 minutes, and the short hand has gone past 10.",
   "say": [
-   "Long hand: 50 minutes.",
-   "Short hand: past 10.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 10.",
    "It is 10:50."
   ],
-  "answer": "10:50",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 10:50."
  },
  "youdo-5": {
-  "goal": "We find: where to draw the hands for the time.",
+  "goal": "We find: where the hands go for 4:25.",
   "steps": [
-   "The time is 4:25: 25 minutes past 4.",
-   "Count in 5s from the 12 to 25: 5, 10, 15, 20, 25.",
-   "25 minutes is the 5: draw the long hand to the 5.",
-   "The short hand goes past the 4, between 4 and 5.",
-   "So the long hand points to 5, the short hand between 4 and 5."
+   "Read the digital clock: 4:25. The hour is before the :. The minutes are after it.",
+   "4:25 is 25 minutes past 4.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25. Stop there.",
+   "The short hand has gone past the hour. It is between the hour and the next number.",
+   "So draw both hands: the long hand points to 5, and the short hand is between 4 and 5."
   ],
-  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "why": "25 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
   "say": [
-   "25 minutes: long hand to 5.",
-   "Short hand past 4."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 4:25."
   ],
-  "answer": "Long hand on 5; short hand between 4 and 5 (4:25).",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The long hand points to 5. The short hand is between 4 and 5."
+ },
+ "exit-1": {
+  "goal": "We find: where the hands go for 10:40.",
+  "steps": [
+   "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
+   "10:40 is 40 minutes past 10.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."
+  ],
+  "why": "40 minutes past 10: the long hand counts the minutes, and the short hand has gone past 10.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10:40."
+  ],
+  "answer": "The long hand points to 8. The short hand is between 10 and 11."
  },
  "pre-2": {
   "goal": "We find: 60 − 5.",

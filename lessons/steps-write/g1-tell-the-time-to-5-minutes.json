@@ -16,173 +16,238 @@
   ],
   "answer": "30 + 20 = 50."
  },
- "exit-0": {
-  "goal": "We find: the time on the clock.",
-  "steps": [
-   "Find the long hand. It is on the right side: past.",
-   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
-   "Find the short hand. It has just passed 3: the hour is 3.",
-   "So it is 20 minutes past 3."
-  ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
-  "say": [
-   "Long hand on 4: 20 minutes.",
-   "Right side means past.",
-   "It is 20 minutes past 3."
-  ],
-  "answer": "20 minutes past 3",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The time is only in the card's picture; it is taken from the key and guide."
- },
- "exit-1": {
-  "goal": "We find: where to draw the hands for 10 minutes to 8.",
-  "steps": [
-   "10 minutes to is 2 steps of 5 back from the 12.",
-   "Count in 5s back from the 12: 5, 10. That is the 10.",
-   "Draw the long hand to the 10.",
-   "The short hand goes nearly at 8, just before it.",
-   "So the long hand points to 10, the short hand nearly at 8."
-  ],
-  "why": "The long hand shows the minutes, and the short hand moves a little toward the next hour.",
-  "say": [
-   "10 minutes to: the 10.",
-   "Short hand nearly at 8.",
-   "Long hand first, then short."
-  ],
-  "answer": "Long hand on 10. Short hand nearly at 8."
- },
- "pre-2": {
-  "goal": "We find: the time on the clock.",
-  "steps": [
-   "Find the long hand. It is at the 3: quarter past.",
-   "Find the short hand. It has just passed 4.",
-   "So it is quarter past 4."
-  ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
-  "say": [
-   "Long hand on 3: quarter past.",
-   "Short hand just past 4.",
-   "It is quarter past 4."
-  ],
-  "answer": "quarter past 4",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
- },
  "warm-2": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 6: half past.",
-   "Find the short hand. It is halfway between 3 and 4.",
-   "The hour is 3.",
-   "So it is half past 3."
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "So the time is half past 3."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
   "say": [
-   "Long hand on 6: half past.",
-   "Short hand between 3 and 4.",
+   "The long hand is on 6.",
+   "That means half past.",
    "It is half past 3."
   ],
-  "answer": "half past 3",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is half past 3."
+ },
+ "pre-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The short hand is between 4 and 5. It has gone past 4.",
+   "So the time is quarter past 4."
+  ],
+  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 4.",
+  "say": [
+   "The long hand is on 3.",
+   "That means quarter past.",
+   "It is quarter past 4."
+  ],
+  "answer": "The time is quarter past 4."
+ },
+ "ido-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 2. That is the hour.",
+   "So the time is 10 minutes past 2."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 10 minutes past 2."
+  ],
+  "answer": "The time is 10 minutes past 2."
+ },
+ "ido-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand has gone past 3. It is going to 4. That is the hour.",
+   "So the time is 20 minutes to 4."
+  ],
+  "why": "The long hand is 20 minutes before 12, and the short hand is going to 4. Check: 40 + 20 = 60.",
+  "say": [
+   "Long hand on the “to” side.",
+   "Count back from 12.",
+   "It is 20 minutes to 4."
+  ],
+  "answer": "The time is 20 minutes to 4."
+ },
+ "wedo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "So the time is 25 minutes past 9."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 25 minutes past 9."
+  ],
+  "answer": "The time is 25 minutes past 9."
  },
  "wedo-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 11, on the left side: to.",
-   "Count in 5s back from the 12 to the 11: 5 minutes to.",
-   "Find the short hand. It has not reached 7 yet.",
-   "So it is 5 minutes to 7."
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5.",
+   "The short hand is nearly at 7. That is the hour it is going to.",
+   "So the time is 5 minutes to 7."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand is 5 minutes before 12, and the short hand is going to 7. Check: 55 + 5 = 60.",
   "say": [
-   "Left side means to.",
-   "11 to 12 is 5 minutes.",
+   "Long hand on the “to” side.",
+   "Count back from 12.",
    "It is 5 minutes to 7."
   ],
-  "answer": "5 minutes to 7",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 5 minutes to 7."
  },
  "wedo-2": {
-  "goal": "We find: where to draw the hands for 20 minutes past 3.",
+  "goal": "We find: where the hands go for 20 minutes past 3.",
   "steps": [
-   "Count in 5s from the 12: 5, 10, 15, 20.",
-   "20 minutes is the 4: draw the long hand to the 4.",
-   "The short hand goes just past the 3.",
-   "So the long hand points to 4, the short hand just past 3."
+   "Count in 5s from 12: 5, 10, 15, 20. Stop there.",
+   "The short hand has gone past the hour. It is between the hour and the next number.",
+   "So draw both hands: the long hand points to 4, and the short hand is between 3 and 4."
   ],
-  "why": "The long hand shows the minutes, and the short hand moves a little toward the next hour.",
+  "why": "20 minutes past 3: the long hand counts the minutes, and the short hand has gone past 3.",
   "say": [
-   "5, 10, 15, 20: the 4.",
-   "Short hand just past 3.",
-   "Long hand first, then short."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 20 minutes past 3."
   ],
-  "answer": "Long hand on 4. Short hand just after 3."
+  "answer": "The long hand points to 4. The short hand is between 3 and 4."
+ },
+ "youdo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5.",
+   "The short hand has just gone past 8. That is the hour.",
+   "So the time is 5 minutes past 8."
+  ],
+  "why": "The long hand shows 5 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 5 minutes past 8."
+  ],
+  "answer": "The time is 5 minutes past 8."
  },
  "youdo-1": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 5, on the right side: past.",
-   "Count in 5s from the 12 to the 5: 5, 10, 15, 20, 25.",
-   "Find the short hand. It has just passed 1: the hour is 1.",
-   "So it is 25 minutes past 1."
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 1 and 2. It has gone past 1. That is the hour.",
+   "So the time is 25 minutes past 1."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 1.",
   "say": [
-   "Right side means past.",
-   "Count 5, 10, 15, 20, 25.",
+   "Count in 5s to the long hand.",
+   "The short hand is past 1.",
    "It is 25 minutes past 1."
   ],
-  "answer": "25 minutes past 1",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 25 minutes past 1."
  },
  "youdo-2": {
-  "goal": "We find: where to draw the hands for 10 minutes past 11.",
+  "goal": "We find: where the hands go for 10 minutes past 11.",
   "steps": [
-   "Count in 5s from the 12: 5, 10.",
-   "10 minutes is the 2: draw the long hand to the 2.",
-   "The short hand goes just past the 11.",
-   "So the long hand points to 2, the short hand just past 11."
+   "Count in 5s from 12: 5, 10. Stop there.",
+   "The short hand has just gone past the hour.",
+   "So draw both hands: the long hand points to 2, and the short hand is just past 11."
   ],
-  "why": "The long hand shows the minutes, and the short hand moves a little toward the next hour.",
+  "why": "10 minutes past 11: the long hand counts the minutes, and the short hand has gone past 11.",
   "say": [
-   "5, 10: the 2.",
-   "Short hand just past 11.",
-   "Long hand first, then short."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10 minutes past 11."
   ],
-  "answer": "Long hand on 2. Short hand just after 11."
+  "answer": "The long hand points to 2. The short hand is just past 11."
  },
  "youdo-3": {
-  "goal": "We find: the time on the clock.",
+  "goal": "We find: what time the clock shows.",
   "steps": [
-   "Find the long hand. It is at the 10, on the left side: to.",
-   "Count in 5s back from the 12 to the 10: 5, 10.",
-   "That is 10 minutes to.",
-   "Find the short hand. It has not reached 5 yet.",
-   "So it is 10 minutes to 5."
+   "The long hand is on the left: the “to” side.",
+   "Count back in 5s from 12 to the long hand: 5, 10.",
+   "The short hand is nearly at 5. That is the hour it is going to.",
+   "So the time is 10 minutes to 5."
   ],
-  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "why": "The long hand is 10 minutes before 12, and the short hand is going to 5. Check: 50 + 10 = 60.",
   "say": [
-   "Left side means to.",
-   "Count back 5, 10.",
+   "Long hand on the “to” side.",
+   "Count back from 12.",
    "It is 10 minutes to 5."
   ],
-  "answer": "10 minutes to 5",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 10 minutes to 5."
+ },
+ "exit-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "So the time is 20 minutes past 3."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 20 minutes past 3."
+  ],
+  "answer": "The time is 20 minutes past 3.",
+  "note": "Exit key is empty on the card; the time 3:20 is read from the card’s clock."
+ },
+ "youdo-4": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "20 minutes past 7: yes.",
+   "4 minutes past 7: no. At 4 minutes past, the long hand is near 12.",
+   "20 minutes to 7: no. The long hand is on the right, the “past” side.",
+   "So circle 20 minutes past 7."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 20 minutes past 7."
+  ],
+  "answer": "The time is 20 minutes past 7. Circle 20 minutes past 7."
  },
  "youdo-5": {
-  "goal": "We find: where to draw the hands for 25 minutes to 6.",
+  "goal": "We find: where the hands go for 25 minutes to 6.",
   "steps": [
-   "Each number is 5 minutes.",
-   "Count back in 5s from the 12: 5, 10, 15, 20, 25.",
-   "That is the 7.",
-   "Draw the long hand to the 7.",
-   "The short hand goes nearly at 6, just before it.",
-   "So the long hand points to 7, the short hand nearly at 6."
+   "The “to” side is the left side.",
+   "Count back in 5s from 12: 5, 10, 15, 20, 25. Stop there.",
+   "It is not 6 o’clock yet. The short hand is not there yet.",
+   "So draw both hands: the long hand points to 7, and the short hand is nearly at 6."
   ],
-  "why": "The long hand shows the minutes, and the short hand moves a little toward the next hour.",
+  "why": "25 minutes to 6 is 25 minutes before 6 o’clock. Check: 35 + 25 = 60.",
   "say": [
-   "Count back 5 numbers: the 7.",
-   "Short hand nearly at 6.",
-   "Long hand first, then short."
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 25 minutes to 6."
   ],
-  "answer": "Long hand on 7. Short hand nearly at 6."
+  "answer": "The long hand points to 7. The short hand is nearly at 6."
+ },
+ "exit-1": {
+  "goal": "We find: where the hands go for 10 minutes to 8.",
+  "steps": [
+   "The “to” side is the left side.",
+   "Count back in 5s from 12: 5, 10. Stop there.",
+   "It is not 8 o’clock yet. The short hand is not there yet.",
+   "So draw both hands: the long hand points to 10, and the short hand is nearly at 8."
+  ],
+  "why": "10 minutes to 8 is 10 minutes before 8 o’clock. Check: 50 + 10 = 60.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10 minutes to 8."
+  ],
+  "answer": "The long hand points to 10. The short hand is nearly at 8."
  }
 }

@@ -55,7 +55,7 @@
   "answer": "It has 5 straight sides, so it is a pentagon."
  },
  "ido-1": {
-  "goal": "We decide: if Dora is right that this shape is a triangle.",
+  "goal": "We decide: if Dana is right that this shape is a triangle.",
   "steps": [
    "Count the sides: 1, 2, 3.",
    "Check each side with a ruler.",
@@ -273,7 +273,7 @@
   "note": "Make it / See it steps (triangle, 3 straws, 3 sides) do not match this problem (6 sides, hexagon)."
  },
  "youdo-6": {
-  "goal": "We find: the math name of Ron's shape, and why.",
+  "goal": "We find: the math name of Rashid's shape, and why.",
   "steps": [
    "House is not a math name.",
    "Mark a start vertex with a dot.",
@@ -324,21 +324,36 @@
   ],
   "answer": "Yes, 1 half is shaded."
  },
- "warm-1": {
-  "goal": "We find: the time on the clock.",
+ "warm-0": {
+  "goal": "We find: 6 × 2 = ?",
   "steps": [
-   "Find the long hand. It is at the 3: quarter past, 15 minutes.",
-   "Find the short hand. It has just passed 4.",
-   "So it is 4:15, quarter past 4."
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
   ],
-  "why": "The long hand on the 3 has gone a quarter of the way round: 15 minutes.",
+  "why": "6 jumps of 2 land on 12.",
   "say": [
-   "Long hand on 3: quarter past.",
-   "Short hand just past 4.",
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
    "It is 4:15."
   ],
-  "answer": "4:15 (quarter past 4)",
-  "note": "The time is only in the card's picture; it is taken from the key and guide."
+  "answer": "The time is 4:15."
  },
  "warm-3": {
   "goal": "We find: 52 − 17.",
