@@ -278,5 +278,20 @@
    "180 − 139 = 41."
   ],
   "answer": "180 − 139 = 41."
+ },
+ "warm-3": {
+  "goal": "We find: 5/9 + 2/9.",
+  "steps": [
+   "Shade 5 ninths and then 2 ninths more on a bar of 9 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 9.",
+   "So 5 + 2 = 7: 5/9 + 2/9 = 7/9."
+  ],
+  "why": "The parts are all ninths. We count them, and the denominator stays 9.",
+  "say": [
+   "Ninths stay ninths.",
+   "I add the numerators.",
+   "The denominator stays 9."
+  ],
+  "answer": "7/9"
  }
 }

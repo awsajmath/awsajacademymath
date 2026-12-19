@@ -96,5 +96,20 @@
   ],
   "answer": "There are 16 cubes.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 1/4 + 1/4 + 1/4.",
+  "steps": [
+   "Shade 1 fourth and then 1 fourth and 1 fourth more on a bar of 4 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 4.",
+   "So 1 + 1 + 1 = 3: 1/4 + 1/4 + 1/4 = 3/4."
+  ],
+  "why": "The parts are all fourths. We count them, and the denominator stays 4.",
+  "say": [
+   "Fourths stay fourths.",
+   "I add the numerators.",
+   "The denominator stays 4."
+  ],
+  "answer": "3/4"
  }
 }

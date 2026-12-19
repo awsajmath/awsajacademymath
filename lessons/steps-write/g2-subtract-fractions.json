@@ -79,17 +79,16 @@
  "exit-0": {
   "goal": "We find: 6/8 − 2/8.",
   "steps": [
-   "Draw a bar in 8 equal parts. Shade 6 eighths.",
-   "Cross out 2 of the 6 shaded eighths, from the end.",
-   "Count the shaded parts left: 4 eighths.",
-   "The parts are the same size: 6 − 2 = 4. The denominator stays 8.",
-   "So 6/8 − 2/8 = 4/8."
+   "Draw a bar in 8 equal parts. Shade 6 eighths in orange.",
+   "Cross out 2 eighths of the shaded parts, from the end.",
+   "The parts are all eighths. Take away the numerators. The denominator stays 8.",
+   "So 6 − 2 = 4: 6/8 − 2/8 = 4/8."
   ],
-  "why": "All the parts are eighths, so we take away parts and the denominator stays 8.",
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
-   "Shade 6 eighths.",
-   "Cross out 2.",
-   "4 eighths are left."
+   "Eighths stay eighths.",
+   "I take away the numerators.",
+   "The denominator stays 8."
   ],
   "answer": "4/8",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
@@ -97,17 +96,16 @@
  "ido-0": {
   "goal": "We find: 5/7 − 3/7.",
   "steps": [
-   "Draw a bar in 7 equal parts. Shade 5 sevenths.",
-   "Cross out 3 of the 5 shaded sevenths, from the end.",
-   "Count the shaded parts left: 2 sevenths.",
-   "The parts are the same size: 5 − 3 = 2. The denominator stays 7.",
-   "So 5/7 − 3/7 = 2/7."
+   "Draw a bar in 7 equal parts. Shade 5 sevenths in orange.",
+   "Cross out 3 sevenths of the shaded parts, from the end.",
+   "The parts are all sevenths. Take away the numerators. The denominator stays 7.",
+   "So 5 − 3 = 2: 5/7 − 3/7 = 2/7."
   ],
-  "why": "All the parts are sevenths, so we take away parts and the denominator stays 7.",
+  "why": "The parts are all sevenths. We take some away, and the denominator stays 7.",
   "say": [
-   "Shade 5 sevenths.",
-   "Cross out 3.",
-   "2 sevenths are left."
+   "Sevenths stay sevenths.",
+   "I take away the numerators.",
+   "The denominator stays 7."
   ],
   "answer": "2/7",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -115,34 +113,31 @@
  "ido-1": {
   "goal": "We find: how much more homework Amir did than Mo.",
   "steps": [
-   "Draw a bar in 10 equal parts. Shade 9 tenths.",
-   "Cross out 3 of the 9 shaded tenths, from the end.",
-   "Count the shaded parts left: 6 tenths.",
-   "The parts are the same size: 9 − 3 = 6. The denominator stays 10.",
-   "So Amir did 6/10 more than Mo."
+   "Draw 2 bars in 10 equal parts, one under the other.",
+   "Shade 9/10 in orange on the first bar. Shade 3/10 in green on the second bar.",
+   "Line up the 2 bars. Count the extra parts on Amir's bar.",
+   "So 9 − 3 = 6: Amir did 6/10 more than Mo."
   ],
-  "why": "All the parts are tenths, so we take away parts and the denominator stays 10.",
+  "why": "To find how much more, we line up the 2 bars and count the extra parts.",
   "say": [
-   "Shade 9 tenths.",
-   "Cross out 3.",
-   "6 tenths are left."
+   "Line up the 2 bars.",
+   "Count the extra parts."
   ],
   "answer": "6/10 (Amir did 6/10 more.)"
  },
  "wedo-0": {
   "goal": "We find: 8/9 − 5/9.",
   "steps": [
-   "Draw a bar in 9 equal parts. Shade 8 ninths.",
-   "Cross out 5 of the 8 shaded ninths, from the end.",
-   "Count the shaded parts left: 3 ninths.",
-   "The parts are the same size: 8 − 5 = 3. The denominator stays 9.",
-   "So 8/9 − 5/9 = 3/9."
+   "Draw a bar in 9 equal parts. Shade 8 ninths in orange.",
+   "Cross out 5 ninths of the shaded parts, from the end.",
+   "The parts are all ninths. Take away the numerators. The denominator stays 9.",
+   "So 8 − 5 = 3: 8/9 − 5/9 = 3/9."
   ],
-  "why": "All the parts are ninths, so we take away parts and the denominator stays 9.",
+  "why": "The parts are all ninths. We take some away, and the denominator stays 9.",
   "say": [
-   "Shade 8 ninths.",
-   "Cross out 5.",
-   "3 ninths are left."
+   "Ninths stay ninths.",
+   "I take away the numerators.",
+   "The denominator stays 9."
   ],
   "answer": "3/9",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -150,34 +145,31 @@
  "wedo-1": {
   "goal": "We find: how much more of the book Khadija read than Tariq.",
   "steps": [
-   "Draw a bar in 6 equal parts. Shade 5 sixths.",
-   "Cross out 2 of the 5 shaded sixths, from the end.",
-   "Count the shaded parts left: 3 sixths.",
-   "The parts are the same size: 5 − 2 = 3. The denominator stays 6.",
-   "So Khadija read 3/6 more than Tariq."
+   "Draw 2 bars in 6 equal parts, one under the other.",
+   "Shade 5/6 in orange on the first bar. Shade 2/6 in green on the second bar.",
+   "Line up the 2 bars. Count the extra parts on Khadija's bar.",
+   "So 5 − 2 = 3: Khadija read 3/6 more than Tariq."
   ],
-  "why": "All the parts are sixths, so we take away parts and the denominator stays 6.",
+  "why": "To find how much more, we line up the 2 bars and count the extra parts.",
   "say": [
-   "Shade 5 sixths.",
-   "Cross out 2.",
-   "3 sixths are left."
+   "Line up the 2 bars.",
+   "Count the extra parts."
   ],
   "answer": "3/6 (Khadija read 3/6 more.)"
  },
  "youdo-0": {
   "goal": "We find: 3/5 − 1/5.",
   "steps": [
-   "Draw a bar in 5 equal parts. Shade 3 fifths.",
-   "Cross out 1 of the 3 shaded fifths, from the end.",
-   "Count the shaded parts left: 2 fifths.",
-   "The parts are the same size: 3 − 1 = 2. The denominator stays 5.",
-   "So 3/5 − 1/5 = 2/5."
+   "Draw a bar in 5 equal parts. Shade 3 fifths in orange.",
+   "Cross out 1 fifth of the shaded parts, from the end.",
+   "The parts are all fifths. Take away the numerators. The denominator stays 5.",
+   "So 3 − 1 = 2: 3/5 − 1/5 = 2/5."
   ],
-  "why": "All the parts are fifths, so we take away parts and the denominator stays 5.",
+  "why": "The parts are all fifths. We take some away, and the denominator stays 5.",
   "say": [
-   "Shade 3 fifths.",
-   "Cross out 1.",
-   "2 fifths are left."
+   "Fifths stay fifths.",
+   "I take away the numerators.",
+   "The denominator stays 5."
   ],
   "answer": "2/5",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -185,17 +177,16 @@
  "youdo-1": {
   "goal": "We find: 6/8 − 1/8.",
   "steps": [
-   "Draw a bar in 8 equal parts. Shade 6 eighths.",
-   "Cross out 1 of the 6 shaded eighths, from the end.",
-   "Count the shaded parts left: 5 eighths.",
-   "The parts are the same size: 6 − 1 = 5. The denominator stays 8.",
-   "So 6/8 − 1/8 = 5/8."
+   "Draw a bar in 8 equal parts. Shade 6 eighths in orange.",
+   "Cross out 1 eighth of the shaded parts, from the end.",
+   "The parts are all eighths. Take away the numerators. The denominator stays 8.",
+   "So 6 − 1 = 5: 6/8 − 1/8 = 5/8."
   ],
-  "why": "All the parts are eighths, so we take away parts and the denominator stays 8.",
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
-   "Shade 6 eighths.",
-   "Cross out 1.",
-   "5 eighths are left."
+   "Eighths stay eighths.",
+   "I take away the numerators.",
+   "The denominator stays 8."
   ],
   "answer": "5/8",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -203,17 +194,16 @@
  "youdo-4": {
   "goal": "We find: 8/11 − 3/11.",
   "steps": [
-   "Draw a bar in 11 equal parts. Shade 8 elevenths.",
-   "Cross out 3 of the 8 shaded elevenths, from the end.",
-   "Count the shaded parts left: 5 elevenths.",
-   "The parts are the same size: 8 − 3 = 5. The denominator stays 11.",
-   "So 8/11 − 3/11 = 5/11."
+   "Draw a bar in 11 equal parts. Shade 8 elevenths in orange.",
+   "Cross out 3 elevenths of the shaded parts, from the end.",
+   "The parts are all elevenths. Take away the numerators. The denominator stays 11.",
+   "So 8 − 3 = 5: 8/11 − 3/11 = 5/11."
   ],
-  "why": "All the parts are elevenths, so we take away parts and the denominator stays 11.",
+  "why": "The parts are all elevenths. We take some away, and the denominator stays 11.",
   "say": [
-   "Shade 8 elevenths.",
-   "Cross out 3.",
-   "5 elevenths are left."
+   "Elevenths stay elevenths.",
+   "I take away the numerators.",
+   "The denominator stays 11."
   ],
   "answer": "5/11",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -221,34 +211,32 @@
  "youdo-5": {
   "goal": "We find: the fraction of the bar that is left.",
   "steps": [
-   "Draw a bar in 8 equal parts. Shade 7 eighths.",
-   "Cross out 4 of the 7 shaded eighths, from the end.",
-   "Count the shaded parts left: 3 eighths.",
-   "The parts are the same size: 7 − 4 = 3. The denominator stays 8.",
-   "So 3/8 of the bar is left."
+   "Draw a bar in 8 equal parts. Shade 7 eighths in orange.",
+   "Cross out 4 eighths of the shaded parts, from the end.",
+   "The parts are all eighths. Take away the numerators. The denominator stays 8.",
+   "So 7 − 4 = 3: 7/8 − 4/8 = 3/8."
   ],
-  "why": "All the parts are eighths, so we take away parts and the denominator stays 8.",
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
-   "Shade 7 eighths.",
-   "Cross out 4.",
-   "3 eighths are left."
+   "Eighths stay eighths.",
+   "I take away the numerators.",
+   "The denominator stays 8."
   ],
   "answer": "3/8"
  },
  "youdo-7": {
   "goal": "We find: 1 whole − 3/8.",
   "steps": [
-   "Draw a bar for 1 whole. Split it into 8 equal parts. Shade all 8.",
-   "1 whole = 8/8.",
-   "Cross out 3 of the 8 eighths, from the end.",
-   "The parts are the same size: 8 − 3 = 5. The denominator stays 8.",
-   "So 1 − 3/8 = 5/8."
+   "Draw a bar for 1 whole. Split it into 8 equal parts.",
+   "1 whole is 8/8. Shade all the parts.",
+   "Cross out 3/8, from the end.",
+   "So 8 − 3 = 5: 1 − 3/8 = 8/8 − 3/8 = 5/8."
   ],
-  "why": "1 whole is 8 eighths, so we can take away eighths from it.",
+  "why": "1 whole is 8 eighths. We can take eighths away from it.",
   "say": [
    "1 whole is 8 eighths.",
-   "Cross out 3.",
-   "5 eighths are left."
+   "Cross out 3 eighths.",
+   "Count what is left."
   ],
   "answer": "5/8",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -256,15 +244,15 @@
  "pre-0": {
   "goal": "We find: 3/7 + 2/7.",
   "steps": [
-   "Draw bars in 7 equal parts. Shade 3 sevenths, then 2 sevenths more.",
-   "The parts are the same size: add the numerators.",
-   "3 + 2 = 5. The denominator stays 7.",
-   "So 3/7 + 2/7 = 5/7."
+   "Shade 3 sevenths and then 2 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 3 + 2 = 5: 3/7 + 2/7 = 5/7."
   ],
-  "why": "All the parts are sevenths, so we count the parts and the denominator stays 7.",
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
   "say": [
-   "3 sevenths and 2 sevenths.",
-   "5 sevenths in all."
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
   ],
   "answer": "5/7"
  }

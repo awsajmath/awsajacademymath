@@ -307,5 +307,20 @@
    "2,346 + 5,879 = 8,225."
   ],
   "answer": "2,346 + 5,879 = 8,225."
+ },
+ "warm-2": {
+  "goal": "We find: 3 eighths + 4 eighths.",
+  "steps": [
+   "Shade 3 eighths and then 4 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 4 = 7: 3 eighths + 4 eighths = 7 eighths."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7 eighths"
  }
 }

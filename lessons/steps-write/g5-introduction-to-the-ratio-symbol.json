@@ -95,5 +95,20 @@
    "8 is 2 times as many."
   ],
   "answer": "8 is 2 times as many as 4."
+ },
+ "warm-1": {
+  "goal": "We find: 3/5 + 1/5.",
+  "steps": [
+   "Shade 3 fifths and then 1 fifth more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 3 + 1 = 4: 3/5 + 1/5 = 4/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5"
  }
 }

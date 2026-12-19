@@ -322,5 +322,35 @@
    "36 × 24 = 864."
   ],
   "answer": "36 × 24 = 864."
+ },
+ "warm-1": {
+  "goal": "We find: 3/8 + 4/8.",
+  "steps": [
+   "Shade 3 eighths and then 4 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 4 = 7: 3/8 + 4/8 = 7/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7/8"
+ },
+ "pre-2": {
+  "goal": "We find: 2/3 + 1/4.",
+  "steps": [
+   "Change to twelfths: 2/3 = 8/12 and 1/4 = 3/12.",
+   "Add the numerators. The denominator stays 12.",
+   "So 8/12 + 3/12 = 11/12."
+  ],
+  "why": "We can only add parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "12 is in both times tables.",
+   "Then add the numerators."
+  ],
+  "answer": "11/12"
  }
 }

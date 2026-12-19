@@ -323,5 +323,20 @@
    "The next term is 21."
   ],
   "answer": "The next term is 21."
+ },
+ "pre-1": {
+  "goal": "We find: 1/5 + 3/5.",
+  "steps": [
+   "Shade 1 fifth and then 3 fifths more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 1 + 3 = 4: 1/5 + 3/5 = 4/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5"
  }
 }

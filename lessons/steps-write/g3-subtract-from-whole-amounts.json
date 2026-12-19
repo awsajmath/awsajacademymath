@@ -33,15 +33,15 @@
  "pre-1": {
   "goal": "We find: 8 eighths − 2 eighths.",
   "steps": [
-   "Shade 8 eighths on a bar of 8 equal parts.",
-   "Cross out 2 of the 8 eighths: 6 eighths are left.",
-   "The parts are the same size: 8 − 2 = 6.",
-   "So 8/8 − 2/8 = 6/8. The denominator stays 8."
+   "Shade 8 eighths on a bar of 8 equal parts. Cross out 2 eighths.",
+   "The parts are the same size. Take away the numerators. The denominator stays 8.",
+   "So 8 − 2 = 6: 8/8 − 2/8 = 6/8."
   ],
-  "why": "The parts are the same size, so we take away parts and the denominator stays the same.",
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
   "say": [
-   "8 eighths take away 2 eighths",
-   "6 eighths are left"
+   "Eighths stay eighths.",
+   "I take away the numerators.",
+   "The denominator stays 8."
   ],
   "answer": "6/8"
  },
@@ -49,17 +49,16 @@
   "goal": "We find: 2 − 5/8.",
   "steps": [
    "Draw 2 bars for 2 wholes. Split each bar into 8 equal parts.",
-   "2 wholes = 16/8: 16 eighths.",
-   "Cross out 5 of the 16 eighths, from the end.",
-   "16 − 5 = 11. 11 eighths are left.",
-   "11/8 is 1 whole and 3 eighths.",
-   "So 2 − 5/8 = 1 3/8."
+   "Each whole is 8/8. Cross out 5/8, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 2 − 5/8 = 11/8 = 1 3/8."
   ],
-  "why": "We change the wholes into eighths, so all the parts are the same size.",
+  "why": "1 whole is 8 eighths. We can take eighths away from it.",
   "say": [
-   "2 wholes is 16 eighths",
-   "Cross out 5 eighths",
-   "11 eighths left"
+   "1 whole is 8 eighths.",
+   "Cross out 5 eighths.",
+   "Count what is left."
   ],
   "answer": "1 3/8",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -68,16 +67,15 @@
   "goal": "We find: 1 − 3/10.",
   "steps": [
    "Draw a bar for 1 whole. Split it into 10 equal parts.",
-   "1 whole = 10/10: 10 tenths.",
-   "Cross out 3 of the 10 tenths, from the end.",
-   "10 − 3 = 7. 7 tenths are left.",
-   "So 1 − 3/10 = 7/10."
+   "1 whole is 10/10. Shade all the parts.",
+   "Cross out 3/10, from the end.",
+   "So 10 − 3 = 7: 1 − 3/10 = 10/10 − 3/10 = 7/10."
   ],
-  "why": "We change the whole into tenths, so all the parts are the same size.",
+  "why": "1 whole is 10 tenths. We can take tenths away from it.",
   "say": [
-   "1 whole is 10 tenths",
-   "Cross out 3 tenths",
-   "7 tenths left"
+   "1 whole is 10 tenths.",
+   "Cross out 3 tenths.",
+   "Count what is left."
   ],
   "answer": "7/10"
  },
@@ -85,17 +83,16 @@
   "goal": "We find: 2 − 3/5.",
   "steps": [
    "Draw 2 bars for 2 wholes. Split each bar into 5 equal parts.",
-   "2 wholes = 10/5: 10 fifths.",
-   "Cross out 3 of the 10 fifths, from the end.",
-   "10 − 3 = 7. 7 fifths are left.",
-   "7/5 is 1 whole and 2 fifths.",
-   "So 2 − 3/5 = 1 2/5."
+   "Each whole is 5/5. Cross out 3/5, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 2 − 3/5 = 7/5 = 1 2/5."
   ],
-  "why": "We change the wholes into fifths, so all the parts are the same size.",
+  "why": "1 whole is 5 fifths. We can take fifths away from it.",
   "say": [
-   "2 wholes is 10 fifths",
-   "Cross out 3 fifths",
-   "7 fifths left"
+   "1 whole is 5 fifths.",
+   "Cross out 3 fifths.",
+   "Count what is left."
   ],
   "answer": "1 2/5"
  },
@@ -103,16 +100,15 @@
   "goal": "We find: 1 − 5/8.",
   "steps": [
    "Draw a bar for 1 whole. Split it into 8 equal parts.",
-   "1 whole = 8/8: 8 eighths.",
-   "Cross out 5 of the 8 eighths, from the end.",
-   "8 − 5 = 3. 3 eighths are left.",
-   "So 1 − 5/8 = 3/8."
+   "1 whole is 8/8. Shade all the parts.",
+   "Cross out 5/8, from the end.",
+   "So 8 − 5 = 3: 1 − 5/8 = 8/8 − 5/8 = 3/8."
   ],
-  "why": "We change the whole into eighths, so all the parts are the same size.",
+  "why": "1 whole is 8 eighths. We can take eighths away from it.",
   "say": [
-   "1 whole is 8 eighths",
-   "Cross out 5 eighths",
-   "3 eighths left"
+   "1 whole is 8 eighths.",
+   "Cross out 5 eighths.",
+   "Count what is left."
   ],
   "answer": "3/8"
  },
@@ -120,17 +116,16 @@
   "goal": "We find: 3 − 5/3.",
   "steps": [
    "Draw 3 bars for 3 wholes. Split each bar into 3 equal parts.",
-   "3 wholes = 9/3: 9 thirds.",
-   "Cross out 5 of the 9 thirds, from the end.",
-   "9 − 5 = 4. 4 thirds are left.",
-   "4/3 is 1 whole and 1 third.",
-   "So 3 − 5/3 = 1 1/3."
+   "Each whole is 3/3. Cross out 5/3, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 3 − 5/3 = 4/3 = 1 1/3."
   ],
-  "why": "We change the wholes into thirds, so all the parts are the same size.",
+  "why": "1 whole is 3 thirds. We can take thirds away from it.",
   "say": [
-   "3 wholes is 9 thirds",
-   "Cross out 5 thirds",
-   "4 thirds left"
+   "1 whole is 3 thirds.",
+   "Cross out 5 thirds.",
+   "Count what is left."
   ],
   "answer": "4/3 = 1 1/3"
  },
@@ -138,16 +133,15 @@
   "goal": "We find: 1 − 2/3.",
   "steps": [
    "Draw a bar for 1 whole. Split it into 3 equal parts.",
-   "1 whole = 3/3: 3 thirds.",
-   "Cross out 2 of the 3 thirds, from the end.",
-   "3 − 2 = 1. 1 third is left.",
-   "So 1 − 2/3 = 1/3."
+   "1 whole is 3/3. Shade all the parts.",
+   "Cross out 2/3, from the end.",
+   "So 3 − 2 = 1: 1 − 2/3 = 3/3 − 2/3 = 1/3."
   ],
-  "why": "We change the whole into thirds, so all the parts are the same size.",
+  "why": "1 whole is 3 thirds. We can take thirds away from it.",
   "say": [
-   "1 whole is 3 thirds",
-   "Cross out 2 thirds",
-   "1 third left"
+   "1 whole is 3 thirds.",
+   "Cross out 2 thirds.",
+   "Count what is left."
   ],
   "answer": "1/3"
  },
@@ -155,17 +149,16 @@
   "goal": "We find: 2 − 2/3.",
   "steps": [
    "Draw 2 bars for 2 wholes. Split each bar into 3 equal parts.",
-   "2 wholes = 6/3: 6 thirds.",
-   "Cross out 2 of the 6 thirds, from the end.",
-   "6 − 2 = 4. 4 thirds are left.",
-   "4/3 is 1 whole and 1 third.",
-   "So 2 − 2/3 = 1 1/3."
+   "Each whole is 3/3. Cross out 2/3, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 2 − 2/3 = 4/3 = 1 1/3."
   ],
-  "why": "We change the wholes into thirds, so all the parts are the same size.",
+  "why": "1 whole is 3 thirds. We can take thirds away from it.",
   "say": [
-   "2 wholes is 6 thirds",
-   "Cross out 2 thirds",
-   "4 thirds left"
+   "1 whole is 3 thirds.",
+   "Cross out 2 thirds.",
+   "Count what is left."
   ],
   "answer": "1 1/3"
  },
@@ -173,17 +166,16 @@
   "goal": "We find: 2 − 5/7.",
   "steps": [
    "Draw 2 bars for 2 wholes. Split each bar into 7 equal parts.",
-   "2 wholes = 14/7: 14 sevenths.",
-   "Cross out 5 of the 14 sevenths, from the end.",
-   "14 − 5 = 9. 9 sevenths are left.",
-   "9/7 is 1 whole and 2 sevenths.",
-   "So 2 − 5/7 = 1 2/7."
+   "Each whole is 7/7. Cross out 5/7, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 2 − 5/7 = 9/7 = 1 2/7."
   ],
-  "why": "We change the wholes into sevenths, so all the parts are the same size.",
+  "why": "1 whole is 7 sevenths. We can take sevenths away from it.",
   "say": [
-   "2 wholes is 14 sevenths",
-   "Cross out 5 sevenths",
-   "9 sevenths left"
+   "1 whole is 7 sevenths.",
+   "Cross out 5 sevenths.",
+   "Count what is left."
   ],
   "answer": "1 2/7"
  },
@@ -191,17 +183,16 @@
   "goal": "We find: 4 − 5/7.",
   "steps": [
    "Draw 4 bars for 4 wholes. Split each bar into 7 equal parts.",
-   "4 wholes = 28/7: 28 sevenths.",
-   "Cross out 5 of the 28 sevenths, from the end.",
-   "28 − 5 = 23. 23 sevenths are left.",
-   "23/7 is 3 wholes and 2 sevenths.",
-   "So 4 − 5/7 = 3 2/7."
+   "Each whole is 7/7. Cross out 5/7, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 4 − 5/7 = 23/7 = 3 2/7."
   ],
-  "why": "We change the wholes into sevenths, so all the parts are the same size.",
+  "why": "1 whole is 7 sevenths. We can take sevenths away from it.",
   "say": [
-   "4 wholes is 28 sevenths",
-   "Cross out 5 sevenths",
-   "23 sevenths left"
+   "1 whole is 7 sevenths.",
+   "Cross out 5 sevenths.",
+   "Count what is left."
   ],
   "answer": "3 2/7"
  },
@@ -209,17 +200,16 @@
   "goal": "We find: 3 − 8/5.",
   "steps": [
    "Draw 3 bars for 3 wholes. Split each bar into 5 equal parts.",
-   "3 wholes = 15/5: 15 fifths.",
-   "Cross out 8 of the 15 fifths, from the end.",
-   "15 − 8 = 7. 7 fifths are left.",
-   "7/5 is 1 whole and 2 fifths.",
-   "So 3 − 8/5 = 1 2/5."
+   "Each whole is 5/5. Cross out 8/5, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 3 − 8/5 = 7/5 = 1 2/5."
   ],
-  "why": "We change the wholes into fifths, so all the parts are the same size.",
+  "why": "1 whole is 5 fifths. We can take fifths away from it.",
   "say": [
-   "3 wholes is 15 fifths",
-   "Cross out 8 fifths",
-   "7 fifths left"
+   "1 whole is 5 fifths.",
+   "Cross out 8 fifths.",
+   "Count what is left."
   ],
   "answer": "7/5 = 1 2/5"
  },
@@ -239,5 +229,38 @@
    "81 − 46 = 35."
   ],
   "answer": "81 − 46 = 35."
+ },
+ "ido-2": {
+  "goal": "We find: 2 − 10/8.",
+  "steps": [
+   "Draw 2 bars for 2 wholes. Split each bar into 8 equal parts.",
+   "Each whole is 8/8. Shade all the parts.",
+   "Cross out 10/8, from the end.",
+   "So 16 − 10 = 6: 2 − 10/8 = 16/8 − 10/8 = 6/8."
+  ],
+  "why": "1 whole is 8 eighths. We can take eighths away from it.",
+  "say": [
+   "1 whole is 8 eighths.",
+   "Cross out 10 eighths.",
+   "Count what is left."
+  ],
+  "answer": "6/8"
+ },
+ "youdo-5": {
+  "goal": "We find: the pies Aisha has left.",
+  "steps": [
+   "Draw 4 bars for 4 wholes. Split each bar into 8 equal parts.",
+   "Each whole is 8/8. Cross out 5/8, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 4 − 5/8 = 3 3/8. Aisha has 3 3/8 pies left."
+  ],
+  "why": "1 whole is 8 eighths. We can take eighths away from it.",
+  "say": [
+   "1 whole is 8 eighths.",
+   "Cross out 5 eighths.",
+   "Count what is left."
+  ],
+  "answer": "3 3/8 pies"
  }
 }

@@ -122,5 +122,20 @@
    "The blue rope is 24 m."
   ],
   "answer": "3 × 8 = 24. The blue rope is 24 m."
+ },
+ "warm-1": {
+  "goal": "We find: 3/8 + 2/8.",
+  "steps": [
+   "Shade 3 eighths and then 2 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 2 = 5: 3/8 + 2/8 = 5/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "5/8"
  }
 }

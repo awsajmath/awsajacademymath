@@ -60,5 +60,35 @@
    "402 − 156 = 246."
   ],
   "answer": "402 − 156 = 246."
+ },
+ "pre-0": {
+  "goal": "We find: 3/8 + 2/8.",
+  "steps": [
+   "Shade 3 eighths and then 2 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 2 = 5: 3/8 + 2/8 = 5/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "5/8"
+ },
+ "pre-2": {
+  "goal": "We find: 7/8 − 3/8.",
+  "steps": [
+   "Shade 7 eighths on a bar of 8 equal parts. Cross out 3 eighths.",
+   "The parts are the same size. Take away the numerators. The denominator stays 8.",
+   "So 7 − 3 = 4: 7/8 − 3/8 = 4/8."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I take away the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "4/8"
  }
 }

@@ -100,16 +100,15 @@
  "warm-3": {
   "goal": "We find: 3 eighths + 4 eighths.",
   "steps": [
-   "Shade 3 eighths on a bar of 8 equal parts.",
-   "Shade 4 eighths more.",
-   "The parts are the same size: add the numerators. 3 + 4 = 7.",
-   "So 3/8 + 4/8 = 7/8. The denominator stays 8."
+   "Shade 3 eighths and then 4 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 4 = 7: 3 eighths + 4 eighths = 7 eighths."
   ],
-  "why": "The parts are the same size, so we count them and the denominator stays the same.",
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
   "say": [
-   "3 eighths plus 4 eighths",
-   "Add the numerators",
-   "The denominator stays 8"
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
   ],
   "answer": "7 eighths (7/8)"
  },
