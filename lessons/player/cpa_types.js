@@ -13345,17 +13345,21 @@
   /* ---------------------------------------------------------------- column-subtract: column subtraction with an exchange, 3 or more digits (G3-G5)
      A bare subtraction a − b (a from 100 to 999,999, b 10 or more) where at least one column needs an exchange: "Subtract
      435 − 268.", "Work out 829 − 145.", "Find 30,723 − 4,516. There is a 0. Exchange across it.", "Solve in columns. 837 − 659 =",
-     Warm-up and Check items ("Subtract534 − 245 =", "700 − 348 = (column method)", "180 − 139 ="), and the cards that give the
+     Warm-up and Check items ("Subtract534 − 245 =", "700 − 348 = (column method)") whose card teaches the column method (a
+     card that counts on, takes away a place at a time or uses hundreds facts keeps its own method), the cards that give the
      numbers in their own column chart ("Complete the column subtraction.", "Subtract. Use the columns."). Kinds: one-exchange,
      more-exchanges, across-zero (an exchange that has to go past a 0). G2 and 2-digit numbers are left for
      subtract-2-digit-exchange. Left out: no exchange, decimals, claims (says, True or False, Yes or No), Circle/Which, Explain,
      missing digits, compare, estimate, the inverse and checks, quick ways (count on, round and adjust, subtract 1 from both)
      in the mental strategy lessons, stories, units, money and any other words.
-     Make it: place value counters: make the first number only; a column at a time from the ones, change 1 counter from the
-     next column for 10 when there are not enough, then take away. See it: the column method in a place value chart, each
-     exchange marked (the top digit crossed out, the new number written above it); the answer row stays empty (a ? in the
-     last step). */
-  const CS_TAG = /^(Subtract|Subtraction|Subtract \d-digit numbers|Subtraction \(\d-digit\)|Column subtraction|Add and subtract|Subtraction facts)$/;
+     Make it: place value counters (csPv, one chart size for all steps): make the first number only; from the ones, each
+     exchange its own step (the counter given faded and crossed, the 10 new ones ringed gold, "There are no tens to take away
+     9." when the column is empty), then the take-away of that column; the columns with no exchange joined in one take-away
+     step; last "Count the counters that are left" (at most 8 steps). See it: one step per exchange (a chain past zeros: the
+     first two on their own, the rest together), in the column method in a place value chart (the top digit crossed out, the
+     new number written above it); the answer row stays empty (a ? in the last step); from 4 digits the last step names only
+     the columns with new numbers. Quick: one step that names the first two exchanges. */
+  const CS_TAG = /^(Subtract|Subtraction|Subtract \d-digit numbers|Subtraction \(\d-digit\)|Column subtraction|Add and subtract)$/;
   // the card's pictures, each (nested) svg on its own: its texts are the ones whose nearest svg it is
   const csSvgs = el => [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')));
   // the card's own column sum: place headers, 2 rows of digits and a − sign (a "=" and empty texts allowed); returns [a, b] or null
@@ -13377,18 +13381,52 @@
     }
     return got.length === 1 ? got[0] : null;
   }
-  // the card's pictures hold only this sum: a column layout with the digits of a and b (and a − sign), or place value
-  // counters under place headings; anything else (other numbers, words) and the card is left out
+  // the card's pictures hold only this sum: a column layout with the digits of a and b (and a − sign), the sum written in a
+  // row ("7,114", "−", "2,009"), or place value counters under place headings; anything else (other numbers, words) and the
+  // card is left out
   function csPics(el, a, b) {
     if (!el || !el.querySelectorAll) return true;
     const WD = /^(HTh|TTh|Th|H|T|O|Hundred thousands|Ten thousands|Thousands|Hundreds|Tens|Ones|1|10|100|1,000|10,000|100,000)$/, want = (String(a) + String(b)).split('').sort().join('');
     for (const S of csSvgs(el)) {
       const T = [...S.querySelectorAll('text')].filter(x => x.closest('svg') === S).map(x => x.textContent.trim()).filter(x => x && x !== '=');
-      if (T.includes('−')) { if (T.some(x => x !== '−' && !/^\d$/.test(x) && !/^(HTh|TTh|Th|H|T|O)$/.test(x))) return false;
+      if (T.includes('−')) { const nums = T.filter(x => x !== '−');
+        if (nums.length === 2 && nums[0].replace(/,/g, '') === String(a) && nums[1].replace(/,/g, '') === String(b)) continue;
+        if (T.some(x => x !== '−' && !/^\d$/.test(x) && !/^(HTh|TTh|Th|H|T|O)$/.test(x))) return false;
         if (T.filter(x => /^\d$/.test(x)).sort().join('') !== want) return false; }
       else if (T.some(x => !WD.test(x))) return false;
     }
     return true;
+  }
+  // place value counters for column subtraction (counters only; pvPic's look). cnt[k] counters in column k, in blocks of 10
+  // (2 wide): a column with more than 10 has its old counters in the first block and the 10 new ones in a full block after.
+  // o.add {k, m}: the last m are new (gold ring, "10 more"); o.gone [{k, m}]: the last m crossed out ("take m"), so they sit
+  // together at the bottom of one block; o.gave [k]: one more counter in column k, faded and crossed ("1 exchanged");
+  // o.fix {nb: [blocks per column], rows}: one chart size for every step of a problem
+  function csPv(cnt, o) {
+    o = o || {}; const n = cnt.length, gave = o.gave || [], gone = o.gone || [], fx = o.fix || {}, BR = '#6E4300';
+    const show = cnt.map((c, k) => c + (gave.includes(k) ? 1 : 0)), cw0 = n >= 5 ? 50 : n === 4 ? 44 : 38, bw = 2 * cw0;
+    const nb = k => Math.max((fx.nb || [])[k] || 1, show[k] > 10 ? 2 : 1), CW = k => Math.max(112, nb(k) * (bw + 14) + 18);
+    const rows = Math.max(fx.rows || 1, ...show.map(c => Math.ceil(Math.min(c, 10) / 2))), top = 46, inner = rows * cw0 + 22 + 30, H = top + inner + 8;
+    const xs = []; let x = 10; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); } const W = x + 10;
+    let s = defs;
+    for (let k = n - 1; k >= 0; k--) {
+      const x0 = xs[k], w = CW(k), c = show[k], used = c > 10 ? 2 : 1, gx = x0 + (w - (used * bw + (used - 1) * 14)) / 2, gn = gone.find(z => z.k === k);
+      s += `<rect x="${x0}" y="${top}" width="${w}" height="${inner}" fill="#fff" stroke="${INK}" stroke-width="2"/>` +
+        `<rect x="${x0}" y="${top - 38}" width="${w}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
+      for (let i = 0; i < c; i++) {
+        const b = c > 10 && i >= c - 10 ? 1 : 0, j = c > 10 ? (b ? i - (c - 10) : i) : i, cx = gx + b * (bw + 14) + (j % 2) * cw0, cy = top + 12 + Math.floor(j / 2) * cw0;
+        const isNew = o.add && o.add.k === k && i >= c - o.add.m, out = gn && i >= c - gn.m, gv = gave.includes(k) && i === c - 1;
+        const r = cw0 / 2 - 3, lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : 11, ccx = cx + cw0 / 2, ccy = cy + cw0 / 2;
+        if (out) s += `<circle cx="${ccx}" cy="${ccy}" r="${r}" fill="#fff" stroke="${MUTE}" stroke-width="1.6" stroke-dasharray="4 3"/>` +
+          `<path d="M${cx + 4} ${cy + 4}L${cx + cw0 - 4} ${cy + cw0 - 4}M${cx + cw0 - 4} ${cy + 4}L${cx + 4} ${cy + cw0 - 4}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`;
+        else if (gv) s += `<circle cx="${ccx}" cy="${ccy}" r="${r}" fill="${PCOL[k]}" fill-opacity="0.3" stroke="${BR}" stroke-width="2"/>` +
+          `<path d="M${cx + 4} ${cy + 4}L${cx + cw0 - 4} ${cy + cw0 - 4}M${cx + cw0 - 4} ${cy + 4}L${cx + 4} ${cy + cw0 - 4}" stroke="${BR}" stroke-width="4" stroke-linecap="round"/>`;
+        else s += `<circle cx="${ccx}" cy="${ccy}" r="${r}" fill="${PCOL[k]}" stroke="${isNew ? GOLD : INK}" stroke-width="${isNew ? 4 : 1.6}"/>` + txt(ccx, ccy + 1, lab, { size: fs, fill: '#fff' });
+      }
+      const cap = o.add && o.add.k === k ? `${o.add.m} more` : gn ? `take ${gn.m}` : gave.includes(k) ? '1 exchanged' : '';
+      if (cap) s += txt(x0 + w / 2, top + inner - 14, cap, { size: cap === '1 exchanged' ? 15 : 18, fill: BR });
+    }
+    return svg(W, H, s);
   }
   // the column method in a place value chart: a (red) over b (blue), the exchanges marked (o.mk: place -> the new numbers in
   // turn; the top digit and all but the last new number crossed out), a line and an empty answer row; o.hi: columns in gold;
@@ -13419,10 +13457,13 @@
     if (tag && !CS_TAG.test(tag)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    w = w.replace(/^(Subtract \d-digit numbers|Subtraction \(\d-digit\)|Column subtraction|Add and subtract|Subtraction facts|Subtraction|Subtract)(?=\d)/, '');   // the Warm-up tag, run into the sum
+    w = w.replace(/^(Subtract \d-digit numbers|Subtraction \(\d-digit\)|Column subtraction|Add and subtract|Subtraction|Subtract)(?=\d)/, '');   // the Warm-up tag, run into the sum
     if (/\d\.\d|[+×÷<>□]/.test(w)) return null;
     // the quick-way lessons: only the Warm-up and Check items, or a card that asks for the column method
     if (!quick && /efficient|checking|inverse|mental|estimat|compare-calc|reason-from|missing-num|round-to-check/.test(L) && !/column/i.test(w)) return null;
+    // a Warm-up or Check whose card works it another way (count on, take away a place at a time, hundreds facts) keeps its method
+    const tp = (ctx.card || {}).tp || '';
+    if (quick && !/column/i.test(w) && (!/exchang|column|across (the )?zeros?/i.test(tp) || /count(ing)? (on|up)/i.test(tp))) return null;
     const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)', pn = s => +s.replace(/,/g, ''), ex = [];
     w = w.replace(new RegExp(`(^|[^\\d,.])${N} ?− ?${N}(?![\\d,]*\\d|\\.\\d)`, 'g'), (m, p, x, y) => { ex.push({ a: pn(x), b: pn(y) }); return p + ' E '; });
     const OK = ['Exchange when the top digit is too small.', 'There is a 0. Exchange across it.', 'Exchange across the 0.', 'Complete the column subtraction.', 'Use place value counters.',
@@ -13437,60 +13478,87 @@
     if (!e || !csPics(ctx.el, e.a, e.b)) return null;
     if (e.a < 100 || e.a > 999999 || e.b < 10 || e.b >= e.a) return null;
     const n = ndig(e.a), da = dgt(e.a, n), db = dgt(e.b, n), lb = ndig(e.b);
-    // the exchanges, a column at a time from the ones: work[k] = {top (before), m, chain: [places that gave 1, from the top down], after}
+    // the exchanges, a column at a time from the ones: work[k] = {top (before), m, chain: [places that gave 1, from the top down], pre, after}
     const d = da.slice(), work = [];
-    for (let k = 0; k < n; k++) { const top = d[k], chain = [];
+    for (let k = 0; k < n; k++) { const top = d[k], chain = [], pre = d.slice();
       if (d[k] < db[k]) { let j = k + 1; while (j < n && !d[j]) j++; if (j >= n) return null;
         for (let i = j; i > k; i--) { chain.push(i); d[i] -= 1; d[i - 1] += 10; } }
-      work.push({ k, top, m: db[k], chain, after: d.slice() }); }
+      work.push({ k, top, m: db[k], chain, pre, after: d.slice() }); }
     const exs = work.filter(c => c.chain.length);
     if (!exs.length) return null;
     const kind = exs.some(c => c.chain.length > 1) ? 'across-zero' : exs.length === 1 ? 'one-exchange' : 'more-exchanges';
     const A = fmt(e.a), B = fmt(e.b), cap = x => x.charAt(0).toUpperCase() + x.slice(1), andL = cmdList;
     const orL = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} or ${a[a.length - 1]}` : a[0];
     const pw = (k, m) => `${m} ${m === 1 ? PL1[k] : PLC[k]}`;
-    // the marks in the chart after column k is done
-    const marks = upTo => { const mk = {}, d2 = da.slice();
-      work.filter(c => c.k <= upTo).forEach(c => c.chain.forEach(i => { d2[i] -= 1; d2[i - 1] += 10; (mk[i] = mk[i] || []).push(d2[i]); (mk[i - 1] = mk[i - 1] || []).push(d2[i - 1]); }));
+    // the marks in the chart after column upTo is done (only its first upZ exchanges when upZ is given)
+    const marks = (upTo, upZ) => { const mk = {}, d2 = da.slice();
+      work.filter(c => c.k <= upTo).forEach(c => c.chain.forEach((i, z) => { if (c.k === upTo && upZ != null && z >= upZ) return;
+        d2[i] -= 1; d2[i - 1] += 10; (mk[i] = mk[i] || []).push(d2[i]); (mk[i - 1] = mk[i - 1] || []).push(d2[i - 1]); }));
       return mk; };
     const allMk = marks(n - 1);
     // what happens in an exchange column, in words
     const exW = c => { const k = c.k, j = c.chain[0], none = []; for (let z = k + 1; z < j; z++) none.push(PLC[z]);
       return { none, links: c.chain.map(i => `exchange 1 ${PL1[i]} for 10 ${PLC[i - 1]}`) }; };
-    // Make it
+    // Make it: make the first number; then from the ones: each exchange its own step (the given counter crossed, the 10 new
+    // ones ringed) and the take-away of that column; the columns with no exchange joined in one take-away step; then count
     const partsOf = () => { const w2 = []; for (let k = n - 1; k >= 0; k--) if (da[k]) w2.push(pw(k, da[k])); return andL(w2); };
-    const make = [{ text: `Make ${A} with place value counters: ${partsOf()}. Do not make ${B}.`, pic: () => pvPic(da.slice()) }];
-    const busy = work.filter(c => c.m > 0 || c.chain.length), detail = [];
-    let shownEx = false;
-    busy.forEach((c, i) => { if (busy.length <= 3 || i < 2 || !shownEx) { detail.push(c); if (c.chain.length) shownEx = true; } });
-    const cnt = da.slice();
-    detail.forEach((c, i) => {
-      const k = c.k, first = !i ? `Take away ${B}. Start with the ${PLC[k]}. ` : '';
-      if (c.chain.length) { const x = exW(c);
-        c.chain.forEach((g, z) => { cnt[g] -= 1; cnt[g - 1] += 10; const cc = cnt.slice();
-          const pre = !z ? `${first}${c.top ? `There are not enough ${PLC[k]} to take away ${c.m}.` : `There are no ${PLC[k]}.`}${x.none.length ? ` There are no ${orL(x.none)} either.` : ''} ` : 'Then ';
-          make.push({ text: `${pre}${z ? 'e' : 'E'}xchange 1 ${PL1[g]} for 10 ${PLC[g - 1]}.`, pic: () => pvPic(cc, { gave: [g] }) }); });
-        const cc = cnt.slice(); make.push({ text: `Take away ${pw(k, c.m)}.`, pic: () => pvPic(cc, { gone: { k, m: c.m } }) }); }
-      else { const cc = cnt.slice(); make.push({ text: `${first}Take away ${pw(k, c.m)}.`, pic: () => pvPic(cc, { gone: { k, m: c.m } }) }); }
-      cnt[k] -= c.m; });
-    const rest = busy.filter(c => !detail.includes(c));
-    if (rest.length) make.push({ text: `Do the ${andL(rest.map(c => PLC[c.k]))} the same way.${rest.some(c => c.chain.length) ? ' Exchange first when there are not enough.' : ''}` });
-    // See it
-    const exSay = c => { const k = c.k, x = exW(c), af = c.after, ks = [...c.chain, k];
-      const lead = `${cap(PLC[k])}: ${c.top} is less than ${c.m}${x.none.length ? `, and there are no ${orL(x.none)}` : ''}.`;
-      const did = x.links.length > 1 ? `${cap(x.links[0])}. Then ${x.links.slice(1).join('. Then ')}.` : `${cap(x.links[0])}.`;
-      return `${lead} ${did} Cross out and write the new numbers: ${andL(ks.map(i => `${PLC[i]} ${af[i]}`))}.`; };
+    const fix = { nb: [], rows: 1 }, shown = [];
+    const P = (cc, o) => { o = Object.assign({ fix }, o || {}); shown.push(cc.map((v, k) => v + ((o.gave || []).includes(k) ? 1 : 0))); return () => csPv(cc, o); };
+    const ops = [{ t: 'make', text: `Make ${A} with place value counters: ${partsOf()}. We take away ${B}, so do not make it.`, cc: da.slice() }];
+    const cnt = da.slice(); let plain = null;
+    const flush = () => { if (plain) ops.push(plain); plain = null; };
+    work.forEach(c => { const k = c.k;
+      if (!c.chain.length) { if (!c.m) return; if (!plain) plain = { t: 'take', cols: [], cc: cnt.slice() }; plain.cols.push({ k, m: c.m }); cnt[k] -= c.m; return; }
+      flush(); const x = exW(c);
+      c.chain.forEach((g, z) => { cnt[g] -= 1; cnt[g - 1] += 10;
+        const text = !z ? `${c.top ? `There are not enough ${PLC[k]} to take away ${c.m}.` : `There are no ${PLC[k]} to take away ${c.m}.`}${x.none.length ? ` There are no ${orL(x.none)} either.` : ''} Exchange 1 ${PL1[g]} for 10 ${PLC[g - 1]}.` : `Then exchange 1 ${PL1[g]} for 10 ${PLC[g - 1]}.`;
+        ops.push({ t: 'ex', text, cc: cnt.slice(), g }); });
+      ops.push({ t: 'take', cols: [{ k, m: c.m }], cc: cnt.slice(), exCol: true }); cnt[k] -= c.m; });
+    flush();
+    // at most 8 steps: join the take-away of an exchange column into the plain take-away after it, then fold the count in
+    for (let i = ops.length - 2; i >= 1 && ops.length + 1 > 8; i--) { const p = ops[i], q = ops[i + 1];
+      if (p.t === 'take' && p.exCol && q.t === 'take' && !q.exCol) { p.cols = p.cols.concat(q.cols); p.exCol = false; ops.splice(i + 1, 1); } }
+    const fold = ops.length + 1 > 8;
+    let firstDone = false;
+    const make = ops.map((p, i) => { const start = p.t !== 'make' && !firstDone ? (firstDone = true, `Start with the ${PLC[p.t === 'take' ? p.cols[0].k : work.find(c => c.chain.includes(p.g)).k]}. `) : '';
+      const end = fold && i === ops.length - 1 ? ' Count what is left in each column.' : '';
+      if (p.t === 'make') return { text: p.text, pic: P(p.cc) };
+      if (p.t === 'ex') return { text: start + p.text, pic: P(p.cc, { gave: [p.g], add: { k: p.g - 1, m: 10 } }) };
+      return { text: `${start}Take away ${andL(p.cols.map(z => pw(z.k, z.m)))}.${end}`, pic: P(p.cc, { gone: p.cols }) }; });
+    if (!fold) make.push({ text: 'Count the counters that are left in each column.', pic: P(cnt.slice()) });
+    fix.nb = da.map((_, k) => Math.max(...shown.map(s => s[k] > 10 ? 2 : 1)));
+    fix.rows = Math.max(...shown.map(s => Math.max(...s.map(v => Math.ceil(Math.min(v, 10) / 2)))));
+    // See it: the column chart; one step per exchange (a chain past zeros: the first two exchanges on their own, the rest together)
+    const lead = c => { const k = c.k, x = exW(c);
+      return `${cap(PLC[k])}: ${c.top ? `${c.top} is less than ${c.m}` : `there are no ${PLC[k]} to take away ${c.m}`}${x.none.length ? `, and there are no ${orL(x.none)}` : ''}.`; };
+    const colSteps = c => { const k = c.k, x = exW(c), dd = c.pre.slice(), out = [];
+      const grpL = c.chain.length <= 2 ? c.chain.map((g, z) => [z]) : [[0], [1], c.chain.slice(2).map((g, z) => z + 2)];
+      grpL.forEach((zs, gi) => { const ks = [];
+        zs.forEach(z => { const g = c.chain[z]; dd[g] -= 1; dd[g - 1] += 10; [g, g - 1].forEach(q => { if (!ks.includes(q)) ks.push(q); }); });
+        const vals = ks.map(q => `${PLC[q]} ${dd[q]}`), ls = zs.map(z => x.links[z]);
+        const say = !gi ? `${lead(c)} ${cap(ls[0])}.` : ls.length === 1 ? `Now ${ls[0]}.` : `Then do the same: ${ls.join(', then ')}.`;
+        const upZ = zs[zs.length - 1] + 1;
+        out.push({ text: `${say} Cross out and write the new numbers: ${andL(vals)}.`, pic: () => csChart(e.a, e.b, n, { mk: marks(k, upZ), hi: ks }) }); });
+      return out; };
     const see = [{ text: `Write ${A} over ${B} in a place value chart. Line up the ones. Start with the ones.`, pic: () => csChart(e.a, e.b, n, {}) }];
-    const grp = exs.length <= 3 ? exs.map(c => [c]) : [[exs[0]], [exs[1]], exs.slice(2)];
-    grp.forEach(g => { const last = g[g.length - 1], hi = [...new Set(g.flatMap(c => [c.k, ...c.chain]))];
-      see.push({ text: g.map(exSay).join(' '), pic: () => csChart(e.a, e.b, n, { mk: marks(last.k), hi }) }); });
-    const fin = work.map(c => { const v = c.after[c.k];
+    let mid = exs.map(colSteps);
+    if (1 + mid.flat().length + 1 > 8 && exs.length > 2) {   // too long: the exchanges after the second column in one step
+      const rest = exs.slice(2), last = rest[rest.length - 1], ks = [...new Set(rest.flatMap(c => [...c.chain, c.k]))].sort((p, q) => q - p);
+      mid = mid.slice(0, 2).concat([[{ text: `Do the same in the ${andL(rest.map(c => PLC[c.k]))}: exchange when the top number is too small. Cross out and write the new numbers: ${andL(ks.map(q => `${PLC[q]} ${last.after[q]}`))}.`,
+        pic: () => csChart(e.a, e.b, n, { mk: marks(last.k), hi: ks }) }]]); }
+    mid.flat().forEach(s => see.push(s));
+    let fin;
+    if (n <= 3) fin = `So take away in each column: ${andL(work.map(c => { const v = c.after[c.k];
       if (c.k >= lb) return c.k === n - 1 && !v ? `${PLC[c.k]}: none left` : `${PLC[c.k]}: nothing to take away`;
-      return `${PLC[c.k]} ${v} − ${c.m}`; });
-    see.push({ text: `So take away in each column: ${andL(fin)}. Write the answer in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) });
-    if (quick) { const c0 = exs[0], x = exW(c0);
-      const s0 = `In the ${PLC[c0.k]}, ${c0.top} is less than ${c0.m}${x.none.length ? ` and there are no ${orL(x.none)}` : ''}, so ${x.links.join(', then ')}.`;
-      return { type: 'column-subtract', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) }] };
+      return `${PLC[c.k]} ${v} − ${c.m}`; }))}. Write the answer in each column.`;
+    else { const chg = work.filter(c => c.k < lb && c.after[c.k] !== da[c.k]).map(c => `${PLC[c.k]} ${c.after[c.k]} − ${c.m}`);
+      const under = work.filter(c => c.k >= lb && !(c.k === n - 1 && !c.after[c.k])).map(c => PLC[c.k]), gone0 = work.find(c => c.k >= lb && c.k === n - 1 && !c.after[c.k]);
+      fin = `So take away in each column, from the ones. Use the new numbers: ${andL(chg)}.${under.length ? ` Nothing is under the ${andL(under)}: write the top number${under.length > 1 ? 's' : ''} there.` : ''}${gone0 ? ` No ${PLC[gone0.k]} are left.` : ''} Write the answer in each column.`; }
+    see.push({ text: fin, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) });
+    if (quick) { const qs = c => { const k = c.k, x = exW(c);
+        return `${cap(PLC[k])}: ${c.top ? `${c.top} is less than ${c.m}.` : `there are no ${PLC[k]} to take away ${c.m}.`}${x.none.length ? ` There are no ${orL(x.none)}${c.top ? '' : ' either'}.` : ''} ${cap(x.links.join(', then '))}.`; };
+      const more = exs.slice(2);
+      return { type: 'column-subtract', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. ${exs.slice(0, 2).map(qs).join(' ')}${more.length ? ` Do the same in the ${andL(more.map(c => PLC[c.k]))}.` : ''} Take away in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) }] };
     }
     return { type: 'column-subtract', kind, make, see };
   } });
