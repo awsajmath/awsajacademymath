@@ -8077,10 +8077,6 @@
     return null;
   } });
 
-  /* ==== TYPES 1-10 of the 19 Dec phase (Tim's main project): new T.push blocks go ABOVE this line ==== */
-
-  /* ==== TYPES 11-20 of the 19 Dec phase (Tim's other account): new T.push blocks go ABOVE this line ==== */
-
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
   /* ---------------------------------------------------------------- L6 branch helpers (from the branch's compare-multi-digit; names that main also uses end in _L6) */
@@ -11011,689 +11007,1552 @@
     return null;
   } });
 
-  /* ---------------------------------------------------------------- compare-small: compare and order numbers to 20 (K-G5)
-     Kinds: sign ("Count. Write <, > or =. 4 7", "Write < or >: 7 ○ 4", "15 12. Write <, > or =.", "Compare apple and orange.
-     Circle. 12 ○ 8 > < =", "5 is greater than 2. Write the sign. 5 2"; more pairs in a row: the first is modeled), words
-     ("Circle the words that fit. 4 is greater than less than 5.", "13 6: greater than, less than or equal to?"), pick ("Which
-     is bigger? Circle. 6 9", "Circle the greater number: 14, 19.", "Circle the greatest number. 12 7 15"), story ("Ali has 5
-     cubes. Sara has 7 cubes. Circle the word. Ali has ... fewer more") and order ("Write in order, smallest first: 16, 18, 17.").
-     Whole numbers 0 to 20 only, given in the text; number words, tens and ones, sums, claims (says, True or False), drawing,
-     "make it true" blanks and numbers only in a picture are left out.
-     Make it: a cube tower for each number, stood side by side. See it: a row of dots for each number, lined up at the left;
-     for 2 numbers a line from each dot to its partner, the dots with no partner ringed. The last step asks; no step names
-     which number is greater. */
-  const CS_COL = [RED, BLUE, '#2E7D32', '#6A1B9A'];
-  const csX = (j, x0) => x0 + j * 26 + Math.floor(j / 5) * 10;   // dot j in a row, a gap after each 5
-  // rows of dots, one per number, lined up at the left; o.match: lines between the 2 rows' partners; o.ring: ring the dots with no partner
-  function csRows(ns, o) {
-    o = o || {}; const LW = 76, x0 = LW + 22, RH = o.match ? 92 : 64, mx = Math.max(...ns, 1);
-    const W = csX(mx - 1, x0) + 34, H = 20 + ns.length * RH - (o.match ? 28 : 0) + 10; let s = '';
-    const yOf = i => 40 + i * RH;
-    if (o.match && ns.length === 2) { const m = Math.min(ns[0], ns[1]);
-      for (let j = 0; j < m; j++) s += `<line x1="${csX(j, x0)}" x2="${csX(j, x0)}" y1="${yOf(0) + 12}" y2="${yOf(1) - 12}" stroke="${MUTE}" stroke-width="2.4"/>`; }
-    ns.forEach((n, i) => { const y = yOf(i), col = CS_COL[i % CS_COL.length];
-      s += box(LW / 2 + 4, y, n, col, 26);
-      for (let j = 0; j < n; j++) s += `<circle cx="${csX(j, x0)}" cy="${y}" r="10" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`; });
-    if (o.ring && ns.length === 2 && ns[0] !== ns[1]) { const big = ns[0] > ns[1] ? 0 : 1, a = Math.min(...ns), b = Math.max(...ns), y = yOf(big);
-      s += `<rect x="${csX(a, x0) - 14}" y="${y - 17}" width="${csX(b - 1, x0) - csX(a, x0) + 28}" height="34" rx="17" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
-    return svg(W, H, s);
+  /* ---------------------------------------------------------------- compare-small: compare and order numbers to 20 (more, fewer, same, <, >), K-G5
+     Make it follows the card: cube towers side by side (default), rows of cubes lined up from the left (the card says row), or
+     ten frames (the card says ten frame; a full frame is 1 ten). See it: two rows of dots lined up, a line from each dot to a
+     partner, the dots with no partner ringed in gold; or a number line when the card uses a line or a track ("further along").
+     Kinds: sym (<, > or =), words (circle the words), gtl (greater than or less than?), pick (circle the greater number),
+     order (3 or 4 numbers), story (Noor has 6. Rami has 4. Circle the word.), groups (towers, rows or boxes on the card's own
+     picture, counted from the picture), tf (“7 > 4.” True or False). The answer key is never read; the last step says the task. */
+  const CS_W = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20 };
+  const CS_N = '(\\d{1,2}|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)';
+  const CS_NX = CS_N.replace('(', '(?:');
+  const CS_COL = [RED, BLUE, '#2E7D32', GOLD];
+  const CS_TINT = { [RED]: '#FDECEC', [BLUE]: '#E8F0FB', '#2E7D32': '#E7F4E8', [GOLD]: '#FFF6DA' };
+  function csTok(s) {   // a number to 20 as {v, s}: "7", "seven", "Twenty"
+    s = String(s).trim(); const w = s.toLowerCase();
+    if (/^\d{1,2}$/.test(s)) { const v = +s; return v <= 20 && !(s.length > 1 && s[0] === '0') ? { v, s, word: false } : null; }
+    return CS_W[w] != null ? { v: CS_W[w], s: w, word: true } : null;
   }
-  // cube towers side by side on one base, a number box under each (and a name under that)
-  function csTowers(ns, names) {
-    const mx = Math.max(...ns, 1), c = mx > 10 ? 15 : 24, gap = 4, TW = Math.max(70, names ? Math.max(...names.map(x => x.length * 13 + 16)) : 70);
-    const top = 14, hT = mx * c + Math.floor((mx - 1) / 5) * gap, base = top + hT, H = base + (names ? 104 : 70), W = 30 + ns.length * (TW + 20); let s = '';
-    s += `<line x1="16" x2="${W - 16}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
-    ns.forEach((n, i) => { const cx = 30 + i * (TW + 20) + TW / 2, col = CS_COL[i % CS_COL.length];
-      for (let j = 0; j < n; j++) { const y = base - (j + 1) * c - Math.floor(j / 5) * gap; s += `<rect x="${cx - c / 2 - 6}" y="${y}" width="${c + 12}" height="${c}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; }
-      s += box(cx, base + 34, n, col, 24);
-      if (names) s += txt(cx, base + 82, names[i], { size: 20 }); });
-    return svg(W, H, s);
+  const csList = a => a.length <= 1 ? a.join('') : a.length === 2 ? `${a[0]} and ${a[1]}` : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
+  const csPl = (n, w, ws) => `${n} ${n === 1 ? w : (ws || w + 's')}`;
+  // cube towers standing on one floor. o.match: dashed match lines at the shorter towers' tops and the extra cubes ringed;
+  // o.nums: number boxes under the towers; o.labs: names or letters under them; o.ten: cubes past 10 in a lighter shade
+  function csTowers(vals, o) {
+    o = o || {}; const mx = Math.max(1, ...vals), s = Math.min(34, Math.floor(300 / mx)), gap = vals.length > 2 ? 110 : 150, W = 60 + vals.length * gap;
+    const floor = 20 + mx * s + 6, H = floor + (o.nums ? 64 : 14) + (o.labs ? 34 : 0), mn = Math.min(...vals);
+    let sv = `<line x1="16" x2="${W - 16}" y1="${floor}" y2="${floor}" stroke="${INK}" stroke-width="3"/>`;
+    vals.forEach((n, i) => { const x = 30 + gap / 2 + i * gap - s / 2, col = o.cols ? o.cols[i] : CS_COL[i];
+      for (let k = 0; k < n; k++) { const y = floor - 3 - (k + 1) * s, lite = o.ten && k >= 10;
+        sv += `<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${lite ? CS_TINT[col] : col}" stroke="${lite ? col : INK}" stroke-width="${lite ? 2.4 : 1.6}"/>`; }
+      if (o.match && n > mn) { const top = floor - 3 - n * s, low = floor - 3 - mn * s;
+        sv += `<rect x="${x - 6}" y="${top - 6}" width="${s + 12}" height="${low - top + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+      if (o.nums) sv += box(x + s / 2, floor + 34, o.nums[i], col);
+      if (o.labs && o.labs[i]) sv += txt(x + s / 2, floor + (o.nums ? 64 : 14) + 16, o.labs[i], { size: 22, w: 700 });
+    });
+    if (o.match && vals.length >= 2) { const y = floor - 3 - mn * s; sv += `<line x1="24" x2="${W - 24}" y1="${y}" y2="${y}" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="7 5"/>`; }
+    return svg(W, H, sv);
   }
-  // the numbers printed in the card's own pictures (number cards, labels under cube trains); null if any text there is not a number
-  function csCardNums(el) {
-    if (!el || !el.querySelectorAll) return null;
-    const out = [];
-    for (const S of [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')))) {
-      for (const tx of S.querySelectorAll('text')) { const v = tx.textContent.trim(); if (!v) continue; if (!/^\d{1,2}$/.test(v)) return null; out.push(+v); } }
+  // rows: dots (See it) or cubes (Make it, o.cubes), one row per number, lined up from the left, a gap after every 5.
+  // o.match: a line from each dot to its partner in the next row, the dots with no partner ringed; o.nums / o.labs at the left
+  function csRows(vals, o) {
+    o = o || {}; const mx = Math.max(1, ...vals), sp = mx > 15 ? 26 : 32, r = o.cubes ? sp / 2 - 2 : sp / 2 - 4, rh = 62;
+    const X0 = (o.nums || o.labs) ? 110 : 24, xs = k => X0 + k * sp + Math.floor(k / 5) * 8 + sp / 2, W = xs(mx - 1) + sp / 2 + 30, H = 14 + vals.length * rh + 6;
+    const mn = Math.min(...vals); let sv = '';
+    vals.forEach((n, i) => { const y = 14 + i * rh + rh / 2, col = o.cols ? o.cols[i] : CS_COL[i];
+      if (o.nums) sv += box(X0 - 52, y, o.nums[i], col);
+      else if (o.labs && o.labs[i]) sv += txt(X0 - 20, y + 1, o.labs[i], { size: 22, w: 700, anchor: 'end' });
+      for (let k = 0; k < n; k++) { const cx = xs(k);
+        sv += o.cubes ? `<rect x="${cx - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`
+          : `<circle cx="${cx}" cy="${y}" r="${r}" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`; }
+      if (o.match && i + 1 < vals.length) { const m = Math.min(n, vals[i + 1]); for (let k = 0; k < m; k++) sv += `<line x1="${xs(k)}" x2="${xs(k)}" y1="${y + r + 2}" y2="${y + rh - r - 2}" stroke="#5F6B7A" stroke-width="2.4"/>`; }
+      if (o.match && n > mn && vals.length === 2) { const x1 = xs(mn) - r - 6, x2 = xs(n - 1) + r + 6;
+        sv += `<rect x="${x1}" y="${y - r - 7}" width="${x2 - x1}" height="${2 * r + 14}" rx="${r + 7}" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    });
+    return svg(Math.max(W, 200), H, sv);
+  }
+  // ten frames: one line per number (1 or 2 frames), the number in a box at the left. o.ring 'tens' | 'ones': a gold ring round
+  // the full frames or the ones frames; o.match: the counters of the bigger number past the smaller one ringed (numbers to 10)
+  function csFrames(vals, o) {
+    o = o || {}; const two = vals.some(v => v > 10), FX = 110, fw = 5 * C, gap = 24, rh = 2 * C + 22, W = FX + (two ? 2 * fw + gap : fw) + 20, H = 14 + vals.length * rh;
+    const mn = Math.min(...vals); let sv = '';
+    vals.forEach((n, i) => { const y = 14 + i * rh, col = o.cols ? o.cols[i] : CS_COL[i];
+      sv += o.labs ? txt(FX - 14, y + C, o.labs[i], { size: 22, w: 700, anchor: 'end' }) : box(FX - 52, y + C, o.nums ? o.nums[i] : n, col);
+      const nf = two ? 2 : 1;
+      for (let f = 0; f < nf; f++) { const fx = FX + f * (fw + gap), base = f * 10;
+        sv += frame(fx, y, k => base + k < n ? { c: col, ring: o.match && vals.length === 2 && !two && base + k >= mn } : null); }
+      if (o.ring === 'tens' && n >= 10) sv += `<rect x="${FX - 6}" y="${y - 6}" width="${fw + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      if (o.ring === 'ones' && two) { const fx = n >= 10 ? FX + fw + gap : FX; sv += `<rect x="${fx - 6}" y="${y - 6}" width="${fw + 12}" height="${2 * C + 12}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    });
+    return svg(W, H, sv);
+  }
+  // a number line lo..hi, a tick for every number; the given numbers ringed in their colors, numbers big enough to read
+  function csLine(vals, lo, hi) {
+    const W = 660, x0 = 36, st = (W - 2 * x0) / (hi - lo), X = n => x0 + (n - lo) * st, Y = 30, fs = st >= 40 ? 24 : 19, rr = Math.min(st / 2 + 1, 19);
+    let sv = `<line x1="${x0 - 18}" x2="${W - x0 + 18}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let n = lo; n <= hi; n++) { const i = vals.indexOf(n), col = i >= 0 ? CS_COL[i] : null;
+      sv += `<line x1="${X(n)}" x2="${X(n)}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
+      if (col) sv += `<circle cx="${X(n)}" cy="${Y + 32}" r="${rr}" fill="${CS_TINT[col]}" stroke="${col}" stroke-width="3"/>`;
+      sv += txt(X(n), Y + 33, n, { size: col ? fs + 1 : fs, w: col ? 800 : 500, fill: col || '#444' }); }
+    return svg(W, Y + 60, sv);
+  }
+  // every drawn shape of the card's one picture, in the outer svg's frame: {t, fill, b, w, h, cx, cy, rx}
+  function csShapes(el) {
+    const svgs = el && el.querySelectorAll ? [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg'))) : [];
+    if (svgs.length !== 1) return [];
+    const S = svgs[0], out = [];
+    S.querySelectorAll('rect, circle, ellipse, polygon, path, text').forEach(e => {
+      if (e.closest('defs, marker, clipPath, mask, pattern')) return;
+      const t = e.tagName.toLowerCase(), A = k => parseFloat(e.getAttribute(k)) || 0; let b = null;
+      if (t === 'rect') b = [A('x'), A('y'), A('x') + A('width'), A('y') + A('height')];
+      else if (t === 'text') b = [A('x'), A('y'), A('x'), A('y')];
+      else if (t === 'circle') b = [A('cx') - A('r'), A('cy') - A('r'), A('cx') + A('r'), A('cy') + A('r')];
+      else if (t === 'ellipse') b = [A('cx') - A('rx'), A('cy') - A('ry'), A('cx') + A('rx'), A('cy') + A('ry')];
+      else if (t === 'path') b = coPathBox(e.getAttribute('d'));
+      else { const v = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number).filter(z => !isNaN(z)); if (v.length >= 4) { const xs = v.filter((_, k) => k % 2 === 0), ys = v.filter((_, k) => k % 2); b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; } }
+      if (!b || !b.every(z => isFinite(z))) return;
+      for (let q = e.parentElement; q && q !== S; q = q.parentElement) {
+        const tg = q.tagName.toLowerCase(); let ox = 0, oy = 0, sx = 1, sy = 1;
+        if (tg === 'svg') { const v = String(q.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), qw = parseFloat(q.getAttribute('width')), qh = parseFloat(q.getAttribute('height'));
+          ox = parseFloat(q.getAttribute('x')) || 0; oy = parseFloat(q.getAttribute('y')) || 0; if (v.length === 4 && qw && qh) { sx = qw / v[2]; sy = qh / v[3]; ox -= v[0] * sx; oy -= v[1] * sy; } }
+        else { const tr = String(q.getAttribute('transform') || ''), m1 = /translate\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr), m2 = /scale\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr);
+          if (/rotate|matrix|skew/.test(tr)) return; if (m2) { sx = +m2[1]; sy = m2[2] ? +m2[2] : sx; } if (m1) { ox = +m1[1]; oy = +(m1[2] || 0); } }
+        b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy];
+      }
+      out.push({ t, fill: e.getAttribute('fill') || '#000', b, w: b[2] - b[0], h: b[3] - b[1], cx: (b[0] + b[2]) / 2, cy: (b[1] + b[3]) / 2, rx: A('rx'), s: t === 'text' ? e.textContent.trim() : '' });
+    });
     return out;
+  }
+  // the groups on the card's own picture: towers or trains of cubes, sets in boxes, rows of counters, ten frames, hoops.
+  // Returns {vals, labs, pic: 'tower' | 'train' | 'set'} or null. Each group must be clearly apart and countable.
+  function csGroups(el, want) {
+    const r = coRead(el), sh = csShapes(el);
+    const letters = sh.filter(z => z.t === 'text' && /^(?:[A-D]|[A-Za-z][a-z]{2,})$/.test(z.s)).map(z => ({ s: z.s, x: z.cx, y: z.cy }));
+    const labOf = b => { const L = letters.filter(z => z.x > b[0] - 30 && z.x < b[2] + 30 && z.y > b[1] - 40 && z.y < b[3] + 60).sort((p, q) => Math.hypot(p.x - (b[0] + b[2]) / 2, p.y - b[3]) - Math.hypot(q.x - (b[0] + b[2]) / 2, q.y - b[3]))[0]; return L ? L.s : ''; };
+    const done = gs => { if (gs.length < 2 || gs.length > 4 || gs.some(g => g.n < 0 || g.n > 20)) return null; const labs = gs.map(g => g.lab || ''); if (labs.some(Boolean) && (labs.some(l => !l) || new Set(labs).size < labs.length)) return null;
+      return { vals: gs.map(g => g.n), labs: labs.every(Boolean) ? labs : null, pic: gs.pic }; };
+    // sets in containers (boxes, plates): count the main shape in each
+    {
+      const cont = sh.filter(x => x.fill !== 'none' && ((x.t === 'rect' && x.w > 80 && x.h > 60 && x.rx > 4) || ((x.t === 'circle' || x.t === 'ellipse') && x.w > 90 && x.h > 90)));
+      const inB = (o, b) => o.cx > b[0] && o.cx < b[2] && o.cy > b[1] && o.cy < b[3];
+      const top = cont.filter(c => !cont.some(d => d !== c && inB(c, d.b)));
+      if (top.length >= 2 && top.length <= 4) {
+        const inner = sh.filter(x => !cont.includes(x) && x.w >= 10 && x.h >= 10 && x.fill !== 'none' && !coPlain(x.fill));
+        if (inner.some(x => !top.some(c => inB(x, c.b)))) return null;   // something outside every container
+        const cl = r ? (r.objs || []).map(o => ({ cx: o.x, cy: o.y, w: o.w, h: o.h })) : null;   // coRead's objects: touching shapes make one object (a car and its wheels)
+        const gs = top.map(c => { const cnt = {}; inner.filter(x => inB(x, c.b)).forEach(x => { const k = `${x.t}|${Math.round(x.w / 3)}x${Math.round(x.h / 3)}|${x.fill}`; cnt[k] = (cnt[k] || 0) + 1; });
+          let n = Object.values(cnt).sort((p, q) => q - p)[0] || 0;
+          const mine = cl ? cl.filter(o => inB(o, c.b) && o.w < c.w * .8) : [];
+          if (mine.length) { const ws = mine.map(o => o.w * o.h).sort((p, q) => p - q), md = ws[ws.length >> 1]; if (ws.every(a => a < md * 1.6 && a > md / 1.6) && mine.length <= n) n = mine.length; }   // like objects: count them (shapes with repeated parts, wheels)
+          return { n, lab: labOf(c.b), b: c.b }; })
+          .sort((p, q) => Math.abs(p.b[1] - q.b[1]) > 40 ? p.b[1] - q.b[1] : p.b[0] - q.b[0]);
+        if (gs.some(g => !g.n)) return null; gs.pic = 'set'; return done(gs);
+      }
+    }
+    if (!r) return null;
+    if (r.kind === 'frame') {
+      const nf = r.frames.map(f => f.filter(Boolean).length), names = want && want.names;
+      if (r.loose > (names ? names.length : 0) || r.frames.length < 2) return null;   // only the name tags may sit outside the frames
+      if (names && r.frames.length === 2 * names.length) {   // 2 frames for each name: the first one full when the number is past 10
+        const gs = names.map((nm, i) => ({ n: nf[2 * i] + nf[2 * i + 1], lab: nm })); if (names.some((_, i) => nf[2 * i + 1] && nf[2 * i] !== 10)) return null; gs.pic = 'frame'; return done(gs); }
+      if (r.frames.length > 4) return null; const gs = nf.map(n => ({ n })); gs.pic = 'set'; return done(gs); }
+    if (r.kind === 'hoops') { const gs = r.groups.map(g => ({ n: g.objs.length, lab: g.label })); gs.pic = 'set'; return done(gs); }
+    const objs = r.objs || [];
+    // towers or trains: each object is a stack of equal squares
+    const stack = o => { const a = Math.max(o.w, o.h) / Math.min(o.w, o.h), k = Math.round(a); return Math.abs(a - k) < .15 && k === o.n ? k : 0; };
+    if (objs.length >= 2 && objs.length <= 4 && objs.every(o => stack(o) || o.n === 1 && Math.abs(o.w - o.h) < 2)) {
+      const sz = Math.min(...objs.map(o => Math.min(o.w, o.h))); if (objs.some(o => Math.abs(Math.min(o.w, o.h) - sz) > 2)) return null;
+      const vert = objs.every(o => o.h >= o.w - 1), hor = objs.every(o => o.w >= o.h - 1); if (!vert && !hor) return null;
+      const gs = objs.slice().sort((p, q) => vert ? p.x - q.x : p.y - q.y).map(o => ({ n: Math.max(o.n, stack(o)), lab: labOf(o.b) })); gs.pic = vert ? 'tower' : 'train'; return done(gs);
+    }
+    if (r.kind === 'tray' || r.kind === 'set') {
+      // rows of like objects (counters): 2 or 3 rows, apart in y, objects of one size
+      if (objs.length >= 3 && r.kind === 'set') {
+        const ys = objs.map(o => o.y).sort((p, q) => p - q), hh = Math.max(...objs.map(o => o.h)), rows = [];
+        objs.slice().sort((p, q) => p.y - q.y).forEach(o => { const rw = rows.find(z => Math.abs(z.y - o.y) < hh * .6); if (rw) rw.o.push(o); else rows.push({ y: o.y, o: [o] }); });
+        if (rows.length >= 2 && rows.length <= 3 && rows.every((z, i) => !i || z.y - rows[i - 1].y > hh * 1.2) && ys.length === objs.length) {
+          const gs = rows.map(z => ({ n: z.o.length, lab: labOf([Math.min(...z.o.map(o => o.b[0])), Math.min(...z.o.map(o => o.b[1])), Math.max(...z.o.map(o => o.b[2])), Math.max(...z.o.map(o => o.b[3]))]) }));
+          // a row label sits at the row's start, not under it
+          const L = rows.map(z => { const x0 = Math.min(...z.o.map(o => o.b[0])); const t = letters.find(q => q.x < x0 && Math.abs(q.y - z.y) < hh); return t ? t.s : ''; });
+          gs.forEach((g, i) => { g.lab = L[i]; }); gs.pic = 'row'; return done(gs);
+        }
+      }
+    }
+    return null;
   }
   T.push({ id: 'compare-small', match(t, ctx) {
     ctx = ctx || {};
-    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
-    const quick = ctx.mode === 'quick';
-    if (!/^(K|G[1-5])$/.test(G)) return null;
-    if (!quick && /fraction|decimal|negative|integer|angle|area|money|notes|coins?\b|pounds?|dollars?|time|mass|length|capacit|volume|measure|calculation|number-sentence|scaling|percentage|ratio|chart|graph|table|pictogram/.test(L)) return null;
-    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
-    w = w.replace(/^[^\w★]*/, '').replace(/^(Compare numbers|Compare groups|Comparing|Compare|Ordering|Order|Numbers?)(?=[A-Z\d★])/, '').replace(/^[^\w]*★*\s*/, '')
-      .replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/[+−×÷=\/]|\btens?\b|\bones?\b|says|True|False|\bYes\b|\bNo\b|right\?|Draw|Explain|could|make (?:it|each one) true|between|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b/i.test(w.replace(/^Compare [a-z]+ and [a-z]+\. /, '').replace(/[<>], [<>] or =|[<>] [<>] =/g, ' '))) return null;
-    const N = String.raw`(\d{1,2})`, NN = s => (s.match(/\d+/g) || []).map(Number);
-    let kind = null, ns = [], pairs = [], so = '', names = null, ask = null, dir = null;
+    const el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const tagEl = el ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), gn = G === 'K' ? 0 : +G.replace(/^G/, '');
+    if (!(gn >= 0 && gn <= 5)) return null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    const quick = ctx.mode === 'quick', card = ctx.card || {}, cMake = (card.make || []).join(' '), cSee = (card.see || []).join(' ');
+    // another type's work: sums, money, measures, time, fractions, place value words, negatives, shapes, data, angles, stories that add
+    if (/[+×÷−\/°%]|(?<!\w)-\d|\b(?:dh|QR|riyals?|cm|mm|km|kg|mL|L|m|g|lb|oz|inches|feet|hours?|minutes?|o’clock|half past|tens?\b(?! frames?)|ones\b|fourths?|thirds?|halves|eighths|fifths|coins?|notes?|shapes?|sides|vertices|edges|faces|angles?|popular|pictogram|tally|chart|heav|light|long|short|tall(?!er\.)|holds?|capacity|mass|weigh)\b/i.test(t)) return null;
+    if (/\bsays?\b(?!: “\s*\d)|\bthinks?\b|\bright\?|\bagree\b|\bwhy\b|\bExplain\b|between|could|\bany\b|Write a number|Draw|missing|make (?:it|each one) true|that make|each card|cards?\b|\bdouble|\bhow many (?:more|fewer)\b|difference|\bin all\b|altogether|\btotal\b|\bfalse card\b|\bjumps?\b|Count on/i.test(t)) return null;
+    const chips = el ? [...el.querySelectorAll('.sch')].map(x => x.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean) : [];
+    const toks = arr => { const r = arr.map(csTok); return r.every(Boolean) ? r : null; };
+    let kind = '', pairs = [], set = null, dir = 0, last = '', names = null, groups = null, gnoun = '', gobj = '', task = '';
+    const tool0 = /ten frame/i.test(cMake) ? 'frames' : /\brows? of\b|\ba row\b|lined up from the left/i.test(cMake) ? 'rows' : 'towers';
+    const lineSee = /number line|\bline (?:0|10) to|\btrack\b|on a (?:floor )?line|on the line|further along/i.test(cSee + ' ' + t);
     let m;
-    // sign: Write <, > or = (the card may say a hint first: "6 is less than 9.")
-    const SIGN = String.raw`(?:Write|Circle) (<, > or =|< or >|> or <|>, < or =|the sign)`;
-    const PRE = String.raw`(?:Count(?: the [a-z]+)?\. |Compare [a-z]+ and [a-z]+\. |Circle \d{1,2} and \d{1,2} on the line\. |Compare [A-Z][a-z]+(?: [A-Z])? and [A-Z]?[a-z]+(?: [A-Z])?\. |\d{1,2} is (?:less|greater) than \d{1,2}\. )*`;
-    const PAIRS = String.raw`((?:\d{1,2} (?:○ )?\d{1,2}(?: |$))+)`;
-    if ((m = new RegExp(`^${PRE}${SIGN}[.:]? (?:\\d{1,2} is (?:less|greater) than \\d{1,2}\\. )?${PAIRS}(?:> < =|< > =)?$`).exec(w))) {
-      kind = 'sign'; const v = NN(m[2]); if (v.length % 2) return null; for (let i = 0; i < v.length; i += 2) pairs.push([v[i], v[i + 1]]);
-      const sg = m[1] === 'the sign' ? 'the sign' : m[1];
-      so = /^Circle/.test(m[0].replace(new RegExp(`^${PRE}`), '')) ? `circle ${/> < =/.test(w) ? '>, < or =' : sg}` : `write ${sg}`;
-    } else if ((m = new RegExp(`^${N} ${N}\\. Write (<, > or =|< or >)\\.$`).exec(w))) { kind = 'sign'; pairs = [[+m[1], +m[2]]]; so = `write ${m[3]}`; }
-    else if ((m = new RegExp(`^Compare [A-Z]?[a-z]+(?: [A-Z])? and [A-Z]?[a-z]+(?: [A-Z])?\\. Circle\\. ${N} ○ ${N} > < =$`).exec(w))) { kind = 'sign'; pairs = [[+m[1], +m[2]]]; so = 'circle >, < or ='; }
-    else if ((m = new RegExp(`^${N} ${N}: (greater than, less than or equal to|greater than or less than)\\?$`).exec(w))) { kind = 'words'; pairs = [[+m[1], +m[2]]]; ask = m[3]; }
-    else if ((m = new RegExp(`^(?:Count\\. )?Circle the words(?: that fit| that make (?:each one|it) true)?\\. ((?:\\d{1,2} is (?:(?:less than|greater than|equal to) ?){2,3}\\d{1,2}\\. ?)+)$`).exec(w))) {
-      kind = 'words'; for (const x of m[1].matchAll(/(\d{1,2}) is (?:(?:less than|greater than|equal to) ?){2,3}(\d{1,2})\./g)) pairs.push([+x[1], +x[2]]);
-    } else if ((m = /^(?:Which is (bigger|greater|smaller)\? Circle\.|Circle the (greater|smaller|bigger|greatest|smallest|biggest) number[.:]?(?: Use the number line\.)?) ((?:\d{1,2},? (?:or )?)*\d{1,2})\.?$/.exec(w))
-      || (m = /^()()((?:\d{1,2},? (?:and|or) )\d{1,2})[.:] (?:Circle the (greater|smaller|bigger) number|[Ww]hich is (greater|smaller|bigger)\?)\.?$/.exec(w))) {
-      kind = 'pick'; ns = NN(m[3]); dir = m[1] || m[2] || m[4] || m[5];
-      if (ns.length > 2 && !/est$/.test(dir) || ns.length === 2 && /est$/.test(dir)) return null;
-    } else if ((m = new RegExp(`^([A-Z][a-z]+) has ${N} ([a-z]+)\\. ([A-Z][a-z]+) has ${N} \\3\\. Circle the word\\. (?:\\1 has (?:more|fewer)\\. )?(?:([A-Z][a-z]+) has ?\\.\\.\\. ?)?fewer more( same)?$`).exec(w))) {
-      kind = 'story'; pairs = [[+m[2], +m[5]]]; names = [m[1], m[4]]; ask = m[6] || null;
-      if (m[1] === m[4] || ask && ask !== m[1] && ask !== m[4]) return null;
-      if (!m[7] && pairs[0][0] === pairs[0][1]) return null;
-    } else if ((m = /^Write (?:the numbers )?in order, (smallest|greatest) first: ((?:\d{1,2}, )+\d{1,2})\.$/.exec(w))) { kind = 'order'; ns = NN(m[2]); dir = m[1]; }
-    else if ((m = /^(?:Write the numbers in order\. Start with the (smallest|greatest)|Write (?:them |the numbers )?in order, (smallest|greatest) first|Order (?:the cube trains )?from (smallest|greatest) to (?:greatest|smallest)|Write (?:the numbers )?from (smallest|greatest) to (?:greatest|smallest)|Write in order\. (Smallest|Greatest) first:?)[.,\s]*$/.exec(w))) {
-      const v = csCardNums(ctx.el); if (!v || v.length < 3) return null;
-      kind = 'order'; ns = v; dir = (m[1] || m[2] || m[3] || m[4] || m[5]).toLowerCase();
-    }
-    if (!kind) return null;
-    if (pairs.length) ns = pairs[0];
-    if (ns.length < 2 || ns.length > 4 || pairs.flat().concat(ns).some(n => n > 20)) return null;
-    if ((kind === 'order' || kind === 'pick') && new Set(ns).size !== ns.length) return null;
-    const two = ns.length === 2, list = cmdList(ns.map(String));
-    const rest = pairs.slice(1).map(p => `${p[0]} and ${p[1]}`), restTxt = rest.length ? ` Do ${rest.join(', then ')} the same way.` : '';
-    const dots = n => n === 0 ? 'no dots' : n === 1 ? '1 dot' : `${n} dots`;
-    const rows = o => () => csRows(ns, o);
-    // See it
-    let see;
-    if (two) {
-      const [a, b] = ns;
-      see = [{ text: a === 0 || b === 0 ? `Draw ${dots(Math.max(a, b))} in a row. The row for 0 has no dots.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}`
-        : `Draw ${dots(a)} in a row${names ? ` for ${names[0]}` : ''}. Draw ${dots(b)} in a row under it${names ? ` for ${names[1]}` : ''}. Start both rows at the left.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}`, pic: rows({}) },
-        { text: a === 0 || b === 0 ? 'Ring any dots with no partner.' : 'Draw a line from each top dot to the dot under it. Ring any dots with no partner.', pic: rows({ match: true, ring: true }) }];
-      const so1 = kind === 'sign' ? `So which row has more dots? ${so.charAt(0).toUpperCase() + so.slice(1)}. The open side faces the greater number.`
-        : kind === 'words' ? (ask ? `So is ${a} ${ask} ${b}? Say it.` : `So circle the words that make it true.`)
-        : kind === 'pick' ? `So circle the ${dir} number.`
-        : ask ? `So does ${ask} have fewer or more? Circle the word.` : `So circle the word: fewer, more or same.`;
-      see.push({ text: so1 + restTxt });
-    } else {
-      const small = /small|least/.test(dir);
-      see = [{ text: `Draw a row of dots for each number, one row under the other: ${list}. Start each row at the left.${Math.max(...ns) > 5 ? ' Leave a gap after each 5 dots.' : ''}`, pic: rows({}) },
-        { text: kind === 'order' ? 'Look at the right end of each row. Which row is the shortest? Which row is the longest?' : `Look at the right end of each row. Which row is the ${small ? 'shortest' : 'longest'}?`, pic: null },
-        { text: kind === 'order' ? `So write the numbers, ${dir} first.` : `So circle the ${dir} number.` }];
-    }
-    if (quick) {
-      if (ns.includes(0)) return null;
-      const q = two ? `Line up ${dots(ns[0])} and ${dots(ns[1])}, one under the other. Match each dot with a partner. Are any dots left with no partner?`
-        : `Make a row of dots for each number: ${list}. Line them up at the left. Which row is the ${kind === 'order' ? 'shortest? Which is the longest' : /small|least/.test(dir) ? 'shortest' : 'longest'}?`;
-      return { type: 'compare-small', kind, make: [], see: [{ text: q, pic: two ? rows({ match: true }) : rows({}) }] };
-    }
-    const tw = (n, i) => n === 0 ? `0 is no cubes: there is no tower for 0.` : `Build a tower of ${n} cube${n === 1 ? '' : 's'}${names ? ` for ${names[i]}` : ''}.`;
-    const make = two
-      ? [{ text: `${tw(ns[0], 0)} ${tw(ns[1], 1)}`, pic: () => csTowers(ns, names) },
-        { text: ns.includes(0) ? 'Look at the tower and the empty place for 0. Which has more cubes?' : 'Stand the towers side by side on the table. Is one tower taller? Or are they the same?' }]
-      : [{ text: `Build a cube tower for each number: ${list}.`, pic: () => csTowers(ns) },
-        { text: kind === 'order' ? `Stand the towers side by side. Put them in a row from the ${dir === 'smallest' ? 'shortest to the tallest' : 'tallest to the shortest'}.` : `Stand the towers side by side. Find the ${/small|least/.test(dir) ? 'shortest' : 'tallest'} tower.` }];
-    return { type: 'compare-small', kind, make, see };
-  } });
-
-  /* ---------------------------------------------------------------- equal-groups: equal groups, repeated addition, how many ways (K-G3)
-     Only in the equal groups, repeated addition, multiplication sentence and correspondence lessons (EG_L). Problems with a
-     whole fact (3 × 4) never reach this template: times-table-array holds them. Kinds:
-     repeated-addition (2 + 2 + 2 =) and groups-total (3 equal groups. 6 in each group.): Make it: plates with the same
-     number of counters on each (ten rods for 10s). See it: a number line with one jump for each group, the landing numbers
-     shown only in the last step. groups-picture (the card's own picture holds the numbers, the text has none): count the
-     groups, then 1 group, no numbers. ways (3 shirts. 2 shorts. How many outfits?): red and blue counters, every pair made,
-     then a table with a pair in each box. ways-missing and missing-factor (3 × _ = 12): jumps up to the total, or a bar split
-     into equal parts. Left out: True/False, says, Circle, Which, Draw, Ring, Match, Explain, Share, more than one answer. */
-  const EG_L = /^(k-recognise-equal-groups|k-add-equal-groups|g1-recognise-equal-groups|g1-add-equal-groups|g1-make-equal-groups|g1-introduce-the-multiplication-symbol|g1-multiplication-sentences|g2-multiplication-equal-groups|g2-how-many-ways|g3-correspondence-problems)$/;
-  // k plates with a counters on each (a = 10: a ten rod on each); o.sums: running totals under the plates, a ? for the last; o.noK: no box for k
-  function egPlates(k, a, o) {
-    o = o || {}; const rod = a === 10, per = Math.min(k, a > 3 && !rod ? 4 : 5), pw = rod ? 90 : Math.max(96, Math.min(a, 5) * 22 + 30), ph = rod ? 90 : Math.ceil(a / 5) * 22 + 46;
-    const W = Math.max(330, 30 + per * (pw + 18)), top = 74, H = top + Math.ceil(k / per) * (ph + (o.sums ? 50 : 18)) + 10; let s = '';
-    if (o.noK) s += box(56, 32, a, BLUE, 24) + txt(92, 33, rod ? 'cubes in each rod' : 'on each plate', { anchor: 'start', size: 20, w: 500 });
-    else s += box(46, 32, k, RED, 24) + txt(78, 33, rod ? (k === 1 ? 'rod' : 'rods') : k === 1 ? 'plate' : 'plates', { anchor: 'start', size: 20, w: 500 }) + box(200, 32, a, BLUE, 24) + txt(236, 33, 'on each', { anchor: 'start', size: 20, w: 500 });
-    for (let p = 0; p < k; p++) { const px = 24 + (p % per) * (pw + 18), py = top + Math.floor(p / per) * (ph + (o.sums ? 50 : 18));
-      if (!rod) s += `<ellipse cx="${px + pw / 2}" cy="${py + ph / 2}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
-      if (rod) { for (let c = 0; c < 10; c++) s += `<rect x="${px + pw / 2 - 9}" y="${py + 8 + c * 7.4}" width="18" height="7.4" fill="${RED}" stroke="${INK}" stroke-width="1"/>`; }
-      else { const rows = Math.ceil(a / 5); for (let c = 0; c < a; c++) { const r = Math.floor(c / 5), inRow = r < rows - 1 ? 5 : a - 5 * (rows - 1), j = c % 5;
-        s += DOT(px + pw / 2 + (j - (inRow - 1) / 2) * 22, py + ph / 2 + (r - (rows - 1) / 2) * 22, 9, RED); } }
-      if (o.sums) s += txt(px + pw / 2, py + ph + 24, p === k - 1 ? '?' : (p + 1) * a, { size: 22, w: p === k - 1 ? 800 : 600, fill: p === k - 1 ? BLUE : '#5F6B7A' }); }
-    return svg(W, H, s);
-  }
-  // a number line from 0 with n jumps of b; o.vals: the landing numbers (a blue ? for the last); o.end: the end is a given total (red box)
-  function egLine(n, b, o) {
-    o = o || {}; const end = n * b, W = Math.max(420, Math.min(620, 120 + n * 90)), x0 = 34, X = v => x0 + v * (W - 70) / end, Y = 120;
-    let s = defs + `<line x1="${x0 - 12}" x2="${W - 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
-    if (end <= 40) for (let v = 0; v <= end; v++) s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 5}" y2="${Y + 5}" stroke="${MUTE}" stroke-width="1.5"/>`;
-    for (let k = 0; k <= n; k++) { const v = k * b, x = X(v); s += `<line x1="${x}" x2="${x}" y1="${Y - 11}" y2="${Y + 11}" stroke="${INK}" stroke-width="2.4"/>`;
-      if (k === 0) s += txt(x, Y + 32, '0', { size: 21, w: 500, fill: '#444' });
-      else if (k === n && o.end) s += box(x, Y + 40, end, RED, 22);
-      else if (o.vals) s += txt(x, Y + 32, k === n ? '?' : v, { size: 21, w: k === n ? 800 : 600, fill: k === n ? BLUE : '#444' }); }
-    for (let k = 0; k < n; k++) { const a = X(k * b), c = X((k + 1) * b), mx = (a + c) / 2, h = Math.min(38, (c - a) * .5);
-      s += `<path d="M${a + 2} ${Y - 8}Q${mx} ${Y - 8 - h * 2} ${c - 3} ${Y - 9}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 22 - h, `+${b}`, { size: n > 8 ? 15 : 19, fill: '#6E4300' }); }
-    return svg(W, 190, s);
-  }
-  // red counters (the first things) down the side, blue counters (the second things) across the top; o.pairs: a pair in each box, o.sums: row totals (a ? for the last), o.bare: no table lines
-  function egTable(n, m, na, nb, o) {
-    o = o || {}; const cw = 62, ch = 52, x0 = 150, y0 = 96, bx = 104 + na.length * 11 + 30, W = Math.max(x0 + m * cw + (o.sums ? 90 : 30), bx + 54 + nb.length * 11 + 20), H = y0 + n * ch + 20; let s = '';
-    s += box(52, 26, n, RED, 22) + txt(80, 27, na, { anchor: 'start', size: 19, w: 500 }) + box(bx + 26, 26, m, BLUE, 22) + txt(bx + 54, 27, nb, { anchor: 'start', size: 19, w: 500 });
-    for (let j = 0; j < m; j++) s += DOT(x0 + j * cw + cw / 2, y0 - 22, 11, BLUE);
-    for (let i = 0; i < n; i++) { const y = y0 + i * ch; s += DOT(x0 - 26, y + ch / 2, 11, RED);
-      for (let j = 0; j < m; j++) { const x = x0 + j * cw; if (!o.bare) s += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
-        if (o.pairs) s += DOT(x + cw / 2 - 8, y + ch / 2, 8, RED) + DOT(x + cw / 2 + 8, y + ch / 2, 8, BLUE); }
-      if (o.sums) s += txt(x0 + m * cw + 40, y + ch / 2, i === n - 1 ? '?' : (i + 1) * m, { size: 22, w: i === n - 1 ? 800 : 600, fill: i === n - 1 ? BLUE : '#5F6B7A' }); }
-    return svg(W, H, s);
-  }
-  T.push({ id: 'equal-groups', match(t, ctx) {
-    ctx = ctx || {};
-    const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
-    if (!EG_L.test(L)) return null;
-    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
-    w = w.replace(/^[^\w★]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/\b(True|False|Circle|Explain|Which|Draw|Ring|Match|Choose|Share|Move|Put the|missing group|correct|wrong|same|different|not equal|unequal|table)\b|\bsays?\b|Yes ?No|\b1\. .*\b2\. |[a-d]\)|___|\/|÷/i.test(w)) return null;
-    if (/^(Place value|Money|Counting|Add and subtract|Add|Subtract|Time|Times tables|Multiply)(?=[A-Z0-9])/.test(w)) return null;   // a Warm-up review item
-    const ret = (kind, make, see) => quick ? { type: 'equal-groups', kind, make: [], see: [see[0]] } : { type: 'equal-groups', kind, make, see };
-    const nums = (String(w).match(/\d+/g) || []).map(Number);
-    let m;
-    // how many ways: "3 shirts. 2 shorts. How many outfits? × =", "Rashid has 3 hats and 2 scarves. How many combinations? Write a multiplication. × ="
-    m = /^(?:[A-Z][a-z]+ has |A menu has |There are )?(\d+) ([a-z]+(?: [a-z]+)?)(?:\.| and) (\d+) ([a-z]+)\.(?: Pick 1 [a-z]+ and 1 [a-z]+\.| Pick 1 of each\.)? How many (ways|outfits|combinations|meals|sandwiches|choices|pizzas|drinks)\?(?: For every [a-z]+, there are [a-z]+\.)?(?: Write a multiplication\.)? × =(?: [a-z]+)?$/.exec(w);
-    if (m) {
-      const n = +m[1], na = m[2], k = +m[3], nb = m[4], wn = m[5]; if (n < 2 || k < 2 || n > 8 || k > 8 || nums.filter(x => x !== 1).length !== 2) return null;
-      return ret('ways', [{ text: `Take ${n} red counters for the ${na}. Take ${k} blue counters for the ${nb}.`, pic: () => egTable(n, k, na, nb, { bare: true }) },
-        { text: 'Put each red counter with every blue counter. Make a pair each time.', pic: () => egTable(n, k, na, nb, { bare: true, pairs: true }) }],
-        [{ text: `Draw a table. Put the ${n} ${na} down the side and the ${k} ${nb} across the top.`, pic: () => egTable(n, k, na, nb, {}) },
-          { text: `Each box is 1 way: 1 of the ${na} and 1 of the ${nb}. Each row has ${k} ways.`, pic: () => egTable(n, k, na, nb, { pairs: true }) },
-          { text: `So count in ${k}s, row by row. Write ${n} × ${k} and how many ${wn}.`, pic: () => egTable(n, k, na, nb, { pairs: true, sums: true }) }]);
-    }
-    // how many ways, one number missing: "There are 12 combinations. There are 4 shirts. How many caps? 4 × = 12"
-    m = /How many ([a-z]+)\? (\d+) × = (\d+)$/.exec(w);
-    if (m && /\b(ways|combinations)\b/.test(w)) {
-      const A = +m[2], T0 = +m[3], nb = m[1], an = new RegExp(`\\b${A} ([a-z]+(?: of [a-z ]+?)?)\\.`).exec(w);
-      if (!an || A < 2 || T0 % A || T0 / A < 2 || T0 / A > 10 || !new RegExp(`\\b${T0} (ways|combinations)\\b`).test(w) || nums.some(x => x !== A && x !== T0 && x !== 1)) return null;
-      const na = an[1], q = T0 / A;
-      return ret('ways-missing', [{ text: `Take ${A} red counters for the ${na}. Put them in a column.` },
-        { text: `Each one of the ${nb} makes ${A} ways. Put a column of ${A} blue counters next to them. Do it again until you have ${T0} blue counters.` }],
-        [{ text: `There are ${T0} ways in all. Each one of the ${nb} gives ${A} ways. Count up in ${A}s to ${T0}.`, pic: () => egLine(q, A, { end: true }) },
-          { text: `So count the jumps. Write how many ${nb}.` }]);
-    }
-    // a missing number: "Use counters. Find the missing number. 3 × = 12" (3 groups) or "× 4 = 8" (groups of 4)
-    m = /^Use counters\. Find the missing number\. (?:(\d+) × =|× (\d+) =) (\d+)$/.exec(w);
-    if (m) {
-      const c = +m[3], g = m[1] ? +m[1] : +m[2]; if (g < 2 || c % g || c / g < 2 || c / g > 10) return null;
-      if (m[1]) return ret('missing-factor', [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Put out ${g} plates. Put the counters on the plates, one at a time, until they are all used.`, pic: () => platesPic(c, g, g) }],
-        [{ text: `${g} equal groups make ${c}. Draw a bar for ${c}. Split it into ${g} equal parts.`, pic: () => barPic(c, g) }, { text: 'So write how many are in each part.' }]);
-      return ret('missing-factor', [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Make groups of ${g} until they are all used.` }],
-        [{ text: `Count up in ${g}s to ${c}. Make 1 jump for each group of ${g}.`, pic: () => egLine(c / g, g, { end: true }) }, { text: 'So count the jumps. Write the missing number.' }]);
-    }
-    // repeated addition in the text: "Add the groups. 2 + 2 + 2 + 2 =", "Write the addition as a multiplication. 5 + 5 + 5 = ×"
-    m = /(?<![\d+] ?)\b(\d{1,2})((?: \+ \1\b)+) =(?! ?\d)/.exec(w);
-    const m2 = !m && /(?<![\d+] ?)\b(\d{1,2})((?: \+ \1\b)+) = (\d+)\. Complete the sentence\. equal groups of$/.exec(w);
-    if (m || m2) {
-      const mm = m || m2, a = +mm[1], k = mm[2].split('+').length; if (a < 1 || k < 2 || k * a > 100) return null;
-      if (m2 && +m2[3] !== k * a) return null;
-      if (nums.some(x => x !== a && x !== k && !(m2 && x === k * a))) return null;
-      const R = m ? w.slice(m.index + m[0].length) : '';
-      if (/\+|\d+ ×|=.*=.*=/.test(R)) return null;   // a second addition, or more to fill than the total and 1 multiplication
-      const groups = /groups of/.test(w), mult = /×/.test(R), multOnly = /^\s*×\s*$/.test(R);
-      const plate = a === 10 ? 'Put out 1 ten rod for each 10 in the addition.' : `Put out 1 plate for each ${a} in the addition. Put ${a} counter${a === 1 ? '' : 's'} on each plate.`;
-      const make = [{ text: plate, pic: () => egPlates(k, a, { noK: true }) }, { text: a === 10 ? 'Count the cubes in 10s, rod by rod.' : `Count in ${a}s, plate by plate.` }];
-      if (m2) return ret('repeated-addition', make,
-        [{ text: `Each ${a} in the addition is 1 group of ${a}.`, pic: () => egPlates(k, a, { noK: true }) }, { text: `So count the ${a}s. Write how many equal groups of ${a}.` }]);
-      const so = multOnly ? `So write the multiplication: the number of jumps, then × ${a}.`
-        : `So count in ${a}s with the jumps. Write the total${mult ? ' and the multiplication' : ''}${groups ? `. Write how many groups of ${a}` : ''}.`;
-      return ret('repeated-addition', make,
-        [{ text: `Draw a number line from 0. Make 1 jump of ${a} for each ${a} in the addition.`, pic: () => egLine(k, a) },
-          { text: so, pic: multOnly ? null : () => egLine(k, a, { vals: true }) }]);
-    }
-    // the groups said in words: "3 equal groups. 6 in each group. Write the addition. + + =", "There are 7 equal groups of 5. How many in all? Count in 5s. in all"
-    m = /^(?:There are )?(\d+) equal groups(?: of (\d+))?\.(?: (\d+) in each group\.)? (Write the addition\. \+(?: \+)* =|How many in all\? Count in (\d+)s\. in all)$/.exec(w);
-    if (m) {
-      const k = +m[1], a = +(m[2] || m[3]); if (!a || !k || k < 2 || k * a > 100 || (m[2] && m[3]) || (m[5] && +m[5] !== a)) return null;
-      const plusN = m[4].startsWith('Write') ? m[4].split('+').length : 0; if (plusN && plusN !== k) return null;
-      return ret('groups-total', [{ text: a === 10 ? `Put out ${k} ten rods.` : `Put out ${k} plates. Put ${a} counters on each plate.`, pic: () => egPlates(k, a) }, { text: `Count in ${a}s, plate by plate.` }],
-        [{ text: `Draw a number line from 0. Make ${k} jumps of ${a}, 1 for each group.`, pic: () => egLine(k, a) },
-          { text: plusN ? 'So write the addition: 1 number for each group. Then write the total.' : `So count in ${a}s with the jumps. Write how many in all.`, pic: () => egLine(k, a, { vals: true }) }]);
-    }
-    // the numbers are in the card's own picture: "Complete the sentence. There are equal groups of .", "Count the groups. Count in each group."
-    if (!ctx.el || !ctx.el.querySelector || !ctx.el.querySelector('svg')) return null;
-    const each = /^Each ([a-z]+) has (\d+) ([a-z]+)\. /.exec(w), rest = each ? w.slice(each[0].length) : w;
-    if (/\d/.test(rest.replace(/= \d+\b/g, ''))) return null;
-    const SENT = String.raw`(?:Complete(?: the (?:sentences?|addition))?\.|Count the [a-z]+\.|Look at the dice\.|Describe the (?:groups|dice|bags)\.|Count in each group\.|Add the groups\.|Then write it as an addition\.|Write the (?:addition|multiplication|number sentence)\.)`;
-    const ok = new RegExp(`^${SENT}(?: ${SENT})*(?: There are)?(?: equal)?(?: groups of)?(?: ?(?:\\.|=|×|\\+|altogether|There are altogether\\.|= ?\\d+))*$`);
-    if (!ok.test(rest) || !/groups|\+|×/.test(rest)) return null;
-    const all = /altogether|=|\+/.test(rest), mul = /×/.test(rest), add = /\+/.test(rest);
-    const what = each ? `Each ${each[1]} has ${each[2]}. ` : '';
-    const make = [{ text: `Put out 1 plate for each group in the picture.` }, { text: each ? `Put ${each[2]} counters on each plate.` : 'Put counters on each plate to match the picture. Check that each plate has the same number.' }];
-    const see = [{ text: each ? `${what}Count the groups.` : 'Count the groups. Then count how many are in 1 group.' }];
-    if (all) see.push({ text: `Count in that number, group by group, to find how many in all.` });
-    see.push({ text: `So write ${mul && add ? (/groups of/.test(rest) ? 'the groups sentence, the multiplication and the addition' : 'the addition and the multiplication') : mul && /groups of/.test(rest) ? 'the sentences: groups of, then groups × in each = in all' : mul ? 'the multiplication: groups × in each = in all' : add ? 'the addition: the number in 1 group, once for each group. Then write the total' : 'the numbers in the sentence'}.` });
-    return ret('groups-picture', make, see);
-  } });
-
-  /* ---------------------------------------------------------------- add-sub-2-digit-no-exchange: add or subtract 2- to 5-digit numbers, no exchange (G1-G5)
-     The problem's own sum, printed in the text: "Use base 10. Work out 34 + 25.", "Work out 652 − 340.", "Add 5,231 + 358.
-     Line up the digits.", "Make 76. Cross out 43. What is left? 76 − 43 =", "Find the difference between 59 and 33. 59 − 33 =",
-     Warm-up and Check items ("Subtract85 − 42 =", "327 + 251 = (column method)"), 2 sums in one problem ("Add. 21 + 13 =
-     17 + 32 =": the first is modeled) and the number line lesson ("Find 41 + 23. Draw the jumps."). Both numbers have 2 or
-     more digits that are not 0 (34 + 20 is add-sub-one-place), every column adds to 9 or less, or every top digit is as big
-     as the digit under it. Claims (says, True or False, Yes or No), Circle/Which, Explain, missing numbers, stories, units,
-     estimates, checks and any other words are left out.
-     Make it: base ten (G1, G2 up to 999) or place value counters: make the first number, then add or take away the second,
-     one column at a time from the ones. See it: the two numbers one under the other in a place value chart, a column at a
-     time (the number line lesson: jumps of 10, then the ones); the answer row stays empty (a ? in the last step). */
-  // the column method in a place value chart: a (red) over b (blue), the sign, a line and an empty answer row; o.hi: columns in gold, o.ask: ? in the answer row
-  function asdChart(a, b, op, n, o) {
-    o = o || {}; const cw = 74, x0 = 64, W = x0 + n * cw + 20, hd = 12, r1 = 52, r2 = 112, ln = 176, r3 = 186, H = r3 + 66;
-    const da = dgt(a, n), db = dgt(b, n), la = ndig(a), lb = ndig(b), hi = o.hi || [];
-    let s = '';
-    for (let k = n - 1, c = 0; k >= 0; k--, c++) { const x = x0 + c * cw, on = hi.includes(k);
-      s += `<rect x="${x}" y="${hd}" width="${cw}" height="40" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, hd + 21, PHD[k], { size: 22, fill: PCOL[k] });
-      s += `<rect x="${x}" y="${r1}" width="${cw}" height="120" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2}"/>`;
-      if (k < la) s += txt(x + cw / 2, r1 + 31, da[k], { size: 38, w: 800, fill: RED });
-      if (k < lb) s += txt(x + cw / 2, r2 + 31, db[k], { size: 38, w: 800, fill: BLUE });
-      s += `<rect x="${x + 10}" y="${r3 + 4}" width="${cw - 20}" height="52" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
-      if (o.ask) s += txt(x + cw / 2, r3 + 31, '?', { size: 32, w: 800, fill: GOLD }); }
-    s += txt(x0 - 26, r2 + 31, op, { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
-    return svg(W, H, s);
-  }
-  const ASD_TAG = /^(Add|Addition|Subtract|Subtraction|Add and subtract|Add in columns|Add 2-digit numbers|Subtract 2-digit numbers)$/;
-  T.push({ id: 'add-sub-2-digit-no-exchange', match(t, ctx) {
-    ctx = ctx || {};
-    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
-    if (!/^G[1-5]$/.test(G)) return null;
-    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
-    if (tag && !ASD_TAG.test(tag)) return null;   // a Warm-up review item of another kind (Doubles, Add 10s)
-    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
-    w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
-    w = w.replace(/^(Add and subtract|Add in columns|Add 2-digit numbers|Subtract 2-digit numbers|Addition|Subtraction|Add|Subtract)(?=\d)/, '');   // the Warm-up tag, run into the sum
-    const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)', pn = s => +s.replace(/,/g, '');
-    const ex = [], said = [];
-    const ones = /\b(\d) − (\d) = ones\b/.exec(w); if (ones) w = w.replace(ones[0], ' ');   // the I Do scaffold "7 − 5 = ones"
-    // phrases that name the given numbers: checked against the sum below
-    w = w.replace(new RegExp(`\\bFind the difference between ${N} and ${N}\\.`), (m, x, y) => { said.push(['diff', pn(x), pn(y)]); return ' '; });
-    w = w.replace(new RegExp(`\\bMake (only )?${N}\\.(?: Cross out ${N}\\.)?(?: What is left\\?)?`), (m, o, x, y) => { said.push(['make', pn(x), y ? pn(y) : null]); return ' '; });
-    w = w.replace(new RegExp(`(^|[^\\d,.])${N} ?([+−]) ?${N}(?![\\d,]*\\d|\\.\\d)`, 'g'), (m, p, x, op, y) => { ex.push({ a: pn(x), op: op === '+' ? '+' : '−', b: pn(y), s: `${x} ${op} ${y}` }); return p + ' E '; });
-    const OK = ['Use base 10.', 'Use base ten.', 'Use place value counters.', 'Use the place value chart.', 'Line up the digits.', 'Line up the ones.', 'Add the ones, then the tens.',
-      'Ones first.', 'Start with the ones.', 'Work out the missing part.', 'Find the whole.', 'Jump tens and ones.', 'Draw the jumps back.', 'Draw the jumps.', '(column method)', 'in columns',
-      'Ones: + = ones Tens: + = tens', 'Work out', 'Subtract', 'Add', 'Find'];
-    OK.forEach(p => { w = w.split(p).join(' '); });
-    if (!/^[\sE=?.:]*$/.test(w) || !/E/.test(w)) return null;
-    const uniq = []; ex.forEach(e => { if (!uniq.some(u => u.s === e.s)) uniq.push(e); });
-    if (!uniq.length || uniq.length > 2) return null;
-    const nz = v => String(v).split('').filter(d => d !== '0').length;
-    const noEx = e => { let a = e.a, b = e.b; if (e.op === '+') { while (a || b) { if (a % 10 + b % 10 > 9) return false; a = Math.floor(a / 10); b = Math.floor(b / 10); } return true; }
-      if (a <= b) return false; while (b) { if (a % 10 < b % 10) return false; a = Math.floor(a / 10); b = Math.floor(b / 10); } return true; };
-    if (uniq.some(e => e.a < 10 || e.b < 10 || e.a > 99999 || e.b > 99999 || nz(e.a) < 2 || nz(e.b) < 2 || !noEx(e))) return null;
-    if (uniq.length === 2 && uniq[0].a === uniq[1].b && uniq[0].b === uniq[1].a && uniq[0].op === uniq[1].op) return null;   // does the order matter?
-    const e = uniq[0], e2 = uniq[1], add = e.op === '+';
-    for (const sd of said) { if (sd[0] === 'diff' && (add || sd[1] !== e.a || sd[2] !== e.b)) return null;
-      if (sd[0] === 'make' && (sd[1] !== e.a || (sd[2] != null && (add || sd[2] !== e.b)))) return null; }
-    if (ones && (add || +ones[1] !== e.a % 10 || +ones[2] !== e.b % 10)) return null;
-    const n = Math.max(ndig(e.a), ndig(e.b)), da = dgt(e.a, n), db = dgt(e.b, n), lb = ndig(e.b);   // no exchange: the answer has n digits too
-    const lineW = /\bjumps?\b|number line/i.test(t) && n === 2 && !e2;
-    const all = (ctx.el ? cmdWords(ctx.el) : t) || t;
-    const blocks = e.a < 1000 && e.b < 1000 && (/^G[12]$/.test(G) || /base (10|ten)/i.test(all)) && !/counters|place value chart/i.test(all);
-    const A = fmt(e.a), B = fmt(e.b), op = e.op, P1 = blocks ? ['cube', 'ten rod', 'hundred flat'] : PL1, PC = blocks ? ['cubes', 'ten rods', 'hundred flats'] : PLC;
-    const unit = (k, m) => `${m} ${m === 1 ? P1[k] : PC[k]}`, noun = (k, m) => blocks ? (m === 1 ? P1[k] : PC[k]) : m === 1 ? 'counter' : 'counters';
-    const partsOf = v => { const d = dgt(v, ndig(v)), w2 = []; for (let k = ndig(v) - 1; k >= 0; k--) if (d[k]) w2.push(unit(k, d[k])); return w2.length > 1 ? `${w2.slice(0, -1).join(', ')} and ${w2[w2.length - 1]}` : w2[0]; };
-    const tool = blocks ? 'base ten' : 'place value counters';
-    const kind = (lineW ? 'line-' : 'column-') + (add ? 'add' : 'subtract') + (e2 ? '-pair' : '');
-    const colsUp = Array.from({ length: n }, (_, k) => k), andL = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
-    // Make it
-    const make = [{ text: `Make ${A} with ${tool}: ${partsOf(e.a)}.${add ? '' : ` Do not make ${B}.`}`, pic: () => pvPic(da.slice(), { blocks }) }];
-    const bc = colsUp.filter(k => db[k] > 0), cnt = da.slice();
-    bc.forEach((k, i) => {
-      if (i >= 2 && bc.length > 3) { if (i === 2) make.push({ text: `Do the ${andL(bc.slice(2).map(j => PLC[j]))} the same way.` }); return; }
-      const m = db[k]; if (add) cnt[k] += m; const c = cnt.slice(); if (!add) cnt[k] -= m;
-      const act = add ? `put ${m} more ${noun(k, m)} in the ${PLC[k]}` : `take away ${m} ${noun(k, m)} from the ${PLC[k]}`;
-      make.push({ text: !i ? `${add ? 'Add' : 'Take away'} ${B}. Start with the ${PLC[k]}: ${act}.` : `Then ${act}.`, pic: () => pvPic(c, add ? { blocks, add: { k, m } } : { blocks, gone: { k, m } }) });
-    });
-    if (e2) make.push({ text: `Do ${e2.s} the same way.` });
-    // See it
-    const colW = k => k >= ndig(e.a) ? `Look at the ${PLC[k]}: ${A} has no ${PLC[k]}.` : k >= lb ? `Look at the ${PLC[k]}: ${B} has no ${PLC[k]}.` : `${add ? 'Add' : 'Take away in'} the ${PLC[k]}: ${da[k]} ${op} ${db[k]}.`;
-    const why = add ? 'Each column makes 9 or less, so there is no exchange.' : 'Each top digit is as big as the digit under it, so there is no exchange.';
-    const then = e2 ? ` Then do ${e2.s} the same way.` : '';
-    let see;
-    if (lineW) {
-      const tn = db[1], on = db[0], sg = add ? 1 : -1, tens = Array.from({ length: tn }, () => sg * 10);
-      see = [{ text: `Draw a number line. Start at ${A}. Jump ${add ? 'on' : 'back'} ${tn} ten${tn > 1 ? 's' : ''}: ${tens.map(v => (v > 0 ? '+' : '−') + 10).join(', ')}.`, pic: () => jumpLinePic(e.a, [tens]) },
-        { text: `So jump ${add ? 'on' : 'back'} ${on} one${on > 1 ? 's' : ''}: ${add ? '+' : '−'}${on}. Write where you land.`, pic: () => jumpLinePic(e.a, [tens.concat(sg * on)]) }];
-    } else {
-      const lo = colsUp.slice(0, Math.ceil(n / 2)), hi2 = colsUp.slice(Math.ceil(n / 2));
-      see = [{ text: `Write ${A} and ${B} in a place value chart, one under the other. Line up the ones. ${why}`, pic: () => asdChart(e.a, e.b, op, n, {}) },
-        { text: lo.map(colW).join(' '), pic: () => asdChart(e.a, e.b, op, n, { hi: lo }) },
-        { text: `So ${hi2.map(colW).map((x, i) => i ? x : x[0].toLowerCase() + x.slice(1)).join(' ').replace(/\.$/, '')}. Write the answer in each column.${then}`, pic: () => asdChart(e.a, e.b, op, n, { hi: hi2, ask: true }) }];
-      if (quick) {
-        const order = colsUp.map(k => PLC[k]), ord = `${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}`;
-        return { type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. ${add ? 'Add' : 'Take away in'} the ${ord}.${then}`, pic: () => asdChart(e.a, e.b, op, n, { ask: true }) }] };
+    // ---- a sign between numbers
+    const symRx = new RegExp(`^(?:Count(?: the \\w+)?\\. )?(?:Compare ${CS_N} and ${CS_N}\\. )?(?:Circle ${CS_NX} and ${CS_NX} on the line\\. )?(?:Count(?: the \\w+)?\\. )?(?:Compare\\. )?(Write|Circle) (<, > or =|< or >|>, < or =|the sign)\\.?:? ?(.*)$`, 'i');
+    const symTail = new RegExp(`^${CS_N} ${CS_N}\\. Write (<, > or =|< or >)\\.?$`, 'i');
+    const sameSign = new RegExp(`^${CS_N} is (?:greater|less) than ${CS_N}\\. Write the sign\\. \\1 \\2$`, 'i');
+    const gtl = new RegExp(`^${CS_N} ${CS_N}: (greater than or less than|greater than, less than or equal to)\\?$`, 'i');
+    const tfRx = new RegExp(`^\\w+ says: “${CS_N} ([<>=]) ${CS_N}\\.?” Circle True or False\\.? True False$`);
+    const wordsRx = new RegExp(`^(?:Count\\. )?Circle the words?(?: that fits?)?\\.( .*?)? ${CS_N} is ((?:(?:greater than|less than|equal to) ?){2,3}) ${CS_N}\\.?$`, 'i');
+    if ((m = sameSign.exec(t))) { pairs = [toks([m[1], m[2]])]; kind = 'sym'; last = 'So write the sign. The open side faces the greater number.'; }
+    else if ((m = symTail.exec(t))) { pairs = [toks([m[1], m[2]])]; kind = 'sym'; last = `So write ${m[3]}. The open side faces the greater number.`; }
+    else if ((m = gtl.exec(t))) { pairs = [toks([m[1], m[2]])]; kind = 'gtl'; last = `So say ${/equal/.test(m[3]) ? 'greater than, less than or equal to' : 'greater than or less than'}.`; }
+    else if ((m = tfRx.exec(t))) { pairs = [toks([m[1], m[3]])]; kind = 'tf'; last = 'So read the sign. Is it true? Circle True or False.'; }
+    else if ((m = wordsRx.exec(t))) {
+      if (m[1] && /\d{2}|\?/.test(m[1])) return null;
+      pairs = [toks([m[2], m[4]])]; kind = 'words'; last = `So circle the words${/that fit/i.test(t) ? ' that fit' : ''}.`;
+    } else if ((m = symRx.exec(t))) {
+      const cmp = m[1] ? toks([m[1], m[2]]) : null, signs = m[4].toLowerCase();
+      let rest = m[5].replace(/○/g, ' ').replace(/\s+/g, ' ').trim();
+      const run = new RegExp(`(?:^|[.?] )((?:${CS_N} ?)+)$`, 'i').exec(rest); if (!run) return null;
+      const before = rest.slice(0, rest.length - run[1].length).trim();
+      if (before && (/\d{2}|\?/.test(before) || before.length > 60)) return null;   // only a short hint ("6 is less than 9.") may come first
+      const ts = run[1].trim().split(/\s+/); if (ts.length % 2 || ts.length > 6 || !ts.length) return null;
+      for (let i = 0; i < ts.length; i += 2) pairs.push(toks([ts[i], ts[i + 1]]));
+      if (cmp && pairs[0] && pairs.length === 1 && cmp[0].v === pairs[0][0].v && cmp[1].v === pairs[0][1].v) pairs = [cmp];
+      kind = 'sym';
+      last = signs === 'the sign' ? `So ${m[3].toLowerCase()} the sign. The open side faces the greater number.` : `So write ${signs.replace('>, < or =', '<, > or =')}${pairs.length > 1 ? ' in each box' : ''}. The open side faces the greater number.${signs.includes('=') ? ' The same? Write =.' : ''}`;
+    } else if ((m = new RegExp(`^${CS_N} or ${CS_N}: which is (greater|bigger|smaller)\\?$`, 'i').exec(t)) || (m = new RegExp(`^Circle the (greater|bigger|smaller) number: ${CS_N} or ${CS_N}\\.?$`, 'i').exec(t)) || (m = new RegExp(`^${CS_N} and ${CS_N}\\. Circle the (greater|bigger|smaller) number\\.?$`, 'i').exec(t))) {
+      const ws = m.slice(1).filter(Boolean), w = ws.find(x => /greater|bigger|smaller/i.test(x)), ns = ws.filter(x => x !== w);
+      set = toks(ns); kind = 'pick'; dir = /smaller/i.test(w) ? 1 : -1;
+      last = /^Circle|Circle the/.test(t) ? `So circle the ${w.toLowerCase()} number.` : `So say the ${w.toLowerCase()} number.`;
+    } else if ((m = /^(?:Which is (greater|bigger|smaller|more)\? Circle\.|Which number is the (greatest|smallest)\? Circle it\.|Circle the (greater|bigger|smaller|greatest|smallest|biggest) number\.(?: Use the number line\.)?)(?: (.*))?$/i.exec(t)) && chips.length >= 2) {
+      const w = (m[1] || m[2] || m[3]).toLowerCase().replace('more', 'greater'); m[3] = m[4]; set = toks(chips); if (!set) return null;
+      if (m[3] && m[3].replace(/\s/g, '') !== chips.join('').replace(/\s/g, '')) return null;
+      kind = 'pick'; dir = /small/.test(w) ? 1 : -1;
+      if ((set.length > 2) !== /est$/.test(w)) return null;
+      last = /^Which is more/.test(t) ? 'So circle the one that is more.' : `So circle the ${w} number.`;
+    } else if ((m = new RegExp(`^Circle the (greatest|smallest) number: ((?:${CS_NX},? ?){3,4})\\.?$`, 'i').exec(t))) {
+      set = toks(m[2].split(/[,\s]+/).filter(Boolean)); kind = 'pick'; dir = /small/i.test(m[1]) ? 1 : -1; last = `So circle the ${m[1].toLowerCase()} number.`;
+    } else if ((m = new RegExp(`^(?:Write (?:them |the numbers )?in order, (smallest|greatest) first: ((?:${CS_NX},? ?(?:and )?){3,4})\\.?|Order ((?:${CS_NX},? ?(?:and )?){3,4})\\. Start with the (smallest|greatest)\\.)$`, 'i').exec(t))) {
+      const list = (m[2] || m[3]).split(/,|\band\b|\s+/).map(x => x.trim()).filter(Boolean);
+      set = toks(list); kind = 'order'; dir = /small/i.test(m[1] || m[4]) ? 1 : -1;
+    } else if (/^(?:Write the numbers in order\. Start with the (smallest|greatest)\.|(?:Do all the numbers have a ten\? )?Write them in order, (?:smallest|greatest) first\.|Order (?:the cube trains )?from (smallest|greatest) to (?:greatest|smallest)\.(?: , ,)?|Order the cube trains from (greatest|smallest) to (?:smallest|greatest)\.(?: , ,)?)$/i.test(t)) {
+      const mm = /(smallest|greatest)/i.exec(t); dir = /small/i.test(mm[1]) ? 1 : -1;
+      const sv = cmdSvgNums(el); if (sv) { set = toks(sv); }
+      if (!set && /cube trains/.test(t)) { const g = el ? csGroups(el) : null; if (g && g.pic === 'train' && g.vals.length >= 3) { set = g.vals.map(v => ({ v, s: String(v) })); groups = g; } }
+      if (!set) return null; kind = 'order';
+    } else if ((m = new RegExp(`^(\\w+) has ${CS_N} (\\w+)\\. (\\w+) has ${CS_N} \\3\\. Circle the word\\.(.*)$`).exec(t))) {
+      if (!/^(?: \w+ has (?:more|fewer)\.)?(?: \w+ has(?: \.\.\.)?)? ?(?:fewer|more|same)(?: ?(?:fewer|more|same))*$/.test(m[6])) return null;
+      pairs = [toks([m[2], m[5]])]; names = [m[1], m[4]]; gobj = m[3]; kind = 'story'; last = 'So circle the word.';
+    } else if ((m = new RegExp(`^Who made the (greater|smaller) number\\? Circle the name\\. (\\w+): ${CS_N}\\. (\\w+): ${CS_N}\\. \\2 \\4$`).exec(t))) {
+      pairs = [toks([m[3], m[5]])]; names = [m[2], m[4]]; kind = 'story'; last = `So circle the name of the ${m[1]} number.`;
+    } else if ((m = /^(?:Which (tower|row|box|group|plate|train) has (?:the )?(more|fewer|fewest|most)(?: (\w+))?\? Circle(?: it)?\.|Circle the (tower|row|box|group|plate|train) with (more|fewer)(?: (\w+))?\.|Count each group\. Circle the (greatest|smallest) group\.(?: [A-C] has \d+\.)*|Who has (more|fewer) (\w+)\? Circle the name\.(?: ?[A-Z][a-z]+)+|Count each group\. Circle the group with (more|fewer)\.(?: ?[a-z]+){2}|Who made the (greater|smaller) number\? Circle the name\. ([A-Z][a-z]+) ([A-Z][a-z]+))$/.exec(t))) {
+      if (!el) return null;
+      const g = csGroups(el, m[11] ? { names: [m[12], m[13]] } : null); if (!g) return null;
+      if (m[11] && g.pic !== 'frame') return null;
+      gnoun = m[1] || m[4] || (m[8] || m[11] ? 'name' : 'group'); const w = m[2] || m[5] || m[7] || m[8] || m[10] || m[11]; gobj = m[3] || m[6] || m[9] || (/tower|train/.test(gnoun) ? 'cubes' : '');
+      if (m[8] && !(g.labs && g.labs.every(l => t.includes(l)))) return null;
+      if (/^(?:greatest|smallest|most|fewest)$/.test(w) !== g.vals.length > 2 && !/^(?:greatest|smallest)$/.test(w)) return null;
+      groups = g; kind = 'groups'; dir = /fewer|fewest|smallest/.test(w) ? 1 : -1;
+      task = m[11] ? `the name of the ${w} number` : m[10] ? `the group with ${w}` : m[8] ? `the name with ${w} ${gobj}` : m[7] ? `the ${w} group` : /est$/.test(w) ? `the ${gnoun} with the ${w}${gobj ? ' ' + gobj : ''}` : `the ${gnoun} with ${w}${gobj ? ' ' + gobj : ''}`;
+      last = `So circle ${task}.`;
+    } else return null;
+    if (pairs.length && pairs.some(p => !p)) return null;
+    if (set && (!set.every(Boolean) || set.length < 2 || set.length > 4)) return null;
+    if (kind === 'order' && set.length < 3) return null;
+    if (kind === 'order') last = dir > 0 ? 'So write the numbers from smallest to greatest.' : 'So write the numbers from greatest to smallest.';
+    const all = pairs.length ? pairs.flat() : set ? set : groups.vals.map(v => ({ v }));
+    if (all.some(n => n.v > 20)) return null;
+    const make = [], see = [], hi20 = all.some(n => n.v > 10);
+    const tool = /cube trains/.test(t) ? 'rows' : groups && groups.pic === 'row' ? 'rows' : groups && groups.pic === 'train' ? 'rows' : groups ? (groups.pic === 'tower' ? 'towers' : 'rows') : tool0;
+    const nm = (n, i) => n.word ? `${n.s} (${n.v})` : n.s;
+    const lo = Math.min(...all.map(n => n.v)) >= 10 ? 10 : 0, hi = Math.max(...all.map(n => n.v)) > 10 ? 20 : 10;
+    const ten = hi20;
+    // ---- word numbers first: "five is 5"
+    const wordStep = ns => { const w = ns.filter(n => n.word); return w.length ? { text: `${csList(w.map(n => n.s))} ${w.length > 1 ? 'are' : 'is'} ${csList(w.map(n => String(n.v)))}.` } : null; };
+    // ---- one pair (or the 2 numbers of a pick or story): Make it and See it
+    const pairSteps = (p, labs) => {
+      const [a, b] = p.map(n => n.v), mk = [], sv = [], nums = p.map(n => String(n.v)), cube = csPl;
+      const ws = wordStep(p); if (ws) mk.push(ws);
+      const for2 = labs ? [` for ${labs[0]}`, ` for ${labs[1]}`] : ['', ''];
+      if (tool === 'frames') {
+        if (!hi20) { mk.push({ text: a === 0 || b === 0 ? `Put ${cube(Math.max(a, b), 'counter')} on one ten frame. Leave the other frame empty for 0.` : `Put ${cube(a, 'counter')} on one ten frame${for2[0]} and ${b} on another${for2[1]}.`, pic: () => csFrames([a, b], { nums }) });
+          mk.push({ text: 'Match the counters row by row. Look for counters left over.', pic: () => csFrames([a, b], { nums, match: true }) }); }
+        else { const ta = Math.floor(a / 10), tb = Math.floor(b / 10);
+          mk.push({ text: `Build ${a}${for2[0]} and ${b}${for2[1]} on ten frames. A full frame is 1 ten.`, pic: () => csFrames([a, b], { nums }) });
+          mk.push(ta !== tb ? { text: `Count the full frames first: ${ta} and ${tb}. Which has more?`, pic: () => csFrames([a, b], { nums, ring: 'tens' }) }
+            : { text: `The full tens are the same. Compare the ones: ${a % 10} and ${b % 10}.`, pic: () => csFrames([a, b], { nums, ring: 'ones' }) }); }
+      } else if (tool === 'rows') {
+        mk.push({ text: `Make a row of ${cube(a, 'cube')}${for2[0]}. Make a row of ${b}${for2[1]} under it, lined up from the left.`, pic: () => csRows([a, b], { cubes: true, nums }) });
+        mk.push({ text: 'Match each cube with a cube in the other row. Look for cubes left over.', pic: () => csRows([a, b], { cubes: true, nums, match: true }) });
+      } else {
+        mk.push({ text: a === 0 || b === 0 ? `Build a tower of ${cube(Math.max(a, b), 'cube')}${for2[a ? 0 : 1]}. 0 is no cubes.` : `Build a tower of ${cube(a, 'cube')}${for2[0]} and a tower of ${cube(b, 'cube')}${for2[1]}.`, pic: () => csTowers([a, b], { nums, ten, labs }) });
+        mk.push({ text: a === 0 || b === 0 ? '0 has no cubes to match. Look for cubes left over.' : 'Stand them side by side. Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers([a, b], { nums, ten, labs, match: true }) });
       }
+      if (lineSee) {
+        sv.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${a} and ${b}.`, pic: () => csLine([a, b], lo, hi) });
+        sv.push({ text: 'The number further along is greater. Which one is further along?' });
+      } else {
+        sv.push({ text: a === 0 || b === 0 ? `Draw ${cube(Math.max(a, b), 'dot')} in one row. 0 is no dots.` : `Draw ${cube(a, 'dot')} in one row${for2[0]}. Draw ${b} under them${for2[1]}, lined up.`, pic: () => csRows([a, b], { nums }) });
+        sv.push({ text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows([a, b], { nums, match: true }) });
+      }
+      return { mk, sv };
+    };
+    const quickPair = p => { const [a, b] = p.map(n => n.v), nums = p.map(n => String(n.v));
+      return lineSee ? { text: `Ring ${a} and ${b} on a number line from ${lo} to ${hi}. ${dir > 0 ? 'The smaller number comes first.' : 'Which one is further along?'}`, pic: () => csLine([a, b], lo, hi) }
+        : { text: a === 0 || b === 0 ? `Draw ${cube(Math.max(a, b), 'dot')}. 0 is no dots. Ring any dot with no partner.` : `Draw ${a} dots and ${b} dots in 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([a, b], { nums, match: true }) }; };
+    const out = (mk, sv) => ({ type: 'compare-small', kind, vals: all.map(n => n.v), make: quick ? [] : mk, see: sv });
+    if (pairs.length) {
+      if (quick) return out([], [quickPair(pairs[0])].concat(pairs.length > 1 ? [{ text: 'Do the same for the next pair.' }] : []));
+      const r0 = pairSteps(pairs[0], names); make.push(...r0.mk); see.push(...r0.sv);
+      pairs.slice(1).forEach(p => { const [c, d] = p.map(n => n.v), nums = p.map(n => String(n.v)), ws = wordStep(p);
+        make.push({ text: `${ws ? ws.text + ' ' : ''}Do the same for ${c} and ${d}.` });
+        see.push(lineSee ? { text: `Now ring ${c} and ${d}. Which one is further along?`, pic: () => csLine([c, d], lo, hi) }
+          : { text: `Now ${c} and ${d}: draw 2 rows, lined up. Ring any dot with no partner.`, pic: () => csRows([c, d], { nums, match: true }) }); });
+      see.push({ text: last });
+      return out(make, see);
     }
-    if (quick) return { type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [see[see.length - 1]] };
-    if (lineW && then) see[1].text += then;
-    return { type: 'add-sub-2-digit-no-exchange', kind, make, see };
+    if (kind === 'pick' && set.length === 2) {
+      if (quick) return out([], [quickPair(set)]);
+      const r0 = pairSteps(set); return out(r0.mk, r0.sv.concat({ text: last }));
+    }
+    // ---- 3 or 4 numbers: pick (greatest, smallest) or order
+    if (set) {
+      const vs = set.map(n => n.v), nums = vs.map(String), L = csList(nums);
+      const ws = wordStep(set);
+      if (quick) return out([], [lineSee ? { text: `Ring ${L} on a number line from ${lo} to ${hi}. The further along, the greater.`, pic: () => csLine(vs, lo, hi) }
+        : { text: `Draw a row of dots for each number, lined up. The longest row is the greatest.`, pic: () => csRows(vs, { nums }) }]);
+      if (ws) make.push(ws);
+      if (tool === 'frames' && hi20) { const ts = vs.map(v => Math.floor(v / 10));
+        make.push({ text: `Build ${L} on ten frames. A full frame is 1 ten.`, pic: () => csFrames(vs, { nums }) });
+        make.push(new Set(ts).size === 1 ? { text: `They all have ${csPl(ts[0], 'full ten')}. Compare the ones: ${csList(vs.map(v => String(v % 10)))}.`, pic: () => csFrames(vs, { nums, ring: 'ones' }) }
+          : { text: 'Count the full frames first. More full frames is greater. Then compare the ones.', pic: () => csFrames(vs, { nums, ring: 'tens' }) });
+      } else if (tool === 'rows' || (groups && groups.pic === 'train')) {
+        make.push({ text: `Make a row of cubes for each number: ${L}. Line them up from the left.`, pic: () => csRows(vs, { cubes: true, nums }) });
+        make.push({ text: 'Compare the rows. The longest row is the greatest. The shortest row is the smallest.' });
+      } else {
+        make.push({ text: `Build towers of ${L} cubes.`, pic: () => csTowers(vs, { nums, ten }) });
+        make.push({ text: 'Stand them side by side on the table. The tallest tower is the greatest. The shortest is the smallest.' });
+      }
+      if (lineSee) { see.push({ text: `Draw a number line from ${lo} to ${hi}. Ring ${L}.`, pic: () => csLine(vs, lo, hi) }); see.push({ text: 'The further along the line, the greater the number.' }); }
+      else { see.push({ text: `Draw a row of dots for each number: ${L}. Line them up from the left.`, pic: () => csRows(vs, { nums }) }); see.push({ text: 'The longest row is the greatest. The shortest row is the smallest.' }); }
+      see.push({ text: kind === 'order' ? last : last });
+      return out(make, see);
+    }
+    // ---- groups on the card's picture: counted, never told
+    const vs = groups.vals, labs = groups.labs, gw = gobj || (groups.pic === 'tower' || groups.pic === 'train' ? 'cubes' : 'things'), two = vs.length === 2;
+    const gN = gnoun === 'group' ? 'group' : gnoun, thing = gobj ? ({ candies: 'candy', cherries: 'cherry', strawberries: 'strawberry' }[gobj] || gobj.replace(/s$/, '')) : groups.pic === 'frame' ? 'counter' : 'thing';
+    const rowsTxt = gN === 'row' ? `Draw the rows again as dots, lined up from the left.` : gN === 'name' ? `Draw a dot for each ${thing}: one row for each name, lined up.` : `Draw a dot for each ${thing}: one row for each ${gN}, lined up.`;
+    if (quick) return out([], [groups.pic === 'tower' ? (two ? { text: 'Match the cubes 1 to 1. Ring the cubes with no partner.', pic: () => csTowers(vs, { labs, match: true }) } : { text: `Stand the towers on one floor. The shortest tower has the fewest cubes.`, pic: () => csTowers(vs, { labs }) })
+      : { text: `${rowsTxt}${two ? ' Ring any dot with no partner.' : ' The longest row has the most.'}`, pic: () => csRows(vs, { labs, match: two }) }]);
+    if (groups.pic === 'frame') {
+      const ts = vs.map(v => Math.floor(v / 10));
+      make.push({ text: 'Build each number on ten frames, like the card. A full frame is 1 ten.', pic: () => csFrames(vs, { labs }) });
+      make.push(new Set(ts).size === 1 ? { text: `Both have ${csPl(ts[0], 'full frame')}. Compare the ones.`, pic: () => csFrames(vs, { labs, ring: 'ones' }) } : { text: 'Count the full frames first. Which has more?', pic: () => csFrames(vs, { labs, ring: 'tens' }) });
+    } else if (groups.pic === 'tower' || /\btowers?\b/.test(cMake)) {
+      make.push({ text: groups.pic === 'tower' ? `Build the ${vs.length} towers with cubes. Stand them side by side.` : `Make a tower of cubes for each ${gN}: 1 cube for each ${thing}. Stand them side by side.`, pic: () => csTowers(vs, { labs }) });
+      make.push(two ? { text: 'Match the cubes 1 to 1. Look for cubes left over.', pic: () => csTowers(vs, { labs, match: true }) } : { text: `Compare how tall they are. The tallest tower has the most.` });
+    } else {
+      make.push({ text: gN === 'row' ? `Make each row with cubes: 1 cube for each ${thing}.` : `Make a row of cubes for each ${gN}: 1 cube for each ${thing}.`, pic: () => csRows(vs, { cubes: true, labs }) });
+      make.push(two ? { text: 'Line up the rows from the left. Match the cubes 1 to 1. Look for cubes left over.', pic: () => csRows(vs, { cubes: true, labs, match: true }) } : { text: 'Line up the rows from the left. Compare how long they are.' });
+    }
+    see.push({ text: rowsTxt, pic: () => csRows(vs, { labs }) });
+    see.push(two ? { text: 'Draw a line from each dot to a partner. Ring any dot with no partner.', pic: () => csRows(vs, { labs, match: true }) } : { text: 'The longest row has the most. The shortest row has the fewest.' });
+    see.push({ text: last });
+    return out(make, see);
   } });
 
-  /* ---------------------------------------------------------------- measure-calculation: add, subtract and multiply lengths, masses and capacities (G1-G5)
-     Whole numbers with a metric unit (mm, cm, m, km, g, kg, mL, L), also two units together (3 L 500 mL, 4 m 50 cm). Kinds:
-     add (2 or 3 parts, a total), take-away (a whole and a part taken), take-2 (2 parts taken), part (a whole and 1 known
-     part: the other part), difference (how much taller / heavier / more, or Find the difference), multiply (N things, each
-     the same: 4 bags of 5 kg, 3 × 2 L), add-take (2 amounts put together, then 1 taken), multiply-take (N things of the same
-     amount, then 1 taken), take-multiply (a whole, then N things of the same amount taken). From a story (one sentence at a
-     time), or a bare sum (40 g + 20 g = g, Add 3 L 500 mL and 2 L 400 mL., Find 1 L − 400 mL.).
-     Make it (always open): paper strips and a ruler, a scale with weights, a measuring jug and water for small amounts;
-     base 10 blocks or place value counters for big ones; put together, take away, or side by side.
-     See it: a unit fact first when the units are different (1 L is 1,000 mL); a bar model with the unit written on each
-     part and "?" for the unknown; the column method when the card asks; a chart with 2 units (kg | g) for 2-unit amounts.
-     One So line, with no picture. Left out: True/False, says, Circle, Which, Explain, estimate, read a scale, half, double,
-     share, ÷, times as long, decimals, fractions, money, time, area, perimeter, volume in cm³, more than 1 question, and
-     stories it cannot read. */
-  const MQ_U = { mm: ['len', 1], cm: ['len', 10], m: ['len', 1000], km: ['len', 1e6], g: ['mass', 1], kg: ['mass', 1000], ml: ['cap', 1], l: ['cap', 1000] };
-  const MQ_SMALL = { cm: 'mm', m: 'cm', km: 'm', kg: 'g', l: 'ml' };   // the unit that goes with the big one: 3 L 500 mL
-  const MQ_NM = { mm: 'mm', cm: 'cm', m: 'm', km: 'km', g: 'grams', kg: 'kilograms', ml: 'milliliters', l: 'liters' };
-  const MQ_ONE = String.raw`(?<![\d,.\/])(\d{1,3}(?:,\d{3})+|\d+) ?(mm|cm|km|kg|mL|ml|m|g|L)\b(?![²³])`;
-  const mqK = u => u.toLowerCase();
-  const mqN = s => +String(s).replace(/,/g, '');
-  // the measures in the words: [{s, i, v (in mm, g or mL), d: 'len' | 'mass' | 'cap', u (unit key), us (unit as written), two (a 2-unit amount: {b, s, ub, us})}]
-  function mqAmts(w) {
-    const one = [...w.matchAll(new RegExp(MQ_ONE, 'g'))].map(m => ({ s: m[0], i: m.index, n: mqN(m[1]), u: mqK(m[2]), us: m[2] }));
-    const out = [];
-    for (let k = 0; k < one.length; k++) {
-      const a = one[k], b = one[k + 1], gap = b ? w.slice(a.i + a.s.length, b.i) : null;
-      if (b && (gap === ' ' || gap === ' and ') && MQ_SMALL[a.u] === b.u && b.n * MQ_U[b.u][1] < MQ_U[a.u][1]) {
-        out.push({ s: w.slice(a.i, b.i + b.s.length), i: a.i, v: a.n * MQ_U[a.u][1] + b.n * MQ_U[b.u][1], d: MQ_U[a.u][0], u: a.u, us: a.us, two: { b: a.n, s: b.n, ub: a.us, us: b.us } }); k++; continue; }
-      out.push({ s: a.s, i: a.i, v: a.n * MQ_U[a.u][1], d: MQ_U[a.u][0], u: a.u, us: a.us, n: a.n });
+  /* ---------------------------------------------------------------- equal-groups: equal groups, repeated addition, correspondence (K-G3)
+     Make it: counters on plates, the same number on each plate; pairs (hats and scarves) as red and blue counters, a row of
+     blue counters for each red one. See it: rings of dots, a number line with equal jumps from 0 (the end in an empty box),
+     or a table with a dot for every pair. The numbers come from the words; when the groups are only in the card's picture,
+     the plates are read from it (egRead) and the steps name no number the student must find. Sharing and grouping (early
+     division), doubles (a + a), arrays, money and angle sums are left to their own types. */
+  function egEls(S) {   // every shape of an svg with its box in the outer svg's frame (nested svgs, translate / scale groups)
+    const els = [];
+    S.querySelectorAll('rect, circle, ellipse, line, polygon, polyline, path').forEach(e => {
+      if (e.closest('defs, marker, clipPath, mask, pattern, text')) return;
+      const t = e.tagName.toLowerCase(), A = k => parseFloat(e.getAttribute(k)) || 0, fill = e.getAttribute('fill') || (t === 'line' || t === 'polyline' ? 'none' : '#000');
+      let b = null;
+      if (t === 'rect') b = [A('x'), A('y'), A('x') + A('width'), A('y') + A('height')];
+      else if (t === 'circle') b = [A('cx') - A('r'), A('cy') - A('r'), A('cx') + A('r'), A('cy') + A('r')];
+      else if (t === 'ellipse') b = [A('cx') - A('rx'), A('cy') - A('ry'), A('cx') + A('rx'), A('cy') + A('ry')];
+      else if (t === 'line') b = [Math.min(A('x1'), A('x2')), Math.min(A('y1'), A('y2')), Math.max(A('x1'), A('x2')), Math.max(A('y1'), A('y2'))];
+      else if (t === 'path') b = coPathBox(e.getAttribute('d'));
+      else { const v = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number).filter(z => !isNaN(z)); if (v.length >= 4) { const xs = v.filter((_, k) => k % 2 === 0), ys = v.filter((_, k) => k % 2); b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; } }
+      if (!b || !b.every(z => isFinite(z))) return;
+      for (let q = e.parentElement; q && q !== S; q = q.parentElement) {
+        const tg = q.tagName.toLowerCase(); let ox = 0, oy = 0, sx = 1, sy = 1;
+        if (tg === 'svg') { const v = String(q.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), qw = parseFloat(q.getAttribute('width')), qh = parseFloat(q.getAttribute('height'));
+          ox = parseFloat(q.getAttribute('x')) || 0; oy = parseFloat(q.getAttribute('y')) || 0;
+          if (v.length === 4 && qw && qh) { sx = qw / v[2]; sy = qh / v[3]; ox -= v[0] * sx; oy -= v[1] * sy; } }
+        else { const tr = String(q.getAttribute('transform') || ''), m1 = /translate\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr), m2 = /scale\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr);
+          if (m2) { sx = +m2[1]; sy = m2[2] ? +m2[2] : sx; } if (m1) { ox = +m1[1]; oy = +(m1[2] || 0); } }
+        b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy];
+      }
+      els.push({ t, fill, b, w: b[2] - b[0], h: b[3] - b[1], x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, e });
+    });
+    return els;
+  }
+  // the groups in the card's one picture: plates, rings, bags or dice (a big closed shape) each holding like objects.
+  // Returns {groups: [count per group, left to right, top to bottom]} or null (no clear groups).
+  function egRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1) return null;
+    const els = egEls(svgs[0]); if (els.length < 4) return null;
+    const inside = (p, c) => p !== c && p.x > c.b[0] && p.x < c.b[2] && p.y > c.b[1] && p.y < c.b[3] && p.w * p.h < .5 * c.w * c.h;
+    const boxIn = (p, c) => p.b[0] >= c.b[0] - 1 && p.b[2] <= c.b[2] + 1 && p.b[1] >= c.b[1] - 1 && p.b[3] <= c.b[3] + 1;
+    const closed = x => x.t !== 'line' && x.t !== 'polyline';
+    // a container is big (both sides 30 or more) and closed; a plate's inner rim is part of its plate
+    const kids = c => els.filter(p => inside(p, c) && closed(p) && !(Math.abs(p.x - c.x) < .1 * c.w && p.w > .6 * c.w));
+    let cand = els.filter(x => closed(x) && x.w >= 30 && x.h >= 30);
+    cand = cand.filter(c => !cand.some(o => o !== c && boxIn(c, o) && Math.abs(c.x - o.x) < .1 * o.w && Math.abs(c.y - o.y) < .1 * o.h && c.w > .6 * o.w && o.w * o.h >= c.w * c.h));   // a plate's rim is part of its plate
+    const full = cand.filter(c => kids(c).length);   // a container holds something (a big counter does not) ...
+    cand = cand.filter(c => full.includes(c) || (full.length >= 2 && full.every(o => Math.abs(o.w - c.w) < .1 * o.w && Math.abs(o.h - c.h) < .1 * o.h) && !full.some(o => boxIn(c, o) || boxIn(o, c))));   // ... or is an empty plate like the others
+    const S0 = svgs[0], vb = String(S0.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), VA = vb.length === 4 ? vb[2] * vb[3] : 1e9;
+    cand = cand.filter(c => { const inn = cand.filter(o => o !== c && boxIn(o, c)); return !(inn.length >= 2 && (c.w * c.h > .5 * VA || inn.filter(o => kids(o).length >= 2).length >= 2)); });   // a frame round other containers is not a group
+    cand = cand.filter(c => !cand.some(o => o !== c && boxIn(c, o)));   // only the outer containers
+    if (cand.length < 2) return null;
+    const leaves = els.filter(x => !cand.includes(x) && !cand.some(c => boxIn(c, x)) && !(x.w >= 30 && x.h >= 30 && cand.some(c => boxIn(x, c) && Math.abs(x.w - c.w) < .3 * c.w)));   // shapes that are not containers or rims
+    const groups = cand.map(c => {
+      const L = leaves.filter(p => inside(p, c) && closed(p));
+      const par = L.map((_, i) => i), f = i => par[i] === i ? i : (par[i] = f(par[i]));
+      const one = (P, Q) => { const p = P.b, q = Q.b, ix = Math.min(p[2], q[2]) - Math.max(p[0], q[0]), iy = Math.min(p[3], q[3]) - Math.max(p[1], q[1]);   // parts of one object overlap a lot (counters side by side only touch)
+        if (ix < -1 || iy < -1) return false; if (P.t !== Q.t) return true;   // touching parts of another kind (a candy's wrapper ends)
+        if (ix <= 0 || iy <= 0) return false; return ix * iy > .4 * Math.min(P.w * P.h, Q.w * Q.h) || (P.x > q[0] && P.x < q[2] && P.y > q[1] && P.y < q[3]) || (Q.x > p[0] && Q.x < p[2] && Q.y > p[1] && Q.y < p[3]); };
+      for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) if (one(L[i], L[j])) par[f(i)] = f(j);
+      const cl = {}; L.forEach((e, i) => { (cl[f(i)] = cl[f(i)] || []).push(e); });
+      const objs = Object.values(cl).map(K => { const b = [Math.min(...K.map(e => e.b[0])), Math.min(...K.map(e => e.b[1])), Math.max(...K.map(e => e.b[2])), Math.max(...K.map(e => e.b[3]))]; return { w: b[2] - b[0], h: b[3] - b[1] }; });
+      return { c, objs };
+    });
+    const all = groups.reduce((a, g) => a.concat(g.objs), []); if (!all.length) return null;
+    const med = all.map(o => o.w * o.h).sort((p, q) => p - q)[all.length >> 1];
+    if (all.some(o => o.w * o.h > 5 * med || o.w * o.h < med / 5)) return null;   // one kind of object only
+    if (groups.some(g => g.objs.length > 12)) return null;
+    // left to right, then top to bottom (rows of containers)
+    groups.sort((p, q) => Math.abs(p.c.y - q.c.y) > Math.min(p.c.h, q.c.h) / 2 ? p.c.y - q.c.y : p.c.x - q.c.x);
+    if (groups.length > 10) return null;
+    return { groups: groups.map(g => g.objs.length) };
+  }
+  const egS = (n, w, p) => `${n} ${n === 1 ? w : (p || w + 's')}`;
+  // plates (Make it) or rings (See it, o.sketch), one per group, with its counters; o.labels[i]: a number or 'box' under plate i;
+  // o.hi: plate i outlined in gold; o.cols: counter colors; o.add[i]: the last o.add[i] counters of plate i in gold (added)
+  function egPlates(groups, o) {
+    o = o || {}; const n = groups.length, per = Math.min(n, 5), mx = Math.max(1, ...groups), pr = mx > 6 ? 5 : mx > 4 ? 3 : mx > 1 ? 2 : 1, rws = Math.ceil(mx / pr);
+    const sk = !!o.sketch, r = sk ? 9 : 12, sp = sk ? 26 : 30, pw = Math.max(110, pr * sp + 34), ph = Math.max(84, rws * sp + 30), gx = 24, lab = o.labels ? 52 : 0;
+    const W = 20 + per * (pw + gx), rowsP = Math.ceil(n / per), H = 16 + rowsP * (ph + lab + 18);
+    let s = '';
+    groups.forEach((c, i) => {
+      const px = 20 + (i % per) * (pw + gx), py = 12 + Math.floor(i / per) * (ph + lab + 18), cx = px + pw / 2, cy = py + ph / 2, hi = o.hi === i || (o.hi === 'all');
+      s += sk ? `<ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}" fill="none" stroke="${hi ? GOLD : '#3A3F47'}" stroke-width="${hi ? 4 : 2.6}"/>`
+        : `<ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${hi ? GOLD : INK}" stroke-width="${hi ? 4.5 : 2.4}"/><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2 - 10}" ry="${ph / 2 - 9}" fill="none" stroke="#C9D0DA" stroke-width="1.5"/>`;
+      const rr = Math.ceil(c / pr);
+      for (let k = 0; k < c; k++) { const row = Math.floor(k / pr), inRow = Math.min(pr, c - row * pr), dx = cx + ((k % pr) - (inRow - 1) / 2) * sp, dy = cy + (row - (rr - 1) / 2) * sp;
+        const added = o.add && o.add[i] && k >= c - o.add[i], col = added ? '#F2B705' : (o.cols ? o.cols[i] : (sk ? '#3A3F47' : RED));
+        s += sk ? `<circle cx="${dx}" cy="${dy}" r="${r}" fill="${col}"${added ? ` stroke="${GOLD}" stroke-width="2.5"` : ''}/>` : DOT(dx, dy, r, col, added); }
+      if (o.labels && o.labels[i] != null) { const L = o.labels[i];
+        s += L === 'box' ? `<rect x="${cx - 28}" y="${py + ph + 8}" width="56" height="40" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(cx, py + ph + 28, L, { size: 24, w: 600, fill: '#5F6B7A' }); }
+    });
+    return svg(Math.max(W, 160), H, s);
+  }
+  // each group as a row of counters, one row under the other, lined up on the left (to see equal lengths)
+  function egRows(groups, o) {
+    o = o || {}; const sp = 34, r = 13, x0 = 70, mx = Math.max(1, ...groups), W = x0 + mx * sp + 40, H = 20 + groups.length * 46;
+    let s = `<line x1="${x0 - 22}" x2="${x0 - 22}" y1="8" y2="${H - 8}" stroke="${MUTE}" stroke-width="3"/>`;
+    groups.forEach((c, i) => { const y = 32 + i * 46; s += txt(30, y, '', {});
+      for (let k = 0; k < c; k++) s += DOT(x0 + k * sp, y, r, o.sketch ? '#3A3F47' : RED);
+      if (o.boxes) s += `<rect x="${x0 + mx * sp - 6}" y="${y - 18}" width="42" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; });
+    if (o.end) { const xe = x0 + (groups[0] - 1) * sp + r + 6; s += `<line x1="${xe}" x2="${xe}" y1="8" y2="${H - 8}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>`; }
+    return svg(W + (o.boxes ? 40 : 0), H, s);
+  }
+  // a number line from 0 with n jumps of a; o.end: 'box' (the end in an empty box) or 'show'; o.hi: the jumps in gold, o.labels: tick labels
+  function egJumps(n, a, o) {
+    o = o || {}; const end = n * a, W = Math.max(460, Math.min(680, 70 * n + 80)), x0 = 34, X = v => x0 + v * (W - 74) / end, Y = 150;
+    let s = defs + `<line x1="${x0 - 14}" x2="${W - 18}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let k = 0; k <= n; k++) { const v = k * a, x = X(v);
+      s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`;
+      if (k === n && o.end === 'box') s += `<rect x="${x - 26}" y="${Y + 16}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`;
+      else if (k === 0 || o.labels || (k === n && o.end === 'show')) s += txt(x, Y + 34, v, { size: n > 8 ? 17 : 21, w: k === n && o.end === 'show' ? 700 : 500, fill: k === n && o.end === 'show' ? RED : '#444' }); }
+    for (let k = 0; k < n; k++) { const p = X(k * a), q = X((k + 1) * a), mx = (p + q) / 2, h = Math.min(44, (q - p) * .55);
+      s += `<path d="M${p} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${q} ${Y - 6}" fill="none" stroke="${o.hi ? GOLD : BLUE}" stroke-width="${o.hi ? 4 : 3}" ${o.hi ? '' : `marker-end="url(#cpaAh)"`}/>`;
+      if (o.size) s += txt(mx, Y - 16 - h, '+' + a, { size: n > 8 ? 15 : 19, w: 600, fill: '#5F6B7A' }); }
+    const top = Math.floor(Y - 34 - Math.min(44, (X(a) - X(0)) * .55));
+    return svgV(W, top, 206 - top, s);
+  }
+  // two sums on one scale (do they end at the same number?): each {n, a}
+  function egJumps2(p, q) {
+    const end = Math.max(p.n * p.a, q.n * q.a), W = 620, x0 = 34, X = v => x0 + v * (W - 74) / end;
+    let s = '';
+    [[p, 100, RED], [q, 230, BLUE]].forEach(([z, Y, col]) => { s += `<line x1="${x0 - 14}" x2="${W - 18}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+      for (let k = 0; k <= z.n; k++) { const x = X(k * z.a); s += `<line x1="${x}" x2="${x}" y1="${Y - 8}" y2="${Y + 8}" stroke="${INK}" stroke-width="2"/>`; if (k < z.n) s += txt(x, Y + 30, k * z.a, { size: 20, w: 500, fill: '#444' }); }
+      s += `<rect x="${X(z.n * z.a) - 24}" y="${Y + 12}" width="48" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+      for (let k = 0; k < z.n; k++) { const a = X(k * z.a), b = X((k + 1) * z.a), mx = (a + b) / 2, h = Math.min(34, (b - a) * .5); s += `<path d="M${a} ${Y - 5}Q${mx} ${Y - 5 - h * 2} ${b} ${Y - 5}" fill="none" stroke="${col}" stroke-width="3"/>`; } });
+    return svg(W, 280, s);
+  }
+  // pairs: a red counters (the first things) each with a row of b blue counters (the second things); stage 0 red only, 1 red and
+  // the b blue set aside, 2 a row of blue for each red, 3 with the running count (the last in a box)
+  function egPairs(a, b, stage, n1, n2) {
+    const sp = 40, r = 14, x0 = 50, y0 = (stage === 1 ? 90 : 40) + (n1 ? 30 : 0), W = x0 + 80 + Math.max(b, 3) * sp + 120, H = y0 + a * 50 + 10;
+    let s = '';
+    for (let i = 0; i < a; i++) { const y = y0 + i * 50; s += DOT(x0, y, r + 2, RED);
+      if (stage >= 2) { s += `<line x1="${x0 + r + 4}" x2="${x0 + 52}" y1="${y}" y2="${y}" stroke="${MUTE}" stroke-width="2.5"/>`; for (let k = 0; k < b; k++) s += DOT(x0 + 72 + k * sp, y, r, BLUE); }
+      if (stage === 3) { const xl = x0 + 72 + b * sp + 30; s += i === a - 1 ? `<rect x="${xl - 26}" y="${y - 19}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(xl, y + 1, (i + 1) * b, { size: 22, w: 600, fill: '#5F6B7A' }); } }
+    if (stage === 1) for (let k = 0; k < b; k++) s += DOT(x0 + 92 + k * sp, 34 + (n1 ? 30 : 0), r, BLUE);
+    if (n1) s += txt(x0, 18, n1, { size: 20, w: 600, fill: RED });
+    if (n2 && stage >= 1) s += txt(stage === 1 ? x0 + 92 + (b - 1) * sp / 2 : x0 + 72 + (b - 1) * sp / 2, stage === 1 ? 26 : 18, n2, { size: 20, w: 600, fill: BLUE, anchor: 'middle' });
+    return svg(W, Math.max(H, 120), s);
+  }
+  // the table of every pair: a rows (red, the first things) by b columns (blue); o.dots: a dot in each box; o.counts: running count at the right (the last in a box)
+  function egTable(a, b, o) {
+    o = o || {}; const c = 56, x0 = 78, y0 = 66 + (o.n2 ? 30 : 0), W = x0 + b * c + (o.counts ? 90 : 20), H = y0 + a * c + 14 + (o.n1 ? 30 : 0);
+    let s = '';
+    if (o.n2) s += txt(x0 + b * c / 2, 18, o.n2, { size: 20, w: 600, fill: BLUE });
+    if (o.n1) s += txt(x0 - 30, y0 + a * c + 30, o.n1, { size: 20, w: 600, fill: RED, anchor: 'start' });
+    for (let k = 0; k < b; k++) s += DOT(x0 + k * c + c / 2, y0 - 28, 15, BLUE) + txt(x0 + k * c + c / 2, y0 - 27, k + 1, { size: 15, fill: '#fff' });
+    for (let i = 0; i < a; i++) { const y = y0 + i * c; s += DOT(x0 - 30, y + c / 2, 15, RED) + txt(x0 - 30, y + c / 2 + 1, i + 1, { size: 15, fill: '#fff' });
+      for (let k = 0; k < b; k++) { s += `<rect x="${x0 + k * c}" y="${y}" width="${c}" height="${c}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+        if (o.dots) s += DOT(x0 + k * c + c / 2 - 9, y + c / 2, 8, RED) + DOT(x0 + k * c + c / 2 + 9, y + c / 2, 8, BLUE); }
+      if (o.counts) { const xl = x0 + b * c + 44; s += i === a - 1 ? `<rect x="${xl - 26}" y="${y + c / 2 - 19}" width="52" height="38" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : txt(xl, y + c / 2 + 1, (i + 1) * b, { size: 22, w: 600, fill: '#5F6B7A' }); } }
+    return svg(W, H, s);
+  }
+  const egSing = w => { w = String(w); if (/^shorts$/.test(w)) return 'pair of shorts'; if (/ves$/.test(w)) return w.replace(/ves$/, 'f'); if (/(ch|sh|x|ss)es$/.test(w)) return w.replace(/es$/, ''); if (/ies$/.test(w)) return w.replace(/ies$/, 'y'); return w.replace(/s$/, ''); };
+  T.push({ id: 'equal-groups', match(t, ctx) {
+    ctx = ctx || {}; const mode = ctx.mode, quick = mode === 'quick';
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    if (/share|divid|grouping|sharing|half|halv|quarter|third|fraction|money|dollars|coin|angle|degree|doubl|perimeter|hours|(?:^|-)time(?:-|$)|odd-and-even|count-objects|tens|count-in-10s|ratio/.test(lid.replace(/^(pk|k|g\d)-/, '')) && !/equal-and-unequal-parts/.test(lid)) return null;
+    if (/\bdh\b|dirhams?|riyals?|\bQR\b|°|\bkg\b|\bcm\b|\bm\b|hours?\b|\bshare|shared|\bdouble|odd|even|half|fourth|third|÷|\d\/\d|\d\.\d|Circle all the additions|\barray\b/i.test(t)) return null;
+    const out = (kind, make, see) => ({ type: 'equal-groups', kind, make: quick ? [] : make, see });
+    const say = /([A-Z][a-z]+) says,?:? “([^”]*)”/.exec(t), name = say ? say[1] : '';
+    const tf = /True\s*False|Yes\s*No|correct\?|right\?/i.test(t) && !!say;
+
+    /* ---- correspondence: every pair of one thing and another (how many ways, outfits, combinations) */
+    const ways = /outfits|combinations/i.test(t) || (/how-many-ways|correspondence/.test(lid) && /\bways\b|How many (meals|drinks|ice creams|sandwiches|choices|pizzas)\b/i.test(t));
+    if (ways) {
+      if (/same combination|samedifferent/i.test(t)) return null;
+      const SKIP = /^(ways?|combinations?|outfits?|meals?|choices|of|more|kinds?)$/i;
+      const tq = t.replace(/“[^”]*”/g, ' ');
+      const items = [...t.replace(/\d+ \+ \d+/g, ' ').matchAll(/(\d+) (?:kinds of )?([a-z]+)(?! of each)/gi)].map(m => ({ n: +m[1], w: m[2].toLowerCase() })).filter(x => !SKIP.test(x.w) && x.n > 1);
+      const tot = /(\d+) (?:ways|combinations)\b/i.exec(tq), askN = /How many (\w+(?: creams)?)\?/i.exec(t);
+      const uniq = []; items.forEach(x => { if (!uniq.some(u => u.w === x.w)) uniq.push(x); });
+      if (/× ×|\d+ × \d+ × \d+/.test(t) || uniq.length > 2) return null;   // 3 kinds of thing: not here
+      if (tot && uniq.length === 1 && askN) {   // missing number: 3 hats, 12 ways: how many scarves?
+        const a = uniq[0].n, T0 = +tot[1], p1 = uniq[0].w, s1 = egSing(p1), p2 = askN[1].toLowerCase(), s2 = egSing(p2);
+        if (!a || T0 % a || T0 / a > 10 || a > 10) return null;
+        const b = T0 / a;
+        return out('ways-missing', [
+          { text: `Make ${a} red counters, one for each ${s1}.`, pic: () => egPairs(a, 1, 0, p1, p2) },
+          { text: `Give each red counter 1 blue counter for a ${s2}. That makes ${a} ways.`, pic: () => egPairs(a, 1, 2, p1, p2) },
+          { text: `Give each red counter 1 more blue counter. Count the ways in ${a}s.`, pic: () => egPairs(a, Math.min(2, b), 2, p1, p2) },
+          { text: `Stop at ${T0} ways. Count the blue counters in 1 row.` }],
+          [{ text: `Count up in ${a}s to ${T0} on a number line.`, pic: () => egJumps(b, a, { end: 'show', labels: true }) },
+           { text: `Count the jumps. Each jump is 1 more ${s2}.`, pic: () => egJumps(b, a, { end: 'show', labels: true, hi: true }) }]);
+      }
+      if (uniq.length !== 2 || tot) return null;
+      const [A, B] = uniq, a = A.n, b = B.n, s1 = egSing(A.w), s2 = egSing(B.w), p1 = A.w, p2 = B.w;
+      if (a < 1 || b < 1 || a > 8 || b > 8) return null;
+      const wm = /\b(outfits|meals|combinations|choices|sandwiches|ice creams|pizzas)\b/i.exec(tq) || /\b(outfits|meals|combinations|choices)\b/i.exec(t), what = wm ? egSing(wm[1].toLowerCase()) : 'way';
+      const claim = say && /(\d+)\s*(?:outfits|ways|choices|combinations)/.exec(say[2]);
+      const mk = [{ text: `Make ${a} red counters, one for each ${s1}.`, pic: () => egPairs(a, b, 0, p1, p2) },
+        { text: `Make ${b} blue counters, one for each ${s2}.`, pic: () => egPairs(a, b, 1, p1, p2) },
+        { text: `Give each red counter a row of ${b} blue counters. Each red and blue pair is 1 ${what}.`, pic: () => egPairs(a, b, 2, p1, p2) },
+        { text: `Count the pairs in ${b}s, row by row.`, pic: () => egPairs(a, b, 3, p1, p2) }];
+      const sp = [{ text: `Draw a table. Put the ${p1} down the side and the ${p2} across the top.`, pic: () => egTable(a, b, { n1: p1, n2: p2 }) },
+        { text: `Draw a dot in every box. Each dot is 1 ${what}.`, pic: () => egTable(a, b, { dots: true, n1: p1, n2: p2 }) },
+        { text: `Count the dots in ${b}s, row by row. Write the last number.`, pic: () => egTable(a, b, { dots: true, counts: true, n1: p1, n2: p2 }) }];
+      if (claim) { mk.push({ text: `Is it ${claim[1]}, as ${name} says?` }); sp.push({ text: `Is it ${claim[1]}, as ${name} says?` }); }
+      return out('ways', mk, sp);
     }
+
+    /* ---- repeated addition: 3 + 3 + 3 + 3 = (two sums: do they make the same?) */
+    const sums = [...t.matchAll(/(?<![+×−-]\s?)(?<![\d.,])(\d{1,3})((?:\s*\+\s*\1(?![\d,]|\.\d))+)(?!\s*[+−×-]\s*\d)(\s*=(?:\s*(\d+)(?![\d,]|\.\d|\s*[+−×-]))?)?/g)].map(m => ({ a: +m[1], n: (m[2].match(/\+/g) || []).length + 1, eq: !!m[3], tot: m[4] != null ? +m[4] : null, i: m.index, end: m.index + m[0].length }));
+    const core = /recognise-equal-groups|add-equal-groups|introduce-the-multiplication-symbol|multiplication-sentences|multiplication-equal-groups|make-equal-groups$/.test(lid);
+    const grpW = /equal groups|groups? of|in each|on each|each (?:plate|box|bag|tower|hand|rod)\b|lots of|plates?\b|×/i.test(t);
+    const S1 = sums.filter(z => z.n >= 3 || (z.n === 2 && (core || grpW)));
+    if (S1.length) {
+      if (/Draw an array|Circle\b(?! True)/i.test(t)) return null;
+      if (S1.some(z => z.a > 12 || z.n > 10)) return null;
+      if (S1.length === 2 && S1[0].a * S1[0].n === S1[1].a * S1[1].n && S1[0].a !== S1[1].a) {   // 5 + 5 = 2 + 2 + 2 + 2 + 2: both make the same?
+        const [p, q] = S1, P = `${p.a} + `.repeat(p.n - 1) + p.a, Q = `${q.a} + `.repeat(q.n - 1) + q.a;
+        return out('rep-two', [{ text: `Make ${P}: ${egS(p.n, 'plate')} with ${p.a} counters on each.`, pic: () => egPlates(Array(p.n).fill(p.a)) },
+          { text: `Make ${Q}: ${egS(q.n, 'plate')} with ${q.a} counters on each.`, pic: () => egPlates(Array(q.n).fill(q.a), { cols: Array(q.n).fill(BLUE) }) },
+          { text: 'Count all the counters in each set. Are they the same?' }],
+          [{ text: `Draw both on number lines from 0: ${egS(p.n, 'jump')} of ${p.a}, then ${egS(q.n, 'jump')} of ${q.a}.`, pic: () => egJumps2(p, q) },
+           { text: 'Write where each one lands. Do they land on the same number?' }]);
+      }
+      if (S1.length > 1) return null;
+      const z = S1[0], a = z.a, n = z.n;
+      const after = t.slice(z.end), before = t.slice(0, z.i);
+      if (/\d\s*×\s*$/.test(t)) return null;   // 4 + 4 + 4 = 3 × ☐: the size is asked, not the groups
+      const timesAsk = /×/.test(t) && !/\d\s*×\s*\d/.test(t) && !/×\s*\d+\s*=\s*\d/.test(t.replace(/×\s*\d+\s*=\s*$/, ''));
+      const groupsAsk = /(?:^|[^\d\s]\s*)(?:equal )?groups of\b|is lots of/i.test(t) && !/\d+ (?:equal )?groups of \d/.test(t.replace(/groups of \d+(?= \d+ \+)/, ''));
+      const totalAsk = z.eq && z.tot == null;
+      if (!timesAsk && !groupsAsk && !totalAsk && !tf) return null;
+      if (/×\s*\d/.test(t) && !/×\s*\d+\s*=?\s*$/.test(t) && !/× \d+ =\s*$/.test(t) && timesAsk) { /* "× 4 =": the size is given */ }
+      const findN = timesAsk || groupsAsk, ones = n === 1 ? '' : 's';
+      const word = /cubes?/.test(t) && /tower|rod/.test(t) ? 'cubes' : 'counters';
+      const Pf = Array(n).fill(a), each = a === 1 ? 'counter' : word;
+      const mk = [{ text: findN ? `Put out a plate for each ${a} in the addition. Put ${a} ${each} on each plate.` : `Put out ${n} plate${ones}. Put ${a} ${each} on each plate.`, pic: () => egPlates(Pf) }];
+      if (findN) mk.push({ text: 'Count the plates. That is the number of groups.', pic: () => egPlates(Pf, { hi: 'all' }) });
+      if (totalAsk) mk.push({ text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(Pf, { labels: Pf.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a) }) });
+      const sp = /\bDraw a picture|\bDraw (?:them|the groups)/i.test(t) ? [{ text: findN ? `Draw a ring for each ${a} in the addition. Draw ${a} dot${a === 1 ? '' : 's'} in each ring.` : `Draw ${n} ring${ones}. Draw ${a} dot${a === 1 ? '' : 's'} in each ring.`, pic: () => egPlates(Pf, { sketch: true }) }] : [];
+      sp.push({ text: findN ? `Draw a number line. Draw a jump of ${a} for each ${a} in the addition.` : `Draw a number line from 0. Draw ${n} jump${ones} of ${a}.`, pic: () => egJumps(n, a, { end: totalAsk ? 'box' : z.tot != null ? 'show' : 'box', labels: true, size: true }) });
+      if (findN) sp.push({ text: timesAsk ? 'Count the jumps. The number of jumps comes first in the ×.' : 'Count the jumps. That is the number of groups.', pic: () => egJumps(n, a, { end: z.tot != null ? 'show' : 'box', labels: true, hi: true }) });
+      else if (totalAsk) sp.push({ text: 'Write the number where the last jump lands.' });
+      if (tf) { const c = `Is it what ${name} says?`; mk.push({ text: c }); sp.push({ text: c }); }
+      if (quick) return out('rep', [], [{ text: findN ? `Draw a jump of ${a} for each ${a}. Count the jumps.` : `Draw ${n} jump${ones} of ${a} from 0. Write where you land.`, pic: () => egJumps(n, a, { end: z.tot != null ? 'show' : 'box', labels: true, size: true }) }]);
+      return out('rep', mk, sp);
+    }
+    if (sums.length) return null;
+
+    /* ---- groups from the words: 4 equal groups of 3, 7 plates with 4 on each plate, 3 equal groups. 6 in each group */
+    let g = null, m;
+    if ((m = /(\d+) (?:equal )?groups of (\d+)(?! [a-z]+ (?:and|more))/.exec(t)) && !(say && say.index < m.index && m.index < say.index + say[0].length)) g = { n: +m[1], a: +m[2] };
+    else if ((m = /(\d+) equal groups\. (\d+) in each group/.exec(t))) g = { n: +m[1], a: +m[2] };
+    else if ((m = /(\d+) (plates|bags|boxes)\. (?:There are )?(\d+) (?:[a-z]+ )?(?:on|in) each (?:plate|bag|box)/i.exec(t))) g = { n: +m[1], a: +m[3], w: m[2] };
+    else if ((m = /There are (\d+) (plates|bags|boxes)\. There are (\d+) ([a-z]+) on each/i.exec(t))) g = { n: +m[1], a: +m[3], w: m[2] };
+    const quickPic = quick && !g;
+    const two = [...t.replace(/“[^”]*”/g, ' ').matchAll(/(\d+) (?:equal )?groups of (\d+)/g)];
+    if (two.length === 2 && !/and \d+ more/.test(t) && tf === false && /same number|same total|True\s*False/i.test(t)) {
+      const p = { n: +two[0][1], a: +two[0][2] }, q = { n: +two[1][1], a: +two[1][2] };
+      if (Math.max(p.n, q.n) > 10 || Math.max(p.a, q.a) > 12 || !p.a || !q.a) return null;
+      return out('groups-two', [{ text: `Make ${egS(p.n, 'group')} of ${p.a}: ${egS(p.n, 'plate')} with ${p.a} counters on each.`, pic: () => egPlates(Array(p.n).fill(p.a)) },
+        { text: `Make ${egS(q.n, 'group')} of ${q.a}: ${egS(q.n, 'plate')} with ${q.a} counters on each.`, pic: () => egPlates(Array(q.n).fill(q.a), { cols: Array(q.n).fill(BLUE) }) },
+        { text: 'Count all the counters in each set. Are they the same?' }],
+        [{ text: `Draw both on number lines from 0: ${egS(p.n, 'jump')} of ${p.a}, then ${egS(q.n, 'jump')} of ${q.a}.`, pic: () => egJumps2(p, q) },
+         { text: 'Write where each one lands. Do they land on the same number?' }]);
+    }
+    if (g) {
+      if (/Draw more|more counters|and \d+ more/i.test(t)) return null;
+      if (/\d+\s*×\s*\d/.test(t) || /Ring|Circle groups|Share|Put the \d+|Move/i.test(t)) return null;
+      const { n, a } = g; if (n < 1 || n > 10 || a > 12) return null;
+      const draw = /\bDraw\b|\bMake \d+ equal groups/i.test(t), totalAsk = /altogether|in all|how many|Find how many|=\s*$|=\s*[A-Za-z]/i.test(t) || /×\s*=/.test(t);
+      const pickPic = /Circle the picture|Circle all the pictures|Match/i.test(t);
+      if (tf) return null;
+      if (!draw && !totalAsk && !pickPic) return null;
+      const Pf = Array(n).fill(a), cnt = a === 1 ? 'counter' : 'counters';
+      const mk = [{ text: a === 0 ? `Put out ${egS(n, 'plate')}. Put 0 counters on each plate.` : `Put out ${egS(n, 'plate')}. Put ${a} ${cnt} on each plate.`, pic: () => egPlates(Pf) }];
+      const sp = [];
+      if (pickPic) { sp.push({ text: `Look at each picture. Find ${egS(n, 'group')} with ${a} in each group.`, pic: () => egPlates(Pf, { sketch: true }) }); return out('groups-pick', mk, sp); }
+      if (a === 0) { mk.push({ text: 'Count the counters on all the plates.' }); sp.push({ text: `Draw ${egS(n, 'ring')}. Draw no dots in them.`, pic: () => egPlates(Pf, { sketch: true }) }, { text: 'Count the dots in all the rings.' }); return out('groups', mk, sp); }
+      if (draw) sp.push({ text: `Draw ${egS(n, 'ring')}. Draw ${a} dot${a === 1 ? '' : 's'} in each ring.`, pic: () => egPlates(Pf, { sketch: true }) });
+      if (totalAsk) { mk.push({ text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(Pf, { labels: Pf.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a) }) });
+        sp.push({ text: `Draw a number line from 0. Draw ${egS(n, 'jump')} of ${a}.`, pic: () => egJumps(n, a, { end: 'box', labels: true, size: true }) }, { text: 'Write the number where the last jump lands.' }); }
+      return out('groups', mk, sp);
+    }
+
+    /* ---- missing number with counters: 3 × ☐ = 12, ☐ × 4 = 8 (G1) */
+    if ((m = /^(?:.*?)(?:(\d+)\s*×\s*=\s*(\d+)|×\s*(\d+)\s*=\s*(\d+))\s*$/.exec(t)) && /Use counters/i.test(t)) {
+      if (m[1]) { const n = +m[1], T0 = +m[2]; if (!n || T0 % n || T0 / n > 10) return null; const a = T0 / n;
+        return out('missing', [{ text: `Put out ${egS(n, 'plate')}. Count out ${T0} counters.`, pic: () => egPlates(Array(n).fill(0)) },
+          { text: 'Put the counters on the plates, 1 on each plate in turn, until none are left.', pic: () => egPlates(Array(n).fill(a)) },
+          { text: 'Count the counters on 1 plate.', pic: () => egPlates(Array(n).fill(a), { hi: 0 }) }],
+          [{ text: `Draw ${egS(n, 'ring')}. Draw ${T0} dots, 1 in each ring in turn.`, pic: () => egPlates(Array(n).fill(a), { sketch: true }) }, { text: 'Count the dots in 1 ring.' }]); }
+      const a = +m[3], T0 = +m[4]; if (!a || T0 % a || T0 / a > 10) return null; const n = T0 / a;
+      return out('missing', [{ text: `Count out ${T0} counters.`, pic: () => loosePic(T0) },
+        { text: `Put ${a} counters on a plate. Fill more plates with ${a} until none are left.`, pic: () => egPlates(Array(n).fill(a)) },
+        { text: 'Count the plates.' }],
+        [{ text: `Count up in ${a}s to ${T0} on a number line.`, pic: () => egJumps(n, a, { end: 'show', labels: true, size: true }) }, { text: 'Count the jumps.', pic: () => egJumps(n, a, { end: 'show', labels: true, hi: true }) }]);
+    }
+
+    /* ---- groups in the card's picture: plates, rings, bags, dice (only in lessons on equal groups and the early times tables) */
+    if (!/recognise-equal-groups|add-equal-groups|make-equal-groups$|introduce-the-multiplication-symbol|multiplication-sentences|multiplication-equal-groups|equal-and-unequal-parts|k-equal-parts|the-(?:2|3|4|5|10)-times-table$|multiply-by-[34]$|multiples-of-2$|multiply-by-1-and-0/.test(lid)) return null;
+    if (/\d\s*×\s*\d/.test(t)) return null;
+    const R = egRead(ctx.el);
+    const groupsAsk = /equal groups of|groups of\s*(?:$|[.=]|\d+ =|altogether|in all)|groups (?:in each|of \d+ =)|Count the groups|How many groups of \d+\?|Describe the|Count the (?:shoes|eggs|groups of)|boxes in each box/i.test(t) && !/\d+ (?:equal )?groups of \d+\s*(?:$|\.|[A-Z])/.test(t);
+    const timesW = /×\s*=\s*(?:\d+\s*)?(?:$|\+)|× \d+ =\s*$/.test(t);
+    const addW = /(?:^|[^\d\s]\s*)\+(?:\s*\+)*\s*=/.test(t);   // + + = : write the addition
+    const eqAsk = /Are the groups equal|Are they equal|Are the \d+ groups equal|Equal\s*Unequal|equal or unequal|equal or not equal|equalnot equal|equal\s+not equal|Do the plates have the same|Which group is not|is not (?:equal|the same)|not equal to the others/i.test(t);
+    const fixAsk = /Draw 1 more counter to make the groups equal|Draw the missing group/i.test(t);
+    const pickAll = /Circle all the (?:pictures|sets) (?:with|of) equal groups/i.test(t);
+    const matchAsk = /Circle the addition that matches/i.test(t);
+    if (!R || /\bA:.*\bB:|\bA has\b.*\bB has\b|Ring|Move|Share|Put the \d+|Circle the letter|Which group is not/i.test(t)) return null;
+    const G = R.groups, n = G.length, eq = G.every(c => c === G[0]), mx = Math.max(...G);
+    if (n < 2 || mx < 1) return null;
+    const lookDiff = /look different|spread out|joined/i.test(t);
+    const cardMk = [{ text: 'Put out a plate for each group on the card.', pic: () => egPlates(G.map(() => 0)) },
+      { text: 'Put the same counters on each plate as the card.', pic: () => egPlates(G) }];
+    const ringSee = { text: 'Draw a ring for each group. Draw its dots inside.', pic: () => egPlates(G, { sketch: true }) };
+    const chk = name ? [{ text: `Is it what ${name} says?` }] : [];
+    if (eqAsk || (tf && /equal|same|Each plate has/i.test(say[2]) && !/\d+ equal groups of \d+/.test(say[2]))) {
+      const mk = cardMk.slice();
+      if (lookDiff || (say && /look different/i.test(say[2]))) mk.push({ text: 'Spread out or close, it does not matter. Only the number on each plate counts.' });
+      mk.push({ text: 'Line up the counters of each plate in a row, one row under the other.', pic: () => egRows(G) },
+        { text: 'Are all the rows the same length? Equal groups have the same number in each group.', pic: () => egRows(G, { end: true }) });
+      const sp = [ringSee, { text: 'Count the dots in each ring. Write the number under it.', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) },
+        { text: 'Are all the numbers the same?' }];
+      if (groupsAsk) { mk.push({ text: 'Count the plates. Count the counters on 1 plate.' }); sp.push({ text: 'Write how many rings. Write how many dots in 1 ring.' }); }
+      if (say && /\d+ [a-z]+\.?$/.test(say[2].trim())) mk.push({ text: 'Count all the counters.' });
+      if (quick) return out('equal-or-not', [], [{ text: 'Draw a ring for each group with its dots. Write the number under each ring. Are they all the same?', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) }]);
+      return out('equal-or-not', mk.concat(chk), sp.concat(chk));
+    }
+    if (fixAsk) {
+      if (eq) return null; const full = mx, add = G.map(c => full - c);
+      if (add.filter(x => x > 0).length !== 1) return null;
+      return out('make-equal', cardMk.concat([{ text: 'Count the counters on a full plate.' },
+        { text: 'Add counters to the plate with fewer, 1 at a time, until it has the same.', pic: () => egPlates(G.map(() => full), { add }) }]),
+        [{ text: 'Draw the dots that are missing in the group with fewer.', pic: () => egPlates(G.map(() => full), { sketch: true, add }) }, { text: 'Count each ring to check. Every ring has the same number.' }]);
+    }
+    if (pickAll) return null;
+    if (tf && /\d+ equal groups of \d+/.test(say[2])) {
+      return out('groups-check', cardMk.concat([{ text: 'Count the plates. That is the number of groups.', pic: () => egPlates(G, { hi: 'all' }) }, { text: 'Count the counters on each plate.', pic: () => egRows(G) }], chk),
+        [ringSee, { text: 'Write how many rings. Count the dots in each ring.', pic: () => egPlates(G, { sketch: true, labels: G.map(() => 'box') }) }].concat(chk));
+    }
+    if (!eq) return null;
+    if (matchAsk) return out('match', cardMk.concat([{ text: 'Count the counters on 1 plate.', pic: () => egPlates(G, { hi: 0 }) }]),
+      [ringSee, { text: 'Find the addition with one number for each ring. Each number is the dots in 1 ring.' }]);
+    const gAsk = groupsAsk || timesW || addW || /in each|altogether|in total|in all/i.test(t);
+    if (!gAsk) return null;
+    const totalAsk = /altogether|in total|in all|=\s*$|groups of\s*=|×\s*=\s*$|\+\s*=\s*$/i.test(t) && !/altogether\s*\./.test(t.replace(/ altogether\s*$/, ''));
+    const eachGiven = /Each (?:box|bag|tower|plate) has (\d+)|(\d+) in each group|groups of (\d+)|×\s*(\d+)\s*=/.exec(t), a = eachGiven ? +(eachGiven[1] || eachGiven[2] || eachGiven[3] || eachGiven[4]) : null;
+    if (a != null && a !== G[0]) return null;
+    if (quickPic) return out('groups-card', [], [{ text: a != null ? `Draw a ring for each group of ${a} with its dots. Count the rings.` : 'Draw a ring for each group with its dots. Count the rings. Count the dots in 1 ring.', pic: () => egPlates(G, { sketch: true }) }]);
+    const mk = cardMk.slice();
+    mk.push({ text: 'Count the plates. That is the number of groups.', pic: () => egPlates(G, { hi: 'all' }) });
+    if (a == null) mk.push({ text: 'Count the counters on 1 plate. That is how many in each group.', pic: () => egPlates(G, { hi: 0 }) });
+    if (totalAsk) mk.push(a != null ? { text: `Count in ${a}s, one plate at a time.`, pic: () => egPlates(G, { labels: G.map((_, i) => i === n - 1 ? 'box' : (i + 1) * a) }) } : { text: 'Count all the counters, plate by plate.' });
+    const sp = [ringSee, { text: 'Write how many rings. Write how many dots in 1 ring.' }];
+    if (totalAsk) sp.push(a != null ? { text: `Draw a jump of ${a} for each ring on a number line from 0. Write where you land.`, pic: () => egJumps(n, a, { end: 'box', labels: true, size: true }) } : { text: 'Count all the dots. Write how many in all.' });
+    if (addW) sp.push({ text: 'Write the addition: the number in 1 ring, once for each ring, with + between.' });
+    if (timesW) sp.push({ text: 'In the ×, the number of groups comes first. The number in each group comes next.' });
+    return out('groups-card', mk, sp);
+  } });
+
+  /* ---------------------------------------------------------------- add-sub-2-digit-no-exchange: add or subtract 2-digit (and bigger) numbers with NO exchange, G1-G5
+     Both numbers 10 or more, each with 2 or more nonzero digits for the number added or taken (a 1s, 10s or 100s only number is
+     add-sub-one-place); every column 9 or less (adding) or top digit at least the one under it (taking away). Any exchange: declined.
+     Make it follows the cards: base ten rods and cubes (G1-G2 under 1,000, or the card says base 10), else place value counters
+     (G3-G5 any size, or the card says counters). Adding: make each number in its own row, then push each column together, one
+     column at a time (ones first; tens first in a jumps lesson or when the card pushes the rods first). Taking away: make ONLY the
+     first number, then cross out in each column. See it: K-G2 2-digit numbers as sticks and dots (count the sticks and the dots,
+     or cross out); a number line with jumps of 10 then 1 in a jumps lesson or when the words say jump or number line; 3 digits and
+     more (or G3+) the digits in a place value chart, ones under ones, worked column by column from the ones. No step says a column
+     total or the answer; "Is Bilal correct?" and True or False items end with the check question. Quick: See it only, one step. */
+  const AS2_CORE = /^(add-two-2digit-not-across-10|subtract-two-2digit-not-across-10|add-two-numbers-no-exchange|subtract-two-numbers-no-exchange|add-and-subtract-on-a-number-line|add-2digit-and-3digit-numbers|subtract-2digit-from-3digit|add-up-to-four-two-digit-numbers|mixed-addition-and-subtraction|add-up-to-two-4-digit-numbers-no-exchange|subtract-two-4-digit-numbers-no-exchange|add-two-4digit-numbers-one-exchange|subtract-two-4digit-numbers-one-exchange|add-two-4digit-numbers-more-than-one-exchange|subtract-two-4-digit-numbers-more-than-one-exchange|add-whole-numbers-more-than-four-digits|subtract-whole-numbers-more-than-four-digits)$/;   // lesson ids (LESSON.id without the grade), not the folder names
+  const AS2_ROW = [RED, BLUE, '#2E7D32', '#8A5A00'];
+  const AS2_TINT = { [RED]: '#FDECEC', [BLUE]: '#E8F0FB', '#2E7D32': '#E7F4E8', '#8A5A00': '#FFF6DA' };
+  const as2Places = v => dgt(v, ndig(v)).filter(x => x).length;
+  // no exchange in any column: adding, every column total 9 or less; taking away, every top digit at least the one under it
+  function as2NoEx(nums, op) {
+    const n = Math.max(...nums.map(ndig)), ds = nums.map(v => dgt(v, n));
+    for (let k = 0; k < n; k++) { if (op === '+') { if (ds.reduce((s, d) => s + d[k], 0) > 9) return false; } else if (ds[0][k] < ds[1][k]) return false; }
+    return op === '+' || nums[0] >= nums[1];
+  }
+  const as2Words = (v, blocks) => { const n = ndig(v), d = dgt(v, n), w = [];
+    for (let k = n - 1; k >= 0; k--) if (d[k]) w.push(blocks ? (k === 0 ? `${d[k]} cube${d[k] > 1 ? 's' : ''}` : k === 1 ? `${d[k]} ten rod${d[k] > 1 ? 's' : ''}` : `${d[k]} hundred flat${d[k] > 1 ? 's' : ''}`) : `${d[k]} ${d[k] === 1 ? PL1[k] : PLC[k]}`);
+    return w.length > 1 ? `${w.slice(0, -1).join(', ')} and ${w[w.length - 1]}` : w[0] || 'nothing'; };
+  const as2List = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];
+  // the place value chart with base ten blocks or counters: one row per number (its number in a colored box at the left).
+  // o.join: columns already pushed together (all the pieces in one group across the rows); o.ring: the column being pushed
+  // together now (gold ring); o.gone {k: m}: in a 1-row chart, the last m pieces of column k crossed out; o.now: the column crossed now
+  function as2Chart(nums, n, o) {
+    o = o || {}; const blk = !!o.blocks, rows = nums.length, ds = nums.map(v => dgt(v, n)), join = o.join || [], gone = o.gone || {};
+    const PER = k => blk ? (k === 1 ? 9 : 3) : 3;   // pieces on a line: rods side by side, cubes and flats 3 a line, counters 3 a line
+    const SZ = k => blk ? (k === 0 ? { w: 30, h: 30 } : k === 1 ? { w: 21, h: 100 } : { w: 42, h: 42 }) : { w: n >= 5 ? 32 : 36, h: n >= 5 ? 32 : 36 };
+    const most = k => Math.max(1, ...ds.map(d => d[k]), join.includes(k) ? ds.reduce((s, d) => s + d[k], 0) : 0);
+    const CW = k => Math.max(blk ? 96 : 104, Math.min(most(k), PER(k)) * SZ(k).w + 22);
+    const areaH = (k, c) => Math.max(1, Math.ceil(c / PER(k))) * SZ(k).h;
+    const RH = Math.max(64, ...Array.from({ length: n }, (_, k) => areaH(k, Math.max(1, ...ds.map(d => d[k])))) ) + 20;
+    const LAB = rows === 1 && Object.keys(gone).length ? 30 : 0, LW = Math.max(96, ...nums.map(v => fmt(v).length * 17 + 36)), top = 50, H0 = rows * RH + LAB, W0 = LW + Array.from({ length: n }, (_, k) => CW(k)).reduce((s, w) => s + w, 0) + 12;
+    const joinH = Math.max(...join.map(k => areaH(k, ds.reduce((s, d) => s + d[k], 0))), 0) + 24, H = top + Math.max(H0, joinH) + 10;
+    let s = '', x = LW;
+    const xs = []; for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); }
+    const piece = (k, cx, cy, fill, crossed) => {
+      const l = SZ(k), st = crossed ? MUTE : INK, f = crossed ? '#fff' : fill, dash = crossed ? 'stroke-dasharray="4 3"' : '';
+      let p = '';
+      if (blk && k === 1) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>`;
+        for (let c = 1; c < 10; c++) p += `<line x1="${cx + 2}" x2="${cx + l.w - 2}" y1="${cy + 2 + c * (l.h - 4) / 10}" y2="${cy + 2 + c * (l.h - 4) / 10}" stroke="${crossed ? MUTE : '#0D3C78'}" stroke-width="0.8"/>`; }
+      else if (blk && k === 2) { p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>`;
+        for (let c = 1; c < 10; c++) p += `<path d="M${cx + 2 + c * (l.w - 4) / 10} ${cy + 2}V${cy + l.h - 2}M${cx + 2} ${cy + 2 + c * (l.h - 4) / 10}H${cx + l.w - 2}" stroke="${crossed ? MUTE : '#0D3C78'}" stroke-width="0.6"/>`; }
+      else if (blk) p += `<rect x="${cx + 2}" y="${cy + 2}" width="${l.w - 4}" height="${l.h - 4}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>`;
+      else { const lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 12 : lab.length <= 5 ? 9 : 8;
+        p += `<circle cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${l.w / 2 - 3}" fill="${f}" stroke="${st}" stroke-width="1.6" ${dash}/>` + (crossed ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' })); }
+      if (crossed) p += `<path d="M${cx + 5} ${cy + 5}L${cx + l.w - 5} ${cy + l.h - 5}M${cx + l.w - 5} ${cy + 5}L${cx + 5} ${cy + l.h - 5}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`;
+      return p; };
+    const group = (k, c, x0, y0, w, h, cross) => {   // c pieces centered in the box; the last cross of them crossed out
+      const l = SZ(k), per = PER(k), lines = Math.max(1, Math.ceil(c / per)), inLine = Math.min(c, per), gx = x0 + (w - inLine * l.w) / 2, gy = y0 + (h - lines * l.h) / 2;
+      let p = ''; for (let i = 0; i < c; i++) p += piece(k, gx + (i % per) * l.w, gy + Math.floor(i / per) * l.h, blk ? '#7FB2E5' : PCOL[k], i >= c - (cross || 0));
+      return { p, box: [gx, gy, inLine * l.w, lines * l.h] }; };
+    const HB = Math.max(H0, joinH);
+    for (let k = n - 1; k >= 0; k--) {
+      const x0 = xs[k], w = CW(k), on = o.ring === k || o.now === k;
+      s += `<rect x="${x0}" y="${top - 40}" width="${w}" height="40" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 19, PHD[k], { size: 22, fill: PCOL[k] });
+      s += `<rect x="${x0}" y="${top}" width="${w}" height="${HB}" fill="${on ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      if (join.includes(k)) { const c = ds.reduce((t, d) => t + d[k], 0);
+        if (c) { const g = group(k, c, x0, top, w, HB); s += g.p;
+          if (o.ring === k) s += `<rect x="${g.box[0] - 8}" y="${g.box[1] - 8}" width="${g.box[2] + 16}" height="${g.box[3] + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+        else if (o.ring === k) s += txt(x0 + w / 2, top + HB / 2, 'none', { size: 20, w: 600, fill: '#6E4300' });
+      } else ds.forEach((d, r) => { const y0 = top + r * (HB / rows);
+        if (r) s += `<line x1="${x0 + 6}" x2="${x0 + w - 6}" y1="${y0}" y2="${y0}" stroke="#B8C0CC" stroke-width="2" stroke-dasharray="6 5"/>`;
+        if (d[k]) s += group(k, d[k], x0, y0, w, (HB - LAB) / rows, rows === 1 ? (gone[k] || 0) : 0).p; });
+      if (rows === 1 && gone[k] != null && o.now === k) s += txt(x0 + w / 2, top + HB - 15, `take ${gone[k]}`, { size: 18, fill: '#6E4300' });
+    }
+    nums.forEach((v, r) => { const yc = top + (r + .5) * (HB / rows), col = AS2_ROW[r % 4], bw = fmt(v).length * 17 + 24;
+      s += `<rect x="${LW / 2 - bw / 2}" y="${yc - 22}" width="${bw}" height="44" rx="6" fill="${AS2_TINT[col]}" stroke="${col}" stroke-width="3"/>` + txt(LW / 2, yc + 1, fmt(v), { fill: col, size: 26 }); });
+    return svg(Math.max(W0, 260), H, s);
+  }
+  // sticks (tens) and dots (ones) sketch, K-G2 under 100: one row per number. o.ring: 'ones' | 'tens' | 'both' (gold ring round
+  // every dot or every stick, across the rows); o.cross {t, o}: in a 1-row sketch, the last o dots and t sticks crossed out
+  function as2Sketch(nums, o) {
+    o = o || {}; const rows = nums.length, RH = 92, LW = 96, sg = 26, dg = 26, top = 16;
+    const T = nums.map(v => Math.floor(v / 10)), O = nums.map(v => v % 10), mt = Math.max(1, ...T), mo = Math.max(1, ...O);
+    const tx0 = LW + 14, ox0 = tx0 + mt * sg + 40, W = ox0 + Math.min(mo, 5) * dg + 30, H = top + rows * RH + 10;
+    let s = '';
+    nums.forEach((v, r) => { const yc = top + r * RH + RH / 2, col = AS2_ROW[r % 4], bw = fmt(v).length * 17 + 24;
+      s += `<rect x="${LW / 2 - bw / 2}" y="${yc - 22}" width="${bw}" height="44" rx="6" fill="${AS2_TINT[col]}" stroke="${col}" stroke-width="3"/>` + txt(LW / 2, yc + 1, fmt(v), { fill: col, size: 26 });
+      for (let i = 0; i < T[r]; i++) { const x = tx0 + i * sg + 6, cr = o.cross && i >= T[r] - o.cross.t;
+        s += `<line x1="${x}" x2="${x}" y1="${yc - 32}" y2="${yc + 32}" stroke="${cr ? MUTE : col}" stroke-width="6" stroke-linecap="round"/>`;
+        if (cr) s += `<path d="M${x - 9} ${yc - 12}L${x + 9} ${yc + 12}M${x + 9} ${yc - 12}L${x - 9} ${yc + 12}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; }
+      for (let i = 0; i < O[r]; i++) { const x = ox0 + (i % 5) * dg + dg / 2, y = yc + (Math.floor(i / 5) - (O[r] > 5 ? .5 : 0)) * 26, cr = o.cross && i >= O[r] - o.cross.o;
+        s += `<circle cx="${x}" cy="${y}" r="9" fill="${cr ? '#fff' : col}" stroke="${cr ? MUTE : col}" stroke-width="2" ${cr ? 'stroke-dasharray="3 3"' : ''}/>`;
+        if (cr) s += `<path d="M${x - 9} ${y - 9}L${x + 9} ${y + 9}M${x + 9} ${y - 9}L${x - 9} ${y + 9}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; }
+    });
+    const ring = (x1, x2) => `<rect x="${x1}" y="${top + 4}" width="${x2 - x1}" height="${rows * RH - 8}" rx="16" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+    if (o.ring === 'tens' || o.ring === 'both') s += ring(tx0 - 8, tx0 + mt * sg + 8);
+    if (o.ring === 'ones' || o.ring === 'both') s += ring(ox0 - 4, ox0 + Math.min(mo, 5) * dg + 4);
+    return svg(Math.max(W, 280), H, s);
+  }
+  // the digits in a place value chart: one row per number (row colors), the sign before the last row, a line, and an empty
+  // box under each column for the answer digit. o.hl: columns outlined in gold; o.arrow: "start here" under the ones
+  function as2Digits(nums, op, n, o) {
+    o = o || {}; const cw = 92, LW = 60, top = 52, rh = 62, rows = nums.length, W = LW + n * cw + 24, yLine = top + rows * rh + 6, H = yLine + 84 + (o.arrow ? 48 : 0);
+    let s = defs; const X = k => LW + (n - 1 - k) * cw;
+    for (let k = n - 1; k >= 0; k--) { const on = (o.hl || []).includes(k);
+      s += `<rect x="${X(k)}" y="${top - 42}" width="${cw}" height="40" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(X(k) + cw / 2, top - 21, PHD[k], { size: 22, fill: PCOL[k] });
+      if (on) s += `<rect x="${X(k) + 3}" y="${top - 2}" width="${cw - 6}" height="${yLine - top + 80}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4"/>`;
+      s += `<rect x="${X(k) + 16}" y="${yLine + 14}" width="${cw - 32}" height="56" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; }
+    nums.forEach((v, r) => { const d = dgt(v, ndig(v)), col = AS2_ROW[r % 4], y = top + r * rh + rh / 2;
+      d.forEach((x, k) => { s += txt(X(k) + cw / 2, y + 2, x, { size: 40, w: 800, fill: col }); });
+      if (r === rows - 1) s += txt(LW - 26, y + 2, op, { size: 40, w: 800 }); });
+    s += `<line x1="${LW - 44}" x2="${LW + n * cw}" y1="${yLine}" y2="${yLine}" stroke="${INK}" stroke-width="3.5"/>`;
+    if (o.arrow) { const y = yLine + 96; s += `<path d="M${X(0) + cw - 10} ${y}L${X(n - 1) + 20} ${y}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(X(0) + cw / 2, y + 18, 'start', { size: 16, fill: '#6E4300' }); }
+    return svg(Math.max(W, 240), H, s);
+  }
+  T.push({ id: 'add-sub-2-digit-no-exchange', match(t, ctx) {
+    ctx = ctx || {}; const mode = ctx.mode, quick = mode === 'quick', card = ctx.card || {};
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-').replace(/^(pk|k|g\d)-/, ''), core = AS2_CORE.test(lid);
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), young = /^(K|G1|G2)$/.test(G);
+    if (!quick && !core) return null;
+    if (G === 'K' || /angle|doubl|negative/.test(lid)) return null;
+    // not this type: other operations, fractions and decimals, money and measures (types 1-10 and measure-calculation),
+    // missing numbers and digits, known facts scaled up, choice lists, bar models, estimates, two-step stories
+    if (/[×÷%°<>*]|\d\s*\/\s*\d|\d\.\d|fraction|decimal|negative|round|estimat/i.test(t)) return null;
+    if (/\b(dh|dirhams?|riyals?|QR|dollars?|cents?|pounds?|minutes?|hours?|seconds?|days?|weeks?|cm|mm|m|km|kg|g|ml|mL|l|L|liters?|litres?|meters?|metres?|grams?|kilograms?|points?)\b|[$¢£]/.test(t)) return null;
+    if (/missing(?! part)|pyramid|doubles?\b|add or subtract|circle (all|the answer|it)|which (fact|one|is)|a\)|bar model|I know|use it|use the fact|use the first|related|the same 3 numbers|inverse|check (by|with|using)|cards?\b|machine|what could|explain the mistake|what mistake|make only \.|shown|these jumps|more than|fewer than|less than|altogether\?.*altogether|(^|\s)1\.\s/i.test(t)) return null;
+    if (/(^|[^\d,])\d{5,}/.test(t.replace(/\d{1,3}(?:,\d{3})+/g, '0'))) return null;   // run-together numbers (a list printed with no gaps)
+    const N = '(\\d{1,3}(?:,\\d{3})+|\\d+)';
+    const FACT = new RegExp(`(?<![\\d,.])${N}((?:(?:\\s*[+−]\\s*|\\s+-\\s+)${N}(?![\\d,]*\\d))+)`, 'g');
+    const facts = []; let rest = t;
+    for (const m of t.matchAll(FACT)) {
+      const ops = [...m[2].matchAll(new RegExp(`([+−]|\\s-)\\s*${N}`, 'g'))], nums = [pnum(m[1])].concat(ops.map(x => pnum(x[2])));
+      const sg = new Set(ops.map(x => x[1].trim() === '+' ? '+' : '−'));
+      if (sg.size > 1) return null;   // 35 + 10 − 4: not one operation
+      const key = nums.join(sg.has('+') ? '+' : '-'); if (!facts.some(f => f.key === key)) facts.push({ nums, op: [...sg][0], s: m[0].replace(/-/g, '−'), at: m.index, key });
+      rest = rest.replace(m[0], ' ');
+    }
+    for (let i = facts.length - 1; i >= 0; i--) { const f = facts[i];
+      if (f.nums.every(v => v < 10) && facts.some(g => g !== f && g.op === f.op && g.nums.length === f.nums.length && g.nums.some(v => v >= 10) && Array.from({ length: 7 }, (_, k) => g.nums.every((v, j) => Math.floor(v / 10 ** k) % 10 === f.nums[j])).some(Boolean))) facts.splice(i, 1); }
+    if (!facts.length || facts.length > 2) return null;
+    if (/\d\s*[+−]|[+−]\s*\d|\d\s+-\s+\d/.test(rest)) return null;   // a number left next to a sign: a missing number (45 − = , + 28 =)
+    // the claimed result (Bilal says 21 + 46 = 58; True or false? 849 − 36 = 813)
+    let claim = null;
+    for (const f of facts) { const after = t.slice(f.at + f.s.length), r = new RegExp(`^\\s*=\\s*${N}(?![\\d,]*\\d)(?!\\s*[+−]\\s*\\d)`).exec(after);
+      if (r) { if (!/says|correct|right\?|true|false|agree|gets|works out|writes/i.test(t)) return null; claim = { f, v: pnum(r[1]) }; } }
+    for (const f of facts) {
+      if (f.nums.some(v => v < 10)) return null;   // a 1-digit number: make 10, add-sub-one-place, a fact
+      if (f.op === '−' && f.nums.length > 2) return null;
+      if (!as2NoEx(f.nums, f.op)) return null;   // an exchange: a later type
+      if (f.op === '+' ? f.nums.some(v => as2Places(v) < 2) : as2Places(f.nums[1]) < 2) return null;   // + 30, − 200: add-sub-one-place
+      if (Math.max(...f.nums) > 9999999 || new Set(f.nums).size < f.nums.length) return null;   // 12 + 12 is a double; 23 − 23 makes 0
+    }
+    const f0 = facts[0], f1 = facts[1], nums = f0.nums, op = f0.op, add = op === '+', n = Math.max(...nums.map(ndig)), big = Math.max(...nums) >= 100 || !young || /\bcolumns?\b/i.test(t);
+    const cue = t + ' ' + (card.tp || '') + ' ' + (card.make || []).join(' ');
+    const blocks = n < 4 && (/base ?(10|ten)|\brods?\b|\bcubes?\b/i.test(t) || (!/counters/i.test(t) && young && Math.max(...nums) < 1000 && !/counters/i.test((card.make || []).join(' '))));
+    const jumps = (core && /number-line|jumps/.test(lid)) || /\bjumps?\b|number line/i.test(t);
+    if (jumps && Math.max(...nums) >= 100) return null;
+    const tensFirst = jumps || (n === 2 && (() => { const mk = (card.make || []).join(' '), a = mk.search(/\b(push|take away|cross out|add)( all)?( the)?( \d)? (rods|tens|sticks)\b/i), b = mk.search(/\b(push|take away|cross out|add)( all)?( the)?( \d)? (cubes|ones|dots)\b/i); return a >= 0 && b >= 0 && a < b && !/ones first|from the ones/i.test(cue); })());
+    const ds = nums.map(v => dgt(v, n)), name = v => fmt(v), tool = blocks ? 'base ten' : 'place value counters';
+    const order = Array.from({ length: n }, (_, k) => k); if (tensFirst) order.reverse();
+    const piece = (k, c) => blocks ? (k === 0 ? `cube${c === 1 ? '' : 's'}` : k === 1 ? `ten rod${c === 1 ? '' : 's'}` : `hundred flat${c === 1 ? '' : 's'}`) : (c === 1 ? PL1[k] : PLC[k]);
+    const make = [], see = [];
+    const tfAsk = /true|false/i.test(t), checkStep = claim ? { text: tfAsk ? `Is it ${fmt(claim.v)}? Circle True or False.` : `Look at the answer ${fmt(claim.v)}. Is it the same as yours?` } : null;
+    const exAsk = /exchange\?|need(s)? no exchange|need to exchange/i.test(t);
+    const exStep = exAsk ? { text: add ? 'Look at each column. Is any column 10 or more?' : 'Look at each column. Is each top digit as big as the digit under it, or bigger?' } : null;
+    const nameList = as2List(nums.map(name));
+    const shorter = nums.filter(v => ndig(v) < n);
+    const lineUp = shorter.length ? ` ${as2List(shorter.map(name))} ${shorter.length > 1 ? 'have' : 'has'} no ${PLC[n - 1]}. ${shorter.length > 1 ? 'Their' : 'Its'} digits go under the ${as2List(Array.from({ length: ndig(shorter[0]) }, (_, k) => PLC[ndig(shorter[0]) - 1 - k]))}.` : '';
+    /* ---- Make it */
+    if (add) {
+      make.push({ text: `Make ${name(nums[0])} with ${tool}: ${as2Words(nums[0], blocks)}.`, pic: () => as2Chart([nums[0]], n, { blocks }) });
+      nums.slice(1).forEach((v, i) => { const sub = nums.slice(0, i + 2);
+        make.push({ text: `Make ${name(v)} in the row under it: ${as2Words(v, blocks)}.`, pic: () => as2Chart(sub, n, { blocks }) }); });
+      const done = [];
+      order.forEach(k => { const have = ds.filter(d => d[k]).length, j = done.concat([k]); done.push(k);
+        const txt0 = have === 0 ? (nums.length === 2 ? `Neither number has any ${PLC[k]}.` : `No number has any ${PLC[k]}.`) : have === 1 && nums.length === 2 ? `${name(nums[ds.findIndex(d => !d[k])])} has no ${PLC[k]}. Count the ${PLC[k]}.`
+          : blocks ? `Push all the ${piece(k, 2)} together. Count the ${PLC[k]}.` : `Push all the ${PLC[k]} together. Count them.`;
+        make.push({ text: txt0, pic: () => as2Chart(nums, n, { blocks, join: j.slice(), ring: k }) }); });
+      make.push({ text: 'Read the number you made.' });
+    } else {
+      const [a, b] = nums, db = dgt(b, n);
+      make.push({ text: `Make only ${name(a)} with ${tool}: ${as2Words(a, blocks)}.`, pic: () => as2Chart([a], n, { blocks }) });
+      const gone = {};
+      order.forEach(k => { gone[k] = db[k]; const g = Object.assign({}, gone);
+        make.push({ text: db[k] ? `Take away ${db[k]} ${piece(k, db[k])}. Count the ${PLC[k]} left.` : `${name(b)} has no ${PLC[k]}. Take away none.`,
+          pic: () => as2Chart([a], n, { blocks, gone: g, now: k }) }); });
+      make.push({ text: 'Read the number that is left.' });
+    }
+    const f1Make = f1 && (f1.op === op ? `Now do ${f1.s} the same way.` : f1.op === '+' ? `Now do ${f1.s}: make both numbers, then push each column together.` : `Now do ${f1.s}: make only ${name(f1.nums[0])}, then take away ${name(f1.nums[1])}.`);
+    const f1Big = f1 && (Math.max(...f1.nums) >= 100 || !young);
+    const f1See = f1 && (f1Big && !big && !jumps ? `Do ${f1.s} in a place value chart, ones under ones. ${f1.op === '+' ? 'Add' : 'Take away in'} each column, starting with the ones.` : f1.op === op ? `Do ${f1.s} the same way.` : jumps ? `Do ${f1.s} with jumps ${f1.op === '+' ? 'on' : 'back'}.` : !big ? (f1.op === '+' ? `Do ${f1.s}: draw both numbers, then count the sticks and the dots.` : `Do ${f1.s}: sketch ${name(f1.nums[0])}, then cross out ${name(f1.nums[1])}.`) : `Do ${f1.s} in a chart the same way.`);
+    if (f1) make.push({ text: f1Make });
+    /* ---- See it */
+    if (jumps) {
+      const [a, b] = nums, tb = Math.floor(b / 10), ob = b % 10, sg = add ? 1 : -1, sgn = add ? '+' : '−';
+      const legT = Array(tb).fill(10 * sg), legAll = legT.concat(Array(ob).fill(sg));
+      see.push({ text: `Draw a number line. Start at ${a}. ${b} is ${tb} ten${tb > 1 ? 's' : ''} and ${ob} one${ob > 1 ? 's' : ''}.`, pic: () => jumpLinePic(a, [[]]).replace('viewBox="0 0 600 244"', 'viewBox="0 120 600 124"').replace('height="244"', 'height="124"') });
+      const tw = c => `${['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][c]} time${c === 1 ? '' : 's'}`;
+      see.push({ text: `Jump ${sgn}10 ${tw(tb)}.`, pic: () => jumpLinePic(a, [legT]) });
+      see.push({ text: `Then jump ${sgn}1 ${tw(ob)}. Write where you land.`, pic: () => jumpLinePic(a, [legAll]) });
+    } else if (!big) {
+      if (add) {
+        see.push({ text: `Draw ${nameList} as sticks and dots. A stick is 1 ten. A dot is 1 one.`, pic: () => as2Sketch(nums) });
+        see.push({ text: 'Count all the sticks. Then count all the dots.', pic: () => as2Sketch(nums, { ring: 'both' }) });
+      } else {
+        const [a, b] = nums;
+        see.push({ text: `Sketch ${a}: ${Math.floor(a / 10)} sticks and ${a % 10} dot${a % 10 === 1 ? '' : 's'}.`.replace(/: 1 sticks/, ': 1 stick').replace(/ and 0 dots/, ''), pic: () => as2Sketch([a]) });
+        const co = b % 10, ct = Math.floor(b / 10);
+        const dW = `${co} dot${co > 1 ? 's' : ''}`, sW = `${ct} stick${ct > 1 ? 's' : ''}`;
+        see.push({ text: `Cross out ${!co ? sW : tensFirst ? `${sW}, then ${dW}` : `${dW}, then ${sW}`}. Count what is not crossed out.`, pic: () => as2Sketch([a], { cross: { t: ct, o: co } }) });
+      }
+    } else {
+      const pairs = Array.from({ length: n }, (_, k) => k).map(k => add ? ds.map(d => d[k]).join(' + ') : `${ds[0][k]} − ${ds[1][k]}`);
+      see.push({ text: `Write ${nameList} in a place value chart, ones under ones.${lineUp}`, pic: () => as2Digits(nums, op, n) });
+      see.push({ text: `${add ? 'Add' : 'Take away in'} each column, starting with the ones: ${pairs.slice(0, -1).join(', ')}, then ${pairs[pairs.length - 1]}. Write 1 digit under each column.${!add && ds[0][n - 1] === ds[1][n - 1] ? ' A 0 at the far left is not written.' : ''}`, pic: () => as2Digits(nums, op, n, { hl: [0], arrow: true }) });
+    }
+    if (f1) see.push({ text: f1See });
+    if (exStep) see.push(exStep);
+    if (checkStep) see.push(checkStep);
+    if (quick) { const pics = see.filter(x => x.pic);
+      return { type: 'add-sub-2-digit-no-exchange', kind: jumps ? 'jumps' : big ? 'columns' : 'sketch', make: [], see: [{ text: see.map(x => x.text).join(' '), pic: pics[pics.length - 1].pic }] }; }
+    return { type: 'add-sub-2-digit-no-exchange', kind: jumps ? 'jumps' : big ? 'columns' : 'sketch', make, see };
+  } });
+
+  /* ---------------------------------------------------------------- measure-calculation: add, subtract, multiply or divide measures (length, mass, capacity), G1-G5
+     Make it uses the tool for the amounts. Length: paper strips laid end to end on a ruler (put together), side by side (difference)
+     or cut (take away). Mass: a kitchen scale (put on, take off) or a balance (difference). Capacity: a measuring jug (pour in,
+     pour out) or two jugs (difference). Equal amounts: n strips, bags or bottles. Sharing: a strip cut, piles or cups.
+     Mixed units (3 kg 500 g + 2 kg 400 g): a kg | g chart, each unit added on its own, as the cards teach. A unit change is
+     its own step ("Change 2 kg to g: 1 kg is 1,000 g."); a change the problem asks for is asked, never told.
+     See it: a bar model with the unit on every part; the unknown is "?". Kinds: add, take, diff, more, less, times, share,
+     to1 (how many more make 1 kg), parts (mixed units), and two-step chains of these. The answer key is never read. */
+  const MC_UNITS = [['mm', 'mm|millimet(?:er|re)s?', 'len'], ['cm', 'cm|centimet(?:er|re)s?', 'len'], ['km', 'km|kilomet(?:er|re)s?', 'len'], ['m', 'm|met(?:er|re)s?', 'len'],
+    ['kg', 'kg|kilograms?', 'mass'], ['g', 'g|grams?', 'mass'], ['mL', 'mL|ml|millilit(?:er|re)s?', 'cap'], ['L', 'L|l|lit(?:er|re)s?', 'cap'],
+    ['inch', 'inch(?:es)?', 'len'], ['foot', 'feet|foot', 'len'], ['yard', 'yards?', 'len'], ['mile', 'miles?', 'len'], ['lb', 'pounds?|lb', 'mass'], ['oz', 'ounces?|oz', 'mass'],
+    ['pint', 'pints?', 'cap'], ['quart', 'quarts?', 'cap'], ['gallon', 'gallons?', 'cap']];
+  const MQ_NUM = '(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)';
+  const MC_UX = MC_UNITS.map(u => u[1]).join('|');
+  const mcUid = w => { for (const [id, p] of MC_UNITS) if (new RegExp(`^(?:${p})$`).test(w)) return id; return null; };
+  const mcFam = u => (MC_UNITS.find(x => x[0] === u) || [])[2];
+  const mqV = s => parseFloat(String(s).replace(/,/g, ''));
+  const mcF = v => { const r = Math.round(v * 1000) / 1000; return Number.isInteger(r) ? fmt(r) : String(r); };
+  const MC_ONE = { inch: 'inch', foot: 'foot', yard: 'yard', mile: 'mile', lb: 'pound', oz: 'ounce', pint: 'pint', quart: 'quart', gallon: 'gallon' };
+  const MC_MANY = { inch: 'inches', foot: 'feet', yard: 'yards', mile: 'miles', lb: 'pounds', oz: 'ounces', pint: 'pints', quart: 'quarts', gallon: 'gallons' };
+  const mcUS = (u, v) => MC_ONE[u] ? (v === 1 ? MC_ONE[u] : MC_MANY[u]) : u;   // the unit as the steps write it
+  const MC_WORD = { mm: 'millimeter', cm: 'centimeter', m: 'meter', km: 'kilometer', g: 'gram', kg: 'kilogram', mL: 'milliliter', L: 'liter' };
+  // a quantity {v, u, s, i, end, big?, small?}: its label as the card writes it ("45 cm", "3 kg 500 g", "1,000 mL")
+  const mcLab = q => q.lab || (q.big ? `${q.big.s} ${mcUS(q.big.u, q.big.v)} ${q.small.s} ${mcUS(q.small.u, q.small.v)}` : `${q.s} ${mcUS(q.u, q.v)}`);
+  const mcBase = q => q.big ? q.big.v * cuRel(q.big.u, q.small.u).F + q.small.v : q.v;   // in the smaller unit of a mixed amount
+  function mcQs(t) {   // every amount with a unit, mixed amounts joined (3 kg 500 g, 5 cm and 4 mm)
+    const R = new RegExp(`(?<![\\d.,/])${MQ_NUM}\\s?(${MC_UX})\\b(?![/²³])`, 'g'), qs = [];
+    for (const m of t.matchAll(R)) { const u = mcUid(m[2]); if (!u) continue; qs.push({ v: mqV(m[1]), s: m[1], u, i: m.index, end: m.index + m[0].length }); }
+    const out = [];
+    for (let k = 0; k < qs.length; k++) { const a = qs[k], b = qs[k + 1];
+      if (b && /^\s*(?:and\s*)?$/.test(t.slice(a.end, b.i))) { const r = cuRel(a.u, b.u); if (r && r.big === a.u && b.v < r.F && Number.isInteger(a.v) && Number.isInteger(b.v)) {
+        out.push({ big: { v: a.v, s: a.s, u: a.u }, small: { v: b.v, s: b.s, u: b.u }, u: b.u, v: a.v * r.F + b.v, s: mcF(a.v * r.F + b.v), i: a.i, end: b.end, mixed: true }); k++; continue; } }
+      out.push(a); }
     return out;
   }
-  // a chart with 2 units (kg | g): the given rows, the sign, empty boxes for the answer
-  function mqChart(rows, ub, us, op) {
-    const cw = 130, x0 = 70, W = x0 + 2 * cw + 30; let s = '';
-    [ub, us].forEach((h, i) => { s += `<rect x="${x0 + i * cw}" y="10" width="${cw}" height="40" fill="#EEF1F5" stroke="${INK}" stroke-width="2"/>` + txt(x0 + i * cw + cw / 2, 31, h, { size: 22 }); });
-    rows.forEach((r, k) => { const y = 86 + k * 60, col = [RED, BLUE][k] || INK;
-      [r.b, r.s].forEach((d, i) => { s += txt(x0 + i * cw + cw / 2, y, fmt(d), { size: 34, w: 800, fill: col }); });
-      if (k === rows.length - 1) s += txt(x0 - 34, y, op, { size: 38, w: 800 }); });
-    const ly = 56 + rows.length * 60 + 6; s += `<line x1="${x0 - 50}" x2="${x0 + 2 * cw}" y1="${ly}" y2="${ly}" stroke="${INK}" stroke-width="3"/>`;
-    for (let i = 0; i < 2; i++) s += `<rect x="${x0 + i * cw + cw / 2 - 40}" y="${ly + 10}" width="80" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4" stroke-dasharray="6 4"/>`;
-    return svg(W, ly + 70, s);
+  // the unit to answer in: unit words with no number in front ("= cm", "Total: kg", "in m and in km", "kg g")
+  function mcBlanks(t) {
+    const R = new RegExp(`(?<![\\d][\\s,.]?|\\d)\\b(${MC_UX})\\b(?![/²³])`, 'g'), out = [];
+    for (const m of t.matchAll(R)) { const pre = t.slice(Math.max(0, m.index - 2), m.index); if (/\d\s?$/.test(pre)) continue; const u = mcUid(m[1]); if (!u) continue;
+      if (/^(?:l|m|g)$/.test(m[1]) && !/[=:]\s*$|^\s*$|\s$/.test(t.slice(Math.max(0, m.index - 1), m.index))) continue;
+      out.push({ u, i: m.index }); }
+    return out;
   }
-  // one bar of parts [{v, lab, col, dash}] under a brace with top (a given amount or ?); o.rows: more bars under it (from the same start)
-  function mqBar(rows, top, topCol) {
-    const M = Math.max(...rows.map(r => r.reduce((p, q) => p + q.v, 0)));
-    return bmBars(rows.map(r => { const ws = bmW(r.map(g => g.v), M); return { segs: r.map((g, i) => ({ w: ws[i], lab: g.lab, col: g.col, dash: g.dash })) }; }), top != null ? { top, topCol } : {});
+  /* ---- pictures */
+  const MC_TINT = c => c === RED ? '#FDECEC' : c === BLUE ? '#E8F0FB' : c === GOLD ? '#FFF6DA' : '#F1F3F6';
+  const mcQBox = (x, y, s, o) => { o = o || {}; const w = Math.max(64, String(s).length * 12 + 22);
+    return `<rect x="${x - w / 2}" y="${y - 18}" width="${w}" height="36" rx="7" fill="#fff" stroke="${GOLD}" stroke-width="3"${o.dash ? ' stroke-dasharray="6 4"' : ''}/>` + txt(x, y + 1, s, { size: o.size || 20, fill: '#6E4300' }); };
+  const mcBrace = (x1, x2, y, lab) => `<path d="M${x1} ${y + 12}V${y}H${x2}V${y + 12}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + mcQBox((x1 + x2) / 2, y - 22, lab);
+  // a ruler (cm, mm, inches), a tape measure (m, feet) or a number line (km, miles) under strips: x0..x1 is the length L of the strips
+  function mcRuler(x0, x1, y, tool) {
+    if (tool === 'number line') return `<line x1="${x0 - 10}" x2="${x1 + 30}" y1="${y + 14}" y2="${y + 14}" stroke="${INK}" stroke-width="3"/><line x1="${x0}" x2="${x0}" y1="${y + 4}" y2="${y + 24}" stroke="${INK}" stroke-width="2.4"/>` + txt(x0, y + 40, '0', { size: 18, w: 600 });
+    const w = x1 - x0 + 40; let s = `<rect x="${x0 - 8}" y="${y}" width="${w + 8}" height="38" rx="3" fill="${tool === 'tape measure' ? '#FFF59D' : '#FFF3D6'}" stroke="${INK}" stroke-width="2"/>`;
+    const n = 40; for (let k = 0; k <= n; k++) { const x = x0 + k * (w - 10) / n; if (x > x0 + w - 6) break; s += `<line x1="${x}" x2="${x}" y1="${y}" y2="${y + (k % 10 ? (k % 5 ? 8 : 13) : 18)}" stroke="${INK}" stroke-width="1.4"/>`; }
+    return s + txt(x0, y + 29, '0', { size: 15, w: 600 });
   }
-  // the count's things and the "each" things are the same: bags and bag, cubes and cube
-  function mqNoun(a, b) { a = String(a || ''); b = String(b || ''); return !a || !b || a === b || a.replace(/e?s$/, '') === b.replace(/e?s$/, '') || a.slice(0, 4) === b.slice(0, 4); }
+  // strips end to end (o.ruler: the tool under them; o.top: the "?" over all; o.cut: index of a part cut off; o.read: an arrow at the end)
+  function mcStrips(parts, o) {
+    o = o || {}; const tot = parts.reduce((a, p) => a + p.v, 0), W = 640, x0 = 40, L = 520, sc = L / tot, y = o.top ? 74 : o.cut != null ? 46 : 24, h = 46;
+    let s = defs, x = x0;
+    parts.forEach((p, i) => { const w = Math.max(8, p.v * sc), col = p.col || RED, cut = o.cut === i;
+      s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${cut ? '#fff' : MC_TINT(col)}" stroke="${cut ? GOLD : col}" stroke-width="3"${cut ? ' stroke-dasharray="7 5"' : ''}/>`;
+      const fs = Math.min(20, (w - 8) / (0.6 * Math.max(3, p.lab.length)));
+      if (fs >= 13) s += txt(x + w / 2, y + h / 2 + 1, p.lab, { size: fs, fill: cut ? '#6E4300' : col });
+      else s += txt(x + w / 2, y + h + (o.ruler ? 58 : 20), p.lab, { size: 16, fill: col });
+      if (cut) s += `<line x1="${x}" x2="${x}" y1="${y - 14}" y2="${y + h + 14}" stroke="${GOLD}" stroke-width="3.5"/>` + txt(x, y - 24, 'cut', { size: 16, fill: '#6E4300' });
+      x += w; });
+    if (o.top) s += mcBrace(o.topFrom != null ? x0 + o.topFrom * sc : x0, o.topTo != null ? x0 + o.topTo * sc : x0 + L, y - 18, o.top);
+    if (o.ruler) s += mcRuler(x0, x0 + L, y + h + 6, o.ruler);
+    if (o.read) s += `<path d="M${x0 + L} ${y + h + (o.ruler ? 74 : 30)}V${y + h + (o.ruler ? 50 : 8)}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`;
+    return svg(W, y + h + (o.ruler ? 80 : 40) + (o.read ? 10 : 0), s);
+  }
+  // two strips side by side from one end; the extra part of the longer one dashed in gold with "?" (o.q false: no "?" yet)
+  function mcSide(a, b, la, lb, o) {
+    o = o || {}; const big = Math.max(a, b), sc = 520 / big, x0 = 40, h = 44; let s = '';
+    [[a, la, RED, 30], [b, lb, BLUE, 30 + h + 26]].forEach(([v, lab, col, y]) => { s += `<rect x="${x0}" y="${y}" width="${v * sc}" height="${h}" rx="3" fill="${MC_TINT(col)}" stroke="${col}" stroke-width="3"/>` + txt(x0 + Math.max(v * sc, 70) / 2, y + h / 2 + 1, lab, { size: 20, fill: col }); });
+    const sm = Math.min(a, b), yS = a < b ? 30 : 30 + h + 26;
+    if (o.q !== false) s += `<rect x="${x0 + sm * sc}" y="${yS}" width="${(big - sm) * sc}" height="${h}" rx="3" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>` + mcQBox(x0 + (sm + big) * sc / 2, yS + h / 2, o.qlab || '?');
+    s += `<line x1="${x0}" x2="${x0}" y1="18" y2="${30 + 2 * h + 40}" stroke="${INK}" stroke-width="2.4" stroke-dasharray="5 4"/>`;
+    return svg(640, 30 + 2 * h + 50, s);
+  }
+  // a kitchen scale with items on its pan [{lab, col, off}]; the dial shows "?" (o.q) or is empty
+  function mcScale(items, o) {
+    o = o || {}; const n = items.length, W = Math.max(440, 120 + n * 120), cx = W / 2, panY = 150; let s = defs;
+    s += `<path d="M${cx - 150} ${panY + 14}h300l-30 110h-240z" fill="#E3E7ED" stroke="${INK}" stroke-width="2.6"/>`;
+    s += `<rect x="${cx - 6}" y="${panY}" width="12" height="16" fill="#9AA4B2"/><path d="M${cx - 170} ${panY}h340l-14 14h-312z" fill="#C9CED6" stroke="${INK}" stroke-width="2.4"/>`;
+    s += `<circle cx="${cx}" cy="${panY + 72}" r="34" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+    s += o.q ? txt(cx, panY + 73, '?', { size: 34, w: 800, fill: GOLD }) : `<line x1="${cx}" x2="${cx}" y1="${panY + 72}" y2="${panY + 48}" stroke="${RED}" stroke-width="3"/>`;
+    const bw = Math.min(110, (300 - 10) / Math.max(1, n) - 8), x0 = cx - (n * (bw + 8) - 8) / 2;
+    items.forEach((it, i) => { const x = x0 + i * (bw + 8), off = it.off, y = off ? 30 : panY - 70, col = it.col || RED, fs = Math.min(19, (bw - 6) / (0.58 * Math.max(3, it.lab.length)));
+      s += `<rect x="${x}" y="${y}" width="${bw}" height="66" rx="10" fill="${off ? '#fff' : MC_TINT(col)}" stroke="${off ? GOLD : col}" stroke-width="3"${off ? ' stroke-dasharray="7 5"' : ''}/>`;
+      if (fs >= 11) s += txt(x + bw / 2, y + 34, it.lab, { size: fs, fill: off ? '#6E4300' : col });
+      if (off) s += `<path d="M${x + bw / 2} ${panY - 12}V${y + 78}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; });
+    return svgV(W, items.some(x => x.off) ? 16 : 70, items.some(x => x.off) ? panY + 118 : panY + 64, s);
+  }
+  // a balance: left and right loads [{lab, col}]; o.level: level, with gold "?" weights on the lighter side (o.q)
+  function mcBalance(L, R, o) {
+    o = o || {}; const W = 620, cx = 310, py = 70, tilt = o.level ? 0 : 26; let s = '';
+    s += `<path d="M${cx - 50} 250h100l-30 -20h-40z" fill="#C9CED6" stroke="${INK}" stroke-width="2.4"/><line x1="${cx}" x2="${cx}" y1="${py}" y2="232" stroke="${INK}" stroke-width="5"/>`;
+    const lx = cx - 200, rx = cx + 200, ly = py + tilt, ry = py - tilt;
+    s += `<line x1="${lx}" x2="${rx}" y1="${ly}" y2="${ry}" stroke="${INK}" stroke-width="5"/><circle cx="${cx}" cy="${py}" r="7" fill="${INK}"/>`;
+    const pan = (x, y, loads) => { let p = `<line x1="${x}" x2="${x - 60}" y1="${y}" y2="${y + 80}" stroke="${INK}" stroke-width="1.6"/><line x1="${x}" x2="${x + 60}" y1="${y}" y2="${y + 80}" stroke="${INK}" stroke-width="1.6"/><path d="M${x - 80} ${y + 80}h160q-10 18 -30 18h-100q-20 0 -30 -18z" fill="#C9CED6" stroke="${INK}" stroke-width="2.4"/>`;
+      const bw = Math.min(110, 150 / loads.length - 6); loads.forEach((it, i) => { const bx = x - (loads.length * (bw + 6) - 6) / 2 + i * (bw + 6), col = it.col || RED, q = it.q;
+        p += `<rect x="${bx}" y="${y + 24}" width="${bw}" height="54" rx="9" fill="${q ? '#FFF6DA' : MC_TINT(col)}" stroke="${q ? GOLD : col}" stroke-width="3"${q ? ' stroke-dasharray="6 4"' : ''}/>` + txt(bx + bw / 2, y + 52, it.lab, { size: Math.min(19, (bw - 6) / (0.58 * Math.max(3, it.lab.length))), fill: q ? '#6E4300' : col }); });
+      return p; };
+    s += pan(lx, ly, L) + pan(rx, ry, R);
+    return svgV(W, 30, 236, s);
+  }
+  // a measuring jug: layers of water from the bottom [{v, col, lab, out}] (out: poured out, dashed), cap = the jug's top; o.top: "?" at the water's top
+  function mcJug(layers, cap, o) {
+    o = o || {}; const W = o.w || 470, x = o.x || 120, y = 30, w = 150, h = 230, sc = h / cap; let s = defs, lev = y + h;
+    s += `<path d="M${x} ${y}V${y + h}H${x + w}V${y}" fill="none" stroke="${INK}" stroke-width="3.4"/><path d="M${x + w} ${y + 30}q40 0 40 40v60q0 40 -40 40" fill="none" stroke="${INK}" stroke-width="3"/>`;
+    layers.forEach(L => { const hh = L.v * sc, top = lev - hh, col = L.col || RED;
+      s += `<rect x="${x + 2}" y="${top}" width="${w - 4}" height="${hh}" fill="${L.out ? '#fff' : col === RED ? '#BBDDF7' : col === BLUE ? '#8EC5EE' : col === GOLD ? '#FFE08A' : '#A5D6A7'}" stroke="${L.out ? GOLD : 'none'}" stroke-width="2.6"${L.out ? ' stroke-dasharray="6 4"' : ''}/>`;
+      if (L.lab) s += `<path d="M${x - 10} ${top + 2}h-8v${hh - 4}h8" fill="none" stroke="${L.out ? GOLD : col}" stroke-width="2.4"/>` + txt(x - 24, top + hh / 2, L.lab, { size: 18, anchor: 'end', fill: L.out ? '#6E4300' : col });
+      if (L.out) s += `<path d="M${x + w + 52} ${top + hh / 2}h${50}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(x + w + 60, top + hh / 2 - 18, 'out', { size: 16, fill: '#6E4300', anchor: 'start' });
+      lev = top; });
+    for (let k = 1; k < 10; k++) { const yy = y + h - h * k / 10; s += `<line x1="${x}" x2="${x + (k % 5 ? 14 : 24)}" y1="${yy}" y2="${yy}" stroke="${INK}" stroke-width="1.6"/>`; }
+    if (o.capLab) s += `<line x1="${x}" x2="${x + 30}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="2"/>` + txt(x + w - 6, y + 16, o.capLab, { size: 16, anchor: 'end', fill: INK });
+    if (o.top) { const tl = o.topAt != null ? y + h - o.topAt * sc : lev; s += `<line x1="${x + 2}" x2="${x + w - 2}" y1="${tl}" y2="${tl}" stroke="${GOLD}" stroke-width="3"/><line x1="${x + w}" x2="${x + w + 112}" y1="${tl}" y2="${tl}" stroke="${GOLD}" stroke-width="2" stroke-dasharray="6 5"/>` + mcQBox(x + w + 150, tl, o.top); }
+    return svg(W, y + h + 16, s);
+  }
+  // two jugs side by side on one scale; the gap between their levels dashed in gold with "?" (o.q)
+  function mcJugs2(a, b, la, lb, o) {
+    o = o || {}; const cap = Math.max(a, b) * 1.15, h = 220, y = 26, w = 130, sc = h / cap; let s = '';
+    [[a, la, RED, 90], [b, lb, BLUE, 380]].forEach(([v, lab, col, x]) => { const top = y + h - v * sc;
+      s += `<rect x="${x + 2}" y="${top}" width="${w - 4}" height="${v * sc}" fill="${col === RED ? '#BBDDF7' : '#8EC5EE'}"/><path d="M${x} ${y}V${y + h}H${x + w}V${y}" fill="none" stroke="${INK}" stroke-width="3.2"/>`;
+      s += box(x + w / 2, y + h + 34, lab, col, 20); });
+    if (o.q) { const hi = Math.max(a, b), lo = Math.min(a, b), x = a >= b ? 90 : 380, yh = y + h - hi * sc, yl = y + h - lo * sc;
+      s += `<line x1="70" x2="530" y1="${yl}" y2="${yl}" stroke="${INK}" stroke-width="2" stroke-dasharray="6 5"/><rect x="${x + 2}" y="${yh}" width="${w - 4}" height="${yl - yh}" fill="#FFE08A" fill-opacity=".6" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      s += mcQBox(x + w / 2, (yh + yl) / 2, '?'); }
+    return svg(620, y + h + 62, s);
+  }
+  // n things in a row, each with the same label: strips end to end, bags or bottles; o.top: "?" over them all; o.q: the label on each is "?"
+  function mqItems(n, lab, fam, o) {
+    o = o || {}; const W = 640, x0 = 30, L = 580; let s = defs;
+    if (fam === 'len') { const w = L / n, y = o.top ? 74 : 24, fs = Math.min(19, (w - 6) / (0.58 * Math.max(3, lab.length)));
+      for (let i = 0; i < n; i++) { const col = i % 2 ? BLUE : RED; s += `<rect x="${x0 + i * w}" y="${y}" width="${w}" height="44" rx="3" fill="${MC_TINT(col)}" stroke="${col}" stroke-width="3"/>`; if (fs >= 11) s += txt(x0 + i * w + w / 2, y + 23, lab, { size: fs, fill: col }); }
+      if (fs < 11) s += txt(x0 + w / 2, y + 66, `each ${lab}`, { size: 17, fill: RED, anchor: 'start' });
+      if (o.top) s += mcBrace(x0, x0 + L, y - 18, o.top);
+      return svg(W, y + (fs < 11 ? 82 : 60), s); }
+    const per = Math.min(n, 6), rows = Math.ceil(n / per), bw = Math.min(92, (L - (per - 1) * 10) / per), bh = fam === 'cap' ? 100 : 80, y0 = o.top ? 74 : 20;
+    for (let i = 0; i < n; i++) { const r = Math.floor(i / per), c = i % per, rw = Math.min(per, n - r * per), x = W / 2 - (rw * (bw + 10) - 10) / 2 + c * (bw + 10), y = y0 + r * (bh + 16), fs = Math.min(17, (bw - 10) / (0.58 * Math.max(3, lab.length)));
+      s += fam === 'cap' ? cuObj('bottle', x, y, bw, bh, '', null, {}) : cuObj('bag', x, y, bw, bh, '', null, {});
+      s += txt(x + bw / 2, y + bh * .62, lab, { size: fs, fill: INK }); }
+    if (o.top) s += mcBrace(W / 2 - (per * (bw + 10) - 10) / 2, W / 2 + (per * (bw + 10) - 10) / 2, y0 - 18, o.top);
+    return svg(W, y0 + rows * (bh + 16) + 6, s);
+  }
+  // sharing: the whole (a strip, a jug or a pile) and n equal parts, the first part "?"
+  function mcShare(lab, n, fam, o) {
+    o = o || {}; const W = 640, x0 = 40, L = 560; let s = defs;
+    if (fam === 'len') { const w = L / n, y = 74; s += mcBrace(x0, x0 + L, y - 18, lab).replace(/#6E4300/, INK).replace(new RegExp(`stroke="${GOLD}" stroke-width="3"\\/>`), `stroke="${INK}" stroke-width="2.4"/>`);
+      for (let i = 0; i < n; i++) s += `<rect x="${x0 + i * w}" y="${y}" width="${w}" height="46" rx="2" fill="${i ? '#E8F0FB' : '#FFF6DA'}" stroke="${INK}" stroke-width="2.6"${o.fold && i ? ' stroke-dasharray="7 5"' : ''}/>`;
+      if (o.q) s += mcQBox(x0 + w / 2, y + 23, '?');
+      return svg(W, y + 64, s); }
+    const per = Math.min(n, 6), rows = Math.ceil(n / per), bw = Math.min(84, (L - 160 - (per - 1) * 10) / per), bh = fam === 'cap' ? 86 : 74;
+    s += fam === 'cap' ? `<path d="M30 30V150H130V30" fill="#BBDDF7" stroke="${INK}" stroke-width="3"/>` + txt(80, 172, lab, { size: 18, fill: RED }) : cuObj('bag', 26, 50, 110, 100, '', null, {}) + txt(81, 112, lab, { size: Math.min(18, 100 / (0.58 * lab.length)), fill: RED });
+    s += `<path d="M150 90h40" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`;
+    for (let i = 0; i < n; i++) { const r = Math.floor(i / per), c = i % per, x = 210 + c * (bw + 10), y = 20 + r * (bh + 14);
+      s += fam === 'cap' ? `<path d="M${x} ${y + 10}h${bw}l${-bw * .12} ${bh - 10}h${-bw * .76}z" fill="#DCEBFA" stroke="${INK}" stroke-width="2.2"/>` : cuObj('bag', x, y, bw, bh, '', null, {});
+      if (o.q && !i) s += mcQBox(x + bw / 2, y + bh * .6, '?', { size: 18 }); }
+    return svg(W, Math.max(190, 30 + rows * (bh + 14)), s);
+  }
+  // a chart with a column for each unit (kg | g): rows of amounts in the colors of the given numbers; o.sum: a line and "?" under each column; o.out: the second row is taken away
+  function mcChart(bu, su, rows, o) {
+    o = o || {}; const W = 520, cx = [170, 390], y0 = 20; let s = '';
+    s += `<rect x="60" y="${y0}" width="440" height="${46 + rows.length * 62 + (o.sum ? 70 : 10)}" rx="8" fill="#fff" stroke="${INK}" stroke-width="2.4"/><line x1="280" x2="280" y1="${y0}" y2="${y0 + 46 + rows.length * 62 + (o.sum ? 70 : 10)}" stroke="${INK}" stroke-width="2.4"/><line x1="60" x2="500" y1="${y0 + 46}" y2="${y0 + 46}" stroke="${INK}" stroke-width="2.4"/>`;
+    s += txt(cx[0], y0 + 24, bu, { size: 22 }) + txt(cx[1], y0 + 24, su, { size: 22 });
+    rows.forEach((r, i) => { const y = y0 + 46 + 34 + i * 62, col = r.col || (i ? BLUE : RED);
+      r.v.forEach((v, j) => { if (v == null) return; s += box(cx[j], y, v, col, 24); });
+      if (o.out && i === 1) s += `<line x1="90" x2="470" y1="${y}" y2="${y}" stroke="${GOLD}" stroke-width="3"/>` + txt(78, y, '−', { size: 26, fill: GOLD });
+      else if (i && o.plus) s += txt(78, y, '+', { size: 26, fill: GOLD }); });
+    if (o.hi != null) s += `<rect x="${o.hi ? 284 : 64}" y="${y0 + 4}" width="212" height="${46 + rows.length * 62 + (o.sum ? 70 : 10) - 8}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+    if (o.sum) { const y = y0 + 46 + rows.length * 62 + 10; s += `<line x1="80" x2="480" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="2.4"/>`; cx.forEach(x => { s += mcQBox(x, y + 30, '?'); }); }
+    return svg(W, y0 + 46 + rows.length * 62 + (o.sum ? 70 : 10) + 24, s);
+  }
+  // a change of unit: "1 kg" = "1,000 g" (or the amount and "? g" when the change is asked)
+  function mcConvPic(from, to) {
+    let s = defs + box(150, 50, from, RED, 24) + `<path d="M${150 + Math.max(44, from.length * 13 + 20) / 2 + 12} 50h60" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`;
+    s += to.startsWith('?') ? mcQBox(420, 50, to, { size: 22 }) : box(420, 50, to, BLUE, 24);
+    return svg(580, 100, s);
+  }
+  // two bars from one start: a (top) and b; o.ext: the second bar has a gold dashed extra part (more) or gap (less) with its label; o.q: "?" over the unknown
+  function mcBars2(a, b, la, lb, o) {
+    o = o || {}; const big = Math.max(a, b), sc = 500 / big, x0 = 90, h = 50; let s = '';
+    const row = (v, lab, y, col, name) => { s += `<rect x="${x0}" y="${y}" width="${v * sc}" height="${h}" fill="${MC_TINT(col)}" stroke="${INK}" stroke-width="2.4"/>`;
+      if (lab) s += txt(x0 + v * sc / 2, y + h / 2 + 1, lab, { size: Math.min(20, v * sc / (0.6 * Math.max(3, lab.length))), fill: lab.startsWith('?') ? '#6E4300' : col });
+      if (name) s += txt(x0 - 12, y + h / 2, name, { size: 18, anchor: 'end', fill: '#5F6B7A' }); };
+    row(a, la, 60, RED, o.na); row(b, o.ext ? '' : lb, 60 + h + 24, BLUE, o.nb);
+    if (o.ext) { const lo = Math.min(a, b), hi = Math.max(a, b), y = o.ext === 'more' ? 60 + h + 24 : 60;
+      if (o.ext === 'more') s += `<rect x="${x0 + a * sc}" y="${y}" width="${(b - a) * sc}" height="${h}" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>` + txt(x0 + (a + b) * sc / 2, y + h / 2 + 1, o.extLab, { size: 18, fill: '#6E4300' });
+      else s += `<rect x="${x0 + b * sc}" y="${60 + h + 24}" width="${(a - b) * sc}" height="${h}" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>` + txt(x0 + (a + b) * sc / 2, 60 + h + 24 + h / 2 + 1, o.extLab, { size: 18, fill: '#6E4300' });
+      if (o.ext === 'more') s += txt(x0 + a * sc / 2, 60 + h + 24 + h / 2 + 1, la, { size: 18, fill: BLUE });
+      if (o.q) { const y2 = 60 + 2 * h + 24 + 12, x2 = x0 + b * sc; s += `<path d="M${x0} ${y2 - 12}V${y2}H${x2}V${y2 - 12}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + mcQBox((x0 + x2) / 2, y2 + 24, '?'); } }
+    else if (o.q) { const lo = Math.min(a, b), hi = Math.max(a, b), y = a < b ? 60 : 60 + h + 24;
+      s += `<rect x="${x0 + lo * sc}" y="${y}" width="${(hi - lo) * sc}" height="${h}" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>` + mcQBox(x0 + (lo + hi) * sc / 2, y + h / 2, '?'); }
+    if (o.total) s += mcBrace(x0, x0 + Math.max(a, b) * sc, 40, o.total);
+    return svgV(640, o.total ? -10 : 40, (o.total ? 50 : 0) + 2 * h + 60 + (o.ext && o.q ? 70 : 0), s);
+  }
+  // a bar in equal parts (n), each with lab (all of them when n <= 6, else the first and "n parts"); o.top: the bracket over all; o.q1: the first part is "?"
+  function mcEqBar(n, lab, o) {
+    o = o || {}; const parts = []; for (let i = 0; i < n; i++) parts.push({ lab: o.q1 ? (i ? '' : '?') : (n <= 6 || !i ? lab : ''), q: o.q1 && !i, shade: false, fill: o.q1 && !i ? '#FFF6DA' : null });
+    return cuBar(parts, { top: o.top || '', note: n > 6 && !o.q1 ? `${n} equal parts` : o.note });
+  }
+
   T.push({ id: 'measure-calculation', match(t, ctx) {
-    ctx = ctx || {};
-    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
-    if (!/^G[1-5]$/.test(G)) return null;
-    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
-    w = w.replace(/^[^\w★]*/, '').replace(/^[★\s]+/, '').replace(/^(?:Mass|Length|Measurement|Add lengths|Subtract lengths|Capacity)(?=[A-Z0-9])/, '')
-      .replace(/\s+([.,?:!])/g, '$1').replace(/\s+/g, ' ').trim();
-    if (/True|False|\bsays?\b|Explain|Circle|Which|choose|correct|wrong|right\b|\bYes\b|\bNo\b|[Ee]stimat|about|round|nearest|enough|Draw (?:a line|an arrow)|Measure|Read|interval|scale|share|equal|half|halves|double|twice|÷|times|\bper\b|every|speed|mean|perimeter|area|around|volume of a|[²³]|\/|\d\.\d|QR|\bdh\b|riyal|dirham|\b(?:minutes?|hours?|seconds?|days?|weeks?)\b|°|miles?|pounds?|ounces?|inch|feet|foot|yards?|\+ ?\/ ?−|\b[a-d]\)|\b1\. |Step|starts? at|start on|line\b|bars?\b(?! model)|\d (?:liters?|litres?|meters?|metres?|grams?|kilo\w*|centi\w*|milli\w*)\b|instead|most|least|longest|shortest|heaviest|lightest/.test(w)) return null;
-    const A = mqAmts(w); if (A.length < 1 || A.length > 6) return null;
-    const dim = A[0].d; if (A.some(a => a.d !== dim)) return null;
-    if (/\d ?(?:mm|cm|km|kg|mL|ml|m|g|L)\b/.test(w.replace(new RegExp(MQ_ONE, 'g'), ''))) return null;
-    let S = '', last = 0; A.forEach((a, k) => { S += w.slice(last, a.i) + '@' + k; last = a.i + a.s.length; }); S += w.slice(last);
-    const at = x => A[+String(x).slice(1)];
-    // ---- the scaffold at the end: only measures, given numbers, signs and unit names
-    S = S.replace(/ (?:He|She|[A-Z][a-z]+) (?:runs|swims|walks) (?=(?:m|km)\.?$)/, ' ');
-    const UN = String.raw`mm|cm|m|km|g|kg|mL|ml|L`;
-    const tailOk = s => !/\?/.test(s) && s.split(' ').every(x => new RegExp(`^(?:@\\d|\\d{1,3}(?:,\\d{3})+|\\d+|${UN}|and|is|are|left|more|Total|Difference|[A-Z][a-z]+:|_+)?[,.:=+−×_]*$`).test(x.replace(/^[=+−×_]+/, '')))
-      && !/^[A-Z][a-z]+(?: [a-z]+)*\.$/.test(s);
-    const parts = (S.match(/[^.?!]+[.?!]?/g) || []).map(x => x.trim()).filter(Boolean), tl = [];
-    while (parts.length && tailOk(parts[parts.length - 1]) && /[@\d=+−×]|(?:^|\s)(?:mm|cm|m|km|g|kg|mL|ml|L)\b/.test(parts[parts.length - 1])) tl.unshift(parts.pop());
-    const tail = tl.join(' ');
-    if (/[A-Za-z]{3,}/.test(tail.replace(/\b(?:and|is|are|left|more|Total|Difference|[A-Z][a-z]+(?=:))\b/g, ''))) return null;
-    // ---- the lead sentences, one at a time
-    const NP = String.raw`(?:(?:[Aa]n?|[Tt]he|Another|One) )?(?:[A-Za-z]+(?:'s)? ){0,3}?[A-Za-z]+`, NAME = String.raw`(?:[A-Z][a-z]+|He|She|It)`;
-    let q = null, qw = '', qName = '', qNoun = '', col = false, m10 = false, conv = false, wantMC = /\bm and cm\b/.test(w), inU = null;
-    const has = [], adds = [], takes = [], cnt = [], each = [], whole = [], lead = [], ops = [];
-    let r;
-    for (const sn0 of parts) {
-      const sn = sn0.replace(/^Then (\w)/, (z, c) => c.toUpperCase()).replace(/[.?!]$/, ''), sm = sn0.slice(-1);
-      if (/^(?:Add|Subtract|Complete|Add the (?:lengths|masses)|Convert first|Use the same unit|The lengths are in cm|Add the (?:liters|milliliters|kilograms|grams|meters)|Subtract the (?:liters|milliliters|kilograms|grams)|Pour A into B|They are end to end|Draw a bar model)$/.test(sn)) { if (/Convert|same unit/.test(sn)) conv = true; continue; }
-      if (/^(?:Use the column method|(?:Add|Subtract) in columns)$/.test(sn)) { col = true; if (/^Add in columns$/.test(sn) && parts[parts.length - 1] === sn0 && !q) q = 'total'; continue; }
-      if (/^Add 2 numbers that make 10 first$/.test(sn)) { m10 = true; continue; }
-      if ((r = /^Write the answer in (mm|cm|m|km|g|kg|mL|ml|L)$/.exec(sn))) { inU = r[1]; continue; }
-      if (/^Write it in m and cm$/.test(sn)) { wantMC = true; continue; }
-      // bare instructions with the measures in them
-      if ((r = /^(?:Add|Find the total of) (@\d) and (@\d)$/.exec(sn))) { ops.push({ op: '+', a: [at(r[1]), at(r[2])] }); lead.push(at(r[1]), at(r[2])); continue; }
-      if ((r = /^Subtract (@\d) from (@\d)$/.exec(sn))) { ops.push({ op: '−', a: [at(r[2]), at(r[1])] }); lead.push(at(r[1]), at(r[2])); continue; }
-      if ((r = /^Find (@\d) − (@\d)$/.exec(sn))) { ops.push({ op: '−', a: [at(r[1]), at(r[2])] }); lead.push(at(r[1]), at(r[2])); continue; }
-      if ((r = /^Find the difference between (@\d) and (@\d)$/.exec(sn))) { ops.push({ op: 'd', a: [at(r[1]), at(r[2])] }); lead.push(at(r[1]), at(r[2])); q = 'diff'; continue; }
-      // questions
-      if (sm === '?' || /^Find |^Total /.test(sn)) {
-        let Q = sn, mm;
-        if ((mm = / in (m and cm|mm|cm|m|km|g|kg|mL|ml|L)$/.exec(Q))) { if (mm[1] === 'm and cm') wantMC = true; else inU = mm[1]; Q = Q.slice(0, mm.index); }
-        if (q && q !== 'total') return null;
-        if (/^(?:Find the total(?: (?:mass|length|height|volume|capacity|distance))?(?: of (?:the )?[a-z]+(?: [a-z]+)? and the [a-z]+(?: [a-z]+)?| of the 2 bags| of (?:water|milk|juice))?|Find the (?:length|mass) altogether|Total mass|How much is there in all|How far do they (?:run|walk) (?:altogether|in total)|How far does (?:[A-Z][a-z]+|he|she) (?:run|walk|swim|drive) in total)$/.test(Q)) q = 'total';
-        else if ((mm = /^How (long|tall) (?:was|is) the ([a-z]+)$/.exec(Q))) { q = 'total'; qNoun = mm[2]; qw = 'how-' + mm[1]; }
-        else if ((mm = /^How far does ([A-Z][a-z]+) (?:swim|run|walk)$/.exec(Q))) { q = 'total'; qw = 'far'; }
-        else if ((mm = /^Find the (mass|length) of (\d+) ([a-z]+)$/.exec(Q))) { q = 'total'; qw = 'of-n'; cnt.push({ n: +mm[2], noun: mm[3], verb: 'q' }); }
-        else if (/^Find the difference(?: in (?:mass|length|height))?$/.test(Q)) q = 'diff';
-        else if ((mm = /^How much (taller|longer|shorter|heavier|lighter) is (?:the )?([A-Za-z]+(?: [a-z]+)?)(?: than (?:the )?([A-Za-z]+(?: [a-z]+)?))?$/.exec(Q))) { q = 'diff'; qw = mm[1]; qName = mm[2]; qNoun = mm[3] || ''; }
-        else if ((mm = /^How many (mm|cm|m|g|mL) (longer|shorter|heavier|lighter) is the ([a-z]+(?: [a-z]+)?)$/.exec(Q))) { q = 'diff'; qw = mm[2]; qName = mm[3]; inU = mm[1]; }
-        else if ((mm = /^How much more (?:water )?is in (?:jug )?([A-Z])(?: than in (?:jug )?([A-Z]))?$/.exec(Q))) { q = 'diff'; qw = 'more'; qName = mm[1]; qNoun = mm[2] || ''; }
-        else if (/^(?:How much (?:[a-z]+ )?is left(?: in the [a-z]+)?|How many (?:grams|mL|cm|mm|g|kg|m) are left|Find how much (?:[a-z]+ )?is left|Find the (?:mass|water|juice|[a-z]+) left|Find how many (?:cm|mm|g|mL|m) are left|How long is (?:it|the [a-z]+) now|Find how long the [a-z]+ is now|How much is left)$/.test(Q)) q = 'left';
-        else if ((mm = /^How long is the other ([a-z]+)$/.exec(Q))) { q = 'part'; qw = `how long the other ${mm[1]} is`; }
-        else if ((mm = /^Find the mass of the ([a-z]+)$/.exec(Q))) { q = 'part'; qw = `the mass of the ${mm[1]}`; }
+    ctx = ctx || {}; const card = ctx.card || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase().replace(/^G/, ''); if (!/^[1-5]$/.test(G)) return null;
+    const gn = +G, quick = ctx.mode === 'quick', el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    const tagEl = el ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').trim();
+    // where: a measures lesson, or a Warm-up / Check tagged with a measure
+    const measL = /length|height|mass|capacit|volume|lit(?:re|er)s|met(?:re|er)s|(?:^|-)(?:kilo)?grams|millilit|kilomet|centimet|millimet|measure|metric|customary|weight|four-operations-with|kilograms/.test(lid)
+      && !/bar-model|line-plot|perimeter|rectilinear|symmetr|area|scale-drawing|cuboid|cubic|graph|convert-between|angle|data|imperial-measures|read-scales|position/.test(lid);
+    const measT = /^(?:mass|length|lengths|add lengths|subtract lengths|capacity|volume|height|weight|distance|measures?)$/i.test(tag);
+    if (!measL && !measT) return null;
+    // left out: money, time, temperature, reasoning, fractions, times as many, estimates, columns, reading or drawing scales and rulers
+    if (/\bQR\b|riyals?|\bdh\b|dirhams?|\$|cents?\b|dollars?|costs?\b/i.test(t)) return null;
+    if (/\b(?:hours?|minutes?|days?|weeks?)\b|a\.m\.|p\.m\.|°/i.test(t)) return null;
+    if (/[“”"]|\bsays?\b|\btrue\b|\bfalse\b|explain|\bwhy\b|correct|mistake|wrong|right\?|\bYes\b|\bwho\b|\bbecause\b/i.test(t)) return null;
+    if (/\d\s*\/\s*\d|\b(?:fourths?|thirds?|quarters?|fifths?|tenths?|eighths?)\b/i.test(t)) return null;
+    if (/times as|how many times|\bscale\b(?! shows)|ratio|recipe|cupcakes|\bmean\b|average|estimate|\babout\b|≈|round|column|place value|base 10|number line|interval|\bread\b|measure (?:the|your)|draw (?:a|an) (?:line|arrow)|does not start|start:|circle what|circle all|which (?:is (?!the same as)|one|place)|order\b|compare|greater|better|best|enough|\bpattern\b|1\.\s.*2\./i.test(t)) return null;
+    if (/half full|\bfull\b.*capacity/i.test(t) || (/\btotal\b/i.test(t) && /\bdifference\b/i.test(t))) return null;   // two answers, or a whole from a part
+    if (/how many (?:cups|glasses|pieces|bottles|jugs|bags|strips|lengths|laps|times)|number of cups/i.test(t)) return null;   // how many fit: a later division type
+    if (!/[+−×÷]|total|altogether|in all|together|sum\b|difference|left|now\b|longer|taller|shorter|heavier|lighter|farther|further|more\b|less\b|each|double|half|share|cut into|laps?\b|lengths\b|back\b|home\b|how long was|how far|make 1\b|\badd\b|split|\bsubtract\b|find the (?:mass|length|height|volume|distance)/i.test(t)) return null;
+    // the choices (a) 7 kg b) 17 kg) and anything after "Circle" are not part of the problem
+    let body = t, choice = false;
+    { const c = /\s(?:Circle (?:it|the [a-z ]+|one)\.?|Circle\.)\s*(?=a\)|\d)/.exec(t) || /\sa\)\s*\d/.exec(t);
+      if (c) { if (!mcQs(t.slice(c.index + c[0].length)).length) return null; body = t.slice(0, c.index) + ' ' + c[0].replace(/^\s*Circle\b\.?\s*/, 'Find ').replace(/^Find (?:it|one)?\.?\s*$/, '').trim(); choice = true; } }
+    if (/\bCircle\b/.test(body)) return null;
+    // the amounts: one copy of each (the card's working repeats the story's amounts: "300 mL + 600 mL = mL", "4 m 50 cm = cm 450 cm − 145 cm")
+    const EQR = new RegExp(`${MQ_NUM}(?:\\s?(?:${MC_UX})\\b)?\\s*(?:[+−×÷=])`, 'g'), eqAt = [...body.matchAll(EQR)].map(x => x.index);
+    const firstEq = eqAt.length ? Math.min(...eqAt) : Infinity;
+    const qs0 = mcQs(body), qs = [];
+    qs0.forEach(q => { if (q.end > firstEq) { const same = qs.find(z => { if (z.u === q.u && z.v === q.v && !z.mixed && !q.mixed) return true;
+        if (z.mixed && !q.mixed && ((z.big.u === q.u && z.big.v === q.v) || (z.small.u === q.u && z.small.v === q.v))) return true;
+        const zu = z.mixed ? z.small.u : z.u, qu = q.mixed ? q.small.u : q.u; if (zu === qu) return Math.abs(mcBase(z) - mcBase(q)) < 1e-6;
+        const r = cuRel(zu, qu); if (!r) return false;
+        const zb = mcBase(z) * (r.small === (z.mixed ? z.small.u : z.u) ? 1 : r.F), qb = mcBase(q) * (r.small === (q.mixed ? q.small.u : q.u) ? 1 : r.F); return Math.abs(zb - qb) < 1e-6; });
+        if (same) return; }
+      qs.push(q); });
+    if (!qs.length) { const m0 = new RegExp(`(?<![\\d.,])(\\d+)((?:\\s*\\+\\s*\\d+){1,3})\\s*=\\s*(${MC_UX})\\b`).exec(body); const u0 = m0 && mcUid(m0[3]);
+      if (!u0 || !/\badd the (?:weights|masses|lengths)\b|total/i.test(body)) return null;
+      [m0[1], ...m0[2].split('+').slice(1)].map(x => x.trim()).forEach((x, k) => qs.push({ v: +x, s: x, u: u0, i: m0.index + k, end: m0.index + k + 1 })); }
+    const fams = new Set(qs.map(q => mcFam(q.u))); if (fams.size !== 1) return null;
+    const fam = [...fams][0];
+    if (qs.some(q => !Number.isInteger(q.v)) && !/metric|calculate-with|kilograms-and-kilometres|millimetres-and-millilitres/.test(lid)) return null;   // decimals: only in the G4-G5 metric lessons
+    if (qs.length > 4) return null;
+    const blanks = mcBlanks(body.replace(/\bm\b(?= (?:line|long|tall|wide)\b)/g, '')).filter(b => mcFam(b.u) === fam);
+    const W = s => new RegExp(s, 'i').test(body);
+    // the counts (a number with no unit): "4 bags", "3 laps", "3 ×"
+    const NW = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twice: 2 };
+    const inQ = i => qs.some(q => i >= q.i && i < q.end);
+    const counts = [...body.matchAll(/(?<![\d.,])(\d+|two|three|four|five|six|seven|eight|nine|ten)\s+(?!(?:×|\+|−|=|÷|and\b))([a-z]+)/gi)].filter(m => !inQ(m.index) && !mcUid(m[2]) && !/^(?:more|equal|of)$/i.test(m[2])).map(m => ({ n: NW[m[1].toLowerCase()] || +m[1], w: m[2].toLowerCase(), i: m.index }));
+    const sing = w => /(?:box|glass|bus|dish|inch)es$/.test(w) ? w.slice(0, -2) : w.replace(/s$/, '');
+    const plan = [];   // the steps: {op, a, b, n, ...}; a 'prev' operand is the result of the step before
+    const ql = qs.map(mcLab);
+    let m;
+    // explicit equations in the words: "40 g − 20 g =", "3 × 2 L =", "4 × 426 g =", "70 + 15 = mL − 50 = mL"
+    const EQ = new RegExp(`(?<![\\d.,])${MQ_NUM}(?:\\s?(?:${MC_UX})\\b)?\\s*([+−×÷])\\s*${MQ_NUM}(?:\\s?(?:${MC_UX})\\b)?(?:\\s*([+−])\\s*${MQ_NUM}(?:\\s?(?:${MC_UX})\\b)?)?`, 'g');
+    const eqs = [...body.matchAll(EQ)].map(x => ({ a: mqV(x[1]), op: x[2], b: mqV(x[3]), op2: x[4], c: x[5] != null ? mqV(x[5]) : null, i: x.index, end: x.index + x[0].length, src: x[0] }));
+    const chain = /=\s*(?:[a-zA-Z]+\s*)?([+−÷×])\s*(\d[\d,.]*)/.exec(body);   // "70 + 15 = mL − 50 = mL": a second step on the result
+    const missing = new RegExp(`${MQ_NUM}\\s?(?:${MC_UX})?\\s*\\+\\s*(?:${MC_UX})?\\s*=\\s*${MQ_NUM}`).exec(body);   // "17 m + m = 54 m"
+    const qBy = v => qs.find(q => Math.abs(q.v - v) < 1e-9 || (q.big && Math.abs(q.big.v - v) < 1e-9 && false));
+    const cnt = (re) => counts.find(c => re.test(c.w));
+    const TAKE = /\b(?:eats?|drinks?|uses?|used|pours? out|pours (?=\d)|pours \w+ (?:into|in) (?:a|the) (?:glass|cup)|cuts? off|is cut off|takes? (?:out|off|away)|leaks?|gives?|sells?|spends?)\b/i;
+    const sentences = body.split(/(?<=[.?!])\s+/);
+    const sentOf = q => { let p = 0; for (const s of sentences) { const st = body.indexOf(s, p); if (q.i >= st && q.i < st + s.length) return s; p = st + s.length; } return ''; };
+    const quotN = W('\\b(?:each|every)\\b') || W('×') || W('\\blaps?\\b') || W('\\blengths\\b');
+    // 1. how many more make 1 kg (1 L, 1 km, 1 m)
+    if ((m = /how many more (?:\w+ )?(?:make|to make|makes|are needed to make) 1 (kg|L|km|m|kilogram|liter|kilometer|meter)\b/i.exec(body)) || (m = /more (\w+) make 1 (kg|L|km|m)\b/i.exec(body)) && (m = [m[0], m[2]])) {
+      const big = mcUid(m[1]); const sm = qs.filter(q => q.u !== big || q.v !== 1);
+      if (!sm.length || sm.length > 2) return null; const r = cuRel(big, sm[0].u); if (!r) return null;
+      if (sm.length === 2) plan.push({ op: '+', a: sm[0], b: sm[1] });
+      plan.push({ op: 'to1', big, small: sm[0].u, F: r.F, a: sm.length === 2 ? 'prev' : sm[0] });
+    }
+    // 2. equal amounts: "4 bags. Each bag is 5 kg", "3 bags of 5 kg", "3 × 2 L", "runs 3 laps", "8 lengths", "double"
+    if (!plan.length) {
+      const e = eqs.find(x => x.op === '×' && !x.op2);
+      let n = null, q = null, noun = '';
+      if (e) { const qa = qs.find(z => z.i >= e.i && z.end <= e.end && Math.abs(z.v - e.b) < 1e-9), qb = qs.find(z => z.i >= e.i && z.end <= e.end && Math.abs(z.v - e.a) < 1e-9);
+        if (qa && !qb) { n = e.a; q = qa; } else if (qb && !qa) { n = e.b; q = qb; } }
+      if (!q && (m = new RegExp(`(\\d+) (\\w+) of ${MQ_NUM}\\s?(${MC_UX})\\b`).exec(body))) { n = +m[1]; noun = m[2]; q = qs.find(z => z.i === m.index + m[0].indexOf(m[3], m[1].length + m[2].length + 2)) || qs.find(z => Math.abs(z.v - mqV(m[3])) < 1e-9); }
+      if (!q && qs.length <= 2 && ((m = /\b(?:Each|each) (\w+)(?: of \w+)? (?:is|has|holds|weighs)\b/.exec(body)) || (m = /\b(?:1|A|An|One) (\w+)(?: of \w+)? (?:has a mass of|holds|weighs)\b/.exec(body)))) {
+        const s1 = m[1].toLowerCase(), c = counts.find(z => sing(z.w) === s1 || z.w === s1 || (s1 === 'one' && false));
+        const qq = qs.find(z => z.i > m.index && sentOf(z) === sentOf({ i: m.index }));
+        if (c && qq) { n = c.n; q = qq; noun = c.w; }
+      }
+      if (!q && qs.length === 1 && (m = /(\d+) (laps|lengths)\b/.exec(body))) { n = +m[1]; q = qs[0]; noun = m[2]; }
+      if (!q && qs.length === 1 && (m = /\bdouble\b/i.exec(body))) { n = 2; q = qs[0]; noun = 'double'; }
+      if (q && n) {
+        if (n < 2 || n > 12) return null;
+        const rest = qs.filter(z => z !== q);
+        plan.push({ op: '×', n, a: q, noun: noun === 'double' ? '' : noun, dbl: noun === 'double' });
+        if (rest.length === 1) {   // then take it from a whole: "A jug has 1 L. Sara pours 3 cups. Each cup is 200 mL."
+          const r0 = rest[0]; if (!W('\\bleft\\b') || !TAKE.test(body)) return null;
+          plan.push(r0.i < q.i ? { op: '−', a: r0, b: 'prev', sub: 'take' } : { op: '−', a: 'prev', b: r0, sub: 'take' });
+        } else if (rest.length) return null;
+      }
+    }
+    // 3. sharing: "cut into 5 equal parts", "shared equally into 2 cups", "Share 20 L equally into 4", "half of 18 cm", "half as tall", "÷"
+    if (!plan.length) {
+      let n = null;
+      let sn = '';
+      if ((m = /(?:cut|shared?|split|pours? [\w ]*?|cuts? it) equally into (\d+|two|three|four|five|six)\b/i.exec(body)) || (m = /(?:cut|shared?|split|cuts? it) into (\d+|two|three|four|five|six) equal\b/i.exec(body)) || (m = /\binto (\d+) equal\b/i.exec(body)) || (m = /equally (?:into|between|among) (\d+)/i.exec(body))) { n = NW[m[1].toLowerCase()] || +m[1]; sn = (new RegExp(`${m[1]} (?:equal )?(cups|glasses|buckets|bottles|jugs|bags|boxes|bowls|pieces|parts)\\b`, 'i').exec(body.slice(m.index)) || [])[1] || ''; }
+      else if (W('\\bhalf\\b')) n = 2;
+      else { const e = eqs.find(x => x.op === '÷'); if (e && qBy(e.a)) n = e.b; }
+      const eqBal = /(\d+) equal (\w+) balance/i.exec(body);
+      if (eqBal) n = +eqBal[1];
+      if (n) {
+        if (n < 2 || n > 10) return null;
+        if (eqBal && qs.length === 2) { plan.push({ op: '+', a: qs[0], b: qs[1], ctx: 'balance' }); plan.push({ op: '÷', n, a: 'prev', noun: eqBal[2] }); }
+        else if (qs.length === 1) plan.push({ op: '÷', n, a: qs[0], half: W('\\bhalf\\b'), noun: sn });
+        else if (qs.length === 2 && TAKE.test(sentOf(qs[1])) && /the rest|what is left|the remaining/i.test(body)) { plan.push({ op: '−', a: qs[0], b: qs[1], sub: 'take' }); plan.push({ op: '÷', n, a: 'prev', noun: sn }); }
         else return null;
-        continue;
       }
-      if (q) return null;   // a sentence after the question
-      const ms = (sn.match(/@\d/g) || []).map(at);
-      // the given amounts
-      if ((r = new RegExp(`^(${NP}) (?:is|weighs|has a mass of|holds|has)(?: a mass of)? (@\\d)(?: (?:long|tall|high))?(?: of (?:[a-z]+ )?[a-z]+)?(?: (?:to school|to the museum|on Monday))?$`).exec(sn)) && !/^Each\b/.test(r[1]) && !/^\d/.test(r[1])) has.push({ m: at(r[2]), who: r[1] });
-      else if ((r = /^1 ([a-z]+) has a mass of (@\d)$/.exec(sn))) each.push({ m: at(r[2]), noun: r[1] });
-      else if ((r = /^([A-Z][a-z]+): (@\d)$/.exec(sn))) has.push({ m: at(r[2]), who: r[1] });
-      else if ((r = new RegExp(`^(${NP}) on top is (@\\d) tall$`).exec(sn))) has.push({ m: at(r[2]), who: r[1] });
-      else if ((r = new RegExp(`^(${NP}) (?:is cut into 2 pieces: |is |are )(@\\d) and (@\\d)$`).exec(sn))) { has.push({ m: at(r[2]), who: '' }, { m: at(r[3]), who: '' }); }
-      else if ((r = new RegExp(`^(?:${NAME}) uses (@\\d) of [a-z]+ and (@\\d) of [a-z]+$`).exec(sn))) { has.push({ m: at(r[1]), who: '' }, { m: at(r[2]), who: '' }); }
-      else if ((r = new RegExp(`^(${NAME}) (?:adds|buys) (@\\d)(?: more)?(?: of [a-z]+)?$`).exec(sn))) adds.push({ m: at(r[2]) });
-      else if ((r = new RegExp(`^(${NAME}|The bus|A bus) (?:walks|runs|drives|goes|swims) (@\\d)(?: more)?(?: (?:home|back|to school|to the museum|on (?:Monday|Tuesday)))?$`).exec(sn))) adds.push({ m: at(r[2]), move: true });
-      else if ((r = new RegExp(`^(?:${NAME}) (?:eats|drinks|uses|cuts off|pours out|takes out|pours) (@\\d)(?: of [a-z]+)?(?: into (?:a|the) [a-z]+)?$`).exec(sn))) takes.push({ m: at(r[1]) });
-      else if ((r = /^(@\d) is cut off$/.exec(sn))) takes.push({ m: at(r[1]) });
-      else if ((r = /^There are (\d+) ([a-z]+)(?: of [a-z]+)?$/.exec(sn))) cnt.push({ n: +r[1], noun: r[2], verb: 'are' });
-      else if ((r = new RegExp(`^(?:${NP}) has (\\d+) ([a-z]+)$`).exec(sn))) cnt.push({ n: +r[1], noun: r[2], verb: 'has' });
-      else if ((r = new RegExp(`^(?:${NAME}) (buys|pours|fills|swims) (\\d+) ([a-z]+)(?: of [a-z]+)?(?: into (?:a|the) [a-z]+)?$`).exec(sn))) cnt.push({ n: +r[2], noun: r[3], verb: r[1] });
-      else if ((r = new RegExp(`^(?:${NAME}) pours (\\d+) ([a-z]+) of (@\\d)$`).exec(sn))) { cnt.push({ n: +r[1], noun: r[2], verb: 'pours' }); each.push({ m: at(r[3]), noun: r[2] }); }
-      else if ((r = /^(\d+) ([a-z]+) hold (@\d) each$/.exec(sn))) { cnt.push({ n: +r[1], noun: r[2], verb: 'are' }); each.push({ m: at(r[3]), noun: r[2] }); }
-      else if ((r = /^Each ([a-z]+) (?:is|has|holds|weighs)(?: a mass of)? (@\d)(?: (?:tall|long|high))?$/.exec(sn))) each.push({ m: at(r[2]), noun: r[1] });
-      else if ((r = /^(?:Two|2) ([a-z]+) are (@\d)(?: long)? altogether$/.exec(sn))) whole.push({ m: at(r[2]) });
-      else if ((r = /^The ([a-z]+) and (?:the )?([a-z]+) are (@\d)$/.exec(sn))) whole.push({ m: at(r[3]) });
-      else return null;
-      lead.push(...ms);
     }
-    // ---- the givens; every number in the scaffold must be a given (or the given in another unit, or a count)
-    const tm = (tail.match(/@\d/g) || []).map(at);
-    const story = has.length + adds.length + takes.length + cnt.length + each.length + whole.length > 0;
-    if (story && ops.length) return null;
-    const ex = tail.replace(/@(\d)/g, (z, k) => `#${k}`);
-    let E = null;
-    if (!story && !ops.length) {   // a bare sum in the scaffold: "40 g + 20 g = g", "4 × 5 L = L"
-      let mm;
-      if ((mm = /#(\d) ?([+−]) ?#(\d)(?: ?\+ ?#(\d))?/.exec(ex))) { const a = [A[+mm[1]], A[+mm[3]]].concat(mm[4] != null ? [A[+mm[4]]] : []); if (mm[2] === '−' && a.length > 2) return null; ops.push({ op: mm[2], a }); }
-      else if ((mm = /^(\d+) × #(\d) =/.exec(ex))) { cnt.push({ n: +mm[1], noun: '', verb: 'x' }); each.push({ m: A[+mm[2]], noun: '' }); }
-      else return null;
-      if ((ex.match(/[+−×]/g) || []).length > (ops.length ? ops[0].a.length - 1 : 1) + (/#\d ?= ?(?:mm|cm|m|km|g|kg|mL|ml|L)\b/.test(ex) ? 1 : 0)) return null;   // a second sum in the scaffold
-    }
-    const given = story ? [...has, ...adds, ...takes, ...each, ...whole].map(x => x.m) : ops.length ? ops[0].a : each.map(x => x.m);
-    if (story && lead.length !== A.length - tm.length) return null;
-    const small = Math.min(...given.map(a => MQ_U[a.two ? MQ_SMALL[a.u] : a.u][1]));
-    const nums = new Set(); given.forEach(a => { [a.n, a.two && a.two.b, a.two && a.two.s].forEach(x => x != null && nums.add(x));
-      Object.keys(MQ_U).forEach(u => { if (MQ_U[u][0] === a.d && a.v % MQ_U[u][1] === 0) nums.add(a.v / MQ_U[u][1]); }); });
-    cnt.forEach(c => { nums.add(c.n); each.forEach(e => { for (let k = 1; k < c.n; k++) nums.add(k * (e.m.n || 0)); }); });
-    if (tm.some(a => !given.includes(a) && !given.some(g => g.v === a.v || g.two && (a.u === g.u && a.v === g.two.b * MQ_U[g.u][1] || a.u === MQ_SMALL[g.u] && a.v === g.two.s * MQ_U[a.u][1])))) return null;
-    if (!(tail.replace(/@\d/g, ' ').match(/\d{1,3}(?:,\d{3})+|\d+/g) || []).every(x => nums.has(mqN(x)))) return null;
-    // ---- the kind
-    let kind = null, P = [], whole0 = null, nE = 0, eA = null, op = '+';
-    const tot = given.reduce((p, a) => p + a.v, 0);
-    if (ops.length) {
-      const o = ops[0]; P = o.a;
-      if (o.op === '+') { if (q && q !== 'total') return null; kind = 'add'; }
-      else if (o.op === 'd' || q === 'diff') { P = P.slice().sort((x, y) => y.v - x.v); if (P[0].v === P[1].v) return null; kind = 'difference'; }
-      else { if (q && q !== 'left') return null; if (P[0].v <= P[1].v) return null; kind = 'take-away'; whole0 = P[0]; P = [P[1]]; }
-    } else if (!story && each.length === 1 && cnt.length === 1) { kind = 'multiply'; nE = cnt[0].n; eA = each[0].m; }
-    else if (q === 'total') {
-      if (each.length === 1 && cnt.length === 1 && !has.length && !adds.length && !takes.length && (qw === 'of-n' || !qw || qw === 'how-tall') && mqNoun(cnt[0].noun, each[0].noun)) { kind = 'multiply'; nE = cnt[0].n; eA = each[0].m; }
-      else if (qw === 'far' && has.length === 1 && cnt.length === 1 && /^(lengths|laps)$/.test(cnt[0].noun) && !each.length && !adds.length && !takes.length) { kind = 'multiply'; nE = cnt[0].n; eA = has[0].m; }
-      else if (!cnt.length && !each.length && !takes.length && !whole.length && has.length + adds.length >= 2 && has.length + adds.length <= 3 && (!qw || qw === 'how-long' && has.length === 2 && !adds.length)) { kind = 'add'; P = [...has, ...adds].map(x => x.m).sort((x, y) => x.i - y.i); }
-    } else if (q === 'diff') {
-      if (has.length === 2 && !adds.length && !takes.length && !cnt.length && !each.length && !whole.length) {
-        P = has.map(x => x.m); const nm = has.map(x => x.who.toLowerCase());
-        if (P[0].v === P[1].v) return null;
-        if (qName) { const k = nm.findIndex(x => x === qName.toLowerCase() || x.endsWith(' ' + qName.toLowerCase())); if (k < 0) return null;
-          const big = P[0].v > P[1].v ? 0 : 1; if (/shorter|lighter/.test(qw) ? k === big : k !== big) return null; }
-        P = P.slice().sort((x, y) => y.v - x.v); kind = 'difference';
+    // 4. more or less than: "A second bag is 5 kg heavier", "Car B goes 26 miles further than Car A", "Omar's line is 5 mm shorter"
+    if (!plan.length && qs.length >= 2) {
+      const cmp = qs.map(q => ({ q, w: (new RegExp(`^\\s*(heavier|lighter|longer|shorter|taller|more|less|further|farther)\\b`, 'i').exec(body.slice(q.end)) || [])[1] })).find(z => z.w && z.q !== qs[0]);
+      if (cmp && !W('how much|how many|difference|than the')) {
+        const base = qs[0], more = /heavier|longer|taller|more|further|farther/i.test(cmp.w);
+        plan.push({ op: more ? 'more' : 'less', a: base, b: cmp.q, w: cmp.w.toLowerCase() });
+        if (W('total')) { if (qs.length !== 2) return null; plan.push({ op: '+', a: base, b: 'prev' }); }
+        else if (qs.length !== 2) return null;
       }
-    } else if (q === 'left') {
-      if (has.length === 1 && !adds.length && !cnt.length && !each.length && !whole.length && takes.length >= 1 && takes.length <= 2) { whole0 = has[0].m; P = takes.map(x => x.m); kind = takes.length === 1 ? 'take-away' : 'take-2'; }
-      else if (has.length + adds.length === 2 && takes.length === 1 && !cnt.length && !each.length && !whole.length && (has.length === 2 || has.length === 1 && has[0].m.i < adds[0].m.i)) { P = [...has, ...adds].map(x => x.m).sort((x, y) => x.i - y.i).concat(takes[0].m); kind = 'add-take'; }
-      else if (cnt.length === 1 && each.length === 1 && takes.length === 1 && !has.length && !adds.length && cnt[0].verb === 'buys' && mqNoun(cnt[0].noun, each[0].noun)) { nE = cnt[0].n; eA = each[0].m; P = [takes[0].m]; kind = 'multiply-take'; }
-      else if (cnt.length === 1 && each.length === 1 && has.length === 1 && !takes.length && !adds.length && /pours|fills/.test(cnt[0].verb) && mqNoun(cnt[0].noun, each[0].noun)) { nE = cnt[0].n; eA = each[0].m; whole0 = has[0].m; kind = 'take-multiply'; }
-      if (kind && whole0 && (whole0.v <= P.reduce((p, a) => p + a.v, 0) + (nE * (eA ? eA.v : 0)))) return null;
-      if (kind === 'add-take' && P[0].v + P[1].v <= P[2].v) return null;
-      if (kind === 'multiply-take' && nE * eA.v <= P[0].v) return null;
-    } else if (q === 'part') {
-      if (whole.length === 1 && has.length === 1 && !adds.length && !takes.length && !cnt.length && !each.length && whole[0].m.v > has[0].m.v) { whole0 = whole[0].m; P = [has[0].m]; kind = 'part'; }
     }
-    if (!kind) return null;
-    if (kind === 'multiply' && (nE < 2 || nE > 20)) return null;
-    // ---- the units: one unit, or 2 units together (a chart), or different units (change one first)
-    const us = [...new Set(given.map(a => a.u + (a.two ? '+' : '')))], anyTwo = given.some(a => a.two);
-    const sty = /\bml\b/.test(w) ? 'ml' : 'mL', U = u => u === 'ml' ? sty : u === 'l' ? 'L' : u;
-    const ans = kind === 'add' ? tot : kind === 'difference' ? P[0].v - P[1].v : kind === 'multiply' ? nE * eA.v : kind === 'take-away' || kind === 'part' ? whole0.v - P[0].v
-      : kind === 'take-2' ? whole0.v - P[0].v - P[1].v : kind === 'add-take' ? P[0].v + P[1].v - P[2].v : kind === 'multiply-take' ? nE * eA.v - P[0].v : whole0.v - nE * eA.v;
-    let chart = null, tgt = null;
-    const tailU = (tail.match(new RegExp(`(?<![\\d,])(?:${UN})\\b`, 'g')) || []).map(mqK);
-    if (anyTwo && !wantMC) {
-      const big = given.find(a => a.two).u, sm = MQ_SMALL[big];
-      const okTwo = given.every(a => a.u === big) && /^(add|take-away|difference)$/.test(kind) && tailU.includes(big) && tailU.includes(sm);
-      if (okTwo) chart = { big, sm };
-      else { tgt = sm; if (!tailU.length || tailU.some(u => u !== sm)) return null; }
-    } else if (us.length > 1 || anyTwo) {
-      const conv1 = (/#\d = (mm|cm|m|km|g|kg|mL|ml|L)\b/.exec(ex) || [])[1];
-      tgt = mqK(inU || conv1 || tailU[tailU.length - 1] || Object.keys(MQ_U).find(u => MQ_U[u][0] === dim && MQ_U[u][1] === small));
-      if (MQ_U[tgt][0] !== dim || given.some(a => a.v % MQ_U[tgt][1]) || ans % MQ_U[tgt][1]) return null;
-    } else if (inU && mqK(inU) !== given[0].u) return null;
-    if (wantMC && (dim !== 'len' || !given.every(a => a.u === 'cm' && !a.two) || kind !== 'add' || ans < 100)) return null;
-    const tU = tgt || (chart ? null : given[0].u), unitN = tU ? MQ_NM[tU] : '';
-    const pair = tgt ? given.filter(a => a.u !== tgt || a.two) : [];
-    // the fact to change units: "1 L is 1,000 mL", "10 mm make 1 cm"; no number when the card asks it (1 L = _ mL)
-    let fact = '';
-    if (pair.length) {
-      const from = [...new Set(pair.map(a => a.u))], f = from[0], fb = MQ_U[f][1] > MQ_U[tgt][1];
-      const blank1 = pair.some(a => a.v === MQ_U[fb ? a.u : tgt][1] && tm.some(b => b.v === a.v && b.u === a.u && new RegExp(`#${A.indexOf(b)} = (?:${UN})\\b`).test(ex)));
-      const ratio = fb ? MQ_U[f][1] / MQ_U[tgt][1] : MQ_U[tgt][1] / MQ_U[f][1];
-      const fx = fb ? `1 ${U(f)} is ${fmt(ratio)} ${U(tgt)}` : `${fmt(ratio)} ${U(f)} make 1 ${U(tgt)}`;
-      if (from.length > 1) return null;
-      fact = `Change ${cmdList(pair.map(a => a.s))} to ${U(tgt)}${blank1 ? '' : `: ${fx}`}.`;
+    // 5. add or take away, a difference, or a chain of them
+    if (!plan.length) {
+      if (qs.length === 1) return null;
+      const DIFF = /difference|how (?:much|many \w+) (?:longer|taller|shorter|heavier|lighter|more|less|farther|further)|longer is|taller is|heavier is|farther|further/i;
+      const ADDW = /total|altogether|in all|together|sum\b|add\b|adds|pours in|in total|how long was|how far|\bback\b|\bhome\b|\bmore\b|then (?:it|he|she|they)? ?(?:drives|goes|runs|walks)/i;
+      const wholeQ = qs.length === 2 && /\b\w+ and (?:the )?\w+ (?:are|is|weigh|have a mass of)\s*$/i.test(body.slice(0, qs[1].i)) ? qs[1] : null;
+      if (wholeQ && W('find the (?:mass|length|volume) of the')) plan.push({ op: '−', a: qs[1], b: qs[0], sub: 'take', part: true });
+      else if (qs.length === 2 && W('altogether|in all|in total') && W('the other')) { const [a, b] = mcBase(qs[0]) >= mcBase(qs[1]) || qs[0].u !== qs[1].u ? [qs[0], qs[1]] : [qs[1], qs[0]]; plan.push({ op: '−', a, b, sub: 'take', part: true }); }
+      else if (missing && qs.length === 2) { const a = qs.find(q => Math.abs(q.v - mqV(missing[1])) < 1e-9), c = qs.find(q => Math.abs(q.v - mqV(missing[2])) < 1e-9); if (!a || !c || a === c) return null; plan.push({ op: '−', a: c, b: a, sub: 'diff', missing: true }); }
+      else if (qs.length === 2) {
+        const e = eqs.find(x => !x.op2 && (x.op === '+' || x.op === '−'));
+        let op = e ? e.op : null;
+        if (!op) op = DIFF.test(body) ? '−' : TAKE.test(body) || W('\\bleft\\b|\\bnow\\b') ? '−' : ADDW.test(body) ? '+' : null;
+        if (!op) return null;
+        if (op === '−' && chain) return null;
+        const sub = op === '−' ? (DIFF.test(body) ? 'diff' : 'take') : null;
+        let a = qs[0], b = qs[1];
+        if (op === '−' && mcBase(a) < mcBase(b) && !(a.u !== b.u)) [a, b] = [b, a];
+        plan.push(op === '+' ? { op: '+', a, b } : { op: '−', a, b, sub });
+        if (chain) { const c = mqV(chain[2]); return null; }
+      } else {   // 3 amounts: each one's sentence says put in (+) or take out (−)
+        if (W('make 10 first|make a 10 first|make 10')) { plan.push({ op: '+', a: qs[0], b: qs[1], c: qs[2], ten: true }); }
+        else {
+          const sg = qs.map((q, k) => k === 0 ? '+' : TAKE.test(sentOf(q)) || /\bthen\b.*\bout\b/i.test(sentOf(q)) ? '−' : '+');
+          const e3 = eqs.find(x => x.op2);
+          if (e3) { sg[1] = e3.op === '−' ? '−' : '+'; sg[2] = e3.op2; }
+          if (chain && eqs.length) { const e0 = eqs[0]; sg[1] = e0.op; sg[2] = chain[1]; if (!/[+−]/.test(sg[1] + sg[2])) return null; }
+          if (sg.every(s => s === '+')) { if (!ADDW.test(body)) return null; plan.push({ op: '+', a: qs[0], b: qs[1], c: qs[2], d: qs[3] }); }
+          else if (qs.length > 3) return null;
+          else { if (!W('\\bleft\\b|\\bnow\\b|remain')) return null;
+            plan.push(sg[1] === '+' ? { op: '+', a: qs[0], b: qs[1] } : { op: '−', a: qs[0], b: qs[1], sub: 'take' });
+            plan.push(sg[2] === '+' ? { op: '+', a: 'prev', b: qs[2] } : { op: '−', a: 'prev', b: qs[2], sub: 'take' }); }
+        }
+      }
     }
-    // ---- Make it: strips, a scale, a jug; blocks for big numbers
-    const inT = a => tU ? a.v / MQ_U[tU][1] : a.v, big = Math.max(...given.map(inT), ans / (tU ? MQ_U[tU][1] : 1));
-    const concrete = !chart && (dim === 'len' ? /^(cm|mm)$/.test(tU) && big <= 100 : dim === 'mass' ? (tU === 'kg' ? big <= 20 : big <= 1000) : (tU === 'l' ? big <= 20 : big <= 1000));
-    const blocks = big >= 1000 ? 'place value counters' : 'base 10 blocks';
-    const L = a => a.s, Ls = arr => cmdList(arr.map(L));
-    // 2 units, or units to change, and too big for strips, a scale or a jug: meter sticks, 1 kg bags, 1 L bottles
-    const useMats = !!chart || pair.length > 0 && !concrete, bigU = chart ? chart.big : pair.length ? given.map(a => a.u).sort((x, y) => MQ_U[y][1] - MQ_U[x][1])[0] : '';
-    const mats = { m: 'meter sticks and centimeter cubes', kg: '1 kg bags and gram weights', l: '1 L bottles and a measuring cup' }[bigU] || '';
-    const open1 = { l: 'Pour a 1 L bottle into the measuring cup', kg: 'Open a 1 kg bag', m: 'Change a meter stick for 100 centimeter cubes' }[bigU] || '';
-    if (useMats && !mats) return null;
-    const smN = chart ? MQ_NM[chart.sm] : MQ_NM[tgt || ''] || '';
-    // the amounts made with the real thing: [first step, together or take away, read it]
-    const tool = {
-      len: { two: arr => `Cut a paper strip for each length: ${Ls(arr)}.`, put: 'Put the strips end to end.', read: 'Measure the whole strip with a ruler.', one: a => `Cut a paper strip ${L(a)} long.`, cut: a => `cut off ${L(a)}`, left: 'Measure the strip that is left.', side: 'Put the strips side by side. Line up the ends at the start.', gap: 'Measure the extra part of the longer strip.' },
-      mass: { two: arr => `Find weights for ${Ls(arr)}.`, put: 'Put them all on one scale.', read: 'Read the scale.', one: a => `Put weights for ${L(a)} on a scale.`, cut: a => `take off weights for ${L(a)}`, left: 'Read the scale again.', side: 'Put one amount on each side of a balance.', gap: 'Add weights to the lighter side until it balances. Count the weights you add.' },
-      cap: { two: arr => `Pour ${Ls(arr)} of water into ${arr.length === 2 ? '2' : arr.length} jugs.`, put: 'Pour them all into one measuring jug.', read: 'Read the jug.', one: a => `Pour ${L(a)} of water into a measuring jug.`, cut: a => `pour out ${L(a)}`, left: 'Read the jug again.', side: 'Pour each amount into a jug the same size. Stand them side by side.', gap: 'Pour from the fuller jug until the jugs match. Measure what you pour.' } }[dim];
-    const cap1 = s => s.charAt(0).toUpperCase() + s.slice(1);
-    let make = [];
-    if (kind === 'multiply' || kind === 'multiply-take' || kind === 'take-multiply') {
-      const e = L(eA);
-      make = useMats && kind === 'take-multiply' ? [{ text: `Make ${L(whole0)} with ${mats}.` }, { text: `Take away ${e}, ${nE} times. ${open1} if you need more ${smN}.` }]
-        : concrete ? [{ text: kind === 'take-multiply' ? tool.one(whole0) : `Make ${nE} amounts of ${e}: ${dim === 'len' ? `${nE} paper strips, each ${e} long` : dim === 'mass' ? `${nE} bags of weights, each ${e}` : `${nE} cups, each with ${e} of water`}.` },
-        { text: kind === 'take-multiply' ? `${cap1(tool.cut(eA))}, ${nE} times.` : `Count in ${e}, one amount at a time.` }]
-        : [{ text: `Make ${kind === 'take-multiply' ? fmt(inT(whole0)) : `${nE} groups of ${fmt(inT(eA))}`} with ${blocks}.` }, { text: kind === 'take-multiply' ? `Take away ${fmt(inT(eA))}, ${nE} times.` : 'Put the groups together and count.' }];
-      if (kind === 'multiply-take') make.push({ text: concrete ? `${cap1(tool.cut(P[0]))}. ${tool.left}` : `Take away ${fmt(inT(P[0]))}. Count what is left.` });
-      if (kind === 'take-multiply') make.push({ text: concrete ? tool.left : 'Count what is left.' });
-      if (useMats && kind !== 'take-multiply') return null;
-    } else if (kind === 'difference') {
-      make = concrete ? [{ text: tool.two(P) }, { text: tool.side }, { text: tool.gap }]
-        : useMats ? [{ text: `Make ${L(P[0])} and ${L(P[1])} with ${mats}, one under the other.` }, { text: `Start at ${L(P[1])}. Add more until you reach ${L(P[0])}. ${open1} when you need to.` }, { text: `Count what you add, in ${chart ? `${U(chart.big)} and ${U(chart.sm)}` : U(tgt)}.` }]
-        : [{ text: `Make ${fmt(inT(P[0]))} and ${fmt(inT(P[1]))} with ${blocks}, one under the other.` }, { text: `Start at ${fmt(inT(P[1]))}. Add blocks until you reach ${fmt(inT(P[0]))}.` }, { text: 'Count the blocks you add.' }];
-    } else if (kind === 'add') {
-      make = concrete ? [{ text: tool.two(P) }, { text: tool.put }, { text: tool.read }]
-        : chart ? [{ text: `Make ${Ls(P)} with ${mats}.` }, { text: `Put the ${MQ_NM[chart.big]} together. Put the ${MQ_NM[chart.sm]} together.` }, { text: `Count the ${MQ_NM[chart.big]}, then the ${MQ_NM[chart.sm]}.` }]
-        : useMats ? [{ text: `Make ${Ls(P)} with ${mats}.` }, { text: 'Put them together.' }, { text: `Count it all in ${U(tgt)}.` }]
-        : [{ text: `Make ${cmdList(P.map(a => fmt(inT(a))))} with ${blocks}.` }, { text: 'Put them together.' }, { text: big >= 1000 ? 'Count the thousands, hundreds, tens and ones.' : 'Count the hundreds, tens and ones.' }];
-    } else {   // take-away, take-2, part, add-take
-      const wh = kind === 'add-take' ? null : whole0, tk = kind === 'add-take' ? [P[2]] : P;
-      make = concrete ? [{ text: wh ? tool.one(wh) : `${tool.two(P.slice(0, 2))} ${tool.put}` }, { text: cap1(tk.map(tool.cut).join('. Then ')) + '.' }, { text: tool.left }]
-        : chart ? [{ text: `Make ${L(wh)} with ${mats}.` }, { text: `Take away ${L(P[0])}: the ${MQ_NM[chart.sm]}, then the ${MQ_NM[chart.big]}. ${open1} if you need more ${MQ_NM[chart.sm]}.` }, { text: 'Count what is left.' }]
-        : useMats ? [{ text: wh ? `Make ${L(wh)} with ${mats}.` : `Make ${L(P[0])} and ${L(P[1])} with ${mats}. Put them together.` }, { text: `Take away ${tk.map(L).join(', then ')}. ${open1} if you need more ${smN}.` }, { text: `Count what is left, in ${U(tgt)}.` }]
-        : [{ text: wh ? `Make ${fmt(inT(wh))} with ${blocks}.` : `Make ${fmt(inT(P[0]))} and ${fmt(inT(P[1]))} with ${blocks}. Put them together.` }, { text: `Take away ${tk.map(a => fmt(inT(a))).join(', then ')}. Change a block for 10 smaller ones when you need to.` }, { text: 'Count what is left.' }];
+    if (!plan.length || plan.length > 2) return null;
+    // ---- units: one unit per step (change a mixed amount or a bigger unit), unless both are mixed in the same 2 units (the kg | g chart)
+    const ans = blanks.length ? blanks[blanks.length - 1].u : null;
+    const askedConv = q => { const r = new RegExp(`${(q.big ? `${q.big.s}\\s?\\S+\\s${q.small.s}\\s?\\S+` : `${q.s.replace(/\./g, '\\.')}\\s?\\S+`)}\\s*=\\s*(${MC_UX})\\b(?!\\s*[+−])`).exec(body); return r ? mcUid(r[1]) : null; };   // "20 mm = cm": the change is a blank
+    const convs = [];   // {q, to, F, asked}
+    const amounts = plan.flatMap(p => [p.a, p.b, p.c, p.d]).filter(x => x && x !== 'prev');
+    const allMixed = amounts.length >= 2 && amounts.every(q => q.mixed && q.big.u === amounts[0].big.u && q.small.u === amounts[0].small.u);
+    let unit = amounts[0].u, partsWay = false, blankSum = false;
+    const smallU = q => q.mixed ? q.small.u : q.u;
+    if (allMixed && plan.length === 1 && (plan[0].op === '+' || plan[0].op === '−')) {
+      const su = amounts[0].small.u; blankSum = new RegExp(`(?<![\\d,.]\\s?)\\b${su}\\s*[+−]\\s*${su}\\b`).test(body); const convWay = blankSum || (blanks.length > 0 && blanks.every(b => b.u === su));
+      if (!convWay) { partsWay = true; unit = su; const p = plan[0]; if (p.op === '−' && p.a.small.v < p.b.small.v) partsWay = false; }   // an exchange in a take away: change to the small unit instead
     }
-    // ---- See it
-    const cpart = (a, k, dash) => ({ v: a.v, lab: L(a), col: dash ? null : [RED, BLUE, '#2E7D32'][k], dash });
-    const Q = { v: 0, lab: '?', dash: true };
-    const nd = v => String(Math.round(v)).length, places = v => nd(v) > 3 ? ', then the hundreds, then the thousands' : nd(v) > 2 ? ', then the hundreds' : '';
-    const nums2 = (kind === 'take-away' || kind === 'part') ? [whole0, P[0]] : kind === 'difference' ? P : P;
-        let see = [], method = null;
-    const isAdd = kind === 'add', isSub = /^(take-away|part|difference)$/.test(kind);
-    if (chart) {
-      const rows = (kind === 'take-away' ? [whole0, P[0]] : P).map(a => a.two ? { b: a.two.b, s: a.two.s } : { b: a.n, s: 0 });
-      const sumS = rows.reduce((p, x) => p + x.s, 0), F1 = MQ_U[chart.big][1] / MQ_U[chart.sm][1];
-      see = [{ text: `Write the amounts in a chart: ${U(chart.big)} and ${U(chart.sm)}.`, pic: () => mqChart(rows, U(chart.big), U(chart.sm), isAdd ? '+' : '−') },
-        { text: isAdd ? `Add the ${MQ_NM[chart.sm]}. Then add the ${MQ_NM[chart.big]}.${sumS >= F1 ? ` ${fmt(F1)} ${U(chart.sm)} make 1 ${U(chart.big)}.` : ''}`
-          : `Take away the ${MQ_NM[chart.sm]}. Then take away the ${MQ_NM[chart.big]}.${rows[0].s < rows[1].s ? ` Not enough ${U(chart.sm)}? Change 1 ${U(chart.big)} into ${fmt(F1)} ${U(chart.sm)}.` : ''}` }];
-    } else if (isAdd) {
-      see = [{ text: `Draw a bar model. The parts are ${Ls(P)}. The whole is the total.`, pic: () => mqBar([P.map((a, k) => cpart(a, k))], '?') }];
-      if (m10 && P.length === 3) { const ix = [[0, 1], [0, 2], [1, 2]].find(([x, y]) => (inT(P[x]) + inT(P[y])) % 10 === 0); if (!ix) return null;
-        method = { text: `Add ${L(P[ix[0]])} and ${L(P[ix[1]])} first: their ones make 10. Then add ${L(P[3 - ix[0] - ix[1]])}.` }; }
-    } else if (kind === 'take-away' || kind === 'part') {
-      see = [{ text: `Draw a bar model. The whole is ${L(whole0)}. One part is ${L(P[0])}. The other part is ${kind === 'part' ? 'the one you find' : 'what is left'}.`, pic: () => mqBar([[cpart(P[0], 1), { v: whole0.v - P[0].v, lab: '?', dash: true }]], L(whole0), RED) }];
-    } else if (kind === 'take-2') {
-      see = [{ text: `Draw a bar model. The whole is ${L(whole0)}. The parts are ${P.map(L).join(', ')} and what is left.`, pic: () => mqBar([[cpart(P[0], 1), cpart(P[1], 2), { v: Math.max(whole0.v - P[0].v - P[1].v, whole0.v * .14), lab: '?', dash: true }]], L(whole0), RED) },
-        { text: `Take away ${L(P[0])} first. Then take away ${L(P[1])}.` }];
-    } else if (kind === 'difference') {
-      see = [{ text: `Draw 2 bars from the same start: ${L(P[0])} and ${L(P[1])}. The extra part of the longer bar is the difference.`, pic: () => mqBar([[cpart(P[0], 0)], [cpart(P[1], 1), { v: P[0].v - P[1].v, lab: '?', dash: true }]]) }];
-    } else if (kind === 'multiply' || kind === 'multiply-take' || kind === 'take-multiply') {
-      const segs = Array.from({ length: nE }, () => ({ v: eA.v, lab: nE <= 8 ? L(eA) : '', col: BLUE }));
-      const e = L(eA), cnt1 = inT(eA);
-      if (kind === 'take-multiply') {
-        see = [{ text: `Draw a bar model. The whole is ${L(whole0)}. Put ${nE} equal parts of ${e} in it. The last part is what is left.`, pic: nE <= 12 ? () => mqBar([[...segs, { v: Math.max(whole0.v - nE * eA.v, whole0.v * .1), lab: '?', dash: true }]], L(whole0), RED) : null },
-          { text: `First find ${nE} × ${e}. Then take that away from ${L(whole0)}.` }];
+    if (!partsWay) {
+      // the step unit: the unit the card asks a change into ("20 mm = ☐ cm"), else the answer's unit when the amounts change into it
+      // with whole numbers (decimals in G4-G5), else the smallest unit (the cards change to the smaller unit)
+      const us = [...new Set(amounts.map(smallU))];
+      const small = us.find(u => us.every(v => v === u || (cuRel(v, u) && cuRel(v, u).small === u)));
+      if (!small) return null;
+      const askU = [...new Set(amounts.map(askedConv).filter(Boolean))];
+      const toU = (q, u) => { if (!q.mixed && q.u === u) return q.v; if (q.mixed) { if (q.small.u === u) return q.v; const r = cuRel(q.big.u, q.small.u); return q.big.u === u ? q.big.v + q.small.v / r.F : null; }
+        const r = cuRel(q.u, u); if (!r) return null; return r.big === q.u ? q.v * r.F : q.v / r.F; };
+      const okIn = u => amounts.every(q => { const v = toU(q, u); return v != null && Math.abs(Math.round(v * (gn >= 4 ? 1000 : 1)) - v * (gn >= 4 ? 1000 : 1)) < 1e-6; });
+      const lastB = blanks.length ? blanks[blanks.length - 1].u : null;
+      if (askU.length === 1 && us.every(u => u === askU[0] || cuRel(u, askU[0])) && okIn(askU[0])) unit = askU[0];
+      else if (lastB && us.every(u => cuRel(u, lastB) && cuRel(u, lastB).small === lastB) && okIn(lastB)) unit = lastB;
+      else if (us.length === 1 && !amounts.some(q => q.mixed)) unit = us[0];
+      else if (lastB && us.every(u => u === lastB || cuRel(u, lastB)) && okIn(lastB) && amounts.some(q => smallU(q) === lastB || (q.mixed && q.big.u === lastB))) unit = lastB;
+      else unit = small;
+      for (const q of amounts) {
+        if (q.u === unit && !q.mixed) continue;
+        const to0 = toU(q, unit); if (to0 == null) return null;
+        const to = Math.round(to0 * 1000) / 1000;
+        if (gn < 4 && !Number.isInteger(to)) return null;
+        const big = q.mixed ? q.big.u : q.u, r = q.mixed ? cuRel(q.big.u, q.small.u) : cuRel(q.u, unit);
+        convs.push({ q, to, big: q.mixed ? q.big.u : (r.big), small: q.mixed ? q.small.u : r.small, F: r.F, up: !q.mixed && r.big === unit, asked: askedConv(q) === unit || (blankSum && q.mixed) });
+      }
+    }
+    const cv = q => { const c = convs.find(z => z.q === q); return c ? { v: c.to, s: mcF(c.to), u: unit, lab: `${mcF(c.to)} ${mcUS(unit, c.to)}`, from: q, asked: c.asked } : q; };
+    plan.forEach(p => { ['a', 'b', 'c', 'd'].forEach(k => { if (p[k] && p[k] !== 'prev') p[k] = cv(p[k]); }); });
+    if (plan.some(p => p.op === 'to1')) { const p = plan.find(z => z.op === 'to1'); if (p.small !== unit) return null; }
+    // the final unit: the answer blank's unit when it is a bigger one ("in kg", "Write it in m and cm")
+    let fin = null;
+    { const bu = blanks.map(b => b.u); const last = bu[bu.length - 1];
+      const mAndCm = new RegExp(`(?:=|in)\\s*(km|m|kg|L)\\s*(?:and\\s*)?(m|cm|g|mL)\\b`).exec(body.replace(/\bin m and in km\b/, ''));
+      if (mAndCm && cuRel(mAndCm[1], mAndCm[2]) && mAndCm[2] === unit) fin = { mixed: true, big: mAndCm[1], F: cuRel(mAndCm[1], unit).F };
+      else if (last && last !== unit && cuRel(last, unit) && cuRel(last, unit).big === last) fin = { big: last, F: cuRel(last, unit).F };
+      else if (bu.length >= 2 && bu[bu.length - 1] === unit) { const b2 = bu.find(u => u !== unit && cuRel(u, unit) && cuRel(u, unit).big === u); if (b2 && !partsWay) fin = { big: b2, F: cuRel(b2, unit).F, also: true }; }
+      if (partsWay) fin = null; }
+    // values (for picture sizes only)
+    let prev = null; const val = x => x === 'prev' ? prev : mcBase(x);
+    for (const p of plan) { if (p.op === '−' && !p.missing && p.a !== 'prev' && p.b !== 'prev' && val(p.a) < val(p.b)) [p.a, p.b] = [p.b, p.a];
+      const a = val(p.a), b = p.b != null ? val(p.b) : 0, c = p.c ? val(p.c) : 0, d = p.d ? val(p.d) : 0;
+      p.va = a; p.vb = b; p.vc = c; p.vd = d;
+      prev = p.op === '+' ? a + b + c + d : p.op === '−' ? a - b : p.op === '×' ? a * p.n : p.op === '÷' ? a / p.n : p.op === 'more' ? a + b : p.op === 'less' ? a - b : p.op === 'to1' ? p.F - a : null;
+      if (!(prev > 0) || !isFinite(prev)) return null; p.res = prev; }
+    if (plan.some(p => p.op === 'to1' && p.va >= p.F)) return null;
+    // ---- the words for each step
+    const U = unit, us = v => mcUS(U, v), L = x => x === 'prev' ? null : x.lab || mcLab(x);
+    const vmax = Math.max(...plan.map(p => Math.max(p.va || 0, p.vb || 0, p.vc || 0, p.res || 0)));
+    const tool = fam === 'len' ? (/^(?:mm|cm|inch)$/.test(U) ? (vmax * (U === 'mm' ? .1 : 1) <= 30 ? 'ruler' : vmax * (U === 'mm' ? .1 : 1) <= 200 ? (U === 'inch' ? 'yardstick' : 'meter stick') : 'number line') : /^(?:m|foot|yard)$/.test(U) && vmax <= 5 ? 'tape measure' : 'number line') : fam === 'mass' ? 'scale' : 'jug';
+    const real = tool !== 'number line', cutS = (x) => real ? `Cut a paper strip ${x} long` : `Make a paper strip for ${x}`, meas = w => real ? `Measure ${w} with a ${tool}.` : `Read ${w} on the number line.`;
+    const W1 = MC_WORD[U] || MC_MANY[U] || U;
+    const mk = [], sp = [];
+    const two = plan.length === 2;
+    const prevLab = p => p.op === '+' ? [p.a, p.b, p.c, p.d].filter(Boolean).map(L).join(' + ') : p.op === '−' ? `${L(p.a)} − ${L(p.b)}` : p.op === '×' ? `${p.n} × ${L(p.a)}` : p.op === '÷' ? `${L(p.a)} ÷ ${p.n}` : p.op === 'more' ? `${L(p.a)} + ${L(p.b)}` : p.op === 'less' ? `${L(p.a)} − ${L(p.b)}` : '';
+    // a step's amounts as text: a 'prev' is "the total" / "what is left" (never its value)
+    const prevWord = p => p.op === '+' ? 'the total' : p.op === '−' ? 'what is left' : p.op === '×' ? 'the total' : p.op === 'less' || p.op === 'more' ? 'that' : 'it';
+    const eqText = (p, i) => { const A = p.a === 'prev' ? `(${prevLab(plan[i - 1])})` : L(p.a), B = p.b === 'prev' ? `(${prevLab(plan[i - 1])})` : p.b ? L(p.b) : '';
+      const fu = ` = ? ${us(2)}`;
+      if (p.op === '+') return p.c ? `${[A, B, L(p.c), p.d ? L(p.d) : ''].filter(Boolean).join(' + ')}${fu}` : `${A} + ${B}${fu}`;
+      if (p.op === '−') return p.missing ? `${B} + ? = ${A}` : `${A} − ${B}${fu}`;
+      if (p.op === '×') return gn <= 2 && p.n <= 6 ? `${Array(p.n).fill(L(p.a)).join(' + ')}${fu}` : `${p.n} × ${A}${fu}`;
+      if (p.op === '÷') return `${A} ÷ ${p.n}${fu}`;
+      if (p.op === 'more') return `${A} + ${B}${fu}`;
+      if (p.op === 'less') return `${A} − ${B}${fu}`;
+      if (p.op === 'to1') return `${mcF(p.F)} ${us(2)} − ${A}${fu}`;
+      return ''; };
+    const conv = (c) => { const from = mcLab(c.q), lab = `${mcF(c.to)} ${mcUS(U, c.to)}`;
+      const fact = c.up ? `${mcF(c.F)} ${mcUS(c.small, c.F)} is 1 ${mcUS(c.big, 1)}` : `1 ${mcUS(c.big, 1)} is ${mcF(c.F)} ${mcUS(c.small, c.F)}`;
+      if (c.asked) return { text: `How many ${us(2)} is ${from}? ${fact.charAt(0).toUpperCase() + fact.slice(1)}.`, pic: () => mcConvPic(from, `? ${us(2)}`) };
+      if (c.q.mixed && c.small === U) return { text: `Change ${from} to ${us(2)}: ${c.q.big.s} ${mcUS(c.big, c.q.big.v)} is ${mcF(c.q.big.v * c.F)} ${us(2)}. Add the ${c.q.small.s} ${us(c.q.small.v)}.`, pic: () => mcConvPic(from, lab) };
+      if (c.q.mixed) return { text: `Change ${from} to ${us(2)}: ${c.q.small.s} ${mcUS(c.small, c.q.small.v)} is ${mcF(c.q.small.v / c.F)} ${mcUS(c.big, 2)}.`, pic: () => mcConvPic(from, lab) };
+      return { text: `Change ${from} to ${us(2)}: ${fact}, so ${from} is ${lab}.`.replace(/: 1 (\S+) is (\S+ \S+), so 1 \1 is \2\./, ': 1 $1 is $2.'), pic: () => mcConvPic(from, lab) }; };
+    convs.forEach(c => { const s = conv(c); if (c.asked) { mk.push({ text: s.text, pic: s.pic }); sp.push({ text: s.text, pic: s.pic }); } else { mk.push(s); sp.push({ text: s.text, pic: s.pic }); } });
+    // when a change is asked, later steps name the amount as the card does, not its value in the new unit
+    plan.forEach(p => { ['a', 'b', 'c', 'd'].forEach(k => { const x = p[k]; if (x && x !== 'prev' && x.asked) x.lab = mcLab(x.from); }); });
+    const nm = (x, i) => x === 'prev' ? prevWord(plan[i - 1]) : L(x);
+    const st = (i, s) => two ? `Step ${i + 1}: ${s.charAt(0).toLowerCase()}${s.slice(1)}` : s;
+    const one = U === 'g' || U === 'kg' || U === 'oz' || U === 'lb' ? `${W1} weights` : '';
+    plan.forEach(p => { if (p.op === '+' && p.b === 'prev') { p.b = p.a; p.a = 'prev'; const t0 = p.va; p.va = p.vb; p.vb = t0; } });
+    const S1 = 'your step 1 answer', takeN = plan.length === 2 && plan[0].op === '×' && plan[1].op === '−' && plan[1].b === 'prev';
+    plan.forEach((p, i) => {
+      const A = nm(p.a, i), B = p.b != null ? nm(p.b, i) : '', va = p.va, vb = p.vb;
+      const a1 = p.a === 'prev' ? prevLab(plan[i - 1]) : L(p.a), b1 = p.b === 'prev' ? prevLab(plan[i - 1]) : p.b ? L(p.b) : '';
+      const cont = i > 0 && p.a === 'prev';   // the second step goes on from what the first made
+      if (p.op === '+' && !p.c) {
+        if (fam === 'len') {
+          if (!cont) mk.push({ text: st(i, tool === 'number line' ? `Make a paper strip for ${A} and one for ${B}.` : `Cut a paper strip ${A} long and one ${B} long.`), pic: () => mcSide(va, vb, a1, b1, { q: false }) });
+          mk.push({ text: st(i, cont ? `Lay a strip for ${B} on the end.` : `Lay them end to end along a ${tool}. Start at 0.`), pic: () => mcStrips([{ v: va, lab: a1, col: RED }, { v: vb, lab: b1, col: BLUE }], { ruler: tool, top: `? ${us(2)}` }) });
+          if (!two || i === 1) mk.push({ text: `Read the ${tool} at the end of the last strip. That is the total length.`, pic: () => mcStrips([{ v: va, lab: a1, col: RED }, { v: vb, lab: b1, col: BLUE }], { ruler: tool, top: `? ${us(2)}`, read: true }) });
+        } else if (fam === 'mass') {
+          if (!cont) mk.push({ text: st(i, p.ctx === 'balance' ? `Put ${A} and ${B} on one side of a balance.` : `Put ${A} on the scale.`), pic: () => p.ctx === 'balance' ? mcBalance([{ lab: a1, col: RED }, { lab: b1, col: BLUE }], [], { level: true }) : mcScale([{ lab: a1, col: RED }]) });
+          if (p.ctx !== 'balance') mk.push({ text: st(i, cont ? `Put ${B} on the scale too.` : `Put ${B} on the scale too. Leave the ${A} on.`), pic: () => mcScale([{ lab: a1, col: RED }, { lab: b1, col: BLUE }], { q: true }) });
+          if ((!two || i === 1) && p.ctx !== 'balance') mk.push({ text: 'Read the scale. That is the total mass.', pic: () => mcScale([{ lab: a1, col: RED }, { lab: b1, col: BLUE }], { q: true }) });
+        } else {
+          const cap = Math.max(va + vb, 1) * 1.2;
+          if (!cont) mk.push({ text: st(i, `Pour ${A} into a measuring jug.`), pic: () => mcJug([{ v: va, col: RED, lab: a1 }], cap) });
+          mk.push({ text: st(i, `Pour in ${B} more.`), pic: () => mcJug([{ v: va, col: RED, lab: a1 }, { v: vb, col: BLUE, lab: b1 }], cap, { top: `? ${us(2)}` }) });
+          if (!two || i === 1) mk.push({ text: 'Read the jug at the top of the water. That is the total.', pic: () => mcJug([{ v: va, col: RED, lab: a1 }, { v: vb, col: BLUE, lab: b1 }], cap, { top: `? ${us(2)}` }) });
+        }
+        sp.push({ text: st(i, `Draw a bar in 2 parts. Write ${p.a === 'prev' ? S1 : a1} and ${b1} on the parts.`), pic: () => cuBar([{ lab: a1, w: va, fill: MC_TINT(RED) }, { lab: b1, w: vb, fill: MC_TINT(BLUE) }], {}) });
+        sp.push({ text: st(i, `The whole bar is the total: ${eqText(p, i)}`), pic: () => cuBar([{ lab: a1, w: va, fill: MC_TINT(RED) }, { lab: b1, w: vb, fill: MC_TINT(BLUE) }], { top: `? ${us(2)}` }) });
+      } else if (p.op === '+' && p.c) {
+        const ps = [p.a, p.b, p.c, p.d].filter(Boolean).map((x, k) => ({ lab: L(x), v: [p.va, p.vb, p.vc, p.vd][k] })), cols = [RED, BLUE, '#2E7D32', GOLD];
+        const lst = `${ps.slice(0, -1).map(z => z.lab).join(', ')} and ${ps[ps.length - 1].lab}`;
+        if (fam === 'len') { mk.push({ text: tool === 'number line' ? `Make a paper strip for each: ${lst}.` : `Cut a paper strip for each length: ${lst}.`, pic: () => mcStrips(ps.map((z, k) => ({ v: z.v, lab: z.lab, col: cols[k] })), {}) });
+          mk.push({ text: `Lay them end to end along a ${tool}. Start at 0.`, pic: () => mcStrips(ps.map((z, k) => ({ v: z.v, lab: z.lab, col: cols[k] })), { ruler: tool, top: `? ${us(2)}` }) });
+          mk.push({ text: `Read the ${tool} at the end of the last strip. That is the total length.`, pic: () => mcStrips(ps.map((z, k) => ({ v: z.v, lab: z.lab, col: cols[k] })), { ruler: tool, top: `? ${us(2)}`, read: true }) }); }
+        else if (fam === 'mass') { mk.push({ text: `Put ${lst} on the scale.`, pic: () => mcScale(ps.map((z, k) => ({ lab: z.lab, col: cols[k] })), { q: true }) }); mk.push({ text: 'Read the scale. That is the total mass.', pic: () => mcScale(ps.map((z, k) => ({ lab: z.lab, col: cols[k] })), { q: true }) }); }
+        else { const cap = (p.va + p.vb + p.vc + p.vd) * 1.2; mk.push({ text: `Pour ${lst} into one measuring jug.`, pic: () => mcJug(ps.map((z, k) => ({ v: z.v, col: [RED, BLUE, GOLD, '#2E7D32'][k], lab: z.lab })), cap, { top: `? ${us(2)}` }) }); mk.push({ text: 'Read the jug at the top of the water. That is the total.', pic: () => mcJug(ps.map((z, k) => ({ v: z.v, col: [RED, BLUE, GOLD, '#2E7D32'][k], lab: z.lab })), cap, { top: `? ${us(2)}` }) }); }
+        const bar = top => cuBar(ps.map((z, k) => ({ lab: z.lab, w: z.v, fill: MC_TINT(cols[k]) })), { top });
+        sp.push({ text: `Draw a bar in ${ps.length} parts: ${lst}.`, pic: () => bar('') });
+        if (p.ten) { const vs = [p.a, p.b, p.c].map(x => Math.round(mcBase(x))), pr = [[0, 1], [0, 2], [1, 2]].find(([x, y]) => (vs[x] + vs[y]) % 10 === 0);
+          if (pr) sp.push({ text: `Add the 2 parts that make a 10 first: ${ps[pr[0]].lab} + ${ps[pr[1]].lab}. Then add ${ps[3 - pr[0] - pr[1]].lab}.`, pic: () => bar('') }); }
+        sp.push({ text: `The whole bar is the total: ${eqText(p, i)}`, pic: () => bar(`? ${us(2)}`) });
+      } else if (p.op === '−' && p.sub === 'take' && takeN && i === 1) {
+        const q0 = plan[0], n = q0.n, X = L(q0.a), xl = L(q0.a), thing = q0.noun || (fam === 'cap' ? 'cups' : fam === 'mass' ? 'bags' : 'pieces'), one1 = sing(thing);
+        if (fam === 'cap') { const cap = va * 1.2; mk.push({ text: `Pour ${A} into a measuring jug.`, pic: () => mcJug([{ v: va, col: RED, lab: a1 }], cap) });
+          mk.push({ text: `Pour ${X} out into a ${one1}. Do it ${n} times, one ${one1} at a time.`, pic: () => mcJug([{ v: va - vb, col: RED, lab: '' }, { v: vb, col: GOLD, lab: `${n} × ${xl}`, out: true }], cap, { top: `? ${us(2)}`, topAt: va - vb }) });
+          mk.push({ text: 'Read the jug at the top of the water. That is what is left.', pic: () => mcJug([{ v: va - vb, col: RED, lab: '' }], cap, { top: `? ${us(2)}` }) }); }
+        else if (fam === 'mass') { mk.push({ text: `Put ${A} on the scale.`, pic: () => mcScale([{ lab: a1, col: RED }]) });
+          mk.push({ text: `Take off ${X}, ${n} times.`, pic: () => mcScale([{ lab: '?', col: RED }, { lab: `${n} × ${xl}`, col: GOLD, off: true }], { q: true }) });
+          mk.push({ text: 'Read the scale. That is the mass left.', pic: () => mcScale([{ lab: '?', col: RED }], { q: true }) }); }
+        else { mk.push({ text: `${cutS(A)}.`, pic: () => mcStrips([{ v: va, lab: a1, col: RED }], { ruler: tool }) });
+          mk.push({ text: `Cut off ${n} pieces of ${X}, one after another.`, pic: () => mcStrips([{ v: va - vb, lab: '?', col: RED }, { v: vb, lab: `${n} × ${xl}`, col: GOLD }], { cut: 1, ruler: tool }) });
+          mk.push({ text: `Measure the piece that is left.`, pic: () => mcStrips([{ v: va - vb, lab: '?', col: RED }], { ruler: tool, top: `? ${us(2)}` }) }); }
+        sp.push({ text: st(i, `Draw a bar for ${a1}.`), pic: () => cuBar([{ lab: a1, w: 1, fill: MC_TINT(RED) }], {}) });
+        sp.push({ text: st(i, `Mark off the ${n} × ${xl} taken away. The other part is what is left.`), pic: () => cuBar([{ lab: '?', w: va - vb, q: true, fill: '#fff' }, { lab: `${n} × ${xl}`, w: vb, shade: true }], { top: a1 }) });
+        sp.push({ text: st(i, eqText(p, i)), pic: () => cuBar([{ lab: '?', w: va - vb, q: true, fill: '#fff' }, { lab: `${n} × ${xl}`, w: vb, shade: true }], { top: a1 }) });
+      } else if (p.op === '−' && p.sub === 'take') {
+        if (fam === 'len') {
+          if (!cont) mk.push({ text: st(i, tool === 'number line' ? `Make a paper strip for ${A}.` : `Cut a paper strip ${A} long.`), pic: () => mcStrips([{ v: va, lab: a1, col: RED }], { ruler: tool }) });
+          mk.push({ text: st(i, `Cut off ${B} from the end.`), pic: () => mcStrips([{ v: va - vb, lab: '?', col: RED }, { v: vb, lab: b1, col: GOLD }], { cut: 1, ruler: tool }) });
+          if (!two || i === 1) mk.push({ text: meas('the piece that is left'), pic: () => mcStrips([{ v: va - vb, lab: '?', col: RED }], { ruler: tool, top: `? ${us(2)}` }) });
+        } else if (fam === 'mass') {
+          if (!cont) mk.push({ text: st(i, `Put ${A} on the scale.`), pic: () => mcScale([{ lab: a1, col: RED }]) });
+          else if (plan[i - 1].op === '×') mk.push({ text: st(i, `Put all the ${plan[i - 1].noun || 'bags'} on the scale.`), pic: () => mcScale([{ lab: a1, col: RED }]) });
+          mk.push({ text: st(i, `Take ${B} off the scale.`), pic: () => mcScale([{ lab: '?', col: RED }, { lab: b1, col: GOLD, off: true }], { q: true }) });
+          if (!two || i === 1) mk.push({ text: 'Read the scale. That is the mass left.', pic: () => mcScale([{ lab: '?', col: RED }], { q: true }) });
+        } else {
+          const cap = va * 1.2;
+          if (!cont) mk.push({ text: st(i, `Pour ${A} into a measuring jug.`), pic: () => mcJug([{ v: va, col: RED, lab: a1 }], cap) });
+          mk.push({ text: st(i, `Pour out ${B}.`), pic: () => mcJug([{ v: va - vb, col: RED, lab: '' }, { v: vb, col: GOLD, lab: b1, out: true }], cap, { top: `? ${us(2)}`, topAt: va - vb }) });
+          if (!two || i === 1) mk.push({ text: 'Read the jug at the top of the water. That is what is left.', pic: () => mcJug([{ v: va - vb, col: RED, lab: '' }], cap, { top: `? ${us(2)}` }) });
+        }
+        sp.push({ text: st(i, `Draw a bar for ${p.a === 'prev' ? S1 : a1}.`), pic: () => cuBar([{ lab: a1, w: 1, fill: MC_TINT(RED) }], {}) });
+        sp.push({ text: st(i, p.part ? `Mark off the ${b1} part. The other part is ?.` : `Mark off the ${p.b === 'prev' ? `${S1} taken away` : b1 + ' taken away'}. The other part is what is left.`), pic: () => cuBar([{ lab: '?', w: va - vb, q: true, fill: '#fff' }, { lab: b1, w: vb, shade: true }], { top: a1 }) });
+        sp.push({ text: st(i, eqText(p, i)), pic: () => cuBar([{ lab: '?', w: va - vb, q: true, fill: '#fff' }, { lab: b1, w: vb, shade: true }], { top: a1 }) });
+      } else if (p.op === '−' || p.op === 'to1') {   // a difference (how much longer, heavier, more), a missing part, or up to 1 kg
+        const to1 = p.op === 'to1', big = to1 ? `1 ${mcUS(p.big, 1)}` : A, small = to1 ? A : B, vbig = to1 ? p.F : va, vsm = to1 ? va : vb;
+        const lb = to1 ? `${mcF(p.F)} ${us(2)}` : a1, ls = to1 ? a1 : b1;
+        if (fam === 'len') {
+          if (to1) { mk.push({ text: `Cut a paper strip ${small} long. Lay it on a ${p.big === 'm' ? 'meter stick' : tool}, from 0.`, pic: () => mcStrips([{ v: vsm, lab: ls, col: BLUE }, { v: vbig - vsm, lab: '?', col: GOLD }], { cut: 1, ruler: tool }) });
+            mk.push({ text: `Measure from the end of the strip to ${big}. That is how many more.`, pic: () => mcStrips([{ v: vsm, lab: ls, col: BLUE }, { v: vbig - vsm, lab: '?', col: GOLD }], { cut: 1, ruler: tool, top: `${big}` }) }); }
+          else { mk.push({ text: tool === 'number line' ? `Make a paper strip for ${big} and one for ${small}.` : `Cut a paper strip ${big} long and one ${small} long.`, pic: () => mcSide(vbig, vsm, lb, ls, { q: false }) });
+            mk.push({ text: 'Lay them side by side. Line them up at one end.', pic: () => mcSide(vbig, vsm, lb, ls, { q: false }) });
+            mk.push({ text: p.missing ? `Measure the extra part of the longer strip. That is how far.` : 'Measure the extra part of the longer strip. That is the difference.', pic: () => mcSide(vbig, vsm, lb, ls, { q: true }) }); }
+        } else if (fam === 'mass') {
+          if (to1) { if (!cont) mk.push({ text: `Put ${small} on the scale.`, pic: () => mcScale([{ lab: ls, col: BLUE }]) });
+            mk.push({ text: st(i, `Add ${one || 'weights'} until the scale shows ${big}.`), pic: () => mcScale([{ lab: ls, col: BLUE }, { lab: '?', col: GOLD }], {}) });
+            mk.push({ text: 'Count the weights you added. That is how many more.', pic: () => mcScale([{ lab: ls, col: BLUE }, { lab: '?', col: GOLD }], {}) }); }
+          else { mk.push({ text: `Put ${big} on one side of a balance. Put ${small} on the other side.`, pic: () => mcBalance([{ lab: lb, col: RED }], [{ lab: ls, col: BLUE }]) });
+            mk.push({ text: `Add ${one || 'weights'} to the lighter side until the balance is level.`, pic: () => mcBalance([{ lab: lb, col: RED }], [{ lab: ls, col: BLUE }, { lab: '?', q: true }], { level: true }) });
+            mk.push({ text: 'Count the weights you added. That is the difference.', pic: () => mcBalance([{ lab: lb, col: RED }], [{ lab: ls, col: BLUE }, { lab: '?', q: true }], { level: true }) }); }
+        } else {
+          if (to1) { if (!cont) mk.push({ text: `Pour ${small} into a 1 ${mcUS(p.big, 1)} jug.`, pic: () => mcJug([{ v: vsm, col: BLUE, lab: ls }], vbig, { capLab: big }) });
+            mk.push({ text: `Fill it up to the ${big} line. Read how much you poured in. That is how many more.`, pic: () => mcJug([{ v: vsm, col: BLUE, lab: ls }, { v: vbig - vsm, col: GOLD, lab: '?' }], vbig, { capLab: big }) }); }
+          else { mk.push({ text: `Pour ${big} into one jug. Pour ${small} into another jug.`, pic: () => mcJugs2(vbig, vsm, lb, ls, {}) });
+            mk.push({ text: 'Pour from the fuller jug into a cup until the 2 jugs are level.', pic: () => mcJugs2(vbig, vsm, lb, ls, { q: true }) });
+            mk.push({ text: 'Read the cup. That is the difference.', pic: () => mcJugs2(vbig, vsm, lb, ls, { q: true }) }); }
+        }
+        if (to1) { sp.push({ text: st(i, `Draw a bar for ${big}. ${big} is ${mcF(p.F)} ${us(2)}.`), pic: () => cuBar([{ lab: lb, w: 1, fill: MC_TINT(RED) }], {}) });
+          sp.push({ text: st(i, `One part is ${p.a === 'prev' ? S1 : small}. The other part is how many more.`), pic: () => cuBar([{ lab: ls, w: vsm, fill: MC_TINT(BLUE) }, { lab: '?', w: vbig - vsm, q: true, fill: '#fff' }], { top: lb }) });
+          sp.push({ text: st(i, eqText(p, i)), pic: () => cuBar([{ lab: ls, w: vsm, fill: MC_TINT(BLUE) }, { lab: '?', w: vbig - vsm, q: true, fill: '#fff' }], { top: lb }) }); }
+        else { sp.push({ text: st(i, `Draw a bar for ${big}. Draw a bar for ${small} under it, lined up at the left.`), pic: () => mcBars2(vbig, vsm, lb, ls, {}) });
+          sp.push({ text: st(i, `The difference is the extra part: ${eqText(p, i)}`), pic: () => mcBars2(vbig, vsm, lb, ls, { q: true }) }); }
+      } else if (p.op === 'more' || p.op === 'less') {
+        const more = p.op === 'more';
+        if (fam === 'mass') { mk.push({ text: st(i, `Put ${A} on the scale.`), pic: () => mcScale([{ lab: a1, col: RED }]) });
+          mk.push({ text: st(i, more ? `The other one is ${B} ${p.w}: put ${B} more on the scale.` : `The other one is ${B} ${p.w}: take ${B} off the scale.`), pic: () => more ? mcScale([{ lab: a1, col: RED }, { lab: b1, col: GOLD }], { q: true }) : mcScale([{ lab: '?', col: RED }, { lab: b1, col: GOLD, off: true }], { q: true }) });
+          if (!two) mk.push({ text: 'Read the scale.', pic: () => more ? mcScale([{ lab: a1, col: RED }, { lab: b1, col: GOLD }], { q: true }) : mcScale([{ lab: '?', col: RED }], { q: true }) }); }
+        else if (fam === 'cap') { const cap = (more ? va + vb : va) * 1.2; mk.push({ text: st(i, `Pour ${A} into a measuring jug.`), pic: () => mcJug([{ v: va, col: RED, lab: a1 }], cap) });
+          mk.push({ text: st(i, more ? `Pour in ${B} more.` : `Pour out ${B}.`), pic: () => more ? mcJug([{ v: va, col: RED, lab: a1 }, { v: vb, col: GOLD, lab: b1 }], cap, { top: `? ${us(2)}` }) : mcJug([{ v: va - vb, col: RED, lab: '' }, { v: vb, col: GOLD, lab: b1, out: true }], cap, { top: `? ${us(2)}`, topAt: va - vb }) }); }
+        else { mk.push({ text: st(i, tool === 'number line' ? `Make a paper strip for ${A}.` : `Cut a paper strip ${A} long.`), pic: () => mcStrips([{ v: va, lab: a1, col: RED }], {}) });
+          mk.push({ text: st(i, more ? `The other one is ${B} ${p.w}. Lay a ${B} strip on the end.` : `The other one is ${B} ${p.w}. Cut ${B} off the end.`), pic: () => more ? mcStrips([{ v: va, lab: a1, col: RED }, { v: vb, lab: b1, col: GOLD }], { ruler: tool, top: `? ${us(2)}` }) : mcStrips([{ v: va - vb, lab: '?', col: RED }, { v: vb, lab: b1, col: GOLD }], { cut: 1, ruler: tool }) });
+          if (!two) mk.push({ text: meas('the new strip'), pic: () => more ? mcStrips([{ v: va, lab: a1, col: RED }, { v: vb, lab: b1, col: GOLD }], { ruler: tool, top: `? ${us(2)}`, read: true }) : mcStrips([{ v: va - vb, lab: '?', col: RED }], { ruler: tool, top: `? ${us(2)}` }) }); }
+        sp.push({ text: st(i, `Draw a bar for ${A}. Under it, draw a bar ${B} ${more ? 'longer' : 'shorter'}.`), pic: () => mcBars2(va, more ? va + vb : va - vb, a1, '', { ext: more ? 'more' : 'less', extLab: b1 }) });
+        sp.push({ text: st(i, `The second bar is ?: ${eqText(p, i)}`), pic: () => mcBars2(va, more ? va + vb : va - vb, a1, '?', { ext: more ? 'more' : 'less', extLab: b1, q: true }) });
+      } else if (p.op === '×') {
+        const noun = p.noun && !/^(laps|lengths)$/.test(p.noun) ? p.noun : '', n = p.n;
+        const things = noun || (fam === 'len' ? 'strips' : fam === 'mass' ? 'bags' : 'bottles');
+        if (takeN) { /* the take away step makes it */ }
+        else if (fam === 'len') { mk.push({ text: st(i, p.noun === 'laps' || p.noun === 'lengths' ? `${n} ${p.noun} of ${A}: ${tool === 'number line' ? 'make' : 'cut'} ${n} paper strips, each for ${A}.` : p.dbl ? `Double ${A}: cut 2 paper strips, each ${A} long.` : `Cut ${n} paper strips, each ${A} long.`), pic: () => mqItems(n, a1, 'len', {}) });
+          mk.push({ text: st(i, `Lay them end to end, with no gaps.`), pic: () => mqItems(n, a1, 'len', { top: `? ${us(2)}` }) });
+          mk.push({ text: st(i, `Count on ${A} for each strip, to the end.`), pic: () => mqItems(n, a1, 'len', { top: `? ${us(2)}` }) }); }
+        else if (fam === 'mass') { mk.push({ text: st(i, `Put out ${n} ${things} of ${A}.`), pic: () => mqItems(n, a1, 'mass', {}) });
+          mk.push({ text: st(i, `Touch each one and count on ${A} each time.`), pic: () => mqItems(n, a1, 'mass', { top: `? ${us(2)}` }) }); }
+        else { mk.push({ text: st(i, `Fill ${n} ${things} with ${A} each.`), pic: () => mqItems(n, a1, 'cap', {}) });
+          mk.push({ text: st(i, `Pour them all into one big jug. Count on ${A} for each one.`), pic: () => mqItems(n, a1, 'cap', { top: `? ${us(2)}` }) }); }
+        sp.push({ text: st(i, `Draw a bar in ${n} equal parts. Write ${a1} in each part.`), pic: () => mcEqBar(n, a1, {}) });
+        sp.push({ text: st(i, `The whole bar is ${n} lots of ${a1}: ${eqText(p, i)}`), pic: () => mcEqBar(n, a1, { top: `? ${us(2)}` }) });
+      } else if (p.op === '÷') {
+        const n = p.n, nw = p.half ? 'half' : `${n} equal parts`;
+        if (fam === 'len') { if (!cont) mk.push({ text: st(i, `${cutS(A)}.`), pic: () => mcShare(a1, 1, 'len', {}) });
+          mk.push({ text: st(i, p.half ? 'Fold it in half. Cut along the fold.' : `Fold it into ${n} equal parts. Cut along the folds.`), pic: () => mcShare(a1, n, 'len', { fold: true }) });
+          mk.push({ text: st(i, meas('1 part')), pic: () => mcShare(a1, n, 'len', { q: true }) }); }
+        else if (fam === 'mass') { mk.push({ text: st(i, `Share ${A} into ${n} equal piles.`), pic: () => mcShare(cont ? `? ${us(2)}` : a1, n, 'mass', {}) });
+          mk.push({ text: st(i, 'Put 1 pile on the scale and read it.'), pic: () => mcShare(cont ? `? ${us(2)}` : a1, n, 'mass', { q: true }) }); }
+        else { const cups = p.noun && !/pieces|parts/.test(p.noun) ? p.noun : 'cups', cup1 = sing(cups); mk.push({ text: st(i, `Pour ${A} into ${n} ${cups}, the same in each.`), pic: () => mcShare(cont ? `? ${us(2)}` : a1, n, 'cap', {}) });
+          mk.push({ text: st(i, `Read how much is in 1 ${cup1}.`), pic: () => mcShare(cont ? `? ${us(2)}` : a1, n, 'cap', { q: true }) }); }
+        sp.push({ text: st(i, `Draw a bar for ${cont ? A : a1}. Split it into ${n} equal parts.`), pic: () => mcEqBar(n, '', { top: a1 }) });
+        sp.push({ text: st(i, `1 part is ?: ${eqText(p, i)}`), pic: () => mcEqBar(n, '', { top: a1, q1: true }) });
+      }
+    });
+    // ---- mixed units the card's way: a kg | g chart
+    if (partsWay) {
+      const p = plan[0], a = p.a.from || p.a, b = p.b.from || p.b, bu = a.big.u, su = a.small.u, add = p.op === '+';
+      const F = cuRel(bu, su).F, sumS = a.small.v + b.small.v;
+      const rows = [{ v: [`${a.big.s} ${mcUS(bu, a.big.v)}`, `${a.small.s} ${mcUS(su, a.small.v)}`] }, { v: [`${b.big.s} ${mcUS(bu, b.big.v)}`, `${b.small.s} ${mcUS(su, b.small.v)}`] }];
+      mk.length = 0; sp.length = 0;
+      if (add) {
+        mk.push({ text: `Put ${a.big.s} ${mcUS(bu, a.big.v)} and ${b.big.s} ${mcUS(bu, b.big.v)} ${fam === 'mass' ? 'weights ' : fam === 'cap' ? 'bottles ' : ''}in the ${bu} column.`, pic: () => mcChart(bu, su, rows.map(r => ({ v: [r.v[0], null] })), { plus: true }) });
+        mk.push({ text: `Put ${a.small.s} ${mcUS(su, a.small.v)} and ${b.small.s} ${mcUS(su, b.small.v)} ${fam === 'mass' ? 'weights ' : fam === 'cap' ? 'jugs ' : ''}in the ${su} column.`, pic: () => mcChart(bu, su, rows, { plus: true }) });
+        mk.push({ text: 'Count each column.', pic: () => mcChart(bu, su, rows, { plus: true, sum: true }) });
+        if (sumS >= F) mk.push({ text: `The ${su} make ${mcF(F)} ${su} or more. Exchange ${mcF(F)} ${su} for 1 ${mcUS(bu, 1)}.`, pic: () => mcConvPic(`${mcF(F)} ${su}`, `1 ${mcUS(bu, 1)}`) });
+        sp.push({ text: `Draw a bar in 2 parts: ${mcLab(a)} and ${mcLab(b)}.`, pic: () => cuBar([{ lab: mcLab(a), w: mcBase(a), fill: MC_TINT(RED) }, { lab: mcLab(b), w: mcBase(b), fill: MC_TINT(BLUE) }], { top: '?' }) });
+        sp.push({ text: `Add the ${bu}: ${a.big.s} + ${b.big.s} = ? ${mcUS(bu, 2)}`, pic: () => mcChart(bu, su, rows, { plus: true, sum: true, hi: 0 }) });
+        sp.push({ text: `Add the ${su}: ${a.small.s} + ${b.small.s} = ? ${mcUS(su, 2)}`, pic: () => mcChart(bu, su, rows, { plus: true, sum: true, hi: 1 }) });
+        if (sumS >= F) sp.push({ text: `${mcF(F)} ${su} is 1 ${mcUS(bu, 1)}. Move it to the ${bu} column.`, pic: () => mcConvPic(`${mcF(F)} ${su}`, `1 ${mcUS(bu, 1)}`) });
       } else {
-        see = [{ text: `Draw a bar with ${nE} equal parts. Each part is ${e}.`, pic: nE <= 12 ? () => mqBar([segs], '?') : null },
-          { text: cnt1 <= 10 || cnt1 % 10 === 0 && cnt1 <= 100 ? `Count in ${fmt(cnt1)}s, one part at a time. Or find ${nE} × ${fmt(cnt1)}.` : `Find ${nE} × ${fmt(cnt1)}.` }];
-        if (kind === 'multiply-take') see.push({ text: `Then take away ${L(P[0])} from the total.`, pic: () => mqBar([[cpart(P[0], 0), Q]], 'the total') });
+        mk.push({ text: `Show ${mcLab(a)} in the chart: ${a.big.s} ${mcUS(bu, a.big.v)} in the ${bu} column, ${a.small.s} ${mcUS(su, a.small.v)} in the ${su} column.`, pic: () => mcChart(bu, su, [rows[0]], {}) });
+        mk.push({ text: `Take away ${b.big.s} ${mcUS(bu, b.big.v)} from the ${bu} column.`, pic: () => mcChart(bu, su, [rows[0], { v: [rows[1].v[0], null], col: GOLD }], { out: true }) });
+        mk.push({ text: `Take away ${b.small.s} ${mcUS(su, b.small.v)} from the ${su} column.`, pic: () => mcChart(bu, su, [rows[0], { v: rows[1].v, col: GOLD }], { out: true }) });
+        mk.push({ text: 'Count what is left in each column.', pic: () => mcChart(bu, su, [rows[0], { v: rows[1].v, col: GOLD }], { out: true, sum: true }) });
+        const diff = p.sub === 'diff';
+        sp.push({ text: diff ? `Draw a bar for ${mcLab(a)}. Draw a bar for ${mcLab(b)} under it, lined up at the left.` : `Draw a bar for ${mcLab(a)}. Mark off the ${mcLab(b)} taken away.`, pic: () => diff ? mcBars2(mcBase(a), mcBase(b), mcLab(a), mcLab(b), { q: true }) : cuBar([{ lab: '?', w: mcBase(a) - mcBase(b), q: true, fill: '#fff' }, { lab: mcLab(b), w: mcBase(b), shade: true }], { top: mcLab(a) }) });
+        sp.push({ text: `Subtract the ${bu}: ${a.big.s} − ${b.big.s} = ? ${mcUS(bu, 2)}`, pic: () => mcChart(bu, su, [rows[0], { v: rows[1].v, col: BLUE }], { out: true, sum: true, hi: 0 }) });
+        sp.push({ text: `Subtract the ${su}: ${a.small.s} − ${b.small.s} = ? ${mcUS(su, 2)}`, pic: () => mcChart(bu, su, [rows[0], { v: rows[1].v, col: BLUE }], { out: true, sum: true, hi: 1 }) });
       }
-    } else if (kind === 'add-take') {
-      see = [{ text: `Draw a bar model. First put ${L(P[0])} and ${L(P[1])} together.`, pic: () => mqBar([[cpart(P[0], 0), cpart(P[1], 1)]], '?') },
-        { text: `Then take away ${L(P[2])} from the total.`, pic: () => mqBar([[cpart(P[2], 2), { v: Math.max(P[0].v + P[1].v - P[2].v, (P[0].v + P[1].v) * .14), lab: '?', dash: true }]], 'the total') }];
     }
-    // the way to work: columns when the card asks, else by place
-    if (!chart && (isAdd || isSub)) {
-      const arr = kind === 'add' ? P : nums2, vs = arr.map(inT);
-      if (col) { if (vs.some(v => v >= 10000) || pair.length) return null;
-        method = { text: `Write the numbers in columns, ones under ones. ${isAdd ? 'Add' : 'Take away'} the ones, then the tens${places(Math.max(...vs))}.${isAdd ? '' : ' Not enough ones? Change 1 ten into 10 ones.'}`, pic: () => mcCols(vs.map(v => ({ v })), isAdd ? '+' : '−', 'dig') }; }
-      else if (!method) {
-        const tz = pair.length ? '' : vs.every(v => v % 100 === 0 && v < 1000) ? 'hundreds' : vs.every(v => v % 10 === 0 && v < 100) ? 'tens' : '';
-        const tw = vs.map(v => { const k = v / (tz === 'hundreds' ? 100 : 10); return `${k} ${k === 1 ? tz.slice(0, -1) : tz}`; });
-        method = tz ? { text: `Think in ${tz}: ${isAdd ? cmdList(tw) : kind === 'difference' ? `${tw[0]} and ${tw[1]}. Find the difference` : `${tw[0]} take away ${tw[1]}`}.` }
-          : kind === 'difference' ? { text: pair.length ? `Count up from the smaller amount to the bigger one, in ${U(tgt)}.` : `Count up from ${fmt(vs[1])} to ${fmt(vs[0])}. Or take ${fmt(vs[1])} away from ${fmt(vs[0])}.` }
-          : { text: `${isAdd ? 'Add' : 'Take away'} the ones, then the tens${places(Math.max(...vs))}.${!isAdd && nd(vs[0]) > 2 ? ' Not enough? Change 1 from the next place into 10.' : ''}` };
-      }
-      if (vs.length === 3 && !m10 && !col) method = { text: `Add ${L(P[0])} and ${L(P[1])} first. Then add ${L(P[2])}.` };
-      see.push(method);
+    // the answer in a bigger unit, or in 2 units
+    if (fin) {
+      const bw = mcUS(fin.big, 1);
+      if (fin.mixed) sp.push({ text: `Write it in ${fin.big} and ${U}: ${mcF(fin.F)} ${us(2)} is 1 ${bw}.`, pic: () => mcConvPic(`${mcF(fin.F)} ${us(2)}`, `1 ${bw}`) });
+      else sp.push({ text: `${fin.also ? 'Then write it in' : 'Change it to'} ${mcUS(fin.big, 2)}: ${mcF(fin.F)} ${us(2)} is 1 ${bw}.`, pic: () => mcConvPic(`${mcF(fin.F)} ${us(2)}`, `1 ${bw}`) });
     }
-    if (fact) see.unshift({ text: fact });
-    const so = { add: 'the total', 'take-away': 'how much is left', 'take-2': 'how much is left', 'add-take': 'how much is left', 'multiply-take': 'how much is left', 'take-multiply': 'how much is left', multiply: 'the total', part: qw || 'the other part', difference: qw && qw !== 'more' ? `how much ${qw}` : qw === 'more' ? 'how much more' : 'the difference' }[kind];
-    see.push({ text: chart ? `So write ${so} in ${U(chart.big)} and ${U(chart.sm)}.` : wantMC ? 'So write the total in cm. Then change it to m and cm: 100 cm make 1 m.' : `So write ${so}${tgt ? ` in ${U(tgt)}` : ''}.` });
-    if (see.some(s => /undefined|NaN/.test(s.text)) || make.some(s => /undefined|NaN/.test(s.text))) return null;
-    if (quick) return { type: 'measure-calculation', kind, make: [], see: [fact ? { text: `${fact} ${see[1].text}`, pic: see[1].pic } : see[0]] };
-    return { type: 'measure-calculation', kind, make, see };
+    if (choice) sp.push({ text: 'Find your answer in the list. Circle it.' });
+    const kind = (partsWay ? 'parts-' : '') + plan.map(p => p.op === '−' ? (p.missing ? 'missing' : p.sub) : { '+': p.d ? 'add4' : p.c ? 'add3' : 'add', '×': 'times', '÷': 'share' }[p.op] || p.op).join('+') + (convs.length ? '+conv' : '') + (fin ? '+fin' : '');
+    return { type: 'measure-calculation', kind, make: quick ? [] : mk, see: quick ? [sp.filter(x => x.pic).slice(-1)[0] || sp[sp.length - 1]] : sp, full: gn <= 3 };
   } });
 
   /* ---------------------------------------------------------------- equivalent-fractions: equivalent fractions and simplifying (G1-G5)
