@@ -25,7 +25,7 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 @media (max-width:1366px){#maTop{padding-left:16px !important;padding-right:16px !important}#maTop .ma-toplab{display:none}}
 /* the current page in the top bar: a thick underline (Tim, 19 Dec, mockup 18b) */
 #maTop .ma-tb{position:relative}#maTop .ma-tb.ma-cur::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-8px;width:calc(100% - 12px);min-width:24px;height:5px;border-radius:3px;background:var(--ink)}
-@media (max-width:1420px){#maTop .ma-brand{display:none}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg,#maTop [data-nav=school]>svg:first-child:not(:last-child){display:none}}
+@media (max-width:1420px){#maTop .ma-brand{display:none}#maTop [data-nav=home]{min-width:52px}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg,#maTop [data-nav=school]>svg:first-child:not(:last-child){display:none}}
 @media (max-width:1440px){#maTop{padding-left:16px !important;padding-right:16px !important;gap:6px !important}#maTop .ma-tb{padding-left:12px;padding-right:12px}}
 /* "You are here" breadcrumb under the top bar (Tim, 19 Dec, mockup 02 A) */
 .ma-crumbs{background:var(--paper);border-bottom:3px solid var(--ink);padding:9px 28px}
@@ -596,11 +596,11 @@ function MaTopBar({ route, onGo }) {
     React.createElement(MaTopPathway, { onGo }),
     topPw.pw === "intervention" ? React.createElement("span", { className: "ma-pills", style: { display: "inline-flex", gap: 4 } }, MA_TOP_STRANDS.map(([id, icon, word]) => { const on = !curG && !curP && topPw.s === id, c = maSC(id);
       return React.createElement("button", { key: id, onClick: () => maOpenStrand(onGo, id), "data-top-strand": id, className: "ma-tb" + cur(on), "aria-current": on ? "page" : undefined, "aria-label": MA_STRAND_NAME[id], title: MA_STRAND_NAME[id],
-        style: { minWidth: 46, height: 50, padding: "0 2px", borderRadius: 10, border: on ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: c[0], color: c[1], fontFamily: "inherit", cursor: "pointer",
+        style: { minWidth: 50, height: 50, padding: "0 2px", borderRadius: 10, border: on ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: c[0], color: c[1], fontFamily: "inherit", cursor: "pointer",
           display: "inline-flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 1 } },
         React.createElement(MaIc, { n: icon, s: 20 }), React.createElement("span", { style: { fontSize: 10.5, fontWeight: 800, lineHeight: 1.05, whiteSpace: "nowrap" } }, word)); })) :
     React.createElement("span", { className: "ma-pills", style: { display: "inline-flex", gap: 6 } }, GRADES.map(g => React.createElement("button", { key: g.id, onClick: () => maOpenGrade(onGo, g.id), "data-grade": g.id, className: "ma-tb" + cur(curG === g.id), "aria-current": curG === g.id ? "page" : undefined, "aria-label": g.name, title: `${g.name} · ${g.wr} · ages ${g.ages}`,
-      style: { minWidth: 48, height: 50, padding: "0 8px", borderRadius: 10, border: curG === g.id ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: g.color, color: g.tone, fontFamily: "inherit", fontSize: 18, fontWeight: 800, cursor: "pointer" } }, maShort(g)))),
+      style: { minWidth: 50, height: 50, padding: "0 8px", borderRadius: 10, border: curG === g.id ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: g.color, color: g.tone, fontFamily: "inherit", fontSize: 18, fontWeight: 800, cursor: "pointer" } }, maShort(g)))),
     React.createElement("div", { ref: ref, style: { position: "relative" } },
       React.createElement("button", { onClick: () => setOpen(!open), "data-nav": "school", "aria-haspopup": "menu", "aria-expanded": open, className: "ma-tb" + cur(!!pageOn), title: "More pages: Fluency Up!, Power Up!, Standards, How we teach, PD guides", style: TB },
         pageOn ? React.createElement(MaIc, { n: pageOn[2] }) : null, pageOn ? pageOn[1] : "More", React.createElement(MaIc, { n: "down", s: 18 })),
@@ -627,7 +627,7 @@ function MaTopPathway({ onGo, route }) {
     onGo(null); setTimeout(() => { const e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
   // the words "pathway" step aside on smaller screens so the top bar stays one row (index.html head style)
   const B = (v, label, col) => React.createElement("button", { type: "button", "data-top-pathway": v, "aria-pressed": pw === v, onClick: () => go(v), title: "Show the " + label, tabIndex: show ? undefined : -1,
-    style: { flex: "1 1 0", fontFamily: "inherit", fontSize: 14.5, fontWeight: 700, minHeight: 42, padding: "0 9px", border: 0, borderRadius: 10, cursor: "pointer", whiteSpace: "nowrap",
+    style: { flex: "1 1 0", fontFamily: "inherit", fontSize: 14.5, fontWeight: 700, minHeight: 49, padding: "0 9px", border: 0, borderRadius: 10, cursor: "pointer", whiteSpace: "nowrap",
       background: pw === v ? col : "transparent", color: pw === v ? "#fff" : "var(--ink)" } }, label.replace(/ pathway$/, ""));
   // it keeps its place in the bar when it is not shown, so the bar never changes height and the page never jumps (Tim, 17 Dec)
   return React.createElement("div", { role: "group", "aria-label": "Pathway", className: "ma-toppw", "data-show": show ? 1 : 0, "aria-hidden": show ? undefined : true, style: { display: "inline-flex", visibility: show ? "visible" : "hidden", gap: 4, padding: 3, border: "3px solid " + (pw === "intervention" ? "#6B4FBB" : "#1A1614"), borderRadius: 14, background: "var(--paper)" } },

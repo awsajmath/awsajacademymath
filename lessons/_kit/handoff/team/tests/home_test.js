@@ -294,7 +294,7 @@ async function teachParts(b) {
   // lesson rows in a lesson list: Teach, Parts, Group
   // lesson rows in a lesson list: the old look, Sheet, Slides, Print, Group, plus HW (Tim, 4 Dec)
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
-  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > .awp-t, .ll-lb .ll-gb > *:not(.ll-sup)')].map(e => e.textContent.trim()).join('|')));
+  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb') && !r.querySelector('.ll-none')).map(r => [...r.querySelectorAll('.ll-lb > .awp-t, .ll-lb .ll-gb > *:not(.ll-sup)')].map(e => e.textContent.trim()).join('|')));
   // 19 Dec (mockup 07 B): the shared row in three groups, TEACH · PRACTICE · HELP
   ok(L.length > 5 && L.every(x => /^Taught\|(PDF\|)?Slides\|(Fluency\|)?Print\|HW( · coming)?\|(Extra Practice( · coming)?\|)?(Answer key\|)?Group\|More resources$/.test(x)), 'lesson rows: Taught | PDF | Slides | Fluency | Print | HW | Extra Practice | Answer key | Group | More resources (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
