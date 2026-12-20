@@ -454,7 +454,7 @@
     var v = props.v, g = v.g, D = props.D, i = props.i, u = props.u, t = today(), C = v.C, A = props.A;
     var box = React.useRef(null), P = usePop(box), pastS = React.useState(false), allS = React.useState(false), backS = React.useState(false), moreS = React.useState(false);
     if (!C) return h("section", { className: "mt-band", style: { "--pc": g.color }, "data-mt-group": g.id }, h("div", { className: "mt-bhead" }, h("div", null, h("h3", null, g.name))), h("p", { className: "mt-fine mt-pad" }, "This group's pathway is not set yet. Open My groups to finish it."));
-    var st = status(v), pin = !!u.pin[g.id], ps = pathSteps(v), wb = weekBlocks(v);
+    var st = status(v), pin = !!u.pin[g.id], ps = pathSteps(v), wb = weekBlocks(v), PI = window.AwsajPath ? AwsajPath.info(g, v, A) : null;
     var sub = v.iv ? [strandName(D, g.strand), "starts at " + GN[g.start || "PK"], "follows the " + GN[g.follow] + " calendar"] : [GN[g.grade], g.pace, C.name];
     return h("section", { className: "mt-band", ref: box, style: { "--pc": pathCol(v), "--gc": g.color }, "data-mt-group": g.id, "data-mt-open-band": 1 },
       // the colour header + Your path
@@ -464,13 +464,16 @@
           h("div", { className: "mt-bh2" }, h("span", { className: "mt-pill " + st[1], "data-mt-status": 1 }, st[1] === "ok" ? "✓ " + st[0] : st[0]),
             h("button", { type: "button", className: "mt-link", onClick: props.onSetup }, "Change"),
             h("button", { type: "button", className: "mt-link", "data-mt-how": g.id, onClick: props.onGuide }, "How this works"))),
-        h("div", { className: "mt-path", "data-mt-path": 1 }, h("div", { className: "mt-pk mono" }, h("span", null, "Your path"), h("span", { className: "gold" }, "Step " + Math.min(ps.cur + 1, ps.names.length) + " of " + ps.names.length)),
+        // re-audit 20 Dec (R05 A): the same 6-step Your path as Home (home/path.js); the old 4-step path is gone
+        window.AwsajPath ? h("div", { className: "mt-path", "data-mt-path": 1, title: ps.label }, AwsajPath.Card(h, PI, { dark: true }))
+          : h("div", { className: "mt-path", "data-mt-path": 1 }, h("div", { className: "mt-pk mono" }, h("span", null, "Your path"), h("span", { className: "gold" }, "Step " + Math.min(ps.cur + 1, ps.names.length) + " of " + ps.names.length)),
           h("div", { className: "mt-pdots" }, h("span", { className: "mt-dots" }, ps.names.map(function (n, k) { return h("i", { key: n[0], className: k < ps.cur ? "done" : k === ps.cur ? "now" : "", title: n[1] }, k < ps.cur ? "✓" : k + 1); })),
             h("span", { className: "mt-pt" }, h("b", null, ps.now), h("small", null, ps.label + (ps.next ? ". " + ps.next : ""))))),
         h("div", { className: "mt-bacts" },
           h("button", { type: "button", className: "mt-ob", "data-mt-fold": g.id, "aria-expanded": "true", disabled: pin, title: pin ? "Pinned open: unpin it to fold it" : "Fold this group", onClick: function () { setOpen(g.id, false); } }, "Fold ▴"),
           h("button", { type: "button", className: "mt-pin" + (pin ? " on" : ""), "data-mt-pin": g.id, "aria-pressed": pin, onClick: function () { setPin(g.id, !pin); } }, pin ? "📌 Pinned open" : "📌 Pin open"))),
       h("div", { className: "mt-bbody" },
+        PI ? AwsajPath.Todo(h, PI, { "data-mt-todo": g.id }) : null,   // R04: "Strand assessment not given yet · Paper ›"
         h(Upcoming, { v: v, A: A, P: P, pastS: pastS, D: D }),
         h(Week, { v: v, A: A, P: P, wb: wb, moreS: moreS }),
         h(ToEnd, { v: v, A: A, P: P, allS: allS }),

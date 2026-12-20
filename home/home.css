@@ -519,3 +519,26 @@ html.hm2-lock{overflow:hidden}
 @media (max-width:1100px){.hm2-areas{grid-template-columns:1fr}.hm2-steps,.hm2-path[data-hm2-path] .hm2-steps{grid-template-columns:repeat(3,1fr)}.hm2-step.form{grid-column:1/-1}
   .hm2-sp.two,.hm2-sp.two.wide4,.hm2-y3,.hm2-sched{grid-template-columns:1fr}.hm2-poster{grid-template-columns:1fr}.hm2-pathbar{grid-template-columns:1fr}.hm2-loopn{grid-column:1}}
 @media (max-width:700px){.hm2-lessons,.hm2-foot{padding-left:16px;padding-right:16px}.hm2-pathbar ol{grid-template-columns:repeat(3,1fr)}.hm2-g2{grid-template-columns:1fr}}
+/* re-audit 20 Dec (R04 A, R08 B): step 3 "later" = an open gold ring with "To do"; the class card before any group is saved */
+.hm2-step.todo{border:2px solid #E0A526;background:#FFF6DD}
+.hm2-step.todo .hm2-sn i{background:#FFF6DD;border-color:#E0A526;color:#6B4A00;box-shadow:0 0 0 2px rgba(246,201,106,.55)}
+.hm2-step.todo .aw-todo{margin:0 0 0 36px;align-self:flex-start}
+.hm2-slimt+.aw-todo{margin-left:0}
+.hm2-pathbar li.todo>button{color:#F6C96A}
+.hm2-pathbar li.todo i{background:none;border-color:#F6C96A;color:#F6C96A}
+.hm2-pathbar li.todo small{color:#F6C96A}
+.hm2-area.cls{cursor:default}
+.hm2-area.cls:hover{transform:none;box-shadow:5px 5px 0 #1A1614}
+.hm2-mkw{padding:0 12px 10px;border-bottom:2px solid #E5DCCB}
+.hm2-ap .aw-path .hm2-apb:has(+.hm2-mkw){border-bottom:0}
+.hm2-mkg{min-height:44px;font-size:16px;padding:0 16px}
+.hm2-packd>summary{cursor:pointer;font-weight:800;font-size:15.5px;display:flex;align-items:center;gap:6px;min-height:40px;list-style:none}
+.hm2-packd>summary::-webkit-details-marker{display:none}
+.hm2-packd .hm-pack{margin-top:6px}
+.hm2-slot{border:3px dashed #8A7F6D;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:24px;background:#FBF7EF;color:#1A1614}
+.hm2-slot b{font-size:22px;font-weight:800}
+.hm2-slot p{margin:0;max-width:34ch;font-size:16px;color:var(--ink-2)}
+.hm2-slot .hm2-white{min-height:44px;font-size:16px;padding:0 16px}
+.hm2-path.slim .aw-todo+.hm2-slims{flex:1 1 120px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hm2-path.slim .aw-todo{margin-left:-6px}
+@media (min-width:1101px){.hm2-path.slim:has(.aw-todo){flex-wrap:nowrap}.hm2-path.slim:has(.aw-todo)>*{flex-shrink:0}.hm2-path.slim:has(.aw-todo)>.hm2-slims{flex-shrink:1}}
