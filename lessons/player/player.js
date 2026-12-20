@@ -342,6 +342,7 @@
   if (APLUS && PLAYER_DIR) {
     document.documentElement.classList.add('aplus', 'aplus-boot');
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
+    if (!window.AwsajLooks) { const lk = document.createElement('script'); lk.src = PLAYER_DIR + 'looks.js'; document.head.appendChild(lk); }   // Light / Dark / Soft lavender (looks.js, wave 3)
   }
 
   /* ---------- icons: Lucide (vendor/lucide.js, loaded by tools.js; ISC), the one set for every button (lessons/_kit/handoff/ICONS.md) ---------- */
