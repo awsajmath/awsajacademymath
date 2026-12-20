@@ -191,6 +191,7 @@
     });
     m += `<div class="sb-foot"><span>${icon('pin')} Pin a button to keep it on the toolbar.</span><button type="button" class="sb-reset" id="sbReset">${icon('rotate-ccw')}<span>Reset toolbar</span></button></div>`;
     menu.innerHTML = m;
+    if (window.AwsajLooks) window.AwsajLooks.menu(menu);      // the Look block at the top of More (looks.js)
     fillColors(); sync(); fitBar();
   }
   function fillColors() {

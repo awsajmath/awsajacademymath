@@ -6,6 +6,7 @@
 <title>Number Fluency · Awsaj Math</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="home/fonts.css">
+<script src="lessons/player/looks.js"></script><!-- Light / Dark / Soft lavender, shared with the lesson player (wave 3) -->
 <style>
 /* the lesson player's student fonts, for the Number Fluency panel and board (as lessons/player/player.css) */
 @font-face{font-family:Lexend;src:url(lessons/player/fonts/lexend-400.woff) format('woff');font-weight:400;font-display:swap}
@@ -119,8 +120,10 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   <a class="tb" href="index.html" data-route='{"p":"assess"}'>Assessments</a>
   <a class="tb on" href="number-fluency.html" aria-current="page"><span class="z"><svg viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>Number Fluency</a>
   <span class="sp"></span>
+  <span id="lkSlot"></span>
   <a class="tb" href="index.html" data-route="">Back to the website</a>
 </header>
+<script>window.AwsajLooks && AwsajLooks.seg(document.getElementById('lkSlot'));</script>
 <main class="wrap" id="app"><p>Loading Number Fluency…</p></main>
 <dialog id="howDlg"><div class="dh"><span class="num">?</span> How Number Fluency works</div><div class="dc"><ol>
   <li>Pick the class’s grade and level at the top. It is kept on this device only.</li>

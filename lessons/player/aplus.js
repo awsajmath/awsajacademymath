@@ -20,7 +20,7 @@
    - Focus: a slide with several boxes focuses one box (tap it, or ◀ ▶): framed, the rest dimmed; a drag, a pinch or
      ⤢ lets go smoothly. The sheet moves freely (drag, two fingers with the pen, wheel, + −): a tap on a
      problem focuses it again; a drag past 8 px lets go exactly where the page is (no jump).
-   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides and sheet stay white.
+   - Looks: Light / Dark / Soft lavender and Slides (Keep white / Match the look) in More (looks.js, looks.css). The sheet stays white.
    - Two views, Slides | Sheet (Tim, 28 Nov): the Sheet is the interactive student sheet (sheet.html); the PDF is not a
      view any more: Print prints it and Lesson ▾ → Whole lesson → Open the PDF opens it. A lesson with only a sheet PDF
      shows its pages in the Sheet view (Magic answer is off there, with a note; Magic color fills pen shapes).
@@ -74,16 +74,19 @@
   const mq = matchMedia('(prefers-color-scheme: dark)');
   let themePref = LS.get('theme', 'auto'), dimSlides = LS.get('dim', false), themeT;
   const isDark = () => themePref === 'dark' || (themePref === 'auto' && mq.matches);
+  // the look (wave 3): Light / Dark / Soft lavender, chosen in More (looks.js owns the choice; this sets it early, no flash)
   function applyTheme(anim) {
     if (anim) { root.classList.add('theming'); clearTimeout(themeT); themeT = setTimeout(() => root.classList.remove('theming'), 320); }
     const d = isDark();
     root.dataset.theme = d ? 'dark' : 'light';
-    root.toggleAttribute('data-dim', d && dimSlides);
+    root.dataset.look = d ? 'dark' : themePref === 'lavender' ? 'lavender' : 'light';
+    root.dataset.slides = dimSlides ? 'match' : 'white';
+    root.removeAttribute('data-dim');
     root.dataset.tkTheme = d ? 'dark' : 'light';       // the kit tools (lessons/player/tk) follow the A+ theme
-    $$('[data-th]').forEach(x => x.classList.toggle('on', x.dataset.th === themePref));
   }
   applyTheme(false);
   if (mq.addEventListener) mq.addEventListener('change', () => { if (themePref === 'auto') applyTheme(true); });
+  addEventListener('awsaj:look', () => { themePref = LS.get('theme', 'light'); dimSlides = LS.get('dim', false); applyTheme(true); });
 
   // the catalogue's place of each tool (aplus_places.js, written by tools_catalog.py)
   if (!window.AWSAJ_TOOL_PLACES && DIR) { const s = document.createElement('script'); s.src = DIR + 'aplus_places.js'; document.head.appendChild(s); }
@@ -1552,8 +1555,7 @@
         const tk = window.AwsajTK;
         setDlg.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="Settings"><div class="sh-h"><h3>${ic('gear')}Settings</h3><span class="hint">Remembered on this device</span><button class="ap-ib" data-x aria-label="Close" title="Close (Esc)">${ic('x')}</button></div>
           <div class="cols"><div>
-            <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
-              ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
+            <div class="sec"><h4>Look</h4><p class="hint">Light, Dark or Soft lavender, and the slides in Dark: in <b>More</b> at the top right. Number Fluency follows it.</p></div>
             <div class="sec ap-sides"><h4>Sides</h4>${[['pen', 'Pens'], ['deck', 'Guide']].map(([k, n]) => `<div class="ap-sd-row"><b>${n}</b><div class="ap-seg" role="group" aria-label="${n}: left or right">${[['l', 'Left', 'pleft'], ['r', 'Right', 'pright']].map(([v, t, i]) => `<button type="button" data-side="${k}" data-sv="${v}" class="${SD[k] === v ? 'on' : ''}" aria-pressed="${SD[k] === v}">${ic(i)}<span>${t}</span></button>`).join('')}</div></div>`).join('')}
               <div class="ap-sd-row"><button type="button" class="ap-btn" data-act="swapsides">${ic('swap')}<span>Swap both</span></button><span class="hint">Slides and the PDF view both follow.</span></div></div>
             <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Always show the whole page', 'Off: the sheet opens on the whole page; tap a problem to zoom in to it.')}</div>
@@ -1571,13 +1573,11 @@
     }
     setDlg.addEventListener('click', e => {
       if (e.target === setDlg || e.target.closest('[data-x]')) return settings(false);
-      const t = e.target.closest('[data-th]'); if (t) { themePref = t.dataset.th; LS.set('theme', themePref); applyTheme(true); }
       const z = e.target.closest('[data-psz]'); if (z) { P.setSize(+z.dataset.psz); $$('[data-psz]').forEach(b => b.classList.toggle('on', b === z)); syncInk(); }
       const s = e.target.closest('[data-set]');
       if (s) {
         const on = s.getAttribute('aria-checked') !== 'true', k = s.dataset.set;
         s.setAttribute('aria-checked', on ? 'true' : 'false'); s.classList.toggle('on', on);
-        if (k === 'dim') { dimSlides = on; LS.set('dim', dimSlides); applyTheme(true); }
         if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(on); toast(on ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
         if (k === 'loadp' && window.AwsajTK) { window.AwsajTK.setLoadProblem(on); toast(on ? 'Tools open with this problem\'s numbers' : 'Tools open blank'); }
         if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }

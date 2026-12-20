@@ -555,6 +555,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const host = document.createElement('div'); host.id = 'nfRoot'; document.body.appendChild(host);
     const sr = host.attachShadow({ mode: 'open' });
     sr.innerHTML = '<style>' + CSS_IN + RD_CSS + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
+    if (window.AwsajLooks) window.AwsajLooks.shadow(sr, host);      // the look (looks.js): Light / Dark / Soft lavender
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
