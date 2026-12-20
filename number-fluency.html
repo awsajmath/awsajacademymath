@@ -31,8 +31,11 @@ button{cursor:pointer}
 .logo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:18px;margin-right:10px;color:var(--ink);text-decoration:none}
 .logo i{width:32px;height:32px;border-radius:8px;background:var(--ink);color:var(--gold);font:normal 800 16px var(--f);display:inline-flex;align-items:center;justify-content:center}
 .tb{display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2);background:#fff;color:var(--ink);font:600 16px var(--f);text-decoration:none}
-.tb.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
-.tb.on{border:2px solid var(--ink);box-shadow:inset 0 -4px 0 var(--gold)}
+/* R09 A (Tim, 20 Dec): every button the same white pill; only the current page is black with a gold underline */
+.tb{position:relative}
+.tb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tb.on::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-9px;width:calc(100% - 12px);height:5px;border-radius:3px;background:var(--gold);box-shadow:0 0 0 1.5px var(--ink)}
+.tb:focus-visible,.logo:focus-visible{outline:3px solid #1F4E8C;outline-offset:3px}
 .tb .z{width:24px;height:24px;border-radius:6px;background:var(--ink);display:inline-flex;align-items:center;justify-content:center}.tb .z svg{width:15px;height:15px;fill:var(--gold);stroke:var(--gold)}
 .sp{flex:1}
 .wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
@@ -116,7 +119,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
 <body>
 <header id="nfTop">
   <a class="logo" href="index.html" data-route=""><i>A</i>Awsaj Math</a>
-  <a class="tb dark" href="index.html" data-route='{"p":"track"}'>My Teaching</a>
+  <a class="tb" href="index.html" data-route='{"p":"track"}'>My Teaching</a>
   <a class="tb" href="index.html" data-route='{"p":"assess"}'>Assessments</a>
   <a class="tb on" href="number-fluency.html" aria-current="page"><span class="z"><svg viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>Number Fluency</a>
   <span class="sp"></span>

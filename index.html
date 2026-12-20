@@ -24,7 +24,7 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 @media (max-width:1560px){.ma-pwlong{display:none}.ma-toppw button{padding:0 9px !important}}
 @media (max-width:1366px){#maTop{padding-left:16px !important;padding-right:16px !important}#maTop .ma-toplab{display:none}}
 /* the current page in the top bar: a thick underline (Tim, 19 Dec, mockup 18b) */
-#maTop .ma-tb{position:relative}#maTop .ma-tb.ma-cur::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-8px;width:calc(100% - 12px);min-width:24px;height:5px;border-radius:3px;background:var(--ink)}
+#maTop .ma-tb{position:relative}#maTop .ma-tb.ma-cur::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-9px;width:calc(100% - 12px);min-width:24px;height:5px;border-radius:3px;background:var(--yellow);box-shadow:0 0 0 1.5px var(--ink)}#maTop .ma-tb:focus-visible,#maTop [data-nav=home]:focus-visible{outline:3px solid #1F4E8C;outline-offset:3px}
 @media (max-width:1420px){#maTop .ma-brand{display:none}#maTop [data-nav=home]{min-width:52px}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg,#maTop [data-nav=school]>svg:first-child:not(:last-child){display:none}}
 @media (max-width:1440px){#maTop{padding-left:16px !important;padding-right:16px !important;gap:6px !important}#maTop .ma-tb{padding-left:12px;padding-right:12px}}
 /* "You are here" breadcrumb under the top bar (Tim, 19 Dec, mockup 02 A) */
@@ -581,28 +581,29 @@ function MaTopBar({ route, onGo }) {
   // the More menu's pages that have no entry of their own in the bar (Assessments has one now: Tim, 19 Dec, mockup 18b)
   const pageOn = MA_PAGES.find(p => p[0] === curP && p[0] !== "assess");
   // the current page carries a thick underline (Tim, 19 Dec, mockup 18b); the cur class draws it (index.html head style)
+  // R09 A (Tim, 20 Dec): every button is the same white pill; only the current page is black with a gold underline (grade pills keep their colour, ink ring + gold line); on Home nothing is black
   const cur = on => (on ? " ma-cur" : "");
   const TB = Object.assign({}, MA_B, { fontSize: 16, padding: "0 12px", gap: 7 }), TBP = Object.assign({}, TB, { background: "var(--ink)", color: "#FBF7EF", border: "1px solid var(--ink)" });
   return React.createElement("nav", { id: "maTop", "aria-label": "Main", style: { position: "sticky", top: 0, zIndex: 900, background: "var(--paper)", borderBottom: "1px solid var(--line)", padding: "8px 28px", display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } },
     React.createElement("button", { onClick: () => onGo(null), "data-nav": "home", title: "Home: all grades and pathways", style: Object.assign({}, MA_B, { border: 0, background: "transparent", padding: "0 8px 0 0", fontSize: 19, fontWeight: 800 }) },
       React.createElement("span", { style: { width: 34, height: 34, borderRadius: 9, background: "var(--ink)", color: "var(--yellow)", display: "grid", placeItems: "center", fontSize: 18 } }, "A"), React.createElement("span", { className: "ma-brand" }, "Awsaj Math")),
-    React.createElement("button", { onClick: () => onGo({ p: "track" }), "data-nav": "track", className: "ma-tb" + cur(curP === "track" || curP === "progress"), "aria-current": curP === "track" || curP === "progress" ? "page" : undefined, title: "My Teaching: your groups, this week's lessons and what you taught", style: TBP },
+    React.createElement("button", { onClick: () => onGo({ p: "track" }), "data-nav": "track", className: "ma-tb" + cur(curP === "track" || curP === "progress"), "aria-current": curP === "track" || curP === "progress" ? "page" : undefined, title: "My Teaching: your groups, this week's lessons and what you taught", style: curP === "track" || curP === "progress" ? TBP : TB },
       React.createElement(MaIc, { n: "user" }), "My Teaching"),
-    React.createElement("button", { onClick: () => onGo({ p: "assess" }), "data-nav": "assess", className: "ma-tb" + cur(curP === "assess"), "aria-current": curP === "assess" ? "page" : undefined, title: "Assessments: every assessment, one page per grade and one per Intervention strand", style: TB },
+    React.createElement("button", { onClick: () => onGo({ p: "assess" }), "data-nav": "assess", className: "ma-tb" + cur(curP === "assess"), "aria-current": curP === "assess" ? "page" : undefined, title: "Assessments: every assessment, one page per grade and one per Intervention strand", style: curP === "assess" ? TBP : TB },
       React.createElement(MaIc, { n: "check" }), "Assessments"),
     React.createElement("a", { href: "number-fluency.html", "data-nav": "fluency", className: "ma-tb", title: "Number Fluency: 2 minutes a day of quick facts", style: TB },
       React.createElement("svg", { viewBox: "0 0 24 24", width: 18, height: 18, "aria-hidden": "true", fill: "#B8860B", style: { flex: "none" }, dangerouslySetInnerHTML: { __html: MA_NF_SVG } }), "Number Fluency"),
     // the Grade level | Intervention switch sits just left of the pills, in place of the "Grades" / "Strands" word (Tim, 19 Dec, mockup 18b)
     React.createElement(MaTopPathway, { onGo }),
     topPw.pw === "intervention" ? React.createElement("span", { className: "ma-pills", style: { display: "inline-flex", gap: 4 } }, MA_TOP_STRANDS.map(([id, icon, word]) => { const on = !curG && !curP && topPw.s === id, c = maSC(id);
-      return React.createElement("button", { key: id, onClick: () => maOpenStrand(onGo, id), "data-top-strand": id, className: "ma-tb" + cur(on), "aria-current": on ? "page" : undefined, "aria-label": MA_STRAND_NAME[id], title: MA_STRAND_NAME[id],
+      return React.createElement("button", { key: id, onClick: () => maOpenStrand(onGo, id), "data-top-strand": id, className: "ma-tb", "aria-pressed": on, "aria-label": MA_STRAND_NAME[id], title: MA_STRAND_NAME[id],
         style: { minWidth: 50, height: 50, padding: "0 2px", borderRadius: 10, border: on ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: c[0], color: c[1], fontFamily: "inherit", cursor: "pointer",
           display: "inline-flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 1 } },
         React.createElement(MaIc, { n: icon, s: 20 }), React.createElement("span", { style: { fontSize: 10.5, fontWeight: 800, lineHeight: 1.05, whiteSpace: "nowrap" } }, word)); })) :
     React.createElement("span", { className: "ma-pills", style: { display: "inline-flex", gap: 6 } }, GRADES.map(g => React.createElement("button", { key: g.id, onClick: () => maOpenGrade(onGo, g.id), "data-grade": g.id, className: "ma-tb" + cur(curG === g.id), "aria-current": curG === g.id ? "page" : undefined, "aria-label": g.name, title: `${g.name} · ${g.wr} · ages ${g.ages}`,
       style: { minWidth: 50, height: 50, padding: "0 8px", borderRadius: 10, border: curG === g.id ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: g.color, color: g.tone, fontFamily: "inherit", fontSize: 18, fontWeight: 800, cursor: "pointer" } }, maShort(g)))),
     React.createElement("div", { ref: ref, style: { position: "relative" } },
-      React.createElement("button", { onClick: () => setOpen(!open), "data-nav": "school", "aria-haspopup": "menu", "aria-expanded": open, className: "ma-tb" + cur(!!pageOn), title: "More pages: Fluency Up!, Power Up!, Standards, How we teach, PD guides", style: TB },
+      React.createElement("button", { onClick: () => setOpen(!open), "data-nav": "school", "aria-haspopup": "menu", "aria-expanded": open, className: "ma-tb" + cur(!!pageOn), title: "More pages: Fluency Up!, Power Up!, Standards, How we teach, PD guides", style: pageOn ? TBP : TB },
         pageOn ? React.createElement(MaIc, { n: pageOn[2] }) : null, pageOn ? pageOn[1] : "More", React.createElement(MaIc, { n: "down", s: 18 })),
       open && React.createElement("div", { role: "menu", "aria-label": "Whole school", style: { position: "absolute", top: "calc(100% + 6px)", left: 0, zIndex: 950, minWidth: 260, background: "var(--paper)", border: "1px solid var(--line)", borderRadius: 14, boxShadow: "0 14px 40px rgba(20,16,12,.22)", padding: 6 } },
         MA_PAGES.map(([p, label, icon]) => React.createElement("button", { key: p, role: "menuitem", "data-page": p, onClick: () => { setOpen(false); onGo({ p }); },
