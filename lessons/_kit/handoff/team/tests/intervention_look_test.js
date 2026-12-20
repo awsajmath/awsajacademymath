@@ -129,8 +129,9 @@ async function linkOk(href) {
     // no Parts button (Tim 16 Dec: the pathway rows are the grade level rows)
     ok(!(await p.evaluate(() => document.querySelectorAll('.pw-body [data-parts]').length)), `${L}: no Parts button on the rows`);
     // the Checklist chip of each grade, and More assessments
-    const ck = await p.evaluate(() => { const strand = !!document.querySelector('[data-before] a.as-b');
-      return [...document.querySelectorAll('.pw-rung')].map(r => [!!r.querySelector('.pwl-card .k .as-ck'), strand || !!r.querySelector('.pwl-card .as-strip a.as-b, .ll-ue a.as-b')]); });
+    // wave 2 (20 Dec): the papers are the shared three-part button (a.ab3-p) in place of the old a.as-b buttons
+    const ck = await p.evaluate(() => { const strand = !!document.querySelector('[data-before] a.as-b, [data-before] a.ab3-p');
+      return [...document.querySelectorAll('.pw-rung')].map(r => [!!r.querySelector('.pwl-card .k .as-ck'), strand || !!r.querySelector('.pwl-card .as-strip a.as-b, .ll-ue a.as-b, .pwl-card .as-strip a.ab3-p, .ll-ue a.ab3-p')]); });
     ok(ck.every(([has, any]) => has === any) && ck.some(([h]) => h), `${L}: a Checklist chip on every grade card that has an assessment (${ck.filter(x => x[0]).length} of ${ck.length})`);
     await p.click('.pwl-card .k .as-ck'); await p.waitForTimeout(100);
     ok(await p.evaluate(() => !!document.querySelector('.as-pop')), `${L}: the Checklist opens`);
@@ -167,6 +168,7 @@ async function linkOk(href) {
     await p.click('#maStrands [data-strand=geometry]'); await p.waitForSelector('#maStrand .pw-rung [data-mr-btn]', { state: 'attached', timeout: 20000 });
     const h = await p.evaluate(() => ({ before: !!document.querySelector('#maStrand [data-before]'), cards: document.querySelectorAll('#maStrand .pwl-card').length, rows: document.querySelectorAll('#maStrand .pw-body .ll-ls').length, clips: document.querySelectorAll('#maStrand [data-mr-btn]').length }));
     ok(h.before && h.cards >= 4 && h.rows > 10 && h.clips > 0, `${L}: the strand's ladder in the grade level look ${JSON.stringify(h)}`);
+    await p.click('#maStrand [data-pw-step=G1]');   // wave 2 (20 Dec): step 2 picks the grade whose screen shows
     await p.click('#maStrand .pw-rung[data-grade=G1] .pw-rh');
     await p.click('#maStrand .pw-rung[data-grade=G1] [data-mr-btn]'); await p.waitForTimeout(100);
     ok(await p.evaluate(() => !!document.querySelector('#maStrand .ll-mrp [data-clip-sec]')), `${L}: More resources opens its panel under the row`);
