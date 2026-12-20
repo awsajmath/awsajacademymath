@@ -13,7 +13,13 @@ def num(x):
     return F(x)
 
 
+SUP = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹', '0123456789')
+
+
 def ev(e):
+    e = re.sub(r'(\d+)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)', lambda m: str(int(m.group(1)) ** int(m.group(2).translate(SUP))), e)   # 10³ (5.NBT.A.2)
+    e = re.sub(r'(\d+) (\d+)/(\d+)', r'(\1+\2/\3)', e)         # a mixed number: 2 1/3
+    e = re.sub(r'(\d+)/(\d+)', r'(\1/\2)', e)                    # a fraction is one number: 3 ÷ 1/4 = 3 ÷ (1/4)
     e = e.replace('×', '*').replace('÷', '/').replace('−', '-').replace(',', '')
     if not re.fullmatch(r'[\d\s+\-*/().]+', e): raise ValueError(e)
     toks = re.findall(r'\d+\.\d+|\d+|[-+*/()]', e)
@@ -27,7 +33,11 @@ def check(f):
     if f.get('p'): return f['p'].count('<circle') == int(a)
     m = re.fullmatch(r'(\d+) rows of (\d+) squares = □ squares', t)      # area facts (topic strip, 3.MD.C.7)
     if m: return int(m.group(1)) * int(m.group(2)) == num(a)
-    t = re.sub(r' (g|kg|mL|L)\b', '', t)                                  # grams and milliliters (3.MD.A.2): the same unit all through
+    m = re.fullmatch(r'Rectangle (\d+) (cm|m) by (\d+) \2: (area|perimeter) = □ \2²?', t)   # 4.MD.A.3
+    if m: x, y = int(m.group(1)), int(m.group(3)); return (x * y if m.group(4) == 'area' else 2 * (x + y)) == num(a)
+    m = re.fullmatch(r'Box (\d+) cm by (\d+) cm by (\d+) cm: volume = □ cm³', t)                # 5.MD.C.5
+    if m: return int(m.group(1)) * int(m.group(2)) * int(m.group(3)) == num(a)
+    t = re.sub(r' (g|kg|mL|L|cm|m)\b', '', t).replace('°', '')            # one unit all through: grams, mL (3.MD.A.2), cm, m (2.MD.B.5), degrees (4.MD.C.7)
     s = t.replace('□', a)
     m = re.fullmatch(r'Double ([\d,.]+)', t)
     if m: return 2 * num(m.group(1)) == num(a)
@@ -37,9 +47,9 @@ def check(f):
     if m: return num(m.group(1)) / 2 == num(a)
     m = re.fullmatch(r'([\d,]+) (more|less) than ([\d,]+)', t)
     if m: return num(m.group(3)) + (1 if m.group(2) == 'more' else -1) * num(m.group(1)) == num(a)
-    m = re.fullmatch(r'Round ([\d,.]+) to the nearest ([\d,]+|whole number|ten|hundred|thousand)', t)
+    m = re.fullmatch(r'Round ([\d,.]+) to the nearest ([\d,]+|whole number|tenth|hundredth|ten|hundred|thousand)', t)
     if m:
-        n = num(m.group(1)); u = {'whole number': 1, 'ten': 10, 'hundred': 100, 'thousand': 1000}.get(m.group(2)) or num(m.group(2))
+        n = num(m.group(1)); u = {'whole number': 1, 'ten': 10, 'hundred': 100, 'thousand': 1000, 'tenth': F(1, 10), 'hundredth': F(1, 100)}.get(m.group(2)) or num(m.group(2))
         q = n / u; r = int(q) + (1 if q - int(q) >= F(1, 2) else 0)
         return r * u == num(a)
     if re.fullmatch(r'[\d,.]+(, [\d,.]+){2,}', s):          # a counting sequence: same step all the way
@@ -78,7 +88,17 @@ for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
             if not mt or max(v) > 100 or (mt.group(2) == '×' and any(int(x) > 10 for x in (mt.group(1), mt.group(3)) if x != '□')) \
                     or (mt.group(2) == '÷' and (int(f['a']) > 10 or (mt.group(3) != '□' and int(mt.group(3)) > 10))):
                 ccss_bad.append((g, f['s'], f['t'], f['a']))
-print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked;', len(ccss_bad), 'outside Common Core (G3 within 10 x 10)')
+        # Common Core ladders, other grades: no times tables before Grade 3 (G2: no x or / at all); no 11s or 12s tables (G4, G5)
+        if ccss and g in ('PK', 'K', 'G1', 'G2') and re.search(r'[×÷]', f['t']):
+            ccss_bad.append((g, f['s'], f['t'], f['a']))
+        if ccss and g in ('G4', 'G5'):
+            mt = re.fullmatch(r'([\d,]+|□) ([×÷]) ([\d,]+|□)( = [\d,]+)?', f['t'])
+            if mt and f['a'].replace(',', '').isdigit():
+                x, y = [int(f['a'].replace(',', '')) if v == '□' else int(v.replace(',', '')) for v in (mt.group(1), mt.group(3))]
+                tb = (11, 12)
+                if mt.group(2) == '×' and ((x in tb and y <= 12) or (y in tb and x <= 12)): ccss_bad.append((g, f['s'], f['t'], f['a']))
+                if mt.group(2) == '÷' and y <= 12 and (y in tb or (x % y == 0 and x // y in tb)): ccss_bad.append((g, f['s'], f['t'], f['a']))
+print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked;', len(ccss_bad), 'outside Common Core (G3 within 10 x 10; G2 no x or /; G4, G5 no 11s or 12s)')
 for x in bad: print('WRONG', x)
 for x in unk[:40]: print('NOT CHECKED', x)
 for x in ccss_bad[:40]: print('NOT CCSS', x)

@@ -1,4 +1,4 @@
-// Number Fluency, Grade 3 ladder in Common Core order (Tim 20 Dec, option B: core facts first + topic of the week strip).
+// Number Fluency, Grades 2 to 5 ladders in Common Core order (Grade 3 first, then 2, 4 and 5) (Tim 20 Dec, option B: core facts first + topic of the week strip).
 // Data: 18 levels named after their new skill, x and / within 10 x 10, a topic for every school week, lessons at their
 // calendar level. Board round: a G3 lesson shows its level and the topic of the week strip; "Use the topic facts" makes
 // the topic the pick and "Back to the ladder" returns. Print: the topic strip sits in the sheet's foot without making it taller.
@@ -23,11 +23,38 @@ ok(wk.size === 38, 'a topic for each of the 38 weeks (' + wk.size + ')');
 ok((D.topics || []).every(t => t.skills.every(id => D.skills.some(s => s.id === id))), 'every topic skill exists');
 ok(D.lessons['g3-round-to-the-nearest-10'] === 1 && D.lessons['g3-multiply-by-10'] === 2 && D.lessons['g3-what-is-area'] === 10, 'lessons at their calendar level');
 
+// Grades 2, 4 and 5 (nfb, 20 Dec): same rules. G2 has no x or / at all (times tables start in Grade 3); G4 and G5 no 11s or 12s.
+const OTHER = {
+  G2: { names: [[0, 'Doubles and near doubles (7 + 7, 7 + 8)'], [1, '10 or 100 more or less'], [7, 'Bonds to 100 (35 + 65)']], lessons: { 'g2-find-1-10-or-100-more-or-less': 2, 'g2-add-and-subtract-100s': 3, 'g2-complements-to-100': 4, 'g2-tell-the-time-to-5-minutes': 10 } },
+  G4: { names: [[0, '1,000, 10,000 and 100,000 more or less'], [3, 'Divide by 10, 100 and 1,000'], [16, 'Factor pairs to 100 (4 × □ = 64)']], lessons: { 'g4-powers-of-10': 1, 'g4-multiply-by-10-100-and-1000': 3, 'g4-factors': 17, 'g4-decimals-up-to-2-decimal-places': 10 } },
+  G5: { names: [[0, 'Powers of 10 (10³ = 1,000)'], [5, 'Add and subtract fractions: unlike denominators (1/2 + 1/4)'], [8, 'Fractions as division (3 ÷ 4 = 3/4)']], lessons: { 'g5-powers-of-10': 1, 'g5-multiply-by-10-100-and-1000': 3, 'g5-fractions-as-division': 8, 'g5-round-any-integer': 15 } },
+};
+for (const [g, X] of Object.entries(OTHER)) {
+  const E = JSON.parse(fs.readFileSync(path.join(ROOT, `lessons/player/fluency/${g}.json`), 'utf8'));
+  const facts = E.levels.flatMap(L => L.facts);
+  ok(E.levels.length === 18 && E.levels.every(L => L.facts.length >= 38), g + ': 18 levels of about 40 facts');
+  ok(X.names.every(([i, n]) => E.levels[i].name === n), g + ': levels are named after their new skill (' + X.names.map(([i]) => E.levels[i].name).join(' / ') + ')');
+  ok(new Set(E.levels.map(L => L.name)).size === 18, g + ': 18 different level names');
+  if (g === 'G2') ok(!facts.some(f => /[×÷]/.test(f.t)), 'G2: no x or / facts (times tables start in Grade 3)');
+  else {   // a times-table fact with 11 or 12 (12 × 4, 44 ÷ 11, 132 ÷ 12 = 11); 12 ÷ 3 and 13 × 4 are fine
+    const t12 = f => { const m = /^([\d,]+|□) ([×÷]) ([\d,]+|□)(?: = [\d,]+)?$/.exec(f.t); if (!m || !/^[\d,]+$/.test(f.a)) return false;
+      const [x, y] = [m[1], m[3]].map(v => +(v === '□' ? f.a : v).replace(/,/g, '')), T = v => v === 11 || v === 12;
+      return m[2] === '×' ? (T(x) && y <= 12) || (T(y) && x <= 12) : y <= 12 && (T(y) || (x % y === 0 && T(x / y))); };
+    ok(!facts.some(t12), g + ': no 11s or 12s: ' + facts.filter(t12).slice(0, 3).map(f => f.t).join(', '));
+  }
+  const w = new Set(); (E.topics || []).forEach(t => { for (let i = t.weeks[0]; i <= t.weeks[1]; i++) w.add(i); });
+  ok(w.size === 38, g + ': a topic for each of the 38 weeks (' + w.size + ')');
+  ok((E.topics || []).every(t => t.skills.every(id => E.skills.some(s => s.id === id))), g + ': every topic skill exists');
+  ok(Object.entries(X.lessons).every(([s, l]) => E.lessons[s] === l), g + ': lessons at their calendar level (' + Object.keys(X.lessons).map(s => E.lessons[s]).join(', ') + ')');
+  ok(E.skills.filter(s => s.levels.length).every(s => s.ccss), g + ': every ladder skill has its Common Core code');
+}
+
 (async () => {
   const b = await chromium.launch(), errs = [];
   const page = async () => { const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage(); p.on('pageerror', e => errs.push(e.message)); return p; };
   const S = (p, fn) => p.evaluate(f => new Function('r', f)(document.querySelector('#nfRoot').shadowRoot), fn);
-  for (const [slug, lv, topic] of [['g3-round-to-the-nearest-10', 1, 'Round to 10 and 100'], ['g3-6-times-table-and-division-facts', 5, 'Add and subtract within 1,000']]) {
+  for (const [slug, lv, topic] of [['g3-round-to-the-nearest-10', 1, 'Round to 10 and 100'], ['g3-6-times-table-and-division-facts', 5, 'Add and subtract within 1,000'],
+      ['g2-add-and-subtract-100s', 3, 'Add and subtract within 1,000'], ['g4-multiply-by-10-100-and-1000', 3, 'bonds to 1,000'], ['g5-fractions-as-division', 8, 'Divide with unit fractions']]) {
     const p = await page();
     await p.goto(`${B}/lessons/${slug}/?layout=aplus&bar=simple&nf=1`, { waitUntil: 'networkidle' });
     await p.waitForFunction(() => { const r = document.querySelector('#nfRoot'); return r && r.shadowRoot && r.shadowRoot.querySelector('.nftopic'); }, null, { timeout: 15000 }).catch(() => {});
