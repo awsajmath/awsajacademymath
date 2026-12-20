@@ -60,10 +60,10 @@ async function setup(b) {
   await noErr(p, 'setup'); await sideways(p, 'setup');
   // the lesson list: the pacing tabs (Tim, 4 Dec: the old look), on the class's pacing; a tab changes My class too
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(600);
-  const tabs = await p.evaluate(() => { const e = document.querySelector('#maLessonList [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
+  const tabs = await p.evaluate(() => { const e = document.querySelector('#maUnits [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
   ok(tabs && tabs.pace === 'Priority' && tabs.n === 3, 'lesson list: the 3 pacing tabs, on the class pacing ' + JSON.stringify(tabs));
-  await p.click('#maLessonList [data-pace-btn=Essential]'); await p.waitForTimeout(300);
-  ok(await p.evaluate(() => document.querySelector('#maLessonList [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
+  await p.click('#maUnits [data-pace-btn=Essential]'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.querySelector('#maUnits [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
   c = await store(p); ok(c && c.pace === 'Essential', 'and saves it in My class');
   await noErr(p, 'lesson list');
   await ctx.close();

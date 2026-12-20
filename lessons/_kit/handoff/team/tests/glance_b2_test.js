@@ -119,7 +119,7 @@ async function domain(b, g, di, fill, fake) {
   await p.click(`#maTiles [data-tile=${g}]`); await p.waitForSelector('#maUnits [data-unit]');
   const blk = (await p.evaluate(() => [...document.querySelectorAll('#maUnits [data-unit]')].map(e => e.dataset.unit)))[di];
   await p.click(`#maUnits [data-unit="${blk}"]`); await p.waitForSelector('#maLessonList [data-glance]', { timeout: 20000 });
-  await p.click('#maLessonList [data-pace-btn="Standard"]'); await p.waitForTimeout(200);
+  await p.click('#maUnits [data-pace-btn="Standard"]'); await p.waitForTimeout(200);
   const L = `${g} D${blk}${fake ? '' : ', no store'}`, sel = '#maLessonList [data-glance]';
   const tap = async s => { if (await p.$('.gl-pop')) { await p.keyboard.press('Escape'); await p.waitForTimeout(60); } await p.evaluate(s => document.querySelector(s).scrollIntoView({ block: 'center' }), s); await p.click(s); await p.waitForTimeout(150); };
   const R = await p.evaluate(BARS, sel), P = await p.evaluate(PANEL, sel);
