@@ -409,6 +409,13 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
+  // PK4 and K (Tim 20 Dec): Say it, around the class is the default board round (once per device, the teacher can change it);
+  // the Chain round is hidden. Settings only, nothing about students.
+  function kidRounds() {
+    if (!(GID === 'PK' || GID === 'K')) return;
+    if (SET.round === 'chain') SET.round = 'one';
+    if (!SET.kSay) { SET.kSay = 1; if (SET.who !== 'one') { SET.who = 'class'; SET.round = 'one'; SET.answer = 'say'; } save(); }
+  }
 
   /* ---------------------------------------------------------------- data */
   const cache = {};
@@ -605,7 +612,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   }
   function render() {
     if (!root || root.classList.contains('full')) return;
-    savePicks();
+    savePicks(); kidRounds();
     let h = nav();
     if (tab === 'door' && window.AwsajNFDoors) h += window.AwsajNFDoors.html(doorCtx()); else if (tab === 'mix' || tab === 'door') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'run') h += runView(); else if (tab === 'mark') h += markView();
     root.innerHTML = h;
@@ -701,7 +708,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)">${I('timer')}<span class="h1">${who === 'one' ? 'One student' : 'Class round'}</span>${chips()}<span class="sp"></span><span class="sub">Saved on this device</span></div>
       <div style="display:flex;gap:40px;margin-top:6px;flex-wrap:wrap">
       <div style="flex:1;min-width:380px"><div class="lab">Who plays</div>${seg('who', [['class', 'Whole class'], ['one', 'One student']])}
-       ${who === 'class' ? `<div class="lab">Round</div>${seg('round', [['one', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain']])}` : ''}
+       ${who === 'class' ? `<div class="lab">Round</div>${seg('round', [['one', 'One at a time'], ['four', 'Four boxes']].concat(GID === 'PK' || GID === 'K' ? [] : [['chain', 'Chain']]))}${GID === 'PK' || GID === 'K' ? '<div class="sub" style="margin-top:4px">Not for PK4/K: Chain.</div>' : ''}` : ''}
        <div class="lab">${rd === 'chain' ? 'Time for each step' : 'Time for each problem'}</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
        ${rd === 'four' ? `<div class="sub" style="margin-top:8px">A set of 4 gets 4 times this: ${SET.sec === 'tap' ? 'no timer' : SET.sec * 4 + ' seconds'}. Two sets, as on the four-box answer sheet.</div>` : rd === 'chain' ? `<div class="lab">Steps in a chain</div>${seg('csteps', [[5, '5'], [8, '8'], [10, '10']])}<div class="sub" style="margin-top:8px">Three chains, as on the chain answer sheet.</div>` : `<div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}`}
        ${who === 'class' && rd === 'one' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
@@ -848,7 +855,10 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     say: () => `<span class="rdpic rdstu">${I('chat')}</span>`,
   };
   function rdDrill() {
+    kidRounds();
     const d = drillOf(), T = (v, b, s, rec) => rdTile(d === v, 'rddrill', v, PIC[v]() + `<b>${b}</b><small>${s}</small>`, rec);
+    if (GID === 'PK' || GID === 'K') return rdQ(2, 'Which drill?', 'How the class answers. For PK4 and K, saying the answer out loud is generally best.') + `<div class="rdtiles t4">${T('say', 'Say it, around the class', 'One seat answers each problem', 1)}${T('paper', 'One at a time', 'Whole class · recording paper')}${T('four', 'Four boxes', '4 problems at once · 2 sets')}${T('one', 'One student', 'You tap Right or Wrong')}</div>
+      <div class="rdmore"><span class="rdnotfor">Not for PK4/K: Chain.</span> <button class="rdlnk" data-tab="set">${I('timer')} All settings</button></div>`;
     return rdQ(2, 'Which drill?', 'How the class answers.') + `<div class="rdtiles t4">${T('paper', 'One at a time', 'Whole class · recording paper', 1)}${T('four', 'Four boxes', '4 problems at once · 2 sets')}${T('chain', 'Chain', '3 chains · one step at a time')}${T('one', 'One student', 'You tap Right or Wrong')}</div>
       <div class="rdmore"><button class="rdlnk" data-act="rdmore">${I(RD.more ? 'minus' : 'plus')} More options</button><span>Say it, around the class · Sounds · Strategy card · Class echo</span></div>
       ${RD.more ? `<div class="rdtiles t4" style="margin-top:10px">${T('say', 'Say it, around the class', 'One seat answers each problem')}<button class="rdtile" data-tab="set">${I('timer')}<b>All settings</b><small>Sounds, 3 beeps, strategy card, class echo</small></button></div>` : ''}`;
@@ -931,7 +941,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return `<div class="body"><div class="card" style="flex:1;overflow:auto">${psubTabs()}<div style="display:flex;align-items:center;gap:12px">${I('printer')}<span class="h1">Recording paper</span></div>
       <div class="sub" style="margin-top:6px">For the whole class round. Each number has an answer box and a circle to tick or cross. Every round has its own Date, Skill and Score. The sheet works with any skill, so print a stack once.</div>
       <div class="recs">${cards}</div>
-      ${window.AwsajNFTemplates ? `<div class="lab" style="margin-top:14px">More answer sheets</div><div class="recs">${window.AwsajNFTemplates.list.map(t => `<button class="rec" data-act="ptmpl" data-v="${t.id}"><b>${esc(t.name)}</b><small>${esc(t.what)}</small></button>`).join('')}</div>` : ''}
+      ${window.AwsajNFTemplates ? `<div class="lab" style="margin-top:14px">More answer sheets</div><div class="recs">${window.AwsajNFTemplates.list.filter(t => fitG(t.id)).map(t => `<button class="rec" data-act="ptmpl" data-v="${t.id}"><b>${esc(t.name)}</b><small>${esc(t.what)}</small></button>`).join('')}</div>` : ''}
       <div style="display:flex;gap:10px;margin-top:16px"><button class="go" style="width:auto;flex:1" data-act="printrec"><span>${I('printer')} Print the recording paper</span><small>${(RECS.find(x => x[0] === SET.rec) || RECS[0]).slice(1).join(' answers × ')} rounds · A4 · opens a new tab</small></button></div>
       </div>${side()}</div>`;
   }
@@ -945,9 +955,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   }
   const PNAME = p => { if (p.k === 'L') return 'Level ' + p.id; const D = cache[p.g] && cache[p.g].v, sk = D && skillOf(D, p.id); return sk ? sk.name : String(p.id); };
   const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
-  const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
+  const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length);
   const pKeys = () => ['each', 'end', 'none'].includes(SET.pkeys) ? SET.pkeys : 'each';
-  const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  // PK4 and K classes (Tim 20 Dec): short sheets with big boxes and no timer; the page types that do not suit them are hidden
+  const SMALLG = () => GID === 'PK' || GID === 'K';
+  const fitG = id => !window.AwsajNFPrint || !window.AwsajNFPrint.fitFor || window.AwsajNFPrint.fitFor(id, GID).ok;
+  const pOpt = () => ({ small: SMALLG(), count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
   // the sheet code holds the whole sheet; a page each gives every pick its own code
   const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
@@ -973,7 +986,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function qmixDlg() {
     if (!QM) return '';
     const D = cache[QM.g] && cache[QM.g].v; if (!D) { loadV(QM.g).then(render); return ''; }
-    const L = D.levels || [], lv = levelOf(D, QM.lv) || L[0], sk = (lv ? lv.skills : []).slice(0, 4).map(id => skillOf(D, id)).filter(Boolean);
+    const L = D.levels || [], lv = levelOf(D, QM.lv) || L[0], sk = qmSkills(D, lv).map(id => skillOf(D, id)).filter(Boolean);
     if (QM.kind === 'sections' && sk.length < 2) QM.kind = 'across';
     const gB = GRADES.map(g => `<button class="${QM.g === g ? 'on' : ''}" data-act="qmg" data-v="${g}">${GNAME(g)}</button>`).join('');
     const lB = L.map(x => `<button class="${lv && lv.l === x.l ? 'on' : ''}" data-act="qml" data-v="${x.l}">${x.l}</button>`).join('');
@@ -982,18 +995,24 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return `<div class="svov"><div class="svdlg qmdlg" role="dialog" aria-label="Quick mix"><div class="qml"><h3>${I('zap')} Quick mix by level</h3><div class="sub">Pick a ladder and a level. The sheet mixes that level's skills, with review built in. Students see the level, never a grade.</div>
       <div class="lab" style="margin-top:12px">Ladder</div><div class="seg qg">${gB}</div>
       <div class="lab">Level${QM.here && QM.g === GID ? ' <small style="font-weight:400">· this lesson is Level ' + QM.here + '</small>' : ''}</div><div class="seg qlv">${lB}</div>
-      <div class="sub" style="margin-top:8px"><b style="color:#1C2733">Level ${lv ? lv.l : ''}:</b> ${esc(sk.map(x => x.name).join(', '))}${lv && lv.skills.length > 4 ? ', and review' : ''}</div>
+      <div class="sub" style="margin-top:8px"><b style="color:#1C2733">Level ${lv ? lv.l : ''}:</b> ${sk.length ? '<b style="color:#1C2733">New:</b> ' + esc(sk[0].name) + (sk.length > 1 ? '. Review: ' + esc(sk.slice(1).map(x => x.name).join(', ')) : '') : ''}${lv && lv.skills.length > 4 ? ', and more review' : ''}</div>
       <div class="qmb">${kB('across', 'Mixed practice', 'All of Level ' + (lv ? lv.l : '') + ', shuffled on one page')}${kB('sections', 'Sections', 'A band for each of its ' + sk.length + ' main skills, each with its own score', sk.length < 2)}</div>
       <div class="svrow"><button class="b" data-act="qmx">Cancel</button><button class="b pri" data-act="qmgo">Use this sheet</button></div></div>
       <div class="qmr"><div class="lab">Preview <small style="font-weight:400">· page 1</small></div><div class="qmpv"><iframe class="qmf" title="Preview of the sheet" tabindex="-1"></iframe></div></div></div></div>`;
   }
   // the sheet the teacher will get, always in view while they pick (Tim 19 Dec)
-  const qmPicks = (D, lv, kind) => kind === 'sections' ? lv.skills.slice(0, 4).map(id => ({ g: QM.g, k: 'S', id })) : [{ g: QM.g, k: 'L', id: lv.l }];
+  // Sections = the level's NEW skill first, then 3 review skills (Tim 20 Dec: before, the first 4 skills often left the new one out)
+  function qmSkills(D, lv) {
+    if (!lv) return [];
+    const prev = (D.levels || []).find(x => x.l === lv.l - 1), fresh = lv.skills.filter(id => !prev || !prev.skills.includes(id));
+    return fresh.slice(0, 1).concat(lv.skills.filter(id => id !== fresh[0])).slice(0, 4);
+  }
+  const qmPicks = (D, lv, kind) => kind === 'sections' ? qmSkills(D, lv).map(id => ({ g: QM.g, k: 'S', id })) : [{ g: QM.g, k: 'L', id: lv.l }];
   function qmPreview() {
     const fr = root.querySelector('.qmf'); if (!fr || !QM) return;
     NPload(() => {
       const D = cache[QM.g] && cache[QM.g].v, lv = D && (levelOf(D, QM.lv) || D.levels[0]); if (!lv || !window.AwsajNFPrint) return;
-      const P = qmPicks(D, lv, QM.kind).map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length); if (!P.length) return;
+      const P = qmPicks(D, lv, QM.kind).map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length); if (!P.length) return;
       const o = Object.assign(pOpt(), { sets: 1, keys: 'none', key: false, week: false, qrUrl: null });
       const H = window.AwsajNFPrint.doc(QM.kind, P, o).html, css = (/<style>([\s\S]*?)<\/style>/.exec(H) || [])[1] || '';
       const sheet = '<section class="sheet' + (H.split('<section class="sheet')[1] || '').replace(/<\/body>[\s\S]*$/, '');
@@ -1105,22 +1124,23 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (need.length) { Promise.all(need.map(p => loadV(p.g))).then(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
     if (SET.pqr) qrLoad();
     const opt = pOpt();
-    const tiles = NP.TYPES.map(t => { const pl = NP.plan(t.id, PP(t.id), opt), on = SET.ptype === t.id;
+    const TY = NP.TYPES.filter(t => fitG(t.id)), hid = NP.TYPES.filter(t => !fitG(t.id));
+    const tiles = TY.map(t => { const pl = NP.plan(t.id, PP(t.id), opt), on = SET.ptype === t.id;
       return `<button class="ptile${on && !SET.pnod ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id] || t.sketch || ''}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('')
-      + `<button class="ptile nod${SET.pnod ? ' on' : ''}" data-act="pnod"><span class="sk nod"><u>12</u><i></i><i></i><i></i><i></i></span><span style="min-width:0"><b>Number of the Day</b><small>One number, many jobs: trace it, build it, round it, compare it. A new number every print, Levels 1 to 7.</small></span></button>`;
-    let pl = NP.plan(SET.ptype, PP(SET.ptype), opt);
-    if (!pl.ok) { const first = NP.TYPES.find(t => NP.plan(t.id, PP(t.id), opt).ok); if (first) { SET.ptype = first.id; pl = NP.plan(first.id, PP(first.id), opt); } }
+      + `<button class="ptile nod${SET.pnod ? ' on' : ''}" data-act="pnod"><span class="sk nod"><u>12</u><i></i><i></i><i></i><i></i></span><span style="min-width:0"><b>Number of the Day</b><small>One number, many jobs: trace it, build it, round it, compare it. A new number every print, NOD Levels 1 to 7.</small></span></button>`;
+    let pl = fitG(SET.ptype) ? NP.plan(SET.ptype, PP(SET.ptype), opt) : { ok: false };
+    if (!pl.ok) { const first = TY.find(t => NP.plan(t.id, PP(t.id), opt).ok); if (first) { SET.ptype = first.id; pl = NP.plan(first.id, PP(first.id), opt); } }
     const D = pl.ok ? NP.doc(SET.ptype, PP(SET.ptype), opt) : null;
     const fixed = SET.ptype === 'div3' || SET.ptype === 'pics';
     const asked = SET.pcount === 'fit' ? 0 : +SET.pcount, short = D && asked && D.n < asked;
     const note = !D ? '' : SET.ptype === 'sections' && SET.psec === 'strat' && PP('sections')[0].hint == null ? 'These skills use only one strategy, so the sections are by skill.' : short ? `${asked} problems do not fit on one page with these facts. This page holds ${D.n}.` : (pl.note || '');
     return `<div class="body"><div class="card" style="flex:1.35;overflow:auto;display:flex;flex-direction:column">${psubTabs()}
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">${SET.pnod ? '<span class="sub" style="color:#1C2733">Number of the Day does not use the skills: it makes its own number.</span>' : chips() + `<span class="sp"></span><button class="b sm" data-act="qmix">${I('zap')} Quick mix</button><button class="b sm" data-tab="pick">${I('list')} Change the skills</button>`}</div>
-      <div class="lab">Page <small style="font-weight:400">· each sheet has its answer key · students see the level, never a grade</small></div><div class="ptiles">${tiles}</div></div>
+      <div class="lab">Page <small style="font-weight:400">· each sheet has its answer key · students see the level, never a grade</small></div><div class="ptiles">${tiles}</div>${hid.length ? `<div class="sub pnotfor" style="margin-top:8px"><b style="color:#1C2733">${esc(NP.fitFor(hid[0].id, GID).why)}:</b> ${esc(hid.map(t => t.name).join(', '))}. ${SMALLG() ? 'Sheets for PK4 and K are short (up to 12) with big boxes and no timer.' : 'They are for the written method in Grade 3 and up.'}</div>` : ''}</div>
       ${SET.pnod ? nodSide() : `<div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column;min-width:360px">
        ${SET.ptype === 'sections' ? `<div class="lab">Sections by</div>${seg('psec', [['skill', 'Skill'], ['strat', 'Strategy']])}` : ''}
-       <div class="lab">Problems${fixed ? ' <small style="font-weight:400">· this page always has ' + (D ? D.n : '') + '</small>' : ''}</div>${fixed ? '' : seg('pcount', [[20, '20'], [30, '30'], [40, '40'], ['fit', 'Fill the page']])}
-       <div class="lab">Timer</div>${seg('ptimer', [[0, 'None'], [30, '30 s'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min']])}
+       ${SMALLG() ? `<div class="lab">Problems</div><div class="sub">PK4 and K: up to 12 facts, big boxes, no timer. Not for PK4/K: 20, 30, 40 and Fill the page, and the timer.</div>` : `<div class="lab">Problems${fixed ? ' <small style="font-weight:400">· this page always has ' + (D ? D.n : '') + '</small>' : ''}</div>${fixed ? '' : seg('pcount', [[20, '20'], [30, '30'], [40, '40'], ['fit', 'Fill the page']])}
+       <div class="lab">Timer</div>${seg('ptimer', [[0, 'None'], [30, '30 s'], [60, '1 min'], [120, '2 min'], [180, '3 min'], [300, '5 min']])}`}
        ${setsKeys(D)}
        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">${esc(D ? codeNow(SET.ptype) : 'NF-' + pcode)}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><button class="b sm" data-act="markopen" ${D ? '' : 'disabled'}>${I('check')} Mark with the class</button><button class="b sm" data-act="popts">${I('star')} Paper options${optN() ? ' · ' + optN() + ' on' : ''}</button><input class="pcode" inputmode="numeric" maxlength="4" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
        ${note ? `<div class="sub" style="margin-top:8px;color:#7A4A00">${esc(note)}</div>` : ''}<span class="sp"></span>
@@ -1141,14 +1161,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const lvBtns = ND.LEVELS.map(x => `<button class="${x.l === lv ? 'on' : ''}" data-act="nodlv" data-v="${x.l}" style="min-width:0;padding:0 4px">${x.l}</button>`).join('');
     const full = !nodHalf();
     return `<div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column;min-width:360px">
-       <div class="lab">Level <small style="font-weight:400">· ${esc(L.name)} · numbers ${esc(L.range)}${here ? (HOME ? ' · your grade' : ' · this lesson') : ''}</small></div><div class="seg">${lvBtns}</div>
+       <div class="lab">NOD Level <small style="font-weight:400">· printed as "NOD Level ${lv}" · ${esc(L.name)} · numbers ${esc(L.range)}${here ? (HOME ? ' · your grade' : ' · this lesson') : ''}</small></div><div class="seg">${lvBtns}</div>
        <div class="lab">Page</div><div class="seg"><button class="${full ? 'on' : ''}" data-set="nodHalf" data-v="0">Full page</button><button class="${full ? '' : 'on'}" data-set="nodHalf" data-v="1" ${lv > 4 ? 'disabled style="opacity:.45"' : ''}>Half page</button></div>
        ${lv > 4 ? '<div class="sub" style="margin-top:6px">Levels 5 to 7 print a full page.</div>' : '<div class="sub" style="margin-top:6px">Half page: two copies on one A4, with a cut line.</div>'}
        <div style="margin-top:6px">${sw('pkey', 'Answer key', 'The answers in red, after the sheet.')}</div>
        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><span class="sub" style="color:#1C2733"><b>Set code</b></span><span class="chip pcodechip" style="font:700 17px Lexend;background:#FFF4DC;border:1.5px solid #E8D2A8">ND-${pcode}</span><button class="b sm" data-act="pnew">${I('redo')} New problems</button><input class="pcode" inputmode="numeric" maxlength="7" placeholder="Type a code" aria-label="Print a set code again" style="width:118px;font:700 15px Lexend;padding:7px 8px;border:2px solid #c9d6ea;border-radius:10px"></div>
        <div class="sub" style="margin-top:8px">Today’s number: <b style="color:#1C2733;font-size:18px">${esc(typeof D.number === 'number' ? D.number.toLocaleString('en-US') : D.number)}</b></div>
        <span class="sp"></span>
-       <div style="display:flex;gap:10px;margin-top:12px;align-items:stretch"><button class="go" style="flex:1;margin:0" data-act="printnod"><span>${I('printer')} Print Number of the Day</span><small>Level ${lv} · ${full ? 'full page' : 'half page, two copies'} · ${D.pages} A4 ${D.pages > 1 ? 'pages' : 'page'} · same code, same number</small></button><button class="b psave" data-act="psave" data-nod="1">${I('save')} Save</button></div>
+       <div style="display:flex;gap:10px;margin-top:12px;align-items:stretch"><button class="go" style="flex:1;margin:0" data-act="printnod"><span>${I('printer')} Print Number of the Day</span><small>NOD Level ${lv} · ${full ? 'full page' : 'half page, two copies'} · ${D.pages} A4 ${D.pages > 1 ? 'pages' : 'page'} · same code, same number</small></button><button class="b psave" data-act="psave" data-nod="1">${I('save')} Save</button></div>
       </div>`;
   }
   function recMini(n, r) {
@@ -1380,7 +1400,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const NP = window.AwsajNFPrint, len = +SET.csteps || 8, all = picks.flatMap(pool), C = [];
       if (SET.round === 'four') G = { who: 'class', mode: 'four', sets: fourSets(), set: 0, draw: drawFour, fit: fitBoard };
       else {
-        for (let k = 0; k < 3 && NP && NP.chainFor; k++) { const p = picks[k % picks.length], c = (picks.length > 1 && NP.chainFor(pool(p), len, Math.random)) || NP.chainFor(all, len, Math.random); if (!c) break; C.push(c); }
+        const used = new Map();   // as on paper: no step more than twice in the three chains (Tim 20 Dec)
+        for (let k = 0; k < 3 && NP && NP.chainFor; k++) { const p = picks[k % picks.length], c = (picks.length > 1 && NP.chainFor(pool(p), len, Math.random, used)) || NP.chainFor(all, len, Math.random, used); if (!c) break; C.push(c); }
         G = { who: 'class', mode: 'chain', chains: C.length === 3 ? C : [], c: 0, draw: drawChain, fit: fitBoard };
       }
       G.hd = () => `<span class="chip pl" style="font-size:18px;padding:8px 14px">${G.mode === 'four' ? 'Set ' + (G.set + 1) + ' of 2' : 'Chain ' + (G.c + 1) + ' of 3 · ' + (G.rev ? 'review' : G.k ? 'step ' + G.k + ' of ' + len : 'start')}</span>`;
@@ -1461,9 +1482,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
     for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
-    const ext = opt.sets > 2 || opt.beat || opt.secret;   // 19 Dec: more sets and the paper options that change the page
+    const ext = opt.sets > 2 || opt.beat || opt.secret || opt.small;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
     if (type === 'sections' && (SET.psec === 'strat' || ext)) put(SET.psec === 'strat' ? 1 : 0, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
-    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); }   // a 1, the sets, Beat my score, Secret word (older codes end in zeros)
+    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
     while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
     let s = ''; for (let i = 0; i < bits.length; i += 5) s += B32[bits.slice(i, i + 5).reduce((v, b) => v * 2 + b, 0)];
     return 'NF-' + seed + '-' + s;
@@ -1478,12 +1499,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets2 = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
     for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0;
-    let sets = sets2, beat = 0, secret = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); }
+    let sets = sets2, beat = 0, secret = 0, small = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); }
     if (at > body.length || body.slice(at).some(x => x)) return null;
     at = body.length; const c = get(5);
     if (!type || count == null || timer == null || c !== ck(body, seed)) return null;
     const set = +(m[3] || 1);
-    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, code: 'NF-' + seed + '-' + m[2] };
+    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, small, code: 'NF-' + seed + '-' + m[2] };
   }
   // the code for what is set up now (same seed, same picks, same page): printed on the sheet
   const codeNow = (type, ps) => encCode(type || SET.ptype, (ps || picks).filter(p => pool(p).length), pOpt(), pcode);
@@ -1715,8 +1736,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const NPgo = () => Promise.all(c.ps.map(p => loadV(p.g))).then(() => {
       const ps = c.ps.map(p => { const D = cache[p.g].v; return p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((D.skills || [])[p.n] || {}).id }; });
       if (ps.some(p => p.k === 'S' && !p.id)) { MK.err = 'That code names a skill this site does not have.'; return; }
-      const P0 = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length), S = c.ss ? stratPicks(P0) : [], P = S.length > 1 ? S : P0;
-      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
+      const P0 = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length), S = c.ss ? stratPicks(P0) : [], P = S.length > 1 ? S : P0;
+      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, small: !!c.small, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
       const it = D && D.items[c.set - 1]; if (!it) { MK.err = 'That sheet could not be made again.'; return; }
       const tname = (window.AwsajNFPrint.TYPES.find(t => t.id === c.type) || {}).name || 'Sheet';
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));

@@ -54,7 +54,8 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     const n2 = await S(p, 'return r.querySelectorAll(".rdchip").length');
     ok(n2 === 2, g + ': the tray holds the skill and the level (' + n2 + ')');
     await click(p, '[data-act=rdnext]'); t = await txt(p);
-    ok(/Which drill\?/.test(t) && /One at a time/.test(t) && /Four boxes/.test(t) && /Chain/.test(t) && /One student/.test(t), g + ': step 2 Which drill');
+    const kid = g === 'PK' || g === 'K';   // Tim 20 Dec: PK4 and K have Say it first and no Chain round
+    ok(/Which drill\?/.test(t) && /One at a time/.test(t) && /Four boxes/.test(t) && (kid ? /Say it, around the class/.test(t) && /Not for PK4\/K: Chain/.test(t) && !(await S(p, 'return !!r.querySelector("[data-act=rddrill][data-v=chain]")')) : /Chain/.test(t)) && /One student/.test(t), g + ': step 2 Which drill');
     await click(p, '[data-act=rdnext]');
     ok(await S(p, 'return r.querySelectorAll(".rdsix .rdtile").length') === 6, g + ': step 3 has six time tiles');
     ok(/Also/.test(await txt(p)), g + ': 3 s under Also');
@@ -62,8 +63,8 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(/1 min 40 s/.test(await S(p, 'return r.querySelector(".rdclock").innerText')), g + ': the clock follows the time');
     await click(p, '[data-act=rdgo][data-s="2"]'); await click(p, '[data-act=rddrill][data-v=four]'); await click(p, '[data-act=rdgo][data-s="4"]');
     ok(/2 sets of 4/.test(await txt(p)), g + ': Four boxes: 2 sets of 4');
-    await click(p, '[data-act=rdgo][data-s="2"]'); await click(p, '[data-act=rddrill][data-v=chain]'); await click(p, '[data-act=rdgo][data-s="4"]');
-    ok(/3 chains of 8 steps/.test(await txt(p)), g + ': Chain: 3 chains of 5, 8 or 10');
+    if (!kid) { await click(p, '[data-act=rdgo][data-s="2"]'); await click(p, '[data-act=rddrill][data-v=chain]'); await click(p, '[data-act=rdgo][data-s="4"]');
+      ok(/3 chains of 8 steps/.test(await txt(p)), g + ': Chain: 3 chains of 5, 8 or 10'); }
     await click(p, '[data-act=rdgo][data-s="2"]'); await click(p, '[data-act=rddrill][data-v=paper]'); await click(p, '[data-act=rdgo][data-s="4"]');
     await click(p, '[data-act=rdn][data-v="15"]'); await click(p, '[data-act=rdnext]');
     t = await txt(p);
