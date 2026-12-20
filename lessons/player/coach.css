@@ -221,6 +221,8 @@ html.ly44 #guide .g3teach .g3l,html.ly44 #guide .g3teach .g3idea,html.ly44 #guid
 #lyBot{display:none}
 html.ly44 #lyBot{display:flex;align-items:center;gap:10px;position:fixed;left:0;right:0;bottom:0;height:56px;padding:0 10px;box-sizing:border-box;background:var(--ly-cream);border-top:3px solid var(--ly-ink);z-index:46;font-family:Lexend,'Segoe UI',sans-serif}
 html.coach.ly44.coach-barfold #lyBot{display:none}
+/* folded: the "Buttons" handle brings the bottom bar back (simplebar.css hides it for the older A+ layout; W3 Fixes), right of the rail */
+html.coach.ly44.coach-barfold.sb #coachBarH{display:inline-flex!important;left:84px;bottom:10px;height:44px;border:2px solid var(--ly-ink,#1A1614);border-radius:8px;background:#fff;color:var(--ly-ink,#1A1614);box-shadow:3px 3px 0 var(--ly-ink,#1A1614);font:800 15px/1 var(--ly-head,'Archivo',sans-serif)}
 html.ly44 #lyBot #sbar,html.ly44 #lyBot .sb-in{display:contents!important}
 html.ly44 #lyBot .ly-left{flex:1 1 0;min-width:0;display:flex;order:1}
 html.ly44 #lyBot .sb-gap{display:none!important}

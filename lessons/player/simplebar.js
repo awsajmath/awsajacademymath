@@ -297,12 +297,13 @@
   }
   function fitBar() {
     if (!bar) return;
-    bar.classList.remove('tight', 'tighter', 'tightest');
+    bar.classList.remove('tight', 'tighter', 'tightest', 'tight4');
     const inn = bar.querySelector('.sb-in'); if (!inn) return;
     const cs = getComputedStyle(bar), room = () => bar.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
     if (inn.scrollWidth > room()) bar.classList.add('tight');
     if (inn.scrollWidth > room()) bar.classList.add('tighter');
     if (inn.scrollWidth > room()) bar.classList.add('tightest');
+    if (inn.scrollWidth > room()) bar.classList.add('tight4');   // still too wide (pins on a 1366 px classic bar): the pens show icons only
   }
   addEventListener('resize', () => { fitBar(); if (menu && !menu.hidden) placeMenu(); later(); });
 
