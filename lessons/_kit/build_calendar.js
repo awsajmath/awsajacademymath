@@ -61,7 +61,9 @@ function serve() {
           if (AwsajTeaching.sched) {
             const lk = (keys[G] = keys[G] || []), un = (units[G] = units[G] || []);
             const ki = k => { let i = lk.indexOf(k); if (i < 0) { i = lk.length; lk.push(k); } return i; };
-            const ui = id => { if (!id) return -1; let i = un.findIndex(u => u[0] === id); if (i < 0) { const r = (x.rows || []).find(r => r.id === id); i = un.length; un.push([id, r ? r.name : id]); } return i; };
+            const UN = (D.as && D.as.IU && D.as.IU.units) || {};
+            // a unit: [id, name, strand slug] (20 Dec: a strand assessment goes on the day its strand is first taught)
+            const ui = id => { if (!id) return -1; let i = un.findIndex(u => u[0] === id); if (i < 0) { const r = (x.rows || []).find(r => r.id === id); i = un.length; un.push([id, r ? r.name : id, (UN[id] || {}).strand_slug || '']); } return i; };
             o.l = AwsajTeaching.sched(x).map(q => [ki(q.key), q.date && dayIx[q.date] != null ? dayIx[q.date] : -1, ui(q.x.unit)]);
             const sl = (x.start || []).map(i => String(i.key).indexOf('strand:') === 0 ? i.key.slice(7) : '').filter(Boolean); if (sl.length) o.s = sl;
             const up = (x.rows || []).filter(r => r.id !== '_' && r.items.some(i => i.t === 'a' && i.cls === 'post')).map(r => ui(r.id)); if (up.length) o.up = up;
@@ -79,7 +81,8 @@ function serve() {
       '   data is not on the page). MADE BY lessons/_kit/build_calendar.js from index.html: do not edit by hand.\n' +
       '   weekDates: the school weeks; grades["G3|Standard"]: a grade\'s domain blocks (first and last school day, the domain\n' +
       '   assessment key), as My Teaching works them out; l: its lessons [key index into lk[grade], school day index, unit index\n' +
-      '   into un[grade] or -1]; s: its strands (day 1); up: the units whose post-assessment is in it; sn: strand names. */\n' +
+      '   into un[grade] or -1]; un[grade]: [unit id, name, strand slug]; s: its strands (each strand assessment is on the first day of\n' +
+      '   that strand\'s first lesson in the block, home/when.js strandDay); up: the units whose post-assessment is in it; sn: strand names. */\n' +
       'window.AWSAJ_CAL = ' + JSON.stringify(data) + ';\n';
     fs.writeFileSync(OUT, txt);
     console.log(`home/calendar.js: ${Object.keys(wd).length} weeks, ${Object.keys(grades).length} grade calendars, ${txt.length} bytes (src ${src.slice(0, 10)})`);

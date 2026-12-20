@@ -8,18 +8,22 @@
    - a lesson's place: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". The domain count is the
      domain's LESSONS: a lesson the calendar lists twice (G3 OA repeats 4 lessons in W13) counts once, no assessment days;
      lessonAt(slug, grade, pace) finds it in home/calendar.js (made from My Teaching's own calendar by build_calendar.js);
-   - REQUIRED vs SUGGESTED (Tim's rule): required = the strand assessment on day 1 of each domain and the domain assessment at
+   - REQUIRED vs SUGGESTED (Tim's rule, corrected 20 Dec): required = each strand's assessment BEFORE that strand is first
+     taught (the first day of its first lesson in the domain: often day 1 of the domain, not always: G3 Operations & Algebraic
+     Thinking teaches Multiplication and Division from W05 and Operations and Algebra from W14) and the domain assessment at
      the END of each domain. Everything else (unit pre/post, weekly quizzes, strand assessment again, step checks) is suggested.
+     strandDay(grade, block, slug) finds a strand's day in home/calendar.js (home/teaching.js does the same from its lists).
    - the spread (a display rule: PACING and the assessment files do not change): a unit (post) assessment goes to its last
      lesson day when that is before the domain assessment day, else to the school day before it; a weekly quiz in a week with a
-     unit or domain assessment is "Suggested · skipped in an assessment week"; "strand assessment again" goes to the first
-     days of the next domain, one a day, after that domain's required strand assessment (day 1).
+     unit or domain assessment is "Suggested · skipped in an assessment week"; "strand assessment again" goes to the school
+     days after the domain assessment, one a day, on days with no required assessment (o.busy: the next domain's strand days).
    - the one rule line (RULE) and the small REQUIRED / SUGGESTED tags, in one look (the CSS below).
    No student data: it only reads the calendar and the teacher's own settings. */
 (function () {
   'use strict';
   if (window.AwsajWhen) return;
-  var RULE = 'Required: strand assessment on day 1 of each domain, domain assessment at the end. The rest are suggested.';
+  var RULE = 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.';
+  var WHEN_STRAND = 'Before the strand is first taught';   // the short label (was "Day 1 of each domain")
   var DAY = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var GN = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
   var PACES = ['Standard', 'Priority', 'Essential'];
@@ -116,7 +120,8 @@
   var REQ = { strand: 1, domain: 1 };
   function isReq(kind) { return !!REQ[kind]; }
   /* arrange(items, o): items are one domain's assessments, each {kind, key, cal (its calendar day), unitLast (unit: its last
-     lesson day)}; o = {domainDay, nextStart (the next domain's day 1, or '')}. Sets x.req and moves x.cal by the spread rule;
+     lesson day)}; o = {domainDay, busy (days with a required assessment after it: the next domain's strand days), nextStart
+     (old callers: the next domain's day 1, or '')}. Sets x.req and moves x.cal by the spread rule;
      keeps x.cal0 (the day before the rule). The caller then puts the teacher's own moved day on top. */
   function arrange(items, o) {
     o = o || {}; var dd = o.domainDay || '';
@@ -126,8 +131,11 @@
     });
     var again = items.filter(function (x) { return x.kind === 'strand2'; });
     if (again.length && dd) {
-      var d1 = o.nextStart && o.nextStart > dd ? o.nextStart : nextSchoolDay(dd);   // the next domain's day 1: its own strand assessment
-      again.forEach(function (x, k) { x.cal = nextSchoolDay(d1, k + 1); });
+      // one a day after the domain assessment, never on a day with a required assessment (this domain's or the next one's)
+      var busy = {}; (o.busy || []).concat(o.nextStart ? [o.nextStart] : []).forEach(function (d) { if (okDay(d)) busy[d] = 1; });
+      items.forEach(function (x) { if (x.req && okDay(x.cal)) busy[x.cal] = 1; });
+      var d = dd, S = schoolDays();
+      again.forEach(function (x) { var n = nextSchoolDay(d), guard = 0; while (busy[n] && n !== d && guard++ < S.length) { d = n; n = nextSchoolDay(d); } x.cal = n; busy[n] = 1; d = n; });
     }
     return items;
   }
@@ -146,6 +154,13 @@
     return late[0] || soon[0] || null;
   }
 
+  // the day a strand is first taught in a block of home/calendar.js (B: a grades["G3|Standard"] block): the first day of its
+  // first lesson there (its unit's strand slug, un[grade][i][2]); else the block's day 1
+  function strandDay(grade, B, sl) {
+    var C = CAL(), un = (C && C.un && C.un[grade]) || [], S = schoolDays(), L = (B && B.l) || [];
+    for (var j = 0; j < L.length; j++) { var u = un[L[j][2]]; if (u && u[2] === sl && S[L[j][1]]) return S[L[j][1]]; }
+    return (B && B.a) || '';
+  }
   // the assessments around today on a grade's calendar (pages without the home app: the End of lesson card), the same keys and
   // names My Teaching uses (home/teaching.js testsOf + quizzesOf), arranged by the rule; g: the teacher's group (given, moved)
   function calTests(grade, pace, g, t) {
@@ -155,17 +170,18 @@
     var L = B[i], N = B[i + 1]; if (!L) return [];
     var dom = L.name, W = function (o) { return whereLine(Object.assign({ grade: grade, dom: dom }, o)); };
     var uName = function (ix) { return un[ix] ? un[ix][1] : ''; };
-    var firstUnit = function (X, sl) { var r = (X.l || []).find(function (q) { return q[2] >= 0; }); return r ? uName(r[2]) : ''; };
+    var firstUnit = function (X, sl) { var r = (X.l || []).find(function (q) { return q[2] >= 0 && (un[q[2]] || [])[2] === sl; }) || (X.l || []).find(function (q) { return q[2] >= 0; }); return r ? uName(r[2]) : ''; };
     var out = [], add = function (o) { out.push(o); };
-    (L.s || []).forEach(function (sl) { add({ key: 'strand:' + sl + ':' + L.id, kind: 'strand', name: 'Strand assessment · ' + (sn[sl] || sl), cal: L.a, where: W({ unit: firstUnit(L, sl) }) }); });
+    (L.s || []).forEach(function (sl) { add({ key: 'strand:' + sl + ':' + L.id, kind: 'strand', name: 'Strand assessment · ' + (sn[sl] || sl), cal: strandDay(grade, L, sl), where: W({ unit: firstUnit(L, sl) }) }); });
     (L.up || []).forEach(function (ui) { var last = ''; (L.l || []).forEach(function (q) { if (q[2] === ui && S[q[1]]) last = S[q[1]]; });
       if (last) add({ key: 'upost:' + (un[ui] ? un[ui][0] : ui), kind: 'unit', name: 'End of unit assessment', cal: last, where: W({ unit: uName(ui) }) }); });
     var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && wks.indexOf(w) < 0) wks.push(w); });
     wks.forEach(function (w) { var d = daysOf(w); if (d.length) add({ key: 'wq:' + grade + ':' + w, kind: 'quiz', name: 'Weekly quiz · Week ' + wn(w), cal: d[d.length - 1], where: W({}) }); });
     if (L.end) add({ key: L.end, kind: 'domain', name: 'Domain assessment', cal: L.z, where: W({}) });
     (L.s || []).forEach(function (sl) { add({ key: 'strand2:' + sl + ':' + L.id, kind: 'strand2', name: 'Strand assessment again · ' + (sn[sl] || sl), cal: L.z, where: W({}) }); });
-    arrange(out, { domainDay: L.z, nextStart: N && N.a > L.z ? N.a : '' });
-    if (N) (N.s || []).forEach(function (sl) { out.push({ key: 'strand:' + sl + ':' + N.id, kind: 'strand', req: true, name: 'New strand assessment · ' + (sn[sl] || sl), cal: N.a, where: whereLine({ grade: grade, dom: N.name, unit: firstUnit(N, sl) }) }); });
+    var nDays = N ? (N.s || []).map(function (sl) { return strandDay(grade, N, sl); }) : [];
+    arrange(out, { domainDay: L.z, busy: nDays.filter(function (d) { return d > L.z; }) });
+    if (N) (N.s || []).forEach(function (sl, k) { out.push({ key: 'strand:' + sl + ':' + N.id, kind: 'strand', req: true, name: 'New strand assessment · ' + (sn[sl] || sl), cal: nDays[k], where: whereLine({ grade: grade, dom: N.name, unit: firstUnit(N, sl) }) }); });
     var mv = (g && g.moved) || {}, gv = (g && g.given) || {};
     out.forEach(function (x) { x.date = okDay(mv[x.key]) ? mv[x.key] : x.cal; x.state = gv[x.key] || ''; });
     out.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
@@ -197,7 +213,7 @@
   function css() { if (document.getElementById('awWhenCss') || !document.head) return; var s = document.createElement('style'); s.id = 'awWhenCss'; s.textContent = CSS; document.head.appendChild(s); }
   css(); if (!document.getElementById('awWhenCss')) document.addEventListener('DOMContentLoaded', css);
 
-  window.AwsajWhen = { RULE: RULE, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
+  window.AwsajWhen = { RULE: RULE, WHEN_STRAND: WHEN_STRAND, strandDay: strandDay, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
     daysBefore: daysBefore, nextSchoolDay: nextSchoolDay, prevSchoolDay: prevSchoolDay, whenTxt: whenTxt, countdownTxt: countdownTxt,
     distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, paceFor: paceFor, groupFor: groupFor,
     isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
