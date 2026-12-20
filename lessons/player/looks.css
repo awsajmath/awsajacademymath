@@ -488,3 +488,14 @@ html[data-look=dark][data-nf=home] dialog .dc{background:#27221F}
 html[data-look=dark][data-nf=home] dialog .dcl{background:#36302B}
 html[data-look=dark][data-nf=home] .lad button{color:#1A1614}   /* the ladder bars keep their colours */
 /* @generated: end */
+/* wave 3 join: the End of lesson card (flow.css) and the Number Fluency Today view (nfswitch.js) follow Dark */
+html[data-look=dark].ly44 .fl-end .fe-in{background:#27221F;color:#F6EEDC;border-color:#5A5048}
+html[data-look=dark].ly44 .fl-end .fe-t,html[data-look=dark].ly44 .fl-end .fe-not,html[data-look=dark].ly44 .fl-end .fe-back,html[data-look=dark].ly44 .fl-end .fe-gs button,html[data-look=dark].ly44 .fl-end .fe-x{background:#36302B;color:#F6EEDC;border-color:#A39887;box-shadow:4px 4px 0 #000}
+html[data-look=dark].ly44 .fl-end .fe-tb button:not(.pp):not(.ky):not(:first-child){background:#36302B;color:#F6EEDC;border-color:#A39887}
+html[data-look=dark].ly44 .fl-end .fe-t *:not(button):not(svg):not(path){color:inherit}
+:host([data-look=dark]) .fdw .fdl,:host([data-look=dark]) .fdw .fddoor,:host([data-look=dark]) .fdw .fdseg button,:host([data-look=dark]) .fdw .fddoor .fdbtn{background:#36302B;color:#F6EEDC;border-color:#A39887;box-shadow:4px 4px 0 #000}
+:host([data-look=dark]) .fdw .fdseg button.on,:host([data-look=dark]) .fdw .fdseg button[aria-pressed=true]{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .fdw h2,:host([data-look=dark]) .fdw .fddoor h3,:host([data-look=dark]) .fdw .fdk{color:#F6EEDC}
+:host([data-look=dark]) .fdw .fdnote,:host([data-look=dark]) .fdw .fds{color:#D2C7B4}
+:host([data-look=dark]) .fdw .fdk i,:host([data-look=dark]) .fdw .fdk b,:host([data-look=dark]) .fdw .fdk span{color:#1A1614}
+:host([data-look=dark]) .fdw .fdmix{background:#211D1A;border-color:#A39887}

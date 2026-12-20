@@ -30,7 +30,7 @@ async function lyLayout(p, tag) {
     const ov = []; for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) { const a = all[i], c = all[j]; if (a.contains(c) || c.contains(a)) continue;
       const A = box(a), C = box(c); if (A.l < C.r - 1 && C.l < A.r - 1 && A.t < C.b - 1 && C.t < A.b - 1) ov.push((a.id || a.dataset.sb || a.dataset.rk || a.dataset.pa || a.className) + '/' + (c.id || c.dataset.sb || c.dataset.rk || c.dataset.pa || c.className)); }
     return { bot: bot.map(e => ({ id: e.dataset.sb, w: word(e), ...box(e) })), rail: rail.map(e => ({ id: e.dataset.rk || e.dataset.pa, w: e.dataset.w || '', ...box(e) })),
-      top: top.map(e => ({ id: e.id || e.dataset.lv || '', w: word(e), ...box(e) })), count: (document.querySelector('#lyBot #sbCount') || {}).textContent || '',
+      top: top.map(e => ({ id: e.id || e.dataset.lv || e.dataset.sw || '', w: word(e), ...box(e) })), count: (document.querySelector('#lyBot #sbCount') || {}).textContent || '',
       ov, out: all.filter(e => { const r = e.getBoundingClientRect(); return r.left < -0.5 || r.right > innerWidth + 0.5 || r.top < -0.5 || r.bottom > innerHeight + 0.5; }).map(e => e.id || e.className),
       clip: all.filter(e => e.scrollWidth > e.clientWidth + 2 && !/^(apBack|lyUnit)$/.test(e.id)).map(e => (e.id || e.dataset.sb || e.className) + ' ' + e.scrollWidth + '>' + e.clientWidth) };
   });
@@ -41,7 +41,7 @@ async function lyLayout(p, tag) {
   // the rail: the pens (Pen, Magic color), Board, zoom, Undo, Redo and Full screen, each with its word under it
   ok(L.rail.map(x => x.w).join() === 'Pointer,Pen,Magic,Board,In,Out,Focus,Undo,Redo,Full screen', `${tag}: the rail reads Pointer, Pen, Magic, Board, In, Out, Focus, Undo, Redo, Full screen (${L.rail.map(x => x.w)})`);
   // the top bar: Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
-  ok(L.top.map(x => x.id).join() === 'apBack,slides,pdf,both,apNF,apRes,apHdrPrint,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), then Number Fluency, Resources, Print, How this works, More (${L.top.map(x => x.id)})`);
+  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, How this works, More (${L.top.map(x => x.id)})`);
   ok(L.top.every(x => x.w.length > 1) && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
   // big: the teaching buttons (bottom bar and rail) 44 px or more each way (the site's touch size; the old simple bar was
   // 48 px tall). The top bar's buttons are built 38-40 px tall in a 64 px bar (design 44a): kept at 38 px or more
@@ -151,7 +151,8 @@ async function lesson(b, slug, layout) {
   if (ly) ok(menu.items.includes('mgans'), `${tag}: Magic answer is in More`);
   const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems', 'ican', 'sayit', 'regen']);   // (Full screen, Slides and PDF are on the bar now)   // these open dialogs or change the view: checked by click only
   // items added later with their own action and no old button (AwsajBar.add run: Board, M21; Stations timer): what they open
-  const RUN = { board: { did: () => !!(window.AwsajBoard && window.AwsajBoard.isOpen()), undo: () => window.AwsajBoard.close(), what: 'opens the blank board' },
+  const RUN = { tour: { did: () => { const t = document.getElementById('flTour'); return !!t && !t.hidden; }, undo: () => window.AwsajTour.stop(), what: 'starts the tour' },
+    board: { did: () => !!(window.AwsajBoard && window.AwsajBoard.isOpen()), undo: () => window.AwsajBoard.close(), what: 'opens the blank board' },
     stimer: { did: () => { const T = window.AwsajStationTimer, P = document.getElementById('stPanel'); return !!T && T.state().shown && !!P && !P.hidden; },
       undo: () => { const c = document.querySelector('#stPanel [data-st-act=close]'); if (c) c.click(); else window.AwsajStationTimer.setVis('closed'); }, what: 'opens the Stations timer' } };
   for (const id of menu.items) {

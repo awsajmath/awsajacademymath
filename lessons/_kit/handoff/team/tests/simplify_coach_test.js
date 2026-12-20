@@ -31,11 +31,11 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     // the frame
     const ly = await p.evaluate(() => document.documentElement.classList.contains('ly44'));
     ok(ly, `${tag}: the one-top-bar layout (ly44)`);
-    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button')].filter(x => x.offsetParent && getComputedStyle(x).display !== 'none').map(x => x.id || x.dataset.lv));
+    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button')].filter(x => x.offsetParent && getComputedStyle(x).display !== 'none').map(x => x.id || x.dataset.lv || x.dataset.sw));
     if (!ly) ok(hdr.join() === 'apBack,coachChip,apHdrPrint', `${tag}: top bar Back, title, the timer chip, Print (${hdr})`);
     else {
       const T = await p.evaluate(() => ({ title: !![...document.querySelectorAll('#aphdr b')].find(b => b.offsetWidth && b.textContent.trim().length > 3 && !b.closest('button')), chip: !!document.querySelector('#coachRow #coachChip') }));
-      ok(hdr.join() === 'apBack,slides,pdf,both,apNF,apRes,apHdrPrint,lyHow,sbMoreBtn' && T.title && T.chip, `${tag}: top bar Back, title, VIEW, TOOLS with Print; the timer chip in the lesson-parts row (${hdr}; title ${T.title}, chip in the row ${T.chip})`);
+      ok(hdr.join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,lyHow,sbMoreBtn' && T.title && T.chip, `${tag}: top bar Back, title, VIEW, TOOLS with Print; the timer chip in the lesson-parts row (${hdr}; title ${T.title}, chip in the row ${T.chip})`);
     }
     const BAR = ly ? '#lyBot' : '#sbar';   // the toolbar: ly44's bottom bar (its #sbar is display: contents)
     const H = await box(p, '#aphdr'), R = await box(p, '#coachRow'), PB = await box(p, '#coachRow #partbar'), D = await box(p, '#apdeck'), S = await box(p, '#stage'), B = await box(p, BAR), RL = ly ? await box(p, '#apPen') : null;
