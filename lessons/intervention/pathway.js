@@ -310,6 +310,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     });
     // Escape closes only the pop-up (in the home app it would also leave the page): caught first, then stopped
     window.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { e.stopPropagation(); const b = closePop(); if (b) b.focus(); } }, true);
+    window.addEventListener('keydown', e => { const P = e.key === 'Escape' && !pop && document.querySelector('[data-pw-how-panel]:not([hidden])'); if (P) { e.stopPropagation(); P.hidden = true; document.querySelectorAll('.pwp-how').forEach(b => b.setAttribute('aria-expanded', 'false')); } }, true);   // wave 4: Esc closes How this works
   }
 
   // ---- Parts on the strand pages (Tim, round 2): a link to the home app's full Parts dialog for the lesson

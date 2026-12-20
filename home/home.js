@@ -1358,7 +1358,8 @@
       : h(React.Fragment, null, "Step " + (cur + 1) + " of 6. ", h("button", { type: "button", className: "hm2-lk", onClick: props.onFold }, "Fold the steps \u25b4"));
     return h("div", { className: "hm2-path big", "data-hm2-path": mode },
       h("div", { className: "hm2-pk" }, h("span", { className: "mono" }, "Your path" + (mode === "ended" ? " \u00b7 new unit" : "")), h("span", { className: "hm2-pt" }, title),
-        mode === "new" ? h("button", { type: "button", className: "hm-link-btn hm2-ms", "data-act": "setup", onClick: openSetup }, "More settings") : null),
+        mode === "new" ? h("button", { type: "button", className: "hm-link-btn hm2-ms", "data-act": "setup", onClick: openSetup }, "More settings") : null,
+        h("button", { type: "button", className: "aw-how", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works")),
       h("ol", { className: "hm2-steps" }, STEPS.map(function (n, k) {
         var st = k < cur ? "done" : k === cur ? "now" : "";
         var name = k === 0 && mode === "ended" ? "Check my groups" : n;
@@ -1391,6 +1392,7 @@
       props.sub ? h("span", { className: "hm2-slims" }, props.sub) : null,
       props.go ? h("button", { type: "button", className: "hm2-black", "data-act": "setup2", onClick: function () { openSetup2(props.cur); } }, props.go) : null,
       h("button", { type: "button", className: "hm2-lk", "data-act": "showsteps", "aria-expanded": "false", onClick: props.onOpen }, "Show steps \u25be"),
+      h("button", { type: "button", className: "aw-how", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works"),
       help[1]);
   }
 
