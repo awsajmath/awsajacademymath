@@ -1,6 +1,7 @@
 """Number Fluency data (Tim, 13-17 Dec; spec /mnt/project-files/m-jobs/fast-facts/NUMBER_FLUENCY.md).
 
-Reads the grade fluency ladders the papers already use (lessons/papers/fluency/<grade>.json: 18 levels of 40 facts,
+Reads the grade fluency ladders the papers already use (Grade 3 from 20 Dec: written by build_nf_ccss.py in Common Core
+order, with skill_info, topic_skills and topics, which pass through here) (lessons/papers/fluency/<grade>.json: 18 levels of 40 facts,
 each fact tagged with its skill, plus the lesson -> level map) and writes small files for the on-screen tool:
 
   lessons/player/fluency/<grade>.json   levels (name, skills, facts), skills (name, strand, facts), lesson levels
@@ -76,12 +77,14 @@ def main():
         d = json.load(open(os.path.join(SRC, g + '.json')))
         skills, order = {}, []
         levels = []
+        info = d.get('skill_info', {})      # CCSS ladders (build_nf_ccss.py): each skill's strand and standard
         for L in d['levels']:
             facts, seen = [], set()
             for it in L['items']:
                 st, nm = it['fluency']['stage'], it['fluency']['name']
                 if st not in skills:
-                    skills[st] = {'id': st, 'name': nice(nm), 'strand': strand(st, nm), 'levels': [], 'facts': [], '_seen': set()}
+                    skills[st] = {'id': st, 'name': nice(nm), 'strand': info[st]['strand'] if st in info else strand(st, nm), 'levels': [], 'facts': [], '_seen': set()}
+                    if st in info: skills[st]['ccss'] = info[st]['ccss']
                     order.append(st)
                 sk = skills[st]
                 if L['level'] not in sk['levels']: sk['levels'].append(L['level'])
@@ -96,7 +99,9 @@ def main():
                 if f['s'] not in lsk: lsk.append(f['s'])
             levels.append({'l': L['level'], 'name': nice(L['name'].split(';')[0]), 'skills': lsk, 'facts': facts})
         for s in skills.values(): s.pop('_seen')
-        out = {'grade': g, 'levels': levels, 'skills': [skills[s] for s in order] + nf_extra.extra(g), 'lessons': d['lessons']}
+        out = {'grade': g, 'levels': levels, 'skills': [skills[s] for s in order] + d.get('topic_skills', []) + nf_extra.extra(g), 'lessons': d['lessons']}
+        if d.get('topics'):   # the topic of the week strip (CCSS ladders): {weeks, name, ccss, review?, skills, lessons}
+            out['topics'] = d['topics']
         json.dump(out, open(os.path.join(OUT, g + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
         index['grades'][g] = {'levels': [[L['l'], L['name'], L['skills']] for L in levels],
                               'skills': [[s['id'], s['name'], s['strand'], s['levels'], len(s['facts'])] for s in out['skills']]}
