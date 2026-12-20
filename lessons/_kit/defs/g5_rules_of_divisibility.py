@@ -72,7 +72,7 @@ L = dict(
         dict(prompt="÷ 4: halve it. Is the answer even? Check 92 and 74.",
              work=S("92 → half is □   even? □", "74 → half is □   even? □"), a="92 → 46, even: divisible by 4. 74 → 37, odd: not divisible by 4.",
              notes="SAY: '4 = 2 × 2, so halve twice. Halve once and check the answer is even.' 92 → 46 even: yes. 74 → 37 odd: no."),
-        dict(prompt="Tiny says: “4 is divisible by 2, so any number divisible by 2 is divisible by 4.” Do you agree?",
+        dict(prompt="Fatima says: “4 is divisible by 2, so any number divisible by 2 is divisible by 4.” Do you agree?",
              work=yes_no() + lines(1), a="No. 6 is divisible by 2 but not by 4.",
              notes="ASK: 'Find an even number that is not divisible by 4.' 6, 10, 14. 'Divisible by 4 means divisible by 2. Not the other way.'"),
         dict(prompt="Tick the boxes.",
@@ -92,7 +92,7 @@ L = dict(
              svg=tick_table([84, 156, 448], [3, 4, 12]), work="", a="84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗."),
         dict(stars=2, prompt="Circle the numbers divisible by 6.",
              work=choices([78, 94, 111, 126]), a="78 and 126 (even, and the digit sum is divisible by 3)."),
-        dict(stars=3, prompt="Dora says: “Every number divisible by 5 is divisible by 10.” Circle Yes or No. Explain.",
+        dict(stars=3, prompt="Dana says: “Every number divisible by 5 is divisible by 10.” Circle Yes or No. Explain.",
              work=yes_no() + lines(2), a="No. 15 is divisible by 5 but not by 10."),
         dict(stars=3, prompt="315 books are packed in boxes of 2, 3, 5, 9 or 10. Circle the box sizes that leave no books over.",
              work=choices([2, 3, 5, 9, 10]) + lines(1), a="3, 5 and 9. Digit sum 9 (÷3, ÷9); ends in 5 (÷5); odd (not ÷2); not 0 (not ÷10)."),
@@ -121,12 +121,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Ones digit: ÷10 ends in 0, ÷5 ends in 0 or 5 (hundred square).</li><li>Digit sum: 513 → 9, so ÷3 and ÷9.</li><li>Two rules: ÷6 = even and ÷3.</li></ol>
 <h4>Watch for</h4><ul><li><b>Divides instead:</b> “Don't divide. Use the rule.”</li><li><b>Digit sum for 5:</b> “Digit sum works only for 3 and 9.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names the rule from the card. Partner B tests it. Swap.</p>
-<h4>Watch for</h4><ul><li><b>÷2 so ÷4 (Tiny):</b> “6 is ÷2 but not ÷4. Halve and check.”</li><li><b>÷12 from ÷2 and ÷6:</b> use ÷3 and ÷4.</li></ul>
+<h4>Watch for</h4><ul><li><b>÷2 so ÷4 (Fatima):</b> “6 is ÷2 but not ÷4. Halve and check.”</li><li><b>÷12 from ÷2 and ÷6:</b> use ÷3 and ÷4.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “The ones digit is 4. Divisible by 5: yes or no?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rules card on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: ones digit rules (2, 5, 10) and digit sum rules (3, 9). Leave the combined rules and ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>702: ÷3 ✓, ÷9 ✓ (digit sum 9), ÷6 ✓ (even and ÷3). Shows: digit sum and combining rules.</li><li>Every number ending in 4 is ÷4: false (14). Shows: no over-generalizing.</li></ul>
-<h4>Show call</h4><p>Tiny says: “To test for 4, add the digits. 1 + 6 = 7, so 16 is not divisible by 4.” “Do you agree?” (No: 16 = 4 × 4. The digit sum works only for 3 and 9. For 4, halve and check for even.)</p>""",
+<h4>Show call</h4><p>Fatima says: “To test for 4, add the digits. 1 + 6 = 7, so 16 is not divisible by 4.” “Do you agree?” (No: 16 = 4 × 4. The digit sum works only for 3 and 9. For 4, halve and check for even.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A number is divisible by ___ if ___.” “If a number is divisible by ___ and ___, it is divisible by ___.”</p><h4>Support</h4><p>Rules card, hundred square, times table square.</p>""",
 }
@@ -288,7 +288,7 @@ upgrade(L, {
         dict(intro="In this problem we test 7,425 with three rules.", tools=[MC(9)]),
         dict(intro="In this problem we tick a table for 3, 4 and 12.", tools=[MC(12)]),
         dict(intro="In this problem we find numbers divisible by 6.", tools=[MC(6)]),
-        dict(intro="In this problem we check Dora's idea.", tools=[HUN(multiples=5)]),
+        dict(intro="In this problem we check Dana's idea.", tools=[HUN(multiples=5)]),
         dict(intro="In this problem we pack 315 books in boxes.", tools=[MC(9)]),
     ],
     "exit": [

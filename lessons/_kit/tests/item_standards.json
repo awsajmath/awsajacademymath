@@ -1025,7 +1025,7 @@
 "ccss": [],
 "grade": "G2",
 "key": "G2_Apply_number_bonds_within_10|Exit ticket 2",
-"note": "\"Tiny says 30 + 5 = 80\" with answer line 30 + __ = 80: QC found the misconception item confusing (must fix); wording cannot be fixed here. (QC 15 Dec, round 2)",
+"note": "\"Ahmed says 30 + 5 = 80\" with answer line 30 + __ = 80: QC found the misconception item confusing (must fix); wording cannot be fixed here. (QC 15 Dec, round 2)",
 "verdict": "exclude"
 },
 "g2applynumberbondswithin10|You Do 1": {
@@ -2663,6 +2663,15 @@
 "key": "G3_Equivalent_fractions_on_a_number_line|You Do 6",
 "note": "Equivalent mixed numbers; mixed-number notation is G4",
 "verdict": "off_grade"
+},
+"g3equivalentfractionsonanumberline|You Do 7": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Equivalent_fractions_on_a_number_line|You Do 7",
+"note": "Improper thirds = ninths (12/9): ninths are outside G3 denominators, and the item's picture shows no boxes to write in (domain exam QC 16 Dec)",
+"verdict": "exclude"
 },
 "g3factorpairs|Exit ticket 1": {
 "ccss": [

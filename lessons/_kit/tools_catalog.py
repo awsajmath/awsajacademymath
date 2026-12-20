@@ -216,6 +216,18 @@ T('convert', 'Convert units', T2, 'Two-column conversion table ("1 gallon = 4 qu
 T('clock', 'Clock', T1, 'Analog clock with draggable hands; digital tap-to-show; start and end time with the time between.',
   'telling time to hour/half/5 min/1 min, elapsed time', '1.MD.B.3, 2.MD.C.7, 3.MD.A.1', '1-3',
   'time ("3:45"), to (end time), digital, hands', {'time': '9:20', 'to': '9:45'})
+T('timeline', 'Time line (elapsed time)', 'tk/timeline.js', 'A bold time line from the start time to the end time: jumps to the next o\'clock, then hours, then minutes (animated); a.m./p.m. and 24-hour labels, small clocks; Show me step by step and Try it (tap where each jump lands, pick the total).',
+  'elapsed time (how long), end time, start time (count back), crossing 12:00 and noon, 24-hour timetables, reading a clock', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2', '1-4',
+  'start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through)',
+  {'start': '9:40', 'end': '11:15', 'ticks': 5})
+T('thermometer', 'Thermometer', 'tk/thermometer.js', 'An upright clip-art thermometer (°C): a glass tube with red liquid, chunky marks, bold labels, a blue band below 0; Show me finds what one mark is worth (count the jumps between two labels), counts up from a label, colours to a temperature, goes up for warmer and down for colder, counts on to the next ten for a difference, compares 2 or 3 thermometers with a level line; Try it: drag the top of the red line (it stops on each mark), pick the mark value and the temperature, tap the warmer one.',
+  'reading a scale whose marks are worth 1, 2, 5 or 10, temperature, warmer / colder (change), difference, comparing temperatures, below zero', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS.C (readiness)', '1-5',
+  'min, max, step (one mark), value, value2 (the change: + warmer, − colder; or the difference), lab (a label every lab degrees), unit ("°C")',
+  {'min': 0, 'max': 20, 'step': 2, 'value': 14, 'unit': '°C'})
+T('symmetry', 'Symmetry (fold and grid)', 'tk/symmetry.js', 'Big bright shapes with thick outlines and a thick dashed mirror line; Show me folds the half over the line (it lifts, shows its paler back, then lands): a match turns green with a tick, a mismatch shows the corner that sticks out (solid orange) and the gap (orange stripes); counts lines of symmetry one by one with numbered chips and small trial folds (up-down, side to side, corner to corner), the circle (4 lines … and more), sorting 3-5 shapes (has a line, more than 1, a line on each); grid mode copies the given orange half square by square, counting from the line, for vertical, horizontal and diagonal lines. Try it: tap the line that folds into matching halves, tap the shapes, tap squares to complete the other half (a wrong square gets a hint counting from the line).',
+  'lines of symmetry, is this a line of symmetry, how many lines, drawing the line, completing a symmetric figure on squared paper, reflection in a mirror line', '4.G.A.3, 1.G (readiness), 3.G (readiness)', '1-5',
+  'shape ("square", "right triangle", "kite" …) and line ("vertical"|"horizontal"|"diagonal"|"slant"); or shapes (list, A, B, C …); or grid {cols, rows}, line ("v"|"h"|"d"), at (the line: columns or rows before it), cells [[col, row], …] (the given half)',
+  {'grid': {'cols': 8, 'rows': 6}, 'line': 'v', 'at': 4, 'cells': [[1, 1], [2, 1], [3, 2]]})
 T('calendar', 'Calendar', T2, 'A month (or the year); tap 2 dates to count the days between.',
   'days, weeks, months; durations in days', '1.MD, 3.MD.A.1', 'K-3', 'month, start, days, year, highlight, from, to, mode ("year")',
   {'month': 'March', 'from': 3, 'to': 20})
@@ -350,16 +362,6 @@ P('equationbalance', 'Number balance (equations)', 11, 400, 'K-5', 'K.OA.A.3, 1.
   {'left': '8 + 4', 'right': '? + 5', 'answer': 7},
   'A real pan balance with cubes → the equation balance → the equals sign as "the same as", not "the answer is".',
   near='balance, scale, partwhole')
-P('timeline', 'Time number line (elapsed time)', 12, 400, '1-4', '2.MD.C.7, 3.MD.A.1, 4.MD.A.2',
-  'Hops along a time number line from a start time to an end time to find the time between.',
-  'A horizontal line labeled in hours with 5-minute (or 15-minute) ticks, from the start time to the end time, beside an '
-  'analog clock that moves as the hops are added. Jumps go to the next o\'clock first, then hours, then minutes '
-  '(9:40 → 10:00 is 20 min, → 11:00 is 1 h, → 11:15 is 15 min: 1 h 35 min). Unknown start, end or duration as "?". '
-  'a.m./p.m. and 24-hour labels optional.',
-  'start ("9:40"), end ("11:15"), duration, ticks (5|15|30), jumps (list of times to hop through), clock (true)',
-  {'start': '9:40', 'end': '11:15', 'ticks': 5},
-  'Moving the hands on a real clock → hops on a time line → elapsed time as an addition of hours and minutes.',
-  near='clock (to), numberline')
 P('perimeter', 'Area and perimeter explorer (rectilinear shapes)', 13, 320, '2-5', '3.MD.C.5-7, 3.MD.D.8, 4.MD.A.3, 5.MD.C (readiness)',
   'Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides.',
   'A shape on a square grid (or a sketch with side lengths, not to scale). Tap the inside to count squares (area), tap '
@@ -421,15 +423,6 @@ P('expression', 'Order of operations stepper', 20, 110, '4-5', '5.OA.A.1-2',
   {'expr': '3 × (4 + 2) − 5'},
   'Acting out "3 groups of 4 and 2" → a picture of the expression → evaluating it in order.',
   near='barmodel, array')
-P('symmetry', 'Mirror and symmetry', 21, 90, '1-5', '4.G.A.3, 1.G (readiness)',
-  'Draw or complete a shape across a mirror line; find lines of symmetry by folding.',
-  'A grid with a mirror line (vertical, horizontal or diagonal). Students shade squares on one side and the reflection '
-  'appears (or they complete it and Check). Fold mode: a shape folds along a candidate line and shows whether the halves '
-  'match.',
-  'line ("vertical"|"horizontal"|"diagonal"), cells [[x, y]], complete (true: students finish it), shape (fold mode)',
-  {'line': 'vertical', 'cells': [[1, 1], [2, 1], [2, 2]], 'complete': True},
-  'Folding paper and mirrors → reflection on the grid → lines of symmetry named.',
-  near='shapes2d (show symmetry)')
 P('linegraph', 'Line graph', 22, 60, '4-5', '5.G.A.2, 4.MD (readiness)',
   'Plot points of change over time and join them; read between points.',
   'Axes with a scale; points plotted from a table (or by students), joined with lines; tap two points for the change. '
@@ -438,14 +431,6 @@ P('linegraph', 'Line graph', 22, 60, '4-5', '5.G.A.2, 4.MD (readiness)',
   {'xs': ['9:00', '10:00', '11:00', '12:00'], 'ys': [18, 21, 25, 27], 'step': 5},
   'A real temperature reading each hour → plotted points → reading the change.',
   near='barchart, coordgrid')
-P('thermometer', 'Thermometer', 23, 50, '1-5', '2.MD.B.6 (readiness), 3.MD (readiness), 6.NS (readiness)',
-  'A vertical number line thermometer (°C) with intervals, negatives, and temperature change.',
-  'A thermometer from a min to a max with intervals of 1, 2, 5 or 10; drag the liquid; read the temperature; show the '
-  'change between two readings as a jump (including below zero).',
-  'min, max, step, value, value2 (change), unit ("°C")',
-  {'min': -10, 'max': 40, 'step': 5, 'value': 23},
-  'A real thermometer → the vertical number line → temperature differences as subtraction.',
-  near='numberline, scale (dial)')
 P('percentgrid', 'Percent grid', 24, 50, '5', '5.NBT (readiness), 6.RP.A.3c (readiness)',
   'A 100 grid read as percent, fraction and decimal at once.',
   'A 10 × 10 grid; shade n squares and read n% = n/100 = 0.n; common percents (50%, 25%, 10%) as quick buttons.',
@@ -582,7 +567,7 @@ P('pourfill', 'Fill and count (capacity with cups)', 33, 120, 'PK-2', 'K.MD.A.1,
   'Pour full cups (scoops, spoons) one at a time into a jug, bucket or bottle until it is full, and count the pours: "4 cups fill the jug".',
   'A container with a fill line at the top and a cup beside it. Tap Pour: the cup fills to its top line, tips into the '
   'container and a cube drops into the tally pot, so each pour is counted once; the level rises in equal steps. Half mode '
-  '(Tiny\'s mistake): the cup is poured only half full, the container is not full after that many pours, and "Is each cup '
+  '(the find-the-mistake problem): the cup is poured only half full, the container is not full after that many pours, and "Is each cup '
   'full?" is asked. Compare mode: two containers side by side filled with the same cup; the pour counts become two cube '
   'towers to compare (more cups = greater capacity). Repeat mode: "4 cups fill 1 jug, 2 jugs?" shows the jugs with their '
   'cups in equal groups. Overflow is shown if one pour too many is made.',
@@ -639,7 +624,7 @@ PLACE = {
              'countmat', 'zoomline', 'shapes2d'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
-              'calendar', 'jug', 'scale'],     # squarer drawings with small text in a tab (tool audit D15)
+              'calendar', 'jug', 'scale', 'thermometer', 'symmetry'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():

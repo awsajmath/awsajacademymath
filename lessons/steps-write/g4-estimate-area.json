@@ -1,0 +1,68 @@
+{
+ "youdo-5": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "2 half squares make 1 whole square: True.",
+   "Every square the shape touches counts as 1 whole: False. Part squares join to make wholes.",
+   "An estimate is close to the exact area: True.",
+   "So circle True, False, True."
+  ],
+  "why": "2 halves make 1 whole, a small part of a square is not a whole square, and an estimate is close to the exact area.",
+  "say": [
+   "2 halves make 1 whole.",
+   "Join part squares to make wholes.",
+   "True, False, True."
+  ],
+  "answer": "True. False (put part squares together). True."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 347 rounded to the nearest 10.",
+  "steps": [
+   "347 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "347 is after halfway.",
+   "347 is nearer 350 than 340.",
+   "So 347 rounds to 350."
+  ],
+  "why": "347 is after halfway, 345, so it is nearer 350.",
+  "say": [
+   "347 is between 340 and 350.",
+   "It is after halfway.",
+   "347 rounds to 350."
+  ],
+  "answer": "347 rounds to 350."
+ },
+ "warm-1": {
+  "goal": "We find: 456 + 278 = .",
+  "steps": [
+   "Write 456 over 278, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 456 + 278 = 734."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 6 + 8 = 14.",
+   "5 + 7 + 1 = 13.",
+   "4 + 2 + 1 = 7.",
+   "456 + 278 = 734."
+  ],
+  "answer": "456 + 278 = 734."
+ }
+}

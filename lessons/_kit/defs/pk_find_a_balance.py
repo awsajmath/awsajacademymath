@@ -67,6 +67,19 @@ L = dict(
              a="3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes."),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Count the cubes. Circle the number.", svg=stack(scale("orange", ["cube"] * 3, "level", s=80), numcards([1, 3, 5], w=56, h=70, fs=50, gap=14, write=False), gap=16),
+         a="3"),
+    dict(stars=1, extra=True, prompt="Circle the scale that is balanced.", svg=stack(frame(scale("ball", ["cube"] * 2, "level", s=70), pad=8), frame(scale("ball", "cube", "left", s=70), pad=8), gap=16),
+         a="the top scale (level)"),
+    dict(stars=2, extra=True, prompt="Count the cubes. Circle the number.", svg=stack(scale("car", ["cube"] * 5, "level", s=80), numcards([4, 5, 6], w=56, h=70, fs=50, gap=14, write=False), gap=16),
+         a="5"),
+    dict(stars=2, extra=True, prompt="Circle the scale that is balanced.", svg=stack(frame(scale("fish", ["cube"] * 4, "right", s=70), pad=8), frame(scale("fish", ["cube"] * 2, "level", s=70), pad=8), gap=16),
+         a="the bottom scale (level); the top scale has too many cubes, so the cube side is down"),
+    dict(stars=3, extra=True, prompt="Circle the lighter object.", svg=stack(scale("teddy", ["cube"] * 4, "level", s=72), scale("ball", ["cube"] * 2, "level", s=72), gap=20),
+         a="the ball (it needs fewer cubes: 2, the teddy needs 4)"),
+]
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
     dict(q=f'Circle the plate with <b>zero</b>.{V(opts(dish(0, W=170, H=100), dish(3, s=46, W=170, H=100), gap=26))}', a="the empty plate (on the left)",
@@ -174,6 +187,32 @@ for p, g in zip(L["youdo"], [
         point="★★★ The object that needs more cubes to balance is heavier.", ell="Frame: “The ball is heavier. It needs more cubes.”", tier2="Build both towers and compare.",
         tell="“More cubes to balance: heavier.”", watch="Circling the apple. Response: “Which needs more cubes? More cubes means it pulls down more.”",
         reveals="Links heavier to more cubes."),
+    _gd(intro="In this problem we count the cubes.",
+        steps=["Look: the scale is level.", "Count the cubes: 3.", "Circle 3."],
+        tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"], "label": "Orange: 3 cubes"}, {"k": "numcards", "from": 1, "to": 5}],
+        point="Count the cubes that balance the orange: 3 cubes, so its mass is 3 cubes.", ell="Frame: “The mass of the orange is 3 cubes.”", tier2="Build it with real cubes.",
+        tell="“Count the cubes.”", watch="Circling 5 (the biggest number). Response: “Touch each cube and count. Stop at the last cube.”"),
+    _gd(intro="In this problem we find the balanced scale.",
+        steps=["Look at each scale.", "Find the level line.", "Circle that scale."],
+        tools=[{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube"], "label": "Ball and 2 cubes: level"}, {"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube"], "label": "Ball and 1 cube: tips"}],
+        point="Balanced means level: the line is flat. The bottom scale tips, so it is not balanced.", ell="Frame: “It is balanced. The line is level.”", tier2="Hold a ruler flat beside each picture.",
+        tell="“Look for a flat line.”", watch="Circling the bottom scale (the ball side is down). Response: “Is the line flat? One side is down, so it is not balanced.”"),
+    _gd(intro="In this problem we count the cubes.",
+        steps=["Look: the scale is level.", "Count the cubes: 5.", "Circle 5."],
+        tools=[{"k": "scale", "mode": "balance", "left": ["car"], "right": ["cube", "cube", "cube", "cube", "cube"], "label": "Car: 5 cubes"}, {"k": "numcards", "from": 4, "to": 6}],
+        point="★★ 5 cubes balance the toy car, so its mass is 5 cubes.", ell="Frame: “The mass of the car is 5 cubes.”", tier2="Build 5 real cubes; move each one as you count.",
+        tell="“Count each cube once.”", watch="Circling 4 or 6. Response: “Touch and count again, one touch each.”"),
+    _gd(intro="In this problem we find the balanced scale.",
+        steps=["Look at each scale.", "The top one tips: the cube side is down.", "The bottom one is level.", "Circle the bottom scale."],
+        tools=[{"k": "scale", "mode": "balance", "left": ["fish"], "right": ["cube", "cube", "cube", "cube"], "label": "Fish and 4 cubes: tips"}, {"k": "scale", "mode": "balance", "left": ["fish"], "right": ["cube", "cube"], "label": "Fish and 2 cubes: level"}],
+        point="★★ Too many cubes also tips the scale: the cube side goes down. Balanced is only when the line is level.", ell="Frame: “It is balanced. The line is level.”", tier2="Put too many cubes on a real scale; take some off until it is level.",
+        tell="“Look for a flat line.”", watch="Circling the top scale (it has more cubes). Response: “More cubes is not balanced. Is the line flat?”"),
+    _gd(intro="In this problem we find the lighter object.",
+        steps=["Count the teddy's cubes: 4.", "Count the ball's cubes: 2.", "Circle the one with fewer cubes."],
+        tools=[{"k": "cube", "towers": [4, 2], "label": "Teddy 4 cubes, ball 2 cubes"}],
+        point="★★★ The object that needs fewer cubes to balance is lighter: the ball.", ell="Frame: “The ball is lighter. It needs fewer cubes.”", tier2="Build both towers and compare.",
+        tell="“Fewer cubes to balance: lighter.”", watch="Circling the teddy (it has more cubes). Response: “Lighter needs fewer cubes. Which has fewer?”",
+        reveals="Links lighter to fewer cubes. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Count the cubes.",
@@ -236,6 +275,16 @@ _add26(L, {
            "“The mass of the teddy is 4 cubes.”", [_B(["teddy"], _C(4)), {"k": "numcards", "from": 3, "to": 5}]),
         _S(["Build a tower of 3 cubes for the apple, 5 for the ball.", "Stand them side by side."], ["Count the cubes on each scale: 3 and 5.", "Circle the one with more cubes."],
            "“More cubes means heavier: the ball.”", [{"k": "cube", "towers": [3, 5]}, _B(["apple"], _C(3))]),
+        _S(["Put an orange on a balance. Add cubes until level.", "Count the cubes: 3."], ["Touch each cube in the picture.", "Circle the number you said last."],
+           "“The mass of the orange is 3 cubes.”", [_B(["apple"], _C(3)), {"k": "numcards", "from": 1, "to": 5}]),
+        _S(["Put a ball and 1 cube on a balance: it tips.", "Add 1 more cube: it is level."], ["Run a finger along each line.", "Circle the scale with a level line."],
+           "“Level is balanced.”", [_B(["ball"], _C(2)), _B(["ball"], ["cube"])]),
+        _S(["Put a toy car on a balance. Add cubes until level.", "Count the cubes: 5."], ["Touch each cube in the picture.", "Circle the number you said last."],
+           "“The mass of the car is 5 cubes.”", [_B(["car"], _C(5)), {"k": "numcards", "from": 4, "to": 6}]),
+        _S(["Put a toy fish and 4 cubes on a balance: the cube side goes down.", "Take cubes off until it is level: 2 cubes."], ["Run a finger along each line.", "Circle the scale with a level line."],
+           "“Too many cubes tips it too. Level is balanced.”", [_B(["fish"], _C(4)), _B(["fish"], _C(2))]),
+        _S(["Build a tower of 4 cubes for the teddy, 2 for the ball.", "Stand them side by side."], ["Count the cubes on each scale: 4 and 2.", "Circle the one with fewer cubes."],
+           "“Fewer cubes means lighter: the ball.”", [{"k": "cube", "towers": [4, 2]}, _B(["ball"], _C(2))]),
     ],
     "exit": [
         _S(["Put a plum on a balance. Add cubes until level.", "Count the cubes: 3."], ["Touch each cube in the picture.", "Circle the number you said last."],
@@ -285,7 +334,10 @@ _sb(L, {
     "wedo": [[SC(["apple"], C(1)), CU(1), bt.NT(0, 5, marker=1)], [SC(["ball"], C(5)), CU(5), bt.NT(0, 5, marker=5)],
              [SC(["leaf"], C(2)), SC(["fish"], C(4)), CU(2, 4)]],
     "youdo": [[SC(["apple"], C(2)), CU(2), bt.NC(1, 3)], [SC(["apple"], C(1)), SC(["apple"], C(3))],
-              [SC(["teddy"], C(4)), CU(4), bt.NC(3, 5)], [CU(3, 5), SC(["apple"], C(3)), SC(["ball"], C(5))]],
+              [SC(["teddy"], C(4)), CU(4), bt.NC(3, 5)], [CU(3, 5), SC(["apple"], C(3)), SC(["ball"], C(5))],
+              [SC(["apple"], C(3)), CU(3), bt.NC(1, 5)], [SC(["ball"], C(2)), SC(["ball"], C(1))],
+              [SC(["car"], C(5)), CU(5), bt.NC(4, 6)], [SC(["fish"], C(4)), SC(["fish"], C(2))],
+              [CU(4, 2), SC(["teddy"], C(4)), SC(["ball"], C(2))]],
     "exit": [[SC(["apple"], C(3)), CU(3), bt.NC(2, 4)]],
 })
 _sst(L, {
@@ -293,7 +345,8 @@ _sst(L, {
     "prereq": [(o("prereq", 0), o("prereq", 0)), (CU(5), bt.TF5(5))],
     "ido": [(SC(["apple"], C(3)), CU(3)), (SC(["apple"], C(1)), SC(["apple"], C(3)))],
     "wedo": [(SC(["apple"], C(1)), CU(1)), (SC(["ball"], C(5)), CU(5)), (SC(["fish"], C(4)), CU(2, 4))],
-    "youdo": [(SC(["apple"], C(2)), CU(2)), (SC(["apple"], C(1)), SC(["apple"], C(3))), (SC(["teddy"], C(4)), CU(4)), (CU(3, 5), SC(["ball"], C(5)))],
+    "youdo": [(SC(["apple"], C(2)), CU(2)), (SC(["apple"], C(1)), SC(["apple"], C(3))), (SC(["teddy"], C(4)), CU(4)), (CU(3, 5), SC(["ball"], C(5))),
+              (SC(["apple"], C(3)), CU(3)), (SC(["ball"], C(1)), SC(["ball"], C(2))), (SC(["car"], C(5)), CU(5)), (SC(["fish"], C(4)), SC(["fish"], C(2))), (CU(4, 2), SC(["ball"], C(2)))],
     "exit": [(SC(["apple"], C(3)), CU(3))],
 })
 
@@ -326,6 +379,11 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the scale that is balanced.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the bottom scale (level)', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4', tool={'k': 'scale', 'mode': 'balance', 'left': ['teddy'], 'right': ['cube', 'cube', 'cube', 'cube']}),
         dict(mode='point', prompt='Point to the heavier object.', correct_when='Points to the ball (it needs more cubes)', tool={'k': 'cube', 'towers': [3, 5]}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[1, 3, 5], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube', 'cube', 'cube']}),
+        dict(mode='point', prompt='Point to the scale that is balanced.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top scale (level)', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['cube', 'cube']}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[4, 5, 6], answer=5, correct_when='Points to or taps 5: 5', tool={'k': 'scale', 'mode': 'balance', 'left': ['car'], 'right': ['cube', 'cube', 'cube', 'cube', 'cube']}),
+        dict(mode='point', prompt='Point to the scale that is balanced.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the bottom scale (level)', tool={'k': 'scale', 'mode': 'balance', 'left': ['fish'], 'right': ['cube', 'cube']}),
+        dict(mode='point', prompt='Point to the lighter object.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the ball (it needs fewer cubes)', tool={'k': 'cube', 'towers': [4, 2]}),
     ],
     "exit": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes.', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube', 'cube', 'cube']}),

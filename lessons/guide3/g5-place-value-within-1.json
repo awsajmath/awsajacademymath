@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Let's write both numbers as hundredths.",
-   "ask": "Why is Tiny wrong?",
+   "ask": "Why is Jassim wrong?",
    "look_for": {
     "right": "10; 7. 0.1 is 10 hundredths, so 0.1 is greater.",
-    "mistake": "Agrees with Tiny: compares 7 and 1, not 7 hundredths and 1 tenth."
+    "mistake": "Agrees with Jassim: compares 7 and 1, not 7 hundredths and 1 tenth."
    }
   }
  ]

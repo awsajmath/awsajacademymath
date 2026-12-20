@@ -88,7 +88,7 @@ L = dict(
     wedo=[
         P(2, 3, pic=domino(2, 3)),
         P(4, 5),
-        dict(prompt="Tiny says 6 + 7 = 12. Circle True or False.", svg=nd_rows(6, 7), work=TF + AS(6, 7),
+        dict(prompt="Joud says 6 + 7 = 12. Circle True or False.", svg=nd_rows(6, 7), work=TF + AS(6, 7),
              a="False. Double 6 is 12. 1 more is 13. 6 + 7 = 13."),
         dict(prompt="Circle the near double.", svg=None, work=choices(["3 + 3", "3 + 4", "3 + 8"]), a="3 + 4"),
     ],
@@ -131,11 +131,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Recap: double 3 is 6.</li><li>3 + 4: the rows are 1 apart; ring the extra counter.</li><li>Double 3 is 6, 1 more is 7.</li><li>5 + 6 the same way: 11.</li><li>Say it: “5 + 6 is double 5 and 1 more.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Counting all from 1:</b> “Start from the double you know.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A builds a double with counters; B adds 1 more counter and says the near double: “3 + 4 is double 3 and 1 more.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Tiny (6 + 7 = 12):</b> “Look at the ringed counter. Did Tiny count it?”</li><li><b>Choosing 3 + 8:</b> “Are 3 and 8 only 1 apart?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Agreeing with Joud (6 + 7 = 12):</b> “Look at the ringed counter. Did Joud count it?”</li><li><b>Choosing 3 + 8:</b> “Are 3 and 8 only 1 apart?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: near doubles to 5 + 4 with counters. Leave 9 + 10 and the true or false (★★★) until doubles are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 8: double 7 is 14, 1 more is 15. Shows: uses a double.</li><li>10 is double 4 and 1 more: False (it is 9). Shows: reasons with a near double.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 6 + 7 = 12: “True or false? How do you know?” (False: double 6 is 12, and 7 is 1 more than 6, so 13.)</p>""",
+<h4>Show call</h4><p>Show Joud's 6 + 7 = 12: “True or false? How do you know?” (False: double 6 is 12, and 7 is 1 more than 6, so 13.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___.” “1 more is ___.” “___ + ___ is double ___ and 1 more.”</p><h4>Support</h4><p>Counters in 2 colors, ten frames, dominoes, a number track.</p>""",
 }
@@ -168,10 +168,10 @@ notes = {
             note(5, 6, you=False, say="“Double 5 is 10: a full ten frame. 1 more is 11.”")],
     "wedo": [note(2, 3, you=False),
              note(4, 5, you=False),
-             _gd(intro="In this problem Tiny says 6 + 7 = 12.", steps=["Double 6 is 12.", "7 is 1 more than 6.", "1 more than 12 is 13.", "Circle False."],
-                 tools=[CNT(6, 7)], point="Tiny found the double but forgot the extra counter: 6 + 7 is double 6 and 1 more, 13.",
-                 ell="Thumbs down for false. Frame: “Tiny is wrong. 6 + 7 = 13.”", tier2="Build 6 and 7 in 2 rows; touch the extra counter.",
-                 watch="Agreeing with Tiny. Response: “Count the ringed counter too.”"),
+             _gd(intro="In this problem Joud says 6 + 7 = 12.", steps=["Double 6 is 12.", "7 is 1 more than 6.", "1 more than 12 is 13.", "Circle False."],
+                 tools=[CNT(6, 7)], point="Joud found the double but forgot the extra counter: 6 + 7 is double 6 and 1 more, 13.",
+                 ell="Thumbs down for false. Frame: “Joud is wrong. 6 + 7 = 13.”", tier2="Build 6 and 7 in 2 rows; touch the extra counter.",
+                 watch="Agreeing with Joud. Response: “Count the ringed counter too.”"),
              _gd(intro="In this problem we find the near double.", steps=["Look at each pair.", "Find 2 numbers 1 apart.", "3 and 4: circle 3 + 4."],
                  tools=[DOTS(3, 4)], point="A near double has 2 numbers that are 1 apart. 3 + 3 is a double; 3 + 8 is not near.",
                  ell="Frame: “3 and 4 are 1 apart.”", tier2="Build each pair with cubes and compare the towers.",
@@ -240,8 +240,8 @@ add_support(L, {
     "ido": [ND(3, 4), ND(5, 6, "“Double 5 is 10, a full ten frame. 1 more is 11.”")],
     "wedo": [
         ND(2, 3), ND(4, 5),
-        S(["Make towers of 6 and 7 cubes side by side.", "Snap 1 cube off the 7: now double 6 is 12.", "Put it back: 13. Tiny forgot it."],
-          ["Draw 2 rows: 6 dots and 7 dots.", "Ring the extra dot.", "12 and the ringed dot: 13. Circle False."], "“Tiny found the double but forgot the 1 more.”", [CNT(6, 7)]),
+        S(["Make towers of 6 and 7 cubes side by side.", "Snap 1 cube off the 7: now double 6 is 12.", "Put it back: 13. Joud forgot it."],
+          ["Draw 2 rows: 6 dots and 7 dots.", "Ring the extra dot.", "12 and the ringed dot: 13. Circle False."], "“Joud found the double but forgot the 1 more.”", [CNT(6, 7)]),
         S(["Build each pair with 2 cube towers: 3 and 3, 3 and 4, 3 and 8.", "Stand the towers side by side.", "Only 3 and 4 differ by 1 cube."],
           ["Draw dot rows for each pair.", "Line them up.", "Ring the pair with 1 extra dot: 3 + 4."], "“A near double has 2 numbers 1 apart.”", [DOTS(3, 4), {"k": "compare", "a": 3, "b": 4}]),
     ],
@@ -367,7 +367,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Say the number sentence.', frame='2 + 2 = ___.', correct_when='Says it (or points while the adult says it): 2 + 2 = 4. 1 more: 2 + 3 = 5.', tool={'k': 'counters', 'n': 5, 'rows': 3}),
         dict(mode='say', prompt='Say the number sentence.', frame='4 + 4 = ___.', correct_when='Says it (or points while the adult says it): 4 + 4 = 8. 1 more: 4 + 5 = 9.', tool={'k': 'counters', 'n': 9, 'rows': 5}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Double 6 is 12. 1 more is 13. 6 + 7 = 13.', tool={'k': 'cube', 'towers': [6, 7]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Double 6 is 12. 1 more is 13. 6 + 7 = 13.', tool={'k': 'cube', 'towers': [6, 7]}),
         dict(mode='point', prompt='Point to the near double.', correct_when='Points to 3 + 4', tool={'k': 'cube', 'towers': [3, 4]}),
     ],
     "youdo": [

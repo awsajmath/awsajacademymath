@@ -1,0 +1,392 @@
+{
+ "warm-0": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 2. That is the hour.",
+   "2 o’clock: yes.",
+   "Half past 2: no. The long hand is not on 6.",
+   "So circle 2 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 2 o’clock."
+  ],
+  "answer": "The time is 2 o’clock. Circle 2 o’clock."
+ },
+ "warm-1": {
+  "goal": "We find: the money in 25 dh, 10 dh, 10 dh, 1 dh, 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25.",
+   "Count on 10, 10: 35, 45.",
+   "Count on 1, 1: 46, 47.",
+   "So the money is 47 dirhams."
+  ],
+  "why": "25 + 10 + 10 + 1 + 1 = 47.",
+  "say": [
+   "Start with the greatest coin.",
+   "25, 35, 45, 46, 47.",
+   "There are 47 dirhams."
+  ],
+  "answer": "The money is 47 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 7 jumps. The pencil is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The pencil is 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: how many stickers Ali has now.",
+  "steps": [
+   "Read the story two times. Circle 34 and 25.",
+   "Draw a Put together bar. The parts are 34 and 25. The whole is the ? box.",
+   "Add the parts: 34 + 25.",
+   "So 34 + 25 = 59. Ali has 59 stickers now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 59 − 25 = 34.",
+  "say": [
+   "The whole is missing.",
+   "34 + 25 = 59.",
+   "Ali has 59 stickers now."
+  ],
+  "answer": "Ali has 59 stickers now."
+ },
+ "pre-0": {
+  "goal": "We find: the next number when we count in 3s: 12, 15, 18, ?",
+  "steps": [
+   "Each number is 3 more.",
+   "18 + 3 = 21.",
+   "So the numbers are 12, 15, 18, 21."
+  ],
+  "why": "21 is 3 more than 18.",
+  "say": [
+   "Add 3 each time.",
+   "18 + 3 = 21.",
+   "12, 15, 18, 21."
+  ],
+  "answer": "The numbers are 12, 15, 18, 21."
+ },
+ "pre-1": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "That is 5 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "5 jumps of 3 land on 15.",
+  "say": [
+   "5 groups of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 3?",
+  "steps": [
+   "Each circle is one group of 3.",
+   "Count the circles: 1, 2, 3, 4.",
+   "So there are 4 groups of 3."
+  ],
+  "why": "There are 4 circles with 3 in each, so 4 groups of 3.",
+  "say": [
+   "Each circle is 1 group of 3.",
+   "Count the circles.",
+   "There are 4 groups of 3."
+  ],
+  "answer": "There are 4 groups of 3."
+ },
+ "ido-0": {
+  "goal": "We find: 4 facts for the array of 4 groups of 3.",
+  "steps": [
+   "Each column is a group of 3. There are 4 columns.",
+   "Count in 3s, 4 times: 3, 6, 9, 12. 4 × 3 = 12.",
+   "Read the rows: 3 rows of 4. 3 × 4 = 12.",
+   "12 in groups of 3 makes 4 groups. 12 ÷ 3 = 4.",
+   "12 in groups of 4 makes 3 groups. 12 ÷ 4 = 3.",
+   "So 4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3."
+  ],
+  "why": "All 4 facts use the same 12 counters: 4 columns of 3.",
+  "say": [
+   "4 × 3 = 12.",
+   "3 × 4 = 12.",
+   "12 ÷ 3 = 4.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, and 12 ÷ 4 = 3."
+ },
+ "ido-1": {
+  "goal": "We find: what is 12 × 3? We use 10 × 3 and 2 × 3.",
+  "steps": [
+   "12 groups of 3 is 10 groups and 2 more groups.",
+   "10 × 3 = 30.",
+   "2 × 3 = 6.",
+   "Add: 30 + 6 = 36.",
+   "So 10 × 3 = 30, 2 × 3 = 6, and 12 × 3 = 36."
+  ],
+  "why": "10 groups of 3 and 2 groups of 3 make 12 groups: 30 + 6 = 36.",
+  "say": [
+   "12 groups is 10 and 2.",
+   "10 × 3 = 30.",
+   "2 × 3 = 6.",
+   "30 + 6 = 36."
+  ],
+  "answer": "12 × 3 = 36."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers on the track when we count in 3s.",
+  "steps": [
+   "Start at 3. Each number is 3 more.",
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "Keep going: 21, 24, 27, 30, 33, 36.",
+   "Check: 12, 18, 27 and 33 are in our count. It fits.",
+   "So the missing numbers are 9, 15, 21, 24, 30, 36."
+  ],
+  "why": "Each box is 3 more than the one before, up to 12 × 3 = 36.",
+  "say": [
+   "Add 3 each time.",
+   "3, 6, 9, 12, 15, 18.",
+   "21, 24, 27, 30, 33, 36."
+  ],
+  "answer": "The missing numbers are 9, 15, 21, 24, 30, 36."
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters? We write the × fact.",
+  "steps": [
+   "Count the groups: 7.",
+   "Each group has 3.",
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "So there are 21 counters. 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "7 groups, 3 in each.",
+   "Count in 3s.",
+   "7 × 3 = 21."
+  ],
+  "answer": "There are 21 counters."
+ },
+ "wedo-2": {
+  "goal": "We decide: which numbers to shade for the 3 times table.",
+  "steps": [
+   "Start at 3. Shade it.",
+   "Count on 3 each time: 6, 9, 12, 15.",
+   "Keep going: 18, 21, 24, 27, 30.",
+   "Stop at 30. Every third number is shaded.",
+   "So shade 3, 6, 9, 12, 15, 18, 21, 24, 27, 30."
+  ],
+  "why": "We add 3 each time, so these are the multiples of 3 up to 30.",
+  "say": [
+   "Shade every third number.",
+   "3, 6, 9, 12, 15.",
+   "18, 21, 24, 27, 30."
+  ],
+  "answer": "We shade 3, 6, 9, 12, 15, 18, 21, 24, 27, 30."
+ },
+ "wedo-3": {
+  "goal": "We find: ? × 3 = 27, 18 ÷ 3 = ?, 3 × ? = 30",
+  "steps": [
+   "Count in 3s to 27: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "That is 9 jumps. 9 × 3 = 27.",
+   "18 ÷ 3: we passed 18 at 6 jumps of 3.",
+   "Keep counting: 30. That is 10 jumps. 3 × 10 = 30.",
+   "So 9 × 3 = 27, 18 ÷ 3 = 6, 3 × 10 = 30."
+  ],
+  "why": "9 × 3 = 27, 6 × 3 = 18, and 10 × 3 = 30.",
+  "say": [
+   "Count in 3s.",
+   "9 × 3 = 27.",
+   "18 ÷ 3 = 6.",
+   "3 × 10 = 30."
+  ],
+  "answer": "9 × 3 = 27, 18 ÷ 3 = 6, and 3 × 10 = 30."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 3? We write the × fact.",
+  "steps": [
+   "Count the groups: 5.",
+   "Each group has 3.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "So 5 groups of 3 = 15. 5 × 3 = 15."
+  ],
+  "why": "5 jumps of 3 land on 15.",
+  "say": [
+   "5 groups, 3 in each.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 groups of 3 = 15, so 5 × 3 = 15."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers when we count in 3s from 0.",
+  "steps": [
+   "Start at 0. Each number is 3 more.",
+   "6 + 3 = 9. 9 + 3 = 12.",
+   "Check: 12 + 3 = 15. It fits.",
+   "15 + 3 = 18. 18 + 3 = 21.",
+   "So the missing numbers are 9, 12, 18, 21."
+  ],
+  "why": "Each number is 3 more: 0, 3, 6, 9, 12, 15, 18, 21.",
+  "say": [
+   "Add 3 each time.",
+   "0, 3, 6, 9, 12.",
+   "15, 18, 21."
+  ],
+  "answer": "The missing numbers are 9, 12, 18, 21."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × 3 = ?, 6 × 3 = ?, 10 × 3 = ?",
+  "steps": [
+   "Count in 3s, 2 times: 3, 6. 2 × 3 = 6.",
+   "Keep counting to 6 jumps: 9, 12, 15, 18.",
+   "6 jumps land on 18. 6 × 3 = 18.",
+   "Keep counting to 10 jumps: 21, 24, 27, 30.",
+   "10 jumps land on 30. 10 × 3 = 30.",
+   "So 2 × 3 = 6, 6 × 3 = 18, 10 × 3 = 30."
+  ],
+  "why": "2, 6 and 10 jumps of 3 land on 6, 18 and 30.",
+  "say": [
+   "Count in 3s.",
+   "2 × 3 = 6.",
+   "6 × 3 = 18.",
+   "10 × 3 = 30."
+  ],
+  "answer": "2 × 3 = 6, 6 × 3 = 18, and 10 × 3 = 30."
+ },
+ "youdo-3": {
+  "goal": "We find: one × fact and one ÷ fact for the array.",
+  "steps": [
+   "Count the rows: 3. Count the columns: 5.",
+   "Each column has 3. Count in 3s: 3, 6, 9, 12, 15.",
+   "5 columns of 3: 5 × 3 = 15.",
+   "15 in groups of 3 makes 5 groups: 15 ÷ 3 = 5.",
+   "So 5 × 3 = 15 and 15 ÷ 3 = 5."
+  ],
+  "why": "15 counters make 5 columns of 3, so 5 × 3 = 15 and 15 ÷ 3 = 5.",
+  "say": [
+   "5 columns of 3.",
+   "5 × 3 = 15.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "5 × 3 = 15 and 15 ÷ 3 = 5."
+ },
+ "youdo-4": {
+  "goal": "We find: ? ÷ 3 = 5, 3 × ? = 24, ? × 3 = 0",
+  "steps": [
+   "? ÷ 3 = 5 means 5 groups of 3: 3, 6, 9, 12, 15.",
+   "The whole is 15.",
+   "Count in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "That is 8 jumps.",
+   "0 groups of 3 is 0.",
+   "So 15 ÷ 3 = 5, 3 × 8 = 24, 0 × 3 = 0."
+  ],
+  "why": "5 × 3 = 15, 8 × 3 = 24, and 0 groups of 3 is 0.",
+  "say": [
+   "15 ÷ 3 = 5.",
+   "3 × 8 = 24.",
+   "0 groups of 3 is 0."
+  ],
+  "answer": "15 ÷ 3 = 5, 3 × 8 = 24, and 0 × 3 = 0."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing value of the bar.",
+  "steps": [
+   "Count the parts: 6.",
+   "Each part is 3.",
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "So 6 × 3 = 18. The missing value is 18."
+  ],
+  "why": "6 parts of 3 make 18.",
+  "say": [
+   "6 parts of 3.",
+   "3, 6, 9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "The missing value is 18."
+ },
+ "youdo-6": {
+  "goal": "We decide: who has more, Mo or Eman? We circle it.",
+  "steps": [
+   "Mo has 7 packets of 3. Multiply: 7 × 3.",
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "Eman has 3 packets of 9: 9 + 9 + 9 = 27.",
+   "Compare: 27 is more than 21.",
+   "So Mo has 21 and Eman has 27. Eman has more. Circle Eman."
+  ],
+  "why": "3 × 9 = 27 is more than 7 × 3 = 21.",
+  "say": [
+   "7 × 3 = 21.",
+   "9 + 9 + 9 = 27.",
+   "27 is more than 21.",
+   "Eman has more."
+  ],
+  "answer": "Mo has 21 and Eman has 27, so Eman has more."
+ },
+ "youdo-7": {
+  "goal": "We find: 13 × 3, 11 × 3 and 3 × 15, using 12 × 3 = 36.",
+  "steps": [
+   "Start at 12 × 3 = 36.",
+   "13 × 3 is 1 more group of 3: 36 + 3 = 39.",
+   "11 × 3 is 1 fewer group of 3: 36 − 3 = 33.",
+   "3 × 15 is the same as 15 × 3: 3 more groups of 3.",
+   "3 more 3s is 9. 36 + 9 = 45.",
+   "So 13 × 3 = 39, 11 × 3 = 33, 3 × 15 = 45."
+  ],
+  "why": "One more 3 is 39, one fewer 3 is 33, and 3 more 3s is 45.",
+  "say": [
+   "12 × 3 = 36.",
+   "13 × 3 = 39.",
+   "11 × 3 = 33.",
+   "3 × 15 = 45."
+  ],
+  "answer": "13 × 3 = 39, 11 × 3 = 33, and 3 × 15 = 45."
+ },
+ "exit-0": {
+  "goal": "We find: one × fact and one ÷ fact for 6 groups of 3.",
+  "steps": [
+   "Each column is a group of 3. There are 6 columns.",
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "6 columns of 3: 6 × 3 = 18.",
+   "18 in groups of 3 makes 6 groups: 18 ÷ 3 = 6.",
+   "So 6 × 3 = 18 and 18 ÷ 3 = 6."
+  ],
+  "why": "18 counters make 6 groups of 3.",
+  "say": [
+   "6 groups of 3.",
+   "6 × 3 = 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "6 × 3 = 18 and 18 ÷ 3 = 6."
+ },
+ "exit-1": {
+  "goal": "We find: 14 × 3, using 12 × 3 = 36.",
+  "steps": [
+   "14 groups of 3 is 12 groups and 2 more groups.",
+   "12 × 3 = 36.",
+   "2 more groups: 2 × 3 = 6.",
+   "Add: 36 + 6 = 42.",
+   "So 14 × 3 = 36 + 6 = 42."
+  ],
+  "why": "12 groups of 3 and 2 more groups make 14 groups: 36 + 6 = 42.",
+  "say": [
+   "12 × 3 = 36.",
+   "2 × 3 = 6.",
+   "36 + 6 = 42.",
+   "14 × 3 = 42."
+  ],
+  "answer": "14 × 3 = 42."
+ }
+}

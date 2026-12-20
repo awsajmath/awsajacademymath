@@ -55,7 +55,7 @@ L = dict(
         dict(wide=True, prompt="Round 7,800 to the nearest 1,000.", svg=RL(7000, 7800), work=STEM, a="8,000 (200 to 8,000, 800 to 7,000)"),
         dict(prompt="This is 1,602. Look at the hundreds. Round to the nearest 1,000.", svg=pv4(1, 6, 0, 2), work=big(BOX), a="2,000 (6 hundreds: the next thousand)"),
         dict(prompt="Circle the numbers that round to 4,000.", work=choices(["3,300", "3,850", "4,230", "4,800"]), a="3,850 and 4,230"),
-        dict(prompt="Tiny says 6,432 rounds to 5,000. Is Tiny correct?", work=choices(["Yes", "No"]) + big(f"6,432 rounds to {BOX}"),
+        dict(prompt="Rania says 6,432 rounds to 5,000. Is Rania correct?", work=choices(["Yes", "No"]) + big(f"6,432 rounds to {BOX}"),
              a="No. 6,432 is between 6,000 and 7,000. It rounds to 6,000."),
     ],
     youdo=[
@@ -97,7 +97,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>2,400 on the line: 4 jumps to 2,000, 6 jumps to 3,000: 2,000.</li><li>5,750 past halfway: 6,000.</li><li>4,351 on the chart: 3 hundreds, so the thousand before: 4,000.</li></ol>
 <h4>Watch for</h4><ul><li><b>Looks at the thousands digit:</b> “For the nearest 1,000, look at the hundreds.”</li><li><b>Rounds to 100 by habit (5,750 → 5,800):</b> “Nearest 1,000. The answer ends in 000.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names the two thousands; partner B says “It is closer to ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>7,800 → 7,000:</b> “200 to 8,000, 800 to 7,000. Which is less?”</li><li><b>Tiny (6,432 → 5,000):</b> “Which two thousands is 6,432 between?”</li></ul>
+<h4>Watch for</h4><ul><li><b>7,800 → 7,000:</b> “200 to 8,000, 800 to 7,000. Which is less?”</li><li><b>Rania (6,432 → 5,000):</b> “Which two thousands is 6,432 between?”</li></ul>
 <h4>If stuck</h4><p>Give a line with only the two thousands and halfway. Forced choice: “Closer to 2,000 or 3,000?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines 0 to 10,000 and place value charts on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: two thousands, the line, closer, then the hundreds rule. Leave the missing digit and Noor until nearest 1,000 is secure.</p>""",
@@ -167,11 +167,11 @@ finish(L, {
              ell="Frame: “___ rounds to ___.”", tier2="Place each number on a line 3,000 to 5,000.",
              watch="Circling only 4,230 (starts with 4). Response: “3,850: is it closer to 3,000 or 4,000?”",
              tools=[{"k": "numberline", "from": 3000, "to": 5000, "step": 100, "labels": [3000, 3500, 4000, 4500, 5000], "marks": [3300, 3850, 4230, 4800]}]),
-        dict(intro="In this problem we check Tiny.", point="6,432 is between 6,000 and 7,000: it rounds to 6,000.",
+        dict(intro="In this problem we check Rania.", point="6,432 is between 6,000 and 7,000: it rounds to 6,000.",
              steps=["The two thousands: 6,000 and 7,000.", "Hundreds digit 4: the thousand before.", "6,000. Circle No."],
-             say="“Is 5,000 next to 6,432?”", student="“Tiny is not correct. It rounds to 6,000.”",
-             ell="Frame: “Tiny is not correct because ___.”", tier2="Show 6,432 on a line 6,000 to 7,000.",
-             watch="Agreeing with Tiny (“round down” takes 1 off). Response: “Rounding gives the closer thousand, not 1 less.”",
+             say="“Is 5,000 next to 6,432?”", student="“Rania is not correct. It rounds to 6,000.”",
+             ell="Frame: “Rania is not correct because ___.”", tier2="Show 6,432 on a line 6,000 to 7,000.",
+             watch="Agreeing with Rania (“round down” takes 1 off). Response: “Rounding gives the closer thousand, not 1 less.”",
              tools=[NL(6000, 7000, 6432)], reveals="Whether the student uses the two thousands."),
     ],
     "youdo": [

@@ -1,0 +1,388 @@
+{
+ "warm-3": {
+  "goal": "We find: 1/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1/4 is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1/4 of 20 = 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1/4 is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1/4 of 20 is 5."
+  ],
+  "answer": "1/4 of 20 = 5."
+ },
+ "warm-1": {
+  "goal": "We find: 6 squared.",
+  "steps": [
+   "6 squared means 6 × 6: 6 rows of 6.",
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "So 6 squared = 6 × 6 = 36."
+  ],
+  "why": "6 rows of 6 make a square of 36.",
+  "say": [
+   "6 squared is 6 × 6.",
+   "6 rows of 6.",
+   "6 squared is 36."
+  ],
+  "answer": "6 squared is 36."
+ },
+ "ido-0": {
+  "goal": "We find: 2 × 2 × 2, and which number of cubes makes a big cube.",
+  "steps": [
+   "6 small cubes cannot make a big cube.",
+   "8 small cubes can: 2 along each edge.",
+   "1 layer is 2 × 2 = 4.",
+   "2 layers: 4 × 2.",
+   "So 2 × 2 × 2 = 8."
+  ],
+  "why": "2 layers of 4 cubes make 8, a cube number.",
+  "say": [
+   "A cube has the same number",
+   "along each edge.",
+   "2 × 2 × 2 = 8."
+  ],
+  "answer": "2 × 2 × 2 = 8, so 8 is a cube number."
+ },
+ "ido-1": {
+  "goal": "We find: 4³.",
+  "steps": [
+   "4³ means 4 × 4 × 4.",
+   "1 layer is 4 rows of 4: 4 × 4 = 16.",
+   "There are 4 layers: 16 × 4.",
+   "So 4³ = 16 × 4 = 64."
+  ],
+  "why": "4 layers of 16 cubes make 64.",
+  "say": [
+   "1 layer is 4 × 4.",
+   "There are 4 layers.",
+   "4 cubed is 64."
+  ],
+  "answer": "4³ = 64."
+ },
+ "ido-2": {
+  "goal": "We find: 8³ in 2 steps.",
+  "steps": [
+   "8³ means 8 × 8 × 8.",
+   "Step 1: 8 × 8 = 64.",
+   "Step 2: 64 × 8. 60 × 8 = 480 and 4 × 8 = 32.",
+   "So 8³ = 64 × 8 = 512."
+  ],
+  "why": "8 × 8 = 64. Then 64 × 8 is 480 + 32, which is 512.",
+  "say": [
+   "I find 8 × 8 first.",
+   "Then × 8 again.",
+   "8 cubed is 512."
+  ],
+  "answer": "8 × 8 = 64 and 8³ = 512."
+ },
+ "wedo-0": {
+  "goal": "We find: 3³, counting 1 layer and then all the layers.",
+  "steps": [
+   "3³ means 3 × 3 × 3.",
+   "1 layer is 3 rows of 3: 3 × 3 = 9.",
+   "There are 3 layers: 9 × 3.",
+   "So 3³ = 9 × 3 = 27."
+  ],
+  "why": "3 layers of 9 cubes make 27.",
+  "say": [
+   "1 layer is 3 × 3.",
+   "There are 3 layers.",
+   "3 cubed is 27."
+  ],
+  "answer": "3³ = 27."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Maha right that 5³ = 5 × 3 = 15?",
+  "steps": [
+   "The small 3 means 3 fives multiplied.",
+   "5³ is 5 × 5 × 5, not 5 × 3.",
+   "5 × 5 = 25. Then 25 × 5.",
+   "So circle False. 5³ = 125."
+  ],
+  "why": "5 × 5 × 5 = 125. Maha did 5 × 3.",
+  "say": [
+   "The small 3 means",
+   "3 fives multiplied.",
+   "5 cubed is 125."
+  ],
+  "answer": "False. 5³ = 5 × 5 × 5 = 125."
+ },
+ "wedo-2": {
+  "goal": "We decide: which is the same as 2³?",
+  "steps": [
+   "The small 3 means 3 twos multiplied.",
+   "a) 2 × 3 has only one 2. No.",
+   "b) 2 × 2 has 2 twos. No.",
+   "c) 2 × 2 × 2 has 3 twos. Yes.",
+   "d) 3 × 3 has no 2s. No.",
+   "So circle c) 2 × 2 × 2."
+  ],
+  "why": "2³ means 2 × 2 × 2: 3 twos multiplied.",
+  "say": [
+   "2 cubed means",
+   "3 twos multiplied.",
+   "It is 2 × 2 × 2."
+  ],
+  "answer": "c) 2 × 2 × 2 is the same as 2³."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is greater, 3² or 2³?",
+  "steps": [
+   "3² means 3 × 3 = 9.",
+   "2³ means 2 × 2 × 2 = 8.",
+   "Compare: 9 is greater than 8.",
+   "So 3² > 2³."
+  ],
+  "why": "3 × 3 = 9 and 2 × 2 × 2 = 8. 9 > 8.",
+  "say": [
+   "3 squared is 9.",
+   "2 cubed is 8.",
+   "9 is greater than 8."
+  ],
+  "answer": "3² > 2³ (9 > 8)."
+ },
+ "youdo-0": {
+  "goal": "We find: the cubes in 1 layer, then in all 3 layers.",
+  "steps": [
+   "1 layer is 3 rows of 3.",
+   "3 × 3 = 9 cubes in 1 layer.",
+   "There are 3 layers: 9 × 3.",
+   "So 1 layer has 9 cubes, and 3 layers have 27 cubes."
+  ],
+  "why": "3 layers of 9 cubes is 27 cubes.",
+  "say": [
+   "I count 1 layer.",
+   "1 layer is 9 cubes.",
+   "3 layers are 27 cubes."
+  ],
+  "answer": "1 layer has 9 cubes. 3 layers have 27 cubes."
+ },
+ "youdo-1": {
+  "goal": "We find: 1³.",
+  "steps": [
+   "1³ means 1 × 1 × 1. We multiply, we do not add.",
+   "1 × 1 = 1.",
+   "Then 1 × 1 again.",
+   "So 1 × 1 × 1 = 1."
+  ],
+  "why": "1 times 1 is always 1, so 1 is a cube number.",
+  "say": [
+   "I multiply, I do not add.",
+   "1 × 1 × 1 = 1.",
+   "1 is a cube number."
+  ],
+  "answer": "1³ = 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 5³ in 2 steps.",
+  "steps": [
+   "5³ means 5 × 5 × 5.",
+   "1 layer is 5 rows of 5: 5 × 5 = 25.",
+   "There are 5 layers: 25 × 5.",
+   "So 5³ = 25 × 5 = 125."
+  ],
+  "why": "5 layers of 25 cubes make 125.",
+  "say": [
+   "1 layer is 5 × 5.",
+   "There are 5 layers.",
+   "5 cubed is 125."
+  ],
+  "answer": "5³ = 125."
+ },
+ "youdo-3": {
+  "goal": "We find: 6³ in 2 steps.",
+  "steps": [
+   "6³ means 6 × 6 × 6.",
+   "Step 1: 6 × 6 = 36.",
+   "Step 2: 36 × 6. 30 × 6 = 180 and 6 × 6 = 36.",
+   "So 6³ = 36 × 6 = 216."
+  ],
+  "why": "6 × 6 = 36. Then 36 × 6 is 180 + 36, which is 216.",
+  "say": [
+   "6 × 6 first.",
+   "Then × 6 again.",
+   "6 cubed is 216."
+  ],
+  "answer": "6 × 6 = 36 and 6³ = 216."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are cube numbers?",
+  "steps": [
+   "A cube number is a number × itself × itself.",
+   "The first cube numbers are 1, 8, 27, 64.",
+   "a) 8 = 2 × 2 × 2. Yes. b) 9 is not a cube.",
+   "c) 27 = 3 × 3 × 3. Yes. d) 36 is not a cube.",
+   "So circle a) 8 and c) 27."
+  ],
+  "why": "2 × 2 × 2 = 8 and 3 × 3 × 3 = 27. 9 and 36 are square numbers.",
+  "say": [
+   "A cube number is a number",
+   "× itself × itself.",
+   "Circle 8 and 27."
+  ],
+  "answer": "a) 8 and c) 27 are cube numbers."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Khadija right that 1³ is 1 and 3³ is 9?",
+  "steps": [
+   "1³ = 1 × 1 × 1 = 1. That part is right.",
+   "3³ means 3 × 3 × 3, not 3 × 3.",
+   "3 × 3 = 9. Then 9 × 3.",
+   "So circle False. 3³ = 27."
+  ],
+  "why": "3 × 3 × 3 = 27. Khadija did 3 × 3.",
+  "say": [
+   "3 cubed: 3 × 3 × 3.",
+   "1 cubed is 1.",
+   "3 cubed is 27."
+  ],
+  "answer": "False. 1³ = 1, but 3³ = 27."
+ },
+ "exit-0": {
+  "goal": "We find: 7³ in 2 steps.",
+  "steps": [
+   "7³ means 7 × 7 × 7.",
+   "1 layer is 7 rows of 7: 7 × 7 = 49.",
+   "There are 7 layers: 49 × 7. That is 280 + 63.",
+   "So 7³ = 343. 343 is a cube number."
+  ],
+  "why": "7 layers of 49 cubes make 343.",
+  "say": [
+   "1 layer is 7 × 7.",
+   "There are 7 layers.",
+   "7 cubed is 343."
+  ],
+  "answer": "7 × 7 = 49 and 49 × 7 = 343, so 343 is a cube number.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 4³ = 12 true or false?",
+  "steps": [
+   "The small 3 never means × 3.",
+   "4³ means 4 × 4 × 4.",
+   "4 × 4 = 16. Then 16 × 4.",
+   "So circle False. 4³ = 64."
+  ],
+  "why": "4 × 4 × 4 = 64. 4 × 3 = 12 is a different calculation.",
+  "say": [
+   "The small 3 never means × 3.",
+   "4 × 4 × 4.",
+   "4 cubed is 64."
+  ],
+  "answer": "False. 4³ = 64.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how many small cubes are in the box.",
+  "steps": [
+   "1 layer has 5 rows of 5.",
+   "1 layer: 5 × 5 = 25 small cubes.",
+   "There are 5 layers: 25 × 5.",
+   "So there are 125 small cubes in the box."
+  ],
+  "why": "5 layers of 25 cubes is 125. That is 5³.",
+  "say": [
+   "1 layer is 5 × 5.",
+   "There are 5 layers.",
+   "125 small cubes."
+  ],
+  "answer": "There are 125 small cubes in the box."
+ },
+ "youdo-7": {
+  "goal": "We find: the number that cubed makes 1,000.",
+  "steps": [
+   "Guess a number, then check it.",
+   "Try 10: 10 × 10 = 100.",
+   "Then 100 × 10 = 1,000. It works.",
+   "So 10³ = 1,000."
+  ],
+  "why": "10 × 10 × 10 = 1,000.",
+  "say": [
+   "I guess a number, then check.",
+   "10 × 10 = 100.",
+   "10 cubed is 1,000."
+  ],
+  "answer": "The missing number is 10."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 6 = ?",
+  "steps": [
+   "Count in 6s, 6 times: 6, 12, 18, 24, 30, 36.",
+   "That is 6 jumps.",
+   "So 6 × 6 = 36."
+  ],
+  "why": "6 jumps of 6 land on 36.",
+  "say": [
+   "Count in 6s, 6 times.",
+   "6, 12, 18, 24, 30, 36.",
+   "6 × 6 = 36."
+  ],
+  "answer": "6 × 6 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 3 squared. 3 squared means 3 × 3.",
+  "steps": [
+   "The small 2 means 2 threes multiplied.",
+   "3 × 3 is 3 rows of 3: 3, 6, 9.",
+   "So 3 squared is 9."
+  ],
+  "why": "3 rows of 3 make a 3 by 3 square: 9.",
+  "say": [
+   "3 × 3 = 9.",
+   "3 squared is 9."
+  ],
+  "answer": "3 squared is 9."
+ },
+ "pre-2": {
+  "goal": "We find: 16 × 4 = .",
+  "steps": [
+   "Write 16 with 4 under the ones.",
+   "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",
+   "Tens: 1 × 4 = 4. 4 + 2 = 6.",
+   "So 16 × 4 = 64."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "16 × 4 = 64."
+  ],
+  "answer": "16 × 4 = 64."
+ },
+ "warm-2": {
+  "goal": "We find: 476 + 315.",
+  "steps": [
+   "Write 476 and 315 in a chart, ones under ones.",
+   "Ones: 6 + 5 = 11. Write 1, exchange 10 ones for 1 ten.",
+   "Tens: 7 + 1 + the exchanged 1 = 9.",
+   "Hundreds: 4 + 3 = 7.",
+   "So 476 + 315 = 791."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "476 + 315 = 791."
+  ],
+  "answer": "476 + 315 = 791."
+ }
+}

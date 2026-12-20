@@ -1,0 +1,92 @@
+{
+ "warm-3": {
+  "goal": "We find: 3 + 4 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5, 6, 7.",
+   "So 3 + 4 = 7."
+  ],
+  "why": "3 and 4 more make 7.",
+  "say": [
+   "3 and 4 more.",
+   "I count them all.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 4 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "warm-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "pre-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "The pencil is 2 cubes.",
+   "The book is 7 cubes.",
+   "7 is more than 2.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes means heavier.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "The apple is 3 cubes.",
+   "The can is 6 cubes.",
+   "6 is more than 3.",
+   "So circle the can. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes means heavier.",
+   "The can is heavier."
+  ],
+  "answer": "The can is heavier.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ }
+}

@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "6 is 2 times 3, not 3 plus 3.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dalal right?",
    "look_for": {
     "right": "No. 252 ÷ 6 = 42",
-    "mistake": "Agrees with Tiny: splits 6 as 3 + 3."
+    "mistake": "Agrees with Dalal: splits 6 as 3 + 3."
    }
   },
   {
@@ -105,7 +105,7 @@
    "say": "8 is 2 × 4 and also 2 × 2 × 2.",
    "ask": "Who is right?",
    "look_for": {
-    "right": "Both: Mo gets 84, then 21. Rosie gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
+    "right": "Both: Mo gets 84, then 21. Reem gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
     "mistake": "Circles Mo only: thinks there is only one way to split 8."
    }
   },

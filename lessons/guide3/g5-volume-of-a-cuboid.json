@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Let's check what Tiny did with the 3 lengths.",
+   "say": "Let's check what Tariq did with the 3 lengths.",
    "ask": "What is 10 × 2 × 3?",
    "look_for": {
     "right": "No. Volume is cubes: multiply. 10 × 2 × 3 = 60 cm³.",

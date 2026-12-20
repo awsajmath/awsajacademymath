@@ -2,7 +2,7 @@
 Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 5 teaching slides, worksheet and its Guide D teaching guide.
 Kindergarten support-block lesson. Check the groups are equal, say “3 groups of 2”, then write one number for each group
 and add: 2 + 2 + 2 = 6 in all. Count in the group size (2s, 5s, 10s) to find the total. No × sign and no word
-“times” yet. Jack's error: the groups must be equal to add this way. Year build yb40 (24 Nov)."""
+“times” yet. Jassim's error: the groups must be equal to add this way. Year build yb40 (24 Nov)."""
 import svg
 from defs._k_w09 import trk
 from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, pick, TF, wq, Wm, nc, calc, mc, choices, plates, rods,
@@ -60,7 +60,7 @@ L = dict(
              a="B", notes="3 + 3 is 2 groups of 3. B has 2 plates with 3 on each."),
         dict(prompt="Add the groups. Count in 2s.", svg=P([2, 2, 2, 2, 2], kind="ball", s=30), work=fr("2 + 2 + 2 + 2 + 2 = {B}"), a="10",
              notes="5 groups of 2. Count in 2s: 2, 4, 6, 8, 10."),
-        dict(prompt="Jack says: “Each plate has 2. There are 8 sweets.” Circle True or False.", svg=P([2, 3, 2, 2]), work=TF,
+        dict(prompt="Jassim says: “Each plate has 2. There are 8 sweets.” Circle True or False.", svg=P([2, 3, 2, 2]), work=TF,
              a="False. The groups are not equal. 2 + 3 + 2 + 2 = 9.",
              notes="One plate has 3, so not every plate has 2. The groups are not equal. The total is 9, not 8."),
     ],
@@ -72,7 +72,7 @@ L = dict(
         dict(stars=2, prompt="Write the number sentence.", svg=P([5, 5, 5], kind="star", s=30), work=fr("{B} + {B} + {B} = {B}"), a="5 + 5 + 5 = 15"),
         dict(wide=True, stars=2, prompt="Circle all the pictures with equal groups.",
              svg=labeled([P([2, 2, 2], s=24), P([3, 1, 2], s=24), P([4, 4], s=24)], gap=40), work=choices(["A", "B", "C"]), a="A and C"),
-        dict(wide=True, stars=3, prompt="Tiny says: “10 + 10 and 5 + 5 + 5 + 5 make the same total.” Circle True or False.",
+        dict(wide=True, stars=3, prompt="Laith says: “10 + 10 and 5 + 5 + 5 + 5 make the same total.” Circle True or False.",
              svg=named([rods(2, 0, s=20), P([5, 5, 5, 5], kind="counter", s=22)], ["10 + 10", "5 + 5 + 5 + 5"], gap=50), work=TF,
              a="True. Both make 20."),
         dict(stars=3, multistep=True, prompt="There are 7 equal groups of 5. How many in all? Count in 5s.", work=fr("{B} in all"),
@@ -105,11 +105,11 @@ L["guide"] = guide(
     ido_watch=["<b>Says “2 groups of 3” for 3 plates of 2:</b> “Count the plates first. Then count on one plate.”",
                "<b>Writes too few 2s:</b> “Touch each plate as you write a 2.”"],
     talk="Partner A touches each group and counts in the group size. Partner B writes the number sentence. Swap.",
-    wedo_watch=["<b>Agrees with Jack:</b> “Are all the groups the same? Count each plate.”",
+    wedo_watch=["<b>Agrees with Jassim:</b> “Are all the groups the same? Count each plate.”",
                 "<b>Picks A for 3 + 3:</b> “3 + 3 is 2 groups of 3. How many plates?”"],
     stuck="Give the forced choice “count in 2s or in 5s?” Use counters on plates and a number line.",
     indep="Check every student's first ★ problem within 2 minutes. Keep plates, counters and a number line on the tables.",
-    skip="Protect: equal groups, the number sentence and the total. Leave Tiny's 10s and 5s and 7 groups of 5 until that is secure.",
+    skip="Protect: equal groups, the number sentence and the total. Leave Laith's 10s and 5s and 7 groups of 5 until that is secure.",
     exits=["2 + 2 + 2 = 6: writes the addition from a picture.", "20: adds 4 groups of 5."],
     show="5 vases with 5 flowers each. “Write the number sentence. How many in all?” (5 + 5 + 5 + 5 + 5 = 25.)",
     stems="“There are ___ groups of ___.” “___ + ___ + ___ = ___.” “There are ___ in all.”",
@@ -154,7 +154,7 @@ attach(L, {
         N("In this problem we add 5 groups of 2.", "One 2 for each plate. Count in 2s: 2, 4, 6, 8, 10.", ["Count in 2s.", "Write 10."],
           "Frame: “2 + 2 + 2 + 2 + 2 = 10.”", "Touch each plate as you count.", "Writing 8 (misses a plate). Response: “Touch each plate.”",
           tools=[EG(5, 2, "balls"), NL(10, 2)]),
-        N("In this problem we check Jack's sentence.", "One plate has 3, so the groups are not equal. The total is 9, not 8.",
+        N("In this problem we check Jassim's sentence.", "One plate has 3, so the groups are not equal. The total is 9, not 8.",
           ["Count each plate.", "One has 3: not equal.", "Circle False."], "Frame: “False. The groups are not equal.”",
           "Count real counters on each plate.", "Circling True. Response: “Are all the groups the same?”", tools=[{"k": "counters", "n": 9}]),
     ],
@@ -246,7 +246,7 @@ _support(L, {
         S(c["w3"][0], c["w3"][1], "“5 groups of 2. 2, 4, 6, 8, 10.”", [EG(5, 2, "balls"), NL(10, 2)]),
         S(["Put 2, 3, 2, 2 counters on 4 plates.", "Count each plate.", "One plate has 3: not equal.", "Count all: 9."],
           ["Draw 4 circles with 2, 3, 2, 2 dots.", "Write the number under each.", "Is every number 2? No."],
-          "“Jack says each plate has 2. Is every group 2?”", [{"k": "counters", "n": 9}, NL(10, 1)]),
+          "“Jassim says each plate has 2. Is every group 2?”", [{"k": "counters", "n": 9}, NL(10, 1)]),
     ],
     "youdo": [
         S(c["y1"][0], c["y1"][1], "“4 groups of 2. 2, 4, 6, 8.”", [EG(4, 2), NL(10, 2)]),
@@ -408,7 +408,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[29, 30, 31], answer=30, correct_when='Shows the 30 card: 30', tool={'k': 'bundles', 'tens': 3, 'ones': 0}),
         dict(mode='point', prompt='Point to the picture for 3 + 3.', at=2, correct_when='Points to B', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': '?', 'answer': 6, 'item': 'sweets'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[8, 10, 12], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'equalgroups', 'groups': 5, 'each': 2, 'total': '?', 'answer': 10, 'item': 'balls'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jack right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The groups are not equal. 2 + 3 + 2 + 2 = 9.', tool={'k': 'counters', 'n': 9, 'rows': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jassim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The groups are not equal. 2 + 3 + 2 + 2 = 9.', tool={'k': 'counters', 'n': 9, 'rows': 2}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': '?', 'answer': 8, 'item': 'sweets'}),
@@ -417,7 +417,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[30, 40, 50], answer=40, correct_when='Shows the 40 card: 40', tool={'k': 'equalgroups', 'groups': 4, 'each': 10, 'total': '?', 'answer': 40, 'item': 'balls'}),
         dict(mode='say', prompt='Say the number sentence.', frame='5 + 5 + 5 = ___', correct_when='Says it (or points while the adult says it): 5 + 5 + 5 = 15', tool={'k': 'equalgroups', 'groups': 3, 'each': 5, 'total': '?', 'answer': 15, 'item': 'stars'}),
         dict(mode='point', prompt='Point to all the pictures with equal groups.', correct_when='Points to A and C', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': '?', 'answer': 6, 'item': 'sweets'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. Both make 20.', tool={'k': 'numberline', 'from': 0, 'to': 20, 'labels': 'all', 'step': 10, 'jumps': [[0, 10, '+10'], [10, 20, '+10']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Laith right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. Both make 20.', tool={'k': 'numberline', 'from': 0, 'to': 20, 'labels': 'all', 'step': 10, 'jumps': [[0, 10, '+10'], [10, 20, '+10']]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[30, 35, 40], answer=35, correct_when='Shows the 35 card: 35', tool={'k': 'equalgroups', 'groups': 7, 'each': 5, 'total': '?', 'answer': 35, 'item': 'sweets'}),
     ],
     "exit": [

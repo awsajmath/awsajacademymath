@@ -1,0 +1,333 @@
+{
+ "ido-0": {
+  "goal": "We find: what number is shown? Count in 100s.",
+  "steps": [
+   "Each flat is 1 hundred.",
+   "Touch each flat. Count in 100s.",
+   "100, 200, 300, 400, 500.",
+   "There are 5 hundreds.",
+   "So the number shown is 500."
+  ],
+  "why": "5 flats of 100 make 500.",
+  "say": [
+   "A flat is 1 hundred.",
+   "I count in 100s.",
+   "100, 200, 300, 400, 500.",
+   "5 hundreds is 500."
+  ],
+  "answer": "The number shown is 500."
+ },
+ "wedo-0": {
+  "goal": "We find: what number is shown? Count in 100s.",
+  "steps": [
+   "Each flat is 1 hundred.",
+   "3 flats are counted: 100, 200, 300.",
+   "Touch the last flat. Jump +100.",
+   "300 + 100 = 400.",
+   "So the number shown is 400."
+  ],
+  "why": "4 flats of 100 make 400.",
+  "say": [
+   "A flat is 1 hundred.",
+   "I count in 100s.",
+   "100, 200, 300, 400.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The number shown is 400."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers on the 100s track.",
+  "steps": [
+   "Start at 100. Jump +100 each time.",
+   "200 + 100 = 300.",
+   "400 + 100 = 500.",
+   "500 + 100 = 600.",
+   "Check: 600 + 100 = 700. 700 is on the track.",
+   "So the missing numbers are 300, 500 and 600."
+  ],
+  "why": "Each box is 100 more, and 600 + 100 lands on 700.",
+  "say": [
+   "Each step is 1 more hundred.",
+   "100, 200, 300, 400.",
+   "500, 600, 700."
+  ],
+  "answer": "The missing numbers are 300, 500 and 600."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the 100s track.",
+  "steps": [
+   "Start at 200. Jump +100 each time.",
+   "300 + 100 = 400.",
+   "400 + 100 = 500.",
+   "Check: 500 + 100 = 600. 600 is on the track.",
+   "600 + 100 = 700.",
+   "So the missing numbers are 400, 500 and 700."
+  ],
+  "why": "Each box is 100 more, and 500 + 100 lands on 600.",
+  "say": [
+   "Each step is 1 more hundred.",
+   "200, 300, 400.",
+   "500, 600, 700."
+  ],
+  "answer": "The missing numbers are 400, 500 and 700."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers, counting back in 100s.",
+  "steps": [
+   "Count back. Jump −100 each time.",
+   "900 − 100 = 800.",
+   "Check: 800 − 100 = 700. 700 is on the track.",
+   "700 − 100 = 600.",
+   "Check: 600 − 100 = 500.",
+   "So the missing numbers are 800 and 600."
+  ],
+  "why": "Each box is 100 less, and 600 is 100 more than 500.",
+  "say": [
+   "I count back in 100s.",
+   "Each step is 100 less.",
+   "900, 800, 700.",
+   "600, 500."
+  ],
+  "answer": "The missing numbers are 800 and 600."
+ },
+ "warm-0": {
+  "goal": "We find: how many sides the pentagon has.",
+  "steps": [
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the pentagon has 5 sides."
+  ],
+  "why": "Each side of the pentagon counted once makes 5 sides.",
+  "say": [
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "The pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 10 more than 90.",
+  "steps": [
+   "Show 9 rods: 9 tens.",
+   "Add 1 more rod: 10 tens.",
+   "10 tens make 1 hundred.",
+   "So 10 more than 90 is 100."
+  ],
+  "why": "9 tens and 1 ten make 10 tens, which is 1 hundred.",
+  "say": [
+   "9 tens and 1 ten.",
+   "10 tens make 1 hundred.",
+   "10 more than 90 is 100."
+  ],
+  "answer": "10 more than 90 is 100."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 41 dh.",
+   "So the total is 41 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 1 = 41 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 41.",
+   "It is 41 dirhams."
+  ],
+  "answer": "The total is 41 dirhams."
+ },
+ "pre-0": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ },
+ "pre-2": {
+  "goal": "We find: the number the hundreds show.",
+  "steps": [
+   "Count the flats in 100s.",
+   "No tens and no ones: write a 0 in each.",
+   "So the number is 300."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 0 ones is 300.",
+  "say": [
+   "Count in 100s.",
+   "The number is 300."
+  ],
+  "answer": "There are 3 hundreds: 300.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: how many tens are in 100 and in 200.",
+  "steps": [
+   "Split 1 hundred into tens. Count the tens: 100 = 10 tens.",
+   "200 is 2 hundreds. Each hundred is 10 tens.",
+   "Count the tens in both hundreds.",
+   "So 100 = 10 tens and 200 = 20 tens."
+  ],
+  "why": "Each hundred is 10 tens. 2 hundreds is 2 groups of 10 tens.",
+  "say": [
+   "Each hundred is 10 tens.",
+   "200 is 20 tens."
+  ],
+  "answer": "100 = 10 tens. 200 = 20 tens."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the hundred flats. Write each count in its box.",
+   "Hundreds: 3. Tens: 0. Ones: 0.",
+   "No tens and ones: write 0.",
+   "Read the digits from the left.",
+   "So the number is 300."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 0 ones is 300.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 300."
+  ],
+  "answer": "The number is 300.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-0": {
+  "goal": "We find: how many tens are in 100 and in 600.",
+  "steps": [
+   "Split 1 hundred into tens. Count the tens: 100 = 10 tens.",
+   "600 is 6 hundreds. Each hundred is 10 tens.",
+   "Count in 10s, 1 hundred at a time.",
+   "So 100 = 10 tens and 600 = 60 tens."
+  ],
+  "why": "Each hundred is 10 tens. 6 hundreds is 6 groups of 10 tens.",
+  "say": [
+   "Each hundred is 10 tens.",
+   "600 is 60 tens."
+  ],
+  "answer": "100 = 10 tens. 600 = 60 tens.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the hundred flats. Write each count in its box.",
+   "Hundreds: 7. Tens: 0. Ones: 0.",
+   "No tens and ones: write 0.",
+   "Read the digits from the left.",
+   "So the number is 700."
+  ],
+  "why": "Each count is the digit in its column: 7 hundreds, 0 tens and 0 ones is 700.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 700."
+  ],
+  "answer": "The number is 700.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-4": {
+  "goal": "We find: how many tens, and how many groups of 100.",
+  "steps": [
+   "Count the ten rods on the card.",
+   "Ring a group of 10 tens. The ring is a group of 100.",
+   "Count the rings. Then count the tens not in a ring.",
+   "So there are 15 tens: 1 group of 100 and 5 tens left."
+  ],
+  "why": "10 tens make 100. 15 tens is 10 tens and 5 more.",
+  "say": [
+   "10 tens make 100.",
+   "1 group of 100.",
+   "5 tens left."
+  ],
+  "answer": "15 tens. 1 group of 100 and 5 tens left.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-6": {
+  "goal": "We find: how many hundreds and tens the tens make.",
+  "steps": [
+   "Count the ten rods on the card.",
+   "Ring a group of 10 tens. The ring is a group of 100.",
+   "Count the rings. Then count the tens not in a ring.",
+   "So the tens make 1 hundred, with 5 tens left."
+  ],
+  "why": "10 tens make 100. 15 tens is 10 tens and 5 more.",
+  "say": [
+   "10 tens make 100.",
+   "1 hundred.",
+   "5 tens left."
+  ],
+  "answer": "1 hundred (1 group of 100) and 5 tens left.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-9": {
+  "goal": "We find: 10 hundreds = ?",
+  "steps": [
+   "Count 10 hundreds in 100s.",
+   "Stop at the 10th hundred.",
+   "So 10 hundreds = 1,000."
+  ],
+  "why": "10 hundreds fill the next column: 10 hundreds is 1 thousand.",
+  "say": [
+   "Count in 100s.",
+   "10 hundreds = 1,000."
+  ],
+  "answer": "10 hundreds = 1,000."
+ },
+ "exit-1": {
+  "goal": "We find: what 10 hundred is.",
+  "steps": [
+   "Count in 100s with Mo: 800, 900, then 1 more hundred.",
+   "Write the number you reach.",
+   "So 10 hundred is 1,000."
+  ],
+  "why": "10 hundreds fill the next column: 10 hundreds is 1 thousand.",
+  "say": [
+   "Count in 100s.",
+   "10 hundred is 1,000."
+  ],
+  "answer": "10 hundred is 1,000."
+ },
+ "warm-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "7 o’clock: no. The long hand is not on 12.",
+   "Half past 7: yes.",
+   "So circle half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7. Circle half past 7."
+ },
+ "warm-3": {
+  "goal": "We find: how many stickers Noor has left.",
+  "steps": [
+   "Read the story two times. Circle 26 and 9.",
+   "Draw a Take away bar. The whole is 26. 9 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 26 − 9.",
+   "So 26 − 9 = 17. Noor has 17 stickers left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 9 + 17 = 26.",
+  "say": [
+   "A part is missing.",
+   "26 − 9 = 17.",
+   "Noor has 17 stickers left."
+  ],
+  "answer": "26 − 9 = 17. Noor has 17 stickers left."
+ }
+}

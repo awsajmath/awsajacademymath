@@ -1,0 +1,171 @@
+{
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 642 − 318 = .",
+  "steps": [
+   "Write 642 over 318, ones under ones.",
+   "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",
+   "Tens: 3 − 1 = 2. Hundreds: 6 − 3 = 3.",
+   "So 642 − 318 = 324."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "642 − 318 = 324."
+  ],
+  "answer": "642 − 318 = 324."
+ },
+ "ido-0": {
+  "goal": "We find: how many more cars were sold in March than in January.",
+  "steps": [
+   "Read March: up, then across. It is 2,500.",
+   "Read January: up, then across. It is 1,000.",
+   "How many more means subtract: 2,500 − 1,000 = 1,500.",
+   "So 1,500 more cars were sold in March."
+  ],
+  "why": "The difference between the 2 readings tells how many more.",
+  "say": [
+   "I read off each month.",
+   "Then I subtract.",
+   "2,500 − 1,000 = 1,500."
+  ],
+  "answer": "2,500 − 1,000 = 1,500 more cars were sold in March.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: about what the heart rate is at 2 and a half minutes.",
+  "steps": [
+   "Find halfway between 2 and 3 minutes at the bottom.",
+   "There is no point there, so we estimate.",
+   "Go up to the line, then across to the scale.",
+   "It is between 75 and 85.",
+   "So the heart rate is about 80."
+  ],
+  "why": "The line between 2 points shows a good guess for times in between.",
+  "say": [
+   "No point, so I estimate.",
+   "It is between 75 and 85.",
+   "It is about 80."
+  ],
+  "answer": "About 80 (between 75 and 85).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the height at week 3.",
+  "steps": [
+   "Find week 3 at the bottom. Go up to the line.",
+   "Go across to the scale. Each line is 20.",
+   "It reads 60.",
+   "So the height at week 3 is 60 cm."
+  ],
+  "why": "Up from the time, then across, reads the height at that time.",
+  "say": [
+   "Up from week 3 to the line.",
+   "Then across.",
+   "The height is 60 cm."
+  ],
+  "answer": "The height at week 3 is 60 cm.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how much the heart rate went up from minute 0 to minute 1.",
+  "steps": [
+   "Read minute 0: up, then across. It is 60.",
+   "Read minute 1: each small line is 5. Count from 60: 65, 70.",
+   "Went up means subtract: 70 − 60 = 10.",
+   "So the heart rate went up by 10."
+  ],
+  "why": "The difference between the 2 readings is how much it went up.",
+  "say": [
+   "I read off each minute.",
+   "Then I subtract.",
+   "70 − 60 = 10."
+  ],
+  "answer": "70 − 60 = 10. The heart rate went up by 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how much warmer Doha is than London in April.",
+  "steps": [
+   "Find April at the bottom.",
+   "Go up to the Doha line, then across: 30 °C.",
+   "Go up to the London line, then across: 10 °C.",
+   "How much warmer means subtract: 30 − 10 = 20.",
+   "So Doha is 20 °C warmer than London in April."
+  ],
+  "why": "The difference between the 2 lines at April tells how much warmer.",
+  "say": [
+   "I read April on each line.",
+   "Doha 30, London 10.",
+   "30 − 10 = 20 °C."
+  ],
+  "answer": "30 − 10 = 20. Doha is 20 °C warmer than London in April.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the height at week 5.",
+  "steps": [
+   "Find week 5 at the bottom. Go up to the line.",
+   "Go across to the scale on the side.",
+   "It is right on the 80 line.",
+   "So the height at week 5 is 80 cm."
+  ],
+  "why": "Up from the time, then across, reads the height at that time.",
+  "say": [
+   "Up from week 5.",
+   "Then across.",
+   "The height is 80 cm."
+  ],
+  "answer": "The height at week 5 is 80 cm.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many cars were sold in April.",
+  "steps": [
+   "Find April at the bottom. Go up to the line.",
+   "Go across to the scale. It goes up in 500s.",
+   "It is right on the 3,000 line.",
+   "So 3,000 cars were sold in April."
+  ],
+  "why": "Up from the month, then across, reads the cars sold that month.",
+  "say": [
+   "Up from April.",
+   "Then across.",
+   "It reads 3,000."
+  ],
+  "answer": "3,000 cars were sold in April.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how much the heart rate went up from minute 3 to minute 4.",
+  "steps": [
+   "Read minute 3: each small line is 5. Count from 80: 85.",
+   "Read minute 4: up, then across. It is 100.",
+   "Went up means subtract: 100 − 85 = 15.",
+   "So the heart rate went up by 15."
+  ],
+  "why": "The difference between the 2 readings is how much it went up.",
+  "say": [
+   "I read off each minute.",
+   "Then I subtract.",
+   "100 − 85 = 15."
+  ],
+  "answer": "100 − 85 = 15. The heart rate went up by 15.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

@@ -159,9 +159,9 @@ def cards(fracs, fs=30, cw=92, ch=104, gap=18):
 
 
 def tiny(words, w=330):
-    """Tiny's speech bubble with stacked fractions: words = list of tokens, (n, d) = fraction, str = text."""
+    """Eman's speech bubble with stacked fractions: words = list of tokens, (n, d) = fraction, str = text."""
     body = f'<rect x="3" y="3" width="{w}" height="150" rx="14" fill="white" stroke="#222" stroke-width="2"/>'
-    body += f'<text x="16" y="30" font-family="{F}" font-weight="700" font-size="18">Tiny:</text>'
+    body += f'<text x="16" y="30" font-family="{F}" font-weight="700" font-size="18">Eman:</text>'
     x = 16
     for t in words[0]:
         if isinstance(t, tuple):
@@ -265,7 +265,7 @@ L = dict(
              a="÷ 3 and ÷ 3. Yes."),
         dict(stars=2, prompt="Circle the fractions equivalent to 1/8.", svg=cards([(4, 32), (3, 10), (100, 800), (10, 18), (5, 40)]),
              a="4/32, 100/800, 5/40"),
-        dict(stars=3, prompt="Tiny is wrong. Explain why.",
+        dict(stars=3, prompt="Eman is wrong. Explain why.",
              svg=tiny([["", (16, 20), "and", (20, 25), "are not equivalent"], "because 16 does not go into 20."]),
              work=lines(2), a="Both are equivalent to 4/5: 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5. So they are equivalent."),
         dict(stars=3, prompt="Circle the fractions equivalent to 9/12.", svg=cards([(18, 24), (12, 15), (81, 108), (3, 4), (36, 60)]),
@@ -392,12 +392,12 @@ for p, g in zip(L["youdo"], [
         tell="“For 1/8 the bottom is 8 times the top. Check each card.”",
         ell="Frame: “4 × 8 = 32, so 4/32 is equivalent.”",
         tier2="Test one card at a time; cover the others.", watch="Circling 10/18 because 18 ends in 8. “10 × 8 = 80, not 18. Check with ×.”"),
-    _gd(point="★★★ Tiny looks at 16 and 20 across the fractions, not at a shared factor.", student="“Tiny is wrong. Both are equivalent to 4/5.”",
-        steps="1. Simplify 16/20: ÷ 4 is 4/5. 2. Simplify 20/25: ÷ 5 is 4/5. 3. Both are 4/5, so they are equivalent. 4. Write why Tiny is wrong.",
+    _gd(point="★★★ Eman looks at 16 and 20 across the fractions, not at a shared factor.", student="“Eman is wrong. Both are equivalent to 4/5.”",
+        steps="1. Simplify 16/20: ÷ 4 is 4/5. 2. Simplify 20/25: ÷ 5 is 4/5. 3. Both are 4/5, so they are equivalent. 4. Write why Eman is wrong.",
         tell="“Make both fractions simpler. Do they meet at the same fraction?”",
-        ell="Frame: “Tiny is wrong because both are equivalent to ___.”",
+        ell="Frame: “Eman is wrong because both are equivalent to ___.”",
         tier2="Give the hint: “Both are equal to 4/5. Check one.”",
-        watch="Agreeing with Tiny because 16 does not go into 20. “Divide each fraction. What do you get?”",
+        watch="Agreeing with Eman because 16 does not go into 20. “Divide each fraction. What do you get?”",
         reveals="Recognizes equivalence through a common fraction. Skip if overloaded."),
     _gd(point="★★★ Equivalent by × (18/24, 81/108) and by ÷ (3/4).",
         steps="1. Simplify 9/12: ÷ 3 is 3/4. 2. Test each card with × or ÷. 3. Check top and bottom use the same number. 4. Circle 18/24, 81/108, 3/4.",
@@ -441,7 +441,7 @@ intros(L,
     youdo=["In this problem we use the fraction wall to complete equivalent fractions.", "In this problem we compare two shaded bars.",
            "In this problem we check if 1/5 and 5/25 are equivalent.", "In this problem we check if 4/7 and 8/21 are equivalent.",
            "In this problem we divide to check if 3/21 and 1/7 are equivalent.", "In this problem we find fractions equal to 1/8.",
-           "In this problem we explain why Tiny is wrong.", "In this problem we find fractions equal to 9/12."],
+           "In this problem we explain why Eman is wrong.", "In this problem we find fractions equal to 9/12."],
     exit=["In this problem we check if 3/4 and 12/16 are equivalent.", "In this problem we find fractions equal to 5/7."])
 fit_boxes(L)
 

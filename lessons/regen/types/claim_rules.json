@@ -1,0 +1,25 @@
+{
+ "note": "regen-80 round 8 (19 Dec): a claim to circle (True or False, Yes or No), then the right fact in a box (types/claim.js, choices.boxes). Each rule sets the lesson's own tier.",
+ "rules": [
+ {"type": "cb_powers", "match": "says: “× 10, then × 10 is × 20\\.” Circle True or False\\. \\| True False \\d × 10 × 10 =$", "grades": "G4 G5", "params": {"tier": 0}, "nparam": "x", "note": "6 × 10 × 10"},
+ {"type": "cb_powers", "match": "says: “× 10, then × 10 is × 20\\.” Circle True or False\\. \\| True False \\d\\d × 10 × 10 =$", "grades": "G4 G5", "params": {"tier": 1}, "nparam": "x", "note": "35 × 10 × 10"},
+ {"type": "cb_powers", "match": "^Is (\\d\\d) × 10 × 10 the same as \\1 × 20\\? Circle Yes or No\\. \\| Yes No \\1 × 10 × 10 = \\1 × 20 =$", "grades": "G4 G5", "params": {"tier": 1, "form": "same"}, "nparam": "x"},
+ {"type": "cb_calc", "match": "^Tiny says [1-9]0 × [1-9]0 = [\\d,]+\\. Circle Yes or No\\. \\| Yes No \\d tens × \\d tens = hundreds [1-9]0 × [1-9]0 =$", "grades": "G4 G5", "params": {"op": "mul", "ask": "yesno", "tier": 2}, "nparam": "x"},
+ {"type": "cb_calc", "match": "^\\w+ says [1-9]00 ÷ [1-9]0 = \\d+\\. Circle Yes or No\\. \\| Yes No [1-9]00 ÷ [1-9]0 =$", "grades": "G4 G5", "params": {"op": "div", "ask": "yesno", "tier": 1}, "nparam": "x"},
+ {"type": "cb_calc", "match": "^Tiny says the (?P<d>\\d) in (?P=d),000 is [\\d,]+ times the (?P=d) in (?P=d)00\\. Circle Yes or No\\. \\| Yes No (?P=d),000 is times (?P=d)00\\.$", "grades": "G4 G5", "params": {"op": "times", "ask": "yesno", "tier": 1}, "nparam": "x"},
+ {"type": "cb_round", "match": "^\\w+ says \\d\\d\\d rounded to the nearest 10 is \\d+\\. Is \\w+ right\\? \\| Yes No \\d+ rounds to$", "grades": "G3 G4", "params": {"place": 10, "ask": "yesno", "tier": 3}, "nparam": "x"},
+ {"type": "cb_round", "match": "^\\w+ says [1-4]\\d rounds to 0 \\(nearest 100\\)\\. Circle True or False\\. Explain\\. \\| True False \\d+ is closer to$", "grades": "G3 G4", "params": {"place": 100, "tier": 0}, "nparam": "x"},
+ {"type": "cb_units", "match": "^Tiny says: “[2-5] tens is equal to \\d+\\.” Is Tiny right\\? \\| Yes No \\d tens =$", "grades": "K G1", "params": {"form": "tens", "ask": "yesno", "tier": 0}, "nparam": "x"},
+ {"type": "cb_units", "match": "^\\w+ has \\d groups of 10\\. \\w+ has 10 more\\. \\w+ says: “That is \\d+\\.” Is \\w+ right\\? Circle Yes or No\\. Then write why\\. \\| Yes No The number is \\.$", "grades": "G1", "params": {"form": "groups", "ask": "yesno", "tier": 2}, "nparam": "x", "note": "the box holds the number; the why is the key's mistake line"},
+ {"type": "cb_units", "match": "^Tiny says: “[1-6] tens and 1[3-9] ones is \\d+\\.” Circle True or False\\. Explain\\. \\| True False \\d tens and \\d+ ones is \\.$", "grades": "G1", "params": {"form": "flex", "tier": 1}, "nparam": "x"},
+ {"type": "cb_units", "match": "^Tiny says: “\\d tens, \\d ones and \\d hundreds is \\d+\\.” Is Tiny right\\? Circle Yes or No\\. \\| Yes No The number is \\.$", "grades": "G2", "params": {"form": "order", "ask": "yesno", "tier": 1}, "nparam": "x"},
+ {"type": "cb_units", "match": "^Tiny says: “\\d\\d0 is \\d+ ones\\.” Is Tiny right\\? Circle Yes or No\\. \\| Yes No \\d+ = tens$", "grades": "G2", "params": {"form": "ones", "ask": "yesno", "tier": 1}, "nparam": "x"},
+ {"type": "cb_count", "match": "^Tiny counts: “0, 1, 2, 3, 4, 5, 6\\.” Tiny says there are 6 apples\\. Circle True or False\\. \\| True False There are apples\\.$", "grades": "K", "params": {"tier": 3}, "nparam": "x", "note": "7 apples in a row"},
+ {"type": "cb_count", "match": "^\\w+ says: “(There are 10 cars|The frame is full, so there are 10)\\.” Circle True or False\\. \\| True False There are cars\\.$", "grades": "K", "params": {"tier": 2}, "nparam": "x", "note": "9 or 8 cars in a ten frame"},
+ {"type": "cb_count", "match": "^Tiny says: “This shows 10[7-9]\\.” Circle True or False\\. \\| True False It shows \\.$", "grades": "K", "params": {"tier": 4}, "nparam": "x", "note": "17 to 19 in two ten frames"},
+ {"type": "cb_midpoint", "match": "^\\w+ says: “The midpoint of [1-8],000 and [2-9],000 is [\\d,]+\\.” Circle True or False\\. Explain\\. \\| True False The midpoint is \\.$", "grades": "G4 G5", "params": {"tier": 1}, "nparam": "x"},
+ {"type": "cb_midpoint", "match": "^\\w+ says: “The midpoint of [1-8],000,000 and [2-9],000,000 is [\\d,]+\\.” Circle True or False\\. Explain\\. \\| True False The midpoint is \\.$", "grades": "G5", "params": {"tier": 4}, "nparam": "x"},
+ {"type": "cb_words", "match": "^Tiny writes [a-z]+ hundred [a-z]+ as \\d+\\. Is Tiny right\\? Circle Yes or No\\. \\| Yes No [a-z ]+ =$", "grades": "G2", "params": {"ask": "yesno", "tier": 2}, "nparam": "x"},
+ {"type": "cb_words", "match": "^\\w+ writes [a-z]+ million, [a-z]+ thousand, [a-z]+ as [\\d,]+\\. Circle True or False\\. Write the correct number\\. \\| True False$", "grades": "G5", "params": {"tier": 2}, "nparam": "x"}
+ ]
+}

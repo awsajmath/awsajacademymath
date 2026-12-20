@@ -32,7 +32,7 @@
     {
      "id": "G1_Bonds_to_100_tens",
      "title": "Bonds to 100 (tens)",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "1.NBT.B.2",
       "1.NBT.C.4",
@@ -72,7 +72,7 @@
     {
      "id": "G1_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "1.NBT.C.4",
       "1.NBT.C.6"
@@ -324,7 +324,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-addition-and-subtraction/standard-pre.pdf",
      "key": "g1-addition-and-subtraction/standard-pre-key.pdf",
      "pages": 7,
@@ -362,7 +362,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -445,7 +445,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "to_chart"
        },
@@ -744,7 +744,7 @@
      "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-addition-and-subtraction/standard-post.pdf",
      "key": "g1-addition-and-subtraction/standard-post-key.pdf",
      "pages": 4,
@@ -782,7 +782,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -865,7 +865,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "packs"
        },
@@ -1172,7 +1172,7 @@
     {
      "id": "G1_Bonds_to_100_tens",
      "title": "Bonds to 100 (tens)",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "1.NBT.B.2",
       "1.NBT.C.4",
@@ -1203,7 +1203,7 @@
     {
      "id": "G1_10_more_10_less",
      "title": "10 more, 10 less",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "1.NBT.C.5"
      ],
@@ -1212,7 +1212,7 @@
     {
      "id": "G1_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "1.NBT.C.4",
       "1.NBT.C.6"
@@ -1314,7 +1314,7 @@
     {
      "id": "G1_Subtract_across_10",
      "title": "Subtract across 10",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "1.OA.C.6"
      ],
@@ -1323,7 +1323,7 @@
     {
      "id": "G1_Compare_number_sentences",
      "title": "Compare number sentences",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "1.OA.D.7"
      ],
@@ -1452,7 +1452,7 @@
       "level": "WARN",
       "where": "G1.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W22) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1464,7 +1464,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-addition-and-subtraction/priority-pre.pdf",
      "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
      "pages": 7,
@@ -1502,7 +1502,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -1545,7 +1545,7 @@
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
         "url": "/lessons/g1-10-more-10-less/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "ml_table"
        },
@@ -1585,7 +1585,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "to_chart"
        },
@@ -1830,7 +1830,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "two_bars"
        },
@@ -1884,7 +1884,7 @@
      "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-addition-and-subtraction/priority-post.pdf",
      "key": "g1-addition-and-subtraction/priority-post-key.pdf",
      "pages": 4,
@@ -1922,7 +1922,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -1965,7 +1965,7 @@
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
         "url": "/lessons/g1-10-more-10-less/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 6",
         "helper": "ml_table"
        },
@@ -2005,7 +2005,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "packs"
        },
@@ -2251,7 +2251,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "two_bars"
        },
@@ -2312,7 +2312,7 @@
     {
      "id": "G1_Bonds_to_100_tens",
      "title": "Bonds to 100 (tens)",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "1.NBT.B.2",
       "1.NBT.C.4",
@@ -2342,7 +2342,7 @@
     {
      "id": "G1_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W06",
+     "week": "W05",
      "codes": [
       "1.NBT.C.4",
       "1.NBT.C.6"
@@ -2370,7 +2370,7 @@
     {
      "id": "G1_Mixed_addition_and_subtraction",
      "title": "Mixed addition and subtraction",
-     "week": "W07",
+     "week": "W06",
      "codes": [
       "1.NBT.C.4",
       "1.OA.A.1"
@@ -2390,25 +2390,13 @@
     {
      "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
      "title": "Fact families - addition and subtraction bonds within 20",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "1.OA.B.3",
       "1.OA.B.4",
       "1.OA.C.6"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Related_facts",
-     "title": "Related facts",
-     "week": "W21",
-     "codes": [
-      "1.OA.B.4",
-      "1.NBT.C.4",
-      "1.NBT.C.6",
-      "1.OA.B.3"
-     ],
-     "tested": false
     },
     {
      "id": "G1_Add_and_subtract_1s",
@@ -2424,7 +2412,7 @@
     {
      "id": "G1_Add_by_making_10",
      "title": "Add by making 10",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "1.OA.B.3",
       "1.OA.C.6"
@@ -2434,7 +2422,7 @@
     {
      "id": "G1_Subtract_across_10",
      "title": "Subtract across 10",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "1.OA.C.6"
      ],
@@ -2448,6 +2436,15 @@
       "1.OA.D.7"
      ],
      "tested": true
+    },
+    {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "week": "W23",
+     "codes": [
+      "1.OA.A.1"
+     ],
+     "tested": false
     },
     {
      "id": "G1_Missing_number_problems",
@@ -2533,25 +2530,25 @@
       "level": "WARN",
       "where": "G1.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Related facts\" (G1_Related_facts, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W22) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W22) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve one-step word problems within 20 using bar models\" (G1_Word_problems_within_20_bar_models, W23) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-addition-and-subtraction/essential-pre.pdf",
      "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
      "pages": 7,
@@ -2589,7 +2586,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -2672,7 +2669,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": "to_chart"
        },
@@ -2712,7 +2709,7 @@
         "id": "G1_Mixed_addition_and_subtraction",
         "title": "Mixed addition and subtraction",
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W07",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "Name"
        },
@@ -2792,7 +2789,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "PW"
        },
@@ -2932,7 +2929,7 @@
      "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-addition-and-subtraction/essential-post.pdf",
      "key": "g1-addition-and-subtraction/essential-post-key.pdf",
      "pages": 4,
@@ -2970,7 +2967,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -3053,7 +3050,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W05",
         "problem": "You Do 2",
         "helper": "packs"
        },
@@ -3093,7 +3090,7 @@
         "id": "G1_Mixed_addition_and_subtraction",
         "title": "Mixed addition and subtraction",
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W07",
+        "week": "W06",
         "problem": "You Do 2",
         "helper": "base10"
        },
@@ -3173,7 +3170,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "PW"
        },

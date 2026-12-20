@@ -12,7 +12,7 @@
   {"n": 10, "say": "Count every set.", "ask": "How much is set A worth?", "look_for": {"right": "A", "mistake": "Circles B: thinks more coins is more money, but B is 25 dh."}},
   {"n": 11, "say": "Count in 5s to 10.", "ask": "How many 5s make 10?", "look_for": {"right": "2", "mistake": "Writes 5, using the digit."}},
   {"n": 12, "say": "Find what is still missing.", "ask": "How much more is needed?", "look_for": {"right": "25 dh", "mistake": "Writes 50 dh: copies the part, not the missing coin."}},
-  {"n": 13, "say": "Count the value, not the coins.", "ask": "How much is in B?", "look_for": {"right": "False. A is 5 dh, B is 50 dh. 2 coins can be worth more.", "mistake": "Agrees with Tiny that more coins is more money."}},
+  {"n": 13, "say": "Count the value, not the coins.", "ask": "How much is in B?", "look_for": {"right": "False. A is 5 dh, B is 50 dh. 2 coins can be worth more.", "mistake": "Agrees with Wafa that more coins is more money."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "How many 5 dh coins make 10 dh?", "look_for": {"right": "1: 2 · 2: 10 dh · 3: 80 dh. 3 coins: 50 dh, 25 dh, 5 dh.", "mistake": "For Mo, counts 5 coins as 5 dh."}},
   {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "What is 25 + 25 + 10 + 10 + 10?", "look_for": {"right": "1: 2 · 2: 10 dh · 3: 80 dh. 3 coins: 50 dh, 25 dh, 5 dh.", "mistake": "Writes 3 coins that do not make 80 dh."}},
   {"n": 16, "say": "Show me what you learned today on your own.", "ask": "What is 25 + 25 + 10 + 10?", "look_for": {"right": "e.g. 25 dh, 25 dh, 10 dh, 10 dh (or 7 coins of 10 dh)", "mistake": "Writes 50 dh, 10 dh, 10 dh again: does not find a new way."}},

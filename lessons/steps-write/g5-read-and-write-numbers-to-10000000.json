@@ -1,0 +1,397 @@
+{
+ "warm-2": {
+  "goal": "We find: 2 kilograms = ? grams.",
+  "steps": [
+   "1 kilogram = 1,000 grams.",
+   "Kilograms to grams is big to small, so multiply.",
+   "So 2 kilograms = 2 × 1,000 = 2,000 grams."
+  ],
+  "why": "Each kilogram is 1,000 grams. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 kilogram = 1,000 grams.",
+   "Big to small: multiply.",
+   "2 kilograms = 2,000 grams."
+  ],
+  "answer": "2 kilograms = 2,000 grams."
+ },
+ "youdo-9": {
+  "goal": "We decide: why 1,505,000 says “five hundred five thousand”.",
+  "steps": [
+   "Split 1,505,000 at the commas: 1 | 505 | 000.",
+   "The 1 is the millions part: one million.",
+   "The 3 digits between the commas are the thousands part: 505.",
+   "Read 505 as one number: five hundred five.",
+   "Then say its label once: thousand.",
+   "So 505 is one part, the thousands: five hundred five thousand."
+  ],
+  "why": "The 3 digits between the commas make one number, 505, so we read it once and then say thousand.",
+  "say": [
+   "3 digits between commas: one part.",
+   "Read the part, then its label.",
+   "Five hundred five thousand."
+  ],
+  "answer": "Thousands. The three digits between the commas make one number: five hundred five thousand."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 0.45 or 0.5.",
+  "steps": [
+   "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 4 and 5.",
+   "4 is less than 5.",
+   "So 0.5 is greater. Circle 0.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.5 is greater."
+  ],
+  "answer": "0.5 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "9 ÷ 4 = 2 r 1. Exchange: 1 small before the next digit. 16 ÷ 4 = 4.",
+   "So 96 ÷ 4 = 24."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "exit-0": {
+  "goal": "We find: two million, eighty-three thousand, twelve in digits, and half a million.",
+  "steps": [
+   "Millions: 2. Thousands: 083.",
+   "Ones: 012. That is 2,083,012.",
+   "So half a million is half of 1,000,000: 500,000."
+  ],
+  "why": "Each group after a comma has 3 digits; 0 holds the empty places.",
+  "say": [
+   "Millions: 2.",
+   "Then 083, then 012.",
+   "Half a million: 500,000."
+  ],
+  "answer": "Digits: 2,083,012. Half a million: 500,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 4,505,604 in words.",
+  "steps": [
+   "Split 4,505,604 at the commas: 4, 505, 604.",
+   "4 is four: say million.",
+   "505 is five hundred five: say thousand.",
+   "604 is six hundred four.",
+   "So 4,505,604 is four million, five hundred five thousand, six hundred four."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "four million, five hundred five thousand, six hundred four",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 1,250,341 in words.",
+  "steps": [
+   "Split 1,250,341 at the commas: 1, 250, 341.",
+   "1 is one: say million.",
+   "250 is two hundred fifty: say thousand.",
+   "341 is three hundred forty-one.",
+   "So 1,250,341 is one million, two hundred fifty thousand, three hundred forty-one."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "one million, two hundred fifty thousand, three hundred forty-one"
+ },
+ "ido-1": {
+  "goal": "We find: two million, forty-six thousand, one hundred forty-three in digits.",
+  "steps": [
+   "Write 2 in the millions.",
+   "Thousands part: 0, 4, 6.",
+   "Ones part: 1, 4, 3.",
+   "So the number is 2,046,143."
+  ],
+  "why": "Each group after a comma has 3 digits.",
+  "say": [
+   "Millions: 2.",
+   "Then 046.",
+   "Then 143."
+  ],
+  "answer": "2,046,143"
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 2 in 2,046,143.",
+  "steps": [
+   "Write 2,046,143 in a place value chart.",
+   "The 2 is in the millions place.",
+   "2 millions is 2,000,000.",
+   "So the 2 is worth 2,000,000."
+  ],
+  "why": "The 2 is in the millions place, so it is worth 2 millions.",
+  "say": [
+   "Find the 2.",
+   "It is in the millions.",
+   "It is worth 2,000,000."
+  ],
+  "answer": "The 2 in 2,046,143 is worth 2,000,000."
+ },
+ "wedo-0": {
+  "goal": "We find: 3,140,256 in words.",
+  "steps": [
+   "Split 3,140,256 at the commas: 3, 140, 256.",
+   "3 is three: say million.",
+   "140 is one hundred forty: say thousand.",
+   "256 is two hundred fifty-six.",
+   "So 3,140,256 is three million, one hundred forty thousand, two hundred fifty-six."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "three million, one hundred forty thousand, two hundred fifty-six"
+ },
+ "wedo-1": {
+  "goal": "We find: the middle part of 4,326,509 and its name in words.",
+  "steps": [
+   "4,326,509 = 4,000,000 + 326,000 + 509.",
+   "Read each part and add its label.",
+   "So it is four million, three hundred twenty-six thousand, five hundred nine."
+  ],
+  "why": "Each group of 3 is read, then named: million, thousand.",
+  "say": [
+   "Find the middle part.",
+   "Read each part.",
+   "Add the labels."
+  ],
+  "answer": "326,000; four million, three hundred twenty-six thousand, five hundred nine",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: five million, three hundred seventeen thousand, four hundred eighteen in digits.",
+  "steps": [
+   "Five million: write 5.",
+   "Three hundred seventeen thousand: write 317.",
+   "Four hundred eighteen: write 418.",
+   "So the number is 5,317,418."
+  ],
+  "why": "Each group after a comma has 3 digits.",
+  "say": [
+   "Millions: 5.",
+   "Then 317.",
+   "Then 418."
+  ],
+  "answer": "5,317,418"
+ },
+ "wedo-3": {
+  "goal": "We find: half a million and three and a half million.",
+  "steps": [
+   "Half of 1,000,000 is 500,000.",
+   "3 million + half a million = 3,000,000 + 500,000.",
+   "So three and a half million is 3,500,000."
+  ],
+  "why": "Half a million is 5 hundred thousands.",
+  "say": [
+   "Half a million: 500,000.",
+   "Add 3 million.",
+   "3,500,000."
+  ],
+  "answer": "500,000; 3,500,000"
+ },
+ "wedo-4": {
+  "goal": "We decide: is 7,010,005 seven million, ten thousand, five?",
+  "steps": [
+   "Millions: 7: seven million.",
+   "Thousands: 010: ten thousand.",
+   "Ones: 005: five.",
+   "So Hamad is right: circle True."
+  ],
+  "why": "Read each group of 3, then say its label.",
+  "say": [
+   "Read each part.",
+   "Say the labels.",
+   "Circle True."
+  ],
+  "answer": "True"
+ },
+ "youdo-0": {
+  "goal": "We find: 2,615,307 in words.",
+  "steps": [
+   "Split 2,615,307 at the commas: 2, 615, 307.",
+   "2 is two: say million.",
+   "615 is six hundred fifteen: say thousand.",
+   "307 is three hundred seven.",
+   "So 2,615,307 is two million, six hundred fifteen thousand, three hundred seven."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "two million, six hundred fifteen thousand, three hundred seven"
+ },
+ "youdo-1": {
+  "goal": "We find: 5,408,190 in words.",
+  "steps": [
+   "Split 5,408,190 at the commas: 5, 408, 190.",
+   "5 is five: say million.",
+   "408 is four hundred eight: say thousand.",
+   "190 is one hundred ninety.",
+   "So 5,408,190 is five million, four hundred eight thousand, one hundred ninety."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "five million, four hundred eight thousand, one hundred ninety"
+ },
+ "youdo-2": {
+  "goal": "We find: 7,362,045 in words.",
+  "steps": [
+   "Split 7,362,045 at the commas: 7, 362, 045.",
+   "7 is seven: say million.",
+   "362 is three hundred sixty-two: say thousand.",
+   "045 is forty-five.",
+   "So 7,362,045 is seven million, three hundred sixty-two thousand, forty-five."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "seven million, three hundred sixty-two thousand, forty-five"
+ },
+ "youdo-3": {
+  "goal": "We find: four million, two hundred thousand, sixty in digits.",
+  "steps": [
+   "Millions: 4.",
+   "Thousands: 200.",
+   "Ones: 060.",
+   "So the number is 4,200,060."
+  ],
+  "why": "Each group after a comma has 3 digits; 0 holds the empty places.",
+  "say": [
+   "Millions: 4.",
+   "Then 200.",
+   "Then 060."
+  ],
+  "answer": "4,200,060"
+ },
+ "youdo-4": {
+  "goal": "We find: 3,704,215 in parts by place.",
+  "steps": [
+   "Write 3,704,215 in a place value chart.",
+   "3 millions is 3,000,000. 7 hundred thousands is 700,000.",
+   "4 thousands is 4,000. 2 hundreds is 200.",
+   "1 ten is 10. 5 ones is 5.",
+   "A 0 digit gets no part: ten thousands.",
+   "So 3,704,215 = 3,000,000 + 700,000 + 4,000 + 200 + 10 + 5."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 3,704,215.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "3,704,215 = 3,000,000 + 700,000 + 4,000 + 200 + 10 + 5."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is six million, thirteen thousand, thirty?",
+  "steps": [
+   "Millions: 6.",
+   "Thousands: 013.",
+   "Ones: 030.",
+   "So circle b) 6,013,030."
+  ],
+  "why": "Each group after a comma has 3 digits.",
+  "say": [
+   "Millions: 6.",
+   "Then 013, then 030.",
+   "Circle b)."
+  ],
+  "answer": "b) 6,013,030",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: which numbers are greater than half a million?",
+  "steps": [
+   "Half a million is 500,000.",
+   "499,000 is less. 550,000 is greater.",
+   "1,500,000 is greater. 50,000 is less.",
+   "So circle 550,000 and 1,500,000."
+  ],
+  "why": "Compare each number with 500,000.",
+  "say": [
+   "Write 500,000.",
+   "Compare each one.",
+   "550,000 and 1,500,000."
+  ],
+  "answer": "550,000 and 1,500,000",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: 9,080,800 in words.",
+  "steps": [
+   "Split 9,080,800 at the commas: 9, 080, 800.",
+   "9 is nine: say million.",
+   "080 is eighty: say thousand.",
+   "800 is eight hundred.",
+   "So 9,080,800 is nine million, eighty thousand, eight hundred."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the commas.",
+   "Read each group.",
+   "Say million, thousand."
+  ],
+  "answer": "nine million, eighty thousand, eight hundred"
+ },
+ "youdo-8": {
+  "goal": "We decide: is one million, seventy thousand, twelve written 1,700,012?",
+  "steps": [
+   "Millions: 1.",
+   "Seventy thousand: 070 in the thousands part.",
+   "Twelve: 012.",
+   "So Ali is wrong: circle False. The number is 1,070,012."
+  ],
+  "why": "Seventy thousand is 7 ten thousands, not 7 hundred thousands.",
+  "say": [
+   "Thousands part: 070.",
+   "Not 700.",
+   "1,070,012."
+  ],
+  "answer": "False: 1,070,012. Seventy thousand is 070 in the thousands part."
+ },
+ "pre-1": {
+  "goal": "We find: where the commas go in 4326509.",
+  "steps": [
+   "Write 4326509 in a place value chart.",
+   "Count 3 places from the right: 509. Put a comma to the left.",
+   "Count 3 more places: 326. Put a comma to the left.",
+   "4 is left in the millions group.",
+   "So the number is 4,326,509."
+  ],
+  "why": "We group the digits in 3s from the ones, and a comma goes between the groups.",
+  "say": [
+   "From the right,",
+   "a comma every 3 digits.",
+   "4,326,509."
+  ],
+  "answer": "4,326,509"
+ }
+}

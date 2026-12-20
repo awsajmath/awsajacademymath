@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Count Tiny's numbers, then count the sides.",
-   "ask": "Is Tiny right?",
+   "say": "Count Jassim's numbers, then count the sides.",
+   "ask": "Is Jassim right?",
    "look_for": {
     "right": "False. 26 cm",
     "mistake": "Circles True: misses the 2 sides with no labels."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Find both perimeters, then compare.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Asma right?",
    "look_for": {
     "right": "True. A: 20 cm. B: 20 cm.",
     "mistake": "Says A is smaller because it looks smaller."

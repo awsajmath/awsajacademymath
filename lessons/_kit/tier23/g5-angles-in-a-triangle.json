@@ -14,7 +14,7 @@
   "470d6dde1a": "Prerequisite first: the square corner is 90°. Then 90 + 32 = 122, then 180 − 122.",
   "c2f0b51df6": "Give the first step: 65 + 45 = 110 is written. Student finds 180 − 110.",
   "023708ce9a": "Give the first step: 90 + 28 = 118 is written. Student finds 180 − 118.",
-  "94fa0ebfef": "Give the first step: 100° + 100° = 200° is written. Student compares 200 with 180.",
+  "747cbcb051": "Give the first step: 100° + 100° = 200° is written. Student compares 200 with 180.",
   "7f6fca7296": "Fewer: add sets a) and b) only. Ask, which makes 180?",
   "abe02f5645": "Give the first step: 50 + 60 = 110 is written. Student finds 180 − 110.",
   "fb779c114d": "Give the first step: 40 + 100 = 140 is written. Student finds 180 − 140.",
@@ -23,7 +23,7 @@
   "51cf091fd1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "bbea11e4f3": "Give the first step: 90 + 45 = 135 is written. Student finds 180 − 135.",
   "7cfc82ecc7": "Fewer: add 2 sets only, 50, 60, 70 and 90, 80, 20. Then the rest.",
-  "d53e49c125": "Give the first step: 45 + 60 = 105 is written. Student finds x, then checks Tiny.",
+  "6bdcbcd2a2": "Give the first step: 45 + 60 = 105 is written. Student finds x, then checks Amna.",
   "e6b6be9fed": "Give the first step: x + y = 120 is written. Student shares 120 into 3 equal parts.",
   "0fa65c508c": "Give the first step: 90 + 37 = 127 is written. Student finds 180 − 127."
  }

@@ -1,0 +1,269 @@
+{
+ "exit-0": {
+  "goal": "We find: how many sides the shape has, and its name.",
+  "steps": [
+   "Each stick is 1 side. Do not count the balls.",
+   "Put a finger on one stick. Count each stick once.",
+   "1, 2, 3, 4. Write 4.",
+   "Check: the 4 sticks are all the same length.",
+   "So it has 4 sides. It is a square. Circle square."
+  ],
+  "why": "It has 4 sides, all the same length, so it is a square, not a triangle.",
+  "say": [
+   "Each stick is 1 side.",
+   "4 sticks make a square."
+  ],
+  "answer": "It has 4 sides. It is a square.",
+  "note": "Answer key is empty; used the guide's 'This shows 4, square'."
+ },
+ "exit-1": {
+  "goal": "We decide: how to draw a rectangle on the dots.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Draw 2 long sides, one above the other.",
+   "Join their ends with 2 short sides.",
+   "Check: no gaps at the 4 corners.",
+   "Check: 4 straight sides, 2 long and 2 short.",
+   "So my rectangle has 4 sides: 2 long and 2 short."
+  ],
+  "why": "It has 4 straight sides, 2 long and 2 short, so it is a rectangle.",
+  "say": [
+   "A rectangle has 2 long sides",
+   "and 2 short sides.",
+   "My rectangle has 4 sides."
+  ],
+  "answer": "I drew a rectangle with 2 long sides and 2 short sides."
+ },
+ "ido-0": {
+  "goal": "We find: how many sides the shape has, and its name.",
+  "steps": [
+   "Each stick is 1 side. Do not count the balls.",
+   "Touch each stick once: 1, 2, 3.",
+   "Write 3.",
+   "A shape with 3 sides is a triangle.",
+   "So it has 3 sides. It is a triangle. Circle triangle."
+  ],
+  "why": "It has 3 straight sides, so it is a triangle, not a square.",
+  "say": [
+   "Each stick is 1 side.",
+   "I used 3 sticks.",
+   "I made a triangle."
+  ],
+  "answer": "It has 3 sides. It is a triangle."
+ },
+ "ido-1": {
+  "goal": "We find: the last side of the square.",
+  "steps": [
+   "Count the sticks: 1, 2, 3.",
+   "A square has 4 sides. 1 side is missing.",
+   "Find the gap. Look for the dashed side.",
+   "Use a ruler. Draw along the dashed side, ball to ball.",
+   "So I drew the 4th side. The square is closed."
+  ],
+  "why": "A square has 4 sides, and only 3 sides were there.",
+  "say": [
+   "A square has 4 sides.",
+   "3 sides are there.",
+   "I draw 1 more side."
+  ],
+  "answer": "I draw the 4th side along the dashed line."
+ },
+ "pre-0": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The 2nd shape has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is the 2nd shape. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides",
+   "all the same.",
+   "The square is the 2nd shape."
+  ],
+  "answer": "The square is the 2nd shape."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Trace each side once: 1, 2, 3.",
+   "Count only the straight sides, not the corners.",
+   "Stop where you started. Write 3.",
+   "So a triangle has 3 sides."
+  ],
+  "why": "A triangle has 3 straight edges, and each edge is 1 side.",
+  "say": [
+   "I touch each side once.",
+   "A triangle has 3 sides."
+  ],
+  "answer": "A triangle has 3 sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many corners a square has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Put a dot on the top corner to start.",
+   "Touch each corner once: 1, 2, 3, 4.",
+   "Stop when you get back to the dot. Write 4.",
+   "So a square has 4 corners."
+  ],
+  "why": "Its 4 sides meet at 4 corners, so a square has 4 corners.",
+  "say": [
+   "I touch each corner once.",
+   "A square has 4 corners."
+  ],
+  "answer": "A square has 4 corners."
+ },
+ "wedo-1": {
+  "goal": "We find: how many sides the shape has, and its name.",
+  "steps": [
+   "Each stick is 1 side. Do not count the balls.",
+   "Touch each stick once: 1, 2, 3, 4. Write 4.",
+   "4 sides is not a triangle.",
+   "Look: 2 sticks are long and 2 sticks are short.",
+   "So it has 4 sides. It is a rectangle. Circle rectangle."
+  ],
+  "why": "It has 4 sides, 2 long and 2 short, so it is a rectangle.",
+  "say": [
+   "A rectangle has 4 sides,",
+   "2 long and 2 short.",
+   "I made a rectangle."
+  ],
+  "answer": "It has 4 sides. It is a rectangle."
+ },
+ "wedo-2": {
+  "goal": "We decide: how to draw a square on the dots.",
+  "steps": [
+   "Start at a dot. Use a ruler.",
+   "Draw a side 2 across.",
+   "Draw 2 down, then 2 back, then 2 up.",
+   "Check: the 4 sides are all the same length.",
+   "So my square has 4 straight sides, all the same length."
+  ],
+  "why": "Each side goes 2 dots across or 2 dots down, so all 4 sides are the same.",
+  "say": [
+   "A square has 4 sides",
+   "the same length.",
+   "2 across, 2 down,",
+   "2 back, 2 up."
+  ],
+  "answer": "I drew a square with 4 sides the same length.",
+  "note": "Key says 'for example 2 dots by 2 dots'; guide says 'go 2 across, 2 down'. Steps follow the guide; any square on the dots is right."
+ },
+ "youdo-1": {
+  "goal": "We find: the last side of the triangle.",
+  "steps": [
+   "Count the sticks: 1, 2.",
+   "A triangle has 3 sides. 1 side is missing.",
+   "Find the gap. Look for the dashed side.",
+   "Use a ruler. Draw along the dashed side, ball to ball.",
+   "So I drew the 3rd side. The triangle is closed."
+  ],
+  "why": "A triangle has 3 sides, and only 2 sides were there.",
+  "say": [
+   "A triangle has 3 sides.",
+   "2 sides are there.",
+   "I draw 1 more side."
+  ],
+  "answer": "I draw the 3rd side along the dashed line."
+ },
+ "youdo-5": {
+  "goal": "We decide: how to draw a triangle on the dots.",
+  "steps": [
+   "Choose 3 dots that are not in a line.",
+   "Use a ruler. Join the 1st dot to the 2nd dot.",
+   "Join the 2nd dot to the 3rd dot.",
+   "Join the 3rd dot back to the 1st dot.",
+   "Check: 3 straight sides, 3 corners, no gaps.",
+   "So my triangle has 3 straight sides and 3 corners."
+  ],
+  "why": "It has 3 straight sides that meet at 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides,",
+   "3 corners.",
+   "My triangle has 3 sides."
+  ],
+  "answer": "I drew a triangle with 3 straight sides and 3 corners."
+ },
+ "youdo-6": {
+  "goal": "We decide: can Joud build a square with 3 sticks? Circle True or False.",
+  "steps": [
+   "A square has 4 sides.",
+   "Each side is 1 stick, so a square needs 4 sticks.",
+   "3 sticks leave a gap. 3 is not 4.",
+   "Joud is not right.",
+   "So circle False. A square needs 4 sticks."
+  ],
+  "why": "A square has 4 sides, so it needs 4 sticks, not 3.",
+  "say": [
+   "A square has 4 sides.",
+   "A square needs 4 sticks.",
+   "I circle False."
+  ],
+  "answer": "False: a square needs 4 sticks, not 3."
+ },
+ "youdo-7": {
+  "goal": "We decide: how to draw a shape with 4 sides that is not a square.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Draw 2 long sides, one above the other.",
+   "Join their ends with 2 short sides.",
+   "Check: 4 sides, but not all the same length.",
+   "So my shape is a rectangle, not a square."
+  ],
+  "why": "It has 4 sides, but 2 are long and 2 are short, so it is not a square.",
+  "say": [
+   "4 sides, not all the same.",
+   "For example, a rectangle."
+  ],
+  "answer": "I drew a rectangle: 4 sides, 2 long and 2 short, so not a square.",
+  "note": "make_it and see_it say to make and draw a square; this card asks for a 4-sided shape that is not a square."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 and 1 more make 5.",
+  "say": [
+   "4 and 1 more.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top line goes further.",
+   "So circle the top line. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The starts line up.",
+   "The longer line goes further."
+  ],
+  "answer": "The top line is longer."
+ },
+ "warm-3": {
+  "goal": "We find: 1 full ten frame and 5 more = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 5 ones from 10.",
+   "So 10 and 5 more is 15."
+  ],
+  "why": "1 ten is 10. 5 more ones make 15.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 5 more is 15."
+  ],
+  "answer": "10 and 5 more is 15."
+ }
+}

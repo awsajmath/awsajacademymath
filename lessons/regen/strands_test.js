@@ -142,7 +142,7 @@ function checkProblem(mod, p, what) {
     const one = (x) => String(x).replace(/0/g, '').length === 1;
     ok(!(Math.max(a, b) >= 1000 && Math.min(a, b) >= 100 && !one(Math.min(a, b))), what + ': a big addition or subtraction is a column problem, not a long line');
   }
-  if (p.story && !mod.storyNoName) ok(R.kit.NAMES.concat(mod.names || []).some((n) => p.story.indexOf(n) >= 0), what + ': story uses a checked Qatar name');
+  if (p.story && !mod.storyNoName) ok(R.kit.NAMES.concat(R.kit.MISTAKE_NAMES, mod.names || []).some((n) => p.story.indexOf(n) >= 0), what + ': story uses a checked Qatar name');
   return s;
 }
 

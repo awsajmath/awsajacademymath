@@ -12,7 +12,7 @@
   "7278c24a4d": "I read the *thousands* group, / say thousand, / then the ones group. | 406 thousand, 320 / is [406,320].",
   "c0cd407954": "3 more ten thousands / is 30,000 more. / *Only that digit* changes. | 0 becomes 3. / The number is [436,320].",
   "ac9ce67428": "The *comma* goes / between the 2 groups. | 325 thousand, 140 / is [325,140].",
-  "c409380e61": "The *0 holds* / the empty ten thousands. | It is [403,210], / not 43,210. / I circle [False].",
+  "a5fd53ac84": "The *0 holds* / the empty ten thousands. | It is [403,210], / not 43,210. / I circle [False].",
   "5d65a27cb6": "The digit's *place* / gives its value. | In 472,692 it is [70,000]. / In 47,964 it is [7,000]. / In 23,671 it is [70].",
   "a31920efd8": "*Thousands* is the 4th place / from the right. | [328,704] has / an 8 there.",
   "a052f3beab": "One part / for *each place*. | The 2 is in / the ten thousands. / The part is [20,000].",

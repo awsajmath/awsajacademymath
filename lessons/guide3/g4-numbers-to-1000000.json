@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Look at each column and find any empty place.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "False: 403,210. The ten thousands place is empty, so write 0.",
     "mistake": "Circles True: leaves out the 0."

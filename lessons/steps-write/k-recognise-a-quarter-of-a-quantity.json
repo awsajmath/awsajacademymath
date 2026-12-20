@@ -1,0 +1,292 @@
+{
+ "warm-3": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So the next number is 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Count in 2s: add 2 each time.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "exit-0": {
+  "goal": "We find: a fourth of 20.",
+  "steps": [
+   "Count all the counters: 20.",
+   "Look at the 4 equal groups.",
+   "Count 1 group: 5.",
+   "So a fourth of 20 is 5."
+  ],
+  "why": "20 in 4 equal groups is 5 in each group, and 1 group is a fourth.",
+  "say": [
+   "A fourth is 1 group.",
+   "5 on each plate.",
+   "A fourth of 20 is 5."
+  ],
+  "answer": "A fourth of 20 is 5.",
+  "note": "The answer key is empty; the answer 5 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: are these fourths?",
+  "steps": [
+   "Count each plate: 2, 2, 3, 1.",
+   "2, 2, 3 and 1 are not the same.",
+   "So circle No. The groups are not equal."
+  ],
+  "why": "There are 4 groups, but 2, 2, 3 and 1 are not equal, so they are not fourths.",
+  "say": [
+   "Fourths need equal groups.",
+   "2, 2, 3, 1 are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, these are not fourths, because the groups are not equal."
+ },
+ "ido-0": {
+  "goal": "We find: a fourth of 12.",
+  "steps": [
+   "Count the plates: 4.",
+   "Count each plate: 3, 3, 3, 3. They are equal.",
+   "Count all the apples: 12.",
+   "1 plate is one fourth (quarter).",
+   "So a fourth of 12 is 3."
+  ],
+  "why": "The 12 apples are in 4 equal groups of 3, and 1 group is a fourth.",
+  "say": [
+   "4 plates, 3 on each.",
+   "4 equal groups are fourths.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "A fourth of 12 is 3."
+ },
+ "wedo-0": {
+  "goal": "We decide: do the groups show fourths?",
+  "steps": [
+   "Count the groups: 4.",
+   "Count each group: 2, 2, 2, 2.",
+   "The 4 groups are equal.",
+   "So circle Yes. The groups show fourths."
+  ],
+  "why": "There are 4 equal groups of 2, and 4 equal groups are fourths.",
+  "say": [
+   "4 equal groups are fourths.",
+   "4 groups of 2.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the groups show fourths."
+ },
+ "wedo-1": {
+  "goal": "We decide: which picture shows fourths?",
+  "steps": [
+   "Look at A: 2 groups. That is halves. No.",
+   "Look at B: 4 groups of 2. Equal. Yes.",
+   "Look at C: 4 groups, not equal. No.",
+   "So A no, B yes, C no. Circle B."
+  ],
+  "why": "Only B has 4 equal groups, 4 groups of 2.",
+  "say": [
+   "Fourths are 4 equal groups.",
+   "A has 2 groups.",
+   "C is not equal.",
+   "I circle B."
+  ],
+  "answer": "B shows fourths, so circle B."
+ },
+ "wedo-2": {
+  "goal": "We find: a fourth of 16.",
+  "steps": [
+   "The whole bar is 16.",
+   "Count the equal parts: 4.",
+   "Count 1 part: 4.",
+   "So a fourth of 16 is 4."
+  ],
+  "why": "16 in 4 equal parts is 4 in each part, and 1 part is a fourth.",
+  "say": [
+   "16 in 4 equal parts.",
+   "Each part has 4.",
+   "A fourth of 16 is 4."
+  ],
+  "answer": "A fourth of 16 is 4."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Joud right that a fourth of 20 is 4?",
+  "steps": [
+   "Count them all: 20.",
+   "Look at the 4 equal parts.",
+   "Count 1 part: 5.",
+   "5 is not 4.",
+   "So circle False. A fourth of 20 is 5."
+  ],
+  "why": "Each of the 4 equal parts of 20 has 5, so a fourth of 20 is 5, not 4.",
+  "say": [
+   "A fourth is 1 equal part.",
+   "A fourth of 20 is 5.",
+   "Not 4. I circle False."
+  ],
+  "answer": "Circle False, because a fourth of 20 is 5."
+ },
+ "youdo-0": {
+  "goal": "We find: a fourth of 4.",
+  "steps": [
+   "Count all the oranges: 4.",
+   "Count the groups: 4.",
+   "Count 1 group: 1.",
+   "So a fourth of 4 is 1."
+  ],
+  "why": "4 oranges in 4 equal groups is 1 in each group, and 1 group is a fourth.",
+  "say": [
+   "A fourth is 1 group.",
+   "1 in each group.",
+   "A fourth of 4 is 1."
+  ],
+  "answer": "A fourth of 4 is 1."
+ },
+ "youdo-1": {
+  "goal": "We decide: do the groups show fourths?",
+  "steps": [
+   "Count the groups: 4.",
+   "Count each group: 3, 3, 3, 3.",
+   "The 4 groups are equal.",
+   "So circle Yes. The groups show fourths."
+  ],
+  "why": "There are 4 equal groups of 3 stars, and 4 equal groups are fourths.",
+  "say": [
+   "4 equal groups are fourths.",
+   "4 groups of 3.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the groups show fourths."
+ },
+ "youdo-2": {
+  "goal": "We find: a fourth of 8.",
+  "steps": [
+   "Count all the cookies: 8.",
+   "Count the plates: 4.",
+   "Count 1 plate: 2.",
+   "So a fourth of 8 is 2."
+  ],
+  "why": "8 cookies on 4 equal plates is 2 on each plate, and 1 plate is a fourth.",
+  "say": [
+   "A fourth is 1 plate.",
+   "2 on each plate.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2."
+ },
+ "youdo-3": {
+  "goal": "We decide: are these fourths?",
+  "steps": [
+   "Count the groups: 2.",
+   "2 equal groups are halves.",
+   "Fourths need 4 equal groups.",
+   "So circle No. These are halves, not fourths."
+  ],
+  "why": "There are only 2 equal groups, so they are halves, not fourths.",
+  "say": [
+   "2 equal groups are halves.",
+   "Fourths need 4.",
+   "I circle No."
+  ],
+  "answer": "No, these are not fourths, because 2 equal groups are halves."
+ },
+ "youdo-4": {
+  "goal": "We decide: which picture shows fourths?",
+  "steps": [
+   "Look at A: 4 groups of 3. Equal. Yes.",
+   "Look at B: 3 groups. Fourths need 4. No.",
+   "Look at C: not 4 equal groups. No.",
+   "So A yes, B no, C no. Circle A."
+  ],
+  "why": "Only A has 4 equal groups, 4 groups of 3.",
+  "say": [
+   "Fourths are 4 equal groups.",
+   "A has 4 groups of 3.",
+   "I circle A."
+  ],
+  "answer": "A shows fourths, so circle A."
+ },
+ "youdo-5": {
+  "goal": "We find: a fourth of 12.",
+  "steps": [
+   "The whole bar is 12.",
+   "Count the equal parts: 4.",
+   "Count 1 part: 3.",
+   "So a fourth of 12 is 3."
+  ],
+  "why": "12 in 4 equal parts is 3 in each part, and 1 part is a fourth.",
+  "say": [
+   "12 in 4 equal parts.",
+   "Each part has 3.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "A fourth of 12 is 3."
+ },
+ "youdo-6": {
+  "goal": "We decide: are these fourths? Then we finish the sentence.",
+  "steps": [
+   "Count each plate: 3, 3, 2, 4.",
+   "3, 3, 2 and 4 are not the same.",
+   "So circle No. The groups are not equal."
+  ],
+  "why": "There are 4 groups, but 3, 3, 2 and 4 are not equal, so they are not fourths.",
+  "say": [
+   "Fourths need equal groups.",
+   "3, 3, 2, 4 are not equal.",
+   "The groups are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, these are not fourths, because the groups are not equal."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Dawood right that a fourth of 8 is 4?",
+  "steps": [
+   "Share 8 into 4 equal groups.",
+   "Count 1 group: 2. That is a fourth.",
+   "Count 2 groups: 4. That is half of 8.",
+   "So circle False. A fourth of 8 is 2."
+  ],
+  "why": "8 in 4 equal groups is 2 in each, so a fourth of 8 is 2; 4 is half of 8.",
+  "say": [
+   "A fourth: 1 of 4 equal groups.",
+   "Half: 1 of 2 equal groups.",
+   "A fourth of 8 is 2.",
+   "I circle False."
+  ],
+  "answer": "Circle False, because a fourth of 8 is 2, not 4."
+ },
+ "pre-1": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So half of 8 is 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 19 or 14.",
+  "steps": [
+   "Line up 19 dots and 14 dots, one under the other.",
+   "Match each dot with a partner. 5 of the 19 dots have no partner.",
+   "14 is less than 19. 14 comes first when we count.",
+   "So 14 is smaller. Circle 14."
+  ],
+  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "say": [
+   "Match each dot.",
+   "19 has dots left over.",
+   "14 is smaller."
+  ],
+  "answer": "14 is smaller than 19. Circle 14."
+ }
+}

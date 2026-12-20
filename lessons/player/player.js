@@ -321,6 +321,8 @@
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const PLAYER_DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
+  // the Google Site frame fix (framefix.js, Tim 17 Dec): loaded first thing, so no scroll in the lesson moves the Google Site page
+  if (PLAYER_DIR && !window.AwsajFrameFix) { const ff = document.createElement('script'); ff.src = PLAYER_DIR + 'framefix.js'; (document.head || document.documentElement).appendChild(ff); }
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
@@ -1050,8 +1052,14 @@
   // what the big view shows: the You Do templates, or (Tim, 5 Dec) the problem boxes of any slide with several problems
   // (warm-up, check, exit, answers): a tap on a box shows it big
   const popList = () => { const ts = popTpl(); return ts.length ? ts : probs(); };
+  // the big view on an answer slide (Tim 16 Dec): the tap that opens it also shows that problem's answer on the slide (an
+  // answer slide's tap-to-show), and Next in the big view walked on. After Close the slide's answers are as they were
+  // before the tap, so no answer stays on show that the class has not reached yet
+  let popRev = null, downRev = null;
+  const revNow = () => ({ cur, at: performance.now(), l: steps().map(x => !x.classList.contains('stephide')) });
   function openPop(n) {
     const ts = popList(); if (!ts.length || mode !== 'slides') return false;
+    if (pop < 0) popRev = downRev && downRev.cur === cur && performance.now() - downRev.at < 2000 ? downRev : revNow();
     pop = Math.max(0, Math.min(ts.length - 1, n));
     const body = popEl.querySelector('.ypi');
     const it = ts[pop];
@@ -1158,6 +1166,8 @@
   function closePop(quiet) {
     if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
+    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); }
+    popRev = null;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     if (!quiet) redraw();
@@ -1270,7 +1280,7 @@
   }
   const inkSig = list => list.filter(s => !s.f && !s.hl).map(s => s.p.length).join(',');
   // a pen line's box (kept with it while its points stay the same; not saved)
-  function inkBox(s) {
+  function penBox(s) {
     if (s._bb && s._bb.n === s.p.length) return s._bb;
     let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
     s.p.forEach(q => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; });
@@ -1281,7 +1291,7 @@
   // the page made every fill work its area out again, on every frame of the stroke.
   function inkSigNear(list, bb, lw) {
     const m = 2 * inkGap(lw) + 2;
-    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = inkBox(s), e = s.w / 2 + m;
+    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = penBox(s), e = s.w / 2 + m;
       return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
   }
   const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
@@ -1606,6 +1616,7 @@
     const cell = pic.closest(PROB_SEL); if (cell) { const k = probs().indexOf(cell); if (k >= 0) setPick(k); }
     if (openPicture(pic)) e.stopPropagation();
   }, true);
+  stage.addEventListener('pointerdown', () => { if (pop < 0) downRev = revNow(); }, true);   // the answers before a tap (popRev)
   slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', e => {
     if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
     if (dragged(e)) return;
@@ -2690,23 +2701,49 @@
     estimateline: c => { const f = +c.from, t = +c.to; if (!(t > f)) return null;
       const m = c.n === '?' || c.n == null ? (c.at != null ? { at: c.at, show: '?' } : null) : { at: c.n, label: String(c.n) };
       return Object.assign({ k: 'numberline', from: f, to: t, step: (t - f) / (c.ticks === 'none' ? 2 : 10), labels: 'ends' }, m ? { marks: [m] } : {}); },
-    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
+    // thermometer: the Thermometer tool now (tk/thermometer.js, tools audit 18 Dec), no longer the number line
     ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
       if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
-    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || !(Math.min(...S) > 0)) return null;
+    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
+    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
+      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null) return Object.assign({}, c, { k: 'walkedge' });
       const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
-    venn: c => { const R = c.rules || []; if (R.length !== 1 || !Array.isArray(c.items)) return null; return { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] }; },
-    timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
-    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)
+    venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
+      return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
+    // timeline: the Time line tool now (tk/timeline.js, tools audit 18 Dec), no longer the Clock
+    // a total up to 100: the counters share mat; bigger totals and "find the whole": Fraction of an amount (tk/fracamount.js, Tim 18 Dec)
+    fractionofset: c => !(+c.den >= 2) ? null : +c.total > 0 && +c.total <= 100 && c.unknown !== 'whole' ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : Object.assign({}, c, { k: 'fracamount' }),
     nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
-    numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
-    symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
+    // rods alone: cube towers; rods with a train to match: Number rods (tk/rodtrain.js, Tim 18 Dec)
+    numrods: c => !Array.isArray(c.rods) ? null : Array.isArray(c.trains) && c.trains.length ? Object.assign({}, c, { k: 'rodtrain' }) : { k: 'cube', towers: c.rods },
+    // symmetry: the Symmetry tool now (tk/symmetry.js, tools audit 18 Dec), no longer 2D shapes with its overlay
   };
   const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
     if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };
+  /* The problem's picture is a circle cut into parts (a pie): the fraction tools open as circles too (Tim's feedback #7,
+     18 Dec: "the fraction bar tool for this problem does not have circles"). The picture is found from the problem's own
+     box on the slide or sheet: the nearest box around its [data-q] marker that holds a picture and no other problem.
+     A pie = an svg path with an arc (" A ") and a circle. Only for the Guide of the problem on screen (not Whole guide). */
+  function picIsPie(key) {
+    if (!key) return false;
+    return [...document.querySelectorAll(`[data-q="${CSS.escape(key)}"]`)].some(m => {
+      for (let n = m.parentElement; n && n !== document.body; n = n.parentElement) {
+        if ([...n.querySelectorAll('[data-q]')].some(o => o.dataset.q !== key)) return false;   // another problem shares this box
+        const sv = n.querySelector('svg path[d*=" A "]'); if (sv) return !!sv.closest('svg').querySelector('circle');
+        if (n.tagName === 'SECTION') return false;
+      }
+      return false; });
+  }
+  const pieSwap = c => {
+    if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
+    if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
+    return c; };
   const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
+      const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };
@@ -3234,6 +3271,7 @@
   // A+ (aplus.js) drives the same functions from its own bar, deck and camera
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
+    loadSheet: () => loadSheet().then(() => { try { fitHtmlPages(); updateSheetCount(); } catch (e) { } }),
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
@@ -3275,6 +3313,9 @@
   // Steps on each problem: step by step on the problem, in place or in a pop-up (probsteps.js, PROBSTEPS.md)
   if (PLAYER_DIR && !window.AwsajSteps) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'probsteps.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probsteps.js'; document.body.appendChild(sc); }
+  // Make it, See it, Write it: chip row on teacher-led slides, exit-ticket pill, Make it / See it lines (cpa.js, L6, Tim 13 Dec)
+  if (PLAYER_DIR && !window.AwsajCPA) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'cpa.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
   // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
   if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }

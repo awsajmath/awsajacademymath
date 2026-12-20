@@ -72,7 +72,7 @@ L = dict(
         dict(stars=3, wide=True, prompt="Circle True or False for each one.",
              work=tf_rows("In 64, the 6 is 6 tens.", "In 40, the 0 shows no ones.", "3 tens and 5 ones is 53."),
              a="True. True. False (it is 35)."),
-        dict(stars=3, prompt="Hamad has 3 ones and 6 tens. Tiny says the number is 63. Is Tiny correct? Explain.",
+        dict(stars=3, prompt="Hamad has 3 ones and 6 tens. Saad says the number is 63. Is Saad correct? Explain.",
              svg=pvc(kind=None, digits=(None, None), body_h=0, cw=90), work=yes_no() + lines(1), a="Yes. 6 tens and 3 ones is 63. The tens digit comes first."),
     ],
     exit=[
@@ -178,8 +178,8 @@ attach(L, {
           "1. Read one sentence. 2. Build it. 3. Circle True or False.", "Teach True = right, False = not right.", "Base 10 for each one.",
           "Calling the last one true. Response: “Build 3 tens and 5 ones. What number is it?”", tell="“Build it to check.”",
           tools=[PV(35)], reveals="Separates digit and value. Skip if overloaded."),
-        N("In this problem we check what Tiny says.", "★★★ The ones are said first, but tens go first: 6 tens and 3 ones is 63. Tiny is correct.",
-          "1. Write 6 in Tens. 2. Write 3 in Ones. 3. Read: 63. 4. Tiny is correct.", "Frame: “Tiny is correct because ___.”",
+        N("In this problem we check what Saad says.", "★★★ The ones are said first, but tens go first: 6 tens and 3 ones is 63. Saad is correct.",
+          "1. Write 6 in Tens. 2. Write 3 in Ones. 3. Read: 63. 4. Saad is correct.", "Frame: “Saad is correct because ___.”",
           "Base 10 on the chart mat.", "Writing 36. Response: “Which is the tens digit?”", tell="“Put each digit in its column first.”",
           tools=[BU(6, 3)], reveals="Reads tens and ones in any order. Skip if overloaded."),
     ],
@@ -363,7 +363,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[93, 94, 95], answer=94, correct_when='Shows 94 (the number cards): 9 in Tens, 4 in Ones. 94.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 94}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[18, 81, 80], answer=81, correct_when='Points to or taps 81: b) 81', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 81}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. True. False (it is 35).', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 35}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 6 tens and 3 ones is 63. The tens digit comes first.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 63}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad correct?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 6 tens and 3 ones is 63. The tens digit comes first.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 63}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens and ... ones.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '4 tens and ___ ones.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': 'The number is ___.', 'choices': [46, 47, 48], 'answer': 47, 'card': 'number'}], correct_when='Says 4, 7 and 47 (or holds up the cards): 4 tens and 7 ones. 47.', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 47}),

@@ -163,3 +163,132 @@
 .pwl-map .pwg-rung{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}
 .pwl-map .pwg-rung small{white-space:nowrap}
 .pwl-qw .as-b.as-q{background:var(--paper) !important;color:var(--as-t) !important;box-shadow:inset 0 0 0 2px var(--as-t)}
+
+/* ===== Wave 2 (Tim, 20 Dec; mockups 33 left, 31 Look 3, 29 A): the strand page in the bold look =====
+   The poster header: the strand colour block with the huge name, beside the black countdown block (pathway.js countdown()).
+   Steps across the top: 1 Strand assessment and 2 Pick the starting grade; under them one grade's screen: 3 Before, 4 its
+   lessons in order (the shared lesson rows), 5 After. Cream shaded panels with black heading bars. */
+.pwp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(400px,1fr);border:3px solid #1A1614;border-radius:6px;box-shadow:6px 6px 0 #1A1614;margin:4px 6px 22px 0;position:relative;z-index:3}
+.pwp-l{background:var(--sc);color:var(--sc-ink);padding:22px 28px 20px;border-radius:3px 0 0 3px;min-width:0}
+.pwp-k,.pwp-ck,.pwp-mk{font:700 13px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}
+.pwp-t{margin:10px 0 6px;color:inherit}
+.pwp-t b{display:block;font:800 clamp(58px,6.2vw,100px)/.88 Archivo,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.035em}
+.pwp-t i{display:block;font:italic 500 clamp(34px,3.4vw,54px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.01em}
+.pwp-ab{margin:6px 0 14px;font-size:16px;max-width:60ch}
+.pwp-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+.pwl .pwp .pw-views{border:3px solid #1A1614;border-radius:6px;box-shadow:3px 3px 0 #1A1614;background:#fff}
+.pwl .pwp .pw-views button{min-height:52px;color:#1A1614;background:#fff}
+.pwl .pwp .pw-views button+button{border-left:3px solid #1A1614}
+.pwl .pwp .pw-views button[aria-pressed="true"]{background:#1A1614;color:#fff}
+.pwp-how{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 16px;border:3px solid #1A1614;border-radius:6px;box-shadow:3px 3px 0 #1A1614;background:#fff;color:#1A1614;font:700 16px/1 "Segoe UI",system-ui,sans-serif;cursor:pointer}
+.pwp-how[aria-expanded="true"]{background:#F6C96A}
+.pwp-r{background:#1A1614;color:#fff;padding:20px 24px 18px;border-radius:0 3px 3px 0;position:relative;min-width:0}
+.pwp-ck{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#D9CFC2;flex-wrap:wrap}
+.pwp-pace{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:2px solid #6B6158;border-radius:6px;background:#2A2420;color:#fff;font:600 14px/1.1 "Segoe UI",system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer}
+.pwp-pace b{color:#F6C96A}
+.pwp-pace:hover,.pwp-pace[aria-expanded="true"]{border-color:#F6C96A}
+.pwp-big{display:flex;align-items:flex-end;gap:16px;margin:14px 0 14px}
+.pwp-n{font:800 128px/.8 Archivo,"Helvetica Neue",Arial,sans-serif;color:#F6C96A;letter-spacing:-.04em}
+.pwp-big i{display:block;font:italic 500 38px/1.05 Fraunces,Georgia,serif;color:#fff}
+.pwp-big small{display:block;font-size:16px;color:#E8E0D6;margin-top:4px}
+.pwp-big small a{color:#F6C96A;font-weight:700}
+.pwp-na .pwp-n{font-size:96px}
+.pwp-wait{margin:30px 0;font-size:17px;color:#D9CFC2}
+.pwp-back{border:0;background:none;color:#F6C96A;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:0 2px;min-height:32px}
+.pwp-line{list-style:none;display:flex;margin:6px 0 0;padding:0;position:relative}
+.pwp-line::before{content:"";position:absolute;left:8px;right:16%;top:7px;height:4px;background:#F6C96A;border-radius:2px}
+.pwp-line li{flex:1;position:relative;padding:24px 8px 0 0;min-width:0}
+.pwp-line li::before{content:"";position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:#F6C96A;border:3px solid #1A1614;box-sizing:border-box}
+.pwp-line li.stop::before{background:#E86A5C;width:22px;height:22px;top:-2px}
+.pwp-line li.nx::before{background:#1A1614;border-color:#fff}
+.pwp-line b{display:block;font-size:15px;line-height:1.2}
+.pwp-line small{display:block;font-size:14px;color:#D9CFC2}
+.pwp-menu{position:absolute;right:14px;top:62px;width:min(460px,calc(100% - 28px));background:#fff;color:#1A1614;border:3px solid #1A1614;border-radius:6px;box-shadow:6px 6px 0 #1A1614;z-index:40;padding:12px 14px 14px}
+.pwp-mk{color:#4F473F;margin:2px 0 4px}
+.pwp-opt{border:2px solid #E5DED1;border-radius:6px;padding:8px 12px;margin-top:8px}
+.pwp-opt.on{background:#FFE7A8;border-color:#1A1614}
+.pwp-opt label{display:flex;align-items:center;gap:10px;min-height:36px;font-size:17px;cursor:pointer}
+.pwp-opt input[type=radio]{width:20px;height:20px;accent-color:#1A1614;margin:0}
+.pwp-opt small{display:block;font-size:14.5px;color:#3B322A;margin-left:30px}
+.pwp-opt select,.pwp-dates input{font:inherit;font-size:15px;min-height:36px;border:2px solid #1A1614;border-radius:6px;background:#fff;color:#1A1614;padding:0 6px}
+.pwp-dates{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 0 30px}
+.pwp-dates label{display:flex;flex-direction:column;font-size:13px;font-weight:700;gap:2px}
+/* How this works: a cream panel under the poster */
+.pwp-howp{background:#F6EEDC;border:3px solid #1A1614;border-radius:6px;margin:0 6px 22px 0;overflow:hidden}
+.pwp-howp .pwl-hb{margin:0}
+.pwp-hows{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding:12px 16px 14px;color:#1A1614}
+.pwp-hows h3{font:800 17px/1.2 Archivo,"Helvetica Neue",Arial,sans-serif;margin:4px 0 6px}
+.pwp-hows p{margin:0 0 8px;font-size:15.5px}
+.pwp-x{margin-left:auto;width:44px;height:44px;border:2px solid #6B6158;border-radius:6px;background:#2A2420;color:#fff;font-size:24px;line-height:1;cursor:pointer}
+/* the black heading bars with the numbered gold circles */
+.pwl-hb{display:flex;align-items:center;gap:10px;background:#1A1614;color:#fff;padding:8px 14px;min-height:48px;margin:0 0 10px}
+.pwl-n{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 17px/1 Archivo,"Helvetica Neue",Arial,sans-serif}
+.pwl-hbt{display:flex;flex-direction:column;min-width:0}
+.pwl-hbt small{font:700 11px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#D9CFC2}
+.pwl-hbt b{font:800 18px/1.15 Archivo,"Helvetica Neue",Arial,sans-serif}
+.pwl-hbs{margin-left:auto;font-size:14px;color:#E8E0D6;text-align:right}
+/* the panels: cream, thick ink outline; the rails go (the step row says which grade) */
+.pwl .pw-ladder>.ll-wk{grid-template-columns:minmax(0,1fr)}
+.pwl .pw-ladder>.ll-wk>.rail{display:none}
+.pwl .pw-ladder .pwl-before,.pwl .pw-ladder .pwl-pick,.pwl .pw-ladder .pwl-card,.pwl .pw-ladder .pw-body,.pwl .pw-ladder .pwl-review,.pwl .pw-ladder .ll-ue{background:#F6EEDC;border:3px solid #1A1614;border-radius:6px;padding:0 0 12px;overflow:hidden;color:#1A1614}
+.pwl .pw-ladder .pwl-card::before,.pwl .pw-ladder .pwl-before::before{display:none}
+.pwl .pw-ladder :is(.pwl-before,.pwl-pick,.pwl-card,.pw-body,.pwl-review,.ll-ue)>:not(.pwl-hb){margin-left:12px;margin-right:12px}
+.pwl .pw-ladder .pw-body{gap:0}
+.pwl .pw-ladder .pw-ls{gap:10px}
+.pwl .pw-ladder .pwl-card .k{min-height:36px;font-size:12px}
+.pwl .pw-ladder .pw-rh .pwl-h{font-size:24px}
+.pwl .pw-ladder .pwl-review{margin-top:0;padding-top:12px}
+/* step 1 and step 2, side by side */
+.pwl .pw-ladder>[data-before]>.ll-items{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px;align-items:stretch}
+.pwl .pw-ladder>[data-before] .sg-fold{grid-column:1/-1}
+.pwl-steps{display:flex;align-items:flex-start;padding:6px 0 4px}
+.pwl-st{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;min-height:96px;padding:4px 0;border:0;background:none;color:#1A1614;font:inherit;cursor:pointer}
+.pwl-st:not(:last-child)::after{content:"";position:absolute;top:30px;left:calc(50% + 28px);right:calc(-50% + 28px);height:4px;background:#1A1614;z-index:0}
+.pwl-st b{position:relative;z-index:1;display:grid;place-items:center;width:54px;height:54px;border:3px solid #1A1614;border-radius:6px;background:var(--u);color:#1A1614;box-shadow:3px 3px 0 #1A1614;font:800 21px/1 Archivo,"Helvetica Neue",Arial,sans-serif}
+.pwl-st small{font-size:13.5px;line-height:1.1;text-align:center}
+.pwl-st[aria-pressed="true"] b{background:#F6C96A;outline:4px solid #F6C96A;outline-offset:3px;transform:scale(1.08)}
+.pwl-st[aria-pressed="true"] small{font-weight:800}
+.pwl-st:hover b{transform:translateY(-2px)}
+.pwl-stg{position:absolute;top:-6px;right:calc(50% - 40px);z-index:2;background:#1A1614;color:#F6C96A;font:700 10.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 5px;border-radius:4px;font-style:normal}
+.pwl .pwl-pick .pw-oc{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}
+.pwl .pwl-pick .pw-oc span{font-size:14px;color:#3B322A;margin-right:2px}
+.pwl .pwl-pick .pw-oc button{min-height:44px;border:2px solid #1A1614;border-radius:6px;background:#fff}
+.pwl[data-mode="all"] .pwl-pick .pw-oc button{background:#fff}
+/* one grade's screen: 3 Before | 4 the lessons (and the weekly quizzes) | 5 After */
+.pwl .pw-rung>.ll-items{grid-template-columns:minmax(240px,270px) minmax(0,1fr) minmax(220px,250px);grid-template-areas:"card mid stop" "card rev stop";grid-template-rows:auto 1fr;gap:14px;align-items:start}
+.pwl .pw-rung .pwl-card{grid-area:card}
+.pwl .pw-rung .pwl-fold,.pwl .pw-rung .pw-body{grid-area:mid}
+.pwl .pw-rung .pwl-review{grid-area:rev}
+.pwl .pw-rung .ll-ue{grid-area:stop}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3{flex-direction:column;align-items:stretch;gap:8px}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3-sw.ab3-one{display:none}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3-sw{flex:none;width:auto}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3-in{flex-direction:column;align-items:stretch}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3-blk{grid-template-columns:1fr;box-shadow:4px 4px 0 #1A1614}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3-board{border-left:0;border-top:2px solid #3B322A}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .as-step{padding:8px 10px}
+/* the grade picked: only its screen shows, its lessons open */
+.pwl[data-mode="step"] .pw-ladder>.pw-rung:not(.cur){display:none}
+.pwl[data-mode="step"] .pw-rung.cur .pw-body{display:grid}
+.pwl[data-mode="step"] .pw-rung.cur .pwl-fold,.pwl[data-mode="step"] .pw-chev{display:none}
+@media (max-width:1100px){
+  .pwp{grid-template-columns:minmax(0,1fr)}
+  .pwp-l{border-radius:3px 3px 0 0}.pwp-r{border-radius:0 0 3px 3px}
+  .pwl .pw-ladder>[data-before]>.ll-items{grid-template-columns:minmax(0,1fr)}
+  .pwl .pw-rung>.ll-items{grid-template-columns:minmax(0,1fr);grid-template-areas:"card" "mid" "rev" "stop";grid-template-rows:auto}
+}
+@media (max-width:560px){.pwp-n{font-size:88px}.pwp-big i{font-size:28px}.pwl-st b{width:40px;height:40px;font-size:16px}.pwl-st:not(:last-child)::after{top:22px;left:calc(50% + 22px);right:calc(-50% + 22px)}}
+/* in the home app (index.html MaStrand) the poster replaces the small strand title above the ladder */
+#maStrand:has(.pwp)>div:first-child{justify-content:flex-end}
+#maStrand:has(.pwp) h3[data-strand-title],#maStrand:has(.pwp)>div:first-child>span,#maStrand:has(.pwp)>p:not(#maDraft){display:none !important}
+/* wave 2: tighter columns */
+.pwl .pw-ladder :is(.pwl-before,.pwl-card,.ll-ue) .as-num{display:none}
+.pwl .pw-rung :is(.pwl-card,.ll-ue) .ab3-p{min-height:44px;padding:4px 10px}
+.pwl .pw-ladder .pwl-before .ab3-blk{width:auto;grid-template-columns:repeat(3,minmax(120px,150px))}
+.pwl .pw-ladder .pwl-before .ab3{gap:10px}
+.pwl .pw-ladder .pwl-before .as-step{padding:10px 12px}
+.pwl .pw-ladder>[data-before]>.ll-items{align-items:start}
+@media (max-width:560px){.pwp-l,.pwp-r{padding:16px}.pwp-t b{font-size:clamp(34px,11vw,58px);overflow-wrap:anywhere}.pwp-t i{font-size:30px}.pwp-line{flex-direction:column;gap:10px}.pwp-line::before{display:none}}
+@media (max-width:560px){.pwl .pw-ladder .pwl-before .ab3-blk{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.pwl .pw-ladder .pwl-before .ab3,.pwl .pw-ladder .pwl-before .ab3-in{width:100%}}
+.pwl .pw-rung>.ll-items>*,.pwl .pw-ladder>[data-before]>.ll-items>*{min-width:0}
+.pwl .pw-ladder .pw-body,.pwl .pw-ladder .pw-ls,.pwl .pw-ladder .pw-step{grid-template-columns:minmax(0,1fr)}

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W24",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W23",
+     "week": "W29",
      "codes": [
       "4.MD.A.2"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "4.MD.C.7"
      ],
@@ -92,7 +92,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-statistics/standard-pre.pdf",
      "key": "g4-statistics/standard-pre-key.pdf",
      "pages": 4,
@@ -130,7 +130,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -168,7 +168,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -206,7 +206,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -247,7 +247,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "A"
        },
@@ -259,7 +259,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-statistics/standard-post.pdf",
      "key": "g4-statistics/standard-post-key.pdf",
      "pages": 1,
@@ -303,7 +303,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -341,7 +341,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -379,7 +379,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -420,7 +420,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "A"
        },
@@ -434,12 +434,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W24",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "4.MD.A.2"
      ],
@@ -448,7 +448,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "4.MD.C.7"
      ],
@@ -499,7 +499,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-statistics/priority-pre.pdf",
      "key": "g4-statistics/priority-pre-key.pdf",
      "pages": 4,
@@ -537,7 +537,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -575,7 +575,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -613,7 +613,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -654,7 +654,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "A"
        },
@@ -666,7 +666,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-statistics/priority-post.pdf",
      "key": "g4-statistics/priority-post-key.pdf",
      "pages": 1,
@@ -710,7 +710,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -748,7 +748,7 @@
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -786,7 +786,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -827,7 +827,7 @@
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "A"
        },
@@ -841,23 +841,23 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W24",
+   "test_week": "W32",
    "lessons": [
     {
-     "id": "G4_Read_and_interpret_timetables",
-     "title": "Read and interpret timetables",
-     "week": "W23",
+     "id": "G4_Angles_are_additive",
+     "title": "Angles are additive: find an unknown angle in a decomposed angle",
+     "week": "W31",
      "codes": [
-      "4.MD.A.2"
+      "4.MD.C.7"
      ],
      "tested": true
     },
     {
-     "id": "G4_Angles_are_additive",
-     "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W24",
+     "id": "G4_Read_and_interpret_timetables",
+     "title": "Read and interpret timetables",
+     "week": "W32",
      "codes": [
-      "4.MD.C.7"
+      "4.MD.A.2"
      ],
      "tested": true
     }
@@ -868,45 +868,45 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "G4.MD.2 Essential pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G4.MD.2 Essential pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.MD.2 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Angles_are_additive as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.MD.2 Essential post 1",
+      "where": "G4.MD.2 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Angles_are_additive as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Angles_are_additive as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-statistics/essential-pre.pdf",
      "key": "g4-statistics/essential-pre-key.pdf",
      "pages": 4,
@@ -915,6 +915,85 @@
       {
        "id": "G4_MD_2-essential-pre-1",
        "n": 1,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
+       "points": 1,
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 − 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+        "week": "W31",
+        "problem": "You Do 2",
+        "helper": "A"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "10",
+        "50": "80"
+       }
+      },
+      {
+       "id": "G4_MD_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 30 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "60°",
+       "answer_full": "60°",
+       "points": 1,
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 30 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 30 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 − 30 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+        "week": "W31",
+        "problem": "Exit ticket 2",
+        "helper": "A"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-essential-pre-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -939,12 +1018,12 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -952,8 +1031,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-essential-pre-2",
-       "n": 2,
+       "id": "G4_MD_2-essential-pre-4",
+       "n": 4,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -977,28 +1056,80 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "sbus"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g4-statistics/essential-post.pdf",
+     "key": "g4-statistics/essential-post-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
       {
-       "id": "G4_MD_2-essential-pre-3",
-       "n": 3,
+       "id": "G4_MD_2-essential-post-1",
+       "n": 1,
        "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
        "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 90 − 10 = ___",
+       "form_prompt": "Find the missing angle. 90 − 20 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "70",
+       "accept": [
+        "70"
+       ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
+       "points": 1,
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 − 20 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+        "week": "W31",
+        "problem": "You Do 2",
+        "helper": "A"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "20",
+        "50": "70"
+       }
+      },
+      {
+       "id": "G4_MD_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
+       "prompt": "Find the whole angle.",
+       "form_prompt": "Find the whole angle. 20 + 60 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1009,79 +1140,27 @@
        "paper_answer": "80°",
        "answer_full": "80°",
        "points": 1,
-       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"20 + 60 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"20 + 60 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "90 − 10 = ___",
+       "answer_line": "20 + 60 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "A"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "40": "10",
-        "50": "80"
-       }
-      },
-      {
-       "id": "G4_MD_2-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.7"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.7",
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 90 − 30 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "60",
-       "accept": [
-        "60"
-       ],
-       "paper_answer": "60°",
-       "answer_full": "60°",
-       "points": 1,
-       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 30 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 30 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "90 − 30 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Angles_are_additive",
-        "title": "Angles are additive: find an unknown angle in a decomposed angle",
-        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
+        "week": "W31",
+        "problem": "You Do 1",
         "helper": "A"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      }
-     ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g4-statistics/essential-post.pdf",
-     "key": "g4-statistics/essential-post-key.pdf",
-     "pages": 1,
-     "minutes": 4,
-     "items": [
+      },
       {
-       "id": "G4_MD_2-essential-post-1",
-       "n": 1,
+       "id": "G4_MD_2-essential-post-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1112,12 +1191,12 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -1125,8 +1204,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-essential-post-2",
-       "n": 2,
+       "id": "G4_MD_2-essential-post-4",
+       "n": 4,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1150,93 +1229,14 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W23",
+        "week": "W32",
         "problem": "You Do 3",
         "helper": "sbus"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_2-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.7"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.7",
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 90 − 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70°",
-       "answer_full": "70°",
-       "points": 1,
-       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "90 − 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
-       "source_lesson": {
-        "id": "G4_Angles_are_additive",
-        "title": "Angles are additive: find an unknown angle in a decomposed angle",
-        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "A"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "40": "20",
-        "50": "70"
-       }
-      },
-      {
-       "id": "G4_MD_2-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.7"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.7",
-       "prompt": "Find the whole angle.",
-       "form_prompt": "Find the whole angle. 20 + 60 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "80",
-       "accept": [
-        "80"
-       ],
-       "paper_answer": "80°",
-       "answer_full": "80°",
-       "points": 1,
-       "help": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"20 + 60 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"20 + 60 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "20 + 60 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
-       "source_lesson": {
-        "id": "G4_Angles_are_additive",
-        "title": "Angles are additive: find an unknown angle in a decomposed angle",
-        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W24",
-        "problem": "You Do 1",
-        "helper": "A"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

@@ -1,0 +1,257 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 × 5 = ?",
+  "steps": [
+   "Turn it: 10 × 5 = 5 × 10.",
+   "Count in 10s, 5 times: 10, 20, 30, 40, 50.",
+   "That is 5 jumps.",
+   "So 10 × 5 = 50."
+  ],
+  "why": "5 jumps of 10 land on 50.",
+  "say": [
+   "Count in 10s, 5 times.",
+   "10, 20, 30, 40, 50.",
+   "10 × 5 = 50."
+  ],
+  "answer": "10 × 5 = 50."
+ },
+ "pre-0": {
+  "goal": "We find: 100 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the jumps: 10.",
+   "So 100 ÷ 10 = 10."
+  ],
+  "why": "10 × 10 = 100.",
+  "say": [
+   "How many 10s in 100?",
+   "100 ÷ 10 = 10."
+  ],
+  "answer": "100 ÷ 10 = 10."
+ },
+ "ido-0": {
+  "goal": "We find: what each interval is worth. 100 ÷ 10 = ?",
+  "steps": [
+   "Read the end of the scale: 100.",
+   "Count the gaps: 10.",
+   "10 equal gaps share 100: 100 ÷ 10 = 10.",
+   "So each interval is worth 10."
+  ],
+  "why": "10 gaps of 10 make 100.",
+  "say": [
+   "10 gaps share 100.",
+   "100 ÷ 10 = 10.",
+   "Each interval is 10."
+  ],
+  "answer": "100 ÷ 10 = 10. Each interval is 10."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:20."
+  ],
+  "answer": "The time is 8:20."
+ },
+ "exit-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 5 small steps between them.",
+   "From 0 to 100 is 100. The 5 steps are all the same size.",
+   "So 100 ÷ 5 = 20. Each interval is worth 20."
+  ],
+  "why": "The 5 equal steps share the jump from 0 to 100.",
+  "say": [
+   "I count the steps, not the marks.",
+   "100 ÷ 5 = 20."
+  ],
+  "answer": "Each interval is 20.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+ },
+ "ido-2": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 5 small steps between them.",
+   "From 0 to 200 is 200. The 5 steps are all the same size.",
+   "So 200 ÷ 5 = 40. Each interval is worth 40."
+  ],
+  "why": "The 5 equal steps share the jump from 0 to 200.",
+  "say": [
+   "I count the steps, not the marks.",
+   "200 ÷ 5 = 40."
+  ],
+  "answer": "Each interval is 40."
+ },
+ "wedo-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 4 small steps between them.",
+   "From 0 to 100 is 100. The 4 steps are all the same size.",
+   "So 100 ÷ 4 = 25. Each interval is worth 25."
+  ],
+  "why": "The 4 equal steps share the jump from 0 to 100.",
+  "say": [
+   "I count the steps, not the marks.",
+   "100 ÷ 4 = 25."
+  ],
+  "answer": "Each interval is 25."
+ },
+ "youdo-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 2 small steps between them.",
+   "From 0 to 100 is 100. The 2 steps are all the same size.",
+   "So 100 ÷ 2 = 50. Each interval is worth 50."
+  ],
+  "why": "The 2 equal steps share the jump from 0 to 100.",
+  "say": [
+   "I count the steps, not the marks.",
+   "100 ÷ 2 = 50."
+  ],
+  "answer": "Each interval is 50."
+ },
+ "exit-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 5 small steps between them.",
+   "200 ÷ 5 = 40. Each step is 40.",
+   "Start at 0. Count on 3 steps of 40.",
+   "So 40, 80, 120. The arrow points to 120."
+  ],
+  "why": "The 5 equal steps share 200. We count on from the last label.",
+  "say": [
+   "Each step is 40.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 120."
+  ],
+  "answer": "120"
+ },
+ "ido-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 5 small steps between them.",
+   "100 ÷ 5 = 20. Each step is 20.",
+   "Start at 0. Count on 3 steps of 20.",
+   "So 20, 40, 60. The arrow points to 60."
+  ],
+  "why": "The 5 equal steps share 100. We count on from the last label.",
+  "say": [
+   "Each step is 20.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 60."
+  ],
+  "answer": "60"
+ },
+ "wedo-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 100 and 200. There are 10 small steps between them.",
+   "100 ÷ 10 = 10. Each step is 10.",
+   "Start at 100. Count on 5 steps of 10.",
+   "So 110, 120, 130, 140, 150. The arrow points to 150."
+  ],
+  "why": "The 10 equal steps share 100. We count on from the last label.",
+  "say": [
+   "Each step is 10.",
+   "I start at 100.",
+   "I count on 5 steps.",
+   "The arrow points to 150."
+  ],
+  "answer": "150"
+ },
+ "youdo-1": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 10 small steps between them.",
+   "100 ÷ 10 = 10. Each step is 10.",
+   "Start at 0. Count on 4 steps of 10.",
+   "So 10, 20, 30, 40. The arrow points to 40."
+  ],
+  "why": "The 10 equal steps share 100. We count on from the last label.",
+  "say": [
+   "Each step is 10.",
+   "I start at 0.",
+   "I count on 4 steps.",
+   "The arrow points to 40."
+  ],
+  "answer": "40"
+ },
+ "youdo-3": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 100. There are 4 small steps between them.",
+   "100 ÷ 4 = 25. Each step is 25.",
+   "Start at 0. Count on 3 steps of 25.",
+   "So 25, 50, 75. The arrow points to 75."
+  ],
+  "why": "The 4 equal steps share 100. We count on from the last label.",
+  "say": [
+   "Each step is 25.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 75."
+  ],
+  "answer": "75"
+ },
+ "youdo-4": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 10 small steps between them.",
+   "200 ÷ 10 = 20. Each step is 20.",
+   "Start at 0. Count on 6 steps of 20.",
+   "So 20, 40, 60, 80, 100, 120. The arrow points to 120."
+  ],
+  "why": "The 10 equal steps share 200. We count on from the last label.",
+  "say": [
+   "Each step is 20.",
+   "I start at 0.",
+   "I count on 6 steps.",
+   "The arrow points to 120."
+  ],
+  "answer": "120"
+ },
+ "youdo-6": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 200. There are 4 small steps between them.",
+   "200 ÷ 4 = 50. Each step is 50.",
+   "Start at 0. Count on 3 steps of 50.",
+   "So 50, 100, 150. The arrow points to 150."
+  ],
+  "why": "The 4 equal steps share 200. We count on from the last label.",
+  "say": [
+   "Each step is 50.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 150."
+  ],
+  "answer": "150"
+ },
+ "warm-2": {
+  "goal": "We find: 58 + 26 = .",
+  "steps": [
+   "Write 58 over 26, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 5 + 2 + the exchanged 1 = 8.",
+   "So 58 + 26 = 84."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "8 + 6 = 14.",
+   "Exchange 10 ones for 1 ten.",
+   "58 + 26 = 84."
+  ],
+  "answer": "58 + 26 = 84."
+ }
+}

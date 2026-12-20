@@ -1,0 +1,233 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 tenth of 250.",
+  "steps": [
+   "Draw a bar for 250 in 10 equal parts.",
+   "1 tenth is 1 part. Find 250 ÷ 10 = 25.",
+   "So 1 tenth of 250 = 25."
+  ],
+  "why": "10 equal parts of 25 make 250.",
+  "say": [
+   "1 tenth is 1 part.",
+   "250 ÷ 10 = 25.",
+   "1 tenth of 250 is 25."
+  ],
+  "answer": "1 tenth of 250 = 25."
+ },
+ "pre-0": {
+  "goal": "We find: 3/8 of 56.",
+  "steps": [
+   "Draw a bar for 56 in 8 equal parts.",
+   "Find 1 part: 56 ÷ 8 = 7.",
+   "3/8 is 3 parts: 3 × 7 = 21.",
+   "So 3/8 of 56 = 21."
+  ],
+  "why": "1 part is 7, and 3/8 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 56 ÷ 8 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/8 of 56 is 21."
+  ],
+  "answer": "3/8 of 56 = 21."
+ },
+ "ido-1": {
+  "goal": "We find: how many children chose blue, 3/5 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "Find 1 part: 30 ÷ 5 = 6.",
+   "3/5 is 3 parts: 3 × 6 = 18.",
+   "So 3/5 of 30 = 18. 18 children chose blue."
+  ],
+  "why": "1 part is 6, and 3/5 is 3 parts: 3 × 6 = 18.",
+  "say": [
+   "1 part: 30 ÷ 5 = 6.",
+   "3 parts: 3 × 6 = 18.",
+   "3/5 of 30 is 18."
+  ],
+  "answer": "3/5 of 30 = 18. 18 children chose blue."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 6, 6, 6 and 6 cm.",
+   "Add: 6 + 6 = 12. 12 + 6 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "exit-0": {
+  "goal": "We find: how many children have 1 TV.",
+  "steps": [
+   "The whole circle is all 100 children, in 5 equal parts.",
+   "1 TV is 3 of the 5 parts: 3/5 of 100.",
+   "Find 1 part first: 100 ÷ 5 = 20.",
+   "3 parts: 3 × 20 = 60.",
+   "So 60 children have 1 TV."
+  ],
+  "why": "1 fifth of 100 is 20, and 3 fifths is 3 times that.",
+  "say": [
+   "1 part is 20.",
+   "3 × 20 = 60.",
+   "60 children have 1 TV."
+  ],
+  "answer": "3/5 of 100 = 60 children",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: how many chose mango or apple.",
+  "steps": [
+   "The whole circle is all 56 children, in 8 equal parts.",
+   "Mango is 4 parts and apple is 1 part: 5 parts.",
+   "Find 1 part first: 56 ÷ 8 = 7.",
+   "5 parts: 5 × 7 = 35.",
+   "So 5/8 of 56 = 35. 35 children chose mango or apple."
+  ],
+  "why": "Mango or apple means we add their parts: 5 of the 8 parts.",
+  "say": [
+   "Mango or apple: add.",
+   "56 ÷ 8 = 7.",
+   "5 × 7 = 35."
+  ],
+  "answer": "5/8 of 56 = 35 children"
+ },
+ "pre-1": {
+  "goal": "We find: what fraction of the circle is blue.",
+  "steps": [
+   "Count all the equal parts: 5.",
+   "Count the blue parts: 2.",
+   "So blue is 2/5 of the circle."
+  ],
+  "why": "The bottom number is all the equal parts; the top number is the blue parts.",
+  "say": [
+   "5 equal parts.",
+   "2 are blue.",
+   "Blue is 2 fifths."
+  ],
+  "answer": "2/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many trees there are altogether.",
+  "steps": [
+   "The circle has 6 equal parts.",
+   "Palm is 1 part: 5 trees.",
+   "Every part is 5 trees: 6 × 5 = 30.",
+   "So there are 30 trees altogether."
+  ],
+  "why": "All 6 parts are equal, so each part is 5 trees.",
+  "say": [
+   "Palm is 1 part.",
+   "1 part is 5.",
+   "6 × 5 = 30."
+  ],
+  "answer": "Altogether: 30 trees",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: what fraction did NOT choose lemon.",
+  "steps": [
+   "The circle is cut into 8 equal parts.",
+   "Lemon is 1 part.",
+   "Not lemon is all the other parts: 8 − 1 = 7.",
+   "So 7/8 did NOT choose lemon."
+  ],
+  "why": "NOT lemon means all the parts that are not the lemon part.",
+  "say": [
+   "8 parts in all.",
+   "1 is lemon.",
+   "7 eighths are not."
+  ],
+  "answer": "7/8",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: what fraction of the children chose grapes.",
+  "steps": [
+   "The circle is cut into 8 equal parts.",
+   "Grapes is 2 parts: 2/8.",
+   "2/8 is the same as 1/4.",
+   "So 2/8 (or 1/4) of the children chose grapes."
+  ],
+  "why": "The bottom number is all 8 parts, and the top number is the grapes parts.",
+  "say": [
+   "8 equal parts.",
+   "2 are grapes.",
+   "2 eighths is 1 fourth."
+  ],
+  "answer": "2/8 = 1/4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many people have 2 TVs.",
+  "steps": [
+   "The whole circle is all 1,200 people, in 10 equal parts.",
+   "2 TVs is 3 of the 10 parts: 3/10 of 1,200.",
+   "Find 1 part first: 1,200 ÷ 10 = 120.",
+   "3 parts: 3 × 120 = 360.",
+   "So 360 people have 2 TVs."
+  ],
+  "why": "1 tenth of 1,200 is 120, and 3 tenths is 3 times that.",
+  "say": [
+   "1 part is 120.",
+   "3 × 120 = 360.",
+   "360 people have 2 TVs."
+  ],
+  "answer": "3/10 of 1,200 = 360 people"
+ },
+ "youdo-5": {
+  "goal": "We find: what fraction have fewer than 3 TVs.",
+  "steps": [
+   "Fewer than 3 TVs means 1 TV and 2 TVs.",
+   "1 TV is 2 parts. 2 TVs is 3 parts.",
+   "2 + 3 = 5. That is 5/10.",
+   "Divide the top and bottom by 5: 5/10 = 1/2.",
+   "So 1/2 of the people have fewer than 3 TVs."
+  ],
+  "why": "We add the 2 sectors, then divide the top and bottom by the same number.",
+  "say": [
+   "Fewer than 3: 1 or 2.",
+   "2 tenths and 3 tenths.",
+   "5 tenths is 1 half."
+  ],
+  "answer": "5/10 = 1/2",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how many yellow counters there are.",
+  "steps": [
+   "The circle has 6 equal parts.",
+   "Red is 2 parts: 30 counters.",
+   "Find 1 part: 30 ÷ 2 = 15.",
+   "Yellow is 3 parts: 3 × 15 = 45.",
+   "So there are 45 yellow counters."
+  ],
+  "why": "Red tells us 2 parts, so we find 1 part, then 3 parts.",
+  "say": [
+   "2 parts are 30.",
+   "1 part is 15.",
+   "3 × 15 = 45."
+  ],
+  "answer": "Yellow: 45 counters (1 part = 15)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

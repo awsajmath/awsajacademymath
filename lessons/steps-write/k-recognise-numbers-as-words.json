@@ -1,0 +1,80 @@
+{
+ "warm-1": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "The shape on the right has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "warm-0": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Touch each cube once.",
+   "Say 1 number for each: 1, 2, 3.",
+   "So there are 3 cubes."
+  ],
+  "why": "One touch, one number. The last number we said was 3.",
+  "say": [
+   "Touch each cube once.",
+   "Say 1 number for each.",
+   "There are 3 cubes."
+  ],
+  "answer": "There are 3 cubes."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6.",
+   "So there are 6 counters."
+  ],
+  "why": "5 on top and 1 more on the bottom make 6.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters."
+ },
+ "pre-2": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 4 apples."
+  ],
+  "answer": "There are 4 apples."
+ },
+ "warm-3": {
+  "goal": "We find: the bigger number, 10 or 6.",
+  "steps": [
+   "Line up 10 dots and 6 dots, one under the other.",
+   "Match each dot with a partner. 4 of the 10 dots have no partner.",
+   "10 is more than 6.",
+   "So 10 is bigger. Circle 10."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "4 dots have no partner.",
+   "10 is bigger."
+  ],
+  "answer": "10 is bigger than 6. Circle 10."
+ }
+}

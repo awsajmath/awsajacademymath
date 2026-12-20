@@ -156,8 +156,21 @@
     if (key) h += '<div class="rg-keynote">' + (p.key.mistake ? 'Common mistake: ' + esc(p.key.mistake) + ' ' : '') + esc(w.why) + '</div>';
     return h + '</div>';
   }
+  // a row to circle AND answer boxes (choices.boxes, regen.js choiceAnswer; round 8): the claim, the question and the row
+  // to circle first (drawn as a circle problem with no frame), then the frame with its boxes in place (drawn the
+  // demo_strands way, as a boxed problem with no story, prompt or picture); the key circles the item and fills the boxes
+  function bothHTML(p, opts) {
+    var item = p.choices.items[p.choices.right];
+    // the row to circle is drawn a little smaller than a circle problem's own row, so the boxes below keep their room
+    var top = problemHTML(Object.assign({}, p, { choices: Object.assign({}, p.choices, { boxes: false }), frame: '', boxes: [], answerParts: [item], answer: item, key: Object.assign({}, p.key, { mistake: '' }) }),
+      Object.assign({}, opts, { scale: (opts.scale || 1) * 0.55 }));
+    var rest = S.problemHTML(Object.assign({}, p, { choices: null, story: '', prompt: '', picture: '', focus: '', answer: p.answer.slice(item.length + 2),
+      meta: Object.assign({}, p.meta, { keyPicture: null, slots: null, check: null }) }), opts);
+    return top + rest.replace('<div class="rg-prompt"></div>', '');
+  }
   function problemHTML(p, opts) {
     if (p.meta && p.meta.wp) return wpHTML(p, opts || {});
+    if (p.choices && p.choices.boxes) return bothHTML(p, opts || {});
     if (p.choices && p.choices.style === 'rows') return rowsHTML(p, opts || {});
     if (STRAND[p.type] && !(p.choices && p.choices.style === 'circle')) return S.problemHTML(p, opts);  // a boxed type's circle form draws the circle way
     opts = opts || {};
@@ -271,6 +284,8 @@
         (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
           p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
+        // an open answer (meta.keyNote, round 10): the box shows one right answer; the note says it is an example and lists every right one
+        (opts.key && p.meta && p.meta.keyNote ? '<div class="rg-keynote">' + esc(p.meta.keyNote) + '</div>' : '') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
     return { problemHTML: problemS };

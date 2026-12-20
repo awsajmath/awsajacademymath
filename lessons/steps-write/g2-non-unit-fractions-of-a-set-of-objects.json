@@ -1,0 +1,356 @@
+{
+ "ido-0": {
+  "goal": "We find: 3/4 of 12.",
+  "steps": [
+   "Draw a bar for 12 in 4 equal parts.",
+   "Find 1 part: 12 ÷ 4 = 3.",
+   "3/4 is 3 parts: 3 + 3 + 3 = 9.",
+   "So 3/4 of 12 = 9."
+  ],
+  "why": "1 part is 3, and 3/4 is 3 parts: 3 × 3 = 9.",
+  "say": [
+   "1 part: 12 ÷ 4 = 3.",
+   "Take 3 parts.",
+   "3/4 of 12 is 9."
+  ],
+  "answer": "3/4 of 12 = 9."
+ },
+ "ido-1": {
+  "goal": "We find: 2/3 of 15.",
+  "steps": [
+   "Draw a bar for 15 in 3 equal parts.",
+   "Find 1 part: 15 ÷ 3 = 5.",
+   "2/3 is 2 parts: 5 + 5 = 10.",
+   "So 2/3 of 15 = 10."
+  ],
+  "why": "1 part is 5, and 2/3 is 2 parts: 2 × 5 = 10.",
+  "say": [
+   "1 part: 15 ÷ 3 = 5.",
+   "Take 2 parts.",
+   "2/3 of 15 is 10."
+  ],
+  "answer": "2/3 of 15 = 10."
+ },
+ "ido-2": {
+  "goal": "We find: 3/5 of 40.",
+  "steps": [
+   "Each part holds tens and ones. 5 × 10 = 50 is too many.",
+   "Draw a bar for 40 in 5 equal parts.",
+   "Find 1 part: 40 ÷ 5 = 8.",
+   "3/5 is 3 parts: 8 + 8 + 8 = 24.",
+   "So 3/5 of 40 = 24."
+  ],
+  "why": "1 part is 8, and 3/5 is 3 parts: 3 × 8 = 24.",
+  "say": [
+   "1 part: 40 ÷ 5 = 8.",
+   "Take 3 parts.",
+   "3/5 of 40 is 24."
+  ],
+  "answer": "3/5 of 40 = 24."
+ },
+ "wedo-0": {
+  "goal": "We find: 2/3 of 9.",
+  "steps": [
+   "Draw a bar for 9 in 3 equal parts.",
+   "Find 1 part: 9 ÷ 3 = 3.",
+   "2/3 is 2 parts: 3 + 3 = 6.",
+   "So 2/3 of 9 = 6."
+  ],
+  "why": "1 part is 3, and 2/3 is 2 parts: 2 × 3 = 6.",
+  "say": [
+   "1 part: 9 ÷ 3 = 3.",
+   "Take 2 parts.",
+   "2/3 of 9 is 6."
+  ],
+  "answer": "2/3 of 9 = 6."
+ },
+ "wedo-1": {
+  "goal": "We find: 3/5 of 15.",
+  "steps": [
+   "Draw a bar for 15 in 5 equal parts.",
+   "Find 1 part: 15 ÷ 5 = 3.",
+   "3/5 is 3 parts: 3 + 3 + 3 = 9.",
+   "So 3/5 of 15 = 9."
+  ],
+  "why": "1 part is 3, and 3/5 is 3 parts: 3 × 3 = 9.",
+  "say": [
+   "1 part: 15 ÷ 5 = 3.",
+   "Take 3 parts.",
+   "3/5 of 15 is 9."
+  ],
+  "answer": "3/5 of 15 = 9."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Jassim’s way to find 3/4 of 12 right?",
+  "steps": [
+   "The bottom number, 4, tells the equal parts. Divide by 4.",
+   "12 ÷ 4 = 3. That is 1 part.",
+   "The top number, 3, tells the parts we take: 3 × 3 = 9.",
+   "Jassim divides by 3 and multiplies by 4. That is the wrong way round.",
+   "So circle Disagree. Divide by 4, then multiply by 3: 9."
+  ],
+  "why": "3/4 means 3 of 4 equal parts, so we divide by 4 first.",
+  "say": [
+   "Divide by the bottom number.",
+   "Multiply by the top number.",
+   "I disagree."
+  ],
+  "answer": "Disagree. Divide by 4, then multiply by 3: 3/4 of 12 = 9."
+ },
+ "wedo-3": {
+  "goal": "We find: 5/8 of 16.",
+  "steps": [
+   "Draw a bar for 16 in 8 equal parts.",
+   "Find 1 part: 16 ÷ 8 = 2.",
+   "5/8 is 5 parts. Count in 2s: 2, 4, 6, 8, 10.",
+   "So 5/8 of 16 = 10."
+  ],
+  "why": "1 part is 2, and 5/8 is 5 parts: 5 × 2 = 10.",
+  "say": [
+   "1 part: 16 ÷ 8 = 2.",
+   "Take 5 parts.",
+   "5/8 of 16 is 10."
+  ],
+  "answer": "5/8 of 16 = 10."
+ },
+ "youdo-0": {
+  "goal": "We find: 2/3 of 12.",
+  "steps": [
+   "Draw a bar for 12 in 3 equal parts.",
+   "Find 1 part: 12 ÷ 3 = 4.",
+   "2/3 is 2 parts: 4 + 4 = 8.",
+   "So 2/3 of 12 = 8. Draw 12 counters in 3 groups and shade 2."
+  ],
+  "why": "1 part is 4, and 2/3 is 2 parts: 2 × 4 = 8.",
+  "say": [
+   "1 part: 12 ÷ 3 = 4.",
+   "Take 2 parts.",
+   "2/3 of 12 is 8."
+  ],
+  "answer": "2/3 of 12 = 8."
+ },
+ "youdo-3": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "Find 1 part: 20 ÷ 4 = 5.",
+   "3/4 is 3 parts: 5 + 5 + 5 = 15.",
+   "So 3/4 of 20 = 15."
+  ],
+  "why": "1 part is 5, and 3/4 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 20 ÷ 4 = 5.",
+   "Take 3 parts.",
+   "3/4 of 20 is 15."
+  ],
+  "answer": "3/4 of 20 = 15."
+ },
+ "youdo-6": {
+  "goal": "We decide: which ones equal 6.",
+  "steps": [
+   "2/3 of 9: 9 ÷ 3 = 3. 3 + 3 = 6. Yes.",
+   "3/4 of 8: 8 ÷ 4 = 2. 2 + 2 + 2 = 6. Yes.",
+   "2/5 of 20: 20 ÷ 5 = 4. 4 + 4 = 8. No.",
+   "3/5 of 10: 10 ÷ 5 = 2. 2 + 2 + 2 = 6. Yes.",
+   "So circle 2/3 of 9, 3/4 of 8 and 3/5 of 10."
+  ],
+  "why": "3 of the cards make 6; 2/5 of 20 makes 8.",
+  "say": [
+   "Find 1 part, then take parts.",
+   "Three cards make 6.",
+   "2/5 of 20 is 8."
+  ],
+  "answer": "2/3 of 9, 3/4 of 8 and 3/5 of 10 equal 6."
+ },
+ "exit-0": {
+  "goal": "We find: 3/4 of 16.",
+  "steps": [
+   "Draw a bar for 16 in 4 equal parts.",
+   "Find 1 part: 16 ÷ 4 = 4.",
+   "3/4 is 3 parts: 4 + 4 + 4 = 12.",
+   "So 3/4 of 16 = 12."
+  ],
+  "why": "1 part is 4, and 3/4 is 3 parts: 3 × 4 = 12.",
+  "say": [
+   "1 part: 16 ÷ 4 = 4.",
+   "Take 3 parts.",
+   "3/4 of 16 is 12."
+  ],
+  "answer": "3/4 of 16 = 12.",
+  "note": "Exit answer key is empty; 12 is worked out (16 ÷ 4 = 4, 3 parts)."
+ },
+ "youdo-1": {
+  "goal": "We find: 3/4 of 8.",
+  "steps": [
+   "Draw a bar for 8 in 4 equal parts.",
+   "Find 1 part: 8 ÷ 4 = 2.",
+   "3/4 is 3 parts: 2 + 2 + 2 = 6.",
+   "So 3/4 of 8 = 6."
+  ],
+  "why": "1 part is 2, and 3/4 is 3 parts: 3 × 2 = 6.",
+  "say": [
+   "1 part: 8 ÷ 4 = 2.",
+   "Take 3 parts.",
+   "3/4 of 8 is 6."
+  ],
+  "answer": "3/4 of 8 = 6."
+ },
+ "youdo-2": {
+  "goal": "We find: 2/5 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 5 equal parts.",
+   "Find 1 part: 20 ÷ 5 = 4.",
+   "2/5 is 2 parts: 4 + 4 = 8.",
+   "So 2/5 of 20 = 8."
+  ],
+  "why": "1 part is 4, and 2/5 is 2 parts: 2 × 4 = 8.",
+  "say": [
+   "1 part: 20 ÷ 5 = 4.",
+   "Take 2 parts.",
+   "2/5 of 20 is 8."
+  ],
+  "answer": "2/5 of 20 = 8."
+ },
+ "youdo-4": {
+  "goal": "We find: 3/5 of 10, and circle it.",
+  "steps": [
+   "Draw a bar for 10 in 5 equal parts.",
+   "Find 1 part: 10 ÷ 5 = 2.",
+   "3/5 is 3 parts: 2 + 2 + 2 = 6.",
+   "So circle b) 6."
+  ],
+  "why": "1 part is 2, and 3 parts are 6.",
+  "say": [
+   "1 part: 10 ÷ 5 = 2.",
+   "Take 3 parts.",
+   "3/5 of 10 is 6."
+  ],
+  "answer": "3/5 of 10 is b) 6."
+ },
+ "youdo-5": {
+  "goal": "We find: how many dates Sara eats.",
+  "steps": [
+   "There are 24 dates. Sara eats 3/8.",
+   "Draw a bar for 24 in 8 equal parts.",
+   "Find 1 part: 24 ÷ 8 = 3.",
+   "3/8 is 3 parts: 3 + 3 + 3 = 9.",
+   "So Sara eats 9 dates."
+  ],
+  "why": "1 part is 3, and 3/8 is 3 parts: 3 × 3 = 9.",
+  "say": [
+   "1 part: 24 ÷ 8 = 3.",
+   "Take 3 parts.",
+   "3/8 of 24 is 9."
+  ],
+  "answer": "Sara eats 9 dates."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "2/3 of 12: 12 ÷ 3 = 4. 4 + 4 = 8. True.",
+   "3/4 of 12: 12 ÷ 4 = 3. 3 + 3 + 3 = 9. False.",
+   "So 2/3 of 12 = 8 is True. 3/4 of 12 = 4 is False."
+  ],
+  "why": "2/3 of 12 is 8, but 3/4 of 12 is 9, not 4.",
+  "say": [
+   "2/3 of 12 is 8: true.",
+   "3/4 of 12 is 9.",
+   "So 4 is false."
+  ],
+  "answer": "2/3 of 12 = 8: True. 3/4 of 12 = 4: False."
+ },
+ "exit-1": {
+  "goal": "We find: 2/5 of 25.",
+  "steps": [
+   "Draw a bar for 25 in 5 equal parts.",
+   "Find 1 part: 25 ÷ 5 = 5.",
+   "2/5 is 2 parts: 5 + 5 = 10.",
+   "So 2/5 of 25 = 10."
+  ],
+  "why": "1 part is 5, and 2/5 is 2 parts: 2 × 5 = 10.",
+  "say": [
+   "1 part: 25 ÷ 5 = 5.",
+   "Take 2 parts.",
+   "2/5 of 25 is 10."
+  ],
+  "answer": "2/5 of 25 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 90 dh.",
+   "So the total is 90 dirhams."
+  ],
+  "why": "50 + 25 + 10 + 5 = 90 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 90.",
+   "It is 90 dirhams."
+  ],
+  "answer": "The total is 90 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 12 ÷ 4 = ? Is it 3, 8 or 16?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3. It is 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:30."
+  ],
+  "answer": "The time is 7:30."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 32 = .",
+  "steps": [
+   "Write 45 and 32 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 + 32 = 77."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "5 + 2 = 7 ones.",
+   "4 + 3 = 7 tens.",
+   "45 + 32 = 77."
+  ],
+  "answer": "45 + 32 = 77."
+ }
+}

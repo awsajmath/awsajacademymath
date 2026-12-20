@@ -1,0 +1,297 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "So there are 9 counters."
+  ],
+  "why": "5 on top and 4 more on the bottom make 9.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "warm-3": {
+  "goal": "We find: the other part when the whole is 9 and one part is 5.",
+  "steps": [
+   "Point to the whole: 9. Point to the part: 5.",
+   "Start at 5. Count on to 9: 6, 7, 8, 9.",
+   "That is 4.",
+   "So the other part is 4."
+  ],
+  "why": "5 and 4 make 9.",
+  "say": [
+   "The whole is 9.",
+   "One part is 5.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "ido-0": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 3.",
+   "Draw a Take away bar. The whole is 5. 3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 5 − 3.",
+   "So 5 − 3 = 2. 2 birds are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3 + 2 = 5.",
+  "say": [
+   "A part is missing.",
+   "5 − 3 = 2.",
+   "2 birds are left."
+  ],
+  "answer": "5 − 3 = 2. 2 birds are left."
+ },
+ "ido-1": {
+  "goal": "We find: the subtraction for 7 counters with 2 taken away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 2.",
+   "Draw a Take away bar. The whole is 7. 2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 7 − 2.",
+   "So the subtraction is 7 − 2 = 5."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 5 = 7.",
+  "say": [
+   "A part is missing.",
+   "7 − 2 = 5."
+  ],
+  "answer": "7 − 2 = 5"
+ },
+ "wedo-0": {
+  "goal": "We find: the subtraction for 10 counters with 3 taken away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 3.",
+   "Draw a Take away bar. The whole is 10. 3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 3.",
+   "So the subtraction is 10 − 3 = 7."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3 + 7 = 10.",
+  "say": [
+   "A part is missing.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7"
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 4.",
+   "Draw a Take away bar. The whole is 6. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 6 − 4.",
+   "So 2 counters are left: 2 = 6 − 4."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 2 = 6.",
+  "say": [
+   "A part is missing.",
+   "6 − 4 = 2."
+  ],
+  "answer": "2 = 6 − 4"
+ },
+ "wedo-2": {
+  "goal": "We find: how many children are left in the pool.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 3.",
+   "Draw a Take away bar. The whole is 8. 3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 8 − 3.",
+   "So 8 − 3 = 5. 5 children are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 3 + 5 = 8.",
+  "say": [
+   "A part is missing.",
+   "8 − 3 = 5.",
+   "5 children are left."
+  ],
+  "answer": "8 − 3 = 5. 5 children are left."
+ },
+ "wedo-3": {
+  "goal": "We find: how many cookies are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7, 3 and 2.",
+   "Draw a Take away bar. The whole is 7. 3 and 2 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 3 + 2 = 5.",
+   "Step 2: take 5 from 7.",
+   "So 7 − 5 = 2. 2 cookies are left."
+  ],
+  "why": "The parts that go away make one part. We take it from the whole.",
+  "say": [
+   "Step 1: 3 + 2 = 5.",
+   "Step 2: 7 − 5 = 2.",
+   "2 cookies are left."
+  ],
+  "answer": "7 − 5 = 2. 2 cookies are left."
+ },
+ "youdo-0": {
+  "goal": "We find: the subtraction for 9 counters with 4 taken away.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 4.",
+   "Draw a Take away bar. The whole is 9. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 9 − 4.",
+   "So the subtraction is 9 − 4 = 5."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 5 = 9.",
+  "say": [
+   "A part is missing.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5"
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 4.",
+   "Draw a Take away bar. The whole is 10. 4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 4.",
+   "So 10 − 4 = 6. 6 cars are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4 + 6 = 10.",
+  "say": [
+   "A part is missing.",
+   "10 − 4 = 6.",
+   "6 cars are left."
+  ],
+  "answer": "10 − 4 = 6. 6 cars are left."
+ },
+ "youdo-5": {
+  "goal": "We find: how many apples are left on the tree.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 2.",
+   "Draw a Take away bar. The whole is 9. 2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 9 − 2.",
+   "So 9 − 2 = 7. 7 apples are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 7 = 9.",
+  "say": [
+   "A part is missing.",
+   "9 − 2 = 7.",
+   "7 apples are left."
+  ],
+  "answer": "9 − 2 = 7. 7 apples are left."
+ },
+ "youdo-6": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9, 2 and 1.",
+   "Draw a Take away bar. The whole is 9. 2 and 1 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 2 + 1 = 3.",
+   "Step 2: take 3 from 9.",
+   "So 9 − 3 = 6. 6 balloons are left."
+  ],
+  "why": "The parts that go away make one part. We take it from the whole.",
+  "say": [
+   "Step 1: 2 + 1 = 3.",
+   "Step 2: 9 − 3 = 6.",
+   "6 balloons are left."
+  ],
+  "answer": "9 − 3 = 6. 6 balloons are left."
+ },
+ "warm-1": {
+  "goal": "We find: the smaller number, 16 or 13.",
+  "steps": [
+   "Line up 16 dots and 13 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 16 dots have no partner.",
+   "13 is less than 16. 13 comes first when we count.",
+   "So 13 is smaller. Circle 13."
+  ],
+  "why": "The row with no dots left over has fewer, so its number is smaller.",
+  "say": [
+   "Match each dot.",
+   "16 has dots left over.",
+   "13 is smaller."
+  ],
+  "answer": "13 is smaller than 16. Circle 13."
+ },
+ "exit-0": {
+  "goal": "We find: the subtraction for 8 counters, cross out 2.",
+  "steps": [
+   "Start with 8.",
+   "Cross out 2.",
+   "Count the ones left: 1, 2, 3, 4, 5, 6.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 6 left.",
+  "say": [
+   "Start with 8.",
+   "Cross out 2.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 − 4.",
+  "steps": [
+   "Start with 5.",
+   "Cross out 4.",
+   "Count the ones left: 1.",
+   "So 5 − 4 = 1."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 1 left.",
+  "say": [
+   "Start with 5.",
+   "Cross out 4.",
+   "5 − 4 = 1."
+  ],
+  "answer": "5 − 4 = 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 − 4.",
+  "steps": [
+   "Start with 4.",
+   "Cross out 4.",
+   "Count the ones left: there are none, 0.",
+   "So 4 − 4 = 0."
+  ],
+  "why": "We crossed out all 4, so none are left.",
+  "say": [
+   "Start with 4.",
+   "Cross out 4.",
+   "4 − 4 = 0."
+  ],
+  "answer": "4 − 4 = 0."
+ },
+ "youdo-4": {
+  "goal": "We find: ? = 7 − 4",
+  "steps": [
+   "Start with 7.",
+   "Cross out 4.",
+   "Count the ones left: 1, 2, 3.",
+   "So 3 = 7 − 4. Write 3 before the =."
+  ],
+  "why": "The crossed out ones are gone, so we count only the 3 left.",
+  "say": [
+   "Start with 7.",
+   "Cross out 4.",
+   "7 − 4 = 3."
+  ],
+  "answer": "3 = 7 − 4."
+ }
+}

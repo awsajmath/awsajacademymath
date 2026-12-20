@@ -1,0 +1,213 @@
+{
+ "pre-2": {
+  "goal": "We find: how many equal parts the bar has.",
+  "steps": [
+   "Touch each part of the bar.",
+   "Write a number in each part as you count: 1, 2, 3.",
+   "So the bar has 3 equal parts."
+  ],
+  "why": "The bar is split into 3 parts of the same size.",
+  "say": [
+   "Touch each part.",
+   "Count: 1, 2, 3.",
+   "There are 3 equal parts."
+  ],
+  "answer": "The bar has 3 equal parts."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "exit-1": {
+  "goal": "We decide: is Fatima right that 3 times as many as 4 is 7?",
+  "steps": [
+   "3 times as many as 4 means 3 groups of 4.",
+   "Count in 4s, 3 times: 4, 8, 12. 3 × 4 = 12.",
+   "7 is 4 + 3. That is 3 more, not 3 times.",
+   "So circle No. 3 times as many as 4 is 12."
+  ],
+  "why": "3 × 4 = 12. Fatima added 3 instead of multiplying.",
+  "say": [
+   "3 × 4 = 12.",
+   "7 is 3 more.",
+   "Fatima is not right."
+  ],
+  "answer": "No. 3 × 4 = 12. 7 is 3 more, not 3 times."
+ },
+ "ido-0": {
+  "goal": "We find: how many snowballs Ahmed has. Talal has 3. Ahmed has twice as many.",
+  "steps": [
+   "Talal: 1 part of 3.",
+   "Twice as many: Ahmed has 2 parts of 3.",
+   "Count in 3s, 2 times: 3, 6.",
+   "So 2 × 3 = 6. Ahmed has 6 snowballs."
+  ],
+  "why": "2 equal parts of 3 make 6.",
+  "say": [
+   "Twice is 2 equal parts.",
+   "2 × 3 = 6.",
+   "Ahmed has 6."
+  ],
+  "answer": "2 × 3 = 6. Ahmed has 6 snowballs."
+ },
+ "ido-1": {
+  "goal": "We find: how many stickers Rashid has. Amna has 10. Rashid has 3 times as many.",
+  "steps": [
+   "Amna: 1 part of 10.",
+   "3 times as many: Rashid has 3 parts of 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "So 3 × 10 = 30. Rashid has 30 stickers."
+  ],
+  "why": "3 equal parts of 10 make 30.",
+  "say": [
+   "3 × 10 = 30.",
+   "Rashid has 30 stickers."
+  ],
+  "answer": "3 × 10 = 30. Rashid has 30 stickers."
+ },
+ "wedo-1": {
+  "goal": "We find: how many pink balloons. 3 purple. 4 times as many pink.",
+  "steps": [
+   "Purple: 1 part of 3.",
+   "4 times as many: pink is 4 parts of 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 4 × 3 = 12. There are 12 pink balloons."
+  ],
+  "why": "4 equal parts of 3 make 12.",
+  "say": [
+   "4 × 3 = 12.",
+   "There are 12 pink balloons."
+  ],
+  "answer": "There are 12 pink balloons."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cards Laith has. Saad has 4. Laith has 3 times as many.",
+  "steps": [
+   "Saad: 1 part of 4.",
+   "3 times as many: Laith has 3 parts of 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "So 3 × 4 = 12. Laith has 12 cards."
+  ],
+  "why": "3 equal parts of 4 make 12.",
+  "say": [
+   "3 × 4 = 12.",
+   "Laith has 12 cards."
+  ],
+  "answer": "Laith has 12 cards."
+ },
+ "warm-3": {
+  "goal": "We find: 63 − 28.",
+  "steps": [
+   "Write 63 over 28, ones under ones. Ones: 3 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 28 = 35."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 8 = 5.",
+   "Tens: 5 − 2 = 3.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = 35."
+ },
+ "warm-1": {
+  "goal": "We find: double 15.",
+  "steps": [
+   "Double 15 is 15 + 15.",
+   "15 is 10 and 5.",
+   "Double 10 is 20. Double 5 is 10.",
+   "20 + 10 = 30.",
+   "So double 15 is 30."
+  ],
+  "why": "We double the tens and double the ones, then add them.",
+  "say": [
+   "Double 10 is 20.",
+   "Double 5 is 10.",
+   "Double 15 is 30."
+  ],
+  "answer": "Double 15 is 30."
+ },
+ "exit-0": {
+  "goal": "We find: how many bananas Ebtisam has.",
+  "steps": [
+   "Rashid: 1 bar of 5.",
+   "Ebtisam: 6 bars of 5.",
+   "6 × 5 = 30.",
+   "So Ebtisam has 30 bananas."
+  ],
+  "why": "6 times as many means 6 equal bars of 5.",
+  "say": [
+   "6 times as many",
+   "is 6 equal bars.",
+   "6 × 5 = 30.",
+   "Ebtisam has 30 bananas."
+  ],
+  "answer": "6 × 5 = 30. Ebtisam has 30 bananas.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the blue rope.",
+  "steps": [
+   "Red rope: 1 bar of 5 m.",
+   "Twice means 2 times. Blue rope: 2 bars of 5 m.",
+   "2 × 5 = 10.",
+   "So the blue rope is 10 m."
+  ],
+  "why": "2 times as many means 2 equal bars of 5.",
+  "say": [
+   "2 times as many",
+   "is 2 equal bars.",
+   "2 × 5 = 10.",
+   "The blue rope is 10 m."
+  ],
+  "answer": "2 × 5 = 10. The blue rope is 10 m."
+ },
+ "youdo-3": {
+  "goal": "We find: the length of the blue rope.",
+  "steps": [
+   "Red rope: 1 bar of 8 m.",
+   "Blue rope: 5 bars of 8 m.",
+   "5 × 8 = 40.",
+   "So the blue rope is 40 m."
+  ],
+  "why": "5 times as many means 5 equal bars of 8.",
+  "say": [
+   "5 times as many",
+   "is 5 equal bars.",
+   "5 × 8 = 40.",
+   "The blue rope is 40 m."
+  ],
+  "answer": "5 × 8 = 40. The blue rope is 40 m."
+ },
+ "youdo-4": {
+  "goal": "We find: how many apples Ebtisam has.",
+  "steps": [
+   "Draw Rashid's bar: 4 apples.",
+   "Draw Ebtisam's bar: 5 bars of 4 apples.",
+   "5 × 4 = 20.",
+   "So Ebtisam has 20 apples."
+  ],
+  "why": "5 times as many means 5 equal bars of 4.",
+  "say": [
+   "5 times as many",
+   "is 5 equal bars.",
+   "5 × 4 = 20.",
+   "Ebtisam has 20 apples."
+  ],
+  "answer": "5 × 4 = 20. Ebtisam has 20 apples."
+ }
+}

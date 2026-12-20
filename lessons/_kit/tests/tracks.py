@@ -96,7 +96,7 @@ def _week_entries(g, tr):
 
 
 def _unit_entry(st, g, steps):
-    return st.get('f') not in ('exam', 'map') and not (st.get('g') and st.get('g') != g) and norm(st.get('n')) in steps
+    return st.get('f') not in ('exam', 'map', 'test') and not (st.get('g') and st.get('g') != g) and norm(st.get('n')) in steps
 
 
 def lessons_by_track(uid):
@@ -105,7 +105,7 @@ def lessons_by_track(uid):
     w1 = max([int(u['weeks'][1][1:])] + [int(x['weeks'][1][1:]) for x in supplements(uid) if x.get('weeks')])
     ex = exam_week(uid) or 99
     out, tw, skipped = {}, {}, {}
-    for tr in TRACKS:
+    for tr in sorted(TRACKS, key=lambda x: x != 'standard'):   # Standard first: the slower pacings' test weeks read it
         ents = _week_entries(g, tr)
         t = w1
         before = {norm(st['n']) for wk, st in ents if wk <= t and _unit_entry(st, g, steps)}
@@ -113,6 +113,13 @@ def lessons_by_track(uid):
             nxt = {norm(st['n']) for wk, st in ents if wk == t + 1 and _unit_entry(st, g, steps)}
             if not nxt - before: break
             before |= nxt; t += 1
+        # Tim 16 Dec: a capped pacing (Priority 3, Essential 2 a week) can teach a unit lesson after a gap week; the
+        # unit assessment then comes after that pacing's LAST new lesson of the unit (never past the domain exam)
+        # (only a lesson Standard teaches in this unit: a later unit's lesson that shares a step never moves it)
+        stdn = {norm(l.title) for l in out.get('standard', [])}
+        late = [wk for wk, st in ents if t < wk <= ex and _unit_entry(st, g, steps) and norm(st['n']) not in before
+                and norm(st['n']) in stdn]
+        if late and tr != 'standard': t = max(late)
         tw[tr] = t
         seen, ls, sk = set(), [], []
         for wk, st in ents:
@@ -130,6 +137,7 @@ def lessons_by_track(uid):
             codes += [c for c in st.get('c') or [] if c not in codes]      # the calendar's codes for the step
             ls.append(Lesson(L['title'], wk, L, pub, codes))
         out[tr], skipped[tr] = ls, sk
+    out = {k: out[k] for k in TRACKS}; tw = {k: tw[k] for k in TRACKS}; skipped = {k: skipped[k] for k in TRACKS}
     return out, tw, skipped
 
 

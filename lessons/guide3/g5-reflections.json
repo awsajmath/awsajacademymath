@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Look at both coordinates in Tiny's answer.",
-   "ask": "Is Tiny right?",
+   "say": "Look at both coordinates in Rania's answer.",
+   "ask": "Is Rania right?",
    "look_for": {
     "right": "No. In the y-axis only x changes: (−4, −1).",
     "mistake": "Says yes: thinks both signs change in a reflection."

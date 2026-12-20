@@ -1,0 +1,239 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 − 2 = 3.",
+   "3 tens is 30.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 14 − 8 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 8 is 4 and 4.",
+   "10 − 4 = 6.",
+   "So 14 − 8 = 6."
+  ],
+  "why": "We jumped back to 10 first. Check: 6 + 8 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "4 more back is 6.",
+   "14 − 8 = 6."
+  ],
+  "answer": "14 − 8 = 6."
+ },
+ "pre-0": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 2 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 10, 11, 12. There are 12 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 12 tally marks."
+  ],
+  "answer": "There are 12 tally marks."
+ },
+ "warm-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 2 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7. There are 7 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 7 tally marks."
+  ],
+  "answer": "There are 7 tally marks."
+ },
+ "ido-1": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
+   "So sun is 9, rain is 8 and cloud is 14."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count in 5s, then count on.",
+   "Sun 9, rain 8, cloud 14."
+  ],
+  "answer": "Sun 9, rain 8, cloud 14."
+ },
+ "youdo-5": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
+   "So red is 6, blue is 11 and green is 3."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count in 5s, then count on.",
+   "Red 6, blue 11, green 3."
+  ],
+  "answer": "Red 6, blue 11, green 3."
+ },
+ "pre-2": {
+  "goal": "We find: the bigger number, 16 or 8.",
+  "steps": [
+   "Line up 16 dots and 8 dots, one under the other.",
+   "Match each dot with a partner.",
+   "8 of the 16 dots have no partner.",
+   "So 16 is bigger. Circle 16."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "8 dots have no partner.",
+   "16 is bigger."
+  ],
+  "answer": "16 is bigger. Circle 16."
+ },
+ "exit-0": {
+  "goal": "We find: how many more chose chocolate than vanilla.",
+  "steps": [
+   "Find chocolate and vanilla in the table.",
+   "Chocolate is 13 and vanilla is 7.",
+   "How many more means subtract. Find the extra part.",
+   "13 − 7 = 6.",
+   "So 6 more chose chocolate than vanilla."
+  ],
+  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "say": [
+   "How many more means subtract.",
+   "13 − 7 = 6.",
+   "6 more chose chocolate."
+  ],
+  "answer": "13 − 7 = 6. 6 more chose chocolate.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find tennis in the table.",
+   "Slide across the tennis row to the Children column.",
+   "The number in that box is 8.",
+   "So 8 children chose tennis."
+  ],
+  "why": "Each row pairs one thing with its number, so we read across the row.",
+  "say": [
+   "I find the row.",
+   "I slide across.",
+   "8 children chose tennis."
+  ],
+  "answer": "8 children chose tennis.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose football than tennis.",
+  "steps": [
+   "Find football and tennis in the table.",
+   "Football is 16 and tennis is 8.",
+   "How many more means subtract. Find the extra part.",
+   "16 − 8 = 8.",
+   "So 8 more chose football than tennis."
+  ],
+  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "say": [
+   "How many more means subtract.",
+   "16 − 8 = 8.",
+   "8 more chose football."
+  ],
+  "answer": "16 − 8 = 8. 8 more chose football.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find banana in the table.",
+   "Slide across the banana row to the Children column.",
+   "The number in that box is 4.",
+   "So 4 children chose banana."
+  ],
+  "why": "Each row pairs one thing with its number, so we read across the row.",
+  "say": [
+   "I find the row.",
+   "I slide across.",
+   "4 children chose banana."
+  ],
+  "answer": "4 children chose banana.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more chose orange than banana.",
+  "steps": [
+   "Find orange and banana in the table.",
+   "Orange is 9 and banana is 4.",
+   "How many more means subtract. Find the extra part.",
+   "9 − 4 = 5.",
+   "So 5 more chose orange than banana."
+  ],
+  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "say": [
+   "How many more means subtract.",
+   "9 − 4 = 5.",
+   "5 more chose orange."
+  ],
+  "answer": "9 − 4 = 5. 5 more chose orange.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children there are in all.",
+  "steps": [
+   "Find the Children column: 7, 4, 9 and 5.",
+   "The total is all the parts put together.",
+   "7 + 4 = 11.",
+   "11 + 9 = 20.",
+   "20 + 5 = 25.",
+   "So there are 25 children in all."
+  ],
+  "why": "In all means the whole, so we add every row.",
+  "say": [
+   "In all means add.",
+   "7 + 4 = 11.",
+   "11 + 9 = 20.",
+   "20 + 5 = 25."
+  ],
+  "answer": "7 + 4 + 9 + 5 = 25 children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

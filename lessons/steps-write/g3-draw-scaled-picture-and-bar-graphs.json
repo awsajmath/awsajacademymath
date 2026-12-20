@@ -1,0 +1,202 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Turn it: 5 × 6 = 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: 40 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps: 4.",
+   "So 40 ÷ 10 = 4."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "How many 10s in 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
+ },
+ "youdo-4": {
+  "goal": "We find: how many circles Huda needs.",
+  "steps": [
+   "The key says 1 circle = 5 shells.",
+   "Count in 5s up to 45.",
+   "Draw 1 circle for each 5 you say.",
+   "Count the circles.",
+   "So 45 ÷ 5 = 9. Huda needs 9 circles."
+  ],
+  "why": "Each circle shows 5 shells, so we count in 5s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 5 shells.",
+   "Count in 5s to 45.",
+   "Huda needs 9 circles."
+  ],
+  "answer": "Huda needs 9 circles."
+ },
+ "warm-3": {
+  "goal": "We find: 246 + 138.",
+  "steps": [
+   "Write 246 and 138 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So hundreds: 2 + 1 = 3. 246 + 138 = 384."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "246 + 138 = 384."
+  ],
+  "answer": "246 + 138 = 384."
+ },
+ "exit-1": {
+  "goal": "We find: where the Red bar stops.",
+  "steps": [
+   "Find Red along the bottom.",
+   "The scale goes up in 10s.",
+   "Count up the scale: 10, 20, 30.",
+   "So draw the Red bar from 0 up to 30. It stops at 30."
+  ],
+  "why": "The scale counts in 10s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale",
+   "counts in 10s.",
+   "10, 20, 30.",
+   "The bar stops at 30."
+  ],
+  "answer": "The Red bar stops at 30."
+ },
+ "ido-1": {
+  "goal": "We find: where the dates bar stops.",
+  "steps": [
+   "Find dates along the bottom.",
+   "The scale goes up in 5s.",
+   "Count up the scale: 5, 10, 15, 20.",
+   "So draw the dates bar from 0 up to 20. It stops at 20."
+  ],
+  "why": "The scale counts in 5s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale",
+   "counts in 5s.",
+   "5, 10, 15, 20.",
+   "The bar stops at 20."
+  ],
+  "answer": "The dates bar stops at 20."
+ },
+ "youdo-1": {
+  "goal": "We find: where the red bar stops.",
+  "steps": [
+   "Find red along the bottom.",
+   "The scale goes up in 2s.",
+   "Count up the scale: 2, 4, 6, 8.",
+   "So draw the red bar from 0 up to 8. It stops at 8."
+  ],
+  "why": "The scale counts in 2s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale",
+   "counts in 2s.",
+   "2, 4, 6, 8.",
+   "The bar stops at 8."
+  ],
+  "answer": "The red bar stops at 8."
+ },
+ "wedo-0": {
+  "goal": "We find: where the dates bar and the orange bar stop.",
+  "steps": [
+   "Read the table: dates 20 and orange 10.",
+   "The scale goes up in 5s.",
+   "Dates: count 5, 10, 15, 20.",
+   "Orange: count 5, 10.",
+   "So draw dates from 0 up to 20 and orange from 0 up to 10."
+  ],
+  "why": "The scale counts in 5s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale counts in 5s.",
+   "Dates stop at 20.",
+   "Orange stops at 10."
+  ],
+  "answer": "Dates: the bar stops at 20. Orange: the bar stops at 10."
+ },
+ "wedo-2": {
+  "goal": "We find: where each bar stops.",
+  "steps": [
+   "Read the table: red 30, blue 50 and white 40.",
+   "The scale goes up in 10s.",
+   "Red: count 10, 20, 30.",
+   "Blue: count 10, 20, 30, 40, 50.",
+   "White: count 10, 20, 30, 40.",
+   "So draw each bar from 0 up to its number. Blue stops at 50."
+  ],
+  "why": "The scale counts in 10s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale counts in 10s.",
+   "Red 30, blue 50.",
+   "White 40."
+  ],
+  "answer": "Blue: the bar stops at 50. Red stops at 30, white at 40."
+ },
+ "youdo-3": {
+  "goal": "We find: where the Monday and Tuesday bars stop.",
+  "steps": [
+   "Read the table: Monday 25 and Tuesday 35.",
+   "The scale goes up in 5s.",
+   "Monday: count 5, 10, 15, 20, 25.",
+   "Tuesday: count on 30, 35.",
+   "So draw each bar from 0 up to its number. Tuesday stops at 35."
+  ],
+  "why": "The scale counts in 5s, so we read the numbers, not the lines.",
+  "say": [
+   "The scale counts in 5s.",
+   "Monday stops at 25.",
+   "Tuesday stops at 35."
+  ],
+  "answer": "Tuesday: the bar stops at 35. Monday stops at 25."
+ },
+ "warm-2": {
+  "goal": "We find: how many chose pears.",
+  "steps": [
+   "Find the Pears row. The key: 1 circle = 2.",
+   "The Pears row has 3 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6. 6 children chose pears."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "6 children chose pears."
+  ],
+  "answer": "6 children chose pears."
+ },
+ "pre-2": {
+  "goal": "We find: how many riyals Ali has.",
+  "steps": [
+   "Find the Ali row. The key: 1 circle = 10.",
+   "The Ali row has 3 circles.",
+   "Count in 10s, 1 count for each circle.",
+   "So 10, 20, 30. Ali has 30 riyals."
+  ],
+  "why": "Each circle is 10 riyals, so we count in 10s.",
+  "say": [
+   "1 circle is 10 riyals.",
+   "I count in 10s.",
+   "Ali has 30 riyals."
+  ],
+  "answer": "Ali has 30 riyals."
+ }
+}

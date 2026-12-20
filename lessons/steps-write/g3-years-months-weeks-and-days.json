@@ -1,0 +1,374 @@
+{
+ "pre-1": {
+  "goal": "We find: how many days are in 1 week.",
+  "steps": [
+   "Say the days of the week, Sunday to Saturday.",
+   "Count them: Sunday 1, Monday 2 ... Saturday 7.",
+   "So there are 7 days in 1 week."
+  ],
+  "why": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday are 7 days.",
+  "say": [
+   "Say the days of the week.",
+   "Count them.",
+   "1 week is 7 days."
+  ],
+  "answer": "There are 7 days in 1 week."
+ },
+ "ido-0": {
+  "goal": "We find: 3 weeks in days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw 3 bars of 7.",
+   "3 groups of 7: 3 × 7 = 21.",
+   "So 3 weeks = 21 days."
+  ],
+  "why": "Each week is 7 days, so 3 weeks is 3 groups of 7.",
+  "say": [
+   "1 week is 7 days.",
+   "3 × 7 = 21.",
+   "It is 21 days."
+  ],
+  "answer": "3 weeks = 21 days."
+ },
+ "ido-1": {
+  "goal": "We find: 2 years in months.",
+  "steps": [
+   "1 year is 12 months.",
+   "Draw 2 bars of 12.",
+   "2 groups of 12: 2 × 12 = 24.",
+   "So 2 years = 24 months."
+  ],
+  "why": "Each year is 12 months, so 2 years is 2 groups of 12.",
+  "say": [
+   "1 year is 12 months.",
+   "2 × 12 = 24.",
+   "It is 24 months."
+  ],
+  "answer": "2 years = 24 months."
+ },
+ "ido-2": {
+  "goal": "We decide: is 2024 a leap year?",
+  "steps": [
+   "A leap year comes every 4 years.",
+   "Start at 2020. Count on 4 years: 2021, 2022, 2023, 2024.",
+   "2020 + 4 = 2024.",
+   "So 2020 + 4 = 2024. Circle Yes."
+  ],
+  "why": "2024 is 4 years after the leap year 2020.",
+  "say": [
+   "A leap year comes every 4 years.",
+   "2020 + 4 = 2024.",
+   "2024 is a leap year."
+  ],
+  "answer": "2020 + 4 = 2024. Yes, 2024 is a leap year."
+ },
+ "wedo-0": {
+  "goal": "We decide: <, > or = for 2 pairs of times.",
+  "steps": [
+   "1 week is 7 days. 7 days and 8 days: 7 is less.",
+   "1 year is 12 months. 12 months and 12 months are the same.",
+   "So 1 week < 8 days. 12 months = 1 year."
+  ],
+  "why": "A week is 7 days, less than 8; a year is exactly 12 months.",
+  "say": [
+   "Change to the same unit.",
+   "1 week < 8 days.",
+   "12 months = 1 year."
+  ],
+  "answer": "1 week < 8 days. 12 months = 1 year."
+ },
+ "wedo-1": {
+  "goal": "We find: the date of the third Friday in September.",
+  "steps": [
+   "Find Fri at the top of the calendar.",
+   "Go down the Friday column: 1st, 2nd, 3rd Friday.",
+   "Read the date in the 3rd box.",
+   "So Jassim’s birthday is September 19."
+  ],
+  "why": "The third Friday is the 3rd date in the Friday column: 19.",
+  "say": [
+   "Fridays are in one column.",
+   "1st, 2nd, 3rd.",
+   "It is September 19."
+  ],
+  "answer": "Jassim’s birthday is September 19.",
+  "note": "Card text has no calendar; the date 19 is from the key."
+ },
+ "wedo-2": {
+  "goal": "We decide: which months have 31 days.",
+  "steps": [
+   "April has 30 days. No.",
+   "May has 31 days. Yes.",
+   "June has 30 days. No.",
+   "July has 31 days. Yes.",
+   "So circle May and July."
+  ],
+  "why": "The months chart shows 31 days for May and July, 30 for April and June.",
+  "say": [
+   "Months have different days.",
+   "May and July have 31."
+  ],
+  "answer": "May and July have 31 days."
+ },
+ "wedo-3": {
+  "goal": "We find: 2 weeks and 3 days in days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw 2 bars of 7.",
+   "2 groups of 7: 2 × 7 = 14.",
+   "Add the 3 days: 14 + 3 = 17.",
+   "So Amir goes to camp for 17 days."
+  ],
+  "why": "Each week is 7 days, so 2 weeks is 2 groups of 7. Then 3 more.",
+  "say": [
+   "1 week is 7 days.",
+   "2 × 7 = 14.",
+   "14 + 3 = 17.",
+   "It is 17 days."
+  ],
+  "answer": "Amir goes to camp for 17 days."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 weeks in days.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw 5 bars of 7.",
+   "5 groups of 7: 5 × 7 = 35.",
+   "So 5 weeks = 35 days."
+  ],
+  "why": "Each week is 7 days, so 5 weeks is 5 groups of 7.",
+  "say": [
+   "1 week is 7 days.",
+   "5 × 7 = 35.",
+   "It is 35 days."
+  ],
+  "answer": "5 weeks = 35 days."
+ },
+ "youdo-1": {
+  "goal": "We find: the days in March and in November.",
+  "steps": [
+   "Find March on the months chart: 31 days.",
+   "Find November on the months chart: 30 days.",
+   "So March has 31 days. November has 30 days."
+  ],
+  "why": "The months chart and the knuckles show 31 for March and 30 for November.",
+  "say": [
+   "Months have different days.",
+   "March has 31 days.",
+   "November has 30 days."
+  ],
+  "answer": "March has 31 days. November has 30 days.",
+  "note": "Card text shows only 'Write the days'; March and November are from the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: is a month always 4 weeks?",
+  "steps": [
+   "4 weeks: 4 × 7 = 28 days.",
+   "Most months have 30 or 31 days.",
+   "Only February can have 28 days.",
+   "So circle False. Most months are more than 4 weeks."
+  ],
+  "why": "4 weeks is 28 days, but most months have 30 or 31.",
+  "say": [
+   "4 weeks is 28 days.",
+   "Most months have 30 or 31.",
+   "It is false."
+  ],
+  "answer": "False. 4 weeks = 28 days, and most months have 30 or 31 days."
+ },
+ "youdo-3": {
+  "goal": "We find: the days for 2, 4 and 6 weeks.",
+  "steps": [
+   "1 week is 7 days. Multiply each row by 7.",
+   "2 weeks: 2 × 7 = 14 days.",
+   "4 weeks: 4 × 7 = 28 days.",
+   "6 weeks: 6 × 7 = 42 days.",
+   "So 2 weeks = 14 days, 4 weeks = 28 days, 6 weeks = 42 days."
+  ],
+  "why": "Each week is 7 days, so each row is the weeks times 7.",
+  "say": [
+   "2 weeks = 14 days.",
+   "4 weeks = 28 days.",
+   "6 weeks = 42 days."
+  ],
+  "answer": "2 weeks = 14 days, 4 weeks = 28 days, 6 weeks = 42 days.",
+  "note": "Card text shows only 'Complete the table'; the weeks 2, 4, 6 are from the guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 2032 a leap year?",
+  "steps": [
+   "Leap years are 4 years apart.",
+   "Find the gap: 2032 − 2020 = 12.",
+   "How many 4s make 12? 12 ÷ 4 = 3. Nothing is left over.",
+   "So 2032 − 2020 = 12, and 12 ÷ 4 = 3. Circle Yes."
+  ],
+  "why": "2032 is 3 jumps of 4 years after 2020, with nothing left over.",
+  "say": [
+   "Leap years are 4 years apart.",
+   "2032 − 2020 = 12.",
+   "12 ÷ 4 = 3. Yes."
+  ],
+  "answer": "Yes. 2032 − 2020 = 12, and 12 ÷ 4 = 3."
+ },
+ "exit-0": {
+  "goal": "We find: 6 weeks in days and 60 months in years.",
+  "steps": [
+   "1 week is 7 days: 6 × 7 = 42.",
+   "1 year is 12 months. How many 12s make 60? 60 ÷ 12 = 5.",
+   "So 6 weeks = 42 days. 60 months = 5 years."
+  ],
+  "why": "6 groups of 7 is 42, and 5 groups of 12 is 60.",
+  "say": [
+   "Weeks to days: multiply.",
+   "Months to years: divide.",
+   "42 days and 5 years."
+  ],
+  "answer": "6 weeks = 42 days. 60 months = 5 years.",
+  "note": "Exit answer key is empty; 42 and 5 are from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 2040 a leap year?",
+  "steps": [
+   "Leap years are 4 years apart.",
+   "Find the gap: 2040 − 2016 = 24.",
+   "How many 4s make 24? 24 ÷ 4 = 6. Nothing is left over.",
+   "So the gap is 24 years. Circle Yes."
+  ],
+  "why": "2040 is 6 jumps of 4 years after 2016, with nothing left over.",
+  "say": [
+   "2040 − 2016 = 24.",
+   "24 ÷ 4 = 6.",
+   "It is a leap year."
+  ],
+  "answer": "Yes. The gap is 24 years, and 24 ÷ 4 = 6.",
+  "note": "Exit answer key is empty; the answer is from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: 56 days in weeks.",
+  "steps": [
+   "1 week is 7 days.",
+   "Draw a bar of 56. Cut off 7 at a time.",
+   "How many 7s make 56? 56 ÷ 7 = 8.",
+   "So 56 days = 8 weeks."
+  ],
+  "why": "8 weeks is 8 × 7 = 56 days.",
+  "say": [
+   "1 week is 7 days.",
+   "56 ÷ 7 = 8.",
+   "It is 8 weeks."
+  ],
+  "answer": "56 days = 8 weeks."
+ },
+ "youdo-5": {
+  "goal": "We decide: <, > or = for 2 pairs of times.",
+  "steps": [
+   "1 week is 7 days. 2 weeks: 2 × 7 = 14 days.",
+   "15 days and 14 days: 15 is greater.",
+   "1 year is 12 months. 2 years: 2 × 12 = 24 months.",
+   "20 months and 24 months: 20 is less.",
+   "So 15 days > 2 weeks. 20 months < 2 years."
+  ],
+  "why": "2 weeks is 14 days, less than 15; 2 years is 24 months, more than 20.",
+  "say": [
+   "2 weeks is 14 days.",
+   "15 days > 2 weeks.",
+   "20 months < 2 years."
+  ],
+  "answer": "15 days > 2 weeks. 20 months < 2 years."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 2 months always, sometimes or never 61 days?",
+  "steps": [
+   "Months have different numbers of days.",
+   "March and April: 31 + 30 = 61. That is 61.",
+   "July and August: 31 + 31 = 62. That is not 61.",
+   "So circle b) sometimes true. 31 days + 30 days = 61 days."
+  ],
+  "why": "Some pairs of months make 61 days and some do not.",
+  "say": [
+   "31 + 30 = 61.",
+   "31 + 31 = 62.",
+   "It is sometimes true."
+  ],
+  "answer": "B) sometimes true. 31 days + 30 days = 61 days."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 3, 6 and 3 cm.",
+   "Add: 6 + 3 = 9. 9 + 6 = 15.",
+   "So 15 + 3 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-2": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Turn it: 7 × 4 = 4 × 7.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "warm-1": {
+  "goal": "We find: 450 g + 300 g.",
+  "steps": [
+   "Draw a bar model. The parts are 450 g and 300 g.",
+   "Add the hundreds: 400 + 300 = 700.",
+   "Add the 50: 700 + 50 = 750.",
+   "So 450 g + 300 g = 750 g."
+  ],
+  "why": "We add masses like numbers, and the unit g stays the same.",
+  "say": [
+   "300 is 3 hundreds.",
+   "4 hundreds + 3 hundreds.",
+   "The total is 750 g."
+  ],
+  "answer": "450 g + 300 g = 750 g."
+ },
+ "warm-3": {
+  "goal": "We find: 54 − 28.",
+  "steps": [
+   "Write 54 over 28, ones under ones.",
+   "Ones: 4 is less than 8. Exchange 1 ten: 14 − 8 = 6.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 54 − 28 = 26."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "14 − 8 = 6.",
+   "54 − 28 = 26."
+  ],
+  "answer": "54 − 28 = 26."
+ }
+}

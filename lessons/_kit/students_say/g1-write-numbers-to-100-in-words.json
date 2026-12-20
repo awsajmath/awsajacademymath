@@ -16,7 +16,7 @@
   "453d7181e3": "4 tens and 5 ones. / The *tens word* first. | The number is [45]. / 45 is [forty-five].",
   "f80d479ffa": "The *tens word*, / then the ones word. / A hyphen joins them. | 30 is thirty. / 9 is nine. / 39 is [thirty-nine].",
   "40006a84fe": "A row is *1 ten*. / Count tens, then ones. | 10, 20, 30, 40. / Then 8 more. / There are [48] cubes.",
-  "17fbd3c5d2": "After 29 / comes *30*. | 30 is [thirty], / not twenty-ten. / It is [false].",
+  "70dc8a2728": "After 29 / comes *30*. | 30 is [thirty], / not twenty-ten. / It is [false].",
   "5285748b1f": "70 is 7 tens. / *No ones*, / no ones word. | 70 is [seventy].",
   "0b10e850f8": "The *tens word*, / then the ones word. / A hyphen joins them. | 20 is twenty. / 1 is one. / 21 is [twenty-one].",
   "dee3aac8ae": "The *tens word*, / then the ones word. / A hyphen joins them. | 60 is sixty. / 2 is two. / 62 is [sixty-two].",
@@ -26,7 +26,7 @@
   "fc23ae9d02": "The *tens word*, / then the ones word. / A hyphen joins them. | 80 is eighty. / 7 is seven. / 87 is [eighty-seven].",
   "cb71fc5bfc": "Forty is *4 tens*. / Two is 2 ones. | Forty-two is [42]. / I circle [b)].",
   "120cfe54bd": "Some tens words / are *special*. / I check the word bank. | The right ones are / [forty] and [twenty].",
-  "ae93fc5543": "57 is 5 tens, 7 ones. / 5 tens is *fifty*. | 57 is [fifty-seven], / not five-seven. / It is [false].",
+  "154098436f": "57 is 5 tens, 7 ones. / 5 tens is *fifty*. | 57 is [fifty-seven], / not five-seven. / It is [false].",
   "cfbe9edd1a": "Ninety is *9 tens*. / One is 1 one. | Ninety-one / is [91]."
  }
 }

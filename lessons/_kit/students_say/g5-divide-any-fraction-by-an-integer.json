@@ -24,7 +24,7 @@
   "4b4e7e63a4": "The numerator stays. / I *multiply the denominator*. | 1 sixth ÷ 2 = [1 twelfth]. / 5 eighths ÷ 2 / = [5 sixteenths].",
   "6a76037a6a": "Divide makes it *less*. / The answer is smaller than the start. | [True], [true], [false]. / 1 sixth ÷ 2 = [1 twelfth].",
   "695e8cf483": "I *work back*. / Multiply undoes divide. | 1 twelfth × 3 = [1 fourth]. / 5 × [3] = 15. / The integer is [3].",
-  "396aab54fe": "A greater denominator / means *smaller parts*. | 3 sevenths ÷ 2 / = [3 fourteenths]. / It is [smaller].",
+  "16bb1743da": "A greater denominator / means *smaller parts*. | 3 sevenths ÷ 2 / = [3 fourteenths]. / It is [smaller].",
   "4d8f3d93be": "I *split* every third into 3. | 3 × 3 = [9]. / 2 thirds ÷ 3 / = [2 ninths]."
  }
 }

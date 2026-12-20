@@ -84,7 +84,7 @@ L = dict(
              work=ad(3, 7) + sb(10, 3), a=f"3 + 7 = 10, 10 {M} 3 = 7",
              notes="ASK: 'Where is the whole? It is at the bottom this time.' Partners say the stem: '3 is a part, 7 is a part and 10 is the whole.' "
                    f"Then fill the facts. Check each subtract fact starts with 10."),
-        dict(prompt=f"Tiny wrote 4 = 1 + 5. Fix it.", svg=labels_only(pw(5, [4, 1])),
+        dict(prompt=f"Khawla wrote 4 = 1 + 5. Fix it.", svg=labels_only(pw(5, [4, 1])),
              work=ad(1, None, 5, eq_first=True), a="5 = 1 + 4",
              notes="ASK: 'Which number is the whole? Is 4 the whole?' No: 5 is the whole. Use the rules: 'part + part = whole' and "
                    f"'whole {M} part = part'. Fix: 5 = 1 + 4 and 5 {M} 1 = 4."),
@@ -92,7 +92,7 @@ L = dict(
              work=sb(7, 4) + sb(7, 3), a=f"7 {M} 4 = 3 and 7 {M} 3 = 4",
              notes="ASK: 'What is the whole? 7. The parts? 4 and 3.' Cover the red with your hand: 'Take away 4, 3 are left.' "
                    f"Write 7 {M} 4 = 3. Cover the yellow: 7 {M} 3 = 4."),
-        dict(prompt=f"Jo wrote 4 facts for 1, 8 and 9. Jo says there are 4 more. True or false?", svg=labels_only(pw(9, [1, 8])),
+        dict(prompt=f"Joud wrote 4 facts for 1, 8 and 9. Joud says there are 4 more. True or false?", svg=labels_only(pw(9, [1, 8])),
              work=TF, a=f"True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 {M} 1, 1 = 9 {M} 8",
              notes="COUNT the facts on the board: 4. 'A fact family has 8. Which are missing?' The whole-first ones: 9 = 1 + 8, 9 = 8 + 1, "
                    f"8 = 9 {M} 1, 1 = 9 {M} 8. True."),
@@ -111,7 +111,7 @@ L = dict(
         dict(wide=True, stars=2, prompt="Finish the 4 subtract facts.", svg=labels_only(pw_side(9, [6, 3])),
              work=TC(sb(9, 6) + sb(9, 3), sb(9, 6, eq_first=True) + sb(9, 3, eq_first=True)),
              a=f"9 {M} 6 = 3, 9 {M} 3 = 6, 3 = 9 {M} 6, 6 = 9 {M} 3"),
-        dict(stars=2, prompt=f"Tiny wrote 1 {M} 6 = 5. Is Tiny right?", svg=labels_only(pw(6, [1, 5], r=28, fs=26)),
+        dict(stars=2, prompt=f"Jassim wrote 1 {M} 6 = 5. Is Jassim right?", svg=labels_only(pw(6, [1, 5], r=28, fs=26)),
              work=yes_no() + sb(), a=f"No. The whole comes first: 6 {M} 1 = 5"),
         dict(stars=3, wide=True, prompt="Use the cards. Write 2 subtract facts.", svg=labels_only(cards(4, 6, 10)),
              work=sb(10) + sb(10),
@@ -146,7 +146,7 @@ L["guide"] = {
     "I Do": f"""<h4>Teaching route</h4><ol><li>Name the whole and the parts (balloons 2, 3, 5).</li><li>Write the add facts: the parts swap.</li><li>Teach the {M}: cover a part, “take away”, the other part is left.</li><li>Write the subtract facts: the whole first.</li><li>Write all 8 and count them.</li></ol>
 <h4>Watch for</h4><ul><li><b>Puts a part before the {M} (3 {M} 8):</b> “Which number is the whole? That one goes first.”</li></ul>""",
     "We Do": f"""<h4>Partner talk</h4><p>Partner A points to the whole and the parts and says the stem. Partner B says a fact. Swap until all 8 are said.</p>
-<h4>Watch for</h4><ul><li><b>Writes part = part + whole (Tiny: 4 = 1 + 5):</b> “part + part = whole. whole {M} part = part.” Fix it to 5 = 1 + 4.</li><li><b>Misses facts:</b> “Count them. There should be 8. Which one is missing?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Writes part = part + whole (Khawla: 4 = 1 + 5):</b> “part + part = whole. whole {M} part = part.” Fix it to 5 = 1 + 4.</li><li><b>Misses facts:</b> “Count them. There should be 8. Which one is missing?”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers (2, 1, 3) first, then come back to the model.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep part-whole mats, counters and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: from one model, write the add facts and the subtract facts with the whole first. Leave the digit cards and the full 8-fact T-shirt question until 4 facts are secure.</p>""",
@@ -193,14 +193,14 @@ for p, g in zip(L["wedo"], [
         student="“3 is a part, 7 is a part and 10 is the whole.”", ell="Partners say the stem together, then one alone.",
         tier2="Turn the sheet so the whole is on top.", watch="Taking 3 as the whole (it is on top). Say: “The whole is the biggest. It is 10.”"),
     _gd(point="Fix the mistake: the whole is 5, so 5 = 1 + 4.", say="“Which number is the whole? Is 4 the whole?”",
-        student="“Tiny is wrong. 5 is the whole. 5 = 1 + 4.”", ell="Forced choice: “Is 4 a part or the whole?”",
+        student="“Khawla is wrong. 5 is the whole. 5 = 1 + 4.”", ell="Forced choice: “Is 4 a part or the whole?”",
         tier2="Put 5 counters on the whole circle; split them 4 and 1.",
-        watch="Agreeing with Tiny because the numbers match. Say: “Check: is the whole in the right place?”"),
+        watch="Agreeing with Khawla because the numbers match. Say: “Check: is the whole in the right place?”"),
     _gd(point="Read subtract facts off a picture: cover a part.", say="“What is the whole? Take away the red. How many are left?”",
         student=f"“7 {M} 4 = 3.”", ell="Gesture: cover the red counters with your hand, say “take away 4”.",
         tier2="Real counters: 4 red, 3 yellow. Remove one color at a time.",
         watch=f"Writing 4 {M} 7. Say: “7 is all of them. Start with 7.”"),
-    _gd(point="A fact family has 8. Jo has 4, so there are 4 more: the whole-first facts.", say="“How many facts did Jo write? How many in a fact family?”",
+    _gd(point="A fact family has 8. Joud has 4, so there are 4 more: the whole-first facts.", say="“How many facts did Joud write? How many in a fact family?”",
         student="“There are 4 more: 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8.”", ell="Count the facts aloud together: 1, 2, 3, 4.",
         tier2="Give a card for each fact; students lay out 8.", watch="Saying false because they only know 4. Say: “Can you write each one the other way round?”"),
 ]): p["guide"] = g
@@ -221,7 +221,7 @@ for p, g in zip(L["youdo"], [
         tell=f"“Every subtract fact starts with 9 or ends with 9 on the other side of =.”", ell="Read each fact aloud with a partner.",
         tier2="Turn the sheet so the whole is on top.", watch=f"Writing 6 {M} 9. Say: “9 is the whole. It goes before the {M}.”"),
     _gd(point="★★ Subtraction does not swap.", steps=f"1. Find the whole: 6. 2. Is it first? 3. Write 6 {M} 1 = 5.",
-        tell=f"“Look for the whole. It must come first, before the {M}.”", ell=f"Stem: “Tiny is wrong. The whole must come first.”",
+        tell=f"“Look for the whole. It must come first, before the {M}.”", ell=f"Stem: “Jassim is wrong. The whole must come first.”",
         tier2=f"Try it with counters: you have 1. Can you take away 6?", watch="Saying yes because the numbers are right. Say: “Can you take 6 from 1?”"),
     _gd(point="★★★ Find the whole from 3 cards, then the subtract facts.", steps=f"1. The biggest card is the whole: 10. 2. 10 {M} 4 = 6. 3. 10 {M} 6 = 4.",
         tell="“The biggest number is the whole.”", ell="Point to each card and name it: whole, part, part.",
@@ -248,11 +248,11 @@ FF = lambda w, a, b: {"k": "factfamily", "whole": w, "parts": [a, b]}
 add_intros(L,
     prereq=["In this problem we add 7 and 1.", "In this problem the whole comes first.", "In this problem we take away 1."],
     ido=["In this problem we write add and subtract facts for the balloons.", "In this problem we write all 8 facts for 9, 5 and 4."],
-    wedo=["In this problem the whole is at the bottom.", "In this problem we fix Tiny's fact.",
-          "In this problem we write 2 subtract facts from counters.", "In this problem we check Jo. Are there 4 more facts?"],
+    wedo=["In this problem the whole is at the bottom.", "In this problem we fix Khawla's fact.",
+          "In this problem we write 2 subtract facts from counters.", "In this problem we check Joud. Are there 4 more facts?"],
     youdo=["In this problem we write 2 add facts.", "In this problem we write 2 subtract facts.",
            "In this problem we write facts for sheep and cows.", "In this problem the whole comes first.",
-           "In this problem we write 4 subtract facts.", "In this problem we check Tiny's subtract fact.",
+           "In this problem we write 4 subtract facts.", "In this problem we check Jassim's subtract fact.",
            "In this problem we use 3 cards to write 2 subtract facts.", "In this problem we write all 8 facts for the T-shirts."],
     exit=["In this problem we write 2 subtract facts.", "In this problem we check: does subtraction swap?"])
 add_tools(L, "prereq", [[PW(8, 7, 1)], [PW(10, 8, 2)], [{"k": "counters", "n": 7}]])
@@ -319,8 +319,8 @@ add_support(L, {
           "“The whole is 5. part + part = whole: 5 = 1 + 4.”", [PW(5, 4, 1), CT(5)]),
         S(["Put 4 red and 3 yellow counters in a row.", "Cover the red with your hand: 3 are left.", "Cover the yellow: 4 are left."],
           ["Draw 7 dots: 4 and 3.", "Cross out 4: 3 left. Cross out 3: 4 left."], "“7 take away 4 is 3. 7 take away 3 is 4.”", [PW(7, 4, 3), CT(7)]),
-        S(["Make 4 fact cards for Jo's facts.", "Turn each card the other way round: whole first.", "Now there are 8 cards."],
-          ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Jo has 4, so there are 4 more.”",
+        S(["Make 4 fact cards for Joud's facts.", "Turn each card the other way round: whole first.", "Now there are 8 cards."],
+          ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Joud has 4, so there are 4 more.”",
           [FF(9, 1, 8), PW(9, 1, 8)]),
     ],
     "youdo": [
@@ -477,7 +477,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the number sentence.', frame='3 + 7 = 10, 10 − 3 = ___', correct_when='Says it (or points while the adult says it): 3 + 7 = 10, 10 − 3 = 7', tool={'k': 'partwhole', 'whole': 10, 'parts': [3, 7]}),
         dict(mode='say', prompt='Tell me the right fact.', frame='___ = 1 + 4.', correct_when='Says it: 5 = 1 + 4 (the whole is 5)', tool={'k': 'partwhole', 'whole': 5, 'parts': [4, 1]}),
         dict(mode='say', prompt='Say the number sentence.', frame='7 − 4 = 3 and 7 − 3 = ___', correct_when='Says it (or points while the adult says it): 7 − 4 = 3 and 7 − 3 = 4', tool={'k': 'partwhole', 'whole': 7, 'parts': [4, 3]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8', tool={'k': 'partwhole', 'whole': 9, 'parts': [1, 8]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8', tool={'k': 'partwhole', 'whole': 9, 'parts': [1, 8]}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say the number sentence.', frame='2 + 1 = 3, 1 + 2 = ___', correct_when='Says it (or points while the adult says it): 2 + 1 = 3, 1 + 2 = 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [2, 1]}),
@@ -485,7 +485,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the number sentence.', frame='3 + 5 = 8, 8 − 3 = ___', correct_when='Says it (or points while the adult says it): 3 + 5 = 8, 8 − 3 = 5', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, 5]}),
         dict(mode='say', prompt='Say the number sentence.', frame='9 = 2 + 7, 7 = 9 − ___', correct_when='Says it (or points while the adult says it): 9 = 2 + 7, 7 = 9 − 2', tool={'k': 'partwhole', 'whole': 9, 'parts': [2, 7]}),
         dict(mode='say', prompt='Say the number sentence.', frame='9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − ___', correct_when='Says it (or points while the adult says it): 9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3', tool={'k': 'partwhole', 'whole': 9, 'parts': [6, 3]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The whole comes first: 6 − 1 = 5', tool={'k': 'partwhole', 'whole': 6, 'parts': [1, 5]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jassim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The whole comes first: 6 − 1 = 5', tool={'k': 'partwhole', 'whole': 6, 'parts': [1, 5]}),
         dict(mode='say', prompt='Say the number sentence.', frame='10 − 4 = 6, 10 − 6 = ___', correct_when='Says it (or points while the adult says it): 10 − 4 = 6, 10 − 6 = 4', tool={'k': 'partwhole', 'whole': 10, 'parts': [4, 6]}),
         dict(mode='say', prompt='Say the number sentence.', frame='It is ___.', correct_when='Says it (or points while the adult says it): 1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3', tool={'k': 'partwhole', 'whole': 4, 'parts': [1, 3]}),
     ],

@@ -1,0 +1,180 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 2 = ?",
+  "steps": [
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
+  ],
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 9. That is the hour.",
+   "9 o’clock: yes.",
+   "Half past 9: no. The long hand is not on 6.",
+   "So circle 9 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 9 o’clock."
+  ],
+  "answer": "The time is 9 o’clock. Circle 9 o’clock."
+ },
+ "exit-0": {
+  "goal": "We find: 43 + 25 = .",
+  "steps": [
+   "Draw a number line. Start at 43.",
+   "25 is 2 tens and 5 ones.",
+   "Jump on 2 tens: 53, 63.",
+   "Jump on 5 ones: 64, 65, 66, 67, 68.",
+   "So 43 + 25 = 68."
+  ],
+  "why": "We add the tens, then the ones, so each jump has one size.",
+  "say": [
+   "25 is 2 tens, 5 ones.",
+   "Jump the tens, then the ones.",
+   "I land on 68.",
+   "43 + 25 = 68."
+  ],
+  "answer": "43 + 25 = 68.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 86 − 34 = .",
+  "steps": [
+   "Draw a number line. Start at 86.",
+   "34 is 3 tens and 4 ones.",
+   "Jump back 3 tens: 76, 66, 56.",
+   "Jump back 4 ones: 55, 54, 53, 52.",
+   "So 86 − 34 = 52."
+  ],
+  "why": "Minus makes the number smaller, so we jump back. Check: 52 + 34 = 86.",
+  "say": [
+   "34 is 3 tens, 4 ones.",
+   "Jump back the tens, then ones.",
+   "I land on 52.",
+   "86 − 34 = 52."
+  ],
+  "answer": "86 − 34 = 52.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 34 + 23 = .",
+  "steps": [
+   "Draw a number line. Start at 34.",
+   "23 is 2 tens and 3 ones.",
+   "Jump on 2 tens: 44, 54.",
+   "Jump on 3 ones: 55, 56, 57.",
+   "So 34 + 23 = 57."
+  ],
+  "why": "We add the tens, then the ones, so each jump has one size.",
+  "say": [
+   "23 is 2 tens, 3 ones.",
+   "Jump the tens, then the ones.",
+   "44, 54, 55, 56, 57.",
+   "34 + 23 = 57."
+  ],
+  "answer": "34 + 23 = 57."
+ },
+ "ido-1": {
+  "goal": "We find: 68 − 25 = .",
+  "steps": [
+   "Draw a number line. Start at 68.",
+   "25 is 2 tens and 5 ones.",
+   "Jump back 2 tens: 58, 48.",
+   "Jump back 5 ones: 47, 46, 45, 44, 43.",
+   "So 68 − 25 = 43."
+  ],
+  "why": "Minus makes the number smaller, so we jump back. Check: 43 + 25 = 68.",
+  "say": [
+   "25 is 2 tens, 5 ones.",
+   "Jump back the tens, then ones.",
+   "I land on 43.",
+   "68 − 25 = 43."
+  ],
+  "answer": "68 − 25 = 43."
+ },
+ "wedo-0": {
+  "goal": "We find: 41 + 23 = .",
+  "steps": [
+   "Draw a number line. Start at 41.",
+   "23 is 2 tens and 3 ones.",
+   "Jump on 2 tens: 51, 61.",
+   "Jump on 3 ones: 62, 63, 64.",
+   "So 41 + 23 = 64."
+  ],
+  "why": "We add the tens, then the ones, so each jump has one size.",
+  "say": [
+   "23 is 2 tens, 3 ones.",
+   "Jump the tens, then the ones.",
+   "51, 61, 62, 63, 64.",
+   "41 + 23 = 64."
+  ],
+  "answer": "41 + 23 = 64."
+ },
+ "wedo-1": {
+  "goal": "We find: 74 − 12 = .",
+  "steps": [
+   "Draw a number line. Start at 74.",
+   "12 is 1 ten and 2 ones.",
+   "Jump back 1 ten: 64.",
+   "Jump back 2 ones: 63, 62.",
+   "So 74 − 12 = 62."
+  ],
+  "why": "Minus makes the number smaller, so we jump back. Check: 62 + 12 = 74.",
+  "say": [
+   "12 is 1 ten, 2 ones.",
+   "Jump back the tens, then ones.",
+   "64, 63, 62.",
+   "74 − 12 = 62."
+  ],
+  "answer": "74 − 12 = 62."
+ },
+ "youdo-4": {
+  "goal": "We find: 37 + 22 = .",
+  "steps": [
+   "Draw a number line. Start at 37.",
+   "22 is 2 tens and 2 ones.",
+   "Jump on 2 tens: 47, 57.",
+   "Jump on 2 ones: 58, 59.",
+   "So 37 + 22 = 59."
+  ],
+  "why": "We add the tens, then the ones, so each jump has one size.",
+  "say": [
+   "22 is 2 tens, 2 ones.",
+   "Jump the tens, then the ones.",
+   "47, 57, 58, 59.",
+   "37 + 22 = 59."
+  ],
+  "answer": "37 + 22 = 59."
+ },
+ "youdo-5": {
+  "goal": "We find: 49 − 21 = .",
+  "steps": [
+   "Draw a number line. Start at 49.",
+   "21 is 2 tens and 1 one.",
+   "Jump back 2 tens: 39, 29.",
+   "Jump back 1 one: 28.",
+   "So 49 − 21 = 28."
+  ],
+  "why": "Minus makes the number smaller, so we jump back. Check: 28 + 21 = 49.",
+  "say": [
+   "21 is 2 tens, 1 one.",
+   "Jump back the tens, then ones.",
+   "39, 29, 28.",
+   "49 − 21 = 28."
+  ],
+  "answer": "49 − 21 = 28."
+ }
+}

@@ -24,5 +24,5 @@
   {"n": 22, "say": "1 km is 1,000 m, then add the 600 m.", "ask": "What is 1,000 + 600?", "look_for": {"right": "1,600 m", "mistake": "Writes 1,000,600: puts the numbers side by side."}},
   {"n": 23, "say": "Find the whole thousands in 5,300 m.", "ask": "How many meters are left after 5 km?", "look_for": {"right": "c) 5 km 300 m", "mistake": "Circles a) 53 km: drops the zeros of 5,300."}},
   {"n": 24, "say": "Change both distances to meters first.", "ask": "How many meters is 2 km?", "look_for": {"right": "2,000 m; Beach", "mistake": "Circles Park: thinks 2 km is more than 2,500 m."}},
-  {"n": 25, "say": "Tiny says 4 km 70 m = 470 m.", "ask": "How many meters is 4 km?", "look_for": {"right": "4,070 m: 4 km is 4,000 m, not 400 m.", "mistake": "Writes 4,700: puts 70 in the hundreds."}}
+  {"n": 25, "say": "Badr says 4 km 70 m = 470 m.", "ask": "How many meters is 4 km?", "look_for": {"right": "4,070 m: 4 km is 4,000 m, not 400 m.", "mistake": "Writes 4,700: puts 70 in the hundreds."}}
  ]}

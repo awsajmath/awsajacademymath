@@ -63,7 +63,7 @@ L = dict(
              notes="ASK: '5 × what = 20?' (4). 'So the top is × 4 too.' 1 × 4 = 4. Partner A finds the bottom arrow, partner B the top arrow."),
         dict(prompt="The denominator is 5 times the numerator. Complete.", svg=arrows((1, 5), (5, None), ("×", None), ("×", None), ask=False),
              a="× 5: 1/5 = 5/25",
-             notes="ASK: '1 × what = 5?' (× 5). 'So 5 × 5 = 25.' Eva's way: 'In 1/5 the bottom is 5 times the top. So in 5/25 the bottom is 5 times 5.'"),
+             notes="ASK: '1 × what = 5?' (× 5). 'So 5 × 5 = 25.' Eman's way: 'In 1/5 the bottom is 5 times the top. So in 5/25 the bottom is 5 times 5.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Use the bars. Complete.", svg=col(split_bars(4, 1, 4, w=360), eqm([(1, 4), "=", (None, 16)], fs=40), gap=8),
@@ -79,8 +79,8 @@ L = dict(
              a="1/4 = 6/24 and 1/9 = 3/27"),
         dict(stars=2, prompt="Write three fractions equivalent to 1/3.", svg=eqm([(1, 3), "=", (None, None), "=", (None, None), "=", (None, None)], fs=36),
              a="For example 2/6, 3/9, 4/12"),
-        dict(stars=3, prompt="Tiny is wrong. What mistake did Tiny make?", svg=says("Tiny", [(1, 5), "=", (3, 7)], w=240, fs=28),
-             work=lines(2), a="Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3)."),
+        dict(stars=3, prompt="Ebtisam is wrong. What mistake did Ebtisam make?", svg=says("Ebtisam", [(1, 5), "=", (3, 7)], w=240, fs=28),
+             work=lines(2), a="Ebtisam added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3)."),
         dict(stars=3, prompt="Circle the fractions equivalent to 1/8.", svg=cards([(2, 16), (3, 10), (5, 40), (4, 12), (10, 80)]),
              a="2/16, 5/40, 10/80"),
     ],
@@ -97,7 +97,7 @@ L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 1 · Find fract
 L["guide_url"] = "https://drive.google.com/file/d/1VqNd8oGaFJNofrJZfIpl1bTrlu2ResGW/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Splitting every part of a unit fraction into more equal parts gives an equivalent fraction, and this equals multiplying the numerator and denominator by the same number: “It is the same amount, just more equal parts.”</p>
-<div class="dnm"><b>Do not miss:</b> multiply, never add. Tiny's 1/5 = 3/7 adds 2 to both; 1 × 3 = 3, so the real answer is 3/15.</div>
+<div class="dnm"><b>Do not miss:</b> multiply, never add. Ebtisam's 1/5 = 3/7 adds 2 to both; 1 × 3 = 3, so the real answer is 3/15.</div>
 <h4>Key model</h4><p>A fraction strip or bar split again, then a number line, then the × arrows.</p>
 <h4>Avoid</h4><p>Do not jump to the × rule before the strip shows the split. Do not use a different multiplier top and bottom.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, shapes, subtract.</p>""",
@@ -114,7 +114,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: strip split and the × same number method. Leave the ★★★ problems until the strips are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 3/12 with × 3 arrows. Shows: multiplies both parts by the same number.</li><li>A fraction equivalent to 1/3 from the bars: 4/12. Shows: reads equivalence from a model.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 1/5 = 3/7: “What mistake did Tiny make?” (Added 2 to both instead of multiplying.)</p>""",
+<h4>Show call</h4><p>Show Ebtisam's 1/5 = 3/7: “What mistake did Ebtisam make?” (Added 2 to both instead of multiplying.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“It is the same amount, just more equal parts. ___ is equivalent to ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
@@ -206,12 +206,12 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “I multiplied by ___. 1/3 = ___.”",
         watch="Using different numbers (2/9). “Same number on top and bottom.”",
         reveals="Can generate equivalents.", tier2="Use the fraction wall rows."),
-    _gd(point="★★★ Tiny added 2 to both. Multiply: 1/5 = 3/15.", student="“Tiny added. We must multiply the top and bottom by the same number.”",
-        steps="1. What did Tiny do? 1 + 2 = 3, 5 + 2 = 7. 2. Say “Tiny added.” 3. Multiply instead: 1 × 3 = 3, 5 × 3 = 15. 4. Write the reason.",
-        tell="“Look at how each number changed. Did Tiny add or times?”",
-        ell="Frame: “Tiny ___ 2. We must ___.” Partners say it before writing.",
-        tier2="Forced choice: “Did Tiny add or multiply?” Then write one sentence.",
-        watch="Saying the bottom should be 10 or 15 without a reason. “What did Tiny do to each number?”",
+    _gd(point="★★★ Ebtisam added 2 to both. Multiply: 1/5 = 3/15.", student="“Ebtisam added. We must multiply the top and bottom by the same number.”",
+        steps="1. What did Ebtisam do? 1 + 2 = 3, 5 + 2 = 7. 2. Say “Ebtisam added.” 3. Multiply instead: 1 × 3 = 3, 5 × 3 = 15. 4. Write the reason.",
+        tell="“Look at how each number changed. Did Ebtisam add or times?”",
+        ell="Frame: “Ebtisam ___ 2. We must ___.” Partners say it before writing.",
+        tier2="Forced choice: “Did Ebtisam add or multiply?” Then write one sentence.",
+        watch="Saying the bottom should be 10 or 15 without a reason. “What did Ebtisam do to each number?”",
         reveals="Rejects the add error. Skip if overloaded."),
     _gd(point="★★★ Test each card: is the bottom 8 times the top?",
         steps="1. For each card, times the top by 8. 2. Does it make the bottom? 3. Circle 2/16, 5/40, 10/80.",
@@ -256,7 +256,7 @@ intros(L,
     youdo=["In this problem we use bars to find a fraction equal to 1/4.", "In this problem we use bars to find a fraction equal to 1/5.",
            "In this problem we use a number line to find a fraction equal to 1/2.", "In this problem we find the missing numbers for 1/7.",
            "In this problem we complete equivalent fractions.", "In this problem we write three fractions equal to 1/3.",
-           "In this problem we find Tiny's mistake.", "In this problem we find fractions equal to 1/8."],
+           "In this problem we find Ebtisam's mistake.", "In this problem we find fractions equal to 1/8."],
     exit=["In this problem we complete a fraction equal to 1/4.", "In this problem we use bars to find a fraction equal to 1/3."])
 fit_boxes(L)
 

@@ -1,0 +1,193 @@
+{
+ "exit-0": {
+  "goal": "We find: the triangle, and say how we know.",
+  "steps": [
+   "Look at each shape.",
+   "Touch the corners of each shape. Count them.",
+   "Find the shape with 3 corners.",
+   "Trace its sides: 1, 2, 3. All straight.",
+   "So it is a triangle: 3 straight sides and 3 corners."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 sides, 3 corners.",
+   "This shape is a triangle."
+  ],
+  "answer": "This shape is a triangle because it has 3 straight sides and 3 corners.",
+  "note": "Answer key is empty; answer taken from the guide. The card's position is not given (the ELL frame shows [middle])."
+ },
+ "ido-0": {
+  "goal": "We decide: how we know this shape is a circle.",
+  "steps": [
+   "Put a finger on the edge.",
+   "Trace all the way around.",
+   "Feel for corners: there are none.",
+   "So this shape is a circle. It is round, with no corners."
+  ],
+  "why": "It is round all the way and has no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "No corners.",
+   "This shape is a circle."
+  ],
+  "answer": "This shape is a circle because it is round."
+ },
+ "ido-1": {
+  "goal": "We decide: how we know this shape is a triangle.",
+  "steps": [
+   "Start at the top corner.",
+   "Touch each corner once: 1, 2, 3.",
+   "Trace each side once: 1, 2, 3.",
+   "So this shape is a triangle: 3 straight sides, 3 corners."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 sides, 3 corners.",
+   "1, 2, 3 corners.",
+   "It is a triangle."
+  ],
+  "answer": "This shape is a triangle because it has 3 straight sides and 3 corners."
+ },
+ "wedo-0": {
+  "goal": "We find: a circle in the mouse.",
+  "steps": [
+   "Look at the mouse.",
+   "Trace the ears: round, no corners. Circles.",
+   "Trace the nose: round, no corners. A circle.",
+   "Trace the eyes: round, no corners. Circles.",
+   "Trace the face: it has corners. Not a circle.",
+   "So the ears, the nose and the eyes are circles."
+  ],
+  "why": "The ears, the nose and the eyes are round with no corners, so they are circles.",
+  "say": [
+   "A circle is round.",
+   "No corners.",
+   "The ears and the nose",
+   "are circles."
+  ],
+  "answer": "The ears and the nose are circles (the eyes too)."
+ },
+ "wedo-1": {
+  "goal": "We find: a triangle in the mouse.",
+  "steps": [
+   "Look at the mouse.",
+   "Find a part with corners: the face.",
+   "Touch each corner once: 1, 2, 3.",
+   "It points down. Turning does not change the shape.",
+   "So the face is a triangle."
+  ],
+  "why": "The face has 3 straight sides and 3 corners, so it is a triangle, even pointing down.",
+  "say": [
+   "A triangle can point down.",
+   "It is still a triangle.",
+   "The face is a triangle."
+  ],
+  "answer": "The face is a triangle (it points down)."
+ },
+ "wedo-2": {
+  "goal": "We find: the circle in the sun.",
+  "steps": [
+   "Look at the sun.",
+   "Trace the middle: round, no corners. A circle.",
+   "Count the corners of 1 ray: 3. A triangle.",
+   "So the middle of the sun is a circle. The rays are triangles."
+  ],
+  "why": "The middle is round with no corners, and each ray has 3 corners.",
+  "say": [
+   "Round is a circle.",
+   "3 corners is a triangle.",
+   "The middle is a circle.",
+   "The rays are triangles."
+  ],
+  "answer": "The middle of the sun is a circle, and the rays are triangles.",
+  "note": "Card asks only for the circle; the key also names the rays as triangles, so both are included."
+ },
+ "wedo-3": {
+  "goal": "We find: a triangle in the bag, by touch.",
+  "steps": [
+   "Put your hand in the bag. Do not look.",
+   "Feel a shape. Feel for corners.",
+   "Round with no corners? That is a circle. Feel again.",
+   "Count the corners: 1, 2, 3.",
+   "So it is a triangle. I can feel 3 corners."
+  ],
+  "why": "It has 3 corners, so it is a triangle.",
+  "say": [
+   "I feel for corners.",
+   "I feel 3 corners.",
+   "It is a triangle."
+  ],
+  "answer": "I find a triangle because I can feel 3 corners."
+ },
+ "youdo-0": {
+  "goal": "We find: the triangles. We circle them.",
+  "steps": [
+   "Look at each shape.",
+   "Touch each corner once. Count the corners.",
+   "1st shape: 3 corners. A triangle.",
+   "3rd shape: 3 corners. A triangle.",
+   "The other shapes: not 3 corners. Not triangles.",
+   "So circle the 1st and 3rd shapes. They are triangles."
+  ],
+  "why": "The 1st and 3rd shapes have 3 corners, so they are triangles, any way up.",
+  "say": [
+   "A triangle has 3 corners.",
+   "The 1st and 3rd",
+   "are triangles."
+  ],
+  "answer": "I circle the 1st and 3rd shapes, the triangles."
+ },
+ "youdo-1": {
+  "goal": "We find: the circle to trace.",
+  "steps": [
+   "Put your crayon on the green dot.",
+   "Go around on the dots.",
+   "Go slowly. Make no corners.",
+   "Stop at the green dot.",
+   "So the circle is traced: round, no corners."
+  ],
+  "why": "A circle is round all the way, so the traced line has no corners.",
+  "say": [
+   "A circle is round all the way.",
+   "I go around.",
+   "No corners."
+  ],
+  "answer": "I trace the circle all the way around."
+ },
+ "youdo-2": {
+  "goal": "We find: the circles. We color them.",
+  "steps": [
+   "Trace each shape: round, or corners?",
+   "1st, 3rd and 5th: round, no corners. Circles.",
+   "Big or small, round is a circle.",
+   "The other shapes are not round. Not circles.",
+   "So color the 1st, 3rd and 5th shapes. They are circles."
+  ],
+  "why": "The 1st, 3rd and 5th shapes are round with no corners, big or small.",
+  "say": [
+   "Big or small,",
+   "round is a circle.",
+   "I color the round shapes."
+  ],
+  "answer": "I color the 3 circles: the 1st, 3rd and 5th shapes."
+ },
+ "youdo-3": {
+  "goal": "We decide: how to draw a triangle.",
+  "steps": [
+   "Draw 1 straight side.",
+   "Draw a 2nd straight side from its end.",
+   "Draw a 3rd straight side back to the start.",
+   "Check: 3 straight sides, 3 corners.",
+   "So my shape is a triangle."
+  ],
+  "why": "It has 3 straight sides that join at 3 corners, so it is a triangle.",
+  "say": [
+   "3 straight sides",
+   "join at 3 corners.",
+   "It is a triangle."
+  ],
+  "answer": "I draw a triangle with 3 straight sides and 3 corners."
+ }
+}

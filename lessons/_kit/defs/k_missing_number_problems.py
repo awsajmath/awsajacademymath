@@ -73,12 +73,12 @@ L = dict(
         dict(prompt="Complete the part-whole model and the sentence.", svg=pwc(9, 0, 5),
              work=eq("[] + 5 = 9"), a="4. 4 + 5 = 9",
              notes="The whole is 9. One part is 5. The other part: 4."),
-        dict(prompt="5 + [] = 9. Max says the missing number is 14. Circle True or False.".replace("[]", "___"), svg=pwc(9, 5, 0),
+        dict(prompt="5 + [] = 9. Majid says the missing number is 14. Circle True or False.".replace("[]", "___"), svg=pwc(9, 5, 0),
              work=TF, a="False. A part cannot be bigger than the whole. 5 + 4 = 9",
-             notes="Max added 5 and 9. The box is a part: 4."),
-        dict(prompt="Tiny thinks of a number. Find the number.", svg=think("Tiny", "I add 3 to my number.|I get 8.", w=380),
+             notes="Majid added 5 and 9. The box is a part: 4."),
+        dict(prompt="Esraa thinks of a number. Find the number.", svg=think("Esraa", "I add 3 to my number.|I get 8.", w=380),
              work=eq("[] + 3 = 8"), a="5. 5 + 3 = 8",
-             notes="The whole is 8. 3 is a part. Tiny's number is the other part: 5."),
+             notes="The whole is 8. 3 is a part. Esraa's number is the other part: 5."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the part-whole model and the sentence.", svg=pwc(5, 3, 0),
@@ -93,9 +93,9 @@ L = dict(
              work=eq("10 - [] = 7"), a="3. 10 − 3 = 7"),
         dict(stars=2, wide=True, prompt="Use the number line. Find the missing number.", svg=nl10(),
              work=eq("[] - 2 = 5"), a="7. 7 − 2 = 5"),
-        dict(stars=3, prompt="Kim thinks of a number. Find the number.", svg=think("Kim", "8 more than|my number is 10."),
+        dict(stars=3, prompt="Khadija thinks of a number. Find the number.", svg=think("Khadija", "8 more than|my number is 10."),
              work=eq("[] + 8 = 10"), a="2. 2 + 8 = 10"),
-        dict(stars=3, prompt="3 + ___ = 7. Tiny says the missing number is 10. Circle True or False.", svg=pwc(7, 3, 0),
+        dict(stars=3, prompt="3 + ___ = 7. Esraa says the missing number is 10. Circle True or False.", svg=pwc(7, 3, 0),
              work=TF + eq("3 + [] = 7"), a="False. 3 + 4 = 7. 10 is bigger than the whole."),
     ],
     exit=[
@@ -124,11 +124,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Tell a First, Then, Now story with a missing middle.</li><li>Put the numbers on a part-whole model.</li><li>Say the stem: the other part must be ___.</li><li>Write the box. Check: does the sentence work?</li><li>Use a number line: count the jumps.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds all the numbers:</b> “Is the box a part or the whole? Point to it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A hides some counters from a whole. Partner B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Answer bigger than the whole (Max's 14):</b> “Bigger than the whole? Then it cannot be right.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Answer bigger than the whole (Majid's 14):</b> “Bigger than the whole? Then it cannot be right.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, part-whole mats and number lines on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: part-whole missing parts. Leave the ★★★ thinking problems until the stem is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + ___ = 9: 7. Shows: finds a missing part by counting on.</li><li>9 − ___ = 7: 2. Shows: a First, Then, Now story to a missing part.</li></ul>
-<h4>Show call</h4><p>“6 + ___ = 8. Sam says 14. Do you agree? How do you know?” (No: a part cannot be bigger than the whole. 6 + 2 = 8.)</p>""",
+<h4>Show call</h4><p>“6 + ___ = 8. Saad says 14. Do you agree? How do you know?” (No: a part cannot be bigger than the whole. 6 + 2 = 8.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ is the whole and ___ is a part, then the other part must be ___.”</p><h4>Support</h4><p>Counters, part-whole mats and number lines on the tables.</p>""",
 }
@@ -193,18 +193,18 @@ for p, g in zip(L["wedo"], [
         point="The box comes first, but it is still a part.", say="“Is the box a part or the whole?”",
         ell="Frame: “4 plus 5 is equal to 9.”", tier2="Counters on the model.",
         watch="Writing 14. Response: “The box is a part. 14 is bigger than 9.”"),
-    _gd(intro="In this problem Max says 5 + ___ = 9 is 14.",
+    _gd(intro="In this problem Majid says 5 + ___ = 9 is 14.",
         steps=["The whole is 9.", "Can a part be 14? No.", "Circle False.", "Say: “5 and 4 make 9. The part is 4.”"],
         tools=[PW(9, 5, "?", 4)],
         point="A part is never bigger than the whole: check the answer against the whole.", say="“Is 14 bigger than the whole?”",
-        ell="Thumbs down for false. Frame: “Max is wrong. The part is 4.”", tier2="9 counters: can you find 14 in them?",
-        watch="Agreeing with Max. Response: “Max added the numbers. Is the box the whole?”"),
-    _gd(intro="In this problem we find Tiny's number.",
-        steps=["Tiny gets 8: the whole.", "3 is a part.", "3 and ___ make 8: 5.", "Tiny's number is 5."],
+        ell="Thumbs down for false. Frame: “Majid is wrong. The part is 4.”", tier2="9 counters: can you find 14 in them?",
+        watch="Agreeing with Majid. Response: “Majid added the numbers. Is the box the whole?”"),
+    _gd(intro="In this problem we find Esraa's number.",
+        steps=["Esraa gets 8: the whole.", "3 is a part.", "3 and ___ make 8: 5.", "Esraa's number is 5."],
         tools=[PW(8, "?", 3, 5), CT(8)],
         point="“I get 8” tells us the whole.", say="“What is the whole? What part do we know?”",
-        ell="Read the cloud twice. Frame: “Tiny's number is 5.”", tier2="8 counters; take 3; count the rest.",
-        watch="Writing 11. Response: “Tiny gets 8. Is 11 the whole?”"),
+        ell="Read the cloud twice. Frame: “Esraa's number is 5.”", tier2="8 counters; take 3; count the rest.",
+        watch="Writing 11. Response: “Esraa gets 8. Is 11 the whole?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem the whole is 5 and one part is 3.", point="Find the other part of 5.",
@@ -231,13 +231,13 @@ for p, g in zip(L["youdo"], [
         steps=["The box is the start: the whole.", "The parts are 2 and 5.", "2 and 5 make 7.", "Write 7. Check: 7 − 2 = 5."], tools=[PW("?", 2, 5, 7), NLB(7, 2)],
         tell="“Here the box is the whole. It is the biggest number.”", ell="Frame: “The whole is 7.”", tier2="Put 2 and 5 counters together.",
         watch="Writing 3. Response: “Is the box a part or the whole?”"),
-    _gd(intro="In this problem we find Kim's number.", point="★★★ “8 more than my number is 10”: 10 is the whole, 8 is a part.", reveals="Reads a missing-number story. Skip if overloaded.",
-        steps=["The whole is 10.", "8 is a part.", "8 and ___ make 10: 2.", "Kim's number is 2."], tools=[PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}],
-        tell="“Find the whole first: the biggest number.”", ell="Read the cloud twice. Frame: “Kim's number is 2.”", tier2="Ten frame: 8 red; how many empty?",
+    _gd(intro="In this problem we find Khadija's number.", point="★★★ “8 more than my number is 10”: 10 is the whole, 8 is a part.", reveals="Reads a missing-number story. Skip if overloaded.",
+        steps=["The whole is 10.", "8 is a part.", "8 and ___ make 10: 2.", "Khadija's number is 2."], tools=[PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}],
+        tell="“Find the whole first: the biggest number.”", ell="Read the cloud twice. Frame: “Khadija's number is 2.”", tier2="Ten frame: 8 red; how many empty?",
         watch="Writing 18. Response: “Is 18 bigger than the whole?”"),
-    _gd(intro="In this problem Tiny says 3 + ___ = 7 is 10.", point="★★★ Check against the whole: 10 is bigger than 7.", reveals="Checks a part against the whole. Skip if overloaded.",
+    _gd(intro="In this problem Esraa says 3 + ___ = 7 is 10.", point="★★★ Check against the whole: 10 is bigger than 7.", reveals="Checks a part against the whole. Skip if overloaded.",
         steps=["The whole is 7.", "10 is bigger than 7. Circle False.", "3 and ___ make 7: 4.", "Write 4."], tools=[PW(7, 3, "?", 4)],
-        tell="“A part is never bigger than the whole.”", ell="Frame: “Tiny is wrong. The part is 4.”", tier2="7 counters: take 3, count the rest.",
+        tell="“A part is never bigger than the whole.”", ell="Frame: “Esraa is wrong. The part is 4.”", tier2="7 counters: take 3, count the rest.",
         watch="Circling True. Response: “Is 10 a part of 7?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -302,8 +302,8 @@ add_support(L, {
         PART(9, 5, 4),
         S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you can not."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
           "“A part is never bigger than the whole. The part is 4, not 14.”", [PW(9, 5, "?", 4), CT(9)]),
-        S(["Count 8 counters: Tiny gets 8.", "Take away the 3 Tiny added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
-          "“8 is the whole and 3 is a part, so Tiny's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),
+        S(["Count 8 counters: Esraa gets 8.", "Take away the 3 Esraa added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
+          "“8 is the whole and 3 is a part, so Esraa's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),
     ],
     "youdo": [
         PART(5, 3, 2),
@@ -314,7 +314,7 @@ add_support(L, {
         S(["Put 2 counters and 5 counters on the parts of a mat.", "Push them into the whole: 7.", "Take 2 away again: 5 are left."], ["Draw 2 dots and 5 dots.", "Count all: 7. Write 7 − 2 = 5."],
           "“The box is the whole. 2 and 5 make 7.”", [PW("?", 2, 5, 7), NLB(7, 2)]),
         S(["Put 8 counters on a ten frame.", "Fill the frame: count the counters you add.", "2 more make 10."], ["Draw a ten frame with 8 dots.", "Count the empty squares: 2."],
-          "“10 is the whole and 8 is a part, so Kim's number is 2.”", [PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}]),
+          "“10 is the whole and 8 is a part, so Khadija's number is 2.”", [PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}]),
     ],
     "exit": [
         S(["Put a counter on 2 on a floor number line.", "Hop it to 9. Count the hops: 7."], ["Draw a number line 0 to 10.", "Draw jumps from 2 to 9. Count them: 7."],
@@ -438,7 +438,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many jumped with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. 3 + 5 = 8', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, '?'], 'answer': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. 4 + 5 = 9', tool={'k': 'partwhole', 'whole': 9, 'parts': ['?', 5], 'answer': 4}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Max right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A part cannot be bigger than the whole. 5 + 4 = 9', tool={'k': 'partwhole', 'whole': 9, 'parts': [5, '?'], 'answer': 4}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A part cannot be bigger than the whole. 5 + 4 = 9', tool={'k': 'partwhole', 'whole': 9, 'parts': [5, '?'], 'answer': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. 5 + 3 = 8', tool={'k': 'partwhole', 'whole': 8, 'parts': ['?', 3], 'answer': 5}),
     ],
     "youdo": [

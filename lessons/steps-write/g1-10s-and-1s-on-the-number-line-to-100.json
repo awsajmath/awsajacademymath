@@ -1,0 +1,398 @@
+{
+ "warm-2": {
+  "goal": "We find: 30, 40, 50, ?",
+  "steps": [
+   "Count in 10s. Each jump is +10.",
+   "The last number is 50.",
+   "Jump +10: 50 + 10 = 60.",
+   "So 30, 40, 50, 60."
+  ],
+  "why": "60 is 10 more than 50. The ones stay 0.",
+  "say": [
+   "Each count is 1 more ten.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The next number is 60."
+ },
+ "warm-0": {
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "Count the square: 4 sides.",
+   "Count the circle: 0 straight sides.",
+   "Count the middle shape: 3 sides.",
+   "So circle the triangle in the middle."
+  ],
+  "why": "The triangle is the only shape with 3 straight sides.",
+  "say": [
+   "A triangle has 3 straight sides.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle in the middle has 3 sides."
+ },
+ "warm-1": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "pre-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "Start at 50. Count on in 10s: 60, ...",
+   "Stop at the arrow: 2 jumps.",
+   "So the arrow points to 70."
+  ],
+  "why": "2 jumps of 10 from 50 land on 70.",
+  "say": [
+   "Each interval is 10.",
+   "Start at 50. Count on.",
+   "The arrow points to 70."
+  ],
+  "answer": "The arrow points to 70."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 22: 23, 24, 25, 26, 27, 28, 29.",
+   "So the missing numbers are 23, 24, 26, 27, 28 and 29."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 22.",
+   "23, 24, 26, 27, 28 and 29."
+  ],
+  "answer": "The missing numbers are 23, 24, 26, 27, 28 and 29."
+ },
+ "ido-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 40 to 50. Each interval is 1.",
+   "Start at 40. Count on in 1s: 41, 42, 43, ...",
+   "Stop at the arrow: 7 jumps.",
+   "So it is between 40 and 50. It is 47."
+  ],
+  "why": "7 jumps of 1 from 40 land on 47.",
+  "say": [
+   "Each interval is 1.",
+   "Start at 40. Count on.",
+   "The arrow points to 47."
+  ],
+  "answer": "It is between 40 and 50. It is 47."
+ },
+ "wedo-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 60 to 70. Each interval is 1.",
+   "Start at 60. Count on in 1s: 61, 62, 63, ...",
+   "Stop at the arrow: 4 jumps.",
+   "So the arrow points to 64."
+  ],
+  "why": "4 jumps of 1 from 60 land on 64.",
+  "say": [
+   "Each interval is 1.",
+   "Start at 60. Count on.",
+   "The arrow points to 64."
+  ],
+  "answer": "The arrow points to 64."
+ },
+ "wedo-1": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 70 to 80. Each interval is 1.",
+   "First arrow: count on from 70: 71, 72.",
+   "Second arrow: 6 jumps of 1 after 72 is 78.",
+   "So the arrows point to 72 and 78."
+  ],
+  "why": "Each interval is 1, so count on to each arrow.",
+  "say": [
+   "Each interval is 1.",
+   "Count on to each arrow.",
+   "72 and 78."
+  ],
+  "answer": "The arrows point to 72 and 78."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the arrow on 58?",
+  "steps": [
+   "The line starts at 28. It ends at 38.",
+   "There are 10 intervals from 28 to 38. Each interval is 1.",
+   "Count on in 1s from 28: 29, 30, 31.",
+   "So Asma is wrong. The arrow is on 31."
+  ],
+  "why": "Asma counted in 10s, but each interval is 1.",
+  "say": [
+   "Each interval is 1.",
+   "Not 10.",
+   "The arrow is on 31."
+  ],
+  "answer": "Asma is wrong. The arrow is on 31."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 47: 48, 49, 50, 51, 52, 53, 54.",
+   "So the missing numbers are 48, 49, 51, 52, 53 and 54."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 47.",
+   "48, 49, 51, 52, 53 and 54."
+  ],
+  "answer": "The missing numbers are 48, 49, 51, 52, 53 and 54."
+ },
+ "wedo-4": {
+  "goal": "We decide: where 61 and 68 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 60 to 70. Each interval is 1.",
+   "Count on in 1s from 60 to 61: 1 interval.",
+   "Count on in 1s from 60 to 68: 8 intervals.",
+   "So draw arrows on the 1st and 8th marks after 60."
+  ],
+  "why": "Each interval is 1, so 61 is 1 interval after 60.",
+  "say": [
+   "Each interval is 1.",
+   "Count on from 60.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw arrows on the 1st and 8th marks after 60."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 32: 33, 34, 35, 36, 37, 38, 39.",
+   "So the missing numbers are 33, 34, 36, 37, 38 and 39."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 32.",
+   "33, 34, 36, 37, 38 and 39."
+  ],
+  "answer": "The missing numbers are 33, 34, 36, 37, 38 and 39."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 52: 53, 54, 55, 56, 57, 58, 59.",
+   "So the missing numbers are 53, 54, 56, 57, 58 and 59."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 52.",
+   "53, 54, 56, 57, 58 and 59."
+  ],
+  "answer": "The missing numbers are 53, 54, 56, 57, 58 and 59."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 72: 73, 74, 75, 76, 77, 78, 79.",
+   "So the missing numbers are 73, 74, 76, 77, 78 and 79."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 72.",
+   "73, 74, 76, 77, 78 and 79."
+  ],
+  "answer": "The missing numbers are 73, 74, 76, 77, 78 and 79."
+ },
+ "exit-0": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 50 to 60. Each interval is 1.",
+   "Start at 50. Count on in 1s: 51, 52, ...",
+   "Stop at the arrow: 3 jumps.",
+   "So the arrow is on 53."
+  ],
+  "why": "3 jumps of 1 from 50 land on 53.",
+  "say": [
+   "Each interval is 1.",
+   "Start at 50. Count on.",
+   "The arrow is on 53."
+  ],
+  "answer": "The arrow is on 53.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 80 to 90. Each interval is 1.",
+   "Start at 80. Count on in 1s: 81, 82, ...",
+   "Stop at the arrow: 3 jumps.",
+   "So it is between 80 and 90. It is 83."
+  ],
+  "why": "3 jumps of 1 from 80 land on 83.",
+  "say": [
+   "Each interval is 1.",
+   "Start at 80. Count on.",
+   "The arrow points to 83."
+  ],
+  "answer": "It is between 80 and 90. It is 83."
+ },
+ "youdo-4": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 10 to 20. Each interval is 1.",
+   "Start at 10. Count on in 1s: 11, 12, 13, ...",
+   "Stop at the arrow: 6 jumps.",
+   "So it is between 10 and 20. It is 16."
+  ],
+  "why": "6 jumps of 1 from 10 land on 16.",
+  "say": [
+   "Each interval is 1.",
+   "Start at 10. Count on.",
+   "The arrow points to 16."
+  ],
+  "answer": "It is between 10 and 20. It is 16."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 35: 36, 37, 38, 39.",
+   "Keep going: 40, 41, 42, 43.",
+   "So the missing numbers are 36, 37, 38, 40, 41, 42 and 43."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 35."
+  ],
+  "answer": "The missing numbers are 36, 37, 38, 40, 41, 42 and 43."
+ },
+ "youdo-6": {
+  "goal": "We decide: where 25, 29 and 30 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 24 to 34. Each interval is 1.",
+   "Count on in 1s from 24 to 25: 1 interval.",
+   "Count on in 1s from 24 to 29: 5 intervals.",
+   "Count on in 1s from 24 to 30: 6 intervals.",
+   "So draw arrows on the 1st, 5th and 6th marks after 24."
+  ],
+  "why": "Each interval is 1, so 25 is 1 interval after 24.",
+  "say": [
+   "Each interval is 1.",
+   "Count on from 24.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw arrows on the 1st, 5th and 6th marks after 24."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 90 to 100. Each interval is 1.",
+   "First arrow: count on from 90: 91.",
+   "Second arrow: count on from 91: 92, 93, 94, 95, 96.",
+   "So the arrows point to 91 and 96."
+  ],
+  "why": "Each interval is 1, so count on to each arrow.",
+  "say": [
+   "Each interval is 1.",
+   "Count on to each arrow.",
+   "91 and 96."
+  ],
+  "answer": "The arrows point to 91 and 96."
+ },
+ "youdo-8": {
+  "goal": "We decide: is the arrow on 45?",
+  "steps": [
+   "The line starts at 15. It ends at 25.",
+   "There are 10 intervals from 15 to 25. Each interval is 1.",
+   "Count on in 1s from 15: 16, 17, 18.",
+   "So circle No. The arrow is on 18."
+  ],
+  "why": "Each interval is 1, not 10, so 3 jumps from 15 is 18.",
+  "say": [
+   "Each interval is 1.",
+   "Count on from 15.",
+   "Circle No."
+  ],
+  "answer": "Circle No. The arrow is on 18."
+ },
+ "youdo-9": {
+  "goal": "We decide: where 80, 83 and 87 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 78 to 88. Each interval is 1.",
+   "Count on in 1s from 78 to 80: 2 intervals.",
+   "Count on in 1s from 78 to 83: 5 intervals.",
+   "Count on in 1s from 78 to 87: 9 intervals.",
+   "So draw arrows on the 2nd, 5th and 9th marks after 78."
+  ],
+  "why": "Each interval is 1, so 80 is 2 intervals after 78.",
+  "say": [
+   "Each interval is 1.",
+   "Count on from 78.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw arrows on the 2nd, 5th and 9th marks after 78."
+ },
+ "exit-1": {
+  "goal": "We decide: where 59 goes on the number line, and which two 10s it is between.",
+  "steps": [
+   "There are 10 intervals from 55 to 65. Each interval is 1.",
+   "Count on in 1s from 55 to 59: 4 intervals.",
+   "59 has 5 tens. It is between 50 and 60.",
+   "So draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
+  ],
+  "why": "Each interval is 1, so 59 is 4 intervals after 55.",
+  "say": [
+   "Each interval is 1.",
+   "Count on from 55.",
+   "Draw the arrow."
+  ],
+  "answer": "Draw the arrow on the 4th mark after 55. 59 is between 50 and 60."
+ },
+ "warm-3": {
+  "goal": "We find: 1 ten and 7 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 7 ones from 10.",
+   "So 1 ten is 10. 7 more ones: 17."
+  ],
+  "why": "1 ten is 10. 7 more ones make 17.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "1 ten and 7 ones is 17."
+ },
+ "pre-2": {
+  "goal": "We find: how many intervals from 30 to 40.",
+  "steps": [
+   "Count the gaps, not the marks.",
+   "Put your finger on 30.",
+   "Jump to the next mark, 31. That is 1 interval.",
+   "Keep jumping and counting to 40.",
+   "So there are 10 intervals from 30 to 40."
+  ],
+  "why": "Each interval is 1, and 40 − 30 = 10.",
+  "say": [
+   "Count the gaps, not the marks.",
+   "Count from 30 to 40.",
+   "There are 10 intervals."
+  ],
+  "answer": "There are 10 intervals from 30 to 40."
+ }
+}

@@ -1,7 +1,7 @@
 """G1 · Compare number sentences (support block).
 Sources: WRM Y2 Autumn Block 2 Step 20 teaching slides, worksheet, answers, TA pre-teach and its Guide D teaching
 guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: two bar models on one scale (the longer bar is the
-greater side), rows of counters to cross out, and Tiny's speech bubble."""
+greater side), rows of counters to cross out, and Ahmed's speech bubble."""
 import svg
 from lessons import BOX, yes_no, _gd
 from defs._yb02 import say, eq, eqs, calc, picks, W, bars, guides, _w
@@ -64,11 +64,11 @@ L = dict(
         dict(prompt="1. Cross out 3 on the top row. 2. Cross out 4 on the bottom row. 3. Compare.", svg=cross_rows(9, 9, "9 − 3", "9 − 4"),
              work=cmp("9 − 3", "9 − 4"), a="9 − 3 > 9 − 4 (6 > 5)",
              notes="DO: Cross out together. ASK: 'Which row has more left?' SAY: 'We took away more on the bottom, so less is left.'"),
-        dict(prompt="Tiny compares 45 − 11 and 45 − 24. Is Tiny right? Circle Yes or No.",
-             svg=say("Tiny", "45 − 24 is greater.|24 is greater than 11."),
+        dict(prompt="Ahmed compares 45 − 11 and 45 − 24. Is Ahmed right? Circle Yes or No.",
+             svg=say("Ahmed", "45 − 24 is greater.|24 is greater than 11."),
              work=yes_no() + cmp("45 − 11", "45 − 24"), a="No. 45 − 11 > 45 − 24",
              notes="ASK: 'Which side takes away more?' (45 − 24.) 'Take away more, less is left.' So 45 − 11 is greater. Check: 34 and 21."),
-        dict(prompt="Tommy says 14 − 5 = 14 + 5. Is Tommy right? Circle Yes or No.",
+        dict(prompt="Tamim says 14 − 5 = 14 + 5. Is Tamim right? Circle Yes or No.",
              work=yes_no() + cmp("14 − 5", "14 + 5"), a="No. 14 − 5 < 14 + 5 (9 < 19)",
              notes="ASK: 'Is each side add or subtract?' One adds, one subtracts. SAY: 'Same numbers, but not the same total.' 9 < 19."),
     ],
@@ -83,8 +83,8 @@ L = dict(
         dict(stars=2, prompt="Circle True or False.", work='<p class="big">16 = 10 + 5</p>' + picks("True", "False"), a="False. 10 + 5 = 15, not 16."),
         dict(stars=3, prompt="Complete. Then compare.", work=eqs("38 + 12 = {B}", "38 − 12 = {B}") + cmp("38 + 12", "38 − 12"),
              a="50 · 26 · 38 + 12 > 38 − 12"),
-        dict(stars=3, prompt="Sam has 65 stickers. Mo has 65 stickers. Sam gets 17 more. Mo gets 16 more. Circle who has more stickers.",
-             work=picks("Sam", "Mo") + cmp("65 + 17", "65 + 16"), a="Sam. 65 + 17 > 65 + 16"),
+        dict(stars=3, prompt="Saad has 65 stickers. Mo has 65 stickers. Saad gets 17 more. Mo gets 16 more. Circle who has more stickers.",
+             work=picks("Saad", "Mo") + cmp("65 + 17", "65 + 16"), a="Saad. 65 + 17 > 65 + 16"),
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", work=cmp("13 + 5", "13 + 9"), a="13 + 5 < 13 + 9"),
@@ -123,7 +123,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Bars: 3 + 6 and 7 + 1.</li><li>Same first part: look only at what is different.</li></ol>
 <h4>Watch for</h4><ul><li><b>Symbol the wrong way:</b> “The open side faces the greater side.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads the left side, B reads the right side, both choose the symbol and say the stem.</p>
-<h4>Watch for</h4><ul><li><b>“24 > 11, so 45 − 24 is greater” (Tiny):</b> “You took away more. Is what is left more or less?”</li><li><b>Same numbers means = (Tommy):</b> “One adds, one subtracts.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“24 > 11, so 45 − 24 is greater” (Ahmed):</b> “You took away more. Is what is left more or less?”</li><li><b>Same numbers means = (Tamim):</b> “One adds, one subtracts.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and bar strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: build both sides, choose < > =, say the stem. Leave the ★★★ problems until the symbol is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>13 + 5 < 13 + 9. Shows: compares by the part that is different.</li><li>20 − 7 = 8 + 5: True. Shows: reads = as “the same value as”.</li></ul>
@@ -183,13 +183,13 @@ guides(L, "wedo", [
         point="Take away more, less is left.", say="“The bottom row lost more.”", student="“9 − 3 is greater than 9 − 4.”",
         ell="Teach “cross out” and “left”.", tier2="Use real counters and take them away.",
         watch="Writing < because 4 > 3. Response: “Count what is left.”"),
-    _gd(intro="In this problem we check what Tiny says.",
+    _gd(intro="In this problem we check what Ahmed says.",
         steps=["Both start at 45.", "45 − 24 takes away more.", "So less is left.", "45 − 11 is greater: No."],
         tools=[BARS(("45 − 11", 34), ("45 − 24", 21))],
         point="With subtraction, the side that takes away more is less.", say="“You took away MORE. Is what is left more or less?”",
-        student="“I take away more, so what is left is less.”", ell="Frame: “Tiny is wrong because ___.”", tier2="Check with smaller numbers: 10 − 2 and 10 − 7.",
-        watch="Agreeing with Tiny. Response: “Work it out to check: 34 and 21.”"),
-    _gd(intro="In this problem we check what Tommy says.",
+        student="“I take away more, so what is left is less.”", ell="Frame: “Ahmed is wrong because ___.”", tier2="Check with smaller numbers: 10 − 2 and 10 − 7.",
+        watch="Agreeing with Ahmed. Response: “Work it out to check: 34 and 21.”"),
+    _gd(intro="In this problem we check what Tamim says.",
         steps=["Read each sign: − and +.", "14 − 5 = 9.", "14 + 5 = 19.", "Write <: No."],
         tools=[{"k": "compare", "a": 9, "b": 19}],
         point="The sign matters: add makes more, subtract makes less.", say="“Same numbers, different sign.”",
@@ -226,9 +226,9 @@ guides(L, "youdo", [
         tools=[{"k": "compare", "a": 50, "b": 26}],
         point="★★★ The sum is greater than the difference.", tell="“Read the sign before you work it out.”", ell="Frame: “Add makes more. Subtract makes less.”",
         tier2="Use base 10.", watch="Writing 40 for 38 + 12. Response: “8 ones and 2 ones make 1 ten.”", reveals="Sees add vs subtract. Skip if overloaded."),
-    _gd(intro="In this problem we compare stickers.", steps=["1. Both start with 65.", "2. Sam gets 17, Mo gets 16.", "3. 17 is more: Sam.", "4. Write >."],
-        tools=[BARS(("Sam", 82), ("Mo", 81))],
-        point="★★★ Same start, so compare what each gets.", tell="“Who gets more?”", ell="Frame: “Sam has more because ___.”",
+    _gd(intro="In this problem we compare stickers.", steps=["1. Both start with 65.", "2. Saad gets 17, Mo gets 16.", "3. 17 is more: Saad.", "4. Write >."],
+        tools=[BARS(("Saad", 82), ("Mo", 81))],
+        point="★★★ Same start, so compare what each gets.", tell="“Who gets more?”", ell="Frame: “Saad has more because ___.”",
         tier2="Draw two bars with the same start.", watch="Working out 82 and 81 slowly. Response: “The 65s are the same. Just compare 17 and 16.”",
         reveals="Reasons without working out. Skip if overloaded."),
 ])
@@ -321,8 +321,8 @@ add_support(L, {
           "“Work out both sides. Both are 13: True.”", [NL(0, 20, [20, 13, "−7"], [8, 13, "+5"]), _C(13, 13)]),
         S(["Build 38 with rods and cubes.", "Add 12: 50. Take 12: 26.", "50 > 26."], ["Draw 38 on a number line.", "Jump on 12 and back 12."],
           "“Add makes more. Subtract makes less.”", [COL("+", 38, 12), COL("-", 38, 12), _C(50, 26)]),
-        S(["Make 2 towers of 65 (use rods).", "Add 17 to Sam's and 16 to Mo's.", "Sam's is 1 more."], ["Draw 2 bars of 65.", "Add 17 and 16. Which bar is longer?"],
-          "“Same start. 17 is more than 16.”", [_B("Sam", 82, "Mo", 81), BUN(65)]),
+        S(["Make 2 towers of 65 (use rods).", "Add 17 to Saad's and 16 to Mo's.", "Saad's is 1 more."], ["Draw 2 bars of 65.", "Add 17 and 16. Which bar is longer?"],
+          "“Same start. 17 is more than 16.”", [_B("Saad", 82, "Mo", 81), BUN(65)]),
     ],
     "exit": [
         S(["Make 2 towers of 13 cubes.", "Add 5 to one and 9 to the other.", "The +9 tower is taller."], ["Draw 2 bars of 13.", "Add a part of 5 and a part of 9."],
@@ -386,7 +386,7 @@ _sb(L, {
         [{"k": "compare", "a": 16, "b": 15}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "partwhole", "whole": 15, "parts": [10, 5]}],
         [{"k": "compare", "a": 13, "b": 13}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"], [8, 13, "+5"]]}, {"k": "cube", "towers": [13, 13]}],
         [{"k": "compare", "a": 50, "b": 26}, {"k": "numberline", "from": 20, "to": 60, "marks": [50, 26]}, {"k": "column", "op": "+", "a": 38, "b": 12}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 82}, {"label": "Mo", "value": 81}]}, {"k": "compare", "a": 82, "b": 81}, {"k": "bundles", "tens": 6, "ones": 5}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Saad", "value": 82}, {"label": "Mo", "value": 81}]}, {"k": "compare", "a": 82, "b": 81}, {"k": "bundles", "tens": 6, "ones": 5}],
     ],
     "exit": [
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "13 + 5", "value": 18}, {"label": "13 + 9", "value": 22}]}, {"k": "compare", "a": 18, "b": 22}, {"k": "numberline", "from": 10, "to": 30, "marks": [18, 22]}],
@@ -425,7 +425,7 @@ _sst(L, {
         ({"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "compare", "a": 16, "b": 15}),
         ({"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"], [8, 13, "+5"]]}, {"k": "numberline", "from": 0, "to": 20, "marks": [13, 13]}),
         ({"k": "base10", "a": 50, "b": 26, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 60, "marks": [50, 26]}),
-        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 82}, {"label": "Mo", "value": 81}]}, {"k": "bundles", "tens": 6, "ones": 5}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Saad", "value": 82}, {"label": "Mo", "value": 81}]}, {"k": "bundles", "tens": 6, "ones": 5}),
     ],
     "exit": [
         ({"k": "barmodel", "mode": "compare", "bars": [{"label": "13 + 5", "value": 18}, {"label": "13 + 9", "value": 22}]}, {"k": "compare", "a": 18, "b": 22}),
@@ -455,8 +455,8 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: 5 + 4 = 6 + 3 (9 = 9)', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '5 + 4', 'value': 9}, {'label': '6 + 3', 'value': 9}]}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows >: 9 − 3 > 9 − 4 (6 > 5)', tool={'k': 'compare', 'a': 6, 'b': 5}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 45 − 11 > 45 − 24', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '45 − 11', 'value': 34}, {'label': '45 − 24', 'value': 21}]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tommy right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 14 − 5 < 14 + 5 (9 < 19)', tool={'k': 'compare', 'a': 9, 'b': 19}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 45 − 11 > 45 − 24', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '45 − 11', 'value': 34}, {'label': '45 − 24', 'value': 21}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 14 − 5 < 14 + 5 (9 < 19)', tool={'k': 'compare', 'a': 9, 'b': 19}),
     ],
     "youdo": [
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: 4 + 3 < 4 + 5', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '4 + 3', 'value': 7}, {'label': '4 + 5', 'value': 9}]}),
@@ -468,7 +468,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 10 + 5 = 15, not 16.', tool={'k': 'compare', 'a': 16, 'b': 15}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. 20 − 7 = 13 and 8 + 5 = 13.', tool={'k': 'compare', 'a': 13, 'b': 13}),
         dict(mode='hold_up', card='number', prompt='Show each answer, one at a time.', steps=[{'prompt': '38 + 12 = ___', 'choices': [40, 50, 60], 'answer': 50, 'card': 'number'}, {'prompt': '38 − 12 = ___', 'choices': [24, 26, 36], 'answer': 26, 'card': 'number'}, {'prompt': '38 + 12 is ___ 38 − 12.', 'choices': ['less than', 'greater than', 'equal to'], 'answer': 'greater than', 'card': 'word'}], correct_when='Says 50, 26, then greater than: 38 + 12 > 38 − 12', tool={'k': 'compare', 'a': 50, 'b': 26}),
-        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Sam', 'Mo'], answer='Sam', correct_when='Points to or taps Sam: Sam. 65 + 17 > 65 + 16', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Sam', 'value': 82}, {'label': 'Mo', 'value': 81}]}),
+        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Saad', 'Mo'], answer='Saad', correct_when='Points to or taps Saad: Saad. 65 + 17 > 65 + 16', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Saad', 'value': 82}, {'label': 'Mo', 'value': 81}]}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: 13 + 5 < 13 + 9', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '13 + 5', 'value': 18}, {'label': '13 + 9', 'value': 22}]}),

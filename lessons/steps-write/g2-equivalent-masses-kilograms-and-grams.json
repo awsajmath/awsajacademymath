@@ -1,0 +1,360 @@
+{
+ "warm-2": {
+  "goal": "We find: 300 + 400 = ?",
+  "steps": [
+   "300 is 3 hundreds. 400 is 4 hundreds.",
+   "Think 3 + 4 = 7.",
+   "7 hundreds is 700.",
+   "So 300 + 400 = 700."
+  ],
+  "why": "3 + 4 = 7, so 3 hundreds + 4 hundreds = 7 hundreds.",
+  "say": [
+   "300 is 3 hundreds.",
+   "400 is 4 hundreds.",
+   "3 + 4 = 7.",
+   "300 + 400 = 700."
+  ],
+  "answer": "300 + 400 = 700."
+ },
+ "pre-0": {
+  "goal": "We find: 1,000 − 600 = ?",
+  "steps": [
+   "1,000 is 10 hundreds. 600 is 6 hundreds.",
+   "Think 10 − 6 = 4.",
+   "4 hundreds is 400.",
+   "So 1,000 − 600 = 400."
+  ],
+  "why": "10 − 6 = 4, so 10 hundreds − 6 hundreds = 4 hundreds.",
+  "say": [
+   "1,000 is 10 hundreds.",
+   "600 is 6 hundreds.",
+   "10 − 6 = 4.",
+   "1,000 − 600 = 400."
+  ],
+  "answer": "1,000 − 600 = 400."
+ },
+ "pre-1": {
+  "goal": "We find: half of 1,000.",
+  "steps": [
+   "Draw a bar for 1,000 in 2 equal parts.",
+   "Share 1,000 into 2 equal parts. 500 in each part.",
+   "So half of 1,000 = 500."
+  ],
+  "why": "2 parts of 500 make 1,000: 500 + 500 = 1,000.",
+  "say": [
+   "Share 1,000 into 2 parts.",
+   "500 in each part.",
+   "Half of 1,000 is 500."
+  ],
+  "answer": "Half of 1,000 = 500."
+ },
+ "wedo-0": {
+  "goal": "We find: 650 g + ? g = 1 kg.",
+  "steps": [
+   "1 kg = 1,000 g. That is the whole.",
+   "Jump from 650 to 700: 50.",
+   "Jump from 700 to 1,000: 300.",
+   "So 650 g + 350 g = 1 kg."
+  ],
+  "why": "50 + 300 = 350, and 650 + 350 = 1,000.",
+  "say": [
+   "The whole is 1,000 g.",
+   "Count on from 650.",
+   "The missing part is 350 g."
+  ],
+  "answer": "650 g + 350 g = 1 kg."
+ },
+ "wedo-1": {
+  "goal": "We find: 1/2 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Split 1,000 g into 2 equal parts.",
+   "So 1/2 kg = 1,000 ÷ 2 = 500 g."
+  ],
+  "why": "2 equal parts of 500 g make 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "2 equal parts.",
+   "1/2 kg = 500 g."
+  ],
+  "answer": "1/2 kg = 500 g."
+ },
+ "wedo-2": {
+  "goal": "We find: 1/4 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Split 1,000 g into 4 equal parts.",
+   "So 1/4 kg = 1,000 ÷ 4 = 250 g."
+  ],
+  "why": "4 equal parts of 250 g make 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "4 equal parts.",
+   "1/4 kg = 250 g."
+  ],
+  "answer": "1/4 kg = 250 g."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ },
+ "exit-0": {
+  "goal": "We find: 400 g + ? g = 1 kg.",
+  "steps": [
+   "1 kg = 1,000 g. That is the whole.",
+   "Count on from 400 to 1,000 in 100s.",
+   "So 400 g + 600 g = 1 kg."
+  ],
+  "why": "400 + 600 = 1,000.",
+  "say": [
+   "The whole is 1,000 g.",
+   "Count on from 400.",
+   "The missing part is 600 g."
+  ],
+  "answer": "400 g + 600 g = 1 kg.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 400 g + ? g = 1 kg.",
+  "steps": [
+   "1 kg = 1,000 g. That is the whole.",
+   "Count on from 400 to 1,000 in 100s.",
+   "So 400 g + 600 g = 1 kg."
+  ],
+  "why": "400 + 600 = 1,000.",
+  "say": [
+   "The whole is 1,000 g.",
+   "Count on from 400.",
+   "The missing part is 600 g."
+  ],
+  "answer": "400 g + 600 g = 1 kg."
+ },
+ "exit-1": {
+  "goal": "We find: 1/2 kg = ? g and 1/4 kg = ? g.",
+  "steps": [
+   "1/2 kg: 1,000 ÷ 2 = 500.",
+   "1/4 kg: 1,000 ÷ 4 = 250.",
+   "So 1/2 kg = 500 g and 1/4 kg = 250 g."
+  ],
+  "why": "2 equal parts of 500 g make 1,000 g. 4 equal parts of 250 g make 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "1/2 kg = 500 g."
+  ],
+  "answer": "1/2 kg = 500 g and 1/4 kg = 250 g."
+ },
+ "ido-0": {
+  "goal": "We decide: which mass is heavier?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Compare 1,000 g and 100 g.",
+   "So circle 1 kg. It is heavier."
+  ],
+  "why": "1 kg is 1,000 g, and 1,000 g is more than 100 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "1,000 g is more.",
+   "Circle 1 kg."
+  ],
+  "answer": "Circle 1 kg. It is heavier."
+ },
+ "ido-1": {
+  "goal": "We find: 10 × 100 g = ? g.",
+  "steps": [
+   "10 × 100 g is 10 weights of 100 g.",
+   "Count in 100s, 1 for each weight.",
+   "So 10 × 100 g = 1,000 g."
+  ],
+  "why": "10 jumps of 100 land on 1,000. That is 1 kg.",
+  "say": [
+   "10 weights of 100 g.",
+   "Count in 100s.",
+   "It is 1,000 g."
+  ],
+  "answer": "10 × 100 g = 1,000 g."
+ },
+ "ido-2": {
+  "goal": "We decide: do the weights make 1 kg?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Add: 500 + 200 = 700. 700 + 200 = 900.",
+   "Add 100 more to 900.",
+   "So 500 + 200 + 200 + 100 = 1,000. Circle Yes."
+  ],
+  "why": "The weights make 1,000 g, and 1,000 g = 1 kg.",
+  "say": [
+   "Add the weights.",
+   "They make 1,000 g.",
+   "Circle Yes."
+  ],
+  "answer": "500 + 200 + 200 + 100 = 1,000. Circle Yes."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1,000 kg = 1 g true?",
+  "steps": [
+   "Which unit is bigger? A kilogram.",
+   "The bigger unit takes the smaller number.",
+   "So circle False. 1 kg = 1,000 g."
+  ],
+  "why": "1 kg is heavy and 1 g is light: 1 kg = 1,000 g.",
+  "say": [
+   "kg is the bigger unit.",
+   "1 kg = 1,000 g.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 1 kg = 1,000 g."
+ },
+ "youdo-3": {
+  "goal": "We find: how many more grams make 1 kg.",
+  "steps": [
+   "Add the weights: 200 + 200 + 100 = 500 g.",
+   "1 kg = 1,000 g. Count on from 500 to 1,000.",
+   "So 500 g more make 1 kg."
+  ],
+  "why": "500 + 500 = 1,000 g.",
+  "say": [
+   "The weights make 500 g.",
+   "Count on to 1,000.",
+   "500 g more."
+  ],
+  "answer": "500 g more make 1 kg.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: how many more grams make 1 kg.",
+  "steps": [
+   "Read the dial: 750 g.",
+   "1 kg = 1,000 g. Jump 50 to 800.",
+   "Jump 200 from 800 to 1,000.",
+   "So 250 g more make 1 kg."
+  ],
+  "why": "50 + 200 = 250, and 750 + 250 = 1,000.",
+  "say": [
+   "The dial shows 750 g.",
+   "Count on to 1,000.",
+   "250 g more."
+  ],
+  "answer": "250 g more make 1 kg.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We decide: do the weights make 1 kg?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Add the weights: 500 + 500.",
+   "So 500 + 500 = 1,000 g. Circle Yes."
+  ],
+  "why": "The weights make 1,000 g, and 1,000 g = 1 kg.",
+  "say": [
+   "Add the weights.",
+   "They make 1,000 g.",
+   "Circle Yes."
+  ],
+  "answer": "500 + 500 = 1,000 g. Circle Yes.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We decide: which make 1 kg?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "a) 500 + 500 = 1,000. Yes.",
+   "b) 700 + 200 = 900. No.",
+   "c) 250 + 750 = 1,000. Yes. d) 600 + 300 = 900. No.",
+   "So circle a) and c)."
+  ],
+  "why": "Only a) and c) make 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Add each pair.",
+   "Circle a) and c)."
+  ],
+  "answer": "Circle a) and c). They make 1,000 g."
+ },
+ "youdo-5": {
+  "goal": "We find: the mass equal to 1/4 kg.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "Halve 1,000: 500. Halve 500 again.",
+   "So 1/4 kg = 250 g. Circle b) 250 g."
+  ],
+  "why": "4 equal parts of 250 g make 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Halve, then halve again.",
+   "Circle 250 g."
+  ],
+  "answer": "1/4 kg = 250 g. Circle b) 250 g."
+ },
+ "youdo-7": {
+  "goal": "We find: how many more grams make 1 kg.",
+  "steps": [
+   "Noor has 300 + 450 = 750 g.",
+   "1 kg = 1,000 g. Jump 50 to 800.",
+   "Jump 200 from 800 to 1,000.",
+   "So 250 g more make 1 kg."
+  ],
+  "why": "750 + 250 = 1,000 g. Check: 1,000 − 750 = 250.",
+  "say": [
+   "Add: 750 g.",
+   "Count on to 1,000.",
+   "250 g more."
+  ],
+  "answer": "250 g more make 1 kg."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 8 = ?",
+  "steps": [
+   "Count in 8s, 2 times: 8, 16.",
+   "That is 2 jumps.",
+   "So 2 × 8 = 16."
+  ],
+  "why": "2 jumps of 8 land on 16.",
+  "say": [
+   "Count in 8s, 2 times.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5.",
+   "The short hand has just gone past 11. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 11:05."
+  ],
+  "why": "The long hand shows 5 minutes, and the short hand has gone past 11.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 11.",
+   "It is 11:05."
+  ],
+  "answer": "The time is 11:05."
+ },
+ "warm-3": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 600 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "The pointer is on a label.",
+   "I read the label.",
+   "The mass is 600 g."
+  ],
+  "answer": "600"
+ }
+}

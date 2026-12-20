@@ -1,0 +1,249 @@
+{
+ "warm-3": {
+  "goal": "We find: 2/5 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "Find 1 part: 30 ÷ 5 = 6.",
+   "2/5 is 2 parts: 2 × 6 = 12.",
+   "So 2/5 of 30 is 12."
+  ],
+  "why": "1 part is 6, and 2/5 is 2 parts: 2 × 6 = 12.",
+  "say": [
+   "1 part: 30 ÷ 5 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2/5 of 30 is 12."
+  ],
+  "answer": "2/5 of 30 is 12."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 0.3 × 6 = ?",
+  "steps": [
+   "0.3 is 3 tenths.",
+   "3 tenths × 6 = 18 tenths.",
+   "Exchange 10 tenths for 1 one: 1 one and 8 tenths.",
+   "So 0.3 × 6 = 1.8."
+  ],
+  "why": "18 tenths is 1.8.",
+  "say": [
+   "18 tenths = 1.8.",
+   "0.3 × 6 = 1.8."
+  ],
+  "answer": "0.3 × 6 = 1.8."
+ },
+ "pre-1": {
+  "goal": "We find: 8.4 ÷ 4 = ?",
+  "steps": [
+   "Share the ones: 8 ÷ 4 = 2.",
+   "Share the tenths: 4 tenths ÷ 4 = 1 tenth.",
+   "So 8.4 ÷ 4 = 2.1."
+  ],
+  "why": "Check: 2.1 × 4 = 8.4.",
+  "say": [
+   "8 ÷ 4 = 2.",
+   "4 tenths ÷ 4 = 1 tenth.",
+   "8.4 ÷ 4 = 2.1."
+  ],
+  "answer": "8.4 ÷ 4 = 2.1."
+ },
+ "wedo-0": {
+  "goal": "We find: the mass of one marble. 3 marbles have a total mass of 12.6 g.",
+  "steps": [
+   "The whole is 12.6 g. There are 3 equal parts.",
+   "Divide: 12.6 ÷ 3.",
+   "Ones: 12 ÷ 3 = 4. Tenths: 6 ÷ 3 = 2.",
+   "So 12.6 ÷ 3 = 4.2. One marble is 4.2 g."
+  ],
+  "why": "Check: 4.2 × 3 = 12.6.",
+  "say": [
+   "12.6 ÷ 3 = 4.2.",
+   "One marble is 4.2 g."
+  ],
+  "answer": "One marble is 4.2 g."
+ },
+ "wedo-1": {
+  "goal": "We find: the length of 8 tables in a row. Each is 0.7 m.",
+  "steps": [
+   "The whole is unknown: multiply. 0.7 × 8.",
+   "7 tenths × 8 = 56 tenths.",
+   "56 tenths is 5 ones and 6 tenths.",
+   "So 0.7 × 8 = 5.6. The length is 5.6 m."
+  ],
+  "why": "7 × 8 = 56, and the answer is in tenths.",
+  "say": [
+   "7 tenths × 8 = 56 tenths.",
+   "0.7 × 8 = 5.6 m."
+  ],
+  "answer": "5.6 m."
+ },
+ "youdo-0": {
+  "goal": "We find: the mass of 6 cakes. Each cake is 0.3 kg.",
+  "steps": [
+   "The whole is unknown: multiply. 0.3 × 6.",
+   "3 tenths × 6 = 18 tenths.",
+   "18 tenths is 1 one and 8 tenths.",
+   "So 0.3 × 6 = 1.8. The mass is 1.8 kg."
+  ],
+  "why": "3 × 6 = 18, and the answer is in tenths.",
+  "say": [
+   "3 tenths × 6 = 18 tenths.",
+   "0.3 × 6 = 1.8 kg."
+  ],
+  "answer": "1.8 kg."
+ },
+ "youdo-1": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "0.12 × 9: 12 × 9 = 108 hundredths = 1.08. True.",
+   "9.6 ÷ 4: 96 ÷ 4 = 24 tenths = 2.4. True.",
+   "0.7 × 8: 7 × 8 = 56 tenths = 5.6, not 0.56. False.",
+   "So 0.12 × 9: True. 9.6 ÷ 4: True. 0.7 × 8: False."
+  ],
+  "why": "Use the whole-number fact, then keep the place value.",
+  "say": [
+   "Line 1 true. Line 2 true.",
+   "56 tenths is 5.6.",
+   "Line 3 false."
+  ],
+  "answer": "True. True. False (0.7 × 8 = 5.6)."
+ },
+ "warm-2": {
+  "goal": "We find: 3,456 × 3.",
+  "steps": [
+   "Write 3,456 with 3 under the ones.",
+   "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
+   "Tens: 5 × 3 = 15. Add 1: 16. Write 6, exchange 1 hundred.",
+   "Hundreds: 4 × 3 = 12. Add 1: 13. Write 3, exchange 1 thousand.",
+   "Thousands: 3 × 3 = 9. Add 1: 10.",
+   "So 3,456 × 3 = 10,368."
+  ],
+  "why": "Each place is multiplied by 3, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "3,456 × 3 = 10,368."
+ },
+ "ido-0": {
+  "goal": "We find: the mass of 7 bananas.",
+  "steps": [
+   "Draw a bar: 7 equal parts. Each part is 0.18 kg.",
+   "The whole is missing, so multiply. Write 0.18 with 7 under it.",
+   "Hundredths: 8 × 7 = 56. Write 6, exchange 5 tenths.",
+   "Tenths: 1 × 7 + 5 = 12. Write 2, exchange 1 one.",
+   "Ones: 0 × 7 = 0. 0 + 1 = 1. Point under the point.",
+   "So 7 bananas have a mass of 1.26 kg."
+  ],
+  "why": "We know one part and the whole is missing, so we multiply.",
+  "say": [
+   "The whole is unknown.",
+   "So I multiply.",
+   "The mass is 1.26 kg."
+  ],
+  "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg."
+ },
+ "ido-1": {
+  "goal": "We find: how much Rashid got each time.",
+  "steps": [
+   "Draw a bar: QR 29.40 in 7 equal parts. One part is missing.",
+   "2 tens cannot be shared into 7 groups. Look at 29 ones.",
+   "Ones: 29 ÷ 7 = 4 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 4 = 14. 14 ÷ 7 = 2.",
+   "Hundredths: 0 ÷ 7 = 0. Put the point on top.",
+   "So Rashid got QR 4.20 each time."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is unknown.",
+   "So I divide.",
+   "Rashid got QR 4.20."
+  ],
+  "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time."
+ },
+ "exit-0": {
+  "goal": "We find: the length of one rod.",
+  "steps": [
+   "Draw a bar: 0.84 m in 7 equal parts.",
+   "The whole is shared into equal parts: divide 0.84 by 7.",
+   "Ones: 0 ÷ 7 = 0. Tenths: 8 ÷ 7 = 1 r 1.",
+   "Exchange 1 tenth: 10 + 4 = 14 hundredths. 14 ÷ 7 = 2.",
+   "So one rod is 0.12 m long."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is unknown.",
+   "So I divide.",
+   "One rod is 0.12 m."
+  ],
+  "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 5 × QR 1.09 = ?",
+  "steps": [
+   "Draw a bar model with 5 equal parts. Each part is QR 1.09.",
+   "Multiply the riyals: 5 × QR 1 = QR 5.",
+   "Multiply the dirhams: 5 × 9 dh = 45 dh.",
+   "So 5 bottles cost QR 5 and 45 dh. With a point, that is QR 5.45."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "5 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 5.45."
+  ],
+  "answer": "QR 5.45",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: how much Hamad saved each week.",
+  "steps": [
+   "Draw a bar: QR 16.65 in 5 equal parts. One part is missing.",
+   "1 ten cannot be shared into 5 groups. Look at 16 ones.",
+   "Ones: 16 ÷ 5 = 3 r 1. Exchange: 10 + 6 = 16 tenths.",
+   "Tenths: 16 ÷ 5 = 3 r 1. Exchange: 10 + 5 = 15 hundredths.",
+   "Hundredths: 15 ÷ 5 = 3. Put the point on top.",
+   "So Hamad saved QR 3.33 each week."
+  ],
+  "why": "We know the whole and one part is missing, so we divide.",
+  "say": [
+   "One part is unknown.",
+   "So I divide.",
+   "Hamad saved QR 3.33."
+  ],
+  "answer": "QR 16.65 ÷ 5 = QR 3.33. Hamad saved QR 3.33 each week."
+ },
+ "wedo-2": {
+  "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
+  "steps": [
+   "Draw a bar model. The whole is QR 20, the money paid.",
+   "Riyals: 5 × QR 3 = QR 15. Dirhams: 5 × 29 dh = 145 dh.",
+   "Exchange 100 dh for QR 1. The cost is QR 16.45.",
+   "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
+   "Jump from QR 17 to QR 20: QR 3.",
+   "So the jumps make QR 3 and 55 dh. Saad gets QR 3.55 change."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "5 comics cost QR 16.45.",
+   "Count up to QR 20.",
+   "The change is QR 3.55."
+  ],
+  "answer": "QR 16.45; QR 3.55"
+ }
+}

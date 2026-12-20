@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "A number with only 2 factors is prime.",
-   "ask": "What is Eva's number?",
+   "ask": "What is Eman's number?",
    "look_for": {
     "right": "23 (factors 1 and 23).",
     "mistake": "Choosing 21, which is 3 × 7."

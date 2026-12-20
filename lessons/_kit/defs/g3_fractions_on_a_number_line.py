@@ -81,7 +81,7 @@ L = dict(
              work=fr(f'I drew {BOX} marks.'), a="2 marks, one at each dot. Each interval is 1/3."),
         dict(stars=2, prompt="How many marks do you draw between 0 and 1?", svg="",
              work=fr(f'8 equal intervals: {BOX} marks') + fr(f'10 equal intervals: {BOX} marks'), a="7 marks and 9 marks"),
-        dict(stars=2, prompt="Eva says the dot is at 1/6 because there are 6 marks. Is Eva right?", svg=NL(5, dots=[1]),
+        dict(stars=2, prompt="Eman says the dot is at 1/6 because there are 6 marks. Is Eman right?", svg=NL(5, dots=[1]),
              work=choices(["Yes", "No"]) + xeq(["The dot is at", (None, None)], fs=30, write=True), a="No. There are 5 intervals, so the dot is at 1/5."),
         dict(stars=3, prompt="1. Split the line into 6 equal intervals. 2. Mark 5/6 as point A.", svg=NL(6, blank=True, guides=6), work="",
              a="5 marks at the dots. A on the 5th mark from 0."),
@@ -117,7 +117,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers and paper strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count intervals, name 1/n, hop to a/n. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 intervals: each is 1/7. Shows: counts intervals.</li><li>5 intervals need 4 marks. Shows: marks and intervals.</li></ul>
-<h4>Show call</h4><p>Tiny draws 6 marks between 0 and 1 and says the line shows sixths. “Is Tiny right?” (No. 6 marks make 7 intervals: sevenths.)</p>""",
+<h4>Show call</h4><p>Khawla draws 6 marks between 0 and 1 and says the line shows sixths. “Is Khawla right?” (No. 6 marks make 7 intervals: sevenths.)</p>""",
     "Sheet": sheet_guide("“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” “I drew ___ marks.” “___ hops of 1/___ is ___.”",
                          "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to hop."),
 }
@@ -221,10 +221,10 @@ finish(L, {
              tier2="Draw a line and try 8 intervals.", watch="Writing 8 and 10. Response: “Draw 8 marks. Count the spaces: 9!”", tools=TL(8) + TL(10),
              support=S(["Fold a strip into 8. Count the folds: 7.", "Fold a strip into 10. Count the folds: 9."], ["Draw a line with 8 intervals.", "Count the marks inside."],
                        "“Always 1 fewer mark than intervals.”", TL(8) + TL(10), "Try a small one first: 2 intervals need 1 mark.")),
-        dict(intro="Decide if Eva is right.", point="The line has 6 marks but 5 intervals, so the dot (1 hop from 0) is at 1/5.",
+        dict(intro="Decide if Eman is right.", point="The line has 6 marks but 5 intervals, so the dot (1 hop from 0) is at 1/5.",
              steps=["1. Count the intervals: 5.", "2. The dot is 1 hop from 0.", "3. Circle No.", "4. Write 1/5."],
-             tell="“Marks or intervals?”", ell="Frame: “Eva counted the ___.”",
-             tier2="Hop the intervals with a counter.", watch="Agreeing with Eva. Response: “Hop the spaces. 6 or 5?”", tools=TL(5, [1]),
+             tell="“Marks or intervals?”", ell="Frame: “Eman counted the ___.”",
+             tier2="Hop the intervals with a counter.", watch="Agreeing with Eman. Response: “Hop the spaces. 6 or 5?”", tools=TL(5, [1]),
              support=S(HOP(5), ["Color each interval.", "Count the colors: 5.", "The dot is 1 color from 0: 1/5."], "“Count the intervals, not the marks.”", TL(5, [1]),
                        "Ask: where is 4/5? (1 hop before 1)")),
         dict(intro="Split the line and mark 5/6.", point="6 equal intervals need 5 marks. 5/6 is 5 hops from 0, 1 hop before 1.",

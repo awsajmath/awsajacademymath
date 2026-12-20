@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Write the number at the arrow.", svg=hops(2, 3, 0.1, label_list=[2, 3], arrows=[(2.4, "")]), work=fr("{B}"), a="2.4"),
         dict(wide=True, prompt="Complete the number line.", svg=hops(1.5, 2.5, 0.1, boxes=[1.9, 2, 2.1]), a="1.9; 2; 2.1"),
-        dict(prompt="Tiny says: “After 1.9 comes 1.10.” Circle True or False. Explain.", work=TF + fr("After 1.9 comes {B}."),
+        dict(prompt="Nouf says: “After 1.9 comes 1.10.” Circle True or False. Explain.", work=TF + fr("After 1.9 comes {B}."),
              a="False. 10 tenths make 1 whole, so after 1.9 comes 2."),
         dict(prompt="A number line goes from 0 to 1 in 5 equal intervals. What is each interval worth? Circle it.",
              work=mc(["0.1", "0.2", "0.5", "5"]), a="b) 0.2"),
@@ -138,7 +138,7 @@ attach(L, {
           "Frame: “The arrow points to ___.”", "Finger jumps from 2.", "Writing 0.4. Response: “We started at 2.”", tools=[NL(2, 3)]),
         N("In this problem we cross a whole number.", "1.9, then 10 tenths make 2, then 2.1.", ["1.8, 1.9.", "Then 2.", "Then 2.1."],
           "Frame: “After 1.9 comes 2.”", "Decimal grid: 19 tenths, add 1.", "Writing 1.10. Response: “10 tenths make 1 whole.”", tools=[NL(1.5, 2.5)]),
-        N("In this problem we check Tiny's idea.", "1.9 + 0.1 = 2, because 10 tenths make a whole. 1.10 is not the next number.",
+        N("In this problem we check Nouf's idea.", "1.9 + 0.1 = 2, because 10 tenths make a whole. 1.10 is not the next number.",
           ["1.9 and 1 more tenth.", "10 tenths = 1 whole: 2.", "Circle False."], "Frame: “After 1.9 comes 2.”",
           "Count on the number line.", "Circling True. Response: “What do 10 tenths make?”"),
         N("In this problem we find the interval.", "10 tenths in 5 equal jumps: 2 tenths each, 0.2.", ["10 ÷ 5 = 2.", "2 tenths: 0.2.", "Circle b)."],

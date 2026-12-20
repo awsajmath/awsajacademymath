@@ -1,0 +1,268 @@
+{
+ "pre-0": {
+  "goal": "We find: how many fifths are shaded.",
+  "steps": [
+   "Count all the equal parts: 5. Each part is 1 fifth.",
+   "Count the shaded parts: 1 fifth, 2 fifths, 3 fifths.",
+   "The numerator is 3. The denominator is 5.",
+   "So 3 fifths (3/5) are shaded."
+  ],
+  "why": "3 of the 5 equal parts are shaded, so it is 3 fifths.",
+  "say": [
+   "I count the equal parts.",
+   "1 fifth, 2 fifths, 3 fifths.",
+   "3 fifths are shaded."
+  ],
+  "answer": "3 fifths (3/5) are shaded."
+ },
+ "exit-0": {
+  "goal": "We find: 7/9 + 8/9.",
+  "steps": [
+   "Draw 2 bars, each in 9 equal parts. Shade 7 ninths in orange.",
+   "Shade 8 ninths more in green, next to the orange parts.",
+   "The parts are all ninths. Add the numerators. The denominator stays 9.",
+   "9 ninths make 1 whole. Ring the full bar.",
+   "So 7 + 8 = 15: 7/9 + 8/9 = 15/9 = 1 6/9."
+  ],
+  "why": "The parts are all ninths. We count them, and the denominator stays 9. 9 ninths make 1 whole.",
+  "say": [
+   "Ninths stay ninths.",
+   "I add the numerators.",
+   "The denominator stays 9.",
+   "9 ninths make 1 whole."
+  ],
+  "answer": "15/9 = 1 6/9",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how much Ali and Sara eat in all.",
+  "steps": [
+   "Draw 2 bars, each in 5 equal parts. Shade 2 fifths in orange.",
+   "Shade 4 fifths more in green, next to the orange parts.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "5 fifths make 1 whole. Ring the full bar.",
+   "So 2 + 4 = 6: 2/5 + 4/5 = 6/5 = 1 1/5. They eat 1 1/5 bars in all."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5. 5 fifths make 1 whole.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "2/5 + 4/5 = 6/5 = 1 1/5"
+ },
+ "ido-1": {
+  "goal": "We find: 3/8 + 3/8 + 7/8.",
+  "steps": [
+   "Draw 2 bars, each in 8 equal parts. Shade 3 eighths in orange.",
+   "Shade 3 eighths more in green and 7 eighths more in purple, next to the orange parts.",
+   "The parts are all eighths. Add the numerators. The denominator stays 8.",
+   "8 eighths make 1 whole. Ring the full bar.",
+   "So 3 + 3 + 7 = 13: 3/8 + 3/8 + 7/8 = 13/8 = 1 5/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8. 8 eighths make 1 whole.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "3/8 + 3/8 + 7/8 = 13/8 = 1 5/8",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: 11/8 − 2/8.",
+  "steps": [
+   "Draw 2 bars, each in 8 equal parts. Shade 11 eighths in orange.",
+   "Cross out 2 eighths of the shaded parts, from the end.",
+   "The parts are all eighths. Subtract the numerators. The denominator stays 8.",
+   "8 eighths make 1 whole. Ring the full bar.",
+   "So 11 − 2 = 9: 11/8 − 2/8 = 9/8 = 1 1/8."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8. 8 eighths make 1 whole.",
+  "say": [
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "11/8 − 2/8 = 9/8 = 1 1/8",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 4/7 + 5/7.",
+  "steps": [
+   "Draw 2 bars, each in 7 equal parts. Shade 4 sevenths in orange.",
+   "Shade 5 sevenths more in green, next to the orange parts.",
+   "The parts are all sevenths. Add the numerators. The denominator stays 7.",
+   "7 sevenths make 1 whole. Ring the full bar.",
+   "So 4 + 5 = 9: 4/7 + 5/7 = 9/7 = 1 2/7."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7. 7 sevenths make 1 whole.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7.",
+   "7 sevenths make 1 whole."
+  ],
+  "answer": "4/7 + 5/7 = 9/7 = 1 2/7",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 7/4 − 1/4.",
+  "steps": [
+   "Draw 2 bars, each in 4 equal parts. Shade 7 fourths in orange.",
+   "Cross out 1 fourth of the shaded parts, from the end.",
+   "The parts are all fourths. Subtract the numerators. The denominator stays 4.",
+   "4 fourths make 1 whole. Ring the full bar.",
+   "So 7 − 1 = 6: 7/4 − 1/4 = 6/4 = 1 2/4."
+  ],
+  "why": "The parts are all fourths. We take some away, and the denominator stays 4. 4 fourths make 1 whole.",
+  "say": [
+   "Fourths stay fourths.",
+   "I subtract the numerators.",
+   "The denominator stays 4.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "7/4 − 1/4 = 6/4 = 1 2/4",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: 3/5 + 4/5.",
+  "steps": [
+   "Draw 2 bars, each in 5 equal parts. Shade 3 fifths in orange.",
+   "Shade 4 fifths more in green, next to the orange parts.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "5 fifths make 1 whole. Ring the full bar.",
+   "So 3 + 4 = 7: 3/5 + 4/5 = 7/5 = 1 2/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5. 5 fifths make 1 whole.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "3/5 + 4/5 = 7/5 = 1 2/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 9/5 − 3/5.",
+  "steps": [
+   "Draw 2 bars, each in 5 equal parts. Shade 9 fifths in orange.",
+   "Cross out 3 fifths of the shaded parts, from the end.",
+   "The parts are all fifths. Subtract the numerators. The denominator stays 5.",
+   "5 fifths make 1 whole. Ring the full bar.",
+   "So 9 − 3 = 6: 9/5 − 3/5 = 6/5 = 1 1/5."
+  ],
+  "why": "The parts are all fifths. We take some away, and the denominator stays 5. 5 fifths make 1 whole.",
+  "say": [
+   "Fifths stay fifths.",
+   "I subtract the numerators.",
+   "The denominator stays 5.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "9/5 − 3/5 = 6/5 = 1 1/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: 3 − 5/7.",
+  "steps": [
+   "Draw 3 bars for 3 wholes. Split each bar into 7 equal parts.",
+   "Each whole is 7/7. Cross out 5/7, from the end.",
+   "Count the full bars that are not crossed out.",
+   "Count the other parts that are not crossed out.",
+   "So 2 full bars and 2 sevenths are left: 3 − 5/7 = 2 2/7."
+  ],
+  "why": "1 whole is 7 sevenths. We can take sevenths away from it.",
+  "say": [
+   "1 whole is 7 sevenths.",
+   "Cross out 5 sevenths.",
+   "Count what is left."
+  ],
+  "answer": "2 2/7",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 − 3/5.",
+  "steps": [
+   "Draw a bar for 1 whole. Split it into 5 equal parts.",
+   "1 whole is 5/5. Shade all the parts.",
+   "Cross out 3/5, from the end.",
+   "So 5 − 3 = 2: 1 − 3/5 = 5/5 − 3/5 = 2/5."
+  ],
+  "why": "1 whole is 5 fifths. We can take fifths away from it.",
+  "say": [
+   "1 whole is 5 fifths.",
+   "Cross out 3 fifths.",
+   "Count what is left."
+  ],
+  "answer": "1 − 3/5 = 2/5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 23 × 4 = .",
+  "steps": [
+   "Write 23 with 4 under the ones.",
+   "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
+   "Tens: 2 × 4 = 8. 8 + 1 = 9.",
+   "So 23 × 4 = 92."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "23 × 4 = 92."
+  ],
+  "answer": "23 × 4 = 92."
+ },
+ "warm-1": {
+  "goal": "We decide: <, > or = to compare 7/4 and 9/4.",
+  "steps": [
+   "Draw 2 bars the same length, 3 wholes long, each whole in 4 parts.",
+   "Shade 7 parts and 9 parts.",
+   "The parts are the same size (fourths).",
+   "Compare the shaded parts: 7 is less than 9.",
+   "So 7/4 < 9/4."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same-size parts.",
+   "More parts is greater.",
+   "7/4 is less than 9/4."
+  ],
+  "answer": "7/4 < 9/4 (7/4 is less than 9/4)."
+ },
+ "pre-1": {
+  "goal": "We find: 6/5 as a mixed number.",
+  "steps": [
+   "6 fifths: 5 fifths make 1 whole.",
+   "6 − 5 = 1. 1 fifth is left.",
+   "So 6/5 = 1 1/5."
+  ],
+  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "1 whole, 1 left.",
+   "6/5 = 1 1/5."
+  ],
+  "answer": "6/5 = 1 1/5."
+ },
+ "warm-3": {
+  "goal": "We find: 2 × QR 3, then the change from QR 10.",
+  "steps": [
+   "Find the total cost: 2 × QR 3 = QR 6.",
+   "Count up from QR 6 to QR 10: 7, 8, 9, 10.",
+   "So the jump is QR 4. The change is QR 4."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "2 waters cost QR 6.",
+   "Count up to QR 10.",
+   "The change is QR 4."
+  ],
+  "answer": "QR 4"
+ }
+}

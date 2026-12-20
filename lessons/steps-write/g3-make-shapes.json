@@ -1,0 +1,205 @@
+{
+ "pre-1": {
+  "goal": "We find: 3 rows of 4 = ?",
+  "steps": [
+   "3 rows of 4 squares.",
+   "Count in 4s, one row at a time: 4, 8.",
+   "So the last row ends on 12. 3 rows of 4 is 12."
+  ],
+  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s.",
+   "3 rows of 4 is 12."
+  ],
+  "answer": "3 rows of 4 is 12."
+ },
+ "ido-1": {
+  "goal": "We find: each area. Are they the same?",
+  "steps": [
+   "Shape A: count each row: 4 + 2 = 6 square units.",
+   "Shape B: 2 rows of 3. Count in 3s: 3, 6. B is 6 square units.",
+   "So 6 and 6: they are the same. Each area is 6 square units."
+  ],
+  "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
+  "say": [
+   "Count each shape.",
+   "The areas are the same.",
+   "Each is 6 square units."
+  ],
+  "answer": "Each area is 6 square units. The areas are the same."
+ },
+ "wedo-0": {
+  "goal": "We find: how many more squares to shade to make 11.",
+  "steps": [
+   "Count the shaded squares: 5 + 1 = 6.",
+   "The area must be 11. Take the shaded squares away from 11.",
+   "So 11 − 6 = 5. Shade 5 more squares, side to side."
+  ],
+  "why": "6 squares are shaded. 6 + 5 = 11, so the area is 11 square units.",
+  "say": [
+   "6 are shaded.",
+   "I need 11.",
+   "I shade 5 more."
+  ],
+  "answer": "Shade 5 more squares (6 + 5 = 11)."
+ },
+ "wedo-2": {
+  "goal": "We find: the shapes with an area of 10 square units.",
+  "steps": [
+   "a: 2 rows of 5. Count in 5s: 5, 10 square units. Yes.",
+   "b: 4 rows of 2. Count in 2s: 2, 4, 6, 8 square units. No.",
+   "c: count each row: 4 + 2 + 4 = 10 square units. Yes.",
+   "d: 3 rows of 3. Count in 3s: 3, 6, 9 square units. No.",
+   "So circle a and c."
+  ],
+  "why": "We count the squares in each shape and check if it is 10.",
+  "say": [
+   "Count each shape.",
+   "Is it 10?",
+   "I circle a and c."
+  ],
+  "answer": "a and c have an area of 10 square units."
+ },
+ "youdo-3": {
+  "goal": "We find: the shape that is not 8 square units.",
+  "steps": [
+   "a: 2 rows of 4. Count in 4s: 4, 8 square units. Yes.",
+   "b: count the squares: 8 square units. Yes.",
+   "c: count each row: 3 + 3 + 1 = 7 square units. No.",
+   "d: count each row: 2 + 4 + 2 = 8 square units. Yes.",
+   "So circle c. It is not 8 square units."
+  ],
+  "why": "We count the squares in each shape and check if it is 8.",
+  "say": [
+   "Count each shape.",
+   "Is it 8?",
+   "I circle c."
+  ],
+  "answer": "c is not 8 square units."
+ },
+ "exit-0": {
+  "goal": "We find: how many more squares to shade to make 8.",
+  "steps": [
+   "Count the shaded squares: 3.",
+   "The area must be 8. Take the shaded squares away from 8.",
+   "So 8 − 3 = 5. Shade 5 more squares, side to side."
+  ],
+  "why": "3 squares are shaded. 3 + 5 = 8, so the area is 8 square units.",
+  "say": [
+   "3 are shaded.",
+   "I need 8.",
+   "I shade 5 more."
+  ],
+  "answer": "Shade 5 more squares (3 + 5 = 8).",
+  "note": "The answer key is empty. The answer (shade 5 more) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: how many more squares to shade to make 9.",
+  "steps": [
+   "Count the shaded squares: 2 + 2 = 4.",
+   "The area must be 9. Take the shaded squares away from 9.",
+   "So 9 − 4 = 5. Shade 5 more squares, side to side."
+  ],
+  "why": "4 squares are shaded. 4 + 5 = 9, so the area is 9 square units.",
+  "say": [
+   "4 are shaded.",
+   "I need 9.",
+   "I shade 5 more."
+  ],
+  "answer": "Shade 5 more squares (4 + 5 = 9)."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the shape.",
+  "steps": [
+   "Count the squares in each row: 3, 4, 1.",
+   "Add the rows: 3 + 4 = 7.",
+   "So 7 + 1 = 8. The area is 8 square units."
+  ],
+  "why": "Area is how many squares cover the shape. We count each row, then add the rows.",
+  "say": [
+   "Count each row.",
+   "Add the rows.",
+   "The area is 8 square units."
+  ],
+  "answer": "The area is 8 square units."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Count in 3s, 9 times: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "That is 9 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Count in 3s, 9 times.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
+ },
+ "warm-2": {
+  "goal": "We find: 40 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 40: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "Count the jumps: 8.",
+   "So 40 ÷ 5 = 8."
+  ],
+  "why": "8 × 5 = 40.",
+  "say": [
+   "How many 5s in 40?",
+   "40 ÷ 5 = 8."
+  ],
+  "answer": "40 ÷ 5 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × 6 = ?",
+  "steps": [
+   "Count in 6s, 2 times: 6, 12.",
+   "That is 2 jumps.",
+   "So 2 × 6 = 12."
+  ],
+  "why": "2 jumps of 6 land on 12.",
+  "say": [
+   "Count in 6s, 2 times.",
+   "6, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "2 × 6 = 12."
+ },
+ "warm-3": {
+  "goal": "We find: 406 − 158 = .",
+  "steps": [
+   "Write 406 over 158, ones under ones.",
+   "Ones: 6 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 16 ones. 16 − 8 = 8.",
+   "Tens: 9 − 5 = 4. Hundreds: 3 − 1 = 2.",
+   "So 406 − 158 = 248."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "406 − 158 = 248."
+  ],
+  "answer": "406 − 158 = 248."
+ },
+ "warm-1": {
+  "goal": "We find: 34 × 2 = .",
+  "steps": [
+   "Partition 34: 30 + 4.",
+   "30 × 2 = 60. 4 × 2 = 8.",
+   "60 + 8 = 68.",
+   "So 34 × 2 = 68."
+  ],
+  "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 34.",
+  "say": [
+   "Partition 34: 30 + 4.",
+   "Multiply each part by 2.",
+   "Add the parts: 68."
+  ],
+  "answer": "34 × 2 = 68."
+ }
+}

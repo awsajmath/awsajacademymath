@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Check Tiny's steps in order.",
+   "say": "Check Ebtisam's steps in order.",
    "ask": "What do we undo first in 2x + 6 = 20?",
    "look_for": {
     "right": "False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20.",
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Brett is y + 3.",
+   "say": "Badr is y + 3.",
    "ask": "What is y + y + 3?",
    "look_for": {
-    "right": "y + y + 3 = 25, so 2y = 22: Alex 11, Brett 14",
-    "mistake": "Writing 11 and 11: forgets Brett is 3 older."
+    "right": "y + y + 3 = 25, so 2y = 22: Ahmed 11, Badr 14",
+    "mistake": "Writing 11 and 11: forgets Badr is 3 older."
    }
   },
   {

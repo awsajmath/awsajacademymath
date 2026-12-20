@@ -60,7 +60,7 @@ L = dict(
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("3 × 8 = 24", "7 × 4 = 24", "10 × 8 = 80"), a="True, False (28), True"),
         dict(stars=3, prompt="Stickers come in packs of 8. Sara buys 6 packs. She uses 20 stickers. How many stickers are left?",
              work=frs("6 × 8 = {B}", "{B} − 20 = {B} stickers"), a="48; 48 − 20 = 28 stickers", multistep=True),
-        dict(stars=3, prompt="Tiny says: “8 × 6 = 46.” Explain why Tiny is wrong. Use 4 × 6.", work=fr(SP.join(["4 × 6 = {B}", "8 × 6 = {B}"])),
+        dict(stars=3, prompt="Nasser says: “8 × 6 = 46.” Explain why Nasser is wrong. Use 4 × 6.", work=fr(SP.join(["4 × 6 = {B}", "8 × 6 = {B}"])),
              a="24; double 24 is 48, so 8 × 6 = 48, not 46.", multistep=True),
     ],
     exit=[
@@ -149,9 +149,9 @@ attach(L, {
         N("In this problem we use stickers.", "6 × 8 = 48 stickers; 48 − 20 = 28 left.", ["6 × 8 = 48.", "48 − 20 = 28.", "Write 28 stickers."],
           "Pre-teach “packs”, “left”. Frame: “___ stickers are left.”", "A bar model: 6 parts of 8.", "Stopping at 48. Response: “She used some.”",
           tell="“2 steps: multiply, then subtract.”", reveals="Uses × 8 in a 2-step story. Skip if overloaded.", tools=[EQG_T(6, 8)]),
-        N("In this problem we explain Tiny's mistake.", "4 × 6 = 24; double 24 is 48, so 8 × 6 = 48. 46 is not double 24.",
+        N("In this problem we explain Nasser's mistake.", "4 × 6 = 24; double 24 is 48, so 8 × 6 = 48. 46 is not double 24.",
           ["4 × 6 = 24.", "Double 24 = 48.", "Write why."], "Frame: “8 × 6 is double ___, so it is ___.”", "Arrays.",
-          "Agreeing with Tiny. Response: “Is 46 double 24?”", tell="“Use doubling to check.”", reveals="Checks with doubling. Skip if overloaded.", tools=[MC_T(8)]),
+          "Agreeing with Nasser. Response: “Is 46 double 24?”", tell="“Use doubling to check.”", reveals="Checks with doubling. Skip if overloaded.", tools=[MC_T(8)]),
     ],
     "exit": [
         N("In this problem we double 6 × 2 = 12.", "24, then 48.", ["Double, double."], "Read the question aloud.", "Read aloud; no prompting.",

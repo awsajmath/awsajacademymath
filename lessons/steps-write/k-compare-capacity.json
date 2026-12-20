@@ -1,0 +1,328 @@
+{
+ "warm-1": {
+  "goal": "We find: 5 + 2 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7.",
+   "So 5 + 2 = 7."
+  ],
+  "why": "5 and 2 more make 7.",
+  "say": [
+   "5 and 2 more.",
+   "I count them all.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 8 dots."
+  ],
+  "answer": "There are 8 dots."
+ },
+ "warm-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "ido-0": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A: 5.",
+   "Count the cups that fill B: 3.",
+   "5 is more than 3.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means it holds more.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A: 2.",
+   "Count the cups that fill B: 4.",
+   "4 is more than 2.",
+   "So circle B. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "I count cups, not height.",
+   "B has the greater capacity."
+  ],
+  "answer": "B has the greater capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A: 3.",
+   "Count the cups that fill B: 6.",
+   "6 is more than 3.",
+   "So circle B. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means it holds more.",
+   "B has the greater capacity."
+  ],
+  "answer": "B has the greater capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the cups in A and B.",
+  "steps": [
+   "Count the cups that fill A: 4.",
+   "Count the cups that fill B: 6.",
+   "4 is less than 6.",
+   "So write <: 4 < 6."
+  ],
+  "why": "The open side of the sign faces the greater number.",
+  "say": [
+   "The open side faces the greater number.",
+   "4 < 6."
+  ],
+  "answer": "4 < 6."
+ },
+ "wedo-2": {
+  "goal": "We decide: which has the smaller capacity?",
+  "steps": [
+   "Count the cups that fill A: 2.",
+   "Count the cups that fill B: 5.",
+   "2 is fewer than 5.",
+   "So circle A. It has the smaller capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "Fewer cups means it holds less.",
+   "A has the smaller capacity."
+  ],
+  "answer": "A has the smaller capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A: 2.",
+   "Count the cups that fill B: 5.",
+   "5 is more than 2.",
+   "So circle B. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means it holds more.",
+   "B has the greater capacity."
+  ],
+  "answer": "B has the greater capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A: 6.",
+   "Count the cups that fill B: 3.",
+   "6 is more than 3.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means it holds more.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We decide: which has the smaller capacity?",
+  "steps": [
+   "Count the cups that fill A: 4.",
+   "Count the cups that fill B: 2.",
+   "2 is fewer than 4.",
+   "So circle B. It has the smaller capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "I count cups, not width.",
+   "B has the smaller capacity."
+  ],
+  "answer": "B has the smaller capacity.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for the cups in A and B.",
+  "steps": [
+   "Count the cups that fill A: 5.",
+   "Count the cups that fill B: 5.",
+   "5 and 5 are the same.",
+   "So write =: 5 = 5."
+  ],
+  "why": "The open side of the sign faces the greater number.",
+  "say": [
+   "Equal means the same amount.",
+   "5 = 5."
+  ],
+  "answer": "5 = 5."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for the cups in A and B.",
+  "steps": [
+   "Count the cups that fill A: 3.",
+   "Count the cups that fill B: 6.",
+   "3 is less than 6.",
+   "So write <: 3 < 6."
+  ],
+  "why": "The open side of the sign faces the greater number.",
+  "say": [
+   "The open side faces the greater number.",
+   "3 < 6."
+  ],
+  "answer": "3 < 6."
+ },
+ "exit-0": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A: 5.",
+   "Count the cups that fill B: 2.",
+   "5 is more than 2.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means it holds more.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity.",
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which has the greatest capacity?",
+  "steps": [
+   "Count the cups that fill A, B and C.",
+   "B takes 7 cups.",
+   "7 is the most cups.",
+   "So circle B. It has the greatest capacity."
+  ],
+  "why": "The most cups holds the most.",
+  "say": [
+   "The most cups holds the most.",
+   "B has the greatest capacity."
+  ],
+  "answer": "B has the greatest capacity.",
+  "note": "The cup counts for A and C are only in the picture; the guide gives B: 7 cups."
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 7 cups and 2 cups.",
+  "steps": [
+   "Both are counted in cups.",
+   "7 is more than 2.",
+   "So write >: 7 cups > 2 cups."
+  ],
+  "why": "The open side of the sign faces the greater number.",
+  "say": [
+   "The open side faces the greater number.",
+   "7 cups > 2 cups."
+  ],
+  "answer": "7 cups > 2 cups."
+ },
+ "wedo-3": {
+  "goal": "We decide: can we compare A and B?",
+  "steps": [
+   "A holds 6 marbles. B holds 4 cubes.",
+   "A marble and a cube are not the same size.",
+   "To compare, we need the same unit.",
+   "So circle No. They did not use the same unit."
+  ],
+  "why": "Marbles and cubes are not the same unit, so we cannot compare.",
+  "say": [
+   "To compare, I use the same unit.",
+   "Not the same unit: No."
+  ],
+  "answer": "No. They did not use the same unit."
+ },
+ "youdo-6": {
+  "goal": "We find: how many cups to draw for B.",
+  "steps": [
+   "Count the cups that fill A: 4.",
+   "B holds the same as A.",
+   "The same capacity means the same number of cups.",
+   "So draw 4 cups under B."
+  ],
+  "why": "The same capacity means the same number of cups.",
+  "say": [
+   "The same capacity means the same cups.",
+   "Draw 4 cups under B."
+  ],
+  "answer": "Draw 4 cups under B.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We decide: does the tall one always hold more?",
+  "steps": [
+   "Count the cups that fill A, the tall one: 3.",
+   "Count the cups that fill B: 5.",
+   "5 is more than 3. B holds more.",
+   "So circle False. B is shorter but holds 5 cups."
+  ],
+  "why": "A is tall but holds 3 cups. B holds 5. Tall does not always hold more.",
+  "say": [
+   "Tall does not always hold more.",
+   "B holds 5 cups."
+  ],
+  "answer": "False. B is shorter but holds 5 cups.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-3": {
+  "goal": "We find: 1 full ten frame and 6 = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 6 ones from 10.",
+   "So 10 and 6 more is 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 6 more is 16."
+  ],
+  "answer": "10 and 6 more is 16."
+ },
+ "pre-2": {
+  "goal": "We find: the greater number, 5 or 3.",
+  "steps": [
+   "Line up 5 dots and 3 dots, one under the other.",
+   "Match each dot with a partner.",
+   "2 of the 5 dots have no partner.",
+   "So 5 is greater."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "2 dots have no partner.",
+   "5 is greater."
+  ],
+  "answer": "5 is greater."
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "warm-0": {
+  "goal": "We find: the next number in 5, 10, 15, ?",
+  "steps": [
+   "Each number is 5 more.",
+   "15 and 5 more: 16, 17, 18, 19, 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "Counting in 5s adds 5 each time. 15 + 5 = 20.",
+  "say": [
+   "I count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 47 or 74.",
+  "steps": [
+   "Look at the tens first.",
+   "47 has 4 tens. 74 has 7 tens.",
+   "7 tens is more than 4 tens.",
+   "So 74 is greater. Circle 74."
+  ],
+  "why": "74 has 7 tens. 47 has only 4 tens.",
+  "say": [
+   "Compare the tens first.",
+   "7 tens is more than 4 tens.",
+   "74 is greater than 47."
+  ],
+  "answer": "74 is the greater number."
+ },
+ "warm-2": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "A side is a straight edge.",
+   "Put a finger on one side.",
+   "Go round and count: 1, 2, 3.",
+   "So a triangle has 3 sides."
+  ],
+  "why": "Going round the triangle once, we pass 3 straight edges.",
+  "say": [
+   "A side is a straight edge.",
+   "A triangle has 3 sides."
+  ],
+  "answer": "A triangle has 3 sides."
+ },
+ "warm-3": {
+  "goal": "We find: 2 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens: 10, 20.",
+   "Count on the ones: 21, 22, 23, 24, 25.",
+   "So 2 tens and 5 ones is 25."
+  ],
+  "why": "The 2 shows the tens. The 5 shows the ones.",
+  "say": [
+   "A rod is 1 ten.",
+   "Count tens, then ones.",
+   "2 tens and 5 ones is 25."
+  ],
+  "answer": "2 tens and 5 ones is 25."
+ },
+ "pre-0": {
+  "goal": "We find: the other part when the whole is 10 and one part is 6.",
+  "steps": [
+   "Show 6 on a ten frame.",
+   "Count the empty boxes: 4.",
+   "So the other part is 4."
+  ],
+  "why": "6 and 4 make 10.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "The other part is 4."
+  ],
+  "answer": "The other part is 4."
+ },
+ "pre-1": {
+  "goal": "We find: the whole when the parts are 8 and 2.",
+  "steps": [
+   "The parts are 8 and 2.",
+   "Add the parts. Start at 8, count on 2: 9, 10.",
+   "So the whole is 10."
+  ],
+  "why": "8 + 2 = 10. The parts make the whole.",
+  "say": [
+   "The parts make the whole.",
+   "8 + 2 = 10.",
+   "The whole is 10."
+  ],
+  "answer": "The whole is 10."
+ },
+ "pre-2": {
+  "goal": "We find: 10 − 7 = ?",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "Count on from 7 to 10: 8, 9, 10. That is 3.",
+   "So 10 − 7 = 3."
+  ],
+  "why": "7 and 3 make 10, so 10 take away 7 is 3.",
+  "say": [
+   "Whole take away part.",
+   "That is the other part.",
+   "10 − 7 = 3."
+  ],
+  "answer": "10 − 7 is 3."
+ },
+ "ido-0": {
+  "goal": "We find: the fact family, 8 + 6, 6 + 8, 14 − 6, 14 − 8.",
+  "steps": [
+   "Count 8 red and 6 yellow. These are the parts.",
+   "Count them all: the whole is 14.",
+   "Either order: 8 + 6 = 14, 6 + 8 = 14.",
+   "Start with the whole: 14 − 6 = 8, 14 − 8 = 6.",
+   "So 8 + 6 = 14, 6 + 8 = 14, 14 − 6 = 8, 14 − 8 = 6."
+  ],
+  "why": "The parts 8 and 6 make the whole 14. Take one part away to get the other.",
+  "say": [
+   "Add in either order.",
+   "Subtract starts with the whole.",
+   "8 + 6 = 14.",
+   "14 − 6 = 8."
+  ],
+  "answer": "The answers are 14, 14, 8 and 6."
+ },
+ "ido-1": {
+  "goal": "We decide: which of Reem's facts are wrong.",
+  "steps": [
+   "The whole is 9. The parts are 3 and 6.",
+   "3 + 6 = 9: the parts make the whole. Right.",
+   "3 + 9 = 6: 3 + 9 is 12. Wrong.",
+   "9 − 3 = 6: starts with the whole. Right.",
+   "6 − 3 = 9: 6 − 3 is 3. Wrong.",
+   "So cross out 3 + 9 = 6 and 6 − 3 = 9."
+  ],
+  "why": "Parts add to the whole, and subtracting starts at the whole, 9.",
+  "say": [
+   "The whole is 9.",
+   "Subtract starts with the whole.",
+   "Cross out 3 + 9 = 6.",
+   "Cross out 6 − 3 = 9."
+  ],
+  "answer": "Cross out 3 + 9 = 6 and 6 − 3 = 9."
+ },
+ "wedo-0": {
+  "goal": "We find: 13 + 7 = ? and 20 − 7 = ?",
+  "steps": [
+   "Count 13 red and 7 yellow.",
+   "Both ten frames are full. The whole is 20.",
+   "Take away the 7 yellow. 13 are left.",
+   "So 13 + 7 = 20 and 20 − 7 = 13."
+  ],
+  "why": "2 full ten frames show 20. 13 and 7 fill them.",
+  "say": [
+   "2 full ten frames show 20.",
+   "13 + 7 = 20.",
+   "20 − 7 = 13."
+  ],
+  "answer": "The answers are 20 and 13."
+ },
+ "wedo-1": {
+  "goal": "We find: 14 + ? = 20, using 4 + 6 = 10.",
+  "steps": [
+   "4 + 6 = 10.",
+   "14 is 10 more than 4.",
+   "Then the whole is 10 more than 10: 20.",
+   "So 14 + 6 = 20."
+  ],
+  "why": "4 and 6 make 10, so 14 and 6 make 20.",
+  "say": [
+   "4 and 6 make 10.",
+   "So 14 and 6 make 20.",
+   "14 + 6 = 20."
+  ],
+  "answer": "The missing number is 6."
+ },
+ "wedo-2": {
+  "goal": "We find: the fact family for 12, 7 and 5.",
+  "steps": [
+   "The whole is 12. The parts are 7 and 5.",
+   "Either order: 7 + 5 = 12, 5 + 7 = 12.",
+   "From the whole: 12 − 7 = 5, 12 − 5 = 7.",
+   "So 7 + 5 = 12, 5 + 7 = 12, 12 − 7 = 5, 12 − 5 = 7."
+  ],
+  "why": "7 and 5 make 12. Take one part away to get the other.",
+  "say": [
+   "3 numbers make 4 facts.",
+   "The whole is 12.",
+   "7 + 5 = 12.",
+   "12 − 7 = 5."
+  ],
+  "answer": "The missing numbers are 5, 7, 5 and 7."
+ },
+ "wedo-3": {
+  "goal": "We find: how many children.",
+  "steps": [
+   "There are 6 girls and 9 boys. These are the parts.",
+   "The whole is missing. We add the parts.",
+   "Start at 9. Count on 6: 10, 11, 12, 13, 14, 15.",
+   "Start with the whole. Take away 9: 6 are left.",
+   "So there are 15 children. 6 + 9 = 15 and 15 − 9 = 6."
+  ],
+  "why": "6 + 9 = 15. Check: 15 − 9 = 6 girls.",
+  "say": [
+   "The parts make the whole.",
+   "6 + 9 = 15.",
+   "15 − 9 = 6."
+  ],
+  "answer": "There are 15 children."
+ },
+ "youdo-0": {
+  "goal": "We find: 16 + 4 = ? and 4 + 16 = ?",
+  "steps": [
+   "Count 16 red and 4 yellow.",
+   "Both ten frames are full. That is 20.",
+   "Switch the parts. The whole stays 20.",
+   "So 16 + 4 = 20 and 4 + 16 = 20."
+  ],
+  "why": "16 and 4 fill 2 ten frames. The order does not change the whole.",
+  "say": [
+   "The parts change places.",
+   "The whole stays the same.",
+   "16 + 4 = 20."
+  ],
+  "answer": "Both answers are 20."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 + 6 = ? and 11 − 6 = ?",
+  "steps": [
+   "The whole is 11. The parts are 5 and 6.",
+   "Add the parts: 5 + 6 = 11.",
+   "Start with the whole. Take away 6: 5 is left.",
+   "So 5 + 6 = 11 and 11 − 6 = 5."
+  ],
+  "why": "5 and 6 make 11, so 11 take away 6 is 5.",
+  "say": [
+   "The whole is 11.",
+   "The parts are 5 and 6.",
+   "5 + 6 = 11.",
+   "11 − 6 = 5."
+  ],
+  "answer": "The answers are 11 and 5."
+ },
+ "youdo-2": {
+  "goal": "We find: the fact family for 2, 15 and 17.",
+  "steps": [
+   "The biggest number is the whole: 17.",
+   "The parts are 2 and 15. 2 + 15 = 17.",
+   "17 take away 15 is 2. 17 take away 2 is 15.",
+   "So 2 + 15 = 17, 17 − 15 = 2, 17 − 2 = 15."
+  ],
+  "why": "2 and 15 make 17. Take one part away to get the other.",
+  "say": [
+   "Find the whole first.",
+   "The whole is 17.",
+   "2 + 15 = 17.",
+   "17 − 2 = 15."
+  ],
+  "answer": "The answers are 17, 2 and 15."
+ },
+ "youdo-3": {
+  "goal": "We decide: is Faisal right that 2 − 17 = 15 is in the fact family?",
+  "steps": [
+   "The whole is 17. The parts are 2 and 15.",
+   "Subtract starts with the whole.",
+   "2 − 17 starts with a part. That does not work.",
+   "The right fact is 17 − 2 = 15.",
+   "So Faisal is not right. Circle No."
+  ],
+  "why": "We cannot take 17 from 2. The whole comes first: 17 − 2 = 15.",
+  "say": [
+   "Subtract starts with the whole.",
+   "17 − 2 = 15.",
+   "I circle No."
+  ],
+  "answer": "No. The fact is 17 − 2 = 15."
+ },
+ "youdo-4": {
+  "goal": "We decide: which facts are wrong.",
+  "steps": [
+   "The whole is 10. The parts are 3 and 7.",
+   "3 + 7 = 10: the parts make the whole. Right.",
+   "10 = 7 + 3: = means the same as. Right.",
+   "7 − 3 = 10: does not start with 10. Wrong.",
+   "3 − 10 = 7: does not start with 10. Wrong.",
+   "So cross out 7 − 3 = 10 and 3 − 10 = 7."
+  ],
+  "why": "Subtract facts must start with the whole, 10. = means the same as.",
+  "say": [
+   "Equal means the same amount.",
+   "Subtract starts with 10."
+  ],
+  "answer": "Cross out 7 − 3 = 10 and 3 − 10 = 7."
+ },
+ "youdo-5": {
+  "goal": "We find: 13 + 7 = ? and 20 − 7 = ?, using 3 + 7 = 10.",
+  "steps": [
+   "3 + 7 = 10.",
+   "13 is 10 more than 3. So the whole is 10 more: 20.",
+   "13 + 7 = 20.",
+   "Start with the whole. 20 take away 7 is 13.",
+   "So 13 + 7 = 20 and 20 − 7 = 13."
+  ],
+  "why": "3 and 7 make 10, so 13 and 7 make 20.",
+  "say": [
+   "3 and 7 make 10.",
+   "So 13 and 7 make 20.",
+   "20 − 7 = 13."
+  ],
+  "answer": "The answers are 20 and 13."
+ },
+ "youdo-6": {
+  "goal": "We find: an add fact from 3 of the cards.",
+  "steps": [
+   "Pick 2 cards: 5 and 2.",
+   "Add them: 5 + 2 = 7.",
+   "Is 7 a card? Yes. It works.",
+   "So 5 + 2 = 7 is an add fact."
+  ],
+  "why": "5 and 2 are parts, and their whole, 7, is a card too.",
+  "say": [
+   "2 parts make the whole.",
+   "5 + 2 = 7.",
+   "Or 7 + 6 = 13."
+  ],
+  "answer": "5 + 2 = 7 is an add fact."
+ },
+ "youdo-7": {
+  "goal": "We find: the fact family for the bar model.",
+  "steps": [
+   "The whole is 18. The parts are 11 and 7.",
+   "Either order: 11 + 7 = 18, 7 + 11 = 18.",
+   "Subtract from 18: 18 − 11 = 7, 18 − 7 = 11.",
+   "So 11 + 7 = 18, 7 + 11 = 18, 18 − 11 = 7, 18 − 7 = 11."
+  ],
+  "why": "The bar shows 11 and 7 make 18. Take one part away to get the other.",
+  "say": [
+   "The whole is 18.",
+   "The parts are 11 and 7.",
+   "11 + 7 = 18.",
+   "18 − 11 = 7."
+  ],
+  "answer": "The missing numbers are 7, 11, 7 and 11."
+ },
+ "exit-0": {
+  "goal": "We find: the fact family for 9, 8 and 17.",
+  "steps": [
+   "The whole is 17. The parts are 9 and 8.",
+   "Either order: 9 + 8 = 17, 8 + 9 = 17.",
+   "Subtract from 17: 17 − 9 = 8, 17 − 8 = 9.",
+   "So 9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9."
+  ],
+  "why": "9 and 8 make 17. Take one part away to get the other.",
+  "say": [
+   "3 numbers make 4 facts.",
+   "The whole is 17.",
+   "9 + 8 = 17.",
+   "17 − 9 = 8."
+  ],
+  "answer": "The facts are 9 + 8 = 17, 8 + 9 = 17, 17 − 9 = 8, 17 − 8 = 9."
+ },
+ "exit-1": {
+  "goal": "We find: 13 + ? = 15 and 15 − ? = 13",
+  "steps": [
+   "The whole is 15. One part is 13.",
+   "Count on from 13 to 15: 14, 15. That is 2.",
+   "13 + 2 = 15, so 15 − 2 = 13.",
+   "So both missing numbers are 2."
+  ],
+  "why": "13 and 2 make 15.",
+  "say": [
+   "The whole is 15.",
+   "Find the missing part.",
+   "13 + 2 = 15.",
+   "15 − 2 = 13."
+  ],
+  "answer": "The missing part is 2."
+ }
+}

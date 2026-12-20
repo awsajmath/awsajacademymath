@@ -66,10 +66,10 @@ L = dict(
              svg=col(xeq([(2, 5), "=", (None, 15)], fs=36), cmp((2, 5), (7, 15), fs=38), gap=10),
              a="2/5 = 6/15, so 2/5 < 7/15",
              notes="ASK: '5 × what = 15?' (× 3.) 'So 2 × 3 = 6.' 2/5 = 6/15. 'Now compare 6/15 and 7/15.' Partner A finds the equivalent fraction, partner B writes the sign."),
-        dict(prompt="Tiny is comparing. Is Tiny right? Circle Yes or No.",
-             svg=col(bubble("Tiny", [(4, 5), "&lt;", (4, 9)], fs=40), pair((4, 5), (4, 9)), gap=8),
+        dict(prompt="Badr is comparing. Is Badr right? Circle Yes or No.",
+             svg=col(bubble("Badr", [(4, 5), "&lt;", (4, 9)], fs=40), pair((4, 5), (4, 9)), gap=8),
              work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 4/5 > 4/9 (fifths are bigger than ninths).",
-             notes="Cold call: 'Tiny says 4/5 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
+             notes="Cold call: 'Badr says 4/5 is less. Look at the bars. Which shaded part is longer?' 'Badr looked at the 9 and thought bigger. More parts means smaller parts.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Shade the bars. Then write &lt;, &gt; or =.", svg=col(pair((1, 4), (3, 4), write=True), cmp((1, 4), (3, 4), fs=44), gap=12),
@@ -85,9 +85,9 @@ L = dict(
              a="2/3 = 4/6, so 2/3 < 5/6"),
         dict(stars=2, prompt="Make the denominators the same. Write &lt;, &gt; or =.", svg=col(cmp((2, 3), (7, 12)), cmp((7, 10), (4, 5)), gap=14),
              a="2/3 = 8/12, so 2/3 > 7/12. 4/5 = 8/10, so 7/10 < 4/5"),
-        dict(stars=3, prompt="Esther takes 3/8 of the marbles. Scott takes 3/11 of the marbles. Who has more marbles?",
-             svg=cmp((3, 8), (3, 11), fs=40), work=choices(["Esther", "Scott"]),
-             a="Esther. Same numerator: eighths are bigger than elevenths, so 3/8 > 3/11."),
+        dict(stars=3, prompt="Ebtisam takes 3/8 of the marbles. Scott takes 3/11 of the marbles. Who has more marbles?",
+             svg=cmp((3, 8), (3, 11), fs=40), work=choices(["Ebtisam", "Scott"]),
+             a="Ebtisam. Same numerator: eighths are bigger than elevenths, so 3/8 > 3/11."),
         dict(stars=3, prompt="Use 1/2 to compare 3/18 and 7/10.",
              svg=col(nline(2, w=360, fs=30), row(cmp((3, 18), (1, 2), fs=38), cmp((7, 10), (1, 2), fs=38), gap=40), cmp((3, 18), (7, 10), fs=40), gap=6),
              a="3/18 < 1/2 and 7/10 > 1/2, so 3/18 < 7/10"),
@@ -105,7 +105,7 @@ L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 6 · Compare fr
 L["guide_url"] = "https://drive.google.com/file/d/1-xFZTlOjCHOnJCSTIRuU1mHVAKr9lHGM/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To compare two fractions below 1, make them easy to compare (same denominator, same numerator, or against one half): “When the denominators are the same, the greater the numerator, the greater the fraction.”</p>
-<div class="dnm"><b>Do not miss:</b> only compare numerators when the denominators match. “Bigger denominator = bigger fraction” is the big error (Tiny: 2/3 &lt; 2/9).</div>
+<div class="dnm"><b>Do not miss:</b> only compare numerators when the denominators match. “Bigger denominator = bigger fraction” is the big error (Badr: 2/3 &lt; 2/9).</div>
 <h4>Key model</h4><p>Two aligned fraction bars of the same length, then a common denominator by equivalence.</p>
 <h4>Avoid</h4><p>Cross-multiplying tricks. Adding or subtracting fractions (a later step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, multiply, multiplicative comparison, rounding.</p>""",
@@ -122,7 +122,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction walls and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: same denominator and common denominator comparisons with &lt; &gt; =. Leave the one half benchmark (★★★) until common denominators are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 ○ 5/8: 3/4 = 6/8, so &gt;. Shows: common denominator by equivalence.</li><li>3/10 ○ 3/23: &gt;. Shows: same numerator, the greater denominator is smaller.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 2/3 &lt; 2/9: “Is Tiny right? How do you know?” (No, 2/3 &gt; 2/9.)</p>""",
+<h4>Show call</h4><p>Show Badr's 2/3 &lt; 2/9: “Is Badr right? How do you know?” (No, 2/3 &gt; 2/9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___ because ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
@@ -154,9 +154,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro='In this problem we compare 2/5 and 7/15.', steps=['5 × 3 = 15, so 2/5 = 6/15.', 'Compare 6/15 and 7/15.', 'Write 2/5 &lt; 7/15.'], tools=[{'k': 'fractionlines', 'dens': [5, 15], 'marks': ['2/5', '7/15']}, {'k': 'multchart', 'col': 5}], point="Make a common denominator: 2/5 = 6/15, then 6/15 &lt; 7/15.", say="“5 × what = 15?”", ell="Partner A says the multiplier, partner B the new numerator.",
         tier2="Times table square: find 15 in the 5 column.", watch="Writing 2/5 = 12/15 (adding 10). “Multiply top and bottom by the same number.”",
         stuck="Forced choice: “× 3 or + 10?”"),
-    _gd(intro='In this problem we check Tiny. Tiny says 4/5 &lt; 4/9.', steps=['Same numerator: 4 parts each.', 'Fifths are bigger than ninths.', '4/5 &gt; 4/9. Circle No.'], tools=[{'k': 'fractionlines', 'dens': [5, 9], 'marks': ['4/5', '4/9']}], point="Reject Tiny's rule: 4/5 &gt; 4/9.", say="“Tiny says 4/5 is less. Is Tiny right? How do you know?”",
-        student="“Tiny is wrong. Fifths are bigger than ninths.”", ell="Frame: “Tiny is wrong because ___.”",
-        tier2="Point to the two shaded lengths first, then decide.", watch="Agreeing with Tiny. “Which shaded part is longer?”",
+    _gd(intro='In this problem we check Badr. Badr says 4/5 &lt; 4/9.', steps=['Same numerator: 4 parts each.', 'Fifths are bigger than ninths.', '4/5 &gt; 4/9. Circle No.'], tools=[{'k': 'fractionlines', 'dens': [5, 9], 'marks': ['4/5', '4/9']}], point="Reject Badr's rule: 4/5 &gt; 4/9.", say="“Badr says 4/5 is less. Is Badr right? How do you know?”",
+        student="“Badr is wrong. Fifths are bigger than ninths.”", ell="Frame: “Badr is wrong because ___.”",
+        tier2="Point to the two shaded lengths first, then decide.", watch="Agreeing with Badr. “Which shaded part is longer?”",
         reveals="Whether students reject “bigger denominator = bigger”."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -184,7 +184,7 @@ for p, g in zip(L["youdo"], [
         tier2="Times table square; do one pair at a time.", watch="Changing only the denominator. “Whatever you do to the bottom, do to the top.”",
         steps="1. Find the multiplier: 3 × ? = 12. 2. Multiply the top by the same number. 3. Compare the numerators. 4. Write the sign for the first fractions.",
         tell="“Do the same to the top and the bottom. Then compare.”"),
-    _gd(intro='In this problem Esther and Scott take marbles.', tools=[{'k': 'fractionlines', 'dens': [8, 11], 'marks': ['3/8', '3/11']}], point="★★★ Same numerator in a story: 3/8 &gt; 3/11.", student="“Esther has more because eighths are bigger than elevenths.”",
+    _gd(intro='In this problem Ebtisam and Scott take marbles.', tools=[{'k': 'fractionlines', 'dens': [8, 11], 'marks': ['3/8', '3/11']}], point="★★★ Same numerator in a story: 3/8 &gt; 3/11.", student="“Ebtisam has more because eighths are bigger than elevenths.”",
         ell="Underline the two fractions; the frame gives the reason.", tier2="Draw two quick bars.",
         watch="Choosing Scott because 11 is bigger. “More parts, smaller parts.”", reveals="Applies the same numerator rule. Skip if overloaded.",
         steps="1. Find the two fractions. 2. Same numerator? 3. Smaller denominator = bigger parts. 4. Finish the sentence.",
@@ -262,7 +262,7 @@ _add_support(L, {
         _S(["Take a fifths strip and a fifteenths strip.", "Shade 2 fifths. Count the fifteenths under it: 6.", "Compare 6 fifteenths with 7 fifteenths."],
            ["Draw a bar in 5 parts, split each into 3: 15 parts.", "Shade 2 fifths = 6 fifteenths. Shade 7 fifteenths on a second bar."], "“Each fifth is 3 fifteenths, so 2/5 = 6/15, less than 7/15.”",
            [FL([5, 15], ["2/5", "7/15"]), {"k": "multchart", "col": 5}]),
-        _cmp((4, 5), (4, 9), "4 parts each, but fifths are bigger than ninths, so 4/5 is greater: Tiny is wrong."),
+        _cmp((4, 5), (4, 9), "4 parts each, but fifths are bigger than ninths, so 4/5 is greater: Badr is wrong."),
     ],
     "youdo": [
         _cmp((1, 4), (3, 4), "Same size parts: 3 quarters is more than 1 quarter."),
@@ -272,7 +272,7 @@ _add_support(L, {
         _cmp((2, 3), (5, 6), "Each third is 2 sixths, so 2/3 = 4/6, less than 5/6."),
         _cmp((2, 3), (7, 12), "Each third is 4 twelfths, so 2/3 = 8/12, more than 7/12. Then 4/5 = 8/10."),
         _S(["Share 2 equal bags of cubes (88 cubes each): one into 8 groups, one into 11 groups.", "Take 3 groups from each. Which pile is bigger?"],
-           ["Draw 2 bars the same length: 8 parts and 11 parts. Shade 3 of each."], "“Eighths are bigger than elevenths, so 3/8 is more: Esther.”", [FL([8, 11], ["3/8", "3/11"])]),
+           ["Draw 2 bars the same length: 8 parts and 11 parts. Shade 3 of each."], "“Eighths are bigger than elevenths, so 3/8 is more: Ebtisam.”", [FL([8, 11], ["3/8", "3/11"])]),
         _S(["Fold a strip of 18 parts in half: 9 on each side. Shade 3: before the fold.", "Fold a tenths strip in half: 5 each side. Shade 7: past the fold."],
            ["Draw a 0 to 1 number line. Mark 1/2.", "Put 3/18 left of 1/2 and 7/10 right of it."], "“One is less than a half, one is more than a half.”",
            [FL([2, 10], ["1/2", "7/10"]), {"k": "numberline", "from": 0, "to": 1, "den": 2}]),

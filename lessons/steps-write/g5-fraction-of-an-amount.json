@@ -1,0 +1,334 @@
+{
+ "warm-3": {
+  "goal": "We find: how long from 2:45 to 3:30.",
+  "steps": [
+   "Jump to 3:00: 15 minutes.",
+   "Jump to 3:30: 30 minutes.",
+   "Add the jumps: 15 + 30 = 45 minutes.",
+   "So from 2:45 to 3:30 is 45 minutes."
+  ],
+  "why": "The jumps 15 minutes + 30 minutes make 45 minutes.",
+  "say": [
+   "Start at 2:45.",
+   "Jump to the o’clock first.",
+   "It is 45 minutes."
+  ],
+  "answer": "From 2:45 to 3:30 is 45 minutes."
+ },
+ "ido-0": {
+  "goal": "We find: 1/6 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 6 equal parts.",
+   "1/6 is 1 part. Find 30 ÷ 6 = 5.",
+   "So 1/6 of 30 = 5."
+  ],
+  "why": "6 equal parts of 5 make 30.",
+  "say": [
+   "1/6 is 1 part.",
+   "30 ÷ 6 = 5.",
+   "1/6 of 30 is 5."
+  ],
+  "answer": "1/6 of 30 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: 5/6 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 6 equal parts.",
+   "Find 1 part: 30 ÷ 6 = 5.",
+   "5/6 is 5 parts: 5 × 5 = 25.",
+   "So 5/6 of 30 = 25."
+  ],
+  "why": "1 part is 5, and 5/6 is 5 parts: 5 × 5 = 25.",
+  "say": [
+   "1 part: 30 ÷ 6 = 5.",
+   "5 parts: 5 × 5 = 25.",
+   "5/6 of 30 is 25."
+  ],
+  "answer": "5/6 of 30 = 25."
+ },
+ "ido-2": {
+  "goal": "We find: 3/8 of QR 176.",
+  "steps": [
+   "Draw a bar for 176 in 8 equal parts.",
+   "Find 1 part: 176 ÷ 8 = 22.",
+   "3/8 is 3 parts: 3 × 22 = 66.",
+   "So 3/8 of QR 176 is QR 66."
+  ],
+  "why": "176 ÷ 8 = 22 (160 ÷ 8 = 20 and 16 ÷ 8 = 2), and 3 parts are 3 × 22 = 66.",
+  "say": [
+   "1 part: 176 ÷ 8 = 22.",
+   "3 parts: 3 × 22 = 66.",
+   "3/8 of 176 is 66."
+  ],
+  "answer": "3/8 of QR 176 is QR 66."
+ },
+ "wedo-0": {
+  "goal": "We find: 2/3 of 36.",
+  "steps": [
+   "Draw a bar for 36 in 3 equal parts.",
+   "Find 1 part: 36 ÷ 3 = 12.",
+   "2/3 is 2 parts: 2 × 12 = 24.",
+   "So 2/3 of 36 = 24."
+  ],
+  "why": "1 part is 12, and 2/3 is 2 parts: 2 × 12 = 24.",
+  "say": [
+   "1 part: 36 ÷ 3 = 12.",
+   "2 parts: 2 × 12 = 24.",
+   "2/3 of 36 is 24."
+  ],
+  "answer": "2/3 of 36 = 24."
+ },
+ "wedo-1": {
+  "goal": "We find: 4/5 of 300.",
+  "steps": [
+   "Draw a bar for 300 in 5 equal parts.",
+   "Find 1 part: 300 ÷ 5 = 60.",
+   "4/5 is 4 parts: 4 × 60 = 240.",
+   "So 4/5 of 300 = 240."
+  ],
+  "why": "1 part is 60, and 4/5 is 4 parts: 4 × 60 = 240.",
+  "say": [
+   "1 part: 300 ÷ 5 = 60.",
+   "4 parts: 4 × 60 = 240.",
+   "4/5 of 300 is 240."
+  ],
+  "answer": "4/5 of 300 = 240."
+ },
+ "wedo-2": {
+  "goal": "We find: 7/10 of 490 g.",
+  "steps": [
+   "Draw a bar for 490 g in 10 equal parts.",
+   "Find 1 part: 490 ÷ 10 = 49.",
+   "7/10 is 7 parts: 7 × 49 = 343.",
+   "So 7/10 of 490 g = 343 g."
+  ],
+  "why": "1 part is 49, and 7/10 is 7 parts: 7 × 49 = 343.",
+  "say": [
+   "1 part: 490 ÷ 10 = 49.",
+   "7 parts: 7 × 49 = 343.",
+   "7/10 of 490 is 343."
+  ],
+  "answer": "7/10 of 490 g = 343 g."
+ },
+ "wedo-3": {
+  "goal": "We find: how much money Dana has now.",
+  "steps": [
+   "1/2 of 120: 120 ÷ 2 = 60. 60 is left.",
+   "Draw a new bar for 60 in 4 equal parts.",
+   "1/4 of 60: 60 ÷ 4 = 15. She spends 15.",
+   "60 − 15 = 45.",
+   "So Dana has QR 45 now."
+  ],
+  "why": "She spends 60, then 15 of the 60 left: 120 − 60 − 15 = 45.",
+  "say": [
+   "Half of 120 is 60.",
+   "1/4 of 60 is 15.",
+   "60 − 15 = 45."
+  ],
+  "answer": "Dana has QR 45 now."
+ },
+ "youdo-0": {
+  "goal": "We find: 1/4 of 28.",
+  "steps": [
+   "Draw a bar for 28 in 4 equal parts.",
+   "1/4 is 1 part. Find 28 ÷ 4 = 7.",
+   "So 1/4 of 28 = 7."
+  ],
+  "why": "4 equal parts of 7 make 28.",
+  "say": [
+   "1/4 is 1 part.",
+   "28 ÷ 4 = 7.",
+   "1/4 of 28 is 7."
+  ],
+  "answer": "1/4 of 28 = 7."
+ },
+ "youdo-3": {
+  "goal": "We find: 5/8 of 96.",
+  "steps": [
+   "Draw a bar for 96 in 8 equal parts.",
+   "Find 1 part: 96 ÷ 8 = 12.",
+   "5/8 is 5 parts: 5 × 12 = 60.",
+   "So 5/8 of 96 = 60."
+  ],
+  "why": "1 part is 12, and 5/8 is 5 parts: 5 × 12 = 60.",
+  "say": [
+   "1 part: 96 ÷ 8 = 12.",
+   "5 parts: 5 × 12 = 60.",
+   "5/8 of 96 is 60."
+  ],
+  "answer": "5/8 of 96 = 60."
+ },
+ "youdo-6": {
+  "goal": "We find: how many boys play football.",
+  "steps": [
+   "Girls: 540 ÷ 9 = 60. 4 × 60 = 240 girls.",
+   "Boys: 540 − 240 = 300.",
+   "Half of the boys: 300 ÷ 2 = 150.",
+   "So 150 boys play football."
+  ],
+  "why": "300 boys, and half of 300 is 150.",
+  "say": [
+   "240 girls.",
+   "300 boys.",
+   "Half is 150."
+  ],
+  "answer": "150 boys play football."
+ },
+ "exit-0": {
+  "goal": "We find: 3/5 of 200.",
+  "steps": [
+   "Draw a bar for 200 in 5 equal parts.",
+   "Find 1 part: 200 ÷ 5 = 40.",
+   "3/5 is 3 parts: 3 × 40 = 120.",
+   "So 3/5 of 200 = 120."
+  ],
+  "why": "1 part is 40, and 3/5 is 3 parts: 3 × 40 = 120.",
+  "say": [
+   "1 part: 200 ÷ 5 = 40.",
+   "3 parts: 3 × 40 = 120.",
+   "3/5 of 200 is 120."
+  ],
+  "answer": "3/5 of 200 = 120.",
+  "note": "Exit answer key is empty; 120 is worked out (200 ÷ 5 = 40, 3 × 40)."
+ },
+ "exit-1": {
+  "goal": "We find: 5/6 of 240 m.",
+  "steps": [
+   "Draw a bar for 240 m in 6 equal parts.",
+   "Find 1 part: 240 ÷ 6 = 40.",
+   "5/6 is 5 parts: 5 × 40 = 200.",
+   "So 5/6 of 240 m is 200 m."
+  ],
+  "why": "1 part is 40, and 5/6 is 5 parts: 5 × 40 = 200.",
+  "say": [
+   "1 part: 240 ÷ 6 = 40.",
+   "5 parts: 5 × 40 = 200.",
+   "5/6 of 240 is 200."
+  ],
+  "answer": "5/6 of 240 m is 200 m.",
+  "note": "Exit answer key is empty; 200 m is worked out (240 ÷ 6 = 40, 5 × 40)."
+ },
+ "youdo-1": {
+  "goal": "We find: 3/4 of 28.",
+  "steps": [
+   "Draw a bar for 28 in 4 equal parts.",
+   "Find 1 part: 28 ÷ 4 = 7.",
+   "3/4 is 3 parts: 3 × 7 = 21.",
+   "So 3/4 of 28 = 21."
+  ],
+  "why": "1 part is 7, and 3/4 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 28 ÷ 4 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/4 of 28 is 21."
+  ],
+  "answer": "3/4 of 28 = 21."
+ },
+ "youdo-2": {
+  "goal": "We find: 2/5 of 45.",
+  "steps": [
+   "Draw a bar for 45 in 5 equal parts.",
+   "Find 1 part: 45 ÷ 5 = 9.",
+   "2/5 is 2 parts: 2 × 9 = 18.",
+   "So 2/5 of 45 = 18."
+  ],
+  "why": "1 part is 9, and 2/5 is 2 parts: 2 × 9 = 18.",
+  "say": [
+   "1 part: 45 ÷ 5 = 9.",
+   "2 parts: 2 × 9 = 18.",
+   "2/5 of 45 is 18."
+  ],
+  "answer": "2/5 of 45 = 18."
+ },
+ "youdo-4": {
+  "goal": "We find: 3/7 of 63, and circle it.",
+  "steps": [
+   "Draw a bar for 63 in 7 equal parts.",
+   "Find 1 part: 63 ÷ 7 = 9.",
+   "3/7 is 3 parts: 3 × 9 = 27.",
+   "So circle a) 27."
+  ],
+  "why": "1 part is 9, and 3 parts are 27.",
+  "say": [
+   "1 part: 63 ÷ 7 = 9.",
+   "3 parts: 3 × 9 = 27.",
+   "3/7 of 63 is 27."
+  ],
+  "answer": "3/7 of 63 is a) 27."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numerator.",
+  "steps": [
+   "Draw a bar for 960 in 12 equal parts.",
+   "Find 1 part: 960 ÷ 12 = 80.",
+   "How many 80s make 560? 560 ÷ 80 = 7.",
+   "So 7/12 of 960 = 560."
+  ],
+  "why": "7 parts of 80 make 560.",
+  "say": [
+   "1 part: 960 ÷ 12 = 80.",
+   "560 ÷ 80 = 7.",
+   "The numerator is 7."
+  ],
+  "answer": "7/12 of 960 = 560."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "2/3 of 18: 18 ÷ 3 = 6. 2 × 6 = 12. Same: true.",
+   "3/4 of 20: 20 ÷ 4 = 5. 3 × 5 = 15, not 16: false.",
+   "So 2/3 of 18 = 12 is True. 3/4 of 20 = 16 is False."
+  ],
+  "why": "2/3 of 18 is 12, and 3/4 of 20 is 15.",
+  "say": [
+   "2/3 of 18 is 12: true.",
+   "3/4 of 20 is 15.",
+   "16 is false."
+  ],
+  "answer": "2/3 of 18 = 12: True. 3/4 of 20 = 16: False (it is 15)."
+ },
+ "warm-1": {
+  "goal": "We find: 3 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 3 kg = 3 × 1,000 = 3,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "3 kg = 3,000 g."
+  ],
+  "answer": "3 kg = 3,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "Count the jumps: 7.",
+   "So 56 ÷ 8 = 7."
+  ],
+  "why": "7 × 8 = 56.",
+  "say": [
+   "How many 8s in 56?",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
+ },
+ "warm-2": {
+  "goal": "We find: 11/4 as a mixed number.",
+  "steps": [
+   "11 fourths: 4 fourths make 1 whole.",
+   "2 wholes use 8 fourths; 3 fourths are left.",
+   "So 11/4 = 2 3/4."
+  ],
+  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "2 wholes, 3 left.",
+   "11/4 = 2 3/4."
+  ],
+  "answer": "11/4 = 2 3/4."
+ }
+}

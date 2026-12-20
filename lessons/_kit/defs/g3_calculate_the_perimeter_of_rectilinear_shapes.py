@@ -59,9 +59,9 @@ L = dict(
              notes="Opposite sides are equal, so the 4 sides are 8, 5, 8 and 5. Add: 8 + 5 + 8 + 5 = 26 cm."),
         dict(prompt="Find the perimeter.", svg=lsh(10, 9, 7, 3, hide=(2,)), work=fr("Missing side = {B} cm") + P(), a="3 cm; 38 cm", multistep=False,
              notes="Missing side first: 10 − 7 = 3 cm. Then add all 6 sides: 7 + 3 + 3 + 6 + 10 + 9 = 38 cm."),
-        dict(prompt="Tiny says: “The perimeter is 19 cm.” Explain why Tiny is wrong.", svg=lsh(8, 6, 5, 2, show=(0, 1, 3, 4)),
-             work=fr("Tiny forgot {B} sides.") + P(), a="2; 28 cm", **WORK,
-             notes="Tiny added only the labeled sides: 5 + 2 + 4 + 8 = 19. The step is 3 cm and the left side is 6 cm: 28 cm."),
+        dict(prompt="Asma says: “The perimeter is 19 cm.” Explain why Asma is wrong.", svg=lsh(8, 6, 5, 2, show=(0, 1, 3, 4)),
+             work=fr("Asma forgot {B} sides.") + P(), a="2; 28 cm", **WORK,
+             notes="Asma added only the labeled sides: 5 + 2 + 4 + 8 = 19. The step is 3 cm and the left side is 6 cm: 28 cm."),
     ],
     wedo=[
         dict(prompt="Find the perimeter.", svg=lsh(10, 8, 6, 3, show=(0, 1, 4, 5)), work=P(), a="36 cm (6 + 3 + 4 + 5 + 10 + 8)", **WORK),
@@ -113,7 +113,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Grid paper beside every problem. Read each question aloud.",
     skip="Protect: find missing sides, add every side once, write the unit. Leave the U shape and the octagon until the L shapes are secure.",
     exits=["38 cm: finds the missing side (4 cm), then adds all 6 sides.", "24 cm: adds 4 sides of a rectangle with no picture."],
-    show="Show Tiny's 19 cm shape. “Is 19 cm right? Which sides did Tiny forget?” (The step and the left side: 28 cm.)",
+    show="Show Asma's 19 cm shape. “Is 19 cm right? Which sides did Asma forget?” (The step and the left side: 28 cm.)",
     stems="“Perimeter is the distance all the way around.” “The missing side is ___ because ___.” “I add all the sides: ___ = ___ cm.”",
     support="Grid paper, a ruler, string to go around a shape, a colored pencil to tick sides, a column method card.",
 )
@@ -139,8 +139,8 @@ _NOTES = {
           say="“Trace the perimeter: start here and go all the way around.”", tools=[GR]),
         N("In this problem 1 side is missing.", "Find it first: 10 − 7 = 3 cm. Then add all 6 sides: 38 cm.", ["1. Missing side: 10 − 7 = 3.", "2. Add all 6 sides in order.", "Tick each side: 38 cm."],
           "Frame: “The missing side is 3 cm. The perimeter is 38 cm.”", "Tick each side with a colored pencil.", "Leaving out the missing side (35). Response: “Count the sides: 6.”", tools=[PW(10, [7, "?"]), GR]),
-        N("In this problem Tiny forgot sides.", "Tiny added only the labeled sides; the step (3) and the left side (6) still count: 28 cm.", ["Count the sides: 6.", "Find the 2 missing sides.", "Add all 6: 28 cm."],
-          "Frame: “Tiny forgot 2 sides. The perimeter is 28 cm.”", "Tick the labeled sides, then find the others.", "Agreeing with Tiny. Response: “Did Tiny go all the way around?”",
+        N("In this problem Asma forgot sides.", "Asma added only the labeled sides; the step (3) and the left side (6) still count: 28 cm.", ["Count the sides: 6.", "Find the 2 missing sides.", "Add all 6: 28 cm."],
+          "Frame: “Asma forgot 2 sides. The perimeter is 28 cm.”", "Tick the labeled sides, then find the others.", "Agreeing with Asma. Response: “Did Asma go all the way around?”",
           student="“Every side counts.”", tools=[GR]),
     ],
     "wedo": [
@@ -214,7 +214,7 @@ _SUP = {
     "ido": [
         _RECT(8, 5),
         _LSH([7, 3, 3, 6, 10, 9], "10 − 7 = 3", "“Missing side first. Then every side counts once.”"),
-        _LSH([5, 2, 3, 4, 8, 6], "8 − 5 = 3 and 2 + 4 = 6", "“Tiny went part of the way around. Perimeter is all the way around.”"),
+        _LSH([5, 2, 3, 4, 8, 6], "8 − 5 = 3 and 2 + 4 = 6", "“Asma went part of the way around. Perimeter is all the way around.”"),
     ],
     "wedo": [
         _LSH([6, 3, 4, 5, 10, 8], "10 − 6 = 4 and 8 − 3 = 5", "“Find both missing sides. Then add all 6.”"),

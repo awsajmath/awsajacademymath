@@ -1,0 +1,182 @@
+{
+ "warm-2": {
+  "goal": "We find: 2/3 of 12.",
+  "steps": [
+   "Draw a bar for 12 in 3 equal parts.",
+   "Find 1 part: 12 ÷ 3 = 4.",
+   "2/3 is 2 parts: 2 × 4 = 8.",
+   "So 2/3 of 12 = 8."
+  ],
+  "why": "1 part is 4, and 2/3 is 2 parts: 2 × 4 = 8.",
+  "say": [
+   "1 part: 12 ÷ 3 = 4.",
+   "2 parts: 2 × 4 = 8.",
+   "2/3 of 12 is 8."
+  ],
+  "answer": "2/3 of 12 = 8."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 6,750 rounded to the nearest thousand.",
+  "steps": [
+   "6,750 is between 6,000 and 7,000.",
+   "Mark halfway: 6,500.",
+   "6,750 is after halfway.",
+   "6,750 is nearer 7,000 than 6,000.",
+   "So 6,750 rounds to 7,000."
+  ],
+  "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
+  "say": [
+   "6,750 is between 6,000 and 7,000.",
+   "It is after halfway.",
+   "6,750 rounds to 7,000."
+  ],
+  "answer": "6,750 rounds to 7,000."
+ },
+ "ido-0": {
+  "goal": "We find: how many crayons are 2 inches long.",
+  "steps": [
+   "Each X is 1 crayon.",
+   "Find 2 on the number line.",
+   "Touch each X above 2 and count.",
+   "So there are 3 Xs above 2. 3 crayons are 2 inches long."
+  ],
+  "why": "Each X is 1 crayon, so the Xs above 2 show how many are 2 inches long.",
+  "say": [
+   "Each X is 1 crayon.",
+   "Count the Xs above 2.",
+   "3 crayons are 2 inches long."
+  ],
+  "answer": "3 crayons are 2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many paper strips are 1 inch long.",
+  "steps": [
+   "Each X is 1 paper strip.",
+   "Find 1 on the number line.",
+   "Touch each X above 1 and count.",
+   "So there are 3 Xs above 1. 3 paper strips are 1 inch long."
+  ],
+  "why": "Each X is 1 paper strip, so the Xs above 1 show how many are 1 inch long.",
+  "say": [
+   "Each X is 1 paper strip.",
+   "Count the Xs above 1.",
+   "3 paper strips are 1 inch long."
+  ],
+  "answer": "3 paper strips are 1 inch long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "1 layer has 2 rows of 4 cubes: 4 × 2 = 8.",
+   "There are 2 layers.",
+   "Multiply: 8 × 2 = 16.",
+   "So there are 16 cubes."
+  ],
+  "why": "Counting 1 layer, then the layers, counts every cube once, even hidden ones.",
+  "say": [
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "8 × 2 = 16 cubes."
+  ],
+  "answer": "There are 16 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 1/4 + 1/4 + 1/4.",
+  "steps": [
+   "Shade 1 fourth and then 1 fourth and 1 fourth more on a bar of 4 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 4.",
+   "So 1 + 1 + 1 = 3: 1/4 + 1/4 + 1/4 = 3/4."
+  ],
+  "why": "The parts are all fourths. We count them, and the denominator stays 4.",
+  "say": [
+   "Fourths stay fourths.",
+   "I add the numerators.",
+   "The denominator stays 4."
+  ],
+  "answer": "3/4"
+ },
+ "wedo-0": {
+  "goal": "We find: how many ribbons are 5/8 inch long.",
+  "steps": [
+   "Each X is 1 ribbon.",
+   "Find 5/8 on the number line.",
+   "Touch each X above 5/8 and count.",
+   "So there are 3 Xs above 5/8. 3 ribbons are 5/8 inch long."
+  ],
+  "why": "Each X is 1 ribbon, so the Xs above 5/8 show how many are 5/8 inch long.",
+  "say": [
+   "Each X is 1 ribbon.",
+   "Count the Xs above 5/8.",
+   "3 ribbons are 5/8 inch long."
+  ],
+  "answer": "3 ribbons are 5/8 inch long."
+ },
+ "exit-0": {
+  "goal": "We find: how many bead strings are 3/4 inch long.",
+  "steps": [
+   "Each X is 1 bead string.",
+   "Find 3/4 on the number line.",
+   "Touch each X above 3/4 and count.",
+   "So there are 3 Xs above 3/4. 3 bead strings are 3/4 inch long."
+  ],
+  "why": "Each X is 1 bead string, so the Xs above 3/4 show how many are 3/4 inch long.",
+  "say": [
+   "Each X is 1 bead string.",
+   "Count the Xs above 3/4.",
+   "3 bead strings are 3/4 inch long."
+  ],
+  "answer": "3 bead strings are 3/4 inch long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "youdo-1": {
+  "goal": "We find: how many days there are.",
+  "steps": [
+   "Each X is 1 day.",
+   "Count the Xs above each number.",
+   "Add the 3 counts.",
+   "So 2 + 3 + 2 = 7. There are 7 days."
+  ],
+  "why": "Each X is 1 day, so all the Xs together give the total.",
+  "say": [
+   "Each X is 1 day.",
+   "Add all the stacks.",
+   "There are 7 days."
+  ],
+  "answer": "There are 7 days."
+ },
+ "youdo-5": {
+  "goal": "We find: how many more ribbons are 3/8 inch than 1/8 inch.",
+  "steps": [
+   "Each X is 1 ribbon.",
+   "Find 3/8 and 1/8 on the number line.",
+   "Count the Xs above 3/8 and above 1/8.",
+   "Subtract to find how many more.",
+   "So 4 − 2 = 2. 2 more ribbons are 3/8 inch than 1/8 inch."
+  ],
+  "why": "The difference between the two stacks tells how many more.",
+  "say": [
+   "Count the Xs above 3/8.",
+   "Count the Xs above 1/8.",
+   "4 − 2 = 2.",
+   "2 more ribbons."
+  ],
+  "answer": "2 more ribbons are 3/8 inch than 1/8 inch."
+ }
+}

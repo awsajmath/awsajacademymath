@@ -51,7 +51,7 @@ L = dict(
              notes="Partners ask in every column: 'Can I subtract?' Ones 6 − 5, tens 4 − 2, hundreds 3 − 1: yes every time. No exchange. 221."),
         dict(prompt="Work out 583 − 264.", svg=colm("583", "264", M), work="", a="319 (exchange 1 ten for 10 ones: 13 − 4 = 9)",
              notes="Partner A says 'Can I subtract?' for each column; partner B writes. Ones 3 − 4: exchange, 13 − 4 = 9. Tens 7 − 6 = 1. Hundreds 5 − 2 = 3. 319."),
-        dict(prompt="Sam says 364 − 82 = 382. True or false?", svg=colm("364", "  82", M), work=TF, a="False. 364 − 82 = 282",
+        dict(prompt="Saad says 364 − 82 = 382. True or false?", svg=colm("364", "  82", M), work=TF, a="False. 364 − 82 = 282",
              notes="ASK: 'Tens: 6 − 8? Exchange 1 hundred for 10 tens: 16 − 8 = 8.' SAY: 'A hundred was exchanged, so there are only 2 hundreds left.' 282."),
         dict(prompt="A school has QR 450. It spends QR 280 on books. How much money is left?", svg="", work=fr("QR 450 − QR 280 = QR {B}"), a="QR 170", calc=False,
              notes="ASK: 'Take away: the money spent goes.' Ones 0 − 0 = 0. Tens 5 − 8: exchange 1 hundred, 15 − 8 = 7. Hundreds 3 − 2 = 1. QR 170."),
@@ -61,7 +61,7 @@ L = dict(
         dict(stars=1, prompt="Complete the column subtraction.", svg=colm("629", "472", M), work="", a="157"),
         dict(stars=1, prompt="Work out.", work='<p class="big">835 − 416 =</p>', a="419", calc=True),
         dict(stars=2, prompt="Work out.", work='<p class="big">527 − 62 =</p>', a="465", calc=True),
-        dict(stars=2, prompt="Filip says 467 − 148 = 321. Circle the right answer.", svg="", work=choices(["321", "319", "329", "615"]), a="319"),
+        dict(stars=2, prompt="Faisal says 467 − 148 = 321. Circle the right answer.", svg="", work=choices(["321", "319", "329", "615"]), a="319"),
         dict(stars=2, prompt="True or false? Circle one.", work='<p class="big">436 − 218 = 218</p>' + TF, a="True"),
         dict(stars=3, prompt="A farm has 852 eggs. It sells 226 eggs on Monday. It sells 315 eggs on Tuesday. How many eggs are left?", svg="", work=True,
              a="852 − 226 = 626. 626 − 315 = 311 eggs"),
@@ -99,12 +99,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>454 − 182 with counters: exchange 1 hundred for 10 tens.</li><li>829 − 145: exchange 1 hundred for 10 tens.</li><li>472 − 238: exchange 1 ten for 10 ones.</li></ol>
 <h4>Watch for</h4><ul><li><b>Smaller from bigger (8 − 5 = 3 in the tens):</b> “Is 5 − 8 the same as 8 − 5? Exchange.”</li><li><b>Forgetting to cross out:</b> “You took 1 hundred. How many hundreds now?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A asks “Can I subtract?” for each column, partner B writes; swap.</p>
-<h4>Watch for</h4><ul><li><b>Exchanging when not needed:</b> “Do you have enough already? Then no exchange.”</li><li><b>Sam's 382:</b> “A hundred was exchanged. How many hundreds are left?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Exchanging when not needed:</b> “Do you have enough already? Then no exchange.”</li><li><b>Saad's 382:</b> “A hundred was exchanged. How many hundreds are left?”</li></ul>
 <h4>If stuck</h4><p>Drop to a 2-digit version (57 − 28) with counters, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a Th H T O chart on the tables. Plain calculations and the eggs problem have grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: can I subtract, exchange 1, lower the left place. Leave the eggs problem and the missing digit (★★★) until one exchange is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>361 − 255 = 106. Shows: exchanges in the ones.</li><li>1 hundred = 10 tens. Shows: the exchange keeps the value.</li></ul>
-<h4>Show call</h4><p>Show Filip's 467 − 148 = 321. “Do you agree? Explain.” (Filip did 8 − 7; the right answer is 319.)</p>""",
+<h4>Show call</h4><p>Show Faisal's 467 − 148 = 321. “Do you agree? Explain.” (Faisal did 8 − 7; the right answer is 319.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I cannot subtract ___ from ___, so I exchange 1 ___ for 10 ___.” “The value is the same: nothing is lost.”</p><h4>Support</h4><p>Place value counters and a Th H T O chart.</p>""",
 }
@@ -153,10 +153,10 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we subtract 264 from 583.", steps=["Ones: 3 − 4? Exchange: 13 − 4 = 9.", "Tens: 7 − 6 = 1.", "Hundreds: 5 − 2 = 3.", "Write 319."], tools=[C(583, 264)],
         point="After an exchange the tens digit is 1 less: 8 tens become 7.", student="“I exchange 1 ten for 10 ones.”",
         ell="Partners say the stem together.", tier2="Counters on the chart.", watch="329. Response: “You took 1 ten. Cross out the 8.”"),
-    _gd(intro="In this problem we check Sam's answer.", steps=["Ones: 4 − 2 = 2.", "Tens: 6 − 8? Exchange 1 hundred.", "16 − 8 = 8. Hundreds: 2 left.", "282: circle False."], tools=[C(364, 82)],
+    _gd(intro="In this problem we check Saad's answer.", steps=["Ones: 4 − 2 = 2.", "Tens: 6 − 8? Exchange 1 hundred.", "16 − 8 = 8. Hundreds: 2 left.", "282: circle False."], tools=[C(364, 82)],
         point="When a hundred is exchanged, the hundreds digit is 1 less.", student="“False. A hundred was exchanged, so the answer is 282.”",
         ell="Pre-teach “true” and “false” with a thumbs up and down.", tier2="Counters for 364: swap a hundred.",
-        watch="Agreeing with Sam. Response: “How many hundreds are left after the exchange?”"),
+        watch="Agreeing with Saad. Response: “How many hundreds are left after the exchange?”"),
     _gd(intro="In this problem a school spends money on books.", steps=["Take away: the money spent goes.", "Tens: 5 − 8? Exchange: 15 − 8 = 7.", "Hundreds: 3 − 2 = 1.", "QR 170 is left."], tools=[C(450, 280), {"k": "barmodel", "mode": "partwhole", "whole": 450, "parts": [280, "?"]}],
         point="Left after spending: the whole minus the part spent.", student="“QR 170 is left.”",
         ell="Pre-teach “spends” and “left” with play money.", tier2="Bar model: QR 450 split into 280 and ?.",
@@ -180,9 +180,9 @@ for p, g in zip(L["youdo"], [
         steps="1. Line up 62 under the T O. 2. Ones: 7 − 2 = 5. 3. Tens: 2 − 6? Exchange 1 hundred: 12 − 6 = 6. 4. Hundreds: 5 − 1 = 4. 5. 465.",
         tell="“Ones under ones. The 6 is 6 tens.”", ell="Frame: “I put 6 in the tens because it is worth 60.”", tier2="Shade the hundreds column of 62.",
         watch="Lining up 62 from the left. Response: “What is the 6 worth?”"),
-    _gd(intro="In this problem we find the right answer for Filip.", tools=[C(467, 148)], point="Filip did 8 − 7 in the ones; that is smaller from bigger.",
+    _gd(intro="In this problem we find the right answer for Faisal.", tools=[C(467, 148)], point="Faisal did 8 − 7 in the ones; that is smaller from bigger.",
         steps="1. Ones: 7 − 8? Exchange: 17 − 8 = 9. 2. Tens: 5 − 4 = 1. 3. Hundreds: 4 − 1 = 3. 4. Circle 319.",
-        tell="“Work it out first. Then circle.”", ell="Frame: “Filip did ___. Filip needed to exchange.”", tier2="Counters for 467.",
+        tell="“Work it out first. Then circle.”", ell="Frame: “Faisal did ___. Faisal needed to exchange.”", tier2="Counters for 467.",
         watch="Circling 321. Response: “Is 7 − 8 the same as 8 − 7?”"),
     _gd(intro="In this problem we check if a subtraction is true.", tools=[C(436, 218)], point="Work it out, then compare.",
         steps="1. Ones: 6 − 8? Exchange: 16 − 8 = 8. 2. Tens: 2 − 1 = 1. 3. Hundreds: 4 − 2 = 2. 4. 218: True.",
@@ -235,7 +235,7 @@ done(L, warm=[
         subcol(346, 125),
         subcol(583, 264),
         S(["Build 364. Take away 82: 2 ones from 4 ones, 8 tens from 6 tens? Not enough: exchange 1 hundred.", "16 tens − 8 tens = 8 tens. 2 hundreds left: 282."],
-          ["Write the column subtraction. Line up 82 under the tens and ones.", "Sam forgot the exchange: one hundred is gone."], "“Line up the ones. Exchange when you need to.”", [COL("-", 364, 82), PV(364)]),
+          ["Write the column subtraction. Line up 82 under the tens and ones.", "Saad forgot the exchange: one hundred is gone."], "“Line up the ones. Exchange when you need to.”", [COL("-", 364, 82), PV(364)]),
         subcol(450, 280, "riyals"),
     ],
     "youdo": [

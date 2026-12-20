@@ -15,7 +15,7 @@
   "26502c59d5": "Each long mark / is *100 g*. | 100, 200, 300, 400. / The mass is [400] g.",
   "22529f5558": "Look at the *unit* first. / 1 kg is 1,000 g. | 50 kg is heavier. / 750 g [<] 50 kg.",
   "73c0203e4d": "The kilograms are *the same*, / so I compare the grams. | 750 g > 600 g. / 12 kg 750 g [>] / 12 kg 600 g.",
-  "929d31ee6f": "Look at the *unit* first. / 1 kg is 1,000 g. | 1,000 g > 900 g. / Tiny's idea is [false].",
+  "f8156cf8ef": "Look at the *unit* first. / 1 kg is 1,000 g. | 1,000 g > 900 g. / Luay's idea is [false].",
   "23e241e9c7": "The side that goes *up* / is lighter. | The [apple] is lighter.",
   "6ccd9ea8e2": "*Same unit*, / so I compare the numbers. | 5 is greater than 2. / 5 kg [>] 2 kg.",
   "91a434df89": "Look at the *unit* first. / 1 kg is 1,000 g. | 3 kg is heavier. / 300 g [<] 3 kg.",
@@ -25,6 +25,6 @@
   "6ba5b4ec0b": "Each long mark / is *100 g*. | The mass is [600] g.",
   "2e066b3001": "I read each *dial*. | A is [300] g. / B is [700] g. / [B] is heavier.",
   "73b9b67b12": "The kilograms are *the same*, / so I compare the grams. | 400 g < 900 g. / 2 kg 400 g [<] / 2 kg 900 g.",
-  "7dfbc8a101": "Look at the *unit* first. / 1 kg is 1,000 g. | Kilograms are [heavier] / than grams. / 50 kg is [heavier] than 750 g."
+  "f1057fbaa9": "Look at the *unit* first. / 1 kg is 1,000 g. | Kilograms are [heavier] / than grams. / 50 kg is [heavier] than 750 g."
  }
 }

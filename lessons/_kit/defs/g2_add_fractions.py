@@ -67,9 +67,9 @@ L = dict(
     ido=[
         dict(prompt="Add. Use the bar.", svg=pic(NC(bar(7, [1, 2])), E((1, 7), "+", (2, 7), "=", (None, 7))), work="", a="3 sevenths",
              notes="DO: Shade 1 seventh (yellow). Shade 2 more sevenths (blue). Count the shaded parts: 3. SAY: “1 seventh and 2 more sevenths is 3 sevenths altogether.” ASK: “Did the parts change size?” (No: still sevenths.)"),
-        dict(prompt="Tiny adds. Do you agree? Circle.", svg=pic(NC(bar(7, [2, 4])), says("Tiny", [(2, 7), "+", (4, 7), "=", (6, 14)], w=330, fs=26)),
+        dict(prompt="Rashid adds. Do you agree? Circle.", svg=pic(NC(bar(7, [2, 4])), says("Rashid", [(2, 7), "+", (4, 7), "=", (6, 14)], w=330, fs=26)),
              work=choices(["Yes", "No"]), a="No. The total is 6 sevenths",
-             notes="ASK: “Tiny added 7 + 7 = 14. Look at the bar: are there 14 parts?” (No, 7.) SAY: “2 coins and 4 coins is 6 coins, not 6 bags. 2 sevenths and 4 sevenths is 6 sevenths.”"),
+             notes="ASK: “Rashid added 7 + 7 = 14. Look at the bar: are there 14 parts?” (No, 7.) SAY: “2 coins and 4 coins is 6 coins, not 6 bags. 2 sevenths and 4 sevenths is 6 sevenths.”"),
     ],
     wedo=[
         dict(prompt="Add. Use the bar.", svg=pic(NC(bar(9, [2, 4])), E((2, 9), "+", (4, 9), "=", (None, None))), work="", a="6 ninths",
@@ -121,7 +121,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts: add these</li><li><b>denominator</b> = the kind of part: it stays the same</li><li><b>total</b> = the answer when we add</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts is the whole split into?”</li><li>“How many parts are you adding?”</li><li>“Why do we add the numerators but not the denominators?”</li></ul>
 <h4>Routine</h4><p>Read it, shade it, count the parts, say the stem, write it. Read fractions as words (“2 fifths”), not “2 over 5”.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>1 seventh and 2 more sevenths on one bar: 3 sevenths.</li><li>Tiny's mistake (6 fourteenths): the bar still has 7 parts.</li><li>Name the rule: add the numerators, keep the denominator.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>1 seventh and 2 more sevenths on one bar: 3 sevenths.</li><li>Rashid's mistake (6 fourteenths): the bar still has 7 parts.</li><li>Name the rule: add the numerators, keep the denominator.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds the denominators:</b> “Count the parts in the bar. Are there 14?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A shades on the bar or jumps on the line, B says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Draws a new bar for each fraction:</b> “Add the second part onto the SAME bar.”</li><li><b>Number line: counts the ticks from 1:</b> “Start at 0. Count the jumps.”</li></ul>
@@ -129,7 +129,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add the numerators and keep the denominator on a bar. Leave the missing numerator and 3 fractions (★★★) until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 eighths + 2 eighths = 7 eighths. Shows: adds the numerators, keeps the denominator.</li><li>2 fifths + 1 fifth = 3 tenths? False: 3 fifths. Shows: catches the “add the denominators” error.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 2 sevenths + 4 sevenths = 6 fourteenths. “Do you agree? How do you know?” (No: 6 sevenths.)</p>""",
+<h4>Show call</h4><p>Show Rashid's 2 sevenths + 4 sevenths = 6 fourteenths. “Do you agree? How do you know?” (No: 6 sevenths.)</p>""",
     "Sheet": sheet_guide("“___ sevenths and ___ more sevenths is ___ sevenths altogether.” “I add the numerators. The denominator stays the same.”",
                          "Fraction strips, a fraction number line, colored pencils."),
 }
@@ -162,12 +162,12 @@ finish(L, {
              say="“Did the parts change size?”", student="“1 seventh and 2 more sevenths is 3 sevenths altogether.”",
              ell="Point to the numerator and the denominator as you say them.", tier2="Fold a paper strip into 7; shade with 2 colors.",
              watch="Writing 3 over 14. Response: “Count the parts in the bar. Are there 14?”", tools=[FB(7, 3)]),
-        dict(intro="In this problem we check Tiny's answer.",
-             point="Tiny added the denominators. The bar has 7 parts, not 14: 2 sevenths and 4 sevenths is 6 sevenths.",
+        dict(intro="In this problem we check Rashid's answer.",
+             point="Rashid added the denominators. The bar has 7 parts, not 14: 2 sevenths and 4 sevenths is 6 sevenths.",
              steps=["Look at the bar: 7 equal parts.", "Count the shaded parts: 6.", "Circle No.", "Say: 6 sevenths."],
              say="“2 coins and 4 coins is 6 coins. Is it 6 bags?”", student="“No. 2 sevenths and 4 sevenths is 6 sevenths.”",
-             ell="Frame: “No, because the parts are still ___.”", tier2="Lay 2 strips of 7 side by side: Tiny's answer needs 14 parts.",
-             watch="Agreeing with Tiny. Response: “How many parts does the bar have?”", tools=[FB(7, 6)]),
+             ell="Frame: “No, because the parts are still ___.”", tier2="Lay 2 strips of 7 side by side: Rashid's answer needs 14 parts.",
+             watch="Agreeing with Rashid. Response: “How many parts does the bar have?”", tools=[FB(7, 6)]),
     ],
     "wedo": [
         dict(intro="In this problem we add 2 ninths and 4 ninths.", point="Add the numerators: 2 + 4 = 6. Ninths stay ninths.",
@@ -316,7 +316,7 @@ _add_support(L, {
     ],
     "ido": [_fs(7, 1, 2),
             _S(["Lay one strip of 7 parts.", "Cover 2, then 4 more: 6 covered.", "Count the parts in the strip: still 7, not 14."],
-               ["Draw one bar of 7 parts. Shade 2 and 4.", "Write 6 over 7. Compare with Tiny's 6 over 14."],
+               ["Draw one bar of 7 parts. Shade 2 and 4.", "Write 6 over 7. Compare with Rashid's 6 over 14."],
                "“We did not make new parts. The bar still has 7.”", [FB(7, 6)])],
     "wedo": [_fs(9, 2, 4),
              _S(["Take a strip of 5 parts.", "Cover 2 parts, then 1 more.", "The whole is the covered parts: 3 fifths."], ["Draw the part-whole model.", "Add the numerators of the parts: 2 + 1 = 3."],

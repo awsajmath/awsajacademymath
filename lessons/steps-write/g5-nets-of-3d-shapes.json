@@ -1,0 +1,145 @@
+{
+ "warm-1": {
+  "goal": "We find: 1/4 of 80.",
+  "steps": [
+   "Draw a bar for 80 in 4 equal parts.",
+   "1/4 is 1 part. Find 80 ÷ 4 = 20.",
+   "So 1/4 of 80 is 20."
+  ],
+  "why": "4 equal parts of 20 make 80.",
+  "say": [
+   "1/4 is 1 part.",
+   "80 ÷ 4 = 20.",
+   "1/4 of 80 is 20."
+  ],
+  "answer": "1/4 of 80 is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: how many squares are in the net of a cube.",
+  "steps": [
+   "The net folds up to make a cube. Each square becomes one face.",
+   "Count the squares in the long row: 4.",
+   "Count the square above it and the square below it: 2.",
+   "Add the 2 numbers.",
+   "So 4 + 2 = 6. The net of a cube has 6 squares."
+  ],
+  "why": "Each square in the net becomes one face of the cube.",
+  "say": [
+   "4 in the row.",
+   "1 above, 1 below.",
+   "4 + 2 = 6."
+  ],
+  "answer": "The net of a cube has 6 squares.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "pre-2": {
+  "goal": "We find: what shape the faces of a cube are.",
+  "steps": [
+   "Look at one face of the cube.",
+   "Count its sides: 4. Count its corners: 4.",
+   "The sides are the same length. The corners are right angles.",
+   "So the faces of a cube are squares."
+  ],
+  "why": "A shape with 4 equal sides and 4 right angles is a square.",
+  "say": [
+   "4 sides the same length.",
+   "4 right angles.",
+   "Each face is a square."
+  ],
+  "answer": "The faces of a cube are squares."
+ },
+ "youdo-4": {
+  "goal": "We find: how many rectangles and triangles are in the net.",
+  "steps": [
+   "Each shape in the net becomes one face of the prism.",
+   "Tick each rectangle in the net. Count the ticks.",
+   "Tick each triangle in the net. Count the ticks.",
+   "So the net has 3 rectangles and 2 triangles."
+  ],
+  "why": "Each face of a triangular prism is one shape in its net.",
+  "say": [
+   "Each shape is one face.",
+   "3 rectangles and 2 triangles."
+  ],
+  "answer": "3 rectangles and 2 triangles."
+ },
+ "warm-2": {
+  "goal": "We find: the next number after 19.",
+  "steps": [
+   "The rule is add 4. Each number is 4 more.",
+   "Check: 7 + 4 = 11. 11 + 4 = 15.",
+   "Add 4 to 19: 19 + 4 = 23.",
+   "So the next number is 23."
+  ],
+  "why": "The pattern makes the same jump of 4 every time.",
+  "say": [
+   "The rule is add 4.",
+   "19 + 4 = 23."
+  ],
+  "answer": "The next number is 23."
+ },
+ "warm-3": {
+  "goal": "We find: the mean of 4, 6 and 8.",
+  "steps": [
+   "Add all the numbers: 4 + 6 + 8 = 18.",
+   "There are 3 numbers.",
+   "Share the total equally: 18 ÷ 3 = 6.",
+   "So the mean is 6."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "4 + 6 + 8 = 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "The mean is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: how many faces are in the net.",
+  "steps": [
+   "The net folds up to make a cube. Each square becomes one face.",
+   "Count the squares in the long row: 4.",
+   "Count the square above it and the square below it: 2.",
+   "Add the 2 numbers.",
+   "So 4 + 2 = 6. The net has 6 faces."
+  ],
+  "why": "Each square in the net becomes one face of the cube.",
+  "say": [
+   "4 in the row.",
+   "1 above, 1 below.",
+   "4 + 2 = 6."
+  ],
+  "answer": "6 faces."
+ }
+}

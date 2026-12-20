@@ -11,7 +11,7 @@
   "a8041d9c5f": "Equal groups, total unknown: / I *multiply*. / A total shared: I *divide*. | 4 bags of 6: / 4 × 6 = [24].",
   "abc68df4b0": "*Equal groups*, / total unknown: / I multiply. | 15 × 32 = [480]. / There are [480] players.",
   "0e86bc65cd": "A *part* is unknown, / so I subtract. | 480 − 378 = [102]. / [102] players scored 0.",
-  "ca23b72eb2": "I *divide* the total / into groups of 4. / 3 left over is not a bag. | 615 ÷ 4 = [153] r [3]. / Ron fills [153] bags.",
+  "b70d39999a": "I *divide* the total / into groups of 4. / 3 left over is not a bag. | 615 ÷ 4 = [153] r [3]. / Rashid fills [153] bags.",
   "ab92c17afb": "I *divide* the total / into groups of 6. / The *remainder* is left over. | 735 ÷ 6 = [122] r [3]. / [122] full boxes, / [3] pencils left over.",
   "059bca46ce": "6 people still need a seat. / *Needed* means round up. | 150 ÷ 8 = 18 r 6. / They need [19] tables.",
   "e0d3ea329d": "*Two steps*. / First 1 box, / then 24 boxes. | 6 × 3 = [18]. / 18 × 24 = [432] bottles.",

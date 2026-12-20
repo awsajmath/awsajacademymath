@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Count the counters in each column, from left to right.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Majid right?",
    "look_for": {
     "right": "False: 308,105. The ten thousands place is empty, so write 0.",
     "mistake": "Says true: skips the empty ten thousands column."

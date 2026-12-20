@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's count the squares in each shape.", "ask": "Which shape covers more squares?", "look_for": {"right": "9 and 8. A > B.", "mistake": "Writes A < B: B is longer, so it looks bigger."}},
   {"n": 11, "say": "Let's count both shapes carefully.", "ask": "How many squares are in B?", "look_for": {"right": "12 and 12. A = B.", "mistake": "Writes A > B because A is taller."}},
   {"n": 12, "say": "Count each shape, then order them, smallest first.", "ask": "Which shape covers the fewest squares?", "look_for": {"right": "C (8), A (10), B (12)", "mistake": "Orders the shapes by how wide they look."}},
-  {"n": 13, "say": "Tiny says A is longer, so A has the greater area.", "ask": "How many squares does each shape cover?", "look_for": {"right": "No. A covers 7 squares and B covers 9.", "mistake": "Agrees with Tiny: judges by length."}},
+  {"n": 13, "say": "Rashid says A is longer, so A has the greater area.", "ask": "How many squares does each shape cover?", "look_for": {"right": "No. A covers 7 squares and B covers 9.", "mistake": "Agrees with Rashid: judges by length."}},
   {"n": 14, "say": "In this problem we find the greater area.", "ask": "What do you do first?", "look_for": {"right": "B (8 squares; A has 6)", "mistake": "Circles A."}},
   {"n": 15, "say": "In this problem we find the smaller area.", "ask": "What do you do first?", "look_for": {"right": "B (5 squares; A has 7)", "mistake": "Circles the greater one."}},
   {"n": 16, "say": "In this problem we find the area of a shaded shape.", "ask": "What do you do first?", "look_for": {"right": "30 square units", "mistake": "Misses a row."}},

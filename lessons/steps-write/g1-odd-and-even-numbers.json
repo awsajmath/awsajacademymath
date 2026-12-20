@@ -1,0 +1,258 @@
+{
+ "warm-3": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 4 + 4 = ?",
+  "steps": [
+   "Start at 4.",
+   "Count on 4: 5, 6, 7, 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "4 + 4 is a double. 4 and 4 more make 8.",
+  "say": [
+   "Start at 4.",
+   "Count on 4.",
+   "4 + 4 = 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: the ones digit in 47.",
+  "steps": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "So the ones digit is 7."
+  ],
+  "why": "47 is 4 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 47.",
+   "The last digit tells the ones.",
+   "The ones digit is 7."
+  ],
+  "answer": "The ones digit is 7."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 3 = ?",
+  "steps": [
+   "Turn it: 10 × 3 = 3 × 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 10 × 3 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "10 × 3 = 30."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
+   "6 o’clock: no. The long hand is not on 12.",
+   "Half past 6: yes.",
+   "So circle half past 6."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 6."
+  ],
+  "answer": "The time is half past 6. Circle half past 6."
+ },
+ "exit-0": {
+  "goal": "We decide: is 18 odd or even.",
+  "steps": [
+   "Draw 18 dots in pairs. Draw a loop round each pair.",
+   "Count the pairs: 9 pairs.",
+   "No dot is left over.",
+   "So 18 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "18 is even."
+  ],
+  "answer": "18 is even.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is a number that ends in 5 odd or even.",
+  "steps": [
+   "The number ends in 5. The ones digit is 5.",
+   "The tens are always in pairs.",
+   "Draw 5 dots in pairs: 2 pairs. 1 dot is left over.",
+   "So 5 is odd, and the number is odd."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "The ones digit is 5.",
+   "5 is odd.",
+   "The number is odd."
+  ],
+  "answer": "The number is odd."
+ },
+ "ido-0": {
+  "goal": "We decide: is 12 odd or even.",
+  "steps": [
+   "Put 12 dots in pairs: 2 in each column.",
+   "Count the pairs: 6 pairs.",
+   "No dot is left over.",
+   "So 12 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "12 is even."
+  ],
+  "answer": "12 is even."
+ },
+ "ido-1": {
+  "goal": "We decide: is 13 odd or even.",
+  "steps": [
+   "Put 13 dots in pairs: 2 in each column.",
+   "Count the pairs: 6 pairs.",
+   "1 dot is left over.",
+   "So 13 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "13 is odd."
+  ],
+  "answer": "13 is odd."
+ },
+ "wedo-0": {
+  "goal": "We decide: is 9 odd or even.",
+  "steps": [
+   "Draw 9 dots in pairs. Draw a loop round each pair.",
+   "Count the pairs: 4 pairs.",
+   "1 dot is left over.",
+   "So 9 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "9 is odd."
+  ],
+  "answer": "9 is odd."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 16 odd or even.",
+  "steps": [
+   "Put 16 dots in pairs: 2 in each column.",
+   "Count the pairs: 8 pairs.",
+   "No dot is left over.",
+   "So 16 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "16 is even."
+  ],
+  "answer": "16 is even."
+ },
+ "youdo-0": {
+  "goal": "We decide: is 8 odd or even.",
+  "steps": [
+   "Put 8 dots in pairs: 2 in each column.",
+   "Count the pairs: 4 pairs.",
+   "No dot is left over.",
+   "So 8 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "8 is even."
+  ],
+  "answer": "8 is even."
+ },
+ "youdo-1": {
+  "goal": "We decide: is 11 odd or even.",
+  "steps": [
+   "Put 11 dots in pairs: 2 in each column.",
+   "Count the pairs: 5 pairs.",
+   "1 dot is left over.",
+   "So 11 is odd."
+  ],
+  "why": "1 dot has no partner, so the number is odd.",
+  "say": [
+   "I make pairs.",
+   "1 dot is left over.",
+   "11 is odd."
+  ],
+  "answer": "11 is odd."
+ },
+ "youdo-2": {
+  "goal": "We decide: is 10 odd or even.",
+  "steps": [
+   "Draw 10 dots in pairs. Draw a loop round each pair.",
+   "Count the pairs: 5 pairs.",
+   "No dot is left over.",
+   "So 10 is even."
+  ],
+  "why": "Every dot has a partner, so the number is even.",
+  "say": [
+   "I make pairs.",
+   "No dot is left over.",
+   "10 is even."
+  ],
+  "answer": "10 is even."
+ },
+ "ido-2": {
+  "goal": "We decide: is 38 odd or even.",
+  "steps": [
+   "Look at the ones digit of 38. It is 8.",
+   "The tens are always in pairs.",
+   "Draw 8 dots in pairs: 4 pairs. No dot is left over.",
+   "So 8 is even, and 38 is even."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 8.",
+   "38 is even."
+  ],
+  "answer": "38 is even."
+ },
+ "youdo-4": {
+  "goal": "We find: the ones digit of 45. We decide: odd or even.",
+  "steps": [
+   "Look at the ones digit of 45. It is 5.",
+   "The tens are always in pairs.",
+   "Draw 5 dots in pairs: 2 pairs. 1 dot is left over.",
+   "So 5 is odd, and 45 is odd."
+  ],
+  "why": "The tens always make pairs, so only the ones digit tells odd or even.",
+  "say": [
+   "Look at the ones digit.",
+   "The ones digit is 5.",
+   "45 is odd."
+  ],
+  "answer": "The ones digit is 5. 45 is odd."
+ }
+}

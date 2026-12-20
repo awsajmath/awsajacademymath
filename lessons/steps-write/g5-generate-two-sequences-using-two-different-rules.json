@@ -1,0 +1,269 @@
+{
+ "warm-2": {
+  "goal": "We find: 2/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "Find 1 part: 35 ÷ 5 = 7.",
+   "2/5 is 2 parts: 2 × 7 = 14.",
+   "So 2/5 of 35 = 14."
+  ],
+  "why": "1 part is 7, and 2/5 is 2 parts: 2 × 7 = 14.",
+  "say": [
+   "1 part: 35 ÷ 5 = 7.",
+   "2 parts: 2 × 7 = 14.",
+   "2/5 of 35 is 14."
+  ],
+  "answer": "2/5 of 35 = 14."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "warm-1": {
+  "goal": "We find: 5,349 rounded to the nearest hundred.",
+  "steps": [
+   "5,349 is between 5,300 and 5,400.",
+   "Mark halfway: 5,350.",
+   "5,349 is before halfway.",
+   "5,349 is nearer 5,300 than 5,400.",
+   "So 5,349 rounds to 5,300."
+  ],
+  "why": "5,349 is before halfway, 5,350, so it is nearer 5,300.",
+  "say": [
+   "5,349 is between 5,300 and 5,400.",
+   "It is before halfway.",
+   "5,349 rounds to 5,300."
+  ],
+  "answer": "5,349 rounds to 5,300."
+ },
+ "warm-3": {
+  "goal": "We find: 4,750 + 3,080.",
+  "steps": [
+   "Write 4,750 and 3,080 in columns, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 5 + 8 = 13. Exchange 10 tens for 1 hundred. Write 3.",
+   "Hundreds: 7 + 0 + the exchanged 1 = 8.",
+   "So thousands: 4 + 3 = 7. 4,750 + 3,080 = 7,830."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "1 exchange.",
+   "4,750 + 3,080 = 7,830."
+  ],
+  "answer": "4,750 + 3,080 = 7,830."
+ },
+ "exit-0": {
+  "goal": "We find: the first 4 terms of add 4 and add 8.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 4.",
+   "0 + 4 = 4. 4 + 4 = 8. 8 + 4 = 12.",
+   "Pattern B starts at 0. The rule is add 8.",
+   "0 + 8 = 8. 8 + 8 = 16. 16 + 8 = 24.",
+   "So A is 0, 4, 8, 12, and B is 0, 8, 16, 24."
+  ],
+  "why": "Each rule is used again and again from the same start.",
+  "say": [
+   "Both start at 0.",
+   "Add 4: 0, 4, 8, 12.",
+   "Add 8: 0, 8, 16, 24."
+  ],
+  "answer": "Add 4: 0, 4, 8, 12. Add 8: 0, 8, 16, 24.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the next terms of the add 3 pattern.",
+  "steps": [
+   "Start at 0. The rule is add 3.",
+   "0 + 3 = 3. 3 + 3 = 6.",
+   "6 + 3 = 9. 9 + 3 = 12.",
+   "So the pattern is 0, 3, 6, 9, 12."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "I start at 0.",
+   "I add 3 again and again.",
+   "0, 3, 6, 9, 12."
+  ],
+  "answer": "0, 3, 6, 9, 12"
+ },
+ "ido-1": {
+  "goal": "We find: the terms of the add 3 and add 6 patterns.",
+  "steps": [
+   "Pattern A starts at 0. The rule is add 3.",
+   "A: 0, 3, 6, 9, 12.",
+   "Pattern B starts at 0. The rule is add 6.",
+   "B: 0, 6, 12, 18, 24.",
+   "So add 3 makes 0, 3, 6, 9, 12. Add 6 makes 0, 6, 12, 18, 24."
+  ],
+  "why": "Each rule is used again and again from the same start.",
+  "say": [
+   "Both start at 0.",
+   "Add 3: 0, 3, 6, 9, 12.",
+   "Add 6: 0, 6, 12, 18, 24."
+  ],
+  "answer": "Add 3: 0, 3, 6, 9, 12. Add 6: 0, 6, 12, 18, 24."
+ },
+ "ido-2": {
+  "goal": "We find: how many times the A term each B term is.",
+  "steps": [
+   "Look at one column: A is 3, B is 6.",
+   "2 × 3 = 6.",
+   "Check another column: 2 × 6 = 12.",
+   "Check: 2 × 9 = 18.",
+   "So each B term is 2 times the A term."
+  ],
+  "why": "Add 6 is two jumps of 3, so each B term is double.",
+  "say": [
+   "Look down the column.",
+   "3 to 6, 6 to 12.",
+   "Each B term is 2 times."
+  ],
+  "answer": "Each Add 6 term is 2 times the Add 3 term (3 → 6, 6 → 12, 9 → 18)."
+ },
+ "pre-0": {
+  "goal": "We find: the next number after 12.",
+  "steps": [
+   "Find the jump: 4 to 8 is + 4.",
+   "Check: 8 to 12 is + 4.",
+   "Make the same jump: 12 + 4 = 16.",
+   "So the next number is 16."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "I find the jump.",
+   "The jump is 4.",
+   "4, 8, 12, 16."
+  ],
+  "answer": "The next number is 16."
+ },
+ "pre-1": {
+  "goal": "We find: the rule of the pattern.",
+  "steps": [
+   "Find the jump: 5 to 10 is + 5.",
+   "Check: 10 to 15 is + 5. 15 to 20 is + 5.",
+   "Each jump is 5. The numbers go up.",
+   "So the rule is add 5."
+  ],
+  "why": "The rule is the same jump every time.",
+  "say": [
+   "The rule is what I do.",
+   "From 5 to 10, add 5.",
+   "The rule is add 5."
+  ],
+  "answer": "The rule is add 5."
+ },
+ "wedo-0": {
+  "goal": "We find: both patterns, and how many times A each B term is.",
+  "steps": [
+   "A starts at 0, add 2: 0, 2, 4, 6, 8.",
+   "B starts at 0, add 4: 0, 4, 8, 12, 16.",
+   "Compare one column: 2 × 2 = 4.",
+   "Check another column: 2 × 4 = 8.",
+   "So A is 0, 2, 4, 6, 8; B is 0, 4, 8, 12, 16; 2 times."
+  ],
+  "why": "Add 4 is two jumps of 2, so each B term is double.",
+  "say": [
+   "Both start at 0.",
+   "Compare terms in one column.",
+   "Each B term is 2 times."
+  ],
+  "answer": "A: 0, 2, 4, 6, 8. B: 0, 4, 8, 12, 16. Each B term is 2 times the A term."
+ },
+ "wedo-1": {
+  "goal": "We find: both patterns, and how many times A each B term is.",
+  "steps": [
+   "A starts at 0, add 1: 0, 1, 2, 3, 4.",
+   "B starts at 0, add 5: 0, 5, 10, 15, 20.",
+   "Compare one column: 5 × 1 = 5.",
+   "Check another column: 5 × 2 = 10.",
+   "So A is 0, 1, 2, 3, 4; B is 0, 5, 10, 15, 20; 5 times."
+  ],
+  "why": "Add 5 is five jumps of 1, so each B term is 5 times A.",
+  "say": [
+   "Both start at 0.",
+   "Compare terms in one column.",
+   "Each B term is 5 times."
+  ],
+  "answer": "A: 0, 1, 2, 3, 4. B: 0, 5, 10, 15, 20. Each B term is 5 times the A term."
+ },
+ "youdo-0": {
+  "goal": "We find: the next terms of the add 5 pattern.",
+  "steps": [
+   "Start at 0. The rule is add 5.",
+   "0 + 5 = 5. 5 + 5 = 10.",
+   "10 + 5 = 15.",
+   "15 + 5 = 20.",
+   "So the next terms are 15 and 20."
+  ],
+  "why": "Each number is 5 more than the one before.",
+  "say": [
+   "I start at 0.",
+   "I add 5 again and again.",
+   "0, 5, 10, 15, 20."
+  ],
+  "answer": "The next terms are 15 and 20."
+ },
+ "youdo-1": {
+  "goal": "We find: both patterns, and how many times A each B term is.",
+  "steps": [
+   "A starts at 0, add 4: 0, 4, 8, 12, 16.",
+   "B starts at 0, add 12: 0, 12, 24, 36, 48.",
+   "Compare one column: 3 × 4 = 12.",
+   "Check another column: 3 × 8 = 24.",
+   "So A is 0, 4, 8, 12, 16; B is 0, 12, 24, 36, 48; 3 times."
+  ],
+  "why": "Add 12 is three jumps of 4, so each B term is 3 times A.",
+  "say": [
+   "Both start at 0.",
+   "12 is 3 jumps of 4.",
+   "Each B term is 3 times."
+  ],
+  "answer": "A: 0, 4, 8, 12, 16. B: 0, 12, 24, 36, 48. Each B term is 3 times the A term."
+ },
+ "youdo-2": {
+  "goal": "We find: how many times the A term each B term is.",
+  "steps": [
+   "Look at one column: A is 5, B is 10.",
+   "2 × 5 = 10.",
+   "Check another column: 2 × 10 = 20.",
+   "So each B term is 2 times the A term."
+  ],
+  "why": "Add 10 is two jumps of 5, so each B term is double.",
+  "say": [
+   "Compare in the same column.",
+   "10 is 2 jumps of 5.",
+   "Each B term is 2 times."
+  ],
+  "answer": "Each B term is 2 times the A term."
+ },
+ "youdo-3": {
+  "goal": "We find: each rule, and how the columns compare.",
+  "steps": [
+   "Pattern A: 0, 6, 12. 6 to 12 is + 6.",
+   "Pattern B: 0, 12, 24. 12 to 24 is + 12.",
+   "Compare one column: 2 × 6 = 12.",
+   "So A is add 6, B is add 12. Each B term is 2 times A."
+  ],
+  "why": "The rule is the jump between terms in each row.",
+  "say": [
+   "The jump is the rule.",
+   "A is add 6.",
+   "B is add 12.",
+   "Each B term is 2 times."
+  ],
+  "answer": "Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term."
+ }
+}

@@ -13,7 +13,7 @@
   "c69ed79835": "A turned square / is *still a square*. / 4 sides, all the same. | [A] and [C] / are squares.",
   "a4406d59c5": "A circle is *round* / all the way. / It is not stretched. | [A] and [D] / are circles.",
   "127dcbbc1d": "*3 sides* / make a triangle. | [A] and [C] / have 3 sides.",
-  "1a5ab0f25a": "A triangle has / *3 sides*. | It has [5] sides. / It is [false].",
+  "8ff81a8e16": "A triangle has / *3 sides*. | It has [5] sides. / It is [false].",
   "4102ef0943": "A *face* is flat. / The end of the can / is round. | I see / [a circle].",
   "61c4492685": "A circle is *round* / all the way. | It is [a circle].",
   "55d1f8c868": "A *rectangle* has 4 sides: / 2 long, 2 short. | It is [a rectangle].",
@@ -23,7 +23,7 @@
   "b132f03665": "A square has 4 sides, / *all the same*. | [B] and [C] / are squares.",
   "9e3fc21a7e": "Sides give the *name*. / Turn does not change it. | [2] triangles, / [2] squares, / [2] rectangles, [2] circles.",
   "9920f0946d": "A long thin triangle / is *still a triangle*. | It has [3] sides. / It is [a triangle].",
-  "ac4eb3fc73": "Turning does not / change the *name*. | [4] sides, all the same. / It is [a square]. / It is [false].",
+  "7d059b6f04": "Turning does not / change the *name*. | [4] sides, all the same. / It is [a square]. / It is [false].",
   "e8ebfe9091": "Count the sides. / *3 sides* make a triangle. | [B] and [C] / have 3 sides.",
   "cf5e57ad5a": "The *faces* of a cube / are squares. | I see / [a square]."
  }

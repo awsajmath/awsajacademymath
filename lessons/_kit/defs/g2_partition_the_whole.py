@@ -40,9 +40,9 @@ L = dict(
              notes="SAY: 'The whole is divided into 4 equal parts. All 4 are shaded.' Write 4/4. 'When the numerator and the denominator are the same, the fraction is 1 whole.'"),
         dict(prompt="Complete. Use the bar.", svg=vstack(SB(3, [1, 2]), xeq(["1", "=", (1, 3), "+", (None, None)], fs=36, write=True), gap=14), work="", a="2/3",
              notes="DO: point to the yellow part: 1 third. 'How many thirds are left?' Count: 2. SAY: '1 = 1/3 + 2/3. Say it the other way: 1 = 2/3 + 1/3.'"),
-        dict(prompt="Mo eats 3/7 of the dates. Dora eats the rest. Find the fraction Dora eats.", svg=vstack(SB(7, [3]), xeq([(3, 7), "+", (None, None), "=", "1"], fs=36, write=True), gap=14),
+        dict(prompt="Mo eats 3/7 of the dates. Dana eats the rest. Find the fraction Dana eats.", svg=vstack(SB(7, [3]), xeq([(3, 7), "+", (None, None), "=", "1"], fs=36, write=True), gap=14),
              work="", a="4/7",
-             notes="THINK ALOUD: 'The whole bag is 1, that is 7 sevenths. Mo has 3 sevenths. How many more sevenths to make 7 sevenths?' 3 + 4 = 7. 'Dora eats 4/7.'"),
+             notes="THINK ALOUD: 'The whole bag is 1, that is 7 sevenths. Mo has 3 sevenths. How many more sevenths to make 7 sevenths?' 3 + 4 = 7. 'Dana eats 4/7.'"),
     ],
     wedo=[
         dict(prompt="Complete. Use the bar.", svg=vstack(SB(5, [2]), xeq(["1", "=", (2, 5), "+", (None, None)], fs=36, write=True), gap=14), work="", a="3/5",
@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Complete. Use the bar.", svg=vstack(SB(6, [1, 2]), xeq(["1", "=", (1, 6), "+", (2, 6), "+", (None, None)], fs=28, write=True), gap=14), work="", a="3/6"),
         dict(stars=3, prompt="A class has 28 children. 12/28 drink milk. 9/28 drink water. The rest drink juice. What fraction drink juice?",
              svg="", work=True, multistep=True, a="7/28 (12 + 9 = 21, and 21 + 7 = 28)"),
-        dict(stars=3, prompt="Tiny says 3/8 + 3/8 = 1. True or false? Explain why.", svg=vstack(SB(8, [3]), xeq([(3, 8), "+", (None, None), "=", "1"], fs=36, write=True), gap=14), work=TF, a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
+        dict(stars=3, prompt="Rania says 3/8 + 3/8 = 1. True or false? Explain why.", svg=vstack(SB(8, [3]), xeq([(3, 8), "+", (None, None), "=", "1"], fs=36, write=True), gap=14), work=TF, a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", svg=xeq([(5, 9), "+", (None, None), "=", "1"], fs=44, write=True), work="", a="4/9"),
@@ -95,7 +95,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it: 1</li><li><b>partition</b> = split into parts</li><li><b>denominator</b> = how many equal parts in 1 whole</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts is the whole split into?”</li><li>“What do you notice when the numerator and the denominator are the same?”</li><li>“You have ___ sevenths. How many more to make a whole?”</li></ul>
 <h4>Routine</h4><p>Read it, shade it, say “shaded, not shaded”, write the sum.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>All 4 quarters shaded: 4/4 = 1.</li><li>Partition 1 into 1 third and 2 thirds; say it both ways.</li><li>Mo and Dora: find the missing part to make 1.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>All 4 quarters shaded: 4/4 = 1.</li><li>Partition 1 into 1 third and 2 thirds; say it both ways.</li><li>Mo and Dana: find the missing part to make 1.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing the same fraction as the missing part (3/7 + 3/7):</b> “Shade 3. How many parts are left?”</li><li><b>Adding the denominators (3/7 + 4/7 = 7/14):</b> “Same parts, so the denominator stays. Add only the numerators.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the shaded parts, partner B counts the parts not shaded; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Says 6/6 is not 1:</b> “Every part is shaded. That is the whole.”</li><li><b>Missing a way with quarters:</b> “Start at 1 quarter and go in order.”</li></ul>
@@ -139,10 +139,10 @@ for p, g in zip(L["ido"], [
         point="1 = 1/3 + 2/3 because the 3 parts together are the whole bar.", say="“1 whole is 1 third and 2 thirds.”",
         student="“1 = 1/3 + 2/3. 1 = 2/3 + 1/3.”", ell="Frame: “1 whole is ___ and ___.”", tier2="Color a 3-part strip in 2 colors.",
         watch="Writing 2/6 (adds the denominators). Response: “The parts are still thirds.”"),
-    _gd(intro="In this problem Mo and Dora share a bag of dates.", steps=["The bag is 1 whole: 7 sevenths.", "Mo eats 3 sevenths.", "7 − 3 = 4.", "Dora eats 4 sevenths."],
+    _gd(intro="In this problem Mo and Dana share a bag of dates.", steps=["The bag is 1 whole: 7 sevenths.", "Mo eats 3 sevenths.", "7 − 3 = 4.", "Dana eats 4 sevenths."],
         tools=[FBT(7, 3), {"k": "barmodel", "mode": "partwhole", "whole": "1", "parts": ["3/7", "?"]}],
         point="The missing part is the parts left in the whole: numerators make 7.", say="“You have 3 sevenths. How many more to make a whole?”",
-        student="“Mo has 3 sevenths, so Dora has 4 more sevenths.”", ell="Pre-teach “the rest” (all the others). Act it out with 7 cubes.", tier2="7 cubes in a bag: take 3, count the rest.",
+        student="“Mo has 3 sevenths, so Dana has 4 more sevenths.”", ell="Pre-teach “the rest” (all the others). Act it out with 7 cubes.", tier2="7 cubes in a bag: take 3, count the rest.",
         watch="Writing 3/7 again. Response: “Shade 3. How many parts are left?”"),
 ]): p["guide"] = g
 
@@ -192,7 +192,7 @@ for p, g in zip(L["youdo"], [
         tell="“Use the grid paper. Do 2 steps: add, then find what is left.”",
         ell="Pre-teach milk, water, juice with pictures. Frame: “___ drink juice.”", tier2="A bar of 28 squares on the grid: color 12, then 9.",
         watch="Writing 21/28 (stops after step 1). Response: “21 drink milk or water. How many drink juice?”", reveals="A multi-step problem. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny's sum.", tools=[FBT(8, 3)], point="3 + 3 = 6, not 8: Tiny needs 5 eighths.",
+    _gd(intro="In this problem we check Rania's sum.", tools=[FBT(8, 3)], point="3 + 3 = 6, not 8: Rania needs 5 eighths.",
         steps="1. 3 + 3 = 6 eighths. 2. 1 whole is 8 eighths. 3. Circle False. 4. Write 5 over 8.", tell="“How many eighths make 1 whole?”",
         ell="Frame: “False. 3/8 + 5/8 = 1.”", tier2="Shade 3 eighths, then count the rest.", watch="Circling True. Response: “Shade 3 eighths twice. Is the bar full?”",
         reveals="Knows the parts must add to the denominator. Skip if overloaded."),
@@ -284,7 +284,7 @@ _add_support(L, {
                _S(["Put a cube on each part of the bar.", "Count the cubes: 8."], ["Touch each space, not the lines.", "Count to 8."], "“Count the parts, not the lines.”", [FBT(8, 0)])],
     "ido": [_S(["Take a strip of 4 parts.", "Cover all 4.", "The whole strip is covered: 1 whole."], ["Draw a bar of 4. Shade all 4.", "Write 4 over 4 = 1."],
                "“All the parts: the whole.”", [FBT(4, 4)]),
-            _miss(3, 1), _miss(7, 3, "Act it out: 7 dates (cubes) in a bag; Mo takes 3, Dora has the rest.")],
+            _miss(3, 1), _miss(7, 3, "Act it out: 7 dates (cubes) in a bag; Mo takes 3, Dana has the rest.")],
     "wedo": [_miss(5, 2), _miss(8, 5),
              _S(["Take a strip of 6 parts.", "Cover all 6: the whole strip.", "6 sixths is 1 whole: True."], ["Draw a bar of 6. Shade all 6."], "“Every part shaded is 1 whole.”", [FBT(6, 6)]),
              _S(["Take a strip of 4 parts and 2 colors of cubes.", "Make 1 + 3, then 2 + 2, then 3 + 1."], ["Draw 3 bars of 4.", "Shade 1, 2, then 3 parts. Write each pair."],

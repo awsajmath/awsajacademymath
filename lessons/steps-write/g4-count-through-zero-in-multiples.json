@@ -1,0 +1,258 @@
+{
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square cm."
+  ],
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-2": {
+  "goal": "We find: 20 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 20: 4, 8, 12, 16, 20.",
+   "Count the jumps: 5.",
+   "So 20 ÷ 4 = 5."
+  ],
+  "why": "5 × 4 = 20.",
+  "say": [
+   "How many 4s in 20?",
+   "4, 8, 12, 16, 20.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "20 ÷ 4 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: the step, then the missing numbers.",
+  "steps": [
+   "Count the gaps from 0 to 20: 4.",
+   "Find the step: 20 ÷ 4 = 5.",
+   "Count back from 0 in 5s: −5, −10.",
+   "So the step is 5. The missing numbers are −5 and −10."
+  ],
+  "why": "4 gaps of 5 make 20. Below 0, the numbers go −5, −10.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "0, −5, −10."
+  ],
+  "answer": "20 ÷ 4 = 5. The missing numbers are −5 and −10."
+ },
+ "warm-2": {
+  "goal": "We find: 347 rounded to the nearest 10.",
+  "steps": [
+   "347 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "347 is after halfway.",
+   "347 is nearer 350 than 340.",
+   "So 347 rounds to 350."
+  ],
+  "why": "347 is after halfway, 345, so it is nearer 350.",
+  "say": [
+   "347 is between 340 and 350.",
+   "It is after halfway.",
+   "347 rounds to 350."
+  ],
+  "answer": "347 rounds to 350."
+ },
+ "warm-1": {
+  "goal": "We find: 653 − 248 = .",
+  "steps": [
+   "Write 653 over 248, ones under ones.",
+   "Ones: 3 is less than 8.",
+   "Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 5 is now 4. 4 − 4 = 0.",
+   "Hundreds: 6 − 2 = 4.",
+   "So 653 − 248 = 405."
+  ],
+  "why": "1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "653 − 248 = 405."
+  ],
+  "answer": "653 − 248 = 405."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers counting back in 4s.",
+  "steps": [
+   "Read the numbers: 8, 4. Each is 4 less.",
+   "Jump back 4 from 4: 0.",
+   "Keep the same jump past 0: −4, −8, −12.",
+   "So the missing numbers are 0, −4, −8, −12."
+  ],
+  "why": "The jump stays 4 on both sides of 0.",
+  "say": [
+   "Keep the same jump",
+   "of 4 through 0.",
+   "0, −4, −8, −12."
+  ],
+  "answer": "0, −4, −8, −12",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the next 3 numbers after −20, −15, −10.",
+  "steps": [
+   "Each number is 5 more than the number before.",
+   "Jump on 5 from −10: −5.",
+   "Keep the same jump: 0, then 5.",
+   "So the next 3 numbers are −5, 0, 5."
+  ],
+  "why": "The numbers go up by 5 each time, so we count on in 5s through 0.",
+  "say": [
+   "The numbers go up",
+   "by 5.",
+   "−5, 0, 5."
+  ],
+  "answer": "−5, 0, 5",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers counting back in 2s.",
+  "steps": [
+   "Read the numbers: 8, 6, 4, 2, 0. Each is 2 less.",
+   "Jump back 2 from 0: −2.",
+   "Keep the same jump: −4, −6, −8.",
+   "So the missing numbers are −2, −4, −6, −8."
+  ],
+  "why": "The jump stays 2 past 0, so the negatives mirror the positives.",
+  "say": [
+   "Keep the same jump",
+   "of 2 through 0.",
+   "−2, −4, −6, −8."
+  ],
+  "answer": "−2, −4, −6, −8"
+ },
+ "ido-2": {
+  "goal": "We find: the next 3 numbers counting back in 5s from 2.",
+  "steps": [
+   "Start at 2. Split 5 into 2 and 3.",
+   "2 back takes you to 0. 3 more: −3.",
+   "Jump back 5 from −3: −8. Then 5 more: −13.",
+   "So the numbers are −3, −8, −13."
+  ],
+  "why": "5 is 2 and 3: 2 jumps reach 0 and 3 more land on −3.",
+  "say": [
+   "I split 5",
+   "into 2 and 3.",
+   "−3, −8, −13."
+  ],
+  "answer": "−3, −8, −13"
+ },
+ "pre-0": {
+  "goal": "We find: the next number after 2, 1, 0.",
+  "steps": [
+   "Each number is 1 less than the number before.",
+   "Keep counting back past 0. 1 less than 0 is −1.",
+   "So the next number is −1."
+  ],
+  "why": "After 0 we keep counting back, so 1 less than 0 is −1.",
+  "say": [
+   "I count back",
+   "past 0.",
+   "After 0 comes −1."
+  ],
+  "answer": "−1"
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers counting back in 3s.",
+  "steps": [
+   "Read the numbers: 6, 3, 0. Each is 3 less.",
+   "Jump back 3 from 0: −3.",
+   "Keep the same jump: −6, −9, −12.",
+   "So the missing numbers are −3, −6, −9, −12."
+  ],
+  "why": "The jump stays 3 every time, past 0 too.",
+  "say": [
+   "Keep the jump",
+   "of 3 past 0.",
+   "−3, −6, −9, −12."
+  ],
+  "answer": "−3, −6, −9, −12"
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers counting back in 2s.",
+  "steps": [
+   "Read the numbers: 6, 4, 2. Each is 2 less.",
+   "Jump back 2 from 2: 0. Do not skip 0.",
+   "Keep the same jump: −2, −4, −6. Then −8.",
+   "So the missing numbers are 0, −2, −4, −6."
+  ],
+  "why": "The jump stays 2 through 0, and 0 is a stop on the count.",
+  "say": [
+   "Keep the same jump",
+   "of 2 through 0.",
+   "0, −2, −4, −6."
+  ],
+  "answer": "0, −2, −4, −6"
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers counting on in 4s.",
+  "steps": [
+   "Read the numbers: −16, −12. Each is 4 more.",
+   "Jump on 4 from −12: −8, then −4.",
+   "Jump on 4 from −4: 0. Then 4, then 8.",
+   "So the missing numbers are −8, −4, 4."
+  ],
+  "why": "Counting on in 4s, the numbers get greater by 4 each time.",
+  "say": [
+   "Counting on,",
+   "the numbers go up by 4.",
+   "−8, −4, 4."
+  ],
+  "answer": "−8, −4, 4"
+ },
+ "youdo-2": {
+  "goal": "We find: the next 3 numbers after −16, −14, −12.",
+  "steps": [
+   "Each number is 2 more than the number before.",
+   "Jump on 2 from −12: −10.",
+   "Keep the same jump: −8, −6.",
+   "So the next 3 numbers are −10, −8, −6."
+  ],
+  "why": "The numbers go up by 2 each time, so we count on in 2s.",
+  "say": [
+   "The numbers go up",
+   "by 2.",
+   "−10, −8, −6."
+  ],
+  "answer": "−10, −8, −6"
+ },
+ "youdo-3": {
+  "goal": "We find: the next 3 numbers after 24, 18, 12.",
+  "steps": [
+   "Each number is 6 less than the number before.",
+   "Jump back 6 from 12: 6, then 0.",
+   "Keep the same jump past 0: −6.",
+   "So the next 3 numbers are 6, 0, −6."
+  ],
+  "why": "The jump stays 6 through 0, and below 0 the numbers are negative.",
+  "say": [
+   "The step is 6.",
+   "The numbers go down.",
+   "6, 0, −6."
+  ],
+  "answer": "6, 0, −6"
+ }
+}

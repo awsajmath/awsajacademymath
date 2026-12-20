@@ -1,0 +1,128 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "exit-0": {
+  "goal": "We find: angle d on the straight line and the reason.",
+  "steps": [
+   "137° and d are on a straight line.",
+   "A straight line is 180°.",
+   "Take 137° from 180°.",
+   "So 180° − 137° = 43°. d = 43° because angles on a straight line add to 180°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 137° = 43°."
+  ],
+  "answer": "d = 43° because angles on a straight line add to 180°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: angle d.",
+  "steps": [
+   "A straight line is 180°.",
+   "Take 137° from 180°.",
+   "So 180° − 137° = 43°. d = 43°."
+  ],
+  "why": "A straight line is 180°. Take away the angle you know.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 137° = 43°."
+  ],
+  "answer": "d = 43°."
+ },
+ "youdo-2": {
+  "goal": "We find: angle c in the triangle.",
+  "steps": [
+   "40°, 85° and c are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 40° + 85° = 125°.",
+   "Take 125° from 180°.",
+   "So 180° − 125° = 55°. c = 55°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles in a triangle make 180°.",
+   "40° + 85° = 125°.",
+   "180° − 125° = 55°."
+  ],
+  "answer": "c = 55°."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "The cuboid is 5 cm by 2 cm by 3 cm.",
+   "1 layer: 5 × 2 = 10 cubes.",
+   "There are 3 layers.",
+   "3 layers: 10 × 3 = 30.",
+   "So the volume is 30 cubic cm."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 5 × 2.",
+   "5 × 2 = 10.",
+   "10 × 3 = 30.",
+   "The volume is 30 cubic cm."
+  ],
+  "answer": "The volume is 30 cubic cm."
+ },
+ "warm-1": {
+  "goal": "We find: the mean of 2, 4, 6 and 8.",
+  "steps": [
+   "Add the 4 numbers: 2 + 4 + 6 + 8 = 20.",
+   "There are 4 numbers, so share 20 into 4 equal parts.",
+   "20 ÷ 4 = 5.",
+   "So the mean is 5."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 20.",
+   "20 ÷ 4 = 5.",
+   "The mean is 5."
+  ],
+  "answer": "The mean is 5."
+ },
+ "warm-3": {
+  "goal": "We find: 9 tenths − 3 tenths.",
+  "steps": [
+   "Shade 9 tenths on a bar of 10 equal parts. Cross out 3 tenths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 10.",
+   "So 9 − 3 = 6: 9 tenths − 3 tenths = 6 tenths."
+  ],
+  "why": "The parts are all tenths. We take some away, and the denominator stays 10.",
+  "say": [
+   "Tenths stay tenths.",
+   "I subtract the numerators.",
+   "The denominator stays 10."
+  ],
+  "answer": "6 tenths"
+ },
+ "pre-2": {
+  "goal": "We find: angle x.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 50° + 70° = 120°.",
+   "Take 120° from 180°.",
+   "So 180° − 120° = 60°. x = 60°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°. Take away the angles you know.",
+  "say": [
+   "Angles in a triangle make 180°.",
+   "180° − 120° = 60°."
+  ],
+  "answer": "x = 60°."
+ }
+}

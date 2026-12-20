@@ -1,0 +1,128 @@
+{
+ "pre-2": {
+  "goal": "We find: the next number in 10s: 50, 60, ?",
+  "steps": [
+   "Read 50, 60.",
+   "Each jump is +10.",
+   "Jump +10 from 60: 70.",
+   "So 50, 60, 70."
+  ],
+  "why": "60 and 10 more is 70.",
+  "say": [
+   "Each step adds 1 ten.",
+   "50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "pre-1": {
+  "goal": "We find: half of 2.",
+  "steps": [
+   "Draw a bar for 2 in 2 equal parts.",
+   "Share 2 into 2 equal parts. 1 in each part.",
+   "So half of 2 = 1."
+  ],
+  "why": "2 equal parts of 1 make 2.",
+  "say": [
+   "Share 2 into 2 parts.",
+   "1 in each part.",
+   "Half of 2 is 1."
+  ],
+  "answer": "Half of 2 = 1."
+ },
+ "pre-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: 50 dh + 25 dh = ?",
+  "steps": [
+   "Start at 50 dh, the bigger amount.",
+   "Count on 20 dh: 60, 70.",
+   "So 70 dh + 5 dh = 75 dh."
+  ],
+  "why": "We add the values of the coins, not how many coins there are.",
+  "say": [
+   "Start at 50 dh.",
+   "60, 70, then 5 more.",
+   "75 dh."
+  ],
+  "answer": "75 dh"
+ },
+ "exit-1": {
+  "goal": "We find: the key for 1 square.",
+  "steps": [
+   "5 squares show 50 children.",
+   "Each square shows the same number.",
+   "Share 50 into 5 equal groups: 50 ÷ 5.",
+   "So 50 ÷ 5 = 10. The key is 1 square = 10 children."
+  ],
+  "why": "Each square shows the same number, so we share 50 equally into 5.",
+  "say": [
+   "50 shared into 5 squares.",
+   "50 ÷ 5 = 10.",
+   "1 square = 10 children."
+  ],
+  "answer": "1 square = 10 children.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "wedo-0": {
+  "goal": "We find: the key for Eman's pictogram.",
+  "steps": [
+   "4 triangles show 8 children.",
+   "Each triangle shows the same number.",
+   "Share 8 into 4 equal groups: 8 ÷ 4.",
+   "So 8 ÷ 4 = 2. The key is 1 triangle = 2 children."
+  ],
+  "why": "Each triangle shows the same number, so we share 8 equally into 4.",
+  "say": [
+   "8 shared into 4 triangles.",
+   "8 ÷ 4 = 2.",
+   "1 triangle = 2 children."
+  ],
+  "answer": "1 triangle = 2 children."
+ },
+ "youdo-0": {
+  "goal": "We find: how many circles show 30.",
+  "steps": [
+   "The key says 1 circle = 10.",
+   "Count in 10s up to 30.",
+   "Draw 1 circle for each 10 you say.",
+   "So 10, 20, 30. That is 3 counts. 3 circles show 30."
+  ],
+  "why": "Each circle shows 10, so we count in 10s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 10.",
+   "Count in 10s to 30.",
+   "3 circles show 30."
+  ],
+  "answer": "3 circles."
+ },
+ "youdo-1": {
+  "goal": "We find: how many circles show 15.",
+  "steps": [
+   "The key says 1 circle = 5.",
+   "Count in 5s up to 15.",
+   "Draw 1 circle for each 5 you say.",
+   "So 5, 10, 15. That is 3 counts. 3 circles show 15."
+  ],
+  "why": "Each circle shows 5, so we count in 5s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 5.",
+   "Count in 5s to 15.",
+   "3 circles show 15."
+  ],
+  "answer": "3 circles."
+ }
+}

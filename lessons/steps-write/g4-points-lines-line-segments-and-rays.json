@@ -1,0 +1,80 @@
+{
+ "pre-0": {
+  "goal": "We find: how many vertices a hexagon has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Count each vertex once: 1, 2, 3, 4, 5, 6.",
+   "So a hexagon has 6 vertices."
+  ],
+  "why": "A hexagon has 6 places where 2 sides meet, so it has 6 vertices.",
+  "say": [
+   "A vertex is where 2 sides meet.",
+   "I count each one once.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "A hexagon has 6 vertices."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Put a finger on one side of the pentagon. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "We counted 5 straight sides, and penta means 5.",
+  "say": [
+   "Penta means 5.",
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ },
+ "warm-3": {
+  "goal": "We find: 1/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1/4 is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1/4 of 20 is 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1/4 is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1/4 of 20 is 5."
+  ],
+  "answer": "1/4 of 20 is 5."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 702 − 358 = .",
+  "steps": [
+   "Write 702 over 358, ones under ones.",
+   "Ones: 2 is less than 8. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 6 hundreds, 9 tens, 12 ones.",
+   "Ones: 12 − 8 = 4. Tens: 9 − 5 = 4.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 702 − 358 = 344."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "702 − 358 = 344."
+  ],
+  "answer": "702 − 358 = 344."
+ }
+}

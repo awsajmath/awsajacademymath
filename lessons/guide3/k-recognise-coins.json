@@ -19,6 +19,6 @@
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the 3rd coin (1 dh) · 2: 4 · 3: the 1st, 3rd and 6th coins (3 coins) · 4: the 1 dh coin", "mistake": "Box 1: circles 10 dh: sees the 1 in 10."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "Which coin is 50 dh?", "look_for": {"right": "the 50 dh coin (2nd)", "mistake": "Circles 5 dh: sees the 5 in 50."}},
   {"n": 19, "say": "Let's find the coin with the greatest value.", "ask": "Which coin has the greatest value?", "look_for": {"right": "the 50 dh coin", "mistake": "Circles the biggest coin: picks by size, not value."}},
-  {"n": 20, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "No. QR 1 is a note.", "mistake": "Says yes because it says 1."}},
+  {"n": 20, "say": "Let's check Tamim's idea.", "ask": "Is Tamim right?", "look_for": {"right": "No. QR 1 is a note.", "mistake": "Says yes because it says 1."}},
   {"n": 21, "say": "Let's count the 25 dh coins.", "ask": "How many 25 dh coins?", "look_for": {"right": "2", "mistake": "Writes 3: counts all the coins."}}
  ]}

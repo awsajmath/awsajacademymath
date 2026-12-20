@@ -1,0 +1,365 @@
+{
+ "pre-0": {
+  "goal": "We find: 437 rounded to the nearest 100.",
+  "steps": [
+   "437 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "437 is before halfway.",
+   "437 is nearer 400 than 500.",
+   "So 437 rounds to 400."
+  ],
+  "why": "437 is before halfway, 450, so it is nearer 400.",
+  "say": [
+   "437 is between 400 and 500.",
+   "It is before halfway.",
+   "437 rounds to 400."
+  ],
+  "answer": "437 rounds to 400."
+ },
+ "pre-1": {
+  "goal": "We find: 795 rounded to the nearest 100.",
+  "steps": [
+   "795 is between 700 and 800.",
+   "Mark halfway: 750.",
+   "795 is after halfway.",
+   "795 is nearer 800 than 700.",
+   "So 795 rounds to 800."
+  ],
+  "why": "795 is after halfway, 750, so it is nearer 800.",
+  "say": [
+   "795 is between 700 and 800.",
+   "It is after halfway.",
+   "795 rounds to 800."
+  ],
+  "answer": "795 rounds to 800."
+ },
+ "ido-0": {
+  "goal": "We decide: can Rashid buy the bike and the helmet with QR 900?",
+  "steps": [
+   "The bike is QR 437. QR 437 rounds to QR 400.",
+   "The helmet is QR 266. QR 266 rounds to QR 300.",
+   "QR 400 + QR 300 = QR 700.",
+   "QR 700 is less than QR 900.",
+   "So yes: Rashid can buy both. They cost about QR 700."
+  ],
+  "why": "About QR 700 is less than QR 900, so Rashid has enough riyals.",
+  "say": [
+   "Round each price.",
+   "400 + 300 = 700.",
+   "700 is less than 900.",
+   "Rashid can buy both."
+  ],
+  "answer": "Yes: Rashid can buy both. They cost about QR 700."
+ },
+ "ido-1": {
+  "goal": "We find: an estimate of 5,867 − 2,134.",
+  "steps": [
+   "5,867 is between 5,000 and 6,000. It rounds to 6,000.",
+   "2,134 is between 2,000 and 3,000. It rounds to 2,000.",
+   "6,000 − 2,000 = 4,000.",
+   "So 5,867 − 2,134 is about 4,000."
+  ],
+  "why": "5,867 rounds to 6,000 and 2,134 rounds to 2,000. 6,000 − 2,000 = 4,000.",
+  "say": [
+   "Round each number first.",
+   "6,000 − 2,000 = 4,000.",
+   "The estimate is 4,000."
+  ],
+  "answer": "5,867 − 2,134 is about 4,000."
+ },
+ "ido-2": {
+  "goal": "We find: an estimate of 385 + 567, then the exact answer.",
+  "steps": [
+   "385 rounds to 400. 567 rounds to 600.",
+   "Estimate: 400 + 600 = 1,000.",
+   "Exact: 385 + 567 = 952.",
+   "952 is close to 1,000.",
+   "So the estimate is 1,000 and the exact answer is 952. Yes, it is close."
+  ],
+  "why": "952 and 1,000 are only 48 apart, so the exact answer is close to the estimate.",
+  "say": [
+   "Round, then add.",
+   "The estimate is 1,000.",
+   "The exact answer is 952."
+  ],
+  "answer": "The estimate is 1,000. The exact answer is 952. Yes, it is close."
+ },
+ "wedo-0": {
+  "goal": "We find: an estimate of 2,345 + 3,612.",
+  "steps": [
+   "2,345 is between 2,000 and 3,000. It rounds to 2,000.",
+   "3,612 is between 3,000 and 4,000. It rounds to 4,000.",
+   "2,000 + 4,000 = 6,000.",
+   "So 2,345 + 3,612 is about 6,000."
+  ],
+  "why": "2,345 rounds to 2,000 and 3,612 rounds to 4,000. 2,000 + 4,000 = 6,000.",
+  "say": [
+   "Round each number first.",
+   "2,000 + 4,000 = 6,000.",
+   "The estimate is 6,000."
+  ],
+  "answer": "2,345 + 3,612 is about 6,000."
+ },
+ "wedo-1": {
+  "goal": "We find: the best estimate of 498 + 307.",
+  "steps": [
+   "498 is between 400 and 500. It rounds to 500.",
+   "307 is between 300 and 400. It rounds to 300.",
+   "500 + 300 = 800.",
+   "So circle b) 800."
+  ],
+  "why": "498 rounds to 500 and 307 rounds to 300, and 500 + 300 = 800.",
+  "say": [
+   "Round each number first.",
+   "500 + 300 = 800.",
+   "Circle 800."
+  ],
+  "answer": "The best estimate is b) 800."
+ },
+ "wedo-2": {
+  "goal": "We decide: whose estimate of 3,456 + 2,389 is closer to 5,845?",
+  "steps": [
+   "Khadija rounds to the nearest 100: 3,500 + 2,400 = 5,900.",
+   "Mo rounds to the nearest 1,000: 3,000 + 2,000 = 5,000.",
+   "5,900 is 55 away from 5,845.",
+   "5,000 is 845 away from 5,845.",
+   "So Khadija's estimate is closer."
+  ],
+  "why": "Rounding to the nearest 100 changes the numbers less, so 5,900 is closer to 5,845.",
+  "say": [
+   "Khadija gets 5,900.",
+   "Mo gets 5,000.",
+   "Khadija's estimate is closer."
+  ],
+  "answer": "Khadija's estimate, 5,900, is closer."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Ali right that 4,527 + 1,386 = 3,141?",
+  "steps": [
+   "4,527 rounds to 4,500. 1,386 rounds to 1,400.",
+   "4,500 + 1,400 = 5,900.",
+   "3,141 is far from 5,900.",
+   "So 4,500 + 1,400 = 5,900. Circle No: Ali is not right."
+  ],
+  "why": "The answer must be about 5,900, and 3,141 is much smaller. Ali subtracted. The exact answer is 5,913.",
+  "say": [
+   "The estimate is 5,900.",
+   "3,141 is far from it.",
+   "Ali is not right."
+  ],
+  "answer": "4,500 + 1,400 = 5,900. No, Ali is not right."
+ },
+ "youdo-0": {
+  "goal": "We find: an estimate of 682 + 219.",
+  "steps": [
+   "682 is between 600 and 700. It rounds to 700.",
+   "219 is between 200 and 300. It rounds to 200.",
+   "700 + 200 = 900.",
+   "Exact: 682 + 219 = 901.",
+   "So the estimate is 900. The exact answer is 901. They are close."
+  ],
+  "why": "682 rounds to 700 and 219 rounds to 200. 901 is close to 900, so the answer makes sense.",
+  "say": [
+   "Round each number first.",
+   "700 + 200 = 900.",
+   "The estimate is 900."
+  ],
+  "answer": "the estimate is 900. The exact answer is 901. They are close."
+ },
+ "youdo-3": {
+  "goal": "We find: an estimate of the books, then the exact number.",
+  "steps": [
+   "1,476 rounds to 1,500. 2,318 rounds to 2,300.",
+   "Estimate: 1,500 + 2,300 = 3,800.",
+   "Exact: 1,476 + 2,318 = 3,794.",
+   "So the school has 3,794 books. The estimate 3,800 is close."
+  ],
+  "why": "3,794 is close to the estimate 3,800, so the answer makes sense.",
+  "say": [
+   "Round to the nearest 100.",
+   "1,500 + 2,300 = 3,800.",
+   "There are 3,794 books."
+  ],
+  "answer": "The estimate is 3,800 books. The exact number is 3,794 books."
+ },
+ "youdo-6": {
+  "goal": "We decide: which have an answer of about 600?",
+  "steps": [
+   "a) 289 + 312: 300 + 300 = 600. Yes.",
+   "b) 806 − 198: 800 − 200 = 600. Yes.",
+   "c) 452 + 251: 500 + 300 = 800. No.",
+   "d) 950 − 412: 1,000 − 400 = 600. Yes.",
+   "So circle a), b) and d)."
+  ],
+  "why": "Rounded to the nearest 100, a), b) and d) each make 600; c) makes about 800.",
+  "say": [
+   "Round each number.",
+   "Then add or subtract.",
+   "Circle a, b and d."
+  ],
+  "answer": "a), b) and d) have an answer of about 600."
+ },
+ "exit-0": {
+  "goal": "We find: an estimate of 607 + 395.",
+  "steps": [
+   "607 is between 600 and 700. It rounds to 600.",
+   "395 is between 300 and 400. It rounds to 400.",
+   "600 + 400 = 1,000.",
+   "So 607 + 395 is about 1,000."
+  ],
+  "why": "607 rounds to 600 and 395 rounds to 400. 600 + 400 = 1,000.",
+  "say": [
+   "Round each number first.",
+   "600 + 400 = 1,000.",
+   "The estimate is 1,000."
+  ],
+  "answer": "607 + 395 is about 1,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is the estimate sensible for 1,002?",
+  "steps": [
+   "Our estimate was 600 + 400 = 1,000.",
+   "The exact answer is 1,002.",
+   "1,002 is only 2 more than 1,000.",
+   "So circle Yes. 1,002 is close to 1,000."
+  ],
+  "why": "1,002 and the estimate 1,000 are very close, so the estimate is sensible.",
+  "say": [
+   "The estimate is 1,000.",
+   "1,002 is close to 1,000.",
+   "Yes, it is sensible."
+  ],
+  "answer": "Yes. 1,002 is close to 1,000.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 682 rounded to the nearest 100.",
+  "steps": [
+   "682 is between 600 and 700.",
+   "Mark halfway: 650.",
+   "682 is after halfway.",
+   "682 is nearer 700 than 600.",
+   "So 682 rounds to 700. Circle 700."
+  ],
+  "why": "682 is after halfway, 650, so it is nearer 700.",
+  "say": [
+   "682 is between 600 and 700.",
+   "It is after halfway.",
+   "682 rounds to 700."
+  ],
+  "answer": "682 rounds to 700. Circle 700."
+ },
+ "youdo-2": {
+  "goal": "We find: an estimate of 791 − 312.",
+  "steps": [
+   "791 is between 700 and 800. It rounds to 800.",
+   "312 is between 300 and 400. It rounds to 300.",
+   "800 − 300 = 500.",
+   "So 791 − 312 is about 500."
+  ],
+  "why": "791 rounds to 800 and 312 rounds to 300. 800 − 300 = 500.",
+  "say": [
+   "Round each number first.",
+   "800 − 300 = 500.",
+   "The estimate is 500."
+  ],
+  "answer": "791 − 312 is about 500."
+ },
+ "youdo-4": {
+  "goal": "We find: an estimate of 4,762 + 3,195.",
+  "steps": [
+   "4,762 is between 4,000 and 5,000. It rounds to 5,000.",
+   "3,195 is between 3,000 and 4,000. It rounds to 3,000.",
+   "5,000 + 3,000 = 8,000.",
+   "So 4,762 + 3,195 is about 8,000."
+  ],
+  "why": "4,762 rounds to 5,000 and 3,195 rounds to 3,000. 5,000 + 3,000 = 8,000.",
+  "say": [
+   "Round each number first.",
+   "5,000 + 3,000 = 8,000.",
+   "The estimate is 8,000."
+  ],
+  "answer": "4,762 + 3,195 is about 8,000."
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each estimate.",
+  "steps": [
+   "615 + 287: 600 + 300 = 900. True.",
+   "3,812 − 1,490: 4,000 − 1,000 = 3,000, not 1,000. False.",
+   "So circle True, then False."
+  ],
+  "why": "615 + 287 is about 900, but 3,812 − 1,490 is about 3,000 (or 2,300 to the nearest 100), not 1,000.",
+  "say": [
+   "Round each number.",
+   "The first is True.",
+   "The second is False."
+  ],
+  "answer": "True: 615 + 287 is about 900. False: 3,812 − 1,490 is not about 1,000."
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Saad wrong about 2,568 + 1,745?",
+  "steps": [
+   "2,568 rounds to 2,600. 1,745 rounds to 1,700.",
+   "2,600 + 1,700 = 4,300.",
+   "3,213 is far from 4,300.",
+   "So 2,568 + 1,745 is about 4,300. Saad is wrong."
+  ],
+  "why": "The answer must be near 4,300, and 3,213 is much smaller. The exact answer is 4,313.",
+  "say": [
+   "The estimate is 4,300.",
+   "3,213 is far from it.",
+   "Saad is wrong."
+  ],
+  "answer": "2,568 + 1,745 is about 4,300, so Saad is wrong."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 8 = ?",
+  "steps": [
+   "Count in 8s, 4 times: 8, 16, 24, 32.",
+   "That is 4 jumps.",
+   "So 4 × 8 = 32."
+  ],
+  "why": "4 jumps of 8 land on 32.",
+  "say": [
+   "Count in 8s, 4 times.",
+   "8, 16, 24, 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "4 × 8 = 32."
+ },
+ "pre-2": {
+  "goal": "We find: 37 + 26 = .",
+  "steps": [
+   "Write 37 over 26, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 37 + 26 = 63."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "7 + 6 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "37 + 26 = 63."
+  ],
+  "answer": "37 + 26 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: 531 − 215 = .",
+  "steps": [
+   "Write 531 over 215, ones under ones.",
+   "Ones: 1 is less than 5. Exchange 1 ten for 10 ones.",
+   "Ones: 11 − 5 = 6. Tens: 2 − 1 = 1.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 531 − 215 = 316."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange 1.",
+   "531 − 215 = 316."
+  ],
+  "answer": "531 − 215 = 316."
+ }
+}

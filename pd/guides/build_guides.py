@@ -22,8 +22,9 @@ add(1, 'guide-1-lights-camera-lesson', 'Lights, camera, lesson!', 'A lesson on t
  'The site opens on today\'s lesson. One tap on Teach and the lesson is on the board, with the words to say beside it.', f"""
 <h2>1. Open today's lesson</h2>
 <ul>
-<li>The site opens on <b>Today</b>. The first time, type your name and tap your grade (tap two or more if you teach several). It stays on this device only.</li>
-<li>No pathway to pick at sign-up: every class starts on the Grade level pathway. An Intervention group is added later, after a unit's strand assessment, in More settings: each grade you teach has its own (Guide 2).</li>
+<li>The first time, <b>Your path</b> sets up your class in steps: 1 Who you are (your name and every grade you teach), 2 Where we are in the year, 3 Give the strand assessment, 4 Make 1 to 3 groups and choose pathways. It stays on this device only.</li>
+<li>No pathway to pick on day one: every class starts on the Grade level pathway, and the strand assessment shows who needs Intervention. At each new domain the path goes back to step 2 (Guide 2).</li>
+<li>Then the site opens on <b>Today</b>.</li>
 <li>Teach more than one grade? Tap the grade chip beside <b>Today</b> to switch.</li>
 <li><b>Teach</b> opens the lesson. <b>Parts</b> opens one part on its own. <b>Stations</b> plans a rotation. <b>Mark taught</b> when you are done.</li>
 <li>Another day's lesson: <b>Choose another lesson</b>, or <b>This week</b> under it.</li>

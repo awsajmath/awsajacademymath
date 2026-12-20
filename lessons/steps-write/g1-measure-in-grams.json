@@ -1,0 +1,242 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "pre-1": {
+  "goal": "We find: 50 + 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 + 2 = 7.",
+   "7 tens is 70.",
+   "So 50 + 20 = 70."
+  ],
+  "why": "5 + 2 = 7, so 5 tens + 2 tens = 7 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 + 2 = 7.",
+   "50 + 20 = 70."
+  ],
+  "answer": "50 + 20 = 70."
+ },
+ "warm-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "pre-0": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is up.",
+   "So circle the apple. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The apple is lighter."
+  ],
+  "answer": "The apple is lighter."
+ },
+ "wedo-2": {
+  "goal": "We decide: which fruit is heavier?",
+  "steps": [
+   "Read the scale for A: 40 g.",
+   "Read the scale for B: 70 g.",
+   "70 is greater than 40.",
+   "So circle B. It is heavier."
+  ],
+  "why": "More grams means heavier.",
+  "say": [
+   "More grams means heavier.",
+   "B is heavier: 70 g."
+  ],
+  "answer": "B is heavier: 70 g.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We decide: which fruit is the lightest?",
+  "steps": [
+   "Read A: 58 g. Read B: 85 g.",
+   "Read C: 38 g.",
+   "Compare the tens: 5, 8 and 3. 38 is the least.",
+   "So circle C. It is the lightest."
+  ],
+  "why": "Fewer grams means lighter. 38 g is the least mass.",
+  "say": [
+   "The lightest has the least mass.",
+   "C is the lightest: 38 g."
+  ],
+  "answer": "C is the lightest: 38 g.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-2": {
+  "goal": "We find: < or > for 45 and 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 45 < 54."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater than 45."
+  ],
+  "answer": "45 < 54."
+ },
+ "exit-0": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find 2 labeled marks: 40 g and 50 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 40 g. Count on 2 steps of 2 g.",
+   "So 42, 44. The mass is 44 g."
+  ],
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
+  "say": [
+   "Each step is 2 g.",
+   "I start at 40.",
+   "I count on 2 steps.",
+   "The mass is 44 g."
+  ],
+  "answer": "44 g",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+ },
+ "ido-1": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find 2 labeled marks: 20 g and 30 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 20 g. Count on 1 step of 2 g.",
+   "So 20 + 2 = 22. The mass is 22 g."
+  ],
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
+  "say": [
+   "Each step is 2 g.",
+   "I start at 20.",
+   "I count on 1 step.",
+   "The mass is 22 g."
+  ],
+  "answer": "22 g"
+ },
+ "ido-2": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "It is halfway between 50 g and 60 g.",
+   "From 50 g to 60 g is 10 g. Find half of 10 g.",
+   "So half of 10 g is 5 g. 50 + 5 = 55. The mass is 55 g."
+  ],
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
+  "say": [
+   "It is halfway.",
+   "Halfway between 50 and 60 is 55.",
+   "The mass is 55 g."
+  ],
+  "answer": "55 g"
+ },
+ "wedo-1": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find 2 labeled marks: 30 g and 40 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 30 g. Count on 3 steps of 2 g.",
+   "So 32, 34, 36. The mass is 36 g."
+  ],
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
+  "say": [
+   "Each step is 2 g.",
+   "I start at 30.",
+   "I count on 3 steps.",
+   "The mass is 36 g."
+  ],
+  "answer": "36 g"
+ },
+ "youdo-3": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find 2 labeled marks: 40 g and 50 g. There are 5 small steps between them.",
+   "5 steps make 10 g. Count in 2s: 2, 4, 6, 8, 10. Each step is 2 g.",
+   "Start at 40 g. Count on 3 steps of 2 g.",
+   "So 42, 44, 46. The mass is 46 g."
+  ],
+  "why": "The 5 equal steps share 10 g. We count on from the last label.",
+  "say": [
+   "Each step is 2 g.",
+   "I start at 40.",
+   "I count on 3 steps.",
+   "The mass is 46 g."
+  ],
+  "answer": "46 g"
+ },
+ "youdo-1": {
+  "goal": "We find: the mass on the scale.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "So read the label. The mass is 30 g."
+  ],
+  "why": "When the pointer is on a label, the label is the reading.",
+  "say": [
+   "The pointer is on a label.",
+   "I read the label.",
+   "The mass is 30 g."
+  ],
+  "answer": "30 g"
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 22 = .",
+  "steps": [
+   "Write 36 and 22 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 36 + 22 = 58."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "36 + 22 = 58."
+  ],
+  "answer": "36 + 22 = 58."
+ },
+ "youdo-5": {
+  "goal": "We find: the mass, then circle it in the list.",
+  "steps": [
+   "Find the pointer.",
+   "It is halfway between 60 g and 70 g.",
+   "From 60 g to 70 g is 10 g. Find half of 10 g.",
+   "So half of 10 g is 5 g. 60 + 5 = 65. The mass is 65 g. Circle b) 65 g."
+  ],
+  "why": "Halfway between 2 marks is half the jump past the first mark.",
+  "say": [
+   "It is halfway.",
+   "Halfway between 60 and 70 is 65.",
+   "The mass is 65 g."
+  ],
+  "answer": "b) 65 g"
+ }
+}

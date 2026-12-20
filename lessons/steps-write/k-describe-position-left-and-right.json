@@ -1,0 +1,304 @@
+{
+ "warm-0": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 2 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "8 take away 2 leaves 6.",
+  "say": [
+   "8 take away 2.",
+   "Count the counters left.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 5 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 5 ones from 10.",
+   "So 10 and 5 more is 15."
+  ],
+  "why": "1 ten is 10. 5 more ones make 15.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 5 more is 15."
+  ],
+  "answer": "10 and 5 more is 15."
+ },
+ "warm-1": {
+  "goal": "We find: how many corners a triangle has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Draw a dot on each corner.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 corners."
+  ],
+  "why": "A triangle has 3 sides, and they meet at 3 corners.",
+  "say": [
+   "A corner is where sides meet.",
+   "A triangle has 3 corners."
+  ],
+  "answer": "A triangle has 3 corners."
+ },
+ "exit-0": {
+  "goal": "We decide: is the circle to the left or right of the square.",
+  "steps": [
+   "Put your finger on the square. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the circle. It is on the left hand side.",
+   "So the circle is to the left of the square. Circle left."
+  ],
+  "why": "The circle is on the side of your left hand.",
+  "say": [
+   "I look at the page.",
+   "The circle is to the left.",
+   "Circle left."
+  ],
+  "answer": "left",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is the triangle to the left or right of the circle.",
+  "steps": [
+   "Put your finger on the circle. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the triangle. It is on the left hand side.",
+   "So the triangle is to the left of the circle. Circle left."
+  ],
+  "why": "The triangle is on the side of your left hand.",
+  "say": [
+   "I look at the page.",
+   "The triangle is to the left.",
+   "Circle left."
+  ],
+  "answer": "left"
+ },
+ "wedo-0": {
+  "goal": "We decide: is the heart to the left or right of the square.",
+  "steps": [
+   "Put your finger on the square. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the heart. It is on the right hand side.",
+   "So the heart is to the right of the square. Circle right."
+  ],
+  "why": "The heart is on the side of your right hand.",
+  "say": [
+   "I look at the page.",
+   "The heart is to the right.",
+   "Circle right."
+  ],
+  "answer": "right"
+ },
+ "youdo-0": {
+  "goal": "We decide: is the star to the left or right of the circle.",
+  "steps": [
+   "Put your finger on the circle. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the star. It is on the left hand side.",
+   "So the star is to the left of the circle. Circle left."
+  ],
+  "why": "The star is on the side of your left hand.",
+  "say": [
+   "I look at the page.",
+   "The star is to the left.",
+   "Circle left."
+  ],
+  "answer": "left"
+ },
+ "youdo-1": {
+  "goal": "We decide: is the square to the left or right of the heart.",
+  "steps": [
+   "Put your finger on the heart. Look at the picture in front of you.",
+   "Left is your left hand side. Right is your right hand side.",
+   "Look at the square. It is on the right hand side.",
+   "So the square is to the right of the heart. Circle right."
+  ],
+  "why": "The square is on the side of your right hand.",
+  "say": [
+   "I look at the page.",
+   "The square is to the right.",
+   "Circle right."
+  ],
+  "answer": "right"
+ },
+ "ido-1": {
+  "goal": "We find: where the star stops after 3 squares right.",
+  "steps": [
+   "Put your finger on the star.",
+   "Do not count the square you start on.",
+   "Move 3 squares right, 1 at a time: 1, 2, 3.",
+   "So draw the star in the 5th square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3.",
+   "It ends in the 5th square."
+  ],
+  "answer": "A star in the 5th square."
+ },
+ "exit-1": {
+  "goal": "We find: where the triangle stops after 2 squares right.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Do not count the square you start on.",
+   "Move 2 squares right, 1 at a time: 1, 2.",
+   "So draw the triangle in the 4th square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2.",
+   "It ends in the 4th square."
+  ],
+  "answer": "A triangle in the 4th square."
+ },
+ "wedo-2": {
+  "goal": "We find: where the square stops after 2 squares left.",
+  "steps": [
+   "Put your finger on the square.",
+   "Do not count the square you start on.",
+   "Move 2 squares left, 1 at a time: 1, 2.",
+   "So draw the square in the 3rd square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2.",
+   "It ends in the 3rd square."
+  ],
+  "answer": "A square in the 3rd square."
+ },
+ "youdo-3": {
+  "goal": "We find: where the circle stops after 4 squares right.",
+  "steps": [
+   "Put your finger on the circle.",
+   "Do not count the square you start on.",
+   "Move 4 squares right, 1 at a time: 1, 2, 3, 4.",
+   "So draw the circle in the 5th square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3, 4.",
+   "It ends in the 5th square."
+  ],
+  "answer": "A circle in the 5th square."
+ },
+ "youdo-4": {
+  "goal": "We find: where the triangle stops after 3 squares left.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Do not count the square you start on.",
+   "Move 3 squares left, 1 at a time: 1, 2, 3.",
+   "So draw the triangle in the 3rd square."
+  ],
+  "why": "We count only the squares we move into.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3.",
+   "It ends in the 3rd square."
+  ],
+  "answer": "A triangle in the 3rd square."
+ },
+ "wedo-1": {
+  "goal": "We find: where to draw the circle to the left of the triangle.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Left is the side of your left hand.",
+   "Find the next square on that side of the triangle.",
+   "So draw the circle in the square to the left of the triangle."
+  ],
+  "why": "Left is the side of your left hand, so the circle goes there.",
+  "say": [
+   "Left is this side.",
+   "Find the next square.",
+   "Draw the circle there."
+  ],
+  "answer": "A circle in a square to the left of the triangle."
+ },
+ "youdo-2": {
+  "goal": "We find: where to draw the square to the right of the star.",
+  "steps": [
+   "Put your finger on the star.",
+   "Right is the side of your right hand.",
+   "Find the next square on that side of the star.",
+   "So draw the square in the square to the right of the star."
+  ],
+  "why": "Right is the side of your right hand, so the square goes there.",
+  "say": [
+   "Right is that side.",
+   "Find the next square.",
+   "Draw the square there."
+  ],
+  "answer": "A square in a square to the right of the star."
+ },
+ "youdo-5": {
+  "goal": "We find: how many squares the heart moves to the right.",
+  "steps": [
+   "Put your finger on the heart. Then find the dot.",
+   "Do not count the square you start on.",
+   "Move to the dot, 1 square at a time: 1, 2, 3.",
+   "So the heart moves 3 squares to the right."
+  ],
+  "why": "We count only the squares we move into, and there are 3.",
+  "say": [
+   "I count the squares I move into.",
+   "1, 2, 3.",
+   "It moves 3 squares right."
+  ],
+  "answer": "3 squares"
+ },
+ "youdo-6": {
+  "goal": "We find: where the star stops after 2 moves.",
+  "steps": [
+   "Put your finger on the star. Do not count the start square.",
+   "Move 3 squares right: 1, 2, 3.",
+   "Then move 1 square left: 1.",
+   "So the star stops in the 3rd square, 2 squares right of the start."
+  ],
+  "why": "3 squares right, then 1 back left, leaves it 2 squares from the start.",
+  "say": [
+   "3 to the right.",
+   "Then 1 to the left.",
+   "2 squares from the start."
+  ],
+  "answer": "A star in the 3rd square (2 squares to the right of the start)."
+ },
+ "youdo-7": {
+  "goal": "We find: all the shapes to the right of the heart.",
+  "steps": [
+   "Put your finger on the heart. Look at the picture in front of you.",
+   "Right is the side of your right hand.",
+   "Look at every shape on that side: the star and the triangle.",
+   "So circle the star and the triangle."
+  ],
+  "why": "Both shapes are on the right side of the heart.",
+  "say": [
+   "I look to the right side.",
+   "The star and the triangle.",
+   "Circle them both."
+  ],
+  "answer": "the star and the triangle"
+ }
+}

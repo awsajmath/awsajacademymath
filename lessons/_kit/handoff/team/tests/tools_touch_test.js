@@ -18,6 +18,15 @@
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
+//  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it; 12. Bar builder
+//     Show me plans and Try it; 13. Compare Show me plans and Try it (tools audit 18 Dec); 14. Mixed numbers Show me plans
+//     and Try it, the shared shape kit (every shape cuts into exactly equal parts) and the Mixed | Improper | Both view; 15. Time
+//     line Show me plans (how long, end time, count back, a clock; 12:00, midnight, 24-hour), Try it, the jumps animated. 16. Side
+//     and top view. 17. Thermometer Show me plans (read by the mark value, colour to, warmer / colder, the difference, compare,
+//     below zero, a counting pattern), the no-plan guard, Try it (drag the red line, a gentle hint), the hops animated.
+//  18. Symmetry Show me plans (fold: match / no match; count the lines; draw the line; the circle; sort the shapes; copy
+//     the half on a grid: vertical, horizontal and diagonal lines), the no-plan guard, Try it (tap the line, tap the
+//     shapes, tap squares: a wrong square gets a hint), the fold animated (nothing moves with reduced motion).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -31,11 +40,12 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'array', 'column', 'partwhole', 'equalgroups', 'multchart',
   'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
-  'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
+  'geoboard', 'clock', 'timeline', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
-  'functionmachine', 'calendar', 'lineplot', 'timer'];
+  'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
+  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -48,6 +58,7 @@ const PROB = {
   hundred: { k: 'hundred', window: [1, 40], hide: [20], answer: 20 }, decimalgrid: { k: 'decimalgrid', grid: 100, shaded: 75, show: 'hidden', answer: 0.75 },
   countingstick: { k: 'countingstick', step: 11, ask: [2, 4], answer: 44 }, arrowcards: { k: 'arrowcards', n: '?', answer: 67, split: true },
   geoboard: { k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [2, 3]]], show: ['sides'], answer: 3 }, clock: { k: 'clock', time: '8:45', to: '?', answer: '10:10' },
+  timeline: { k: 'timeline', start: '3:25', end: '4:10', ticks: 5, answer: '45 minutes' },
   paperfold: { k: 'paperfold', shape: 'strip', parts: 4, shade: 3, answer: '3/4' }, coins: { k: 'coins', coins: [50, 25, 10], answer: 85 },
   barbuilder: { k: 'barbuilder', story: 'Ali has 386 marbles. Sam has 125 fewer marbles than Ali. How many marbles does Sam have?', target: { mode: 'compare', bars: [{ label: 'Ali', value: 386 }, { label: 'Sam', value: '?' }], diff: 125 }, answer: 261 },
   convert: { k: 'convert', pair: 'wk-d', rows: [1, 2, 3], answer: 14 },
@@ -63,6 +74,24 @@ const PROB = {
   zoomline: {"k": "zoomline", "n": 437, "round": 100, "answer": 400},
   angle: {"k": "angle", "deg": 90, "split": 28, "hide": "b", "answer": 62},
   fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7}, storymat: { k: "storymat", scene: "pond", item: "frog", start: 2, change: 1, action: "join" },
+  walkedge: { k: 'walkedge', sides: [7, 5, 5, 3, 12, 8], units: 'cm', show: 'perimeter' },
+  fracamount: { k: 'fracamount', total: 200, num: 3, den: 5, answer: 120 },
+  rodtrain: { k: 'rodtrain', rods: [2, 4], trains: [[2, 2]] },
+  ordercards: { k: 'ordercards', cards: ['wake up', 'school', 'lunch', 'bed'], slots: ['First', 'Then', 'Next', 'Last'] },
+  placescene: { k: 'placescene', scene: 'classroom', ask: 'Is the star left of or right of the tree?', hide: true },
+  numeralwrite: { k: 'numeralwrite', n: 6, show_amount: true },
+  expression: { k: 'expression', expr: '4 + 3 × 5' },
+  roman: { k: 'roman', n: 14 },
+  pour: { k: 'pour', containers: ['glass', 'glass'], levels: [1, 0], mode: 'pour' },
+  pourfill: { k: 'pourfill', container: 'glass', cups: 1, unit: 'cup', answer: 1 },
+  shapehunt: { k: 'shapehunt', mode: '3d', shapes: ['sphere', 'cube', 'cone'], objects: ['ball', 'dice', 'party hat'] },
+  topview: { k: 'topview', items: [[1, 1, 'table'], [1, 1, 'plate'], [2, 1, 'plate']], cols: 3, rows: 3, view: 'both' },
+  actionpattern: { k: 'actionpattern', pattern: 'AB', actions: ['clap', 'stamp'], repeats: 2 },
+  shapepicture: { k: 'shapepicture', picture: 'house', mode: 'describe' },
+  equationbalance: { k: 'equationbalance', left: '14 − 5', right: '14 + 5', show: 'cubes' },
+  linegraph: { k: 'linegraph', xs: [0, 1, 2, 3, 4], ys: [0, 2, 4, 6, 8] },
+  pvslide: { k: 'pvslide', n: 28, op: '×', by: 10 },
+  sortcircles: { k: 'sortcircles', rules: ['multiple of 2', 'multiple of 3'], items: [2, 3, 4, 6, 8, 9, 10, 12], type: 'venn' },
   patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
   shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},
   datatable: {"k": "datatable", "title": "Favorite fruit", "cols": ["Girls", "Boys"], "rows": ["Apple", "Banana", "Grape"], "data": [[5, 3], [4, "?"], [2, 6]], "answers": [7]},
@@ -85,6 +114,8 @@ const PROB = {
   calendar: {"k": "calendar", "month": "March", "start": "Wednesday", "days": 31, "from": 5, "to": 21, "answer": 16},
   lineplot: {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", "3/4", "3/4", "3/4", "1", "1 1/4", "1 1/2"], "answer": "3/4"},
   timer: {"k": "timer", "minutes": 5, "left": 2, "answer": 3},
+  thermometer: { k: 'thermometer', min: 0, max: 20, step: 2, unit: '°C', value: 14 },
+  symmetry: { k: 'symmetry', grid: { cols: 8, rows: 6 }, line: 'v', at: 4, cells: [[1, 1], [2, 1], [3, 2]] },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
@@ -382,6 +413,1173 @@ async function clearBtn(b) {
   }
 }
 
+// ---------------------------------------------------------------- 9: Bundles Show me plans (tools audit 18 Dec, mockup
+// 11-bundles-rebuild): the set-up is only { tens, ones }, so the plan reads the problem's words. An exchange each way
+// (tie 10 ones into a ten, untie a ten), 10 more, a count with the number hidden until the last step, a compare, and no
+// plan when the plan would not land on the problem's answer.
+async function bundlesDemo(b) {
+  if (!KEYS.includes('bundles')) return;
+  console.log('9. Bundles Show me plans (problem words, exchanges)');
+  const { ctx, p } = await open(b); await tool(p, 'bundles');
+  // [text, answers, set-up, want: { n steps, last words, eq answer, a tie / an untie step } or null]
+  const CASES = [
+    ['63 + 29 =', [92], { tens: 9, ones: 2 }, { n: 5, last: '63 + 29 = 92.', ans: '92', tie: true }],
+    ['63 − 27 =', [36], { tens: 6, ones: 3 }, { n: 5, last: '63 − 27 = 36.', ans: '36', untie: true }],
+    ['34 + 25 =', [], { tens: 3, ones: 4 }, { n: 4, last: '34 + 25 = 59.', ans: '59' }],
+    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 2, last: '43 + 10 = 53.', ans: '53' }],
+    ['2 tens 6 ones =', [26], { tens: 2, ones: 6 }, { n: 3, last: '2 tens and 6 ones is 26.', ans: '26' }],
+    ['Circle the greater number. 47 74', [74], { tens: 4, ones: 7 }, { n: 3, last: '74 is greater.', ans: '&lt;' }],
+    ['35 + 21 =', [99], { tens: 3, ones: 5 }, null],
+    ['Count in 10s: 20, , 40', [30], { tens: 4, ones: 0 }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.bundles, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'bundles' }, cfg), {}); S0.rev = {}; S0.col = { h: [], t: [], o: [] };
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true),
+        tie: pics.some(D => D && D.ring && D.arrow === 'tie' && D.T.some(x => x.s === 'new')), untie: pics.some(D => D && D.arrow === 'untie' && D.T.some(x => x.s === 'ghost') && D.O.filter(x => x.s === 'new').length === 10),
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    if (!want) { ok(!r.plan, `bundles "${text}" (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `bundles "${text}": Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `bundles "${text}": ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `bundles "${text}": the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `bundles "${text}": the answer box is empty, then ${want.ans} in blue`);
+    if (want.tie) ok(r.tie, `bundles "${text}": a step rings 10 ones and ties them into a new ten`);
+    if (want.untie) ok(r.untie, `bundles "${text}": a step unties a ten into 10 ones`);
+    ok(r.anim, `bundles "${text}": each step after the first moves the picture from the step before`);
+  }
+  ok(!p.errs.length, `bundles plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 10: Cube towers Show me plans and Try it (tools audit
+// 18 Dec, mockup 13-cube-rebuild): the set-up is only the towers, so the plan reads the problem's words. A compare (the
+// bottoms level, a dashed line across, the extra cubes ringed), 1 more (a cube drops on top), 1 less (a cube lifts off), odd
+// or even (pairs, 1 left over), a ten and more (count on 11 … 16), how many more on a block diagram, make a ten, and no plan
+// where the cubes do not fit (position, a sum that does not land on the answer, a block diagram's names). Try it: a dashed
+// box over each tower (tap: +1 cube), the counts "?" until tapped, no Difference / Total readings and no "new" label.
+async function cubeDemo(b) {
+  if (!KEYS.includes('cube')) return;
+  console.log('10. Cube towers Show me plans (problem words) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'cube');
+  // [text, answers, towers, want: { n steps, last words, eq answer, pic: what the last picture has } or null]
+  const CASES = [
+    ['Tiny says: “The balloon is heavier. It is bigger.” Circle True or False. 2 cubesA5 cubesB True False', [2], [2, 5], { n: 3, last: 'The red tower has 3 more cubes.', ans: '3', pic: 'ring3' }],
+    ['Circle the taller tower.', [], [5, 8], { n: 3, last: 'So 8 is taller.', ans: '8', pic: 'ring3' }],
+    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 2, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
+    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 2, last: '6 are left.', ans: '6', pic: 'off' }],
+    ['Is 17 odd or even?', [], [9, 8], { n: 3, last: '8 pairs, 1 left over. 17 is odd.', ans: 'odd', pic: 'pairs' }],
+    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 2, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
+    ['Find how many more like yellow than red. yellow orange red blue', [11, 5, 6], [11, 9, 5, 9], { n: 3, last: 'The blue tower has 6 more cubes.', ans: '6', pic: 'ring6' }],
+    ['Tiny says 6 + 7 = 12. Circle True or False. 6 + 7 =', [13], [6, 7], { n: 3, last: '6 + 7 = 13.', ans: '13', pic: 'ten' }],
+    ['The cup is the book. Circle the word. above below', [], [3], null],
+    ['8 + 5 =', [99], [8, 5], null],
+    ['Find how many children chose a dog. cat dog fish bird', [8], [6, 8, 2, 5], null],
+    ['Show the same tower.', [], [3], null],
+  ];
+  for (const [text, ans, towers, want] of CASES) {
+    const r = await p.evaluate(([text, ans, towers]) => {
+      const TK = window.AwsajTK, d = TK.defs.cube, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init({ k: 'cube', towers }, {}); S0.col = {};
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      const L = pics[pics.length - 1] || { T: [] }, cubes = L.T.flatMap(t => t.cs), lab = cubes.map(c => c.l).filter(Boolean);
+      const pic = {
+        ring3: !!(L.ring && L.ring.ids.length === 3 && L.ring.c === 'g' && L.line && L.more && /3 more/.test(L.more.t)),
+        ring6: !!(L.ring && L.ring.ids.length === 6 && L.line && L.T.filter(t => t.dim).length === 2),
+        drop: !!(L.from && cubes.some(c => c.s === 'new' && L.from[c.id] === '@above') && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
+        off: cubes.filter(c => c.s === 'off').length === 1 && cubes.length === 7 && !!L.plus,
+        pairs: !!L.pairs && cubes.length === 17 && cubes.filter(c => c.s === 'left').length === 1 && !!L.ring && /8 pairs and 1 left over/.test((L.note || {}).t || ''),
+        count16: L.T.length === 2 && L.T[0].cs.length === 10 && lab.join(',') === '11,12,13,14,15,16' && !!L.T[0].t,
+        ten: L.T.length === 2 && L.T[0].cs.length === 10 && L.T[1].cs.length === 3 && lab.join(',') === '11,12,13',
+      };
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic,
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, towers]);
+    const tag = `cube "${text.slice(0, 50)}"`;
+    if (!want) { ok(!r.plan, `${tag} (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `${tag}: the answer box is empty, then ${want.ans} in blue`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first moves the picture from the step before`);
+  }
+  // Try it on the live tool: a dashed box over each tower adds a cube, the counts are "?" until tapped, no readings, no "new"
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('cube'), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    c.s.tw = [[{ id: 0, b: 0 }, { id: 1, b: 0 }], [{ id: 2, b: 1 }, { id: 3, b: 1 }, { id: 4, b: 1 }]]; c.s.nid = 5; c.s.rev = {}; c.draw(); await sleep(60);
+    out.adds = c.v.box.querySelectorAll('[data-add]').length;
+    out.q = [...c.v.box.querySelectorAll('[data-tower] text')].map(x => x.textContent);
+    out.reads = c.def.read(c).length; out.newLab = /\bnew\b/.test(c.v.box.textContent);
+    const a = c.v.box.querySelector('[data-add="0"]'); c.def.tap(c, a, a.getBoundingClientRect()); await sleep(60);
+    out.h0 = c.s.tw[0].length;
+    const q0 = c.v.box.querySelector('[data-tower="0"]'); c.def.tap(c, q0, q0.getBoundingClientRect()); await sleep(60);
+    out.q0 = c.v.box.querySelector('[data-tower="0"] text').textContent;
+    return out;
+  }, [C]);
+  ok(t.adds === 2, `cube Try it: a dashed box over each tower (${t.adds})`);
+  ok(t.q.join(',') === '?,?', `cube Try it: the counts are "?" until tapped (${t.q.join(',')})`);
+  ok(t.reads === 0 && !t.newLab, `cube Try it: no Difference / Total readings (${t.reads}) and no "new" place`);
+  ok(t.h0 === 3, `cube Try it: a tap on the dashed box puts 1 more cube on the tower (${t.h0})`);
+  ok(t.q0 === '3', `cube Try it: a tap on a "?" shows the count (${t.q0})`);
+  ok(!p.errs.length, `cube plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 11: Counting stick Show me plans and Try it (tools audit
+// 18 Dec, mockup 17-countingstick-rebuild): the set-up is only { step, from, ask }, so the plan reads the problem's words. A
+// times fact from a known fact (6 × 9: 10 jumps to 60, one 6 back in red), 4 hands of 5 (a stick of 4 sections), a count
+// back from 25 (from the high end, red jumps), a count in 10s (the sequence's numbers shown, the blank a "?"), a divide, and
+// no plan where the stick does not fit (a sum that is not the set-up's, an answer the plan does not land on, a box with 3
+// questions). The answer is a "?" (and the equation's box empty) until the last step. Try it: Jumps and Count in behind the
+// gear, a tap on the stick = one more jump, where it lands a "?" until tapped; with a plan, the plan's stick (a count back
+// jumps back from 25).
+async function stickDemo(b) {
+  if (!KEYS.includes('countingstick')) return;
+  console.log('11. Counting stick Show me plans (problem words) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'countingstick');
+  // [text, answers, set-up, want: { n steps, last words, eq answer, N sections, hops "a>b c" of the last picture, the
+  // answer's mark } or null]
+  const CASES = [
+    ['6 × 9 =', [54], { step: 6 }, { n: 3, last: '60 take away 6 is 54. So 6 × 9 = 54.', ans: '54', N: 10, hops: '10>9r', at: 9, b: 10 }],
+    ['7 × 9 =', [63], { step: 9, ask: [7] }, { n: 3, last: '70 take away 7 is 63.', ans: '63', N: 10, hops: '10>9r', at: 9, b: 10 }],
+    ['How many fingers on 4 hands?', [20], { step: 5, ask: [4] }, { n: 5, last: '5, 10, 15, 20. 4 hands is 20 fingers.', ans: '20', N: 4, hops: '0>1b 1>2b 2>3b 3>4b', at: 4 }],
+    ['Count back from 25. 202122232425', [25, 24, 23, 22, 21, 20], { step: 1, from: 20, ask: [1, 2, 3, 4] }, { n: 3, last: 'Before 21 comes 20.', ans: '20', N: 5, hops: '5>4r 4>3r 3>2r 2>1r 1>0r', at: 0, b: 5 }],
+    ['Count in 10s: 10, 20, 30,', [40], { step: 10, ask: [4], answer: 40 }, { n: 3, last: 'The missing number is 40.', ans: '40', N: 4, hops: '0>1b 1>2b 2>3b 3>4b', at: 4 }],
+    ['Count in 100s: 700, 800,', [900], { step: 100, ask: [9], answer: 900 }, { n: 3, last: 'The missing number is 900.', ans: '900', N: 2, at: 2 }],
+    ['72 ÷ 8 =', [9], { step: 8 }, { n: 6, last: '9 jumps of 8 make 72. So 72 ÷ 8 = 9.', ans: '9', N: 9 }],
+    ['8 × 2 =', [], { step: 11, ask: [2, 4], answer: 44 }, null],
+    ['6 × 9 =', [99], { step: 6 }, null],
+    ['Complete. × 3 = 27 18 ÷ 3 = 3 × = 30', [9, 6, 10], { step: 3, ask: [2, 3] }, null],
+    ['Circle the multiples of 5. 122540537085', [25, 40, 70, 85], { step: 5, ask: [5, 8] }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.countingstick, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'countingstick' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      const F = pics[0], L = pics[pics.length - 1];
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), N: L.N, hops: L.H.map(h => `${h.a}>${h.b}${h.c}`).join(' '),
+        L: L.L, F: F.L, q0: F.L.filter(x => x === 'q').length, a0: F.L.filter(x => x === 'a').length, anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), stick: !!plan.stick };
+    }, [text, ans, cfg]);
+    const tag = `countingstick "${text.slice(0, 40)}"`;
+    if (!want) { ok(!r.plan, `${tag} (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `${tag}: the answer box is empty, then ${want.ans} in blue`);
+    ok(r.N === want.N, `${tag}: the stick is as long as the problem needs (${want.N} sections; ${r.N})`);
+    if (want.hops) ok(r.hops === want.hops, `${tag}: the jumps of the last picture are ${want.hops} (${r.hops})`);
+    if (want.at != null) ok(r.F[want.at] === 'q' && r.L[want.at] === 'a' && r.a0 === 0, `${tag}: the answer's mark is a "?" until the end, then blue (${r.F[want.at]} → ${r.L[want.at]})`);
+    if (want.b != null) ok(r.L[want.b] === 'b', `${tag}: the known number (the start of the count back, the known fact) is blue (${r.L[want.b]})`);
+    ok(r.anim && r.stick, `${tag}: each step after the first moves the picture from the step before; Try it gets the plan's stick`);
+  }
+  // Try it on the live tool: Jumps and Count in behind the gear, the stick fills the width, a tap on the stick jumps one more
+  // and where it lands is a "?" until tapped; with the count back plan, the plan's stick (20 to 25) and the jumps go back
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('countingstick'), d = c.def, TK = window.AwsajTK, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    if (c.mode === 'show') { const tb = c.v.mrow.querySelector('[data-mode="try"]'); if (tb) tb.click(); await sleep(60); }
+    const S = d.init({ k: 'countingstick', step: 7, hide: true }, {}); S.col = c.s.col || {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.s.rev = {}; c.draw(); await sleep(60);
+    out.gear = d.controls(c).filter(x => x.k === 'j' || x.k === 'st').map(x => !!x.opt).join(',');
+    const vb = c.svg().viewBox.baseVal, sec = [...c.v.box.querySelectorAll('.cs-sec')].map(r => r.getBBox()), x0 = Math.min(...sec.map(r => r.x)), x1 = Math.max(...sec.map(r => r.x + r.width));
+    out.fill = (x1 - x0) / vb.width;
+    const tapSec = async i => { const el = c.v.box.querySelector(`.cs-sec[data-sec="${i}"]`); d.tap(c, el, el.getBoundingClientRect()); await sleep(60); };
+    await tapSec(0); out.c1 = c.s.cnt; out.q1 = c.s.m[1] + ':' + (c.v.box.querySelector('[data-mk="1"] .w2-q') ? '?' : 'num');
+    await tapSec(5); out.c2 = c.s.cnt; out.m1 = c.s.m[1]; out.q2 = c.s.m[2];
+    const mk = c.v.box.querySelector('[data-mk="2"]'); d.tap(c, mk, mk.getBoundingClientRect()); await sleep(60);
+    out.shown2 = d.shows(c).includes('14');
+    out.cap = (c.v.box.querySelector('.cs-cap') || {}).textContent || '';
+    // the count back plan's stick in Try it
+    const P = { text: 'Count back from 25. 202122232425', ex: null, ans: [25, 24, 23, 22, 21, 20], gives: [] };
+    const S1 = d.init({ k: 'countingstick', step: 1, from: 20, ask: [1, 2, 3, 4] }, {}); S1.col = {}; S1.ink = [];
+    const plan = d.demo({ start: JSON.stringify(S1) }, P);
+    c.dplan = plan; c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+    out.back = [c.s.N, c.s.k0, c.s.back, d.shows(c).includes('25'), c.s.m[0]].join(',');
+    await tapSec(4); out.bc = c.s.cnt + ':' + c.s.m[4] + ':' + (c.v.box.querySelector('.cs-hop path.cs-arc') || { getAttribute: () => '' }).getAttribute('stroke');
+    c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.gear === 'true,true', `countingstick Try it: Jumps and Count in are behind the gear (${t.gear})`);
+  ok(t.fill > 0.8, `countingstick Try it: the stick fills the width (${t.fill.toFixed(2)})`);
+  ok(t.c1 === 1 && t.q1 === 'j:?', `countingstick Try it: a tap on the stick jumps once and where it lands is a "?" (${t.c1}, ${t.q1})`);
+  ok(t.c2 === 2 && t.m1 === 'on' && t.q2 === 'j', `countingstick Try it: a tap further on the stick jumps ONE more (${t.c2}); the mark before shows its number (${t.m1}), the new landing is the "?" (${t.q2})`);
+  ok(t.shown2 && /2 jumps of 7\. 14/.test(t.cap), `countingstick Try it: a tap on the "?" shows its number, the caption says "2 jumps of 7. 14" ("${t.cap}")`);
+  ok(t.back === '5,5,true,true,q', `countingstick Try it with a plan: the plan's stick (5 sections, the start at 25, backwards, 25 shown, 20 a "?") (${t.back})`);
+  ok(/^1:j:#c0392b$/.test(t.bc), `countingstick Try it with a count back plan: a tap jumps back from 25, red (${t.bc})`);
+  ok(!p.errs.length, `countingstick plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 12: Bar builder Show me plans and Try it (tools audit 18
+// Dec, mockup 19-barbuilder-rebuild): the set-up's target says the model, the story gives the names and units. Parts and
+// whole (45 + 32: two parts orange and green, the brace on top "?" then 77 in blue), compare (12 cm and 9 cm: the starts lined
+// up, a dashed line, the gap a dashed box, 3 in blue), equal parts (24 ÷ 6: the whole on a brace, parts of 6, the running
+// count 6, 12, 18, 24 under them, 4 parts), a fraction shared (6/10 ÷ 3: tenths, 6 shaded in 3 groups, "2/10" over each);
+// a wrong target read from the story ("The whole is 8. It has 4 equal parts. Find 1 part." with total "?": 8 ÷ 4 = 2) and no
+// plan where neither fits the problem's answer, or the story is two steps. Try it: 1 pick the bar (a wrong pick: a hint, no
+// red cross), 2 drop the chips (a wrong box sends the chip back with a hint), 3 tap the ? (the answer in blue).
+async function barBuilderDemo(b) {
+  if (!KEYS.includes('barbuilder')) return;
+  console.log('12. Bar builder Show me plans (target + story) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'barbuilder');
+  const MO = "Mo scores 45 points, then 32 points. Find Mo's total.";
+  // [text, answers, set-up, want: { n steps, last words, eq answer, pic: what the last picture has } or null]
+  const CASES = [
+    [MO, [77], { story: MO, target: { mode: 'partwhole', whole: 77, parts: [45, 32] } }, { n: 3, last: 'The parts join to make the whole: 45 + 32 = 77.', ans: '77', pic: 'pw' }],
+    ['Which is longer: 12 cm or 9 cm? By how much?', [3], { story: 'Which is longer: 12 cm or 9 cm? By how much?', target: { mode: 'compare', bars: [{ label: '12 cm', value: 12 }, { label: '9 cm', value: 9 }], diff: '?', unit: 'cm' } }, { n: 3, last: 'The gap is 3 cm. 12 cm is 3 cm longer.', ans: '3', pic: 'cmp' }],
+    ['How many 6s make 24?', [4], { story: '24 ÷ 6 =', target: { mode: 'group', total: 24, each: 6, groups: '?', unit: '', answer: 4 } }, { n: 3, last: '6, 12, 18, 24. That is 4 sixes. 24 ÷ 6 = 4.', ans: '4', pic: 'grp' }],
+    ['Share 6 tenths into 3 groups.', [0.2], { target: { mode: 'share', total: '6/10', groups: 3, each: '?', answer: '2/10' } }, { n: 3, last: 'Each group gets 2 tenths: 6/10 ÷ 3 = 2/10.', ans: '2/10', pic: 'fs' }],
+    ['The whole is 8. It has 4 equal parts. Find 1 part.', [2], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, { n: 3, last: '8 ÷ 4 = 2. Each part is 2.', ans: '2', pic: 'share' }],
+    ['Bilal has 10 cars. Saad has 4 more cars than Bilal. How many cars does Saad have?', [10, 4, 14], { target: { mode: 'compare', bars: [{ label: 'Bilal', value: 10 }, { label: 'Saad', value: '?' }], diff: 4 } }, { n: 3, last: '10 + 4 = 14. Saad has 14.', ans: '14', pic: 'cmpq' }],
+    // the lesson's own page: the target's "?" (8) is a number the story gives, the answers say 2: the story's reading
+    ['Find the whole The whole is 8. It has 4 equal parts. Find 1 part. 8 1/4 of 8 =', [2, 0.25, 8, 2], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, { n: 3, last: '8 ÷ 4 = 2. Each part is 2.', ans: '2', pic: 'share' }],
+    ['A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?', [72, 8, 72, 8, 9, 9], { story: 'A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?', target: { mode: 'compare', bars: [{ label: 'Ball', value: '?' }, { label: 'Bike', value: 72 }], answer: 9 } }, { n: 3, last: 'Ball costs QR 9.', ans: 'QR 9', pic: 'tm' }],
+    // two steps: 13 × 5 is only the first, the answer is the pots
+    ['Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', [13, 5, 65, 65, 8, 8, 1, 9], { story: 'Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', target: { mode: 'equal', groups: 13, each: 5, total: '?', unit: 'crayons', answer: 65 } }, null],
+    ['The whole is 8. It has 4 equal parts. Find 1 part.', [5], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, null],
+    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, null],
+    ['Huda carries 2 boxes: 2 kg 400 g and 1 kg 300 g. She takes out 500 g of apples. How much is left?', [], { target: { mode: 'partwhole', whole: '3 kg 700 g', parts: ['500 g', '?'], unit: 'kg' } }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.barbuilder, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'barbuilder' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,:])/g, '$1').trim());
+      const F = pics[0], L = pics[pics.length - 1], segs = L.rows.flatMap(x => x.segs), br = L.braces || [], un = (L.unders || []).map(u => u.t).join(',');
+      const ansIn = D => JSON.stringify(D).includes('"st":"a"');
+      const pic = {
+        pw: L.rows.length === 1 && segs.map(x => x.f + x.t).join(',') === 'o45,g32' && br.length === 1 && br[0].t === '77' && br[0].st === 'a' && (pics[1].braces || [])[0].st === 'q',
+        cmp: L.rows.length === 2 && L.rows[0].segs[0].f === 'o' && L.rows[1].segs[0].f === 'g' && L.rows[1].segs[1].dash && L.rows[1].segs[1].st === 'a' && L.rows[1].segs[1].t === '3 cm' && !!L.line,
+        grp: br[0] && br[0].t === '24' && segs.length === 4 && segs.every(x => x.t === '6') && segs.map(x => x.f).join('') === 'ogog' && un === '6,12,18,24' && /^4 parts/.test(L.note.t.map(x => x[0]).join('')) && L.note.t[0][1] === 'a',
+        fs: segs.length === 10 && segs.filter(x => x.f !== 'w').length === 6 && segs.slice(0, 6).map(x => x.f).join('') === 'oogg' + 'oo' && br.length === 3 && br.every(x => x.t === '2/10' && x.st === 'a'),
+        share: br[0] && br[0].t === '8' && segs.length === 4 && segs.every(x => x.t === '2'),
+        tm: L.rows.length === 2 && L.rows[1].segs.length === 8 && L.rows[0].segs[0].st === 'a' && L.rows[0].segs[0].f === 'g' && L.braces[0].t === 'QR 72',
+        cmpq: L.rows.length === 2 && L.rows[0].segs[0].t === '14' && L.rows[0].segs[0].st === 'a' && L.rows[1].segs[1].t === '4',
+      };
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic, firstNoAns: !ansIn(F),
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `barbuilder "${text.slice(0, 44)}" (${ans})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`) && r.firstNoAns, `${tag}: the answer is hidden (box empty) until the last step, then ${want.ans} in blue`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first glides from the step before`);
+  }
+  // Try it on the live tool, 45 + 32: 1 pick the bar (a wrong pick: a hint), 2 drop the chips (a wrong box: the chip goes
+  // back with a hint; a real drag too), 3 tap the ? (77 in blue, the equation filled)
+  const t = await p.evaluate(async ([C, MO]) => {
+    const c = eval(C)('barbuilder'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    const S = d.init({ k: 'barbuilder', story: MO, target: { mode: 'partwhole', whole: 77, parts: [45, 32] } }, c); S.col = {}; S.ink = [];
+    Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s);
+    c.dplan = d.demo(c, { text: MO, ans: [77], ex: null, gives: [] }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+    const tap = async sel => { const el = c.v.box.querySelector(sel); if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(50); return !!el; };
+    out.cards = [...c.v.box.querySelectorAll('[data-pick]')].map(x => x.dataset.pick).join(',');
+    out.eqStory = /eq-g/.test(c.v.mrow.innerHTML) && !/eq-a/.test(c.v.mrow.innerHTML);
+    await tap('[data-pick="cmp"]'); out.wrong = [c.s.tr.st, c.s.tr.hint, !!c.v.box.querySelector('.bb-card.no'), /#c0392b|red/i.test(c.v.box.innerHTML)];
+    await tap('[data-pick="pw"]'); out.st2 = c.s.tr.st; out.slots = [...c.v.box.querySelectorAll('[data-slot]')].map(x => x.dataset.slot).join(',');
+    out.chips = d.chips(c).join(',');
+    const put = async (ci, k) => { await tap(`[data-chip="${ci}"]`); await tap(`[data-slot="${k}"]`); };
+    const ix = v => d.chips(c).indexOf(v);
+    await put(ix('45'), 'w'); await put(ix('32'), 'p0'); await put(ix('?'), 'p1');
+    out.bad = [c.s.tr.st, c.s.tr.hint, JSON.stringify(c.s.tr.put)];
+    // a real drag: 45 onto the second part
+    const box = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+    const a = box(c.v.box.querySelector(`[data-chip="${ix('45')}"] rect`)), z = box(c.v.box.querySelector('[data-slot="p1"] rect'));
+    const ev = (type, x, y) => c.v.box.dispatchEvent(new PointerEvent(type, { bubbles: true, clientX: x, clientY: y, pointerId: 1, button: 0 }));
+    const tgt = c.v.box.querySelector(`[data-chip="${ix('45')}"] rect`);
+    tgt.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: a[0], clientY: a[1], pointerId: 1, button: 0 }));
+    for (let i = 1; i <= 6; i++) ev('pointermove', a[0] + (z[0] - a[0]) * i / 6, a[1] + (z[1] - a[1]) * i / 6);
+    ev('pointerup', z[0], z[1]); await sleep(60);
+    out.drag = c.s.tr.put.p1 === ix('45');
+    await put(ix('?'), 'w');
+    out.st3 = [c.s.tr.st, c.s.tr.done];
+    out.shows0 = d.shows(c).includes('77');
+    await tap('[data-slot="w"]');
+    out.done = [c.s.tr.done, (c.v.box.querySelector('[data-slot="w"]') || {}).textContent, !!c.v.box.querySelector('[data-slot="w"] .bb-ta'), c.v.mrow.innerHTML.includes('<span class="eq-a">77</span>'), d.shows(c).includes('77')];
+    c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C, MO]);
+  ok(t.cards === 'pw,cmp,eq', `barbuilder Try it step 1: three picture buttons (${t.cards})`);
+  ok(t.eqStory, 'barbuilder Try it: the strip shows the story with its numbers yellow, no answer');
+  ok(t.wrong[0] === 1 && /Tap Parts and whole/.test(t.wrong[1]) && t.wrong[2] && !t.wrong[3], `barbuilder Try it: a wrong pick stays on step 1 with a hint and no red cross (${t.wrong.join(' | ')})`);
+  ok(t.st2 === 2 && t.slots === 'p0,p1,w', `barbuilder Try it step 2: the parts and the whole are boxes (${t.st2}: ${t.slots})`);
+  ok(t.chips === '45,32,?', `barbuilder Try it: the chips are the story's numbers and a ? (${t.chips})`);
+  ok(t.bad[0] === 2 && /45 is a part, not the whole/.test(t.bad[1]) && !/"w"/.test(t.bad[2]), `barbuilder Try it: a wrong box sends the chip back with a hint (${t.bad.join(' | ')})`);
+  ok(t.drag, 'barbuilder Try it: a chip dragged onto a box goes in');
+  ok(t.st3[0] === 3 && !t.st3[1] && !t.shows0, `barbuilder Try it step 3: all boxes right, the ? still hidden (${t.st3.join(',')}, 77 shows: ${t.shows0})`);
+  ok(t.done[0] && t.done[1] === '77' && t.done[2] && t.done[3] && t.done[4], `barbuilder Try it: a tap on the ? shows 77 in blue and fills the equation (${t.done.join(' | ')})`);
+  ok(!p.errs.length, `barbuilder plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 13: Compare Show me plans and Try it (tools audit 18 Dec,
+// mockup 21-compare-rebuild): the look comes from the numbers. Cube trains (9 and 7: matched one to one, 2 left over ringed
+// blue), Tens | Ones (47 and 74: the tens decide; 43 and 47: the tens the same, the ones decide), a place-value chart (3,405
+// and 3,450: Th and H the same, the tens decide; 300 and 3: more digits; 7 digits equal), fraction bars (3/8 and 3/5: fewer
+// parts, bigger parts), decimals (0.6 and 0.58: the points lined up, a ghost zero); "=" in every look; no plan for a "?", a
+// negative number, or answers that are not the two numbers. Try it: 1 tap the column that decides (a wrong tap: a toast, no
+// change), 2 tap the sign: the right one goes blue in the box and the sentence shows.
+async function compareDemo(b) {
+  if (!KEYS.includes('compare')) return;
+  console.log('13. Compare Show me plans (the look from the numbers) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'compare');
+  // [text, answers, set-up, want: { look, n steps, last words, sign, pic: what the last picture has } or null]
+  const CASES = [
+    ['Which is more: 9 or 7?', [], { a: 9, b: 7 }, { look: 'A', n: 3, last: '9 is greater than 7: 9 > 7.', sign: '>', pic: 'left' }],
+    ['9 − 7 =', [2], { a: 9, b: 7, towers: false }, { look: 'A', n: 3, last: '9 > 7', sign: '>', pic: 'left' }],
+    ['Compare 20 and 20.', [], { a: 20, b: 20 }, { look: 'A', n: 3, last: 'Every cube has a partner, so they are equal.', sign: '=', pic: 'match' }],
+    ['Compare 47 and 74.', [47, 74], { a: 47, b: 74 }, { look: 'B', n: 2, last: 'Tens first: 4 tens is less than 7 tens. So 47 < 74.', sign: '<', pic: 'T' }],
+    ['Write <, > or =. 43 47', [], { a: 43, b: 47 }, { look: 'B', n: 3, last: 'Ones: 3 is less than 7. So 43 < 47.', sign: '<', pic: 'O' }],
+    ['Write <, > or =. 56 56', [], { a: 56, b: 56 }, { look: 'B', n: 3, last: 'So 56 = 56.', sign: '=', pic: 'same' }],
+    ['Compare 3,405 and 3,450.', [3405, 3450], { a: 3405, b: 3450 }, { look: 'C', n: 3, last: 'Tens: 0 is less than 5. So 3,405 < 3,450.', sign: '<', pic: 'win2' }],
+    ['Compare 300 cm and 3 cm.', [], { a: 300, b: 3 }, { look: 'C', n: 2, last: 'More digits means greater. So 300 > 3.', sign: '>', pic: 'win0' }],
+    ['Compare. 4,597,093 4,597,093', [], { a: '4,597,093', b: '4,597,093' }, { look: 'C', n: 2, last: 'So 4,597,093 = 4,597,093.', sign: '=', pic: 'allsame' }],
+    ['Compare 3/8 and 3/5.', [], { a: '3/8', b: '3/5' }, { look: 'D', n: 3, last: 'Fewer parts in the whole means bigger parts.', sign: '<', pic: 'hib' }],
+    ['Compare 5/8 and 3/8.', [], { a: '5/8', b: '3/8' }, { look: 'D', n: 3, last: 'The parts are the same size, so more parts is greater.', sign: '>', pic: 'hia' }],
+    ['Compare 3/8 and 3/8.', [], { a: '3/8', b: '3/8' }, { look: 'D', n: 3, last: 'So 3/8 = 3/8.', sign: '=', pic: 'marks' }],
+    ['Compare 0.6 and 0.58.', [], { a: 0.6, b: 0.58 }, { look: 'E', n: 3, last: 'Tenths: 6 is greater than 5. So 0.6 > 0.58.', sign: '>', pic: 'win1ghost' }],
+    // a problem with three parts: its answers list each pair, the set-up is the first
+    ['Write <, > or =. 47 91 47 39 47 45', [47, 91, 47, 39, 47, 45], { a: 47, b: 91 }, { look: 'B', n: 2, last: 'So 47 < 91.', sign: '<', pic: 'T' }],
+    ['Draw a group with more dots than 8.', [9], { a: 8, b: '?', answer: 9 }, null],
+    ['Compare −3 and −1.', [], { a: '-3', b: '-1' }, null],
+    ['9 − 7 =', [5], { a: 9, b: 7 }, null],
+    ['Compare 47 and 74.', [12], { a: 47, b: 74 }, null],
+    ['Compare 9 and 7.', [], { a: 9, b: 7, answer: '<' }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.compare, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'compare' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      const L = pics[pics.length - 1], stv = Object.values(L.st || {});
+      const pic = {
+        left: L.left === true && L.match === true, match: L.match === true && L.left === true,
+        T: L.st && L.st.T === 'win', O: L.st && L.st.T === 'same' && L.st.O === 'win', same: L.st && L.st.T === 'same' && L.st.O === 'same',
+        win2: L.st && L.st[0] === 'same' && L.st[1] === 'same' && L.st[2] === 'win' && !L.st[3], win0: L.st && L.st[0] === 'win' && L.ch.cols[0].eb,
+        allsame: L.ch && stv.length === L.ch.cols.length && stv.every(x => x === 'same'),
+        hia: L.hi === 'a' && L.marks, hib: L.hi === 'b' && L.marks, marks: L.marks === true && !L.hi,
+        win1ghost: L.st && L.st[0] === 'same' && L.st[1] === 'win' && L.ch.cols[2].ga === true && L.ghost === true && L.ch.pt === 1,
+      };
+      return { plan: true, look: plan.look, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic, firstNoAns: !/"st":\{[^}]*win/.test(JSON.stringify(pics[0])) && !pics[0].left,
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `compare "${text.slice(0, 40)}" (${JSON.stringify(cfg)})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.look === want.look, `${tag}: look ${want.look} (${r.look})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 240)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    const se = want.sign === '<' ? '&lt;' : want.sign === '>' ? '&gt;' : '=';
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${se}</span>`) && (r.eq1.match(/eq-g/g) || []).length === 2 && r.firstNoAns, `${tag}: the sign box is empty between the two yellow numbers, then ${want.sign} in blue (${r.eq1})`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first glides from the step before`);
+  }
+  // Try it on the live tool: 468 and 486 (a chart: tap the tens column, then <), 9 and 7 (tap a cube with no partner), 3/8 and
+  // 3/5 (tap the greater bar), 20 and 20 (straight to the sign)
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('compare'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(Object.assign({ k: 'compare' }, cfg), c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg > text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(50); return !!el; };
+    const sign = async v => { const bt = [...c.root.querySelectorAll('[data-ck="sign"] button')].find(x => x.dataset.cv === v); if (bt) bt.click(); await sleep(60); return !!bt; };
+    set({ a: 468, b: 486 }, { text: 'Compare 468 and 486.', ans: [], gives: [] }); await sleep(60);
+    out.c1 = [c.s.tr.st, /Step 1 of 2: tap the column that decides/.test(card()), /Hundreds are the same \(4 and 4\)/.test(card()), c.v.box.querySelectorAll('[data-hit="col"]').length, !/eq-a/.test(c.v.mrow.innerHTML)];
+    let n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="col"][data-c="0"]'));
+    out.cWrong = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    await tapEl(d.tryTarget(c)); out.cRight = [c.s.tr.st, (d.tryTarget(c) || { dataset: {} }).dataset.c, /Step 2 of 2/.test(card()), !!c.v.box.querySelector('rect[stroke="#1565C0"]')];
+    n0 = msgs.length; await sign('>'); out.sWrong = [c.s.tr.done, msgs.length > n0, /eq-a/.test(c.v.mrow.innerHTML)];
+    await sign('<'); out.sRight = [c.s.tr.done, c.v.mrow.innerHTML.includes('<span class="eq-a">&lt;</span>'), /468 is less than 486\./.test(card()), d.shows(c).includes('<')];
+    set({ a: 9, b: 7 }, { text: 'Which is more: 9 or 7?', ans: [], gives: [] }); await sleep(60);
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="cube"][data-k="a"][data-i="0"]')); out.aWrong = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    await tapEl(c.v.box.querySelector('[data-hit="cube"][data-k="a"][data-i="8"]')); out.aRight = [c.s.tr.st, !!c.v.box.querySelector('rect[stroke-dasharray="11 8"]')];
+    await sign('>'); out.aDone = [c.s.tr.done, /9 is greater than 7\./.test(card())];
+    set({ a: '3/8', b: '3/5' }, { text: 'Compare 3/8 and 3/5.', ans: [], gives: [] }); await sleep(60);
+    await tapEl(c.v.box.querySelector('[data-hit="bar"][data-k="a"]')); out.dWrong = c.s.tr.st;
+    await tapEl(c.v.box.querySelector('[data-hit="bar"][data-k="b"]')); out.dRight = c.s.tr.st;
+    await sign('<'); out.dDone = c.s.tr.done;
+    set({ a: 20, b: 20 }, { text: 'Compare 20 and 20.', ans: [], gives: [] }); await sleep(60);
+    out.eq = [c.s.tr.st, /tap <, > or =/.test(card())]; await sign('='); out.eq.push(c.s.tr.done, c.v.mrow.innerHTML.includes('<span class="eq-a">=</span>'));
+    // a "?" (pk: more than 8): the plain look, no plan, no crash
+    set({ a: 8, b: '?', answer: 9 }, { text: 'Draw a group with more dots than 8.', ans: [9], gives: [] }); await sleep(60);
+    out.q = [!c.dplan, /more than 8/.test(card()), d.summary(c).tryLook];
+    c.toast = t0; c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.c1[0] === 1 && t.c1[1] && t.c1[2] && t.c1[3] === 3 && t.c1[4], `compare Try it 468 and 486: step 1 card, the hundreds the same, 3 columns to tap, the sign box empty (${t.c1.join(', ')})`);
+  ok(t.cWrong[0] === 1 && /same/.test(t.cWrong[1]), `compare Try it: a tap on a column that is the same stays on step 1 with a gentle toast (${t.cWrong.join(' | ')})`);
+  ok(t.cRight[0] === 2 && t.cRight[2] && t.cRight[3], `compare Try it: a tap on the tens goes to step 2, the column boxed blue (${t.cRight.join(', ')})`);
+  ok(!t.sWrong[0] && t.sWrong[1] && !t.sWrong[2], `compare Try it: a wrong sign gets a toast, the box stays empty (${t.sWrong.join(', ')})`);
+  ok(t.sRight.every(Boolean), `compare Try it: < goes blue in the box, the card says "468 is less than 486." (${t.sRight.join(', ')})`);
+  ok(t.aWrong[0] === 1 && /partner/.test(t.aWrong[1]) && t.aRight[0] === 2 && t.aRight[1] && t.aDone.every(Boolean), `compare Try it 9 and 7: a cube with a partner gets a toast, a cube left over is right (ringed), then > (${[t.aWrong, t.aRight, t.aDone].join(' / ')})`);
+  ok(t.dWrong === 1 && t.dRight === 2 && t.dDone, `compare Try it 3/8 and 3/5: the greater bar is 3/5, then < (${t.dWrong}, ${t.dRight}, ${t.dDone})`);
+  ok(t.eq[0] === 2 && t.eq[1] && t.eq[2] && t.eq[3], `compare Try it 20 and 20: straight to the sign, = goes blue (${t.eq.join(', ')})`);
+  ok(t.q[0] && t.q[1] && t.q[2] === 'P', `compare "?" (more than 8): no plan, the plain look, a talk card (${t.q.join(', ')})`);
+  ok(!p.errs.length, `compare plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 14: Mixed numbers Show me plans, Try it, shapes, the view
+async function mixedFracDemo(b) {
+  if (!KEYS.includes('mixedfrac')) return;
+  console.log('14. Mixed numbers Show me plans and Try it; the shape kit; Mixed | Improper | Both');
+  const { ctx, p } = await open(b); await tool(p, 'mixedfrac');
+  // [text, answers, set-up, want: { kind, n, last words, answer in the equation } or null (no plan: the plan must land on the answer)]
+  const CASES = [
+    ['Write 2 1/3 as an improper fraction.', [7 / 3], { whole: 2, num: 1, den: 3, show: 'mixed' }, { kind: 'A', n: 3, last: '3, 6, 7. So 2 1/3 = 7 thirds = 7/3.', ans: '7' }],
+    ['Write 13/4 as a mixed number.', [3.25], { num: 13, den: 4 }, { kind: 'B', n: 3, last: '13 ÷ 4 = 3, 1 left over. So 13/4 = 3 1/4.', ans: '3' }],
+    ['Find 2 3/4 + 1 2/4.', [4.25], { whole: 4, num: 1, den: 4 }, { kind: 'C', n: 3, last: '5 fourths make 1 whole and 1 fourth. 3 + 1 = 4, so the answer is 4 1/4.', ans: '4' }],
+    ['Find 1 2/3 + 2 7/9 .', [4 + 4 / 9], { whole: 4, num: 4, den: 9, show: 'mixed' }, { kind: 'C', n: 3, last: 'so the answer is 4 4/9.', ans: '4' }],
+    ['Find 3 1/4 − 1 3/4.', [1.5], { whole: 3, num: 1, den: 4 }, { kind: 'D', n: 3, last: '3 1/4 = 2 5/4. Take away 1 whole and 3 fourths. 1 2/4 is left.', ans: '1' }],
+    ['Find 3 3/4 − 2.', [1.75], { whole: 3, num: 3, den: 4 }, { kind: 'D', n: 3, last: '1 3/4 is left.', ans: '1' }],
+    ['Multiply. Write a mixed number. 3/5 × 2 =', [1.2], { num: 6, den: 5 }, { kind: 'E', n: 3, last: '3/5 × 2 = 6/5 = 1 1/5.', ans: '1' }],
+    ['What is 3 × 1 3/8 ? Circle it.', [4.125], { num: 9, den: 8, show: 'improper' }, { kind: 'E', n: 3, last: 'So 3 × 1 3/8 = 4 1/8.', ans: '4' }],
+    ['Which is greater, 2 1/3 or 1 2/3 ?', [2.333, 1.667], { whole: 2, num: 1, den: 3 }, null],
+    ['Find 2 1/5 + 3 3/5 .', [7], { whole: 5, num: 4, den: 5 }, null],
+    ['Find 2 3/4 + 1 2/4.', [9], { whole: 4, num: 1, den: 4 }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.mixedfrac, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'mixedfrac' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      // the last picture: its wholes' shaded parts (orange / green / blue)
+      const L = pics[pics.length - 1], codes = L.groups.flatMap(g => g.wh.map(w => w.c)).join('');
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), ansC: plan.tr.ans.c, d: plan.tr.ans.d,
+        choices: plan.tr.choices.map(x => [x.c, x.ok]), codes, anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `mixedfrac "${text.slice(0, 40)}" (${JSON.stringify(cfg)})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (a plan would not land on the problem's answer)`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: plan ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 240)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    const a1 = r.eq1.split('class="eq-a"')[1] || '';
+    ok(!r.eq0.replace(/<[^>]+>/g, '').endsWith(a1.replace(/<[^>]+>/g, '').replace(/^[^>]*>/, '')) && a1.includes(want.ans) && /eq-g/.test(r.eq1), `${tag}: the answer box is empty, then the answer in blue (${r.eq1.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')})`);
+    const sh = (r.codes.match(/[ogb]/g) || []).length;
+    ok(Math.abs(r.ansC / r.d - ans[0]) < 0.01 && (want.kind === 'D' || sh === r.ansC), `${tag}: the plan lands on the problem's answer, and the last picture shows it (${r.ansC}/${r.d}, ${sh} parts shaded)`);
+    ok(r.choices.length === 3 && r.choices.filter(x => x[1]).length === 1 && r.choices.find(x => x[1])[0] === r.ansC, `${tag}: Try it offers 3 answers, one right (${JSON.stringify(r.choices)})`);
+    ok(r.anim, `${tag}: each step after the first glides from the step before`);
+  }
+  // the shape kit: every shape, any number of parts, cuts into parts of exactly the same area, each label inside its part
+  const k = await p.evaluate(() => {
+    const FS = window.AwsajTK.FS, bad = [];
+    const inside = (P, q) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const [xi, yi] = P[i], [xj, yj] = P[j]; if ((yi > q[1]) !== (yj > q[1]) && q[0] < (xj - xi) * (q[1] - yi) / (yj - yi) + xi) c = !c; } return c; };
+    let worst = 0, n = 0;
+    FS.KINDS.map(x => x[0]).forEach(kind => [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 16, 24].forEach(d => {
+      const P = FS.parts(kind, d, 10, 20, 300, 300), A = P.parts.map(q => FS.area(q.poly)), m = A.reduce((a, b) => a + b, 0) / A.length;
+      const e = Math.max(...A.map(a => Math.abs(a - m) / m)); worst = Math.max(worst, e); n++;
+      if (P.parts.length !== d || e > 1e-6) bad.push(`${kind} ${d}: ${P.parts.length} parts, ${e.toExponential(1)}`);
+      if (d > 1) P.parts.forEach((q, i) => { if (!inside(q.poly, q.c)) bad.push(`${kind} ${d}: label ${i} outside`); });
+    }));
+    return { bad, worst, n, kinds: FS.KINDS.map(x => x[0]).join(',') };
+  });
+  ok(k.kinds === 'bar,circle,square,triangle,hexagon' && k.n === 65 && !k.bad.length, `the shape kit: ${k.n} cuts (5 shapes, 1 to 24 parts) all exactly equal, every label inside its part (worst ${k.worst.toExponential(1)}; ${k.bad.slice(0, 4).join('; ')})`);
+  // Try it on the live tool: 2 3/4 + 1 2/4: shade 2 3/4 (step 1), add 1 2/4 in green (step 2), a wrong answer, then the right one
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('mixedfrac'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(Object.assign({ k: 'mixedfrac' }, cfg), c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    const tap = async i => { const el = c.v.box.querySelector(`[data-part="${i}"]`); if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(30); return !!el; };
+    set({ whole: 4, num: 1, den: 4 }, { text: 'Find 2 3/4 + 1 2/4.', ans: [4.25], gives: [] }); await sleep(60);
+    out.s1 = [c.s.tr.st, /Step 1 of 3: shade 2 3\/4 in orange/.test(card()), c.v.box.querySelectorAll('[data-part]').length, /eq-a[^>]*>\?/.test(c.v.mrow.innerHTML)];
+    for (let i = 0; i < 11; i++) await tap(i);
+    out.s2 = [c.s.tr.st, /Step 2 of 3: add the second number in green/.test(card())];
+    let n0 = msgs.length; await tap(0); out.s2wrong = [c.s.tr.st, msgs.length > n0];
+    for (let i = 11; i < 17; i++) await tap(i);
+    out.s3 = [c.s.tr.st, /Step 3 of 3: pick the answer/.test(card()), !!c.root.querySelector('[data-ck="pick"]')];
+    const pick = v => { const bt = [...c.root.querySelectorAll('[data-ck="pick"] button')].find(x => +x.dataset.cv === v); if (bt) bt.click(); return !!bt; };
+    n0 = msgs.length; out.wrongPick = [pick(13), c.s.tr.done, msgs.length > n0]; await sleep(60);
+    out.rightPick = [pick(17), c.s.tr.done]; await sleep(60);
+    out.end = [/Yes!/.test(card()), /4 1\/4/.test(card()), c.v.mrow.innerHTML.includes('eq-a') && !/eq-a[^>]*>\?/.test(c.v.mrow.innerHTML), d.shows(c).includes('4 1/4')];
+    // a shape and the view, on the same steps: circles keep the parts and the answer; Both writes the two sentences
+    c._fsShp = 'circle'; c._fsView = 'both'; c.draw(); await sleep(60);
+    out.circ = [c.v.box.querySelectorAll('[data-part]').length, d.summary(c).shape, /Mixed counts wholes, then parts: 1, 2, 3, 4 wholes and 1 fourth\./.test(card()), /Improper counts every part: 1, 2, 3 … 17 fourths\./.test(card()), c.s.tr.done];
+    c._fsView = 'improper'; c.draw(); await sleep(40);
+    out.imp = [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent.trim()).filter(x => /^\d+$/.test(x)).map(Number).sort((a, b) => a - b).slice(-1)[0];
+    c._fsShp = null; c._fsView = null; c.draw(); await sleep(40);
+    // the pills over the picture: a shape pill draws the tool in it and keeps the pick (one key, no student data)
+    const pill = c.root.querySelector('.fs-pill[data-fs="triangle"]'); out.pill = !!pill; if (pill) { pill.click(); await sleep(60); }
+    out.pick = [d.summary(c).shape, localStorage.getItem('awsajTK:fracShape')];
+    c._fsShp = null; localStorage.removeItem('awsajTK:fracShape'); c.draw();
+    // no plan (a compare problem): the free tool
+    set({ whole: 2, num: 1, den: 3 }, { text: 'Which is greater, 2 1/3 or 1 2/3 ?', ans: [], gives: [] }); await sleep(40);
+    out.free = [!c.dplan, c.v.box.querySelectorAll('[data-part]').length > 0];
+    return out;
+  }, [C]);
+  ok(t.s1[0] === 1 && t.s1[1] && t.s1[2] >= 16 && t.s1[3], `mixedfrac Try it: step 1 asks to shade 2 3/4 in orange, the answer is a "?" (${t.s1})`);
+  ok(t.s2[0] === 2 && t.s2[1], `mixedfrac Try it: 11 orange parts go on to step 2, add 1 2/4 in green (${t.s2})`);
+  ok(t.s2wrong[0] === 2 && t.s2wrong[1], `mixedfrac Try it: a tap on an orange part in step 2 says why (${t.s2wrong})`);
+  ok(t.s3[0] === 3 && t.s3[1] && t.s3[2], `mixedfrac Try it: 6 green parts go on to step 3, pick the answer (${t.s3})`);
+  ok(t.wrongPick[0] && !t.wrongPick[1] && t.wrongPick[2], `mixedfrac Try it: a wrong answer is not taken, a toast says look again (${t.wrongPick})`);
+  ok(t.rightPick[0] && t.rightPick[1] && t.end.every(Boolean), `mixedfrac Try it: 4 1/4 finishes it: Yes!, the answer in blue (${t.rightPick} ${t.end})`);
+  ok(t.circ[0] === 20 && t.circ[1] === 'circle' && t.circ[2] && t.circ[3] && t.circ[4], `mixedfrac: in circles the same 5 wholes of 4 parts, and Both writes how each is counted (${t.circ})`);
+  ok(t.imp === 17, `mixedfrac: Improper numbers every counted part, 1 to 17 (${t.imp})`);
+  ok(t.pill && t.pick[0] === 'triangle' && t.pick[1] === '"triangle"', `mixedfrac: the Triangles pill draws triangles and the pick is kept for the fraction tools (${t.pick})`);
+  ok(t.free.every(Boolean), `mixedfrac: a problem with no plan opens the free tool (${t.free})`);
+  // the other fraction tools: the same shape pick, the same parts and taps (fraction bar, wall, fraction of an amount, equal parts)
+  const o = await p.evaluate(async () => {
+    const T = window.AwsajTK, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    const live = k => T.live().find(x => x.def === T.defs[k] && x.root.isConnected);
+    const load = (k, cfg) => { const c = live(k), d = c.def, S = d.init(Object.assign({ k }, cfg), c); S.col = {}; S.ink = []; S.rev = S.rev || {}; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = null; c.mode = 'try'; c.draw(); return c; };
+    localStorage.setItem('awsajTK:fracShape', JSON.stringify('circle'));
+    window.AwsajAplus.openTool('fractionbar'); await sleep(500);
+    let c = load('fractionbar', { den: 4, shaded: 11 }); await sleep(60);
+    out.fb = [c.def.summary(c).drawn, c.v.box.querySelectorAll('path.fb-part').length, c.v.box.querySelectorAll('path.fb-part.on').length];
+    const el = c.v.box.querySelector('[data-i="0:11"]'); if (el) c.def.tap(c, el); await sleep(30); out.fbTap = c.def.summary(c).shaded;
+    c._fsView = 'both'; c.draw(); await sleep(30);
+    const tx = [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    out.fbView = [/1 whole/.test(tx), /Mixed counts wholes, then parts: 1, 2, 3 wholes\./.test(tx), /Improper counts every part: 1, 2, 3 … 12 fourths\./.test(tx)];
+    c._fsView = null; c._fsShp = 'bar'; c.draw(); out.fbBar = c.v.box.querySelectorAll('rect.fb-part').length; c._fsShp = null;
+    window.AwsajAplus.openTool('fractionstrips'); await sleep(500);
+    c = load('fractionstrips', { dens: [1, 2, 4, 8], shade: { 4: 3 }, line: '3/4' }); await sleep(60);
+    out.fs = [c.def.summary(c).drawn, c.v.box.querySelectorAll('path.fs-p').length, c.v.box.querySelectorAll('path.fs-rl').length, c.def.summary(c).aligned.join(',')];
+    window.AwsajAplus.openTool('fracamount'); await sleep(500);
+    c = load('fracamount', { total: 12, num: 2, den: 3, answer: 8 }); await sleep(60);
+    out.fa = [c.def.summary(c).shape, c.v.box.querySelectorAll('path[data-pt]').length];
+    window.AwsajAplus.openTool('partition'); await sleep(500);
+    c = load('partition', { parts: 4 }); await sleep(60);
+    out.pt = [c.s.sh, c.def.summary(c).pieces.every(x => x.equal)];
+    c = load('partition', { shape: 'rectangle', parts: 4 }); out.pt2 = c.s.sh;
+    localStorage.removeItem('awsajTK:fracShape');
+    return out;
+  });
+  ok(o.fb[0] === 'circle' && o.fb[1] === 12 && o.fb[2] === 11, `fraction bars open in the teacher's pick (circles): 3 circles of 4 parts, 11 shaded (${o.fb})`);
+  ok(o.fbTap === 12, `fraction bars: a tap on a circle's part shades it (${o.fbTap})`);
+  ok(o.fbView.every(Boolean), `fraction bars past 1 whole: Both labels each full whole and writes how each is counted (${o.fbView})`);
+  ok(o.fbBar === 12, `fraction bars: the Bars pick draws bars again (${o.fbBar})`);
+  ok(o.fs[0] === 'circle' && o.fs[1] === 15 && o.fs[2] === 4 && o.fs[3] === '4,8', `fraction wall in circles: 15 parts, the line a ray in each strip, 3/4 = 6/8 ringed (${o.fs})`);
+  ok(o.fa[0] === 'circle' && o.fa[1] === 3, `fraction of an amount in a circle of 3 equal parts (${o.fa})`);
+  ok(o.pt[0] === 'circle' && o.pt[1] && o.pt2 === 'rectangle', `equal parts: a set-up with no shape takes the pick (circle), a set-up's own shape stays (${o.pt} ${o.pt2})`);
+  ok(!p.errs.length, `mixed numbers and the shape kit: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+
+// ---------------------------------------------------------------- 15: Time line Show me plans and Try it (tools audit 18 Dec,
+// mockup timeline_mock round 2, #A-#F): how long (to the next o'clock, then on, then the total; whole hours as blue jumps,
+// "1 hour 15 minutes"), the end time (+ jumps; after 12 noon it is p.m.; 12:00 on the 12-hour clock; midnight), 24-hour
+// times (13:50, 08:10), the start time by counting back (the arrows point left), reading a clock (half past 9); no plan for
+// a true-or-false claim, answers that are not the trip, a "which is faster" question or two clock times to choose from.
+// Try it: 1 tap where the first jump lands (a wrong tap: a toast, no change), 2 tap the end, 3 pick the total. The jumps
+// animate (the arc draws, a ball rides it); with reduced motion nothing moves.
+async function timelineDemo(b) {
+  if (!KEYS.includes('timeline')) return;
+  console.log('15. Time line Show me plans (how long, end time, count back, a clock), Try it, the jumps animated');
+  const { ctx, p } = await open(b); await tool(p, 'timeline');
+  // [text, answers, set-up, want: { kind, look, n steps, last words, eq: the answer in the strip, hops: [[from, to, colour]], pins } or null]
+  const CASES = [
+    ['How long is it from 3:25 to 4:10?', [], { start: '3:25', end: '4:10' }, { kind: 'long', look: 'A', n: 3, last: '35 + 10 = 45 minutes.', eq: '45 min', hops: [[205, 240, 'o'], [240, 250, 'g']], pins: ['3:25', '4:10'] }],
+    ['How long is the trip from 9:40 to 11:15?', [], { start: '9:40', end: '11:15' }, { kind: 'long', look: 'C', n: 4, last: 'Total: 1 hour 35 minutes.', eq: '1 h 35 min', hops: [[580, 600, 'o'], [600, 660, 'b'], [660, 675, 'g']], pins: ['9:40', '11:15'] }],
+    ['The train leaves at 13:50 and arrives at 15:05. How long is the journey?', [1, 15], { start: '13:50', end: '15:05' }, { kind: 'long', look: 'C', n: 4, last: 'Then 5 minutes to 15:05. Total: 1 hour 15 minutes.', eq: '1 h 15 min', hops: [[830, 840, 'o'], [840, 900, 'b'], [900, 905, 'g']], pins: ['13:50', '15:05'] }],
+    ['A film starts at 3:45. It lasts 40 minutes. What time does it end?', [4, 25], { start: '3:45', end: '4:25' }, { kind: 'end', look: 'B', n: 3, last: '4:00 + 25 = 4:25.', eq: '4:25', hops: [[225, 240, 'o'], [240, 265, 'g']], pins: ['3:45', '4:25'] }],
+    ['Lunch starts at 11:50. It lasts 25 minutes. What time does it end?', [], { start: '11:50', end: '12:15' }, { kind: 'end', look: 'B', n: 3, last: '12:00 + 15 = 12:15. After 12 noon it is p.m.', eq: '12:15', hops: [[710, 720, 'o'], [720, 735, 'g']], pins: ['11:50', '12:15'] }],
+    ['The bus leaves at 08:10. It takes 35 minutes. What time does it arrive?', [], { start: '08:10', end: '08:45' }, { kind: 'end', look: 'B', n: 2, last: '08:10 + 35 = 08:45.', eq: '08:45', hops: [[490, 525, 'o']], pins: ['08:10', '08:45'] }],
+    ['The class starts at 11:30 a.m. It lasts 1 hour. What time does it end?', [], { start: '11:30 a.m.', end: '12:30 p.m.', ticks: 30, clock: true }, { kind: 'end', look: 'B', n: 2, last: 'After 12 noon it is p.m. So it is 12:30 p.m.', eq: '12:30 p.m.', hops: [[690, 750, 'b']], pins: ['11:30 a.m.', '12:30 p.m.'], first: 'Start at 11:30 a.m. Add 1 hour.' }],
+    ['The party starts at 11:30 p.m. It lasts 45 minutes. When does it end?', [], { start: '11:30 p.m.', end: '12:15 a.m.' }, { kind: 'end', look: 'B', n: 3, last: 'After 12 midnight it is a.m. So it is 12:15 a.m.', eq: '12:15 a.m.', hops: [[1410, 1440, 'o'], [1440, 1455, 'g']], pins: ['11:30 p.m.', '12:15 a.m.'] }],
+    ['The show ended at 4:10. It lasted 45 minutes. What time did it start?', [3, 25], { start: '3:25', end: '4:10' }, { kind: 'start', look: 'D', n: 3, last: 'Then 35 more back to 3:25.', eq: '3:25', hops: [[250, 240, 'g'], [240, 205, 'o']], pins: ['3:25', '4:10'] }],
+    ['What time is it? half past 9', [], { start: '9:00', end: '9:30', ticks: 30 }, { kind: 'read', look: 'E', n: 2, last: '30 minutes after 9 is half past 9.', eq: 'half past 9', hops: [], pins: [] }],
+    ['True or false: 3:25 to 4:10 is 85 minutes.', [], { start: '3:25', end: '4:10' }, null],
+    ['How long from 3:25 to 4:10?', [85], { start: '3:25', end: '4:10' }, null],
+    ['Which bus is faster, Bus A or Bus B?', [], { start: '07:50', end: '09:05' }, null],
+    ["Circle the time. 9 o'clock half past 9", [], { start: '9:00', end: '9:30' }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.timeline, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'timeline', ticks: 5 }, cfg), {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      const L = pics[pics.length - 1], txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const ansPin = (pics[0].pins || []).filter(q => q.show === 'y' && q.ans).length;
+      return { plan: true, kind: plan.kind, look: plan.look, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), eqT: txt(plan.eq(true)),
+        hops: (L.hops || []).map(h => [h.x1, h.x2, h.c]), pins: (L.pins || []).map(q => q.lab), ansPin, hops0: (pics[0].hops || []).length,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    const tag = `timeline "${text.slice(0, 44)}" (${cfg.start} to ${cfg.end})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.look === want.look, `${tag}: ${want.kind}, look ${want.look} (${r.kind}, ${r.look})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    if (want.first) ok(r.says[0] === want.first, `${tag}: the first step says "${want.first}" ("${r.says[0]}")`);
+    ok(!r.dots, `${tag}: no double full stops (${r.says.join(' / ').slice(0, 200)})`);
+    ok(!/eq-a">[^<]/.test(r.eq0) && r.eq1.includes(`>${want.eq}</span>`) && r.eqT.includes(want.eq), `${tag}: the strip's answer box is empty, then "${want.eq}" in blue (${r.eqT})`);
+    ok(JSON.stringify(r.hops) === JSON.stringify(want.hops), `${tag}: the last picture's jumps ${JSON.stringify(want.hops)} (${JSON.stringify(r.hops)})`);
+    ok(JSON.stringify(r.pins) === JSON.stringify(want.pins), `${tag}: the times on the line ${want.pins.join(', ')} (${r.pins.join(', ')})`);
+    ok(r.hops0 === 0 && r.ansPin === 0, `${tag}: the first step has no jumps and no answer yet`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool: 3:25 to 4:10 (tap 4:00, tap 4:10, pick 45 min), the end time 3:45 + 40 min, a single jump (1 of 2)
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('timeline'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(Object.assign({ k: 'timeline', ticks: 5 }, cfg), c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg > text, svg > g > text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(60); return !!el; };
+    const pick = async v => { const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await sleep(80); return !!bt; };
+    const picks = () => [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv);
+    set({ start: '3:25', end: '4:10' }, { text: 'How long is it from 3:25 to 4:10?', ans: [], gives: [] }); await sleep(60);
+    out.s1 = [c.s.tr.st, /Step 1 of 3: tap where the first jump lands/.test(card()), c.v.box.querySelectorAll('[data-hit="m"]').length > 5, picks().length, !/eq-a">[^<]/.test(c.v.mrow.innerHTML), (d.tryTarget(c) || { dataset: {} }).dataset.m];
+    let n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="230"]'));
+    out.w1 = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    await tapEl(d.tryTarget(c)); out.s2 = [c.s.tr.st, /Step 2 of 3: tap the end time/.test(card()), d.summary(c).hops.length];
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="245"]')); out.w2 = [c.s.tr.st, msgs.length > n0];
+    await tapEl(d.tryTarget(c)); await sleep(60); out.s3 = [c.s.tr.st, /Step 3 of 3: pick the total/.test(card()), d.summary(c).hops.length, picks().join(',')];
+    n0 = msgs.length; await pick(85); out.pw = [c.s.tr.done, msgs.length > n0];
+    await pick(45); out.pr = [c.s.tr.done, /Yes!/.test(card()), /3:25 to 4:10 is 45 minutes\./.test(card()), c.v.mrow.innerHTML.includes('>45 min</span>'), d.shows(c).includes('45 minutes')];
+    set({ start: '3:45', end: '4:25' }, { text: 'A film starts at 3:45. It lasts 40 minutes. What time does it end?', ans: [], gives: [] }); await sleep(60);
+    out.e1 = [c.s.tr.st, (d.tryTarget(c) || { dataset: {} }).dataset.m, !/4:25/.test(card())];
+    await tapEl(d.tryTarget(c)); await tapEl(d.tryTarget(c)); await sleep(60);
+    out.e3 = [c.s.tr.st, /pick the end time/.test(card()), picks().includes('265')]; await pick(265); out.e3.push(c.s.tr.done, /The end time is 4:25\./.test(card()));
+    set({ start: '08:10', end: '08:45' }, { text: 'The bus leaves at 08:10. It takes 35 minutes. What time does it arrive?', ans: [], gives: [] }); await sleep(60);
+    out.one = [c.s.tr.st, /Step 1 of 2/.test(card()), (d.tryTarget(c) || { dataset: {} }).dataset.m];
+    // no plan: the free line (tap to jump), the jumps add up
+    set({ start: '3:25', end: '4:10' }, { text: 'True or false: 3:25 to 4:10 is 85 minutes.', ans: [], gives: [] }); await sleep(60);
+    await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="240"]')); await tapEl(c.v.box.querySelector('[data-hit="m"][data-m="250"]'));
+    out.free = [!c.dplan, d.summary(c).free, d.summary(c).fj.join(','), /You got to the end!/.test(card())];
+    c.toast = t0; c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.s1[0] === 1 && t.s1[1] && t.s1[2] && t.s1[3] === 0 && t.s1[4] && t.s1[5] === '240', `timeline Try it 3:25 to 4:10: step 1 card, the line tappable, no choices yet, the strip empty, the target 4:00 (${t.s1.join(', ')})`);
+  ok(t.w1[0] === 1 && /o'clock/.test(t.w1[1]), `timeline Try it: a tap that is not the next o'clock stays on step 1 with a gentle toast (${t.w1.join(' | ')})`);
+  ok(t.s2[0] === 2 && t.s2[1] && t.s2[2] === 1, `timeline Try it: a tap on 4:00 goes to step 2 and draws the first jump (${t.s2.join(', ')})`);
+  ok(t.w2[0] === 2 && t.w2[1], `timeline Try it: a tap that is not the end gets a toast (${t.w2.join(', ')})`);
+  ok(t.s3[0] === 3 && t.s3[1] && t.s3[2] === 2 && t.s3[3].split(',').includes('45'), `timeline Try it: a tap on 4:10 goes to step 3, both jumps, the choices (${t.s3.join(', ')})`);
+  ok(!t.pw[0] && t.pw[1], `timeline Try it: "85" (an hour as 100 minutes) gets a toast, not done (${t.pw.join(', ')})`);
+  ok(t.pr.every(Boolean), `timeline Try it: 45 min is right: "Yes!", the answer in the strip (${t.pr.join(', ')})`);
+  ok(t.e1[0] === 1 && t.e1[1] === '240' && t.e1[2] && t.e3.every(Boolean), `timeline Try it the end time: 4:25 hidden, tap 4:00, tap 4:25, pick 4:25 (${[t.e1, t.e3].join(' / ')})`);
+  ok(t.one[0] === 2 && t.one[1] && t.one[2] === '525', `timeline Try it one jump (08:10 + 35 min): Step 1 of 2, tap 08:45 (${t.one.join(', ')})`);
+  ok(t.free[0] && t.free[1] && t.free[2] === '240,250' && t.free[3], `timeline no plan: the free line, two taps jump to the end (${t.free.join(', ')})`);
+  ok(!p.errs.length, `timeline plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the jumps animate in Show me (Web Animations, the arc draws, a ball rides it); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'timeline');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('timeline'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'timeline', start: '3:25', end: '4:10', ticks: 5 }, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'How long is it from 3:25 to 4:10?', ans: [], gives: [] }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(250);
+      // the hop runs on animation frames (AwsajHop: .hop-ball rides the arc as it draws); the other parts fade in (Web Animations)
+      const arc = c.v.box.querySelector('.tl-arc');
+      const mid = { anims: document.getAnimations().length, hop: !!c.hop, ball: !!c.v.box.querySelector('.hop-ball'), drawing: !!(arc && arc.style.strokeDashoffset && +arc.style.strokeDashoffset > 0) };
+      await sleep(2600);
+      const fin = { anims: document.getAnimations().filter(x => x.playState === 'running').length, ball: !!c.v.box.querySelector('.hop-ball'), arcs: c.v.box.querySelectorAll('.tl-arc').length, lab: [...c.v.box.querySelectorAll('.tl-lab')].map(x => getComputedStyle(x).opacity).join(',') };
+      if (nx()) nx().click(); await sleep(120);
+      const all = { anims: document.getAnimations().length, hop: !!c.hop, arcs: c.v.box.querySelectorAll('.tl-arc').length, last: !!c.s.all };
+      return { sw: !!sw, mid, fin, all };
+    }, [C]);
+    const tag = `timeline Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.hop && a.mid.ball && a.mid.drawing, `${tag}: the first jump plays (the arc drawing itself, the ball on it) (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0 && !a.fin.ball && a.fin.arcs === 1 && a.fin.lab === '1', `${tag}: then it rests: one arc, its label shown (${JSON.stringify(a.fin)})`);
+    } else {
+      ok(a.sw && a.mid.anims === 0 && !a.mid.hop && !a.mid.ball && !a.mid.drawing && a.all.anims === 0 && !a.all.hop && a.all.arcs === 2 && a.all.last, `${tag}: nothing moves, each step shows at once (${JSON.stringify([a.mid, a.all])})`);
+    }
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+// ---------------------------------------------------------------- 16. Side and top view: Show me plans, Try it, the walk animated
+async function topviewDemo(b) {
+  if (!KEYS.includes('topview')) return;
+  console.log('16. Side and top view Show me plans (position words, in front / behind, maps, side vs top, plan vs model), Try it, the walk animated');
+  const { ctx, p } = await open(b); await tool(p, 'topview');
+  const T = (items, cols, rows, o = {}) => Object.assign({ k: 'topview', items, cols, rows, view: 'side' }, o);
+  const FARM = [[0, 1, 'fence'], [1, 1, 'hay'], [3, 2, 'tree'], [3, 1, 'cow'], [0, 1, 'sheep'], [1, 1, 'hen'], [2, 0, 'dog']];
+  const MAP = [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']];
+  const SHOP = T([[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 7, 3, { view: 'both', route: [[0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1]] });
+  // [text, hidden answer, set-up, want: { kind, look, n, word (the picture's word), last (the sentence), eq } or null (no plan)]
+  const CASES = [
+    // the three audit bugs: Show me used a word the problem does not (the grid said "in front of")
+    ['Circle the ball under the table.', '', T([[1, 1, 'table'], [1, 0, 'ball']], 3, 2, { words: true }), { kind: 'pos', look: 'A', n: 3, word: 'under', last: 'The ball is under the table.', eq: 'under' }],
+    ['Circle the cat under the table.', '', T([[1, 1, 'table'], [1, 1, 'cat']], 3, 3, { words: true }), { kind: 'pos', look: 'A', n: 3, word: 'under', last: 'The cat is under the table.', eq: 'under' }],
+    ['I DoVisualize from different positions Find the bird. Explain: can Sara see it? Ali seesSara sees', "Ali: The bird is next to the tree. Sara: I can't see the bird.", T([[1, 1, 'tree'], [1, 0, 'bird']], 3, 3, { from: 'front', words: true }), { kind: 'pos', look: 'A', n: 3, word: 'next to', last: 'The bird is next to the tree.', eq: 'next to' }],
+    ['Circle the tree next to the house.', '', T([[1, 1, 'house'], [2, 1, 'tree'], [0, 0, 'tree']], 3, 2, { words: true }), { kind: 'pos', look: 'A', n: 3, word: 'next to', last: 'The tree is next to the house.', eq: 'next to' }],
+    // the problem's own words: "inside", "on top of"
+    ['Show the sheep inside the fence.', '', T(FARM, 4, 3, { copy: true, words: true }), { kind: 'pos', look: 'A', n: 3, word: 'in', wd: 'inside', last: 'The sheep is inside the fence.', eq: 'inside' }],
+    ['Show the hen on top of the hay.', '', T(FARM, 4, 3, { copy: true, words: true }), { kind: 'pos', look: 'A', n: 3, word: 'on', wd: 'on top of', last: 'The hen is on top of the hay.', eq: 'on top of' }],
+    // B: in front of / behind, with the eye
+    ['Circle the teddy in front of the log.', '', T([[1, 1, 'log'], [1, 0, 'teddy']], 3, 3, { from: 'front', words: true }), { kind: 'pos', look: 'B', n: 3, word: 'in front of', last: 'The teddy is in front of the log.', eq: 'in front of', eye: true }],
+    ['Circle the cat behind the tree.', '', T([[1, 1, 'tree'], [1, 2, 'cat']], 3, 3, { words: true }), { kind: 'pos', look: 'B', n: 3, word: 'behind', last: 'The cat is behind the tree.', eq: 'behind', eye: true }],
+    // C: a route and a map from above
+    ['Start at the house. Find what you pass first.', '', SHOP, { kind: 'route', n: 3, last: 'The first place is the shop.', eq: 'shop', walk: true }],
+    ["Show the trees, ducks, wolf, then Grandma's house.", '', T([[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 9, 1, { view: 'both', route: [[0, 0], [8, 0]] }), { kind: 'route', n: 5, last: "Stop at Grandma's house.", eq: 'Grandma', walk: true }],
+    ['Circle the place next to the parking lot, at its side.', '', T(MAP, 4, 5, { view: 'both', words: true }), { kind: 'map', n: 3, last: 'The garden is next to the parking lot.', eq: 'garden' }],
+    // D: from the side and from above
+    ['A bird looks down. Circle the table seen from above.', '', T([[1, 1, 'table'], [1, 1, 'plate'], [2, 1, 'plate']], 3, 3, { view: 'both' }), { kind: 'views', n: 2, last: 'We cannot see the legs.', eq: 'The table from above' }],
+    ['Match each thing to its top view.', '', T([[0, 0, 'box'], [1, 0, 'ball']], 2, 1, { view: 'both' }), { kind: 'views', n: 3, last: 'From above, the ball is a circle.', eq: 'circle' }],
+    // E: plan and model
+    ['Compare the farms. Explain: same or different?', 'Different: the cow is next to the tree, not under the tree.', T(FARM, 4, 3, { copy: true, words: true }), { kind: 'copy', n: 3, last: 'The cow is in a different place. They are not the same.', eq: 'No' }],
+    ['Compare the scenes: same or different?', 'Same: the tree, the house, the girl and the cat. Different: the car is next to the tree, not in front of the house.', T([[0, 1, 'girl'], [1, 1, 'house'], [2, 1, 'tree'], [2, 2, 'cat'], [1, 0, 'car']], 3, 3, { copy: true, words: true }), { kind: 'copy', n: 3, last: 'The car is in a different place.', eq: 'No' }],
+    ['Show the same tower.', '', T([[1, 0, 'red cube'], [1, 0, 'blue cube'], [1, 0, 'yellow cube']], 3, 3, { copy: true, words: true }), { kind: 'copy', n: 3, last: 'Put the yellow cube on top.', eq: 'yellow' }],
+    // no plan: the problem gives no place word Show me can trust, or its points of view disagree
+    ['Find things on the map.', '', T(MAP, 4, 5, { view: 'both' }), null],
+    ['Find the giraffe. Explain where it is.', '', T([[1, 1, 'log'], [1, 0, 'giraffe']], 3, 3, { from: 'front', words: true }), null],
+    ['Find the camel. Explain what Ali and Sara see.', 'Ali: The camel is in front of the log. Sara: The camel is behind the log.', T([[1, 1, 'log'], [1, 0, 'camel']], 3, 3, { from: 'front', words: true }), null],
+    ['Show the same scene.', '', T(FARM, 4, 3, { copy: true, words: true }), null],
+    // what moved is never a guess: no answer naming it, no plan
+    ['Compare the 2 farms. Circle what is different.', '', T(FARM, 4, 3, { copy: true, words: true }), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.topview, P = { text, ex: TK.probExpr(text), ans: [], gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1], F = pics[0];
+      return { plan: true, kind: plan.kind, look: plan.look, n: says.length, says, last: says[says.length - 1], eq0: txt(plan.eq(false)), eq1: txt(plan.eq(true)),
+        w: L.w || null, wd: L.wd || null, eye: !!L.eye, sel0: F.sel || null, show0: F.show || null, walk: pics.some(V => V.o && V.o.walk != null) && L.o && L.o.walk > 0,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), contra: c._tv && c._tv.R ? c._tv.R.w : null };
+    }, [text, answer, cfg]);
+    const tag = `topview "${text.slice(0, 46)}"`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (the free tool)`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && (!want.look || r.look === want.look), `${tag}: ${want.kind}${want.look ? ', look ' + want.look : ''} (${r.kind}, ${r.look})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(r.eq1.includes(want.eq) && (want.kind === 'views' || !r.eq0.includes(want.eq) || want.eq === 'The table from above'), `${tag}: the strip shows "${want.eq}" only at the end ("${r.eq0}" -> "${r.eq1}")`);
+    if (want.word) {
+      ok(r.w === want.word && (r.wd || r.w) === (want.wd || want.word), `${tag}: the picture shows the problem's word "${want.wd || want.word}" (${r.w} / ${r.wd})`);
+      // never contradict the problem: no other place word in any step
+      const other = ['under', 'on top', 'next to', 'in front of', 'behind', 'inside'].filter(x => !(want.wd || want.word).includes(x) && !(want.word === 'in' && x === 'inside'));
+      ok(!r.says.some(x => other.some(o => new RegExp(`\\bis ${o}\\b`).test(x))), `${tag}: no step says another place word (${r.says.join(' / ').slice(0, 200)})`);
+      ok(r.show0 === 'y' || r.sel0 == null, `${tag}: the first step shows only the ${'Y'} thing, no word picked yet`);
+    }
+    if (want.eye) ok(r.eye, `${tag}: the eye shows where we look from`);
+    if (want.walk) ok(r.walk, `${tag}: the walker moves along the route`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool: drag the ball to the drop zones (wrong -> a gentle toast), then pick the sentence; a map tap
+  const t = await p.evaluate(async ([C, T1, T2]) => {
+    const c = eval(C)('topview'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(60); return !!el; };
+    set(T1, { text: 'Circle the ball under the table.', ans: [], gives: [], answer: '' }); await sleep(60);
+    const zones = [...c.v.box.querySelectorAll('[data-zone]')].map(z => z.dataset.zone);
+    out.s1 = [c.s.tr.st, /Step 1 of 2/.test(card()), zones.join(','), !!c.v.box.querySelector('[data-drag]'), !c.v.box.querySelector('[data-chip]'), (d.tryTarget(c) || { dataset: {} }).dataset.zone];
+    let n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-zone="on"]'));
+    out.w1 = [c.s.tr.st, msgs.length > n0 ? msgs[msgs.length - 1] : ''];
+    // a real drag (the mouse, below): the ball follows the finger, drops on "under"
+    const dr = c.v.box.querySelector('[data-drag]'), zr = c.v.box.querySelector('[data-zone="under"]');
+    if (dr && zr) { const a = dr.getBoundingClientRect(), z = zr.getBoundingClientRect(); out.drag = [a.left + a.width / 2, a.top + a.height / 2, z.left + z.width / 2, z.top + z.height / 2]; }
+    c.toast = t0; window.__tvMsgs = msgs;
+    return out;
+  }, [C, T([[1, 1, 'table'], [1, 0, 'ball']], 3, 2, { words: true }), SHOP]);
+  let moved = false;
+  if (t.drag) {
+    const [x0, y0, x1, y1] = t.drag; await p.mouse.move(x0, y0); await p.mouse.down();
+    for (let i = 1; i <= 10; i++) { await p.mouse.move(x0 + (x1 - x0) * i / 10, y0 + (y1 - y0) * i / 10); if (i === 5) moved = await p.evaluate(() => { const e = document.querySelector('[data-tool="topview"] [data-drag], [data-drag]'); return !!(e && /translate/.test((e.getAttribute('transform') || '') + (e.style.transform || ''))); }); }
+    await p.mouse.up(); await p.waitForTimeout(150);
+  }
+  Object.assign(t, await p.evaluate(async ([C, T1, T2, moved]) => {
+    const c = eval(C)('topview'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {}, msgs = window.__tvMsgs || [];
+    const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const set = (cfg, P) => { const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); };
+    const card = () => [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' ');
+    const tapEl = async el => { if (el) d.tap(c, el, el.getBoundingClientRect()); await sleep(60); return !!el; };
+    let n0;
+    out.dropped = c.s.tr.st === 2;
+    if (c.s.tr.st === 1) await tapEl(d.tryTarget(c));
+    out.s2 = [c.s.tr.st, /Step 2 of 2/.test(card()), c.v.box.querySelectorAll('[data-chip]').length, (d.tryTarget(c) || { dataset: {} }).dataset.chip, moved, out.dropped];
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-chip="on"]')); out.w2 = [c.s.tr.done, msgs.length > n0];
+    await tapEl(c.v.box.querySelector('[data-chip="under"]'));
+    out.s3 = [c.s.tr.done, /Yes!/.test(card()), d.shows(c).includes('under'), c.v.mrow.textContent.includes('under')];
+    // a route: tap the place you pass first
+    set(T2, { text: 'Start at the house. Find what you pass first.', ans: [], gives: [], answer: '' }); await sleep(60);
+    out.r1 = [d.summary(c).tryKind, /Tap the place you pass first/.test(card()), (d.tryTarget(c) || { dataset: {} }).dataset.it];
+    n0 = msgs.length; await tapEl(c.v.box.querySelector('[data-it="3"]')); out.r2 = [c.s.tr.done, msgs.length > n0];
+    await tapEl(d.tryTarget(c)); out.r3 = [c.s.tr.done, /Yes!/.test(card())];
+    // no plan: the free tool
+    set(T1, { text: 'Find the ball. Talk about it.', ans: [], gives: [], answer: '' }); await sleep(60);
+    out.free = [!c.dplan, d.summary(c).tryKind];
+    c.toast = t0; c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C, T([[1, 1, 'table'], [1, 0, 'ball']], 3, 2, { words: true }), SHOP, moved]));
+  ok(t.s1[0] === 1 && t.s1[1] && t.s1[2].split(',').includes('under') && t.s1[2].split(',').length >= 2 && t.s1[3] && t.s1[4] && t.s1[5] === 'under', `topview Try it: step 1 card, dashed drop zones (${t.s1[2]}), the ball to drag, no word chips yet, the target "under" (${t.s1.join(', ')})`);
+  ok(t.w1[0] === 1 && /Look again/.test(t.w1[1]), `topview Try it: a drop on "on" stays on step 1 with a gentle toast (${t.w1.join(' | ')})`);
+  ok(t.s2[0] === 2 && t.s2[1] && t.s2[2] >= 3 && t.s2[3] === 'under', `topview Try it: the ball dropped under the table goes to step 2, the sentence chips (${t.s2.join(', ')})`);
+  ok(t.s2[4] && t.s2[5], `topview Try it: the ball follows the finger while it is dragged, and a drop on "under" counts (${t.s2.slice(4).join(', ')})`);
+  ok(!t.w2[0] && t.w2[1], `topview Try it: the chip "on" gets a toast, not done (${t.w2.join(', ')})`);
+  ok(t.s3.every(Boolean), `topview Try it: "under" is right: "Yes!", the word in the strip (${t.s3.join(', ')})`);
+  ok(t.r1[0] === 'tap' && t.r1[1] && t.r1[2] === '1' && !t.r2[0] && t.r2[1] && t.r3.every(Boolean), `topview Try it route: tap the shop (a wrong tap gets a toast) (${[t.r1, t.r2, t.r3].join(' / ')})`);
+  ok(t.free[0] && t.free[1] === 'free', `topview no plan: the free tool (${t.free.join(', ')})`);
+  ok(!p.errs.length, `topview plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // the walker walks in Show me (Web Animations); things glide and fade in; with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'topview');
+    const a = await o.p.evaluate(async ([C, cfg]) => {
+      const c = eval(C)('topview'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Start at the house. Find what you pass first.', ans: [], gives: [], answer: '' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(300);
+      const wk = c.v.box.querySelector('[data-id="walker"]');
+      const mid = { anims: document.getAnimations().filter(x => x.playState === 'running').length, walker: !!wk, walking: !!(wk && wk.getAnimations().some(x => x.playState === 'running')) };
+      await sleep(2600);
+      const fin = { anims: document.getAnimations().filter(x => x.playState === 'running').length };
+      if (nx()) nx().click(); await sleep(120);
+      const all = { anims: document.getAnimations().filter(x => x.playState === 'running').length, last: !!c.s.all || !nx() };
+      return { sw: !!sw, mid, fin, all };
+    }, [C, SHOP]);
+    const tag = `topview Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.walker && a.mid.walking, `${tag}: the walker walks along the road (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && !a.mid.walking && a.all.anims === 0, `${tag}: nothing moves, each step shows at once (${JSON.stringify([a.mid, a.all])})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+// ---------------------------------------------------------------- 17. Thermometer: Show me plans, Try it (drag the red line), the hops animated
+async function thermometerDemo(b) {
+  if (!KEYS.includes('thermometer')) return;
+  console.log('17. Thermometer Show me plans (read by the mark value, colour to, warmer / colder, the difference, compare, below zero, a counting pattern), Try it, the hops animated');
+  const { ctx, p } = await open(b); await tool(p, 'thermometer');
+  const TH = (min, max, step, value, o = {}) => Object.assign({ k: 'thermometer', min, max, step, unit: '°C', value }, o);
+  // [text, answer (as written), set-up, want: { kind, n, last, eq (the answer in the strip), lab } or null (no plan)]
+  const CASES = [
+    // the real g1-temperature problems (their words as the page gives them)
+    ['Read the thermometer. 01020°C 1 mark = °C', '2 · 14 °C', TH(0, 20, 2, 14), { kind: 'read', n: 3, last: 'From 10, count on by 2: 12, 14. It is 14 °C.', eq: ['2', '14'], lab: 10 }],
+    ['Read the thermometer. 01020304050°C It is °C.', '35 °C', TH(0, 50, 5, 35), { kind: 'read', n: 3, last: '35 is the mark halfway between 30 and 40. It is 35 °C.', eq: ['35'], lab: 10 }],
+    ['Read the thermometer. 020406080100°C It is °C.', '70 °C', TH(0, 100, 10, 70), { kind: 'read', n: 3, last: 'It is 70 °C.', eq: ['70'], lab: 20 }],
+    ['★Read the thermometer.', '', TH(0, 20, 1, 9), { kind: 'read', n: 3, last: 'From 5, count on by 1: 6, 7, 8, 9. It is 9 °C.', eq: ['9'], lab: 5 }],
+    ['★Read the thermometer.', '', TH(0, 50, 10, 40), { kind: 'read', n: 2, last: 'The red line stops at 40. It is 40 °C.', eq: ['40'], lab: 10 }],
+    ['Hamad says: “It is 35 °C.” Circle True or False. Explain. 010203040°C True False It is °C.', 'False. Each mark is 2. It is 38 °C.', TH(0, 40, 2, 38), { kind: 'read', n: 3, last: 'It is 38 °C. Not 35: False.', eq: ['False'] }],
+    ['Reem says: “The red line is between 18 and 20, so it is 19 °C.” Circle True or False. 02468101214161820°C True False', 'True', TH(0, 20, 1, 19), { kind: 'read', n: 3, last: 'Reem is right: True.', eq: ['True'], lab: 2 }],
+    ['Color the thermometer to show 30 °C. 01020304050°C', 'Red line to 30 °C', TH(0, 50, 5, 30), { kind: 'color', n: 2, last: 'Start at the bulb. Color up to 30.', eq: [] }],
+    ['Color the thermometer to show 45 °C. 01020304050°C', 'Red line to 45 °C', TH(0, 50, 5, 45), { kind: 'color', n: 3, last: 'Color up to 45.', eq: [] }],
+    ['It is 12 °C. It gets 5 °C warmer. Find the new temperature. °C', '17 °C', TH(0, 20, 1, 12, { value2: 5 }), { kind: 'change', n: 3, last: 'Go up 5 marks: 13, 14, 15, 16, 17. It is 17 °C.', eq: ['17'] }],
+    ['It is 17 °C. It gets 3 °C colder. Find the new temperature. °C', '14 °C', TH(10, 20, 1, 17, { value2: -3 }), { kind: 'change', n: 3, last: 'Go down 3 marks: 16, 15, 14. It is 14 °C.', eq: ['14'] }],
+    ['It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?', '', TH(0, 40, 2, 14, { value2: 18 }), { kind: 'diff', n: 3, last: '6 + 12 = 18.', eq: ['18'] }],
+    ['Which is warmer? Circle A or B. 0102030°CA0102030°CB', 'B (24 °C is warmer than 18 °C)', TH(0, 30, 2, 24), { kind: 'cmp', n: 2, last: 'B is warmer.', eq: ['B'] }],
+    ['Which temperature is the coldest? Circle it. a) 25 °Cb) 9 °Cc) 31 °C', 'b) 9 °C', TH(0, 40, 5, 9), { kind: 'cmp', n: 2, last: 'b) 9 °C is the coldest.', eq: ['b) 9 °C'] }],
+    ['Which is greater, 25 or 18?', '', TH(0, 30, 1, 25), { kind: 'cmp', n: 2, last: '25 is greater.', eq: ['25'] }],
+    ['10, 20, 30, , 50 10203050', '', TH(0, 50, 10, 40), { kind: 'seq', n: 2, last: '30 and 10 more is 40.', eq: ['40'] }],
+    // Grade 4: below zero (G), and a change across 0
+    ['Which is colder, −2 °C or −5 °C?', '', TH(-10, 5, 1, -5), { kind: 'cmp', n: 2, last: '−5 is less than −2.', eq: ['−5'] }],
+    ['It is 3 °C. It gets 5 °C colder. Find the new temperature.', '−2 °C', TH(-10, 10, 1, 3, { value2: -5 }), { kind: 'change', n: 3, last: 'Go down 5 marks: 2, 1, 0, −1, −2. It is −2 °C.', eq: ['−2'] }],
+    // no plan: the plan would not land on the problem's answer, or the problem does not say
+    ['Read the thermometer.', '15 °C', TH(0, 20, 2, 14), null],
+    ['Which is warmer? Circle A or B.', '', TH(0, 30, 2, 24), null],
+    ['It is 12 °C. It gets 5 °C colder. Find the new temperature.', '', TH(0, 20, 1, 12, { value2: 5 }), null],
+    ['It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?', '20 °C', TH(0, 40, 2, 14, { value2: 18 }), null],
+    ['Hamad says: “It is 38 °C.” Circle True or False.', 'False', TH(0, 40, 2, 38), null],
+    ['Color the thermometer to show 25 °C.', '', TH(0, 50, 5, 30), null],
+    ['Draw a picture of a hot day.', '', TH(0, 50, 5, 30), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.thermometer, P = { text, ex: TK.probExpr(text), ans: (answer.match(/[−-]?\d+(?:\.\d+)?/g) || []).map(x => +x.replace('−', '-')), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), F = pics[0], L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      // nothing gives the answer away before its step: no readout, no blue answer in the words, the hidden label stays hidden
+      const early = pics.slice(0, -1).some(V => V.ro != null || V.box || (V.dif && V.dif.sum)) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say) && !/1 mark =/.test(txt(st.say)));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), lab: L.sc && L.sc.lab, early, echo,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), roLast: L.ro != null || !!L.box || L.level != null || !!(L.dif && L.dif.sum) };
+    }, [text, answer, cfg]);
+    const tag = `thermometer "${text.slice(0, 46)}" (${cfg.value}${cfg.value2 != null ? ', ' + cfg.value2 : ''})`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.roLast, `${tag}: the answer shows only at the last step`);
+    if (want.lab) ok(r.lab === want.lab, `${tag}: labels every ${want.lab} (${r.lab})`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool: colour to 45 by dragging the round handle (a gentle hint at 40), read by picking, tap the warmer one,
+  // the difference (two drags, then the total), no plan: the free red line
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('thermometer'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__thMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__thMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  // the screen point of a value on the scale (the handle's x)
+  const ptOf = v => p.evaluate(([C, v]) => {
+    const c = eval(C)('thermometer'), sv = c.svg(), m = sv.getScreenCTM(), H = c._tryH, cd = c._tryCd || { h: 0 }, yb = H - 124 - cd.h, yt = 52, s = c.s;
+    const g = sv.querySelector('[data-drag] circle'), x = +g.getAttribute('cx') + (c.W - 440) / 2, y = yb - (v - s.min) / (s.max - s.min) * (yb - yt);
+    return [m.a * x + m.e, m.d * y + m.f];
+  }, [C, v]);
+  const handleAt = () => p.evaluate(([C]) => { const el = eval(C)('thermometer').v.box.querySelector('[data-drag] circle'); if (!el) return null; const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }, [C]);
+  const drag = async v => { const a = await handleAt(); const z = await ptOf(v); if (!a) return false; await p.mouse.move(a[0], a[1]); await p.mouse.down(); await p.mouse.move(a[0], a[1] - 30); for (let i = 1; i <= 8; i++) await p.mouse.move(a[0], a[1] - 30 + (z[1] - a[1] + 30) * i / 8); await p.mouse.up(); await p.waitForTimeout(120); return true; };
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('thermometer'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), strip: c.v.mrow.textContent, msgs: (window.__thMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv) }); }, [C]);
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('thermometer'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 100)); return !!bt; }, [C, v]);
+  const tapTh = i => p.evaluate(async ([C, i]) => { const c = eval(C)('thermometer'), el = c.v.box.querySelector(`[data-th="${i}"]`); if (el) c.def.tap(c, el, el.getBoundingClientRect()); await new Promise(r => setTimeout(r, 80)); return !!el; }, [C, i]);
+  // colour to 45
+  let s0 = await cfgP(TH(0, 50, 5, 45), { text: 'Color the thermometer to show 45 °C.', ans: [45], gives: [], answer: 'Red line to 45 °C' });
+  let st = await state();
+  const c1 = [s0.kind, /Step 1 of 1: Drag the top of the red line up to 45/.test(st.card), !!(await handleAt()), !/45 °C/.test(st.card.replace('up to 45', ''))];
+  await drag(40); const w1 = await state();
+  await drag(45); const r1 = await state();
+  ok(c1[0] === 'color' && c1[1] && c1[2], `thermometer Try it colour to 45: the step card and the round handle (${c1.join(', ')})`);
+  ok(!w1.done && w1.lv === 40 && w1.hint === '40 is close. Go up 1 more mark.' && /40 is close\. Go up 1 more mark\./.test(w1.card), `thermometer Try it: a drag to 40 snaps to the mark and gets a gentle hint (${w1.lv}, "${w1.hint}")`);
+  ok(r1.done && r1.lv === 45 && /Yes!/.test(r1.card) && !r1.hint, `thermometer Try it: a drag to 45 is right: "Yes!" (${r1.lv}, ${r1.done})`);
+  // read: pick the mark value (a wrong pick gets a toast), then the temperature
+  s0 = await cfgP(TH(0, 20, 2, 14), { text: 'Read the thermometer. 01020°C 1 mark = °C', ans: [2, 14], gives: [], answer: '2 · 14 °C' });
+  st = await state();
+  const p1 = [st.pick, st.picks.join(','), /Step 1 of 2/.test(st.card), !/14 °C/.test(st.card)];
+  await pick(1); const pw = await state(); await pick(2); const p2 = await state(); await pick(14); const p3 = await state();
+  ok(p1[0] === 'mark' && p1[1].split(',').includes('2') && p1[2] && p1[3], `thermometer Try it read: step 1 picks the mark value, no answer shown (${p1.join(' | ')})`);
+  ok(pw.st === 1 && pw.msgs.length > 0, `thermometer Try it read: "1 mark = 1" gets a toast, stays on step 1 (${pw.msgs.join(' | ')})`);
+  ok(p2.st === 2 && p2.pick === 'read' && p2.picks.includes('14') && p3.done && /Yes!/.test(p3.card) && /14/.test(p3.strip), `thermometer Try it read: step 2 picks 14 °C, done, the strip shows it (${p2.st}, ${p2.picks}, ${p3.done})`);
+  // compare: tap the warmer one
+  s0 = await cfgP(TH(0, 30, 2, 24), { text: 'Which is warmer? Circle A or B.', ans: [24, 18], gives: [], answer: 'B (24 °C is warmer than 18 °C)' });
+  await tapTh(0); const t1 = await state(); await tapTh(1); const t2 = await state();
+  ok(s0.kind === 'cmp' && !t1.done && /Look again/.test(t1.hint) && t2.done && /Yes!/.test(t2.card), `thermometer Try it compare: A gets a hint, B is right (${t1.hint} / ${t2.done})`);
+  // the difference: drag 14 -> 20, 20 -> 32, pick 18
+  s0 = await cfgP(TH(0, 40, 2, 14, { value2: 18 }), { text: 'It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?', ans: [], gives: [], answer: '' });
+  await drag(20); const d1 = await state(); await drag(32); const d2 = await state(); await pick(18); const d3 = await state();
+  ok(s0.kind === 'diff' && d1.st === 2 && d2.st === 3 && d2.pick === 'diff' && d3.done, `thermometer Try it difference: drag to the ten, drag on, pick 18 (${d1.st}, ${d2.st}, ${d2.pick}, ${d3.done})`);
+  // colder: drag down 3 marks
+  s0 = await cfgP(TH(10, 20, 1, 17, { value2: -3 }), { text: 'It is 17 °C. It gets 3 °C colder. Find the new temperature.', ans: [14], gives: [], answer: '14 °C' });
+  await drag(15); const k1 = await state(); await drag(14); const k2 = await state();
+  ok(s0.kind === 'change' && !k1.done && /15 is close\. Go down 1 more mark\./.test(k1.hint) && k2.done, `thermometer Try it colder: 15 gets "Go down 1 more mark", 14 is right (${k1.hint} / ${k2.done})`);
+  // no plan: the free red line
+  s0 = await cfgP(TH(0, 50, 5, 30), { text: 'Draw a picture of a hot day.', ans: [], gives: [], answer: '' });
+  await drag(25); const f1 = await state();
+  ok(s0.free && f1.lv === 25 && /25 °C/.test(f1.card), `thermometer no plan: the free thermometer, the red line drags to 25 (${f1.lv})`);
+  ok(!p.errs.length, `thermometer plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('thermometer'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // the hops draw themselves and the red line slides in Show me (Web Animations); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'thermometer');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('thermometer'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'thermometer', min: 10, max: 20, step: 1, value: 17, value2: -3, unit: '°C' }, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'It is 17 °C. It gets 3 °C colder. Find the new temperature.', ans: [14], gives: [], answer: '14 °C' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(150);
+      if (nx()) nx().click(); await sleep(200);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running');
+      const liq = c.v.box.querySelector('.th-liq'), arc = c.v.box.querySelector('.th-hop .th-arc');
+      const mid = { anims: run().length, liq: !!(liq && liq.getAnimations().length), arc: !!(arc && arc.getAnimations().length), hops: c.v.box.querySelectorAll('.th-hop').length, last: !!c.s.all };
+      await sleep(2800);
+      const fin = { anims: run().length };
+      return { sw: !!sw, mid, fin };
+    }, [C]);
+    const tag = `thermometer Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.liq && a.mid.arc && a.mid.hops >= 1 && a.mid.last, `${tag}: the hops down the tube draw themselves and the red line slides down (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.mid.hops >= 1 && a.mid.last, `${tag}: nothing moves, each step shows at once (${JSON.stringify(a.mid)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
+// ---------------------------------------------------------------- 18: Symmetry (tools audit 18-19 Dec)
+async function symmetryDemo(b) {
+  if (!KEYS.includes('symmetry')) return;
+  console.log('18. Symmetry: Show me plans (fold, count, draw, circle, sort, grid), the no-plan guard, Try it, the fold animated');
+  const { ctx, p } = await open(b); await tool(p, 'symmetry');
+  const SY = (shape, line) => ({ k: 'symmetry', shape, line: line || 'vertical' });
+  const SH = (...shapes) => ({ k: 'symmetry', shapes });
+  const GR = (cols, rows, line, at, cells) => ({ k: 'symmetry', grid: { cols, rows }, line, at, cells });
+  const G11 = GR(8, 6, 'v', 4, [[1, 1], [2, 1], [3, 1], [3, 2], [2, 3], [3, 3], [3, 4]]);
+  const CNT = 'Draw all the lines of symmetry. Write how many. lines';
+  const CASES = [
+    // the fold: Yes / No (g4 Check, Nouf's scalene right triangle, the rectangle's diagonal, the slanted line, Talal)
+    ['Is the dashed line a line of symmetry?', 'Yes', SY('square'), { kind: 'yn', n: 3, last: 'They match. It is a line of symmetry: Yes.', eq: ['Yes'] }],
+    ['Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No. YesNo', 'Answer: No', SY('right triangle'), { kind: 'yn', n: 3, last: 'Not a match: No.', eq: ['No'] }],
+    ['Is the dashed line a line of symmetry? Circle Yes or No. YesNo', 'Answer: No. A diagonal of a rectangle is not a line of symmetry: the halves do not match when we fold.', SY('rectangle', 'diagonal'), { kind: 'yn', n: 3, last: 'a corner sticks out and a gap shows. Not a match: No.', eq: ['No'] }],
+    ['Is the dashed line a line of symmetry? Circle Yes or No. YesNo', 'Answer: No', SY('right triangle', 'slant'), { kind: 'yn', n: 3, last: 'Not a match: No.', eq: ['No'] }],
+    ['Talal says: “The line cuts the shape into 2 equal parts, so it is a line of symmetry.” Explain why Talal is wrong. When I fold, the 2 parts do not .', 'Answer: match', SY('parallelogram'), { kind: 'yn', n: 3, last: 'The 2 parts do not match.', eq: ['match'] }],
+    ['Does this triangle have a vertical line of symmetry? Circle Yes or No.', 'Yes', SY('triangle'), { kind: 'yn', n: 3, last: 'It is a line of symmetry: Yes.', eq: ['Yes'] }],
+    // count the lines (the required table: square 4, rectangle 2, pentagon 5, hexagon 6, kite 1, trapezoid 1, parallelogram 0, equilateral 3)
+    [CNT, 'Answer: 2 (1 vertical, 1 horizontal)', SY('rectangle'), { kind: 'count', n: 4, last: 'Fold corner to corner: corners stick out. In all, 2 lines.', eq: ['2'] }],
+    [CNT, 'Answer: 4', SY('square'), { kind: 'count', n: 4, last: 'Fold corner to corner: 2 ways match. In all, 4 lines.', eq: ['4'] }],
+    ['How many lines of symmetry does this pentagon have? Circle one. a) 1b) 2c) 4d) 5', 'Answer: d) 5', SY('pentagon'), { kind: 'count', n: 2, last: '5 lines.', eq: ['5'] }],
+    [CNT, 'Answer: 6', SY('hexagon'), { kind: 'count', n: 3, last: '6 lines.', eq: ['6'] }],
+    ['How many lines of symmetry does a kite have?', '1', SY('kite'), { kind: 'count', n: 3, last: '1 line.', eq: ['1'] }],
+    ['How many lines of symmetry does this trapezoid have?', '1', SY('trapezoid'), { kind: 'count', n: 3, last: '1 line.', eq: ['1'] }],
+    ['How many lines of symmetry does a parallelogram have?', '0', SY('parallelogram'), { kind: 'count', last: '0 lines.', eq: ['0'] }],
+    ['How many lines of symmetry does an equilateral triangle have?', '3', SY('equilateral'), { kind: 'count', last: '3 lines.', eq: ['3'] }],
+    ['How many lines of symmetry does a circle have?', 'so many', SY('circle'), { kind: 'count', n: 3, last: 'A circle has so many lines.', eq: ['so many'] }],
+    ['How many lines of symmetry does a circle have?', 'infinitely many', SY('circle'), { kind: 'count', n: 3, last: 'A circle has infinitely many lines.', eq: ['infinitely many'] }],
+    // draw the line
+    ['Draw the line of symmetry.', 'Answer: 1 vertical line from the top vertex.', SY('triangle'), { kind: 'draw', n: 3, last: 'Draw the line: up-down, from the top corner down.', eq: ['up-down'] }],
+    // sort the shapes: has a line, more than 1, a line on each
+    ['Circle the shapes that have a line of symmetry. ABCDE', 'Answer: B, C and E', SH('right triangle', 'rectangle', 'arrow', 'parallelogram', 'octagon'), { kind: 'sort', n: 3, last: 'B, C and E have a line of symmetry.', eq: ['B, C and E'] }],
+    ['Circle all the shapes with more than 1 line of symmetry. ABCD', 'Answer: B and D', SH('kite', 'square', 'arrow', 'hexagon'), { kind: 'sort', n: 3, last: 'B and D have more than 1.', eq: ['B and D'] }],
+    ['Draw a line of symmetry on each shape. ABCD', 'Answer: A: any line through the center. B: vertical. C: any of 8 lines. D: vertical or horizontal.', SH('circle', 'trapezoid', 'octagon', 'rhombus'), { kind: 'sort', n: 3, last: 'A line on each shape.', eq: ['✓'] }],
+    // the grid: copy the half, counting from the line (vertical, horizontal, diagonal), a shape's name
+    ['Shade squares to make the shape symmetrical.', 'Answer: The mirror image on the right: each shaded square has a partner the same number of squares from the line (7 squares shaded).', G11, { kind: 'grid', n: 4, last: '3 from the line, so 3 on the other side. 7 squares copied.', eq: ['7'] }],
+    ['Shade squares to make the pattern symmetrical.', 'Answer: The mirror image below the line: rows 5, 4, 4 and 3 (4 more squares).', GR(6, 6, 'h', 3, [[1, 0], [3, 2], [4, 1], [2, 1]]), { kind: 'grid', n: 4, last: '4 squares copied.', eq: ['4'] }],
+    ['The mirror line is diagonal. Shade squares to make the pattern symmetrical.', 'Answer: Swap across the diagonal: (0, 2), (1, 3), (1, 5), (3, 4). Count squares across to the line, then the same down.', { k: 'symmetry', grid: { cols: 6, rows: 6 }, line: 'd', cells: [[3, 1], [2, 0], [5, 1], [4, 3]] }, { kind: 'grid', n: 4, last: '4 across to the line, so 4 down from the line. 4 squares copied.', eq: ['4'] }],
+    ['Shade squares to make the pattern symmetrical.', 'Answer: (4, 1), (6, 2), (5, 3) counted from the left, top row 0: the same distance on the right of the line.', GR(8, 5, 'v', 4, [[3, 1], [1, 2], [2, 3]]), { kind: 'grid', n: 4, last: '3 squares copied.', eq: ['3'] }],
+    ['Complete the shape. Count the squares.', 'Answer: the mirror on the right: vertices 1 and 2 squares right of the line; a T shape', GR(6, 6, 'v', 3, [[1, 1], [2, 1], [1, 2], [2, 2], [2, 3], [2, 4]]), { kind: 'grid', n: 3, last: 'It makes a T shape.', eq: ['T shape'] }],
+    ['Complete the shape.', 'Answer: the mirror on the right: an I shape', GR(6, 6, 'v', 3, [[1, 1], [2, 1], [2, 2], [2, 3], [1, 4], [2, 4]]), { kind: 'grid', n: 3, last: 'It makes an I shape.', eq: ['I shape'] }],
+    // no plan: not a symmetry question, or the plan would not land on the problem's own answer
+    ['How many sides does a hexagon have?', '', SY('hexagon'), null],
+    ['Which line is vertical? Circle. ABC', '', SY('rectangle'), null],
+    ['Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No.', 'Yes', SY('right triangle'), null],
+    ['Is the dashed line a line of symmetry?', 'Yes', SY('rectangle', 'diagonal'), null],
+    [CNT, 'Answer: 4', SY('rectangle'), null],
+    [CNT, 'Answer: 1', SY('right triangle'), null],
+    ['Circle the shapes that have a line of symmetry. ABCDE', 'Answer: A and D', SH('right triangle', 'rectangle', 'arrow', 'parallelogram', 'octagon'), null],
+    ['Shade squares to make the shape symmetrical.', 'Answer: 5 squares shaded.', G11, null],
+    ['Draw a picture of a butterfly.', '', SY('square'), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.symmetry, P = { text, ex: TK.probExpr(text), ans: (answer.match(/\d+/g) || []).map(Number), gives: [], answer };
+      const S0 = d.init(cfg, {}); S0.col = {}; S0.ink = [];
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      // nothing gives the answer away before its step: no readout, no tick, no blue answer in the words
+      const early = pics.slice(0, -1).some(V => V.ro != null || V.done || V.res === 'match' && V.look !== 'one' || V.ring) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo,
+        rhyme: false, dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), roLast: L.ro != null };
+    }, [text, answer, cfg]);
+    const tag = `symmetry "${text.slice(0, 40)}" (${cfg.shape || (cfg.shapes || []).join('/') || (cfg.grid ? cfg.grid.cols + 'x' + cfg.grid.rows + ' ' + cfg.line : '')}${cfg.line && cfg.shape ? ' ' + cfg.line : ''}, "${answer.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    if (want.n) ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer boxes are empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.roLast, `${tag}: the answer shows only at the last step`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // Try it on the live tool
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('symmetry'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__syMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__syMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('symmetry'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), msgs: (window.__syMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv) }); }, [C]);
+  const tapSel = sel => p.evaluate(async ([C, sel]) => { const c = eval(C)('symmetry'), el = c.v.box.querySelector(sel); if (el) c.def.tap(c, el, el.getBoundingClientRect()); await new Promise(r => setTimeout(r, 80)); return !!el; }, [C, sel]);
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('symmetry'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 100)); return !!bt; }, [C, v]);
+  // a real tap (the mouse, through the tool's gestures): taps are not dead
+  const clickSel = async sel => { const r = await p.evaluate(([C, sel]) => { const el = eval(C)('symmetry').v.box.querySelector(sel); if (!el) return null; const b = el.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, [C, sel]); if (!r) return false; await p.mouse.click(r[0], r[1]); await p.waitForTimeout(150); return true; };
+  // the fold (yes / no): tap the dashed line, then pick
+  let s0 = await cfgP(SY('square'), { text: 'Is the dashed line a line of symmetry?', ans: [], gives: [], answer: 'Yes' });
+  const y0 = await state(); const yc = await clickSel('[data-ln="m"]'); const y1 = await state();
+  await pick('No'); const y2 = await state(); await pick('Yes'); const y3 = await state();
+  ok(s0.kind === 'yn' && y0.st === 1 && /Tap the dashed line/.test(y0.card) && !/Yes!/.test(y0.card), `symmetry Try it fold: step 1 asks to tap the dashed line, no answer shown (${y0.st}, "${y0.card.slice(0, 80)}")`);
+  ok(yc && y1.folded && y1.st === 2 && y1.picks.join() === 'Yes,No', `symmetry Try it fold: a real tap on the line folds it, step 2 picks Yes or No (${y1.folded}, ${y1.picks})`);
+  ok(!y2.done && y2.msgs.length > 0 && y3.done && /Yes!/.test(y3.card), `symmetry Try it fold: No gets a toast, Yes is right (${y2.msgs.join(' | ')} / ${y3.done})`);
+  // count the lines (rectangle): a corner-to-corner fold tints orange with the hint, the 2 folds that match turn green, then 2
+  s0 = await cfgP(SY('rectangle'), { text: CNT, ans: [2], gives: [], answer: 'Answer: 2 (1 vertical, 1 horizontal)' });
+  const ls = await p.evaluate(([C]) => { const c = eval(C)('symmetry'); return [...c.v.box.querySelectorAll('[data-ln]')].map(x => x.dataset.ln); }, [C]);
+  let l1 = null, found = 0;
+  for (const i of ls) { await tapSel(`[data-ln="${i}"]`); const st = await state(); if (st.tried.length && !l1) l1 = st; found = st.found.length; }
+  const l2 = await state(); await pick('3'); const l3 = await state(); await pick('2'); const l4 = await state();
+  ok(l1 && l1.hint === 'Fold in your head. Do the 2 sides meet?' && /Do the 2 sides meet\?/.test(l1.card), `symmetry Try it count: a fold that does not match tints orange and hints "Fold in your head. Do the 2 sides meet?" (${l1 && l1.hint})`);
+  ok(found === 2 && l2.st === 2 && l2.picks.includes('2'), `symmetry Try it count: the 2 folds that match turn green, then step 2 picks how many (${found}, ${l2.st}, ${l2.picks})`);
+  ok(!l3.done && l4.done && /Yes!/.test(l4.card), `symmetry Try it count: 3 is wrong, 2 is right (${l3.done} / ${l4.done})`);
+  // sort: A gets a hint, B, C and E are right
+  s0 = await cfgP(SH('right triangle', 'rectangle', 'arrow', 'parallelogram', 'octagon'), { text: 'Circle the shapes that have a line of symmetry. ABCDE', ans: [], gives: [], answer: 'Answer: B, C and E' });
+  await tapSel('[data-sh="0"]'); const o1 = await state();
+  for (const i of [1, 2, 4]) await tapSel(`[data-sh="${i}"]`); const o2 = await state();
+  ok(s0.kind === 'sort' && o1.bad.includes(0) && !!o1.hint && !o1.done && o2.done && /Yes!/.test(o2.card), `symmetry Try it sort: A gets a hint, B, C and E finish it (${o1.hint} / ${o2.done})`);
+  // the grid: a wrong square gets a dashed "?" and a hint counted from the line; the partners finish it (real taps)
+  s0 = await cfgP(G11, { text: 'Shade squares to make the shape symmetrical.', ans: [7], gives: [], answer: 'Answer: The mirror image on the right (7 squares shaded).' });
+  const g0 = await state(); await clickSel('[data-cell="6,4"]'); const g1 = await state();
+  const parts = await p.evaluate(([C]) => { const c = eval(C)('symmetry'), s = c.s; return s.cells.map(([x, y]) => `${2 * s.at - 1 - x},${y}`); }, [C]);
+  for (const k of parts) await clickSel(`[data-cell="${k}"]`); const g2 = await state();
+  ok(s0.kind === 'grid' && g0.st === 1 && /Tap squares to copy the left half right of the line/.test(g0.card), `symmetry Try it grid: step 1 of 3, copy the left half (${g0.st}, "${g0.card.slice(0, 90)}")`);
+  ok(g1.badCell === '6,4' && /^Count right from the line: 1(, \d)*\. Stop on \d\.$/.test(g1.hint) && g1.cells.length === 0, `symmetry Try it grid: a wrong square gets a dashed "?" and "${g1.hint}"`);
+  ok(g2.done && g2.cells.length === 7 && !g2.badCell && /Yes!/.test(g2.card), `symmetry Try it grid: the 7 partners finish it (${g2.cells.length}, ${g2.done})`);
+  // no plan: the free tool still folds (tap a line)
+  s0 = await cfgP(SY('hexagon'), { text: 'How many sides does a hexagon have?', ans: [6], gives: [], answer: '6' });
+  const f0 = await state(); await clickSel('[data-ln="0"]'); const f1 = await state();
+  ok(s0.free && f0.free && (f1.found.length + f1.tried.length) === 1, `symmetry no plan: the free tool, a tap on a line folds it (${f1.found.length + f1.tried.length})`);
+  ok(!p.errs.length, `symmetry plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('symmetry'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // the fold moves in Show me (Web Animations: the half lifts over the line); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'symmetry');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('symmetry'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'symmetry', shape: 'right triangle', line: 'vertical' }, c); S.col = {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Nouf drew a line in the middle. Is it a line of symmetry? Circle Yes or No.', ans: [], gives: [], answer: 'No' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(200);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running');
+      const fl = c.v.box.querySelector('[data-fold] .sy-fl');
+      const mid = { anims: run().length, flap: !!(fl && fl.getAnimations().length), fold: !!c.v.box.querySelector('[data-fold]') };
+      await sleep(2600);
+      if (nx()) nx().click(); await sleep(250);
+      const land = { anims: run().length, res: !!c.s.all };
+      await sleep(3200);
+      const fin = { anims: run().length };
+      return { sw: !!sw, mid, land, fin };
+    }, [C]);
+    const tag = `symmetry Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.flap && a.mid.fold, `${tag}: the half lifts over the line (${JSON.stringify(a.mid)})`);
+      ok(a.land.anims > 0 && a.land.res, `${tag}: then lands, the gap and the corner show (${JSON.stringify(a.land)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.mid.fold && a.land.anims === 0 && a.land.res, `${tag}: nothing moves, each step shows at once (${JSON.stringify(a.mid)} ${JSON.stringify(a.land)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -405,7 +1603,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

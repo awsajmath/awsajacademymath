@@ -1,0 +1,311 @@
+# measure-angles: problem list for L5 (Write it pass)
+
+36 problems in 4 lessons (by grade: G4 24, G5 12). Template: lessons/player/cpa_types.js, measure-angles. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g4-draw-lines-and-angles-accurately
+- **pre-1** (quick): Read the angle on the protractor.
+  - S: Find the 0 on the right. Use that scale. Count up in 10s to the other arm. The angle is smaller than a square corner, so the number is less than 90.
+- **ido-1** (full): Draw a 100° angle. The vertex is the red dot.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 100. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the left.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 100. Make a small mark at 100.
+  - S: 100° is more than 90°: the angle is bigger than a square corner.
+  - S: So draw the 100° angle: join the dot to the mark.
+- **ido-2** (full): Draw a line 5 cm long. At the left end, draw a 70° angle. Make the new line 3 cm long.
+  - M: Use a ruler. Draw a line 5 cm long, from 0 to 5 on the ruler.
+  - M: Put the middle of the protractor on the left end. Lay the 0 line along your line.
+  - M: Count round from that 0 to 70. Make a mark. Join the end to the mark: a line 3 cm long.
+  - S: Put the 0 of the ruler at the start. Draw a line to 5 cm.
+  - S: Put the middle of the protractor on the left end of the line. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 70. Make a small mark at 70.
+  - S: 70° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the angle: join the left end to the mark. Make the new line 3 cm long.
+- **wedo-0** (full): Draw a 40° angle. The vertex is the red dot.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 40. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 40. Make a small mark at 40.
+  - S: 40° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the 40° angle: join the dot to the mark.
+- **wedo-2** (line): Draw a 120° angle. The vertex is the red dot.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 120. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the left.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 120. Make a small mark at 120.
+  - S: 120° is more than 90°: the angle is bigger than a square corner.
+  - S: So draw the 120° angle: join the dot to the mark.
+- **youdo-0** (line): ★ Draw a 60° angle. The vertex is the red dot.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 60. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 60. Make a small mark at 60.
+  - S: 60° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the 60° angle: join the dot to the mark.
+- **youdo-1** (line): ★ Draw a 90° angle. The vertex is the red dot.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 90. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 90. Make a small mark at 90.
+  - S: 90° is a right angle: a square corner.
+  - S: So draw the 90° angle: join the dot to the mark.
+- **youdo-3** (line): ★★ Use a protractor. Draw a 65° angle.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 65. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the left.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 60, then 5 more to 65. Make a small mark at 65.
+  - S: 65° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the 65° angle: join the dot to the mark.
+- **youdo-4** (line): ★★ Draw a 145° angle. The vertex is the red dot.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 145. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 140, then 5 more to 145. Make a small mark at 145.
+  - S: 145° is more than 90°: the angle is bigger than a square corner.
+  - S: So draw the 145° angle: join the dot to the mark.
+- **youdo-6** (line): ★★★ 1. Draw a line 6 cm long. 2. At the right end, draw a 50° angle. 3. Make the new line 4 cm long.
+  - M: Use a ruler. Draw a line 6 cm long, from 0 to 6 on the ruler.
+  - M: Put the middle of the protractor on the right end. Lay the 0 line along your line.
+  - M: Count round from that 0 to 50. Make a mark. Join the end to the mark: a line 4 cm long.
+  - S: Put the 0 of the ruler at the start. Draw a line to 6 cm.
+  - S: Put the middle of the protractor on the right end of the line. Lay its 0 line along the line. Find the 0 on the left.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 50. Make a small mark at 50.
+  - S: 50° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the angle: join the right end to the mark. Make the new line 4 cm long.
+- **exit-0** (pill): Use a protractor. Draw a 75° angle on the line.
+  - M: Use a ruler. Draw a straight line. Mark a red dot at one end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 75. Make a mark. Join the dot to the mark with the ruler.
+  - S: The red dot is the vertex. Put the middle of the protractor on the red dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 70, then 5 more to 75. Make a small mark at 75.
+  - S: 75° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the 75° angle: join the dot to the mark.
+- **youdo-7** (line): ★★★ Draw 3 angles of 55°. Turn each one a different way.
+  - M: Use a ruler. Draw 3 straight lines, each one pointing a different way. Mark a dot at one end of each.
+  - M: Put the middle of the protractor on a dot. Turn it so the 0 line lies along that line.
+  - M: Count round from that 0 to 55. Make a mark. Join the dot to the mark. Do the same on each line.
+  - S: Use a ruler. Draw 3 lines, each one pointing a different way. Mark a dot at one end of each: the vertex.
+  - S: Put the middle of the protractor on a dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 50, then 5 more to 55. Make a small mark at 55.
+  - S: 55° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the 3 angles: join each dot to its mark. Turn the protractor with each line.
+
+## g4-measure-angles-up-to-180
+- **ido-0** (full): Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: So write the angle.
+- **ido-1** (full): Measure the angle. Which 0 is on the arm? The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the left.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **wedo-0** (full): Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **wedo-1** (line): Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the left.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: So write the angle.
+- **wedo-3** (line): Measure the angle to the nearest 5°. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **youdo-0** (line): ★ Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: So write the angle.
+- **youdo-3** (line): ★★ Measure the angle to the nearest 5°. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the left.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **youdo-6** (line): ★★★ 1. Estimate the angle. 2. Use a protractor. Measure it. Estimate: ° Measure: °
+  - M: Fold a sheet of paper twice to make a square corner: 90°. Hold it next to the angle to estimate.
+  - M: Look at the angle. Use a ruler to make the arms longer if they are short.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: First estimate. Hold a square corner (90°) next to the angle. Is it smaller or bigger? About how much?
+  - S: Put the middle of a protractor on the vertex. Lay its 0 line along one arm. Find the 0 on that arm.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write your estimate and the angle you measured.
+- **exit-0** (pill): Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the left.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **youdo-1** (line): ★ Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the left.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: So write the angle.
+- **youdo-4** (line): ★★ Measure the angle. The angle is °.
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **exit-1** (line): Use a protractor. Measure the angle. The angle is °.
+  - M: Look at the angle. Use a ruler to make the arms longer if they are short.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: Put the middle of a protractor on the vertex. Lay its 0 line along one arm. Find the 0 on that arm.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: So write the angle.
+
+## g5-draw-shapes-accurately
+- **pre-1** (quick): Read the protractor: °
+  - S: Find the 0 on the right. Use that scale. Count up in 10s to the other arm. The angle is smaller than a square corner, so the number is less than 90.
+- **ido-1** (full): Draw this triangle accurately. The base is 8 cm.
+  - M: Use a ruler. Draw the base 8 cm long.
+  - M: Use a protractor at the left end: mark 30° and draw a long line. Do the same at the right end with 80°.
+  - M: The 2 lines cross at the top: the 3rd corner. That is the triangle.
+  - S: Use a ruler. Draw the base: from 0 to 8 cm. Mark both ends.
+  - S: Put the protractor's middle on the left end, its 0 line along the base. Count up from that 0 to 30. Mark it and draw a long line through the mark.
+  - S: Turn the protractor round. Put its middle on the right end. Count up from the 0 on the base to 80. Draw a long line.
+  - S: The 2 long lines cross: that is the top corner.
+  - S: So draw the triangle: rub out the bits of the long lines above the top corner.
+- **wedo-2** (line): Draw a triangle. The base is 6 cm. The angles at the base are 50° and 60°. The 3rd angle is °.
+  - M: Use a ruler. Draw the base 6 cm long.
+  - M: Use a protractor at the left end: mark 50° and draw a long line. Do the same at the right end with 60°.
+  - M: The 2 lines cross at the top: the 3rd corner. Put the protractor on that corner and measure it.
+  - S: Sketch it first: the base, 50° at one end, 60° at the other. Then use a ruler: draw the base from 0 to 6 cm.
+  - S: Put the protractor's middle on the left end, its 0 line along the base. Count up from that 0 to 50. Mark it and draw a long line through the mark.
+  - S: Turn the protractor round. Put its middle on the right end. Count up from the 0 on the base to 60. Draw a long line.
+  - S: The 2 long lines cross: that is the top corner.
+  - S: Put the protractor on the top corner, its 0 line along one side. Count up to the other side. Check: the 3 angles of a triangle add to 180°.
+  - S: So write the 3rd angle.
+- **youdo-3** (line): ★★ Draw a triangle. The base is 7 cm. The angles at the base are 40° and 60°. Measure the 3rd angle. The 3rd angle is °.
+  - M: Use a ruler. Draw the base 7 cm long.
+  - M: Use a protractor at the left end: mark 40° and draw a long line. Do the same at the right end with 60°.
+  - M: The 2 lines cross at the top: the 3rd corner. Put the protractor on that corner and measure it.
+  - S: Sketch it first: the base, 40° at one end, 60° at the other. Then use a ruler: draw the base from 0 to 7 cm.
+  - S: Put the protractor's middle on the left end, its 0 line along the base. Count up from that 0 to 40. Mark it and draw a long line through the mark.
+  - S: Turn the protractor round. Put its middle on the right end. Count up from the 0 on the base to 60. Draw a long line.
+  - S: The 2 long lines cross: that is the top corner.
+  - S: Put the protractor on the top corner, its 0 line along one side. Count up to the other side. Check: the 3 angles of a triangle add to 180°.
+  - S: So write the 3rd angle.
+- **exit-0** (pill): Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°. The 3rd angle is °.
+  - M: Use a ruler. Draw the base 5 cm long.
+  - M: Use a protractor at the left end: mark 45° and draw a long line. Do the same at the right end with 70°.
+  - M: The 2 lines cross at the top: the 3rd corner. Put the protractor on that corner and measure it.
+  - S: Sketch it first: the base, 45° at one end, 70° at the other. Then use a ruler: draw the base from 0 to 5 cm.
+  - S: Put the protractor's middle on the left end, its 0 line along the base. Count up from that 0 to 45. Mark it and draw a long line through the mark.
+  - S: Turn the protractor round. Put its middle on the right end. Count up from the 0 on the base to 70. Draw a long line.
+  - S: The 2 long lines cross: that is the top corner.
+  - S: Put the protractor on the top corner, its 0 line along one side. Count up to the other side. Check: the 3 angles of a triangle add to 180°.
+  - S: So write the 3rd angle.
+- **youdo-2** (line): ★ Draw a line 7 cm long. Draw an angle of 70° at one end.
+  - M: Use a ruler. Draw a line 7 cm long, from 0 to 7 on the ruler.
+  - M: Put the middle of the protractor on the left end. Lay the 0 line along your line.
+  - M: Count round from that 0 to 70. Make a mark. Join the end to the mark.
+  - S: Put the 0 of the ruler at the start. Draw a line to 7 cm. Mark a dot at the left end.
+  - S: Put the middle of the protractor on the left end of the line. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 70. Make a small mark at 70.
+  - S: 70° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the angle: join the left end to the mark.
+
+## g5-measure-and-classify-angles
+- **ido-1** (full): Measure the angle. °
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **wedo-0** (full): Measure the angle. °
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: The arm is halfway between 2 tens. Add 5 to the last ten.
+  - S: So write the angle.
+- **youdo-1** (line): ★ Measure the angle. °
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: So write the angle.
+- **youdo-3** (line): ★★ Measure the angle. °
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is bigger than a square corner, so the number is more than 90.
+  - S: So write the angle.
+- **youdo-5** (line): ★★ Use a protractor. Draw a 65° angle.
+  - M: Use a ruler. Draw a straight line. Mark a dot at the left end: the vertex.
+  - M: Put the middle of the protractor on the dot. Lay the 0 line along your line.
+  - M: Count round the scale that starts at 0 on your line, up to 65. Make a mark. Join the dot to the mark with the ruler.
+  - S: Use a ruler. Draw a straight line. Mark a dot at the left end: the vertex.
+  - S: Put the middle of the protractor on the dot. Lay its 0 line along the line. Find the 0 on the right.
+  - S: Use the scale that starts at that 0 (blue here). Count up in 10s to 60, then 5 more to 65. Make a small mark at 65.
+  - S: 65° is less than 90°: the angle is smaller than a square corner.
+  - S: So draw the 65° angle: join the dot to the mark.
+- **exit-1** (line): Measure the angle. °
+  - M: Draw the angle on paper with a ruler. Make both arms long.
+  - M: Put the middle of your protractor on the vertex. Turn it so the 0 line lies along one arm.
+  - M: Find the 0 on that arm. Count in 10s round that scale to the other arm.
+  - S: The protractor's middle is on the vertex. Its 0 line lies along one arm. Find the 0 on the right.
+  - S: The protractor has 2 scales. Use the one that starts at 0 on the arm (blue here). Count up in 10s along it to the other arm.
+  - S: The angle is smaller than a square corner, so the number is less than 90.
+  - S: So write the angle.

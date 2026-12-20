@@ -13,17 +13,17 @@
   "9cb87ff54b": "I *mark* each side / so I count it once. | It has [6] sides.",
   "296d72a28c": "Each time the line turns, / a *new side* starts. | It has [6] sides.",
   "1438a1d660": "I *mark* each side / so I miss none. | It has [12] sides.",
-  "53bff8c820": "*Every side* / needs a mark. | Tiny missed a side. / It has [6] sides. / I circle [No].",
-  "d7120267dd": "I *count*, / I do not guess. | It has [5] sides. / It is a [pentagon]. / I circle [No].",
+  "74c6b2d5aa": "*Every side* / needs a mark. | Majid missed a side. / It has [6] sides. / I circle [No].",
+  "6eaf30b701": "I *count*, / I do not guess. | It has [5] sides. / It is a [pentagon]. / I circle [No].",
   "25b5c378a6": "I *mark* each side / as I count. | A pentagon has [5] sides. / A triangle has [3] sides.",
   "56d49116c3": "Turned, a square / is *still a square*. | A [square] has [4] sides.",
-  "bcab828c46": "A triangle has / *3 sides*. | It has [4] sides, / not 3. / I circle [No].",
+  "6b270160f0": "A triangle has / *3 sides*. | It has [4] sides, / not 3. / I circle [No].",
   "7582f47619": "I *count the sides*, / then I order. | A [6], B [5], / C [8], D [3]. / Order: [D, B, A, C].",
   "970f2e401d": "I *mark* each side / as I count. | It has [5] sides. / It is a [pentagon].",
   "959d2e7f1f": "I *mark* each side / as I count. | A [hexagon] / has [6] sides.",
   "5851746c5d": "The *number of sides* / names the shape, / not the look. | [B], [C] and [F] / have 4 sides.",
   "ca05b524e6": "6 sides is a hexagon, / even a *wonky* one. | [A], [C] and [D] / have 6 sides.",
   "3238d46b1d": "*1 stick* is 1 side. / Each shape needs 3 or more. | 5 + 5 + 5 = [15]. / [3 pentagons] use 15 sticks.",
-  "93181bfcd1": "I *count*, / I do not guess. | It has [6] sides. / It is a [hexagon]. / I circle [No]."
+  "f43d13c166": "I *count*, / I do not guess. | It has [6] sides. / It is a [hexagon]. / I circle [No]."
  }
 }

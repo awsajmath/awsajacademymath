@@ -1,6 +1,6 @@
 """PK4 · Find 2-D shapes within 3-D shapes (WRM Reception Summer Block 3 Step 8).
 The same title as Spring Block 1 Step 2 (PK B12 S2, week 24), so this lesson has its own id and slug so both can live
-on the site. Sources: the teaching slides (Alex has chosen a shape in the feely bag; use her clues: my shape has
+on the site. Sources: the teaching slides (Ahmed has chosen a shape in the feely bag; use her clues: my shape has
 square faces: a cube; the faces are all rectangles: a cuboid; it has 2 circle faces and a curved surface: a cylinder;
 Your turn: a feely bag of 3-D shapes, say what you can feel with 2-D shape words), the step page (print and trace the
 faces) and its Guide D teaching guide. All pictures are redrawn."""
@@ -42,7 +42,7 @@ L = dict(
         stem="I know it is a ___ because it has ___ faces.",
     ),
     ido=[
-        dict(prompt="Alex has a shape in the feely bag. Use the clue. What is it?", svg=side(clue(["My shape has", "square faces."]), solid("cube", 150), gap=50),
+        dict(prompt="Ahmed has a shape in the feely bag. Use the clue. What is it?", svg=side(clue(["My shape has", "square faces."]), solid("cube", 150), gap=50),
              a="a cube. “I know it is a cube because it has square faces.”",
              notes="Put a cube in the feely bag. Read the clue. SAY: 'Square faces. Which 3-D shape has square faces?' Take the cube out. "
                    "Run a finger over one face: 'This face is flat. It is a square.' All say: 'I know it is a cube because it has square faces.'"),

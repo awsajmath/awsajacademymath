@@ -11,7 +11,7 @@ from defs._g4_fractions import col
 from defs._w07_g4 import lmul, area
 
 M = lambda *a, **k: lmul(*a, xrow=True, **k)   # dashed strip under each partial product for exchanged digits
-TINY = lambda name, t: says_t(name, t, w=360, fs=24)
+SAYS = lambda name, t: says_t(name, t, w=360, fs=24)
 
 L = dict(
     id="G4_Multiply_2digit_by_2digit", warm_h=30, check_h=46,
@@ -50,9 +50,9 @@ L = dict(
              notes="SAY: 'Area model first: 600, 40, 30 and 2.' Then the column method: 32 × 1 = 32. SAY: 'Now the 2 tens. I write a placeholder 0 first.' 32 × 2 = 64 next to the 0: 640. Add: 672. Point: the two rows of the column method are the two rows of the area model."),
         dict(prompt="43 × 26", svg=M("43", "26"), a="43 × 6 = 258, 43 × 20 = 860, 258 + 860 = 1,118",
              notes="THINK ALOUD: '3 × 6 = 18. Write 8, exchange the 1 ten.' 4 × 6 = 24, + 1 = 25: 258. 'Placeholder 0 for the tens row.' 3 × 2 = 6, 4 × 2 = 8: 860. Add: 1,118. ASK: 'Estimate: 40 × 30 = 1,200. Is 1,118 sensible?'"),
-        dict(prompt="Sam says 28 × 41 = 140. Is Sam right?", svg=row(M("28", "41", "28", "112", "140", write=False), TINY("Sam", "28 × 41 = 140"), gap=30),
-             work=yes_no() + f'<p class="frame">28 × 41 = {BOX}</p>', a="No. Estimate 30 × 40 = 1,200. Sam forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
-             notes="ASK: 'Estimate first: 30 × 40 = 1,200. Can the answer be 140?' Point to the second row: 112. SAY: 'Sam multiplied by 4, not 40. The 4 is 4 tens.' Redo: 1,120. Total 1,148."),
+        dict(prompt="Saad says 28 × 41 = 140. Is Saad right?", svg=row(M("28", "41", "28", "112", "140", write=False), SAYS("Saad", "28 × 41 = 140"), gap=30),
+             work=yes_no() + f'<p class="frame">28 × 41 = {BOX}</p>', a="No. Estimate 30 × 40 = 1,200. Saad forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
+             notes="ASK: 'Estimate first: 30 × 40 = 1,200. Can the answer be 140?' Point to the second row: 112. SAY: 'Saad multiplied by 4, not 40. The 4 is 4 tens.' Redo: 1,120. Total 1,148."),
     ],
     wedo=[
         dict(prompt="21 × 14", svg=M("21", "14"), a="21 × 4 = 84, 21 × 10 = 210, 84 + 210 = 294",
@@ -73,9 +73,9 @@ L = dict(
         dict(stars=1, prompt="24 × 12", svg=M("24", "12"), a="48 + 240 = 288"),
         dict(stars=2, prompt="45 × 32", svg=M("45", "32"), a="90 + 1,350 = 1,440"),
         dict(stars=2, prompt="67 × 24", svg=M("67", "24"), a="268 + 1,340 = 1,608"),
-        dict(stars=2, prompt="Tiny says 36 × 24 = 844. Find the mistake.", svg=row(M("36", "24", "124", "720", "844", write=False), TINY("Tiny", "36 × 24 = 844"), gap=30),
+        dict(stars=2, prompt="Majid says 36 × 24 = 844. Find the mistake.", svg=row(M("36", "24", "124", "720", "844", write=False), SAYS("Majid", "36 × 24 = 844"), gap=30),
              work=f'<p class="frame">The mistake is {BOX}</p><p class="frame">36 × 24 = {BOX}</p>',
-             a="Tiny forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864"),
+             a="Majid forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864"),
         dict(stars=3, prompt="A school trip uses 28 buses. Each bus holds 52 students. How many students can go?", svg=M("52", "28"),
              work=f'<p class="frame">{BOX} students</p>', a="52 × 28 = 416 + 1,040 = 1,456 students"),
         dict(stars=3, prompt="A hall floor has 38 rows of tiles. There are 64 tiles in each row. How many tiles?", svg=M("64", "38"),
@@ -84,8 +84,8 @@ L = dict(
     exit=[
         dict(wide=True, work="", prompt="Work out 23 × 14. Use the column method.", svg=M("23", "14"), a="23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"),
         dict(wide=True, work=f'<p class="frame">Estimate: 50 × 60 = {BOX}</p><p class="frame">The mistake is {BOX}</p><p class="frame">47 × 63 = {BOX}</p>',
-             prompt="Kim says 47 × 63 = 423. Estimate to show Kim is wrong. Then find the mistake.",
-             svg=M("47", "63"), a="Estimate 50 × 60 = 3,000, so 423 is far too small. Kim multiplied by 6, not 6 tens (no placeholder 0). 47 × 63 = 141 + 2,820 = 2,961"),
+             prompt="Khadija says 47 × 63 = 423. Estimate to show Khadija is wrong. Then find the mistake.",
+             svg=M("47", "63"), a="Estimate 50 × 60 = 3,000, so 423 is far too small. Khadija multiplied by 6, not 6 tens (no placeholder 0). 47 × 63 = 141 + 2,820 = 2,961"),
     ],
 )
 
@@ -103,7 +103,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partial product</b> = the answer for one part</li><li><b>placeholder</b> = the 0 in the ones column for the tens row</li><li><b>exchange</b> = 10 ones make 1 ten</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the value of the 3 in 31?”</li><li>“Which row of the area model is this?”</li><li>“Estimate first. Is the answer sensible?”</li></ul>
 <h4>Routine</h4><p>Estimate, ones row, placeholder 0, tens row, add, check against the estimate.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>32 × 21: area model, then the column method (no exchange).</li><li>Sam's 28 × 41: the missing placeholder.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>32 × 21: area model, then the column method (no exchange).</li><li>Saad's 28 × 41: the missing placeholder.</li></ol>
 <h4>Watch for</h4><ul><li><b>No placeholder:</b> “The 4 is 4 tens. 28 × 40, not 28 × 4.”</li><li><b>Exchanged digit forgotten:</b> “Write the small 1, then add it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A does the ones row, partner B the tens row. Both add and say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Lines up digits wrongly:</b> “One digit in each square.”</li><li><b>Missing digits:</b> “Work out each partial product first.”</li></ul>
@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Draw the area model and match each box to a row.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and multiplication charts on the tables (read the chart down the columns).</p>
 <h4>Skip if overloaded</h4><p>Protect: the column method with the placeholder. Leave the ★★★ word problem and 356 × 47 until two column problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>23 × 14 = 322 (rows 92 and 230). Shows: two partial products with the placeholder.</li><li>Explain why Kim's 47 × 63 = 423 is wrong: estimate 50 × 60 = 3,000. Kim multiplied by 6, not 60. Correct: 2,961. Shows: estimates and explains the placeholder.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>23 × 14 = 322 (rows 92 and 230). Shows: two partial products with the placeholder.</li><li>Explain why Khadija's 47 × 63 = 423 is wrong: estimate 50 × 60 = 3,000. Khadija multiplied by 6, not 60. Correct: 2,961. Shows: estimates and explains the placeholder.</li></ul>
 <h4>Show call</h4><p>True or false: 43 × 76 = 76 × 43. “Which way is easier to work out? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I multiply ___ by ___ ones. Then I multiply ___ by ___ tens.” “I add ___ and ___.”</p><h4>Support</h4><p>Squared paper grids (write exchanged digits small in the dashed strip under each row), area model, multiplication chart.</p>""",
@@ -146,10 +146,10 @@ for p, g in zip(L["ido"], [
         steps="1. Estimate 40 × 30 = 1,200. 2. 43 × 6 = 258. 3. 43 × 20 = 860. 4. Add: 1,118.",
         watch="Writing 248 (forgot the exchange). Response: “4 × 6 = 24, plus the 1 ten I exchanged.”"),
     _gd(point="Spot the missing placeholder.", say="“Estimate first. Can it be 140?”",
-        student="“Sam is wrong. Sam multiplied by 4, not 4 tens.”",
+        student="“Saad is wrong. Saad multiplied by 4, not 4 tens.”",
         ell="Frame: “The mistake is ___.”", tier2="Estimate with rounded numbers: 30 × 40.",
         steps="1. Estimate 1,200. 2. Find the wrong row: 112. 3. 28 × 40 = 1,120. 4. 28 + 1,120 = 1,148.",
-        watch="Agreeing with Sam. Response: “Is 140 close to 1,200?”"),
+        watch="Agreeing with Saad. Response: “Is 140 close to 1,200?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Ones row, then tens row.", say="“Partner A: ones. Partner B: tens.”", student="“21 times 14 is 294.”",
@@ -186,7 +186,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Estimate 70 × 20 = 1,400. 2. 67 × 4 = 268. 3. 67 × 20 = 1,340. 4. Add: 1,608.",
         tell="“Check your answer against the estimate.”", ell="Frame: “67 times 4 is ___.”",
         tier2="Multiplication chart for 7 × 4 and 6 × 4.", watch="Forgetting the exchanged 2. Response: “6 × 4 = 24, plus 2.”"),
-    _gd(point="★★ Find the missing exchange.", student="“Tiny forgot to exchange. 36 × 4 is 144.”",
+    _gd(point="★★ Find the missing exchange.", student="“Majid forgot to exchange. 36 × 4 is 144.”",
         steps="1. Check each row. 2. 36 × 4 = 144, not 124. 3. 144 + 720 = 864.",
         tell="“Check each partial product.”", ell="Frame: “The mistake is ___.”",
         tier2="Area model: 30 × 4 = 120 and 6 × 4 = 24.", watch="Saying the tens row is wrong. Response: “Check 36 × 2 tens: 720 is right.”"),
@@ -205,7 +205,7 @@ for p, g in zip(L["exit"], [
     _gd(point="Two partial products with the placeholder.", ell="Read the prompt aloud. Frame: “First I multiply 23 by 4.”",
         tier2="Allow an area model.", watch="Writing 115 (no placeholder). Response: “The 1 is 1 ten: placeholder 0, so 230.”",
         reveals="Column method: 92 + 230 = 322."),
-    _gd(point="Estimate and name the error.", ell="Frame: “Kim is wrong because ___.”",
+    _gd(point="Estimate and name the error.", ell="Frame: “Khadija is wrong because ___.”",
         tier2="Allow a multiplication chart.", watch="Agreeing with 423. Response: “Estimate: 50 × 60. Is 423 close?”",
         reveals="Uses an estimate and the placeholder: 2,961."),
 ]): p["guide"] = g
@@ -237,25 +237,25 @@ L["youdo"][7]["guide"] = _gd(point="★★★ The same method with a 3-digit num
     tier2="Line the digits up on the squares, one digit in each square.",
     watch="No placeholder 0 (answer 3,916). Response: “4 means 4 tens: write the 0 first.”", reveals="Extends the column method (Grade 5 assessment item).")
 # Exit 2: explain why (test format)
-L["exit"][1] = dict(wide=True, prompt="Kim says 47 × 63 = 423. Estimate. Explain why Kim is wrong.",
-                    work=FR(f'50 × 60 = {BOX}') + lines(2), a="50 × 60 = 3,000, so 423 is far too small. Kim did not write the placeholder 0 for the 6 tens. 47 × 63 = 2,961")
+L["exit"][1] = dict(wide=True, prompt="Khadija says 47 × 63 = 423. Estimate. Explain why Khadija is wrong.",
+                    work=FR(f'50 × 60 = {BOX}') + lines(2), a="50 × 60 = 3,000, so 423 is far too small. Khadija did not write the placeholder 0 for the 6 tens. 47 × 63 = 2,961")
 L["exit"][1]["guide"] = _gd(point="Estimate to check: 50 × 60 = 3,000, so 423 cannot be right.",
-    reveals="Uses an estimate to explain an error (Kim multiplied by 6, not 6 tens).",
-    ell="Read the question aloud once. Frame: “Kim is wrong because ___.”",
+    reveals="Uses an estimate to explain an error (Khadija multiplied by 6, not 6 tens).",
+    ell="Read the question aloud once. Frame: “Khadija is wrong because ___.”",
     tier2="Accept the estimate and one sentence. No other help: this is the check.",
-    watch="Agreeing with Kim. Note it: re-teach estimating before multiplying.")
+    watch="Agreeing with Khadija. Note it: re-teach estimating before multiplying.")
 intros(L,
     learn="In this part we learn 3 words: partial product, placeholder and exchange.",
     prereq=["In this problem we multiply by a multiple of 10.", "In this problem we multiply by a 1-digit number.",
             "In this problem we add two partial products."],
-    ido=["In this problem we multiply 32 by 21.", "In this problem we multiply 43 by 26.", "In this problem we check what Sam says."],
+    ido=["In this problem we multiply 32 by 21.", "In this problem we multiply 43 by 26.", "In this problem we check what Saad says."],
     wedo=["In this problem we multiply 21 by 14.", "In this problem we multiply 35 by 23.",
           "In this problem we find the missing digits.", "In this problem we estimate, then multiply."],
     youdo=["In this problem we use facts we know.", "In this problem we use the area model.",
            "In this problem we multiply 24 by 12.", "In this problem we multiply 45 by 32.",
-           "In this problem we multiply 67 by 24.", "In this problem we find Tiny's mistake.",
+           "In this problem we multiply 67 by 24.", "In this problem we find Majid's mistake.",
            "In this problem we find how many students can go.", "In this problem we multiply a 3-digit number by 47."],
-    exit=["In this problem we multiply 23 by 14.", "In this problem we explain why Kim is wrong."])
+    exit=["In this problem we multiply 23 by 14.", "In this problem we explain why Khadija is wrong."])
 fit_boxes(L)
 L["youdo"][0]["work"] = "".join(FR(f'{t} = {BOX}') for t in ("8 × 7", "8 × 70", "23 × 3", "23 × 30"))
 L["youdo"][0]["calc"] = False         # facts to use, not 4 grid calculations
@@ -313,8 +313,8 @@ _add_support(L, {
              [{"k": "column", "op": "+", "a": "560", "b": "84"}]),
     ],
     "ido": [_mul(32, 21),
-            _sup(["Round: 28 is about 30, 41 is about 40. Make 30 × 40 = 1,200 with base 10 flats (12 hundreds).", "Sam's 140 is far smaller.", "28 × 1 = 28. 28 × 40 = 1,120. 28 + 1,120 = 1,148."],
-                 ["Column method: the second row must be 28 × 40 = 1,120, with the placeholder 0."], "“The 4 is 4 tens. Sam multiplied by 4, not 40.”", [CX(28, 41), {"k": "grid", "cols": 14, "rows": 8}])],
+            _sup(["Round: 28 is about 30, 41 is about 40. Make 30 × 40 = 1,200 with base 10 flats (12 hundreds).", "Saad's 140 is far smaller.", "28 × 1 = 28. 28 × 40 = 1,120. 28 + 1,120 = 1,148."],
+                 ["Column method: the second row must be 28 × 40 = 1,120, with the placeholder 0."], "“The 4 is 4 tens. Saad multiplied by 4, not 40.”", [CX(28, 41), {"k": "grid", "cols": 14, "rows": 8}])],
     "wedo": [_mul(35, 23), _mul(52, 16)],
     "youdo": [
         _sup(["Make 8 groups of 7 cubes: 56.", "Make 8 groups of 7 tens rods: 56 tens = 560.", "Same for 23 × 3 = 69 and 23 × 3 tens = 690."],
@@ -322,15 +322,15 @@ _add_support(L, {
              [{"k": "multchart", "hit": [8, 7]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "560"}]),
         _mul(31, 12), _mul(24, 12), _mul(45, 32), _mul(67, 24),
         _sup(["Build 36 × 4 with base 10: 12 tens and 24 ones.", "Swap 20 ones for 2 tens: 14 tens, 4 ones = 144, not 124.", "144 + 720 = 864."],
-             ["Area model: 30 × 4 = 120 and 6 × 4 = 24: 144.", "Ring the 124 in Tiny's working: the exchanged 2 is missing."], "“Check each partial product.”", [CX(36, 24), AR(4, 36)]),
+             ["Area model: 30 × 4 = 120 and 6 × 4 = 24: 144.", "Ring the 124 in Majid's working: the exchanged 2 is missing."], "“Check each partial product.”", [CX(36, 24), AR(4, 36)]),
         _mul(52, 28),
         _sup(["Estimate: 400 × 50 = 20,000.", "Ones row: 356 × 7 = 2,492.", "Tens row: placeholder 0, 356 × 4 tens = 14,240. Add: 16,732."],
              ["Area model: 300, 50 and 6 across; 40 and 7 down. 6 parts, then add."], "“Same method, one more digit: ones row, placeholder 0, tens row, add.”",
              [CX(356, 47), {"k": "grid", "cols": 16, "rows": 8}]),
     ],
     "exit": [_mul(23, 14),
-             _sup(["Estimate with base 10 flats: 50 × 60 = 3,000 (30 flats).", "Kim's 423 is about 4 flats: far too small."],
-                  ["Column: 47 × 3 = 141. Placeholder 0, 47 × 6 tens = 2,820. 141 + 2,820 = 2,961."], "“The 6 is 6 tens. Kim did not write the placeholder 0.”", [CX(47, 63)])],
+             _sup(["Estimate with base 10 flats: 50 × 60 = 3,000 (30 flats).", "Khadija's 423 is about 4 flats: far too small."],
+                  ["Column: 47 × 3 = 141. Placeholder 0, 47 × 6 tens = 2,820. 141 + 2,820 = 2,961."], "“The 6 is 6 tens. Khadija did not write the placeholder 0.”", [CX(47, 63)])],
 })
 
 L["warm4_guides"] = [

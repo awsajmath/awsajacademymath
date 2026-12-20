@@ -1,0 +1,346 @@
+{
+ "warm-2": {
+  "goal": "We find: how long from 3:45 to 4:20.",
+  "steps": [
+   "Jump to 4:00: 15 minutes.",
+   "Jump to 4:20: 20 minutes.",
+   "Add the jumps: 15 + 20 = 35 minutes.",
+   "So from 3:45 to 4:20 is 35 minutes."
+  ],
+  "why": "The jumps 15 minutes + 20 minutes make 35 minutes.",
+  "say": [
+   "Start at 3:45.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 3:45 to 4:20 is 35 minutes."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 7 cm.",
+   "4 sides of 7 cm: 4 × 7.",
+   "Count in 7s, 4 jumps: 7, 14, 21.",
+   "So 4 × 7 = 28. The perimeter is 28 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 7 is 4 × 7.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 7s, 4 jumps.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "pre-1": {
+  "goal": "We find: how many tenths make 1 one.",
+  "steps": [
+   "The strip is 1 whole.",
+   "It is cut into equal parts. Each part is 1 tenth.",
+   "Count the parts.",
+   "So 1 one = 10 tenths."
+  ],
+  "why": "10 equal parts make 1 whole, so 10 tenths make 1 one.",
+  "say": [
+   "The strip is 1 whole.",
+   "Count the tenths.",
+   "1 one is 10 tenths."
+  ],
+  "answer": "1 one = 10 tenths."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 24 ÷ 2 = ?",
+  "steps": [
+   "Count in 2s to 24: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.",
+   "Count the jumps: 12.",
+   "So 24 ÷ 2 = 12."
+  ],
+  "why": "12 × 2 = 24.",
+  "say": [
+   "How many 2s in 24?",
+   "24 ÷ 2 = 12."
+  ],
+  "answer": "24 ÷ 2 = 12."
+ },
+ "exit-1": {
+  "goal": "We find: 82.4 ÷ 4. We know 8.24 ÷ 4 = 2.06.",
+  "steps": [
+   "82.4 is 10 times 8.24.",
+   "Every digit moves 1 place to the left.",
+   "The answer is 10 times 2.06: 20.6.",
+   "So 82.4 ÷ 4 = 20.6."
+  ],
+  "why": "10 times bigger number, 10 times bigger answer. Check: 20.6 × 4 = 82.4.",
+  "say": [
+   "8.24 ÷ 4 = 2.06.",
+   "82.4 ÷ 4 = 20.6."
+  ],
+  "answer": "82.4 ÷ 4 = 20.6, because 82.4 is 10 times 8.24.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2.4 ÷ 2 and 0.24 ÷ 2. We know 24 ÷ 2 = 12.",
+  "steps": [
+   "24 ÷ 2 = 12.",
+   "2.4 is 10 times smaller than 24. The answer is 10 times smaller: 1.2.",
+   "0.24 is 100 times smaller. The answer is 0.12.",
+   "So 2.4 ÷ 2 = 1.2 and 0.24 ÷ 2 = 0.12."
+  ],
+  "why": "1.2 × 2 = 2.4 and 0.12 × 2 = 0.24.",
+  "say": [
+   "2.4 ÷ 2 = 1.2.",
+   "0.24 ÷ 2 = 0.12."
+  ],
+  "answer": "2.4 ÷ 2 = 1.2 and 0.24 ÷ 2 = 0.12."
+ },
+ "ido-2": {
+  "goal": "We find: 5.28 ÷ 4. We exchange what is left over.",
+  "steps": [
+   "Ones: 5 ÷ 4 = 1 r 1.",
+   "Exchange the 1 one left for 10 tenths: 10 + 2 = 12 tenths.",
+   "Tenths: 12 ÷ 4 = 3.",
+   "Hundredths: 8 ÷ 4 = 2.",
+   "So 5.28 ÷ 4 = 1.32."
+  ],
+  "why": "Check: 1.32 × 4 = 5.28.",
+  "say": [
+   "1 one is left.",
+   "Exchange for 10 tenths.",
+   "5.28 ÷ 4 = 1.32."
+  ],
+  "answer": "5.28 ÷ 4 = 1.32."
+ },
+ "wedo-0": {
+  "goal": "We find: 4.08 ÷ 4.",
+  "steps": [
+   "Ones: 4 ÷ 4 = 1.",
+   "Tenths: 0 ÷ 4 = 0. Write 0 to hold the tenths place.",
+   "Hundredths: 8 ÷ 4 = 2.",
+   "So 4.08 ÷ 4 = 1.02."
+  ],
+  "why": "Check: 1.02 × 4 = 4.08.",
+  "say": [
+   "0 holds the tenths place.",
+   "4.08 ÷ 4 = 1.02."
+  ],
+  "answer": "4.08 ÷ 4 = 1.02."
+ },
+ "wedo-3": {
+  "goal": "We find: 3.6 ÷ 6 and 0.36 ÷ 6. We know 36 ÷ 6 = 6.",
+  "steps": [
+   "36 ÷ 6 = 6.",
+   "3.6 is 10 times smaller. The answer is 10 times smaller: 0.6.",
+   "0.36 is 100 times smaller. The answer is 0.06.",
+   "So 3.6 ÷ 6 = 0.6 and 0.36 ÷ 6 = 0.06."
+  ],
+  "why": "0.6 × 6 = 3.6 and 0.06 × 6 = 0.36.",
+  "say": [
+   "3.6 ÷ 6 = 0.6.",
+   "0.36 ÷ 6 = 0.06."
+  ],
+  "answer": "3.6 ÷ 6 = 0.6 and 0.36 ÷ 6 = 0.06."
+ },
+ "youdo-0": {
+  "goal": "We find: 3.9 ÷ 3. We share the counters into 3 equal groups.",
+  "steps": [
+   "Share the ones: 3 ones into 3 groups is 1 each.",
+   "Share the tenths: 9 tenths into 3 groups is 3 each.",
+   "Read one group: 1 one and 3 tenths.",
+   "So 3.9 ÷ 3 = 1.3."
+  ],
+  "why": "Check: 1.3 × 3 = 3.9.",
+  "say": [
+   "3 ÷ 3 = 1.",
+   "9 tenths ÷ 3 = 3 tenths.",
+   "3.9 ÷ 3 = 1.3."
+  ],
+  "answer": "3.9 ÷ 3 = 1.3."
+ },
+ "youdo-2": {
+  "goal": "We find: 8.4 ÷ 4. We share the counters into 4 equal groups.",
+  "steps": [
+   "Share the ones: 8 ones into 4 groups is 2 each.",
+   "Share the tenths: 4 tenths into 4 groups is 1 each.",
+   "Read one group: 2 ones and 1 tenth.",
+   "So 8.4 ÷ 4 = 2.1."
+  ],
+  "why": "Check: 2.1 × 4 = 8.4.",
+  "say": [
+   "8 ÷ 4 = 2.",
+   "4 tenths ÷ 4 = 1 tenth.",
+   "8.4 ÷ 4 = 2.1."
+  ],
+  "answer": "8.4 ÷ 4 = 2.1."
+ },
+ "youdo-5": {
+  "goal": "We find: 18.48 ÷ 6. We circle the answer.",
+  "steps": [
+   "Estimate: 18 ÷ 6 = 3, so the answer is about 3.",
+   "Ones: 18 ÷ 6 = 3.",
+   "Tenths: no 6s in 4 tenths. Write 0. Exchange 4 tenths for 40 hundredths.",
+   "Hundredths: 48 ÷ 6 = 8.",
+   "So 18.48 ÷ 6 = 3.08. Circle b)."
+  ],
+  "why": "Check: 3.08 × 6 = 18.48.",
+  "say": [
+   "48 ÷ 6 = 8.",
+   "18.48 ÷ 6 = 3.08.",
+   "I circle b."
+  ],
+  "answer": "b) 3.08."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Joud right that 4.12 ÷ 2 = 2.6?",
+  "steps": [
+   "Ones: 4 ÷ 2 = 2.",
+   "Tenths: 1 ÷ 2 = 0 r 1. Write 0. Exchange 1 tenth for 10 hundredths.",
+   "Hundredths: 12 ÷ 2 = 6.",
+   "That makes 2.06, not 2.6.",
+   "So circle No. 4.12 ÷ 2 = 2.06."
+  ],
+  "why": "A 0 holds the tenths place. Check: 2.06 × 2 = 4.12.",
+  "say": [
+   "4.12 ÷ 2 = 2.06.",
+   "Not 2.6.",
+   "Joud is not correct."
+  ],
+  "answer": "No. 4.12 ÷ 2 = 2.06."
+ },
+ "exit-0": {
+  "goal": "We find: 7.32 ÷ 3 with short division.",
+  "steps": [
+   "Write 3 outside and 7.32 inside.",
+   "Ones: 7 ÷ 3 = 2 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 3 = 13. 13 ÷ 3 = 4 r 1.",
+   "Exchange 1 tenth: 10 + 2 = 12 hundredths. 12 ÷ 3 = 4.",
+   "Put the point on top, over the point inside.",
+   "So 7.32 ÷ 3 is 2.44."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Share each place.",
+   "Exchange what is left.",
+   "7.32 ÷ 3 is 2.44."
+  ],
+  "answer": "7.32 ÷ 3 is 2.44.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long each piece is.",
+  "steps": [
+   "Draw a bar: 3.96 m in 3 equal parts.",
+   "Write 3 outside and 3.96 inside.",
+   "Ones: 3 ÷ 3 = 1. Tenths: 9 ÷ 3 = 3.",
+   "Hundredths: 6 ÷ 3 = 2.",
+   "Put the point on top, over the point inside.",
+   "So each piece is 1.32 m long."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Share each place into 3.",
+   "1 one, 3 tenths, 2 hundredths.",
+   "Each piece is 1.32 m."
+  ],
+  "answer": "3.96 m ÷ 3 = 1.32 m. Each piece is 1.32 m long."
+ },
+ "wedo-1": {
+  "goal": "We find: 6.45 ÷ 3 with short division.",
+  "steps": [
+   "Write 3 outside and 6.45 inside.",
+   "Ones: 6 ÷ 3 = 2.",
+   "Tenths: 4 ÷ 3 = 1 r 1. Exchange 1 tenth for 10 hundredths.",
+   "Hundredths: 10 + 5 = 15. 15 ÷ 3 = 5.",
+   "Put the point on top, over the point inside.",
+   "So 6.45 ÷ 3 is 2.15."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Share each place.",
+   "Exchange what is left.",
+   "6.45 ÷ 3 is 2.15."
+  ],
+  "answer": "6.45 ÷ 3 is 2.15."
+ },
+ "wedo-2": {
+  "goal": "We find: 4.2 ÷ 4 with short division.",
+  "steps": [
+   "Write 4.2 as 4.20. It is the same number.",
+   "Write 4 outside and 4.20 inside.",
+   "Ones: 4 ÷ 4 = 1.",
+   "Tenths: 2 ÷ 4 = 0 r 2. Exchange 2 tenths for 20 hundredths.",
+   "Hundredths: 20 ÷ 4 = 5. Put the point on top.",
+   "So 4.2 ÷ 4 is 1.05."
+  ],
+  "why": "4.2 is the same as 4.20, so the 2 tenths left can be shared as 20 hundredths.",
+  "say": [
+   "2 tenths are left.",
+   "Exchange for 20 hundredths.",
+   "4.2 ÷ 4 is 1.05."
+  ],
+  "answer": "4.2 ÷ 4 is 1.05."
+ },
+ "youdo-3": {
+  "goal": "We find: 13.2 ÷ 6 with short division.",
+  "steps": [
+   "Write 6 outside and 13.2 inside.",
+   "1 ten cannot be shared into 6 groups. Look at 13 ones.",
+   "Ones: 13 ÷ 6 = 2 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 2 = 12. 12 ÷ 6 = 2.",
+   "Put the point on top, over the point inside.",
+   "So 13.2 ÷ 6 is 2.2."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Look at 13 ones.",
+   "Exchange 1 one for 10 tenths.",
+   "13.2 ÷ 6 is 2.2."
+  ],
+  "answer": "13.2 ÷ 6 is 2.2."
+ },
+ "youdo-4": {
+  "goal": "We find: 25.6 ÷ 8 with short division.",
+  "steps": [
+   "Write 8 outside and 25.6 inside.",
+   "2 tens cannot be shared into 8 groups. Look at 25 ones.",
+   "Ones: 25 ÷ 8 = 3 r 1. Exchange 1 one for 10 tenths.",
+   "Tenths: 10 + 6 = 16. 16 ÷ 8 = 2.",
+   "Put the point on top, over the point inside.",
+   "So 25.6 ÷ 8 is 3.2."
+  ],
+  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "say": [
+   "Look at 25 ones.",
+   "Exchange 1 one for 10 tenths.",
+   "25.6 ÷ 8 is 3.2."
+  ],
+  "answer": "25.6 ÷ 8 is 3.2."
+ },
+ "warm-1": {
+  "goal": "We find: 2/5 + 1/5.",
+  "steps": [
+   "Shade 2 fifths and then 1 fifth more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 2 + 1 = 3: 2/5 + 1/5 = 3/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "3/5"
+ }
+}

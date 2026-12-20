@@ -52,8 +52,8 @@ L = dict(
              a="0.05 (0.65 = 0.6 + 0.05)"),
     ],
     wedo=[
-        dict(prompt="Tiny talks about the 3 in 20.31. Is Tiny right?",
-             svg=col(dpv(["2", "0", "3", "1"], cols="TOth", short=True, cw=120, fs=50), bubble("Tiny", "The 3 is worth 3 tens."), gap=10),
+        dict(prompt="Eman talks about the 3 in 20.31. Is Eman right?",
+             svg=col(dpv(["2", "0", "3", "1"], cols="TOth", short=True, cw=120, fs=50), bubble("Eman", "The 3 is worth 3 tens."), gap=10),
              work=choices(["Yes", "No"]), a="No. The 3 is in the tenths column: 3 tenths (0.3)."),
         dict(prompt="Write the number. Use a zero.", svg=col(dpv([3, 0, 4]), NUM(), gap=12), a="3.04"),
         dict(prompt="Complete the part-whole model.", svg=col(pw(None, ["0.2", "0.09"]), eqs("{B} = 0.2 + 0.09", fs=40), gap=12), a="0.29"),
@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, prompt="Complete the part-whole model.", svg=col(pw("0.81", [None, "0.01"]), eqs("0.81 = {B} + 0.01", fs=40), gap=12), a="0.8"),
         dict(stars=3, prompt="Complete the part-whole model.", svg=col(pw("8.75", [None, "0.7", None], r=50, gap=34), eqs("8.75 = {B} + 0.7 + {B}", fs=34), gap=12),
              a="8 and 0.05"),
-        dict(stars=3, prompt="Tiny says the number is 3.4. Is Tiny right?", svg=col(dpv([3, 0, 4]), bubble("Tiny", "The number is 3.4."), gap=10),
+        dict(stars=3, prompt="Laith says the number is 3.4. Is Laith right?", svg=col(dpv([3, 0, 4]), bubble("Laith", "The number is 3.4."), gap=10),
              work=choices(["Yes", "No"]) + f'<div class="vis">{eqs("The number is {B}", fs=34)}</div>', a="No. 0 tenths, 4 hundredths: 3.04."),
     ],
     exit=[
@@ -96,7 +96,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Read a chart: 2.35.</li><li>A 0 at the end: 4.20 = 4.2.</li><li>Part-whole: 0.65 = 0.6 + 0.05.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reading tenths as hundredths:</b> “Point to the column. Say its name.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A builds with counters, B says the stem; then swap.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's “3 tens”:</b> “It is after the point. It is tenths.”</li><li><b>Dropping the 0 (3.04 → 3.4):</b> “Which column is empty? Put a 0 there.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Eman's “3 tens”:</b> “It is after the point. It is tenths.”</li><li><b>Dropping the 0 (3.04 → 3.4):</b> “Which column is empty? Put a 0 there.”</li></ul>
 <h4>If stuck</h4><p>One-place numbers first (0.6, 0.06), then back to two places.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a chart, the placeholder zero, one part-whole model. Leave the ★★★ problems for later.</p>""",
@@ -145,11 +145,11 @@ finish(L, {
              watch="Writing 0.5. Response: “The 5 is in the hundredths. Write 0.05.”", tools=[PW(0.65, [0.6, 0.05]), PV("0.65")]),
     ],
     "wedo": [
-        dict(intro="We check what Tiny says.", point="The 3 comes after the point, in the tenths column: 3 tenths, not 3 tens.",
+        dict(intro="We check what Eman says.", point="The 3 comes after the point, in the tenths column: 3 tenths, not 3 tens.",
              steps=["Find the 3 on the chart.", "Read the column name: Tenths.", "The 3 is worth 0.3. Circle No."],
-             say="“Tens or tenths? Look at the column name.”", student="“Tiny is not right. The 3 is worth 3 tenths.”",
+             say="“Tens or tenths? Look at the column name.”", student="“Eman is not right. The 3 is worth 3 tenths.”",
              ell="Say both words slowly: “tens, tenths”. Students repeat and point.", tier2="Forced choice: “tens or tenths?”",
-             watch="Agreeing with Tiny. Response: “Tens are before the point. This 3 is after it.”", tools=[{"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": "20.31"}]),
+             watch="Agreeing with Eman. Response: “Tens are before the point. This 3 is after it.”", tools=[{"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": "20.31"}]),
         dict(intro="We write a number with a zero.", point="No tenths: a 0 holds the tenths column. 3.04, not 3.4.",
              steps=["Count: 3 ones, 0 tenths, 4 hundredths.", "Write a 0 for the empty column.", "Write 3.04."],
              ell="Frame: “There are ___ tenths, so I write ___.”", tier2="Put a 0 card in the empty column.",
@@ -185,9 +185,9 @@ finish(L, {
         dict(intro="Find the two missing parts.", point="8.75 = 8 + 0.7 + 0.05.", steps=["1. The middle part is the tenths: 0.7.", "2. The ones part: 8.", "3. The hundredths part: 0.05."],
              tell="“One part for each column.”", ell="Frame: “8.75 = ___ + 0.7 + ___.”", tier2="Write 8.75 in a chart first.",
              watch="Writing 0.5 for the hundredths. Response: “The 5 is in the hundredths: 0.05.”", tools=[PW(8.75, [8, 0.7, 0.05])], reveals="Partitions into 3 parts with a missing ones part."),
-        dict(intro="Check what Tiny says.", point="3 ones, 0 tenths, 4 hundredths: 3.04, not 3.4.", steps=["1. Count each column.", "2. Tenths: 0. Write a 0.", "3. Write 3.04. Circle No."],
-             tell="“Look for the empty column.”", ell="Frame: “Tiny is not right because ___.”", tier2="Compare 3.04 and 3.4 on two charts.",
-             watch="Agreeing with Tiny. Response: “Which column has the 4 counters?”", tools=[PV("3.04")], reveals="Uses the placeholder zero and explains."),
+        dict(intro="Check what Laith says.", point="3 ones, 0 tenths, 4 hundredths: 3.04, not 3.4.", steps=["1. Count each column.", "2. Tenths: 0. Write a 0.", "3. Write 3.04. Circle No."],
+             tell="“Look for the empty column.”", ell="Frame: “Laith is not right because ___.”", tier2="Compare 3.04 and 3.4 on two charts.",
+             watch="Agreeing with Laith. Response: “Which column has the 4 counters?”", tools=[PV("3.04")], reveals="Uses the placeholder zero and explains."),
     ],
     "exit": [
         dict(intro="Partition 3.45.", point="3.45 = 3 + 0.4 + 0.05.", ell="Read aloud. Frame: “3.45 = ___ + ___ + ___.”", tier2="Allow a place value chart.",
@@ -247,7 +247,7 @@ done(L, warm=[
         S(["Build 6.31 with counters.", "The 3 is 3 tenth counters: 0.3."], ["Write 6.31 in the chart.", "Circle the 3. Read its column: tenths."], "“3 tenths is 0.3.”", [PVD("6.31")]),
         num("2.04", "0 tenths: write a 0 to hold the place."),
         pw("0.37", ["0.3", "0.07"]), pw("0.81", ["0.8", "0.01"]), pw("8.75", ["8", "0.7", "0.05"]),
-        num("3.04", "Tiny forgot the 0 for the tenths. 3.4 has 4 tenths."),
+        num("3.04", "Laith forgot the 0 for the tenths. 3.4 has 4 tenths."),
     ],
     "exit": [pw("3.45", ["3", "0.4", "0.05"]), num("3.04", "0 tenths: write a 0 to hold the place.")],
 })

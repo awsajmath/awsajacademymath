@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Let's check what Tiny did to each number.",
-   "ask": "Why is Tiny wrong?",
+   "say": "Let's check what Esraa did to each number.",
+   "ask": "Why is Esraa wrong?",
    "look_for": {
-    "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.",
-    "mistake": "Agrees with Tiny: thinks moving the 9 to the other number keeps the difference."
+    "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Esraa added 9 to one.",
+    "mistake": "Agrees with Esraa: thinks moving the 9 to the other number keeps the difference."
    }
   }
  ]

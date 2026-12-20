@@ -1,0 +1,332 @@
+{
+ "warm-2": {
+  "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "31 is only 1 more. It is not 31.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40.",
+   "Not 31."
+  ],
+  "answer": "The next number is 40."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers from 30 to 35. 30, 31, ?, ?, ?, 35",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 31. Jump +1: 32.",
+   "Count on: 33, 34.",
+   "Check: 34, then 35.",
+   "So the missing numbers are 32, 33 and 34."
+  ],
+  "why": "30, 31, 32, 33, 34, 35: each mark is 1 more.",
+  "say": [
+   "Each mark is 1 more.",
+   "30, 31, 32, 33, 34, 35."
+  ],
+  "answer": "The missing numbers are 32, 33 and 34."
+ },
+ "warm-1": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "the 3rd shape."
+  ],
+  "answer": "The triangle is the 3rd shape."
+ },
+ "pre-2": {
+  "goal": "We find: 1 more than 27. Is it 26 or 28?",
+  "steps": [
+   "Find 27.",
+   "Count on 1.",
+   "26 is 1 less. Look at the other number.",
+   "So 1 more than 27 is 28."
+  ],
+  "why": "28 comes just after 27.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 27 is 28."
+  ],
+  "answer": "1 more than 27 is 28."
+ },
+ "ido-0": {
+  "goal": "We decide: where numbers go on a number line.",
+  "steps": [
+   "A track and a line both go from 0 to 50 in 10s.",
+   "A number track has boxes.",
+   "A number line has marks.",
+   "So on a number line, the numbers go on the marks."
+  ],
+  "why": "On a number line, each number sits on a mark.",
+  "say": [
+   "A track has boxes.",
+   "A line has marks."
+  ],
+  "answer": "On the marks."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers, the first and last number, and what it goes up in.",
+  "steps": [
+   "Each mark is 1 more. It goes up in 1s.",
+   "Read the ends. The first number is 30. The last number is 40.",
+   "Count on from 32: 33, 34, 35, 36, 37, 38.",
+   "So the missing numbers are 33, 36 and 38."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 32.",
+   "33, 36 and 38."
+  ],
+  "answer": "The missing numbers are 33, 36 and 38. The first number is 30. The last number is 40. It goes up in 1s."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The line starts at 35. Each mark is 1 more.",
+   "37 and 40 are done.",
+   "Put your finger on 42.",
+   "The next mark is 1 more than 42.",
+   "So the numbers are 37, 40 and 43."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "After 42 comes 43."
+  ],
+  "answer": "The numbers are 37, 40 and 43."
+ },
+ "wedo-1": {
+  "goal": "We find: all the numbers less than 23.",
+  "steps": [
+   "Find 23.",
+   "Less than is to the left.",
+   "Left of 23 are 22, 21 and 20.",
+   "So circle 20, 21 and 22."
+  ],
+  "why": "Numbers to the left are less.",
+  "say": [
+   "Less than is left.",
+   "Circle 20, 21, 22."
+  ],
+  "answer": "20, 21 and 22 are less than 23."
+ },
+ "wedo-2": {
+  "goal": "We find: all the numbers greater than 45.",
+  "steps": [
+   "Find 45.",
+   "Greater than is to the right.",
+   "Right of 45 are 46, 47, 48, 49 and 50.",
+   "So circle 46, 47, 48, 49 and 50."
+  ],
+  "why": "Numbers to the right are greater.",
+  "say": [
+   "Greater than is right.",
+   "Circle 46 to 50."
+  ],
+  "answer": "46, 47, 48, 49 and 50 are greater than 45."
+ },
+ "wedo-3": {
+  "goal": "We find: Omar's number.",
+  "steps": [
+   "The line starts at 30. Each mark is 1 more.",
+   "Count on from 30: 31, 32, 33, 34, 35, 36, 37.",
+   "So Omar's number is 37."
+  ],
+  "why": "7 marks after 30 is 37.",
+  "say": [
+   "Count on from 30.",
+   "Stop at the arrow."
+  ],
+  "answer": "Omar's number is 37."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 20: 21, 22, 23, 24.",
+   "Keep going: 25, 26, 27, 28.",
+   "So the missing numbers are 21, 24 and 28."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 20.",
+   "21, 24 and 28."
+  ],
+  "answer": "The missing numbers are 21, 24 and 28."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 40: 41, 42, 43, 44.",
+   "Keep going: 45, 46, 47, 48.",
+   "So the missing numbers are 41, 44 and 48."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 40.",
+   "41, 44 and 48."
+  ],
+  "answer": "The missing numbers are 41, 44 and 48."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on from 10: 11, 12, 13, 14.",
+   "Keep going: 15, 16, 17, 18.",
+   "So the missing numbers are 11, 14 and 18."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 10.",
+   "11, 14 and 18."
+  ],
+  "answer": "The missing numbers are 11, 14 and 18."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count back from 28: 27, 26, 25.",
+   "Count on from 30: 31, 32.",
+   "So the missing numbers are 25, 26, 27, 31 and 32."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 30.",
+   "25, 26, 27, 31 and 32."
+  ],
+  "answer": "The missing numbers are 25, 26, 27, 31 and 32."
+ },
+ "youdo-4": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 20. Count on 1 for each mark: 21, 22, 23, ...",
+   "Stop at the arrow: 6 jumps.",
+   "So the arrow points to 26."
+  ],
+  "why": "26 is 6 marks after 20.",
+  "say": [
+   "Each mark is 1 more.",
+   "Start at 20. Count on.",
+   "The arrow points to 26."
+  ],
+  "answer": "The arrow points to 26."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Count in 10s from 0 to 50: 5 jumps.",
+   "Each jump is 10.",
+   "First arrow: count on from 0: 10.",
+   "Second arrow: count on from 10: 20, 30, 40.",
+   "So the arrows point to 10 and 40."
+  ],
+  "why": "Each jump is 10, so count on to each arrow.",
+  "say": [
+   "Each jump is 10.",
+   "Count on to each arrow.",
+   "10 and 40."
+  ],
+  "answer": "The arrows point to 10 and 40."
+ },
+ "youdo-6": {
+  "goal": "We find: what Salma's number can be.",
+  "steps": [
+   "Noor's number is 43.",
+   "Amir's number is 46.",
+   "Between them are 44 and 45.",
+   "So Salma's number can be 44 or 45."
+  ],
+  "why": "Greater than 43 and less than 46 means between them.",
+  "say": [
+   "After 43, before 46.",
+   "Pick one."
+  ],
+  "answer": "Salma's number can be 44 or 45."
+ },
+ "youdo-7": {
+  "goal": "We decide: does this line go up in 1s?",
+  "steps": [
+   "The first number is 0.",
+   "The next mark is 10.",
+   "Each jump is 10.",
+   "So circle No. It goes up in 10s."
+  ],
+  "why": "10 is on the very next mark after 0.",
+  "say": [
+   "10 is on the next mark.",
+   "It goes up in 10s.",
+   "Circle No."
+  ],
+  "answer": "Circle No. It goes up in 10s."
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers. And what the line goes up in.",
+  "steps": [
+   "Count in 10s from 0 to 50: 5 jumps.",
+   "Each jump is 10.",
+   "Count on in 10s from 10: 20, 30.",
+   "So the missing numbers are 20 and 30. It goes up in 10s."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each jump is 10.",
+   "Count on from 10.",
+   "20 and 30."
+  ],
+  "answer": "The missing numbers are 20 and 30. It goes up in 10s."
+ },
+ "warm-0": {
+  "goal": "We find: how many cars?",
+  "steps": [
+   "Touch each car once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 cars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each car once.",
+   "Say 1 number for each.",
+   "There are 8 cars."
+  ],
+  "answer": "There are 8 cars."
+ },
+ "warm-3": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower reaches higher.",
+   "So circle the 2nd tower. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller: 6 cubes is taller than 3.",
+  "say": [
+   "Line up the bottoms.",
+   "The taller one goes higher."
+  ],
+  "answer": "The 2nd tower is taller."
+ }
+}

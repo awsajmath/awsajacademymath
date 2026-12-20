@@ -1,0 +1,266 @@
+{
+ "pre-0": {
+  "goal": "We decide: after 10, 20, 30, is it 31 or 40?",
+  "steps": [
+   "In 10s, each number is 10 more.",
+   "10 more than 30 is 40.",
+   "31 is only 1 more than 30.",
+   "So 40 comes next. Circle 40."
+  ],
+  "why": "Counting in 10s adds a whole ten: 30 and 10 more is 40.",
+  "say": [
+   "In 10s, I add a whole ten.",
+   "After 30 comes 40, not 31."
+  ],
+  "answer": "After 30 comes 40."
+ },
+ "pre-1": {
+  "goal": "We decide: after 5, 10, 15, is it 20 or 16?",
+  "steps": [
+   "In 5s, each number is 5 more.",
+   "5 more than 15 is 20.",
+   "16 is only 1 more than 15.",
+   "So 20 comes next. Circle 20."
+  ],
+  "why": "Counting in 5s adds 5: 15 and 5 more is 20.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "After 15 comes 20, not 16."
+  ],
+  "answer": "After 15 comes 20."
+ },
+ "ido-0": {
+  "goal": "We find: the total of the 5 dh coins.",
+  "steps": [
+   "Each coin is 5 dh, so count in 5s.",
+   "Say 1 number for each coin.",
+   "5, 10, 15, 20, 25, 30.",
+   "So the total is 30 dirhams."
+  ],
+  "why": "6 coins of 5 dh: 5, 10, 15, 20, 25, 30.",
+  "say": [
+   "The value is 5.",
+   "So I count in 5s.",
+   "5, 10, 15, 20, 25, 30.",
+   "The total is 30 dirhams."
+  ],
+  "answer": "The total is 30 dirhams."
+ },
+ "wedo-0": {
+  "goal": "We find: the total of the 10 dh coins.",
+  "steps": [
+   "Each coin is 10 dh, so count in 10s.",
+   "Say 1 number for each coin.",
+   "10, 20, 30, 40.",
+   "So the total is 40 dirhams."
+  ],
+  "why": "4 coins of 10 dh: 10, 20, 30, 40.",
+  "say": [
+   "The value is 10.",
+   "So I count in 10s.",
+   "10, 20, 30, 40.",
+   "The total is 40 dirhams."
+  ],
+  "answer": "The total is 40 dirhams."
+ },
+ "wedo-1": {
+  "goal": "We decide: which is more, the 1 dh coins or the 5 dh coin?",
+  "steps": [
+   "Count the 1 dh coins: 1, 2, 3.",
+   "That is 3 dirhams.",
+   "The 5 dh coin is 5 dirhams.",
+   "5 is more than 3.",
+   "So 5 dirhams is more. Circle 5 dirhams."
+  ],
+  "why": "One 5 dh coin is 5 dirhams. Three 1 dh coins are only 3 dirhams.",
+  "say": [
+   "I find each total.",
+   "3 dirhams and 5 dirhams.",
+   "5 dirhams is more."
+  ],
+  "answer": "5 dirhams is more."
+ },
+ "wedo-2": {
+  "goal": "We find: how many 10 dh coins make 20 dirhams?",
+  "steps": [
+   "Each coin is 10 dh. Count in 10s.",
+   "1 coin: 10.",
+   "2 coins: 20. Stop at 20.",
+   "So we need 2 coins."
+  ],
+  "why": "10, 20: 2 coins of 10 dh make 20 dirhams.",
+  "say": [
+   "I count in 10s.",
+   "I stop at 20.",
+   "10, 20.",
+   "I need 2 coins."
+  ],
+  "answer": "We need 2 coins."
+ },
+ "youdo-0": {
+  "goal": "We find: the total of the 1 dh coins.",
+  "steps": [
+   "Each coin is 1 dh, so count in 1s.",
+   "Touch each coin: 1, 2, 3, 4, 5.",
+   "So the total is 5 dirhams."
+  ],
+  "why": "5 coins of 1 dh make 5 dirhams.",
+  "say": [
+   "The value is 1.",
+   "So I count in 1s.",
+   "1, 2, 3, 4, 5.",
+   "The total is 5 dirhams."
+  ],
+  "answer": "The total is 5 dirhams."
+ },
+ "youdo-1": {
+  "goal": "We find: the total of the 10 dh coins.",
+  "steps": [
+   "Each coin is 10 dh, so count in 10s.",
+   "Say 1 number for each coin.",
+   "10, 20, 30.",
+   "So the total is 30 dirhams."
+  ],
+  "why": "3 coins of 10 dh: 10, 20, 30.",
+  "say": [
+   "The value is 10.",
+   "So I count in 10s.",
+   "10, 20, 30.",
+   "The total is 30 dirhams."
+  ],
+  "answer": "The total is 30 dirhams."
+ },
+ "youdo-2": {
+  "goal": "We find: the total of the 5 dh coins.",
+  "steps": [
+   "Each coin is 5 dh, so count in 5s.",
+   "Say 1 number for each coin.",
+   "5, 10, 15, 20.",
+   "So the total is 20 dirhams."
+  ],
+  "why": "4 coins of 5 dh: 5, 10, 15, 20.",
+  "say": [
+   "The value is 5.",
+   "So I count in 5s.",
+   "5, 10, 15, 20.",
+   "The total is 20 dirhams."
+  ],
+  "answer": "The total is 20 dirhams."
+ },
+ "exit-0": {
+  "goal": "We find: the total of the 10 dh coins.",
+  "steps": [
+   "Each coin is 10 dh, so count in 10s.",
+   "Say 1 number for each coin.",
+   "10, 20, 30, 40, 50.",
+   "So the total is 50 dirhams."
+  ],
+  "why": "5 coins of 10 dh: 10, 20, 30, 40, 50.",
+  "say": [
+   "The value is 10.",
+   "So I count in 10s.",
+   "10, 20, 30, 40, 50.",
+   "The total is 50 dirhams."
+  ],
+  "answer": "The total is 50 dirhams."
+ },
+ "youdo-3": {
+  "goal": "We decide: which is more, the 10 dh coins or the 5 dh coins?",
+  "steps": [
+   "Count the 10 dh coins in 10s: 10, 20.",
+   "Count the 5 dh coins in 5s: 5, 10, 15.",
+   "20 is more than 15.",
+   "So 20 dirhams is more. Circle 20 dirhams."
+  ],
+  "why": "Two 10 dh coins make 20. Three 5 dh coins make only 15.",
+  "say": [
+   "10, 20.",
+   "5, 10, 15.",
+   "20 dirhams is more."
+  ],
+  "answer": "20 dirhams is more."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Fatima right?",
+  "steps": [
+   "Read the coin: each coin is 5 dh.",
+   "Count in 5s: 5, 10, 15, 20, 25, 30.",
+   "The total is 30 dirhams, not 6.",
+   "So Fatima is not right. Circle No. Write 30."
+  ],
+  "why": "Each coin is 5 dirhams, not 1. 6 coins of 5 dh make 30.",
+  "say": [
+   "The value is 5.",
+   "So I count in 5s.",
+   "6 coins is 30 dirhams.",
+   "I circle No."
+  ],
+  "answer": "No. There are 30 dirhams."
+ },
+ "exit-1": {
+  "goal": "We decide: which is more, the 5 dh coins or the 1 dh coins?",
+  "steps": [
+   "Count the 5 dh coins in 5s: 5, 10.",
+   "Count the 1 dh coins in 1s: 1, 2, 3, 4.",
+   "10 is more than 4.",
+   "So 10 dirhams is more. Circle 10 dirhams."
+  ],
+  "why": "Two 5 dh coins make 10. Four 1 dh coins make only 4.",
+  "say": [
+   "Fewer coins can be more money.",
+   "5, 10.",
+   "1, 2, 3, 4.",
+   "10 dirhams is more."
+  ],
+  "answer": "10 dirhams is more."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The 2nd shape has 3 straight sides.",
+   "So the triangle is the 2nd shape. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is the 2nd shape."
+  ],
+  "answer": "The triangle is the 2nd shape."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 8 balls."
+  ],
+  "answer": "There are 8 balls."
+ },
+ "warm-3": {
+  "goal": "We decide: which number is greater, 4 or 7.",
+  "steps": [
+   "Line up 4 dots and 7 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So 7 is the greater number. Circle 7."
+  ],
+  "why": "The row with dots left over has more, so 7 is greater.",
+  "say": [
+   "Match each dot.",
+   "7 has dots left over.",
+   "7 is greater than 4."
+  ],
+  "answer": "7 is greater than 4. Circle 7."
+ }
+}

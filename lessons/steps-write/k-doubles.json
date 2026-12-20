@@ -1,0 +1,211 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red: 4.",
+   "Keep counting the yellow: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 red and 1 yellow make 5.",
+  "say": [
+   "4 red and 1 yellow.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 5 dots."
+  ],
+  "answer": "There are 5 dots."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 9 or 6.",
+  "steps": [
+   "Line up 9 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "The 6 row runs out first. 6 is less than 9.",
+   "So 6 is the smaller number. Circle 6."
+  ],
+  "why": "The row that runs out first has fewer dots, so 6 is less.",
+  "say": [
+   "Match each dot.",
+   "6 runs out first.",
+   "6 is smaller than 9."
+  ],
+  "answer": "6 is smaller than 9. Circle 6."
+ },
+ "exit-0": {
+  "goal": "We find: double 3, and 3 + 3.",
+  "steps": [
+   "Double 3 means 3 and 3 more.",
+   "Draw a double ten frame: 3 on top, 3 below.",
+   "Count all the dots: 1, 2, 3, 4, 5, 6.",
+   "So double 3 is 6, and 3 + 3 = 6."
+  ],
+  "why": "Double means the same again: 3 and 3 more.",
+  "say": [
+   "3 on top, 3 below.",
+   "I count all the dots.",
+   "3 + 3 = 6."
+  ],
+  "answer": "Double 3 is 6. 3 + 3 = 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the number that doubles to make 8.",
+  "steps": [
+   "Draw a bar for 8. Split it into 2 equal parts.",
+   "Share 8 into 2 equal groups. 4 in each.",
+   "Check: double 4 is 4 + 4 = 8.",
+   "So double 4 is 8. The number is 4."
+  ],
+  "why": "Doubling 4 gives 8, so 8 shared into 2 equal parts is 4 each.",
+  "say": [
+   "I share 8 into 2.",
+   "4 in each part.",
+   "Double 4 is 8."
+  ],
+  "answer": "4. Double 4 is 8."
+ },
+ "youdo-2": {
+  "goal": "We find: the number that doubles to make 4.",
+  "steps": [
+   "Draw a bar for 4. Split it into 2 equal parts.",
+   "Share 4 into 2 equal groups. 2 in each.",
+   "Check: double 2 is 2 + 2 = 4.",
+   "So double 2 is 4. The number is 2."
+  ],
+  "why": "Doubling 2 gives 4, so 4 shared into 2 equal parts is 2 each.",
+  "say": [
+   "I share 4 into 2.",
+   "2 in each part.",
+   "Double 2 is 4."
+  ],
+  "answer": "2. Double 2 is 4."
+ },
+ "youdo-4": {
+  "goal": "We find: the number that doubles to make 10.",
+  "steps": [
+   "Draw a bar for 10. Split it into 2 equal parts.",
+   "Share 10 into 2 equal groups. 5 in each.",
+   "Check: double 5 is 5 + 5 = 10.",
+   "So double 5 is 10. The number is 5."
+  ],
+  "why": "Doubling 5 gives 10, so 10 shared into 2 equal parts is 5 each.",
+  "say": [
+   "I share 10 into 2.",
+   "5 in each part.",
+   "Double 5 is 10."
+  ],
+  "answer": "5. Double 5 is 10."
+ },
+ "ido-0": {
+  "goal": "We find: double 5, and 5 + 5.",
+  "steps": [
+   "Double 5 means 5 and 5 more.",
+   "Draw a double ten frame: 5 on top, 5 below.",
+   "Count 5 on top. Count on below: 6, 7, 8, 9, 10.",
+   "So double 5 is 10, and 5 + 5 = 10."
+  ],
+  "why": "Double means the same again: 5 and 5 more.",
+  "say": [
+   "5 on top, 5 below.",
+   "I count all the dots.",
+   "5 + 5 = 10."
+  ],
+  "answer": "Double 5 is 10. 5 + 5 = 10."
+ },
+ "ido-1": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 means 4 and 4 more.",
+   "Draw a double ten frame: 4 on top, 4 below.",
+   "Count 4 on top. Count on below: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "4 on top, 4 below.",
+   "I count all the dots.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "wedo-0": {
+  "goal": "We find: double 2.",
+  "steps": [
+   "Double 2 means 2 and 2 more.",
+   "Draw a double ten frame: 2 on top, 2 below.",
+   "Count all the dots: 1, 2, 3, 4.",
+   "So double 2 is 4."
+  ],
+  "why": "Double means the same again: 2 and 2 more.",
+  "say": [
+   "2 on top, 2 below.",
+   "I count all the dots.",
+   "Double 2 is 4."
+  ],
+  "answer": "Double 2 is 4."
+ },
+ "wedo-3": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 means 3 and 3 more.",
+   "Draw 3 counters on top. Draw 3 below.",
+   "Count all the dots: 1, 2, 3, 4, 5, 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same again: 3 and 3 more.",
+  "say": [
+   "3 on top, 3 below.",
+   "I count all the dots.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
+ },
+ "youdo-0": {
+  "goal": "We find: double 1.",
+  "steps": [
+   "Double 1 means 1 and 1 more.",
+   "Draw a double ten frame: 1 on top, 1 below.",
+   "Count all the dots: 1, 2.",
+   "So double 1 is 2."
+  ],
+  "why": "Double means the same again: 1 and 1 more.",
+  "say": [
+   "1 on top, 1 below.",
+   "I count all the dots.",
+   "Double 1 is 2."
+  ],
+  "answer": "Double 1 is 2."
+ }
+}

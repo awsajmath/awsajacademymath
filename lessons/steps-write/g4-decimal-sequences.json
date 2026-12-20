@@ -1,0 +1,345 @@
+{
+ "warm-1": {
+  "goal": "We decide: which number is a multiple of 6?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "42 is in the count. Yes.",
+   "26 is between 24 and 30. No.",
+   "32 is between 30 and 36. No.",
+   "50 is between 48 and 54. No.",
+   "So circle 42."
+  ],
+  "why": "42 = 6 × 7. 26, 32 and 50 are not in the 6s count.",
+  "say": [
+   "Count in 6s.",
+   "42 is in the count.",
+   "Circle 42."
+  ],
+  "answer": "42 is a multiple of 6."
+ },
+ "pre-2": {
+  "goal": "We find: 0.7 as hundredths.",
+  "steps": [
+   "Shade 0.7 on a hundred square: 7 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.7 = 70 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.7 is 70 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 70 hundredths."
+  ],
+  "answer": "0.7 = 70 hundredths.",
+  "note": "The key reads \"70100\" (70/100 run together); the answer is 70 hundredths, as the card's teaching point says."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: the sign between 3/8 and 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 3/8 < 5/8. The open side faces 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "3/8 < 5/8."
+  ],
+  "answer": "3/8 < 5/8"
+ },
+ "pre-1": {
+  "goal": "We find: 8.9 + 0.4.",
+  "steps": [
+   "Start at 8.9. From 8.9 to 9 is 0.1.",
+   "0.4 is 0.1 and 0.3.",
+   "Jump 0.3 more: 9 + 0.3 = 9.3.",
+   "So 8.9 + 0.4 = 9.3."
+  ],
+  "why": "We jump to the whole number 9 first, then add the rest.",
+  "say": [
+   "From 8.9 to 9 is 0.1.",
+   "0.4 is 0.1 and 0.3.",
+   "8.9 + 0.4 = 9.3."
+  ],
+  "answer": "8.9 + 0.4 = 9.3."
+ },
+ "exit-0": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "2.36 to 2.39 is + 0.03. The numbers go up.",
+   "Check: 2.39 to 2.42 is + 0.03. Same jump.",
+   "Next term: 2.42 + 0.03 = 2.45.",
+   "So the rule is add 0.03. The next term is 2.45."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "2.36 to 2.39 is + 0.03.",
+   "The same every time.",
+   "The rule is add 0.03.",
+   "Next term: 2.45."
+  ],
+  "answer": "The rule is add 0.03. The next term is 2.45.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "19 to 18.4 is − 0.6. The numbers go down.",
+   "Check: 18.4 to 17.8 is − 0.6. Same jump.",
+   "Next term: 17.8 − 0.6 = 17.2.",
+   "So the rule is subtract 0.6. The next term is 17.2."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "19 to 18.4 is − 0.6.",
+   "The same every time.",
+   "The rule is subtract 0.6.",
+   "Next term: 17.2."
+  ],
+  "answer": "The rule is subtract 0.6. The next term is 17.2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "2.7 to 2.9 is + 0.2. The numbers go up.",
+   "Check: 2.9 to 3.1 is + 0.2. Same jump.",
+   "Next term: 3.1 + 0.2 = 3.3.",
+   "So the rule is add 0.2. The next term is 3.3."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "2.7 to 2.9 is + 0.2.",
+   "The same every time.",
+   "The rule is add 0.2.",
+   "Next term: 3.3."
+  ],
+  "answer": "The rule is add 0.2. The next term is 3.3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "13.74 to 13.72 is − 0.02. The numbers go down.",
+   "Check: 13.72 to 13.70 is − 0.02. Same jump.",
+   "0.70 is 70 hundredths. 70 − 2 = 68 hundredths.",
+   "Next term: 13.70 − 0.02 = 13.68.",
+   "So the rule is subtract 0.02. The next term is 13.68."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "13.74 to 13.72 is − 0.02.",
+   "The same every time.",
+   "The rule is subtract 0.02.",
+   "Next term: 13.68."
+  ],
+  "answer": "The rule is subtract 0.02. The next term is 13.68.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "2.4 to 2.1 is − 0.3. The numbers go down.",
+   "Check: 2.1 to 1.8 is − 0.3. Same jump.",
+   "Next term: 1.8 − 0.3 = 1.5.",
+   "So the rule is subtract 0.3. The next term is 1.5."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "2.4 to 2.1 is − 0.3.",
+   "The same every time.",
+   "The rule is subtract 0.3.",
+   "Next term: 1.5."
+  ],
+  "answer": "The rule is subtract 0.3. The next term is 1.5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the rule and the next term.",
+  "steps": [
+   "10.2 is the same as 10.20.",
+   "10.20 to 10.32 is + 0.12. The numbers go up.",
+   "Check: 10.32 to 10.44 is + 0.12. Same jump.",
+   "Next term: 10.44 + 0.12 = 10.56.",
+   "So the rule is add 0.12. The next term is 10.56."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "10.20 to 10.32 is + 0.12.",
+   "The same every time.",
+   "The rule is add 0.12.",
+   "Next term: 10.56."
+  ],
+  "answer": "The rule is add 0.12. The next term is 10.56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the next term after 11.",
+  "steps": [
+   "The rule is add 4. Each number is 4 more.",
+   "Check: 3 + 4 = 7. 7 + 4 = 11.",
+   "Add 4 to 11: 11 + 4 = 15.",
+   "So the next term is 15."
+  ],
+  "why": "The pattern makes the same jump of 4 every time.",
+  "say": [
+   "The step is + 4.",
+   "11 + 4 = 15."
+  ],
+  "answer": "The next term is 15."
+ },
+ "wedo-0": {
+  "goal": "We find: the next 2 terms.",
+  "steps": [
+   "1.0 to 1.2 is + 0.2. The numbers go up.",
+   "Check: 1.2 to 1.4 and 1.4 to 1.6 are + 0.2.",
+   "1.6 + 0.2 = 1.8.",
+   "1.8 + 0.2 = 2.0.",
+   "So the next 2 terms are 1.8 and 2.0."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "The rule is add 0.2.",
+   "1.6 + 0.2 = 1.8.",
+   "1.8 + 0.2 = 2.0."
+  ],
+  "answer": "The next 2 terms are 1.8 and 2.0.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the next 2 terms.",
+  "steps": [
+   "0.1 to 0.3 is + 0.2. The numbers go up.",
+   "Check: 0.3 to 0.5 and 0.5 to 0.7 are + 0.2.",
+   "0.7 + 0.2 = 0.9.",
+   "0.9 + 0.2 = 1.1. 11 tenths is 1 one and 1 tenth.",
+   "So the next 2 terms are 0.9 and 1.1."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "The rule is add 0.2.",
+   "0.7 + 0.2 = 0.9.",
+   "0.9 + 0.2 = 1.1."
+  ],
+  "answer": "The next 2 terms are 0.9 and 1.1.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the next term.",
+  "steps": [
+   "5.5 to 5.4 is − 0.1. The numbers go down.",
+   "Check: 5.4 to 5.3 is − 0.1. Same jump.",
+   "Next term: 5.3 − 0.1 = 5.2.",
+   "So the next term is 5.2."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "The rule is subtract 0.1.",
+   "5.3 − 0.1 = 5.2."
+  ],
+  "answer": "The next term is 5.2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the next term.",
+  "steps": [
+   "4.5 to 4.7 is + 0.2. The numbers go up.",
+   "Check: 4.7 to 4.9 is + 0.2. Same jump.",
+   "Next term: 4.9 + 0.2 = 5.1.",
+   "11 tenths is 1 one and 1 tenth.",
+   "So the next term is 5.1."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "The rule is add 0.2.",
+   "9 tenths and 2 tenths: 11 tenths.",
+   "4.9 + 0.2 = 5.1."
+  ],
+  "answer": "The next term is 5.1.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the rule.",
+  "steps": [
+   "3.25 to 3.30 is + 0.05. The numbers go up.",
+   "Check: 3.30 to 3.35 is + 0.05.",
+   "Check: 3.35 to 3.40 is + 0.05.",
+   "So the rule is add 0.05."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "Look at the hundredths.",
+   "Each jump is 5 hundredths.",
+   "The rule is add 0.05."
+  ],
+  "answer": "The rule is add 0.05.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the rule and the next 2 terms.",
+  "steps": [
+   "7.9 to 7.6 is − 0.3. The numbers go down.",
+   "Check: 7.6 to 7.3 is − 0.3. Same jump.",
+   "7.3 − 0.3 = 7.0.",
+   "7.0 − 0.3 = 6.7.",
+   "So the rule is subtract 0.3. The next 2 terms are 7.0 and 6.7."
+  ],
+  "why": "A rule makes the same jump every time.",
+  "say": [
+   "The rule is subtract 0.3.",
+   "7.3 − 0.3 = 7.0.",
+   "7.0 − 0.3 = 6.7."
+  ],
+  "answer": "The rule is subtract 0.3. The next 2 terms are 7.0 and 6.7.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the rule and the missing terms.",
+  "steps": [
+   "1.4 to 2.0 is 0.6, in 2 equal jumps.",
+   "6 tenths ÷ 2 = 3 tenths. Each jump is 0.3.",
+   "1.4 + 0.3 = 1.7.",
+   "2.0 + 0.3 = 2.3.",
+   "Check: 2.3 + 0.3 = 2.6.",
+   "So the rule is add 0.3. The missing terms are 1.7 and 2.3."
+  ],
+  "why": "The jumps are equal, so 2 jumps of 0.3 make 0.6.",
+  "say": [
+   "2 equal jumps make 0.6.",
+   "One jump is 0.3.",
+   "The rule is add 0.3."
+  ],
+  "answer": "The rule is add 0.3. The missing terms are 1.7 and 2.3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

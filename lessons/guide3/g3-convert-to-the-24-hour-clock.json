@@ -12,7 +12,7 @@
   {"n": 10, "say": "12:41 a.m. is just after midnight.", "ask": "Where does the day start on the 24-hour clock?", "look_for": {"right": "00:41", "mistake": "Writes 12:41 or 24:41: forgets midnight is 00."}},
   {"n": 11, "say": "It is p.m., so we add 12.", "ask": "What is 3 + 12?", "look_for": {"right": "15:15", "mistake": "Writes 03:15: forgets to add 12 for p.m."}},
   {"n": 12, "say": "It is a.m., so the hour stays the same.", "ask": "Does a.m. add 12?", "look_for": {"right": "07:05", "mistake": "Writes 19:05: adds 12 to an a.m. time."}},
-  {"n": 13, "say": "Tiny says 10:22 a.m. is 22:10.", "ask": "Is 22:10 in the morning?", "look_for": {"right": "False. 10:22.", "mistake": "Circles True: swaps the hours and the minutes."}},
+  {"n": 13, "say": "Wafa says 10:22 a.m. is 22:10.", "ask": "Is 22:10 in the morning?", "look_for": {"right": "False. 10:22.", "mistake": "Circles True: swaps the hours and the minutes."}},
   {"n": 14, "say": "It is 11:30 p.m., and we add 1 hour 15 minutes.", "ask": "What time is it 30 minutes after 11:30 p.m.?", "look_for": {"right": "00:45", "mistake": "Writes 24:45: forgets midnight is 00:00."}},
   {"n": 15, "say": "In this problem we write a p.m.", "ask": "What do you do first?", "look_for": {"right": "16:00", "mistake": "Writes 04:00."}},
   {"n": 16, "say": "In this problem we write an a.m.", "ask": "What do you do first?", "look_for": {"right": "09:30", "mistake": "Writes 21:30."}},

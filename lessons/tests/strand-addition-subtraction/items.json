@@ -1,26 +1,17 @@
 {
- "about": "Placement check (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "about": "Strand placement test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Addition and Subtraction",
  "slug": "addition-subtraction",
  "pass_mark": 2,
- "start_below": 3,
- "stop_missed": 2,
  "grades": [
   "PK",
   "K",
   "G1",
   "G2",
   "G3",
-  "G4"
+  "G4",
+  "G5"
  ],
- "first_blocks": {
-  "PK": "How many now? (W29)",
-  "K": "Geometry (W17)",
-  "G1": "Number & Operations in Base Ten (W01)",
-  "G2": "Number & Operations in Base Ten (W01)",
-  "G3": "Number & Operations in Base Ten (W01)",
-  "G4": "Number & Operations in Base Ten (W01)"
- },
  "normalize": [
   "strip",
   "lowercase",
@@ -34,114 +25,6 @@
   "A": "strand-addition-subtraction/A.pdf",
   "B": "strand-addition-subtraction/B.pdf"
  },
- "gate": {
-  "fail": 0,
-  "warn": 17,
-  "findings": [
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.PK Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.PK Step A 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.PK Step A 3",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of PK_How_many_did_I_take_away as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.PK Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.PK Step B 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.PK Step B 3",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G1 Step A 3",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G1_Add_across_a_10 as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G1 Step B 3",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 6 of G1_Add_across_a_10 as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G2 Step A 3",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G2 Step B 3",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G3 Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G3 Step A 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G3 Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G3 Step B 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G4 Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G4 Step",
-    "rule": "coverage",
-    "msg": "4.OA.A.3: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.addition-subtraction.G4 Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
-   }
-  ]
- },
  "forms": {
   "A": {
    "name": "Form A",
@@ -151,104 +34,79 @@
      "title": "PK4",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_PK-rung-A-1",
+       "id": "ADD-PK-A1",
        "n": 1,
        "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
+        "K.CC.B.5"
        ],
-       "prompt": "Start with 4. Add 3 more. Circle how many now.",
-       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
-       "form": "as on paper",
-       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
-       "choices": [],
-       "answer": "7: “First there were 4",
+       "prompt": "Circle how many counters there are.",
+       "form_prompt": "Choose how many counters there are.",
+       "help": "Look at the ten frame. Count the counters. Circle how many.",
+       "kind": "choice",
+       "choices": [
+        "4",
+        "5",
+        "6"
+       ],
+       "answer": "5",
        "accept": [
-        "7: “First there were 4",
-        "7: “first there were 4"
+        "5",
+        "five"
        ],
-       "paper_answer": "7: “First there were 4",
-       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_PK-rung-A-1.png",
-       "step": "pk-add-more",
-       "step_title": "Add more",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "PK_Add_more",
-        "title": "Add more",
-        "url": "/lessons/pk-add-more/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Look at the ten frame. Count the counters. Circle how many.",
+       "picture": "A ten frame filled five-wise with 5 red counters; yellow number cards 4, 5, 6 in a row below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-PK-A1.png",
+       "source_lesson": "pk-add-more"
       },
       {
-       "id": "STRAND_addition-subtraction_PK-rung-A-2",
+       "id": "ADD-PK-A2",
        "n": 2,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
-       "form": "as on paper",
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "prompt": "Circle how many balls there are now.",
+       "form_prompt": "Choose how many balls there are now.",
+       "help": "There are 6 balls. Then 2 more come. Circle how many balls there are now.",
+       "kind": "choice",
+       "choices": [
+        "2",
+        "8",
+        "6"
        ],
-       "paper_answer": "2",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_PK-rung-A-2.png",
-       "step": "pk-how-many-did-i-add",
-       "step_title": "How many did I add",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "problem": "You Do 1"
-       }
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "There are 6 balls. Then 2 more come. Circle how many balls there are now.",
+       "picture": "6 balls in rows of 4, then a second group of 2 green balls in rows of 3; number cards 2, 8, 6 below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-PK-A2.png",
+       "source_lesson": "pk-add-more"
       },
       {
-       "id": "STRAND_addition-subtraction_PK-rung-A-3",
+       "id": "ADD-PK-A3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form": "as on paper",
-       "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
-       "choices": [],
-       "answer": "3 were taken away",
-       "accept": [
-        "3 were taken away"
+       "prompt": "Circle how many buns are left.",
+       "form_prompt": "Choose how many buns are left.",
+       "help": "There were 7 buns. 2 buns were taken away. Circle how many buns are left.",
+       "kind": "choice",
+       "choices": [
+        "2",
+        "5",
+        "7"
        ],
-       "paper_answer": "3 were taken away",
-       "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_PK-rung-A-3.png",
-       "step": "pk-how-many-did-i-take-away",
-       "step_title": "How many did I take away",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "problem": "Exit ticket 1"
-       }
+       "answer": "5",
+       "accept": [
+        "5",
+        "five"
+       ],
+       "read_aloud": "There were 7 buns. 2 buns were taken away. Circle how many buns are left.",
+       "picture": "A big plate of 7 buns in rows of 4, the last 2 crossed out; number cards 2, 5, 7 beside it",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-PK-A3.png",
+       "source_lesson": "pk-take-away"
       }
      ]
     },
@@ -257,101 +115,67 @@
      "title": "Kindergarten",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_K-rung-A-1",
-       "n": 4,
+       "id": "ADD-K-A1",
+       "n": 1,
        "ccss": [
-        "K.OA.A.4"
+        "K.OA.A.1"
        ],
-       "prompt": "The whole is 10. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 10",
-       "accept": [
-        "8; 10",
-        "8, 10"
-       ],
-       "paper_answer": "8",
-       "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_K-rung-A-1.png",
-       "step": "k-number-bonds-to-10",
-       "step_title": "Number bonds to 10",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "K_Number_bonds_to_10",
-        "title": "Number bonds to 10",
-        "url": "/lessons/k-number-bonds-to-10/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_K-rung-A-2",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.2"
-       ],
-       "prompt": "First there were 5. Then 3 more. How many now?",
-       "form_prompt": "First there were 5. Then 3 more. How many now? 5 + 3 = ___",
-       "form": "as on paper",
-       "help": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "read_aloud": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_K-rung-A-2.png",
-       "step": "k-addition-add-more",
-       "step_title": "Addition - add more",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "K_Addition_add_more",
-        "title": "Addition - add more",
-        "url": "/lessons/k-addition-add-more/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_K-rung-A-3",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "prompt": "Use the number line. Complete the subtraction.",
-       "form_prompt": "Use the number line. Complete the subtraction. 6 − 1 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Count how many bears there are altogether.",
+       "form_prompt": "Count how many bears there are altogether.",
+       "help": "Here are 3 white bears and 2 brown bears. How many bears are there altogether?",
        "kind": "number",
        "choices": [],
        "answer": "5",
        "accept": [
-        "5"
+        "5",
+        "five"
        ],
-       "paper_answer": "6 − 1 = 5",
-       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_K-rung-A-3.png",
-       "step": "k-add-or-subtract-1-or-2",
-       "step_title": "Add or subtract 1 or 2",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "Here are 3 white bears and 2 brown bears. How many bears are there altogether?",
+       "picture": "A picture ten frame: 3 white bears, then 2 brown bears",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-K-A1.png",
+       "source_lesson": "k-addition-add-together"
+      },
+      {
+       "id": "ADD-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.4"
+       ],
+       "prompt": "Find the missing number in 3 + □ = 10.",
+       "form_prompt": "Find the missing number in 3 + □ = 10.",
+       "help": "3 plus what makes 10? Look at the ten frame.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "3 plus what makes 10? Look at the ten frame.",
+       "picture": "A ten frame with 3 red counters and 7 empty squares",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-K-A2.png",
+       "source_lesson": "k-number-bonds-to-10"
+      },
+      {
+       "id": "ADD-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Draw the jumps back to find 8 − 6.",
+       "form_prompt": "Start at 8 on the number line. Jump back 6. What number do you land on?",
+       "help": "Find 8 on the number line. Draw 6 jumps back. Where do you land?",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two"
+       ],
+       "read_aloud": "Find 8 on the number line. Draw 6 jumps back. Where do you land?",
+       "picture": "A number line from 1 to 9 marked in 1s, no jumps drawn; 8 − 6 = □ below it",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-K-A3.png",
+       "source_lesson": "k-subtraction-counting-back"
       }
      ]
     },
@@ -360,103 +184,68 @@
      "title": "Grade 1",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G1-rung-A-1",
-       "n": 7,
+       "id": "ADD-G1-A1",
+       "n": 1,
        "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
+        "1.OA.C.6"
        ],
-       "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Find 9 − 4.",
+       "form_prompt": "Find 9 − 4.",
+       "help": "Take away. 9 take away 4. What is left?",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5",
+        "five"
        ],
-       "paper_answer": "11",
-       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-A-1.png",
-       "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
-       "step_title": "Fact families - addition and subtraction bonds within 20",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "Take away. 9 take away 4. What is left?",
+       "picture": "No picture in the lesson: 9 − 4 = □ in big type with an answer box",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G1-A1.png",
+       "source_lesson": "g1-fact-families-addition-and-subtraction-bonds-within-20"
       },
       {
-       "id": "STRAND_addition-subtraction_G1-rung-A-2",
-       "n": 8,
+       "id": "ADD-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "prompt": "Use base 10 to find 39 + 25.",
+       "form_prompt": "The picture shows 39 and 25 in tens and ones. What is 39 + 25?",
+       "help": "Use the base 10. Add 39 and 25. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64",
+        "sixty-four",
+        "sixty four"
+       ],
+       "read_aloud": "Use the base 10. Add 39 and 25. What is the total?",
+       "picture": "A tens and ones chart: 3 tens and 9 ones on the top row, 2 tens and 5 ones below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G1-A2.png",
+       "source_lesson": "g1-add-two-2-digit-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G1-A3",
+       "n": 3,
        "ccss": [
         "1.OA.A.1"
        ],
-       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
-       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
-       "form": "as on paper",
-       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Find the missing number in 9 + □ = 16.",
+       "form_prompt": "Find the missing number in 9 + □ = 16.",
+       "help": "9 plus what makes 16? Look at the bar model.",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "7",
        "accept": [
-        "12"
+        "7",
+        "seven"
        ],
-       "paper_answer": "8 + 4 = 12 apples",
-       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-A-2.png",
-       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-       "step_title": "Solve one-step word problems within 20 using bar models",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "problem": "You Do 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_G1-rung-A-3",
-       "n": 9,
-       "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
-       ],
-       "prompt": "Use the number line.",
-       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "20; 21; 22",
-       "accept": [
-        "20; 21; 22",
-        "20, 21, 22"
-       ],
-       "paper_answer": "22",
-       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-A-3.png",
-       "step": "g1-add-across-a-10",
-       "step_title": "Add across a 10",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Add_across_a_10",
-        "title": "Add across a 10",
-        "url": "/lessons/g1-add-across-a-10/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "9 plus what makes 16? Look at the bar model.",
+       "picture": "A bar model: whole bar 16 on top, parts 9 and ? below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G1-A3.png",
+       "source_lesson": "g1-solve-one-step-word-problems-within-20-using-bar-models"
       }
      ]
     },
@@ -465,102 +254,71 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G2-rung-A-1",
-       "n": 10,
-       "ccss": [
-        "2.NBT.B.5",
-        "2.NBT.B.7"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 73 − 6 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"73 − 6 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "67",
-       "accept": [
-        "67"
-       ],
-       "paper_answer": "67",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"73 − 6 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G2-rung-A-1.png",
-       "step": "g2-subtract-1s-across-a-10",
-       "step_title": "Subtract 1s across a 10",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G2_Subtract_1s_across_a_10",
-        "title": "Subtract 1s across a 10",
-        "url": "/lessons/g2-subtract-1s-across-a-10/",
-        "problem": "You Do 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_G2-rung-A-2",
-       "n": 11,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "prompt": "Ribbon A is 252 cm. Ribbon B is 109 cm. Find the difference.",
-       "form_prompt": "Ribbon A is 252 cm. Ribbon B is 109 cm. Find the difference. Difference: ___ cm",
-       "form": "as on paper",
-       "help": "Say: \"Ribbon A is 252 cm. Ribbon B is 109 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "143",
-       "accept": [
-        "143"
-       ],
-       "paper_answer": "143 cm",
-       "read_aloud": "Say: \"Ribbon A is 252 cm. Ribbon B is 109 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G2-rung-A-2.png",
-       "step": "g2-subtract-two-numbers-across-a-10",
-       "step_title": "Subtract two numbers (across a 10)",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G2_Subtract_two_numbers_across_a_10",
-        "title": "Subtract two numbers (across a 10)",
-        "url": "/lessons/g2-subtract-two-numbers-across-a-10/",
-        "problem": "You Do 6"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_G2-rung-A-3",
-       "n": 12,
+       "id": "ADD-G2-A1",
+       "n": 1,
        "ccss": [
         "2.NBT.B.6"
        ],
-       "prompt": "Find 12 + 23 + 31.",
-       "form_prompt": "Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Find 12 + 23 + 31.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Add the tens: 20 + 50 + 10.",
+       "form_prompt": "Add the tens: 20 + 50 + 10.",
+       "help": "Add the tens. 20 plus 50 plus 10. What is the total?",
+       "kind": "number",
        "choices": [],
-       "answer": "60; 6; 66",
+       "answer": "80",
        "accept": [
-        "60; 6; 66",
-        "60, 6, 66"
+        "80",
+        "eighty"
        ],
-       "paper_answer": "66",
-       "read_aloud": "Say: \"Find 12 + 23 + 31.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G2-rung-A-3.png",
-       "step": "g2-add-up-to-four-two-digit-numbers",
-       "step_title": "Add up to four two-digit numbers",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Add_up_to_four_two_digit_numbers",
-        "title": "Add up to four two-digit numbers",
-        "url": "/lessons/g2-add-up-to-four-two-digit-numbers/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Add the tens. 20 plus 50 plus 10. What is the total?",
+       "picture": "Base 10 rods: 2 tens + 5 tens + 1 ten, with plus signs between the groups",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G2-A1.png",
+       "source_lesson": "g2-add-up-to-four-two-digit-numbers"
+      },
+      {
+       "id": "ADD-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Add 256 and 137.",
+       "form_prompt": "Add 256 and 137.",
+       "help": "Add 256 and 137. Use the column method. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "393",
+       "accept": [
+        "393",
+        "three hundred ninety-three",
+        "three hundred ninety three",
+        "three hundred and ninety-three"
+       ],
+       "read_aloud": "Add 256 and 137. Use the column method. What is the total?",
+       "picture": "A column addition grid (H T O): 256 over 137, answer row empty",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G2-A2.png",
+       "source_lesson": "g2-add-two-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Subtract 46 from 374.",
+       "form_prompt": "Subtract 46 from 374.",
+       "help": "Start with 374. Subtract 46. Use the column method. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "328",
+       "accept": [
+        "328",
+        "three hundred twenty-eight",
+        "three hundred twenty eight",
+        "three hundred and twenty-eight"
+       ],
+       "read_aloud": "Start with 374. Subtract 46. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 374 over 46 lined up under the tens and ones",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G2-A3.png",
+       "source_lesson": "g2-subtract-a-2-digit-number-from-a-3-digit-number"
       }
      ]
     },
@@ -569,101 +327,74 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G3-rung-A-1",
-       "n": 13,
+       "id": "ADD-G3-A1",
+       "n": 1,
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Find the whole of the bar model.",
+       "form_prompt": "Find the whole of the bar model.",
+       "help": "The parts are 50 and 30. Find the whole.",
        "kind": "number",
        "choices": [],
-       "answer": "782",
+       "answer": "80",
        "accept": [
-        "782"
+        "80",
+        "eighty"
        ],
-       "paper_answer": "782",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G3-rung-A-1.png",
-       "step": "g3-add-two-4-digit-numbers-one-exchange",
-       "step_title": "Add two 4-digit numbers - one exchange",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "The parts are 50 and 30. Find the whole.",
+       "picture": "A bar split into parts 50 and 30, with ? over the whole bar",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-A1.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
       },
       {
-       "id": "STRAND_addition-subtraction_G3-rung-A-2",
-       "n": 14,
+       "id": "ADD-G3-A2",
+       "n": 2,
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Subtract 358 from 704.",
+       "form_prompt": "Subtract 358 from 704.",
+       "help": "Start with 704. Subtract 358. Use the column method. What is the answer?",
        "kind": "number",
        "choices": [],
-       "answer": "318",
+       "answer": "346",
        "accept": [
-        "318"
+        "346",
+        "three hundred forty-six",
+        "three hundred forty six",
+        "three hundred and forty-six"
        ],
-       "paper_answer": "318",
-       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G3-rung-A-2.png",
-       "step": "g3-subtract-two-4-digit-numbers-one-exchange",
-       "step_title": "Subtract two 4-digit numbers - one exchange",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
-        "title": "Subtract two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Start with 704. Subtract 358. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 704 over 358, answer row empty",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-A2.png",
+       "source_lesson": "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
       },
       {
-       "id": "STRAND_addition-subtraction_G3-rung-A-3",
-       "n": 15,
+       "id": "ADD-G3-A3",
+       "n": 3,
        "ccss": [
-        "3.NBT.A.2",
         "3.OA.D.8"
        ],
-       "prompt": "A school has 415 books. It buys 228 more. Find how many books it has now.",
-       "form_prompt": "A school has 415 books. It buys 228 more. Find how many books it has now. ___ books",
-       "form": "as on paper",
-       "help": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "415 + 228 = 643",
-       "accept": [
-        "415 + 228 = 643"
+       "prompt": "Check Omar's answer 487 + 312 = 699 by rounding to the nearest 100.",
+       "form_prompt": "Omar says 487 + 312 = 699. Round each number to the nearest 100. Does his answer make sense?",
+       "help": "Omar says 487 plus 312 is 699. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+       "kind": "choice",
+       "choices": [
+        "makes sense",
+        "does not make sense"
        ],
-       "paper_answer": "415 + 228 = 643 books",
-       "read_aloud": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G3-rung-A-3.png",
-       "step": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
-       "step_title": "Solve addition and subtraction word problems within 1,000 using bar models",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
-        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
-        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "problem": "Exit ticket 1"
-       }
+       "answer": "does not make sense",
+       "accept": [
+        "does not make sense",
+        "does not",
+        "no",
+        "No"
+       ],
+       "read_aloud": "Omar says 487 plus 312 is 699. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+       "picture": "A bar model: parts 487 and 312, ? over the whole; under it About □ and the choices makes sense / does not make sense",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-A3.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
       }
      ]
     },
@@ -672,103 +403,155 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G4-rung-A-1",
-       "n": 16,
+       "id": "ADD-G4-A1",
+       "n": 1,
        "ccss": [
-        "4.NBT.B.4"
+        "3.NBT.A.2"
        ],
-       "prompt": "Add. Use the columns.",
-       "form_prompt": "Add. Use the columns.",
-       "form": "as on paper",
-       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Add 476 and 358.",
+       "form_prompt": "Add 476 and 358.",
+       "help": "Add 476 and 358. Use the column method. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "36,813",
+       "answer": "834",
        "accept": [
-        "36,813",
-        "36813"
+        "834",
+        "eight hundred thirty-four",
+        "eight hundred thirty four",
+        "eight hundred and thirty-four"
        ],
-       "paper_answer": "36,813",
-       "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G4-rung-A-1.png",
-       "step": "g4-add-whole-numbers-with-more-than-four-digits",
-       "step_title": "Add whole numbers with more than four digits",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Add 476 and 358. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 476 + 358 = □ in big type worked on the squared grid",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-A1.png",
+       "source_lesson": "g4-add-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "STRAND_addition-subtraction_G4-rung-A-2",
-       "n": 17,
+       "id": "ADD-G4-A2",
+       "n": 2,
        "ccss": [
-        "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Annie says 6,811 + 1,255 = 48,066. Estimate. Circle Yes or No.",
-       "form_prompt": "Annie says 6,811 + 1,255 = 48,066. Estimate. Circle Yes or No. 7,000 + 1,000 = ___ Yes No",
-       "form": "as on paper",
-       "help": "Say: \"Annie says 6,811 + 1,255 = 48,066. Estimate. Circle Yes or No.\" Read the answer line: \"7,000 + 1,000 = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "prompt": "Subtract 2,748 from 6,203.",
+       "form_prompt": "Subtract 2,748 from 6,203.",
+       "help": "Start with 6,203. Subtract 2,748. Use the column method. What is the answer?",
        "kind": "number",
        "choices": [],
-       "answer": "8,000",
+       "answer": "3455",
        "accept": [
-        "8,000",
-        "8000"
+        "3455",
+        "3,455",
+        "3 455",
+        "three thousand four hundred fifty-five",
+        "three thousand four hundred fifty five",
+        "three thousand four hundred and fifty-five"
        ],
-       "paper_answer": "7,000 + 1,000 = 8,000",
-       "read_aloud": "Say: \"Annie says 6,811 + 1,255 = 48,066. Estimate. Circle Yes or No.\" Read the answer line: \"7,000 + 1,000 = blank Yes No\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G4-rung-A-2.png",
-       "step": "g4-round-to-check-answers",
-       "step_title": "Round to check answers",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G4_Round_to_check_answers",
-        "title": "Round to check answers",
-        "url": "/lessons/g4-round-to-check-answers/",
-        "problem": "You Do 5"
-       }
+       "read_aloud": "Start with 6,203. Subtract 2,748. Use the column method. What is the answer?",
+       "picture": "A column method grid with place value headings Th H T O, answer boxes in each column",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-A2.png",
+       "source_lesson": "g4-subtract-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "STRAND_addition-subtraction_G4-rung-A-3",
-       "n": 18,
+       "id": "ADD-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "Find the books left: 1,250 books, 380 lent, then 415 lent.",
+       "form_prompt": "Find the books left: 1,250 books, 380 lent, then 415 lent.",
+       "help": "A school has 1,250 books. It lends 380 books on Monday. It lends 415 books on Tuesday. How many books are left?",
+       "kind": "number",
+       "choices": [],
+       "answer": "455",
+       "accept": [
+        "455",
+        "four hundred fifty-five",
+        "four hundred fifty five",
+        "four hundred and fifty-five"
+       ],
+       "read_aloud": "A school has 1,250 books. It lends 380 books on Monday. It lends 415 books on Tuesday. How many books are left?",
+       "picture": "One bar for 1,250 split into 380, 415 and ?, with 1,250 bracketed over the whole",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-A3.png",
+       "source_lesson": "g4-multi-step-addition-and-subtraction-problems"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "ADD-G5-A1",
+       "n": 1,
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "4,000 − 713 = 3,999 − □",
-       "form_prompt": "4,000 − 713 = 3,999 − □ The missing number is ___",
-       "form": "as on paper",
-       "help": "Say: \"4,000 − 713 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Add 3,648 and 2,795.",
+       "form_prompt": "Add 3,648 and 2,795.",
+       "help": "Add 3,648 and 2,795. Use the column method. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "712",
+       "answer": "6443",
        "accept": [
-        "712"
+        "6443",
+        "6,443",
+        "6 443",
+        "six thousand four hundred forty-three",
+        "six thousand four hundred forty three",
+        "six thousand four hundred and forty-three"
        ],
-       "paper_answer": "712",
-       "read_aloud": "Say: \"4,000 − 713 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G4-rung-A-3.png",
-       "step": "g4-find-missing-numbers",
-       "step_title": "Find missing numbers",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Add 3,648 and 2,795. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 3,648 + 2,795 = □ written across in big type, worked in columns on the squared grid",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-A1.png",
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-A2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Find the money left: get QR 14,375 and QR 8,650, spend QR 16,000.",
+       "form_prompt": "Find the money left: get QR 14,375 and QR 8,650, spend QR 16,000.",
+       "help": "A club gets QR 14,375 in May. It gets QR 8,650 in June. Then it spends QR 16,000. How much money is left?",
+       "kind": "money",
+       "choices": [],
+       "answer": "7025",
+       "accept": [
+        "7,025",
+        "7025",
+        "7 025",
+        "QR 7,025",
+        "QR 7025",
+        "7,025 QR",
+        "7025 QR",
+        "seven thousand twenty-five",
+        "seven thousand and twenty-five"
+       ],
+       "read_aloud": "A club gets QR 14,375 in May. It gets QR 8,650 in June. Then it spends QR 16,000. How much money is left?",
+       "picture": "No picture in the lesson: the story with an answer frame QR □",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-A2.png",
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Subtract 1.275 from 4.5.",
+       "form_prompt": "Subtract 1.275 from 4.5.",
+       "help": "Start with 4 point 5. Subtract 1 point 2 7 5. Line up the decimal points. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.225",
+       "accept": [
+        "3.225",
+        "3.2250"
+       ],
+       "read_aloud": "Start with 4 point 5. Subtract 1 point 2 7 5. Line up the decimal points. What is the answer?",
+       "picture": "A place value chart (O, tenths, hundredths, thousandths): 4.5 on the top row, 1.275 below, decimal points lined up, empty answer row",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-A3.png",
+       "source_lesson": "g5-add-and-subtract-decimals"
       }
      ]
     }
@@ -782,103 +565,79 @@
      "title": "PK4",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_PK-rung-B-1",
+       "id": "ADD-PK-B1",
        "n": 1,
        "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
+        "K.CC.B.5"
        ],
-       "prompt": "Count all the counters. Circle how many.",
-       "form_prompt": "Count all the counters. Circle how many.",
-       "form": "as on paper",
-       "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
+       "prompt": "Circle how many counters there are.",
+       "form_prompt": "Choose how many counters there are.",
+       "help": "Look at the ten frame. Count the counters. Circle how many.",
+       "kind": "choice",
+       "choices": [
+        "7",
+        "8",
+        "9"
+       ],
        "answer": "8",
        "accept": [
-        "8"
+        "8",
+        "eight"
        ],
-       "paper_answer": "8",
-       "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_PK-rung-B-1.png",
-       "step": "pk-add-more",
-       "step_title": "Add more",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "PK_Add_more",
-        "title": "Add more",
-        "url": "/lessons/pk-add-more/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Look at the ten frame. Count the counters. Circle how many.",
+       "picture": "A ten frame filled five-wise with 8 red counters; yellow number cards 7, 8, 9 in a row below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-PK-B1.png",
+       "source_lesson": "pk-add-more"
       },
       {
-       "id": "STRAND_addition-subtraction_PK-rung-B-2",
+       "id": "ADD-PK-B2",
        "n": 2,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form": "as on paper",
-       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "prompt": "Circle how many balls there are now.",
+       "form_prompt": "Choose how many balls there are now.",
+       "help": "There are 3 balls. Then 4 more come. Circle how many balls there are now.",
+       "kind": "choice",
+       "choices": [
+        "4",
+        "7",
+        "3"
        ],
-       "paper_answer": "2",
-       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_PK-rung-B-2.png",
-       "step": "pk-how-many-did-i-add",
-       "step_title": "How many did I add",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "problem": "You Do 2"
-       }
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "There are 3 balls. Then 4 more come. Circle how many balls there are now.",
+       "picture": "3 balls in rows of 4, then a second group of 4 green balls in rows of 3; number cards 4, 7, 3 below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-PK-B2.png",
+       "source_lesson": "pk-add-more"
       },
       {
-       "id": "STRAND_addition-subtraction_PK-rung-B-3",
+       "id": "ADD-PK-B3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "Count the empty circles. Circle how many were taken away.",
-       "form_prompt": "Count the empty circles. Circle how many were taken away.",
-       "form": "as on paper",
-       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "prompt": "Circle how many buns are left.",
+       "form_prompt": "Choose how many buns are left.",
+       "help": "There were 9 buns. 3 buns were taken away. Circle how many buns are left.",
+       "kind": "choice",
+       "choices": [
+        "3",
+        "6",
+        "9"
        ],
-       "paper_answer": "2",
-       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_PK-rung-B-3.png",
-       "step": "pk-how-many-did-i-take-away",
-       "step_title": "How many did I take away",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "problem": "You Do 1"
-       }
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "There were 9 buns. 3 buns were taken away. Circle how many buns are left.",
+       "picture": "A big plate of 9 buns in rows of 4, the last 3 crossed out; number cards 3, 6, 9 beside it",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-PK-B3.png",
+       "source_lesson": "pk-take-away"
       }
      ]
     },
@@ -887,101 +646,67 @@
      "title": "Kindergarten",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_K-rung-B-1",
-       "n": 4,
+       "id": "ADD-K-B1",
+       "n": 1,
        "ccss": [
-        "K.OA.A.4"
+        "K.OA.A.1"
        ],
-       "prompt": "The whole is 10. One part is 4. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10 Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 10",
-       "accept": [
-        "6; 10",
-        "6, 10"
-       ],
-       "paper_answer": "6",
-       "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_K-rung-B-1.png",
-       "step": "k-number-bonds-to-10",
-       "step_title": "Number bonds to 10",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "K_Number_bonds_to_10",
-        "title": "Number bonds to 10",
-        "url": "/lessons/k-number-bonds-to-10/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_K-rung-B-2",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.2"
-       ],
-       "prompt": "First there were 4. Then 3 more. How many now?",
-       "form_prompt": "First there were 4. Then 3 more. How many now? 4 + 3 = ___",
-       "form": "as on paper",
-       "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Count how many bears there are altogether.",
+       "form_prompt": "Count how many bears there are altogether.",
+       "help": "Here are 5 white bears and 2 brown bears. How many bears are there altogether?",
        "kind": "number",
        "choices": [],
        "answer": "7",
        "accept": [
-        "7"
+        "7",
+        "seven"
        ],
-       "paper_answer": "7",
-       "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_K-rung-B-2.png",
-       "step": "k-addition-add-more",
-       "step_title": "Addition - add more",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "K_Addition_add_more",
-        "title": "Addition - add more",
-        "url": "/lessons/k-addition-add-more/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Here are 5 white bears and 2 brown bears. How many bears are there altogether?",
+       "picture": "A picture ten frame: 5 white bears, then 2 brown bears",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-K-B1.png",
+       "source_lesson": "k-addition-add-together"
       },
       {
-       "id": "STRAND_addition-subtraction_K-rung-B-3",
-       "n": 6,
+       "id": "ADD-K-B2",
+       "n": 2,
        "ccss": [
-        "K.OA.A.5"
+        "K.OA.A.4"
        ],
-       "prompt": "Use the number line. Complete the subtraction.",
-       "form_prompt": "Use the number line. Complete the subtraction. 5 − 1 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Find the missing number in 6 + □ = 10.",
+       "form_prompt": "Find the missing number in 6 + □ = 10.",
+       "help": "6 plus what makes 10? Look at the ten frame.",
        "kind": "number",
        "choices": [],
        "answer": "4",
        "accept": [
-        "4"
+        "4",
+        "four"
        ],
-       "paper_answer": "5 − 1 = 4",
-       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_K-rung-B-3.png",
-       "step": "k-add-or-subtract-1-or-2",
-       "step_title": "Add or subtract 1 or 2",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "6 plus what makes 10? Look at the ten frame.",
+       "picture": "A ten frame with 6 red counters and 4 empty squares",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-K-B2.png",
+       "source_lesson": "k-number-bonds-to-10"
+      },
+      {
+       "id": "ADD-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Draw the jumps back to find 9 − 6.",
+       "form_prompt": "Start at 9 on the number line. Jump back 6. What number do you land on?",
+       "help": "Find 9 on the number line. Draw 6 jumps back. Where do you land?",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three"
+       ],
+       "read_aloud": "Find 9 on the number line. Draw 6 jumps back. Where do you land?",
+       "picture": "A number line from 2 to 10 marked in 1s, no jumps drawn; 9 − 6 = □ below it",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-K-B3.png",
+       "source_lesson": "k-subtraction-counting-back"
       }
      ]
     },
@@ -990,103 +715,68 @@
      "title": "Grade 1",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G1-rung-B-1",
-       "n": 7,
+       "id": "ADD-G1-B1",
+       "n": 1,
        "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
+        "1.OA.C.6"
        ],
-       "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Find 10 − 6.",
+       "form_prompt": "Find 10 − 6.",
+       "help": "Take away. 10 take away 6. What is left?",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4",
+        "four"
        ],
-       "paper_answer": "11",
-       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-B-1.png",
-       "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
-       "step_title": "Fact families - addition and subtraction bonds within 20",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "Take away. 10 take away 6. What is left?",
+       "picture": "No picture in the lesson: 10 − 6 = □ in big type with an answer box",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G1-B1.png",
+       "source_lesson": "g1-fact-families-addition-and-subtraction-bonds-within-20"
       },
       {
-       "id": "STRAND_addition-subtraction_G1-rung-B-2",
-       "n": 8,
+       "id": "ADD-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "prompt": "Use base 10 to find 47 + 36.",
+       "form_prompt": "The picture shows 47 and 36 in tens and ones. What is 47 + 36?",
+       "help": "Use the base 10. Add 47 and 36. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83",
+        "eighty-three",
+        "eighty three"
+       ],
+       "read_aloud": "Use the base 10. Add 47 and 36. What is the total?",
+       "picture": "A tens and ones chart: 4 tens and 7 ones on the top row, 3 tens and 6 ones below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G1-B2.png",
+       "source_lesson": "g1-add-two-2-digit-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G1-B3",
+       "n": 3,
        "ccss": [
         "1.OA.A.1"
        ],
-       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
-       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
-       "form": "as on paper",
-       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Find the missing number in 6 + □ = 14.",
+       "form_prompt": "Find the missing number in 6 + □ = 14.",
+       "help": "6 plus what makes 14? Look at the bar model.",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "8",
        "accept": [
-        "14"
+        "8",
+        "eight"
        ],
-       "paper_answer": "9 + 5 = 14 apples",
-       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-B-2.png",
-       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-       "step_title": "Solve one-step word problems within 20 using bar models",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "problem": "You Do 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_G1-rung-B-3",
-       "n": 9,
-       "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
-       ],
-       "prompt": "Complete the additions.",
-       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "21; 22; 25; 23",
-       "accept": [
-        "21; 22; 25; 23",
-        "21, 22, 25, 23"
-       ],
-       "paper_answer": "23",
-       "read_aloud": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-B-3.png",
-       "step": "g1-add-across-a-10",
-       "step_title": "Add across a 10",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Add_across_a_10",
-        "title": "Add across a 10",
-        "url": "/lessons/g1-add-across-a-10/",
-        "problem": "You Do 6"
-       }
+       "read_aloud": "6 plus what makes 14? Look at the bar model.",
+       "picture": "A bar model: whole bar 14 on top, parts 6 and ? below",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G1-B3.png",
+       "source_lesson": "g1-solve-one-step-word-problems-within-20-using-bar-models"
       }
      ]
     },
@@ -1095,101 +785,71 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G2-rung-B-1",
-       "n": 10,
-       "ccss": [
-        "2.NBT.B.5",
-        "2.NBT.B.7"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 83 − 4 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"83 − 4 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "79",
-       "accept": [
-        "79"
-       ],
-       "paper_answer": "79",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"83 − 4 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G2-rung-B-1.png",
-       "step": "g2-subtract-1s-across-a-10",
-       "step_title": "Subtract 1s across a 10",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G2_Subtract_1s_across_a_10",
-        "title": "Subtract 1s across a 10",
-        "url": "/lessons/g2-subtract-1s-across-a-10/",
-        "problem": "You Do 1"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_G2-rung-B-2",
-       "n": 11,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "prompt": "Ribbon A is 232 cm. Ribbon B is 109 cm. Find the difference.",
-       "form_prompt": "Ribbon A is 232 cm. Ribbon B is 109 cm. Find the difference. Difference: ___ cm",
-       "form": "as on paper",
-       "help": "Say: \"Ribbon A is 232 cm. Ribbon B is 109 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "123",
-       "accept": [
-        "123"
-       ],
-       "paper_answer": "123 cm",
-       "read_aloud": "Say: \"Ribbon A is 232 cm. Ribbon B is 109 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G2-rung-B-2.png",
-       "step": "g2-subtract-two-numbers-across-a-10",
-       "step_title": "Subtract two numbers (across a 10)",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G2_Subtract_two_numbers_across_a_10",
-        "title": "Subtract two numbers (across a 10)",
-        "url": "/lessons/g2-subtract-two-numbers-across-a-10/",
-        "problem": "You Do 6"
-       }
-      },
-      {
-       "id": "STRAND_addition-subtraction_G2-rung-B-3",
-       "n": 12,
+       "id": "ADD-G2-B1",
+       "n": 1,
        "ccss": [
         "2.NBT.B.6"
        ],
-       "prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80",
-       "form_prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80 (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Circle True or False. 20 + 30 + 10 + 20 = 80\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Add the tens: 60 + 10 + 20.",
+       "form_prompt": "Add the tens: 60 + 10 + 20.",
+       "help": "Add the tens. 60 plus 10 plus 20. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "90",
        "accept": [
-        "1"
+        "90",
+        "ninety"
        ],
-       "paper_answer": "True: 8 tens = 80",
-       "read_aloud": "Say: \"Circle True or False. 20 + 30 + 10 + 20 = 80\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G2-rung-B-3.png",
-       "step": "g2-add-up-to-four-two-digit-numbers",
-       "step_title": "Add up to four two-digit numbers",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Add_up_to_four_two_digit_numbers",
-        "title": "Add up to four two-digit numbers",
-        "url": "/lessons/g2-add-up-to-four-two-digit-numbers/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "Add the tens. 60 plus 10 plus 20. What is the total?",
+       "picture": "Base 10 rods: 6 tens + 1 ten + 2 tens, with plus signs between the groups",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G2-B1.png",
+       "source_lesson": "g2-add-up-to-four-two-digit-numbers"
+      },
+      {
+       "id": "ADD-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Add 418 and 265.",
+       "form_prompt": "Add 418 and 265.",
+       "help": "Add 418 and 265. Use the column method. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "683",
+       "accept": [
+        "683",
+        "six hundred eighty-three",
+        "six hundred eighty three",
+        "six hundred and eighty-three"
+       ],
+       "read_aloud": "Add 418 and 265. Use the column method. What is the total?",
+       "picture": "A column addition grid (H T O): 418 over 265, answer row empty",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G2-B2.png",
+       "source_lesson": "g2-add-two-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Subtract 38 from 471.",
+       "form_prompt": "Subtract 38 from 471.",
+       "help": "Start with 471. Subtract 38. Use the column method. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "433",
+       "accept": [
+        "433",
+        "four hundred thirty-three",
+        "four hundred thirty three",
+        "four hundred and thirty-three"
+       ],
+       "read_aloud": "Start with 471. Subtract 38. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 471 over 38 lined up under the tens and ones",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G2-B3.png",
+       "source_lesson": "g2-subtract-a-2-digit-number-from-a-3-digit-number"
       }
      ]
     },
@@ -1198,101 +858,74 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G3-rung-B-1",
-       "n": 13,
+       "id": "ADD-G3-B1",
+       "n": 1,
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Find the whole of the bar model.",
+       "form_prompt": "Find the whole of the bar model.",
+       "help": "The parts are 40 and 50. Find the whole.",
        "kind": "number",
        "choices": [],
-       "answer": "437",
+       "answer": "90",
        "accept": [
-        "437"
+        "90",
+        "ninety"
        ],
-       "paper_answer": "437",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G3-rung-B-1.png",
-       "step": "g3-add-two-4-digit-numbers-one-exchange",
-       "step_title": "Add two 4-digit numbers - one exchange",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "The parts are 40 and 50. Find the whole.",
+       "picture": "A bar split into parts 40 and 50, with ? over the whole bar",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-B1.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
       },
       {
-       "id": "STRAND_addition-subtraction_G3-rung-B-2",
-       "n": 14,
+       "id": "ADD-G3-B2",
+       "n": 2,
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Subtract 476 from 803.",
+       "form_prompt": "Subtract 476 from 803.",
+       "help": "Start with 803. Subtract 476. Use the column method. What is the answer?",
        "kind": "number",
        "choices": [],
-       "answer": "157",
+       "answer": "327",
        "accept": [
-        "157"
+        "327",
+        "three hundred twenty-seven",
+        "three hundred twenty seven",
+        "three hundred and twenty-seven"
        ],
-       "paper_answer": "157",
-       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G3-rung-B-2.png",
-       "step": "g3-subtract-two-4-digit-numbers-one-exchange",
-       "step_title": "Subtract two 4-digit numbers - one exchange",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
-        "title": "Subtract two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "Start with 803. Subtract 476. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 803 over 476, answer row empty",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-B2.png",
+       "source_lesson": "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
       },
       {
-       "id": "STRAND_addition-subtraction_G3-rung-B-3",
-       "n": 15,
+       "id": "ADD-G3-B3",
+       "n": 3,
        "ccss": [
-        "3.NBT.A.2",
         "3.OA.D.8"
        ],
-       "prompt": "A school has 405 books. It buys 218 more. Find how many books it has now.",
-       "form_prompt": "A school has 405 books. It buys 218 more. Find how many books it has now. ___ books",
-       "form": "as on paper",
-       "help": "Say: \"A school has 405 books. It buys 218 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "405 + 218 = 623",
-       "accept": [
-        "405 + 218 = 623"
+       "prompt": "Check Omar's answer 296 + 405 = 601 by rounding to the nearest 100.",
+       "form_prompt": "Omar says 296 + 405 = 601. Round each number to the nearest 100. Does his answer make sense?",
+       "help": "Omar says 296 plus 405 is 601. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+       "kind": "choice",
+       "choices": [
+        "makes sense",
+        "does not make sense"
        ],
-       "paper_answer": "405 + 218 = 623 books",
-       "read_aloud": "Say: \"A school has 405 books. It buys 218 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G3-rung-B-3.png",
-       "step": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
-       "step_title": "Solve addition and subtraction word problems within 1,000 using bar models",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
-        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
-        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
-        "problem": "Exit ticket 1"
-       }
+       "answer": "does not make sense",
+       "accept": [
+        "does not make sense",
+        "does not",
+        "no",
+        "No"
+       ],
+       "read_aloud": "Omar says 296 plus 405 is 601. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+       "picture": "A bar model: parts 296 and 405, ? over the whole; under it About □ and the choices makes sense / does not make sense",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G3-B3.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
       }
      ]
     },
@@ -1301,107 +934,160 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "STRAND_addition-subtraction_G4-rung-B-1",
-       "n": 16,
+       "id": "ADD-G4-B1",
+       "n": 1,
        "ccss": [
-        "4.NBT.B.4"
+        "3.NBT.A.2"
        ],
-       "prompt": "Add. Use the columns.",
-       "form_prompt": "Add. Use the columns.",
-       "form": "as on paper",
-       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Add 587 and 265.",
+       "form_prompt": "Add 587 and 265.",
+       "help": "Add 587 and 265. Use the column method. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "68,647",
+       "answer": "852",
        "accept": [
-        "68,647",
-        "68647"
+        "852",
+        "eight hundred fifty-two",
+        "eight hundred fifty two",
+        "eight hundred and fifty-two"
        ],
-       "paper_answer": "68,647",
-       "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G4-rung-B-1.png",
-       "step": "g4-add-whole-numbers-with-more-than-four-digits",
-       "step_title": "Add whole numbers with more than four digits",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G4_Add_whole_numbers_more_than_four_digits",
-        "title": "Add whole numbers with more than four digits",
-        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Add 587 and 265. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 587 + 265 = □ in big type worked on the squared grid",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-B1.png",
+       "source_lesson": "g4-add-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "STRAND_addition-subtraction_G4-rung-B-2",
-       "n": 17,
+       "id": "ADD-G4-B2",
+       "n": 2,
        "ccss": [
-        "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Annie says 6,921 + 1,145 = 38,066. Estimate. Circle Yes or No.",
-       "form_prompt": "Annie says 6,921 + 1,145 = 38,066. Estimate. Circle Yes or No. 7,000 + 1,000 = ___ Yes No",
-       "form": "as on paper",
-       "help": "Say: \"Annie says 6,921 + 1,145 = 38,066. Estimate. Circle Yes or No.\" Read the answer line: \"7,000 + 1,000 = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "prompt": "Subtract 3,586 from 7,042.",
+       "form_prompt": "Subtract 3,586 from 7,042.",
+       "help": "Start with 7,042. Subtract 3,586. Use the column method. What is the answer?",
        "kind": "number",
        "choices": [],
-       "answer": "8,000",
+       "answer": "3456",
        "accept": [
-        "8,000",
-        "8000"
+        "3456",
+        "3,456",
+        "3 456",
+        "three thousand four hundred fifty-six",
+        "three thousand four hundred fifty six",
+        "three thousand four hundred and fifty-six"
        ],
-       "paper_answer": "7,000 + 1,000 = 8,000",
-       "read_aloud": "Say: \"Annie says 6,921 + 1,145 = 38,066. Estimate. Circle Yes or No.\" Read the answer line: \"7,000 + 1,000 = blank Yes No\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G4-rung-B-2.png",
-       "step": "g4-round-to-check-answers",
-       "step_title": "Round to check answers",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G4_Round_to_check_answers",
-        "title": "Round to check answers",
-        "url": "/lessons/g4-round-to-check-answers/",
-        "problem": "You Do 5"
-       }
+       "read_aloud": "Start with 7,042. Subtract 3,586. Use the column method. What is the answer?",
+       "picture": "A column method grid with place value headings Th H T O, answer boxes in each column",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-B2.png",
+       "source_lesson": "g4-subtract-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "STRAND_addition-subtraction_G4-rung-B-3",
-       "n": 18,
+       "id": "ADD-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "Find the eggs left: 2,340 eggs, 1,125 sold, then 460 sold.",
+       "form_prompt": "Find the eggs left: 2,340 eggs, 1,125 sold, then 460 sold.",
+       "help": "A farm has 2,340 eggs. It sells 1,125 eggs on Monday. It sells 460 eggs on Tuesday. How many eggs are left?",
+       "kind": "number",
+       "choices": [],
+       "answer": "755",
+       "accept": [
+        "755",
+        "seven hundred fifty-five",
+        "seven hundred fifty five",
+        "seven hundred and fifty-five"
+       ],
+       "read_aloud": "A farm has 2,340 eggs. It sells 1,125 eggs on Monday. It sells 460 eggs on Tuesday. How many eggs are left?",
+       "picture": "One bar for 2,340 split into 1,125, 460 and ?, with 2,340 bracketed over the whole",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G4-B3.png",
+       "source_lesson": "g4-multi-step-addition-and-subtraction-problems"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "ADD-G5-B1",
+       "n": 1,
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "4,000 − 523 = 3,999 − □",
-       "form_prompt": "4,000 − 523 = 3,999 − □ The missing number is ___",
-       "form": "as on paper",
-       "help": "Say: \"4,000 − 523 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Add 5,476 and 1,858.",
+       "form_prompt": "Add 5,476 and 1,858.",
+       "help": "Add 5,476 and 1,858. Use the column method. What is the total?",
        "kind": "number",
        "choices": [],
-       "answer": "522",
+       "answer": "7334",
        "accept": [
-        "522"
+        "7334",
+        "7,334",
+        "7 334",
+        "seven thousand three hundred thirty-four",
+        "seven thousand three hundred thirty four",
+        "seven thousand three hundred and thirty-four"
        ],
-       "paper_answer": "522",
-       "read_aloud": "Say: \"4,000 − 523 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G4-rung-B-3.png",
-       "step": "g4-find-missing-numbers",
-       "step_title": "Find missing numbers",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Add 5,476 and 1,858. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 5,476 + 1,858 = □ written across in big type, worked in columns on the squared grid",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-B1.png",
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-B2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Find the money left: get QR 11,860 and QR 9,540, spend QR 13,500.",
+       "form_prompt": "Find the money left: get QR 11,860 and QR 9,540, spend QR 13,500.",
+       "help": "A shop gets QR 11,860 in May. It gets QR 9,540 in June. Then it spends QR 13,500. How much money is left?",
+       "kind": "money",
+       "choices": [],
+       "answer": "7900",
+       "accept": [
+        "7,900",
+        "7900",
+        "7 900",
+        "QR 7,900",
+        "QR 7900",
+        "7,900 QR",
+        "7900 QR",
+        "seven thousand nine hundred"
+       ],
+       "read_aloud": "A shop gets QR 11,860 in May. It gets QR 9,540 in June. Then it spends QR 13,500. How much money is left?",
+       "picture": "No picture in the lesson: the story with an answer frame QR □",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-B2.png",
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Subtract 2.648 from 7.3.",
+       "form_prompt": "Subtract 2.648 from 7.3.",
+       "help": "Start with 7 point 3. Subtract 2 point 6 4 8. Line up the decimal points. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4.652",
+       "accept": [
+        "4.652",
+        "4.6520"
+       ],
+       "read_aloud": "Start with 7 point 3. Subtract 2 point 6 4 8. Line up the decimal points. What is the answer?",
+       "picture": "A place value chart (O, tenths, hundredths, thousandths): 7.3 on the top row, 2.648 below, decimal points lined up, empty answer row",
+       "image": "/lessons/tests/strand-addition-subtraction/paper/ADD-G5-B3.png",
+       "source_lesson": "g5-add-and-subtract-decimals"
       }
      ]
     }
    ]
   }
- }
+ },
+ "title": "Strand placement test: Addition and Subtraction",
+ "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand."
 }

@@ -1,0 +1,114 @@
+{
+ "warm-2": {
+  "goal": "We find: 5 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "km to m is big to small, so multiply.",
+   "So 5 km = 5 × 1,000 = 5,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 5,000 ÷ 1,000 = 5.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Big to small: multiply.",
+   "5 km = 5,000 m."
+  ],
+  "answer": "5 km = 5,000 m."
+ },
+ "pre-2": {
+  "goal": "We find: a common factor of 6 and 9.",
+  "steps": [
+   "Factors of 6: 1, 2, 3, 6.",
+   "Factors of 9: 1, 3, 9.",
+   "Ring the numbers in both lists: 1 and 3.",
+   "1 is a factor of every number. Look at the other one.",
+   "So a common factor of 6 and 9 is 3."
+  ],
+  "why": "3 × 2 = 6 and 3 × 3 = 9, so 3 divides both.",
+  "say": [
+   "A common factor divides both.",
+   "3 × 2 = 6.",
+   "3 × 3 = 9."
+  ],
+  "answer": "A common factor of 6 and 9 is 3."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "warm-3": {
+  "goal": "We find: 4,826 + 3,597.",
+  "steps": [
+   "Write 4,826 and 3,597 in a chart, ones under ones.",
+   "Ones: 6 + 7 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 9 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 8 + 5 + the exchanged 1 = 14. Write 4, exchange 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8.",
+   "So 4,826 + 3,597 = 8,423."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange three times.",
+   "4,826 + 3,597 = 8,423."
+  ],
+  "answer": "4,826 + 3,597 = 8,423."
+ },
+ "exit-0": {
+  "goal": "We find: red : yellow, then yellow : red.",
+  "steps": [
+   "For every 4 red, there are 5 yellow. Draw 1 group.",
+   "red : yellow: write the red number first. 4 : 5.",
+   "yellow : red: write the yellow number first. 5 : 4.",
+   "So red : yellow = 4 : 5 and yellow : red = 5 : 4."
+  ],
+  "why": "The order of the words is the order of the numbers.",
+  "say": [
+   "4 red, 5 yellow.",
+   "Red first: 4 : 5.",
+   "Yellow first: 5 : 4."
+  ],
+  "answer": "red : yellow = 4 : 5; yellow : red = 5 : 4",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many times as many 8 is as 4.",
+  "steps": [
+   "Draw a long bar for 8. Draw a bar for 4.",
+   "Count in 4s to 8: 4, 8. That is 2.",
+   "So 8 is 2 times as many as 4."
+  ],
+  "why": "4 × 2 = 8.",
+  "say": [
+   "Times as many means multiply.",
+   "4 × 2 = 8.",
+   "8 is 2 times as many."
+  ],
+  "answer": "8 is 2 times as many as 4."
+ },
+ "warm-1": {
+  "goal": "We find: 3/5 + 1/5.",
+  "steps": [
+   "Shade 3 fifths and then 1 fifth more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 3 + 1 = 4: 3/5 + 1/5 = 4/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5"
+ }
+}

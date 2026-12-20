@@ -2,8 +2,8 @@
 Sources: WRM Y5 Summer Block 3 (Decimals) Step 6 teaching slides, worksheet, answers, TA pre-teach and its Guide D
 teaching guide (Curriculum Hub). Line up the decimal points, write a placeholder 0 in an empty place (2.5 = 2.50: the
 same value), then add from the smallest place and exchange at 10, as with the same number of decimal places. Biggest
-error: lining up the last digits on the right (Filip). Pictures are our own: place value column charts with the points
-lined up and placeholder zeros in orange; Tiny's working lined up on the right. Test formats: column addition, multiple
+error: lining up the last digits on the right (Faisal). Pictures are our own: place value column charts with the points
+lined up and placeholder zeros in orange; Rania's working lined up on the right. Test formats: column addition, multiple
 choice, True / False with "Explain", missing digits, multi-step problems with their own working grid. Year build yb68."""
 from defs._yb68_dec import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices, cq, col,
                             wrong_cols, PVC, PVC3, PVT)
@@ -46,8 +46,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Add. Line up the decimal points.", svg=col("3.02", "1.6"), work=fr("3.02 + 1.6 = {B}"), a="4.62"),
-        dict(prompt="Tiny adds 13.8 + 1.95 like this. Circle True or False. Explain.", svg=wrong_cols(["13.8", "1.95"], "3.33"),
-             work=TF + fr("13.8 + 1.95 = {B}"), a="False. Tiny lined up the last digits. Points under points: 13.80 + 1.95 = 15.75."),
+        dict(prompt="Rania adds 13.8 + 1.95 like this. Circle True or False. Explain.", svg=wrong_cols(["13.8", "1.95"], "3.33"),
+             work=TF + fr("13.8 + 1.95 = {B}"), a="False. Rania lined up the last digits. Points under points: 13.80 + 1.95 = 15.75."),
         dict(prompt="Add. Write a placeholder 0.", svg=col("14.82", "3.7", span=(1, -2)), work=fr("14.82 + 3.7 = {B}"), a="18.52"),
         dict(prompt="Find 2.5 + 3.16. Circle the answer.", work=mc(["5.66", "3.41", "5.21", "2.816"]), a="a) 5.66"),
     ],
@@ -86,16 +86,16 @@ L["guide"] = guide(
            "“Is it 10 or more? Do we exchange?”"],
     routine="Line up the points. Write the placeholder 0. Add from the smallest place. 10 or more? Exchange. Drop the point down. Check.",
     route=["Line up the decimal points.", "Fill the empty place with 0: 1.4 = 1.40.", "Build both numbers with counters.",
-           "Add from the smallest place; exchange at 10.", "Bring the point straight down.", "Only then: Tiny's mistake, cards, missing digits."],
+           "Add from the smallest place; exchange at 10.", "Bring the point straight down.", "Only then: Rania's mistake, cards, missing digits."],
     ido_watch=["<b>Lines up the last digits:</b> “Points under points. Where is the tenths place?”",
                "<b>Thinks 2.50 is bigger than 2.5:</b> “0 hundredths add nothing. Show both on the chart.”"],
     talk="Partner A lines up the points and writes the placeholder 0. Partner B adds and says each place. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Where is the point in each row? Are they in 1 column?”", "<b>Circles 3.41:</b> “That lines up 25 and 316. Line up the points.”"],
+    wedo_watch=["<b>Agrees with Rania:</b> “Where is the point in each row? Are they in 1 column?”", "<b>Circles 3.41:</b> “That lines up 25 and 316. Line up the points.”"],
     stuck="Give a place value chart and counters. Build both numbers, write the 0 in the empty place, put the counters together and exchange.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Column problems are on grid paper: 1 digit in each square.",
     skip="Protect: line up the points, placeholder 0, add, exchange. Leave 3 numbers (★★ 5), the cards and the missing digits (★★★) until 2 numbers are secure.",
     exits=["4.26 (placeholder, no exchange).", "12.49 (placeholder, exchange across tenths)."],
-    show="Show Tiny's 13.8 + 1.95 lined up on the right. “What has Tiny done wrong? Line it up and add.” 15.75.",
+    show="Show Rania's 13.8 + 1.95 lined up on the right. “What has Rania done wrong? Line it up and add.” 15.75.",
     stems="“I write a 0 as a placeholder.” “2.5 is the same as 2.50.” “10 tenths make 1 one, so I exchange.”",
     support="Place value chart and counters, squared paper, highlighters for the point column, a cover-up card.",
 )
@@ -131,8 +131,8 @@ attach(L, {
     "wedo": [
         N("In this problem we add with a placeholder.", "1.6 = 1.60. 2 + 0 = 2, 0 + 6 = 6, 3 + 1 = 4: 4.62.", ["Line up the points.", "Write 0.", "Add."],
           "Frame: “1.6 is the same as 1.60.”", "Counters in the chart.", "Writing 3.18 (1.6 lined up on the right). Response: “Points under points.”", tools=[PVC(3.02)]),
-        N("In this problem we spot Tiny's mistake.", "Tiny lined up the last digits, so tenths went under hundredths. Points under points: 13.80 + 1.95 = 15.75.",
-          ["Look at the points: not in 1 column.", "Circle False.", "Line up and add: 15.75."], "Frame: “Tiny lined up the ___, not the points.”",
+        N("In this problem we spot Rania's mistake.", "Rania lined up the last digits, so tenths went under hundredths. Points under points: 13.80 + 1.95 = 15.75.",
+          ["Look at the points: not in 1 column.", "Circle False.", "Line up and add: 15.75."], "Frame: “Rania lined up the ___, not the points.”",
           "Highlight each point. Are they in 1 column?", "Circling True. Response: “Is the 8 in the same place as the 9?”", tools=[PVT(13.8)]),
         N("In this problem we add with a placeholder.", "14.82 + 3.70: 2 hundredths, 8 + 7 = 15 tenths, exchange; 4 + 3 + 1 = 8, 1 ten. 18.52.",
           ["Points in 1 column.", "Write 3.70.", "Add and exchange."], "Frame: “3.7 is the same as 3.70.”",
@@ -229,8 +229,8 @@ _add_support(L, {
     "wedo": [
         _s("3.02", "1.6", "4.62"),
         _sup(["Build 13.8 and 1.95 on a T O t h chart, points in 1 column.", "Put the counters together and exchange: 15.75.",
-              "Tiny's way puts 8 tenths with 5 hundredths: different places."],
-             ["Draw Tiny's columns. Circle the 2 points: not in 1 column.", "Draw it again with points under points."],
+              "Rania's way puts 8 tenths with 5 hundredths: different places."],
+             ["Draw Rania's columns. Circle the 2 points: not in 1 column.", "Draw it again with points under points."],
              "“We add tenths to tenths. Line up the points, not the last digits.”", [CA("13.8", "1.95"), PVT("13.8"), PVT("1.95")]),
         _s("14.82", "3.7", "18.52", True),
         _s("2.5", "3.16", "5.66"),

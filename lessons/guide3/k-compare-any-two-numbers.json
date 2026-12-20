@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's watch out for traps.", "ask": "Which sign: <, > or =?", "look_for": {"right": "79 < 80 · 100 > 93", "mistake": "Says 79 > 80 because 9 > 0."}},
   {"n": 11, "say": "Let's compare 19 and 41.", "ask": "Which sign: <, > or =?", "look_for": {"right": "19 < 41", "mistake": "Writes > because 9 > 1."}},
   {"n": 12, "say": "Let's compare without a picture.", "ask": "Which sign: <, > or =?", "look_for": {"right": "75 < 86 · 75 > 68", "mistake": "Writes 75 < 68 (8 > 5)."}},
-  {"n": 13, "say": "Let's check what Tiny says.", "ask": "Is Tiny right?", "look_for": {"right": "False. Compare the tens first: 1 ten < 4 tens, so 19 < 41.", "mistake": "Thinks 19 > 41 because 9 > 1."}},
+  {"n": 13, "say": "Let's check what Tamim says.", "ask": "Is Tamim right?", "look_for": {"right": "False. Compare the tens first: 1 ten < 4 tens, so 19 < 41.", "mistake": "Thinks 19 > 41 because 9 > 1."}},
   {"n": 14, "say": "Let's choose the true sentence.", "ask": "Which is true?", "look_for": {"right": "b) 51 > 24", "mistake": "Circles a): reads < as greater than."}},
   {"n": 15, "say": "Turn to page 4 and start at the star.", "ask": "Which sign: <, > or =?", "look_for": {"right": "30 < 60", "mistake": "2: writes 48 > 84: looks at the ones first."}},
   {"n": 16, "say": "Bundles are tens.", "ask": "What is your answer?", "look_for": {"right": "37 < 52", "mistake": "Writing &gt; because 7 &gt; 2."}},

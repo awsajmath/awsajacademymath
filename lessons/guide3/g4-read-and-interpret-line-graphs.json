@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Go up from week 4 to the line, then across.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Wafa right?",
    "look_for": {
     "right": "No. At week 4 it is 70 cm.",
-    "mistake": "Agrees with Tiny: does not rule a line."
+    "mistake": "Agrees with Wafa: does not rule a line."
    }
   },
   {

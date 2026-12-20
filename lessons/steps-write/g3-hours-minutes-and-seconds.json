@@ -1,0 +1,370 @@
+{
+ "pre-0": {
+  "goal": "We find: how many minutes are in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So there are 60 minutes in 1 hour."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour."
+ },
+ "ido-0": {
+  "goal": "We find: 3 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 3 bars of 60.",
+   "3 groups of 60: 3 × 60 = 180.",
+   "So 3 minutes = 180 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "3 × 60 = 180.",
+   "It is 180 seconds."
+  ],
+  "answer": "3 minutes = 180 seconds."
+ },
+ "ido-1": {
+  "goal": "We find: 360 seconds in minutes.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw a bar of 360. Cut off 60 at a time.",
+   "How many 60s make 360? 360 ÷ 60 = 6.",
+   "So 360 seconds = 6 minutes."
+  ],
+  "why": "6 minutes is 6 × 60 = 360 seconds.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "360 ÷ 60 = 6.",
+   "It is 6 minutes."
+  ],
+  "answer": "360 seconds = 6 minutes."
+ },
+ "ido-2": {
+  "goal": "We find: the time 52 minutes after 11:49.",
+  "steps": [
+   "Start at 11:49.",
+   "Jump on 11 minutes to 12:00.",
+   "Jump on 41 more minutes to 12:41.",
+   "So 52 minutes later it is 12:41."
+  ],
+  "why": "From 11:49 to 12:41 is 52 minutes.",
+  "say": [
+   "Start at 11:49.",
+   "Jump to the o’clock first.",
+   "It ends at 12:41."
+  ],
+  "answer": "52 minutes later it is 12:41."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 4 bars of 60.",
+   "4 groups of 60: 4 × 60 = 240.",
+   "So 4 hours = 240 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 4 hours is 4 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "4 × 60 = 240.",
+   "It is 240 minutes."
+  ],
+  "answer": "4 hours = 240 minutes."
+ },
+ "wedo-1": {
+  "goal": "We decide: which time is longer.",
+  "steps": [
+   "Change to one unit: minutes.",
+   "1 hour is 60 minutes: 3 × 60 = 180.",
+   "Compare 200 and 180. 200 is greater.",
+   "So circle 200 minutes."
+  ],
+  "why": "3 hours is 180 minutes, and 200 > 180.",
+  "say": [
+   "Change to one unit.",
+   "3 hours is 180 minutes.",
+   "200 minutes is longer."
+  ],
+  "answer": "200 minutes is longer."
+ },
+ "wedo-2": {
+  "goal": "We find: the time 52 minutes after 11:49.",
+  "steps": [
+   "Start at 11:49.",
+   "Jump on 11 minutes to 12:00.",
+   "Jump on 41 more minutes to 12:41.",
+   "So the time is 12:41. Draw the hands at 12:41."
+  ],
+  "why": "From 11:49 to 12:41 is 52 minutes.",
+  "say": [
+   "Start at 11:49.",
+   "Jump to the o’clock first.",
+   "It ends at 12:41."
+  ],
+  "answer": "The time is 12:41."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1 minute 100 seconds?",
+  "steps": [
+   "The second hand goes round once in 1 minute.",
+   "Count in 5s round the clock: 5, 10 ... 60.",
+   "60 is not 100. Time does not count in 100s.",
+   "So circle False. 1 minute = 60 seconds."
+  ],
+  "why": "Once round the clock is 60 seconds, not 100.",
+  "say": [
+   "Time is not in 100s.",
+   "1 minute is 60 seconds.",
+   "It is false."
+  ],
+  "answer": "False. 1 minute = 60 seconds."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 2 bars of 60.",
+   "2 groups of 60: 2 × 60 = 120.",
+   "So 2 minutes = 120 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "2 × 60 = 120.",
+   "It is 120 seconds."
+  ],
+  "answer": "2 minutes = 120 seconds."
+ },
+ "youdo-3": {
+  "goal": "We find: 300 seconds in minutes.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw a bar of 300. Cut off 60 at a time.",
+   "How many 60s make 300? 300 ÷ 60 = 5.",
+   "So 300 seconds = 5 minutes."
+  ],
+  "why": "5 minutes is 5 × 60 = 300 seconds.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "300 ÷ 60 = 5.",
+   "It is 5 minutes."
+  ],
+  "answer": "300 seconds = 5 minutes."
+ },
+ "youdo-6": {
+  "goal": "We find: the time the class ends.",
+  "steps": [
+   "Start at 9:45.",
+   "Jump on 15 minutes to 10:00.",
+   "Jump on 35 more minutes to 10:35.",
+   "So the class ends at 10:35."
+  ],
+  "why": "From 9:45 to 10:35 is 50 minutes.",
+  "say": [
+   "Start at 9:45.",
+   "Jump to the o’clock first.",
+   "It ends at 10:35."
+  ],
+  "answer": "The class ends at 10:35."
+ },
+ "exit-0": {
+  "goal": "We find: 4 minutes in seconds.",
+  "steps": [
+   "1 minute is 60 seconds.",
+   "Draw 4 bars of 60.",
+   "4 groups of 60: 4 × 60 = 240.",
+   "So 4 minutes = 240 seconds."
+  ],
+  "why": "Each minute is 60 seconds, so 4 minutes is 4 groups of 60.",
+  "say": [
+   "1 minute is 60 seconds.",
+   "4 × 60 = 240.",
+   "It is 240 seconds."
+  ],
+  "answer": "4 minutes = 240 seconds.",
+  "note": "Exit answer key is empty; 240 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: which time is longer.",
+  "steps": [
+   "Change to one unit: minutes.",
+   "1 minute is 60 seconds: 360 ÷ 60 = 6 minutes.",
+   "Compare 6 minutes and 5 minutes. 6 is greater.",
+   "So circle 360 seconds."
+  ],
+  "why": "360 seconds is 6 minutes, longer than 5 minutes.",
+  "say": [
+   "Change to one unit.",
+   "360 seconds is 6 minutes.",
+   "360 seconds is longer."
+  ],
+  "answer": "360 seconds is longer.",
+  "note": "Exit answer key is empty; 360 seconds is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 days in hours.",
+  "steps": [
+   "1 day is 24 hours.",
+   "Draw 3 bars of 24.",
+   "3 groups of 24: 3 × 24 = 72.",
+   "So 3 days = 72 hours."
+  ],
+  "why": "Each day is 24 hours, so 3 days is 3 groups of 24.",
+  "say": [
+   "1 day is 24 hours.",
+   "3 × 24 = 72.",
+   "It is 72 hours."
+  ],
+  "answer": "3 days = 72 hours."
+ },
+ "youdo-2": {
+  "goal": "We decide: how long it takes to brush your teeth.",
+  "steps": [
+   "2 seconds is too short to brush.",
+   "2 hours is far too long.",
+   "2 minutes fits.",
+   "So circle 2 minutes."
+  ],
+  "why": "Brushing takes about 2 minutes: seconds is too short, hours too long.",
+  "say": [
+   "Seconds is too short.",
+   "Hours is too long.",
+   "It takes 2 minutes."
+  ],
+  "answer": "It takes 2 minutes to brush your teeth."
+ },
+ "youdo-4": {
+  "goal": "We decide: <, > or = for 4 minutes and 250 seconds.",
+  "steps": [
+   "Change to one unit: seconds.",
+   "1 minute is 60 seconds: 4 × 60 = 240.",
+   "Compare 240 and 250. 240 is less.",
+   "So 4 minutes < 250 seconds."
+  ],
+  "why": "4 minutes is 240 seconds, and 240 < 250.",
+  "say": [
+   "Change to one unit.",
+   "4 minutes is 240 seconds.",
+   "240 is less than 250."
+  ],
+  "answer": "4 minutes < 250 seconds."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is the same as 2 hours.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "2 hours: 2 × 60 = 120 minutes.",
+   "a) 20, b) 100, d) 200 do not match.",
+   "So circle c) 120 minutes."
+  ],
+  "why": "2 groups of 60 minutes make 120 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "2 × 60 = 120.",
+   "2 hours is 120 minutes."
+  ],
+  "answer": "2 hours is c) 120 minutes."
+ },
+ "youdo-7": {
+  "goal": "We decide: why Mo is wrong.",
+  "steps": [
+   "Change to one unit: seconds.",
+   "2 minutes: 2 × 60 = 120 seconds.",
+   "Compare 90 and 120. 90 is less.",
+   "So 2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes."
+  ],
+  "why": "2 minutes is 120 seconds, and 90 < 120.",
+  "say": [
+   "2 minutes is 120 seconds.",
+   "90 is less than 120.",
+   "Mo is not right."
+  ],
+  "answer": "2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:35."
+  ],
+  "answer": "The time is 4:35."
+ },
+ "pre-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:10."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:10."
+  ],
+  "answer": "The time is 3:10."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 275.",
+  "steps": [
+   "Write 456 and 275 in columns, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. Write 1.",
+   "Tens: 5 + 7 + 1 = 13. Exchange 10 tens for 1 hundred.",
+   "So hundreds: 4 + 2 + the exchanged 1 = 7. 456 + 275 = 731."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "456 + 275 = 731."
+  ],
+  "answer": "456 + 275 = 731."
+ }
+}

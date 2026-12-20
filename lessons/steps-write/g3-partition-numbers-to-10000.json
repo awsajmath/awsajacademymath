@@ -1,0 +1,390 @@
+{
+ "warm-2": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part in 342 = 300 + ? + 2.",
+  "steps": [
+   "Write 342 in a place value chart. Hundreds: 3. Tens: 4. Ones: 2.",
+   "300 and 2 are given. The tens part is missing.",
+   "So 342 = 300 + 40 + 2."
+  ],
+  "why": "The 4 is in the tens column: 4 tens is 40.",
+  "say": [
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 40."
+  ],
+  "answer": "342 = 300 + 40 + 2."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 2 in 2,401.",
+  "steps": [
+   "Find the 2 in 2,401.",
+   "The 2 is in the thousands column.",
+   "So the 2 is worth 2,000."
+  ],
+  "why": "The 2 is in the thousands column: 2 thousands is 2,000.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "2 thousands is 2,000."
+  ],
+  "answer": "The 2 is worth 2,000."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 4 thousands, 3 hundreds, 1 ten and 5 ones.",
+  "steps": [
+   "Thousands: 4. Hundreds: 3. Tens: 1. Ones: 5.",
+   "Read the digits from the left.",
+   "So the number is 4,315."
+  ],
+  "why": "Each count is the digit in its column: 4 thousands, 3 hundreds, 1 ten and 5 ones is 4,315.",
+  "say": [
+   "Each count in its column.",
+   "The number is 4,315."
+  ],
+  "answer": "The number is 4,315."
+ },
+ "ido-0": {
+  "goal": "We find: the parts of 2,144.",
+  "steps": [
+   "Write 2,144 in a place value chart.",
+   "Thousands: 2. Hundreds: 1. Tens: 4. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 2,144 = 2,000 + 100 + 40 + 4."
+  ],
+  "why": "Each part is a digit's value: 2 thousands, 1 hundred, 4 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 2,000, 100, 40, 4."
+  ],
+  "answer": "2,144 = 2,000 + 100 + 40 + 4."
+ },
+ "ido-1": {
+  "goal": "We find: the parts of 6,238.",
+  "steps": [
+   "Write 6,238 in a place value chart.",
+   "Thousands: 6. Hundreds: 2. Tens: 3. Ones: 8.",
+   "8 and 30 are given. Find the parts left.",
+   "So the missing parts are 200 and 6,000."
+  ],
+  "why": "Each part is a digit's value: 6 thousands, 2 hundreds, 3 tens and 8 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 8, 30, 200, 6,000."
+  ],
+  "answer": "The missing parts are 200 and 6,000. 6,238 = 8 + 30 + 200 + 6,000."
+ },
+ "ido-2": {
+  "goal": "We find: the parts of 6,038.",
+  "steps": [
+   "Write 6,038 in a place value chart.",
+   "Thousands: 6. Hundreds: 0. Tens: 3. Ones: 8.",
+   "The hundreds digit is 0. There is no hundreds part.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 6,000, 30 and 8: 6,038 = 6,000 + 30 + 8."
+  ],
+  "why": "Each part is a digit's value: 6 thousands, 3 tens and 8 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "Parts: 6,000, 30, 8."
+  ],
+  "answer": "6,038 = 6,000 + 30 + 8."
+ },
+ "wedo-0": {
+  "goal": "We find: the parts of 4,516.",
+  "steps": [
+   "Write 4,516 in a place value chart.",
+   "Thousands: 4. Hundreds: 5. Tens: 1. Ones: 6.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 4,000, 500, 10 and 6."
+  ],
+  "why": "Each part is a digit's value: 4 thousands, 5 hundreds, 1 ten and 6 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 4,000, 500, 10, 6."
+  ],
+  "answer": "4,516 = 4,000 + 500 + 10 + 6."
+ },
+ "wedo-1": {
+  "goal": "We find: the parts of 3,050.",
+  "steps": [
+   "Write 3,050 in a place value chart.",
+   "Thousands: 3. Hundreds: 0. Tens: 5. Ones: 0.",
+   "The hundreds and ones digits are 0. No part for them.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 3,000 and 50: 3,050 = 3,000 + 50."
+  ],
+  "why": "Each part is a digit's value: 3 thousands and 5 tens.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "Parts: 3,000, 50."
+  ],
+  "answer": "3,050 = 3,000 + 50."
+ },
+ "wedo-2": {
+  "goal": "We find: 3,472 in expanded form and in words.",
+  "steps": [
+   "Write 3,472 in a place value chart.",
+   "Thousands: 3. Hundreds: 4. Tens: 7. Ones: 2.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "In words: say the thousands, then the hundreds, then the last 2 digits.",
+   "So 3,472 = 3,000 + 400 + 70 + 2. In words: three thousand, four hundred seventy-two."
+  ],
+  "why": "Each part is a digit's value: 3 thousands, 4 hundreds, 7 tens and 2 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 3,000, 400, 70, 2."
+  ],
+  "answer": "3,472 = 3,000 + 400 + 70 + 2. Three thousand, four hundred seventy-two."
+ },
+ "wedo-3": {
+  "goal": "We find: 8,000 + 200 + 60 + 3 = ?",
+  "steps": [
+   "8,000 is 8 thousands. 200 is 2 hundreds.",
+   "60 is 6 tens. 3 is 3 ones.",
+   "Read the digits from the left.",
+   "So 8,000 + 200 + 60 + 3 = 8,263."
+  ],
+  "why": "Each part is one column's value. Together they make 8,263.",
+  "say": [
+   "Each part in its column.",
+   "The number is 8,263."
+  ],
+  "answer": "8,000 + 200 + 60 + 3 = 8,263."
+ },
+ "youdo-0": {
+  "goal": "We find: the parts of 2,156.",
+  "steps": [
+   "Write 2,156 in a place value chart.",
+   "Thousands: 2. Hundreds: 1. Tens: 5. Ones: 6.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 2,156 = 2,000 + 100 + 50 + 6."
+  ],
+  "why": "Each part is a digit's value: 2 thousands, 1 hundred, 5 tens and 6 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 2,000, 100, 50, 6."
+  ],
+  "answer": "2,156 = 2,000 + 100 + 50 + 6."
+ },
+ "youdo-3": {
+  "goal": "We find: how many hundreds, tens and ones 2,348 has.",
+  "steps": [
+   "Write 2,348 in a place value chart, one digit in each column.",
+   "Read the hundreds, tens and ones digits.",
+   "So 2,348 is 2 thousands, 3 hundreds, 4 tens and 8 ones."
+  ],
+  "why": "Each digit tells how many of its place.",
+  "say": [
+   "Each digit tells how many.",
+   "3 hundreds, 4 tens, 8 ones."
+  ],
+  "answer": "2,348 is 2 thousands, 3 hundreds, 4 tens and 8 ones."
+ },
+ "youdo-6": {
+  "goal": "We find: 6,054 in expanded form and in words.",
+  "steps": [
+   "Write 6,054 in a place value chart.",
+   "Thousands: 6. Hundreds: 0. Tens: 5. Ones: 4.",
+   "The hundreds digit is 0. There is no hundreds part.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "In words: say the thousands, then the last 2 digits.",
+   "So 6,054 = 6,000 + 50 + 4. In words: six thousand, fifty-four."
+  ],
+  "why": "Each part is a digit's value: 6 thousands, 5 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "Parts: 6,000, 50, 4."
+  ],
+  "answer": "6,054 = 6,000 + 50 + 4. Six thousand, fifty-four."
+ },
+ "exit-0": {
+  "goal": "We find: the parts of 8,294.",
+  "steps": [
+   "Write 8,294 in a place value chart.",
+   "Thousands: 8. Hundreds: 2. Tens: 9. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 8,294 = 8,000 + 200 + 90 + 4."
+  ],
+  "why": "Each part is a digit's value: 8 thousands, 2 hundreds, 9 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 8,000, 200, 90, 4."
+  ],
+  "answer": "8,294 = 8,000 + 200 + 90 + 4.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the parts of 3,421.",
+  "steps": [
+   "Write 3,421 in a place value chart.",
+   "Thousands: 3. Hundreds: 4. Tens: 2. Ones: 1.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 3,000, 400, 20 and 1."
+  ],
+  "why": "Each part is a digit's value: 3 thousands, 4 hundreds, 2 tens and 1 one.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "Parts: 3,000, 400, 20, 1."
+  ],
+  "answer": "3,421 = 3,000 + 400 + 20 + 1."
+ },
+ "youdo-2": {
+  "goal": "We find: the parts of 7,039.",
+  "steps": [
+   "Write 7,039 in a place value chart.",
+   "Thousands: 7. Hundreds: 0. Tens: 3. Ones: 9.",
+   "The hundreds digit is 0. There is no hundreds part.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the parts are 7,000, 30 and 9: 7,039 = 7,000 + 30 + 9."
+  ],
+  "why": "Each part is a digit's value: 7 thousands, 3 tens and 9 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "Parts: 7,000, 30, 9."
+  ],
+  "answer": "7,039 = 7,000 + 30 + 9."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Thousands: 5. Hundreds: 3. Tens: none, write 0. Ones: 8.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 5,308. 5,308 = 5,000 + 300 + 8."
+  ],
+  "why": "Each count is the digit in its column: 5 thousands, 3 hundreds, 0 tens and 8 ones is 5,308.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 5,308."
+  ],
+  "answer": "The number is 5,308. 5,308 = 5,000 + 300 + 8.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 3, 6 and 3 cm.",
+   "Add: 6 + 3 = 9. 9 + 6 = 15.",
+   "So 15 + 3 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "exit-1": {
+  "goal": "We decide: which is equal to 9,108?",
+  "steps": [
+   "9,108 is 9 thousands, 1 hundred, 0 tens, 8 ones.",
+   "a) has 80, not 8. c) has 900, not 9,000.",
+   "d) has 10, not 100. b) is 9,000 + 100 + 8.",
+   "So circle b) 9,000 + 100 + 8."
+  ],
+  "why": "A 0 digit gets no part.",
+  "say": [
+   "Say the columns of 9,108.",
+   "Check each choice.",
+   "Circle b."
+  ],
+  "answer": "b) 9,000 + 100 + 8",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: which make 4,285?",
+  "steps": [
+   "4,000 + 200 + 80 + 5 = 4,285: yes.",
+   "4 + 2 + 8 + 5 = 19: no.",
+   "5 + 80 + 200 + 4,000 = 4,285: yes.",
+   "4,000 + 28 + 5 = 4,033: no.",
+   "So circle the 1st and 3rd."
+  ],
+  "why": "Add each one by value; order does not matter.",
+  "say": [
+   "Add each one.",
+   "Two make 4,285.",
+   "Circle those 2."
+  ],
+  "answer": "4,000 + 200 + 80 + 5 and 5 + 80 + 200 + 4,000.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 7,000 + 3 + 20 + 700 = 7,327?",
+  "steps": [
+   "Put each part in its column: 7,000, 700, 20, 3.",
+   "7 thousands, 7 hundreds, 2 tens, 3 ones: 7,723.",
+   "So Joud is not right: circle No. The number is 7,723."
+  ],
+  "why": "Each part fills the place of its value, even out of order.",
+  "say": [
+   "700 is 7 hundreds.",
+   "3 is 3 ones.",
+   "The number is 7,723."
+  ],
+  "answer": "No. 700 is 7 hundreds, 20 is 2 tens, 3 is 3 ones. The number is 7,723."
+ },
+ "warm-1": {
+  "goal": "We find: how many right angles a square has.",
+  "steps": [
+   "Put a paper corner in each corner of the square.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. A square has 4 right angles."
+  ],
+  "why": "Every corner of a square is a square corner.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A square has 4 right angles."
+  ],
+  "answer": "4 right angles."
+ }
+}

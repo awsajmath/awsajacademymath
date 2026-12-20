@@ -41,7 +41,7 @@ L = dict(
              notes="Partner A counts the shaded parts in each bar; partner B writes the sign. Both say: '5/9 is less than 7/9 because 5 parts is less than 7 parts.'"),
         dict(prompt="Shade the bars. Write &lt; or &gt;.", svg=pair((2, 3), (2, 5), write=True), work="", a="2/3 > 2/5",
              notes="ASK: 'Same numerator. Which parts are bigger, thirds or fifths?' (Thirds.) Shade 2 of each. 'The 2/3 bar is longer.'"),
-        dict(prompt="Dexter says 5/8 is greater than 5/6 because 8 is greater than 6. Circle True or False.", svg=bars([(5, 8), (5, 6)], unit=280, h=40), work=TF,
+        dict(prompt="Dhiyab says 5/8 is greater than 5/6 because 8 is greater than 6. Circle True or False.", svg=bars([(5, 8), (5, 6)], unit=280, h=40), work=TF,
              a="False. Eighths are smaller parts, so 5/8 < 5/6.",
              notes="Fold two equal strips: one into 8, one into 6. SAY: 'More parts, so each part is smaller.' The 5/6 bar is longer."),
         dict(prompt="Order from smallest to greatest.", svg=ordr([(3, 10), (7, 10), (1, 10), (9, 10)]), work="", a="1/10, 3/10, 7/10, 9/10",
@@ -90,7 +90,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Same denominator: 4 sevenths &gt; 2 sevenths.</li><li>Same numerator: 3 eighths &lt; 3 fifths.</li></ol>
 <h4>Watch for</h4><ul><li><b>Bigger denominator = bigger fraction:</b> fold two equal strips: “More parts, each part smaller.”</li><li><b>&lt; and &gt; mixed up:</b> “The open side faces the greater fraction.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A shades or counts; partner B writes the sign; both say the rule. We Do 4: order a set with the same denominator.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Dexter:</b> “Which parts are bigger?”</li><li><b>Shading parts of different sizes:</b> “Use the lines on the bar.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agreeing with Dhiyab:</b> “Which parts are bigger?”</li><li><b>Shading parts of different sizes:</b> “Use the lines on the bar.”</li></ul>
 <h4>If stuck</h4><p>Fold paper strips of the same length.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: same denominator, compare and order. Leave the same-numerator order and the explain item (★★★) until same denominator is secure.</p>""",
@@ -145,11 +145,11 @@ for p, g in zip(L["wedo"], [
         point="Same numerator: bigger parts make the greater fraction.", student="“2/3 is greater than 2/5.”",
         ell="Frame: “Thirds are bigger than fifths.”", tier2="Fold strips into 3 and 5.",
         watch="Shading 3 and 5 parts. Response: “The numerator says how many to shade.”"),
-    _gd(intro="In this problem we check Dexter's idea.", steps=["Look at the two bars.", "5/6 is longer.", "Dexter is wrong: circle False."], tools=[FLT(6, 8)],
-        point="Dexter compared 8 and 6 like whole numbers; the denominator names the size of the parts.",
+    _gd(intro="In this problem we check Dhiyab's idea.", steps=["Look at the two bars.", "5/6 is longer.", "Dhiyab is wrong: circle False."], tools=[FLT(6, 8)],
+        point="Dhiyab compared 8 and 6 like whole numbers; the denominator names the size of the parts.",
         student="“False. 5/8 is smaller because eighths are smaller parts.”",
-        ell="Pre-teach “true” and “false” with a thumbs up and down. Frame: “Dexter is wrong because ___.”", tier2="Fold two strips: 8 and 6.",
-        watch="Agreeing with Dexter. Response: “Which parts are bigger?”"),
+        ell="Pre-teach “true” and “false” with a thumbs up and down. Frame: “Dhiyab is wrong because ___.”", tier2="Fold two strips: 8 and 6.",
+        watch="Agreeing with Dhiyab. Response: “Which parts are bigger?”"),
     _gd(intro="In this problem we order 4 fractions in tenths.", steps=["All tenths: same-size parts.", "Order the numerators: 1, 3, 7, 9.", "Write them with &lt;."], tools=[FBT(10, 3)],
         point="Same denominator: the order of the numerators is the order of the fractions.", student="“1/10 is the smallest.”",
         ell="Frame: “The smallest is ___.”", tier2="Cut the cards and lay them in order.",

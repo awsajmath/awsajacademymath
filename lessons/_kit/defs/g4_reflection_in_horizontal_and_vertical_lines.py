@@ -60,7 +60,7 @@ L = dict(
              work="", a="Image vertices (9, 1), (7, 1), (7, 2), (8, 2), (8, 4), (9, 4)."),
         dict(prompt="Reflect the triangle in the horizontal line.", svg=mgrid(10, 8, cell=32, shape=[(2, 5), (6, 5), (2, 7)], mirror=("y", 4), write=True),
              work="", a="Image vertices (2, 3), (6, 3), (2, 1)."),
-        dict(prompt="Tiny says: “When I reflect in a vertical line, the y-coordinate stays the same.” Circle True or False.", svg=None, work=TF,
+        dict(prompt="Faisal says: “When I reflect in a vertical line, the y-coordinate stays the same.” Circle True or False.", svg=None, work=TF,
              a="True. The point moves across, not up or down: (2, 6) becomes (8, 6)."),
     ],
     youdo=[

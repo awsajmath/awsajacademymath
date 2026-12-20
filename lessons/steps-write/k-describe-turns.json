@@ -1,0 +1,304 @@
+{
+ "warm-3": {
+  "goal": "We find: 6 − 4 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 4.",
+   "Count the counters left: 1, 2.",
+   "So 6 − 4 = 2."
+  ],
+  "why": "6 take away 4 leaves 2.",
+  "say": [
+   "6 take away 4.",
+   "Count the counters left.",
+   "6 − 4 = 2."
+  ],
+  "answer": "6 − 4 = 2."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 9 apples."
+  ],
+  "answer": "There are 9 apples."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is shorter?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon stops first.",
+   "So circle the top ribbon. It is shorter."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Line up the ends.",
+   "Shorter stops first."
+  ],
+  "answer": "The top ribbon is shorter."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 4 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 4 ones from 10.",
+   "So 10 and 4 more is 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "10 and 4 more is 14."
+ },
+ "exit-0": {
+  "goal": "We decide: what turn is it.",
+  "steps": [
+   "Look at the start: right. Look at the end: left.",
+   "Turn your pencil from the start to the end. Count: 1, 2.",
+   "2 quarter turns make a half turn.",
+   "So circle b) half turn."
+  ],
+  "why": "Right to left faces the other way, and that is halfway round.",
+  "say": [
+   "Right to left.",
+   "That is 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "b) half turn.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "The gray arrow is the start: left. The red arrow is the end: up.",
+   "Follow the blue arrow. Count the quarters: 1.",
+   "1 quarter is a quarter turn.",
+   "So this is a quarter turn."
+  ],
+  "why": "Left to up goes 1 quarter of the way round.",
+  "say": [
+   "Left to up.",
+   "That is 1 quarter.",
+   "It is a quarter turn."
+  ],
+  "answer": "This is a quarter turn."
+ },
+ "ido-0": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "The gray arrow is the start: up. The red arrow is the end: right.",
+   "Follow the blue arrow. Count the quarters: 1.",
+   "1 quarter is a small turn: a quarter turn.",
+   "So circle quarter turn."
+  ],
+  "why": "Up to right goes 1 quarter of the way round.",
+  "say": [
+   "Up to right.",
+   "It is a small turn.",
+   "It is a quarter turn."
+  ],
+  "answer": "Quarter turn."
+ },
+ "ido-1": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "The gray arrow is the start: up. The red arrow is the end: down.",
+   "Follow the blue arrow. Count the quarters: 1, 2.",
+   "It faces the other way: halfway round.",
+   "So circle half turn."
+  ],
+  "why": "Up to down is 2 quarters, half of the way round.",
+  "say": [
+   "Up to down.",
+   "It faces the other way.",
+   "It is a half turn."
+  ],
+  "answer": "Half turn."
+ },
+ "pre-2": {
+  "goal": "We decide: does the arrow point up or down.",
+  "steps": [
+   "Look at the tip of the arrow.",
+   "Up is to the top of the page. Down is to the bottom.",
+   "The tip is at the top.",
+   "So the arrow points up."
+  ],
+  "why": "The tip of the arrow shows the way it points.",
+  "say": [
+   "Find the tip.",
+   "It is at the top.",
+   "The arrow points up."
+  ],
+  "answer": "The arrow points up."
+ },
+ "wedo-0": {
+  "goal": "We decide: is it a quarter turn or a three-quarter turn.",
+  "steps": [
+   "The gray arrow is the start: right. The red arrow is the end.",
+   "Follow the blue arrow. Count the quarters: 1, 2, 3.",
+   "3 quarters is a three-quarter turn.",
+   "So circle three-quarter turn."
+  ],
+  "why": "The blue arrow goes round 3 of the 4 quarters.",
+  "say": [
+   "Follow the blue arrow.",
+   "Count 1, 2, 3.",
+   "A three-quarter turn."
+  ],
+  "answer": "Three-quarter turn."
+ },
+ "wedo-1": {
+  "goal": "We decide: is it a half turn or a full turn.",
+  "steps": [
+   "The gray arrow is the start: up. The red arrow is the end: up.",
+   "Follow the blue arrow. Count the quarters: 1, 2, 3, 4.",
+   "It ends where it started: all the way round.",
+   "So circle full turn."
+  ],
+  "why": "4 quarters go all the way round, back to the start.",
+  "say": [
+   "Start up, end up.",
+   "All the way round.",
+   "It is a full turn."
+  ],
+  "answer": "Full turn."
+ },
+ "wedo-2": {
+  "goal": "We decide: what turn is it.",
+  "steps": [
+   "Look at the start: up. Look at the end: down.",
+   "Turn your pencil from the start to the end. Count: 1, 2.",
+   "It faces the other way. 2 quarter turns make a half turn.",
+   "So circle b) half turn."
+  ],
+  "why": "Up to down faces the other way, and that is halfway round.",
+  "say": [
+   "Up to down.",
+   "That is 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "b) half turn."
+ },
+ "wedo-3": {
+  "goal": "We find: where the arrow points after a quarter turn clockwise.",
+  "steps": [
+   "Lay your pencil on the arrow. It points up.",
+   "Clockwise is the way clock hands go.",
+   "Turn the pencil 1 quarter turn clockwise.",
+   "So draw the end arrow pointing right."
+  ],
+  "why": "Clock hands go from 12 to 3 in a quarter turn, so up turns to right.",
+  "say": [
+   "Clockwise is the clock way.",
+   "1 quarter turn.",
+   "Up turns to right."
+  ],
+  "answer": "An arrow pointing right."
+ },
+ "youdo-0": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "The gray arrow is the start: left. The red arrow is the end: right.",
+   "Follow the blue arrow. Count the quarters: 1, 2.",
+   "It faces the other way: halfway round.",
+   "So circle half turn."
+  ],
+  "why": "Left to right is 2 quarters, half of the way round.",
+  "say": [
+   "Left to right.",
+   "That is 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "Half turn."
+ },
+ "youdo-1": {
+  "goal": "We decide: is it a quarter turn or a half turn.",
+  "steps": [
+   "The gray arrow is the start: down. The red arrow is the end: left.",
+   "Follow the blue arrow. Count the quarters: 1.",
+   "1 quarter is a small turn: a quarter turn.",
+   "So circle quarter turn."
+  ],
+  "why": "Down to left goes 1 quarter of the way round.",
+  "say": [
+   "Down to left.",
+   "It is a small turn.",
+   "It is a quarter turn."
+  ],
+  "answer": "Quarter turn."
+ },
+ "youdo-2": {
+  "goal": "We decide: is it a half turn or a full turn.",
+  "steps": [
+   "The gray arrow is the start: right. The red arrow is the end: right.",
+   "Follow the blue arrow. Count the quarters: 1, 2, 3, 4.",
+   "It ends where it started: all the way round.",
+   "So circle full turn."
+  ],
+  "why": "4 quarters go all the way round, back to the start.",
+  "say": [
+   "Same start and end.",
+   "All the way round.",
+   "It is a full turn."
+  ],
+  "answer": "Full turn."
+ },
+ "youdo-3": {
+  "goal": "We decide: what turn is it.",
+  "steps": [
+   "The gray arrow is the start. The red arrow is the end.",
+   "Follow the blue arrow. Count the quarters: 1, 2, 3.",
+   "3 quarters is a three-quarter turn.",
+   "So circle c) three-quarter turn."
+  ],
+  "why": "The blue arrow goes round 3 of the 4 quarters.",
+  "say": [
+   "Follow the blue arrow.",
+   "Count 1, 2, 3.",
+   "A three-quarter turn."
+  ],
+  "answer": "c) three-quarter turn."
+ },
+ "youdo-4": {
+  "goal": "We decide: what turn is it.",
+  "steps": [
+   "Look at the start: left. Look at the end: right.",
+   "Turn your pencil from the start to the end. Count: 1, 2.",
+   "It faces the other way. 2 quarter turns make a half turn.",
+   "So circle b) half turn."
+  ],
+  "why": "Left to right faces the other way, and that is halfway round.",
+  "say": [
+   "Left to right.",
+   "That is 2 quarters.",
+   "It is a half turn."
+  ],
+  "answer": "b) half turn."
+ },
+ "youdo-5": {
+  "goal": "We find: where the arrow points after a half turn.",
+  "steps": [
+   "Lay your pencil on the arrow. It points up.",
+   "A half turn is 2 quarter turns.",
+   "Turn the pencil 2 quarter turns: 1, 2.",
+   "So draw the end arrow pointing down."
+  ],
+  "why": "A half turn goes halfway round, so the arrow faces the other way.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "Up turns to down.",
+   "The arrow points down."
+  ],
+  "answer": "An arrow pointing down."
+ }
+}

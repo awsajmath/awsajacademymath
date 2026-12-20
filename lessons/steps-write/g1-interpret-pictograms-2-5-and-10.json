@@ -1,0 +1,333 @@
+{
+ "pre-0": {
+  "goal": "We find: the next number in 2s: 6, 8, ?",
+  "steps": [
+   "Read 6, 8.",
+   "Each jump is +2.",
+   "Jump +2 from 8: 10.",
+   "So 6, 8, 10."
+  ],
+  "why": "8 and 2 more is 10.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "6, 8, 10."
+  ],
+  "answer": "The next number is 10."
+ },
+ "pre-1": {
+  "goal": "We find: the next number in 5s: 10, 15, ?",
+  "steps": [
+   "Read 10, 15.",
+   "Each jump is +5.",
+   "Jump +5 from 15: 20.",
+   "So 10, 15, 20."
+  ],
+  "why": "15 and 5 more is 20.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 8 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 8 is 1 and 7.",
+   "10 and 7 more is 17.",
+   "So 9 + 8 = 17."
+  ],
+  "why": "We made 10 first. 10 and 7 make 17.",
+  "say": [
+   "9 and 1 make 10.",
+   "8 is 1 and 7.",
+   "10 and 7 is 17."
+  ],
+  "answer": "9 + 8 = 17."
+ },
+ "pre-2": {
+  "goal": "We find: 7 − 4 = ?",
+  "steps": [
+   "Show 7 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3.",
+   "So 7 − 4 = 3."
+  ],
+  "why": "7 take away 4 leaves 3. Check: 3 + 4 = 7.",
+  "say": [
+   "7 take away 4.",
+   "Count what is left.",
+   "7 − 4 = 3."
+  ],
+  "answer": "7 − 4 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts. 5 in each part.",
+   "So half of 10 = 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 = 5."
+ },
+ "warm-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "warm-3": {
+  "goal": "We find: 5 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 7 ones from 50.",
+   "So 5 tens is 50. 7 more ones: 57."
+  ],
+  "why": "5 tens is 50. 7 more ones make 57.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 7 ones is 57."
+  ],
+  "answer": "5 tens and 7 ones is 57."
+ },
+ "exit-0": {
+  "goal": "We find: how many children chose cheese.",
+  "steps": [
+   "Find the cheese row. The key: 1 triangle = 5.",
+   "The cheese row has 4 triangles.",
+   "Count in 5s, 1 count for each triangle.",
+   "So 5, 10, 15, 20. 20 children chose cheese."
+  ],
+  "why": "Each triangle is 5, so we count in 5s.",
+  "say": [
+   "1 triangle is 5.",
+   "I count in 5s.",
+   "20 children chose cheese."
+  ],
+  "answer": "20 children chose cheese.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "ido-0": {
+  "goal": "We find: how many goals Saad scored.",
+  "steps": [
+   "Find the Saad row. The key: 1 circle = 2.",
+   "The Saad row has 4 circles.",
+   "Count in 2s, 1 count for each circle.",
+   "So 2, 4, 6, 8. Saad scored 8 goals."
+  ],
+  "why": "Each circle is 2, so we count in 2s.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "Saad scored 8 goals."
+  ],
+  "answer": "Saad scored 8 goals."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children chose tuna.",
+  "steps": [
+   "Find the tuna row. The key: 1 triangle = 5.",
+   "The tuna row has 5 triangles.",
+   "Count in 5s, 1 count for each triangle.",
+   "So 5, 10, 15, 20, 25. 25 children chose tuna."
+  ],
+  "why": "Each triangle is 5, so we count in 5s.",
+  "say": [
+   "1 triangle is 5.",
+   "I count in 5s.",
+   "25 children chose tuna."
+  ],
+  "answer": "25 children chose tuna."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose football.",
+  "steps": [
+   "Find the football row. The key: 1 circle = 10.",
+   "The football row has 3 whole circles.",
+   "Count in 10s, 1 count for each circle.",
+   "So 10, 20, 30. 30 children chose football."
+  ],
+  "why": "Each circle is 10, so we count in 10s.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "30 children chose football."
+  ],
+  "answer": "30 children chose football."
+ },
+ "youdo-1": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find the tennis row. The key: 1 circle = 10.",
+   "The tennis row has 2 whole circles.",
+   "Count in 10s, 1 count for each circle.",
+   "So 10, 20. 20 children chose tennis."
+  ],
+  "why": "Each circle is 10, so we count in 10s.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "20 children chose tennis."
+  ],
+  "answer": "20 children chose tennis."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children chose golf.",
+  "steps": [
+   "Find the golf row. The key: 1 circle = 10.",
+   "Half a circle is half of 10. That is 5.",
+   "The golf row has 1 whole circle and half a circle.",
+   "Count in 10s for the whole circle. Then add 5 for the half.",
+   "So 10 + 5 = 15. 15 children chose golf."
+  ],
+  "why": "Each circle is 10, so we count in 10s. Half a circle is half of 10.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "Half a circle is 5.",
+   "15 children chose golf."
+  ],
+  "answer": "15 children chose golf."
+ },
+ "exit-1": {
+  "goal": "We find: how many more chose tuna than cheese.",
+  "steps": [
+   "Find the tuna row and the cheese row. The key: 1 triangle = 5.",
+   "Count each row in 5s, 1 count for each triangle.",
+   "Tuna is 25 and cheese is 20.",
+   "Subtract to find how many more.",
+   "So 25 − 20 = 5. 5 more chose tuna than cheese."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Tuna is 25.",
+   "Cheese is 20.",
+   "25 − 20 = 5.",
+   "5 more chose tuna than cheese."
+  ],
+  "answer": "5 more chose tuna than cheese."
+ },
+ "ido-1": {
+  "goal": "We find: how many more goals Tariq scored than Bilal.",
+  "steps": [
+   "Find the Tariq row and the Bilal row. The key: 1 circle = 2.",
+   "Count each row in 2s, 1 count for each circle.",
+   "Tariq is 10 and Bilal is 4.",
+   "Subtract to find how many more.",
+   "So 10 − 4 = 6. Tariq scored 6 more goals than Bilal."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Tariq is 10.",
+   "Bilal is 4.",
+   "10 − 4 = 6.",
+   "Tariq scored 6 more goals than Bilal."
+  ],
+  "answer": "Tariq scored 6 more goals than Bilal."
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose tuna than egg.",
+  "steps": [
+   "Find the tuna row and the egg row. The key: 1 triangle = 5.",
+   "Count each row in 5s, 1 count for each triangle.",
+   "Tuna is 25 and egg is 10.",
+   "Subtract to find how many more.",
+   "So 25 − 10 = 15. 15 more chose tuna than egg."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Tuna is 25.",
+   "Egg is 10.",
+   "25 − 10 = 15.",
+   "15 more chose tuna than egg."
+  ],
+  "answer": "15 more chose tuna than egg."
+ },
+ "youdo-3": {
+  "goal": "We find: how many fewer chose tennis than football.",
+  "steps": [
+   "Find the tennis row and the football row. The key: 1 circle = 10.",
+   "Count each row in 10s, 1 count for each circle.",
+   "Tennis is 20 and football is 30.",
+   "Subtract to find how many fewer.",
+   "So 30 − 20 = 10. 10 fewer chose tennis than football."
+  ],
+  "why": "The difference between the two numbers tells how many fewer.",
+  "say": [
+   "Tennis is 20.",
+   "Football is 30.",
+   "30 − 20 = 10.",
+   "10 fewer chose tennis than football."
+  ],
+  "answer": "10 fewer chose tennis than football."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more chose rugby than golf.",
+  "steps": [
+   "Find the rugby row and the golf row. The key: 1 circle = 10.",
+   "Half a circle is half of 10. That is 5.",
+   "Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.",
+   "Rugby is 25 and golf is 15.",
+   "Subtract to find how many more.",
+   "So 25 − 15 = 10. 10 more chose rugby than golf."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Rugby is 25.",
+   "Golf is 15.",
+   "25 − 15 = 10.",
+   "10 more chose rugby than golf."
+  ],
+  "answer": "10 more chose rugby than golf."
+ },
+ "wedo-3": {
+  "goal": "We find: how many goals they scored altogether.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 2.",
+   "Count each row in 2s, 1 count for each circle.",
+   "Bilal is 4, Saad is 8 and Tariq is 10.",
+   "Add 2 numbers first. Then add the next one.",
+   "So 4 + 8 = 12 and 12 + 10 = 22. 4 + 8 + 10 = 22 goals."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 22 goals."
+  ],
+  "answer": "4 + 8 + 10 = 22 goals."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children voted in total.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 10.",
+   "Half a circle is half of 10. That is 5.",
+   "Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.",
+   "Football is 30, tennis is 20, golf is 15 and rugby is 25.",
+   "Add 2 numbers at a time.",
+   "So 30 + 20 = 50 and 15 + 25 = 40. 50 + 40 = 90. 30 + 20 + 15 + 25 = 90 children."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 90 children."
+  ],
+  "answer": "30 + 20 + 15 + 25 = 90 children."
+ }
+}

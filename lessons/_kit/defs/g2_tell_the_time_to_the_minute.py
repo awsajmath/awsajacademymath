@@ -72,7 +72,7 @@ L = dict(
         dict(wide=True, stars=2, prompt="Draw the hands. Show the time.", svg=drawt("2:17"), work="", a="minute hand 2 marks past 3; hour hand just past 2"),
         dict(stars=3, wide=True, prompt="35 minutes past 10 is the same as 25 minutes to 11. Circle True or False.", svg=min_bar([(35, "35"), (25, "25")], whole="60"),
              work=TF, a="True. 35 + 25 = 60"),
-        dict(stars=3, wide=True, prompt="Tiny says: “It is 29 minutes to 2.” Explain why Tiny is wrong.", svg=clock(2, 31, r=110),
+        dict(stars=3, wide=True, prompt="Joud says: “It is 29 minutes to 2.” Explain why Joud is wrong.", svg=clock(2, 31, r=110),
              work=frs("The hour hand is going to {B}.", "It is 29 minutes to {B}."), a="3; 3"),
     ],
     exit=[
@@ -105,7 +105,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Clocks with 60 marks at a station. Read each question aloud.",
     skip="Protect: past times to the minute. Leave True or False and Explain why until “to” times are secure.",
     exits=["18 past 6: finds 15 and counts on.", "6 to 1: counts back and names the next hour."],
-    show="Show 2:31. “Tiny says 29 minutes to 2. Who is right? Which hour is next?”",
+    show="Show 2:31. “Joud says 29 minutes to 2. Who is right? Which hour is next?”",
     stems="“It is ___ minutes past ___.” “It is ___ minutes to ___.” “___ past and ___ to make 60.”",
     support="Geared teaching clocks with 60 marks, a number line from 0 to 60, part-whole bars.",
 )
@@ -163,7 +163,7 @@ attach(L, {
         N("In this problem we check past and to.", "35 + 25 = 60, so it is True.", ["Add 35 and 25.", "60: True."], "Frame: “35 and 25 make 60.”",
           "Part-whole bar.", "Circling False. Response: “Do they make 60?”", tell="“Check: do they make 60?”", reveals="Links past and to. Skip if overloaded.",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [35, 25], "unit": "minutes"}]),
-        N("In this problem Tiny is wrong.", "The hour hand is going to 3, so it is 29 minutes to 3.", ["Look at the hour hand.", "Next hour: 3.", "Write 3, 3."],
+        N("In this problem Joud is wrong.", "The hour hand is going to 3, so it is 29 minutes to 3.", ["Look at the hour hand.", "Next hour: 3.", "Write 3, 3."],
           "Frame: “It is 29 minutes to 3.”", "Show the clock.", "Writing 2. Response: “Which hour is next?”",
           tell="“Look at the hour hand.”", reveals="Names the next hour. Skip if overloaded.", tools=[CL("2:31")]),
     ],
@@ -267,7 +267,7 @@ _add_support(L, {
                  "“15 and 2 more is 17.”", [CL("2:17")]),
               _S(["Set a clock to 10:35.", "Count the marks to the 12: 25.", "35 and 25 make 60: True."], ["Draw a bar of 60: 35 and 25."], "“Past and to make 60.”",
                  [CL("10:35"), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [35, 25], "unit": "minutes"}]),
-              _to(2, 31, "Tiny named the hour just passed. The hour hand is going to 3.")],
+              _to(2, 31, "Joud named the hour just passed. The hour hand is going to 3.")],
     "exit": [_past(6, 18), _to(12, 54)],
 })
 

@@ -99,7 +99,7 @@ L = dict(
              work=choices(["equal", "not equal"]) + EQ(), a="Equal: 4 squares each. 3 equal parts: each is 1/3 of the area."),
         dict(stars=2, prompt="Split the rectangle into 4 equal parts. Shade 1/4.", svg=gshape([rect_cells(2, 8)], s=40, write=True),
              a="Each part has 4 squares (e.g. 4 squares of 2 by 2). Shade 1 part."),
-        dict(stars=2, prompt="Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?", svg=G(UNEQ3),
+        dict(stars=2, prompt="Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right?", svg=G(UNEQ3),
              work=choices(["Yes", "No"]), a="No. The parts have 2, 2 and 4 squares. They are not equal."),
         dict(stars=3, prompt="The squares are the same size. Amira and Omar each shaded 1/4. Who shaded more?",
              svg=row(lab(sqdiag(s=130, shade={0}), "Amira"), lab(rparts([0.25, 0.5, 0.75], w=130, h=130, vertical=False, shade={0}), "Omar"), gap=50),
@@ -137,7 +137,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts, check equal, name 1/n. Leave the ★★★ problems (same area, different shapes) until equal parts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 equal parts: 1/3. Shows: names the unit fraction.</li><li>A strip of 3 squares and two L shapes of 3 squares: equal, 1/3 each. Shows: equal area with different shapes.</li></ul>
-<h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Ben says, “Not halves: halves must be rectangles.” “Is Ben right?” (No. 4 squares each: same area, so halves.)</p>""",
+<h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Bilal says, “Not halves: halves must be rectangles.” “Is Bilal right?” (No. 4 squares each: same area, so halves.)</p>""",
     "Sheet": sheet_guide(f"“The shape is split into ___ equal parts. Each part is {U1} of the area.” “Each part has ___ squares.”", "Squared paper, scissors, paper shapes to fold, pattern blocks, colored pencils."),
 }
 L["warm_guide"] = warm_guide(["multiply facts", "place value", "money in QR", "time to 5 minutes"],
@@ -206,10 +206,10 @@ for p, g in zip(L["youdo"], [
         steps="1. 16 squares in all. 2. 4 parts: 4 squares each. 3. Draw the lines. 4. Count to check. 5. Shade 1 part.",
         tell="“Every part needs 4 squares.”", ell="Frame: “Each part has ___ squares.”",
         tier2="Share 16 cubes into 4 groups first.", watch="Parts of 3, 4, 4, 5. Response: “Count each part. All 4?”"),
-    _gd(point="★★ 3 parts but not thirds.", student="“Tiny is wrong. The parts have 2, 2 and 4 squares.”",
+    _gd(point="★★ 3 parts but not thirds.", student="“Rashid is wrong. The parts have 2, 2 and 4 squares.”",
         steps="1. Count the squares in each part. 2. Are they all the same? 3. If not, they are not thirds.",
-        tell="“Thirds need 3 EQUAL parts.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Color each part; count.", watch="Agreeing with Tiny. Response: “Count each part. Same?”",
+        tell="“Thirds need 3 EQUAL parts.”", ell="Frame: “Rashid is not right because ___.”",
+        tier2="Color each part; count.", watch="Agreeing with Rashid. Response: “Count each part. Same?”",
         reveals="Whether the student checks equal area, not just the number of parts."),
     _gd(point="★★★ 1/4 of the same whole is the same area, whatever the shape.", student="“The same. Both are 1/4 of the same square.”",
         steps="1. Each square is cut into 4 equal parts. 2. Each shaded part is 1/4. 3. Same square, so the same area.",
@@ -246,7 +246,7 @@ INTROS = {
              ("In this problem we compare squares and strips.", GT(4, 4)), ("In this problem we check a circle for fourths.", FC(4))],
     "youdo": [("Name the shaded part of the rectangle.", FB(6, 1)), ("Name the shaded part of the circle.", FC(8)),
               ("Find the shapes with equal parts.", [{"k": "shapes2d", "shapes": ["square", "rectangle", "circle", "triangle"]}] + FC(2)),
-              ("Count squares to test the parts.", GT(3, 4)), ("Split the rectangle into 4 equal parts.", GT(2, 8)), ("Check Tiny's thirds.", GT(2, 4)),
+              ("Count squares to test the parts.", GT(3, 4)), ("Split the rectangle into 4 equal parts.", GT(2, 8)), ("Check Rashid's thirds.", GT(2, 4)),
               ("Compare Amira's and Omar's shading.", GT(4, 4) + FB(4, 1)), ("Make 3 equal parts with different shapes.", GT(2, 6))],
     "exit": [("Name each part of the rectangle.", FB(3, 1)), ("Count squares to test the parts.", GT(3, 3))],
 }

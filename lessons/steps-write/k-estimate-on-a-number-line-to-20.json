@@ -1,0 +1,368 @@
+{
+ "warm-0": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape on the right has 3 straight sides.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "warm-2": {
+  "goal": "We find: 1 more than 6.",
+  "steps": [
+   "Find 6 on the track.",
+   "Step on 1 box.",
+   "So 1 more than 6 is 7."
+  ],
+  "why": "7 comes just after 6.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "warm-3": {
+  "goal": "We find: 5 + 3 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "5 and 3 more.",
+   "I count them all.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: the number halfway between 0 and 10.",
+  "steps": [
+   "There are 10 jumps from 0 to 10.",
+   "Half of 10 jumps is 5 jumps.",
+   "Start at 0. Count on 5 jumps.",
+   "So halfway is 5."
+  ],
+  "why": "5 is 5 jumps from 0 and 5 jumps from 10.",
+  "say": [
+   "10 jumps in all.",
+   "Half is 5 jumps.",
+   "Halfway is 5."
+  ],
+  "answer": "Halfway is 5."
+ },
+ "ido-0": {
+  "goal": "We find: the number halfway between 10 and 20.",
+  "steps": [
+   "There are 10 jumps from 10 to 20.",
+   "Half of 10 jumps is 5 jumps.",
+   "Start at 10. Count on 5 jumps.",
+   "So halfway is 15."
+  ],
+  "why": "15 is 5 jumps from 10 and 5 jumps from 20.",
+  "say": [
+   "10 jumps in all.",
+   "Half is 5 jumps.",
+   "Halfway is 15."
+  ],
+  "answer": "Halfway is 15."
+ },
+ "ido-1": {
+  "goal": "We decide: where 13 and 19 go.",
+  "steps": [
+   "The 2 lines are the same length.",
+   "13 is like 3. Find 3 on the top line.",
+   "19 is like 9. Find 9 on the top line.",
+   "So 13 goes under the 3. 19 goes under the 9, close to 20."
+  ],
+  "why": "10 to 20 sits just like 0 to 10.",
+  "say": [
+   "13 sits under 3.",
+   "19 sits under 9."
+  ],
+  "answer": "13 goes under the 3. 19 goes under the 9, close to 20."
+ },
+ "ido-2": {
+  "goal": "We decide: where 17 goes on the number line.",
+  "steps": [
+   "The line goes from 10 to 20. Halfway is 15.",
+   "17 is more than 15. It goes after halfway.",
+   "17 is between 15 and 20.",
+   "So draw the arrow between 15 and 20, close to 15."
+  ],
+  "why": "17 is more than 15, so it goes after halfway.",
+  "say": [
+   "Halfway is 15.",
+   "17 is more than 15.",
+   "It goes after halfway."
+  ],
+  "answer": "Draw the arrow between 15 and 20, close to 15."
+ },
+ "wedo-0": {
+  "goal": "We decide: where 13 goes on the number line.",
+  "steps": [
+   "The line goes from 10 to 20. Halfway is 15.",
+   "13 is less than 15. It goes before halfway.",
+   "13 is between 10 and 15.",
+   "So draw the arrow between 10 and 15, close to 15."
+  ],
+  "why": "13 is less than 15, so it goes before halfway.",
+  "say": [
+   "Halfway is 15.",
+   "13 is less than 15.",
+   "It goes before halfway."
+  ],
+  "answer": "Draw the arrow between 10 and 15, close to 15."
+ },
+ "wedo-1": {
+  "goal": "We decide: which arrow shows 12.",
+  "steps": [
+   "Halfway is 15.",
+   "12 is less than 15.",
+   "12 is before halfway, close to 10.",
+   "So circle B."
+  ],
+  "why": "Before halfway is on the left, near 10.",
+  "say": [
+   "Halfway is 15.",
+   "12 is before halfway.",
+   "Circle B."
+  ],
+  "answer": "Arrow B shows 12."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 numbers between 10 and 15.",
+  "steps": [
+   "Find 10 and 15.",
+   "Count the marks in between: 11, 12, 13, 14.",
+   "So write 2 of them, like 12 and 13."
+  ],
+  "why": "Between means after 10 and before 15.",
+  "say": [
+   "After 10, before 15.",
+   "Pick 2 numbers."
+  ],
+  "answer": "Any 2 of 11, 12, 13 and 14."
+ },
+ "wedo-3": {
+  "goal": "We decide: does the arrow show 15?",
+  "steps": [
+   "Halfway is 15.",
+   "The arrow is before halfway.",
+   "So circle False. It is about 13."
+  ],
+  "why": "15 is halfway, but the arrow is to the left of halfway.",
+  "say": [
+   "15 is halfway.",
+   "The arrow is before.",
+   "Circle False."
+  ],
+  "answer": "Circle False. It is about 13."
+ },
+ "wedo-4": {
+  "goal": "We find: a number the arrow could show.",
+  "steps": [
+   "The arrow is near 20.",
+   "It is just before 20.",
+   "So it could be 19."
+  ],
+  "why": "Just before 20 is a little less than 20.",
+  "say": [
+   "The arrow is near 20.",
+   "A little less."
+  ],
+  "answer": "It could be about 19 (18 or 19)."
+ },
+ "youdo-0": {
+  "goal": "We decide: is 19 closer to 10 or 20?",
+  "steps": [
+   "Halfway is 15.",
+   "19 is after 15.",
+   "19 is 1 step from 20.",
+   "So 19 is closer to 20."
+  ],
+  "why": "After halfway is closer to 20.",
+  "say": [
+   "19 is after halfway.",
+   "1 step from 20."
+  ],
+  "answer": "19 is closer to 20."
+ },
+ "exit-0": {
+  "goal": "We decide: which arrow shows 14.",
+  "steps": [
+   "Halfway is 15.",
+   "14 is 1 less than 15.",
+   "14 is just before halfway.",
+   "So circle A."
+  ],
+  "why": "Just before halfway is a little to the left of the middle.",
+  "say": [
+   "14 is less than 15.",
+   "Just before halfway."
+  ],
+  "answer": "Arrow A shows 14.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: is 12 closer to 10 or 20?",
+  "steps": [
+   "Halfway is 15.",
+   "12 is before 15.",
+   "So 12 is closer to 10."
+  ],
+  "why": "Before halfway is closer to 10.",
+  "say": [
+   "12 is before halfway.",
+   "Circle 10."
+  ],
+  "answer": "12 is closer to 10."
+ },
+ "youdo-2": {
+  "goal": "We decide: is 17 closer to 10 or 20?",
+  "steps": [
+   "Halfway is 15.",
+   "17 is after 15.",
+   "So 17 is closer to 20."
+  ],
+  "why": "After halfway is closer to 20.",
+  "say": [
+   "17 is after halfway.",
+   "Circle 20."
+  ],
+  "answer": "17 is closer to 20."
+ },
+ "youdo-3": {
+  "goal": "We find: 2 numbers between 15 and 20.",
+  "steps": [
+   "Find 15 and 20.",
+   "Count the marks in between: 16, 17, 18, 19.",
+   "So write 2 of them, like 17 and 18."
+  ],
+  "why": "Between means after 15 and before 20.",
+  "say": [
+   "After 15, before 20.",
+   "Pick 2 numbers."
+  ],
+  "answer": "Any 2 of 16, 17, 18 and 19."
+ },
+ "youdo-4": {
+  "goal": "We decide: where 16 goes on the number line.",
+  "steps": [
+   "The line goes from 10 to 20. Halfway is 15.",
+   "16 is more than 15. It goes after halfway.",
+   "16 is between 15 and 20.",
+   "So draw the arrow between 15 and 20, close to 15."
+  ],
+  "why": "16 is more than 15, so it goes after halfway.",
+  "say": [
+   "Halfway is 15.",
+   "16 is more than 15.",
+   "It goes after halfway."
+  ],
+  "answer": "Draw the arrow between 15 and 20, close to 15."
+ },
+ "youdo-5": {
+  "goal": "We decide: which arrow shows 18.",
+  "steps": [
+   "Halfway is 15.",
+   "18 is after 15.",
+   "18 is close to 20.",
+   "So circle C."
+  ],
+  "why": "18 is after halfway and near 20.",
+  "say": [
+   "18 is after halfway.",
+   "Close to 20.",
+   "Circle C."
+  ],
+  "answer": "Arrow C shows 18."
+ },
+ "youdo-6": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The line goes from 10 to 20. Halfway is 15.",
+   "The arrow is before halfway.",
+   "It is between 10 and 15, close to 10.",
+   "So it is about 11."
+  ],
+  "why": "The arrow is before halfway, 15, so the number is about 11.",
+  "say": [
+   "Halfway is 15.",
+   "It is before halfway.",
+   "It is about 11."
+  ],
+  "answer": "It is about 11."
+ },
+ "youdo-7": {
+  "goal": "We find: a number the paint could cover.",
+  "steps": [
+   "Halfway is 15.",
+   "The paint is after halfway.",
+   "The paint is near 20.",
+   "So it could be 17."
+  ],
+  "why": "Numbers after halfway and before 20 are 16, 17, 18 and 19.",
+  "say": [
+   "The paint is after halfway.",
+   "Near 20."
+  ],
+  "answer": "It could be 16, 17, 18 or 19."
+ },
+ "youdo-8": {
+  "goal": "We find: the number halfway between 0 and 20.",
+  "steps": [
+   "There are 20 jumps from 0 to 20.",
+   "Half of 20 jumps is 10 jumps.",
+   "Start at 0. Count on 10 jumps.",
+   "So halfway is 10."
+  ],
+  "why": "10 is 10 jumps from 0 and 10 jumps from 20.",
+  "say": [
+   "20 jumps in all.",
+   "Half is 10 jumps.",
+   "Halfway is 10."
+  ],
+  "answer": "Halfway is 10."
+ },
+ "exit-1": {
+  "goal": "We decide: where 18 goes on the number line.",
+  "steps": [
+   "The line goes from 10 to 20. Halfway is 15.",
+   "18 is more than 15. It goes after halfway.",
+   "18 is between 15 and 20.",
+   "So draw the arrow between 15 and 20, close to 20."
+  ],
+  "why": "18 is more than 15, so it goes after halfway.",
+  "say": [
+   "Halfway is 15.",
+   "18 is more than 15.",
+   "It goes after halfway."
+  ],
+  "answer": "Draw the arrow between 15 and 20, close to 20."
+ },
+ "warm-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ }
+}

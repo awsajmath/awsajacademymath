@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "Turn clockwise from north.",
-   "ask": "Which way does Tiny face now?",
+   "ask": "Which way does Talal face now?",
    "look_for": {
     "right": "east",
     "mistake": "Writes west: turns counterclockwise."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Compare 360° and 300°.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Amna right?",
    "look_for": {
     "right": "False. 360° is a full turn; 300° stops 60° short.",
     "mistake": "Circles True: thinks they are the same."

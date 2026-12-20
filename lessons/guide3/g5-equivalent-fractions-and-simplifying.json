@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Divide both by the same number.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Jassim right?",
    "look_for": {
-    "right": "No. ÷ 5 top and bottom: 35/40 = 7/8 . Tiny divided 40 by 4.",
-    "mistake": "Circles Yes: does not see that Tiny divided 35 by 5 but 40 by 4."
+    "right": "No. ÷ 5 top and bottom: 35/40 = 7/8 . Jassim divided 40 by 4.",
+    "mistake": "Circles Yes: does not see that Jassim divided 35 by 5 but 40 by 4."
    }
   },
   {

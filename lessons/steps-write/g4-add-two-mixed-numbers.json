@@ -1,0 +1,371 @@
+{
+ "warm-1": {
+  "goal": "We find: the missing factors of 20.",
+  "steps": [
+   "Factors come in pairs that multiply to 20.",
+   "1 × 20 = 20.",
+   "Try 2: 2 × 10 = 20.",
+   "3 does not work. Try 4: 4 × 5 = 20.",
+   "So the missing factors are 4 and 10."
+  ],
+  "why": "2 × 10 = 20 and 4 × 5 = 20, so 4 and 10 are factors.",
+  "say": [
+   "Factors come in pairs.",
+   "2 × 10 = 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "The missing factors are 4 and 10."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 7, 3, 7 and 3 cm.",
+   "Add: 7 + 3 = 10. 10 + 7 = 17.",
+   "So 17 + 3 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "warm-3": {
+  "goal": "We find: 547 + 286 = .",
+  "steps": [
+   "Write 547 over 286, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 8 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "So 547 + 286 = 833."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 7 + 6 = 13.",
+   "4 + 8 + 1 = 13.",
+   "5 + 2 + 1 = 8.",
+   "547 + 286 = 833."
+  ],
+  "answer": "547 + 286 = 833."
+ },
+ "exit-0": {
+  "goal": "We find: 2 2/5 + 2 3/10.",
+  "steps": [
+   "2 2/5 is 2 wholes and 2 fifths.",
+   "Wholes: 2 + 2 = 4.",
+   "Split each fifth into 2 parts: 2/5 = 4/10.",
+   "Parts: 4/10 + 3/10 = 7/10.",
+   "So 2 2/5 + 2 3/10 = 4 7/10."
+  ],
+  "why": "We add wholes to wholes and parts to parts, once the parts are the same size.",
+  "say": [
+   "Add the wholes first.",
+   "2 fifths = 4 tenths.",
+   "4 tenths and 3 tenths: 7 tenths."
+  ],
+  "answer": "2 2/5 + 2 3/10 = 4 7/10.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 3 2/3 + 2 7/12.",
+  "steps": [
+   "Wholes: 3 + 2 = 5.",
+   "Split each third into 4 parts: 2/3 = 8/12.",
+   "Parts: 8/12 + 7/12 = 15/12.",
+   "15/12 is 1 whole and 3/12.",
+   "5 wholes and 1 more whole make 6 wholes.",
+   "So 3 2/3 + 2 7/12 = 6 3/12."
+  ],
+  "why": "12 twelfths make 1 whole, so 15/12 gives 1 more whole and 3/12.",
+  "say": [
+   "Add the wholes first.",
+   "2 thirds = 8 twelfths.",
+   "15 twelfths is 1 and 3 twelfths."
+  ],
+  "answer": "3 2/3 + 2 7/12 = 6 3/12.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2 1/5 + 3 3/5.",
+  "steps": [
+   "2 1/5 is 2 wholes and 1 fifth.",
+   "3 3/5 is 3 wholes and 3 fifths.",
+   "Wholes: 2 + 3 = 5.",
+   "Parts: 1/5 + 3/5 = 4/5.",
+   "So 2 1/5 + 3 3/5 = 5 4/5."
+  ],
+  "why": "We add wholes to wholes and fifths to fifths.",
+  "say": [
+   "2 wholes and 3 wholes: 5.",
+   "1 fifth and 3 fifths: 4 fifths.",
+   "The total is 5 4/5."
+  ],
+  "answer": "2 1/5 + 3 3/5 = 5 4/5."
+ },
+ "ido-1": {
+  "goal": "We find: 1 2/3 + 2 7/9.",
+  "steps": [
+   "Wholes: 1 + 2 = 3.",
+   "Split each third into 3 parts: 2/3 = 6/9.",
+   "Parts: 6/9 + 7/9 = 13/9.",
+   "A full bar is 9/9. 13/9 is 1 whole and 4/9.",
+   "3 wholes and 1 more whole make 4 wholes.",
+   "So 1 2/3 + 2 7/9 = 4 4/9."
+  ],
+  "why": "9 ninths make 1 whole, so 13/9 gives 1 more whole and 4/9.",
+  "say": [
+   "Add the wholes first.",
+   "2 thirds = 6 ninths.",
+   "13 ninths is 1 and 4 ninths."
+  ],
+  "answer": "1 2/3 + 2 7/9 = 4 4/9."
+ },
+ "ido-2": {
+  "goal": "We find: 1 4/5 + 2 3/10.",
+  "steps": [
+   "Wholes: 1 + 2 = 3.",
+   "Split each fifth into 2 parts: 4/5 = 8/10.",
+   "Parts: 8/10 + 3/10 = 11/10.",
+   "A full bar is 10/10. 11/10 is 1 whole and 1/10.",
+   "3 wholes and 1 more whole make 4 wholes.",
+   "So 1 4/5 + 2 3/10 = 4 1/10."
+  ],
+  "why": "10 tenths make 1 whole, so 11/10 gives 1 more whole and 1/10.",
+  "say": [
+   "Add the wholes first.",
+   "4 fifths = 8 tenths.",
+   "11 tenths is 1 and 1 tenth."
+  ],
+  "answer": "1 4/5 + 2 3/10 = 4 1/10."
+ },
+ "pre-0": {
+  "goal": "We find: 4 1/3 + 2.",
+  "steps": [
+   "4 1/3 is 4 wholes and 1 third.",
+   "2 is 2 wholes.",
+   "Wholes: 4 + 2 = 6. The 1/3 stays.",
+   "So 4 1/3 + 2 is 6 1/3."
+  ],
+  "why": "We add wholes to wholes; there are no parts to add to 1/3.",
+  "say": [
+   "Add the wholes.",
+   "4 + 2 = 6.",
+   "The fraction stays 1/3."
+  ],
+  "answer": "4 1/3 + 2 is 6 1/3."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 1/4 + 2 2/4.",
+  "steps": [
+   "1 1/4 is 1 whole and 1 fourth.",
+   "2 2/4 is 2 wholes and 2 fourths.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 1/4 + 2/4 = 3/4.",
+   "So 1 1/4 + 2 2/4 = 3 3/4."
+  ],
+  "why": "We add wholes to wholes and fourths to fourths.",
+  "say": [
+   "Add the wholes first.",
+   "1 + 2 = 3 wholes.",
+   "1 + 2 = 3 fourths."
+  ],
+  "answer": "1 1/4 + 2 2/4 = 3 3/4."
+ },
+ "wedo-1": {
+  "goal": "We find: 3 1/6 + 1 1/3.",
+  "steps": [
+   "Wholes: 3 + 1 = 4.",
+   "Split each third into 2 parts: 1/3 = 2/6.",
+   "Parts: 1/6 + 2/6 = 3/6.",
+   "So 3 1/6 + 1 1/3 = 4 3/6."
+  ],
+  "why": "Once the parts are all sixths, we can add them.",
+  "say": [
+   "Add the wholes first.",
+   "1 third = 2 sixths.",
+   "1 + 2 = 3 sixths."
+  ],
+  "answer": "3 1/6 + 1 1/3 = 4 3/6."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 3/4 + 1 3/4.",
+  "steps": [
+   "Wholes: 2 + 1 = 3.",
+   "Parts: 3/4 + 3/4 = 6/4.",
+   "A full bar is 4/4. 6/4 is 1 whole and 2/4.",
+   "3 wholes and 1 more whole make 4 wholes.",
+   "So 2 3/4 + 1 3/4 = 4 2/4."
+  ],
+  "why": "4 fourths make 1 whole, so 6/4 gives 1 more whole and 2/4.",
+  "say": [
+   "Add the wholes first.",
+   "3 + 3 = 6 fourths.",
+   "6 fourths is 1 and 2 fourths."
+  ],
+  "answer": "2 3/4 + 1 3/4 = 4 2/4."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 1/3 + 2 1/3.",
+  "steps": [
+   "1 1/3 is 1 whole and 1 third.",
+   "2 1/3 is 2 wholes and 1 third.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 1/3 + 1/3 = 2/3.",
+   "So 1 1/3 + 2 1/3 = 3 2/3."
+  ],
+  "why": "We add wholes to wholes and thirds to thirds.",
+  "say": [
+   "Wholes with wholes.",
+   "Parts with parts.",
+   "1 + 1 = 2 thirds."
+  ],
+  "answer": "1 1/3 + 2 1/3 = 3 2/3."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 2/5 + 1 1/5.",
+  "steps": [
+   "2 2/5 is 2 wholes and 2 fifths.",
+   "1 1/5 is 1 whole and 1 fifth.",
+   "Wholes: 2 + 1 = 3.",
+   "Parts: 2/5 + 1/5 = 3/5.",
+   "So 2 2/5 + 1 1/5 = 3 3/5."
+  ],
+  "why": "We add wholes to wholes and fifths to fifths.",
+  "say": [
+   "Wholes with wholes.",
+   "Parts with parts.",
+   "2 + 1 = 3 fifths."
+  ],
+  "answer": "2 2/5 + 1 1/5 = 3 3/5."
+ },
+ "youdo-2": {
+  "goal": "We find: 3 1/8 + 1 4/8.",
+  "steps": [
+   "3 1/8 is 3 wholes and 1 eighth.",
+   "1 4/8 is 1 whole and 4 eighths.",
+   "Wholes: 3 + 1 = 4.",
+   "Parts: 1/8 + 4/8 = 5/8.",
+   "So 3 1/8 + 1 4/8 = 4 5/8."
+  ],
+  "why": "We add wholes to wholes and eighths to eighths.",
+  "say": [
+   "Wholes with wholes.",
+   "Parts with parts.",
+   "1 + 4 = 5 eighths."
+  ],
+  "answer": "3 1/8 + 1 4/8 = 4 5/8."
+ },
+ "youdo-3": {
+  "goal": "We find: 2 1/4 + 1 3/8.",
+  "steps": [
+   "Wholes: 2 + 1 = 3.",
+   "Split each fourth into 2 parts: 1/4 = 2/8.",
+   "Parts: 2/8 + 3/8 = 5/8.",
+   "So 2 1/4 + 1 3/8 = 3 5/8."
+  ],
+  "why": "Once the parts are all eighths, we can add them.",
+  "say": [
+   "Add the wholes first.",
+   "1 fourth = 2 eighths.",
+   "2 + 3 = 5 eighths."
+  ],
+  "answer": "2 1/4 + 1 3/8 = 3 5/8."
+ },
+ "youdo-4": {
+  "goal": "We find: 4 1/2 + 2 3/10.",
+  "steps": [
+   "Wholes: 4 + 2 = 6.",
+   "Split each half into 5 parts: 1/2 = 5/10.",
+   "Parts: 5/10 + 3/10 = 8/10.",
+   "So 4 1/2 + 2 3/10 = 6 8/10."
+  ],
+  "why": "Once the parts are all tenths, we can add them.",
+  "say": [
+   "Add the wholes first.",
+   "1 half = 5 tenths.",
+   "5 + 3 = 8 tenths."
+  ],
+  "answer": "4 1/2 + 2 3/10 = 6 8/10."
+ },
+ "youdo-5": {
+  "goal": "We find: the total length of the two ribbons.",
+  "steps": [
+   "Add: 1 3/4 + 2 1/8.",
+   "Wholes: 1 + 2 = 3.",
+   "Split each fourth into 2 parts: 3/4 = 6/8.",
+   "Parts: 6/8 + 1/8 = 7/8.",
+   "So the total length is 3 7/8 m."
+  ],
+  "why": "Total means add; once the parts are all eighths, we can add them.",
+  "say": [
+   "Add the two lengths.",
+   "3 fourths = 6 eighths.",
+   "The total is 3 7/8 m."
+  ],
+  "answer": "The total length is 3 7/8 m."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 5/6 + 1 2/3.",
+  "steps": [
+   "Wholes: 2 + 1 = 3.",
+   "Split each third into 2 parts: 2/3 = 4/6.",
+   "Parts: 5/6 + 4/6 = 9/6.",
+   "A full bar is 6/6. 9/6 is 1 whole and 3/6.",
+   "3 wholes and 1 more whole make 4 wholes.",
+   "So 2 5/6 + 1 2/3 = 4 3/6."
+  ],
+  "why": "6 sixths make 1 whole, so 9/6 gives 1 more whole and 3/6.",
+  "say": [
+   "Add the wholes first.",
+   "2 thirds = 4 sixths.",
+   "9 sixths is 1 and 3 sixths."
+  ],
+  "answer": "2 5/6 + 1 2/3 = 4 3/6."
+ },
+ "pre-2": {
+  "goal": "We find: 13/9 as a mixed number.",
+  "steps": [
+   "13 ninths: 9 ninths make 1 whole.",
+   "13 − 9 = 4. 4 ninths are left.",
+   "So 13/9 = 1 4/9."
+  ],
+  "why": "9 ninths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "9 ninths make 1 whole.",
+   "1 whole, 4 left.",
+   "13/9 = 1 4/9."
+  ],
+  "answer": "13/9 = 1 4/9."
+ },
+ "pre-1": {
+  "goal": "We find: 2/7 + 3/7.",
+  "steps": [
+   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 3 = 5: 2/7 + 3/7 = 5/7."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "5/7"
+ }
+}

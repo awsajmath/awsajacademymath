@@ -1,0 +1,274 @@
+{
+ "warm-3": {
+  "goal": "We find: 25 hundredths as a decimal.",
+  "steps": [
+   "25 hundredths is 2 tenths and 5 hundredths.",
+   "Place value chart: 0 ones, 2 tenths, 5 hundredths.",
+   "So 25 hundredths = 0.25."
+  ],
+  "why": "Hundredths are the second place after the decimal point.",
+  "say": [
+   "Tenths first, then hundredths.",
+   "25 hundredths is 0.25."
+  ],
+  "answer": "25 hundredths = 0.25."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 5 cm.",
+   "4 sides of 5 cm: 4 × 5.",
+   "Count in 5s, 4 jumps: 5, 10, 15.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 5 is 4 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 4 jumps.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "exit-0": {
+  "goal": "We find: all the lines of symmetry on the house shape, and how many.",
+  "steps": [
+   "Try a vertical line through the roof point. The halves fit exactly.",
+   "Try a horizontal line. The roof does not fit on the bottom.",
+   "Try lines from corner to corner. The halves do not fit.",
+   "So draw the vertical line only. The house has 1 line of symmetry."
+  ],
+  "why": "Only a fold where the 2 halves fit exactly is a line of symmetry.",
+  "say": [
+   "I try each fold.",
+   "Only the vertical fold matches.",
+   "The house has 1 line."
+  ],
+  "answer": "1 line: the vertical line through the roof point.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is the slanted dashed line a line of symmetry.",
+  "steps": [
+   "The dashed line cuts the right triangle into 2 triangles.",
+   "Picture one part folding over the dashed line.",
+   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "So circle No. The 2 triangles are not mirror images."
+  ],
+  "why": "Parts that look equal must also fit exactly when folded.",
+  "say": [
+   "I fold in my head.",
+   "The parts are not mirror images.",
+   "I circle No."
+  ],
+  "answer": "No"
+ },
+ "ido-0": {
+  "goal": "We find: all the lines of symmetry on the rectangle, and how many.",
+  "steps": [
+   "Every line of symmetry goes through the center.",
+   "Vertical line: the halves fit exactly. Draw it.",
+   "Horizontal line: the halves fit exactly. Draw it.",
+   "Corner to corner: the corners do not meet. Do not draw it.",
+   "So the rectangle has 2 lines: 1 vertical, 1 horizontal."
+  ],
+  "why": "Only folds where the 2 halves fit exactly are lines of symmetry.",
+  "say": [
+   "I try each fold.",
+   "Corner to corner does not match.",
+   "A rectangle has 2 lines."
+  ],
+  "answer": "2 lines (1 vertical, 1 horizontal)."
+ },
+ "ido-1": {
+  "goal": "We decide: is Nouf's line a line of symmetry.",
+  "steps": [
+   "The dashed line cuts the shape into 2 parts.",
+   "Picture the left part folding over the dashed line.",
+   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "So circle No. The line is in the middle, but the parts do not match."
+  ],
+  "why": "A line in the middle is not enough; the 2 parts must be mirror images.",
+  "say": [
+   "In the middle is not enough.",
+   "The halves must match.",
+   "I circle No."
+  ],
+  "answer": "No"
+ },
+ "ido-2": {
+  "goal": "We find: all the lines of symmetry on the square, and how many.",
+  "steps": [
+   "Every line of symmetry goes through the center.",
+   "Vertical and horizontal lines: the halves fit exactly. That is 2 lines.",
+   "Corner to corner, both ways: the halves fit exactly. That is 2 lines.",
+   "2 + 2 = 4.",
+   "So the square has 4 lines of symmetry."
+  ],
+  "why": "A square has equal sides and equal corners, so it folds 4 ways.",
+  "say": [
+   "A square folds 4 ways.",
+   "Vertical, horizontal, 2 diagonals.",
+   "A square has 4 lines."
+  ],
+  "answer": "4 lines (vertical, horizontal and 2 diagonals)."
+ },
+ "pre-0": {
+  "goal": "We decide: is the dashed line a line of symmetry.",
+  "steps": [
+   "Fold the square on the dashed line in your mind.",
+   "Check each corner. The 2 parts fit exactly.",
+   "So yes, it is a line of symmetry."
+  ],
+  "why": "If the halves land exactly on top of each other, it is a line of symmetry.",
+  "say": [
+   "I fold on the line.",
+   "The halves match.",
+   "I circle Yes."
+  ],
+  "answer": "Yes"
+ },
+ "wedo-0": {
+  "goal": "We find: the squares to shade to make the shape symmetrical.",
+  "steps": [
+   "Take one blue square. Count the squares straight across to the line.",
+   "On the right, count the same in the same row. Shade that square.",
+   "Do this for every blue square. Next to the line stays next to it.",
+   "So shade the mirror image on the right: 7 squares shaded."
+  ],
+  "why": "Each shaded square has a mirror square the same distance on the other side.",
+  "say": [
+   "Each square has a mirror square.",
+   "Same distance from the line.",
+   "I shade the mirror image."
+  ],
+  "answer": "The mirror image on the right: each shaded square has a partner the same number of squares from the line (7 squares shaded)."
+ },
+ "wedo-2": {
+  "goal": "We find: a line of symmetry on each shape.",
+  "steps": [
+   "A: the circle fits on any fold through its center.",
+   "B: the trapezoid fits only on a vertical fold.",
+   "C: the octagon fits on any of 8 folds.",
+   "D: the rhombus fits on a vertical or a horizontal fold.",
+   "So draw one line on each shape with a ruler."
+  ],
+  "why": "A line of symmetry folds a shape into 2 halves that match, edge on edge.",
+  "say": [
+   "Halves must match.",
+   "Try each fold in my mind.",
+   "I draw 1 line each."
+  ],
+  "answer": "A: any line through the center. B: vertical. C: any of 8 lines. D: vertical or horizontal."
+ },
+ "wedo-3": {
+  "goal": "We decide: is the diagonal of the rectangle a line of symmetry.",
+  "steps": [
+   "The diagonal cuts the rectangle into 2 equal triangles.",
+   "Picture one triangle folding over the diagonal.",
+   "The corners do not meet. The halves do not fit exactly.",
+   "So circle No. A diagonal of a rectangle is not a line of symmetry."
+  ],
+  "why": "2 equal parts are not always mirror images; they must fit when folded.",
+  "say": [
+   "2 equal parts are not",
+   "always mirror images.",
+   "I circle No."
+  ],
+  "answer": "No. A diagonal of a rectangle is not a line of symmetry: the halves do not match when we fold."
+ },
+ "youdo-0": {
+  "goal": "We find: the line of symmetry on the triangle.",
+  "steps": [
+   "The triangle has 2 equal sides.",
+   "Try a vertical fold from the top vertex. The halves fit exactly.",
+   "Try a horizontal fold. The top does not fit on the bottom.",
+   "So draw 1 vertical line from the top vertex straight down."
+  ],
+  "why": "The 2 equal sides fold onto each other, so the line goes from the top vertex.",
+  "say": [
+   "2 equal sides.",
+   "The line goes from the top.",
+   "It is vertical."
+  ],
+  "answer": "1 vertical line from the top vertex."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the dashed line a line of symmetry on the heart.",
+  "steps": [
+   "The dashed line cuts the heart into 2 parts.",
+   "Picture the left part folding over the dashed line.",
+   "Check all around the edge. The 2 parts fit exactly.",
+   "So circle Yes. The halves are mirror images."
+  ],
+  "why": "Each side is a mirror image of the other, so the halves fit exactly.",
+  "say": [
+   "The halves are mirror images.",
+   "The halves match.",
+   "I circle Yes."
+  ],
+  "answer": "Yes"
+ },
+ "youdo-2": {
+  "goal": "We find: the squares to shade to make the shape symmetrical.",
+  "steps": [
+   "The line goes straight across.",
+   "Take one blue square. Count the rows straight down to the line.",
+   "Below the line, count the same rows in the same column. Shade there.",
+   "Do this for every blue square. Next to the line stays next to it.",
+   "So shade the mirror image below the line: 8 squares shaded."
+  ],
+  "why": "Each square above the line has a mirror square the same distance below it.",
+  "say": [
+   "Count from the line.",
+   "The same rows below.",
+   "I shade the mirror image."
+  ],
+  "answer": "The mirror image below the line: each square has a partner the same number of rows below the line (8 squares shaded)."
+ },
+ "youdo-3": {
+  "goal": "We find: all the lines of symmetry on the hexagon, and how many.",
+  "steps": [
+   "Every line of symmetry goes through the center.",
+   "Vertex to opposite vertex: the halves fit exactly. That is 3 lines.",
+   "Middle of a side to the opposite side: the halves fit. That is 3 lines.",
+   "3 + 3 = 6.",
+   "So the hexagon has 6 lines of symmetry."
+  ],
+  "why": "A regular hexagon folds exactly through each pair of opposite vertices and opposite sides.",
+  "say": [
+   "3 lines go vertex to vertex.",
+   "3 lines go side to side.",
+   "3 + 3 = 6."
+  ],
+  "answer": "6 lines."
+ },
+ "warm-2": {
+  "goal": "We decide: is 120° acute, right or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "120° is more than 90°.",
+   "So 120° is obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "120 is more than 90.",
+   "120° is obtuse."
+  ],
+  "answer": "120° is obtuse."
+ }
+}

@@ -159,8 +159,8 @@
        "ccss": [
         "3.G.A.2"
        ],
-       "prompt": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?",
-       "form_prompt": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?",
+       "prompt": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right?",
+       "form_prompt": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -175,8 +175,8 @@
        "paper_answer": "No",
        "answer_full": "No. The parts have 2, 2 and 4 squares. They are not equal.",
        "points": 1,
-       "help": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right? Is it No or Yes?",
-       "read_aloud": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right? Is it No or Yes?",
+       "help": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right? Is it No or Yes?",
+       "read_aloud": "Rashid says, “This shape is split into thirds because it has 3 parts.” Is Rashid right? Is it No or Yes?",
        "model_boxes": false,
        "answer_line": "No Yes",
        "scoring": "auto",

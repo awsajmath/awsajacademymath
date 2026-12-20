@@ -48,7 +48,7 @@ L = dict(
     ],
     wedo=[
         cq("", "3,142 × 21 =", "3,142 + 62,840 = 65,982"),
-        dict(prompt="Tiny works out 2,541 × 42. Tiny's tens line is 2,541 × 4 = 10,164. Circle True or False. Explain.",
+        dict(prompt="Jaber works out 2,541 × 42. Jaber's tens line is 2,541 × 4 = 10,164. Circle True or False. Explain.",
              work=TF + fr("2,541 × 40 = {B}"), a="False. The 4 is 4 tens: 2,541 × 40 = 101,640 (0 placeholder)."),
         dict(prompt="Estimate 4,958 × 26. Which is the closest? Circle it.", work=mc(["10,000", "150,000", "1,000,000"]),
              a="b) 150,000 (5,000 × 30)"),
@@ -65,13 +65,13 @@ L = dict(
              work=fr("QR {B}"), a="QR 30,000 (1,250 × 24)", multistep=True),
         dict(stars=3, prompt="Plane A flies 2,345 km a day for 14 days. Plane B flies 1,860 km a day for 16 days. Find which plane flies farther, and how much farther.",
              work=frs("Plane {B}", "{B} km farther"), a="Plane A: 32,830 km; B: 29,760 km; 3,070 km farther", multistep=True),
-        dict(stars=3, prompt="Kim works out 5,402 × 24. Kim's tens line is 10,804. Circle True or False. Explain.",
-             work=TF + fr("5,402 × 20 = {B}"), a="False. Kim forgot the 0 placeholder: 5,402 × 20 = 108,040."),
+        dict(stars=3, prompt="Khadija works out 5,402 × 24. Khadija's tens line is 10,804. Circle True or False. Explain.",
+             work=TF + fr("5,402 × 20 = {B}"), a="False. Khadija forgot the 0 placeholder: 5,402 × 20 = 108,040."),
     ],
     exit=[
         cq("", "1,234 × 21 =", "25,914 (1,234 + 24,680)", wide=True),
-        dict(wide=True, prompt="Tiny's tens line for 3,152 × 34 is 3,152 × 3. Circle the mistake.",
-             work=mc(["The 0 placeholder is missing: it is × 30.", "Tiny added.", "There is no mistake."]), a="a) it should be × 30"),
+        dict(wide=True, prompt="Dana's tens line for 3,152 × 34 is 3,152 × 3. Circle the mistake.",
+             work=mc(["The 0 placeholder is missing: it is × 30.", "Dana added.", "There is no mistake."]), a="a) it should be × 30"),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply a 4-digit number by a 2-digit number. We multiply by the ones, then the tens."
@@ -96,7 +96,7 @@ L["guide"] = guide(
            "× the tens: 2,313 × 3 tens = 69,390.", "Add the 2 lines with columns lined up: 74,016.", "Check against the estimate."],
     ido_watch=["<b>No 0 placeholder:</b> “You are multiplying by 30, not 3. Write the 0 first.”", "<b>Exchange not added:</b> “You exchanged 1. Add it in.”"],
     talk="Partner A says each step (“× ones”, “0”, “× tens”, “add”). Partner B writes it and checks with the estimate.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “The 4 in 42 is 4 tens. What is 2,541 × 40?”", "<b>Picks 1,000,000:</b> “Round each number: 5,000 × 30.”"],
+    wedo_watch=["<b>Agrees with Jaber:</b> “The 4 in 42 is 4 tens. What is 2,541 × 40?”", "<b>Picks 1,000,000:</b> “Round each number: 5,000 × 30.”"],
     stuck="Cover all but the line you are on. Use a place value chart to show × 10.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: the 2 partial products, the 0 placeholder, add and check. Leave the planes problem (★★★) until the method is secure.",
@@ -137,8 +137,8 @@ attach(L, {
     "wedo": [
         N("In this problem we multiply 3,142 by 21.", "× 1 = 3,142. 0, × 2 tens = 62,840. Add: 65,982.", ["Line 1: 3,142.", "Line 2: 62,840.", "Add: 65,982."],
           "Frame: “The partial products are ___ and ___.”", "Column method tool, steps.", "Line 2 as 6,284. Response: “Write the 0 first.”", tools=[COL(3142, 21)]),
-        N("In this problem we test Tiny's tens line.", "The 4 in 42 is 4 tens, so the line is 2,541 × 40 = 101,640. Tiny multiplied by 4.",
-          ["The 4 is worth 40.", "2,541 × 4 = 10,164, × 10 = 101,640.", "Circle False."], "Frame: “Tiny is wrong because the 4 is ___.”",
+        N("In this problem we test Jaber's tens line.", "The 4 in 42 is 4 tens, so the line is 2,541 × 40 = 101,640. Jaber multiplied by 4.",
+          ["The 4 is worth 40.", "2,541 × 4 = 10,164, × 10 = 101,640.", "Circle False."], "Frame: “Jaber is wrong because the 4 is ___.”",
           "Place value chart for × 10.", "Circling True. Response: “What is the 4 in 42 worth?”", tools=[COL(2541, 42)]),
         N("In this problem we estimate.", "4,958 is about 5,000. 26 is about 30. 5,000 × 30 = 150,000.", ["Round each number.", "5 × 3 = 15.", "150,000."],
           "Frame: “___ is about ___.”", "Place value chart: 5,000 × 3 = 15,000, then × 10.", "Picking 10,000. Response: “Is 5,000 × 30 that small?”"),
@@ -168,8 +168,8 @@ attach(L, {
           ["2,345 × 14 = 32,830.", "1,860 × 16 = 29,760.", "Subtract: 3,070."], "Frame: “Plane ___ flies ___ km farther.”",
           "Grid: 1 multiplication on each side.", "Stopping after 1 step. Response: “How much farther means subtract.”", tell="“3 steps: ×, ×, then −.”",
           tools=[COL(2345, 14)], reveals="Plans a multi-step problem."),
-        N("In this problem we check Kim's tens line.", "The 2 in 24 is 2 tens: 5,402 × 20 = 108,040. Kim wrote 5,402 × 2 = 10,804.",
-          ["The 2 is 2 tens.", "5,402 × 20 = 108,040.", "Circle False."], "Frame: “Kim forgot the ___.”", "Place value chart.",
+        N("In this problem we check Khadija's tens line.", "The 2 in 24 is 2 tens: 5,402 × 20 = 108,040. Khadija wrote 5,402 × 2 = 10,804.",
+          ["The 2 is 2 tens.", "5,402 × 20 = 108,040.", "Circle False."], "Frame: “Khadija forgot the ___.”", "Place value chart.",
           "Circling True. Response: “Is that line × 2 or × 20?”", tell="“What is the tens digit worth?”", reveals="Spots a missing placeholder."),
     ],
     "exit": [

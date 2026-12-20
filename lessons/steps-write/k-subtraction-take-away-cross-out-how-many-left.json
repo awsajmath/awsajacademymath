@@ -1,0 +1,272 @@
+{
+ "warm-1": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "The shape on the right has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "pre-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 6 apples."
+  ],
+  "answer": "There are 6 apples."
+ },
+ "pre-1": {
+  "goal": "We find: the whole. The parts are 3 and 2.",
+  "steps": [
+   "The parts are 3 and 2.",
+   "Count on from 3: 4, 5.",
+   "So the whole is 5."
+  ],
+  "why": "3 and 2 make 5. The whole is both parts.",
+  "say": [
+   "The 2 parts make the whole.",
+   "3 and 2 make 5."
+  ],
+  "answer": "The whole is 5."
+ },
+ "pre-2": {
+  "goal": "We find: the whole is 4, one part is 3. What is the other part?",
+  "steps": [
+   "The whole is 4.",
+   "One part is 3.",
+   "Count on from 3 to 4: 4. That is 1.",
+   "So the other part is 1."
+  ],
+  "why": "3 and 1 make 4.",
+  "say": [
+   "The whole is 4.",
+   "One part is 3.",
+   "The other part is 1."
+  ],
+  "answer": "The other part is 1."
+ },
+ "warm-2": {
+  "goal": "We find: the biggest number, 13, 20 or 8.",
+  "steps": [
+   "Draw a row of dots for 13, 20 and 8.",
+   "Start each row at the left.",
+   "The row of 20 is the longest.",
+   "So 20 is the biggest. Circle 20."
+  ],
+  "why": "The longest row has the most dots, so its number is the biggest.",
+  "say": [
+   "Line up the rows.",
+   "The row of 20 is longest.",
+   "20 is the biggest."
+  ],
+  "answer": "20 is the biggest. Circle 20."
+ },
+ "exit-0": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 6. Draw 6 dots.",
+   "Cross out 4 of them.",
+   "Count the dots left: 2.",
+   "So 6 − 4 = 2. Now there are 2."
+  ],
+  "why": "We take away 4, so we count only the ones not crossed out: 6 − 4 = 2.",
+  "say": [
+   "Start with 6.",
+   "Cross out 4.",
+   "2 are left."
+  ],
+  "answer": "Now there are 2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 5. Draw 5 dots.",
+   "Cross out 3 of them.",
+   "Count the dots left: 2.",
+   "So 5 − 3 = 2. Now there are 2."
+  ],
+  "why": "We take away 3, so we count only the ones not crossed out: 5 − 3 = 2.",
+  "say": [
+   "Start with 5.",
+   "Cross out 3.",
+   "2 are left."
+  ],
+  "answer": "Now there are 2."
+ },
+ "ido-0": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 5. Draw 5 dots.",
+   "Cross out 3 of them.",
+   "Count the dots left: 2.",
+   "So 5 − 3 = 2. Now there are 2."
+  ],
+  "why": "We take away 3, so we count only the ones not crossed out: 5 − 3 = 2.",
+  "say": [
+   "Start with 5.",
+   "Cross out 3.",
+   "2 are left."
+  ],
+  "answer": "Now there are 2. (First there were 5. Then 3 were taken away.)"
+ },
+ "ido-1": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 7. Draw 7 dots.",
+   "Cross out 5 of them.",
+   "Count the dots left: 2.",
+   "So 7 − 5 = 2. Now there are 2."
+  ],
+  "why": "We take away 5, so we count only the ones not crossed out: 7 − 5 = 2.",
+  "say": [
+   "Start with 7.",
+   "Cross out 5.",
+   "2 are left."
+  ],
+  "answer": "Cross out 5. First 7, then 5 taken away, now 2."
+ },
+ "wedo-0": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 6. Draw 6 dots.",
+   "Cross out 2 of them.",
+   "Count the dots left: 4.",
+   "So 6 − 2 = 4. Now there are 4."
+  ],
+  "why": "We take away 2, so we count only the ones not crossed out: 6 − 2 = 4.",
+  "say": [
+   "Start with 6.",
+   "Cross out 2.",
+   "4 are left."
+  ],
+  "answer": "Now there are 4. (First there were 6. Then 2 were taken away.)"
+ },
+ "wedo-2": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 8. Draw 8 dots.",
+   "Cross out 3 of them.",
+   "Count the dots left: 5.",
+   "So 8 − 3 = 5. Now there are 5."
+  ],
+  "why": "We take away 3, so we count only the ones not crossed out: 8 − 3 = 5.",
+  "say": [
+   "Start with 8.",
+   "Cross out 3.",
+   "5 are left."
+  ],
+  "answer": "Now there are 5. (First there were 8. Then 3 were taken away.)"
+ },
+ "wedo-3": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 10. Draw 10 dots.",
+   "Cross out 4 of them.",
+   "Count the dots left: 6.",
+   "So 10 − 4 = 6. Now there are 6."
+  ],
+  "why": "We take away 4, so we count only the ones not crossed out: 10 − 4 = 6.",
+  "say": [
+   "Start with 10.",
+   "Cross out 4.",
+   "6 are left."
+  ],
+  "answer": "Now there are 6. (First there were 10. Then 4 were taken away.)"
+ },
+ "youdo-0": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 5. Draw 5 dots.",
+   "Cross out 1 of them.",
+   "Count the dots left: 4.",
+   "So 5 − 1 = 4. Now there are 4."
+  ],
+  "why": "We take away 1, so we count only the ones not crossed out: 5 − 1 = 4.",
+  "say": [
+   "Start with 5.",
+   "Cross out 1.",
+   "4 are left."
+  ],
+  "answer": "Now there are 4. (First there were 5. Then 1 was taken away.)"
+ },
+ "youdo-1": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 6. Draw 6 dots.",
+   "Cross out 3 of them.",
+   "Count the dots left: 3.",
+   "So 6 − 3 = 3. Now there are 3."
+  ],
+  "why": "We take away 3, so we count only the ones not crossed out: 6 − 3 = 3.",
+  "say": [
+   "Start with 6.",
+   "Cross out 3.",
+   "3 are left."
+  ],
+  "answer": "Now there are 3. (First there were 6. Then 3 were taken away.)"
+ },
+ "youdo-2": {
+  "goal": "We find: the number sentence for 5 take away 4.",
+  "steps": [
+   "Start with 5. Draw 5 dots.",
+   "Cross out 4 of them.",
+   "Count the dots left: 1.",
+   "So 5 − 4 = 1."
+  ],
+  "why": "We take away 4, so we count only the ones not crossed out: 5 − 4 = 1.",
+  "say": [
+   "Start with 5.",
+   "Cross out 4.",
+   "1 is left."
+  ],
+  "answer": "5 − 4 = 1"
+ },
+ "youdo-3": {
+  "goal": "We find: how many are left.",
+  "steps": [
+   "Start with 9. Draw 9 dots.",
+   "Cross out 4 of them.",
+   "Count the dots left: 5.",
+   "So 9 − 4 = 5. Now there are 5."
+  ],
+  "why": "We take away 4, so we count only the ones not crossed out: 9 − 4 = 5.",
+  "say": [
+   "Start with 9.",
+   "Cross out 4.",
+   "5 are left."
+  ],
+  "answer": "Cross out 4. First 9, then 4 taken away, now 5."
+ }
+}

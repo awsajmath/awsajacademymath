@@ -1,0 +1,279 @@
+{
+ "warm-3": {
+  "goal": "We find: 4.7 × 100.",
+  "steps": [
+   "Write 4.7 in a place value chart: 4 ones and 7 tenths.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 ones become 4 hundreds. 7 tenths become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 4.7 × 100 = 470."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 470 ÷ 100 = 4.7.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "4.7 × 100 = 470."
+  ],
+  "answer": "4.7 × 100 = 470."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 6 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 6: 3, 6.",
+   "Count the jumps: 2.",
+   "So 6 ÷ 3 = 2."
+  ],
+  "why": "2 × 3 = 6.",
+  "say": [
+   "How many 3s in 6?",
+   "3, 6.",
+   "6 ÷ 3 = 2."
+  ],
+  "answer": "6 ÷ 3 = 2."
+ },
+ "warm-2": {
+  "goal": "We find: 3 × 4 + 2.",
+  "steps": [
+   "Multiply first: 3 × 4 = 12.",
+   "Then add: 12 + 2 = 14.",
+   "So 3 × 4 + 2 = 14."
+  ],
+  "why": "3 groups of 4 is 12, and 2 more is 14.",
+  "say": [
+   "3 × 4 = 12.",
+   "12 + 2 = 14."
+  ],
+  "answer": "3 × 4 + 2 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: 2 fifths × 3.",
+  "steps": [
+   "2 fifths × 3 is 3 groups of 2/5.",
+   "Multiply the numerator: 2 × 3 = 6. The denominator stays 5.",
+   "5 fifths make 1 whole. 6 fifths is 1 whole and 1 fifth.",
+   "So 2 fifths × 3 is 6/5 = 1 1/5."
+  ],
+  "why": "3 groups of 2 fifths is 6 fifths, and 5 fifths make 1 whole.",
+  "say": [
+   "3 groups of 2 fifths.",
+   "That is 6 fifths.",
+   "6 fifths is 1 1/5."
+  ],
+  "answer": "6/5 (6 fifths) = 1 1/5."
+ },
+ "exit-0": {
+  "goal": "We find: 6/7 ÷ 3.",
+  "steps": [
+   "Draw a bar of 7 equal parts. Shade 6 parts: 6/7.",
+   "Share the 6 shaded parts into 3 equal groups.",
+   "Each group has 6 ÷ 3 = 2 parts.",
+   "The parts are still sevenths. The denominator stays 7.",
+   "So 6 sevenths ÷ 3 = 2 sevenths: 2/7."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Share the shaded parts.",
+   "The denominator stays 7.",
+   "6 sevenths ÷ 3 = 2 sevenths."
+  ],
+  "answer": "6 sevenths ÷ 3 = 2 sevenths (2/7).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 1/9 ÷ 3.",
+  "steps": [
+   "Draw a bar of 9 equal parts. Shade 1 part: 1/9.",
+   "1 part will not share into 3 equal groups. Split every part into 3.",
+   "Now the whole has 9 × 3 = 27 small parts.",
+   "1 share is 1 small part from each shaded part: 1 small part.",
+   "So 1 ninth ÷ 3 = 1/27."
+  ],
+  "why": "Splitting every part into 3 makes 27 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "say": [
+   "Split every part into 3.",
+   "9 × 3 = 27 parts.",
+   "The answer is 1/27."
+  ],
+  "answer": "1 ninth ÷ 3 = 1/27.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 6/7 ÷ 2.",
+  "steps": [
+   "Draw a bar of 7 equal parts. Shade 6 parts: 6/7.",
+   "Share the 6 shaded parts into 2 equal groups.",
+   "Each group has 6 ÷ 2 = 3 parts.",
+   "The parts are still sevenths. The denominator stays 7.",
+   "So 6 sevenths ÷ 2 = 3 sevenths: 3/7."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Share the shaded parts.",
+   "The denominator stays 7.",
+   "6 sevenths ÷ 2 = 3 sevenths."
+  ],
+  "answer": "6 sevenths ÷ 2 = 3 sevenths (3/7)."
+ },
+ "ido-1": {
+  "goal": "We find: 1/9 ÷ 3.",
+  "steps": [
+   "Draw a bar of 9 equal parts. Shade 1 part: 1/9.",
+   "1 part will not share into 3 equal groups. Split every part into 3.",
+   "Now the whole has 9 × 3 = 27 small parts.",
+   "1 share is 1 small part from each shaded part: 1 small part.",
+   "So 1 ninth ÷ 3 = 1/27."
+  ],
+  "why": "Splitting every part into 3 makes 27 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "say": [
+   "Split every part into 3.",
+   "9 × 3 = 27 parts.",
+   "The answer is 1/27."
+  ],
+  "answer": "1 ninth ÷ 3 = 1/27."
+ },
+ "pre-1": {
+  "goal": "We find: 6 sevenths shared between 2.",
+  "steps": [
+   "Shade 6 of 7 equal parts: 6 sevenths.",
+   "Share the 6 shaded sevenths into 2 equal groups.",
+   "6 ÷ 2 = 3. The parts stay sevenths.",
+   "So each gets 3 sevenths."
+  ],
+  "why": "Sevenths share like objects: 6 things shared between 2 is 3 things.",
+  "say": [
+   "Share 6 sevenths between 2.",
+   "6 ÷ 2 = 3.",
+   "Each gets 3 sevenths."
+  ],
+  "answer": "Each gets 3 sevenths (3/7)."
+ },
+ "wedo-0": {
+  "goal": "We find: 9/10 ÷ 3.",
+  "steps": [
+   "Draw a bar of 10 equal parts. Shade 9 parts: 9/10.",
+   "Share the 9 shaded parts into 3 equal groups.",
+   "Each group has 9 ÷ 3 = 3 parts.",
+   "The parts are still tenths. The denominator stays 10.",
+   "So 9 tenths ÷ 3 = 3 tenths: 3/10."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Share the shaded parts.",
+   "The denominator stays 10.",
+   "9 tenths ÷ 3 = 3 tenths."
+  ],
+  "answer": "9 tenths ÷ 3 = 3 tenths (3/10)."
+ },
+ "wedo-2": {
+  "goal": "We find: 1/4 ÷ 2.",
+  "steps": [
+   "Draw a bar of 4 equal parts. Shade 1 part: 1/4.",
+   "1 part will not share into 2 equal groups. Split every part into 2.",
+   "Now the whole has 4 × 2 = 8 small parts.",
+   "1 share is 1 small part from each shaded part: 1 small part.",
+   "So 1 fourth ÷ 2 = 1/8."
+  ],
+  "why": "Splitting every part into 2 makes 8 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "say": [
+   "Split every part into 2.",
+   "4 × 2 = 8 parts.",
+   "The answer is 1/8."
+  ],
+  "answer": "1 fourth ÷ 2 = 1/8."
+ },
+ "youdo-0": {
+  "goal": "We find: 4/5 ÷ 2.",
+  "steps": [
+   "Draw a bar of 5 equal parts. Shade 4 parts: 4/5.",
+   "Share the 4 shaded parts into 2 equal groups.",
+   "Each group has 4 ÷ 2 = 2 parts.",
+   "The parts are still fifths. The denominator stays 5.",
+   "So 4 fifths ÷ 2 = 2 fifths: 2/5."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Share the shaded parts.",
+   "The denominator stays 5.",
+   "4 fifths ÷ 2 = 2 fifths."
+  ],
+  "answer": "4 fifths ÷ 2 = 2 fifths (2/5)."
+ },
+ "youdo-1": {
+  "goal": "We find: 6/11 ÷ 3.",
+  "steps": [
+   "Draw a bar of 11 equal parts. Shade 6 parts: 6/11.",
+   "Share the 6 shaded parts into 3 equal groups.",
+   "Each group has 6 ÷ 3 = 2 parts.",
+   "The parts are still elevenths. The denominator stays 11.",
+   "So 6 elevenths ÷ 3 = 2 elevenths: 2/11."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Share the shaded parts.",
+   "The denominator stays 11.",
+   "6 elevenths ÷ 3 = 2 elevenths."
+  ],
+  "answer": "6 elevenths ÷ 3 = 2 elevenths (2/11)."
+ },
+ "youdo-2": {
+  "goal": "We find: 12/13 ÷ 4 and 10/17 ÷ 5.",
+  "steps": [
+   "12 thirteenths ÷ 4: 12 ÷ 4 = 3, so 3 thirteenths.",
+   "10 seventeenths ÷ 5: 10 ÷ 5 = 2, so 2 seventeenths.",
+   "So the answers are 3/13 and 2/17."
+  ],
+  "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
+  "say": [
+   "Divide the numerator.",
+   "Keep the denominator.",
+   "3/13 and 2/17."
+  ],
+  "answer": "12 thirteenths ÷ 4 = 3/13. 10 seventeenths ÷ 5 = 2/17."
+ },
+ "youdo-3": {
+  "goal": "We find: 1/5 ÷ 2 and 1/9 ÷ 3.",
+  "steps": [
+   "1 fifth ÷ 2: split each fifth into 2. 5 × 2 = 10: 1/10.",
+   "1 ninth ÷ 3: split each ninth into 3. 9 × 3 = 27: 1/27.",
+   "So the answers are 1/10 and 1/27."
+  ],
+  "why": "1 part will not share, so we split every part. 1 share is 1 small part.",
+  "say": [
+   "Split every part.",
+   "Count all the small parts.",
+   "1/10 and 1/27."
+  ],
+  "answer": "1 fifth ÷ 2 = 1/10. 1 ninth ÷ 3 = 1/27."
+ },
+ "youdo-7": {
+  "goal": "We find: what fraction of the whole pizza is each piece.",
+  "steps": [
+   "Ali cuts 5/9 into 3 equal pieces: 5 ninths ÷ 3.",
+   "5 parts will not share into 3. Split every ninth into 3.",
+   "Now the whole has 9 × 3 = 27 small parts.",
+   "1 piece is 1 small part from each shaded part: 5 small parts.",
+   "So each piece is 5/27 of the pizza."
+  ],
+  "why": "Splitting every ninth into 3 makes 27 equal parts in the whole pizza. Each piece takes 1 small part from each shaded ninth.",
+  "say": [
+   "5 ninths ÷ 3.",
+   "Split every ninth into 3.",
+   "Each piece is 5/27."
+  ],
+  "answer": "Each piece is 5/27 of the pizza."
+ }
+}

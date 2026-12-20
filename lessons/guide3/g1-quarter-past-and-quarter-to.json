@@ -22,6 +22,6 @@
   {"n": 20, "say": "Look at where the minute hand points.", "ask": "Is the minute hand on 3 or on 9?", "look_for": {"right": "quarter to 7", "mistake": "Circles quarter past 6: mixes up 3 and 9."}},
   {"n": 21, "say": "Check both hands.", "ask": "Where is the minute hand at quarter past?", "look_for": {"right": "a) quarter past 11", "mistake": "Circles quarter to 11."}},
   {"n": 22, "say": "There can be more than one answer.", "ask": "Where is the minute hand at quarter past?", "look_for": {"right": "A and C", "mistake": "Circles B: its minute hand is on 9, so it shows quarter to."}},
-  {"n": 23, "say": "Use because in your answer.", "ask": "Where is the minute hand at quarter to?", "look_for": {"right": "quarter to 4; the minute hand points to 9", "mistake": "Agrees with Jo: reads the 9 as the hour."}},
+  {"n": 23, "say": "Use because in your answer.", "ask": "Where is the minute hand at quarter to?", "look_for": {"right": "quarter to 4; the minute hand points to 9", "mistake": "Agrees with Joud: reads the 9 as the hour."}},
   {"n": 24, "say": "Look where the minute hand points.", "ask": "What hour comes next?", "look_for": {"right": "quarter to 2", "mistake": "Writes quarter past 1."}}
  ]}

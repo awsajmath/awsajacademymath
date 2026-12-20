@@ -1,0 +1,66 @@
+{
+ "warm-2": {
+  "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "31 is only 1 more. It is not 31.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40.",
+   "Not 31."
+  ],
+  "answer": "The next number is 40."
+ },
+ "warm-1": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 4 straight sides, all the same length.",
+   "So the square is the 2nd shape. Circle it."
+  ],
+  "why": "The 2nd shape has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "The square is",
+   "the 2nd shape."
+  ],
+  "answer": "The square is the 2nd shape."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 25 or 52.",
+  "steps": [
+   "Compare the tens: 2 and 5.",
+   "2 is less than 5.",
+   "So 52 is greater. Circle 52."
+  ],
+  "why": "The first different column decides: 5 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "52 is greater."
+  ],
+  "answer": "52 is the greater number."
+ }
+}

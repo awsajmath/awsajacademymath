@@ -1,0 +1,745 @@
+# pictogram-tally: problem list for L5 (Write it pass)
+
+108 problems in 20 lessons (by grade: G1 51, G2 30, G3 18, G4 3, G5 6; was 79: G1 50, G2 24, G3 3, G5 2). Template: lessons/player/cpa_types.js, pictogram-tally (ptRead, ptPicto, ptBlock, ptTally, ptPlot, ptKey, ptGroups, ptCountRow). Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules
+- Kinds: tally (one tally, or "Write the totals" for every row of a tally chart; "How many tally marks?" and "Count the tally marks: 1 gate of 5 and 3 more." too), read (one row or column; a chart with one row needs no name), more / fewer (2 rows), total (some rows or all), plot-count (the Xs over one number, the X marks above a number, the numbers longer than n, or all the Xs), plot-more, plot-most, key-count ("1 circle = 5. How many circles show 15?", keys of 1 too), key-find ("5 squares show 50 children. Write the key.").
+- Charts read from the card's own picture: tally marks (a table row with no marks is kept: "Fish has no marks."); G1-G2 pictograms with a header row and a "Key:" line; G2-G3 picture graphs with no header row (a box for each row, the key under the chart, whole circles and one half or 3-quarter circle at the end of a row: only a half may be in a row the question asks about); block diagrams with the number scale; line plots with whole number or fraction labels (5/8, 1 3/4; fractions written as stacked .sfrac in the card text are read too). Day names may be short on the chart ("Tue" for Tuesday).
+- One idea a step. Tally: "Each gate is 5 marks: 4 marks and 1 across." / "There are 3 gates and 2 single marks." / "Count the gates in 5s. Then count on the single marks in 1s." / So. Tally chart: "Each gate is 5 marks: 4 marks and 1 across." / "Look at one row at a time. Count the gates in 5s." / "Then count on the single marks in 1s." / "Fish has no marks." / So. Quick: "Each gate is 5. Count the gates in 5s. Then count on the single marks."
+- Keys: "Find the golf row. The key: 1 circle = 10." (no ", so" rule on it); only when a row asked about has a half: "Half a circle is half of 10. That is 5."; then "The golf row has 1 whole circle and half a circle." / "Count in 10s for the whole circle. Then add 5 for the half." ("whole" only when the chart has halves). Count wording: "Count in 2s, 1 count for each circle."; key 1 "Count the squares in the cheese row."; an empty row "Look for squares in the tennis row. Are there any?".
+- More, fewer, total: the row values are counted, then told: "Count each row in 2s, 1 count for each circle." (block: "Count the shaded blocks in each column."; key 1: "Count the squares in each row.") / "Tariq is 10 and Bilal is 4." with a box by each row / "So subtract 10 − 4 and write how many more."
+- Line plots: "Each X is 1 crayon." (singular noun from the words; plot-most from the title or the axis title, else "object") / "Find 1 3/4 on the number line." / "Touch each X above 1 3/4 and count." / So. Longer than: "Longer than 2 inches means the numbers to the right of 2: ..." / "Count the Xs above each one." (boxes). Count all: "Count the Xs above each number." (boxes). More: "Find 7 and 5 on the number line." / "Count the Xs above 7 and above 5." (boxes) / "So subtract 3 − 1 and write how many more."
+- Pictures: the card's chart drawn again with the key, the rows ringed in gold; G3 picture graphs keep the key under the chart; block diagrams keep the number scale at the left, and the last picture has a red dashed line from the top of each asked column across to the scale (the number is not ringed); line plots keep the axis title under the line and draw fractions stacked (16 px); key problems draw the key in a gold ring, then 1 symbol for each count with the count under it (2, 4, 6 ...), and for "Write the key" the row of symbols with "= 8 children" at its end and the key with an empty box.
+- Make it: craft sticks laid as gates ("Lay out craft sticks like the tally: 1 stick for each mark." / "In each gate, 4 sticks stand up and the 5th lies across." / "Count the gates in 5s. Then count on the single sticks in 1s."); a counter on each symbol (key 1); a tower of k cubes or a ten rod on each symbol (cubes 14 px, the row grows to fit), half the cubes on a half ("Count the rods in 10s. Then count on the 5 cubes."); cube towers for block columns; a paper number line with a cube for each X (G3-G5 too: G4-G5 always get Make it for graphs); the N cubes in towers of k for key-count; the N cubes shared into n groups under the symbols for key-find.
+- No step names the value the child writes; the last step starts with "So" and names no answer. US spelling, no em dashes.
+
+## Left out (declined) and why
+- Complete, draw, shade or color a chart; make a tally chart; circle the most or least; True / False, says, right, better, best, which key; numbered "1. ... 2. ..." cards; tables of numbers (tables-data's); scaled bar charts (bar-chart's); fraction line plot totals and differences of lengths (fraction arithmetic).
+- From the design check's possible list (14), all left out: two reads on one card (g2-interpret-pictograms youdo-0 "red: cars blue: cars": needs a two-answer So line); vague quick cards (g2-collect-and-represent-data pre-2 "Read the picture graph.", warm-1 "Compare the rows."; g2-draw-bar-charts warm-1 "Read the Cat row."; g2-make-3d-shapes warm-1 "Read the Dog row."): no question to answer; g2-measure-and-draw-accurately warm-1 ("1 circle = 2. 4 circles =", no chart: a key-value kind, 1 problem); g1-block-diagrams pre-0 ("Count the blocks.": which blocks is not said); g3-draw-scaled-picture-and-bar-graphs youdo-5, exit-0 (a half symbol or the word Draw in key-count); the "1. ... 2. ..." picture graph cards (g2-collect-and-represent-data wedo-2, youdo-5, youdo-7; g2-draw-pictograms wedo-3, youdo-6), which every type leaves out.
+- A row asked about with a 3-quarter circle (G3 key 4) is not read (only halves are taught on these cards); the rest of that chart is drawn as on the card.
+- Recommendation 5 of the check (a last picture that lines the 2 rows up and brackets the extra symbols) is not built yet.
+
+## Card faults for Tim (lesson data, not fixed)
+- g2-collect-and-represent-data wedo-0 Make it says "lolly sticks" (UK; "craft sticks").
+- g1-interpret-pictograms-1-1 guide says "1 cube = 1 children"; wedo-3 teaching point says "Ladybird" where the card says ladybug.
+
+## Design check fixes (19 Dec)
+- From /tmp/review-pt/REPORT.md, all 14 L6 faults fixed as in the Rules above (pictures for the key problems; the Fish row; tally steps split; empty rows; the half rule and the half count; row values counted in more / fewer / total; block diagram scale and red dashed lines; cubes 14 px; "Each X is 1 crayon."; axis titles; stacked fractions). Recommendations taken: 2, 3 (G3 scaled picture graphs), 4 (fraction line plots, G4 Make it), 6 (one count wording). Claims 79 to 108 (the 29 clean ones). Mockups: wrm-l6-l5/mockups/pictogram-tally/.
+
+
+## g1-block-diagrams
+- **warm-1** (quick): DataCount the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **ido-0** (full): Find how many children chose strawberry. children
+  - M: Build a cube tower for the strawberry column: 1 cube for each shaded block.
+  - M: Count the cubes.
+  - S: Find the strawberry column. Each shaded block is 1.
+  - S: Count the shaded blocks in the strawberry column.
+  - S: So write how many children chose strawberry.
+- **ido-1** (full): Find how many more chose chocolate than strawberry. more
+  - M: Build a cube tower for the chocolate and strawberry columns: 1 cube for each shaded block.
+  - M: Count each tower. Take away the smaller number from the bigger one.
+  - S: Find the chocolate column and the strawberry column. Each shaded block is 1.
+  - S: Count the shaded blocks in each column.
+  - S: Chocolate is 9 and strawberry is 7.
+  - S: So subtract 9 − 7 and write how many more.
+- **wedo-2** (line): Find how many more like yellow than red. more
+  - M: Build a cube tower for the yellow and red columns: 1 cube for each shaded block.
+  - M: Count each tower. Take away the smaller number from the bigger one.
+  - S: Find the yellow column and the red column. Each shaded block is 1.
+  - S: Count the shaded blocks in each column.
+  - S: Yellow is 11 and red is 5.
+  - S: So subtract 11 − 5 and write how many more.
+- **youdo-0** (line): ★ Find how many children chose a dog.
+  - M: Build a cube tower for the dog column: 1 cube for each shaded block.
+  - M: Count the cubes.
+  - S: Find the dog column. Each shaded block is 1.
+  - S: Count the shaded blocks in the dog column.
+  - S: So write how many children chose a dog.
+- **youdo-3** (line): ★★ Find how many more chose a dog than a cat. more
+  - M: Build a cube tower for the dog and cat columns: 1 cube for each shaded block.
+  - M: Count each tower. Take away the smaller number from the bigger one.
+  - S: Find the dog column and the cat column. Each shaded block is 1.
+  - S: Count the shaded blocks in each column.
+  - S: Dog is 8 and cat is 6.
+  - S: So subtract 8 − 6 and write how many more.
+- **youdo-6** (line): ★★★ Find how many children chose a cat, a dog or a bird. Write the number.
+  - M: Build a cube tower for the cat, dog and bird columns: 1 cube for each shaded block.
+  - M: Count all the cubes together.
+  - S: Find the cat, dog and bird columns. Each shaded block is 1.
+  - S: Count the shaded blocks in each column.
+  - S: Cat is 6, dog is 8 and bird is 5.
+  - S: So add 6 + 8 + 5 and write the total.
+- **exit-0** (pill): Find how many more like yellow than red. more
+  - M: Build a cube tower for the yellow and red columns: 1 cube for each shaded block.
+  - M: Count each tower. Take away the smaller number from the bigger one.
+  - S: Find the yellow column and the red column. Each shaded block is 1.
+  - S: Count the shaded blocks in each column.
+  - S: Yellow is 11 and red is 5.
+  - S: So subtract 11 − 5 and write how many more.
+- **exit-1** (pill): Find how many children chose mint.
+  - M: Build a cube tower for the mint column: 1 cube for each shaded block.
+  - M: Count the cubes.
+  - S: Find the mint column. Each shaded block is 1.
+  - S: Count the shaded blocks in the mint column.
+  - S: So write how many children chose mint.
+
+## g1-choose-notes-and-coins
+- **warm-2** (quick): Tally chartsCount the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+
+## g1-draw-pictograms-1-1
+- **pre-0** (quick): Count the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **wedo-1** (line): Find how many children chose tennis. children
+  - M: Look at the tennis row. Is there a square to put a counter on?
+  - M: Count the counters in the tennis row.
+  - S: Find the tennis row. The key: 1 square = 1 child.
+  - S: Look for squares in the tennis row. Are there any?
+  - S: So write how many children chose tennis.
+- **exit-1** (pill): 1 circle = 1 vote. How many circles do you draw for 8 votes? circles
+  - M: Count out 8 cubes.
+  - M: Each cube is 1 circle. Count the cubes.
+  - S: The key says 1 circle = 1 vote.
+  - S: Draw 1 circle for each vote. Count up to 8.
+  - S: So write how many circles.
+- **youdo-7** (line): ★★★ How many flowers are there in total? Write the number sentence.
+  - M: Put a counter on each star in every row.
+  - M: Count all the counters together.
+  - S: Look at every row. The key: 1 star = 1 flower.
+  - S: Count the stars in each row.
+  - S: Sunflower is 4, daisy is 3 and tulip is 5.
+  - S: So add 4 + 3 + 5 and write the number sentence.
+
+## g1-draw-pictograms-2-5-and-10
+- **wedo-0** (full): 1 circle = 2 votes. How many circles show 10 votes? circles
+  - M: Count out 10 cubes. Make them into towers of 2.
+  - M: Each tower of 2 cubes is 1 circle. Count the towers.
+  - S: The key says 1 circle = 2 votes. Count in 2s up to 10.
+  - S: Draw 1 circle for each 2 you say.
+  - S: So write how many circles.
+- **wedo-1** (line): 1 circle = 10 children. How many circles show 30 children? circles
+  - M: Count out 30 cubes. Make them into ten rods.
+  - M: Each ten rod is 1 circle. Count the rods.
+  - S: The key says 1 circle = 10 children. Count in 10s up to 30.
+  - S: Draw 1 circle for each 10 you say.
+  - S: So write how many circles.
+- **youdo-0** (line): ★ 1 circle = 5. How many circles show 15? circles
+  - M: Count out 15 cubes. Make them into towers of 5.
+  - M: Each tower of 5 cubes is 1 circle. Count the towers.
+  - S: The key says 1 circle = 5. Count in 5s up to 15.
+  - S: Draw 1 circle for each 5 you say.
+  - S: So write how many circles.
+- **youdo-1** (line): ★ 1 circle = 2. How many circles show 8? circles
+  - M: Count out 8 cubes. Make them into towers of 2.
+  - M: Each tower of 2 cubes is 1 circle. Count the towers.
+  - S: The key says 1 circle = 2. Count in 2s up to 8.
+  - S: Draw 1 circle for each 2 you say.
+  - S: So write how many circles.
+- **exit-1** (pill): 1 circle = 2. How many circles show 12? circles
+  - M: Count out 12 cubes. Make them into towers of 2.
+  - M: Each tower of 2 cubes is 1 circle. Count the towers.
+  - S: The key says 1 circle = 2. Count in 2s up to 12.
+  - S: Draw 1 circle for each 2 you say.
+  - S: So write how many circles.
+
+## g1-interpret-pictograms-1-1
+- **ido-0** (full): Find how many children chose cheese. children
+  - M: Put a counter on each square in the cheese row.
+  - M: Count the counters.
+  - S: Find the cheese row. The key: 1 square = 1 child.
+  - S: Count the squares in the cheese row.
+  - S: So write how many children chose cheese.
+- **ido-1** (full): Find how many more children chose cheese than egg. more
+  - M: Put a counter on each square in the cheese and egg rows.
+  - M: Count each row of counters. Take away the smaller number from the bigger one.
+  - S: Find the cheese row and the egg row. The key: 1 square = 1 child.
+  - S: Count the squares in each row.
+  - S: Cheese is 7 and egg is 5.
+  - S: So subtract 7 − 5 and write how many more.
+- **wedo-1** (line): Find how many children chose tuna. children
+  - M: Look at the tuna row. Is there a square to put a counter on?
+  - M: Count the counters in the tuna row.
+  - S: Find the tuna row. The key: 1 square = 1 child.
+  - S: Look for squares in the tuna row. Are there any?
+  - S: So write how many children chose tuna.
+- **wedo-2** (line): Find how many children chose egg or chicken. children
+  - M: Put a counter on each square in the egg and chicken rows.
+  - M: Count all the counters together.
+  - S: Find the egg and chicken rows. The key: 1 square = 1 child.
+  - S: Count the squares in each row.
+  - S: Egg is 5 and chicken is 3.
+  - S: So add 5 + 3 and write the total.
+- **wedo-3** (line): Find how many insects they saw altogether. insects
+  - M: Put a counter on each circle in every row.
+  - M: Count all the counters together.
+  - S: Look at every row. The key: 1 circle = 1 insect.
+  - S: Count the circles in each row.
+  - S: Butterfly is 5, ladybug is 2 and ant is 0.
+  - S: So add 5 + 2 + 0 and write the total.
+- **youdo-0** (line): ★ Find how many children chose yellow.
+  - M: Put a counter on each circle in the yellow row.
+  - M: Count the counters.
+  - S: Find the yellow row. The key: 1 circle = 1 child.
+  - S: Count the circles in the yellow row.
+  - S: So write how many children chose yellow.
+- **youdo-3** (line): ★★ Find how many more chose purple than blue. more
+  - M: Put a counter on each circle in the purple and blue rows.
+  - M: Count each row of counters. Take away the smaller number from the bigger one.
+  - S: Find the purple row and the blue row. The key: 1 circle = 1 child.
+  - S: Count the circles in each row.
+  - S: Purple is 5 and blue is 2.
+  - S: So subtract 5 − 2 and write how many more.
+- **youdo-6** (line): ★★★ Find how many children are in the class. Write the number sentence.
+  - M: Put a counter on each circle in every row.
+  - M: Count all the counters together.
+  - S: Look at every row. The key: 1 circle = 1 child.
+  - S: Count the circles in each row.
+  - S: Yellow is 6, green is 1, blue is 2 and purple is 5.
+  - S: So add 6 + 1 + 2 + 5 and write the number sentence.
+- **youdo-2** (line): ★ Find how many children chose blue.
+  - M: Put a counter on each circle in the blue row.
+  - M: Count the counters.
+  - S: Find the blue row. The key: 1 circle = 1 child.
+  - S: Count the circles in the blue row.
+  - S: So write how many children chose blue.
+- **youdo-7** (line): ★★★ Find how many children chose yellow or purple. Write the number sentence.
+  - M: Put a counter on each circle in the yellow and purple rows.
+  - M: Count all the counters together.
+  - S: Find the yellow and purple rows. The key: 1 circle = 1 child.
+  - S: Count the circles in each row.
+  - S: Yellow is 6 and purple is 5.
+  - S: So add 6 + 5 and write the number sentence.
+- **exit-1** (line): Find how many more teachers had rice than fish. more
+  - M: Put a counter on each triangle in the rice and fish rows.
+  - M: Count each row of counters. Take away the smaller number from the bigger one.
+  - S: Find the rice row and the fish row. The key: 1 triangle = 1 teacher.
+  - S: Count the triangles in each row.
+  - S: Rice is 6 and fish is 3.
+  - S: So subtract 6 − 3 and write how many more.
+
+## g1-interpret-pictograms-2-5-and-10
+- **ido-0** (full): Find how many goals Saad scored. goals
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in the Saad row.
+  - M: Count in 2s, 1 count for each tower.
+  - S: Find the Saad row. The key: 1 circle = 2.
+  - S: The Saad row has 4 circles.
+  - S: Count in 2s, 1 count for each circle.
+  - S: So write how many goals Saad scored.
+- **ido-1** (full): Find how many more goals Tariq scored than Bilal. more
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in the Tariq and Bilal rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the Tariq row and the Bilal row. The key: 1 circle = 2.
+  - S: Count each row in 2s, 1 count for each circle.
+  - S: Tariq is 10 and Bilal is 4.
+  - S: So subtract 10 − 4 and write how many more.
+- **wedo-0** (full): Find how many children chose tuna. children
+  - M: Each triangle stands for 5. Put a tower of 5 cubes on each triangle in the tuna row.
+  - M: Count in 5s, 1 count for each tower.
+  - S: Find the tuna row. The key: 1 triangle = 5.
+  - S: The tuna row has 5 triangles.
+  - S: Count in 5s, 1 count for each triangle.
+  - S: So write how many children chose tuna.
+- **wedo-2** (line): Find how many more chose tuna than egg. more
+  - M: Each triangle stands for 5. Put a tower of 5 cubes on each triangle in the tuna and egg rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the tuna row and the egg row. The key: 1 triangle = 5.
+  - S: Count each row in 5s, 1 count for each triangle.
+  - S: Tuna is 25 and egg is 10.
+  - S: So subtract 25 − 10 and write how many more.
+- **wedo-3** (line): Find how many goals they scored altogether.
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in every row.
+  - M: Count all the cubes together.
+  - S: Look at every row. The key: 1 circle = 2.
+  - S: Count each row in 2s, 1 count for each circle.
+  - S: Bilal is 4, Saad is 8 and Tariq is 10.
+  - S: So add 4 + 8 + 10 and write the total.
+- **youdo-0** (line): ★ Find how many children chose football.
+  - M: Each circle stands for 10. Put a ten rod on each whole circle in the football row.
+  - M: Count in 10s, 1 count for each rod.
+  - S: Find the football row. The key: 1 circle = 10.
+  - S: The football row has 3 whole circles.
+  - S: Count in 10s, 1 count for each circle.
+  - S: So write how many children chose football.
+- **youdo-3** (line): ★★ Find how many fewer chose tennis than football. fewer
+  - M: Each circle stands for 10. Put a ten rod on each whole circle in the tennis and football rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the tennis row and the football row. The key: 1 circle = 10.
+  - S: Count each row in 10s, 1 count for each circle.
+  - S: Tennis is 20 and football is 30.
+  - S: So subtract 30 − 20 and write how many fewer.
+- **youdo-6** (line): ★★★ Find how many children voted in total. Write the number sentence.
+  - M: Each circle stands for 10. Put a ten rod on each whole circle and 5 cubes on each half in every row.
+  - M: Count all the cubes together.
+  - S: Look at every row. The key: 1 circle = 10.
+  - S: Half a circle is half of 10. That is 5.
+  - S: Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.
+  - S: Football is 30, tennis is 20, golf is 15 and rugby is 25.
+  - S: So add 30 + 20 + 15 + 25 and write the number sentence.
+- **exit-0** (pill): Find how many children chose cheese. children
+  - M: Each triangle stands for 5. Put a tower of 5 cubes on each triangle in the cheese row.
+  - M: Count in 5s, 1 count for each tower.
+  - S: Find the cheese row. The key: 1 triangle = 5.
+  - S: The cheese row has 4 triangles.
+  - S: Count in 5s, 1 count for each triangle.
+  - S: So write how many children chose cheese.
+- **youdo-1** (line): ★ Find how many children chose tennis.
+  - M: Each circle stands for 10. Put a ten rod on each whole circle in the tennis row.
+  - M: Count in 10s, 1 count for each rod.
+  - S: Find the tennis row. The key: 1 circle = 10.
+  - S: The tennis row has 2 whole circles.
+  - S: Count in 10s, 1 count for each circle.
+  - S: So write how many children chose tennis.
+- **youdo-2** (line): ★ Find how many children chose golf.
+  - M: Each circle stands for 10. Put a ten rod on each whole circle and 5 cubes on each half in the golf row.
+  - M: Count the rods in 10s. Then count on the 5 cubes.
+  - S: Find the golf row. The key: 1 circle = 10.
+  - S: Half a circle is half of 10. That is 5.
+  - S: The golf row has 1 whole circle and half a circle.
+  - S: Count in 10s for the whole circle. Then add 5 for the half.
+  - S: So write how many children chose golf.
+- **youdo-4** (line): ★★ Find how many more chose rugby than golf. more
+  - M: Each circle stands for 10. Put a ten rod on each whole circle and 5 cubes on each half in the rugby and golf rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the rugby row and the golf row. The key: 1 circle = 10.
+  - S: Half a circle is half of 10. That is 5.
+  - S: Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.
+  - S: Rugby is 25 and golf is 15.
+  - S: So subtract 25 − 15 and write how many more.
+- **exit-1** (line): Find how many more chose tuna than cheese. more
+  - M: Each triangle stands for 5. Put a tower of 5 cubes on each triangle in the tuna and cheese rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the tuna row and the cheese row. The key: 1 triangle = 5.
+  - S: Count each row in 5s, 1 count for each triangle.
+  - S: Tuna is 25 and cheese is 20.
+  - S: So subtract 25 − 20 and write how many more.
+
+## g1-make-tally-charts
+- **ido-0** (full): Count the tally marks.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: There is 1 gate and 3 single marks.
+  - S: Count the gates in 5s. Then count on the single marks in 1s.
+  - S: So write how many tally marks.
+- **wedo-0** (full): Count the tally marks.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: There are 3 gates and 2 single marks.
+  - S: Count the gates in 5s. Then count on the single marks in 1s.
+  - S: So write how many tally marks.
+- **youdo-0** (line): ★ Count the tally marks.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: There is 1 gate and 4 single marks.
+  - S: Count the gates in 5s. Then count on the single marks in 1s.
+  - S: So write how many tally marks.
+- **exit-1** (line): Count the tally marks.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: There are 2 gates and 1 single mark.
+  - S: Count the gates in 5s. Then count on the single marks in 1s.
+  - S: So write how many tally marks.
+
+## g1-tables
+- **warm-1** (quick): DataCount the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **pre-0** (quick): Count the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **ido-1** (full): Count the tally marks. Write the totals.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: Look at one row at a time. Count the gates in 5s.
+  - S: Then count on the single marks in 1s.
+  - S: So write the total for each row.
+- **youdo-5** (line): ★★ Count the tally marks. Write the totals.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: Look at one row at a time. Count the gates in 5s.
+  - S: Then count on the single marks in 1s.
+  - S: So write the total for each row.
+
+## g2-collect-and-represent-data
+- **pre-0** (quick): How many tally marks?
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **wedo-0** (full): Count the tally marks. Write the totals.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: Look at one row at a time. Count the gates in 5s.
+  - S: Then count on the single marks in 1s.
+  - S: Fish has no marks.
+  - S: So write the total for each row.
+- **youdo-1** (line): ★ Count the tally marks. Write the totals.
+  - M: Lay out craft sticks like the tally: 1 stick for each mark.
+  - M: In each gate, 4 sticks stand up and the 5th lies across.
+  - M: Count the gates in 5s. Then count on the single sticks in 1s.
+  - S: Each gate is 5 marks: 4 marks and 1 across.
+  - S: Look at one row at a time. Count the gates in 5s.
+  - S: Then count on the single marks in 1s.
+  - S: So write the total for each row.
+- **youdo-2** (line): ★ How many chose blue? children
+  - M: Put a counter on each circle in the Blue row.
+  - M: Count the counters.
+  - S: Find the Blue row. The key: 1 circle = 1 child.
+  - S: Count the circles in the Blue row.
+  - S: So write how many chose blue.
+- **exit-1** (pill): In a picture graph, 1 circle = 1 child. How many circles show 5 children? circles
+  - M: Count out 5 cubes.
+  - M: Each cube is 1 circle. Count the cubes.
+  - S: The key says 1 circle = 1 child.
+  - S: Draw 1 circle for each child. Count up to 5.
+  - S: So write how many circles.
+
+## g2-draw-bar-charts
+- **pre-1** (quick): How many tally marks?
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+
+## g2-draw-pictograms
+- **wedo-0** (full): Eman drew 4 triangles for 8 children. Write the key.
+  - M: Count out 8 cubes. Share them into 4 equal groups, 1 group for each triangle.
+  - M: Count the cubes in 1 group.
+  - S: 4 triangles show 8 children. Each triangle shows the same number.
+  - S: Share 8 into 4 equal groups: 8 ÷ 4.
+  - S: So write the key: 1 triangle = the number in 1 group.
+- **youdo-0** (line): ★ 1 circle = 10. How many circles show 30? circles
+  - M: Count out 30 cubes. Make them into ten rods.
+  - M: Each ten rod is 1 circle. Count the rods.
+  - S: The key says 1 circle = 10. Count in 10s up to 30.
+  - S: Draw 1 circle for each 10 you say.
+  - S: So write how many circles.
+- **youdo-1** (line): ★ 1 circle = 5. How many circles show 15? circles
+  - M: Count out 15 cubes. Make them into towers of 5.
+  - M: Each tower of 5 cubes is 1 circle. Count the towers.
+  - S: The key says 1 circle = 5. Count in 5s up to 15.
+  - S: Draw 1 circle for each 5 you say.
+  - S: So write how many circles.
+- **exit-1** (pill): 5 squares show 50 children. Write the key. 1 square = children
+  - M: Count out 50 cubes. Share them into 5 equal groups, 1 group for each square.
+  - M: Count the cubes in 1 group.
+  - S: 5 squares show 50 children. Each square shows the same number.
+  - S: Share 50 into 5 equal groups: 50 ÷ 5.
+  - S: So write the key: 1 square = the number in 1 group.
+
+## g2-interpret-bar-charts
+- **warm-1** (quick): DataCount the tally marks: 1 gate of 5 and 3 more.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **pre-2** (quick): Count the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+
+## g2-interpret-pictograms
+- **ido-0** (full): Find how many ice creams were sold on Wednesday.
+  - M: Each star stands for 10. Put a ten rod on each whole star in the Wednesday row.
+  - M: Count in 10s, 1 count for each rod.
+  - S: Find the Wednesday row. The key: 1 star = 10.
+  - S: The Wednesday row has 4 whole stars.
+  - S: Count in 10s, 1 count for each star.
+  - S: So write how many ice creams were sold on Wednesday.
+- **ido-1** (full): Find how many ice creams were sold on Thursday.
+  - M: Each star stands for 10. Put a ten rod on each whole star and 5 cubes on each half in the Thursday row.
+  - M: Count the rods in 10s. Then count on the 5 cubes.
+  - S: Find the Thursday row. The key: 1 star = 10.
+  - S: Half a star is half of 10. That is 5.
+  - S: The Thursday row has 1 whole star and half a star.
+  - S: Count in 10s for the whole star. Then add 5 for the half.
+  - S: So write how many ice creams were sold on Thursday.
+- **wedo-1** (line): Find how many more were sold on Wednesday than on Tuesday. more
+  - M: Each star stands for 10. Put a ten rod on each whole star in the Wednesday and Tuesday rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the Wednesday row and the Tuesday row. The key: 1 star = 10.
+  - S: Count each row in 10s, 1 count for each star.
+  - S: Wednesday is 40 and Tuesday is 20.
+  - S: So subtract 40 − 20 and write how many more.
+- **wedo-3** (line): Find how many ice creams were sold in total.
+  - M: Each star stands for 10. Put a ten rod on each whole star and 5 cubes on each half in every row.
+  - M: Count all the cubes together.
+  - S: Look at every row. The key: 1 star = 10.
+  - S: Half a star is half of 10. That is 5.
+  - S: Count each row in 10s, 1 count for each whole star. Then add 5 for a half.
+  - S: Monday is 30, Tuesday is 20, Wednesday is 40, Thursday is 15 and Friday is 25.
+  - S: So add 30 + 20 + 40 + 15 + 25 and write the total.
+- **youdo-1** (line): ★★ Find how many more white cars than red cars. more
+  - M: Each square stands for 2. Put a tower of 2 cubes on each whole square in the white and red rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the white row and the red row. The key: 1 square = 2.
+  - S: Count each row in 2s, 1 count for each square.
+  - S: White is 12 and red is 10.
+  - S: So subtract 12 − 10 and write how many more.
+- **youdo-3** (line): ★★★ Find how many cars there are in total.
+  - M: Each square stands for 2. Put a tower of 2 cubes on each whole square and 1 cube on each half in every row.
+  - M: Count all the cubes together.
+  - S: Look at every row. The key: 1 square = 2.
+  - S: Half a square is half of 2. That is 1.
+  - S: Count each row in 2s, 1 count for each whole square. Then add 1 for a half.
+  - S: Red is 10, blue is 7, white is 12 and yellow is 3.
+  - S: So add 10 + 7 + 12 + 3 and write the total.
+- **exit-0** (pill): Find how many ice creams were sold on Friday.
+  - M: Each star stands for 10. Put a ten rod on each whole star and 5 cubes on each half in the Friday row.
+  - M: Count the rods in 10s. Then count on the 5 cubes.
+  - S: Find the Friday row. The key: 1 star = 10.
+  - S: Half a star is half of 10. That is 5.
+  - S: The Friday row has 2 whole stars and half a star.
+  - S: Count in 10s for the whole stars. Then add 5 for the half.
+  - S: So write how many ice creams were sold on Friday.
+
+## g2-partition-a-rectangle-into-rows-and-columns-of-squares
+- **warm-1** (quick): DataHow many tally marks?
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+
+## g2-show-measurement-data-on-a-line-plot
+- **ido-0** (full): Pencil lengths. Count the pencils that are 6 inches long. pencils
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 6. Touch each cube and count.
+  - S: Each X is 1 pencil.
+  - S: Find 6 on the number line.
+  - S: Touch each X above 6 and count.
+  - S: So write how many pencils are 6 inches long.
+- **ido-2** (full): Ribbon lengths. Find the length with the most Xs. inches
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the tallest stack of cubes.
+  - S: Each X is 1 ribbon. Look at the stacks of Xs.
+  - S: Find the tallest stack.
+  - S: Look at the number under it.
+  - S: So write that length in inches.
+- **wedo-1** (line): Ribbon lengths. Count the ribbons that are 5 inches long. ribbons
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 5. Touch each cube and count.
+  - S: Each X is 1 ribbon.
+  - S: Find 5 on the number line.
+  - S: Touch each X above 5 and count.
+  - S: So write how many ribbons are 5 inches long.
+- **wedo-2** (line): Leaf lengths. Count all the leaves. leaves
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Count all the cubes, stack by stack.
+  - S: Each X is 1 leaf.
+  - S: Count the Xs above each number.
+  - S: So add 1 + 2 + 3 + 1 and write how many leaves.
+- **youdo-0** (line): ★ Count the crayons that are 5 inches long. crayons
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 5. Touch each cube and count.
+  - S: Each X is 1 crayon.
+  - S: Find 5 on the number line.
+  - S: Touch each X above 5 and count.
+  - S: So write how many crayons are 5 inches long.
+- **youdo-6** (line): ★★★ Find how many more pencils are 7 inches than 5 inches. more
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Put the stack above 7 next to the stack above 5. Count the extra cubes.
+  - S: Each X is 1 pencil.
+  - S: Find 7 and 5 on the number line.
+  - S: Count the Xs above 7 and above 5.
+  - S: So subtract 3 − 1 and write how many more.
+- **exit-1** (pill): Count the spoons that are 7 inches long. spoons
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 7. Touch each cube and count.
+  - S: Each X is 1 spoon.
+  - S: Find 7 on the number line.
+  - S: Touch each X above 7 and count.
+  - S: So write how many spoons are 7 inches long.
+- **youdo-2** (line): ★ Count the sticks that are 6 inches long. sticks
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 6. Touch each cube and count.
+  - S: Each X is 1 stick.
+  - S: Find 6 on the number line.
+  - S: Touch each X above 6 and count.
+  - S: So write how many sticks are 6 inches long.
+- **youdo-4** (line): ★★ Find the length with the most Xs. inches
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the tallest stack of cubes.
+  - S: Each X is 1 object. Look at the stacks of Xs.
+  - S: Find the tallest stack.
+  - S: Look at the number under it.
+  - S: So write that length in inches.
+- **youdo-7** (line): ★★★ Count the objects that are longer than 5 inches. objects
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stacks to the right of 5. Count all their cubes.
+  - S: Each X is 1 object.
+  - S: Longer than 5 inches means the numbers to the right of 5: 6, 7 and 8.
+  - S: Count the Xs above each one.
+  - S: So add 1 + 2 + 1 and write how many objects.
+
+## g3-build-a-line-plot-from-inch-measurements
+- **pre-1** (quick): Find how many X marks are above 3.
+  - S: Find 3 on the number line. Touch each X above 3 and count.
+- **ido-2** (full): Find how many shells are 1 3/4 inches long. shells
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 1 3/4. Touch each cube and count.
+  - S: Each X is 1 shell.
+  - S: Find 1 3/4 on the number line.
+  - S: Touch each X above 1 3/4 and count.
+  - S: So write how many shells are 1 3/4 inches long.
+- **wedo-2** (line): Find the most common length. inches
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the tallest stack of cubes.
+  - S: Each X is 1 object. Look at the stacks of Xs.
+  - S: Find the tallest stack.
+  - S: Look at the number under it.
+  - S: So write that length in inches.
+- **youdo-0** (line): ★ Find how many crayons are 3 inches long. crayons
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 3. Touch each cube and count.
+  - S: Each X is 1 crayon.
+  - S: Find 3 on the number line.
+  - S: Touch each X above 3 and count.
+  - S: So write how many crayons are 3 inches long.
+- **youdo-5** (line): ★★ Find how many shells are longer than 2 inches. shells
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stacks to the right of 2. Count all their cubes.
+  - S: Each X is 1 shell.
+  - S: Longer than 2 inches means the numbers to the right of 2: 2 1/4, 2 1/2 and 2 3/4.
+  - S: Count the Xs above each one.
+  - S: So add 2 + 1 + 1 and write how many shells.
+- **exit-1** (line): Find how many sticks are 1 3/4 inches long. sticks
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 1 3/4. Touch each cube and count.
+  - S: Each X is 1 stick.
+  - S: Find 1 3/4 on the number line.
+  - S: Touch each X above 1 3/4 and count.
+  - S: So write how many sticks are 1 3/4 inches long.
+
+## g3-draw-scaled-picture-and-bar-graphs
+- **warm-2** (quick): Statistics1 circle = 2 children. How many chose pears?
+  - S: Find the Pears row. Count in 2s, 1 count for each circle.
+- **pre-2** (quick): 1 circle = 10 riyals. Ali has 3 circles. How many riyals?
+  - S: Find the Ali row. Count in 10s, 1 count for each circle.
+- **youdo-4** (line): ★★ 1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need? circles
+  - M: Count out 45 cubes. Make them into towers of 5.
+  - M: Each tower of 5 cubes is 1 circle. Count the towers.
+  - S: The key says 1 circle = 5 shells. Count in 5s up to 45.
+  - S: Draw 1 circle for each 5 you say.
+  - S: So write how many circles.
+
+## g3-interpret-charts
+- **pre-2** (quick): Count the tally marks.
+  - S: Each gate is 5. Count the gates in 5s. Then count on the single marks.
+- **ido-0** (full): How many T-shirts were sold on Tuesday? Tuesday: T-shirts
+  - M: Each circle stands for 4. Put a tower of 4 cubes on each whole circle and 2 cubes on each half in the Tue row.
+  - M: Count the towers in 4s. Then count on the 2 cubes.
+  - S: Find the Tue row. The key: 1 circle = 4.
+  - S: Half a circle is half of 4. That is 2.
+  - S: The Tue row has 2 whole circles and half a circle.
+  - S: Count in 4s for the whole circles. Then add 2 for the half.
+  - S: So write how many T-shirts were sold on Tuesday.
+- **youdo-0** (line): ★ How many children chose apples? children
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in the Apples row.
+  - M: Count in 2s, 1 count for each tower.
+  - S: Find the Apples row. The key: 1 circle = 2.
+  - S: The Apples row has 4 circles.
+  - S: Count in 2s, 1 count for each circle.
+  - S: So write how many children chose apples.
+- **youdo-3** (line): ★★ How many books did Sara read? books
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each whole circle and 1 cube on each half in the Sara row.
+  - M: Count the towers in 2s. Then count on the 1 cube.
+  - S: Find the Sara row. The key: 1 circle = 2.
+  - S: Half a circle is half of 2. That is 1.
+  - S: The Sara row has 3 whole circles and half a circle.
+  - S: Count in 2s for the whole circles. Then add 1 for the half.
+  - S: So write how many books Sara read.
+- **youdo-5** (line): ★★ How many more children chose dates than pears? more children
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in the Dates and Pears rows.
+  - M: Count each set of cubes. Take away the smaller number from the bigger one.
+  - S: Find the Dates row and the Pears row. The key: 1 circle = 2.
+  - S: Count each row in 2s, 1 count for each circle.
+  - S: Dates is 6 and Pears is 4.
+  - S: So subtract 6 − 4 and write how many more.
+- **exit-0** (pill): 1 circle = 2 children. How many children? children
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in the Swim row.
+  - M: Count in 2s, 1 count for each tower.
+  - S: Find the Swim row. The key: 1 circle = 2.
+  - S: The Swim row has 4 circles.
+  - S: Count in 2s, 1 count for each circle.
+  - S: So write how many children.
+- **youdo-8** (line): ★ How many children chose music? children
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in the Music row.
+  - M: Count in 2s, 1 count for each tower.
+  - S: Find the Music row. The key: 1 circle = 2.
+  - S: The Music row has 5 circles.
+  - S: Count in 2s, 1 count for each circle.
+  - S: So write how many children chose music.
+- **youdo-11** (line): ★★ How many cars on Tuesday? cars
+  - M: Each circle stands for 4. Put a tower of 4 cubes on each whole circle and 2 cubes on each half in the Tuesday row.
+  - M: Count the towers in 4s. Then count on the 2 cubes.
+  - S: Find the Tuesday row. The key: 1 circle = 4.
+  - S: Half a circle is half of 4. That is 2.
+  - S: The Tuesday row has 1 whole circle and half a circle.
+  - S: Count in 4s for the whole circle. Then add 2 for the half.
+  - S: So write how many cars on Tuesday.
+- **youdo-12** (line): ★★★ How many children in all?
+  - M: Each circle stands for 2. Put a tower of 2 cubes on each circle in every row.
+  - M: Count all the cubes together.
+  - S: Look at every row. The key: 1 circle = 2.
+  - S: Count each row in 2s, 1 count for each circle.
+  - S: Red is 8, Blue is 6 and Green is 10.
+  - S: So add 8 + 6 + 10 and write the total.
+
+## g4-line-plots-with-fractions
+- **pre-1** (quick): How many X marks are above 2/4 ?
+  - S: Find 2/4 on the number line. Touch each X above 2/4 and count.
+- **wedo-2** (line): Find how many leaves are longer than 4/8 inch. leaves
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stacks to the right of 4/8. Count all their cubes.
+  - S: Each X is 1 leaf.
+  - S: Longer than 4/8 inch means the numbers to the right of 4/8: 5/8, 6/8 and 7/8.
+  - S: Count the Xs above each one.
+  - S: So add 1 + 2 + 1 and write how many leaves.
+- **youdo-0** (line): ★ Find how many shells are 5/8 inch long. shells
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 5/8. Touch each cube and count.
+  - S: Each X is 1 shell.
+  - S: Find 5/8 on the number line.
+  - S: Touch each X above 5/8 and count.
+  - S: So write how many shells are 5/8 inch long.
+
+## g5-fraction-line-plots
+- **ido-0** (full): Count the crayons that are 2 inches long.
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 2. Touch each cube and count.
+  - S: Each X is 1 crayon.
+  - S: Find 2 on the number line.
+  - S: Touch each X above 2 and count.
+  - S: So write how many crayons are 2 inches long.
+- **wedo-0** (full): Count the ribbons that are 5/8 inch long.
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 5/8. Touch each cube and count.
+  - S: Each X is 1 ribbon.
+  - S: Find 5/8 on the number line.
+  - S: Touch each X above 5/8 and count.
+  - S: So write how many ribbons are 5/8 inch long.
+- **youdo-0** (line): ★ Count the paper strips that are 1 inch long. strips
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 1. Touch each cube and count.
+  - S: Each X is 1 paper strip.
+  - S: Find 1 on the number line.
+  - S: Touch each X above 1 and count.
+  - S: So write how many paper strips are 1 inch long.
+- **exit-0** (pill): Count the bead strings that are 3/4 inch long. strings
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Find the stack above 3/4. Touch each cube and count.
+  - S: Each X is 1 bead string.
+  - S: Find 3/4 on the number line.
+  - S: Touch each X above 3/4 and count.
+  - S: So write how many bead strings are 3/4 inch long.
+- **youdo-1** (line): ★ Count all the X's. Write the number of days. days
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Count all the cubes, stack by stack.
+  - S: Each X is 1 day.
+  - S: Count the Xs above each number.
+  - S: So add 2 + 3 + 2 and write how many days.
+- **youdo-5** (line): ★★ Find how many more ribbons are 3/8 inch than 1/8 inch. more
+  - M: Draw the number line on a paper strip. Put 1 cube above its number for each X, in a stack.
+  - M: Put the stack above 3/8 next to the stack above 1/8. Count the extra cubes.
+  - S: Each X is 1 ribbon.
+  - S: Find 3/8 and 1/8 on the number line.
+  - S: Count the Xs above 3/8 and above 1/8.
+  - S: So subtract 4 − 2 and write how many more.

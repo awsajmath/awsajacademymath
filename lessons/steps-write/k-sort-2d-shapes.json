@@ -1,0 +1,343 @@
+{
+ "exit-0": {
+  "goal": "We find: which shapes are triangles and which are squares.",
+  "steps": [
+   "Count the sides of each shape, turned ones too.",
+   "A has 3 sides: a triangle. D has 3 sides: a triangle.",
+   "B has 4 sides, all the same: a square.",
+   "C and E have 4 sides, all the same: squares.",
+   "So triangles: A, D. Squares: B, C, E."
+  ],
+  "why": "A and D have 3 sides, and B, C and E have 4 same sides, even when turned.",
+  "say": [
+   "I count the sides.",
+   "Turned shapes too.",
+   "Triangles: A, D.",
+   "Squares: B, C, E."
+  ],
+  "answer": "The triangles are A and D, and the squares are B, C and E.",
+  "note": "The answer key is empty; the answer here is taken from the guide (triangles A, D; squares B, C, E)."
+ },
+ "exit-1": {
+  "goal": "We decide: which label fits this group, squares or triangles.",
+  "steps": [
+   "Count the sides of each shape: 4.",
+   "Check the sides: all 4 the same length.",
+   "Some are turned. Turning does not change a shape.",
+   "So the group is squares. Circle squares."
+  ],
+  "why": "Every shape has 4 sides, all the same, even the turned ones, so they are squares.",
+  "say": [
+   "Turning does not",
+   "change a shape.",
+   "4 sides, all the same.",
+   "They are squares."
+  ],
+  "answer": "The label is squares."
+ },
+ "ido-0": {
+  "goal": "We find: how to sort the shapes by color.",
+  "steps": [
+   "Our rule is color: red or blue.",
+   "A is red. Write A in the red hoop.",
+   "B is blue. Write B in the blue hoop.",
+   "C is red. D is blue. Write them in.",
+   "So red: A, C. Blue: B, D."
+  ],
+  "why": "A and C are red and B and D are blue, so each goes in its color hoop.",
+  "say": [
+   "Our rule is color.",
+   "Red: A, C.",
+   "Blue: B, D."
+  ],
+  "answer": "The red shapes are A and C, and the blue shapes are B and D."
+ },
+ "ido-1": {
+  "goal": "We find: how to sort the shapes into circles and squares.",
+  "steps": [
+   "Look at each shape. Name it.",
+   "A is round: a circle. D is round: a circle.",
+   "B is turned. It has 4 sides, all the same: a square.",
+   "C has 4 sides, all the same: a square.",
+   "E has 3 sides: a triangle. It fits no hoop.",
+   "So circles: A, D. Squares: B, C. E is in no group."
+  ],
+  "why": "A and D are round, B and C have 4 same sides, and E is a triangle.",
+  "say": [
+   "A turned square",
+   "is still a square.",
+   "Circles: A, D. Squares: B, C.",
+   "E is in no group."
+  ],
+  "answer": "The circles are A and D, the squares are B and C, and E is in no group."
+ },
+ "pre-0": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "The middle shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Go around once. Count each side: 1, 2, 3, 4.",
+   "Check: 2 long sides and 2 short sides.",
+   "So this shape has 4 sides. Write 4."
+  ],
+  "why": "It has 2 long sides and 2 short sides, so it has 4 sides in all.",
+  "say": [
+   "I trace and count",
+   "each side.",
+   "A rectangle has 4 sides."
+  ],
+  "answer": "The shape has 4 sides."
+ },
+ "wedo-0": {
+  "goal": "We decide: how the shapes are sorted, by color or by shape.",
+  "steps": [
+   "Look at group 1. Count the sides: 3, 3, 3.",
+   "Look at group 2. Count the sides: 4, 4, 4.",
+   "Look at the colors: they are mixed.",
+   "So the shapes are sorted by shape. Circle by shape."
+  ],
+  "why": "Each group has 1 shape, triangles or squares, but the colors are mixed.",
+  "say": [
+   "What is the same?",
+   "3 sides, then 4 sides.",
+   "The colors are mixed.",
+   "They are sorted by shape."
+  ],
+  "answer": "The shapes are sorted by shape: triangles and squares."
+ },
+ "wedo-1": {
+  "goal": "We find: how to sort the shapes by sides.",
+  "steps": [
+   "Count the sides of each shape. Mark the start.",
+   "A has 3 sides. D has 3 sides.",
+   "B has 4 sides. C has 4 sides.",
+   "E has 4 sides. Squares and rectangles both have 4.",
+   "So 3 sides: A, D. 4 sides: B, C, E."
+  ],
+  "why": "A and D have 3 sides, and B, C and E have 4 sides, squares and rectangles alike.",
+  "say": [
+   "Sides can be the rule.",
+   "3 sides: A, D.",
+   "4 sides: B, C, E."
+  ],
+  "answer": "A and D have 3 sides, and B, C and E have 4 sides."
+ },
+ "wedo-2": {
+  "goal": "We find: the mistake in Ahmed's groups.",
+  "steps": [
+   "Look at Ahmed's squares group.",
+   "Check each shape: are all 4 sides the same?",
+   "The turned square: 4 sides, all the same. Yes.",
+   "The long shape: 2 long sides, 2 short sides. No.",
+   "So Ahmed is not right. Circle the rectangle in the squares group."
+  ],
+  "why": "The rectangle has 2 long and 2 short sides, so it is not a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "The rectangle is",
+   "in the wrong group."
+  ],
+  "answer": "Ahmed is not right: the rectangle is in the squares group."
+ },
+ "wedo-3": {
+  "goal": "We decide: how these shapes are sorted, by color or by shape.",
+  "steps": [
+   "Look at group 1. Same shape? No.",
+   "Same color? Yes: all red.",
+   "Look at group 2: all blue.",
+   "So the shapes are sorted by color. Circle by color."
+  ],
+  "why": "Each group has mixed shapes but 1 color, red or blue, so the rule is color.",
+  "say": [
+   "The same shapes can be",
+   "sorted more than 1 way.",
+   "Group 1 is all red.",
+   "They are sorted by color."
+  ],
+  "answer": "The shapes are sorted by color: red and blue."
+ },
+ "youdo-0": {
+  "goal": "We decide: which label fits this group, triangles or circles.",
+  "steps": [
+   "Count the sides of each shape. Some are turned.",
+   "Each shape has 3 straight sides.",
+   "No shape is round.",
+   "So the group is triangles. Circle triangles."
+  ],
+  "why": "Every shape has 3 straight sides, even the turned ones, so they are triangles.",
+  "say": [
+   "A label names the rule.",
+   "They all have 3 sides.",
+   "They are triangles."
+  ],
+  "answer": "The label is triangles."
+ },
+ "youdo-1": {
+  "goal": "We decide: which label fits this group, squares or circles.",
+  "steps": [
+   "Run your finger around each shape.",
+   "Each shape is round all the way.",
+   "No shape has straight sides or corners.",
+   "So the group is circles. Circle circles."
+  ],
+  "why": "Every shape is round with no corners, so they are circles, not squares.",
+  "say": [
+   "A label names the rule.",
+   "Round all the way.",
+   "They are circles."
+  ],
+  "answer": "The label is circles."
+ },
+ "youdo-2": {
+  "goal": "We find: how to sort the shapes into triangles and circles.",
+  "steps": [
+   "Name each shape.",
+   "A has 3 sides: a triangle.",
+   "B is round: a circle. C is round: a circle.",
+   "D has 3 sides: a triangle.",
+   "So triangles: A, D. Circles: B, C."
+  ],
+  "why": "A and D have 3 straight sides, and B and C are round with no corners.",
+  "say": [
+   "I name each shape.",
+   "Triangles: A, D.",
+   "Circles: B, C."
+  ],
+  "answer": "The triangles are A and D, and the circles are B and C."
+ },
+ "youdo-3": {
+  "goal": "We decide: how the shapes are sorted, by color or by shape.",
+  "steps": [
+   "Look at group 1: the shapes are different.",
+   "Look at the colors: all yellow.",
+   "Look at group 2: all red.",
+   "So the shapes are sorted by color. Circle by color."
+  ],
+  "why": "Each group has mixed shapes but 1 color, yellow or red, so the rule is color.",
+  "say": [
+   "The shapes are different.",
+   "Look at the color.",
+   "They are sorted by color."
+  ],
+  "answer": "The shapes are sorted by color: yellow and red."
+ },
+ "youdo-4": {
+  "goal": "We find: how to sort the shapes by sides.",
+  "steps": [
+   "Long or thin, turned or not: count the sides.",
+   "A has 4 sides. B has 3 sides.",
+   "C has 4 sides. D has 3 sides.",
+   "E has 4 sides.",
+   "So 3 sides: B, D. 4 sides: A, C, E."
+  ],
+  "why": "B and D have 3 sides, and A, C and E have 4 sides, even the thin or turned ones.",
+  "say": [
+   "I count the sides.",
+   "Turned shapes too.",
+   "3 sides: B, D.",
+   "4 sides: A, C, E."
+  ],
+  "answer": "B and D have 3 sides, and A, C and E have 4 sides."
+ },
+ "youdo-5": {
+  "goal": "We find: how to sort the shapes into triangles and not triangles.",
+  "steps": [
+   "Count the sides of each shape. Do not guess.",
+   "A has 3 sides: a triangle.",
+   "B does not have 3 sides: not a triangle.",
+   "C does not have 3 sides: not a triangle.",
+   "D has 3 sides: a triangle.",
+   "So triangles: A, D. Not triangles: B, C."
+  ],
+  "why": "A and D have 3 sides, and B and C do not (the house has 5 sides).",
+  "say": [
+   "I count,",
+   "I do not guess.",
+   "Triangles: A, D.",
+   "Not triangles: B, C."
+  ],
+  "answer": "The triangles are A and D, and B and C are not triangles."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Majid correct?",
+  "steps": [
+   "Count the sides of each shape in both groups.",
+   "Each shape has 3 sides.",
+   "Every shape is a triangle, so none is a not triangle.",
+   "So circle No, and write 3. Majid is not right."
+  ],
+  "why": "All the shapes have 3 sides, so they are all triangles and the not triangles group is wrong.",
+  "say": [
+   "I count the sides",
+   "of every shape.",
+   "They are all triangles.",
+   "Majid is not right: No."
+  ],
+  "answer": "No, Majid is not right: all the shapes have 3 sides, so they are all triangles."
+ },
+ "youdo-7": {
+  "goal": "We find: a shape that is not a triangle, and draw it.",
+  "steps": [
+   "Choose a shape that does not have 3 sides.",
+   "Choose a square: it has 4 sides.",
+   "Join the dots with straight lines.",
+   "Count the sides: 4, not 3.",
+   "So a square is not a triangle. It has 4 sides."
+  ],
+  "why": "A square has 4 sides, not 3, so it is not a triangle.",
+  "say": [
+   "Not 3 sides",
+   "is not a triangle.",
+   "I draw a square.",
+   "It has 4 sides."
+  ],
+  "answer": "Any shape without 3 sides is right, for example a square with 4 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 5 − 1 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 5 − 1 = 4."
+  ],
+  "why": "5 take away 1 leaves 4.",
+  "say": [
+   "5 take away 1.",
+   "Count the counters left.",
+   "5 − 1 = 4."
+  ],
+  "answer": "5 − 1 = 4."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is shorter?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom line stops first.",
+   "So circle the bottom line. It is shorter."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Line up the ends.",
+   "The shorter line ends first."
+  ],
+  "answer": "The bottom line is shorter."
+ }
+}

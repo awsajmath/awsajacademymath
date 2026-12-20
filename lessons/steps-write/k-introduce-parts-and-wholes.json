@@ -1,0 +1,97 @@
+{
+ "warm-3": {
+  "goal": "We find: 9, 8, 7, ?",
+  "steps": [
+   "Count back. Each number is 1 less.",
+   "Start at 7. Jump −1.",
+   "7 − 1 = 6.",
+   "So the next number is 6."
+  ],
+  "why": "6 is 1 less than 7.",
+  "say": [
+   "Counting back, each is 1 less.",
+   "9, 8, 7, 6."
+  ],
+  "answer": "The next number is 6."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The 2nd shape has 3 straight sides.",
+   "So the triangle is the 2nd shape. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is the 2nd shape."
+  ],
+  "answer": "The triangle is the 2nd shape."
+ },
+ "ido-0": {
+  "goal": "We decide: when the 2 parts change places, is the whole the same?",
+  "steps": [
+   "Count the parts: 2 and 3.",
+   "Count the whole: 5.",
+   "Change places: 3 and 2.",
+   "Count the whole again: 5.",
+   "So circle Yes. The whole is the same: 5."
+  ],
+  "why": "No cube is added or taken away, so 3 and 2 still make 5.",
+  "say": [
+   "2 and 3, or 3 and 2.",
+   "The whole is the same.",
+   "The whole is 5."
+  ],
+  "answer": "Yes, the whole is the same: 5.",
+  "note": "The card says 'Swap the parts'; the steps say 'change places' (we never say swap)."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "So 9 is greater. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "9 is greater."
+  ],
+  "answer": "9 is greater. Circle 9."
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "pre-1": {
+  "goal": "We find: 15 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 15: 3, 6, 9, 12, 15.",
+   "Count the jumps: 5.",
+   "So 15 ÷ 3 = 5."
+  ],
+  "why": "5 × 3 = 15.",
+  "say": [
+   "How many 3s in 15?",
+   "3, 6, 9, 12, 15.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "15 ÷ 3 = 5."
+ },
+ "pre-2": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-2": {
+  "goal": "We find: 4,250 + 1,875.",
+  "steps": [
+   "Write 4,250 and 1,875 in columns, ones under ones.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 5 + 7 = 12. Exchange 10 tens for 1 hundred. Write 2.",
+   "Hundreds: 2 + 8 + 1 = 11. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 4 + 1 + the exchanged 1 = 6. 4,250 + 1,875 = 6,125."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "2 exchanges.",
+   "4,250 + 1,875 = 6,125."
+  ],
+  "answer": "4,250 + 1,875 = 6,125."
+ },
+ "pre-0": {
+  "goal": "We find: 7 + 3 + 5.",
+  "steps": [
+   "Find 2 numbers that make 10: 7 and 3.",
+   "7 + 3 = 10.",
+   "Add the 5 to 10: 10 + 5 = 15.",
+   "So 7 + 3 + 5 = 15."
+  ],
+  "why": "We can add in any order, so we make 10 first. Then 10 and 5 is 15.",
+  "say": [
+   "7 and 3 make 10.",
+   "Then add 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "7 + 3 + 5 = 15."
+ },
+ "exit-0": {
+  "goal": "We find: the mean of 4, 8, 9 and 3.",
+  "steps": [
+   "Add all the numbers: 4 + 8 + 9 + 3 = 24.",
+   "There are 4 numbers.",
+   "Share the total equally: 24 ÷ 4 = 6.",
+   "So the mean is 6."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 24.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "The mean is 6.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the mean of 3, 9, 6 and 10.",
+  "steps": [
+   "Add all the numbers: 3 + 9 + 6 + 10 = 28.",
+   "There are 4 numbers.",
+   "Share the total equally: 28 ÷ 4 = 7.",
+   "So the mean is 7."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 28.",
+   "28 ÷ 4 = 7."
+  ],
+  "answer": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7. The mean is 7."
+ },
+ "wedo-0": {
+  "goal": "We find: the mean of 2, 6 and 4.",
+  "steps": [
+   "Add all the numbers: 2 + 6 + 4 = 12.",
+   "There are 3 numbers.",
+   "Share the total equally: 12 ÷ 3 = 4.",
+   "So the mean is 4."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "2 + 6 + 4 = 12.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "The mean is 4."
+ },
+ "wedo-1": {
+  "goal": "We find: the mean of 12, 15 and 9.",
+  "steps": [
+   "Add all the numbers: 12 + 15 + 9 = 36.",
+   "There are 3 numbers.",
+   "Share the total equally: 36 ÷ 3 = 12.",
+   "So the mean is 12."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "12 + 15 + 9 = 36.",
+   "36 ÷ 3 = 12."
+  ],
+  "answer": "12 + 15 + 9 = 36. 36 ÷ 3 = 12. The mean is 12."
+ },
+ "youdo-0": {
+  "goal": "We find: the mean of 6, 2 and 4.",
+  "steps": [
+   "Add all the numbers: 6 + 2 + 4 = 12.",
+   "There are 3 numbers.",
+   "Share the total equally: 12 ÷ 3 = 4.",
+   "So the mean is 4."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "6 + 2 + 4 = 12.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "The mean is 4."
+ },
+ "youdo-1": {
+  "goal": "We find: the mean of 10, 20 and 30.",
+  "steps": [
+   "Add all the numbers: 10 + 20 + 30 = 60.",
+   "There are 3 numbers.",
+   "Share the total equally: 60 ÷ 3 = 20.",
+   "So the mean is 20."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "10 + 20 + 30 = 60.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "10 + 20 + 30 = 60. 60 ÷ 3 = 20. The mean is 20."
+ },
+ "youdo-2": {
+  "goal": "We find: the mean of 5, 7, 9 and 3.",
+  "steps": [
+   "Add all the numbers: 5 + 7 + 9 + 3 = 24.",
+   "There are 4 numbers.",
+   "Share the total equally: 24 ÷ 4 = 6.",
+   "So the mean is 6."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 24.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "5 + 7 + 9 + 3 = 24. 24 ÷ 4 = 6. The mean is 6."
+ },
+ "youdo-3": {
+  "goal": "We find: the mean of the 4 glasses of juice.",
+  "steps": [
+   "Add the 4 glasses: 200 + 150 + 250 + 200 = 800.",
+   "The total is 800 mL. There are 4 glasses.",
+   "Share the total equally: 800 ÷ 4 = 200.",
+   "So the mean is 200 mL."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 800 mL.",
+   "800 ÷ 4 = 200."
+  ],
+  "answer": "200 + 150 + 250 + 200 = 800 mL. 800 ÷ 4 = 200 mL. The mean is 200 mL."
+ },
+ "youdo-4": {
+  "goal": "We find: the mean Ali saves each week.",
+  "steps": [
+   "Add the 3 weeks: 3 + 5 + 4 = 12.",
+   "The total is QR 12. There are 3 weeks.",
+   "Share the total equally: 12 ÷ 3 = 4.",
+   "So the mean is QR 4 each week."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "3 + 5 + 4 = 12.",
+   "QR 12 ÷ 3 = QR 4."
+  ],
+  "answer": "QR 3 + QR 5 + QR 4 = QR 12. QR 12 ÷ 3 = QR 4. The mean is QR 4 each week."
+ },
+ "ido-0": {
+  "goal": "We find: the total and the mean of 7, 3 and 5.",
+  "steps": [
+   "Add all the numbers: 7 + 3 + 5 = 15.",
+   "Total = 15.",
+   "There are 3 numbers. Level the towers: 15 ÷ 3 = 5.",
+   "So Mean = 15 ÷ 3 = 5."
+  ],
+  "why": "Leveling the towers shares the total equally.",
+  "say": [
+   "I level the towers.",
+   "7 + 3 + 5 = 15.",
+   "15 ÷ 3 = 5.",
+   "The mean is 5."
+  ],
+  "answer": "Total = 15. Mean = 15 ÷ 3 = 5."
+ },
+ "exit-1": {
+  "goal": "We find: the total of 4 numbers with a mean of 11.",
+  "steps": [
+   "The mean is 11. Make the 4 numbers level.",
+   "Each of the 4 numbers is 11.",
+   "The total is 4 groups of 11: 4 × 11 = 44.",
+   "So the total is 44."
+  ],
+  "why": "Total = mean × number of items.",
+  "say": [
+   "Total = mean × number.",
+   "4 × 11 = 44.",
+   "The total is 44."
+  ],
+  "answer": "Total = 44.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the total of 5 numbers with a mean of 6.",
+  "steps": [
+   "The mean is 6. Make the 5 numbers level.",
+   "Each of the 5 numbers is 6.",
+   "The total is 5 groups of 6: 5 × 6 = 30.",
+   "So the total is 30."
+  ],
+  "why": "Total = mean × number of items.",
+  "say": [
+   "Total = mean × number.",
+   "5 × 6 = 30.",
+   "The total is 30."
+  ],
+  "answer": "Total = 30."
+ },
+ "youdo-6": {
+  "goal": "We find: the third number.",
+  "steps": [
+   "The mean is 8 for 3 numbers.",
+   "The total is 3 × 8 = 24.",
+   "The numbers we know: 6 + 10 = 16.",
+   "Take it away: 24 − 16 = 8.",
+   "So the third number is 8."
+  ],
+  "why": "The mean times how many numbers gives the total.",
+  "say": [
+   "Total first: 3 × 8 = 24.",
+   "6 + 10 = 16.",
+   "24 − 16 = 8."
+  ],
+  "answer": "Total 3 × 8 = 24. 6 + 10 = 16. 24 − 16 = 8. The third number is 8."
+ },
+ "youdo-7": {
+  "goal": "We find: how many goals in game 5.",
+  "steps": [
+   "The mean is 3 for 5 games.",
+   "The total is 5 × 3 = 15 goals.",
+   "The first 4 games: 2 + 4 + 3 + 1 = 10.",
+   "Take it away: 15 − 10 = 5.",
+   "So game 5 has 5 goals."
+  ],
+  "why": "The mean times how many games gives the total.",
+  "say": [
+   "Total first: 5 × 3 = 15.",
+   "The 4 games make 10.",
+   "15 − 10 = 5."
+  ],
+  "answer": "Total 5 × 3 = 15. 2 + 4 + 3 + 1 = 10. 15 − 10 = 5 goals."
+ },
+ "warm-1": {
+  "goal": "We decide: is 130° acute or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "130° is more than 90°.",
+   "So 130° is obtuse."
+  ],
+  "why": "An obtuse angle is more than 90° and less than 180°.",
+  "say": [
+   "Compare with 90°.",
+   "130 is more than 90.",
+   "130° is obtuse."
+  ],
+  "answer": "130° is obtuse."
+ }
+}

@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Read each group of 3 digits.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "True",
     "mistake": "Saying false because of the zeros."

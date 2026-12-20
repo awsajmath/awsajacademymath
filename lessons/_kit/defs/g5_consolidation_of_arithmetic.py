@@ -41,7 +41,7 @@ L = dict(
     wedo=[
         cq("Find the value.", "20 − (3 + 5) × 2 =", "4", notes="Parentheses: 8. Then × : 8 × 2 = 16. Then 20 − 16 = 4."),
         cq("Find the value.", "7.5 − 2.38 =", "5.12", notes="Write 7.5 as 7.50 so the places line up. 7.50 − 2.38 = 5.12."),
-        dict(prompt="Tiny says: “6 + 4 × 5 = 50.” Circle True or False. Explain.", work=TF, a="False. Multiply first: 4 × 5 = 20, then 6 + 20 = 26."),
+        dict(prompt="Hamad says: “6 + 4 × 5 = 50.” Circle True or False. Explain.", work=TF, a="False. Multiply first: 4 × 5 = 20, then 6 + 20 = 26."),
         dict(prompt="Circle the best estimate of 49 × 31.", work=mc(["150", "1,500", "15,000", "80"]), a="b) 1,500 (50 × 30)"),
     ],
     youdo=[
@@ -84,7 +84,7 @@ L["guide"] = guide(
            "Parentheses with 3 operations.", "Decimal subtraction: fill the empty place with 0.", "Estimate to choose the reasonable answer."],
     ido_watch=["<b>Does 8 + 4 × 3 = 20:</b> “The parentheses say: add first.”", "<b>Forgets the 0 in the tens row (56 × 20):</b> “We multiply by 20, not 2.”"],
     talk="Partner A says what to do first and why. Partner B estimates. Both calculate, then compare with the estimate.",
-    wedo_watch=["<b>Agrees with Tiny (50):</b> “Which operation comes first?”", "<b>Writes 5.88 for 7.5 − 2.38:</b> “Write 7.50. Line up the tenths.”"],
+    wedo_watch=["<b>Agrees with Hamad (50):</b> “Which operation comes first?”", "<b>Writes 5.88 for 7.5 − 2.38:</b> “Write 7.50. Line up the tenths.”"],
     stuck="Give squared paper and a place value header (Th H T O . t h). Circle the first step in color.",
     indep="Check every student's first ★ problem within 2 minutes. Calculations are worked on the grid. Read word problems aloud.",
     skip="Protect: the order of operations and column + − ×. Leave the pencil problem (★★★ 7) and the parentheses puzzle (★★★ 8) until the order is secure.",
@@ -127,7 +127,7 @@ attach(L, {
           tools=[GRID]),
         N("In this problem we subtract decimals.", "Write 7.5 as 7.50 so the places line up. 7.50 − 2.38 = 5.12.", ["Write 7.50.", "Line up the decimal points.", "Subtract, exchange."],
           "Frame: “I write 7.5 as 7.50.”", "Place value header with t and h.", "Writing 5.88 or 5.23. Response: “Write 7.50. Line up the points.”", tools=[COL("-", "7.50", "2.38")]),
-        N("In this problem we check Tiny.", "Tiny added first. Multiply first: 4 × 5 = 20. 6 + 20 = 26.", ["Find the ×.", "4 × 5 = 20.", "6 + 20 = 26."],
+        N("In this problem we check Hamad.", "Hamad added first. Multiply first: 4 × 5 = 20. 6 + 20 = 26.", ["Find the ×.", "4 × 5 = 20.", "6 + 20 = 26."],
           "Frame: “Multiply first, so it is 26.”", "Circle 4 × 5 in color.", "Circling True. Response: “Which operation comes first?”"),
         N("In this problem we estimate.", "49 is about 50 and 31 is about 30: 50 × 30 = 1,500.", ["Round: 50 and 30.", "50 × 30 = 1,500.", "Circle b)."],
           "Frame: “49 × 31 is about 50 × 30.”", "Round each number on a number line.", "Circling 150. Response: “5 × 3 = 15. How many zeros?”"),

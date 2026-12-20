@@ -10,7 +10,7 @@
   "65c1b372eb": "I *count the sides* / once each. | A hexagon has [6] sides.",
   "62d4c550f1": "A *line of symmetry* / folds a shape / into 2 matching halves. | Each half is / a [mirror image] / of the other.",
   "e516523a57": "I try each fold. / *Corner to corner* / does not match. | A rectangle has [2] lines: / 1 vertical, 1 horizontal.",
-  "40649115e7": "In the middle / is not enough. / The halves must *match*. | The parts are not mirror images. / I circle [No].",
+  "23380f8436": "In the middle / is not enough. / The halves must *match*. | The parts are not mirror images. / I circle [No].",
   "9a911698ac": "A square folds *4 ways*: / vertical, horizontal / and 2 diagonals. | A square has [4] lines of symmetry.",
   "756998e46c": "Each square has a *mirror square*, / the same distance from the line. | I shade [the mirror image] / on the right.",
   "6d0e871d48": "A line of symmetry makes / *2 matching halves*. | I circle [B], [C] and [E].",
@@ -24,7 +24,7 @@
   "5fbe0a03b3": "Each square has a *mirror square*, / the same rows below the line. | I shade [the mirror image] / below the line.",
   "4efee9ca51": "Each line goes from a vertex / to the middle / of the *opposite side*. | 5 vertices: [5] lines. / I circle [d) 5].",
   "1a225c4850": "I *count the lines* / on each shape. | The square has [4]. / The hexagon has [6]. / I circle [B] and [D].",
-  "882a457aed": "Equal parts / are not always / *mirror images*. | When I fold, / the 2 parts do not [match].",
+  "d5d3e4adcd": "Equal parts / are not always / *mirror images*. | When I fold, / the 2 parts do not [match].",
   "75518a9058": "I fold in my head. / The 2 triangles / are not *mirror images*. | I circle [No]."
  }
 }

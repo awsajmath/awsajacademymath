@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count the ones, tenths and hundredths.", "ask": "Where does the point go?", "look_for": {"right": "2 ones, 3 tenths, 5 hundredths: 2.35", "mistake": "Writes 235: forgets the decimal point."}},
   {"n": 9, "say": "I count the counters in each column.", "ask": "Which column has the 2 counters?", "look_for": {"right": "4 ones, 2 tenths, 0 hundredths: 4.2", "mistake": "Writes 4.02: puts the 2 in the hundredths."}},
   {"n": 10, "say": "I split 0.65 into tenths and hundredths.", "ask": "What is the missing part?", "look_for": {"right": "0.05", "mistake": "Writes 0.5: puts the 5 in the tenths."}},
-  {"n": 11, "say": "Let's check what Tiny says about the 3 in 20.31.", "ask": "Is the 3 before or after the point?", "look_for": {"right": "No: the 3 is in the tenths column, 3 tenths (0.3).", "mistake": "Agrees with Tiny: says the 3 is 3 tens."}},
+  {"n": 11, "say": "Let's check what Eman says about the 3 in 20.31.", "ask": "Is the 3 before or after the point?", "look_for": {"right": "No: the 3 is in the tenths column, 3 tenths (0.3).", "mistake": "Agrees with Eman: says the 3 is 3 tens."}},
   {"n": 12, "say": "Let's count the counters in each column.", "ask": "Which column is empty?", "look_for": {"right": "3.04", "mistake": "Writes 3.4: leaves out the 0."}},
   {"n": 13, "say": "Tenths and hundredths are different columns.", "ask": "What number do the parts make?", "look_for": {"right": "0.29", "mistake": "Writes 0.11: adds 2 + 9."}},
   {"n": 14, "say": "Let's find what each digit of 8.75 is worth.", "ask": "What is the 7 worth?", "look_for": {"right": "8.75 = 8 + 0.7 + 0.05", "mistake": "Writes 8 + 7 + 5: forgets the value of each digit."}},
@@ -24,6 +24,6 @@
   {"n": 22, "say": "Find the column the 3 is in.", "ask": "Is the 3 in the ones column?", "look_for": {"right": "0.3 (3 tenths)", "mistake": "Writes 3: forgets the 3 is after the point."}},
   {"n": 23, "say": "Tenths and hundredths are different columns.", "ask": "What number do the parts make?", "look_for": {"right": "0.37", "mistake": "Writes 0.10: adds 3 + 7."}},
   {"n": 24, "say": "Find the parts that make 0.81.", "ask": "What is the missing part?", "look_for": {"right": "0.8", "mistake": "Writes 0.08: puts the 8 in the hundredths."}},
-  {"n": 25, "say": "Tiny says the number is 3.4.", "ask": "Which column has the 4 counters?", "look_for": {"right": "No: 0 tenths, 4 hundredths, so 3.04.", "mistake": "Agrees with Tiny: leaves out the 0 tenths."}},
+  {"n": 25, "say": "Laith says the number is 3.4.", "ask": "Which column has the 4 counters?", "look_for": {"right": "No: 0 tenths, 4 hundredths, so 3.04.", "mistake": "Agrees with Laith: leaves out the 0 tenths."}},
   {"n": 26, "say": "Write 3 ones, 0 tenths and 4 hundredths.", "ask": "What goes in the tenths place?", "look_for": {"right": "3.04", "mistake": "Writes 3.4: leaves out the 0."}}
  ]}

@@ -7,7 +7,7 @@
    "ask": "What will we learn today?",
    "look_for": {
     "right": "We learn to divide to find how many times as many, and tell it apart from how many more.",
-    "mistake": "Subtracts for times as many: says Ben has 24 times as many as Ali."
+    "mistake": "Subtracts for times as many: says Bilal has 24 times as many as Ali."
    }
   },
   {
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Find how many 9s make 27 with 27 ÷ 9.",
-   "ask": "How many times as many apples does Sam have?",
+   "ask": "How many times as many apples does Saad have?",
    "look_for": {
     "right": "3 times as many",
     "mistake": "Writes 18: subtracts 27 − 9 instead of dividing."
@@ -159,8 +159,8 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "False. Ben has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "right": "False. Bilal has 4 times as many (32 ÷ 8 = 4).",
+    "mistake": "4: Agrees with Khawla: subtracts 32 − 8 = 24 for times as many."
    }
   },
   {
@@ -168,8 +168,8 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 20 ÷ 4 = 5. 20 is 5 times as many as 4. · 2: n = 27 ÷ 9 = 3. 3 times as many. · 3: b) 7 times (56 ÷ 8 = 7) · 4: False. Ben has 24 more (32 − 8). Ben has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "right": "1: 20 ÷ 4 = 5. 20 is 5 times as many as 4. · 2: n = 27 ÷ 9 = 3. 3 times as many. · 3: b) 7 times (56 ÷ 8 = 7) · 4: False. Bilal has 24 more (32 − 8). Bilal has 4 times as many (32 ÷ 8 = 4).",
+    "mistake": "4: Agrees with Khawla: subtracts 32 − 8 = 24 for times as many."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Work alone and show me what you learned today.",
    "ask": "How many times as long is the rope?",
    "look_for": {
-    "right": "1: n = 45 ÷ 9 = 5. 5 times as long. · 2: s = 28 ÷ 4 = 7. Sam has QR 7.",
+    "right": "1: n = 45 ÷ 9 = 5. 5 times as long. · 2: s = 28 ÷ 4 = 7. Saad has QR 7.",
     "mistake": "Writes 36: subtracts 45 − 9."
    }
   },

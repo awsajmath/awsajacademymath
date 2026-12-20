@@ -1,0 +1,66 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 19 or 23.",
+  "steps": [
+   "Compare the tens: 1 and 2.",
+   "1 is less than 2.",
+   "So 23 is greater. Circle 23."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "23 is greater."
+  ],
+  "answer": "23 is the greater number."
+ },
+ "pre-2": {
+  "goal": "We find: the smaller number, 50 or 10.",
+  "steps": [
+   "Compare the tens: 5 and 1.",
+   "5 is greater than 1.",
+   "So 10 is smaller. Circle 10."
+  ],
+  "why": "The first different column decides: 5 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "10 is smaller."
+  ],
+  "answer": "10 is the smaller number."
+ },
+ "pre-0": {
+  "goal": "We decide: which number is greater, 5 or 10.",
+  "steps": [
+   "Line up 5 dots and 10 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 10 dots have no partner.",
+   "10 is more than 5.",
+   "So 10 is the greater number. Circle 10."
+  ],
+  "why": "The row with dots left over has more, so 10 is greater.",
+  "say": [
+   "Match each dot.",
+   "10 has dots left over.",
+   "10 is greater than 5."
+  ],
+  "answer": "10 is greater than 5. Circle 10."
+ }
+}

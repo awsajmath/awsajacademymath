@@ -43,7 +43,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W14",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -143,7 +143,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-mass-and-volume/standard-pre.pdf",
      "key": "k-mass-and-volume/standard-pre-key.pdf",
      "pages": 5,
@@ -220,7 +220,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W14",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -435,7 +435,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-mass-and-volume/standard-post.pdf",
      "key": "k-mass-and-volume/standard-post-key.pdf",
      "pages": 3,
@@ -512,7 +512,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W14",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -733,7 +733,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W17",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
@@ -749,7 +749,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -760,7 +760,7 @@
     {
      "id": "K_Compare_mass",
      "title": "Compare mass",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "K.MD.A.2"
      ],
@@ -769,7 +769,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -780,7 +780,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "K.MD.A.2"
      ],
@@ -807,7 +807,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-mass-and-volume/priority-pre.pdf",
      "key": "k-mass-and-volume/priority-pre-key.pdf",
      "pages": 4,
@@ -884,7 +884,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -924,7 +924,7 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "cube_scale"
        },
@@ -965,7 +965,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1005,7 +1005,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1019,7 +1019,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-mass-and-volume/priority-post.pdf",
      "key": "k-mass-and-volume/priority-post-key.pdf",
      "pages": 3,
@@ -1096,7 +1096,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -1136,7 +1136,7 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "cube_scale"
        },
@@ -1177,7 +1177,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1217,7 +1217,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1233,12 +1233,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W17",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
      "title": "Heavier and lighter",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -1249,7 +1249,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -1260,7 +1260,7 @@
     {
      "id": "K_Compare_mass",
      "title": "Compare mass",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1269,7 +1269,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -1280,7 +1280,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1307,7 +1307,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-mass-and-volume/essential-pre.pdf",
      "key": "k-mass-and-volume/essential-pre-key.pdf",
      "pages": 4,
@@ -1345,7 +1345,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "balance"
        },
@@ -1384,7 +1384,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -1424,7 +1424,7 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "cube_scale"
        },
@@ -1465,7 +1465,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1505,7 +1505,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1519,7 +1519,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-mass-and-volume/essential-post.pdf",
      "key": "k-mass-and-volume/essential-post-key.pdf",
      "pages": 3,
@@ -1557,7 +1557,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "one"
        },
@@ -1596,7 +1596,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -1636,7 +1636,7 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "cube_scale"
        },
@@ -1677,7 +1677,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1717,7 +1717,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "holds_row"
        },

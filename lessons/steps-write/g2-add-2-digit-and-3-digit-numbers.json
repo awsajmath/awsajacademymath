@@ -1,0 +1,219 @@
+{
+ "warm-0": {
+  "goal": "We find: 40 + 50 = ?",
+  "steps": [
+   "40 is 4 tens. 50 is 5 tens.",
+   "Think 4 + 5 = 9.",
+   "9 tens is 90.",
+   "So 40 + 50 = 90."
+  ],
+  "why": "4 + 5 = 9, so 4 tens + 5 tens = 9 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "50 is 5 tens.",
+   "4 + 5 = 9.",
+   "40 + 50 = 90."
+  ],
+  "answer": "40 + 50 = 90."
+ },
+ "warm-3": {
+  "goal": "We find: half of 18.",
+  "steps": [
+   "Draw a bar for 18 in 2 equal parts.",
+   "Share 18 into 2 equal parts. 9 in each part.",
+   "So half of 18 = 9."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "Share 18 into 2 parts.",
+   "9 in each part.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 5 in 252.",
+  "steps": [
+   "Find the 5 in 252.",
+   "The 5 is in the tens column.",
+   "So the 5 is worth 50."
+  ],
+  "why": "The 5 is in the tens column: 5 tens is 50.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 tens is 50."
+  ],
+  "answer": "The 5 is worth 50."
+ },
+ "warm-1": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "wedo-4": {
+  "goal": "We find: how many dates the shop has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 168 and 42.",
+   "Draw a Put together bar. The parts are 168 and 42. The whole is the ? box.",
+   "Add the parts: 168 + 42.",
+   "Write 168 + 42 in columns. Start with the ones. Exchange when you need to.",
+   "So 168 + 42 = 210. The shop has 210 dates now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 210 − 42 = 168.",
+  "say": [
+   "The whole is missing.",
+   "168 + 42 = 210.",
+   "The shop has 210 dates now."
+  ],
+  "answer": "168 + 42 = 210. The shop has 210 dates."
+ },
+ "youdo-5": {
+  "goal": "We find: how many beads Mona has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 286 and 69.",
+   "Draw a Put together bar. The parts are 286 and 69. The whole is the ? box.",
+   "Add the parts: 286 + 69.",
+   "Write 286 + 69 in columns. Start with the ones. Exchange when you need to.",
+   "So 286 + 69 = 355. Mona has 355 beads now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 355 − 69 = 286.",
+  "say": [
+   "The whole is missing.",
+   "286 + 69 = 355.",
+   "Mona has 355 beads now."
+  ],
+  "answer": "286 + 69 = 355. Mona has 355 beads."
+ },
+ "ido-0": {
+  "goal": "We find: 252 + 23 = .",
+  "steps": [
+   "Write 252 and 23 in a place value chart, ones under ones.",
+   "Ones: 2 + 3 = 5.",
+   "Tens: 5 + 2 = 7.",
+   "Hundreds: 2. 23 has no hundreds.",
+   "So 252 + 23 = 275."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, then hundreds.",
+   "252 + 23 = 275."
+  ],
+  "answer": "252 + 23 = 275."
+ },
+ "exit-0": {
+  "goal": "We find: 156 + 63 = .",
+  "steps": [
+   "Write 156 over 63, ones under ones.",
+   "Ones: 6 + 3 = 9.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 1 + the exchanged 1 = 2. 63 has no hundreds.",
+   "So 156 + 63 = 219."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 11. Exchange 10.",
+   "156 + 63 = 219."
+  ],
+  "answer": "156 + 63 = 219.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-2": {
+  "goal": "We find: 156 + 263 = .",
+  "steps": [
+   "Write 156 over 263, ones under ones.",
+   "Ones: 6 + 3 = 9.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 1 + 2 + the exchanged 1 = 4.",
+   "So 156 + 263 = 419."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 11. Exchange 10.",
+   "156 + 263 = 419."
+  ],
+  "answer": "156 + 263 = 419."
+ },
+ "wedo-1": {
+  "goal": "We find: 328 + 36 = .",
+  "steps": [
+   "Write 328 over 36, ones under ones.",
+   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 2 + 3 + the exchanged 1 = 6.",
+   "Hundreds: 3. 36 has no hundreds.",
+   "So 328 + 36 = 364."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "328 + 36 = 364."
+  ],
+  "answer": "328 + 36 = 364."
+ },
+ "wedo-3": {
+  "goal": "We find: 234 + 57 = .",
+  "steps": [
+   "57 is 50 and 7.",
+   "Start at 234. Jump on the tens: 234 + 50 = 284.",
+   "So jump on the ones: 284 + 7 = 291."
+  ],
+  "why": "57 is 5 tens and 7 ones, so we add the tens, then the ones.",
+  "say": [
+   "57 is 50 and 7.",
+   "234 + 50 = 284.",
+   "284 + 7 = 291."
+  ],
+  "answer": "234 + 50 = 284. 284 + 7 = 291. So 234 + 57 = 291."
+ },
+ "youdo-1": {
+  "goal": "We find: 147 + 38 = .",
+  "steps": [
+   "Write 147 over 38, ones under ones.",
+   "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "Hundreds: 1. 38 has no hundreds.",
+   "So 147 + 38 = 185."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 15. Exchange 10.",
+   "147 + 38 = 185."
+  ],
+  "answer": "147 + 38 = 185."
+ },
+ "youdo-2": {
+  "goal": "We find: 845 + 72 = .",
+  "steps": [
+   "Write 845 over 72, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 7 = 11. Exchange 10 tens for 1 hundred: 1 ten left.",
+   "Hundreds: 8 + the exchanged 1 = 9. 72 has no hundreds.",
+   "So 845 + 72 = 917."
+  ],
+  "why": "10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Tens: 11. Exchange 10.",
+   "845 + 72 = 917."
+  ],
+  "answer": "845 + 72 = 917."
+ }
+}

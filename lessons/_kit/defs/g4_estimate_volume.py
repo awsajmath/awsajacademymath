@@ -58,7 +58,7 @@ L = dict(
              work=choices(["greater", "less"]), a="greater: the cubes leave gaps in the curved part."),
         dict(prompt="Circle the best estimate for the volume of a lunch box.", svg=None,
              work=mc(["2 cm³", "20 cm³", "2,000 cm³", "200,000 cm³"]), a="c) 2,000 cm³"),
-        dict(prompt="Tiny says: “A sphere has a volume of exactly 30 cubes.” Circle True or False.", svg=obj("sphere", w=170, h=170), work=TF,
+        dict(prompt="Joud says: “A sphere has a volume of exactly 30 cubes.” Circle True or False.", svg=obj("sphere", w=170, h=170), work=TF,
              a="False. Cubes cannot fill a sphere exactly. We can only estimate: about 30 cm³."),
     ],
     youdo=[
@@ -81,7 +81,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="1 layer has 6 cubes. There are about 4 layers. Estimate the volume.", svg=None, work=fr("about {B} cm³"), a="about 24"),
-        dict(wide=True, prompt="Jack fills a can with cubes. Jack estimates 25 cm³. Will the real volume be greater or less? Circle one.", svg=None,
+        dict(wide=True, prompt="Jassim fills a can with cubes. Jassim estimates 25 cm³. Will the real volume be greater or less? Circle one.", svg=None,
              work=choices(["greater", "less"]), a="greater: cubes do not fill the curved space."),
     ],
 )
@@ -150,7 +150,7 @@ attach(L, {
           tools=[S3("cone")]),
         N("In this problem we choose a sensible volume.", "A lunch box is about 20 cm by 15 cm by 7 cm: about 2,000 cubes.", ["Picture 1 layer: about 20 × 15 = 300.", "About 7 layers: about 2,000.", "Circle c."],
           "Frame: “A lunch box is about 2,000 cm³.”", "Show 20 cubes: is that a lunch box?", "Circling 20 cm³. Response: “20 cubes fit in a hand.”"),
-        N("In this problem we check Tiny.", "A sphere has curved sides, so cubes cannot fill it exactly: only about 30.", ["Cubes leave gaps in a sphere.", "So it is an estimate.", "Circle False."],
+        N("In this problem we check Joud.", "A sphere has curved sides, so cubes cannot fill it exactly: only about 30.", ["Cubes leave gaps in a sphere.", "So it is an estimate.", "Circle False."],
           "Frame: “It is about 30, not exactly 30.”", "Try to make a sphere from cubes.", "Circling True. Response: “Can cubes make a round sphere?”", tools=[S3("sphere")]),
     ],
     "youdo": [

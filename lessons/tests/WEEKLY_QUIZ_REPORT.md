@@ -1,25 +1,25 @@
 # Weekly quizzes: report
 
-Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-15). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
+Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-18). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
 
 ## Totals
 
-- **745 quizzes, 3725 questions** (2572 on the week's lessons, 1153 review).
-- Numbers changed: 764; the lesson problem as printed (no number to change): 2961.
-- Problem source: 3092 use a lesson problem no other assessment uses; 65 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 568 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4325 WARN. Layout (check_test_layout.py): 0 FAIL, 1261 WARN.
+- **765 quizzes, 3605 questions** (2418 on the week's lessons, 1187 review).
+- Numbers changed: 756; the lesson problem as printed (no number to change): 2849.
+- Problem source: 2988 use a lesson problem no other assessment uses; 52 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 565 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4414 WARN. Layout (check_test_layout.py): 0 FAIL, 1247 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
 | Grade | Standard | Priority | Essential |
 |---|---|---|---|
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
-| K | 29 quizzes, 142 q | 29 quizzes, 138 q | 30 quizzes, 130 q |
-| G1 | 23 quizzes, 109 q | 23 quizzes, 105 q | 23 quizzes, 99 q |
-| G2 | 28 quizzes, 141 q | 27 quizzes, 129 q | 28 quizzes, 123 q |
-| G3 | 28 quizzes, 153 q | 28 quizzes, 141 q | 26 quizzes, 127 q |
-| G4 | 32 quizzes, 183 q | 32 quizzes, 174 q | 32 quizzes, 166 q |
-| G5 | 31 quizzes, 149 q | 30 quizzes, 139 q | 26 quizzes, 115 q |
+| K | 29 quizzes, 142 q | 27 quizzes, 126 q | 27 quizzes, 109 q |
+| G1 | 22 quizzes, 107 q | 22 quizzes, 101 q | 23 quizzes, 87 q |
+| G2 | 30 quizzes, 144 q | 29 quizzes, 126 q | 29 quizzes, 114 q |
+| G3 | 30 quizzes, 157 q | 30 quizzes, 129 q | 30 quizzes, 117 q |
+| G4 | 37 quizzes, 193 q | 37 quizzes, 162 q | 37 quizzes, 143 q |
+| G5 | 30 quizzes, 147 q | 31 quizzes, 133 q | 25 quizzes, 106 q |
 
 ## Pathway review-day quizzes (one folder per strand and grade step)
 
@@ -47,16 +47,15 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-pk-essential` w33: took in week(s) 34
 - `quiz-pk-essential` w35: took in week(s) 39
 - `quiz-k-standard` w29: took in week(s) 30, 37, 38
-- `quiz-k-priority` w29: took in week(s) 30, 37, 38
-- `quiz-k-essential` w30: took in week(s) 37, 38
+- `quiz-k-priority` w29: took in week(s) 37, 38
+- `quiz-k-essential` w29: took in week(s) 37, 38
+- `quiz-g1-standard` w16: took in week(s) 17
 - `quiz-g1-standard` w23: took in week(s) 32, 35
 - `quiz-g1-priority` w23: took in week(s) 33
-- `quiz-g1-essential` w24: took in week(s) 32
-- `quiz-g2-priority` w23: took in week(s) 24
-- `quiz-g2-essential` w23: took in week(s) 24
-- `quiz-g5-standard` w29: took in week(s) 30
-- `quiz-g5-priority` w29: took in week(s) 30
-- `quiz-g5-essential` w29: took in week(s) 30
+- `quiz-g1-essential` w23: took in week(s) 32
+- `quiz-g5-standard` w30: took in week(s) 31
+- `quiz-g5-priority` w29: took in week(s) 30, 31
+- `quiz-g5-essential` w29: took in week(s) 30, 33, 36
 - `quiz-path-counting-place-value-g3` w01: took in week(s) 2
 - `quiz-path-counting-place-value-g4` w04: took in week(s) 5
 - `quiz-path-counting-place-value-g5` w02: took in week(s) 3

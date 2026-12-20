@@ -13,7 +13,7 @@
   "e9f5894259": "Smaller: count the dots on a triangle (3) first. Then Mo's shape.",
   "d5d6ec898c": "Point: point to the 2 dents first. Say, 2 sides meet here. Then count all 6.",
   "3bfecfa471": "Fewer: do the triangle only: 3 sides, 3 vertices. Ask, same or different?",
-  "100f1ea3b0": "Fewer: count the 5 outside points first. Then the 5 inside vertices.",
+  "f781db82ca": "Fewer: count the 5 outside points first. Then the 5 inside vertices.",
   "94fa0a406c": "Fewer: check 3 shapes only. Ask, 4 vertices, yes or no?",
   "9e3f8510ee": "Fewer: do the triangle (3) only first. Then the pentagon.",
   "d2f4b93718": "Fewer: count the 4 outside points only. Then the 4 inside.",

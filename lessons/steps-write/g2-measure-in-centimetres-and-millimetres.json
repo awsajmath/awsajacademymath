@@ -1,0 +1,268 @@
+{
+ "warm-3": {
+  "goal": "We find: half an hour in minutes.",
+  "steps": [
+   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
+   "So half an hour = 30 minutes."
+  ],
+  "why": "The long hand moves 30 minutes from the 12 to the 6.",
+  "say": [
+   "Half an hour.",
+   "12 round to the 6.",
+   "It is 30 minutes."
+  ],
+  "answer": "Half an hour = 30 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh, 1 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 41, 42 dh.",
+   "So the total is 42 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 1 + 1 = 42 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 41, 42.",
+   "It is 42 dirhams."
+  ],
+  "answer": "The total is 42 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "youdo-5": {
+  "goal": "We find: 63 mm = ? cm ? mm.",
+  "steps": [
+   "Split 63: 60 and 3.",
+   "60 mm = 6 cm. 3 mm are left.",
+   "So 63 mm = 6 cm and 3 mm."
+  ],
+  "why": "6 cm is 60 mm, and 60 + 3 = 63.",
+  "say": [
+   "Split 63.",
+   "60 mm = 6 cm.",
+   "6 cm and 3 mm."
+  ],
+  "answer": "63 mm = 6 cm and 3 mm."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer: 5 cm or 5 mm?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "5 cm is 5 groups of 10 mm: 50 mm.",
+   "50 has more digits than 5, so 50 is greater.",
+   "So circle 5 cm. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Both say 5.",
+   "cm is the longer unit.",
+   "1 cm is 10 mm."
+  ],
+  "answer": "5 cm is longer than 5 mm."
+ },
+ "warm-2": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "exit-0": {
+  "goal": "We find: how long the straw is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The straw starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 3. Then 5 small marks. The straw is 3 cm and 5 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "3 cm and 5 mm."
+  ],
+  "answer": "The straw is 3 cm and 5 mm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the eraser is.",
+  "steps": [
+   "One end of the eraser is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "It ends right on a cm mark. There are no extra mm.",
+   "So there are 5 jumps. The eraser is 5 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 5 cm long."
+  ],
+  "answer": "The eraser is exactly 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long the crayon is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The crayon starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 2. Then 8 small marks. The crayon is 2 cm and 8 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "2 cm and 8 mm."
+  ],
+  "answer": "The crayon is 2 cm and 8 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 4 jumps. The pencil is 4 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 4 cm long."
+  ],
+  "answer": "The pencil is 4 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how long the pencil is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The pencil starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 4. Then 5 small marks. The pencil is 4 cm and 5 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "4 cm and 5 mm."
+  ],
+  "answer": "The pencil is 4 cm and 5 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how long the ribbon is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The ribbon starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 3. Then 7 small marks. The ribbon is 3 cm and 7 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "3 cm and 7 mm."
+  ],
+  "answer": "The ribbon is 3 cm and 7 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the pencil is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The pencil starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 8. Then 5 small marks. The pencil is 8 cm and 5 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "8 cm and 5 mm."
+  ],
+  "answer": "The pencil is 8 cm and 5 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the crayon is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The crayon starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 4. Then 9 small marks. The crayon is 4 cm and 9 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "4 cm and 9 mm."
+  ],
+  "answer": "The crayon is 4 cm and 9 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how long the marker is in cm and mm.",
+  "steps": [
+   "Each cm has 10 small steps. Each step is 1 mm.",
+   "The marker starts at 0.",
+   "Find the last cm mark before the end.",
+   "Count the small marks after it, 1 mm each.",
+   "So the last cm mark is 3. Then 2 small marks. The marker is 3 cm and 2 mm long."
+  ],
+  "why": "We count the whole cm first, then the mm after the last cm.",
+  "say": [
+   "Count the whole cm first.",
+   "Then count the extra mm.",
+   "3 cm and 2 mm."
+  ],
+  "answer": "The marker is 3 cm and 2 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 46 + 7.",
+  "steps": [
+   "Start at 46. 46 needs 4 to make 50.",
+   "7 is 4 and 3. Jump 4 to 50.",
+   "Then jump 3 more: 50 + 3 = 53.",
+   "So 46 + 7 = 53."
+  ],
+  "why": "We made the next ten first: 46 + 4 = 50. Then 3 more is 53.",
+  "say": [
+   "46 needs 4 to make 50.",
+   "7 is 4 and 3.",
+   "50 + 3 = 53."
+  ],
+  "answer": "46 + 7 = 53."
+ }
+}

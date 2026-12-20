@@ -50,7 +50,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "K.OA.A.1"
      ],
@@ -261,7 +261,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-addition-and-subtraction-within-10/standard-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/standard-pre-key.pdf",
      "pages": 6,
@@ -299,7 +299,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -604,7 +604,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-addition-and-subtraction-within-10/standard-post.pdf",
      "key": "k-addition-and-subtraction-within-10/standard-post-key.pdf",
      "pages": 4,
@@ -642,7 +642,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -955,7 +955,7 @@
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W21",
+     "week": "W19",
      "codes": [
       "K.OA.A.1"
      ],
@@ -964,7 +964,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "K.OA.A.3"
      ],
@@ -973,7 +973,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1002,11 +1002,11 @@
     {
      "id": "K_Systematic_number_bonds_within_10",
      "title": "Systematic number bonds within 10",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "K.OA.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Number_bonds_to_10",
@@ -1024,12 +1024,12 @@
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "K_Addition_add_more",
      "title": "Addition - add more",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1038,7 +1038,7 @@
     {
      "id": "K_Addition_problems",
      "title": "Addition problems",
-     "week": "W25",
+     "week": "W23",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1051,7 +1051,7 @@
      "codes": [
       "K.OA.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Fact_families_the_eight_facts",
@@ -1062,7 +1062,7 @@
       "1.OA.B.3",
       "1.OA.B.4"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "K_Subtraction_find_a_part",
@@ -1071,7 +1071,7 @@
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Subtraction_take_away_cross_out",
@@ -1099,11 +1099,20 @@
       "K.OA.A.1"
      ],
      "tested": false
+    },
+    {
+     "id": "K_Add_or_subtract_1_or_2",
+     "title": "Add or subtract 1 or 2",
+     "week": "W26",
+     "codes": [
+      "K.OA.A.5"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
@@ -1121,13 +1130,13 @@
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W19) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W20) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1139,19 +1148,25 @@
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Addition - add together\" (K_Addition_add_together, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Systematic number bonds within 10\" (K_Systematic_number_bonds_within_10, W22) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Addition problems\" (K_Addition_problems, W25) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Addition problems\" (K_Addition_problems, W23) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Fact families - the eight facts\" (K_Fact_families_the_eight_facts, W25) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Find a part\" (K_Find_a_part, W25) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W25) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1169,7 +1184,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-addition-and-subtraction-within-10/priority-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/priority-pre-key.pdf",
      "pages": 6,
@@ -1207,7 +1222,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -1260,47 +1275,6 @@
        "id": "K_OA_1-priority-pre-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Write the bond. All are yellow.",
-       "form_prompt": "Write the bond. All are yellow. (a) ___ + (b) ___ = 5 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 5",
-       "accept": [
-        "0; 5",
-        "0, 5"
-       ],
-       "paper_answer": "0 + 5 = 5",
-       "answer_full": "0 + 5 = 5",
-       "points": 1,
-       "help": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 5\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 5\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ + ___ = 5",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-3.png",
-       "source_lesson": {
-        "id": "K_Systematic_number_bonds_within_10",
-        "title": "Systematic number bonds within 10",
-        "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "crow"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       }
-      },
-      {
-       "id": "K_OA_1-priority-pre-4",
-       "n": 4,
-       "ccss": [
         "K.OA.A.4"
        ],
        "review": false,
@@ -1324,7 +1298,7 @@
        "answer_line": "2 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -1337,6 +1311,48 @@
        "numbers_changed": {
         "3": "2",
         "7": "8"
+       }
+      },
+      {
+       "id": "K_OA_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "4 red. 2 yellow. Find the whole.",
+       "form_prompt": "4 red. 2 yellow. Find the whole. 4 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 2 = 6",
+       "points": 1,
+       "help": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "K_Addition_add_together",
+        "title": "Addition - add together",
+        "url": "/lessons/k-addition-add-together/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "tfs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "4",
+        "8": "6"
        }
       },
       {
@@ -1370,7 +1386,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W24",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -1384,12 +1400,12 @@
        "id": "K_OA_1-priority-pre-6",
        "n": 6,
        "ccss": [
-        "K.OA.A.3"
+        "K.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "6 crayons. 4 are red. Find the blue crayons.",
-       "form_prompt": "6 crayons. 4 are red. Find the blue crayons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Finish the subtract facts.",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1397,75 +1413,34 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 blue crayons",
-       "answer_full": "2 blue crayons. 2 + 4 = 6",
+       "paper_answer": "7 − 4 = 3, 7 − 3 = 4",
+       "answer_full": "7 − 4 = 3, 7 − 3 = 4",
        "points": 1,
-       "help": "Say: \"6 crayons. 4 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 4 = 6\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"6 crayons. 4 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 4 = 6\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + 4 = 6",
+       "answer_line": "7 − 4 = ___ 7 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-6.png",
        "source_lesson": {
-        "id": "K_Find_a_part",
-        "title": "Find a part",
-        "url": "/lessons/k-find-a-part/",
+        "id": "K_Fact_families_the_eight_facts",
+        "title": "Fact families - the eight facts",
+        "url": "/lessons/k-fact-families-the-eight-facts/",
         "week": "W25",
         "problem": "You Do 2",
-        "helper": "pw_side"
+        "helper": "labels_only"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "2": "3",
         "6": "4",
-        "8": "6"
+        "8": "7"
        }
       },
       {
        "id": "K_OA_1-priority-pre-7",
        "n": 7,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Find the missing part.",
-       "form_prompt": "Find the missing part. 7 − 6 = ___ Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 1",
-       "accept": [
-        "1; 1",
-        "1, 1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1. 7 − 6 = 1",
-       "points": 1,
-       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "7 − 6 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-7.png",
-       "source_lesson": {
-        "id": "K_Subtraction_find_a_part",
-        "title": "Subtraction - find a part",
-        "url": "/lessons/k-subtraction-find-a-part/",
-        "week": "W25",
-        "problem": "You Do 4",
-        "helper": "pw_small"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6",
-        "8": "7"
-       }
-      },
-      {
-       "id": "K_OA_1-priority-pre-8",
-       "n": 8,
        "ccss": [
         "K.OA.A.2"
        ],
@@ -1490,7 +1465,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -1505,16 +1480,57 @@
         "9": "7",
         "5": "4"
        }
+      },
+      {
+       "id": "K_OA_1-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 6 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "6 − 1 = 5",
+       "answer_full": "6 − 1 = 5",
+       "points": 1,
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "6 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-8.png",
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "nlj"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "6": "5"
+       }
       }
      ],
      "part1_items": 4,
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-addition-and-subtraction-within-10/priority-post.pdf",
      "key": "k-addition-and-subtraction-within-10/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 8,
      "items": [
       {
@@ -1549,7 +1565,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -1604,47 +1620,6 @@
        "id": "K_OA_1-priority-post-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Write the bond. All are yellow.",
-       "form_prompt": "Write the bond. All are yellow. (a) ___ + (b) ___ = 6 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 6",
-       "accept": [
-        "0; 6",
-        "0, 6"
-       ],
-       "paper_answer": "0 + 6 = 6",
-       "answer_full": "0 + 6 = 6",
-       "points": 1,
-       "help": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 6\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 6\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ + ___ = 6",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-3.png",
-       "source_lesson": {
-        "id": "K_Systematic_number_bonds_within_10",
-        "title": "Systematic number bonds within 10",
-        "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "crow"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6"
-       }
-      },
-      {
-       "id": "K_OA_1-priority-post-4",
-       "n": 4,
-       "ccss": [
         "K.OA.A.4"
        ],
        "review": false,
@@ -1668,7 +1643,7 @@
        "answer_line": "4 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -1681,6 +1656,48 @@
        "numbers_changed": {
         "3": "4",
         "7": "6"
+       }
+      },
+      {
+       "id": "K_OA_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "3 red. 2 yellow. Find the whole.",
+       "form_prompt": "3 red. 2 yellow. Find the whole. 3 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 2 = 5",
+       "points": 1,
+       "help": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "3 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "K_Addition_add_together",
+        "title": "Addition - add together",
+        "url": "/lessons/k-addition-add-together/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "tfs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3",
+        "8": "5"
        }
       },
       {
@@ -1714,7 +1731,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W24",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -1729,12 +1746,12 @@
        "id": "K_OA_1-priority-post-6",
        "n": 6,
        "ccss": [
-        "K.OA.A.3"
+        "K.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "7 crayons. 5 are red. Find the blue crayons.",
-       "form_prompt": "7 crayons. 5 are red. Find the blue crayons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Finish the subtract facts.",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1742,75 +1759,33 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 blue crayons",
-       "answer_full": "2 blue crayons. 2 + 5 = 7",
+       "paper_answer": "8 − 5 = 3, 8 − 3 = 5",
+       "answer_full": "8 − 5 = 3, 8 − 3 = 5",
        "points": 1,
-       "help": "Say: \"7 crayons. 5 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 5 = 7\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"7 crayons. 5 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 5 = 7\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + 5 = 7",
+       "answer_line": "8 − 5 = ___ 8 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-6.png",
        "source_lesson": {
-        "id": "K_Find_a_part",
-        "title": "Find a part",
-        "url": "/lessons/k-find-a-part/",
+        "id": "K_Fact_families_the_eight_facts",
+        "title": "Fact families - the eight facts",
+        "url": "/lessons/k-fact-families-the-eight-facts/",
         "week": "W25",
         "problem": "You Do 2",
-        "helper": "pw_side"
+        "helper": "labels_only"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "6": "5",
-        "8": "7"
+        "2": "3",
+        "6": "5"
        }
       },
       {
        "id": "K_OA_1-priority-post-7",
        "n": 7,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Find the missing part.",
-       "form_prompt": "Find the missing part. 6 − 5 = ___ Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 1",
-       "accept": [
-        "1; 1",
-        "1, 1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1. 6 − 5 = 1",
-       "points": 1,
-       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "6 − 5 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-7.png",
-       "source_lesson": {
-        "id": "K_Subtraction_find_a_part",
-        "title": "Subtraction - find a part",
-        "url": "/lessons/k-subtraction-find-a-part/",
-        "week": "W25",
-        "problem": "You Do 4",
-        "helper": "pw_small"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5",
-        "8": "6"
-       }
-      },
-      {
-       "id": "K_OA_1-priority-post-8",
-       "n": 8,
        "ccss": [
         "K.OA.A.2"
        ],
@@ -1835,7 +1810,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -1849,6 +1824,47 @@
         "4": "2",
         "9": "7"
        }
+      },
+      {
+       "id": "K_OA_1-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 5 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "5 − 1 = 4",
+       "answer_full": "5 − 1 = 4",
+       "points": 1,
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "5 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-8.png",
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "nlj"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5",
+        "6": "4"
+       }
       }
      ]
     }
@@ -1857,12 +1873,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W26",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W21",
+     "week": "W19",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1871,11 +1887,11 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W21",
+     "week": "W19",
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Fact_families_addition_facts",
@@ -1891,20 +1907,20 @@
     {
      "id": "K_Number_bonds_within_10",
      "title": "Number bonds within 10",
-     "week": "W23",
-     "codes": [
-      "K.OA.A.3"
-     ],
-     "tested": false
-    },
-    {
-     "id": "K_Systematic_number_bonds_within_10",
-     "title": "Systematic number bonds within 10",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "K.OA.A.3"
      ],
      "tested": true
+    },
+    {
+     "id": "K_Systematic_number_bonds_within_10",
+     "title": "Systematic number bonds within 10",
+     "week": "W22",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false
     },
     {
      "id": "K_Number_bonds_to_10",
@@ -1922,7 +1938,7 @@
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "K_Addition_add_more",
@@ -1940,7 +1956,7 @@
      "codes": [
       "K.OA.A.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Find_a_part",
@@ -1949,18 +1965,18 @@
      "codes": [
       "K.OA.A.3"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "K_Fact_families_the_eight_facts",
      "title": "Fact families - the eight facts",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "K.OA.A.1",
       "1.OA.B.3",
       "1.OA.B.4"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Subtraction_find_a_part",
@@ -1969,31 +1985,40 @@
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "K_Subtraction_take_away_cross_out",
      "title": "Subtraction - take away cross out (How many left )",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Add_or_subtract_1_or_2",
+     "title": "Add or subtract 1 or 2",
+     "week": "W27",
+     "codes": [
+      "K.OA.A.5"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
-      "where": "K.OA.1 Essential pre 2",
+      "where": "K.OA.1 Essential pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of K_Fact_families_addition_facts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.OA.1 Essential post 2",
+      "where": "K.OA.1 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Fact_families_addition_facts as the lesson has it"
      },
@@ -2001,37 +2026,43 @@
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W19) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Write number sentences\" (K_Write_number_sentences, W19) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Addition - add together\" (K_Addition_add_together, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Systematic number bonds within 10\" (K_Systematic_number_bonds_within_10, W22) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Find a part\" (K_Find_a_part, W25) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Addition problems\" (K_Addition_problems, W25) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W26) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Fact families - the eight facts\" (K_Fact_families_the_eight_facts, W26) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W27) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-addition-and-subtraction-within-10/essential-pre.pdf",
      "key": "k-addition-and-subtraction-within-10/essential-pre-key.pdf",
      "pages": 6,
@@ -2040,48 +2071,6 @@
       {
        "id": "K_OA_1-essential-pre-1",
        "n": 1,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "The parts are 2 and 5. Write the number sentence.",
-       "form_prompt": "The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 5; 7",
-       "accept": [
-        "2; 5; 7",
-        "2, 5, 7"
-       ],
-       "paper_answer": "2 + 5 = 7",
-       "answer_full": "2 + 5 = 7 (or 5 + 2 = 7)",
-       "points": 1,
-       "help": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-1.png",
-       "source_lesson": {
-        "id": "K_Write_number_sentences",
-        "title": "Write number sentences",
-        "url": "/lessons/k-write-number-sentences/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "pw"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "5"
-       }
-      },
-      {
-       "id": "K_OA_1-essential-pre-2",
-       "n": 2,
        "ccss": [
         "K.OA.A.1",
         "K.OA.A.3"
@@ -2106,7 +2095,7 @@
        "answer_line": "2 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -2119,49 +2108,49 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_OA_1-essential-pre-3",
-       "n": 3,
+       "id": "K_OA_1-essential-pre-2",
+       "n": 2,
        "ccss": [
         "K.OA.A.3"
        ],
        "review": false,
        "ccss_label": "K.OA.A.3",
-       "prompt": "Write the bond. All are yellow.",
-       "form_prompt": "Write the bond. All are yellow. (a) ___ + (b) ___ = 5 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "The whole is 6. One part is 4. Find the other part.",
+       "form_prompt": "The whole is 6. One part is 4. Find the other part. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "0; 5",
+       "answer": "1",
        "accept": [
-        "0; 5",
-        "0, 5"
+        "1"
        ],
-       "paper_answer": "0 + 5 = 5",
-       "answer_full": "0 + 5 = 5",
+       "paper_answer": "2",
+       "answer_full": "2. 4 + 2 = 6",
        "points": 1,
-       "help": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 5\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 5\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 6. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 6\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 6. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 6\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = 5",
+       "answer_line": "4 + ___ = 6",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-2.png",
        "source_lesson": {
-        "id": "K_Systematic_number_bonds_within_10",
-        "title": "Systematic number bonds within 10",
-        "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "crow"
+        "id": "K_Number_bonds_within_10",
+        "title": "Number bonds within 10",
+        "url": "/lessons/k-number-bonds-within-10/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "pw"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "5"
+        "6": "4",
+        "8": "6"
        }
       },
       {
-       "id": "K_OA_1-essential-pre-4",
-       "n": 4,
+       "id": "K_OA_1-essential-pre-3",
+       "n": 3,
        "ccss": [
         "K.OA.A.4"
        ],
@@ -2186,7 +2175,7 @@
        "answer_line": "2 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -2199,6 +2188,48 @@
        "numbers_changed": {
         "3": "2",
         "7": "8"
+       }
+      },
+      {
+       "id": "K_OA_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "4 red. 2 yellow. Find the whole.",
+       "form_prompt": "4 red. 2 yellow. Find the whole. 4 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 2 = 6",
+       "points": 1,
+       "help": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "K_Addition_add_together",
+        "title": "Addition - add together",
+        "url": "/lessons/k-addition-add-together/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "tfs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "4",
+        "8": "6"
        }
       },
       {
@@ -2246,42 +2277,41 @@
        "id": "K_OA_1-essential-pre-6",
        "n": 6,
        "ccss": [
-        "K.OA.A.2"
+        "K.OA.A.3"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.2",
-       "prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total?",
-       "form_prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "K.OA.A.3",
+       "prompt": "6 crayons. 4 are red. Find the blue crayons.",
+       "form_prompt": "6 crayons. 4 are red. Find the blue crayons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 2; 8. 8",
+       "answer": "1",
        "accept": [
-        "6; 2; 8. 8",
-        "6, 2, 8. 8"
+        "1"
        ],
-       "paper_answer": "8 stickers",
-       "answer_full": "6 + 2 = 8. 8 stickers",
+       "paper_answer": "2 blue crayons",
+       "answer_full": "2 blue crayons. 2 + 4 = 6",
        "points": 1,
-       "help": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"6 crayons. 4 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 4 = 6\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"6 crayons. 4 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 4 = 6\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = ___ stickers",
+       "answer_line": "___ + 4 = 6",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-6.png",
        "source_lesson": {
-        "id": "K_Addition_problems",
-        "title": "Addition problems",
-        "url": "/lessons/k-addition-problems/",
+        "id": "K_Find_a_part",
+        "title": "Find a part",
+        "url": "/lessons/k-find-a-part/",
         "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "story"
+        "problem": "You Do 2",
+        "helper": "pw_side"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "2",
-        "5": "6"
+        "6": "4",
+        "8": "6"
        }
       },
       {
@@ -2292,37 +2322,37 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1",
-       "prompt": "Finish the subtract facts.",
-       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 7 − 6 = ___ Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1; 1",
        "accept": [
-        "1"
+        "1; 1",
+        "1, 1"
        ],
-       "paper_answer": "7 − 4 = 3, 7 − 3 = 4",
-       "answer_full": "7 − 4 = 3, 7 − 3 = 4",
+       "paper_answer": "1",
+       "answer_full": "1. 7 − 6 = 1",
        "points": 1,
-       "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "7 − 4 = ___ 7 − 3 = ___",
+       "answer_line": "7 − 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-7.png",
        "source_lesson": {
-        "id": "K_Fact_families_the_eight_facts",
-        "title": "Fact families - the eight facts",
-        "url": "/lessons/k-fact-families-the-eight-facts/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "labels_only"
+        "id": "K_Subtraction_find_a_part",
+        "title": "Subtraction - find a part",
+        "url": "/lessons/k-subtraction-find-a-part/",
+        "week": "W26",
+        "problem": "You Do 4",
+        "helper": "pw_small"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2": "3",
-        "6": "4",
+        "7": "6",
         "8": "7"
        }
       },
@@ -2330,41 +2360,41 @@
        "id": "K_OA_1-essential-pre-8",
        "n": 8,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "4 frogs. 1 jumps away. Complete the sentence.",
-       "form_prompt": "4 frogs. 1 jumps away. Complete the sentence. Now there are ___ .",
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 6 − 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "5",
        "accept": [
-        "3"
+        "5"
        ],
-       "paper_answer": "Now there are 3",
-       "answer_full": "Now there are 3. (First there were 4. Then 1 was taken away.)",
+       "paper_answer": "6 − 1 = 5",
+       "answer_full": "6 − 1 = 5",
        "points": 1,
-       "help": "Say: \"4 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"4 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Now there are ___ .",
+       "answer_line": "6 − 1 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-8.png",
        "source_lesson": {
-        "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
-        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "take_row"
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "nlj"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "4",
-        "4": "3"
+        "7": "6",
+        "6": "5"
        }
       }
      ],
@@ -2372,58 +2402,15 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-addition-and-subtraction-within-10/essential-post.pdf",
      "key": "k-addition-and-subtraction-within-10/essential-post-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
        "id": "K_OA_1-essential-post-1",
        "n": 1,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "The parts are 2 and 3. Write the number sentence.",
-       "form_prompt": "The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 3; 5",
-       "accept": [
-        "2; 3; 5",
-        "2, 3, 5"
-       ],
-       "paper_answer": "2 + 3 = 5",
-       "answer_full": "2 + 3 = 5 (or 3 + 2 = 5)",
-       "points": 1,
-       "help": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-1.png",
-       "source_lesson": {
-        "id": "K_Write_number_sentences",
-        "title": "Write number sentences",
-        "url": "/lessons/k-write-number-sentences/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "pw"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "3",
-        "7": "5"
-       }
-      },
-      {
-       "id": "K_OA_1-essential-post-2",
-       "n": 2,
        "ccss": [
         "K.OA.A.1",
         "K.OA.A.3"
@@ -2462,49 +2449,51 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_OA_1-essential-post-3",
-       "n": 3,
+       "id": "K_OA_1-essential-post-2",
+       "n": 2,
        "ccss": [
         "K.OA.A.3"
        ],
        "review": false,
        "ccss_label": "K.OA.A.3",
-       "prompt": "Write the bond. All are yellow.",
-       "form_prompt": "Write the bond. All are yellow. (a) ___ + (b) ___ = 6 Type the answers in order, with a ; between them.",
+       "prompt": "The whole is 7. One part is 4. Find the other part.",
+       "form_prompt": "The whole is 7. One part is 4. Find the other part. 4 + ___ = 7 Type the 2 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 6",
+       "answer": "3; 7",
        "accept": [
-        "0; 6",
-        "0, 6"
+        "3; 7",
+        "3, 7"
        ],
-       "paper_answer": "0 + 6 = 6",
-       "answer_full": "0 + 6 = 6",
+       "paper_answer": "3",
+       "answer_full": "3. 4 + 3 = 7",
        "points": 1,
-       "help": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 6\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 6\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 7. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 7\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 7. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 7\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = 6",
+       "answer_line": "4 + ___ = 7",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-2.png",
        "source_lesson": {
-        "id": "K_Systematic_number_bonds_within_10",
-        "title": "Systematic number bonds within 10",
-        "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "crow"
+        "id": "K_Number_bonds_within_10",
+        "title": "Number bonds within 10",
+        "url": "/lessons/k-number-bonds-within-10/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "pw"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "6"
+        "6": "4",
+        "8": "7",
+        "2": "3"
        }
       },
       {
-       "id": "K_OA_1-essential-post-4",
-       "n": 4,
+       "id": "K_OA_1-essential-post-3",
+       "n": 3,
        "ccss": [
         "K.OA.A.4"
        ],
@@ -2529,7 +2518,7 @@
        "answer_line": "4 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -2542,6 +2531,48 @@
        "numbers_changed": {
         "3": "4",
         "7": "6"
+       }
+      },
+      {
+       "id": "K_OA_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "3 red. 2 yellow. Find the whole.",
+       "form_prompt": "3 red. 2 yellow. Find the whole. 3 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 2 = 5",
+       "points": 1,
+       "help": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "3 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "K_Addition_add_together",
+        "title": "Addition - add together",
+        "url": "/lessons/k-addition-add-together/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "tfs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3",
+        "8": "5"
        }
       },
       {
@@ -2590,43 +2621,41 @@
        "id": "K_OA_1-essential-post-6",
        "n": 6,
        "ccss": [
-        "K.OA.A.2"
+        "K.OA.A.3"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.2",
-       "prompt": "Dan has 3 stickers. Fay has 2 stickers. How many in total?",
-       "form_prompt": "Dan has 3 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "K.OA.A.3",
+       "prompt": "7 crayons. 5 are red. Find the blue crayons.",
+       "form_prompt": "7 crayons. 5 are red. Find the blue crayons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 2; 5. 5",
+       "answer": "1",
        "accept": [
-        "3; 2; 5. 5",
-        "3, 2, 5. 5"
+        "1"
        ],
-       "paper_answer": "5 stickers",
-       "answer_full": "3 + 2 = 5. 5 stickers",
+       "paper_answer": "2 blue crayons",
+       "answer_full": "2 blue crayons. 2 + 5 = 7",
        "points": 1,
-       "help": "Say: \"Dan has 3 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Dan has 3 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"7 crayons. 5 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 5 = 7\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 crayons. 5 are red. Find the blue crayons.\" Point to the picture. Read the answer line: \"blank + 5 = 7\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ + ___ = ___ stickers",
+       "answer_line": "___ + 5 = 7",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-6.png",
        "source_lesson": {
-        "id": "K_Addition_problems",
-        "title": "Addition problems",
-        "url": "/lessons/k-addition-problems/",
+        "id": "K_Find_a_part",
+        "title": "Find a part",
+        "url": "/lessons/k-find-a-part/",
         "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "story"
+        "problem": "You Do 2",
+        "helper": "pw_side"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "2",
-        "5": "3",
-        "8": "5"
+        "6": "5",
+        "8": "7"
        }
       },
       {
@@ -2637,78 +2666,79 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1",
-       "prompt": "Finish the subtract facts.",
-       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 6 − 5 = ___ Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1; 1",
        "accept": [
-        "1"
+        "1; 1",
+        "1, 1"
        ],
-       "paper_answer": "8 − 5 = 3, 8 − 3 = 5",
-       "answer_full": "8 − 5 = 3, 8 − 3 = 5",
+       "paper_answer": "1",
+       "answer_full": "1. 6 − 5 = 1",
        "points": 1,
-       "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "8 − 5 = ___ 8 − 3 = ___",
+       "answer_line": "6 − 5 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-7.png",
        "source_lesson": {
-        "id": "K_Fact_families_the_eight_facts",
-        "title": "Fact families - the eight facts",
-        "url": "/lessons/k-fact-families-the-eight-facts/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "labels_only"
+        "id": "K_Subtraction_find_a_part",
+        "title": "Subtraction - find a part",
+        "url": "/lessons/k-subtraction-find-a-part/",
+        "week": "W26",
+        "problem": "You Do 4",
+        "helper": "pw_small"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2": "3",
-        "6": "5"
+        "7": "5",
+        "8": "6"
        }
       },
       {
        "id": "K_OA_1-essential-post-8",
        "n": 8,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "3 frogs. 1 jumps away. Complete the sentence.",
-       "form_prompt": "3 frogs. 1 jumps away. Complete the sentence. Now there are ___ .",
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 5 − 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "Now there are 2",
-       "answer_full": "Now there are 2. (First there were 3. Then 1 was taken away.)",
+       "paper_answer": "5 − 1 = 4",
+       "answer_full": "5 − 1 = 4",
        "points": 1,
-       "help": "Say: \"3 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"3 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Now there are ___ .",
+       "answer_line": "5 − 1 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-8.png",
        "source_lesson": {
-        "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
-        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "take_row"
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "nlj"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "4": "2"
+        "7": "5",
+        "6": "4"
        }
       }
      ]

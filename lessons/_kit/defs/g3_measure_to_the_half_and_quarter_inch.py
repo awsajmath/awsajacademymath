@@ -56,9 +56,9 @@ L = dict(
              notes="Partners: A checks the start is at 0, B finds the last inch mark (1). The end is halfway to 2: 1 1/2 inches."),
         dict(prompt="Measure the pencil to the nearest quarter inch.", svg=R(3.25), work=IN, a="3 1/4 inches",
              notes="ASK: 'Last inch mark?' (3.) 'How many quarters after it?' (1.) 3 1/4 inches."),
-        dict(wide=True, prompt="Tiny says, “The pencil is 4 inches long.” Circle Yes or No.", svg=ruler_in(5, obj=3, start=1), work=choices(["Yes", "No"]) + IN,
+        dict(wide=True, prompt="Dalal says, “The pencil is 4 inches long.” Circle Yes or No.", svg=ruler_in(5, obj=3, start=1), work=choices(["Yes", "No"]) + IN,
              a="No. The pencil starts at 1, not 0. It ends at 4, so it is 3 inches long.",
-             notes="ASK: 'Where does the pencil start?' (1.) 'Tiny read the end only.' Count the inches from 1 to 4: 3. SAY: 'Line up the end with 0, or count the spaces.'"),
+             notes="ASK: 'Where does the pencil start?' (1.) 'Dalal read the end only.' Count the inches from 1 to 4: 3. SAY: 'Line up the end with 0, or count the spaces.'"),
         dict(prompt="Write the mark the arrow points to.", svg=ruler_in(4, arrow=2.75, u=110), work=IN, a="2 3/4 inches",
              notes="The last inch mark before the arrow is 2. Count quarters: 3. 2 3/4. ASK: 'Is it closer to 2 or 3?' (3.)"),
     ],
@@ -98,12 +98,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>To the half inch: 3 1/2.</li><li>To the quarter inch: 2 1/4.</li><li>Three quarters: 4 3/4.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counting the lines, not the spaces:</b> “Count the jumps between lines.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A checks the start is at 0, partner B reads the end; both say the length.</p>
-<h4>Watch for</h4><ul><li><b>Tiny reading the end when the start is not 0:</b> “Count the inches from the start.”</li><li><b>2 3/4 read as 3 1/4:</b> “Which inch mark comes BEFORE the end?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Dalal reading the end when the start is not 0:</b> “Count the inches from the start.”</li><li><b>2 3/4 read as 3 1/4:</b> “Which inch mark comes BEFORE the end?”</li></ul>
 <h4>If stuck</h4><p>Half inches only. Fold a 1 inch paper strip into halves, then quarters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real inch rulers and pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: half inches, then quarter inches from 0. Leave the ★★★ problems (not starting at 0, compare) until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 1/2 inches. Shows: reads a half inch.</li><li>1 3/4 inches. Shows: reads quarters.</li></ul>
-<h4>Show call</h4><p>“Tiny says the crayon is 2 3/4 inches. Amal says 2 1/2.” Put a real ruler under it: who is right?</p>""",
+<h4>Show call</h4><p>“Dalal says the crayon is 2 3/4 inches. Amal says 2 1/2.” Put a real ruler under it: who is right?</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ is ___ inches long.” “It is between ___ and ___ inches.”</p><h4>Support</h4><p>Inch rulers, a 1 inch paper strip to fold, pencils and crayons to measure.</p>""",
 }
@@ -142,9 +142,9 @@ for p, g in zip(L["wedo"], [
         student="“1 1/2 inches.”", ell="Partners say the stem.", tier2="Real ruler.", watch="Writing 2. Response: “Halfway, not all the way.”"),
     _gd(intro="We measure to the quarter inch.", steps=["Last inch mark: 3.", "1 quarter after it.", "3 1/4."], tools=[RU(3.25)], point="It ends 1 quarter past 3: count the quarter marks after 3.",
         student="“3 1/4 inches.”", ell="Frame: “It is ___ inches long.”", tier2="Count the small spaces.", watch="Writing 3 1/2. Response: “1 small space is 1 quarter.”"),
-    _gd(intro="Tiny says 4 inches. Is Tiny right?", steps=["The pencil starts at 1.", "It ends at 4.", "Count the inches from 1 to 4: 3.", "Circle No."], tools=[RU(3, start=1)],
+    _gd(intro="Dalal says 4 inches. Is Dalal right?", steps=["The pencil starts at 1.", "It ends at 4.", "Count the inches from 1 to 4: 3.", "Circle No."], tools=[RU(3, start=1)],
         point="Length counts the inches from start to end; this pencil starts at 1, so 4 is not its length.", student="“No. It is 3 inches long.”", ell="Thumbs up or down, then the frame.", tier2="Slide the pencil to 0 and measure again.",
-        watch="Agreeing with Tiny. Response: “Where does it start?”"),
+        watch="Agreeing with Dalal. Response: “Where does it start?”"),
     _gd(intro="Where is the arrow?", steps=["Last inch mark: 2.", "Count quarters: 3.", "2 3/4."], tools=[NLQ(0, 4, 2.75)], point="The arrow is 3 quarter marks past 2.",
         student="“The arrow is at 2 3/4 inches.”", ell="Frame: “It is between ___ and ___.”", tier2="Count spaces with a pencil tip.", watch="Writing 3 1/4. Response: “Which inch mark comes before?”"),
 ]): p["guide"] = g

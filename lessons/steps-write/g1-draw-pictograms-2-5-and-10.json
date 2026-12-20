@@ -1,0 +1,173 @@
+{
+ "pre-0": {
+  "goal": "We find: the next number in 10s: 20, 30, ?",
+  "steps": [
+   "Read 20, 30.",
+   "Each jump is +10.",
+   "Jump +10 from 30: 40.",
+   "So 20, 30, 40."
+  ],
+  "why": "30 and 10 more is 40.",
+  "say": [
+   "Each step adds 1 ten.",
+   "20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "pre-1": {
+  "goal": "We find: the next number in 5s: 15, 20, ?",
+  "steps": [
+   "Read 15, 20.",
+   "Each jump is +5.",
+   "Jump +5 from 20: 25.",
+   "So 15, 20, 25."
+  ],
+  "why": "20 and 5 more is 25.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "15, 20, 25."
+  ],
+  "answer": "The next number is 25."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "pre-2": {
+  "goal": "We find: half of 4.",
+  "steps": [
+   "Draw a bar for 4 in 2 equal parts.",
+   "Share 4 into 2 equal parts. 2 in each part.",
+   "So half of 4 = 2."
+  ],
+  "why": "2 equal parts of 2 make 4.",
+  "say": [
+   "Share 4 into 2 parts.",
+   "2 in each part.",
+   "Half of 4 is 2."
+  ],
+  "answer": "Half of 4 = 2."
+ },
+ "warm-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The cup side is up.",
+   "So circle the cup. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The cup is lighter."
+  ],
+  "answer": "The cup is lighter."
+ },
+ "warm-3": {
+  "goal": "We find: 4 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 3 ones from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43."
+ },
+ "exit-1": {
+  "goal": "We find: how many circles show 12.",
+  "steps": [
+   "The key says 1 circle = 2.",
+   "Count in 2s up to 12.",
+   "Draw 1 circle for each 2 you say.",
+   "So 2, 4, 6, 8, 10, 12. That is 6 counts. 6 circles show 12."
+  ],
+  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 2.",
+   "Count in 2s to 12.",
+   "6 circles show 12."
+  ],
+  "answer": "6 circles.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "wedo-0": {
+  "goal": "We find: how many circles show 10 votes.",
+  "steps": [
+   "The key says 1 circle = 2 votes.",
+   "Count in 2s up to 10.",
+   "Draw 1 circle for each 2 you say.",
+   "So 2, 4, 6, 8, 10. That is 5 counts. 5 circles show 10 votes."
+  ],
+  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 2.",
+   "Count in 2s to 10.",
+   "5 circles show 10 votes."
+  ],
+  "answer": "5 circles."
+ },
+ "wedo-1": {
+  "goal": "We find: how many circles show 30 children.",
+  "steps": [
+   "The key says 1 circle = 10 children.",
+   "Count in 10s up to 30.",
+   "Draw 1 circle for each 10 you say.",
+   "So 10, 20, 30. That is 3 counts. 3 circles show 30 children."
+  ],
+  "why": "Each circle shows 10, so we count in 10s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 10.",
+   "Count in 10s to 30.",
+   "3 circles show 30 children."
+  ],
+  "answer": "3 circles."
+ },
+ "youdo-0": {
+  "goal": "We find: how many circles show 15.",
+  "steps": [
+   "The key says 1 circle = 5.",
+   "Count in 5s up to 15.",
+   "Draw 1 circle for each 5 you say.",
+   "So 5, 10, 15. That is 3 counts. 3 circles show 15."
+  ],
+  "why": "Each circle shows 5, so we count in 5s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 5.",
+   "Count in 5s to 15.",
+   "3 circles show 15."
+  ],
+  "answer": "3 circles."
+ },
+ "youdo-1": {
+  "goal": "We find: how many circles show 8.",
+  "steps": [
+   "The key says 1 circle = 2.",
+   "Count in 2s up to 8.",
+   "Draw 1 circle for each 2 you say.",
+   "So 2, 4, 6, 8. That is 4 counts. 4 circles show 8."
+  ],
+  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
+  "say": [
+   "1 circle is 2.",
+   "Count in 2s to 8.",
+   "4 circles show 8."
+  ],
+  "answer": "4 circles."
+ }
+}

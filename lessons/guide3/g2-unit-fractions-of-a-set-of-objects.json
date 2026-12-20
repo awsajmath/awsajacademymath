@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Dexter says to divide by 2 to find 1 half.",
-   "ask": "Do you agree with Dexter?",
+   "say": "Dhiyab says to divide by 2 to find 1 half.",
+   "ask": "Do you agree with Dhiyab?",
    "look_for": {
     "right": "Yes. Half means 2 equal parts, so divide by 2.",
     "mistake": "Circles No: thinks half means take away 2."

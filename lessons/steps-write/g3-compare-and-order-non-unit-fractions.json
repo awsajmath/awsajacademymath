@@ -1,0 +1,380 @@
+{
+ "exit-0": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "5/6 and 2/6: both sixths, same size parts.",
+   "5 parts is more than 2 parts, so 5/6 > 2/6.",
+   "3/7 and 3/7: the same fraction, so they are equal.",
+   "So 5/6 > 2/6, and 3/7 = 3/7."
+  ],
+  "why": "Both pairs have the same denominator: 5 sixths is more than 2 sixths, and 3/7 is exactly the same as 3/7.",
+  "say": [
+   "Same denominator:",
+   "compare the numerators.",
+   "The same fraction is equal."
+  ],
+  "answer": "5/6 > 2/6, and 3/7 = 3/7."
+ },
+ "exit-1": {
+  "goal": "We find: which is greater, 4/5 or 4/7, and why.",
+  "steps": [
+   "Both have numerator 4: 4 parts each.",
+   "Fifths: 5 parts in the whole. Sevenths: 7 parts.",
+   "Fewer equal parts means bigger parts: fifths are bigger.",
+   "4 bigger parts is more than 4 smaller parts.",
+   "So circle 4/5: 4/5 is greater, because fifths are bigger parts than sevenths."
+  ],
+  "why": "Both fractions have 4 parts, and fifths are bigger parts than sevenths, so 4/5 is greater.",
+  "say": [
+   "Same numerator: 4 parts.",
+   "Fifths are bigger parts",
+   "than sevenths.",
+   "4 fifths is greater."
+  ],
+  "answer": "4/5 is greater, because fifths are bigger parts than sevenths."
+ },
+ "ido-0": {
+  "goal": "We decide: < or > for 5/7 and 2/7.",
+  "steps": [
+   "Check: the bars are the same length.",
+   "Both are sevenths: same size parts.",
+   "Compare the numerators: 5 is more than 2.",
+   "So 5/7 > 2/7: 5/7 is greater than 2/7."
+  ],
+  "why": "The parts are the same size, and 5 sevenths is more parts than 2 sevenths.",
+  "say": [
+   "Both are sevenths:",
+   "same size parts.",
+   "5 sevenths is greater",
+   "than 2 sevenths."
+  ],
+  "answer": "5/7 > 2/7."
+ },
+ "ido-1": {
+  "goal": "We decide: < or > for 5/8 and 5/7.",
+  "steps": [
+   "Both have numerator 5: 5 parts each.",
+   "Eighths: 8 parts in the whole. Sevenths: 7 parts.",
+   "More equal parts means smaller parts: eighths are smaller.",
+   "The 5/7 bar is longer.",
+   "So 5/8 < 5/7: 5/8 is less than 5/7."
+  ],
+  "why": "Both have 5 parts, but eighths are smaller parts than sevenths, so 5/8 is less.",
+  "say": [
+   "Same number of parts.",
+   "More equal parts means",
+   "smaller parts.",
+   "5 eighths is less."
+  ],
+  "answer": "5/8 < 5/7."
+ },
+ "ido-2": {
+  "goal": "We find: the order of the ninths from smallest to greatest.",
+  "steps": [
+   "All the fractions are ninths: same size parts.",
+   "Order the numerators, smallest first: 1, 3, 5, 8.",
+   "Write each numerator over 9 in that order.",
+   "So the order is 1/9, 3/9, 5/9, 8/9."
+  ],
+  "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 3, 5 and 8 ninths.",
+  "say": [
+   "All are ninths:",
+   "same size parts.",
+   "I order the numerators."
+  ],
+  "answer": "From smallest to greatest: 1/9, 3/9, 5/9, 8/9."
+ },
+ "pre-0": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 7. That is the denominator.",
+   "Count the shaded parts: 2. That is the numerator.",
+   "So 2/7 is shaded."
+  ],
+  "why": "2 of the 7 equal parts are shaded, so it is 2/7.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 2 sevenths."
+  ],
+  "answer": "2/7 is shaded."
+ },
+ "pre-1": {
+  "goal": "We find: what fraction is not shaded.",
+  "steps": [
+   "Count all the equal parts: 7. That is the denominator.",
+   "Count the parts not shaded: 5. That is the numerator.",
+   "So 5/7 is not shaded."
+  ],
+  "why": "5 of the 7 equal parts are white, so 5/7 is not shaded.",
+  "say": [
+   "The white parts are",
+   "part of the same whole.",
+   "5 parts are not shaded.",
+   "It is 5 sevenths."
+  ],
+  "answer": "5/7 is not shaded."
+ },
+ "wedo-0": {
+  "goal": "We decide: < or > for 3/10 and 7/10.",
+  "steps": [
+   "Both are tenths: same size parts.",
+   "Compare the numerators: 3 is less than 7.",
+   "So 3/10 < 7/10: 3/10 is less than 7/10."
+  ],
+  "why": "The parts are the same size, and 3 tenths is fewer parts than 7 tenths.",
+  "say": [
+   "Both are tenths:",
+   "same size parts.",
+   "3 tenths is less",
+   "than 7 tenths."
+  ],
+  "answer": "3/10 < 7/10."
+ },
+ "wedo-1": {
+  "goal": "We decide: < or > for 4/5 and 4/6.",
+  "steps": [
+   "Shade 4 parts of the fifths bar.",
+   "Shade 4 parts of the sixths bar.",
+   "Compare: the 4/5 shading is longer.",
+   "Fifths are bigger parts than sixths.",
+   "So 4/5 > 4/6: 4/5 is greater than 4/6."
+  ],
+  "why": "Both have 4 parts, and fifths are bigger parts than sixths, so 4/5 is greater.",
+  "say": [
+   "Same number of parts.",
+   "Fifths are bigger parts",
+   "than sixths.",
+   "4 fifths is greater."
+  ],
+  "answer": "4/5 > 4/6."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Dhiyab right that 5/8 is greater than 5/6?",
+  "steps": [
+   "Both have numerator 5: 5 parts each.",
+   "Compare the bars: the 5/6 shading is longer.",
+   "More equal parts means smaller parts: eighths are smaller than sixths.",
+   "So circle False: 5/8 is less than 5/6."
+  ],
+  "why": "Eighths are smaller parts than sixths, so 5/8 is less than 5/6, not greater.",
+  "say": [
+   "The denominator names",
+   "the size of the parts.",
+   "5 eighths is less than 5 sixths.",
+   "It is False."
+  ],
+  "answer": "False: eighths are smaller parts, so 5/8 < 5/6."
+ },
+ "wedo-3": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "All have numerator 2: 2 parts each.",
+   "More equal parts means smaller parts.",
+   "Order the denominators, greatest first: 9, 7, 5, 3.",
+   "So the order is 2/9, 2/7, 2/5, 2/3."
+  ],
+  "why": "Ninths are the smallest parts and thirds are the biggest, so 2/9 is the smallest and 2/3 the greatest.",
+  "say": [
+   "All have 2 parts.",
+   "More equal parts means",
+   "smaller parts."
+  ],
+  "answer": "From smallest to greatest: 2/9, 2/7, 2/5, 2/3."
+ },
+ "youdo-0": {
+  "goal": "We decide: < or > for 5/8 and 3/8.",
+  "steps": [
+   "Both are eighths: same size parts.",
+   "Compare the numerators: 5 is more than 3.",
+   "So 5/8 > 3/8: 5/8 is greater than 3/8."
+  ],
+  "why": "The parts are the same size, and 5 eighths is more parts than 3 eighths.",
+  "say": [
+   "Both are eighths:",
+   "same size parts.",
+   "5 eighths is greater",
+   "than 3 eighths."
+  ],
+  "answer": "5/8 > 3/8."
+ },
+ "youdo-1": {
+  "goal": "We decide: < or > for 2/6 and 5/6.",
+  "steps": [
+   "Both are sixths: same size parts.",
+   "Compare the numerators: 2 is less than 5.",
+   "So 2/6 < 5/6: 2/6 is less than 5/6."
+  ],
+  "why": "The parts are the same size, and 2 sixths is fewer parts than 5 sixths.",
+  "say": [
+   "Both are sixths:",
+   "same size parts.",
+   "2 sixths is less",
+   "than 5 sixths."
+  ],
+  "answer": "2/6 < 5/6."
+ },
+ "youdo-2": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "3/6 and 4/6: both sixths, same size parts.",
+   "3 parts is less than 4 parts, so 3/6 < 4/6.",
+   "5/8 and 5/8: the same fraction, so they are equal.",
+   "So 3/6 < 4/6, and 5/8 = 5/8."
+  ],
+  "why": "3 sixths is fewer parts than 4 sixths, and 5/8 is exactly the same as 5/8.",
+  "say": [
+   "Same denominator:",
+   "compare the numerators.",
+   "The same fraction is equal."
+  ],
+  "answer": "3/6 < 4/6, and 5/8 = 5/8."
+ },
+ "youdo-3": {
+  "goal": "We decide: < or > for 3/4 and 3/5.",
+  "steps": [
+   "Shade 3 parts of the fourths bar.",
+   "Shade 3 parts of the fifths bar.",
+   "Compare: the 3/4 shading is longer.",
+   "Fourths are bigger parts than fifths.",
+   "So 3/4 > 3/5: 3/4 is greater than 3/5."
+  ],
+  "why": "Both have 3 parts, and fourths are bigger parts than fifths, so 3/4 is greater.",
+  "say": [
+   "Same number of parts.",
+   "Fourths are bigger parts",
+   "than fifths.",
+   "3 fourths is greater."
+  ],
+  "answer": "3/4 > 3/5."
+ },
+ "youdo-4": {
+  "goal": "We decide: < or > for each pair with the same numerator.",
+  "steps": [
+   "4/6 and 4/10: same numerator, 4 parts each.",
+   "Sixths are bigger parts than tenths, so 4/6 > 4/10.",
+   "4/12 and 4/9: same numerator, 4 parts each.",
+   "Twelfths are smaller parts than ninths, so 4/12 < 4/9.",
+   "So 4/6 > 4/10, and 4/12 < 4/9."
+  ],
+  "why": "With the same numerator, more equal parts means smaller parts: tenths are smaller than sixths, and twelfths are smaller than ninths.",
+  "say": [
+   "Same numerator.",
+   "More equal parts means",
+   "smaller parts."
+  ],
+  "answer": "4/6 > 4/10, and 4/12 < 4/9."
+ },
+ "youdo-5": {
+  "goal": "We find: the order of the ninths from smallest to greatest.",
+  "steps": [
+   "All the fractions are ninths: same size parts.",
+   "Order the numerators, smallest first: 1, 2, 4, 7.",
+   "Write each numerator over 9 in that order.",
+   "So the order is 1/9, 2/9, 4/9, 7/9."
+  ],
+  "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 2, 4 and 7 ninths.",
+  "say": [
+   "All are ninths:",
+   "I order the numerators."
+  ],
+  "answer": "From smallest to greatest: 1/9, 2/9, 4/9, 7/9."
+ },
+ "youdo-6": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "All have numerator 3: 3 parts each.",
+   "More equal parts means smaller parts.",
+   "Order the denominators, greatest first: 10, 8, 5, 4.",
+   "So the order is 3/10, 3/8, 3/5, 3/4."
+  ],
+  "why": "Tenths are the smallest parts and fourths are the biggest, so 3/10 is the smallest and 3/4 the greatest.",
+  "say": [
+   "All have 3 parts.",
+   "More equal parts means",
+   "smaller parts."
+  ],
+  "answer": "From smallest to greatest: 3/10, 3/8, 3/5, 3/4."
+ },
+ "youdo-7": {
+  "goal": "We find: a digit card that could be the missing numerator.",
+  "steps": [
+   "All are ninths, so compare the numerators.",
+   "The missing numerator is more than 2 and less than 6.",
+   "Card 1: not more than 2. No.",
+   "Cards 4 and 5: between 2 and 6. Yes.",
+   "Cards 8 and 9: not less than 6. No.",
+   "So circle 4 or 5. Cards 1, 8 and 9 do not fit."
+  ],
+  "why": "4/9 and 5/9 are both more than 2/9 and less than 6/9, so 4 or 5 fits.",
+  "say": [
+   "All are ninths,",
+   "so I compare the numerators.",
+   "More than 2, less than 6.",
+   "The card is 4 or 5."
+  ],
+  "answer": "The missing numerator can be 4 or 5."
+ },
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65 dh.",
+   "So the total is 65 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 5 = 65 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65.",
+   "It is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
+ },
+ "warm-2": {
+  "goal": "We find: the value of the 4 in 247.",
+  "steps": [
+   "Find the 4 in 247.",
+   "The 4 is in the tens column.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens column: 4 tens is 40.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
+  ],
+  "answer": "The 4 is worth 40."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 9 = ?",
+  "steps": [
+   "Count in 9s, 2 times: 9, 18.",
+   "That is 2 jumps.",
+   "So 2 × 9 = 18."
+  ],
+  "why": "2 jumps of 9 land on 18.",
+  "say": [
+   "Count in 9s, 2 times.",
+   "9, 18.",
+   "2 × 9 = 18."
+  ],
+  "answer": "2 × 9 = 18."
+ },
+ "warm-1": {
+  "goal": "We find: 83 − 47.",
+  "steps": [
+   "Write 83 over 47, ones under ones. Ones: 3 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 13 − 7 = 6.",
+   "Tens: 8 is now 7. 7 − 4 = 3.",
+   "So 83 − 47 = 36."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 13 − 7 = 6.",
+   "Tens: 7 − 4 = 3.",
+   "83 − 47 = 36."
+  ],
+  "answer": "83 − 47 = 36."
+ }
+}

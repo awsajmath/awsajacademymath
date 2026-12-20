@@ -19,7 +19,7 @@
   "1b7659a993": "For 5, the *ones digit* / is 0 or 5. | I circle [35], / [70] and [125].",
   "68d3a04b82": "*Even* ones digit / means divisible by 2. | I circle [46], / [108] and [990].",
   "c3429e9f40": "For 3 and 9, / the *digit sum*. / For 5, the *ones digit*. | The digit sum is [18]. / Divisible by 3 and 9: [yes]. / Ends in 5: [yes].",
-  "38fec649a0": "*1 example* breaks it. | 15 ends in 5. / 15 is not divisible by 10. / Dora is [not right].",
+  "681e64df23": "*1 example* breaks it. | 15 ends in 5. / 15 is not divisible by 10. / Dana is [not right].",
   "ea5aee16c8": "For 6, it must pass / *both* 2 and 3. | 7 + 0 + 2 = [9]: / 3 [yes], 9 [yes]. / Even and 3, so 6 [yes].",
   "eea70ffedc": "*1 example* that breaks it / shows not always. | 14 ends in 4. / 14 ÷ 4 = 3 r 2. / It is [false].",
   "a22b29816b": "For 9, / I use the *digit sum*. | 2 + 6 + 1 = [9]. / I circle [a) yes].",

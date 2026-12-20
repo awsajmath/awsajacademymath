@@ -22,7 +22,7 @@
   {"n": 20, "say": "Show me what you learned today.", "ask": "What is 6 − 2?", "look_for": {"right": "4. 6 − 2 = 4", "mistake": "Writes 8: adds 6 and 2."}},
   {"n": 21, "say": "Let's write a subtraction for the shapes.", "ask": "What is the subtraction?", "look_for": {"right": "8 − 5 = 3 (or 8 − 3 = 5)", "mistake": "Counts all 8 shapes again and writes 8 − 8."}},
   {"n": 22, "say": "Let's write 2 subtractions from one model.", "ask": "What 2 subtractions can we write?", "look_for": {"right": "9 − 6 = 3 and 9 − 3 = 6", "mistake": "Writes 6 − 9: starts with a part."}},
-  {"n": 23, "say": "Let's check Tiny's subtraction.", "ask": "Is Tiny right?", "look_for": {"right": "False. The whole comes first: 5 − 2 = 3", "mistake": "Circles True: sees the right numbers in the wrong order."}},
+  {"n": 23, "say": "Let's check Wafa's subtraction.", "ask": "Is Wafa right?", "look_for": {"right": "False. The whole comes first: 5 − 2 = 3", "mistake": "Circles True: sees the right numbers in the wrong order."}},
   {"n": 24, "say": "Let's write the subtraction for this model.", "ask": "What is the subtraction?", "look_for": {"right": "5 − 3 = 2", "mistake": "Writes 3 − 5: starts with the part."}},
   {"n": 25, "say": "Let's find the shirts that are not blue.", "ask": "How many are not blue?", "look_for": {"right": "2. 6 − 4 = 2", "mistake": "Writes 4: copies the blue part."}}
  ]}

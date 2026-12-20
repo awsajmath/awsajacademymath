@@ -257,8 +257,10 @@
   function frame() {
     if (!AP || !origFrame) return;
     const on = isOn() && !!SEQ;
-    root.classList.toggle('sq-on', on);
-    origFrame(base.h, base.b + (on ? ROW : 0));
+    // the one-top-bar layout (coach.js, 44a): the row lives in the bottom bar's Unit pop-up, so it takes no room
+    const pop = root.classList.contains('ly44');
+    root.classList.toggle('sq-on', on && !pop);
+    origFrame(base.h, base.b + (on && !pop ? ROW : 0));
     if (on) requestAnimationFrame(() => layout(false));
     try { window.AwsajBar && window.AwsajBar.sync(); } catch (e) { }
   }
@@ -299,8 +301,15 @@
     build(); frame();
     S.ready = true;
   })();
+  // where this lesson is, in words (the one-top-bar layout: "Back to Grade 3 · Week 5", the kicker, the Unit button)
+  function where() {
+    if (!SEQ) return null;
+    const x = SEQ.items[SEQ.cur].it, nn = x.k === 'l' ? nOfN(SEQ.cur) : null;
+    return { kind: SEQ.kind, grade: x.g ? gname(x.g) : '', week: SEQ.kind === 'grade' ? wkName(x.w) : '', unit: unitName(x),
+      strand: SEQ.kind === 'intervention' ? SEQ.name : '', rung: SEQ.kind === 'intervention' ? rungName(x.p) : '', n: nn ? nn.n : null, N: nn ? nn.N : null };
+  }
   Object.assign(S, {
-    seq: () => SEQ, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
+    seq: () => SEQ, where, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
     prev: () => (SEQ ? step(-1) : -1), next: () => (SEQ ? step(1) : -1), relayout: () => layout(false)
   });
 })();

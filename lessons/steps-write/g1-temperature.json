@@ -1,0 +1,162 @@
+{
+ "warm-3": {
+  "goal": "We find: the next number in 2s: 2, 4, 6, ?",
+  "steps": [
+   "Read 2, 4, 6.",
+   "Each jump is +2.",
+   "Jump +2 from 6: 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "6 and 2 more is 8.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 6 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 6 is 2 and 4.",
+   "10 and 4 more is 14.",
+   "So 8 + 6 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "8 and 2 make 10.",
+   "6 is 2 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "8 + 6 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Draw a bar for 14 in 2 equal parts.",
+   "Share 14 into 2 equal parts. 7 in each part.",
+   "So half of 14 = 7."
+  ],
+  "why": "2 equal parts of 7 make 14.",
+  "say": [
+   "Share 14 into 2 parts.",
+   "7 in each part.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 = 7."
+ },
+ "warm-2": {
+  "goal": "We find: 2 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 2 tens in 10s. Touch each one.",
+   "So 2 tens is 20."
+  ],
+  "why": "Each ten is 10. 10, 20: 2 tens is 20.",
+  "say": [
+   "Count in 10s.",
+   "10, 20.",
+   "2 tens is 20."
+  ],
+  "answer": "2 tens is 20."
+ },
+ "pre-2": {
+  "goal": "We find: the greater number, 25 or 18.",
+  "steps": [
+   "Compare the tens: 2 and 1.",
+   "2 is greater than 1.",
+   "So 25 is greater. The tens tell us."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "25 is greater."
+  ],
+  "answer": "25 is the greater number."
+ },
+ "exit-0": {
+  "goal": "We find: what 1 mark is worth, then the temperature.",
+  "steps": [
+   "Find 2 labeled marks: 10 °C and 20 °C. There are 5 small steps between them.",
+   "5 steps make 10 °C. Count in equal jumps until you land on 10.",
+   "Start at 10 °C. Count on 1 step.",
+   "So 1 mark is 2 °C. 10 + 2 = 12. The temperature is 12 °C."
+  ],
+  "why": "The 5 equal steps share 10 °C. We count on from the last label.",
+  "say": [
+   "1 mark is 2 °C.",
+   "I start at 10.",
+   "I count on 1 step.",
+   "The temperature is 12 °C."
+  ],
+  "answer": "1 mark = 2 °C. The temperature is 12 °C.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+ },
+ "ido-0": {
+  "goal": "We find: what 1 mark is worth, then the temperature.",
+  "steps": [
+   "Find 2 labeled marks: 10 °C and 20 °C. There are 5 small steps between them.",
+   "5 steps make 10 °C. Count in equal jumps until you land on 10.",
+   "Start at 10 °C. Count on 2 steps.",
+   "So 1 mark is 2 °C. 12, 14. The temperature is 14 °C."
+  ],
+  "why": "The 5 equal steps share 10 °C. We count on from the last label.",
+  "say": [
+   "1 mark is 2 °C.",
+   "I start at 10.",
+   "I count on 2 steps.",
+   "The temperature is 14 °C."
+  ],
+  "answer": "1 mark = 2 °C. The temperature is 14 °C."
+ },
+ "ido-1": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find 2 labeled marks: 30 °C and 40 °C. There are 2 small steps between them.",
+   "2 steps make 10 °C. Count in 5s: 5, 10. Each step is 5 °C.",
+   "Start at 30 °C. Count on 1 step of 5 °C.",
+   "So 30 + 5 = 35. The temperature is 35 °C."
+  ],
+  "why": "The 2 equal steps share 10 °C. We count on from the last label.",
+  "say": [
+   "Each step is 5 °C.",
+   "I start at 30.",
+   "I count on 1 step.",
+   "The temperature is 35 °C."
+  ],
+  "answer": "35 °C"
+ },
+ "wedo-0": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find 2 labeled marks: 60 °C and 80 °C. There are 2 small steps between them.",
+   "2 steps make 20 °C. Count in 10s: 10, 20. Each step is 10 °C.",
+   "Start at 60 °C. Count on 1 step of 10 °C.",
+   "So 60 + 10 = 70. The temperature is 70 °C."
+  ],
+  "why": "The 2 equal steps share 20 °C. We count on from the last label.",
+  "say": [
+   "Each step is 10 °C.",
+   "I start at 60.",
+   "I count on 1 step.",
+   "The temperature is 70 °C."
+  ],
+  "answer": "70 °C"
+ },
+ "youdo-2": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find the end of the red bar.",
+   "The end of the red bar is right on a labeled mark.",
+   "So read the label. The temperature is 60 °C."
+  ],
+  "why": "When the end of the red bar is on a label, the label is the reading.",
+  "say": [
+   "The bar ends on a label.",
+   "I read the label.",
+   "The temperature is 60 °C."
+  ],
+  "answer": "60 °C"
+ }
+}

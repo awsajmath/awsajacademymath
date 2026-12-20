@@ -23,5 +23,5 @@
   {"n": 21, "say": "Do the exit ticket on your own.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "1: 2 cm (6 − 4) · 2: 7 cm (4 + 3)", "mistake": "Writes 10 cm for box 1: adds 6 + 4."}},
   {"n": 22, "say": "The left side, 11 cm, is the whole height.", "ask": "Is the missing side a part or the whole?", "look_for": {"right": "7 cm", "mistake": "Writes 15 cm: adds 11 + 4."}},
   {"n": 23, "say": "The bottom, 14, is the whole; the top, 6, is a part.", "ask": "Can a part be 20?", "look_for": {"right": "b) 14 − 6 = 8", "mistake": "Circles a) 14 + 6 = 20: adds when the missing side is a part of 14 cm."}},
-  {"n": 24, "say": "Tiny says the missing side is 13 + 9 = 22 cm.", "ask": "Is 22 longer than the bottom?", "look_for": {"right": "It is a part, so subtract: 4 cm.", "mistake": "Agrees with Tiny: adds to find a part."}}
+  {"n": 24, "say": "Reem says the missing side is 13 + 9 = 22 cm.", "ask": "Is 22 longer than the bottom?", "look_for": {"right": "It is a part, so subtract: 4 cm.", "mistake": "Agrees with Reem: adds to find a part."}}
  ]}

@@ -1,7 +1,7 @@
 """G5 · Compare and order (denominator). WRM Y6 Autumn Block 3 (Fractions A) Step 3.
-Sources: the step's Guide D teaching guide, teaching slides (same denominator: compare the numerators; Tiny's error
+Sources: the step's Guide D teaching guide, teaching slides (same denominator: compare the numerators; Badr's error
 11/18 > 2/3; one denominator a multiple of the other: change one; neither: find a common multiple and change both;
-Rosie and Amir's cakes 5/6 and 4/5) and worksheet (compare, order sets, explain). Pictures are our own: two bars of the
+Reem and Amir's cakes 5/6 and 4/5) and worksheet (compare, order sets, explain). Pictures are our own: two bars of the
 same length cut into the common denominator, so the parts line up; a < > = circle to write in."""
 from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
                         scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, pcmp, cmp_bars, cmp_work, order_row,
@@ -61,7 +61,7 @@ L = dict(
         pcmp((3, 5), (7, 10), 10, a="6/10 &lt; 7/10, so 3/5 &lt; 7/10"),
         pcmp((5, 6), (7, 12), 12, bars=False, a="10/12 &gt; 7/12, so 5/6 &gt; 7/12"),
         pcmp((2, 3), (4, 5), 15, bars=False, a="10/15 &lt; 12/15, so 2/3 &lt; 4/5"),
-        dict(prompt="Tiny says 7/12 &gt; 2/3 because 7 &gt; 2. Is Tiny right?", svg=cmp_bars((7, 12), (2, 3), 12), work=choices(["Yes", "No"]),
+        dict(prompt="Khawla says 7/12 &gt; 2/3 because 7 &gt; 2. Is Khawla right?", svg=cmp_bars((7, 12), (2, 3), 12), work=choices(["Yes", "No"]),
              a="No. 2/3 = 8/12 and 7/12 &lt; 8/12."),
     ],
     youdo=[
@@ -71,7 +71,7 @@ L = dict(
         pcmp((5, 6), (2, 3), 6, stars=2, bars=False, a="5/6 &gt; 4/6, so 5/6 &gt; 2/3"),
         pcmp((3, 4), (5, 6), 12, stars=2, bars=False, a="9/12 &lt; 10/12, so 3/4 &lt; 5/6"),
         dict(stars=2, prompt="Order from smallest to greatest.", svg=order3([(2, 3), (5, 9), (7, 9)], 9), a="6/9, 5/9, 7/9: 5/9, 2/3, 7/9"),
-        dict(stars=3, prompt="Amir eats 5/6 of a cake. Rosie eats 4/5 of the same size cake. Who eats more?", **WORK,
+        dict(stars=3, prompt="Amir eats 5/6 of a cake. Reem eats 4/5 of the same size cake. Who eats more?", **WORK,
              svg=cmp_work((5, 6), (4, 5), 30), a="25/30 &gt; 24/30. Amir eats more."),
         dict(stars=3, prompt="Order from smallest to greatest.", svg=order3([(3, 4), (5, 8), (7, 12)], 24), **WORK,
              a="18/24, 15/24, 14/24: 7/12, 5/8, 3/4"),
@@ -82,6 +82,15 @@ L = dict(
              a="True (for example 3/5 &gt; 2/5)"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    pcmp((1, 3), (4, 9), 9, stars=1, extra=True, a="3/9 &lt; 4/9, so 1/3 &lt; 4/9"),
+    pcmp((4, 5), (7, 10), 10, stars=1, extra=True, a="8/10 &gt; 7/10, so 4/5 &gt; 7/10"),
+    pcmp((5, 6), (7, 9), 18, stars=2, extra=True, bars=False, a="15/18 &gt; 14/18, so 5/6 &gt; 7/9"),
+    dict(stars=2, extra=True, prompt="Order from smallest to greatest.", svg=order3([(1, 2), (5, 12), (7, 12)], 12), a="6/12, 5/12, 7/12: 5/12, 1/2, 7/12"),
+    dict(stars=3, extra=True, prompt="Noor runs 3/4 of a km. Ali runs 4/5 of a km. Who runs farther?", **WORK,
+         svg=cmp_work((3, 4), (4, 5), 20), a="15/20 &lt; 16/20. Ali runs farther."),
+]
 markall(L)
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 3 · Compare and order (denominator)"
@@ -90,7 +99,7 @@ L["guide"] = guide(
     one="To compare fractions with different denominators, make the denominators the same, then compare the numerators: “I can use 12 as the denominator. 9/12 is greater than 8/12.”",
     dnm="compare the numerators only when the denominators match. Is one denominator a multiple of the other? Change one fraction. If not, find a common multiple and change both.",
     model="Two bars of the same length cut into the same number of parts, so the parts line up; then × arrows to the common denominator.",
-    avoid="Comparing numerators before the denominators match (Tiny: 7 > 2). “Bigger denominator, bigger fraction.” Cross-multiplying tricks.",
+    avoid="Comparing numerators before the denominators match (Khawla: 7 > 2). “Bigger denominator, bigger fraction.” Cross-multiplying tricks.",
     strands=["multiply facts", "order of operations", "coordinates", "round decimals"],
     checks=["Equivalent fractions: 2/5 = 8/20.", "First common multiple of 4 and 6: 12.", "Same denominator: 3/8 < 5/8."],
     gate="if students cannot make equivalent fractions, they cannot reach a common denominator: rebuild × top and bottom (Step 1) first.",
@@ -101,12 +110,12 @@ L["guide"] = guide(
     route=["2/3 and 11/18: 18 is a multiple of 3; 2/3 = 12/18 > 11/18.", "2/3 and 3/4: list multiples, 12; 8/12 < 9/12.", "Order 1/2, 3/8, 3/4: change all to eighths."],
     ido_watch=["<b>Comparing numerators first</b> (11 > 2): “Are the denominators the same?”", "<b>Using 3 × 4 = 12 every time</b>: fine, but look for a smaller one first."],
     talk="Partner A finds the common denominator, partner B changes the fractions; together write the sign. Stem: “I can use ___ as the denominator.”",
-    wedo_watch=["<b>Changing only the numerator</b>: “× the top and the bottom.”", "<b>Agreeing with Tiny</b>: line up the bars."],
+    wedo_watch=["<b>Changing only the numerator</b>: “× the top and the bottom.”", "<b>Agreeing with Khawla</b>: line up the bars."],
     stuck="Forced choice: “Is one denominator a multiple of the other, yes or no?” Then ask the next step.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and a multiplication chart on the tables.",
     skip="Protect: change one fraction, compare. Leave ordering three fractions and the cake problem for later.",
     exits=["3/5 and 2/3: 9/15 < 10/15. Shows: finds a common denominator for both.", "True. Shows: states the rule."],
-    show="Show Tiny: “11/18 > 2/3 because 11 > 2.” “Agree? Prove it.” (2/3 = 12/18 > 11/18.)",
+    show="Show Badr: “11/18 > 2/3 because 11 > 2.” “Agree? Prove it.” (2/3 = 12/18 > 11/18.)",
     stems="“I am comparing ___ and ___.” · “I can use ___ as the denominator.” · “___ is greater than ___.”",
     support="Fraction strips, the Compare fraction lines tool, multiplication chart for multiples.",
 )
@@ -178,7 +187,7 @@ finish(L, {
               "Writing &gt;. Response: “Which bar has more parts shaded?”", [FL([8], ["3/8", "5/8"])], you=False),
     ],
     "ido": [
-        nc((2, 3), (11, 18), 18, you=False, say="“Tiny says 11 > 2. Are the denominators the same? No. Change 2/3.”", student="“2/3 = 12/18. 12/18 is greater than 11/18.”"),
+        nc((2, 3), (11, 18), 18, you=False, say="“Badr says 11 > 2. Are the denominators the same? No. Change 2/3.”", student="“2/3 = 12/18. 12/18 is greater than 11/18.”"),
         nc((2, 3), (3, 4), 12, you=False, say="“Multiples of 3: 3, 6, 9, 12. Multiples of 4: 4, 8, 12.”", student="“8/12 is less than 9/12.”"),
         no([(1, 2), (3, 8), (3, 4)], 8, you=False, say="“Eighths for all: 4/8, 3/8, 6/8.”"),
     ],
@@ -186,8 +195,8 @@ finish(L, {
         nc((3, 5), (7, 10), 10, you=False),
         nc((5, 6), (7, 12), 12, you=False),
         nc((2, 3), (4, 5), 15, you=False),
-        n_gen("We check what Tiny says.", "2/3 = 8/12. 7/12 < 8/12, so Tiny is not right: compare only when the denominators match.",
-              ["Change 2/3 to 8/12.", "Compare 7 and 8.", "7/12 &lt; 2/3.", "Circle No."], "Frame: “Tiny is not right because ___.”",
+        n_gen("We check what Khawla says.", "2/3 = 8/12. 7/12 < 8/12, so Khawla is not right: compare only when the denominators match.",
+              ["Change 2/3 to 8/12.", "Compare 7 and 8.", "7/12 &lt; 2/3.", "Circle No."], "Frame: “Khawla is not right because ___.”",
               "Look at the two bars: which is longer?", "Agreeing because 7 > 2. Response: “Are the parts the same size?”", [FL([3, 12], ["7/12", "2/3"])], you=False),
     ],
     "youdo": [
@@ -200,6 +209,12 @@ finish(L, {
         nc((5, 6), (4, 5), 30, intro="We find who eats more cake.", tell="“Find a common multiple of 6 and 5.”",
            ell="Frame: “___ eats more because ___ is greater than ___.”", reveals="Compares in a context with both fractions changed."),
         no([(3, 4), (5, 8), (7, 12)], 24, tell="“Find a common multiple of 4, 8 and 12: 24.”", reveals="Orders three fractions with a common denominator."),
+        nc((1, 3), (4, 9), 9),
+        nc((4, 5), (7, 10), 10),
+        nc((5, 6), (7, 9), 18, tell="“Find a common multiple of 6 and 9.”"),
+        no([(1, 2), (5, 12), (7, 12)], 12),
+        nc((3, 4), (4, 5), 20, intro="We find who runs farther.", tell="“Find a common multiple of 4 and 5.”",
+           ell="Frame: “___ runs farther because ___ is greater than ___.”", reveals="Compares in a context with both fractions changed."),
     ],
     "exit": [
         nc((3, 5), (2, 3), 15, you=False, reveals="Finds a common denominator and compares."),
@@ -268,7 +283,8 @@ _cards("prereq", [
 _cards("ido", [SC((2, 3), (11, 18), 18), SC((2, 3), (3, 4), 12), SO([(1, 2), (3, 8), (3, 4)], 8)])
 _cards("wedo", [SC((3, 5), (7, 10), 10), SC((5, 6), (7, 12), 12), SC((2, 3), (4, 5), 15), SC((7, 12), (2, 3), 12)])
 _cards("youdo", [SC((1, 2), (3, 8), 8), SC((2, 5), (3, 10), 10), SC((3, 4), (7, 8), 8), SC((5, 6), (2, 3), 6), SC((3, 4), (5, 6), 12),
-                 SO([(2, 3), (5, 9), (7, 9)], 9), SC((5, 6), (4, 5), 30), SO([(3, 4), (5, 8), (7, 12)], 24)])
+                 SO([(2, 3), (5, 9), (7, 9)], 9), SC((5, 6), (4, 5), 30), SO([(3, 4), (5, 8), (7, 12)], 24),
+                 SC((1, 3), (4, 9), 9), SC((4, 5), (7, 10), 10), SC((5, 6), (7, 9), 18), SO([(1, 2), (5, 12), (7, 12)], 12), SC((3, 4), (4, 5), 20)])
 _cards("exit", [SC((3, 5), (2, 3), 15),
                 _sup(["Take 2 strips cut into 5.", "Shade 3 and 2.", "The same size parts: 3 parts is more."], ["Two bars of 5: 3 shaded and 2 shaded."],
                      "“Same denominator, same size parts. More parts is greater.”", [FL([5], ["2/5", "3/5"])])])
@@ -333,6 +349,12 @@ _sb(L, {
         [{"k": "fractionstrips", "dens": [1, 3, 9], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 9], "to": 1, "marks": ["2/3", "5/9", "7/9"]}, {"k": "fractionbar", "den": 9, "shaded": 9, "bars": 1}],
         [{"k": "fractionstrips", "dens": [1, 5, 6], "line": "5/6"}, {"k": "fractionlines", "dens": [5, 6], "to": 1, "marks": ["5/6", "4/5"]}, {"k": "fractionbar", "den": 30, "shaded": 25, "bars": 1}],
         [{"k": "fractionstrips", "dens": [1, 4, 8, 12], "line": "3/4"}, {"k": "fractionlines", "dens": [4, 8, 12], "to": 1, "marks": ["3/4", "5/8", "7/12"]}, {"k": "fractionbar", "den": 24, "shaded": 24, "bars": 1}],
+
+        [{"k": "fractionstrips", "dens": [1, 3, 9], "line": "1/3"}, {"k": "fractionlines", "dens": [3, 9], "to": 1, "marks": ["1/3", "4/9"]}, {"k": "fractionbar", "den": 9, "shaded": 3, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 5, 10], "line": "4/5"}, {"k": "fractionlines", "dens": [5, 10], "to": 1, "marks": ["4/5", "7/10"]}, {"k": "fractionbar", "den": 10, "shaded": 8, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 6, 9], "line": "5/6"}, {"k": "fractionlines", "dens": [6, 9], "to": 1, "marks": ["5/6", "7/9"]}, {"k": "fractionbar", "den": 18, "shaded": 15, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 2, 12], "line": "1/2"}, {"k": "fractionlines", "dens": [2, 12], "to": 1, "marks": ["1/2", "5/12", "7/12"]}, {"k": "fractionbar", "den": 12, "shaded": 6, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 4, 5], "line": "3/4"}, {"k": "fractionlines", "dens": [4, 5], "to": 1, "marks": ["3/4", "4/5"]}, {"k": "fractionbar", "den": 20, "shaded": 15, "bars": 1}],
     ],
     "exit": [
         [{"k": "fractionstrips", "dens": [1, 3, 5], "line": "3/5"}, {"k": "fractionlines", "dens": [3, 5], "to": 1, "marks": ["3/5", "2/3"]}, {"k": "fractionbar", "den": 15, "shaded": 9, "bars": 1}],
@@ -371,6 +393,12 @@ _sst(L, {
         ({"k": "fractionstrips", "dens": [1, 3, 9], "line": "2/3"}, {"k": "numberline", "from": 0, "to": 1, "den": 9, "marks": ["2/3", "5/9", "7/9"]}),
         ({"k": "fractionstrips", "dens": [1, 5, 6], "line": "5/6"}, {"k": "fractionbar", "den": 30, "shaded": 25, "bars": 1}),
         ({"k": "fractionstrips", "dens": [1, 4, 8, 12], "line": "3/4"}, {"k": "numberline", "from": 0, "to": 1, "den": 24, "marks": ["3/4", "5/8", "7/12"]}),
+
+        ({"k": "fractionstrips", "dens": [1, 3, 9], "line": "1/3"}, {"k": "fractionbar", "den": 9, "shaded": 3, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 5, 10], "line": "4/5"}, {"k": "fractionbar", "den": 10, "shaded": 8, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 6, 9], "line": "5/6"}, {"k": "fractionbar", "den": 18, "shaded": 15, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 2, 12], "line": "1/2"}, {"k": "numberline", "from": 0, "to": 1, "den": 12, "marks": ["1/2", "5/12", "7/12"]}),
+        ({"k": "fractionstrips", "dens": [1, 4, 5], "line": "3/4"}, {"k": "fractionbar", "den": 20, "shaded": 15, "bars": 1}),
     ],
     "exit": [
         ({"k": "fractionstrips", "dens": [1, 3, 5], "line": "3/5"}, {"k": "fractionbar", "den": 15, "shaded": 9, "bars": 1}),

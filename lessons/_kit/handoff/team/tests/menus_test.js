@@ -98,7 +98,7 @@ async function site(b, W, H) {
   ok(await p.evaluate(() => document.querySelectorAll('[role=menu] [data-page]').length === 5), `${L}: Whole school menu has the 5 pages`);
   await shot(p, `site-school-menu-${W}`);
   await p.keyboard.press('Escape');
-  ok(await p.evaluate(() => !document.querySelector('[data-pathway=grade][aria-pressed=true]') === false), `${L}: Grade level pathway is the default`);
+  ok(await p.evaluate(() => !!document.querySelector('[data-top-pathway=grade][aria-pressed=true]')), `${L}: Grade level pathway is the default (top bar switch)`);
   const tiles = await p.evaluate(() => [...document.querySelectorAll('#maTiles [data-tile]')].map(e => { const r = e.getBoundingClientRect(); return { h: r.height, w: r.width, b: r.bottom }; }));
   ok(tiles.length === 7 && tiles.every(t => t.h >= 120 && t.w >= 140), `${L}: 7 big grade tiles ${JSON.stringify(tiles.map(t => [Math.round(t.w), Math.round(t.h)]))}`);
   ok(tiles.every(t => t.b <= H), `${L}: the grade tiles are on the first screen`);
@@ -126,9 +126,10 @@ async function site(b, W, H) {
   await inv(p, `${L} grade 2`);
   // ---- the Intervention pathway
   await p.click('[data-nav=home]'); await p.waitForTimeout(300);
-  const labels = await p.evaluate(() => [...document.querySelectorAll('[data-pathway]')].map(b => b.textContent));
-  ok(/^Grade level pathway/.test(labels[0]) && /^Intervention pathway/.test(labels[1]), `${L}: "Grade level pathway" | "Intervention pathway" ${JSON.stringify(labels)}`);
-  await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
+  // Home wave 2 (20 Dec, mockup 03 v4): both pathways at once in two panels; no switch inside Home (the top bar switch stays)
+  const labels = await p.evaluate(() => [...document.querySelectorAll('[data-hm2-panel] .hm2-ph b')].map(b => b.textContent).concat(document.querySelector('[data-pathway]') ? ['a switch inside Home'] : []));
+  ok(labels.join('|') === 'Grade level pathway|Intervention pathway', `${L}: two panels "Grade level pathway" and "Intervention pathway", no switch inside Home ${JSON.stringify(labels)}`);
+  await p.click('[data-top-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
   ok(await p.evaluate(() => /Give the strand assessment at the start of each unit\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed|pre-test/i.test(document.body.innerText)), `${L}: the strand assessment banner, no "to be confirmed", no "pre-test"`);
   const names = await p.evaluate(() => [...document.querySelectorAll('#maStrands [data-strand]')].map(b => b.dataset.strand + '=' + b.querySelector('b').textContent));
   ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the ${STRANDS.length} strands, names and slugs ${JSON.stringify(names)}`);
@@ -165,10 +166,10 @@ async function site(b, W, H) {
   await shot(p, `site-strand-fractions-${W}`);
   // remembered on this device
   await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(600);
-  ok(await p.evaluate(() => !!document.querySelector('[data-pathway=intervention][aria-pressed=true]') && !!document.querySelector('#maStrand[data-strand-view=fractions-decimals-percentages]')), `${L}: pathway and strand remembered after a reload`);
-  await p.click('[data-pathway=grade]'); await p.waitForTimeout(200);
+  ok(await p.evaluate(() => !!document.querySelector('[data-top-pathway=intervention][aria-pressed=true]') && !!document.querySelector('#maStrand[data-strand-view=fractions-decimals-percentages]')), `${L}: pathway and strand remembered after a reload`);
+  await p.click('[data-top-pathway=grade]'); await p.waitForTimeout(200);
   await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(500);
-  ok(await p.evaluate(() => !!document.querySelector('[data-pathway=grade][aria-pressed=true]') && !!document.querySelector('#maTiles')), `${L}: back to the Grade level pathway, remembered`);
+  ok(await p.evaluate(() => !!document.querySelector('[data-top-pathway=grade][aria-pressed=true]') && !!document.querySelector('#maTiles')), `${L}: back to the Grade level pathway, remembered`);
   await inv(p, `${L} reload`);
   // ---- the static pages
   await p.goto(BASE + 'lessons/intervention/'); await p.waitForSelector('.pw-tile', { timeout: 10000 });

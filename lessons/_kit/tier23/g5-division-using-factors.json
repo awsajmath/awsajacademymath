@@ -13,7 +13,7 @@
   "50bd0085b9": "Give the first step: 390 ÷ 10 = 39 is written. Student does 39 ÷ 3.",
   "6916b2d9a3": "Fewer: do route 1 only. Give the first step: 720 ÷ 6 = 120.",
   "ef62bf3049": "Give the first step: 260 ÷ 10 = 26 is written. Student halves it.",
-  "e134f3eb26": "Prerequisite first: 10 × 4 = ? Ask, is it 14? Then find 2 × 7.",
+  "b06fec91b5": "Prerequisite first: 10 × 4 = ? Ask, is it 14? Then find 2 × 7.",
   "c3f16aa433": "Fewer: test 4 × 8 and 16 × 16 only. Ask, which makes 32?",
   "a6763c93df": "Give the first step: 360 ÷ 10 = 36 is written. Student does 36 ÷ 4.",
   "597017a98a": "Give the first step: 360 ÷ 10 = 36 is written. Student does 36 ÷ 3.",
@@ -24,7 +24,7 @@
   "dfb40ce632": "Give the first step: 240 ÷ 10 = 24 is written. Student does 24 ÷ 6.",
   "de918784c8": "Give the first step: 1,275 ÷ 5 = 255 is written. Student does 255 ÷ 3.",
   "8d5e1658ed": "Fewer: test 6 × 6 and 18 × 18 only. Ask, which makes 36?",
-  "c4f3afb3f0": "Prerequisite first: 4 × 4 = ? and 10 × 6 = ? Ask, which makes 16?",
-  "f0559578ec": "Choice of 2: show only a) and b). Ask, does 5 × 10 make 15?"
+  "0e285fee6e": "Prerequisite first: 4 × 4 = ? and 10 × 6 = ? Ask, which makes 16?",
+  "522c2502ef": "Choice of 2: show only a) and b). Ask, does 5 × 10 make 15?"
  }
 }

@@ -31,15 +31,14 @@
     {
      "id": "K_Understand_10",
      "title": "Understand 10",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "K.NBT.A.1"
      ],
      "tested": true,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -125,6 +124,19 @@
      "tested": true,
      "pacings": [
       "S",
+      "P"
+     ]
+    },
+    {
+     "id": "K_Sort_objects",
+     "title": "Sort objects",
+     "week": "W13",
+     "codes": [
+      "K.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
       "P",
       "E"
      ]
@@ -132,7 +144,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -172,6 +184,12 @@
      },
      {
       "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain",
+      "rule": "coverage",
+      "msg": "K.MD.B.3: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
       "where": "DOMAIN.K.NBT Domain post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of K_Understand_11_12_and_13 as the lesson has it"
@@ -205,12 +223,18 @@
       "where": "DOMAIN.K.NBT Domain post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 7 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Sort objects\" (K_Sort_objects, W13) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-nbt/domain-pre.pdf",
      "key": "domain-k-nbt/domain-pre-key.pdf",
      "pages": 3,
@@ -250,7 +274,7 @@
         "id": "K_Understand_10",
         "title": "Understand 10",
         "url": "/lessons/k-understand-10/",
-        "week": "W10",
+        "week": "W11",
         "problem": "Exit ticket 1",
         "helper": "tf1",
         "slug": "k-understand-10"
@@ -262,8 +286,7 @@
        },
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -306,7 +329,7 @@
         "id": "K_Understand_10",
         "title": "Understand 10",
         "url": "/lessons/k-understand-10/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 1",
         "helper": "tf1",
         "slug": "k-understand-10"
@@ -317,8 +340,7 @@
        },
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -621,8 +643,7 @@
        "numbers_changed": {},
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -632,10 +653,10 @@
        ]
       }
      ],
-     "week": "W11"
+     "week": "W13"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-nbt/domain-post.pdf",
      "key": "domain-k-nbt/domain-post-key.pdf",
      "pages": 3,
@@ -675,7 +696,7 @@
         "id": "K_Understand_10",
         "title": "Understand 10",
         "url": "/lessons/k-understand-10/",
-        "week": "W10",
+        "week": "W11",
         "problem": "Exit ticket 1",
         "helper": "tf1",
         "slug": "k-understand-10"
@@ -687,8 +708,7 @@
        },
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -731,7 +751,7 @@
         "id": "K_Understand_10",
         "title": "Understand 10",
         "url": "/lessons/k-understand-10/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 1",
         "helper": "tf1",
         "slug": "k-understand-10"
@@ -742,8 +762,7 @@
        },
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -1049,8 +1068,7 @@
        "numbers_changed": {},
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {

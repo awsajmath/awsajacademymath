@@ -70,21 +70,21 @@ L = dict(
              notes="ASK: “What is the whole?” (14.) A part is missing: subtract. Count back on a number line: 14, 13 ... 9."),
         dict(prompt="Huda has 6 books. Huda gets some more. Now Huda has 11 books. Find how many books Huda got.", svg=bm(11, [6, "?"], W=BW), work=fr("6 + {B} = 11"),
              a="6 + ? = 11 · ? = 5 books", notes="SAY: “The ? is in the middle of the story.” ASK: “Is 11 the whole?” (yes.) A part is missing: 11 − 6 = 5."),
-        dict(prompt="Ben has 10 cars. Sam has 4 more cars than Ben. Find how many cars Sam has.", svg=cmp("Ben", 10, "Sam", "?", diff=4, W=BW, wb=14), work=EQ(10, "+", 4),
-             a="10 + 4 = 14 cars", notes="ASK: “Who has more?” (Sam.) Sam's bar is Ben's bar and 4 more. Add: 10 + 4 = 14."),
+        dict(prompt="Bilal has 10 cars. Saad has 4 more cars than Bilal. Find how many cars Saad has.", svg=cmp("Bilal", 10, "Saad", "?", diff=4, W=BW, wb=14), work=EQ(10, "+", 4),
+             a="10 + 4 = 14 cars", notes="ASK: “Who has more?” (Saad.) Saad's bar is Bilal's bar and 4 more. Add: 10 + 4 = 14."),
     ],
     youdo=[
         dict(stars=1, prompt="There are 7 green apples and 6 red apples. Find how many apples in all.", svg=bm("?", [7, 6], W=BW), work=fr("? = {B}"), a="7 + 6 = 13 apples"),
         dict(stars=1, prompt="There are 12 birds. 4 fly away. Find how many birds are left.", svg=bm(12, [4, "?"], W=BW), work=fr("? = {B}"), a="12 − 4 = 8 birds"),
         dict(stars=1, prompt="Rami has 5 red cubes and 9 blue cubes. Find how many cubes in all.", svg=bm("?", [5, 9], W=BW), work=fr("? = {B}"), a="5 + 9 = 14 cubes"),
         dict(stars=2, prompt="There are 17 children. 8 are boys. Find how many are girls.", svg=bm(17, [8, "?"], W=BW), work=fr("? = {B}"), a="17 − 8 = 9 girls"),
-        dict(stars=2, prompt="Ana has 16 stickers. Lin has 9 stickers. Find how many fewer stickers Lin has.", svg=cmp("Lin", 9, "Ana", 16, W=BW), work=fr("? = {B}"),
+        dict(stars=2, prompt="Asma has 16 stickers. Lulwa has 9 stickers. Find how many fewer stickers Lulwa has.", svg=cmp("Lulwa", 9, "Asma", 16, W=BW), work=fr("? = {B}"),
              a="16 − 9 = 7 fewer"),
         dict(stars=2, prompt="Write the numbers in the bar model. There are 7 red cars and 8 blue cars. Find how many cars in all.", svg=bm(None, [None, None], widths=[7, 8], W=BW),
              work=fr("? = {B}"), a="whole ?, parts 7 and 8 · 7 + 8 = 15 cars"),
         dict(stars=3, prompt="Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first.", svg=bm(13, ["?", 6], W=BW),
              work=fr("? = {B}"), a="? + 6 = 13 · ? = 7 fish"),
-        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + fr("? = {B}"),
+        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Rania writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + fr("? = {B}"),
              a="False. A part is missing, so subtract: 18 − 9 = 9 cookies."),
     ],
     exit=[
@@ -118,7 +118,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A reads the story. B points to the ? and says “whole” or “part”. Together write the number sentence.</p>
 <h4>Watch for</h4><ul><li><b>“More” means add:</b> in “gets some more, now has 11” the whole is 11; subtract.</li><li><b>Puts the bigger number as a part:</b> “The whole is the biggest number.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and a number line to 20 on the tables. Read each story aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (whole missing and part missing). Leave the start-unknown fish and Tiny until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (whole missing and part missing). Leave the start-unknown fish and Rania until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>11 + 3 = 14 pencils. Shows: draws a bar model and adds.</li><li>16 − 7 = 9 cups. Shows: a part is missing, subtracts.</li></ul>
 <h4>Show call</h4><p>Show 15 − 6 written for “8 red pens and 5 blue pens”. “Is it right? How do you know?” (No: the whole is missing, so add 8 + 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -161,8 +161,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem Huda gets more books. How many?", steps=["The whole is 11 (now).", "One part is 6.", "A part is missing: 11 − 6 = 5."], tools=[BAR(11, [6, "?"]), {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 11, "+5"]]}],
         point="Change unknown: 6 and ? make 11, so the ? is a part: 11 − 6.", say="“Is 11 the whole?”", student="“Huda got 5 books.”", ell="Teach “now”: at the end.", tier2="Count on from 6 to 11 on fingers.",
         watch="Writing 17 (adds because of “more”). Response: “11 is all the books now. Find the part.”"),
-    _gd(intro="In this problem Sam has 4 more cars than Ben.", steps=["Ben's bar: 10.", "Sam's bar: 10 and 4 more.", "Add: 10 + 4 = 14."], tools=[CMPT("Ben", 10, "Sam", "?", diff=4)],
-        point="Compare: Sam's bar is Ben's 10 and 4 more, so we add to find the bigger amount.", say="“Who has more?”", student="“Sam has 14 cars.”", ell="Frame: “Sam has 4 more than Ben.”", tier2="Make a tower of 10, then add 4 cubes.", watch="Writing 6 (subtracts). Response: “Sam has more. Add.”"),
+    _gd(intro="In this problem Saad has 4 more cars than Bilal.", steps=["Bilal's bar: 10.", "Saad's bar: 10 and 4 more.", "Add: 10 + 4 = 14."], tools=[CMPT("Bilal", 10, "Saad", "?", diff=4)],
+        point="Compare: Saad's bar is Bilal's 10 and 4 more, so we add to find the bigger amount.", say="“Who has more?”", student="“Saad has 14 cars.”", ell="Frame: “Saad has 4 more than Bilal.”", tier2="Make a tower of 10, then add 4 cubes.", watch="Writing 6 (subtracts). Response: “Saad has more. Add.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find how many apples in all.", steps=["Parts: 7 and 6.", "Whole missing: add.", "7 + 6 = 13."], tools=[BAR("?", [7, 6])],
@@ -173,7 +173,7 @@ for p, g in zip(L["youdo"], [
         point="★ The 2 parts are known and the whole is missing, so we add the parts.", tell="“Start with the bigger number: 9, then count on 5.”", ell="Frame: “5 add 9 is 14.”", tier2="Two ten frames.", watch="Writing 13. Response: “Count on again: 10, 11, 12, 13, 14.”"),
     _gd(intro="In this problem we find how many girls.", steps=["The whole is 17 children.", "One part is 8 boys.", "Subtract: 17 − 8 = 9."], tools=[BAR(17, [8, "?"])],
         point="★★ 17 children is the whole; boys and girls are the parts, so girls = 17 − 8.", tell="“Children is the whole. Boys and girls are the parts.”", ell="Teach boys, girls, children.", tier2="Use 17 counters in 2 colors.", watch="Writing 25. Response: “17 is all the children. Subtract.”"),
-    _gd(intro="In this problem we find how many fewer stickers Lin has.", steps=["Lin's bar: 9. Ana's bar: 16.", "Find the gap.", "Subtract: 16 − 9 = 7."], tools=[CMPT("Lin", 9, "Ana", 16)],
+    _gd(intro="In this problem we find how many fewer stickers Lulwa has.", steps=["Lulwa's bar: 9. Asma's bar: 16.", "Find the gap.", "Subtract: 16 − 9 = 7."], tools=[CMPT("Lulwa", 9, "Asma", 16)],
         point="★★ The bars start together; the gap from 9 to 16 is how many fewer, so we subtract.", tell="“Fewer is still the gap. Subtract.”", ell="Teach “fewer” with 2 towers.", tier2="Line up 9 and 16 cubes.", watch="Writing 25. Response: “How many fewer is the gap.”"),
     _gd(intro="In this problem we write the numbers in the bar model.", steps=["Write 7 and 8 in the parts.", "Write ? in the whole.", "Add: 7 + 8 = 15."], tools=[BAR("?", [7, 8])],
         point="★★ Each number in the story is a part or the whole; red and blue cars are parts, so the ? is the whole.", tell="“Parts go on the bottom. The ? goes on top.”", ell="Frame: “The parts are 7 and 8.”", tier2="Give the numbers on sticky notes to place.",
@@ -181,8 +181,8 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find how many fish were there at first.", steps=["The whole is 13 (now).", "One part is 6 (went in).", "The first part is missing: 13 − 6 = 7."], tools=[BAR(13, ["?", 6])],
         point="★★★ The start is missing, but it is still a part: 13 is the whole and 6 is a part, so 13 − 6.", tell="“The ? is at the start of the story.”", ell="Teach “at first”.", tier2="Act it out with 13 counters: take 6 off.",
         watch="Writing 19 (adds). Response: “13 is all the fish now. Find the part.”", reveals="Solves a start-unknown story. Skip if overloaded."),
-    _gd(intro="In this problem Tiny writes 18 + 9 = 27. Is Tiny right?", steps=["The whole is 18.", "9 are eaten: a part.", "A part is missing: subtract.", "Circle False. 18 − 9 = 9."], tools=[BAR(18, [9, "?"])],
-        point="★★★ 18 is the whole, so the ? is a part and must be less than 18: subtract, not add.", tell="“Can 27 cookies be left from 18?”", ell="Frame: “Tiny is wrong. 18 take away 9 is 9.”", tier2="Act it out with counters.",
+    _gd(intro="In this problem Rania writes 18 + 9 = 27. Is Rania right?", steps=["The whole is 18.", "9 are eaten: a part.", "A part is missing: subtract.", "Circle False. 18 − 9 = 9."], tools=[BAR(18, [9, "?"])],
+        point="★★★ 18 is the whole, so the ? is a part and must be less than 18: subtract, not add.", tell="“Can 27 cookies be left from 18?”", ell="Frame: “Rania is wrong. 18 take away 9 is 9.”", tier2="Act it out with counters.",
         watch="Circling True. Response: “Eaten means fewer are left.”", reveals="Chooses the operation from the model. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -244,9 +244,9 @@ for _p, _s in zip(L["ido"], [_add(8, 5, "pens"), _sub(15, 6, "dates"), _cmp(7, 1
 _huda = (["Make a tower of 6 cubes: Huda's books.", "Add cubes 1 at a time, counting on 7, 8, 9, 10, 11.", "Count the cubes you added: 5."],
          ["Draw the bar: 11 on top, 6 and ? below.", "Draw a number line: jump from 6 to 11. The jump is 5."],
          "“11 is all the books now. 6 and what make 11? The missing part is 5.”", [BAR(11, [6, "?"]), {"k": "counters", "n": 11}, _NL(6, 11, "+5")])
-_sam = (["Make a tower of 10 cubes for Ben.", "Make the same tower for Sam, then add 4 more cubes.", "Count Sam's tower: 14."],
-        ["Draw Ben's bar: 10. Draw Sam's bar: 10 and 4 more.", "Count on 4 from 10: 11, 12, 13, 14."],
-        "“Sam has the same as Ben and 4 more, so we add: 10 + 4 = 14 cars.”", [CMPT("Ben", 10, "Sam", "?", diff=4), {"k": "tenframe", "count": 10, "count2": 4}, _NL(10, 14, "+4")])
+_sam = (["Make a tower of 10 cubes for Bilal.", "Make the same tower for Saad, then add 4 more cubes.", "Count Saad's tower: 14."],
+        ["Draw Bilal's bar: 10. Draw Saad's bar: 10 and 4 more.", "Count on 4 from 10: 11, 12, 13, 14."],
+        "“Saad has the same as Bilal and 4 more, so we add: 10 + 4 = 14 cars.”", [CMPT("Bilal", 10, "Saad", "?", diff=4), {"k": "tenframe", "count": 10, "count2": 4}, _NL(10, 14, "+4")])
 for _p, _s in zip(L["wedo"], [_add(9, 7, "children"), _sub(14, 5, "balloons"), _huda, _sam]):
     _sup(_p, *_s)
 _fish = (["Put 13 counters in a tank (a box): all the fish now.", "Take out the 6 that went in last.", "Count the fish left: 7. They were there at first."],
@@ -254,8 +254,8 @@ _fish = (["Put 13 counters in a tank (a box): all the fish now.", "Take out the 
          "“13 is the whole. The start is a missing part: 13 − 6 = 7 fish.”", [BAR(13, ["?", 6]), {"k": "counters", "n": 13}, _NL(13, 7, "−6")])
 _tiny = (["Make a tower of 18 cubes: all the cookies.", "Take away 9: eaten.", "Count what is left: 9. Can 27 be left? No."],
          ["Draw the bar: 18 on top, 9 and ? below.", "The ? is a part, so it is less than 18. Jump back 9 from 18 to 9."],
-         "“A part is always smaller than the whole. 27 is more than 18, so Tiny is wrong: 18 − 9 = 9.”", [BAR(18, [9, "?"]), {"k": "tenframe", "count": 10, "count2": 8}, _NL(18, 9, "−9")])
-_ys = [_add(7, 6, "apples"), _sub(12, 4, "birds"), _add(5, 9, "cubes"), _sub(17, 8, "girls"), _cmp(9, 16, "Lin", "Ana", "fewer stickers"), _add(7, 8, "cars"), _fish, _tiny]
+         "“A part is always smaller than the whole. 27 is more than 18, so Rania is wrong: 18 − 9 = 9.”", [BAR(18, [9, "?"]), {"k": "tenframe", "count": 10, "count2": 8}, _NL(18, 9, "−9")])
+_ys = [_add(7, 6, "apples"), _sub(12, 4, "birds"), _add(5, 9, "cubes"), _sub(17, 8, "girls"), _cmp(9, 16, "Lulwa", "Asma", "fewer stickers"), _add(7, 8, "cars"), _fish, _tiny]
 for _p, _s in zip(L["youdo"], _ys):
     _sup(_p, *_s)
 for _p, _s in zip(L["exit"], [_add(11, 3, "pencils"), _sub(16, 7, "cups")]):
@@ -316,17 +316,17 @@ _sb(L, {
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 7]}, {"k": "barbuilder", "story": "9 children are on a bus. 7 more get on. Find how many children are on the bus now.", "target": {"mode": "partwhole", "whole": "?", "parts": [9, 7]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[9, 16, "+7"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [5, "?"]}, {"k": "barbuilder", "story": "There are 14 balloons. 5 pop. Find how many balloons are left.", "target": {"mode": "partwhole", "whole": 14, "parts": [5, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[14, 9, "−5"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [6, "?"]}, {"k": "barbuilder", "story": "Huda has 6 books. Huda gets some more. Now Huda has 11 books. Find how many books Huda got.", "target": {"mode": "partwhole", "whole": 11, "parts": [6, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 11, "+5"]]}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 10}, {"label": "Sam", "value": "?"}], "diff": 4}, {"k": "barbuilder", "story": "Ben has 10 cars. Sam has 4 more cars than Ben. Find how many cars Sam has.", "target": {"mode": "compare", "bars": [{"label": "Ben", "value": 10}, {"label": "Sam", "value": "?"}], "diff": 4}}, {"k": "numberline", "from": 0, "to": 20, "marks": [10, 14], "jumps": [[10, 14, "+4"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Bilal", "value": 10}, {"label": "Saad", "value": "?"}], "diff": 4}, {"k": "barbuilder", "story": "Bilal has 10 cars. Saad has 4 more cars than Bilal. Find how many cars Saad has.", "target": {"mode": "compare", "bars": [{"label": "Bilal", "value": 10}, {"label": "Saad", "value": "?"}], "diff": 4}}, {"k": "numberline", "from": 0, "to": 20, "marks": [10, 14], "jumps": [[10, 14, "+4"]]}],
     ],
     "youdo": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 6]}, {"k": "barbuilder", "story": "There are 7 green apples and 6 red apples. Find how many apples in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [7, 6]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [7, 13], "jumps": [[7, 13, "+6"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, "?"]}, {"k": "barbuilder", "story": "There are 12 birds. 4 fly away. Find how many birds are left.", "target": {"mode": "partwhole", "whole": 12, "parts": [4, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 12], "jumps": [[12, 8, "−4"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 9]}, {"k": "barbuilder", "story": "Rami has 5 red cubes and 9 blue cubes. Find how many cubes in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [5, 9]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 14], "jumps": [[9, 14, "+5"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [8, "?"]}, {"k": "barbuilder", "story": "There are 17 children. 8 are boys. Find how many are girls.", "target": {"mode": "partwhole", "whole": 17, "parts": [8, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 17], "jumps": [[17, 9, "−8"]]}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Lin", "value": 9}, {"label": "Ana", "value": 16}], "diff": "?"}, {"k": "barbuilder", "story": "Ana has 16 stickers. Lin has 9 stickers. Find how many fewer stickers Lin has.", "target": {"mode": "compare", "bars": [{"label": "Lin", "value": 9}, {"label": "Ana", "value": 16}], "diff": "?"}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[9, 16, "+7"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Lulwa", "value": 9}, {"label": "Asma", "value": 16}], "diff": "?"}, {"k": "barbuilder", "story": "Asma has 16 stickers. Lulwa has 9 stickers. Find how many fewer stickers Lulwa has.", "target": {"mode": "compare", "bars": [{"label": "Lulwa", "value": 9}, {"label": "Asma", "value": 16}], "diff": "?"}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[9, 16, "+7"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 8]}, {"k": "barbuilder", "story": "Write the numbers in the bar model. There are 7 red cars and 8 blue cars. Find how many cars in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [7, 8]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 15], "jumps": [[8, 15, "+7"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": ["?", 6]}, {"k": "barbuilder", "story": "Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first.", "target": {"mode": "partwhole", "whole": 13, "parts": ["?", 6]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [7, 13], "jumps": [[13, 7, "−6"]]}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}, {"k": "barbuilder", "story": "There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", "target": {"mode": "partwhole", "whole": 18, "parts": [9, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 18], "jumps": [[18, 9, "−9"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}, {"k": "barbuilder", "story": "There are 18 cookies. 9 are eaten. Rania writes 18 + 9 = 27. Circle True or False.", "target": {"mode": "partwhole", "whole": 18, "parts": [9, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 18], "jumps": [[18, 9, "−9"]]}],
     ],
     "exit": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [11, 3]}, {"k": "barbuilder", "story": "Write the numbers in the bar model. There are 11 pencils. Ali brings 3 more. Find how many pencils there are now.", "target": {"mode": "partwhole", "whole": "?", "parts": [11, 3]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [11, 14], "jumps": [[11, 14, "+3"]]}],
@@ -354,14 +354,14 @@ _sst(L, {
         ({"k": "cube", "towers": [9, 7]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 7]}),
         ({"k": "cube", "towers": [5, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [5, "?"]}),
         ({"k": "cube", "towers": [6, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [6, "?"]}),
-        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 10}, {"label": "Sam", "value": "?"}], "diff": 4}, {"k": "tenframe", "count": 10, "count2": 4}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Bilal", "value": 10}, {"label": "Saad", "value": "?"}], "diff": 4}, {"k": "tenframe", "count": 10, "count2": 4}),
     ],
     "youdo": [
         ({"k": "cube", "towers": [7, 6]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 6]}),
         ({"k": "cube", "towers": [4, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, "?"]}),
         ({"k": "cube", "towers": [5, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 9]}),
         ({"k": "cube", "towers": [8, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [8, "?"]}),
-        ({"k": "cube", "towers": [9, 16]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Lin", "value": 9}, {"label": "Ana", "value": 16}], "diff": "?"}),
+        ({"k": "cube", "towers": [9, 16]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Lulwa", "value": 9}, {"label": "Asma", "value": 16}], "diff": "?"}),
         ({"k": "cube", "towers": [7, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 8]}),
         ({"k": "counters", "n": 13}, {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": ["?", 6]}),
         ({"k": "cube", "towers": [9, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}),
@@ -396,14 +396,14 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show how many children with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 after the steps: 9 + 7 = 16 children', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [9, 7]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many balloons on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 after the steps: 14 − 5 = 9 balloons', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 14, 'parts': [5, '?']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many books on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 after the steps: 6 + ? = 11 · ? = 5 books', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 11, 'parts': [6, '?']}),
-        dict(mode='hold_up', card='number', prompt='Show how many cars with your number cards.', choices=[13, 14, 15], answer=14, correct_when='Shows 14 after the steps: 10 + 4 = 14 cars', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Ben', 'value': 10}, {'label': 'Sam', 'value': '?'}], 'diff': 4}),
+        dict(mode='hold_up', card='number', prompt='Show how many cars with your number cards.', choices=[13, 14, 15], answer=14, correct_when='Shows 14 after the steps: 10 + 4 = 14 cars', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Bilal', 'value': 10}, {'label': 'Saad', 'value': '?'}], 'diff': 4}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show how many apples with your number cards.', choices=[12, 13, 14], answer=13, correct_when='Shows 13 after the steps: 7 + 6 = 13 apples', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [7, 6]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many birds on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 after the steps: 12 − 4 = 8 birds', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 12, 'parts': [4, '?']}),
         dict(mode='hold_up', card='number', prompt='Show how many cubes with your number cards.', choices=[13, 14, 15], answer=14, correct_when='Shows 14 after the steps: 5 + 9 = 14 cubes', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [5, 9]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many are girls on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 after the steps: 17 − 8 = 9 girls', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 17, 'parts': [8, '?']}),
-        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 after the steps: 16 − 9 = 7 fewer', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Lin', 'value': 9}, {'label': 'Ana', 'value': 16}], 'diff': '?'}),
+        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 after the steps: 16 − 9 = 7 fewer', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Lulwa', 'value': 9}, {'label': 'Asma', 'value': 16}], 'diff': '?'}),
         dict(mode='hold_up', card='number', prompt='Show how many cars with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 after the steps: whole ?, parts 7 and 8 · 7 + 8 = 15 cars', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [7, 8]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many fish on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 after the steps: ? + 6 = 13 · ? = 7 fish', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 13, 'parts': ['?', 6]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. A part is missing, so subtract: 18 − 9 = 9 cookies.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 18, 'parts': [9, '?']}),

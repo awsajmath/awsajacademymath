@@ -42,11 +42,11 @@
      ]
     },
     {
-     "id": "K_Part_whole_model",
-     "title": "Part-whole model",
+     "id": "K_Write_number_sentences",
+     "title": "Write number sentences",
      "week": "W21",
      "codes": [
-      "K.OA.A.3"
+      "K.OA.A.1"
      ],
      "tested": false,
      "pacings": [
@@ -56,11 +56,11 @@
      ]
     },
     {
-     "id": "K_Write_number_sentences",
-     "title": "Write number sentences",
+     "id": "K_Part_whole_model",
+     "title": "Part-whole model",
      "week": "W21",
      "codes": [
-      "K.OA.A.1"
+      "K.OA.A.3"
      ],
      "tested": false,
      "pacings": [
@@ -148,7 +148,7 @@
      "codes": [
       "K.OA.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -234,11 +234,10 @@
      "codes": [
       "K.OA.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -308,8 +307,7 @@
      "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -338,8 +336,7 @@
      "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -365,9 +362,7 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     }
    ],
@@ -385,13 +380,13 @@
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the exam samples the lessons"
+      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no item: the exam samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -415,13 +410,13 @@
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Addition - add more\" (K_Addition_add_more, W23) has no item: the exam samples the lessons"
+      "msg": "\"Fact families - the eight facts\" (K_Fact_families_the_eight_facts, W25) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Fact families - the eight facts\" (K_Fact_families_the_eight_facts, W25) has no item: the exam samples the lessons"
+      "msg": "\"Subtraction - take away (How many left )\" (K_Subtraction_take_away_How_many_left, W26) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -469,10 +464,10 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-oa/domain-pre.pdf",
      "key": "domain-k-oa/domain-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 15,
      "items": [
       {
@@ -643,6 +638,59 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
+       "prompt": "First there were 5. Then 3 more. How many now?",
+       "form_prompt": "First there were 5. Then 3 more. How many now? 5 + 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8. 5 + 3 = 8",
+       "points": 1,
+       "help": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "5 + 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-4.png",
+       "source_lesson": {
+        "id": "K_Addition_add_more",
+        "title": "Addition - add more",
+        "url": "/lessons/k-addition-add-more/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "tfs",
+        "slug": "k-addition-add-more"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "6": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W21-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_OA-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.2",
        "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
        "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -662,7 +710,7 @@
        "answer_line": "___ + ___ = ___ stickers",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-4.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-5.png",
        "source_lesson": {
         "id": "K_Addition_problems",
         "title": "Addition problems",
@@ -691,8 +739,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-pre-5",
-       "n": 5,
+       "id": "DOMAIN_K_OA-domain-pre-6",
+       "n": 6,
        "ccss": [
         "K.OA.A.3"
        ],
@@ -716,7 +764,7 @@
        "answer_line": "___ + 4 = 6",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-5.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-6.png",
        "source_lesson": {
         "id": "K_Find_a_part",
         "title": "Find a part",
@@ -744,8 +792,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_K_OA-domain-pre-7",
+       "n": 7,
        "ccss": [
         "K.OA.A.1"
        ],
@@ -770,7 +818,7 @@
        "answer_line": "7 − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-6.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_find_a_part",
         "title": "Subtraction - find a part",
@@ -798,8 +846,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_K_OA-domain-pre-8",
+       "n": 8,
        "ccss": [
         "K.OA.A.1"
        ],
@@ -823,7 +871,7 @@
        "answer_line": "Now there are ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-7.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
         "title": "Subtraction - take away cross out (How many left )",
@@ -837,61 +885,6 @@
        "numbers_changed": {
         "5": "4",
         "4": "3"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W21-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_OA-domain-pre-8",
-       "n": 8,
-       "ccss": [
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.2",
-       "prompt": "8 counters. 2 are taken away. Write the subtraction.",
-       "form_prompt": "8 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 2; 6",
-       "accept": [
-        "8; 2; 6",
-        "8, 2, 6"
-       ],
-       "paper_answer": "8 − 2 = 6",
-       "answer_full": "8 − 2 = 6",
-       "points": 1,
-       "help": "Say: \"8 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"8 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-8.png",
-       "source_lesson": {
-        "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
-        "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "tfx",
-        "slug": "k-subtraction-take-away-how-many-left"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "9": "8",
-        "5": "6"
        },
        "pacings": [
         "S",
@@ -1011,10 +1004,10 @@
        ]
       }
      ],
-     "week": "W21"
+     "week": "W30"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-oa/domain-post.pdf",
      "key": "domain-k-oa/domain-post-key.pdf",
      "pages": 4,
@@ -1188,6 +1181,60 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.2",
+       "prompt": "First there were 4. Then 3 more. How many now?",
+       "form_prompt": "First there were 4. Then 3 more. How many now? 4 + 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7. 4 + 3 = 7",
+       "points": 1,
+       "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 + 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-4.png",
+       "source_lesson": {
+        "id": "K_Addition_add_more",
+        "title": "Addition - add more",
+        "url": "/lessons/k-addition-add-more/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "tfs",
+        "slug": "k-addition-add-more"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "6": "4",
+        "8": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W21-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_OA-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.2",
        "prompt": "Dan has 3 stickers. Fay has 2 stickers. How many in total?",
        "form_prompt": "Dan has 3 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1207,7 +1254,7 @@
        "answer_line": "___ + ___ = ___ stickers",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-4.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-5.png",
        "source_lesson": {
         "id": "K_Addition_problems",
         "title": "Addition problems",
@@ -1236,8 +1283,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-post-5",
-       "n": 5,
+       "id": "DOMAIN_K_OA-domain-post-6",
+       "n": 6,
        "ccss": [
         "K.OA.A.3"
        ],
@@ -1261,7 +1308,7 @@
        "answer_line": "___ + 5 = 7",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-5.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-6.png",
        "source_lesson": {
         "id": "K_Find_a_part",
         "title": "Find a part",
@@ -1289,8 +1336,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_K_OA-domain-post-7",
+       "n": 7,
        "ccss": [
         "K.OA.A.1"
        ],
@@ -1315,7 +1362,7 @@
        "answer_line": "6 − 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-6.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_find_a_part",
         "title": "Subtraction - find a part",
@@ -1343,8 +1390,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_K_OA-domain-post-8",
+       "n": 8,
        "ccss": [
         "K.OA.A.1"
        ],
@@ -1368,7 +1415,7 @@
        "answer_line": "Now there are ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-7.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
         "title": "Subtraction - take away cross out (How many left )",
@@ -1382,60 +1429,6 @@
        "numbers_changed": {
         "5": "3",
         "4": "2"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W21-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_OA-domain-post-8",
-       "n": 8,
-       "ccss": [
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.2",
-       "prompt": "8 counters. 3 are taken away. Write the subtraction.",
-       "form_prompt": "8 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 3; 5",
-       "accept": [
-        "8; 3; 5",
-        "8, 3, 5"
-       ],
-       "paper_answer": "8 − 3 = 5",
-       "answer_full": "8 − 3 = 5",
-       "points": 1,
-       "help": "Say: \"8 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"8 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-8.png",
-       "source_lesson": {
-        "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
-        "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "tfx",
-        "slug": "k-subtraction-take-away-how-many-left"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "9": "8"
        },
        "pacings": [
         "S",

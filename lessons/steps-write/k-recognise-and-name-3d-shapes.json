@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "warm-3": {
+  "goal": "We find: 5 − 2 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3.",
+   "So 5 − 2 = 3."
+  ],
+  "why": "5 take away 2 leaves 3.",
+  "say": [
+   "5 take away 2.",
+   "Count the counters left.",
+   "5 − 2 = 3."
+  ],
+  "answer": "5 − 2 = 3."
+ }
+}

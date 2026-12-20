@@ -15,7 +15,7 @@
   "c7672cc7e3": "7 *groups* of 10. | 10, 20, 30 ... 70. / 7 × 10 = [70].",
   "5588586c72": "× 10: each digit moves / *1 place* to the left. | 3 tens become 3 hundreds. / 5 ones become 5 tens. / 35 × 10 = [350].",
   "fbc22a994f": "70 is 7 *tens*. / 7 × 6 = 42. / 7 tens × 6 = 42 tens. | 42 tens is [420]. / 70 × 6 = [420].",
-  "6c486293df": "× 10 moves each digit / *1 place*, not 2. | 45 × 10 = [450]. / Tiny is [not] right. / I circle [No].",
+  "7380f638ba": "× 10 moves each digit / *1 place*, not 2. | 45 × 10 = [450]. / Dalal is [not] right. / I circle [No].",
   "8c9ee8c2af": "A number × 10 / is that many *tens*. | 4 × 10 = [40]. / 10 × 6 = [60]. / 9 × 10 = [90].",
   "417b739c09": "60 is 6 *tens*. / 6 × 5 = 30. / 6 tens × 5 = 30 tens. | 30 tens is [300]. / 60 × 5 = [300].",
   "7fc44139a5": "6 *groups* of 30. / 6 × 3 = 18. / 6 × 3 tens = 18 tens. | 6 × 30 = [180]. / Sara runs [180] m.",
@@ -25,9 +25,9 @@
   "9060619564": "7 *groups* of 40. / 7 × 4 = 28. / 7 × 4 tens = 28 tens. | 7 × 40 = [280]. / Omar reads [280] pages.",
   "1e687b61cc": "× 10: each digit moves / *1 place* to the left. | 3 tens become 3 hundreds. / 1 one becomes 1 ten. / 31 × 10 = [310].",
   "834438f779": "To go back, / each digit moves / *1 place* to the right. | [14] × 10 = 140. / 10 × [67] = 670.",
-  "eaa7c5a3b2": "10 *times as far*. / Multiply, then *subtract* / to find how much farther. | 60 × 10 = [600] m. / 600 − 60 = [540] m. / Ben walks [540] m farther.",
+  "eaa7c5a3b2": "10 *times as far*. / Multiply, then *subtract* / to find how much farther. | 60 × 10 = [600] m. / 600 − 60 = [540] m. / Bilal walks [540] m farther.",
   "104853989c": "6 *groups* of 30. / 6 × 3 = 18. / 6 × 3 tens = 18 tens. | 6 × 30 = [180]. / Sara runs [180] m.",
   "75f6c4e66a": "7 *groups* of 40. / 7 × 4 = 28. / 7 × 4 tens = 28 tens. | 7 × 40 = [280]. / Omar reads [280] pages.",
-  "91885eb624": "10 *times as far*. / Multiply, then *subtract* / to find how much farther. | 60 × 10 = [600] m. / 600 − 60 = [540] m. / Ben walks [540] m farther."
+  "4fe15d555f": "10 *times as far*. / Multiply, then *subtract* / to find how much farther. | 60 × 10 = [600] m. / 600 − 60 = [540] m. / Bilal walks [540] m farther."
  }
 }

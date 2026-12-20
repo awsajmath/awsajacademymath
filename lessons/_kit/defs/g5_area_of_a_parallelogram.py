@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="Find the area.", svg=para_grid(4, 3, 1, show_h=True, cell=40), work=EQ, a="4 × 3 = 12 cm²"),
         dict(prompt="Find the area.", svg=para_lab(8, 4, slant=5), work=EQ, a="8 × 4 = 32 cm²"),
-        dict(prompt="Tiny says the area is 9 × 6 = 54 cm². Is Tiny right? Explain.", svg=para_lab(9, 5, slant=6), work=yes_no() + lines(1),
+        dict(prompt="Luay says the area is 9 × 6 = 54 cm². Is Luay right? Explain.", svg=para_lab(9, 5, slant=6), work=yes_no() + lines(1),
              a="No. 6 cm is the slant side. Use the perpendicular height: 9 × 5 = 45 cm²."),
     ],
     youdo=[
@@ -98,12 +98,12 @@ L["guide"] = guide(
     ido_watch=["<b>Uses the slant side:</b> “Is that line at a right angle to the base? Find the dashed line.”",
                "<b>Thinks the area changed:</b> “Did we lose any squares? We only moved them.”"],
     talk="Partner A points to the base and says it. Partner B points to the perpendicular height. Together say “Area = ___ × ___ = ___ cm².” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Which line makes a right angle with the base?”", "<b>Adds base + height:</b> “Area is squares: rows × columns, so multiply.”"],
+    wedo_watch=["<b>Agrees with Luay:</b> “Which line makes a right angle with the base?”", "<b>Adds base + height:</b> “Area is squares: rows × columns, so multiply.”"],
     stuck="Give a paper parallelogram and scissors: cut along the dashed line and make the rectangle.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper, paper parallelograms and scissors on the tables. Read each question aloud. The ★★★ problem has grid paper.",
     skip="Protect: base × perpendicular height, not the slant. Leave the missing lengths and the ★★★ problems until the formula with the picture is secure.",
     exits=["6 × 5 = 30 cm²: ignores the 7 cm slant side.", "Height 4 cm: works backwards from the area."],
-    show="Show the Tiny problem. “Tiny used 9 × 6. Which length is the height? How do you know?” (5 cm, the dashed line at a right angle.)",
+    show="Show Luay's problem. “Luay used 9 × 6. Which length is the height? How do you know?” (5 cm, the dashed line at a right angle.)",
     stems="“The base is ___ cm.” “The perpendicular height is ___ cm.” “Area = ___ × ___ = ___ cm².” “I do not use the slant side because ___.”",
     support="Paper parallelograms and scissors, 1 cm grid paper, a right-angle checker (a folded paper corner).",
 )
@@ -144,9 +144,9 @@ attach(L, {
         N("In this problem we find the area together.", "Base 8 cm, perpendicular height 4 cm: 8 × 4 = 32 cm². 5 cm is the slant.",
           ["Point to the base.", "Point to the dashed height.", "Multiply.", "Write cm²."], "Frame: “The base is 8. The height is 4.”",
           "Cross out the slant side label.", "Using 5. Response: “Is 5 at a right angle to the base?”", tools=[P2, MX()]),
-        N("In this problem we check what Tiny says.", "Tiny used the slant side. The height must be at a right angle to the base: 9 × 5 = 45 cm².",
-          ["Find the right-angle mark.", "The height is 5 cm.", "9 × 5 = 45.", "Tiny is not right."], "Frame: “Tiny is not right because ___.”",
-          "Lay a ruler along the slant side, then along the dashed line.", "Agreeing with Tiny. Response: “Which line is straight up?”", tools=[P2]),
+        N("In this problem we check what Luay says.", "Luay used the slant side. The height must be at a right angle to the base: 9 × 5 = 45 cm².",
+          ["Find the right-angle mark.", "The height is 5 cm.", "9 × 5 = 45.", "Luay is not right."], "Frame: “Luay is not right because ___.”",
+          "Lay a ruler along the slant side, then along the dashed line.", "Agreeing with Luay. Response: “Which line is straight up?”", tools=[P2]),
     ],
     "youdo": [
         N("In this problem we find the area on a grid.", "★ Base 6, height 2: 12 cm².", ["Count the base.", "Count the dashed height.", "Multiply."],

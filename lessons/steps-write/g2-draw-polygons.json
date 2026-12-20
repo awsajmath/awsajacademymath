@@ -1,0 +1,404 @@
+{
+ "exit-0": {
+  "goal": "We find: a rectangle that is not a square.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Draw a long side, 4 squares across.",
+   "Draw 2 short sides, 2 squares down, one from each end.",
+   "Join their ends with a long side, 4 squares across.",
+   "Check: 4 sides, 4 right angles, long and short sides.",
+   "So it is a rectangle that is not a square."
+  ],
+  "why": "It has 4 right angles, and its 2 long sides are longer than its 2 short sides.",
+  "say": [
+   "A rectangle has",
+   "2 pairs of equal sides.",
+   "2 long sides",
+   "and 2 short sides."
+  ],
+  "answer": "I drew a rectangle with 2 long sides and 2 short sides, for example 4 by 2.",
+  "note": "Answer key is empty; entry follows the guide and You Do 4 (any rectangle with 2 long and 2 short sides)."
+ },
+ "exit-1": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "6 straight sides make a hexagon.",
+   "So it is a hexagon."
+  ],
+  "why": "It has 6 straight sides, so it is a hexagon.",
+  "say": [
+   "I count the sides.",
+   "6 sides is a hexagon.",
+   "It is a hexagon."
+  ],
+  "answer": "It is a hexagon."
+ },
+ "ido-0": {
+  "goal": "We find: the last side that makes a square.",
+  "steps": [
+   "Find the 2 open ends: bottom left and top left.",
+   "Put the ruler on both dots.",
+   "Draw the side along the ruler.",
+   "Check: 4 equal sides, and the shape is closed.",
+   "So I join the bottom left vertex to the top left vertex."
+  ],
+  "why": "The new side closes the shape and is the same length as the other 3 sides.",
+  "say": [
+   "The last side makes it closed.",
+   "I join the last vertex",
+   "to the first vertex.",
+   "It is a square."
+  ],
+  "answer": "I join the bottom left vertex to the top left vertex to make a square."
+ },
+ "ido-1": {
+  "goal": "We find: a rectangle, with 1 side already drawn.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Go down 2 dots from each end of the side.",
+   "Draw the 2 short sides down to those dots.",
+   "Join the 2 new dots. This side matches the top side.",
+   "Check: 4 sides, 4 right angles, closed.",
+   "So it is a rectangle: 2 long sides and 2 short sides."
+  ],
+  "why": "Opposite sides are the same length and every angle is a right angle, so it is a rectangle.",
+  "say": [
+   "A rectangle has",
+   "2 pairs of equal sides.",
+   "2 long sides",
+   "and 2 short sides."
+  ],
+  "answer": "I drew a rectangle with 2 long sides and 2 short sides."
+ },
+ "ido-2": {
+  "goal": "We find: the shape we make when we join the 3 crosses.",
+  "steps": [
+   "Use a ruler.",
+   "Join cross 1 to cross 2.",
+   "Join cross 2 to cross 3.",
+   "Join cross 3 back to cross 1.",
+   "Count: 3 straight sides and 3 vertices.",
+   "So it is a triangle."
+  ],
+  "why": "Joining 3 crosses gives 3 straight sides and 3 vertices, so it is a triangle.",
+  "say": [
+   "3 straight sides",
+   "and 3 vertices.",
+   "3 sides make a triangle."
+  ],
+  "answer": "It is a triangle."
+ },
+ "pre-0": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Trace each side once: 1, 2, 3.",
+   "So a triangle has 3 sides."
+  ],
+  "why": "A triangle is a shape with 3 straight sides.",
+  "say": [
+   "A side is a straight edge.",
+   "A triangle has 3 sides."
+  ],
+  "answer": "A triangle has 3 sides."
+ },
+ "pre-1": {
+  "goal": "We find: which shape is closed with straight sides.",
+  "steps": [
+   "Check each shape: is it closed? Are all sides straight?",
+   "The circle is closed, but it is curved. No.",
+   "The hexagon is closed with 6 straight sides. Yes.",
+   "Shape C is open. No.",
+   "So circle B, the hexagon."
+  ],
+  "why": "The hexagon is closed and all 6 of its sides are straight, so it is a polygon.",
+  "say": [
+   "A polygon is closed",
+   "with straight sides.",
+   "The hexagon is closed.",
+   "I circle B."
+  ],
+  "answer": "B, the hexagon, is closed with straight sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many vertices a square has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Touch each vertex once: 1, 2, 3, 4.",
+   "So a square has 4 vertices."
+  ],
+  "why": "A square has 4 sides, and they meet at 4 vertices.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "A square has 4 vertices."
+  ],
+  "answer": "A square has 4 vertices."
+ },
+ "wedo-0": {
+  "goal": "We find: the 2 sides that finish the rectangle.",
+  "steps": [
+   "Count the top side: 4 squares.",
+   "Count the right side: 2 squares.",
+   "Use a ruler. Draw the bottom side 4 squares long.",
+   "Draw the left side 2 squares long.",
+   "Check: the shape is closed.",
+   "So the bottom is 4 squares. The left is 2 squares."
+  ],
+  "why": "Opposite sides of a rectangle are the same length: the bottom matches the top, the left matches the right.",
+  "say": [
+   "Opposite sides are equal.",
+   "Bottom is 4 squares.",
+   "Left is 2 squares."
+  ],
+  "answer": "I draw a bottom side 4 squares long and a left side 2 squares long."
+ },
+ "wedo-1": {
+  "goal": "We find: a square with each side 3 squares long.",
+  "steps": [
+   "Mark a vertex where 2 grid lines cross.",
+   "Use a ruler. Draw a side 3 squares across.",
+   "Draw 2 sides 3 squares down, one from each end.",
+   "Join their ends: 3 squares across.",
+   "Check: 4 sides, each 3 squares long.",
+   "So it is a square, 3 squares by 3 squares."
+  ],
+  "why": "All 4 sides are 3 squares long and every angle is a right angle, so it is a square.",
+  "say": [
+   "A square has",
+   "4 equal sides.",
+   "Each side is 3 squares long."
+  ],
+  "answer": "I drew a square with 4 sides, each 3 squares long."
+ },
+ "wedo-2": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "5 straight sides make a pentagon.",
+   "So it is a pentagon."
+  ],
+  "why": "It has 5 straight sides and 5 vertices, so it is a pentagon.",
+  "say": [
+   "I count the sides.",
+   "5 sides is a pentagon.",
+   "It is a pentagon."
+  ],
+  "answer": "It is a pentagon."
+ },
+ "wedo-3": {
+  "goal": "We decide: if joining the 4 crosses makes a square.",
+  "steps": [
+   "A square has 4 equal sides.",
+   "Count the top side: 4 squares.",
+   "Count a side going down: 2 squares.",
+   "4 and 2 are not equal. It is not a square.",
+   "It is a rectangle: 2 long sides and 2 short sides.",
+   "So circle False."
+  ],
+  "why": "The sides are 4 squares and 2 squares, not all equal, so the shape is a rectangle, not a square.",
+  "say": [
+   "A square has 4 equal sides.",
+   "4 and 2 are not equal.",
+   "It is a rectangle.",
+   "I circle False."
+  ],
+  "answer": "False: the 4 crosses make a rectangle, not a square."
+ },
+ "youdo-0": {
+  "goal": "We find: the last side that makes a triangle.",
+  "steps": [
+   "Find the 2 open ends: the top and the bottom left.",
+   "Put the ruler on both dots.",
+   "Draw the side along the ruler.",
+   "Check: 3 straight sides, and the shape is closed.",
+   "So I join the top vertex to the bottom left vertex."
+  ],
+  "why": "This side closes the shape, so it has 3 straight sides: a triangle.",
+  "say": [
+   "The last side makes it closed.",
+   "I join the top vertex",
+   "to the bottom left vertex."
+  ],
+  "answer": "I join the top vertex to the bottom left vertex to make a triangle."
+ },
+ "youdo-1": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Count the sides: 4 straight sides.",
+   "Check the angles: 4 right angles.",
+   "Compare the lengths: 2 long sides, 2 short sides.",
+   "Not all sides are equal, so it is not a square.",
+   "So it is a rectangle."
+  ],
+  "why": "It has 4 right angles with 2 long and 2 short sides, so it is a rectangle.",
+  "say": [
+   "4 straight sides:",
+   "2 long, 2 short.",
+   "It is a rectangle."
+  ],
+  "answer": "It is a rectangle."
+ },
+ "youdo-2": {
+  "goal": "We find: a triangle we draw ourselves.",
+  "steps": [
+   "Choose 3 dots that are not in a line.",
+   "Use a ruler. Join dot 1 to dot 2.",
+   "Join dot 2 to dot 3.",
+   "Join dot 3 back to dot 1.",
+   "Check: 3 straight sides, 3 vertices, closed.",
+   "So it is a triangle."
+  ],
+  "why": "Any 3 dots not in a line, joined with straight sides, make a closed shape with 3 sides.",
+  "say": [
+   "A triangle has 3 sides",
+   "and 3 vertices.",
+   "I join 3 dots",
+   "with 3 straight sides."
+  ],
+  "answer": "I drew a triangle: 3 dots joined with 3 straight sides."
+ },
+ "youdo-3": {
+  "goal": "We find: a square with each side 2 squares long.",
+  "steps": [
+   "Mark a vertex where 2 grid lines cross.",
+   "Use a ruler. Draw a side 2 squares across.",
+   "Draw 2 sides 2 squares down, one from each end.",
+   "Join their ends: 2 squares across.",
+   "Check: 4 sides, each 2 squares long.",
+   "So it is a square, 2 squares by 2 squares."
+  ],
+  "why": "All 4 sides are 2 squares long and every angle is a right angle, so it is a square.",
+  "say": [
+   "A square has",
+   "4 equal sides.",
+   "Each side is 2 squares long."
+  ],
+  "answer": "I drew a square with 4 sides, each 2 squares long."
+ },
+ "youdo-4": {
+  "goal": "We find: a hexagon with 6 sides.",
+  "steps": [
+   "Mark 6 dots in a ring.",
+   "Use a ruler. Join the dots in order.",
+   "Join the last dot back to the first.",
+   "Count the sides: 6. Count the vertices: 6.",
+   "So it is a hexagon."
+  ],
+  "why": "It is closed with 6 straight sides and 6 vertices, so it is a hexagon.",
+  "say": [
+   "A hexagon has 6 sides",
+   "and 6 vertices.",
+   "I drew 6 straight sides."
+  ],
+  "answer": "I drew a closed shape with 6 straight sides: a hexagon."
+ },
+ "youdo-5": {
+  "goal": "We find: all the polygons.",
+  "steps": [
+   "Check each shape: closed? Only straight sides?",
+   "A, the triangle: closed, straight sides. Polygon.",
+   "B, the circle: curved. Not a polygon.",
+   "C, the pentagon: closed, straight sides. Polygon.",
+   "D: open. Not a polygon.",
+   "So circle A and C. Not B or D."
+  ],
+  "why": "A and C are closed with only straight sides; B is curved and D is open.",
+  "say": [
+   "A polygon is closed",
+   "with straight sides.",
+   "A and C are polygons."
+  ],
+  "answer": "A and C are polygons.",
+  "note": "Card does not name shapes B and D; guide implies B is the circle and D is the open shape."
+ },
+ "youdo-6": {
+  "goal": "We find: a rectangle that is not a square.",
+  "steps": [
+   "Use a ruler. Join the dots with straight lines.",
+   "Draw a long side, 4 squares across.",
+   "Draw 2 short sides, 2 squares down, one from each end.",
+   "Join their ends with a long side, 4 squares across.",
+   "Check: 4 sides, 4 right angles, long and short sides.",
+   "So it is a rectangle that is not a square."
+  ],
+  "why": "It has 4 right angles, and its 2 long sides are longer than its 2 short sides.",
+  "say": [
+   "A rectangle has",
+   "2 pairs of equal sides.",
+   "2 long sides",
+   "and 2 short sides."
+  ],
+  "answer": "I drew a rectangle with 2 long sides and 2 short sides, for example 4 by 2."
+ },
+ "youdo-7": {
+  "goal": "We find: why this shape is not a polygon.",
+  "steps": [
+   "Trace each side with a finger.",
+   "Find the side that bends. It is curved.",
+   "A polygon has only straight sides.",
+   "So I write straight: a polygon has only straight sides."
+  ],
+  "why": "The shape has a curved side, and a polygon has only straight sides.",
+  "say": [
+   "A polygon has",
+   "only straight sides.",
+   "This shape has a curved side."
+  ],
+  "answer": "It is not a polygon because a polygon has only straight sides, and this shape has a curved side."
+ },
+ "warm-0": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 2 and 3. It has gone past 2. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:45."
+  ],
+  "answer": "The time is 2:45."
+ },
+ "warm-2": {
+  "goal": "We find: 63 − 28.",
+  "steps": [
+   "Write 63 over 28, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 28 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 8 = 5.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = 35."
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "pre-2": {
+  "goal": "We find: what comes after 29?",
+  "steps": [
+   "Count 27, 28, 29.",
+   "Jump +1 from 29.",
+   "29 + 1 = 30.",
+   "So 30 comes after 29."
+  ],
+  "why": "1 more than 29 is a new ten: 30.",
+  "say": [
+   "After is the next number.",
+   "27, 28, 29, 30.",
+   "After 29 comes 30."
+  ],
+  "answer": "30 comes after 29."
+ },
+ "pre-0": {
+  "goal": "We find: 1 more than 12.",
+  "steps": [
+   "Count: 10, 11, 12.",
+   "Count on 1.",
+   "So 1 more than 12 is 13."
+  ],
+  "why": "13 comes just after 12.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 12 is 13."
+  ],
+  "answer": "1 more than 12 is 13."
+ },
+ "ido-0": {
+  "goal": "We find: 1 more than 35.",
+  "steps": [
+   "Count the full frames: 10, 20, 30.",
+   "Count on: 31, 32, 33, 34, 35.",
+   "Add 1 counter. Count on 1.",
+   "So 1 more than 35 is 36."
+  ],
+  "why": "1 more changes the ones: 5 ones become 6. The 3 tens stay.",
+  "say": [
+   "1 more changes the ones.",
+   "The 3 tens stay.",
+   "1 more than 35 is 36."
+  ],
+  "answer": "1 more than 35 is 36."
+ },
+ "ido-1": {
+  "goal": "We find: 1 less than 35.",
+  "steps": [
+   "Start at 35.",
+   "Cross out 1 counter.",
+   "Count what is left.",
+   "So 1 less than 35 is 34."
+  ],
+  "why": "1 less changes the ones: 5 ones become 4. The 3 tens stay.",
+  "say": [
+   "I take 1 counter.",
+   "It is 1 less.",
+   "1 less than 35 is 34."
+  ],
+  "answer": "1 less than 35 is 34."
+ },
+ "wedo-0": {
+  "goal": "We find: 26 counters and 1 more.",
+  "steps": [
+   "Count the full frames: 10, 20.",
+   "Count on to 26.",
+   "Touch the new counter. Count on 1.",
+   "So 1 more than 26 is 27."
+  ],
+  "why": "6 ones become 7 ones. The 2 tens stay.",
+  "say": [
+   "1 more changes the ones.",
+   "6 ones become 7.",
+   "1 more than 26 is 27."
+  ],
+  "answer": "1 more than 26 is 27."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 more than 46 on the track.",
+  "steps": [
+   "Find 46.",
+   "1 more is 1 step right.",
+   "So 47 is 1 more than 46."
+  ],
+  "why": "47 comes just after 46.",
+  "say": [
+   "1 more is 1 step right.",
+   "47 is 1 more than 46."
+  ],
+  "answer": "47 is 1 more than 46."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 less than 39 on the track.",
+  "steps": [
+   "Find 39.",
+   "1 less is 1 step left.",
+   "So 38 is 1 less than 39."
+  ],
+  "why": "38 comes just before 39.",
+  "say": [
+   "1 less is 1 step left.",
+   "38 is 1 less than 39."
+  ],
+  "answer": "38 is 1 less than 39."
+ },
+ "wedo-3": {
+  "goal": "We find: 1 more than 49.",
+  "steps": [
+   "Count 49: 4 full frames and 9 more.",
+   "Add 1 counter. Now that frame is full.",
+   "10 ones make 1 new ten. Now there are 5 tens.",
+   "So 1 more than 49 is 50."
+  ],
+  "why": "9 ones and 1 more make a new ten: 5 tens is 50.",
+  "say": [
+   "10 ones make 1 new ten.",
+   "1 more than 49 is 50."
+  ],
+  "answer": "1 more than 49 is 50."
+ },
+ "wedo-4": {
+  "goal": "We find: 1 less than 20.",
+  "steps": [
+   "Start at 20.",
+   "Jump back 1.",
+   "We go back past a ten.",
+   "So 1 less than 20 is 19."
+  ],
+  "why": "19 comes just before 20.",
+  "say": [
+   "1 less goes back past a ten.",
+   "1 less than 20 is 19."
+  ],
+  "answer": "1 less than 20 is 19."
+ },
+ "youdo-0": {
+  "goal": "We find: 17 counters and 1 more.",
+  "steps": [
+   "Count the full frame: 10.",
+   "Count on to 17.",
+   "Add the new counter. Count on 1.",
+   "So 1 more than 17 is 18."
+  ],
+  "why": "7 ones become 8 ones. The 1 ten stays.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 17 is 18."
+  ],
+  "answer": "1 more than 17 is 18."
+ },
+ "youdo-1": {
+  "goal": "We find: 13 counters and 1 more.",
+  "steps": [
+   "Count the full frame: 10.",
+   "Count on to 13.",
+   "Add the new counter. Count on 1.",
+   "So 1 more than 13 is 14."
+  ],
+  "why": "3 ones become 4 ones. The 1 ten stays.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 13 is 14."
+  ],
+  "answer": "1 more than 13 is 14."
+ },
+ "youdo-2": {
+  "goal": "We find: 28 counters and 1 more.",
+  "steps": [
+   "Count the full frames: 10, 20.",
+   "Count on to 28.",
+   "Add the new counter. Count on 1.",
+   "So 1 more than 28 is 29."
+  ],
+  "why": "8 ones become 9 ones. The 2 tens stay.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 28 is 29."
+  ],
+  "answer": "1 more than 28 is 29."
+ },
+ "exit-0": {
+  "goal": "We find: 1 less than 40 on the track.",
+  "steps": [
+   "Find 40 on the track.",
+   "1 less is 1 step left.",
+   "We go back past a ten.",
+   "So 1 less than 40 is 39."
+  ],
+  "why": "39 comes just before 40.",
+  "say": [
+   "1 less is 1 step left.",
+   "1 less than 40 is 39."
+  ],
+  "answer": "1 less than 40 is 39.",
+  "note": "Exit answer key is empty; 39 is from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 22 counters, take 1 away.",
+  "steps": [
+   "Count: 10, 20, 21, 22.",
+   "1 counter is crossed out.",
+   "Count what is left.",
+   "So 1 less than 22 is 21."
+  ],
+  "why": "2 ones become 1 one. The 2 tens stay.",
+  "say": [
+   "I take 1 away.",
+   "1 less than 22 is 21."
+  ],
+  "answer": "1 less than 22 is 21."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more and 1 less than 14.",
+  "steps": [
+   "Find 14 on the track.",
+   "1 more: 1 step right.",
+   "1 less: 1 step left.",
+   "So 1 more is 15. 1 less is 13."
+  ],
+  "why": "15 comes just after 14, and 13 comes just before.",
+  "say": [
+   "1 more than 14 is 15.",
+   "1 less than 14 is 13."
+  ],
+  "answer": "1 more than 14 is 15, and 1 less than 14 is 13."
+ },
+ "youdo-5": {
+  "goal": "We find: 1 less and 1 more than 45.",
+  "steps": [
+   "Read the middle number: 45.",
+   "Left box: count back 1.",
+   "Right box: count on 1.",
+   "So 1 less is 44. 1 more is 46."
+  ],
+  "why": "44 comes just before 45, and 46 comes just after.",
+  "say": [
+   "1 less than 45 is 44.",
+   "1 more than 45 is 46."
+  ],
+  "answer": "1 less than 45 is 44, and 1 more than 45 is 46.",
+  "note": "Card text shows only 'Fill in the table'; the middle number 45 is worked out from the key 44 and 46."
+ },
+ "youdo-6": {
+  "goal": "We find: 1 less and 1 more than the number shown.",
+  "steps": [
+   "Count the sticks: 10, 20, 30. Count on the cubes to 38.",
+   "1 less: take 1 cube away.",
+   "1 more: add 1 cube.",
+   "So 1 less is 37. 1 more is 39."
+  ],
+  "why": "37 comes just before 38, and 39 comes just after.",
+  "say": [
+   "The number is 38.",
+   "1 less is 37.",
+   "1 more is 39."
+  ],
+  "answer": "1 less than 38 is 37, and 1 more than 38 is 39.",
+  "note": "Card text shows only the instruction; the number 38 comes from the guide."
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "1 more than a number is 24.",
+   "Step back 1 from 24.",
+   "1 less than a number is 27.",
+   "Step forward 1 from 27.",
+   "So 1 more than 23 is 24. 1 less than 28 is 27."
+  ],
+  "why": "23 is just before 24, and 28 is just after 27.",
+  "say": [
+   "Go back 1 from 24: 23.",
+   "Count on 1 from 27: 28."
+  ],
+  "answer": "The missing numbers are 23 and 28."
+ },
+ "exit-1": {
+  "goal": "We find: 1 more than 34, and which digit changed.",
+  "steps": [
+   "Add 1 cube to 34.",
+   "Count on 1: 34, 35.",
+   "Look at the digits: 4 ones became 5 ones.",
+   "The 3 tens stay the same.",
+   "So 1 more than 34 is 35. The ones digit changed."
+  ],
+  "why": "1 more adds 1 one, so only the ones digit changes.",
+  "say": [
+   "1 more changes the ones.",
+   "1 more than 34 is 35."
+  ],
+  "answer": "1 more than 34 is 35, and the ones digit changed."
+ },
+ "youdo-9": {
+  "goal": "We find: Mariam's number.",
+  "steps": [
+   "Clue 1: 3 tens, so the number is in the 30s.",
+   "Clue 2: 1 more than it has 1 one.",
+   "A number with 1 one in the 30s is 31.",
+   "1 more than 30 is 31.",
+   "So Mariam's number is 30. Circle 30."
+  ],
+  "why": "30 has 3 tens, and 1 more than 30 is 31, which has 1 one.",
+  "say": [
+   "My number has 3 tens.",
+   "1 more than 30 is 31.",
+   "Mariam's number is 30."
+  ],
+  "answer": "Mariam's number is 30."
+ },
+ "youdo-7": {
+  "goal": "We find: 1 more than 36 and 1 less than 41.",
+  "steps": [
+   "1 more than 36: count on 1.",
+   "1 less than 41: count back 1.",
+   "We go back to the ten.",
+   "So 1 more than 36 is 37. 1 less than 41 is 40."
+  ],
+  "why": "37 comes just after 36, and 40 comes just before 41.",
+  "say": [
+   "1 more than 36 is 37.",
+   "1 less than 41 is 40."
+  ],
+  "answer": "1 more than 36 is 37, and 1 less than 41 is 40."
+ },
+ "warm-0": {
+  "goal": "We find: how many cars?",
+  "steps": [
+   "Touch each car once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 cars."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each car once.",
+   "Say 1 number for each.",
+   "There are 6 cars."
+  ],
+  "answer": "There are 6 cars."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens are in 34?",
+  "steps": [
+   "Say 34.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 34 has 3 tens. The 4 is 4 ones."
+  ],
+  "why": "34 is 3 tens and 4 ones. The 3 is in the tens place.",
+  "say": [
+   "Say 34.",
+   "The first digit tells the tens.",
+   "34 has 3 tens."
+  ],
+  "answer": "34 has 3 tens (3 tens and 4 ones)."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is greater, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is the greater number. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so 9 is greater.",
+  "say": [
+   "Match each dot.",
+   "9 has dots left over.",
+   "9 is greater than 6."
+  ],
+  "answer": "9 is greater than 6. Circle 9."
+ },
+ "warm-1": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Say the pattern: triangle, circle, triangle, circle.",
+   "The part that repeats is triangle, circle.",
+   "Say it again past the end: triangle.",
+   "So draw a triangle."
+  ],
+  "why": "The pattern repeats triangle, circle, so after a circle comes a triangle.",
+  "say": [
+   "A pattern repeats.",
+   "Triangle, circle, triangle, circle,",
+   "triangle."
+  ],
+  "answer": "a triangle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ }
+}

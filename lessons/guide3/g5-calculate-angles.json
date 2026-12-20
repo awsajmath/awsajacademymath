@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Why is Tiny wrong?",
+   "ask": "Why is Saad wrong?",
    "look_for": {
     "right": "1: a = 90° − 62° = 28° · 2: a = 180° − 47° = 133° · 3: 130 + 120 = 250; a = 360° − 250° = 110° · 4: False. The angles are not at the same point (not next to each other), so we cannot use 180°.",
     "mistake": "Using 180° when the angles are not next to each other."

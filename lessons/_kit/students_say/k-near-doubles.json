@@ -13,7 +13,7 @@
   "b2f2a1fd49": "5 + 6 is / *double 5* / and 1 more. | 5 + 5 = [10]. / 1 more: 5 + 6 = [11].",
   "0dc187d9b3": "2 + 3 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 2 + 3 = [5].",
   "029dc26b50": "4 + 5 is / *double 4* / and 1 more. | 4 + 4 = [8]. / 1 more: 4 + 5 = [9].",
-  "364fc66560": "6 + 7 is / *double 6* / and 1 more. | Double 6 is 12. / 6 + 7 = [13], not 12. / It is [false].",
+  "c7d425154d": "6 + 7 is / *double 6* / and 1 more. | Double 6 is 12. / 6 + 7 = [13], not 12. / It is [false].",
   "dd17d962da": "A *near double* has / 2 numbers 1 apart. | 3 and 4 are 1 apart. / I circle [3 + 4].",
   "05aa8e6b81": "1 + 2 is / *double 1* / and 1 more. | 1 + 1 = [2]. / 1 more: 1 + 2 = [3].",
   "b67f6f0183": "3 + 2 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 3 + 2 = [5].",

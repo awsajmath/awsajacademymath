@@ -1,0 +1,314 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full. That is 5.",
+   "Count on the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more make 7.",
+  "say": [
+   "The top row is 5.",
+   "I count on: 6, 7.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Look for 4 straight sides, all the same length.",
+   "The 3rd shape has 4 equal sides.",
+   "So the square is the 3rd shape. Circle it."
+  ],
+  "why": "Only the 3rd shape has 4 equal straight sides.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same length.",
+   "The square is the 3rd shape."
+  ],
+  "answer": "The square is the 3rd shape."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 19 or 15.",
+  "steps": [
+   "Both numbers have 1 ten.",
+   "Look at the ones: 9 and 5.",
+   "9 ones is more than 5 ones.",
+   "So 19 is the bigger number. Circle 19."
+  ],
+  "why": "Same tens, and 9 ones is more than 5 ones.",
+  "say": [
+   "Both have 1 ten.",
+   "9 ones is more than 5.",
+   "19 is bigger than 15."
+  ],
+  "answer": "19 is the bigger number."
+ },
+ "warm-3": {
+  "goal": "We find: the missing number in 50, 60, ?, 80.",
+  "steps": [
+   "Each number is 10 more.",
+   "60 + 10 = 70.",
+   "Check: 70 + 10 = 80. It fits.",
+   "So the missing number is 70."
+  ],
+  "why": "70 is 10 more than 60 and 10 less than 80.",
+  "say": [
+   "Each number is 10 more.",
+   "60 + 10 = 70.",
+   "50, 60, 70, 80."
+  ],
+  "answer": "The missing number is 70."
+ },
+ "pre-0": {
+  "goal": "We find: the next number in 2, 4, 6, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "6 + 2 = 8.",
+   "So the next number is 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Count in 2s.",
+   "Each step is 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "pre-1": {
+  "goal": "We find: the next number in 5, 10, 15, ?",
+  "steps": [
+   "Each number is 5 more.",
+   "15 + 5 = 20.",
+   "So the next number is 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Count in 5s.",
+   "Each step is 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "pre-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Count row by row.",
+   "Touch each counter once: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 counters."
+  ],
+  "why": "We touched each counter once. The last number was 6.",
+  "say": [
+   "I count row by row.",
+   "I touch each one once.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters."
+ },
+ "ido-0": {
+  "goal": "We find: how many rows, and how many in all.",
+  "steps": [
+   "Loop each row. Rows go across.",
+   "Count the rows: 3.",
+   "Count 1 row: 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "So there are 3 rows of 5. There are 15 in all."
+  ],
+  "why": "3 rows of 5 is 5, 10, 15.",
+  "say": [
+   "Rows go across.",
+   "3 rows of 5.",
+   "5, 10, 15.",
+   "15 in all."
+  ],
+  "answer": "There are 3 rows of 5. There are 15 in all."
+ },
+ "ido-1": {
+  "goal": "We find: how many columns, and how many in all.",
+  "steps": [
+   "Loop each column. Columns go down.",
+   "Count the columns: 5.",
+   "Count 1 column: 3.",
+   "Count all: 15.",
+   "So there are 5 columns of 3. There are 15 in all."
+  ],
+  "why": "5 columns of 3 is 15, the same as 3 rows of 5.",
+  "say": [
+   "Columns go down.",
+   "It is the same array.",
+   "5 columns of 3.",
+   "15 in all."
+  ],
+  "answer": "There are 5 columns of 3. There are 15 in all."
+ },
+ "wedo-0": {
+  "goal": "We find: how many columns of apples.",
+  "steps": [
+   "Loop each column, top to bottom.",
+   "Each column has 3 apples.",
+   "Count the loops: 1, 2, 3, 4.",
+   "So there are 4 columns of 3."
+  ],
+  "why": "We made 4 loops going down.",
+  "say": [
+   "Columns go down.",
+   "Each column has 3 apples.",
+   "There are 4 columns of 3."
+  ],
+  "answer": "There are 4 columns of 3."
+ },
+ "wedo-1": {
+  "goal": "We decide: is it an array?",
+  "steps": [
+   "Count the top row: 5.",
+   "Count the bottom row: 4.",
+   "5 and 4 are not equal.",
+   "So it is not an array. Circle No."
+  ],
+  "why": "An array needs equal rows. 5 and 4 are not equal.",
+  "say": [
+   "An array needs equal rows.",
+   "5 and 4 are not equal.",
+   "It is not an array."
+  ],
+  "answer": "No, it is not an array."
+ },
+ "wedo-2": {
+  "goal": "We find: the array for 2 birds in each tree, 5 trees.",
+  "steps": [
+   "Each tree is a row.",
+   "Draw 2 dots in a row.",
+   "Draw 5 rows of 2.",
+   "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "So the array is 5 rows of 2. There are 10 birds in all."
+  ],
+  "why": "5 trees with 2 birds each: 2, 4, 6, 8, 10.",
+  "say": [
+   "Each tree is a row.",
+   "5 rows of 2.",
+   "2, 4, 6, 8, 10.",
+   "10 birds in all."
+  ],
+  "answer": "The array is 5 rows of 2. There are 10 birds in all."
+ },
+ "youdo-0": {
+  "goal": "We find: how many rows of candies.",
+  "steps": [
+   "Loop a row, across.",
+   "Each row has 4 candies.",
+   "Count the loops: 1, 2, 3.",
+   "So there are 3 rows of 4."
+  ],
+  "why": "We made 3 loops going across.",
+  "say": [
+   "Rows go across.",
+   "Each row has 4 candies.",
+   "There are 3 rows of 4."
+  ],
+  "answer": "There are 3 rows of 4."
+ },
+ "youdo-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count 1 row: 5.",
+   "Count in 5s, 2 times: 5, 10.",
+   "So there are 2 rows of 5. There are 10 counters in all."
+  ],
+  "why": "2 rows of 5 is 5, 10.",
+  "say": [
+   "2 rows of 5.",
+   "Count in 5s: 5, 10.",
+   "10 in all."
+  ],
+  "answer": "There are 2 rows of 5. There are 10 counters in all."
+ },
+ "youdo-2": {
+  "goal": "We find: which one is the array, left or right.",
+  "steps": [
+   "Count each row on the left.",
+   "The rows on the left are not equal.",
+   "Count each row on the right: 3, 3, 3.",
+   "The rows on the right are equal.",
+   "So the right one is the array. Circle it."
+  ],
+  "why": "The right one has 3 equal rows of 3.",
+  "say": [
+   "Equal rows make an array.",
+   "The left rows are not equal.",
+   "The right one has 3, 3, 3.",
+   "The right one is the array."
+  ],
+  "answer": "The right one is the array."
+ },
+ "youdo-3": {
+  "goal": "We find: how many in 4 rows of 10.",
+  "steps": [
+   "Count the rows: 4.",
+   "Each row has 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "So there are 4 rows of 10. There are 40 in all."
+  ],
+  "why": "4 rows of 10 is 10, 20, 30, 40.",
+  "say": [
+   "Rows of 10: count in 10s.",
+   "4 rows of 10.",
+   "10, 20, 30, 40.",
+   "40 in all."
+  ],
+  "answer": "There are 4 rows of 10. There are 40 in all."
+ },
+ "youdo-4": {
+  "goal": "We find: how many columns?",
+  "steps": [
+   "Loop each column, top to bottom.",
+   "Each column has 2.",
+   "Count the loops: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 columns of 2."
+  ],
+  "why": "We made 6 loops going down.",
+  "say": [
+   "Columns go down.",
+   "Each column has 2.",
+   "There are 6 columns of 2."
+  ],
+  "answer": "There are 6 columns of 2."
+ },
+ "youdo-5": {
+  "goal": "We find: an array of 3 rows of 2, and how many in all.",
+  "steps": [
+   "Draw 1 row of 2 dots.",
+   "Draw 2 more rows of 2 under it.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So the array is 3 rows of 2. There are 6 in all."
+  ],
+  "why": "3 rows of 2 is 2, 4, 6.",
+  "say": [
+   "Each row has the same number.",
+   "3 rows of 2.",
+   "2, 4, 6.",
+   "6 in all."
+  ],
+  "answer": "The array is 3 rows of 2. There are 6 in all."
+ },
+ "exit-0": {
+  "goal": "We find: how many rows, and how many in all.",
+  "steps": [
+   "Count the rows: 2.",
+   "Count 1 row: 4.",
+   "Count all: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So there are 2 rows of 4. There are 8 in all."
+  ],
+  "why": "2 rows of 4 make 8 in all.",
+  "say": [
+   "I count the rows: 2.",
+   "Each row has 4.",
+   "2 rows of 4.",
+   "8 in all."
+  ],
+  "answer": "There are 2 rows of 4. There are 8 in all."
+ }
+}

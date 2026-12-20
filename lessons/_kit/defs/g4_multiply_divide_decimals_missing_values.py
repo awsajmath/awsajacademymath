@@ -51,16 +51,16 @@ L = dict(
         stem="The digits moved ___ places to the ___, so the number was ___ by ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Sam divides a number. Look at the chart. How did the digits move?",
-             svg=pv_shift("345", -2, op="÷ ?"), work=MOVE + fr(f"Sam divided by {BOX}."), a="2 places to the right. Sam divided by 100.",
+        dict(wide=True, prompt="Saad divides a number. Look at the chart. How did the digits move?",
+             svg=pv_shift("345", -2, op="÷ ?"), work=MOVE + fr(f"Saad divided by {BOX}."), a="2 places to the right. Saad divided by 100.",
              notes="DO: Trace each arrow. SAY: “3 hundreds became 3 ones. 2 places to the right. Right means divide. 2 places means 100.” Stem: “The digits moved 2 places to the right, so the number was divided by 100.”"),
         dict(wide=True, prompt="Find the missing number.", svg=pv_shift("6.2", 2, op="× ?"),
              work=fr(f"6.2 × {BOX} = 620"), a="100",
              notes="THINK ALOUD: “6 ones became 6 hundreds: 2 places left. Left is multiply. 2 places is 100.” CHECK: “6.2 × 100 = 620.” ✓"),
-        dict(wide=True, prompt="Ron divides a number by 10. Ron gets 4.32. Find Ron's start number.",
+        dict(wide=True, prompt="Rashid divides a number by 10. Rashid gets 4.32. Find Rashid's start number.",
              svg=chain([None, "4.32"], ["÷ 10"], fs=34, bh=90, gap=110, minw=120),
              work=fr(f"Start number: {BOX}"), a="43.2 (4.32 × 10)",
-             notes="SAY: “The start is missing. Ron divided, so we do the inverse: multiply by 10.” 4.32 × 10 = 43.2. CHECK: “43.2 ÷ 10 = 4.32.” ✓ “Do not divide again.”"),
+             notes="SAY: “The start is missing. Rashid divided, so we do the inverse: multiply by 10.” 4.32 × 10 = 43.2. CHECK: “43.2 ÷ 10 = 4.32.” ✓ “Do not divide again.”"),
     ],
     wedo=[
         dict(wide=True, prompt="Circle multiplied or divided. Then complete.", svg=pv_shift("27.5", -1, op="? 10"),
@@ -70,9 +70,9 @@ L = dict(
              notes="ASK: “4 ones to 4 thousands: how many places?” 3: × 1,000. “4 tens to 4 tenths?” 2 places right: ÷ 100."),
         dict(prompt="Find the start number.", work=S("□ ÷ 100 = 0.594"), a="59.4 (0.594 × 100)",
              notes="SAY: “The start is missing. Use the inverse: × 100.” 0.594 × 100 = 59.4. CHECK: 59.4 ÷ 100 = 0.594. ✓"),
-        dict(prompt="Tiny says: “To find □ ÷ 100 = 0.594, I multiply 0.594 by 100.” Is Tiny right?",
-             svg=svg.speech("Tiny", "I multiply by 100.", 230), work=yes_no() + fr(f"The start number is {BOX}."), a="Yes. Tiny used the inverse: 59.4.",
-             notes="ASK: “What is the inverse of ÷ 100?” × 100. “Tiny is right. Check: 59.4 ÷ 100 = 0.594.”"),
+        dict(prompt="Tariq says: “To find □ ÷ 100 = 0.594, I multiply 0.594 by 100.” Is Tariq right?",
+             svg=svg.speech("Tariq", "I multiply by 100.", 230), work=yes_no() + fr(f"The start number is {BOX}."), a="Yes. Tariq used the inverse: 59.4.",
+             notes="ASK: “What is the inverse of ÷ 100?” × 100. “Tariq is right. Check: 59.4 ÷ 100 = 0.594.”"),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Look at the chart. Complete.", svg=pv_shift("8.1", 1, op="? 10"), work=MOVE + fr(f"8.1 × {BOX} = 81"),
@@ -110,7 +110,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if × and ÷ by 10, 100, 1,000 are not both secure, stop and reteach them on the place value chart with counters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite operation (÷ undoes ×)</li><li><b>place</b> = a column on the chart</li><li><b>placeholder zero</b> = a 0 that holds an empty column</li></ul>
 <h4>Routine</h4><p>Find the same digit in both numbers → count the places → which way? → name the operation → check by undoing it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Missing operator: 6.2 × ? = 620.</li><li>Missing start: Ron ÷ 10 gets 4.32, so × 10: 43.2.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Missing operator: 6.2 × ? = 620.</li><li>Missing start: Rashid ÷ 10 gets 4.32, so × 10: 43.2.</li></ol>
 <h4>Watch for</h4><ul><li><b>Right = multiply:</b> “Left is bigger: multiply. Right is smaller: divide.”</li><li><b>Divides again to find the start:</b> “Go back with the inverse.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A counts the places and says which way. B names the operation with the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Miscounting places:</b> “Count the jumps: 1 is 10, 2 is 100, 3 is 1,000.”</li></ul>
@@ -149,8 +149,8 @@ for p, g in zip(L["ido"], [
         steps="1. Find the 6 in 6.2 and in 620. 2. Ones to hundreds: 2 places left. 3. × 100. 4. Check: 6.2 × 100 = 620.",
         ell="Frame: “The 6 moved from the ___ to the ___.”", tier2="Write 6.2 and 620 on one chart, one under the other.",
         watch="Writing 10. Response: “Count the columns: ones, tens, hundreds. 2 jumps.”"),
-    _gd(point="Missing start: use the inverse. ÷ 10 is undone by × 10: 43.2.", say="“Ron divided. To go back, we multiply.”", student="“To find the start, I use the inverse.”",
-        steps="1. The start is missing. 2. Ron did ÷ 10. 3. Inverse: × 10. 4. 4.32 × 10 = 43.2. 5. Check: 43.2 ÷ 10 = 4.32.",
+    _gd(point="Missing start: use the inverse. ÷ 10 is undone by × 10: 43.2.", say="“Rashid divided. To go back, we multiply.”", student="“To find the start, I use the inverse.”",
+        steps="1. The start is missing. 2. Rashid did ÷ 10. 3. Inverse: × 10. 4. 4.32 × 10 = 43.2. 5. Check: 43.2 ÷ 10 = 4.32.",
         ell="Gesture: arrow forward, then arrow back. Frame: “The inverse of ÷ 10 is ___.”", tier2="Run a function machine card backwards.",
         watch="Dividing again (0.432). Response: “Check: 0.432 ÷ 10 is not 4.32. Use the inverse.”"),
 ]): p["guide"] = g
@@ -163,8 +163,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="Missing start with ÷: multiply by 100 to go back: 59.4.", say="“The start is missing. What is the inverse of ÷ 100?”",
         ell="Frame: “The inverse of ÷ 100 is × 100.”", tier2="Function machine card: run it backwards.",
         watch="Writing 0.00594. Response: “You divided again. Check: does 0.00594 ÷ 100 give 0.594?”"),
-    _gd(point="Agree with Tiny: the inverse of ÷ 100 is × 100.", say="“Is Tiny using the inverse?”", ell="Frame: “Tiny is right because ___.”",
-        tier2="Check with the chart: 59.4 ÷ 100 = 0.594.", watch="Saying Tiny is wrong because the sign is ÷. Response: “The start is missing. We go back.”"),
+    _gd(point="Agree with Tariq: the inverse of ÷ 100 is × 100.", say="“Is Tariq using the inverse?”", ell="Frame: “Tariq is right because ___.”",
+        tier2="Check with the chart: 59.4 ÷ 100 = 0.594.", watch="Saying Tariq is wrong because the sign is ÷. Response: “The start is missing. We go back.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="★ Read the move: 1 place left is × 10.", steps="1. Find the 8 in both rows. 2. Count: 1 place. 3. Left is ×. 4. Write 1, left, 10.",
@@ -202,9 +202,9 @@ for p, g in zip(L["exit"], [
 
 add_intros(L,
     prereq=["In this problem we say how many places for × 100.", "In this problem we say which way for ÷ 10.", "In this problem we find what undoes × 100."],
-    ido=["In this problem we read the chart: × or ÷?", "In this problem we find the missing number in 6.2 × ? = 620.", "In this problem we find Ron's start number."],
+    ido=["In this problem we read the chart: × or ÷?", "In this problem we find the missing number in 6.2 × ? = 620.", "In this problem we find Rashid's start number."],
     wedo=["In this problem we read the chart: multiplied or divided?", "In this problem we find 2 missing numbers.",
-          "In this problem we find a start number.", "In this problem we check Tiny's idea."],
+          "In this problem we find a start number.", "In this problem we check Tariq's idea."],
     youdo=["In this problem we read the chart and complete.", "In this problem we find what 5.6 was multiplied by.",
            "In this problem we find what 72 was divided by.", "In this problem we choose the start number.", "In this problem we find 2 start numbers.",
            "In this problem we check if each equation is true.", "In this problem we check Mo's start number and explain.", "In this problem we work backwards through 2 steps."],
@@ -220,7 +220,7 @@ big_boxes(L)
 L["ido"][2]["wide"] = False
 L["ido"][2]["svg"] = chain([None, "4.32"], ["÷ 10"], fs=30, bh=80, gap=90, minw=100)
 L["youdo"][5]["wide"] = True
-L["wedo"].pop(3)  # Tiny check folded into the We Do 3 discussion; keeps 5 pages
+L["wedo"].pop(3)  # Tariq check folded into the We Do 3 discussion; keeps 5 pages
 L["youdo"].pop(6)  # Mo (divides again) is the We Do 3 misconception; 7 You Do keep the sheet at 5 pages
 L["ido"][1]["wide"] = False
 L["youdo"][5]["stars"] = 3   # true / false is the ★★★

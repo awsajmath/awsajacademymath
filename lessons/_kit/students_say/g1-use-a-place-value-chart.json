@@ -27,6 +27,6 @@
   "2d64c51901": "The *tens* digit / comes first. | 8 tens and 1 one / is [81]. / I circle [b)].",
   "1f712cf2c4": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
   "a7ddce8b7d": "60 is / 6 tens and *0 ones*. | [6] in Tens, / [0] in Ones.",
-  "9fe0469196": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Tiny is [correct]."
+  "24bddfca49": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Saad is [correct]."
  }
 }

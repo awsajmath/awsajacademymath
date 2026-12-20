@@ -1,0 +1,180 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 65 dh.",
+   "So the total is 65 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 5 = 65 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 65.",
+   "It is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
+ },
+ "warm-0": {
+  "goal": "We find: 4 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 6 ones from 40.",
+   "So 4 tens is 40. 6 more ones: 46."
+  ],
+  "why": "4 tens is 40. 6 more ones make 46.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 6 ones is 46."
+  ],
+  "answer": "4 tens and 6 ones is 46."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 10 and 11. It has gone past 10.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 10:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 10.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 10.",
+   "It is 10:30."
+  ],
+  "answer": "The time is 10:30."
+ },
+ "ido-0": {
+  "goal": "We find: how many groups, how many in each, and how many altogether.",
+  "steps": [
+   "Count the groups: 3.",
+   "Count in 1 group: 5. Every group has 5.",
+   "Count in 5s: 5, 10, 15.",
+   "So there are 3 equal groups of 5. There are 15 altogether."
+  ],
+  "why": "Every group has 5, so we count in 5s once for each group.",
+  "say": [
+   "Every plate has 5.",
+   "3 equal groups of 5.",
+   "5, 10, 15."
+  ],
+  "answer": "There are 3 equal groups of 5. There are 15 altogether.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how to describe the dice, and the addition.",
+  "steps": [
+   "There are 5 dice. Each die has 4 spots.",
+   "That is 5 equal groups of 4.",
+   "Make 1 jump of 4 for each die: 4, 8, 12, 16, 20.",
+   "So 5 equal groups of 4. 4 + 4 + 4 + 4 + 4 = 20."
+  ],
+  "why": "Each die is a group of 4, so we write one 4 for each die.",
+  "say": [
+   "Each die is a group of 4.",
+   "4, 8, 12, 16, 20.",
+   "20 altogether."
+  ],
+  "answer": "There are 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20."
+ },
+ "wedo-3": {
+  "goal": "We find: how to describe the bags, and the addition.",
+  "steps": [
+   "There are 4 bags. Each bag has 3.",
+   "That is 4 equal groups of 3.",
+   "Make 1 jump of 3 for each bag: 3, 6, 9, 12.",
+   "So 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
+  ],
+  "why": "Each bag is a group of 3, so we write one 3 for each bag.",
+  "say": [
+   "Each bag is a group of 3.",
+   "3, 6, 9, 12.",
+   "12 altogether."
+  ],
+  "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
+ },
+ "youdo-0": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the plates: 4.",
+   "Count in 1 plate: 3.",
+   "Check: every plate has 3.",
+   "So there are 4 equal groups of 3."
+  ],
+  "why": "Each plate is 1 group, and every plate has the same number.",
+  "say": [
+   "The plates are the groups.",
+   "Every plate has 3.",
+   "4 equal groups of 3."
+  ],
+  "answer": "There are 4 equal groups of 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many equal groups, and how many in each.",
+  "steps": [
+   "Count the bags: 4.",
+   "Count in 1 bag: 5.",
+   "Check: every bag has 5.",
+   "So there are 4 equal groups of 5."
+  ],
+  "why": "Each bag is 1 group, and every bag has the same number.",
+  "say": [
+   "The bags are the groups.",
+   "Every bag has 5.",
+   "4 equal groups of 5."
+  ],
+  "answer": "There are 4 equal groups of 5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: 57 + 36 = .",
+  "steps": [
+   "Write 57 over 36, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 57 + 36 = 93."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "7 + 6 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "5 + 3 + 1 = 9.",
+   "57 + 36 = 93."
+  ],
+  "answer": "57 + 36 = 93."
+ },
+ "wedo-2": {
+  "goal": "We find: 12 counters in 3 equal groups, how many in each.",
+  "steps": [
+   "Draw a bar for 12. Split it into 3 equal parts.",
+   "Deal 12 into the parts, 1 at a time. Each part is 4.",
+   "Check: 4 + 4 + 4 = 12.",
+   "So there are 3 equal groups of 4."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "3 equal parts.",
+   "Each part is 4.",
+   "3 equal groups of 4."
+  ],
+  "answer": "There are 3 equal groups of 4."
+ },
+ "youdo-3": {
+  "goal": "We find: how many coins in each group.",
+  "steps": [
+   "Draw a bar for 6. Split it into 3 equal parts.",
+   "Deal 6 into the parts, 1 at a time. Each part is 2.",
+   "Check: 2 + 2 + 2 = 6.",
+   "So there are 2 coins in each group."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "3 equal parts.",
+   "Each part is 2.",
+   "2 coins in each group."
+  ],
+  "answer": "There are 2 coins in each group."
+ }
+}

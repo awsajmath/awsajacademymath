@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Write the volume.", svg=J(400), work=fr("{B} mL"), a="400 mL"),
         dict(prompt="Write the volume.", svg=J(1600, maxv=2000, n=10, labels=[5, 10]), work=fr("{B} L {B} mL"), a="1 L 600 mL"),
         dict(prompt="Shade the jug to show 600 mL.", svg=J(None, n=5, labels="all", write=True), work="", a="Shade up to the 600 mL mark (the 3rd mark)."),
-        dict(prompt="Tiny says: “300 mL is more than 3 L.” Circle True or False.", svg=None, work=TF + fr("3 L = {B} mL"), a="False; 3,000"),
+        dict(prompt="Dhiyab says: “300 mL is more than 3 L.” Circle True or False.", svg=None, work=TF + fr("3 L = {B} mL"), a="False; 3,000"),
     ],
     youdo=[
         dict(wide=True, stars=1, prompt="Write the volume.", svg=J(300), work=fr("{B} mL"), a="300 mL"),
@@ -104,7 +104,7 @@ L["guide"] = guide(
                "<b>Writes 1,300 mL or 1.3 L:</b> “Say it: 1 L and 300 mL.”"],
     talk="Partner A counts the intervals, partner B says “each is ___ mL”. Together read the level.",
     wedo_watch=["<b>Shades to the 6th mark:</b> “Each mark is 200 mL. 200, 400, 600: the 3rd mark.”",
-                "<b>Agrees with Tiny:</b> “3 L is 3,000 mL. Which is more?”"],
+                "<b>Agrees with Dhiyab:</b> “3 L is 3,000 mL. Which is more?”"],
     stuck="Forced choice: “100 or 200 each?” then “How do you know?” Start with a 10-interval jug.",
     indep="Check every student's first ★ problem within 2 minutes. A measuring jug and water at a station. Read each question aloud.",
     skip="Protect: find the interval, read below 1 L, read “1 L and ___ mL”. Leave halfway marks and comparing jugs until reading is secure.",
@@ -146,7 +146,7 @@ attach(L, {
           "Frame: “The volume is 1 L and 600 mL.”", "Turn the scale into a number line.", "Writing 1 L 300 mL. Response: “Each interval is 200 mL.”", tools=[JG(1600, 2000, 200)]),
         N("In this problem we shade a jug.", "Each interval is 200 mL; 600 mL is the 3rd mark.", ["1,000 ÷ 5 = 200.", "Count 200, 400, 600.", "Shade up to that mark."],
           "Frame: “600 mL is 3 intervals.”", "Put a finger on each mark as you count.", "Shading to the 6th mark. Response: “Each mark is 200.”", tools=[JG(600, 1000, 200)]),
-        N("In this problem we check Tiny's idea.", "3 L is 3,000 mL, which is much more than 300 mL.", ["Change 3 L to mL: 3,000.", "Compare 300 and 3,000.", "Circle False."],
+        N("In this problem we check Dhiyab's idea.", "3 L is 3,000 mL, which is much more than 300 mL.", ["Change 3 L to mL: 3,000.", "Compare 300 and 3,000.", "Circle False."],
           "Frame: “3 L is 3,000 mL, so it is more.”", "Show a 3 L bottle and a cup.", "Circling True. Response: “Which unit is bigger?”", tools=[CV]),
     ],
     "youdo": [

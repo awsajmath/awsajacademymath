@@ -70,9 +70,9 @@ L = dict(
              notes="ASK: 'Where is 650?' (on the red halfway mark). SAY: 'Halfway goes to the next hundred, like 75 went to 80.' Students say: '650 rounded to the nearest 100 is 700.'"),
         dict(prompt="Round 31 to the nearest 100.", svg=half(0, 100, 31), work=RS(31), a="0 (31 is closer to 0 than 100)",
              notes="ASK: 'Which two hundreds is 31 between?' (0 and 100). 'Is 0 a multiple of 100?' (yes). '31 is before 50, so it rounds to 0.'"),
-        dict(prompt="Tiny says 523 rounded to the nearest 100 is 520. Is Tiny correct?", work=yes_no() + RS(523),
+        dict(prompt="Dhiyab says 523 rounded to the nearest 100 is 520. Is Dhiyab correct?", work=yes_no() + RS(523),
              a="No. 520 is the nearest 10. To the nearest 100 it is 500.",
-             notes="ASK: 'Does 520 end in 00?' (no). 'So it is not a multiple of 100.' 523 is between 500 and 600, before 550: 500. Partners say: 'Tiny rounded to the nearest 10.'"),
+             notes="ASK: 'Does 520 end in 00?' (no). 'So it is not a multiple of 100.' 523 is between 500 and 600, before 550: 500. Partners say: 'Dhiyab rounded to the nearest 10.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Round 230 to the nearest 100.", svg=half(200, 300, 230), work=RS(230), a="200"),
@@ -100,7 +100,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number rounds to the nearer multiple of 100, found on a number line between the two hundreds: “___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 100 is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the answer always ends in 00 (including 0). Mark halfway (…50) and round to the nearer hundred.</div>
 <h4>Key model</h4><p>A number line with the two hundreds and the halfway mark (…50) in red.</p>
-<h4>Avoid</h4><p>Rounding to the nearest 10 by mistake (Tiny: 341 → 340); looking at the ones digit; “round up / round down”.</p>""",
+<h4>Avoid</h4><p>Rounding to the nearest 10 by mistake (Dhiyab: 341 → 340); looking at the ones digit; “round up / round down”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, data, times, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The two hundreds either side: 270 is between 200 and 300.</li><li>Find the tens digit.</li><li>A multiple of 100 ends in 00.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot name the two hundreds a number lies between, stay here. Run the instructional assistant pre-teach (counting stick, before and after 125) before the main task.</div>""",
@@ -110,12 +110,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Name the two hundreds the number lies between.</li><li>Mark the halfway point (…50).</li><li>Count the jumps of 10 each way: fewer jumps is closer.</li><li>Confirm with the tens digit (0 to 4 back, 5 to 9 on).</li><li>Numbers under 50 round to 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rounds to the nearest 10:</b> “Nearest 100: which hundreds?”</li><li><b>432 → 402 or 332:</b> “The answer must end in 00. 432 is between 400 and 500.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names the two hundreds and points to the closer one; partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>40 cannot round to 0:</b> “40 is between 0 and 100, closer to 0.”</li><li><b>Tiny's 520:</b> “Does it end in 00?”</li></ul>
+<h4>Watch for</h4><ul><li><b>40 cannot round to 0:</b> “40 is between 0 and 100, closer to 0.”</li><li><b>Dhiyab's 520:</b> “Does it end in 00?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “300 or 400?” before “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Insist every answer ends in 00.</p>
 <h4>Skip if overloaded</h4><p>Protect: find two hundreds, place on the line, round to the nearer one. Leave the ★★★ limits (350 to 449) until the method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>713 is between 700 and 800: 700. Shows: the full method and stem.</li><li>44 → 0, 250 → 300. Shows: rounding to 0 and the halfway rule.</li></ul>
-<h4>Show call</h4><p>Show Tiny: “341 rounds to 340.” “Do you agree? Round to the nearest 100: prove it on a line.”</p>""",
+<h4>Show call</h4><p>Show Dhiyab: “341 rounds to 340.” “Do you agree? Round to the nearest 100: prove it on a line.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 100 is ___.”</p><h4>Support</h4><p>A 0 to 1,000 counting stick or number line marked in 100s.</p>""",
 }
@@ -149,8 +149,8 @@ for p, g in zip(L["wedo"], [
         tier2="Link to 75 → 80 from yesterday.", watch="Answering 600 or “both”. Response: “The rule: halfway goes to the next one.”"),
     _gd(point="Numbers under 50 round to 0.", say="“Is 0 a multiple of 100?”", ell="Frame: “31 is between 0 and 100.”", tier2="Point to 0 on the line.",
         watch="Saying it cannot be rounded, or 100. Response: “31 is before halfway, so 0.”"),
-    _gd(point="Tiny rounded to the nearest 10, not 100.", say="“Does 520 end in 00?”", student="“Tiny is wrong. 523 rounded to the nearest 100 is 500.”",
-        ell="Frame: “Tiny is wrong because ___.”", tier2="Draw a 500 to 600 line and mark 523.", watch="Agreeing with Tiny. Response: “Which hundreds is it between?”"),
+    _gd(point="Dhiyab rounded to the nearest 10, not 100.", say="“Does 520 end in 00?”", student="“Dhiyab is wrong. 523 rounded to the nearest 100 is 500.”",
+        ell="Frame: “Dhiyab is wrong because ___.”", tier2="Draw a 500 to 600 line and mark 523.", watch="Agreeing with Dhiyab. Response: “Which hundreds is it between?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="230 is before halfway: 200.", steps="1. The two hundreds: 200 and 300. 2. Before or after the red 250? 3. Before: 200.", tell="“Your answer must end in 00.”",
@@ -220,7 +220,7 @@ upgrade_all(L, "wedo", [
     ("In this problem we round 384 to the nearest 100.", S3, _nl(384, 300, 400)),
     ("In this problem we round 650. It is exactly halfway.", ["Find the 2 hundreds: 600 and 700.", "650 is on the halfway mark.", "Halfway goes to the next hundred: 700."], _nl(650, 600, 700)),
     ("In this problem we round 31 to the nearest 100.", ["Find the 2 hundreds: 0 and 100.", "31 is before 50.", "It rounds to 0."], _nl(31, 0, 100)),
-    ("In this problem we check Tiny. Tiny says 523 rounds to 520.", ["Does 520 end in 00? No.", "523 is between 500 and 600.", "Before 550: it rounds to 500."], _nl(523, 500, 600)),
+    ("In this problem we check Dhiyab. Dhiyab says 523 rounds to 520.", ["Does 520 end in 00? No.", "523 is between 500 and 600.", "Before 550: it rounds to 500."], _nl(523, 500, 600)),
 ])
 upgrade_all(L, "youdo", [
     ("In this problem we round 230 to the nearest 100.", None, _nl(230, 200, 300)),

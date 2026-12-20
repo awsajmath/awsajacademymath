@@ -1,0 +1,330 @@
+# tables-data: problem list for L5 (Write it pass)
+
+54 problems in 8 lessons (by grade: G1 7, G2 22, G3 1, G4 24). Template: lessons/player/cpa_types.js, tables-data. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+
+## g1-make-tally-charts
+- **youdo-4** (line): ★★ Find how many shapes there are in all. Write the number.
+  - M: Draw the table on paper. Lay a paper strip along the Total column.
+  - M: Put 6, 8 and 4 counters in its boxes. Push them all together and count.
+  - S: Find the Total column: 6, 8 and 4.
+  - S: The total is all the parts put together.
+  - S: So add 6 + 8 + 4 and write the total.
+
+## g1-tables
+- **wedo-0** (full): Find how many children chose tennis. children
+  - M: Draw the table on paper. Lay a paper strip along the tennis row.
+  - M: Slide your finger along the strip to the Children column. Read the box.
+  - S: Find tennis in the Sport column. Go across to the Children column.
+  - S: So read the number in that box and write it.
+- **wedo-2** (line): Find how many more chose football than tennis. more
+  - M: Make 2 rows of counters: 16 for football and 8 for tennis. Line them up.
+  - M: Count the counters with no partner.
+  - S: Find football and tennis in the table: football is 16 and tennis is 8.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 16 − 8 and write how many more.
+- **youdo-0** (line): ★ Find how many children chose banana.
+  - M: Draw the table on paper. Lay a paper strip along the banana row.
+  - M: Slide your finger along the strip to the Children column. Read the box.
+  - S: Find banana in the Fruit column. Go across to the Children column.
+  - S: So read the number in that box and write it.
+- **youdo-6** (line): ★★★ Find how many children there are in all. Write the number.
+  - M: Draw the table on paper. Lay a paper strip along the Children column.
+  - M: Put 7, 4, 9 and 5 counters in its boxes. Push them all together and count.
+  - S: Find the Children column: 7, 4, 9 and 5.
+  - S: The total is all the parts put together.
+  - S: So add 7 + 4 + 9 + 5 and write the total.
+- **exit-0** (pill): Find how many more chose chocolate than vanilla. more
+  - M: Make 2 rows of counters: 13 for chocolate and 7 for vanilla. Line them up.
+  - M: Count the counters with no partner.
+  - S: Find chocolate and vanilla in the table: chocolate is 13 and vanilla is 7.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 13 − 7 and write how many more.
+- **youdo-4** (line): ★★ Find how many more chose orange than banana. more
+  - M: Make 2 rows of counters: 9 for orange and 4 for banana. Line them up.
+  - M: Count the counters with no partner.
+  - S: Find orange and banana in the table: orange is 9 and banana is 4.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 9 − 4 and write how many more.
+
+## g2-record-the-measurement-data-in-a-table
+- **pre-0** (quick): Read the table. How many toys does Noor have?
+  - S: Find Noor in the Name column. Go across to the Toys column.
+- **ido-2** (full): 4 children measure the same book. Count the children who write 9 inches. children
+  - M: Write each length from the table on a card. Put the cards with 9 in a pile.
+  - M: Count the cards in the pile.
+  - S: Look down the Length column. Find each 9.
+  - S: Touch each 9 and count.
+  - S: So write how many children.
+- **wedo-2** (line): Count the pencils that are 7 inches long. pencils
+  - M: Write each length from the table on a card. Put the cards with 7 in a pile.
+  - M: Count the cards in the pile.
+  - S: Look down the Length column. Find each 7.
+  - S: Touch each 7 and count.
+  - S: So write how many pencils.
+- **wedo-3** (line): The lengths are 6, 4, 6, 5, 6 inches. Complete the table.
+  - M: Write each length on a sticky note: 6, 4, 6, 5, 6.
+  - M: Put each note in the row with the same number. Count the notes in each row.
+  - S: The lengths are 6, 4, 6, 5, 6. The table has a row for each length.
+  - S: Start with 4. Find each 4 in the list and count. Then do the same for each row.
+  - S: So write how many of each length in the table.
+- **youdo-6** (line): ★★★ 5 children measure the same desk. Find the length that most children write. inches
+  - M: Write each length on a card. Put the cards with the same number in one pile.
+  - M: Find the tallest pile.
+  - S: Look down the Length column: 24, 25, 24, 24, 23.
+  - S: Count how many times each length is there.
+  - S: So write the length that the most children write.
+- **youdo-2** (line): ★ Find the length of the marker. inches
+  - M: Draw the table on paper. Lay a paper strip along the marker row.
+  - M: Slide your finger along the strip to the Length column. Read the box.
+  - S: Find marker in the Object column. Go across to the Length column.
+  - S: So read the number in that box and write it.
+- **youdo-4** (line): ★★ The lengths are 3, 5, 3, 4, 3 inches. Complete the table.
+  - M: Write each length on a sticky note: 3, 5, 3, 4, 3.
+  - M: Put each note in the row with the same number. Count the notes in each row.
+  - S: The lengths are 3, 5, 3, 4, 3. The table has a row for each length.
+  - S: Start with 3. Find each 3 in the list and count. Then do the same for each row.
+  - S: So write how many of each length in the table.
+- **youdo-5** (line): ★★ Find how much longer Mariam's ribbon is than Hamad's ribbon. inches
+  - M: Make 2 rows of counters: 8 for Mariam and 6 for Hamad. Line them up.
+  - M: Count the counters with no partner.
+  - S: Find Mariam and Hamad in the table: Mariam is 8 and Hamad is 6.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 8 − 6 and write how much longer.
+- **youdo-7** (line): ★★★ Find how much shorter the crayon is than the pencil. inches
+  - M: Make 2 rows of counters: 7 for pencil and 4 for crayon. Line them up.
+  - M: Count the counters with no partner.
+  - S: Find pencil and crayon in the table: pencil is 7 and crayon is 4.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 7 − 4 and write how much shorter.
+
+## g2-show-measurement-data-on-a-line-plot
+- **pre-0** (quick): Read the table. How long is the pencil?
+  - S: Find pencil in the Object column. Go across to the Length column.
+
+## g2-two-way-tables
+- **ido-0** (full): How many girls chose Run? girls
+  - M: Draw the table on paper. Lay one paper strip along the Run row and one down the Girls column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Run row.
+  - S: Find the Girls column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **ido-1** (full): Find the total for Swim.
+  - M: Draw the table on paper. Lay a paper strip along the Swim row.
+  - M: Put 5 and 4 counters in its boxes. Push them all together and count.
+  - S: Find the Swim row: 5 and 4.
+  - S: The total is all the parts put together.
+  - S: So add 5 + 4 and write the total.
+- **ido-2** (full): Find the missing number.
+  - M: Draw the table on paper. Lay a paper strip along the Car row.
+  - M: Count out 10 counters for the total. Take away 5. Count the counters left.
+  - S: Look at the Car row. 10 is the total. 5 is the part we know.
+  - S: Take the parts away from the total.
+  - S: So work out 10 − 5 and write the missing number.
+- **wedo-0** (full): How many boys chose Football? boys
+  - M: Draw the table on paper. Lay one paper strip along the Football row and one down the Boys column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Football row.
+  - S: Find the Boys column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **wedo-1** (line): Find the totals.
+  - M: Draw the table on paper. Lay a paper strip along the Football row.
+  - M: Put 12 and 8 counters in the boxes of the strip. Push them together and count.
+  - S: There are 2 boxes to find. Each one has a row or a column with a total.
+  - S: The Football box under Total: look at the Football row. Work out 12 + 8.
+  - S: The Tennis box under Total: look at the Tennis row. Work out 5 + 9.
+  - S: So work out each one and write the missing numbers in the table.
+- **wedo-3** (line): How many more chose Football than Tennis? more
+  - M: Make 2 rows of counters: 20 for Football and 14 for Tennis. Line them up.
+  - M: Count the counters with no partner.
+  - S: Find Football and Tennis in the table: the Football total is 20 and the Tennis total is 14.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 20 − 14 and write how many more.
+- **youdo-0** (line): ★ How many girls chose Blue? girls
+  - M: Draw the table on paper. Lay one paper strip along the Blue row and one down the Girls column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Blue row.
+  - S: Find the Girls column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **youdo-3** (line): ★★ Complete the table.
+  - M: Draw the table on paper. Lay a paper strip along the Walk row.
+  - M: Put 6 and 4 counters in the boxes of the strip. Push them together and count.
+  - S: There are 2 boxes to find. Each one has a row or a column with a total.
+  - S: The Walk box under Total: look at the Walk row. Work out 6 + 4.
+  - S: The Bus box under Class A: look at the Bus row. Work out 8 − 5.
+  - S: So work out each one and write the missing numbers in the table.
+- **exit-0** (pill): How many more children chose Football than Rugby? more
+  - M: Draw 2 bars: 40 for Football and 20 for Rugby. Start them at the same place.
+  - M: The extra part of the long bar is the difference.
+  - S: Find Football and Rugby in the table: the Football total is 40 and the Rugby total is 20.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 40 − 20 and write how many more.
+- **youdo-1** (line): ★ How many children in Class 2 chose Banana? children
+  - M: Draw the table on paper. Lay one paper strip along the Banana row and one down the Class 2 column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Banana row.
+  - S: Find the Class 2 column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **youdo-2** (line): ★ Find the total for Apple.
+  - M: Draw the table on paper. Lay a paper strip along the Apple row.
+  - M: Put 7 and 5 counters in its boxes. Push them all together and count.
+  - S: Find the Apple row: 7 and 5.
+  - S: The total is all the parts put together.
+  - S: So add 7 + 5 and write the total.
+- **youdo-4** (line): ★★ Find the missing number.
+  - M: Draw the table on paper. Lay a paper strip along the Bike row.
+  - M: Count out 7 counters for the total. Take away 3. Count the counters left.
+  - S: Look at the Bike row. 7 is the total. 3 is the part we know.
+  - S: Take the parts away from the total.
+  - S: So work out 7 − 3 and write the missing number.
+
+## g3-interpret-charts
+- **youdo-7** (line): ★★★ Use the table. How many children in all?
+  - M: Draw the table on paper. Lay a paper strip along the Children column.
+  - M: Draw a bar model: the parts are 6, 11, 3 and 9. The whole is the total.
+  - S: Find the Children column: 6, 11, 3 and 9.
+  - S: The total is all the parts put together.
+  - S: So add 6 + 11 + 3 + 9 and write the total.
+
+## g4-read-and-interpret-tables
+- **pre-0** (quick): How many children chose banana?
+  - S: Find banana in the Fruit column. Go across to the Children column.
+- **ido-0** (full): Find how many people swim on Thursday. people
+  - M: Draw the table on paper. Lay a paper strip along the Thu row.
+  - M: Slide your finger along the strip to the Swimmers column. Read the box.
+  - S: Find Thu in the Day column. Go across to the Swimmers column.
+  - S: So read the number in that box and write it.
+- **ido-1** (full): 103 people swim on the weekend (Fri and Sat). Find how many swim on Friday. people
+  - M: Draw the table on paper. Lay a paper strip on each row from Fri to Sat.
+  - M: Draw a bar for all 103. Mark the parts you know. The part left is Fri.
+  - S: Fri and Sat make 103 people in all. Fri is the one we do not know.
+  - S: Sat is 41. Take it away from 103.
+  - S: So subtract 103 − 41 and write the number of people on Fri.
+- **wedo-1** (line): Find how many Grade 2 children are in the table. children
+  - M: Draw the table on paper. Lay a paper strip along the Grade 2 column.
+  - M: Draw a bar model: the parts are 5, 32, 18 and 3. The whole is the total.
+  - S: Find the Grade 2 column: 5, 32, 18 and 3.
+  - S: The total is all the parts put together.
+  - S: So add 5 + 32 + 18 + 3 and write the total.
+- **wedo-3** (line): The canteen sold 145 lunches from Sunday to Thursday. Find the lunches on Thursday. lunches
+  - M: Draw the table on paper. Lay a paper strip on each row from Sun to Thu.
+  - M: Draw a bar for all 145. Mark the parts you know. The part left is Thu.
+  - S: Sun to Thu make 145 lunches in all. Thu is the one we do not know.
+  - S: Add the days you know: 23 + 18 + 26 + 27.
+  - S: So subtract that sum from 145 and write the number of lunches on Thu.
+- **youdo-0** (line): ★ Find the books on Tuesday. books
+  - M: Draw the table on paper. Lay a paper strip along the Tuesday row.
+  - M: Slide your finger along the strip to the Books column. Read the box.
+  - S: Find Tuesday in the Day column. Go across to the Books column.
+  - S: So read the number in that box and write it.
+- **youdo-3** (line): ★★ Find how many children are in class 4B. children
+  - M: Draw the table on paper. Lay a paper strip along the 4B row.
+  - M: Draw a bar model: the parts are 14 and 11. The whole is the total.
+  - S: Find the 4B row: 14 and 11.
+  - S: The total is all the parts put together.
+  - S: So add 14 + 11 and write the total.
+- **exit-0** (pill): Find how many more children chose blue than red. more children
+  - M: Draw 2 bars: 17 for blue and 3 for red. Start them at the same place.
+  - M: The extra part of the long bar is the difference.
+  - S: Find blue and red in the table: blue is 17 and red is 3.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 17 − 3 and write how many more.
+- **youdo-2** (line): ★ Find how many more books on Thursday than on Sunday. more books
+  - M: Draw 2 bars: 30 for Thursday and 14 for Sunday. Start them at the same place.
+  - M: The extra part of the long bar is the difference.
+  - S: Find Thursday and Sunday in the table: Thursday is 30 and Sunday is 14.
+  - S: Compare: the extra part is what we find.
+  - S: So subtract 30 − 14 and write how many more.
+- **youdo-5** (line): ★★ Find how many children saw more than 3 birds. children
+  - M: Draw the table on paper. Lay a paper strip on each row after 3.
+  - M: Put counters for the numbers in those rows. Count them all.
+  - S: More than 3 birds means the "4" and "5 or more" rows.
+  - S: Those rows have 2 and 3 children.
+  - S: So add 2 + 3 and write how many children.
+
+## g4-two-way-tables
+- **pre-0** (quick): Blue pencils:
+  - S: Find the Pencils row and the Blue column. Look where they meet.
+- **ido-0** (full): How many girls go to Art club? girls
+  - M: Draw the table on paper. Lay one paper strip along the Art row and one down the Girls column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Art row.
+  - S: Find the Girls column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **ido-1** (full): Find the missing number a. a = 20 − 14 =
+  - M: Draw the table on paper. Lay a paper strip along the Football row.
+  - M: Draw a bar model: the whole is 20. Mark the part you know. The part left is missing.
+  - S: Look at the Football row. 20 is the total. 14 is the part we know.
+  - S: Take the parts away from the total.
+  - S: So work out 20 − 14 and write a.
+- **ido-2** (full): Find the missing total b. b = 14 + 5 =
+  - M: Draw the table on paper. Lay a paper strip along the Boys column.
+  - M: Draw a bar model: the parts are 14 and 5. The whole is the total.
+  - S: Look at the Boys column. The total is all the parts: 14 and 5.
+  - S: Add the parts to find the total.
+  - S: So work out 14 + 5 and write b.
+- **wedo-0** (full): How many girls go by car? girls
+  - M: Draw the table on paper. Lay one paper strip along the Girls row and one down the Car column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Girls row.
+  - S: Find the Car column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **wedo-1** (line): Find a and b. a = 25 − 12 = b = 15 + =
+  - M: Draw the table on paper. Lay a paper strip along the Class 4B row.
+  - M: Draw a bar model: the whole is 25. Mark the part you know. The part left is missing.
+  - S: There are 2 boxes to find. Each one has a row or a column with a total.
+  - S: a: look at the Class 4B row. a = 25 − 12.
+  - S: b: look at the Total row. b = 49 − 21.
+  - S: So work out a and b and write them.
+- **wedo-3** (line): Complete the table.
+  - M: Draw the table on paper. Lay a paper strip along the Boys row.
+  - M: Draw a bar model: the whole is 24. Mark the part you know. The part left is missing.
+  - S: There are 3 boxes to find. Each one has a row or a column with a total.
+  - S: The Boys box under Walk: look at the Boys row. Work out 24 − 16.
+  - S: The Girls box under Bus: look at the Girls row. Work out 26 − 11.
+  - S: The Total box under Walk: look at the Total row. Work out 50 − 31.
+  - S: So work out each one and write the missing numbers in the table.
+- **youdo-0** (line): ★ How many children in Grade 4 like bananas?
+  - M: Draw the table on paper. Lay one paper strip along the Grade 4 row and one down the Banana column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Grade 4 row.
+  - S: Find the Banana column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **youdo-1** (line): ★ How many children like apples altogether?
+  - M: Draw the table on paper. Lay a paper strip along the Apple column and one along the Total row.
+  - M: The box under both strips is the total.
+  - S: Find the Apple column. The Total box at its end is all of them.
+  - S: It is the same as 22 + 16.
+  - S: So read the Total box and write the number.
+- **youdo-2** (line): ★ Find the missing number a. a = 30 − 21 =
+  - M: Draw the table on paper. Lay a paper strip along the Boys row.
+  - M: Draw a bar model: the whole is 30. Mark the part you know. The part left is missing.
+  - S: Look at the Boys row. 30 is the total. 21 is the part we know.
+  - S: Take the parts away from the total.
+  - S: So work out 30 − 21 and write a.
+- **youdo-3** (line): ★★ Find the missing number b. b =
+  - M: Draw the table on paper. Lay a paper strip along the Girls row.
+  - M: Draw a bar model: the whole is 30. Mark the part you know. The part left is missing.
+  - S: Look at the Girls row. 30 is the total. 6 is the part we know.
+  - S: Take the parts away from the total.
+  - S: So work out 30 − 6 and write b.
+- **youdo-4** (line): ★★ Find a and b. a = b =
+  - M: Draw the table on paper. Lay a paper strip along the Class 4B row.
+  - M: Draw a bar model: the whole is 26. Mark the part you know. The part left is missing.
+  - S: There are 2 boxes to find. Each one has a row or a column with a total.
+  - S: a: look at the Class 4B row. a = 26 − 10.
+  - S: b: look at the Total row. b = 45 − 18.
+  - S: So work out a and b and write them.
+- **exit-0** (pill): How many boys go by bus? boys
+  - M: Draw the table on paper. Lay one paper strip along the Boys row and one down the Bus column.
+  - M: The box under both strips is the one to read.
+  - S: Find the Boys row.
+  - S: Find the Bus column. Look where the row and the column meet.
+  - S: So read the number in that box and write it.
+- **exit-1** (pill): Find a and b. a = b =
+  - M: Draw the table on paper. Lay a paper strip along the Girls row.
+  - M: Draw a bar model: the whole is 22. Mark the part you know. The part left is missing.
+  - S: There are 2 boxes to find. Each one has a row or a column with a total.
+  - S: a: look at the Girls row. a = 22 − 9.
+  - S: b: look at the Total row. b = 42 − 22.
+  - S: So work out a and b and write them.

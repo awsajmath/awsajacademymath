@@ -35,10 +35,10 @@ L = dict(
              work=eqn("371 + 263 = {B}"),
              a="Ones 4 · Tens 13 tens = 1 hundred 3 tens · Hundreds 3 + 2 + 1 = 6 · 634 points",
              notes="THINK ALOUD: 'Ones first: 1 + 3 = 4.' 'Tens: 7 tens + 6 tens = 13 tens. Exchange 10 tens for 1 hundred.' Move 10 counters out, put one 100 counter in the hundreds. Write 3 in the tens, a small 1 under the hundreds. 'Hundreds: 3 + 2 + 1 = 6. 634 points.' Stress: add the new hundred."),
-        dict(prompt="Tiny says 257 + 161 = 318. Is Tiny correct?", svg=side(speech("Tiny", "257 + 161 = 318", 210), colm("257", "161")),
+        dict(prompt="Majid says 257 + 161 = 318. Is Majid correct?", svg=side(speech("Majid", "257 + 161 = 318", 210), colm("257", "161")),
              work=yes_no() + eqn("257 + 161 = {B}"),
              a="No. 5 tens + 6 tens = 11 tens: exchange. 2 + 1 + 1 = 4 hundreds. 257 + 161 = 418",
-             notes="ASK: 'How many tens? 5 + 6 = 11 tens.' SAY: 'Tiny wrote 1 ten but forgot the hundred from the exchange.' Show 11 ten counters, swap 10 for a hundred. '2 + 1 + 1 = 4 hundreds. 418, not 318.'"),
+             notes="ASK: 'How many tens? 5 + 6 = 11 tens.' SAY: 'Majid wrote 1 ten but forgot the hundred from the exchange.' Show 11 ten counters, swap 10 for a hundred. '2 + 1 + 1 = 4 hundreds. 418, not 318.'"),
     ],
     wedo=[
         dict(prompt="Use place value counters. Work out 254 + 162.", svg=side(pvc([(2, 5, 4), (1, 6, 2)]), colm("254", "162")),
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=1, prompt="Work out.", work=eqn("392 + 144 = {B}"), a="536"),
         dict(stars=2, prompt="Omar has 248 stickers. Mariam has 390. How many altogether?",
              work=eqn("248 + 390 = {B}"), a="638 stickers"),
-        dict(stars=2, prompt="Tiny says: 345 + 258 only has an exchange in the ones. Is Tiny correct?",
+        dict(stars=2, prompt="Amal says: 345 + 258 only has an exchange in the ones. Is Amal correct?",
              work=yes_no() + eqn("345 + 258 = {B}"), a="No. 13 ones and 10 tens: 2 exchanges. 603"),
         dict(stars=2, prompt="Where is the exchange? Write each addition in the table.", svg=sorter(["134 + 209", "482 + 283", "375 + 215", "794 + 114"]), work="",
              a="Across a 10: 134 + 209, 375 + 215 · Across a 100: 482 + 283, 794 + 114"),
@@ -94,7 +94,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 tens for 1 hundred</li><li><b>hundred</b> = 10 tens</li><li><b>column</b> = the ones, tens or hundreds place</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column do we add first? Why the ones?”</li><li>“Do you have 10 or more tens? Then exchange.”</li><li>“Where does the new hundred go? Did you add it?”</li></ul>
 <h4>Routine</h4><p>Read it, build it, add a column, exchange, write the small 1, say it. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Make both numbers in the chart.</li><li>Add the ones: 10 or more? (Not today in 243 + 172.)</li><li>Add the tens: 11 tens. Ring 10 rods, swap for 1 flat.</li><li>Write 1 ten; write a small 1 under the hundreds.</li><li>Add the hundreds with the new one.</li><li>Then counters (371 + 263) and Tiny's mistake.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Make both numbers in the chart.</li><li>Add the ones: 10 or more? (Not today in 243 + 172.)</li><li>Add the tens: 11 tens. Ring 10 rods, swap for 1 flat.</li><li>Write 1 ten; write a small 1 under the hundreds.</li><li>Add the hundreds with the new one.</li><li>Then counters (371 + 263) and Majid's mistake.</li></ol>
 <h4>Watch for</h4><ul><li><b>Forgets the new hundred:</b> “You made a new hundred. Add it.”</li><li><b>Writes the 1 in the wrong column:</b> “10 tens make 1 hundred. The 1 goes under the hundreds.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A moves the counters and says “10 or more?”, partner B writes the column; swap.</p>
 <h4>Watch for</h4><ul><li><b>Two small 1s (637 + 295):</b> name each one: “this 1 is 1 ten, this 1 is 1 hundred.”</li><li><b>Checks only the ones:</b> “Ask at every column.”</li></ul>
@@ -137,11 +137,11 @@ for p, g in zip(L["ido"], [
         ell="Point to the 10 counters, then the hundreds column, then speak.",
         tier2="Move 10 counters out and put one 100 counter in.",
         watch="Forgetting the new hundred (534). Response: “3 + 2 + 1. Add the new hundred.”"),
-    _gd(point="Find Tiny's mistake: the exchange was not added.", say="“How many tens? Did Tiny add the new hundred?”",
-        student="“Tiny is wrong. 11 tens is 1 hundred 1 ten, so the answer is 418.”",
-        ell="Frame: “Tiny is not correct because ___.”",
+    _gd(point="Find Majid's mistake: the exchange was not added.", say="“How many tens? Did Majid add the new hundred?”",
+        student="“Majid is wrong. 11 tens is 1 hundred 1 ten, so the answer is 418.”",
+        ell="Frame: “Majid is not correct because ___.”",
         tier2="Build 257 + 161 with counters and count the tens.",
-        watch="Agreeing with Tiny. Response: “Count the tens: 5 + 6. Is that 10 or more?”"),
+        watch="Agreeing with Majid. Response: “Count the tens: 5 + 6. Is that 10 or more?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Counters and columns together: 11 tens.", say="“Ones: 10 or more? Tens: 10 or more?”",
@@ -194,9 +194,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Check every column: two exchanges.",
         steps="1. Ones: 5 + 8 = 13. Exchange. 2. Tens: 4 + 5 + 1 = 10. Exchange. 3. Hundreds: 3 + 2 + 1 = 6.",
         tell="“The tens are 4 + 5 + 1. Look again at the tens.”",
-        ell="Frame: “Tiny is not correct because the tens make ___.”",
+        ell="Frame: “Amal is not correct because the tens make ___.”",
         tier2="Make it with counters, one column at a time.",
-        watch="Agreeing with Tiny (forgets the new ten). Response: “4 + 5 + 1. Is that 10?”",
+        watch="Agreeing with Amal (forgets the new ten). Response: “4 + 5 + 1. Is that 10?”",
         reveals="Whether the student checks the tens after the ones exchange."),
     _gd(point="Sort by where the exchange is.",
         steps="1. Look at the ones: 10 or more? Across a 10. 2. Look at the tens: 10 or more? Across a 100.",
@@ -248,19 +248,19 @@ upgrade(L, {
     "prereq": [E("In this problem we add tens.", {"k": "bundles", "tens": 13, "ones": 0}), E("In this problem we exchange 10 tens for 1 hundred.", pvx(130)),
                E("In this problem we add with an exchange in the ones.", col("+", 156, 128))],
     "ido": [E("In this problem we add with base 10.", pvx(243), col("+", 243, 172)), E("In this problem Omar and Mariam score points.", col("+", 371, 263)),
-            E("In this problem we check Tiny's answer.", col("+", 257, 161))],
+            E("In this problem we check Majid's answer.", col("+", 257, 161))],
     "wedo": [E("In this problem we add with counters.", pvx(254), col("+", 254, 162)), E("In this problem we find where the exchange is.", pvx(365)),
              E("In this problem we count 2 exchanges.", col("+", 637, 295)), E("In this problem we find missing digits.", col("+", 346, 281))],
     "youdo": [E("In this problem we complete a column addition.", col("+", 281, 436)), E("In this problem we use a chart, then columns.", pvx(187), col("+", 187, 471)),
               E("In this problem we add on grid paper.", col("+", 392, 144)), E("In this problem we add 2 sets of stickers.", col("+", 248, 390)),
-              E("In this problem we check Tiny's idea.", col("+", 345, 258)), E("In this problem we sort by the exchange.", pvx(482)),
+              E("In this problem we check Amal's idea.", col("+", 345, 258)), E("In this problem we sort by the exchange.", pvx(482)),
               E("In this problem we find missing digits.", col("+", 466, 253)), E("In this problem we add 2 scores in 2 steps.", col("+", 277, 114), col("+", 277, 391))],
     "exit": [E("In this problem we add across a hundred.", col("+", 284, 135)), E("In this problem we decide true or false.", col("+", 245, 356))],
 }, WARM4, "In this lesson we will add two 3-digit numbers. When the tens make 10 or more, we exchange 10 tens for 1 hundred.",
    "Use rods for 90 + 40; draw 5 groups of 6; point to each corner of a paper triangle; count coins from the biggest.")
 for _sec in ("ido", "wedo"):
     for _p in L[_sec]: _p.setdefault("multistep", False)
-L["wedo"].append(L["ido"].pop(2))   # the Tiny check becomes the last We Do (2 modeled I Do keep the sheet in its cap)
+L["wedo"].append(L["ido"].pop(2))   # the Majid check becomes the last We Do (2 modeled I Do keep the sheet in its cap)
 
 
 # ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
@@ -287,7 +287,7 @@ close_gaps(L, {
           "“Count the exchanges.”", [COL("+", 637, 295), PV(637)]),
         S(["Build 346 with counters.", "Add counters until you have 627. Count what you added in each column."], ["Fill one column at a time, ones first."],
           "“What makes 7 ones? What makes 12 tens?”", [COL("+", 346, 281), PV(346)]),
-        S(["Build 257 and 161. 11 tens: swap for 1 flat.", "4 hundreds, not 3: 418."], ["Draw Tiny's column. Write the small 1 under the hundreds."],
+        S(["Build 257 and 161. 11 tens: swap for 1 flat.", "4 hundreds, not 3: 418."], ["Draw Majid's column. Write the small 1 under the hundreds."],
           "“Where did the new hundred go?”", [COL("+", 257, 161), PV(257)]),
     ],
     "youdo": [
@@ -432,14 +432,14 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='The tens make 13, so it is across a ___.', correct_when='Says it (or points while the adult says it): Across a 10: 438 + 245, 527 + 216 · Across a 100: 365 + 172, 281 + 446', tool={'k': 'base10', 'a': 365, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 637 + 295 with your number cards.', choices=[931, 932, 933], answer=932, correct_when='Shows 932 (number cards, arrow cards or base ten): 2 exchanges: 12 ones, 13 tens · 637 + 295 = 932', tool={'k': 'base10', 'a': 637, 'b': 295, 'op': '+'}),
         dict(mode='say', prompt='Tell me the missing digits.', frame='The missing digits are ___ and ___.', correct_when='Says them (or holds up the digit cards): Ones: 6 + 1 = 7 · Tens: 4 + 8 = 12 · 346 + 281 = 627', tool={'k': 'base10', 'a': 346, 'b': 281, 'op': '+'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 5 tens + 6 tens = 11 tens: exchange. 2 + 1 + 1 = 4 hundreds. 257 + 161 = 418', tool={'k': 'base10', 'a': 257, 'b': 161, 'op': '+'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Majid correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 5 tens + 6 tens = 11 tens: exchange. 2 + 1 + 1 = 4 hundreds. 257 + 161 = 418', tool={'k': 'base10', 'a': 257, 'b': 161, 'op': '+'}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[716, 717, 718], answer=717, correct_when='Shows 717 (number cards, arrow cards or base ten): 717', tool={'k': 'base10', 'a': 281, 'b': 436, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 187 + 471 with your number cards.', choices=[657, 658, 659], answer=658, correct_when='Shows 658 (number cards, arrow cards or base ten): 15 tens: exchange · 658', tool={'k': 'pvchart', 'digits': 187}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 392 + 144 with your number cards.', choices=[535, 536, 537], answer=536, correct_when='Shows 536 (number cards, arrow cards or base ten): 536', tool={'k': 'base10', 'a': 392, 'b': 144, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 248 + 390 with your number cards.', choices=[637, 638, 639], answer=638, correct_when='Shows 638 (number cards, arrow cards or base ten): 638 stickers', tool={'k': 'base10', 'a': 248, 'b': 390, 'op': '+'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 13 ones and 10 tens: 2 exchanges. 603', tool={'k': 'base10', 'a': 345, 'b': 258, 'op': '+'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Amal correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 13 ones and 10 tens: 2 exchanges. 603', tool={'k': 'base10', 'a': 345, 'b': 258, 'op': '+'}),
         dict(mode='say', prompt='Tell me your answer.', frame='Across a 10: 134 + 209, 375 + ___.', correct_when='Says it (or points while the adult says it): Across a 10: 134 + 209, 375 + 215 · Across a 100: 482 + 283, 794 + 114', tool={'k': 'base10', 'a': 482, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The missing digits are ___ and ... and ....', 'choices': [465, 466, 467], 'answer': 466, 'card': 'number'}, {'prompt': 'The missing digits are 466 and ___ and ....', 'choices': [252, 253, 254], 'answer': 253, 'card': 'number'}, {'prompt': 'The missing digits are 466 and 253 and ___.', 'choices': [718, 719, 720], 'answer': 719, 'card': 'number'}], correct_when='Says them (or holds up the digit cards): 466 + 253 = 719 (6, 5, 7)', tool={'k': 'base10', 'a': 466, 'b': 253, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 277 + 114 with your number cards.', choices=[390, 391, 392], answer=391, correct_when='Shows 391 (number cards, arrow cards or base ten): Second turn 391 · 277 + 391 = 668 points', tool={'k': 'base10', 'a': 277, 'b': 114, 'op': '+'}),

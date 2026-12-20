@@ -1,6 +1,6 @@
 """G5 · Add and subtract simple fractions. WRM Y6 Autumn Block 3 (Fractions A) Step 5.
 Sources: the step's Guide D teaching guide, teaching slides (same denominator flashback 7/9 − 4/9; 1/5 + 3/10 on a bar;
-7/12 − 1/4 and 7/12 + 1/4 on bar models; 3/8 + ?/24 = 13/24; 1/2 − 3/16 − 1/4; Tiny's 3/5 + 1/15 = 4/20) and worksheet
+7/12 − 1/4 and 7/12 + 1/4 on bar models; 3/8 + ?/24 = 13/24; 1/2 − 3/16 − 1/4; Joud's 3/5 + 1/15 = 4/20) and worksheet
 (add, subtract, difference, part-whole, juice). One denominator is a multiple of the other; no mixed numbers yet.
 Pictures are our own: fraction bars of the same length; for subtraction the parts taken away are crossed out."""
 from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
@@ -46,7 +46,7 @@ L = dict(
         pas((1, 3), (1, 6), a="2/6 + 1/6 = 3/6 = 1/2"),
         pas((5, 8), (1, 4), "−", a="5/8 − 2/8 = 3/8"),
         dict(prompt="Find the missing numerator.", svg=E((3, 8), "+", (None, 24), "=", (13, 24), fs=46), a="4 (3/8 = 9/24; 9/24 + 4/24 = 13/24)"),
-        dict(prompt="Tiny says 3/5 + 1/15 = 4/20. Is Tiny right?", svg=col(E((3, 5), "+", (1, 15), "=", (None, 15), fs=38), E("=", (None, None), fs=38), gap=4),
+        dict(prompt="Joud says 3/5 + 1/15 = 4/20. Is Joud right?", svg=col(E((3, 5), "+", (1, 15), "=", (None, 15), fs=38), E("=", (None, None), fs=38), gap=4),
              work=choices(["Yes", "No"]), a="No. 9/15 + 1/15 = 10/15 = 2/3."),
     ],
     youdo=[
@@ -88,12 +88,12 @@ L["guide"] = guide(
     route=["1/5 + 3/10 on bars: 2/10 + 3/10 = 5/10 = 1/2.", "7/12 − 1/4: 1/4 = 3/12, cross out 3: 4/12 = 1/3.", "7/12 + 1/4 = 10/12 = 5/6."],
     ido_watch=["<b>Adding tops and bottoms</b> (1/2 + 1/4 = 2/6): “Do the parts change size? No.”", "<b>Not simplifying</b> (4/12): “Any common factor?”"],
     talk="Partner A changes one fraction, partner B adds or subtracts; together simplify. Stem: “I change ___ to ___.”",
-    wedo_watch=["<b>Changing only the numerator</b>: “× top and bottom.”", "<b>Agreeing with Tiny</b> (4/20): “15 is a multiple of 5. Change 3/5.”"],
+    wedo_watch=["<b>Changing only the numerator</b>: “× top and bottom.”", "<b>Agreeing with Joud</b> (4/20): “15 is a multiple of 5. Change 3/5.”"],
     stuck="Forced choice: “Same denominator, or do we change one?” Then ask why.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and a multiplication chart on the tables.",
     skip="Protect: the bar model, change one fraction, add or subtract, simplify. Leave the three fractions and the part-whole problem for later.",
     exits=["1/3 + 7/12 = 4/12 + 7/12 = 11/12. Shows: changes one fraction and adds.", "3/4 − 5/8 = 6/8 − 5/8 = 1/8. Shows: changes one fraction and subtracts."],
-    show="Show Tiny's 3/5 + 1/15 = 4/20. “Explain the mistake. Find the right answer.” (9/15 + 1/15 = 10/15 = 2/3.)",
+    show="Show Joud's 3/5 + 1/15 = 4/20. “Explain the mistake. Find the right answer.” (9/15 + 1/15 = 10/15 = 2/3.)",
     stems="“I change ___ to ___.” · “___ + ___ = ___.” · “In its simplest form it is ___.”",
     support="Fraction strips, the Fraction bar tool, multiplication chart.",
 )
@@ -129,8 +129,8 @@ finish(L, {
         n_gen("We find the missing numerator.", "3/8 = 9/24. 9/24 + ___/24 = 13/24, so the missing numerator is 4.",
               ["Change 3/8 to 9/24.", "9 + ___ = 13.", "Write 4."], "Frame: “9 + ___ = 13.”", "Bar of 24: shade 9, count on to 13.",
               "Writing 10 (13 − 3). Response: “Change 3/8 first.”", [tools_fb(24, 13), MC(8, 3)], you=False),
-        n_gen("We check what Tiny says.", "Tiny added the tops and the bottoms. 3/5 = 9/15. 9/15 + 1/15 = 10/15 = 2/3.",
-              ["Change 3/5 to 9/15.", "9/15 + 1/15 = 10/15.", "Simplify: ÷ 5: 2/3.", "Circle No."], "Frame: “Tiny is not right because ___.”",
+        n_gen("We check what Joud says.", "Joud added the tops and the bottoms. 3/5 = 9/15. 9/15 + 1/15 = 10/15 = 2/3.",
+              ["Change 3/5 to 9/15.", "9/15 + 1/15 = 10/15.", "Simplify: ÷ 5: 2/3.", "Circle No."], "Frame: “Joud is not right because ___.”",
               "Fraction lines in fifths and fifteenths.", "Agreeing because 3 + 1 = 4. Response: “Did the parts change size?”", [tools_fb(15, 10), FL([5])], you=False),
     ],
     "youdo": [
@@ -205,7 +205,7 @@ _add_support(L, {
              "“3/8 is 9/24. How many more twenty-fourths make 13?”", [tools_fb(24, 13), MC(8, 3)]),
         _sup(["Lay 3/5 strips. Cut each fifth into 3: 9/15.", "Add 1/15: 10/15.", "Compare with 4/20: much smaller than 3/5."],
              ["Draw a bar in 15. Shade 9, then 1 more: 10/15.", "Ring groups of 5 parts: 2 of 3 groups = 2/3."],
-             "“The total must be more than 3/5. 4/20 is less, so Tiny is not right.”", [tools_fb(15, 10), FL([3, 5])]),
+             "“The total must be more than 3/5. 4/20 is less, so Joud is not right.”", [tools_fb(15, 10), FL([3, 5])]),
     ],
     "youdo": [
         _fs((1, 2), (1, 4)), _fs((3, 4), (1, 8), "−"), _fs((1, 3), (2, 9)), _fs((5, 6), (1, 3), "−"), _fs((7, 10), (1, 5), "−"),

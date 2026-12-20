@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Complete the table.", svg=TRIO(5, "15", "?", "?"), work=fr("5 × 6 = {B}" + SP + "5 × 9 = {B}"), a="30; 45"),
         dict(prompt="Divide. Use the 6s.", work=frs("8 × 6 = {B}", "48 ÷ 6 = {B}"), a="48; 8", calc=False),
         dict(prompt="Circle all the multiples of 6.", work=mc(["12", "15", "24", "27"]), a="a) 12 and c) 24"),
-        dict(prompt="Tiny says: “All multiples of 3 are multiples of 6.” Circle True or False.", work=TF,
+        dict(prompt="Tamim says: “All multiples of 3 are multiples of 6.” Circle True or False.", work=TF,
              a="False. 9 is a multiple of 3 but not of 6."),
     ],
     youdo=[
@@ -64,7 +64,7 @@ L = dict(
              a="True; False (36); True"),
         dict(stars=3, prompt="Muffins come in boxes of 6. Mona buys 7 boxes. She gives away 12 muffins. How many are left?",
              work=frs("7 × 6 = {B}", "{B} − 12 = {B} muffins"), a="42; 42 − 12 = 30 muffins", multistep=True),
-        dict(stars=3, prompt="Tiny says: “3 × 8 = 24, so 6 × 8 = 12.” Explain why Tiny is wrong.", work=fr("6 × 8 = double 24 = {B}"),
+        dict(stars=3, prompt="Esraa says: “3 × 8 = 24, so 6 × 8 = 12.” Explain why Esraa is wrong.", work=fr("6 × 8 = double 24 = {B}"),
              a="48. The 6s are double the 3s, so double 24, not half.", multistep=True),
     ],
     exit=[
@@ -150,7 +150,7 @@ _NOTES = {
         N("In this problem we solve a 2-step problem.", "7 × 6 = 42; 42 − 12 = 30 left.", ["Multiply.", "Subtract."], "Pre-teach “boxes of”, “gives away”.",
           "Bar model: 7 parts of 6.", "Stopping at 42. Response: “She gave some away.”", tell="“2 steps.”", reveals="× 6 in context. Skip if overloaded.",
           tools=[EQG_T(7, 6)]),
-        N("In this problem we explain Tiny's mistake.", "The 6s are double the 3s: double 24 is 48. Tiny halved.", ["3 × 8 = 24.", "Double: 48."],
+        N("In this problem we explain Esraa's mistake.", "The 6s are double the 3s: double 24 is 48. Esraa halved.", ["3 × 8 = 24.", "Double: 48."],
           "Frame: “6 × 8 is double 24, so it is 48.”", "Counters.", "Agreeing. Response: “Is 6 × 8 smaller than 3 × 8?”", tell="“Double, not halve.”",
           reveals="Explains the double link. Skip if overloaded.", tools=[MC_T(6)]),
     ],

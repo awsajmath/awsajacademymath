@@ -60,11 +60,11 @@ L = dict(
         dict(prompt="Share 66 into 3 rows. Draw the counters.", svg=share(3, 0, 0, blank=True, pile=(6, 6), cw=120, r=15),
              work=frame(f'66 ÷ 3 = {BOX}'), a="22: 2 tens and 2 ones in each row",
              notes="Partners deal the tens: 1 to each row, then again. Then the ones the same way. ASK: 'How many in one row?' (2 tens and 2 ones.) 'So 66 ÷ 3 = 22.'"),
-        dict(prompt="Tiny says, “I cannot do 52 ÷ 4. I have counters left over.” Do you agree?",
+        dict(prompt="Ali says, “I cannot do 52 ÷ 4. I have counters left over.” Do you agree?",
              svg=share(4, 1, 0, pile=(1, 2), cw=110, r=15),
              work=choices(["Agree", "Disagree"]) + frame(f'52 ÷ 4 = {BOX}'), a="Disagree. Exchange the ten for 10 ones: 12 ones, 3 in each row. 52 ÷ 4 = 13.",
              notes="ASK: 'What is left?' (1 ten and 2 ones.) SAY: 'Exchange the ten for 10 ones. Now 12 ones.' Share: 3 in each row. One row: 1 ten and 3 ones, 13."),
-        dict(prompt="Teddy partitions 57 into 30 and 27 to divide by 3. Complete.", svg=pwd(57, [30, 27], 3),
+        dict(prompt="Talal partitions 57 into 30 and 27 to divide by 3. Complete.", svg=pwd(57, [30, 27], 3),
              a="10 + 9 = 19. 57 ÷ 3 = 19",
              notes="ASK: 'Why 30 and 27, not 50 and 7?' (30 and 27 are both in the 3 times table.) 30 ÷ 3 = 10, 27 ÷ 3 = 9, 10 + 9 = 19."),
         dict(prompt="Amir partitions 68 into 60 and 8 to divide by 4. Complete.", svg=pwd(68, [60, 8], 4),
@@ -78,7 +78,7 @@ L = dict(
         dict(stars=2, prompt="Complete. Find 72 ÷ 3.", svg=pwd(72, [60, 12], 3), a="20 + 4 = 24"),
         dict(stars=2, prompt="Share 92 into 4 rows. Draw the counters.", svg=share(4, 0, 0, blank=True, pile=(9, 2), cw=110, r=14),
              work=frame(f'92 ÷ 4 = {BOX}'), a="23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones)"),
-        dict(stars=2, prompt="Kim has 84 beads. Kim shares them equally between 6 friends. How many beads does each friend get?",
+        dict(stars=2, prompt="Khadija has 84 beads. Khadija shares them equally between 6 friends. How many beads does each friend get?",
              svg=pwd(84, [None, None], 6), work=frame(f'{BOX} beads'), a="14 beads (60 and 24: 10 + 4)"),
         dict(stars=3, prompt="Write &lt;, &gt; or =.", work=frame(f'90 ÷ 6 = {BOX}') + frame(f'64 ÷ 4 = {BOX}') + big('90 ÷ 6 ◯ 64 ÷ 4'), a="15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4."),
         dict(stars=3, prompt="Which partition makes 78 ÷ 6 easier? Circle it.", work=choices(["70 and 8", "60 and 18"]) + frame(f'78 ÷ 6 = {BOX}'),
@@ -107,12 +107,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>84 ÷ 4: no exchange. Share tens, share ones, read one row: 21.</li><li>96 ÷ 4: 1 ten left. Exchange it: 16 ones. 24.</li><li>51 ÷ 3: 2 tens left. Exchange: 21 ones. 17.</li></ol>
 <h4>Watch for</h4><ul><li><b>Dividing the tens as ones</b> (96 ÷ 3 as 9 ÷ 3 = 3): “9 tens ÷ 3 = 3 tens. That is 30.”</li><li><b>Unequal rows:</b> deal one to each row, round and round.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A deals the tens and ones, partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Tiny (52 ÷ 4, “I can't”):</b> “Exchange the ten for 10 ones, then share.”</li><li><b>50 and 7 for ÷ 3:</b> “Which parts are in the 3 times table?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Ali (52 ÷ 4, “I can't”):</b> “Exchange the ten for 10 ones, then share.”</li><li><b>50 and 7 for ÷ 3:</b> “Which parts are in the 3 times table?”</li></ul>
 <h4>If stuck</h4><p>No-exchange first (66 ÷ 3). Forced choice: “Does the ten share equally? Yes or no?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and a Tens | Ones chart on the tables; multiplication chart on show.</p>
 <h4>Skip if overloaded</h4><p>Protect: share tens, share ones, exchange a leftover ten. Leave the ★★★ compare and choose-a-partition problems until the counters method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>63 ÷ 3 = 21. Shows: partitions and divides each part (no exchange).</li><li>54 ÷ 3 = 18. Shows: divides a partition that needs an exchange.</li></ul>
-<h4>Show call</h4><p>“Tiny says 75 ÷ 5 cannot be done: 2 tens are left over.” “What should Tiny do?” (Exchange: 25 ones, 5 each, 15.)</p>""",
+<h4>Show call</h4><p>“Ali says 75 ÷ 5 cannot be done: 2 tens are left over.” “What should Ali do?” (Exchange: 25 ones, 5 each, 15.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tens ÷ ___ = ___ tens each.” “A ten is left, so I exchange it for 10 ones.”</p><h4>Support</h4><p>Place value counters, a Tens | Ones chart and a multiplication chart.</p>""",
 }
@@ -177,12 +177,12 @@ for p, g in zip(L["wedo"], [
         point="No exchange: tens and ones both share equally.", say="“How many tens in each row? How many ones?”", student="“One group has 2 tens and 2 ones, so 22.”",
         ell="Partners say the stem together.", tier2="Deal real counters onto a paper chart.",
         watch="Unequal rows. Response: “Every row the same. Deal one at a time.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says 52 ÷ 4 cannot be done.",
+    _gd(intro="In this problem we check Ali. Ali says 52 ÷ 4 cannot be done.",
         steps=["Each row has 1 ten. 1 ten and 2 ones are left.", "Exchange the ten for 10 ones: 12 ones.", "Share 12 ones: 3 in each row.", "One row: 13. Circle Disagree."],
         tools=[PVC(52), PW(52, [40, 12]), SH(52, 4, 13)],
-        point="A leftover ten is not the end: exchange it, then share.", say="“What should Tiny do with the ten?”", student="“I disagree. Exchange the ten. 52 ÷ 4 = 13.”",
+        point="A leftover ten is not the end: exchange it, then share.", say="“What should Ali do with the ten?”", student="“I disagree. Exchange the ten. 52 ÷ 4 = 13.”",
         ell="Thumbs up or down first. Frame: “I disagree because ___.”", tier2="Swap the ten for 10 real ones and share.",
-        watch="Agreeing with Tiny. Response: “Can 10 ones be shared? Try it.”"),
+        watch="Agreeing with Ali. Response: “Can 10 ones be shared? Try it.”"),
     _gd(intro="In this problem we divide 57 by 3 with a part-whole model.",
         steps=["57 = 30 + 27.", "30 ÷ 3 = 10.", "27 ÷ 3 = 9.", "10 + 9 = 19."],
         tools=[PW(57, [30, 27]), {"k": "multchart", "col": 3}],
@@ -227,7 +227,7 @@ for p, g in zip(L["youdo"], [
         point="★★ Exchange the leftover ten, then share the ones.",
         tell="“Look out: 1 ten is left. Exchange it.”", ell="Frame: “A ten is left, so I exchange it for 10 ones.”",
         tier2="Use real counters on the chart first, then draw.", watch="Answer 22 r 1 ten. Response: “Exchange the ten for 10 ones.”"),
-    _gd(intro="In this problem Kim shares 84 beads between 6 friends.",
+    _gd(intro="In this problem Khadija shares 84 beads between 6 friends.",
         steps=["Divide: 84 ÷ 6.", "Partition 84: 60 and 24.", "60 ÷ 6 = 10. 24 ÷ 6 = 4.", "10 + 4 = 14 beads."],
         tools=[SH(84, 6, 14), PW(84, [60, 24]), {"k": "multchart", "col": 6}],
         point="★★ Share equally means divide. Choose parts in the 6 times table.",
@@ -298,7 +298,7 @@ SUP = {
           "“Each row is the same. One row is the answer.”", "Partner A deals, partner B checks the rows are equal.", PVC(66), EQ(3, 22)),
         S(["Build 52. Deal 4 tens: 1 ten and 2 ones left.", "Swap the ten for 10 ones: 12 ones.", "Deal 12 ones: 3 each.", "One row: 13."],
           ["Draw the left ten crossed out and 10 ones.", "Share 12 ones into 4 rows."],
-          "“Tiny can do it. Exchange the ten, then share.”", "Act it out: one student is Tiny.", PVC(52), PW(52, [40, 12])),
+          "“Ali can do it. Exchange the ten, then share.”", "Act it out: one student is Ali.", PVC(52), PW(52, [40, 12])),
         S(["Build 30 and 27 with counters.", "Share 30 into 3 groups: 10.", "Share 27 into 3 groups: 9.", "10 + 9 = 19."],
           ["Draw 3 circles.", "Put 10 and 9 in each circle.", "19 in each."],
           "“30 and 27 are both in the 3 times table, so both share equally.”", "Try 50 and 7 to see why it is hard.", PW(57, [30, 27]), EQ(3, 19)),

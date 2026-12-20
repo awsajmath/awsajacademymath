@@ -1,0 +1,66 @@
+{
+ "pre-0": {
+  "goal": "We find: 6,212 rounded to the nearest 100.",
+  "steps": [
+   "6,212 is between 6,200 and 6,300.",
+   "Mark halfway: 6,250.",
+   "6,212 is before halfway.",
+   "6,212 is nearer 6,200 than 6,300.",
+   "So 6,212 rounds to 6,200."
+  ],
+  "why": "6,212 is before halfway, 6,250, so it is nearer 6,200.",
+  "say": [
+   "6,212 is between 6,200 and 6,300.",
+   "It is before halfway.",
+   "6,212 rounds to 6,200."
+  ],
+  "answer": "6,212 rounds to 6,200."
+ },
+ "warm-3": {
+  "goal": "We decide: which numbers are factors of 18?",
+  "steps": [
+   "Try each number. Does it divide 18 with no remainder?",
+   "4: 18 ÷ 4 leaves a remainder. No.",
+   "6: 6 × 3 = 18. Yes.",
+   "9: 9 × 2 = 18. Yes.",
+   "5: 18 ÷ 5 leaves a remainder. No.",
+   "So circle 6 and 9."
+  ],
+  "why": "6 × 3 = 18 and 9 × 2 = 18. The others leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 18.",
+   "Circle 6 and 9."
+  ],
+  "answer": "6 and 9 are factors of 18."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ }
+}

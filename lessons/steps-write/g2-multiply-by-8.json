@@ -1,0 +1,389 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "5 × 4 is 5 groups of 4.",
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "5 groups of 4.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: count in 10s: 30, 40, 50, ?, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "50 + 10 = 60.",
+   "60 + 10 = 70.",
+   "So the numbers are 30, 40, 50, 60, 70."
+  ],
+  "why": "Each jump adds 1 ten, so only the tens digit goes up.",
+  "say": [
+   "Add 1 ten each time.",
+   "30, 40, 50, 60, 70."
+  ],
+  "answer": "The numbers are 30, 40, 50, 60, 70."
+ },
+ "warm-2": {
+  "goal": "We find: double 6 = ?",
+  "steps": [
+   "Double means 2 groups of the same number.",
+   "Double 6 is 6 + 6.",
+   "Count on 6 from 6: 7, 8, 9, 10, 11, 12.",
+   "So double 6 = 12."
+  ],
+  "why": "2 groups of 6 make 12.",
+  "say": [
+   "Double is 2 groups.",
+   "6 + 6 = 12.",
+   "Double 6 is 12."
+  ],
+  "answer": "Double 6 is 12."
+ },
+ "warm-3": {
+  "goal": "We find: 47 + 35 = ?",
+  "steps": [
+   "Add the tens: 40 + 30 = 70.",
+   "Add the ones: 7 + 5 = 12.",
+   "Add them: 70 + 12 = 82.",
+   "So 47 + 35 = 82."
+  ],
+  "why": "12 ones is 1 ten and 2 ones, so 8 tens and 2 ones.",
+  "say": [
+   "40 + 30 = 70.",
+   "7 + 5 = 12.",
+   "70 + 12 = 82."
+  ],
+  "answer": "47 + 35 = 82."
+ },
+ "pre-0": {
+  "goal": "We find: double 4 = ?",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "Count on 4 from 4: 5, 6, 7, 8.",
+   "So double 4 = 8."
+  ],
+  "why": "2 groups of 4 make 8.",
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 + 4 = 8.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "pre-1": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "3 × 4 is 3 groups of 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 5 × 2 = ?",
+  "steps": [
+   "5 × 2 is 5 groups of 2.",
+   "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "That is 5 jumps.",
+   "So 5 × 2 = 10."
+  ],
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "5 groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
+ },
+ "ido-0": {
+  "goal": "We find: 4 bags, 8 apples in each bag. How many apples?",
+  "steps": [
+   "4 bags. 8 apples in each bag.",
+   "That is 4 groups of 8: 4 × 8.",
+   "Count in 8s, 4 times: 8, 16, 24, 32.",
+   "So there are 4 groups of 8 and 32 apples. 4 × 8 = 32."
+  ],
+  "why": "4 jumps of 8 land on 32.",
+  "say": [
+   "4 groups of 8.",
+   "8, 16, 24, 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "There are 32 apples."
+ },
+ "ido-1": {
+  "goal": "We find: the whole of the bar model.",
+  "steps": [
+   "Count the parts: 5.",
+   "Each part is 8.",
+   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
+   "So the whole is 40. 5 × 8 = 40."
+  ],
+  "why": "5 jumps of 8 land on 40.",
+  "say": [
+   "5 parts of 8.",
+   "8, 16, 24, 32, 40.",
+   "The whole is 40."
+  ],
+  "answer": "The whole is 40."
+ },
+ "ido-2": {
+  "goal": "We find: double the 4s to find 3 × 8.",
+  "steps": [
+   "Find 3 × 4: 4, 8, 12.",
+   "8 is double 4, so 3 × 8 is double 3 × 4.",
+   "Double 12: 12 + 12 = 24.",
+   "So 3 × 4 = 12 and 3 × 8 = 24."
+  ],
+  "why": "A group of 8 is 2 groups of 4, so 3 × 8 is double 12.",
+  "say": [
+   "3 × 4 = 12.",
+   "8 is double 4.",
+   "Double 12 is 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 4 = 12 and 3 × 8 = 24."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 × 8 = ?",
+  "steps": [
+   "There are 2 rows of 8.",
+   "Count in 8s, 2 times: 8, 16.",
+   "So 2 × 8 = 16."
+  ],
+  "why": "2 jumps of 8 land on 16.",
+  "say": [
+   "2 rows of 8.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "There are 6 groups of 8.",
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So there are 48 counters. 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "6 groups of 8.",
+   "Count in 8s.",
+   "6 × 8 = 48."
+  ],
+  "answer": "There are 48 counters."
+ },
+ "wedo-2": {
+  "goal": "We decide: Jassim says to multiply by 8, multiply by 4, then double. Is Jassim right? Try 6 × 8.",
+  "steps": [
+   "Find 6 × 4: 4, 8, 12, 16, 20, 24.",
+   "Double 24: 24 + 24 = 48.",
+   "Check 6 × 8 in 8s: 8, 16, 24, 32, 40, 48.",
+   "Both ways give 48.",
+   "So Yes, Jassim is right. 6 × 8 = 48."
+  ],
+  "why": "A group of 8 is 2 groups of 4, so × 8 is double × 4.",
+  "say": [
+   "6 × 4 = 24.",
+   "Double 24 is 48.",
+   "6 × 8 = 48.",
+   "Jassim is right."
+  ],
+  "answer": "Yes, Jassim is right, because 6 × 8 = 48."
+ },
+ "wedo-3": {
+  "goal": "We find: how many seeds does Rashid have?",
+  "steps": [
+   "Ali has 10 packets. Each packet has 8 seeds.",
+   "Rashid has 4 fewer packets: 10 − 4 = 6 packets.",
+   "6 packets of 8 is 6 × 8.",
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "So Rashid has 48 seeds."
+  ],
+  "why": "Rashid has 6 packets, and 6 × 8 = 48 seeds.",
+  "say": [
+   "First find Rashid's packets.",
+   "10 − 4 = 6.",
+   "6 × 8 = 48."
+  ],
+  "answer": "Rashid has 48 seeds."
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "There are 2 groups of 8.",
+   "Count in 8s, 2 times: 8, 16.",
+   "So there are 16 counters. 2 × 8 = 16."
+  ],
+  "why": "2 jumps of 8 land on 16.",
+  "say": [
+   "2 groups of 8.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "There are 16 counters."
+ },
+ "youdo-1": {
+  "goal": "We find: the whole of the bar model.",
+  "steps": [
+   "Count the parts: 3.",
+   "Each part is 8.",
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "So the whole is 24. 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "3 parts of 8.",
+   "8, 16, 24.",
+   "The whole is 24."
+  ],
+  "answer": "The whole is 24."
+ },
+ "youdo-2": {
+  "goal": "We find: 5 × 8 = ?",
+  "steps": [
+   "5 × 8 is 5 groups of 8.",
+   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
+   "That is 5 jumps.",
+   "So 5 × 8 = 40."
+  ],
+  "why": "5 jumps of 8 land on 40.",
+  "say": [
+   "5 groups of 8.",
+   "8, 16, 24, 32, 40.",
+   "5 × 8 = 40."
+  ],
+  "answer": "5 × 8 = 40."
+ },
+ "youdo-3": {
+  "goal": "We find: double the 4s to find 4 × 8.",
+  "steps": [
+   "Find 4 × 4: 4, 8, 12, 16.",
+   "4 × 8 is double 4 × 4.",
+   "Double 16: 16 + 16 = 32.",
+   "So 4 × 4 = 16 and 4 × 8 = 32."
+  ],
+  "why": "A group of 8 is 2 groups of 4, so 4 × 8 is double 16.",
+  "say": [
+   "4 × 4 = 16.",
+   "Double 16 is 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "4 × 4 = 16 and 4 × 8 = 32."
+ },
+ "youdo-4": {
+  "goal": "We find: a spider has 8 legs. How many legs do 3 spiders have?",
+  "steps": [
+   "1 spider has 8 legs. There are 3 spiders.",
+   "3 spiders is 3 groups of 8: 3 × 8.",
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "So 3 spiders have 24 legs. 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "3 groups of 8.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 spiders have 24 legs."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is the same as 7 × 8? Circle a, b or c.",
+  "steps": [
+   "a) 7 + 8? No. That is adding: 15.",
+   "b) 8 × 7? Yes. Turn the array round.",
+   "c) 7 × 4? No. That is only half of 7 × 8.",
+   "So 8 × 7 is the same as 7 × 8. Circle b) 8 × 7."
+  ],
+  "why": "7 rows of 8 turned round is 8 rows of 7. Both are 56.",
+  "say": [
+   "Multiply in any order.",
+   "7 × 8 = 8 × 7.",
+   "Circle b."
+  ],
+  "answer": "8 × 7 is the same as 7 × 8, so the answer is b) 8 × 7."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false: 2 × 8 = 16, 8 × 3 = 3 × 8, 6 × 8 = 42.",
+  "steps": [
+   "Check 2 × 8. Count in 8s: 8, 16. True.",
+   "Check 8 × 3 and 3 × 8. Both are 24. True.",
+   "Check 6 × 8. Count in 8s: 8, 16, 24, 32, 40, 48. False.",
+   "So 2 × 8 = 16 is true. 8 × 3 = 3 × 8 is true. 6 × 8 = 42 is false."
+  ],
+  "why": "2 × 8 = 16. The order does not change the total. 6 × 8 = 48, not 42.",
+  "say": [
+   "Check each fact.",
+   "True, true, false.",
+   "6 × 8 = 48, not 42."
+  ],
+  "answer": "2 × 8 = 16 is true, 8 × 3 = 3 × 8 is true, and 6 × 8 = 42 is false."
+ },
+ "youdo-7": {
+  "goal": "We find: how many pens are left?",
+  "steps": [
+   "Sara buys 3 boxes. Each box has 8 pens.",
+   "First find all the pens: 3 × 8.",
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "She gives away 5: 24 − 5 = 19.",
+   "So 19 pens are left."
+  ],
+  "why": "3 × 8 = 24 pens, and 24 − 5 = 19.",
+  "say": [
+   "First multiply.",
+   "3 × 8 = 24.",
+   "Then take away.",
+   "24 − 5 = 19."
+  ],
+  "answer": "19 pens are left."
+ },
+ "exit-0": {
+  "goal": "We find: 7 bags, 8 dates in each bag. How many dates?",
+  "steps": [
+   "7 bags. 8 dates in each bag.",
+   "That is 7 groups of 8: 7 × 8.",
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "So there are 56 dates. 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "7 groups of 8.",
+   "Count in 8s.",
+   "7 × 8 = 56."
+  ],
+  "answer": "There are 56 dates."
+ },
+ "exit-1": {
+  "goal": "We find: use 9 × 4 = 36 to find 9 × 8.",
+  "steps": [
+   "Read the fact: 9 × 4 = 36.",
+   "9 × 8 is double 9 × 4.",
+   "Double 36: 36 + 36 = 72.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "A group of 8 is 2 groups of 4, so 9 × 8 is double 36.",
+  "say": [
+   "9 × 4 = 36.",
+   "× 8 is double × 4.",
+   "Double 36 is 72.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ }
+}

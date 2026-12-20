@@ -1,0 +1,373 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "Find 1 part: 20 ÷ 4 = 5.",
+   "3/4 is 3 parts: 3 × 5 = 15.",
+   "So 3/4 of 20 = 15."
+  ],
+  "why": "1 part is 5, and 3/4 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 20 ÷ 4 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3/4 of 20 is 15."
+  ],
+  "answer": "3/4 of 20 = 15."
+ },
+ "pre-0": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches. Circle 12."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches. Circle 12."
+ },
+ "pre-1": {
+  "goal": "We find: 1 yard = ? feet.",
+  "steps": [
+   "Lay foot rulers along a yardstick.",
+   "Count the rulers that fit.",
+   "So 1 yard = 3 feet. Circle 3."
+  ],
+  "why": "3 feet make 1 yard.",
+  "say": [
+   "How many feet in 1 yard?",
+   "1 yard = 3 feet."
+  ],
+  "answer": "1 yard = 3 feet. Circle 3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Each row adds 12 inches. Do the same to both sides.",
+   "So 3 feet = 3 × 12 = 36 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "3 feet = 36 inches."
+  ],
+  "answer": "3 feet = 36 inches."
+ },
+ "ido-1": {
+  "goal": "We find: 6 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Yards to feet is big to small, so multiply.",
+   "So 6 yards = 6 × 3 = 18 feet."
+  ],
+  "why": "Each yard is 3 feet. Check: 18 ÷ 3 = 6.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Big to small: multiply.",
+   "6 yards = 18 feet."
+  ],
+  "answer": "6 yards = 18 feet."
+ },
+ "ido-2": {
+  "goal": "We find: 48 inches = ? feet.",
+  "steps": [
+   "12 inches = 1 foot.",
+   "How many groups of 12 inches are in 48 inches?",
+   "Inches to feet is small to big, so divide.",
+   "So 48 inches = 48 ÷ 12 = 4 feet."
+  ],
+  "why": "4 groups of 12 inches make 48 inches. Check: 4 × 12 = 48.",
+  "say": [
+   "12 inches = 1 foot.",
+   "Small to big: divide.",
+   "48 inches = 4 feet."
+  ],
+  "answer": "48 inches = 4 feet."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 5 feet = 5 × 12 = 60 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 60 ÷ 12 = 5.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "5 feet = 60 inches."
+  ],
+  "answer": "5 feet = 60 inches."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Yards to feet is big to small, so multiply.",
+   "So 4 yards = 4 × 3 = 12 feet."
+  ],
+  "why": "Each yard is 3 feet. Check: 12 ÷ 3 = 4.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Big to small: multiply.",
+   "4 yards = 12 feet."
+  ],
+  "answer": "4 yards = 12 feet."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 miles = ? feet.",
+  "steps": [
+   "1 mile = 5,280 feet.",
+   "Miles to feet is big to small, so multiply.",
+   "So 2 miles = 2 × 5,280 = 10,560 feet."
+  ],
+  "why": "Each mile is 5,280 feet. Check: 10,560 ÷ 5,280 = 2.",
+  "say": [
+   "1 mile = 5,280 feet.",
+   "Big to small: multiply.",
+   "2 miles = 10,560 feet."
+  ],
+  "answer": "2 miles = 10,560 feet."
+ },
+ "wedo-3": {
+  "goal": "We find: 9 feet = ? yards.",
+  "steps": [
+   "3 feet = 1 yard.",
+   "How many groups of 3 feet are in 9 feet?",
+   "Feet to yards is small to big, so divide.",
+   "So 9 feet = 9 ÷ 3 = 3 yards."
+  ],
+  "why": "3 groups of 3 feet make 9 feet. Check: 3 × 3 = 9.",
+  "say": [
+   "3 feet = 1 yard.",
+   "Small to big: divide.",
+   "9 feet = 3 yards."
+  ],
+  "answer": "9 feet = 3 yards."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 2 feet = 2 × 12 = 24 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 24 ÷ 12 = 2.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "2 feet = 24 inches."
+  ],
+  "answer": "2 feet = 24 inches."
+ },
+ "youdo-1": {
+  "goal": "We find: 3 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Yards to feet is big to small, so multiply.",
+   "So 3 yards = 3 × 3 = 9 feet."
+  ],
+  "why": "Each yard is 3 feet. Check: 9 ÷ 3 = 3.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Big to small: multiply.",
+   "3 yards = 9 feet."
+  ],
+  "answer": "3 yards = 9 feet."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 yard = ? inches.",
+  "steps": [
+   "1 yard is 3 feet.",
+   "Each foot is 12 inches.",
+   "So 1 yard = 36 inches."
+  ],
+  "why": "3 groups of 12 make 36.",
+  "say": [
+   "How many inches in 1 yard?",
+   "1 yard = 36 inches."
+  ],
+  "answer": "1 yard = 36 inches."
+ },
+ "youdo-3": {
+  "goal": "We find: 72 inches = ? feet.",
+  "steps": [
+   "12 inches = 1 foot.",
+   "How many groups of 12 inches are in 72 inches?",
+   "Inches to feet is small to big, so divide.",
+   "So 72 inches = 72 ÷ 12 = 6 feet."
+  ],
+  "why": "6 groups of 12 inches make 72 inches. Check: 6 × 12 = 72.",
+  "say": [
+   "12 inches = 1 foot.",
+   "Small to big: divide.",
+   "72 inches = 6 feet."
+  ],
+  "answer": "72 inches = 6 feet."
+ },
+ "youdo-4": {
+  "goal": "We find: 15 feet = ? yards.",
+  "steps": [
+   "3 feet = 1 yard.",
+   "How many groups of 3 feet are in 15 feet?",
+   "Feet to yards is small to big, so divide.",
+   "So 15 feet = 15 ÷ 3 = 5 yards."
+  ],
+  "why": "5 groups of 3 feet make 15 feet. Check: 5 × 3 = 15.",
+  "say": [
+   "3 feet = 1 yard.",
+   "Small to big: divide.",
+   "15 feet = 5 yards."
+  ],
+  "answer": "15 feet = 5 yards."
+ },
+ "exit-0": {
+  "goal": "We find: 8 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 8 feet = 8 × 12 = 96 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 96 ÷ 12 = 8.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "8 feet = 96 inches."
+  ],
+  "answer": "8 feet = 96 inches.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 24 feet = ? yards.",
+  "steps": [
+   "3 feet = 1 yard.",
+   "How many groups of 3 feet are in 24 feet?",
+   "Feet to yards is small to big, so divide.",
+   "So 24 feet = 24 ÷ 3 = 8 yards."
+  ],
+  "why": "8 groups of 3 feet make 24 feet. Check: 8 × 3 = 24.",
+  "say": [
+   "3 feet = 1 yard.",
+   "Small to big: divide.",
+   "24 feet = 8 yards."
+  ],
+  "answer": "24 feet = 8 yards.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: how many inches they jump in all.",
+  "steps": [
+   "Add in the same unit: 6 feet + 5 feet = 11 feet.",
+   "1 foot = 12 inches. Big to small: multiply.",
+   "10 × 12 = 120. 1 × 12 = 12.",
+   "So 11 feet = 120 + 12 = 132 inches."
+  ],
+  "why": "11 groups of 12 inches make 132 inches. Check: 72 + 60 = 132.",
+  "say": [
+   "Add the feet: 11.",
+   "Multiply by 12.",
+   "They jump 132 inches."
+  ],
+  "answer": "6 feet + 5 feet = 11 feet, and 11 feet = 132 inches."
+ },
+ "youdo-5": {
+  "goal": "We decide: >, < or = for 4 feet and 50 inches.",
+  "steps": [
+   "Use the same unit: 1 foot = 12 inches.",
+   "4 feet = 4 × 12 = 48 inches.",
+   "Compare 48 inches and 50 inches.",
+   "So 4 feet < 50 inches. Circle <."
+  ],
+  "why": "48 is less than 50.",
+  "say": [
+   "Same unit first.",
+   "4 feet = 48 inches.",
+   "Circle <."
+  ],
+  "answer": "4 feet < 50 inches. Circle <."
+ },
+ "youdo-7": {
+  "goal": "We find: how many feet of rope are left.",
+  "steps": [
+   "The cut is in feet, so use feet. 1 yard = 3 feet.",
+   "7 yards = 7 × 3 = 21 feet.",
+   "Ali cuts off 5 feet: 21 − 5.",
+   "So 16 feet of rope are left."
+  ],
+  "why": "21 − 5 = 16. Check: 16 + 5 = 21.",
+  "say": [
+   "Change yards to feet.",
+   "21 − 5.",
+   "16 feet are left."
+  ],
+  "answer": "16 feet of rope are left."
+ },
+ "youdo-8": {
+  "goal": "We find: how many laps make 1 mile.",
+  "steps": [
+   "1 mile = 1,760 yards. 1 lap is 440 yards.",
+   "Count in 440s to 1,760: 440, 880, 1,320, 1,760. Count the jumps.",
+   "So 1,760 ÷ 440 = 4 laps."
+  ],
+  "why": "4 × 440 = 1,760 yards, and that is 1 mile.",
+  "say": [
+   "1 mile = 1,760 yards.",
+   "Count in 440s.",
+   "It is 4 laps."
+  ],
+  "answer": "There are 4 laps in 1 mile."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 12 = ?",
+  "steps": [
+   "Count in 12s, 4 times: 12, 24, 36, 48.",
+   "That is 4 jumps.",
+   "So 4 × 12 = 48."
+  ],
+  "why": "4 jumps of 12 land on 48.",
+  "say": [
+   "Count in 12s, 4 times.",
+   "12, 24, 36, 48.",
+   "4 × 12 = 48."
+  ],
+  "answer": "4 × 12 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 3,508 − 1,276 = .",
+  "steps": [
+   "Write 3,508 over 1,276, ones under ones.",
+   "Ones: 8 − 6 = 2.",
+   "Tens: 0 is less than 7. Exchange 1 hundred: 10 − 7 = 3.",
+   "Hundreds: 4 − 2 = 2.",
+   "Thousands: 3 − 1 = 2.",
+   "So 3,508 − 1,276 = 2,232."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "3,508 − 1,276 = 2,232."
+  ],
+  "answer": "3,508 − 1,276 = 2,232."
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "warm-1": {
+  "goal": "We find: 2,436 ÷ 6 = ?",
+  "steps": [
+   "2 is less than 6: start with 24. 24 ÷ 6 = 4.",
+   "3 ÷ 6 = 0 r 3. Exchange: 3 small before the next digit. 36 ÷ 6 = 6.",
+   "So 2,436 ÷ 6 = 406."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "2,436 ÷ 6 = 406."
+  ],
+  "answer": "2,436 ÷ 6 = 406."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 12 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 40, 3 × 400 and 0.3 × 4. We use 3 × 4 = 12.",
+  "steps": [
+   "3 × 4 = 12.",
+   "40 is 10 times 4. 3 × 4 tens = 12 tens = 120.",
+   "400 is 100 times 4. 12 hundreds = 1,200.",
+   "0.3 is 3 tenths. 3 tenths × 4 = 12 tenths = 1.2.",
+   "So 3 × 40 = 120, 3 × 400 = 1,200 and 0.3 × 4 = 1.2."
+  ],
+  "why": "The digits stay 1 and 2. The place changes.",
+  "say": [
+   "3 × 40 = 120.",
+   "3 × 400 = 1,200.",
+   "0.3 × 4 = 1.2."
+  ],
+  "answer": "3 × 40 = 120; 3 × 400 = 1,200; 0.3 × 4 = 1.2."
+ },
+ "youdo-0": {
+  "goal": "We find: 70 × 6, 7 × 600 and 0.7 × 6. We use 7 × 6 = 42.",
+  "steps": [
+   "7 × 6 = 42.",
+   "70 × 6 = 42 tens = 420.",
+   "7 × 600 = 42 hundreds = 4,200.",
+   "0.7 × 6 = 42 tenths = 4.2.",
+   "So 70 × 6 = 420, 7 × 600 = 4,200 and 0.7 × 6 = 4.2."
+  ],
+  "why": "The digits stay 4 and 2. The place changes.",
+  "say": [
+   "70 × 6 = 420.",
+   "7 × 600 = 4,200.",
+   "0.7 × 6 = 4.2."
+  ],
+  "answer": "70 × 6 = 420; 7 × 600 = 4,200; 0.7 × 6 = 4.2."
+ },
+ "warm-3": {
+  "goal": "We find: QR 5.00 − QR 1.75 = ?",
+  "steps": [
+   "Count up from QR 1.75 to QR 5.00.",
+   "Jump from QR 1.75 to QR 2: 25 dh.",
+   "Jump from QR 2 to QR 5: QR 3.",
+   "So the jumps make QR 3 and 25 dh. QR 5.00 − QR 1.75 = QR 3.25."
+  ],
+  "why": "We count up from the smaller amount. The jumps make the gap.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then notes to QR 5.",
+   "QR 3.25."
+  ],
+  "answer": "QR 3.25"
+ },
+ "warm-2": {
+  "goal": "We find: 4,213 × 3 = .",
+  "steps": [
+   "Write 4,213 with 3 under the ones.",
+   "Ones: 3 × 3 = 9.",
+   "Tens: 1 × 3 = 3.",
+   "Hundreds: 2 × 3 = 6.",
+   "Thousands: 4 × 3 = 12.",
+   "So 4,213 × 3 = 12,639."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "4,213 × 3 = 12,639."
+  ],
+  "answer": "4,213 × 3 = 12,639."
+ }
+}

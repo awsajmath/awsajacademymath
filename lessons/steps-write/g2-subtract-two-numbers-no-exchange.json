@@ -1,0 +1,235 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5. Check: 5 + 4 = 9.",
+  "say": [
+   "9 take away 4.",
+   "Count what is left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "pre-1": {
+  "goal": "We find: 8 − 4 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4.",
+   "So 8 − 4 = 4."
+  ],
+  "why": "8 take away 4 leaves 4. Check: 4 + 4 = 8.",
+  "say": [
+   "8 take away 4.",
+   "Count what is left.",
+   "8 − 4 = 4."
+  ],
+  "answer": "8 − 4 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 61 dh.",
+   "So the total is 61 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 1 = 61 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 61.",
+   "It is 61 dirhams."
+  ],
+  "answer": "The total is 61 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: the number for 3 hundreds, 0 tens, 6 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 0. Ones: 6.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 306."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 6 ones is 306.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 306."
+  ],
+  "answer": "The number is 306."
+ },
+ "youdo-7": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 486, 125 and 140.",
+   "Draw a Take away bar. The whole is 486. 125 and 140 go away. The part that is left is the ? box.",
+   "Step 1: take away 125: 486 − 125 = 361.",
+   "Step 2: take away 140 from 361.",
+   "So 361 − 140 = 221. 221 books are left."
+  ],
+  "why": "Each part that goes away comes off the whole, one at a time.",
+  "say": [
+   "Step 1: 486 − 125 = 361.",
+   "Step 2: 361 − 140 = 221.",
+   "221 books are left."
+  ],
+  "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left."
+ },
+ "exit-0": {
+  "goal": "We find: 678 − 345 = .",
+  "steps": [
+   "Write 678 and 345 in columns, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 7 − 4 = 3.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 678 − 345 = 333."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "678 − 345 = 333."
+  ],
+  "answer": "678 − 345 = 333.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 438 − 325 = .",
+  "steps": [
+   "Write 438 and 325 in columns, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 3 − 2 = 1.",
+   "Hundreds: 4 − 3 = 1.",
+   "So 438 − 325 = 113."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "438 − 325 = 113."
+  ],
+  "answer": "438 − 325 = 113."
+ },
+ "ido-1": {
+  "goal": "We find: 652 − 340 = .",
+  "steps": [
+   "Write 652 and 340 in columns, ones under ones.",
+   "Ones: 2 − 0 = 2.",
+   "Tens: 5 − 4 = 1.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 652 − 340 = 312."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "652 − 340 = 312."
+  ],
+  "answer": "652 − 340 = 312."
+ },
+ "pre-2": {
+  "goal": "We find: 79 − 24 = .",
+  "steps": [
+   "Write 79 and 24 in columns, ones under ones.",
+   "Ones: 9 − 4 = 5.",
+   "Tens: 7 − 2 = 5. That is 50.",
+   "So 79 − 24 = 55."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "79 − 24 = 55."
+  ],
+  "answer": "79 − 24 = 55."
+ },
+ "warm-1": {
+  "goal": "We find: 41 + 36 = .",
+  "steps": [
+   "Write 41 and 36 in columns, ones under ones.",
+   "Ones: 1 + 6 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 41 + 36 = 77."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "41 + 36 = 77."
+  ],
+  "answer": "41 + 36 = 77."
+ },
+ "wedo-0": {
+  "goal": "We find: 586 − 243 = .",
+  "steps": [
+   "Write 586 and 243 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 8 − 4 = 4.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 586 − 243 = 343."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "586 − 243 = 343."
+  ],
+  "answer": "586 − 243 = 343."
+ },
+ "wedo-3": {
+  "goal": "We find: the difference between 365 and 142.",
+  "steps": [
+   "Write 365 and 142 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 6 − 4 = 2.",
+   "Hundreds: 3 − 1 = 2.",
+   "So the difference is 223: 365 − 142 = 223."
+  ],
+  "why": "We take away in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "365 − 142 = 223."
+  ],
+  "answer": "The difference is 223. 365 − 142 = 223."
+ },
+ "youdo-1": {
+  "goal": "We find: 58 − 23 and 697 − 254.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "58 − 23: ones 8 − 3 = 5, tens 5 − 2 = 3.",
+   "697 − 254: ones 3, tens 4, hundreds 4. That is 443.",
+   "So 58 − 23 = 35 and 697 − 254 = 443."
+  ],
+  "why": "We work in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "58 − 23 = 35.",
+   "697 − 254 = 443."
+  ],
+  "answer": "58 − 23 = 35 and 697 − 254 = 443."
+ },
+ "youdo-5": {
+  "goal": "We find: 386 cm − 154 cm = ? cm",
+  "steps": [
+   "Draw a bar model. The whole is 386 cm. One part is 154 cm.",
+   "Ones: 6 − 4 = 2.",
+   "Tens: 8 − 5 = 3.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 386 cm − 154 cm = 232 cm."
+  ],
+  "why": "Cuts off means take away, so we subtract the part from the whole.",
+  "say": [
+   "Cuts off means take away.",
+   "386 − 154 = 232.",
+   "The rope is 232 cm."
+  ],
+  "answer": "386 − 154 = 232 cm."
+ }
+}

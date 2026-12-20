@@ -13,7 +13,7 @@
   "143008f37d": "Smaller: 18 + 7 first (18 + 2 = 20, 20 + 5). Then 418 + 7.",
   "b204890f61": "Give the split: 8 is 4 and 4 is written. Student does 36 + 4, then 40 + 4.",
   "2781856306": "Give the first step: jump 1, + 4 to 540, is written. Student does jump 2.",
-  "06e62c09fc": "Prerequisite first: 5 + 7 = 12, a new ten. Then 385 + 7. Ask, did the tens change?",
+  "b9c5aa8b85": "Prerequisite first: 5 + 7 = 12, a new ten. Then 385 + 7. Ask, did the tens change?",
   "8a8ed43e23": "Give the first step: 47 + 3 = 50 is written. Student does 50 + 3.",
   "ec7f51d51b": "Smaller: 45 + 7 first (45 + 5 = 50, then 2 more). Then 645 + 7.",
   "6fea5211bf": "Fewer: do 57 + 6 only. Then give 63 and do 63 + 5.",
@@ -22,7 +22,7 @@
   "8333122259": "Prerequisite first: 3 + ? = 10, so 73 + ? = 80. Then 9 is 7 and ?",
   "c6c583017f": "Choice of 2: show only b) 383 and a) 373. Do 378 + 2 = 380 first.",
   "5f76f8dd20": "Fewer: show only a) 45 + 7 and b) 62 + 3. Ask, do the ones make 10 or more?",
-  "39c5c0d998": "Smaller: 45 + 9 first (45 + 5 = 50, then 4 more). Then 845 + 9. Ask, did the hundreds change?",
+  "e3c1a4ee17": "Smaller: 45 + 9 first (45 + 5 = 50, then 4 more). Then 845 + 9. Ask, did the hundreds change?",
   "ead9fc66e3": "Fewer: check 254 + 6 only. Give the fact: 4 + 6 = 10."
  }
 }

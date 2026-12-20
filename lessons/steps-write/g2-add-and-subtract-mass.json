@@ -1,0 +1,220 @@
+{
+ "warm-0": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "pre-0": {
+  "goal": "We find: 100 + 900 = ?",
+  "steps": [
+   "100 is 1 hundred. 900 is 9 hundreds.",
+   "Think 1 + 9 = 10.",
+   "10 hundreds is 1,000.",
+   "So 100 + 900 = 1,000."
+  ],
+  "why": "1 + 9 = 10, so 1 hundred + 9 hundreds = 10 hundreds.",
+  "say": [
+   "100 is 1 hundred.",
+   "900 is 9 hundreds.",
+   "1 + 9 = 10.",
+   "100 + 900 = 1,000."
+  ],
+  "answer": "100 + 900 = 1,000."
+ },
+ "warm-2": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ },
+ "warm-3": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "exit-0": {
+  "goal": "We find: 2 kg 300 g + 1 kg 500 g = ? kg ? g",
+  "steps": [
+   "Write the amounts in a chart: kg and g.",
+   "Grams: 300 + 500 = 800 g.",
+   "Kilograms: 2 + 1 = 3 kg.",
+   "So the total mass is 3 kg 800 g."
+  ],
+  "why": "Kilograms and grams are different sizes, so we add each unit on its own.",
+  "say": [
+   "g with g.",
+   "300 + 500 = 800 g.",
+   "kg with kg.",
+   "2 + 1 = 3 kg."
+  ],
+  "answer": "3 kg 800 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the difference between 200 g and 500 g.",
+  "steps": [
+   "Draw 2 bars from the same start: 500 g and 200 g.",
+   "The extra part of the longer bar is the difference.",
+   "Think in hundreds: 5 − 2 = 3.",
+   "3 hundreds is 300.",
+   "So the difference is 300 g."
+  ],
+  "why": "The difference is the gap between the 2 bars: 5 hundreds − 2 hundreds = 3 hundreds.",
+  "say": [
+   "The difference is the gap.",
+   "5 − 2 = 3.",
+   "500 − 200 = 300 g."
+  ],
+  "answer": "300 g.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the mass of the juice.",
+  "steps": [
+   "Draw a bar model. The whole is 500 g.",
+   "One part is the glass: 200 g.",
+   "The other part is the juice.",
+   "Think in hundreds: 5 − 2 = 3.",
+   "So the juice is 500 g − 200 g = 300 g."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "Whole take away a part.",
+   "5 − 2 = 3.",
+   "The juice is 300 g."
+  ],
+  "answer": "300 g."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 kg 900 g − 1 kg 300 g = ? kg ? g",
+  "steps": [
+   "Write the amounts in a chart: kg and g.",
+   "Grams: 900 − 300 = 600 g.",
+   "Kilograms: 2 − 1 = 1 kg.",
+   "So the difference is 1 kg 600 g."
+  ],
+  "why": "We take away grams from grams and kilograms from kilograms.",
+  "say": [
+   "g from g.",
+   "900 − 300 = 600 g.",
+   "kg from kg.",
+   "2 − 1 = 1 kg."
+  ],
+  "answer": "1 kg 600 g."
+ },
+ "youdo-0": {
+  "goal": "We find: 300 g + 500 g = ? g",
+  "steps": [
+   "Draw a bar model. The parts are 300 g and 500 g.",
+   "The whole is the total.",
+   "Think in hundreds: 3 + 5 = 8.",
+   "So 300 g + 500 g = 800 g."
+  ],
+  "why": "3 + 5 = 8, so 3 hundreds + 5 hundreds = 8 hundreds.",
+  "say": [
+   "Total means add.",
+   "3 + 5 = 8.",
+   "300 + 500 = 800 g."
+  ],
+  "answer": "300 g + 500 g = 800 g."
+ },
+ "youdo-2": {
+  "goal": "We find: 164 g − 96 g = ? g",
+  "steps": [
+   "Draw a bar model. The whole is 164 g. One part is 96 g.",
+   "Write 164 and 96 in columns, ones under ones.",
+   "Ones: 4 − 6? Exchange 1 ten for 10 ones: 14 − 6 = 8.",
+   "Tens: 5 − 9? Exchange 1 hundred for 10 tens: 15 − 9 = 6.",
+   "Hundreds: 0 are left.",
+   "So 164 g − 96 g = 68 g."
+  ],
+  "why": "When a column has too few, we exchange 1 from the next place for 10.",
+  "say": [
+   "Not enough ones: exchange.",
+   "14 − 6 = 8.",
+   "15 − 9 = 6.",
+   "164 − 96 = 68 g."
+  ],
+  "answer": "68 g."
+ },
+ "youdo-3": {
+  "goal": "We find: 1 kg 250 g + 5 kg 300 g = ? kg ? g",
+  "steps": [
+   "Write the amounts in a chart: kg and g.",
+   "Grams: 250 + 300 = 550 g.",
+   "Kilograms: 1 + 5 = 6 kg.",
+   "So the total is 6 kg 550 g."
+  ],
+  "why": "Kilograms and grams are different sizes, so we add each unit on its own.",
+  "say": [
+   "g with g.",
+   "250 + 300 = 550 g.",
+   "kg with kg.",
+   "1 + 5 = 6 kg."
+  ],
+  "answer": "6 kg 550 g."
+ },
+ "youdo-4": {
+  "goal": "We find: 15 kg 960 g − 11 kg 260 g = ? kg ? g",
+  "steps": [
+   "Write the amounts in a chart: kg and g.",
+   "Grams: 960 − 260 = 700 g.",
+   "Kilograms: 15 − 11 = 4 kg.",
+   "So 4 kg 700 g is left."
+  ],
+  "why": "We take away grams from grams and kilograms from kilograms.",
+  "say": [
+   "g from g.",
+   "960 − 260 = 700 g.",
+   "kg from kg.",
+   "15 − 11 = 4 kg."
+  ],
+  "answer": "4 kg 700 g."
+ }
+}

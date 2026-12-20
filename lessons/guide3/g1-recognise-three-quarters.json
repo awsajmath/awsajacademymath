@@ -22,6 +22,6 @@
   {"n": 20, "say": "Read all 4 answers first.", "ask": "Is all of it shaded?", "look_for": {"right": "d) one whole", "mistake": "Circles three fourths."}},
   {"n": 21, "say": "Count the parts first.", "ask": "How many parts are shaded?", "look_for": {"right": "c) three fourths", "mistake": "Circles two fourths."}},
   {"n": 22, "say": "The shaded parts go on top, and all the equal parts go below.", "ask": "How many parts are shaded?", "look_for": {"right": "3/4", "mistake": "Writes 4/3, swapping."}},
-  {"n": 23, "say": "Look closely at each part of the shape.", "ask": "Are the parts the same size?", "look_for": {"right": "equal", "mistake": "Agrees with Tiny: counts 3 shaded parts and does not check the sizes."}},
+  {"n": 23, "say": "Look closely at each part of the shape.", "ask": "Are the parts the same size?", "look_for": {"right": "equal", "mistake": "Agrees with Ahmed: counts 3 shaded parts and does not check the sizes."}},
   {"n": 24, "say": "Count the parts that are not shaded.", "ask": "What is 4 − 3?", "look_for": {"right": "a) one fourth", "mistake": "Circles three fourths."}}
  ]}

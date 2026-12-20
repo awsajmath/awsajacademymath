@@ -15,7 +15,7 @@
   "fc71aced61": "The grid corner / makes a *right angle*. | [5] along, [3] up / from the same corner. / I join the ends.",
   "0c4c8ba670": "Both angles sit / on the *base*. / So the base comes first. | I circle [b], / [the 6 cm base].",
   "a0e08b70a5": "The angles in a triangle / *sum to 180* degrees. | 180 − 50 − 60 = [70]. / The 3rd angle is [70] degrees.",
-  "18c5dbfc62": "The 3 angles *make 180* degrees. | 100 + 90 = [190], / more than 180. / It is [false].",
+  "01e9a9be18": "The 3 angles *make 180* degrees. | 100 + 90 = [190], / more than 180. / It is [false].",
   "cf6af8fdc3": "A *square* has 4 equal sides / and right angles. | [5] squares on each side.",
   "de3728ea9e": "The angles in a triangle / *sum to 180* degrees. | 180 − 40 − 60 = [80]. / The 3rd angle is [80] degrees.",
   "7237abe8f7": "*Isosceles*: both base angles / are 65 degrees. | 65 + 65 = 130. / 180 − 130 = [50]. / The top angle is [50] degrees.",

@@ -1,0 +1,189 @@
+{
+ "pre-1": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts. 5 in each part.",
+   "So half of 10 = 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: 10 × 4 = ?",
+  "steps": [
+   "Turn it: 10 × 4 = 4 × 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 10 × 4 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "10 × 4 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: how many ice creams were sold on Friday.",
+  "steps": [
+   "Find the Friday row. The key: 1 star = 10.",
+   "Half a star is half of 10. That is 5.",
+   "The Friday row has 2 whole stars and half a star.",
+   "Count in 10s for the whole stars. Then add 5 for the half.",
+   "So 10, 20. 20 + 5 = 25. 25 ice creams were sold on Friday."
+  ],
+  "why": "Each star is 10, so we count in 10s. Half a star is half of 10.",
+  "say": [
+   "1 star is 10.",
+   "I count in 10s.",
+   "Half a star is 5.",
+   "25 ice creams were sold on Friday."
+  ],
+  "answer": "25 ice creams were sold on Friday.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "ido-0": {
+  "goal": "We find: how many ice creams were sold on Wednesday.",
+  "steps": [
+   "Find the Wednesday row. The key: 1 star = 10.",
+   "The Wednesday row has 4 whole stars.",
+   "Count in 10s, 1 count for each star.",
+   "So 10, 20, 30, 40. 40 ice creams were sold on Wednesday."
+  ],
+  "why": "Each star is 10, so we count in 10s.",
+  "say": [
+   "1 star is 10.",
+   "I count in 10s.",
+   "40 ice creams were sold on Wednesday."
+  ],
+  "answer": "40 ice creams were sold on Wednesday."
+ },
+ "ido-1": {
+  "goal": "We find: how many ice creams were sold on Thursday.",
+  "steps": [
+   "Find the Thursday row. The key: 1 star = 10.",
+   "Half a star is half of 10. That is 5.",
+   "The Thursday row has 1 whole star and half a star.",
+   "Count in 10s for the whole star. Then add 5 for the half.",
+   "So 10 + 5 = 15. 15 ice creams were sold on Thursday."
+  ],
+  "why": "Each star is 10, so we count in 10s. Half a star is half of 10.",
+  "say": [
+   "1 star is 10.",
+   "I count in 10s.",
+   "Half a star is 5.",
+   "15 ice creams were sold on Thursday."
+  ],
+  "answer": "15 ice creams were sold on Thursday."
+ },
+ "wedo-1": {
+  "goal": "We find: how many more were sold on Wednesday than on Tuesday.",
+  "steps": [
+   "Find the Wednesday row and the Tuesday row. The key: 1 star = 10.",
+   "Count each row in 10s, 1 count for each star.",
+   "Wednesday is 40 and Tuesday is 20.",
+   "Subtract to find how many more.",
+   "So 40 − 20 = 20. 20 more were sold on Wednesday than on Tuesday."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Wednesday is 40.",
+   "Tuesday is 20.",
+   "40 − 20 = 20.",
+   "20 more."
+  ],
+  "answer": "20 more were sold on Wednesday than on Tuesday."
+ },
+ "youdo-1": {
+  "goal": "We find: how many more white cars than red cars.",
+  "steps": [
+   "Find the white row and the red row. The key: 1 square = 2.",
+   "Count each row in 2s, 1 count for each square.",
+   "White is 12 and red is 10.",
+   "Subtract to find how many more.",
+   "So 12 − 10 = 2. There are 2 more white cars than red cars."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "White is 12.",
+   "Red is 10.",
+   "12 − 10 = 2.",
+   "2 more."
+  ],
+  "answer": "There are 2 more white cars than red cars."
+ },
+ "wedo-3": {
+  "goal": "We find: how many ice creams were sold in total.",
+  "steps": [
+   "Look at every row. The key: 1 star = 10.",
+   "Half a star is half of 10. That is 5.",
+   "Count each row in 10s, 1 count for each whole star. Then add 5 for a half.",
+   "Monday is 30, Tuesday is 20, Wednesday is 40, Thursday is 15 and Friday is 25.",
+   "Add the 3 tens numbers first. Then add the other 2.",
+   "So 30 + 20 + 40 = 90 and 15 + 25 = 40. 90 + 40 = 130. 30 + 20 + 40 + 15 + 25 = 130 ice creams."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 130 ice creams."
+  ],
+  "answer": "30 + 20 + 40 + 15 + 25 = 130 ice creams."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars there are in total.",
+  "steps": [
+   "Look at every row. The key: 1 square = 2.",
+   "Half a square is half of 2. That is 1.",
+   "Count each row in 2s, 1 count for each whole square. Then add 1 for a half.",
+   "Red is 10, blue is 7, white is 12 and yellow is 3.",
+   "Look for 2 numbers that make 10.",
+   "So 7 + 3 = 10 and 10 + 10 + 12 = 32. 10 + 7 + 12 + 3 = 32 cars."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 32 cars."
+  ],
+  "answer": "10 + 7 + 12 + 3 = 32 cars."
+ },
+ "pre-2": {
+  "goal": "We find: 40 − 15.",
+  "steps": [
+   "Write 40 over 15, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 4 is now 3. 3 − 1 = 2.",
+   "So 40 − 15 = 25."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 3 − 1 = 2.",
+   "40 − 15 = 25."
+  ],
+  "answer": "40 − 15 = 25."
+ },
+ "warm-3": {
+  "goal": "We find: 25 dh + 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "So 50 dh + 10 dh = 60 dh."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Two 25s make 50.",
+   "10 more.",
+   "60 dh."
+  ],
+  "answer": "60 dh"
+ }
+}

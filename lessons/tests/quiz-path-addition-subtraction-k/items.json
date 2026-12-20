@@ -460,8 +460,8 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no.",
-       "form_prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. Yes No 3 + 1 = ___",
+       "prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no.",
+       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. Yes No 3 + 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -472,8 +472,8 @@
        "paper_answer": "No",
        "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
        "points": 1,
-       "help": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
-       "read_aloud": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
+       "help": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. What is 3 plus 1?",
+       "read_aloud": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. What is 3 plus 1?",
        "model_boxes": false,
        "answer_line": "Yes No 3 + 1 = ___",
        "scoring": "auto",
@@ -1127,7 +1127,7 @@
      "key": "quiz-path-addition-subtraction-k/w04-key.pdf",
      "html": "quiz-path-addition-subtraction-k/w04.html",
      "key_html": "quiz-path-addition-subtraction-k/w04-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -1151,7 +1151,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
@@ -1164,10 +1164,16 @@
         "where": "quiz-path-addition-subtraction-k W04 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-k W04 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1384,6 +1390,54 @@
        "ccss": [
         "K.OA.A.5"
        ],
+       "prompt": "Write the answer.",
+       "form_prompt": "Write the answer.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Write the answer.",
+       "read_aloud": "Write the answer.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-k/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Add_subtract_within_5_column",
+        "title": "Add and subtract within 5 written vertically (column form)",
+        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+        "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-k-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.5"
+       ],
        "prompt": "Count. Write the answer.",
        "form_prompt": "Count. Write the answer.",
        "form": "as on paper",
@@ -1405,54 +1459,6 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-addition-subtraction-k/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Add_subtract_within_5_column",
-        "title": "Add and subtract within 5 written vertically (column form)",
-        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
-        "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": "col"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-k-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "prompt": "Write the answer.",
-       "form_prompt": "Write the answer.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Write the answer.",
-       "read_aloud": "Write the answer.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-k/w04.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -1461,11 +1467,11 @@
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
         "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
         "week": "Week 4",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

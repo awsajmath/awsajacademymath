@@ -93,7 +93,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-and-decimals/standard-pre.pdf",
      "key": "g5-fractions-and-decimals/standard-pre-key.pdf",
      "pages": 4,
@@ -260,7 +260,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-and-decimals/standard-post.pdf",
      "key": "g5-fractions-and-decimals/standard-post-key.pdf",
      "pages": 2,
@@ -440,7 +440,7 @@
     {
      "id": "G5_Decimal_and_fraction_equivalents",
      "title": "Decimal and fraction equivalents",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3",
       "4.NF.C.6"
@@ -450,7 +450,7 @@
     {
      "id": "G5_Fractions_as_division",
      "title": "Fractions as division",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3"
      ],
@@ -501,7 +501,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-and-decimals/priority-pre.pdf",
      "key": "g5-fractions-and-decimals/priority-pre-key.pdf",
      "pages": 4,
@@ -538,7 +538,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -577,7 +577,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -615,7 +615,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -656,7 +656,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 3",
         "helper": "sdiv"
        },
@@ -668,7 +668,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-and-decimals/priority-post.pdf",
      "key": "g5-fractions-and-decimals/priority-post-key.pdf",
      "pages": 2,
@@ -705,7 +705,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -750,7 +750,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -788,7 +788,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -829,7 +829,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": "sdiv"
        },
@@ -848,7 +848,7 @@
     {
      "id": "G5_Decimal_and_fraction_equivalents",
      "title": "Decimal and fraction equivalents",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "5.NF.B.3",
       "4.NF.C.6"
@@ -909,7 +909,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-fractions-and-decimals/essential-pre.pdf",
      "key": "g5-fractions-and-decimals/essential-pre-key.pdf",
      "pages": 4,
@@ -946,7 +946,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -985,7 +985,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1076,7 +1076,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-fractions-and-decimals/essential-post.pdf",
      "key": "g5-fractions-and-decimals/essential-post-key.pdf",
      "pages": 2,
@@ -1113,7 +1113,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1158,7 +1158,7 @@
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 5",
         "helper": ""
        },

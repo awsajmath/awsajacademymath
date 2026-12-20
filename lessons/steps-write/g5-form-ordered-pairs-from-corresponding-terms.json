@@ -1,0 +1,79 @@
+{
+ "warm-2": {
+  "goal": "We find: 3/4 of 24.",
+  "steps": [
+   "Draw a bar for 24 in 4 equal parts.",
+   "Find 1 part: 24 ÷ 4 = 6.",
+   "3/4 is 3 parts: 3 × 6 = 18.",
+   "So 3/4 of 24 = 18."
+  ],
+  "why": "1 part is 6, and 3/4 is 3 parts: 3 × 6 = 18.",
+  "say": [
+   "1 part: 24 ÷ 4 = 6.",
+   "3 parts: 3 × 6 = 18.",
+   "3/4 of 24 is 18."
+  ],
+  "answer": "3/4 of 24 = 18."
+ },
+ "warm-3": {
+  "goal": "We find: 2 L 400 mL = ? mL.",
+  "steps": [
+   "Split it: 2 L and 400 mL.",
+   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
+   "So 2 L 400 mL = 2,000 + 400 = 2,400 mL."
+  ],
+  "why": "2 L is 2,000 mL, and 400 mL more makes 2,400 mL.",
+  "say": [
+   "Split it.",
+   "2 L = 2,000 mL.",
+   "Join: 2,400 mL."
+  ],
+  "answer": "2 L 400 mL = 2,400 mL."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 3,452 rounded to the nearest 100.",
+  "steps": [
+   "3,452 is between 3,400 and 3,500.",
+   "Mark halfway: 3,450.",
+   "3,452 is after halfway.",
+   "3,452 is nearer 3,500 than 3,400.",
+   "So 3,452 rounds to 3,500."
+  ],
+  "why": "3,452 is after halfway, 3,450, so it is nearer 3,500.",
+  "say": [
+   "3,452 is between 3,400 and 3,500.",
+   "It is after halfway.",
+   "3,452 rounds to 3,500."
+  ],
+  "answer": "3,452 rounds to 3,500."
+ },
+ "pre-1": {
+  "goal": "We find: the next number after 6.",
+  "steps": [
+   "The rule is add 3. Each number is 3 more.",
+   "Check: 0 + 3 = 3. 3 + 3 = 6.",
+   "6 + 3 = 9.",
+   "So the next number is 9."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "The rule is add 3.",
+   "0, 3, 6, then 9."
+  ],
+  "answer": "The next number is 9."
+ }
+}

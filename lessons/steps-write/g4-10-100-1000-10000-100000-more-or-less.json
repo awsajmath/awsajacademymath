@@ -1,0 +1,397 @@
+{
+ "warm-2": {
+  "goal": "We find: 345 + 200.",
+  "steps": [
+   "200 is 2 hundreds.",
+   "Hundreds: 3 + 2 = 5.",
+   "The tens and ones stay the same.",
+   "So 345 + 200 = 545."
+  ],
+  "why": "Only the hundreds change: 3 hundreds become 5 hundreds.",
+  "say": [
+   "200 is 2 hundreds.",
+   "Only the hundreds change.",
+   "345 + 200 = 545."
+  ],
+  "answer": "345 + 200 = 545."
+ },
+ "pre-0": {
+  "goal": "We find: 10 more than 3,684.",
+  "steps": [
+   "Find the tens: 8.",
+   "Add 1 ten: 8 + 1 = 9.",
+   "So 10 more than 3,684 is 3,694."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 more: the tens change.",
+   "10 more than 3,684 is 3,694."
+  ],
+  "answer": "10 more than 3,684 is 3,694."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 less than 5,210.",
+  "steps": [
+   "Find the thousands: 5.",
+   "Take 1 thousand: 5 − 1 = 4.",
+   "So 1,000 less than 5,210 is 4,210."
+  ],
+  "why": "1,000 less changes only the thousands digit.",
+  "say": [
+   "1,000 less: the thousands change.",
+   "1,000 less than 5,210 is 4,210."
+  ],
+  "answer": "1,000 less than 5,210 is 4,210."
+ },
+ "pre-2": {
+  "goal": "We find: 1,000 more than 7,240.",
+  "steps": [
+   "Find the thousands: 7.",
+   "Add 1 thousand: 7 + 1 = 8.",
+   "So 1,000 more than 7,240 is 8,240."
+  ],
+  "why": "1,000 more changes only the thousands digit.",
+  "say": [
+   "1,000 more: the thousands change.",
+   "1,000 more than 7,240 is 8,240."
+  ],
+  "answer": "1,000 more than 7,240 is 8,240."
+ },
+ "ido-0": {
+  "goal": "We find: 10 more than 312,368.",
+  "steps": [
+   "10 is 1 ten. Point to the tens column: 6.",
+   "Add 1: 6 tens become 7 tens.",
+   "Copy the other digits.",
+   "So 10 more than 312,368 is 312,378."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 is 1 ten.",
+   "Only the tens digit changes.",
+   "10 more is 312,378."
+  ],
+  "answer": "10 more than 312,368 is 312,378."
+ },
+ "ido-1": {
+  "goal": "We find: 10,000 less than 312,368.",
+  "steps": [
+   "10,000 is 1 ten thousand. Point to the ten thousands: 1.",
+   "Take 1: 1 − 1 = 0.",
+   "Keep the 0. It holds the place.",
+   "So 10,000 less than 312,368 is 302,368."
+  ],
+  "why": "10,000 less changes only the ten thousands digit, from 1 to 0.",
+  "say": [
+   "10,000 is 1 ten thousand.",
+   "The 0 holds the place.",
+   "10,000 less is 302,368."
+  ],
+  "answer": "10,000 less than 312,368 is 302,368."
+ },
+ "ido-2": {
+  "goal": "We find: 10 more than 2,090.",
+  "steps": [
+   "Tens: 9 + 1 = 10 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "Hundreds: 0 + 1 = 1. Tens: 0.",
+   "So 10 more than 2,090 is 2,100."
+  ],
+  "why": "10 tens make 1 hundred, so the hundreds and tens both change.",
+  "say": [
+   "9 tens and 1 ten.",
+   "I exchange 10 tens.",
+   "10 more than 2,090 is 2,100."
+  ],
+  "answer": "10 more than 2,090 is 2,100."
+ },
+ "wedo-0": {
+  "goal": "We find: 10 more than 245,163.",
+  "steps": [
+   "10 is in the tens place.",
+   "Tens: 6 + 1 = 7.",
+   "Copy the other digits: 2, 4, 5, 1 and 3.",
+   "So 10 more than 245,163 is 245,173."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 is in the tens.",
+   "The other digits stay.",
+   "10 more is 245,173."
+  ],
+  "answer": "10 more than 245,163 is 245,173."
+ },
+ "wedo-1": {
+  "goal": "We find: the next 2 numbers going up by 100.",
+  "steps": [
+   "Look at the hundreds: 45,320 has 3, 45,420 has 4.",
+   "Each step adds 1 hundred.",
+   "Next the hundreds are 5, then 6.",
+   "So the numbers are 45,520 and 45,620."
+  ],
+  "why": "Adding 100 changes only the hundreds digit by 1 each step.",
+  "say": [
+   "Each step adds 1 hundred.",
+   "45,520, then 45,620."
+  ],
+  "answer": "The next numbers are 45,520 and 45,620."
+ },
+ "wedo-2": {
+  "goal": "We find: 100,000 more than 274,815.",
+  "steps": [
+   "100,000 is in the hundred thousands place: 2.",
+   "Add 1: 2 + 1 = 3.",
+   "Copy the other digits.",
+   "So 100,000 more than 274,815 is 374,815."
+  ],
+  "why": "100,000 more changes only the hundred thousands digit.",
+  "say": [
+   "Only that digit changes.",
+   "2 + 1 = 3.",
+   "100,000 more is 374,815."
+  ],
+  "answer": "100,000 more than 274,815 is 374,815."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 100 less than 2,062 equal to 2,962?",
+  "steps": [
+   "Hundreds: 0. We cannot take 1 hundred.",
+   "Exchange 1 thousand for 10 hundreds.",
+   "Take 1 hundred: 9 hundreds are left. 1 thousand is left.",
+   "Faisal did not exchange the thousand.",
+   "So circle False. 100 less than 2,062 is 1,962."
+  ],
+  "why": "With 0 hundreds we exchange 1 thousand, so the thousands go down to 1.",
+  "say": [
+   "0 hundreds.",
+   "I exchange 1 thousand.",
+   "100 less is 1,962."
+  ],
+  "answer": "False. 100 less than 2,062 is 1,962."
+ },
+ "wedo-4": {
+  "goal": "We find: 1,000 more than 49,500. Circle it.",
+  "steps": [
+   "Thousands: 9 + 1 = 10 thousands.",
+   "Exchange 10 thousands for 1 ten thousand.",
+   "Now 5 ten thousands, 0 thousands, 5 hundreds.",
+   "Look at a) 49,600, b) 50,500, c) 59,500.",
+   "So circle b) 50,500."
+  ],
+  "why": "10 thousands make 1 ten thousand, so the ten thousands and thousands both change.",
+  "say": [
+   "10 thousands make 1 ten thousand.",
+   "I exchange.",
+   "1,000 more is 50,500."
+  ],
+  "answer": "1,000 more than 49,500 is 50,500. Circle b."
+ },
+ "youdo-0": {
+  "goal": "We find: 10 more than 45,627.",
+  "steps": [
+   "Find the tens: 2.",
+   "Add 1: 2 + 1 = 3.",
+   "So 10 more than 45,627 is 45,637."
+  ],
+  "why": "10 more changes only the tens digit.",
+  "say": [
+   "10 more: the tens change.",
+   "10 more than 45,627 is 45,637."
+  ],
+  "answer": "10 more than 45,627 is 45,637."
+ },
+ "youdo-1": {
+  "goal": "We find: 100 less than 83,950.",
+  "steps": [
+   "Find the hundreds: 9.",
+   "Take 1: 9 − 1 = 8.",
+   "So 100 less than 83,950 is 83,850."
+  ],
+  "why": "100 less changes only the hundreds digit.",
+  "say": [
+   "100 less: the hundreds change.",
+   "100 less than 83,950 is 83,850."
+  ],
+  "answer": "100 less than 83,950 is 83,850."
+ },
+ "youdo-2": {
+  "goal": "We find: 1,000 more than 256,301.",
+  "steps": [
+   "Find the thousands: 6.",
+   "Add 1: 6 + 1 = 7.",
+   "So 1,000 more than 256,301 is 257,301."
+  ],
+  "why": "1,000 more changes only the thousands digit.",
+  "say": [
+   "1,000 more: the thousands change.",
+   "1,000 more is 257,301."
+  ],
+  "answer": "1,000 more than 256,301 is 257,301."
+ },
+ "exit-0": {
+  "goal": "We find: 1,000 less than 20,417, and 10 less than 20,417.",
+  "steps": [
+   "1,000 less: 20,417 has 0 thousands.",
+   "Exchange 1 ten thousand for 10 thousands. Take 1 thousand: 9 thousands.",
+   "10 less: tens 1 − 1 = 0.",
+   "The other digits stay.",
+   "So 1,000 less is 19,417. 10 less is 20,407."
+  ],
+  "why": "With 0 thousands we exchange a ten thousand; 10 less changes only the tens.",
+  "say": [
+   "0 thousands: I exchange.",
+   "1,000 less is 19,417.",
+   "10 less is 20,407."
+  ],
+  "answer": "1,000 less than 20,417 is 19,417, and 20,407 is 10 less than 20,417.",
+  "note": "Exit answer key is empty; 19,417 and 20,407 are from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the mistake in 7,875, 8,875, 9,875, 11,875.",
+  "steps": [
+   "Each step adds 1,000.",
+   "7,875 to 8,875 to 9,875 is right.",
+   "9,875 + 1,000: thousands 9 + 1 = 10. Exchange for 1 ten thousand.",
+   "That makes 10,875, not 11,875.",
+   "So it should be 10,875."
+  ],
+  "why": "10 thousands make 1 ten thousand, so 9,875 + 1,000 = 10,875.",
+  "say": [
+   "9 thousands and 1 thousand.",
+   "I exchange.",
+   "It should be 10,875."
+  ],
+  "answer": "It should be 10,875.",
+  "note": "Exit answer key is empty; 10,875 is from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 10,000 more and 10,000 less than 64,309.",
+  "steps": [
+   "10,000 is in the ten thousands place: 6.",
+   "More: 6 + 1 = 7.",
+   "Less: 6 − 1 = 5.",
+   "So 10,000 more is 74,309. 10,000 less is 54,309."
+  ],
+  "why": "Only the ten thousands digit changes, by 1 each way.",
+  "say": [
+   "Only that digit changes.",
+   "10,000 more is 74,309.",
+   "10,000 less is 54,309."
+  ],
+  "answer": "10,000 more than 64,309 is 74,309, and 10,000 less is 54,309."
+ },
+ "youdo-4": {
+  "goal": "We find: 100 more than 199,950.",
+  "steps": [
+   "Hundreds: 9 + 1 = 10. Exchange for 1 thousand.",
+   "Thousands: 9 + 1 = 10. Exchange for 1 ten thousand.",
+   "Ten thousands: 9 + 1 = 10. Exchange for 1 hundred thousand.",
+   "Hundred thousands: 1 + 1 = 2. The tens and ones stay.",
+   "So 100 more than 199,950 is 200,050."
+  ],
+  "why": "We exchange 3 times, so 4 places change. The 5 tens and 0 ones stay.",
+  "say": [
+   "10 makes 1 in the next place.",
+   "I exchange 3 times.",
+   "100 more is 200,050."
+  ],
+  "answer": "100 more than 199,950 is 200,050."
+ },
+ "youdo-5": {
+  "goal": "We decide: where the thousands digit changes when we add 100.",
+  "steps": [
+   "Look at each hundreds digit. A 9 makes 10 hundreds.",
+   "3,950 + 100 = 4,050. Yes.",
+   "5,450 + 100 = 5,550. No.",
+   "6,920 + 100 = 7,020. 12,980 + 100 = 13,080. Yes.",
+   "So circle 3,950, 6,920 and 12,980."
+  ],
+  "why": "Only a hundreds digit of 9 makes 10 hundreds, which we exchange for 1 thousand.",
+  "say": [
+   "Look for 9 hundreds.",
+   "10 hundreds make 1 thousand.",
+   "3,950, 6,920 and 12,980."
+  ],
+  "answer": "Circle 3,950, 6,920 and 12,980."
+ },
+ "youdo-6": {
+  "goal": "We decide: do 9,492, 9,502, 9,512 go up by 100?",
+  "steps": [
+   "Find the step: 9,502 − 9,492 = 10.",
+   "Check the next step: 9,512 − 9,502 = 10.",
+   "The step is 10, not 100.",
+   "So circle False. They go up by 10."
+  ],
+  "why": "Each step adds 1 ten. From 9,492 the tens pass 9, so the hundreds change too.",
+  "say": [
+   "I find the step.",
+   "The step is 10.",
+   "It is False."
+  ],
+  "answer": "False. The numbers go up by 10."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 10 more than 312,368 equal to 3,123,680?",
+  "steps": [
+   "10 more is 1 more ten, not a 0 on the end.",
+   "Find the tens: 6. Add 1: 7.",
+   "Copy the other digits.",
+   "So circle False. 10 more is 312,378."
+  ],
+  "why": "10 more changes only the tens digit; Omar wrote a 0 on the end instead.",
+  "say": [
+   "10 more is 1 more ten.",
+   "10 more is 312,378.",
+   "It is False."
+  ],
+  "answer": "False. 10 more than 312,368 is 312,378."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-3": {
+  "goal": "We find: 46 rounded to the nearest 10.",
+  "steps": [
+   "46 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "46 is after halfway.",
+   "46 is nearer 50 than 40.",
+   "So 46 rounds to 50."
+  ],
+  "why": "46 is after halfway, 45, so it is nearer 50.",
+  "say": [
+   "46 is between 40 and 50.",
+   "It is after halfway.",
+   "46 rounds to 50."
+  ],
+  "answer": "46 rounds to 50."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 5 in 352,410.",
+  "steps": [
+   "Write 352,410 in a place value chart.",
+   "The 5 is in the ten thousands place.",
+   "5 ten thousands is 50,000.",
+   "So the 5 is worth 50,000."
+  ],
+  "why": "The 5 is in the ten thousands place, so it is worth 5 ten thousands.",
+  "say": [
+   "Find the 5.",
+   "It is in the ten thousands.",
+   "It is worth 50,000."
+  ],
+  "answer": "The 5 in 352,410 is worth 50,000."
+ }
+}

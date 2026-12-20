@@ -31,11 +31,11 @@ def cm_ruler(x0, y, n, ppc=40, h=64, mmlab=False, fs=22):
 
 def meas(kind, mm, n=None, ppc=40, start=0, mmlab=False, color=None, oh=34):
     """one object (kind) lying above a cm ruler, its right end at mm. It starts at 0 (start=6: it starts at the 6 mm
-    mark, not at 0, Tiny's mistake) and red dashed lines drop from both ends to the ruler."""
+    mark, not at 0, Esraa's mistake) and red dashed lines drop from both ends to the ruler."""
     n = n or math.ceil(mm / 10 + 0.4)
     x0, oy = 46, 6
     ry = oy + oh + 14
-    a = x0 + start * ppc / 10            # start > 0: the object does not start at 0 (Tiny's mistake)
+    a = x0 + start * ppc / 10            # start > 0: the object does not start at 0 (Esraa's mistake)
     b_ = x0 + mm * ppc / 10
     body = thing(kind, a, b_, oy, h=oh, color=color)
     for x in (a, b_):
@@ -108,7 +108,7 @@ L = dict(
              notes="DO: Find 0. Follow the red line to 5. SAY: 'It ends at a long mark: exactly 5 cm. No extra millimeters.'"),
         dict(wide=True, prompt="Find the length of the crayon.", svg=meas("crayon", 28, n=4, ppc=56), work=CM_MM, a="2 cm and 8 mm",
              notes="THINK ALOUD: 'Whole centimeters: 1, 2. Then the small spaces: the 5 mm mark is 5, then 6, 7, 8.' SAY: '2 cm and 8 mm.'"),
-        dict(prompt="Tiny says the straw is 95 cm long. Find the right length.", wide=True, svg=meas("straw", 95, n=10, mmlab=True),
+        dict(prompt="Esraa says the straw is 95 cm long. Find the right length.", wide=True, svg=meas("straw", 95, n=10, mmlab=True),
              work=CM_MM, a="95 mm = 9 cm and 5 mm (not 95 cm)",
              notes="ASK: 'Look at the numbers. Is this ruler in cm or mm?' (mm). SAY: '95 mm. 10 mm make 1 cm, so 9 cm and 5 mm.'"),
     ],
@@ -131,7 +131,7 @@ L = dict(
         dict(stars=2, prompt="Use a real ruler. Draw a line 5 cm and 7 mm long.", wide=True, work=DRAW, a="A line 57 mm long (check with a ruler)."),
         dict(stars=2, prompt="This ruler shows mm. Write the length in cm and mm.", wide=True, svg=meas("stick", 63, n=8, mmlab=True, ppc=48),
              work='<p class="big">63 mm</p>' + frame("= {B} cm and {B} mm"), a="6 cm and 3 mm"),
-        dict(stars=3, prompt="Tiny says the glue stick is 6 cm and 4 mm long. Is Tiny right? Circle.", wide=True, svg=meas("glue", 64, n=8, start=6, ppc=48),
+        dict(stars=3, prompt="Bilal says the glue stick is 6 cm and 4 mm long. Is Bilal right? Circle.", wide=True, svg=meas("glue", 64, n=8, start=6, ppc=48),
              work=choices(["Yes", "No"]) + frame("It is {B} cm and {B} mm long."),
              a="No. The glue stick starts at 6 mm, not at 0. 64 − 6 = 58 mm, so it is 5 cm and 8 mm long."),
         dict(stars=3, prompt="This is Sara's line: 5 cm and 4 mm. Omar's line is 5 mm shorter. Find the length of Omar's line.",
@@ -163,9 +163,9 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A says the whole cm, B counts the extra mm; both say the length. Then each draws a line with a real ruler and the partner checks it.</p>
 <h4>Watch for</h4><ul><li><b>Writes mm before cm:</b> “Centimeters first, then millimeters.”</li><li><b>Miscounts the mm:</b> “Start at the 5 mm mark. Count on.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real cm/mm rulers and objects on the tables. Read each question aloud. For the drawing problems students MUST use a real ruler: the sheet's rulers are not true size.</p>
-<h4>Skip if overloaded</h4><p>Protect: measure and record one length as “___ cm and ___ mm”. Leave Tiny's start-not-at-0 and Sara and Omar (★★★) until measuring is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: measure and record one length as “___ cm and ___ mm”. Leave Bilal's start-not-at-0 and Sara and Omar (★★★) until measuring is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Straw: 3 cm and 5 mm. Shows: reads whole cm, then extra mm, cm first.</li><li>85 mm is the same as 8 cm and 5 mm. Shows: the same length written two ways.</li></ul>
-<h4>Show call</h4><p>Show a crayon box on a mm ruler ending at 75. Tiny says “75 cm”. “Do you agree? Why not?” (75 mm = 7 cm and 5 mm.)</p>""",
+<h4>Show call</h4><p>Show a crayon box on a mm ruler ending at 75. Esraa says “75 cm”. “Do you agree? Why not?” (75 mm = 7 cm and 5 mm.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. The ruler pictures are not true size: never put a real ruler on them. Draw lines with a real ruler.</p>
 <h4>Sentence stems</h4><p>“The ___ is ___ cm and ___ mm long.” “It is exactly ___ cm.” “___ mm is the same as ___ cm and ___ mm.”</p><h4>Support</h4><p>Real cm/mm rulers, pencils, erasers, glue sticks, straws; a big 1 cm card with 10 mm spaces.</p>""",
 }
@@ -210,11 +210,11 @@ for p, g in zip(L["ido"], [
         ell="Point: long mark = cm, small marks = mm. Frame: “___ cm and ___ mm.”",
         tier2="Forced choice: “Is it nearer 2 cm or 3 cm?” Then count the extra mm.",
         watch="Writing 3 cm (the next number). Response: “Is it past 3? Read the last whole cm: 2.”"),
-    _gd(intro="In this problem we find Tiny's mistake. The ruler is in mm.",
+    _gd(intro="In this problem we find Esraa's mistake. The ruler is in mm.",
         steps=["Read the numbers: 10, 20, 30. The ruler shows mm.", "The straw ends at 95: 95 mm.", "10 mm = 1 cm, so 90 mm = 9 cm.", "Write 9 cm and 5 mm."],
         tools=[RU(95, "stick")], point="Check the scale: 95 mm = 9 cm and 5 mm, not 95 cm, because each 10 mm is 1 cm.",
         say="“Is this ruler in cm or mm? How do you know?”", student="“95 mm is the same as 9 cm and 5 mm.”",
-        ell="Point to the “mm” on the ruler. Frame: “Tiny is wrong. It is ___ mm.”",
+        ell="Point to the “mm” on the ruler. Frame: “Esraa is wrong. It is ___ mm.”",
         tier2="Hold a real 95 mm straw: “Is it as long as your arm? 95 cm is very long!”",
         watch="Agreeing with 95 cm. Response: “Look at the numbers on the ruler: 10, 20 ... It is in mm.”"),
 ]): p["guide"] = g
@@ -270,9 +270,9 @@ for p, g in zip(L["youdo"], [
         tools=[RU(63, "stick")], point="★★ 63 mm = 6 cm and 3 mm, because each 10 mm is 1 cm.", ell="Frame: “63 mm is ___ cm and ___ mm.”",
         tier2="Count in 10s: 10, 20 ... 60 is 6 cm.", tell="“Look at the ruler numbers first: cm or mm?”",
         watch="Writing 63 cm. Response: “The ruler is in mm. How many 10s in 63?”"),
-    _gd(intro="In this problem we decide if Tiny measured the right way.",
-        steps=["Look at the start of the glue stick: it starts at 6 mm, not at 0.", "Tiny read only the end: 6 cm and 4 mm.", "Count from the start: 64 − 6 = 58 mm.", "Circle No. It is 5 cm and 8 mm."],
-        tools=[RU(64, "stick", start=0.6)], point="★★★ The start must be at 0, or count the spaces from the start: 5 cm and 8 mm.", ell="Frame: “Tiny is wrong. It starts at 6 mm. It is ___ cm and ___ mm.”",
+    _gd(intro="In this problem we decide if Bilal measured the right way.",
+        steps=["Look at the start of the glue stick: it starts at 6 mm, not at 0.", "Bilal read only the end: 6 cm and 4 mm.", "Count from the start: 64 − 6 = 58 mm.", "Circle No. It is 5 cm and 8 mm."],
+        tools=[RU(64, "stick", start=0.6)], point="★★★ The start must be at 0, or count the spaces from the start: 5 cm and 8 mm.", ell="Frame: “Bilal is wrong. It starts at 6 mm. It is ___ cm and ___ mm.”",
         tier2="Show it with a real ruler: line up at the edge, then at 0.", tell="“Check the start, then the end.”",
         watch="Circling Yes. Response: “Where does the glue stick start? Is that 0?”", reveals="Knows to start at 0. Skip if overloaded."),
     _gd(intro="In this problem we find a length 5 mm shorter.",
@@ -482,7 +482,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the length of A and B.', correct_when='Points to A: 6 cm and 4 mm · B: 2 cm and 3 mm', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0, 'end': 6.4, 'object': 'pencil'}),
         dict(mode='build', prompt='Use the ruler to show a line 5 cm and 7 mm long.', correct_when='Builds it: A line 57 mm long (check with a ruler).', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0, 'end': 5.7, 'object': 'pencil'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ cm and ... mm.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '6 cm and ___ mm.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 6 cm and 3 mm (or holds up the number cards): 6 cm and 3 mm', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0, 'end': 6.3, 'object': 'stick'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The glue stick does not start at 0.', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0.6, 'end': 6.4, 'object': 'stick'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Bilal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The glue stick does not start at 0.', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0.6, 'end': 6.4, 'object': 'stick'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ cm and ... mm.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '4 cm and ___ mm.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}], correct_when='Says 4 cm and 9 mm (or holds up the number cards): 4 cm and 9 mm (49 mm)', tool={'k': 'ruler', 'unit': 'cm', 'mm': True, 'length': 10, 'start': 0, 'end': 5.4, 'object': 'ribbon'}),
     ],
     "exit": [

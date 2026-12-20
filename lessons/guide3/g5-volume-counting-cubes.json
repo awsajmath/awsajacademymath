@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's volume, layer by layer.",
+   "say": "Let's check Reem's volume, layer by layer.",
    "ask": "How many cubes are in each layer?",
    "look_for": {
     "right": "No. 9 cubes in each layer and 2 layers: 9 × 2 = 18 cm³.",

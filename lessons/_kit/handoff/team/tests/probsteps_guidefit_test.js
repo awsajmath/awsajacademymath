@@ -30,6 +30,8 @@ const LESSONS = process.argv.length > 3 ? process.argv.slice(3) : ['g1-add-and-s
   'g1-add-to-the-next-10', 'g2-use-arrays', 'g2-what-is-perimeter', 'g4-percentages-as-fractions',
   'g4-area-of-compound-shapes', 'g3-compare-areas', 'g5-form-expressions', 'g4-equivalent-fractions-and-decimals-hundredths', 'k-1-more-1-less'];
 // problems whose guide steps do not fit the card (Tim's check of 10 random gains, 10 Dec), with why
+// (problems here that have Write it steps since the L5 passes open from those instead: g2-use-arrays youdo-4, g4-percentages-as-fractions ido-1;
+//  g2-what-is-perimeter youdo-5 has a written list since #182, checked for its verdict "Circle No." instead)
 const MISFIT = { 'g1-add-to-the-next-10': { 'youdo-0': 'picture' }, 'g2-use-arrays': { 'youdo-4': 'picture' }, 'g2-what-is-perimeter': { 'youdo-5': 'answer' },
   'g4-percentages-as-fractions': { 'ido-1': 'picture' } };
 
@@ -83,7 +85,7 @@ const LAST = () => {
 (async () => {
   const b = await chromium.launch();
   for (const slug of LESSONS) {
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple`);
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(600);
@@ -111,14 +113,18 @@ const LAST = () => {
     ok(!errs.length, `${slug}: no page errors (${errs.slice(0, 3).join(' | ')})`);
     if (slug === 'g1-add-and-subtract-10s') {
       const r = await p.evaluate(() => ({ unfit: window.AwsajSteps.unfit(), why: window.AwsajSteps.unfitWhy(), y3: (window.AwsajSteps._item('youdo-3') || {}).guide }));
-      ok(['youdo-0', 'youdo-2'].every(q => r.unfit.includes(q)), `${slug}: the two-problem notes (You Do 1, 2: "Read the answers: 30 and 45") do not fit their cards (${r.unfit.join(', ')})`);
+      // since the add-sub-one-place pass, You Do 1 and 2 have Write it steps for both problems of the card (no guide note is used)
+      const wr = await p.evaluate(async () => { const o = {}; for (const q of ['youdo-0', 'youdo-2']) { await window.AwsajSteps.open(q); const st = window.AwsajSteps.state(); o[q] = { src: st.source, last: st.steps[st.steps.length - 1] }; window.AwsajSteps.close(); } return o; });
+      const W2 = { 'youdo-0': /\b30\b.*\b45\b/, 'youdo-2': /\b51\b.*\b67\b/ };
+      ok(['youdo-0', 'youdo-2'].every(q => r.unfit.includes(q) || (wr[q].src === 'write' && W2[q].test(wr[q].last))), `${slug}: the two-problem notes (You Do 1, 2: "Read the answers: 30 and 45") do not fit their cards, or Write it steps show both answers (${r.unfit.join(', ')} / ${JSON.stringify(wr)})`);
       // its guide's last step "Write both on the grid." names neither answer: the Steps either do not take it, or write both
       // answers beside it (S17 fix 4)
       let last3 = '';
       if (r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text) && await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) {
         const M = (await p.evaluate(() => window.AwsajSteps.state())).total; for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next()); await wait(300);
         last3 = await p.evaluate(() => (document.querySelector('.ps-layer .ps-note.ps-last') || {}).textContent || ''); await p.evaluate(() => window.AwsajSteps.close()); }
-      ok(r.why['youdo-3'] === 'answer' && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
+      // since #182 the note is a written list (no fit check); it passes when the last step still shows both answers
+      ok((r.why['youdo-3'] === 'answer' || (/\b60\b/.test(last3) && /\b30\b/.test(last3))) && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
       // two questions, one answer box ("Find how many now. Find how many are left."): no "So there are 30 now."
       if (await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) { const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
         for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
@@ -130,7 +136,7 @@ const LAST = () => {
         if (opened) { const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
           for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
           const st = await p.evaluate(() => window.AwsajSteps.state());
-          ok(!st.steps.some(t => /\b(45|67)\b/.test(t)), `${slug} ${q}: no step names the other problem's answer (${st.steps.join(' / ')})`);
+          ok(st.source === 'write' || !st.steps.some(t => /\b(45|67)\b/.test(t)), `${slug} ${q}: no step names the other problem's answer, unless Write it steps cover both problems (${st.source}: ${st.steps.join(' / ')})`);
           await p.evaluate(() => window.AwsajSteps.close()); }
         else ok(true, `${slug} ${q}: no Steps`);
       }
@@ -149,19 +155,22 @@ const LAST = () => {
     if (slug === 'g5-form-ordered-pairs-from-corresponding-terms') { const r = await runOf('youdo-2');
       ok(!r || r.st.source !== 'guide' || /\(2, 8\)/.test(r.st.steps.join(' ') + ' ' + r.last), `${slug} youdo-2: no guide run that stops before the pairs (${r && r.st.source}: ${r && r.last})`); }
     if (slug === 'g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10') { await runOf('youdo-4');
-      const w = await p.evaluate(() => window.AwsajSteps.unfitWhy()['youdo-4']); ok(w === 'picture' || w === 'answer', `${slug} youdo-4: the guide steps (34 - 4, 30 - 3, last step "Tiny is wrong." for the answer "No") are not used with the number line of Tiny's 7 - 4 (${w})`); }
+      const w = await p.evaluate(async () => { const S = window.AwsajSteps; await S.open('youdo-4'); const st = S.state(); S.close(); return { why: S.unfitWhy()['youdo-4'], src: st.source, last: st.steps[st.steps.length - 1] }; });
+      ok(w.why === 'picture' || w.why === 'answer' || (w.src === 'write' && /^So circle No\b.*\b27\b/.test(w.last)), `${slug} youdo-4: the guide steps (34 - 4, 30 - 3, last step "Amna is wrong." for the answer "No") are not used with the number line of Amna's 7 - 4; Write it steps end "So circle No. ... 27" (${JSON.stringify(w)})`); }
     if (/^g5-multiply-and-divide-decimals-by-powers-of-10/.test(slug)) { const r = await runOf('ido-0');
       ok(!r || r.st.source !== 'guide' || /600/.test(r.st.steps.join(' ')), `${slug} ido-0: no guide run whose last step ("Count the zeros.") and one box (60) leave out 600 and 6,000 (${r && r.st.source})`); }
-    for (const [q, want] of Object.entries(MISFIT[slug] || {})) { await runOf(q);
-      const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want, `${slug} ${q}: the guide steps do not fit (${want}): ${w}`); }
+    // a problem that has Write it steps since (L5) opens from them, so the guide steps that do not fit are not used
+    for (const [q, want] of Object.entries(MISFIT[slug] || {})) { const r = await runOf(q);
+      const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want || (r && r.st.source === 'write') || (q === 'youdo-5' && slug === 'g2-what-is-perimeter' && r && /Circle No\b/.test(r.st.steps.join(' '))), `${slug} ${q}: the guide steps do not fit (${want}), or Write it steps are used: ${w || (r && r.st.source)}`); }
     // the split (Tim, 11 Dec)
     if (slug === 'g1-add-to-the-next-10') {
       // 67 + □ = 70 is read in the slide's order (once read as 70 + □ = 67, the engine's answer was −3): Steps for 3
       const r = await p.evaluate(async () => { const S = window.AwsajSteps; await S._resolve('exit-0'); const d = S._item('exit-0').data; return { h: S.hidden()['exit-0'] || '', a: d ? d.src.answer : null }; });
       ok(!r.h && r.a === '3', `${slug} exit-0: 67 + □ = 70 gets the engine's Steps for 3, not −3 (${JSON.stringify(r)})`); }
     if (slug === 'g4-equivalent-fractions-and-decimals-hundredths') { await p.waitForFunction(() => window.AwsajSteps.pruned, null, { timeout: 30000 }).catch(() => { });
-      const r = await p.evaluate(() => ({ h: window.AwsajSteps.hidden(), btn: !!window.AwsajSteps._item('pre-1').cl.querySelector('[data-pm="steps"]') }));
-      ok(r.h['pre-1'] && !r.btn, `${slug} pre-1: the engine's answer 10 for 1 whole = □ hundredths is not the card's 100: no Steps, no button (${JSON.stringify(r)})`); }
+      const r = await p.evaluate(async () => { const S = window.AwsajSteps, o = { h: S.hidden(), btn: !!S._item('pre-1').cl.querySelector('[data-pm="steps"]') }; if (await S.open('pre-1')) { const st = S.state(); o.src = st.source; o.last = st.steps[st.steps.length - 1]; S.close(); } return o; });
+      // since the fraction-decimal-percent pass it has Write it steps for the card's 100 (never the engine's 10)
+      ok((r.h['pre-1'] && !r.btn) || (r.src === 'write' && /\b100\b/.test(r.last) && !/\b10 hundredths\b/.test(r.last)), `${slug} pre-1: the engine's answer 10 for 1 whole = □ hundredths is not the card's 100: no Steps, no button, or Write it steps for 100 (${JSON.stringify(r)})`); }
     if (slug === 'g4-area-of-compound-shapes') { const r = await runOf('ido-0'); const pic = await p.evaluate(async () => { await window.AwsajSteps.open('ido-0'); const v = document.querySelector('.ps-vis'); const o = { vis: v && v.dataset.vis, own: !!(v && v.querySelector('.ps-ownpic')) }; window.AwsajSteps.close(); return o; });
       ok(r && pic.vis === 'words' && pic.own, `${slug} ido-0: steps in words beside the card's own shape, no number line (${JSON.stringify(pic)})`); }
     if (slug === 'g3-compare-areas') { const r = await runOf('youdo-5'); const L = r && r.st.steps.slice(-1)[0];

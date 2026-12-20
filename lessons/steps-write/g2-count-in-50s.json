@@ -1,0 +1,423 @@
+{
+ "pre-0": {
+  "goal": "We find: what comes after 20 when we count in 5s?",
+  "steps": [
+   "Count in 5s: 5, 10, 15, 20.",
+   "Jump +5 from 20: 25.",
+   "So 25 comes after 20."
+  ],
+  "why": "20 and 5 more is 25.",
+  "say": [
+   "Count in 5s adds 5 each time.",
+   "After 20 comes 25."
+  ],
+  "answer": "25 comes after 20."
+ },
+ "pre-2": {
+  "goal": "We find: what comes after 400 when we count in 100s?",
+  "steps": [
+   "Count in 100s: 100, 200, 300, 400.",
+   "Jump +100 from 400: 500.",
+   "So 500 comes after 400."
+  ],
+  "why": "400 and 1 more hundred is 500.",
+  "say": [
+   "Count in 100s adds 1 hundred.",
+   "After 400 comes 500."
+  ],
+  "answer": "500 comes after 400."
+ },
+ "ido-0": {
+  "goal": "We find: how many pencils? Each box has 50 pencils.",
+  "steps": [
+   "There are 7 boxes. Each box has 50 pencils.",
+   "Jump +50 for each box.",
+   "Count in 50s: 50, 100, 150, 200.",
+   "Keep going: 250, 300, 350.",
+   "So there are 350 pencils."
+  ],
+  "why": "7 jumps of 50 land on 350.",
+  "say": [
+   "2 boxes make 100.",
+   "50, 100, 150, 200,",
+   "250, 300, 350.",
+   "There are 350 pencils."
+  ],
+  "answer": "There are 350 pencils."
+ },
+ "ido-1": {
+  "goal": "We find: what is under 15 and under 25 in the 50s row?",
+  "steps": [
+   "Read the 5s: 5, 10, 15, 20, 25, 30.",
+   "Under 5 is 50. Under 10 is 100.",
+   "Count in 50s along the row: 150, 200, 250, 300.",
+   "So under 15 is 150. Under 25 is 250."
+  ],
+  "why": "The 50s are the 5s ten times bigger: 15 and 150, 25 and 250.",
+  "say": [
+   "50s are 5s ten times bigger.",
+   "Under 15 is 150.",
+   "Under 25 is 250."
+  ],
+  "answer": "Under 15 is 150. Under 25 is 250."
+ },
+ "wedo-0": {
+  "goal": "We find: how many pencils? 50, 100, 150, 200, ?",
+  "steps": [
+   "Read the counts: 50, 100, 150, 200.",
+   "The last box is 50 more.",
+   "Jump +50 from 200: 250.",
+   "So there are 250 pencils."
+  ],
+  "why": "50 more than 200 is 250.",
+  "say": [
+   "Each box is 50 more.",
+   "50 more than 200 is 250.",
+   "There are 250 pencils."
+  ],
+  "answer": "There are 250 pencils."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the track in 50s.",
+  "steps": [
+   "Start at 0. Jump +50 each box.",
+   "Count: 0, 50, 100, 150.",
+   "Jump on: 200, 250, 300.",
+   "Jump +50 from 300: 350.",
+   "So the missing numbers are 100, 200, 250 and 350."
+  ],
+  "why": "Each box is 50 more: 0, 50, 100, 150, 200, 250, 300, 350.",
+  "say": [
+   "Add 50 each time.",
+   "0, 50, 100, 150,",
+   "200, 250, 300, 350."
+  ],
+  "answer": "The missing numbers are 100, 200, 250 and 350."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money?",
+  "steps": [
+   "Each coin is 50 dh. There are 6 coins.",
+   "Jump +50 for each coin.",
+   "Count in 50s: 50, 100, 150.",
+   "Keep going: 200, 250, 300.",
+   "So there are 300 dirhams."
+  ],
+  "why": "6 jumps of 50 land on 300.",
+  "say": [
+   "Each coin is 50 dirhams.",
+   "2 coins make 100.",
+   "50, 100, 150, 200, 250, 300.",
+   "There are 300 dirhams."
+  ],
+  "answer": "There are 300 dirhams."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers when we count back in 50s.",
+  "steps": [
+   "Read 900, 850. The numbers get smaller.",
+   "Jump −50 from 850: 800.",
+   "Read 750. Jump −50: 700.",
+   "Jump −50 from 700: 650.",
+   "Check: 50 less than 650 is 600.",
+   "So the missing numbers are 800, 700 and 650."
+  ],
+  "why": "Each box is 50 less: 900, 850, 800, 750, 700, 650, 600.",
+  "say": [
+   "Take away 50 each time.",
+   "900, 850, 800, 750,",
+   "700, 650, 600."
+  ],
+  "answer": "The missing numbers are 800, 700 and 650."
+ },
+ "wedo-4": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Read 200 and 250. Each step is 50.",
+   "Count in 50s: 250, 300, 350, 400.",
+   "The first arrow points to 400.",
+   "Count on: 450, 500, 550.",
+   "The second arrow points to 550.",
+   "So the arrows point to 400 and 550."
+  ],
+  "why": "Each step is 50. 3 steps on from 400 is 550.",
+  "say": [
+   "Each step is 50.",
+   "200, 250, 300, 350, 400.",
+   "Then 450, 500, 550."
+  ],
+  "answer": "The arrows point to 400 and 550."
+ },
+ "youdo-0": {
+  "goal": "We find: how many cards? Each pack has 50 cards.",
+  "steps": [
+   "There are 4 packs. Each pack has 50 cards.",
+   "Jump +50 for each pack.",
+   "Count in 50s: 50, 100, 150, 200.",
+   "So there are 200 cards."
+  ],
+  "why": "4 jumps of 50 land on 200.",
+  "say": [
+   "Count in 50s.",
+   "2 packs make 100.",
+   "50, 100, 150, 200."
+  ],
+  "answer": "There are 200 cards."
+ },
+ "youdo-1": {
+  "goal": "We find: how many cards? Each pack has 50 cards.",
+  "steps": [
+   "There are 6 packs. Each pack has 50 cards.",
+   "Jump +50 for each pack.",
+   "Count in 50s: 50, 100, 150.",
+   "Keep going: 200, 250, 300.",
+   "So there are 300 cards."
+  ],
+  "why": "6 jumps of 50 land on 300.",
+  "say": [
+   "Count in 50s.",
+   "2 packs make 100.",
+   "50, 100, 150, 200, 250, 300."
+  ],
+  "answer": "There are 300 cards."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cards? Each pack has 50 cards.",
+  "steps": [
+   "There are 3 packs. Each pack has 50 cards.",
+   "Jump +50 for each pack.",
+   "Count in 50s: 50, 100, 150.",
+   "So there are 150 cards."
+  ],
+  "why": "3 jumps of 50 land on 150.",
+  "say": [
+   "Count in 50s.",
+   "2 packs make 100.",
+   "50, 100, 150."
+  ],
+  "answer": "There are 150 cards."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track in 50s.",
+  "steps": [
+   "Read 50. Jump +50: 100.",
+   "Read 150, 200. Jump +50: 250.",
+   "Jump +50: 300. Read 350.",
+   "Jump +50 from 350: 400.",
+   "Check: 50 more than 400 is 450.",
+   "So the missing numbers are 100, 250, 300 and 400."
+  ],
+  "why": "Each box is 50 more: 50, 100, 150, 200, 250, 300, 350, 400, 450.",
+  "say": [
+   "Add 50 each time.",
+   "50, 100, 150, 200, 250,",
+   "300, 350, 400, 450."
+  ],
+  "answer": "The missing numbers are 100, 250, 300 and 400."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers when we count in 50s from 200.",
+  "steps": [
+   "Read 200, 250, 300.",
+   "Jump +50 from 300: 350.",
+   "Jump +50: 400. Jump +50: 450.",
+   "Jump +50 from 450: 500.",
+   "Check: 50 more than 500 is 550.",
+   "So the missing numbers are 350, 400, 450 and 500."
+  ],
+  "why": "Each box is 50 more, and 50 more than 500 is 550.",
+  "say": [
+   "Add 50 each time.",
+   "200, 250, 300, 350,",
+   "400, 450, 500, 550."
+  ],
+  "answer": "The missing numbers are 350, 400, 450 and 500."
+ },
+ "youdo-4": {
+  "goal": "We find: 50 more than 150, 50 more than 350, 50 less than 600.",
+  "steps": [
+   "50 more is jump +50. 50 less is jump −50.",
+   "Start at 150. Jump +50: 200.",
+   "Start at 350. Jump +50: 400.",
+   "Start at 600. Jump −50: 550.",
+   "So 150 + 50 = 200, 350 + 50 = 400, 600 − 50 = 550."
+  ],
+  "why": "Each answer is one jump of 50 on the line.",
+  "say": [
+   "50 more means add 50.",
+   "50 less means take away 50.",
+   "200, 400 and 550."
+  ],
+  "answer": "50 more than 150 is 200. 50 more than 350 is 400. 50 less than 600 is 550."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers when we count back in 50s.",
+  "steps": [
+   "Read 600, 550. The numbers go down by 50.",
+   "The first box is 50 more than 600: 650.",
+   "Jump −50 from 550: 500. Read 450.",
+   "Jump −50: 400. Jump −50: 350.",
+   "Check: 50 less than 350 is 300.",
+   "So the missing numbers are 650, 500, 400 and 350."
+  ],
+  "why": "Each box is 50 less: 650, 600, 550, 500, 450, 400, 350, 300.",
+  "say": [
+   "Take away 50 each time.",
+   "650, 600, 550, 500,",
+   "450, 400, 350, 300."
+  ],
+  "answer": "The missing numbers are 650, 500, 400 and 350."
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers we say when we count in 50s from 0.",
+  "steps": [
+   "Count in 50s: 0, 50, 100, 150, 200.",
+   "The numbers end in 50 or 00.",
+   "750 ends in 50: yes. 350 ends in 50: yes.",
+   "800 ends in 00: yes. 950 ends in 50: yes.",
+   "505, 75 and 240 do not end in 50 or 00.",
+   "So we circle 750, 350, 800 and 950."
+  ],
+  "why": "750, 350, 800 and 950 end in 50 or 00.",
+  "say": [
+   "In 50s we say numbers",
+   "that end in 50 or 00.",
+   "750, 350, 800, 950."
+  ],
+  "answer": "We circle 750, 350, 800 and 950."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "Read 500 and 550. Each step is 50.",
+   "Count in 50s: 550, 600, 650, 700.",
+   "The first arrow points to 700.",
+   "Count on: 750, 800, 850.",
+   "The second arrow points to 850.",
+   "So the arrows point to 700 and 850."
+  ],
+  "why": "Each step is 50. 3 steps on from 700 is 850.",
+  "say": [
+   "Each step is 50.",
+   "500, 550, 600, 650, 700.",
+   "Then 750, 800, 850."
+  ],
+  "answer": "The arrows point to 700 and 850."
+ },
+ "youdo-8": {
+  "goal": "We find: how much money?",
+  "steps": [
+   "Each coin is 50 dh. There are 11 coins.",
+   "2 coins make 100 dh.",
+   "Count 2 coins at a time: 100, 200, 300, 400, 500.",
+   "That is 10 coins. 1 coin is left.",
+   "Jump +50 from 500: 550.",
+   "So there are 550 dirhams."
+  ],
+  "why": "10 coins make 500. 1 more coin of 50 makes 550.",
+  "say": [
+   "2 coins make 100.",
+   "10 coins make 500.",
+   "1 more coin makes 550."
+  ],
+  "answer": "There are 550 dirhams."
+ },
+ "youdo-9": {
+  "goal": "We decide: is Nasser right? What comes after 950?",
+  "steps": [
+   "Nasser says 850, 900, 950, 100.",
+   "Each jump is +50.",
+   "50 more than 950 is 1,000.",
+   "100 is less than 950. Nasser is not right.",
+   "So circle No. After 950 comes 1,000."
+  ],
+  "why": "950 and 50 more make 1,000, not 100.",
+  "say": [
+   "2 fifties make 100.",
+   "900 and 100 make 1,000.",
+   "After 950 comes 1,000."
+  ],
+  "answer": "No. After 950 comes 1,000."
+ },
+ "exit-1": {
+  "goal": "We find: 50 less than 200 and 50 more than 950.",
+  "steps": [
+   "50 less is jump −50. 50 more is jump +50.",
+   "Start at 200. Jump −50: 150.",
+   "Start at 950. Jump +50: 1,000.",
+   "So 50 less than 200 is 150. 50 more than 950 is 1,000."
+  ],
+  "why": "One jump back from 200 is 150. One jump on from 950 is 1,000.",
+  "say": [
+   "50 less means take away 50.",
+   "50 more means add 50.",
+   "150 and 1,000."
+  ],
+  "answer": "50 less than 200 is 150. 50 more than 950 is 1,000."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 9 = ?",
+  "steps": [
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 6 + 9 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "6 + 9 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 50 + 50 = ?",
+  "steps": [
+   "Each 50 is 5 tens.",
+   "Think 5 + 5 = 10.",
+   "10 tens is 100.",
+   "So 50 + 50 = 100."
+  ],
+  "why": "5 + 5 = 10, so 5 tens + 5 tens = 10 tens.",
+  "say": [
+   "Each 50 is 5 tens.",
+   "5 + 5 = 10.",
+   "50 + 50 = 100."
+  ],
+  "answer": "50 + 50 = 100."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 0 tens, 7 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 0. Ones: 7.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 307."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 7 ones is 307.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 307."
+  ],
+  "answer": "The number is 307."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 4 and 5. It has gone past 4.",
+   "4 o’clock: no. The long hand is not on 12.",
+   "Half past 4: yes.",
+   "So circle half past 4."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 4.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 4."
+  ],
+  "answer": "The time is half past 4. Circle half past 4."
+ }
+}

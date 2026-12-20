@@ -1200,7 +1200,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1450,21 +1450,21 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count in 2s. Fill in the missing numbers.",
-       "form_prompt": "Count in 2s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Count in 5s. Fill in the missing numbers.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 6; 10",
+       "answer": "30; 35; 45",
        "accept": [
-        "4; 6; 10",
-        "4, 6, 10"
+        "30; 35; 45",
+        "30, 35, 45"
        ],
-       "paper_answer": "4, 6, 10",
-       "answer_full": "4, 6, 10",
+       "paper_answer": "30, 35, 45",
+       "answer_full": "30, 35, 45",
        "points": 1,
-       "help": "Count in 2s. Fill in the missing numbers.",
-       "read_aloud": "Count in 2s. Fill in the missing numbers.",
+       "help": "Count in 5s. Fill in the missing numbers.",
+       "read_aloud": "Count in 5s. Fill in the missing numbers.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1480,7 +1480,7 @@
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
         "slug": "g1-count-in-2s-5s-and-10s",
         "week": "Week 4",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

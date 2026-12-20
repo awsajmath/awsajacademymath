@@ -1,0 +1,80 @@
+{
+ "pre-1": {
+  "goal": "We find: 1 less than 2,000.",
+  "steps": [
+   "Start at 2,000.",
+   "Jump back 1.",
+   "The number just before 2,000 is 1 thousand, 9 hundreds, 9 tens, 9 ones.",
+   "So 1 less than 2,000 is 1,999."
+  ],
+  "why": "1,999 comes just before 2,000.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 2,000 is 1,999."
+  ],
+  "answer": "1 less than 2,000 is 1,999."
+ },
+ "warm-1": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:20."
+  ],
+  "answer": "The time is 7:20."
+ },
+ "pre-2": {
+  "goal": "We find: 700 − 348 = .",
+  "steps": [
+   "Write 700 over 348, ones under ones.",
+   "Ones: 0 − 8? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 10 ones. Ones: 10 − 8 = 2.",
+   "Tens: 9 − 4 = 5. Hundreds: 6 − 3 = 3.",
+   "So 700 − 348 = 352."
+  ],
+  "why": "Exchanging keeps the number the same: 700 is also 6 hundreds, 9 tens, 10 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "700 − 348 = 352."
+  ],
+  "answer": "700 − 348 = 352."
+ }
+}

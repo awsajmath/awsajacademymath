@@ -1,0 +1,217 @@
+{
+ "warm-3": {
+  "goal": "We find: half of 12.",
+  "steps": [
+   "Draw a bar for 12 in 2 equal parts.",
+   "Share 12 into 2 equal parts. 6 in each part.",
+   "So half of 12 = 6."
+  ],
+  "why": "2 equal parts of 6 make 12.",
+  "say": [
+   "Share 12 into 2 parts.",
+   "6 in each part.",
+   "Half of 12 is 6."
+  ],
+  "answer": "Half of 12 = 6."
+ },
+ "pre-2": {
+  "goal": "We find: the greater number, 34 or 43.",
+  "steps": [
+   "Compare the tens: 3 and 4.",
+   "3 is less than 4.",
+   "So 43 is greater. Circle 43."
+  ],
+  "why": "The first different column decides: 4 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "43 is greater."
+  ],
+  "answer": "43 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 2 = ?",
+  "steps": [
+   "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
+   "That is 7 jumps.",
+   "So 7 × 2 = 14."
+  ],
+  "why": "7 jumps of 2 land on 14.",
+  "say": [
+   "Count in 2s, 7 times.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
+ },
+ "pre-1": {
+  "goal": "We find: the sign between 8 and 5.",
+  "steps": [
+   "Line up 8 dots and 5 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 8 dots have no partner.",
+   "8 is more than 5.",
+   "So the open side faces 8: 8 > 5."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "8 is more than 5.",
+   "The open side faces",
+   "the greater number, 8."
+  ],
+  "answer": "8 > 5. 8 is greater than 5."
+ },
+ "exit-1": {
+  "goal": "We find: the sign to compare angle A and angle B.",
+  "steps": [
+   "An acute angle is smaller than a right angle.",
+   "An obtuse angle is bigger than a right angle.",
+   "Angle A is acute. Angle B is obtuse.",
+   "So A is the smaller angle. A < B."
+  ],
+  "why": "Acute is smaller than a right angle and obtuse is bigger, so acute is always less.",
+  "say": [
+   "Acute is smaller than a right angle.",
+   "Obtuse is bigger.",
+   "A is less than B.",
+   "A < B."
+  ],
+  "answer": "A < B."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 45 = .",
+  "steps": [
+   "Write 45 over 45, ones under ones.",
+   "Ones: 5 + 5 = 10. Exchange 10 ones for 1 ten: 0 ones left.",
+   "Tens: 4 + 4 + the exchanged 1 = 9.",
+   "So 45 + 45 = 90."
+  ],
+  "why": "10 ones make 1 ten. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 10. Exchange 10.",
+   "45 + 45 = 90."
+  ],
+  "answer": "45 + 45 = 90."
+ },
+ "warm-1": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner.",
+   "So yes, it is a right angle."
+  ],
+  "why": "A right angle is a square corner, so it fits the paper corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle."
+ },
+ "pre-0": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner.",
+   "So yes, it is a right angle."
+  ],
+  "why": "A right angle is a square corner, so it fits the paper corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
+   "The other line opens past the paper corner. The angle is bigger.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "youdo-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "An acute angle is smaller than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "youdo-1": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line opens past the paper corner. The angle is bigger.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "wedo-2": {
+  "goal": "We decide: the name of the angle between the hands at 2 o'clock.",
+  "steps": [
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "The angle between the hands is smaller than a square corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "exit-0": {
+  "goal": "We decide: the name of the angle between the hands at 10 o'clock.",
+  "steps": [
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "The angle between the hands is smaller than a square corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+ },
+ "youdo-4": {
+  "goal": "We decide: the name of the angle between the hands at 4 o'clock.",
+  "steps": [
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand is outside the paper corner. The angle is bigger.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "The angle between the hands is bigger than a square corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ }
+}

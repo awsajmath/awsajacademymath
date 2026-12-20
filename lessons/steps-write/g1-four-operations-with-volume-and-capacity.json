@@ -1,0 +1,335 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 60 − 30 = ?",
+  "steps": [
+   "60 is 6 tens. 30 is 3 tens.",
+   "Think 6 − 3 = 3.",
+   "3 tens is 30.",
+   "So 60 − 30 = 30."
+  ],
+  "why": "6 − 3 = 3, so 6 tens − 3 tens = 3 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "30 is 3 tens.",
+   "6 − 3 = 3.",
+   "60 − 30 = 30."
+  ],
+  "answer": "60 − 30 = 30."
+ },
+ "exit-1": {
+  "goal": "We find: how much water in 4 bottles of 2 L.",
+  "steps": [
+   "There are 4 bottles. Each has 2 L.",
+   "Count in 2s, 4 times: 2, 4, 6, 8.",
+   "That is 4 jumps.",
+   "So 4 × 2 = 8. There is 8 L in all."
+  ],
+  "why": "4 equal groups of 2 L make 8 L.",
+  "say": [
+   "2, 4, 6, 8.",
+   "4 × 2 = 8.",
+   "There is 8 L."
+  ],
+  "answer": "There is 8 L in all.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the total volume of 3 bottles of 2 L.",
+  "steps": [
+   "Saad pours 3 bottles. Each has 2 L.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "That is 3 jumps.",
+   "So 3 × 2 = 6. The total volume is 6 L."
+  ],
+  "why": "3 equal groups of 2 L make 6 L.",
+  "say": [
+   "2, 4, 6.",
+   "3 × 2 = 6 L."
+  ],
+  "answer": "The total volume is 6 L."
+ },
+ "wedo-1": {
+  "goal": "We find: the total volume of milk in 4 bottles of 5 L.",
+  "steps": [
+   "There are 4 bottles. Each has 5 L.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20. The total is 20 L."
+  ],
+  "why": "4 equal groups of 5 L make 20 L.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 × 5 = 20 L."
+  ],
+  "answer": "The total volume is 20 L."
+ },
+ "youdo-2": {
+  "goal": "We find: the total volume of milk in 10 bottles of 2 L.",
+  "steps": [
+   "There are 10 bottles. Each has 2 L.",
+   "Count in 2s, 10 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "That is 10 jumps.",
+   "So 10 × 2 = 20. The total is 20 L."
+  ],
+  "why": "10 jumps of 2 land on 20.",
+  "say": [
+   "Count in 2s, 10 times.",
+   "10 × 2 = 20 L."
+  ],
+  "answer": "The total volume is 20 L."
+ },
+ "youdo-4": {
+  "goal": "We find: where to draw the line for 5 spoons of 5 mL.",
+  "steps": [
+   "Each spoon holds 5 mL. Amal pours 5 spoons.",
+   "Count in 5s, 5 times: 5, 10, 15, 20, 25.",
+   "Find 20 and 30 on the beaker. 25 is halfway.",
+   "So 5 × 5 = 25. Draw the line at 25 mL."
+  ],
+  "why": "5 jumps of 5 land on 25, halfway from 20 to 30.",
+  "say": [
+   "5, 10, 15, 20, 25.",
+   "The line is at 25 mL."
+  ],
+  "answer": "Draw the line at 25 mL."
+ },
+ "youdo-5": {
+  "goal": "We decide: which are equal to 20 L? We circle them.",
+  "steps": [
+   "4 × 5 L: 5, 10, 15, 20. It is 20 L. Circle it.",
+   "10 × 2 L: count in 2s 10 times to 20. It is 20 L. Circle it.",
+   "15 L + 5 L = 20 L. Circle it.",
+   "30 L − 5 L = 25 L. It is not 20 L.",
+   "So circle 4 × 5 L, 10 × 2 L and 15 L + 5 L."
+  ],
+  "why": "Three cards make 20 L. 30 − 5 makes 25 L.",
+  "say": [
+   "Check every card.",
+   "3 cards make 20 L."
+  ],
+  "answer": "4 × 5 L, 10 × 2 L and 15 L + 5 L are equal to 20 L."
+ },
+ "pre-2": {
+  "goal": "We find: 30 ÷ 2.",
+  "steps": [
+   "Split 30 into parts that 2 shares: 20 and 10.",
+   "20 ÷ 2 = 10. 10 ÷ 2 = 5.",
+   "So 30 ÷ 2 = 10 + 5 = 15."
+  ],
+  "why": "Each part is shared by 2, so the part answers add up to 30 ÷ 2.",
+  "say": [
+   "Split into parts 2 shares.",
+   "Divide each part.",
+   "Add the answers."
+  ],
+  "answer": "30 ÷ 2 = 15."
+ },
+ "pre-0": {
+  "goal": "We find: the volume of water.",
+  "steps": [
+   "Find the top of the water.",
+   "The top of the water is right on a labeled mark.",
+   "So read the label. The volume is 40 mL."
+  ],
+  "why": "When the top of the water is on a label, the label is the reading.",
+  "say": [
+   "The water is on a label.",
+   "I read the label.",
+   "The volume is 40 mL."
+  ],
+  "answer": "40 mL"
+ },
+ "warm-1": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find the end of the red bar.",
+   "The end of the red bar is right on a labeled mark.",
+   "So read the label. The temperature is 30 °C."
+  ],
+  "why": "When the end of the red bar is on a label, the label is the reading.",
+  "say": [
+   "The bar ends on a label.",
+   "I read the label.",
+   "The temperature is 30 °C."
+  ],
+  "answer": "30 °C"
+ },
+ "exit-0": {
+  "goal": "We find: the total and the difference of 50 mL and 35 mL.",
+  "steps": [
+   "Draw a bar model. The parts are 50 mL and 35 mL.",
+   "Total: 50 + 35 = 85 mL.",
+   "Draw 2 bars from the same start: 50 mL and 35 mL.",
+   "Count up from 35 to 50: 15.",
+   "Difference: 50 − 35 = 15 mL.",
+   "So the total is 85 mL and the difference is 15 mL."
+  ],
+  "why": "The total puts both parts together; the difference is the gap between the 2 bars.",
+  "say": [
+   "Total means add.",
+   "50 + 35 = 85 mL.",
+   "Difference means subtract.",
+   "50 − 35 = 15 mL."
+  ],
+  "answer": "Total: 85 mL. Difference: 15 mL.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 40 mL + 25 mL = ? mL",
+  "steps": [
+   "Draw a bar model. The parts are 40 mL and 25 mL.",
+   "The whole is the total.",
+   "Ones: 0 + 5 = 5.",
+   "Tens: 4 + 2 = 6. That is 60.",
+   "So 40 mL + 25 mL = 65 mL."
+  ],
+  "why": "We put the 2 parts together, so we add ones, then tens.",
+  "say": [
+   "Total means add.",
+   "4 tens and 2 tens: 6 tens.",
+   "40 + 25 = 65 mL."
+  ],
+  "answer": "40 mL + 25 mL = 65 mL."
+ },
+ "ido-1": {
+  "goal": "We find: 40 mL − 25 mL = ? mL",
+  "steps": [
+   "Draw 2 bars from the same start: 40 mL and 25 mL.",
+   "The extra part of the longer bar is the difference.",
+   "Count up from 25 to 30: 5.",
+   "Count up from 30 to 40: 10.",
+   "5 + 10 = 15.",
+   "So 40 mL − 25 mL = 15 mL."
+  ],
+  "why": "How much more is the gap between the 2 bars, so we count up.",
+  "say": [
+   "How much more means the gap.",
+   "25 to 30 is 5.",
+   "30 to 40 is 10.",
+   "40 − 25 = 15 mL."
+  ],
+  "answer": "40 mL − 25 mL = 15 mL."
+ },
+ "wedo-0": {
+  "goal": "We find: 60 mL + 30 mL = ? mL",
+  "steps": [
+   "Draw a bar model. The parts are 60 mL and 30 mL.",
+   "The whole is the total.",
+   "Think in tens: 6 tens and 3 tens.",
+   "6 + 3 = 9. 9 tens is 90.",
+   "So 60 mL + 30 mL = 90 mL."
+  ],
+  "why": "6 + 3 = 9, so 6 tens + 3 tens = 9 tens.",
+  "say": [
+   "Total means add.",
+   "6 + 3 = 9.",
+   "60 + 30 = 90 mL."
+  ],
+  "answer": "60 mL + 30 mL = 90 mL."
+ },
+ "wedo-2": {
+  "goal": "We find: how much water Rashid has left.",
+  "steps": [
+   "Draw a bar model. First put 70 mL and 15 mL together.",
+   "70 + 15 = 85 mL.",
+   "Then take away 50 mL from the total.",
+   "85 − 50 = 35 mL.",
+   "So 35 mL is left."
+  ],
+  "why": "He adds, so we add first; he drinks, so then we take away.",
+  "say": [
+   "First add.",
+   "70 + 15 = 85 mL.",
+   "Then take away.",
+   "85 − 50 = 35 mL."
+  ],
+  "answer": "70 + 15 = 85 mL; 85 − 50 = 35 mL. 35 mL is left."
+ },
+ "youdo-0": {
+  "goal": "We find: 30 mL + 50 mL = ? mL",
+  "steps": [
+   "Draw a bar model. The parts are 30 mL and 50 mL.",
+   "The whole is the total.",
+   "Think in tens: 3 tens and 5 tens.",
+   "3 + 5 = 8. 8 tens is 80.",
+   "So 30 mL + 50 mL = 80 mL."
+  ],
+  "why": "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.",
+  "say": [
+   "Total means add.",
+   "3 + 5 = 8.",
+   "30 + 50 = 80 mL."
+  ],
+  "answer": "30 mL + 50 mL = 80 mL."
+ },
+ "youdo-1": {
+  "goal": "We find: 70 mL − 20 mL = ? mL",
+  "steps": [
+   "Draw 2 bars from the same start: 70 mL and 20 mL.",
+   "The extra part of the longer bar is the difference.",
+   "Think in tens: 7 tens and 2 tens.",
+   "7 − 2 = 5. 5 tens is 50.",
+   "So 70 mL − 20 mL = 50 mL."
+  ],
+  "why": "7 − 2 = 5, so 7 tens − 2 tens = 5 tens.",
+  "say": [
+   "How much more means subtract.",
+   "7 − 2 = 5.",
+   "70 − 20 = 50 mL."
+  ],
+  "answer": "70 mL − 20 mL = 50 mL."
+ },
+ "youdo-3": {
+  "goal": "We find: 45 mL + 32 mL = ? mL",
+  "steps": [
+   "Draw a bar model. The parts are 45 mL and 32 mL.",
+   "Write 45 and 32 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 mL + 32 mL = 77 mL."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones, then tens.",
+   "5 + 2 = 7.",
+   "4 + 3 = 7.",
+   "45 + 32 = 77 mL."
+  ],
+  "answer": "45 mL + 32 mL = 77 mL."
+ },
+ "youdo-6": {
+  "goal": "We find: how much drink Majid has left.",
+  "steps": [
+   "Draw a bar model. First put 15 mL and 68 mL together.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.",
+   "15 + 68 = 83 mL.",
+   "Then take away 34 mL from the total.",
+   "83 − 34 = 49 mL.",
+   "So 49 mL is left."
+  ],
+  "why": "He makes the drink, so we add first; he drinks some, so then we take away.",
+  "say": [
+   "First add.",
+   "15 + 68 = 83 mL.",
+   "Then take away.",
+   "83 − 34 = 49 mL."
+  ],
+  "answer": "15 + 68 = 83 mL; 83 − 34 = 49 mL. 49 mL is left."
+ }
+}

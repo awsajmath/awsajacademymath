@@ -67,9 +67,9 @@
   {
    "n": 8,
    "say": "The denominator stays the same.",
-   "ask": "How much does Ron drink?",
+   "ask": "How much does Rashid drink?",
    "look_for": {
-    "right": "Adding: 6/9. Multiplying: 6/9. Ron drinks 6/9 of a jug.",
+    "right": "Adding: 6/9. Multiplying: 6/9. Rashid drinks 6/9 of a jug.",
     "mistake": "Writes 6/27: multiplies the denominator too."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Multiply the numerator only: the parts stay sevenths.",
    "ask": "Are the parts still sevenths?",
    "look_for": {
-    "right": "No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
+    "right": "No. Tamim multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
     "mistake": "Circles Yes: thinks you multiply the top and the bottom by 3."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7 .",
+    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tamim multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7 .",
     "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
    }
   },

@@ -90,15 +90,15 @@ L = dict(
              notes="DO: Build 32. Take away 1 rod: 22. Put it back and add 1 rod: 42. ASK: 'What do you notice about the tens? About the ones?' (tens change by 1, ones stay 2)."),
         dict(prompt="Find 10 less and 10 more than 68.", svg=hwin(51, rows=3, cols=10, hi={68: YEL_HI, 58: BLU_HI, 78: RED_HI}, cell=46),
              work=eq("10 less: {B} &nbsp; 10 more: {B}"), a="58 · 78",
-             notes="Point to 68. 'Go up one row: 58. That is 10 less. Go down one row: 78. That is 10 more.' Eva says: 'When I add or subtract 10, the ones digit stays the same.' ASK: 'Where are the numbers on the square?' (straight above and below)."),
+             notes="Point to 68. 'Go up one row: 58. That is 10 less. Go down one row: 78. That is 10 more.' Eman says: 'When I add or subtract 10, the ones digit stays the same.' ASK: 'Where are the numbers on the square?' (straight above and below)."),
     ],
     wedo=[
         dict(wide=True, prompt="Use base 10. Find 10 less and 10 more than 29.", svg=mlc(29, show=(False, True, False), s=14, cw=150),
              work=eq("10 less: {B} &nbsp; 10 more: {B}"), a="19 · 39",
              notes="Partners: A draws 29 with 1 rod fewer, B draws 29 with 1 rod more. ASK: 'Which digit changed? Which stayed the same?'"),
-        dict(prompt="Tiny says: “10 more than 33 is 34. 10 less than 33 is 32.” Circle Yes or No.", svg=hwin(21, rows=3, cols=10, hi={33: YEL_HI, 32: RED_HI, 34: RED_HI}, cell=46),
-             work=yes_no() + eq("10 more: {B} &nbsp; 10 less: {B}"), a="No. Tiny found 1 more and 1 less. 10 more is 43, 10 less is 23.",
-             notes="ASK: 'Tiny moved left and right. Is that 10?' Point down a row: 43. Up a row: 23. SAY: 'Down a row is 10 more. Up a row is 10 less.'"),
+        dict(prompt="Dana says: “10 more than 33 is 34. 10 less than 33 is 32.” Circle Yes or No.", svg=hwin(21, rows=3, cols=10, hi={33: YEL_HI, 32: RED_HI, 34: RED_HI}, cell=46),
+             work=yes_no() + eq("10 more: {B} &nbsp; 10 less: {B}"), a="No. Dana found 1 more and 1 less. 10 more is 43, 10 less is 23.",
+             notes="ASK: 'Dana moved left and right. Is that 10?' Point down a row: 43. Up a row: 23. SAY: 'Down a row is 10 more. Up a row is 10 less.'"),
         dict(prompt="Complete the sentences.", work=eqs("10 more than 23 is {B}", "10 less than 23 is {B}", "10 more than {B} is 43", "10 less than {B} is 73"), a="33 · 13 · 33 · 83",
              notes="ASK: 'In the last two the start number is missing. 10 more than what is 43? Think: 10 less than 43.' (33). '10 less than what is 73?' (83)."),
         dict(prompt="Each fruit costs 10 dh less. Write the new prices.",
@@ -119,9 +119,9 @@ L = dict(
              work=eq("The ones digit is always {S}."), a="26 · 46 · the ones digit is always 6"),
         dict(stars=2, prompt="Complete the table.", svg=ml_table([(38, None, None), (None, None, 90)]),
              work="", a="38, 48, 58 · 70, 80, 90"),
-        dict(stars=3, prompt="Mo has QR 27. Kim has QR 10 more than Mo. Jo has QR 10 less than Mo. Write how much Kim and Jo have.",
-             work=eqs("Kim has QR {B}", "Jo has QR {B}"), a="Kim QR 37 · Jo QR 17"),
-        dict(stars=3, prompt="Tiny says: “10 more than 36 is 40.” Circle Yes or No.", svg=fit(to_chart([(3, 6)], s=12, cs=19), 260),
+        dict(stars=3, prompt="Mo has QR 27. Khadija has QR 10 more than Mo. Joud has QR 10 less than Mo. Write how much Khadija and Joud have.",
+             work=eqs("Khadija has QR {B}", "Joud has QR {B}"), a="Khadija QR 37 · Joud QR 17"),
+        dict(stars=3, prompt="Talal says: “10 more than 36 is 40.” Circle Yes or No.", svg=fit(to_chart([(3, 6)], s=12, cs=19), 260),
              work=yes_no() + eq("10 more than 36 is {B}"), a="No. 40 is only 4 more. 10 more than 36 is 46."),
     ],
     exit=[
@@ -148,7 +148,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count in 10s: one more ten is 10 more.</li><li>Build 32 with base 10; add a rod, take a rod.</li><li>Name what stayed the same: the ones.</li><li>Hundred square: down a row is +10, up a row is −10.</li></ol>
 <h4>Watch for</h4><ul><li><b>Changes the ones (56 to 57):</b> “Add a ten rod, not a one. Which column changed?”</li><li><b>Jumps to the next ten (36 to 40):</b> “40 is only 4 more.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the 10 more sentence, partner B the 10 less sentence. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Tiny: 10 more than 33 is 34:</b> “Down a row is 10. Right one square is 1.”</li><li><b>Says “one more” for 10 more:</b> chorus “ten more, ten less” holding a rod.</li></ul>
+<h4>Watch for</h4><ul><li><b>Dana: 10 more than 33 is 34:</b> “Down a row is 10. Right one square is 1.”</li><li><b>Says “one more” for 10 more:</b> chorus “ten more, ten less” holding a rod.</li></ul>
 <h4>If stuck</h4><p>Go back to the hundred square and move one row down or up, then back to base 10.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add or take 1 rod, say 10 more / 10 less, the ones stay the same. Leave the missing-start sentences and the ★★★ problems until the base 10 move is secure.</p>""",
@@ -210,12 +210,12 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "bundles", "tens": 2, "ones": 9}, {"k": "pvchart", "cols": ["T", "O"], "digits": 29}],
         point="Draw 1 rod fewer and 1 rod more. The 9 ones do not change.", say="“Which digit changed? Which stayed the same?”", ell="Partners say one sentence each.",
         tier2="Build with real base 10 and draw what you build.", watch="Drawing a cube instead of a rod, or writing 30 for 10 more. Response: “10 more needs a ten rod. Keep the 9 ones.”"),
-    _gd(intro="In this problem we check Tiny's answers on the hundred square.",
-        steps=["Find 33.", "Tiny moved left and right: that is 1.", "Go down 1 row: 43. Go up 1 row: 23.", "Circle No. Write 43 and 23."],
+    _gd(intro="In this problem we check Dana's answers on the hundred square.",
+        steps=["Find 33.", "Dana moved left and right: that is 1.", "Go down 1 row: 43. Go up 1 row: 23.", "Circle No. Write 43 and 23."],
         tools=[_HS(21, 50, shade=[23, 33, 43])],
-        point="Left and right is 1; up and down is 10.", say="“Tiny moved left and right. Is that 10?”", student="“I disagree. 10 more than 33 is 43.”",
+        point="Left and right is 1; up and down is 10.", say="“Dana moved left and right. Is that 10?”", student="“I disagree. 10 more than 33 is 43.”",
         ell="Teach “agree” (thumbs up) and “disagree” (thumbs down).", tier2="Compare: finger right one square, then down one row.",
-        watch="Agreeing with Tiny. Response: “Count the squares from 33 to 43.”"),
+        watch="Agreeing with Dana. Response: “Count the squares from 33 to 43.”"),
     _gd(intro="In this problem we complete 4 sentences.",
         steps=["Read the sentence.", "10 more: tens go up 1. 10 less: tens go down 1.", "Missing start: 10 more than what is 43? Think 10 less than 43.", "Write the number."],
         tools=[_HS(1, 90, shade=[13, 23, 33, 43, 73, 83]), {"k": "bundles", "tens": 2, "ones": 3}],
@@ -259,15 +259,15 @@ for p, g in zip(L["youdo"], [
         tools=[_HS(31, 90, shade=[38, 48, 58, 70, 80, 90])],
         tell="“Find the middle number first.”", ell="Read each row aloud with a partner.", tier2="Use a hundred square to move a row at a time.",
         watch="Writing 28 in the middle. Response: “The middle is 10 more than 38.”"),
-    _gd(intro="In this problem Kim has QR 10 more than Mo, and Jo has QR 10 less.",
-        point="★★★ Story: QR 10 more and QR 10 less.", steps=["Mo has QR 27.", "Kim: 10 more than 27 is 37.", "Jo: 10 less than 27 is 17."],
+    _gd(intro="In this problem Khadija has QR 10 more than Mo, and Joud has QR 10 less.",
+        point="★★★ Story: QR 10 more and QR 10 less.", steps=["Mo has QR 27.", "Khadija: 10 more than 27 is 37.", "Joud: 10 less than 27 is 17."],
         tools=[{"k": "coins", "bills": [10, 10, 5, 1, 1], "coins": []}, {"k": "bundles", "tens": 2, "ones": 7}],
         tell="“More is up a ten. Less is down a ten.”", ell="Read the story twice. Teach “more than” and “less than”.",
         tier2="Use QR 10 and QR 1 notes.", watch="QR 28 and QR 26 (1 more, 1 less). Response: “QR 10, not QR 1.”", reveals="Uses 10 more and 10 less in a story. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny's answer for 10 more than 36.",
+    _gd(intro="In this problem we check Talal's answer for 10 more than 36.",
         point="★★★ 10 more is not the next ten: add 1 rod and keep the 6 ones.", steps=["36 is 3 tens 6 ones.", "Add 1 rod: 4 tens 6 ones.", "46, not 40. Circle No."],
         tools=[{"k": "bundles", "tens": 3, "ones": 6}, {"k": "numberline", "from": 30, "to": 50, "labels": [30, 36, 40, 46, 50], "jumps": [[36, 46, "+10"]]}],
-        tell="“Keep the 6 ones.”", ell="Frame: “Tiny is not right because ___.”", tier2="Add a real rod to 36.",
+        tell="“Keep the 6 ones.”", ell="Frame: “Talal is not right because ___.”", tier2="Add a real rod to 36.",
         watch="Agreeing (40). Response: “40 is only 4 more than 36.”", reveals="Avoids jumping to the next ten. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -329,7 +329,7 @@ for p, n in zip(L["ido"], [32, 68]): _sup(p, **_ml(n))
 _sup(L["wedo"][0], **_ml(29))
 _sup(L["wedo"][1], concrete=["Build 33 with rods and cubes.", "Add 1 cube: 34. That is 1 more.", "Take the cube away. Add 1 rod: 43. That is 10 more."],
      visual=["On the hundred square, find 33.", "Right 1 square is 34: 1 more.", "Down 1 row is 43: 10 more."],
-     say="“A cube is 1. A rod is 10. Tiny moved 1, not 10.”", tools=[_b(33), _HS(21, 50, shade=[23, 33, 43])])
+     say="“A cube is 1. A rod is 10. Dana moved 1, not 10.”", tools=[_b(33), _HS(21, 50, shade=[23, 33, 43])])
 _sup(L["wedo"][2], concrete=["Build 23. Add 1 rod: 33. Take 1 rod from 23: 13.", "Build 43. Take 1 rod: 33. So 10 more than 33 is 43.", "Build 73. Add 1 rod: 83."],
      visual=["Draw a jump of +10 on a number line from 33 to 43.", "Read the jump backwards to find the start."],
      say="“The start is missing. We undo the 10.”", tools=[_b(43), {"k": "numberline", "from": 0, "to": 90, "step": 10, "labels": "all", "jumps": [[33, 43, "+10"], [83, 73, "−10"]]}])
@@ -350,8 +350,8 @@ _sup(L["youdo"][4], concrete=["Build 16 with 1 rod and 6 cubes.", "Add 1 rod eac
 _sup(L["youdo"][5], concrete=["Row 1: build 38. Add 1 rod: 48. Add 1 more rod: 58.", "Row 2: build 90. Take 1 rod: 80. Take 1 more rod: 70."],
      visual=["Mark 38, 48, 58 on a 10s number line.", "Mark 90, 80, 70 with jumps back."],
      say="“Find the middle number first. Then 1 more ten.”", tools=[_b(38), {"k": "numberline", "from": 30, "to": 90, "step": 10, "labels": "all", "jumps": [[38, 48, "+10"], [48, 58, "+10"], [90, 80, "−10"], [80, 70, "−10"]]}])
-_sup(L["youdo"][6], concrete=["Make Mo's QR 27: two QR 10 notes, 7 ones.", "Kim: add one QR 10 note: QR 37.", "Jo: take one QR 10 note away: QR 17."],
-     visual=["Draw 3 bars: Kim, Mo, Jo.", "Kim's bar is 1 ten longer. Jo's bar is 1 ten shorter."],
+_sup(L["youdo"][6], concrete=["Make Mo's QR 27: two QR 10 notes, 7 ones.", "Khadija: add one QR 10 note: QR 37.", "Joud: take one QR 10 note away: QR 17."],
+     visual=["Draw 3 bars: Khadija, Mo, Joud.", "Khadija's bar is 1 ten longer. Joud's bar is 1 ten shorter."],
      say="“More is 1 more ten. Less is 1 less ten.”", tools=[{"k": "coins", "bills": [10, 10, 5, 1, 1], "coins": [], "price": "QR 27"}, _b(27)])
 _sup(L["youdo"][7], concrete=["Build 36: 3 rods, 6 cubes.", "Add 1 rod. Count: 46.", "Count from 36 to 40: only 4."],
      visual=["Draw a number line 30 to 50.", "Jump +10 from 36: land on 46, not 40."],
@@ -495,7 +495,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '10 less: ___ 10 more: ...', 'choices': [18, 19, 20], 'answer': 19, 'card': 'number'}, {'prompt': '10 less: 19 10 more: ___.', 'choices': [38, 39, 40], 'answer': 39, 'card': 'number'}], correct_when='Says 19 and 39 (or holds up the cards): 19 · 39', tool={'k': 'base10', 'a': 19, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny found 1 more and 1 less. 10 more is 43, 10 less is 23.', tool={'k': 'hundred', 'end': 100, 'window': [21, 50], 'shade': [23, 33, 43]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dana right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Dana found 1 more and 1 less. 10 more is 43, 10 less is 23.', tool={'k': 'hundred', 'end': 100, 'window': [21, 50], 'shade': [23, 33, 43]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '10 more than 23 is ___.', 'choices': [32, 33, 34], 'answer': 33, 'card': 'number'}, {'prompt': '10 less than 23 is ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': '10 more than ___ is 43.', 'choices': [32, 33, 34], 'answer': 33, 'card': 'number'}, {'prompt': '10 less than ___ is 73.', 'choices': [82, 83, 84], 'answer': 83, 'card': 'number'}], correct_when='Says 33, 13, 33 and 83 (or holds up the cards): 33 · 13 · 33 · 83', tool={'k': 'hundred', 'end': 100, 'window': [1, 90], 'shade': [13, 23, 33, 43, 73, 83]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '15 dh → ___ dh 22 dh → ... dh.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '15 dh → 5 dh 22 dh → ___ dh.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': '35 dh → ___ dh 86 dh → ... dh.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}, {'prompt': '35 dh → 25 dh 86 dh → ___ dh.', 'choices': [75, 76, 77], 'answer': 76, 'card': 'number'}], correct_when='Says 5, 12, 25 and 76 (or holds up the cards): 5 dh · 12 dh · 25 dh · 76 dh', tool={'k': 'hundred', 'end': 100, 'window': [1, 90], 'shade': [15, 22, 35, 86]}),
     ],
@@ -506,8 +506,8 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [61, 62, 63], 'answer': 62, 'card': 'number'}], correct_when='Says 25 and 62 (or holds up the cards): 25 · 62', tool={'k': 'hundred', 'end': 100, 'shade': [15]}),
         dict(mode='hold_up', card='number', prompt='Complete the column 16, ___, 36, ___, 56: show each answer with number cards, one at a time.', steps=[{'prompt': '16, ___, 36', 'choices': [17, 26, 27], 'answer': 26, 'card': 'number'}, {'prompt': '36, ___, 56', 'choices': [37, 46, 47], 'answer': 46, 'card': 'number'}, {'prompt': 'The ones digit is always ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Shows 6 (fingers or the 6 card): 26 · 46 · the ones digit is always 6', tool={'k': 'hundred', 'end': 100, 'window': [11, 60], 'hide': [26, 46], 'shade': [16, 36, 56]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '10 more than 38 is ___.', 'choices': [47, 48, 49], 'answer': 48, 'card': 'number'}, {'prompt': '10 more than 48 is ___.', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}, {'prompt': '10 less than 90 is ___.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}, {'prompt': '10 less than 80 is ___.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says 48, 58 and 80, 70 (or holds up the cards): 38, 48, 58 · 70, 80, 90', tool={'k': 'hundred', 'end': 100, 'window': [31, 90], 'shade': [38, 48, 58, 70, 80, 90]}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Kim has QR ___.', 'choices': [36, 37, 38], 'answer': 37, 'card': 'number'}, {'prompt': 'Jo has QR ___.', 'choices': [16, 17, 18], 'answer': 17, 'card': 'number'}], correct_when='Says 37 and 17 (or holds up the cards): Kim QR 37 · Jo QR 17', tool={'k': 'hundred', 'end': 100, 'shade': [27]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 40 is only 4 more. 10 more than 36 is 46.', tool={'k': 'hundred', 'end': 100, 'shade': [36]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Khadija has QR ___.', 'choices': [36, 37, 38], 'answer': 37, 'card': 'number'}, {'prompt': 'Joud has QR ___.', 'choices': [16, 17, 18], 'answer': 17, 'card': 'number'}], correct_when='Says 37 and 17 (or holds up the cards): Khadija QR 37 · Joud QR 17', tool={'k': 'hundred', 'end': 100, 'shade': [27]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Talal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 40 is only 4 more. 10 more than 36 is 46.', tool={'k': 'hundred', 'end': 100, 'shade': [36]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '10 more than 13 is ___.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}, {'prompt': '10 less than 81 is ___.', 'choices': [70, 71, 72], 'answer': 71, 'card': 'number'}], correct_when='Says 23 and 71 (or holds up the cards): 23 · 71', tool={'k': 'hundred', 'end': 100, 'window': [1, 90], 'shade': [13, 81]}),

@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Across first, then up or down.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dalal right?",
    "look_for": {
     "right": "False. E is at (3, −2). Across first.",
     "mistake": "Circles True: reads y first, so swaps the 3 and the −2."

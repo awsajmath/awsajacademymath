@@ -1,0 +1,343 @@
+{
+ "warm-2": {
+  "goal": "We find: the next number in 5s: 20, 25, 30, ?",
+  "steps": [
+   "Read 20, 25, 30.",
+   "Each jump is +5.",
+   "Jump +5 from 30: 35.",
+   "So 20, 25, 30, 35."
+  ],
+  "why": "30 and 5 more is 35.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "20, 25, 30, 35."
+  ],
+  "answer": "The next number is 35."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 9 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 9 is 1 and 8.",
+   "10 and 8 more is 18.",
+   "So 9 + 9 = 18."
+  ],
+  "why": "9 + 9 is a double. We made 10 first. 10 and 8 make 18.",
+  "say": [
+   "9 and 1 make 10.",
+   "9 is 1 and 8.",
+   "10 and 8 is 18."
+  ],
+  "answer": "9 + 9 = 18."
+ },
+ "warm-3": {
+  "goal": "We find: 60 − 20 = ?",
+  "steps": [
+   "60 is 6 tens. 20 is 2 tens.",
+   "Think 6 − 2 = 4.",
+   "4 tens is 40.",
+   "So 60 − 20 = 40."
+  ],
+  "why": "6 − 2 = 4, so 6 tens − 2 tens = 4 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "20 is 2 tens.",
+   "6 − 2 = 4.",
+   "60 − 20 = 40."
+  ],
+  "answer": "60 − 20 = 40."
+ },
+ "ido-0": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "Each number on the clock is 5 minutes.",
+   "Count in 5s from the 1: 5, 10, 15, 20, 25, 30.",
+   "Keep going to the 12: 35, 40, 45, 50, 55, 60.",
+   "So 1 hour is 60 minutes."
+  ],
+  "why": "12 numbers of 5 minutes make 60 minutes.",
+  "say": [
+   "Each number is 5 minutes.",
+   "Count in 5s round the clock.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "15, 30, 45, 60. 1 hour is 60 minutes."
+ },
+ "ido-1": {
+  "goal": "We find: the minutes in half an hour.",
+  "steps": [
+   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
+   "So there are 30 minutes in half an hour."
+  ],
+  "why": "The long hand moves 30 minutes from the 12 to the 6.",
+  "say": [
+   "Half an hour.",
+   "12 round to the 6.",
+   "It is 30 minutes."
+  ],
+  "answer": "There are 30 minutes in half an hour."
+ },
+ "ido-2": {
+  "goal": "We find: 1 hour and 20 minutes in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Add the 20 minutes: 60 + 20 = 80.",
+   "So 1 hour and 20 minutes is 80 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 60 + 20 = 80.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 20 = 80.",
+   "It is 80 minutes."
+  ],
+  "answer": "1 hour and 20 minutes is 80 minutes."
+ },
+ "wedo-0": {
+  "goal": "We find: the minutes in a quarter of an hour.",
+  "steps": [
+   "Draw a clock. Shade a quarter of it: 12 round to the 3.",
+   "Count the 5s in the shaded part: 5, 10, 15.",
+   "So there are 15 minutes in a quarter of an hour."
+  ],
+  "why": "The long hand moves 15 minutes from the 12 to the 3.",
+  "say": [
+   "A quarter of an hour.",
+   "12 round to the 3.",
+   "It is 15 minutes."
+  ],
+  "answer": "There are 15 minutes in a quarter of an hour."
+ },
+ "wedo-1": {
+  "goal": "We find: the minutes in three quarters of an hour.",
+  "steps": [
+   "Draw a clock. Shade three quarters of it: 12 round to the 9.",
+   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "So there are 45 minutes in three quarters of an hour."
+  ],
+  "why": "The long hand moves 45 minutes from the 12 to the 9.",
+  "say": [
+   "Three quarters of an hour.",
+   "12 round to the 9.",
+   "It is 45 minutes."
+  ],
+  "answer": "There are 45 minutes in three quarters of an hour."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 hour and 30 minutes in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Add the 30 minutes: 60 + 30 = 90.",
+   "So 1 hour and 30 minutes is 90 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 60 + 30 = 90.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 30 = 90.",
+   "It is 90 minutes."
+  ],
+  "answer": "1 hour and 30 minutes is 90 minutes."
+ },
+ "wedo-3": {
+  "goal": "We decide: are there 100 minutes in an hour?",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10 ... 60.",
+   "60 is not 100.",
+   "So circle False. There are 60 minutes."
+  ],
+  "why": "Round the clock in 5s ends at 60, not 100.",
+  "say": [
+   "Count in 5s round the clock.",
+   "1 hour is 60 minutes.",
+   "It is false."
+  ],
+  "answer": "False. There are 60 minutes in an hour."
+ },
+ "youdo-0": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So there are 60 minutes in 1 hour."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "There are 60 minutes in 1 hour."
+ },
+ "youdo-1": {
+  "goal": "We find: the minutes in half an hour.",
+  "steps": [
+   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
+   "So there are 30 minutes in half an hour."
+  ],
+  "why": "The long hand moves 30 minutes from the 12 to the 6.",
+  "say": [
+   "Half an hour.",
+   "12 round to the 6.",
+   "It is 30 minutes."
+  ],
+  "answer": "There are 30 minutes in half an hour."
+ },
+ "youdo-2": {
+  "goal": "We decide: which time is a quarter of an hour.",
+  "steps": [
+   "Shade a quarter of a clock: 12 round to the 3.",
+   "Count the 5s: 5, 10, 15.",
+   "a) 4 minutes: no. c) 25 minutes: no.",
+   "So circle b) 15 minutes."
+  ],
+  "why": "A quarter of the way round, 12 to the 3, is 3 jumps of 5: 15 minutes.",
+  "say": [
+   "A quarter of an hour.",
+   "12 round to the 3.",
+   "It is 15 minutes."
+  ],
+  "answer": "A quarter of an hour is b) 15 minutes."
+ },
+ "youdo-3": {
+  "goal": "We find: 1 hour and 10 minutes in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Add the 10 minutes: 60 + 10 = 70.",
+   "So 1 hour and 10 minutes is 70 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 60 + 10 = 70.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 10 = 70.",
+   "It is 70 minutes."
+  ],
+  "answer": "1 hour and 10 minutes is 70 minutes."
+ },
+ "youdo-4": {
+  "goal": "We find: 85 minutes as 1 hour and some minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw a bar of 85. Cut off 60 for the hour.",
+   "Find the part left: 85 − 60 = 25.",
+   "So 85 minutes is 1 hour and 25 minutes."
+  ],
+  "why": "60 + 25 = 85, so 85 minutes is 1 hour and 25 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "85 − 60 = 25.",
+   "1 hour and 25 minutes."
+  ],
+  "answer": "85 minutes is 1 hour and 25 minutes."
+ },
+ "youdo-5": {
+  "goal": "We decide: <, > or = for 1 hour and 50 minutes.",
+  "steps": [
+   "Change 1 hour to minutes: 60 minutes.",
+   "Compare 60 and 50.",
+   "60 is greater than 50.",
+   "So 1 hour > 50 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 60 is more than 50.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 is greater than 50.",
+   "1 hour > 50 minutes."
+  ],
+  "answer": "1 hour > 50 minutes."
+ },
+ "youdo-6": {
+  "goal": "We decide: who reads for longer.",
+  "steps": [
+   "Change Amir’s time to minutes.",
+   "1 hour is 60 minutes: 60 + 5 = 65.",
+   "Amal reads 70 minutes. 70 is more than 65.",
+   "So Amir reads 65 minutes. Circle Amal."
+  ],
+  "why": "Amir reads 65 minutes and Amal reads 70. 70 > 65.",
+  "say": [
+   "Change hours to minutes first.",
+   "Amir: 60 + 5 = 65.",
+   "Amal reads for longer."
+  ],
+  "answer": "Amir reads 65 minutes. Amal reads for longer."
+ },
+ "youdo-7": {
+  "goal": "We find: why half an hour is 30 minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Half an hour is half of 60.",
+   "Half of 60: 30 and 30 make 60.",
+   "So 1 hour is 60 minutes. Half of 60 is 30."
+  ],
+  "why": "30 + 30 = 60, so half of 60 minutes is 30 minutes.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "Half of 60 is 30.",
+   "Half an hour is 30 minutes."
+  ],
+  "answer": "1 hour is 60 minutes. Half of 60 is 30."
+ },
+ "exit-0": {
+  "goal": "We find: the minutes in 1 hour and in a quarter of an hour.",
+  "steps": [
+   "1 hour: count in 5s round the clock to the 12: 60.",
+   "A quarter of an hour: count in 5s to the 3: 5, 10, 15.",
+   "So 1 hour is 60 minutes. A quarter of an hour is 15 minutes."
+  ],
+  "why": "Once round is 60 minutes; a quarter of the way round, to the 3, is 15.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "A quarter is to the 3.",
+   "It is 15 minutes."
+  ],
+  "answer": "1 hour is 60 minutes. A quarter of an hour is 15 minutes.",
+  "note": "Exit answer key is empty; 60 and 15 are from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 1 hour and 15 minutes in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Add the 15 minutes: 60 + 15 = 75.",
+   "So 1 hour and 15 minutes is 75 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 60 + 15 = 75.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 15 = 75.",
+   "It is 75 minutes."
+  ],
+  "answer": "1 hour and 15 minutes is 75 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "So the time is 3 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The time is 3 o’clock."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
+   "So the time is half past 6."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 6."
+  ],
+  "answer": "The time is half past 6."
+ }
+}

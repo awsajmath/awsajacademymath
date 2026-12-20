@@ -192,7 +192,7 @@ L = dict(
              svg=nl(500, 1000, 10, labels=[500, 550, 1000], arrows=[(700, None), (850, None)], **ARROWS),
              work="", a="700 · 850"),
         dict(stars=3, prompt="How much money?", svg=coins50(11, per_row=6), work=frame(f'{BOX} dirhams'), a="550 dirhams"),
-        dict(stars=3, prompt="Tiny counts in 50s: “850, 900, 950, 100.” Is Tiny right? Circle Yes or No.", svg=t50([850, 900, 950, None], arcs="+50"),
+        dict(stars=3, prompt="Nasser counts in 50s: “850, 900, 950, 100.” Is Nasser right? Circle Yes or No.", svg=t50([850, 900, 950, None], arcs="+50"),
              work=yes_no() + frame(f'After 950 comes {BOX}.'), a="No. After 950 comes 1,000."),
     ],
     exit=[
@@ -223,7 +223,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counting back turns round</b> (250, 200, 250): red −50 arrows, “Keep going down: 200, 150.”</li><li><b>Each mark is 1 or 10:</b> “Read 2 labels. 200, then 250. Each step is 50.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is it 150 or 105?” Then drop to the 5s (15) and back to the 50s (150).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a track marked in 50s on the board.</p>
-<h4>Skip if overloaded</h4><p>Protect: count forwards and backwards in 50s on a track. Leave the ★★★ money and Tiny problems until counting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count forwards and backwards in 50s on a track. Leave the ★★★ money and find-the-mistake problems until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forwards in 50s and crosses each hundred.</li><li>150 and 1,000. Shows: counts back, and counts past 950.</li></ul>
 <h4>Show call</h4><p>Show 9 boxes of 50 pencils. “How many pencils? How did you count?” (450: 2 boxes make 100, so 8 boxes make 400, and 50 more.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -380,12 +380,12 @@ for p, g in zip(L["youdo"], [
         tier2="Cross out coins in pairs as you count 100, 200, 300.",
         watch="Writing 11 or losing count at the end of a row. Response: “Touch each coin. Cross it out as you count.”",
         reveals="Uses 2 fifties make 100. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny's count past 950.",
-        steps=["Read Tiny's count: 850, 900, 950.", "50 more than 950 is a whole thousand.", "Circle No.", "Write 1,000."],
+    _gd(intro="In this problem we check Nasser's count past 950.",
+        steps=["Read Nasser's count: 850, 900, 950.", "50 more than 950 is a whole thousand.", "Circle No.", "Write 1,000."],
         tools=[NL50(800, 1000, labels=[850, 900, 950], marks=[{"at": 1000, "show": "?"}], jumps=[[850, 900, "+50"], [900, 950, "+50"], [950, 1000, "+50"]])],
         point="★★★ After 950 comes 1,000: 2 fifties after 900 make 1,000.",
         say="“900 and 2 fifties is…?”", tell="“Is 100 more than 950? Check before you choose.”",
-        ell="Frame: “Tiny is not correct. After 950 comes ___.”",
+        ell="Frame: “Nasser is not correct. After 950 comes ___.”",
         tier2="Use the line to 1,000. Jump from 950.",
         watch="Writing 960 or 1,050. Response: “50 more than 950. 900 and 100 is 1,000.”",
         reveals="Whether the student can count past 950. Skip if overloaded."),
@@ -594,7 +594,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='We count in 50s from 0: point to all the numbers we say.', choices=[505, 750, 75, 350, 240, 800, 950], answers=[750, 350, 800, 950], correct_when='Points to 750, 350, 800 and 950', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 500, 1000]}),
         dict(mode='hold_up', card='number', prompt='The line goes from 500 to 1,000: show the numbers the arrows point to, one at a time.', steps=[{'prompt': 'The first arrow points to ___.', 'choices': [650, 700, 750], 'answer': 700, 'card': 'number'}, {'prompt': 'The second arrow points to ___.', 'choices': [800, 850, 900], 'answer': 850, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 700 · 850', tool={'k': 'numberline', 'from': 500, 'to': 1000, 'step': 50, 'labels': [500, 550, 950, 1000], 'marks': [{'at': 700, 'show': '?'}, {'at': 850, 'show': '?'}]}),
         dict(mode='tap', card='word', prompt='There are 11 coins of 50 dh: point to how much money.', choices=['540 dirhams', '550 dirhams', '560 dirhams'], answer='550 dirhams', correct_when='Points to or taps 550 dirhams: 550 dirhams', tool={'k': 'coins', 'coins': [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. After 950 comes 1,000.', tool={'k': 'numberline', 'from': 800, 'to': 1000, 'step': 50, 'labels': [850, 900, 950], 'marks': [{'at': 1000, 'show': '?'}], 'jumps': [[850, 900, '+50'], [900, 950, '+50'], [950, 1000, '+50']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nasser correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. After 950 comes 1,000.', tool={'k': 'numberline', 'from': 800, 'to': 1000, 'step': 50, 'labels': [850, 900, 950], 'marks': [{'at': 1000, 'show': '?'}], 'jumps': [[850, 900, '+50'], [900, 950, '+50'], [950, 1000, '+50']]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Count in 50s: 50, ___, 150, 200, ___, ___, 350, ___, 450, and show each missing number.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [399, 400, 401], 'answer': 400, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 100, 250, 300, 400', tool={'k': 'numberline', 'from': 0, 'to': 450, 'step': 50, 'labels': [50, 150, 200, 350, 450], 'marks': [{'at': 100, 'show': '?'}, {'at': 250, 'show': '?'}, {'at': 300, 'show': '?'}, {'at': 400, 'show': '?'}]}),

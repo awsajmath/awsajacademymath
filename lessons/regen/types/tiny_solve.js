@@ -1,4 +1,4 @@
-// Checker for the Tiny's mistakes family (lessons/regen/types/tiny.js), run by lessons/regen/regen_test.js.
+// Checker for the find-the-mistake family (tiny_* types) (lessons/regen/types/tiny.js), run by lessons/regen/regen_test.js.
 // Every answer is worked out from the student-facing text and picture only (never p.values or p.meta),
 // and each solver also checks that Tiny's shown answer really is wrong.
 'use strict';
@@ -203,4 +203,17 @@ function extra(H, R) {
   }
 }
 
+// The problem names its find-the-mistake character with a local name (regen.js nameMistakes); the solvers read the
+// text with that name written "Tiny" again, after checking the name is one of the 36 and is used all through.
+const NAMES = require('../regen.js').kit.MISTAKE_NAMES;
+function canon(p, H, t) {
+  const all = JSON.stringify(p);
+  H.ok(!/\bTiny\b/.test(all), t + ': no "Tiny" left in the problem');
+  const used = NAMES.filter((n) => new RegExp('\\b' + n + '\\b').test(all));
+  H.ok(used.length === 1, t + ': one local name all through the problem (' + used.join(', ') + ')');
+  if (used.length !== 1) return p;
+  const rx = new RegExp('\\b' + used[0] + '\\b', 'g');
+  return JSON.parse(all, (k, v) => (typeof v === 'string' ? v.replace(rx, 'Tiny') : v));
+}
+Object.keys(solve).forEach((t) => { const f = solve[t]; solve[t] = function (p, H, ...rest) { return f.call(this, canon(p, H, t), H, ...rest); }; });
 module.exports = { solve, PARAMS, extra };

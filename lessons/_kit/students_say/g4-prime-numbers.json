@@ -18,15 +18,15 @@
   "f75030bf81": "2 has exactly / 2 factors: 1 and 2. / 2 is *prime* and even. | I circle [Disagree].",
   "77c6488f74": "A *prime* has exactly 2 factors: / 1 and itself. | The factors of 7 / are [1 and 7]. / 7 is [prime].",
   "fb11ceeb10": "1 × 25 and 5 × 5. / More than 2 factors / is *composite*. | Factors: [1, 5, 25]. / 25 is [not prime].",
-  "7bd374e4f1": "I use each *clue*. / 1 more than a multiple of 6. / 3 less than a multiple of 10. | 36 + 1 = 37. / 40 − 3 = 37. / Teddy's number is [37].",
+  "7bd374e4f1": "I use each *clue*. / 1 more than a multiple of 6. / 3 less than a multiple of 10. | 36 + 1 = 37. / 40 − 3 = 37. / Talal's number is [37].",
   "9daeb69220": "More than 2 factors / is *composite*. | Factors: [1, 3, 5, 15]. / 15 is [not prime].",
   "66cf847450": "1 × 14 and 2 × 7. / More than 2 factors / is *composite*. | Factors: [1, 2, 7, 14]. / 14 is [not prime].",
   "9abf090875": "A *prime* has exactly 2 factors: / 1 and itself. | 13 is prime: [True]. / 21 is prime: [False]. / 2 is prime: [True].",
   "c236071f12": "I check each number / for *factors*. | The missing primes / are [17] and [23].",
   "cdcfa0bf60": "Even or ends in 5: / *not prime*. / I check 3 and 7. | Primes: [53, 59, 61], / [67, 71, 73, 79].",
-  "ed43df73e0": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Kim's number is [23].",
+  "ed43df73e0": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Khadija's number is [23].",
   "63b93f5ee9": "2 has exactly / 2 factors: 1 and 2. / 2 is the *only even prime*. | I circle [2].",
-  "aa3afcc680": "I use each *clue*. / 1 more than a multiple of 6. / 3 less than a multiple of 10. | 36 + 1 = 37. / 40 − 3 = 37. / Teddy's number is [37].",
-  "5a78c10f43": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Kim's number is [23]."
+  "b28d86a528": "I use each *clue*. / 1 more than a multiple of 6. / 3 less than a multiple of 10. | 36 + 1 = 37. / 40 − 3 = 37. / Talal's number is [37].",
+  "bf639febe3": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Khadija's number is [23]."
  }
 }

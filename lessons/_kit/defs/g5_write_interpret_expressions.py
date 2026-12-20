@@ -77,9 +77,9 @@ L = dict(
         dict(stars=2, prompt="Circle the larger one. Do not work it out.",
              svg=vstack(expr("7 × (48 + 25)", fs=40), expr("5 × (48 + 25)", fs=40), gap=12),
              work=choices(["A: 7 × (48 + 25)", "B: 5 × (48 + 25)"]), a="A: 7 × (48 + 25): 7 of them is more than 5 of them."),
-        dict(stars=3, prompt="Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.",
+        dict(stars=3, prompt="Saad has 12 stickers. Saad gets 8 more. Then Saad shares them equally among 4 friends. Write one expression.",
              work=EXPR + f'<p class="frame">Each friend gets {SBOX}.</p>', a="(12 + 8) ÷ 4 = 5"),
-        dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
+        dict(stars=3, prompt="Nouf says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Nouf correct? Circle Yes or No. Fix the expression.",
              work=choices(["Yes", "No"]) + EXPR, a="No. + 3 only adds 3. 3 × (1,250 + 375) is 3 times as large."),
     ],
     exit=[
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“Subtract 3 from 10” written 3 − 10:</b> “from 10” means start at 10.</li><li><b>3 ÷ (6 + 9):</b> for ÷ the order matters; the group is divided by 3.</li></ul>
 <h4>If stuck</h4><p>Cover the second card. Write only the first step in ( ). Then uncover it.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students may underline “then” in each prompt.</p>
-<h4>Skip if overloaded</h4><p>Protect: words to expression with ( ), and “n × ( ) is n times as large”. Reduce or skip: the sticker story and Tiny's error.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: words to expression with ( ), and “n × ( ) is n times as large”. Reduce or skip: the sticker story and Nouf's error.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 × (9 + 6). Shows: writes the first step in parentheses and the second outside.</li><li>2 × (3,456 + 128) is 2 times as large. Shows: interprets without evaluating.</li></ul>
 <h4>Show call</h4><p>Show 4 × 7 + 2 beside 4 × (7 + 2). “Which one matches ‘add 7 and 2, then multiply by 4’? How do you know?” (4 × (7 + 2): the first step goes in parentheses.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -204,9 +204,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Adding 3 is not 3 times as large.",
         steps="1. Look at the outside: + 3. 2. Ask: “Does + 3 make 3 of them?” No. 3. Fix it: 3 × (1,250 + 375).",
         tell="“Look out: + 3 only adds 3. Times as large needs ×.”",
-        ell="Frame: “Tiny is wrong because + 3 only adds 3.”",
-        watch="Agreeing with Tiny because of the 3. Say: “+ 3 or × 3? Which makes 3 bars?”",
-        student="“Tiny is wrong. 3 × (1,250 + 375) is 3 times as large.”", tier2="Skip if overloaded.", reveals="Knows the difference between + 3 and × 3."),
+        ell="Frame: “Nouf is wrong because + 3 only adds 3.”",
+        watch="Agreeing with Nouf because of the 3. Say: “+ 3 or × 3? Which makes 3 bars?”",
+        student="“Nouf is wrong. 3 × (1,250 + 375) is 3 times as large.”", tier2="Skip if overloaded.", reveals="Knows the difference between + 3 and × 3."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Words to expression: 5 × (9 + 6).",
@@ -241,7 +241,7 @@ intros(L,
     wedo=[_w, _w, "In this problem we match words to an expression.", "In this problem we compare two expressions without working them out."],
     youdo=[_w, _w, "In this problem we choose the expression that matches the words.", "In this problem we write an expression in words.",
            "In this problem we compare without working it out.", "In this problem we find which is larger.",
-           "In this problem we write one expression for a story.", "In this problem we check what Tiny says."],
+           "In this problem we write one expression for a story.", "In this problem we check what Nouf says."],
     exit=[_w, "In this problem we compare without working it out."])
 fit_boxes(L)
 
@@ -360,8 +360,8 @@ _sb(L, {
         [{"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}, {"k": "barbuilder", "story": "Write it in words.", "target": {"mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9, "k": "barmodel"}}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 1, "total": "?"}, {"k": "expression", "expr": "4 × (2,345 + 678)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Do not work it out. Complete the sentence.", "target": {"mode": "equal", "groups": 4, "each": 1, "total": "?", "k": "barmodel"}}],
         [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511}, {"k": "expression", "expr": "7 × (48 + 25)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Circle the larger one. Do not work it out.", "target": {"mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511, "k": "barmodel"}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barbuilder", "story": "Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.", "target": {"mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20, "k": "barmodel"}}],
-        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875}, {"k": "expression", "expr": "(1,250 + 375) + 3", "steps": True, "model": True}, {"k": "barbuilder", "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.", "target": {"mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barbuilder", "story": "Saad has 12 stickers. Saad gets 8 more. Then Saad shares them equally among 4 friends. Write one expression.", "target": {"mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875}, {"k": "expression", "expr": "(1,250 + 375) + 3", "steps": True, "model": True}, {"k": "barbuilder", "story": "Nouf says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Nouf correct? Circle Yes or No. Fix the expression.", "target": {"mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875, "k": "barmodel"}}],
     ],
     "exit": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}, {"k": "barbuilder", "story": "Write an expression: add 9 and 6, then multiply by 5.", "target": {"mode": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15, "k": "barmodel"}}],

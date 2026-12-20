@@ -1,0 +1,98 @@
+{
+ "warm-2": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "3 rows of 4 squares.",
+   "Count in 4s, one row at a time: 4, 8.",
+   "So the last row ends on 12. There are 12 squares."
+  ],
+  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Turn it: 8 × 6 = 6 × 8.",
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: QR 3 + QR 2 and 50 dh = ?",
+  "steps": [
+   "Add the riyals: QR 3 + QR 2 = QR 5.",
+   "The dirhams: only 50 dh. Keep them.",
+   "So the total is QR 5 and 50 dh."
+  ],
+  "why": "Riyals add to riyals. The dirhams stay as they are.",
+  "say": [
+   "Add the riyals.",
+   "Keep the 50 dh.",
+   "QR 5 and 50 dh."
+  ],
+  "answer": "QR 5 and 50 dh"
+ },
+ "pre-0": {
+  "goal": "We decide: is the angle acute, right or obtuse.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line is inside the paper corner.",
+   "The angle is smaller than a right angle.",
+   "So the angle is acute."
+  ],
+  "why": "Smaller than a right angle: acute.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "pre-1": {
+  "goal": "We decide: is the angle acute, right or obtuse.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line opens past the paper corner.",
+   "The angle is bigger than a right angle.",
+   "So the angle is obtuse."
+  ],
+  "why": "Bigger than a right angle, smaller than a straight line: obtuse.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "warm-3": {
+  "goal": "We find: 500 − 125 = .",
+  "steps": [
+   "Write 500 over 125, ones under ones.",
+   "Ones: 0 is less than 5, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 − 2 = 7. Hundreds: 4 − 1 = 3.",
+   "So 500 − 125 = 375."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "500 − 125 = 375."
+  ],
+  "answer": "500 − 125 = 375."
+ }
+}

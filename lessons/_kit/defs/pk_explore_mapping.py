@@ -92,6 +92,15 @@ L = dict(
              a="names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Circle the school.", svg=M(), a="the school (the building with the door), below the road on the left"),
+    dict(stars=1, extra=True, prompt="Circle the road.", svg=M(), a="the road (gray with white lines), across the middle of the map"),
+    dict(stars=2, extra=True, prompt="Circle the place below the school.", svg=M(), a="the soccer field (green, at the bottom)"),
+    dict(stars=2, extra=True, prompt="Circle the place next to the garden, at its side.", svg=M(), a="the parking lot (the gray place with the cars), top left"),
+    dict(stars=3, extra=True, prompt="Draw a line from the soccer field to the garden.", svg=M(),
+         a="a line from the soccer field, up the path at the side, along the footpath, over the crossing, to the garden (top right)"),
+]
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
 
 # ---------- Guide D (Reception Sum B5 Step 8), keyed to problem types ----------
@@ -214,6 +223,36 @@ for p, g in zip(L["youdo"], [
         point="★★★ Follow a route on the map: stay on the path, as we would walk.", ell="Frame: “I go along the path to the soccer field.”", tier2="Trace with a finger first, then draw.",
         tell="“Stay on the path. Do not go over the road.”",
         watch="Drawing a line across the playground. Response: “Can we walk there? Where is the path? Follow it.”", reveals="Follows a route on a map. Skip if overloaded."),
+    _gd(intro="In this problem we find the school.",
+        steps=["Look at the map.", "Find the building with the door.", "Circle the school."],
+        tools=_MAP,
+        point="Find the school by what it has: a building and a door, seen from above.", ell="Frame: “I can see a school.”", tier2="Show a photo of your own school from above first.",
+        tell="“Look for the door.”",
+        watch="Circling the playground next to it. Response: “Is there a slide? The school is the building with the door.”"),
+    _gd(intro="In this problem we find the road.",
+        steps=["Look at the map.", "Find the gray strip with white lines.", "Circle the road."],
+        tools=_MAP,
+        point="The road goes across the map. Cars drive on it; the white lines are painted on it.", ell="Frame: “I can see a road.”", tier2="Run a toy car along the road on the map.",
+        tell="“Look for the white lines.”",
+        watch="Circling the parking lot (it is gray too). Response: “The parking lot has cars parked in it. The road goes all the way across.”"),
+    _gd(intro="In this problem we find the place below the school.",
+        steps=["Find the school.", "Move your finger down the page.", "Circle the place below it."],
+        tools=_MAP,
+        point="★★ Below on a map means lower on the page: the soccer field is below the school.", ell="Frame: “The soccer field is below the school.”", tier2="Put a finger on the school. Slide it down.",
+        tell="“Below is lower on the page.”",
+        watch="Circling the road (above the school). Response: “Is the road higher or lower on the page? Below is lower.”"),
+    _gd(intro="In this problem we find the place next to the garden.",
+        steps=["Find the garden: the palm trees.", "Look at its side.", "Circle the place next to it."],
+        tools=_MAP,
+        point="★★ Next to on a map means at the side: the parking lot is at the side of the garden.", ell="Frame: “The parking lot is next to the garden.”", tier2="Put a finger on the garden. Slide it to the side.",
+        tell="“Next to is at the side, not below.”",
+        watch="Circling the road (below the garden). Response: “Is the road at the side? Below is lower on the map.”"),
+    _gd(intro="In this problem we draw a line from the soccer field to the garden.",
+        steps=["Find the soccer field.", "Go up the path at the side.", "Go along the footpath and over the crossing.", "Stop at the garden. Draw the line."],
+        tools=[dict(SCHOOL_GM, start=[2, 0], route="1 right, 4 up", showRoute=False)],
+        point="★★★ Follow a route on the map: stay on the path, and cross the road at the crossing.", ell="Frame: “I go up the path to the garden.”", tier2="Trace with a finger first, then draw.",
+        tell="“Stay on the path. Cross at the crossing.”",
+        watch="Drawing a straight line over the school and the road. Response: “Can we walk there? Where is the path? Follow it.”", reveals="Follows a route on a map. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem you tell me about the map.",
@@ -290,6 +329,16 @@ _sup26(L, {
            "“Next to is at the side: the garden.”", _PL("parking lot", "garden", "road")),
         _S(["Walk a toy person on a paper path from the school door to the soccer field."], ["Put a finger on the school door.", "Move it along the path and down to the field.", "Then draw the line."],
            "“Stay on the path from the school to the field.”", _route("1 up, 2 right, 3 down, 1 left")),
+        _S(["Put a box (the school) on the floor. Look down on it.", "Put a toy door on one side."], ["Find the building with the door on the map.", "Circle the place it is in."],
+           "“The building with the door is the school.”", _PL("school", "playground", "road")),
+        _S(["Lay a long gray strip across a table: the road.", "Drive a toy car along it."], ["Find the white lines on the map.", "Run a finger along the road, side to side.", "Circle it."],
+           "“The road goes across the map. Cars drive on it.”", _PL("road", "parking lot", "school")),
+        _S(["Put a box (the school) on a table.", "Put a green mat lower down the table: below."], ["Put a finger on the school.", "Slide it down the page, not to the side.", "Circle that place."],
+           "“Lower on the map is below: the soccer field.”", _PL("school", "soccer field", "playground")),
+        _S(["Put a toy palm tree on a table.", "Put toy cars at its side."], ["Put a finger on the palm trees.", "Slide it to the side, not down.", "Circle that place."],
+           "“Next to is at the side: the parking lot.”", _PL("garden", "parking lot", "road")),
+        _S(["Walk a toy person on a paper path from the soccer field, up the side, over the crossing, to a palm tree."], ["Put a finger on the soccer field.", "Move it up the side path, over the crossing, to the garden.", "Then draw the line."],
+           "“Stay on the path. Cross the road at the crossing.”", [dict(SCHOOL_GM, start=[2, 0], route="1 right, 4 up", showRoute=True)]),
     ],
     "exit": [
         _S(["Look down on toy cars, a box and a strip on the floor.", "Name each one: parking lot, school, road."], ["Point to 1 place on the map and say it.", "Put a finger on the road. What is higher? The parking lot."],
@@ -330,6 +379,7 @@ _MI = [[1, 4, "parking lot"], [3, 4, "garden"], [0, 3, "road"], [3, 3, "road"], 
 _GM = lambda **k: bt.GM(cols=4, rows=5, mode="arrows", start=[1, 2], items=_MI, **k)
 _TV = lambda **k: bt.TV(_MI, cols=4, rows=5, **k)
 _R1, _R2 = [[1, 2], [1, 3], [3, 3], [3, 4]], [[1, 2], [1, 3], [3, 3], [3, 0], [2, 0]]
+_R3 = [[2, 0], [3, 0], [3, 4]]                                  # Extra Practice: soccer field to the garden
 _sb(L, {
     "warm": [[bt.CM(7, "flower", "scatter"), bt.OB("flower", 7), bt.TF(7)],
              [bt.SC(["ball"], ["cube", "cube", "cube"]), bt.BAL(["cube", "cube", "cube"], ["cube", "cube", "cube"])],
@@ -341,7 +391,9 @@ _sb(L, {
     "wedo": [[_TV(), _GM()], [_TV(words=True), _GM(), bt.POS("car")], [_TV(words=True), _GM(), bt.POS("ball")],
              [_GM(route="1 up, 2 right, 1 up", showRoute=True), _TV(route=_R1)]],
     "youdo": [[_GM(), _TV()], [_GM(), _TV()], [_TV(words=True), _GM(), bt.POS("car")],
-              [_GM(route="1 up, 2 right, 3 down, 1 left", showRoute=False), _TV(route=_R2)]],
+              [_GM(route="1 up, 2 right, 3 down, 1 left", showRoute=False), _TV(route=_R2)],
+              [_GM(), _TV()], [_GM(), _TV()], [_TV(words=True), _GM(), bt.POS("ball")], [_TV(words=True), _GM(), bt.POS("car")],
+              [bt.GM(cols=4, rows=5, mode="arrows", start=[2, 0], items=_MI, route="1 right, 4 up", showRoute=False), _TV(route=_R3)]],
     "exit": [[_TV(), _GM()]],
 })
 _sst(L, {
@@ -351,7 +403,9 @@ _sst(L, {
                (bt.POS("ball"), bt.TV([[1, 1, "box"], [2, 1, "ball"]], cols=3, rows=3, view="side"))],
     "ido": [(_TV(view="side"), _GM()), (_TV(words=True), _GM())],
     "wedo": [(_TV(view="side"), _GM()), (_TV(words=True), _GM()), (_TV(words=True), _GM()), (_TV(route=_R1), _GM(route="1 up, 2 right, 1 up", showRoute=True))],
-    "youdo": [(_TV(view="side"), _GM()), (_TV(view="side"), _GM()), (_TV(words=True), _GM()), (_TV(route=_R2), _GM(route="1 up, 2 right, 3 down, 1 left", showRoute=False))],
+    "youdo": [(_TV(view="side"), _GM()), (_TV(view="side"), _GM()), (_TV(words=True), _GM()), (_TV(route=_R2), _GM(route="1 up, 2 right, 3 down, 1 left", showRoute=False)),
+              (_TV(view="side"), _GM()), (_TV(view="side"), _GM()), (_TV(words=True), _GM()), (_TV(words=True), _GM()),
+              (_TV(route=_R3), bt.GM(cols=4, rows=5, mode="arrows", start=[2, 0], items=_MI, route="1 right, 4 up", showRoute=False))],
     "exit": [(_TV(view="side"), _GM())],
 })
 
@@ -385,6 +439,11 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the parking lot.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the parking lot (the gray place with the cars), at the top', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
         dict(mode='point', prompt='Point to the place next to the parking lot, at its side.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the garden with the palm trees (top right)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
         dict(mode='point', prompt='Trace the way from the school to the soccer field with your finger.', correct_when='Points to or traces a line out of the school door, along the path, down to the soccer field (at the bottom)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']], 'route': '1 up, 2 right, 3 down, 1 left', 'showRoute': False}),
+        dict(mode='point', prompt='Point to the school.', correct_when='Points to the school (the building with the door), below the road on the left', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
+        dict(mode='point', prompt='Point to the road.', correct_when='Points to the road (gray with white lines), across the middle of the map', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
+        dict(mode='point', prompt='Point to the place below the school.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the soccer field (green, at the bottom)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
+        dict(mode='point', prompt='Point to the place next to the garden, at its side.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the parking lot (the gray place with the cars), top left', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
+        dict(mode='point', prompt='Trace the way from the soccer field to the garden with your finger.', correct_when='Points to or traces a line from the soccer field, up the path at the side, along the footpath, over the crossing, to the garden (top right)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [2, 0], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']], 'route': '1 right, 4 up', 'showRoute': False}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to the road.', correct_when='Points to names a place (school, playground, parking lot, road, soccer field, garden); points to the road ...', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),

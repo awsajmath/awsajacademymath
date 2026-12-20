@@ -1,0 +1,384 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Start at 10.",
+   "Count back 3: 9, 8, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "7 and 3 make 10.",
+  "say": [
+   "Start at 10.",
+   "Count back 3: 9, 8, 7.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: 12 ÷ 2 = ?",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 2s to 12: 2, 4, 6, 8, 10, 12.",
+   "Count the jumps: 6.",
+   "So 12 ÷ 2 = 6."
+  ],
+  "why": "6 × 2 = 12.",
+  "say": [
+   "Count in 2s to 12.",
+   "That is 6 jumps.",
+   "12 ÷ 2 = 6."
+  ],
+  "answer": "12 ÷ 2 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: how much the 3 coins are worth.",
+  "steps": [
+   "Each coin is 10 dh.",
+   "Count in 10s: 10, 20, 30.",
+   "So the 3 coins make 30 dh."
+  ],
+  "why": "3 coins of 10 dh is 10, 20, 30.",
+  "say": [
+   "Each coin is 10 dirhams.",
+   "Count in 10s: 10, 20, 30.",
+   "I have 30 dirhams."
+  ],
+  "answer": "The 3 coins make 30 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: the missing number in 40, 50, 60, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "60 + 10 = 70.",
+   "So the missing number is 70."
+  ],
+  "why": "70 is 10 more than 60.",
+  "say": [
+   "Each number is 10 more.",
+   "60 + 10 = 70.",
+   "The missing number is 70."
+  ],
+  "answer": "The missing number is 70."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number in 5, 10, 15, ?, 25.",
+  "steps": [
+   "Each number is 5 more.",
+   "15 + 5 = 20.",
+   "Check: 20 + 5 = 25. It fits.",
+   "So the missing number is 20."
+  ],
+  "why": "20 is 5 more than 15 and 5 less than 25.",
+  "say": [
+   "Each number is 5 more.",
+   "15 + 5 = 20.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "4 × 5 means 4 groups of 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "4 groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 5?",
+  "steps": [
+   "Each plate has 5.",
+   "Count the plates: 1, 2, 3.",
+   "So there are 3 groups of 5."
+  ],
+  "why": "There are 3 plates, with 5 on each plate.",
+  "say": [
+   "Each plate has 5.",
+   "Count the plates: 1, 2, 3.",
+   "There are 3 groups of 5."
+  ],
+  "answer": "There are 3 groups of 5."
+ },
+ "ido-0": {
+  "goal": "We find: 15 ÷ 5 = ? We make groups of 5.",
+  "steps": [
+   "Ring 5 counters.",
+   "Ring 5 more. Keep going until all 15 are ringed.",
+   "Count the groups: 3.",
+   "So there are 3 groups. 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15, so 15 makes 3 groups of 5.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the groups: 3.",
+   "3 × 5 = 15.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "answer": "There are 3 groups. 15 ÷ 5 = 3."
+ },
+ "ido-1": {
+  "goal": "We find: how many in each group when we share 10 into 5.",
+  "steps": [
+   "Draw 5 groups.",
+   "Deal 1 to each group, round and round.",
+   "Stop at 10. Count 1 group: 2.",
+   "So there are 2 in each group. 10 ÷ 5 = 2."
+  ],
+  "why": "2 × 5 = 10, so 10 shared into 5 is 2.",
+  "say": [
+   "Share 10 into 5 groups.",
+   "Deal 1 to each group.",
+   "That is 2 each.",
+   "10 ÷ 5 = 2."
+  ],
+  "answer": "There are 2 in each group. 10 ÷ 5 = 2."
+ },
+ "ido-2": {
+  "goal": "We find: 30 ÷ 5 = ?",
+  "steps": [
+   "Start at 0.",
+   "Jump in 5s: 5, 10, 15, 20, 25, 30.",
+   "Count the jumps: 6.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 jumps of 5 land on 30. 6 × 5 = 30.",
+  "say": [
+   "Jump in 5s to 30.",
+   "6 jumps of 5 make 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "wedo-0": {
+  "goal": "We find: how many 5 dh coins make 25 dirhams.",
+  "steps": [
+   "Each coin is 5 dh.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25.",
+   "Count the coins: 5.",
+   "So there are 5 coins. 25 ÷ 5 = 5."
+  ],
+  "why": "5 × 5 = 25, so 25 dh is 5 coins of 5 dh.",
+  "say": [
+   "Each coin is 5 dirhams.",
+   "Count in 5s to 25.",
+   "5 × 5 = 25.",
+   "So 25 ÷ 5 = 5."
+  ],
+  "answer": "There are 5 coins. 25 ÷ 5 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 × 5 = ? and 20 ÷ 5 = ?",
+  "steps": [
+   "Count the rows: 4. Each row has 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "20 in rows of 5 makes 4 rows.",
+   "So 4 × 5 = 20 and 20 ÷ 5 = 4."
+  ],
+  "why": "4 rows of 5 make 20, so 20 ÷ 5 = 4.",
+  "say": [
+   "4 rows of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "4 × 5 = 20.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "answer": "4 × 5 = 20 and 20 ÷ 5 = 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Badr's 35 ÷ 5 = 6 true or false?",
+  "steps": [
+   "Start at 0. Count up in 5s to 35.",
+   "5, 10, 15, 20, 25, 30, 35.",
+   "Count the jumps: 7, not 6.",
+   "So it is false. 35 ÷ 5 = 7. Circle False."
+  ],
+  "why": "7 × 5 = 35. 6 × 5 is only 30.",
+  "say": [
+   "Count in 5s to 35.",
+   "That is 7 jumps, not 6.",
+   "7 × 5 = 35.",
+   "So it is false."
+  ],
+  "answer": "It is false. 35 ÷ 5 = 7."
+ },
+ "youdo-0": {
+  "goal": "We find: 10 ÷ 5 = ? We make groups of 5.",
+  "steps": [
+   "Ring 5 counters.",
+   "Ring 5 more.",
+   "Count the groups: 2.",
+   "So there are 2 groups. 10 ÷ 5 = 2."
+  ],
+  "why": "2 × 5 = 10.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the groups: 2.",
+   "10 ÷ 5 = 2."
+  ],
+  "answer": "There are 2 groups. 10 ÷ 5 = 2."
+ },
+ "youdo-1": {
+  "goal": "We find: how many hands? Each hand has 5 fingers.",
+  "steps": [
+   "Each hand has 5 fingers.",
+   "Count in 5s to 30: 5, 10, 15, 20, 25, 30.",
+   "Count the hands: 6.",
+   "So there are 6 hands. 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30, so 30 fingers is 6 hands.",
+  "say": [
+   "Each hand has 5 fingers.",
+   "Count in 5s to 30.",
+   "6 × 5 = 30.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "answer": "There are 6 hands. 30 ÷ 5 = 6."
+ },
+ "youdo-2": {
+  "goal": "We find: 45 ÷ 5 = ?",
+  "steps": [
+   "Start at 0.",
+   "Count up in 5s: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "Count the jumps: 9.",
+   "So 45 ÷ 5 = 9."
+  ],
+  "why": "9 × 5 = 45.",
+  "say": [
+   "Count in 5s to 45.",
+   "That is 9 jumps.",
+   "9 × 5 = 45.",
+   "So 45 ÷ 5 = 9."
+  ],
+  "answer": "45 ÷ 5 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: how much each child gets.",
+  "steps": [
+   "We know: 50 riyals. 5 children share equally.",
+   "Share, so we deal onto 5 children.",
+   "Deal 1 riyal to each child, round and round.",
+   "Stop at 50. Count 1 child: 10.",
+   "So each child gets 10 riyals."
+  ],
+  "why": "10 × 5 = 50, so 50 shared into 5 is 10.",
+  "say": [
+   "5 children share 50 riyals.",
+   "Deal 1 to each child.",
+   "Each child gets 10 riyals."
+  ],
+  "answer": "Each child gets 10 riyals."
+ },
+ "youdo-4": {
+  "goal": "We find: 6 × 5 = ? and 30 ÷ 5 = ?",
+  "steps": [
+   "6 × 5 means 6 groups of 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "30 in groups of 5 is 6 groups.",
+   "So 6 × 5 = 30 and 30 ÷ 5 = 6."
+  ],
+  "why": "6 jumps of 5 land on 30, so 30 ÷ 5 = 6.",
+  "say": [
+   "6 groups of 5.",
+   "Count in 5s 6 times.",
+   "6 × 5 = 30.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "answer": "6 × 5 = 30 and 30 ÷ 5 = 6."
+ },
+ "youdo-5": {
+  "goal": "We find: which fact helps with 35 ÷ 5?",
+  "steps": [
+   "Divide undoes multiply. Look for a × fact.",
+   "a) 7 × 5 = 35 is a × fact. It helps.",
+   "b) 35 + 5 = 40 adds. It does not help.",
+   "c) 35 − 5 = 30 takes away. It does not help.",
+   "So a) 7 × 5 = 35 helps. Circle a)."
+  ],
+  "why": "7 × 5 = 35, so 35 ÷ 5 = 7.",
+  "say": [
+   "Divide undoes multiply.",
+   "Look for a × fact.",
+   "7 × 5 = 35 helps."
+  ],
+  "answer": "a) 7 × 5 = 35 helps."
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers each child has now.",
+  "steps": [
+   "We know: 25 stickers. 5 children share equally.",
+   "Deal 1 to each child, round and round.",
+   "Stop at 25. Count 1 child: 5.",
+   "Each child gives 2 away: 5 − 2 = 3.",
+   "So each child has 3 stickers now."
+  ],
+  "why": "25 ÷ 5 = 5 each, and 5 − 2 = 3.",
+  "say": [
+   "Share 25 by 5 children.",
+   "Each child has 5.",
+   "Then 5 − 2 = 3.",
+   "Each child has 3 stickers."
+  ],
+  "answer": "Each child has 3 stickers now."
+ },
+ "youdo-7": {
+  "goal": "We decide: which facts are true.",
+  "steps": [
+   "Check 20 ÷ 5 = 4. 4 × 5 = 20. True.",
+   "Check 15 ÷ 5 = 5. 5 × 5 = 25, not 15. False.",
+   "Check 50 ÷ 5 = 10. 10 × 5 = 50. True.",
+   "Check 40 ÷ 5 = 9. 9 × 5 = 45, not 40. False.",
+   "So 20 ÷ 5 = 4 is true. 15 ÷ 5 = 5 is false. 50 ÷ 5 = 10 is true. 40 ÷ 5 = 9 is false. Circle the 2 true facts."
+  ],
+  "why": "4 × 5 = 20 and 10 × 5 = 50. 15 ÷ 5 is 3, and 40 ÷ 5 is 8.",
+  "say": [
+   "Check with a × fact.",
+   "20 ÷ 5 = 4 is true.",
+   "50 ÷ 5 = 10 is true.",
+   "The other 2 are false."
+  ],
+  "answer": "20 ÷ 5 = 4 and 50 ÷ 5 = 10 are true."
+ },
+ "exit-0": {
+  "goal": "We find: how many groups of 5 birds.",
+  "steps": [
+   "We know: 20 birds. Groups of 5.",
+   "Groups of 5, so we ring 5 at a time.",
+   "Count in 5s to 20: 5, 10, 15, 20.",
+   "Count the groups: 4.",
+   "So there are 4 groups. 20 ÷ 5 = 4."
+  ],
+  "why": "4 × 5 = 20, so 20 birds make 4 groups of 5.",
+  "say": [
+   "20 birds in groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "That is 4 groups.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "There are 4 groups. 20 ÷ 5 = 4."
+ },
+ "exit-1": {
+  "goal": "We find: how many pencils each child gets.",
+  "steps": [
+   "We know: 40 pencils. 5 children share them.",
+   "Shared, so we deal onto 5 children.",
+   "Deal 1 pencil to each child, round and round.",
+   "Stop at 40. Count 1 child: 8.",
+   "So each child gets 8 pencils. 40 ÷ 5 = 8."
+  ],
+  "why": "8 × 5 = 40, so 40 shared into 5 is 8.",
+  "say": [
+   "5 children share 40 pencils.",
+   "Deal 1 to each child.",
+   "Each child gets 8.",
+   "40 ÷ 5 = 8."
+  ],
+  "answer": "Each child gets 8 pencils. 40 ÷ 5 = 8."
+ }
+}

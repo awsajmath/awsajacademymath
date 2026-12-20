@@ -259,7 +259,7 @@ L = dict(
         dict(prompt="Divide 442 ÷ 13. Multiples of 13: " + mlist(13, 5) + ".", svg=ldiv(442, 13, show="none"), a="34", stars=1),
         dict(stars=1, prompt="Complete the multiples of 23.", svg=mtrack(23, 8, blanks=(4, 5, 6, 7, 8), per=4), a="92, 115, 138, 161, 184"),
         dict(prompt="Divide 943 ÷ 23. Multiples of 23: " + mlist(23, 5) + ".", svg=ldiv(943, 23, show="none"), a="41", stars=2),
-        dict(stars=2, prompt="Tiny says 832 ÷ 16 = 52. Circle True or False. Explain.", work=TF + fr("16 × 52 = {B}"),
+        dict(stars=2, prompt="Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.", work=TF + fr("16 × 52 = {B}"),
              a="True: 16 × 52 = 832"),
         dict(stars=2, prompt="A bus trip costs QR 3,264. 32 students share the cost equally. How much does each student pay?",
              work=fr("QR {B}"), a="QR 102 (3,264 ÷ 32)", multistep=True),
@@ -274,6 +274,18 @@ L = dict(
              a="18 (360 × 18 = 6,480)"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+for a_, b_, q_ in [(352, 11, 32), (504, 12, 42), (864, 24, 36), (672, 28, 24), (3978, 17, 234)]:
+    assert a_ == b_ * q_, (a_, b_, q_)
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Divide 352 ÷ 11. Multiples of 11: " + mlist(11, 4) + ".", svg=ldiv(352, 11, show="none"), a="32"),
+    dict(stars=1, extra=True, prompt="Divide 504 ÷ 12. Multiples of 12: " + mlist(12, 5) + ".", svg=ldiv(504, 12, show="none"), a="42"),
+    dict(stars=2, extra=True, prompt="Divide 864 ÷ 24. Multiples of 24: " + mlist(24, 6) + ".", svg=ldiv(864, 24, show="none"), a="36"),
+    dict(stars=2, extra=True, prompt="Hamad pays QR 672 for 28 football shirts. Each shirt costs the same. How much is 1 shirt?",
+         work=fr("QR {B}"), a="QR 24 (672 ÷ 28)", multistep=True),
+    dict(stars=3, extra=True, prompt="A ferry carries 3,978 people in 17 trips. The same number of people go on each trip. How many people go on each trip?",
+         work=fr("{B} people"), a="234 people (3,978 ÷ 17)", multistep=True),
+]
 L["student_intro"] = "In this lesson we will divide by a 2-digit number. We use long division: Divide, Multiply, Subtract, Bring down."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, place value counters for box 2, a number line in 1,000s for box 3 and squared paper for box 4.")
 
@@ -387,6 +399,26 @@ attach(L, {
           ["Estimate between 20 and 30.", "Try 124 × 23.", "2,852: circle b)."], "Frame: “124 × ___ = 2,852.”",
           "Try each choice with the column method tool.", "Picking 32. Response: “124 × 32 is more than 3,600. Too big.”",
           tell="“Multiply back to test each choice.”", reveals="Uses the inverse to reason."),
+        N("In this problem we divide 352 by 11.", "35 ÷ 11 = 3, 2 left. Bring down 2: 22. 22 ÷ 11 = 2. 32.",
+          ["D: 35 ÷ 11 = 3.", "M: 33. S: 2.", "B: 22. D: 2."], "Frame: “35 tens divided by 11 is 3 tens with 2 left.”",
+          "Multiples track; cover all but the line you are on.", "Writing 3 r 2 and stopping. Response: “Bring the 2 down.”",
+          tell="“Use the track. D, M, S, B.”", tools=[COL(352, 11)]),
+        N("In this problem we divide 504 by 12.", "50 ÷ 12 = 4, 2 left. Bring down 4: 24. 24 = 12 × 2. 42.",
+          ["D: 50 ÷ 12 = 4.", "M: 48. S: 2.", "B: 24. D: 2."], "Frame: “50 tens divided by 12 is 4 tens with 2 left.”",
+          "Multiples track.", "Choosing 12 × 5 = 60 for 50. Response: “Is 60 more than 50? Use the one before.”",
+          tell="“Pick the biggest multiple that fits.”", tools=[COL(504, 12)]),
+        N("In this problem we divide 864 by 24.", "86 ÷ 24 = 3, 14 left. Bring down 4: 144. 24 × 6 = 144. 36.",
+          ["D: 86 ÷ 24 = 3.", "M: 72. S: 14.", "B: 144. D: 144 ÷ 24 = 6."], "Frame: “86 tens divided by 24 is 3 tens with 14 left.”",
+          "Multiples track.", "Subtracting 86 − 72 as 16. Response: “Check: 72 + 14 = 86.”", tell="“Subtract carefully. Then bring down.”",
+          tools=[COL(864, 24)]),
+        N("In this problem we share a cost.", "QR 672 shared by 28 shirts: 67 ÷ 28 = 2, 11 left. Bring down 2: 112. 28 × 4 = 112. QR 24.",
+          ["D: 67 ÷ 28 = 2.", "M: 56. S: 11.", "B: 112. D: 4."], "Point to “each shirt costs the same”. Frame: “1 shirt costs QR ___.”",
+          "Write the multiples of 28 on the grid first.", "Multiplying 672 × 28. Response: “We share the cost. Which operation?”",
+          tell="“The same cost for each: divide.”", tools=[COL(672, 28)]),
+        N("In this problem we divide a 4-digit number.", "3,978 ÷ 17: 39 ÷ 17 = 2, 5 left. Bring down 7: 57. 17 × 3 = 51, 6 left. Bring down 8: 68. 17 × 4 = 68. 234 people.",
+          ["D: 39 ÷ 17 = 2. M: 34. S: 5.", "B: 57. D: 3. M: 51. S: 6.", "B: 68. D: 4. 0 left."], "Frame: “Each trip carries ___ people.”",
+          "Write the multiples of 17 on the grid first.", "Stopping at 23. Response: “Are there more digits? Bring the next one down.”",
+          tell="“List the multiples of 17 first.”", reveals="Uses long division in a word problem with a 3-digit answer.", tools=[COL(3978, 17)]),
     ],
     "exit": [
         N("In this problem we divide 714 by 42.", "71 − 42 = 29. Bring down 4: 294. 42 × 7 = 294. 17.", ["D, M, S.", "B: 294.", "D: 7."],
@@ -457,7 +489,8 @@ _support(L, {
                  ["Two bars: stars make 31 flags, hearts make 29.", "The shorter bar wins: 29."], "“We can only make as many flags as the part that runs out first.”",
                  [COL(589, 19), COL(899, 31)]),
               SC(["Try each card: build 124 × 21, 124 × 23, 124 × 32 with the column tool.", "Only 124 × 23 makes 2,852."], ["Number line: 124 × 20 = 2,480, 124 × 30 = 3,720. 2,852 is between: try 23."],
-                 "“Division and multiplication undo each other.”", [{"k": "column", "op": "x", "a": 124, "b": 23}, COL(2852, 23)])],
+                 "“Division and multiplication undo each other.”", [{"k": "column", "op": "x", "a": 124, "b": 23}, COL(2852, 23)]),
+              _ld(352, 11), _ld(504, 12), _ld(864, 24), _ld(672, 28), _ld(3978, 17)],
     "exit": [_ld(714, 42),
              SC(["360 groups of 17 make 6,120.", "6,480 is 360 more: one more of each group, so 18 in each."], ["Bar: 6,120 + 360 = 6,480.", "17 + 1 = 18."], "“Use what you know: one more in each of the 360 groups.”",
                 [{"k": "barmodel", "mode": "partwhole", "whole": 6480, "parts": [6120, 360]}, COL(6480, 18)])],
@@ -519,6 +552,11 @@ _sb(L, {
         [{"k": "column", "op": "÷", "a": 3264, "b": 32, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 320, "step": 32, "labels": "all"}, {"k": "pvchart", "digits": "3264", "cols": ["Th", "H", "T", "O"]}],
         [{"k": "column", "op": "÷", "a": 899, "b": 31, "mode": "steps"}, {"k": "pvchart", "digits": "899", "cols": ["H", "T", "O"]}],
         [{"k": "column", "op": "x", "a": 124, "b": 23}, {"k": "areamodel", "a": 124, "b": 23, "split": "place"}, {"k": "pvchart", "digits": "124", "cols": ["H", "T", "O"]}],
+        [{"k": "column", "op": "÷", "a": 352, "b": 11, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 110, "step": 11, "labels": "all"}, {"k": "pvchart", "digits": "352", "cols": ["H", "T", "O"]}],
+        [{"k": "column", "op": "÷", "a": 504, "b": 12, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 120, "step": 12, "labels": "all"}, {"k": "pvchart", "digits": "504", "cols": ["H", "T", "O"]}],
+        [{"k": "column", "op": "÷", "a": 864, "b": 24, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 240, "step": 24, "labels": "all"}, {"k": "pvchart", "digits": "864", "cols": ["H", "T", "O"]}],
+        [{"k": "column", "op": "÷", "a": 672, "b": 28, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 280, "step": 28, "labels": "all"}, {"k": "barmodel", "mode": "share", "total": 672, "groups": 28, "each": "?", "answer": 24}],
+        [{"k": "column", "op": "÷", "a": 3978, "b": 17, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 170, "step": 17, "labels": "all"}, {"k": "pvchart", "digits": "3978", "cols": ["Th", "H", "T", "O"]}],
     ],
     "exit": [
         [{"k": "column", "op": "÷", "a": 714, "b": 42, "mode": "steps"}, {"k": "numberline", "from": 0, "to": 420, "step": 42, "labels": "all"}, {"k": "pvchart", "digits": "714", "cols": ["H", "T", "O"]}],
@@ -557,6 +595,11 @@ _sst(L, {
         ({"k": "pvchart", "digits": "3264", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "÷", "a": 3264, "b": 32, "mode": "steps"}),
         ({"k": "pvchart", "digits": "589", "cols": ["H", "T", "O"]}, {"k": "column", "op": "÷", "a": 589, "b": 19, "mode": "steps"}),
         ({"k": "pvchart", "digits": "124", "cols": ["H", "T", "O"]}, {"k": "column", "op": "x", "a": 124, "b": 23}),
+        ({"k": "pvchart", "digits": "352", "cols": ["H", "T", "O"]}, {"k": "column", "op": "÷", "a": 352, "b": 11, "mode": "steps"}),
+        ({"k": "pvchart", "digits": "504", "cols": ["H", "T", "O"]}, {"k": "column", "op": "÷", "a": 504, "b": 12, "mode": "steps"}),
+        ({"k": "pvchart", "digits": "864", "cols": ["H", "T", "O"]}, {"k": "column", "op": "÷", "a": 864, "b": 24, "mode": "steps"}),
+        ({"k": "pvchart", "digits": "672", "cols": ["H", "T", "O"]}, {"k": "column", "op": "÷", "a": 672, "b": 28, "mode": "steps"}),
+        ({"k": "pvchart", "digits": "3978", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "÷", "a": 3978, "b": 17, "mode": "steps"}),
     ],
     "exit": [
         ({"k": "pvchart", "digits": "714", "cols": ["H", "T", "O"]}, {"k": "column", "op": "÷", "a": 714, "b": 42, "mode": "steps"}),

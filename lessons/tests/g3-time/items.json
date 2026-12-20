@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W26",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "3.MD.A.1"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G3_Convert_from_the_24_hour_clock",
      "title": "Convert from the 24 hour clock",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "3.MD.A.1"
      ],
@@ -131,7 +131,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-time/standard-pre.pdf",
      "key": "g3-time/standard-pre-key.pdf",
      "pages": 4,
@@ -169,7 +169,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "ttable"
        },
@@ -211,7 +211,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -249,7 +249,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -290,7 +290,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -330,7 +330,7 @@
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
         "url": "/lessons/g3-convert-from-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "dclock"
        },
@@ -342,7 +342,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-time/standard-post.pdf",
      "key": "g3-time/standard-post-key.pdf",
      "pages": 2,
@@ -379,7 +379,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -418,7 +418,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 8",
         "helper": "Constant"
        },
@@ -456,7 +456,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -497,7 +497,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -537,7 +537,7 @@
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
         "url": "/lessons/g3-convert-from-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "dclock"
        },
@@ -551,7 +551,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W27",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
@@ -565,7 +565,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -658,7 +658,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-time/priority-pre.pdf",
      "key": "g3-time/priority-pre-key.pdf",
      "pages": 3,
@@ -776,7 +776,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -949,7 +949,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-time/priority-post.pdf",
      "key": "g3-time/priority-post-key.pdf",
      "pages": 2,
@@ -1002,8 +1002,8 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
-       "form_prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "prompt": "Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "form_prompt": "Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1020,8 +1020,8 @@
        "paper_answer": "b) sometimes true",
        "answer_full": "b) sometimes true. March + April: 31 + 30 = 61 (July + August is 62).",
        "points": 1,
-       "help": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "a) always true b) sometimes true c) never true Example: ___ days + ___ days = 61 days",
        "scoring": "auto",
@@ -1070,7 +1070,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 8",
         "helper": "Constant"
        },
@@ -1245,12 +1245,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W27",
+   "test_week": "W28",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W26",
+     "week": "W25",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1352,7 +1352,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-time/essential-pre.pdf",
      "key": "g3-time/essential-pre-key.pdf",
      "pages": 3,
@@ -1390,7 +1390,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "ttable"
        },
@@ -1428,7 +1428,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1643,7 +1643,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-time/essential-post.pdf",
      "key": "g3-time/essential-post-key.pdf",
      "pages": 2,
@@ -1681,7 +1681,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 7",
         "helper": ""
        },
@@ -1696,8 +1696,8 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
-       "form_prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "prompt": "Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "form_prompt": "Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1714,8 +1714,8 @@
        "paper_answer": "b) sometimes true",
        "answer_full": "b) sometimes true. March + April: 31 + 30 = 61 (July + August is 62).",
        "points": 1,
-       "help": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Asma says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "a) always true b) sometimes true c) never true Example: ___ days + ___ days = 61 days",
        "scoring": "auto",
@@ -1725,7 +1725,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 8",
         "helper": ""
        },

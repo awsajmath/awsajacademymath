@@ -1,0 +1,291 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 25 dh + 5 dh = ?",
+  "steps": [
+   "Start at 25 dh, the bigger amount.",
+   "Count on 5 dh.",
+   "So 25 dh + 5 dh = 30 dh."
+  ],
+  "why": "We start at the bigger amount and count on.",
+  "say": [
+   "Start at 25 dh.",
+   "Count on 5.",
+   "30 dh."
+  ],
+  "answer": "30 dh"
+ },
+ "warm-3": {
+  "goal": "We find: 52 − 18.",
+  "steps": [
+   "Write 52 over 18, ones under ones.",
+   "Ones: 2 is less than 8. Exchange 1 ten: 12 − 8 = 4.",
+   "Tens: 5 is now 4. 4 − 1 = 3.",
+   "So 52 − 18 = 34."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "12 − 8 = 4.",
+   "52 − 18 = 34."
+  ],
+  "answer": "52 − 18 = 34."
+ },
+ "exit-0": {
+  "goal": "We find: how tall to draw the Pear bar.",
+  "steps": [
+   "Find Pear along the bottom.",
+   "The scale goes up in 1s.",
+   "Find 5 on the scale.",
+   "Go across from 5 to the Pear bar.",
+   "So draw the Pear bar from 0 up to 5."
+  ],
+  "why": "The top of the bar meets the number on the scale.",
+  "say": [
+   "I find 5",
+   "on the scale.",
+   "The Pear bar",
+   "reaches 5."
+  ],
+  "answer": "The Pear bar goes from 0 up to 5.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how tall to draw the Green bar.",
+  "steps": [
+   "Find Green along the bottom.",
+   "The scale goes up in 1s.",
+   "Find 3 on the scale.",
+   "Go across from 3 to the Green bar.",
+   "So draw the Green bar from 0 up to 3."
+  ],
+  "why": "The top of the bar meets the number on the scale.",
+  "say": [
+   "I find 3",
+   "on the scale.",
+   "The Green bar",
+   "reaches 3."
+  ],
+  "answer": "The Green bar goes from 0 up to 3."
+ },
+ "youdo-0": {
+  "goal": "We find: how tall to draw the Fish bar.",
+  "steps": [
+   "Find Fish along the bottom.",
+   "The scale goes up in 1s.",
+   "Find 4 on the scale.",
+   "Go across from 4 to the Fish bar.",
+   "So draw the Fish bar from 0 up to 4."
+  ],
+  "why": "The top of the bar meets the number on the scale.",
+  "say": [
+   "I find 4",
+   "on the scale.",
+   "The Fish bar",
+   "reaches 4."
+  ],
+  "answer": "The Fish bar goes from 0 up to 4."
+ },
+ "youdo-1": {
+  "goal": "We find: how tall to draw the Blue bar.",
+  "steps": [
+   "Find Blue along the bottom.",
+   "The scale goes up in 1s.",
+   "Find 2 on the scale.",
+   "Go across from 2 to the Blue bar.",
+   "So draw the Blue bar from 0 up to 2."
+  ],
+  "why": "The top of the bar meets the number on the scale.",
+  "say": [
+   "I find 2",
+   "on the scale.",
+   "The Blue bar",
+   "reaches 2."
+  ],
+  "answer": "The Blue bar goes from 0 up to 2."
+ },
+ "ido-1": {
+  "goal": "We find: how tall to draw each bar.",
+  "steps": [
+   "Read the table: Apple 5, Pear 2 and Plum 4.",
+   "The scale goes up in 1s.",
+   "Apple: find 5 on the scale.",
+   "Pear: find 2 on the scale.",
+   "Plum: find 4 on the scale.",
+   "So draw each bar from 0 up to its number."
+  ],
+  "why": "Each row of the table gives the height of one bar.",
+  "say": [
+   "Each row is one bar.",
+   "Apple 5, Pear 2,",
+   "Plum 4."
+  ],
+  "answer": "Bars to 5, 2 and 4: Apple 5, Pear 2 and Plum 4."
+ },
+ "wedo-0": {
+  "goal": "We find: how tall to draw each bar.",
+  "steps": [
+   "Read the table: Sun 3, Rain 5 and Wind 1.",
+   "The scale goes up in 1s.",
+   "Sun: find 3 on the scale.",
+   "Rain: find 5 on the scale.",
+   "Wind: find 1 on the scale.",
+   "So draw each bar from 0 up to its number."
+  ],
+  "why": "Each row of the table gives the height of one bar.",
+  "say": [
+   "Each row is one bar.",
+   "Sun 3, Rain 5,",
+   "Wind 1."
+  ],
+  "answer": "Bars to 3, 5 and 1: Sun 3, Rain 5 and Wind 1."
+ },
+ "youdo-3": {
+  "goal": "We find: how tall to draw each bar.",
+  "steps": [
+   "Read the table: Red 3, Blue 6, Yellow 4 and Green 1.",
+   "The scale goes up in 1s.",
+   "For each bar, find its number on the scale.",
+   "So draw each bar from 0 up to its number."
+  ],
+  "why": "Each row of the table gives the height of one bar.",
+  "say": [
+   "Each row is one bar.",
+   "Red 3, Blue 6,",
+   "Yellow 4, Green 1."
+  ],
+  "answer": "Bars to 3, 6, 4 and 1: Red 3, Blue 6, Yellow 4 and Green 1."
+ },
+ "youdo-6": {
+  "goal": "We find: how tall to draw each bar.",
+  "steps": [
+   "Read the table: Blue 6, Yellow 7, Green 5 and Red 2.",
+   "The scale goes up in 1s.",
+   "For each bar, find its number on the scale.",
+   "So draw each bar from 0 up to its number."
+  ],
+  "why": "Each row of the table gives the height of one bar.",
+  "say": [
+   "Each row is one bar.",
+   "Blue 6, Yellow 7,",
+   "Green 5, Red 2."
+  ],
+  "answer": "Bars to 6, 7, 5 and 2: Blue 6, Yellow 7, Green 5 and Red 2."
+ },
+ "ido-2": {
+  "goal": "We find: how tall to draw the Car bar.",
+  "steps": [
+   "Find Car along the bottom.",
+   "The scale goes up in 2s.",
+   "7 is not a number on the scale.",
+   "Count in 2s: 7 is between 6 and 8.",
+   "So draw the Car bar from 0 up to halfway between 6 and 8."
+  ],
+  "why": "Halfway between 6 and 8 is 7, because 7 is 1 more than 6.",
+  "say": [
+   "The scale goes up in 2s.",
+   "7 is halfway",
+   "between 6 and 8."
+  ],
+  "answer": "A bar up to 7, halfway between 6 and 8."
+ },
+ "youdo-4": {
+  "goal": "We find: how tall to draw the Run bar.",
+  "steps": [
+   "Find Run along the bottom.",
+   "The scale goes up in 2s.",
+   "5 is not a number on the scale.",
+   "Count in 2s: 5 is between 4 and 6.",
+   "So draw the Run bar from 0 up to halfway between 4 and 6."
+  ],
+  "why": "Halfway between 4 and 6 is 5, because 5 is 1 more than 4.",
+  "say": [
+   "The scale goes up in 2s.",
+   "5 is halfway",
+   "between 4 and 6."
+  ],
+  "answer": "A bar up to 5, halfway between 4 and 6."
+ },
+ "exit-1": {
+  "goal": "We find: how many more chose Red than Blue.",
+  "steps": [
+   "Find the Red bar and the Blue bar.",
+   "The scale goes up in 1s.",
+   "Red is 7 and Blue is 4.",
+   "How many more means subtract: 7 − 4 = 3.",
+   "So 3 more chose Red than Blue."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "How many more means difference.",
+   "7 − 4 = 3.",
+   "3 more chose red."
+  ],
+  "answer": "3 more children chose Red than Blue."
+ },
+ "pre-2": {
+  "goal": "We find: the number for the Red bar.",
+  "steps": [
+   "Find the Red bar.",
+   "The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale.",
+   "So Red is 5."
+  ],
+  "why": "The scale number across from the bar top tells how many.",
+  "say": [
+   "I read across",
+   "from the top of the bar.",
+   "5 children chose red."
+  ],
+  "answer": "Red is 5."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children chose Dog.",
+  "steps": [
+   "Find the Dog bar.",
+   "The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale.",
+   "The top is right on 7.",
+   "So 7 children chose Dog."
+  ],
+  "why": "The scale number across from the bar top tells how many.",
+  "say": [
+   "I read across",
+   "from the top of the bar.",
+   "7 children chose dog."
+  ],
+  "answer": "7 children chose Dog."
+ },
+ "pre-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 4 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7, 8, 9. There are 9 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 9 tally marks."
+  ],
+  "answer": "There are 9 tally marks."
+ }
+}

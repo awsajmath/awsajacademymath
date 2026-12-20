@@ -1,0 +1,227 @@
+{
+ "ido-0": {
+  "goal": "We find: the missing number in 6.2 × ? = 620.",
+  "steps": [
+   "Write 6.2 in a place value chart, and 620 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 6.2 × 100 = 620."
+  ],
+  "why": "Check: 6.2 × 100 moves every digit 2 places left: 620.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "6.2 × 100 = 620."
+  ],
+  "answer": "6.2 × 100 = 620."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "4.3 and 4,300: each digit moved 3 places left. × 1,000.",
+   "43 and 0.43: each digit moved 2 places right. ÷ 100.",
+   "So 4.3 × 1,000 = 4,300 and 43 ÷ 100 = 0.43."
+  ],
+  "why": "1 place is 10, 2 places is 100, 3 places is 1,000.",
+  "say": [
+   "Count the places moved.",
+   "3 places: 1,000.",
+   "2 places: 100."
+  ],
+  "answer": "1,000. 100."
+ },
+ "wedo-2": {
+  "goal": "We find: the start number in ? ÷ 100 = 0.594.",
+  "steps": [
+   "Write 0.594 in a place value chart.",
+   "Undo ÷ 100 with × 100: each digit moves 2 places left.",
+   "5 tenths become 5 tens. The start number is 59.4.",
+   "Check: 59.4 ÷ 100 = 0.594.",
+   "So 59.4 ÷ 100 = 0.594."
+  ],
+  "why": "0.594 × 100 = 59.4, and 59.4 ÷ 100 takes it back.",
+  "say": [
+   "Undo with × 100.",
+   "2 places left.",
+   "The start is 59.4."
+  ],
+  "answer": "59.4 ÷ 100 = 0.594."
+ },
+ "youdo-0": {
+  "goal": "We find: how the digits moved, and the missing number.",
+  "steps": [
+   "Look at 8.1 and 81 in the chart.",
+   "8 ones became 8 tens. Each digit moved 1 place left.",
+   "1 place left is × 10.",
+   "So the digits moved 1 place to the left. 8.1 × 10 = 81."
+  ],
+  "why": "Check: 8.1 × 10 = 81.",
+  "say": [
+   "1 place left.",
+   "That is × 10.",
+   "8.1 × 10 = 81."
+  ],
+  "answer": "1 place to the left. 8.1 × 10 = 81."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing number in 5.6 × ? = 560.",
+  "steps": [
+   "Write 5.6 in a place value chart, and 560 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 5.6 × 100 = 560."
+  ],
+  "why": "Check: 5.6 × 100 moves every digit 2 places left: 560.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "5.6 × 100 = 560."
+  ],
+  "answer": "5.6 × 100 = 560."
+ },
+ "exit-0": {
+  "goal": "We find: the missing number in 7.7 × ? = 770.",
+  "steps": [
+   "Write 7.7 in a place value chart, and 770 under it.",
+   "How many places did each digit move? 2 places to the left.",
+   "2 places is × 100.",
+   "So 7.7 × 100 = 770."
+  ],
+  "why": "Check: 7.7 × 100 moves every digit 2 places left: 770.",
+  "say": [
+   "Count the places moved.",
+   "2 places: 100.",
+   "7.7 × 100 = 770."
+  ],
+  "answer": "7.7 × 100 = 770.",
+  "note": "Exit answer key is empty; 100 is worked out (the digits move 2 places left)."
+ },
+ "exit-1": {
+  "goal": "We find: the start number in ? ÷ 10 = 0.95.",
+  "steps": [
+   "Write 0.95 in a place value chart.",
+   "Undo ÷ 10 with × 10: each digit moves 1 place left.",
+   "9 tenths become 9 ones. The start number is 9.5.",
+   "Check: 9.5 ÷ 10 = 0.95.",
+   "So 9.5 ÷ 10 = 0.95."
+  ],
+  "why": "0.95 × 10 = 9.5, and 9.5 ÷ 10 takes it back.",
+  "say": [
+   "Undo with × 10.",
+   "1 place left.",
+   "The start is 9.5."
+  ],
+  "answer": "9.5 ÷ 10 = 0.95.",
+  "note": "Exit answer key is empty; 9.5 is worked out (0.95 × 10)."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number in 72 ÷ ? = 7.2.",
+  "steps": [
+   "Write 72 in a place value chart, and 7.2 under it.",
+   "How many places did each digit move? 1 place to the right.",
+   "1 place is ÷ 10.",
+   "So 72 ÷ 10 = 7.2."
+  ],
+  "why": "Check: 72 ÷ 10 moves every digit 1 place right: 7.2.",
+  "say": [
+   "Count the places moved.",
+   "1 place: 10.",
+   "72 ÷ 10 = 7.2."
+  ],
+  "answer": "72 ÷ 10 = 7.2."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-2": {
+  "goal": "We decide: what undoes × 100? We circle it.",
+  "steps": [
+   "× 100 makes a number 100 times bigger.",
+   "To get back, make it 100 times smaller.",
+   "÷ 10 only makes it 10 times smaller.",
+   "So circle ÷ 100."
+  ],
+  "why": "÷ 100 is the inverse of × 100.",
+  "say": [
+   "× 100 makes it bigger.",
+   "÷ 100 undoes × 100."
+  ],
+  "answer": "÷ 100."
+ },
+ "warm-1": {
+  "goal": "We find: 4.3 × 10 = ?",
+  "steps": [
+   "Put 4.3 on a place value chart.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 ones become 4 tens. 3 tenths become 3 ones.",
+   "So 4.3 × 10 = 43."
+  ],
+  "why": "Every digit is 10 times greater. The point stays.",
+  "say": [
+   "Each digit moves 1 place left.",
+   "4.3 × 10 = 43."
+  ],
+  "answer": "4.3 × 10 = 43."
+ },
+ "youdo-4": {
+  "goal": "We find: the start numbers. ? × 10 = 6.5 and ? ÷ 1,000 = 0.024.",
+  "steps": [
+   "× 10 is undone by ÷ 10: 6.5 ÷ 10. Each digit moves 1 place right: 0.65.",
+   "÷ 1,000 is undone by × 1,000: 0.024 × 1,000.",
+   "Each digit moves 3 places left: 24.",
+   "So the start numbers are 0.65 and 24."
+  ],
+  "why": "Check: 0.65 × 10 = 6.5 and 24 ÷ 1,000 = 0.024.",
+  "say": [
+   "6.5 ÷ 10 = 0.65.",
+   "0.024 × 1,000 = 24."
+  ],
+  "answer": "0.65 and 24."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "3.4 × 100: digits move 2 places left. 340. True.",
+   "9 ÷ 100: digits move 2 places right. 0.09, not 0.9. False.",
+   "0.5 × 1,000: digits move 3 places left. 500. True.",
+   "So 3.4 × 100: True. 9 ÷ 100: False. 0.5 × 1,000: True."
+  ],
+  "why": "9 ones ÷ 100 lands in the hundredths: 0.09.",
+  "say": [
+   "Rows 1 and 3 are true.",
+   "9 ÷ 100 is 0.09."
+  ],
+  "answer": "True. False (9 ÷ 100 = 0.09). True."
+ },
+ "warm-2": {
+  "goal": "We find: 456 + 375 = .",
+  "steps": [
+   "Write 456 over 375, ones under ones.",
+   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten: 1 one left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 375 = 831."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 11. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "456 + 375 = 831."
+  ],
+  "answer": "456 + 375 = 831."
+ }
+}

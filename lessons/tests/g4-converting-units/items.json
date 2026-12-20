@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -60,7 +60,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -69,7 +69,7 @@
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
      "title": "Convert between metric and imperial units",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1",
       "4.MD.A.2"
@@ -79,7 +79,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with timetables",
-     "week": "W28",
+     "week": "W31",
      "codes": [
       "4.MD.A.2"
      ],
@@ -166,7 +166,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/standard-pre.pdf",
      "key": "g4-converting-units/standard-pre-key.pdf",
      "pages": 4,
@@ -204,7 +204,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -243,7 +243,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -282,7 +282,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -320,7 +320,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -359,7 +359,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -398,7 +398,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -410,7 +410,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/standard-post.pdf",
      "key": "g4-converting-units/standard-post-key.pdf",
      "pages": 2,
@@ -447,7 +447,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -485,7 +485,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -524,7 +524,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -563,7 +563,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -602,7 +602,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -640,7 +640,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tline"
        },
@@ -654,12 +654,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -668,7 +668,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -677,7 +677,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -687,7 +687,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -696,7 +696,7 @@
     {
      "id": "G4_Convert_between_metric_and_imperial_units",
      "title": "Convert between metric and imperial units",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1",
       "4.MD.A.2"
@@ -706,7 +706,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with timetables",
-     "week": "W28",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -793,7 +793,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/priority-pre.pdf",
      "key": "g4-converting-units/priority-pre-key.pdf",
      "pages": 4,
@@ -831,7 +831,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -870,7 +870,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -909,7 +909,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -947,7 +947,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -986,7 +986,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1025,7 +1025,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -1037,7 +1037,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-converting-units/priority-post.pdf",
      "key": "g4-converting-units/priority-post-key.pdf",
      "pages": 2,
@@ -1074,7 +1074,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1112,7 +1112,7 @@
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1151,7 +1151,7 @@
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1190,7 +1190,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1229,7 +1229,7 @@
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
         "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1267,7 +1267,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "tline"
        },
@@ -1281,12 +1281,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",
      "title": "Kilograms and kilometers",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1295,7 +1295,7 @@
     {
      "id": "G4_Millimetres_and_millilitres",
      "title": "Millimeters and milliliters",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1304,7 +1304,7 @@
     {
      "id": "G4_Convert_units_of_length",
      "title": "Convert units of length",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "4.MD.A.1",
       "5.MD.A.1"
@@ -1314,25 +1314,16 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W27",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Calculate_with_timetables",
-     "title": "Calculate with timetables",
-     "week": "W28",
-     "codes": [
-      "4.MD.A.2"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -1344,65 +1335,101 @@
       "level": "WARN",
       "where": "G4.MD.3 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Millimetres_and_millilitres as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.3 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Millimetres_and_millilitres as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.3 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_time as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Millimetres_and_millilitres as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.3 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.MD.3 Essential post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.MD.3 Essential post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Millimetres_and_millilitres as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.MD.3 Essential post 3",
+      "where": "G4.MD.3 Essential pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.MD.3 Essential post 4",
+      "where": "G4.MD.3 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Convert_units_of_time as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "G4.MD.3 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Millimetres_and_millilitres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Millimetres_and_millilitres as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.MD.3 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Convert_units_of_time as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-converting-units/essential-pre.pdf",
      "key": "g4-converting-units/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G4_MD_3-essential-pre-1",
@@ -1436,7 +1463,7 @@
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
         "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1446,6 +1473,44 @@
       {
        "id": "G4_MD_3-essential-pre-2",
        "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 km",
+       "answer_full": "3 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1470,12 +1535,12 @@
        "answer_line": "15 L = ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Millimetres_and_millilitres",
         "title": "Millimeters and milliliters",
         "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1483,8 +1548,46 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_3-essential-pre-3",
-       "n": 3,
+       "id": "G4_MD_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 47,500 mm = ___ m",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "47.5",
+       "accept": [
+        "47.5"
+       ],
+       "paper_answer": "47.5 m",
+       "answer_full": "47.5 m",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "47,500 mm = ___ m",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-5",
+       "n": 5,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1509,12 +1612,12 @@
        "answer_line": "___ cm = ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "ruler_mm"
        },
@@ -1522,172 +1625,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_3-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.1",
-       "prompt": "Convert 7 minutes to seconds.",
-       "form_prompt": "Convert 7 minutes to seconds. 7 minutes = ___ seconds",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "420",
-       "accept": [
-        "420"
-       ],
-       "paper_answer": "420",
-       "answer_full": "420",
-       "points": 1,
-       "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 minutes = ___ seconds",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Convert_units_of_time",
-        "title": "Convert units of time",
-        "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W27",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_3-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "4.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2",
-       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 17",
-       "accept": [
-        "1; 17",
-        "1, 17"
-       ],
-       "paper_answer": "1 h 17 min",
-       "answer_full": "1 h 17 min",
-       "points": 1,
-       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The journey is ___ h ___ min.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
-        "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "tline"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ],
-     "part1_items": 5,
-     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 10"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g4-converting-units/essential-post.pdf",
-     "key": "g4-converting-units/essential-post-key.pdf",
-     "pages": 1,
-     "minutes": 5,
-     "items": [
-      {
-       "id": "G4_MD_3-essential-post-1",
-       "n": 1,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 3,000 m = ___ km",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 km",
-       "answer_full": "3 km",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3,000 m = ___ km",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
-       "source_lesson": {
-        "id": "G4_Kilograms_and_kilometres",
-        "title": "Kilograms and kilometers",
-        "url": "/lessons/g4-kilograms-and-kilometres/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_3-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 47,500 mm = ___ m",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "47.5",
-       "accept": [
-        "47.5"
-       ],
-       "paper_answer": "47.5 m",
-       "answer_full": "47.5 m",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "47,500 mm = ___ m",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
-       "source_lesson": {
-        "id": "G4_Millimetres_and_millilitres",
-        "title": "Millimeters and milliliters",
-        "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_3-essential-post-3",
-       "n": 3,
+       "id": "G4_MD_3-essential-pre-6",
+       "n": 6,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1712,12 +1651,12 @@
        "answer_line": "16.5 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
         "url": "/lessons/g4-convert-units-of-length/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1725,8 +1664,46 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_3-essential-post-4",
-       "n": 4,
+       "id": "G4_MD_3-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert 7 minutes to seconds.",
+       "form_prompt": "Convert 7 minutes to seconds. 7 minutes = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "420",
+       "accept": [
+        "420"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420",
+       "points": 1,
+       "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-8",
+       "n": 8,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1751,13 +1728,178 @@
        "answer_line": "45 days = ___ weeks and ___ days",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W27",
+        "week": "W30",
         "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g4-converting-units/essential-post.pdf",
+     "key": "g4-converting-units/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 6 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6,000",
+       "accept": [
+        "6,000",
+        "6000"
+       ],
+       "paper_answer": "6,000 g",
+       "answer_full": "6,000 g",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"6 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 kg = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 4,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 km",
+       "answer_full": "4 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"4,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"4,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4,000 m = ___ km",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 8 L = ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8,000",
+       "accept": [
+        "8,000",
+        "8000"
+       ],
+       "paper_answer": "8,000 mL",
+       "answer_full": "8,000 mL",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"8 L = blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 L = ___ mL",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
+       "source_lesson": {
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 mm = ___ m",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 m",
+       "answer_full": "3 m",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 mm = ___ m",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "week": "W29",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1767,36 +1909,151 @@
        "id": "G4_MD_3-essential-post-5",
        "n": 5,
        "ccss": [
-        "4.MD.A.2"
+        "4.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.2",
-       "prompt": "Find the duration from 10:45 to 11:10.",
-       "form_prompt": "Find the duration from 10:45 to 11:10. The duration is ___ minutes.",
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 52,000 mm = ___ m",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "25",
+       "answer": "52",
        "accept": [
-        "25"
+        "52"
        ],
-       "paper_answer": "15 + 10 = 25 minutes",
-       "answer_full": "15 + 10 = 25 minutes",
+       "paper_answer": "52 m",
+       "answer_full": "52 m",
        "points": 1,
-       "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"52,000 mm = blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"52,000 mm = blank m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The duration is ___ minutes.",
+       "answer_line": "52,000 mm = ___ m",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
        "source_lesson": {
-        "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
-        "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 9 cm = ___ mm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90"
+       ],
+       "paper_answer": "90 mm",
+       "answer_full": "90 mm",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"9 cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"9 cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "9 cm = ___ mm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-6.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W29",
         "problem": "You Do 1",
-        "helper": "tline"
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "How many weeks and days are in 30 days?",
+       "form_prompt": "How many weeks and days are in 30 days? 30 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 2",
+       "accept": [
+        "4; 2",
+        "4, 2"
+       ],
+       "paper_answer": "4 weeks and 2 days",
+       "answer_full": "4 weeks and 2 days.",
+       "points": 1,
+       "help": "Say: \"How many weeks and days are in 30 days?\" Point to the picture. Read the answer line: \"30 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many weeks and days are in 30 days?\" Point to the picture. Read the answer line: \"30 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 days = ___ weeks and ___ days",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-7.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "You Do 5",
+        "helper": "uniq"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert 2 days to hours.",
+       "form_prompt": "Convert 2 days to hours. 2 days = ___ hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "48",
+       "accept": [
+        "48"
+       ],
+       "paper_answer": "48",
+       "answer_full": "48 (2 × 24).",
+       "points": 1,
+       "help": "Say: \"Convert 2 days to hours.\" Read the answer line: \"2 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 2 days to hours.\" Read the answer line: \"2 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 days = ___ hours",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-8.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

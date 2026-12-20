@@ -3,7 +3,6 @@
  "scripts": {
   "92c6c1ff98": "8 groups of 7 / is *double* 4 groups of 7. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
   "d1d216c2ef": "I *multiply first*, / then I add. | 3 × 5 = [15]. / 4 + 15 = [19].",
-  "144f5278cb": "I multiply / *each place* by 4. | 1,236 × 4 = [4,944].",
   "557fd1ccb9": "3.47 is between 3.4 and 3.5. / 7 hundredths is 5 or more. / A 5 *rounds up*. | 3.47 rounds to [3.5]. / I circle [B].",
   "402f3cc470": "To find the *output*, / I do the rule. | 5 × 3 = [15]. / The output is [15].",
   "75227db1af": "*Divide undoes multiply*. | [÷ 5] undoes × 5. / I circle [B].",
@@ -22,8 +21,9 @@
   "66c8ba1329": "I do the first box, / then the *next box*. | 13 − 3 = [10]. / 10 ÷ 2 = [5]. / The output is [5].",
   "b49b9b1d69": "The *same machine* / works on every row. / The last row goes backwards. | The outputs are [9], [29] and [44]. / 39 − 4 = 35. / 35 ÷ 5 = [7].",
   "1ef0419a74": "To find the *input*, / I *undo the last box* first. | 40 ÷ 4 = [10]. / 10 + 3 = [13]. / The input is [13].",
-  "b08da886bf": "The same steps / in a different *order* / can change the output. | 1 × 5 + 2 = [7]. / (1 + 2) × 5 = [15]. / Teddy is [not correct].",
+  "da7209ce5c": "The same steps / in a different *order* / can change the output. | 1 × 5 + 2 = [7]. / (1 + 2) × 5 = [15]. / Talal is [not correct].",
   "ccff2501f1": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / 12 + 2 = [14]. / Ali pays QR [14].",
-  "408d545b9a": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / 55 ÷ 5 = [11]. / The input is [11]."
+  "408d545b9a": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / 55 ÷ 5 = [11]. / The input is [11].",
+  "eb15e6e1ab": "I multiply / *each place* by 4. | 1,236 × 4 = [4,944]."
  }
 }

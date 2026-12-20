@@ -1,7 +1,7 @@
 """Kindergarten · Understand 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 6 teaching slides, worksheet and its Guide D teaching guide.
 20 is 2 full ten frames: 2 tens and 0 ones, and also 20 ones. 19 and 1 more fills the second frame. Write 20 with a 0
-(not 2 or 02). Both frames must be FULL: Tiny's 2 frames with 1 counter each show 2, not 20. Year build yb40 (24 Nov)."""
+(not 2 or 02). Both frames must be FULL: Rashid's 2 frames with 1 counter each show 2, not 20. Year build yb40 (24 Nov)."""
 import svg
 from lessons import SBOX
 from defs._k_w09 import trk
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="Count the beads. Write the number.", svg=beadstring(20, r=17, gap=3), work=fr("{B}"), a="20"),
         dict(stars=1, prompt="How many tens?", svg=pencil_packs(2, 0, s=1.4), work=fr("{B} tens"), a="2"),
         dict(stars=2, prompt="Draw 10 more counters. Make 20.", svg=teen_v(20, write=True), a="10 counters in the second frame"),
-        dict(stars=2, prompt="Tiny says: “This shows 20.” Circle True or False.", svg=frames([1, 1], cell=46),
+        dict(stars=2, prompt="Rashid says: “This shows 20.” Circle True or False.", svg=frames([1, 1], cell=46),
              work=TF + fr("It shows {B}."), a="False. It shows 2."),
         dict(stars=2, prompt="Complete the number sentence.", svg=frames([10, 10], cell=40), work=fr("10 + {B} = 20"), a="10"),
         dict(stars=3, wide=True, prompt="Circle all the pictures that show 20.",
@@ -111,7 +111,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep two ten frames, rods and cubes on the tables.",
     skip="Protect: 20 is 2 full frames, 2 tens, 20 ones, and writing 20. Leave the ★★★ problems until that is secure.",
     exits=["2 and 0: says 20 as 2 tens and 0 ones.", "B: both frames must be full."],
-    show="Show Tiny's 2 frames with 1 counter each. “Does this show 20? How do you know?” (No: it shows 2.)",
+    show="Show Rashid's 2 frames with 1 counter each. “Does this show 20? How do you know?” (No: it shows 2.)",
     stems="“Two ten frames are full, so I have made 20.” “There are 2 tens in 20.” “There are 20 ones in 20.”",
     support="Two ten frames, counters, ten rods and cubes, a bead string and a number track to 20.",
 )
@@ -169,7 +169,7 @@ attach(L, {
         N("In this problem we draw 10 more to make 20.", "1 full frame is 10. Fill the second frame: 20.",
           ["Draw 1 counter in each empty space.", "Stop when the frame is full.", "Count: 20."], "Frame: “Now both frames are full.”",
           "Use real counters first.", "Drawing 1 counter. Response: “Fill every space.”", tell="“Fill the whole frame.”", tools=[TF_(10)]),
-        N("In this problem we check Tiny's idea.", "Each frame has only 1 counter. 1 and 1 is 2, not 20.",
+        N("In this problem we check Rashid's idea.", "Each frame has only 1 counter. 1 and 1 is 2, not 20.",
           ["Count the counters: 2.", "Circle False.", "Write 2."], "Frame: “False. It shows 2.”",
           "Put 1 counter in each real frame and count.", "Circling True. Response: “Are both frames full?”",
           tell="“Count every counter.”", tools=[TF_(2)]),
@@ -371,7 +371,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many beads.', choices=[19, 20, 21], answer=20, correct_when='Shows the 20 card: 20', tool={'k': 'rekenrek', 'beads': 20, 'show': 20}),
         dict(mode='hold_up', card='fingers', prompt='Show how many tens with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'bundles', 'tens': 2, 'ones': 0}),
         dict(mode='build', prompt='Use counters on the ten frame to make 20.', correct_when='Builds it: 10 counters in the second frame', tool={'k': 'tenframe', 'count': 10, 'frames': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It shows 2.', tool={'k': 'tenframe', 'count': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It shows 2.', tool={'k': 'tenframe', 'count': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'tenframe', 'count': 10, 'count2': 10, 'frames': 2}),
         dict(mode='point', prompt='Point to all the pictures that show 20.', correct_when='Points to A and B', tool={'k': 'tenframe', 'count': 10, 'count2': 10, 'frames': 2}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to c) both', tool={'k': 'bundles', 'tens': 2, 'ones': 0}),

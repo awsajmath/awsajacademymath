@@ -1,0 +1,172 @@
+{
+ "warm-3": {
+  "goal": "We find: 2 fifths of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "Find 1 part: 30 ÷ 5 = 6.",
+   "2 fifths is 2 parts: 2 × 6 = 12.",
+   "So 2 fifths of 30 is 12."
+  ],
+  "why": "1 part is 6, and 2 fifths is 2 parts: 2 × 6 = 12.",
+  "say": [
+   "1 part: 30 ÷ 5 = 6.",
+   "2 parts: 2 × 6 = 12.",
+   "2 fifths of 30 is 12."
+  ],
+  "answer": "2 fifths of 30 is 12."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 8, 5, 8 and 5 cm.",
+   "Add: 8 + 5 = 13. 13 + 8 = 21.",
+   "So 21 + 5 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 6,482 rounded to the nearest 100.",
+  "steps": [
+   "6,482 is between 6,400 and 6,500.",
+   "Mark halfway: 6,450.",
+   "6,482 is after halfway.",
+   "6,482 is nearer 6,500 than 6,400.",
+   "So 6,482 rounds to 6,500."
+  ],
+  "why": "6,482 is after halfway, 6,450, so it is nearer 6,500.",
+  "say": [
+   "6,482 is between 6,400 and 6,500.",
+   "It is after halfway.",
+   "6,482 rounds to 6,500."
+  ],
+  "answer": "6,482 rounds to 6,500."
+ },
+ "pre-1": {
+  "goal": "We find: the angle shown on the protractor.",
+  "steps": [
+   "The arm sits on the 0 on the right. Use that scale.",
+   "Count up in 10s: 10, 20, 30, 40, 50.",
+   "The angle is smaller than a square corner: acute, less than 90°.",
+   "So the angle is 50°, not 130°."
+  ],
+  "why": "We read the scale that starts at 0 on the arm. Acute means the number is less than 90.",
+  "say": [
+   "Find the 0 on the arm.",
+   "Count up that scale.",
+   "The angle is 50°."
+  ],
+  "answer": "The angle is 50°."
+ },
+ "ido-1": {
+  "goal": "We find: how to draw the triangle from its base and 2 angles.",
+  "steps": [
+   "Use a ruler. Draw the base from 0 to 8 cm.",
+   "At the left end, mark 30° with the protractor. Draw a long line.",
+   "At the right end, mark 80° the same way. Draw a long line.",
+   "The 2 long lines cross: that is the top corner.",
+   "So join the base ends to the top corner: that is the triangle."
+  ],
+  "why": "The base gives each angle a vertex and a line to measure from; the 2 arms meet at the 3rd corner.",
+  "say": [
+   "Draw the base first.",
+   "30° at one end.",
+   "80° at the other."
+  ],
+  "answer": "A triangle with an 8 cm base, 30° at one end and 80° at the other."
+ },
+ "wedo-2": {
+  "goal": "We find: the 3rd angle of the triangle.",
+  "steps": [
+   "Use a ruler. Draw the base from 0 to 6 cm.",
+   "At the left end, mark 50° with the protractor. Draw a long line.",
+   "At the right end, mark 60° the same way. Draw a long line.",
+   "The 2 lines cross at the top corner. Measure it with the protractor.",
+   "Check: the 3 angles add to 180°. 180 − 50 − 60 = 70.",
+   "So the 3rd angle is 70°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 50 − 60.",
+  "say": [
+   "Base first.",
+   "Mark 50° and 60°.",
+   "The angles add to 180°.",
+   "The 3rd angle is 70°."
+  ],
+  "answer": "The 3rd angle is 70° (180 − 50 − 60 = 70)."
+ },
+ "youdo-3": {
+  "goal": "We find: the 3rd angle of the triangle.",
+  "steps": [
+   "Use a ruler. Draw the base from 0 to 7 cm.",
+   "At the left end, mark 40° with the protractor. Draw a long line.",
+   "At the right end, mark 60° the same way. Draw a long line.",
+   "The 2 lines cross at the top corner. Measure it with the protractor.",
+   "Check: the 3 angles add to 180°. 180 − 40 − 60 = 80.",
+   "So the 3rd angle is 80°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 40 − 60.",
+  "say": [
+   "Base first.",
+   "Mark 40° and 60°.",
+   "The angles add to 180°.",
+   "The 3rd angle is 80°."
+  ],
+  "answer": "The 3rd angle is 80° (180 − 40 − 60 = 80)."
+ },
+ "exit-0": {
+  "goal": "We find: the 3rd angle of the triangle.",
+  "steps": [
+   "Use a ruler. Draw the base from 0 to 5 cm.",
+   "At the left end, mark 45° with the protractor. Draw a long line.",
+   "At the right end, mark 70° the same way. Draw a long line.",
+   "The 2 lines cross at the top corner. Measure it with the protractor.",
+   "Check: the 3 angles add to 180°. 180 − 45 − 70 = 65.",
+   "So the 3rd angle is 65°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 45 − 70.",
+  "say": [
+   "Base first.",
+   "Mark 45° and 70°.",
+   "The angles add to 180°.",
+   "The 3rd angle is 65°."
+  ],
+  "answer": "The 3rd angle is 65° (180 − 45 − 70 = 65).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how to draw a 7 cm line with a 70° angle at one end.",
+  "steps": [
+   "Put the 0 of the ruler at the start. Draw a line to 7 cm.",
+   "Put the protractor's middle on the left end, its 0 line along the line.",
+   "Use the 0 on the right. Count up in 10s to 70. Mark it.",
+   "70° is less than 90°: smaller than a square corner.",
+   "So join the left end to the mark: a 7 cm line with a 70° angle."
+  ],
+  "why": "A drawing is accurate when each length and the angle match: ruler from 0, then protractor from 0.",
+  "say": [
+   "Ruler from 0: 7 cm.",
+   "Middle on the end.",
+   "Mark 70, then join."
+  ],
+  "answer": "A 7 cm line with a 70° angle at one end (mark 70 from the 0 on the line, then join)."
+ }
+}

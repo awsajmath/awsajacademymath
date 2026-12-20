@@ -1,0 +1,337 @@
+{
+ "warm-1": {
+  "goal": "We find: 4 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "4 m is 4 groups of 100 cm.",
+   "So 4 m = 4 × 100 = 400 cm."
+  ],
+  "why": "Each m is 100 cm, so 4 groups of 100 make 400.",
+  "say": [
+   "1 m = 100 cm.",
+   "4 groups of 100.",
+   "4 m = 400 cm."
+  ],
+  "answer": "4 m = 400 cm."
+ },
+ "pre-0": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "ido-0": {
+  "goal": "We find: 8 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "8 cm is 8 groups of 10 mm.",
+   "So 8 cm = 8 × 10 = 80 mm."
+  ],
+  "why": "Each cm is 10 mm, so 8 groups of 10 make 80.",
+  "say": [
+   "1 cm = 10 mm.",
+   "8 groups of 10.",
+   "8 cm = 80 mm."
+  ],
+  "answer": "8 cm = 80 mm."
+ },
+ "ido-1": {
+  "goal": "We find: 4 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "Find 4 cm on the top line. Read the mm below it.",
+   "So 4 cm = 4 × 10 = 40 mm."
+  ],
+  "why": "Each cm is 10 mm, so 4 groups of 10 make 40.",
+  "say": [
+   "1 cm = 10 mm.",
+   "4 groups of 10.",
+   "4 cm = 40 mm."
+  ],
+  "answer": "4 cm = 40 mm."
+ },
+ "ido-2": {
+  "goal": "We find: 52 mm = ? cm ? mm.",
+  "steps": [
+   "Split 52: 50 and 2.",
+   "50 mm = 5 cm. 2 mm are left.",
+   "So 52 mm = 5 cm 2 mm."
+  ],
+  "why": "5 cm is 50 mm, and 50 + 2 = 52.",
+  "say": [
+   "Split 52.",
+   "50 mm = 5 cm.",
+   "5 cm 2 mm."
+  ],
+  "answer": "52 mm = 5 cm 2 mm."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "3 cm is 3 groups of 10 mm.",
+   "So 3 cm = 3 × 10 = 30 mm."
+  ],
+  "why": "Each cm is 10 mm, so 3 groups of 10 make 30.",
+  "say": [
+   "1 cm = 10 mm.",
+   "3 groups of 10.",
+   "3 cm = 30 mm."
+  ],
+  "answer": "3 cm = 30 mm."
+ },
+ "wedo-1": {
+  "goal": "We find: 20 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 20. Count the jumps.",
+   "So 20 mm = 2 cm. That is 2 jumps of 10."
+  ],
+  "why": "2 groups of 10 mm make 20 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "20 mm = 2 cm."
+  ],
+  "answer": "20 mm = 2 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: 5 cm 3 mm = ? mm.",
+  "steps": [
+   "Split it: 5 cm and 3 mm.",
+   "1 cm = 10 mm, so 5 cm = 50 mm.",
+   "So 5 cm 3 mm = 50 + 3 = 53 mm."
+  ],
+  "why": "5 cm is 50 mm, and 3 mm more makes 53 mm.",
+  "say": [
+   "Split it.",
+   "5 cm = 50 mm.",
+   "Join: 53 mm."
+  ],
+  "answer": "5 cm 3 mm = 53 mm."
+ },
+ "youdo-0": {
+  "goal": "We find: 6 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "6 cm is 6 groups of 10 mm.",
+   "So 6 cm = 6 × 10 = 60 mm."
+  ],
+  "why": "Each cm is 10 mm, so 6 groups of 10 make 60.",
+  "say": [
+   "1 cm = 10 mm.",
+   "6 groups of 10.",
+   "6 cm = 60 mm."
+  ],
+  "answer": "6 cm = 60 mm."
+ },
+ "youdo-3": {
+  "goal": "We find: 7 cm 5 mm = ? mm.",
+  "steps": [
+   "Split it: 7 cm and 5 mm.",
+   "1 cm = 10 mm, so 7 cm = 70 mm.",
+   "So 7 cm 5 mm = 70 + 5 = 75 mm."
+  ],
+  "why": "7 cm is 70 mm, and 5 mm more makes 75 mm.",
+  "say": [
+   "Split it.",
+   "7 cm = 70 mm.",
+   "Join: 75 mm."
+  ],
+  "answer": "7 cm 5 mm = 75 mm."
+ },
+ "exit-0": {
+  "goal": "We find: 7 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "7 cm is 7 groups of 10 mm.",
+   "So 7 cm = 7 × 10 = 70 mm."
+  ],
+  "why": "Each cm is 10 mm, so 7 groups of 10 make 70.",
+  "say": [
+   "1 cm = 10 mm.",
+   "7 groups of 10.",
+   "7 cm = 70 mm."
+  ],
+  "answer": "7 cm = 70 mm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 64 mm = ? cm ? mm.",
+  "steps": [
+   "Split 64: 60 and 4.",
+   "60 mm = 6 cm. 4 mm are left.",
+   "So 64 mm = 6 cm 4 mm."
+  ],
+  "why": "6 cm is 60 mm, and 60 + 4 = 64.",
+  "say": [
+   "Split 64.",
+   "60 mm = 6 cm.",
+   "6 cm 4 mm."
+  ],
+  "answer": "64 mm = 6 cm 4 mm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 9 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "9 cm is 9 groups of 10 mm.",
+   "So 9 cm = 9 × 10 = 90 mm."
+  ],
+  "why": "Each cm is 10 mm, so 9 groups of 10 make 90.",
+  "say": [
+   "1 cm = 10 mm.",
+   "9 groups of 10.",
+   "9 cm = 90 mm."
+  ],
+  "answer": "9 cm = 90 mm."
+ },
+ "youdo-2": {
+  "goal": "We find: 40 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 40. Count the jumps.",
+   "So 40 mm = 4 cm. That is 4 jumps of 10."
+  ],
+  "why": "4 groups of 10 mm make 40 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "40 mm = 4 cm."
+  ],
+  "answer": "40 mm = 4 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: 38 mm = ? cm ? mm.",
+  "steps": [
+   "Split 38: 30 and 8.",
+   "30 mm = 3 cm. 8 mm are left.",
+   "So 38 mm = 3 cm 8 mm."
+  ],
+  "why": "3 cm is 30 mm, and 30 + 8 = 38.",
+  "say": [
+   "Split 38.",
+   "30 mm = 3 cm.",
+   "3 cm 8 mm."
+  ],
+  "answer": "38 mm = 3 cm 8 mm."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 72 mm = 70 cm 2 mm right?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "Split 72 mm: 70 mm and 2 mm.",
+   "70 mm is 7 groups of 10 mm: 7 cm.",
+   "So circle No. 72 mm = 7 cm 2 mm."
+  ],
+  "why": "70 mm is 7 cm, so 72 mm is 7 cm and 2 mm.",
+  "say": [
+   "Split 72 mm.",
+   "70 mm = 7 cm.",
+   "Circle No."
+  ],
+  "answer": "Circle No. 72 mm = 7 cm 2 mm."
+ },
+ "youdo-6": {
+  "goal": "We decide: which equal 5 cm?",
+  "steps": [
+   "1 cm = 10 mm, so 5 cm = 50 mm.",
+   "50 mm: yes. 5 mm: no. 500 mm: no.",
+   "4 cm 10 mm: 40 + 10 = 50 mm. Yes.",
+   "So circle 50 mm and 4 cm 10 mm."
+  ],
+  "why": "5 cm is 50 mm, and 4 cm 10 mm is 50 mm too.",
+  "say": [
+   "5 cm = 50 mm.",
+   "Check each card in mm.",
+   "Circle 50 mm, 4 cm 10 mm."
+  ],
+  "answer": "Circle 50 mm and 4 cm 10 mm."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 4 cm 6 mm = 406 mm true?",
+  "steps": [
+   "1 cm = 10 mm, so 4 cm = 40 mm.",
+   "Join: 40 mm and 6 mm is 46 mm.",
+   "So circle False. 4 cm 6 mm = 46 mm."
+  ],
+  "why": "4 cm is 40 mm, not 400 mm.",
+  "say": [
+   "4 cm = 40 mm.",
+   "40 + 6 = 46.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 4 cm 6 mm = 46 mm."
+ },
+ "youdo-7": {
+  "goal": "We find: how many mm longer the pencil is.",
+  "steps": [
+   "Use the same unit first.",
+   "1 cm = 10 mm, so 9 cm = 90 mm.",
+   "Subtract: 90 − 65.",
+   "So the pencil is 25 mm longer."
+  ],
+  "why": "90 − 65 = 25. Check: 65 + 25 = 90.",
+  "say": [
+   "Same unit first.",
+   "9 cm = 90 mm.",
+   "25 mm longer."
+  ],
+  "answer": "The pencil is 25 mm longer."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 10 = ?",
+  "steps": [
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "That is 7 jumps.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 60 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the jumps: 6.",
+   "So 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "How many 10s in 60?",
+   "10, 20, 30, 40, 50, 60.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "60 ÷ 10 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 86 − 43 = .",
+  "steps": [
+   "Write 86 and 43 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 8 − 4 = 4. That is 40.",
+   "So 86 − 43 = 43."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 − 3 = 3.",
+   "8 − 4 = 4 tens.",
+   "86 − 43 = 43."
+  ],
+  "answer": "86 − 43 = 43."
+ }
+}

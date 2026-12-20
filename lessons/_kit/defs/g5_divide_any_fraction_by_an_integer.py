@@ -46,7 +46,7 @@ L = dict(
         dict(prompt="Split every part into 3.", svg=split_bar(5, 4, 3, pick=1, w=440), work=fr("4/5 ÷ 3 = {F}"), a="4/15"),
         dict(prompt="3/8 ÷ 2 = 3/4. Circle True or False. Explain.", work=f'<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + lines(1),
              a="False. 3/4 is bigger than 3/8. 3/8 ÷ 2 = 3/16."),
-        dict(prompt="Dora has 3/5 of a cake. She shares it equally with 4 children. Find the fraction of the cake each child gets.",
+        dict(prompt="Dana has 3/5 of a cake. She shares it equally with 4 children. Find the fraction of the cake each child gets.",
              work=fr("{F} of the cake"), a="3/20"),
     ],
     youdo=[
@@ -59,9 +59,9 @@ L = dict(
              work=tf_rows("2/5 ÷ 4 = 2/20", "3/4 ÷ 3 = 1/4", "1/6 ÷ 2 = 1/3"), a="True. True. False (1/12)."),
         dict(stars=2, prompt="Find the missing numbers.", work=frs("{F} ÷ 3 = 1/12", "2/5 ÷ {B} = 2/15"), a="1/4 (or 3/12). 3."),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="Jack has 1/3 of a liter of orange juice. He has 1/3 of a liter of lemonade. He mixes them. He pours the drink into 4 glasses equally. Find how much is in each glass.",
+             prompt="Jassim has 1/3 of a liter of orange juice. He has 1/3 of a liter of lemonade. He mixes them. He pours the drink into 4 glasses equally. Find how much is in each glass.",
              a="1/3 + 1/3 = 2/3. 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass."),
-        dict(stars=3, prompt="Eva says: “3/7 ÷ 2 is bigger than 3/7 because 14 is bigger than 7.” Is Eva right? Circle Yes or No. Explain.",
+        dict(stars=3, prompt="Eman says: “3/7 ÷ 2 is bigger than 3/7 because 14 is bigger than 7.” Is Eman right? Circle Yes or No. Explain.",
              work=yes_no() + lines(1), a="No. 3/7 ÷ 2 = 3/14. The parts are smaller, so the answer is smaller."),
     ],
     exit=[
@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>3/8 ÷ 2 = 3/4:</b> “3/4 is bigger than 3/8. Can dividing make it bigger?”</li></ul>
 <h4>If stuck</h4><p>Fold a paper strip: fold into the denominator, then fold each part again.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on every desk. The juice problem has grid paper: write both steps.</p>
-<h4>Skip if overloaded</h4><p>Protect: split every part, multiply the denominator. Leave Jack and Eva (★★★) until the bar is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: split every part, multiply the denominator. Leave Jassim and Eman (★★★) until the bar is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4/5 ÷ 3 = 4/15: multiplies the denominator, keeps the numerator.</li><li>2/3 of a pizza shared by 3: 2/9, in a context.</li></ul>
 <h4>Show call</h4><p>Show 3/8 ÷ 2 = 3/4. “True or false? Prove it with a bar.” (False: 3/16.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -181,10 +181,10 @@ for p, g in zip(L["youdo"], [
         tell="“There are 2 steps. Write each step on the grid.”", ell="Pre-teach “mixes” and “pours”. Frame: “First I ___. Then I ___.”",
         tier2="Draw a bar of 3 parts on the grid; shade 2, split every part into 4.", watch="Dividing 1/3 by 4 only. Response: “He mixed both drinks first.”",
         reveals="Plans 2 steps. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": "2/3", "groups": 4, "each": "?"}]),
-    _gd(intro="In this problem we check Eva's idea and explain.", point="★★★ A bigger denominator means smaller parts. 3/7 ÷ 2 = 3/14 is smaller than 3/7.",
+    _gd(intro="In this problem we check Eman's idea and explain.", point="★★★ A bigger denominator means smaller parts. 3/7 ÷ 2 = 3/14 is smaller than 3/7.",
         steps="1. Work out 3/7 ÷ 2 = 3/14. 2. Draw both on a bar. 3. Which is smaller? 4. Write why.",
-        tell="“Think about the size of the parts.”", ell="Frame: “Eva is not right because ___.”", tier2="Fraction strips for sevenths and fourteenths.",
-        watch="Agreeing with Eva. Response: “14 parts in a whole. Are they bigger or smaller parts?”", reveals="Reasons about the size of the parts."),
+        tell="“Think about the size of the parts.”", ell="Frame: “Eman is not right because ___.”", tier2="Fraction strips for sevenths and fourteenths.",
+        watch="Agreeing with Eman. Response: “14 parts in a whole. Are they bigger or smaller parts?”", reveals="Reasons about the size of the parts."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we divide 4 fifths by 3.", point="4/5 ÷ 3 = 4/15.", reveals="Multiplies the denominator, keeps the numerator.",

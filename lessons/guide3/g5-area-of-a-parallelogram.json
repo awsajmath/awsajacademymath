@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Look at which length Tiny used for the height.",
-   "ask": "Is Tiny right?",
+   "say": "Look at which length Luay used for the height.",
+   "ask": "Is Luay right?",
    "look_for": {
     "right": "No. 6 cm is the slant side. Use the perpendicular height: 9 × 5 = 45 cm².",
     "mistake": "Agreeing with 54 cm²."

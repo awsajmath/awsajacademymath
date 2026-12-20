@@ -1,0 +1,380 @@
+{
+ "ido-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "The line starts at 0. It ends at 1,000,000.",
+   "Count the intervals: 10.",
+   "So each interval is worth 1,000,000 ÷ 10 = 100,000."
+  ],
+  "why": "10 intervals of 100,000 make 1,000,000.",
+  "say": [
+   "10 intervals share 1,000,000.",
+   "1,000,000 ÷ 10 = 100,000.",
+   "Each interval is 100,000."
+  ],
+  "answer": "Each interval is worth 1,000,000 ÷ 10 = 100,000."
+ },
+ "ido-1": {
+  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "steps": [
+   "From 200,000 to 400,000 is 200,000. There are 10 intervals.",
+   "200,000 ÷ 10 = 20,000. Each interval is worth 20,000.",
+   "The arrow is 3 intervals after 200,000.",
+   "3 intervals of 20,000 is 60,000.",
+   "So each interval is worth 20,000. The arrow points to 260,000."
+  ],
+  "why": "200,000 + 60,000 = 260,000, so the arrow points to 260,000.",
+  "say": [
+   "Each interval is 20,000.",
+   "Count on 3 intervals.",
+   "The arrow points to 260,000."
+  ],
+  "answer": "Each interval is worth 20,000. The arrow points to 260,000."
+ },
+ "ido-2": {
+  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "steps": [
+   "From 60,000 to 70,000 is 10,000. There are 5 intervals.",
+   "10,000 ÷ 5 = 2,000. Each interval is worth 2,000.",
+   "The arrow is 2 intervals after 60,000.",
+   "2 intervals of 2,000 is 4,000.",
+   "So each interval is worth 2,000. The arrow points to 64,000."
+  ],
+  "why": "60,000 + 4,000 = 64,000, so the arrow points to 64,000.",
+  "say": [
+   "Each interval is 2,000.",
+   "Count on 2 intervals.",
+   "The arrow points to 64,000."
+  ],
+  "answer": "Each interval is worth 2,000. The arrow points to 64,000."
+ },
+ "wedo-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "500,000 ÷ 10 = 50,000. Each interval is 50,000.",
+   "The arrow is 6 intervals after 0.",
+   "Count in 50,000s: 50,000, 100,000, 150,000 and on.",
+   "So the arrow points to 6 × 50,000 = 300,000."
+  ],
+  "why": "6 jumps of 50,000 from 0 land on 300,000.",
+  "say": [
+   "Each interval is 50,000.",
+   "Count up to the arrow."
+  ],
+  "answer": "The arrow points to 6 × 50,000 = 300,000."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. And what each interval is worth.",
+  "steps": [
+   "From 4,000 to 5,000 is 1,000. There are 4 intervals.",
+   "1,000 ÷ 4 = 250. Each interval is worth 250.",
+   "Count on in 250s from 4,000: 4,250, 4,500, 4,750.",
+   "So the missing numbers are 4,250, 4,500 and 4,750. Each interval is worth 250."
+  ],
+  "why": "Each mark is 250 more than the mark before it.",
+  "say": [
+   "Each interval is 250.",
+   "Count on from 4,000.",
+   "4,250, 4,500 and 4,750."
+  ],
+  "answer": "The missing numbers are 4,250, 4,500 and 4,750. Each interval is worth 250."
+ },
+ "wedo-2": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 35,000 and 40,000.",
+   "Halfway is 37,500.",
+   "The arrow is before halfway, near 35,000.",
+   "So the arrow is about 35,000."
+  ],
+  "why": "The arrow is before halfway, 37,500, so it is a little more than 35,000.",
+  "say": [
+   "It is between 35,000 and 40,000.",
+   "It is before halfway.",
+   "It is about 35,000."
+  ],
+  "answer": "The arrow is about 35,000.",
+  "note": "Card note: the arrow in the picture sits near 35,500, but the key says about 35,000."
+ },
+ "wedo-3": {
+  "goal": "We decide: does the arrow point to 750,000?",
+  "steps": [
+   "The line goes from 0 to 1,000,000.",
+   "Count the intervals: 5.",
+   "1,000,000 ÷ 5 = 200,000. Each interval is 200,000.",
+   "The arrow is 3 intervals after 0.",
+   "So circle False. The arrow points to 600,000."
+  ],
+  "why": "Eman counted 4 marks, but there are 5 intervals.",
+  "say": [
+   "Count the intervals: 5.",
+   "Each is 200,000.",
+   "Circle False."
+  ],
+  "answer": "Circle False. The arrow points to 600,000."
+ },
+ "wedo-4": {
+  "goal": "We find: the midpoint of 400,000 and 500,000.",
+  "steps": [
+   "The difference is 500,000 − 400,000 = 100,000.",
+   "Half of 100,000 is 50,000.",
+   "400,000 + 50,000 = 450,000.",
+   "So circle b) 450,000."
+  ],
+  "why": "The midpoint is half the difference past the start.",
+  "say": [
+   "The midpoint is halfway.",
+   "Half of 100,000 is 50,000."
+  ],
+  "answer": "Circle b) 450,000."
+ },
+ "youdo-0": {
+  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 0 to 100,000.",
+   "100,000 ÷ 10 = 10,000. Each interval is worth 10,000.",
+   "The arrow is 7 intervals after 0.",
+   "So each interval is worth 10,000. The arrow points to 70,000."
+  ],
+  "why": "7 × 10,000 = 70,000, so the arrow points to 70,000.",
+  "say": [
+   "Each interval is 10,000.",
+   "Count on 7 intervals.",
+   "The arrow points to 70,000."
+  ],
+  "answer": "Each interval is worth 10,000. The arrow points to 70,000."
+ },
+ "youdo-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000,000.",
+   "1,000,000 ÷ 10 = 100,000. Each interval is 100,000.",
+   "The arrow is 4 intervals after 0.",
+   "So the arrow points to 4 × 100,000 = 400,000."
+  ],
+  "why": "4 intervals of 100,000 after 0 is 400,000.",
+  "say": [
+   "Each interval is 100,000.",
+   "Count on 4 intervals.",
+   "The arrow points to 400,000."
+  ],
+  "answer": "The arrow points to 400,000."
+ },
+ "youdo-2": {
+  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "steps": [
+   "From 300,000 to 400,000 is 100,000. There are 10 intervals.",
+   "100,000 ÷ 10 = 10,000. Each interval is worth 10,000.",
+   "The arrow is 6 intervals after 300,000.",
+   "6 intervals of 10,000 is 60,000.",
+   "So each interval is worth 10,000. The arrow points to 360,000."
+  ],
+  "why": "300,000 + 60,000 = 360,000, so the arrow points to 360,000.",
+  "say": [
+   "Each interval is 10,000.",
+   "Count on 6 intervals.",
+   "The arrow points to 360,000."
+  ],
+  "answer": "Each interval is worth 10,000. The arrow points to 360,000."
+ },
+ "exit-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "The line starts at 0. It ends at 80,000.",
+   "Count the intervals: 4.",
+   "So each interval is worth 80,000 ÷ 4 = 20,000."
+  ],
+  "why": "4 intervals of 20,000 make 80,000.",
+  "say": [
+   "4 intervals share 80,000.",
+   "80,000 ÷ 4 = 20,000.",
+   "Each interval is 20,000."
+  ],
+  "answer": "Each interval is worth 80,000 ÷ 4 = 20,000.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "From 500,000 to 600,000 is 100,000. There are 10 intervals.",
+   "100,000 ÷ 10 = 10,000. Each interval is 10,000.",
+   "3 intervals after 500,000 is 530,000.",
+   "7 intervals after 500,000 is 570,000.",
+   "So the missing numbers are 530,000 and 570,000."
+  ],
+  "why": "Each mark is 10,000 more than the mark before it.",
+  "say": [
+   "Each interval is 10,000.",
+   "Count on from 500,000.",
+   "530,000 and 570,000."
+  ],
+  "answer": "The missing numbers are 530,000 and 570,000."
+ },
+ "youdo-4": {
+  "goal": "We find: what each interval is worth, and the number the arrow points to.",
+  "steps": [
+   "There are 4 intervals from 0 to 1,000,000.",
+   "1,000,000 ÷ 4 = 250,000. Each interval is worth 250,000.",
+   "The arrow is 3 intervals after 0.",
+   "So each interval is worth 250,000. The arrow points to 750,000."
+  ],
+  "why": "3 × 250,000 = 750,000, so the arrow points to 750,000.",
+  "say": [
+   "Each interval is 250,000.",
+   "Count on 3 intervals.",
+   "The arrow points to 750,000."
+  ],
+  "answer": "Each interval is worth 250,000. The arrow points to 750,000."
+ },
+ "youdo-5": {
+  "goal": "We decide: where 550,000 goes on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000,000.",
+   "1,000,000 ÷ 10 = 100,000. Each interval is 100,000.",
+   "550,000 is between 500,000 and 600,000.",
+   "Half of 100,000 is 50,000. 500,000 + 50,000 = 550,000.",
+   "So draw the arrow halfway between 500,000 and 600,000."
+  ],
+  "why": "550,000 is 50,000 more than 500,000 and 50,000 less than 600,000.",
+  "say": [
+   "550,000 is between 500,000 and 600,000.",
+   "It is halfway.",
+   "Draw the arrow there."
+  ],
+  "answer": "Draw the arrow halfway between 500,000 and 600,000."
+ },
+ "youdo-6": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "From 200,000 to 300,000 is 100,000. There are 10 intervals.",
+   "Each interval is 10,000.",
+   "The nearest mark to the arrow is 280,000.",
+   "So circle c) 280,000."
+  ],
+  "why": "The arrow is just after the 280,000 mark.",
+  "say": [
+   "Each interval is 10,000.",
+   "Find the nearest mark."
+  ],
+  "answer": "Circle c) 280,000."
+ },
+ "youdo-7": {
+  "goal": "We decide: is the midpoint of 1,000 and 2,000 1,005?",
+  "steps": [
+   "The difference is 2,000 − 1,000 = 1,000.",
+   "Half of 1,000 is 500.",
+   "1,000 + 500 = 1,500.",
+   "So circle False. The midpoint is 1,500."
+  ],
+  "why": "Half of the difference is 500, not 5.",
+  "say": [
+   "The difference is 1,000.",
+   "Half is 500.",
+   "Circle False."
+  ],
+  "answer": "Circle False. The midpoint is 1,500."
+ },
+ "youdo-8": {
+  "goal": "We find: the end point of the line.",
+  "steps": [
+   "The line starts at 0.",
+   "There are 5 intervals.",
+   "Each interval is worth 20,000.",
+   "So the end point is 5 × 20,000 = 100,000."
+  ],
+  "why": "5 jumps of 20,000 from 0 land on 100,000.",
+  "say": [
+   "5 intervals of 20,000.",
+   "Count up in 20,000s."
+  ],
+  "answer": "The end point is 5 × 20,000 = 100,000."
+ },
+ "exit-1": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "From 50,000 to 60,000 is 10,000. There are 10 intervals.",
+   "10,000 ÷ 10 = 1,000. Each interval is 1,000.",
+   "The arrow is 3 intervals after 50,000.",
+   "3 intervals of 1,000 is 3,000.",
+   "So the arrow points to 50,000 + 3,000 = 53,000."
+  ],
+  "why": "3 intervals of 1,000 after 50,000 is 53,000.",
+  "say": [
+   "Each interval is 1,000.",
+   "Count on 3 intervals.",
+   "The arrow points to 53,000."
+  ],
+  "answer": "The arrow points to 53,000."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 100,000 ÷ 10 = ?",
+  "steps": [
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 hundred thousand becomes 1 ten thousand.",
+   "So 100,000 ÷ 10 = 10,000."
+  ],
+  "why": "10 × 10,000 = 100,000.",
+  "say": [
+   "Each digit moves 1 place right.",
+   "100,000 ÷ 10 = 10,000."
+  ],
+  "answer": "100,000 ÷ 10 = 10,000."
+ },
+ "pre-1": {
+  "goal": "We find: 10,000 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means half.",
+   "10,000 is 10 thousands. Half of 10 is 5.",
+   "Half of 10 thousands is 5 thousands.",
+   "So 10,000 ÷ 2 = 5,000."
+  ],
+  "why": "5,000 + 5,000 = 10,000.",
+  "say": [
+   "Half of 10 is 5.",
+   "10,000 ÷ 2 = 5,000."
+  ],
+  "answer": "10,000 ÷ 2 = 5,000."
+ },
+ "pre-2": {
+  "goal": "We find: 1,000,000 ÷ 10 = ?",
+  "steps": [
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 million becomes 1 hundred thousand.",
+   "So 1,000,000 ÷ 10 = 100,000."
+  ],
+  "why": "10 × 100,000 = 1,000,000.",
+  "say": [
+   "Each digit moves 1 place right.",
+   "1,000,000 ÷ 10 = 100,000."
+  ],
+  "answer": "1,000,000 ÷ 10 = 100,000."
+ }
+}

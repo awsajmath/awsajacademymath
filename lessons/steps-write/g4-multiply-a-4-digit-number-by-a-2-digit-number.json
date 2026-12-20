@@ -1,0 +1,265 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-2": {
+  "goal": "We find: 47,382 rounded to the nearest 1,000.",
+  "steps": [
+   "47,382 is between 47,000 and 48,000.",
+   "Mark halfway: 47,500.",
+   "47,382 is before halfway.",
+   "47,382 is nearer 47,000 than 48,000.",
+   "So 47,382 rounds to 47,000."
+  ],
+  "why": "47,382 is before halfway, 47,500, so it is nearer 47,000.",
+  "say": [
+   "47,382 is between 47,000 and 48,000.",
+   "It is before halfway.",
+   "47,382 rounds to 47,000."
+  ],
+  "answer": "47,382 rounds to 47,000."
+ },
+ "pre-0": {
+  "goal": "We find: 2,313 × 2 = .",
+  "steps": [
+   "Write 2,313 with 2 under the ones.",
+   "Ones: 3 × 2 = 6. Write 6.",
+   "Tens: 1 × 2 = 2. Write 2.",
+   "Hundreds: 3 × 2 = 6. Write 6.",
+   "Thousands: 2 × 2 = 4. Write 4.",
+   "So 2,313 × 2 = 4,626."
+  ],
+  "why": "We multiply each place by 2; no place gets to 10, so there is no exchange.",
+  "say": [
+   "Start with the ones.",
+   "Double each digit.",
+   "2,313 × 2 = 4,626."
+  ],
+  "answer": "2,313 × 2 = 4,626."
+ },
+ "warm-1": {
+  "goal": "We find: 37 × 4 = .",
+  "steps": [
+   "Write 37 with 4 under the ones.",
+   "Ones: 7 × 4 = 28. Write 8, exchange 2 tens.",
+   "Tens: 3 × 4 + 2 = 14. Write 14.",
+   "So 37 × 4 = 148."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "37 × 4 = 148."
+  ],
+  "answer": "37 × 4 = 148."
+ },
+ "exit-0": {
+  "goal": "We find: 1,234 × 21.",
+  "steps": [
+   "Write 1,234 with 21 under it. Line up the ones.",
+   "Ones row: 1,234 × 1 = 1,234.",
+   "Tens row: write 0 in the ones first. 1,234 × 20 = 24,680.",
+   "Add the 2 rows: 1,234 + 24,680 = 25,914.",
+   "So 1,234 × 21 = 25,914."
+  ],
+  "why": "21 is 1 and 20, so 1,234 × 21 is 1,234 × 1 plus 1,234 × 20.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "1,234 × 21 = 25,914."
+  ],
+  "answer": "1,234 + 24,680 = 25,914, so 1,234 × 21 = 25,914.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2,342 × 21.",
+  "steps": [
+   "Write 2,342 with 21 under it. Line up the ones.",
+   "Ones row: 2,342 × 1 = 2,342.",
+   "Tens row: write 0 in the ones first. 2,342 × 20 = 46,840.",
+   "Add the 2 rows: 2,342 + 46,840 = 49,182.",
+   "So 2,342 × 21 = 49,182."
+  ],
+  "why": "21 is 1 and 20, so 2,342 × 21 is 2,342 × 1 plus 2,342 × 20.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "2,342 × 21 = 49,182."
+  ],
+  "answer": "2,342 + 46,840 = 49,182, so 2,342 × 21 = 49,182."
+ },
+ "ido-1": {
+  "goal": "We find: 2,313 × 32.",
+  "steps": [
+   "Write 2,313 with 32 under it. Line up the ones.",
+   "Ones row: 2,313 × 2 = 4,626.",
+   "Tens row: write 0 in the ones first. 2,313 × 30 = 69,390.",
+   "Add the 2 rows: 4,626 + 69,390 = 74,016.",
+   "So 2,313 × 32 = 74,016."
+  ],
+  "why": "32 is 2 and 30, so 2,313 × 32 is 2,313 × 2 plus 2,313 × 30.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "2,313 × 32 = 74,016."
+  ],
+  "answer": "4,626 + 69,390 = 74,016, so 2,313 × 32 = 74,016."
+ },
+ "ido-2": {
+  "goal": "We find: 6,324 × 33.",
+  "steps": [
+   "Estimate first: 6,000 × 30 = 180,000.",
+   "Write 6,324 with 33 under it. Line up the ones.",
+   "Ones row: 6,324 × 3 = 18,972. Exchange 10 for 1 of the next place.",
+   "Tens row: write 0 in the ones first. 6,324 × 30 = 189,720.",
+   "Add the 2 rows: 18,972 + 189,720 = 208,692.",
+   "So 6,324 × 33 = 208,692. It is close to 180,000."
+  ],
+  "why": "33 is 3 and 30, so 6,324 × 33 is 6,324 × 3 plus 6,324 × 30.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "6,324 × 33 = 208,692."
+  ],
+  "answer": "18,972 + 189,720 = 208,692, so 6,324 × 33 = 208,692."
+ },
+ "wedo-0": {
+  "goal": "We find: 3,142 × 21.",
+  "steps": [
+   "Write 3,142 with 21 under it. Line up the ones.",
+   "Ones row: 3,142 × 1 = 3,142.",
+   "Tens row: write 0 in the ones first. 3,142 × 20 = 62,840.",
+   "Add the 2 rows: 3,142 + 62,840 = 65,982.",
+   "So 3,142 × 21 = 65,982."
+  ],
+  "why": "21 is 1 and 20, so 3,142 × 21 is 3,142 × 1 plus 3,142 × 20.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "3,142 × 21 = 65,982."
+  ],
+  "answer": "3,142 + 62,840 = 65,982, so 3,142 × 21 = 65,982."
+ },
+ "wedo-3": {
+  "goal": "We find: 4,958 × 26.",
+  "steps": [
+   "Write 4,958 with 26 under it. Line up the ones.",
+   "Ones row: 4,958 × 6 = 29,748. Exchange 10 for 1 of the next place.",
+   "Tens row: write 0 in the ones first. 4,958 × 20 = 99,160.",
+   "Add the 2 rows: 29,748 + 99,160 = 128,908.",
+   "So 4,958 × 26 = 128,908."
+  ],
+  "why": "26 is 6 and 20, so 4,958 × 26 is 4,958 × 6 plus 4,958 × 20.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "4,958 × 26 = 128,908."
+  ],
+  "answer": "29,748 + 99,160 = 128,908, so 4,958 × 26 = 128,908."
+ },
+ "youdo-0": {
+  "goal": "We find: 2,132 × 13.",
+  "steps": [
+   "Write 2,132 with 13 under it. Line up the ones.",
+   "Ones row: 2,132 × 3 = 6,396.",
+   "Tens row: write 0 in the ones first. 2,132 × 10 = 21,320.",
+   "Add the 2 rows: 6,396 + 21,320 = 27,716.",
+   "So 2,132 × 13 = 27,716."
+  ],
+  "why": "13 is 3 and 10, so 2,132 × 13 is 2,132 × 3 plus 2,132 × 10.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "2,132 × 13 = 27,716."
+  ],
+  "answer": "6,396 + 21,320 = 27,716, so 2,132 × 13 = 27,716."
+ },
+ "youdo-1": {
+  "goal": "We find: 3,204 × 12.",
+  "steps": [
+   "Write 3,204 with 12 under it. Line up the ones.",
+   "Ones row: 3,204 × 2 = 6,408.",
+   "Tens row: write 0 in the ones first. 3,204 × 10 = 32,040.",
+   "Add the 2 rows: 6,408 + 32,040 = 38,448.",
+   "So 3,204 × 12 = 38,448."
+  ],
+  "why": "12 is 2 and 10, so 3,204 × 12 is 3,204 × 2 plus 3,204 × 10.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "3,204 × 12 = 38,448."
+  ],
+  "answer": "6,408 + 32,040 = 38,448, so 3,204 × 12 = 38,448."
+ },
+ "youdo-3": {
+  "goal": "We find: 3,516 × 24.",
+  "steps": [
+   "Write 3,516 with 24 under it. Line up the ones.",
+   "Ones row: 3,516 × 4 = 14,064. Exchange 10 for 1 of the next place.",
+   "Tens row: write 0 in the ones first. 3,516 × 20 = 70,320.",
+   "Add the 2 rows: 14,064 + 70,320 = 84,384.",
+   "So 3,516 × 24 = 84,384."
+  ],
+  "why": "24 is 4 and 20, so 3,516 × 24 is 3,516 × 4 plus 3,516 × 20.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "3,516 × 24 = 84,384."
+  ],
+  "answer": "14,064 + 70,320 = 84,384, so 3,516 × 24 = 84,384."
+ },
+ "youdo-5": {
+  "goal": "We find: the cost of 24 boxes at QR 1,250 each.",
+  "steps": [
+   "Each box costs QR 1,250. 24 boxes: 1,250 × 24.",
+   "Write 1,250 with 24 under it. Line up the ones.",
+   "Ones row: 1,250 × 4 = 5,000. Exchange 10 for 1 of the next place.",
+   "Tens row: write 0 in the ones first. 1,250 × 20 = 25,000.",
+   "Add the 2 rows: 5,000 + 25,000 = 30,000.",
+   "So the school pays QR 30,000."
+  ],
+  "why": "24 is 4 and 20, so 1,250 × 24 is 1,250 × 4 plus 1,250 × 20.",
+  "say": [
+   "I multiply by the ones,",
+   "then by the tens.",
+   "A 0 holds the ones.",
+   "The school pays QR 30,000."
+  ],
+  "answer": "5,000 + 25,000 = 30,000, so 1,250 × 24 = 30,000. The school pays QR 30,000."
+ },
+ "warm-3": {
+  "goal": "We find: 3/8 + 2/8.",
+  "steps": [
+   "Shade 3 eighths and then 2 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 2 = 5: 3/8 + 2/8 = 5/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "5/8"
+ }
+}

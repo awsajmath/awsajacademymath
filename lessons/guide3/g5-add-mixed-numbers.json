@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Look at Max's fraction part before you decide.",
-   "ask": "Is Max finished?",
+   "say": "Look at Majid's fraction part before you decide.",
+   "ask": "Is Majid finished?",
    "look_for": {
     "right": "No. 17/12 = 1 5/12, so the answer is 4 5/12.",
     "mistake": "Saying yes and leaving 3 17/12."

@@ -1,0 +1,150 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + 20 = ?",
+  "steps": [
+   "30 is 3 tens. 20 is 2 tens.",
+   "Think 3 + 2 = 5.",
+   "5 tens is 50.",
+   "So 30 + 20 = 50."
+  ],
+  "why": "3 + 2 = 5, so 3 tens + 2 tens = 5 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "20 is 2 tens.",
+   "3 + 2 = 5.",
+   "30 + 20 = 50."
+  ],
+  "answer": "30 + 20 = 50."
+ },
+ "warm-2": {
+  "goal": "We find: how many? Count the tens and ones.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on the cubes from 50.",
+   "So 5 tens is 50. 2 more ones: 52."
+  ],
+  "why": "5 tens is 50. 2 more ones make 52.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "5 tens and 2 ones is 52.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides the hexagon has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Number each side as you count it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So the hexagon has 6 sides."
+  ],
+  "why": "Each straight side is counted once, and the hexagon has 6.",
+  "say": [
+   "Count each side once.",
+   "The hexagon has 6 sides."
+  ],
+  "answer": "The hexagon has 6 sides."
+ },
+ "ido-0": {
+  "goal": "We find: how many vertices a cube has.",
+  "steps": [
+   "A vertex is a corner where edges meet. Count the corners at the back too.",
+   "Count the vertices on the top: 4.",
+   "Count the vertices on the bottom: 4.",
+   "Add the 2 numbers.",
+   "So 4 + 4 = 8. A cube has 8 vertices."
+  ],
+  "why": "Counting in parts, hidden corners too, counts each vertex once.",
+  "say": [
+   "Top, then bottom.",
+   "4 + 4 = 8.",
+   "A cube has 8 vertices."
+  ],
+  "answer": "A cube has 8 vertices."
+ },
+ "ido-1": {
+  "goal": "We find: how many vertices a triangular prism has.",
+  "steps": [
+   "A vertex is a corner where edges meet. Count the corners at the back too.",
+   "Count the vertices of the front triangle: 3.",
+   "Count the vertices of the back triangle: 3.",
+   "Add the 2 numbers.",
+   "So 3 + 3 = 6. A triangular prism has 6 vertices."
+  ],
+  "why": "Counting in parts, hidden corners too, counts each vertex once.",
+  "say": [
+   "Front, then back.",
+   "3 + 3 = 6.",
+   "A triangular prism has 6 vertices."
+  ],
+  "answer": "3 at the front and 3 at the back: 3 + 3 = 6. A triangular prism has 6 vertices."
+ },
+ "pre-0": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "youdo-0": {
+  "goal": "We find: how many vertices the triangle-based pyramid has.",
+  "steps": [
+   "A vertex is a corner where edges meet. Count the corners at the back too.",
+   "Count the vertices around the bottom: 3.",
+   "Count the vertex at the top: 1.",
+   "Add the 2 numbers.",
+   "So 3 + 1 = 4. A triangle-based pyramid has 4 vertices."
+  ],
+  "why": "Counting in parts, hidden corners too, counts each vertex once.",
+  "say": [
+   "The bottom, then the top.",
+   "3 + 1 = 4.",
+   "A triangle-based pyramid has 4 vertices."
+  ],
+  "answer": "A triangle-based pyramid has 4 vertices."
+ },
+ "exit-0": {
+  "goal": "We find: how many vertices the square-based pyramid has.",
+  "steps": [
+   "A vertex is a corner where edges meet. Count the corners at the back too.",
+   "Count the vertices around the bottom: 4.",
+   "Count the vertex at the top: 1.",
+   "Add the 2 numbers.",
+   "So 4 + 1 = 5. A square-based pyramid has 5 vertices."
+  ],
+  "why": "Counting in parts, hidden corners too, counts each vertex once.",
+  "say": [
+   "The bottom, then the top.",
+   "4 + 1 = 5.",
+   "A square-based pyramid has 5 vertices."
+  ],
+  "answer": "A square-based pyramid has 5 vertices.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ }
+}

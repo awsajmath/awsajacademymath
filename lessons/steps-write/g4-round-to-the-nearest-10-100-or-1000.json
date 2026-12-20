@@ -1,0 +1,396 @@
+{
+ "pre-0": {
+  "goal": "We find: 728 rounded to the nearest 10.",
+  "steps": [
+   "728 is between 720 and 730.",
+   "Mark halfway: 725.",
+   "728 is after halfway.",
+   "728 is nearer 730 than 720.",
+   "So 728 rounds to 730."
+  ],
+  "why": "728 is after halfway, 725, so it is nearer 730.",
+  "say": [
+   "728 is between 720 and 730.",
+   "It is after halfway.",
+   "728 rounds to 730."
+  ],
+  "answer": "728 rounds to 730."
+ },
+ "ido-0": {
+  "goal": "We find: 62 rounded to the nearest 10 and 100.",
+  "steps": [
+   "Nearest 10: 62 is between 60 and 70, before 65. It is nearer 60.",
+   "Nearest 100: 62 is between 0 and 100, after 50. It is nearer 100.",
+   "So 62 rounds to 60 (nearest 10) and 100 (nearest 100)."
+  ],
+  "why": "62 is before halfway for the nearest 10; after halfway for the nearest 100.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "62 rounds to 60 (nearest 10) and 100 (nearest 100)."
+ },
+ "ido-2": {
+  "goal": "We find: 3,500 rounded to the nearest 1,000.",
+  "steps": [
+   "3,500 is between 3,000 and 4,000.",
+   "Mark halfway: 3,500.",
+   "3,500 is exactly halfway.",
+   "Halfway rounds up to 4,000.",
+   "So 3,500 rounds to 4,000."
+  ],
+  "why": "3,500 is exactly halfway between 3,000 and 4,000, and halfway rounds up.",
+  "say": [
+   "3,500 is between 3,000 and 4,000.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "3,500 rounds to 4,000."
+  ],
+  "answer": "3,500 rounds to 4,000."
+ },
+ "wedo-0": {
+  "goal": "We find: 86 rounded to the nearest 10, then to the nearest 100.",
+  "steps": [
+   "Nearest 10: 86 is after halfway, 85. It is nearer 90.",
+   "Nearest 100: start from 86, not 90.",
+   "86 is between 0 and 100. Mark halfway: 50.",
+   "86 is after halfway, so it is nearer 100.",
+   "To the nearest 10, 86 rounds to 90.",
+   "So to the nearest 100, 86 rounds to 100."
+  ],
+  "why": "86 is after 50, so to the nearest 100 it is nearer 100 than 0.",
+  "say": [
+   "86 is after 50.",
+   "It rounds to 100."
+  ],
+  "answer": "86 rounds to 90 to the nearest 10 and to 100 to the nearest 100."
+ },
+ "wedo-1": {
+  "goal": "We find: 6,143 rounded to the nearest 100.",
+  "steps": [
+   "6,143 is between 6,100 and 6,200.",
+   "Mark halfway: 6,150.",
+   "6,143 is before halfway.",
+   "6,143 is nearer 6,100 than 6,200.",
+   "So 6,143 rounds to 6,100."
+  ],
+  "why": "6,143 is before halfway, 6,150, so it is nearer 6,100.",
+  "say": [
+   "6,143 is between 6,100 and 6,200.",
+   "It is before halfway.",
+   "6,143 rounds to 6,100."
+  ],
+  "answer": "6,143 rounds to 6,100."
+ },
+ "wedo-2": {
+  "goal": "We find: the numbers that round to 650.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "653 → 650, 655 → 660, 645 → 650.",
+   "545 → 550, 648 → 650, 641 → 640.",
+   "So circle 653, 645 and 648."
+  ],
+  "why": "Only the numbers whose nearer ten is 650 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 650?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 650: 653, 645, 648."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Fatima right that 4,725 rounds to 5,025?",
+  "steps": [
+   "To the nearest 1,000, the answer ends in 000.",
+   "4,725 is between 4,000 and 5,000.",
+   "Mark halfway: 4,500. 4,725 is after halfway.",
+   "So circle False. 4,725 rounds to 5,000."
+  ],
+  "why": "A multiple of 1,000 ends in 000, and 4,725 is nearer 5,000.",
+  "say": [
+   "4,725 is after halfway.",
+   "It rounds to 5,000.",
+   "5,025 is not a thousand."
+  ],
+  "answer": "False. 4,725 rounds to 5,000."
+ },
+ "wedo-4": {
+  "goal": "We find: 547,639 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 547,639 is between 547,630 and 547,640, after 547,635. It is nearer 547,640.",
+   "Nearest 100: 547,639 is between 547,600 and 547,700, before 547,650. It is nearer 547,600.",
+   "Nearest 1,000: 547,639 is between 547,000 and 548,000, after 547,500. It is nearer 548,000.",
+   "So 547,639 rounds to 547,640 (nearest 10), 547,600 (nearest 100) and 548,000 (nearest 1,000)."
+  ],
+  "why": "547,639 is after halfway for the nearest 10 and 1,000; before halfway for the nearest 100.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "547,639 rounds to 547,640 (nearest 10), 547,600 (nearest 100) and 548,000 (nearest 1,000)."
+ },
+ "youdo-0": {
+  "goal": "We find: 74 rounded to the nearest 10.",
+  "steps": [
+   "74 is between 70 and 80.",
+   "Mark halfway: 75.",
+   "74 is before halfway.",
+   "74 is nearer 70 than 80.",
+   "So 74 rounds to 70."
+  ],
+  "why": "74 is before halfway, 75, so it is nearer 70.",
+  "say": [
+   "74 is between 70 and 80.",
+   "It is before halfway.",
+   "74 rounds to 70."
+  ],
+  "answer": "74 rounds to 70."
+ },
+ "youdo-1": {
+  "goal": "We find: 1,552 rounded to the nearest 100.",
+  "steps": [
+   "1,552 is between 1,500 and 1,600.",
+   "Mark halfway: 1,550.",
+   "1,552 is after halfway.",
+   "1,552 is nearer 1,600 than 1,500.",
+   "So 1,552 rounds to 1,600."
+  ],
+  "why": "1,552 is after halfway, 1,550, so it is nearer 1,600.",
+  "say": [
+   "1,552 is between 1,500 and 1,600.",
+   "It is after halfway.",
+   "1,552 rounds to 1,600."
+  ],
+  "answer": "1,552 rounds to 1,600."
+ },
+ "exit-0": {
+  "goal": "We find: 4,368 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 4,368 is between 4,360 and 4,370, after 4,365. It is nearer 4,370.",
+   "Nearest 100: 4,368 is between 4,300 and 4,400, after 4,350. It is nearer 4,400.",
+   "Nearest 1,000: 4,368 is between 4,000 and 5,000, before 4,500. It is nearer 4,000.",
+   "So 4,368 rounds to 4,370 (nearest 10), 4,400 (nearest 100) and 4,000 (nearest 1,000)."
+  ],
+  "why": "4,368 is after halfway for the nearest 10 and 100; before halfway for the nearest 1,000.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "4,368 rounds to 4,370 (nearest 10), 4,400 (nearest 100) and 4,000 (nearest 1,000).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 9,867 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 9,867 is between 9,860 and 9,870, after 9,865. It is nearer 9,870.",
+   "Nearest 100: 9,867 is between 9,800 and 9,900, after 9,850. It is nearer 9,900.",
+   "Nearest 1,000: 9,867 is between 9,000 and 10,000, after 9,500. It is nearer 10,000.",
+   "So 9,867 rounds to 9,870 (nearest 10), 9,900 (nearest 100) and 10,000 (nearest 1,000)."
+  ],
+  "why": "9,867 is after halfway for the nearest 10 and 100 and 1,000.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "9,867 rounds to 9,870 (nearest 10), 9,900 (nearest 100) and 10,000 (nearest 1,000)."
+ },
+ "youdo-4": {
+  "goal": "We find: the numbers that round to 5,400.",
+  "steps": [
+   "Round each number to the nearest 100.",
+   "5,430 → 5,400, 5,450 → 5,500, 5,380 → 5,400.",
+   "5,340 → 5,300, 5,425 → 5,400, 5,325 → 5,300.",
+   "So circle 5,430, 5,380 and 5,425."
+  ],
+  "why": "Only the numbers whose nearer hundred is 5,400 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 5,400?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 5,400: 5,430, 5,380, 5,425."
+ },
+ "youdo-5": {
+  "goal": "We find: 21,075 rounded to the nearest 1,000.",
+  "steps": [
+   "21,075 is between 21,000 and 22,000.",
+   "Mark halfway: 21,500.",
+   "21,075 is before halfway.",
+   "21,075 is nearer 21,000 than 22,000.",
+   "So 21,075 rounds to 21,000. Circle b) 21,000."
+  ],
+  "why": "21,075 is before halfway, 21,500, so it is nearer 21,000.",
+  "say": [
+   "21,075 is between 21,000 and 22,000.",
+   "It is before halfway.",
+   "21,075 rounds to 21,000."
+  ],
+  "answer": "21,075 rounds to 21,000. Circle b) 21,000."
+ },
+ "youdo-6": {
+  "goal": "We find: 36,482 people rounded to the nearest 1,000.",
+  "steps": [
+   "36,482 is between 36,000 and 37,000.",
+   "Mark halfway: 36,500.",
+   "36,482 is before halfway. It is nearer 36,000.",
+   "So about 36,000 people come to the match."
+  ],
+  "why": "36,482 is before halfway 36,500, so it is nearer 36,000.",
+  "say": [
+   "36,482 is between 36,000 and 37,000.",
+   "It is before halfway.",
+   "About 36,000 people."
+  ],
+  "answer": "About 36,000 people come to the match."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Omar right that 37 rounds to 0 to the nearest 100?",
+  "steps": [
+   "37 is between 0 and 100.",
+   "Mark halfway: 50. 37 is before halfway.",
+   "37 is closer to 0.",
+   "So circle True. 37 is closer to 0."
+  ],
+  "why": "37 is before 50, so it is closer to 0 than 100.",
+  "say": [
+   "37 is between 0 and 100.",
+   "It is before halfway.",
+   "37 rounds to 0."
+  ],
+  "answer": "True. 37 is closer to 0, so it rounds to 0."
+ },
+ "youdo-8": {
+  "goal": "We find: the smallest and greatest whole numbers that round to 370.",
+  "steps": [
+   "Halfway between 360 and 370 is 365. It rounds up to 370.",
+   "Halfway between 370 and 380 is 375. It rounds up to 380.",
+   "374 is the last one before 375.",
+   "So the smallest is 365 and the greatest is 374."
+  ],
+  "why": "365 is halfway and rounds up to 370; 375 rounds up to 380, so 374 is the greatest.",
+  "say": [
+   "The smallest is 365.",
+   "The greatest is 374."
+  ],
+  "answer": "The smallest is 365. The greatest is 374."
+ },
+ "exit-1": {
+  "goal": "We find: 8,500 rounded to the nearest 1,000.",
+  "steps": [
+   "8,500 is between 8,000 and 9,000.",
+   "Mark halfway: 8,500.",
+   "8,500 is exactly halfway.",
+   "Halfway rounds up to 9,000.",
+   "So 8,500 rounds to 9,000. Circle c) 9,000."
+  ],
+  "why": "8,500 is exactly halfway between 8,000 and 9,000, and halfway rounds up.",
+  "say": [
+   "8,500 is between 8,000 and 9,000.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "8,500 rounds to 9,000."
+  ],
+  "answer": "8,500 rounds to 9,000. Circle c) 9,000."
+ },
+ "warm-2": {
+  "goal": "We find: < or > for 72,160 and 71,980.",
+  "steps": [
+   "The ten thousands are the same. Compare the thousands: 2 and 1.",
+   "2 is greater than 1.",
+   "So write >: 72,160 > 71,980."
+  ],
+  "why": "The first different column decides: 2 thousands is more than 1 thousand.",
+  "say": [
+   "Start at the left.",
+   "First different column: the thousands.",
+   "72,160 is greater than 71,980."
+  ],
+  "answer": "72,160 > 71,980."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "youdo-2": {
+  "goal": "We find: 4,630 rounded to the nearest 1,000.",
+  "steps": [
+   "4,630 is between 4,000 and 5,000.",
+   "Mark halfway: 4,500.",
+   "4,630 is after halfway.",
+   "4,630 is nearer 5,000 than 4,000.",
+   "So 4,630 rounds to 5,000."
+  ],
+  "why": "4,630 is after halfway, 4,500, so it is nearer 5,000.",
+  "say": [
+   "4,630 is between 4,000 and 5,000.",
+   "It is after halfway.",
+   "4,630 rounds to 5,000."
+  ],
+  "answer": "4,630 rounds to 5,000."
+ },
+ "ido-1": {
+  "goal": "We find: 2,755 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 2,755 is halfway between 2,750 and 2,760. Halfway rounds up to 2,760.",
+   "Nearest 100: 2,755 is between 2,700 and 2,800, after 2,750. It is nearer 2,800.",
+   "Nearest 1,000: 2,755 is between 2,000 and 3,000, after 2,500. It is nearer 3,000.",
+   "So 2,755 rounds to 2,760 (nearest 10), 2,800 (nearest 100) and 3,000 (nearest 1,000)."
+  ],
+  "why": "2,755 is exactly halfway for the nearest 10, so it rounds up; it is after halfway for the nearest 100 and 1,000.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one.",
+   "Halfway rounds up."
+  ],
+  "answer": "2,755 rounds to 2,760 (nearest 10), 2,800 (nearest 100) and 3,000 (nearest 1,000)."
+ },
+ "warm-1": {
+  "goal": "We find: the value of the 6 in 46,213.",
+  "steps": [
+   "Write 46,213 in a place value chart.",
+   "The 6 is in the thousands place.",
+   "6 thousands is 6,000.",
+   "So the 6 is worth 6,000."
+  ],
+  "why": "The 6 is in the thousands place, so it is worth 6 thousands.",
+  "say": [
+   "Find the 6.",
+   "It is in the thousands.",
+   "It is worth 6,000."
+  ],
+  "answer": "The 6 in 46,213 is worth 6,000."
+ },
+ "warm-3": {
+  "goal": "We find: 346 + 278.",
+  "steps": [
+   "Write 346 and 278 in a chart, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 346 + 278 = 624."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "346 + 278 = 624."
+  ],
+  "answer": "346 + 278 = 624."
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "pre-0": {
+  "goal": "We find: which number comes after 18?",
+  "steps": [
+   "Count 16, 17, 18.",
+   "Jump +1 from 18.",
+   "18 + 1 = 19.",
+   "So 19 comes after 18. Circle 19."
+  ],
+  "why": "After means count on 1: 18, then 19.",
+  "say": [
+   "After is the next number.",
+   "After 18 comes 19."
+  ],
+  "answer": "19 comes after 18."
+ },
+ "pre-1": {
+  "goal": "We find: which number comes before 10?",
+  "steps": [
+   "Find 10 on the track.",
+   "Jump −1 from 10.",
+   "10 − 1 = 9.",
+   "So 9 comes before 10. Circle 9."
+  ],
+  "why": "Before means count back 1: 10, then 9.",
+  "say": [
+   "Before is 1 step back.",
+   "Before 10 is 9."
+  ],
+  "answer": "9 comes before 10."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The shape in the middle is round. It has no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "pre-2": {
+  "goal": "We find: 1 more than 6. Circle it.",
+  "steps": [
+   "Start at 6.",
+   "Count on 1: 6, 7.",
+   "Look at 5 and 7.",
+   "So circle 7."
+  ],
+  "why": "7 comes just after 6.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 6 is 7."
+  ],
+  "answer": "1 more than 6 is 7."
+ },
+ "ido-0": {
+  "goal": "We find: how many balls Omar has now.",
+  "steps": [
+   "Count the balls in fives: 5, 10, 11, 12, 13.",
+   "Omar gets 1 more ball.",
+   "Say the next number after 13.",
+   "So 1 more than 13 is 14."
+  ],
+  "why": "14 comes just after 13.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 13 is 14."
+  ],
+  "answer": "Omar has 14 balls. 1 more than 13 is 14."
+ },
+ "ido-1": {
+  "goal": "We find: how many apples are left.",
+  "steps": [
+   "Count the apples: 11.",
+   "Hamad eats 1. Cross out 1.",
+   "Count back 1 from 11.",
+   "So 1 less than 11 is 10."
+  ],
+  "why": "10 comes just before 11.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 11 is 10."
+  ],
+  "answer": "10 apples are left. 1 less than 11 is 10."
+ },
+ "wedo-0": {
+  "goal": "We find: how many balls Aisha has now.",
+  "steps": [
+   "16 and 1 more.",
+   "Count in fives: 5, 10, 15, 16.",
+   "Touch the new ball. Say the next number.",
+   "So 1 more than 16 is 17."
+  ],
+  "why": "17 comes just after 16.",
+  "say": [
+   "16 and 1 more.",
+   "1 more is the next number.",
+   "1 more than 16 is 17."
+  ],
+  "answer": "Aisha has 17 balls. 1 more than 16 is 17."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 less than 19.",
+  "steps": [
+   "Count the counters: 19.",
+   "Take 1 counter away.",
+   "Count back 1 from 19.",
+   "So 1 less than 19 is 18."
+  ],
+  "why": "18 comes just before 19.",
+  "say": [
+   "I take 1 counter.",
+   "It is 1 less.",
+   "1 less than 19 is 18."
+  ],
+  "answer": "1 less than 19 is 18."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 more than 12 on the track.",
+  "steps": [
+   "Find 12.",
+   "1 more is 1 step right.",
+   "So 1 more than 12 is 13."
+  ],
+  "why": "13 comes just after 12.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 12 is 13."
+  ],
+  "answer": "1 more than 12 is 13."
+ },
+ "wedo-3": {
+  "goal": "We find: 1 less than 20 on the track.",
+  "steps": [
+   "Find 20.",
+   "1 less is 1 step left.",
+   "So 1 less than 20 is 19."
+  ],
+  "why": "19 comes just before 20.",
+  "say": [
+   "1 less is 1 step left.",
+   "1 less than 20 is 19."
+  ],
+  "answer": "1 less than 20 is 19."
+ },
+ "wedo-4": {
+  "goal": "We find: Noor's number.",
+  "steps": [
+   "1 more than Noor's number is 14.",
+   "Then go back 1 from 14.",
+   "Check: 1 more than that number is 14.",
+   "So Noor's number is 13."
+  ],
+  "why": "1 more than 13 is 14.",
+  "say": [
+   "14 is 1 more.",
+   "I go back 1.",
+   "Noor's number is 13."
+  ],
+  "answer": "Noor's number is 13."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children now.",
+  "steps": [
+   "Count the children: 5, 10, then 11, 12, 13.",
+   "1 more child sits down.",
+   "Say the next number after 13.",
+   "So 1 more than 13 is 14."
+  ],
+  "why": "14 comes just after 13.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 13 is 14."
+  ],
+  "answer": "There are 14 children. 1 more than 13 is 14."
+ },
+ "exit-0": {
+  "goal": "We find: 1 more than 17 and 1 less than 20.",
+  "steps": [
+   "Find 17. 1 more is 1 step right.",
+   "Find 20. 1 less is 1 step left.",
+   "So 1 more than 17 is 18. 1 less than 20 is 19."
+  ],
+  "why": "18 comes just after 17, and 19 comes just before 20.",
+  "say": [
+   "1 more than 17 is 18.",
+   "1 less than 20 is 19."
+  ],
+  "answer": "1 more than 17 is 18, and 1 less than 20 is 19.",
+  "note": "Exit answer key is empty; 18 and 19 are worked out."
+ },
+ "youdo-1": {
+  "goal": "We find: how many cars Rami has now.",
+  "steps": [
+   "Count in fives: 5, 10, then 11.",
+   "Rami gets 1 more car.",
+   "Say the next number after 11.",
+   "So 1 more than 11 is 12."
+  ],
+  "why": "12 comes just after 11.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 11 is 12."
+  ],
+  "answer": "Rami has 12 cars. 1 more than 11 is 12."
+ },
+ "youdo-2": {
+  "goal": "We find: how many apples Salma has now.",
+  "steps": [
+   "Count in fives: 5, 10, 15, then 16, 17.",
+   "Salma gets 1 more apple.",
+   "Say the next number after 17.",
+   "So 1 more than 17 is 18."
+  ],
+  "why": "18 comes just after 17.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 17 is 18."
+  ],
+  "answer": "Salma has 18 apples. 1 more than 17 is 18."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars are left.",
+  "steps": [
+   "Count the cars: 5, 10, 15.",
+   "1 car goes. Cross it out.",
+   "Say the number before 15.",
+   "So 1 less than 15 is 14."
+  ],
+  "why": "14 comes just before 15.",
+  "say": [
+   "1 less is the number before.",
+   "1 less than 15 is 14."
+  ],
+  "answer": "14 cars are left. 1 less than 15 is 14."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more than 14 on the track.",
+  "steps": [
+   "Find 14.",
+   "Step 1 to the right.",
+   "Color that number.",
+   "So 1 more than 14 is 15."
+  ],
+  "why": "15 comes just after 14.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 14 is 15."
+  ],
+  "answer": "1 more than 14 is 15. Color 15."
+ },
+ "youdo-5": {
+  "goal": "We find: 17 and 1 more.",
+  "steps": [
+   "A full frame is 10.",
+   "Count on 7 more: 11 to 17.",
+   "Draw 1 more counter. Count on 1.",
+   "So 1 more than 17 is 18."
+  ],
+  "why": "18 comes just after 17.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 17 is 18."
+  ],
+  "answer": "1 more than 17 is 18."
+ },
+ "youdo-8": {
+  "goal": "We find: Yousef's number.",
+  "steps": [
+   "1 less than the number is 15.",
+   "Then the number is 1 more than 15.",
+   "Step right 1 from 15.",
+   "Check: 1 less than 16 is 15.",
+   "So Yousef's number is 16."
+  ],
+  "why": "1 less than 16 is 15.",
+  "say": [
+   "15 is 1 less.",
+   "I go on 1.",
+   "Yousef's number is 16."
+  ],
+  "answer": "Yousef's number is 16."
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "13 is 1 more than a number. Step back 1 from 13.",
+   "12 is 1 less than a number. Step forward 1 from 12.",
+   "So 13 is 1 more than 12. 12 is 1 less than 13."
+  ],
+  "why": "12 and 13 are next to each other: 13 is 1 more, 12 is 1 less.",
+  "say": [
+   "13 is 1 more than 12.",
+   "12 is 1 less than 13."
+  ],
+  "answer": "13 is 1 more than 12, and 12 is 1 less than 13."
+ },
+ "youdo-9": {
+  "goal": "We find: two numbers to complete the sentence.",
+  "steps": [
+   "Pick a number, like 12.",
+   "1 less than 12 is 11.",
+   "1 more than 10 is 11.",
+   "So 1 less than 12 is 1 more than 10."
+  ],
+  "why": "Both sides make 11. Any 2 numbers 2 apart work.",
+  "say": [
+   "1 less than 12 is 11.",
+   "1 more than 10 is 11."
+  ],
+  "answer": "1 less than 12 is 1 more than 10. (Any 2 numbers 2 apart work.)"
+ },
+ "youdo-7": {
+  "goal": "We find: 1 less and 1 more than 15.",
+  "steps": [
+   "Count the base 10: 1 ten and 5 ones.",
+   "1 less: take 1 one away.",
+   "1 more: add 1 one.",
+   "So 1 less is 14. 1 more is 16."
+  ],
+  "why": "14 comes just before 15, and 16 comes just after.",
+  "say": [
+   "1 less than 15 is 14.",
+   "1 more than 15 is 16."
+  ],
+  "answer": "1 less than 15 is 14, and 1 more than 15 is 16."
+ },
+ "youdo-6": {
+  "goal": "We find: 1 less than 20 on the track.",
+  "steps": [
+   "Find 20.",
+   "Step 1 to the left.",
+   "So 1 less than 20 is 19."
+  ],
+  "why": "19 comes just before 20.",
+  "say": [
+   "1 less is 1 step left.",
+   "1 less than 20 is 19."
+  ],
+  "answer": "1 less than 20 is 19."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "warm-3": {
+  "goal": "We find: 5 red and 3 yellow. How many in all?",
+  "steps": [
+   "Count the red: 5.",
+   "Keep counting the yellow: 6, 7, 8.",
+   "So there are 8 in all."
+  ],
+  "why": "5 and 3 make 8. The parts go together to make the whole.",
+  "say": [
+   "In all means both parts.",
+   "5 and 3 make 8."
+  ],
+  "answer": "There are 8 in all."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 12 or 17.",
+  "steps": [
+   "Line up 12 dots and 17 dots, one under the other.",
+   "Match each dot with a partner. 5 of the 17 dots have no partner.",
+   "17 is more than 12.",
+   "So 17 is bigger. Circle 17."
+  ],
+  "why": "The row with dots left over has more, so its number is bigger.",
+  "say": [
+   "Match each dot.",
+   "5 dots have no partner.",
+   "17 is bigger."
+  ],
+  "answer": "17 is bigger than 12. Circle 17."
+ }
+}

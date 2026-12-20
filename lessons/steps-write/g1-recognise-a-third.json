@@ -1,0 +1,374 @@
+{
+ "exit-0": {
+  "goal": "We decide: does this show 1 third? Then we write the fraction.",
+  "steps": [
+   "Count the parts: 3.",
+   "Check: are the 3 parts the same size? Yes.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top and 3 on the bottom.",
+   "So circle Yes. 1 third (1/3) is shaded."
+  ],
+  "why": "The 3 parts are equal and 1 is shaded, so it is 1 third.",
+  "say": [
+   "A third is 1",
+   "of 3 equal parts.",
+   "I circle Yes.",
+   "It is 1 over 3."
+  ],
+  "answer": "Yes, it shows 1 third, written 1/3.",
+  "note": "Answer key is empty; the answer (Yes, 1 over 3) is taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: does this show a third?",
+  "steps": [
+   "Count the parts: 3.",
+   "Check: are the 3 parts the same size? No.",
+   "A third needs 3 equal parts.",
+   "So circle No. The parts are not equal."
+  ],
+  "why": "There are 3 parts, but they are not the same size, so they are not thirds.",
+  "say": [
+   "A third needs",
+   "3 equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, it does not show a third, because the parts are not equal."
+ },
+ "ido-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the parts of the circle: 3.",
+   "Check: the 3 parts are the same size.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top and 3 on the bottom.",
+   "So 1 third (1/3) of the circle is shaded."
+  ],
+  "why": "1 of the 3 equal parts is shaded, so it is 1 third.",
+  "say": [
+   "A third is 1",
+   "of 3 equal parts.",
+   "3 equal parts, 1 shaded.",
+   "It is 1 third."
+  ],
+  "answer": "1 third (1/3) of the circle is shaded."
+ },
+ "ido-1": {
+  "goal": "We decide: does this show a third?",
+  "steps": [
+   "Count the parts: 3.",
+   "Compare the sizes: the middle part is bigger.",
+   "The 3 parts are not equal.",
+   "A third needs 3 equal parts.",
+   "So circle No. The 3 parts are not equal."
+  ],
+  "why": "The middle part is bigger, so the 3 parts are not thirds.",
+  "say": [
+   "A third needs",
+   "3 equal parts.",
+   "The 3 parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, it does not show a third, because the 3 parts are not equal."
+ },
+ "pre-0": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Look at each part.",
+   "Compare the sizes: the parts are different sizes.",
+   "So the parts are not equal. Circle no."
+  ],
+  "why": "The parts are different sizes, so they are not equal.",
+  "say": [
+   "Equal parts are the same size.",
+   "The parts are not equal.",
+   "I circle no."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "pre-1": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "Count the parts: 2.",
+   "Check: the 2 parts are the same size.",
+   "Count the shaded parts: 1.",
+   "So yes, 1 half is shaded. Circle yes."
+  ],
+  "why": "1 of the 2 equal parts is shaded, so 1 half is shaded.",
+  "say": [
+   "A half is 1",
+   "of 2 equal parts.",
+   "1 half is shaded.",
+   "I circle yes."
+  ],
+  "answer": "Yes, 1 half is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "Touch each part of the bar.",
+   "Count the parts, not the lines: 1, 2, 3.",
+   "So the bar has 3 equal parts."
+  ],
+  "why": "The 2 lines split the bar into 3 equal parts.",
+  "say": [
+   "Equal parts are the same size.",
+   "There are 3 equal parts."
+  ],
+  "answer": "There are 3 equal parts."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 third of the square, and color it.",
+  "steps": [
+   "Count the equal parts of the square: 3.",
+   "A third is 1 of the 3 parts.",
+   "Color 1 part.",
+   "So 1 of the 3 parts is colored: 1 third."
+  ],
+  "why": "The square has 3 equal parts, and 1 part is 1 third.",
+  "say": [
+   "A third is 1",
+   "of 3 equal parts.",
+   "I color 1",
+   "of the 3 parts."
+  ],
+  "answer": "Color any 1 of the 3 parts of the square."
+ },
+ "wedo-1": {
+  "goal": "We decide: does this show a third?",
+  "steps": [
+   "Count the parts of the square: 4.",
+   "Check: the 4 parts are the same size.",
+   "1 of 4 equal parts is 1 fourth (quarter).",
+   "A third needs 3 equal parts, not 4.",
+   "So circle No. It is 1 fourth, not a third."
+  ],
+  "why": "The square has 4 equal parts, so 1 part is 1 fourth, not 1 third.",
+  "say": [
+   "A third needs 3 equal parts.",
+   "There are 4 equal parts.",
+   "It is 1 fourth.",
+   "I circle No."
+  ],
+  "answer": "No, it shows 1 fourth (quarter), not a third."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the shape split into halves, thirds or fourths?",
+  "steps": [
+   "Count the parts of the shape: 3.",
+   "Check: the 3 parts are the same size.",
+   "3 equal parts are thirds.",
+   "So circle thirds."
+  ],
+  "why": "The shape has 3 equal parts, and 3 equal parts are thirds.",
+  "say": [
+   "I count the equal parts",
+   "to name them.",
+   "3 equal parts are thirds."
+  ],
+  "answer": "The shape is split into thirds."
+ },
+ "wedo-3": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 3.",
+   "Count the shaded parts: 1.",
+   "1 of 3 equal parts is one third.",
+   "Read A, B and C.",
+   "So circle B, one third."
+  ],
+  "why": "1 of the 3 equal parts is shaded, so it is one third.",
+  "say": [
+   "A third is 1",
+   "of 3 equal parts.",
+   "I circle B,",
+   "one third."
+  ],
+  "answer": "B, one third, is shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 third of the circle, and color it.",
+  "steps": [
+   "Count the equal parts of the circle: 3.",
+   "Color 1 part only.",
+   "So 1 of the 3 parts is colored: 1 third."
+  ],
+  "why": "The circle has 3 equal parts, and 1 part is 1 third.",
+  "say": [
+   "A third is 1",
+   "of 3 equal parts.",
+   "I color 1",
+   "of the 3 parts."
+  ],
+  "answer": "Color any 1 of the 3 parts of the circle."
+ },
+ "youdo-1": {
+  "goal": "We decide: is 1 third shaded?",
+  "steps": [
+   "Count the parts: 3.",
+   "Check: the 3 parts are the same size.",
+   "Count the shaded parts: 1.",
+   "So yes, 1 third is shaded. Circle yes."
+  ],
+  "why": "1 of the 3 equal parts is shaded, so it is 1 third.",
+  "say": [
+   "A third is 1",
+   "of 3 equal parts.",
+   "1 third is shaded.",
+   "I circle yes."
+  ],
+  "answer": "Yes, 1 third is shaded."
+ },
+ "youdo-2": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Count the shaded parts: 1.",
+   "1 of 2 equal parts is one half.",
+   "So circle A, one half."
+  ],
+  "why": "The shape has 2 equal parts and 1 is shaded, so it is one half, not one third.",
+  "say": [
+   "A half is 1",
+   "of 2 equal parts.",
+   "I circle A,",
+   "one half."
+  ],
+  "answer": "A, one half, is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: all the shapes with 1 third shaded.",
+  "steps": [
+   "A: 3 equal parts, 1 shaded. Circle A.",
+   "B: the parts are not equal. Do not circle B.",
+   "C: 3 equal parts, 1 shaded. Circle C.",
+   "D: 4 parts, not 3. Do not circle D.",
+   "So A: yes, B: no, C: yes, D: no."
+  ],
+  "why": "A and C have 3 equal parts with 1 shaded; B's parts are not equal and D has 4 parts.",
+  "say": [
+   "A third needs 3 equal parts.",
+   "1 is shaded.",
+   "I circle A and C."
+  ],
+  "answer": "Circle A and C."
+ },
+ "youdo-4": {
+  "goal": "We decide: is the shape split into halves, thirds or fourths?",
+  "steps": [
+   "Count the parts of the shape: 4.",
+   "Check: the 4 parts are the same size.",
+   "4 equal parts are fourths.",
+   "So circle fourths."
+  ],
+  "why": "The shape has 4 equal parts, and 4 equal parts are fourths.",
+  "say": [
+   "I count the equal parts",
+   "to name them.",
+   "4 equal parts are fourths."
+  ],
+  "answer": "The shape is split into fourths."
+ },
+ "youdo-5": {
+  "goal": "We find: 3 equal parts with 2 lines, then color 1 third.",
+  "steps": [
+   "Draw 2 lines down the shape.",
+   "Space the lines so the 3 parts are the same size.",
+   "Count the parts: 3 equal parts.",
+   "Color 1 part.",
+   "So the shape has 3 equal parts, and 1 third is colored."
+  ],
+  "why": "2 lines make 3 equal parts, and 1 of the 3 parts is 1 third.",
+  "say": [
+   "Equal parts are the same size.",
+   "I draw 2 lines:",
+   "3 equal parts.",
+   "I color 1."
+  ],
+  "answer": "Draw 2 lines down to make 3 equal parts, then color 1 part."
+ },
+ "youdo-6": {
+  "goal": "We find: the whole shape, when this piece is 1 third.",
+  "steps": [
+   "1 third is 1 of 3 equal parts.",
+   "The whole needs 3 pieces like this one.",
+   "Draw the same piece 2 more times.",
+   "Join the 3 pieces side by side.",
+   "Count: 3 equal parts.",
+   "So the whole is 3 of these pieces: a rectangle in 3 equal parts."
+  ],
+  "why": "1 third is 1 of 3 equal parts, so 3 pieces the same size make the whole.",
+  "say": [
+   "The whole is 3 thirds.",
+   "I draw 3 pieces",
+   "the same size."
+  ],
+  "answer": "The whole is 3 of these pieces side by side: a rectangle in 3 equal parts."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Amna right that 1 third is bigger than 1 half?",
+  "steps": [
+   "Look at the 2 bars: they are the same size.",
+   "One bar is in 2 equal parts, one is in 3.",
+   "More equal parts means smaller parts.",
+   "Compare the shaded parts: 1 half is bigger than 1 third.",
+   "So circle No and circle bigger. Amna is not right."
+  ],
+  "why": "The same whole split into 2 parts makes bigger parts than split into 3, so 1 half is bigger.",
+  "say": [
+   "More equal parts",
+   "means smaller parts.",
+   "1 half is bigger than 1 third.",
+   "Amna is not right."
+  ],
+  "answer": "No, Amna is not right: 1 half is bigger than 1 third."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 70 − 30 = ?",
+  "steps": [
+   "70 is 7 tens. 30 is 3 tens.",
+   "Think 7 − 3 = 4.",
+   "4 tens is 40.",
+   "So 70 − 30 = 40."
+  ],
+  "why": "7 − 3 = 4, so 7 tens − 3 tens = 4 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "30 is 3 tens.",
+   "7 − 3 = 4.",
+   "70 − 30 = 40."
+  ],
+  "answer": "70 − 30 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: 4 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 7 ones from 40.",
+   "So 4 tens is 40. 7 more ones: 47."
+  ],
+  "why": "4 tens is 40. 7 more ones make 47.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 7 ones is 47."
+  ],
+  "answer": "4 tens and 7 ones is 47."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 35 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 35: 5, 10, 15, 20, 25, 30, 35.",
+   "Count the jumps: 7.",
+   "So 35 ÷ 5 = 7."
+  ],
+  "why": "7 × 5 = 35.",
+  "say": [
+   "How many 5s in 35?",
+   "35 ÷ 5 = 7."
+  ],
+  "answer": "35 ÷ 5 = 7."
+ },
+ "pre-2": {
+  "goal": "We find: 7 × 5 = ?",
+  "steps": [
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 7 × 5 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "7 × 5 = 35."
+  ],
+  "answer": "7 × 5 = 35."
+ },
+ "pre-0": {
+  "goal": "We decide: which matches 4 groups of 3: 4 + 3, 4 × 3 or 4 − 3?",
+  "steps": [
+   "There are 4 equal groups of 3.",
+   "Equal groups means multiply.",
+   "So circle 4 × 3."
+  ],
+  "why": "4 groups of 3 is 3 + 3 + 3 + 3, which is 4 × 3.",
+  "say": [
+   "Equal groups: multiply.",
+   "I circle 4 × 3."
+  ],
+  "answer": "4 × 3."
+ },
+ "pre-1": {
+  "goal": "We decide: which matches sharing 12 into 3 equal groups?",
+  "steps": [
+   "We share 12 into 3 equal groups.",
+   "Sharing equally means divide.",
+   "So circle 12 ÷ 3."
+  ],
+  "why": "12 shared into 3 equal groups is 12 ÷ 3 = 4.",
+  "say": [
+   "Share 12 into 3.",
+   "I circle 12 ÷ 3."
+  ],
+  "answer": "12 ÷ 3."
+ },
+ "warm-2": {
+  "goal": "We find: 48 + 27 = .",
+  "steps": [
+   "Write 48 over 27, ones under ones.",
+   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 48 + 27 = 75."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "8 + 7 = 15 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7.",
+   "48 + 27 = 75."
+  ],
+  "answer": "48 + 27 = 75."
+ },
+ "youdo-8": {
+  "goal": "We find: how long the hose is.",
+  "steps": [
+   "Rope: 1 bar of 6 m.",
+   "Hose: 3 bars of 6 m.",
+   "3 × 6 = 18.",
+   "Check: 18 ÷ 6 = 3.",
+   "So the hose is 18 m."
+  ],
+  "why": "3 times as many means 3 equal bars of 6.",
+  "say": [
+   "3 times as many",
+   "is 3 equal bars.",
+   "3 × 6 = 18.",
+   "The hose is 18 m."
+  ],
+  "answer": "3 × 6 = 18. The hose is 18 m."
+ },
+ "youdo-9": {
+  "goal": "We find: how many marbles Omar has.",
+  "steps": [
+   "Ali: 1 bar of 8 marbles.",
+   "Omar: 4 bars of 8 marbles.",
+   "4 × 8 = 32.",
+   "Check: 32 ÷ 8 = 4.",
+   "So Omar has 32 marbles."
+  ],
+  "why": "4 times as many means 4 equal bars of 8.",
+  "say": [
+   "4 times as many",
+   "is 4 equal bars.",
+   "4 × 8 = 32.",
+   "Omar has 32 marbles."
+  ],
+  "answer": "4 × 8 = 32. Omar has 32 marbles."
+ }
+}

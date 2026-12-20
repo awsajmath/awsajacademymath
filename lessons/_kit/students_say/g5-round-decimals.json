@@ -14,7 +14,7 @@
   "ad265ed11b": "The ends are 5.4 and 5.5. / *Halfway* is 5.45. / 5.47 is past it. | 5.47 rounds / to [5.5].",
   "01747171fd": "The ends are 3.82 and 3.83. / *Halfway* is 3.825. / 3.821 is before it. | 3.821 rounds / to [3.82].",
   "ff4448c90b": "*Halfway* is 2.5. / 2.8 is past it. | 2.8 is closer to 3 / than 2. / It rounds to [3].",
-  "084002503c": "2.5 is / *exactly halfway*. / Halfway rounds up. | 2.5 rounds to [3]. / It is [false].",
+  "f387e52469": "2.5 is / *exactly halfway*. / Halfway rounds up. | 2.5 rounds to [3]. / It is [false].",
   "639feb2c62": "I look at / the *next digit* / after the place. | Whole: [7]. / Tenth: [7.3]. / Hundredth: [7.35].",
   "316e95b483": "I look at / the *next digit* / after the place. | Whole: [3,086]. / Tenth: [3,086.2]. / Hundredth: [3,086.16].",
   "313b55ba3f": "*Halfway* is 3.5. / 3.3 is before it. | 3.3 is closer to 3. / It rounds to [3].",
@@ -26,6 +26,6 @@
   "931438c6a0": "7.5 up to 8.49 / rounds to *8*. / Halfway rounds up. | I circle [a) 7.5] / and [b) 8.49].",
   "bbdeea1c9e": "The ends are 2.09 and 2.10. / *Halfway* is 2.095. / 2.094 is before it. | 2.094 rounds / to [2.09].",
   "a8b566e7ae": "I look at / the *next digit* / after the place. | Whole: [12]. / Tenth: [12.2]. / Hundredth: [12.21].",
-  "38d5a91248": "The next tenth / after 4.9 / is *5.0*. | 4.96 is past 4.95. / It rounds to [5.0]. / It is [false]."
+  "1ead0889ee": "The next tenth / after 4.9 / is *5.0*. | 4.96 is past 4.95. / It rounds to [5.0]. / It is [false]."
  }
 }

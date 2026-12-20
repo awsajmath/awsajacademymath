@@ -13,7 +13,7 @@
   "1f089556ec": "Smaller: double 2 first: 2 + 2 = 4. Then double 4.",
   "54f3202fca": "Fewer: match double 2 only. Say: the same number twice. Then double 3.",
   "6268fe1a2f": "Choice of 2: show 3 and 3, and 4 and 3. Ask, which is a double?",
-  "887380113e": "Prerequisite first: show 3 and 3 and count all. Then ask, true or false, double 3 is 4?",
+  "66d1c9fd17": "Prerequisite first: show 3 and 3 and count all. Then ask, true or false, double 3 is 4?",
   "83af75c298": "Smaller: double 1 on fingers first. Then double 2.",
   "575e374018": "Smaller: double 2 with dice first. Then double 4.",
   "95ceb0dfda": "Fewer: match double 1 and double 4 only. Then double 6.",
@@ -22,7 +22,7 @@
   "f6844c29c1": "Smaller: double 5 first: 10. Then double 7.",
   "470842e122": "Smaller: the same number twice to make 4 first: 2 + 2. Then make 8.",
   "386b0bcd2d": "Prerequisite first: double 1 is 2. Then 1 ten and 1 ten is 2 tens: 20.",
-  "7cbda4e42e": "Smaller: now there are 4. How many first? Double 2 is 4. Then 10.",
+  "c6724d05b6": "Smaller: now there are 4. How many first? Double 2 is 4. Then 10.",
   "057559cf46": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

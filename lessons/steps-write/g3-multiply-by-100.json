@@ -1,0 +1,386 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of QR 5, QR 5 and 50 dh.",
+  "steps": [
+   "Count the notes in 5s: QR 5, QR 10.",
+   "Then the coin: 50 dh.",
+   "So the total is QR 10 and 50 dh."
+  ],
+  "why": "The notes make QR 10 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 10.",
+   "The coins make 50 dh.",
+   "It is QR 10 and 50 dh."
+  ],
+  "answer": "The total is QR 10 and 50 dh."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 100s: QR 100, QR 200, QR 300, QR 400, QR 500, QR 600.",
+   "So the total is QR 600."
+  ],
+  "why": "6 notes of QR 100 make QR 600.",
+  "say": [
+   "Count in 100s to 600.",
+   "It is QR 600."
+  ],
+  "answer": "The total is QR 600."
+ },
+ "warm-1": {
+  "goal": "We find: 34 × 10.",
+  "steps": [
+   "Write 34 in a place value chart: 3 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 34 × 10 = 340."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 340 ÷ 10 = 34.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "34 × 10 = 340."
+  ],
+  "answer": "34 × 10 = 340."
+ },
+ "ido-0": {
+  "goal": "We find: 4 × 100.",
+  "steps": [
+   "Write 4 in a place value chart: 4 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 ones become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 4 × 100 = 400."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 400 ÷ 100 = 4.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "4 × 100 = 400."
+  ],
+  "answer": "4 × 100 = 400."
+ },
+ "ido-1": {
+  "goal": "We find: 14 × 100.",
+  "steps": [
+   "Write 14 in a place value chart: 1 ten and 4 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "1 ten becomes 1 thousand. 4 ones become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 14 × 100 = 1,400."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 1,400 ÷ 100 = 14.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "14 × 100 = 1,400."
+  ],
+  "answer": "14 × 100 = 1,400."
+ },
+ "wedo-0": {
+  "goal": "We find: 5 × 10 and 5 × 100.",
+  "steps": [
+   "Write 5 in a place value chart.",
+   "5 × 10: digits move 1 place left. 5 × 10 = 50.",
+   "5 × 100: digits move 2 places left. 5 × 100 = 500.",
+   "So 5 × 10 = 50 and 5 × 100 = 500."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "50, 500."
+  ],
+  "answer": "5 × 10 = 50 and 5 × 100 = 500."
+ },
+ "wedo-1": {
+  "goal": "We find: 29 × 100.",
+  "steps": [
+   "Write 29 in a place value chart: 2 tens and 9 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "2 tens become 2 thousands. 9 ones become 9 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 29 × 100 = 2,900."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 2,900 ÷ 100 = 29.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "29 × 100 = 2,900."
+  ],
+  "answer": "29 × 100 = 2,900."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 × 100 and 8 × 100.",
+  "steps": [
+   "2 × 100: digits move 2 places left. 2 × 100 = 200.",
+   "8 × 100: digits move 2 places left. 8 × 100 = 800.",
+   "So 2 × 100 = 200 and 8 × 100 = 800."
+  ],
+  "why": "× 100 moves every digit 2 places to the left, each time.",
+  "say": [
+   "× 100: 2 places left.",
+   "Do each one.",
+   "200, 800."
+  ],
+  "answer": "2 × 100 = 200 and 8 × 100 = 800."
+ },
+ "exit-0": {
+  "goal": "We find: 27 × 100.",
+  "steps": [
+   "Write 27 in a place value chart: 2 tens and 7 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "2 tens become 2 thousands. 7 ones become 7 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 27 × 100 = 2,700."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 2,700 ÷ 100 = 27.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "27 × 100 = 2,700."
+  ],
+  "answer": "27 × 100 = 2,700."
+ },
+ "youdo-1": {
+  "goal": "We find: 32 × 100.",
+  "steps": [
+   "Write 32 in a place value chart: 3 tens and 2 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "3 tens become 3 thousands. 2 ones become 2 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 32 × 100 = 3,200."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 3,200 ÷ 100 = 32.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "32 × 100 = 3,200."
+  ],
+  "answer": "32 × 100 = 3,200."
+ },
+ "youdo-5": {
+  "goal": "We find: 9 × 100 and 12 × 100.",
+  "steps": [
+   "9 × 100: digits move 2 places left. 9 × 100 = 900.",
+   "12 × 100: digits move 2 places left. 12 × 100 = 1,200.",
+   "So 9 × 100 = 900 and 12 × 100 = 1,200."
+  ],
+  "why": "× 100 moves every digit 2 places to the left, each time.",
+  "say": [
+   "× 100: 2 places left.",
+   "Do each one.",
+   "900, 1,200."
+  ],
+  "answer": "9 × 100 = 900 and 12 × 100 = 1,200."
+ },
+ "ido-2": {
+  "goal": "We find: all the ways to find the total crayons.",
+  "steps": [
+   "7 boxes of 100: 7 equal groups of 100.",
+   "Equal groups: multiply. 7 × 100 or 100 × 7.",
+   "100 + 7 and 7 + 100 make 107. No.",
+   "So circle 100 × 7 and 7 × 100. There are 700 crayons."
+  ],
+  "why": "7 groups of 100 is 7 × 100 = 700, in either order.",
+  "say": [
+   "7 groups of 100.",
+   "Multiply: 7 × 100.",
+   "700 crayons."
+  ],
+  "answer": "Circle 100 × 7 and 7 × 100 (700 crayons)."
+ },
+ "wedo-3": {
+  "goal": "We decide: the sign between 45 × 100 and 45 × 10.",
+  "steps": [
+   "45 × 100: digits move 2 places left. 4,500.",
+   "45 × 10: digits move 1 place left. 450.",
+   "4,500 is more than 450.",
+   "So 45 × 100 > 45 × 10."
+  ],
+  "why": "× 100 makes a number 10 times bigger than × 10 does.",
+  "say": [
+   "45 × 100 = 4,500.",
+   "45 × 10 = 450.",
+   "Write >."
+  ],
+  "answer": "45 × 100 > 45 × 10 (4,500 > 450).",
+  "note": "The two sides are only in the picture; the key gives 45 × 100 and 45 × 10."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? × 100 = 6,500. Use the inverse: 6,500 ÷ 100.",
+   "÷ 100: digits move 2 places right. 65.",
+   "100 × ? = 3,000: 3,000 ÷ 100 = 30.",
+   "So 65 × 100 = 6,500 and 100 × 30 = 3,000."
+  ],
+  "why": "Check: 65 × 100 = 6,500 and 30 × 100 = 3,000.",
+  "say": [
+   "Use the inverse.",
+   "6,500 ÷ 100 = 65.",
+   "3,000 ÷ 100 = 30."
+  ],
+  "answer": "65 and 30."
+ },
+ "youdo-6": {
+  "goal": "We find: Khadija's number.",
+  "steps": [
+   "Try 34: 34 × 100 = 3,400. Too small.",
+   "35 is odd. No.",
+   "Try 36: 36 × 100 = 3,600. Between 3,450 and 3,750.",
+   "38 × 100 = 3,800. Too big.",
+   "So circle 36."
+  ],
+  "why": "36 is even and 3,600 is between 3,450 and 3,750.",
+  "say": [
+   "Try each number.",
+   "36 × 100 = 3,600.",
+   "Circle 36."
+  ],
+  "answer": "Circle 36 (36 × 100 = 3,600)."
+ },
+ "exit-1": {
+  "goal": "We decide: the sign between 60 × 100 and 600 × 10.",
+  "steps": [
+   "60 × 100: digits move 2 places left. 6,000.",
+   "600 × 10: digits move 1 place left. 6,000.",
+   "Both are 6,000.",
+   "So 60 × 100 = 600 × 10."
+  ],
+  "why": "Both make 6,000.",
+  "say": [
+   "60 × 100 = 6,000.",
+   "600 × 10 = 6,000.",
+   "Write =."
+  ],
+  "answer": "60 × 100 = 600 × 10.",
+  "note": "Exit answer key is empty and the sides are only in the picture; the guide gives 60 × 100 and 600 × 10."
+ },
+ "youdo-2": {
+  "goal": "We find: how many pencils.",
+  "steps": [
+   "8 boxes of 100: 8 × 100.",
+   "× 100: the 8 moves 2 places left.",
+   "Write 0 in each empty place up to the ones: 800.",
+   "So there are 800 pencils."
+  ],
+  "why": "Check: 800 ÷ 100 = 8.",
+  "say": [
+   "8 × 100.",
+   "2 places left.",
+   "800 pencils."
+  ],
+  "answer": "There are 800 pencils."
+ },
+ "youdo-4": {
+  "goal": "We decide: the sign in each circle.",
+  "steps": [
+   "Work out each side with the place value chart.",
+   "Both sides of the first one are the same.",
+   "Both sides of the second one are the same.",
+   "So write = and =."
+  ],
+  "why": "Each pair makes the same number.",
+  "say": [
+   "Work out each side.",
+   "They are the same.",
+   "Write = and =."
+  ],
+  "answer": "= and =.",
+  "note": "The facts are only in the picture; the key gives = and =."
+ },
+ "youdo-7": {
+  "goal": "We find: who has the bigger number, and how much bigger.",
+  "steps": [
+   "Eman: 17 hundreds = 17 × 100 = 1,700.",
+   "Rashid: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
+   "1,700 is bigger. 1,700 − 1,580 = 120.",
+   "So Eman has the bigger number, by 120."
+  ],
+  "why": "1,700 − 1,580 = 120.",
+  "say": [
+   "Eman: 1,700.",
+   "Rashid: 1,580.",
+   "Eman, by 120."
+  ],
+  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120."
+ },
+ "pre-0": {
+  "goal": "We find: the number for 4 hundreds.",
+  "steps": [
+   "Hundreds: 4. Tens: 0. Ones: 0.",
+   "No tens and ones: write a 0 in each. The 0s hold the places.",
+   "Read the digits from the left.",
+   "So 4 hundreds = 400."
+  ],
+  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 0 ones is 400.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 400."
+  ],
+  "answer": "4 hundreds = 400."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 3 in 1,350.",
+  "steps": [
+   "Find the 3 in 1,350.",
+   "The 3 is in the hundreds column.",
+   "So the 3 is worth 300."
+  ],
+  "why": "The 3 is in the hundreds column: 3 hundreds is 300.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 hundreds is 300."
+  ],
+  "answer": "The 3 is worth 300."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 10 × 10 = ?",
+  "steps": [
+   "Count in 10s, 10 times: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "That is 10 jumps.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "10 jumps of 10 land on 100.",
+  "say": [
+   "Count in 10s, 10 times.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "The short hand is nearly at 3, but not there yet. It has gone past 2. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:50."
+  ],
+  "why": "The long hand shows 50 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:50."
+  ],
+  "answer": "The time is 2:50."
+ }
+}

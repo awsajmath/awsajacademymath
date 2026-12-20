@@ -1,0 +1,116 @@
+{
+ "warm-3": {
+  "goal": "We find: how many corners the shape has.",
+  "steps": [
+   "A corner is a vertex, where 2 sides meet.",
+   "Put a dot on one corner to start.",
+   "Count each corner once: 1, 2, 3, 4.",
+   "Stop when you get back to the dot.",
+   "So the shape has 4 corners."
+  ],
+  "why": "The shape has 4 sides, and they meet at 4 corners.",
+  "say": [
+   "A corner is where",
+   "2 sides meet.",
+   "4 sides, so 4 corners."
+  ],
+  "answer": "The shape has 4 corners.",
+  "note": "The card says corners; G2 uses vertex, so the first step pairs them (a corner is a vertex)."
+ },
+ "youdo-6": {
+  "goal": "We find: a shape with 2 horizontal sides and 2 vertical sides.",
+  "steps": [
+   "Use a ruler. Draw along the grid lines.",
+   "Draw 1 horizontal side, straight across.",
+   "Draw 2 vertical sides straight down, one from each end.",
+   "Make the 2 vertical sides the same length.",
+   "Join their ends with 1 more horizontal side.",
+   "So it is a rectangle, or a square if all sides match."
+  ],
+  "why": "2 sides across and 2 sides up and down on the grid lines close into a rectangle or a square.",
+  "say": [
+   "2 sides across,",
+   "2 sides up and down.",
+   "I drew a rectangle."
+  ],
+  "answer": "I drew a rectangle (or a square) with 2 horizontal sides and 2 vertical sides."
+ },
+ "warm-1": {
+  "goal": "We find: how long from 2:10 to 2:45.",
+  "steps": [
+   "Start at 2:10.",
+   "Count on in 5s to 2:45: 15, 20, 25, 30, 35, 40, 45.",
+   "That is 7 jumps of 5: 35 minutes.",
+   "So from 2:10 to 2:45 is 35 minutes."
+  ],
+  "why": "From 2:10 to 2:45 the long hand moves 35 minutes.",
+  "say": [
+   "Start at 2:10.",
+   "Count on in 5s.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 2:10 to 2:45 is 35 minutes."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-2": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "4 + 5 = 9 ones.",
+   "3 + 2 = 5 tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
+ },
+ "pre-0": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner.",
+   "So yes, it is a right angle."
+  ],
+  "why": "A right angle is a square corner, so it fits the paper corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle."
+ },
+ "pre-1": {
+  "goal": "We decide: which angle is acute.",
+  "steps": [
+   "Acute is less than 90°.",
+   "130° is more than 90°. 90° is a right angle.",
+   "So 50° is less than 90°. B is acute. Circle B."
+  ],
+  "why": "50° is less than a right angle, 90°.",
+  "say": [
+   "Acute is less than 90°.",
+   "50 is less than 90.",
+   "B is acute."
+  ],
+  "answer": "B."
+ }
+}

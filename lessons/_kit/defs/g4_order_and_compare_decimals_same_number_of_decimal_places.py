@@ -47,7 +47,7 @@ L = dict(
              work=choices(["flour", "sugar"]), a="sugar (0 hundredths are less than 4 hundredths)"),
         dict(prompt="Order the numbers in ascending order.", svg=cards(["0.538", "0.385", "0.853", "0.358"]),
              work=big("{B}, {B}, {B}, {B}"), a="0.358, 0.385, 0.538, 0.853"),
-        dict(prompt="Tiny says: “0.299 is greater than 0.312.” Is Tiny right?", svg=svg.speech("Tiny", "0.299 is greater|than 0.312", 170),
+        dict(prompt="Joud says: “0.299 is greater than 0.312.” Is Joud right?", svg=svg.speech("Joud", "0.299 is greater|than 0.312", 170),
              work=yes_no() + fr("{B} tenths are more than {B} tenths"), a="No. 3 tenths are more than 2 tenths, so 0.312 is greater."),
         dict(prompt="Use the number line. A = 3.628, B = 3.631, C = 3.639, D = 3.624. Write the numbers in descending order.", wide=True,
              svg=nline(3.62, 3.64, 20, dp=2, labels={0, 10, 20}, mid=10, letters={3.628: "A", 3.631: "B", 3.639: "C", 3.624: "D"}, w=700, fs=20),
@@ -93,7 +93,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Blank place value charts on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: compare 2 numbers from the greatest column. Leave the between-numbers problem (★★★) until comparing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.756 &gt; 0.719 and 0.4 = 0.40: compare from the left; a 0 at the end.</li><li>0.172, 0.209, 0.379, 0.693: order a set.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “0.299 is greater than 0.312.” “Do you agree? Explain.” (No: 3 tenths are more than 2 tenths.)</p>""",
+<h4>Show call</h4><p>Show Joud's “0.299 is greater than 0.312.” “Do you agree? Explain.” (No: 3 tenths are more than 2 tenths.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I look at the ___ column first.” “If the ___ are the same, I look at the next column.” “___ is greater because ___.”</p><h4>Support</h4><p>Blank place value charts, counters, number lines.</p>""",
 }
@@ -133,8 +133,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we order 4 decimals.", point="Compare the tenths first: 3, 3, 5, 8. Then the 2 numbers with 3 tenths: 0.358 &lt; 0.385.",
         say="“Ascending: smallest first.”", ell="Frame: “The smallest is ___. Next is ___.”", tier2="Write all 4 in one chart; cross out each one used.",
         watch="Ordering by the last digit. Response: “Tenths first, then hundredths.”", tools=[PV("0.358")]),
-    _gd(intro="In this problem we check Tiny.", point="2 tenths are less than 3 tenths, so 0.299 &lt; 0.312. The 9s do not matter.",
-        say="“Which column decides?”", student="“Tiny is not right. 3 tenths are more than 2 tenths.”", ell="Frame: “Tiny is not right because ___.”",
+    _gd(intro="In this problem we check Joud.", point="2 tenths are less than 3 tenths, so 0.299 &lt; 0.312. The 9s do not matter.",
+        say="“Which column decides?”", student="“Joud is not right. 3 tenths are more than 2 tenths.”", ell="Frame: “Joud is not right because ___.”",
         tier2="Shade both on decimal grids: 0.312 covers more.", watch="Agreeing because 299 &gt; 312 looks bigger. Response: “Start at the tenths.”",
         tools=[{"k": "decimalgrid", "shaded": 31}]),
     _gd(intro="In this problem we order numbers on a number line.", point="Numbers further right are greater: 3.639, 3.631, 3.628, 3.624.",

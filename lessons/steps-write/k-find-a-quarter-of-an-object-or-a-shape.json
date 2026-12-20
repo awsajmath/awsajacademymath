@@ -1,0 +1,371 @@
+{
+ "exit-0": {
+  "goal": "We find: how to split the rectangle into 4 equal parts and color a fourth.",
+  "steps": [
+   "Draw 1 line up and down through the middle.",
+   "Draw 1 line across through the middle.",
+   "Check: 4 parts, all the same size.",
+   "Color 1 part.",
+   "So 1 of the 4 equal parts is colored: a fourth."
+  ],
+  "why": "The rectangle has 4 equal parts and 1 is colored, so a fourth is colored.",
+  "say": [
+   "One fourth is 1",
+   "of 4 equal parts.",
+   "I make 4 equal parts.",
+   "I color 1."
+  ],
+  "answer": "The rectangle is split into 4 equal parts, and 1 part is colored.",
+  "note": "The answer key is empty; the answer (4 equal parts, 1 colored) is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is a fourth colored?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: the parts are the same size.",
+   "Count the colored parts: 1.",
+   "So circle Yes. 1 of 4 equal parts is colored."
+  ],
+  "why": "The shape has 4 equal parts and 1 is colored, so a fourth is colored.",
+  "say": [
+   "1 of 4 equal parts",
+   "is one fourth.",
+   "4 equal parts, 1 colored.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, a fourth is colored.",
+  "note": "The answer key is empty; the answer Yes is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how to split the circle into 4 equal parts with 2 lines.",
+  "steps": [
+   "Draw 1 line up and down through the middle.",
+   "Draw 1 line across through the middle.",
+   "Count the parts: 4.",
+   "Fold to check: the parts match.",
+   "So the 2 lines make 4 equal parts."
+  ],
+  "why": "Both lines go through the middle, so the 4 parts are the same size.",
+  "say": [
+   "2 lines through the middle",
+   "make 4 equal parts.",
+   "1 line up and down,",
+   "1 line across."
+  ],
+  "answer": "Draw 1 line up and down and 1 line across, both through the middle."
+ },
+ "ido-1": {
+  "goal": "We find: a fourth of the rectangle, and color it.",
+  "steps": [
+   "Count the strips: 4.",
+   "Check: the strips are the same size.",
+   "1 strip is one fourth (quarter).",
+   "Color 1 strip.",
+   "So 1 of the 4 equal strips is colored."
+  ],
+  "why": "The 4 strips are equal, so 1 strip is a fourth of the rectangle.",
+  "say": [
+   "The 4 strips are equal.",
+   "1 strip is one fourth.",
+   "I color 1 of the 4 strips."
+  ],
+  "answer": "Color any 1 of the 4 equal strips."
+ },
+ "pre-0": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "Touch each part once.",
+   "Count: 1, 2, 3, 4.",
+   "So the square has 4 equal parts."
+  ],
+  "why": "The square is split into 4 parts that are all the same size.",
+  "say": [
+   "I touch each part once.",
+   "There are 4 equal parts."
+  ],
+  "answer": "There are 4 equal parts."
+ },
+ "pre-1": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Look at each part.",
+   "Compare the middle part: it is bigger.",
+   "So circle No. The parts are not equal."
+  ],
+  "why": "The middle part is bigger than the others, so the parts are not the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "The middle part is bigger.",
+   "I circle No."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "pre-2": {
+  "goal": "We decide: is a fourth colored?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: the parts are the same size.",
+   "Count the colored parts: 1.",
+   "So circle Yes. A fourth is colored."
+  ],
+  "why": "The circle has 4 equal parts and 1 is colored, so a fourth is colored.",
+  "say": [
+   "1 of 4 equal parts",
+   "is one fourth.",
+   "4 equal parts, 1 colored.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, a fourth is colored."
+ },
+ "wedo-0": {
+  "goal": "We find: how to split the pizza into fourths.",
+  "steps": [
+   "Fourths means 4 equal parts.",
+   "Draw 1 line up and down through the middle.",
+   "Draw 1 line across through the middle.",
+   "Count the equal parts: 4.",
+   "So the pizza is split into fourths."
+  ],
+  "why": "2 lines through the middle make 4 equal parts, and 4 equal parts are fourths.",
+  "say": [
+   "A pizza is a circle.",
+   "2 lines through the middle",
+   "make fourths.",
+   "I see 4 equal parts."
+  ],
+  "answer": "2 lines through the middle split the pizza into 4 equal parts."
+ },
+ "wedo-1": {
+  "goal": "We find: a fourth of the square, and color it.",
+  "steps": [
+   "Count the triangles: 4.",
+   "Check: the triangles are the same size.",
+   "1 triangle is one fourth.",
+   "Color 1 triangle.",
+   "So 1 of the 4 equal triangles is colored."
+  ],
+  "why": "The 4 triangles are equal, so 1 triangle is a fourth of the square.",
+  "say": [
+   "The 4 triangles are equal.",
+   "1 triangle is one fourth.",
+   "I color 1 of the 4 triangles."
+  ],
+  "answer": "Color any 1 of the 4 triangles."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Hamad right that all 4 colored parts are a fourth?",
+  "steps": [
+   "Count the parts: 4.",
+   "Count the colored parts: 4.",
+   "A fourth is only 1 part.",
+   "All 4 parts is the whole.",
+   "So circle False. Hamad colored the whole."
+  ],
+  "why": "Hamad colored all 4 parts, which is the whole, and a fourth is only 1 part.",
+  "say": [
+   "One fourth is only",
+   "1 of the 4 parts.",
+   "Hamad colored the whole.",
+   "I circle False."
+  ],
+  "answer": "Circle False, because Hamad colored the whole, not a fourth."
+ },
+ "wedo-3": {
+  "goal": "We decide: is a fourth colored, and are the parts equal?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check the size: one part is bigger.",
+   "The parts are not equal, so 1 part is not a fourth.",
+   "So circle No and not equal."
+  ],
+  "why": "The 4 parts are not the same size, so 1 part is not a fourth.",
+  "say": [
+   "The parts are not equal,",
+   "so it is not a fourth.",
+   "I circle No",
+   "and not equal."
+  ],
+  "answer": "No, a fourth is not colored, because the parts are not equal."
+ },
+ "youdo-0": {
+  "goal": "We find: a fourth of the circle, and color it.",
+  "steps": [
+   "Count the parts: 4.",
+   "Check: the parts are the same size.",
+   "Color 1 part.",
+   "So 1 of the 4 equal parts is colored."
+  ],
+  "why": "The circle has 4 equal parts, so 1 part is a fourth.",
+  "say": [
+   "1 of 4 equal parts",
+   "is one fourth.",
+   "I color 1 of the 4 parts."
+  ],
+  "answer": "Color 1 of the 4 equal parts."
+ },
+ "youdo-1": {
+  "goal": "We find: a fourth of the square, and color it.",
+  "steps": [
+   "Count the small squares: 4.",
+   "Check: they are the same size.",
+   "Color 1 small square.",
+   "So 1 of the 4 equal parts is colored."
+  ],
+  "why": "The big square has 4 equal small squares, so 1 small square is a fourth.",
+  "say": [
+   "1 small square is",
+   "one fourth of the big square.",
+   "I color 1 of the 4 parts."
+  ],
+  "answer": "Color 1 of the 4 small squares."
+ },
+ "youdo-2": {
+  "goal": "We find: how to split the sandwich into fourths.",
+  "steps": [
+   "Fourths means 4 equal parts.",
+   "Draw 1 line up and down through the middle.",
+   "Draw 1 line across through the middle.",
+   "Count the equal parts: 4.",
+   "So the sandwich is split into fourths."
+  ],
+  "why": "2 lines through the middle make 4 equal parts, so each part is a fourth.",
+  "say": [
+   "2 lines through the middle",
+   "make 4 equal parts.",
+   "I see 4 equal parts."
+  ],
+  "answer": "2 lines through the middle split the sandwich into 4 equal parts."
+ },
+ "youdo-3": {
+  "goal": "We decide: which shape shows a fourth?",
+  "steps": [
+   "Look at A: the parts are not equal. No.",
+   "Look at B: 4 equal parts, 1 colored. Yes.",
+   "Look at C: 2 parts. That is a half. No.",
+   "So A no, B yes, C no. Circle B."
+  ],
+  "why": "Only B has 4 equal parts with 1 colored; A is not equal and C shows a half.",
+  "say": [
+   "1 of 4 equal parts",
+   "is one fourth.",
+   "C shows a half.",
+   "I circle B."
+  ],
+  "answer": "B shows a fourth, so circle B."
+ },
+ "youdo-4": {
+  "goal": "We find: how to split the chocolate bar into fourths.",
+  "steps": [
+   "Fourths means 4 equal parts.",
+   "Draw 1 line in the middle: 2 equal parts.",
+   "Draw 1 line in the middle of each part.",
+   "Check: 4 strips, all the same size.",
+   "So 3 lines split the bar into 4 equal strips."
+  ],
+  "why": "The 3 lines make 4 strips of the same size, and 4 equal parts are fourths.",
+  "say": [
+   "4 equal strips make fourths.",
+   "3 lines make 4 equal strips."
+  ],
+  "answer": "Draw 3 lines to make 4 equal strips (or 2 lines, 1 each way, to make 4 equal parts)."
+ },
+ "youdo-5": {
+  "goal": "We find: a fourth of the triangle, and color it.",
+  "steps": [
+   "Count the small triangles: 4.",
+   "Look at the middle triangle: it is upside down.",
+   "Turn it in your head: it is the same size.",
+   "Color 1 triangle.",
+   "So 1 of the 4 equal triangles is colored."
+  ],
+  "why": "All 4 triangles are the same size, even the upside-down one, so 1 triangle is a fourth.",
+  "say": [
+   "The middle triangle is upside down,",
+   "but the same size.",
+   "I color 1 of the 4 triangles."
+  ],
+  "answer": "Color 1 of the 4 small triangles."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 different ways to show a fourth.",
+  "steps": [
+   "Square 1: draw 2 lines through the middle, up and across.",
+   "Check: 4 equal small squares.",
+   "Square 2: draw 2 lines corner to corner.",
+   "Check: 4 equal triangles.",
+   "Color 1 part in each square.",
+   "So both squares show a fourth: 1 of 4 equal parts."
+  ],
+  "why": "Each square has 4 equal parts with 1 colored, so both show a fourth, in 2 different ways.",
+  "say": [
+   "A fourth can look different.",
+   "It is 1 of 4 equal parts.",
+   "4 squares or 4 triangles.",
+   "I color 1 in each."
+  ],
+  "answer": "For example, color 1 of 4 small squares in one square and 1 of 4 triangles in the other."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Majid right, and are the parts equal?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check the size: the parts are not the same.",
+   "Not equal parts are not fourths.",
+   "So circle False and not equal."
+  ],
+  "why": "Majid's 4 parts are not the same size, so 1 part is not a fourth.",
+  "say": [
+   "4 parts, but not equal,",
+   "is not a fourth.",
+   "I circle False",
+   "and not equal."
+  ],
+  "answer": "Circle False and not equal, because Majid's parts are not equal."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 4 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6, 7, 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "4 + 4 is a double. 4 and 4 more make 8.",
+  "say": [
+   "4 and 4 is a double.",
+   "I count them all.",
+   "4 + 4 = 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top line goes further.",
+   "So circle the top line. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "I line up the starts.",
+   "I look at the ends."
+  ],
+  "answer": "The top line is longer."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is bigger, 12 or 15.",
+  "steps": [
+   "Line up 12 dots and 15 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 15 dots have no partner.",
+   "15 is more than 12.",
+   "So 15 is the bigger number. Circle 15."
+  ],
+  "why": "The row with dots left over has more, so 15 is bigger.",
+  "say": [
+   "Match each dot.",
+   "15 has dots left over.",
+   "15 is bigger than 12."
+  ],
+  "answer": "15 is bigger than 12. Circle 15."
+ }
+}

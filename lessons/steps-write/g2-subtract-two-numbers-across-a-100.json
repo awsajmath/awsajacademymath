@@ -1,0 +1,287 @@
+{
+ "warm-0": {
+  "goal": "We find: 90 − 40 = ?",
+  "steps": [
+   "90 is 9 tens. 40 is 4 tens.",
+   "Think 9 − 4 = 5.",
+   "5 tens is 50.",
+   "So 90 − 40 = 50."
+  ],
+  "why": "9 − 4 = 5, so 9 tens − 4 tens = 5 tens.",
+  "say": [
+   "90 is 9 tens.",
+   "40 is 4 tens.",
+   "9 − 4 = 5.",
+   "90 − 40 = 50."
+  ],
+  "answer": "90 − 40 = 50."
+ },
+ "pre-1": {
+  "goal": "We find: the missing part in 537 = 400 + ? + 7.",
+  "steps": [
+   "400 uses 4 of the 5 hundreds. Exchange the last one for 10 tens.",
+   "10 tens and 3 tens make 13 tens.",
+   "So 537 = 400 + 130 + 7."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 13 tens."
+  ],
+  "answer": "The missing part is 130. 537 = 400 + 130 + 7."
+ },
+ "warm-1": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
+ },
+ "warm-2": {
+  "goal": "We find: 50 dh − 20 dh = ?",
+  "steps": [
+   "Start at 50 dh. That is 5 tens.",
+   "Take away 20 dh. That is 2 tens.",
+   "So 5 tens − 2 tens = 3 tens. 50 dh − 20 dh = 30 dh."
+  ],
+  "why": "5 − 2 = 3. 5 tens − 2 tens = 3 tens.",
+  "say": [
+   "5 tens take 2 tens.",
+   "3 tens.",
+   "30 dh."
+  ],
+  "answer": "30 dh"
+ },
+ "youdo-3": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 723 and 157.",
+   "Draw a Take away bar. The whole is 723. 157 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 723 − 157.",
+   "Write 723 − 157 in columns. Start with the ones. Exchange when you need to.",
+   "So 723 − 157 = 566. 566 books are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 157 + 566 = 723.",
+  "say": [
+   "A part is missing.",
+   "723 − 157 = 566.",
+   "566 books are left."
+  ],
+  "answer": "723 − 157 = 566 books."
+ },
+ "youdo-7": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 852, 167 and 245.",
+   "Draw a Take away bar. The whole is 852. 167 and 245 go away. The part that is left is the ? box.",
+   "Step 1: take away 167: 852 − 167 = 685.",
+   "Step 2: take away 245 from 685.",
+   "So 685 − 245 = 440. 440 dates are left."
+  ],
+  "why": "Each part that goes away comes off the whole, one at a time.",
+  "say": [
+   "Step 1: 852 − 167 = 685.",
+   "Step 2: 685 − 245 = 440.",
+   "440 dates are left."
+  ],
+  "answer": "852 − 167 = 685. 685 − 245 = 440 dates left."
+ },
+ "warm-3": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Count the faces at the back too.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "Add the 2 numbers.",
+   "So 2 + 4 = 6. A cube has 6 faces."
+  ],
+  "why": "Counting in parts, hidden faces too, counts each face once.",
+  "say": [
+   "Top and bottom, then around.",
+   "2 + 4 = 6.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "exit-0": {
+  "goal": "We find: 418 − 153.",
+  "steps": [
+   "Write 418 over 153, ones under ones.",
+   "Ones: 8 − 3 = 5.",
+   "Tens: 1 is less than 5. Exchange 1 hundred for 10 tens.",
+   "Now 3 hundreds and 11 tens. 11 − 5 = 6.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 418 − 153 = 265."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "11 − 5 = 6.",
+   "418 − 153 = 265."
+  ],
+  "answer": "Exchange: 3 hundreds and 11 tens. 418 − 153 = 265.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 326 − 134.",
+  "steps": [
+   "Write 326 over 134, ones under ones.",
+   "Ones: 6 − 4 = 2.",
+   "Tens: 2 is less than 3. Exchange 1 hundred for 10 tens.",
+   "Now 2 hundreds and 12 tens. 12 − 3 = 9.",
+   "Hundreds: 2 − 1 = 1.",
+   "So 326 − 134 = 192."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "12 − 3 = 9.",
+   "326 − 134 = 192."
+  ],
+  "answer": "Exchange: 2 hundreds and 12 tens. 326 − 134 = 192."
+ },
+ "pre-2": {
+  "goal": "We find: 451 − 325.",
+  "steps": [
+   "Write 451 over 325, ones under ones.",
+   "Ones: 1 is less than 5. Exchange 1 ten: 11 − 5 = 6.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "Hundreds: 4 − 3 = 1.",
+   "So 451 − 325 = 126."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 5 = 6.",
+   "451 − 325 = 126."
+  ],
+  "answer": "451 − 325 = 126."
+ },
+ "wedo-0": {
+  "goal": "We find: 444 − 262.",
+  "steps": [
+   "Write 444 over 262, ones under ones.",
+   "Ones: 4 − 2 = 2.",
+   "Tens: 4 is less than 6. Exchange 1 hundred for 10 tens.",
+   "Now 3 hundreds and 14 tens. 14 − 6 = 8.",
+   "Hundreds: 3 − 2 = 1.",
+   "So 444 − 262 = 182."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "14 − 6 = 8.",
+   "444 − 262 = 182."
+  ],
+  "answer": "Exchange: 3 hundreds and 14 tens. 444 − 262 = 182."
+ },
+ "wedo-2": {
+  "goal": "We find: 834 − 157.",
+  "steps": [
+   "Write 834 over 157, ones under ones.",
+   "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",
+   "Tens: 3 is now 2. 2 is less than 5.",
+   "Exchange 1 hundred for 10 tens: 12 − 5 = 7.",
+   "Hundreds: 8 is now 7. 7 − 1 = 6.",
+   "So 834 − 157 = 677."
+  ],
+  "why": "Each time a column was too small, we exchanged 1 from the next column. The number stays the same.",
+  "say": [
+   "I exchange two times.",
+   "A ten, then a hundred.",
+   "834 − 157 = 677."
+  ],
+  "answer": "2 exchanges: a ten, then a hundred. 834 − 157 = 677."
+ },
+ "youdo-0": {
+  "goal": "We find: 514 − 241.",
+  "steps": [
+   "Write 514 over 241, ones under ones.",
+   "Ones: 4 − 1 = 3.",
+   "Tens: 1 is less than 4. Exchange 1 hundred for 10 tens.",
+   "Now 4 hundreds and 11 tens. 11 − 4 = 7.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 514 − 241 = 273."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "11 − 4 = 7.",
+   "514 − 241 = 273."
+  ],
+  "answer": "Exchange: 4 hundreds and 11 tens. 514 − 241 = 273.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 745 − 372.",
+  "steps": [
+   "Write 745 over 372, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 4 is less than 7. Exchange 1 hundred for 10 tens.",
+   "Now 6 hundreds and 14 tens. 14 − 7 = 7.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 745 − 372 = 373."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "14 − 7 = 7.",
+   "745 − 372 = 373."
+  ],
+  "answer": "Exchange: 6 hundreds and 14 tens. 745 − 372 = 373."
+ },
+ "youdo-2": {
+  "goal": "We find: 836 − 396.",
+  "steps": [
+   "Write 836 over 396, ones under ones.",
+   "Ones: 6 − 6 = 0.",
+   "Tens: 3 is less than 9. Exchange 1 hundred for 10 tens.",
+   "Now 7 hundreds and 13 tens. 13 − 9 = 4.",
+   "Hundreds: 7 − 3 = 4.",
+   "So 836 − 396 = 440."
+  ],
+  "why": "There were not enough tens, so we exchanged 1 hundred for 10 tens. The number stays the same.",
+  "say": [
+   "Not enough tens.",
+   "Exchange 1 hundred for 10 tens.",
+   "13 − 9 = 4.",
+   "836 − 396 = 440."
+  ],
+  "answer": "Exchange: 7 hundreds and 13 tens. 836 − 396 = 440."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Ali has.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 528 and 163.",
+   "Draw a Compare bar. Hamad’s bar is 528. Ali’s bar is 163 shorter. Ali’s bar is the ? box.",
+   "Ali has 163 fewer: 528 − 163.",
+   "Write 528 − 163 in columns. Start with the ones. Exchange when you need to.",
+   "So 528 − 163 = 365. Ali has 365 stickers."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 163 + 365 = 528.",
+  "say": [
+   "A part is missing.",
+   "528 − 163 = 365.",
+   "Ali has 365 stickers."
+  ],
+  "answer": "Ali has 365 stickers."
+ }
+}

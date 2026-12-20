@@ -94,10 +94,10 @@
   {
    "n": 11,
    "say": "Check if the whole is 10 or 100.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Maha right?",
    "look_for": {
     "right": "No. Each part is 10%: 60%.",
-    "mistake": "Agrees with Tiny: writes 6%."
+    "mistake": "Agrees with Maha: writes 6%."
    }
   },
   {
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Check if the whole is 10 or 100.",
-   "ask": "Is Huan right?",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "No. 7 parts are 70%.",
-    "mistake": "Agrees with Huan: writes 7%."
+    "mistake": "Agrees with Hamad: writes 7%."
    }
   }
  ]

@@ -108,7 +108,7 @@ L = dict(
              a=f"8 {M} 5 = 3 (or 8 {M} 3 = 5)"),
         dict(stars=3, prompt="Write 2 subtractions.", svg=pw_small(9, [6, 3]), work=sub() + sub(),
              a=f"9 {M} 6 = 3 and 9 {M} 3 = 6"),
-        dict(stars=3, prompt=f"Circle True or False. Tiny writes 2 {M} 5 = 3.", svg=pw_small(5, [2, 3], r=40, fs=34),
+        dict(stars=3, prompt=f"Circle True or False. Wafa writes 2 {M} 5 = 3.", svg=pw_small(5, [2, 3], r=40, fs=34),
              work=TF + sub("{B}", 2, 3), a=f"False. The whole comes first: 5 {M} 2 = 3"),
     ],
     exit=[
@@ -139,7 +139,7 @@ L["guide"] = {
     "We Do": f"""<h4>Partner talk</h4><p>Hide-a-part with counters: A shows the whole, hides a part in one hand. B says “___ minus ___ is ___.” Open to check. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Puts the part first (3 {M} 5):</b> point to the model: “Whole {M} part = part.”</li><li><b>Recounts every time:</b> “Use the bond: 6 is 4 and 2.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep part-whole mats and counters on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: read the minus sign and write whole minus part from a model (★ and ★★). Leave the 2 subtractions and Tiny's true or false until writing one subtraction is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read the minus sign and write whole minus part from a model (★ and ★★). Leave the 2 subtractions and Wafa's true or false until writing one subtraction is secure.</p>""",
     "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 {M} 2 = 4. Shows: reads {M} and finds the part.</li><li>Whole 5, part 3: 5 {M} 3 = 2. Shows: the whole goes first.</li></ul>
 <h4>Show call</h4><p>Show a model: whole 7, parts 2 and 5. “Write 2 subtraction sentences.” (7 {M} 2 = 5, 7 {M} 5 = 2: the whole first.)</p>""",
     "Sheet": f"""<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -234,7 +234,7 @@ for p, g in zip(L["youdo"], [
         point="★★★ One model, 2 subtractions: take away either part.", tell="“Both start with 9.”", ell="Frame: “9 minus 6 is 3. 9 minus 3 is 6.”",
         tier2="9 counters: cover 6, then cover 3.", watch=f"Writing 6 {M} 9. Response: “The whole comes first.”",
         reveals="Sees both parts as answers. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny's subtraction.", steps=["Find the whole: 5.", "Tiny starts with 2: wrong.", "Circle False.", f"Write 5 {M} 2 = 3."],
+    _gd(intro="In this problem we check Wafa's subtraction.", steps=["Find the whole: 5.", "Wafa starts with 2: wrong.", "Circle False.", f"Write 5 {M} 2 = 3."],
         tools=[PW(5, [2, 3]), {"k": "counters", "n": 5}],
         point=f"★★★ {M} is not like +: the order matters.", tell="“Check: is the whole first?”", ell="Forced choice: “True or false?” then “False, because the whole comes first.”",
         tier2="Give 2 counters: try to take 5 away.", watch="Circling True (2, 5 and 3 are the right numbers). Response: “Right numbers, wrong order. Which is the whole?”",
@@ -315,7 +315,7 @@ add_support(L, {
         S(["Put 9 counters on a mat: 6 and 3.", "Cover 6: 3 are left. Cover 3: 6 are left."], ["Draw 9 dots: 6 red, 3 blue.", "Write 9 − 6 = 3 and 9 − 3 = 6."],
           "“Both start with the whole, 9. Take away either part.”", [PW(9, [6, 3]), DC(6, 3)]),
         S(["Hold 2 counters. Try to take 5 away: you cannot.", "Hold 5 counters. Take 2 away: 3 are left."], ["Draw the model 5, 2, 3.", "Ring the whole. Write it first: 5 − 2 = 3."],
-          "“Tiny has the right numbers in the wrong order. The whole comes first.”", [PW(5, [2, 3]), BM(5, 2)]),
+          "“Wafa has the right numbers in the wrong order. The whole comes first.”", [PW(5, [2, 3]), BM(5, 2)]),
     ],
     "exit": [
         C(6, 2, "“6 minus 2 is 4.”"),

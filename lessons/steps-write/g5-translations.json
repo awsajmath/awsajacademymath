@@ -1,0 +1,230 @@
+{
+ "warm-1": {
+  "goal": "We find: 7 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 7 m = 7 × 100 = 700 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 700 ÷ 100 = 7.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "7 m = 700 cm."
+  ],
+  "answer": "7 m = 700 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (1, 4): 1 right, 4 up. The move starts here.",
+   "Right changes the x-coordinate: 1 + 3 = 4.",
+   "Down changes the y-coordinate: 4 − 6 = −2. Count down past 0.",
+   "So the new coordinates are (4, −2)."
+  ],
+  "why": "Right and left change only x; up and down change only y.",
+  "say": [
+   "Right changes x.",
+   "Down changes y.",
+   "The new point is (4, −2)."
+  ],
+  "answer": "(4, −2)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many squares right and down from (−1, 2) to (3, −1).",
+  "steps": [
+   "Right or left: count across the x-axis from −1 to 3. That is 4 right.",
+   "Up or down: count from 2 to −1. That is 3 down.",
+   "So the move is 4 squares right and 3 squares down."
+  ],
+  "why": "The change in x is the move across; the change in y is the move up or down.",
+  "say": [
+   "I count x, then y.",
+   "−1 to 3 is right.",
+   "2 to −1 is down."
+  ],
+  "answer": "4 squares right and 3 squares down",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the new vertices of the triangle.",
+  "steps": [
+   "Each vertex moves 4 right and 3 down.",
+   "4 right: add 4 to each x-coordinate. −4 + 4. −2 + 4.",
+   "3 down: take away 3 from each y-coordinate. 1 − 3. 4 − 3.",
+   "So the new vertices are (0, −2), (2, −2), (0, 1)."
+  ],
+  "why": "Every vertex moves the same way, so the triangle keeps its size and faces the same way.",
+  "say": [
+   "Every vertex moves.",
+   "4 right and 3 down.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (0, −2), (2, −2), (0, 1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: the new coordinates after the move.",
+  "steps": [
+   "Find (2, 3): 2 right, 3 up. The move starts here.",
+   "Right changes the x-coordinate: 2 + 4 = 6.",
+   "Down changes the y-coordinate: 3 − 5 = −2. Count down past 0.",
+   "So the new coordinates are (6, −2)."
+  ],
+  "why": "Right and left change only x; up and down change only y.",
+  "say": [
+   "Right and left change x.",
+   "Up and down change y.",
+   "The new point is (6, −2)."
+  ],
+  "answer": "(6, −2)"
+ },
+ "wedo-1": {
+  "goal": "We find: the new vertices of the rectangle.",
+  "steps": [
+   "Each vertex moves 3 left and 2 up.",
+   "3 left: take away 3 from each x-coordinate. 1 − 3. 4 − 3.",
+   "2 up: add 2 to each y-coordinate. −4 + 2. −2 + 2.",
+   "So the new vertices are (−2, −2), (1, −2), (1, 0), (−2, 0)."
+  ],
+  "why": "Every vertex moves the same way, so the rectangle keeps its size and faces the same way.",
+  "say": [
+   "Every vertex moves.",
+   "3 left and 2 up.",
+   "Same shape, same size."
+  ],
+  "answer": "New vertices (−2, −2), (1, −2), (1, 0), (−2, 0)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many squares right from P to Q.",
+  "steps": [
+   "Start at P. Do not count P.",
+   "Count the squares right until you reach Q: 5.",
+   "So from P to Q is 5 squares right."
+  ],
+  "why": "Q is level with P, so the only move is right.",
+  "say": [
+   "Count the jumps.",
+   "P to Q is 5 right."
+  ],
+  "answer": "5 squares right",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the new coordinates of A after the move.",
+  "steps": [
+   "Find A: 1 right, 4 up. A is (1, 4).",
+   "There is no move right or left. The x-coordinate stays 1.",
+   "Down changes the y-coordinate: 4 − 3 = 1.",
+   "So the new coordinates are (1, 1)."
+  ],
+  "why": "A move down changes only y, and down makes it smaller.",
+  "say": [
+   "Down changes y.",
+   "x stays the same.",
+   "The new point is (1, 1)."
+  ],
+  "answer": "(1, 1)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the new vertices of the triangle.",
+  "steps": [
+   "Each vertex moves 6 left.",
+   "6 left: take away 6 from each x-coordinate. 1 − 6. 2 − 6. 3 − 6.",
+   "There is no move up or down. Each y-coordinate stays the same.",
+   "So the new vertices are (−5, 1), (−4, 5), (−3, 4)."
+  ],
+  "why": "Every vertex moves the same way, so the triangle keeps its size and faces the same way.",
+  "say": [
+   "Every vertex moves 6 left.",
+   "y stays the same."
+  ],
+  "answer": "New vertices (−5, 1), (−4, 5), (−3, 4)",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the move from shape A to shape B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right until you are under that vertex of B: 5.",
+   "Then count the squares up to the vertex of B: 4.",
+   "So from A to B: 5 squares right and 4 squares up."
+  ],
+  "why": "Every vertex moves the same way, so one pair of matching vertices shows the whole move.",
+  "say": [
+   "Use the same vertex.",
+   "Count right, then up.",
+   "5 right and 4 up."
+  ],
+  "answer": "5 squares right and 4 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the new vertices of the shape.",
+  "steps": [
+   "Each vertex moves 3 right and 4 down.",
+   "3 right: add 3 to each x-coordinate. −5 + 3. −1 + 3.",
+   "4 down: take away 4 from each y-coordinate. 5 − 4. 1 − 4. 2 − 4. 4 − 4.",
+   "So the new vertices are (−2, 1), (−2, −3), (2, −2), (2, 0)."
+  ],
+  "why": "Every vertex moves the same way, so the shape keeps its size and faces the same way.",
+  "say": [
+   "Every vertex moves.",
+   "3 right and 4 down.",
+   "One vertex at a time."
+  ],
+  "answer": "New vertices (−2, 1), (−2, −3), (2, −2), (2, 0)"
+ },
+ "warm-3": {
+  "goal": "We find: 4,750 + 2,368.",
+  "steps": [
+   "Write 4,750 and 2,368 in a chart, ones under ones.",
+   "Ones: 0 + 8 = 8.",
+   "Tens: 5 + 6 = 11. Write 1, exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 3 + the exchanged 1 = 11. Write 1, exchange 1 thousand.",
+   "Thousands: 4 + 2 + the exchanged 1 = 7.",
+   "So 4,750 + 2,368 = 7,118."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange two times.",
+   "4,750 + 2,368 = 7,118."
+  ],
+  "answer": "4,750 + 2,368 = 7,118."
+ },
+ "ido-0": {
+  "goal": "We find: how P moves to Q.",
+  "steps": [
+   "Start at P. Count the squares right until you are under Q: 5.",
+   "Then count the squares up to Q: 2.",
+   "So P moves 5 squares right and 2 squares up to Q."
+  ],
+  "why": "Right or left changes x and up or down changes y, so we count each way.",
+  "say": [
+   "Count right first.",
+   "Then count up.",
+   "5 right, 2 up."
+  ],
+  "answer": "5 squares right and 2 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

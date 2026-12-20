@@ -44,8 +44,8 @@ L = dict(
              notes="ASK: 'How many rows are yellow? 5 tens: 50. How many white? 50.' Partners say: 'If 5 + 5 = 10, then 50 + 50 = 100.'"),
         dict(prompt="How many more to make 100?", svg=rek(9, r=11), work=eq("90 + {B} = 100"), a="10",
              notes="ASK: 'What goes with 9 to make 10? 1. So 90 + 10 = 100.' Count the white row to check: 1 row is 10."),
-        dict(prompt="Tiny says: “3 + 7 = 10, so 30 + 7 = 100.” What mistake has Tiny made?", work=lines(1) + eq("30 + {B} = 100"),
-             a="Tiny only made one number into tens. 30 + 70 = 100.",
+        dict(prompt="Ebtisam says: “3 + 7 = 10, so 30 + 7 = 100.” What mistake has Ebtisam made?", work=lines(1) + eq("30 + {B} = 100"),
+             a="Ebtisam only made one number into tens. 30 + 70 = 100.",
              notes="ASK: 'Is 30 + 7 really 100? It is 37!' SAY: 'Both numbers become tens: 30 and 70.' Build it with rods to check."),
         dict(prompt="Which is NOT a bond to 100? Circle it.", work=choices(["30 + 70", "60 + 40", "20 + 90"]), a="20 + 90 (2 + 9 is 11, not 10)",
              notes="Partners check each one with the bond to 10: 3 + 7, 6 + 4, 2 + 9. ASK: 'Which bond is not 10?' 2 + 9 = 11, so 20 + 90 = 110."),
@@ -58,7 +58,7 @@ L = dict(
         dict(stars=2, prompt="Use the bond to 10.", work=eqs("{S} + {S} = 10, so", "{S} + {S} = 100.", "{S} + {S} = 10, so", "{S} + {S} = 100."), a="Any 2, e.g. 6 + 4 = 10, 60 + 40 = 100 · 9 + 1 = 10, 90 + 10 = 100"),
         dict(stars=2, prompt="Complete the pattern. What do you notice?", work=eqs("10 + 90 = 100", "20 + {B} = 100", "30 + {B} = 100", "40 + {B} = 100"),
              a="80 · 70 · 60: one number goes up 10, the other goes down 10."),
-        dict(stars=3, prompt="Tiny says: “6 + 40 = 100.” Is Tiny right?", svg=tens2(6, 4, s=12), work=yes_no() + eq("{B} + 40 = 100"),
+        dict(stars=3, prompt="Hamad says: “6 + 40 = 100.” Is Hamad right?", svg=tens2(6, 4, s=12), work=yes_no() + eq("{B} + 40 = 100"),
              a="No. 6 + 40 = 46. 60 + 40 = 100."),
         dict(stars=3, prompt="Write 3 different bonds to 100. Use tens.", work=eqs("{B} + {B} = 100", "{B} + {B} = 100", "{B} + {B} = 100"),
              a="Any 3, e.g. 10 + 90, 50 + 50, 70 + 30"),
@@ -75,7 +75,7 @@ L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 2 · Step 4 · Bonds to 1
 L["guide_url"] = "https://drive.google.com/file/d/1kIhrqwlOv6lI-0DiyPoPPbIAJj2V_TMZ/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A bond to 10 gives a bond to 100 in tens: “If 3 + 7 = 10, then 30 + 70 = 100.”</p>
-<div class="dnm"><b>Do not miss:</b> same digits, now counting tens. BOTH numbers become tens: 30 + 7 is not 100. Tiny's 2 + 80 = 100 is wrong.</div>
+<div class="dnm"><b>Do not miss:</b> same digits, now counting tens. BOTH numbers become tens: 30 + 7 is not 100. Ebtisam's 2 + 80 = 100 is wrong.</div>
 <h4>Key model</h4><p>Tens rods to 100, then the 100-bead rekenrek (100 stays whole and visible).</p>
 <h4>Avoid</h4><p>Bonds to 100 that are not tens (45 + 55): later.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: time, data, length, shapes.</p>""",
@@ -91,7 +91,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens rods and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the bond off rods and the rekenrek, and ___ + ___ = 100. Leave the pattern and own bonds (★★★) until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40 + 60 = 100, 4 tens + 6 tens. Shows: reads and states the tens bond.</li><li>80 + 20 = 100. Shows: maps the bond to 10 to 100 with reasons.</li></ul>
-<h4>Show call</h4><p>Tiny says: “2 + 8 = 10, so 2 + 80 = 100.” “Do you agree? Fix it.” (No: 20 + 80 = 100.)</p>""",
+<h4>Show call</h4><p>Ebtisam says: “2 + 8 = 10, so 2 + 80 = 100.” “Do you agree? Fix it.” (No: 20 + 80 = 100.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ + ___ = 10, then ___ + ___ = 100.”</p><h4>Support</h4><p>Tens rods, a rekenrek or hundred square, a bonds to 10 strip.</p>""",
 }
@@ -120,8 +120,8 @@ for p, g in zip(L["wedo"], [
         tier2="Count the yellow rows with a finger.", watch="Writing 5 + 5. Response: “Each row is 10.”"),
     _gd(point="How many more tens to 100.", say="“What goes with 9 to make 10?”", student="“90 + 10 = 100.”", ell="Frame: “9 and 1 make 10.”",
         tier2="Count the white row.", watch="Writing 1. Response: “1 row of 10 is 10.”"),
-    _gd(point="Both numbers must be tens.", say="“Is 30 + 7 really 100?”", student="“Tiny made only 30 into tens. It is 30 + 70.”",
-        ell="Frame: “Tiny is wrong because ___.”", tier2="Build 30 + 7 with base 10: it is 37.", watch="Agreeing with Tiny. Response: “Build it. Count it.”"),
+    _gd(point="Both numbers must be tens.", say="“Is 30 + 7 really 100?”", student="“Ebtisam made only 30 into tens. It is 30 + 70.”",
+        ell="Frame: “Ebtisam is wrong because ___.”", tier2="Build 30 + 7 with base 10: it is 37.", watch="Agreeing with Ebtisam. Response: “Build it. Count it.”"),
     _gd(point="Check each with its bond to 10.", say="“Which bond is not 10?”", student="“2 + 9 = 11, so 20 + 90 is not 100.”", ell="Teach “NOT”: shake head.",
         tier2="Write the ones bond under each.", watch="Circling 60 + 40 (order). Response: “6 + 4 is 10. Order does not matter.”"),
 ]): p["guide"] = g
@@ -141,8 +141,8 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Pattern: one up 10, one down 10.", ell="Teach “goes up” and “goes down” with hands.", tier2="Use the rekenrek: move one row each time.",
         steps="1. 20 + ? : bond for 2 is 8, so 80. 2. Then 70. 3. Then 60.", tell="“What changes? What stays 100?”",
         watch="Writing 90 again. Response: “2 + 9 is not 10.”"),
-    _gd(point="★★★ Spot the error: 6 is not 60.", ell="Frame: “Tiny is wrong. 6 + 40 is 46.”", tier2="Build 6 + 40 with base 10.",
-        steps="1. 6 + 40 = 46, not 100. 2. Circle No. 3. 60 + 40 = 100.", tell="“Is 6 a ten?”", watch="Agreeing with Tiny. Response: “Count it: 40, 41 ... 46.”",
+    _gd(point="★★★ Spot the error: 6 is not 60.", ell="Frame: “Hamad is wrong. 6 + 40 is 46.”", tier2="Build 6 + 40 with base 10.",
+        steps="1. 6 + 40 = 46, not 100. 2. Circle No. 3. 60 + 40 = 100.", tell="“Is 6 a ten?”", watch="Agreeing with Hamad. Response: “Count it: 40, 41 ... 46.”",
         reveals="Knows both numbers must be tens. Skip if overloaded."),
     _gd(point="★★★ Find bonds yourself.", ell="Frame: “___ + ___ = 100.”", tier2="Allow the rekenrek.", steps="1. Think of a bond to 10. 2. Make both numbers tens. 3. Do 3 different ones.",
         tell="“Make each bond different.”", watch="Writing 50 + 50 three times. Response: “Can you find a new one?”", reveals="Works systematically. Skip if overloaded."),
@@ -176,10 +176,10 @@ finish(L, "In this lesson we will use bonds to 10 to find bonds to 100. We use t
        "Read every box aloud. Let students point first. Help: a ten frame for 7 + 3; count the rods in 10s; touch each rod, then each cube; 4 cubes and 4 more for double 4.",
        dict(prereq=["In this problem we find the bond to 10 for 3.", "In this problem we see that 1 ten is 10 ones.", "In this problem we count in tens to 100."],
             ido=["In this problem we see 3 + 7 = 10 and 30 + 70 = 100.", "In this problem we see 1 + 9 = 10 and 10 + 90 = 100.", "In this problem we find 70 + ___ = 100."],
-            wedo=["In this problem we write the bond to 100 on the hundred square.", "In this problem we find 90 + ___ = 100.", "In this problem we find Tiny's mistake.",
+            wedo=["In this problem we write the bond to 100 on the hundred square.", "In this problem we find 90 + ___ = 100.", "In this problem we find Ebtisam's mistake.",
                   "In this problem we find the one that is NOT a bond to 100."],
             youdo=["In this problem we find 60 + ___ = 100.", "In this problem we write the bonds we see.", "In this problem we use 5 + 5 to find 50 + 50.",
-                   "In this problem we fill in the missing tens.", "", "In this problem we complete a pattern.", "In this problem we check Tiny. Is 6 + 40 = 100?",
+                   "In this problem we fill in the missing tens.", "", "In this problem we complete a pattern.", "In this problem we check Hamad. Is 6 + 40 = 100?",
                    "In this problem we write 3 bonds to 100."],
             exit=["In this problem we find 40 + ___ = 100.", "In this problem we use 8 + 2 = 10 to find 80 + ___ = 100."]),
        dict(prereq=[[{"k": "tenframe", "count": 3}], [{"k": "bundles", "tens": 1, "ones": 0}], [{"k": "hundred", "end": 100, "multiples": 10}]],
@@ -198,10 +198,10 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
             _p["svg"] = nowrite(_p["svg"])
 
 for _k, _i, _t in (("ido", 0, "Write the bonds you see."), ("ido", 1, "Write the bonds you see."), ("ido", 2, "Find how many more make 100."),
-                   ("wedo", 1, "Find how many more make 100."), ("wedo", 2, "Tiny says: “3 + 7 = 10, so 30 + 7 = 100.” Find the mistake."),
+                   ("wedo", 1, "Find how many more make 100."), ("wedo", 2, "Ebtisam says: “3 + 7 = 10, so 30 + 7 = 100.” Find the mistake."),
                    ("youdo", 0, "Find how many more make 100."), ("youdo", 1, "Write the bonds you see."), ("youdo", 2, "Complete."), ("youdo", 3, "Complete."),
                    ("youdo", 4, "Circle True or False."), ("youdo", 5, "Complete the pattern. Explain what you notice."),
-                   ("youdo", 6, "Tiny says: “6 + 40 = 100.” Circle Yes or No."), ("exit", 1, "8 + 2 = 10. Complete 80 + ___ = 100. Explain how you know.")):
+                   ("youdo", 6, "Hamad says: “6 + 40 = 100.” Circle Yes or No."), ("exit", 1, "8 + 2 = 10. Complete 80 + ___ = 100. Explain how you know.")):
     L[_k][_i]["prompt"] = _t
 
 
@@ -408,7 +408,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[49, 50, 51], answer=50, correct_when='Shows 50 after the steps: 50 + 50 = 100', tool={'k': 'rekenrek', 'beads': 100, 'show': 50}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'rekenrek', 'beads': 100, 'show': 90}),
-        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[69, 70, 71], answer=70, correct_when='Shows 70 after the steps: Tiny only made one number into tens. 30 + 70 = 100.', tool={'k': 'base10', 'a': 37, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[69, 70, 71], answer=70, correct_when='Shows 70 after the steps: Ebtisam only made one number into tens. 30 + 70 = 100.', tool={'k': 'base10', 'a': 37, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[19, 20, 21], answer=20, correct_when='Shows 20 (the number cards): 20 + 90 (2 + 9 is 11, not 10)', tool={'k': 'base10', 'a': 30, 'op': 'show', 'cols': ['T', 'O']}),
     ],
     "youdo": [
@@ -418,7 +418,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ + 10 = 100.', 'choices': [89, 90, 91], 'answer': 90, 'card': 'number'}, {'prompt': '100 = 40 + ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': '___ + 20 = 100.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}], correct_when='Says 90, 60 and 80 (or holds up the cards): 90 · 60 · 80', tool={'k': 'rekenrek', 'beads': 100, 'show': 10}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True · False (20 + 80 = 100) · True', tool={'k': 'rekenrek', 'beads': 100, 'show': 40}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='10 + 90 = 100, 20 + ___ = 100, 30 + ___ = 100, 40 + ___ = 100', correct_when='Says 80, 70, 60, 10 and 10 (or holds up the cards): 80 · 70 · 60: one number goes up 10, the other goes down ...', tool={'k': 'rekenrek', 'beads': 100, 'show': 20}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 + 40 = 46. 60 + 40 = 100.', tool={'k': 'base10', 'a': 6, 'b': 40, 'op': '+', 'cols': ['T', 'O'], 'answer': 46}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 + 40 = 46. 60 + 40 = 100.', tool={'k': 'base10', 'a': 6, 'b': 40, 'op': '+', 'cols': ['T', 'O'], 'answer': 46}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ + ___ = 100, ___ + ___ = 100, ___ + ___ = 100', correct_when='Says Any 3, e.g. 10 + 90, 50 + 50, 70 + 30 (or holds up the cards): Any 3, e.g. 10 + 90, 50 + 50, 70 + 30', tool={'k': 'rekenrek', 'beads': 100, 'show': 50}),
     ],
     "exit": [

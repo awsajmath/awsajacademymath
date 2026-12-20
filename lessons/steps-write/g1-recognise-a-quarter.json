@@ -1,0 +1,377 @@
+{
+ "exit-0": {
+  "goal": "We find: how to color 1 fourth, and the fraction to write.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Color 1 part.",
+   "Write 1 on top and 4 on the bottom.",
+   "So 1/4 (one fourth) is colored."
+  ],
+  "why": "1 of the 4 equal parts is colored, so it is 1/4.",
+  "say": [
+   "4 equal parts.",
+   "I color 1 part.",
+   "It is one fourth: 1/4."
+  ],
+  "answer": "Color 1 of the 4 equal parts, and write 1/4.",
+  "note": "The answer key is empty; the answer 1/4 is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: does this show a fourth?",
+  "steps": [
+   "Count the parts: 4.",
+   "Are they the same size? No.",
+   "A fourth needs 4 equal parts.",
+   "So circle No. The parts are not equal."
+  ],
+  "why": "The 4 parts are not the same size, so 1 part is not a fourth.",
+  "say": [
+   "A fourth needs 4 equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, it does not show a fourth, because the parts are not equal."
+ },
+ "ido-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Check: the 4 parts are the same size.",
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top and 4 on the bottom.",
+   "So 4 equal parts, 1 part shaded: 1/4 (one fourth)."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is one fourth.",
+  "say": [
+   "4 equal parts.",
+   "1 part shaded.",
+   "It is one fourth."
+  ],
+  "answer": "4 equal parts, 1 part shaded: one fourth (1/4) is shaded."
+ },
+ "ido-1": {
+  "goal": "We decide: does this show a fourth?",
+  "steps": [
+   "Count the parts: 4.",
+   "Are they the same size? No.",
+   "A fourth needs 4 equal parts.",
+   "So circle No. There are 4 parts, but not equal."
+  ],
+  "why": "There are 4 parts, but they are not the same size, so 1 part is not a fourth.",
+  "say": [
+   "A fourth needs 4 equal parts.",
+   "The 4 parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, it does not show a fourth: there are 4 parts, but they are not equal."
+ },
+ "ido-2": {
+  "goal": "We decide: does this show a fourth?",
+  "steps": [
+   "Count the parts: 4 triangles.",
+   "Are they the same size? Yes, they are equal.",
+   "Count the shaded parts: 1.",
+   "So circle Yes. 4 equal triangles, 1 shaded."
+  ],
+  "why": "The 4 triangles are the same size and 1 is shaded, so it shows one fourth.",
+  "say": [
+   "Equal parts are the same size.",
+   "They can be triangles.",
+   "4 equal triangles, 1 shaded.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, it shows a fourth: 4 equal triangles, 1 shaded."
+ },
+ "pre-0": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Look at each part.",
+   "Are they the same size? No.",
+   "So no, the parts are not equal. Circle no."
+  ],
+  "why": "The parts are different sizes, so they are not equal.",
+  "say": [
+   "Equal parts are the same size.",
+   "The parts are not equal.",
+   "I circle no."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "pre-1": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "Touch each part.",
+   "Count the parts, not the lines: 1, 2, 3, 4.",
+   "So there are 4 equal parts."
+  ],
+  "why": "The 2 lines split the square into 4 parts of the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "There are 4 equal parts."
+  ],
+  "answer": "There are 4 equal parts."
+ },
+ "pre-2": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Count the shaded parts: 1.",
+   "So yes, 1 half is shaded. Circle yes."
+  ],
+  "why": "1 of 2 equal parts is shaded, so it is one half.",
+  "say": [
+   "2 equal parts.",
+   "1 half is shaded.",
+   "I circle yes."
+  ],
+  "answer": "Yes, 1 half is shaded."
+ },
+ "wedo-0": {
+  "goal": "We find: how to color 1 fourth of the square.",
+  "steps": [
+   "Count the equal parts of the square: 4.",
+   "Color 1 part.",
+   "So 1 of the 4 equal parts is colored: 1 fourth."
+  ],
+  "why": "One fourth is 1 of 4 equal parts, so we color just 1 part.",
+  "say": [
+   "4 equal parts.",
+   "I color 1 of the 4 parts.",
+   "It is 1 fourth."
+  ],
+  "answer": "Color any 1 of the 4 equal parts."
+ },
+ "wedo-1": {
+  "goal": "We decide: does this show a fourth?",
+  "steps": [
+   "Count the parts: 5.",
+   "A fourth needs 4 equal parts.",
+   "This bar has 5 parts, not 4.",
+   "So circle No. There are 5 equal parts, not 4."
+  ],
+  "why": "The shaded part is 1 of 5 equal parts, not 1 of 4, so it is not a fourth.",
+  "say": [
+   "A fourth needs 4 equal parts.",
+   "There are 5 parts, not 4.",
+   "I circle No."
+  ],
+  "answer": "No, it does not show a fourth: there are 5 equal parts, not 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: are Ali and Mona both right?",
+  "steps": [
+   "Look at Ali's square: 1 of 4 equal parts colored.",
+   "Look at Mona's square: 1 of 4 equal parts colored.",
+   "Any 1 of the 4 equal parts is a fourth.",
+   "So yes, they are both right. Circle Yes."
+  ],
+  "why": "Each of them colored 1 of 4 equal parts, and any 1 of the 4 is a fourth.",
+  "say": [
+   "Any 1 of the 4 equal parts",
+   "is a fourth.",
+   "They are both right.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, Ali and Mona are both right."
+ },
+ "wedo-3": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "1 of 4 equal parts is one fourth.",
+   "Read the 4 choices. Find one fourth.",
+   "So circle A, one fourth."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is one fourth, not one half.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "I circle A, one fourth."
+  ],
+  "answer": "A: one fourth is shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: how to color 1 fourth of the circle.",
+  "steps": [
+   "Count the equal parts of the circle: 4.",
+   "Color only 1 part.",
+   "So 1 of the 4 equal parts is colored: 1 fourth."
+  ],
+  "why": "One fourth is 1 of 4 equal parts, so we color just 1 part of the circle.",
+  "say": [
+   "4 equal parts.",
+   "I color 1 of the 4 parts.",
+   "It is 1 fourth."
+  ],
+  "answer": "Color any 1 of the 4 equal parts."
+ },
+ "youdo-1": {
+  "goal": "We decide: is 1 fourth shaded?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "Any 1 of the 4 equal parts is a fourth.",
+   "So yes, 1 fourth is shaded. Circle Yes."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so 1 fourth is shaded.",
+  "say": [
+   "Any 1 of the 4 equal parts",
+   "is a fourth.",
+   "1 fourth is shaded.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, 1 fourth is shaded."
+ },
+ "youdo-2": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "1 of 4 equal parts is one fourth.",
+   "So circle B, one fourth."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is one fourth, not one half.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "I circle B, one fourth."
+  ],
+  "answer": "B: one fourth is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: all the shapes with 1 fourth shaded.",
+  "steps": [
+   "A fourth needs 4 equal parts, with 1 shaded.",
+   "A: 4 equal parts, 1 shaded. Yes.",
+   "B: 4 parts, not equal. No.",
+   "C: 3 parts. No.",
+   "D: 4 equal parts, 1 shaded. Yes.",
+   "So circle A and D. Do not circle B or C."
+  ],
+  "why": "Only A and D have 4 equal parts with 1 shaded.",
+  "say": [
+   "A fourth needs 4 equal parts.",
+   "1 is shaded.",
+   "I circle A and D."
+  ],
+  "answer": "A and D have 1 fourth shaded.",
+  "note": "The card text does not describe B and C; \"B: 4 parts, not equal\" and \"C: 3 parts\" are taken from the guide's watch-for line."
+ },
+ "youdo-4": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 4.",
+   "All 4 parts are shaded: that is all of it.",
+   "4 fourths make 1 whole.",
+   "So circle D, one whole."
+  ],
+  "why": "All 4 of the 4 equal parts are shaded, so the whole shape is shaded.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "All 4 parts are shaded.",
+   "I circle D, one whole."
+  ],
+  "answer": "D: one whole is shaded."
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw lines to make 4 equal parts and color 1 fourth.",
+  "steps": [
+   "Draw 1 line down the middle.",
+   "Draw 1 line across the middle.",
+   "Check: 4 parts, all the same size.",
+   "Color 1 part.",
+   "So there are 4 equal parts, and 1 fourth is colored."
+  ],
+  "why": "2 lines through the middle make 4 equal parts, and 1 of them is 1 fourth.",
+  "say": [
+   "Equal parts are the same size.",
+   "I draw 2 lines.",
+   "4 equal parts.",
+   "I color 1."
+  ],
+  "answer": "Draw 2 lines through the middle (or 3 lines down) to make 4 equal parts, and color 1 part."
+ },
+ "youdo-6": {
+  "goal": "We find: the whole shape when this square is 1 fourth.",
+  "steps": [
+   "The square is 1 fourth.",
+   "The whole has 4 fourths.",
+   "Draw 3 more squares the same size.",
+   "Join them: 2 by 2, or 4 in a row.",
+   "So the whole is 4 of these squares."
+  ],
+  "why": "1 fourth is 1 of 4 equal parts, so the whole is 4 squares the same size.",
+  "say": [
+   "The whole is 4 fourths.",
+   "I draw 4 squares",
+   "the same size."
+  ],
+  "answer": "The whole is 4 of the squares: a big square (2 by 2) or a long rectangle (4 in a row)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Laith right that this shows 1 fourth because it has 4 parts?",
+  "steps": [
+   "Count the parts: 4.",
+   "Are they the same size? No.",
+   "A fourth needs 4 equal parts, not just 4 parts.",
+   "So Laith is not right. Circle No and \"not equal\"."
+  ],
+  "why": "The 4 parts are not the same size, so 1 part is not 1 fourth.",
+  "say": [
+   "A fourth needs 4 equal parts.",
+   "The parts are not equal.",
+   "Laith is not right."
+  ],
+  "answer": "Laith is not right: the parts are not equal."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 8 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 8 is 2 and 6.",
+   "10 and 6 more is 16.",
+   "So 8 + 8 = 16."
+  ],
+  "why": "8 + 8 is a double. We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 is 2 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "8 + 8 = 16."
+ },
+ "warm-3": {
+  "goal": "We find: 60 − 20 = ?",
+  "steps": [
+   "60 is 6 tens. 20 is 2 tens.",
+   "Think 6 − 2 = 4.",
+   "4 tens is 40.",
+   "So 60 − 20 = 40."
+  ],
+  "why": "6 − 2 = 4, so 6 tens − 2 tens = 4 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "20 is 2 tens.",
+   "6 − 2 = 4.",
+   "60 − 20 = 40."
+  ],
+  "answer": "60 − 20 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 3 ones from 50.",
+   "So 5 tens is 50. 3 more ones: 53."
+  ],
+  "why": "5 tens is 50. 3 more ones make 53.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 3 ones is 53."
+  ],
+  "answer": "5 tens and 3 ones is 53."
+ }
+}

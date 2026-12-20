@@ -1,0 +1,70 @@
+"""Math check for Number Fluency (lessons/player/fluency/<grade>.json): every fact's answer is worked out again here.
+Run from the repo root: python3 lessons/_kit/check_number_fluency.py   (exit 1 if a fact is wrong)"""
+import json, os, re, sys
+from fractions import Fraction as F
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def num(x):
+    x = x.replace(',', '').strip()
+    if re.fullmatch(r'-?\d+/\d+', x): return F(x)
+    if re.fullmatch(r'-?\d+ \d+/\d+', x): w, fr = x.split(' '); return int(w) + F(fr)
+    return F(x)
+
+
+def ev(e):
+    e = e.replace('×', '*').replace('÷', '/').replace('−', '-').replace(',', '')
+    if not re.fullmatch(r'[\d\s+\-*/().]+', e): raise ValueError(e)
+    toks = re.findall(r'\d+\.\d+|\d+|[-+*/()]', e)
+    return eval(''.join('F("%s")' % t if t[0].isdigit() else t for t in toks), {'F': F})
+
+
+def check(f):
+    t, a = f['t'], f['a']
+    if f.get('x'): return num(f['x'][0]) / num(f['x'][1]) == num(a)
+    if 'd' in f: return int(a) == f['d']
+    if f.get('p'): return f['p'].count('<circle') == int(a)
+    s = t.replace('□', a)
+    m = re.fullmatch(r'Double ([\d,.]+)', t)
+    if m: return 2 * num(m.group(1)) == num(a)
+    m = re.fullmatch(r'([½⅓¼⅕⅛]) of ([\d,.]+)', t)
+    if m: return num(m.group(2)) * {'½': F(1, 2), '⅓': F(1, 3), '¼': F(1, 4), '⅕': F(1, 5), '⅛': F(1, 8)}[m.group(1)] == num(a)
+    m = re.fullmatch(r'Half of ([\d,.]+)', t)
+    if m: return num(m.group(1)) / 2 == num(a)
+    m = re.fullmatch(r'([\d,]+) (more|less) than ([\d,]+)', t)
+    if m: return num(m.group(3)) + (1 if m.group(2) == 'more' else -1) * num(m.group(1)) == num(a)
+    m = re.fullmatch(r'Round ([\d,.]+) to the nearest ([\d,]+|whole number|ten|hundred|thousand)', t)
+    if m:
+        n = num(m.group(1)); u = {'whole number': 1, 'ten': 10, 'hundred': 100, 'thousand': 1000}.get(m.group(2)) or num(m.group(2))
+        q = n / u; r = int(q) + (1 if q - int(q) >= F(1, 2) else 0)
+        return r * u == num(a)
+    if re.fullmatch(r'[\d,.]+(, [\d,.]+){2,}', s):          # a counting sequence: same step all the way
+        v = [num(x) for x in s.split(', ')]; d = v[1] - v[0]
+        return all(v[i + 1] - v[i] == d for i in range(len(v) - 1))
+    m = re.fullmatch(r'(.+?) ([<>=]) (.+)', s)
+    if m and a in '<>=' and '□' in t:
+        l, r = ev(m.group(1)), ev(m.group(3)); return {'<': l < r, '>': l > r, '=': l == r}[a]
+    if '=' in s:
+        parts = s.split('=')
+        vals = [ev(p) for p in parts]; return all(v == vals[0] for v in vals)
+    return ev(t) == num(a)
+
+
+bad, unk, n = [], [], 0
+for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
+    D = json.load(open(os.path.join(ROOT, 'lessons', 'player', 'fluency', g + '.json')))
+    seen = set()
+    for L in D['levels']:
+        for f in L['facts']:
+            k = (f['t'], f['a'], str(f.get('x')), f.get('d'), (f.get('p') or '')[:200])
+            if k in seen: continue
+            seen.add(k); n += 1
+            try:
+                if not check(f): bad.append((g, f['s'], f['t'], f['a']))
+            except Exception as e:
+                unk.append((g, f['s'], f['t'], f['a']))
+print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked')
+for x in bad: print('WRONG', x)
+for x in unk[:40]: print('NOT CHECKED', x)
+sys.exit(1 if bad else 0)

@@ -50,7 +50,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forwards and backwards",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "K.G.A.1"
      ],
@@ -170,7 +170,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-position-and-direction/standard-pre.pdf",
      "key": "k-position-and-direction/standard-pre-key.pdf",
      "pages": 5,
@@ -359,7 +359,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "track"
        },
@@ -397,7 +397,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -485,7 +485,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-position-and-direction/standard-post.pdf",
      "key": "k-position-and-direction/standard-post-key.pdf",
      "pages": 3,
@@ -681,7 +681,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -719,7 +719,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -814,7 +814,7 @@
     {
      "id": "K_Describe_turns",
      "title": "Describe turns",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "K.G.A.1"
      ],
@@ -823,7 +823,7 @@
     {
      "id": "K_Describe_position_left_and_right",
      "title": "Describe position - left and right",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "K.G.A.1"
      ],
@@ -952,7 +952,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-position-and-direction/priority-pre.pdf",
      "key": "k-position-and-direction/priority-pre-key.pdf",
      "pages": 5,
@@ -989,7 +989,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "T_"
        },
@@ -1027,7 +1027,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "T_"
        },
@@ -1065,7 +1065,7 @@
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -1103,7 +1103,7 @@
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "track"
        },
@@ -1267,7 +1267,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-position-and-direction/priority-post.pdf",
      "key": "k-position-and-direction/priority-post-key.pdf",
      "pages": 3,
@@ -1310,7 +1310,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": "before_after"
        },
@@ -1349,7 +1349,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 7",
         "helper": "T_"
        },
@@ -1387,7 +1387,7 @@
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "track"
        },
@@ -1425,7 +1425,7 @@
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": "track"
        },
@@ -1596,7 +1596,7 @@
     {
      "id": "K_Describe_turns",
      "title": "Describe turns",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "K.G.A.1"
      ],
@@ -1734,7 +1734,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "k-position-and-direction/essential-pre.pdf",
      "key": "k-position-and-direction/essential-pre-key.pdf",
      "pages": 5,
@@ -1771,7 +1771,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "T_"
        },
@@ -1809,7 +1809,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "T_"
        },
@@ -2049,7 +2049,7 @@
      "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "k-position-and-direction/essential-post.pdf",
      "key": "k-position-and-direction/essential-post-key.pdf",
      "pages": 3,
@@ -2092,7 +2092,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": "before_after"
        },
@@ -2131,7 +2131,7 @@
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 7",
         "helper": "T_"
        },

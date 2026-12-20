@@ -29,13 +29,27 @@
    "lessons_per_week": null,
    "lessons": [
     {
-     "id": "G5_Metric_measures",
-     "title": "Metric measures",
+     "id": "G5_Calculate_with_metric_measures",
+     "title": "Calculate with metric measures",
      "week": "W16",
      "codes": [
       "5.MD.A.1"
      ],
      "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Metric_measures",
+     "title": "Metric measures",
+     "week": "W17",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": true,
      "pacings": [
       "S",
       "P"
@@ -44,64 +58,10 @@
     {
      "id": "G5_Convert_metric_measures",
      "title": "Convert metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1",
       "4.MD.A.1"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G5_Calculate_with_metric_measures",
-     "title": "Calculate with metric measures",
-     "week": "W17",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G5_Convert_customary_units_of_length",
-     "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W17",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G5_Miles_and_kilometres",
-     "title": "Miles and kilometers",
-     "week": "W17",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
-     "id": "G5_Convert_customary_units_of_weight_and_capacity",
-     "title": "Convert customary units of weight and capacity",
-     "week": "W17",
-     "codes": [
-      "5.MD.A.1"
      ],
      "tested": true,
      "pacings": [
@@ -126,9 +86,49 @@
      ]
     },
     {
+     "id": "G5_Miles_and_kilometres",
+     "title": "Miles and kilometers",
+     "week": "W17",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G5_Convert_customary_units_of_length",
+     "title": "Convert customary units of length (inches, feet, yards, miles)",
+     "week": "W18",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Convert_customary_units_of_weight_and_capacity",
+     "title": "Convert customary units of weight and capacity",
+     "week": "W18",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G5_Volume_counting_cubes",
      "title": "Volume - counting cubes",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "5.MD.C.4"
      ],
@@ -171,7 +171,7 @@
     {
      "id": "G5_The_mean",
      "title": "The mean",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "5.MD.B.2"
      ],
@@ -199,67 +199,68 @@
     {
      "id": "G4_Read_and_plot_coordinates",
      "title": "Read and plot coordinates",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "5.G.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "P"
+      "P",
+      "E"
      ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 34,
+    "warn": 30,
     "findings": [
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain pre 3",
+      "rule": "alignment",
+      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain pre 4",
+      "rule": "alignment",
+      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 5",
-      "rule": "alignment",
-      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Cubic_centimetres as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 6",
-      "rule": "alignment",
-      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 6",
-      "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
@@ -287,69 +288,57 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 11",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 12",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_plot_coordinates as the lesson has it"
+      "where": "DOMAIN.G5.MD Domain",
+      "rule": "coverage",
+      "msg": "5.G.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain post 3",
+      "rule": "alignment",
+      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain post 4",
+      "rule": "alignment",
+      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 5",
-      "rule": "alignment",
-      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Cubic_centimetres as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 6",
-      "rule": "alignment",
-      "msg": "G4_Cubic_centimetres is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 6",
-      "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Cubic_centimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Convert_customary_units_of_weight_and_capacity as the lesson has it"
      },
      {
       "level": "WARN",
@@ -377,27 +366,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 11",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 12",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_plot_coordinates as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G5.MD Domain",
       "rule": "sampled",
-      "msg": "\"Metric measures\" (G5_Metric_measures, W16) has no item: the exam samples the lessons"
+      "msg": "\"Calculate with metric measures\" (G5_Calculate_with_metric_measures, W16) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -415,21 +386,81 @@
       "level": "WARN",
       "where": "DOMAIN.G5.MD Domain",
       "rule": "sampled",
-      "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
+      "msg": "\"The mean\" (G5_The_mean, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Read and plot coordinates\" (G4_Read_and_plot_coordinates, W21) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g5-md/domain-pre.pdf",
      "key": "domain-g5-md/domain-pre-key.pdf",
      "pages": 3,
-     "minutes": 24,
+     "minutes": 20,
      "items": [
       {
        "id": "DOMAIN_G5_MD-domain-pre-1",
        "n": 1,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Circle the best unit for the capacity of a bucket.",
+       "form_prompt": "Circle the best unit for the capacity of a bucket.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "kg",
+        "L",
+        "mL"
+       ],
+       "answer": "L",
+       "accept": [
+        "L",
+        "l"
+       ],
+       "paper_answer": "L",
+       "answer_full": "L",
+       "points": 1,
+       "help": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"L\", \"mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"L\", \"mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "kg L mL",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "icon",
+        "slug": "g5-metric-measures"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W17-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_MD-domain-pre-2",
+       "n": 2,
        "ccss": [
         "5.MD.A.1"
        ],
@@ -454,12 +485,12 @@
        "answer_line": "1.5 m = ___ cm ___ is greater.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-1.png",
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g5-convert-metric-measures"
@@ -474,170 +505,13 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
-       ],
-       "answer": "a) 2 kg",
-       "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
-       ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
-       "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Calculate_with_metric_measures",
-        "title": "Calculate with metric measures",
-        "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W17",
-        "problem": "You Do 6",
-        "helper": "",
-        "slug": "g5-calculate-with-metric-measures"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
       {
        "id": "DOMAIN_G5_MD-domain-pre-3",
        "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "96",
-       "accept": [
-        "96"
-       ],
-       "paper_answer": "96",
-       "answer_full": "96",
-       "points": 1,
-       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8 feet = ___ inches",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "",
-        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-pre-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert 4 pounds to ounces.",
-       "form_prompt": "Convert 4 pounds to ounces. 4 pounds = ___ ounces",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "64",
-       "accept": [
-        "64"
-       ],
-       "paper_answer": "64",
-       "answer_full": "64",
-       "points": 1,
-       "help": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 pounds = ___ ounces",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_weight_and_capacity",
-        "title": "Convert customary units of weight and capacity",
-        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
-        "problem": "You Do 1",
-        "helper": "conv_table",
-        "slug": "g5-convert-customary-units-of-weight-and-capacity"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-pre-5",
-       "n": 5,
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
@@ -662,7 +536,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-3.png",
        "source_lesson": {
         "id": "G4_Cubic_centimetres",
         "title": "Cubic centimeters",
@@ -682,13 +556,13 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_MD-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G5_MD-domain-pre-4",
+       "n": 4,
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
@@ -713,7 +587,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-4.png",
        "source_lesson": {
         "id": "G4_Cubic_centimetres",
         "title": "Cubic centimeters",
@@ -733,7 +607,107 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_MD-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "96",
+       "accept": [
+        "96"
+       ],
+       "paper_answer": "96",
+       "answer_full": "96",
+       "points": 1,
+       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 feet = ___ inches",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W17-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert 4 pounds to ounces.",
+       "form_prompt": "Convert 4 pounds to ounces. 4 pounds = ___ ounces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 4 pounds to ounces.\" Point to the picture. Read the answer line: \"4 pounds = blank ounces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 pounds = ___ ounces",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "conv_table",
+        "slug": "g5-convert-customary-units-of-weight-and-capacity"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -768,7 +742,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name",
         "slug": "g5-volume-counting-cubes"
@@ -783,7 +757,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -836,7 +810,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -886,7 +860,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -936,20 +910,30 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
-      },
+      }
+     ],
+     "week": "W22"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "domain-g5-md/domain-post.pdf",
+     "key": "domain-g5-md/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 20,
+     "items": [
       {
-       "id": "DOMAIN_G5_MD-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G5_MD-domain-post-1",
+       "n": 1,
        "ccss": [
-        "5.G.A.1"
+        "5.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot (0, 5). Label it B.",
-       "form_prompt": "Plot (0, 5). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -957,101 +941,41 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "B on the y-axis at 5",
-       "answer_full": "B on the y-axis at 5.",
+       "paper_answer": "True",
+       "answer_full": "True. False (about 2 m). True.",
        "points": 1,
-       "help": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A spoon holds about 5 mL. True False A door is about 2 km tall. True False A car has a mass of about 1 t. True False",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-11.png",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-1.png",
        "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       },
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-pre-12",
-       "n": 12,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of A, B and C.",
-       "form_prompt": "Write the coordinates of A, B and C.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 7); (6, 9); (8, 2)",
-       "accept": [
-        "(1, 7); (6, 9); (8, 2)",
-        "(1, 7), (6, 9), (8, 2)"
-       ],
-       "paper_answer": "(1, 7); (6, 9); (8, 2)",
-       "answer_full": "A (1, 7), B (6, 9), C (8, 2)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-12.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W17",
+        "problem": "You Do 5",
+        "helper": "",
+        "slug": "g5-metric-measures"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "pacings": [
+        "S",
         "P"
        ],
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
-      }
-     ],
-     "week": "W16"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "domain-g5-md/domain-post.pdf",
-     "key": "domain-g5-md/domain-post-key.pdf",
-     "pages": 3,
-     "minutes": 24,
-     "items": [
+      },
       {
-       "id": "DOMAIN_G5_MD-domain-post-1",
-       "n": 1,
+       "id": "DOMAIN_G5_MD-domain-post-2",
+       "n": 2,
        "ccss": [
         "5.MD.A.1"
        ],
@@ -1077,12 +1001,12 @@
        "answer_line": "2 km = ___ m 7 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-1.png",
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "",
         "slug": "g5-convert-metric-measures"
@@ -1097,170 +1021,13 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-2",
-       "n": 2,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
-       ],
-       "answer": "a) 2 kg",
-       "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
-       ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
-       "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-2.png",
-       "source_lesson": {
-        "id": "G5_Calculate_with_metric_measures",
-        "title": "Calculate with metric measures",
-        "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W17",
-        "problem": "You Do 6",
-        "helper": "",
-        "slug": "g5-calculate-with-metric-measures"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
       {
        "id": "DOMAIN_G5_MD-domain-post-3",
        "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert feet to yards.",
-       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "24 feet = ___ yards",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-3.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "",
-        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.A.1",
-       "prompt": "Convert 2 gallons to quarts.",
-       "form_prompt": "Convert 2 gallons to quarts. 2 gallons = ___ quarts",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 gallons = ___ quarts",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-4.png",
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_weight_and_capacity",
-        "title": "Convert customary units of weight and capacity",
-        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W17",
-        "problem": "You Do 3",
-        "helper": "conv_table",
-        "slug": "g5-convert-customary-units-of-weight-and-capacity"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-5",
-       "n": 5,
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
@@ -1285,7 +1052,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-5.png",
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-3.png",
        "source_lesson": {
         "id": "G4_Cubic_centimetres",
         "title": "Cubic centimeters",
@@ -1305,13 +1072,13 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_MD-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G5_MD-domain-post-4",
+       "n": 4,
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
@@ -1336,7 +1103,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-6.png",
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-4.png",
        "source_lesson": {
         "id": "G4_Cubic_centimetres",
         "title": "Cubic centimeters",
@@ -1356,7 +1123,107 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_MD-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert feet to yards.",
+       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 feet = ___ yards",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W17-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert 2 gallons to quarts.",
+       "form_prompt": "Convert 2 gallons to quarts. 2 gallons = ___ quarts",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 2 gallons to quarts.\" Point to the picture. Read the answer line: \"2 gallons = blank quarts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 gallons = ___ quarts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "conv_table",
+        "slug": "g5-convert-customary-units-of-weight-and-capacity"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -1391,7 +1258,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "cuboid",
         "slug": "g5-volume-counting-cubes"
@@ -1406,7 +1273,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -1459,7 +1326,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -1509,7 +1376,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       },
@@ -1559,106 +1426,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-11",
-       "n": 11,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot (0, 6). Label it B.",
-       "form_prompt": "Plot (0, 6). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B on the y-axis at 6",
-       "answer_full": "B on the y-axis at 6.",
-       "points": 1,
-       "help": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-11.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6"
-       },
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-12",
-       "n": 12,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot the 3 points. Label them.",
-       "form_prompt": "Plot the 3 points. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(3, 8); (6, 2); (0, 4)",
-       "accept": [
-        "(3, 8); (6, 2); (0, 4)",
-        "(3, 8), (6, 2), (0, 4)"
-       ],
-       "paper_answer": "(3, 8); (6, 2); (0, 4)",
-       "answer_full": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
-       "points": 1,
-       "help": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-12.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "You Do 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
+         "weeks": "W17-W22"
         }
        ]
       }
@@ -1674,13 +1442,12 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W16-W22"
+   "weeks": "W17-W22"
   }
  ],
- "pre_week": "W16",
+ "pre_week": "W17",
  "post_week": "W22",
  "standards_taught": [
-  "5.G.A.1",
   "5.MD.A.1",
   "5.MD.B.2",
   "5.MD.C.3",
@@ -1688,7 +1455,6 @@
   "5.MD.C.5"
  ],
  "standards_covered": [
-  "5.G.A.1",
   "5.MD.A.1",
   "5.MD.B.2",
   "5.MD.C.3",

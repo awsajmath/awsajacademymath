@@ -115,7 +115,7 @@
    "ask": "What is 3/20 as a decimal?",
    "look_for": {
     "right": "Disagree. × 5: 3/20 = 15/100 = 0.15.",
-    "mistake": "Agrees with Tiny: writes 0.3."
+    "mistake": "Agrees with Maha: writes 0.3."
    }
   },
   {
@@ -222,8 +222,8 @@
    "say": "Let's make 1/4 into hundredths.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
-    "right": "1/4 = 25/100 = 0.25. Kim read the denominator as the decimal.",
-    "mistake": "Agrees with Kim: writes 0.4."
+    "right": "1/4 = 25/100 = 0.25. Khadija read the denominator as the decimal.",
+    "mistake": "Agrees with Khadija: writes 0.4."
    }
   },
   {

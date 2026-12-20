@@ -52,7 +52,7 @@ L = dict(
              notes="Scale first: it goes up in 2s. The music bar ends halfway between 2 and 4, so it is 3."),
     ],
     wedo=[
-        dict(prompt="Tiny says: “1 circle stands for 1 child.” Circle True or False.", svg=picgraph(["Class A", "Class B"], [6, 8], key=2),
+        dict(prompt="Hamad says: “1 circle stands for 1 child.” Circle True or False.", svg=picgraph(["Class A", "Class B"], [6, 8], key=2),
              work=TF, a="False. The key says 1 circle = 2 children."),
         dict(prompt="Draw the bars. Use the table.", wide=True,
              svg=bar_graph(["Blue", "Yellow", "Green", "Red"], [None] * 4, 16, step=2, cw=90, gap=30, ylab="Votes", fs=34),
@@ -79,10 +79,23 @@ L = dict(
     ],
     exit=[
         dict(prompt="1 circle = 2 children. How many children?", svg=picgraph(["Swim"], [8], key=2), work=fr("{B} children"), a="8"),
-        dict(prompt="Tiny says: “1 circle stands for 4 children.” Circle True or False.", svg=picgraph(["Run", "Jump"], [6, 4], key=2),
+        dict(prompt="Eman says: “1 circle stands for 4 children.” Circle True or False.", svg=picgraph(["Run", "Jump"], [6, 4], key=2),
              work=TF, a="False. 1 circle = 2 children."),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="How many children chose music?", svg=picgraph(["Art", "Music", "PE"], [6, 10, 4], key=2, col="#8fd18a"),
+         work=fr("{B} children"), a="10", notes="Key first: 1 circle = 2. Count in 2s: 2, 4, 6, 8, 10."),
+    dict(stars=1, extra=True, prompt="How many children chose water?", svg=bar_graph(["Milk", "Juice", "Water"], [20, 15, 35], 40, step=5, cw=90, gap=30, ylab="Children", fs=34),
+         work=fr("{B} children"), a="35", notes="Scale first: it goes up in 5s. The water bar ends at 35."),
+    dict(stars=2, extra=True, prompt="How many more children chose water than juice?", svg=bar_graph(["Milk", "Juice", "Water"], [20, 15, 35], 40, step=5, cw=90, gap=30, ylab="Children", fs=34),
+         work=fr("{B} more children"), a="20", notes="Water 35, juice 15. 35 − 15 = 20."),
+    dict(stars=2, extra=True, prompt="How many cars on Tuesday?", svg=picgraph(["Monday", "Tuesday"], [12, 6], key=4, what="car", col="#c59be6"),
+         work=fr("{B} cars"), a="6", notes="1 circle = 4. Half a circle = 2. 4 + 2 = 6."),
+    dict(stars=3, extra=True, prompt="How many children in all?", svg=picgraph(["Red", "Blue", "Green"], [8, 6, 10], key=2),
+         work=True, a="8 + 6 + 10 = 24 children", notes="Find each row first: 8, 6, 10. Then add."),
+]
 L["wedo"][1]["prompt"] = "Draw the bars: Blue 8, Yellow 5, Green 13, Red 12."
 L["youdo"][6]["prompt"] = "Draw the bars: Cats 6, Dogs 11, Fish 3, Birds 9."
 L["student_intro"] = "In this lesson we will read picture graphs and bar graphs. We read the key or the scale first."
@@ -112,7 +125,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Rulers out. Read each question aloud.",
     skip="Protect: read the key and the scale in 2s. Leave drawing the bars and the total until reading is secure.",
     exits=["Key 2, 4 symbols: 8.", "True or False: 1 circle = 4 when the key says 2: False."],
-    show="Show Tiny's claim: “The shop sold 6 T-shirts” (6 symbols, key 2). “What mistake did Tiny make?”",
+    show="Show Eman's claim: “The shop sold 6 T-shirts” (6 symbols, key 2). “What mistake did Eman make?”",
     stems="“In the picture graph, 1 ___ stands for ___.” “The scale goes up in ___s.” “Half a symbol is ___.” “There are ___ in all.”",
     support="Rulers, squared paper, counters for the key, a hundred square to count in 2s and 4s.",
 )
@@ -145,7 +158,7 @@ attach(L, {
           "Write the odd numbers beside the scale in pencil.", "Saying 2. Response: “Is it on 2 or past it?”", tools=[{"k": "barchart", "cats": ["Art", "Music", "PE", "Math"], "vals": [6, 3, 8, 5], "step": 2, "max": 10, "axis": "Children"}]),
     ],
     "wedo": [
-        N("In this problem we check Tiny's idea.", "The key says 1 circle = 2 children, so Tiny is wrong.", ["Read the key.", "It says 2.", "Circle False."],
+        N("In this problem we check Hamad's idea.", "The key says 1 circle = 2 children, so Hamad is wrong.", ["Read the key.", "It says 2.", "Circle False."],
           "Frame: “It is false. 1 circle stands for 2 children.”", "Cover the graph; show only the key.", "Circling True. Response: " + TK, tools=[{"k": "barchart", "mode": "picture", "cats": ["Class A", "Class B"], "vals": [6, 8], "key": 2}]),
         N("In this problem we draw bars on a scale of 2.", "The scale goes up in 2s, so 8 and 12 sit on gridlines, 5 and 13 sit halfway between.",
           ["Read Blue: 8. Draw to the 8 line.", "Yellow 5: halfway between 4 and 6.", "Green 13, Red 12."], "Partners: A reads the table, B draws.",
@@ -171,6 +184,17 @@ attach(L, {
         N("In this problem we find the total from the table.", "★★★ Add all 4: 11 + 9 = 20, 6 + 3 = 9, 20 + 9 = 29.", ["1. Make 10s: 11 + 9.", "2. 6 + 3.", "3. Add the 2 totals."],
           "Frame: “There are 29 children in all.”", "Column addition on the grid.", "Adding only 3 numbers. Response: “Tick each number as you add it.”",
           tell="“Tick each number you add.”", reveals="Adds a data set. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet"}, {"k": "column", "op": "+", "a": 20, "b": 9}]),
+        N("In this problem we read a key of 2.", "1 circle = 2: 5 circles are 2, 4, 6, 8, 10.", ["1. Read the key: 2.", "2. Count the circles in 2s."], "Frame: “1 circle stands for 2 children.”",
+          "Write 2 in each circle.", "Writing 5. Response: " + TK, tell=TK, tools=[{"k": "barchart", "mode": "picture", "cats": ["Art", "Music", "PE"], "vals": [6, 10, 4], "key": 2}]),
+        N("In this problem we read a scale in 5s.", "The scale goes up in 5s; the water bar ends on 35.", ["1. Read the scale: 0, 5, 10.", "2. Lay a ruler across.", "3. Read 35."],
+          "Frame: “The scale goes up in 5s.”", "Ruler from the bar top.", "Writing 7 (gridlines). Response: " + TS, tell=TS, tools=[{"k": "barchart", "cats": ["Milk", "Juice", "Water"], "vals": [20, 15, 35], "step": 5, "max": 40, "axis": "Children"}]),
+        N("In this problem we compare 2 bars.", "★★ Water 35, juice 15: 35 − 15 = 20 more.", ["1. Read water: 35.", "2. Read juice: 15.", "3. 35 − 15 = 20."],
+          "Frame: “20 more children chose water.”", "Ruler across from both bar tops.", "Writing 4 (gridlines between). Response: " + TS, tell="“Read both bars first.”", tools=[{"k": "barchart", "cats": ["Milk", "Juice", "Water"], "vals": [20, 15, 35], "step": 5, "max": 40, "axis": "Children"}]),
+        N("In this problem we read a half symbol.", "★★ Key 4: 1 circle is 4, half a circle is 2: 6.", ["1. Key: 4.", "2. 1 circle: 4.", "3. Half: 2. Total 6."],
+          "Frame: “Half a symbol is 2.”", "Cut a circle in half.", "Writing 1 and a half. Response: “Half of 4?”", tell="“Half a circle is half the key.”", tools=[{"k": "barchart", "mode": "picture", "cats": ["Monday", "Tuesday"], "vals": [12, 6], "key": 4}]),
+        N("In this problem we find the total.", "★★★ Key 2: red 8, blue 6, green 10; 8 + 6 + 10 = 24.", ["1. Read each row.", "2. Make 10: 8 + 6 + 10.", "3. Total 24."],
+          "Frame: “There are 24 children in all.”", "Write each row's number beside it.", "Counting circles: 12. Response: " + TK, tell="“Read every row, then add.”",
+          reveals="Reads 3 rows and adds. Skip if overloaded.", tools=[{"k": "barchart", "mode": "picture", "cats": ["Red", "Blue", "Green"], "vals": [8, 6, 10], "key": 2}]),
     ],
     "exit": [
         N("In this problem we use a key of 2.", "4 circles, key 2: 8.", ["Read the key.", "Count in 2s."], "Read the question aloud.", "Read aloud; no prompting.",
@@ -198,7 +222,7 @@ _SUP = {
           "“The scale goes up in 2s. Halfway between 2 and 4 is 3.”", "Count up the scale in 2s first.", [BG(["Art", "Music", "PE", "Math"], [6, 3, 8, 5], 2, 10)]),
     ],
     "wedo": [
-        S([KEYC(2), "Class A: 2, 4, 6. Tiny said 3: is it right?"], ["Point to the key.", "Write 2 in each circle."], "“The key tells what 1 circle is worth.”", "Cover the graph. Read only the key.", [PG(["Class A", "Class B"], [6, 8], 2)]),
+        S([KEYC(2), "Class A: 2, 4, 6. Hamad said 3: is it right?"], ["Point to the key.", "Write 2 in each circle."], "“The key tells what 1 circle is worth.”", "Cover the graph. Read only the key.", [PG(["Class A", "Class B"], [6, 8], 2)]),
         S(["Build cube towers: 8, 5, 13, 12.", "Stand each tower by the scale to see the height.", "Draw each bar to the top of its tower."], ["Put a dot at each height first.", "5: halfway between 4 and 6.", "Draw the bars with a ruler."],
           "“The scale goes up in 2s. Odd numbers are halfway between lines.”", "Draw Blue 8 and Red 12 first: they are on lines.", [BG(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], 2, 16)]),
     ],
@@ -213,6 +237,11 @@ _SUP = {
           "“Odd numbers are halfway between 2 lines.”", "Draw Cats 6 first: it is on a line.", [BG(["Cats", "Dogs", "Fish", "Birds"], [6, 11, 3, 9], 2, 12)]),
         S(["Take cubes: 6, 11, 3 and 9.", "Make 10s: 11 + 9 = 20. 6 + 3 = 9.", "Count all: 29."], ["Tick each number as you add it.", "Add in columns: 20 + 9."], "“Add all 4 numbers. Tick each one.”", "Add 2 at a time.",
           [{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet", "totals": "cols", "hideTotals": True}]),
+        S([KEYC(2), "Music: 2, 4, 6, 8, 10."], ["Write 2 in each music circle.", "Count in 2s."], "“1 circle is 2 children.”", "Count the PE row first: 2, 4.", [PG(["Art", "Music", "PE"], [6, 10, 4], 2)]),
+        S(["Build cube towers: 20, 15, 35.", "Stand them by the scale."], ["Lay a ruler across from the top of the water bar.", "Read the scale: 35."], "“The scale goes up in 5s.”", "Count up in 5s with a finger.", [BG(["Milk", "Juice", "Water"], [20, 15, 35], 5, 40)]),
+        S(["Build cube towers: 35 and 15.", "Stand them side by side.", "The extra part is 20."], ["Lay a ruler across from both bar tops.", "35 − 15 = 20."], "“How many more? Find the difference.”", "Read both bars first, then subtract.", [BG(["Milk", "Juice", "Water"], [20, 15, 35], 5, 40)]),
+        S([KEYC(4), "Half a circle: 2 counters.", "Tuesday: 4, 6."], ["Write 4 in the whole circle, 2 in the half.", "Add."], "“Half of 4 is 2.”", "Cut a paper circle in half.", [PG(["Monday", "Tuesday"], [12, 6], 4)]),
+        S([KEYC(2), "Red 8, blue 6, green 10.", "Count all: 24."], ["Write each row's number beside it.", "Add: 8 + 6 + 10."], "“Read every row, then add.”", "Add 2 rows at a time.", [PG(["Red", "Blue", "Green"], [8, 6, 10], 2)]),
     ],
     "exit": [
         S([KEYC(2), "Swim: 2, 4, 6, 8."], ["Write 2 in each circle."], "“1 circle is 2 children.”", "Exit ticket: support only after the student tries alone.", [PG(["Swim"], [8], 2)]),
@@ -280,6 +309,11 @@ set_best(L, {
         [{"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Pears", "value": 4}, {"label": "Dates", "value": 6}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Apples", "Pears", "Dates"], "data": [[8], [4], [6]]}],
         [{"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [0, 0, 0, 0], "step": 2, "max": 12, "axis": "Children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cats", "value": 6}, {"label": "Dogs", "value": 11}], "diff": "?", "answer": 5}, {"k": "datatable", "cols": ["Total"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]]}],
         [{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 9], "answer": 29}, {"k": "base10", "a": 20, "b": 9, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Art", "Music", "PE"], "vals": [6, 10, 4], "key": 2}, {"k": "hundred"}],
+        [{"k": "barchart", "cats": ["Milk", "Juice", "Water"], "vals": [20, 15, 35], "step": 5, "max": 40, "axis": "Children"}, {"k": "numberline", "from": 0, "to": 40, "step": 5}],
+        [{"k": "barchart", "cats": ["Milk", "Juice", "Water"], "vals": [20, 15, 35], "step": 5, "max": 40, "axis": "Children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Water", "value": 35}, {"label": "Juice", "value": 15}]}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Monday", "Tuesday"], "vals": [12, 6], "key": 4}, {"k": "fractionbar", "den": 2, "shaded": 1}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Red", "Blue", "Green"], "vals": [8, 6, 10], "key": 2}, {"k": "column", "op": "+", "a": 14, "b": 10}],
     ],
     "exit": [
         [{"k": "barchart", "mode": "picture", "cats": ["Swim"], "vals": [8], "key": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Swim"], "data": [[8]]}],
@@ -315,6 +349,11 @@ set_support_tools(L, {
         ({"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Pears", "value": 4}, {"label": "Dates", "value": 6}], "diff": "?", "answer": 2}),
         ({"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [6, 11, 3, 9], "step": 2, "max": 12}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cats", "value": 6}, {"label": "Dogs", "value": 11}], "diff": "?", "answer": 5}),
         ({"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet", "totals": "cols", "hideTotals": True}, {"k": "column", "op": "+", "a": 20, "b": 9}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Art", "Music", "PE"], "vals": [6, 10, 4], "key": 2}, {"k": "counters", "n": 10, "rows": 5}),
+        ({"k": "barchart", "cats": ["Milk", "Juice", "Water"], "vals": [20, 15, 35], "step": 5, "max": 40}, {"k": "numberline", "from": 0, "to": 40, "step": 5}),
+        ({"k": "barchart", "cats": ["Milk", "Juice", "Water"], "vals": [20, 15, 35], "step": 5, "max": 40}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Water", "value": 35}, {"label": "Juice", "value": 15}], "diff": "?"}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Monday", "Tuesday"], "vals": [12, 6], "key": 4}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Red", "Blue", "Green"], "vals": [8, 6, 10], "key": 2}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 10]}),
     ],
     "exit": [
         ({"k": "barchart", "mode": "picture", "cats": ["Swim"], "vals": [8], "key": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Swim"], "data": [[8]]}),

@@ -1,0 +1,81 @@
+{
+ "pre-0": {
+  "goal": "We find: 11 − 6 = ?",
+  "steps": [
+   "Start at 11.",
+   "Jump back 1 to 10. 6 is 1 and 5.",
+   "10 − 5 = 5.",
+   "So 11 − 6 = 5."
+  ],
+  "why": "We jumped back to 10 first. Check: 5 + 6 = 11.",
+  "say": [
+   "Jump back 1 to 10.",
+   "5 more back is 5.",
+   "11 − 6 = 5."
+  ],
+  "answer": "11 − 6 = 5."
+ },
+ "warm-3": {
+  "goal": "We find: half of 20.",
+  "steps": [
+   "Draw a bar for 20 in 2 equal parts.",
+   "Half is 1 part. Find 20 ÷ 2 = 10.",
+   "So half of 20 = 10."
+  ],
+  "why": "2 equal parts of 10 make 20.",
+  "say": [
+   "Half is 1 part.",
+   "20 ÷ 2 = 10.",
+   "Half of 20 is 10."
+  ],
+  "answer": "Half of 20 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45. Then count on the small marks in 1s: 46, 47.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:47."
+  ],
+  "why": "The long hand shows 47 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s, then in 1s.",
+   "The short hand is past 3.",
+   "It is 3:47."
+  ],
+  "answer": "The time is 3:47."
+ },
+ "warm-2": {
+  "goal": "We find: 532 − 127 = .",
+  "steps": [
+   "Write 532 over 127, ones under ones.",
+   "Ones: 2 − 7? Exchange 1 ten for 10 ones. 12 − 7 = 5.",
+   "Tens: 2 − 2 = 0. Hundreds: 5 − 1 = 4.",
+   "So 532 − 127 = 405."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "532 − 127 = 405."
+  ],
+  "answer": "532 − 127 = 405."
+ }
+}

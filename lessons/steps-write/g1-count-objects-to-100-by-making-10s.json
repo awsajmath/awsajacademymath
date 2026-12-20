@@ -1,0 +1,340 @@
+{
+ "ido-0": {
+  "goal": "We find: how many straws. ? groups of 10 and ? more.",
+  "steps": [
+   "Each bundle is a group of 10.",
+   "Count the bundles in tens: 10, 20, 30.",
+   "Count on the 6 loose straws: 31, 32, 33, 34, 35, 36.",
+   "So 3 groups of 10 and 6 more is 36."
+  ],
+  "why": "3 bundles is 30. 30 and 6 more is 36.",
+  "say": [
+   "Count the bundles in tens,",
+   "then count on the ones.",
+   "3 groups of 10 and 6 more",
+   "is 36."
+  ],
+  "answer": "3 groups of 10 and 6 more. The number is 36."
+ },
+ "ido-1": {
+  "goal": "We find: how many apples. Circle groups of 10.",
+  "steps": [
+   "Count 10 apples. Circle them.",
+   "Count 10 more apples. Circle them.",
+   "There are 3 apples left.",
+   "Count the groups: 10, 20. Count on: 21, 22, 23.",
+   "So 2 groups of 10 and 3 more is 23."
+  ],
+  "why": "2 groups of 10 is 20. 20 and 3 more is 23.",
+  "say": [
+   "I circle groups of 10.",
+   "2 groups of 10 and 3 more",
+   "is 23."
+  ],
+  "answer": "2 groups of 10 and 3 more. The number is 23."
+ },
+ "wedo-0": {
+  "goal": "We find: the number. 4 groups of 10 and 7 more.",
+  "steps": [
+   "Touch the bundles in tens: 10, 20, 30, 40.",
+   "Count on the 7 loose straws: 41, 42, 43, 44, 45, 46, 47.",
+   "So 4 groups of 10 and 7 more is 47."
+  ],
+  "why": "4 bundles is 40. 40 and 7 more is 47.",
+  "say": [
+   "Count the groups in tens.",
+   "4 groups of 10 and 7 more",
+   "is 47."
+  ],
+  "answer": "The number is 47."
+ },
+ "wedo-1": {
+  "goal": "We find: how many stars. ? groups of 10, ? in all.",
+  "steps": [
+   "Each loop is a group of 10.",
+   "Count the loops in tens: 10, 20, 30, 40.",
+   "Count on the 5 stars left: 41, 42, 43, 44, 45.",
+   "So 4 groups of 10 and 5 more is 45 in all."
+  ],
+  "why": "4 groups of 10 is 40. 40 + 5 = 45.",
+  "say": [
+   "Count the groups in tens.",
+   "4 groups of 10 and 5 more",
+   "is 45."
+  ],
+  "answer": "4 groups of 10 and 5 more. There are 45 stars in all."
+ },
+ "wedo-2": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "A full row is 10 cubes.",
+   "Count the 4 full rows in tens: 10, 20, 30, 40.",
+   "The last row is not full. It has 8.",
+   "Count on 8: 41, 42, 43, 44, 45, 46, 47, 48.",
+   "So there are 48 cubes."
+  ],
+  "why": "4 full rows is 40. 40 and 8 more is 48.",
+  "say": [
+   "A full row is 1 ten.",
+   "4 full rows and 8 more",
+   "is 48."
+  ],
+  "answer": "There are 48 cubes."
+ },
+ "wedo-3": {
+  "goal": "We decide: Luay says there are 24 straws. Is Luay right?",
+  "steps": [
+   "Count the bundles first: 10, 20, 30, 40.",
+   "Count on the 2 loose straws: 41, 42.",
+   "The number is 42, not 24.",
+   "So circle No. The number is 42."
+  ],
+  "why": "4 bundles is 40, and 2 more is 42. Luay put the tens and ones in the wrong places.",
+  "say": [
+   "Count the bundles first, then the ones.",
+   "40 and 2 more",
+   "is 42, not 24.",
+   "I circle No."
+  ],
+  "answer": "No. 4 groups of 10 and 2 more is 42."
+ },
+ "youdo-0": {
+  "goal": "We find: how many straws.",
+  "steps": [
+   "Count the bundles in tens: 10, 20.",
+   "Count on the 7 loose straws: 21, 22, 23, 24, 25, 26, 27.",
+   "So 2 groups of 10 and 7 more is 27."
+  ],
+  "why": "2 bundles is 20. 20 and 7 more is 27.",
+  "say": [
+   "Count the groups in tens.",
+   "2 groups of 10 and 7 more",
+   "is 27."
+  ],
+  "answer": "2 groups of 10 and 7 more. The number is 27."
+ },
+ "youdo-1": {
+  "goal": "We find: how many straws.",
+  "steps": [
+   "Count the bundles in tens: 10, 20, 30, 40, 50, 60.",
+   "Count on the 1 loose straw: 61.",
+   "So 6 groups of 10 and 1 more is 61."
+  ],
+  "why": "6 bundles is 60. 60 and 1 more is 61.",
+  "say": [
+   "Count the groups in tens.",
+   "6 groups of 10 and 1 more",
+   "is 61."
+  ],
+  "answer": "6 groups of 10 and 1 more. The number is 61."
+ },
+ "youdo-2": {
+  "goal": "We find: how many stars.",
+  "steps": [
+   "Each loop is a group of 10.",
+   "Count the loops in tens: 10, 20, 30, 40, 50.",
+   "Count on the 1 star left: 51.",
+   "So 5 groups of 10 and 1 more is 51."
+  ],
+  "why": "5 groups of 10 is 50. 50 and 1 more is 51.",
+  "say": [
+   "Count the groups in tens.",
+   "5 groups of 10 and 1 more",
+   "is 51."
+  ],
+  "answer": "5 groups of 10 and 1 more. The number is 51."
+ },
+ "exit-0": {
+  "goal": "We find: how many straws. ? groups of 10 and ? more.",
+  "steps": [
+   "Count the bundles in tens: 10, 20, 30, 40, 50.",
+   "Count on the 4 loose straws: 51, 52, 53, 54.",
+   "So 5 groups of 10 and 4 more is 54."
+  ],
+  "why": "5 bundles is 50. 50 and 4 more is 54.",
+  "say": [
+   "Count the groups in tens.",
+   "5 groups of 10 and 4 more",
+   "is 54."
+  ],
+  "answer": "5 groups of 10 and 4 more. The number is 54."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "A full row is 10 cubes.",
+   "Count the 3 full rows in tens: 10, 20, 30.",
+   "The last row has 5. Count on: 31, 32, 33, 34, 35.",
+   "So there are 35 cubes."
+  ],
+  "why": "3 full rows is 30. 30 and 5 more is 35.",
+  "say": [
+   "A full row is 1 ten.",
+   "3 full rows and 5 more",
+   "is 35."
+  ],
+  "answer": "There are 35 cubes."
+ },
+ "youdo-4": {
+  "goal": "We find: how many balls. Circle groups of 10.",
+  "steps": [
+   "Count 10 balls. Circle them.",
+   "Circle 10 more, then 10 more.",
+   "There are 2 balls left.",
+   "Count: 10, 20, 30. Count on: 31, 32.",
+   "So 3 groups of 10 and 2 more is 32 in all."
+  ],
+  "why": "3 groups of 10 is 30. 30 and 2 more is 32.",
+  "say": [
+   "I circle groups of 10.",
+   "3 groups of 10 and 2 more",
+   "is 32."
+  ],
+  "answer": "3 groups of 10 and 2 more. There are 32 in all."
+ },
+ "youdo-5": {
+  "goal": "We find: how many cubes. Circle the answer.",
+  "steps": [
+   "A full row is 10 cubes.",
+   "Count the 6 full rows in tens: 10, 20, 30, 40, 50, 60.",
+   "The last row has 7. Count on: 61, 62, 63, 64, 65, 66, 67.",
+   "67 is b).",
+   "So circle b) 67."
+  ],
+  "why": "6 full rows is 60, and 7 more is 67. 76 has the tens and ones in the wrong places.",
+  "say": [
+   "A full row is 1 ten.",
+   "6 rows and 7 more is 67.",
+   "I circle b."
+  ],
+  "answer": "There are 67 cubes. The answer is b)."
+ },
+ "youdo-6": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "5 groups of 10: 10, 20, 30, 40, 50.",
+   "50 and 3 more is 53. True.",
+   "8 groups of 10: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "8 groups of 10 is 80, not 18. False.",
+   "So 5 groups of 10 and 3 more is 53: True. 8 groups of 10 is 18: False."
+  ],
+  "why": "5 tens and 3 ones make 53. 8 tens make 80, not 18.",
+  "say": [
+   "I count in tens.",
+   "5 tens and 3 is 53: True.",
+   "8 groups of 10 is 80: False."
+  ],
+  "answer": "The first is True. The second is False: 8 groups of 10 is 80."
+ },
+ "youdo-7": {
+  "goal": "We find: how many dates in all.",
+  "steps": [
+   "Each bag has 10 dates. 1 bag is a group of 10.",
+   "There are 6 bags. Count in tens: 10, 20, 30, 40, 50, 60.",
+   "There are 4 more dates. Count on: 61, 62, 63, 64.",
+   "So 6 groups of 10 and 4 more is 64. There are 64 dates."
+  ],
+  "why": "6 bags of 10 is 60 dates. 60 and 4 more is 64.",
+  "say": [
+   "1 bag is a group of 10.",
+   "6 groups of 10 and 4 more",
+   "is 64 dates."
+  ],
+  "answer": "6 groups of 10 and 4 more. There are 64 dates."
+ },
+ "youdo-8": {
+  "goal": "We decide: Ali says 9 groups of 10 and 10 more is 910. Is Ali right?",
+  "steps": [
+   "9 groups of 10: count in tens to 90.",
+   "10 more is 1 more group of 10.",
+   "9 groups and 1 group make 10 groups.",
+   "Count on 1 ten: 90, 100. 10 groups of 10 is 100.",
+   "So circle No. The number is 100, not 910."
+  ],
+  "why": "10 more makes 1 more group of 10. 10 groups of 10 is 100.",
+  "say": [
+   "10 more is",
+   "1 more group of 10.",
+   "10 groups of 10 is 100.",
+   "I circle No."
+  ],
+  "answer": "No. 10 groups of 10 is 100, not 910."
+ },
+ "exit-1": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "A full row is 10 cubes.",
+   "Count the 4 full rows in tens: 10, 20, 30, 40.",
+   "The last row has 6. Count on: 41, 42, 43, 44, 45, 46.",
+   "So there are 46 cubes."
+  ],
+  "why": "4 full rows is 40. 40 and 6 more is 46.",
+  "say": [
+   "A full row is 1 ten.",
+   "4 full rows and 6 more",
+   "is 46."
+  ],
+  "answer": "There are 46 cubes."
+ },
+ "warm-0": {
+  "goal": "We find: 10 + 4 = ?",
+  "steps": [
+   "10 is one full ten.",
+   "Add 4 more ones.",
+   "1 ten and 4 ones is 14.",
+   "So 10 + 4 = 14."
+  ],
+  "why": "14 is 1 ten and 4 ones.",
+  "say": [
+   "10 is one full ten.",
+   "4 more is 14.",
+   "10 + 4 = 14."
+  ],
+  "answer": "10 + 4 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: a full ten frame and 3 = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 3 ones from 10.",
+   "So 10 and 3 more is 13."
+  ],
+  "why": "1 ten is 10. 3 more ones make 13.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13."
+ },
+ "pre-1": {
+  "goal": "We find: a full ten frame and 4 = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 4 ones from 10.",
+   "So 10 and 4 more is 14."
+  ],
+  "why": "1 ten is 10. 4 more ones make 14.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 4 more is 14."
+  ],
+  "answer": "10 and 4 more is 14."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 3 tens in 10s. Touch each one.",
+   "So 3 tens is 30."
+  ],
+  "why": "Each ten is 10. 10, 20, 30: 3 tens is 30.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30.",
+   "3 tens is 30."
+  ],
+  "answer": "3 tens is 30."
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "pre-2": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches. Circle 12."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches. Circle 12."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers in the table, and 4 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches. Each row adds 12 inches.",
+   "3 feet: 3 × 12 = 36.",
+   "4 feet: 4 × 12 = 48.",
+   "So 3 feet = 36 inches and 4 feet = 48 inches."
+  ],
+  "why": "Each foot is 12 inches, so 4 feet is 4 groups of 12.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Add 12 each row.",
+   "4 feet = 48 inches."
+  ],
+  "answer": "3 feet = 36 inches and 4 feet = 48 inches."
+ },
+ "ido-1": {
+  "goal": "We find: 2 pounds = ? ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Pounds to ounces is big to small, so multiply.",
+   "So 2 pounds = 2 × 16 = 32 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 32 ÷ 16 = 2.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "2 pounds = 32 ounces."
+  ],
+  "answer": "2 pounds = 32 ounces."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers in the table, and 5 yards = ? feet.",
+  "steps": [
+   "1 yard = 3 feet. Multiply the yards by 3.",
+   "2 yards: 2 × 3 = 6.",
+   "5 yards: 5 × 3 = 15.",
+   "So 2 yards = 6 feet and 5 yards = 15 feet."
+  ],
+  "why": "Each yard is 3 feet, so 5 yards is 5 groups of 3.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Multiply by 3.",
+   "5 yards = 15 feet."
+  ],
+  "answer": "2 yards = 6 feet and 5 yards = 15 feet."
+ },
+ "wedo-0": {
+  "goal": "We decide: the best estimate for an apple.",
+  "steps": [
+   "Hold an apple. It is light.",
+   "1 pound is 16 ounces. A 1 pound bag is heavier than an apple.",
+   "5 kilograms and 5 tons are far too heavy.",
+   "So circle 5 ounces."
+  ],
+  "why": "An apple is light, so ounces fit. 5 pounds is much too heavy.",
+  "say": [
+   "An apple is light.",
+   "Pounds are too heavy.",
+   "Circle 5 ounces."
+  ],
+  "answer": "Circle 5 ounces."
+ },
+ "wedo-1": {
+  "goal": "We find: 3 pounds in ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Pounds to ounces is big to small, so multiply.",
+   "So 3 pounds = 3 × 16 = 48 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 48 ÷ 16 = 3.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "3 pounds = 48 ounces."
+  ],
+  "answer": "3 pounds = 48 ounces.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 yard = 3 feet. Multiply the yards by 3.",
+   "2 yards: 2 × 3 = 6. 4 yards: 4 × 3 = 12.",
+   "6 yards: 6 × 3 = 18.",
+   "So the feet are 6, 12 and 18."
+  ],
+  "why": "Each yard is 3 feet, so each row is 3 times the yards.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Multiply by 3.",
+   "6, 12, 18."
+  ],
+  "answer": "2 yards = 6 feet, 4 yards = 12 feet, 6 yards = 18 feet.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: >, < or = for 2 feet and 20 inches.",
+  "steps": [
+   "Use the same unit: 1 foot = 12 inches.",
+   "2 feet = 2 × 12 = 24 inches.",
+   "Compare 24 inches and 20 inches.",
+   "So 2 feet > 20 inches. Circle >."
+  ],
+  "why": "24 is more than 20.",
+  "say": [
+   "Same unit first.",
+   "2 feet = 24 inches.",
+   "Circle >."
+  ],
+  "answer": "2 feet > 20 inches. Circle >."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing number in the table.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "2 feet is 2 groups of 12 inches.",
+   "So 2 feet = 2 × 12 = 24 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 24 ÷ 12 = 2.",
+  "say": [
+   "1 foot = 12 inches.",
+   "2 groups of 12.",
+   "2 feet = 24 inches."
+  ],
+  "answer": "2 feet = 24 inches.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: the yards in feet.",
+  "steps": [
+   "1 yard = 3 feet.",
+   "Count the feet in the bars: 3 for each yard.",
+   "So 2 yards = 2 × 3 = 6 feet."
+  ],
+  "why": "Each yard is 3 feet, so 2 yards is 6 feet.",
+  "say": [
+   "1 yard = 3 feet.",
+   "Count the feet.",
+   "2 yards = 6 feet."
+  ],
+  "answer": "2 yards = 6 feet.",
+  "note": "The numbers are only in the picture; taken from the guide and key. The guide counts 6 feet in the bars, so 2 yards."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number in the table.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "4 pounds is 4 groups of 16. Double 16: 32.",
+   "So 4 pounds = double 32 = 64 ounces."
+  ],
+  "why": "4 × 16 = 64. Check: 64 ÷ 16 = 4.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Double, then double again.",
+   "4 pounds = 64 ounces."
+  ],
+  "answer": "4 pounds = 64 ounces.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 foot = 12 inches. Each row adds 12.",
+   "5 feet: 5 × 12 = 60. 6 feet: 60 + 12 = 72.",
+   "7 feet: 72 + 12 = 84.",
+   "So the inches are 60, 72 and 84."
+  ],
+  "why": "Each foot is 12 inches, so each row is 12 more.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Add 12 each row.",
+   "60, 72, 84."
+  ],
+  "answer": "5 feet = 60 inches, 6 feet = 72 inches, 7 feet = 84 inches.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 pound = 16 ounces. Each row adds 16.",
+   "6 pounds: 6 × 16 = 96.",
+   "7 pounds: 96 + 16 = 112.",
+   "So the ounces are 96 and 112."
+  ],
+  "why": "Each pound is 16 ounces, so each row is 16 more.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Add 16 each row.",
+   "96, 112."
+  ],
+  "answer": "6 pounds = 96 ounces and 7 pounds = 112 ounces.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: 5 pounds in ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Pounds to ounces is big to small, so multiply.",
+   "So 5 pounds = 5 × 16 = 80 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 80 ÷ 16 = 5.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "5 pounds = 80 ounces."
+  ],
+  "answer": "The rice has a mass of 80 ounces."
+ },
+ "exit-0": {
+  "goal": "We decide: the best estimate for a door.",
+  "steps": [
+   "1 foot is about as long as a ruler.",
+   "7 inches is shorter than a ruler. Too short.",
+   "7 yards and 7 miles are far too long.",
+   "So circle b) 7 feet."
+  ],
+  "why": "A door is about 7 rulers tall, and 1 ruler is about 1 foot.",
+  "say": [
+   "1 foot is about a ruler.",
+   "A door is 7 rulers.",
+   "Circle 7 feet."
+  ],
+  "answer": "Circle b) 7 feet.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: >, < or = for 3 pounds and 50 ounces.",
+  "steps": [
+   "Use the same unit: 1 pound = 16 ounces.",
+   "3 pounds = 3 × 16 = 48 ounces.",
+   "Compare 48 ounces and 50 ounces.",
+   "So 3 pounds < 50 ounces. Circle <."
+  ],
+  "why": "48 is less than 50.",
+  "say": [
+   "Same unit first.",
+   "3 pounds = 48 ounces.",
+   "Circle <."
+  ],
+  "answer": "3 pounds < 50 ounces. Circle <."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 foot = 12 inches. Multiply the feet by 12.",
+   "8 feet: 8 × 12 = 96.",
+   "10 feet: 10 × 12 = 120.",
+   "So the inches are 96 and 120."
+  ],
+  "why": "Each foot is 12 inches, so feet × 12 gives inches.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Multiply by 12.",
+   "96, 120."
+  ],
+  "answer": "8 feet = 96 inches and 10 feet = 120 inches.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-8": {
+  "goal": "We find: Hamad's height in inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "4 feet = 4 × 12 = 48 inches.",
+   "Add the 6 inches: 48 + 6.",
+   "So Hamad is 54 inches tall."
+  ],
+  "why": "4 feet is 48 inches, and 6 inches more makes 54 inches.",
+  "say": [
+   "4 feet = 48 inches.",
+   "Add 6 inches.",
+   "Hamad is 54 inches."
+  ],
+  "answer": "Hamad is 54 inches tall."
+ },
+ "exit-1": {
+  "goal": "We decide: the best estimate for a laptop.",
+  "steps": [
+   "1 pound is about a bag of sugar.",
+   "4 ounces is like 4 slices of bread. Too light.",
+   "4 grams is too light. 4 tons is like 2 cars.",
+   "So circle b) 4 pounds."
+  ],
+  "why": "A laptop is about as heavy as 4 bags of sugar.",
+  "say": [
+   "1 pound is a bag of sugar.",
+   "A laptop is about 4.",
+   "Circle 4 pounds."
+  ],
+  "answer": "Circle b) 4 pounds."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 12 = ?",
+  "steps": [
+   "Count in 12s, 3 times: 12, 24, 36.",
+   "That is 3 jumps.",
+   "So 3 × 12 = 36."
+  ],
+  "why": "3 jumps of 12 land on 36.",
+  "say": [
+   "Count in 12s, 3 times.",
+   "12, 24, 36.",
+   "3 × 12 = 36."
+  ],
+  "answer": "3 × 12 = 36."
+ },
+ "warm-2": {
+  "goal": "We find: 7,451 rounded to the nearest hundred.",
+  "steps": [
+   "7,451 is between 7,400 and 7,500.",
+   "Mark halfway: 7,450.",
+   "7,451 is after halfway.",
+   "7,451 is nearer 7,500 than 7,400.",
+   "So 7,451 rounds to 7,500."
+  ],
+  "why": "7,451 is after halfway, 7,450, so it is nearer 7,500.",
+  "say": [
+   "7,451 is between 7,400 and 7,500.",
+   "It is after halfway.",
+   "7,451 rounds to 7,500."
+  ],
+  "answer": "7,451 rounds to 7,500."
+ },
+ "pre-1": {
+  "goal": "We find: 2 × 16 = .",
+  "steps": [
+   "Write 16 with 2 under the ones.",
+   "Ones: 6 × 2 = 12. Write 2, exchange 1 ten.",
+   "Tens: 1 × 2 = 2. 2 + 1 = 3.",
+   "So 2 × 16 = 32."
+  ],
+  "why": "We multiply each place by 2, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 2.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "2 × 16 = 32."
+  ],
+  "answer": "2 × 16 = 32."
+ },
+ "warm-3": {
+  "goal": "We decide: <, > or = to compare 3/5 and 4/5.",
+  "steps": [
+   "Draw 2 bars the same length, each in 5 equal parts.",
+   "Shade 3 parts and 4 parts.",
+   "The parts are the same size (fifths).",
+   "Compare the shaded parts: 3 is less than 4.",
+   "So 3/5 < 4/5."
+  ],
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
+  "say": [
+   "Same-size parts.",
+   "More parts is greater.",
+   "3/5 is less than 4/5."
+  ],
+  "answer": "3/5 < 4/5 (3/5 is less than 4/5)."
+ }
+}

@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Find how many cups are in 1 pint.", svg=col(C(["pint", "=", "cup", "cup"], s=1.2), eqs("1 pint = {B} cups"), gap=10), a="2 cups"),
         dict(prompt="Complete the table.", svg=TAB("pints", "cups", [[1, 2], [2, 4], [3, None], [5, None]]), a="3 pints = 6 cups; 5 pints = 10 cups"),
         dict(prompt="Convert 2 gallons to quarts.", svg=eqs("1 gallon = 4 quarts", "2 × 4 = {B}", "2 gallons = {B} quarts"), a="8 quarts"),
-        dict(prompt="Tiny says 3 quarts = 3 pints. Is Tiny right?", svg=col(C(["quart", "=", "pint", "pint"]), eqs("3 quarts = {B} pints"), gap=10),
+        dict(prompt="Eman says 3 quarts = 3 pints. Is Eman right?", svg=col(C(["quart", "=", "pint", "pint"]), eqs("3 quarts = {B} pints"), gap=10),
              work=choices(["Yes", "No"]), a="No. 3 quarts = 6 pints."),
     ],
     youdo=[
@@ -87,7 +87,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>1 gallon = 4 quarts (picture).</li><li>A gallons to quarts table.</li><li>3 quarts = 6 pints.</li></ol>
 <h4>Watch for</h4><ul><li><b>Dividing</b> (3 quarts = 1 pint): “Small units: will there be more or fewer?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the fact, B multiplies; then swap.</p>
-<h4>Watch for</h4><ul><li><b>The same number for both units</b> (Tiny): “1 quart is 2 pints. So 3 quarts is 3 × 2.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>The same number for both units</b> (Eman): “1 quart is 2 pints. So 3 quarts is 3 × 2.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. The 3 facts on a card on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: one picture, one table, one convert. Leave the ★★★ problems for later.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 quarts = 12 pints. Shows: multiplies by the fact.</li><li>Table: 8 and 12 quarts. Shows: the table grows by 4.</li></ul>
@@ -134,7 +134,7 @@ NOTES = {
              ell="Frame: “___ pints = ___ cups.”", tier2="Count in 2s.", watch="Writing 8 for 5 pints (next row pattern). Response: “Look at the pints: 5.”", tools=[MC(2, 5)]),
         dict(intro="We convert 2 gallons to quarts.", point="2 × 4 = 8 quarts.", steps=["Fact: 1 gallon = 4 quarts.", "2 × 4 = 8.", "8 quarts."],
              ell="Frame: “2 gallons = ___ quarts.”", tier2="Draw 2 jugs, 4 quarts each.", watch="Writing 6 (adding). Response: “Multiply by 4.”", tools=[CV]),
-        dict(intro="We check what Tiny says.", point="3 quarts = 6 pints, not 3.", steps=["Fact: 1 quart = 2 pints.", "3 × 2 = 6.", "Circle No."],
+        dict(intro="We check what Eman says.", point="3 quarts = 6 pints, not 3.", steps=["Fact: 1 quart = 2 pints.", "3 × 2 = 6.", "Circle No."],
              say="“Is a quart the same as a pint?”", student="“No. 3 quarts = 6 pints.”",
              ell="Frame: “I do not agree because ___.”", tier2="Show 1 quart = 2 pint cartons.", watch="Agreeing. Response: “1 quart is 2 pints.”", tools=[CV]),
     ],

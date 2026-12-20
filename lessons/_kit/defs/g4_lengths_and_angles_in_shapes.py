@@ -95,7 +95,7 @@ L = dict(
              notes="Every angle in an equilateral triangle is 60°. Angle a is made of 2 of those angles: 60 + 60 = 120."),
         dict(prompt="Find the missing lengths a and b.", svg=rect("9 cm", "4 cm", "a", "b"), work=frs("a = {B} cm", "b = {B} cm"), a="9; 4",
              notes="Opposite sides of a rectangle are equal: a is the same as the top, b the same as the right side."),
-        dict(prompt="Tiny says: “Angle a is 40°.” Circle True or False.", svg=SQ_DIAG, work=TF, a="False. The diagonal cuts 90° in half: a = 45°."),
+        dict(prompt="Bilal says: “Angle a is 40°.” Circle True or False.", svg=SQ_DIAG, work=TF, a="False. The diagonal cuts 90° in half: a = 45°."),
     ],
     youdo=[
         dict(stars=1, prompt="Find angle a.", svg=rect_diag("60°"), work=fr("a = 90° − 60° = {B}°"), a="30"),
@@ -186,7 +186,7 @@ attach(L, {
           tools=[{"k": "patternblocks", "set": "blocks"}]),
         N("In this problem we use opposite sides.", "Opposite sides of a rectangle are equal: a = 9 cm, b = 4 cm.", ["a faces the 9 cm side.", "b faces the 4 cm side."], "Frame: “Opposite sides are equal, so a = 9 cm.”",
           "Trace the opposite sides with 2 fingers.", "Writing a = 4. Response: “Which side is opposite a?”", tools=[{"k": "shapes2d", "shapes": ["rectangle"]}]),
-        N("In this problem we check Tiny.", "The diagonal cuts the 90° corner into 2 equal parts: 45°, not 40°.", ["Corner = 90.", "Half = 45.", "Circle False."],
+        N("In this problem we check Bilal.", "The diagonal cuts the 90° corner into 2 equal parts: 45°, not 40°.", ["Corner = 90.", "Half = 45.", "Circle False."],
           "Frame: “False. a = 90 ÷ 2 = 45°.”", "Fold a paper square.", "Circling True. Response: “Is 40 half of 90?”", tools=SQT),
     ],
     "youdo": [

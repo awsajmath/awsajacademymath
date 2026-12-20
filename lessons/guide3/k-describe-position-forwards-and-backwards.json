@@ -12,7 +12,7 @@
   {"n": 10, "say": "The car moves to the left.", "ask": "Forwards or backwards, and how many squares?", "look_for": {"right": "backwards; 2", "mistake": "Says left, not backwards."}},
   {"n": 11, "say": "Let's find the front of the bus.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 3rd square", "mistake": "Draws the dot to the right: thinks forwards is right."}},
   {"n": 12, "say": "The car moves backwards.", "ask": "Where does the car stop?", "look_for": {"right": "a dot in the 2nd square", "mistake": "Draws the dot to the right: goes the way the car faces."}},
-  {"n": 13, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}},
+  {"n": 13, "say": "Let's check Amal's idea.", "ask": "Is Amal right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "forwards", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "backwards", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "The bus moves forwards.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 4th square", "mistake": "Draws the dot to the right: thinks forwards is right."}},
@@ -24,6 +24,6 @@
   {"n": 22, "say": "The car makes 2 moves.", "ask": "Where does the car stop?", "look_for": {"right": "A dot in the 4th square, 3 squares from the start.", "mistake": "Draws the dot in the 5th square: does only the first move."}},
   {"n": 23, "say": "Let's find the front of the car and the bus.", "ask": "Do they go the same way?", "look_for": {"right": "No. They face different ways.", "mistake": "Circles Yes: thinks forwards is always the same way."}},
   {"n": 24, "say": "Now try this one on your own.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 3rd square", "mistake": "Guesses without looking at the picture."}},
-  {"n": 25, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}},
+  {"n": 25, "say": "Let's check Amal's idea.", "ask": "Is Amal right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}},
   {"n": 26, "say": "The car moves backwards.", "ask": "Where does the car stop?", "look_for": {"right": "a dot in the 2nd square", "mistake": "Draws the dot to the right: goes the way the car faces."}}
  ]}

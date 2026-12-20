@@ -29,9 +29,9 @@
    "lessons_per_week": null,
    "lessons": [
     {
-     "id": "G2_Apply_number_bonds_within_10",
-     "title": "Apply number bonds within 10",
-     "week": "W26",
+     "id": "G2_Inverse_operations",
+     "title": "Inverse operations",
+     "week": "W08",
      "codes": [
       "2.OA.B.2"
      ],
@@ -43,9 +43,23 @@
      ]
     },
     {
+     "id": "G2_Apply_number_bonds_within_10",
+     "title": "Apply number bonds within 10",
+     "week": "W28",
+     "codes": [
+      "2.OA.B.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G2_Multiplication_equal_groups",
      "title": "Multiplication - equal groups",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "2.OA.C.4",
       "3.OA.A.1"
@@ -60,7 +74,7 @@
     {
      "id": "G1_Make_equal_groups",
      "title": "Make equal groups",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -74,11 +88,11 @@
     {
      "id": "G1_Add_equal_groups",
      "title": "Add equal groups",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -88,7 +102,7 @@
     {
      "id": "K_Make_arrays",
      "title": "Make arrays",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.4"
      ],
@@ -102,7 +116,7 @@
     {
      "id": "G2_Odd_and_even_numbers",
      "title": "Odd and even numbers",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "2.OA.C.3"
      ],
@@ -116,7 +130,7 @@
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W29",
+     "week": "W30",
      "codes": [
       "2.OA.A.1"
      ],
@@ -130,7 +144,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W29",
+     "week": "W31",
      "codes": [
       "2.OA.A.1"
      ],
@@ -144,25 +158,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 17,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.G2.OA Domain pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Apply_number_bonds_within_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G2.OA Domain pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Apply_number_bonds_within_10 as the lesson has it"
+      "rule": "alignment",
+      "msg": "G1_Make_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain pre 3",
       "rule": "alignment",
-      "msg": "G1_Make_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+      "msg": "G1_Add_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Add_equal_groups as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,27 +204,21 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G2.OA Domain",
-      "rule": "coverage",
-      "msg": "2.OA.B.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G2.OA Domain post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G2_Apply_number_bonds_within_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G2.OA Domain post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Apply_number_bonds_within_10 as the lesson has it"
+      "rule": "alignment",
+      "msg": "G1_Make_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain post 3",
       "rule": "alignment",
-      "msg": "G1_Make_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+      "msg": "G1_Add_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Add_equal_groups as the lesson has it"
      },
      {
       "level": "WARN",
@@ -240,19 +248,19 @@
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W27) has no item: the exam samples the lessons"
+      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W28) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Add equal groups\" (G1_Add_equal_groups, W28) has no item: the exam samples the lessons"
+      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W28) has no item: the exam samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g2-oa/domain-pre.pdf",
      "key": "domain-g2-oa/domain-pre-key.pdf",
      "pages": 3,
@@ -262,40 +270,44 @@
        "id": "DOMAIN_G2_OA-domain-pre-1",
        "n": 1,
        "ccss": [
-        "2.NBT.B.7"
+        "2.OA.B.2"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
-       "prompt": "Count the hundreds. Find 200 + 500.",
-       "form_prompt": "Count the hundreds. Find 200 + 500.",
+       "ccss_label": "2.OA.B.2",
+       "prompt": "Write the fact family.",
+       "form_prompt": "Write the fact family.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "700",
+       "answer": "8 + 6 = 14",
        "accept": [
-        "700"
+        "8 + 6 = 14"
        ],
-       "paper_answer": "700",
-       "answer_full": "700 (2 hundreds + 5 hundreds = 7 hundreds)",
+       "paper_answer": "8 + 6 = 14",
+       "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
        "points": 1,
-       "help": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-1.png",
        "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W26",
-        "problem": "You Do 2",
-        "helper": "join",
-        "slug": "g2-apply-number-bonds-within-10"
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6",
+        "9": "8",
+        "17": "14"
+       },
        "pacings": [
         "S",
         "P",
@@ -304,64 +316,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
       {
        "id": "DOMAIN_G2_OA-domain-pre-2",
        "n": 2,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.7",
-       "prompt": "Use 8 − 5 = 3.",
-       "form_prompt": "Use 8 − 5 = 3. 80 − 50 = (a) ___ 800 − 500 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "30; 300",
-       "accept": [
-        "30; 300",
-        "30, 300"
-       ],
-       "paper_answer": "300",
-       "answer_full": "30 · 300",
-       "points": 1,
-       "help": "Say: \"Use 8 − 5 = 3.\" Read the answer line: \"80 − 50 = blank 800 − 500 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use 8 − 5 = 3.\" Read the answer line: \"80 − 50 = blank 800 − 500 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "80 − 50 = ___ 800 − 500 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W26",
-        "problem": "You Do 3",
-        "helper": "",
-        "slug": "g2-apply-number-bonds-within-10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W27-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G2_OA-domain-pre-3",
-       "n": 3,
        "ccss": [
         "2.OA.C.4"
        ],
@@ -385,12 +346,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-3.png",
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -408,7 +369,58 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Write the addition.",
+       "form_prompt": "Write the addition. (a) ___ + (b) ___ + (c) ___ = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 5; 5; 15",
+       "accept": [
+        "5; 5; 5; 15",
+        "5, 5, 5, 15"
+       ],
+       "paper_answer": "5 + 5 + 5 = 15",
+       "answer_full": "5 + 5 + 5 = 15",
+       "points": 1,
+       "help": "Say: \"Write the addition.\" Point to the picture. Read the answer line: \"blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the addition.\" Point to the picture. Read the answer line: \"blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Add_equal_groups",
+        "title": "Add equal groups",
+        "url": "/lessons/g1-add-equal-groups/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "grp",
+        "slug": "g1-add-equal-groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -443,7 +455,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -461,7 +473,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -497,7 +509,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -512,7 +524,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -548,7 +560,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -563,7 +575,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -598,7 +610,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -617,7 +629,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -652,7 +664,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "steps2",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -667,15 +679,15 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       }
      ],
-     "week": "W27"
+     "week": "W31"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g2-oa/domain-post.pdf",
      "key": "domain-g2-oa/domain-post-key.pdf",
      "pages": 3,
@@ -685,41 +697,44 @@
        "id": "DOMAIN_G2_OA-domain-post-1",
        "n": 1,
        "ccss": [
-        "2.NBT.B.7"
+        "2.OA.B.2"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. (a) ___ + 300 = 700 900 − (b) ___ = 600 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "2.OA.B.2",
+       "prompt": "Write the fact family.",
+       "form_prompt": "Write the fact family.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "400; 300",
+       "answer": "8 + 7 = 15",
        "accept": [
-        "400; 300",
-        "400, 300"
+        "8 + 7 = 15"
        ],
-       "paper_answer": "300",
-       "answer_full": "400 · 300",
+       "paper_answer": "8 + 7 = 15",
+       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"blank + 300 = 700 900 − blank = 600\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"blank + 300 = 700 900 − blank = 600\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ + 300 = 700 900 − ___ = 600",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-1.png",
        "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W26",
-        "problem": "You Do 6",
-        "helper": "",
-        "slug": "g2-apply-number-bonds-within-10"
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7",
+        "9": "8",
+        "17": "15"
+       },
        "pacings": [
         "S",
         "P",
@@ -728,64 +743,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
       {
        "id": "DOMAIN_G2_OA-domain-post-2",
        "n": 2,
-       "ccss": [
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.5",
-       "prompt": "Write one addition and one subtraction.",
-       "form_prompt": "Write one addition and one subtraction. (a) ___ + (b) ___ = 60 60 − (c) ___ = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "20; 40; 20; 40",
-       "accept": [
-        "20; 40; 20; 40",
-        "20, 40, 20, 40"
-       ],
-       "paper_answer": "20 + 40 = 60",
-       "answer_full": "20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)",
-       "points": 1,
-       "help": "Say: \"Write one addition and one subtraction.\" Point to the picture. Read the answer line: \"blank + blank = 60 60 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write one addition and one subtraction.\" Point to the picture. Read the answer line: \"blank + blank = 60 60 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ + ___ = 60 60 − ___ = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-2.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W26",
-        "problem": "You Do 5",
-        "helper": "bm",
-        "slug": "g2-apply-number-bonds-within-10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W27-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G2_OA-domain-post-3",
-       "n": 3,
        "ccss": [
         "2.OA.C.4"
        ],
@@ -809,12 +773,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-3.png",
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-2.png",
        "source_lesson": {
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -832,7 +796,58 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ equal groups of (b) ___ (c) ___ + (d) ___ + (e) ___ + (f) ___ = (g) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 2; 2; 2; 2; 2; 8",
+       "accept": [
+        "4; 2; 2; 2; 2; 2; 8",
+        "4, 2, 2, 2, 2, 2, 8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "4 equal groups of 2 · 2 + 2 + 2 + 2 = 8",
+       "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank equal groups of blank blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank equal groups of blank blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ equal groups of ___ ___ + ___ + ___ + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-3.png",
+       "source_lesson": {
+        "id": "G1_Add_equal_groups",
+        "title": "Add equal groups",
+        "url": "/lessons/g1-add-equal-groups/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "grp",
+        "slug": "g1-add-equal-groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -867,7 +882,7 @@
         "id": "K_Make_arrays",
         "title": "Make arrays",
         "url": "/lessons/k-make-arrays/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "objarr",
         "slug": "k-make-arrays"
@@ -885,7 +900,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -921,7 +936,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "tower",
         "slug": "g2-odd-and-even-numbers"
@@ -936,7 +951,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -972,7 +987,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g2-odd-and-even-numbers"
@@ -987,7 +1002,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -1022,7 +1037,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W29",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "bm",
         "slug": "g2-solve-one-step-word-problems-using-bar-models"
@@ -1040,7 +1055,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       },
@@ -1075,7 +1090,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W29",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "cmp",
         "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
@@ -1090,12 +1105,12 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W27-W30"
+         "weeks": "W28-W31"
         }
        ]
       }
      ],
-     "week": "W30"
+     "week": "W31"
     }
    }
   }
@@ -1106,11 +1121,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W27-W30"
+   "weeks": "W28-W31"
   }
  ],
- "pre_week": "W27",
- "post_week": "W30",
+ "pre_week": "W28",
+ "post_week": "W31",
  "standards_taught": [
   "2.OA.A.1",
   "2.OA.B.2",
@@ -1118,14 +1133,12 @@
   "2.OA.C.4"
  ],
  "standards_covered": [
-  "2.NBT.B.7",
   "2.OA.A.1",
+  "2.OA.B.2",
   "2.OA.C.3",
   "2.OA.C.4"
  ],
- "standards_uncovered": {
-  "2.OA.B.2": "g2-apply-number-bonds-within-10: no problem makes a parallel pre/post item (no number to change and no sibling, or a draw/explain task)"
- },
+ "standards_uncovered": {},
  "left_out": {},
  "dropped": {}
 }

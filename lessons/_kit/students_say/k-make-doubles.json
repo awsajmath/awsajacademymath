@@ -13,7 +13,7 @@
   "1f089556ec": "I draw the *same* / on the empty frame. | 4 + 4 = [8]. / Double 4 is [8].",
   "54f3202fca": "A *double* is a number / added to itself. | Double 3 is [3 + 3]. / Double 5 is [5 + 5]. / Double 2 is [2 + 2].",
   "6268fe1a2f": "A double has / *the same* number twice. | 4 and 3 are not the same. / I circle [No].",
-  "887380113e": "Double 3 is 3 / and the *same again*. | Double 3 is [6], not 4. / It is [false].",
+  "66d1c9fd17": "Double 3 is 3 / and the *same again*. | Double 3 is [6], not 4. / It is [false].",
   "83af75c298": "2 fingers and / the *same again*. | Double 2 is [4].",
   "575e374018": "4 dots and / the *same again*. | 4 + 4 = [8]. / Double 4 is [8].",
   "95ceb0dfda": "A *double* is a number / added to itself. | Double 1 is [1 + 1]. / Double 4 is [4 + 4]. / Double 6 is [6 + 6].",
@@ -22,7 +22,7 @@
   "f6844c29c1": "7 and the *same again*. / I count on from 7. | 7 + 7 = [14]. / Double 7 is [14].",
   "470842e122": "A double is / *the same number* twice. | [4] + [4] = 8.",
   "386b0bcd2d": "1 ten and the *same again* / is 2 tens. | Double 10 is [20].",
-  "7cbda4e42e": "10 is *double 5*. / 5 and 5 make 10. | There were [5] first.",
+  "c6724d05b6": "10 is *double 5*. / 5 and 5 make 10. | There were [5] first.",
   "057559cf46": "I draw the *same* / on the empty frame. | 5 + 5 = [10]. / Double 5 is [10]."
  }
 }

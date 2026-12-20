@@ -7,8 +7,8 @@ pictograms with a key. Year build yb52 (24 Nov)."""
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, fr, wq, Wm, calc, choices, balance, pictogram, symrow, CT, CMP)
 
-GOALS = pictogram(["Ben", "Sam", "Tom"], [2, 4, 5], key="2 goals", head=("Name", "Goals"), slots=5)
-GOALS_S = pictogram(["Ben", "Sam", "Tom"], [2, 4, 5], key="2 goals", head=("Name", "Goals"), slots=5, slot=False)
+GOALS = pictogram(["Bilal", "Saad", "Tariq"], [2, 4, 5], key="2 goals", head=("Name", "Goals"), slots=5)
+GOALS_S = pictogram(["Bilal", "Saad", "Tariq"], [2, 4, 5], key="2 goals", head=("Name", "Goals"), slots=5, slot=False)
 SAND = pictogram(["tuna", "cheese", "egg"], [5, 4, 2], sym="triangle", key="5 children", head=("Filling", "Number of children"), slots=5)
 SPORT = pictogram(["football", "tennis", "golf", "rugby"], [3, 2, 1.5, 2.5], key="10 children", head=("Sport", "Number of children"), slots=4)
 SPORT_S = pictogram(["football", "tennis", "golf", "rugby"], [3, 2, 1.5, 2.5], key="10 children", head=("Sport", "Children"), slots=3, slot=False)
@@ -44,10 +44,10 @@ L = dict(
         stem="1 circle = ___, so ___ circles represent ___.",
     ),
     ido=[
-        dict(prompt="Find how many goals Sam scored.", svg=GOALS, work=big("{B} goals"), a="8 goals (2, 4, 6, 8)",
+        dict(prompt="Find how many goals Saad scored.", svg=GOALS, work=big("{B} goals"), a="8 goals (2, 4, 6, 8)",
              notes="SAY: “The key shows 1 circle = 2 goals.” Touch each circle and count in 2s: 2, 4, 6, 8."),
-        dict(prompt="Find how many more goals Tom scored than Ben.", svg=GOALS, work=big("{B} more"), a="10 − 4 = 6 more",
-             notes="Tom 10, Ben 4. The gap is 3 extra circles: 2, 4, 6. Or 10 − 4 = 6."),
+        dict(prompt="Find how many more goals Tariq scored than Bilal.", svg=GOALS, work=big("{B} more"), a="10 − 4 = 6 more",
+             notes="Tariq 10, Bilal 4. The gap is 3 extra circles: 2, 4, 6. Or 10 − 4 = 6."),
     ],
     wedo=[
         dict(prompt="Find how many children chose tuna.", svg=SAND, work=big("{B} children"), a="25 children",
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the sports chosen by more than 20 children.", svg=SPORT, work=choices(["football", "tennis", "golf", "rugby"]),
              a="football and rugby"),
         dict(stars=3, prompt="Find how many children voted in total. Write the number sentence.", svg=SPORT_S, work=True, a="30 + 20 + 15 + 25 = 90 children"),
-        dict(stars=3, prompt="Tiny says: “There are 4 tiger symbols, so there are 4 tigers.” Is Tiny right? Explain why.", svg=CATS,
+        dict(stars=3, prompt="Esraa says: “There are 4 tiger symbols, so there are 4 tigers.” Is Esraa right? Explain why.", svg=CATS,
              work=yes_no() + fr("4 symbols = {S} tigers"), a="No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers."),
     ],
     exit=[
@@ -95,7 +95,7 @@ L["guide"] = guide(
     routine="Read the key, skip count the row, say the value; to compare, find the extra symbols.",
     route=["Read the key: 1 symbol is worth ___.", "Read one row by skip counting.", "Read a half symbol as half the key.",
            "Compare: how many more or fewer (the difference).", "Put together: add the row values."],
-    ido_watch=["<b>Says Sam scored 4:</b> “Read the key. Each circle is 2 goals.”",
+    ido_watch=["<b>Says Saad scored 4:</b> “Read the key. Each circle is 2 goals.”",
                "<b>Adds for how many more:</b> “More is the gap: the extra circles.”"],
     talk="Partner A reads the key. Partner B skip counts a row aloud. Swap for the next row.",
     wedo_watch=["<b>Counts triangles in 1s (5):</b> “1 triangle is 5 children: count in 5s.”",
@@ -110,7 +110,7 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: key, represents, difference.",
                       point="Each symbol represents a group (2, 5 or 10), so we skip count to read a row; half a symbol is half a group.",
-                      ell="Point to the key and say “1 circle represents 2 goals”. Students repeat, then skip count Sam's row together.",
+                      ell="Point to the key and say “1 circle represents 2 goals”. Students repeat, then skip count Saad's row together.",
                       student="“1 circle = 2 goals, so 4 circles represent 8 goals.” Rehearse: choral, partner, on your own.",
                       tier2="Put 2 cubes on each circle and count the cubes, then skip count.",
                       watch="Students who count symbols as 1s. Response: “What does the key say?”")
@@ -126,12 +126,12 @@ attach(L, {
           stuck="Gate: if reading a row with the key is not secure, use the instructional assistant pre-teach with cubes."),
     ],
     "ido": [
-        N("In this problem we read Sam's row.", "1 circle = 2 goals, so 4 circles represent 8 goals.", ["Read the key: 2.", "Touch each circle.", "Count in 2s: 2, 4, 6, 8."],
+        N("In this problem we read Saad's row.", "1 circle = 2 goals, so 4 circles represent 8 goals.", ["Read the key: 2.", "Touch each circle.", "Count in 2s: 2, 4, 6, 8."],
           "Frame: “1 circle = 2 goals, so 4 circles represent 8 goals.”", "2 cubes on each circle.", "Writing 4. Response: “What is 1 circle worth?”",
           say="“What does the key show?”", tools=[SC(2, 10)]),
-        N("In this problem we compare Tom and Ben.", "Tom 10, Ben 4: the extra 3 circles are 6 goals.", ["Tom: 10.", "Ben: 4.", "10 − 4 = 6."],
-          "Frame: “Tom scored 6 more goals than Ben.”", "Ring the extra circles; count in 2s.", "Writing 3 (circles, not goals). Response: “Use the key.”",
-          tools=[CMP(10, 4, "Tom", "Ben")]),
+        N("In this problem we compare Tariq and Bilal.", "Tariq 10, Bilal 4: the extra 3 circles are 6 goals.", ["Tariq: 10.", "Bilal: 4.", "10 − 4 = 6."],
+          "Frame: “Tariq scored 6 more goals than Bilal.”", "Ring the extra circles; count in 2s.", "Writing 3 (circles, not goals). Response: “Use the key.”",
+          tools=[CMP(10, 4, "Tariq", "Bilal")]),
     ],
     "wedo": [
         N("In this problem we read the tuna row.", "1 triangle = 5: 5, 10, 15, 20, 25.", ["Read the key: 5.", "Count in 5s along the row."], "Partner A counts; partner B checks.",
@@ -140,7 +140,7 @@ attach(L, {
           "Frame: “Tuna is most popular.”", "Ruler along the rows.", "Circling egg. Response: “Most is the longest.”", tools=[SC(5, 25)]),
         N("In this problem we compare tuna and egg.", "25 − 10 = 15: the 3 extra triangles are 15.", ["Tuna 25.", "Egg 10.", "25 − 10 = 15."],
           "Frame: “15 more chose tuna.”", "Ring the extra triangles; count in 5s.", "Writing 3. Response: “Use the key.”", tools=[CMP(25, 10, "tuna", "egg")]),
-        N("In this problem we add every row.", "Find each row (4, 8, 10), then add: 22.", ["Ben 4, Sam 8, Tom 10.", "4 + 8 = 12.", "12 + 10 = 22."],
+        N("In this problem we add every row.", "Find each row (4, 8, 10), then add: 22.", ["Bilal 4, Saad 8, Tariq 10.", "4 + 8 = 12.", "12 + 10 = 22."],
           "Frame: “They scored 22 goals altogether.”", "Number track.", "Adding circles (11). Response: “Add goals, not circles.”", tools=[PT([4, 8, 10])]),
     ],
     "youdo": [
@@ -162,8 +162,8 @@ attach(L, {
         N("In this problem we find the total.", "★★★ 30 + 20 + 15 + 25 = 90.", ["Write each row: 30, 20, 15, 25.", "30 + 20 = 50.", "15 + 25 = 40.", "50 + 40 = 90."],
           "Frame: “90 children voted.”", "Pair numbers that make 10s.", "Adding circles (9). Response: “Add children, not circles.”",
           tell="“Find each row first. Then add.”", reveals="Totals with a key. Skip if overloaded.", tools=[PT([30, 20, 15, 25])]),
-        N("In this problem we check Tiny's idea.", "★★★ 1 symbol = 2 big cats, so 4 symbols represent 8 tigers.", ["Read the key: 2.", "Count in 2s: 2, 4, 6, 8.", "Circle No."],
-          "Frame: “No. 4 symbols represent 8 tigers.”", "2 cubes on each star.", "Agreeing with Tiny. Response: “What does the key say?”",
+        N("In this problem we check Esraa's idea.", "★★★ 1 symbol = 2 big cats, so 4 symbols represent 8 tigers.", ["Read the key: 2.", "Count in 2s: 2, 4, 6, 8.", "Circle No."],
+          "Frame: “No. 4 symbols represent 8 tigers.”", "2 cubes on each star.", "Agreeing with Esraa. Response: “What does the key say?”",
           tell="“Always read the key.”", reveals="Uses the key, not the count of symbols. Skip if overloaded.", tools=[SC(2, 10)]),
     ],
     "exit": [
@@ -190,7 +190,7 @@ def add_support(L, sups):
 
 
 PG = lambda cats, vals, key, unit, icon="circle": {"k": "pictogram", "mode": "picture", "cats": cats, "vals": vals, "key": key, "unit": unit, "icon": icon}
-P_GOAL = PG(["Ben", "Sam", "Tom"], [4, 8, 10], 2, "goals")
+P_GOAL = PG(["Bilal", "Saad", "Tariq"], [4, 8, 10], 2, "goals")
 P_SAND = PG(["tuna", "cheese", "egg"], [25, 20, 10], 5, "children", "triangle")
 P_SPORT = PG(["football", "tennis", "golf", "rugby"], [30, 20, 15, 25], 10, "children")
 P_CATS = PG(["cheetah", "lion", "tiger"], [6, 4, 8], 2, "big cats", "star")
@@ -226,7 +226,7 @@ add_support(L, {
         SUP(["Show 7 counters.", "Take away 4.", "Count what is left: 3."], ["Draw a number line from 4 to 7.", "Jump 5, 6, 7: 3 jumps."],
             "“Take 4 away from 7. 3 are left.”", [{"k": "numberline", "from": 0, "to": 10, "marks": [4, 7], "jumps": [[4, 5, "1"], [5, 6, "1"], [6, 7, "1"]]}, {"k": "counters", "n": 7}]),
     ],
-    "ido": [ROW(4, 2, 8, "Sam", "goals", P_GOAL), DIFF(10, 4, "Tom", "Ben", 2, P_GOAL)],
+    "ido": [ROW(4, 2, 8, "Saad", "goals", P_GOAL), DIFF(10, 4, "Tariq", "Bilal", 2, P_GOAL)],
     "wedo": [
         ROW(5, 5, 25, "tuna", "children", P_SAND),
         SUP(["Make a cube tower for each row, 1 cube a symbol.", "The tallest tower is tuna."], ["Point to the end of each row.", "Same key, so the longest row is the most."],
@@ -302,7 +302,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many goals on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8 goals (2, 4, 6, 8)', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all', 'label': 'Count in 2s'}),
-        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 after the steps: 10 − 4 = 6 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Tom', 'value': 10}, {'label': 'Ben', 'value': 4}], 'diff': '?', 'answer': 6}),
+        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 after the steps: 10 − 4 = 6 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Tariq', 'value': 10}, {'label': 'Bilal', 'value': 4}], 'diff': '?', 'answer': 6}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show how many children chose tuna with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 (the number cards): 25 children', tool={'k': 'numberline', 'from': 0, 'to': 25, 'step': 5, 'labels': 'all', 'label': 'Count in 5s'}),
@@ -318,7 +318,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 after the steps: 25 − 15 = 10 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'rugby', 'value': 25}, {'label': 'golf', 'value': 15}], 'diff': '?', 'answer': 10}),
         dict(mode='tap', card='word', prompt='Point to all the sports chosen by more than 20 children.', choices=['football', 'tennis', 'golf', 'rugby'], answers=['football', 'rugby'], correct_when='Points to football and rugby', tool={'k': 'numberline', 'from': 0, 'to': 40, 'step': 10, 'labels': 'all', 'label': 'Count in 10s'}),
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[89, 90, 91], answer=90, correct_when='Shows 90 after the steps: 30 + 20 + 15 + 25 = 90 children', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [30, 20, 15, 25], 'answer': 90}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all', 'label': 'Count in 2s'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Esraa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 1 symbol = 2 big cats: 2, 4, 6, 8 tigers.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all', 'label': 'Count in 2s'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show how many children chose cheese with your number cards.', choices=[19, 20, 21], answer=20, correct_when='Shows 20 (the number cards): 20 children', tool={'k': 'numberline', 'from': 0, 'to': 25, 'step': 5, 'labels': 'all', 'label': 'Count in 5s'}),

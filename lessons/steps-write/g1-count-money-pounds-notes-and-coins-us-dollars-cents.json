@@ -1,0 +1,299 @@
+{
+ "pre-0": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Count in 10s. Each jump is +10.",
+   "The last number is 30.",
+   "Jump +10: 30 + 10 = 40.",
+   "So 10, 20, 30, 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "Count in 10s: add 10.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "pre-2": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each jump is +5.",
+   "The last number is 15.",
+   "Jump +5: 15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Count in 5s: add 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 5 is 3 and 2.",
+   "10 − 2 = 8.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "2 more back is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: 40 + 10 = ?",
+  "steps": [
+   "40 is 4 tens. 10 is 1 ten.",
+   "Think 4 + 1 = 5.",
+   "5 tens is 50.",
+   "So 40 + 10 = 50."
+  ],
+  "why": "4 + 1 = 5, so 4 tens + 1 ten = 5 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "10 is 1 ten.",
+   "4 + 1 = 5.",
+   "40 + 10 = 50."
+  ],
+  "answer": "40 + 10 = 50."
+ },
+ "ido-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 5s: QR 5, QR 10, QR 15, QR 20.",
+   "So the total is QR 20."
+  ],
+  "why": "QR 5 + QR 5 + QR 5 + QR 5 = QR 20.",
+  "say": [
+   "Count in 5s: 5, 10, 15, 20.",
+   "It is QR 20."
+  ],
+  "answer": "The total is QR 20."
+ },
+ "ido-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 20, QR 30, QR 35, QR 36.",
+   "So the total is QR 36."
+  ],
+  "why": "QR 10 + QR 10 + QR 10 + QR 5 + QR 1 = QR 36.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 30, 35, 36.",
+   "It is QR 36."
+  ],
+  "answer": "The total is QR 36."
+ },
+ "wedo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 10s: QR 10, QR 20, QR 30.",
+   "So the total is QR 30."
+  ],
+  "why": "QR 10 + QR 10 + QR 10 = QR 30.",
+  "say": [
+   "Count in 10s: 10, 20, 30.",
+   "It is QR 30."
+  ],
+  "answer": "The total is QR 30."
+ },
+ "wedo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 50, QR 60, QR 70, QR 75, QR 76, QR 77.",
+   "So the total is QR 77."
+  ],
+  "why": "QR 50 + QR 10 + QR 10 + QR 5 + QR 1 + QR 1 = QR 77.",
+  "say": [
+   "Biggest first.",
+   "Count on to 77.",
+   "It is QR 77."
+  ],
+  "answer": "The total is QR 77."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 50, QR 60, QR 65, QR 70, QR 71.",
+   "So the total is QR 71."
+  ],
+  "why": "QR 50 + QR 10 + QR 5 + QR 5 + QR 1 = QR 71.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 65, 70, 71.",
+   "It is QR 71."
+  ],
+  "answer": "The total is QR 71."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 10s: QR 10, QR 20, QR 30, QR 40, QR 50.",
+   "So the total is QR 50."
+  ],
+  "why": "5 notes of QR 10 make QR 50.",
+  "say": [
+   "Count in 10s to 50.",
+   "It is QR 50."
+  ],
+  "answer": "The total is QR 50."
+ },
+ "youdo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the notes in 5s: QR 5, QR 10, QR 15.",
+   "So the total is QR 15."
+  ],
+  "why": "QR 5 + QR 5 + QR 5 = QR 15.",
+  "say": [
+   "Count in 5s: 5, 10, 15.",
+   "It is QR 15."
+  ],
+  "answer": "The total is QR 15."
+ },
+ "youdo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 20, QR 25, QR 26, QR 27.",
+   "So the total is QR 27."
+  ],
+  "why": "QR 10 + QR 10 + QR 5 + QR 1 + QR 1 = QR 27.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26, 27.",
+   "It is QR 27."
+  ],
+  "answer": "The total is QR 27."
+ },
+ "youdo-4": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 50, QR 60, QR 70, QR 80, QR 85.",
+   "So the total is QR 85."
+  ],
+  "why": "QR 50 + QR 10 + QR 10 + QR 10 + QR 5 = QR 85.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 80, 85.",
+   "It is QR 85."
+  ],
+  "answer": "The total is QR 85."
+ },
+ "wedo-3": {
+  "goal": "We decide: are 4 notes of QR 5 worth the same as 2 notes of QR 10?",
+  "steps": [
+   "4 notes of QR 5: count in 5s: 5, 10, 15, 20.",
+   "2 notes of QR 10: count in 10s: 10, 20.",
+   "Both are QR 20.",
+   "So circle True. Both are QR 20."
+  ],
+  "why": "4 × 5 = 20 and 2 × 10 = 20.",
+  "say": [
+   "5, 10, 15, 20.",
+   "10, 20.",
+   "It is true."
+  ],
+  "answer": "True. Both are QR 20."
+ },
+ "youdo-2": {
+  "goal": "We find: the note worth the most.",
+  "steps": [
+   "Read each value: 5, 50, 10, 1.",
+   "50 is the biggest number.",
+   "So circle QR 50."
+  ],
+  "why": "QR 50 is worth more than QR 10, QR 5 and QR 1.",
+  "say": [
+   "Read each value.",
+   "50 is the most.",
+   "Circle QR 50."
+  ],
+  "answer": "Circle QR 50."
+ },
+ "youdo-5": {
+  "goal": "We find: how much money Amna and Ali have in all.",
+  "steps": [
+   "Write 45 + 38 in columns.",
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 3 + 1 = 8.",
+   "So they have QR 83 in all."
+  ],
+  "why": "10 ones make 1 ten. The new ten goes in the tens column.",
+  "say": [
+   "Ones: 13. Exchange.",
+   "Tens: 8.",
+   "They have QR 83."
+  ],
+  "answer": "They have QR 83 in all."
+ },
+ "youdo-6": {
+  "goal": "We find: who has more money.",
+  "steps": [
+   "Count Sara's notes: QR 5, 10, 15, 16. Sara has QR 16.",
+   "Count Omar's notes: QR 10, 15. Omar has QR 15.",
+   "16 is more than 15.",
+   "So Sara has more money: QR 16."
+  ],
+  "why": "QR 16 is QR 1 more than QR 15.",
+  "say": [
+   "Sara has QR 16.",
+   "Omar has QR 15.",
+   "Sara has more."
+  ],
+  "answer": "Sara has more money: QR 16.",
+  "note": "The notes are only in the picture; the guide gives the counts."
+ },
+ "exit-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 20, QR 25, QR 30, QR 31.",
+   "So the total is QR 31."
+  ],
+  "why": "QR 10 + QR 10 + QR 5 + QR 5 + QR 1 = QR 31.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 30, 31.",
+   "It is QR 31."
+  ],
+  "answer": "The total is QR 31.",
+  "note": "Exit answer key is empty; the guide counts on 10, 20, 25, 30, 31."
+ },
+ "youdo-7": {
+  "goal": "We find: how much money Mona has now.",
+  "steps": [
+   "2 notes of QR 10: QR 20.",
+   "3 notes of QR 5: QR 15. 20 + 15 = 35.",
+   "Her dad gives QR 50: 35 + 50 = 85.",
+   "So Mona has QR 85 now."
+  ],
+  "why": "QR 20 + QR 15 + QR 50 = QR 85.",
+  "say": [
+   "QR 20 and QR 15.",
+   "That is QR 35.",
+   "Add 50: QR 85."
+  ],
+  "answer": "Mona has QR 85 now."
+ },
+ "exit-1": {
+  "goal": "We find: who has more money.",
+  "steps": [
+   "Count A, the biggest note first: QR 12.",
+   "Count B the same way: QR 11.",
+   "12 is more than 11.",
+   "So A has more money: QR 12."
+  ],
+  "why": "QR 12 is QR 1 more than QR 11.",
+  "say": [
+   "A has QR 12.",
+   "B has QR 11.",
+   "A has more."
+  ],
+  "answer": "A has more money: QR 12.",
+  "note": "The notes are only in the picture; the amounts are from the key."
+ }
+}

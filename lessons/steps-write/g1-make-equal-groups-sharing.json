@@ -1,0 +1,303 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 9 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 9 is 1 and 8.",
+   "10 and 8 more is 18.",
+   "So 9 + 9 = 18."
+  ],
+  "why": "9 + 9 is a double. We made 10 first. 10 and 8 make 18.",
+  "say": [
+   "9 and 1 make 10.",
+   "9 is 1 and 8.",
+   "10 and 8 is 18."
+  ],
+  "answer": "9 + 9 = 18."
+ },
+ "warm-3": {
+  "goal": "We find: 17 − 5 = ?",
+  "steps": [
+   "17 is 10 and 7.",
+   "Think 7 − 5 = 2.",
+   "10 and 2 make 12.",
+   "So 17 − 5 = 12."
+  ],
+  "why": "The 10 stays. 7 − 5 = 2. Check: 12 + 5 = 17.",
+  "say": [
+   "17 is 10 and 7.",
+   "7 − 5 = 2.",
+   "17 − 5 = 12."
+  ],
+  "answer": "17 − 5 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: how many ones make 1 ten?",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 half shaded?",
+  "steps": [
+   "Count the equal parts: 2. They are halves.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "So yes, 1 half is shaded."
+  ],
+  "why": "1 of 2 equal parts is shaded, and that is 1 half.",
+  "say": [
+   "2 equal parts are halves.",
+   "1 part is shaded.",
+   "Yes, 1 half is shaded."
+  ],
+  "answer": "Yes, 1 half is shaded."
+ },
+ "exit-0": {
+  "goal": "We find: 18 shared into 3 equal groups.",
+  "steps": [
+   "There are 18 and 3 groups.",
+   "Draw 1 in each group. Go around again until 18 are used.",
+   "Count 1 group: 6.",
+   "So there are 6 in each group. 18 ÷ 3 = 6."
+  ],
+  "why": "6 + 6 + 6 = 18.",
+  "say": [
+   "I share 1 at a time.",
+   "6 in each group.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "There are 6 in each group. 18 ÷ 3 = 6.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 15 counters shared onto 3 plates.",
+  "steps": [
+   "There are 15 counters and 3 plates.",
+   "Deal 1 to each plate, round and round.",
+   "Stop when none are left. Count 1 plate: 5.",
+   "So there are 5 in each group. 15 ÷ 3 = 5."
+  ],
+  "why": "5 + 5 + 5 = 15.",
+  "say": [
+   "I share 1 at a time.",
+   "5 in each group.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "There are 5 in each group. 15 ÷ 3 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: 12 shared into 4 equal parts on the bar.",
+  "steps": [
+   "The whole bar is 12. It has 4 equal parts.",
+   "Try 3 in each part: 3, 6, 9, 12.",
+   "4 parts of 3 make 12. Write 3 in each part.",
+   "So there are 3 in each part. 12 ÷ 4 = 3."
+  ],
+  "why": "3 + 3 + 3 + 3 = 12.",
+  "say": [
+   "3, 6, 9, 12.",
+   "3 in each part.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "There are 3 in each part. 12 ÷ 4 = 3."
+ },
+ "wedo-0": {
+  "goal": "We find: 20 counters shared into 4 equal groups.",
+  "steps": [
+   "There are 20 counters and 4 groups.",
+   "Draw 1 in each group. Go around again.",
+   "Stop at 20. Count 1 group: 5.",
+   "So there are 5 in each group. 20 ÷ 4 = 5."
+  ],
+  "why": "5 + 5 + 5 + 5 = 20.",
+  "say": [
+   "5 in each group.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "There are 5 in each group. 20 ÷ 4 = 5."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 18 ÷ 2 = 8 true or false?",
+  "steps": [
+   "Share 18 onto 2 plates, 1 at a time.",
+   "Count 1 plate: 9.",
+   "9 is not 8.",
+   "So it is false. Circle False. 18 ÷ 2 = 9."
+  ],
+  "why": "9 + 9 = 18. 8 + 8 is only 16.",
+  "say": [
+   "Each plate has 9.",
+   "18 ÷ 2 is 9.",
+   "It is false."
+  ],
+  "answer": "False. 18 ÷ 2 = 9."
+ },
+ "wedo-3": {
+  "goal": "We find: how many dates each friend gets. Ali shares 12 dates between 3 friends.",
+  "steps": [
+   "Ali has 12 dates and 3 friends.",
+   "Shares equally: deal 1 to each friend, round and round.",
+   "Stop when none are left. Count 1 friend: 4.",
+   "So 12 ÷ 3 = 4. Each friend gets 4 dates."
+  ],
+  "why": "4 + 4 + 4 = 12.",
+  "say": [
+   "12 shared by 3.",
+   "Each friend gets 4.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "Each friend gets 4 dates. 12 ÷ 3 = 4."
+ },
+ "youdo-1": {
+  "goal": "We find: 10 shared into 2 equal groups.",
+  "steps": [
+   "There are 10 and 2 groups.",
+   "Deal 1 to each group, round and round.",
+   "Count 1 group: 5.",
+   "So 10 ÷ 2 = 5."
+  ],
+  "why": "5 + 5 = 10.",
+  "say": [
+   "5 in each.",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "10 ÷ 2 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: 9 counters shared into 3 equal groups.",
+  "steps": [
+   "There are 9 counters and 3 groups.",
+   "Draw 1 in each group. Go around again until 9.",
+   "Count 1 group: 3.",
+   "So 9 ÷ 3 = 3."
+  ],
+  "why": "3 + 3 + 3 = 9.",
+  "say": [
+   "3 in each.",
+   "9 ÷ 3 = 3."
+  ],
+  "answer": "9 ÷ 3 = 3."
+ },
+ "youdo-3": {
+  "goal": "We find: 20 shared into 5 equal parts on the bar.",
+  "steps": [
+   "The whole bar is 20. It has 5 equal parts.",
+   "Try 4 in each part: 4, 8, 12, 16, 20.",
+   "5 parts of 4 make 20. Write 4 in each part.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "why": "4 + 4 + 4 + 4 + 4 = 20.",
+  "say": [
+   "4, 8, 12, 16, 20.",
+   "4 in each part.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "20 ÷ 5 = 4."
+ },
+ "youdo-5": {
+  "goal": "We find: how many pencils in each pot. 15 pencils are shared into 5 pots.",
+  "steps": [
+   "There are 15 pencils and 5 pots.",
+   "Shared: deal 1 to each pot, round and round.",
+   "Stop when none are left. Count 1 pot: 3.",
+   "So 15 ÷ 5 = 3. There are 3 pencils in each pot."
+  ],
+  "why": "3 + 3 + 3 + 3 + 3 = 15.",
+  "say": [
+   "15 shared into 5.",
+   "3 in each pot.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "There are 3 pencils in each pot. 15 ÷ 5 = 3."
+ },
+ "exit-1": {
+  "goal": "We find: the division for 30 flowers in 5 vases.",
+  "steps": [
+   "Draw a bar for 30. Split it into 5 equal parts.",
+   "Deal 30 into the parts, 1 at a time. Each part is 6.",
+   "Check: 6 + 6 + 6 + 6 + 6 = 30.",
+   "So 30 ÷ 5 = 6. There are 6 flowers in each vase."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "5 equal parts.",
+   "Each part is 6.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 3 in 12.",
+  "steps": [
+   "Count out 12 counters.",
+   "Put a ring around each 3: 3, 6, 9, 12.",
+   "Count the rings: 4.",
+   "So 12 in groups of 3 makes 4 groups."
+  ],
+  "why": "Each ring has 3, so the rings tell us how many groups.",
+  "say": [
+   "12 in groups of 3.",
+   "3, 6, 9, 12.",
+   "There are 4 groups."
+  ],
+  "answer": "4 groups."
+ },
+ "wedo-1": {
+  "goal": "We find: 6 tens shared into 3 equal groups, and 60 ÷ 3.",
+  "steps": [
+   "Draw a bar for 60. Split it into 3 equal parts.",
+   "Deal the 6 tens, 1 at a time. Each part has 2 tens.",
+   "2 tens is 20.",
+   "60 ÷ 3 = 20.",
+   "So there are 2 tens in each group, and 60 ÷ 3 = 20."
+  ],
+  "why": "We share tens like ones: 6 ÷ 3 = 2, so 6 tens ÷ 3 = 2 tens.",
+  "say": [
+   "I share tens like ones.",
+   "2 tens in each group.",
+   "60 ÷ 3 = 20."
+  ],
+  "answer": "2 tens in each group; 60 ÷ 3 = 20."
+ },
+ "youdo-0": {
+  "goal": "We find: how many in each group when 8 are shared into 4.",
+  "steps": [
+   "Draw a bar for 8. Split it into 4 equal parts.",
+   "Deal 8 into the parts, 1 at a time. Each part is 2.",
+   "Check: 2 + 2 + 2 + 2 = 8.",
+   "So there are 2 in each group."
+  ],
+  "why": "Equal parts have the same number, so we share equally.",
+  "say": [
+   "4 equal parts.",
+   "Each part is 2.",
+   "2 in each group."
+  ],
+  "answer": "There are 2 in each group."
+ },
+ "youdo-6": {
+  "goal": "We find: 4 tens shared into 2 equal groups, 40 ÷ 2.",
+  "steps": [
+   "Draw a bar for 40. Split it into 2 equal parts.",
+   "Deal the 4 tens, 1 at a time. Each part has 2 tens.",
+   "2 tens is 20.",
+   "So 40 ÷ 2 = 20. There are 2 tens in each group."
+  ],
+  "why": "We share tens like ones: 4 ÷ 2 = 2, so 4 tens ÷ 2 = 2 tens.",
+  "say": [
+   "I share tens like ones.",
+   "2 tens in each group.",
+   "40 ÷ 2 = 20."
+  ],
+  "answer": "40 ÷ 2 = 20 (2 tens in each group)."
+ }
+}

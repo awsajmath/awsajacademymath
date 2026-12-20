@@ -13,7 +13,7 @@
   "ac9b4bbb03": "÷ 10: every digit / moves *1 place right*. / 3 hundreds become 3 tens. | 380 ÷ 10 = [38].",
   "603b7f5ef8": "÷ 10: every digit / moves *1 place right*. | 150 ÷ 10 = [15].",
   "9a88c8f572": "÷ 100: every digit / moves *2 places right*. / A 0 holds the ones. | 7,000 ÷ 100 = [70].",
-  "cd0d9932b1": "÷ 100 is 2 places, / *not 1*. | 5,000 ÷ 100 = [50], / not 500. / I circle [No].",
+  "964c2856b8": "÷ 100 is 2 places, / *not 1*. | 5,000 ÷ 100 = [50], / not 500. / I circle [No].",
   "2dfea214c1": "*Multiply undoes divide*. / × 10 moves the digits / 1 place left. | 23 × 10 = [230]. / [230] ÷ 10 = 23.",
   "fa6d856454": "÷ 10: every digit / moves *1 place right*. | 260 ÷ 10 = [26].",
   "139c88670f": "÷ 10, ÷ 100, ÷ 1,000: / *1, 2, 3 places* right. | 5,000 ÷ 10 = [500]. / 5,000 ÷ 100 = [50]. / 5,000 ÷ 1,000 = [5].",

@@ -84,7 +84,7 @@ async function gradeLevel(b) {
     await p.click(`#maUnits [data-unit="${blk}"]`);
     await p.waitForFunction(() => !/Loading the lessons/.test(document.querySelector('#maLessonList').textContent), null, { timeout: 15000 });
     for (const pace of PACES) {
-      await p.click(`#maLessonList [data-pace-btn="${pace}"]`); await p.waitForTimeout(150);
+      await p.click(`#maUnits [data-pace-btn="${pace}"]`); await p.waitForTimeout(150);
       const L = `${g} D${blk} ${pace}`;
       const S = await p.evaluate(() => { const m = document.querySelector('.ll-map'); if (!m) return null;
         const bt = [...m.querySelectorAll('button')];

@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Compare each number in the 2 calculations.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Tariq right?",
    "look_for": {
     "right": "True. 563 is 1 less than 564 and 479 is 1 more than 478, so the total does not change.",
     "mistake": "Says False: thinks the numbers must be the same."
@@ -214,7 +214,7 @@
    "ask": "Is 2,168 − 437 greater than 2,168 − 435?",
    "look_for": {
     "right": "False. 437 is more taken away, so less is left: 2,168 − 437 is less.",
-    "mistake": "Agrees with Tiny: thinks taking away more leaves more."
+    "mistake": "Agrees with Amna: thinks taking away more leaves more."
    }
   }
  ]

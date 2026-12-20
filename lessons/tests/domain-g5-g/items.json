@@ -31,7 +31,7 @@
     {
      "id": "G4_Read_and_plot_coordinates",
      "title": "Read and plot coordinates",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "5.G.A.1"
      ],
@@ -73,20 +73,6 @@
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
-     "week": "W23",
-     "codes": [
-      "5.G.A.2"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G4_Draw_line_graphs",
-     "title": "Draw line graphs",
      "week": "W24",
      "codes": [
       "5.G.A.2"
@@ -111,6 +97,32 @@
       "P",
       "E"
      ]
+    },
+    {
+     "id": "G4_Draw_line_graphs",
+     "title": "Draw line graphs",
+     "week": "W25",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G5_Order_of_operations",
+     "title": "Order of operations",
+     "week": "W25",
+     "codes": [
+      "5.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
     }
    ],
    "gate": {
@@ -125,15 +137,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 2",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 2",
+      "where": "DOMAIN.G5.G Domain pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_plot_coordinates as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_The_first_quadrant as the lesson has it"
      },
      {
       "level": "WARN",
@@ -156,26 +162,32 @@
      {
       "level": "WARN",
       "where": "DOMAIN.G5.G Domain pre 6",
-      "rule": "alignment",
-      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 8",
+      "where": "DOMAIN.G5.G Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 8",
+      "rule": "alignment",
+      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain",
+      "rule": "coverage",
+      "msg": "5.OA.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -185,15 +197,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 2",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 2",
+      "where": "DOMAIN.G5.G Domain post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_plot_coordinates as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_The_first_quadrant as the lesson has it"
      },
      {
       "level": "WARN",
@@ -216,32 +222,38 @@
      {
       "level": "WARN",
       "where": "DOMAIN.G5.G Domain post 6",
-      "rule": "alignment",
-      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 8",
+      "where": "DOMAIN.G5.G Domain post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 8",
+      "rule": "alignment",
+      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain",
+      "rule": "sampled",
+      "msg": "\"Order of operations\" (G5_Order_of_operations, W25) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g5-g/domain-pre.pdf",
      "key": "domain-g5-g/domain-pre-key.pdf",
      "pages": 3,
@@ -278,7 +290,7 @@
         "id": "G4_Read_and_plot_coordinates",
         "title": "Read and plot coordinates",
         "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "hstack",
         "slug": "g4-read-and-plot-coordinates"
@@ -303,41 +315,48 @@
        "id": "DOMAIN_G5_G-domain-pre-2",
        "n": 2,
        "ccss": [
-        "5.G.A.1"
+        "5.G.A.1",
+        "5.G.A.2"
        ],
        "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of A, B and C.",
-       "form_prompt": "Write the coordinates of A, B and C.",
+       "ccss_label": "5.G.A.1 · 5.G.A.2",
+       "prompt": "Tariq says this point is (7, 3). Is Tariq correct? Circle.",
+       "form_prompt": "Tariq says this point is (7, 3). Is Tariq correct? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 7); (6, 9); (8, 2)",
-       "accept": [
-        "(1, 7); (6, 9); (8, 2)",
-        "(1, 7), (6, 9), (8, 2)"
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "(1, 7); (6, 9); (8, 2)",
-       "answer_full": "A (1, 7), B (6, 9), C (8, 2)",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (3, 7): across 3, then up 7.",
        "points": 1,
-       "help": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tariq says this point is (7, 3). Is Tariq correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tariq says this point is (7, 3). Is Tariq correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-2.png",
        "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
         "week": "W23",
-        "problem": "You Do 1",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
+        "problem": "You Do 5",
+        "helper": "RG",
+        "slug": "g5-the-first-quadrant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "7"
+       },
        "pacings": [
         "S",
         "P",
@@ -359,27 +378,24 @@
        ],
        "review": false,
        "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "Tiny says this point is (7, 3). Is Tiny correct? Circle.",
-       "form_prompt": "Tiny says this point is (7, 3). Is Tiny correct? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No",
+       "prompt": "Write the coordinates of A and B.",
+       "form_prompt": "Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "(4, 7); (8, 2)",
        "accept": [
-        "No",
-        "no"
+        "(4, 7); (8, 2)",
+        "(4, 7), (8, 2)"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. T is (3, 7): across 3, then up 7.",
+       "paper_answer": "(4, 7); (8, 2)",
+       "answer_full": "A (4, 7); B (8, 2)",
        "points": 1,
-       "help": "Say: \"Tiny says this point is (7, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says this point is (7, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No T ( ___ , ___ )",
-       "scoring": "auto",
+       "answer_line": "A ( ___ , ___ ) B ( ___ , ___ )",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-3.png",
        "source_lesson": {
@@ -387,15 +403,12 @@
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
         "week": "W23",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": "RG",
         "slug": "g5-the-first-quadrant"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "5": "7"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -488,61 +501,10 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "BIKE",
         "slug": "g5-line-graphs"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W23-W26"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_G-domain-pre-6",
-       "n": 6,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "Plot the points. Join them with a ruler.",
-       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
-       "accept": [
-        "(1, 3); (2, 5); (3, 4); (4, 8)",
-        "(1, 3), (2, 5), (3, 4), (4, 8)"
-       ],
-       "paper_answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
-       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
-       "points": 1,
-       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-6.png",
-       "source_lesson": {
-        "id": "G4_Draw_line_graphs",
-        "title": "Draw line graphs",
-        "url": "/lessons/g4-draw-line-graphs/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "G",
-        "slug": "g4-draw-line-graphs"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -558,8 +520,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_G-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_G5_G-domain-pre-6",
+       "n": 6,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -587,7 +549,7 @@
        "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-7.png",
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -615,8 +577,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_G-domain-pre-8",
-       "n": 8,
+       "id": "DOMAIN_G5_G-domain-pre-7",
+       "n": 7,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -644,7 +606,7 @@
        "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-7.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -670,12 +632,62 @@
          "weeks": "W23-W26"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Plot the points. Join them with a ruler.",
+       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "accept": [
+        "(1, 3); (2, 5); (3, 4); (4, 8)",
+        "(1, 3), (2, 5), (3, 4), (4, 8)"
+       ],
+       "paper_answer": "(1, 3); (2, 5); (3, 4); (4, 8)",
+       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+       "points": 1,
+       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "G",
+        "slug": "g4-draw-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W23-W26"
+        }
+       ]
       }
      ],
-     "week": "W23"
+     "week": "W26"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g5-g/domain-post.pdf",
      "key": "domain-g5-g/domain-post-key.pdf",
      "pages": 2,
@@ -712,7 +724,7 @@
         "id": "G4_Read_and_plot_coordinates",
         "title": "Read and plot coordinates",
         "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "hstack",
         "slug": "g4-read-and-plot-coordinates"
@@ -737,41 +749,48 @@
        "id": "DOMAIN_G5_G-domain-post-2",
        "n": 2,
        "ccss": [
-        "5.G.A.1"
+        "5.G.A.1",
+        "5.G.A.2"
        ],
        "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot the 3 points. Label them.",
-       "form_prompt": "Plot the 3 points. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(3, 8); (6, 2); (0, 4)",
-       "accept": [
-        "(3, 8); (6, 2); (0, 4)",
-        "(3, 8), (6, 2), (0, 4)"
+       "ccss_label": "5.G.A.1 · 5.G.A.2",
+       "prompt": "Tariq says this point is (6, 3). Is Tariq correct? Circle.",
+       "form_prompt": "Tariq says this point is (6, 3). Is Tariq correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "(3, 8); (6, 2); (0, 4)",
-       "answer_full": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (3, 6): across 3, then up 6.",
        "points": 1,
-       "help": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tariq says this point is (6, 3). Is Tariq correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tariq says this point is (6, 3). Is Tariq correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-2.png",
        "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
         "week": "W23",
-        "problem": "You Do 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
+        "problem": "You Do 5",
+        "helper": "RG",
+        "slug": "g5-the-first-quadrant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "6"
+       },
        "pacings": [
         "S",
         "P",
@@ -793,26 +812,22 @@
        ],
        "review": false,
        "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "Tiny says this point is (6, 3). Is Tiny correct? Circle.",
-       "form_prompt": "Tiny says this point is (6, 3). Is Tiny correct? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No",
+       "prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5).",
+       "form_prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "No",
-        "no"
+        "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. T is (3, 6): across 3, then up 6.",
+       "paper_answer": "P: across 3, up 8",
+       "answer_full": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5.",
        "points": 1,
-       "help": "Say: \"Tiny says this point is (6, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says this point is (6, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No T ( ___ , ___ )",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-3.png",
@@ -821,15 +836,12 @@
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
         "week": "W23",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "RG",
         "slug": "g5-the-first-quadrant"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "5": "6"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -923,66 +935,10 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "Name",
         "slug": "g5-line-graphs"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W23-W26"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_G-domain-post-6",
-       "n": 6,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
-       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1s",
-        "b) 10s",
-        "c) 100s"
-       ],
-       "answer": "a) 1s",
-       "accept": [
-        "a) 1s",
-        "a",
-        "1s"
-       ],
-       "paper_answer": "a) 1s",
-       "answer_full": "a) 1s",
-       "points": 1,
-       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 1s b) 10s c) 100s",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-6.png",
-       "source_lesson": {
-        "id": "G4_Draw_line_graphs",
-        "title": "Draw line graphs",
-        "url": "/lessons/g4-draw-line-graphs/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
-        "helper": "",
-        "slug": "g4-draw-line-graphs"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -998,8 +954,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_G-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_G5_G-domain-post-6",
+       "n": 6,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -1028,7 +984,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-7.png",
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1053,8 +1009,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_G-domain-post-8",
-       "n": 8,
+       "id": "DOMAIN_G5_G-domain-post-7",
+       "n": 7,
        "ccss": [
         "5.G.B.3",
         "5.G.B.4"
@@ -1086,7 +1042,7 @@
        "answer_line": "A B C D E",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-8.png",
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-7.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1102,6 +1058,61 @@
         "S",
         "P",
         "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W23-W26"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ],
+       "answer": "a) 1s",
+       "accept": [
+        "a) 1s",
+        "a",
+        "1s"
+       ],
+       "paper_answer": "a) 1s",
+       "answer_full": "a) 1s",
+       "points": 1,
+       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1s b) 10s c) 100s",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-8.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-draw-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
        ],
        "blocks": [
         {

@@ -1,0 +1,365 @@
+{
+ "pre-2": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "ido-0": {
+  "goal": "We find: 3 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "L to mL is big to small, so multiply.",
+   "So 3 L = 3 × 1,000 = 3,000 mL."
+  ],
+  "why": "Each L is 1,000 mL. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Big to small: multiply.",
+   "3 L = 3,000 mL."
+  ],
+  "answer": "3 L = 3,000 mL."
+ },
+ "ido-1": {
+  "goal": "We find: 5,000 mm = ? m.",
+  "steps": [
+   "1,000 mm = 1 m.",
+   "How many groups of 1,000 mm are in 5,000 mm?",
+   "mm to m is small to big, so divide.",
+   "So 5,000 mm = 5,000 ÷ 1,000 = 5 m."
+  ],
+  "why": "5 groups of 1,000 mm make 5,000 mm. Check: 5 × 1,000 = 5,000.",
+  "say": [
+   "1,000 mm = 1 m.",
+   "Small to big: divide.",
+   "5,000 mm = 5 m."
+  ],
+  "answer": "5,000 mm = 5 m."
+ },
+ "ido-2": {
+  "goal": "We find: 2 L 400 mL = ? mL.",
+  "steps": [
+   "Split it: 2 L and 400 mL.",
+   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
+   "So 2 L 400 mL = 2,000 + 400 = 2,400 mL."
+  ],
+  "why": "2 L is 2,000 mL, and 400 mL more makes 2,400 mL.",
+  "say": [
+   "Split it.",
+   "2 L = 2,000 mL.",
+   "Join: 2,400 mL."
+  ],
+  "answer": "2 L 400 mL = 2,400 mL."
+ },
+ "wedo-0": {
+  "goal": "We find: 2 m = ? mm and 6 m = ? mm and 9,000 mm = ? m.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "2 m: 1 m = 1,000 mm. 2 × 1,000 = 2,000.",
+   "6 m: 6 × 1,000 = 6,000.",
+   "9,000 mm: 1,000 mm = 1 m. 9,000 ÷ 1,000 = 9.",
+   "So the answers are 2,000 mm, 6,000 mm and 9 m."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "2 m = 2,000 mm, 6 m = 6,000 mm and 9,000 mm = 9 m."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 L = ? mL and 7,000 mL = ? L.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "4 L: 1 L = 1,000 mL. 4 × 1,000 = 4,000.",
+   "7,000 mL: 1,000 mL = 1 L. 7,000 ÷ 1,000 = 7.",
+   "So 4 L = 4,000 mL and 7,000 mL = 7 L."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "4 L = 4,000 mL and 7,000 mL = 7 L."
+ },
+ "youdo-0": {
+  "goal": "We find: 8 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "L to mL is big to small, so multiply.",
+   "So 8 L = 8 × 1,000 = 8,000 mL."
+  ],
+  "why": "Each L is 1,000 mL. Check: 8,000 ÷ 1,000 = 8.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Big to small: multiply.",
+   "8 L = 8,000 mL."
+  ],
+  "answer": "8 L = 8,000 mL."
+ },
+ "youdo-1": {
+  "goal": "We find: 3,000 mm = ? m.",
+  "steps": [
+   "1,000 mm = 1 m.",
+   "How many groups of 1,000 mm are in 3,000 mm?",
+   "mm to m is small to big, so divide.",
+   "So 3,000 mm = 3,000 ÷ 1,000 = 3 m."
+  ],
+  "why": "3 groups of 1,000 mm make 3,000 mm. Check: 3 × 1,000 = 3,000.",
+  "say": [
+   "1,000 mm = 1 m.",
+   "Small to big: divide.",
+   "3,000 mm = 3 m."
+  ],
+  "answer": "3,000 mm = 3 m."
+ },
+ "exit-0": {
+  "goal": "We find: 15 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL. Big to small: multiply by 1,000.",
+   "Write 15 in a place value chart: 1 ten and 5 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "1 ten becomes 1 ten thousand. 5 ones become 5 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 15 L = 15,000 mL."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 15,000 ÷ 1,000 = 15.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Big to small: multiply.",
+   "15 L = 15,000 mL."
+  ],
+  "answer": "15 L = 15,000 mL.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 47,500 mm = ? m.",
+  "steps": [
+   "1 m = 1,000 mm. Small to big: divide by 1,000.",
+   "Write 47,500 in a place value chart: 4 ten thousands, 7 thousands and 5 hundreds.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "So 47,500 mm = 47.5 m."
+  ],
+  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 47.5 × 1,000 = 47,500.",
+  "say": [
+   "1,000 mm = 1 m.",
+   "Small to big: divide.",
+   "47,500 mm = 47.5 m."
+  ],
+  "answer": "47,500 mm = 47.5 m.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 12 m = ? mm.",
+  "steps": [
+   "1 m = 1,000 mm. Big to small: multiply by 1,000.",
+   "Write 12 in a place value chart: 1 ten and 2 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "1 ten becomes 1 ten thousand. 2 ones become 2 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 12 m = 12,000 mm."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 12,000 ÷ 1,000 = 12.",
+  "say": [
+   "1 m = 1,000 mm.",
+   "Big to small: multiply.",
+   "12 m = 12,000 mm."
+  ],
+  "answer": "12 m = 12,000 mm."
+ },
+ "youdo-5": {
+  "goal": "We find: 2.5 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL. Big to small: multiply by 1,000.",
+   "Write 2.5 in a place value chart: 2 ones and 5 tenths.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "2 ones become 2 thousands. 5 tenths become 5 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 2.5 L = 2,500 mL."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 2,500 ÷ 1,000 = 2.5.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Big to small: multiply.",
+   "2.5 L = 2,500 mL."
+  ],
+  "answer": "2.5 L = 2,500 mL."
+ },
+ "wedo-2": {
+  "goal": "We find: the greater capacity.",
+  "steps": [
+   "1 L = 1,000 mL. 1.5 L is 1 L and half a liter.",
+   "1,000 mL + 500 mL. Compare it with 1,400 mL.",
+   "So 1.5 L = 1,500 mL. Circle 1.5 L. It is greater."
+  ],
+  "why": "1,500 is more than 1,400.",
+  "say": [
+   "1.5 L = 1,500 mL.",
+   "1,500 is more.",
+   "Circle 1.5 L."
+  ],
+  "answer": "1.5 L = 1,500 mL. Circle 1.5 L. It is greater."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1 m = 100 mm true?",
+  "steps": [
+   "1 m = 100 cm, and each cm is 10 mm.",
+   "100 × 10 = 1,000.",
+   "So circle False. 1 m = 1,000 mm."
+  ],
+  "why": "Milli means one thousandth, so 1,000 mm make 1 m. 100 is the cm.",
+  "say": [
+   "1 m = 1,000 mm.",
+   "100 is cm.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 1 m = 1,000 mm."
+ },
+ "youdo-3": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "5 L = 5 × 1,000 = 5,000 mL, not 500 mL. False.",
+   "2,000 mm ÷ 1,000 = 2 m. True.",
+   "1 L 250 mL = 1,000 + 250 = 1,250 mL. True.",
+   "So circle False, True, True."
+  ],
+  "why": "1 L = 1,000 mL and 1 m = 1,000 mm.",
+  "say": [
+   "Use 1,000.",
+   "Check each one.",
+   "False, True, True."
+  ],
+  "answer": "Circle False, True, True."
+ },
+ "youdo-6": {
+  "goal": "We find: how much juice is left.",
+  "steps": [
+   "Ali pours 3 × 300 = 900 mL.",
+   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
+   "Take it away: 2,000 − 900.",
+   "So 3 × 300 = 900 mL, and 1,100 mL is left."
+  ],
+  "why": "2,000 − 900 = 1,100. Check: 1,100 + 900 = 2,000.",
+  "say": [
+   "Ali pours 900 mL.",
+   "2 L = 2,000 mL.",
+   "1,100 mL is left."
+  ],
+  "answer": "3 × 300 = 900 mL, and 1,100 mL is left."
+ },
+ "youdo-4": {
+  "goal": "We decide: the best estimate for a cup.",
+  "steps": [
+   "1 L is a big bottle.",
+   "A cup holds about a fourth of 1 L: 1,000 ÷ 4.",
+   "25 L and 250 L are far too big. 25 mL is a spoonful.",
+   "So circle b) 250 mL."
+  ],
+  "why": "1,000 ÷ 4 = 250, and a cup holds about a fourth of a liter.",
+  "say": [
+   "1 L is a big bottle.",
+   "A cup is a fourth.",
+   "Circle 250 mL."
+  ],
+  "answer": "Circle b) 250 mL."
+ },
+ "youdo-7": {
+  "goal": "We decide: why 4,500 mm = 45 m is wrong.",
+  "steps": [
+   "1,000 mm = 1 m. Small to big: divide by 1,000.",
+   "Split 4,500 mm: 4,000 mm is 4 m. 500 mm is half a meter.",
+   "So 4,500 mm = 4,500 ÷ 1,000 = 4.5 m, not 45 m."
+  ],
+  "why": "4 whole meters and half a meter is 4.5 m.",
+  "say": [
+   "Divide by 1,000.",
+   "4 m and a half.",
+   "4,500 mm = 4.5 m."
+  ],
+  "answer": "4,500 mm = 4.5 m. 4,500 ÷ 1,000 = 4.5, not 45."
+ },
+ "warm-1": {
+  "goal": "We find: 0.25 = ? hundredths.",
+  "steps": [
+   "0.25 is 2 tenths and 5 hundredths.",
+   "2 tenths = 20 hundredths. Add 5 more.",
+   "So 0.25 = 25 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.25 is 25 hundredths."
+  ],
+  "answer": "0.25 = 25 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 1,000 = ?",
+  "steps": [
+   "× 1,000: every digit moves 3 places to the left.",
+   "3 ones become 3 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 3 × 1,000 = 3,000."
+  ],
+  "why": "3 thousands is 3,000.",
+  "say": [
+   "3 thousands.",
+   "3 × 1,000 = 3,000."
+  ],
+  "answer": "3 × 1,000 = 3,000."
+ },
+ "pre-1": {
+  "goal": "We find: 9,000 ÷ 1,000 = ?",
+  "steps": [
+   "How many 1,000s in 9,000?",
+   "9,000 is 9 thousands.",
+   "So 9,000 ÷ 1,000 = 9."
+  ],
+  "why": "9 × 1,000 = 9,000.",
+  "say": [
+   "9,000 has 9 thousands.",
+   "9,000 ÷ 1,000 = 9."
+  ],
+  "answer": "9,000 ÷ 1,000 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 635 − 248 = .",
+  "steps": [
+   "Write 635 over 248, ones under ones.",
+   "Ones: 5 is less than 8. Exchange 1 ten: 15 − 8 = 7.",
+   "Tens: 2 is less than 4. Exchange 1 hundred: 12 − 4 = 8.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 635 − 248 = 387."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "635 − 248 = 387."
+  ],
+  "answer": "635 − 248 = 387."
+ }
+}

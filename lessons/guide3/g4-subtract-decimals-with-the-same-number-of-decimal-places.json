@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Look at the decimal points, not the last digits.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dalal right?",
    "look_for": {
     "right": "Yes. 15.76 − 6.49 = 9.27.",
     "mistake": "Says No: thinks the 6 of 6.49 must go under the 1 of 15.76."
@@ -201,8 +201,8 @@
   },
   {
    "n": 23,
-   "say": "Work out 6.4 − 2.7 in columns, then check Tiny's answer.",
-   "ask": "Is Tiny right?",
+   "say": "Work out 6.4 − 2.7 in columns, then check Jaber's answer.",
+   "ask": "Is Jaber right?",
    "look_for": {
     "right": "No. 3.7",
     "mistake": "Says Yes: takes 4 from 7."

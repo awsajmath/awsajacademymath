@@ -1,0 +1,287 @@
+{
+ "pre-1": {
+  "goal": "We find: 180 − 40 = ?",
+  "steps": [
+   "180 is 18 tens. 40 is 4 tens.",
+   "Think 18 − 4 = 14.",
+   "14 tens is 140.",
+   "So 180 − 40 = 140."
+  ],
+  "why": "18 − 4 = 14, so 18 tens − 4 tens = 14 tens.",
+  "say": [
+   "180 is 18 tens.",
+   "40 is 4 tens.",
+   "18 − 4 = 14.",
+   "180 − 40 = 140."
+  ],
+  "answer": "180 − 40 = 140."
+ },
+ "warm-1": {
+  "goal": "We find: 4 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 4 kg = 4 × 1,000 = 4,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 4,000 ÷ 1,000 = 4.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "4 kg = 4,000 g."
+  ],
+  "answer": "4 kg = 4,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 8 = ?",
+  "steps": [
+   "Count in 8s, 12 times: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96.",
+   "That is 12 jumps.",
+   "So 12 × 8 = 96."
+  ],
+  "why": "12 jumps of 8 land on 96.",
+  "say": [
+   "Count in 8s, 12 times.",
+   "12 × 8 = 96."
+  ],
+  "answer": "12 × 8 = 96."
+ },
+ "pre-2": {
+  "goal": "We find: 140 ÷ 2.",
+  "steps": [
+   "Hundreds: 1 ÷ 2 = 0 r 1. Exchange 1 hundred for 10 tens.",
+   "Tens: 14 ÷ 2 = 7.",
+   "Ones: 0 ÷ 2 = 0.",
+   "So 140 ÷ 2 = 70."
+  ],
+  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "say": [
+   "Start at the left.",
+   "Exchange what is left over.",
+   "Write each answer on top."
+  ],
+  "answer": "140 ÷ 2 = 70."
+ },
+ "exit-0": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take 50° from 180°: 180° − 50° = 130°.",
+   "The 2 bottom angles share 130°. Divide 130° by 2.",
+   "So 130° ÷ 2 = 65°. a = 65°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 50° = 130°.",
+   "130° ÷ 2 = 65°."
+  ],
+  "answer": "a = 65°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: angle a in the equilateral triangle.",
+  "steps": [
+   "The triangle is equilateral. Its 3 angles are equal.",
+   "The angles in a triangle add to 180°.",
+   "Divide 180° by 3.",
+   "So 180° ÷ 3 = 60°. a = 60°."
+  ],
+  "why": "An equilateral triangle has 3 equal angles. They add to 180°.",
+  "say": [
+   "The 3 angles are equal.",
+   "Angles in a triangle make 180°.",
+   "180° ÷ 3 = 60°."
+  ],
+  "answer": "a = 60°."
+ },
+ "ido-1": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take 40° from 180°.",
+   "The 2 bottom angles share what is left. Divide it by 2.",
+   "So 180° − 40° = 140°. a = 140° ÷ 2 = 70°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 40° = 140°.",
+   "140° ÷ 2 = 70°."
+  ],
+  "answer": "180° − 40° = 140°. a = 70°."
+ },
+ "ido-2": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The other bottom angle is 65° too.",
+   "Add the bottom angles: 65° + 65° = 130°.",
+   "The 3 angles add to 180°. Take 130° from 180°.",
+   "So 180° − 130° = 50°. a = 50°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "65° + 65° = 130°.",
+   "180° − 130° = 50°."
+  ],
+  "answer": "a = 50°."
+ },
+ "wedo-0": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take 100° from 180°: 180° − 100° = 80°.",
+   "The 2 bottom angles share 80°. Divide 80° by 2.",
+   "So 80° ÷ 2 = 40°. a = 40°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 100° = 80°.",
+   "80° ÷ 2 = 40°."
+  ],
+  "answer": "a = 40°."
+ },
+ "wedo-1": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The other bottom angle is 75° too.",
+   "Add the bottom angles: 75° + 75° = 150°.",
+   "The 3 angles add to 180°. Take 150° from 180°.",
+   "So 180° − 150° = 30°. a = 30°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "75° + 75° = 150°.",
+   "180° − 150° = 30°."
+  ],
+  "answer": "a = 30°."
+ },
+ "wedo-3": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take the right angle, 90°, from 180°: 180° − 90° = 90°.",
+   "The 2 bottom angles share 90°. Divide 90° by 2.",
+   "So 90° ÷ 2 = 45°. a = 45°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 90° = 90°.",
+   "90° ÷ 2 = 45°."
+  ],
+  "answer": "a = 45°."
+ },
+ "youdo-1": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take 20° from 180°: 180° − 20° = 160°.",
+   "The 2 bottom angles share 160°. Divide 160° by 2.",
+   "So 160° ÷ 2 = 80°. a = 80°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 20° = 160°.",
+   "160° ÷ 2 = 80°."
+  ],
+  "answer": "a = 80°."
+ },
+ "youdo-2": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The other bottom angle is 35° too.",
+   "Add the bottom angles: 35° + 35° = 70°.",
+   "The 3 angles add to 180°. Take 70° from 180°.",
+   "So 180° − 70° = 110°. a = 110°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "35° + 35° = 70°.",
+   "180° − 70° = 110°."
+  ],
+  "answer": "a = 110°."
+ },
+ "youdo-3": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take 56° from 180°: 180° − 56° = 124°.",
+   "The 2 bottom angles share 124°. Divide 124° by 2.",
+   "So 124° ÷ 2 = 62°. a = 62°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 56° = 124°.",
+   "124° ÷ 2 = 62°."
+  ],
+  "answer": "a = 62°."
+ },
+ "youdo-5": {
+  "goal": "We find: angle a in the isosceles triangle.",
+  "steps": [
+   "The triangle is isosceles. The marks show 2 equal sides.",
+   "The 2 bottom angles are equal.",
+   "The 3 angles add to 180°. Take the right angle, 90°, from 180°: 180° − 90° = 90°.",
+   "The 2 bottom angles share 90°. Divide 90° by 2.",
+   "So 90° ÷ 2 = 45°. a = 45°."
+  ],
+  "why": "The 2 bottom angles are equal. The 3 angles of a triangle add to 180°.",
+  "say": [
+   "The bottom angles are equal.",
+   "180° − 90° = 90°.",
+   "90° ÷ 2 = 45°."
+  ],
+  "answer": "a = 45°."
+ },
+ "warm-3": {
+  "goal": "We find: 4,306 − 1,580 = .",
+  "steps": [
+   "Write 4,306 over 1,580, ones under ones.",
+   "Ones: 6 − 0 = 6.",
+   "Tens: 0 is less than 8. Exchange 1 hundred: 10 − 8 = 2.",
+   "Hundreds: 2 is less than 5. Exchange 1 thousand: 12 − 5 = 7.",
+   "Thousands: 3 − 1 = 2.",
+   "So 4,306 − 1,580 = 2,726."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "4,306 − 1,580 = 2,726."
+  ],
+  "answer": "4,306 − 1,580 = 2,726."
+ },
+ "exit-1": {
+  "goal": "We find: the size of each angle.",
+  "steps": [
+   "The triangle is equilateral. Its 3 angles are equal.",
+   "The angles in a triangle add to 180°.",
+   "Divide 180° by 3.",
+   "So 180° ÷ 3 = 60°. Each angle is 60°."
+  ],
+  "why": "An equilateral triangle has 3 equal angles. They add to 180°.",
+  "say": [
+   "The 3 angles are equal.",
+   "Angles in a triangle make 180°.",
+   "180° ÷ 3 = 60°."
+  ],
+  "answer": "Each angle is 60°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ }
+}

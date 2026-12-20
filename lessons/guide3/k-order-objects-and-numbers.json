@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's count each group.", "ask": "Which group is the greatest?", "look_for": {"right": "B (6)", "mistake": "Circles the group that looks biggest: does not count."}},
   {"n": 11, "say": "Let's find the smallest group.", "ask": "Which group is the smallest?", "look_for": {"right": "B (1)", "mistake": "Circles the group that looks small: does not count."}},
   {"n": 12, "say": "Let's order the numbers from smallest.", "ask": "What goes in the boxes?", "look_for": {"right": "3, 6, 9", "mistake": "Writes 6, 3, 9: copies the page."}},
-  {"n": 13, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. Smallest to greatest is 1, 4, 9.", "mistake": "Circles True: mixes up smallest and greatest."}},
+  {"n": 13, "say": "Let's check Luay.", "ask": "Is Luay right?", "look_for": {"right": "False. Smallest to greatest is 1, 4, 9.", "mistake": "Circles True: mixes up smallest and greatest."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which group is the greatest?", "look_for": {"right": "C (6)", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which group is the greatest?", "look_for": {"right": "C (5)", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Let's find the greatest group.", "ask": "Which group is the greatest?", "look_for": {"right": "A (6)", "mistake": "Circles the group that looks biggest: does not count."}},
@@ -25,5 +25,5 @@
   {"n": 23, "say": "Let's find numbers between 2 and 8.", "ask": "Which numbers fit between 2 and 8?", "look_for": {"right": "5 and 7", "mistake": "Circles 9: goes past 8."}},
   {"n": 24, "say": "Let's draw a cube train.", "ask": "How many cubes are in your train?", "look_for": {"right": "4 or 5 cubes", "mistake": "Draws 3 or 6 cubes: thinks between takes the ends."}},
   {"n": 25, "say": "Let's find the smallest number.", "ask": "Which number is the smallest?", "look_for": {"right": "4", "mistake": "Circles 9: mixes up smallest and greatest."}},
-  {"n": 26, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. Smallest to greatest is 1, 4, 9.", "mistake": "Circles True: mixes up smallest and greatest."}}
+  {"n": 26, "say": "Let's check Luay.", "ask": "Is Luay right?", "look_for": {"right": "False. Smallest to greatest is 1, 4, 9.", "mistake": "Circles True: mixes up smallest and greatest."}}
  ]}

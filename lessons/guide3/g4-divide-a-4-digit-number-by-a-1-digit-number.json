@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's check Tiny's idea with short division.",
+   "say": "Let's check Amal's idea with short division.",
    "ask": "Can we work out 3,150 ÷ 7?",
    "look_for": {
     "right": "No. 3,150 ÷ 7 = 450",
-    "mistake": "Agrees with Tiny: stops because 3 is less than 7."
+    "mistake": "Agrees with Amal: stops because 3 is less than 7."
    }
   },
   {

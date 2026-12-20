@@ -23,5 +23,5 @@
   {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42; 5 · 2: Yes, 2040 − 2016 = 24 and 24 ÷ 4 = 6", "mistake": "Writes 6 years for 60 months: divides by 10."}},
   {"n": 22, "say": "Days to weeks: divide by 7.", "ask": "What is 56 ÷ 7?", "look_for": {"right": "8", "mistake": "Writes 49: subtracts 7."}},
   {"n": 23, "say": "Change the weeks and years first.", "ask": "How many days are in 2 weeks?", "look_for": {"right": ">; <", "mistake": "Writes > for 20 months and 2 years: thinks 20 is more than 2."}},
-  {"n": 24, "say": "Tiny says 2 months is the same as 61 days.", "ask": "Which 2 months make 61 days?", "look_for": {"right": "b) sometimes true: March + April is 31 + 30 = 61", "mistake": "Picks a) always true: forgets months have different days."}}
+  {"n": 24, "say": "Asma says 2 months is the same as 61 days.", "ask": "Which 2 months make 61 days?", "look_for": {"right": "b) sometimes true: March + April is 31 + 30 = 61", "mistake": "Picks a) always true: forgets months have different days."}}
  ]}

@@ -1,0 +1,105 @@
+{
+ "pre-0": {
+  "goal": "We find: 6 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 6 tens in 10s. Touch each one.",
+   "So 6 tens is 60."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50, 60: 6 tens is 60.",
+  "say": [
+   "Count in 10s.",
+   "Count 6 tens.",
+   "6 tens is 60."
+  ],
+  "answer": "6 tens is 60."
+ },
+ "warm-2": {
+  "goal": "We find: 10 tens = ?",
+  "steps": [
+   "Count in 10s, 1 ten at a time.",
+   "Stop at the 10th ten.",
+   "So 10 tens = 100."
+  ],
+  "why": "10 tens fill the next column: 10 tens is 1 hundred.",
+  "say": [
+   "Count in 10s.",
+   "10 tens = 100."
+  ],
+  "answer": "10 tens = 100."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 30 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 30: 5, 10, 15, 20, 25, 30.",
+   "Count the jumps: 6.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30.",
+  "say": [
+   "How many 5s in 30?",
+   "5, 10, 15, 20, 25, 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 2 = ?",
+  "steps": [
+   "There are 3 groups. 2 ones in each.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So 3 × 2 = 6."
+  ],
+  "why": "3 groups of 2 ones are 6 ones.",
+  "say": [
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ }
+}

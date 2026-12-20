@@ -1,0 +1,369 @@
+{
+ "exit-0": {
+  "goal": "We find: a line that splits the rectangle in half.",
+  "steps": [
+   "Find the middle of the rectangle.",
+   "Fold it in your head so the edges match.",
+   "Draw 1 line on the fold, through the middle.",
+   "Check: 2 parts, the same size.",
+   "So a line through the middle splits the rectangle in half."
+  ],
+  "why": "A line through the middle makes 2 equal parts, and each part is one half.",
+  "say": [
+   "A line through the middle",
+   "makes 2 equal parts.",
+   "I draw a line through the middle."
+  ],
+  "answer": "Draw 1 line through the middle of the rectangle.",
+  "note": "Answer key is empty; the answer (1 line through the middle) is taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is the shape split in half, and are the parts equal?",
+  "steps": [
+   "Count the parts: 2.",
+   "Look at the 2 parts. Is one part bigger? Yes.",
+   "The parts are not the same size: not equal.",
+   "Halves must be equal parts.",
+   "So circle No, and circle not equal."
+  ],
+  "why": "The 2 parts are not the same size, so they are not halves.",
+  "say": [
+   "Halves must be equal.",
+   "Is it a half? No.",
+   "The parts are not equal."
+  ],
+  "answer": "No, the shape is not split in half: the parts are not equal."
+ },
+ "ido-0": {
+  "goal": "We find: a line that splits the house shape in half.",
+  "steps": [
+   "Look at the whole: a house shape.",
+   "Fold it in your head from the top corner down.",
+   "The 2 sides match.",
+   "Draw the line on the fold.",
+   "So the line goes from the top corner straight down."
+  ],
+  "why": "The line from the top corner down the middle makes 2 parts that match, so each is one half.",
+  "say": [
+   "I fold it.",
+   "The parts match.",
+   "2 equal parts.",
+   "Each part is a half."
+  ],
+  "answer": "Draw a line from the top corner straight down to the middle of the bottom."
+ },
+ "ido-1": {
+  "goal": "We find: 3 different ways to show a half.",
+  "steps": [
+   "Find the middle of each circle.",
+   "Circle 1: draw a line up and down through the middle.",
+   "Circle 2: draw a line across through the middle.",
+   "Circle 3: draw a line on a slant through the middle.",
+   "Check each one: 2 parts, the same size.",
+   "So up and down, across and on a slant each show a half."
+  ],
+  "why": "Every line through the middle of a circle makes 2 equal parts, so each one shows a half.",
+  "say": [
+   "Every line through the middle",
+   "makes 2 equal parts.",
+   "Up, across or on a slant."
+  ],
+  "answer": "Draw 3 lines through the middle: up and down, across and on a slant."
+ },
+ "pre-0": {
+  "goal": "We decide: is the circle cut in half?",
+  "steps": [
+   "Count the parts: 2.",
+   "Fold it in your head. Do the parts match? Yes.",
+   "The 2 parts are the same size.",
+   "So yes, the circle is cut in half."
+  ],
+  "why": "The 2 parts of the circle are the same size, so each part is one half.",
+  "say": [
+   "A half is 1 of",
+   "2 equal parts.",
+   "The parts are the same size.",
+   "Yes, it is a half."
+  ],
+  "answer": "Yes, the circle is cut in half."
+ },
+ "pre-1": {
+  "goal": "We decide: are the 2 parts equal?",
+  "steps": [
+   "Look at the big part.",
+   "Look at the small part.",
+   "Is one part bigger? Yes.",
+   "So no, the 2 parts are not equal."
+  ],
+  "why": "One part is bigger than the other, so the parts are not the same size.",
+  "say": [
+   "Equal means the same size.",
+   "1 part is big, 1 is small.",
+   "They are not equal."
+  ],
+  "answer": "No, the 2 parts are not equal."
+ },
+ "pre-2": {
+  "goal": "We find: the square that shows a half.",
+  "steps": [
+   "Look at A. Shaded and white the same size? No.",
+   "Look at B. Shaded and white the same size? Yes.",
+   "So A no, B yes. Circle B."
+  ],
+  "why": "In B the shaded part and the white part are the same size, so B shows one half.",
+  "say": [
+   "A half is 1 of",
+   "2 equal parts.",
+   "B has equal parts.",
+   "I circle B."
+  ],
+  "answer": "B shows a half."
+ },
+ "wedo-0": {
+  "goal": "We find: a line that splits the book in half.",
+  "steps": [
+   "Find the middle of the book.",
+   "Draw 1 line through the middle, across or up and down.",
+   "Check: are the 2 parts the same size? Yes.",
+   "So a line through the middle splits the book in half."
+  ],
+  "why": "A line through the middle of the book makes 2 equal parts, so each part is one half.",
+  "say": [
+   "A line through the middle",
+   "makes 2 equal parts.",
+   "Each part is a half."
+  ],
+  "answer": "Draw a line across the middle (or up and down the middle) of the book."
+ },
+ "wedo-1": {
+  "goal": "We find: half of the rectangle to color.",
+  "steps": [
+   "Look at the dashed line.",
+   "Count the parts: 2. They are the same size.",
+   "One half is 1 of the 2 parts.",
+   "Color 1 part. Leave 1 part white.",
+   "So 1 colored part is one half of the rectangle."
+  ],
+  "why": "The dashed line makes 2 equal parts, and 1 of them is one half.",
+  "say": [
+   "The line makes 2 equal parts.",
+   "A half is 1 part.",
+   "I color 1 part."
+  ],
+  "answer": "Color 1 of the 2 parts."
+ },
+ "wedo-2": {
+  "goal": "We find: a line that splits the plus shape in half.",
+  "steps": [
+   "Fold the plus shape in your head, up and down.",
+   "Do the arms match? Yes.",
+   "The 2 parts are the same size.",
+   "Draw the line on the fold, through the middle.",
+   "So a line through the middle splits it in half."
+  ],
+  "why": "A line through the middle of the plus shape makes 2 parts that match, so each is one half.",
+  "say": [
+   "I fold it.",
+   "The parts match.",
+   "2 equal parts.",
+   "The line goes through the middle."
+  ],
+  "answer": "Draw a line up and down (or across) the middle of the plus shape."
+ },
+ "wedo-3": {
+  "goal": "We find: the other half of the triangle.",
+  "steps": [
+   "The red line is the fold.",
+   "Count the squares from the line to the corner.",
+   "Count the same squares on the other side. Mark the corner.",
+   "Join the lines to the mark.",
+   "So the other half matches on the right side of the red line."
+  ],
+  "why": "2 halves of the triangle are the same, so the new half matches the first half.",
+  "say": [
+   "2 halves make the whole.",
+   "The other half matches.",
+   "I draw the same half."
+  ],
+  "answer": "Draw a matching half on the right side of the red line.",
+  "note": "Key gives the new corner as (6, 6) and the guide says it is 2 and a half squares from the line; I could not check either against the picture, so the steps say to count the squares without giving a number."
+ },
+ "youdo-0": {
+  "goal": "We find: a line that splits the ball in half.",
+  "steps": [
+   "Find the middle of the ball.",
+   "Draw 1 line through the middle.",
+   "Check: are the 2 parts the same size? Yes.",
+   "So any line through the middle splits the ball in half."
+  ],
+  "why": "Any line through the middle of a circle makes 2 equal parts.",
+  "say": [
+   "Any line through the middle",
+   "makes 2 equal parts.",
+   "I draw a line through the middle."
+  ],
+  "answer": "Draw any line through the middle of the ball."
+ },
+ "youdo-1": {
+  "goal": "We find: a line that splits the square in half.",
+  "steps": [
+   "Fold the square in your head so the edges match.",
+   "Draw the line on the fold.",
+   "Check: are the 2 parts the same size? Yes.",
+   "So any line through the middle splits the square in half."
+  ],
+  "why": "A line through the middle of the square makes 2 equal parts, so each is one half.",
+  "say": [
+   "A line through the middle",
+   "makes 2 equal parts.",
+   "Up, across or corner to corner."
+  ],
+  "answer": "Draw a line through the middle: up and down, across or corner to corner."
+ },
+ "youdo-2": {
+  "goal": "We find: half of the rectangle to color.",
+  "steps": [
+   "Look at the dashed line.",
+   "Count the parts: 2. They are the same size.",
+   "Color 1 part. Leave 1 part white.",
+   "So 1 colored part is one half of the rectangle."
+  ],
+  "why": "The dashed line makes 2 equal parts, and 1 of them is one half.",
+  "say": [
+   "The line makes 2 equal parts.",
+   "A half is 1 part.",
+   "I color 1 part."
+  ],
+  "answer": "Color 1 of the 2 parts."
+ },
+ "youdo-3": {
+  "goal": "We find: half of the rectangle to color.",
+  "steps": [
+   "Look at the slant line, corner to corner.",
+   "Count the parts: 2 triangles.",
+   "Turn one triangle around. It matches the other.",
+   "Color 1 triangle. Leave 1 white.",
+   "So 1 colored triangle is one half of the rectangle."
+  ],
+  "why": "The slant line goes through the middle, so the 2 triangles are equal and 1 is one half.",
+  "say": [
+   "A slant line through the middle",
+   "makes 2 equal parts.",
+   "I color 1 triangle."
+  ],
+  "answer": "Color 1 of the 2 triangles."
+ },
+ "youdo-4": {
+  "goal": "We find: a line that splits the heart in half.",
+  "steps": [
+   "Fold the heart in your head, top to bottom.",
+   "Do the 2 sides match? Yes.",
+   "Draw the line on the fold.",
+   "So the line goes from the top dip straight down to the point."
+  ],
+  "why": "The line from the top dip to the point makes 2 parts that match, so each is one half.",
+  "say": [
+   "I fold it.",
+   "Only some lines make equal parts.",
+   "From the top dip to the point."
+  ],
+  "answer": "Draw a line from the top dip straight down to the point."
+ },
+ "youdo-5": {
+  "goal": "We find: the other half of the shape.",
+  "steps": [
+   "The red line is the fold.",
+   "Count the squares from the line to each corner.",
+   "Mark the same corners on the other side.",
+   "Join the marks with straight lines.",
+   "So the other half matches on the right side of the red line."
+  ],
+  "why": "2 halves of the shape are the same, so the new half matches the first half.",
+  "say": [
+   "2 halves make the whole.",
+   "The other half matches.",
+   "I draw the same half."
+  ],
+  "answer": "Draw a matching half on the right side of the red line."
+ },
+ "youdo-6": {
+  "goal": "We find: 3 different ways to show a half.",
+  "steps": [
+   "Square 1: draw a line up and down the middle.",
+   "Square 2: draw a line across the middle.",
+   "Square 3: draw a line from corner to corner.",
+   "Check each one: 2 parts, the same size.",
+   "So up and down, across and corner to corner each show a half."
+  ],
+  "why": "Each line goes through the middle of the square, so each makes 2 equal parts.",
+  "say": [
+   "Every line through the middle",
+   "makes 2 equal parts.",
+   "Up and down, across, corner to corner."
+  ],
+  "answer": "For example, draw a line up and down, a line across and a line corner to corner."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Majid's idea true or false, and are the parts equal?",
+  "steps": [
+   "Look at the 2 parts of the rectangle.",
+   "Is one part bigger? Yes.",
+   "The parts are not the same size: not equal.",
+   "Halves must be equal parts.",
+   "So circle False, and circle not equal."
+  ],
+  "why": "Majid's 2 parts are not the same size, so they are not halves.",
+  "say": [
+   "Halves must be equal.",
+   "Majid's parts are not the same size.",
+   "Majid is not right."
+  ],
+  "answer": "False: the parts are not equal, so the rectangle is not split in half."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 more make 10.",
+  "say": [
+   "6 and 4 more.",
+   "I count them all.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top line goes further.",
+   "So circle the top line. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The ends line up.",
+   "The longer line goes further."
+  ],
+  "answer": "The top line is longer."
+ },
+ "warm-3": {
+  "goal": "We decide: which number is bigger, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is the bigger number. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so 9 is bigger.",
+  "say": [
+   "Match each dot.",
+   "9 has dots left over.",
+   "9 is bigger than 6."
+  ],
+  "answer": "9 is bigger than 6. Circle 9."
+ }
+}

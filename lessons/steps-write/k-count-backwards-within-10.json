@@ -1,0 +1,352 @@
+{
+ "warm-2": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each number is 5 more.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "In 5s, each number is 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "ido-0": {
+  "goal": "We find: 5, 4, 3, ?, ?",
+  "steps": [
+   "Each tower is 1 cube less.",
+   "3 cubes, then 1 less: 2.",
+   "2 cubes, then 1 less: 1.",
+   "So 5, 4, 3, 2, 1."
+  ],
+  "why": "Each tower has 1 cube less, so each number is 1 less.",
+  "say": [
+   "Each tower is 1 less.",
+   "5, 4, 3, 2, 1."
+  ],
+  "answer": "The numbers are 2 and 1."
+ },
+ "ido-1": {
+  "goal": "We find: what comes before 7?",
+  "steps": [
+   "Find 7 on the track.",
+   "Jump −1. Step back 1 box.",
+   "We land on 6.",
+   "So before 7 is 6."
+  ],
+  "why": "6 is 1 step back from 7.",
+  "say": [
+   "Before is 1 step back.",
+   "Before 7 is 6."
+  ],
+  "answer": "Before 7 is 6."
+ },
+ "ido-2": {
+  "goal": "We find: count back from 3 to 0.",
+  "steps": [
+   "Start at 3.",
+   "Take 1 off: 2.",
+   "Take 1 off: 1.",
+   "Take 1 off: none left. That is 0.",
+   "So 3, 2, 1, 0."
+  ],
+  "why": "When none are left, the number is 0.",
+  "say": [
+   "None left is 0.",
+   "3, 2, 1, 0."
+  ],
+  "answer": "The numbers are 2, 1, 0."
+ },
+ "wedo-0": {
+  "goal": "We find: 8, 7, 6, 5, ?",
+  "steps": [
+   "Point to each tower. Say 8, 7, 6, 5.",
+   "The last tower is 1 cube less than 5.",
+   "5 − 1 = 4.",
+   "So 8, 7, 6, 5, 4."
+  ],
+  "why": "4 is 1 less than 5.",
+  "say": [
+   "Each tower is 1 less.",
+   "8, 7, 6, 5, 4."
+  ],
+  "answer": "The next number is 4."
+ },
+ "wedo-1": {
+  "goal": "We find: count back from 10. Write the numbers.",
+  "steps": [
+   "Read 10, 9, 8.",
+   "Count back. Jump −1 each time.",
+   "8, then 7.",
+   "7, then 6. 6, then 5.",
+   "So 10, 9, 8, 7, 6, 5."
+  ],
+  "why": "Counting back, each number is 1 less.",
+  "say": [
+   "Counting back, each number is 1 less.",
+   "10, 9, 8.",
+   "7, 6, 5."
+  ],
+  "answer": "The numbers are 7, 6, 5."
+ },
+ "wedo-2": {
+  "goal": "We find: how many counters in each frame?",
+  "steps": [
+   "Start at the left frame.",
+   "Count the counters: 4.",
+   "Next frame, 1 less: 3.",
+   "Next frame, 1 less: 2.",
+   "So 4, 3, 2."
+  ],
+  "why": "Each frame has 1 counter less.",
+  "say": [
+   "Each frame has 1 less.",
+   "4, 3, 2."
+  ],
+  "answer": "The numbers are 4, 3, 2."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Majid right? 6, 5, 3, 2",
+  "steps": [
+   "Count back with Majid: 6, 5.",
+   "After 5 comes 4.",
+   "Majid said 3. Majid missed 4.",
+   "So Majid is not right. Circle False."
+  ],
+  "why": "Counting back, we say every number: 6, 5, 4, 3, 2.",
+  "say": [
+   "Counting back, I say every number.",
+   "After 5 comes 4.",
+   "Majid is not right."
+  ],
+  "answer": "False. Majid missed 4."
+ },
+ "youdo-0": {
+  "goal": "We find: 4, 3, ?, ?",
+  "steps": [
+   "Count 1 tower at a time.",
+   "Each tower is 1 cube less.",
+   "3, then 2.",
+   "2, then 1.",
+   "So 4, 3, 2, 1."
+  ],
+  "why": "Each tower has 1 cube less, so each number is 1 less.",
+  "say": [
+   "Each tower is 1 less.",
+   "4, 3, 2, 1."
+  ],
+  "answer": "The numbers are 2 and 1."
+ },
+ "youdo-1": {
+  "goal": "We find: 7, 6, ?, ?",
+  "steps": [
+   "Point to each tower.",
+   "Each tower is 1 cube less.",
+   "6, then 5.",
+   "5, then 4.",
+   "So 7, 6, 5, 4."
+  ],
+  "why": "Each tower has 1 cube less, so each number is 1 less.",
+  "say": [
+   "Each tower is 1 less.",
+   "7, 6, 5, 4."
+  ],
+  "answer": "The numbers are 5 and 4."
+ },
+ "youdo-2": {
+  "goal": "We find: 6, 5, 4, ?, ?",
+  "steps": [
+   "Point to each tower.",
+   "Each tower is 1 cube less.",
+   "4, then 3.",
+   "3, then 2.",
+   "So 6, 5, 4, 3, 2."
+  ],
+  "why": "Each tower has 1 cube less, so each number is 1 less.",
+  "say": [
+   "Each tower is 1 less.",
+   "6, 5, 4, 3, 2."
+  ],
+  "answer": "The numbers are 3 and 2."
+ },
+ "exit-0": {
+  "goal": "We find: count back from 5. Write the numbers.",
+  "steps": [
+   "Start at 5.",
+   "Count back. Jump −1 each time.",
+   "5, 4, 3.",
+   "3, 2, 1, then 0.",
+   "So 5, 4, 3, 2, 1, 0."
+  ],
+  "why": "Counting back ends at 0 when none are left.",
+  "say": [
+   "Counting back ends at 0.",
+   "5, 4, 3.",
+   "2, 1, 0."
+  ],
+  "answer": "The numbers are 4, 3, 2, 1, 0."
+ },
+ "exit-1": {
+  "goal": "We find: what comes before 8?",
+  "steps": [
+   "Find 8 on the track.",
+   "Jump −1. Step back 1 box.",
+   "We land on 7.",
+   "So before 8 is 7."
+  ],
+  "why": "7 is 1 step back from 8.",
+  "say": [
+   "Before is 1 step back.",
+   "Before 8 is 7."
+  ],
+  "answer": "Before 8 is 7."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 5, 4.",
+   "Count back. Jump −1 each time.",
+   "4, then 3.",
+   "Read 2. Then 1.",
+   "So the missing numbers are 3 and 1."
+  ],
+  "why": "Counting back, each number is 1 less: 5, 4, 3, 2, 1.",
+  "say": [
+   "Counting back, each number is 1 less.",
+   "5, 4, 3, 2, 1."
+  ],
+  "answer": "The missing numbers are 3 and 1."
+ },
+ "youdo-4": {
+  "goal": "We find: what comes before 4?",
+  "steps": [
+   "Find 4 on the track.",
+   "Jump −1. Step back 1 box.",
+   "We land on 3.",
+   "So before 4 is 3."
+  ],
+  "why": "3 is 1 step back from 4.",
+  "say": [
+   "Before is 1 step back.",
+   "Before 4 is 3."
+  ],
+  "answer": "Before 4 is 3."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 9, 8.",
+   "Count back. Jump −1 each time.",
+   "8, then 7.",
+   "Read 6. Then 5, then 4.",
+   "So the missing numbers are 7, 5 and 4."
+  ],
+  "why": "Counting back, each number is 1 less: 9, 8, 7, 6, 5, 4.",
+  "say": [
+   "Counting back, each number is 1 less.",
+   "9, 8, 7.",
+   "6, 5, 4."
+  ],
+  "answer": "The missing numbers are 7, 5 and 4."
+ },
+ "youdo-6": {
+  "goal": "We find: what comes before 9? Circle it.",
+  "steps": [
+   "Count back from 10: 10, 9.",
+   "Step back 1 from 9.",
+   "9 − 1 = 8.",
+   "So 8 comes before 9. Circle 8."
+  ],
+  "why": "1 less than 9 is 8. 10 comes after 9.",
+  "say": [
+   "1 less is 1 step back.",
+   "1 less than 9 is 8."
+  ],
+  "answer": "8 comes before 9."
+ },
+ "youdo-7": {
+  "goal": "We find: count back from 7 to 3.",
+  "steps": [
+   "Start at 7.",
+   "Count back. Jump −1 each time.",
+   "7, then 6, then 5.",
+   "5, then 4.",
+   "Check: 4, then 3. We end at 3.",
+   "So the numbers are 6, 5, 4."
+  ],
+  "why": "Counting back from 7, the numbers before 3 are 6, 5, 4.",
+  "say": [
+   "Counting back, each number is 1 less.",
+   "7, 6, 5, 4, 3."
+  ],
+  "answer": "The numbers are 6, 5, 4."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Joud right? Before 1 is 0.",
+  "steps": [
+   "Count back: 2, 1.",
+   "Step back 1 from 1.",
+   "None left. That is 0.",
+   "So before 1 is 0. Joud is right. Circle True."
+  ],
+  "why": "0 means none left, and 0 comes just before 1.",
+  "say": [
+   "0 means none left.",
+   "2, 1, 0.",
+   "Before 1 is 0.",
+   "Joud is right."
+  ],
+  "answer": "True. Before 1 is 0."
+ },
+ "youdo-9": {
+  "goal": "We find: the missing numbers from 10 to 0.",
+  "steps": [
+   "Start at 10. Touch each box.",
+   "Count back. Jump −1 each time.",
+   "10, 9, 8, 7, 6, 5.",
+   "4, 3, 2, 1, 0.",
+   "So the missing numbers are 9, 7, 5, 3, 1."
+  ],
+  "why": "Counting back, we say every number from 10 to 0.",
+  "say": [
+   "Counting back from 10 to 0.",
+   "10, 9, 8, 7, 6, 5.",
+   "4, 3, 2, 1, 0."
+  ],
+  "answer": "The missing numbers are 9, 7, 5, 3, 1."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ }
+}

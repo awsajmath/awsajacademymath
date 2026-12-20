@@ -1,0 +1,186 @@
+{
+ "warm-2": {
+  "goal": "We find: 2 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "So 2 hours = 120 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 2 hours is 2 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 60 = 120.",
+   "It is 120 minutes."
+  ],
+  "answer": "2 hours = 120 minutes."
+ },
+ "pre-0": {
+  "goal": "We find: 09:50 + 20 minutes.",
+  "steps": [
+   "Start at 09:50.",
+   "Jump on 10 minutes to 10:00.",
+   "Jump on 10 more minutes to 10:10.",
+   "So 09:50 + 20 minutes = 10:10."
+  ],
+  "why": "From 09:50 to 10:10 is 20 minutes.",
+  "say": [
+   "Start at 09:50.",
+   "Jump to the o’clock first.",
+   "It ends at 10:10."
+  ],
+  "answer": "09:50 + 20 minutes = 10:10."
+ },
+ "pre-1": {
+  "goal": "We find: the minutes from 09:54 to 10:00.",
+  "steps": [
+   "Start at 09:54.",
+   "Count on 1 minute at a time: 55, 56, 57, 58, 59, 10:00.",
+   "That is 6 jumps of 1: 6 minutes.",
+   "So from 09:54 to 10:00 is 6 minutes."
+  ],
+  "why": "An hour has 60 minutes, and 54 + 6 = 60.",
+  "say": [
+   "Start at 09:54.",
+   "Count on to 10:00.",
+   "It is 6 minutes."
+  ],
+  "answer": "From 09:54 to 10:00 is 6 minutes."
+ },
+ "wedo-0": {
+  "goal": "We find: the duration from 11:56 to 12:25.",
+  "steps": [
+   "Start at 11:56. Jump to the o’clock first.",
+   "Jump to 12:00: 4 minutes.",
+   "Jump to 12:25: 25 minutes.",
+   "Add the jumps: 4 + 25 = 29 minutes.",
+   "So the duration is 29 minutes."
+  ],
+  "why": "The jumps 4 minutes + 25 minutes make 29 minutes.",
+  "say": [
+   "Start at 11:56.",
+   "Jump to the o’clock first.",
+   "It is 29 minutes."
+  ],
+  "answer": "The duration is 29 minutes."
+ },
+ "youdo-0": {
+  "goal": "We find: the duration from 10:45 to 11:10.",
+  "steps": [
+   "Start at 10:45. Jump to the o’clock first.",
+   "Jump to 11:00: 15 minutes.",
+   "Jump to 11:10: 10 minutes.",
+   "Add the jumps: 15 + 10 = 25 minutes.",
+   "So the duration is 25 minutes."
+  ],
+  "why": "The jumps 15 minutes + 10 minutes make 25 minutes.",
+  "say": [
+   "Start at 10:45.",
+   "Jump to the o’clock first.",
+   "It is 25 minutes."
+  ],
+  "answer": "The duration is 25 minutes."
+ },
+ "exit-0": {
+  "goal": "We find: how long the journey is.",
+  "steps": [
+   "Start at 10:48. Jump to the o’clock first.",
+   "Jump to 11:00: 12 minutes.",
+   "Jump to 12:00: 1 hour.",
+   "Jump to 12:05: 5 minutes.",
+   "Add the minutes: 12 + 5 = 17. Then add 1 hour.",
+   "So the journey is 1 h 17 min."
+  ],
+  "why": "The jumps 12 minutes + 1 hour + 5 minutes make 1 h 17 min.",
+  "say": [
+   "Start at 10:48.",
+   "Jump to the o’clock first.",
+   "It is 1 h 17 min."
+  ],
+  "answer": "The journey is 1 h 17 min.",
+  "note": "Exit answer key is empty; 1 h 17 min is from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the duration from 13:50 to 15:05.",
+  "steps": [
+   "Start at 13:50. Jump to the o’clock first.",
+   "Jump to 14:00: 10 minutes.",
+   "Jump to 15:00: 1 hour.",
+   "Jump to 15:05: 5 minutes.",
+   "Add the minutes: 10 + 5 = 15. Then add 1 hour.",
+   "So the duration is 1 h 15 min."
+  ],
+  "why": "The jumps 10 minutes + 1 hour + 5 minutes make 1 h 15 min.",
+  "say": [
+   "Start at 13:50.",
+   "Jump to the o’clock first.",
+   "It is 1 h 15 min."
+  ],
+  "answer": "The duration is 1 h 15 min."
+ },
+ "youdo-5": {
+  "goal": "We find: how long the lesson is.",
+  "steps": [
+   "Start at 08:35. Jump to the o’clock first.",
+   "Jump to 09:00: 25 minutes.",
+   "Jump to 09:20: 20 minutes.",
+   "Add the jumps: 25 + 20 = 45 minutes.",
+   "So the lesson is 45 minutes."
+  ],
+  "why": "The jumps 25 minutes + 20 minutes make 45 minutes.",
+  "say": [
+   "Start at 08:35.",
+   "Jump to the o’clock first.",
+   "It is 45 minutes."
+  ],
+  "answer": "The lesson is 45 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: 3 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 3 kg = 3 × 1,000 = 3,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "3 kg = 3,000 g."
+  ],
+  "answer": "3 kg = 3,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 604 − 275 = .",
+  "steps": [
+   "Write 604 over 275, ones under ones.",
+   "Ones: 4 − 5? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 5 hundreds, 9 tens, 14 ones. Ones: 14 − 5 = 9.",
+   "Tens: 9 − 7 = 2. Hundreds: 5 − 2 = 3.",
+   "So 604 − 275 = 329."
+  ],
+  "why": "Exchanging keeps the number the same: 604 is also 5 hundreds, 9 tens, 14 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "604 − 275 = 329."
+  ],
+  "answer": "604 − 275 = 329."
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "warm-3": {
+  "goal": "We find: 3/4 of 28.",
+  "steps": [
+   "Draw a bar for 28 in 4 equal parts.",
+   "Find 1 part: 28 ÷ 4 = 7.",
+   "3/4 is 3 parts: 3 × 7 = 21.",
+   "So 3/4 of 28 = 21."
+  ],
+  "why": "1 part is 7, and 3/4 is 3 parts: 3 × 7 = 21.",
+  "say": [
+   "1 part: 28 ÷ 4 = 7.",
+   "3 parts: 3 × 7 = 21.",
+   "3/4 of 28 is 21."
+  ],
+  "answer": "3/4 of 28 = 21."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 cm and 5 cm. That makes 5 rows of 8 squares.",
+   "5 rows of 8: 8 × 5.",
+   "Count in 8s, 5 jumps: 8, 16, 24, 32.",
+   "So 8 × 5 = 40. The area is 40 square cm."
+  ],
+  "why": "5 rows of 8 squares is 8 × 5. Area counts every square inside.",
+  "say": [
+   "5 rows of 8.",
+   "Count in 8s, 5 jumps.",
+   "The area is 40 square cm."
+  ],
+  "answer": "The area is 40 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "exit-0": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "58° and a are on a straight line.",
+   "A straight line is 180°.",
+   "Take 58° from 180°.",
+   "So 180° − 58° = 122°. a = 122°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 58° = 122°."
+  ],
+  "answer": "a = 122°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: angle a around the point.",
+  "steps": [
+   "150°, 115° and a go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 150° + 115° = 265°.",
+   "Take 265° from 360°.",
+   "So 360° − 265° = 95°. a = 95°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "150° + 115° = 265°.",
+   "360° − 265° = 95°."
+  ],
+  "answer": "a = 95°."
+ },
+ "ido-0": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "23° and a make a right angle.",
+   "A right angle is 90°.",
+   "Take 23° from 90°.",
+   "So 90° − 23° = 67°. a = 67°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 23° = 67°."
+  ],
+  "answer": "a = 67°."
+ },
+ "ido-1": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "98° and a are on a straight line.",
+   "A straight line is 180°.",
+   "Take 98° from 180°.",
+   "So 180° − 98° = 82°. a = 82°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 98° = 82°."
+  ],
+  "answer": "a = 82°."
+ },
+ "ido-2": {
+  "goal": "We find: angle a around the point.",
+  "steps": [
+   "162°, 113° and a go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 162° + 113° = 275°.",
+   "Take 275° from 360°.",
+   "So 360° − 275° = 85°. a = 85°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "162° + 113° = 275°.",
+   "360° − 275° = 85°."
+  ],
+  "answer": "a = 85°."
+ },
+ "wedo-1": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "35°, 70° and a are on a straight line.",
+   "A straight line is 180°.",
+   "Add the angles you know: 35° + 70° = 105°.",
+   "Take 105° from 180°.",
+   "So 180° − 105° = 75°. a = 75°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "35° + 70° = 105°.",
+   "180° − 105° = 75°."
+  ],
+  "answer": "a = 75°."
+ },
+ "wedo-2": {
+  "goal": "We find: angle a around the point.",
+  "steps": [
+   "The square mark shows a right angle: 90°.",
+   "90°, 125° and a go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 90° + 125° = 215°.",
+   "Take 215° from 360°.",
+   "So 360° − 215° = 145°. a = 145°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "90° + 125° = 215°.",
+   "360° − 215° = 145°."
+  ],
+  "answer": "a = 145°."
+ },
+ "wedo-3": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "75° and a make the whole angle.",
+   "The whole angle is 155°.",
+   "Take 75° from 155°.",
+   "So 155° − 75° = 80°. a = 80°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 155°.",
+  "say": [
+   "The whole angle is 155°.",
+   "155° − 75° = 80°."
+  ],
+  "answer": "a = 80°."
+ },
+ "youdo-0": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "62° and a make a right angle.",
+   "A right angle is 90°.",
+   "Take 62° from 90°.",
+   "So 90° − 62° = 28°. a = 28°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 62° = 28°."
+  ],
+  "answer": "a = 28°."
+ },
+ "youdo-1": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "47° and a are on a straight line.",
+   "A straight line is 180°.",
+   "Take 47° from 180°.",
+   "So 180° − 47° = 133°. a = 133°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "180° − 47° = 133°."
+  ],
+  "answer": "a = 133°."
+ },
+ "youdo-3": {
+  "goal": "We find: angle a around the point.",
+  "steps": [
+   "130°, 120° and a go all the way around a point.",
+   "A full turn is 360°.",
+   "Add the angles you know: 130° + 120° = 250°.",
+   "Take 250° from 360°.",
+   "So 360° − 250° = 110°. a = 110°."
+  ],
+  "why": "The angles around a point make a full turn, 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles around a point make 360°.",
+   "130° + 120° = 250°.",
+   "360° − 250° = 110°."
+  ],
+  "answer": "a = 110°."
+ },
+ "youdo-4": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "28°, 72° and a are on a straight line.",
+   "A straight line is 180°.",
+   "Add the angles you know: 28° + 72° = 100°.",
+   "Take 100° from 180°.",
+   "So 180° − 100° = 80°. a = 80°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
+  "say": [
+   "Angles on a line make 180°.",
+   "28° + 72° = 100°.",
+   "180° − 100° = 80°."
+  ],
+  "answer": "a = 80°."
+ },
+ "youdo-5": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "30° and a make the whole angle.",
+   "The whole angle is 70°.",
+   "Take 30° from 70°.",
+   "So 70° − 30° = 40°. a = 40°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 70°.",
+  "say": [
+   "The whole angle is 70°.",
+   "70° − 30° = 40°."
+  ],
+  "answer": "a = 40°."
+ },
+ "pre-0": {
+  "goal": "We find: 180 − 98 = .",
+  "steps": [
+   "Write 180 over 98, ones under ones.",
+   "Ones: 0 is less than 8. Exchange 1 ten: 10 − 8 = 2.",
+   "Tens: 7 is less than 9. Exchange 1 hundred: 17 − 9 = 8.",
+   "So 180 − 98 = 82."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "180 − 98 = 82."
+  ],
+  "answer": "180 − 98 = 82."
+ },
+ "pre-1": {
+  "goal": "We find: 360 − 275 = .",
+  "steps": [
+   "Write 360 over 275, ones under ones.",
+   "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",
+   "Tens: 5 is less than 7. Exchange 1 hundred: 15 − 7 = 8.",
+   "Hundreds: 2 − 2 = 0.",
+   "So 360 − 275 = 85."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "360 − 275 = 85."
+  ],
+  "answer": "360 − 275 = 85."
+ },
+ "warm-1": {
+  "goal": "We find: the mean of 4, 6 and 8.",
+  "steps": [
+   "Add the 3 numbers: 4 + 6 + 8 = 18.",
+   "There are 3 numbers, so share 18 into 3 equal parts.",
+   "18 ÷ 3 = 6.",
+   "So the mean is 6."
+  ],
+  "why": "The mean shares the total equally between all the numbers.",
+  "say": [
+   "The mean shares the total.",
+   "The total is 18.",
+   "18 ÷ 3 = 6.",
+   "The mean is 6."
+  ],
+  "answer": "The mean is 6."
+ }
+}

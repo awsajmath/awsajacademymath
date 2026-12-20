@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Do − 3 first, then ÷ 2.",
-   "ask": "What is 13 − 3?",
+   "say": "Do × 5 first, then + 2.",
+   "ask": "What is 2 × 5?",
    "look_for": {
     "right": "10, then 12",
-    "mistake": "Dividing first: 13 ÷ 2."
+    "mistake": "Adding first: 5 + 2 = 7, then 2 × 7 = 14."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Do − 3 first, then ÷ 2.",
+   "ask": "What is 13 − 3?",
    "look_for": {
     "right": "10, then 5",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Dividing first: 13 ÷ 2."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Teddy thinks the order does not matter.",
+   "say": "Talal thinks the order does not matter.",
    "ask": "What are the two outputs?",
    "look_for": {
     "right": "No. 7 and 15 are different.",

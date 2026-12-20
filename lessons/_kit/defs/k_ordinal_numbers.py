@@ -99,7 +99,7 @@ L = dict(
              svg=line_up([f"cube:{c}" for c in (RED, GRN, BLU, YEL, PUR)], s=66, front="right"), work=mc(["2nd", "3rd", "4th"]), a="c) 4th"),
         dict(stars=3, prompt="Draw the shapes. 1st: a circle. 2nd: a square. 3rd: a triangle.", svg=drawrow(3),
              a="circle, square, triangle from the front"),
-        dict(wide=True, stars=3, prompt="Tiny says: “3rd means 3 cubes.” Circle True or False. Explain why.", svg=line_up(C5[:4], s=66),
+        dict(wide=True, stars=3, prompt="Dalal says: “3rd means 3 cubes.” Circle True or False. Explain why.", svg=line_up(C5[:4], s=66),
              work=TF, a="False. 3rd is 1 cube: the one in place 3."),
     ],
     exit=[
@@ -263,7 +263,7 @@ _SUP = {
                    visual=["Write 1st, 2nd, 3rd under the boxes.", "Draw each shape in its box."], say="“1st is next to the flag. Then 2nd, then 3rd.”",
                    tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}]),
               dict(concrete=["Line up 4 cubes. Point to the 3rd: 1 cube.", "Now hold up 3 cubes: that is how many.", "3rd and 3 are different."],
-                   visual=["Ring the 3rd cube: 1 ring, 1 cube.", "Ring 3 cubes: 1 ring, 3 cubes."], say="“3rd is a place: 1 cube. 3 is how many. Tiny is wrong.”",
+                   visual=["Ring the 3rd cube: 1 ring, 1 cube.", "Ring 3 cubes: 1 ring, 3 cubes."], say="“3rd is a place: 1 cube. 3 is how many. Dalal is wrong.”",
                    tools=[LINE("cube", "red", "blue", "yellow", "green")])],
     "exit": [_pos(3, "toys", "the apple", {"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "ball", "n": 1}, {"kind": "apple", "n": 1}, {"kind": "car", "n": 1}]}),
              _pos(5, "stars", "the 5th star, the last one", {"k": "objects", "kind": "star", "n": 5})],
@@ -401,7 +401,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the 5th ball.', at=5, correct_when='Points to the 5th ball from the front', tool={'k': 'objects', 'kind': 'ball', 'n': 6}),
         dict(mode='hold_up', card='word', prompt='Show the card for the position.', choices=['3rd', '4th', '5th'], answer='4th', correct_when='Shows 4th: c) 4th', tool={'k': 'objects', 'items': [{'kind': 'cube', 'color': 'purple', 'n': 1}, {'kind': 'cube', 'color': 'yellow', 'n': 1}, {'kind': 'cube', 'color': 'blue', 'n': 1}, {'kind': 'cube', 'color': 'green', 'n': 1}, {'kind': 'cube', 'color': 'red', 'n': 1}]}),
         dict(mode='build', prompt='Use shape blocks to make a row: circle 1st, square 2nd, triangle 3rd.', correct_when='Builds it: circle, square, triangle from the front', tool={'k': 'shapes2d', 'shapes': ['circle', 'square', 'triangle']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 3rd is 1 cube: the one in place 3.', tool={'k': 'objects', 'items': [{'kind': 'cube', 'color': 'red', 'n': 1}, {'kind': 'cube', 'color': 'blue', 'n': 1}, {'kind': 'cube', 'color': 'yellow', 'n': 1}, {'kind': 'cube', 'color': 'green', 'n': 1}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dalal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 3rd is 1 cube: the one in place 3.', tool={'k': 'objects', 'items': [{'kind': 'cube', 'color': 'red', 'n': 1}, {'kind': 'cube', 'color': 'blue', 'n': 1}, {'kind': 'cube', 'color': 'yellow', 'n': 1}, {'kind': 'cube', 'color': 'green', 'n': 1}]}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to the 3rd one.', correct_when='Points to the apple', tool={'k': 'objects', 'items': [{'kind': 'teddy', 'n': 1}, {'kind': 'ball', 'n': 1}, {'kind': 'apple', 'n': 1}, {'kind': 'car', 'n': 1}]}),

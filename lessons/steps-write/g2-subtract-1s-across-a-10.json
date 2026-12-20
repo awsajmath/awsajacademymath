@@ -1,0 +1,233 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "10 take away 3 leaves 7. Check: 7 + 3 = 10.",
+  "say": [
+   "10 take away 3.",
+   "Count what is left.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ },
+ "pre-1": {
+  "goal": "We find: 8 = 5 + ?",
+  "steps": [
+   "The whole is 8. One part is 5.",
+   "Count on from 5 to 8: 6, 7, 8. That is 3.",
+   "So 8 = 5 + 3."
+  ],
+  "why": "5 and 3 make 8. The parts make the whole.",
+  "say": [
+   "The whole is 8.",
+   "One part is 5.",
+   "8 = 5 + 3."
+  ],
+  "answer": "8 = 5 + 3."
+ },
+ "ido-0": {
+  "goal": "We find: 32 − 5 = ?",
+  "steps": [
+   "There are only 2 ones. The ones run out.",
+   "5 is 2 and 3.",
+   "32 − 2 = 30.",
+   "30 − 3 = 27.",
+   "So 32 − 2 = 30 and 30 − 3 = 27. 32 − 5 = 27."
+  ],
+  "why": "We took the 2 ones to reach 30, then 3 more from a ten. 2 and 3 make 5.",
+  "say": [
+   "5 is 2 and 3.",
+   "32 − 2 = 30.",
+   "30 − 3 = 27."
+  ],
+  "answer": "32 − 2 = 30 and 30 − 3 = 27, so 32 − 5 = 27."
+ },
+ "wedo-0": {
+  "goal": "We find: 43 − 7 = ?",
+  "steps": [
+   "Take the ones first. There are 3 ones.",
+   "7 is 3 and 4.",
+   "43 − 3 = 40.",
+   "40 − 4 = 36.",
+   "So 43 − 3 = 40 and 40 − 4 = 36. 43 − 7 = 36."
+  ],
+  "why": "We took the 3 ones to reach 40, then 4 more from a ten. 3 and 4 make 7.",
+  "say": [
+   "7 is 3 and 4.",
+   "43 − 3 = 40.",
+   "40 − 4 = 36."
+  ],
+  "answer": "43 − 3 = 40 and 40 − 4 = 36, so 43 − 7 = 36."
+ },
+ "warm-2": {
+  "goal": "We find: the missing part in 520 = 500 + ?.",
+  "steps": [
+   "Write 520 in a place value chart. Hundreds: 5. Tens: 2. Ones: 0.",
+   "500 is given. The tens part is missing.",
+   "So 520 = 500 + 20."
+  ],
+  "why": "The 2 is in the tens column: 2 tens is 20.",
+  "say": [
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 20."
+  ],
+  "answer": "520 = 500 + 20."
+ },
+ "warm-3": {
+  "goal": "We find: 50 dh − 20 dh = ?",
+  "steps": [
+   "Start at 50 dh. That is 5 tens.",
+   "Take away 20 dh. That is 2 tens.",
+   "So 5 tens − 2 tens = 3 tens. 50 dh − 20 dh = 30 dh."
+  ],
+  "why": "Taking away tens is like taking away ones: 5 − 2 = 3.",
+  "say": [
+   "5 tens take 2 tens.",
+   "3 tens.",
+   "30 dh."
+  ],
+  "answer": "30 dh"
+ },
+ "pre-2": {
+  "goal": "We find: 50 − 3.",
+  "steps": [
+   "Write 50 over 3, ones under ones. Ones: 0 is less than 3.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 3 = 7.",
+   "Tens: 5 is now 4. Nothing to take away.",
+   "So 50 − 3 = 47."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 3 = 7.",
+   "50 − 3 = 47."
+  ],
+  "answer": "50 − 3 = 47."
+ },
+ "exit-0": {
+  "goal": "We find: 452 − 6.",
+  "steps": [
+   "Draw a number line. Start at 452.",
+   "6 is 2 and 4.",
+   "Jump back 2 to the ten: 452 − 2 = 450.",
+   "Jump back 4 more: 450 − 4 = 446.",
+   "So 452 − 6 = 446."
+  ],
+  "why": "Jumping to the ten first splits 6 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "6 is 2 and 4.",
+   "452 − 6 = 446."
+  ],
+  "answer": "452 − 6 = 446.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 245 − 8.",
+  "steps": [
+   "Draw a number line. Start at 245.",
+   "8 is 5 and 3.",
+   "Jump back 5 to the ten: 245 − 5 = 240.",
+   "Jump back 3 more: 240 − 3 = 237.",
+   "So 245 − 8 = 237."
+  ],
+  "why": "Jumping to the ten first splits 8 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "8 is 5 and 3.",
+   "245 − 8 = 237."
+  ],
+  "answer": "245 − 8 = 237."
+ },
+ "wedo-1": {
+  "goal": "We find: 341 − 5.",
+  "steps": [
+   "Draw a number line. Start at 341.",
+   "5 is 1 and 4.",
+   "Jump back 1 to the ten: 341 − 1 = 340.",
+   "Jump back 4 more: 340 − 4 = 336.",
+   "So 341 − 5 = 336."
+  ],
+  "why": "Jumping to the ten first splits 5 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "5 is 1 and 4.",
+   "341 − 5 = 336."
+  ],
+  "answer": "−1 to 340, −4 to 336. 341 − 5 = 336."
+ },
+ "youdo-0": {
+  "goal": "We find: 63 − 5.",
+  "steps": [
+   "Draw a number line. Start at 63.",
+   "5 is 3 and 2.",
+   "Jump back 3 to the ten: 63 − 3 = 60.",
+   "Jump back 2 more: 60 − 2 = 58.",
+   "So 63 − 5 = 58."
+  ],
+  "why": "Jumping to the ten first splits 5 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "5 is 3 and 2.",
+   "63 − 5 = 58."
+  ],
+  "answer": "63 − 5 = 58."
+ },
+ "youdo-1": {
+  "goal": "We find: 24 − 4 = ? and 20 − 2.",
+  "steps": [
+   "Draw a number line. Start at 24.",
+   "6 is 4 and 2.",
+   "Jump back 4 to the ten: 24 − 4 = 20.",
+   "Jump back 2 more: 20 − 2 = 18.",
+   "So 24 − 6 = 18."
+  ],
+  "why": "Jumping to the ten first splits 6 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "6 is 4 and 2.",
+   "24 − 6 = 18."
+  ],
+  "answer": "24 − 4 = 20. 20 − 2 = 18. 24 − 6 = 18."
+ },
+ "youdo-2": {
+  "goal": "We find: 371 − 4.",
+  "steps": [
+   "Draw a number line. Start at 371.",
+   "4 is 1 and 3.",
+   "Jump back 1 to the ten: 371 − 1 = 370.",
+   "Jump back 3 more: 370 − 3 = 367.",
+   "So 371 − 4 = 367."
+  ],
+  "why": "Jumping to the ten first splits 4 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "4 is 1 and 3.",
+   "371 − 4 = 367."
+  ],
+  "answer": "−1, −3. 371 − 4 = 367."
+ },
+ "youdo-3": {
+  "goal": "We find: 526 − 9.",
+  "steps": [
+   "Draw a number line. Start at 526.",
+   "9 is 6 and 3.",
+   "Jump back 6 to the ten: 526 − 6 = 520.",
+   "Jump back 3 more: 520 − 3 = 517.",
+   "So 526 − 9 = 517."
+  ],
+  "why": "Jumping to the ten first splits 9 into 2 easy jumps.",
+  "say": [
+   "Jump back to the ten.",
+   "9 is 6 and 3.",
+   "526 − 9 = 517."
+  ],
+  "answer": "−6 to 520, −3 to 517. 526 − 9 = 517."
+ }
+}

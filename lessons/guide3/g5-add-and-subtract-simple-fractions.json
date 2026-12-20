@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Look at how Tiny got 4/20.",
-   "ask": "Is Tiny right?",
+   "say": "Look at how Joud got 4/20.",
+   "ask": "Is Joud right?",
    "look_for": {
     "right": "No. 9/15 + 1/15 = 10/15 = 2/3.",
     "mistake": "Says yes: thinks adding the tops and adding the bottoms is fine."

@@ -1,0 +1,374 @@
+{
+ "exit-0": {
+  "goal": "We decide: < or > for each pair of fractions.",
+  "steps": [
+   "Same whole: more equal parts means smaller parts.",
+   "1/7 and 1/8: eighths are smaller parts. 1/7 is greater.",
+   "1/10 and 1/8: tenths are smaller parts. 1/10 is less.",
+   "So 1/7 > 1/8, and 1/10 < 1/8."
+  ],
+  "why": "Sevenths are bigger parts than eighths, and tenths are smaller parts than eighths.",
+  "say": [
+   "Same whole.",
+   "More equal parts means smaller parts.",
+   "1/7 is greater than 1/8.",
+   "1/10 is less than 1/8."
+  ],
+  "answer": "1/7 > 1/8 and 1/10 < 1/8.",
+  "note": "Answer key is empty; the answer comes from the guide (1/7 > 1/8, 1/10 < 1/8). The card text does not show the fractions."
+ },
+ "exit-1": {
+  "goal": "We find: the order of the fractions from smallest to greatest.",
+  "steps": [
+   "All the numerators (top numbers) are 1.",
+   "Most equal parts means smallest part.",
+   "Smallest: 1/9. It has the most parts.",
+   "Next: 1/7, then 1/3.",
+   "Greatest: 1/2. It has the fewest parts.",
+   "So the order is 1/9, 1/7, 1/3, 1/2."
+  ],
+  "why": "Ninths are the smallest parts and halves are the biggest, so 1/9 is first and 1/2 is last.",
+  "say": [
+   "Most parts means smallest part.",
+   "1/9, 1/7, 1/3, 1/2."
+  ],
+  "answer": "From smallest to greatest, the order is 1/9, 1/7, 1/3, 1/2."
+ },
+ "ido-0": {
+  "goal": "We decide: < or > to compare 1/6 and 1/5.",
+  "steps": [
+   "Check: the 2 bars are the same length.",
+   "1/6: the whole has 6 equal parts.",
+   "1/5: the whole has 5 equal parts.",
+   "More parts means smaller parts. The 1/6 part is smaller.",
+   "So 1/6 < 1/5."
+  ],
+  "why": "The same whole cut into 6 parts makes smaller parts than 5 parts, so 1/6 is less.",
+  "say": [
+   "Same whole.",
+   "More equal parts means smaller parts.",
+   "1/6 is less than 1/5."
+  ],
+  "answer": "1/6 < 1/5 (1/6 is less than 1/5)."
+ },
+ "ido-1": {
+  "goal": "We decide: < or > to compare 1/4 and 1/3.",
+  "steps": [
+   "Check: same whole, the bars are the same length.",
+   "Fourths: 4 equal parts. Thirds: 3 equal parts.",
+   "Fourths are smaller parts, so 1/4 is smaller.",
+   "Rule: the greater the denominator (bottom number), the smaller the fraction.",
+   "So 1/4 < 1/3."
+  ],
+  "why": "Fourths are smaller parts than thirds of the same whole, so 1/4 is less than 1/3.",
+  "say": [
+   "The greater the denominator,",
+   "the smaller the fraction.",
+   "1/4 is less than 1/3."
+  ],
+  "answer": "1/4 < 1/3 (1/4 is less than 1/3)."
+ },
+ "pre-0": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 4.",
+   "Write 4 as the denominator (bottom number).",
+   "1 part is shaded. Write 1 as the numerator (top number).",
+   "So 1/4 is shaded."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so it is 1/4.",
+  "say": [
+   "The denominator is all the equal parts.",
+   "1 of 4 parts is shaded.",
+   "The fraction is 1/4."
+  ],
+  "answer": "1/4 (one fourth) is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: how many equal parts the bar is split into.",
+  "steps": [
+   "Touch each part. Count the spaces, not the lines.",
+   "Count: 1, 2, 3, 4, 5, 6.",
+   "So the bar is split into 6 equal parts."
+  ],
+  "why": "We counted the spaces, not the lines, and there are 6 of them.",
+  "say": [
+   "The denominator is the equal parts",
+   "in 1 whole.",
+   "There are 6 equal parts."
+  ],
+  "answer": "The bar is split into 6 equal parts."
+ },
+ "wedo-0": {
+  "goal": "We decide: < or > to compare the bars.",
+  "steps": [
+   "Check: the 2 bars are the same length.",
+   "Sevenths: 7 parts. Fifths: 5 parts.",
+   "Point to the smaller shaded part: 1/7.",
+   "So 1/7 < 1/5."
+  ],
+  "why": "The same whole cut into 7 parts makes smaller parts than 5 parts, so 1/7 is less than 1/5.",
+  "say": [
+   "Same whole.",
+   "More equal parts means smaller parts.",
+   "1/7 is less than 1/5."
+  ],
+  "answer": "1/7 < 1/5 (1/7 is less than 1/5)."
+ },
+ "wedo-1": {
+  "goal": "We decide: < or > after we shade 1 part of each bar.",
+  "steps": [
+   "Shade 1 part of the halves bar: 1/2.",
+   "Shade 1 part of the fourths bar: 1/4.",
+   "Compare the shaded parts. The 1/2 part is longer.",
+   "So 1/2 > 1/4."
+  ],
+  "why": "1/2 is as long as 2 fourths, so 1/2 is greater than 1/4.",
+  "say": [
+   "Halves are bigger parts than fourths.",
+   "1/2 is greater than 1/4."
+  ],
+  "answer": "1/2 > 1/4 (1/2 is greater than 1/4)."
+ },
+ "wedo-2": {
+  "goal": "We decide: is it true that 1/8 is greater than 1/3?",
+  "steps": [
+   "The denominator (bottom number) tells the size of the parts.",
+   "8 parts are smaller than 3 parts of the same whole.",
+   "1/8 is less than 1/3. Esraa is not right.",
+   "So circle False."
+  ],
+  "why": "Eighths are smaller parts than thirds, so 1/8 is less than 1/3, not greater.",
+  "say": [
+   "The denominator names",
+   "the size of the parts.",
+   "1/8 is less than 1/3.",
+   "Esraa is not right."
+  ],
+  "answer": "False: 1/8 < 1/3, because eighths are smaller parts than thirds."
+ },
+ "wedo-3": {
+  "goal": "We find: the order of the fractions from greatest to smallest.",
+  "steps": [
+   "All the numerators (top numbers) are 1.",
+   "Fewer parts means bigger parts.",
+   "Greatest: 1/2. It has the fewest parts.",
+   "Next: 1/4, then 1/6.",
+   "Smallest: 1/10. It has the most parts.",
+   "So the order is 1/2, 1/4, 1/6, 1/10."
+  ],
+  "why": "Halves are the biggest parts and tenths are the smallest, so 1/2 is first and 1/10 is last.",
+  "say": [
+   "Fewer parts means bigger parts.",
+   "1/2, 1/4, 1/6, 1/10."
+  ],
+  "answer": "From greatest to smallest, the order is 1/2, 1/4, 1/6, 1/10."
+ },
+ "youdo-0": {
+  "goal": "We decide: < or > to compare the bars.",
+  "steps": [
+   "Look at the shaded parts, not the numbers.",
+   "Thirds: 3 parts. Sixths: 6 parts.",
+   "Thirds are bigger parts, so 1/3 is bigger.",
+   "So 1/3 > 1/6."
+  ],
+  "why": "Thirds are bigger parts than sixths of the same whole, so 1/3 is greater than 1/6.",
+  "say": [
+   "Thirds are bigger parts than sixths.",
+   "1/3 is greater than 1/6."
+  ],
+  "answer": "1/3 > 1/6 (1/3 is greater than 1/6)."
+ },
+ "youdo-1": {
+  "goal": "We decide: < or > to compare the bars.",
+  "steps": [
+   "Look at the shaded parts.",
+   "Ninths: 9 parts. Fourths: 4 parts.",
+   "Ninths are smaller parts, so 1/9 is smaller.",
+   "The open side of the sign faces the greater fraction.",
+   "So 1/9 < 1/4."
+  ],
+  "why": "Ninths are smaller parts than fourths of the same whole, so 1/9 is less than 1/4.",
+  "say": [
+   "Ninths are smaller parts than fourths.",
+   "1/9 is less than 1/4."
+  ],
+  "answer": "1/9 < 1/4 (1/9 is less than 1/4)."
+ },
+ "youdo-2": {
+  "goal": "We decide: < or > for each pair.",
+  "steps": [
+   "The greater the denominator (bottom number), the smaller the fraction.",
+   "1/5 and 1/8: eighths are smaller parts. 1/5 is greater.",
+   "1/10 and 1/7: tenths are smaller parts. 1/10 is less.",
+   "So 1/5 > 1/8, and 1/10 < 1/7."
+  ],
+  "why": "Eighths are smaller parts than fifths, and tenths are smaller parts than sevenths.",
+  "say": [
+   "The greater the denominator,",
+   "the smaller the fraction.",
+   "1/5 is greater than 1/8.",
+   "1/10 is less than 1/7."
+  ],
+  "answer": "1/5 > 1/8 and 1/10 < 1/7."
+ },
+ "youdo-3": {
+  "goal": "We decide: which fraction is greater, 1/12 or 1/11.",
+  "steps": [
+   "Compare the denominators (bottom numbers): 12 and 11.",
+   "12 parts are smaller than 11 parts of the same whole.",
+   "1/12 is smaller. 1/11 is greater.",
+   "So circle 1/11."
+  ],
+  "why": "Elevenths are a little bigger than twelfths, so 1/11 is the greater fraction.",
+  "say": [
+   "12 parts are smaller than 11 parts.",
+   "1/11 is greater than 1/12."
+  ],
+  "answer": "1/11 is the greater fraction."
+ },
+ "youdo-4": {
+  "goal": "We find: the order of the fractions from smallest to greatest.",
+  "steps": [
+   "All the numerators (top numbers) are 1.",
+   "Most equal parts means smallest part.",
+   "Smallest: 1/9. It has the most parts.",
+   "Next: 1/7, then 1/5.",
+   "Greatest: 1/2. It has the fewest parts.",
+   "So the order is 1/9, 1/7, 1/5, 1/2."
+  ],
+  "why": "Ninths are the smallest parts and halves are the biggest, so 1/9 is first and 1/2 is last.",
+  "say": [
+   "Most parts means smallest part.",
+   "1/9, 1/7, 1/5, 1/2."
+  ],
+  "answer": "From smallest to greatest, the order is 1/9, 1/7, 1/5, 1/2."
+ },
+ "youdo-5": {
+  "goal": "We find: all the fractions that are less than 1/4.",
+  "steps": [
+   "Less than 1/4 means more than 4 equal parts.",
+   "1/3: 3 parts, bigger parts. Not less.",
+   "1/6: 6 parts, smaller parts. Less.",
+   "1/2: 2 parts, bigger parts. Not less.",
+   "1/10: 10 parts, smaller parts. Less.",
+   "So 1/3: no. 1/6: circle. 1/2: no. 1/10: circle."
+  ],
+  "why": "Sixths and tenths are smaller parts than fourths; thirds and halves are bigger parts.",
+  "say": [
+   "Less than 1/4",
+   "means more than 4 parts.",
+   "1/6 and 1/10 are less."
+  ],
+  "answer": "1/6 and 1/10 are less than 1/4."
+ },
+ "youdo-6": {
+  "goal": "We find: a missing denominator.",
+  "steps": [
+   "1/5 is the greater fraction. 1/8 is the smaller one.",
+   "The missing fraction is in between them.",
+   "Its denominator is between 5 and 8.",
+   "Check 6: 1/6 is less than 1/5, greater than 1/8.",
+   "So the missing denominator is 6 or 7."
+  ],
+  "why": "1/6 and 1/7 are both less than 1/5 and greater than 1/8.",
+  "say": [
+   "The missing denominator",
+   "is between 5 and 8.",
+   "It is 6 or 7."
+  ],
+  "answer": "The missing denominator is 6 or 7.",
+  "note": "The card text shows no fractions; the guide places the missing fraction between 1/5 and 1/8, and the key gives 6 or 7."
+ },
+ "youdo-7": {
+  "goal": "We find: why Mo is wrong that 1/10 is greater than 1/6.",
+  "steps": [
+   "Look at the 2 bars: 10 parts and 6 parts.",
+   "Tenths are smaller parts than sixths.",
+   "1/10 is smaller than 1/6. Mo is not right.",
+   "So write: 1/10 is smaller than 1/6 because tenths are smaller parts."
+  ],
+  "why": "Tenths are smaller parts than sixths of the same whole, so 1/10 is less than 1/6.",
+  "say": [
+   "Tenths are smaller parts than sixths.",
+   "1/10 is less than 1/6.",
+   "Mo is not right."
+  ],
+  "answer": "1/10 is smaller than 1/6 because tenths are smaller parts than sixths."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 7 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 7 is 1 and 6.",
+   "10 and 6 more is 16.",
+   "So 9 + 7 = 16."
+  ],
+  "why": "We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "9 + 7 = 16."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 70, 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "50 + 10 + 10 + 5 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 70, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: <, > or = for 5 kg and 2 kg.",
+  "steps": [
+   "5 is greater than 2.",
+   "So write >: 5 kg > 2 kg."
+  ],
+  "why": "The open side of the sign faces the heavier amount.",
+  "say": [
+   "The open side faces the greater amount.",
+   "5 kg > 2 kg."
+  ],
+  "answer": "5 kg > 2 kg."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 5 tens, 2 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 5. Ones: 2.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 5 tens, 2 ones = 352."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 5 tens and 2 ones is 352.",
+  "say": [
+   "Each count in its column.",
+   "The number is 352."
+  ],
+  "answer": "3 hundreds, 5 tens, 2 ones = 352."
+ },
+ "warm-3": {
+  "goal": "We find: 63 − 28.",
+  "steps": [
+   "Write 63 over 28, ones under ones.",
+   "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",
+   "Tens: 6 is now 5. 5 − 2 = 3.",
+   "So 63 − 28 = 35."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 8 = 5.",
+   "63 − 28 = 35."
+  ],
+  "answer": "63 − 28 = 35."
+ }
+}

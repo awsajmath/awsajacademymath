@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Find the 2 multiples of 1,000 that 4,725 is between.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Fatima right?",
    "look_for": {
     "right": "False. 4,725 rounds to 5,000.",
     "mistake": "Circles True: changes only one digit."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Find the 2 multiples of 1,000 that 4,725 is between.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Fatima right?",
    "look_for": {
     "right": "False. 4,725 rounds to 5,000.",
     "mistake": "Circles True: changes only one digit."

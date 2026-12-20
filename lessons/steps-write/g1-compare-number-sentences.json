@@ -1,0 +1,82 @@
+{
+ "warm-3": {
+  "goal": "We find: the shape with 4 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "The triangle has 3 sides.",
+   "The square has 4 sides.",
+   "So circle the square."
+  ],
+  "why": "The square has 4 straight sides. The triangle has only 3.",
+  "say": [
+   "A square has 4 sides.",
+   "I circle the square."
+  ],
+  "answer": "The square has 4 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 3 tens and 6 ones: 36."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "There are 3 tens and 6 ones: 36.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 26 or 28.",
+  "steps": [
+   "The tens are the same. Compare the ones: 6 and 8.",
+   "6 is less than 8.",
+   "So 28 is greater. Circle 28."
+  ],
+  "why": "The first different column decides: 8 ones is more than 6 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "28 is greater."
+  ],
+  "answer": "28 is the greater number."
+ },
+ "pre-1": {
+  "goal": "We find: 14 + 25 = .",
+  "steps": [
+   "Write 14 and 25 in columns, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 1 + 2 = 3. That is 30.",
+   "So 14 + 25 = 39."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 + 5 = 9.",
+   "1 + 2 = 3 tens.",
+   "14 + 25 = 39."
+  ],
+  "answer": "14 + 25 = 39."
+ }
+}

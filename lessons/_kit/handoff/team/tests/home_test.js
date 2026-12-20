@@ -60,10 +60,10 @@ async function setup(b) {
   await noErr(p, 'setup'); await sideways(p, 'setup');
   // the lesson list: the pacing tabs (Tim, 4 Dec: the old look), on the class's pacing; a tab changes My class too
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(600);
-  const tabs = await p.evaluate(() => { const e = document.querySelector('#maLessonList [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
+  const tabs = await p.evaluate(() => { const e = document.querySelector('#maUnits [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
   ok(tabs && tabs.pace === 'Priority' && tabs.n === 3, 'lesson list: the 3 pacing tabs, on the class pacing ' + JSON.stringify(tabs));
-  await p.click('#maLessonList [data-pace-btn=Essential]'); await p.waitForTimeout(300);
-  ok(await p.evaluate(() => document.querySelector('#maLessonList [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
+  await p.click('#maUnits [data-pace-btn=Essential]'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.querySelector('#maUnits [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
   c = await store(p); ok(c && c.pace === 'Essential', 'and saves it in My class');
   await noErr(p, 'lesson list');
   await ctx.close();
@@ -189,7 +189,7 @@ async function assessments(b) {
     kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
   ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W12', `calendar: ${K.weeks.length} weeks, this week marked`);
   ok(K.nowTop < 200, 'calendar opens at this week');
-  ok(['grade:Placement check', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Placement check', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
+  ok(['grade:Strand assessment', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:Domain assessment', 'grade:Weekly quiz', 'intervention:Strand assessment', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names; 19 Dec: Strand assessment, Domain assessment */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(!(await p.$('#maCalendar')), 'Escape closes the calendar');
   await noErr(p, 'assessments'); await ctx.close();
@@ -294,8 +294,9 @@ async function teachParts(b) {
   // lesson rows in a lesson list: Teach, Parts, Group
   // lesson rows in a lesson list: the old look, Sheet, Slides, Print, Group, plus HW (Tim, 4 Dec)
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
-  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > *')].map(e => e.textContent.trim()).join('|')));
-  ok(L.length > 5 && L.every(x => /^Taught\|(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Taught | Sheet | Slides | Print | Group | HW (Taught: the class Progress store, progress_store.js) ' + L[0]);
+  const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb') && !r.querySelector('.ll-none')).map(r => [...r.querySelectorAll('.ll-lb > .awp-t, .ll-lb .ll-gb > *:not(.ll-sup)')].map(e => e.textContent.trim()).join('|')));
+  // 19 Dec (mockup 07 B): the shared row in three groups, TEACH · PRACTICE · HELP
+  ok(L.length > 5 && L.every(x => /^Taught\|(PDF\|)?Slides\|(Fluency\|)?Print\|HW( · coming)?\|(Extra Practice( · coming)?\|)?(Answer key\|)?Group\|More resources$/.test(x)), 'lesson rows: Taught | PDF | Slides | Fluency | Print | HW | Extra Practice | Answer key | Group | More resources (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
   ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+homework-core\.json$/.test(hw) && real(hw), 'HW opens the homework paper in the player ' + hw);
   ok(await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-hw-lesson]')].every(e => e.tagName === 'A' || /coming/.test(e.textContent))), 'a lesson without homework: HW coming');

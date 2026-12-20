@@ -1,0 +1,109 @@
+{
+ "warm-1": {
+  "goal": "We decide: which number is prime?",
+  "steps": [
+   "A prime has exactly 2 factors: 1 and itself.",
+   "21 = 3 × 7. Not prime.",
+   "23: only 1 × 23. Prime.",
+   "27 = 3 × 9. Not prime.",
+   "So circle 23."
+  ],
+  "why": "23 has only 2 factors. 21 and 27 have more.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "1 and itself.",
+   "23 is prime."
+  ],
+  "answer": "23 is prime."
+ },
+ "pre-2": {
+  "goal": "We find: 4 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 4 m = 4 × 100 = 400 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 400 ÷ 100 = 4.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "4 m = 400 cm."
+  ],
+  "answer": "4 m = 400 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 0.3 = ? hundredths.",
+  "steps": [
+   "0.3 is 3 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.3 = 30 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.3 is 30 hundredths."
+  ],
+  "answer": "0.3 = 30 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "youdo-0": {
+  "goal": "We find: how many pencils are left. 5 packs of 8. Ms Laith gives out 26.",
+  "steps": [
+   "Step 1: pencils in 5 packs. 5 × 8 = 40.",
+   "Step 2: left means subtract. 40 − 26 = 14.",
+   "Check the question: how many are left?",
+   "So 14 pencils are left."
+  ],
+  "why": "40 pencils take away 26 leaves 14.",
+  "say": [
+   "5 × 8 = 40.",
+   "40 − 26 = 14 pencils."
+  ],
+  "answer": "5 × 8 = 40. 40 − 26 = 14 pencils."
+ },
+ "youdo-1": {
+  "goal": "We find: how many seats are empty. 9 rows of 12 seats. 85 people come.",
+  "steps": [
+   "Step 1: all the seats. 9 × 12 = 108.",
+   "Step 2: empty seats. 108 − 85 = 23.",
+   "Check the question: empty seats.",
+   "So 23 seats are empty."
+  ],
+  "why": "108 seats take away 85 people leaves 23 empty seats.",
+  "say": [
+   "9 × 12 = 108.",
+   "108 − 85 = 23 seats."
+  ],
+  "answer": "9 × 12 = 108. 108 − 85 = 23 seats."
+ },
+ "pre-0": {
+  "goal": "We find: 55 × 6 = .",
+  "steps": [
+   "Write 55 with 6 under the ones.",
+   "Ones: 5 × 6 = 30. Write 0, exchange 3 tens.",
+   "Tens: 5 × 6 = 30. 30 + 3 = 33.",
+   "So 55 × 6 = 330."
+  ],
+  "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 6.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "55 × 6 = 330."
+  ],
+  "answer": "55 × 6 = 330."
+ }
+}

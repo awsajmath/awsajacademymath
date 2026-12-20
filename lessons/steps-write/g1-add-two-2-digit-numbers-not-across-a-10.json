@@ -1,0 +1,218 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 16 − 9 = ?",
+  "steps": [
+   "Start at 16.",
+   "Jump back 6 to 10. 9 is 6 and 3.",
+   "10 − 3 = 7.",
+   "So 16 − 9 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 9 = 16.",
+  "say": [
+   "Jump back 6 to 10.",
+   "3 more back is 7.",
+   "16 − 9 = 7."
+  ],
+  "answer": "16 − 9 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 3 ones from 50.",
+   "So 5 tens is 50. 3 more ones: 53."
+  ],
+  "why": "5 tens is 50. 3 more ones make 53.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 3 ones is 53."
+  ],
+  "answer": "5 tens and 3 ones is 53."
+ },
+ "pre-0": {
+  "goal": "We find: 42 = ? tens and ? ones.",
+  "steps": [
+   "Say 42.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 42 = 4 tens and 2 ones."
+  ],
+  "why": "In 42, the 4 is in the tens place and the 2 is in the ones place.",
+  "say": [
+   "Say 42.",
+   "First digit: tens. Last digit: ones.",
+   "42 is 4 tens, 2 ones."
+  ],
+  "answer": "42 = 4 tens and 2 ones."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 47 or 74.",
+  "steps": [
+   "Compare the tens: 4 and 7.",
+   "4 is less than 7.",
+   "So 74 is greater. Circle 74."
+  ],
+  "why": "The first different column decides: 7 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "74 is greater."
+  ],
+  "answer": "74 is the greater number."
+ },
+ "wedo-1": {
+  "goal": "We find: how many pencils Omar and Ali have altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 46 and 23.",
+   "Draw a Put together bar. The parts are 46 and 23. The whole is the ? box.",
+   "Add the parts: 46 + 23.",
+   "Add the ones. Then add the tens.",
+   "So 46 + 23 = 69. Omar and Ali have 69 pencils altogether."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 69 − 23 = 46.",
+  "say": [
+   "The whole is missing.",
+   "46 + 23 = 69.",
+   "Omar and Ali have 69 pencils altogether."
+  ],
+  "answer": "46 + 23 = 69 pencils."
+ },
+ "exit-0": {
+  "goal": "We find: 43 + 25 = .",
+  "steps": [
+   "Write 43 and 25 in a place value chart, ones under ones.",
+   "Ones: 3 + 5 = 8.",
+   "Tens: 4 + 2 = 6. That is 60.",
+   "So 43 + 25 = 68."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "3 + 5 = 8 ones.",
+   "4 + 2 = 6 tens.",
+   "43 + 25 = 68."
+  ],
+  "answer": "43 + 25 = 68.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 34 + 25 = .",
+  "steps": [
+   "Write 34 and 25 in a place value chart, ones under ones.",
+   "Ones: 4 + 5 = 9.",
+   "Tens: 3 + 2 = 5. That is 50.",
+   "So 34 + 25 = 59."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "4 + 5 = 9 ones.",
+   "3 + 2 = 5 tens.",
+   "34 + 25 = 59."
+  ],
+  "answer": "34 + 25 = 59."
+ },
+ "wedo-0": {
+  "goal": "We find: 41 + 35 = .",
+  "steps": [
+   "Write 41 and 35 in a place value chart, ones under ones.",
+   "Ones: 1 + 5 = 6.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 41 + 35 = 76."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "1 + 5 = 6 ones.",
+   "4 + 3 = 7 tens.",
+   "41 + 35 = 76."
+  ],
+  "answer": "41 + 35 = 76."
+ },
+ "youdo-0": {
+  "goal": "We find: 32 + 15 = .",
+  "steps": [
+   "Write 32 and 15 in a place value chart, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 3 + 1 = 4. That is 40.",
+   "So 32 + 15 = 47."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones first, then tens.",
+   "2 + 5 = 7 ones.",
+   "3 + 1 = 4 tens.",
+   "32 + 15 = 47."
+  ],
+  "answer": "32 + 15 = 47."
+ },
+ "youdo-1": {
+  "goal": "We find: 21 + 13 = ? and 17 + 32 = .",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "21 + 13: ones 1 + 3 = 4. Tens 2 + 1 = 3.",
+   "17 + 32: ones 7 + 2 = 9. Tens 1 + 3 = 4.",
+   "So 21 + 13 = 34 and 17 + 32 = 49."
+  ],
+  "why": "We add ones to ones and tens to tens; each column makes 9 or less.",
+  "say": [
+   "Ones with ones,",
+   "tens with tens.",
+   "21 + 13 = 34.",
+   "17 + 32 = 49."
+  ],
+  "answer": "21 + 13 = 34 and 17 + 32 = 49."
+ },
+ "wedo-3": {
+  "goal": "We find: how many marbles Khalid has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 13.",
+   "Draw a Compare bar. Mariam’s bar is 12. Khalid’s bar is the same and 13 more. Both bars together are the ? box.",
+   "Step 1: Khalid has 13 more than Mariam: 12 + 13 = 25.",
+   "Step 2: add Mariam’s 12 and 25.",
+   "So 12 + 25 = 37. Khalid has 25 marbles. They have 37 marbles altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 12 + 13 = 25.",
+   "Step 2: 12 + 25 = 37."
+  ],
+  "answer": "Khalid has 25. Altogether 12 + 25 = 37."
+ },
+ "youdo-3": {
+  "goal": "We find: how many stickers Noor has, then how many altogether.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 11 and 14.",
+   "Draw a Compare bar. Hamad’s bar is 11. Noor’s bar is the same and 14 more. Both bars together are the ? box.",
+   "Step 1: Noor has 14 more than Hamad: 11 + 14 = 25.",
+   "Step 2: add Hamad’s 11 and 25.",
+   "So 11 + 25 = 36. Noor has 25 stickers. They have 36 stickers altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 11 + 14 = 25.",
+   "Step 2: 11 + 25 = 36."
+  ],
+  "answer": "Noor has 25. Altogether 36."
+ }
+}

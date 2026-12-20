@@ -12,7 +12,7 @@
   {"n": 10, "say": "Count the riyals, then the dirhams.", "ask": "How many riyals are there?", "look_for": {"right": "QR 11 and 75 dh", "mistake": "Writes 86 dh, putting it all together."}},
   {"n": 11, "say": "Count the notes, then the coins.", "ask": "What is 25 + 10 + 1?", "look_for": {"right": "QR 15 and 36 dh", "mistake": "Writes QR 51, adding the dirhams to the riyals."}},
   {"n": 12, "say": "Look at the riyals only.", "ask": "What goes with QR 10 to make QR 15?", "look_for": {"right": "QR 5", "mistake": "Writes 50 dh, looking at the dirhams."}},
-  {"n": 13, "say": "Look at the note and the coin.", "ask": "Is QR 5 the same as 5 dh?", "look_for": {"right": "False. Riyals and dirhams are not the same. It is QR 5 and 10 dh.", "mistake": "Agrees with Tiny that it is 15 dh."}},
+  {"n": 13, "say": "Look at the note and the coin.", "ask": "Is QR 5 the same as 5 dh?", "look_for": {"right": "False. Riyals and dirhams are not the same. It is QR 5 and 10 dh.", "mistake": "Agrees with Rashid that it is 15 dh."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "How many riyals are there?", "look_for": {"right": "QR 6 and 15 dh", "mistake": "Writes 21 dh, adding riyals and dirhams together."}},
   {"n": 15, "say": "Count the riyals first, then the dirhams.", "ask": "How many riyals are there?", "look_for": {"right": "QR 20 and 51 dh", "mistake": "Writes 71 dh, adding riyals and dirhams together."}},
   {"n": 16, "say": "Count the riyals, then count the dirham coins.", "ask": "What do 2 coins of 25 dh make?", "look_for": {"right": "QR 5 and 50 dh", "mistake": "Circles QR 55, putting the 5 and 50 side by side."}},
@@ -21,7 +21,7 @@
   {"n": 19, "say": "Count each amount, then compare the riyals first.", "ask": "How many riyals does Ali have?", "look_for": {"right": "Huda: QR 5 and 50 dh. Ali has QR 3 and 75 dh.", "mistake": "Says Ali has more because 75 dh is more than 50 dh."}},
   {"n": 20, "say": "Mark your own work with a colored pen.", "ask": "Who has more riyals, Huda or Ali?", "look_for": {"right": "1: QR 6 and 15 dh · 2: QR 20 and 51 dh · 3: QR 5 and 50 dh · 4: QR 7 and 40 dh · 5: QR 2 and 66 dh · 6: Huda: QR 5 and 50 dh. Ali has QR 3 and 75 dh.", "mistake": "Writes QR 2 and 61 dh, missing a coin."}},
   {"n": 21, "say": "Show me what you learned today on your own.", "ask": "How many riyals are there?", "look_for": {"right": "QR 7 and 36 dh", "mistake": "Writes 43: adds the riyals and dirhams as one number."}},
-  {"n": 22, "say": "Look at the note and the coin.", "ask": "Is QR 5 the same as 5 dh?", "look_for": {"right": "False. Riyals and dirhams are not the same. It is QR 5 and 10 dh.", "mistake": "Agrees with Tiny that it is 15 dh."}},
+  {"n": 22, "say": "Look at the note and the coin.", "ask": "Is QR 5 the same as 5 dh?", "look_for": {"right": "False. Riyals and dirhams are not the same. It is QR 5 and 10 dh.", "mistake": "Agrees with Rashid that it is 15 dh."}},
   {"n": 23, "say": "Look at the riyals only.", "ask": "What goes with QR 10 to make QR 11?", "look_for": {"right": "QR 1", "mistake": "Writes 25, looking at the dirhams."}},
   {"n": 24, "say": "Add the riyals, then add the dirhams.", "ask": "What is QR 5 + QR 1?", "look_for": {"right": "QR 6 and 50 dh", "mistake": "Writes QR 6 and 23 dh, adding 20 and 3."}},
   {"n": 25, "say": "Look at the riyals only.", "ask": "What is QR 10 + QR 1?", "look_for": {"right": "QR 5", "mistake": "Writes QR 6, forgetting the QR 1 note."}}

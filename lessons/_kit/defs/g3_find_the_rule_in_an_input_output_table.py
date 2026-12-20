@@ -51,9 +51,9 @@ L = dict(
              notes="Partners: 3 to 13. 'What do we do?' (add 10.) Check 5 + 10 = 15. Then 9 + 10 = 19."),
         dict(prompt="Find the rule. Write the missing output.", svg=IO([2, 3, 4, 6], [6, 9, 12, None]), a="multiply by 3. 18",
              notes="ASK: '2 to 6: add 4? Check 3 + 4 = 7. No.' Try × 3: 2 × 3 = 6, 3 × 3 = 9. Then 6 × 3 = 18."),
-        dict(prompt="Tiny says, “The rule is add 2.” Circle Yes or No.", svg=IO([2, 3, 4], [4, 6, 8], rule=None, fs=44, cw=90, ch=80),
+        dict(prompt="Dawood says, “The rule is add 2.” Circle Yes or No.", svg=IO([2, 3, 4], [4, 6, 8], rule=None, fs=44, cw=90, ch=80),
              work=choices(["Yes", "No"]) + f'<p class="big">3 + 2 = {BOX}</p>', a="No. 3 + 2 = 5, not 6. The rule is multiply by 2.",
-             notes="Check Tiny's rule on every pair: 2 + 2 = 4 works, 3 + 2 = 5 does not. SAY: 'A rule must work for every pair.' Find the real rule: × 2."),
+             notes="Check Dawood's rule on every pair: 2 + 2 = 4 works, 3 + 2 = 5 does not. SAY: 'A rule must work for every pair.' Find the real rule: × 2."),
         dict(prompt="1 table has 4 chairs. Write the missing numbers.", svg=IO([1, 2, 3, 4], [4, 8, None, None], heads=("Tables", "Chairs"), hw=118, rule=None),
              a="12, 16 (multiply by 4)",
              notes="ASK: '1 table, 4 chairs. 2 tables?' (8.) 'What is the rule?' (multiply by 4.) 3 × 4 = 12, 4 × 4 = 16."),
@@ -75,6 +75,15 @@ L = dict(
         dict(prompt="Find the rule. Write the missing output.", svg=IO([1, 2, 3, 4], [10, 20, 30, None]), work="", a="multiply by 10. 40"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Find the rule. Write the missing output.", svg=IO([2, 3, 4, 5], [5, 6, 7, None]), a="add 3. 8"),
+    dict(stars=1, extra=True, prompt="The rule is subtract 4. Write the missing outputs.", svg=IO([9, 7, 12, 15], [5, 3, None, None], rule="subtract 4"), a="8, 11"),
+    dict(stars=2, extra=True, prompt="Find the rule. Write the missing output.", svg=IO([3, 4, 5, 7], [6, 8, 10, None]), a="multiply by 2. 14"),
+    dict(stars=2, extra=True, prompt="The rule is add 8. Write the missing inputs.", svg=IO([2, None, 6, None], [10, 12, 14, 19], rule="add 8"), a="4, 11"),
+    dict(stars=3, extra=True, prompt="1 box has 6 eggs. Write the missing numbers.", svg=IO([1, 2, 4, 5], [6, 12, None, None], heads=("Boxes", "Eggs"), hw=118, rule=""),
+         a="24, 30. The rule is multiply by 6."),
+]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.OA.D.9 / EE.3.OA.8, keyed to problem types ----------
@@ -94,7 +103,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Add 4: every pair works.</li><li>1 → 5 looks like add 4, but 2 → 10: the rule is multiply by 5.</li><li>Use a given rule (subtract 3) to fill the table.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rule from the Out row only:</b> “Go from In to Out, top to bottom.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the rule, partner B checks it on every pair.</p>
-<h4>Watch for</h4><ul><li><b>Accepting Tiny's rule after one pair:</b> “Check the next pair too.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Accepting Dawood's rule after one pair:</b> “Check the next pair too.”</li></ul>
 <h4>If stuck</h4><p>Add rules only, with numbers under 20 and a number line.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A number line and a multiplication chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find an add or multiply rule, use a given rule. Leave missing inputs and the ★★★ problems until rules are secure.</p>""",
@@ -143,8 +152,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="We find the rule and the missing output.", steps=["2 → 6: add 4? Check 3 + 4 = 7. No.", "Try × 3: 2 × 3 = 6, 3 × 3 = 9, 4 × 3 = 12.", "6 × 3 = 18."],
         tools=[{"k": "multchart", "col": 3}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}], point="Add 4 fails for 3 → 9; 3 groups of each input works for every pair.", student="“The rule is multiply by 3.”",
         ell="Frame: “The rule is ___. Check: ___ → ___.”", tier2="Look down the 3 column.", watch="Writing 15 (adds 3 along the Out row). Response: “6 is the input. 6 × 3?”"),
-    _gd(intro="Tiny says the rule is add 2. Is Tiny right?", steps=["Check 2 + 2 = 4: yes.", "Check 3 + 2 = 5: not 6.", "Circle No. The rule is multiply by 2."],
-        tools=[{"k": "multchart", "col": 2}], point="Tiny's rule works for 2 → 4 only; a rule must work for every pair.", student="“No. 3 + 2 = 5, not 6.”",
+    _gd(intro="Dawood says the rule is add 2. Is Dawood right?", steps=["Check 2 + 2 = 4: yes.", "Check 3 + 2 = 5: not 6.", "Circle No. The rule is multiply by 2."],
+        tools=[{"k": "multchart", "col": 2}], point="Dawood's rule works for 2 → 4 only; a rule must work for every pair.", student="“No. 3 + 2 = 5, not 6.”",
         ell="Thumbs up or down, then the frame.", tier2="Check each pair with counters.", watch="Circling Yes after one pair. Response: “Check the next pair.”"),
     _gd(intro="1 table has 4 chairs. How many chairs for 3 and 4 tables?", steps=["1 table → 4 chairs.", "2 tables → 8 chairs.", "The rule is multiply by 4.", "3 × 4 = 12, 4 × 4 = 16."],
         tools=[{"k": "equalgroups", "groups": 4, "each": 4, "item": "chairs"}, {"k": "multchart", "col": 4}], point="Each table adds 4 more chairs, so chairs = tables × 4.", student="“3 tables have 12 chairs.”",
@@ -173,6 +182,19 @@ for p, g in zip(L["youdo"], [
         point="★★★ Each book adds QR 3 more, so cost = books × 3.", student="“5 books cost QR 15.”",
         tell="“Write QR in front of the number.”", ell="Frame: “___ books cost QR ___.”", tier2="Use QR 1 notes: 3 for each book.",
         watch="Writing QR 9, QR 12 (counts on QR 3 from QR 6 and misses that 3 is skipped). Response: “Look at the input: 4 books, 4 × 3.”", reveals="Uses a rule in a real context."),
+    _gd(intro="We find an add rule.", steps=["2 → 5: add 3.", "Check 3 + 3 = 6, 4 + 3 = 7.", "5 + 3 = 8."], tools=[NL(2, 8, 3, "+3")],
+        point="Each output is 3 more than its input.", tell="“Go from In to Out.”", ell="Frame: “The rule is add ___.”", tier2="Counters on each input.", watch="Writing add 1 (reads the Out row). Response: “2 to 5?”"),
+    _gd(intro="We use the rule subtract 4.", steps=["Read the rule: subtract 4.", "12 − 4 = 8.", "15 − 4 = 11."], tools=[{"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 8, "−4"], [15, 11, "−4"]]}],
+        point="The rule is given: take 4 away from each input.", tell="“Do the rule to the input on top.”", ell="Frame: “12 take away 4 is ___.”", tier2="Count back 4 with fingers.", watch="Writing 16, 19 (adds 4). Response: “Subtract means take away.”"),
+    _gd(intro="We find a multiply rule.", steps=["3 → 6: add 3? Check 4 + 3 = 7, not 8. No.", "Try × 2: 3 × 2 = 6, 4 × 2 = 8, 5 × 2 = 10.", "7 × 2 = 14."], tools=[{"k": "multchart", "col": 2}],
+        point="★★ Add 3 fails after the first pair; each output is double its input.", tell="“Check your rule on 2 pairs.”", ell="Forced choice: “add or multiply?”", tier2="Look down the 2 column.", watch="Writing 12 (adds 2 along the Out row). Response: “Say the rule from In to Out: 7 × 2.”"),
+    _gd(intro="We use the rule backward to find inputs.", steps=["The rule is add 8.", "What add 8 makes 12? 4.", "What add 8 makes 19? 11.", "Check: 4 + 8 = 12."], tools=[{"k": "numberline", "from": 0, "to": 20, "jumps": [[4, 12, "+8"], [11, 19, "+8"]]}],
+        point="★★ The output is 8 more than the input, so go back: take 8 away.", tell="“What number + 8 makes 12?”", ell="Frame: “___ + 8 = 12.”", tier2="Count back 8 from 12.", watch="Writing 20 (adds 8 to 12). Response: “The input is BEFORE the rule.”"),
+    _gd(intro="1 box has 6 eggs. How many eggs in 4 and 5 boxes?", steps=["1 → 6, 2 → 12.", "The rule is multiply by 6.", "4 × 6 = 24.", "5 × 6 = 30."],
+        tools=[{"k": "ruletable", "rule": "× 6", "inputs": [1, 2, 4, 5], "outputs": [6, 12, "?", "?"], "hideRule": True}, {"k": "multchart", "col": 6}],
+        point="★★★ Each box adds 6 more eggs, so eggs = boxes × 6.", student="“5 boxes have 30 eggs.”",
+        tell="“Look at the input: how many boxes?”", ell="Frame: “___ boxes have ___ eggs.”", tier2="Use an egg box or 6 counters for each box.",
+        watch="Writing 18, 24 (counts on 6 from 12 and misses that 3 is skipped). Response: “Look at the input: 4 boxes, 4 × 6.”", reveals="Uses a rule in a real context."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="We find the rule and the missing output.", steps=["1 → 8: add 7.", "Check 3 + 7 = 10, 5 + 7 = 12.", "7 + 7 = 14."], tools=[{"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, NL(1, 14, 7, "+7")],
@@ -212,7 +234,7 @@ SUP = {
         S(["Make 3 groups of 2 cubes: 6.", "Make 3 groups of 3: 9. 3 groups of 4: 12.", "Make 3 groups of 6: 18."], ["Draw arrows In to Out.", "Write × 3 on each arrow."],
           "“Add 4 fails at 3 → 9. Times 3 works for every pair.”", "Read down the 3 column on the chart.", RT("× 3", [2, 3, 4, 6], [6, 9, 12, "?"])),
         S(["Make 3 cubes. Add 2: 5 cubes.", "Look at the table: 6. Not the same.", "Make 2 groups of 3: 6."], ["Write 2 + 2 = 4 ✓ and 3 + 2 = 5 ✗.", "Write 3 × 2 = 6 ✓."],
-          "“Tiny's rule works for one pair. It must work for every pair.”", "A partner plays Tiny; the other checks.", RT("× 2", [2, 3, 4], [4, 6, 8])),
+          "“Dawood's rule works for one pair. It must work for every pair.”", "A partner plays Dawood; the other checks.", RT("× 2", [2, 3, 4], [4, 6, 8])),
         S(["Put 4 chairs at 1 table (use cubes).", "Add a table and 4 more chairs each time.", "Count the chairs: 4, 8, 12, 16."], ["Draw 3 tables with 4 chairs each.", "Count in 4s."],
           "“Each table brings 4 chairs, so chairs = tables × 4.”", "Act it out with real classroom chairs.", RT("× 4", [1, 2, 3, 4], [4, 8, "?", "?"]), {"k": "equalgroups", "groups": 3, "each": 4, "item": "chairs"}),
     ],
@@ -233,6 +255,16 @@ SUP = {
           "“Amal's rule fails at 4. Times 4 works for every pair.”", "A partner plays Amal; the other checks.", RT("× 4", [2, 4, 5], [8, 16, 20])),
         S(["Use QR 1 notes: 3 notes for each book.", "Count the notes for 4 books: 12.", "Then for 5 books: 15."], ["Draw 4 books with QR 3 under each.", "Count in 3s: QR 12."],
           "“Each book costs QR 3, so the cost is books × 3.”", "Act it out as a book shop.", RT("× 3", [1, 2, 4, 5], [3, 6, "?", "?"]), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "grade": 3}),
+        S(["Put 2 counters in. Add 3: 5 counters.", "Do it for 3, 4 and 5."], ["Draw an arrow from 2 to 5: + 3.", "Do it for each pair."],
+          "“Same change each time: add 3.”", ACT, RT("+ 3", [2, 3, 4, 5], [5, 6, 7, "?"])),
+        S(["Make 12 with cubes. Take away 4: 8.", "Make 15. Take away 4: 11."], ["Draw a number line.", "Jump back 4 from 12 and from 15."],
+          "“Do the rule to the input on top. The answer goes below it.”", ACT, RT("− 4", [9, 7, 12, 15], [5, 3, "?", "?"], False)),
+        S(["Make 2 groups of 3 counters: 6.", "Make 2 groups of 4: 8. 2 groups of 7: 14."], ["Write 4 + 3 = 7 ✗.", "Write × 2 on each arrow ✓."],
+          "“Add 3 fails at 4. Times 2 works for every pair.”", "Count in 2s on a number line.", RT("× 2", [3, 4, 5, 7], [6, 8, 10, "?"])),
+        S(["Make 12 cubes. Take away 8: 4.", "Make 19 cubes. Take away 8: 11.", "Check: 4 + 8 = 12."], ["Draw a number line.", "Jump back 8 from 12 and from 19."],
+          "“The output is 8 more than the input. To go back, take 8 away.”", "Try 2 + 8 = 10 first: back from 10 is 2.", RT("+ 8", [2, "?", 6, "?"], [10, 12, 14, 19], False)),
+        S(["Use 6 counters for each box.", "Count the counters for 4 boxes: 24.", "Then for 5 boxes: 30."], ["Draw 4 boxes with 6 eggs in each.", "Count in 6s: 6, 12, 18, 24."],
+          "“Each box has 6 eggs, so eggs = boxes × 6.”", "Use a real egg box.", RT("× 6", [1, 2, 4, 5], [6, 12, "?", "?"]), {"k": "equalgroups", "groups": 4, "each": 6, "total": 24}),
     ],
     "exit": [
         S(["Make 1 cube. Add 7: 8.", "Do it for 3, 5 and 7."], ["Draw arrows In to Out: + 7."], "“Same change for every pair: add 7.”",
@@ -311,6 +343,11 @@ set_best(L, {
         [{"k": "ruletable", "rule": "+ 6", "inputs": [7, 14], "hideRule": True}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 13, "+6"], [14, 20, "+6"]]}, {"k": "functionmachine", "input": 14, "rules": ["+ 6"], "output": "?"}],
         [{"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 5], "outputs": [8, 16, 20], "hideRule": True}, {"k": "multchart", "col": 4}, {"k": "countingstick", "step": 4}],
         [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 4, 5], "outputs": [3, 6, "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 3"], "output": "?"}, {"k": "multchart", "col": 3}],
+        [{"k": "ruletable", "rule": "+ 3", "inputs": [2, 5], "hideRule": True}, {"k": "numberline", "from": 2, "to": 8, "jumps": [[2, 5, "+3"], [5, 8, "+3"]]}, {"k": "functionmachine", "input": 5, "rules": ["+ 3"], "output": "?"}],
+        [{"k": "ruletable", "rule": "− 4", "inputs": [12, 15], "hideRule": True}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 8, "−4"], [15, 11, "−4"]]}, {"k": "functionmachine", "input": 15, "rules": ["− 4"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [3, 4, 5, 7], "outputs": [6, 8, 10, "?"], "hideRule": True}, {"k": "multchart", "col": 2}, {"k": "countingstick", "step": 2}],
+        [{"k": "ruletable", "rule": "+ 8", "inputs": [4, 11], "hideRule": True}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[4, 12, "+8"], [11, 19, "+8"]]}, {"k": "functionmachine", "input": 11, "rules": ["+ 8"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 6", "inputs": [1, 2, 4, 5], "outputs": [6, 12, "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 6"], "output": "?"}, {"k": "multchart", "col": 6}],
     ],
     "exit": [
         [{"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, {"k": "functionmachine", "input": 7, "rules": ["+ 7"], "output": "?"}, {"k": "numberline", "from": 1, "to": 14, "jumps": [[1, 8, "+7"]]}],
@@ -349,6 +386,11 @@ set_support_tools(L, {
         ({"k": "ruletable", "rule": "+ 6", "inputs": [4, "?", 9, "?"], "outputs": [10, 13, 15, 20], "hideRule": False}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 13, "+6"], [14, 20, "+6"]]}),
         ({"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 5], "outputs": [8, 16, 20], "hideRule": True}, {"k": "multchart", "col": 4}),
         ({"k": "coins", "bills": [1, 1, 1], "grade": 3}, {"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 4, 5], "outputs": [3, 6, "?", "?"], "hideRule": True}),
+        ({"k": "ruletable", "rule": "+ 3", "inputs": [2, 3, 4, 5], "outputs": [5, 6, 7, "?"], "hideRule": True}, {"k": "numberline", "from": 2, "to": 8, "jumps": [[2, 5, "+3"], [5, 8, "+3"]]}),
+        ({"k": "ruletable", "rule": "− 4", "inputs": [9, 7, 12, 15], "outputs": [5, 3, "?", "?"], "hideRule": False}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 8, "−4"], [15, 11, "−4"]]}),
+        ({"k": "ruletable", "rule": "× 2", "inputs": [3, 4, 5, 7], "outputs": [6, 8, 10, "?"], "hideRule": True}, {"k": "multchart", "col": 2}),
+        ({"k": "ruletable", "rule": "+ 8", "inputs": [2, "?", 6, "?"], "outputs": [10, 12, 14, 19], "hideRule": False}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[4, 12, "+8"], [11, 19, "+8"]]}),
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "ruletable", "rule": "× 6", "inputs": [1, 2, 4, 5], "outputs": [6, 12, "?", "?"], "hideRule": True}),
     ],
     "exit": [
         ({"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, {"k": "functionmachine", "input": 7, "rules": ["+ 7"], "output": "?"}),
