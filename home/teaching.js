@@ -718,5 +718,6 @@
       nexts.length ? h(NextPop, { vs: nexts, D: D, onLater: later("next") }) : null);
   }
 
-  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY };
+  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
+    week: weekBlocks, lists: calLists, clOf: clOf, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
 })();

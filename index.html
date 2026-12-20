@@ -671,6 +671,7 @@ function MaPathwaySwitch({ value, onChange }) {
     B("grade", "Grade level pathway", "Switch to: today's curriculum, grade by grade", "grade", "#1A1614"), B("intervention", "Intervention pathway", "Switch to: 7 math strands, PK4 to Grade 5", "path", "#6B4FBB"));
 }
 function MaLessonNav({ onGo }) {
+  if (window.AwsajHome && window.AwsajHome.ownsLessons) return null;   // Home wave 2: home/home.js shows both pathways in two panels
   const [pw, setPw] = React.useState(() => (maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade"));
   const pick = v => { setPw(v); maSet("awsaj_pathway", v); window.dispatchEvent(new Event("awsaj-pathway")); };
   React.useEffect(() => { const f = () => setPw(maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade"); window.addEventListener("awsaj-pathway", f); return () => window.removeEventListener("awsaj-pathway", f); }, []);
