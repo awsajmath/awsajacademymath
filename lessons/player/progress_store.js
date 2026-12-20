@@ -252,7 +252,7 @@
   }
   function init() {
     css();
-    if (lesson) { var n = 0; if (!player()) { var t = setInterval(function () { if (player() || ++n > 40) clearInterval(t); }, 300); } lastSlide(); return; }
+    if (lesson) { var n = 0; if (!player()) { var t = setInterval(function () { if (player() || ++n > 40) clearInterval(t); }, 300); } return; }   // the last-slide pop-up is retired (wave 3): the End of lesson card (endlesson.js) marks My Teaching instead
     rows(); new MutationObserver(later).observe(document.body, { childList: true, subtree: true });
   }
   window.AwsajProgress = P;
