@@ -1489,7 +1489,7 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
   const gpDay = (wk, d) => { const W = (PAC.weekDates || {})[wk]; if (!W || !W.start) return ""; const x = new Date(W.start + "T00:00:00"); x.setDate(x.getDate() + d); return gpIso(x); };
   const gpFmt = iso => { if (!iso) return ""; const x = new Date(iso + "T00:00:00"); return GP_D[x.getDay()] + " " + x.getDate() + " " + GP_M[x.getMonth()]; };
   const gpSchool = []; Object.keys(PAC.weekDates || {}).sort().forEach(k => { const W = PAC.weekDates[k]; if (W && W.start) for (let i = 0; i < (W.days || 5); i++) gpSchool.push(gpDay(k, i)); });
-  const today = gpIso(new Date()), daysTo = iso => gpSchool.filter(d => d > today && d <= iso).length;
+  const today = gpIso(new Date()), daysTo = iso => gpSchool.filter(d => d > today && d < iso).length;
   const at = e => (e ? gpDay(e.wk, e.day) : "");
   const myBlocks = enrich ? [] : plan.order.filter(c => plan.blocks[c].u.kind === "domain" && plan.blocks[c].u.dom === u.dom);
   const exE = gpYA.find(e => e.kind === "exam" && myBlocks.some(c => e.key === "exam:" + grade.id + ":" + c)) || null;
