@@ -17,8 +17,9 @@ const TYPES = ['sprint', 'eight', 'ladder20', 'hwhalf'];
 const DIR = path.join(__dirname, '../player/fluency');
 
 /* ---------------------------------------------------------------- the math check */
-const N = s => +String(s).replace(/(\d),(?=\d)/g, '$1');
-const ev = s => { const e = s.replace(/(\d),(?=\d)/g, '$1').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/QR/g, '').trim(); if (!/^[\d.+\-*/ ()]+$/.test(e)) return NaN; return Function('return (' + e + ')')(); };
+const N = s => { const x = String(s).replace(/(\d),(?=\d)/g, '$1').trim(); return /^\d+( \d+)?\/\d+$/.test(x) ? ev(x) : +x; };   // fractions and mixed numbers (Grade 5) too
+// ev reads mixed numbers too (3 1/6, Grade 5)
+const ev = s => { const e = s.replace(/(\d),(?=\d)/g, '$1').replace(/(\d+)\/(\d+)/g, '($1/$2)').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-').replace(/QR/g, '').trim().replace(/(\d+) \((\d+)\/(\d+)\)/g, '($1+$2/$3)'); if (!/^[\d.+\-*/ ()]+$/.test(e)) return NaN; return Function('return (' + e + ')')(); };
 const near = (a, b) => Math.abs(a - b) < 1e-9;
 const UNIT = { mm: 0.001, cm: 0.01, m: 1, km: 1000, g: 1, kg: 1000, mL: 1, L: 1000, seconds: 1 / 60, second: 1 / 60, minutes: 1, minute: 1, hours: 60, hour: 60, day: 1440, days: 1440, week: 10080, weeks: 10080 };
 function right(f) {   // true, false, or null when this check cannot read the fact
@@ -32,7 +33,7 @@ function right(f) {   // true, false, or null when this check cannot read the fa
   if ((m = /^(?:Half of|½ of) (\S+)$/.exec(t))) return near(N(m[1]) / 2, N(a));
   if ((m = /^(\S+) more than (\S+)$/.exec(t))) return near(N(m[2]) + N(m[1]), N(a));
   if ((m = /^(\S+) less than (\S+)$/.exec(t))) return near(N(m[2]) - N(m[1]), N(a));
-  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = m[2] === 'whole number' ? 1 : N(m[2]); return near(Math.round(N(m[1]) / u) * u, N(a)); }
+  if ((m = /^Round (\S+) to the nearest (whole number|\S+)$/.exec(t))) { const u = { 'whole number': 1, tenth: 0.1, hundredth: 0.01 }[m[2]] || N(m[2]); return near(Math.round(N(m[1]) / u) * u, N(a)); }
   if ((m = /^From (\d+):(\d+) to (\d+):(\d+) is □ minutes$/.exec(t))) return (+m[3] * 60 + +m[4]) - (+m[1] * 60 + +m[2]) === N(a);
   if ((m = /^Pay QR ([\d,.]+) for QR ([\d,.]+?)\.? Change: QR □$/.exec(t))) return near(N(m[1]) - N(m[2]), N(a));
   if ((m = /^(A quarter of an hour|Half an hour|Half a day|[\d.,]+ \w+) = □ (\w+)$/.exec(t))) {
