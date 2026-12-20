@@ -70,6 +70,51 @@ def fact(it, sid):
     return f
 
 
+# ------------------------------------------------------------------ Extra skills (Tim 20 Dec 18:15: "nothing is deleted")
+WR = os.path.join(SRC, 'wr')   # the White Rose ladders as they were before the Common Core rebuild (git 74183946d)
+COVERED = 0.75                 # a White Rose skill is on the new ladder when this share of its facts is there (the old
+                               # times tables are 75-90% there: only their 11s and 12s facts are off, kept by the 11s and 12s Extras)
+
+
+def fkey(f):
+    return (re.sub(r'\s+', '', f['t']), f['a'].replace(',', ''), f.get('f'), tuple(f.get('x') or ()),
+            f.get('p', '')[:60] if f.get('p') else f.get('d'))
+
+
+def wr_extras(g, new_skills):
+    """Every skill of the grade's old White Rose ladder (wr/<grade>.json) that the new ladder does not carry comes back as an
+    Extra skill: in Pick skills and print, marked extra, on no level. A White Rose skill is carried when a new skill has its
+    name, or when COVERED of its facts are in the new skills. Generic: a grade gets this just by having wr/<grade>.json
+    (a grade still on its White Rose ladder carries every skill, so it gets no Extras).
+    Returns (extra skills, {old skill id: [new skill ids] or 'extra'})."""
+    path = os.path.join(WR, g + '.json')
+    if not os.path.exists(path): return [], {}
+    old, order = {}, []
+    for L in json.load(open(path))['levels']:
+        for it in L['items']:
+            st, nm = it['fluency']['stage'], it['fluency']['name']
+            if st not in old: old[st] = {'name': nm, 'facts': [], 'keys': set()}; order.append(st)
+            f = fact(it, st); k = fkey(f)
+            if k not in old[st]['keys']: old[st]['keys'].add(k); old[st]['facts'].append(f)
+    where, names, ids = {}, {}, {s['id'] for s in new_skills}
+    for s in new_skills:
+        names.setdefault(s['name'].lower(), s['id'])
+        for f in s['facts']: where.setdefault(fkey(f), set()).add(s['id'])
+    extras, wr_map = [], {}
+    for st in order:
+        o = old[st]; nm = nice(o['name'])
+        if st in ids: wr_map[st] = [st]; continue                  # the same skill (a grade still on its White Rose ladder)
+        if nm.lower() in names: wr_map[st] = [names[nm.lower()]]; continue
+        hit = [where[k] for k in o['keys'] if k in where]
+        if len(hit) >= COVERED * len(o['keys']):
+            wr_map[st] = sorted(set().union(*hit)); continue
+        extras.append({'id': st, 'name': re.sub(r' \(review\)$', '', nm), 'strand': strand(st, o['name']), 'levels': [],
+                       'facts': o['facts'], 'extra': 1})   # the old id: Run a drill's kinds and saved picks still know it
+        wr_map[st] = 'extra'
+    if all(v == [k] for k, v in wr_map.items()): wr_map = {}   # still the White Rose ladder: nothing to say
+    return extras, wr_map
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     index = {'strands': STRANDS, 'grades': {}}
@@ -99,13 +144,18 @@ def main():
                 if f['s'] not in lsk: lsk.append(f['s'])
             levels.append({'l': L['level'], 'name': nice(L['name'].split(';')[0]), 'skills': lsk, 'facts': facts})
         for s in skills.values(): s.pop('_seen')
-        out = {'grade': g, 'levels': levels, 'skills': [skills[s] for s in order] + d.get('topic_skills', []) + nf_extra.extra(g), 'lessons': d['lessons']}
+        sk_all = [skills[s] for s in order] + d.get('topic_skills', []) + nf_extra.extra(g)
+        extras, wr_map = wr_extras(g, sk_all)
+        # Extra skills go LAST: the print codes (numfluency.js encCode) number a grade's skills in this order
+        out = {'grade': g, 'levels': levels, 'skills': sk_all + extras, 'lessons': d['lessons']}
+        if wr_map: out['wr_map'] = wr_map
         if d.get('topics'):   # the topic of the week strip (CCSS ladders): {weeks, name, ccss, review?, skills, lessons}
             out['topics'] = d['topics']
         json.dump(out, open(os.path.join(OUT, g + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
         index['grades'][g] = {'levels': [[L['l'], L['name'], L['skills']] for L in levels],
-                              'skills': [[s['id'], s['name'], s['strand'], s['levels'], len(s['facts'])] for s in out['skills']]}
-        print(g, len(levels), 'levels', len(out['skills']), 'skills', sum(len(s['facts']) for s in out['skills']), 'facts')
+                              'skills': [[s['id'], s['name'], s['strand'], s['levels'], len(s['facts'])] + ([1] if s.get('extra') else []) for s in out['skills']]}
+        print(g, len(levels), 'levels', len(out['skills']), 'skills', sum(len(s['facts']) for s in out['skills']), 'facts',
+              (f'({len(extras)} Extra: ' + ', '.join(s['name'] for s in extras) + ')') if extras else '')
     json.dump(index, open(os.path.join(OUT, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     write_home_list()
 

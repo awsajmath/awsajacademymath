@@ -144,6 +144,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .row.on{background:var(--oksoft);border-color:var(--ok)}
 .nf .row b{display:block;font:700 17px Lexend}.nf .row small{display:block;font:400 13.5px Lexend;color:#555}
 .nf .row .sbar{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.nf .xtag{display:inline-block;font:700 12px Lexend;letter-spacing:.04em;text-transform:uppercase;background:#1A1614;color:#fff;border-radius:6px;padding:2px 7px;margin-left:8px;vertical-align:2px}
+.nf .xgrp{margin-top:18px;padding:10px 12px;background:#F4F1EA;border:2px dashed #8A8172;border-radius:12px}.nf .xgrp .h2{display:flex;align-items:center;gap:8px;margin-bottom:4px}
 .nf .cb{width:28px;height:28px;border-radius:6px;border:2px solid #6b7280;background:#fff;flex:none;display:inline-flex;align-items:center;justify-content:center;color:#fff}
 .nf .cb.on{background:var(--acc);border-color:var(--acc)}.nf .cb .ic{width:20px;height:20px;stroke-width:3}
 .nf .ex{margin-left:auto;font-size:26px;white-space:nowrap;color:var(--ink)}
@@ -436,9 +438,13 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (p.k === 'L') { const lv = D && levelOf(D, p.id); return { t: GNAME(p.g) + ' · Level ' + p.id, s: lv ? lv.skills.map(id => (skillOf(D, id) || {}).name).filter(Boolean).join(', ') : '' }; }
     const s = D && skillOf(D, p.id);
     const ix = !s && INDEX && INDEX.grades[p.g] && INDEX.grades[p.g].skills.find(x => x[0] === p.id);
-    return { t: s ? s.name : ix ? ix[1] : p.id, s: GNAME(p.g) + (s ? lvTxt(s.levels) : ix ? lvTxt(ix[3]) : '') };
+    return { t: s ? s.name : ix ? ix[1] : p.id, s: GNAME(p.g) + (s ? (s.extra ? XTXT : lvTxt(s.levels)) : ix ? (ix[5] ? XTXT : lvTxt(ix[3])) : '') };
   }
   const lvTxt = a => a && a.length ? ' · Level ' + range(a) : ' · New skill';
+  // Extra skills (Tim 20 Dec 18:15 "nothing is deleted"): the old White Rose skills the Common Core ladder no longer has,
+  // still in Pick skills and print, on no level (build_number_fluency.py wr_extras; index rows carry a 6th value 1)
+  const XTXT = ' · Extra', XTIP = 'Extra skill: Not on the Common Core ladder. Use any time.';
+  const xtag = () => `<em class="xtag" title="${XTIP}">Extra</em>`;
   const range = a => a.length > 1 ? a[0] + ' to ' + a[a.length - 1] : String(a[0]);
   // keep the resolved data next to the promise, so names can be drawn at once
   const loadV = g => load(g).then(d => { cache[g].v = d; return d; });
@@ -563,6 +569,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const sr = host.attachShadow({ mode: 'open' });
     sr.innerHTML = '<style>' + CSS_IN + RD_CSS + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
     if (window.AwsajLooks) window.AwsajLooks.shadow(sr, host);      // the look (looks.js): Light / Dark / Soft lavender
+    { let k = 0; const tw = () => { const T = window.AwsajTipsApi; if (T && T.watch) T.watch(sr); else if (++k < 40) setTimeout(tw, 500); }; tw(); }   // the black hover tips (tips.js) inside the panel too
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
@@ -676,11 +683,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       return `<button class="n ${on ? '' : 'todo'}${here ? ' now' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}" aria-label="Level ${lv.l}">${lv.l}</button>`; }).join('');
     const rows = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)), f = lv.facts[0];
       return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="n${lgrade === GID && lv.l === lessonLevel ? ' now' : ' todo'}" style="pointer-events:none">${lv.l}</span><span style="min-width:0"><b>Level ${lv.l}${lgrade === GID && lv.l === lessonLevel ? (HOME ? ' · chosen' : ' · this lesson') : ''}</b><small>${esc(lv.skills.map(id => skillOf(D, id).name).join(' · '))}</small></span><span class="ex fact">${factHTML(f, false)}</span></button>`; }).join('');
-    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows;
+    const xs = (D.skills || []).filter(s => s.extra), xg = xs.length ? `<div class="xgrp"><div class="h2" title="${XTIP}">Extra skills ${xtag()}</div><div class="sub" style="margin-bottom:8px">${xs.length} skills from the old ${GNAME(lgrade)} ladder that are not on the Common Core ladder. Pick or print them any time.</div>${xs.map(s => skillRow(lgrade, [s.id, s.name, s.strand, [], s.facts.length, 1])).join('')}</div>` : '';
+    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows + xg;
   }
   function skillRow(g, s) {
     const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), col = (SCOL[s[2]] || SCOL.addsub)[0];
-    return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="sbar" style="background:${col}"></span><span style="min-width:0"><b>${esc(s[1])}</b><small>${GNAME(g)} · ${s[3] && s[3].length ? 'Level ' + range(s[3]) : 'New skill'} · ${s[4]} facts</small></span></button>`;
+    return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"${s[5] ? ` title="${XTIP}"` : ''}><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="sbar" style="background:${col}"></span><span style="min-width:0"><b>${esc(s[1])}${s[5] ? xtag() : ''}</b><small>${GNAME(g)} · ${s[5] ? 'Extra, on no level' : s[3] && s[3].length ? 'Level ' + range(s[3]) : 'New skill'} · ${s[4]} facts</small></span></button>`;
   }
   function strandView() {
     if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
@@ -688,7 +696,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       const rows = GRADES.map(g => (INDEX.grades[g].skills || []).filter(s => s[2] === k).map(s => skillRow(g, s)).join('')).join('');
       const c = SCOL[k] || SCOL.addsub;
       return rows ? `<div style="background:${c[1]};border-left:6px solid ${c[0]};border-radius:12px;padding:10px 12px;margin-bottom:14px"><div class="h2" style="margin-bottom:8px">${esc(name)}</div>${rows}</div>` : '';
-    }).join('') + `<div class="sub">Skills marked New skill are not in a grade ladder: pick them here or By grade.</div>`;
+    }).join('') + `<div class="sub">Skills marked New skill or Extra are not in a grade ladder: pick them here or By grade. Extra skills come from the old ladders.</div>`;
   }
   function gradeView() {
     if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
@@ -803,7 +811,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   // one skill as a tick row: name, a real fact, its grade
   function rdRow(g, s, isNew) {
     const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), D = cache[g] && cache[g].v, sk = D && skillOf(D, s[0]), f = sk && sk.facts[0];
-    return `<button class="rdrow${on ? ' on' : ''}" data-act="rtog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="rdcb">${on ? I('check') : ''}</span><b>${esc(s[1])}</b>${isNew ? '<span class="rdnew">New</span>' : ''}<span class="rdex fact">${f ? factHTML(f, false) : ''}</span><span class="rdg">${GSHORT(g) === 'PK4' || GSHORT(g) === 'K' ? GSHORT(g) : 'G' + GSHORT(g)}</span></button>`;
+    return `<button class="rdrow${on ? ' on' : ''}" data-act="rtog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="rdcb">${on ? I('check') : ''}</span><b>${esc(s[1])}</b>${isNew ? '<span class="rdnew">New</span>' : ''}${s[5] ? `<span class="rdnew" style="background:#1A1614;color:#fff" title="${XTIP}">Extra</span>` : ''}<span class="rdex fact">${f ? factHTML(f, false) : ''}</span><span class="rdg">${GSHORT(g) === 'PK4' || GSHORT(g) === 'K' ? GSHORT(g) : 'G' + GSHORT(g)}</span></button>`;
   }
   function trayHTML() {
     const ch = picks.map((p, i) => `<span class="rdchip">${esc(pickName(p).t)}${p.g !== GID ? ` <em>${GSHORT(p.g)}</em>` : ''}<button data-act="unpick" data-i="${i}" aria-label="Take out">${I('x')}</button></span>`).join('');
@@ -1502,7 +1510,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const bits = [], put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push(v >> i & 1); };
     const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
-    for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
+    for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); const n = p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)); put(Math.min(n, 31), 5); if (p.k === 'S' && n >= 31) put(n - 31, 5); }   // 20 Dec: skill 31 and up (Extra skills) is 31, then 5 more bits
     const ext = opt.sets > 2 || opt.beat || opt.secret || opt.small;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
     if (type === 'sections' && (SET.psec === 'strat' || ext)) put(SET.psec === 'strat' ? 1 : 0, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
     if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
@@ -1518,7 +1526,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     let at = 0; const get = n => { let v = 0; for (let i = 0; i < n; i++) v = v * 2 + (bits[at++] || 0); return v; };
     const ver = get(2); if (ver !== 1 && ver !== 2) return null;
     const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets2 = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
-    for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
+    for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L'; let id = get(5); if (k === 'S' && id === 31) id += get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0;
     let sets = sets2, beat = 0, secret = 0, small = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); }
     if (at > body.length || body.slice(at).some(x => x)) return null;

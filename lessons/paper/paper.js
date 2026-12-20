@@ -400,7 +400,9 @@
     const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
     // Support keeps the Support pool (its pictures and number ranges)
     const src = /support/i.test(P.level || '') && (L.items_support || []).length ? L.items_support : L.items || [];
-    if (lv === base || !row.length || !src.length) return info;
+    // a Common Core ladder (build_nf_ccss.py: skill_info) swaps the row at the lesson's own level too: the papers were
+    // built from the old White Rose year plan (11s, 12s), the ladder is the new order (20 Dec)
+    if ((lv === base && !ladder.skill_info) || !row.length || !src.length) return info;
     // a fixed order for this paper (a small seeded shuffle), then as many as the row has
     let seed = [...String(F.generic.title || '') + String(F.generic.subtitle || '') + lv].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
     const pool = src.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
