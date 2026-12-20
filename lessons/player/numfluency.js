@@ -575,9 +575,11 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return root;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
-  function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); }
+  function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
+  // the Lesson | Number Fluency switch (nfswitch.js, wave 3): a round sits under the lesson top bar so the switch stays in view
+  const fullTop = () => (window.AwsajNFSwitch ? headerBottom() : 0) + 'px';
   function open(t) {
-    ensureRoot(); if (t) tab = t;
+    ensureRoot(); if (t === 'mix' && window.AwsajNFDoors && !HOME) t = 'door'; if (t) tab = t; if (AWAY) away(false);
     if (t === 'run') RD = { step: 1, sub: '', kind: '', g: '', lv: 0, more: false };
     if (window.AwsajRes && window.AwsajRes.close) window.AwsajRes.close();
     if (window.AwsajNav && window.AwsajNav.closeAll) window.AwsajNav.closeAll();
@@ -591,20 +593,20 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       return Promise.all(picks.map(p => loadV(p.g))).then(render);
     });
   }
-  function close() { stopPlay(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
+  function close() { if (AWAY) away(false); stopPlay(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
   const isOpen = () => root && root.style.display === 'flex';
 
   function nav() {
     const T = (k, ic, b, s) => `<button class="t${tab === k ? ' on' : ''}" data-tab="${k}"><b>${I(ic)}${b}</b><small>${s}</small></button>`;
     const nsk = INDEX ? Object.values(INDEX.grades).reduce((s, g) => s + g.skills.length, 0) : '';
-    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', mixName(), HOME ? GNAME(GID) + ' · Level ' + lessonLevel : 'Recommended')}${T('run', 'zap', 'Run a drill', 'Step by step')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
+    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${window.AwsajNFDoors && !HOME ? T('door', 'play', 'Today', 'Start here') : ''}${T('mix', 'star', mixName(), HOME ? GNAME(GID) + ' · Level ' + lessonLevel : 'Recommended')}${T('run', 'zap', 'Run a drill', 'Step by step')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
       <span class="sp"></span>${window.AwsajPlayer && window.AwsajPlayer.feedback ? `<button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>` : ''}<button class="b" data-act="close">${I('x')} Close</button></div>`;
   }
   function render() {
     if (!root || root.classList.contains('full')) return;
     savePicks();
     let h = nav();
-    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'run') h += runView(); else if (tab === 'mark') h += markView();
+    if (tab === 'door' && window.AwsajNFDoors) h += window.AwsajNFDoors.html(doorCtx()); else if (tab === 'mix' || tab === 'door') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'run') h += runView(); else if (tab === 'mark') h += markView();
     root.innerHTML = h;
   }
 
@@ -1205,7 +1207,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       stopPlay();
       const mode = who === 'one' ? 'one' : SET.answer === 'say' ? 'say' : 'paper';
       G = { who, mode, list, i: 0, marks: list.map(() => null), paused: false, showAns: true, seat0: 0, st: who === 'class' ? mainStrat(list) : null };
-      root.classList.add('full'); root.style.top = '0px';
+      root.classList.add('full'); root.style.top = fullTop();
       if (G.st && SET.scard) stratCard(); else cardGo();
     });
   }
@@ -1381,7 +1383,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
         G = { who: 'class', mode: 'chain', chains: C.length === 3 ? C : [], c: 0, draw: drawChain, fit: fitBoard };
       }
       G.hd = () => `<span class="chip pl" style="font-size:18px;padding:8px 14px">${G.mode === 'four' ? 'Set ' + (G.set + 1) + ' of 2' : 'Chain ' + (G.c + 1) + ' of 3 · ' + (G.rev ? 'review' : G.k ? 'step ' + G.k + ' of ' + len : 'start')}</span>`;
-      root.classList.add('full'); root.style.top = '0px';
+      root.classList.add('full'); root.style.top = fullTop();
       boardGo();
     };
     Promise.all(picks.map(p => loadV(p.g))).then(() => SET.round === 'chain' ? NPload(go) : go());
@@ -1749,7 +1751,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const mode = MK.look === 'sheet' ? 'page' : MK.view, view = MK.view;
     const secs = F.secs || (view === 'sec' ? Array.from({ length: Math.ceil(F.list.length / 10) }, (_, i) => ({ L: 'ABCDEF'[i] || String(i + 1), name: 'Problems ' + (i * 10 + 1) + ' to ' + Math.min(F.list.length, i * 10 + 10), from: i * 10, to: Math.min(F.list.length, i * 10 + 10) })) : null);
     M = { list: F.list, secs, code: F.code, mode, view, i: 0, sec: 0, shown: F.list.map(() => false), last: null };
-    root.classList.add('full'); root.style.top = '0px'; drawMark();
+    root.classList.add('full'); root.style.top = fullTop(); drawMark();
   }
   function mtop() {
     return `<div class="top"><button class="b" data-act="mstop">${I('x')} Stop</button>${TILE(40)}<div class="ttl" style="flex:none"><b>Mark a sheet</b><small>Tick your own sheet</small></div><span class="mchip">Sheet ${esc(M.code)}</span><span class="sp"></span><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>
@@ -1979,7 +1981,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'done') return stopToPanel();
   }
   window.addEventListener('keydown', e => {
-    if (!isOpen()) return;
+    if (!isOpen() || AWAY) return;
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     // while Number Fluency is open the lesson player must not move slides under it
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
@@ -2039,6 +2041,19 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     lessonLevel = HG.l; picks = [{ g: GID, k: 'L', id: HG.l }]; lgrade = bgrade = GID; savePicks(); }
   function act(d) { ensureRoot(); const b = document.createElement('button'); Object.assign(b.dataset, d); root.appendChild(b); b.style.display = 'none'; b.click(); b.remove(); }
   const state = () => ({ drill: drillOf(), name: DRILLS[drillOf()], line: drillLine(), sec: SET.sec });
-  window.AwsajNF = { open, close, home, act, isOpen, state, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
+  // the switch (nfswitch.js): away(true) hides the panel and pauses a running round, both keep their place; away(false)
+  // shows it again and the round goes on. The doors view (nfswitch.js AwsajNFDoors.html) gets what it shows from doorCtx.
+  let AWAY = false;
+  function away(on) {
+    AWAY = !!on; const h = $('nfRoot'); if (h) h.style.display = AWAY ? 'none' : '';
+    if (AWAY && G && !G.end && !G.paused && !G.card) { togglePause(); G.swPaused = true; }
+    else if (!AWAY && G && G.swPaused) { G.swPaused = false; if (G.paused) togglePause(); }
+  }
+  function doorCtx() {
+    const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : 0;
+    return { I, TILE, esc, factHTML, D, lv: levelOf(D, cur || lessonLevel), cur, lessonLevel, GID, gname: GNAME(GID), drill: drillOf(), DRILLS, line: drillLine(),
+      picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id) };
+  }
+  window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
