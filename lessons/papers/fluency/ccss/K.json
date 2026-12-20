@@ -1,0 +1,634 @@
+{
+ "format": "awsaj-fluency-ccss/1",
+ "grade": "K",
+ "about": "Kindergarten Number Fluency ladder, Common Core order (Tim 20 Dec, option B: core facts first + topic of the week strip). Levels hold only Kindergarten fluency facts (count to 100 by 1s and 10s, count on from any number, how many?, compare to 10, teen numbers as 10 and ones, parts of 5 and 10, make 10, and the K.OA.A.5 goal: add and subtract within 5) in the order our K calendar teaches them, plus a little PK counting review. Built by lessons/_kit/build_nf_ccss.py.",
+ "pace": "Standard",
+ "weeks": 38,
+ "weeks_per_level": 2,
+ "per_level": 40,
+ "per_level_support": 24,
+ "repeat": true,
+ "skills": {
+  "K-c-cnt10r": {
+   "name": "Count to 10 (review)",
+   "ccss": "K.CC.A.1",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 1,
+    "hi": 10,
+    "both": true
+   },
+   "review": true
+  },
+  "K-c-hm10": {
+   "name": "How many? (to 10)",
+   "ccss": "K.CC.B.5",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 1,
+    "hi": 10,
+    "pics": [
+     "dots",
+     "line",
+     "frame",
+     "frame2"
+    ]
+   },
+   "lessons": [
+    "k-count-objects"
+   ]
+  },
+  "K-c-cnt20": {
+   "name": "Count on and back (to 20)",
+   "ccss": "K.CC.A.2",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 1,
+    "hi": 20,
+    "both": true
+   },
+   "lessons": [
+    "k-count-on-from-any-number",
+    "k-count-backwards-within-10"
+   ]
+  },
+  "K-c-gt10": {
+   "name": "Which is greater? (to 10)",
+   "ccss": "K.CC.C.7",
+   "strand": "pv",
+   "gen": {
+    "kind": "which",
+    "lo": 1,
+    "hi": 10,
+    "word": "greater"
+   },
+   "lessons": [
+    "k-compare-numbers",
+    "k-less-than-greater-than-equal-to"
+   ]
+  },
+  "K-c-ml20": {
+   "name": "1 more, 1 less (to 20)",
+   "ccss": "K.CC.B.4c",
+   "strand": "count",
+   "gen": {
+    "kind": "moreless",
+    "lo": 1,
+    "hi": 20
+   },
+   "lessons": [
+    "k-1-more",
+    "k-1-more-and-1-less"
+   ]
+  },
+  "K-c-tens": {
+   "name": "Count to 100 by 10s",
+   "ccss": "K.CC.A.1",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 0,
+    "hi": 100,
+    "by": 10,
+    "start_step": 10,
+    "both": true
+   },
+   "lessons": [
+    "k-count-in-10s",
+    "k-tens-to-100"
+   ]
+  },
+  "K-c-c100": {
+   "name": "Count to 100 by 1s",
+   "ccss": "K.CC.A.1",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 20,
+    "hi": 100
+   },
+   "lessons": [
+    "k-count-from-20-to-50",
+    "k-count-from-50-to-100"
+   ]
+  },
+  "K-c-teen": {
+   "name": "Teen numbers: 10 and some more",
+   "ccss": "K.NBT.A.1",
+   "strand": "pv",
+   "gen": {
+    "kind": "teen"
+   },
+   "lessons": [
+    "k-understand-11-12-and-13",
+    "k-understand-10"
+   ]
+  },
+  "K-c-hm20": {
+   "name": "How many? (11 to 20)",
+   "ccss": "K.CC.B.5",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 11,
+    "hi": 20,
+    "pics": [
+     "frames"
+    ]
+   },
+   "lessons": [
+    "k-understand-11-12-and-13",
+    "k-groups-of-tens-and-ones"
+   ]
+  },
+  "K-c-parts5": {
+   "name": "Parts of 5 (5 = 2 + □)",
+   "ccss": "K.OA.A.3",
+   "strand": "addsub",
+   "gen": {
+    "kind": "partseq",
+    "totals": [
+     3,
+     4,
+     5
+    ]
+   },
+   "lessons": [
+    "k-introduce-parts-and-wholes",
+    "k-part-whole-model"
+   ]
+  },
+  "K-c-make10": {
+   "name": "Make 10 (7 + □ = 10)",
+   "ccss": "K.OA.A.4",
+   "strand": "addsub",
+   "gen": {
+    "kind": "make",
+    "total": 10
+   },
+   "lessons": [
+    "k-number-bonds-to-10"
+   ]
+  },
+  "K-c-add5": {
+   "name": "Add within 5",
+   "ccss": "K.OA.A.5",
+   "strand": "addsub",
+   "gen": {
+    "kind": "addsub",
+    "max": 5,
+    "ops": [
+     "+"
+    ]
+   },
+   "lessons": [
+    "k-addition-add-together",
+    "k-addition-add-more"
+   ]
+  },
+  "K-c-sub5": {
+   "name": "Subtract within 5",
+   "ccss": "K.OA.A.5",
+   "strand": "addsub",
+   "gen": {
+    "kind": "addsub",
+    "max": 5,
+    "ops": [
+     "−"
+    ]
+   },
+   "lessons": [
+    "k-subtraction-find-a-part",
+    "k-add-and-subtract-within-5-written-vertically-column-form"
+   ]
+  },
+  "K-c-parts10": {
+   "name": "Parts of 6 to 10 (8 = 3 + □)",
+   "ccss": "K.OA.A.3",
+   "strand": "addsub",
+   "gen": {
+    "kind": "partseq",
+    "totals": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "lessons": [
+    "k-number-bonds-within-10",
+    "k-systematic-number-bonds-within-10"
+   ]
+  }
+ },
+ "levels": [
+  {
+   "mix": {
+    "K-c-hm10": 28,
+    "K-c-cnt10r": 12
+   },
+   "new": [
+    "K-c-hm10"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-cnt20": 24,
+    "K-c-hm10": 10,
+    "K-c-cnt10r": 6
+   },
+   "new": [
+    "K-c-cnt20"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-gt10": 24,
+    "K-c-cnt20": 8,
+    "K-c-hm10": 6,
+    "K-c-cnt10r": 2
+   },
+   "new": [
+    "K-c-gt10"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-ml20": 24,
+    "K-c-gt10": 8,
+    "K-c-cnt20": 4,
+    "K-c-hm10": 4
+   },
+   "new": [
+    "K-c-ml20"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-tens": 14,
+    "K-c-c100": 16,
+    "K-c-ml20": 6,
+    "K-c-gt10": 4
+   },
+   "new": [
+    "K-c-tens",
+    "K-c-c100"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-teen": 24,
+    "K-c-c100": 6,
+    "K-c-tens": 4,
+    "K-c-ml20": 6
+   },
+   "new": [
+    "K-c-teen"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-hm20": 10,
+    "K-c-teen": 12,
+    "K-c-c100": 8,
+    "K-c-gt10": 4,
+    "K-c-ml20": 6
+   },
+   "new": [
+    "K-c-hm20"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-c100": 16,
+    "K-c-tens": 10,
+    "K-c-cnt20": 8,
+    "K-c-hm20": 6
+   },
+   "name": "Practice: count to 100"
+  },
+  {
+   "mix": {
+    "K-c-gt10": 16,
+    "K-c-ml20": 16,
+    "K-c-hm10": 8
+   },
+   "name": "Practice: greater, 1 more and 1 less"
+  },
+  {
+   "mix": {
+    "K-c-teen": 18,
+    "K-c-hm20": 8,
+    "K-c-c100": 8,
+    "K-c-tens": 6
+   },
+   "name": "Practice: teen numbers"
+  },
+  {
+   "mix": {
+    "K-c-parts5": 20,
+    "K-c-teen": 6,
+    "K-c-gt10": 6,
+    "K-c-c100": 4,
+    "K-c-ml20": 4
+   },
+   "new": [
+    "K-c-parts5"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-make10": 22,
+    "K-c-parts5": 10,
+    "K-c-ml20": 4,
+    "K-c-c100": 4
+   },
+   "new": [
+    "K-c-make10"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-add5": 24,
+    "K-c-parts5": 6,
+    "K-c-make10": 6,
+    "K-c-tens": 4
+   },
+   "new": [
+    "K-c-add5"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-sub5": 24,
+    "K-c-add5": 8,
+    "K-c-make10": 4,
+    "K-c-parts5": 4
+   },
+   "new": [
+    "K-c-sub5"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-parts10": 22,
+    "K-c-add5": 6,
+    "K-c-sub5": 6,
+    "K-c-make10": 6
+   },
+   "new": [
+    "K-c-parts10"
+   ]
+  },
+  {
+   "mix": {
+    "K-c-add5": 16,
+    "K-c-sub5": 16,
+    "K-c-parts5": 8
+   },
+   "name": "Review: add and subtract within 5"
+  },
+  {
+   "mix": {
+    "K-c-c100": 10,
+    "K-c-tens": 6,
+    "K-c-teen": 12,
+    "K-c-gt10": 6,
+    "K-c-ml20": 6
+   },
+   "name": "Review: counting and teen numbers"
+  },
+  {
+   "mix": {
+    "K-c-add5": 10,
+    "K-c-sub5": 10,
+    "K-c-make10": 6,
+    "K-c-parts10": 6,
+    "K-c-teen": 4,
+    "K-c-c100": 4
+   },
+   "name": "Whole year mix"
+  }
+ ],
+ "topic_skills": {
+  "K-w-gt20": {
+   "name": "Which is greater? (to 20)",
+   "ccss": "K.CC.C.6",
+   "strand": "pv",
+   "gen": {
+    "kind": "which",
+    "lo": 1,
+    "hi": 20,
+    "word": "greater"
+   }
+  },
+  "K-w-shape": {
+   "name": "Shapes: sides and corners",
+   "ccss": "K.G.B.4",
+   "strand": "pv",
+   "gen": {
+    "kind": "t_shape",
+    "shapes": [
+     "triangle",
+     "square",
+     "rectangle",
+     "circle",
+     "hexagon"
+    ],
+    "solids": [
+     "cube"
+    ]
+   }
+  },
+  "K-w-as10": {
+   "name": "Add and subtract within 10",
+   "ccss": "K.OA.A.2",
+   "strand": "addsub",
+   "gen": {
+    "kind": "addsub",
+    "max": 10,
+    "ops": [
+     "+",
+     "−"
+    ]
+   }
+  },
+  "K-w-dbl": {
+   "name": "Doubles to 10",
+   "ccss": "K.OA.A.2",
+   "strand": "addsub",
+   "gen": {
+    "kind": "t_double",
+    "to": 10
+   }
+  }
+ },
+ "topics": [
+  {
+   "weeks": [
+    1,
+    2
+   ],
+   "name": "Number words",
+   "ccss": "K.CC.A.3",
+   "skills": [
+    "K-x-words"
+   ]
+  },
+  {
+   "weeks": [
+    3,
+    7
+   ],
+   "name": "Which is greater? (to 20)",
+   "ccss": "K.CC.C.6",
+   "skills": [
+    "K-w-gt20"
+   ]
+  },
+  {
+   "weeks": [
+    8,
+    10
+   ],
+   "name": "Number words",
+   "ccss": "K.CC.A.3",
+   "skills": [
+    "K-x-words"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    11,
+    12
+   ],
+   "name": "Teen numbers both ways",
+   "ccss": "K.NBT.A.1",
+   "skills": [
+    "K-c-teen"
+   ]
+  },
+  {
+   "weeks": [
+    13,
+    16
+   ],
+   "name": "Which is greater? (to 20)",
+   "ccss": "K.CC.C.6",
+   "skills": [
+    "K-w-gt20"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    17,
+    20
+   ],
+   "name": "Shapes: sides and corners",
+   "ccss": "K.G.B.4",
+   "skills": [
+    "K-w-shape"
+   ]
+  },
+  {
+   "weeks": [
+    21,
+    26
+   ],
+   "name": "Add and subtract within 10",
+   "ccss": "K.OA.A.2",
+   "skills": [
+    "K-w-as10"
+   ]
+  },
+  {
+   "weeks": [
+    27,
+    29
+   ],
+   "name": "Doubles to 10",
+   "ccss": "K.OA.A.2",
+   "skills": [
+    "K-w-dbl"
+   ]
+  },
+  {
+   "weeks": [
+    30,
+    30
+   ],
+   "name": "Number words",
+   "ccss": "K.CC.A.3",
+   "skills": [
+    "K-x-words"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    31,
+    33
+   ],
+   "name": "Add and subtract within 10",
+   "ccss": "K.OA.A.2",
+   "skills": [
+    "K-w-as10"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    34,
+    35
+   ],
+   "name": "Shapes: sides and corners",
+   "ccss": "K.G.B.4",
+   "skills": [
+    "K-w-shape"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    36,
+    36
+   ],
+   "name": "Teen numbers both ways",
+   "ccss": "K.NBT.A.1",
+   "skills": [
+    "K-c-teen"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    37,
+    37
+   ],
+   "name": "Which is greater? (to 20)",
+   "ccss": "K.CC.C.6",
+   "skills": [
+    "K-w-gt20"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    38,
+    38
+   ],
+   "name": "Number words",
+   "ccss": "K.CC.A.3",
+   "skills": [
+    "K-x-words"
+   ],
+   "review": true
+  }
+ ]
+}

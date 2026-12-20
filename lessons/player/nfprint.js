@@ -262,7 +262,9 @@
 <div class="hr">${o.qr && !key ? `<div class="qr" title="Scan to mark this sheet on the board">${o.qr}<span>Mark it</span></div>` : ''}${time}${score}</div></div>
 <div class="instr">${key ? 'The same page with the answers in red.' : o.instr}</div>`;
   }
-  const foot = (o, key) => `<div class="foot"><span>Number Fluency · ${esc(o.foot)} · code ${esc(o.code)}${key ? ' · answer key' : ''}</span><span>Awsaj Academy</span></div>`;
+  // opt.topic (CCSS ladders, Tim 20 Dec option B): the topic of the week as a short strip in the foot, beside the ladder's facts
+  const topicFoot = t => t ? `<span class="tw"><b>Topic of the week</b> ${esc(t.weeks)}: ${esc(t.name)}${t.ex && t.ex.length ? ' · Try ' + esc(t.ex[0]) : ''}</span>` : '';
+  const foot = (o, key) => `<div class="foot"><span>Number Fluency · ${esc(o.foot)} · code ${esc(o.code)}${key ? ' · answer key' : ''}</span>${o.topic ? topicFoot(o.topic) : '<span>Awsaj Academy</span>'}</div>`;
   const sheet = (o, body, key) => `<section class="sheet${key ? ' key' : ''}">${head(o, key)}<div class="body">${body}</div>${foot(o, key)}</section>`;
   const cell = (n, h, cls, span) => `<div class="c${cls ? ' ' + cls : ''}"${span > 1 ? ` style="grid-column:span ${span}"` : ''}><b class="n">${n}</b>${h}</div>`;
   function grid(cols, cells, rowH, cls, flex) {
@@ -520,7 +522,7 @@
       if (!B) return null;
       // twin sets: set 2 takes the same skill at each place, new numbers
       order = B.used.map(f => f.k || 0); shape = B.shape; avoid = avoid.concat(B.used.map(keyOf)); if (s === 1) n = B.n;
-      B.o.pg = pg; pg += B.o.npages || 1; if (opt.qrUrl) B.o.qr = qrSVG(opt.qrUrl(B.o.code)); items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
+      B.o.pg = pg; pg += B.o.npages || 1; if (opt.topic) B.o.topic = opt.topic; if (opt.qrUrl) B.o.qr = qrSVG(opt.qrUrl(B.o.code)); items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
       if (B.raw) { out.push(B.mk(false)); if (opt.key) K_.push(B.mk(true)); continue; }
       out.push(sheet(B.o, B.sprint + B.mk(false), false));
       if (opt.key) K_.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
@@ -584,6 +586,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .sb .n{position:static;width:6mm;height:6mm;line-height:6mm;font-size:8.5pt}
 .swk{margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:1.2mm 3mm;align-content:center;font-size:11pt}.swk span{display:flex;align-items:center;gap:1.5mm;white-space:nowrap}.swk b{font-weight:700;min-width:9mm;text-align:right}.swk i{font:700 12pt Lexend;font-style:normal;width:7mm;height:7mm;line-height:7mm;text-align:center;border-radius:1.4mm;background:var(--blue);color:#fff}
 .foot{display:flex;justify-content:space-between;font-size:7.5pt;color:#6B7280;padding-top:2mm;margin-top:auto}
+.foot>span:not(.tw){white-space:nowrap;flex:0 0 auto}.foot .tw{flex:0 1 auto;min-width:0;margin:-0.8mm 3mm;padding:0.3mm 1.5mm;line-height:1.1;border:0.4mm solid #1A1614;border-radius:1.5mm;background:#FFF4CF;color:#1A1614;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.foot .tw b{font-weight:800}
 .g{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));background:#fff;border:1.4px solid var(--blue);border-radius:2.5mm;overflow:hidden;min-height:0}
 .c{background:#fff;outline:.5px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
 .c.runtop{border-top:2.4px solid var(--blue)}

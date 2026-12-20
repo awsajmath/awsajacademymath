@@ -317,7 +317,7 @@
 .nbmr .dot{width:3mm;height:3mm;border-radius:50%;background:var(--blue);flex:none}
 .nbml{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .nbpairs{display:grid;grid-template-columns:repeat(4,1fr);gap:5mm 7mm;padding:0 8mm}
-.nbpairs.sm{gap:2.5mm 5mm}.nbpairs.sm .nbpr{font-size:13pt;padding:1.6mm 2.4mm}.nbpr{font-size:15pt;text-align:center;padding:2.2mm 3mm;border:2.4px solid transparent;border-radius:50%;white-space:nowrap}.nbpr.yes{border-color:var(--red)}
+.nbpairs.sm{gap:2.5mm 4mm;padding:0 3mm;max-width:100%;box-sizing:border-box}.nbpairs.sm .nbpr{font-size:12.5pt;padding:1.4mm 1.6mm;white-space:normal;line-height:1.15}.nbpr{font-size:15pt;text-align:center;padding:2.2mm 3mm;border:2.4px solid transparent;border-radius:50%;white-space:nowrap}.nbpr.yes{border-color:var(--red)}
 .nbsp .g.nonum .n{display:none}.nbsp .g .pic{padding-top:2.5mm}.nbsp .g .pic .h{font-size:14pt}
 .nbbar{display:flex;flex-direction:column;width:34mm;font:700 11pt Andika;text-align:center}.nbbar .w{border:1.8px solid var(--ink);background:var(--soft);padding:1mm 0}
 .nbbar .pp{display:flex;border:1.8px solid var(--ink);border-top:0}.nbbar .pp span{padding:1mm 0;min-width:0}.nbbar .pp span+span{border-left:1.8px solid var(--ink)}
@@ -383,7 +383,7 @@
       const q = (x, key) => K.across(x, key);
       const mw = L => Math.max(16, Math.max(...L.map(x => x.length)) * 3.4 + 5);   // box width (mm) for the longest label
       const cellQ = (i, x, key) => K.cell(i, `<div class="h">${q(x, key)}</div>`);
-      const two = pl.big <= 20 && C.some(c => c.t[2] > 10 && !(kind === 'double' && c.t[0] <= 6));   // two ten frames in a picture
+      const two = C.some(c => c.t[2] > 10 && c.t[2] <= 20 && !(kind === 'double' && c.t[0] <= 6));   // any picture with two frames (picks can mix small and big facts)   // two ten frames in a picture
       const p1 = key => {
         const bw = mw(ml.map(m => m.L)), rw = mw(ml.map(m => fmt(m.R))), bs = w => ` style="width:${w}mm"`;
         const rows = ml.map((m, i) => `<div class="nbmr"><span class="nbmb"${bs(bw)}>${esc(m.L)}</span><i class="dot"></i><span class="gap"></span><i class="dot"></i><span class="nbmb"${bs(rw)}>${esc(fmt(ml[order[i]].R))}</span></div>`).join('');
@@ -392,7 +392,7 @@
         const svg = `<svg class="nbml" viewBox="0 0 100 100" preserveAspectRatio="none" style="left:${bw + 4}mm;width:${118 - bw - rw - 8}mm">${line(0, '#1F4E8C')}${key ? ml.slice(1).map((_, i) => line(i + 1, '#C8102E', 1)).join('') : ''}</svg>`;
         const match = `<div class="nbmatch">${rows}${svg}</div>`;
         const pl8 = Math.max(...circ.map(c => (fmt(c.p[0]) + fmt(c.p[1])).length + 5));
-        const pairs = `<div class="nbpairs${pl8 > 10 ? ' sm' : ''}" style="grid-template-columns:repeat(${pl8 <= 10 ? 4 : pl8 <= 17 ? 3 : 2},1fr)">${circ.map(c => `<span class="nbpr${key && c.yes ? ' yes' : ''}"${key && c.yes ? ' data-k="yes"' : ''}>${fmt(c.p[0])} and ${fmt(c.p[1])}</span>`).join('')}</div>`;
+        const pairs = `<div class="nbpairs${pl8 > 10 ? ' sm' : ''}" style="grid-template-columns:repeat(${pl8 <= 10 ? 4 : pl8 <= 12 ? 3 : 2},minmax(0,1fr))">${circ.map(c => `<span class="nbpr${key && c.yes ? ' yes' : ''}"${key && c.yes ? ' data-k="yes"' : ''}>${fmt(c.p[0])} and ${fmt(c.p[1])}</span>`).join('')}</div>`;
         const fill = K.grid(C.length, C.map((c, i) => K.cell(i + 1, `<div class="pic">${pic(K, c.t[0], c.t[1], c.t[2], kind, c.sub)}<div class="h">${q(c.show, key)}</div></div>`)), ['1fr'], 'nonum', false);
         const oo = Object.assign({}, o, { total: n1, tags: ctx.tags.concat('Page 1 of 2'), instr: kind === 'bond' ? 'Two numbers that make ' + fmt(top) + ' are a bond.' : kind === 'double' ? 'A double is a number added to itself.' : 'Two parts make a whole.', foot: o.foot + ' · page 1 of 2' });
         return page(K, oo, `<div class="sec" style="flex:95 1 0"><div class="band"><span class="L">A</span>${words[0]}<span class="hint">${esc(hintA)}</span><span class="ps"><u>${key ? ml.length - 1 : ''}</u> / ${ml.length - 1}</span></div><div class="nbpan">${match}</div></div>

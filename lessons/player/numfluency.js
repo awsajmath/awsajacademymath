@@ -144,6 +144,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .row.on{background:var(--oksoft);border-color:var(--ok)}
 .nf .row b{display:block;font:700 17px Lexend}.nf .row small{display:block;font:400 13.5px Lexend;color:#555}
 .nf .row .sbar{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.nf .xtag{display:inline-block;font:700 12px Lexend;letter-spacing:.04em;text-transform:uppercase;background:#1A1614;color:#fff;border-radius:6px;padding:2px 7px;margin-left:8px;vertical-align:2px}
+.nf .xgrp{margin-top:18px;padding:10px 12px;background:#F4F1EA;border:2px dashed #8A8172;border-radius:12px}.nf .xgrp .h2{display:flex;align-items:center;gap:8px;margin-bottom:4px}
 .nf .cb{width:28px;height:28px;border-radius:6px;border:2px solid #6b7280;background:#fff;flex:none;display:inline-flex;align-items:center;justify-content:center;color:#fff}
 .nf .cb.on{background:var(--acc);border-color:var(--acc)}.nf .cb .ic{width:20px;height:20px;stroke-width:3}
 .nf .ex{margin-left:auto;font-size:26px;white-space:nowrap;color:var(--ink)}
@@ -436,9 +438,13 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (p.k === 'L') { const lv = D && levelOf(D, p.id); return { t: GNAME(p.g) + ' · Level ' + p.id, s: lv ? lv.skills.map(id => (skillOf(D, id) || {}).name).filter(Boolean).join(', ') : '' }; }
     const s = D && skillOf(D, p.id);
     const ix = !s && INDEX && INDEX.grades[p.g] && INDEX.grades[p.g].skills.find(x => x[0] === p.id);
-    return { t: s ? s.name : ix ? ix[1] : p.id, s: GNAME(p.g) + (s ? lvTxt(s.levels) : ix ? lvTxt(ix[3]) : '') };
+    return { t: s ? s.name : ix ? ix[1] : p.id, s: GNAME(p.g) + (s ? (s.extra ? XTXT : lvTxt(s.levels)) : ix ? (ix[5] ? XTXT : lvTxt(ix[3])) : '') };
   }
   const lvTxt = a => a && a.length ? ' · Level ' + range(a) : ' · New skill';
+  // Extra skills (Tim 20 Dec 18:15 "nothing is deleted"): the old White Rose skills the Common Core ladder no longer has,
+  // still in Pick skills and print, on no level (build_number_fluency.py wr_extras; index rows carry a 6th value 1)
+  const XTXT = ' · Extra', XTIP = 'Extra skill: Not on the Common Core ladder. Use any time.';
+  const xtag = () => `<em class="xtag" title="${XTIP}">Extra</em>`;
   const range = a => a.length > 1 ? a[0] + ' to ' + a[a.length - 1] : String(a[0]);
   // keep the resolved data next to the promise, so names can be drawn at once
   const loadV = g => load(g).then(d => { cache[g].v = d; return d; });
@@ -563,6 +569,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const sr = host.attachShadow({ mode: 'open' });
     sr.innerHTML = '<style>' + CSS_IN + RD_CSS + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
     if (window.AwsajLooks) window.AwsajLooks.shadow(sr, host);      // the look (looks.js): Light / Dark / Soft lavender
+    { let k = 0; const tw = () => { const T = window.AwsajTipsApi; if (T && T.watch) T.watch(sr); else if (++k < 40) setTimeout(tw, 500); }; tw(); }   // the black hover tips (tips.js) inside the panel too
     root = sr.querySelector('.nf');
     root.addEventListener('click', onClick);
     // the set code box: typing stays in the box (the lesson player must not take the keys); 4 digits = that set
@@ -632,7 +639,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <div class="sub" style="margin-top:8px">${HOME ? `Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level chosen on this page' : ''}.` : `Picked for <b style="color:#1C2733">${esc(L.title || 'this lesson')}</b>: Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level this lesson is at' : ''}.`} It mixes the facts of this part of the year with facts from earlier weeks.</div>
       <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="b" data-act="lvl" data-d="-1" ${lv.l <= 1 ? 'disabled' : ''}>${I('minus')} Easier: Level ${Math.max(1, lv.l - 1)}</button><button class="b" data-act="lvl" data-d="1" ${lv.l >= D.levels.length ? 'disabled' : ''}>${I('plus')} Harder: Level ${Math.min(D.levels.length, lv.l + 1)}</button>
       ${atLesson ? '' : `<button class="b" data-act="mix">${I('redo')} Back to Level ${lessonLevel}</button>`}<button class="b" data-tab="pick">${I('list')} Change the skills</button></div>
-      ${custom}${rows}
+      ${topicHTML(D, lv.l)}${custom}${rows}
       </div>${side()}</div>`;
   }
   function side() {
@@ -676,11 +683,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       return `<button class="n ${on ? '' : 'todo'}${here ? ' now' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}" aria-label="Level ${lv.l}">${lv.l}</button>`; }).join('');
     const rows = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)), f = lv.facts[0];
       return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="n${lgrade === GID && lv.l === lessonLevel ? ' now' : ' todo'}" style="pointer-events:none">${lv.l}</span><span style="min-width:0"><b>Level ${lv.l}${lgrade === GID && lv.l === lessonLevel ? (HOME ? ' · chosen' : ' · this lesson') : ''}</b><small>${esc(lv.skills.map(id => skillOf(D, id).name).join(' · '))}</small></span><span class="ex fact">${factHTML(f, false)}</span></button>`; }).join('');
-    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows;
+    const xs = (D.skills || []).filter(s => s.extra), xg = xs.length ? `<div class="xgrp"><div class="h2" title="${XTIP}">Extra skills ${xtag()}</div><div class="sub" style="margin-bottom:8px">${xs.length} skills from the old ${GNAME(lgrade)} ladder that are not on the Common Core ladder. Pick or print them any time.</div>${xs.map(s => skillRow(lgrade, [s.id, s.name, s.strand, [], s.facts.length, 1])).join('')}</div>` : '';
+    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows + xg;
   }
   function skillRow(g, s) {
     const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), col = (SCOL[s[2]] || SCOL.addsub)[0];
-    return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="sbar" style="background:${col}"></span><span style="min-width:0"><b>${esc(s[1])}</b><small>${GNAME(g)} · ${s[3] && s[3].length ? 'Level ' + range(s[3]) : 'New skill'} · ${s[4]} facts</small></span></button>`;
+    return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"${s[5] ? ` title="${XTIP}"` : ''}><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="sbar" style="background:${col}"></span><span style="min-width:0"><b>${esc(s[1])}${s[5] ? xtag() : ''}</b><small>${GNAME(g)} · ${s[5] ? 'Extra, on no level' : s[3] && s[3].length ? 'Level ' + range(s[3]) : 'New skill'} · ${s[4]} facts</small></span></button>`;
   }
   function strandView() {
     if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
@@ -688,7 +696,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       const rows = GRADES.map(g => (INDEX.grades[g].skills || []).filter(s => s[2] === k).map(s => skillRow(g, s)).join('')).join('');
       const c = SCOL[k] || SCOL.addsub;
       return rows ? `<div style="background:${c[1]};border-left:6px solid ${c[0]};border-radius:12px;padding:10px 12px;margin-bottom:14px"><div class="h2" style="margin-bottom:8px">${esc(name)}</div>${rows}</div>` : '';
-    }).join('') + `<div class="sub">Skills marked New skill are not in a grade ladder: pick them here or By grade.</div>`;
+    }).join('') + `<div class="sub">Skills marked New skill or Extra are not in a grade ladder: pick them here or By grade. Extra skills come from the old ladders.</div>`;
   }
   function gradeView() {
     if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
@@ -729,7 +737,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
      Recently used skills are kept on this device too (awsajNF:recent). Nothing about students is saved. */
   // the eight kinds of maths, from the real 139 skills: addsub splits into bonds / doubles / complements and the rest,
   // muldiv into the named tables (and all-tables facts) and the rest (the mockup 48 mapping, data48.py)
-  const TABLES = new Set('G1-12 G1-13 G1-14 G2-7 G2-8 G2-9 G2-10 G2-11 G2-12 G3-1 G3-2 G3-3 G3-4 G3-5 G3-6 G3-7 G3-8 G3-9 G3-10 G4-4 G4-5 G4-6 G4-7 G4-8 G5-3 G5-4 G5-5 G5-6'.split(' '));
+  const TABLES = new Set('G1-12 G1-13 G1-14 G2-7 G2-8 G2-9 G2-10 G2-11 G2-12 G3-1 G3-2 G3-3 G3-4 G3-5 G3-6 G3-7 G3-8 G3-9 G3-10 G3-c-x10 G3-c-t510 G3-c-t248 G3-c-t36 G3-c-t79 G3-c-t10 G3-c-miss G3-c-hard G3-c-allx G3-c-alld G4-4 G4-5 G4-6 G4-7 G4-8 G5-3 G5-4 G5-5 G5-6'.split(' '));
   const BONDS = new Set('PK-m-bond5 PK-m-double PK-3 PK-5 PK-6 K-m-double K-m-bond10 K-2 K-4 G1-m-dblhalf G1-m-bond20 G1-2 G1-6 G1-10 G2-m-bond100 G2-5 G2-6 G3-p2 G3-x-bond1000 G4-1 G4-x-bond1000 G5-1'.split(' '));
   const KINDS = [['count', 'Counting', '#0F766E'], ['bonds', 'Bonds and doubles', '#1F4E8C'], ['addsub', 'Add and subtract', '#C26A00'], ['tables', 'Times tables', '#6A3FA0'],
     ['bigx', 'Bigger × and ÷', '#4A2D7A'], ['pv', 'Place value', '#A8540F'], ['fdp', 'Fractions and decimals', '#B42318'], ['meas', 'Time and money', '#3F6212']];
@@ -762,6 +770,24 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return picks.length + ' skills, mixed';
   }
   const mixName = () => HOME ? 'Today’s mix' : 'This lesson’s mix';
+  /* Topic of the week (Tim 20 Dec, ladder option B, CCSS ladders: data topics[] by school week, build_nf_ccss.py): in a lesson the
+     topic that holds this lesson, else this school week (home/when.js when the page has it), else the chosen level's first week */
+  function topicNow(D, l) {
+    const T = D && D.topics; if (!T || !T.length) return null;
+    const t0 = !HOME && slug ? T.find(x => (x.lessons || []).includes(slug)) : null; if (t0) return t0;
+    const W = window.AwsajWhen; let wk = 0; try { if (W && window.AWSAJ_CAL) wk = W.wn(W.weekOf(W.today())); } catch (e) { }
+    if (!wk) wk = Math.max(1, (l || 1) * 2 - 1);
+    return T.find(x => wk >= x.weeks[0] && wk <= x.weeks[1]) || null;
+  }
+  const topicWeeks = t => t.weeks[0] === t.weeks[1] ? 'Week ' + t.weeks[0] : 'Weeks ' + t.weeks[0] + ' to ' + t.weeks[1];
+  function topicHTML(D, l) {
+    const t = topicNow(D, l); if (!t) return '';
+    const sk = t.skills.map(id => skillOf(D, id)).filter(Boolean); if (!sk.length) return '';
+    const on = picks.length === sk.length && sk.every(x => picks.some(p => p.g === GID && p.k === 'S' && p.id === x.id));
+    return `<div class="nftopic" style="display:flex;align-items:center;gap:14px;margin-top:12px;padding:10px 14px;background:#FFF4CF;border:3px solid #1A1614;border-radius:12px;box-shadow:4px 4px 0 #1A1614">
+      <div style="flex:1;min-width:0"><div class="kick" style="color:#5A3D00">Topic of the week · ${topicWeeks(t)}</div><b style="font:800 20px Archivo,Lexend,sans-serif;display:block">${esc(t.name)}${t.review ? ' (review)' : ''}</b><small class="sub">${esc(t.ccss)} · about 5 minutes, beside the ladder</small></div>
+      <span class="ex fact">${factHTML(sk[0].facts[0], false)}</span>${on ? `<button class="b" data-act="mix">${I('redo')} Back to the ladder</button>` : `<button class="b" data-act="topic" data-id="${sk.map(x => x.id).join(' ')}">${I('play')} Use the topic facts</button>`}</div>`;
+  }
   function rdDots() {
     const lab = [['Which facts', factsShort()], ['Which drill', DRILLS[drillOf()]], ['How long', SET.sec === 'tap' ? 'Tap · no timer' : SET.sec + ' seconds'], ['How many', rdCount().short]];
     return lab.map(([b, s], i) => { const k = i + 1, now = RD.step === k, done = RD.step > k;
@@ -785,7 +811,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   // one skill as a tick row: name, a real fact, its grade
   function rdRow(g, s, isNew) {
     const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), D = cache[g] && cache[g].v, sk = D && skillOf(D, s[0]), f = sk && sk.facts[0];
-    return `<button class="rdrow${on ? ' on' : ''}" data-act="rtog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="rdcb">${on ? I('check') : ''}</span><b>${esc(s[1])}</b>${isNew ? '<span class="rdnew">New</span>' : ''}<span class="rdex fact">${f ? factHTML(f, false) : ''}</span><span class="rdg">${GSHORT(g) === 'PK4' || GSHORT(g) === 'K' ? GSHORT(g) : 'G' + GSHORT(g)}</span></button>`;
+    return `<button class="rdrow${on ? ' on' : ''}" data-act="rtog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="rdcb">${on ? I('check') : ''}</span><b>${esc(s[1])}</b>${isNew ? '<span class="rdnew">New</span>' : ''}${s[5] ? `<span class="rdnew" style="background:#1A1614;color:#fff" title="${XTIP}">Extra</span>` : ''}<span class="rdex fact">${f ? factHTML(f, false) : ''}</span><span class="rdg">${GSHORT(g) === 'PK4' || GSHORT(g) === 'K' ? GSHORT(g) : 'G' + GSHORT(g)}</span></button>`;
   }
   function trayHTML() {
     const ch = picks.map((p, i) => `<span class="rdchip">${esc(pickName(p).t)}${p.g !== GID ? ` <em>${GSHORT(p.g)}</em>` : ''}<button data-act="unpick" data-i="${i}" aria-label="Take out">${I('x')}</button></span>`).join('');
@@ -960,7 +986,10 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   // PK4 and K classes (Tim 20 Dec): short sheets with big boxes and no timer; the page types that do not suit them are hidden
   const SMALLG = () => GID === 'PK' || GID === 'K';
   const fitG = id => !window.AwsajNFPrint || !window.AwsajNFPrint.fitFor || window.AwsajNFPrint.fitFor(id, GID).ok;
-  const pOpt = () => ({ small: SMALLG(), count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  // the topic of the week on the sheet's foot (CCSS ladders): when the sheet prints this grade's ladder levels
+  const printTopic = () => { const D = cache[GID] && cache[GID].v, P = picks.filter(p => p.g === GID && p.k === 'L'); if (!D || !P.length) return null;
+    const t = topicNow(D, P[0].id), sk = t && skillOf(D, t.skills[0]); return t && sk ? { name: t.name + (t.review ? ' (review)' : ''), weeks: t.weeks[0] === t.weeks[1] ? 'Week ' + t.weeks[0] : 'Weeks ' + t.weeks[0] + '-' + t.weeks[1], ex: sk.facts.slice(0, 1).map(f => /□/.test(f.t) ? f.t.replace(/ ?□/, ' ___') : f.t + ' = ___') } : null; };
+  const pOpt = () => ({ small: SMALLG(), count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, topic: printTopic(), code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
   // the sheet code holds the whole sheet; a page each gives every pick its own code
   const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
@@ -1481,7 +1510,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const bits = [], put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push(v >> i & 1); };
     const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
-    for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
+    for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); const n = p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)); put(Math.min(n, 31), 5); if (p.k === 'S' && n >= 31) put(n - 31, 5); }   // 20 Dec: skill 31 and up (Extra skills) is 31, then 5 more bits
     const ext = opt.sets > 2 || opt.beat || opt.secret || opt.small;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
     if (type === 'sections' && (SET.psec === 'strat' || ext)) put(SET.psec === 'strat' ? 1 : 0, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
     if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
@@ -1497,7 +1526,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     let at = 0; const get = n => { let v = 0; for (let i = 0; i < n; i++) v = v * 2 + (bits[at++] || 0); return v; };
     const ver = get(2); if (ver !== 1 && ver !== 2) return null;
     const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets2 = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
-    for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
+    for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L'; let id = get(5); if (k === 'S' && id === 31) id += get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0;
     let sets = sets2, beat = 0, secret = 0, small = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); }
     if (at > body.length || body.slice(at).some(x => x)) return null;
@@ -1900,6 +1929,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       if (m) m.style.zIndex = '100000'; P.feedback({ part }); return; }
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
+    if (a === 'topic') { picks = d.id.split(' ').map(id => ({ g: GID, k: 'S', id })); return render(); }
     if (a === 'lgrade') { lgrade = d.g; return render(); }
     if (a === 'bgrade') { bgrade = d.g; return render(); }
     if (a === 'tog') {
@@ -2074,7 +2104,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function doorCtx() {
     const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : 0;
     return { I, TILE, esc, factHTML, D, lv: levelOf(D, cur || lessonLevel), cur, lessonLevel, GID, gname: GNAME(GID), drill: drillOf(), DRILLS, line: drillLine(),
-      picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id) };
+      picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id), topic: topicHTML(D, cur || lessonLevel) };
   }
   window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

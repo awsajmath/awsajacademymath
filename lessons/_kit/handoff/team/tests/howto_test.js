@@ -65,7 +65,7 @@ async function panel(p, L, btn) {
   await p.goto(B + 'number-fluency.html'); await p.waitForTimeout(1500);
   await panel(p, 'Number Fluency', '[data-do=how]'); await tips('Number Fluency');
   // the tip itself: black, gold title
-  const h = p.locator('[data-drill=four]'); await h.hover(); await p.waitForTimeout(700);
+  const h = p.locator('[data-drill=four]'); await h.evaluate(e => e.scrollIntoView({ block: 'center' })); await h.hover(); await p.waitForTimeout(700);
   ok(await p.evaluate(() => { const t = document.getElementById('awTip'); return t && !t.hidden && t.querySelector('b').textContent === 'Four boxes' && getComputedStyle(t.querySelector('b')).color !== getComputedStyle(t.querySelector('.t')).color; }), 'a tip shows with its gold title');
   ok(!errs.length, 'no page errors ' + errs.slice(0, 3).join(' | '));
   await b.close();

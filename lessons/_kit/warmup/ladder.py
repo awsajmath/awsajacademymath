@@ -78,6 +78,8 @@ def ladder(g):
 def main(argv):
     os.makedirs(OUT, exist_ok=True)
     for g in argv or F.GRADES:
+        if os.path.exists(os.path.join(OUT, 'ccss', g + '.json')):   # Common Core ladder (20 Dec): built by build_nf_ccss.py
+            print(f'{g}: skipped, its ladder is built by lessons/_kit/build_nf_ccss.py'); continue
         L = ladder(g)
         json.dump(L, open(os.path.join(OUT, f'{g}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         core = [len(x['items']) for x in L['levels']]; sup = [len(x['items_support']) for x in L['levels']]
