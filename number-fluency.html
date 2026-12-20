@@ -222,7 +222,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   var lvName = function (g, l) { var L = (IDX && IDX.grades[g] && IDX.grades[g].levels) || [], x = L.find(function (y) { return y[0] === l; }); return x ? x[1] : ''; };
   function chipsHTML() {
     var T = teachGroups(); if (!T.length) return '';
-    return '<div class="gchips" role="group" aria-label="Your groups"><span class="kick">Your groups</span>' + T.map(function (G) {
+    return '<div class="gchips" role="group" aria-label="Your groups" title="Your groups from My Teaching. Tap one to see its grade and level."><span class="kick">Your groups</span>' + T.map(function (G) {
       var sv = savedOf(G.id), at = G.id === active ? S : sv && sv.g === G.g ? sv : suggest(G), nm = lvName(at.g, at.l);
       return '<button class="gch' + (G.id === active ? ' on' : '') + '" data-grp="' + esc(G.id) + '" title="' + esc(G.name + ' · ' + gname(at.g) + ' · Level ' + at.l + (nm ? ': ' + nm : '')) + '"><b>' + esc(G.name) + '</b> · ' + (at.g === 'PK' ? 'PK4' : at.g === 'K' ? 'Grade K' : gname(at.g)) + (G.whole ? '' : ' · Level ' + at.l + (nm ? ': ' + esc(nm) : '')) + '</button>';
     }).join('') + '</div>';
@@ -248,7 +248,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   }
   function otherHTML() {
     var T = teachGroups().filter(function (G) { return !G.whole; }), out = [];
-    T.forEach(function (G) { var sv = savedOf(G.id), at = G.id === active ? S : sv && sv.g === G.g ? sv : suggest(G); if (at.g !== S.g) out.push('<button data-grp="' + esc(G.id) + '">' + esc(G.name) + ' use the ' + gname(at.g) + ' ladder: about Level ' + at.l + ' ›</button>'); });
+    T.forEach(function (G) { var sv = savedOf(G.id), at = G.id === active ? S : sv && sv.g === G.g ? sv : suggest(G); if (at.g !== S.g) out.push('<button data-grp="' + esc(G.id) + '" title="' + esc('Open ' + G.name + ' on the ' + gname(at.g) + ' ladder') + '">' + esc(G.name) + ' use the ' + gname(at.g) + ' ladder: about Level ' + at.l + ' ›</button>'); });
     return out.length ? '<div class="other">' + out.join(' · ') + '</div>' : '';
   }
   // a problem for the board picture: the level's first plain fact (no picture), the box drawn empty
