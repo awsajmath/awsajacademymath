@@ -118,7 +118,9 @@ async function desktop(b) {
         const cards = R.seq.filter(s => s.startsWith('card:')).map(s => s.slice(5)), units = [...new Set(R.rows.filter(r => r.u).map(r => r.u))];
         ok(cards.length === units.length && units.every(u => cards.includes(u)), `${L}: one card per unit (${cards.length} cards, ${units.length} units)`);
         // counts: the tab says what is listed; no exams listed
-        if (!R.enrich) ok(R.counts[pace] === R.rows.length, `${L}: tab count ${R.counts[pace]} = ${R.rows.length} lessons listed`);
+        // re-audit 20 Dec (R01, home/when.js): the count is the domain's LESSONS; a lesson the calendar lists twice counts once
+        const nDist = new Set(R.rows.map(r => String(r.title || '').toLowerCase())).size;
+        if (!R.enrich) ok(R.counts[pace] === nDist, `${L}: tab count ${R.counts[pace]} = ${nDist} different lessons listed (${R.rows.length} rows)`);
         ok(!R.rows.some(r => /domain exam|^MAP\b/i.test(r.title)), `${L}: no domain exam or MAP rows`);
         // links
         const badL = R.rows.flatMap(r => r.hrefs).filter(h => !fileOk(h));

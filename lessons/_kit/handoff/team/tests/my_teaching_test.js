@@ -97,7 +97,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(await p.locator(pop).count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the pop-up and stays on the page');
   await p.click(card + ' [data-mt-popat^="a:strand2:"]');
-  ok(/Optional/i.test(await p.locator(pop).innerText()), 'the strand assessment at the end is optional');
+  ok(/Suggested/i.test(await p.locator(pop).innerText()), 'the strand assessment again is suggested (re-audit 20 Dec: was "Optional")');
   await p.keyboard.press('Escape');
   ok(await p.locator(card + ' .mt-up .mt-3b .mt-3p').count() === 3 && /Coming up/i.test(await p.locator(card + ' .mt-up').innerText()), 'the Upcoming assessment strip: the three-part button and Coming up');
   ok(/Weekly quiz/.test(await p.locator(card + ' .mt-coming').innerText()), 'Coming up includes the weekly quizzes');

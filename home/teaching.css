@@ -283,3 +283,9 @@ button.mt-mb{cursor:pointer}button.mt-mb:hover,button.mt-mb[aria-expanded="true"
 .mt-frow .ll-b.ll-pdf,.mt-db .ll-b.ll-pdf{background:#2E7D32;border-color:#1B5E20;color:#fff}
 .mt-pacts .pg-saved{background:transparent;color:#CFC6B8;border-color:#5A5048}
 .mt-3b .mt-3w small{color:inherit;font-size:10.5px}
+/* re-audit 20 Dec (R02 + the unit and domain line, home/when.js): REQUIRED / SUGGESTED tags and the line under each assessment name */
+.mt-ci{grid-template-columns:auto auto 1fr;grid-template-areas:"d r t" "n n n" "w w w" "s s s"}.mt-ci .aw-tagw{grid-area:r}.mt-ci .aw-where{grid-area:w}
+.mt-achip{flex-wrap:wrap;text-align:left}.mt-achip .aw-where{flex-basis:100%;font-weight:500;margin-top:0}.mt-achip.skipt{opacity:.72;border-style:dashed}
+.mt-achip .aw-rqx{flex-basis:100%;order:9;margin-left:0}
+.mt-sl .aw-where{color:#BDB3A5;font-size:12px}.mt-sl .aw-rq.req{background:#fff;color:#1A1614;border-color:#fff}.mt-sl .aw-rq.sug{color:#D9CFBF;border-color:#8E857A}
+.mt-coming .aw-rule{font-size:12.5px;margin:4px 0 8px}

@@ -1294,7 +1294,7 @@
       "When a unit ends, this step comes back as \u201cCheck my groups\u201d: a quick look that each group is still on the right pathway."],
     ["The site follows the school calendar: 38 school weeks, one domain at a time. This step shows the week, the domain you are in, its domain assessment day and the domain that comes next.",
       "Schedule by: the grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition."],
-    ["Give the strand assessment to the whole class at the start of each domain. Stop after the grade where a student gets 0 or 1 right: that grade is the starting place.",
+    ["Required: strand assessment on day 1 of each domain, domain assessment at the end. The rest are suggested. Give the strand assessment to the whole class; stop after the grade where a student gets 0 or 1 right: that grade is the starting place.",
       "It helps to give it before you make groups, so the groups come from what you see. You can give it later and come back to this step."],
     ["Look for natural groupings: students whose starting places sit close together. Balance scores with how your students work together.",
       "It is recommended to form 1 to 3 groups. Whole-group learning is generally best when possible: it gives the most direct teaching time.",
@@ -1423,13 +1423,16 @@
           h("button", { type: "button", className: "hm2-black", "data-act": "checkgroups", onClick: function () { openSetup2(0, "check"); } }, "Check my groups"),
           h("small", null, "Steps 1 to 4 come back."))
         : h("div", { className: "hm2-asec", "data-hm2-today": 1 },
-          h("p", { className: "mono hm2-ak" }, q ? (I.qday === td ? "Today" : "Next") + " \u00b7 " + niceD(I.qday) + " \u00b7 lesson " + (I.qi + 1) + " of " + v.seq.length : "Today"),
+          h("p", { className: "mono hm2-ak" }, q ? (I.qday === td ? "Today" : "Next") + " \u00b7 " + niceD(I.qday) + (window.AwsajWhen ? " \u00b7 " + AwsajWhen.weekWord(I.qday) : " \u00b7 lesson " + (I.qi + 1) + " of " + v.seq.length) : "Today"),
           q ? h(React.Fragment, null, h("b", { className: "hm2-at", "data-hm2-lesson": 1 }, q.x.title),
+              // re-audit 20 Dec (R01): the same numbers as My Teaching, the grade page and the lesson player (home/when.js)
+              t.placeOf && window.AwsajWhen ? h("small", { className: "hm2-lline", "data-hm2-lline": 1 }, AwsajWhen.lessonLine(t.placeOf(v, q, I.qday), { noWeek: true, cap: true, inDomain: !v.iv })) : null,
               h("div", { className: "hm2-abtns" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null))
             : h("small", null, v.C ? "No lesson left this week." : "This group's pathway is not set yet.")),
       h("div", { className: "hm2-asec up", "data-hm2-up": 1 },
         h("p", { className: "mono hm2-ak" }, "Upcoming assessment"),
-        x ? h("div", { className: "hm2-aup" }, h("span", null, h("b", null, x.name), " \u00b7 " + niceD(x.date) + (x.date < td ? " (not marked given yet)" : x.date === td ? " (today)" : "")),
+        x ? h("div", { className: "hm2-aup" }, h("span", null, window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("b", null, x.name), " \u00b7 " + niceD(x.date) + (x.date < td ? " (not marked given yet)" : x.date === td ? " (today)" : ""),
+              window.AwsajWhen ? AwsajWhen.Where(h, x.where) : null),
             x.files && x.files.paper ? h("a", { className: "ll-b ll-pdf", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 16), "Paper") : null)
           : h("small", null, "None coming up in this " + (v.iv ? "window." : "domain."))),
       h("button", { type: "button", className: "hm2-afoot", "data-hm2-open": g.id, onClick: function () { openGroup(props.onGo, g.id); } }, "Open the " + g.name + " week \u203a"));
@@ -1594,6 +1597,7 @@
             aSl.map(function (sl) { var p = A ? A.pick(A.strandTest(T, sl)) : {};
               return h("div", { key: sl, className: "hm2-sa", "data-hm2-strand": sl }, h("b", null, strandNm(D, sl)),
                 A && A.block3 ? h("div", { dangerouslySetInnerHTML: { __html: A.block3([["Form A", p.A, p.AKey], ["Form B", p.B, p.BKey]]) } }) : null); }),
+            window.AwsajWhen ? AwsajWhen.Rule(h) : null,
             h("div", { className: "hm2-rule" }, h("b", null, "The rule: "), "stop after the grade where the student gets 0 or 1 right. That grade is the starting place."),
             h("div", { className: "hm2-ex", "aria-label": "Example" }, h("span", { className: "mono" }, "Example"),
               [["K", "Go on", 1], ["1", "Go on", 1], ["2", "Stop \u00b7 0 or 1 right", 2], ["3", "Not given", 0], ["4", "", 0], ["5", "", 0]].map(function (x, k) {

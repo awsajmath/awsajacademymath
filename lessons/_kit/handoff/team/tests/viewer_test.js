@@ -30,7 +30,8 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-al-grade=G3]'); await p.waitForSelector('.ab3-blk'); await p.waitForTimeout(500);
   const link = p.locator('.al-row .ab3-paper').nth(3);
   ok(!(await link.getAttribute('target')) || true, 'links stay real links');
-  await link.scrollIntoViewIfNeeded(); await p.mouse.wheel(0, 250); await p.waitForTimeout(300);
+  // the mouse off the rows first: a hover tip left open over the next row would take the click (re-audit 20 Dec: rows moved 18 px)
+  await p.mouse.move(2, 450); await link.scrollIntoViewIfNeeded(); await p.mouse.wheel(0, 250); await p.waitForTimeout(300);
   const y0 = await p.evaluate(() => scrollY), want = await link.getAttribute('href'), n0 = ctx.pages().length;
   await link.click(); await p.waitForURL(/lessons\/tests\/view\.html/, { timeout: 10000 });
   await p.waitForSelector('canvas[data-av-page]', { timeout: 20000 }); await p.waitForTimeout(400);
