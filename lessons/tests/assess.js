@@ -290,6 +290,7 @@
     const me = document.currentScript || [...document.scripts].find(x => /tests\/assess\.js/.test(x.src));
     if (!me || document.querySelector('link[data-assess-css]')) return;
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.src.replace(/assess\.js(\?.*)?$/, 'assess.css'); l.dataset.assessCss = '1'; document.head.appendChild(l);
+    const o = document.createElement('script'); o.src = me.src.replace(/assess\.js(\?.*)?$/, 'assess-open.js'); document.head.appendChild(o);   // assessments open in the viewer, same tab (Tim, 20 Dec, 21b A)
   })();
 
   /* ---------- one name per assessment (Tim, 19 Dec, mockup 05 B): a coloured chip with a black hover tip (gold title),
