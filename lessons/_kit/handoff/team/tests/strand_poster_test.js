@@ -24,7 +24,7 @@ const TODAY = '2027-01-04';
   p.on('pageerror', e => errs.push(String(e)));
   await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 });
   await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(300);
-  await p.click('[data-pathway=intervention]'); await p.click('#maStrands [data-strand=counting-place-value]');
+  await p.click('#maStrands [data-strand=counting-place-value]');
   await p.waitForSelector('#maStrand [data-pw-days]', { timeout: 20000 });
   const P0 = await p.evaluate(() => { const h = document.querySelector('.pwp'), l = h.querySelector('.pwp-l'), r = h.querySelector('.pwp-r');
     return { name: h.querySelector('.pwp-t').innerText.replace(/\s+/g, ' '), bg: getComputedStyle(l).backgroundColor, dark: getComputedStyle(r).backgroundColor, fs: parseFloat(getComputedStyle(h.querySelector('.pwp-t b')).fontSize),

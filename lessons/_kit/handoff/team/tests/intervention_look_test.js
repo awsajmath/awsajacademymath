@@ -164,7 +164,7 @@ async function linkOk(href) {
     await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
     await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 });
     await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(300);
-    await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
+    await p.waitForSelector('#maStrands [data-strand]');
     await p.click('#maStrands [data-strand=geometry]'); await p.waitForSelector('#maStrand .pw-rung [data-mr-btn]', { state: 'attached', timeout: 20000 });
     const h = await p.evaluate(() => ({ before: !!document.querySelector('#maStrand [data-before]'), cards: document.querySelectorAll('#maStrand .pwl-card').length, rows: document.querySelectorAll('#maStrand .pw-body .ll-ls').length, clips: document.querySelectorAll('#maStrand [data-mr-btn]').length }));
     ok(h.before && h.cards >= 4 && h.rows > 10 && h.clips > 0, `${L}: the strand's ladder in the grade level look ${JSON.stringify(h)}`);

@@ -191,7 +191,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
     await p.goto(`${B}/lessons/intervention/counting-place-value/`); await p.waitForSelector('.pw-rung', { timeout: 20000 }); await p.waitForTimeout(500);
     await p.click('[data-view=full]'); const g = await p.evaluate(() => document.querySelectorAll('.pw-rung')[1].dataset.grade);
-    await p.click(`.pw-rung[data-grade="${g}"] .pw-rh`); await p.waitForTimeout(300);
+    await p.click(`[data-pw-step="${g}"]`); await p.waitForTimeout(300); await p.click(`.pw-rung[data-grade="${g}"] .pw-rh`); /* wave 2: the grade step shows that grade, then open its lessons */ await p.waitForTimeout(300);
     await icon(p, 'pathway');
     if (SHOT) await p.screenshot({ path: SHOT + '/pathway.png' });
     const u = await clickLink(p);
