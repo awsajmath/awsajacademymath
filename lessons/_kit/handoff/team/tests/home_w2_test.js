@@ -76,10 +76,11 @@ const noErr = (p, L) => { ok(!p.errs.length, `${L}: console errors ${p.errs.join
   ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'ended' && /Check my groups/.test(document.querySelector('[data-hm2-path]').innerText)), 'a unit ends: the strip opens with step 1 "Check my groups"');
   noErr(p, 'unit ends'); await ctx.close();
 
-  // 4. existing saved data: an old awsaj_class only still loads (Today) with the slim path line
+  // 4. existing saved data: an old awsaj_class only still loads with the slim path line; re-audit 20 Dec (R08 B): the class shows as
+  // "Your class (no groups yet)" under Current groups (the old Today card is gone from Home)
   ({ ctx, p } = await open(b, { awsaj_class: { grade: 'G3', pace: 'Standard', name: 'Ms Old' } }));
-  await p.waitForSelector('#maToday', { timeout: 15000 });
-  ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'G3' && document.querySelector('[data-hm2-path]').dataset.hm2Path === 'slim'), 'old awsaj_class only: Today still shows, with the slim path line');
+  await p.waitForSelector('[data-hm2-class]', { timeout: 15000 });
+  ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'G3' && document.querySelector('[data-hm2-path]').dataset.hm2Path === 'slim' && document.querySelector('[data-hm2-class]').dataset.hm2Class === 'G3'), 'old awsaj_class only: the class card shows (Grade 3), with the slim path line');
   noErr(p, 'old data'); await ctx.close();
   await b.close();
   console.log(`home_w2_test: ${pass} passed, ${fail} failed (${Math.round((Date.now() - t0) / 1000)} s)`);

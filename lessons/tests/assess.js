@@ -304,7 +304,10 @@
   };
   const chip = (kind, label) => { const n = NAMES[kind] || NAMES.unit;
     return `<span class="an-chip an-${kind in NAMES ? kind : 'unit'}" tabindex="0" data-an="${esc(kind)}">${esc(label || n[1])}<span class="an-tip" role="tooltip"><b>${esc(n[0])}</b>` +
-      `<span><i>When:</i> ${esc(n[2])}</span><span><i>Then:</i> ${esc(n[3])}</span></span></span>`; };
+      `<span><i>When:</i> ${esc(n[2])}</span><span><i>Then:</i> ${esc(n[3])}</span></span></span>` + reqTag(kind); };
+  // re-audit 20 Dec (R02, home/when.js): REQUIRED = the strand assessment (day 1 of each domain) and the domain assessment (its end);
+  // the rest are SUGGESTED. The tag follows every assessment name chip (grade page rows, Assessments pages, strand pages)
+  const reqTag = kind => (window.AwsajWhen && (kind in NAMES) ? ' ' + window.AwsajWhen.tagHtml(window.AwsajWhen.isReq(kind)) : '');
   const namesKey = () => `<details class="an-key"><summary>? Assessment names</summary><div class="an-card"><h3>Assessment names</h3>` +
     Object.keys(NAMES).map(k => `<div class="an-kr">${chip(k)}<span><b>When:</b> ${esc(NAMES[k][2])} <b>Then:</b> ${esc(NAMES[k][3])}</span></div>`).join('') + '</div></details>';
 

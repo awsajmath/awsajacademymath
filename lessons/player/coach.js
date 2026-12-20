@@ -243,7 +243,10 @@
   function kicker() {
     const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
     const g = (w && w.grade) || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
-    return [w && w.n ? 'Lesson ' + w.n : '', w && w.kind === 'intervention' ? w.rung : g, w && w.week].filter(Boolean).join(' · ');
+    // re-audit 20 Dec (R01): "Week 15 · lesson 38 of 40" from the school calendar (seqbar.js where().cal, home/when.js);
+    // a lesson that is not on the calendar: its place in its unit
+    if (w && w.cal && w.di) return [w.week || g, 'lesson ' + w.di + ' of ' + w.dn].filter(Boolean).join(' · ');
+    return [w && w.n ? 'Lesson ' + w.n + (w.N ? ' of ' + w.N : '') : '', w && w.kind === 'intervention' ? w.rung : g, w && w.week].filter(Boolean).join(' · ');
   }
   function words() {
     const b = $('#apBack .bl'), n = backName();

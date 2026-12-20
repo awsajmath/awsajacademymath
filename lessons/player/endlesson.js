@@ -66,6 +66,16 @@
     return { lesson: words(lesson), test: words(test) };
   }
   const wkName = w => (w ? 'Week ' + parseInt(String(w).slice(1), 10) : '');
+  // re-audit 20 Dec: the next lesson's place and the upcoming assessment on the ONE school calendar (home/when.js), for the grade's
+  // pacing (the picked group's, when it is a grade-level group of this grade, with its given / skipped / moved days)
+  function calNext(gp) {
+    const W = window.AwsajWhen, S = window.AwsajSeq, w = S && S.where ? S.where() : null, out = {}; if (!W || !w || !w.cal) return out;
+    const nx = seqNext(); if (nx.lesson && S.placeOf) { const c = S.placeOf(nx.lesson.j); if (c && c.wk) out.lesson = [W.nice(c.date), W.lessonLine({ wk: c.wk, i: c.i, n: c.n })].join(' · '); }
+    const G = w.cal.grade, grp = gp && gp.path !== 'iv' && gp.grade === G ? gp : W.groupFor(G);
+    const all = W.calTests(G, grp && grp.pace ? grp.pace : w.cal.pace, grp, today());
+    out.test = W.upcoming(all, today(), grp && grp.since);
+    return out;
+  }
 
   /* ---------------------------------------------------------------- the card */
   let card = null, pick = null, early = false;
@@ -85,7 +95,8 @@
     const gs = ordered(), si = slideInfo(), nx = seqNext(), S = window.AwsajSeq, w = S && S.where ? S.where() : null;
     if (!pick || !gs.some(g => g.id === pick)) pick = (gs.find(g => g.here && !taught(g)) || gs.find(g => g.here) || gs[0] || {}).id || null;
     const g = gs.find(x => x.id === pick), done = taught(g);
-    const meta = [w && w.grade, w && w.week, w && w.n ? 'lesson ' + w.n + ' of ' + w.N : '', si.n ? (early ? 'stopped at slide ' + (si.i + 1) + ' of ' + si.n : si.n + ' of ' + si.n + ' slides') : ''].filter(Boolean).join(' · ');
+    // re-audit 20 Dec (R01): "Grade 3 · Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4" (seqbar.js where().line, home/when.js)
+    const meta = [w && w.grade, w && w.line ? w.line : [w && w.week, w && w.n ? 'lesson ' + w.n + ' of ' + w.N : ''].filter(Boolean).join(' · '), si.n ? (early ? 'stopped at slide ' + (si.i + 1) + ' of ' + si.n : si.n + ' of ' + si.n + ' slides') : ''].filter(Boolean).join(' · ');
     const chips = gs.length > 1 ? `<div class="fe-gs" role="radiogroup" aria-label="Which group">${gs.map(x => `<button type="button" role="radio" aria-checked="${x.id === pick}" data-fe-g="${esc(x.id)}" class="${x.id === pick ? 'on' : ''}"><i style="background:${esc(/^#[0-9A-Fa-f]{6}$/.test(x.color || '') ? x.color : '#888')}"></i>${esc(x.name)}${taught(x) ? ' ✓' : ''}</button>`).join('')}</div>` : '';
     const markRow = g ? `<div class="fe-mark">
         ${done ? `<button type="button" class="fe-gold on" data-fe="unmark" aria-pressed="true" title="Taught. Tap to undo">${svg('check')}<span>Taught for ${esc(g.name)}</span></button><button type="button" class="fe-not" data-fe="unmark">Undo</button>`
@@ -93,13 +104,17 @@
       </div>${chips}<p class="fe-note">${done ? 'Shows as <b>✓ Taught</b> on My Teaching.' : 'Shows as <b>✓ Taught</b> on My Teaching. Only the group name and the mark are kept, in this browser.'}</p>` : '';
     const xpB = $('#partbar .pb-name.xp, #partbar [data-part="xp"]') || [...document.querySelectorAll('#partbar .pb-name')].find(b => /extra practice/i.test(b.textContent));
     const hw = $('#partbar .pk-homework');
-    const tile = (cls, ic, kick, head, sub, btns) => `<div class="fe-t ${cls}"><div class="fe-tk">${svg(ic)}${kick}</div><b>${esc(head)}</b><small>${esc(sub)}</small><div class="fe-tb">${btns}</div></div>`;
+    const tile = (cls, ic, kick, head, sub, btns, more) => `<div class="fe-t ${cls}"><div class="fe-tk">${svg(ic)}${kick}</div><b>${more && more.tag ? more.tag + ' ' : ''}${esc(head)}</b><small>${esc(sub)}</small>${more && more.where ? more.where : ''}<div class="fe-tb">${btns}</div></div>`;
+    const cal = calNext(g), W = window.AwsajWhen;
     const tiles = [
-      nx.lesson ? tile('nl', 'play', 'Next lesson', nx.lesson.name, [nx.lesson.head, wkName(nx.lesson.w)].filter(Boolean).join(' · '), `<button type="button" data-fe="go" data-j="${nx.lesson.j}">Open ${svg('right')}</button>`)
+      nx.lesson ? tile('nl', 'play', 'Next lesson', nx.lesson.name, cal.lesson || [nx.lesson.head, W ? '' : wkName(nx.lesson.w)].filter(Boolean).join(' · '), `<button type="button" data-fe="go" data-j="${nx.lesson.j}">Open ${svg('right')}</button>`)
         : tile('nl', 'play', 'Next lesson', 'The end of this pathway', 'No lesson comes after this one here.', ''),
       tile('hw', 'clip', 'Homework · Extra Practice', hw ? 'Homework sheet' : 'Extra Practice', [hw ? (hw.textContent.match(/\d+\s*slides?/) || [''])[0] : '', xpB ? 'Extra Practice slides in this lesson' : ''].filter(Boolean).join(' · ') || 'For students who need more practice',
         (hw ? `<button type="button" class="pp" data-fe="hw">Homework</button>` : '') + (xpB ? `<button type="button" data-fe="xp">Extra Practice</button>` : '') + `<button type="button" data-fe="print">Print</button>`),
-      nx.test ? tile('ua', 'flag', 'Upcoming assessment', nx.test.name || nx.test.head, [nx.test.head !== nx.test.name ? nx.test.head : '', wkName(nx.test.w)].filter(Boolean).join(' · '), `<button type="button" class="ky" data-fe="go" data-j="${nx.test.j}">Open ${svg('right')}</button>`)
+      // R02: the upcoming assessment from the same calendar and rule as My Teaching (REQUIRED / SUGGESTED, its domain and unit)
+      cal.test ? tile('ua', 'flag', 'Upcoming assessment', cal.test.name, [W.nice(cal.test.date), W.weekWord(cal.test.date)].filter(Boolean).join(' · '), nx.test ? `<button type="button" class="ky" data-fe="go" data-j="${nx.test.j}">Open ${svg('right')}</button>` : '',
+        { tag: W.tagHtml(!!cal.test.req), where: W.whereHtml(cal.test.where) })
+      : nx.test ? tile('ua', 'flag', 'Upcoming assessment', nx.test.name || nx.test.head, [nx.test.head !== nx.test.name ? nx.test.head : '', W ? '' : wkName(nx.test.w)].filter(Boolean).join(' · '), `<button type="button" class="ky" data-fe="go" data-j="${nx.test.j}">Open ${svg('right')}</button>`)
         : tile('ua', 'flag', 'Upcoming assessment', 'None coming up here', 'The pathway has no assessment after this lesson.', '')
     ].join('');
     const backTo = g ? 'Back to the ' + g.name + ' week' : 'Back to ' + (($('#apBack .bl') || {}).textContent || 'Back to the website').replace(/^Back to /, '');

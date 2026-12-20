@@ -19,7 +19,13 @@ async function open(b, W, H) {
   p.on('pageerror', e => p.errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) p.errs.push(m.text()); });
   return { ctx, p };
 }
-async function home(p, url) { await p.goto(url || BASE + 'index.html'); await p.waitForSelector('#maTop', { timeout: 15000 }); await p.waitForSelector('#maClass', { timeout: 15000 }); await p.waitForTimeout(400); }
+// re-audit 20 Dec (R08 B): Home no longer shows the old Today card (before any group is saved it shows "Your class (no groups yet)").
+// The Today card's code (AwsajHome.Today) is still in home.js, so these checks mount it under Home to keep testing it.
+async function home(p, url) { await p.goto(url || BASE + 'index.html'); await p.waitForSelector('#maTop', { timeout: 15000 }); await p.waitForSelector('#maClass', { timeout: 15000 }); await p.waitForTimeout(400);
+  await p.evaluate(() => { const H = window.AwsajHome; if (document.getElementById('maToday') || !H || !H.Today || !H.load()) return;
+    const host = document.createElement('div'); host.id = 'hmLegacyToday'; host.className = 'hm-wrap'; document.getElementById('maClass').before(host);
+    const W = () => { const c = H.useClass(); return c ? React.createElement('div', { className: 'hm2' }, React.createElement(H.Today, { c, onGo: H.go })) : null; };
+    ReactDOM.createRoot(host).render(React.createElement(W)); }); await p.waitForTimeout(300); }
 const store = p => p.evaluate(() => { try { return JSON.parse(localStorage.getItem('awsaj_class') || 'null'); } catch (e) { return null; } });
 async function noErr(p, L) { ok(!p.errs.length, `${L}: console errors ${p.errs.join(' | ').slice(0, 300)}`); p.errs.length = 0; }
 async function sideways(p, L) { ok(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth <= 1), `${L}: no sideways scroll`); }
@@ -135,7 +141,7 @@ async function today(b) {
   // a lesson picked from This week stays on the card
   await p.click('#maToday [data-today=grade] [data-week-lesson="0"]'); await p.waitForTimeout(150);
   ok(await p.evaluate(t => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent === t, exp.titles[0]), 'picking a This week lesson puts it on the Today card');
-  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(300);
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(300);
   ok(await p.evaluate(t => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent === t, exp.titles[0]), 'and stays there after a reload');
   // Choose another lesson: the class's grade, on its lessons
   await p.click('#maToday [data-today=grade] [data-act=choose]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(300);
@@ -213,7 +219,7 @@ async function printPack(b) {
   await p.click(G + '[data-pack-part=extra]'); await p.waitForTimeout(100);
   ok((await parts()).join() === 'warmup,sheet,exit,homework,extra', 'a part ticked right on the card');
   ok(await p.evaluate(() => [...document.querySelectorAll('#maToday [data-pack=intervention] [data-pack-part]')].filter(e => e.getAttribute('aria-checked') === 'true').map(e => e.dataset.packPart).join() === 'warmup,sheet,exit,homework,extra'), 'the intervention card uses the same parts');
-  await p.reload(); await p.waitForSelector(G + '[data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
+  await home(p); await p.waitForSelector(G + '[data-pack-part]', { timeout: 20000 }); await p.waitForTimeout(300);
   ok((await parts()).join() === 'warmup,sheet,exit,homework,extra', 'the parts are remembered after a reload');
   await p.evaluate(SPY);
   const ready = () => p.waitForFunction(g => !document.querySelector(g + '[data-act=printpack]').disabled, G);
@@ -363,14 +369,14 @@ async function catchUp(b) {
   await Promise.all([p.waitForURL(/\/lessons\/[^/]+\/(index\.html)?#slides/, { timeout: 20000 }), p.click('#maToday [data-today=grade] [data-act=teach]')]);
   await p.waitForTimeout(800);
   ok(/\/lessons\//.test(p.url()), 'Teach opens the lesson ' + p.url().replace(/^.*\/lessons/, 'lessons'));
-  await p.goto(BASE + 'index.html'); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]', { timeout: 20000 });
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]', { timeout: 20000 });
   const exitAt = await p.evaluate(() => new Promise(r => { const t = JSON.parse(localStorage.getItem('awsaj_teaching')); Promise.all([fetch('lessons/index.json').then(x => x.json()), fetch(t.path + 'index.html').then(x => x.text())]).then(([ix, html]) => {
     const id = ix.lessons.find(l => l.path === t.path).id; const secs = [...html.matchAll(/data-sec="([^"]+)"/g)].map(m => m[1]); r({ id, exit: secs.indexOf('Exit') }); }); }));
   await p.evaluate(x => localStorage.setItem('lesson:' + x.id + ':pos', String(x.exit - 1)), exitAt);
-  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
   ok(!((await store(p)).taught || {}).grade && (await card()).title === L0, 'before the Exit part: not marked');
   await p.evaluate(x => localStorage.setItem('lesson:' + x.id + ':pos', String(x.exit)), exitAt);
-  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
   c = await store(p); C = await card();
   ok(c.taught.grade && C.title !== L0, 'Teach and reaching the Exit part marks it taught; Today moves on (' + C.title + ')');
   await noErr(p, 'exit mark'); await ctx.close();

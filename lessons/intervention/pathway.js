@@ -398,10 +398,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // 1 Once per strand: the placement check (Form A or Form B)
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
     const sHtml = sf.A || sf.B ? (A.block3 ? A.block3([['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) : A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]])) : '';
-    const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Once per strand</small></div><div class="ll-items">` +
+    const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Day 1 of each domain</small></div><div class="ll-items">` +
       `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}">${hb(1, 'Strand assessment', '', s.name)}` +
-      `<div class="as-strip">${stepBox(1, 'strand', 'Once per strand, at the start', 'Strand assessment: ' + s.name, sHtml)}</div>` +
-      `<p class="n">Give it once, before the first lesson of this strand: Form A or Form B. Stop after the grade where the student gets 0 or 1 right. Start there.</p></div>${picker}${sgFold('sg-lad')}</div></section>`;
+      `<div class="as-strip">${stepBox(1, 'strand', 'Day 1 of each domain', 'Strand assessment: ' + s.name, sHtml)}</div>` +
+      ruleLine() + `<p class="n">Form A or Form B. Stop after the grade where the student gets 0 or 1 right. Start there.</p></div>${picker}${sgFold('sg-lad')}</div></section>`;
     // one card per grade: First day (rung pre-assessment), the lessons, Last day · STOP (rung post-assessment)
     const nR = s.rungs.length;
     const card = (r, i) => {
@@ -515,7 +515,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       }
       if (q.kind === 'assess') {
         if (q.which === 'strand') return { cls: 'pwl gl-k-strand pwl-strand', label: 'Strand assessment',
-          html: head('Once per strand · ' + s.name, 'Strand assessment') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div><p class="gl-note">Give it once, at the start of the strand: Form A or Form B. It shows the grade where each student starts.</p></div>` };
+          html: head('Day 1 of each domain · ' + s.name, 'Strand assessment') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div>${ruleLine()}<p class="gl-note">Form A or Form B. It shows the grade where each student starts.</p></div>` };
         if (r && q.which === 'quiz') { const Q = quizzesOf(r).find(x => String(x.week) === String(q.n));
           return { cls: 'pwl gl-k-quiz pwl-g' + r.grade, label: 'Weekly quiz, week ' + q.n,
             html: head((GNAME[r.grade] || r.grade) + ' · Review day · week ' + q.n, 'Weekly quiz · Week ' + q.n) + `<div class="pwl-pb"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><i class="gb-qb" aria-hidden="true">Q</i> Review day</div>` +
@@ -532,9 +532,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // the poster header (Look 3): the strand colour block with the huge name, beside the black countdown block (countdown()
     // fills it: it needs the calendar). "How this works" opens a panel under the poster (When to give the assessments).
     const nm = String(s.name).split(' '), COLP = SC(s.id) || ['#9AA5B4', '#1A1614'];
+    // re-audit 20 Dec (R07): the grades this strand's ladder really covers (from its rungs), e.g. "PK4 to Grade 4", "K to Grade 5"
+    const spanNm = g => (g === 'PK' ? 'PK4' : g === 'K' ? 'K' : GNAME[g] || g), rg = (s.rungs || []).map(r => r.grade).filter(Boolean);
+    const span = rg.length ? (rg.length === 1 ? spanNm(rg[0]) : spanNm(rg[0]) + ' to ' + spanNm(rg[rg.length - 1])) : 'PK4 to Grade 5';
     const views = `<div class="pw-views" role="group" aria-label="Which lessons"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
     const poster = `<header class="pwp" data-pw-poster="${esc(s.id)}" style="--sc:${COLP[0]};--sc-ink:${COLP[1]}"><div class="pwp-l">` +
-      `<div class="pwp-k mono">Intervention pathway · PK4 to Grade 5</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
+      `<div class="pwp-k mono" data-pw-span>Intervention pathway · ${esc(span)}</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
       `<div class="pwp-tools">${views}<button type="button" class="pwp-how" data-pw-how aria-expanded="false" aria-controls="pw-when">${ic('info', 20)} How this works</button></div></div>` +
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
@@ -573,8 +576,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const siteWeeks = () => { const W = (window.PACING || {}).weekDates; return W && Object.keys(W).length ? W : null; };
   const calFile = () => (!siteWeeks() && window.AWSAJ_CAL && window.AWSAJ_CAL.weekDates ? window.AWSAJ_CAL : null);
   let calP = null, calDone = false;
-  const calLoad = root => calP || (calP = new Promise(res => { const sc = document.createElement('script'); sc.src = (root || '') + 'home/calendar.js';
-    sc.onload = sc.onerror = () => { calDone = true; sdMemo = null; res(); }; document.head.appendChild(sc); }));
+  // re-audit 20 Dec: home/when.js (the one calendar, the required/suggested rule and its words) comes with it
+  const calLoad = root => calP || (calP = new Promise(res => { const add = (f, then) => { const sc = document.createElement('script'); sc.src = (root || '') + f; sc.onload = sc.onerror = then; document.head.appendChild(sc); };
+    const cal = () => (siteWeeks() || window.AWSAJ_CAL ? (calDone = true, sdMemo = null, res()) : add('home/calendar.js', () => { calDone = true; sdMemo = null; res(); }));
+    if (window.AwsajWhen) cal(); else add('home/when.js', cal); }));
+  // R03: the one rule line (home/when.js), and the strand page's own stop rule after it
+  const ruleLine = () => (window.AwsajWhen ? window.AwsajWhen.ruleHtml() : '<p class="aw-rule" data-aw-rule="1"><b>Rule</b><span>Required: strand assessment on day 1 of each domain, domain assessment at the end. The rest are suggested.</span></p>');
   let sdMemo = null;
   function schoolDays() {
     if (sdMemo) return sdMemo; const W = siteWeeks() || (calFile() || {}).weekDates; if (!W || !Object.keys(W).length) return null;
@@ -585,7 +592,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     return (sdMemo = out);
   }
   // the school days from t up to (not counting) the stop day; with no calendar (the strand pages on their own): Sunday to Thursday
-  function daysTo(t, stop) { const S = schoolDays(); if (S) return S.filter(d => d >= t && d < stop).length;
+  function daysTo(t, stop) { if (window.AwsajWhen && (siteWeeks() || window.AWSAJ_CAL)) return window.AwsajWhen.daysBefore(t, stop); const S = schoolDays(); if (S) return S.filter(d => d >= t && d < stop).length;
     let n = 0; for (let x = toD(t), z = toD(stop); x < z; x.setDate(x.getDate() + 1)) if (x.getDay() <= 4) n++; return n; }
   // "Pacing with" (Tim, 19 Dec, mockup 31): a grade's calendar (default: the grade the group follows), the pathway itself
   // (the 38 school weeks shared between the 8 strands by their key lessons: Short path steps), or my own dates. Saved on this device.
@@ -607,9 +614,11 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       else if (R.wait) big = `<p class="pwp-wait">Counting the school days…</p>`;
       else if (R.ask) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>Pick your stop day.</i><small>Open Pacing with and choose the start and stop dates.</small></span></div>`;
       else { const n = R.n, w = Math.floor(n / 5), d = n % 5;
-        big = `<div class="pwp-big"><b class="pwp-n" data-pw-days="${n}">${n}</b><span><i>${n === 1 ? 'school day' : 'school days'} left.</i><small>${R.sub}${n > 5 ? ` · about ${plural(w, 'week')}${d ? ' and ' + plural(d, 'day') : ''}` : ''}</small></span></div>` +
-          `<ol class="pwp-line"><li class="now"><b>Today</b><small>${niceD(t)}</small></li><li class="stop"><b>${esc(R.stopLab)}</b><small>${niceD(R.stop)}</small></li>` +
-          (R.nextLab ? `<li class="nx"><b>${esc(R.nextLab)}</b><small>${R.next ? niceD(R.next) : esc(R.nextSub || '')}</small></li>` : '') + '</ol>'; }
+        // re-audit 20 Dec: "3 school days before the domain assessment"; each assessment dot says REQUIRED and its domain and unit
+        const AW = window.AwsajWhen, tg = rq => (AW && rq != null ? AW.tagHtml(rq) : ''), wl = x => (AW && x ? AW.whereHtml(x) : '');
+        big = `<div class="pwp-big"><b class="pwp-n" data-pw-days="${n}">${n}</b><span><i>${n === 1 ? 'school day' : 'school days'} ${R.before ? 'before ' + esc(R.before) : 'left'}.</i><small>${R.sub}${n > 5 ? ` · about ${plural(w, 'week')}${d ? ' and ' + plural(d, 'day') : ''}` : ''}</small></span></div>` +
+          `<ol class="pwp-line aw-dark"><li class="now"><b>Today</b><small>${niceD(t)}</small></li><li class="stop"><b>${esc(R.stopLab)}</b>${tg(R.stopReq)}<small>${niceD(R.stop)}</small>${wl(R.stopWhere)}</li>` +
+          (R.nextLab ? `<li class="nx"><b>${esc(R.nextLab)}</b>${tg(R.nextReq)}<small>${R.next ? niceD(R.next) : esc(R.nextSub || '')}</small>${wl(R.nextWhere)}</li>` : '') + '</ol>'; }
       const opt = (m, title, sub, extra) => `<div class="pwp-opt${mode === m ? ' on' : ''}"><label><input type="radio" name="pwpace-${esc(s.id)}" value="${m}" data-pw-pace-opt${mode === m ? ' checked' : ''}><b>${title}</b></label><small>${sub}</small>${extra || ''}</div>`;
       const menu = `<div class="pwp-menu" data-pw-pace-menu${open ? '' : ' hidden'}><div class="pwp-mk mono">${g ? 'This group is paced with' : 'This strand is paced with'}</div>` +
         opt('grade', "A grade's calendar", `Stop when <select data-pw-pace-grade aria-label="Which grade's calendar">${ORDER.map(x => `<option value="${x}"${x === G ? ' selected' : ''}>${GNAME[x]}</option>`).join('')}</select> stops this domain.${g && g.follow ? ' ' + esc(g.name) + ' follows ' + esc(GNAME[g.follow] || g.follow) + '.' : ''}`) +
@@ -639,7 +648,11 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const stopOf = (L, vC, moved) => { const i = L.findIndex(x => x.z >= t);
       if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
       const C = L[i], ek = typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key, md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
-      draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name), nextLab: 'New strand assessment', next: N ? N.a : '', nextSub: 'start of the next domain' }); };
+      // the next domain's first unit: from My Teaching's lists (rows) or from home/calendar.js (l + un)
+      const CFu = window.AWSAJ_CAL, u1 = !N ? '' : N.rows ? ((N.rows.find(r => r.id !== '_') || {}).name || '') : (() => { const r = (N.l || []).find(x => x[2] >= 0); const U = r && CFu && CFu.un && CFu.un[G] ? CFu.un[G][r[2]] : null; return U ? U[1] : ''; })();
+      const AW = window.AwsajWhen, wh = o => (AW ? AW.whereLine(Object.assign({ grade: G }, o)) : '');
+      draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
+        nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: N ? N.a : '', nextSub: 'start of the next domain' }); };
     const CF = calFile();
     if ((!TT || !TT.view || !PP || !PP.loadAll) && CF && CF.grades && schoolDays()) {
       // home/calendar.js holds the blocks My Teaching's view makes (home/teaching.js calLists) for each grade and pace; the
@@ -788,12 +801,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const body = document.body, slug = body.dataset.strand || '', up = body.dataset.up || '', ROOT = up + '../../';
   // the full-screen link (../player/fullscreen-link.js): the new tab keeps the Critical path / Full chain view and the open grades
   if (window.AwsajFullLink) window.AwsajFullLink.keepKeys([/^awsajPathway:(view|open:)/]);
-  // the two pathways, always one tap apart (Tim, 30 Nov); this page is the Intervention pathway
-  const sw = `<div class="pw-switch" role="group" aria-label="Pathway"><a href="${ROOT}index.html#grade" data-pathway="grade" onclick="try{localStorage.setItem('awsaj_pathway','grade')}catch(e){}"><b>Grade level pathway</b><small>Switch to: today's curriculum, grade by grade</small></a><a aria-current="page" data-pathway="intervention"><b>Intervention pathway ✓</b><small>You are viewing this pathway</small></a></div>`;
-  const top = sw + `<nav class="pw-top"><a class="pw-btn" href="${ROOT}index.html">${ic('home')}Awsaj Math</a>${slug ? `<a class="pw-btn" href="${up}index.html">${ic('prev')}All strands</a>` : ''}</nav>`;
+  // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Awsaj Math / All strands buttons): strandbar.js
+  const top = '';
+  { const sb = document.createElement('script'); sb.src = up + 'strandbar.js'; sb.onload = () => window.AwsajStrandBar && window.AwsajStrandBar.mount({ root: ROOT, up, slug }); document.head.appendChild(sb); }
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
-  Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {
+  Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess, calLoad(ROOT)]).then(([pw, ix, AT]) => {   // calLoad: home/when.js + home/calendar.js first (re-audit 20 Dec)
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
     const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand assessment once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
     const s = slug && pw.strands.find(x => x.id === slug);
