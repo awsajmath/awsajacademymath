@@ -788,9 +788,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const body = document.body, slug = body.dataset.strand || '', up = body.dataset.up || '', ROOT = up + '../../';
   // the full-screen link (../player/fullscreen-link.js): the new tab keeps the Critical path / Full chain view and the open grades
   if (window.AwsajFullLink) window.AwsajFullLink.keepKeys([/^awsajPathway:(view|open:)/]);
-  // the two pathways, always one tap apart (Tim, 30 Nov); this page is the Intervention pathway
-  const sw = `<div class="pw-switch" role="group" aria-label="Pathway"><a href="${ROOT}index.html#grade" data-pathway="grade" onclick="try{localStorage.setItem('awsaj_pathway','grade')}catch(e){}"><b>Grade level pathway</b><small>Switch to: today's curriculum, grade by grade</small></a><a aria-current="page" data-pathway="intervention"><b>Intervention pathway ✓</b><small>You are viewing this pathway</small></a></div>`;
-  const top = sw + `<nav class="pw-top"><a class="pw-btn" href="${ROOT}index.html">${ic('home')}Awsaj Math</a>${slug ? `<a class="pw-btn" href="${up}index.html">${ic('prev')}All strands</a>` : ''}</nav>`;
+  // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Awsaj Math / All strands buttons): strandbar.js
+  const top = '';
+  { const sb = document.createElement('script'); sb.src = up + 'strandbar.js'; sb.onload = () => window.AwsajStrandBar && window.AwsajStrandBar.mount({ root: ROOT, up, slug }); document.head.appendChild(sb); }
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {

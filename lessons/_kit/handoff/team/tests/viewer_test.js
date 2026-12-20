@@ -80,7 +80,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.goto(B + 'lessons/intervention/geometry/'); await p.waitForSelector('.ab3-paper', { timeout: 20000 }); await p.waitForTimeout(500);
   await p.locator('.ab3-paper').first().click(); await p.waitForURL(/view\.html/, { timeout: 10000 }); await p.waitForTimeout(500);
   V = await viewerInfo();
-  ok(/^Back to Geometry/.test(V.back), 'strand page: ' + V.back + ' / ' + V.name);
+  ok(/^Back to (Intervention · )?Geometry/.test(V.back), 'strand page: ' + V.back + ' / ' + V.name);
   await p.click('[data-av-back]'); await p.waitForURL(/intervention\/geometry/); await p.waitForTimeout(1200);
   ok(await p.locator('[data-av-lit]').count() === 1, 'strand page: Back rings the row');
 
