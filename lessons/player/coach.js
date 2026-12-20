@@ -474,6 +474,9 @@
     setInterval(() => ringSheet(false), 400);
     try { if (localStorage.getItem(VK) === 'both' && (L.sheet || L.sheetHtml)) setTimeout(() => setView('both'), 400); } catch (e) { }
     M.ready = true;
+    // wave 3 (Team Flow): the first-visit tour, the End of lesson card, the Lesson | Number Fluency switch
+    if (DIR) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'flow.css'; document.head.appendChild(l);
+      ['tour', 'endlesson', 'nfswitch'].forEach(n => { const sc = document.createElement('script'); sc.src = DIR + n + '.js'; document.body.appendChild(sc); }); }
   })();
   Object.assign(M, { items: ITEMS, rect, open: openMap, close: closeMap, setView, view: curView });
 })();

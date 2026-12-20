@@ -10,6 +10,9 @@ Edit EXCLUDE here, then run --write and commit _config.yml and .assetsignore wit
 --write also rebuilds lessons/bundles/ (one file per lesson from the per-lesson papers, guide3, res and paper_matches
 files, which the site does not publish): after a builder changes those files, run --write and commit lessons/bundles/.
 --check fails while lessons/bundles/ is out of date.
+home/calendar.js (the school calendar for the stand-alone strand pages) is made from index.html by
+lessons/_kit/build_calendar.js (Node + Playwright): --write runs it when the pacing calendar changed, and --check fails
+while home/calendar.js was made from another calendar.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
 import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
@@ -171,6 +174,25 @@ def share_styles(write=True):
     return stale
 
 
+CALENDAR = 'home/calendar.js'
+
+
+def calendar_fresh():
+    """True when home/calendar.js was made from index.html's pacing calendar: its "src" is the sha1 of
+    JSON.stringify(PACING.weekDates) + JSON.stringify(PACING.grades), as lessons/_kit/build_calendar.js computes it."""
+    import base64, gzip, hashlib
+    s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    m = re.search(r'<script id="__data"[^>]*>([\s\S]*?)</script>', s)
+    P = json.loads(gzip.decompress(base64.b64decode(m.group(1).strip())))['PACING']
+    d = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
+    src = hashlib.sha1((d(P['weekDates']) + d(P['grades'])).encode('utf-8')).hexdigest()
+    try:
+        have = re.search(r'"src":"([0-9a-f]{40})"', open(os.path.join(ROOT, CALENDAR), encoding='utf-8').read())
+    except OSError:
+        have = None
+    return bool(have) and have.group(1) == src
+
+
 def published():
     files = subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n')
     return [f for f in files if f and not excluded(f) and os.path.isfile(os.path.join(ROOT, f))]
@@ -193,6 +215,12 @@ def write():
     print(f'moved the style of {len(n)} sheet, extra and assessment pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
     n = bundle(write=True)
     print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
+    if calendar_fresh():
+        print(f'{CALENDAR} already up to date')
+    else:
+        r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_calendar.js')], cwd=ROOT)
+        if r.returncode:
+            print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
 
 
 def check():
@@ -216,6 +244,9 @@ def check():
     stale = bundle(write=False)
     r = not stale
     print(f"{BUNDLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ' files, e.g. ' + stale[0] + '): run publish.py --write and commit'}")
+    ok &= r
+    r = calendar_fresh()
+    print(f"{CALENDAR}: {'up to date' if r else 'OUT OF DATE (the pacing calendar in index.html changed): run node lessons/_kit/build_calendar.js (or publish.py --write) and commit'}")
     ok &= r
     return ok
 

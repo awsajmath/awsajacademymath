@@ -117,7 +117,7 @@
     if (x.k === 'post') return SEQ.kind === 'grade'
       ? `<b>Unit post-assessment · STOP${esc(stw)}</b><span class="t">End of Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>Last day of the unit (${esc(when)}). Give it before the next unit.</small>${nb}`
       : `<b>Rung post-assessment · STOP${esc(stw)}</b><span class="t">End of the ${esc(rungName(x.p))}</span><small>Last day of the rung. Give it before the next rung.</small>${nb}`;
-    if (x.k === 'x') return `<b>CCSS assessment (domain exam)${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
+    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
     return '';
   }
   function label(j) { const x = SEQ.items[j].it; if (x.k === 'l') return lessonOf(x)[1];

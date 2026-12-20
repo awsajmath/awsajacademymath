@@ -567,9 +567,16 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const niceD = x => { if (!okDay(x)) return ''; const d = toD(x); return DW[d.getDay()] + ' ' + d.getDate() + ' ' + MO[d.getMonth()]; };
   // the school days of the year, from the site calendar (PACING.weekDates, in the home app) with My Teaching's rule
   // (home/teaching.js daysOf): a week's days from start to end, a short week only its first "days" days, extra weeks left out
+  // The stand-alone strand pages have no home app: there the calendar comes from home/calendar.js (window.AWSAJ_CAL, made from
+  // index.html by lessons/_kit/build_calendar.js: the school weeks and each grade's domain blocks), loaded once when needed.
+  const siteWeeks = () => { const W = (window.PACING || {}).weekDates; return W && Object.keys(W).length ? W : null; };
+  const calFile = () => (!siteWeeks() && window.AWSAJ_CAL && window.AWSAJ_CAL.weekDates ? window.AWSAJ_CAL : null);
+  let calP = null, calDone = false;
+  const calLoad = root => calP || (calP = new Promise(res => { const sc = document.createElement('script'); sc.src = (root || '') + 'home/calendar.js';
+    sc.onload = sc.onerror = () => { calDone = true; sdMemo = null; res(); }; document.head.appendChild(sc); }));
   let sdMemo = null;
   function schoolDays() {
-    if (sdMemo) return sdMemo; const W = (window.PACING || {}).weekDates; if (!W || !Object.keys(W).length) return null;
+    if (sdMemo) return sdMemo; const W = siteWeeks() || (calFile() || {}).weekDates; if (!W || !Object.keys(W).length) return null;
     const wn = k => parseInt(String(k).replace(/\D/g, ''), 10) || 0, out = [];
     Object.keys(W).filter(k => W[k] && W[k].start && !W[k].extra).sort((a, b) => wn(a) - wn(b)).forEach(k => { const w = W[k], d = [];
       for (let x = toD(w.start), z = toD(w.end || w.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) d.push(ymd(x));
@@ -609,6 +616,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         opt('own', 'My own dates', 'I pick the start and the stop day for this group.', mode === 'own' ? `<span class="pwp-dates"><label>Start <input type="date" data-pw-pace-a value="${esc(okDay(st.a) ? st.a : '')}"></label><label>Stop <input type="date" data-pw-pace-z value="${esc(okDay(st.z) ? st.z : '')}"></label></span>` : '') + '</div>';
       box.innerHTML = head + big + menu;
     };
+    // no site calendar on this page (a stand-alone strand page): load home/calendar.js first, then count
+    if (!siteWeeks() && !calDone) { draw({ wait: true }); calLoad(ctx.root).then(() => countdown(el, el.__pwlCtx || ctx)); return; }
     if (mode === 'own') {
       if (!okDay(st.z)) return draw({ ask: true });
       const a = okDay(st.a) && st.a > t ? st.a : t;
@@ -624,15 +633,30 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // a grade's calendar: the domain blocks of My Teaching's calendar (home/teaching.js view, home/progress.js gradeLists);
     // the stop is the domain assessment day (the block's last school day, or the day the group moved it to)
     const TT = window.AwsajTeaching, PP = window.AwsajProgressPage;
+    // the stop from a grade's domain blocks (L: in calendar order, enrichment left out), the block the group's view is on (vC)
+    // and the group's moved assessment days: as below, with My Teaching's own view
+    const stopOf = (L, vC, moved) => { const i = L.findIndex(x => x.z >= t);
+      if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
+      const C = L[i], ek = typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key, md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
+      draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name), nextLab: 'New strand assessment', next: N ? N.a : '', nextSub: 'start of the next domain' }); };
+    const CF = calFile();
+    if ((!TT || !TT.view || !PP || !PP.loadAll) && CF && CF.grades && schoolDays()) {
+      // home/calendar.js holds the blocks My Teaching's view makes (home/teaching.js calLists) for each grade and pace; the
+      // group (the same My Teaching store, read here) sets the pace, the block it stays on (dom) and moved assessment days
+      const real = g && g.follow === G ? g : null, pace = real && ['Standard', 'Priority', 'Essential'].includes(real.pace) ? real.pace : 'Standard';
+      const all = CF.grades[G + '|' + pace] || []; if (!all.length) return draw({ na: true });
+      let cal = all[0]; all.forEach(x => { if (x.a <= t) cal = x; });   // the block that started last (teaching.js byCalendar)
+      const vC = (real && real.dom && all.find(x => x.id === real.dom)) || cal;
+      return stopOf(all.filter(x => x.kind !== 'enrich'), vC, real && real.moved && typeof real.moved === 'object' ? real.moved : null);
+    }
     if (!TT || !TT.view || !PP || !PP.loadAll || !schoolDays()) return draw({ na: true });
     draw({ wait: true });
     PP.loadAll().then(D => {
       const real = g && g.follow === G && TT.store ? (TT.store.get().groups || []).find(x => x.id === g.id) : null;
       const fake = { id: 'pw-count', name: 'pw', color: '#F6C96A', path: 'grade', grade: G, pace: 'Standard', strand: '', start: '', follow: '', since: t, dom: '', marks: {}, given: {}, moved: {}, keep: {}, stop: {}, ok: {} };
-      const v = TT.view(real || fake, D), L = (v.lists || []).filter(x => x.kind !== 'enrich'), i = L.findIndex(x => x.z >= t);
-      if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
-      const C = L[i], dt = v.C === C ? (v.tests || []).find(x => x.kind === 'domain') : null, stop = dt && okDay(dt.date) ? dt.date : C.z, N = L[i + 1];
-      draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name), nextLab: 'New strand assessment', next: N ? N.a : '', nextSub: 'start of the next domain' });
+      const v = TT.view(real || fake, D), L = (v.lists || []).filter(x => x.kind !== 'enrich'), C = L.find(x => x.z >= t);
+      const dt = C && v.C === C ? (v.tests || []).find(x => x.kind === 'domain') : null;
+      stopOf(L, v.C, dt && C.end && C.end[0] ? { [C.end[0].key]: dt.date } : null);
     }, () => draw({ na: true }));
   }
 

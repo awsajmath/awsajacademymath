@@ -1,0 +1,501 @@
+/* Looks (looks.js; UX wave 3, mockups ux-audit 46 and 46g): Light (as approved), Dark, Soft lavender for the lesson
+   player (the "ly44" layout) and Number Fluency (the in-lesson panel and number-fluency.html). One set of colours per
+   look; every rule below starts with html[data-look=...], so Light stays exactly as it is (except the part names'
+   contrast, fixed for all looks). Gold #F6C96A stays "now" in every look; green = PDF / Paper; purple = Key.
+   The student PDF sheet (.spage) is never recoloured. */
+html[data-look=dark]{--lk-bar:#0E0C0B;--lk-panel:#27221F;--lk-stage:#211D1A;--lk-box:#2E2824;--lk-card:#36302B;--lk-text:#F6EEDC;--lk-mute:#D2C7B4;
+  --lk-line:#4A423C;--lk-edge:#A39887;--lk-blue:#8FB8F0;--lk-bartext:#F6EEDC;--lk-shadow:#000;--lk-soft:#1F3552;color-scheme:dark}
+html[data-look=lavender]{--lk-bar:#3B3594;--lk-panel:#ECE9FF;--lk-stage:#D9D5F6;--lk-box:#fff;--lk-card:#fff;--lk-text:#1B1748;--lk-mute:#433D78;
+  --lk-line:#C9C3EE;--lk-edge:#1B1748;--lk-blue:#3B3594;--lk-bartext:#fff;--lk-shadow:#1B1748;--lk-soft:#E2DEFF}
+html.lk-theming body,html.lk-theming body *{transition:background-color .2s ease,color .2s ease,border-color .2s ease!important}
+
+/* ---------- the A+ colour set (aplus.css --c-*), so everything that already follows it follows the look */
+html.aplus[data-look=dark][data-theme=dark]{--c-bg:#211D1A;--c-stage:#211D1A;--c-panel:#27221F;--c-panel2:#312B27;--c-ink:#F6EEDC;--c-mute:#D2C7B4;--c-line:#4A423C;
+  --c-acc:#8FB8F0;--c-acc-soft:#1F3552;--c-tabbar:#0E0C0B;--c-tabtxt:#F6EEDC;--c-cl:#312B27;--c-lbl:#D2C7B4;--c-tool-h:#0E0C0B;--c-tool-ht:#F6EEDC}
+html.aplus[data-look=lavender]{--c-bg:#D9D5F6;--c-stage:#D9D5F6;--c-panel:#ECE9FF;--c-panel2:#F6F4FF;--c-ink:#1B1748;--c-mute:#433D78;--c-line:#C9C3EE;
+  --c-acc:#3B3594;--c-acc-soft:#E2DEFF;--c-tabbar:#3B3594;--c-tabtxt:#fff;--c-cl:#F6F4FF;--c-lbl:#433D78;--c-tool-h:#3B3594;--c-tool-ht:#fff}
+
+/* ---------- part names: 4.5:1 or more on every parts bar (Light's cream too: the slide colours were 2.6 to 4.4:1) */
+html.ly44 #coachRow #partbar .pb-name{color:color-mix(in srgb,var(--pc) 68%,#000)}
+html.ly44[data-look=lavender] #coachRow #partbar .pb-name{color:color-mix(in srgb,var(--pc) 66%,#100C38)}
+html.ly44[data-look=dark] #coachRow #partbar .pb-name{color:color-mix(in srgb,var(--pc) 50%,#fff)}
+
+/* ---------- top bar, rail, Guide tab bar: the bar colour */
+html.aplus.ly44[data-look=dark] #aphdr,html.aplus.ly44[data-look=lavender] #aphdr,
+html.aplus.ly44[data-look=dark] #apPen.ap-rail,html.aplus.ly44[data-look=lavender] #apPen.ap-rail,
+html.aplus.ly44[data-look=dark] #apTabbar,html.aplus.ly44[data-look=lavender] #apTabbar{background:var(--lk-bar)}
+html.aplus.ly44[data-look=dark] #aphdr .ly-seg,html.aplus.ly44[data-look=lavender] #aphdr .ly-seg{background:var(--lk-bar)}
+html.aplus.ly44[data-look=dark] #aphdr #apBack{background:var(--lk-panel);color:var(--lk-text);border-color:var(--ly-gold);box-shadow:none}
+html.aplus.ly44[data-look=lavender] #aphdr #apBack{box-shadow:3px 3px 0 #15123D;border-color:#fff}
+html.aplus.ly44[data-look=lavender] #aphdr .ly-tb .ap-btn{border-color:rgba(255,255,255,.7)}
+html.aplus.ly44[data-look=dark] #apdeck,html.aplus.ly44[data-look=lavender] #apdeck{border-left-color:var(--lk-bar)}
+html.aplus.ly44[data-look=dark] #apdeck,html.aplus.ly44[data-look=lavender] #apdeck,
+html.aplus.ly44[data-look=dark] #guide,html.aplus.ly44[data-look=lavender] #guide{background:var(--lk-panel)}
+
+/* ---------- the lesson-parts bar */
+html.coach.ly44[data-look=dark] #coachRow,html.coach.ly44[data-look=lavender] #coachRow{background:var(--lk-panel);border-bottom-color:var(--lk-bar)}
+html.ly44[data-look=dark] #coachRow #partbar .pb-lab,html.ly44[data-look=lavender] #coachRow #partbar .pb-lab{color:var(--lk-text)}
+html.coach.ly44[data-look=dark] #coachRow #partbar .pb-part{border-right-color:rgba(246,238,220,.16)}
+html.coach.ly44[data-look=lavender] #coachRow #partbar .pb-part{border-right-color:rgba(27,23,72,.16)}
+html.coach.ly44[data-look=dark] #coachRow #partbar .pb-part.here,html.coach.ly44[data-look=lavender] #coachRow #partbar .pb-part.here{background:var(--lk-card);box-shadow:inset 0 0 0 2px var(--lk-edge)}
+html.ly44[data-look=dark] #coachRow #partbar .pb-dot:not(.f):not(.c){background:var(--lk-panel)}
+html.ly44[data-look=dark] #coachRow #partbar .pb-dot.c{box-shadow:0 0 0 2px var(--lk-panel),0 0 0 4px var(--pc)}
+html.coach.ly44[data-look=dark] #coachRow #partbar .pb-pill,html.coach.ly44[data-look=lavender] #coachRow #partbar .pb-pill{background:var(--lk-card)}
+html.coach.ly44[data-look=dark] #coachRow #partbar .pb-pill{color:#7FD08A;border-color:#5FB86B}
+html.coach.ly44[data-look=dark] #coachRow #partbar .pb-pill.pk-practice{color:#C9B6F5;border-color:#A68BE8}
+html.ly44[data-look=dark] #coachRow #partbar .pb-pill small,html.ly44[data-look=lavender] #coachRow #partbar .pb-pill small{color:var(--lk-text)}
+html.ly44[data-look=dark] #coachRow :is(#stChip,#coachChip,#coachTopT),html.ly44[data-look=lavender] #coachRow :is(#stChip,#coachChip,#coachTopT){background:var(--lk-card);border-color:var(--lk-edge);color:var(--lk-text)}
+html.ly44[data-look=dark] #coachChip .ch-k,html.ly44[data-look=lavender] #coachChip .ch-k{color:var(--lk-mute)}
+html.ly44[data-look=dark] #coachChip .ch-line{background:#4A423C}
+
+/* ---------- the slide stage; the slide stays white unless Dark + "Match the look" */
+html.aplus[data-look=dark] body,html.aplus[data-look=lavender] body{background:var(--lk-stage)}
+html.aplus[data-look=dark][data-slides=match] #stage{filter:invert(1) hue-rotate(180deg)}
+html.aplus[data-look=dark][data-slides=match] #stage :is(img,video,.coin,.note,svg.aclock,.clock svg,.bn,.money){filter:invert(1) hue-rotate(180deg)}
+html.aplus[data-look] .spage{filter:none!important}
+
+/* ---------- the Guide (all boxes) and the Support tab */
+html.ly44[data-look=dark] #guide :is(.g3moretools,.g3matw),html.ly44[data-look=dark] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=dark] #guide .gbest-top{background:var(--lk-box)!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
+html.ly44[data-look=lavender] #guide :is(.g3moretools,.g3matw),html.ly44[data-look=lavender] #guide :is(.g3teach,.g3lesson),html.ly44[data-look=lavender] #guide .gbest-top{background:#fff!important;border-color:var(--lk-edge)!important;color:var(--lk-text)}
+html.ly44[data-look=dark] #guide :is(.g3moretools .g3mth,.g3teach>.g3gh2,.g3lesson>.g3gh2,.g3besth),html.ly44[data-look=lavender] #guide :is(.g3moretools .g3mth,.g3teach>.g3gh2,.g3lesson>.g3gh2,.g3besth){background:var(--lk-bar)!important;border-color:var(--lk-bar)!important}
+html.ly44[data-look=dark] #guide .g3besth,html.ly44[data-look=dark] #guide .gbest-top{border-color:var(--lk-edge)!important}
+html.ly44[data-look=dark] #guide .g3teach :is(.g3l,.g3idea,.g3stepsec){background:var(--lk-box)}
+html.ly44[data-look=lavender] #guide .g3teach :is(.g3l,.g3idea,.g3stepsec){background:#fff}
+html.ly44[data-look=dark] #guide .g3matw .g3mat,html.ly44[data-look=dark] #guide .g3matw .g3mat b{color:var(--lk-text)}
+html.ly44[data-look=dark] #guide .g3moretools{color:var(--lk-text)}
+
+/* ---------- bottom bar */
+html.ly44[data-look=dark] #lyBot,html.ly44[data-look=lavender] #lyBot{background:var(--lk-bar);border-top-color:var(--lk-bar)}
+html.ly44[data-look=dark] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=dark] #lyBot .ly-unit:not(.on),html.ly44[data-look=dark] #lyBot #coachBarF{background:var(--lk-panel)!important;color:var(--lk-text)!important;border-color:var(--lk-edge)!important}
+html.ly44[data-look=lavender] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=lavender] #lyBot .ly-unit:not(.on),html.ly44[data-look=lavender] #lyBot #coachBarF{background:#fff!important;color:var(--lk-text)!important;border-color:#fff!important}
+html.ly44[data-look=dark] #lyBot :is([data-sb="back"],[data-sb="next"]),html.ly44[data-look=lavender] #lyBot :is([data-sb="back"],[data-sb="next"]){box-shadow:none!important}
+html.ly44[data-look=dark] #lyBot [data-sb="next"],html.ly44[data-look=lavender] #lyBot [data-sb="next"]{border-color:var(--ly-gold)!important}
+html.ly44[data-look=dark] #lyBot #sbCount,html.ly44[data-look=lavender] #lyBot #sbCount{color:var(--lk-bartext)}
+html.ly44[data-look=dark] #lyBot #sbCount small,html.ly44[data-look=dark] #lyBot .ly-this,html.ly44[data-look=dark] #lyBot .ly-ut small{color:#D2C7B4}
+html.ly44[data-look=lavender] #lyBot #sbCount small,html.ly44[data-look=lavender] #lyBot .ly-this{color:#E4E0FF}
+html.ly44[data-look=lavender] #lyBot .ly-ut small{color:var(--lk-mute)}
+html.ly44[data-look=dark] #lyBot .ly-ut small{color:var(--lk-mute)}
+
+/* ---------- pop-ups: More, Unit, How this works, the pacing pop-up */
+html[data-look=dark] #sbMore{background:var(--lk-panel);color:var(--lk-text);box-shadow:0 12px 40px rgba(0,0,0,.6);border:2px solid var(--lk-edge)}
+html[data-look=lavender] #sbMore{background:var(--lk-panel);color:var(--lk-text);border:2px solid var(--lk-bar)}
+html[data-look=dark] #sbMore .sb-gh,html[data-look=lavender] #sbMore .sb-gh{color:var(--lk-mute)}
+html[data-look=dark] #sbMore .sb-mi{background:var(--lk-card);border-color:var(--lk-line)}
+html[data-look=lavender] #sbMore .sb-mi{background:#fff;border-color:var(--lk-line)}
+html[data-look=dark] #sbMore .sb-mb:hover:not(:disabled){background:#433A34}
+html[data-look=lavender] #sbMore .sb-mb:hover:not(:disabled){background:var(--lk-soft)}
+html[data-look=dark] #sbMore .sb-mb.on{background:#1F3552;color:var(--lk-blue)}
+html[data-look=lavender] #sbMore .sb-mb.on{background:var(--lk-soft);color:var(--lk-bar)}
+html[data-look=dark] #sbMore .sb-pin{border-left-color:var(--lk-line);color:#A39887}
+html[data-look=lavender] #sbMore .sb-pin{border-left-color:var(--lk-line);color:#6B66A0}
+html[data-look=dark] #sbMore .sb-pin.on{background:#3E6CA8;color:#fff}
+html[data-look=lavender] #sbMore .sb-pin.on{background:var(--lk-bar);color:#fff}
+html[data-look=dark] #sbMore :is(.sb-sz,.sb-reset){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-line)}
+html[data-look=dark] #sbMore .sb-foot{color:var(--lk-mute);border-color:var(--lk-line)}
+html[data-look=lavender] #sbMore .sb-foot{color:var(--lk-mute)}
+html[data-look=dark] #sbMore .sb-sw{border-color:var(--lk-panel)}
+
+html[data-look=dark] .ly-unitpop,html[data-look=lavender] .ly-unitpop{background:var(--lk-panel);border-color:var(--lk-edge);box-shadow:6px 6px 0 var(--lk-shadow)}
+html[data-look=dark] .ly-unitpop .ly-uph,html[data-look=lavender] .ly-unitpop .ly-uph{background:var(--lk-bar)}
+html.ly44[data-look=dark] .ly-unitpop #seqbar,html.ly44[data-look=lavender] .ly-unitpop #seqbar{background:var(--lk-panel);color:var(--lk-text)}
+html[data-look=dark] .ly-map .ly-mh{background:var(--lk-panel);color:var(--lk-text);border-color:var(--lk-edge);box-shadow:6px 6px 0 #000}
+html[data-look=lavender] .ly-map .ly-mh{background:var(--lk-panel);color:var(--lk-text);border-color:var(--lk-bar);box-shadow:6px 6px 0 var(--lk-bar)}
+html[data-look=lavender] .ly-map .ly-ml{background:var(--lk-bar);box-shadow:3px 3px 0 #15123D}
+html[data-look=lavender] .ly-map .ly-mb{box-shadow:0 0 0 2px var(--lk-bar),inset 0 0 0 2px var(--lk-bar)}
+html[data-look=dark] #coachPop{background:var(--lk-panel);color:var(--lk-text)}
+html[data-look=lavender] #coachPop{background:#fff;color:var(--lk-text)}
+
+/* ---------- Both: the slide and the student sheet; the sheet's frame follows, its pages stay white */
+html.aplus.ly44.ly-both[data-look=dark] #sheet,html.aplus.ly44.ly-both[data-look=lavender] #sheet{background:var(--lk-stage)!important;border-left-color:var(--lk-bar)!important}
+html.aplus[data-look=dark] #sheet,html.aplus[data-look=lavender] #sheet{background:var(--lk-stage)}
+
+/* ---------- the Look block in More (and number-fluency.html) */
+.lk-menu{margin:0 0 10px;padding:0 0 10px;border-bottom:2px solid #e1e3e8}
+html[data-look=dark] .lk-menu{border-bottom-color:var(--lk-line)}
+html[data-look=lavender] .lk-menu{border-bottom-color:var(--lk-line)}
+.lk-h{font:700 12px/1 'JetBrains Mono',ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#5b6170;margin:2px 4px 6px}
+html[data-look=dark] .lk-h{color:var(--lk-mute)}html[data-look=lavender] .lk-h{color:var(--lk-mute)}
+.lk-seg{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid #1A1614;border-radius:8px;overflow:hidden;background:#fff}
+.lk-seg.lk-two{grid-template-columns:1fr 1fr}
+.lk-seg button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:0 10px;border:0;border-left:2px solid #1A1614;background:transparent;color:#1A1614;font:800 15px/1 Archivo,Lexend,'Segoe UI',sans-serif;cursor:pointer}
+.lk-seg button:first-child{border-left:0}
+.lk-seg button svg{width:19px;height:19px;flex:none}
+.lk-seg button:hover:not(.on){background:#F6EEDC}
+.lk-seg button.on{background:#F6C96A;color:#1A1614}
+.lk-seg button:focus-visible{outline:3px solid #1F4E8C;outline-offset:-4px}
+html[data-look=dark] .lk-seg{background:var(--lk-card);border-color:var(--lk-edge)}
+html[data-look=dark] .lk-seg button{color:var(--lk-text);border-left-color:var(--lk-edge)}
+html[data-look=dark] .lk-seg button:hover:not(.on){background:#433A34}
+html[data-look=lavender] .lk-seg{border-color:var(--lk-bar)}
+html[data-look=lavender] .lk-seg button{color:var(--lk-text);border-left-color:var(--lk-bar)}
+html[data-look=lavender] .lk-seg button:hover:not(.on){background:var(--lk-soft)}
+.lk-seg button.on,html[data-look] .lk-seg button.on{background:#F6C96A;color:#1A1614}
+.lk-slides{margin-top:10px}.lk-slides[hidden]{display:none}
+.lk-note{display:flex;align-items:center;gap:8px;margin:8px 4px 0;font:500 13px/1.3 Lexend,'Segoe UI',sans-serif;color:#4a4f5c}
+.lk-note svg{width:16px;height:16px;flex:none}
+html[data-look=dark] .lk-note{color:var(--lk-mute)}html[data-look=lavender] .lk-note{color:var(--lk-mute)}
+.lk-inline{display:inline-flex;align-items:center;gap:10px}
+.lk-inline .lk-h{margin:0}
+.lk-inline .lk-seg button{min-height:40px;font-size:14px;padding:0 10px}
+
+/* ---------- small fixes found on the screen */
+html.aplus.ly44[data-look=dark] #aphdr #apRes:not(.on){border-color:rgba(246,238,220,.75);color:#fff}
+html.ly44[data-look=dark] #guide .g3t-stu .tws-stu{background:transparent;color:var(--lk-text)}
+html.ly44[data-look=dark] #guide .g3t-point .tws-pt{background:transparent;color:var(--lk-text)}
+html.ly44[data-look=dark] #lyBot .ly-unit.on .ly-ut small{color:#4a423b}
+html.ly44[data-look=dark] #guide .g3it{color:var(--lk-text)}
+html[data-look=dark] :is(#guide,#apSupport) .g3tsh{color:#8FB8F0}
+html[data-look=dark] :is(#guide,#apSupport) .g3t-watch .g3tsh{color:#FFB060}
+html[data-look=dark] :is(#guide,#apSupport) .g3-ss p,html[data-look=dark] :is(#guide,#apSupport) .g3-ss .st-key{color:var(--lk-text)}
+html[data-look=dark] :is(#guide,#apSupport) .g3-ss .st-n{color:#8FB8F0}
+html[data-look=dark] :is(#guide,#apSupport) .g3-ss small{color:var(--lk-mute)}
+
+/* ---------- number-fluency.html in Soft lavender (Dark is generated below) */
+html[data-look=lavender][data-nf=home]{--bg:#ECE9FF;--cream:#F6F4FF;--line:#C9C3EE;--line-2:#B7AFE6;--ink:#1B1748;--ink-2:#2E2966;--ink-3:#433D78}
+html[data-look=lavender][data-nf=home] #nfTop{background:#fff}
+html[data-look=lavender][data-nf=home] :is(.pb,.dh,.tb.dark,.bolt,.logo i,.pb2.black,.chip.k,.chip.f,.mark button,dialog .dcl button,.seg button.on){background:#3B3594}
+html[data-look=lavender][data-nf=home] :is(.poster,.door,dialog){box-shadow:6px 6px 0 #1B1748}
+html[data-look=lavender][data-nf=home] .older{background:#E2DEFF}
+html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
+
+/* @generated by lessons/_kit/build_looks.py: begin */
+/* Number Fluency panel and board (numfluency.js; only inside its shadow root #nfRoot) */
+:host([data-look=dark]) .nf{background:#27221F;color:#F6EEDC}
+:host([data-look=dark]) .nf .fnav{background:#36302B;border-bottom:1px solid #5A5048}
+:host([data-look=dark]) .nf .strip{border:1px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .t{border-right:1px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .t b{color:#F6EEDC}
+:host([data-look=dark]) .nf .t small{color:#D2C7B4}
+:host([data-look=dark]) .nf .t.on{background:#242A35}
+:host([data-look=dark]) .nf .t.on b{color:#8FB8F0}
+:host([data-look=dark]) .nf .b{border:2px solid #5A5048;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .b:hover{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .b.pri{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .b.on{background:#242A35;border-color:#8FB8F0}
+:host([data-look=dark]) .nf .card{background:#36302B;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .kick{color:#D2C7B4}
+:host([data-look=dark]) .nf .sub{color:#D2C7B4}
+:host([data-look=dark]) .nf .n.todo{background:#36302B;color:#8FB8F0;box-shadow:inset 0 0 0 2.5px #8FB8F0}
+:host([data-look=dark]) .nf .n.miss{background:#36302B;color:#FFC870}
+:host([data-look=dark]) .nf .n.off{background:#36302B;color:#D2C7B4;box-shadow:inset 0 0 0 2px #5A5048}
+:host([data-look=dark]) .nf .chip.pl{background:#27221F;color:#F6EEDC;border:1.5px solid #5A5048}
+:host([data-look=dark]) .nf .ab{border:3px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .ab i{color:#8FB8F0}
+:host([data-look=dark]) .nf .dots{border:3px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .dots i{border:2px solid #A39887}
+:host([data-look=dark]) .nf .tf{border:3px solid #A39887}
+:host([data-look=dark]) .nf .tf i{border:1.5px solid #A39887}
+:host([data-look=dark]) .nf .tf i b{border:2px solid #A39887}
+:host([data-look=dark]) .nf .seg{background:#27221F}
+:host([data-look=dark]) .nf .seg button{color:#F6EEDC}
+:host([data-look=dark]) .nf .seg button.on{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .lab{color:#D2C7B4}
+:host([data-look=dark]) .nf .sw{border-bottom:1px solid #5A5048}
+:host([data-look=dark]) .nf .sw small{color:#D2C7B4}
+:host([data-look=dark]) .nf .tog{background:#5A5048}
+:host([data-look=dark]) .nf .tog::after{background:#36302B}
+:host([data-look=dark]) .nf .tabs{background:#0E0C0B}
+:host([data-look=dark]) .nf .tabs .tb{color:#F6EEDC}
+:host([data-look=dark]) .nf .tabs .tb.on{background:#36302B;color:#F6EEDC;box-shadow:inset 0 3px 0 #8FB8F0}
+:host([data-look=dark]) .nf .tabs .tb small{color:#D2C7B4}
+:host([data-look=dark]) .nf .tabpanel{background:#36302B}
+:host([data-look=dark]) .nf .row{background:#242A35;border:2px solid #5A5048;color:#F6EEDC}
+:host([data-look=dark]) .nf .row.on{background:#18301E}
+:host([data-look=dark]) .nf .row small{color:#D2C7B4}
+:host([data-look=dark]) .nf .cb{border:2px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .cb.on{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .ex{color:#F6EEDC}
+:host([data-look=dark]) .nf .mixrow{border:2px solid #5A5048;background:#242A35}
+:host([data-look=dark]) .nf .mixrow .ex{background:#36302B;border:2px solid #8FB8F0}
+:host([data-look=dark]) .nf .pick{border:2px solid #5A5048}
+:host([data-look=dark]) .nf .pick small{color:#D2C7B4}
+:host([data-look=dark]) .nf .playbox{background:#242A35;border-left:6px solid #8FB8F0}
+:host([data-look=dark]) .nf .playbox .gh{color:#8FB8F0}
+:host([data-look=dark]) .nf .printbox{background:#18301E}
+:host([data-look=dark]) .nf .printbox .gh{color:#86D9A0}
+:host([data-look=dark]) .nf .big.w{background:#36302B;color:#F6EEDC;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .big.w small{color:#D2C7B4}
+:host([data-look=dark]) .nf .top{background:#36302B;border-bottom:1px solid #5A5048}
+:host([data-look=dark]) .nf .top .ttl small{color:#D2C7B4}
+:host([data-look=dark]) .nf .pc{background:#36302B;border:2px solid #8FB8F0}
+:host([data-look=dark]) .nf .pc .sk{color:#8FB8F0}
+:host([data-look=dark]) .nf .pc .bigf{color:#F6EEDC}
+:host([data-look=dark]) .nf .pc .ans{color:#8FB8F0}
+:host([data-look=dark]) .nf .thumbs .no{background:#36302B}
+:host([data-look=dark]) .nf .tstrip{background:#36302B;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .tbar{background:#27221F}
+:host([data-look=dark]) .nf .tstrip .meta{color:#D2C7B4}
+:host([data-look=dark]) .nf .tstrip .sa{border-left:1px solid #5A5048;color:#D2C7B4}
+:host([data-look=dark]) .nf .tstrip .sa b{color:#F6EEDC}
+:host([data-look=dark]) .nf .count{color:#8FB8F0}
+:host([data-look=dark]) .nf .box{background:#36302B;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .box small{color:#D2C7B4}
+:host([data-look=dark]) .nf .box.on{border-color:#8FB8F0;background:#242A35}
+:host([data-look=dark]) .nf .score{color:#8FB8F0}
+:host([data-look=dark]) .nf .goal.met{background:#18301E;color:#86D9A0}
+:host([data-look=dark]) .nf .goal.not{background:#3A2F14;color:#FFC870}
+:host([data-look=dark]) .nf .mlist div{border:2px solid #5A5048}
+:host([data-look=dark]) .nf .seat{color:#8FB8F0;background:#242A35}
+:host([data-look=dark]) .nf .rec{border:2px solid #5A5048;background:#242A35}
+:host([data-look=dark]) .nf .rec small{color:#D2C7B4}
+:host([data-look=dark]) .nf .rec.on{border-color:#8FB8F0;background:#242A35}
+:host([data-look=dark]) .nf .pq .b small{color:#D2C7B4}
+:host([data-look=dark]) .nf .lnk{color:#8FB8F0}
+:host([data-look=dark]) .nf .ptile{border:2px solid #5A5048;background:#242A35}
+:host([data-look=dark]) .nf .ptile small{color:#D2C7B4}
+:host([data-look=dark]) .nf .ptile.on{border-color:#8FB8F0;background:#242A35;box-shadow:0 0 0 2px #8FB8F0 inset}
+:host([data-look=dark]) .nf .ptile.off{background:#27221F}
+:host([data-look=dark]) .nf .ptile .sk{background:#36302B;border:1.5px solid #5A5048}
+:host([data-look=dark]) .nf .ptile .sk.nod u{border:3px dotted #8FB8F0;color:#F6EEDC}
+:host([data-look=dark]) .nf .mcode{border:3px solid #8FB8F0;background:#242A35;color:#F6EEDC}
+:host([data-look=dark]) .nf .mfound{border:2px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .mfound span{color:#F6EEDC}
+:host([data-look=dark]) .nf .mfound.ok{background:#18301E;border-color:#5A5048}
+:host([data-look=dark]) .nf .mfound.ok b{color:#86D9A0}
+:host([data-look=dark]) .nf .mfound.bad{background:#3A1E1E;border-color:#5A5048}
+:host([data-look=dark]) .nf .mfound.bad b{color:#FF8A80}
+:host([data-look=dark]) .nf .mchip{background:#3A2F14;border:2px solid #5A5048;color:#FFC870}
+:host([data-look=dark]) .nf .mprog .tbar{background:#242A35}
+:host([data-look=dark]) .nf .sup{background:#242A35;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .spw small{color:#8FB8F0}
+:host([data-look=dark]) .nf .sst{color:#F6EEDC}
+:host([data-look=dark]) .nf .secho{color:#8FB8F0}
+:host([data-look=dark]) .nf .stf{border:3px solid #A39887}
+:host([data-look=dark]) .nf .stf i{background:#36302B}
+:host([data-look=dark]) .nf .pgwrap{background:#27221F}
+:host([data-look=dark]) .nf .pgf{background:#36302B}
+:host([data-look=dark]) .nf .pgside{background:#36302B;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .fb .bf{color:#F6EEDC}
+:host([data-look=dark]) .nf .fb.on{background:#18301E}
+:host([data-look=dark]) .nf .fb.on .ab i{color:#FF8A80}
+:host([data-look=dark]) .nf .cgo{color:#8FB8F0}
+:host([data-look=dark]) .nf .ctl{border:2px solid #5A5048;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .ctl small{color:#D2C7B4}
+:host([data-look=dark]) .nf .ctl.now{border-color:#A39887;color:#1A1614}
+:host([data-look=dark]) .nf .ctl.todo{color:#D2C7B4}
+:host([data-look=dark]) .nf .ctl.cr b{color:#D2C7B4}
+:host([data-look=dark]) .nf .ctl.cr.on b{color:#FF8A80}
+:host([data-look=dark]) .nf .ctl.cr.now{background:#3A2F14}
+:host([data-look=dark]) .nf .cbig{color:#8FB8F0}
+:host([data-look=dark]) .nf .csay{color:#F6EEDC}
+:host([data-look=dark]) .nf .stf b.o{border:2.5px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .scard .kick{color:#8FB8F0}
+:host([data-look=dark]) .nf .snm{color:#F6EEDC}
+:host([data-look=dark]) .nf .srow{color:#F6EEDC}
+:host([data-look=dark]) .nf .srow b{color:#8FB8F0}
+:host([data-look=dark]) .nf .sln{color:#F6EEDC}
+:host([data-look=dark]) .nf .n.back{background:#3A2F14;color:#FFC870}
+:host([data-look=dark]) .nf .again{background:#3A2F14;color:#FFC870;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .bigc{background:#36302B}
+:host([data-look=dark]) .nf .bigp small{color:#8FB8F0}
+:host([data-look=dark]) .nf .bpic small{color:#8FB8F0}
+:host([data-look=dark]) .nf .echo{background:#36302B;border:3px solid #8FB8F0}
+:host([data-look=dark]) .nf .echo .kick{color:#8FB8F0}
+:host([data-look=dark]) .nf .esub{color:#F6EEDC}
+:host([data-look=dark]) .nf .el{color:#F6EEDC}
+:host([data-look=dark]) .nf .el b{color:#8FB8F0}
+:host([data-look=dark]) .nf .el.on{background:#3A2F14}
+:host([data-look=dark]) .step{border:1.5px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .step button{background:#242A35;color:#8FB8F0}
+:host([data-look=dark]) .kstrip{background:#242A35;border:1.5px solid #5A5048}
+:host([data-look=dark]) .kstrip small{color:#D2C7B4}
+:host([data-look=dark]) .kp{background:#36302B;border:1.5px solid #5A5048}
+:host([data-look=dark]) .kmore{color:#D2C7B4}
+:host([data-look=dark]) .b.psave{border:2px solid #8FB8F0;color:#8FB8F0}
+:host([data-look=dark]) .b.pri{border-color:#8FB8F0}
+:host([data-look=dark]) .msf{color:#F6EEDC}
+:host([data-look=dark]) .msf .ic{color:#8FB8F0}
+:host([data-look=dark]) .msf em{color:#D2C7B4;background:#242A35}
+:host([data-look=dark]) .msf.on{background:#242A35;border-color:#8FB8F0}
+:host([data-look=dark]) .msf.add{color:#8FB8F0;border:1.5px dashed #5A5048}
+:host([data-look=dark]) .msfold,:host([data-look=dark]) .svname,:host([data-look=dark]) .svnew{border:2px solid #5A5048}
+:host([data-look=dark]) .mssep{color:#D2C7B4}
+:host([data-look=dark]) .msi{border:1.5px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .msth{background:#36302B;border:1.5px solid #5A5048}
+:host([data-look=dark]) .msth.nd u{color:#1A1614}
+:host([data-look=dark]) .msi .t small{color:#D2C7B4}
+:host([data-look=dark]) .mscd{background:#3A2F14;border:1.5px solid #5A5048;color:#F6EEDC}
+:host([data-look=dark]) .msib{border:1.5px solid #5A5048;background:#36302B;color:#8FB8F0}
+:host([data-look=dark]) .msmove{border:1.5px solid #5A5048;color:#F6EEDC;background:#36302B}
+:host([data-look=dark]) .svdlg{background:#36302B}
+:host([data-look=dark]) .svdlg h3 .ic{color:#8FB8F0}
+:host([data-look=dark]) .fc{border:1.5px solid #5A5048;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .fc .ic{color:#8FB8F0}
+:host([data-look=dark]) .fc.on{background:#242A35;border-color:#8FB8F0;box-shadow:inset 0 0 0 1px #8FB8F0}
+:host([data-look=dark]) .fc.add{color:#8FB8F0}
+:host([data-look=dark]) .msets button{border:1.5px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .msets button.on{border-color:#8FB8F0}
+:host([data-look=dark]) .qmpv{border:1px solid #5A5048;background:#27221F}
+:host([data-look=dark]) .qmf{background:#36302B}
+:host([data-look=dark]) .qmb .big.on{border-color:#8FB8F0;box-shadow:0 0 0 3px #8FB8F0 inset}
+:host([data-look=dark]) .cgbar{background:#3A2F14;border:1.5px solid #5A5048}
+:host([data-look=dark]) .cgbar .cgbest{color:#D2C7B4}
+:host([data-look=dark]) .cgmsg{background:#36302B}
+:host([data-look=dark]) .cgmsg b{color:#8FB8F0}
+:host([data-look=dark]) .cgmsg span{color:#F6EEDC}
+:host([data-look=dark]) .nf .rd{background:#27221F;border:3px solid #A39887;box-shadow:6px 6px 0 #000}
+:host([data-look=dark]) .nf .rdh{border-bottom:3px solid #A39887;color:#1A1614}
+:host([data-look=dark]) .nf .rddot small{color:#D2C7B4}
+:host([data-look=dark]) .nf .rddot.done .rdc{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdln.on{background:#36302B}
+:host([data-look=dark]) .nf .rdfoot{border-top:2px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .rdbk{border:3px solid #A39887;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdnx{border:3px solid #A39887}
+:host([data-look=dark]) .nf .rdtoday{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdtoday .ic{fill:#F6EEDC}
+:host([data-look=dark]) .nf .rdsave{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdq p{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdnum{border:3px solid #A39887}
+:host([data-look=dark]) .nf .rdp{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdtile{background:#36302B;border:3px solid #5A5048;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdtile:hover{border-color:#A39887}
+:host([data-look=dark]) .nf .rdtile.on{background:#3A2F14;border-color:#A39887;box-shadow:5px 5px 0 #000}
+:host([data-look=dark]) .nf .rdtile>small{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdchain{color:#D2C7B4}
+:host([data-look=dark]) .nf .rdchain i{border:2px solid #A39887;color:#F6EEDC;background:#36302B}
+:host([data-look=dark]) .nf .rdchain i:last-child{color:#1A1614}
+:host([data-look=dark]) .nf .rdstairs i{border:2px solid #A39887}
+:host([data-look=dark]) .nf .rdmore{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdlnk{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdlnk.on{color:#1A1614}
+:host([data-look=dark]) .nf .rdready{border:3px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .rdlbl{color:#D2C7B4}
+:host([data-look=dark]) .nf .rdsent>span{color:#D2C7B4}
+:host([data-look=dark]) .nf .rdpart{border:3px solid #A39887;background:#36302B;color:#F6EEDC;box-shadow:3px 3px 0 #000}
+:host([data-look=dark]) .nf .rdstart .ic{fill:#F6EEDC}
+:host([data-look=dark]) .nf .rdrecent{border:2px dashed #5A5048;background:#3A2F14}
+:host([data-look=dark]) .nf .rdrc{border:2px solid #A39887;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdrc em{background:#27221F}
+:host([data-look=dark]) .nf .rdrc.on{color:#1A1614}
+:host([data-look=dark]) .nf .rdtray{border-top:3px solid #A39887}
+:host([data-look=dark]) .nf .rdchip button{border:2px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .rdup{border:2px solid #A39887;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdkind{background:#36302B;border:3px solid #5A5048;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdkind:hover{border-color:#A39887}
+:host([data-look=dark]) .nf .rdkx{color:#8FB8F0}
+:host([data-look=dark]) .nf .rdkind small{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdkh i{border:2px solid #A39887}
+:host([data-look=dark]) .nf .rdkh small{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdglbl{color:#F6EEDC;border-bottom:2px solid #A39887}
+:host([data-look=dark]) .nf .rdglbl small{color:#D2C7B4}
+:host([data-look=dark]) .nf .rdrow,:host([data-look=dark]) .nf .rdwhole{background:#36302B;border:2px solid #5A5048;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdrow:hover,:host([data-look=dark]) .nf .rdwhole:hover{border-color:#A39887}
+:host([data-look=dark]) .nf .rdrow.on,:host([data-look=dark]) .nf .rdwhole.on{background:#3A2F14;border:3px solid #A39887}
+:host([data-look=dark]) .nf .rdcb{border:2.5px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .rdex{color:#8FB8F0}
+:host([data-look=dark]) .nf .rdg{background:#27221F}
+:host([data-look=dark]) .nf .rdwhole{border:3px solid #A39887;box-shadow:4px 4px 0 #000;color:#1A1614}
+:host([data-look=dark]) .nf .rdfold{border:2px solid #5A5048;background:#27221F}
+:host([data-look=dark]) .nf .rdgp{border:1.5px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .rdpills button{border:2px solid #5A5048;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdpills button.on{border:3px solid #A39887;color:#1A1614}
+:host([data-look=dark]) .nf .rdlad{border-bottom:3px solid #A39887}
+:host([data-look=dark]) .nf .rdbar{border:2.5px solid #A39887}
+:host([data-look=dark]) .nf .rdbar b{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdbar:hover{outline:3px solid #A39887}
+:host([data-look=dark]) .nf .rdstar .ic{stroke:#F6EEDC}
+:host([data-look=dark]) .nf .rdkeys i{border:1.5px solid #A39887}
+:host([data-look=dark]) .nf .rdkeys small{color:#D2C7B4}
+:host([data-look=dark]) .nf .rdextra{border:3px solid #A39887;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdextra small{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdgo{border:3px solid #A39887;box-shadow:4px 4px 0 #000}
+:host([data-look=dark]) .nf .rdgo .ic{fill:#F6EEDC}
+:host([data-look=dark]) .nf .rdgo small{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdstep{border:3px solid #A39887;background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .rdstep small{color:#D2C7B4}
+/* hand-made, after the generated rules */
+:host([data-look=dark]) .nf .fnav,:host([data-look=dark]) .nf .top{background:#0E0C0B;border-bottom-color:#0E0C0B;color:#F6EEDC}
+:host([data-look=dark]) .nf .top .ttl small{color:#D2C7B4}
+:host([data-look=dark]) .nf .pc,:host([data-look=dark]) .nf .echo,:host([data-look=dark]) .nf .bigc{background:#211D1A}
+:host([data-look=dark]) .nf .pc{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .pc .bigf,:host([data-look=dark]) .nf .fb .bf,:host([data-look=dark]) .nf .snm,:host([data-look=dark]) .nf .srow,:host([data-look=dark]) .nf .el,:host([data-look=dark]) .nf .sst{color:#F6EEDC}
+:host([data-look=dark]) .nf .n:not(.todo):not(.off):not(.miss):not(.done):not(.back){background:#8FB8F0;color:#0E0C0B}
+:host([data-look=dark]) .nf .tbar{background:#3A332E}
+:host([data-look=dark]) .nf .tbar i{background:#8FB8F0}
+:host([data-look=dark]) .nf .go,:host([data-look=dark]) .nf .big:not(.w),:host([data-look=dark]) .nf .cst,:host([data-look=dark]) .nf .cgo{background:#3567AD}
+:host([data-look=dark]) .nf .count,:host([data-look=dark]) .nf .score,:host([data-look=dark]) .nf .cbig{color:#8FB8F0}
+:host([data-look=dark]) .nf .playbox{background:#1F2A3A;border-left-color:#8FB8F0}
+:host([data-look=dark]) .nf .playbox .gh{color:#8FB8F0}
+:host([data-look=dark]) .nf .printbox{background:#18301E;border-left-color:#5FB86B}
+:host([data-look=dark]) .nf .printbox .gh{color:#86D9A0}
+:host([data-look=dark]) .nf .rdgo,:host([data-look=dark]) .nf .rdgo small{color:#1A1614}
+:host([data-look=dark]) .nf .rdh .rdt,:host([data-look=dark]) .nf .rdh{color:#1A1614}
+:host([data-look=dark]) .nf .rd{box-shadow:6px 6px 0 #000;border-color:#A39887}
+:host([data-look=dark]) .nf .paused{background:rgba(33,29,26,.92)}
+:host([data-look=dark]) .nf [style*="color:#1C2733"]{color:#F6EEDC!important}
+:host([data-look=dark]) .nf [style*="color:#0D47A1"]{color:#8FB8F0!important}
+:host([data-look=dark]) .nf [style*="color:#55606C"]{color:#D2C7B4!important}
+:host([data-look=dark]) .nf [style*="color:#7A4A00"]{color:#FFC870!important}
+:host([data-look=dark]) .nf [style*="background:#FFF4DC"]{background:#3A2F14!important;color:#FFC870!important;border-color:#6B5520!important}
+:host([data-look=lavender]) .nf{--bg:#ECE9FF;--tabbar:#D9D5F6;--soft:#E2DEFF;--line:#C9C3EE;--rdcream:#F6F4FF;--rdink:#1B1748;--ink:#1B1748;--mute:#433D78;--lbl:#433D78}
+:host([data-look=lavender]) .nf .fnav,:host([data-look=lavender]) .nf .top{background:#3B3594;border-bottom-color:#3B3594}
+:host([data-look=lavender]) .nf .top .ttl b{color:#fff}
+:host([data-look=lavender]) .nf .top .ttl small{color:#E4E0FF}
+:host([data-look=lavender]) .nf .stage{background:#D9D5F6}
+:host([data-look=lavender]) .nf .pc{border-color:#3B3594}
+:host([data-look=lavender]) .nf .tbar i{background:#3B3594}
+:host([data-look=lavender]) .nf .tbar{background:#E2DEFF}
+:host([data-look=lavender]) .nf .n:not(.todo):not(.off):not(.miss):not(.done):not(.back){background:#3B3594}
+:host([data-look=lavender]) .nf .playbox{background:#E2DEFF;border-left-color:#3B3594}
+:host([data-look=lavender]) .nf .playbox .gh{color:#3B3594}
+:host([data-look=lavender]) .nf .rdband,:host([data-look=lavender]) .nf .rdtray,:host([data-look=lavender]) .nf .rdrr,:host([data-look=lavender]) .nf .rdz,:host([data-look=lavender]) .nf .rdclock,:host([data-look=lavender]) .nf .tagv,:host([data-look=lavender]) .nf .nf-tile{background:#3B3594}
+/* number-fluency.html (html data-nf=home only) */
+html[data-look=dark][data-nf=home] body{background:#27221F;color:#F6EEDC}
+html[data-look=dark][data-nf=home] #nfTop{background:#36302B;border-bottom:1px solid #5A5048}
+html[data-look=dark][data-nf=home] .logo{color:#F6EEDC}
+html[data-look=dark][data-nf=home] .tb{border:1px solid #5A5048;background:#36302B;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .tb.dark{border-color:#A39887}
+html[data-look=dark][data-nf=home] .tb.on{border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .poster{border:3px solid #A39887;box-shadow:6px 6px 0 #000}
+html[data-look=dark][data-nf=home] .pg{color:#1A1614}
+html[data-look=dark][data-nf=home] .how{border:2px solid #A39887;background:#36302B;color:#F6EEDC;box-shadow:3px 3px 0 #000}
+html[data-look=dark][data-nf=home] .gp.on{border-color:#A39887}
+html[data-look=dark][data-nf=home] .lvsel{background:#36302B;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .door{background:#27221F;border:3px solid #A39887;box-shadow:6px 6px 0 #000}
+html[data-look=dark][data-nf=home] .dt .di{background:#36302B;border:3px solid #A39887}
+html[data-look=dark][data-nf=home] .dt p{color:#D2C7B4}
+html[data-look=dark][data-nf=home] .board{border:3px solid #A39887}
+html[data-look=dark][data-nf=home] .board .bd i:first-child{color:#1A1614}
+html[data-look=dark][data-nf=home] .seg{border:2px solid #A39887;background:#36302B}
+html[data-look=dark][data-nf=home] .seg button{border-right:2px solid #A39887;background:#36302B;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .pb2{border:3px solid #A39887;box-shadow:4px 4px 0 #000}
+html[data-look=dark][data-nf=home] .pb2.gold svg{fill:#F6EEDC}
+html[data-look=dark][data-nf=home] .links button{color:#F6EEDC}
+html[data-look=dark][data-nf=home] .row{background:#36302B;border:2px solid #A39887;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .row small{color:#D2C7B4}
+html[data-look=dark][data-nf=home] .mark{background:#36302B;border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .mark input{border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .lad{background:#36302B;border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .lad button{border:2px solid #A39887;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .lad button.on{outline:3px solid #A39887;color:#1A1614}
+html[data-look=dark][data-nf=home] .lvl{background:#36302B;border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .lvl .tag{color:#1A1614}
+html[data-look=dark][data-nf=home] .note{color:#D2C7B4}
+html[data-look=dark][data-nf=home] .two select{border:2px solid #A39887;background:#36302B}
+html[data-look=dark][data-nf=home] .two button{border:2px solid #A39887;background:#36302B}
+html[data-look=dark][data-nf=home] .every{background:#36302B;border:3px solid #A39887}
+html[data-look=dark][data-nf=home] .every .kick{border:2px solid #A39887;color:#1A1614}
+html[data-look=dark][data-nf=home] .chip{border:2px solid #A39887}
+html[data-look=dark][data-nf=home] .chip.w{background:#36302B}
+html[data-look=dark][data-nf=home] .every p{color:#D2C7B4}
+html[data-look=dark][data-nf=home] .older{background:#27221F;border:1px solid #5A5048}
+html[data-look=dark][data-nf=home] .older h3 small{color:#D2C7B4}
+html[data-look=dark][data-nf=home] .op{background:#36302B;border:1px solid #5A5048;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .op .oi{background:#3A2F14}
+html[data-look=dark][data-nf=home] .op small{color:#D2C7B4}
+html[data-look=dark][data-nf=home] dialog{border:3px solid #A39887;box-shadow:6px 6px 0 #000}
+html[data-look=dark][data-nf=home] dialog .dc{background:#27221F}
+html[data-look=dark][data-nf=home] dialog .dcl{background:#36302B}
+html[data-look=dark][data-nf=home] .lad button{color:#1A1614}   /* the ladder bars keep their colours */
+/* @generated: end */
+/* wave 3 join: the End of lesson card (flow.css) and the Number Fluency Today view (nfswitch.js) follow Dark */
+html[data-look=dark].ly44 .fl-end .fe-in{background:#27221F;color:#F6EEDC;border-color:#5A5048}
+html[data-look=dark].ly44 .fl-end .fe-t,html[data-look=dark].ly44 .fl-end .fe-not,html[data-look=dark].ly44 .fl-end .fe-back,html[data-look=dark].ly44 .fl-end .fe-gs button,html[data-look=dark].ly44 .fl-end .fe-x{background:#36302B;color:#F6EEDC;border-color:#A39887;box-shadow:4px 4px 0 #000}
+html[data-look=dark].ly44 .fl-end .fe-tb button:not(.pp):not(.ky):not(:first-child){background:#36302B;color:#F6EEDC;border-color:#A39887}
+html[data-look=dark].ly44 .fl-end .fe-t *:not(button):not(svg):not(path){color:inherit}
+:host([data-look=dark]) .fdw .fdl,:host([data-look=dark]) .fdw .fddoor,:host([data-look=dark]) .fdw .fdseg button,:host([data-look=dark]) .fdw .fddoor .fdbtn{background:#36302B;color:#F6EEDC;border-color:#A39887;box-shadow:4px 4px 0 #000}
+:host([data-look=dark]) .fdw .fdseg button.on,:host([data-look=dark]) .fdw .fdseg button[aria-pressed=true]{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .fdw h2,:host([data-look=dark]) .fdw .fddoor h3,:host([data-look=dark]) .fdw .fdk{color:#F6EEDC}
+:host([data-look=dark]) .fdw .fdnote,:host([data-look=dark]) .fdw .fds{color:#D2C7B4}
+:host([data-look=dark]) .fdw .fdk i,:host([data-look=dark]) .fdw .fdk b,:host([data-look=dark]) .fdw .fdk span{color:#1A1614}
+:host([data-look=dark]) .fdw .fdmix{background:#211D1A;border-color:#A39887}

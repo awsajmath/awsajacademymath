@@ -253,12 +253,12 @@ async function mainFlow(browser, slug, W, H, theme) {
     if (!QUICK && W === 1366) {
       // dark / light toggle, remembered over a reload with the tabs
       const before = await st(p);
-      // the theme lives in ⚙ Settings only (menus option A)
+      // the look lives in More only (wave 3, looks.js: Light / Dark / Soft lavender; before: ⚙ Settings, menus option A)
       const other = theme === 'dark' ? 'light' : 'dark';
-      await p.click('#apSetB', { timeout: 6000 }); await settle(p);
-      await p.click(`#apSet [data-th=${other}]`, { timeout: 6000 }); await settle(p);
-      await p.click('#apSet .sh-f [data-x]', { timeout: 6000 }); await settle(p);
-      ok(await p.evaluate(() => document.documentElement.dataset.theme) === other, `${label}: Settings switches the theme`);
+      await p.evaluate(() => window.AwsajBar && window.AwsajBar.open(true)); await settle(p);
+      await p.click(`#sbMore [data-lk=${other}]`, { timeout: 6000 }); await settle(p);
+      await p.keyboard.press('Escape'); await settle(p);
+      ok(await p.evaluate(() => document.documentElement.dataset.theme) === other, `${label}: More switches the look`);
       await contrast(p, label + ' toggled');
       await p.reload(); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready); await p.waitForTimeout(900);
       const after = await st(p);
@@ -501,14 +501,17 @@ async function features(browser, slug, W, H, theme) {
     const sh = await p.evaluate(() => {
       const box = document.querySelector('#apSet .box'), r = box.getBoundingClientRect(), cols = [...box.querySelectorAll('.cols > div')].map(c => c.getBoundingClientRect());
       const sw = [...box.querySelectorAll('[role=switch]')].map(e => { const q = e.getBoundingClientRect(); return [q.width, q.height]; });
-      return { th: box.querySelectorAll('[data-th]').length, psz: box.querySelectorAll('[data-psz]').length, dim: !!box.querySelector('[role=switch][data-set=dim]'), whole: !!box.querySelector('[role=switch][data-set=whole]'),
+      return { th: box.querySelectorAll('[data-th], [data-lk]').length, lookNote: /More/.test((box.querySelector('.sec') || {}).textContent || ''), psz: box.querySelectorAll('[data-psz]').length, whole: !!box.querySelector('[role=switch][data-set=whole]'),
         boxes: box.querySelectorAll('input[type=checkbox]').length, reset: !!box.querySelector('button[data-act=resetplaces]'), classic: !!box.querySelector('.sh-f [data-act=classic]'),
         fits: r.top >= 0 && r.bottom <= innerHeight && box.scrollHeight <= box.clientHeight + 1, twoCols: cols.length === 2 && cols[0].right <= cols[1].left && Math.abs(cols[0].top - cols[1].top) < 2,
-        sw, hdrTheme: document.querySelectorAll('#aphdr [data-th], #apTheme').length, penPop: document.querySelectorAll('#apPen [data-sz]').length };
+        sw, hdrTheme: document.querySelectorAll('#aphdr [data-th], #apTheme, #aphdr [data-lk]').length, penPop: document.querySelectorAll('#apPen [data-sz]').length,
+        more: (window.AwsajBar && window.AwsajBar.open(true), [document.querySelectorAll('#sbMore [data-lk]').length, document.querySelectorAll('#sbMore [data-lks]').length]) };
     });
-    ok(sh.th === 3 && sh.psz === 3 && sh.dim && sh.whole && !sh.boxes && sh.reset && sh.classic, `${label}: Settings: theme, pen size, switches, reset is a button, classic in the foot ${JSON.stringify(sh)}`);
+    await p.evaluate(() => window.AwsajBar && window.AwsajBar.open(false));
+    // the look moved to More (wave 3): Settings points there; More has Light / Dark / Soft lavender and the Slides choice
+    ok(sh.th === 0 && sh.lookNote && sh.more[0] === 3 && sh.more[1] === 2 && sh.psz === 3 && sh.whole && !sh.boxes && sh.reset && sh.classic, `${label}: Settings: pen size, switches, reset is a button, classic in the foot; the look in More ${JSON.stringify(sh)}`);
     ok(sh.fits && sh.twoCols, `${label}: Settings: two columns, fits the screen without scrolling ${JSON.stringify({ fits: sh.fits, two: sh.twoCols })}`);
-    ok(sh.sw.length >= 2 && sh.sw.every(([w, h]) => w >= 56 && h >= 56), `${label}: Settings switches >= 56 px ${JSON.stringify(sh.sw)}`);
+    ok(sh.sw.length >= 1 && sh.sw.every(([w, h]) => w >= 56 && h >= 56), `${label}: Settings switches >= 56 px ${JSON.stringify(sh.sw)}`);
     ok(!sh.hdrTheme && !sh.penPop, `${label}: theme and pen size in one place each`);
     await contrast(p, label + ' settings');
     // a switch flips and is remembered; the classic player asks first (Cancel keeps A+)
