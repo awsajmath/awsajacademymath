@@ -23,11 +23,33 @@ ok(wk.size === 38, 'a topic for each of the 38 weeks (' + wk.size + ')');
 ok((D.topics || []).every(t => t.skills.every(id => D.skills.some(s => s.id === id))), 'every topic skill exists');
 ok(D.lessons['g3-round-to-the-nearest-10'] === 1 && D.lessons['g3-multiply-by-10'] === 2 && D.lessons['g3-what-is-area'] === 10, 'lessons at their calendar level');
 
+// PK, K and Grade 1 (helper nfa, 20 Dec): 18 levels named after their new skill, no x or / (times tables from Grade 3),
+// numbers within the grade's counting range, a topic for every week, lessons at their calendar level
+const EARLY = { PK: { top: 20, names: { 2: 'How many? 1 to 3', 12: 'Doubles to 10' }, lessons: { 'pk-1-more': 3, 'pk-find-9-and-10': 10 } },
+  K: { top: 100, names: { 1: 'How many? (to 10)', 6: 'Teen numbers: 10 and some more', 13: 'Add within 5' }, lessons: { 'k-count-objects': 1, 'k-understand-11-12-and-13': 6, 'k-number-bonds-to-10': 11 } },
+  G1: { top: 120, names: { 4: '10 more, 10 less', 11: 'Make 10 to add (8 + 5)' }, lessons: { 'g1-recognise-tens-and-ones': 1, 'g1-bonds-to-10': 10, 'g1-add-by-making-10': 11 } } };
+for (const [g, E] of Object.entries(EARLY)) {
+  const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/fluency/' + g + '.json'), 'utf8'));
+  const lf = G.levels.flatMap(L => L.facts);
+  ok(G.levels.length === 18, g + ': 18 levels');
+  ok(Object.entries(E.names).every(([l, n]) => G.levels[l - 1].name === n), g + ': levels are named after their new skill');
+  ok(!lf.some(f => /[×÷]/.test(f.t)), g + ': no times tables');
+  const big = lf.filter(f => Math.max(0, ...(f.t.match(/\d+/g) || []).map(Number), /^\d+$/.test(f.a) ? +f.a : 0) > E.top);
+  ok(!big.length, g + ': numbers within ' + E.top + ': ' + big.slice(0, 3).map(f => f.t).join(', '));
+  const w = new Set(); (G.topics || []).forEach(t => { for (let i = t.weeks[0]; i <= t.weeks[1]; i++) w.add(i); });
+  ok(w.size === 38, g + ': a topic for each of the 38 weeks (' + w.size + ')');
+  ok((G.topics || []).every(t => t.skills.every(id => G.skills.some(s => s.id === id && s.facts.length))), g + ': every topic skill exists and has facts');
+  ok(Object.entries(E.lessons).every(([s, l]) => G.lessons[s] === l), g + ': lessons at their calendar level');
+}
+{ const g_pk = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/fluency/PK.json'), 'utf8'));
+  ok(!g_pk.levels.flatMap(L => L.facts).some(f => /[+−=]/.test(f.t)), 'PK: no written equations (pictures and spoken questions only)'); }
+
 (async () => {
   const b = await chromium.launch(), errs = [];
   const page = async () => { const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage(); p.on('pageerror', e => errs.push(e.message)); return p; };
   const S = (p, fn) => p.evaluate(f => new Function('r', f)(document.querySelector('#nfRoot').shadowRoot), fn);
-  for (const [slug, lv, topic] of [['g3-round-to-the-nearest-10', 1, 'Round to 10 and 100'], ['g3-6-times-table-and-division-facts', 5, 'Add and subtract within 1,000']]) {
+  for (const [slug, lv, topic] of [['g3-round-to-the-nearest-10', 1, 'Round to 10 and 100'], ['g3-6-times-table-and-division-facts', 5, 'Add and subtract within 1,000'],
+      ['pk-1-more', 3, 'Count the dots (to 5)'], ['k-number-bonds-to-10', 11, 'Add and subtract within 10'], ['g1-bonds-to-10', 10, 'Add three numbers']]) {
     const p = await page();
     await p.goto(`${B}/lessons/${slug}/?layout=aplus&bar=simple&nf=1`, { waitUntil: 'networkidle' });
     await p.waitForFunction(() => { const r = document.querySelector('#nfRoot'); return r && r.shadowRoot && r.shadowRoot.querySelector('.nftopic'); }, null, { timeout: 15000 }).catch(() => {});
