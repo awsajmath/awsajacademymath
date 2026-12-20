@@ -625,7 +625,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <div class="sub" style="margin-top:8px">${HOME ? `Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level chosen on this page' : ''}.` : `Picked for <b style="color:#1C2733">${esc(L.title || 'this lesson')}</b>: Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level this lesson is at' : ''}.`} It mixes the facts of this part of the year with facts from earlier weeks.</div>
       <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="b" data-act="lvl" data-d="-1" ${lv.l <= 1 ? 'disabled' : ''}>${I('minus')} Easier: Level ${Math.max(1, lv.l - 1)}</button><button class="b" data-act="lvl" data-d="1" ${lv.l >= D.levels.length ? 'disabled' : ''}>${I('plus')} Harder: Level ${Math.min(D.levels.length, lv.l + 1)}</button>
       ${atLesson ? '' : `<button class="b" data-act="mix">${I('redo')} Back to Level ${lessonLevel}</button>`}<button class="b" data-tab="pick">${I('list')} Change the skills</button></div>
-      ${custom}${rows}
+      ${topicHTML(D, lv.l)}${custom}${rows}
       </div>${side()}</div>`;
   }
   function side() {
@@ -722,7 +722,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
      Recently used skills are kept on this device too (awsajNF:recent). Nothing about students is saved. */
   // the eight kinds of maths, from the real 139 skills: addsub splits into bonds / doubles / complements and the rest,
   // muldiv into the named tables (and all-tables facts) and the rest (the mockup 48 mapping, data48.py)
-  const TABLES = new Set('G1-12 G1-13 G1-14 G2-7 G2-8 G2-9 G2-10 G2-11 G2-12 G3-1 G3-2 G3-3 G3-4 G3-5 G3-6 G3-7 G3-8 G3-9 G3-10 G4-4 G4-5 G4-6 G4-7 G4-8 G5-3 G5-4 G5-5 G5-6'.split(' '));
+  const TABLES = new Set('G1-12 G1-13 G1-14 G2-7 G2-8 G2-9 G2-10 G2-11 G2-12 G3-1 G3-2 G3-3 G3-4 G3-5 G3-6 G3-7 G3-8 G3-9 G3-10 G3-c-x10 G3-c-t510 G3-c-t248 G3-c-t36 G3-c-t79 G3-c-t10 G3-c-miss G3-c-hard G3-c-allx G3-c-alld G4-4 G4-5 G4-6 G4-7 G4-8 G5-3 G5-4 G5-5 G5-6'.split(' '));
   const BONDS = new Set('PK-m-bond5 PK-m-double PK-3 PK-5 PK-6 K-m-double K-m-bond10 K-2 K-4 G1-m-dblhalf G1-m-bond20 G1-2 G1-6 G1-10 G2-m-bond100 G2-5 G2-6 G3-p2 G3-x-bond1000 G4-1 G4-x-bond1000 G5-1'.split(' '));
   const KINDS = [['count', 'Counting', '#0F766E'], ['bonds', 'Bonds and doubles', '#1F4E8C'], ['addsub', 'Add and subtract', '#C26A00'], ['tables', 'Times tables', '#6A3FA0'],
     ['bigx', 'Bigger × and ÷', '#4A2D7A'], ['pv', 'Place value', '#A8540F'], ['fdp', 'Fractions and decimals', '#B42318'], ['meas', 'Time and money', '#3F6212']];
@@ -755,6 +755,24 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return picks.length + ' skills, mixed';
   }
   const mixName = () => HOME ? 'Today’s mix' : 'This lesson’s mix';
+  /* Topic of the week (Tim 20 Dec, ladder option B, CCSS ladders: data topics[] by school week, build_nf_ccss.py): in a lesson the
+     topic that holds this lesson, else this school week (home/when.js when the page has it), else the chosen level's first week */
+  function topicNow(D, l) {
+    const T = D && D.topics; if (!T || !T.length) return null;
+    const t0 = !HOME && slug ? T.find(x => (x.lessons || []).includes(slug)) : null; if (t0) return t0;
+    const W = window.AwsajWhen; let wk = 0; try { if (W && window.AWSAJ_CAL) wk = W.wn(W.weekOf(W.today())); } catch (e) { }
+    if (!wk) wk = Math.max(1, (l || 1) * 2 - 1);
+    return T.find(x => wk >= x.weeks[0] && wk <= x.weeks[1]) || null;
+  }
+  const topicWeeks = t => t.weeks[0] === t.weeks[1] ? 'Week ' + t.weeks[0] : 'Weeks ' + t.weeks[0] + ' to ' + t.weeks[1];
+  function topicHTML(D, l) {
+    const t = topicNow(D, l); if (!t) return '';
+    const sk = t.skills.map(id => skillOf(D, id)).filter(Boolean); if (!sk.length) return '';
+    const on = picks.length === sk.length && sk.every(x => picks.some(p => p.g === GID && p.k === 'S' && p.id === x.id));
+    return `<div class="nftopic" style="display:flex;align-items:center;gap:14px;margin-top:12px;padding:10px 14px;background:#FFF4CF;border:3px solid #1A1614;border-radius:12px;box-shadow:4px 4px 0 #1A1614">
+      <div style="flex:1;min-width:0"><div class="kick" style="color:#5A3D00">Topic of the week · ${topicWeeks(t)}</div><b style="font:800 20px Archivo,Lexend,sans-serif;display:block">${esc(t.name)}${t.review ? ' (review)' : ''}</b><small class="sub">${esc(t.ccss)} · about 5 minutes, beside the ladder</small></div>
+      <span class="ex fact">${factHTML(sk[0].facts[0], false)}</span>${on ? `<button class="b" data-act="mix">${I('redo')} Back to the ladder</button>` : `<button class="b" data-act="topic" data-id="${sk.map(x => x.id).join(' ')}">${I('play')} Use the topic facts</button>`}</div>`;
+  }
   function rdDots() {
     const lab = [['Which facts', factsShort()], ['Which drill', DRILLS[drillOf()]], ['How long', SET.sec === 'tap' ? 'Tap · no timer' : SET.sec + ' seconds'], ['How many', rdCount().short]];
     return lab.map(([b, s], i) => { const k = i + 1, now = RD.step === k, done = RD.step > k;
@@ -947,7 +965,10 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
   const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
   const pKeys = () => ['each', 'end', 'none'].includes(SET.pkeys) ? SET.pkeys : 'each';
-  const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  // the topic of the week on the sheet's foot (CCSS ladders): when the sheet prints this grade's ladder levels
+  const printTopic = () => { const D = cache[GID] && cache[GID].v, P = picks.filter(p => p.g === GID && p.k === 'L'); if (!D || !P.length) return null;
+    const t = topicNow(D, P[0].id), sk = t && skillOf(D, t.skills[0]); return t && sk ? { name: t.name + (t.review ? ' (review)' : ''), weeks: t.weeks[0] === t.weeks[1] ? 'Week ' + t.weeks[0] : 'Weeks ' + t.weeks[0] + '-' + t.weeks[1], ex: sk.facts.slice(0, 1).map(f => /□/.test(f.t) ? f.t.replace(/ ?□/, ' ___') : f.t + ' = ___') } : null; };
+  const pOpt = () => ({ count: SET.pcount, timer: +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, topic: printTopic(), code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
   // the sheet code holds the whole sheet; a page each gives every pick its own code
   const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
@@ -1879,6 +1900,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       if (m) m.style.zIndex = '100000'; P.feedback({ part }); return; }
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
+    if (a === 'topic') { picks = d.id.split(' ').map(id => ({ g: GID, k: 'S', id })); return render(); }
     if (a === 'lgrade') { lgrade = d.g; return render(); }
     if (a === 'bgrade') { bgrade = d.g; return render(); }
     if (a === 'tog') {
@@ -2053,7 +2075,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function doorCtx() {
     const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : 0;
     return { I, TILE, esc, factHTML, D, lv: levelOf(D, cur || lessonLevel), cur, lessonLevel, GID, gname: GNAME(GID), drill: drillOf(), DRILLS, line: drillLine(),
-      picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id) };
+      picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id), topic: topicHTML(D, cur || lessonLevel) };
   }
   window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

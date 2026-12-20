@@ -25,6 +25,9 @@ def check(f):
     if f.get('x'): return num(f['x'][0]) / num(f['x'][1]) == num(a)
     if 'd' in f: return int(a) == f['d']
     if f.get('p'): return f['p'].count('<circle') == int(a)
+    m = re.fullmatch(r'(\d+) rows of (\d+) squares = □ squares', t)      # area facts (topic strip, 3.MD.C.7)
+    if m: return int(m.group(1)) * int(m.group(2)) == num(a)
+    t = re.sub(r' (g|kg|mL|L)\b', '', t)                                  # grams and milliliters (3.MD.A.2): the same unit all through
     s = t.replace('□', a)
     m = re.fullmatch(r'Double ([\d,.]+)', t)
     if m: return 2 * num(m.group(1)) == num(a)
@@ -52,19 +55,31 @@ def check(f):
 
 
 bad, unk, n = [], [], 0
+ccss_bad = []
 for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
     D = json.load(open(os.path.join(ROOT, 'lessons', 'player', 'fluency', g + '.json')))
     seen = set()
-    for L in D['levels']:
-        for f in L['facts']:
-            k = (f['t'], f['a'], str(f.get('x')), f.get('d'), (f.get('p') or '')[:200])
-            if k in seen: continue
-            seen.add(k); n += 1
-            try:
-                if not check(f): bad.append((g, f['s'], f['t'], f['a']))
-            except Exception as e:
-                unk.append((g, f['s'], f['t'], f['a']))
-print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked')
+    # the ladder's facts, and the topic of the week skills (CCSS ladders; the Pick-only extras have their own check)
+    facts = [f for L in D['levels'] for f in L['facts']] + [f for s in D['skills'] if s.get('topic') for f in s['facts']]
+    ccss = os.path.exists(os.path.join(ROOT, 'lessons', 'papers', 'fluency', 'ccss', g + '.json'))
+    for f in facts:
+        k = (f['t'], f['a'], str(f.get('x')), f.get('d'), (f.get('p') or '')[:200])
+        if k in seen: continue
+        seen.add(k); n += 1
+        try:
+            if not check(f): bad.append((g, f['s'], f['t'], f['a']))
+        except Exception as e:
+            unk.append((g, f['s'], f['t'], f['a']))
+        # Common Core ladders (Grade 3, 3.OA.C.7): x and / facts stay within 10 x 10 (no 11s or 12s, no dividend over 100)
+        if ccss and g == 'G3' and re.search(r'[×÷]', f['t']):
+            v = [int(x) for x in re.findall(r'\d+', f['t'].replace(',', ''))] + ([int(f['a'])] if f['a'].isdigit() else [])
+            mt = re.fullmatch(r'(\d+|□) ([×÷]) (\d+|□)( = (\d+))?', f['t'])
+            fs = [x for x in v if x <= 100]
+            if not mt or max(v) > 100 or (mt.group(2) == '×' and any(int(x) > 10 for x in (mt.group(1), mt.group(3)) if x != '□')) \
+                    or (mt.group(2) == '÷' and (int(f['a']) > 10 or (mt.group(3) != '□' and int(mt.group(3)) > 10))):
+                ccss_bad.append((g, f['s'], f['t'], f['a']))
+print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked;', len(ccss_bad), 'outside Common Core (G3 within 10 x 10)')
 for x in bad: print('WRONG', x)
 for x in unk[:40]: print('NOT CHECKED', x)
-sys.exit(1 if bad else 0)
+for x in ccss_bad[:40]: print('NOT CCSS', x)
+sys.exit(1 if bad or ccss_bad else 0)
