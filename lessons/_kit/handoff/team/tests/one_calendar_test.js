@@ -37,12 +37,14 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
     const per = {}; jan.forEach(x => { per[x.date] = (per[x.date] || 0) + 1; });
     return { d1: W.daysBefore('2026-12-20', '2027-01-06'), d2: W.daysBefore('2027-01-03', '2027-01-06'), per, jan: jan.map(x => x.date + ' ' + x.kind + (x.req ? ' REQ' : ' sug')),
       quizSkip: A.all.filter(x => x.kind === 'quiz' && x.wkSkip).length, req: A.all.filter(x => x.req).map(x => x.kind), sug: A.all.filter(x => !x.req).map(x => x.kind),
-      up: A.up && [A.up.kind, A.up.date], rule: W.RULE };
+      up: A.up && [A.up.kind, A.up.date], rule: W.RULE, oa: (A.all.find(x => x.key === 'strand:operations-algebra:d:1') || {}).date };
   });
   ok(H.d1 === 3 && H.d2 === 3, 'school days before Wed 6 Jan from Sun 20 Dec and Sun 3 Jan are 3 and 3: ' + H.d1 + ', ' + H.d2);
   ok(Object.values(H.per).every(n => n <= 1), 'Tigers: at most one assessment a day in January: ' + JSON.stringify(H.per));
   ok(H.jan.some(x => /2027-01-06 domain REQ/.test(x)) && H.jan.some(x => /2027-01-05 unit sug/.test(x)), 'domain assessment Wed 6 (required), unit assessment Tue 5 (suggested): ' + H.jan.join(', '));
   ok(H.jan.some(x => /2027-01-10 strand REQ/.test(x)) && H.jan.filter(x => / strand2 sug/.test(x)).length === 2, 'next strand assessment Sun 10 (required), strand again on the next days: ' + H.jan.join(', '));
+  ok(H.rule === 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.', 'the rule line (20 Dec): ' + H.rule);
+  ok(H.oa === '2026-12-16', 'the Operations and Algebra strand assessment is on its first lesson day, Wed 16 Dec (W14), not the domain\'s day 1: ' + H.oa);
   ok(H.quizSkip >= 1, 'the weekly quiz in the assessment week is skipped there');
   ok(H.req.every(k => k === 'strand' || k === 'domain') && H.sug.every(k => k !== 'domain'), 'required = strand + domain only');
 

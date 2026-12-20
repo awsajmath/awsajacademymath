@@ -398,9 +398,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // 1 Once per strand: the placement check (Form A or Form B)
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
     const sHtml = sf.A || sf.B ? (A.block3 ? A.block3([['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) : A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]])) : '';
-    const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Day 1 of each domain</small></div><div class="ll-items">` +
+    const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Before the strand is first taught</small></div><div class="ll-items">` +
       `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}">${hb(1, 'Strand assessment', '', s.name)}` +
-      `<div class="as-strip">${stepBox(1, 'strand', 'Day 1 of each domain', 'Strand assessment: ' + s.name, sHtml)}</div>` +
+      `<div class="as-strip">${stepBox(1, 'strand', 'Before the strand is first taught', 'Strand assessment: ' + s.name, sHtml)}</div>` +
       ruleLine() + `<p class="n">Form A or Form B. Stop after the grade where the student gets 0 or 1 right. Start there.</p></div>${picker}${sgFold('sg-lad')}</div></section>`;
     // one card per grade: First day (rung pre-assessment), the lessons, Last day · STOP (rung post-assessment)
     const nR = s.rungs.length;
@@ -515,7 +515,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       }
       if (q.kind === 'assess') {
         if (q.which === 'strand') return { cls: 'pwl gl-k-strand pwl-strand', label: 'Strand assessment',
-          html: head('Day 1 of each domain · ' + s.name, 'Strand assessment') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div>${ruleLine()}<p class="gl-note">Form A or Form B. It shows the grade where each student starts.</p></div>` };
+          html: head('Before the strand is first taught · ' + s.name, 'Strand assessment') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div>${ruleLine()}<p class="gl-note">Form A or Form B. It shows the grade where each student starts.</p></div>` };
         if (r && q.which === 'quiz') { const Q = quizzesOf(r).find(x => String(x.week) === String(q.n));
           return { cls: 'pwl gl-k-quiz pwl-g' + r.grade, label: 'Weekly quiz, week ' + q.n,
             html: head((GNAME[r.grade] || r.grade) + ' · Review day · week ' + q.n, 'Weekly quiz · Week ' + q.n) + `<div class="pwl-pb"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><i class="gb-qb" aria-hidden="true">Q</i> Review day</div>` +
@@ -581,7 +581,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const cal = () => (siteWeeks() || window.AWSAJ_CAL ? (calDone = true, sdMemo = null, res()) : add('home/calendar.js', () => { calDone = true; sdMemo = null; res(); }));
     if (window.AwsajWhen) cal(); else add('home/when.js', cal); }));
   // R03: the one rule line (home/when.js), and the strand page's own stop rule after it
-  const ruleLine = () => (window.AwsajWhen ? window.AwsajWhen.ruleHtml() : '<p class="aw-rule" data-aw-rule="1"><b>Rule</b><span>Required: strand assessment on day 1 of each domain, domain assessment at the end. The rest are suggested.</span></p>');
+  const ruleLine = () => (window.AwsajWhen ? window.AwsajWhen.ruleHtml() : '<p class="aw-rule" data-aw-rule="1"><b>Rule</b><span>Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.</span></p>');
   let sdMemo = null;
   function schoolDays() {
     if (sdMemo) return sdMemo; const W = siteWeeks() || (calFile() || {}).weekDates; if (!W || !Object.keys(W).length) return null;
@@ -645,14 +645,20 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const TT = window.AwsajTeaching, PP = window.AwsajProgressPage;
     // the stop from a grade's domain blocks (L: in calendar order, enrichment left out), the block the group's view is on (vC)
     // and the group's moved assessment days: as below, with My Teaching's own view
-    const stopOf = (L, vC, moved) => { const i = L.findIndex(x => x.z >= t);
+    // D: the home app's data (My Teaching's lists), absent with home/calendar.js
+    const stopOf = (L, vC, moved, D) => { const i = L.findIndex(x => x.z >= t);
       if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
       const C = L[i], ek = typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key, md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
       // the next domain's first unit: from My Teaching's lists (rows) or from home/calendar.js (l + un)
       const CFu = window.AWSAJ_CAL, u1 = !N ? '' : N.rows ? ((N.rows.find(r => r.id !== '_') || {}).name || '') : (() => { const r = (N.l || []).find(x => x[2] >= 0); const U = r && CFu && CFu.un && CFu.un[G] ? CFu.un[G][r[2]] : null; return U ? U[1] : ''; })();
       const AW = window.AwsajWhen, wh = o => (AW ? AW.whereLine(Object.assign({ grade: G }, o)) : '');
+      // Tim, 20 Dec: a strand assessment goes BEFORE its strand is first taught (often day 1 of a domain, not always): the next
+      // domain's first one is the earliest of its strands' first days (home/teaching.js strandDay or home/when.js strandDay)
+      const nSl = !N ? [] : N.s || (N.start || []).map(x => (String(x.key).indexOf('strand:') === 0 ? x.key.slice(7) : '')).filter(Boolean);
+      const nDays = nSl.map(sl => (N.l && AW && AW.strandDay ? AW.strandDay(G, N, sl) : D && TT && TT.strandDay ? TT.strandDay(N, sl, D) : N.a)).filter(okDay).sort();
+      const nDay = N ? nDays[0] || N.a : '';
       draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
-        nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: N ? N.a : '', nextSub: 'start of the next domain' }); };
+        nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: nDay, nextSub: (AW && AW.WHEN_STRAND ? AW.WHEN_STRAND : 'Before the strand is first taught').toLowerCase() }); };
     const CF = calFile();
     if ((!TT || !TT.view || !PP || !PP.loadAll) && CF && CF.grades && schoolDays()) {
       // home/calendar.js holds the blocks My Teaching's view makes (home/teaching.js calLists) for each grade and pace; the
@@ -670,7 +676,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const fake = { id: 'pw-count', name: 'pw', color: '#F6C96A', path: 'grade', grade: G, pace: 'Standard', strand: '', start: '', follow: '', since: t, dom: '', marks: {}, given: {}, moved: {}, keep: {}, stop: {}, ok: {} };
       const v = TT.view(real || fake, D), L = (v.lists || []).filter(x => x.kind !== 'enrich'), C = L.find(x => x.z >= t);
       const dt = C && v.C === C ? (v.tests || []).find(x => x.kind === 'domain') : null;
-      stopOf(L, v.C, dt && C.end && C.end[0] ? { [C.end[0].key]: dt.date } : null);
+      stopOf(L, v.C, dt && C.end && C.end[0] ? { [C.end[0].key]: dt.date } : null, D);
     }, () => draw({ na: true }));
   }
 

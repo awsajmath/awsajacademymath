@@ -19,12 +19,14 @@
   function today() { var t = T(); if (t && t.today) return t.today(); var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
   function nice(d) { var t = T(); return d && t && t.nice ? t.nice(d) : d || ""; }
 
-  // the strand assessment items of the group's domain now (not the next domain's "New strand assessment") not marked given yet
+  // the strand assessment items of the group's domain now (not the next domain's "New strand assessment") not marked given yet;
+  // only those whose day has come (20 Dec: a strand first taught later in the domain, like G3 Operations and Algebra in W14,
+  // is not "to do" before then)
   function laterOf(g, A, s) {
     s = s || setup(); if (s.a !== "later" || !A || !A.all) return [];
-    var its = A.all.filter(function (x) { return x.kind === "strand" && !x.nb && !x.prev; });
+    var td = today(), its = A.all.filter(function (x) { return x.kind === "strand" && !x.nb && !x.prev; });
     if (its.some(function (x) { return x.state === "g"; })) return [];
-    return its;
+    return its.filter(function (x) { return !x.date || x.date <= td; });
   }
   function stepName(step, ended) { return step === 0 && ended ? "Check my groups" : step === 5 ? "Give the unit and domain assessments" : STEPS[step]; }
   function info(g, v, A, s) {

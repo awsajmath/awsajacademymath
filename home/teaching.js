@@ -5,8 +5,9 @@
      whose calendar it follows, so the strand knows when to stop).
    - The core calendar (PACING.weekDates, the Lessons tab) never changes. A group moves with "Taught | Skip" on its day
      blocks and on its lesson rows (the site's shared row, MaLessonRow). The card says how many days behind it is.
-   - Test days come from the calendar and do not move unless the teacher moves one for a group. The strand test is on
-     day 1; at the end the domain test is a must, the strand test again is optional.
+   - Test days come from the calendar and do not move unless the teacher moves one for a group. Each strand assessment is
+     on the day its strand is first taught in the domain (strandDay; often day 1, not always); at the end the domain test is a
+     must, the strand assessment again is suggested.
    - On the stop date a group that is behind gets a pop-up: stop with the grade (suggested) or keep going until finished.
      When a new domain starts, ONE pop-up for all groups: continue this pathway or switch, and confirm strand and grade.
    - "Use on another computer": a link that itself carries the set-up and the marks. Nothing is kept on the website.
@@ -146,26 +147,34 @@
   // W05-W16 while the calendar teaches OA in W05-W15 and starts NF in W16), which put the test a week late on My Teaching.
   function examDay(L) { return L.z; }
   // re-audit 20 Dec: the unit + domain line under every assessment name ("Grade 3 · Operations & Algebraic Thinking · Unit: ...")
+  // the day strand sl is first taught in block L (Tim, 20 Dec: the strand assessment goes BEFORE the strand is first taught,
+  // often day 1 of the domain but not always: G3 OA teaches Operations and Algebra from W14): the first day of the first
+  // lesson whose unit is in that strand; else the block's day 1. Intervention groups teach their strand from day 1 of the window.
+  function strandDay(L, sl, D) {
+    var UN = (D && D.as && D.as.IU && D.as.IU.units) || {}, q = sched(L).find(function (q) { return q.date && q.x.unit && (UN[q.x.unit] || {}).strand_slug === sl; });
+    return q ? q.date : L.a;
+  }
   function unitOfStrand(L, sl, D) { var UN = (D && D.as && D.as.IU && D.as.IU.units) || {}, r = (L.rows || []).find(function (r) { return r.id !== "_" && (UN[r.id] || {}).strand_slug === sl; }); return r ? r.name : ""; }
   function whereOf(g, L, D, o) {
     var G = calGrade(g); if (!AW()) return "";
     if (g.path === "iv") return AW().whereLine({ iv: GN[G] + " calendar", dom: L.name, strand: strandName(D, g.strand) });
     return AW().whereLine({ grade: G, dom: L.name, unit: o.kind === "domain" || o.kind === "strand2" ? "" : o.kind === "strand" ? unitOfStrand(L, o.slug, D) : o.uname || "" });
   }
-  // nx: the next block (its day 1 is where "strand assessment again" moves to, after the next strand assessment)
+  // nx: the next block (its strand assessment days are required, so "strand assessment again" goes around them)
   function testsOf(g, L, D, seq, prev, nx) {
     var iv = g.path === "iv", G = calGrade(g), out = [], sls = iv ? [g.strand] : (L.start || []).map(function (i) { return String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; }).filter(Boolean);
     var T = function (o) { o.prev = !!prev; o.where = whereOf(g, L, D, o); out.push(o); };
     var xd = examDay(L);
-    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: "Day 1 · places students", cal: L.a, must: true, slug: sl }); });
+    if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: AW() ? AW().WHEN_STRAND + " · places students" : "Places students", cal: iv ? L.a : strandDay(L, sl, D), must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
       if (last && last.date) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: last.date, must: true, unit: r.id, uname: r.name }); });
     if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
-    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again · " + strandName(D, sl), sub: "Shows growth since day 1. Give it or skip it.", cal: xd, must: false, slug: sl }); });
-    // R02: required = the strand assessment on day 1 + the domain assessment at the end; the rest are suggested and spread out
-    // (home/when.js arrange: a display rule). The teacher's own moved day stays on top.
-    if (AW()) AW().arrange(out, { domainDay: xd, nextStart: nx && nx.a > xd ? nx.a : "" });
+    sls.forEach(function (sl) { T({ key: "strand2:" + sl + ":" + L.id, kind: "strand2", name: "Strand assessment again · " + strandName(D, sl), sub: "Shows growth since the first strand assessment. Give it or skip it.", cal: xd, must: false, slug: sl }); });
+    // R02: required = each strand assessment before its strand is first taught + the domain assessment at the end; the rest
+    // are suggested and spread out (home/when.js arrange: a display rule). The teacher's own moved day stays on top.
+    var busy = nx && !iv && nx.kind !== "enrich" ? (nx.start || []).map(function (i) { var sl = String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; return sl ? strandDay(nx, sl, D) : ""; }) : nx && iv ? [nx.a] : [];
+    if (AW()) AW().arrange(out, { domainDay: xd, busy: busy.filter(function (d) { return d && d > xd; }) });
     out.forEach(function (o) { if (o.req == null) o.req = o.kind === "strand" || o.kind === "domain"; stamp(g, o); });
     return out;
   }
@@ -309,11 +318,12 @@
     return out;
   }
   var KORD = { strand: 0, unit: 1, quiz: 2, domain: 3, strand2: 4 };
-  // the next domain's strand assessments (day 1, required), so Coming up shows "New strand assessment" with its domain and unit
+  // the next domain's strand assessments (required, each before its strand is first taught), so Coming up shows "New strand
+  // assessment" with its domain and unit
   function newStrands(v, D) {
     var g = v.g, C = v.C, nx = v.lists[v.lists.indexOf(C) + 1]; if (!C || !nx || v.iv || nx.kind === "enrich") return [];
     return (nx.start || []).map(function (i) { var sl = String(i.key).indexOf("strand:") === 0 ? i.key.slice(7) : ""; if (!sl) return null;
-      return stamp(g, { key: "strand:" + sl + ":" + nx.id, kind: "strand", name: "New strand assessment · " + strandName(D, sl), sub: "Day 1 of " + nx.name + " · places students", cal: nx.a, must: true, req: true, slug: sl, nb: true,
+      return stamp(g, { key: "strand:" + sl + ":" + nx.id, kind: "strand", name: "New strand assessment · " + strandName(D, sl), sub: (AW() ? AW().WHEN_STRAND : "Before the strand is first taught") + " · " + nx.name, cal: strandDay(nx, sl, D), must: true, req: true, slug: sl, nb: true,
         where: AW() ? AW().whereLine({ grade: g.grade, dom: nx.name, unit: unitOfStrand(nx, sl, D) }) : "" }); }).filter(Boolean);
   }
   function assessOf(v, D) {
@@ -761,6 +771,6 @@
       nexts.length ? h(NextPop, { vs: nexts, D: D, onLater: later("next") }) : null);
   }
 
-  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
+  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, strandDay: strandDay, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
     week: weekBlocks, lists: calLists, sched: sched, placeOf: placeOf, lessonWords: lessonWords, clOf: clOf, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
 })();
