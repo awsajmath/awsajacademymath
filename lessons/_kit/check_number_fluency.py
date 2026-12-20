@@ -20,6 +20,17 @@ def ev(e):
     return eval(''.join('F("%s")' % t if t[0].isdigit() else t for t in toks), {'F': F})
 
 
+SHAPE = {k: dict(zip(('sides', 'corners'), v)) for k, v in {'triangle': (3, 3), 'square': (4, 4), 'rectangle': (4, 4), 'circle': (0, 0),
+         'pentagon': (5, 5), 'hexagon': (6, 6)}.items()}
+SHAPE.update({k: dict(zip(('faces', 'vertices'), v)) for k, v in {'cube': (6, 8), 'cuboid': (6, 8), 'square-based pyramid': (5, 5),
+              'triangular prism': (5, 6)}.items()})
+HALVES = {'□ halves make 1 whole': '2', '□ quarters make 1 whole': '4', '1 whole = □ halves': '2', '1 whole = □ quarters': '4',
+          'A shape cut in halves has □ equal parts': '2', 'A shape cut in quarters has □ equal parts': '4', '2 quarters make □ half': '1',
+          '□ quarters make 1 half': '2'}
+# Common Core ladders, PK to Grade 1: no × or ÷ (times tables from Grade 3) and numbers no bigger than the grade counts to
+TOP = {'PK': 20, 'K': 100, 'G1': 120}
+
+
 def check(f):
     t, a = f['t'], f['a']
     if f.get('x'): return num(f['x'][0]) / num(f['x'][1]) == num(a)
@@ -27,6 +38,13 @@ def check(f):
     if f.get('p'): return f['p'].count('<circle') == int(a)
     m = re.fullmatch(r'(\d+) rows of (\d+) squares = □ squares', t)      # area facts (topic strip, 3.MD.C.7)
     if m: return int(m.group(1)) * int(m.group(2)) == num(a)
+    m = re.fullmatch(r'Which is (more|greater): (\d+) or (\d+)\?', t)        # PK and K compare (K.CC.C.6-7)
+    if m: return int(a) == max(int(m.group(2)), int(m.group(3))) and m.group(2) != m.group(3)
+    m = re.fullmatch(r'A ([a-z -]+) has □ (sides|corners|faces|vertices)', t)    # shapes (K.G.B.4, 1.G.A.1)
+    if m: return SHAPE[m.group(1)][m.group(2)] == int(a)
+    if t in HALVES: return HALVES[t] == a                                       # halves and quarters (1.G.A.3)
+    m = re.fullmatch(r'Share (\d+) between (\d+)\. Each gets □', t)           # PK sharing
+    if m: return int(m.group(1)) == int(m.group(2)) * int(a)
     t = re.sub(r' (g|kg|mL|L)\b', '', t)                                  # grams and milliliters (3.MD.A.2): the same unit all through
     s = t.replace('□', a)
     m = re.fullmatch(r'Double ([\d,.]+)', t)
@@ -78,7 +96,11 @@ for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
             if not mt or max(v) > 100 or (mt.group(2) == '×' and any(int(x) > 10 for x in (mt.group(1), mt.group(3)) if x != '□')) \
                     or (mt.group(2) == '÷' and (int(f['a']) > 10 or (mt.group(3) != '□' and int(mt.group(3)) > 10))):
                 ccss_bad.append((g, f['s'], f['t'], f['a']))
-print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked;', len(ccss_bad), 'outside Common Core (G3 within 10 x 10)')
+        if ccss and g in TOP and not f['s'].startswith(g + '-x-'):
+            v = [int(x) for x in re.findall(r'\d+', f['t'])] + ([int(f['a'])] if f['a'].isdigit() else [])
+            if re.search(r'[×÷]', f['t']) or (v and max(v) > TOP[g] and not (g == 'PK' and f['s'] == 'PK-w-cnt30')):
+                ccss_bad.append((g, f['s'], f['t'], f['a']))
+print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked;', len(ccss_bad), 'outside Common Core (G3 within 10 x 10; PK, K, G1 no x or / and within 20, 100, 120)')
 for x in bad: print('WRONG', x)
 for x in unk[:40]: print('NOT CHECKED', x)
 for x in ccss_bad[:40]: print('NOT CCSS', x)

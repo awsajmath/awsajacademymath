@@ -1,0 +1,732 @@
+{
+ "format": "awsaj-fluency-ccss/1",
+ "grade": "PK",
+ "about": "PK4 Number Fluency ladder (Tim 20 Dec, option B: core facts first + topic of the week strip). PK has no Common Core standards: the levels follow early years goals (count to 10 and 20, how many?, 1 more and 1 less, parts of a number and doubles as pictures, which is more?) in the order our PK calendar teaches them. Oral and pictures only: no written equations and no bonds to 10. Built by lessons/_kit/build_nf_ccss.py.",
+ "pace": "Standard",
+ "weeks": 38,
+ "weeks_per_level": 2,
+ "per_level": 40,
+ "per_level_support": 24,
+ "repeat": true,
+ "skills": {
+  "PK-c-cnt10": {
+   "name": "Count to 10",
+   "ccss": "PK early years (K.CC.A.1 preview)",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 1,
+    "hi": 10,
+    "both": true
+   }
+  },
+  "PK-c-hm3": {
+   "name": "How many? 1 to 3",
+   "ccss": "PK early years (subitize)",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 1,
+    "hi": 3,
+    "pics": [
+     "dots",
+     "line",
+     "frame",
+     "frame2"
+    ]
+   },
+   "lessons": [
+    "pk-find-1-2-and-3",
+    "pk-subitise-1-2-and-3"
+   ]
+  },
+  "PK-c-ml5": {
+   "name": "1 more, 1 less (to 5)",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "moreless",
+    "lo": 1,
+    "hi": 5
+   },
+   "lessons": [
+    "pk-1-more",
+    "pk-1-less"
+   ]
+  },
+  "PK-c-hm5": {
+   "name": "How many? 4 and 5",
+   "ccss": "PK early years (subitize)",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 4,
+    "hi": 5,
+    "pics": [
+     "dots",
+     "line",
+     "frame",
+     "frame2"
+    ]
+   },
+   "lessons": [
+    "pk-find-4-and-5",
+    "pk-subitise-4-and-5"
+   ]
+  },
+  "PK-c-parts5": {
+   "name": "Parts of 3, 4 and 5",
+   "ccss": "PK early years (K.OA.A.3 preview, pictures)",
+   "strand": "addsub",
+   "gen": {
+    "kind": "parts",
+    "totals": [
+     3,
+     4,
+     5
+    ]
+   },
+   "lessons": [
+    "pk-composition-of-1-2-and-3",
+    "pk-composition-of-4-and-5"
+   ]
+  },
+  "PK-c-hm0": {
+   "name": "How many? 0 to 5",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 0,
+    "hi": 5,
+    "pics": [
+     "dots",
+     "line",
+     "frame"
+    ]
+   },
+   "lessons": [
+    "pk-introduce-zero",
+    "pk-subitise-0-to-5"
+   ]
+  },
+  "PK-c-hm8": {
+   "name": "How many? 6, 7 and 8",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 6,
+    "hi": 8,
+    "pics": [
+     "dots",
+     "line",
+     "frame",
+     "frame2"
+    ]
+   },
+   "lessons": [
+    "pk-find-6-7-and-8"
+   ]
+  },
+  "PK-c-ml10": {
+   "name": "1 more, 1 less (to 10)",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "moreless",
+    "lo": 1,
+    "hi": 10
+   },
+   "lessons": [
+    "pk-1-more",
+    "pk-1-less"
+   ]
+  },
+  "PK-c-parts8": {
+   "name": "Parts of 6, 7 and 8",
+   "ccss": "PK early years (K.OA.A.3 preview, pictures)",
+   "strand": "addsub",
+   "gen": {
+    "kind": "parts",
+    "totals": [
+     6,
+     7,
+     8
+    ]
+   },
+   "lessons": [
+    "pk-composition-of-6-7-and-8"
+   ]
+  },
+  "PK-c-hm10": {
+   "name": "How many? 9 and 10",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 9,
+    "hi": 10,
+    "pics": [
+     "line",
+     "frame",
+     "frame2"
+    ]
+   },
+   "lessons": [
+    "pk-find-9-and-10"
+   ]
+  },
+  "PK-c-more": {
+   "name": "Which is more? (to 10)",
+   "ccss": "PK early years (K.CC.C.7 preview)",
+   "strand": "pv",
+   "gen": {
+    "kind": "which",
+    "lo": 1,
+    "hi": 10,
+    "word": "more"
+   },
+   "lessons": [
+    "pk-compare-numbers-to-10"
+   ]
+  },
+  "PK-c-dbl": {
+   "name": "Doubles to 10",
+   "ccss": "PK early years (pictures)",
+   "strand": "addsub",
+   "gen": {
+    "kind": "dblpic",
+    "to": 10
+   },
+   "lessons": [
+    "pk-doubles-to-10-find-a-double",
+    "pk-double-to-8-find-a-double"
+   ]
+  },
+  "PK-c-parts10": {
+   "name": "Parts of 9 and 10",
+   "ccss": "PK early years (K.OA.A.3 preview, pictures)",
+   "strand": "addsub",
+   "gen": {
+    "kind": "parts",
+    "totals": [
+     9,
+     10
+    ]
+   },
+   "lessons": [
+    "pk-composition-to-10"
+   ]
+  },
+  "PK-c-cnt20": {
+   "name": "Count to 20",
+   "ccss": "PK early years (K.CC.A.1 preview)",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 1,
+    "hi": 20,
+    "both": true
+   },
+   "lessons": [
+    "pk-continue-patterns-beyond-10-10-13"
+   ]
+  },
+  "PK-c-hm20": {
+   "name": "How many? 11 to 20",
+   "ccss": "PK early years (K.CC.B.5 preview)",
+   "strand": "count",
+   "gen": {
+    "kind": "count",
+    "lo": 11,
+    "hi": 20,
+    "pics": [
+     "frames"
+    ]
+   },
+   "lessons": [
+    "pk-build-numbers-beyond-10-10-13"
+   ]
+  }
+ },
+ "levels": [
+  {
+   "mix": {
+    "PK-c-cnt10": 40
+   },
+   "new": [
+    "PK-c-cnt10"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm3": 26,
+    "PK-c-cnt10": 14
+   },
+   "new": [
+    "PK-c-hm3"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-ml5": 22,
+    "PK-c-hm3": 10,
+    "PK-c-cnt10": 8
+   },
+   "new": [
+    "PK-c-ml5"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm5": 20,
+    "PK-c-ml5": 8,
+    "PK-c-hm3": 6,
+    "PK-c-cnt10": 6
+   },
+   "new": [
+    "PK-c-hm5"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-parts5": 20,
+    "PK-c-hm5": 8,
+    "PK-c-ml5": 6,
+    "PK-c-cnt10": 6
+   },
+   "new": [
+    "PK-c-parts5"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm0": 20,
+    "PK-c-parts5": 8,
+    "PK-c-ml5": 6,
+    "PK-c-cnt10": 6
+   },
+   "new": [
+    "PK-c-hm0"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm8": 22,
+    "PK-c-hm0": 6,
+    "PK-c-parts5": 6,
+    "PK-c-ml5": 6
+   },
+   "new": [
+    "PK-c-hm8"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-ml10": 20,
+    "PK-c-hm8": 8,
+    "PK-c-cnt10": 6,
+    "PK-c-parts5": 6
+   },
+   "new": [
+    "PK-c-ml10"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-parts8": 20,
+    "PK-c-ml10": 8,
+    "PK-c-hm8": 6,
+    "PK-c-cnt10": 6
+   },
+   "new": [
+    "PK-c-parts8"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm10": 20,
+    "PK-c-parts8": 8,
+    "PK-c-ml10": 6,
+    "PK-c-hm8": 6
+   },
+   "new": [
+    "PK-c-hm10"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-more": 20,
+    "PK-c-hm10": 8,
+    "PK-c-ml10": 6,
+    "PK-c-parts8": 6
+   },
+   "new": [
+    "PK-c-more"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-dbl": 18,
+    "PK-c-more": 8,
+    "PK-c-hm10": 6,
+    "PK-c-parts8": 8
+   },
+   "new": [
+    "PK-c-dbl"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-parts10": 20,
+    "PK-c-dbl": 8,
+    "PK-c-more": 6,
+    "PK-c-ml10": 6
+   },
+   "new": [
+    "PK-c-parts10"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-cnt20": 22,
+    "PK-c-parts10": 8,
+    "PK-c-dbl": 4,
+    "PK-c-more": 6
+   },
+   "new": [
+    "PK-c-cnt20"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm20": 20,
+    "PK-c-cnt20": 10,
+    "PK-c-parts10": 6,
+    "PK-c-ml10": 4
+   },
+   "new": [
+    "PK-c-hm20"
+   ]
+  },
+  {
+   "mix": {
+    "PK-c-hm8": 10,
+    "PK-c-hm10": 10,
+    "PK-c-hm5": 8,
+    "PK-c-hm0": 6,
+    "PK-c-parts10": 6
+   },
+   "name": "Review: how many? (to 10)"
+  },
+  {
+   "mix": {
+    "PK-c-cnt20": 14,
+    "PK-c-ml10": 14,
+    "PK-c-more": 12
+   },
+   "name": "Review: counting, 1 more and 1 less"
+  },
+  {
+   "mix": {
+    "PK-c-parts8": 6,
+    "PK-c-parts10": 6,
+    "PK-c-dbl": 6,
+    "PK-c-ml10": 8,
+    "PK-c-more": 6,
+    "PK-c-cnt20": 4,
+    "PK-c-hm20": 4
+   },
+   "name": "Whole year mix"
+  }
+ ],
+ "topic_skills": {
+  "PK-w-cnt5": {
+   "name": "Count the dots (to 5)",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "t_dots",
+    "lo": 1,
+    "hi": 5
+   }
+  },
+  "PK-w-shape": {
+   "name": "Shapes: sides and corners",
+   "ccss": "PK early years (K.G.B.4 preview)",
+   "strand": "pv",
+   "gen": {
+    "kind": "t_shape",
+    "shapes": [
+     "triangle",
+     "square",
+     "rectangle",
+     "circle"
+    ]
+   }
+  },
+  "PK-w-cnt10": {
+   "name": "Count the dots (6 to 10)",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "t_dots",
+    "lo": 6,
+    "hi": 10
+   }
+  },
+  "PK-w-more2": {
+   "name": "2 more, 2 less (to 10)",
+   "ccss": "PK early years",
+   "strand": "count",
+   "gen": {
+    "kind": "moreless",
+    "lo": 1,
+    "hi": 10,
+    "by": 2
+   }
+  },
+  "PK-w-cnt30": {
+   "name": "Count past 20",
+   "ccss": "PK early years (K.CC.A.1 preview)",
+   "strand": "count",
+   "gen": {
+    "kind": "countseq",
+    "lo": 10,
+    "hi": 30
+   }
+  },
+  "PK-w-share": {
+   "name": "Share fairly",
+   "ccss": "PK early years",
+   "strand": "addsub",
+   "gen": {
+    "kind": "t_share"
+   }
+  }
+ },
+ "topics": [
+  {
+   "weeks": [
+    1,
+    5
+   ],
+   "name": "Count the dots (to 5)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt5"
+   ]
+  },
+  {
+   "weeks": [
+    6,
+    7
+   ],
+   "name": "Shapes: sides and corners",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-shape"
+   ]
+  },
+  {
+   "weeks": [
+    8,
+    8
+   ],
+   "name": "Count the dots (to 5)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt5"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    9,
+    10
+   ],
+   "name": "Shapes: sides and corners",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-shape"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    11,
+    12
+   ],
+   "name": "Count the dots (to 5)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt5"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    13,
+    16
+   ],
+   "name": "Count the dots (6 to 10)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt10"
+   ]
+  },
+  {
+   "weeks": [
+    17,
+    17
+   ],
+   "name": "Doubles to 10",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-c-dbl"
+   ]
+  },
+  {
+   "weeks": [
+    18,
+    19
+   ],
+   "name": "2 more, 2 less (to 10)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-more2"
+   ]
+  },
+  {
+   "weeks": [
+    20,
+    21
+   ],
+   "name": "Count the dots (6 to 10)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt10"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    22,
+    23
+   ],
+   "name": "Doubles to 10",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-c-dbl"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    24,
+    26
+   ],
+   "name": "Shapes: sides and corners",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-shape"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    27,
+    28
+   ],
+   "name": "Count past 20",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt30"
+   ]
+  },
+  {
+   "weeks": [
+    29,
+    29
+   ],
+   "name": "2 more, 2 less (to 10)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-more2"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    30,
+    31
+   ],
+   "name": "Shapes: sides and corners",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-shape"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    32,
+    33
+   ],
+   "name": "Share fairly",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-share"
+   ]
+  },
+  {
+   "weeks": [
+    34,
+    34
+   ],
+   "name": "Doubles to 10",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-c-dbl"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    35,
+    36
+   ],
+   "name": "Count past 20",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt30"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    37,
+    37
+   ],
+   "name": "2 more, 2 less (to 10)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-more2"
+   ],
+   "review": true
+  },
+  {
+   "weeks": [
+    38,
+    38
+   ],
+   "name": "Count the dots (6 to 10)",
+   "ccss": "PK early years",
+   "skills": [
+    "PK-w-cnt10"
+   ],
+   "review": true
+  }
+ ]
+}
