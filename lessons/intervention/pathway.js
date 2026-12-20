@@ -382,16 +382,25 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const quizzesOf = r => (A && A.pathQuizzes ? A.pathQuizzes(W, s.id, r.grade) : []);
     const keysOf = (r, w) => { const C = checksOf(r); return (C.length ? C : [{ slug: s.id }]).map(c => w + ':' + c.slug + ':' + r.grade).join(' '); };
     // every paper: the paper, Slides, Key, Key slides, Print (mockup 6)
-    const paperBtns = (label, paper, key) => (paper && A ? A.btn(label, paper) + A.keys([['Key', key]]) + A.printBtn('Print', paper) : '<span class="as-none">not built yet</span>');
+    // wave 2 (Tim, 20 Dec): every paper is the site's three-part button (AwsajAssess.block3: PRINT Paper | SHOW On the board | CHECK Key, then Print, Key on the board)
+    const paperBtns = (label, paper, key) => (paper && A ? (A.block3 ? A.block3([[label, paper, key]]) : A.btn(label, paper) + A.keys([['Key', key]]) + A.printBtn('Print', paper)) : '<span class="as-none">not built yet</span>');
     const EXIT = `<p class="pwl-exit" data-exit-bar><b>Exit:</b> 80% overall <u>and</u> every key skill passed (1 of 2 right)</p>`;
     const qWeeks = r => { const Q = quizzesOf(r); return Q.length ? `<div class="as-btns pwl-qw">${Q.map(q => `<button type="button" class="as-b as-q" data-glance-pop data-glance-assess="quiz:${r.grade}:${q.week}" aria-haspopup="dialog" aria-expanded="false" aria-label="Weekly quiz, week ${q.week}">Week ${q.week}</button>`).join('')}</div>` : '<div class="as-btns"><span class="as-none">not built yet</span></div>'; };
+    // ---- wave 2 (Tim, 20 Dec; mockups 33 left, 31 Look 3, 29 A): numbered black heading bars, and step 2 "Pick the starting
+    // grade": the strand's grades as one row of joined steps; the picked one is gold and only its screen shows (3 Before,
+    // 4 the lessons, 5 After). "Open all" / "Close all" show every grade, one under the other, as before.
+    const hb = (n, title, kicker, sub) => `<div class="pwl-hb"><span class="pwl-n">${n}</span><span class="pwl-hbt">${kicker ? `<small class="mono">${esc(kicker)}</small>` : ''}<b>${esc(title)}</b></span>${sub ? `<small class="pwl-hbs">${sub}</small>` : ''}</div>`;
+    const stG = ctx.startG || '';
+    const picker = `<div class="pwl-pick" data-pw-steps="${esc(s.id)}">${hb(2, 'Pick the starting grade', '', 'lessons in each grade')}` +
+      `<div class="pwl-steps" role="group" aria-label="The grades of this strand: pick one to see its lessons">${s.rungs.map(r => `<button type="button" class="pwl-st pwl-g${r.grade}" data-pw-step="${r.grade}" aria-pressed="false" title="${esc((GNAME[r.grade] || r.grade) + ': its step checks and lessons')}"><b>${esc(r.grade === 'PK' ? 'PK4' : r.grade.replace('G', ''))}</b><small>${cnt(r, 'lesson')}</small>${stG === r.grade ? '<i class="pwl-stg">Start</i>' : ''}</button>`).join('')}</div>` +
+      `<div class="pw-oc" role="group" aria-label="Every grade"><span>Every grade, one under the other:</span><button type="button" data-oc="1">${ic('chevrons-up-down', 18)} Open all</button><button type="button" data-oc="0">${ic('chevrons-down-up', 18)} Close all</button></div></div>`;
     // 1 Once per strand: the placement check (Form A or Form B)
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
-    const sHtml = sf.A || sf.B ? A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]]) : '';
+    const sHtml = sf.A || sf.B ? (A.block3 ? A.block3([['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) : A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]])) : '';
     const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Once per strand</small></div><div class="ll-items">` +
-      `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}"><div class="k">Strand assessment · ${esc(s.name)}</div>` +
+      `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}">${hb(1, 'Strand assessment', '', s.name)}` +
       `<div class="as-strip">${stepBox(1, 'strand', 'Once per strand, at the start', 'Strand assessment: ' + s.name, sHtml)}</div>` +
-      `<p class="n">Give it once, before the first lesson of this strand: Form A or Form B. The result tells you the grade where each student starts.</p></div>${sgFold('sg-lad')}</div></section>`;
+      `<p class="n">Give it once, before the first lesson of this strand: Form A or Form B. Stop after the grade where the student gets 0 or 1 right. Start there.</p></div>${picker}${sgFold('sg-lad')}</div></section>`;
     // one card per grade: First day (rung pre-assessment), the lessons, Last day · STOP (rung post-assessment)
     const nR = s.rungs.length;
     const card = (r, i) => {
@@ -411,23 +420,19 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         : `<div class="as-strip" data-rung-tests="${r.grade}">${stepBox(1, 'unit', 'First day', 'Step check: Before', paperBtns('Before', c0.before, c0.beforeKey))}</div>`;
       const review = `<div class="ll-ub pwl-review" data-review-quizzes="${r.grade}"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><span class="as-num">2</span>Review day · each week</div><div class="as-what">Pathway quiz: the week's new lessons</div>${qWeeks(r)}</div></div>` +
         `<p class="n">${Q.length ? 'Tap a week to open its quiz, Key, Slides and Print.' : 'The weekly quizzes of this grade are not built yet.'}</p></div>`;
-      const stop = two ? `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}"><div class="as-strip"><div class="as-step as-stop pwl-slim"><div class="as-when">Last day · STOP</div><div class="as-what">End of ${esc(gname)}. Give After A for the part you just finished (at the top of this grade).</div></div></div></div>`
-        : `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}"><div class="as-strip">${stepBox(3, 'stop', 'Last day · STOP', 'End of ' + gname + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '') + '. Step check: After A', paperBtns('After A', c0.afterA, c0.afterAKey))}</div>` +
+      const hb5 = hb(5, two ? 'Last day' : 'After', two ? 'Stop' : 'Step check');
+      const stop = two ? `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}">${hb5}<div class="as-strip"><div class="as-step as-stop pwl-slim"><div class="as-when">Last day · STOP</div><div class="as-what">End of ${esc(gname)}. Give After A for the part you just finished (at the top of this grade).</div></div></div></div>`
+        : `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}">${hb5}<div class="as-strip">${stepBox(3, 'stop', 'Last day · STOP', 'End of ' + gname + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '') + '. Step check: After A', paperBtns('After A', c0.afterA, c0.afterAKey))}</div>` +
           EXIT + `<div class="pwl-afterb" data-after-b="${r.grade}"><div class="k">Only for students who missed</div><div class="as-what">Redo the missed key skills, then After B</div><div class="as-btns">${paperBtns('After B', c0.afterB, c0.afterBKey)}</div></div></div>`;
       return `<section class="ll-wk pwl-wk pw-rung pwl-g${r.grade}" data-grade="${r.grade}" data-rung="${r.grade}" data-open="0"><div class="rail"><b class="mono pwl-mk">${esc(GSHORT(r.grade))}</b><small>${cnt(r, 'lesson')}</small></div><div class="ll-items">` +
-        `<div class="ll-ub pwl-card pwl-g${r.grade}" data-rung-card="${r.grade}"><div class="k"><span>Grade rung ${i + 1} of ${nR} · First day to Last day</span>${ck}</div>` +
+        `<div class="ll-ub pwl-card pwl-g${r.grade}" data-rung-card="${r.grade}">${hb(3, two ? 'Before and After' : 'Before', two ? 'Step checks, 2 parts' : 'Step check')}<div class="k"><span>Grade rung ${i + 1} of ${nR} · First day to Last day</span>${ck}</div>` +
         `<button type="button" class="pw-rh" aria-expanded="false" title="Open or close this grade: its lessons"><span class="pwl-h"><span>${esc(gname)}${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ':' : ''}</span>${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ' ' + esc(r.name) : ''}</span><span class="pw-chev">${ic('chevron-down', 24)}</span></button>` +
         `<div class="s"><b>${cnt(r, 'lesson')}</b> · ${crit} critical + ${plural(conn, 'connection')} · ${r.steps.length} in the full chain</div>` +
         top + `${more}</div>` +
         `<button type="button" class="pwl-fold" data-open-rung="${r.grade}">${ic('chevrons-up-down', 20)}<span>${cnt(r, 'lesson')} <small>· open to see them, in order</small></span></button>` +
-        `<div class="pw-body"><div class="pw-ls">${r.steps.map(st => step(st, r)).join('')}</div></div>` + review + stop +
+        `<div class="pw-body">${hb(4, gname + ' lessons, in order', '', cnt(r, 'lesson'))}<div class="pw-ls">${r.steps.map(st => step(st, r)).join('')}</div></div>` + review + stop +
         `</div></section>`;
     };
-    const when = A && A.WHEN ? `<section class="pw-when" id="pw-when"><h2>${ic('info', 20)} When to give the assessments</h2>
-      <p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p>
-      <p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></section>` : '';
-    const ctl = `<div class="pwl-ctl"><div class="pw-views" role="group" aria-label="Which steps"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Critical path</b><span>${plural(nLP, 'lesson')} · ${nLC} critical</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full chain</b><span>all ${plural(nLA, 'lesson')} · ${nLC} critical</span></button></div>` +
-      `<div class="pw-oc" role="group" aria-label="Grades"><button type="button" data-oc="1">${ic('chevrons-up-down', 18)} Open all</button><button type="button" data-oc="0">${ic('chevrons-down-up', 18)} Close all</button></div></div>`;
     // ---- at a glance (Tim, 13 Dec: B2 progress bar; mockups handoff L8 glance3): the strand assessment, then one bar per grade
     // rung: Pre and Post are its two ends, one numbered block per lesson in chain order between them (a long Full chain
     // wraps every 20 lessons; Post follows the last lesson). Taught = solid strand colour, not taught = white with an outline
@@ -523,7 +528,112 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       }
       return null;
     };
-    return when + ctl + map + `<div class="ll-tl pw-ladder">${before}${s.rungs.map(card).join('')}</div>`;
+    // the poster header (Look 3): the strand colour block with the huge name, beside the black countdown block (countdown()
+    // fills it: it needs the calendar). "How this works" opens a panel under the poster (When to give the assessments).
+    const nm = String(s.name).split(' '), COLP = SC(s.id) || ['#9AA5B4', '#1A1614'];
+    const views = `<div class="pw-views" role="group" aria-label="Which lessons"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
+    const poster = `<header class="pwp" data-pw-poster="${esc(s.id)}" style="--sc:${COLP[0]};--sc-ink:${COLP[1]}"><div class="pwp-l">` +
+      `<div class="pwp-k mono">Intervention pathway · PK4 to Grade 5</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
+      (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
+      `<div class="pwp-tools">${views}<button type="button" class="pwp-how" data-pw-how aria-expanded="false" aria-controls="pw-when">${ic('info', 20)} How this works</button></div></div>` +
+      `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
+    const how = `<section class="pwp-howp" id="pw-when" data-pw-how-panel hidden><div class="pwl-hb"><span class="pwl-n">?</span><span class="pwl-hbt"><b>How this works</b></span><button type="button" class="pwp-x" data-pw-how aria-label="Close How this works">×</button></div><div class="pwp-hows">` +
+      `<div><h3>1 to 5, left to right</h3><p><b>1</b> Give the strand assessment once, Form A or Form B. <b>2</b> Pick the grade where the group starts. <b>3</b> Give the step check Before on the first day. <b>4</b> Teach the lessons in order. <b>5</b> Give the step check After on the last day, then go up a grade.</p>` +
+      `<p>The Short path has the key lessons only. The Full path has every lesson. A weekly quiz on each review day can help you catch gaps early.</p></div>` +
+      `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 38 school weeks shared between the 8 strands by their key lessons), or your own dates. It is saved on this device.</p></div>` +
+      (A && A.WHEN ? `<div><h3>When to give the assessments</h3><p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p><p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></div>` : '') + `</div></section>`;
+    return poster + how + `<div class="ll-tl pw-ladder">${before}${s.rungs.map(card).join('')}</div>` + map;
+  }
+
+  // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
+  const STEPK = id => 'awsajPathway:step:' + id, PACEK = id => 'awsajPathway:pace:' + id;
+  // My Teaching's groups (home/teaching.js, this device only): read here, never written
+  const myTeaching = () => { try { const o = JSON.parse(localStorage.getItem('awsaj_my_teaching_v1') || 'null'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } };
+  const groupOf = id => (Array.isArray(myTeaching().groups) ? myTeaching().groups : []).find(g => g && g.path === 'iv' && g.strand === id && g.name) || null;
+  // g: a grade (that grade's screen: 3 Before, 4 its lessons, 5 After) or '' (every grade, one under the other)
+  function setMode(el, g) {
+    const rungs = [...el.querySelectorAll('.pw-ladder .pw-rung')], on = g && rungs.some(r => r.dataset.grade === g) ? g : '';
+    el.dataset.mode = on ? 'step' : 'all';
+    rungs.forEach(r => r.classList.toggle('cur', r.dataset.grade === on));
+    el.querySelectorAll('[data-pw-step]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pwStep === on)));
+    const li = on && rungs.find(r => r.dataset.grade === on); if (li && li.classList.contains('sg-off')) sgReveal(el, li);   // a grade below the class's start: shown faded
+  }
+  // ---- dates: plain "YYYY-MM-DD" text. window.AWSAJ_TODAY pretends it is another day (tests), as in My Teaching.
+  const pad2 = n => (n < 10 ? '0' : '') + n, ymd = d => d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  const toD = x => { const a = String(x).split('-').map(Number); return new Date(a[0], a[1] - 1, a[2]); };
+  const okDay = x => /^\d{4}-\d\d-\d\d$/.test(x || '');
+  const todayY = () => (okDay(window.AWSAJ_TODAY) ? window.AWSAJ_TODAY : ymd(new Date()));
+  const DW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const niceD = x => { if (!okDay(x)) return ''; const d = toD(x); return DW[d.getDay()] + ' ' + d.getDate() + ' ' + MO[d.getMonth()]; };
+  // the school days of the year, from the site calendar (PACING.weekDates, in the home app) with My Teaching's rule
+  // (home/teaching.js daysOf): a week's days from start to end, a short week only its first "days" days, extra weeks left out
+  let sdMemo = null;
+  function schoolDays() {
+    if (sdMemo) return sdMemo; const W = (window.PACING || {}).weekDates; if (!W || !Object.keys(W).length) return null;
+    const wn = k => parseInt(String(k).replace(/\D/g, ''), 10) || 0, out = [];
+    Object.keys(W).filter(k => W[k] && W[k].start && !W[k].extra).sort((a, b) => wn(a) - wn(b)).forEach(k => { const w = W[k], d = [];
+      for (let x = toD(w.start), z = toD(w.end || w.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) d.push(ymd(x));
+      out.push(...(typeof w.days === 'number' && w.days >= 0 && w.days < d.length ? d.slice(0, w.days) : d)); });
+    return (sdMemo = out);
+  }
+  // the school days from t up to (not counting) the stop day; with no calendar (the strand pages on their own): Sunday to Thursday
+  function daysTo(t, stop) { const S = schoolDays(); if (S) return S.filter(d => d >= t && d < stop).length;
+    let n = 0; for (let x = toD(t), z = toD(stop); x < z; x.setDate(x.getDate() + 1)) if (x.getDay() <= 4) n++; return n; }
+  // "Pacing with" (Tim, 19 Dec, mockup 31): a grade's calendar (default: the grade the group follows), the pathway itself
+  // (the 38 school weeks shared between the 8 strands by their key lessons: Short path steps), or my own dates. Saved on this device.
+  const PATH_WEEKS = 38;
+  const paceOf = id => { let o = {}; try { o = JSON.parse(store.get(PACEK(id), '{}')) || {}; } catch (e) { } return o; };
+  const keyN = x => x.rungs.reduce((a, r) => a + r.steps.filter(q => q.critical || q.connection).length, 0);
+  function countdown(el, ctx) {
+    const box = el.querySelector('[data-pw-count]'); if (!box || !ctx) return;
+    const s = ctx.s, t = todayY(), g = groupOf(s.id), st = paceOf(s.id), my = myTeaching();
+    const mode = ['grade', 'path', 'own'].includes(st.mode) ? st.mode : 'grade';
+    const G = ORDER.includes(st.grade) ? st.grade : g && ORDER.includes(g.follow) ? g.follow : ((Array.isArray(my.grades) ? my.grades : []).find(x => ORDER.includes(x)) || 'G3');
+    const strands = (ctx.pw && ctx.pw.strands) || [s], all = strands.reduce((a, x) => a + keyN(x), 0), share = all ? keyN(s) / all * PATH_WEEKS : 0;
+    const key = (el.__cdKey = {});
+    const draw = R => { if (el.__cdKey !== key) return;
+      const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
+      const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;
+      let big;
+      if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Awsaj Math</a>, or pick My own dates.</small></span></div>`;
+      else if (R.wait) big = `<p class="pwp-wait">Counting the school days…</p>`;
+      else if (R.ask) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>Pick your stop day.</i><small>Open Pacing with and choose the start and stop dates.</small></span></div>`;
+      else { const n = R.n, w = Math.floor(n / 5), d = n % 5;
+        big = `<div class="pwp-big"><b class="pwp-n" data-pw-days="${n}">${n}</b><span><i>${n === 1 ? 'school day' : 'school days'} left.</i><small>${R.sub}${n > 5 ? ` · about ${plural(w, 'week')}${d ? ' and ' + plural(d, 'day') : ''}` : ''}</small></span></div>` +
+          `<ol class="pwp-line"><li class="now"><b>Today</b><small>${niceD(t)}</small></li><li class="stop"><b>${esc(R.stopLab)}</b><small>${niceD(R.stop)}</small></li>` +
+          (R.nextLab ? `<li class="nx"><b>${esc(R.nextLab)}</b><small>${R.next ? niceD(R.next) : esc(R.nextSub || '')}</small></li>` : '') + '</ol>'; }
+      const opt = (m, title, sub, extra) => `<div class="pwp-opt${mode === m ? ' on' : ''}"><label><input type="radio" name="pwpace-${esc(s.id)}" value="${m}" data-pw-pace-opt${mode === m ? ' checked' : ''}><b>${title}</b></label><small>${sub}</small>${extra || ''}</div>`;
+      const menu = `<div class="pwp-menu" data-pw-pace-menu${open ? '' : ' hidden'}><div class="pwp-mk mono">${g ? 'This group is paced with' : 'This strand is paced with'}</div>` +
+        opt('grade', "A grade's calendar", `Stop when <select data-pw-pace-grade aria-label="Which grade's calendar">${ORDER.map(x => `<option value="${x}"${x === G ? ' selected' : ''}>${GNAME[x]}</option>`).join('')}</select> stops this domain.${g && g.follow ? ' ' + esc(g.name) + ' follows ' + esc(GNAME[g.follow] || g.follow) + '.' : ''}`) +
+        opt('path', 'The pathway itself', `No grade. This strand gets ${share.toFixed(1)} of the ${PATH_WEEKS} school weeks (${keyN(s)} of ${all} key lessons).`) +
+        opt('own', 'My own dates', 'I pick the start and the stop day for this group.', mode === 'own' ? `<span class="pwp-dates"><label>Start <input type="date" data-pw-pace-a value="${esc(okDay(st.a) ? st.a : '')}"></label><label>Stop <input type="date" data-pw-pace-z value="${esc(okDay(st.z) ? st.z : '')}"></label></span>` : '') + '</div>';
+      box.innerHTML = head + big + menu;
+    };
+    if (mode === 'own') {
+      if (!okDay(st.z)) return draw({ ask: true });
+      const a = okDay(st.a) && st.a > t ? st.a : t;
+      return draw({ n: st.z > a ? daysTo(a, st.z) : 0, stop: st.z, stopLab: 'Your stop day', sub: (a > t ? 'Starts ' + niceD(a) + ' · ' : '') + 'Your own dates <button type="button" class="pwp-back" data-pw-pace-reset>Put back</button>', nextLab: 'Strand assessment', nextSub: 'next strand, first day' });
+    }
+    if (mode === 'path') {
+      const S = schoolDays(); if (!S) return draw({ na: true });
+      const from = g && okDay(g.since) ? g.since : okDay(st.since) ? st.since : t;
+      let i0 = S.findIndex(d => d >= from); if (i0 < 0) i0 = S.length - 1;
+      const stop = S[Math.min(S.length - 1, i0 + Math.max(1, Math.round(share * 5)))];
+      return draw({ n: stop > t ? daysTo(t, stop) : 0, stop, stopLab: 'Stop: weeks used', sub: 'This strand: ' + share.toFixed(1) + ' weeks from ' + niceD(S[i0]), nextLab: 'Strand assessment', nextSub: 'next strand, first day' });
+    }
+    // a grade's calendar: the domain blocks of My Teaching's calendar (home/teaching.js view, home/progress.js gradeLists);
+    // the stop is the domain assessment day (the block's last school day, or the day the group moved it to)
+    const TT = window.AwsajTeaching, PP = window.AwsajProgressPage;
+    if (!TT || !TT.view || !PP || !PP.loadAll || !schoolDays()) return draw({ na: true });
+    draw({ wait: true });
+    PP.loadAll().then(D => {
+      const real = g && g.follow === G && TT.store ? (TT.store.get().groups || []).find(x => x.id === g.id) : null;
+      const fake = { id: 'pw-count', name: 'pw', color: '#F6C96A', path: 'grade', grade: G, pace: 'Standard', strand: '', start: '', follow: '', since: t, dom: '', marks: {}, given: {}, moved: {}, keep: {}, stop: {}, ok: {} };
+      const v = TT.view(real || fake, D), L = (v.lists || []).filter(x => x.kind !== 'enrich'), i = L.findIndex(x => x.z >= t);
+      if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
+      const C = L[i], dt = v.C === C ? (v.tests || []).find(x => x.kind === 'domain') : null, stop = dt && okDay(dt.date) ? dt.date : C.z, N = L[i + 1];
+      draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name), nextLab: 'New strand assessment', next: N ? N.a : '', nextSub: 'start of the next domain' });
+    }, () => draw({ na: true }));
   }
 
   // ---- the events of one ladder (el holds it)
@@ -535,17 +645,41 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const setOpen = (li, on) => { li.dataset.open = on ? '1' : '0'; li.querySelector('.pw-rh').setAttribute('aria-expanded', on ? 'true' : 'false'); };
     const saveOpen = () => store.set(OK, JSON.stringify([...el.querySelectorAll('.pw-rung[data-open="1"]')].map(x => x.dataset.grade)));
     el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, openSet.includes(li.dataset.grade)));
+    // the screen: the grade picked last on this device, else the group's starting grade, else the first grade
+    { const sv = store.get(STEPK(s.id), ''); setMode(el, sv === 'all' ? '' : (sv || ctx.startG || (s.rungs[0] || {}).grade || '')); }
     if (el.__pwl) return; el.__pwl = true;
+    // the countdown's "Pacing with" menu: every change is saved on this device and counted again
+    el.addEventListener('change', e => {
+      const c = el.__pwlCtx || ctx, id = c.s.id, o = paceOf(id), x = e.target;
+      if (x.matches('[data-pw-pace-opt]')) { o.mode = x.value; if (o.mode === 'path' && !o.since) o.since = todayY(); }
+      else if (x.matches('[data-pw-pace-grade]')) { o.mode = 'grade'; o.grade = x.value; }
+      else if (x.matches('[data-pw-pace-a]')) o.a = x.value;
+      else if (x.matches('[data-pw-pace-z]')) o.z = x.value;
+      else return;
+      store.set(PACEK(id), JSON.stringify(o)); el.__paceOpen = true; countdown(el, c);
+    });
+    window.addEventListener('awsaj-teaching-change', () => countdown(el, el.__pwlCtx));
     el.addEventListener('click', e => {
       ctx = el.__pwlCtx || ctx;
+      const s = ctx.s;
+      const pb = e.target.closest('[data-pw-pace]'), pm = e.target.closest('[data-pw-pace-menu]');
+      if (pb && el.contains(pb)) { el.__paceOpen = !el.__paceOpen; const m = el.querySelector('[data-pw-pace-menu]'); if (m) m.hidden = !el.__paceOpen; pb.setAttribute('aria-expanded', String(!!el.__paceOpen)); return; }
+      if (e.target.closest('[data-pw-pace-reset]')) { const o = paceOf(s.id); o.mode = 'grade'; store.set(PACEK(s.id), JSON.stringify(o)); countdown(el, ctx); return; }
+      if (el.__paceOpen && !pm) { el.__paceOpen = false; const m = el.querySelector('[data-pw-pace-menu]'); if (m) m.hidden = true; const b = el.querySelector('[data-pw-pace]'); if (b) b.setAttribute('aria-expanded', 'false'); }
+      const ps = e.target.closest('[data-pw-step]');
+      if (ps && el.contains(ps)) { setMode(el, ps.dataset.pwStep); store.set(STEPK(s.id), ps.dataset.pwStep); return; }
+      const hw = e.target.closest('[data-pw-how]');
+      if (hw && el.contains(hw)) { const P0 = el.querySelector('[data-pw-how-panel]'); if (!P0) return; P0.hidden = !P0.hidden;
+        el.querySelectorAll('.pwp-how').forEach(b => b.setAttribute('aria-expanded', String(!P0.hidden))); if (!P0.hidden) P0.scrollIntoView({ block: 'nearest' }); return; }
       const v = e.target.closest('[data-view]');
       if (v && el.contains(v) && v.closest('.pw-views')) { const f = v.dataset.view === 'full'; el.dataset.view = f ? 'full' : 'crit';
         el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f ? 'full' : 'crit'); return; }
       const h = e.target.closest('.pw-rh, [data-open-rung]'); if (h) { const li = h.closest('.pw-rung'); setOpen(li, li.dataset.open !== '1'); saveOpen(); return; }
-      const oc = e.target.closest('[data-oc]'); if (oc) { el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, oc.dataset.oc === '1')); saveOpen(); return; }
+      const oc = e.target.closest('[data-oc]'); if (oc) { setMode(el, ''); store.set(STEPK(s.id), 'all'); el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, oc.dataset.oc === '1')); saveOpen(); return; }
       const sc = e.target.closest('[data-sg-chip]'); if (sc && el.contains(sc)) { if (popBtn === sc) closePop(); else sgPicker(el, sc); return; }
       const sf = e.target.closest('[data-sg-toggle]'); if (sf && el.contains(sf)) { el.__sgPeek = !el.__sgPeek; paint(el); return; }
-      const sl = e.target.closest('a[href*="#step-"]'); if (sl && el.contains(sl)) { let st = null; try { st = document.getElementById(decodeURIComponent(sl.getAttribute('href').split('#')[1])); } catch (x) { } sgReveal(el, st); }
+      const sl = e.target.closest('a[href*="#step-"]'); if (sl && el.contains(sl)) { let st = null; try { st = document.getElementById(decodeURIComponent(sl.getAttribute('href').split('#')[1])); } catch (x) { } sgReveal(el, st);
+        const li = st && el.contains(st) ? st.closest('.pw-rung') : null; if (li && el.dataset.mode === 'step' && !li.classList.contains('cur')) setMode(el, li.dataset.grade); }
       const g = e.target.closest('[data-glance-pop]');
       if (g && el.contains(g)) { e.preventDefault(); if (popBtn === g) { closePop(); return; } glanceOpen(g, glanceQ(g)); return; }
       act(e, null);
@@ -588,7 +722,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         if (go) { ev.preventDefault(); ev.stopPropagation(); const d = go.dataset, k = d.glanceGo;
           if (k === 'lesson') { const at = shown(`[data-glance-lesson="${CSS.escape(d.id)}"][data-glance-step="${CSS.escape(d.step)}"]`) || b; glanceOpen(at, { kind: 'lesson', id: d.id, step: d.step, grade: d.grade }); }
           else if (k === 'rung') glanceOpen(shown(`[data-glance-rung="${d.grade}"]`) || b, { kind: 'rung', grade: d.grade });
-          else if (k === 'rung-open') { closePop(); const li = el.querySelector(`.pw-rung[data-grade="${d.grade}"]`); if (li) { sgReveal(el, li); setOpen(li, true); saveOpen(); li.scrollIntoView({ block: 'start' }); } }
+          else if (k === 'rung-open') { closePop(); const li = el.querySelector(`.pw-rung[data-grade="${d.grade}"]`); if (li) { sgReveal(el, li); setOpen(li, true); saveOpen(); if (el.dataset.mode === 'step') { setMode(el, d.grade); store.set(STEPK(ctx.s.id), d.grade); } li.scrollIntoView({ block: 'start' }); } }
           return; }
         if (act(ev, b)) ev.stopPropagation();
         else if (pop === me && ev.target.closest('a[href]')) { /* a link: opens in a new tab, the pop-up stays */ }
@@ -599,7 +733,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function goStep(el) {
     if (!/^#step-/.test(location.hash)) return; const st = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!st || !el.contains(st)) return;
     sgReveal(el, st);
-    const li = st.closest('.pw-rung'); if (li && li.dataset.open !== '1') { const h = li.querySelector('.pw-rh'); if (h) h.click(); }
+    const li = st.closest('.pw-rung'); if (li && el.dataset.mode === 'step' && !li.classList.contains('cur')) setMode(el, li.dataset.grade);
+    if (li && li.dataset.open !== '1') { const h = li.querySelector('.pw-rh'); if (h) h.click(); }
     if (!st.classList.contains('crit') && el.dataset.view === 'crit') { const fb = el.querySelector('.pw-views [data-view=full]'); if (fb) fb.click(); }
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
   }
@@ -608,8 +743,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const got = {};
   function mount(el, ctx) {
     const root = ctx.root || '', key = el.__pwlKey = {};
-    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, sup: got['s' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
-      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); };
+    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, sup: got['s' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/',
+        startG: (groupOf(ctx.s.id) || {}).start || startOf(ctx.s.id) || '' }, ctx);
+      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); countdown(el, c); };
     const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root] && got['n' + root]);
     draw();
     return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root), nfOf(root)]).then(([clips, hw, xp, sup, nf]) => {
@@ -642,7 +778,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return;
     }
     document.title = s.name + ' · Intervention pathway';
-    main.innerHTML = top + `<h1 class="pw-sh${SC(s.id) ? ' sc' : ''}" data-strand-title="${esc(s.id)}"${scStyle(s.id)}>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + banner + '<div id="pwLadder"></div>';
+    // wave 2 (Tim, 20 Dec): the ladder starts with its own poster header (the strand name, the countdown, How this works)
+    main.innerHTML = top + `<h1 class="pw-sh pw-vh" data-strand-title="${esc(s.id)}">${esc(s.name)}</h1>` + '<div id="pwLadder"></div>';
     const lad = document.getElementById('pwLadder');
     return mount(lad, { s, pw, by, AT, root: ROOT, strandHref: id => up + id + '/' }).then(() => {
       main.dataset.view = lad.dataset.view;     // the full-screen link and older readers look at #pw
