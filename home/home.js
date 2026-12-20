@@ -1295,7 +1295,7 @@
       "When a unit ends, this step comes back as \u201cCheck my groups\u201d: a quick look that each group is still on the right pathway."],
     ["The site follows the school calendar: 38 school weeks, one domain at a time. This step shows the week, the domain you are in, its domain assessment day and the domain that comes next.",
       "Schedule by: the grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition."],
-    ["Required: strand assessment on day 1 of each domain, domain assessment at the end. The rest are suggested. Give the strand assessment to the whole class; stop after the grade where a student gets 0 or 1 right: that grade is the starting place.",
+    ["Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested. Give the strand assessment to the whole class; stop after the grade where a student gets 0 or 1 right: that grade is the starting place.",
       "It helps to give it before you make groups, so the groups come from what you see. You can give it later and come back to this step."],
     ["Look for natural groupings: students whose starting places sit close together. Balance scores with how your students work together.",
       "It is recommended to form 1 to 3 groups. Whole-group learning is generally best when possible: it gives the most direct teaching time.",

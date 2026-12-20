@@ -94,7 +94,7 @@ function measure(arg) {
         const NP = window.AwsajNFPrint, pl = NP.plan(type, picks, opt);
         if (!pl.ok) return { ok: false, why: pl.why };
         const D = NP.doc(type, picks, Object.assign({ key: true, code, fonts: fonts }, opt));
-        return D ? { ok: true, html: D.html, items: D.items, n: D.n, pages: D.pages, pn: pl.n } : { ok: false, why: 'doc null' };
+        return D ? { ok: true, html: D.html, items: D.items, n: D.n, pages: D.pages, pn: pl.n, short: !!pl.short } : { ok: false, why: 'doc null' };
       }, [type, picks, opt, 1000 + s * 37 + picks.length, BASE + 'fonts/']);
       const label = `${g} ${type} [${picks.map(p => p.name).join(' + ').slice(0, 60)}] seed ${s}`;
       if (!res.ok) { stats.notOk[type] = (stats.notOk[type] || 0) + 1; if (!res.why || /—/.test(res.why) || /Grade/.test(res.why)) fail(label, 'bad why', res.why); continue; }
@@ -103,13 +103,14 @@ function measure(arg) {
       if (/—/.test(H)) fail(label, 'em dash');
       if (/Grade|Kindergarten/.test(H)) fail(label, 'grade text');
       if (res.items.length !== (opt.sets || 1)) fail(label, 'sets', res.items.length);
-      const want = { sprint: null, eight: 8, ladder20: 20 }[type];
+      // Tim 20 Dec: no fact more than twice on a sheet, so a pick with few facts makes a short sheet (plan says short)
+      const want = { sprint: null, eight: 8, ladder20: 20 }[type] && (res.short ? res.pn : { eight: 8, ladder20: 20 }[type]);
       res.items.forEach((it, si) => {
         if (want && it.list.length !== want) fail(label, 'count', it.list.length);
-        if (type === 'hwhalf' && ![10, 12].includes(it.list.length)) fail(label, 'hw count', it.list.length);
-        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || it.list.length < 20)) fail(label, 'sprint count', it.list.length, opt.count);
+        if (type === 'hwhalf' && (res.short ? it.list.length !== res.pn : ![10, 12].includes(it.list.length))) fail(label, 'hw count', it.list.length);
+        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || (it.list.length < 20 && !res.short))) fail(label, 'sprint count', it.list.length, opt.count);
         it.list.forEach(f => { stats.facts++; const ok = right(f); if (ok === null) stats.mathSkipped++; else { stats.mathChecked++; if (!ok) fail(label, 'wrong answer', f.t, f.a); } });
-        if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (a.join() !== b.join()) fail(label, 'twin set skills differ'); }
+        if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (a.join() !== b.join() && !res.short) fail(label, 'twin set skills differ'); }
       });
       await view.setContent(H, { waitUntil: 'load' });
       await view.evaluate(() => document.fonts.ready);

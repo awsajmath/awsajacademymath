@@ -711,7 +711,7 @@ function MaIntervention() {
   const nSteps = x => nL(x, false), nShort = x => nL(x, true);
   return React.createElement("div", { id: "maIntervention" },
     React.createElement("p", { id: "maBanner", style: { display: "flex", alignItems: "center", gap: 10, margin: "0 0 12px", padding: "10px 14px", borderRadius: 12, background: "#FFF4DC", color: "#5A3D00", fontSize: 17, border: "1px solid #E8D2A8" } },
-      window.AwsajWhen ? AwsajWhen.Rule(React.createElement) : React.createElement("span", null, "Required: strand assessment on day 1 of each domain, domain assessment at the end. The rest are suggested."),
+      window.AwsajWhen ? AwsajWhen.Rule(React.createElement) : React.createElement("span", null, "Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested."),
       React.createElement("a", { href: "lessons/intervention/", "data-act": "allstrands", style: Object.assign({}, MA_B, { marginLeft: "auto", fontSize: 15 }) }, "All strands as a page")),
     React.createElement("div", { id: "maStrands", style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 10 } },
       strands.map(x => React.createElement("button", { key: x.id, "data-strand": x.id, "aria-pressed": x.id === sid, onClick: () => choose(x.id), title: x.about || x.name,
@@ -1237,7 +1237,7 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
   React.useEffect(() => () => maCrumb("g:" + grade.id, []), [grade.id]);
   // the assessment days the site already uses (home/home.js yearAssessments: the same days as Home and My Teaching)
   const gpYA = React.useMemo(() => { const HM = window.AwsajHome; if (!HM || !HM.yearAssessments || !asA) return [];
-    try { return HM.yearAssessments({ grade: grade.id, pace, assess: { ccss: true, unit: true }, iv: {} }, asA, null, null) || []; } catch (e) { return []; } }, [asA, pace, grade.id]);
+    try { return HM.yearAssessments({ grade: grade.id, pace, assess: { ccss: true, unit: true, strand: true }, iv: {} }, asA, null, null) || []; } catch (e) { return []; } }, [asA, pace, grade.id]);
   const dlRef = React.useRef(null);
   React.useEffect(() => { const f = e => { const d = dlRef.current; if (d && d.open && !d.contains(e.target)) d.open = false; }; document.addEventListener("click", f); return () => document.removeEventListener("click", f); }, []);
   // the week-by-week panel opens at this week (it scrolls on its own; the page does not move)
@@ -1523,9 +1523,19 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
   const tabBtn = (k, t) => h("button", { type: "button", role: "tab", "data-grade-tab": k, "aria-selected": tab === k, onClick: () => setTab && setTab(k) }, t);
   // R02 + the unit and domain line: each assessment dot says required or suggested, and which domain and unit it belongs to
   const gpW = o => (AWn ? AWn.whereLine(Object.assign({ grade: grade.id }, o)) : "");
-  const nxD1 = nx && nx.rows.length ? gpDay(nx.rows[0].wk, 0) : "", nxU = nx && nx.main && nx.main[0] ? UNm(nx.main[0]) : "";
-  const steps = [{ t: "Today", d: gpFmt(today), c: "t" }, upE ? { t: "Unit post-assessment", d: gpFmt(upE.iso), c: "u", rq: false, w: gpW({ dom: u.n, unit: UNm(upE.key.slice(6)) }) } : null, endIso ? { t: exE ? "Domain assessment" : "Last lesson day", d: gpFmt(endIso), c: "x", rq: exE ? true : null, w: exE ? gpW({ dom: u.n }) : "" } : null,
-    nx ? { t: nx.u.kind === "domain" ? "New strand assessment" : "Next: " + shortN(nx.u.n), d: (nx.u.kind === "domain" && nxD1 ? gpFmt(nxD1) + " \u00b7 day 1 of " + shortN(nx.u.n) : "from " + lw(nxC)[0]), c: "n", rq: nx.u.kind === "domain" ? true : null, w: nx.u.kind === "domain" ? gpW({ dom: nx.u.n, unit: nxU }) : "" } : null].filter(Boolean);
+  // Tim, 20 Dec: each strand assessment is BEFORE its strand is first taught (the first day of the strand's first unit in the
+  // domain, home.js yearAssessments): often day 1 of a domain, not always (G3 OA: Operations and Algebra from W14). sAt: the
+  // strand assessments from day `a` to day `z` (inclusive), in date order, each { iso, sl, unit }
+  const gpSl = e => String(e.key || "").slice(7);
+  const sAt = (a, z) => gpYA.filter(e => e.kind === "placement" && e.path === "grade").map(e => { const sl = gpSl(e), iso = at(e); return { iso, sl }; }).filter(x => x.iso && x.iso >= a && x.iso <= z).sort((x, y) => (x.iso < y.iso ? -1 : x.iso > y.iso ? 1 : 0));
+  const bFirst = c => { const w = lw(c)[0]; return gpDay(w, 0); }, bLast = c => { const w = lw(c)[1]; return gpDay(w, (((PAC.weekDates || {})[w] || {}).days || 5) - 1); };
+  const sNow = !enrich && endIso ? sAt(today > bFirst(b) ? today : bFirst(b), endIso).filter(x => x.iso >= today && x.iso < endIso && strands.includes(x.sl))[0] || null : null;
+  const sNx = nx && nx.u.kind === "domain" ? sAt(bFirst(nxC), bLast(nxC))[0] || null : null;
+  const nxD1 = sNx ? sNx.iso : nx && nx.rows.length ? gpDay(nx.rows[0].wk, 0) : "", nxU = sNx ? UNm((nx.main || []).find(id => (UN[id] || {}).strand_slug === sNx.sl) || (nx.main || [])[0] || "") : nx && nx.main && nx.main[0] ? UNm(nx.main[0]) : "";
+  const sNowU = sNow ? B.main.find(id => (UN[id] || {}).strand_slug === sNow.sl) || "" : "";
+  const steps = [{ t: "Today", d: gpFmt(today), c: "t" }, sNow ? { iso: sNow.iso, t: "Strand assessment \u00b7 " + strandName(sNow.sl), d: gpFmt(sNow.iso) + " \u00b7 before the strand is first taught", c: "n", rq: true, w: gpW({ dom: u.n, unit: sNowU ? UNm(sNowU) : "" }), s: 1 } : null,
+    upE ? { iso: upE.iso, t: "Unit post-assessment", d: gpFmt(upE.iso), c: "u", rq: false, w: gpW({ dom: u.n, unit: UNm(upE.key.slice(6)) }) } : null].filter(Boolean).sort((x, y) => (x.iso || "") < (y.iso || "") ? -1 : (x.iso || "") > (y.iso || "") ? 1 : 0).concat([endIso ? { t: exE ? "Domain assessment" : "Last lesson day", d: gpFmt(endIso), c: "x", rq: exE ? true : null, w: exE ? gpW({ dom: u.n }) : "" } : null,
+    nx ? { t: nx.u.kind === "domain" ? "New strand assessment" : "Next: " + shortN(nx.u.n), d: (nx.u.kind === "domain" && nxD1 ? gpFmt(nxD1) + " \u00b7 before the strand is first taught" : "from " + lw(nxC)[0]), c: "n", rq: nx.u.kind === "domain" ? true : null, w: nx.u.kind === "domain" ? gpW({ dom: nx.u.n, unit: nxU }) : "" } : null].filter(Boolean));
   const poster = h("header", { className: "gp-poster", "data-gp-poster": b, style: { "--gp-col": gpCol } },
     h("div", { className: "gp-hl" },
       h("div", { className: "gp-kick mono" }, grade.name + " \u00b7 " + (enrich ? "after the domains" : (u.kind === "domain" ? "Domain " : "Block ") + (B.bi + 1) + " of " + nDom) + " \u00b7 " + u.n),
@@ -1538,7 +1548,7 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
       h("div", { className: "gp-big" }, h("b", { "data-gp-days": past ? "past" : isToday ? 0 : nLeft }, past ? "\u2713" : isToday ? "0" : nLeft),
         h("div", null, h("span", { className: "serif" }, past ? (exE ? "Domain assessment given." : "These weeks are done.") : isToday ? (exE ? "Domain assessment today." : "Last lesson day today.") : (nLeft === 1 ? "school day before " : "school days before ") + endWord + "."),
           h("small", null, past ? "It was on " + gpFmt(endIso) + "." : (exE ? "Domain assessment" : "Last lesson day") + (endIso ? " \u00b7 " : ""), past ? null : h("b", null, gpFmt(endIso))))),
-      h("ol", { className: "gp-steps" }, steps.map((x, i) => h("li", { key: i, className: "k-" + x.c }, h("i"), h("b", null, x.t), x.rq != null && AWn ? AWn.Tag(h, x.rq) : null, h("small", null, x.d), x.w && AWn ? AWn.Where(h, x.w) : null))),
+      h("ol", { className: "gp-steps" }, steps.map((x, i) => h("li", { key: i, className: "k-" + x.c, "data-gp-step-strand": x.s ? x.iso : null }, h("i"), h("b", null, x.t), x.rq != null && AWn ? AWn.Tag(h, x.rq) : null, h("small", null, x.d), x.w && AWn ? AWn.Where(h, x.w) : null))),
       AWn && !enrich ? AWn.Rule(h) : null));
   // the year strip: the domains across the weeks, sized by their weeks, "This week" over the current week; a tap opens a domain
   const yr = units.map(([c, x]) => ({ c, x, w: lw(c) }));
@@ -1614,9 +1624,9 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
       !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the domain assessment: Version A for everyone, Version B only for students who missed Version A." +
         (exHref && A ? '<span class="as-btns">' + (DX && DX.pre ? A.btn("Domain assessment · Version A", DX.pre, "as-r") + A.keys([["Key A", DX.preKey]]) + (DX.post ? A.btn("Version B", DX.post, "as-r") + A.keys([["Key B", DX.postKey]]) : "") : A.ccssBtn(exHref, "Domain assessment: " + (ex.exam.n || ""))) + "</span>" : "") } }) : null,
       // the placement check again after the domain exam (Tim, 16 Dec, Progress page Question 7 option C): OPTIONAL, because every
-      // group must take the domain exam; the day after it, the same day for every group; it shows growth since day 1
+      // group must take the domain exam; after it, one a day on a day with no required assessment (home/when.js arrange)
       !shut && !enrich && asA && !(!ex && (u.part === 2 || exIn)) && A && strands.length ? h("div", { className: "as-optline", "data-strand-again": b, dangerouslySetInnerHTML: { __html:
-        '<span class="as-opt">Optional</span><span class="as-optt">The day after the domain assessment: the strand assessment again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
+        '<span class="as-opt">Optional</span><span class="as-optt">After the domain assessment: the strand assessment again, to show growth since the first one. One a day, on a day with no required assessment.</span><span class="as-btns">' +
         strands.map(sl => { const f = A.pick(A.strandTest(T, sl)); return (f.B || f.A) ? A.btn("Strand assessment: " + strandName(sl) + " (Form " + (f.B ? "B" : "A") + ")", f.B || f.A, "as-v") + A.keys([["Key", f.B ? f.BKey : f.AKey]]) : ""; }).join("") + "</span>" } }) : null))),
     tab === "plan" ? null : h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }));
 }

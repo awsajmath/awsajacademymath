@@ -59,9 +59,10 @@
   const take = (K, ctx, pools, n) => K.draw(pools, n, ctx.r, ctx.avoid, ctx.opt.order || spread(pools, n));
   function shortTags(ctx, nSkills) {
     const sk = ctx.names.filter(n => !/^Level \d+$/.test(n)), t = sk.slice(0, nSkills).concat(sk.length > nSkills ? ['and ' + (sk.length - nSkills) + ' more'] : []);
-    const lt = ctx.tags.filter(x => /^Levels? |^Set /.test(x));
+    const lt = ctx.tags.filter(x => /^Levels? |^Set |^Short sheet$|^Grade |^PK4 |^K · /.test(x));
     return t.concat(lt);
   }
+  const short = (d, n) => 'Short sheet: these picks have ' + Math.round(d) + ' different facts that fit, so the page has ' + n + ' (each fact at most twice).';
   const title1 = ctx => ctx.one && !/^Level \d+$/.test(ctx.names[0]) ? ctx.names[0] : '';
 
   /* ---------------------------------------------------------------- P12 timed sprint */
@@ -73,9 +74,10 @@
       const base = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f));
       if (!base.length) return { ok: false, why: 'Needs quick one-step facts. These picks have none.' };
       const all = base.flatMap(p => p.facts);
-      const ws = all.map(f => wid(f, K)).sort((a, b) => a - b), w60 = ws[Math.floor((ws.length - 1) * .6)];
-      let cols = w60 <= 38 ? 4 : w60 <= 53.5 ? 3 : 2;
-      const one = (f, c) => wid(f, K) + 3 <= 186 / c - 8.5;   // a little room to spare: a sprint cell must never spill
+      const one = (f, c) => wid(f, K) * 14 / 13.5 + .5 <= 186 / c - 8.5;   // measured at 13.5pt, drawn at 14pt, with a little room: a sprint cell must never spill
+      // Tim 20 Dec: the columns fit the facts, not the other way round. The most columns that still hold 3 in 4 of the
+      // facts (before, 4 columns from the 60th-percentile width dropped every "78 + 8" and printed only the tables)
+      let cols = [4, 3, 2].find(c => all.filter(f => one(f, c)).length >= all.length * .75) || 2;
       let pools = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f) && one(f, cols));
       if (!pools.length) { cols = 2; pools = poolsOf(picks, f => plainFact(f) && oneStep(f) && one(f, 2)); }
       if (!pools.length) return { ok: false, why: 'The facts are too long for a sprint. Try Across the page.' };
@@ -86,8 +88,9 @@
         if (flat.length) { pools = flat; unit = unitOf(pools); }
       }
       const maxRows = Math.floor(space / unit), cap = maxRows * cols;
-      const n = K.want(opt, cap);
-      return { ok: true, n, cols, pools, unit, rows: Math.ceil(n / cols) };
+      const n0 = K.want(opt, cap), c2 = K.capOf(pools.flatMap(p => p.facts)), n = Math.min(n0, c2);   // each fact at most twice (Tim 20 Dec)
+      if (c2 / K.REP < 6) return { ok: false, why: 'A sprint needs at least 6 different quick facts. These picks have ' + c2 / K.REP + '. Try Across the page.' };
+      return { ok: true, n, cols, pools, unit, rows: Math.ceil(n / cols), short: n < n0, note: n < n0 ? short(c2 / K.REP, n) : '' };
     },
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
@@ -120,10 +123,11 @@
       const fits = f => plainFact(f) && f.f !== 'bar' && wid(f, K) <= EW;
       const pools = poolsOf(picks, fits).map(p => { const s = p.facts.slice().sort((a, b) => size(b) - size(a)); return Object.assign(p, { facts: s.slice(0, Math.max(8, Math.ceil(s.length / 2))) }); });
       if (!pools.length) return { ok: false, why: 'Needs facts that fit in a box. These picks have none.' };
-      return { ok: true, n: 8, pools };
+      const n = Math.min(8, K.capOf(pools.flatMap(p => p.facts)));
+      return { ok: true, n, pools, short: n < 8, note: n < 8 ? short(n / K.REP, n) : '' };
     },
     build(ctx, K) {
-      const pl = ctx.pl, list = take(K, ctx, pl.pools.map(p => p.facts), 8);
+      const pl = ctx.pl, list = take(K, ctx, pl.pools.map(p => p.facts), pl.n);
       const t = title1(ctx);
       return {
         o: { title: 'Eight-up', instr: 'Solve. Use the squares to show your work.', foot: 'Eight-up' + (t ? ' · ' + t : ''), tags: shortTags(ctx, 2) },
@@ -156,21 +160,22 @@
         const by = new Map(); pools[0].facts.forEach(f => { const k = f.s || word(f); if (!by.has(k)) by.set(k, []); by.get(k).push(f); });
         if (by.size > 1) pools = [...by.values()].map(fs => ({ i: 0, name: pools[0].name, level: pools[0].level, facts: fs }));
       }
-      return { ok: true, n: 20, pools };
+      const n = Math.min(20, K.capOf(pools.flatMap(p => p.facts))), hn = Math.ceil(n / 2);
+      return { ok: true, n, half: hn, pools, short: n < 20, note: n < 20 ? short(n / K.REP, n) : '' };
     },
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
-      let list = take(K, ctx, pools, 20);
+      let list = take(K, ctx, pools, pl.n);
       // easiest at the bottom: lower level first, then smaller numbers
       if (!ctx.opt.order) list = list.map((f, j) => ({ f, j })).sort((a, b) => ((pl.pools[a.f.k].level || 0) - (pl.pools[b.f.k].level || 0)) || (size(a.f) - size(b.f)) || (a.j - b.j)).map(x => x.f);
       const t = title1(ctx), lt = K.levelTag(ctx.picks);
       const rung = (f, n, key) => `<div class="rung${wid(f, K) > 66 ? ' sm' : ''}"><b class="n">${n}</b><span class="dtag">${K.esc(word(f, ctx.picks[f.pk].name))}</span>${inn(f, key, K)}</div>`;
-      const col = (from, key) => `<div class="lcol">${list.slice(from, from + 10).map((f, i) => rung(f, from + i + 1, key)).join('')}</div>`;
-      const tags = [t || 'One problem for each step'].concat(ctx.picks.length > 1 && !t ? [ctx.picks.length + ' picks'] : []).concat(lt ? [lt + ' ladder'] : []).concat(ctx.tags.filter(x => /^Set /.test(x)));
+      const H = pl.half || 10, col = (from, key) => `<div class="lcol">${list.slice(from, from + H).map((f, i) => rung(f, from + i + 1, key)).join('')}</div>`;
+      const tags = [t || 'One problem for each step'].concat(ctx.picks.length > 1 && !t ? [ctx.picks.length + ' picks'] : []).concat(lt ? [lt + ' ladder'] : []).concat(ctx.tags.filter(x => /^Set |^Short sheet$/.test(x)));
       return {
-        o: { title: 'Ladder: 20 steps', instr: 'Start at step 1 at the bottom and climb. Each step is a new problem.', foot: 'Ladder: 20 steps' + (t ? ' · ' + t : ''), tags },
+        o: { title: 'Ladder: ' + list.length + ' steps', instr: 'Start at step 1 at the bottom and climb. Each step is a new problem.', foot: 'Ladder: ' + list.length + ' steps' + (t ? ' · ' + t : ''), tags },
         sprint: '', used: list,
-        mk: key => `<div class="ladder"><div class="lwrap"><div class="lcap">Steps 1 to 10 <small>start at the bottom</small></div>${col(0, key)}</div><div class="lwrap"><div class="lcap">Steps 11 to 20 <small>then climb here</small></div>${col(10, key)}</div></div>`,
+        mk: key => `<div class="ladder"><div class="lwrap"><div class="lcap">Steps 1 to ${Math.min(H, list.length)} <small>start at the bottom</small></div>${col(0, key)}</div>${list.length > H ? `<div class="lwrap"><div class="lcap">Steps ${H + 1} to ${list.length} <small>then climb here</small></div>${col(H, key)}</div>` : ''}</div>`,
       };
     },
   });
@@ -200,7 +205,8 @@
       const cols = fit3 >= Math.min(12, all.length / 2) ? 3 : 2;
       const pools = poolsOf(picks, f => ok(f) && span(f, cols, K) === 1);
       if (!pools.length) return { ok: false, why: 'The facts are too long for a half page.' };
-      return { ok: true, n: cols === 3 ? 12 : 10, cols, pools };
+      const n0 = cols === 3 ? 12 : 10, n = Math.min(n0, K.capOf(pools.flatMap(p => p.facts)));
+      return { ok: true, n, cols, pools, short: n < n0, note: n < n0 ? short(n / K.REP, n) : '' };
     },
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);

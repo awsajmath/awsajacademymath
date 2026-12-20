@@ -94,6 +94,17 @@ button{cursor:pointer}
 .lad button.on{outline:3px solid var(--ink);outline-offset:1px;background:var(--gold)!important}
 .lvl{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 12px}.lvl .tag{font:500 12px var(--fm);letter-spacing:.14em;text-transform:uppercase;background:var(--gold);border-radius:5px;padding:3px 8px;flex:none}.lvl b{font:800 17px var(--f)}
 .note{font:500 14px var(--f);color:var(--ink-2);display:flex;align-items:center;gap:6px}
+/* R10 A (Tim 20 Dec): a chip for each saved group at the top of the black block; a chip sets Grade and Level */
+.gchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:4px}.gchips .kick{width:100%}
+.gch{font:700 14px var(--f);color:#fff;background:transparent;border:2px solid #E8DCC0;border-radius:999px;padding:6px 12px;cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gch b{font-weight:800}.gch.on{background:var(--gold);border-color:var(--gold);color:var(--ink)}.gch:hover{border-color:var(--gold)}
+.sugg{display:inline-flex;align-items:center;gap:6px;font:800 13px var(--f);background:var(--gold);color:var(--ink);border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+.sugg.off{background:transparent;color:var(--gold);border:1.5px dashed var(--gold)}
+.gnote{font:500 14px var(--f);color:#fff;background:#2A2420;border:1.5px solid var(--gold);border-radius:8px;padding:6px 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.gnote button{font:800 13px var(--f);background:var(--gold);border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+.ladw{position:relative}.ladw .here{position:absolute;top:-4px;transform:translateX(-50%);font:800 11.5px var(--f);background:var(--ink);color:var(--gold);border-radius:5px;padding:2px 7px;white-space:nowrap;pointer-events:none}
+.ladw .here.lo{transform:translateX(-14px)}.ladw .here.hi{transform:translateX(calc(-100% + 14px))}.ladw .here.lo:after{left:14px}.ladw .here.hi:after{left:auto;right:9px}
+.ladw .here:after{content:'';position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.other{font:500 13.5px var(--f);border:2px dashed var(--ink);border-radius:8px;padding:6px 10px;background:#fff}.other button{font:700 13.5px var(--f);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
 .two{display:flex;gap:10px}.two select{flex:1;height:50px;border:2px solid var(--ink);border-radius:10px;background:#fff;font:700 16px var(--f);padding:0 10px}.two button{height:50px;border:2px solid var(--ink);border-radius:10px;background:#fff;font:800 16px var(--f);padding:0 16px;display:inline-flex;align-items:center;gap:6px}
 /* in every lesson, older programs */
 .every{display:flex;align-items:center;gap:12px;margin-top:26px;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:12px 16px;flex-wrap:wrap}
@@ -136,6 +147,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   <li>The same drill is one tap away in every lesson: the <b>Fluency · 2 min</b> button.</li>
   <li>Nothing about students is saved. Scores stay on the recording paper.</li>
 </ol></div><div class="dcl"><button onclick="this.closest('dialog').close()">Close</button></div></dialog>
+<script src="home/calendar.js"></script><script src="home/when.js"></script><!-- the school calendar and week (R10: each group's suggested level) -->
 <script src="lessons/player/numfluency.js"></script>
 <script src="lessons/player/tips.js"></script><script src="home/howto.js"></script><!-- black hover tips; the shared How this works panel (wave 4) -->
 <script>
@@ -165,7 +177,80 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   // the top bar's links into the website: the home app keeps its page in localStorage awsaj_route
   document.querySelectorAll('[data-route]').forEach(function (a) { a.addEventListener('click', function () { try { var r = a.getAttribute('data-route'); localStorage.setItem('awsaj_route', r ? r : 'null'); } catch (e) { } }); });
   var levels = function () { return (IDX && IDX.grades[S.g] && IDX.grades[S.g].levels) || []; };
-  function setGL(g, l) { var n = ((IDX && IDX.grades[g] && IDX.grades[g].levels) || []).length || 18; S = { g: g, l: Math.max(1, Math.min(n, +l || 1)) }; NF.home(S.g, S.l); }
+  function setGL(g, l) { var n = ((IDX && IDX.grades[g] && IDX.grades[g].levels) || []).length || 18; S = { g: g, l: Math.max(1, Math.min(n, +l || 1)) }; NF.home(S.g, S.l); keepGroup(); }
+
+  /* R10 A (Tim 20 Dec): a chip for each saved group (My Teaching, localStorage awsaj_my_teaching_v1) plus Whole class.
+     A chip sets Grade and Level. With no saved level: grade-level groups start at the calendar's suggestion (18 levels over
+     the school weeks, about 2 weeks a level); Intervention groups start at Level 1 of their rung grade. The LAST level used
+     is kept for each group in awsajNF:groups, keyed by the group's id: grade and level only, never names or scores. */
+  var GKEY = 'awsajNF:groups', AKEY = 'awsajNF:group';
+  function lsGet(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
+  function lsPut(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+  var active = (function () { var a = lsGet(AKEY); return typeof a === 'string' ? a : ''; })();
+  function teachGroups() {
+    var m = lsGet('awsaj_my_teaching_v1'), out = [];
+    (m && Array.isArray(m.groups) ? m.groups : []).forEach(function (g) {
+      if (!g || !g.id || !g.name) return;
+      var iv = g.path === 'iv', gr = iv ? (g.start || g.follow) : g.grade;   // Intervention: the rung grade it is on (its start rung)
+      if (GR.indexOf(gr) >= 0) out.push({ id: String(g.id), name: String(g.name).slice(0, 40), g: gr, iv: iv });
+    });
+    var whole = (m && Array.isArray(m.grades) && m.grades.filter(function (x) { return GR.indexOf(x) >= 0; })[0]) || (out.filter(function (x) { return !x.iv; })[0] || {}).g || S.g;
+    return out.length ? out.concat([{ id: 'class', name: 'Whole class', g: whole, whole: true }]) : [];
+  }
+  // the school week now and the level it suggests: week w of n school weeks = level ceil(w x 18 / n)
+  function weekNow() {
+    var W = window.AwsajWhen; if (!W || !W.schoolDays().length) return null;
+    var cal = (window.AWSAJ_CAL && window.AWSAJ_CAL.weekDates) || {}, all = Object.keys(cal).filter(function (k) { return cal[k] && cal[k].start && !cal[k].extra; });
+    var w = W.wn(W.weekOf(W.today())); return w && all.length ? { w: Math.min(w, all.length), n: all.length } : null;
+  }
+  function suggest(G) {
+    var nL = ((IDX && IDX.grades[G.g] && IDX.grades[G.g].levels) || []).length || 18, wk = weekNow();
+    if (G.iv || !wk) return { g: G.g, l: 1, wk: wk };
+    return { g: G.g, l: Math.max(1, Math.min(nL, Math.ceil(wk.w * nL / wk.n))), wk: wk };
+  }
+  function savedOf(id) { var a = lsGet(GKEY) || {}; var v = a[id]; return v && GR.indexOf(v.g) >= 0 && +v.l ? v : null; }
+  function keepGroup() { if (!active) return; var a = lsGet(GKEY) || {}; a[active] = { g: S.g, l: S.l }; lsPut(GKEY, a); }
+  function pickGroup(id) {
+    var G = teachGroups().find(function (x) { return x.id === id; }); if (!G) return;
+    active = id; lsPut(AKEY, id);
+    var sv = savedOf(id), sg = suggest(G);
+    if (sv && sv.g !== G.g) { NOTE = { id: id, last: sv, now: sg }; S = { g: sv.g, l: sv.l }; }   // the group's grade changed: keep the teacher's pick, offer the new suggestion
+    else { NOTE = null; S = sv ? { g: sv.g, l: sv.l } : { g: sg.g, l: sg.l }; }
+    return load();
+  }
+  var NOTE = null;
+  var lvName = function (g, l) { var L = (IDX && IDX.grades[g] && IDX.grades[g].levels) || [], x = L.find(function (y) { return y[0] === l; }); return x ? x[1] : ''; };
+  function chipsHTML() {
+    var T = teachGroups(); if (!T.length) return '';
+    return '<div class="gchips" role="group" aria-label="Your groups" title="Your groups from My Teaching. Tap one to see its grade and level."><span class="kick">Your groups</span>' + T.map(function (G) {
+      var sv = savedOf(G.id), at = G.id === active ? S : sv && sv.g === G.g ? sv : suggest(G), nm = lvName(at.g, at.l);
+      return '<button class="gch' + (G.id === active ? ' on' : '') + '" data-grp="' + esc(G.id) + '" title="' + esc(G.name + ' · ' + gname(at.g) + ' · Level ' + at.l + (nm ? ': ' + nm : '')) + '"><b>' + esc(G.name) + '</b> · ' + (at.g === 'PK' ? 'PK4' : at.g === 'K' ? 'Grade K' : gname(at.g)) + (G.whole ? '' : ' · Level ' + at.l + (nm ? ': ' + esc(nm) : '')) + '</button>';
+    }).join('') + '</div>';
+  }
+  function activeG() { return active ? teachGroups().find(function (x) { return x.id === active; }) || null : null; }
+  function suggHTML() {
+    var G = activeG(); if (!G || G.whole) return '';
+    var sg = suggest(G), when = sg.wk ? (G.iv ? gname(G.g) + ' rung' : 'week ' + sg.wk.w) : 'Level 1';
+    if (sg.g === S.g && sg.l === S.l) return '<div><span class="sugg" aria-live="polite">Suggested for ' + esc(G.name) + ', ' + when + '</span></div>';
+    return '<div><button class="sugg off" data-sugg="1">Suggested for ' + esc(G.name) + ', ' + when + ': ' + (sg.g === S.g ? '' : gname(sg.g) + ' ') + 'Level ' + sg.l + ' ›</button></div>';
+  }
+  function noteHTML() {
+    if (!NOTE || NOTE.id !== active) return '';
+    var G = activeG(); if (!G) return '';
+    return '<div class="gnote">' + esc(G.name) + ': Last used: ' + gname(NOTE.last.g) + ' Level ' + NOTE.last.l + ' · Suggested now: ' + gname(NOTE.now.g) + ' Level ' + NOTE.now.l + ' <button data-sugg="1">Use the suggestion</button></div>';
+  }
+  // the ladder marks where each group on this grade is about (its last level, else its suggestion)
+  function hereMarks(nL) {
+    return teachGroups().filter(function (G) { return !G.whole; }).map(function (G) {
+      var sv = savedOf(G.id), at = G.id === active ? S : sv && sv.g === G.g ? sv : suggest(G);
+      return at.g === S.g ? { G: G, l: at.l } : null;
+    }).filter(Boolean);
+  }
+  function otherHTML() {
+    var T = teachGroups().filter(function (G) { return !G.whole; }), out = [];
+    T.forEach(function (G) { var sv = savedOf(G.id), at = G.id === active ? S : sv && sv.g === G.g ? sv : suggest(G); if (at.g !== S.g) out.push('<button data-grp="' + esc(G.id) + '" title="' + esc('Open ' + G.name + ' on the ' + gname(at.g) + ' ladder') + '">' + esc(G.name) + ' use the ' + gname(at.g) + ' ladder: about Level ' + at.l + ' ›</button>'); });
+    return out.length ? '<div class="other">' + out.join(' · ') + '</div>' : '';
+  }
   // a problem for the board picture: the level's first plain fact (no picture), the box drawn empty
   function sample() {
     var D = DATA[S.g], lv = D && D.levels.find(function (x) { return x.l === S.l; });
@@ -185,9 +270,9 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     document.getElementById('app').innerHTML =
       '<section class="poster"><div class="pg"><div class="prow"><span class="kick">Number fluency · daily · 2 minutes · PK4 to Grade 5</span><span class="sp"></span><button class="how" data-do="how">' + IC.help + ' How this works</button></div>' +
       '<div class="ptitle"><span class="bolt">' + SV(ZAP) + '</span><h1>Number<em>fluency.<small>Fast facts every day, with the whole class.</small></em></h1></div></div>' +
-      '<div class="pb"><span class="kick">Your class is ' + gname(S.g) + '</span><div class="big2"><b>2</b><em>minutes a day.</em></div>' +
+      '<div class="pb">' + chipsHTML() + '<span class="kick">' + (activeG() && !activeG().whole ? esc(activeG().name) + ' · ' + gname(S.g) + (activeG().iv ? ' · Intervention' : ' · grade level') : 'Your class is ' + gname(S.g)) + '</span><div class="big2"><b>2</b><em>minutes a day.</em></div>' +
       '<div class="facts"><b>10</b> facts · <b>' + sec + '</b> seconds each · <b>' + nsk + '</b> skills from PK4 to Grade 5</div>' +
-      '<div class="pick"><span class="kick">Grade</span>' + pills + '</div><div class="pick"><span class="kick">Level</span><select class="lvsel" id="lvSel" aria-label="Level">' + opts + '</select><span class="facts" style="font-size:14px">' + esc(cur[1]) + '</span></div></div></section>' +
+      '<div class="pick"><span class="kick">Grade</span>' + pills + '</div><div class="pick"><span class="kick">Level</span><select class="lvsel" id="lvSel" aria-label="Level">' + opts + '</select><span class="facts" style="font-size:14px">' + esc(cur[1]) + '</span></div>' + suggHTML() + noteHTML() + '</div></section>' +
       '<section class="doors">' +
       // 1 run a drill
       '<article class="door"><div class="dh"><span class="num">1</span>On the board · with the class</div><div class="db">' +
@@ -200,14 +285,14 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       '<article class="door"><div class="dh"><span class="num">2</span>On paper · print and mark</div><div class="db">' +
       '<div class="dt"><span class="di">' + IC.printer + '</span><div><h2>Print practice</h2><p>Sheets with answer keys. Same code, same problems.</p></div></div>' +
       '<button class="row" data-do="sheets">' + IC.file + '<span><b>Practice sheets</b><small>with answer keys</small></span><span class="ch">' + IC.right + '</span></button>' +
-      '<button class="row" data-do="nod">' + IC.hash + '<span><b>Number of the Day</b><small>Levels 1 to 7</small></span><span class="ch">' + IC.right + '</span></button>' +
+      '<button class="row" data-do="nod">' + IC.hash + '<span><b>Number of the Day</b><small>NOD Levels 1 to 7</small></span><span class="ch">' + IC.right + '</span></button>' +
       '<button class="row" data-do="rec">' + IC.grid + '<span><b>Recording paper</b><small>for board rounds</small></span><span class="ch">' + IC.right + '</span></button>' +
       '<button class="pb2 green" data-do="sheets">' + IC.printer + '<span><small>Print</small>Print a sheet</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
       '<div class="mark"><b>' + IC.check + ' Mark a sheet with the class</b><form id="markF"><input id="markC" placeholder="NF-4821-3K7Q" aria-label="The sheet’s code" autocomplete="off" spellcheck="false"><button>Mark it ›</button></form></div></div></article>' +
       // 3 follow the ladder
       '<article class="door"><div class="dh"><span class="num">3</span>Level by level · through the year</div><div class="db">' +
       '<div class="dt"><span class="di">' + IC.stairs + '</span><div><h2>Follow the ladder</h2><p>' + gname(S.g) + ': ' + nL + ' levels, about two school weeks each.</p></div></div>' +
-      '<div class="lad" role="group" aria-label="Levels">' + steps + '</div>' +
+      '<div class="ladw">' + hereMarks(nL).map(function (h) { return '<span class="here' + (h.l <= 3 ? ' lo' : h.l > nL - 3 ? ' hi' : '') + '" style="left:calc(12px + ' + ((h.l - .5) / nL * 100).toFixed(2) + '% - ' + ((h.l - .5) / nL * 24).toFixed(1) + 'px)">▼ ' + esc(h.G.name) + ' are about here</span>'; }).join('') + '<div class="lad" role="group" aria-label="Levels"' + (hereMarks(nL).length ? ' style="padding-top:26px;height:146px"' : '') + '>' + steps + '</div></div>' + otherHTML() +
       '<div class="lvl"><span class="tag">Level ' + S.l + '</span><b>' + esc(cur[1]) + '</b></div>' +
       '<div class="note">' + IC.check + ' You pick the level each day. It is kept on this device only.</div>' +
       '<div class="two"><select id="lvSel2" aria-label="Start at level">' + LV.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === S.l ? ' selected' : '') + '>Start at Level ' + x[0] + '</option>'; }).join('') + '</select><button data-do="nextlv"' + (S.l >= nL ? ' disabled' : '') + '>Next level ' + IC.right + '</button></div>' +
@@ -224,6 +309,8 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   function panel(tab, d) { return NF.open(tab).then(function () { if (d) NF.act(d); }); }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b || !document.getElementById('app').contains(b) && !b.classList.contains('how')) return;
+    if (b.dataset.grp) return pickGroup(b.dataset.grp);
+    if (b.dataset.sugg) { var G0 = activeG(); if (G0) { var sg = suggest(G0); NOTE = null; S = { g: sg.g, l: sg.l }; return load(); } }
     if (b.dataset.g) { var keep = S.l; setGL(b.dataset.g, keep); return load(); }
     if (b.dataset.l) { setGL(S.g, +b.dataset.l); return draw(); }
     if (b.dataset.drill) { NF.act({ act: 'rddrill', v: b.dataset.drill }); return draw(); }
@@ -246,7 +333,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   setInterval(function () { if (NF && !NF.isOpen() && document.body.dataset.wasOpen) { delete document.body.dataset.wasOpen; draw(); } else if (NF && NF.isOpen()) document.body.dataset.wasOpen = '1'; }, 500);
   function load() {
     return Promise.all([IDX ? Promise.resolve(IDX) : fetch('lessons/player/fluency/index.json').then(function (r) { return r.json(); }).then(function (d) { IDX = d; }), NF.loadV(S.g).then(function (d) { DATA[S.g] = d; })])
-      .then(function () { setGL(S.g, S.l); draw(); })
+      .then(function () { var G = activeG(), sv = G && savedOf(G.id); if (!G && active) { active = ''; lsPut(AKEY, ''); } if (G && !NOTE && sv && sv.g !== G.g) NOTE = { id: G.id, last: sv, now: suggest(G) }; setGL(S.g, S.l); draw(); })
       .catch(function () { document.getElementById('app').innerHTML = '<p>The fluency facts could not load. Check the internet connection and try again.</p>'; });
   }
   load();

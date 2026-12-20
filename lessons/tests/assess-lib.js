@@ -90,7 +90,7 @@
   function strandHtml(d, slug) {
     const AA = A(), T = d.T || {}, W = d.W || {}, s = ST.find(x => x[0] === slug) || [slug, slug, '#E5DED1', '#F1EDE4'];
     const f = AA.placement(T, slug);
-    let h = rule() + AA.namesKey() + `<section class="al-blk al-place"><div class="al-bh"><span class="al-bt">Strand assessment</span><span class="al-bw">Day 1 of each domain · it shows which step each student starts on</span></div>` +
+    let h = rule() + AA.namesKey() + `<section class="al-blk al-place"><div class="al-bh"><span class="al-bt">Strand assessment</span><span class="al-bw">Before the strand is first taught · it shows which step each student starts on</span></div>` +
       `<div class="al-row al-c-violet"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('strand')}<span class="al-rt">Strand assessment: ${esc(s[1])}</span><span class="al-rs">Form A or Form B</span></div>${AA.block3([['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]])}</div></div></section>`;
     GR.forEach(([g]) => {
       const parts = AA.stepChecks(T, slug, g), pq = AA.pathQuizzes(W, slug, g);

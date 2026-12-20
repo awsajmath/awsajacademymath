@@ -4,6 +4,7 @@
 //   - stacked facts: top, sign and bottom give the answer
 //   - division three ways: dividend ÷ divisor = answer, a whole number
 //   - every page type builds for every grade and level, numbers and keys line up
+//   - the level pill reads "Grade 3 · Level 5" (PK4, K, Grade 1 to 5); no other grade words on the paper
 // Run: node lessons/_kit/check_nfprint.js
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -38,7 +39,8 @@ for (const g of ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']) {
   }
   // every page type, every level, with and without the timer and twin sets
   for (const lv of D.levels) {
-    const P = [{ name: 'Level ' + lv.l, level: lv.l, facts: lv.facts }];
+    const P = [{ name: 'Level ' + lv.l, level: lv.l, grade: g, facts: lv.facts }];
+    const GN = { PK: 'PK4', K: 'K', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' }[g];
     for (const t of NP.TYPES) for (const opt of [{}, { timer: 60, sets: 2, count: 30 }]) {
       if (!NP.plan(t.id, P, opt).ok) continue;
       const doc = NP.doc(t.id, P, Object.assign({ code: 4242 }, opt));
@@ -49,7 +51,11 @@ for (const g of ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']) {
         const ok = ns.every((n, i) => n === i + 1);
         const tot = /\/ (\d+)<\/span><\/div><\/div>/.exec(sh);
         if (!ok || ns.length !== doc.n || (tot && +tot[1] !== doc.n)) wrong.push([g, 'page', t.id, 'Level ' + lv.l, 'numbers ' + ns.length + ' vs ' + doc.n]);
-        if (/Grade|Kindergarten|PK4/.test(sh)) wrong.push([g, 'page', t.id, 'shows a grade']);
+        // Tim 20 Dec: the level pill names the grade ("Grade 3 · Level 5"), so sheets for different groups are not mixed up.
+        // No other grade words on the paper.
+        const pill = GN + ' · Level ' + lv.l;
+        if (/<span class="tag( lv)?">/.test(sh) && /class="tag lv"/.test(sh) && sh.indexOf(pill) < 0) wrong.push([g, 'page', t.id, 'level pill without "' + pill + '"']);
+        if (/Grade|Kindergarten|PK4/.test(sh.split(pill).join(''))) wrong.push([g, 'page', t.id, 'shows a grade outside the level pill']);
       }
     }
   }

@@ -9,7 +9,7 @@ global.window = {};
 require(path.join(__dirname, '../paper/clock.js'));
 require(path.join(__dirname, '../player/nfday.js'));
 const ND = window.AwsajNFDay;
-const RANGE = { 1: [1, 10], 2: [11, 20], 3: [21, 99], 4: [101, 999], 5: [1000, 9999], 6: [1000, 9999], 7: [101, 999] };
+const RANGE = { 1: [1, 10], 2: [11, 20], 3: [21, 99], 4: [101, 999], 5: [101, 899], 6: [1000, 9999], 7: [101, 999] };
 const CODES = 3000;
 
 /* ---- independent helpers (written apart from nfday.js) */
@@ -60,6 +60,7 @@ for (let lv = 1; lv <= 7; lv++) {
     const parts = D.html.split('<section class="sheet'), key = parts.find(p => /^ key/.test(p)) || '', stu = parts[1] || '';
     if (D.pages !== 2 || !key) bad(lv, code, 'pages', D.pages, 2);
     if (again.number !== D.number) bad(lv, code, 'same code, same number', again.number, D.number);
+    if (!stu.includes('>NOD Level ' + lv + '<')) bad(lv, code, 'the pill reads "NOD Level ' + lv + '" (Tim 20 Dec)', '', '');
     if (/Grade|grade|Kindergarten|—/.test(D.html)) bad(lv, code, 'paper shows a grade or an em dash', '', '');
     if (/colour|centre/.test(D.html)) bad(lv, code, 'UK spelling', '', '');
     if (!/class="keytag">Answer key</.test(key)) bad(lv, code, 'key tag', '', '');
@@ -107,19 +108,21 @@ for (let lv = 1; lv <= 7; lv++) {
         if (flats !== h || rods !== t || units !== o) bad(lv, code, 'base ten drawing', [flats, rods, units], [h, t, o]);
       }
     } else if (lv <= 6) {
-      const L6 = lv === 6, ds = String(n).split('').map(Number);
+      const L6 = lv === 6, ds = String(n).split('').map(Number), L5 = lv === 5;   // Level 5: 3 digits, every job within 1,000 (Tim 20 Dec)
+      const HI = L5 ? 0 : 1;   // the hundreds digit's place in ds
+      if (L5) { checked++; if (key.includes('1,000 less') || A.more100 > 999) bad(lv, code, 'Level 5 goes past 1,000', A.more100, '<= 999'); }
       checked++; const par = key.match(/class="ov on"[^>]*>(odd|even)</); if (!par || par[1] !== (n % 2 ? 'odd' : 'even')) bad(lv, code, 'odd or even', par && par[1], n % 2 ? 'odd' : 'even');
       const exp = ds.map((d, i) => d ? commas(d * Math.pow(10, ds.length - 1 - i)) : null).filter(Boolean).join(' + ');
       eq(lv, code, 'expanded', A.expanded, exp, key); eq(lv, code, 'words', A.words, say(n), key);
       eq(lv, code, 'round 10', A.r10, roundTo(n, 10)); eq(lv, code, 'round 100', A.r100, roundTo(n, 100));
       [A.r10, A.r100].forEach(v => { checked++; if (!shown(key, commas(v))) bad(lv, code, 'rounding on key', 'missing', v); });
       if (L6) { eq(lv, code, 'round 1,000', A.r1000, roundTo(n, 1000)); checked++; if (!shown(key, commas(A.r1000))) bad(lv, code, 'round 1,000 on key', 'missing', A.r1000); }
-      for (const k of [10, 100, 1000]) { eq(lv, code, k + ' less', A['less' + k], n - k); eq(lv, code, k + ' more', A['more' + k], n + k);
+      for (const k of L5 ? [10, 100] : [10, 100, 1000]) { eq(lv, code, k + ' less', A['less' + k], n - k); eq(lv, code, k + ' more', A['more' + k], n + k);
         checked += 2; if (!shown(key, commas(n - k)) || !shown(key, commas(n + k))) bad(lv, code, k + ' less/more on key', 'missing', [n - k, n + k]); }
       const [big, small] = bigSmall(n);
       eq(lv, code, 'largest', A.largest, big); eq(lv, code, 'smallest', A.smallest, small);
       checked += 2; if (!shown(key, commas(big)) || !shown(key, commas(small))) bad(lv, code, 'largest/smallest on key', 'missing', [big, small]);
-      if (A.clock) { const [hh, mm] = A.clock; checked++; if (hh !== ds[1] || mm !== n % 100 || hh < 1 || hh > 12 || mm > 59) bad(lv, code, 'clock', A.clock, [ds[1], n % 100]);
+      if (A.clock) { const [hh, mm] = A.clock; checked++; if (hh !== ds[HI] || mm !== n % 100 || hh < 1 || hh > 12 || mm > 59) bad(lv, code, 'clock', A.clock, [ds[HI], n % 100]);
         checked++; if (!shown(key, String(hh)) || !shown(key, String(mm).padStart(2, '0'))) bad(lv, code, 'time on key', 'missing', A.clock); }
       if (L6) {
         checked++; if (!A.clock) bad(lv, code, 'Level 6 needs the clock job', '', '');
@@ -131,11 +134,12 @@ for (let lv = 1; lv <= 7; lv++) {
         checked++; if (!key.includes(`>${A.prime}<`) || !new RegExp(`class="ov on"[^>]*>${A.prime}<`).test(key)) bad(lv, code, 'prime/composite circled', '', A.prime);
       } else {
         eq(lv, code, 'digit sum', A.sum, ds.reduce((a, b) => a + b, 0), key);
-        const pos = { thousands: 0, hundreds: 1, tens: 2, ones: 3 }, [a, b, p] = A.prod;
+        const pos = L5 ? { hundreds: 0, tens: 1, ones: 2 } : { thousands: 0, hundreds: 1, tens: 2, ones: 3 }, [a, b, p] = A.prod;
         checked++; if (a !== ds[pos[A.prodPos[0]]] || b !== ds[pos[A.prodPos[1]]] || a * b !== p || !shown(key, String(p))) bad(lv, code, 'digit product', A.prod, [ds[pos[A.prodPos[0]]], ds[pos[A.prodPos[1]]]]);
-        const okClock = ds[1] >= 1 && n % 100 <= 59;
+        const okClock = ds[HI] >= 1 && n % 100 <= 59;
         checked++; if (!!A.clock !== okClock) bad(lv, code, 'clock only when the digits make a time', !!A.clock, okClock);
-        if (A.skip) { eq(lv, code, 'count on by 100', A.skip, [n + 100, n + 200, n + 300]); A.skip.forEach(v => { checked++; if (!shown(key, commas(v))) bad(lv, code, 'skip on key', 'missing', v); }); }
+        const st = L5 ? 10 : 100;
+        if (A.skip) { eq(lv, code, 'count on by ' + st, A.skip, [n + st, n + 2 * st, n + 3 * st]); A.skip.forEach(v => { checked++; if (!shown(key, commas(v))) bad(lv, code, 'skip on key', 'missing', v); }); }
         checked++; if (A.cmp.map(c => c.s).sort().join('') !== '<=>') bad(lv, code, 'one of each sign', A.cmp.map(c => c.s), '<=>');
         for (const c of A.cmp) eq(lv, code, 'compare ' + n + ' ? ' + c.b, c.s, sign(n, evalSum(c.b)));
       }

@@ -269,7 +269,7 @@
     return { style: 'A', level, n, number: n, lo, hi, circles, pics, A, name: 'All about ' + n };
   }
   function styleA(P, key, half, code) {
-    const { n, level } = P, L2 = level === 2, lv = 'Level ' + level, word = words(n), vals = []; for (let v = P.lo; v <= P.hi; v++) vals.push(v);
+    const { n, level } = P, L2 = level === 2, lv = 'NOD Level ' + level, word = words(n), vals = []; for (let v = P.lo; v <= P.hi; v++) vals.push(v);
     // trace and write: the number traced (3 times at Level 1, twice at Level 2), then the word; the key writes red copies
     const hwRows = (w, h) => {
       const fs = h / CAP, dw = trW(n, fs), cnt = L2 ? 2 : 3, gap = L2 ? 8 : 6, it = [];
@@ -340,7 +340,7 @@
     return `<div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:3mm;padding:2mm">${fl}${rd}${un}</div>`;
   }
   function styleB(P, key, half, code) {
-    const { n, level, A } = P, L3 = level === 3, lv = 'Level ' + level;
+    const { n, level, A } = P, L3 = level === 3, lv = 'NOD Level ' + level;
     const PLUS = '<span style="font:700 18pt Lexend">+</span>';
     const cols = L3 ? ['tens', 'ones'] : ['hundreds', 'tens', 'ones'], dig = L3 ? [A.tens, A.ones] : [A.hundreds, A.tens, A.ones];
     const pv = hh => tabl(cols, dig.map(v => kcell(v, key)), hh, key);
@@ -383,7 +383,29 @@
     return [+hi.join(''), +lo.join('')];
   }
   const expandedInt = n => { const s = String(n), out = []; [...s].forEach((c, i) => { if (c !== '0') out.push(fmt(+c * Math.pow(10, s.length - 1 - i))); }); return out.join(' + '); };
+  // Level 5 (Grade 3 default, Tim 20 Dec): a 3-digit number, 101 to 899, so every job stays within 1,000 (3.NBT).
+  // The 4-digit Number Detective is Level 6, the Grade 4 default.
+  function planC3(r) {
+    let n; do n = ri(r, 1, 8) * 100 + ri(r, 0, 99); while (n % 100 === 0 || n % 10 === 0 && r() < .7);
+    const hd = Math.floor(n / 100), tn = Math.floor(n / 10) % 10, on = n % 10, l2 = n % 100;
+    const [big, small] = bigSmall(n);
+    const A = { n, parity: n % 2 ? 'odd' : 'even', expanded: expandedInt(n), words: words(n), r10: Math.round(n / 10) * 10, r100: Math.round(n / 100) * 100,
+      less10: n - 10, more10: n + 10, less100: n - 100, more100: n + 100, largest: big, smallest: small, three: true };
+    const ds = [hd, tn, on], pos = ['hundreds', 'tens', 'ones'];
+    let pr = [0, 2]; const big2 = [[0, 1], [0, 2], [1, 2]].filter(([a, b]) => ds[a] > 1 && ds[b] > 1);
+    if (big2.length) pr = big2[Math.floor(r() * big2.length)];
+    A.sum = ds.reduce((a, b) => a + b, 0); A.prod = [ds[pr[0]], ds[pr[1]], ds[pr[0]] * ds[pr[1]]]; A.prodPos = [pos[pr[0]], pos[pr[1]]];
+    if (l2 <= 59) A.clock = [hd, l2]; else A.skip = [n + 10, n + 20, n + 30];   // clock to the minute (3.MD.A.1), else count on by 10
+    const swp = (a, b) => { const d = String(n).split(''); [d[a], d[b]] = [d[b], d[a]]; return +d.join(''); };
+    const cands = [swp(0, 1), swp(1, 2), swp(0, 2)].filter(v => v !== n && v >= 100 && v <= 999);
+    const sv = cands.length ? cands[Math.floor(r() * cands.length)] : null, step = r() < .5 ? 10 : 100;
+    let lt, gt;
+    if (sv != null && sv > n) { lt = sv; gt = n - step >= 100 ? n - step : n - 1; } else if (sv != null) { gt = sv; lt = Math.min(999, n + step); } else { lt = Math.min(999, n + step); gt = n - 1; }
+    A.cmp = cmpRows(n, fmt(lt), fmt(gt), `${hd * 100} + ${l2}`, r);
+    return { style: 'C', level: 5, n, number: n, A, name: 'Number Detective' };
+  }
   function planC(level, r) {
+    if (level === 5) return planC3(r);
     const L6 = level === 6;
     let n, tries = 0;
     for (;;) {
@@ -425,7 +447,7 @@
   const timeLines = (hm, key) => `<div style="display:flex;flex-direction:column;gap:2mm;font:700 13pt Andika"><span>Time</span><div style="display:flex;align-items:flex-end;gap:1.5mm;font:700 18pt Lexend"><span class="wl" style="width:14mm">${key ? kt(String(hm[0]), 12, 17) : ''}</span>:<span class="wl" style="width:14mm">${key ? kt(String(hm[1]).padStart(2, '0'), 12, 17) : ''}</span></div></div>`;
   const cmpList = (n, rows, key, c1 = 16) => `<div style="display:flex;flex-direction:column;gap:4mm">${rows.map(c => `<div style="display:grid;grid-template-columns:${c1}mm 11mm auto;align-items:center;gap:3mm;font:700 14pt Lexend;white-space:nowrap"><span style="text-align:right">${n}</span><span class="cc" style="width:10.5mm;height:10.5mm">${key ? `<b class="k" style="font-size:17pt">${esc(c.s)}</b>` : ''}</span><span>${c.b}</span></div>`).join('')}</div>`;
   function styleC(P, key, code) {
-    const { n, level, A } = P, L6 = level === 6, lv = 'Level ' + level;
+    const { n, level, A } = P, L6 = level === 6, lv = 'NOD Level ' + level;
     const oe = `<div style="display:flex;align-items:center;gap:2mm">${badge(1)}${ov('odd', key && A.parity === 'odd', 'font-size:11pt;padding:1.4mm 4mm')}${ov('even', key && A.parity === 'even', 'font-size:11pt;padding:1.4mm 4mm')}</div>`;
     const head = detHead(fmt(n), lv, 'Find out everything about today’s number.', oe, key);
     const r1 = row('1fr', 'height:23mm;flex:none', bx(2, 'Expanded form', line('fill', '', null, 12, key ? A.expanded : null, 170)));
@@ -433,8 +455,8 @@
     const rk = L6 ? [['10', A.r10], ['100', A.r100], ['1,000', A.r1000]] : [['10', A.r10], ['100', A.r100]];
     const rnd = `<div style="display:flex;flex-direction:column;gap:${L6 ? 3 : 6}mm;width:100%">` + rk.map(([k, v]) => line('fill', `to the nearest ${k}`, 46, 12, key ? fmt(v) : null, 30)).join('') + '</div>';
     const tbl = `<table class="t" style="width:100%"><tr><th style="width:30%"></th><th>less</th><th>more</th></tr>`
-      + [['10', A.less10, A.more10], ['100', A.less100, A.more100], ['1,000', A.less1000, A.more1000]].map(([k, a, b]) => `<tr><th>${k}</th><td style="height:9mm">${kcell(fmt(a), key, 24, 15)}</td><td>${kcell(fmt(b), key, 24, 15)}</td></tr>`).join('') + '</table>';
-    const r3 = row('1fr 1fr', 'height:50mm;flex:none', bx(4, `Round ${fmt(n)}.`, rnd) + bx(5, '10, 100, and 1,000 less and more', tbl));
+      + [['10', A.less10, A.more10], ['100', A.less100, A.more100]].concat(A.three ? [] : [['1,000', A.less1000, A.more1000]]).map(([k, a, b]) => `<tr><th>${k}</th><td style="height:9mm">${kcell(fmt(a), key, 24, 15)}</td><td>${kcell(fmt(b), key, 24, 15)}</td></tr>`).join('') + '</table>';
+    const r3 = row('1fr 1fr', 'height:50mm;flex:none', bx(4, `Round ${fmt(n)}.`, rnd) + bx(5, A.three ? '10 and 100 less and more' : '10, 100, and 1,000 less and more', tbl));
     const dig = '<div style="display:flex;flex-direction:column;gap:4mm;width:100%">' + line('fill', 'largest', 22, 12, key ? fmt(A.largest) : null, 50) + line('fill', 'smallest', 22, 12, key ? fmt(A.smallest) : null, 50) + '</div>';
     let r4, r5;
     if (L6) {
@@ -452,18 +474,18 @@
     } else {
       const [a, b, p] = A.prod, ds = String(n).split('');
       const math = `<div style="display:flex;flex-direction:column;gap:5mm;width:100%">${line('fill', ds.join(' + ') + ' =', null, 13, key ? String(A.sum) : null, 20)}${line('fill', `${a} × ${b} =`, null, 13, key ? String(p) : null, 20)}</div>`;
-      r4 = row('1fr 1fr', 'height:44mm;flex:none', bx(6, 'Use all four digits.', dig, '', '', '', 'Make the largest and smallest numbers.') +
+      r4 = row('1fr 1fr', 'height:44mm;flex:none', bx(6, A.three ? 'Use all three digits.' : 'Use all four digits.', dig, '', '', '', 'Make the largest and smallest numbers.') +
         bx(7, 'Digit math', math, '', '', '', `Add the digits. Multiply the ${A.prodPos[0]} and ${A.prodPos[1]} digits.`));
       let job8;
       if (A.clock) {
         const clock = `<div style="display:flex;align-items:center;gap:6mm">${clockface(46, key ? A.clock : null)}${timeLines(A.clock, key)}</div>`;
         job8 = bx(8, 'Draw the hands on the clock.', clock, '', '', '', 'Hundreds digit = hour. Tens and ones = minutes.');
       } else {
-        const arrow = `<span style="font:700 10pt Andika;color:#3A4654;display:flex;flex-direction:column;align-items:center;line-height:1"><span>+100</span><span style="font:700 15pt Lexend;color:${INK}">→</span></span>`;
+        const arrow = `<span style="font:700 10pt Andika;color:#3A4654;display:flex;flex-direction:column;align-items:center;line-height:1"><span>+${A.three ? 10 : 100}</span><span style="font:700 15pt Lexend;color:${INK}">→</span></span>`;
         const chain = `<div style="display:grid;grid-template-columns:auto auto auto auto auto;align-items:center;gap:2.5mm 2mm;font:700 15pt Lexend">`
           + `<span style="border:1.5px solid ${INK};background:${SOFT};border-radius:2.2mm;padding:2.6mm 2.5mm;white-space:nowrap">${fmt(n)}</span>${arrow}${ab(26, 17, key ? fmt(A.skip[0]) : null)}${arrow}${ab(26, 17, key ? fmt(A.skip[1]) : null)}`
           + `<span></span>${arrow}${ab(26, 17, key ? fmt(A.skip[2]) : null)}</div>`;
-        job8 = bx(8, 'Count on by 100.', chain, '', '', '', 'Start at today’s number.');
+        job8 = bx(8, A.three ? 'Count on by 10.' : 'Count on by 100.', chain, '', '', '', 'Start at today’s number.');
       }
       r5 = row('1.18fr 1fr', 'flex:1;grid-template-rows:1fr', job8 + bx(9, 'Write &lt;, &gt;, or = in the circle.', cmpList(fmt(n), A.cmp, key, 16)));
     }
@@ -484,7 +506,7 @@
     return { style: 'D', level, n: N, number: s, A, name: 'Number Detective' };
   }
   function styleD(P, key, code) {
-    const { A } = P, num = A.s, lv = 'Level ' + P.level, [w, t, hh] = A.digits, f2s = String(A.shade).padStart(2, '0');
+    const { A } = P, num = A.s, lv = 'NOD Level ' + P.level, [w, t, hh] = A.digits, f2s = String(A.shade).padStart(2, '0');
     const head = detHead(num, lv, 'Find out everything about today’s decimal.', '', key);
     const r1 = row('1fr', 'height:27mm;flex:none', bx(1, 'Word form: trace it', traceWords(A.words, 168, 10, key)));
     const exf = fr => `<span style="display:inline-flex;flex-direction:column;align-items:center;font:700 14pt Lexend;line-height:1.05"><span>1</span><span style="border-top:1.6px solid ${INK};padding:0 .8mm">${fr}</span></span>`;
@@ -512,7 +534,7 @@
     { l: 2, style: 'A', name: 'All about N', range: '11 to 20', half: true },
     { l: 3, style: 'B', name: 'Number of the Day', range: '21 to 99', half: true },
     { l: 4, style: 'B', name: 'Number of the Day', range: '111 to 899', half: true },
-    { l: 5, style: 'C', name: 'Number Detective', range: '1,001 to 8,999', half: false },
+    { l: 5, style: 'C', name: 'Number Detective', range: '101 to 899 (within 1,000)', half: false },
     { l: 6, style: 'C', name: 'Number Detective', range: '1,002 to 8,959 (the digits make a time)', half: false },
     { l: 7, style: 'D', name: 'Number Detective', range: '1.01 to 9.99', half: false },
   ];
