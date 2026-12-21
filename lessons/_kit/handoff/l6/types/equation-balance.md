@@ -4,7 +4,7 @@
 
 ## Rules (design check fixes, 21 Dec 2026)
 - From /tmp/review-equation-balance/REPORT.md, all 11 L6 faults. G1, G4 and G5 always get Make it for equations: cubes to 20, ten rods and cubes to 100, place value counters past that (decided).
-- The scale is drawn with what is in the pans: a bag marked with the letter for the unknown, cubes in rows of 5, ten rods past 20, a number tile past 100. "Bag", never "cup". The take-off step has its own picture (brown crosses, still level); the share step rings equal groups (to 40 cubes).
+- The scale is drawn with what is in the pans: a bag marked with the letter for the unknown, cubes in rows of 5, ten rods past 20, a number tile past 100. "Bag", except Make it says "cup" where the card says "Each cup has ..." (spot check, 21 Dec). The take-off step has its own picture (brown crosses, still level); the share step rings equal groups (to 40 cubes).
 - G1: "12 is 2 more than 10." then "Split 6 into 2 and the rest." with the card's part-whole model; "So write the rest in the part-whole model. It is the missing number." where the card asks for it. G4 keeps the arrows, 2 steps: "46 is 1 less than 47." / "To keep the total the same, the missing number must be 1 more than 74."
 - − cards: no scale ("Both sides must be the same: 34 − 7 and 30 − ?."); Make it as two piles.
 - One-step and two-step: S1 the level scale, S2 "Undo + 3: take 3 off both sides. It is still level." (picture), S3 the bar, S4 "x is the same as 8 − 3.", So "So write x." − : "The inverse of − 9 is + 9: put the 9 back." ÷ : "Undo ÷ 4 with × 4: q is 4 groups of 5." The bar-model lesson draws no scale.
@@ -17,8 +17,11 @@
 ## Left out
 - g1-missing-number-problems youdo-3 (yes/no first, then the number: another kind), g4-inverse-operations-addition-and-subtraction youdo-5, the K number line cards (report: leave).
 
+## Spot check fixes (21 Dec)
+From /tmp/review-equation-balance/SPOTCHECK.md: two unknowns with the card's first blank (30 − 4 =) end "So write 30 − 4. Then write b and a." (ido-0, wedo-0, youdo-0); "Share it into 2 equal parts. 1 part is b." and "Add 4 to b to get a." are 2 steps (7 problems; the labeled card: "Add 12 to it to get the larger number."); Make it says cups on the 2 "Each cup" cards. Design check 11 (layout): the empty band over the scale cut (the picture is 40 px shorter, labels stay under the pans); the crossed bar part was already brown. Not taken: the cup word for g5-solve-1-step-equations whose teaching text (not card text) says cups (spot check: these 2 only). Claims unchanged (101).
+
 ## Card faults (lesson data, for Tim)
-- g5-solve-2-step-equations wedo-0, youdo-2: "Each cup has the same number of counters." The Steps say bag (decided).
+- g5-solve-2-step-equations wedo-0, youdo-2: "Each cup has the same number of counters." Make it now says cups (spot check, 21 Dec); the scale picture still draws a bag marked with the letter.
 - g5-solve-1-step-equations wedo-3: "Find the input." but no function machine on the card; the text also says "n + 9 = 20, so n =".
 - Cards in one lesson switch between "Undo" and "The inverse of" (g5-solve-1-step-equations, g5-solve-2-step-equations ido-2): the Steps follow each card.
 
@@ -509,9 +512,9 @@
   - S: Then use the inverse of × 4: share 4t into 4 equal parts. t is 1 part.
   - S: So write 4t, then t.
 - **wedo-0** (full): Each cup has the same number of counters. There are 16 counters in all. Solve 2y + 4 = 16. 2y = y =
-  - M: Put 2 bags marked y and 4 counters on one side of a balance. Put 16 counters on the other side. It is level.
+  - M: Put 2 cups marked y and 4 counters on one side of a balance. Put 16 counters on the other side. It is level.
   - M: Take 4 counters off each side. It is still level.
-  - M: Share the counters that are left into 2 equal groups, 1 for each bag.
+  - M: Share the counters that are left into 2 equal groups, 1 for each cup.
   - S: The scale is level: 2y + 4 on one side, 16 on the other.
   - S: Undo + 4 first: take 4 off both sides. It is still level.
   - S: Draw a bar. 16 is the whole. The parts are 2 equal parts of y, and 4.
@@ -559,9 +562,9 @@
   - S: Then undo × 2: share 2a into 2 equal parts. a is 1 part.
   - S: So write 2a, then a.
 - **youdo-2** (line): ★ Each cup has the same number of counters. Solve 3n + 2 = 17. 3n = n =
-  - M: Put 3 bags marked n and 2 counters on one side of a balance. Put 17 counters on the other side. It is level.
+  - M: Put 3 cups marked n and 2 counters on one side of a balance. Put 17 counters on the other side. It is level.
   - M: Take 2 counters off each side. It is still level.
-  - M: Share the counters that are left into 3 equal groups, 1 for each bag.
+  - M: Share the counters that are left into 3 equal groups, 1 for each cup.
   - S: The scale is level: 3n + 2 on one side, 17 on the other.
   - S: Undo + 2 first: take 2 off both sides. It is still level.
   - S: Draw a bar. 17 is the whole. The parts are 3 equal parts of n, and 2.
@@ -741,8 +744,9 @@
   - S: Draw 2 bars. b is the short bar. a is as long as b, and 4 more.
   - S: The 2 bars together make 30.
   - S: Take away the extra 4: work out 30 − 4. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is b. Add 4 to it to get a.
-  - S: So write b and a.
+  - S: Share it into 2 equal parts. 1 part is b.
+  - S: Add 4 to b to get a.
+  - S: So write 30 − 4. Then write b and a.
 - **wedo-0** (full): c + d = 20. d is 4 less than c. Find c and d. 20 − 4 = d = c =
   - M: Take 20 cubes. Put 4 cubes aside: they are the extra for c.
   - M: Share the rest into 2 equal towers, 1 cube at a time.
@@ -750,8 +754,9 @@
   - S: Draw 2 bars. d is the short bar. c is as long as d, and 4 more.
   - S: The 2 bars together make 20.
   - S: Take away the extra 4: work out 20 − 4. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is d. Add 4 to it to get c.
-  - S: So write d and c.
+  - S: Share it into 2 equal parts. 1 part is d.
+  - S: Add 4 to d to get c.
+  - S: So write 20 − 4. Then write d and c.
 - **wedo-1** (line): The sum of e and f is 51. e is 13 more than f. Draw a bar model. Find e and f. f = e =
   - M: Take 51 cubes. Put 13 cubes aside: they are the extra for e.
   - M: Share the rest into 2 equal towers, 1 cube at a time.
@@ -759,7 +764,8 @@
   - S: Draw 2 bars. f is the short bar. e is as long as f, and 13 more.
   - S: The 2 bars together make 51.
   - S: Take away the extra 13: work out 51 − 13. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is f. Add 13 to it to get e.
+  - S: Share it into 2 equal parts. 1 part is f.
+  - S: Add 13 to f to get e.
   - S: So write f and e.
 - **youdo-0** (line): ★ a + b = 17. a is 5 more than b. Find a and b. 17 − 5 = b = a =
   - M: Take 17 cubes. Put 5 cubes aside: they are the extra for a.
@@ -768,8 +774,9 @@
   - S: Draw 2 bars. b is the short bar. a is as long as b, and 5 more.
   - S: The 2 bars together make 17.
   - S: Take away the extra 5: work out 17 − 5. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is b. Add 5 to it to get a.
-  - S: So write b and a.
+  - S: Share it into 2 equal parts. 1 part is b.
+  - S: Add 5 to b to get a.
+  - S: So write 17 − 5. Then write b and a.
 - **youdo-3** (line): ★★ The sum of 2 numbers is 40. One number is 12 more than the other. Draw a bar model. Find the numbers. smaller = larger =
   - M: Take 40 cubes. Put 12 cubes aside: they are the extra for the larger number.
   - M: Share the rest into 2 equal towers, 1 cube at a time.
@@ -777,7 +784,8 @@
   - S: Draw 2 bars. The smaller number is the short bar. The larger number is as long as the smaller number, and 12 more.
   - S: The 2 bars together make 40.
   - S: Take away the extra 12: work out 40 − 12. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is the smaller number. Add 12 to it to get the larger number.
+  - S: Share it into 2 equal parts. 1 part is the smaller number.
+  - S: Add 12 to it to get the larger number.
   - S: So write the smaller number and the larger number.
 - **exit-0** (pill): a + b = 13. a is 5 more than b. Find a and b. b = a =
   - M: Take 13 cubes. Put 5 cubes aside: they are the extra for a.
@@ -786,7 +794,8 @@
   - S: Draw 2 bars. b is the short bar. a is as long as b, and 5 more.
   - S: The 2 bars together make 13.
   - S: Take away the extra 5: work out 13 − 5. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is b. Add 5 to it to get a.
+  - S: Share it into 2 equal parts. 1 part is b.
+  - S: Add 5 to b to get a.
   - S: So write b and a.
 - **youdo-2** (line): ★ r + s = 18. s is half of r. Find r and s. s = r =
   - M: Take 18 cubes. Deal them into 3 equal towers, 1 cube at a time.
@@ -802,7 +811,8 @@
   - S: Draw 2 bars. y is the short bar. x is as long as y, and 56 more.
   - S: The 2 bars together make 184.
   - S: Take away the extra 56: work out 184 − 56. What is left is 2 equal bars.
-  - S: Share it into 2 equal parts. 1 part is y. Add 56 to it to get x.
+  - S: Share it into 2 equal parts. 1 part is y.
+  - S: Add 56 to y to get x.
   - S: So write x and y.
 - **exit-1** (line): The sum of p and q is 30. q is double p. Find p and q. p = q =
   - M: Take 30 cubes. Deal them into 3 equal towers, 1 cube at a time.

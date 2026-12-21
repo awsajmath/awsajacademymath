@@ -21,6 +21,9 @@
 - True/false, "who is right", "Circle all that equal" and missing-digit items (report: another kind).
 - Not taken: black digits instead of red and blue rows (question for Tim, pick A for now).
 
+## Spot check fixes (21 Dec)
+From /tmp/review-add-sub-decimals/SPOTCHECK.md: g4-add-and-subtract-decimals-across-1 youdo-3 (Sara 0.8 km + 0.8 km) follows the lesson's make 1: Make it "Put 8 tenths counters on a ten frame. Put 8 more on the next frame." / "Move counters to fill the first frame. That frame is 1 whole."; See it after the bar "Draw a number line. Start at 0.8. Jump to 1. How far is it from 0.8 to 1?" / "Then jump the rest of 0.8." / So (any + story in an -across-1 lesson with tenths that cross 1). Column stories (3): "Write 72.5 + 103.64 in columns. Line up the decimal points. Write 0 in the empty place." and "Add each column, from the hundredths. Exchange when a place has 10 or more." (− : "Exchange when you need to."), with the exchanges drawn on that step's column picture. Claims unchanged (116).
+
 ## Card faults (lesson data, for Tim)
 - g4-efficient-strategies-for-adding-and-subtracting-decimals youdo-5: the card text is only "Add in columns."; the numbers (27.46 + 15.87) are only in the picture.
 - Several Warm-up and Check cards have their box title glued to the question ("Decimals6.2 − 2.5 =", "Add decimals0.3 + 0.5 =").
@@ -83,13 +86,13 @@
   - S: Then jump the rest of 0.6.
   - S: So write the number where you land.
 - **youdo-3** (line): ★★ Sara runs 0.8 km. Then she runs 0.8 km more. How far does she run? km
-  - M: Make 0.8 with place value counters (1, 0.1).
-  - M: Add 0.8: put the same places together. Exchange 10 for 1 when you need to.
+  - M: Put 8 tenths counters on a ten frame. Put 8 more on the next frame.
+  - M: Move counters to fill the first frame. That frame is 1 whole.
   - S: Read the story two times.
   - S: Circle 0.8 and 0.8.
   - S: Draw a bar model. The parts are 0.8 km and 0.8 km. The whole is what you find.
-  - S: Write 0.8 + 0.8 in columns. Line up the decimal points.
-  - S: Add each column, from the tenths.
+  - S: Draw a number line. Start at 0.8. Jump to 1. How far is it from 0.8 to 1?
+  - S: Then jump the rest of 0.8.
   - S: So write the answer in km.
 - **youdo-6** (line): ★★★ A ribbon is 1.4 m long. Sara cuts off 0.6 m. Then she cuts off 0.5 m. How long is the ribbon now? m
   - M: Make 1.4 with place value counters (1, 0.1).
@@ -251,8 +254,8 @@
   - S: Read the story two times.
   - S: Circle 72.5 and 103.64.
   - S: Draw a bar model. The parts are 72.5 km and 103.64 km. The whole is what you find.
-  - S: Write 72.5 + 103.64 in columns. Line up the decimal points.
-  - S: Add each column, from the hundredths.
+  - S: Write 72.5 + 103.64 in columns. Line up the decimal points. Write 0 in the empty place.
+  - S: Add each column, from the hundredths. Exchange when a place has 10 or more.
   - S: So write the answer in km.
 
 ## g4-add-decimals-with-the-same-number-of-decimal-places
@@ -537,8 +540,8 @@
   - S: Read the story two times.
   - S: Circle 2.6 and 0.52.
   - S: Draw a bar model. The whole is 2.6 m. Take away 0.52 m. The other part is what is left.
-  - S: Write 2.6 − 0.52 in columns. Line up the decimal points.
-  - S: Take away in each column, from the hundredths.
+  - S: Write 2.6 − 0.52 in columns. Line up the decimal points. Write 0 in the empty place.
+  - S: Take away in each column, from the hundredths. Exchange when you need to.
   - S: So write the answer in m.
 - **exit-1** (line): Find the answer. 9.5 − 3.82 =
   - M: Make 9.5 with place value counters (1, 0.1, 0.01). 9.5 has no hundredths. Do not make 3.82.
@@ -791,8 +794,8 @@
   - S: Read the story two times.
   - S: Circle 1.5 and 0.65.
   - S: Draw a bar model. The whole is 1.5 L. Take away 0.65 L. The other part is what is left.
-  - S: Write 1.5 − 0.65 in columns. Line up the decimal points.
-  - S: Take away in each column, from the hundredths.
+  - S: Write 1.5 − 0.65 in columns. Line up the decimal points. Write 0 in the empty place.
+  - S: Take away in each column, from the hundredths. Exchange when you need to.
   - S: So write the answer in L.
 - **youdo-0** (line): ★ Use the place value chart. 12.35 + 4.12 = ? 12.35 + 4.12 =
   - M: Make 12.35 and 4.12 with place value counters (10, 1, 0.1, 0.01), one under the other. Ones under ones.
