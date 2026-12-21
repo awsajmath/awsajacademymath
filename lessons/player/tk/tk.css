@@ -7,10 +7,11 @@
 @font-face { font-family: Andika; src: url(../fonts/andika-700.woff) format('woff'); font-weight: 700; font-display: swap; }
 
 .wy {
-  /* base-ten pieces (Tim, 21 Dec, the calm look, colour choice B): flat light fills, a darker grid of the same hue and a
-     dark outline; ones red, tens yellow, hundreds green, thousands blue. The same in dark mode, like real blocks */
-  --b10-one: #EE6A60; --b10-one-gl: #B8342B; --b10-one-edge: #6E1210; --b10-ten: #FFD54A; --b10-ten-gl: #B38B00; --b10-ten-edge: #7A5C00;
-  --b10-hun: #A8D995; --b10-hun-gl: #5E9A4A; --b10-hun-edge: #2E5E22; --b10-th: #A9C8F0; --b10-th-gl: #5E86C0; --b10-th-edge: #123E6E;
+  /* base-ten pieces (Tim, 21 Dec, sheet 46): the old strong colours (style A, 4 Dec) with green hundreds, the green of the
+     place value counters; ones red, tens yellow, thousands blue. The grid in the dark edge colour, as the old blocks.
+     The same in dark mode, like real blocks */
+  --b10-one: #e8352e; --b10-one-gl: #6e1210; --b10-one-edge: #6e1210; --b10-ten: #ffd21f; --b10-ten-gl: #7a5c00; --b10-ten-edge: #7a5c00;
+  --b10-hun: #3f9b3a; --b10-hun-gl: #17461a; --b10-hun-edge: #17461a; --b10-th: #3d8be0; --b10-th-gl: #123e6e; --b10-th-edge: #123e6e;
   --bg: #efece5; --win: #ffffff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4;
   --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
   /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */

@@ -168,21 +168,22 @@
      true to scale, so a small cube is U, a rod 10 U long, a flat 10 x 10 U and a big cube's front face one flat; the blocks
      of a column are laid out in rows and grids (never piled on top of each other), so each one can be counted. In decimal
      mode the same blocks are re-valued (a flat is 1 whole, a rod a tenth, a cube a hundredth: one square of the flat). */
-  const U = 24, GAP = 12, FG = 24, BD = 4 * U, PB = 12;  // cube, gap between cubes and rods, gap between flats / big cubes, big cube depth, cell padding
+  const U = 24, GAP = 12, FG = 24, BD = 4 * U, SD = BD / 10, PB = 12;  // cube, gap between cubes and rods, gap between flats / big cubes, big cube depth, small block depth (one cube deep, the same slant), cell padding
   // GUT: the + / − beside a second row; FC / TC: flats / big cubes in a row (chosen for the room); TS: the text scale, so
   // headings, digit boxes and the written column stay readable when the blocks are drawn small
   let GUT = 64, FC = 2, TC = 1, TS = 1, HEAD = 52, DIG = 66, CW = 50; const PAD = 12;
-  const side = k => k === 3 ? 10 * U + BD : 10 * U;
+  // a block's box takes its front face and its depth (the top and side faces, Tim 21 Dec: the old solid look is back)
+  const UD = U + SD, RH = 10 * U + SD, side = k => k === 3 ? 10 * U + BD : 10 * U + SD;
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
-    if (k <= 0) { const l = Math.ceil(n / 5), per = Math.min(n, 5); return [2 * PB + per * U + (per - 1) * GAP, 2 * PB + l * U + (l - 1) * GAP + Math.floor((l - 1) / 2) * GAP]; }
-    if (k === 1) { const per = Math.min(n, 10), rows = Math.ceil(n / 10); return [2 * PB + per * U + (per - 1) * GAP + (per > 5 ? GAP : 0), 2 * PB + rows * 10 * U + (rows - 1) * 2 * GAP]; }
+    if (k <= 0) { const l = Math.ceil(n / 5), per = Math.min(n, 5); return [2 * PB + per * UD + (per - 1) * GAP, 2 * PB + l * UD + (l - 1) * GAP + Math.floor((l - 1) / 2) * GAP]; }
+    if (k === 1) { const per = Math.min(n, 10), rows = Math.ceil(n / 10); return [2 * PB + per * UD + (per - 1) * GAP + (per > 5 ? GAP : 0), 2 * PB + rows * RH + (rows - 1) * 2 * GAP]; }
     const c = k === 2 ? FC : TC, sd = side(k), cols = Math.min(n, c), rows = Math.ceil(n / c);
     return [2 * PB + cols * sd + (cols - 1) * FG, 2 * PB + rows * sd + (rows - 1) * FG];
   }
   function blockAt(k, i, x, y) {                          // a block's box in its cell: ones 5 to a row (a gap after each 10), rods side by side
-    if (k <= 0) { const l = Math.floor(i / 5); return [x + PB + (i % 5) * (U + GAP), y + PB + l * (U + GAP) + Math.floor(l / 2) * GAP, U, U]; }
-    if (k === 1) { const j = i % 10; return [x + PB + j * (U + GAP) + (j >= 5 ? GAP : 0), y + PB + Math.floor(i / 10) * (10 * U + 2 * GAP), U, 10 * U]; }
+    if (k <= 0) { const l = Math.floor(i / 5); return [x + PB + (i % 5) * (UD + GAP), y + PB + l * (UD + GAP) + Math.floor(l / 2) * GAP, UD, UD]; }
+    if (k === 1) { const j = i % 10; return [x + PB + j * (UD + GAP) + (j >= 5 ? GAP : 0), y + PB + Math.floor(i / 10) * (RH + 2 * GAP), UD, RH]; }
     const c = k === 2 ? FC : TC, sd = side(k);
     return [x + PB + (i % c) * (sd + FG), y + PB + Math.floor(i / c) * (sd + FG), sd, sd];
   }
@@ -237,22 +238,23 @@
     return { r, e };
   };
 
-  /* ---------------- drawing: flat fills, a plain darker grid (one square = one small cube) and a thick dark outline on
-     top; a big cube is drawn square-on (its front face a full flat) with a plain top and side, all one colour */
+  /* ---------------- drawing: the old solid look (Tim, 21 Dec: "I like the old blocks, the new set-up"): strong fills, a
+     crisp grid in the block's dark edge colour (one square = one small cube), a front face square-on and a slanted top
+     (lighter) and side (darker) face, the grid carried over them; a thick dark outline on top. Every block is drawn the same
+     way, its depth one cube (a big cube's depth ten cubes), so the scale stays true */
   function blockSVG(s, k, b, id, cls) {
-    const [x, y, w, h] = b, c = s.col[id], st = c ? ` style="fill:${esc(c)}"` : '';
-    let g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/>`;
-    if (k <= 0) g += `<rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}"${st}/>`;
-    else if (k === 1) { let d = ''; for (let j = 1; j < 10; j++) d += `M${x} ${y + j * U}h${w}`;
-      g += `<rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}"${st}/><path class="b10-gl" d="${d}"/><rect class="b10-o" x="${x}" y="${y}" width="${w}" height="${h}"/>`; }
-    else if (k === 2) { let d = ''; for (let j = 1; j < 10; j++) d += `M${x + j * U} ${y}v${h}M${x} ${y + j * U}h${w}`;
-      g += `<rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}"${st}/><path class="b10-gl" d="${d}"/><rect class="b10-o" x="${x}" y="${y}" width="${w}" height="${h}"/>`; }
-    else {
-      const f = 10 * U, dd = BD, fy = y + dd, top = `M${x} ${fy}L${x + dd} ${y}H${x + f + dd}L${x + f} ${fy}Z`, sd = `M${x + f} ${fy}L${x + f + dd} ${y}V${y + f}L${x + f} ${fy + f}Z`;
-      let d = ''; for (let j = 1; j < 10; j++) d += `M${x + j * U} ${fy}v${f}M${x} ${fy + j * U}h${f}`;
-      g += `<path class="b10-b" d="${top}"${st}/><path class="b10-b" d="${sd}"${st}/><rect class="b10-b" x="${x}" y="${fy}" width="${f}" height="${f}"${st}/>` +
-        `<path class="b10-gl" d="${d}"/><path class="b10-o" d="${top}${sd}M${x} ${fy}h${f}v${f}h${-f}Z"/>`;
-    }
+    const [x, y, w, h] = b, c = s.col[id], st = c ? ` style="fill:${esc(c)}"` : '', d = k >= 3 ? BD : SD, fw = w - d, fh = h - d, fy = y + d;
+    const top = `M${x} ${fy}L${x + d} ${y}H${x + fw + d}L${x + fw} ${fy}Z`, sd = `M${x + fw} ${fy}L${x + fw + d} ${y}V${y + fh}L${x + fw} ${fy + fh}Z`;
+    let g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/>` +
+      `<path class="b10-b top" d="${top}"${st}/><path class="b10-b side" d="${sd}"${st}/><path class="b10-shade t" d="${top}"/><path class="b10-shade s" d="${sd}"/>` +
+      `<rect class="b10-b front" x="${x}" y="${fy}" width="${fw}" height="${fh}"${st}/>`;
+    let p = '';
+    // a column line runs up the front and on over the top; a row line across the front and on over the side
+    if (k >= 2) for (let j = 1; j < 10; j++) p += `M${x + j * U} ${fy + fh}V${fy}l${d} ${-d}`;
+    if (k >= 1) for (let j = 1; j < 10; j++) p += `M${x} ${fy + j * U}h${fw}l${d} ${-d}`;
+    if (k >= 3) for (let j = 1; j < 10; j++) { const q = d * j / 10; p += `M${x + q} ${fy - q}h${fw}v${fh}`; }   // the big cube's depth, ten layers on its top and side
+    if (p) g += `<path class="b10-gl" d="${p}"/>`;
+    g += `<path class="b10-o" d="${top}${sd}M${x} ${fy}h${fw}v${fh}h${-fw}Z"/>`;
     return `<g class="b10-p k${clamp(k, 0, 3)}${cls}" data-p="${id}">${g}</g>`;
   }
   function written(s, G, sel) {          // the column method beside the mat, filled in from the blocks
@@ -315,7 +317,7 @@
   function lineW(ctx, G) {
     const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, u = rm.w > 40 && rm.h > 40 ? U * Math.min(rm.w / G.W, rm.h / G.H) : 10;
     const f = x => Math.round(x * 100) / 100;
-    return `--b10-ow:${f(clamp(u * 0.4, 1, 3))}px;--b10-cw:${f(clamp(u * 0.33, 0.8, 2.5))}px;--b10-gw:${f(clamp(u * 0.17, 0.5, 1.3))}px`;
+    return `--b10-ow:${f(clamp(u * 0.4, 1, 3))}px;--b10-cw:${f(clamp(u * 0.33, 0.8, 2.5))}px;--b10-gw:${f(clamp(u * 0.2, 0.5, 1.6))}px`;
   }
   /* the halfway picture (Show me for a number halfway between two hundreds, the Hundred flat problem: G2 Estimate on a
      number line to 1,000, arrows at 450 and 850; mockup tools-audit-18dec/45 panel 5): the hundreds as flats in a row, the
@@ -325,12 +327,12 @@
     const s = ctx.s, v = s.half[s.hv.i], st = s.hv.st, h = Math.floor(v / 100), t = Math.floor(v % 100 / 10);
     const n = Math.max(...s.half.map(x => Math.floor(x / 100))) + 1, F = 10 * U, gp = 30, Wd = Math.max(n * F + (n - 1) * gp, 1400) + 120;
     const x0 = (Wd - ((h + 1) * F + h * gp)) / 2, y0 = 300, fs = 110;
-    const flat = (x, y) => blockSVG(s, 2, [x, y, F, F], 'h' + x, '');
+    const flat = (x, y) => blockSVG(s, 2, [x, y - SD, F + SD, F + SD], 'h' + x, '');
     let g = '';
     for (let i = 0; i < h; i++) g += flat(x0 + i * (F + gp), y0).replace(/data-p="[^"]*"/, '');
     const x5 = x0 + h * (F + gp); let d = ''; for (let j = 1; j < 10; j++) d += `M${x5 + j * U} ${y0}v${F}M${x5} ${y0 + j * U}h${F}`;
     g += `<rect class="b10-hf" x="${x5}" y="${y0}" width="${F}" height="${F}"/><path class="b10-hfg" d="${d}"/>`;
-    if (st >= 2) for (let k = 0; k < t; k++) g += blockSVG(s, 1, [x5 + k * U, y0, U, F], 'r' + k, '').replace(/data-p="[^"]*"/, '');
+    if (st >= 2) for (let k = 0; k < t; k++) g += blockSVG(s, 1, [x5 + k * U, y0 - SD, UD, F + SD], 'r' + k, '').replace(/data-p="[^"]*"/, '');
     // the arrow (the problem's own arrow) over the halfway point
     const ax = x5 + F / 2;
     g += `<g class="b10-arr"><path class="l" d="M${ax} ${y0 - 260}V${y0 - 90}"/><path class="h" d="M${ax} ${y0 - 24}L${ax - 46} ${y0 - 104}H${ax + 46}Z"/></g>`;

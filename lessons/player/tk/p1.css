@@ -8,9 +8,10 @@ html[data-tk-theme="dark"] .wy {
   --p1-wood: #e3bf7f; --p1-wood-edge: #f0d7a8; --p1-wood-line: #9a6f34; --p1-c0: #2c261b; --p1-c1: #1c2a3c; --p1-c2: #1d2633; --p1-c3: #261f33;
   --p1-glow: #6b5520; --p1-ans: #4cc38a; --p1-carry: #ef6f5e; --p1-card: #10161e; --p1-tray: #1a222d; --p1-lit: #6b5520;
 }
-/* base10: the calm look (Tim, 21 Dec, colour choice B; mockup tools-audit-18dec/45-base-ten-family): white columns, a short
-   bar in the block's colour under each heading, flat colour blocks with a plain darker grid and a thick dark outline. No
-   gloss, no shading, no shadows. Lines keep their screen width at any zoom (vector-effect), like the mockup */
+/* base10: the new set-up (Tim, 21 Dec: white columns, a short bar in the block's colour under each heading, blocks in rows,
+   true scale) with the old solid block look back (Tim, 21 Dec, sheet 46: "I like the old blocks"): strong fills, a crisp
+   grid in the dark edge colour, a lighter top face and a darker side face (.b10-shade), a dark outline. Lines keep their
+   screen width at any zoom (vector-effect) */
 .wyt .b10-mat { fill: var(--win); stroke: var(--line); stroke-width: 2; }
 .wyt .b10-cell { fill: var(--win); stroke: var(--colEdge); stroke-width: 2; cursor: pointer; vector-effect: non-scaling-stroke; }
 .wyt .b10-cell.ten { stroke: #c98a00; stroke-width: 4; }
@@ -20,14 +21,15 @@ html[data-tk-theme="dark"] .wy {
 html[data-tk-theme="dark"] .wyt .b10-hb { fill: var(--muted); }
 .wyt .b10-p { cursor: grab; }
 .wyt .b10-b { stroke: none; }
+.wyt .b10-shade { pointer-events: none; } .wyt .b10-shade.t { fill: #fff; opacity: .3; } .wyt .b10-shade.s { fill: #000; opacity: .28; }
 .wyt .b10-gl, .wyt .b10-o { fill: none; pointer-events: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
-.wyt .b10-gl { stroke-width: var(--b10-gw, 1.3px); } .wyt .b10-o { stroke-width: var(--b10-ow, 3px); }
-.wyt .b10-p.k0 .b10-b { fill: var(--b10-one); stroke: var(--b10-one-edge); stroke-width: var(--b10-cw, 2.5px); vector-effect: non-scaling-stroke; }
+.wyt .b10-gl { stroke-width: var(--b10-gw, 1.6px); } .wyt .b10-o { stroke-width: var(--b10-ow, 3px); }
+.wyt .b10-p.k0 .b10-b { fill: var(--b10-one); } .wyt .b10-p.k0 .b10-o { stroke: var(--b10-one-edge); stroke-width: var(--b10-cw, 2.5px); }
 .wyt .b10-p.k1 .b10-b { fill: var(--b10-ten); } .wyt .b10-p.k1 .b10-gl { stroke: var(--b10-ten-gl); } .wyt .b10-p.k1 .b10-o { stroke: var(--b10-ten-edge); }
 .wyt .b10-p.k2 .b10-b { fill: var(--b10-hun); } .wyt .b10-p.k2 .b10-gl { stroke: var(--b10-hun-gl); } .wyt .b10-p.k2 .b10-o { stroke: var(--b10-hun-edge); }
 .wyt .b10-p.k3 .b10-b { fill: var(--b10-th); } .wyt .b10-p.k3 .b10-gl { stroke: var(--b10-th-gl); } .wyt .b10-p.k3 .b10-o { stroke: var(--b10-th-edge); }
 .wyt .b10-hit { fill: transparent; }
-.wyt .b10-p.sel .b10-o, .wyt .b10-p.k0.sel .b10-b { stroke: var(--accent); stroke-width: 5; }
+.wyt .b10-p.sel .b10-o { stroke: var(--accent); stroke-width: 5; }
 .wyt .b10-p.new { animation: p1pop .45s ease-out; transform-box: fill-box; transform-origin: center; }
 @keyframes p1pop { from { opacity: .2; transform: scale(.85); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .wyt .b10-p.new, .wyt .cm-o.wig { animation: none; } }
