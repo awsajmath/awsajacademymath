@@ -248,14 +248,14 @@
    "Read the story two times.",
    "Circle 0.8 and 0.8.",
    "Draw a bar model. The parts are 0.8 km and 0.8 km. The whole is what you find.",
-   "Write 0.8 + 0.8 in columns. Line up the decimal points.",
-   "Add each column, from the tenths.",
+   "Start at 0.8 on a number line. Jump to 1. That is 0.2.",
+   "0.8 is 0.2 and 0.6. Jump the rest: 0.6 more from 1.",
    "So 0.8 + 0.8 = 1.6. Sara runs 1.6 km."
   ],
-  "why": "The bar shows the parts and the whole. The model tells us to add.",
+  "why": "The bar shows 2 parts to put together. 1 is an easy number to jump to.",
   "say": [
    "Put the 2 parts together.",
-   "Points under points.",
+   "Jump to 1 first.",
    "0.8 + 0.8 = 1.6."
   ],
   "answer": "0.8 + 0.8 = 1.6. Sara runs 1.6 km."

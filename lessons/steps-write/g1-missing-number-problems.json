@@ -233,7 +233,7 @@
    "What do you take away from 17 to make that number? Count back from 17.",
    "So 17 − 5 = 10 + 2. Check: both sides make 12."
   ],
-  "why": "Both numbers change by the same. The difference stays the same.",
+  "why": "Both sides must make the same number. 10 + 2 tells us the number.",
   "say": [
    "Work out the full side.",
    "Make the other side the same.",

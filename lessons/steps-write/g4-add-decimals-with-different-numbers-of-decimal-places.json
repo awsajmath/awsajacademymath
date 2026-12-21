@@ -86,7 +86,7 @@
  "exit-1": {
   "goal": "We find: 0.59 + 11.9.",
   "steps": [
-   "Write 0.59 over 11.9. Line up the decimal points. 11.9 has no hundredths; write 0 there.",
+   "Write 0.59 over 11.9. Line up the decimal points. Write 0 in the empty place.",
    "Hundredths: 9 + 0 = 9.",
    "Tenths: 5 + 9 = 14. Write 4. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
    "Ones: 0 + 1 + the small 1 = 2.",
@@ -113,7 +113,7 @@
    "Ones: 1 + 2 = 3.",
    "So 1.4 + 2.53 = 3.93."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "1.4 is the same as 1.40.",
@@ -131,7 +131,7 @@
    "Ones: 1 + 5 = 6.",
    "So 1.6 + 5.32 = 6.92."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "1.6 is the same as 1.60.",
@@ -142,7 +142,7 @@
  "ido-2": {
   "goal": "We find: 8.95 + 4.1.",
   "steps": [
-   "Write 8.95 over 4.1. Line up the decimal points. 4.1 has no hundredths; write 0 there.",
+   "Write 8.95 over 4.1. Line up the decimal points. Write 0 in the empty place.",
    "Hundredths: 5 + 0 = 5.",
    "Tenths: 9 + 1 = 10. Write 0. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
    "Ones: 8 + 4 + the small 1 = 13. Write 3. Exchange 10 ones for 1 ten: write a small 1 under the tens.",
@@ -165,7 +165,7 @@
    "Add each column, from the hundredths.",
    "So 3.51 + 1.36 = 4.87."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "3.51 + 1.36 = 4.87."
@@ -177,14 +177,14 @@
   "steps": [
    "Start at 1.2 on a number line.",
    "Jump back to 1. That is 0.2.",
-   "11.2 is 0.2 and 11. Jump back the rest: 11 less than 1.",
-   "So 11.2 − 0.5 = -10."
+   "0.5 is 0.2 and 0.3. Jump back the rest: 0.3 less than 1.",
+   "So 1.2 − 0.5 = 0.7."
   ],
-  "why": "1 is an easy number to jump to. The rest of the jump is what is left of 11.2.",
+  "why": "1 is an easy number to jump to. The rest of the jump is what is left of 0.5.",
   "say": [
    "Jump back to 1 first.",
    "Then jump the rest.",
-   "11.2 − 0.5 = -10."
+   "1.2 − 0.5 = 0.7."
   ],
   "answer": "1.2 − 0.5 = 0.7."
  },
@@ -198,7 +198,7 @@
    "Ones: 3 + 1 = 4.",
    "So 3.02 + 1.6 = 4.62."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "1.6 is the same as 1.60.",
@@ -209,7 +209,7 @@
  "wedo-2": {
   "goal": "We find: 14.82 + 3.7.",
   "steps": [
-   "Write 14.82 over 3.7. Line up the decimal points. 3.7 has no hundredths; write 0 there.",
+   "Write 14.82 over 3.7. Line up the decimal points. Write 0 in the empty place.",
    "Hundredths: 2 + 0 = 2.",
    "Tenths: 8 + 7 = 15. Write 5. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
    "Ones: 4 + 3 + the small 1 = 8.",
@@ -235,7 +235,7 @@
    "Ones: 2 + 3 = 5.",
    "So 2.4 + 3.45 = 5.85."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "2.4 is the same as 2.40.",
@@ -253,7 +253,7 @@
    "Ones: 4 + 2 = 6.",
    "So 4.7 + 2.15 = 6.85."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "4.7 is the same as 4.70.",
@@ -264,14 +264,14 @@
  "youdo-2": {
   "goal": "We find: 6.15 + 13.8.",
   "steps": [
-   "Write 6.15 over 13.8. Line up the decimal points. 13.8 has no hundredths; write 0 there.",
+   "Write 6.15 over 13.8. Line up the decimal points. Write 0 in the empty place.",
    "Hundredths: 5 + 0 = 5.",
    "Tenths: 1 + 8 = 9.",
    "Ones: 6 + 3 = 9.",
    "Tens: only 13.8 has a digit. Write 1.",
    "So 6.15 + 13.8 = 19.95."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "13.8 is the same as 13.80.",
@@ -282,7 +282,7 @@
  "youdo-3": {
   "goal": "We find: 0.591 + 1.73.",
   "steps": [
-   "Write 0.591 over 1.73. Line up the decimal points. 1.73 has no thousandths; write 0 there.",
+   "Write 0.591 over 1.73. Line up the decimal points. Write 0 in the empty place.",
    "Thousandths: 1 + 0 = 1.",
    "Hundredths: 9 + 3 = 12. Write 2. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
    "Tenths: 5 + 7 + the small 1 = 13. Write 3. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
@@ -301,7 +301,7 @@
  "youdo-4": {
   "goal": "We find: 3.2 + 1.84 + 0.931.",
   "steps": [
-   "Write 3.2, 1.84 and 0.931 one under the other. Line up the decimal points. 3.2 has no thousandths or hundredths; write a 0 in each. 1.84 has no thousandths; write 0 there.",
+   "Write 3.2, 1.84 and 0.931 one under the other. Line up the decimal points. Write 0 in each empty place.",
    "Thousandths: 0 + 0 + 1 = 1.",
    "Hundredths: 0 + 4 + 3 = 7.",
    "Tenths: 2 + 8 + 9 = 19. Write 9. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
@@ -323,8 +323,8 @@
    "Read the story two times.",
    "Circle 72.5 and 103.64.",
    "Draw a bar model. The parts are 72.5 km and 103.64 km. The whole is what you find.",
-   "Write 72.5 + 103.64 in columns. Line up the decimal points.",
-   "Add each column, from the hundredths.",
+   "Write 72.5 + 103.64 in columns. Line up the decimal points. Write 0 in the empty place.",
+   "Add each column, from the hundredths. Exchange when a place has 10 or more.",
    "So 72.5 + 103.64 = 176.14. The bus drives 176.14 km."
   ],
   "why": "The bar shows the parts and the whole. The model tells us to add.",
@@ -345,7 +345,7 @@
    "Ones: 2 + 3 = 5.",
    "So 2.5 + 3.16 = 5.66. Circle a)."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "2.5 is the same as 2.50.",

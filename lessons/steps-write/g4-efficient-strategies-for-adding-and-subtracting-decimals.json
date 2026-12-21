@@ -154,13 +154,14 @@
   "goal": "We find: 3 + 1.76.",
   "steps": [
    "Start at 3. Jump 1: 3 + 1 = 4.",
-   "Then jump 0.76.",
+   "Then jump 0.7.",
+   "Then jump 0.06.",
    "So 3 + 1.76 = 4.76."
   ],
   "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
    "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Then the tenths, then the hundredths.",
    "3 + 1.76 = 4.76."
   ],
   "answer": "3 + 1.76 = 4.76."

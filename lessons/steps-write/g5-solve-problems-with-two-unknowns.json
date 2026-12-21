@@ -104,7 +104,8 @@
    "Draw 2 bars. b is the short bar. a is as long as b, and 5 more.",
    "The 2 bars together make 13.",
    "Take away the extra 5: work out 13 − 5. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is b. Add 5 to it to get a.",
+   "Share it into 2 equal parts. 1 part is b.",
+   "Add 5 to b to get a.",
    "So b = 4 and a = 9. Check: 4 + 9 = 13."
   ],
   "why": "Without the extra, the 2 bars are equal.",
@@ -138,8 +139,9 @@
    "Draw 2 bars. b is the short bar. a is as long as b, and 4 more.",
    "The 2 bars together make 30.",
    "Take away the extra 4: work out 30 − 4. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is b. Add 4 to it to get a.",
-   "So b = 13 and a = 17. Check: 13 + 17 = 30."
+   "Share it into 2 equal parts. 1 part is b.",
+   "Add 4 to b to get a.",
+   "So 30 − 4 = 26, b = 13 and a = 17. Check: 13 + 17 = 30."
   ],
   "why": "Without the extra, the 2 bars are equal.",
   "say": [
@@ -170,8 +172,9 @@
    "Draw 2 bars. d is the short bar. c is as long as d, and 4 more.",
    "The 2 bars together make 20.",
    "Take away the extra 4: work out 20 − 4. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is d. Add 4 to it to get c.",
-   "So d = 8 and c = 12. Check: 8 + 12 = 20."
+   "Share it into 2 equal parts. 1 part is d.",
+   "Add 4 to d to get c.",
+   "So 20 − 4 = 16, d = 8 and c = 12. Check: 8 + 12 = 20."
   ],
   "why": "Without the extra, the 2 bars are equal.",
   "say": [
@@ -187,7 +190,8 @@
    "Draw 2 bars. f is the short bar. e is as long as f, and 13 more.",
    "The 2 bars together make 51.",
    "Take away the extra 13: work out 51 − 13. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is f. Add 13 to it to get e.",
+   "Share it into 2 equal parts. 1 part is f.",
+   "Add 13 to f to get e.",
    "So f = 19 and e = 32. Check: 19 + 32 = 51."
   ],
   "why": "Without the extra, the 2 bars are equal.",
@@ -204,8 +208,9 @@
    "Draw 2 bars. b is the short bar. a is as long as b, and 5 more.",
    "The 2 bars together make 17.",
    "Take away the extra 5: work out 17 − 5. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is b. Add 5 to it to get a.",
-   "So b = 6 and a = 11. Check: 6 + 11 = 17."
+   "Share it into 2 equal parts. 1 part is b.",
+   "Add 5 to b to get a.",
+   "So 17 − 5 = 12, b = 6 and a = 11. Check: 6 + 11 = 17."
   ],
   "why": "Without the extra, the 2 bars are equal.",
   "say": [
@@ -237,14 +242,15 @@
    "Draw 2 bars. The smaller number is the short bar. The larger number is as long as the smaller number, and 12 more.",
    "The 2 bars together make 40.",
    "Take away the extra 12: work out 40 − 12. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is the smaller number. Add 12 to it to get the larger number.",
-   "So smaller = 14 and larger = 26. Check: 14 + 26 = 40."
+   "Share it into 2 equal parts. 1 part is the smaller number.",
+   "Add 12 to it to get the larger number.",
+   "So the smaller number is 14 and the larger number is 26. Check: 14 + 26 = 40."
   ],
   "why": "Without the extra, the 2 bars are equal.",
   "say": [
    "Take away the extra 12.",
    "Share the rest into 2.",
-   "smaller = 14, larger = 26."
+   "The numbers are 14 and 26."
   ],
   "answer": "40 − 12 = 28, 28 ÷ 2 = 14: smaller = 14, larger = 26."
  },
@@ -254,7 +260,8 @@
    "Draw 2 bars. y is the short bar. x is as long as y, and 56 more.",
    "The 2 bars together make 184.",
    "Take away the extra 56: work out 184 − 56. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is y. Add 56 to it to get x.",
+   "Share it into 2 equal parts. 1 part is y.",
+   "Add 56 to y to get x.",
    "So x = 120 and y = 64. Check: 120 + 64 = 184."
   ],
   "why": "Without the extra, the 2 bars are equal.",

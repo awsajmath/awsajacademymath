@@ -126,7 +126,7 @@
    "Ones: 2 + 3 = 5.",
    "So 2.5 + 3.16 = 5.66."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "2.5 is the same as 2.50.",
@@ -163,7 +163,7 @@
    "Ones: 6 − 1 = 5.",
    "So 6.73 − 1.3 = 5.43."
   ],
-  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "1.3 is the same as 1.30.",
@@ -174,7 +174,7 @@
  "wedo-1": {
   "goal": "We find: 15.027 + 9.58.",
   "steps": [
-   "Write 15.027 over 9.58. Line up the decimal points. 9.58 has no thousandths; write 0 there.",
+   "Write 15.027 over 9.58. Line up the decimal points. Write 0 in the empty place.",
    "Thousandths: 7 + 0 = 7. Hundredths: 2 + 8 = 10. Write 0. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
    "Tenths: 0 + 5 + the small 1 = 6.",
    "Ones: 5 + 9 = 14. Write 4. Exchange 10 ones for 1 ten: write a small 1 under the tens.",
@@ -196,8 +196,8 @@
    "Read the story two times.",
    "Circle 1.5 and 0.65.",
    "Draw a bar model. The whole is 1.5 L. Take away 0.65 L. The other part is what is left.",
-   "Write 1.5 − 0.65 in columns. Line up the decimal points.",
-   "Take away in each column, from the hundredths.",
+   "Write 1.5 − 0.65 in columns. Line up the decimal points. Write 0 in the empty place.",
+   "Take away in each column, from the hundredths. Exchange when you need to.",
    "So 1.5 − 0.65 = 0.85. 0.85 L of water is left."
   ],
   "why": "The bar shows the parts and the whole. The model tells us to take away.",
@@ -218,7 +218,7 @@
    "Tens: only 12.35 has a digit. Write 1.",
    "So 12.35 + 4.12 = 16.47."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "12.35 + 4.12 = 16.47."
@@ -235,7 +235,7 @@
    "Tens: only 18.62 has a digit. Write 1.",
    "So 18.62 − 4.31 = 14.31."
   ],
-  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "18.62 − 4.31 = 14.31."
@@ -302,7 +302,7 @@
    "Ones: 4 + 2 = 6.",
    "So 4.5 + 2.35 = 6.85. Circle a)."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "4.5 is the same as 4.50.",

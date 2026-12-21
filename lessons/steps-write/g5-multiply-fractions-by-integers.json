@@ -37,7 +37,7 @@
    "Add each column, from the hundredths.",
    "So 3.45 + 1.2 = 4.65."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "Points under points puts tenths under tenths. Then each place is a small sum.",
   "say": [
    "Points under points.",
    "1.2 is the same as 1.20.",

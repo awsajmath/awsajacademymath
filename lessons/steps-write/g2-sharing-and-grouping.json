@@ -256,9 +256,9 @@
   "steps": [
    "Read the story two times.",
    "Circle 16 and 1.",
-   "Count the people: Dana and 1 friend.",
-   "Draw 2 plates: 1 for Dana and 1 for the friend. Draw 16 dots.",
+   "Dana and 1 friend: draw 1 plate for each. Draw 16 dots.",
    "Deal 1 dot onto each plate. Keep going until all 16 dots are dealt.",
+   "Count the dots on 1 plate.",
    "So each person gets 8 stickers: 16 ÷ 2 = 8."
   ],
   "why": "Dealing 1 at a time keeps every plate the same.",
