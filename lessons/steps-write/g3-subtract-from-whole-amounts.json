@@ -266,7 +266,7 @@
  "pre-2": {
   "goal": "We find: how many wholes are in 8 fourths.",
   "steps": [
-   "8 fourths: 4 fourths make 1 whole.",
+   "There are 8 fourths. 4 fourths make 1 whole.",
    "Shade 8 fourths on bars of 4 parts. Fill one bar before the next.",
    "Ring each full bar. Count the full bars.",
    "So 8 fourths fill 2 bars. 8 fourths = 2 wholes."

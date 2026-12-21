@@ -264,7 +264,7 @@
   "goal": "We find: how many counters now.",
   "steps": [
    "Start at 6 on the number track.",
-   "Make 1 jump of 1. Say each number.",
+   "Make 1 jump of 1. Say the number.",
    "So you land on 7. 6 + 1 = 7. There are 7 counters."
   ],
   "why": "Each jump is 1 more. We start at 6 and count on 1.",

@@ -65,14 +65,14 @@
   "goal": "We find: 2 3/5 as an improper fraction.",
   "steps": [
    "Each whole is 5 fifths.",
-   "2 wholes: 2 × 5 = 10 fifths.",
+   "Count the fifths in 2 wholes: 5, 10.",
    "Add the 3 fifths: 10 + 3.",
    "So 10 + 3 = 13. 2 3/5 = 13/5."
   ],
   "why": "Each whole is 5 fifths. We count the fifths in the wholes, then add the part.",
   "say": [
    "Each whole is 5 fifths.",
-   "Multiply, then add the part.",
+   "Count the wholes, then add the part.",
    "2 3/5 = 13/5."
   ],
   "answer": "2 3/5 = 13/5.",

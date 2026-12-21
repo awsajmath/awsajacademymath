@@ -173,7 +173,8 @@
   "steps": [
    "x is 10. x + 4 becomes 10 + 4.",
    "2x means 2 × x. 2x + 1 becomes 2 × 10 + 1.",
-   "× first: 2 × 10 = 20. Then add 20 and 1.",
+   "× first: 2 × 10 = 20.",
+   "Then add: 10 and 4, and 20 and 1.",
    "So 10 + 4 = 14 and 20 + 1 = 21. x + 4 = 14 and 2x + 1 = 21."
   ],
   "why": "We put 10 in place of x each time. 2x means 2 × x.",
@@ -194,7 +195,8 @@
   "why": "We put the value of the letter in its place.",
   "say": [
    "Write 6 for a.",
-   "Then add 6 and 9."
+   "Then add 6 and 9.",
+   "a + 9 = 15."
   ],
   "answer": "a + 9 = 15."
  },
@@ -208,7 +210,8 @@
   "why": "A number next to a letter means multiply.",
   "say": [
    "4a means 4 × a.",
-   "Write 6 for a."
+   "Write 6 for a.",
+   "4a = 24."
   ],
   "answer": "4a = 24."
  },

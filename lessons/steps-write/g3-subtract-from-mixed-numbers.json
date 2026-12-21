@@ -271,12 +271,12 @@
   "answer": "1 1/4 − 3/4 = 2/4. It is possible."
  },
  "pre-1": {
-  "goal": "We find: 2 and 2 thirds as an improper fraction.",
+  "goal": "We find: how many thirds are in 2 and 2 thirds.",
   "steps": [
    "Each whole is 3 thirds.",
    "Count the thirds in 2 wholes: 3, 6.",
    "Add the 2 thirds: 6 + 2.",
-   "So 6 + 2 = 8. 2 2/3 = 8/3."
+   "So 6 + 2 = 8. 2 and 2 thirds = 8 thirds."
   ],
   "why": "Each whole is 3 thirds. We count the thirds in the wholes, then add the part.",
   "say": [

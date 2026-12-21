@@ -53,7 +53,7 @@
    "0 to 1 has 10 equal intervals. Each interval is 1 tenth.",
    "Every part is a tenth. Only the count changes.",
    "Start at 2/10. Count on 1 tenth for each jump. Say each number.",
-   "So 3/10, then 6/10, then 9/10, then 10/10 = 1."
+   "So 3/10, 4/10, 5/10, and on to 10/10. The missing numbers are 3/10, 6/10, 9/10 and 10/10 = 1."
   ],
   "why": "Each jump adds 1 tenth. 10 tenths make 1 whole.",
   "say": [

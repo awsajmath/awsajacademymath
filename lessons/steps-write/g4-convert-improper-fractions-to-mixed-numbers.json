@@ -117,7 +117,8 @@
    "32/7 is 32 sevenths. 7 sevenths make 1 whole.",
    "Shade 32 sevenths on bars of 7 parts. Fill one bar before the next.",
    "Ring each full bar. Count the sevenths left over.",
-   "Divide: 32 ÷ 7. The answer is the number of full bars. The remainder is the sevenths left over.",
+   "Divide: 32 ÷ 7. The answer is the number of full bars.",
+   "The remainder is the sevenths left over.",
    "So 32 ÷ 7 = 4 r 4. 32/7 = 4 4/7."
   ],
   "why": "7 sevenths make 1 whole. The answer to the division is the wholes. The remainder is the sevenths left over.",
@@ -216,7 +217,8 @@
    "10/3 is 10 thirds. 3 thirds make 1 whole.",
    "Shade 10 thirds on bars of 3 parts. Fill one bar before the next.",
    "Ring each full bar. Count the thirds left over.",
-   "Divide: 10 ÷ 3. The answer is the number of full bars. The remainder is the thirds left over.",
+   "Divide: 10 ÷ 3. The answer is the number of full bars.",
+   "The remainder is the thirds left over.",
    "So 10 ÷ 3 = 3 r 1. 10/3 = 3 1/3."
   ],
   "why": "3 thirds make 1 whole. The answer to the division is the wholes. The remainder is the thirds left over.",

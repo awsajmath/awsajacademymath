@@ -289,7 +289,7 @@
  "pre-1": {
   "goal": "We find: how many wholes are in 9/4.",
   "steps": [
-   "9 fourths: 4 fourths make 1 whole.",
+   "9/4 is 9 fourths. 4 fourths make 1 whole.",
    "Shade 9 fourths on bars of 4 parts. Fill one bar before the next.",
    "Ring each full bar. Count the full bars.",
    "So 2 full bars. There are 2 wholes in 9/4."

@@ -86,7 +86,7 @@
    "4 to 5 has 5 equal intervals. They make 1 whole.",
    "1 whole is 10 tenths. Share 10 tenths into 5 equal parts.",
    "Start at 4. Count 1 interval for each jump to the box.",
-   "So 10 tenths ÷ 5 = 2 tenths: each interval is 0.2. 4.2, 4.4: the box is 4.4."
+   "So 10 tenths shared into 5 is 2 tenths. Each interval is 0.2. Count 4.2, 4.4. The box is 4.4."
   ],
   "why": "5 equal intervals share 10 tenths. Each one is 2 tenths, or 0.2.",
   "say": [
@@ -132,7 +132,7 @@
    "0 to 1 has 5 equal intervals. They make 1 whole.",
    "1 whole is 10 tenths. Share 10 tenths into 5 equal parts.",
    "Start at 0. Count 1 interval for each jump to the arrow.",
-   "So 10 tenths ÷ 5 = 2 tenths: each interval is 0.2. 0.2, 0.4, 0.6: the arrow is at 0.6."
+   "So 10 tenths shared into 5 is 2 tenths. Each interval is 0.2. Count 0.2, 0.4, 0.6. The arrow is at 0.6."
   ],
   "why": "5 equal intervals share 10 tenths. Each one is 2 tenths, or 0.2.",
   "say": [

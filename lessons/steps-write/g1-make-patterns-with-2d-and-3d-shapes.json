@@ -151,7 +151,7 @@
   "note": "The shapes are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
-  "goal": "We find: the next shape in the pattern.",
+  "goal": "We find: the color of the next square.",
   "steps": [
    "All the shapes are squares. Say each color.",
    "The part that repeats is red, blue, yellow. Ring each part.",

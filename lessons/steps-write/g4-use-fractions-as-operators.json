@@ -117,7 +117,7 @@
    "9/4 is 9 fourths. 4 fourths make 1 whole.",
    "Shade 9 fourths on bars of 4 parts. Fill one bar before the next.",
    "Ring each full bar. Count the fourths left over.",
-   "So 2 full bars and 1 fourth left over. 9/4 = 2 1/4."
+   "So 2 full bars and 1 fourth left over. 9 fourths = 2 and 1 fourth (2 1/4)."
   ],
   "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
@@ -247,7 +247,7 @@
  "pre-1": {
   "goal": "We find: how many wholes are in 8/4.",
   "steps": [
-   "8 fourths: 4 fourths make 1 whole.",
+   "8/4 is 8 fourths. 4 fourths make 1 whole.",
    "Shade 8 fourths on bars of 4 parts. Fill one bar before the next.",
    "Ring each full bar. Count the full bars.",
    "So 8 fourths fill 2 bars. 8/4 = 2 wholes."

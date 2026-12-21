@@ -99,8 +99,10 @@
   "goal": "We find: step 4 and how many squares it has.",
   "steps": [
    "Count the squares in each step. Write the numbers: 3, 5, 7.",
-   "How many more each step? Look at the jumps: +2 each time. 1 on top, 1 on the right.",
-   "Draw step 4: keep the L shape. Add 1 up, 1 right. Add 2 to the squares in step 3.",
+   "Look at the jumps: +2 each time.",
+   "The new squares: 1 on top, 1 on the right.",
+   "Draw step 4. Keep the L shape. Add 1 on top, 1 on the right.",
+   "Add 2 to the squares in step 3.",
    "So 7 + 2 = 9. Step 4 has 9 squares."
   ],
   "why": "Each step adds the same 2 squares. Step 4 is 2 more than step 3.",
@@ -155,8 +157,8 @@
   ],
   "why": "Circle and triangle take turns.",
   "say": [
-   "The pattern repeats.",
    "Circle, triangle repeats.",
+   "Say the part again.",
    "The next shape is a circle."
   ],
   "answer": "circle"
