@@ -1588,7 +1588,14 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
   const yr = units.map(([c, x]) => ({ c, x, w: lw(c) }));
   let gpPrev = 0; yr.forEach(o => { let a = maWn(o.w[0]), z = maWn(o.w[1]); if (a <= gpPrev) a = gpPrev + 1; if (z < a) z = a; o.ga = a; o.gz = z; gpPrev = z; });
   const nW = Math.max(38, gpPrev);
+  // each domain's units under it, on the same weeks (Tim 21 Dec): the unit now is lit, units already taught get a tick
+  const gpUnits = []; yr.forEach(o => { if (o.x.kind === "enrich") return; let prev = o.ga - 1;
+    ((plan.blocks[o.c] || {}).main || []).forEach(id => { const I = plan.unitInfo[id]; if (!I) return; const w = [I.first.wk, I.end.wk];
+      let a = Math.max(maWn(w[0]), o.ga), z = Math.min(maWn(w[1]), o.gz); if (a <= prev) a = prev + 1; if (z < a) z = a; if (a > o.gz) return; prev = z;
+      gpUnits.push({ id, c: o.c, x: o.x, w, ga: a, gz: z }); }); });
+  yr.forEach(d => { const us = gpUnits.filter(o => o.c === d.c); us.forEach((o, i) => { o.n = i + 1; o.tight = (d.gz - d.ga + 1) / us.length < 2.5; }); });
   const nowN = maWn(wkNow), wkD = (maWkDate(wkNow) || "").split(" \u00b7 ")[0];
+  gpUnits.forEach(u => { u.done = u.gz < nowN; u.now = u.ga <= nowN && nowN <= u.gz; });
   const yearNav = h("nav", { className: "gp-year ll-tiles", "aria-label": "The year: tap a domain to open it" },
     h("div", { className: "gp-yh" }, h("span", { className: "mono" }, "The year \u00b7 " + plural(nDom, units.some(([, x]) => x.kind === "domain") ? "domain" : "block") + (yr.some(o => o.x.kind === "enrich") ? " and enrichment" : "") + " \u00b7 tap one")),
     h("div", { className: "gp-yg", style: { gridTemplateColumns: "repeat(" + nW + ", minmax(0, 1fr))" } },
@@ -1599,7 +1606,18 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
           "aria-label": code(o.c, o.x) + " " + o.x.n + ", " + wr2(o.w) + ", " + plural(gpNL(plan.blocks[o.c].rows), "lesson") + (o.c === cur ? ", this week" : done ? ", done" : ""),
           onClick: () => { choose(o.c); if (tab === "plan" && setTab) setTab("teach"); } },
           h("b", null, h("span", { className: "mono" }, code(o.c, o.x)), " " + shortN(o.x.n)), h("small", { className: "mono" }, wr2(o.w) + " \u00b7 " + plural(gpNL(plan.blocks[o.c].rows), "lesson")),
-          done ? h("i", { className: "gp-ok", "aria-hidden": "true" }, "\u2713") : null); })));
+          done ? h("i", { className: "gp-ok", "aria-hidden": "true" }, "\u2713") : null); }),
+      yr.filter(d => gpUnits.some(o => o.c === d.c)).map(d => h("div", { key: "us-" + d.c, className: "gp-yus", style: { gridColumn: d.ga + " / " + (d.gz + 1) } },
+        gpUnits.filter(o => o.c === d.c).map(o => h("button", { key: "u-" + o.id, type: "button", "data-year-unit": o.id, className: "gp-yu" + (o.tight && !o.now ? " tight" : "") + (o.now ? " now" : "") + (o.done ? " done" : "") + (!o.now && !o.done && gpUnits.some(q => q.c === o.c && q.now) ? " later" : ""),
+          style: { background: MA_TILE_COL[gpKey(o.x)] || "#E9E2D3" }, title: "Unit: " + UNm(o.id) + " \u00b7 " + wr2(o.w) + (o.now ? " \u00b7 this unit now" : o.done ? " \u00b7 taught" : ""),
+          "aria-label": "Unit: " + UNm(o.id) + ", " + wr2(o.w) + (o.now ? ", this unit now" : o.done ? ", taught" : ""),
+          onClick: () => { if (o.c !== b) choose(o.c); if (tab === "plan" && setTab) setTab("teach"); setTimeout(() => jump(o.id), o.c !== b ? 120 : 0); } },
+          o.done ? h("i", { className: "gp-uok", "aria-hidden": "true" }, "\u2713") : null,
+          o.tight && o.done ? null : h("span", null, o.tight && !o.now ? String(o.n) : UNm(o.id)))))),
+      (() => { const N0 = gpUnits.find(o => o.now); if (!N0) return null; const sib = gpUnits.filter(o => o.c === N0.c), nx = sib.filter(o => o.n > N0.n);
+        return h("p", { className: "gp-yline", "data-year-now-unit": N0.id }, h("b", { className: "gp-unow" }, "Now"), " ", code(N0.c, N0.x) + " Unit " + N0.n + ": ", h("b", null, UNm(N0.id)), " \u00b7 " + wr2(N0.w),
+          nx.length ? " \u00b7 Next: " + nx.map(o => "Unit " + o.n + " " + UNm(o.id) + " (" + wr2(o.w) + ")").join(", ") : "",
+          sib.some(o => o.done) ? " \u00b7 Taught: " + sib.filter(o => o.done).map(o => UNm(o.id)).join(", ") : ""); })()));
   // scroll the week-by-week panel (or the page, on a phone) to an item
   const gpScrollTo = t => { const sc = document.getElementById("maLessonList"); if (!t) return;
     if (sc && /auto|scroll/.test(getComputedStyle(sc).overflowY) && sc.contains(t)) { sc.scrollTo({ top: Math.max(0, t.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop - 8), behavior: "smooth" }); if (sc.getBoundingClientRect().top < 0 || sc.getBoundingClientRect().top > innerHeight * 0.6) sc.scrollIntoView({ behavior: "smooth", block: "start" }); }
