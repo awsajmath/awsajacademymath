@@ -94,5 +94,20 @@
    "4/10 = 2/5."
   ],
   "answer": "4/10 = 2/5 in its simplest form."
+ },
+ "warm-2": {
+  "goal": "We find: the next 2 numbers after 0, 3, 6.",
+  "steps": [
+   "The rule is add 3. Each number is 3 more than the number before.",
+   "Add 3 to 6. Then add again.",
+   "So 6 + 3 = 9. 9 + 3 = 12."
+  ],
+  "why": "The rule says add 3 each time.",
+  "say": [
+   "The rule is add 3.",
+   "Add 3 each time.",
+   "The next numbers are 9 and 12."
+  ],
+  "answer": "9, 12"
  }
 }

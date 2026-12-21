@@ -97,15 +97,15 @@
   "goal": "We find: < or > for −6 and −2.",
   "steps": [
    "Find −6 and −2 on the number line.",
-   "Up the line the numbers get greater.",
-   "−2 is higher than −6.",
-   "So −6 < −2."
+   "Further left is less. Further right is greater.",
+   "Point to the number further left.",
+   "So −6 is further left. −6 < −2."
   ],
-  "why": "−6 is lower on the line than −2, so −6 is less.",
+  "why": "On the number line, numbers further right are greater, even below 0.",
   "say": [
-   "Up the line is greater.",
-   "−2 is higher than −6.",
-   "−6 is less than −2."
+   "Further right is greater.",
+   "Further left is less.",
+   "−6 < −2."
   ],
   "answer": "−6 < −2",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -114,15 +114,15 @@
   "goal": "We find: < or > for −7 and −4.",
   "steps": [
    "Find −7 and −4 on the number line.",
-   "Up the line the numbers get greater.",
-   "−4 is higher than −7.",
-   "So −7 < −4."
+   "Further left is less. Further right is greater.",
+   "Point to the number further left.",
+   "So −7 is further left. −7 < −4."
   ],
-  "why": "−7 is lower on the line than −4, so −7 is less, even though 7 > 4.",
+  "why": "On the number line, numbers further right are greater. −4 is further right than −7, even though 7 is more than 4.",
   "say": [
-   "Up the line is greater.",
-   "−4 is higher than −7.",
-   "−7 is less than −4."
+   "Further right is greater.",
+   "Further left is less.",
+   "−7 < −4."
   ],
   "answer": "−7 < −4"
  },
@@ -130,45 +130,47 @@
   "goal": "We find: < or > for −3 and −1, and the warmer one.",
   "steps": [
    "Find −3 and −1 on the thermometer.",
-   "Up the thermometer the numbers get greater.",
-   "−1 is higher than −3, so −1 is warmer.",
-   "So −3 < −1. Tuesday, at −1, is warmer."
+   "Higher on the thermometer is warmer.",
+   "Point to the higher temperature.",
+   "So −1 °C is higher. −3 < −1. Tuesday is warmer."
   ],
-  "why": "Higher on the thermometer means warmer and greater, and −1 is higher than −3.",
+  "why": "Higher on the thermometer means warmer. Below 0, a bigger digit is colder.",
   "say": [
    "Higher is warmer.",
-   "−1 is higher than −3.",
-   "Tuesday is warmer."
+   "−1 °C is higher.",
+   "−3 < −1. Tuesday is warmer."
   ],
   "answer": "−3 < −1: Tuesday is warmer"
  },
  "pre-1": {
   "goal": "We find: the missing number in 1, 0, ?, −2.",
   "steps": [
-   "Each number is 1 less than the number before.",
-   "Do not skip 0. Jump back 1 from 0.",
-   "So the missing number is −1."
+   "1, 0, ?, −2: the numbers go down 1 for each box.",
+   "Count down 1 from 0. Do not skip 0.",
+   "So 1, 0, −1, −2. The missing number is −1."
   ],
-  "why": "1 less than 0 is −1, and 1 less than −1 is −2.",
+  "why": "Each number is 1 less than the one before, even past 0.",
   "say": [
-   "1 less than 0",
-   "is −1."
+   "I count 1 at a time.",
+   "Do not skip 0.",
+   "The number is −1."
   ],
   "answer": "−1"
  },
  "wedo-0": {
   "goal": "We find: < or > for each pair.",
   "steps": [
-   "Up the line the numbers get greater.",
-   "−2 and 1: 1 is higher than −2.",
-   "−6 and −9: −6 is higher than −9.",
-   "So −2 < 1 and −6 > −9."
+   "First: find −2 and 1 on the number line.",
+   "Next: find −6 and −9 on the number line.",
+   "Further left is less. Further right is greater.",
+   "In each pair, point to the number further left.",
+   "So −2 is further left: −2 < 1. −9 is further left: −6 > −9."
   ],
-  "why": "On the number line, the higher number is always the greater number.",
+  "why": "On the number line, numbers further right are greater, even below 0.",
   "say": [
-   "Up the line is greater.",
-   "−2 is less than 1.",
-   "−6 is greater than −9."
+   "Further right is greater.",
+   "Further left is less.",
+   "One sign for each pair."
   ],
   "answer": "−2 < 1 · −6 > −9"
  },
@@ -176,32 +178,49 @@
   "goal": "We find: < or > for −5 and −2.",
   "steps": [
    "Find −5 and −2 on the number line.",
-   "Up the line the numbers get greater.",
-   "−2 is higher than −5.",
-   "So −5 < −2."
+   "Further left is less. Further right is greater.",
+   "Point to the number further left.",
+   "So −5 is further left. −5 < −2."
   ],
-  "why": "−5 is lower on the line than −2, so −5 is less.",
+  "why": "On the number line, numbers further right are greater, even below 0.",
   "say": [
-   "Up the line is greater.",
-   "−2 is higher than −5.",
-   "−5 is less than −2."
+   "Further right is greater.",
+   "Further left is less.",
+   "−5 < −2."
   ],
   "answer": "−5 < −2"
  },
  "youdo-1": {
   "goal": "We find: < or > for each pair.",
   "steps": [
-   "Up the line the numbers get greater.",
-   "−3 and 2: 2 is higher than −3.",
-   "0 and −4: 0 is higher than −4.",
-   "So −3 < 2 and 0 > −4."
+   "First: find −3 and 2 on the number line.",
+   "Next: find 0 and −4 on the number line.",
+   "Further left is less. Further right is greater.",
+   "In each pair, point to the number further left.",
+   "So −3 is further left: −3 < 2. −4 is further left: 0 > −4."
   ],
-  "why": "On the number line, the higher number is always the greater number.",
+  "why": "On the number line, numbers further right are greater, even below 0.",
   "say": [
-   "Up the line is greater.",
-   "−3 is less than 2.",
-   "0 is greater than −4."
+   "Further right is greater.",
+   "Further left is less.",
+   "One sign for each pair."
   ],
   "answer": "−3 < 2 · 0 > −4"
+ },
+ "youdo-2": {
+  "goal": "We decide: which temperature is warmer.",
+  "steps": [
+   "Find −6 and −2 on the thermometer.",
+   "Higher on the thermometer is warmer.",
+   "Point to the higher temperature.",
+   "So −2 °C is higher. Circle B: −2 °C."
+  ],
+  "why": "Higher on the thermometer means warmer. Below 0, a bigger digit is colder.",
+  "say": [
+   "Higher is warmer.",
+   "−2 °C is higher.",
+   "Circle B: −2 °C."
+  ],
+  "answer": "B: −2 °C"
  }
 }

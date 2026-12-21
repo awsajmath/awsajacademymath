@@ -182,13 +182,12 @@
   "goal": "We find: the volume of a 2 by 2 by 2 cube.",
   "steps": [
    "1 layer: 2 × 2 = 4 cubes.",
-   "There are 2 layers.",
-   "4 × 2 = 8.",
-   "So the volume is 8 cm³."
+   "There are 2 layers. Multiply by 2: 4 × 2.",
+   "So 4 × 2 = 8. The volume is 8 cm³."
   ],
-  "why": "Volume counts the unit cubes: 1 layer, times the number of layers.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "Volume counts the unit cubes.",
+   "1 layer, times the layers.",
    "2 × 2 = 4.",
    "4 × 2 = 8 cm³."
   ],
@@ -262,5 +261,23 @@
   ],
   "answer": "QR 22.50",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "wedo-2": {
+  "goal": "We decide: which choice is the volume of the box.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 5, 4 and 3.",
+   "1 layer is 5 by 4: 5 × 4 = 20 cubes.",
+   "There are 3 layers. Multiply: 20 × 3.",
+   "Find your answer in the list.",
+   "So 20 × 3 = 60. Circle b) 60 cm³."
+  ],
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "say": [
+   "1 layer is 5 by 4.",
+   "Times 3 layers.",
+   "Circle b) 60 cm³."
+  ],
+  "answer": "b) 60 cm³ (5 × 4 × 3 = 60)."
  }
 }

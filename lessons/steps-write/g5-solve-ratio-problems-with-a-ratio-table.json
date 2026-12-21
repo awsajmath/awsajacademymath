@@ -348,17 +348,17 @@
   "answer": "8 boys"
  },
  "warm-3": {
-  "goal": "We find: the next number in 5, 10, 15.",
+  "goal": "We find: the next number after 5, 10, 15.",
   "steps": [
-   "5 to 10: the numbers go up by 5.",
-   "Check: 10 to 15 is + 5.",
-   "15 + 5 = 20.",
-   "So the next number is 20."
+   "Look at 5 and 10. Find the jump from 5 to 10.",
+   "Make the same jump from 15.",
+   "So 15 + 5 = 20."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "Each jump is + 5.",
-   "5, 10, 15, 20."
+   "Find the jump.",
+   "Make the same jump.",
+   "The next term is 20."
   ],
   "answer": "5, 10, 15, 20. The next number is 20."
  }

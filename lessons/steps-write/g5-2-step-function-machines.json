@@ -47,87 +47,82 @@
   "answer": "1,236 × 4 = 4,944."
  },
  "exit-0": {
-  "goal": "We find: the output when 3 goes in.",
+  "goal": "We find: the output for input 3, then × 5, then + 4.",
   "steps": [
-   "The input is 3.",
-   "First box: 3 × 5 = 15.",
-   "Last box: 15 + 4 = 19.",
-   "So the output is 19."
+   "The input is 3. It goes into the machine.",
+   "First box: × 5. Work out 3 × 5.",
+   "Last box: + 4. Do + 4 to the answer from the first box.",
+   "So 3 × 5 = 15. 15 + 4 = 19. 19 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "3 × 5 = 15.",
-   "15 + 4 = 19."
+   "19 comes out."
   ],
   "answer": "3 × 5 = 15, then 15 + 4 = 19. The output is 19.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: the input when 51 comes out.",
+  "goal": "We find: the input for × 5, then − 4, output 51.",
   "steps": [
    "The output is 51. Start at the output.",
-   "Undo the last box first. The opposite of − 4 is + 4.",
-   "51 + 4 = 55.",
-   "Undo × 5 with ÷ 5. 55 ÷ 5 = 11.",
-   "Check: 11 × 5 = 55. 55 − 4 = 51.",
-   "So the input is 11."
+   "Undo the last box first: the opposite of − 4 is + 4. Work out 51 + 4.",
+   "Then undo the first box: the opposite of × 5 is ÷ 5.",
+   "So 51 + 4 = 55. 55 ÷ 5 = 11. The input is 11. Check: 11 × 5 = 55. 55 − 4 = 51."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "51 + 4 = 55.",
-   "55 ÷ 5 = 11.",
    "The input is 11."
   ],
   "answer": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11."
  },
  "ido-0": {
-  "goal": "We find: the output when 3 goes in.",
+  "goal": "We find: the output. We do the first box, then the next box.",
   "steps": [
-   "The input is 3.",
-   "First box: 3 × 2 = 6.",
-   "Last box: 6 + 1 = 7.",
-   "So the number after the first box is 6. The output is 7."
+   "The input is 3. It goes into the machine.",
+   "First box: × 2. Work out 3 × 2.",
+   "Last box: + 1. Do + 1 to the answer from the first box.",
+   "So 3 × 2 = 6. 6 + 1 = 7. 7 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "3 × 2 = 6.",
-   "6 + 1 = 7."
+   "7 comes out."
   ],
-  "answer": "6, then 7. The output is 7."
+  "answer": "3 × 2 = 6, then 6 + 1 = 7. The output is 7."
  },
  "ido-1": {
-  "goal": "We find: the input when 11 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 11. Start at the output.",
-   "Undo the last box first. The opposite of + 1 is − 1.",
-   "11 − 1 = 10.",
-   "Undo × 2 with ÷ 2. 10 ÷ 2 = 5.",
-   "Check: 5 × 2 = 10. 10 + 1 = 11.",
-   "So the number in the middle is 10. The input is 5."
+   "Undo the last box first: the opposite of + 1 is − 1. Work out 11 − 1.",
+   "Then undo the first box: the opposite of × 2 is ÷ 2.",
+   "So 11 − 1 = 10. 10 ÷ 2 = 5. The input is 5. Check: 5 × 2 = 10. 10 + 1 = 11."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "11 − 1 = 10.",
-   "10 ÷ 2 = 5.",
    "The input is 5."
   ],
   "answer": "10, then 5. The input is 5."
  },
  "pre-0": {
-  "goal": "We find: what comes out when 5 goes into × 3.",
+  "goal": "We find: the output when 5 goes into × 3.",
   "steps": [
    "Put 5 into the machine.",
-   "The rule is × 3. 5 × 3 = 15.",
-   "So 15 comes out."
+   "Work out 5 × 3.",
+   "So 5 × 3 = 15. 15 comes out."
   ],
-  "why": "A machine does its rule to the input.",
+  "why": "The machine does × 3 to the input.",
   "say": [
-   "I do the rule.",
-   "5 × 3 = 15."
+   "Put 5 in.",
+   "Do × 3.",
+   "15 comes out."
   ],
   "answer": "5 × 3 = 15. The output is 15."
  },
@@ -135,141 +130,125 @@
   "goal": "We find: the input when − 8 gives 2.",
   "steps": [
    "Start at the output, 2.",
-   "The opposite of − 8 is + 8.",
-   "2 + 8 = 10.",
-   "Check: 10 − 8 = 2.",
-   "So the input is 10."
+   "The machine did − 8. The opposite is + 8.",
+   "So 2 + 8 = 10. The input is 10. Check: 10 − 8 = 2."
   ],
-  "why": "Add undoes subtract, so + 8 takes us back to the input.",
+  "why": "+ 8 undoes − 8.",
   "say": [
-   "Add undoes subtract.",
-   "2 + 8 = 10.",
+   "Start at the output.",
+   "Do the opposite.",
    "The input is 10."
   ],
   "answer": "The input is 10. 2 + 8 = 10."
  },
  "wedo-1": {
-  "goal": "We find: the outputs for inputs 1, 2, 3 and 10.",
+  "goal": "We find: the outputs in the table.",
   "steps": [
-   "The machine is × 5, then + 2.",
-   "1: 1 × 5 = 5. 5 + 2 = 7.",
-   "2: 2 × 5 = 10. 10 + 2 = 12.",
-   "3: 3 × 5 = 15. 15 + 2 = 17.",
-   "10: 10 × 5 = 50. 50 + 2 = 52.",
-   "So the outputs are 7, 12, 17 and 52."
+   "Every input goes through the same machine: × 5, then + 2.",
+   "Do × 5 first: 1 × 5, 2 × 5, 3 × 5 and 10 × 5.",
+   "Then do + 2 to each answer.",
+   "So 5 + 2 = 7, 10 + 2 = 12, 15 + 2 = 17 and 50 + 2 = 52. The outputs are 7, 12, 17 and 52."
   ],
-  "why": "The same machine works on every input, so we do × 5, then + 2 each time.",
+  "why": "Every input goes through both boxes, in order.",
   "say": [
-   "Same machine, every input.",
-   "I × 5, then + 2.",
+   "× 5 first.",
+   "Then + 2.",
    "7, 12, 17 and 52."
   ],
   "answer": "The outputs are 7, 12, 17 and 52."
  },
  "wedo-2": {
-  "goal": "We find: the input when 8 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 8. Start at the output.",
-   "Undo the last box first. The opposite of − 3 is + 3.",
-   "8 + 3 = 11.",
-   "Undo + 10 with − 10. 11 − 10 = 1.",
-   "Check: 1 + 10 = 11. 11 − 3 = 8.",
-   "So the number in the middle is 11. The input is 1."
+   "Undo the last box first: the opposite of − 3 is + 3. Work out 8 + 3.",
+   "Then undo the first box: the opposite of + 10 is − 10.",
+   "So 8 + 3 = 11. 11 − 10 = 1. The input is 1. Check: 1 + 10 = 11. 11 − 3 = 8."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "8 + 3 = 11.",
-   "11 − 10 = 1.",
    "The input is 1."
   ],
   "answer": "11, then 1. The input is 1."
  },
  "youdo-0": {
-  "goal": "We find: the output when 2 goes in.",
+  "goal": "We find: the output.",
   "steps": [
-   "The input is 2.",
-   "First box: 2 × 5 = 10.",
-   "Last box: 10 + 2 = 12.",
-   "So the number after the first box is 10. The output is 12."
+   "The input is 2. It goes into the machine.",
+   "First box: × 5. Work out 2 × 5.",
+   "Last box: + 2. Do + 2 to the answer from the first box.",
+   "So 2 × 5 = 10. 10 + 2 = 12. 12 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "2 × 5 = 10.",
-   "10 + 2 = 12."
+   "12 comes out."
   ],
   "answer": "10, then 12. The output is 12."
  },
  "youdo-1": {
-  "goal": "We find: the output when 13 goes in.",
+  "goal": "We find: the output.",
   "steps": [
-   "The input is 13.",
-   "First box: 13 − 3 = 10.",
-   "Last box: 10 ÷ 2 = 5.",
-   "So the number after the first box is 10. The output is 5."
+   "The input is 13. It goes into the machine.",
+   "First box: − 3. Work out 13 − 3.",
+   "Last box: ÷ 2. Do ÷ 2 to the answer from the first box.",
+   "So 13 − 3 = 10. 10 ÷ 2 = 5. 5 comes out."
   ],
-  "why": "We do the boxes in order, and each box uses the number from the box before.",
+  "why": "The boxes work in order. The answer from the first box goes into the last box.",
   "say": [
-   "First box, then next box.",
+   "First box, then last box.",
    "13 − 3 = 10.",
-   "10 ÷ 2 = 5."
+   "5 comes out."
   ],
   "answer": "10, then 5. The output is 5."
  },
  "youdo-2": {
-  "goal": "We find: each missing number in the table.",
+  "goal": "We find: the missing numbers in the table.",
   "steps": [
-   "The machine is × 5, then + 4.",
-   "1: 1 × 5 = 5. 5 + 4 = 9.",
-   "5: 5 × 5 = 25. 25 + 4 = 29.",
-   "8: 8 × 5 = 40. 40 + 4 = 44.",
-   "Output 39: 39 − 4 = 35. 35 ÷ 5 = 7.",
-   "So the missing numbers are 9, 29, 44 and 7."
+   "Every input goes through the same machine: × 5, then + 4.",
+   "For each input, do × 5, then + 4: 1, 5 and 8.",
+   "For the output 39, work backwards: undo the last box first. Do − 4, then ÷ 5.",
+   "So 5 + 4 = 9, 25 + 4 = 29 and 40 + 4 = 44. 39 − 4 = 35 and 35 ÷ 5 = 7. The missing numbers are 9, 29, 44 and 7."
   ],
-  "why": "The same machine works on every row; for a missing input we undo the boxes, last box first.",
+  "why": "Inputs go through both boxes in order. To go back, we undo the last box first.",
   "say": [
-   "Same machine, every row.",
-   "The last row goes backwards.",
-   "39 − 4 = 35.",
-   "35 ÷ 5 = 7."
+   "× 5, then + 4.",
+   "Undo the last box first.",
+   "9, 29, 44 and 7."
   ],
   "answer": "The outputs are 9, 29 and 44. The missing input is 7 (39 − 4 = 35, 35 ÷ 5 = 7)."
  },
  "youdo-3": {
-  "goal": "We find: the input when 19 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 19. Start at the output.",
-   "Undo the last box first. The opposite of + 4 is − 4.",
-   "19 − 4 = 15.",
-   "Undo × 3 with ÷ 3. 15 ÷ 3 = 5.",
-   "Check: 5 × 3 = 15. 15 + 4 = 19.",
-   "So the input is 5."
+   "Undo the last box first: the opposite of + 4 is − 4. Work out 19 − 4.",
+   "Then undo the first box: the opposite of × 3 is ÷ 3.",
+   "So 19 − 4 = 15. 15 ÷ 3 = 5. The input is 5. Check: 5 × 3 = 15. 15 + 4 = 19."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "19 − 4 = 15.",
-   "15 ÷ 3 = 5.",
    "The input is 5."
   ],
   "answer": "19 − 4 = 15, 15 ÷ 3 = 5. The input is 5."
  },
  "youdo-4": {
-  "goal": "We find: the input when 40 comes out.",
+  "goal": "We find: the input. We undo the last box first.",
   "steps": [
    "The output is 40. Start at the output.",
-   "Undo the last box first. The opposite of × 4 is ÷ 4.",
-   "40 ÷ 4 = 10.",
-   "Undo − 3 with + 3. 10 + 3 = 13.",
-   "Check: 13 − 3 = 10. 10 × 4 = 40.",
-   "So the input is 13."
+   "Undo the last box first: the opposite of × 4 is ÷ 4. Work out 40 ÷ 4.",
+   "Then undo the first box: the opposite of − 3 is + 3.",
+   "So 40 ÷ 4 = 10. 10 + 3 = 13. The input is 13. Check: 13 − 3 = 10. 10 × 4 = 40."
   ],
-  "why": "Working backwards, we undo each box with its opposite, last box first.",
+  "why": "To go back, we undo the boxes in the opposite order, with the opposite operations.",
   "say": [
+   "Start at the output.",
    "Undo the last box first.",
-   "40 ÷ 4 = 10.",
-   "10 + 3 = 13.",
    "The input is 13."
   ],
   "answer": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13."

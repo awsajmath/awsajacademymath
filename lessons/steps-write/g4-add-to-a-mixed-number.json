@@ -309,18 +309,17 @@
   "answer": "2 3/6"
  },
  "warm-1": {
-  "goal": "We find: the next term after 17.",
+  "goal": "We find: the next number after 5, 9, 13, 17.",
   "steps": [
-   "The rule is add 4. Each number is 4 more.",
-   "Check: 5 + 4 = 9. 9 + 4 = 13.",
-   "Add 4 to 17: 17 + 4 = 21.",
-   "So the next term is 21."
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Add 4 to 17.",
+   "So 17 + 4 = 21."
   ],
-  "why": "The pattern makes the same jump of 4 every time.",
+  "why": "The rule says add 4 each time.",
   "say": [
    "The rule is add 4.",
-   "17 + 4 = 21.",
-   "The next term is 21."
+   "Add 4 each time.",
+   "The next number is 21."
   ],
   "answer": "The next term is 21."
  },

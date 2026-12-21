@@ -78,18 +78,15 @@
  "warm-3": {
   "goal": "We find: the volume of the cuboid.",
   "steps": [
-   "It is 4 cm long, 3 cm wide and 2 cm tall.",
    "1 layer: 4 × 3 = 12 cubes.",
-   "There are 2 layers.",
-   "2 layers: 12 × 2 = 24.",
-   "So the volume is 24 cm³."
+   "There are 2 layers. Multiply by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 4 × 3.",
+   "1 layer, times the layers.",
    "4 × 3 = 12.",
-   "12 × 2 = 24.",
-   "The volume is 24 cm³."
+   "12 × 2 = 24 cm³."
   ],
   "answer": "The volume is 24 cm³."
  },
@@ -97,17 +94,16 @@
   "goal": "We find: 46 × 23.",
   "steps": [
    "Write 46 with 23 under it. Line up the ones.",
-   "Ones row: 46 × 3 = 138. Exchange 1 ten.",
-   "Tens row: write 0 first. 46 × 20 = 920.",
-   "Add the 2 rows: 138 + 920 = 1,058.",
-   "So 46 × 23 = 1,058."
+   "Ones row: 46 × 3 = 138. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 46 × 20 = 920. Exchange when you get 10 or more.",
+   "Add the 2 rows: 138 + 920.",
+   "So 138 + 920 = 1,058. 46 × 23 = 1,058."
   ],
-  "why": "23 is 20 and 3, so 46 × 23 is 46 × 3 plus 46 × 20.",
+  "why": "23 is 20 and 3. 46 × 23 is 46 × 3 plus 46 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "46 × 23 = 1,058."
+   "Add the 2 rows."
   ],
   "answer": "46 × 23 = 1,058."
  },

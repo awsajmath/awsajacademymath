@@ -100,16 +100,17 @@
   "goal": "We find: 1 1/7 × 3.",
   "steps": [
    "Partition 1 1/7 into 1 and 1/7.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1 seventh × 3 = 3 sevenths.",
-   "So 1 1/7 × 3 is 3 3/7."
+   "1 1/7 × 3 is 3 groups of 1 1/7.",
+   "Multiply the wholes: 1 × 3.",
+   "Multiply the fraction: 1/7 × 3. Put the sevenths together, bar after bar.",
+   "Add the wholes and the sevenths.",
+   "So 1 × 3 = 3 and 1/7 × 3 = 3 sevenths. 3 + 3/7 = 3 3/7. 1 1/7 × 3 = 3 3/7."
   ],
-  "why": "3 groups of 1 1/7 is 3 groups of 1 and 3 groups of 1/7.",
+  "why": "1 1/7 is 1 and 1/7. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "1 × 3 = 3.",
-   "1 seventh × 3 = 3 sevenths.",
-   "So 3 3/7."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "3 3/7",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -118,33 +119,34 @@
   "goal": "We find: 2 1/5 × 3.",
   "steps": [
    "Partition 2 1/5 into 2 and 1/5.",
-   "Multiply the wholes: 2 × 3 = 6.",
-   "Multiply the fraction: 1 fifth × 3 = 3 fifths.",
-   "So 2 1/5 × 3 is 6 3/5."
+   "2 1/5 × 3 is 3 groups of 2 1/5.",
+   "Multiply the wholes: 2 × 3.",
+   "Multiply the fraction: 1/5 × 3. Put the fifths together, bar after bar.",
+   "Add the wholes and the fifths.",
+   "So 2 × 3 = 6 and 1/5 × 3 = 3 fifths. 6 + 3/5 = 6 3/5. 2 1/5 × 3 = 6 3/5."
   ],
-  "why": "3 groups of 2 1/5 is 3 groups of 2 and 3 groups of 1/5.",
+  "why": "2 1/5 is 2 and 1/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "2 × 3 = 6.",
-   "1 fifth × 3 = 3 fifths.",
-   "So 6 3/5."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "6 3/5"
  },
  "ido-2": {
   "goal": "We find: 1 1/4 × 3.",
   "steps": [
-   "Partition 1 1/4 into 1 and 1/4.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1 fourth × 3 = 3 fourths.",
-   "So 1 1/4 × 3 is 3 3/4."
+   "1 1/4 × 3 is 3 groups of 1 1/4.",
+   "1 1/4 is 5 fourths. Each color is 1 group of 1 1/4.",
+   "4 fourths make 1 whole. Ring each full bar.",
+   "Count the full bars and the fourths left.",
+   "So 5 × 3 = 15 fourths: 3 full bars and 3 fourths left. 1 1/4 × 3 = 3 3/4."
   ],
-  "why": "3 groups of 1 1/4 is 3 groups of 1 and 3 groups of 1/4.",
+  "why": "Each group is 5 fourths. 4 fourths fill 1 bar.",
   "say": [
-   "Multiply both parts.",
-   "1 × 3 = 3.",
-   "1 fourth × 3 = 3 fourths.",
-   "So 3 3/4."
+   "3 groups of 1 1/4.",
+   "Ring the full bars.",
+   "Count the parts left."
   ],
   "answer": "3 3/4"
  },
@@ -152,33 +154,35 @@
   "goal": "We find: 1 2/7 × 3.",
   "steps": [
    "Partition 1 2/7 into 1 and 2/7.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 2 sevenths × 3 = 6 sevenths.",
-   "So 1 2/7 × 3 is 3 6/7."
+   "1 2/7 × 3 is 3 groups of 1 2/7.",
+   "Multiply the wholes: 1 × 3.",
+   "Multiply the fraction: 2/7 × 3. Put the sevenths together, bar after bar.",
+   "Add the wholes and the sevenths.",
+   "So 1 × 3 = 3 and 2/7 × 3 = 6 sevenths. 3 + 6/7 = 3 6/7. 1 2/7 × 3 = 3 6/7."
   ],
-  "why": "3 groups of 1 2/7 is 3 groups of 1 and 3 groups of 2/7.",
+  "why": "1 2/7 is 1 and 2/7. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "1 × 3 = 3.",
-   "2 sevenths × 3 = 6 sevenths.",
-   "So 3 6/7."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "3 6/7"
  },
  "wedo-1": {
   "goal": "We find: 2 3/4 × 2.",
   "steps": [
-   "Partition 2 3/4 into 2 and 3/4.",
-   "Multiply the wholes: 2 × 2 = 4.",
-   "Multiply the fraction: 3 fourths × 2 = 6 fourths.",
-   "4 fourths make 1 whole: 6/4 = 1 2/4.",
-   "So 2 3/4 × 2 is 4 and 1 2/4: 5 2/4."
+   "Partition 2 3/4 into 2 and 3/4. 2 3/4 × 2 is 2 groups of 2 3/4.",
+   "Multiply the wholes: 2 × 2.",
+   "Multiply the fraction: 3/4 × 2. Put the fourths together, bar after bar.",
+   "4 fourths make 1 whole. Ring each full bar: it is 1 more whole.",
+   "Add the wholes, the full bars and the fourths left.",
+   "So 2 × 2 = 4 and 3/4 × 2 = 6/4 = 1 2/4. 4 + 1 2/4 = 5 2/4. 2 3/4 × 2 = 5 2/4."
   ],
-  "why": "2 groups of 2 3/4 is 2 groups of 2 and 2 groups of 3/4.",
+  "why": "2 3/4 is 2 and 3/4. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "6 fourths is 1 2/4.",
-   "Total: 5 2/4."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "5 2/4"
  },
@@ -186,16 +190,17 @@
   "goal": "We find: 1 1/6 × 4.",
   "steps": [
    "Partition 1 1/6 into 1 and 1/6.",
-   "Multiply the wholes: 1 × 4 = 4.",
-   "Multiply the fraction: 1 sixth × 4 = 4 sixths.",
-   "So 1 1/6 × 4 is 4 4/6."
+   "1 1/6 × 4 is 4 groups of 1 1/6.",
+   "Multiply the wholes: 1 × 4.",
+   "Multiply the fraction: 1/6 × 4. Put the sixths together, bar after bar.",
+   "Add the wholes and the sixths.",
+   "So 1 × 4 = 4 and 1/6 × 4 = 4 sixths. 4 + 4/6 = 4 4/6. 1 1/6 × 4 = 4 4/6."
   ],
-  "why": "4 groups of 1 1/6 is 4 groups of 1 and 4 groups of 1/6.",
+  "why": "1 1/6 is 1 and 1/6. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "1 × 4 = 4.",
-   "1 sixth × 4 = 4 sixths.",
-   "So 4 4/6."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "4 4/6"
  },
@@ -203,101 +208,106 @@
   "goal": "We find: 2 1/9 × 3.",
   "steps": [
    "Partition 2 1/9 into 2 and 1/9.",
-   "Multiply the wholes: 2 × 3 = 6.",
-   "Multiply the fraction: 1 ninth × 3 = 3 ninths.",
-   "So 2 1/9 × 3 is 6 3/9."
+   "2 1/9 × 3 is 3 groups of 2 1/9.",
+   "Multiply the wholes: 2 × 3.",
+   "Multiply the fraction: 1/9 × 3. Put the ninths together, bar after bar.",
+   "Add the wholes and the ninths.",
+   "So 2 × 3 = 6 and 1/9 × 3 = 3 ninths. 6 + 3/9 = 6 3/9. 2 1/9 × 3 = 6 3/9."
   ],
-  "why": "3 groups of 2 1/9 is 3 groups of 2 and 3 groups of 1/9.",
+  "why": "2 1/9 is 2 and 1/9. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "2 × 3 = 6.",
-   "1 ninth × 3 = 3 ninths.",
-   "So 6 3/9."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "6 3/9"
  },
  "youdo-2": {
   "goal": "We find: 1 1/2 × 3.",
   "steps": [
-   "Partition 1 1/2 into 1 and 1/2.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 1 half × 3 = 3 halves.",
-   "2 halves make 1 whole: 3/2 = 1 1/2.",
-   "So 1 1/2 × 3 is 3 and 1 1/2: 4 1/2."
+   "1 1/2 × 3 is 3 groups of 1 1/2.",
+   "1 1/2 is 3 halves. Each color is 1 group of 1 1/2.",
+   "2 halves make 1 whole. Ring each full bar.",
+   "Count the full bars and the halves left.",
+   "So 3 × 3 = 9 halves: 4 full bars and 1 half left. 1 1/2 × 3 = 4 1/2."
   ],
-  "why": "3 groups of 1 1/2 is 3 groups of 1 and 3 groups of 1/2.",
+  "why": "Each group is 3 halves. 2 halves fill 1 bar.",
   "say": [
-   "Multiply both parts.",
-   "3 halves is 1 1/2.",
-   "Total: 4 1/2."
+   "3 groups of 1 1/2.",
+   "Ring the full bars.",
+   "Count the parts left."
   ],
   "answer": "4 1/2"
  },
  "youdo-4": {
   "goal": "We find: 1 3/4 × 3.",
   "steps": [
-   "Partition 1 3/4 into 1 and 3/4.",
-   "Multiply the wholes: 1 × 3 = 3.",
-   "Multiply the fraction: 3 fourths × 3 = 9 fourths.",
-   "4 fourths make 1 whole: 9/4 = 2 1/4.",
-   "So 1 3/4 × 3 is 3 and 2 1/4: 5 1/4."
+   "Partition 1 3/4 into 1 and 3/4. 1 3/4 × 3 is 3 groups of 1 3/4.",
+   "Multiply the wholes: 1 × 3.",
+   "Multiply the fraction: 3/4 × 3. Put the fourths together, bar after bar.",
+   "4 fourths make 1 whole. Ring each full bar: it is 1 more whole.",
+   "Add the wholes, the full bars and the fourths left.",
+   "So 1 × 3 = 3 and 3/4 × 3 = 9/4 = 2 1/4. 3 + 2 1/4 = 5 1/4. 1 3/4 × 3 = 5 1/4."
   ],
-  "why": "3 groups of 1 3/4 is 3 groups of 1 and 3 groups of 3/4.",
+  "why": "1 3/4 is 1 and 3/4. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "9 fourths is 2 1/4.",
-   "Total: 5 1/4."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "5 1/4"
  },
  "exit-1": {
-  "goal": "We find: 3 × 2 2/5 as a mixed number.",
+  "goal": "We find: 3 × 2 2/5.",
   "steps": [
-   "Partition 2 2/5 into 2 and 2/5.",
-   "Multiply the wholes: 2 × 3 = 6.",
-   "Multiply the fraction: 2 fifths × 3 = 6 fifths.",
-   "5 fifths make 1 whole: 6/5 = 1 1/5.",
-   "So 3 × 2 2/5 is 6 and 1 1/5: 7 1/5."
+   "Partition 2 2/5 into 2 and 2/5. 3 × 2 2/5 is 3 groups of 2 2/5.",
+   "Multiply the wholes: 2 × 3.",
+   "Multiply the fraction: 2/5 × 3. Put the fifths together, bar after bar.",
+   "5 fifths make 1 whole. Ring each full bar: it is 1 more whole.",
+   "Add the wholes, the full bars and the fifths left.",
+   "So 2 × 3 = 6 and 2/5 × 3 = 6/5 = 1 1/5. 6 + 1 1/5 = 7 1/5. 3 × 2 2/5 = 7 1/5."
   ],
-  "why": "3 groups of 2 2/5 is 3 groups of 2 and 3 groups of 2/5.",
+  "why": "2 2/5 is 2 and 2/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "6 fifths is 1 1/5.",
-   "Total: 7 1/5."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "7 1/5"
  },
  "ido-1": {
-  "goal": "We find: 4/5 × 4 and 1 4/5 × 4.",
+  "goal": "We find: 1 4/5 × 4.",
   "steps": [
-   "Partition 1 4/5 into 1 and 4/5.",
-   "Multiply the wholes: 1 × 4 = 4.",
-   "Multiply the fraction: 4 fifths × 4 = 16 fifths. That is 16/5.",
-   "5 fifths make 1 whole: 16/5 = 3 1/5.",
-   "So 1 4/5 × 4 is 4 and 3 1/5: 7 1/5."
+   "Partition 1 4/5 into 1 and 4/5. 1 4/5 × 4 is 4 groups of 1 4/5.",
+   "Multiply the wholes: 1 × 4.",
+   "Multiply the fraction: 4/5 × 4. Put the fifths together, bar after bar.",
+   "5 fifths make 1 whole. Ring each full bar: it is 1 more whole.",
+   "Add the wholes, the full bars and the fifths left.",
+   "So 1 × 4 = 4 and 4/5 × 4 = 16/5 = 3 1/5. 4 + 3 1/5 = 7 1/5. 1 4/5 × 4 = 7 1/5."
   ],
-  "why": "4 groups of 1 4/5 is 4 groups of 1 and 4 groups of 4/5.",
+  "why": "1 4/5 is 1 and 4/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "16 fifths is 3 1/5.",
-   "Total: 7 1/5."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "4/5 × 4 is 16/5 = 3 1/5. 1 4/5 × 4 is 7 1/5."
  },
  "youdo-3": {
   "goal": "We find: how many meters of ribbon Fatima needs.",
   "steps": [
-   "4 ribbons of 2 2/5 m: 2 2/5 × 4. Partition into 2 and 2/5.",
-   "Multiply the wholes: 2 × 4 = 8.",
-   "Multiply the fraction: 2 fifths × 4 = 8 fifths.",
-   "5 fifths make 1 whole: 8/5 = 1 3/5.",
-   "So 2 2/5 × 4 is 8 and 1 3/5: 9 3/5 m."
+   "Read the story two times.",
+   "Circle 2 2/5 and 4.",
+   "Partition 2 2/5 into 2 and 2/5. 2 2/5 × 4 is 4 groups of 2 2/5.",
+   "Multiply the wholes: 2 × 4. Multiply the fraction: 2/5 × 4.",
+   "5 fifths make 1 whole. Ring each full bar: it is 1 more whole. Add the wholes, the full bars and the fifths left.",
+   "So 2 × 4 = 8 and 2/5 × 4 = 8/5 = 1 3/5. 8 + 1 3/5 = 9 3/5. Fatima needs 9 3/5 m of ribbon."
   ],
-  "why": "4 groups of 2 2/5 is 4 groups of 2 and 4 groups of 2/5.",
+  "why": "2 2/5 is 2 and 2/5. We multiply each part, then add the parts.",
   "say": [
-   "Multiply both parts.",
-   "8 fifths is 1 3/5.",
-   "Total: 9 3/5 m."
+   "Partition the mixed number.",
+   "Multiply each part.",
+   "Add the parts."
   ],
   "answer": "Fatima needs 9 3/5 m of ribbon."
  },
@@ -305,14 +315,14 @@
   "goal": "We find: 2/5 × 3.",
   "steps": [
    "2/5 × 3 is 3 groups of 2/5.",
-   "Multiply the numerator: 2 × 3 = 6. The denominator stays 5.",
-   "So 2/5 × 3 is 6/5."
+   "Multiply the numerator: 2 × 3. The denominator stays 5.",
+   "So 2 × 3 = 6. 2/5 × 3 = 6/5."
   ],
-  "why": "Every group is fifths, so we count fifths: 3 groups of 2 make 6.",
+  "why": "Each group is 2 fifths. The parts stay fifths, and only the count of parts changes.",
   "say": [
    "3 groups of 2/5.",
-   "2 × 3 = 6.",
-   "The answer is 6/5."
+   "Multiply the numerator.",
+   "The denominator stays 5."
   ],
   "answer": "6/5"
  }

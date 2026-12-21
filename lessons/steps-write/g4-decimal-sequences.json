@@ -96,17 +96,17 @@
  "exit-0": {
   "goal": "We find: the rule and the next term.",
   "steps": [
-   "2.36 to 2.39 is + 0.03. The numbers go up.",
-   "Check: 2.39 to 2.42 is + 0.03. Same jump.",
-   "Next term: 2.42 + 0.03 = 2.45.",
-   "So the rule is add 0.03. The next term is 2.45."
+   "Look at 2.36 and 2.39. The numbers go up.",
+   "Find the jump from 2.36 to 2.39. Count the hundredths.",
+   "Check the other jumps: 2.39 to 2.42. A rule makes the same jump every time.",
+   "Make the same jump from 2.42.",
+   "So the jump is 0.03. The rule is add 0.03. 2.42 + 0.03 = 2.45."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "2.36 to 2.39 is + 0.03.",
-   "The same every time.",
-   "The rule is add 0.03.",
-   "Next term: 2.45."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.03."
   ],
   "answer": "The rule is add 0.03. The next term is 2.45.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -114,17 +114,17 @@
  "exit-1": {
   "goal": "We find: the rule and the next term.",
   "steps": [
-   "19 to 18.4 is − 0.6. The numbers go down.",
-   "Check: 18.4 to 17.8 is − 0.6. Same jump.",
-   "Next term: 17.8 − 0.6 = 17.2.",
-   "So the rule is subtract 0.6. The next term is 17.2."
+   "Look at 19.0 and 18.4. The numbers go down.",
+   "Find the jump from 19.0 to 18.4. Count the tenths.",
+   "Check the other jumps: 18.4 to 17.8. A rule makes the same jump every time.",
+   "Make the same jump from 17.8.",
+   "So the jump is 0.6. The rule is subtract 0.6. 17.8 − 0.6 = 17.2."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "19 to 18.4 is − 0.6.",
-   "The same every time.",
-   "The rule is subtract 0.6.",
-   "Next term: 17.2."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.6."
   ],
   "answer": "The rule is subtract 0.6. The next term is 17.2.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -132,17 +132,17 @@
  "ido-0": {
   "goal": "We find: the rule and the next term.",
   "steps": [
-   "2.7 to 2.9 is + 0.2. The numbers go up.",
-   "Check: 2.9 to 3.1 is + 0.2. Same jump.",
-   "Next term: 3.1 + 0.2 = 3.3.",
-   "So the rule is add 0.2. The next term is 3.3."
+   "Look at 2.7 and 2.9. The numbers go up.",
+   "Find the jump from 2.7 to 2.9. Count the tenths.",
+   "Check the other jumps: 2.9 to 3.1. A rule makes the same jump every time.",
+   "Make the same jump from 3.1.",
+   "So the jump is 0.2. The rule is add 0.2. 3.1 + 0.2 = 3.3."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "2.7 to 2.9 is + 0.2.",
-   "The same every time.",
-   "The rule is add 0.2.",
-   "Next term: 3.3."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.2."
   ],
   "answer": "The rule is add 0.2. The next term is 3.3.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -150,18 +150,17 @@
  "ido-2": {
   "goal": "We find: the rule and the next term.",
   "steps": [
-   "13.74 to 13.72 is − 0.02. The numbers go down.",
-   "Check: 13.72 to 13.70 is − 0.02. Same jump.",
-   "0.70 is 70 hundredths. 70 − 2 = 68 hundredths.",
-   "Next term: 13.70 − 0.02 = 13.68.",
-   "So the rule is subtract 0.02. The next term is 13.68."
+   "Look at 13.74 and 13.72. The numbers go down.",
+   "Find the jump from 13.74 to 13.72. Count the hundredths.",
+   "Check the other jumps: 13.72 to 13.70. A rule makes the same jump every time.",
+   "Make the same jump from 13.70. 13.70 has 70 hundredths.",
+   "So the jump is 0.02. The rule is subtract 0.02. 13.70 − 0.02 = 13.68."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "13.74 to 13.72 is − 0.02.",
-   "The same every time.",
-   "The rule is subtract 0.02.",
-   "Next term: 13.68."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.02."
   ],
   "answer": "The rule is subtract 0.02. The next term is 13.68.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -169,17 +168,17 @@
  "wedo-1": {
   "goal": "We find: the rule and the next term.",
   "steps": [
-   "2.4 to 2.1 is − 0.3. The numbers go down.",
-   "Check: 2.1 to 1.8 is − 0.3. Same jump.",
-   "Next term: 1.8 − 0.3 = 1.5.",
-   "So the rule is subtract 0.3. The next term is 1.5."
+   "Look at 2.4 and 2.1. The numbers go down.",
+   "Find the jump from 2.4 to 2.1. Count the tenths.",
+   "Check the other jumps: 2.1 to 1.8. A rule makes the same jump every time.",
+   "Make the same jump from 1.8.",
+   "So the jump is 0.3. The rule is subtract 0.3. 1.8 − 0.3 = 1.5."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "2.4 to 2.1 is − 0.3.",
-   "The same every time.",
-   "The rule is subtract 0.3.",
-   "Next term: 1.5."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.3."
   ],
   "answer": "The rule is subtract 0.3. The next term is 1.5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -187,51 +186,50 @@
  "wedo-2": {
   "goal": "We find: the rule and the next term.",
   "steps": [
-   "10.2 is the same as 10.20.",
-   "10.20 to 10.32 is + 0.12. The numbers go up.",
-   "Check: 10.32 to 10.44 is + 0.12. Same jump.",
-   "Next term: 10.44 + 0.12 = 10.56.",
-   "So the rule is add 0.12. The next term is 10.56."
+   "Look at 10.20 and 10.32. The numbers go up.",
+   "Find the jump from 10.20 to 10.32. Count the hundredths.",
+   "Check the other jumps: 10.32 to 10.44. A rule makes the same jump every time.",
+   "Make the same jump from 10.44.",
+   "So the jump is 0.12. The rule is add 0.12. 10.44 + 0.12 = 10.56."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "10.20 to 10.32 is + 0.12.",
-   "The same every time.",
-   "The rule is add 0.12.",
-   "Next term: 10.56."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is add 0.12."
   ],
   "answer": "The rule is add 0.12. The next term is 10.56.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
-  "goal": "We find: the next term after 11.",
+  "goal": "We find: the next number after 3, 7, 11.",
   "steps": [
-   "The rule is add 4. Each number is 4 more.",
-   "Check: 3 + 4 = 7. 7 + 4 = 11.",
-   "Add 4 to 11: 11 + 4 = 15.",
-   "So the next term is 15."
+   "The rule is add 4. Each number is 4 more than the number before.",
+   "Add 4 to 11.",
+   "So 11 + 4 = 15."
   ],
-  "why": "The pattern makes the same jump of 4 every time.",
+  "why": "The rule says add 4 each time.",
   "say": [
-   "The step is + 4.",
-   "11 + 4 = 15."
+   "The rule is add 4.",
+   "Add 4 each time.",
+   "The next number is 15."
   ],
   "answer": "The next term is 15."
  },
  "wedo-0": {
   "goal": "We find: the next 2 terms.",
   "steps": [
-   "1.0 to 1.2 is + 0.2. The numbers go up.",
-   "Check: 1.2 to 1.4 and 1.4 to 1.6 are + 0.2.",
-   "1.6 + 0.2 = 1.8.",
-   "1.8 + 0.2 = 2.0.",
-   "So the next 2 terms are 1.8 and 2.0."
+   "Look at 1.0 and 1.2. The numbers go up.",
+   "Find the jump from 1.0 to 1.2. Count the tenths.",
+   "Check the other jumps: 1.2 to 1.4, 1.4 to 1.6. A rule makes the same jump every time.",
+   "Make the same jump from 1.6. Then again.",
+   "So 1.6 + 0.2 = 1.8. 1.8 + 0.2 = 2.0."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "The rule is add 0.2.",
-   "1.6 + 0.2 = 1.8.",
-   "1.8 + 0.2 = 2.0."
+   "Find the jump.",
+   "Check every jump.",
+   "The next terms are 1.8 and 2.0."
   ],
   "answer": "The next 2 terms are 1.8 and 2.0.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -239,17 +237,17 @@
  "youdo-0": {
   "goal": "We find: the next 2 terms.",
   "steps": [
-   "0.1 to 0.3 is + 0.2. The numbers go up.",
-   "Check: 0.3 to 0.5 and 0.5 to 0.7 are + 0.2.",
-   "0.7 + 0.2 = 0.9.",
-   "0.9 + 0.2 = 1.1. 11 tenths is 1 one and 1 tenth.",
-   "So the next 2 terms are 0.9 and 1.1."
+   "Look at 0.1 and 0.3. The numbers go up.",
+   "Find the jump from 0.1 to 0.3. Count the tenths.",
+   "Check the other jumps: 0.3 to 0.5, 0.5 to 0.7. A rule makes the same jump every time.",
+   "Make the same jump from 0.7. Then again.",
+   "So 0.7 + 0.2 = 0.9. 0.9 + 0.2 = 1.1."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "The rule is add 0.2.",
-   "0.7 + 0.2 = 0.9.",
-   "0.9 + 0.2 = 1.1."
+   "Find the jump.",
+   "Check every jump.",
+   "The next terms are 0.9 and 1.1."
   ],
   "answer": "The next 2 terms are 0.9 and 1.1.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -257,15 +255,17 @@
  "youdo-1": {
   "goal": "We find: the next term.",
   "steps": [
-   "5.5 to 5.4 is − 0.1. The numbers go down.",
-   "Check: 5.4 to 5.3 is − 0.1. Same jump.",
-   "Next term: 5.3 − 0.1 = 5.2.",
-   "So the next term is 5.2."
+   "Look at 5.5 and 5.4. The numbers go down.",
+   "Find the jump from 5.5 to 5.4. Count the tenths.",
+   "Check the other jumps: 5.4 to 5.3. A rule makes the same jump every time.",
+   "Make the same jump from 5.3.",
+   "So 5.3 − 0.1 = 5.2."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "The rule is subtract 0.1.",
-   "5.3 − 0.1 = 5.2."
+   "Find the jump.",
+   "Check every jump.",
+   "The next term is 5.2."
   ],
   "answer": "The next term is 5.2.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -273,17 +273,17 @@
  "youdo-2": {
   "goal": "We find: the next term.",
   "steps": [
-   "4.5 to 4.7 is + 0.2. The numbers go up.",
-   "Check: 4.7 to 4.9 is + 0.2. Same jump.",
-   "Next term: 4.9 + 0.2 = 5.1.",
-   "11 tenths is 1 one and 1 tenth.",
-   "So the next term is 5.1."
+   "Look at 4.5 and 4.7. The numbers go up.",
+   "Find the jump from 4.5 to 4.7. Count the tenths.",
+   "Check the other jumps: 4.7 to 4.9. A rule makes the same jump every time.",
+   "Make the same jump from 4.9.",
+   "So 4.9 + 0.2 = 5.1."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "The rule is add 0.2.",
-   "9 tenths and 2 tenths: 11 tenths.",
-   "4.9 + 0.2 = 5.1."
+   "Find the jump.",
+   "Check every jump.",
+   "The next term is 5.1."
   ],
   "answer": "The next term is 5.1.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -291,15 +291,15 @@
  "youdo-3": {
   "goal": "We find: the rule.",
   "steps": [
-   "3.25 to 3.30 is + 0.05. The numbers go up.",
-   "Check: 3.30 to 3.35 is + 0.05.",
-   "Check: 3.35 to 3.40 is + 0.05.",
-   "So the rule is add 0.05."
+   "Look at 3.25 and 3.30. The numbers go up.",
+   "Find the jump from 3.25 to 3.30. Count the hundredths.",
+   "Check the other jumps: 3.30 to 3.35, 3.35 to 3.40. A rule makes the same jump every time.",
+   "So the jump is 0.05. The rule is add 0.05."
   ],
   "why": "A rule makes the same jump every time.",
   "say": [
-   "Look at the hundredths.",
-   "Each jump is 5 hundredths.",
+   "Find the jump.",
+   "Check every jump.",
    "The rule is add 0.05."
   ],
   "answer": "The rule is add 0.05.",
@@ -308,17 +308,17 @@
  "youdo-4": {
   "goal": "We find: the rule and the next 2 terms.",
   "steps": [
-   "7.9 to 7.6 is − 0.3. The numbers go down.",
-   "Check: 7.6 to 7.3 is − 0.3. Same jump.",
-   "7.3 − 0.3 = 7.0.",
-   "7.0 − 0.3 = 6.7.",
-   "So the rule is subtract 0.3. The next 2 terms are 7.0 and 6.7."
+   "Look at 7.9 and 7.6. The numbers go down.",
+   "Find the jump from 7.9 to 7.6. Count the tenths.",
+   "Check the other jumps: 7.6 to 7.3. A rule makes the same jump every time.",
+   "Make the same jump from 7.3. Then again.",
+   "So the jump is 0.3. The rule is subtract 0.3. 7.3 − 0.3 = 7.0. 7.0 − 0.3 = 6.7."
   ],
-  "why": "A rule makes the same jump every time.",
+  "why": "A rule makes the same jump every time. We make that jump again for the next term.",
   "say": [
-   "The rule is subtract 0.3.",
-   "7.3 − 0.3 = 7.0.",
-   "7.0 − 0.3 = 6.7."
+   "Find the jump.",
+   "Check every jump.",
+   "The rule is subtract 0.3."
   ],
   "answer": "The rule is subtract 0.3. The next 2 terms are 7.0 and 6.7.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -326,20 +326,35 @@
  "youdo-6": {
   "goal": "We find: the rule and the missing terms.",
   "steps": [
-   "1.4 to 2.0 is 0.6, in 2 equal jumps.",
-   "6 tenths ÷ 2 = 3 tenths. Each jump is 0.3.",
-   "1.4 + 0.3 = 1.7.",
-   "2.0 + 0.3 = 2.3.",
-   "Check: 2.3 + 0.3 = 2.6.",
-   "So the rule is add 0.3. The missing terms are 1.7 and 2.3."
+   "1.4 and 2.0 have 1 empty box between them. That is 2 equal jumps.",
+   "From 1.4 to 2.0 is 6 tenths. Share 6 tenths into 2 equal jumps.",
+   "Check with 2.6: the jumps must be the same all the way.",
+   "For a missing number, make the same jump from the number before it.",
+   "So 1 jump is 0.3. The rule is add 0.3. 1.4 + 0.3 = 1.7. 2.0 + 0.3 = 2.3."
   ],
-  "why": "The jumps are equal, so 2 jumps of 0.3 make 0.6.",
+  "why": "The jumps are equal. 2 jumps fill the gap from 1.4 to 2.0.",
   "say": [
-   "2 equal jumps make 0.6.",
-   "One jump is 0.3.",
+   "2 equal jumps fill the gap.",
+   "Find 1 jump.",
    "The rule is add 0.3."
   ],
   "answer": "The rule is add 0.3. The missing terms are 1.7 and 2.3.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the next term after 16.8.",
+  "steps": [
+   "The rule is add 0.4. Each number is 0.4 more than the number before.",
+   "Check: 16.0 + 0.4 = 16.4.",
+   "Make the same jump from 16.8: add 4 tenths to 8 tenths.",
+   "So 8 tenths + 4 tenths = 12 tenths. 12 tenths is 1 one and 2 tenths. 16.8 + 0.4 = 17.2."
+  ],
+  "why": "The rule says add 0.4 each time. 10 tenths make 1 one.",
+  "say": [
+   "Add 4 tenths.",
+   "10 tenths make 1 one.",
+   "The next term is 17.2."
+  ],
+  "answer": "16.8 + 0.4 = 17.2 (12 tenths = 1 one and 2 tenths)."
  }
 }

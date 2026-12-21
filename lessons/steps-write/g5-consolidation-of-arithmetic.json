@@ -348,17 +348,16 @@
   "goal": "We find: 47 × 23.",
   "steps": [
    "Write 47 with 23 under it. Line up the ones.",
-   "Ones row: 47 × 3 = 141. Exchange 2 tens.",
-   "Tens row: write 0 first. 47 × 20 = 940.",
-   "Add the 2 rows: 141 + 940 = 1,081.",
-   "So 47 × 23 = 1,081."
+   "Ones row: 47 × 3 = 141. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 47 × 20 = 940. Exchange when you get 10 or more.",
+   "Add the 2 rows: 141 + 940.",
+   "So 141 + 940 = 1,081. 47 × 23 = 1,081."
   ],
-  "why": "23 is 20 and 3, so 47 × 23 is 47 × 3 plus 47 × 20.",
+  "why": "23 is 20 and 3. 47 × 23 is 47 × 3 plus 47 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "47 × 23 = 1,081."
+   "Add the 2 rows."
   ],
   "answer": "47 × 23 = 1,081.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -367,17 +366,16 @@
   "goal": "We find: 56 × 24.",
   "steps": [
    "Write 56 with 24 under it. Line up the ones.",
-   "Ones row: 56 × 4 = 224. Exchange 2 tens.",
-   "Tens row: write 0 first. 56 × 20 = 1,120.",
-   "Add the 2 rows: 224 + 1,120 = 1,344.",
-   "So 56 × 24 = 1,344."
+   "Ones row: 56 × 4 = 224. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 56 × 20 = 1,120. Exchange when you get 10 or more.",
+   "Add the 2 rows: 224 + 1,120.",
+   "So 224 + 1,120 = 1,344. 56 × 24 = 1,344."
   ],
-  "why": "24 is 20 and 4, so 56 × 24 is 56 × 4 plus 56 × 20.",
+  "why": "24 is 20 and 4. 56 × 24 is 56 × 4 plus 56 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "56 × 24 = 1,344."
+   "Add the 2 rows."
   ],
   "answer": "56 × 24 = 1,344."
  },

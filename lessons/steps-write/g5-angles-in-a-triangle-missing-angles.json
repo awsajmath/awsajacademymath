@@ -63,18 +63,15 @@
  "warm-2": {
   "goal": "We find: the volume of the cuboid.",
   "steps": [
-   "The cuboid is 5 cm by 2 cm by 3 cm.",
    "1 layer: 5 × 2 = 10 cubes.",
-   "There are 3 layers.",
-   "3 layers: 10 × 3 = 30.",
-   "So the volume is 30 cubic cm."
+   "There are 3 layers. Multiply by 3: 10 × 3.",
+   "So 10 × 3 = 30. The volume is 30 cubic cm."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 5 × 2.",
+   "1 layer, times the layers.",
    "5 × 2 = 10.",
-   "10 × 3 = 30.",
-   "The volume is 30 cubic cm."
+   "10 × 3 = 30 cubic cm."
   ],
   "answer": "The volume is 30 cubic cm."
  },

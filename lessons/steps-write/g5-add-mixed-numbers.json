@@ -310,17 +310,16 @@
   "goal": "We find: 36 × 24.",
   "steps": [
    "Write 36 with 24 under it. Line up the ones.",
-   "Ones row: 36 × 4 = 144. Exchange 2 tens.",
-   "Tens row: write 0 first. 36 × 20 = 720.",
-   "Add the 2 rows: 144 + 720 = 864.",
-   "So 36 × 24 = 864."
+   "Ones row: 36 × 4 = 144. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 36 × 20 = 720. Exchange when you get 10 or more.",
+   "Add the 2 rows: 144 + 720.",
+   "So 144 + 720 = 864. 36 × 24 = 864."
   ],
-  "why": "24 is 20 and 4, so 36 × 24 is 36 × 4 plus 36 × 20.",
+  "why": "24 is 20 and 4. 36 × 24 is 36 × 4 plus 36 × 20.",
   "say": [
    "Ones row first.",
    "Then a 0 and the tens.",
-   "Add the 2 rows.",
-   "36 × 24 = 864."
+   "Add the 2 rows."
   ],
   "answer": "36 × 24 = 864."
  },

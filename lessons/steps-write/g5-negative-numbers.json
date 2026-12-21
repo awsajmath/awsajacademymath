@@ -70,93 +70,99 @@
  "exit-0": {
   "goal": "We find: 2 − 6 and −5 + 8.",
   "steps": [
-   "2 − 6: from 2, jump down 2 to 0, then 4 more: −4.",
-   "−5 + 8: from −5, jump up 5 to 0, then 3 more: 3.",
-   "So 2 − 6 is −4 and −5 + 8 is 3."
+   "2 − 6: start at 2. Jump left 6.",
+   "Jump to 0 first: 2 jumps. Then jump the rest.",
+   "−5 + 8: start at −5. Jump right 8.",
+   "Jump to 0 first: 5 jumps. Then jump the rest.",
+   "So 2 − 6 = −4. −5 + 8 = 3."
   ],
-  "why": "We cross 0 in 2 jumps: to 0, then past it.",
+  "why": "Adding jumps right and subtracting jumps left. When we cross 0, we jump to 0 first.",
   "say": [
-   "I cross 0",
-   "in 2 jumps:",
-   "to 0, then past it."
+   "Add: jump right.",
+   "Subtract: jump left.",
+   "Jump to 0 first."
   ],
-  "answer": "2 − 6 is −4; −5 + 8 is 3",
+  "answer": "2 − 6 = −4. −5 + 8 = 3.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
   "goal": "We find: 4 less than 1.",
   "steps": [
-   "Start at 1. − 4 means jump down 4.",
-   "1 jump takes you to 0.",
-   "3 more jumps down: −3.",
-   "So 1 − 4 = −3."
+   "Start at 1 on the number line.",
+   "− 4 means jump left 4.",
+   "Jump to 0 first: 1 jump.",
+   "How many jumps are left? Jump them, 1 at a time.",
+   "So 3 more jumps: −1, −2, −3. 1 − 4 = −3."
   ],
-  "why": "4 is 1 and 3: 1 jump reaches 0 and 3 more land on −3.",
+  "why": "We cross 0 in 2 jumps: to 0, then past it.",
   "say": [
-   "I cross 0 in 2 jumps.",
-   "1 back to 0.",
-   "3 more back: −3."
+   "I jump to 0 first.",
+   "Then I jump the rest.",
+   "The answer is −3."
   ],
   "answer": "−3"
  },
  "ido-1": {
   "goal": "We find: the difference between 9 °C and −4 °C.",
   "steps": [
-   "Mark 9 and −4 on the number line.",
-   "From −4 up to 0: 4 steps.",
-   "From 0 up to 9: 9 more steps.",
-   "So the difference is 4 + 9 = 13 degrees."
+   "Read the story two times.",
+   "Circle 9 and −4.",
+   "Mark 9 and −4 on the thermometer.",
+   "Jump to 0. From −4 to 0 is 4 degrees. From 0 to 9 is 9 degrees.",
+   "Add the 2 parts: 4 + 9.",
+   "So 4 + 9 = 13. The difference is 13 degrees."
   ],
-  "why": "We count to 0 and then on from 0, and add the 2 parts.",
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
   "say": [
-   "Difference is how far apart.",
-   "I find each part to 0.",
-   "4 + 9 = 13 degrees."
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "4 + 9 = 13."
   ],
   "answer": "13 degrees"
  },
  "ido-2": {
   "goal": "We find: −3 + 5 and −4 + 4.",
   "steps": [
-   "−3 + 5: from −3, jump up 3 to 0, then 2 more: 2.",
-   "−4 + 4: from −4, jump up 4. You land on 0.",
-   "So −3 + 5 is 2 and −4 + 4 is 0."
+   "−3 + 5: start at −3. Jump right 5.",
+   "Jump to 0 first: 3 jumps. Then jump the rest.",
+   "−4 + 4: start at −4. Jump right 4.",
+   "Jump right 1 at a time. Count 4 jumps.",
+   "So −3 + 5 = 2. −4 + 4 = 0."
   ],
-  "why": "Adding moves up the line; we jump to 0 first, then past it.",
+  "why": "Adding jumps right and subtracting jumps left. When we cross 0, we jump to 0 first.",
   "say": [
-   "I cross 0",
-   "in 2 jumps:",
-   "to 0, then past it."
+   "Add: jump right.",
+   "Subtract: jump left.",
+   "Jump to 0 first."
   ],
-  "answer": "−3 + 5 is 2; −4 + 4 is 0"
+  "answer": "−3 + 5 = 2. −4 + 4 = 0."
  },
  "pre-0": {
   "goal": "We find: the missing number in −4, −3, ?, −1, 0.",
   "steps": [
-   "Each number is 1 more than the number before.",
-   "1 more than −3 is −2.",
-   "So the missing number is −2."
+   "−4, −3, ?, −1, 0: the numbers go up 1 for each box.",
+   "Count up 1 from −3.",
+   "So −4, −3, −2, −1. The missing number is −2."
   ],
-  "why": "The numbers go up by 1, so the box between −3 and −1 is −2.",
+  "why": "Each number is 1 more than the one before, even past 0.",
   "say": [
-   "Left of 0",
-   "is negative.",
-   "The missing number is −2."
+   "I count 1 at a time.",
+   "Left of 0 is negative.",
+   "The number is −2."
   ],
   "answer": "−2"
  },
  "pre-1": {
   "goal": "We find: 5 − 8 on a number line.",
   "steps": [
-   "Start at 5. Jump down 8, 1 at a time.",
-   "5 jumps take you to 0.",
-   "3 more jumps down: −3.",
-   "So 5 − 8 = −3."
+   "Start at 5. Jump left to 0 first: 5 jumps.",
+   "How many jumps are left? Jump them.",
+   "So 3 more jumps: −1, −2, −3. 5 − 8 = −3."
   ],
-  "why": "8 is 5 and 3: 5 jumps reach 0 and 3 more land on −3.",
+  "why": "8 is 5 and 3. 5 jumps reach 0 and 3 more go past it.",
   "say": [
-   "5 back to 0 is 5.",
-   "3 more back: −3.",
+   "5 back to 0.",
+   "3 more back.",
    "5 − 8 = −3."
   ],
   "answer": "−3"
@@ -164,48 +170,51 @@
  "wedo-0": {
   "goal": "We find: 5 more than −3.",
   "steps": [
-   "Start at −3. + 5 means jump up 5.",
-   "3 jumps take you to 0.",
-   "2 more jumps up: 2.",
-   "So −3 + 5 is 2."
+   "Start at −3 on the number line.",
+   "+ 5 means jump right 5.",
+   "Jump to 0 first: 3 jumps.",
+   "How many jumps are left? Jump them, 1 at a time.",
+   "So 2 more jumps: 1, 2. −3 + 5 = 2."
   ],
-  "why": "5 is 3 and 2: 3 jumps reach 0 and 2 more land on 2.",
+  "why": "We cross 0 in 2 jumps: to 0, then past it.",
   "say": [
-   "−3 to 0 is 3.",
-   "2 more: 2.",
-   "5 more than −3 is 2."
+   "I jump to 0 first.",
+   "Then I jump the rest.",
+   "The answer is 2."
   ],
   "answer": "2"
  },
  "wedo-2": {
   "goal": "We find: how tall the ship is.",
   "steps": [
-   "Sea level is 0. The base is at −5. The top is at 11.",
-   "From −5 up to 0: 5 m.",
-   "From 0 up to 11: 11 m.",
-   "So the ship is 5 + 11 = 16 m tall."
+   "Read the story two times.",
+   "Circle 5 and 11. Sea level is 0. The base is at −5.",
+   "Mark −5 and 11 on the number line.",
+   "Jump to 0. From −5 to 0 is 5 m. From 0 to 11 is 11 m.",
+   "Add the 2 parts: 5 + 11.",
+   "So 5 + 11 = 16. The ship is 16 m tall."
   ],
-  "why": "The ship goes from 5 m below sea level to 11 m above, so we add the 2 parts.",
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
   "say": [
-   "Sea level is 0.",
-   "I add the parts.",
-   "5 + 11 = 16.",
-   "The ship is 16 m tall."
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "5 + 11 = 16."
   ],
   "answer": "16 m"
  },
  "youdo-0": {
   "goal": "We find: the missing numbers on the line.",
   "steps": [
-   "Read the numbers: −6, −4, −2, 0, 1, 3, 4. Each mark is 1 more.",
-   "1 more than −6 is −5. 1 more than −4 is −3.",
-   "1 less than 0 is −1. 1 more than 1 is 2.",
-   "So the missing numbers are −5, −3, −1, 2."
+   "Read the numbers you know: −6, −4, −2, 0, 1, 3, 4.",
+   "Each mark is 1 more than the mark to its left.",
+   "Fill each box from the mark next to it: 1 more going right, 1 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −6, −5, −4, −3, −2, −1, 0, 1, 2, 3, 4. The missing numbers are −5, −3, −1 and 2."
   ],
   "why": "Each mark is 1 more than the mark to its left, on both sides of 0.",
   "say": [
-   "Left of 0 is negative.",
-   "I count from 0.",
+   "The step is 1.",
+   "Do not skip 0.",
    "−5, −3, −1 and 2."
   ],
   "answer": "−5, −3, −1, 2"
@@ -213,64 +222,85 @@
  "youdo-1": {
   "goal": "We find: 3 − 5 and −1 + 3.",
   "steps": [
-   "3 − 5: from 3, jump down 3 to 0, then 2 more: −2.",
-   "−1 + 3: from −1, jump up 1 to 0, then 2 more: 2.",
-   "So 3 − 5 is −2 and −1 + 3 is 2."
+   "3 − 5: start at 3. Jump left 5.",
+   "Jump to 0 first: 3 jumps. Then jump the rest.",
+   "−1 + 3: start at −1. Jump right 3.",
+   "Jump to 0 first: 1 jump. Then jump the rest.",
+   "So 3 − 5 = −2. −1 + 3 = 2."
   ],
-  "why": "We cross 0 in 2 jumps: to 0, then past it.",
+  "why": "Adding jumps right and subtracting jumps left. When we cross 0, we jump to 0 first.",
   "say": [
-   "I cross 0",
-   "in 2 jumps:",
-   "to 0, then past it."
+   "Add: jump right.",
+   "Subtract: jump left.",
+   "Jump to 0 first."
   ],
-  "answer": "3 − 5 is −2; −1 + 3 is 2"
+  "answer": "3 − 5 = −2. −1 + 3 = 2."
  },
  "youdo-3": {
   "goal": "We find: −1 − 3 and −4 + 7.",
   "steps": [
-   "−1 − 3: from −1, jump down 3: −2, −3, −4.",
-   "−4 + 7: from −4, jump up 4 to 0, then 3 more: 3.",
-   "So −1 − 3 is −4 and −4 + 7 is 3."
+   "−1 − 3: start at −1. Jump left 3.",
+   "Jump left 1 at a time. Count 3 jumps.",
+   "−4 + 7: start at −4. Jump right 7.",
+   "Jump to 0 first: 4 jumps. Then jump the rest.",
+   "So −1 − 3 = −4. −4 + 7 = 3."
   ],
-  "why": "Subtracting moves down the line and adding moves up.",
+  "why": "Adding jumps right and subtracting jumps left. When we cross 0, we jump to 0 first.",
   "say": [
-   "Add: go up.",
-   "Subtract: go down.",
-   "Cross 0 in 2 jumps."
+   "Add: jump right.",
+   "Subtract: jump left.",
+   "Jump to 0 first."
   ],
-  "answer": "−1 − 3 is −4; −4 + 7 is 3"
+  "answer": "−1 − 3 = −4. −4 + 7 = 3."
  },
  "youdo-4": {
   "goal": "We find: the floor the lift is on now.",
   "steps": [
-   "Start at floor 3. The lift goes down 5 floors.",
-   "3 floors down take you to floor 0.",
-   "5 is 3 and 2. Go down 2 more: floor −2.",
-   "So the lift is on floor −2."
+   "Read the story two times.",
+   "Circle 3 and 5.",
+   "Start at 3 on the lift line. Down means go down the line.",
+   "Jump down to 0 first: 3 jumps of 1 floor.",
+   "5 is 3 and 2. Jump down 2 more, 1 at a time, below 0.",
+   "So −1, −2. The lift is on floor −2."
   ],
-  "why": "3 floors down reach floor 0 and 2 more go below 0, to −2.",
+  "why": "Down means count back. 3 jumps reach 0, then the rest go below 0.",
   "say": [
-   "Floor 0 is ground.",
-   "I go down to 0,",
-   "then past it.",
-   "It is on floor −2."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The lift is on floor −2."
   ],
   "answer": "floor −2"
  },
  "youdo-5": {
   "goal": "We find: the difference between −6 °C and 8 °C.",
   "steps": [
-   "Mark −6 and 8 on the number line.",
-   "From −6 up to 0: 6 steps.",
-   "From 0 up to 8: 8 more steps.",
-   "So the difference is 6 + 8 = 14 degrees."
+   "Mark −6 and 8 on the thermometer.",
+   "Jump to 0. From −6 to 0 is 6 degrees.",
+   "From 0 to 8 is 8 degrees.",
+   "Add the 2 parts: 6 + 8.",
+   "So 6 + 8 = 14. The difference is 14 degrees."
   ],
-  "why": "We count to 0 and then on from 0, and add the 2 parts.",
+  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
   "say": [
-   "Difference is how far apart.",
-   "I find each part to 0.",
-   "6 + 8 = 14 degrees."
+   "I jump to 0.",
+   "Then I jump from 0.",
+   "6 + 8 = 14."
   ],
   "answer": "14 degrees"
+ },
+ "pre-2": {
+  "goal": "We decide: which is colder, 2 °C or −3 °C.",
+  "steps": [
+   "Find 2 and −3 on the thermometer.",
+   "Lower is colder. Point to the lower one.",
+   "So −3 °C is lower. Circle −3 °C."
+  ],
+  "why": "Lower on the thermometer means colder. Below 0, a bigger digit is colder.",
+  "say": [
+   "Lower is colder.",
+   "−3 °C is lower.",
+   "Circle −3 °C."
+  ],
+  "answer": "−3 °C"
  }
 }

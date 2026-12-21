@@ -321,17 +321,17 @@
   "answer": "n = 18. Check: 18 + 12 = 30."
  },
  "warm-3": {
-  "goal": "We find: the output when 6 goes in.",
+  "goal": "We find: the output for input 6 and rule × 4.",
   "steps": [
-   "The input is 6. The rule is × 4.",
-   "6 × 4 = 24.",
-   "So the output is 24."
+   "Put 6 into the machine.",
+   "Work out 6 × 4.",
+   "So 6 × 4 = 24. 24 comes out."
   ],
-  "why": "To find the output, we do the rule to the input.",
+  "why": "The machine does × 4 to the input.",
   "say": [
-   "Do the rule",
-   "to the input.",
-   "6 × 4 = 24."
+   "Put 6 in.",
+   "Do × 4.",
+   "24 comes out."
   ],
   "answer": "6 × 4 = 24. The output is 24."
  },

@@ -81,16 +81,17 @@
  "exit-0": {
   "goal": "We find: the 2 missing numbers between 0 and −3.",
   "steps": [
-   "The numbers count back: 1, 0. Each one is 1 less.",
-   "1 less than 0 is −1.",
-   "1 less than −1 is −2. Then comes −3.",
-   "So the missing numbers are −1 and −2."
+   "Read the numbers you know in order: 1, 0, −3.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 1, 0, −1, −2, −3. The missing numbers are −1 and −2."
   ],
-  "why": "Counting back, each number is 1 less, even past 0.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "I count back.",
-   "After 0 comes −1.",
-   "1, 0, −1, −2, −3."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −2."
   ],
   "answer": "−1, −2",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -98,16 +99,17 @@
  "exit-1": {
   "goal": "We find: the 2 missing numbers when we count on from −3.",
   "steps": [
-   "The numbers count on. Each one is 1 more.",
-   "1 more than −3 is −2.",
-   "Then −1, then 0.",
-   "1 more than 0 is 1.",
-   "So the missing numbers are −2 and 1."
+   "Read the numbers you know in order: −3, −1, 0.",
+   "The numbers go up 1 for each box.",
+   "Count up 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −3, −2, −1, 0, 1. The missing numbers are −2 and 1."
   ],
-  "why": "Counting on, each number is 1 more, even past 0.",
+  "why": "Each box is 1 more than the one before, even past 0.",
   "say": [
-   "Each number is 1 more.",
-   "−3, −2, −1, 0, 1."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−2 and 1."
   ],
   "answer": "−2, 1",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -115,33 +117,35 @@
  "ido-0": {
   "goal": "We find: the 2 missing numbers from 0 down to −3.",
   "steps": [
-   "3, 2, 1, 0: each number is 1 less.",
-   "Keep the same jump past 0.",
-   "1 less than 0 is −1. 1 less than −1 is −2.",
-   "So the missing numbers are −1 and −2."
+   "Read the numbers you know in order: 3, 2, 1, 0, −3.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 3, 2, 1, 0, −1, −2, −3. The missing numbers are −1 and −2."
   ],
-  "why": "Each jump back is 1 less, and below 0 the numbers are negative.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "Each jump back is 1 less.",
-   "After 0 comes −1.",
-   "3, 2, 1, 0, −1, −2, −3."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −2."
   ],
   "answer": "−1, −2"
  },
  "ido-1": {
   "goal": "We find: the temperature after it gets 4 degrees colder.",
   "steps": [
-   "Start at 2 °C on the thermometer.",
-   "Colder means go down. Jump down 1 degree at a time.",
-   "2 jumps: 1, 0. We are at 0 °C.",
-   "2 more jumps: −1, −2. That is 4 jumps in all.",
-   "So the temperature is −2 °C."
+   "Read the story two times.",
+   "Circle 2 and 4.",
+   "Start at 2 on the thermometer line. Colder means go down.",
+   "Jump down to 0 first: 2 jumps of 1 degree.",
+   "4 is 2 and 2. Jump down 2 more, 1 at a time, below 0.",
+   "So −1, −2. The temperature is −2 °C."
   ],
-  "why": "Colder means down the thermometer, 1 degree for each jump.",
+  "why": "Down means count back. 2 jumps reach 0, then the rest go below 0.",
   "say": [
-   "Colder means count down.",
-   "4 jumps down from 2.",
-   "2, 1, 0, −1, −2."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The temperature is −2 °C."
   ],
   "answer": "The temperature is −2 °C."
  },
@@ -149,13 +153,13 @@
   "goal": "We find: 1 less than 1.",
   "steps": [
    "Start at 1 on the number line.",
-   "Jump down 1.",
-   "So 1 less than 1 is 0."
+   "Jump left 1.",
+   "So you land on 0. 1 less than 1 is 0."
   ],
-  "why": "1 take away 1 leaves nothing, and nothing is 0.",
+  "why": "1 take away 1 leaves nothing. Nothing is 0.",
   "say": [
    "Start at 1.",
-   "Jump down 1.",
+   "Jump left 1.",
    "1 less than 1 is 0."
   ],
   "answer": "0"
@@ -163,16 +167,17 @@
  "wedo-0": {
   "goal": "We find: the 2 missing numbers between 1 and −2.",
   "steps": [
-   "The numbers count back: 2, 1. Each one is 1 less.",
-   "1 less than 1 is 0. Never skip 0.",
-   "1 less than 0 is −1. Then comes −2.",
-   "So the missing numbers are 0 and −1."
+   "Read the numbers you know in order: 2, 1, −2, −3.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, 1, 0, −1, −2, −3. The missing numbers are 0 and −1."
   ],
-  "why": "Counting back, each number is 1 less, and 0 comes between 1 and −1.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "I count down 1.",
-   "Never skip 0.",
-   "2, 1, 0, −1, −2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "0 and −1."
   ],
   "answer": "0, −1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -180,17 +185,17 @@
  "wedo-1": {
   "goal": "We find: the 3 missing numbers when we count on from −4 to 2.",
   "steps": [
-   "The numbers count on. Each one is 1 more.",
-   "1 more than −4 is −3. Then −2.",
-   "1 more than −2 is −1. Then 0.",
-   "1 more than 0 is 1. Then 2.",
-   "So the missing numbers are −3, −1 and 1."
+   "Read the numbers you know in order: −4, −2, 0, 2.",
+   "The numbers go up 1 for each box.",
+   "Count up 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −4, −3, −2, −1, 0, 1, 2. The missing numbers are −3, −1 and 1."
   ],
-  "why": "Counting on, each number is 1 more, even past 0.",
+  "why": "Each box is 1 more than the one before, even past 0.",
   "say": [
-   "Each number is 1 more.",
-   "−4, −3, −2, −1.",
-   "0, 1, 2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−3, −1 and 1."
   ],
   "answer": "−3, −1, 1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -198,17 +203,17 @@
  "wedo-3": {
   "goal": "We find: the 2 missing numbers on the vertical line.",
   "steps": [
-   "Up the line the numbers get greater. Down the line they get less.",
-   "Start at the top: 2. 1 less is 1. Then 0.",
-   "Below 0: −1. 1 less than −1 is −2.",
-   "Then −3 and −4 at the bottom.",
-   "So the missing numbers are 1 and −2."
+   "Read the numbers you know: −4, −3, −1, 0, 2.",
+   "Each mark is 1 more than the mark below it.",
+   "Fill each box from the mark next to it: 1 more going up, 1 less going down.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 2, 1, 0, −1, −2, −3, −4. The missing numbers are 1 and −2."
   ],
-  "why": "Each mark is 1 less than the mark above it, even below 0.",
+  "why": "Each mark is 1 more than the mark below it, even below 0.",
   "say": [
-   "Greater numbers are at the top.",
-   "2, 1, 0, −1, −2.",
-   "Then −3, −4."
+   "The step is 1.",
+   "Do not skip 0.",
+   "1 and −2."
   ],
   "answer": "1 and −2",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -216,16 +221,17 @@
  "youdo-0": {
   "goal": "We find: the 2 missing numbers between 1 and −2.",
   "steps": [
-   "The numbers count back: 3, 2, 1. Each one is 1 less.",
-   "1 less than 1 is 0. Do not skip 0.",
-   "1 less than 0 is −1. Then comes −2.",
-   "So the missing numbers are 0 and −1."
+   "Read the numbers you know in order: 3, 2, 1, −2.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box. Do not skip 0.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So 3, 2, 1, 0, −1, −2. The missing numbers are 0 and −1."
   ],
-  "why": "Counting back, each number is 1 less, and 0 comes after 1.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "I count back.",
-   "After 1 comes 0.",
-   "3, 2, 1, 0, −1, −2."
+   "The step is 1.",
+   "Do not skip 0.",
+   "0 and −1."
   ],
   "answer": "0, −1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -233,16 +239,17 @@
  "youdo-1": {
   "goal": "We find: the 2 missing numbers on the number line.",
   "steps": [
+   "Read the numbers you know: −5, −3, −2, 0, 1, 2, 3.",
    "Each mark is 1 more than the mark to its left.",
-   "Right after −5 comes −4. Then −3, −2.",
-   "1 less than 0 is −1. So −1 is just left of 0.",
-   "So the missing numbers are −1 and −4."
+   "Fill each box from the mark next to it: 1 more going right, 1 less going left.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −5, −4, −3, −2, −1, 0, 1, 2, 3. The missing numbers are −1 and −4."
   ],
-  "why": "Left of 0 each mark is 1 less, so the numbers are negative.",
+  "why": "Each mark is 1 more than the mark to its left, on both sides of 0.",
   "say": [
-   "Left of 0 is negative.",
-   "−5, −4, −3, −2.",
-   "−1, then 0."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−1 and −4."
   ],
   "answer": "−1 and −4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -250,16 +257,17 @@
  "youdo-2": {
   "goal": "We find: the 2 missing numbers when we count on from −5.",
   "steps": [
-   "The numbers count on: −5, −4. Each one is 1 more.",
-   "1 more than −4 is −3. Then −2.",
-   "1 more than −2 is −1. Then 0.",
-   "So the missing numbers are −3 and −1."
+   "Read the numbers you know in order: −5, −4, −2, 0.",
+   "The numbers go up 1 for each box.",
+   "Count up 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −5, −4, −3, −2, −1, 0. The missing numbers are −3 and −1."
   ],
-  "why": "Counting on, each number is 1 more, so the numbers get closer to 0.",
+  "why": "Each box is 1 more than the one before, even past 0.",
   "say": [
-   "Each number is 1 more.",
-   "−5, −4, −3.",
-   "−2, −1, 0."
+   "The step is 1.",
+   "Do not skip 0.",
+   "−3 and −1."
   ],
   "answer": "−3, −1",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -267,15 +275,17 @@
  "youdo-3": {
   "goal": "We find: the next 2 numbers in the count.",
   "steps": [
-   "−6, −7, −8, −9: the numbers go down.",
-   "Each number is 1 less than the number before.",
-   "1 less than −9 is −10. 1 less than −10 is −11.",
-   "So the next numbers are −10 and −11."
+   "Read the numbers you know in order: −6, −7, −8, −9.",
+   "The numbers go down 1 for each box.",
+   "Count down 1 box at a time to each empty box.",
+   "Below 0, the numbers are negative. Write the − sign.",
+   "So −8, −9, −10, −11. The next 2 numbers are −10 and −11."
   ],
-  "why": "The count goes down by 1 each time, so each number is 1 less.",
+  "why": "Each box is 1 less than the one before, even past 0.",
   "say": [
-   "The numbers go down by 1.",
-   "−8, −9, −10, −11."
+   "The step is 1.",
+   "Keep the same jump past 0.",
+   "−10 and −11."
   ],
   "answer": "−10, −11",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -283,17 +293,18 @@
  "youdo-4": {
   "goal": "We find: the temperature after it gets 5 degrees colder.",
   "steps": [
-   "Start at 1 °C on the thermometer.",
-   "Colder means go down. Jump down 1 degree at a time.",
-   "1 jump takes us to 0 °C.",
-   "4 more jumps: −1, −2, −3, −4. That is 5 jumps in all.",
-   "So the temperature is −4 °C."
+   "Read the story two times.",
+   "Circle 1 and 5.",
+   "Start at 1 on the thermometer line. Colder means go down.",
+   "Jump down to 0 first: 1 jump of 1 degree.",
+   "5 is 1 and 4. Jump down 4 more, 1 at a time, below 0.",
+   "So −1, −2, −3, −4. The temperature is −4 °C."
   ],
-  "why": "Colder means down the thermometer, 1 degree for each jump.",
+  "why": "Down means count back. 1 jump reaches 0, then the rest go below 0.",
   "say": [
-   "Colder means count down.",
-   "5 jumps down from 1.",
-   "1, 0, −1, −2, −3, −4."
+   "I jump down to 0.",
+   "Then I jump past 0.",
+   "The temperature is −4 °C."
   ],
   "answer": "The temperature is −4 °C."
  }

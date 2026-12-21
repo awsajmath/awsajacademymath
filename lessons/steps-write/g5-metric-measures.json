@@ -48,18 +48,17 @@
   "goal": "We find: 34 × 26.",
   "steps": [
    "Write 34 with 26 under it. Line up the ones.",
-   "Ones row: 34 × 6 = 204. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 34 × 20 = 680.",
-   "Add the 2 rows: 204 + 680 = 884.",
-   "So 34 × 26 = 884."
+   "Ones row: 34 × 6 = 204. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 34 × 20 = 680.",
+   "Add the 2 rows: 204 + 680.",
+   "So 204 + 680 = 884. 34 × 26 = 884."
   ],
-  "why": "26 is 6 and 20, so 34 × 26 is 34 × 6 plus 34 × 20.",
+  "why": "26 is 20 and 6. 34 × 26 is 34 × 6 plus 34 × 20.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "34 × 26 = 884."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "204 + 680 = 884, so 34 × 26 = 884."
+  "answer": "204 + 680 = 884. 34 × 26 = 884."
  }
 }

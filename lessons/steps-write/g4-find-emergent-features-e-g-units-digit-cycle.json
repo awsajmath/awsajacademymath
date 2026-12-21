@@ -76,5 +76,20 @@
    "36 is even."
   ],
   "answer": "36 is even."
+ },
+ "pre-2": {
+  "goal": "We find: the next number after 1, 4, 7.",
+  "steps": [
+   "The rule is add 3. Each number is 3 more than the number before.",
+   "Add 3 to 7.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "The rule says add 3 each time.",
+  "say": [
+   "The rule is add 3.",
+   "Add 3 each time.",
+   "The next number is 10."
+  ],
+  "answer": "10"
  }
 }

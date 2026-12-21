@@ -251,18 +251,18 @@
  "ido-0": {
   "goal": "We find: how many players there are altogether.",
   "steps": [
-   "The story is 15 × 32. Write 15 with 32 under it.",
-   "Ones row: 15 × 2 = 30. Exchange 1 ten.",
-   "Tens row: write 0 first. 15 × 30 = 450.",
-   "Add the 2 rows: 30 + 450 = 480.",
-   "So there are 480 players altogether."
+   "Read the story two times.",
+   "Circle 15 and 32. Draw the bar: 32 equal parts of 15.",
+   "Write 15 with 32 under it. Ones row: 15 × 2 = 30. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 15 × 30 = 450. Exchange when you get 10 or more.",
+   "Add the 2 rows: 30 + 450.",
+   "So 30 + 450 = 480. There are 480 players altogether."
   ],
-  "why": "32 teams of 15 players are equal groups, so we multiply.",
+  "why": "32 is 30 and 2. 15 × 32 is 15 × 2 plus 15 × 30.",
   "say": [
-   "32 teams of 15.",
-   "Ones row, then tens row.",
-   "Add the 2 rows.",
-   "There are 480 players."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "15 × 32 = 480. There are 480 players."
  }

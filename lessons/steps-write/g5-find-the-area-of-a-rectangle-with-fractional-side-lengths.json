@@ -50,278 +50,272 @@
  "exit-0": {
   "goal": "We find: the shaded area, 2/3 × 3/4.",
   "steps": [
-   "Draw a 1 unit square. Split it into 3 columns. Shade 2 in red.",
-   "Split it the other way into 4 rows. Shade 3 in blue.",
-   "Small parts in 1 square: 3 × 4 = 12.",
-   "Purple parts, shaded both ways: 2 × 3 = 6.",
-   "So the area is 6/12 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 4 equal rows. Shade 3 rows green.",
+   "Count the small parts in 1 square: 3 × 4. Count the parts with both colors: 2 × 3.",
+   "So 3 × 4 = 12 small parts. 2 × 3 = 6 parts with both colors. 2/3 × 3/4 = 6/12 square units."
   ],
-  "why": "The square is 1 whole cut into 12 equal parts, and 6 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 12 parts.",
-   "6 parts are purple.",
-   "The area is 6/12."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "6/12 square units (= 1/2).",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: the area of the card.",
+  "goal": "We find: the area.",
   "steps": [
-   "The card's area is length × width: 3/5 × 1/2.",
-   "Draw a 1 m square. Split it into 5 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 5 × 2 = 10.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/10 m²."
+   "Read the story two times.",
+   "Circle 3/5 and 1/2.",
+   "The area is length × width: 3/5 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 3 columns orange. Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 3 × 1.",
+   "So 5 × 2 = 10 small parts. 3 × 1 = 3 parts with both colors. 3/5 × 1/2 = 3/10 m²."
   ],
-  "why": "The square is 1 whole cut into 10 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 10 parts.",
-   "3 parts are purple.",
-   "The area is 3/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "3/10 m²."
  },
  "ido-0": {
   "goal": "We find: the shaded area, 1/2 × 1/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 2 columns. Shade 1 in red.",
-   "Split it the other way into 3 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 2 × 3 = 6.",
-   "Purple parts, shaded both ways: 1 × 1 = 1.",
-   "So the area is 1/6 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 2 equal columns. Shade 1 column orange.",
+   "Split it the other way into 3 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 3. Count the parts with both colors: 1 × 1.",
+   "So 2 × 3 = 6 small parts. 1 × 1 = 1 part with both colors. 1/2 × 1/3 = 1/6 square units."
   ],
-  "why": "The square is 1 whole cut into 6 equal parts, and 1 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 6 parts.",
-   "1 parts are purple.",
-   "The area is 1/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/6 square units."
  },
  "ido-1": {
   "goal": "We find: the shaded area, 3/4 × 2/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 3 rows. Shade 2 in blue.",
-   "Small parts in 1 square: 4 × 3 = 12.",
-   "Purple parts, shaded both ways: 3 × 2 = 6.",
-   "So the area is 6/12 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 4 × 3. Count the parts with both colors: 3 × 2.",
+   "So 4 × 3 = 12 small parts. 3 × 2 = 6 parts with both colors. 3/4 × 2/3 = 6/12 = 1/2 square units."
   ],
-  "why": "The square is 1 whole cut into 12 equal parts, and 6 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 12 parts.",
-   "6 parts are purple.",
-   "The area is 6/12."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "6/12 square units (= 1/2)."
  },
  "ido-2": {
   "goal": "We find: the shaded area, 1 1/2 × 2/3.",
   "steps": [
-   "Draw 2 squares, each 1 by 1. Split each into 2 columns.",
-   "1 1/2 across is 3 columns. Shade them in red.",
-   "Split the squares into 3 rows. Shade 2 rows in blue.",
-   "Small parts in 1 square: 2 × 3 = 6.",
-   "Purple parts, shaded both ways: 3 × 2 = 6.",
-   "So the area is 6/6 = 1 square unit."
+   "Draw 2 squares in a row. Each square is 1 unit by 1 unit.",
+   "Split each square into 2 equal columns. Shade 3 columns orange: 1 1/2.",
+   "Split each square the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 2 × 3. Count the parts with both colors: 3 × 2.",
+   "So 2 × 3 = 6 small parts. 3 × 2 = 6 parts with both colors. 1 1/2 × 2/3 = 6/6 = 1 square unit."
   ],
-  "why": "We name the parts by 1 unit square: 6 parts, and 6 are shaded.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 6 parts.",
-   "6 parts are purple.",
-   "6/6 is 1 whole."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "6/6 = 1 square unit."
  },
  "pre-1": {
   "goal": "We find: 1/2 × 1/3.",
   "steps": [
-   "Shade 1/2 of a square one way, 1/3 the other way.",
-   "Multiply the denominators: 2 × 3 = 6 parts.",
-   "Multiply the numerators: 1 × 1 = 1 part shaded both ways.",
-   "So 1/2 × 1/3 is 1/6."
+   "Shade 1/2 of a square one way and 1/3 the other way.",
+   "Multiply the numerators: 1 × 1. Multiply the denominators: 2 × 3.",
+   "So 1 × 1 = 1 and 2 × 3 = 6. 1/2 × 1/3 = 1/6."
   ],
-  "why": "Halves and thirds cut the square into 6 equal parts; 1 is shaded both ways.",
+  "why": "The parts with both colors are the product. Their count is the numerators multiplied. The small parts in 1 square are the denominators multiplied.",
   "say": [
-   "2 × 3 = 6 parts.",
-   "1 part is shaded both ways.",
-   "The product is 1/6."
+   "Shade one way, then the other.",
+   "Multiply the numerators.",
+   "Multiply the denominators."
   ],
   "answer": "1/6."
  },
  "pre-2": {
   "goal": "We find: 3/4 × 2/5.",
   "steps": [
-   "Shade 3/4 of a square one way, 2/5 the other way.",
-   "Multiply the denominators: 4 × 5 = 20 parts.",
-   "Multiply the numerators: 3 × 2 = 6 parts shaded both ways.",
-   "So 3/4 × 2/5 is 6/20."
+   "Shade 3/4 of a square one way and 2/5 the other way.",
+   "Multiply the numerators: 3 × 2. Multiply the denominators: 4 × 5.",
+   "So 3 × 2 = 6 and 4 × 5 = 20. 3/4 × 2/5 = 6/20."
   ],
-  "why": "Fourths and fifths cut the square into 20 equal parts; 6 are shaded both ways.",
+  "why": "The parts with both colors are the product. Their count is the numerators multiplied. The small parts in 1 square are the denominators multiplied.",
   "say": [
-   "4 × 5 = 20 parts.",
-   "6 parts are shaded both ways.",
-   "The product is 6/20."
+   "Shade one way, then the other.",
+   "Multiply the numerators.",
+   "Multiply the denominators."
   ],
   "answer": "6/20."
  },
  "wedo-0": {
   "goal": "We find: the shaded area, 2/3 × 1/2.",
   "steps": [
-   "Draw a 1 unit square. Split it into 3 columns. Shade 2 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 3 × 2 = 6.",
-   "Purple parts, shaded both ways: 2 × 1 = 2.",
-   "So the area is 2/6 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 3 × 2. Count the parts with both colors: 2 × 1.",
+   "So 3 × 2 = 6 small parts. 2 × 1 = 2 parts with both colors. 2/3 × 1/2 = 2/6 square units."
   ],
-  "why": "The square is 1 whole cut into 6 equal parts, and 2 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 6 parts.",
-   "2 parts are purple.",
-   "The area is 2/6."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "2/6 square units."
  },
  "wedo-1": {
   "goal": "We find: the shaded area, 3/5 × 1/2.",
   "steps": [
-   "Draw a 1 unit square. Split it into 5 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 5 × 2 = 10.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/10 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 3 × 1.",
+   "So 5 × 2 = 10 small parts. 3 × 1 = 3 parts with both colors. 3/5 × 1/2 = 3/10 square units."
   ],
-  "why": "The square is 1 whole cut into 10 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 10 parts.",
-   "3 parts are purple.",
-   "The area is 3/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "3/10 square units."
  },
  "wedo-2": {
-  "goal": "We find: the area of the tile.",
+  "goal": "We find: the area.",
   "steps": [
-   "The tile's area is length × width: 3/4 × 1/2.",
-   "Draw a 1 m square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 4 × 2 = 8.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/8 m²."
+   "Read the story two times.",
+   "Circle 3/4 and 1/2.",
+   "The area is length × width: 3/4 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange. Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 3 × 1.",
+   "So 4 × 2 = 8 small parts. 3 × 1 = 3 parts with both colors. 3/4 × 1/2 = 3/8 m²."
   ],
-  "why": "The square is 1 whole cut into 8 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "3 parts are purple.",
-   "The area is 3/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "3/8 m²."
  },
  "wedo-3": {
   "goal": "We find: the shaded area, 1 1/4 × 1/2.",
   "steps": [
-   "Draw 2 squares, each 1 by 1. Split each into 4 columns.",
-   "1 1/4 across is 5 columns. Shade them in red.",
-   "Split the squares into 2 rows. Shade 1 row in blue.",
-   "Small parts in 1 square: 4 × 2 = 8.",
-   "Purple parts, shaded both ways: 5 × 1 = 5.",
-   "So the area is 5/8 square units."
+   "Draw 2 squares in a row. Each square is 1 unit by 1 unit.",
+   "Split each square into 4 equal columns. Shade 5 columns orange: 1 1/4.",
+   "Split each square the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 5 × 1.",
+   "So 4 × 2 = 8 small parts. 5 × 1 = 5 parts with both colors. 1 1/4 × 1/2 = 5/8 square units."
   ],
-  "why": "We name the parts by 1 unit square: 8 parts, and 5 are shaded.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "5 parts are purple.",
-   "The area is 5/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "5/8 square units."
  },
  "youdo-0": {
   "goal": "We find: the shaded area, 1/2 × 1/4.",
   "steps": [
-   "Draw a 1 unit square. Split it into 2 columns. Shade 1 in red.",
-   "Split it the other way into 4 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 2 × 4 = 8.",
-   "Purple parts, shaded both ways: 1 × 1 = 1.",
-   "So the area is 1/8 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 2 equal columns. Shade 1 column orange.",
+   "Split it the other way into 4 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 4. Count the parts with both colors: 1 × 1.",
+   "So 2 × 4 = 8 small parts. 1 × 1 = 1 part with both colors. 1/2 × 1/4 = 1/8 square units."
   ],
-  "why": "The square is 1 whole cut into 8 equal parts, and 1 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "1 parts are purple.",
-   "The area is 1/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "1/8 square units."
  },
  "youdo-1": {
   "goal": "We find: the shaded area, 2/3 × 1/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 3 columns. Shade 2 in red.",
-   "Split it the other way into 3 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 3 × 3 = 9.",
-   "Purple parts, shaded both ways: 2 × 1 = 2.",
-   "So the area is 2/9 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 3 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 3 × 3. Count the parts with both colors: 2 × 1.",
+   "So 3 × 3 = 9 small parts. 2 × 1 = 2 parts with both colors. 2/3 × 1/3 = 2/9 square units."
   ],
-  "why": "The square is 1 whole cut into 9 equal parts, and 2 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 9 parts.",
-   "2 parts are purple.",
-   "The area is 2/9."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "2/9 square units."
  },
  "youdo-2": {
   "goal": "We find: the shaded area, 3/4 × 1/2.",
   "steps": [
-   "Draw a 1 unit square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 4 × 2 = 8.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/8 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 3 × 1.",
+   "So 4 × 2 = 8 small parts. 3 × 1 = 3 parts with both colors. 3/4 × 1/2 = 3/8 square units."
   ],
-  "why": "The square is 1 whole cut into 8 equal parts, and 3 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 8 parts.",
-   "3 parts are purple.",
-   "The area is 3/8."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "3/8 square units."
  },
  "youdo-3": {
-  "goal": "We find: the area of the rectangle.",
+  "goal": "We find: the area.",
   "steps": [
-   "The rectangle's area is length × width: 2/5 × 1/2.",
-   "Draw a 1 m square. Split it into 5 columns. Shade 2 in red.",
-   "Split it the other way into 2 rows. Shade 1 in blue.",
-   "Small parts in 1 square: 5 × 2 = 10.",
-   "Purple parts, shaded both ways: 2 × 1 = 2.",
-   "So the area is 2/10 m²."
+   "The area is length × width: 2/5 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 2 columns orange.",
+   "Split it the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 2 × 1.",
+   "So 5 × 2 = 10 small parts. 2 × 1 = 2 parts with both colors. 2/5 × 1/2 = 2/10 = 1/5 m²."
   ],
-  "why": "The square is 1 whole cut into 10 equal parts, and 2 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 10 parts.",
-   "2 parts are purple.",
-   "The area is 2/10."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "2/10 m² (= 1/5 m²).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
-  "goal": "We find: the area of the square.",
+  "goal": "We find: the area.",
   "steps": [
-   "The square's area is length × width: 3/4 × 3/4.",
-   "Draw a 1 ft square. Split it into 4 columns. Shade 3 in red.",
-   "Split it the other way into 4 rows. Shade 3 in blue.",
-   "Small parts in 1 square: 4 × 4 = 16.",
-   "Purple parts, shaded both ways: 3 × 3 = 9.",
-   "So the area is 9/16 ft²."
+   "The area is length × width: 3/4 × 3/4. Draw a square, 1 ft by 1 ft. It is 1 whole.",
+   "Split it into 4 equal columns. Shade 3 columns orange.",
+   "Split it the other way into 4 equal rows. Shade 3 rows green.",
+   "Count the small parts in 1 square: 4 × 4. Count the parts with both colors: 3 × 3.",
+   "So 4 × 4 = 16 small parts. 3 × 3 = 9 parts with both colors. 3/4 × 3/4 = 9/16 ft²."
   ],
-  "why": "The square is 1 whole cut into 16 equal parts, and 9 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 16 parts.",
-   "9 parts are purple.",
-   "The area is 9/16."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "9/16 ft².",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -329,35 +323,35 @@
  "youdo-5": {
   "goal": "We find: the shaded area, 4/5 × 2/3.",
   "steps": [
-   "Draw a 1 unit square. Split it into 5 columns. Shade 4 in red.",
-   "Split it the other way into 3 rows. Shade 2 in blue.",
-   "Small parts in 1 square: 5 × 3 = 15.",
-   "Purple parts, shaded both ways: 4 × 2 = 8.",
-   "So the area is 8/15 square units."
+   "Draw a square, 1 unit by 1 unit. It is 1 whole.",
+   "Split it into 5 equal columns. Shade 4 columns orange.",
+   "Split it the other way into 3 equal rows. Shade 2 rows green.",
+   "Count the small parts in 1 square: 5 × 3. Count the parts with both colors: 4 × 2.",
+   "So 5 × 3 = 15 small parts. 4 × 2 = 8 parts with both colors. 4/5 × 2/3 = 8/15 square units."
   ],
-  "why": "The square is 1 whole cut into 15 equal parts, and 8 parts are shaded both ways.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 15 parts.",
-   "8 parts are purple.",
-   "The area is 8/15."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "8/15 square units."
  },
  "youdo-6": {
-  "goal": "We find: the area of the mat.",
+  "goal": "We find: the area.",
   "steps": [
-   "The mat's area is length × width: 1 1/2 × 1/2.",
-   "Draw 2 squares, each 1 m by 1 m. Split each into 2 columns.",
-   "1 1/2 across is 3 columns: red. 1/2 down is 1 row: blue.",
-   "Small parts in 1 square: 2 × 2 = 4.",
-   "Purple parts, shaded both ways: 3 × 1 = 3.",
-   "So the area is 3/4 m²."
+   "Read the story two times.",
+   "Circle 1 1/2 and 1/2.",
+   "The area is length × width: 1 1/2 × 1/2. Draw 2 squares in a row. Each square is 1 m by 1 m.",
+   "Split each square into 2 equal columns. Shade 3 columns orange: 1 1/2. Split each square the other way into 2 equal rows. Shade 1 row green.",
+   "Count the small parts in 1 square: 2 × 2. Count the parts with both colors: 3 × 1.",
+   "So 2 × 2 = 4 small parts. 3 × 1 = 3 parts with both colors. 1 1/2 × 1/2 = 3/4 m²."
   ],
-  "why": "1 1/2 is 3 halves, so 3 halves times 1 half is 3 fourths.",
+  "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [
-   "1 square has 4 parts.",
-   "3 parts are purple.",
-   "The area is 3/4 m²."
+   "Shade one way, then the other.",
+   "Count the parts with both colors.",
+   "Write them over all the parts."
   ],
   "answer": "3/4 m² (3 halves times 1 half is 3/4)."
  },

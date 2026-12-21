@@ -97,15 +97,15 @@
   "goal": "We find: 2 thirds × 6.",
   "steps": [
    "2 thirds × 6 is 6 groups of 2/3.",
-   "Multiply the numerator: 2 × 6 = 12. That is 12 thirds.",
-   "3 thirds make 1 whole. 12 ÷ 3 = 4.",
-   "So 2 thirds × 6 is 12/3 = 4."
+   "Multiply the numerator: 2 × 6. The denominator stays 3.",
+   "3 thirds make 1 whole. How many wholes is that many thirds?",
+   "So 2 × 6 = 12 thirds. 12 ÷ 3 = 4. 2 thirds × 6 = 12/3 = 4."
   ],
-  "why": "6 groups of 2 thirds is 12 thirds, and 3 thirds make 1 whole.",
+  "why": "Each group is 2 thirds. The parts stay thirds, and only the count of parts changes.",
   "say": [
-   "6 groups of 2 thirds.",
-   "That is 12 thirds.",
-   "12 thirds is 4 wholes."
+   "6 groups of 2/3.",
+   "Multiply the numerator.",
+   "The denominator stays 3."
   ],
   "answer": "2 thirds × 6 is 12/3 = 4."
  }
