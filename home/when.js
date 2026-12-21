@@ -158,6 +158,7 @@
   // first lesson there (its unit's strand slug, un[grade][i][2]); else the block's day 1
   function strandDay(grade, B, sl) {
     var C = CAL(), un = (C && C.un && C.un[grade]) || [], S = schoolDays(), L = (B && B.l) || [];
+    if (B && B.t && S[B.t['strand:' + sl]]) return S[B.t['strand:' + sl]];   // its own step in the pacing (calendar.js t)
     for (var j = 0; j < L.length; j++) { var u = un[L[j][2]]; if (u && u[2] === sl && S[L[j][1]]) return S[L[j][1]]; }
     return (B && B.a) || '';
   }
@@ -174,13 +175,15 @@
     var out = [], add = function (o) { out.push(o); };
     (L.s || []).forEach(function (sl) { add({ key: 'strand:' + sl + ':' + L.id, kind: 'strand', name: 'Strand assessment · ' + (sn[sl] || sl), cal: strandDay(grade, L, sl), where: W({ unit: firstUnit(L, sl) }) }); });
     (L.up || []).forEach(function (ui) { var last = ''; (L.l || []).forEach(function (q) { if (q[2] === ui && S[q[1]]) last = S[q[1]]; });
+      var own = L.t && un[ui] && S[L.t['upost:' + un[ui][0]]]; if (own) last = own;
       if (last) add({ key: 'upost:' + (un[ui] ? un[ui][0] : ui), kind: 'unit', name: 'End of unit assessment', cal: last, where: W({ unit: uName(ui) }) }); });
     var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && wks.indexOf(w) < 0) wks.push(w); });
     wks.forEach(function (w) { var d = daysOf(w); if (d.length) add({ key: 'wq:' + grade + ':' + w, kind: 'quiz', name: 'Weekly quiz · Week ' + wn(w), cal: d[d.length - 1], where: W({}) }); });
-    if (L.end) add({ key: L.end, kind: 'domain', name: 'Domain assessment', cal: L.z, where: W({}) });
-    (L.s || []).forEach(function (sl) { add({ key: 'strand2:' + sl + ':' + L.id, kind: 'strand2', name: 'Strand assessment again · ' + (sn[sl] || sl), cal: L.z, where: W({}) }); });
+    var xd = (L.t && S[L.t.exam]) || L.z;   // the domain assessment on its own day in the pacing (calendar.js t.exam)
+    if (L.end) add({ key: L.end, kind: 'domain', name: 'Domain assessment', cal: xd, where: W({}) });
+    (L.s || []).forEach(function (sl) { add({ key: 'strand2:' + sl + ':' + L.id, kind: 'strand2', name: 'Strand assessment again · ' + (sn[sl] || sl), cal: xd, where: W({}) }); });
     var nDays = N ? (N.s || []).map(function (sl) { return strandDay(grade, N, sl); }) : [];
-    arrange(out, { domainDay: L.z, busy: nDays.filter(function (d) { return d > L.z; }) });
+    arrange(out, { domainDay: xd, busy: nDays.filter(function (d) { return d > xd; }) });
     if (N) (N.s || []).forEach(function (sl, k) { out.push({ key: 'strand:' + sl + ':' + N.id, kind: 'strand', req: true, name: 'New strand assessment · ' + (sn[sl] || sl), cal: nDays[k], where: whereLine({ grade: grade, dom: N.name, unit: firstUnit(N, sl) }) }); });
     var mv = (g && g.moved) || {}, gv = (g && g.given) || {};
     out.forEach(function (x) { x.date = okDay(mv[x.key]) ? mv[x.key] : x.cal; x.state = gv[x.key] || ''; });

@@ -38951,6 +38951,71 @@
     "Position word from the problem: under."
    ],
    "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
+  },
+  {
+   "q": "tangram-21dec ido-1",
+   "old": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "trapezoid",
+      "triangle"
+     ],
+     "outline": "triangle",
+     "big": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "trapezoid",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    }
+   ],
+   "new": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "trapezoid",
+      "triangle"
+     ],
+     "outline": "triangle",
+     "big": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "trapezoid",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "triangle",
+     "ask": "pieces",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides and turns the pieces in, then counts them"
+   ]
   }
  ],
  "k-describe-position-left-and-right": [
@@ -43155,6 +43220,1525 @@
    ],
    "why": [
     "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  }
+ ],
+ "pk-decompose-shapes": [
+  {
+   "q": "tangram-21dec check-6",
+   "old": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "square"
+    }
+   ],
+   "new": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "square",
+     "ask": "pieces",
+     "pieces": [
+      "large triangle",
+      "large triangle"
+     ],
+     "move": [
+      "slide"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides and turns the pieces in, then counts them"
+   ]
+  },
+  {
+   "q": "tangram-21dec ido-2",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "tangram",
+     "target": "triangle",
+     "ask": "shape",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me joins the 2 small triangles short side to short side and counts 3 sides"
+   ]
+  },
+  {
+   "q": "tangram-21dec wedo-1",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "parallelogram"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "parallelogram"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "parallelogram",
+     "ask": "sides",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "turn",
+      "slide"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me turns one triangle to make a new shape with 4 sides"
+   ]
+  },
+  {
+   "q": "tangram-21dec youdo-3",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "triangle",
+     "ask": "shape",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me joins the 2 small triangles short side to short side and counts 3 sides"
+   ]
+  },
+  {
+   "q": "tangram-21dec exit-1",
+   "old": [
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "right triangle",
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    }
+   ],
+   "new": [
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "right triangle",
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "rectangle",
+     "ask": "cut",
+     "move": [
+      "slide"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me cuts the rectangle on the line into 2 triangles"
+   ]
+  }
+ ],
+ "pk-manipulate-shapes": [
+  {
+   "q": "tangram-21dec ido-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "house",
+     "ask": "moves",
+     "pieces": [
+      "square",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ]
+  },
+  {
+   "q": "tangram-21dec ido-2",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "shape": "parallelogram"
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "boat",
+     "ask": "moves",
+     "pieces": [
+      "medium triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "flip"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "shape": "parallelogram"
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ]
+  },
+  {
+   "q": "tangram-21dec wedo-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "square",
+     "ask": "moves",
+     "pieces": [
+      "large triangle",
+      "large triangle"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“I turned it so the square corner fits.”</p></details>"
+  },
+  {
+   "q": "tangram-21dec wedo-2",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "right triangle",
+      "circle"
+     ]
+    },
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 1
+      }
+     ],
+     "mode": "missing",
+     "diff": {
+      "shape": "triangle",
+      "kind": "missing"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "square",
+      "small triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "right triangle",
+      "circle"
+     ]
+    },
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 1
+      }
+     ],
+     "mode": "missing",
+     "diff": {
+      "shape": "triangle",
+      "kind": "missing"
+     }
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ]
+  },
+  {
+   "q": "tangram-21dec wedo-4",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "triangle"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "square",
+      "parallelogram"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "picture",
+     "ask": "free",
+     "pieces": [
+      "parallelogram",
+      "medium triangle",
+      "small triangle",
+      "square"
+     ],
+     "move": [
+      "slide",
+      "turn",
+      "flip"
+     ]
+    },
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "triangle"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "square",
+      "parallelogram"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me makes a boat with 4 pieces (flip, turn, slide); Try it is free"
+   ]
+  },
+  {
+   "q": "tangram-21dec youdo-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "square",
+      "small triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“I turn the triangle to make it fit.”</p></details>"
+  },
+  {
+   "q": "tangram-21dec exit-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "square",
+      "small triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ]
+  },
+  {
+   "q": "tangram-21dec extra-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "parallelogram",
+      "square",
+      "small triangle"
+     ],
+     "move": [
+      "flip"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ]
+  }
+ ],
+ "pk-rotate-shapes": [
+  {
+   "q": "tangram-21dec wedo-2",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "sail",
+     "ask": "moves",
+     "pieces": [
+      "medium triangle"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ]
+  }
+ ],
+ "g3-draw-scaled-picture-and-bar-graphs": [
+  {
+   "q": "picturegraph-21dec warm-2",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Pears"
+     ],
+     "vals": [
+      6
+     ],
+     "key": 2
+    },
+    {
+     "k": "countingstick",
+     "step": 2,
+     "ask": [
+      3
+     ],
+     "answer": 6
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 2,
+     "total": "?",
+     "answer": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Apples",
+      "Pears"
+     ],
+     "vals": [
+      8,
+      6
+     ],
+     "key": 2,
+     "unit": "children",
+     "row": "Pears"
+    },
+    {
+     "k": "countingstick",
+     "step": 2,
+     "ask": [
+      3
+     ],
+     "answer": 6
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 2,
+     "total": "?",
+     "answer": 6
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the slide graph has an Apples row too (Apples 8, Pears 6); Show me counts the Pears row in 2s: 2, 4, 6"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec pre-2",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Riyals"
+     ],
+     "vals": [
+      30
+     ],
+     "key": 10
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    },
+    {
+     "k": "coins",
+     "notes": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Ali"
+     ],
+     "vals": [
+      30
+     ],
+     "key": 10,
+     "unit": "riyals"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    },
+    {
+     "k": "coins",
+     "notes": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the row is Ali (not \"Riyals\"); Show me counts the 3 coins in 10s: 10, 20, 30"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec ido-0",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Child 1",
+      "Omar",
+      "Mariam"
+     ],
+     "vals": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      8,
+      6,
+      10
+     ],
+     "key": 2
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 8,
+     "each": 2,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Sara",
+      "Omar",
+      "Mariam"
+     ],
+     "vals": [
+      8,
+      6,
+      10
+     ],
+     "key": 2,
+     "unit": "books",
+     "ask": "draw",
+     "row": "Sara"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 8,
+     "each": 2,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the table's rows (Sara, not \"Child 1\") and numbers; Show me draws Omar and Mariam, then Sara: 2, 4, 6, 8 is 4 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec wedo-1",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Sport 1",
+      "Swimming",
+      "Running"
+     ],
+     "vals": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      20,
+      15,
+      10
+     ],
+     "key": 5
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Football",
+      "Swimming",
+      "Running"
+     ],
+     "vals": [
+      20,
+      15,
+      10
+     ],
+     "key": 5,
+     "unit": "children",
+     "ask": "draw",
+     "row": "Football"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the table's rows (Football, not \"Sport 1\"); Show me draws Swimming and Running, then Football: 5, 10, 15, 20 is 4 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec youdo-0",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Child 1",
+      "Noor"
+     ],
+     "vals": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      6,
+      4
+     ],
+     "key": 2
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 6,
+     "each": 2,
+     "mode": "group",
+     "answer": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Ali",
+      "Noor"
+     ],
+     "vals": [
+      6,
+      4
+     ],
+     "key": 2,
+     "unit": "stickers",
+     "ask": "draw",
+     "row": "Ali"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 6,
+     "each": 2,
+     "mode": "group",
+     "answer": 3
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the table's rows (Ali, not \"Child 1\"); Show me draws Noor, then Ali: 2, 4, 6 is 3 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec youdo-5",
+   "old": [
+    {
+     "k": "picturegraph",
+     "key": 10
+    },
+    {
+     "k": "fractionbar",
+     "den": 2,
+     "shaded": 1
+    },
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Class D"
+     ],
+     "vals": [
+      35
+     ],
+     "key": 10,
+     "unit": "riyals"
+    },
+    {
+     "k": "fractionbar",
+     "den": 2,
+     "shaded": 1
+    },
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the problem's own row (Class D, QR 35), not made-up A-D rows; Show me: 3 circles make 30, 5 more is half a circle"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec exit-0",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Books"
+     ],
+     "vals": [
+      "?"
+     ],
+     "answers": [
+      20
+     ],
+     "key": 5
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Ali"
+     ],
+     "vals": [
+      20
+     ],
+     "key": 5,
+     "unit": "books"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the slide's row is Ali (not \"Books\"); Show me counts in 5s to 20: 4 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec youdo-4",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Shells"
+     ],
+     "vals": [
+      "?"
+     ],
+     "answers": [
+      45
+     ],
+     "key": 5
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 45,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 5,
+     "total": 45,
+     "answer": 9
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Huda"
+     ],
+     "vals": [
+      45
+     ],
+     "key": 5,
+     "unit": "shells"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 45,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 5,
+     "total": 45,
+     "answer": 9
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the row is Huda (not \"Shells\"); Show me counts in 5s to 45: 9 circles"
+   ]
+  }
+ ],
+ "g2-estimate-on-a-number-line-to-1000": [
+  {
+   "q": "flat-21dec ido-1",
+   "old": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 450,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      100,
+      200,
+      500,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 450,
+       "show": "?"
+      },
+      {
+       "at": 850,
+       "show": "?"
+      }
+     ],
+     "answers": [
+      450,
+      850
+     ]
+    },
+    {
+     "k": "flat"
+    }
+   ],
+   "new": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 450,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      100,
+      200,
+      500,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 450,
+       "show": "?"
+      },
+      {
+       "at": 850,
+       "show": "?"
+      }
+     ],
+     "answers": [
+      450,
+      850
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 450,
+     "b": 850,
+     "ask": "halfway"
+    }
+   ],
+   "why": [
+    "the Hundred flat chip dropped a flat on the slide (no line, no halfway): base-ten blocks now show 450 as 4 flats and half the next flat (5 rods), 400 + 50 = 450, then 850 the same way (Show me, Tim 21 Dec)"
    ]
   }
  ]

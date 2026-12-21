@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guides · Awsaj Math</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="home/fonts.css">
+<style>
+@font-face{font-family:Lexend;src:url(lessons/player/fonts/lexend-400.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Lexend;src:url(lessons/player/fonts/lexend-700.woff) format('woff');font-weight:700;font-display:swap}
+</style>
+<!-- The Guides page (Tim 21 Dec, onboarding): the three teacher guides with all their steps (home/guides.js page()),
+     the step-by-step pop-up, and the two PDFs: guides.html?print=groups|units|assess|all shows a landscape poster and a
+     portrait checklist for each guide, ready to print or save as PDF. Nothing about students is saved. -->
+<style>
+:root{--bg:#FBF7EF;--ink:#1A1614;--line:#E5DED1;--line-2:#D6CDBD;--gold:#F6C96A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.4 Archivo,"Helvetica Neue",Arial,sans-serif}
+#gTop{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;padding:8px 18px;background:#fff;border-bottom:1px solid var(--line);white-space:nowrap}
+.logo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:18px;margin-right:10px;color:var(--ink);text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:8px;background:var(--ink);color:var(--gold);font:normal 800 16px Archivo,Arial,sans-serif;display:inline-flex;align-items:center;justify-content:center}
+.tb{position:relative;display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line-2);background:#fff;color:var(--ink);font:600 16px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.tb.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tb.on::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-9px;width:calc(100% - 12px);height:5px;border-radius:3px;background:var(--gold);box-shadow:0 0 0 1.5px var(--ink)}
+.tb:focus-visible,.logo:focus-visible{outline:3px solid #1F4E8C;outline-offset:3px}
+.sp{flex:1}
+.pbar{position:sticky;top:0;z-index:40;display:flex;gap:10px;align-items:center;justify-content:center;padding:10px;background:#1A1614;color:#fff;font-weight:700}
+.pbar button,.pbar a{height:44px;padding:0 18px;border-radius:6px;border:2px solid #fff;background:transparent;color:#fff;font:700 16px Archivo,Arial,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.pbar button.k{background:var(--gold);color:#1A1614;border-color:var(--gold)}
+</style>
+</head>
+<body>
+<div id="view"></div>
+<script src="lessons/player/tips.js"></script>
+<script src="home/howto.js"></script>
+<script src="home/guides.js"></script>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), pr = q.get('print'), view = document.getElementById('view'), G = window.AwsajGuides;
+  function topbar() {
+    return '<header id="gTop"><a class="logo" href="index.html" data-route=""><i>A</i>Awsaj Math</a>' +
+      '<a class="tb" href="index.html" data-route=\'{"p":"track"}\'>My Teaching</a><a class="tb" href="index.html" data-route=\'{"p":"assess"}\'>Assessments</a>' +
+      '<a class="tb on" href="guides.html" aria-current="page">Guides</a><span class="sp"></span><a class="tb" href="index.html" data-route="">Back to the website</a></header>';
+  }
+  if (!G) { view.innerHTML = '<p style="padding:20px">The guides did not load. Refresh the page.</p>'; return; }
+  if (pr) {
+    document.title = 'Guides PDF · Awsaj Math';
+    view.innerHTML = '<div class="pbar awg-noprint">Poster and checklist pages. Print, or choose Save as PDF. <button type="button" class="k" id="pNow">Print / Save as PDF</button><a href="guides.html">Back to the Guides</a></div><div class="awg-sheets" id="sheets"></div>';
+    G.sheets(document.getElementById('sheets'), pr);
+    document.getElementById('pNow').onclick = function () { window.print(); };
+  } else {
+    var key = (location.hash || '').slice(1);
+    view.innerHTML = topbar() + '<main class="awg-page" id="gp"></main>';
+    G.page(document.getElementById('gp'), G.GUIDES[key] ? key : 'groups');
+    if (q.get('step')) G.open(G.GUIDES[key] ? key : 'groups', 0);
+  }
+  document.querySelectorAll('[data-route]').forEach(function (a) { a.addEventListener('click', function () { try { var r = a.getAttribute('data-route'); localStorage.setItem('awsaj_route', r ? r : 'null'); sessionStorage.setItem('awsajSeen', '1'); } catch (e) { } }); });
+})();
+</script>
+</body>
+</html>

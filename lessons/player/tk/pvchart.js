@@ -530,6 +530,17 @@
     // what the model shows (tools_touch_test): the counters' number (in Counters mode), the digits on show, the number field
     shows(ctx) { const s = ctx.s; if (s.mode === 'rows') return (s.rows || []).map(rowTxt); const out = s.mode === 'counters' ? [valueTxt(s)] : []; s.cols.forEach(p => { if (ctx.shown('d' + p)) out.push(String(cnt(s, p))); }); if (s.show !== 'hidden' && ctx.shown('n')) out.push(valueTxt(s)); return out; },
     // the number is the answer: its field and its digits stay "?" (show: 'number' would show it at once)
+    // the same number as base-ten blocks (Tim, 21 Dec): whole numbers up to 9,999, decimals to hundredths (under 100, a flat
+    // is 1 whole); one small Blocks button in the switch row (tk.js doSwap)
+    swap(ctx) {
+      const s = ctx.s; if (s.mode === 'rows') return null;
+      const tot = milli(s), I = Math.floor(tot / 1000), lo = Math.min(...s.cols), dec = lo < 0;
+      if (lo < -2 || tot % 10 || I > (dec ? 99 : 9999)) return null;
+      const PVK = { 3: 'Th', 2: 'H', 1: 'T', 0: 'O', '-1': 't', '-2': 'h' }, cols = s.cols.filter(p => p <= (dec ? 1 : 3)).map(p => PVK[p]).filter(Boolean);
+      const cfg = { a: valueTxt(s).replace(/,/g, ''), op: 'show', cols };
+      if (dec) cfg.whole = 'flat';
+      return { k: 'base10', label: 'Blocks', ic: 'blocks', title: 'Show this number with base-ten blocks', cfg };
+    },
     hideAnswer(cfg, A) { const v = W1.num(cfg.digits != null ? cfg.digits : cfg.n != null ? cfg.n : cfg.value); if (cfg.show === 'number' && A.hit(v)) cfg.show = 'tap'; return cfg; },
     // the picked column (a tap on it, or on one of its counters): the ones, else the lowest
     pick: ctx => { const s = ctx.s, p = ctx.sel && ctx.sel.col; return s.cols.includes(p) ? p : s.cols.includes(0) ? 0 : s.cols[s.cols.length - 1]; },

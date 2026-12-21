@@ -1,13 +1,13 @@
 # Weekly quizzes: report
 
-Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-18). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
+Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-21). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
 
 ## Totals
 
-- **765 quizzes, 3605 questions** (2418 on the week's lessons, 1187 review).
-- Numbers changed: 756; the lesson problem as printed (no number to change): 2849.
-- Problem source: 2988 use a lesson problem no other assessment uses; 52 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 565 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4414 WARN. Layout (check_test_layout.py): 0 FAIL, 1247 WARN.
+- **762 quizzes, 3587 questions** (2406 on the week's lessons, 1181 review).
+- Numbers changed: 753; the lesson problem as printed (no number to change): 2834.
+- Problem source: 2971 use a lesson problem no other assessment uses; 52 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 564 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4398 WARN. Layout (check_test_layout.py): 0 FAIL, 1225 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -15,9 +15,9 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 |---|---|---|---|
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
 | K | 29 quizzes, 142 q | 27 quizzes, 126 q | 27 quizzes, 109 q |
-| G1 | 22 quizzes, 107 q | 22 quizzes, 101 q | 23 quizzes, 87 q |
+| G1 | 21 quizzes, 102 q | 22 quizzes, 98 q | 22 quizzes, 82 q |
 | G2 | 30 quizzes, 144 q | 29 quizzes, 126 q | 29 quizzes, 114 q |
-| G3 | 30 quizzes, 157 q | 30 quizzes, 129 q | 30 quizzes, 117 q |
+| G3 | 30 quizzes, 156 q | 30 quizzes, 128 q | 29 quizzes, 114 q |
 | G4 | 37 quizzes, 193 q | 37 quizzes, 162 q | 37 quizzes, 143 q |
 | G5 | 30 quizzes, 147 q | 31 quizzes, 133 q | 25 quizzes, 106 q |
 

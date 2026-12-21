@@ -384,7 +384,8 @@
     const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
-    if (on && (ctrlH(ctx) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+    // (the switch row is in the column too when it shows: Try it of a tool with Show me, or the sister tool's button)
+    if (on && (ctrlH(ctx) + (v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
       ctx._sideNo = z + ':' + nCtl(ctx); r.classList.remove('wy-side'); return true;
     }
     if (!on && ctx._sideNo === z + ':' + nCtl(ctx)) return false;   // tried at this size with these controls: they did not fit
@@ -397,7 +398,10 @@
     r.style.setProperty('--wy-sw', sw + 'px'); r.classList.toggle('wy-side', want);
     return true;
   }
-  const nCtl = ctx => ctx.v.vals.innerText.length + '.' + ctx.v.vals.querySelectorAll('button').length;   // which controls show
+  // which controls show (textContent, not innerText: the "=" between the readings is hidden in the column, so innerText
+  // changed with the layout and a tool whose controls did not fit the column went back and forth for ever, 21 Dec)
+  const v0 = el => !!el && !el.hidden;
+  const nCtl = ctx => ctx.v.vals.textContent.length + '.' + ctx.v.vals.querySelectorAll('button').length;
   // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
   const ctrlH = ctx => (ctx.root.classList.contains('wy-sayon') ? ['note', 'bar'] : ['say', 'note', 'bar']).reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
@@ -905,13 +909,15 @@
     const show = !!p && ctx.mode === 'show', st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
     ctx.root.classList.toggle('wy-dmon', show);
     ctx.root.classList.toggle('wy-hasdm', !!p);
-    v.mrow.hidden = !p; v.dm.hidden = !show;
+    const sw = swapHTML(swapOf(ctx));
+    v.mrow.hidden = !p && !sw; v.dm.hidden = !show;
+    v.mrow.classList.toggle('wy-mrow-sw', !p && !!sw);
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
-    if (!p) { v.mrow.innerHTML = ''; v.dm.innerHTML = ''; return; }
+    if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const eq = p.eq ? p.eq(show ? i >= n : !!ctx.s.all) : '';
     v.mrow.innerHTML = `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show}">${icon('play')}<span>Show me</span></button>` +
-      `<button type="button" data-mode="try" aria-pressed="${!show}"><span class="wy-hand" aria-hidden="true">✋</span><span>Try it</span></button></div>` +
+      `<button type="button" data-mode="try" aria-pressed="${!show}"><span class="wy-hand" aria-hidden="true">✋</span><span>Try it</span></button></div>` + sw +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
         `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
       // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
@@ -932,8 +938,24 @@
       `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
   }
+  /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
+     own tool?"): def.swap(ctx) -> { k, label, title, ic, cfg } or null. One small button in the switch row; it opens that
+     tool with the number on show (not the problem's set-up), in this tool's place */
+  function swapOf(ctx) { let w = null; try { w = ctx.def.swap ? ctx.def.swap(ctx) : null; } catch (e) { w = null; } return w && w.k && DEFS[w.k] ? w : null; }
+  const SWAP_IC = {
+    counters: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true"><circle cx="7" cy="7.5" r="4"/><circle cx="17" cy="7.5" r="4"/><circle cx="12" cy="17" r="4"/></svg>',
+    blocks: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="5" height="18"/><path d="M3 9h5M3 15h5"/><rect x="12" y="11" width="9" height="10"/></svg>' };
+  const swapHTML = w => w ? `<button type="button" class="wy-swap" data-swap="${esc(w.k)}" title="${esc(w.title || w.label)}" aria-label="${esc(w.title || w.label)}">${SWAP_IC[w.ic] || icon(w.ic || 'grid-3x3')}<span>${esc(w.label)}</span></button>` : '';
+  function doSwap(ctx) {
+    const w = swapOf(ctx); if (!w) return;
+    const cfg = Object.assign({ k: w.k }, w.cfg || {}, { _as: 1 }), A = window.AwsajAplus;
+    stopLoop(ctx); stopAnim(ctx);
+    if (ctx.win && ctx.win.isConnected) closeWin(ctx.win, false);
+    if (A && A.openTool) A.openTool(cfg); else openWin(w.k, cfg);
+  }
   function demoClick(ctx, e) {
     const b = e.target.closest && e.target.closest('button'); if (!b) return;
+    if (b.dataset.swap) return doSwap(ctx);
     if (b.dataset.mode) return setMode(ctx, b.dataset.mode);
     const t = b.dataset.dm, st = ctx.stp; if (!t) return;
     if (t === 'fb') return feedback(ctx, b);
@@ -1704,17 +1726,20 @@
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
     // merged tools (tool audit, Tim 11 Dec): a tool can hand a set-up to the tool that now does its job (Share mat and
     // Counters for a ÷ problem -> Share and group). def.redirect(cfg, problem) -> { k, ...cfg } or null
-    if (def.redirect && !(cfgRaw && cfgRaw._noRedirect)) {
+    if (def.redirect && !(cfgRaw && (cfgRaw._noRedirect || cfgRaw._as))) {
       let to = null; try { to = def.redirect(norm(cfgRaw), probInfo()); } catch (e) { to = null; }
       if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true })); }
     }
-    let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
-    const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
+    let cfg = norm(cfgRaw), steps = null;
+    // _as: a sister tool's button (doSwap): the number it showed, as it is (not the problem's set-up, not an offer)
+    const as = !!cfg._as; delete cfg._as;
+    let has = Object.keys(cfg).length > 0;
+    const offer = !as && real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
     // opened by the player for a new problem: auto, unless the teacher had opened this tool (a clicked tool stays clicked)
     const auto = AUTO && (!old || old.dataset.tkAuto === '1');
     // with the setting on, the tool opens loaded: the same set-up as "Load this problem" (whole problem, answer hidden)
-    if (loadProblem() && (offer || !old)) { const r = resolve(key, offer); if (r) { cfg = r.cfg; steps = r.steps; has = true; } }
+    if (!as && loadProblem() && (offer || !old)) { const r = resolve(key, offer); if (r) { cfg = r.cfg; steps = r.steps; has = true; } }
     else if (offer) cfg = { k: cfg.k || key };   // blank: the tool's own start
     let keep = null;
     if (old) {
