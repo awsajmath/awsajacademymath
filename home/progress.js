@@ -58,7 +58,7 @@
         var st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || grade, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
         var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); (st.c || []).forEach(function (x) { bits.push(x); });
         var L = { st: st, kind: "grade", wk: r.wk, grade: grade, title: st.n, sub: bits, path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", unit: r.id || "", block: b };
-        return { t: "l", key: cl ? slugOf(cl.path) : "", title: st.n, path: cl ? cl.path : "", crit: !!st.p, wk: r.wk, unit: r.other ? "" : r.id, L: L };
+        return { t: "l", key: cl ? slugOf(cl.path) : "", title: st.n, path: cl ? cl.path : "", crit: !!st.p, wk: r.wk, si: st.si, unit: r.other ? "" : r.id, L: L };
       });
       var lastOfWk = {}; ls.forEach(function (x, i) { lastOfWk[x.wk] = i; });
       var withQuiz = function (idx) { var a = []; idx.forEach(function (i) { a.push(ls[i]); if (lastOfWk[ls[i].wk] === i && u.kind !== "enrich") a.push({ t: "a", key: "wq:" + grade + ":" + ls[i].wk, label: "Quiz", full: "Weekly quiz, " + ls[i].wk, cls: "quiz" }); }); return a; };
@@ -75,7 +75,9 @@
       (B.main || []).forEach(function (id) { var sl = (UN[id] || {}).strand_slug, I = plan.unitInfo[id] || {}; if (sl && !seen[sl] && I.first && I.first.b === b) { seen[sl] = 1; start.push({ t: "a", key: "strand:" + sl, label: "Strand assessment: " + ((UN[id] || {}).strand || sl), full: "Strand assessment: " + ((UN[id] || {}).strand || sl), cls: "strand" }); } });
       var end = typeof maBlockExam === "function" && maBlockExam(pg, u) ? [{ t: "a", key: "exam:" + grade + ":" + b, label: "Domain exam", full: "CCSS domain exam: " + u.n, cls: "ccss" }] : [];
       return { id: "d:" + b, b: b, kind: u.kind === "enrich" ? "enrich" : "domain", pathway: "grade", name: u.n || "Block " + (B.bi + 1), sub: (u.kind === "enrich" ? "Enrichment" : "Domain " + nDom) + " · " + GNAME[grade] + " · " + u.a + " to " + u.z,
-        color: DOM_COL[u.dom] || "#F6C96A", dom: u.dom || "", start: start, rows: rows, end: end, lessons: ls, href: null, grade: grade };
+        color: DOM_COL[u.dom] || "#F6C96A", dom: u.dom || "", start: start, rows: rows, end: end, lessons: ls, href: null, grade: grade,
+        // the pacing these dates follow and the block's assessments at their own steps (index.html maStepDay / maBlockTests)
+        tr: pace, tAt: typeof maBlockTests === "function" ? maBlockTests(pg, grade, pace, b, B.main || []) : {} };
     });
     if (D.as && D.as.IU) memo[k] = out;
     return out;

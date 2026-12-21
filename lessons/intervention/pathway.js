@@ -661,9 +661,15 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // D: the home app's data (My Teaching's lists), absent with home/calendar.js
     // audit 21 Dec: a block with no domain assessment (PK) stops on its last lesson day, not on a "domain assessment"
     const ekOf = C => (typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key) || '';
-    const stopOf = (L, vC, moved, D) => { const i = L.findIndex(x => x.z >= t);
-      if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
-      const C = L[i], ek = ekOf(C), md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
+    // the domain assessment on its own day in the pacing (Tim, 17 Dec: tests take their own day): home/calendar.js t.exam, or
+    // My Teaching's examDay; the block's last school day when the pacing has none
+    const xOf = C => { if (!C || !ekOf(C)) return (C || {}).z || ''; const S = schoolDays() || [];
+      return (C.t && S[C.t.exam]) || (TT && TT.examDay && C.tAt ? TT.examDay(C) : '') || C.z; };
+    const endOf = C => (xOf(C) > C.z ? xOf(C) : C.z);
+    // the block with the next stop from today (G3 Base Ten's domain assessment comes after the OA block: Tim, 15 Dec)
+    const stopOf = (L, vC, moved, D) => { let i = -1; L.forEach((x, k) => { if (endOf(x) >= t && (i < 0 || xOf(x) < xOf(L[i]))) i = k; });
+      if (i < 0) return draw({ n: 0, stop: xOf(L[L.length - 1]) || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
+      const C = L[i], ek = ekOf(C), md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : xOf(C), N = L[i + 1];
       // the next domain's first unit: from My Teaching's lists (rows) or from home/calendar.js (l + un)
       const CFu = window.AWSAJ_CAL, u1 = !N ? '' : N.rows ? ((N.rows.find(r => r.id !== '_') || {}).name || '') : (() => { const r = (N.l || []).find(x => x[2] >= 0); const U = r && CFu && CFu.un && CFu.un[G] ? CFu.un[G][r[2]] : null; return U ? U[1] : ''; })();
       const AW = window.AwsajWhen, wh = o => (AW ? AW.whereLine(Object.assign({ grade: G }, o)) : '');
