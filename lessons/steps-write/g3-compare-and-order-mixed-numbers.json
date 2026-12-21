@@ -92,7 +92,7 @@
   ],
   "why": "The parts are the same size, so more shaded parts means a greater fraction.",
   "say": [
-   "Same denominator: same size parts.",
+   "Same denominator: same-size parts.",
    "More parts is more.",
    "3/8 < 5/8."
   ],
@@ -135,6 +135,7 @@
   "steps": [
    "Look at the wholes: 3 and 2.",
    "A fraction part is less than 1 whole.",
+   "3 wholes is more than 2 wholes and a part.",
    "So 3 2/5 > 2 4/5. The open side faces 3 2/5."
   ],
   "why": "2 4/5 is less than 3, and 3 2/5 is more than 3, so the wholes decide.",
@@ -183,7 +184,7 @@
   "steps": [
    "Look at the wholes: 3, 1, 3 and 2.",
    "3 5/8 and 3 1/8 have the same wholes. Compare the eighths: 5 and 1.",
-   "Then 2 3/8, then 1 7/8.",
+   "2 wholes is more than 1 whole.",
    "So the order is 3 5/8, 3 1/8, 2 3/8, 1 7/8."
   ],
   "why": "Sort by the wholes first. When 2 numbers have the same wholes, the fractions decide.",

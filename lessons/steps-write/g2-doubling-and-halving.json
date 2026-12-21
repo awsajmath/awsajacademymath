@@ -220,8 +220,8 @@
   "goal": "We find: double 4 and double 40.",
   "steps": [
    "Double 4 is 4 + 4 = 8.",
-   "40 is 4 tens. Double 4 tens is 8 tens.",
-   "8 tens is 80.",
+   "40 is 4 tens. Draw 4 sticks. Draw the same again.",
+   "Double 4 tens is 8 tens.",
    "So double 4 = 8 and double 40 = 80."
   ],
   "why": "Doubling tens works like doubling ones: 4 tens doubled is 8 tens.",
@@ -236,8 +236,8 @@
   "goal": "We find: double 5.",
   "steps": [
    "Count the group in the picture: 5. Draw 5 more, the same again.",
-   "Draw a double ten frame: 5 on top, 5 below.",
-   "Count all the dots: 10.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
    "So double 5 = 10."
   ],
   "why": "Double 5 is 5 and the same 5 again.",
@@ -247,5 +247,54 @@
    "Double 5 is 10."
   ],
   "answer": "Double 5 = 10."
+ },
+ "youdo-1": {
+  "goal": "We find: double 7 as × 2, and its value.",
+  "steps": [
+   "Double 7 is 7 + 7. Double means × 2.",
+   "The number that is doubled is 7: 7 × 2.",
+   "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
+   "Count the top frame: 7. Count on in the bottom frame: 8, 9, 10, 11, 12, 13, 14.",
+   "So double 7 = 7 × 2 and double 7 = 14."
+  ],
+  "why": "Double means 2 groups the same: 7 + 7 is 7 × 2.",
+  "say": [
+   "Double means times 2.",
+   "7 + 7 is 7 × 2.",
+   "Double 7 is 14."
+  ],
+  "answer": "7 and 14. Double 7 = 7 × 2. Double 7 = 14."
+ },
+ "youdo-5": {
+  "goal": "We find: double 20, half of 60 and double 50.",
+  "steps": [
+   "20 is 2 tens. Double 2 tens is 4 tens.",
+   "60 is 6 tens. Share the 6 tens into 2 equal groups: 3 tens in each.",
+   "50 is 5 tens. Double 5 tens is 10 tens.",
+   "So double 20 = 40, halve 60 = 30 and double 50 = 100."
+  ],
+  "why": "Double and halve tens like ones: 2 tens doubled is 4 tens, and 6 tens halved is 3 tens.",
+  "say": [
+   "Double tens like ones.",
+   "Half of 6 tens is 3 tens.",
+   "10 tens is 100."
+  ],
+  "answer": "40, 30 and 100. Double 20 = 40. Halve 60 = 30. Double 50 = 100."
+ },
+ "youdo-7": {
+  "goal": "We find: the 3 missing numbers.",
+  "steps": [
+   "Double ☐ = 10. Share 10 dots into 2 equal parts: 5 in each.",
+   "Halve ☐ = 10. Both halves are 10. 10 and 10 more make 20.",
+   "Double ☐ = 20. Share 20 dots into 2 equal parts: 10 in each.",
+   "So the missing numbers are 5, 20 and 10."
+  ],
+  "why": "Double and halve undo each other. Share into 2 equal parts to undo a double. Put 2 equal halves together to undo a halve.",
+  "say": [
+   "Share into 2 equal parts.",
+   "2 halves make the whole.",
+   "5, 20 and 10."
+  ],
+  "answer": "5, 20 and 10. Double 5 = 10. Halve 20 = 10. Double 10 = 20."
  }
 }

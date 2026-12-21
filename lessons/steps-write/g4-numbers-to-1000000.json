@@ -78,8 +78,7 @@
   "goal": "We find: the value of the 4 in 245,812.",
   "steps": [
    "Write 245,812 in a place value chart.",
-   "The 4 is in the ten thousands place.",
-   "4 ten thousands is 40,000.",
+   "Ring the 4. It is in the ten thousands place.",
    "So the 4 is worth 40,000."
   ],
   "why": "The 4 is in the ten thousands place, so it is worth 4 ten thousands.",
@@ -223,9 +222,9 @@
  "wedo-4": {
   "goal": "We find: the missing part of 124,306.",
   "steps": [
-   "Write 124,306 in a place value chart.",
-   "The 2 is in the ten thousands: 2 ten thousands is 20,000.",
-   "So 124,306 = 100,000 + 20,000 + 4,000 + 300 + 6."
+   "Write 124,306 in a place value chart. The given parts are gray.",
+   "The 2 has no part given. It is in the ten thousands place.",
+   "So the missing part is 20,000: 124,306 = 100,000 + 20,000 + 4,000 + 300 + 6."
   ],
   "why": "Each digit is worth its place: 2 ten thousands.",
   "say": [

@@ -2,8 +2,8 @@
  "exit-0": {
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
-   "5/6 and 2/6: both sixths, same size parts.",
-   "5 parts is more than 2 parts. 5/6 > 2/6.",
+   "5/6 and 2/6: both sixths, same-size parts.",
+   "5 parts is more than 2 parts. 5/6 is greater.",
    "3/7 and 3/7: the same fraction. They are equal.",
    "So 5/6 > 2/6, and 3/7 = 3/7."
   ],
@@ -38,14 +38,14 @@
   "goal": "We decide: < or > for 5/7 and 2/7.",
   "steps": [
    "Check: the bars are the same length.",
-   "Both are sevenths: same size parts.",
+   "Both are sevenths: same-size parts.",
    "Compare the numerators: 5 is more than 2.",
    "So 5/7 > 2/7: 5/7 is greater than 2/7."
   ],
   "why": "The parts are the same size, and 5 sevenths is more parts than 2 sevenths.",
   "say": [
    "Both are sevenths:",
-   "same size parts.",
+   "same-size parts.",
    "5 sevenths is greater",
    "than 2 sevenths."
   ],
@@ -72,7 +72,7 @@
  "ido-2": {
   "goal": "We find: the order of the ninths from smallest to greatest.",
   "steps": [
-   "All the fractions are ninths: same size parts.",
+   "All the fractions are ninths: same-size parts.",
    "Order the numerators, smallest first: 1, 3, 5, 8.",
    "Write each numerator over 9 in that order.",
    "So the order is 1/9, 3/9, 5/9, 8/9."
@@ -80,7 +80,7 @@
   "why": "All are ninths, so fewer parts means a smaller fraction: 1, then 3, 5 and 8 ninths.",
   "say": [
    "All are ninths:",
-   "same size parts.",
+   "same-size parts.",
    "I order the numerators."
   ],
   "answer": "From smallest to greatest: 1/9, 3/9, 5/9, 8/9."
@@ -119,14 +119,14 @@
  "wedo-0": {
   "goal": "We decide: < or > for 3/10 and 7/10.",
   "steps": [
-   "Both are tenths: same size parts.",
+   "Both are tenths: same-size parts.",
    "Compare the numerators: 3 is less than 7.",
    "So 3/10 < 7/10: 3/10 is less than 7/10."
   ],
   "why": "The parts are the same size, and 3 tenths is fewer parts than 7 tenths.",
   "say": [
    "Both are tenths:",
-   "same size parts.",
+   "same-size parts.",
    "3 tenths is less",
    "than 7 tenths."
   ],
@@ -186,14 +186,14 @@
  "youdo-0": {
   "goal": "We decide: < or > for 5/8 and 3/8.",
   "steps": [
-   "Both are eighths: same size parts.",
+   "Both are eighths: same-size parts.",
    "Compare the numerators: 5 is more than 3.",
    "So 5/8 > 3/8: 5/8 is greater than 3/8."
   ],
   "why": "The parts are the same size, and 5 eighths is more parts than 3 eighths.",
   "say": [
    "Both are eighths:",
-   "same size parts.",
+   "same-size parts.",
    "5 eighths is greater",
    "than 3 eighths."
   ],
@@ -202,14 +202,14 @@
  "youdo-1": {
   "goal": "We decide: < or > for 2/6 and 5/6.",
   "steps": [
-   "Both are sixths: same size parts.",
+   "Both are sixths: same-size parts.",
    "Compare the numerators: 2 is less than 5.",
    "So 2/6 < 5/6: 2/6 is less than 5/6."
   ],
   "why": "The parts are the same size, and 2 sixths is fewer parts than 5 sixths.",
   "say": [
    "Both are sixths:",
-   "same size parts.",
+   "same-size parts.",
    "2 sixths is less",
    "than 5 sixths."
   ],
@@ -218,8 +218,8 @@
  "youdo-2": {
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
-   "3/6 and 4/6: both sixths, same size parts.",
-   "3 parts is less than 4 parts. 3/6 < 4/6.",
+   "3/6 and 4/6: both sixths, same-size parts.",
+   "3 parts is less than 4 parts. 3/6 is less.",
    "5/8 and 5/8: the same fraction. They are equal.",
    "So 3/6 < 4/6, and 5/8 = 5/8."
   ],
@@ -253,9 +253,9 @@
   "goal": "We decide: < or > for each pair with the same numerator.",
   "steps": [
    "4/6 and 4/10: same numerator, 4 parts each.",
-   "Sixths are bigger parts than tenths. 4/6 > 4/10.",
+   "Sixths are bigger parts than tenths. 4/6 is greater.",
    "4/12 and 4/9: same numerator, 4 parts each.",
-   "Twelfths are smaller parts than ninths. 4/12 < 4/9.",
+   "Twelfths are smaller parts than ninths. 4/12 is less.",
    "So 4/6 > 4/10, and 4/12 < 4/9."
   ],
   "why": "With the same numerator, more equal parts means smaller parts: tenths are smaller than sixths, and twelfths are smaller than ninths.",
@@ -269,7 +269,7 @@
  "youdo-5": {
   "goal": "We find: the order of the ninths from smallest to greatest.",
   "steps": [
-   "All the fractions are ninths: same size parts.",
+   "All the fractions are ninths: same-size parts.",
    "Order the numerators, smallest first: 1, 2, 4, 7.",
    "Write each numerator over 9 in that order.",
    "So the order is 1/9, 2/9, 4/9, 7/9."

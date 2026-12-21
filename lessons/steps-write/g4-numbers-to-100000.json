@@ -81,11 +81,11 @@
  "exit-0": {
   "goal": "We find: 58,036 in words and the value of the 5.",
   "steps": [
-   "The 5 is in the ten thousands: it is worth 50,000.",
    "Split 58,036 at the comma: 58 and 036.",
    "58 is fifty-eight: say thousand.",
    "036 is thirty-six.",
-   "So 58,036 is fifty-eight thousand, thirty-six."
+   "The 5 is in the ten thousands place.",
+   "So 58,036 is fifty-eight thousand, thirty-six. The 5 is worth 50,000."
   ],
   "why": "Read each group of 3, then say its name.",
   "say": [
@@ -117,9 +117,9 @@
   "goal": "We find: the number shown and its name in words.",
   "steps": [
    "Count each place: 3 ten thousands, 6 thousands, 8 hundreds, 4 tens, 7 ones.",
-   "Write 36,847.",
-   "Read 36, say thousand, then read 847.",
-   "So 36,847 is thirty-six thousand, eight hundred forty-seven."
+   "Write the digits in their places. Put the comma after the thousands.",
+   "Read the thousands group, say thousand. Then read the ones group.",
+   "So the number is 36,847: thirty-six thousand, eight hundred forty-seven."
   ],
   "why": "The comma splits the thousands from the ones.",
   "say": [
@@ -165,9 +165,9 @@
  "wedo-1": {
   "goal": "We find: the missing part of 65,048.",
   "steps": [
-   "Write 65,048 in a place value chart.",
-   "The 5 is in the thousands: 5 thousands is 5,000.",
-   "So 65,048 = 60,000 + 5,000 + 40 + 8."
+   "Write 65,048 in a place value chart. The given parts are gray.",
+   "The 5 has no part given. It is in the thousands place.",
+   "So the missing part is 5,000: 65,048 = 60,000 + 5,000 + 40 + 8."
   ],
   "why": "Each digit is worth its place: 5 thousands.",
   "say": [
@@ -276,9 +276,9 @@
  "youdo-4": {
   "goal": "We find: the missing part of 52,306.",
   "steps": [
-   "Write 52,306 in a place value chart.",
-   "The 3 is in the hundreds: 3 hundreds is 300.",
-   "So 52,306 = 50,000 + 2,000 + 300 + 6."
+   "Write 52,306 in a place value chart. The given parts are gray.",
+   "The 3 has no part given. It is in the hundreds place.",
+   "So the missing part is 300: 52,306 = 50,000 + 2,000 + 300 + 6."
   ],
   "why": "Each digit is worth its place: 3 hundreds.",
   "say": [
@@ -370,7 +370,7 @@
   "goal": "We decide: which is greater, 1/3 or 1/5.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
-   "Shade 1 part of each bar.",
+   "Shade 1 part on each bar.",
    "The more parts in a whole, the smaller each part.",
    "Thirds are bigger parts than fifths.",
    "So 1/3 is greater. Circle 1/3."

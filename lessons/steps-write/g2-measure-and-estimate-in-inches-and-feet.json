@@ -195,5 +195,20 @@
   ],
   "answer": "The spoon is 3 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the even number.",
+  "steps": [
+   "Look at the ones digit of each number. The tens are always in pairs.",
+   "7 is odd. 12 is even.",
+   "So circle 12."
+  ],
+  "why": "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd. The ones digit tells.",
+  "say": [
+   "Look at the ones digit.",
+   "Is it even?",
+   "I circle 12."
+  ],
+  "answer": "12."
  }
 }

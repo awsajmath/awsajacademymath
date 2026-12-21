@@ -78,7 +78,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: 70,000 + 500 + 9 = ?",
+  "goal": "We find: the number for 70,000 + 500 + 9.",
   "steps": [
    "70,000 is 7 ten thousands. 500 is 5 hundreds. 9 is 9 ones.",
    "No thousands and tens: write 0 there.",
@@ -131,8 +131,7 @@
   "goal": "We find: the value of the 3 in 231,465.",
   "steps": [
    "Write 231,465 in a place value chart.",
-   "The 3 is in the ten thousands place.",
-   "3 ten thousands is 30,000.",
+   "Ring the 3. It is in the ten thousands place.",
    "So the 3 is worth 30,000."
   ],
   "why": "The 3 is in the ten thousands place, so it is worth 3 ten thousands.",
@@ -193,7 +192,7 @@
   "answer": "one hundred thirty-four thousand, nine hundred twenty-three"
  },
  "wedo-3": {
-  "goal": "We find: 80,000 + 2,000 + 100 + 60 + 3 = ?",
+  "goal": "We find: the number for 80,000 + 2,000 + 100 + 60 + 3.",
   "steps": [
    "80,000 is 8 ten thousands. 2,000 is 2 thousands.",
    "100 is 1 hundred. 60 is 6 tens.",
@@ -276,7 +275,7 @@
   "answer": "The missing parts are 2,000 and 10."
  },
  "youdo-3": {
-  "goal": "We find: 600,000 + 40,000 + 5,000 + 200 + 7 = ?",
+  "goal": "We find: the number for 600,000 + 40,000 + 5,000 + 200 + 7.",
   "steps": [
    "600,000 is 6 hundred thousands. 40,000 is 4 ten thousands.",
    "5,000 is 5 thousands. 200 is 2 hundreds.",

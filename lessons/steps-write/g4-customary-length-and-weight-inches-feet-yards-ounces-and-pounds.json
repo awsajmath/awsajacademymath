@@ -382,6 +382,7 @@
    "More parts is greater.",
    "3/5 is less than 4/5."
   ],
-  "answer": "3/5 < 4/5 (3/5 is less than 4/5)."
+  "answer": "3/5 < 4/5 (3/5 is less than 4/5).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

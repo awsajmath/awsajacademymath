@@ -34,8 +34,7 @@
   "goal": "We find: the value of the 4 in 472,692.",
   "steps": [
    "Write 472,692 in a place value chart.",
-   "The 4 is in the hundred thousands place.",
-   "4 hundred thousands is 400,000.",
+   "Ring the 4. It is in the hundred thousands place.",
    "So the 4 is worth 400,000."
   ],
   "why": "The 4 is in the hundred thousands place, so it is worth 4 hundred thousands.",
@@ -84,9 +83,9 @@
  "ido-1": {
   "goal": "We find: the missing part of 503,962.",
   "steps": [
-   "Write 503,962 in a place value chart.",
-   "The 3 is in the thousands: 3 thousands is 3,000.",
-   "So 503,962 = 500,000 + 3,000 + 900 + 60 + 2."
+   "Write 503,962 in a place value chart. The given parts are gray.",
+   "The 3 has no part given. It is in the thousands place.",
+   "So the missing part is 3,000: 503,962 = 500,000 + 3,000 + 900 + 60 + 2."
   ],
   "why": "Each digit is worth its place: 3 thousands.",
   "say": [
@@ -99,9 +98,9 @@
  "pre-1": {
   "goal": "We find: the missing part of 42,305.",
   "steps": [
-   "Write 42,305 in a place value chart.",
-   "The 2 is in the thousands: 2 thousands is 2,000.",
-   "So 42,305 = 40,000 + 2,000 + 300 + 5."
+   "Write 42,305 in a place value chart. The given parts are gray.",
+   "The 2 has no part given. It is in the thousands place.",
+   "So the missing part is 2,000: 42,305 = 40,000 + 2,000 + 300 + 5."
   ],
   "why": "Each digit is worth its place: 2 thousands.",
   "say": [
@@ -115,8 +114,7 @@
   "goal": "We find: the value of the 3 in 42,305.",
   "steps": [
    "Write 42,305 in a place value chart.",
-   "The 3 is in the hundreds place.",
-   "3 hundreds is 300.",
+   "Ring the 3. It is in the hundreds place.",
    "So the 3 is worth 300."
   ],
   "why": "The 3 is in the hundreds place, so it is worth 3 hundreds.",
@@ -259,8 +257,7 @@
   "goal": "We find: the value of the 9 in 591,036.",
   "steps": [
    "Write 591,036 in a place value chart.",
-   "The 9 is in the ten thousands place.",
-   "9 ten thousands is 90,000.",
+   "Ring the 9. It is in the ten thousands place.",
    "So the 9 is worth 90,000."
   ],
   "why": "The 9 is in the ten thousands place, so it is worth 9 ten thousands.",

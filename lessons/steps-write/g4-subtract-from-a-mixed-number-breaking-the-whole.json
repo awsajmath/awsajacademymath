@@ -87,10 +87,10 @@
   "steps": [
    "3 1/4 is 3 wholes and 1 fourth.",
    "Split each fourth into 2: 1/4 = 2/8.",
-   "2 eighths is not enough to take away 7 eighths.",
+   "2 eighths are not enough to take away 7 eighths.",
    "Exchange 1 whole for 8 eighths: 2 wholes and 10 eighths.",
    "Cross out 7 eighths: 10 − 7 = 3 eighths left.",
-   "So 2 3/8 bags of sugar are left."
+   "So 3 1/4 − 7/8 = 2 3/8. 2 3/8 bags of sugar are left."
   ],
   "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
   "say": [
@@ -106,7 +106,7 @@
   "steps": [
    "2 1/5 is 2 wholes and 1 fifth.",
    "Split each fifth into 2: 1/5 = 2/10.",
-   "2 tenths is not enough to take away 7 tenths.",
+   "2 tenths are not enough to take away 7 tenths.",
    "Exchange 1 whole for 10 tenths: 1 whole and 12 tenths.",
    "Cross out 7 tenths: 12 − 7 = 5 tenths left.",
    "So 2 1/5 − 7/10 = 1 5/10."
@@ -159,7 +159,7 @@
   "steps": [
    "4 1/3 is 4 wholes and 1 third.",
    "Split each third into 2: 1/3 = 2/6.",
-   "2 sixths is not enough to take away 5 sixths.",
+   "2 sixths are not enough to take away 5 sixths.",
    "Exchange 1 whole for 6 sixths: 3 wholes and 8 sixths.",
    "Cross out 5 sixths: 8 − 5 = 3 sixths left.",
    "So 4 1/3 − 5/6 = 3 3/6."
@@ -228,10 +228,10 @@
   "steps": [
    "2 3/10 is 2 wholes and 3 tenths.",
    "Split each fifth into 2: 4/5 = 8/10.",
-   "3 tenths is not enough to take away 8 tenths.",
+   "3 tenths are not enough to take away 8 tenths.",
    "Exchange 1 whole for 10 tenths: 1 whole and 13 tenths.",
    "Cross out 8 tenths: 13 − 8 = 5 tenths left.",
-   "So 1 5/10 l of juice is left."
+   "So 2 3/10 − 4/5 = 1 5/10. 1 5/10 l of juice is left."
   ],
   "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
   "say": [
@@ -246,7 +246,7 @@
   "steps": [
    "6 1/3 is 6 wholes and 1 third.",
    "Split each third into 3: 1/3 = 3/9.",
-   "3 ninths is not enough to take away 5 ninths.",
+   "3 ninths are not enough to take away 5 ninths.",
    "Exchange 1 whole for 9 ninths: 5 wholes and 12 ninths.",
    "Cross out 5 ninths: 12 − 5 = 7 ninths left.",
    "So 6 1/3 − 5/9 = 5 7/9."
@@ -278,7 +278,7 @@
   "goal": "We find: 2 1/4 − 5/12.",
   "steps": [
    "Split each fourth into 3: 1/4 = 3/12.",
-   "3 twelfths is not enough to take away 5 twelfths.",
+   "3 twelfths are not enough to take away 5 twelfths.",
    "Exchange 1 whole for 12 twelfths: 1 whole and 15 twelfths.",
    "Cross out 5 twelfths: 15 − 5 = 10 twelfths left.",
    "So 2 1/4 − 5/12 = 1 10/12. It is not impossible."
@@ -295,7 +295,7 @@
   "goal": "We find: 4 2/5 − 3/5.",
   "steps": [
    "4 2/5 is 4 wholes and 2 fifths.",
-   "2 fifths is not enough to take away 3 fifths.",
+   "2 fifths are not enough to take away 3 fifths.",
    "Exchange 1 whole for 5 fifths: 3 wholes and 7 fifths.",
    "Cross out 3 fifths: 7 − 3 = 4 fifths left.",
    "So 4 2/5 − 3/5 = 3 4/5. Circle 3 4/5."

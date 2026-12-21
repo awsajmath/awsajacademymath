@@ -22,9 +22,7 @@
   "steps": [
    "All the numerators (top numbers) are 1.",
    "Most equal parts means smallest part.",
-   "Smallest: 1/9. It has the most parts.",
-   "Next: 1/7, then 1/3.",
-   "Greatest: 1/2. It has the fewest parts.",
+   "Order the denominators, greatest first: 9, 7, 3, 2.",
    "So the order is 1/9, 1/7, 1/3, 1/2."
   ],
   "why": "Ninths are the smallest parts and halves are the biggest, so 1/9 is first and 1/2 is last.",
@@ -104,7 +102,7 @@
   "steps": [
    "Check: the 2 bars are the same length.",
    "Sevenths: 7 parts. Fifths: 5 parts.",
-   "Point to the smaller shaded part: 1/7.",
+   "Look at 1 shaded part on each bar. Sevenths are smaller parts.",
    "So 1/7 < 1/5."
   ],
   "why": "The same whole cut into 7 parts makes smaller parts than 5 parts, so 1/7 is less than 1/5.",
@@ -152,9 +150,7 @@
   "steps": [
    "All the numerators (top numbers) are 1.",
    "Fewer parts means bigger parts.",
-   "Greatest: 1/2. It has the fewest parts.",
-   "Next: 1/4, then 1/6.",
-   "Smallest: 1/10. It has the most parts.",
+   "Order the denominators, smallest first: 2, 4, 6, 10.",
    "So the order is 1/2, 1/4, 1/6, 1/10."
   ],
   "why": "Halves are the biggest parts and tenths are the smallest, so 1/2 is first and 1/10 is last.",
@@ -216,12 +212,12 @@
   "goal": "We decide: which fraction is greater, 1/12 or 1/11.",
   "steps": [
    "Compare the denominators (bottom numbers): 12 and 11.",
-   "12 parts are smaller than 11 parts of the same whole.",
+   "Twelfths are smaller parts than elevenths.",
    "So circle 1/11."
   ],
   "why": "Elevenths are a little bigger than twelfths, so 1/11 is the greater fraction.",
   "say": [
-   "12 parts are smaller than 11 parts.",
+   "Twelfths are smaller parts.",
    "1/11 is greater than 1/12."
   ],
   "answer": "1/11 is the greater fraction."
@@ -231,9 +227,7 @@
   "steps": [
    "All the numerators (top numbers) are 1.",
    "Most equal parts means smallest part.",
-   "Smallest: 1/9. It has the most parts.",
-   "Next: 1/7, then 1/5.",
-   "Greatest: 1/2. It has the fewest parts.",
+   "Order the denominators, greatest first: 9, 7, 5, 2.",
    "So the order is 1/9, 1/7, 1/5, 1/2."
   ],
   "why": "Ninths are the smallest parts and halves are the biggest, so 1/9 is first and 1/2 is last.",

@@ -248,8 +248,8 @@
   "goal": "We decide: is the ten frame full? How many more make 10.",
   "steps": [
    "Touch each space, 1 at a time.",
-   "1 space has no dot. The frame is not full.",
-   "The empty space needs 1 more dot.",
+   "Look for a space with no dot.",
+   "Count the empty spaces. Each one needs 1 more dot.",
    "So no, it is not full. 1 more makes 10."
   ],
   "why": "9 is not full, and 1 more fills the frame: 10.",
@@ -284,7 +284,7 @@
    "Touch each space, 1 at a time.",
    "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8.",
    "2 spaces have no dot.",
-   "So no, the ten frame is not full. Circle no."
+   "So no, the ten frame is not full. There are 8."
   ],
   "why": "There are only 8 counters, and empty spaces mean not full.",
   "say": [
@@ -292,7 +292,7 @@
    "It is not full.",
    "I circle no."
   ],
-  "answer": "No, it is not full. There are 8.",
+  "answer": "No, the ten frame is not full. There are 8.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
@@ -318,7 +318,7 @@
    "Touch each space, 1 at a time.",
    "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
    "1 space has no dot.",
-   "So no, the ten frame is not full. Circle no."
+   "So no, the ten frame is not full. There are 9."
   ],
   "why": "There are only 9 counters, and an empty space means not full.",
   "say": [
@@ -326,7 +326,7 @@
    "It is not full.",
    "I circle no."
   ],
-  "answer": "No, it is not full. There are 9.",
+  "answer": "No, the ten frame is not full. There are 9.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {

@@ -272,7 +272,7 @@
   "answer": "5 4/5 + 2 1/3 = 8 2/15."
  },
  "youdo-5": {
-  "goal": "We find: the total distance Ali walks, 1 3/4 + 2 1/3 km.",
+  "goal": "We find: the total distance Ali walks.",
   "steps": [
    "Make the denominators the same: 12.",
    "3/4 = 9/12 and 1/3 = 4/12.",

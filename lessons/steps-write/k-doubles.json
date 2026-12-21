@@ -67,14 +67,14 @@
   "goal": "We find: double 3, and 3 + 3.",
   "steps": [
    "Double 3 means 3 and 3 more.",
-   "Draw a double ten frame: 3 on top, 3 below.",
-   "Count all the dots: 1, 2, 3, 4, 5, 6.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
    "So double 3 is 6, and 3 + 3 = 6."
   ],
   "why": "Double means the same again: 3 and 3 more.",
   "say": [
    "3 on top, 3 below.",
-   "I count all the dots.",
+   "I count on from 3.",
    "3 + 3 = 6."
   ],
   "answer": "Double 3 is 6. 3 + 3 = 6.",
@@ -83,14 +83,14 @@
  "exit-1": {
   "goal": "We find: the number that doubles to make 8.",
   "steps": [
-   "Draw a bar for 8. Split it into 2 equal parts.",
-   "Share 8 into 2 equal groups. 4 in each.",
-   "Check: double 4 is 4 + 4 = 8.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 8 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
    "So double 4 is 8. The number is 4."
   ],
-  "why": "Doubling 4 gives 8, so 8 shared into 2 equal parts is 4 each.",
+  "why": "Double means 2 equal parts, and 1 part of 8 is the number. Check: double 4 is 4 + 4 = 8.",
   "say": [
-   "I share 8 into 2.",
+   "Share 8 into 2 parts.",
    "4 in each part.",
    "Double 4 is 8."
   ],
@@ -99,14 +99,14 @@
  "youdo-2": {
   "goal": "We find: the number that doubles to make 4.",
   "steps": [
-   "Draw a bar for 4. Split it into 2 equal parts.",
-   "Share 4 into 2 equal groups. 2 in each.",
-   "Check: double 2 is 2 + 2 = 4.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 4 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
    "So double 2 is 4. The number is 2."
   ],
-  "why": "Doubling 2 gives 4, so 4 shared into 2 equal parts is 2 each.",
+  "why": "Double means 2 equal parts, and 1 part of 4 is the number. Check: double 2 is 2 + 2 = 4.",
   "say": [
-   "I share 4 into 2.",
+   "Share 4 into 2 parts.",
    "2 in each part.",
    "Double 2 is 4."
   ],
@@ -115,14 +115,14 @@
  "youdo-4": {
   "goal": "We find: the number that doubles to make 10.",
   "steps": [
-   "Draw a bar for 10. Split it into 2 equal parts.",
-   "Share 10 into 2 equal groups. 5 in each.",
-   "Check: double 5 is 5 + 5 = 10.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 10 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
    "So double 5 is 10. The number is 5."
   ],
-  "why": "Doubling 5 gives 10, so 10 shared into 2 equal parts is 5 each.",
+  "why": "Double means 2 equal parts, and 1 part of 10 is the number. Check: double 5 is 5 + 5 = 10.",
   "say": [
-   "I share 10 into 2.",
+   "Share 10 into 2 parts.",
    "5 in each part.",
    "Double 5 is 10."
   ],
@@ -132,14 +132,14 @@
   "goal": "We find: double 5, and 5 + 5.",
   "steps": [
    "Double 5 means 5 and 5 more.",
-   "Draw a double ten frame: 5 on top, 5 below.",
-   "Count 5 on top. Count on below: 6, 7, 8, 9, 10.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
    "So double 5 is 10, and 5 + 5 = 10."
   ],
   "why": "Double means the same again: 5 and 5 more.",
   "say": [
    "5 on top, 5 below.",
-   "I count all the dots.",
+   "I count on from 5.",
    "5 + 5 = 10."
   ],
   "answer": "Double 5 is 10. 5 + 5 = 10."
@@ -148,14 +148,14 @@
   "goal": "We find: double 4.",
   "steps": [
    "Double 4 means 4 and 4 more.",
-   "Draw a double ten frame: 4 on top, 4 below.",
-   "Count 4 on top. Count on below: 5, 6, 7, 8.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
    "So double 4 is 8."
   ],
   "why": "Double means the same again: 4 and 4 more.",
   "say": [
    "4 on top, 4 below.",
-   "I count all the dots.",
+   "I count on from 4.",
    "Double 4 is 8."
   ],
   "answer": "Double 4 is 8."
@@ -164,14 +164,14 @@
   "goal": "We find: double 2.",
   "steps": [
    "Double 2 means 2 and 2 more.",
-   "Draw a double ten frame: 2 on top, 2 below.",
-   "Count all the dots: 1, 2, 3, 4.",
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "Count the top row: 2. Count on along the bottom row: 3, 4.",
    "So double 2 is 4."
   ],
   "why": "Double means the same again: 2 and 2 more.",
   "say": [
    "2 on top, 2 below.",
-   "I count all the dots.",
+   "I count on from 2.",
    "Double 2 is 4."
   ],
   "answer": "Double 2 is 4."
@@ -180,14 +180,14 @@
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 means 3 and 3 more.",
-   "Draw 3 counters on top. Draw 3 below.",
-   "Count all the dots: 1, 2, 3, 4, 5, 6.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
    "So double 3 is 6."
   ],
   "why": "Double means the same again: 3 and 3 more.",
   "say": [
    "3 on top, 3 below.",
-   "I count all the dots.",
+   "I count on from 3.",
    "Double 3 is 6."
   ],
   "answer": "Double 3 is 6."
@@ -196,16 +196,32 @@
   "goal": "We find: double 1.",
   "steps": [
    "Double 1 means 1 and 1 more.",
-   "Draw a double ten frame: 1 on top, 1 below.",
-   "Count all the dots: 1, 2.",
+   "Draw a ten frame. Draw 1 dot on top and 1 below.",
+   "Count the top row: 1. Count on along the bottom row: 2.",
    "So double 1 is 2."
   ],
   "why": "Double means the same again: 1 and 1 more.",
   "say": [
    "1 on top, 1 below.",
-   "I count all the dots.",
+   "I count on from 1.",
    "Double 1 is 2."
   ],
   "answer": "Double 1 is 2."
+ },
+ "youdo-3": {
+  "goal": "We find: double 0.",
+  "steps": [
+   "Double 0 means 0 and 0 more.",
+   "Draw a ten frame. Draw 0 dots on top and 0 below.",
+   "Look at the frame. It is still empty.",
+   "So double 0 is 0."
+  ],
+  "why": "Double means the same again. 0 and 0 more is still nothing.",
+  "say": [
+   "0 and 0 more.",
+   "The frame is empty.",
+   "Double 0 is 0."
+  ],
+  "answer": "Double 0 is 0."
  }
 }

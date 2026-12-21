@@ -256,17 +256,18 @@
  "youdo-3": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "The full frame is 10.",
-   "Count on the counters from 10.",
-   "So 10 and 1 more is 11."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11.",
+   "1 ten and 1 one. Write the ten first, then the ones.",
+   "So the number is 11."
   ],
-  "why": "1 ten is 10. 1 more one makes 11.",
+  "why": "1 full ten frame is 10, and 1 more make 11.",
   "say": [
-   "The full frame is 10.",
-   "Then count on the ones.",
-   "10 and 1 more is 11."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 1 one: 11."
   ],
-  "answer": "10 and 1 more is 11.",
+  "answer": "11",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
@@ -302,20 +303,20 @@
   "answer": "Draw 2 counters in the second frame. 12 has 1 ten and 2 ones."
  },
  "youdo-7": {
-  "goal": "We find: how many beads?",
+  "goal": "We find: how many beads.",
   "steps": [
-   "The 10 red beads are 1 ten.",
-   "Count on the white beads from 10.",
-   "Write 1 for the ten, then the ones digit.",
+   "The 10 red beads are 1 ten: say 10.",
+   "Count on the white beads: 11.",
+   "1 ten and 1 one. Write the ten first, then the ones.",
    "So there are 11 beads."
   ],
-  "why": "10 and 1 more is 11.",
+  "why": "10 red beads and 1 more make 11.",
   "say": [
    "10 red beads: 1 ten.",
    "Count on the white beads.",
    "There are 11 beads."
   ],
-  "answer": "There are 11 beads.",
+  "answer": "11",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-9": {

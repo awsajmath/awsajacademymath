@@ -373,15 +373,15 @@
   "goal": "We find: 3 − 1 1/8.",
   "steps": [
    "3 is 3 wholes.",
-   "Cross out 1 whole: 3 − 1 = 2 wholes left.",
-   "Exchange 1 whole for 8 eighths: 1 whole and 8 eighths.",
+   "Exchange 1 whole for 8 eighths: 2 wholes and 8 eighths.",
+   "Cross out 1 whole: 2 − 1 = 1 whole left.",
    "Cross out 1 eighth: 8 − 1 = 7 eighths left.",
    "So 3 − 1 1/8 = 1 7/8."
   ],
   "why": "1 whole is 8 eighths, so we can take 1 eighth from it.",
   "say": [
    "1 whole is 8 eighths.",
-   "3 − 1 = 2.",
+   "2 − 1 = 1.",
    "8 − 1 = 7 eighths."
   ],
   "answer": "1 7/8"

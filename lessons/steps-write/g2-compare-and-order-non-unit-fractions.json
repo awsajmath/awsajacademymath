@@ -52,8 +52,8 @@
   "goal": "We decide: < or > to compare 3/8 and 3/5.",
   "steps": [
    "Same numerator (top number): 3 parts each.",
-   "Eighths are smaller parts than fifths.",
    "Look at the size of one part on each bar.",
+   "Eighths are smaller parts than fifths.",
    "So 3/8 < 3/5."
   ],
   "why": "Both have 3 parts, but eighths are smaller parts than fifths, so 3/8 is less.",

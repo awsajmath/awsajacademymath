@@ -71,14 +71,15 @@
   "goal": "We find: double 9.",
   "steps": [
    "Double 9 is 9 + 9.",
-   "Count 9 dots, then 9 more: 18.",
+   "Make 10: 9 + 1 = 10.",
+   "Then add the other 8: 10 + 8.",
    "So double 9 is 18."
   ],
   "why": "Double means the same number again: 9 and 9 more.",
   "say": [
    "Double 9 is 9 + 9.",
-   "9 and 9 more.",
-   "Double 9 is 18."
+   "9 and 1 make 10.",
+   "Then 8 more."
   ],
   "answer": "Double 9 is 18."
  },

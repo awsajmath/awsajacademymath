@@ -113,18 +113,18 @@
  "ido-1": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "A full frame is 10.",
-   "Count the counters in the next frame.",
-   "Count on those ones from 10.",
-   "So 1 ten and 8 ones is 18."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "1 ten and 8 ones. Write the ten first, then the ones.",
+   "So the number is 18."
   ],
-  "why": "10 and 8 more is 18.",
+  "why": "1 full ten frame is 10, and 8 more make 18.",
   "say": [
-   "A full frame is 10.",
-   "Count on the ones.",
-   "1 ten and 8 ones is 18."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 8 ones: 18."
   ],
-  "answer": "1 ten and 8 ones is 18.",
+  "answer": "18",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
@@ -145,37 +145,37 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
-  "goal": "We find: 10 + ? = ?",
+  "goal": "We find: the number sentence for the 2 ten frames.",
   "steps": [
-   "The full frame is 10. Write 10.",
-   "Count the ones in the next frame. Write that number.",
-   "Count on from 10 for the total.",
+   "The full frame is 10.",
+   "Count the dots in the next frame: 7 ones.",
+   "Count on from 10: 11, 12, 13, 14, 15, 16, 17.",
    "So 10 + 7 = 17."
   ],
-  "why": "1 ten and 7 ones is 17.",
+  "why": "1 full ten frame and 7 ones make 17.",
   "say": [
    "The full frame is 10.",
-   "Count the ones.",
+   "7 more ones.",
    "10 + 7 = 17."
   ],
-  "answer": "10 + 7 = 17.",
+  "answer": "10 + 7 = 17",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
-  "goal": "We find: how many beads?",
+  "goal": "We find: how many beads.",
   "steps": [
-   "The 10 red beads are 1 ten.",
-   "Count on the white beads from 10.",
-   "Write 1 for the ten, then the ones digit.",
+   "The 10 red beads are 1 ten: say 10.",
+   "Count on the white beads: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "1 ten and 8 ones. Write the ten first, then the ones.",
    "So there are 18 beads."
   ],
-  "why": "10 and 8 more is 18.",
+  "why": "10 red beads and 8 more make 18.",
   "say": [
    "10 red beads: 1 ten.",
    "Count on the white beads.",
    "There are 18 beads."
   ],
-  "answer": "There are 18 beads.",
+  "answer": "18",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
@@ -263,17 +263,18 @@
  "youdo-3": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "The full frame is 10.",
-   "Count on the counters from 10.",
-   "So 10 and 7 more is 17."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16, 17.",
+   "1 ten and 7 ones. Write the ten first, then the ones.",
+   "So the number is 17."
   ],
-  "why": "1 ten is 10. 7 more ones make 17.",
+  "why": "1 full ten frame is 10, and 7 more make 17.",
   "say": [
-   "The full frame is 10.",
-   "Then count on the ones.",
-   "10 and 7 more is 17."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 7 ones: 17."
   ],
-  "answer": "10 and 7 more is 17.",
+  "answer": "17",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
@@ -294,20 +295,20 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
-  "goal": "We find: 10 + ? = ?",
+  "goal": "We find: the number sentence for the 2 ten frames.",
   "steps": [
-   "The full frame is 10. Write 10.",
-   "Count the ones in the next frame. Write that number.",
-   "Count on from 10 for the total.",
+   "The full frame is 10.",
+   "Count the dots in the next frame: 9 ones.",
+   "Count on from 10: 11, 12, 13, 14, 15, 16, 17, 18, 19.",
    "So 10 + 9 = 19."
   ],
-  "why": "1 ten and 9 ones is 19.",
+  "why": "1 full ten frame and 9 ones make 19.",
   "say": [
    "The full frame is 10.",
-   "Count the ones.",
+   "9 more ones.",
    "10 + 9 = 19."
   ],
-  "answer": "10 + 9 = 19.",
+  "answer": "10 + 9 = 19",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
@@ -381,17 +382,18 @@
  "exit-1": {
   "goal": "We find: the number on the ten frames.",
   "steps": [
-   "The full frame is 10.",
-   "Count on the counters from 10.",
-   "So 10 and 8 more is 18."
+   "The full frame is 1 ten: say 10.",
+   "Count on the dots in the next frame: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "1 ten and 8 ones. Write the ten first, then the ones.",
+   "So the number is 18."
   ],
-  "why": "1 ten is 10. 8 more ones make 18.",
+  "why": "1 full ten frame is 10, and 8 more make 18.",
   "say": [
-   "The full frame is 10.",
-   "Then count on the ones.",
-   "10 and 8 more is 18."
+   "A full frame is 1 ten.",
+   "Write the ten first.",
+   "1 ten, 8 ones: 18."
   ],
-  "answer": "10 and 8 more is 18.",
+  "answer": "18",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-1": {

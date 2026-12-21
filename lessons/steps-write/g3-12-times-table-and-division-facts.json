@@ -95,18 +95,19 @@
   "answer": "7 × 2 = 14."
  },
  "pre-2": {
-  "goal": "We find: double 18 = ?",
+  "goal": "We find: double 18.",
   "steps": [
-   "Double the tens: 10 + 10 = 20.",
-   "Double the ones: 8 + 8 = 16.",
-   "20 + 16 = 36.",
+   "18 is 10 and 8.",
+   "Double 10 is 20. Double 8 is 16.",
+   "Add the two doubles: 20 + 16.",
    "So double 18 = 36."
   ],
   "why": "18 + 18 = 36.",
   "say": [
+   "18 is 10 and 8.",
    "Double 10 is 20.",
    "Double 8 is 16.",
-   "20 + 16 = 36."
+   "Add the two doubles."
   ],
   "answer": "Double 18 = 36."
  },

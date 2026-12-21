@@ -258,7 +258,7 @@
    "1 1/4 is 1 whole and 1 fourth.",
    "1 fourth is not enough to take away 3 fourths.",
    "Exchange 1 whole for 4 fourths: 4 + 1 = 5 fourths.",
-   "Cross out 3 fourths: 5 − 3 = 2 fourths.",
+   "Cross out 3 fourths. Count the fourths that are left.",
    "So 1 1/4 − 3/4 = 2/4. It is possible."
   ],
   "why": "1 whole is 4 fourths, so 1 1/4 is the same as 5/4. Then we can take away 3/4.",
