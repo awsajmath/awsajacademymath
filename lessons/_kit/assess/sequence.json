@@ -6347,33 +6347,7 @@
 "review": false
 }
 ],
-"essential": [
-{
-"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
-"name": "Add two 2-digit numbers (not across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-two-2-digit-numbers-across-a-10",
-"name": "Add two 2-digit numbers (across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-mixed-addition-and-subtraction",
-"name": "Mixed addition and subtraction",
-"ccss": [
-"1.NBT.C.4",
-"1.OA.A.1"
-],
-"review": false
-}
-]
+"essential": []
 },
 {
 "wk": "W07",
@@ -6396,22 +6370,6 @@
 "1.NBT.B.2"
 ],
 "review": true
-},
-{
-"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
-"name": "Add two 2-digit numbers (not across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-two-2-digit-numbers-across-a-10",
-"name": "Add two 2-digit numbers (across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": false
 },
 {
 "slug": "g1-numbers-to-20",
@@ -6437,22 +6395,6 @@
 "ccss": [
 "1.NBT.C.4",
 "1.NBT.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
-"name": "Add two 2-digit numbers (not across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-two-2-digit-numbers-across-a-10",
-"name": "Add two 2-digit numbers (across a 10)",
-"ccss": [
-"1.NBT.C.4"
 ],
 "review": false
 }
@@ -6495,15 +6437,6 @@
 "review": true
 },
 {
-"slug": "g1-mixed-addition-and-subtraction",
-"name": "Mixed addition and subtraction",
-"ccss": [
-"1.NBT.C.4",
-"1.OA.A.1"
-],
-"review": false
-},
-{
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
@@ -6514,15 +6447,6 @@
 }
 ],
 "priority": [
-{
-"slug": "g1-mixed-addition-and-subtraction",
-"name": "Mixed addition and subtraction",
-"ccss": [
-"1.NBT.C.4",
-"1.OA.A.1"
-],
-"review": false
-},
 {
 "slug": "g1-count-sides-on-2d-shapes",
 "name": "Count sides on 2D shapes",
@@ -8142,15 +8066,6 @@
 "block": "E",
 "standard": [
 {
-"slug": "g1-mixed-addition-and-subtraction",
-"name": "Mixed addition and subtraction",
-"ccss": [
-"1.NBT.C.4",
-"1.OA.A.1"
-],
-"review": true
-},
-{
 "slug": "g1-equal-and-unequal-parts",
 "name": "Equal and unequal parts",
 "ccss": [
@@ -8228,15 +8143,6 @@
 }
 ],
 "priority": [
-{
-"slug": "g1-mixed-addition-and-subtraction",
-"name": "Mixed addition and subtraction",
-"ccss": [
-"1.NBT.C.4",
-"1.OA.A.1"
-],
-"review": true
-},
 {
 "slug": "g1-recognise-2d-and-3d-shapes",
 "name": "Recognize 2D and 3D shapes",
@@ -8397,14 +8303,6 @@
 "1.NBT.C.6"
 ],
 "review": true
-},
-{
-"slug": "g1-add-two-2-digit-numbers-across-a-10",
-"name": "Add two 2-digit numbers (across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": true
 }
 ],
 "priority": [
@@ -8444,14 +8342,6 @@
 "name": "Temperature",
 "ccss": [],
 "review": false
-},
-{
-"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
-"name": "Add two 2-digit numbers (not across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": true
 }
 ],
 "priority": [
@@ -8597,14 +8487,6 @@
 "1.NBT.C.6"
 ],
 "review": true
-},
-{
-"slug": "g1-add-two-2-digit-numbers-across-a-10",
-"name": "Add two 2-digit numbers (across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": true
 }
 ],
 "essential": []
@@ -8650,14 +8532,6 @@
 }
 ],
 "priority": [
-{
-"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
-"name": "Add two 2-digit numbers (not across a 10)",
-"ccss": [
-"1.NBT.C.4"
-],
-"review": true
-},
 {
 "slug": "g1-compare-objects",
 "name": "Compare objects",
@@ -12814,24 +12688,6 @@
 "review": false
 },
 {
-"slug": "g3-11-times-table-and-division-facts",
-"name": "11 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-12-times-table-and-division-facts",
-"name": "12 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
 "slug": "g3-multiply-three-numbers",
 "name": "Multiply three numbers",
 "ccss": [
@@ -12844,24 +12700,6 @@
 {
 "slug": "g3-7-times-table-and-division-facts",
 "name": "7 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-11-times-table-and-division-facts",
-"name": "11 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-12-times-table-and-division-facts",
-"name": "12 times-table and division facts",
 "ccss": [
 "3.OA.B.6",
 "3.OA.C.7"
@@ -12962,24 +12800,6 @@
 ],
 "essential": [
 {
-"slug": "g3-11-times-table-and-division-facts",
-"name": "11 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-12-times-table-and-division-facts",
-"name": "12 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
 "event": "Unit post-assessment \u00b7 Multiplication and Division A"
 }
 ]
@@ -13033,15 +12853,6 @@
 "3.OA.D.8"
 ],
 "review": false
-},
-{
-"slug": "g3-11-times-table-and-division-facts",
-"name": "11 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
 },
 {
 "slug": "g3-9-times-table-and-division-facts",

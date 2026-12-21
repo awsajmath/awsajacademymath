@@ -815,22 +815,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
-       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "middle",
        "accept": [
-        "2"
+        "middle"
        ],
-       "paper_answer": "2 coins in each group",
-       "answer_full": "2 coins in each group",
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
        "points": 1,
-       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
-       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
        "model_boxes": false,
-       "answer_line": "There are ___ coins in each group.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -844,8 +844,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1186,22 +1186,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
+       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "2",
        "accept": [
-        "8"
+        "2"
        ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "paper_answer": "2 coins in each group",
+       "answer_full": "2 coins in each group",
        "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
        "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "answer_line": "There are ___ coins in each group.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1215,7 +1215,7 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
@@ -1515,22 +1515,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle equal or not equal. Explain why.",
-       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle 4 groups of 2 in the array.",
+       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "8",
        "accept": [
-        "1"
+        "8"
        ],
-       "paper_answer": "A equal",
-       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
+       "paper_answer": "Circle each column of 2",
+       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
        "points": 1,
-       "help": "Circle equal or not equal. Explain why.",
-       "read_aloud": "Circle equal or not equal. Explain why.",
+       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
        "model_boxes": false,
-       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
+       "answer_line": "2 + 2 + 2 + 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1544,8 +1544,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "ab"
+        "problem": "You Do 6",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2015,7 +2015,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2277,22 +2277,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
-       "form": "as on paper",
+       "prompt": "Circle equal or not equal. Explain why.",
+       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "paper_answer": "A equal",
+       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
        "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "help": "Circle equal or not equal. Explain why.",
+       "read_aloud": "Circle equal or not equal. Explain why.",
        "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2306,8 +2306,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 6",
-        "helper": "WR"
+        "problem": "Exit ticket 2",
+        "helper": "ab"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2645,32 +2645,16 @@
      "key": "quiz-g3-priority/w10-key.pdf",
      "html": "quiz-g3-priority/w10.html",
      "key_html": "quiz-g3-priority/w10-key.html",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "title": "12 times-table and division facts",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-7-times-table-and-division-facts",
        "id": "G3_7_times_table_and_division_facts",
        "title": "7 times-table and division facts"
-      },
-      {
-       "slug": "g3-11-times-table-and-division-facts",
-       "id": "G3_11_times_table_and_division_facts",
-       "title": "11 times-table and division facts"
-      },
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "id": "G3_12_times_table_and_division_facts",
-       "title": "12 times-table and division facts"
       }
      ],
      "gate": {
@@ -2680,14 +2664,20 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W10",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W10",
         "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W10",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -2706,16 +2696,10 @@
         "where": "quiz-g3-priority W10 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W10 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 0
      },
      "items": [
       {
@@ -2767,53 +2751,6 @@
       {
        "id": "quiz-g3-priority-w10-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide by 11.",
-       "form_prompt": "Divide by 11. 55 ÷ 11 = (a) ___ 44 ÷ 11 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4",
-       "accept": [
-        "5; 4",
-        "5, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "5; 4",
-       "points": 1,
-       "help": "Divide by 11. What numbers are missing in the number sentence?",
-       "read_aloud": "Divide by 11. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "55 ÷ 11 = ___ 44 ÷ 11 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "W10",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-priority-w10-3",
-       "n": 3,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -2845,7 +2782,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w10.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_The_3_times_table",
@@ -2865,8 +2802,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w10-4",
-       "n": 4,
+       "id": "quiz-g3-priority-w10-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 6,
@@ -5869,12 +5806,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "18",
+       "answer": "24",
        "accept": [
-        "18"
+        "24"
        ],
-       "paper_answer": "18 cm",
-       "answer_full": "18 cm",
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
        "points": 1,
        "help": "Find the perimeter.",
        "read_aloud": "Find the perimeter.",
@@ -5893,7 +5830,7 @@
         "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
         "slug": "g3-perimeter-of-rectilinear-shapes",
         "week": "W22",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "lab"
        },
        "how": "as in the lesson, no number to change",
