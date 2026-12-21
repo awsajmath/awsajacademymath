@@ -267,3 +267,12 @@ b { font-weight: 700; }
 .gopt4 .pcard b { font-size: 26px; }
 .gopt4 .pcard p { font-size: 21px; }
 .gopt4 .circ { width: 44px; height: 44px; font-size: 22px; }
+
+/* v2 (21 Dec): Required / Suggested tags, the Moving through units grid */
+.rq { align-self: flex-start; display: inline-block; font: 700 16px/1 "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; font-style: normal; border: 2px solid #8a8478; color: #5c574f; padding: 5px 9px; border-radius: 6px; margin: 6px 0 6px; }
+.rq.req { background: #1d1b18; border-color: #1d1b18; color: #fff; }
+.mv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.mv .pcard { padding: 18px 20px; }
+.mv .pcard b { font-size: 29px; }
+.mv .pcard p { font-size: 24px; }
+.thumbs.four.tight .th img { height: 360px; }

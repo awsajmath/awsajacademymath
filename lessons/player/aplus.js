@@ -1312,7 +1312,7 @@
       if (c === 'settings') settings(true);
       if (c === 'feedback') $('#fbBtn').click();
     });
-    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson')) lessonMenu(false); });
+    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson,#sbMore,#sbMoreBtn')) lessonMenu(false); });
 
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {

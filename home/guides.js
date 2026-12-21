@@ -49,7 +49,7 @@
   const HOME = null, TRACK = { p: 'track' }, ASSESS = { p: 'assess' };
   const GUIDES = {
     groups: { n: 1, title: 'Keep your groups working', tab: 'Maintaining groups', note: 'Groups and pathways can be changed any time. These are recommendations: use your judgement.', steps: [
-      ['Write your name', 'Type your name and tap your grade. Your name greets you on Home.', 'name', HOME, 'Home \u00b7 Your path step 1'],
+      ['Write your name', 'Type your name and tap your grade or grades. Your name greets you on Home.', 'name', HOME, 'Home \u00b7 Your path step 1'],
       ['Give the assessment', 'Give the strand assessment before the strand is first taught. It is required. It shows where each student starts.', 'assess', ASSESS, 'Assessments'],
       ['Make your groups', 'Look at the results for natural groups. Think about class dynamics. 1 to 3 groups is best. Whole class is fine when it works.', 'groups', TRACK, 'My Teaching'],
       ['Choose their pathway', 'Grade level for most groups. Intervention only for students more than 2 years behind AND who cannot access grade level.', 'pathway', HOME, 'Home \u00b7 Your path step 4'],
