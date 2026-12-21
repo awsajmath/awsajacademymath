@@ -1194,22 +1194,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
-       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "middle",
        "accept": [
-        "2"
+        "middle"
        ],
-       "paper_answer": "2 coins in each group",
-       "answer_full": "2 coins in each group",
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
        "points": 1,
-       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
-       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
        "model_boxes": false,
-       "answer_line": "There are ___ coins in each group.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1223,8 +1223,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W05",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3144,16 +3144,10 @@
      "html": "quiz-g3-standard/w10.html",
      "key_html": "quiz-g3-standard/w10-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "title": "12 times-table and division facts",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-multiply-and-divide-by-7",
@@ -3166,16 +3160,6 @@
        "title": "7 times-table and division facts"
       },
       {
-       "slug": "g3-11-times-table-and-division-facts",
-       "id": "G3_11_times_table_and_division_facts",
-       "title": "11 times-table and division facts"
-      },
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "id": "G3_12_times_table_and_division_facts",
-       "title": "12 times-table and division facts"
-      },
-      {
        "slug": "g3-multiply-three-numbers",
        "id": "G3_Multiply_three_numbers",
        "title": "Multiply three numbers"
@@ -3185,6 +3169,12 @@
       "fail": 0,
       "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W10",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-g3-standard W10 1",
@@ -3214,16 +3204,10 @@
         "where": "quiz-g3-standard W10 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-standard W10 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 6
+      "layout_warn": 5
      },
      "items": [
       {
@@ -3325,53 +3309,6 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide by 11.",
-       "form_prompt": "Divide by 11. 55 ÷ 11 = (a) ___ 44 ÷ 11 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4",
-       "accept": [
-        "5; 4",
-        "5, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "5; 4",
-       "points": 1,
-       "help": "Divide by 11. What numbers are missing in the number sentence?",
-       "read_aloud": "Divide by 11. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "55 ÷ 11 = ___ 44 ÷ 11 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "W10",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-standard-w10-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
         "3.OA.B.5"
        ],
        "prompt": "Work out.",
@@ -3412,8 +3349,8 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w10-5",
-       "n": 5,
+       "id": "quiz-g3-standard-w10-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -3467,8 +3404,8 @@
        }
       },
       {
-       "id": "quiz-g3-standard-w10-6",
-       "n": 6,
+       "id": "quiz-g3-standard-w10-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 6,
@@ -3922,7 +3859,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4125,40 +4062,38 @@
        "review_of": {
         "week": 10,
         "gap": 2,
-        "lesson": "G3_11_times_table_and_division_facts"
+        "lesson": "G3_Multiply_three_numbers"
        },
        "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
+        "3.OA.B.5"
        ],
-       "prompt": "Use 10 and 1.",
-       "form_prompt": "Use 10 and 1. 10 × 3 = (a) ___ 1 × 3 = (b) ___ 11 × 3 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "30; 3; 33",
+       "answer": "180",
        "accept": [
-        "30; 3; 33",
-        "30, 3, 33"
+        "180"
        ],
-       "paper_answer": "33",
-       "answer_full": "30; 3; 33",
+       "paper_answer": "180",
+       "answer_full": "180 (3 × 6 = 18, 18 × 10 = 180)",
        "points": 1,
-       "help": "Use 10 and 1. What numbers are missing in the number sentence?",
-       "read_aloud": "Use 10 and 1. What numbers are missing in the number sentence?",
+       "help": "Work out.",
+       "read_aloud": "Work out.",
        "model_boxes": false,
-       "answer_line": "10 × 3 = ___ 1 × 3 = ___ 11 × 3 = ___",
+       "answer_line": "3 × 6 × 10 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "slug": "g3-multiply-three-numbers",
         "week": "W10",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -4673,38 +4608,38 @@
        "review_of": {
         "week": 10,
         "gap": 4,
-        "lesson": "G3_11_times_table_and_division_facts"
+        "lesson": "G3_Multiply_and_divide_by_7"
        },
        "ccss": [
-        "3.OA.B.6",
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
        "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 6 × 11 = (a) ___ 2 × 11 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the answers. 2 × 7 = (a) ___ 10 × 7 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "66; 22",
+       "answer": "14; 70",
        "accept": [
-        "66; 22",
-        "66, 22"
+        "14; 70",
+        "14, 70"
        ],
-       "paper_answer": "22",
-       "answer_full": "66; 22",
+       "paper_answer": "70",
+       "answer_full": "14; 70",
        "points": 1,
-       "help": "Find the answers. What is 6 times 11? What is 2 times 11?",
-       "read_aloud": "Find the answers. What is 6 times 11? What is 2 times 11?",
+       "help": "Find the answers. What is 2 times 7? What is 10 times 7?",
+       "read_aloud": "Find the answers. What is 2 times 7? What is 10 times 7?",
        "model_boxes": false,
-       "answer_line": "6 × 11 = ___ 2 × 11 = ___",
+       "answer_line": "2 × 7 = ___ 10 × 7 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
+        "id": "G3_Multiply_and_divide_by_7",
+        "title": "Multiply and divide by 7",
+        "url": "/lessons/g3-multiply-and-divide-by-7/",
+        "slug": "g3-multiply-and-divide-by-7",
         "week": "W10",
         "problem": "You Do 2",
         "helper": ""
@@ -6860,7 +6795,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -6883,6 +6818,12 @@
        {
         "level": "WARN",
         "where": "quiz-g3-standard W22 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W22 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -7025,12 +6966,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "18",
+       "answer": "24",
        "accept": [
-        "18"
+        "24"
        ],
-       "paper_answer": "18 cm",
-       "answer_full": "18 cm",
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
        "points": 1,
        "help": "Find the perimeter.",
        "read_aloud": "Find the perimeter.",
@@ -7049,7 +6990,7 @@
         "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
         "slug": "g3-perimeter-of-rectilinear-shapes",
         "week": "W22",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "lab"
        },
        "how": "as in the lesson, no number to change",
@@ -7069,21 +7010,21 @@
         "3.MD.D.8"
        ],
        "prompt": "Find the missing side.",
-       "form_prompt": "Find the missing side. ___ m",
+       "form_prompt": "Find the missing side. ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "2",
        "accept": [
-        "45"
+        "2"
        ],
-       "paper_answer": "45 m",
-       "answer_full": "45 m",
+       "paper_answer": "2 cm",
+       "answer_full": "2 cm (6 − 4)",
        "points": 1,
-       "help": "Find the missing side. How many m?",
-       "read_aloud": "Find the missing side. How many m?",
+       "help": "Find the missing side. How many cm?",
+       "read_aloud": "Find the missing side. How many cm?",
        "model_boxes": false,
-       "answer_line": "___ m",
+       "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7097,14 +7038,12 @@
         "url": "/lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
         "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": "rect"
+        "problem": "Exit ticket 1",
+        "helper": "lsh"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "15": "45"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7310,11 +7249,17 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g3-standard W23 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W23 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -7349,22 +7294,22 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter of the regular triangle.",
-       "form_prompt": "Find the perimeter of the regular triangle. 7 + 7 + 7 = ___ cm",
+       "prompt": "An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?",
+       "form_prompt": "An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter? The perimeter is ___ inches.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "21",
+       "answer": "32",
        "accept": [
-        "21"
+        "32"
        ],
-       "paper_answer": "21 cm",
-       "answer_full": "21 cm",
+       "paper_answer": "32 inches",
+       "answer_full": "32 inches",
        "points": 1,
-       "help": "Find the perimeter of the regular triangle.",
-       "read_aloud": "Find the perimeter of the regular triangle.",
+       "help": "An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?",
+       "read_aloud": "An octagon has 8 equal sides. Each side is 4 inches. What is the perimeter?",
        "model_boxes": false,
-       "answer_line": "7 + 7 + 7 = ___ cm",
+       "answer_line": "The perimeter is ___ inches.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7378,7 +7323,7 @@
         "url": "/lessons/g3-perimeter-of-regular-polygons/",
         "slug": "g3-perimeter-of-regular-polygons",
         "week": "W23",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "regpoly"
        },
        "how": "as in the lesson, no number to change",
@@ -7397,22 +7342,29 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter of the triangle.",
-       "form_prompt": "Find the perimeter of the triangle. Perimeter = ___ cm",
+       "prompt": "This is a regular pentagon. Each side is 9 cm. Circle the perimeter.",
+       "form_prompt": "This is a regular pentagon. Each side is 9 cm. Circle the perimeter.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "23",
-       "accept": [
-        "23"
+       "kind": "choice",
+       "choices": [
+        "a) 9 cm",
+        "b) 36 cm",
+        "c) 45 cm",
+        "d) 54 cm"
        ],
-       "paper_answer": "5 + 9 + 9 = 23 cm",
-       "answer_full": "5 + 9 + 9 = 23 cm",
+       "answer": "c) 45 cm",
+       "accept": [
+        "c) 45 cm",
+        "c",
+        "45 cm"
+       ],
+       "paper_answer": "c) 45 cm",
+       "answer_full": "c) 45 cm",
        "points": 1,
-       "help": "Find the perimeter of the triangle.",
-       "read_aloud": "Find the perimeter of the triangle.",
+       "help": "This is a regular pentagon. Each side is 9 cm. Circle the perimeter. Is it a) 9 cm, b) 36 cm, c) 45 cm or d) 54 cm?",
+       "read_aloud": "This is a regular pentagon. Each side is 9 cm. Circle the perimeter. Is it a) 9 cm, b) 36 cm, c) 45 cm or d) 54 cm?",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "a) 9 cm b) 36 cm c) 45 cm d) 54 cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7426,16 +7378,12 @@
         "url": "/lessons/g3-perimeter-of-polygons/",
         "slug": "g3-perimeter-of-polygons",
         "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "tri"
+        "problem": "You Do 2",
+        "helper": "regpoly"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "6": "5",
-        "8": "9",
-        "22": "23"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8711,7 +8659,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -8748,6 +8696,12 @@
         "where": "quiz-g3-standard W27 4",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W27 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
@@ -8959,22 +8913,22 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter of the triangle.",
-       "form_prompt": "Find the perimeter of the triangle. Perimeter = ___ cm",
-       "form": "as on paper",
+       "prompt": "Circle the irregular polygon.",
+       "form_prompt": "Circle the irregular polygon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "22",
+       "answer": "1",
        "accept": [
-        "22"
+        "1"
        ],
-       "paper_answer": "4 + 9 + 9 = 22 cm",
-       "answer_full": "4 + 9 + 9 = 22 cm",
+       "paper_answer": "B",
+       "answer_full": "B (the angles are not equal)",
        "points": 1,
-       "help": "Find the perimeter of the triangle.",
-       "read_aloud": "Find the perimeter of the triangle.",
+       "help": "Circle the irregular polygon.",
+       "read_aloud": "Circle the irregular polygon.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8988,15 +8942,12 @@
         "url": "/lessons/g3-perimeter-of-polygons/",
         "slug": "g3-perimeter-of-polygons",
         "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "tri"
+        "problem": "You Do 3",
+        "helper": "lrow"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "6": "4",
-        "8": "9"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
