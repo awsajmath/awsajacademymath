@@ -196,7 +196,7 @@
    "Start at 0. It is the first number.",
    "The rule is add 5. Each number is 5 more than the number before.",
    "Jump + 5 from 0. Then jump + 5 again from the new number, and again.",
-   "So 0, 5, 10, 15, 20. The missing numbers are 15 and 20."
+   "So 0, 5, 10, 15, 20. The next terms are 15 and 20."
   ],
   "why": "The rule says add 5 each time. Each new number comes from the one before.",
   "say": [

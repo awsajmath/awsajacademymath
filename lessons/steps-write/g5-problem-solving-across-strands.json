@@ -183,15 +183,15 @@
   "steps": [
    "1 layer: 2 × 2 = 4 cubes.",
    "There are 2 layers. Multiply by 2: 4 × 2.",
-   "So 4 × 2 = 8. The volume is 8 cm³."
+   "So 4 × 2 = 8. The volume is 8 cubes."
   ],
   "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
    "1 layer, times the layers.",
    "2 × 2 = 4.",
-   "4 × 2 = 8 cm³."
+   "4 × 2 = 8 cubes."
   ],
-  "answer": "The volume is 8 cm³."
+  "answer": "The volume is 8 cubes."
  },
  "youdo-2": {
   "goal": "We find: the mean of 6, 8 and 10.",

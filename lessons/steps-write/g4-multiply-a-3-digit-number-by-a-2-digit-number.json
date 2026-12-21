@@ -134,12 +134,12 @@
  "ido-1": {
   "goal": "We find: an estimate, then 326 × 32.",
   "steps": [
-   "Estimate first: 300 × 30 = 9,000.",
+   "Estimate first: work out 300 × 30.",
    "Write 326 with 32 under it. Line up the ones.",
    "Ones row: 326 × 2 = 652. Exchange when you get 10 or more.",
    "Tens row: write 0 first. 326 × 30 = 9,780. Exchange when you get 10 or more.",
    "Add the 2 rows: 652 + 9,780.",
-   "So 652 + 9,780 = 10,432. 326 × 32 = 10,432. It is close to 9,000."
+   "So 300 × 30 = 9,000. 652 + 9,780 = 10,432. 326 × 32 = 10,432. It is close to the estimate."
   ],
   "why": "32 is 30 and 2. 326 × 32 is 326 × 2 plus 326 × 30.",
   "say": [

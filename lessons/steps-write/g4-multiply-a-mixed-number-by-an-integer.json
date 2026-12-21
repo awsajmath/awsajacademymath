@@ -101,10 +101,10 @@
   "steps": [
    "Partition 1 1/7 into 1 and 1/7.",
    "1 1/7 × 3 is 3 groups of 1 1/7.",
-   "Multiply the wholes: 1 × 3.",
-   "Multiply the fraction: 1/7 × 3. Put the sevenths together, bar after bar.",
-   "Add the wholes and the sevenths.",
-   "So 1 × 3 = 3 and 1/7 × 3 = 3 sevenths. 3 + 3/7 = 3 3/7. 1 1/7 × 3 = 3 3/7."
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 1/7 × 3 = 3/7.",
+   "Add the wholes and the sevenths: 3 + 3/7.",
+   "So 3 + 3/7 = 3 3/7. 1 1/7 × 3 = 3 3/7."
   ],
   "why": "1 1/7 is 1 and 1/7. We multiply each part, then add the parts.",
   "say": [
@@ -120,10 +120,10 @@
   "steps": [
    "Partition 2 1/5 into 2 and 1/5.",
    "2 1/5 × 3 is 3 groups of 2 1/5.",
-   "Multiply the wholes: 2 × 3.",
-   "Multiply the fraction: 1/5 × 3. Put the fifths together, bar after bar.",
-   "Add the wholes and the fifths.",
-   "So 2 × 3 = 6 and 1/5 × 3 = 3 fifths. 6 + 3/5 = 6 3/5. 2 1/5 × 3 = 6 3/5."
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 1/5 × 3 = 3/5.",
+   "Add the wholes and the fifths: 6 + 3/5.",
+   "So 6 + 3/5 = 6 3/5. 2 1/5 × 3 = 6 3/5."
   ],
   "why": "2 1/5 is 2 and 1/5. We multiply each part, then add the parts.",
   "say": [
@@ -155,10 +155,10 @@
   "steps": [
    "Partition 1 2/7 into 1 and 2/7.",
    "1 2/7 × 3 is 3 groups of 1 2/7.",
-   "Multiply the wholes: 1 × 3.",
-   "Multiply the fraction: 2/7 × 3. Put the sevenths together, bar after bar.",
-   "Add the wholes and the sevenths.",
-   "So 1 × 3 = 3 and 2/7 × 3 = 6 sevenths. 3 + 6/7 = 3 6/7. 1 2/7 × 3 = 3 6/7."
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 2/7 × 3 = 6/7.",
+   "Add the wholes and the sevenths: 3 + 6/7.",
+   "So 3 + 6/7 = 3 6/7. 1 2/7 × 3 = 3 6/7."
   ],
   "why": "1 2/7 is 1 and 2/7. We multiply each part, then add the parts.",
   "say": [
@@ -172,11 +172,11 @@
   "goal": "We find: 2 3/4 × 2.",
   "steps": [
    "Partition 2 3/4 into 2 and 3/4. 2 3/4 × 2 is 2 groups of 2 3/4.",
-   "Multiply the wholes: 2 × 2.",
-   "Multiply the fraction: 3/4 × 2. Put the fourths together, bar after bar.",
-   "4 fourths make 1 whole. Ring each full bar: it is 1 more whole.",
-   "Add the wholes, the full bars and the fourths left.",
-   "So 2 × 2 = 4 and 3/4 × 2 = 6/4 = 1 2/4. 4 + 1 2/4 = 5 2/4. 2 3/4 × 2 = 5 2/4."
+   "Multiply the wholes: 2 × 2 = 4.",
+   "Multiply the fraction: 3/4 × 2 = 6/4.",
+   "4 fourths make 1 whole. Ring each full bar: 6/4 = 1 2/4.",
+   "Add the wholes and the fourths: 4 + 1 2/4.",
+   "So 4 + 1 2/4 = 5 2/4. 2 3/4 × 2 = 5 2/4."
   ],
   "why": "2 3/4 is 2 and 3/4. We multiply each part, then add the parts.",
   "say": [
@@ -191,10 +191,10 @@
   "steps": [
    "Partition 1 1/6 into 1 and 1/6.",
    "1 1/6 × 4 is 4 groups of 1 1/6.",
-   "Multiply the wholes: 1 × 4.",
-   "Multiply the fraction: 1/6 × 4. Put the sixths together, bar after bar.",
-   "Add the wholes and the sixths.",
-   "So 1 × 4 = 4 and 1/6 × 4 = 4 sixths. 4 + 4/6 = 4 4/6. 1 1/6 × 4 = 4 4/6."
+   "Multiply the wholes: 1 × 4 = 4.",
+   "Multiply the fraction: 1/6 × 4 = 4/6.",
+   "Add the wholes and the sixths: 4 + 4/6.",
+   "So 4 + 4/6 = 4 4/6. 1 1/6 × 4 = 4 4/6."
   ],
   "why": "1 1/6 is 1 and 1/6. We multiply each part, then add the parts.",
   "say": [
@@ -209,10 +209,10 @@
   "steps": [
    "Partition 2 1/9 into 2 and 1/9.",
    "2 1/9 × 3 is 3 groups of 2 1/9.",
-   "Multiply the wholes: 2 × 3.",
-   "Multiply the fraction: 1/9 × 3. Put the ninths together, bar after bar.",
-   "Add the wholes and the ninths.",
-   "So 2 × 3 = 6 and 1/9 × 3 = 3 ninths. 6 + 3/9 = 6 3/9. 2 1/9 × 3 = 6 3/9."
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 1/9 × 3 = 3/9.",
+   "Add the wholes and the ninths: 6 + 3/9.",
+   "So 6 + 3/9 = 6 3/9. 2 1/9 × 3 = 6 3/9."
   ],
   "why": "2 1/9 is 2 and 1/9. We multiply each part, then add the parts.",
   "say": [
@@ -243,11 +243,11 @@
   "goal": "We find: 1 3/4 × 3.",
   "steps": [
    "Partition 1 3/4 into 1 and 3/4. 1 3/4 × 3 is 3 groups of 1 3/4.",
-   "Multiply the wholes: 1 × 3.",
-   "Multiply the fraction: 3/4 × 3. Put the fourths together, bar after bar.",
-   "4 fourths make 1 whole. Ring each full bar: it is 1 more whole.",
-   "Add the wholes, the full bars and the fourths left.",
-   "So 1 × 3 = 3 and 3/4 × 3 = 9/4 = 2 1/4. 3 + 2 1/4 = 5 1/4. 1 3/4 × 3 = 5 1/4."
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 3/4 × 3 = 9/4.",
+   "4 fourths make 1 whole. Ring each full bar: 9/4 = 2 1/4.",
+   "Add the wholes and the fourths: 3 + 2 1/4.",
+   "So 3 + 2 1/4 = 5 1/4. 1 3/4 × 3 = 5 1/4."
   ],
   "why": "1 3/4 is 1 and 3/4. We multiply each part, then add the parts.",
   "say": [
@@ -261,11 +261,11 @@
   "goal": "We find: 3 × 2 2/5.",
   "steps": [
    "Partition 2 2/5 into 2 and 2/5. 3 × 2 2/5 is 3 groups of 2 2/5.",
-   "Multiply the wholes: 2 × 3.",
-   "Multiply the fraction: 2/5 × 3. Put the fifths together, bar after bar.",
-   "5 fifths make 1 whole. Ring each full bar: it is 1 more whole.",
-   "Add the wholes, the full bars and the fifths left.",
-   "So 2 × 3 = 6 and 2/5 × 3 = 6/5 = 1 1/5. 6 + 1 1/5 = 7 1/5. 3 × 2 2/5 = 7 1/5."
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 2/5 × 3 = 6/5.",
+   "5 fifths make 1 whole. Ring each full bar: 6/5 = 1 1/5.",
+   "Add the wholes and the fifths: 6 + 1 1/5.",
+   "So 6 + 1 1/5 = 7 1/5. 3 × 2 2/5 = 7 1/5."
   ],
   "why": "2 2/5 is 2 and 2/5. We multiply each part, then add the parts.",
   "say": [
@@ -298,9 +298,9 @@
   "steps": [
    "Read the story two times.",
    "Circle 2 2/5 and 4.",
-   "Partition 2 2/5 into 2 and 2/5. 2 2/5 × 4 is 4 groups of 2 2/5.",
-   "Multiply the wholes: 2 × 4. Multiply the fraction: 2/5 × 4.",
-   "5 fifths make 1 whole. Ring each full bar: it is 1 more whole. Add the wholes, the full bars and the fifths left.",
+   "Partition 2 2/5 into 2 and 2/5. Multiply each part by 4.",
+   "Wholes: 2 × 4. Fifths: 2/5 × 4.",
+   "5 fifths make 1 whole. Add the wholes and the fifths.",
    "So 2 × 4 = 8 and 2/5 × 4 = 8/5 = 1 3/5. 8 + 1 3/5 = 9 3/5. Fatima needs 9 3/5 m of ribbon."
   ],
   "why": "2 2/5 is 2 and 2/5. We multiply each part, then add the parts.",

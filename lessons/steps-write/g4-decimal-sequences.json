@@ -347,12 +347,13 @@
    "The rule is add 0.4. Each number is 0.4 more than the number before.",
    "Check: 16.0 + 0.4 = 16.4.",
    "Make the same jump from 16.8: add 4 tenths to 8 tenths.",
-   "So 8 tenths + 4 tenths = 12 tenths. 12 tenths is 1 one and 2 tenths. 16.8 + 0.4 = 17.2."
+   "That makes 12 tenths. Exchange 10 tenths for 1 one.",
+   "So 16.8 + 0.4 = 17.2."
   ],
   "why": "The rule says add 0.4 each time. 10 tenths make 1 one.",
   "say": [
    "Add 4 tenths.",
-   "10 tenths make 1 one.",
+   "Exchange 10 tenths for 1 one.",
    "The next term is 17.2."
   ],
   "answer": "16.8 + 0.4 = 17.2 (12 tenths = 1 one and 2 tenths)."

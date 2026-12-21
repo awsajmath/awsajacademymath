@@ -152,12 +152,12 @@
  "ido-1": {
   "goal": "We find: an estimate, then 4,267 × 34.",
   "steps": [
-   "Estimate first: 4,000 × 30 = 120,000.",
+   "Estimate first: work out 4,000 × 30.",
    "Write 4,267 with 34 under it. Line up the ones.",
    "Ones row: 4,267 × 4 = 17,068. Exchange when you get 10 or more.",
    "Tens row: write 0 first. 4,267 × 30 = 128,010. Exchange when you get 10 or more.",
    "Add the 2 rows: 17,068 + 128,010.",
-   "So 17,068 + 128,010 = 145,078. 4,267 × 34 = 145,078. It is close to 120,000."
+   "So 4,000 × 30 = 120,000. 17,068 + 128,010 = 145,078. 4,267 × 34 = 145,078. It is close to the estimate."
   ],
   "why": "34 is 30 and 4. 4,267 × 34 is 4,267 × 4 plus 4,267 × 30.",
   "say": [

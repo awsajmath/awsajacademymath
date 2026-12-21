@@ -219,7 +219,7 @@
   "steps": [
    "Read the story two times.",
    "Circle 4 and 6.",
-   "Start at 4 on the thermometer line. Colder means go down.",
+   "Start at 4 on the thermometer line. Falls means go down.",
    "Jump down to 0 first: 4 jumps of 1 degree.",
    "6 is 4 and 2. Jump down 2 more, 1 at a time, below 0.",
    "So −1, −2. The new temperature is −2 °C."

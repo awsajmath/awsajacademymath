@@ -67,7 +67,7 @@
   "steps": [
    "2/9 × 4 means 4 groups of 2/9.",
    "Draw 1 bar split into 9 equal parts.",
-   "Shade 2 ninths for each group, one group after the other. Each group gets its own color.",
+   "Shade 2 ninths for each group, one group after the other. Change color for each new group.",
    "The parts are all ninths. The denominator stays 9. Count the shaded ninths.",
    "So 2 × 4 = 8 shaded ninths. 2/9 × 4 = 8/9."
   ],
@@ -85,7 +85,7 @@
   "steps": [
    "4/5 × 3 means 3 groups of 4/5.",
    "Draw bars split into 5 equal parts. Each bar is 1 whole.",
-   "Shade 4 fifths for each group, one group after the other. Each group gets its own color.",
+   "Shade 4 fifths for each group, one group after the other. Change color for each new group.",
    "The parts are all fifths. The denominator stays 5. Count the shaded fifths.",
    "5 fifths make 1 whole. Ring each full bar. Count the full bars and the fifths left.",
    "So 4 × 3 = 12 shaded fifths: 2 full bars and 2 fifths left. 4/5 × 3 = 12/5 = 2 2/5."
@@ -105,7 +105,7 @@
    "Read the story two times.",
    "Circle 2/9 and 3.",
    "2/9 × 3 means 3 groups of 2/9. Draw 1 bar split into 9 equal parts.",
-   "Shade 2 ninths for each group, one group after the other. Each group gets its own color. The parts are all ninths.",
+   "Shade 2 ninths for each group, one group after the other. Change color for each new group. The parts are all ninths.",
    "So 2 × 3 = 6 shaded ninths. 2/9 + 2/9 + 2/9 = 6/9. 2/9 × 3 = 6/9. Rashid drinks 6/9 of a jug."
   ],
   "why": "2/9 × 3 is 3 groups of 2 ninths. The parts stay ninths. We count them.",
@@ -121,7 +121,7 @@
   "steps": [
    "5/6 × 6 means 6 groups of 5/6.",
    "Draw bars split into 6 equal parts. Each bar is 1 whole.",
-   "Shade 5 sixths for each group, one group after the other. Each group gets its own color.",
+   "Shade 5 sixths for each group, one group after the other. Change color for each new group.",
    "The parts are all sixths. The denominator stays 6. Count the shaded sixths.",
    "6 sixths make 1 whole. Ring each full bar. Count the full bars.",
    "So 5 × 6 = 30 shaded sixths: 5 full bars. 5/6 × 6 = 30/6 = 5."
@@ -154,7 +154,7 @@
   "steps": [
    "3/8 × 2 means 2 groups of 3/8.",
    "Draw 1 bar split into 8 equal parts.",
-   "Shade 3 eighths for each group, one group after the other. Each group gets its own color.",
+   "Shade 3 eighths for each group, one group after the other. Change color for each new group.",
    "The parts are all eighths. The denominator stays 8. Count the shaded eighths.",
    "So 3 × 2 = 6 shaded eighths. 3/8 × 2 = 6/8."
   ],
@@ -171,7 +171,7 @@
   "steps": [
    "1/2 × 7 means 7 groups of 1/2.",
    "Draw bars split into 2 equal parts. Each bar is 1 whole.",
-   "Shade 1 half for each group, one group after the other. Each group gets its own color.",
+   "Shade 1 half for each group, one group after the other. Change color for each new group.",
    "The parts are all halves. The denominator stays 2. Count the shaded halves.",
    "2 halves make 1 whole. Ring each full bar. Count the full bars and the halves left.",
    "So 1 × 7 = 7 shaded halves: 3 full bars and 1 half left. 1/2 × 7 = 7/2 = 3 1/2."
@@ -189,7 +189,7 @@
   "steps": [
    "2/7 × 3 means 3 groups of 2/7.",
    "Draw 1 bar split into 7 equal parts.",
-   "Shade 2 sevenths for each group, one group after the other. Each group gets its own color.",
+   "Shade 2 sevenths for each group, one group after the other. Change color for each new group.",
    "The parts are all sevenths. The denominator stays 7. Count the shaded sevenths.",
    "So 2 × 3 = 6 shaded sevenths. 2/7 × 3 = 6/7."
   ],
@@ -206,7 +206,7 @@
   "steps": [
    "3/10 × 3 means 3 groups of 3/10.",
    "Draw 1 bar split into 10 equal parts.",
-   "Shade 3 tenths for each group, one group after the other. Each group gets its own color.",
+   "Shade 3 tenths for each group, one group after the other. Change color for each new group.",
    "The parts are all tenths. The denominator stays 10. Count the shaded tenths.",
    "So 3 × 3 = 9 shaded tenths. 3/10 × 3 = 9/10."
   ],
@@ -223,7 +223,7 @@
   "steps": [
    "3 × 5/8 means 3 groups of 5/8.",
    "Draw bars split into 8 equal parts. Each bar is 1 whole.",
-   "Shade 5 eighths for each group, one group after the other. Each group gets its own color.",
+   "Shade 5 eighths for each group, one group after the other. Change color for each new group.",
    "The parts are all eighths. The denominator stays 8. Count the shaded eighths.",
    "8 eighths make 1 whole. Ring each full bar. Count the full bars and the eighths left.",
    "So 5 × 3 = 15 shaded eighths: 1 full bar and 7 eighths left. 3 × 5/8 = 15/8 = 1 7/8."
@@ -242,7 +242,7 @@
    "Read the story two times.",
    "Circle 3/4 and 5.",
    "3/4 × 5 means 5 groups of 3/4. Draw bars split into 4 equal parts. Each bar is 1 whole.",
-   "Shade 3 fourths for each group, one group after the other. Each group gets its own color. The parts are all fourths.",
+   "Shade 3 fourths for each group, one group after the other. Change color for each new group. The parts are all fourths.",
    "4 fourths make 1 whole. Ring each full bar. Count the full bars and the fourths left.",
    "So 3 × 5 = 15 shaded fourths: 3 full bars and 3 fourths left. 3/4 × 5 = 15/4 = 3 3/4. Amna uses 3 3/4 cups of rice."
   ],

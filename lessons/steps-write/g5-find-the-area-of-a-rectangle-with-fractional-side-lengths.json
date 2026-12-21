@@ -70,8 +70,8 @@
   "steps": [
    "Read the story two times.",
    "Circle 3/5 and 1/2.",
-   "The area is length × width: 3/5 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole.",
-   "Split it into 5 equal columns. Shade 3 columns orange. Split it the other way into 2 equal rows. Shade 1 row green.",
+   "The area is length × width: 3/5 × 1/2. Draw a square, 1 m by 1 m.",
+   "Shade 3 of the 5 columns orange. Shade 1 of the 2 rows green.",
    "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 3 × 1.",
    "So 5 × 2 = 10 small parts. 3 × 1 = 3 parts with both colors. 3/5 × 1/2 = 3/10 m²."
   ],
@@ -107,6 +107,7 @@
    "Split it into 4 equal columns. Shade 3 columns orange.",
    "Split it the other way into 3 equal rows. Shade 2 rows green.",
    "Count the small parts in 1 square: 4 × 3. Count the parts with both colors: 3 × 2.",
+   "Divide the numerator and the denominator by 6.",
    "So 4 × 3 = 12 small parts. 3 × 2 = 6 parts with both colors. 3/4 × 2/3 = 6/12 = 1/2 square units."
   ],
   "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
@@ -203,8 +204,8 @@
   "steps": [
    "Read the story two times.",
    "Circle 3/4 and 1/2.",
-   "The area is length × width: 3/4 × 1/2. Draw a square, 1 m by 1 m. It is 1 whole.",
-   "Split it into 4 equal columns. Shade 3 columns orange. Split it the other way into 2 equal rows. Shade 1 row green.",
+   "The area is length × width: 3/4 × 1/2. Draw a square, 1 m by 1 m.",
+   "Shade 3 of the 4 columns orange. Shade 1 of the 2 rows green.",
    "Count the small parts in 1 square: 4 × 2. Count the parts with both colors: 3 × 1.",
    "So 4 × 2 = 8 small parts. 3 × 1 = 3 parts with both colors. 3/4 × 1/2 = 3/8 m²."
   ],
@@ -291,6 +292,7 @@
    "Split it into 5 equal columns. Shade 2 columns orange.",
    "Split it the other way into 2 equal rows. Shade 1 row green.",
    "Count the small parts in 1 square: 5 × 2. Count the parts with both colors: 2 × 1.",
+   "Divide the numerator and the denominator by 2.",
    "So 5 × 2 = 10 small parts. 2 × 1 = 2 parts with both colors. 2/5 × 1/2 = 2/10 = 1/5 m²."
   ],
   "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
@@ -342,8 +344,8 @@
   "steps": [
    "Read the story two times.",
    "Circle 1 1/2 and 1/2.",
-   "The area is length × width: 1 1/2 × 1/2. Draw 2 squares in a row. Each square is 1 m by 1 m.",
-   "Split each square into 2 equal columns. Shade 3 columns orange: 1 1/2. Split each square the other way into 2 equal rows. Shade 1 row green.",
+   "The area is length × width: 1 1/2 × 1/2. Draw 2 squares in a row, each 1 m by 1 m.",
+   "Shade 3 halves orange: 1 1/2. Shade 1 of the 2 rows green.",
    "Count the small parts in 1 square: 2 × 2. Count the parts with both colors: 3 × 1.",
    "So 2 × 2 = 4 small parts. 3 × 1 = 3 parts with both colors. 1 1/2 × 1/2 = 3/4 m²."
   ],

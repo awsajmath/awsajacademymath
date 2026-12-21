@@ -163,10 +163,10 @@
   "goal": "We find: 2/3 × 6 and 2/3 of 6.",
   "steps": [
    "2/3 of 6: draw a bar for 6. Split it into 3 equal parts.",
-   "Each part is 6 ÷ 3. Shade 2 parts.",
-   "2/3 × 6 is 6 groups of 2/3: 2 × 6 thirds.",
+   "Each part is 6 ÷ 3 = 2. Shade 2 parts.",
+   "2/3 × 6 is 6 groups of 2/3: 2 × 6 = 12 thirds.",
    "3 thirds make 1 whole. Divide by 3.",
-   "So 6 ÷ 3 = 2, and 2 parts are 4. 2/3 of 6 = 4. 2/3 × 6 = 12/3 = 4. They are the same."
+   "So 2 parts are 4. 2/3 × 6 = 12/3 = 4. They are the same."
   ],
   "why": "2/3 of 6 and 2/3 × 6 give the same answer. Both share 6 into 3 equal parts.",
   "say": [
@@ -197,10 +197,10 @@
   "goal": "We find: 3/4 × 12 and 3/4 of 12.",
   "steps": [
    "3/4 of 12: draw a bar for 12. Split it into 4 equal parts.",
-   "Each part is 12 ÷ 4. Shade 3 parts.",
-   "3/4 × 12 is 12 groups of 3/4: 3 × 12 fourths.",
+   "Each part is 12 ÷ 4 = 3. Shade 3 parts.",
+   "3/4 × 12 is 12 groups of 3/4: 3 × 12 = 36 fourths.",
    "4 fourths make 1 whole. Divide by 4.",
-   "So 12 ÷ 4 = 3, and 3 parts are 9. 3/4 of 12 = 9. 3/4 × 12 = 36/4 = 9. They are the same."
+   "So 3 parts are 9. 3/4 × 12 = 36/4 = 9. They are the same."
   ],
   "why": "3/4 of 12 and 3/4 × 12 give the same answer. Both share 12 into 4 equal parts.",
   "say": [
@@ -231,10 +231,10 @@
   "goal": "We find: 5/6 × 12 and 5/6 of 12.",
   "steps": [
    "5/6 of 12: draw a bar for 12. Split it into 6 equal parts.",
-   "Each part is 12 ÷ 6. Shade 5 parts.",
-   "5/6 × 12 is 12 groups of 5/6: 5 × 12 sixths.",
+   "Each part is 12 ÷ 6 = 2. Shade 5 parts.",
+   "5/6 × 12 is 12 groups of 5/6: 5 × 12 = 60 sixths.",
    "6 sixths make 1 whole. Divide by 6.",
-   "So 12 ÷ 6 = 2, and 5 parts are 10. 5/6 of 12 = 10. 5/6 × 12 = 60/6 = 10. They are the same."
+   "So 5 parts are 10. 5/6 × 12 = 60/6 = 10. They are the same."
   ],
   "why": "5/6 of 12 and 5/6 × 12 give the same answer. Both share 12 into 6 equal parts.",
   "say": [

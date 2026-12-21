@@ -147,7 +147,7 @@
    "Every input goes through the same machine: × 5, then + 2.",
    "Do × 5 first: 1 × 5, 2 × 5, 3 × 5 and 10 × 5.",
    "Then do + 2 to each answer.",
-   "So 5 + 2 = 7, 10 + 2 = 12, 15 + 2 = 17 and 50 + 2 = 52. The outputs are 7, 12, 17 and 52."
+   "So 5 + 2 = 7, 10 + 2 = 12, 15 + 2 = 17 and 50 + 2 = 52."
   ],
   "why": "Every input goes through both boxes, in order.",
   "say": [
@@ -210,8 +210,8 @@
   "steps": [
    "Every input goes through the same machine: × 5, then + 4.",
    "For each input, do × 5, then + 4: 1, 5 and 8.",
-   "For the output 39, work backwards: undo the last box first. Do − 4, then ÷ 5.",
-   "So 5 + 4 = 9, 25 + 4 = 29 and 40 + 4 = 44. 39 − 4 = 35 and 35 ÷ 5 = 7. The missing numbers are 9, 29, 44 and 7."
+   "For the output 39, undo the last box first: 39 − 4 = 35. Then do ÷ 5.",
+   "So 5 + 4 = 9, 25 + 4 = 29 and 40 + 4 = 44. 35 ÷ 5 = 7."
   ],
   "why": "Inputs go through both boxes in order. To go back, we undo the last box first.",
   "say": [

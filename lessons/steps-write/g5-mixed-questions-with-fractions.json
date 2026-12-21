@@ -81,9 +81,10 @@
   "steps": [
    "2/5 × 3 means 3 groups of 2/5.",
    "Draw bars split into 5 equal parts. Each bar is 1 whole.",
-   "Shade 2 fifths for each group, one group after the other. Each group gets its own color.",
+   "Shade 2 fifths for each group, one group after the other. Change color for each new group.",
    "The parts are all fifths. The denominator stays 5. Count the shaded fifths.",
-   "So 2 × 3 = 6 shaded fifths. 2/5 × 3 = 6/5 = 1 1/5."
+   "5 fifths make 1 whole. Ring each full bar. Count the full bars and the fifths left.",
+   "So 2 × 3 = 6 shaded fifths: 1 full bar and 1 fifth left. 2/5 × 3 = 6/5 = 1 1/5."
   ],
   "why": "2/5 × 3 is 3 groups of 2 fifths. The parts stay fifths. We count them.",
   "say": [
@@ -115,6 +116,7 @@
    "Split it into 4 equal columns. Shade 3 columns orange.",
    "Split it the other way into 3 equal rows. Shade 2 rows green.",
    "Count the small parts in 1 square: 4 × 3. Count the parts with both colors: 3 × 2.",
+   "Divide the numerator and the denominator by 6.",
    "So 4 × 3 = 12 small parts. 3 × 2 = 6 parts with both colors. 3/4 × 2/3 = 6/12 = 1/2 m²."
   ],
   "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
@@ -147,10 +149,10 @@
   "steps": [
    "Read the story two times.",
    "Circle 5/6 and 3/4.",
-   "Draw a square. It is 1 whole.",
-   "Split it into 4 equal columns. Shade 3 columns orange. Split it the other way into 6 equal rows. Shade 5 rows green.",
+   "The comic is 3/4 of 5/6 of an hour: 3/4 × 5/6. Draw a square.",
+   "Split it into 4 columns and 6 rows. Shade 3 columns orange and 5 rows green.",
    "Count the small parts in 1 square: 4 × 6. Count the parts with both colors: 3 × 5.",
-   "So 4 × 6 = 24 small parts. 3 × 5 = 15 parts with both colors. The comic is 15/24 = 5/8 of an hour."
+   "So 15 of the 24 parts have both colors: 15/24. Divide 15 and 24 by 3. The comic is 5/8 of an hour."
   ],
   "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
   "say": [

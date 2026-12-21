@@ -111,7 +111,7 @@
   "steps": [
    "2/5 × 6 means 6 groups of 2/5.",
    "Draw bars split into 5 equal parts. Each bar is 1 whole.",
-   "Shade 2 fifths for each group, one group after the other. Each group gets its own color.",
+   "Shade 2 fifths for each group, one group after the other. Change color for each new group.",
    "The parts are all fifths. The denominator stays 5. Count the shaded fifths.",
    "5 fifths make 1 whole. Ring each full bar. Count the full bars and the fifths left.",
    "So 2 × 6 = 12 shaded fifths: 2 full bars and 2 fifths left. 2/5 × 6 = 12/5 = 2 2/5."
@@ -150,7 +150,7 @@
    "Split it into 4 equal columns. Shade 3 columns orange.",
    "Split it the other way into 9 equal rows. Shade 2 rows green.",
    "Count the small parts in 1 square: 4 × 9. Count the parts with both colors: 3 × 2.",
-   "Divide the top and the bottom by 6.",
+   "Divide the numerator and the denominator by 6.",
    "So 4 × 9 = 36 small parts. 3 × 2 = 6 parts with both colors. 3/4 × 2/9 = 6/36 = 1/6."
   ],
   "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",
@@ -295,7 +295,7 @@
    "Split it into 8 equal columns. Shade 3 columns orange.",
    "Split it the other way into 5 equal rows. Shade 2 rows green.",
    "Count the small parts in 1 square: 8 × 5. Count the parts with both colors: 3 × 2.",
-   "Divide the top and the bottom by 2.",
+   "Divide the numerator and the denominator by 2.",
    "So 8 × 5 = 40 small parts. 3 × 2 = 6 parts with both colors. 3/8 × 2/5 = 6/40 = 3/20."
   ],
   "why": "The parts with both colors are the product. We count them over the small parts in 1 square.",

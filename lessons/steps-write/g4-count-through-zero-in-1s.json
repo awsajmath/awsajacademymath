@@ -281,10 +281,10 @@
    "Below 0, the numbers are negative. Write the − sign.",
    "So −8, −9, −10, −11. The next 2 numbers are −10 and −11."
   ],
-  "why": "Each box is 1 less than the one before, even past 0.",
+  "why": "Each box is 1 less than the one before, below 0 too.",
   "say": [
    "The step is 1.",
-   "Keep the same jump past 0.",
+   "Each box is 1 less.",
    "−10 and −11."
   ],
   "answer": "−10, −11",
