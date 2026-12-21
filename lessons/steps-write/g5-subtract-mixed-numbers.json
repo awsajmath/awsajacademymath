@@ -30,7 +30,7 @@
   "answer": "7 × 9 = 63."
  },
  "exit-0": {
-  "goal": "We find: how much heavier the potatoes are, 4 2/5 − 2 3/4 kg.",
+  "goal": "We find: how much heavier the potatoes are.",
   "steps": [
    "Same-size parts: 2/5 = 8/20 and 3/4 = 15/20.",
    "8 twentieths is not enough to take away 15 twentieths.",
@@ -261,7 +261,7 @@
   "answer": "4 9/20"
  },
  "youdo-5": {
-  "goal": "We find: how much taller the first plant is, 4 1/8 − 2 1/2 in.",
+  "goal": "We find: how much taller the first plant is.",
   "steps": [
    "Same-size parts: 1/2 = 4/8.",
    "1 eighth is not enough to take away 4 eighths.",
@@ -311,5 +311,23 @@
    "Then subtract the numerators."
   ],
   "answer": "7/12"
+ },
+ "youdo-2": {
+  "goal": "We find: 5 1/2 − 2 1/4.",
+  "steps": [
+   "Make the denominators the same: 4.",
+   "1/2 = 2/4.",
+   "Wholes: 5 − 2 = 3.",
+   "Parts: 2/4 − 1/4 = 1/4.",
+   "So 5 1/2 − 2 1/4 = 3 1/4. Circle 3 1/4."
+  ],
+  "why": "Parts must be the same size to take away. We take wholes from wholes and parts from parts.",
+  "say": [
+   "Same denominators first.",
+   "Take the wholes.",
+   "Take the parts.",
+   "The answer is 3 1/4."
+  ],
+  "answer": "5 1/2 − 2 1/4 = 3 1/4."
  }
 }

@@ -29,5 +29,21 @@
    "12 thirds in 4 wholes."
   ],
   "answer": "12 thirds (12/3)."
+ },
+ "warm-2": {
+  "goal": "We decide: which fraction is greater, 2/6 or 5/6.",
+  "steps": [
+   "Draw 2 bars the same length, each in 6 equal parts.",
+   "Shade 2 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 2 and 5.",
+   "So 5/6 is greater. Circle 5/6."
+  ],
+  "why": "Both are sixths, so the parts are the same size, and more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "5/6 is greater than 2/6."
+  ],
+  "answer": "5/6 is the greater fraction."
  }
 }

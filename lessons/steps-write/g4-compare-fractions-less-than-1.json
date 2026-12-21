@@ -55,7 +55,7 @@
    "Draw 2 bars the same length. Shade 3/4 and 5/8.",
    "Make the denominators the same: 4 × 2 = 8.",
    "Split each fourth into 2 parts: 3/4 = 6/8.",
-   "Compare the eighths: 6/8 > 5/8.",
+   "Compare the eighths: 6 and 5.",
    "So 3/4 > 5/8. The open side faces 3/4."
   ],
   "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
@@ -124,7 +124,7 @@
    "Draw 2 bars the same length. Shade 7/10 and 3/5.",
    "Make the denominators the same: 5 × 2 = 10.",
    "Split each fifth into 2 parts: 3/5 = 6/10.",
-   "Compare the tenths: 7/10 > 6/10.",
+   "Compare the tenths: 7 and 6.",
    "So 7/10 > 3/5. The open side faces 7/10."
   ],
   "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
@@ -176,7 +176,7 @@
    "Draw 2 bars the same length. Shade 2/5 and 7/15.",
    "Make the denominators the same: 5 × 3 = 15.",
    "Split each fifth into 3 parts: 2/5 = 6/15.",
-   "Compare the fifteenths: 6/15 < 7/15.",
+   "Compare the fifteenths: 6 and 7.",
    "So 2/5 < 7/15. The open side faces 7/15."
   ],
   "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",
@@ -191,9 +191,9 @@
  "youdo-2": {
   "goal": "We find: the signs for 7/9 and 4/9, then 5/12 and 7/12.",
   "steps": [
-   "The denominators are the same, so compare the numerators.",
-   "Ninths: 7 is more than 4, so 7/9 > 4/9.",
-   "Twelfths: 5 is less than 7, so 5/12 < 7/12.",
+   "The denominators are the same. Compare the numerators.",
+   "Ninths: 7 is more than 4. 7/9 > 4/9.",
+   "Twelfths: 5 is less than 7. 5/12 < 7/12.",
    "So 7/9 > 4/9 and 5/12 < 7/12."
   ],
   "why": "The parts are the same size, so more shaded parts means a greater fraction.",
@@ -209,8 +209,8 @@
   "goal": "We find: the signs for 4/10 and 4/7, then 5/9 and 5/6.",
   "steps": [
    "Same numerator: the more parts in a whole, the smaller each part.",
-   "Tenths are smaller than sevenths, so 4/10 < 4/7.",
-   "Ninths are smaller than sixths, so 5/9 < 5/6.",
+   "Tenths are smaller than sevenths. 4/10 < 4/7.",
+   "Ninths are smaller than sixths. 5/9 < 5/6.",
    "So 4/10 < 4/7 and 5/9 < 5/6."
   ],
   "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
@@ -228,7 +228,7 @@
    "Draw 2 bars the same length. Shade 2/3 and 5/6.",
    "Make the denominators the same: 3 × 2 = 6.",
    "Split each third into 2 parts: 2/3 = 4/6.",
-   "Compare the sixths: 4/6 < 5/6.",
+   "Compare the sixths: 4 and 5.",
    "So 2/3 = 4/6, and 2/3 < 5/6. The open side faces 5/6."
   ],
   "why": "Bars of the same length show the same amount, so 2/3 and 4/6 are equal.",
@@ -243,8 +243,8 @@
   "goal": "We find: the signs for 2/3 and 7/12, then 7/10 and 4/5.",
   "steps": [
    "Make the denominators the same, then compare the numerators.",
-   "3 × 4 = 12, so 2/3 = 8/12. 8/12 > 7/12.",
-   "5 × 2 = 10, so 4/5 = 8/10. 7/10 < 8/10.",
+   "3 × 4 = 12: 2/3 = 8/12. 8/12 > 7/12.",
+   "5 × 2 = 10: 4/5 = 8/10. 7/10 < 8/10.",
    "So 2/3 > 7/12 and 7/10 < 4/5."
   ],
   "why": "When the denominators are the same, the parts are the same size, so we compare the numerators.",

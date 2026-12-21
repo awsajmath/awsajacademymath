@@ -53,7 +53,7 @@
   "steps": [
    "Same numerator (top number): 3 parts each.",
    "Eighths are smaller parts than fifths.",
-   "The 3/5 shading is longer.",
+   "Look at the size of one part on each bar.",
    "So 3/8 < 3/5."
   ],
   "why": "Both have 3 parts, but eighths are smaller parts than fifths, so 3/8 is less.",
@@ -324,7 +324,7 @@
    "Draw 2 bars the same length, in 4 and 6 equal parts.",
    "Shade 1 part on each bar.",
    "The more parts in a whole, the smaller each part.",
-   "Sixths are smaller parts than fourths. 1/4 is greater.",
+   "Sixths are smaller parts than fourths.",
    "So 1/4 > 1/6."
   ],
   "why": "Both have 1 part, and fourths are bigger parts than sixths, so 1/4 is greater.",

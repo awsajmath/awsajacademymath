@@ -352,5 +352,23 @@
    "Then add the numerators."
   ],
   "answer": "11/12"
+ },
+ "youdo-2": {
+  "goal": "We find: 1 1/2 + 2 1/4.",
+  "steps": [
+   "Make the denominators the same: 4.",
+   "1/2 = 2/4.",
+   "Wholes: 1 + 2 = 3.",
+   "Parts: 2/4 + 1/4 = 3/4.",
+   "So 1 1/2 + 2 1/4 = 3 3/4. Circle 3 3/4."
+  ],
+  "why": "Parts must be the same size to add. We add wholes to wholes and parts to parts.",
+  "say": [
+   "Same denominators first.",
+   "Add the wholes.",
+   "Add the parts.",
+   "The total is 3 3/4."
+  ],
+  "answer": "1 1/2 + 2 1/4 = 3 3/4."
  }
 }

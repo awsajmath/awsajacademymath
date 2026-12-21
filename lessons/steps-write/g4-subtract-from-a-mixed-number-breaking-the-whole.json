@@ -83,7 +83,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "exit-1": {
-  "goal": "We find: how much sugar is left, 3 1/4 − 7/8.",
+  "goal": "We find: how much sugar is left.",
   "steps": [
    "3 1/4 is 3 wholes and 1 fourth.",
    "Split each fourth into 2: 1/4 = 2/8.",
@@ -224,7 +224,7 @@
   "answer": "4 3/10"
  },
  "youdo-4": {
-  "goal": "We find: how much juice is left, 2 3/10 − 4/5 l.",
+  "goal": "We find: how much juice is left.",
   "steps": [
    "2 3/10 is 2 wholes and 3 tenths.",
    "Split each fifth into 2: 4/5 = 8/10.",
@@ -273,5 +273,39 @@
    "Then subtract the numerators."
   ],
   "answer": "3/6"
+ },
+ "ido-0": {
+  "goal": "We find: 2 1/4 − 5/12.",
+  "steps": [
+   "Split each fourth into 3: 1/4 = 3/12.",
+   "3 twelfths is not enough to take away 5 twelfths.",
+   "Exchange 1 whole for 12 twelfths: 1 whole and 15 twelfths.",
+   "Cross out 5 twelfths: 15 − 5 = 10 twelfths left.",
+   "So 2 1/4 − 5/12 = 1 10/12. It is not impossible."
+  ],
+  "why": "1 whole is the same as 12 twelfths, so exchanging it gives enough parts.",
+  "say": [
+   "1/4 = 3/12.",
+   "Exchange 1 whole.",
+   "15 − 5 = 10 twelfths."
+  ],
+  "answer": "2 1/4 − 5/12 = 1 10/12."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 2/5 − 3/5.",
+  "steps": [
+   "4 2/5 is 4 wholes and 2 fifths.",
+   "2 fifths is not enough to take away 3 fifths.",
+   "Exchange 1 whole for 5 fifths: 3 wholes and 7 fifths.",
+   "Cross out 3 fifths: 7 − 3 = 4 fifths left.",
+   "So 4 2/5 − 3/5 = 3 4/5. Circle 3 4/5."
+  ],
+  "why": "1 whole is the same as all its parts, so exchanging it gives enough parts.",
+  "say": [
+   "Not enough fifths?",
+   "Exchange 1 whole.",
+   "7 − 3 = 4 fifths."
+  ],
+  "answer": "4 2/5 − 3/5 = 3 4/5."
  }
 }
