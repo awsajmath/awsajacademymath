@@ -98,13 +98,14 @@ section[data-sec="Warm-up"] .badge{background:#D9731A}
 #notes{position:fixed;left:10px;right:10px;bottom:72px;background:#fffbe6;border:2px solid #e0c35a;border-radius:10px;padding:12px 16px;font-size:18px;z-index:45;display:none;white-space:pre-wrap}
 /* pieces */
 .piece{position:absolute;cursor:grab;touch-action:none}
-.rod{width:28px;height:280px;background:repeating-linear-gradient(#f2c300 0 27px,#222 27px 28px);border:2px solid #222}
-.cube{width:28px;height:28px;background:#d62828;border:2px solid #222}
+.rod{width:28px;height:280px;background:repeating-linear-gradient(#FFD54A 0 26.7px,#B38B00 26.7px 28px);border:3px solid #7A5C00}
+.cube{width:28px;height:28px;background:#EE6A60;border:3px solid #6E1210}
 .ctr{width:50px;height:50px;border-radius:50%;border:2px solid #222}
 .ctr.r{background:#e63946}.ctr.y{background:#ffd23f}
 .tf{display:grid;grid-template-columns:repeat(5,64px);border:3px solid #222;background:#fff}
 .tf div{height:64px;border:1px solid #222}
-.flat{width:280px;height:280px;background:#8cc63f;border:2px solid #222;background-image:linear-gradient(#4d7a1c 1px,transparent 1px),linear-gradient(90deg,#4d7a1c 1px,transparent 1px);background-size:28px 28px}
+/* base-ten pieces in the calm look (Tim, 21 Dec, colour choice B): flat light fills, a plain darker grid, a dark outline, true scale */
+.flat{width:280px;height:280px;background:#A8D995;border:3px solid #2E5E22;background-image:linear-gradient(#5E9A4A 1.3px,transparent 1.3px),linear-gradient(90deg,#5E9A4A 1.3px,transparent 1.3px);background-size:28px 28px;background-position:-1px -1px}
 .pvc{width:64px;height:64px;border-radius:50%;border:2px solid #222;color:#fff;font:700 24px Andika,sans-serif;display:flex;align-items:center;justify-content:center;user-select:none}
 .pvc.h{background:#3f9b3a;font-size:21px}.pvc.t{background:#f2b705}.pvc.o{background:#e04a3a}
 .pvchart{display:grid;grid-template-columns:repeat(3,260px);grid-template-rows:54px 300px;border:3px solid #222;background:#fff;opacity:.97}
