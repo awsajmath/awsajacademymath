@@ -1,15 +1,18 @@
-// Base-ten blocks, the calm look (Tim, 21 Dec; mockup tools-audit-18dec/45-base-ten-family, colour choice B):
+// Base-ten blocks: the new set-up (Tim, 21 Dec; mockup tools-audit-18dec/45-base-ten-family) with the old solid look
+// (Tim, 21 Dec, sheet 46: strong colours, green hundreds, shaded top and side faces):
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/base10_calm_test.js PORT
-//  1. No gloss: no shading overlays (.b10-shade), no gradients or filters in the picture, no glow on a column of 10 or more.
+//  1. The old solid look: every block has its lighter top and darker side face (.b10-shade t / s), no gradients or filters
+//     in the picture, no glow on a column of 10 or more; a big cube's grid runs over all three faces.
 //  2. The blocks of a column never overlap (their boxes), whatever the number (3,851, 19 tens, 2.381, a + and a − mat).
-//  3. True scale: a rod is 10 cubes long and 1 cube wide, a flat 10 x 10 cubes, a big cube's front face one flat; in decimal
+//  3. True scale (front faces): a rod is 10 cubes long and 1 cube wide, a flat 10 x 10 cubes, a big cube's front face one flat; in decimal
 //     mode (a flat is 1 whole) the hundredth cube is one square of the flat; a rod has 9 grid lines, a flat 18.
-//  4. Colours follow the block (B): ones red, tens yellow, hundreds green, thousands blue, the same in decimal mode.
+//  4. Colours follow the block (the old strong colours): ones red, tens yellow, hundreds green (the counters' green),
+//     thousands blue, the same in decimal mode.
 //  5. Counters | Blocks: base-ten blocks open the Place value chart with the same number (and decimal places) and back,
 //     also with "open tools blank" on; no Blocks button for a number base ten cannot show (12,345; 2.375).
 //  6. The Hundred flat problem (G2 Estimate on a number line to 1,000, I Do 1): its ★ chip opens base-ten blocks with the
 //     halfway plan (4 flats, 5 rods in half the next flat, 400 + 50 = 450; then 850); Try it hides the answers.
-//  7. The board's Hundred flat piece: flat green with a grid, a dark outline (no gloss).
+//  7. The board's Hundred flat piece: strong green with a dark grid and a dark outline.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -53,12 +56,13 @@ const BLOCKS = C => {
   return [...c.v.box.querySelectorAll('g.b10-p[data-p]')].map(g => {
     const k = +(g.getAttribute('class').match(/\bk(\d)\b/) || [0, -1])[1], bs = [...g.querySelectorAll('.b10-b')], front = g.querySelector('rect.b10-b'), gl = g.querySelector('.b10-gl');
     const fb = front.getBBox();
-    return { k, box: un(bs), front: { w: fb.width, h: fb.height }, lines: gl ? (gl.getAttribute('d').match(/M/g) || []).length : 0, fill: getComputedStyle(front).fill };
+    return { k, box: un(bs), front: { w: fb.width, h: fb.height }, lines: gl ? (gl.getAttribute('d').match(/M/g) || []).length : 0, fill: getComputedStyle(front).fill,
+      sh: [g.querySelectorAll('.b10-shade.t').length, g.querySelectorAll('.b10-shade.s').length], glTop: gl ? /l[\d.]+ -[\d.]+/.test(gl.getAttribute('d')) : false };
   });
 };
 
 async function gloss(b) {
-  console.log('1-4. No gloss, no overlap, true scale, colour B');
+  console.log('1-4. The solid look, no overlap, true scale, the strong colours');
   const { ctx, p } = await open(b, LESSON);
   const cases = [
     { k: 'base10', a: 3851, op: 'show', cols: ['Th', 'H', 'T', 'O'] }, { k: 'base10', a: 1111, op: 'show' }, { k: 'base10', a: '3.45', op: 'show', whole: 'flat' },
@@ -70,22 +74,24 @@ async function gloss(b) {
       const c = eval(C)('base10'), svg = c.v.box.querySelector('svg'), L = eval(B)(C);
       let ov = 0; for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const a = L[i].box, q = L[j].box; if (a.x < q.x + q.w - 0.5 && q.x < a.x + a.w - 0.5 && a.y < q.y + q.h - 0.5 && q.y < a.y + a.h - 0.5) ov++; }
       const by = k => L.find(x => x.k === k);
-      return { n: L.length, ov, shade: c.root.querySelectorAll('.b10-shade').length, fx: svg.querySelectorAll('linearGradient, radialGradient, filter, pattern').length,
+      return { n: L.length, ov, shaded: L.every(x => x.sh[0] === 1 && x.sh[1] === 1), fx: svg.querySelectorAll('linearGradient, radialGradient, filter, pattern').length,
         k0: by(0), k1: by(1), k2: by(2), k3: by(3), value: c.def.summary(c).value };
     }, [C, `(${BLOCKS})`]);
     const tag = `${cfg.a}${cfg.b != null ? ' ' + cfg.op + ' ' + cfg.b : ''}${cfg.whole ? ' (' + cfg.whole + ')' : ''}`;
     ok(r.n > 0, `${tag}: blocks drawn (${r.n})`);
-    ok(!r.shade && !r.fx, `${tag}: no gloss or shading overlays (${r.shade} shades, ${r.fx} gradients / filters)`);
+    ok(r.shaded && !r.fx, `${tag}: every block has its shaded top and side faces, no gradients / filters (${r.shaded}, ${r.fx})`);
+    if (r.k3) ok(r.k3.glTop, `${tag}: a big cube's grid runs over its top and side faces`);
+    if (r.k2) ok(r.k2.glTop, `${tag}: a flat's grid runs on over its top and side`);
     ok(!r.ov, `${tag}: no two blocks overlap (${r.ov} pairs)`);
-    const u = r.k0 ? r.k0.box.w : r.k1 ? r.k1.box.w : null, near = (x, y) => Math.abs(x - y) < 0.6;
-    if (r.k0) ok(near(r.k0.box.w, r.k0.box.h), `${tag}: a small cube is square (${r.k0.box.w} x ${r.k0.box.h})`);
-    if (r.k1 && u) ok(near(r.k1.box.w, u) && near(r.k1.box.h, 10 * u) && r.k1.lines === 9, `${tag}: a rod is 1 x 10 cubes with 9 lines (${r.k1.box.w} x ${r.k1.box.h}, cube ${u}, ${r.k1.lines} lines)`);
-    if (r.k2 && u) ok(near(r.k2.box.w, 10 * u) && near(r.k2.box.h, 10 * u) && r.k2.lines === 18, `${tag}: a flat is 10 x 10 cubes (${r.k2.box.w} x ${r.k2.box.h}, cube ${u}, ${r.k2.lines} lines)`);
-    if (r.k3 && r.k2) ok(near(r.k3.front.w, r.k2.box.w) && near(r.k3.front.h, r.k2.box.h), `${tag}: a big cube's front face is one flat (${r.k3.front.w} vs ${r.k2.box.w})`);
+    const u = r.k0 ? r.k0.front.w : r.k1 ? r.k1.front.w : null, near = (x, y) => Math.abs(x - y) < 0.6;
+    if (r.k0) ok(near(r.k0.front.w, r.k0.front.h), `${tag}: a small cube is square (${r.k0.front.w} x ${r.k0.front.h})`);
+    if (r.k1 && u) ok(near(r.k1.front.w, u) && near(r.k1.front.h, 10 * u) && r.k1.lines === 9, `${tag}: a rod is 1 x 10 cubes with 9 lines (${r.k1.front.w} x ${r.k1.front.h}, cube ${u}, ${r.k1.lines} lines)`);
+    if (r.k2 && u) ok(near(r.k2.front.w, 10 * u) && near(r.k2.front.h, 10 * u) && r.k2.lines === 18, `${tag}: a flat is 10 x 10 cubes (${r.k2.front.w} x ${r.k2.front.h}, cube ${u}, ${r.k2.lines} lines)`);
+    if (r.k3 && r.k2) ok(near(r.k3.front.w, r.k2.front.w) && near(r.k3.front.h, r.k2.front.h), `${tag}: a big cube's front face is one flat (${r.k3.front.w} vs ${r.k2.front.w})`);
     if (r.k3 && u) ok(near(r.k3.front.w, 10 * u), `${tag}: a big cube's front face is 10 cubes wide`);
-    // colour B: the block's own colour, also when it is re-valued in decimal mode
-    const col = { 0: 'rgb(238, 106, 96)', 1: 'rgb(255, 213, 74)', 2: 'rgb(168, 217, 149)', 3: 'rgb(169, 200, 240)' };
-    [0, 1, 2, 3].forEach(k => { const x = r['k' + k]; if (x) ok(x.fill === col[k], `${tag}: block ${k} is colour B ${col[k]} (${x.fill})`); });
+    // the old strong colours, hundreds green: the block's own colour, also when it is re-valued in decimal mode
+    const col = { 0: 'rgb(232, 53, 46)', 1: 'rgb(255, 210, 31)', 2: 'rgb(63, 155, 58)', 3: 'rgb(61, 139, 224)' };
+    [0, 1, 2, 3].forEach(k => { const x = r['k' + k]; if (x) ok(x.fill === col[k], `${tag}: block ${k} is ${col[k]} (${x.fill})`); });
   }
   // a column of 10 or more: a plain thicker outline, no glow
   await tool(p, { k: 'base10', a: 9, op: 'show', cols: ['T', 'O'] });
@@ -153,7 +159,7 @@ async function flat(b) {
     await sleep(800);
     const st = async () => p.evaluate(C => { const c = eval(C)('base10'), svg = c.v.box.querySelector('svg'), t = c.v.dm.querySelector('.dm-t');
       const e = document.createElement('div'); e.innerHTML = c.dplan && c.dplan.eq ? c.dplan.eq(c.stp && c.stp.i >= c.stp.list.length) : '';
-      const hf = svg.querySelector('.b10-hf'), hb = hf ? hf.getBBox() : null, rods = [...svg.querySelectorAll('g.b10-p.k1 .b10-b')].map(g => g.getBBox()), flats = svg.querySelectorAll('g.b10-p.k2').length;
+      const hf = svg.querySelector('.b10-hf'), hb = hf ? hf.getBBox() : null, rods = [...svg.querySelectorAll('g.b10-p.k1 rect.b10-b')].map(g => g.getBBox()), flats = svg.querySelectorAll('g.b10-p.k2').length;
       const box = c.root.getBoundingClientRect(), sb = svg.getBoundingClientRect();
       return { mode: c.mode, plan: !!c.dplan, n: c.dplan ? c.dplan.steps.length : 0, i: c.stp ? c.stp.i : 0, say: t ? t.textContent.replace(/\s+/g, ' ').trim() : '', aria: svg.getAttribute('aria-label'),
         ans: [...svg.querySelectorAll('.b10-anst')].map(x => x.textContent), eq: [...e.querySelectorAll('.eq-a')].map(x => x.textContent), flats,
@@ -174,12 +180,12 @@ async function flat(b) {
     const tr = await p.evaluate(C => { const c = eval(C)('base10'); return { shows: c.def.shows(c), half: !!c.v.box.querySelector('.b10-hf'), btn: !!c.root.querySelector('.wy-swap') }; }, C);
     ok(!tr.half && !tr.shows.some(x => /450|850/.test(x)), `${W}: Try it is the mat, the answers hidden (${tr.shows.join(' | ')})`);
     ok(!p.errs.length, `${W}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
-    // the board's Hundred flat piece (Manipulatives): the calm look
+    // the board's Hundred flat piece (Manipulatives): strong green, dark grid
     if (W === 1366) {
       await p.evaluate(() => { const b = document.querySelector('#p-base10 .wy-close, #p-base10 [data-close]'); void b; });
       const pc = await p.evaluate(async () => { const T = window.LESSON_TOOLS_EXTRA || {}; window.AwsajAplus.openTool('flat'); await new Promise(r => setTimeout(r, 500));
         const el = document.querySelector('.piece.flat'); if (!el) return null; const cs = getComputedStyle(el); return { bg: cs.backgroundColor, bd: cs.borderTopColor, bw: cs.borderTopWidth, img: cs.backgroundImage, sh: cs.boxShadow, w: el.offsetWidth }; });
-      ok(pc && pc.bg === 'rgb(168, 217, 149)' && pc.bd === 'rgb(46, 94, 34)' && pc.sh === 'none' && /rgb\(94, 154, 74\)/.test(pc.img), `the board's Hundred flat piece: flat green, dark green outline, a plain grid, no shadow (${JSON.stringify(pc)})`);
+      ok(pc && pc.bg === 'rgb(63, 155, 58)' && pc.bd === 'rgb(23, 70, 26)' && pc.sh === 'none' && /rgb\(23, 70, 26\)/.test(pc.img), `the board's Hundred flat piece: strong green, dark green outline and grid (${JSON.stringify(pc)})`);
     }
     await ctx.close();
   }
