@@ -44646,5 +44646,100 @@
     "the Picture graph tool (built 21 Dec): the row is Huda (not \"Shells\"); Show me counts in 5s to 45: 9 circles"
    ]
   }
+ ],
+ "g2-estimate-on-a-number-line-to-1000": [
+  {
+   "q": "flat-21dec ido-1",
+   "old": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 450,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      100,
+      200,
+      500,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 450,
+       "show": "?"
+      },
+      {
+       "at": 850,
+       "show": "?"
+      }
+     ],
+     "answers": [
+      450,
+      850
+     ]
+    },
+    {
+     "k": "flat"
+    }
+   ],
+   "new": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 450,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      100,
+      200,
+      500,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 450,
+       "show": "?"
+      },
+      {
+       "at": 850,
+       "show": "?"
+      }
+     ],
+     "answers": [
+      450,
+      850
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 450,
+     "b": 850,
+     "ask": "halfway"
+    }
+   ],
+   "why": [
+    "the Hundred flat chip dropped a flat on the slide (no line, no halfway): base-ten blocks now show 450 as 4 flats and half the next flat (5 rods), 400 + 50 = 450, then 850 the same way (Show me, Tim 21 Dec)"
+   ]
+  }
  ]
 }

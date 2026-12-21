@@ -8,6 +8,8 @@
   if (window.AwsajHowto) return;
   const me = document.currentScript && document.currentScript.src;
   if (me && !document.querySelector('link[href*="howto.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.replace(/howto\.js(\?.*)?$/, 'howto.css'); document.head.appendChild(l); }
+  // the Guides (Tim 21 Dec): the three teacher guides and a guide on every section (home/guides.js, its own CSS)
+  if (me && !window.AwsajGuides && !document.querySelector('script[src*="guides.js"]')) { const g = document.createElement('script'); g.src = me.replace(/howto\.js(\?.*)?$/, 'guides.js'); document.head.appendChild(g); }
   const GROUPING = 'Analyze your class for natural groupings, and take class dynamics into account. 1 to 3 groups is generally best. Groups and pathways can be changed any time.';
   const PAGES = {
     home: { title: 'Home', sub: 'Your class at a glance',
@@ -55,7 +57,7 @@
     strand: { title: 'The strand page', sub: 'Intervention pathway',
       steps: [['Strand assessment', 'Required: before the strand is first taught (often day 1 of a domain), Form A or Form B.'], ['Starting grade', 'Pick the grade where the group starts.'],
         ['Step check Before', 'On the first day.'], ['The lessons', 'Teach them in order. The Short path has the key lessons only.'],
-        ['Step check After', 'On the last day, then go up a grade.']],
+        ['Step check After', 'At the end of each grade step, then keep going up. Stop when the grade level group finishes its domain, then retest. If every group is on Intervention, stop when the pathway schedule ends.']],
       next: 'Intervention is for students more than 2 years behind AND who cannot access the grade level curriculum.' },
     nf: { title: 'Number Fluency', sub: '2 minutes a day',
       steps: [['Grade and level', 'Pick the class\u2019s grade and level at the top. It is kept on this device only.'],
@@ -94,7 +96,9 @@
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-howto]');
     if (!b || !PAGES[b.dataset.howto]) return;
-    e.preventDefault(); open(b.dataset.howto, b);
+    e.preventDefault();
+    // a guide on every section (Tim 21 Dec): light up each part of the page in turn; the list panel stays one click away
+    if (window.AwsajGuides && !b.hasAttribute('data-howto-list')) window.AwsajGuides.tour(b.dataset.howto, b); else open(b.dataset.howto, b);
   });
 
   /* Hover tips (help access 1): buttons, chips and assessment names that had no tip get a title, so tips.js shows the

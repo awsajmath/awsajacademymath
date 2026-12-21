@@ -501,6 +501,8 @@ html.hm2-lock{overflow:hidden}
 .hm2-rec{background:#fff;border:3px solid #1A1614;border-left:10px solid #F6C96A;border-radius:12px;padding:10px 14px;font-size:17px;line-height:1.4}
 .hm2-grow{border:2.5px solid #1A1614;border-left:10px solid var(--gc,#7A9AC2);border-radius:12px;background:#fff;padding:10px 12px;display:flex;flex-direction:column;gap:10px}
 .hm2-gr1,.hm2-gr2{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+.hm2-now{flex-basis:100%;margin:2px 0 0;padding:8px 12px;border-left:4px solid #F6C96A;background:#FFF8E6;border-radius:6px;font-size:15px;line-height:1.4}
+.hm2-now .hm-link-btn{font-size:15px}
 .hm2-gr1 .hm2-f:first-child{flex:1 1 200px}
 .hm2-gr2 .hm2-f{flex:1 1 140px;min-width:0}
 .hm2-gr1 .hm2-x{margin-left:auto;font-size:22px}

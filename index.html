@@ -870,6 +870,40 @@ function maBlockExam(pg, u) {
   const exW = all.filter(w => maWn(w.wk) >= maWn(u.a) && maWn(w.wk) <= maWn(u.z) + 1);
   return exW.find(mine) || (u.part === 2 ? null : all.find(mine)) || (u.part === 2 || all.some(mine) ? null : exW[exW.length - 1]) || null;   // G3 Base Ten: its test comes after the OA block (Tim 15 Dec)
 }
+// Tim, 17 Dec: big tests take their own school day. Each step of a week on one pacing (a lesson, a unit or strand assessment,
+// a domain exam) has its own day: step si of the week's n steps, spread over its school days (as home.js posDay spreads).
+// Every page asks here: Home's Today and the grade page (home.js), My Teaching (teaching.js sched + testsOf, via
+// progress.js gradeLists), home/calendar.js (strand pages, home/when.js). Returns the day index in the week, or -1.
+const maWeekMemo = {};
+function maWeekSteps(grade, track, wk) {
+  const k = grade + "|" + track + "|" + wk; if (maWeekMemo[k]) return maWeekMemo[k];
+  const pg = (typeof PACING !== "undefined" && PACING.grades || {})[grade], w = pg && (pg.weeks || []).find(x => x.wk === wk);
+  return (maWeekMemo[k] = w ? ((((w.t || {})[String(track || "standard").toLowerCase()] || {}).st) || []) : []);
+}
+function maStepDay(grade, track, wk, si, days) {
+  const n = maWeekSteps(grade, track, wk).length;
+  if (!n || si == null || si < 0 || !days) return -1;
+  return Math.min(days - 1, Math.ceil(si * days / n));
+}
+// a block's assessments in the pacing, each at its own step: { exam, "strand:<slug>", "upre:<unit>", "upost:<unit>" } -> { wk, si }.
+// The domain exam is the block's exam step (maBlockExam's week: G3 Base Ten's comes after the OA block, Tim 15 Dec); the
+// unit and strand assessments are the test steps in the block's weeks for its own units.
+function maBlockTests(pg, grade, track, b, units) {
+  const u = pg.units[b], out = {}; if (!u) return out;
+  const tr = String(track || "standard").toLowerCase(), wn = maWn, own = units || [];
+  const ew = maBlockExam(pg, u);
+  if (ew) { const st = ((ew.t || {})[tr] || {}).st || []; let i = st.findIndex(s => s.f === "exam" && s.d === u.dom); if (i < 0) i = st.findIndex(s => s.f === "exam"); if (i >= 0) out.exam = { wk: ew.wk, si: i }; }
+  for (const w of pg.weeks || []) {
+    if (!(wn(u.a) <= wn(w.wk) && wn(w.wk) <= wn(u.z) + 1)) continue;
+    (((w.t || {})[tr] || {}).st || []).forEach((s, si) => {
+      if (s.f !== "test" || !s.u || own.indexOf(s.u) < 0) return;
+      const key = s.k === "strand" ? "strand:" + (s.sl || "") : s.k === "upre" ? "upre:" + s.u : s.k === "upost" ? "upost:" + s.u : "";
+      if (!key) return;
+      if (s.k === "upost" || !out[key]) out[key] = { wk: w.wk, si };
+    });
+  }
+  return out;
+}
 // one block's lessons on one pacing (track: standard, priority or essential), domain exams and MAP left out. A week shared
 // by two domains is split at the domain exam, so each lesson shows in one block only. si: its place in the week's list.
 function maBlockSteps(pg, b, track) {

@@ -1318,7 +1318,8 @@
     function openTool(cfg, o = {}) {
       const k = typeof cfg === 'string' ? cfg : cfg && cfg.k; const t = TOOLS[k]; if (!t) return;
       const TKx = window.AwsajTK, blank = TKx && TKx.loadProblem && !TKx.loadProblem();
-      const c = cfg && typeof cfg === 'object' && !blank ? cfg : null;
+      // a sister tool's button (tk.js doSwap, cfg._as) keeps its number even with "open tools blank" on
+      const c = cfg && typeof cfg === 'object' && (!blank || cfg._as) ? cfg : null;
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
       if (open && !c) {

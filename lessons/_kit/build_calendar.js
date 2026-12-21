@@ -67,6 +67,9 @@ function serve() {
             o.l = AwsajTeaching.sched(x).map(q => [ki(q.key), q.date && dayIx[q.date] != null ? dayIx[q.date] : -1, ui(q.x.unit)]);
             const sl = (x.start || []).map(i => String(i.key).indexOf('strand:') === 0 ? i.key.slice(7) : '').filter(Boolean); if (sl.length) o.s = sl;
             const up = (x.rows || []).filter(r => r.id !== '_' && r.items.some(i => i.t === 'a' && i.cls === 'post')).map(r => ui(r.id)); if (up.length) o.up = up;
+            // t: the block's assessments on their own days in the pacing (Tim, 17 Dec: tests take their own day), school day indexes:
+            // { exam, "strand:<slug>", "upre:<unit>", "upost:<unit>" } (index.html maBlockTests, teaching.js tDate)
+            if (x.tAt && AwsajTeaching.tDate) { const t = {}; Object.keys(x.tAt).forEach(k => { const d = AwsajTeaching.tDate(x, k); if (d && dayIx[d] != null) t[k] = dayIx[d]; }); if (Object.keys(t).length) o.t = t; }
           }
           return o; });
         if (L.length) out[G + '|' + pace] = L;

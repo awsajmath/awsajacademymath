@@ -315,7 +315,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     if (b.dataset.l) { setGL(S.g, +b.dataset.l); return draw(); }
     if (b.dataset.drill) { NF.act({ act: 'rddrill', v: b.dataset.drill }); return draw(); }
     var a = b.dataset.do;
-    if (a === 'how') return window.AwsajHowto ? window.AwsajHowto.open('nf', b) : document.getElementById('howDlg').showModal();
+    if (a === 'how') return window.AwsajGuides ? window.AwsajGuides.tour('nf', b) : window.AwsajHowto ? window.AwsajHowto.open('nf', b) : document.getElementById('howDlg').showModal();
     if (a === 'today') return panel('mix', { act: 'today' });
     if (a === 'steps') return NF.open('run');
     if (a === 'one') return panel('mix', { act: 'play', who: 'one' });
