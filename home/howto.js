@@ -57,7 +57,7 @@
     strand: { title: 'The strand page', sub: 'Intervention pathway',
       steps: [['Strand assessment', 'Required: before the strand is first taught (often day 1 of a domain), Form A or Form B.'], ['Starting grade', 'Pick the grade where the group starts.'],
         ['Step check Before', 'On the first day.'], ['The lessons', 'Teach them in order. The Short path has the key lessons only.'],
-        ['Step check After', 'On the last day, then go up a grade.']],
+        ['Step check After', 'At the end of each grade step, then keep going up. Stop when the grade level group finishes its domain, then retest. If every group is on Intervention, stop when the pathway schedule ends.']],
       next: 'Intervention is for students more than 2 years behind AND who cannot access the grade level curriculum.' },
     nf: { title: 'Number Fluency', sub: '2 minutes a day',
       steps: [['Grade and level', 'Pick the class\u2019s grade and level at the top. It is kept on this device only.'],

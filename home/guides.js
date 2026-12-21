@@ -29,11 +29,11 @@
   const chip = (cls, name, r, line) => `<div class="awg-arow"><span class="awg-chip ${cls}">${name}</span>${rq(r)}</div>` + (line ? `<div class="awg-small">${line}</div>` : '');
   const MINI = {
     name: '<div class="awg-fld">Ms Sara</div>' + pills('3'),
-    groups: band('Group 1', '#7A9AC2', 'Grade level \u00b7 Grade 3', 'Lesson 6') + band('Group 2', '#7A9AC2', 'Grade level \u00b7 Grade 3', 'Lesson 6') + band('Group 3', '#F2C8A0', 'Intervention \u00b7 Addition and Subtraction', 'Rung G1'),
+    groups: band('Group 1', '#7A9AC2', 'Grade level \u00b7 Grade 3', 'Lesson 6') + band('Group 2', '#7A9AC2', 'Grade level \u00b7 Grade 3', 'Lesson 6') + band('Group 3', '#F2C8A0', 'Intervention \u00b7 Addition and Subtraction', 'Lesson 4'),
     assess: chip('st', 'Strand assessment', 1, 'Before the strand is first taught') + three,
     pathway: '<div class="awg-seg"><span class="on">Grade level<small>Most groups</small></span><span>Intervention<small>More than 2 years behind</small></span></div>',
     follow: '<div class="awg-small awg-mono">Grade level</div><div class="awg-bar"><i style="width:55%"></i></div><div class="awg-small">Lesson 6 of 11 \u00b7 to the end of the unit</div>' +
-      '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-rungs"><span class="d">K</span><span class="n">G1</span><span>G2</span><span>G3</span></div><div class="awg-small">To the end of the rung (one grade step)</div>',
+      '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-small">Until the grade level group finishes, then retest.</div>',
     reassess: chip('dm', 'Domain assessment', 1) + '<div class="awg-loop">Look at the results <b>\u203a</b> keep or change groups <b>\u203a</b> back to step 2</div>',
     today: '<div class="awg-tile"><span class="n" style="background:#7A9AC2">6</span><div><span class="awg-mono awg-small">Today \u00b7 Week 15</span><b>Unit fractions on a number line</b></div><span class="t">Teach</span></div>',
     teach: '<div class="awg-player"><span class="sec">I Do</span><span class="circ">1</span><span class="q">What fraction is shaded?</span></div>',
@@ -53,9 +53,9 @@
       ['Give the assessment', 'Give the strand assessment before the strand is first taught. It is required. It shows where each student starts.', 'assess', ASSESS, 'Assessments'],
       ['Make your groups', 'Look at the results for natural groups. Think about class dynamics. 1 to 3 groups is best. Whole class is fine when it works.', 'groups', TRACK, 'My Teaching'],
       ['Choose their pathway', 'Grade level for most groups. Intervention only for students more than 2 years behind AND who cannot access grade level.', 'pathway', HOME, 'Home \u00b7 Your path step 4'],
-      ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach to the end of the rung (one grade step).', 'follow', TRACK, 'My Teaching'],
-      ['Reassess', 'Give the domain assessment (required) or the step check After. Look at your groups again and change them if needed.', 'reassess', ASSESS, 'Assessments']] },
-    units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: Step check Before, the lessons in order, Step check After, then go up a rung.', steps: [
+      ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach until the grade level group finishes, then retest. If every group is on Intervention, teach until the Intervention schedule for that strand ends.', 'follow', TRACK, 'My Teaching'],
+      ['Reassess', 'Give the domain assessment (required). Retest the intervention groups. Look at your groups again and change them if needed.', 'reassess', ASSESS, 'Assessments']] },
+    units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then retest. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
       ['Open today\u2019s lesson', 'My Teaching shows each group. Today\u2019s lesson is the big tile.', 'today', TRACK, 'My Teaching'],
       ['Teach it', 'Press Teach. The lesson opens on the board, part by part.', 'teach', TRACK, 'Lesson player'],
       ['Mark it Taught', 'When you finish, press Taught. Or press Skip. The next lesson moves up.', 'mark', TRACK, 'My Teaching'],
