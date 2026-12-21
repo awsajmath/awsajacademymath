@@ -151,16 +151,15 @@
   "goal": "We find: 4.45 + 3.78.",
   "steps": [
    "Write 4.45 over 3.78. Line up the decimal points.",
-   "Hundredths: 5 + 8 = 13. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 4 + 7 + 1 = 12. Exchange 10 tenths for 1 one.",
-   "Ones: 4 + 3 + 1 = 8.",
+   "Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 4 + 7 + the small 1 = 12. Write 2. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 4 + 3 + the small 1 = 8.",
    "So 4.45 + 3.78 = 8.23."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "4.45 + 3.78 = 8.23."
   ],
   "answer": "4.45 + 3.78 = 8.23.",
@@ -175,11 +174,9 @@
    "Ones: 4 + 3 = 7.",
    "So 4.45 + 3.21 = 7.66."
   ],
-  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Add each place.",
    "4.45 + 3.21 = 7.66."
   ],
   "answer": "4.45 + 3.21 = 7.66."
@@ -188,16 +185,15 @@
   "goal": "We find: 0.85 + 0.26.",
   "steps": [
    "Write 0.85 over 0.26. Line up the decimal points.",
-   "Hundredths: 5 + 6 = 11. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 8 + 2 + 1 = 11. Exchange 10 tenths for 1 one.",
-   "Ones: 0 + 0 + 1 = 1.",
+   "Hundredths: 5 + 6 = 11. Write 1. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 8 + 2 + the small 1 = 11. Write 1. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 0 + 0 + the small 1 = 1.",
    "So 0.85 + 0.26 = 1.11."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "0.85 + 0.26 = 1.11."
   ],
   "answer": "0.85 + 0.26 = 1.11."
@@ -206,16 +202,16 @@
   "goal": "We find: 7.75 + 2.46.",
   "steps": [
    "Write 7.75 over 2.46. Line up the decimal points.",
-   "Hundredths: 5 + 6 = 11. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 7 + 4 + 1 = 12. Exchange 10 tenths for 1 one.",
-   "Ones: 7 + 2 + 1 = 10. Exchange 10 ones for 1 ten.",
+   "Hundredths: 5 + 6 = 11. Write 1. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 7 + 4 + the small 1 = 12. Write 2. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 7 + 2 + the small 1 = 10. Write 0. Exchange 10 ones for 1 ten: write a small 1 under the tens.",
+   "Tens: only the small 1. Write 1.",
    "So 7.75 + 2.46 = 10.21."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "7.75 + 2.46 = 10.21."
   ],
   "answer": "7.75 + 2.46 = 10.21."
@@ -224,16 +220,15 @@
   "goal": "We find: 5.67 + 2.58.",
   "steps": [
    "Write 5.67 over 2.58. Line up the decimal points.",
-   "Hundredths: 7 + 8 = 15. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 6 + 5 + 1 = 12. Exchange 10 tenths for 1 one.",
-   "Ones: 5 + 2 + 1 = 8.",
+   "Hundredths: 7 + 8 = 15. Write 5. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 6 + 5 + the small 1 = 12. Write 2. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 5 + 2 + the small 1 = 8.",
    "So 5.67 + 2.58 = 8.25."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "5.67 + 2.58 = 8.25."
   ],
   "answer": "5.67 + 2.58 = 8.25."
@@ -243,15 +238,15 @@
   "steps": [
    "Write 8.95 over 4.43. Line up the decimal points.",
    "Hundredths: 5 + 3 = 8.",
-   "Tenths: 9 + 4 = 13. Exchange 10 tenths for 1 one.",
-   "Ones: 8 + 4 + 1 = 13. Exchange 10 ones for 1 ten.",
+   "Tenths: 9 + 4 = 13. Write 3. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 8 + 4 + the small 1 = 13. Write 3. Exchange 10 ones for 1 ten: write a small 1 under the tens.",
+   "Tens: only the small 1. Write 1.",
    "So 8.95 + 4.43 = 13.38."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "8.95 + 4.43 = 13.38."
   ],
   "answer": "8.95 + 4.43 = 13.38."
@@ -264,11 +259,9 @@
    "Ones: 5 + 2 = 7.",
    "So 5.3 + 2.5 = 7.8."
   ],
-  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Add each place.",
    "5.3 + 2.5 = 7.8."
   ],
   "answer": "5.3 + 2.5 = 7.8."
@@ -282,11 +275,9 @@
    "Ones: 6 + 3 = 9.",
    "So 6.03 + 3.91 = 9.94."
   ],
-  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Add each place.",
    "6.03 + 3.91 = 9.94."
   ],
   "answer": "6.03 + 3.91 = 9.94."
@@ -295,16 +286,15 @@
   "goal": "We find: 2.37 + 1.46.",
   "steps": [
    "Write 2.37 over 1.46. Line up the decimal points.",
-   "Hundredths: 7 + 6 = 13. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 3 + 4 + 1 = 8.",
+   "Hundredths: 7 + 6 = 13. Write 3. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 3 + 4 + the small 1 = 8.",
    "Ones: 2 + 1 = 3.",
    "So 2.37 + 1.46 = 3.83."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "2.37 + 1.46 = 3.83."
   ],
   "answer": "2.37 + 1.46 = 3.83."
@@ -313,16 +303,16 @@
   "goal": "We find: 6.37 + 6.26.",
   "steps": [
    "Write 6.37 over 6.26. Line up the decimal points.",
-   "Hundredths: 7 + 6 = 13. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 3 + 2 + 1 = 6.",
-   "Ones: 6 + 6 = 12. Exchange 10 ones for 1 ten.",
+   "Hundredths: 7 + 6 = 13. Write 3. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 3 + 2 + the small 1 = 6.",
+   "Ones: 6 + 6 = 12. Write 2. Exchange 10 ones for 1 ten: write a small 1 under the tens.",
+   "Tens: only the small 1. Write 1.",
    "So 6.37 + 6.26 = 12.63."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "6.37 + 6.26 = 12.63."
   ],
   "answer": "6.37 + 6.26 = 12.63."
@@ -331,16 +321,15 @@
   "goal": "We find: 3.14 + 5.78.",
   "steps": [
    "Write 3.14 over 5.78. Line up the decimal points.",
-   "Hundredths: 4 + 8 = 12. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 1 + 7 + 1 = 9.",
+   "Hundredths: 4 + 8 = 12. Write 2. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 1 + 7 + the small 1 = 9.",
    "Ones: 3 + 5 = 8.",
    "So 3.14 + 5.78 = 8.92."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "3.14 + 5.78 = 8.92."
   ],
   "answer": "3.14 + 5.78 = 8.92."

@@ -115,15 +115,14 @@
   "goal": "We find: 0.56 + 0.12, using 56 + 12 = 68.",
   "steps": [
    "0.56 is 56 hundredths. 0.12 is 12 hundredths.",
-   "I know 56 + 12 = 68.",
-   "56 hundredths and 12 hundredths make 68 hundredths.",
-   "68 hundredths is 0.68.",
+   "Shade 56 squares in red. Then shade 12 more in blue.",
+   "56 hundredths + 12 hundredths = 68 hundredths.",
    "So 0.56 + 0.12 = 0.68."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is hundredths.",
+  "why": "The numbers are hundredths. 56 hundredths + 12 hundredths works like 56 + 12.",
   "say": [
-   "I know 56 + 12 = 68.",
-   "Same digits, same places.",
+   "0.56 is 56 hundredths.",
+   "56 + 12 = 68.",
    "0.56 + 0.12 = 0.68."
   ],
   "answer": "0.56 + 0.12 = 0.68.",
@@ -132,16 +131,15 @@
  "exit-1": {
   "goal": "We find: 0.5 + 0.12.",
   "steps": [
-   "0.5 is 5 tenths. That is 50 hundredths.",
-   "0.12 is 12 hundredths.",
-   "50 + 12 = 62, so that is 62 hundredths.",
-   "62 hundredths is 0.62.",
+   "0.5 is 5 tenths, that is 50 hundredths. 0.12 is 12 hundredths.",
+   "Shade 50 squares in red. Then shade 12 more in blue.",
+   "50 hundredths + 12 hundredths = 62 hundredths.",
    "So 0.5 + 0.12 = 0.62."
   ],
-  "why": "5 tenths is the same as 50 hundredths, so we add hundredths to hundredths.",
+  "why": "The numbers are hundredths. 50 hundredths + 12 hundredths works like 50 + 12.",
   "say": [
-   "0.5 is 5 tenths.",
-   "Tenths with tenths.",
+   "0.5 is 50 hundredths.",
+   "50 + 12 = 62.",
    "0.5 + 0.12 = 0.62."
   ],
   "answer": "0.5 + 0.12 = 0.62."
@@ -150,15 +148,14 @@
   "goal": "We find: 3 tenths + 4 tenths, using 3 + 4 = 7.",
   "steps": [
    "0.3 is 3 tenths. 0.4 is 4 tenths.",
-   "I know 3 + 4 = 7.",
-   "3 tenths and 4 tenths make 7 tenths.",
-   "So 3 tenths + 4 tenths = 7 tenths, and 0.3 + 0.4 = 0.7."
+   "Shade 3 tenths in red. Then shade 4 more in blue.",
+   "3 tenths + 4 tenths = 7 tenths.",
+   "So 0.3 + 0.4 = 0.7."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is tenths.",
+  "why": "The numbers are tenths. 3 tenths + 4 tenths works like 3 + 4.",
   "say": [
-   "I know 3 + 4 = 7.",
-   "So 3 tenths + 4 tenths,",
-   "that is 7 tenths.",
+   "0.3 is 3 tenths.",
+   "3 + 4 = 7.",
    "0.3 + 0.4 = 0.7."
   ],
   "answer": "3 tenths + 4 tenths = 7 tenths. 0.3 + 0.4 = 0.7."
@@ -166,16 +163,15 @@
  "ido-1": {
   "goal": "We find: 0.34 + 0.15, using 34 + 15 = 49.",
   "steps": [
-   "Each small square is 1 hundredth.",
    "0.34 is 34 hundredths. 0.15 is 15 hundredths.",
-   "I know 34 + 15 = 49.",
-   "34 hundredths + 15 hundredths = 49 hundredths, that is 0.49.",
+   "Shade 34 squares in red. Then shade 15 more in blue.",
+   "34 hundredths + 15 hundredths = 49 hundredths.",
    "So 0.34 + 0.15 = 0.49."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is hundredths.",
+  "why": "The numbers are hundredths. 34 hundredths + 15 hundredths works like 34 + 15.",
   "say": [
-   "I know 34 + 15 = 49.",
-   "Hundredths stay hundredths.",
+   "0.34 is 34 hundredths.",
+   "34 + 15 = 49.",
    "0.34 + 0.15 = 0.49."
   ],
   "answer": "0.34 + 0.15 = 0.49."
@@ -183,16 +179,15 @@
  "ido-2": {
   "goal": "We find: 0.56 − 0.12, using 56 − 12 = 44.",
   "steps": [
-   "Each small square is 1 hundredth.",
    "0.56 is 56 hundredths. 0.12 is 12 hundredths.",
-   "I know 56 − 12 = 44.",
-   "56 hundredths − 12 hundredths = 44 hundredths, that is 0.44.",
+   "Shade 56 squares in red. Cross out 12 of them.",
+   "56 hundredths − 12 hundredths = 44 hundredths.",
    "So 0.56 − 0.12 = 0.44."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is hundredths.",
+  "why": "The numbers are hundredths. 56 hundredths − 12 hundredths works like 56 − 12.",
   "say": [
-   "I know 56 − 12 = 44.",
-   "Hundredths stay hundredths.",
+   "0.56 is 56 hundredths.",
+   "56 − 12 = 44.",
    "0.56 − 0.12 = 0.44."
   ],
   "answer": "0.56 − 0.12 = 0.44."
@@ -200,16 +195,15 @@
  "wedo-0": {
   "goal": "We find: 0.02 + 0.06, using 2 + 6 = 8.",
   "steps": [
-   "Each small square is 1 hundredth.",
    "0.02 is 2 hundredths. 0.06 is 6 hundredths.",
-   "I know 2 + 6 = 8.",
-   "2 hundredths + 6 hundredths = 8 hundredths, that is 0.08.",
+   "Shade 2 squares in red. Then shade 6 more in blue.",
+   "2 hundredths + 6 hundredths = 8 hundredths.",
    "So 0.02 + 0.06 = 0.08."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is hundredths.",
+  "why": "The numbers are hundredths. 2 hundredths + 6 hundredths works like 2 + 6.",
   "say": [
-   "I know 2 + 6 = 8.",
-   "Hundredths stay hundredths.",
+   "0.02 is 2 hundredths.",
+   "2 + 6 = 8.",
    "0.02 + 0.06 = 0.08."
   ],
   "answer": "0.02 + 0.06 = 0.08."
@@ -217,16 +211,15 @@
  "youdo-1": {
   "goal": "We find: 0.23 + 0.41, using 23 + 41 = 64.",
   "steps": [
-   "Each small square is 1 hundredth.",
    "0.23 is 23 hundredths. 0.41 is 41 hundredths.",
-   "I know 23 + 41 = 64.",
-   "23 hundredths + 41 hundredths = 64 hundredths, that is 0.64.",
+   "Shade 23 squares in red. Then shade 41 more in blue.",
+   "23 hundredths + 41 hundredths = 64 hundredths.",
    "So 0.23 + 0.41 = 0.64."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is hundredths.",
+  "why": "The numbers are hundredths. 23 hundredths + 41 hundredths works like 23 + 41.",
   "say": [
-   "I know 23 + 41 = 64.",
-   "Hundredths stay hundredths.",
+   "0.23 is 23 hundredths.",
+   "23 + 41 = 64.",
    "0.23 + 0.41 = 0.64."
   ],
   "answer": "0.23 + 0.41 = 0.64."
@@ -234,16 +227,15 @@
  "youdo-2": {
   "goal": "We find: 9 hundredths − 4 hundredths, using 9 − 4 = 5.",
   "steps": [
-   "Each small square is 1 hundredth.",
    "0.09 is 9 hundredths. 0.04 is 4 hundredths.",
-   "I know 9 − 4 = 5.",
-   "9 hundredths − 4 hundredths = 5 hundredths, that is 0.05.",
+   "Shade 9 squares in red. Cross out 4 of them.",
+   "9 hundredths − 4 hundredths = 5 hundredths.",
    "So 0.09 − 0.04 = 0.05."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is hundredths.",
+  "why": "The numbers are hundredths. 9 hundredths − 4 hundredths works like 9 − 4.",
   "say": [
-   "I know 9 − 4 = 5.",
-   "Hundredths stay hundredths.",
+   "0.09 is 9 hundredths.",
+   "9 − 4 = 5.",
    "0.09 − 0.04 = 0.05."
   ],
   "answer": "9 hundredths − 4 hundredths = 5 hundredths. 0.09 − 0.04 = 0.05."
@@ -251,16 +243,15 @@
  "youdo-3": {
   "goal": "We find: 0.67 − 0.25.",
   "steps": [
-   "Each small square is 1 hundredth.",
    "0.67 is 67 hundredths. 0.25 is 25 hundredths.",
-   "Think of the whole numbers: 67 − 25 = 42.",
-   "67 hundredths − 25 hundredths = 42 hundredths, that is 0.42.",
+   "Shade 67 squares in red. Cross out 25 of them.",
+   "67 hundredths − 25 hundredths = 42 hundredths.",
    "So 0.67 − 0.25 = 0.42."
   ],
-  "why": "The digits are the same as in 67 − 25; only the place is hundredths.",
+  "why": "The numbers are hundredths. 67 hundredths − 25 hundredths works like 67 − 25.",
   "say": [
-   "Think 67 − 25 = 42.",
-   "Hundredths stay hundredths.",
+   "0.67 is 67 hundredths.",
+   "67 − 25 = 42.",
    "0.67 − 0.25 = 0.42."
   ],
   "answer": "0.67 − 0.25 = 0.42."
@@ -269,15 +260,14 @@
   "goal": "We find: 0.14 + 0.36.",
   "steps": [
    "0.14 is 14 hundredths. 0.36 is 36 hundredths.",
-   "Hundredths: 4 + 6 = 10. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 1 + 3 + 1 = 5. Hundredths: 0.",
-   "Check: 14 + 36 = 50, and 50 hundredths is 0.50.",
-   "So 0.14 + 0.36 = 0.50, which is 0.5."
+   "Shade 14 squares in red. Then shade 36 more in blue.",
+   "14 hundredths + 36 hundredths = 50 hundredths.",
+   "So 0.14 + 0.36 = 0.50, that is 0.5."
   ],
-  "why": "10 hundredths make 1 tenth, so 50 hundredths is 5 tenths.",
+  "why": "The numbers are hundredths. 14 hundredths + 36 hundredths works like 14 + 36.",
   "say": [
-   "10 hundredths make 1 tenth.",
-   "I exchange.",
+   "0.14 is 14 hundredths.",
+   "14 + 36 = 50.",
    "0.14 + 0.36 = 0.5."
   ],
   "answer": "0.14 + 0.36 = 0.5 (0.50)."
@@ -286,15 +276,14 @@
   "goal": "We find: 5 tenths + 3 tenths, using 5 + 3 = 8.",
   "steps": [
    "0.5 is 5 tenths. 0.3 is 3 tenths.",
-   "I know 5 + 3 = 8.",
-   "5 tenths and 3 tenths make 8 tenths.",
-   "So 5 tenths + 3 tenths = 8 tenths, and 0.5 + 0.3 = 0.8."
+   "Shade 5 tenths in red. Then shade 3 more in blue.",
+   "5 tenths + 3 tenths = 8 tenths.",
+   "So 0.5 + 0.3 = 0.8."
   ],
-  "why": "The digits are the same as in the whole number fact; only the place is tenths.",
+  "why": "The numbers are tenths. 5 tenths + 3 tenths works like 5 + 3.",
   "say": [
-   "I know 5 + 3 = 8.",
-   "So 5 tenths + 3 tenths,",
-   "that is 8 tenths.",
+   "0.5 is 5 tenths.",
+   "5 + 3 = 8.",
    "0.5 + 0.3 = 0.8."
   ],
   "answer": "5 tenths + 3 tenths = 8 tenths. 0.5 + 0.3 = 0.8."
@@ -302,18 +291,51 @@
  "youdo-6": {
   "goal": "We find: how much juice is left.",
   "steps": [
-   "Bar model: the whole is 0.75 L. Take away 0.2 L and 0.15 L.",
-   "First, 0.75 − 0.2. Write 0.2 as 0.20. Line up the points.",
-   "75 − 20 = 55, so 0.75 − 0.20 = 0.55.",
-   "Then 0.55 − 0.15. 55 − 15 = 40, so that is 0.40.",
-   "So 0.4 L of juice is left."
+   "Read the story two times.",
+   "Circle 0.75, 0.2 and 0.15.",
+   "Draw a bar model. The whole is 0.75 L. Mark 0.2 L on it.",
+   "First work out 0.75 − 0.2. That is what is left.",
+   "Then take away 0.15 from what is left.",
+   "So 0.75 − 0.2 = 0.55, and 0.55 − 0.15 = 0.4. 0.4 L of juice is left."
   ],
-  "why": "Each drink is taken away from what is left, one drink at a time.",
+  "why": "The bar shows each part taken away. Work out what is left, one part at a time.",
   "say": [
-   "Take away one drink at a time.",
-   "0.75 − 0.2 = 0.55.",
-   "0.55 − 0.15 = 0.4."
+   "The juice goes down.",
+   "First work out what is left.",
+   "0.4 L of juice is left."
   ],
   "answer": "0.75 − 0.2 = 0.55, then 0.55 − 0.15 = 0.4. 0.4 L of juice is left."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.8 − 0.3.",
+  "steps": [
+   "0.8 is 8 tenths. 0.3 is 3 tenths.",
+   "Shade 8 tenths in red. Cross out 3 of them.",
+   "8 tenths − 3 tenths = 5 tenths.",
+   "So the missing part is 0.5: 0.8 − 0.3 = 0.5."
+  ],
+  "why": "The numbers are tenths. 8 tenths − 3 tenths works like 8 − 3.",
+  "say": [
+   "0.8 is 8 tenths.",
+   "8 − 3 = 5.",
+   "0.8 − 0.3 = 0.5."
+  ],
+  "answer": "The missing part is 0.5. 0.8 − 0.3 = 0.5."
+ },
+ "youdo-4": {
+  "goal": "We find: 0.45 + 0.3.",
+  "steps": [
+   "0.45 is 45 hundredths. 0.3 is 3 tenths, that is 30 hundredths.",
+   "Shade 45 squares in red. Then shade 30 more in blue.",
+   "45 hundredths + 30 hundredths = 75 hundredths.",
+   "So 0.45 + 0.3 = 0.75. Circle b)."
+  ],
+  "why": "The numbers are hundredths. 45 hundredths + 30 hundredths works like 45 + 30.",
+  "say": [
+   "0.45 is 45 hundredths.",
+   "45 + 30 = 75.",
+   "0.45 + 0.3 = 0.75."
+  ],
+  "answer": "b) 0.75"
  }
 }

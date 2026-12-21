@@ -322,15 +322,13 @@
  "warm-2": {
   "goal": "We find: b in 3b = 21.",
   "steps": [
-   "3b means 3 groups of b.",
    "Undo × 3: share 21 into 3 equal parts.",
-   "21 ÷ 3 = 7. Check: 3 × 7 = 21.",
    "So b = 7."
   ],
-  "why": "Dividing undoes multiplying, so b is 21 ÷ 3.",
+  "why": "Sharing into equal groups undoes multiplying.",
   "say": [
-   "Divide undoes multiply.",
-   "21 ÷ 3 = 7.",
+   "Share into equal groups.",
+   "1 group is the unknown.",
    "b = 7."
   ],
   "answer": "b = 7."

@@ -189,17 +189,15 @@
  "ido-0": {
   "goal": "We find: 15 counters shared into 5 groups, and the division.",
   "steps": [
-   "Draw a bar for 15. Split it into 5 equal parts.",
-   "There are 15 altogether. There are 5 groups.",
-   "Deal 1 at a time. Each part is 3.",
-   "Check: 3 + 3 + 3 + 3 + 3 = 15.",
-   "So 15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3."
+   "Draw 5 circles for the 5 groups. Draw 15 dots.",
+   "Deal 1 dot into each group. Keep going until all 15 dots are dealt.",
+   "Count the dots in 1 group.",
+   "So there are 15 altogether, 5 groups and 3 in each group. 15 ÷ 5 = 3."
   ],
-  "why": "We know the number of groups, so we share to find how many in each.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "I know there are 5 groups.",
-   "I deal 1 at a time.",
-   "3 in each group.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "15 ÷ 5 = 3."
   ],
   "answer": "15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3."
@@ -207,68 +205,66 @@
  "ido-1": {
   "goal": "We find: 15 counters in groups of 5, and the division.",
   "steps": [
-   "Draw a bar for 15. Mark off parts of 5: 5, 10, 15.",
-   "There are 15 altogether. There are 5 in each group.",
-   "Count the parts: 3 groups.",
-   "Check: 5 + 5 + 5 = 15.",
-   "So 15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
+   "Draw 15 dots.",
+   "Circle 5 dots. Then circle 5 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So there are 15 altogether, 3 groups and 5 in each group. 15 ÷ 5 = 3."
   ],
-  "why": "We know the size of each group, so we count how many groups.",
+  "why": "Each ring holds 5. The rings are the groups.",
   "say": [
-   "I know each group has 5.",
-   "I take 5 at a time.",
-   "3 groups of 5.",
+   "Each ring has 5.",
+   "Count the rings.",
    "15 ÷ 5 = 3."
   ],
   "answer": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
  },
  "youdo-1": {
-  "goal": "We find: how many groups of 6.",
+  "goal": "We find: how many groups of 6 in 30.",
   "steps": [
    "Count the cubes: 30.",
    "Circle 6 cubes. Then circle 6 more, until every one is in a ring.",
-   "Count in 6s: 6, 12, 18, 24, 30.",
-   "Count the rings: 5.",
+   "Count the rings.",
    "So there are 5 groups of 6."
   ],
-  "why": "Each ring has 6, so the rings tell us how many groups.",
+  "why": "Each ring holds 6. The rings are the groups.",
   "say": [
-   "Each group has 6.",
-   "6, 12, 18, 24, 30.",
-   "There are 5 groups."
+   "Each ring has 6.",
+   "Count the rings.",
+   "5 groups of 6."
   ],
   "answer": "5 groups.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: how many groups of 5 can be made from 35.",
+  "goal": "We find: how many groups of 5 in 35.",
   "steps": [
-   "Draw a bar for 35.",
-   "Mark off parts of 5: 5, 10, 15, 20, 25, 30, 35.",
-   "Count the parts: 7.",
-   "35 ÷ 5 = 7.",
-   "So 7 groups of 5 can be made from 35."
+   "Draw 35 dots.",
+   "Circle 5 dots. Then circle 5 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So there are 7 groups of 5."
   ],
-  "why": "We know 5 go in each group, so we count how many 5s make 35.",
+  "why": "Each ring holds 5. The rings are the groups.",
   "say": [
-   "I count in 5s to 35.",
-   "There are 7 fives.",
-   "35 ÷ 5 = 7."
+   "Each ring has 5.",
+   "Count the rings.",
+   "7 groups of 5."
   ],
   "answer": "7 groups."
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each person gets.",
+  "goal": "We find: how many stickers each person gets, and the division.",
   "steps": [
-   "Dana and 1 friend: that is 2 people.",
-   "Draw a bar for 16. Split it into 2 equal parts.",
-   "Each part is 8. Check: 8 + 8 = 16.",
-   "So 16 ÷ 2 = 8. Each person gets 8 stickers."
+   "Read the story two times.",
+   "Circle 16 and 1.",
+   "Count the people: Dana and 1 friend.",
+   "Draw 2 plates: 1 for Dana and 1 for the friend. Draw 16 dots.",
+   "Deal 1 dot onto each plate. Keep going until all 16 dots are dealt.",
+   "So each person gets 8 stickers: 16 ÷ 2 = 8."
   ],
-  "why": "Dana gets stickers too, so we share 16 into 2 equal parts.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "Dana and 1 friend.",
-   "That is 2 people.",
+   "Deal 1 at a time.",
+   "Count 1 plate.",
    "16 ÷ 2 = 8."
   ],
   "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."

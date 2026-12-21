@@ -148,13 +148,11 @@
  "pre-0": {
   "goal": "We find: 0.5 + 0.25.",
   "steps": [
-   "0.5 is 5 tenths. That is 50 hundredths.",
-   "0.25 is 25 hundredths.",
-   "50 + 25 = 75. That is 75 hundredths.",
-   "75 hundredths is 0.75.",
+   "0.5 is 5 tenths, that is 50 hundredths. 0.25 is 25 hundredths.",
+   "50 hundredths + 25 hundredths = 75 hundredths.",
    "So 0.5 + 0.25 = 0.75."
   ],
-  "why": "Both numbers in hundredths means we add like with like.",
+  "why": "The numbers are hundredths. 50 hundredths + 25 hundredths works like 50 + 25.",
   "say": [
    "0.5 is 50 hundredths.",
    "50 + 25 = 75.",

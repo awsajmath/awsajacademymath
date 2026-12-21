@@ -247,16 +247,17 @@
   "goal": "We find: 7.5 − 2.38.",
   "steps": [
    "Write 7.5 over 2.38. Line up the decimal points.",
-   "7.5 is 7.50. Hundredths: 0 is less than 8.",
-   "Exchange 1 tenth for 10 hundredths: 4 tenths and 10 hundredths.",
-   "Hundredths: 10 − 8 = 2. Tenths: 4 − 3 = 1.",
+   "7.5 has no hundredths. Write 0 there.",
+   "Hundredths: 0 is less than 8. Exchange 1 tenth for 10 hundredths: 10 − 8 = 2.",
+   "Tenths: 4 − 3 = 1.",
    "Ones: 7 − 2 = 5.",
    "So 7.5 − 2.38 = 5.12."
   ],
-  "why": "Writing 0 fills the empty place, and exchanging gives enough hundredths to take away.",
+  "why": "1 of a place makes 10 of the place to its right. The number stays the same.",
   "say": [
-   "7.5 is 7.50.",
-   "Exchange 1 tenth.",
+   "Points under points.",
+   "7.5 is the same as 7.50.",
+   "Not enough here: I exchange.",
    "7.5 − 2.38 = 5.12."
   ],
   "answer": "7.5 − 2.38 = 5.12."
@@ -265,17 +266,17 @@
   "goal": "We find: 6.4 + 2.75.",
   "steps": [
    "Write 6.4 over 2.75. Line up the decimal points.",
-   "6.4 is 6.40.",
+   "6.4 has no hundredths. Write 0 there.",
    "Hundredths: 0 + 5 = 5.",
-   "Tenths: 4 + 7 = 11. Exchange 10 tenths for 1 one.",
-   "Ones: 6 + 2 + 1 = 9.",
+   "Tenths: 4 + 7 = 11. Write 1. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 6 + 2 + the small 1 = 9.",
    "So 6.4 + 2.75 = 9.15."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "6.4 is the same as 6.40.",
+   "10 or more: I exchange.",
    "6.4 + 2.75 = 9.15."
   ],
   "answer": "6.4 + 2.75 = 9.15."

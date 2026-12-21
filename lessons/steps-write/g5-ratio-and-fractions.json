@@ -91,8 +91,8 @@
   "why": "4/9 is 4 parts of 9. The rest are pears.",
   "say": [
    "9 boxes in all.",
-   "4 apples, 5 pears.",
-   "4 : 5."
+   "4 shaded for apples.",
+   "Apples to pears: 4 : 5."
   ],
   "answer": "apples : pears = 4 : 5"
  },
@@ -169,8 +169,8 @@
   "why": "2/7 is 2 parts of 7. The rest are white.",
   "say": [
    "7 boxes in all.",
-   "2 red, 5 white.",
-   "2 : 5."
+   "2 shaded for red.",
+   "Red to white: 2 : 5."
   ],
   "answer": "red : white = 2 : 5"
  },

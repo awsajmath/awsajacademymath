@@ -79,8 +79,8 @@
  "pre-2": {
   "goal": "We find: 7,242 + 36,210.",
   "steps": [
-   "Ones: 2 + 0 = 2. Write 2.",
-   "Tens: 4 + 1 = 5. Write 5.",
+   "Write 7,242 and 36,210 in columns, ones under ones.",
+   "Ones: 2 + 0 = 2. Write 2. Tens: 4 + 1 = 5. Write 5.",
    "Hundreds: 2 + 2 = 4. Write 4.",
    "Thousands: 7 + 6 = 13. Write 3. Exchange 10 thousands for 1 ten thousand: a small 1 under the ten thousands.",
    "Ten thousands: 3 + the exchanged 1 = 4. Write 4.",

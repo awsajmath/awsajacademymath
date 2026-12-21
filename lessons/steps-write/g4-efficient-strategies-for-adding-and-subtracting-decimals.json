@@ -1,18 +1,17 @@
 {
  "youdo-3": {
-  "goal": "We find: 12 − 3.6 = ?",
+  "goal": "We find: 12 − 3.6.",
   "steps": [
-   "Subtract 3 first. Jump back 2 from 12 to 10.",
-   "3 is 2 and 1. Jump back 1 more: 9.",
-   "Now subtract 0.6 from 9.",
+   "Start at 12. Jump back 3: 12 − 3 = 9.",
+   "Then jump back 0.6 from 9.",
    "9 is 8 and 1. 1 − 0.6 = 0.4.",
-   "So 12 − 3 = 9, then 9 − 0.6 = 8.4."
+   "So 12 − 3.6 = 8.4."
   ],
-  "why": "3.6 is 3 and 0.6. Taking 3 gives 9, and taking 0.6 more gives 8.4.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
-   "Subtract the 3 first.",
-   "12 − 3 = 9.",
-   "9 − 0.6 = 8.4."
+   "Jump the ones first.",
+   "Then jump the decimal part.",
+   "12 − 3.6 = 8.4."
   ],
   "answer": "12 − 3 = 9, then 9 − 0.6 = 8.4. 12 − 3.6 = 8.4."
  },
@@ -124,14 +123,13 @@
    "Start at 15. Jump back 4: 15 − 4 = 11.",
    "Then jump back 0.25 from 11.",
    "11 is 10 and 1. 1 − 0.25 = 0.75.",
-   "10 + 0.75 = 10.75.",
    "So 15 − 4.25 = 10.75."
   ],
-  "why": "4.25 is 4 and 0.25, so we take away the 4, then the 0.25.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
-   "Take away the ones first.",
-   "15 − 4 = 11.",
-   "11 − 0.25 = 10.75."
+   "Jump the ones first.",
+   "Then jump the decimal part.",
+   "15 − 4.25 = 10.75."
   ],
   "answer": "15 − 4.25 = 10.75.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -142,31 +140,28 @@
    "2.99 is close to 3. It is 0.01 less than 3.",
    "Add 3 instead: 3 + 1.4 = 4.4.",
    "That is 0.01 too much. Take away 0.01.",
-   "4.4 − 0.01 = 4.39.",
    "So 2.99 + 1.4 = 4.39."
   ],
-  "why": "We added 0.01 too much, so we take 0.01 away at the end.",
+  "why": "3 is 0.01 more than 2.99. Taking 0.01 away puts it right.",
   "say": [
-   "2.99 is close to 3.",
-   "3 + 1.4 = 4.4.",
-   "Take away 0.01: 4.39."
+   "2.99 is nearly 3.",
+   "Add 3, then take 0.01.",
+   "2.99 + 1.4 = 4.39."
   ],
   "answer": "3 + 1.4 = 4.4. 4.4 − 0.01 = 4.39."
  },
  "ido-0": {
   "goal": "We find: 3 + 1.76.",
   "steps": [
-   "1.76 is 1 and 0.7 and 0.06.",
    "Start at 3. Jump 1: 3 + 1 = 4.",
-   "Jump 0.7: 4 + 0.7 = 4.7.",
-   "Jump 0.06: 4.7 + 0.06 = 4.76.",
+   "Then jump 0.76.",
    "So 3 + 1.76 = 4.76."
   ],
-  "why": "We add 1.76 one place at a time: ones, then tenths, then hundredths.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
-   "1.76 is 1, 0.7, 0.06.",
-   "Jump each part.",
-   "4, 4.7, 4.76."
+   "Jump the ones first.",
+   "Then jump the decimal part.",
+   "3 + 1.76 = 4.76."
   ],
   "answer": "3 + 1.76 = 4.76."
  },
@@ -176,14 +171,13 @@
    "Start at 16. Jump back 6: 16 − 6 = 10.",
    "Then jump back 0.33 from 10.",
    "10 is 9 and 1. 1 − 0.33 = 0.67.",
-   "9 + 0.67 = 9.67.",
-   "So 16 − 6 = 10, then 10 − 0.33 = 9.67."
+   "So 16 − 6.33 = 9.67."
   ],
-  "why": "6.33 is 6 and 0.33, so we take away the 6, then the 0.33.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
-   "Take away the ones first.",
-   "16 − 6 = 10.",
-   "10 − 0.33 = 9.67."
+   "Jump the ones first.",
+   "Then jump the decimal part.",
+   "16 − 6.33 = 9.67."
   ],
   "answer": "16 − 6 = 10, then 10 − 0.33 = 9.67. 16 − 6.33 = 9.67."
  },
@@ -191,14 +185,14 @@
   "goal": "We find: 6 + 3.4.",
   "steps": [
    "Start at 6. Jump 3: 6 + 3 = 9.",
-   "Then jump 0.4: 9 + 0.4 = 9.4.",
+   "Then jump 0.4.",
    "So 6 + 3.4 = 9.4."
   ],
-  "why": "3.4 is 3 and 0.4. Ones add to ones, and the 0.4 stays.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
    "Jump the ones first.",
-   "6 + 3 = 9.",
-   "Then 0.4 more: 9.4."
+   "Then jump the decimal part.",
+   "6 + 3.4 = 9.4."
   ],
   "answer": "6 + 3.4 = 9.4."
  },
@@ -207,13 +201,12 @@
   "steps": [
    "Start at 10. Jump back 0.5.",
    "10 is 9 and 1. 1 − 0.5 = 0.5.",
-   "9 + 0.5 = 9.5.",
    "So 10 − 0.5 = 9.5."
   ],
-  "why": "0.5 is half of 1, so the answer is half less than 10.",
+  "why": "There are no whole ones to take away. Use 1 of the ones to take away the decimal part.",
   "say": [
-   "0.5 is half of 1.",
-   "Jump back from 10.",
+   "No ones to jump.",
+   "Jump back 0.5 from 10.",
    "10 − 0.5 = 9.5."
   ],
   "answer": "10 − 0.5 = 9.5."
@@ -222,18 +215,17 @@
   "goal": "We find: 3.1 + 8.",
   "steps": [
    "Start at 8. It is the greater number.",
-   "3.1 is 3 and 0.1.",
    "Jump 3: 8 + 3 = 11.",
-   "Jump 0.1: 11 + 0.1 = 11.1.",
-   "So 3.1 + 8 is 11.1."
+   "Then jump 0.1.",
+   "So 3.1 + 8 = 11.1."
   ],
-  "why": "We can add in any order, so we start with the greater number.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
-   "Start with the greater number.",
-   "8 + 3 = 11.",
-   "11 + 0.1 = 11.1."
+   "Jump the ones first.",
+   "Then jump the decimal part.",
+   "3.1 + 8 = 11.1."
   ],
-  "answer": "8 + 3 = 11, then 11 + 0.1 = 11.1. So 3.1 + 8 is 11.1."
+  "answer": "8 + 3 = 11, then 11 + 0.1 = 11.1. 3.1 + 8 is 11.1."
  },
  "wedo-2": {
   "goal": "We find: 4.99 + 2.3.",
@@ -241,14 +233,13 @@
    "4.99 is close to 5. It is 0.01 less than 5.",
    "Add 5 instead: 5 + 2.3 = 7.3.",
    "That is 0.01 too much. Take away 0.01.",
-   "7.3 − 0.01 = 7.29.",
    "So 4.99 + 2.3 = 7.29."
   ],
-  "why": "We added 0.01 too much, so we take 0.01 away at the end.",
+  "why": "5 is 0.01 more than 4.99. Taking 0.01 away puts it right.",
   "say": [
-   "4.99 is close to 5.",
-   "5 + 2.3 = 7.3.",
-   "Take away 0.01: 7.29."
+   "4.99 is nearly 5.",
+   "Add 5, then take 0.01.",
+   "4.99 + 2.3 = 7.29."
   ],
   "answer": "5 + 2.3 = 7.3. 7.3 − 0.01 = 7.29."
  },
@@ -256,14 +247,14 @@
   "goal": "We find: 6 + 3.5.",
   "steps": [
    "Start at 6. Jump 3: 6 + 3 = 9.",
-   "Then jump 0.5: 9 + 0.5 = 9.5.",
-   "So 6 + 3 = 9, then 9 + 0.5 = 9.5."
+   "Then jump 0.5.",
+   "So 6 + 3.5 = 9.5."
   ],
-  "why": "3.5 is 3 and 0.5, so we add the ones, then the tenths.",
+  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
   "say": [
    "Jump the ones first.",
-   "6 + 3 = 9.",
-   "9 + 0.5 = 9.5."
+   "Then jump the decimal part.",
+   "6 + 3.5 = 9.5."
   ],
   "answer": "6 + 3 = 9, then 9 + 0.5 = 9.5. 6 + 3.5 = 9.5."
  },
@@ -272,13 +263,12 @@
   "steps": [
    "Start at 7. Jump back 0.5.",
    "7 is 6 and 1. 1 − 0.5 = 0.5.",
-   "6 + 0.5 = 6.5.",
    "So 7 − 0.5 = 6.5."
   ],
-  "why": "0.5 is half of 1, so the answer is half less than 7.",
+  "why": "There are no whole ones to take away. Use 1 of the ones to take away the decimal part.",
   "say": [
-   "0.5 is half of 1.",
-   "Jump back from 7.",
+   "No ones to jump.",
+   "Jump back 0.5 from 7.",
    "7 − 0.5 = 6.5."
   ],
   "answer": "7 − 0.5 = 6.5."
@@ -287,14 +277,13 @@
   "goal": "We find: 4.2 + 3.",
   "steps": [
    "Start at 4.2. Jump 3 ones.",
-   "4.2, 5.2, 6.2, 7.2.",
    "The ones go up 3. The 0.2 stays.",
-   "So 4.2 + 3 is 7.2."
+   "So 4.2 + 3 = 7.2."
   ],
-  "why": "3 is 3 ones, so only the ones change.",
+  "why": "Only the ones change. The decimal part stays the same.",
   "say": [
    "Jump 3 ones.",
-   "5.2, 6.2, 7.2.",
+   "The 0.2 stays.",
    "4.2 + 3 = 7.2."
   ],
   "answer": "4.2 + 3 is 7.2."
@@ -305,14 +294,13 @@
    "5.99 is close to 6. It is 0.01 less than 6.",
    "Add 6 instead: 6 + 3.2 = 9.2.",
    "That is 0.01 too much. Take away 0.01.",
-   "9.2 − 0.01 = 9.19.",
    "So 5.99 + 3.2 = 9.19."
   ],
-  "why": "We added 0.01 too much, so we take 0.01 away at the end.",
+  "why": "6 is 0.01 more than 5.99. Taking 0.01 away puts it right.",
   "say": [
-   "5.99 is close to 6.",
-   "6 + 3.2 = 9.2.",
-   "Take away 0.01: 9.19."
+   "5.99 is nearly 6.",
+   "Add 6, then take 0.01.",
+   "5.99 + 3.2 = 9.19."
   ],
   "answer": "6 + 3.2 = 9.2. 9.2 − 0.01 = 9.19."
  },
@@ -320,17 +308,16 @@
   "goal": "We find: 27.46 + 15.87.",
   "steps": [
    "Write 27.46 over 15.87. Line up the decimal points.",
-   "Hundredths: 6 + 7 = 13. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 4 + 8 + 1 = 13. Exchange 10 tenths for 1 one.",
-   "Ones: 7 + 5 + 1 = 13. Exchange 10 ones for 1 ten.",
-   "Tens: 2 + 1 + 1 = 4.",
+   "Hundredths: 6 + 7 = 13. Write 3. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
+   "Tenths: 4 + 8 + the small 1 = 13. Write 3. Exchange 10 tenths for 1 one: write a small 1 under the ones.",
+   "Ones: 7 + 5 + the small 1 = 13. Write 3. Exchange 10 ones for 1 ten: write a small 1 under the tens.",
+   "Tens: 2 + 1 + the small 1 = 4.",
    "So 27.46 + 15.87 = 43.33."
   ],
-  "why": "Lining up the points keeps each place together, and 10 of one place make 1 of the next.",
+  "why": "10 in one place make 1 of the next place. The total stays the same.",
   "say": [
    "Points under points.",
-   "Start with the smallest place.",
-   "Exchange at 10.",
+   "10 or more: I exchange.",
    "27.46 + 15.87 = 43.33."
   ],
   "answer": "27.46 + 15.87 = 43.33.",

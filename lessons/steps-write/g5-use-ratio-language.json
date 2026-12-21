@@ -122,8 +122,8 @@
   "why": "Each group of 3 green cubes has 1 red cube.",
   "say": [
    "1 red for 3 green.",
-   "12 green is 4 groups.",
-   "4 red cubes."
+   "How many groups of 3?",
+   "4 groups: 4 red cubes."
   ],
   "answer": "4 red cubes"
  },
@@ -143,18 +143,18 @@
   "answer": "12 is 3 times as many as 4."
  },
  "exit-1": {
-  "goal": "We find: the red cubes for 12 green cubes.",
+  "goal": "We find: the red cube in 1 group, then the red cubes for 12 green cubes.",
   "steps": [
-   "Ratio table: 1 red cube, 3 green cubes.",
+   "Ratio table: red cubes and green cubes. 1 group has 3 green cubes.",
    "12 green cubes: how many groups of 3?",
-   "Each group has 1 red cube.",
-   "So 12 ÷ 3 = 4 groups: there are 4 red cubes."
+   "The card says \"red cube\": the same number in each group.",
+   "So for every 1 red cube, there are 3 green cubes. 12 ÷ 3 = 4 groups: there are 4 red cubes."
   ],
   "why": "Each group of 3 green cubes has 1 red cube.",
   "say": [
    "1 red for 3 green.",
-   "12 green is 4 groups.",
-   "4 red cubes."
+   "How many groups of 3?",
+   "4 groups: 4 red cubes."
   ],
   "answer": "For every 1 red cube, there are 3 green cubes. There are 4 red cubes.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."

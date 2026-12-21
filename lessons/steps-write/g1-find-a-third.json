@@ -359,14 +359,13 @@
   "goal": "We find: how many on each plate when we share 9 onto 3.",
   "steps": [
    "Deal 9 counters onto 3 plates, 1 at a time.",
-   "Each plate has 3.",
-   "Check: 3 + 3 + 3 = 9. The groups are equal.",
-   "So 9 shared onto 3 plates is 3 on each plate."
+   "Count the counters on 1 plate.",
+   "So there are 3 on each plate."
   ],
-  "why": "Dealing 1 at a time gives every plate the same number.",
+  "why": "Dealing 1 at a time keeps every plate the same.",
   "say": [
-   "1 for each plate.",
-   "Again until none are left.",
+   "Deal 1 at a time.",
+   "Count 1 plate.",
    "3 on each plate."
   ],
   "answer": "3 on each plate."

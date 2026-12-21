@@ -80,15 +80,15 @@
  "pre-1": {
   "goal": "We find: 8.9 + 0.4.",
   "steps": [
-   "Start at 8.9. From 8.9 to 9 is 0.1.",
-   "0.4 is 0.1 and 0.3.",
-   "Jump 0.3 more: 9 + 0.3 = 9.3.",
+   "Start at 8.9 on a number line.",
+   "Jump to 9. That is 0.1.",
+   "0.4 is 0.1 and 0.3. Jump the rest: 0.3 more from 9.",
    "So 8.9 + 0.4 = 9.3."
   ],
-  "why": "We jump to the whole number 9 first, then add the rest.",
+  "why": "9 is an easy number to jump to. The rest of the jump is what is left of 0.4.",
   "say": [
-   "From 8.9 to 9 is 0.1.",
-   "0.4 is 0.1 and 0.3.",
+   "Jump to 9 first.",
+   "Then jump the rest.",
    "8.9 + 0.4 = 9.3."
   ],
   "answer": "8.9 + 0.4 = 9.3."

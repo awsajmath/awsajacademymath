@@ -138,8 +138,8 @@
   "why": "Each group of 4 lemons goes with 1 apple.",
   "say": [
    "4 lemons, 1 apple.",
-   "12 lemons is 3 groups.",
-   "3 apples."
+   "How many groups of 4?",
+   "3 groups: 3 apples."
   ],
   "answer": "3 apples"
  },
@@ -201,9 +201,9 @@
   ],
   "why": "Fewer people need less flour. Both rows change in the same way.",
   "say": [
-   "12 to 6 is ÷ 2.",
-   "Do ÷ 2 to the flour.",
-   "150 g flour."
+   "12 people to 6 people.",
+   "Do the same to the flour.",
+   "÷ 2: 150 g flour."
   ],
   "answer": "÷ 2; 150 g flour"
  },
@@ -233,9 +233,9 @@
   ],
   "why": "3 times the cups need 3 times every ingredient.",
   "say": [
-   "4 to 12 is × 3.",
-   "× 3 on every ingredient.",
-   "24 g tea, 1,200 mL milk."
+   "4 cups to 12 cups.",
+   "The same on every ingredient.",
+   "× 3: 24 g, 1,200 mL."
   ],
   "answer": "× 3; 24 g tea; 1,200 mL milk"
  },

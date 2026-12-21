@@ -122,9 +122,9 @@
   "why": "Each group keeps the same ratio. Both rows change in the same way.",
   "say": [
    "For every 3 red, 5 blue.",
-   "15 red is 5 groups.",
-   "5 groups of 5 blue.",
-   "25 blue pens."
+   "Find the groups of 3.",
+   "Do the same to the blue.",
+   "5 groups, 25 blue pens."
   ],
   "answer": "5 groups; 25 blue pens"
  }

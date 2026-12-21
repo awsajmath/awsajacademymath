@@ -82,11 +82,11 @@
  "exit-0": {
   "goal": "We find: 32,461 + 4,352.",
   "steps": [
+   "Write 32,461 and 4,352 in columns, ones under ones.",
    "Ones: 1 + 2 = 3. Write 3.",
    "Tens: 6 + 5 = 11. Write 1. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
    "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
-   "Thousands: 2 + 4 = 6. Write 6.",
-   "Ten thousands: only 32,461 has a digit. Write 3.",
+   "Thousands: 2 + 4 = 6. Write 6. Ten thousands: only 32,461 has a digit. Write 3.",
    "So 32,461 + 4,352 = 36,813."
   ],
   "why": "10 in one column makes 1 in the next column. We exchange.",

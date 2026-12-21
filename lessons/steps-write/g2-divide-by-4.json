@@ -17,21 +17,19 @@
   "answer": "6 × 5 = 30."
  },
  "warm-1": {
-  "goal": "We find: 10 shared into 2 groups. How many in each?",
+  "goal": "We find: how many in each group when we share 10 into 2.",
   "steps": [
-   "10 things. 2 groups.",
-   "Deal 1 to each group, round and round.",
-   "Stop when all 10 are dealt.",
-   "Count 1 group: 5.",
+   "Deal 10 counters into 2 groups, 1 at a time.",
+   "Count the counters in 1 group.",
    "So there are 5 in each group."
   ],
-  "why": "5 and 5 make 10. 2 × 5 = 10.",
+  "why": "Dealing 1 at a time keeps every group the same.",
   "say": [
-   "Share means the same in each group.",
-   "5 and 5 make 10.",
+   "Deal 1 at a time.",
+   "Count 1 group.",
    "5 in each group."
   ],
-  "answer": "There are 5 in each group."
+  "answer": "5 in each group."
  },
  "warm-2": {
   "goal": "We find: half of 16 = ?",
@@ -298,22 +296,20 @@
   "answer": "36 ÷ 4 = 9."
  },
  "youdo-4": {
-  "goal": "We decide: how many groups of 4 can you make from 28? Circle a, b or c.",
+  "goal": "We find: how many groups of 4 in 28, then circle it.",
   "steps": [
-   "Count up in 4s to 28: 4, 8, 12, 16, 20, 24, 28.",
-   "That is 7 jumps.",
-   "a) 4? No. 4 groups of 4 is 16.",
-   "b) 7? Yes. 7 groups of 4 is 28.",
-   "c) 24? No. 24 groups of 4 is too many.",
-   "So you can make 7 groups of 4. Circle b) 7."
+   "Draw 28 dots.",
+   "Circle 4 dots. Then circle 4 more, until every dot is in a ring.",
+   "Count the rings.",
+   "So 28 dots make 7 groups of 4. Circle b)."
   ],
-  "why": "7 jumps of 4 land on 28. 7 × 4 = 28.",
+  "why": "Each ring holds 4. The rings are the groups.",
   "say": [
-   "Count in 4s to 28.",
-   "7 groups of 4.",
-   "Circle b."
+   "Each ring has 4.",
+   "Count the rings.",
+   "7 groups of 4."
   ],
-  "answer": "You can make 7 groups of 4, so the answer is b) 7."
+  "answer": "b) 7"
  },
  "youdo-5": {
   "goal": "We find: 40 pencils go into 4 pots equally. How many in each pot?",
