@@ -8,7 +8,8 @@
 - See it: the column method in the place value chart with a dots chart under it in the same columns and colors (the G3 cards' "Draw dots for each number", the G4 "counters beside the column method"); the column lit in the method is the column whose 10 dots are ringed (arrow "10 → 1" to the next column).
 - One step per column from the ones: "Add the tens: 4 + 7 + the exchanged 1. That is 10 or more. Exchange 10 tens for 1 hundred: write a small 1 under the hundreds. Write the tens that are left in the answer." / "Add the hundreds: 3 + 2 + the exchanged 1. Write the hundreds in the answer." That column's answer box turns gold with a ? (no digit shown). A column with an exchanged 1 always has its own step; with 5 or more columns, 2 plain columns (no exchange in or out) may share a step. A shorter number's column: "The hundred thousands: only 324,846 has a digit here. Write that digit in the answer." A new top column: "The ten thousands: there is only the exchanged 1. Write it in the answer." (small 1 drawn there too).
 - Last step: "So write the answer. Read it from the left." No mid-step "so".
-- Quick (Warm-up, Check): "Write 356 and 247 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column."
+- Quick (Warm-up, Check): "Write 356 and 247 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column." (spot check, 21 Dec: the 10 is exchanged for 1, written small)
+- Dots chart (spot check, 21 Dec): wider dot columns, bigger dots and "10 → 1", no "dots" label.
 - Sums up to 9,999,999 (an M column was added to the shared place arrays; no other type changed).
 
 ## Left out
@@ -21,14 +22,13 @@
 - g5-ratio-and-fractions warm-3 ("Addition 3,605 + 2,798 ="): the teaching text is about the edges of a cube.
 - G2 cards say "swap 10 for 1 ten" in their Make it (g2-add-two-numbers-across-a-10 ido-0, youdo-2, youdo-5): should be "exchange".
 
-
 ## g3-12-times-table-and-division-facts
 - **warm-2** (quick): Add 3-digit numbers356 + 247 =
-  - S: Write 356 and 247 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 356 and 247 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-add-two-4-digit-numbers-more-than-one-exchange
 - **pre-2** (quick): 345 + 437 =
-  - S: Write 345 and 437 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 345 and 437 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 - **ido-0** (full): Work out 348 + 275. Use the counters. 348 + 275 =
   - M: Make 348 with place value counters: 3 hundreds, 4 tens and 8 ones.
   - M: Add 275: put 2 hundreds, 7 tens and 5 ones in with them.
@@ -214,71 +214,71 @@
 
 ## g3-add-two-or-more-fractions
 - **warm-2** (quick): Add and subtract475 + 238 =
-  - S: Write 475 and 238 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 475 and 238 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-calculate-the-perimeter-of-rectilinear-shapes
 - **warm-2** (quick): Add 3-digit numbers468 + 357 =
-  - S: Write 468 and 357 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 468 and 357 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-divide-a-1-digit-number-by-10
 - **warm-2** (quick): Add2,436 + 1,258 =
-  - S: Write 2,436 and 1,258 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,436 and 1,258 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-divide-a-2-digit-number-by-a-1-digit-number-2
 - **warm-2** (quick): Add2,345 + 1,236 =
-  - S: Write 2,345 and 1,236 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,345 and 1,236 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-draw-scaled-picture-and-bar-graphs
 - **warm-3** (quick): Add 3-digit numbers246 + 138 =
-  - S: Write 246 and 138 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 246 and 138 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-equivalent-fractions-on-a-number-line
 - **warm-3** (quick): Addition (3-digit)648 + 275 =
-  - S: Write 648 and 275 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 648 and 275 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-equivalent-lengths-kilometres-and-metres
 - **warm-3** (quick): Add 3-digit numbers450 + 270 =
-  - S: Write 450 and 270 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 450 and 270 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-flexibly-partition-decimals
 - **warm-2** (quick): Add and subtract456 + 238 =
-  - S: Write 456 and 238 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 238 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-hours-minutes-and-seconds
 - **warm-3** (quick): Add 3-digit numbers456 + 275 =
-  - S: Write 456 and 275 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 275 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-interpret-charts
 - **warm-3** (quick): Add 3-digit numbers346 + 278 = (column method)
-  - S: Write 346 and 278 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 346 and 278 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-measure-in-kilometres-and-metres
 - **warm-3** (quick): Add 3-digit numbers345 + 128 =
-  - S: Write 345 and 128 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 345 and 128 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-multiply-by-10
 - **warm-1** (quick): Add and subtract472 + 156 =
-  - S: Write 472 and 156 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 472 and 156 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-partition-a-mixed-number
 - **warm-2** (quick): Add and subtract456 + 238 =
-  - S: Write 456 and 238 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 238 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-subtract-two-4-digit-numbers-one-exchange
 - **warm-3** (quick): Addition648 + 275 =
-  - S: Write 648 and 275 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 648 and 275 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-tenths-as-decimals
 - **warm-1** (quick): Addition2,346 + 1,528 =
-  - S: Write 2,346 and 1,528 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,346 and 1,528 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g3-understand-the-whole
 - **warm-1** (quick): Add and subtract415 + 286 =
-  - S: Write 415 and 286 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 415 and 286 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-add-whole-numbers-with-more-than-four-digits
 - **pre-2** (quick): 4,714 + 4,561 =
-  - S: Write 4,714 and 4,561 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,714 and 4,561 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 - **ido-1** (full): Find 25,367 + 14,448. Is there an exchange?
   - M: Make 25,367 with place value counters: 2 ten thousands, 5 thousands, 3 hundreds, 6 tens and 7 ones.
   - M: Add 14,448: put 1 ten thousand, 4 thousands, 4 hundreds, 4 tens and 8 ones in with them.
@@ -386,15 +386,15 @@
 
 ## g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle
 - **warm-2** (quick): Add and subtract456 + 278 =
-  - S: Write 456 and 278 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 278 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-convert-units-of-length
 - **warm-3** (quick): Add 3-digit numbers508 + 294 =
-  - S: Write 508 and 294 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 508 and 294 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-cube-numbers
 - **warm-2** (quick): Add 3-digit numbers476 + 315 =
-  - S: Write 476 and 315 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 476 and 315 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-mental-strategies
 - **youdo-0** (line): ★ Find 3,425 + 2,316. Use the column method.
@@ -411,47 +411,47 @@
 
 ## g4-multiples-of-10-100-and-1000
 - **warm-1** (quick): Add 3-digit numbers456 + 378 =
-  - S: Write 456 and 378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model
 - **warm-3** (quick): Add 3-digit numbers246 + 178 =
-  - S: Write 246 and 178 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 246 and 178 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-multiply-a-3-digit-number-by-a-2-digit-number
 - **pre-2** (quick): 369 + 2,460 =
-  - S: Write 369 and 2,460 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 369 and 2,460 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number
 - **warm-3** (quick): Add 3-digit numbers526 + 318 =
-  - S: Write 526 and 318 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 526 and 318 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-place-value-10-times-and-one-tenth-of-a-digit-s-value
 - **warm-2** (quick): Add and subtract456 + 378 =
-  - S: Write 456 and 378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-problem-solving-with-coordinates
 - **warm-3** (quick): Add and subtract567 + 285 =
-  - S: Write 567 and 285 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 567 and 285 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-round-to-the-nearest-10-100-or-1000
 - **warm-3** (quick): Add 3-digit numbers346 + 278 =
-  - S: Write 346 and 278 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 346 and 278 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-subtract-whole-numbers-with-more-than-four-digits
 - **warm-1** (quick): Add472 + 365 =
-  - S: Write 472 and 365 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 472 and 365 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-thousandths-as-decimals
 - **warm-3** (quick): Add624 + 758 =
-  - S: Write 624 and 758 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 624 and 758 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g4-use-known-facts-to-add-and-subtract-decimals-within-1
 - **warm-3** (quick): Add 3-digit numbers456 + 378 = (column method)
-  - S: Write 456 and 378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 456 and 378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-add-and-subtract-decimals
 - **warm-2** (quick): Add3,406 + 2,875 =
-  - S: Write 3,406 and 2,875 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 3,406 and 2,875 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-add-and-subtract-integers
 - **wedo-1** (line): 245,872 + 136,519 =
@@ -513,31 +513,31 @@
 
 ## g5-add-or-multiply
 - **warm-2** (quick): Addition4,358 + 2,764 =
-  - S: Write 4,358 and 2,764 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,358 and 2,764 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-angles-in-polygons
 - **warm-3** (quick): Column addition1,456 + 2,789 =
-  - S: Write 1,456 and 2,789 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 1,456 and 2,789 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-area-of-a-parallelogram
 - **warm-2** (quick): Add2,645 + 1,378 =
-  - S: Write 2,645 and 1,378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,645 and 1,378 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-area-of-a-right-angled-triangle
 - **warm-2** (quick): Addition3,748 + 2,563 =
-  - S: Write 3,748 and 2,563 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 3,748 and 2,563 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-calculate-with-metric-measures
 - **warm-1** (quick): Add3,265 + 1,948 =
-  - S: Write 3,265 and 1,948 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 3,265 and 1,948 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-common-multiples
 - **warm-2** (quick): Add4,350 + 2,775 =
-  - S: Write 4,350 and 2,775 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,350 and 2,775 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-compare-and-order-any-integers
 - **warm-2** (quick): Addition8,113 + 3,926 =
-  - S: Write 8,113 and 3,926 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 8,113 and 3,926 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-consolidation-of-arithmetic
 - **ido-1** (full): Find the value. 2,345 + 1,786 =
@@ -556,75 +556,74 @@
 
 ## g5-convert-customary-units-of-weight-and-capacity
 - **warm-2** (quick): Add2,450 + 1,375 =
-  - S: Write 2,450 and 1,375 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,450 and 1,375 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-convert-metric-measures
 - **warm-3** (quick): Add2,346 + 5,879 =
-  - S: Write 2,346 and 5,879 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,346 and 5,879 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-dual-bar-charts
 - **warm-3** (quick): Addition3,425 + 2,750 =
-  - S: Write 3,425 and 2,750 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 3,425 and 2,750 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-equivalent-fractions-and-simplifying
 - **warm-3** (quick): Add4,527 + 1,386 =
-  - S: Write 4,527 and 1,386 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,527 and 1,386 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-fractions-to-percentages
 - **warm-3** (quick): Addition1,250 + 3,680 =
-  - S: Write 1,250 and 3,680 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 1,250 and 3,680 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-generate-two-sequences-using-two-different-rules
 - **warm-3** (quick): Add4,750 + 3,080 =
-  - S: Write 4,750 and 3,080 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,750 and 3,080 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-introduction-to-the-ratio-symbol
 - **warm-3** (quick): Addition4,826 + 3,597 =
-  - S: Write 4,826 and 3,597 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,826 and 3,597 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-line-graphs
 - **warm-3** (quick): Addition2,476 + 3,859 =
-  - S: Write 2,476 and 3,859 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,476 and 3,859 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number
 - **warm-3** (quick): Add4,562 + 3,819 =
-  - S: Write 4,562 and 3,819 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,562 and 3,819 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 - **pre-2** (quick): 7,242 + 36,210 =
-  - S: Write 7,242 and 36,210 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 7,242 and 36,210 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-negative-numbers
 - **warm-2** (quick): Add2,450 + 380 =
-  - S: Write 2,450 and 380 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,450 and 380 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-primes-to-100
 - **warm-3** (quick): Add2,675 + 4,836 =
-  - S: Write 2,675 and 4,836 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 2,675 and 4,836 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-problem-solving-across-strands
 - **warm-3** (quick): Addition3,600 + 2,750 =
-  - S: Write 3,600 and 2,750 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 3,600 and 2,750 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-ratio-and-fractions
 - **warm-3** (quick): Addition3,605 + 2,798 =
-  - S: Write 3,605 and 2,798 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 3,605 and 2,798 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form
 - **warm-2** (quick): Add4,325 + 1,248 =
-  - S: Write 4,325 and 1,248 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,325 and 1,248 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-solve-problems-with-multiplication
 - **warm-1** (quick): Add4,508 + 2,795 =
-  - S: Write 4,508 and 2,795 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,508 and 2,795 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-subtract-mixed-numbers
 - **warm-2** (quick): Add4,375 + 2,846 =
-  - S: Write 4,375 and 2,846 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,375 and 2,846 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-the-mean
 - **warm-2** (quick): Add4,250 + 1,875 =
-  - S: Write 4,250 and 1,875 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
+  - S: Write 4,250 and 1,875 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.
 
 ## g5-translations
 - **warm-3** (quick): Addition4,750 + 2,368 =
-  - S: Write 4,750 and 2,368 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for a small 1 under the next column.
-
+  - S: Write 4,750 and 2,368 in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.

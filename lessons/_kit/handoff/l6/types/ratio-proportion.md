@@ -15,6 +15,7 @@
 - Scale factor: "original" and "new" where the problem says "a rectangle"; A and B only where the problem names them; similar shapes drawn in the story's order (A, then B) with no factor until the step that finds it; tiles pictured; g5-use-scale-factors youdo-6 Make it from the card (fold a 30 cm strip into 5 parts). g5-scale-drawing youdo-6: one small table for the length, one for the width (no crossing arrows), "Add the 4 sides", then "So write the real perimeter in cm."
 - The So line never does the key work; no mid-step "so"; "Write the students" is "So write the number of students."; quick steps 3 sentences or fewer.
 - Multiple choice lists end "So find your answer in the list. Circle it."
+- Spot check fixes (21 Dec, /tmp/review-ratio-proportion/SPOTCHECK.md, 10 faults): g5-ratio-and-fractions So lines only say what to write (7): the fraction step is its own step ("The fraction that is red: the red boxes over all the boxes."), the rest step "The rest of the boxes are white. Count the shaded boxes, then the white boxes."; "For every _ red cube": the ratio table shows an empty box for the 1 and step 3 'The card says "red cube": the same number in each group.', So "So fill in the blank. Then write the number of red cubes."; recipes ido-2 pictures show the card's rows (2 people / half of 200 g); double number lines with 2+ jumps get room for every jump; similar shapes: B's label on its left, arrows on steps 2 to 4; strips drop the "…" when done; scale-drawing perimeter: a rectangle with ? on 4 sides and the 2 small tables; "for every" with more groups: all groups in one row; unitary Make it "Put out more counters, each with a card, until there are 5 counters.". The "QR" row name on a double number line stays (a unit label beside the prices).
 
 ## Claims (21 Dec): 79 to 82 (all G5)
 - New: g5-introduction-to-the-ratio-symbol youdo-7 (the 1. 2. parts; So line "So write the number of groups and the number of blue pens."; no step says the number of groups), g5-proportion-problems wedo-3 (multiple choice), g5-use-ratio-language exit-1 (the blank 1 in "For every _ red cube").
@@ -27,7 +28,6 @@
 - g5-solve-ratio-problems-with-a-ratio-table cards: "1 teachers", "1 cars" in the teaching text; the cards always say "blue cubes and orange cubes", also where the story has its own colors (ido-1, exit-0, youdo-1, youdo-4).
 - g5-use-scale-factors exit-1: not clear if J is the original or the new shape.
 - g5-ratio-problems cards' Make it: "red: count 1 piles: 6." (ido-2).
-
 
 ## g5-introduction-to-the-ratio-symbol
 - **exit-0** (pill): For every 4 red, there are 5 yellow. Write red : yellow. Then write yellow : red. red to yellow: : yellow to red: :
@@ -99,7 +99,7 @@
   - S: So find your answer in the list. Circle it.
 - **youdo-0** (line): ★ 1 notebook costs QR 3. Find the cost of 5 notebooks. QR
   - M: Use counters for the notebooks. Put out 1 counter. Put a card with QR 3 by it.
-  - M: Make more counters, each with a card, until there are 5 counters.
+  - M: Put out more counters, each with a card, until there are 5 counters.
   - M: Count the cards: each card is QR 3.
   - S: Draw a double number line: notebooks on top, QR below. 0 lines up with 0.
   - S: Mark 1 notebook on the top line and QR 3 under it.
@@ -172,42 +172,47 @@
   - M: Count all the counters. They are the whole.
   - S: Draw a bar: 3 boxes for red and 4 boxes for yellow.
   - S: Count all the boxes. That is the number of parts altogether: the denominator.
-  - S: So write red : yellow. Then write the parts altogether. The fraction that is red is the red boxes over all the boxes.
+  - S: The fraction that is red: the red boxes over all the boxes.
+  - S: So write red : yellow, the parts altogether and the fraction.
 - **ido-2** (full): 4/9 of the fruit are apples. The rest are pears. Write apples : pears. apples to pears: :
   - M: Put out 9 counters: the whole. Make 4 of them red for the apples.
   - M: The other counters are the pears. Make them blue.
   - S: Draw a bar of 9 equal boxes: the whole. Shade 4 boxes for the apples.
-  - S: The rest of the boxes are pears.
-  - S: So count the shaded boxes and the white boxes. Write apples : pears.
+  - S: The rest of the boxes are pears. Count the shaded boxes, then the white boxes.
+  - S: So write apples : pears.
 - **wedo-1** (line): A : B : C = 1 : 2 : 4. Write each fraction of the whole. A = / B = / C = /
   - M: Make the ratio with counters: 1 red for A, 2 blue for B and 4 yellow for C, in a row.
   - M: Count all the counters. They are the whole.
   - S: Draw a bar: 1 for A, 2 for B and 4 for C.
   - S: Count all the boxes. That is the denominator of each fraction.
-  - S: So write each part over all the boxes: A, then B, then C.
+  - S: Each fraction: the part's boxes over all the boxes.
+  - S: So write the fractions for A, B and C.
 - **youdo-3** (line): ★★ boys : girls = 4 : 5. Find the fraction that is girls. The fraction that is girls is /
   - M: Make the ratio with counters in a row: 4 red counters for the boys and 5 blue counters for the girls.
   - M: Count all the counters. They are the whole.
   - S: Draw a bar: 4 boxes for boys and 5 boxes for girls. All the boxes are the same size.
   - S: Count all the boxes. That is the whole: the denominator.
-  - S: So write the fraction: the girls boxes over all the boxes.
+  - S: Girls: the girls boxes over all the boxes.
+  - S: So write the fraction that is girls.
 - **exit-0** (pill): blue : green = 2 : 3. Find the number of parts and the fraction that is blue. There are parts altogether. The fraction that is blue is /
   - M: Make the ratio with counters in a row: 2 blue counters and 3 green counters.
   - M: Count all the counters. They are the whole.
   - S: Draw a bar: 2 boxes for blue and 3 boxes for green. All the boxes are the same size.
   - S: Count all the boxes. That is the whole: the denominator.
-  - S: So write the parts altogether. The fraction that is blue is the blue boxes over all the boxes.
+  - S: The fraction that is blue: the blue boxes over all the boxes.
+  - S: So write the parts altogether and the fraction that is blue.
 - **youdo-2** (line): ★ green : purple = 2 : 5. Find how many parts there are altogether. There are parts altogether.
   - M: Make the ratio with counters in a row: 2 green counters and 5 purple counters.
   - M: Count all the counters. They are the whole.
   - S: Draw a bar: 2 boxes for green and 5 boxes for purple. All the boxes are the same size.
-  - S: So count all the boxes: 2 + 5. Write the number of parts altogether.
+  - S: Count all the boxes: 2 + 5.
+  - S: So write the number of parts altogether.
 - **youdo-4** (line): ★★ 2/7 of the cars are red. The rest are white. Write red : white. red to white: :
   - M: Put out 7 counters: the whole. Make 2 of them red for the red cars.
   - M: The other counters are the white cars. Make them blue.
   - S: Draw a bar of 7 equal boxes: the whole. Shade 2 boxes for the red.
-  - S: The rest of the boxes are white.
-  - S: So count the shaded boxes and the white boxes. Write red : white.
+  - S: The rest of the boxes are white. Count the shaded boxes, then the white boxes.
+  - S: So write red : white.
 
 ## g5-ratio-problems
 - **ido-0** (full): For every 2 red beads there are 3 blue beads. There are 8 red beads. Find the blue beads. blue beads
@@ -611,10 +616,10 @@
   - M: Make 1 group: 1 red counter for the red cube and 3 green counters for the green cubes.
   - M: Make more groups the same until there are 12 green counters.
   - M: Count the red counters in all the groups.
-  - S: Draw a ratio table. Write red cubes and green cubes at the top. Write 1 group under them: 1 and 3.
+  - S: Draw a ratio table. Write red cubes and green cubes at the top. 1 group has 3 green cubes.
   - S: Write 12 under the green cubes. How many groups of 3 make 12?
-  - S: Find 12 ÷ 3: the number of groups. Each group has 1 red cube.
-  - S: So write the number of red cubes.
+  - S: The card says "red cube": the same number in each group. Find 12 ÷ 3: the number of groups.
+  - S: So fill in the blank. Then write the number of red cubes.
 
 ## g5-use-scale-factors
 - **ido-2** (full): A rectangle is 6 cm by 5 cm. Enlarge it by scale factor 4. Complete the table.
@@ -648,4 +653,3 @@
   - S: Put the sides in a table. Write × 4 on the arrow.
   - S: Multiply each side by 4: 5 × 4 and 3 × 4.
   - S: So write the sides of the new rectangle.
-

@@ -1,184 +1,262 @@
 # equation-balance: problem list for L5 (Write it pass)
 
-96 problems in 17 lessons (by grade: G1 12, G4 17, G5 67). Template: lessons/player/cpa_types.js, equation-balance. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+101 problems in 17 lessons (by grade: G1 12, G4 17, G5 72). Template: lessons/player/cpa_types.js, equation-balance. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-equation-balance/REPORT.md, all 11 L6 faults. G1, G4 and G5 always get Make it for equations: cubes to 20, ten rods and cubes to 100, place value counters past that (decided).
+- The scale is drawn with what is in the pans: a bag marked with the letter for the unknown, cubes in rows of 5, ten rods past 20, a number tile past 100. "Bag", never "cup". The take-off step has its own picture (brown crosses, still level); the share step rings equal groups (to 40 cubes).
+- G1: "12 is 2 more than 10." then "Split 6 into 2 and the rest." with the card's part-whole model; "So write the rest in the part-whole model. It is the missing number." where the card asks for it. G4 keeps the arrows, 2 steps: "46 is 1 less than 47." / "To keep the total the same, the missing number must be 1 more than 74."
+- − cards: no scale ("Both sides must be the same: 34 − 7 and 30 − ?."); Make it as two piles.
+- One-step and two-step: S1 the level scale, S2 "Undo + 3: take 3 off both sides. It is still level." (picture), S3 the bar, S4 "x is the same as 8 − 3.", So "So write x." − : "The inverse of − 9 is + 9: put the 9 back." ÷ : "Undo ÷ 4 with × 4: q is 4 groups of 5." The bar-model lesson draws no scale.
+- Undo or inverse: each card keeps the word its own card uses (first of "inverse" / "undo" in its teaching text, Make it and See it); plain words.
+- Stories: "Read the story two times." / "Circle 3 and 12." / "b is the mass of 1 bag in kg." "Write the equation" cards: "So write the equation. Then write b."; multiple choice: "So find x in the list. Circle it."
+
+## Claims (21 Dec): 96 to 101 (G5 67 to 72)
+- New (the report's 5): g5-solve-1-step-equations youdo-3 ("Circle the inverse of × 6 in the list."), youdo-7 (3 bags of rice), youdo-12 (Noor's dates); g5-solve-2-step-equations wedo-2 (multiple choice); g5-solve-one-step-equations-with-a-bar-model youdo-7 (5 boxes, 40 pens).
+
+## Left out
+- g1-missing-number-problems youdo-3 (yes/no first, then the number: another kind), g4-inverse-operations-addition-and-subtraction youdo-5, the K number line cards (report: leave).
+
+## Card faults (lesson data, for Tim)
+- g5-solve-2-step-equations wedo-0, youdo-2: "Each cup has the same number of counters." The Steps say bag (decided).
+- g5-solve-1-step-equations wedo-3: "Find the input." but no function machine on the card; the text also says "n + 9 = 20, so n =".
+- Cards in one lesson switch between "Undo" and "The inverse of" (g5-solve-1-step-equations, g5-solve-2-step-equations ido-2): the Steps follow each card.
 
 
 ## g1-missing-number-problems
 - **ido-0** (full): Find the missing number. Make both sides the same. 10 + 6 = 12 +
   - M: Put 10 cubes and 6 cubes on one side of a balance.
   - M: Put 12 cubes on the other side. That side goes up: it is lighter.
-  - M: Add cubes to the lighter side, 1 at a time, until it is level. Count the cubes you add.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 10 + 6 on one side, 12 + ? on the other.
   - S: Draw 2 bars the same length: 10 + 6, and 12 + ?.
-  - S: 12 is 2 more than 10. To keep the total the same, the missing number must be 2 less than 6.
+  - S: 12 is 2 more than 10.
+  - S: Split 6 into 2 and the rest.
   - S: So write the missing number.
 - **ido-1** (full): Partition 7 to find the missing number. 10 + 7 = 13 +
   - M: Put 10 cubes and 7 cubes on one side of a balance.
   - M: Put 13 cubes on the other side. That side goes up: it is lighter.
-  - M: Add cubes to the lighter side, 1 at a time, until it is level. Count the cubes you add.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 10 + 7 on one side, 13 + ? on the other.
   - S: Draw 2 bars the same length: 10 + 7, and 13 + ?.
-  - S: 13 is 3 more than 10. To keep the total the same, the missing number must be 3 less than 7.
+  - S: 13 is 3 more than 10.
+  - S: Split 7 into 3 and the rest.
   - S: So write the missing number.
 - **wedo-0** (full): Complete the part-whole model. Then find the missing number. 10 + 8 = 14 +
   - M: Put 10 cubes and 8 cubes on one side of a balance.
   - M: Put 14 cubes on the other side. That side goes up: it is lighter.
-  - M: Add cubes to the lighter side, 1 at a time, until it is level. Count the cubes you add.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 10 + 8 on one side, 14 + ? on the other.
   - S: Draw 2 bars the same length: 10 + 8, and 14 + ?.
-  - S: 14 is 4 more than 10. To keep the total the same, the missing number must be 4 less than 8.
-  - S: So complete the part-whole model. Then write the missing number.
+  - S: 14 is 4 more than 10.
+  - S: Split 8 into 4 and the rest.
+  - S: So write the rest in the part-whole model. It is the missing number.
 - **wedo-1** (line): Complete the part-whole model. Then find the missing number. 20 + 6 = 23 +
-  - M: Make 20 and 6 with ten rods and cubes.
-  - M: Make 23 next to it.
-  - M: Add cubes to 23, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 20 and 6 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 23 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 20 + 6 on one side, 23 + ? on the other.
   - S: Draw 2 bars the same length: 20 + 6, and 23 + ?.
-  - S: 23 is 3 more than 20. To keep the total the same, the missing number must be 3 less than 6.
-  - S: So complete the part-whole model. Then write the missing number.
+  - S: 23 is 3 more than 20.
+  - S: Split 6 into 3 and the rest.
+  - S: So write the rest in the part-whole model. It is the missing number.
 - **wedo-2** (line): Complete the part-whole model. Then find the missing number. 34 − 7 = 30 −
   - M: Make 34 with ten rods and cubes. Take away 7.
   - M: Make 30 next to it.
-  - M: Take cubes away from 30, 1 at a time, until both piles are the same. Exchange a ten rod for 10 cubes when you need to. Count the cubes you take away.
-  - S: Both sides must be the same. The scale is level: 34 − 7 on one side, 30 − ? on the other.
-  - S: 30 is 4 less than 34. To keep the difference the same, the number you take away must be 4 less than 7.
-  - S: So complete the part-whole model. Then write the missing number.
+  - M: Take cubes away from 30 until both piles are the same. Exchange when you need to. Count the cubes you take away.
+  - S: Both sides must be the same: 34 − 7 and 30 − ?.
+  - S: 30 is 4 less than 34.
+  - S: Split 7 into 4 and the rest.
+  - S: So write the rest in the part-whole model. It is the missing number.
 - **wedo-3** (line): Find the missing number. Use Khadija's way. 43 + 5 = 42 +
-  - M: Make 43 and 5 with ten rods and cubes.
-  - M: Make 42 next to it.
-  - M: Add cubes to 42, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 43 and 5 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 42 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 43 + 5 on one side, 42 + ? on the other.
   - S: Draw 2 bars the same length: 43 + 5, and 42 + ?.
-  - S: 42 is 1 less than 43. To keep the total the same, the missing number must be 1 more than 5.
+  - S: 42 is 1 less than 43.
+  - S: The missing number is 1 more than 5.
   - S: So write the missing number.
 - **youdo-0** (line): ★ Find the missing number. Make both sides the same. 10 + 4 = 12 +
   - M: Put 10 cubes and 4 cubes on one side of a balance.
   - M: Put 12 cubes on the other side. That side goes up: it is lighter.
-  - M: Add cubes to the lighter side, 1 at a time, until it is level. Count the cubes you add.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 10 + 4 on one side, 12 + ? on the other.
   - S: Draw 2 bars the same length: 10 + 4, and 12 + ?.
-  - S: 12 is 2 more than 10. To keep the total the same, the missing number must be 2 less than 4.
+  - S: 12 is 2 more than 10.
+  - S: Split 4 into 2 and the rest.
   - S: So write the missing number.
 - **youdo-1** (line): ★★ Find the missing number. 17 − = 10 + 2
-  - S: Both sides must be the same. The scale is level: 17 − ? on one side, 10 + 2 on the other.
-  - S: Work out the side with no missing number: 10 + 2. The other side must make the same number.
+  - M: Put 10 cubes and 2 cubes on one side of a balance.
+  - M: Put 17 cubes on the other side.
+  - M: Take cubes off the 17 until it is level. Count the cubes you take off.
+  - S: Both sides must be the same: 17 − ? and 10 + 2.
+  - S: Work out the side with no missing number: 10 + 2.
+  - S: The other side must make the same number.
   - S: What do you take away from 17 to make that number? Count back from 17.
   - S: So write the missing number.
 - **exit-0** (pill): Find the missing number. 20 + 9 = 25 +
-  - M: Make 20 and 9 with ten rods and cubes.
-  - M: Make 25 next to it.
-  - M: Add cubes to 25, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 20 and 9 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 25 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 20 + 9 on one side, 25 + ? on the other.
   - S: Draw 2 bars the same length: 20 + 9, and 25 + ?.
-  - S: 25 is 5 more than 20. To keep the total the same, the missing number must be 5 less than 9.
+  - S: 25 is 5 more than 20.
+  - S: Split 9 into 5 and the rest.
   - S: So write the missing number.
 - **exit-1** (pill): Find the missing number. 53 − 9 = 50 −
   - M: Make 53 with ten rods and cubes. Take away 9.
   - M: Make 50 next to it.
-  - M: Take cubes away from 50, 1 at a time, until both piles are the same. Exchange a ten rod for 10 cubes when you need to. Count the cubes you take away.
-  - S: Both sides must be the same. The scale is level: 53 − 9 on one side, 50 − ? on the other.
-  - S: 50 is 3 less than 53. To keep the difference the same, the number you take away must be 3 less than 9.
+  - M: Take cubes away from 50 until both piles are the same. Exchange when you need to. Count the cubes you take away.
+  - S: Both sides must be the same: 53 − 9 and 50 − ?.
+  - S: 50 is 3 less than 53.
+  - S: Split 9 into 3 and the rest.
   - S: So write the missing number.
 - **youdo-2** (line): ★★ Complete the part-whole model. Then find the missing number. 56 − 9 = 50 −
   - M: Make 56 with ten rods and cubes. Take away 9.
   - M: Make 50 next to it.
-  - M: Take cubes away from 50, 1 at a time, until both piles are the same. Exchange a ten rod for 10 cubes when you need to. Count the cubes you take away.
-  - S: Both sides must be the same. The scale is level: 56 − 9 on one side, 50 − ? on the other.
-  - S: 50 is 6 less than 56. To keep the difference the same, the number you take away must be 6 less than 9.
-  - S: So complete the part-whole model. Then write the missing number.
+  - M: Take cubes away from 50 until both piles are the same. Exchange when you need to. Count the cubes you take away.
+  - S: Both sides must be the same: 56 − 9 and 50 − ?.
+  - S: 50 is 6 less than 56.
+  - S: Split 9 into 6 and the rest.
+  - S: So write the rest in the part-whole model. It is the missing number.
 - **youdo-4** (line): ★★★ An apple (QR 28) and a pineapple (QR 43) cost the same as an orange (QR 41) and a banana. Find the cost of the banana. 28 + 43 = 41 + The banana costs riyals.
-  - M: Make 28 and 43 with ten rods and cubes.
-  - M: Make 41 next to it.
-  - M: Add cubes to 41, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 28 and 43 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 41 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
+  - S: Read the story two times.
+  - S: Circle 28, 43 and 41.
   - S: Both sides must be the same. The scale is level: 28 + 43 on one side, 41 + ? on the other.
   - S: Draw 2 bars the same length: 28 + 43, and 41 + ?.
-  - S: 41 is 2 less than 43. To keep the total the same, the missing number must be 2 more than 28.
+  - S: 41 is 2 less than 43.
+  - S: The missing number is 2 more than 28.
   - S: So write the cost of the banana.
 
 ## g4-find-missing-numbers
 - **ido-1** (full): 47 + 74 = 46 + □ 47 + 74 = 46 +
+  - M: Make 47 and 74 with place value counters. Put them on one side of a balance.
+  - M: Make 46 on the other side. That side goes up: it is lighter.
+  - M: Add counters to the lighter side until it is level. Count the counters you add.
   - S: Both sides must be the same. The scale is level: 47 + 74 on one side, 46 + ? on the other.
   - S: Draw 2 bars the same length: 47 + 74, and 46 + ?.
-  - S: 46 is 1 less than 47. To keep the total the same, the missing number must be 1 more than 74.
+  - S: 46 is 1 less than 47.
+  - S: To keep the total the same, the missing number must be 1 more than 74.
   - S: So write the missing number.
 - **ido-2** (full): 68 − 54 = 67 − □ 68 − 54 = 67 −
   - M: Make 68 with ten rods and cubes. Take away 54.
   - M: Make 67 next to it.
-  - M: Take cubes away from 67, 1 at a time, until both piles are the same. Exchange a ten rod for 10 cubes when you need to. Count the cubes you take away.
-  - S: Both sides must be the same. The scale is level: 68 − 54 on one side, 67 − ? on the other.
-  - S: 67 is 1 less than 68. To keep the difference the same, the number you take away must be 1 less than 54.
+  - M: Take cubes away from 67 until both piles are the same. Exchange when you need to. Count the cubes you take away.
+  - S: Both sides must be the same: 68 − 54 and 67 − ?.
+  - S: 67 is 1 less than 68.
+  - S: To keep the difference the same, the number you take away must be 1 less than 54.
   - S: So write the missing number.
 - **wedo-0** (full): 47 + 74 = 42 + □ 47 + 74 = 42 +
+  - M: Make 47 and 74 with place value counters. Put them on one side of a balance.
+  - M: Make 42 on the other side. That side goes up: it is lighter.
+  - M: Add counters to the lighter side until it is level. Count the counters you add.
   - S: Both sides must be the same. The scale is level: 47 + 74 on one side, 42 + ? on the other.
   - S: Draw 2 bars the same length: 47 + 74, and 42 + ?.
-  - S: 42 is 5 less than 47. To keep the total the same, the missing number must be 5 more than 74.
+  - S: 42 is 5 less than 47.
+  - S: To keep the total the same, the missing number must be 5 more than 74.
   - S: So write the missing number.
 - **wedo-1** (line): 98 + 72 = 100 + □ 98 + 72 = 100 +
+  - M: Make 98 and 72 with place value counters. Put them on one side of a balance.
+  - M: Make 100 on the other side. That side goes up: it is lighter.
+  - M: Add counters to the lighter side until it is level. Count the counters you add.
   - S: Both sides must be the same. The scale is level: 98 + 72 on one side, 100 + ? on the other.
   - S: Draw 2 bars the same length: 98 + 72, and 100 + ?.
-  - S: 100 is 2 more than 98. To keep the total the same, the missing number must be 2 less than 72.
+  - S: 100 is 2 more than 98.
+  - S: To keep the total the same, the missing number must be 2 less than 72.
   - S: So write the missing number.
 - **wedo-2** (line): 563 − 99 = □ − 100 563 − 99 = − 100
-  - S: Both sides must be the same. The scale is level: 563 − 99 on one side, ? − 100 on the other.
-  - S: 100 is 1 more than 99. To keep the difference the same, the start number must be 1 more than 563.
+  - M: Make 563 with place value counters. Take away 99.
+  - M: The missing number take away 100 must leave the same. Put 100 more counters with what is left.
+  - M: Count all the counters: that is the missing number.
+  - S: Both sides must be the same: 563 − 99 and ? − 100.
+  - S: 100 is 1 more than 99.
+  - S: To keep the difference the same, the start number must be 1 more than 563.
   - S: So write the missing number.
 - **youdo-0** (line): ★ 36 + 45 = 35 + □ 36 + 45 = 35 +
-  - M: Make 36 and 45 with ten rods and cubes.
-  - M: Make 35 next to it.
-  - M: Add cubes to 35, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 36 and 45 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 35 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 36 + 45 on one side, 35 + ? on the other.
   - S: Draw 2 bars the same length: 36 + 45, and 35 + ?.
-  - S: 35 is 1 less than 36. To keep the total the same, the missing number must be 1 more than 45.
+  - S: 35 is 1 less than 36.
+  - S: To keep the total the same, the missing number must be 1 more than 45.
   - S: So write the missing number.
 - **youdo-3** (line): ★★ 105 + 783 = 100 + □ 105 + 783 = 100 +
+  - M: Make 105 and 783 with place value counters. Put them on one side of a balance.
+  - M: Make 100 on the other side. That side goes up: it is lighter.
+  - M: Add counters to the lighter side until it is level. Count the counters you add.
   - S: Both sides must be the same. The scale is level: 105 + 783 on one side, 100 + ? on the other.
   - S: Draw 2 bars the same length: 105 + 783, and 100 + ?.
-  - S: 100 is 5 less than 105. To keep the total the same, the missing number must be 5 more than 783.
+  - S: 100 is 5 less than 105.
+  - S: To keep the total the same, the missing number must be 5 more than 783.
   - S: So write the missing number.
 - **exit-0** (pill): 536 + 275 = 540 + □ 536 + 275 = 540 +
+  - M: Make 536 and 275 with place value counters. Put them on one side of a balance.
+  - M: Make 540 on the other side. That side goes up: it is lighter.
+  - M: Add counters to the lighter side until it is level. Count the counters you add.
   - S: Both sides must be the same. The scale is level: 536 + 275 on one side, 540 + ? on the other.
   - S: Draw 2 bars the same length: 536 + 275, and 540 + ?.
-  - S: 540 is 4 more than 536. To keep the total the same, the missing number must be 4 less than 275.
+  - S: 540 is 4 more than 536.
+  - S: To keep the total the same, the missing number must be 4 less than 275.
   - S: So write the missing number.
 - **exit-1** (pill): 3,000 − 513 = 2,999 − □ 3,000 − 513 = 2,999 −
-  - S: Both sides must be the same. The scale is level: 3,000 − 513 on one side, 2,999 − ? on the other.
-  - S: 2,999 is 1 less than 3,000. To keep the difference the same, the number you take away must be 1 less than 513.
+  - M: Make 3,000 with place value counters. Take away 513.
+  - M: Make 2,999 next to it.
+  - M: Take counters away from 2,999 until both piles are the same. Exchange when you need to. Count the counters you take away.
+  - S: Both sides must be the same: 3,000 − 513 and 2,999 − ?.
+  - S: 2,999 is 1 less than 3,000.
+  - S: To keep the difference the same, the number you take away must be 1 less than 513.
   - S: So write the missing number.
 - **youdo-1** (line): ★ 53 + 28 = 50 + □ 53 + 28 = 50 +
-  - M: Make 53 and 28 with ten rods and cubes.
-  - M: Make 50 next to it.
-  - M: Add cubes to 50, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 53 and 28 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 50 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 53 + 28 on one side, 50 + ? on the other.
   - S: Draw 2 bars the same length: 53 + 28, and 50 + ?.
-  - S: 50 is 3 less than 53. To keep the total the same, the missing number must be 3 more than 28.
+  - S: 50 is 3 less than 53.
+  - S: To keep the total the same, the missing number must be 3 more than 28.
   - S: So write the missing number.
 - **youdo-2** (line): ★ 75 − 39 = 76 − □ 75 − 39 = 76 −
   - M: Make 75 with ten rods and cubes. Take away 39.
   - M: Make 76 next to it.
-  - M: Take cubes away from 76, 1 at a time, until both piles are the same. Exchange a ten rod for 10 cubes when you need to. Count the cubes you take away.
-  - S: Both sides must be the same. The scale is level: 75 − 39 on one side, 76 − ? on the other.
-  - S: 76 is 1 more than 75. To keep the difference the same, the number you take away must be 1 more than 39.
+  - M: Take cubes away from 76 until both piles are the same. Exchange when you need to. Count the cubes you take away.
+  - S: Both sides must be the same: 75 − 39 and 76 − ?.
+  - S: 76 is 1 more than 75.
+  - S: To keep the difference the same, the number you take away must be 1 more than 39.
   - S: So write the missing number.
 - **youdo-4** (line): ★★ 2,342 − 676 = 2,542 − □ 2,342 − 676 = 2,542 −
-  - S: Both sides must be the same. The scale is level: 2,342 − 676 on one side, 2,542 − ? on the other.
-  - S: 2,542 is 200 more than 2,342. To keep the difference the same, the number you take away must be 200 more than 676.
+  - M: Make 2,342 with place value counters. Take away 676.
+  - M: Make 2,542 next to it.
+  - M: Take counters away from 2,542 until both piles are the same. Exchange when you need to. Count the counters you take away.
+  - S: Both sides must be the same: 2,342 − 676 and 2,542 − ?.
+  - S: 2,542 is 200 more than 2,342.
+  - S: To keep the difference the same, the number you take away must be 200 more than 676.
   - S: So write the missing number.
 - **youdo-5** (line): ★★ 9,996 − 5,016 = 10,000 − □ 9,996 − 5,016 = 10,000 −
-  - S: Both sides must be the same. The scale is level: 9,996 − 5,016 on one side, 10,000 − ? on the other.
-  - S: 10,000 is 4 more than 9,996. To keep the difference the same, the number you take away must be 4 more than 5,016.
+  - M: Make 9,996 with place value counters. Take away 5,016.
+  - M: Make 10,000 next to it.
+  - M: Take counters away from 10,000 until both piles are the same. Exchange when you need to. Count the counters you take away.
+  - S: Both sides must be the same: 9,996 − 5,016 and 10,000 − ?.
+  - S: 10,000 is 4 more than 9,996.
+  - S: To keep the difference the same, the number you take away must be 4 more than 5,016.
   - S: So write the missing number.
 - **youdo-7** (line): ★★★ 23 + 48 = 25 + △. What is △? △ =
-  - M: Make 23 and 48 with ten rods and cubes.
-  - M: Make 25 next to it.
-  - M: Add cubes to 25, 1 at a time, until both sides have the same number of cubes. Count the cubes you add.
+  - M: Make 23 and 48 with ten rods and cubes. Put them on one side of a balance.
+  - M: Make 25 on the other side. That side goes up: it is lighter.
+  - M: Add cubes to the lighter side until it is level. Count the cubes you add.
   - S: Both sides must be the same. The scale is level: 23 + 48 on one side, 25 + ? on the other.
   - S: Draw 2 bars the same length: 23 + 48, and 25 + ?.
-  - S: 25 is 2 more than 23. To keep the total the same, the missing number must be 2 less than 48.
+  - S: 25 is 2 more than 23.
+  - S: To keep the total the same, the missing number must be 2 less than 48.
   - S: So write the missing number.
 
 ## g4-multi-step-word-problems-divide-and-interpret-the-remainder
 - **warm-3** (quick): Missing numbers47 + 38 = 50 +
-  - S: 50 is 3 more than 47. To keep the total the same, the missing number must be 3 less than 38.
+  - S: 50 is 3 more than 47. To keep the total the same, the missing number is 3 less than 38.
 
 ## g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier
 - **pre-1** (quick): ___ × 5 = 30
@@ -186,7 +264,7 @@
 
 ## g4-solve-problems-with-multiplication-and-division
 - **warm-1** (quick): Missing numbers47 + 38 = 50 +
-  - S: 50 is 3 more than 47. To keep the total the same, the missing number must be 3 less than 38.
+  - S: 50 is 3 more than 47. To keep the total the same, the missing number is 3 less than 38.
 
 ## g5-equivalent-fractions-decimals-and-percentages
 - **warm-2** (quick): AlgebraSolve: c − 9 = 26
@@ -202,7 +280,7 @@
 
 ## g5-order-fractions-decimals-and-percentages
 - **warm-2** (quick): AlgebraSolve: d ÷ 4 = 9
-  - S: Undo ÷ 4: multiply 9 by 4.
+  - S: Undo ÷ 4 with × 4: d is 4 groups of 9.
 
 ## g5-percentage-of-an-amount-one-step
 - **warm-2** (quick): EquationsSolve x + 15 = 40.
@@ -220,157 +298,205 @@
 - **pre-1** (quick): ___ + 5 = 12
   - S: Undo + 5: take 5 away from 12.
 - **ido-0** (full): Solve x + 3 = 8. x =
-  - M: Put a cup (x) and 3 counters on one side of a balance. Put 8 counters on the other side. It is level.
+  - M: Put a bag marked x and 3 counters on one side of a balance. Put 8 counters on the other side. It is level.
   - M: Take 3 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: The scale is level: x + 3 on one side, 8 on the other.
+  - S: Undo + 3: take 3 off both sides. It is still level.
   - S: Draw a bar. 8 is the whole. x and 3 are the parts.
-  - S: Undo + 3: take 3 away from both sides. x is the same as 8 − 3.
+  - S: x is the same as 8 − 3.
   - S: So write x.
 - **ido-1** (full): Solve 3c = 9. c =
-  - M: Put 3 cups of c on one side of a balance. Put 9 counters on the other side. It is level.
-  - M: Share the 9 counters into 3 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 3 bags marked c on one side of a balance. Put 9 counters on the other side. It is level.
+  - M: Share the 9 counters into 3 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
   - S: The scale is level: 3c on one side, 9 on the other.
+  - S: The inverse of × 3 is ÷ 3: share 9 into 3 equal groups, 1 for each bag.
   - S: Draw a bar. 9 is the whole. It is 3 equal parts. Each part is c.
-  - S: Undo × 3: share 9 into 3 equal parts. c is 1 part: 9 ÷ 3.
+  - S: c is 1 part: 9 ÷ 3.
   - S: So write c.
 - **ido-2** (full): Solve q ÷ 4 = 5. q =
   - M: Make 4 equal groups of 5 counters.
   - M: q is all the counters. Count them.
   - S: Draw a bar. q is the whole. It is split into 4 equal parts. Each part is 5.
-  - S: Undo ÷ 4: multiply both sides by 4. q is the same as 4 × 5.
+  - S: The inverse of ÷ 4 is × 4: q is 4 groups of 5.
   - S: So write q.
 - **wedo-0** (full): Solve y + 6 = 13. y =
-  - M: Put a cup (y) and 6 counters on one side of a balance. Put 13 counters on the other side. It is level.
+  - M: Put a bag marked y and 6 counters on one side of a balance. Put 13 counters on the other side. It is level.
   - M: Take 6 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: The scale is level: y + 6 on one side, 13 on the other.
+  - S: The inverse of + 6 is − 6: take 6 off both sides. It is still level.
   - S: Draw a bar. 13 is the whole. y and 6 are the parts.
-  - S: Undo + 6: take 6 away from both sides. y is the same as 13 − 6.
+  - S: y is the same as 13 − 6.
   - S: So write y.
 - **wedo-1** (line): Solve 4a = 20. a =
-  - M: Put 4 cups of a on one side of a balance. Put 20 counters on the other side. It is level.
-  - M: Share the 20 counters into 4 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 4 bags marked a on one side of a balance. Put 20 counters on the other side. It is level.
+  - M: Share the 20 counters into 4 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
   - S: The scale is level: 4a on one side, 20 on the other.
+  - S: The inverse of × 4 is ÷ 4: share 20 into 4 equal groups, 1 for each bag.
   - S: Draw a bar. 20 is the whole. It is 4 equal parts. Each part is a.
-  - S: Undo × 4: share 20 into 4 equal parts. a is 1 part: 20 ÷ 4.
+  - S: a is 1 part: 20 ÷ 4.
   - S: So write a.
 - **wedo-3** (line): Find the input. Then complete the equation. n + 9 = 20, so n =
-  - M: Put a cup (n) and 9 counters on one side of a balance. Put 20 counters on the other side. It is level.
+  - M: Put a bag marked n and 9 counters on one side of a balance. Put 20 counters on the other side. It is level.
   - M: Take 9 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: The scale is level: n + 9 on one side, 20 on the other.
+  - S: Undo + 9: take 9 off both sides. It is still level.
   - S: Draw a bar. 20 is the whole. n and 9 are the parts.
-  - S: Undo + 9: take 9 away from both sides. n is the same as 20 − 9.
+  - S: n is the same as 20 − 9.
   - S: So write n.
 - **youdo-0** (line): ★ Solve a + 7 = 15. a =
-  - M: Put a cup (a) and 7 counters on one side of a balance. Put 15 counters on the other side. It is level.
+  - M: Put a bag marked a and 7 counters on one side of a balance. Put 15 counters on the other side. It is level.
   - M: Take 7 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: The scale is level: a + 7 on one side, 15 on the other.
+  - S: The inverse of + 7 is − 7: take 7 off both sides. It is still level.
   - S: Draw a bar. 15 is the whole. a and 7 are the parts.
-  - S: Undo + 7: take 7 away from both sides. a is the same as 15 − 7.
+  - S: a is the same as 15 − 7.
   - S: So write a.
 - **youdo-1** (line): ★ Solve 5b = 35. b =
-  - M: Put 5 cups of b on one side of a balance. Put 35 counters on the other side. It is level.
-  - M: Share the 35 counters into 5 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 5 bags marked b on one side of a balance. Put 35 counters on the other side. It is level.
+  - M: Share the 35 counters into 5 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
   - S: The scale is level: 5b on one side, 35 on the other.
+  - S: The inverse of × 5 is ÷ 5: share 35 into 5 equal groups, 1 for each bag.
   - S: Draw a bar. 35 is the whole. It is 5 equal parts. Each part is b.
-  - S: Undo × 5: share 35 into 5 equal parts. b is 1 part: 35 ÷ 5.
+  - S: b is 1 part: 35 ÷ 5.
   - S: So write b.
 - **youdo-2** (line): ★ Solve m − 4 = 10. m =
   - M: Put 10 counters in a row. They are what is left.
   - M: Put back the 4 that were taken away, at the end of the row.
   - M: All the counters together are m. Count them.
   - S: Draw a bar. m is the whole. Take 4 away and 10 is left.
-  - S: Undo − 4: add 4 to both sides. m is the same as 10 + 4.
+  - S: The inverse of − 4 is + 4: put the 4 back.
+  - S: m is the same as 10 + 4.
   - S: So write m.
+- **youdo-3** (line): ★★ 6n = 42. Circle the inverse. Then solve. a) + 6b) − 6c) × 6d) ÷ 6 n =
+  - M: Put 6 bags marked n on one side of a balance. Put 42 counters on the other side. It is level.
+  - M: Share the 42 counters into 6 equal groups, 1 for each bag, 1 at a time.
+  - M: Count the counters in 1 group.
+  - S: The scale is level: 6n on one side, 42 on the other.
+  - S: Circle the inverse of × 6 in the list.
+  - S: Draw a bar. 42 is the whole. It is 6 equal parts. Each part is n.
+  - S: n is 1 part: 42 ÷ 6.
+  - S: So write n.
 - **youdo-4** (line): ★★ Solve 12 = p − 6. p =
   - M: Put 12 counters in a row. They are what is left.
   - M: Put back the 6 that were taken away, at the end of the row.
   - M: All the counters together are p. Count them.
   - S: Read it the other way: p − 6 = 12.
   - S: Draw a bar. p is the whole. Take 6 away and 12 is left.
-  - S: Undo − 6: add 6 to both sides. p is the same as 12 + 6.
+  - S: Undo − 6: put the 6 back.
+  - S: p is the same as 12 + 6.
   - S: So write p.
 - **youdo-5** (line): ★★ Solve q ÷ 3 = 9. q =
   - M: Make 3 equal groups of 9 counters.
   - M: q is all the counters. Count them.
   - S: Draw a bar. q is the whole. It is split into 3 equal parts. Each part is 9.
-  - S: Undo ÷ 3: multiply both sides by 3. q is the same as 3 × 9.
+  - S: The inverse of ÷ 3 is × 3: q is 3 groups of 9.
   - S: So write q.
+- **youdo-7** (line): ★★★ 3 bags of rice weigh 12 kg. 1 bag weighs b kg. Write the equation. Then solve it. 3b = b = kg
+  - M: Put 3 bags marked b on one side of a balance. Put 12 counters on the other side. It is level.
+  - M: Share the 12 counters into 3 equal groups, 1 for each bag, 1 at a time.
+  - M: Count the counters in 1 group.
+  - S: Read the story two times.
+  - S: Circle 3 and 12.
+  - S: b is the mass of 1 bag in kg.
+  - S: The scale is level: 3b on one side, 12 on the other.
+  - S: The inverse of × 3 is ÷ 3: share 12 into 3 equal groups, 1 for each bag.
+  - S: Draw a bar. 12 is the whole. It is 3 equal parts. Each part is b.
+  - S: b is 1 part: 12 ÷ 3.
+  - S: So write the equation. Then write b.
 - **exit-0** (pill): Solve y + 5 = 11. y =
-  - M: Put a cup (y) and 5 counters on one side of a balance. Put 11 counters on the other side. It is level.
+  - M: Put a bag marked y and 5 counters on one side of a balance. Put 11 counters on the other side. It is level.
   - M: Take 5 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: The scale is level: y + 5 on one side, 11 on the other.
+  - S: The inverse of + 5 is − 5: take 5 off both sides. It is still level.
   - S: Draw a bar. 11 is the whole. y and 5 are the parts.
-  - S: Undo + 5: take 5 away from both sides. y is the same as 11 − 5.
+  - S: y is the same as 11 − 5.
   - S: So write y.
 - **exit-1** (pill): Solve 3x = 21. x =
-  - M: Put 3 cups of x on one side of a balance. Put 21 counters on the other side. It is level.
-  - M: Share the 21 counters into 3 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 3 bags marked x on one side of a balance. Put 21 counters on the other side. It is level.
+  - M: Share the 21 counters into 3 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
   - S: The scale is level: 3x on one side, 21 on the other.
+  - S: The inverse of × 3 is ÷ 3: share 21 into 3 equal groups, 1 for each bag.
   - S: Draw a bar. 21 is the whole. It is 3 equal parts. Each part is x.
-  - S: Undo × 3: share 21 into 3 equal parts. x is 1 part: 21 ÷ 3.
+  - S: x is 1 part: 21 ÷ 3.
   - S: So write x.
 - **youdo-8** (line): ★ Solve x + 4 = 13. x =
-  - M: Put a cup (x) and 4 counters on one side of a balance. Put 13 counters on the other side. It is level.
+  - M: Put a bag marked x and 4 counters on one side of a balance. Put 13 counters on the other side. It is level.
   - M: Take 4 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: The scale is level: x + 4 on one side, 13 on the other.
+  - S: The inverse of + 4 is − 4: take 4 off both sides. It is still level.
   - S: Draw a bar. 13 is the whole. x and 4 are the parts.
-  - S: Undo + 4: take 4 away from both sides. x is the same as 13 − 4.
+  - S: x is the same as 13 − 4.
   - S: So write x.
 - **youdo-9** (line): ★ Solve 4d = 24. d =
-  - M: Put 4 cups of d on one side of a balance. Put 24 counters on the other side. It is level.
-  - M: Share the 24 counters into 4 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 4 bags marked d on one side of a balance. Put 24 counters on the other side. It is level.
+  - M: Share the 24 counters into 4 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
   - S: The scale is level: 4d on one side, 24 on the other.
+  - S: The inverse of × 4 is ÷ 4: share 24 into 4 equal groups, 1 for each bag.
   - S: Draw a bar. 24 is the whole. It is 4 equal parts. Each part is d.
-  - S: Undo × 4: share 24 into 4 equal parts. d is 1 part: 24 ÷ 4.
+  - S: d is 1 part: 24 ÷ 4.
   - S: So write d.
 - **youdo-10** (line): ★★ Solve 30 = 5r. r =
-  - M: Put 5 cups of r on one side of a balance. Put 30 counters on the other side. It is level.
-  - M: Share the 30 counters into 5 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 5 bags marked r on one side of a balance. Put 30 counters on the other side. It is level.
+  - M: Share the 30 counters into 5 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
   - S: Read it the other way: 5r = 30.
   - S: The scale is level: 5r on one side, 30 on the other.
+  - S: The inverse of × 5 is ÷ 5: share 30 into 5 equal groups, 1 for each bag.
   - S: Draw a bar. 30 is the whole. It is 5 equal parts. Each part is r.
-  - S: Undo × 5: share 30 into 5 equal parts. r is 1 part: 30 ÷ 5.
+  - S: r is 1 part: 30 ÷ 5.
   - S: So write r.
 - **youdo-11** (line): ★★ Solve h ÷ 6 = 4. h =
   - M: Make 6 equal groups of 4 counters.
   - M: h is all the counters. Count them.
   - S: Draw a bar. h is the whole. It is split into 6 equal parts. Each part is 4.
-  - S: Undo ÷ 6: multiply both sides by 6. h is the same as 6 × 4.
+  - S: The inverse of ÷ 6 is × 6: h is 6 groups of 4.
   - S: So write h.
+- **youdo-12** (line): ★★★ Noor has some dates. She eats 9 dates. She has 23 dates left. d is the number of dates at the start. Write the equation. Then solve it. d − 9 = d =
+  - M: Put 23 counters in a row. They are what is left.
+  - M: Put back the 9 that were taken away, at the end of the row.
+  - M: All the counters together are d. Count them.
+  - S: Read the story two times.
+  - S: Circle 9 and 23.
+  - S: d is the dates Noor had at the start.
+  - S: Draw a bar. d is the whole. Take 9 away and 23 is left.
+  - S: The inverse of − 9 is + 9: put the 9 back.
+  - S: d is the same as 23 + 9.
+  - S: So write the equation. Then write d.
 
 ## g5-solve-2-step-equations
 - **pre-0** (quick): a + 4 = 20. What is a?
-  - S: Undo + 4: take 4 away from 20.
+  - S: The inverse of + 4 is − 4: take 4 away from 20.
 - **pre-1** (quick): 3a = 30. What is a?
-  - S: Undo × 3: share 30 into 3 equal parts.
+  - S: The inverse of × 3 is ÷ 3: share 30 into 3 equal parts.
 - **ido-0** (full): The scale is level. Solve 2s + 2 = 10. 2s = s =
-  - M: Put 2 cups of s and 2 counters on one side of a balance. Put 10 counters on the other side. It is level.
+  - M: Put 2 bags marked s and 2 counters on one side of a balance. Put 10 counters on the other side. It is level.
   - M: Take 2 counters off each side. It is still level.
-  - M: Share the counters that are left into 2 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 2 equal groups, 1 for each bag.
   - S: The scale is level: 2s + 2 on one side, 10 on the other.
+  - S: Undo + 2 first: take 2 off both sides. It is still level.
   - S: Draw a bar. 10 is the whole. The parts are 2 equal parts of s, and 2.
-  - S: Undo + 2 first: take 2 away from both sides. 2s is the same as 10 − 2.
+  - S: 2s is the same as 10 − 2.
   - S: Then undo × 2: share 2s into 2 equal parts. s is 1 part.
   - S: So write 2s, then s.
 - **ido-1** (full): Solve 3x + 3 = 21. 3x = x =
-  - M: Put 3 cups of x and 3 counters on one side of a balance. Put 21 counters on the other side. It is level.
+  - M: Put 3 bags marked x and 3 counters on one side of a balance. Put 21 counters on the other side. It is level.
   - M: Take 3 counters off each side. It is still level.
-  - M: Share the counters that are left into 3 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 3 equal groups, 1 for each bag.
   - S: The scale is level: 3x + 3 on one side, 21 on the other.
+  - S: Undo + 3 first: take 3 off both sides. It is still level.
   - S: Draw a bar. 21 is the whole. The parts are 3 equal parts of x, and 3.
-  - S: Undo + 3 first: take 3 away from both sides. 3x is the same as 21 − 3.
+  - S: 3x is the same as 21 − 3.
   - S: Then undo × 3: share 3x into 3 equal parts. x is 1 part.
   - S: So write 3x, then x.
 - **ido-2** (full): Solve 4t − 4 = 36. 4t = t =
@@ -378,73 +504,98 @@
   - M: Share all the counters into 4 equal groups, 1 at a time.
   - M: t is 1 group.
   - S: Draw a bar. 4t is 4 equal parts of t. Take 4 away and 36 is left.
-  - S: Undo − 4 first: add 4 to both sides. 4t is the same as 36 + 4.
-  - S: Then undo × 4: share 4t into 4 equal parts. t is 1 part.
+  - S: The inverse of − 4 is + 4: put the 4 back.
+  - S: 4t is the same as 36 + 4.
+  - S: Then use the inverse of × 4: share 4t into 4 equal parts. t is 1 part.
   - S: So write 4t, then t.
 - **wedo-0** (full): Each cup has the same number of counters. There are 16 counters in all. Solve 2y + 4 = 16. 2y = y =
-  - M: Put 2 cups of y and 4 counters on one side of a balance. Put 16 counters on the other side. It is level.
+  - M: Put 2 bags marked y and 4 counters on one side of a balance. Put 16 counters on the other side. It is level.
   - M: Take 4 counters off each side. It is still level.
-  - M: Share the counters that are left into 2 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 2 equal groups, 1 for each bag.
   - S: The scale is level: 2y + 4 on one side, 16 on the other.
+  - S: Undo + 4 first: take 4 off both sides. It is still level.
   - S: Draw a bar. 16 is the whole. The parts are 2 equal parts of y, and 4.
-  - S: Undo + 4 first: take 4 away from both sides. 2y is the same as 16 − 4.
+  - S: 2y is the same as 16 − 4.
   - S: Then undo × 2: share 2y into 2 equal parts. y is 1 part.
   - S: So write 2y, then y.
 - **wedo-1** (line): The bar model shows 3b + 10 = 46. Solve it. 3b = b =
+  - M: Put 3 bags marked b and 10 counters on one side of a balance. Put 46 counters on the other side. It is level.
+  - M: Take 10 counters off each side. It is still level.
+  - M: Share the counters that are left into 3 equal groups, 1 for each bag.
   - S: The scale is level: 3b + 10 on one side, 46 on the other.
+  - S: Undo + 10 first: take 10 off both sides. It is still level.
   - S: Draw a bar. 46 is the whole. The parts are 3 equal parts of b, and 10.
-  - S: Undo + 10 first: take 10 away from both sides. 3b is the same as 46 − 10.
+  - S: 3b is the same as 46 − 10.
   - S: Then undo × 3: share 3b into 3 equal parts. b is 1 part.
   - S: So write 3b, then b.
+- **wedo-2** (line): Solve 5x + 1 = 31. Circle the value of x. a) x = 6b) x = 7c) x = 30d) x = 150
+  - M: Put 5 bags marked x and 1 counter on one side of a balance. Put 31 counters on the other side. It is level.
+  - M: Take 1 counter off each side. It is still level.
+  - M: Share the counters that are left into 5 equal groups, 1 for each bag.
+  - S: The scale is level: 5x + 1 on one side, 31 on the other.
+  - S: Undo + 1 first: take 1 off both sides. It is still level.
+  - S: Draw a bar. 31 is the whole. The parts are 5 equal parts of x, and 1.
+  - S: 5x is the same as 31 − 1.
+  - S: Then undo × 5: share 5x into 5 equal parts. x is 1 part.
+  - S: So find x in the list. Circle it.
 - **youdo-0** (line): ★ Solve 3x + 2 = 14. 3x = x =
-  - M: Put 3 cups of x and 2 counters on one side of a balance. Put 14 counters on the other side. It is level.
+  - M: Put 3 bags marked x and 2 counters on one side of a balance. Put 14 counters on the other side. It is level.
   - M: Take 2 counters off each side. It is still level.
-  - M: Share the counters that are left into 3 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 3 equal groups, 1 for each bag.
   - S: The scale is level: 3x + 2 on one side, 14 on the other.
+  - S: Undo + 2 first: take 2 off both sides. It is still level.
   - S: Draw a bar. 14 is the whole. The parts are 3 equal parts of x, and 2.
-  - S: Undo + 2 first: take 2 away from both sides. 3x is the same as 14 − 2.
+  - S: 3x is the same as 14 − 2.
   - S: Then undo × 3: share 3x into 3 equal parts. x is 1 part.
   - S: So write 3x, then x.
 - **youdo-1** (line): ★ The bar model shows 2a + 9 = 21. Solve it. 2a = a =
-  - M: Put 2 cups of a and 9 counters on one side of a balance. Put 21 counters on the other side. It is level.
+  - M: Put 2 bags marked a and 9 counters on one side of a balance. Put 21 counters on the other side. It is level.
   - M: Take 9 counters off each side. It is still level.
-  - M: Share the counters that are left into 2 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 2 equal groups, 1 for each bag.
   - S: The scale is level: 2a + 9 on one side, 21 on the other.
+  - S: Undo + 9 first: take 9 off both sides. It is still level.
   - S: Draw a bar. 21 is the whole. The parts are 2 equal parts of a, and 9.
-  - S: Undo + 9 first: take 9 away from both sides. 2a is the same as 21 − 9.
+  - S: 2a is the same as 21 − 9.
   - S: Then undo × 2: share 2a into 2 equal parts. a is 1 part.
   - S: So write 2a, then a.
 - **youdo-2** (line): ★ Each cup has the same number of counters. Solve 3n + 2 = 17. 3n = n =
-  - M: Put 3 cups of n and 2 counters on one side of a balance. Put 17 counters on the other side. It is level.
+  - M: Put 3 bags marked n and 2 counters on one side of a balance. Put 17 counters on the other side. It is level.
   - M: Take 2 counters off each side. It is still level.
-  - M: Share the counters that are left into 3 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 3 equal groups, 1 for each bag.
   - S: The scale is level: 3n + 2 on one side, 17 on the other.
+  - S: Undo + 2 first: take 2 off both sides. It is still level.
   - S: Draw a bar. 17 is the whole. The parts are 3 equal parts of n, and 2.
-  - S: Undo + 2 first: take 2 away from both sides. 3n is the same as 17 − 2.
+  - S: 3n is the same as 17 − 2.
   - S: Then undo × 3: share 3n into 3 equal parts. n is 1 part.
   - S: So write 3n, then n.
 - **youdo-3** (line): ★★ Solve 10g − 2 = 46. 10g = g =
+  - M: Make 46 with place value counters. Put back the 2 that were taken away.
+  - M: Share them into 10 equal groups. Exchange each 1 for 10 tenths when you need to.
+  - M: g is 1 group.
   - S: Draw a bar. 10g is 10 equal parts of g. Take 2 away and 46 is left.
-  - S: Undo − 2 first: add 2 to both sides. 10g is the same as 46 + 2.
+  - S: Undo − 2 first: put the 2 back.
+  - S: 10g is the same as 46 + 2.
   - S: Then undo × 10: share 10g into 10 equal parts. g is 1 part.
   - S: So write 10g, then g.
 - **exit-0** (pill): Solve 3b + 4 = 19. Show both steps. 3b = b =
-  - M: Put 3 cups of b and 4 counters on one side of a balance. Put 19 counters on the other side. It is level.
+  - M: Put 3 bags marked b and 4 counters on one side of a balance. Put 19 counters on the other side. It is level.
   - M: Take 4 counters off each side. It is still level.
-  - M: Share the counters that are left into 3 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 3 equal groups, 1 for each bag.
   - S: The scale is level: 3b + 4 on one side, 19 on the other.
+  - S: Undo + 4 first: take 4 off both sides. It is still level.
   - S: Draw a bar. 19 is the whole. The parts are 3 equal parts of b, and 4.
-  - S: Undo + 4 first: take 4 away from both sides. 3b is the same as 19 − 4.
+  - S: 3b is the same as 19 − 4.
   - S: Then undo × 3: share 3b into 3 equal parts. b is 1 part.
   - S: So write 3b, then b.
 - **exit-1** (line): Solve 26 = 4b + 2. Then check your answer. 4b = b =
-  - M: Put 4 cups of b and 2 counters on one side of a balance. Put 26 counters on the other side. It is level.
+  - M: Put 4 bags marked b and 2 counters on one side of a balance. Put 26 counters on the other side. It is level.
   - M: Take 2 counters off each side. It is still level.
-  - M: Share the counters that are left into 4 equal groups, 1 for each cup.
+  - M: Share the counters that are left into 4 equal groups, 1 for each bag.
   - S: Read it the other way: 4b + 2 = 26.
   - S: The scale is level: 4b + 2 on one side, 26 on the other.
+  - S: Undo + 2 first: take 2 off both sides. It is still level.
   - S: Draw a bar. 26 is the whole. The parts are 4 equal parts of b, and 2.
-  - S: Undo + 2 first: take 2 away from both sides. 4b is the same as 26 − 2.
+  - S: 4b is the same as 26 − 2.
   - S: Then undo × 4: share 4b into 4 equal parts. b is 1 part.
   - S: So write 4b, then b. Then check it.
 
@@ -454,120 +605,131 @@
 - **pre-2** (quick): ___ + 6 = 14
   - S: Undo + 6: take 6 away from 14.
 - **ido-0** (full): Solve n + 4 = 11. Use the bar model. n = Check: + 4 = 11
-  - M: Put a cup (n) and 4 counters on one side of a balance. Put 11 counters on the other side. It is level.
+  - M: Put a bag marked n and 4 counters on one side of a balance. Put 11 counters on the other side. It is level.
   - M: Take 4 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
-  - S: The scale is level: n + 4 on one side, 11 on the other.
+  - M: The bag balances the counters that are left. Count them.
   - S: Draw a bar. 11 is the whole. n and 4 are the parts.
-  - S: Undo + 4: take 4 away from both sides. n is the same as 11 − 4.
+  - S: The inverse of + 4 is − 4: take 4 away from 11.
   - S: So write n. Then fill in the check.
 - **ido-1** (full): Solve 3 × n = 12. Use the bar model. n = Check: 3 × = 12
-  - M: Put 3 cups of n on one side of a balance. Put 12 counters on the other side. It is level.
-  - M: Share the 12 counters into 3 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 3 bags marked n on one side of a balance. Put 12 counters on the other side. It is level.
+  - M: Share the 12 counters into 3 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
-  - S: The scale is level: 3 × n on one side, 12 on the other.
   - S: Draw a bar. 12 is the whole. It is 3 equal parts. Each part is n.
-  - S: Undo × 3: share 12 into 3 equal parts. n is 1 part: 12 ÷ 3.
+  - S: The inverse of × 3 is ÷ 3. n is 1 part: 12 ÷ 3.
   - S: So write n. Then fill in the check.
 - **ido-2** (full): Solve n − 5 = 9. Use the bar model. n = Check: − 5 = 9
   - M: Put 9 counters in a row. They are what is left.
   - M: Put back the 5 that were taken away, at the end of the row.
   - M: All the counters together are n. Count them.
   - S: Draw a bar. n is the whole. Take 5 away and 9 is left.
-  - S: Undo − 5: add 5 to both sides. n is the same as 9 + 5.
+  - S: The inverse of − 5 is + 5: put the 5 back.
+  - S: n is the same as 9 + 5.
   - S: So write n. Then fill in the check.
 - **wedo-0** (full): Solve n + 6 = 15. Use the bar model. n = Check: + 6 = 15
-  - M: Put a cup (n) and 6 counters on one side of a balance. Put 15 counters on the other side. It is level.
+  - M: Put a bag marked n and 6 counters on one side of a balance. Put 15 counters on the other side. It is level.
   - M: Take 6 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
-  - S: The scale is level: n + 6 on one side, 15 on the other.
+  - M: The bag balances the counters that are left. Count them.
   - S: Draw a bar. 15 is the whole. n and 6 are the parts.
-  - S: Undo + 6: take 6 away from both sides. n is the same as 15 − 6.
+  - S: The inverse of + 6 is − 6: take 6 away from 15.
   - S: So write n. Then fill in the check.
 - **wedo-1** (line): Solve 4 × n = 20. Use the bar model. n = Check: 4 × = 20
-  - M: Put 4 cups of n on one side of a balance. Put 20 counters on the other side. It is level.
-  - M: Share the 20 counters into 4 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 4 bags marked n on one side of a balance. Put 20 counters on the other side. It is level.
+  - M: Share the 20 counters into 4 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
-  - S: The scale is level: 4 × n on one side, 20 on the other.
   - S: Draw a bar. 20 is the whole. It is 4 equal parts. Each part is n.
-  - S: Undo × 4: share 20 into 4 equal parts. n is 1 part: 20 ÷ 4.
+  - S: The inverse of × 4 is ÷ 4. n is 1 part: 20 ÷ 4.
   - S: So write n. Then fill in the check.
 - **wedo-2** (line): Solve n ÷ 3 = 6. Use the bar model. n = Check: ÷ 3 = 6
   - M: Make 3 equal groups of 6 counters.
   - M: n is all the counters. Count them.
   - S: Draw a bar. n is the whole. It is split into 3 equal parts. Each part is 6.
-  - S: Undo ÷ 3: multiply both sides by 3. n is the same as 3 × 6.
+  - S: The inverse of ÷ 3 is × 3: n is 3 groups of 6.
   - S: So write n. Then fill in the check.
 - **wedo-3** (line): Solve 25 = n + 9. Use the bar model. n = Check: + 9 = 25
-  - M: Put a cup (n) and 9 counters on one side of a balance. Put 25 counters on the other side. It is level.
+  - M: Put a bag marked n and 9 counters on one side of a balance. Put 25 counters on the other side. It is level.
   - M: Take 9 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
+  - M: The bag balances the counters that are left. Count them.
   - S: Read it the other way: n + 9 = 25.
-  - S: The scale is level: n + 9 on one side, 25 on the other.
   - S: Draw a bar. 25 is the whole. n and 9 are the parts.
-  - S: Undo + 9: take 9 away from both sides. n is the same as 25 − 9.
+  - S: The inverse of + 9 is − 9: take 9 away from 25.
   - S: So write n. Then fill in the check.
 - **youdo-0** (line): ★ Solve n + 7 = 12. Use the bar model. n = Check: + 7 = 12
-  - M: Put a cup (n) and 7 counters on one side of a balance. Put 12 counters on the other side. It is level.
+  - M: Put a bag marked n and 7 counters on one side of a balance. Put 12 counters on the other side. It is level.
   - M: Take 7 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
-  - S: The scale is level: n + 7 on one side, 12 on the other.
+  - M: The bag balances the counters that are left. Count them.
   - S: Draw a bar. 12 is the whole. n and 7 are the parts.
-  - S: Undo + 7: take 7 away from both sides. n is the same as 12 − 7.
+  - S: The inverse of + 7 is − 7: take 7 away from 12.
   - S: So write n. Then fill in the check.
 - **youdo-3** (line): ★★ Solve n − 8 = 17. Use the bar model. n = Check: − 8 = 17
   - M: Put 17 counters in a row. They are what is left.
   - M: Put back the 8 that were taken away, at the end of the row.
   - M: All the counters together are n. Count them.
   - S: Draw a bar. n is the whole. Take 8 away and 17 is left.
-  - S: Undo − 8: add 8 to both sides. n is the same as 17 + 8.
+  - S: The inverse of − 8 is + 8: put the 8 back.
+  - S: n is the same as 17 + 8.
   - S: So write n. Then fill in the check.
 - **youdo-6** (line): ★★★ Sara has some stickers. She gets 12 more. Now she has 30. Solve n + 12 = 30. n = Check: + 12 = 30
-  - M: Put a cup (n) and 12 counters on one side of a balance. Put 30 counters on the other side. It is level.
+  - M: Put a bag marked n and 12 counters on one side of a balance. Put 30 counters on the other side. It is level.
   - M: Take 12 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
-  - S: The scale is level: n + 12 on one side, 30 on the other.
+  - M: The bag balances the counters that are left. Count them.
+  - S: Read the story two times.
+  - S: Circle 12 and 30.
+  - S: n is the stickers Sara had first.
   - S: Draw a bar. 30 is the whole. n and 12 are the parts.
-  - S: Undo + 12: take 12 away from both sides. n is the same as 30 − 12.
+  - S: The inverse of + 12 is − 12: take 12 away from 30.
   - S: So write n. Then fill in the check.
 - **exit-0** (pill): Solve n + 9 = 20. Use the bar model. n = Check: + 9 = 20
-  - M: Put a cup (n) and 9 counters on one side of a balance. Put 20 counters on the other side. It is level.
+  - M: Put a bag marked n and 9 counters on one side of a balance. Put 20 counters on the other side. It is level.
   - M: Take 9 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
-  - S: The scale is level: n + 9 on one side, 20 on the other.
+  - M: The bag balances the counters that are left. Count them.
   - S: Draw a bar. 20 is the whole. n and 9 are the parts.
-  - S: Undo + 9: take 9 away from both sides. n is the same as 20 − 9.
+  - S: The inverse of + 9 is − 9: take 9 away from 20.
   - S: So write n. Then fill in the check.
 - **exit-1** (pill): Solve 7 × n = 56. Use the bar model. n = Check: 7 × = 56
-  - S: The scale is level: 7 × n on one side, 56 on the other.
+  - M: Put 7 bags marked n on one side of a balance. Put 56 counters on the other side. It is level.
+  - M: Share the 56 counters into 7 equal groups, 1 for each bag, 1 at a time.
+  - M: Count the counters in 1 group.
   - S: Draw a bar. 56 is the whole. It is 7 equal parts. Each part is n.
-  - S: Undo × 7: share 56 into 7 equal parts. n is 1 part: 56 ÷ 7.
+  - S: The inverse of × 7 is ÷ 7. n is 1 part: 56 ÷ 7.
   - S: So write n. Then fill in the check.
 - **youdo-1** (line): ★ Solve 2 × n = 14. Use the bar model. n = Check: 2 × = 14
-  - M: Put 2 cups of n on one side of a balance. Put 14 counters on the other side. It is level.
-  - M: Share the 14 counters into 2 equal groups, 1 for each cup, 1 at a time.
+  - M: Put 2 bags marked n on one side of a balance. Put 14 counters on the other side. It is level.
+  - M: Share the 14 counters into 2 equal groups, 1 for each bag, 1 at a time.
   - M: Count the counters in 1 group.
-  - S: The scale is level: 2 × n on one side, 14 on the other.
   - S: Draw a bar. 14 is the whole. It is 2 equal parts. Each part is n.
-  - S: Undo × 2: share 14 into 2 equal parts. n is 1 part: 14 ÷ 2.
+  - S: The inverse of × 2 is ÷ 2. n is 1 part: 14 ÷ 2.
   - S: So write n. Then fill in the check.
 - **youdo-2** (line): ★ Solve n + 15 = 40. Use the bar model. n = Check: + 15 = 40
-  - M: Put a cup (n) and 15 counters on one side of a balance. Put 40 counters on the other side. It is level.
+  - M: Put a bag marked n and 15 counters on one side of a balance. Put 40 counters on the other side. It is level.
   - M: Take 15 counters off each side. It is still level.
-  - M: The cup balances the counters that are left. Count them.
-  - S: The scale is level: n + 15 on one side, 40 on the other.
+  - M: The bag balances the counters that are left. Count them.
   - S: Draw a bar. 40 is the whole. n and 15 are the parts.
-  - S: Undo + 15: take 15 away from both sides. n is the same as 40 − 15.
+  - S: The inverse of + 15 is − 15: take 15 away from 40.
   - S: So write n. Then fill in the check.
 - **youdo-4** (line): ★★ Solve 6 × n = 42. Use the bar model. n = Check: 6 × = 42
-  - S: The scale is level: 6 × n on one side, 42 on the other.
+  - M: Put 6 bags marked n on one side of a balance. Put 42 counters on the other side. It is level.
+  - M: Share the 42 counters into 6 equal groups, 1 for each bag, 1 at a time.
+  - M: Count the counters in 1 group.
   - S: Draw a bar. 42 is the whole. It is 6 equal parts. Each part is n.
-  - S: Undo × 6: share 42 into 6 equal parts. n is 1 part: 42 ÷ 6.
+  - S: The inverse of × 6 is ÷ 6. n is 1 part: 42 ÷ 6.
   - S: So write n. Then fill in the check.
 - **youdo-5** (line): ★★ Solve n ÷ 5 = 9. Use the bar model. n = Check: ÷ 5 = 9
+  - M: Make 5 equal groups of 9 counters.
+  - M: n is all the counters. Count them.
   - S: Draw a bar. n is the whole. It is split into 5 equal parts. Each part is 9.
-  - S: Undo ÷ 5: multiply both sides by 5. n is the same as 5 × 9.
+  - S: The inverse of ÷ 5 is × 5: n is 5 groups of 9.
   - S: So write n. Then fill in the check.
+- **youdo-7** (line): ★★★ 5 boxes hold 40 pens in all. Each box holds n pens. Write the equation and solve it. n = Check: 5 × = 40
+  - M: Put 5 bags marked n on one side of a balance. Put 40 counters on the other side. It is level.
+  - M: Share the 40 counters into 5 equal groups, 1 for each bag, 1 at a time.
+  - M: Count the counters in 1 group.
+  - S: Read the story two times.
+  - S: Circle 5 and 40.
+  - S: n is the pens in 1 box.
+  - S: Draw a bar. 40 is the whole. It is 5 equal parts. Each part is n.
+  - S: The inverse of × 5 is ÷ 5. n is 1 part: 40 ÷ 5.
+  - S: So write the equation. Then write n. Then fill in the check.
 
 ## g5-solve-problems-with-two-unknowns
 - **pre-2** (quick): 3d + 2 = 32. What is d?
@@ -634,6 +796,9 @@
   - S: Share 18 into 3 equal parts. s is 1 part. r is 2 parts.
   - S: So write s and r.
 - **youdo-7** (line): ★★★ x + y = 184. x − y = 56. Find x and y. x = y =
+  - M: Make 184 with place value counters. Put 56 aside: they are the extra for x.
+  - M: Share the rest into 2 equal groups. Exchange when you need to.
+  - M: Put the 56 with 1 group. That group is x. The other group is y.
   - S: Draw 2 bars. y is the short bar. x is as long as y, and 56 more.
   - S: The 2 bars together make 184.
   - S: Take away the extra 56: work out 184 − 56. What is left is 2 equal bars.
