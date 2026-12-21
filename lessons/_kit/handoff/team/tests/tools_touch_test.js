@@ -31,6 +31,10 @@
 //     turn into the square, which piece fits, the flip fit, the sail, your own picture), the no-plan guard (the select-shapes
 //     boat: "the red shape for the bottom"), Try it (real drags snap into the outline, taps turn, Flip, gentle hints, pick,
 //     cut), the moves animated one piece at a time (nothing moves with reduced motion).
+//  20. Picture graph Show me plans (read a row by the key, a part picture, compare 2 rows, the total, draw from a table,
+//     complete the "?" row, how many circles, a half circle), the no-plan guard, the pictures match the problem, Try it (real
+//     taps build a row, the right side of a space makes a half, gentle hints; count by the key, then pick; the longer row;
+//     each row, then the total), new pictures and hops animated (nothing moves with reduced motion).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -49,7 +53,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
-  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry', 'tangram'];
+  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry', 'tangram', 'picturegraph'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -121,6 +125,7 @@ const PROB = {
   thermometer: { k: 'thermometer', min: 0, max: 20, step: 2, unit: '°C', value: 14 },
   symmetry: { k: 'symmetry', grid: { cols: 8, rows: 6 }, line: 'v', at: 4, cells: [[1, 1], [2, 1], [3, 2]] },
   tangram: { k: 'tangram', target: 'house', ask: 'moves', pieces: ['square', 'small triangle'], move: ['slide', 'turn'] },
+  picturegraph: { k: 'picturegraph', cats: ['Class A', 'Class B', 'Class C'], vals: [30, '?', 40], answers: [50], key: 10, unit: 'riyals' },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
@@ -1757,6 +1762,165 @@ async function tangramDemo(b) {
   }
 }
 
+async function picturegraphDemo(b) {
+  if (!KEYS.includes('picturegraph')) return;
+  console.log('20. Picture graph: Show me plans (read a row by the key, a part picture, compare 2 rows, the total, draw from a table, complete the "?" row, how many circles, a half circle), the no-plan guard, Try it (tap spaces to build a row, the right side for a half, gentle hints; tap circles to count, then pick; tap the longer row; tap each row, then the total), new pictures and hops animated');
+  const { ctx, p } = await open(b); await tool(p, 'picturegraph');
+  const PG = o => Object.assign({ k: 'picturegraph' }, o);
+  const TEAM = { cats: ['Team A', 'Team B', 'Team C', 'Team D'], key: 4, unit: 'points', mode: 'picture' };
+  const SPORT = PG({ cats: ['Football', 'Swimming', 'Running'], vals: [20, 15, 10], key: 5, unit: 'children', ask: 'draw', row: 'Football' });
+  // [text, answer (as written), set-up, want: { kind, n, last, eq } or null (no plan)]: the real G3 ★ problems
+  const CASES = [
+    ['1 circle = 2 children. How many chose pears? ApplesPearsKey:= 2 children', '', PG({ cats: ['Apples', 'Pears'], vals: [8, 6], key: 2, unit: 'children', row: 'Pears' }), { kind: 'read', n: 2, last: 'Count in 2s: 2, 4, 6. 6 children chose pears.', eq: ['6'] }],
+    ['1 circle = 2 children. How many chose pears? = 6', '= 6', PG({ cats: ['Apples', 'Pears'], vals: [8, 6], key: 2, unit: 'children', row: 'Pears' }), { kind: 'read', n: 2, last: '6 children chose pears.', eq: ['6'] }],
+    ['1 circle = 10 riyals. Ali has 3 circles. How many riyals? AliKey:= 10 riyals', '', PG({ cats: ['Ali'], vals: [30], key: 10, unit: 'riyals' }), { kind: 'read', n: 2, last: 'Count in 10s: 10, 20, 30. Ali has 30 riyals.', eq: ['30'] }],
+    ['How many points did Team C score? Team ATeam BTeam CTeam DKey:= 4 points points', 'Answer: 13', PG(Object.assign({ vals: [6, 6, '?', 7], answers: [13] }, TEAM)), { kind: 'read', n: 3, last: 'A quarter circle is 1 more. Team C has 13 points.', eq: ['13'] }],
+    ['Compare Team A and Team C. Circle. 6 ○ 13 > < =', 'Answer: < (6 is less than 13)', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), { kind: 'compare', n: 3, last: 'Team C has 7 more. 6 < 13.', eq: ['<'] }],
+    ['How many points did the 4 teams score in all?', 'Answer: 6 + 6 + 13 + 7 = 32 points', PG(Object.assign({ vals: ['?', '?', '?', '?'], answers: [6, 6, 13, 7] }, TEAM)), { kind: 'total', n: 3, last: '6 + 6 = 12. 13 + 7 = 20. 12 + 20 = 32 points.', eq: ['32'] }],
+    ['Draw the picture graph. 1 circle stands for 2 books. NameBooks readSara8Omar6Mariam10 Key:= 2 books Sara: 8 books = circles', 'Answer: 4 circles (8 ÷ 2 = 4). Omar 3 circles, Mariam 5 circles.', PG({ cats: ['Sara', 'Omar', 'Mariam'], vals: [8, 6, 10], key: 2, unit: 'books', ask: 'draw', row: 'Sara' }), { kind: 'draw', n: 3, last: 'Count in 2s: 2, 4, 6, 8. Sara 8: 4 circles.', eq: ['4'] }],
+    ['Draw the picture graph. 1 circle stands for 5 children. SportChildrenFootball20Swimming15Running10 Key:= 5 children Football: circles', 'Answer: 4 circles (20 ÷ 5). Swimming 3 circles, Running 2 circles.', SPORT, { kind: 'draw', n: 3, last: 'Football 20: 4 circles.', eq: ['4'] }],
+    ['★Draw the picture graph. 1 circle stands for 2 stickers.Ali: circles3 circles. Noor 2 circles.', '3 circles. Noor 2 circles.', PG({ cats: ['Ali', 'Noor'], vals: [6, 4], key: 2, unit: 'stickers', ask: 'draw', row: 'Ali' }), { kind: 'draw', n: 3, last: 'Ali 6: 3 circles.', eq: ['3'] }],
+    ['Draw the picture graph. 1 circle stands for 10 riyals. ClassMoney (QR)Class A30Class B50Class C40 Key:= 10 riyals Class B needs circles', 'Answer: 5 circles (50 ÷ 10). Class A 3 circles, Class C 4 circles.', PG({ cats: ['Class A', 'Class B', 'Class C'], vals: [30, '?', 40], answers: [50], key: 10 }), { kind: 'complete', n: 2, last: 'Count in 10s: 10, 20, 30, 40, 50. Class B needs 5 circles.', eq: ['5'] }],
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them. Class DKey:= 10 riyals circles', 'Answer: 3 and a half circles (3 circles = 30, half a circle = 5)', PG({ cats: ['Class D'], vals: [35], key: 10, unit: 'riyals' }), { kind: 'circles', n: 3, last: '3 circles and half a circle. 3 and a half.', eq: ['3 and a half'] }],
+    ['1 circle stands for 5 books. Draw the circles for 20 books. AliKey:= 5 books circles', '', PG({ cats: ['Ali'], vals: [20], key: 5, unit: 'books' }), { kind: 'circles', n: 2, last: 'Count in 5s: 5, 10, 15, 20. 20 books is 4 circles.', eq: ['4'] }],
+    ['1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need?', 'Answer: 9 (45 ÷ 5)', PG({ cats: ['Huda'], vals: [45], key: 5, unit: 'shells' }), { kind: 'circles', n: 2, last: 'Huda needs 9 circles.', eq: ['9'] }],
+    // no plan: the set-up does not hold the problem's rows, or the plan would not land on the problem's own answer
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', 'Answer: 3 and a half circles', PG({ key: 10 }), null],
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', 'Answer: 3 and a half circles', PG({ cats: ['A', 'B', 'C', 'D'], vals: [10, 20, 30, 40], key: 10 }), null],
+    ['1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', 'Answer: 4 circles', PG({ cats: ['Class D'], vals: [35], key: 10 }), null],
+    ['1 circle = 10 riyals. Ali has 3 circles. How many riyals?', '', PG({ cats: ['Ali'], vals: [30], key: 5 }), null],
+    ['1 circle = 10 riyals. Ali has 3 circles. How many riyals?', '', PG({ cats: ['Ali'], vals: [40], key: 10 }), null],
+    ['How many points did Team C score?', 'Answer: 12', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), null],
+    ['Compare Team A and Team C. Circle.', 'Answer: >', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), null],
+    ['How many points did the 4 teams score in all?', 'Answer: 30 points', PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), null],
+    ['Draw the picture graph. 1 circle stands for 5 children. Football20Swimming15Running10 Football: circles', 'Answer: 20 circles', SPORT, null],
+    ['Draw the picture graph. 1 circle stands for 2 books. Sara8Omar6Mariam10 Sara: 8 books = circles', 'Answer: 4 circles. Omar 4 circles, Mariam 5 circles.', PG({ cats: ['Sara', 'Omar', 'Mariam'], vals: [8, 6, 10], key: 2, unit: 'books' }), null],
+    ['1 circle stands for 5 shells. Huda has 47 shells. How many circles does Huda need?', '', PG({ cats: ['Huda'], vals: [47], key: 5 }), null],
+    ['Which key is best for this data?', 'Answer: 1 circle = 5', PG({ cats: ['A', 'B'], vals: [10, 15], key: 5 }), null],
+  ];
+  for (const [text, answer, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, answer, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.picturegraph, P = { text, ex: TK.probExpr(text), ans: [], gives: [], answer };
+      const S0 = d.init(cfg, {});
+      const c = { start: JSON.stringify(S0), s: S0, mode: 'show' }, plan = d.demo(c, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const txt = h => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent.replace(/\s+/g, ' ').trim(); };
+      const says = plan.steps.map(st => txt(st.say)), L = pics[pics.length - 1];
+      const eqA = on => { const e = document.createElement('div'); e.innerHTML = plan.eq(on); return [...e.querySelectorAll('.eq-a')].map(x => x.textContent); };
+      const echo = (() => { const e = document.createElement('div'); e.innerHTML = plan.steps[plan.steps.length - 1].say; const x = e.querySelector('.dm-echo'); return x ? x.textContent.replace(/^\s*Class echo\s*/, '').trim() : ''; })();
+      const early = pics.slice(0, -1).some(V => V.ro != null || (V.hops || []).some(h => h.blue) || (V.eq || []).length) || plan.steps.slice(0, -1).some(st => /dm-a/.test(st.say));
+      return { plan: true, kind: plan.kind, n: says.length, says, last: says[says.length - 1], eq0: eqA(false), eq1: eqA(true), early, echo,
+        dots: says.some(x => /\.\./.test(x)), anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), ansLast: L.ro != null || (L.eq || []).length > 0, rows: (L.rows || []).length };
+    }, [text, answer, cfg]);
+    const tag = `picturegraph "${text.slice(0, 44)}" (${(cfg.cats || ['-']).join('/').slice(0, 24)}, "${answer.slice(0, 22)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind, `${tag}: ${want.kind} (${r.kind})`);
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is plain, at most 7 words a chunk ("${r.echo}")`);
+    ok(!r.dots, `${tag}: no double full stops`);
+    ok(!r.eq0.length && JSON.stringify(r.eq1) === JSON.stringify(want.eq), `${tag}: the strip's answer box is empty, then ${JSON.stringify(want.eq)} in blue (${JSON.stringify(r.eq0)} -> ${JSON.stringify(r.eq1)})`);
+    ok(!r.early && r.ansLast, `${tag}: the answer shows only at the last step`);
+    ok(r.anim, `${tag}: each step after the first animates from the step before`);
+  }
+  // the pictures match the problem (a coin for riyals, a ball for points, a child for children, a pear for the pears row ...)
+  const icons = await p.evaluate(() => { const d = window.AwsajTK.defs.picturegraph, G = (cfg, t) => d.graphOf(d.init(cfg, {}), { text: t || '' });
+    return [G({ cats: ['Ali'], vals: [30], key: 10, unit: 'riyals' }).icon, G({ cats: ['Team A'], vals: [6], key: 4, unit: 'points' }).icon, G({ cats: ['Football'], vals: [20], key: 5, unit: 'children' }).icon,
+      G({ cats: ['Sara'], vals: [8], key: 2, unit: 'books' }).icon, G({ cats: ['Ali'], vals: [6], key: 2, unit: 'stickers' }).icon, G({ cats: ['Huda'], vals: [45], key: 5, unit: 'shells' }).icon,
+      G({ cats: ['Apples', 'Pears'], vals: [8, 6], key: 2, unit: 'children' }).rows.map(r => r.icon).join('+'), G({ cats: ['Class B'], vals: [50], key: 10 }, '1 circle stands for 10 riyals.').icon]; });
+  ok(icons.join() === 'coin,ball,kid,book,sticker,shell,apple+pear,coin', `picturegraph: the pictures match the problem (${icons.join()})`);
+  // Try it on the live tool
+  const cfgP = async (cfg, P) => p.evaluate(async ([C, cfg, P]) => {
+    const c = eval(C)('picturegraph'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+    const S = d.init(cfg, c); Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+    c.start = JSON.stringify(c.s); c.dplan = d.demo(c, P); c.stp = null; c.mode = 'try'; c.draw(); await sleep(80);
+    window.__pgMsgs = []; if (!c.__t0) { c.__t0 = c.toast; c.toast = m => { window.__pgMsgs.push(m); c.__t0(m); }; }
+    return d.summary(c);
+  }, [C, cfg, P]);
+  const state = () => p.evaluate(([C]) => { const c = eval(C)('picturegraph'), d = c.def; return Object.assign(d.summary(c), { card: [...c.v.box.querySelectorAll('svg text')].map(x => x.textContent).join(' '), msgs: (window.__pgMsgs || []).slice(), picks: [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].map(x => x.dataset.cv) }); }, [C]);
+  // the next right tap, in screen pixels (its element's middle)
+  const target = () => p.evaluate(([C]) => { const c = eval(C)('picturegraph'), t = c.def.tryTarget(c); if (!t) return null; if (!t.el) return { pick: t.pick }; const r = t.el.getBoundingClientRect(); return { at: [r.left + r.width / 2, r.top + r.height / 2], r: t.r, k: t.k, side: t.side, part: t.part, w: r.width, h: r.height }; }, [C]);
+  const slotAt = (r, k, side) => p.evaluate(([C, r, k, side]) => { const c = eval(C)('picturegraph'), e = c.v.box.querySelector(`[data-slot="${r}:${k}"][data-side="${side}"]`); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; }, [C, r, k, side]);
+  const rowAt = r => p.evaluate(([C, r]) => { const c = eval(C)('picturegraph'), e = c.v.box.querySelector(`[data-row="${r}"]`); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left + b.width * 0.7, b.top + b.height / 2]; }, [C, r]);
+  const click = async a => { if (!a) { ok(false, 'picturegraph Try it: a space to tap is missing'); return; } await p.mouse.click(a[0], a[1]); await p.waitForTimeout(140); };
+  const pick = v => p.evaluate(async ([C, v]) => { const c = eval(C)('picturegraph'); const bt = [...c.root.querySelectorAll('[data-ck="pick"] button[data-cv]')].find(x => x.dataset.cv === String(v)); if (bt) bt.click(); await new Promise(r => setTimeout(r, 120)); return !!bt; }, [C, v]);
+  const minHit = () => p.evaluate(([C]) => { const c = eval(C)('picturegraph'); return Math.min(...[...c.v.box.querySelectorAll('[data-slot], [data-hit], [data-row]')].map(e => { const b = e.getBoundingClientRect(); return Math.min(b.width * 2, b.height); })); }, [C]);
+  // draw the sports graph: Swimming, Running, then Football; a space too many gets the gentle hint
+  let s0 = await cfgP(SPORT, { text: 'Draw the picture graph. 1 circle stands for 5 children. Football20Swimming15Running10 Football: circles', ans: [], gives: [], answer: 'Answer: 4 circles (20 ÷ 5). Swimming 3 circles, Running 2 circles.' });
+  const d0 = await state();
+  ok(s0.kind === 'draw' && d0.st === 1 && /Row 1 of 3: Swimming is 15 children/.test(d0.card) && !/Yes/.test(d0.card), `picturegraph Try it draw: row 1 of 3 is Swimming, no answer shown (${d0.st}, "${d0.card.slice(-120)}")`);
+  ok(await minHit() >= 30, `picturegraph Try it: each space is a big target (${Math.round(await minHit())} px)`);
+  for (let i = 0; i < 3; i++) { const t = await target(); await click(t.at); }
+  const d1 = await state();
+  ok(JSON.stringify(d1.rows['1']) === '[1,1,1]' && d1.st === 2 && /Running is 10/.test(d1.card), `picturegraph Try it draw: 3 real taps build Swimming, a tick, row 2 (${JSON.stringify(d1.rows)}, ${d1.st})`);
+  await click(await slotAt(2, 0, 'l')); await click(await slotAt(2, 2, 'l')); const dg = await state();
+  ok(/Start at the line/.test(dg.hint), `picturegraph Try it draw: a gap gets "Start at the line" ("${dg.hint}")`);
+  await click(await slotAt(2, 1, 'l'));
+  const d2 = await state();
+  ok(/Running is 10\. Count in 5s: 5, 10\./.test(d2.hint) && /Running is 10\. Count in 5s/.test(d2.card), `picturegraph Try it draw: one circle too many, a gentle hint ("${d2.hint}")`);
+  await click(await slotAt(2, 2, 'l')); const d3 = await state();
+  ok(JSON.stringify(d3.rows['2']) === '[1,1]' && !d3.hint && d3.st === 3, `picturegraph Try it draw: tap it again, it goes; Running is right (${JSON.stringify(d3.rows['2'])}, ${d3.st})`);
+  for (let i = 0; i < 4; i++) { const t = await target(); if (t && t.at) await click(t.at); }
+  const d4 = await state();
+  ok(d4.done && /Yes/.test(d4.card) && JSON.stringify(d4.rows['0']) === '[1,1,1,1]', `picturegraph Try it draw: Football 4 circles, done (${d4.done}, ${d4.msgs.slice(-1)})`);
+  // QR 35: 3 circles, then the right side of the 4th space: a half
+  s0 = await cfgP(PG({ cats: ['Class D'], vals: [35], key: 10, unit: 'riyals' }), { text: '1 circle stands for 10 riyals. Class D has QR 35. How many circles? Draw them.', ans: [], gives: [], answer: 'Answer: 3 and a half circles' });
+  await click(await slotAt(0, 0, 'l')); await click(await slotAt(0, 1, 'r')); await click(await slotAt(0, 2, 'l'));
+  const h1 = await state();
+  ok(JSON.stringify(h1.rows['0']) === '[1,0.5,1]' && /half circle last/.test(h1.hint), `picturegraph Try it half: a half in the middle gets "Put the half circle last" (${JSON.stringify(h1.rows['0'])}, "${h1.hint}")`);
+  await click(await slotAt(0, 1, 'l')); await click(await slotAt(0, 3, 'r')); const h2 = await state();
+  ok(JSON.stringify(h2.rows['0']) === '[1,1,1,0.5]' && h2.done, `picturegraph Try it half: the right side of a space makes a half; 3 and a half, done (${JSON.stringify(h2.rows['0'])}, ${h2.done})`);
+  // read Team C: tap each circle (4, 8, 12, 13), then pick (12 is wrong, 13 is right)
+  s0 = await cfgP(PG(Object.assign({ vals: [6, 6, '?', 7], answers: [13] }, TEAM)), { text: 'How many points did Team C score?', ans: [13], gives: [], answer: 'Answer: 13' });
+  for (let i = 0; i < 4; i++) { const t = await target(); if (t && t.at) await click(t.at); }
+  const r1 = await state(); await pick('4'); const r2 = await state(); await pick('13'); const r3 = await state();
+  ok(r1.hops === 4 && r1.pick === 'n' && r1.picks.includes('13') && /4 8 12 13/.test(r1.card), `picturegraph Try it read: 4 real taps hop 4, 8, 12, 13, then pick (${r1.hops}, ${r1.picks})`);
+  ok(!r2.done && /Count in 4s/.test(r2.msgs.slice(-1)[0] || '') && r3.done, `picturegraph Try it read: 4 gets a hint, 13 is right (${r2.msgs.slice(-1)} / ${r3.done})`);
+  // compare: the shorter row gets a hint, the longer row shows the bracket; then <
+  s0 = await cfgP(PG(Object.assign({ vals: [6, 6, 13, 7] }, TEAM)), { text: 'Compare Team A and Team C. Circle.', ans: [], gives: [], answer: 'Answer: <' });
+  await click(await rowAt(0)); const c1 = await state(); await click(await rowAt(2)); const c2 = await state(); await pick('>'); const c3 = await state(); await pick('<'); const c4 = await state();
+  ok(/Look where each row ends/.test(c1.hint) && c2.longer && /7 more/.test(c2.card) && c2.picks.join() === '>,<,=', `picturegraph Try it compare: the shorter row, a hint; the longer row, "7 more" (${c1.hint}, ${c2.longer})`);
+  ok(!c3.done && c4.done, `picturegraph Try it compare: > is wrong, < is right (${c4.done})`);
+  // total: tap each row, then 32
+  s0 = await cfgP(PG(Object.assign({ vals: ['?', '?', '?', '?'], answers: [6, 6, 13, 7] }, TEAM)), { text: 'How many points did the 4 teams score in all?', ans: [], gives: [], answer: 'Answer: 6 + 6 + 13 + 7 = 32 points' });
+  for (let i = 0; i < 4; i++) { const t = await target(); if (t && t.at) await click(t.at); }
+  const t1 = await state(); await pick('32'); const t2 = await state();
+  ok(t1.seen.length === 4 && t1.pick === 'n' && t2.done, `picturegraph Try it total: 4 real taps read each row, then 32 (${t1.seen}, ${t2.done})`);
+  // no plan: free; a tap adds a circle, a second tap takes it away
+  s0 = await cfgP(PG({ key: 10 }), { text: 'Which key is best?', ans: [], gives: [], answer: '' });
+  const f0 = await state(); await click(await slotAt(0, 0, 'l')); const f1 = await state(); await click(await slotAt(0, 0, 'l')); const f2 = await state();
+  ok(f0.free && JSON.stringify(f1.rows['0']) === '[1]' && JSON.stringify(f2.rows['0']) === '[]', `picturegraph no plan: free, a tap adds a circle, a tap takes it away (${JSON.stringify(f1.rows)} ${JSON.stringify(f2.rows)})`);
+  ok(!p.errs.length, `picturegraph plans and Try it: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await p.evaluate(([C]) => { const c = eval(C)('picturegraph'); if (c.__t0) c.toast = c.__t0; c.dplan = null; c.reset(); }, [C]);
+  await ctx.close();
+  // Show me: new pictures pop in, the hops come one by one (Web Animations); with reduced motion nothing moves
+  for (const rm of [false, true]) {
+    const o = await open(b, { rm }); await tool(o.p, 'picturegraph');
+    const a = await o.p.evaluate(async ([C]) => {
+      const c = eval(C)('picturegraph'), d = c.def, sleep = ms => new Promise(r => setTimeout(r, ms));
+      const S = d.init({ k: 'picturegraph', cats: ['Class A', 'Class B', 'Class C'], vals: [30, '?', 40], answers: [50], key: 10 }, c); Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S);
+      c.start = JSON.stringify(c.s); c.dplan = d.demo(c, { text: 'Draw the picture graph. 1 circle stands for 10 riyals. Class A30Class B50Class C40 Class B needs circles', ans: [], gives: [], answer: 'Answer: 5 circles' }); c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+      const sw = c.v.mrow.querySelector('[data-mode="show"]'); if (sw) sw.click(); await sleep(120);
+      const nx = () => c.v.dm.querySelector('[data-dm="next"]');
+      if (nx()) nx().click(); await sleep(300);
+      const run = () => document.getAnimations().filter(x => x.playState === 'running' || x.playState === 'pending');
+      const ic = c.v.box.querySelector('[data-id="ic-1-4"]'), hp = c.v.box.querySelector('[data-id="hc-1-4"]');
+      const mid = { anims: run().length, icon: !!(ic && ic.getAnimations().length), hop: !!(hp && hp.getAnimations().length), ro: !!c.v.box.querySelector('[data-id="ro"]') };
+      await sleep(5200);
+      return { sw: !!sw, mid, fin: { anims: run().length } };
+    }, [C]);
+    const tag = `picturegraph Show me${rm ? ' (reduced motion)' : ''}`;
+    if (!rm) {
+      ok(a.sw && a.mid.anims > 0 && a.mid.icon && a.mid.hop && a.mid.ro, `${tag}: Class B's new circles pop in, the hops come one by one (${JSON.stringify(a.mid)})`);
+      ok(a.fin.anims === 0, `${tag}: then it rests (${JSON.stringify(a.fin)})`);
+    } else ok(a.sw && a.mid.anims === 0 && a.mid.ro, `${tag}: nothing moves, the step shows at once (${JSON.stringify(a.mid)})`);
+    ok(!o.p.errs.length, `${tag}: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`);
+    await o.ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -1780,7 +1944,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

@@ -1,4 +1,5 @@
-/* Kit tool: bar graph and picture graph (keys barchart, bargraph, pictogram, picturegraph). Set-up keys as before:
+/* Kit tool: bar graph and picture graph (keys barchart, bargraph, pictogram; the key picturegraph opens the Picture graph
+   tool now, tk/picturegraph.js, tools audit 18 Dec). Set-up keys as before:
    { cats (or categories, labels), vals (or values; "?" = a bar to find), vals2 (or values2: double bars), series: [2 names],
    step, max, axis (the y-axis title), xlabel, title, showValues, mode: 'picture', key (each picture =), unit, icon, hideKey,
    answers: [values of the ? bars in order] }.
@@ -32,7 +33,7 @@
   const PW = s => Math.max(560, PX0s(s) + 8 + Math.max(5, maxPics(s)) * (PS(s) + 6) + 80);
   const picUnit = s => s.key % 4 === 0 && s.key >= 4 ? s.key / 4 : s.key % 2 === 0 ? s.key / 2 : s.key;
   const def = {
-    key: 'barchart', aliases: ['bargraph', 'pictogram', 'picturegraph'], title: 'Bar graph', titleFor: k => /^pic/.test(k) ? 'Picture graph' : 'Bar graph',
+    key: 'barchart', aliases: ['bargraph', 'pictogram'], title: 'Bar graph', titleFor: k => /^pic/.test(k) ? 'Picture graph' : 'Bar graph',
     icon: '📊', place: 'tab', kit: 'Table', headH: 0, winId: 'p-barchart',
     winW: (ctx, AW) => Math.min(AW * 0.7, 820),
     init(cfg, ctx) {

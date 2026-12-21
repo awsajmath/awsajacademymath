@@ -1,7 +1,7 @@
 # Tool catalog (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**89 tools the player opens today** (77 distinct, 12 variants/aliases) and **26 planned tools** to build.
+**89 tools the player opens today** (78 distinct, 11 variants/aliases) and **26 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -363,7 +363,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `patternblocks` | Pattern blocks | Hexagon, trapezoid, rhombus, triangle, square pieces; fill an outline; snap. | composing shapes, fractions of a hexagon, symmetry, angles | K.G.B.6, 1.G.A.2, 2.G, 3.NF | PK-3 | tools2.js | split |
 | `patternmaker` | Pattern maker | A repeating pattern (AB, AAB, ABC ...) with "?" next items or a mistake. | repeating patterns, the unit of repeat | K.MD.B.3 (readiness), 4.OA.C.5 | PK-2 | tools2.js | tab |
 | `pictogram` | Picture graph (variant of `barchart`) | Rows of pictures with a key (each = n); part pictures cut. | picture graphs, keys, comparing | 2.MD.D.10, 3.MD.B.3 | 1-3 | tools2.js | tab |
-| `picturegraph` | Picture graph (variant of `barchart`) | Same as pictogram. | as pictogram | 2.MD.D.10 | 1-3 | tools2.js | tab |
+| `picturegraph` | Picture graph | A picture graph that fills the stage: big clip-art pictures that match the problem (coins for riyals, balls, children, books, fruit, stickers, shells; thick outlines, flat colour), a KEY box ("each [picture] = N"; half = N/2, a quarter = N/4 when the key needs it), part pictures cut like a pie with the rest dashed, bold row labels. Show me reads the key, counts a row by the key with hop numbers (a +5 chip for a half), compares 2 rows (a dashed drop line, a bracket "7 more", 6 < 13), adds every row (partial sums), draws or completes a row (the new pictures glow, then the hops), says how many circles a number needs. Try it: tap a space to add a picture, tap again to take it away, the right side of a space makes a half (a quarter where the key needs it); build the problem's rows, a gentle hint ("Running is 10. Count in 5s: 5, 10."), then pick the number. | picture graphs, keys with scale, half pictures, reading, comparing, totals, drawing a scaled picture graph | 2.MD.D.10, 3.MD.B.3 | 1-3 | tk/picturegraph.js | split |
 | `position` | Position | A teddy (ball, car ...) to drag around a table: on, under, next to, behind ... | position words | K.G.A.1 | PK-K | tools2.js | tab |
 | `protractor` | Protractor (variant of `angle`) | The angle maker with a protractor (1° steps). | measuring and drawing angles | 4.MD.C.6 | 4-5 | tools2.js | overlay |
 | `pv1` | Place value counter 1 | One 1 counter to drag (no setup). | place value counters | 1.NBT, 2.NBT | 1-4 | player.js | tab |
@@ -455,7 +455,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `patternblocks`: set ("blocks"|"tangram"), pieces [...], outline ("hexagon"|...), big. Example: `{"k": "patternblocks", "outline": "hexagon", "pieces": ["trapezoid", "triangle"]}`
 - `patternmaker`: pattern, repeats, blanks, items ("shapes"|"colors"|"objects"), mistake. Example: `{"k": "patternmaker", "pattern": "ABB", "blanks": 2}`
 - `pictogram`: cats, vals, key, unit, icon, hideKey. Example: `{"k": "pictogram", "cats": ["Mon", "Tue"], "vals": [6, 4], "key": 2}`
-- `picturegraph`: as pictogram. Example: `{"k": "picturegraph", "cats": ["A", "B"], "vals": [3, 5]}`
+- `picturegraph`: cats, vals (a "?" for the row to find), answers (fill the "?" rows in order), key, unit, icon ("coin"|"ball"|"kid"|"book"|"pear"|"apple"|"sticker"|"shell"|"dot"), ask ("read"|"compare"|"total"|"draw"|"complete"|"circles"), row (the row to draw or read), rows (the 2 rows to compare), title; with only cats/vals/key the problem's words choose the plan. Example: `{"k": "picturegraph", "cats": ["Football", "Swimming", "Running"], "vals": [20, 15, 10], "key": 5, "unit": "children", "ask": "draw", "row": "Football"}`
 - `position`: obj, color, hide. Example: `{"k": "position", "obj": "teddy"}`
 - `protractor`: deg, hideDeg. Example: `{"k": "protractor", "deg": 135}`
 - `pv1`: (none). Example: `{"k": "pv1"}`
