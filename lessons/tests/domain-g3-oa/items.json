@@ -309,7 +309,7 @@
       "3.OA.B.6",
       "3.OA.C.7"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -354,36 +354,6 @@
       "3.OA.C.7"
      ],
      "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G3_11_times_table_and_division_facts",
-     "title": "11 times-table and division facts",
-     "week": "W10",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G3_12_times_table_and_division_facts",
-     "title": "12 times-table and division facts",
-     "week": "W10",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -583,7 +553,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 60,
+    "warn": 58,
     "findings": [
      {
       "level": "WARN",
@@ -625,13 +595,13 @@
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain pre 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_11_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -721,13 +691,13 @@
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain post 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_11_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -877,12 +847,6 @@
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain",
       "rule": "sampled",
-      "msg": "\"9 times-table and division facts\" (G3_9_times_table_and_division_facts, W09) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G3.OA Domain",
-      "rule": "sampled",
       "msg": "\"The 3, 6 and 9 times-tables\" (G3_The_3_6_and_9_times_tables, W09) has no item: the exam samples the lessons"
      },
      {
@@ -890,12 +854,6 @@
       "where": "DOMAIN.G3.OA Domain",
       "rule": "sampled",
       "msg": "\"Multiply and divide by 7\" (G3_Multiply_and_divide_by_7, W09) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G3.OA Domain",
-      "rule": "sampled",
-      "msg": "\"12 times-table and division facts\" (G3_12_times_table_and_division_facts, W10) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -1228,33 +1186,34 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the missing multiples of 9.",
+       "form_prompt": "Write the missing multiples of 9.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "9; 36; 54",
        "accept": [
-        "1"
+        "9; 36; 54",
+        "9, 36, 54"
        ],
-       "paper_answer": "35; 5; 5; 5",
-       "answer_full": "35; 5; 5; 5",
+       "paper_answer": "9; 36; 54",
+       "answer_full": "9; 36; 54",
        "points": 1,
-       "help": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
-       "scoring": "teacher",
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-pre-6.png",
        "source_lesson": {
-        "id": "G3_7_times_table_and_division_facts",
-        "title": "7 times-table and division facts",
-        "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "num_cards",
-        "slug": "g3-7-times-table-and-division-facts"
+        "id": "G3_9_times_table_and_division_facts",
+        "title": "9 times-table and division facts",
+        "url": "/lessons/g3-9-times-table-and-division-facts/",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": "mtrack",
+        "slug": "g3-9-times-table-and-division-facts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1279,34 +1238,33 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Count in 11s. Write the missing multiples.",
-       "form_prompt": "Count in 11s. Write the missing multiples.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Write the fact family.",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "22; 44; 66",
+       "answer": "1",
        "accept": [
-        "22; 44; 66",
-        "22, 44, 66"
+        "1"
        ],
-       "paper_answer": "22; 44; 66",
-       "answer_full": "22; 44; 66",
+       "paper_answer": "35; 5; 5; 5",
+       "answer_full": "35; 5; 5; 5",
        "points": 1,
-       "help": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
+       "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-pre-7.png",
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
+        "id": "G3_7_times_table_and_division_facts",
+        "title": "7 times-table and division facts",
+        "url": "/lessons/g3-7-times-table-and-division-facts/",
         "week": "W10",
-        "problem": "You Do 3",
-        "helper": "mtrack",
-        "slug": "g3-11-times-table-and-division-facts"
+        "problem": "You Do 2",
+        "helper": "num_cards",
+        "slug": "g3-7-times-table-and-division-facts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -2062,33 +2020,34 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "72; 4",
        "accept": [
-        "1"
+        "72; 4",
+        "72, 4"
        ],
-       "paper_answer": "42; 42; 6; 7",
-       "answer_full": "42; 42; 6; 7",
+       "paper_answer": "4",
+       "answer_full": "72; 4",
        "points": 1,
-       "help": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
-       "scoring": "teacher",
+       "answer_line": "8 × 9 = ___ 36 ÷ 9 = ___",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-post-6.png",
        "source_lesson": {
-        "id": "G3_7_times_table_and_division_facts",
-        "title": "7 times-table and division facts",
-        "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "week": "W10",
+        "id": "G3_9_times_table_and_division_facts",
+        "title": "9 times-table and division facts",
+        "url": "/lessons/g3-9-times-table-and-division-facts/",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "",
-        "slug": "g3-7-times-table-and-division-facts"
+        "slug": "g3-9-times-table-and-division-facts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -2113,34 +2072,33 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Use 10 and 1.",
-       "form_prompt": "Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the fact family.",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "90; 99",
+       "answer": "1",
        "accept": [
-        "90; 99",
-        "90, 99"
+        "1"
        ],
-       "paper_answer": "99",
-       "answer_full": "90; 99",
+       "paper_answer": "42; 42; 6; 7",
+       "answer_full": "42; 42; 6; 7",
        "points": 1,
-       "help": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "10 × 9 = ___ 11 × 9 = ___",
-       "scoring": "auto",
+       "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-post-7.png",
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
+        "id": "G3_7_times_table_and_division_facts",
+        "title": "7 times-table and division facts",
+        "url": "/lessons/g3-7-times-table-and-division-facts/",
         "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "",
-        "slug": "g3-11-times-table-and-division-facts"
+        "slug": "g3-7-times-table-and-division-facts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

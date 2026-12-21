@@ -1,6 +1,6 @@
 {
  "about": "CCSS domain exams (pre + post), one per grade-level domain block K-G5, all pacings. Built by lessons/_kit/render_domain_exam.py.",
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "exams": [
   {
    "grade": "K",
@@ -743,10 +743,10 @@
     "3.OA.D.9"
    ],
    "standards_uncovered": [],
-   "lessons": 40,
+   "lessons": 38,
    "gate": {
     "fail": 0,
-    "warn": 60
+    "warn": 58
    }
   },
   {

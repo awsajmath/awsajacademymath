@@ -10,7 +10,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | K | 11 | 66 | 421 | 162 (38%) | 0 |
 | G1 | 7 | 42 | 280 | 108 (38%) | 0 |
 | G2 | 10 | 60 | 334 | 150 (44%) | 0 |
-| G3 | 11 | 64 | 404 | 96 (23%) | 0 |
+| G3 | 11 | 64 | 402 | 96 (23%) | 0 |
 | G4 | 13 | 74 | 473 | 154 (32%) | 0 |
 | G5 | 13 | 70 | 392 | 86 (21%) | 0 |
 
@@ -1484,9 +1484,9 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 18 | 10 | 10 / 10 | 10 of 20 | W23 | 0 FAIL, 18 WARN |
-| Priority pacing | 18 | 10 | 10 / 10 | 10 of 20 | W23 | 0 FAIL, 18 WARN |
-| Essential pacing | 15 | 9 | 9 / 9 | 10 of 18 | W23 | 0 FAIL, 14 WARN |
+| Standard pacing | 15 | 10 | 10 / 10 | 10 of 20 | W23 | 0 FAIL, 15 WARN |
+| Priority pacing | 15 | 10 | 10 / 10 | 10 of 20 | W23 | 0 FAIL, 15 WARN |
+| Essential pacing | 12 | 9 | 9 / 9 | 10 of 18 | W23 | 0 FAIL, 11 WARN |
 
 ### Standard pacing
 
@@ -1497,19 +1497,16 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Add across a 10 | `G1_Add_across_a_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
 | 10 more, 10 less | `G1_10_more_10_less` | W06 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
 | Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
-| Add two 2-digit numbers (not across a 10) | `G1_Add_two_2digit_not_across_10` | W07 | 1.NBT.C.4 | sampled | sampled |
-| Add two 2-digit numbers (across a 10) | `G1_Add_two_2digit_across_10` | W07 | 1.NBT.C.4 | sampled | sampled |
-| Mixed addition and subtraction | `G1_Mixed_addition_and_subtraction` | W08 | 1.NBT.C.4, 1.OA.A.1 | 4 (1.NBT.C.4, 1.OA.A.1; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Bonds to 10 | `G1_Bonds_to_10` | W19 | 1.OA.C.6, K.OA.A.4 | 5 (1.OA.C.6; You Do 1; numbers changed) | 5 (You Do 1) |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 6 (You Do 2) |
+| Bonds to 10 | `G1_Bonds_to_10` | W19 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
 | Related facts | `G1_Related_facts` | W20 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 7 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 7 (You Do 3) |
-| Add by making 10 | `G1_Add_by_making_10` | W21 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W22 | 1.OA.A.2, 1.OA.B.3 | 8 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
+| Add by making 10 | `G1_Add_by_making_10` | W21 | 1.OA.B.3, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W22 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (Exit ticket 1) |
 | Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W23 | 1.OA.D.7 | 9 (1.OA.D.7; You Do 1; numbers changed) | 9 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 10 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 10 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W23 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; You Do 1; numbers changed) | 10 (You Do 1) |
 
 ### Priority pacing
 
@@ -1520,19 +1517,16 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Add across a 10 | `G1_Add_across_a_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
 | 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
 | Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
-| Add two 2-digit numbers (not across a 10) | `G1_Add_two_2digit_not_across_10` | W07 | 1.NBT.C.4 | sampled | sampled |
-| Add two 2-digit numbers (across a 10) | `G1_Add_two_2digit_across_10` | W07 | 1.NBT.C.4 | sampled | sampled |
-| Mixed addition and subtraction | `G1_Mixed_addition_and_subtraction` | W08 | 1.NBT.C.4, 1.OA.A.1 | 4 (1.NBT.C.4, 1.OA.A.1; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Bonds to 10 | `G1_Bonds_to_10` | W19 | 1.OA.C.6, K.OA.A.4 | 5 (1.OA.C.6; You Do 1; numbers changed) | 5 (You Do 1) |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 6 (You Do 2) |
+| Bonds to 10 | `G1_Bonds_to_10` | W19 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
 | Related facts | `G1_Related_facts` | W20 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 7 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 7 (You Do 3) |
-| Add by making 10 | `G1_Add_by_making_10` | W21 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W22 | 1.OA.A.2, 1.OA.B.3 | 8 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
+| Add by making 10 | `G1_Add_by_making_10` | W21 | 1.OA.B.3, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W22 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (Exit ticket 1) |
 | Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 9 (1.OA.D.7; You Do 1; numbers changed) | 9 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 10 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 10 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; You Do 1; numbers changed) | 10 (You Do 1) |
 
 ### Essential pacing
 
@@ -1542,16 +1536,13 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Add across a 10 | `G1_Add_across_a_10` | W05 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
 | 10 more, 10 less | `G1_10_more_10_less` | W05 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
 | Add and subtract 10s | `G1_Add_and_subtract_10s` | W05 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
-| Add two 2-digit numbers (not across a 10) | `G1_Add_two_2digit_not_across_10` | W06 | 1.NBT.C.4 | sampled | sampled |
-| Add two 2-digit numbers (across a 10) | `G1_Add_two_2digit_across_10` | W06 | 1.NBT.C.4 | sampled | sampled |
-| Mixed addition and subtraction | `G1_Mixed_addition_and_subtraction` | W06 | 1.NBT.C.4, 1.OA.A.1 | 4 (1.NBT.C.4, 1.OA.A.1; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Bonds to 10 | `G1_Bonds_to_10` | W20 | 1.OA.C.6, K.OA.A.4 | 5 (1.OA.C.6; You Do 1; numbers changed) | 5 (You Do 1) |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W21 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 6 (You Do 2) |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W21 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 7 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 7 (You Do 3) |
-| Add by making 10 | `G1_Add_by_making_10` | W22 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
+| Bonds to 10 | `G1_Bonds_to_10` | W20 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W21 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W21 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
+| Add by making 10 | `G1_Add_by_making_10` | W22 | 1.OA.B.3, 1.OA.C.6 | 6 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
 | Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W23 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W23 | 1.OA.D.7 | 7 (1.OA.D.7; You Do 1; numbers changed) | 7 (You Do 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 8 (1.OA.A.1; You Do 1; numbers changed) | 8 (You Do 1) |
 | Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
 
 ## G1.NBT.1 Place Value
@@ -2360,24 +2351,22 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 3 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 11 | 8 | 8 / 8 | 2 of 16 | W10 | 0 FAIL, 17 WARN |
-| Priority pacing | 10 | 8 | 8 / 8 | 2 of 16 | W10 | 0 FAIL, 16 WARN |
-| Essential pacing | 9 | 8 | 8 / 8 | 2 of 16 | W11 | 0 FAIL, 15 WARN |
+| Standard pacing | 9 | 8 | 8 / 8 | 2 of 16 | W10 | 0 FAIL, 15 WARN |
+| Priority pacing | 8 | 8 | 8 / 8 | 2 of 16 | W10 | 0 FAIL, 14 WARN |
+| Essential pacing | 7 | 7 | 7 / 7 | 2 of 14 | W10 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Multiples of 3 | `G3_Multiples_of_3` | W08 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
-| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W09 | 3.OA.B.5, 3.OA.C.7 | sampled | sampled |
-| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 2 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
+| Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W09 | 3.OA.B.5, 3.OA.C.7 | 2 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
+| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
 | Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W09 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 3 (You Do 2) |
 | 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 4 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
 | The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W09 | 3.OA.C.7, 3.OA.D.9 | 5 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
 | Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W10 | 3.OA.B.5, 3.OA.C.7 | 6 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
 | 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1) |
-| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
-| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
 | Multiply three numbers | `G3_Multiply_three_numbers` | W10 | 3.OA.B.5 | 8 (3.OA.B.5; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 
 ### Priority pacing
@@ -2386,14 +2375,12 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 3 WARN.
 |---|---|---|---|---|---|
 | Multiples of 3 | `G3_Multiples_of_3` | W07 | 3.OA.C.7, 4.OA.B.4 | 1 (3.OA.C.7; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1) |
 | Multiply and divide by 6 | `G3_Multiply_and_divide_by_6` | W08 | 3.OA.B.5, 3.OA.C.7 | 2 (3.OA.B.5, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 2 (You Do 2) |
-| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W08 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
-| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W08 | 3.OA.B.5, 3.OA.C.7 | 3 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 3 (You Do 2) |
-| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 4 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 4 (Exit ticket 1) |
-| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W09 | 3.OA.C.7, 3.OA.D.9 | 5 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
-| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W09 | 3.OA.B.5, 3.OA.C.7 | 6 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
-| 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1) |
-| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 8 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 8 (Exit ticket 1) |
-| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
+| 6 times-table and division facts | `G3_6_times_table_and_division_facts` | W08 | 3.OA.B.6, 3.OA.C.7 | 3 (3.OA.B.6, 3.OA.C.7; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 1) |
+| Multiply and divide by 9 | `G3_Multiply_and_divide_by_9` | W08 | 3.OA.B.5, 3.OA.C.7 | 4 (3.OA.B.5, 3.OA.C.7; You Do 2; numbers changed) | 4 (You Do 2) |
+| 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W09 | 3.OA.B.6, 3.OA.C.7 | 5 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
+| The 3, 6 and 9 times-tables | `G3_The_3_6_and_9_times_tables` | W09 | 3.OA.C.7, 3.OA.D.9 | 6 (3.OA.C.7, 3.OA.D.9; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
+| Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W09 | 3.OA.B.5, 3.OA.C.7 | 7 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 8 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 8 (Exit ticket 1) |
 
 ### Essential pacing
 
@@ -2406,8 +2393,6 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 3 WARN.
 | 9 times-table and division facts | `G3_9_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 5 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 5 (Exit ticket 1) |
 | Multiply and divide by 7 | `G3_Multiply_and_divide_by_7` | W10 | 3.OA.B.5, 3.OA.C.7 | 6 (3.OA.B.5, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 6 (Exit ticket 1) |
 | 7 times-table and division facts | `G3_7_times_table_and_division_facts` | W10 | 3.OA.B.6, 3.OA.C.7 | 7 (3.OA.B.6, 3.OA.C.7; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 1) |
-| 11 times-table and division facts | `G3_11_times_table_and_division_facts` | W11 | 3.OA.B.6, 3.OA.C.7 | 8 (3.OA.B.6, 3.OA.C.7; You Do 3; as in the lesson, no number to change) | 8 (Exit ticket 1) |
-| 12 times-table and division facts | `G3_12_times_table_and_division_facts` | W11 | 3.OA.B.6, 3.OA.C.7 | sampled | sampled |
 
 ## G3.OA.2 Multiplication and Division B
 

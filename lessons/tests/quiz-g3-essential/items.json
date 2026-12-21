@@ -632,22 +632,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
-       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "middle",
        "accept": [
-        "2"
+        "middle"
        ],
-       "paper_answer": "2 coins in each group",
-       "answer_full": "2 coins in each group",
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
        "points": 1,
-       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
-       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
        "model_boxes": false,
-       "answer_line": "There are ___ coins in each group.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -661,8 +661,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -898,22 +898,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
+       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "2",
        "accept": [
-        "8"
+        "2"
        ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "paper_answer": "2 coins in each group",
+       "answer_full": "2 coins in each group",
        "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
        "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "answer_line": "There are ___ coins in each group.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -927,7 +927,7 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
@@ -1165,22 +1165,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle equal or not equal. Explain why.",
-       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle 4 groups of 2 in the array.",
+       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "8",
        "accept": [
-        "1"
+        "8"
        ],
-       "paper_answer": "A equal",
-       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
+       "paper_answer": "Circle each column of 2",
+       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
        "points": 1,
-       "help": "Circle equal or not equal. Explain why.",
-       "read_aloud": "Circle equal or not equal. Explain why.",
+       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
        "model_boxes": false,
-       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
+       "answer_line": "2 + 2 + 2 + 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1194,8 +1194,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "ab"
+        "problem": "You Do 6",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1888,22 +1888,22 @@
        "ccss": [
         "3.OA.A.1"
        ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
-       "form": "as on paper",
+       "prompt": "Circle equal or not equal. Explain why.",
+       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "paper_answer": "A equal",
+       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
        "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "help": "Circle equal or not equal. Explain why.",
+       "read_aloud": "Circle equal or not equal. Explain why.",
        "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1917,8 +1917,8 @@
         "url": "/lessons/g2-multiplication-equal-groups/",
         "slug": "g2-multiplication-equal-groups",
         "week": "W04",
-        "problem": "You Do 6",
-        "helper": "WR"
+        "problem": "Exit ticket 2",
+        "helper": "ab"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2523,240 +2523,10 @@
       }
      ]
     },
-    "w11": {
-     "name": "Week 7 quiz",
-     "week": 11,
-     "unit_week": 7,
-     "block": "Operations & Algebraic Thinking",
-     "subtitle": "Multiplication and division",
-     "paper": "quiz-g3-essential/w11.pdf",
-     "key": "quiz-g3-essential/w11-key.pdf",
-     "html": "quiz-g3-essential/w11.html",
-     "key_html": "quiz-g3-essential/w11-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "title": "12 times-table and division facts",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
-     "lessons": [
-      {
-       "slug": "g3-11-times-table-and-division-facts",
-       "id": "G3_11_times_table_and_division_facts",
-       "title": "11 times-table and division facts"
-      },
-      {
-       "slug": "g3-12-times-table-and-division-facts",
-       "id": "G3_12_times_table_and_division_facts",
-       "title": "12 times-table and division facts"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W11",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W11",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W11",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W11 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W11 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W11 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 3
-     },
-     "items": [
-      {
-       "id": "quiz-g3-essential-w11-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide by 11.",
-       "form_prompt": "Divide by 11. 55 ÷ 11 = (a) ___ 44 ÷ 11 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4",
-       "accept": [
-        "5; 4",
-        "5, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "5; 4",
-       "points": 1,
-       "help": "Divide by 11. What numbers are missing in the number sentence?",
-       "read_aloud": "Divide by 11. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "55 ÷ 11 = ___ 44 ÷ 11 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "W11",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w11-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 10,
-        "gap": 1,
-        "lesson": "G3_9_times_table_and_division_facts"
-       },
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "True; False",
-       "answer_full": "True; False (54); True",
-       "points": 1,
-       "help": "Circle True or False.",
-       "read_aloud": "Circle True or False.",
-       "model_boxes": false,
-       "answer_line": "1 × 9 = 9 True False 9 × 6 = 56 True False 63 ÷ 9 = 7 True False",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_9_times_table_and_division_facts",
-        "title": "9 times-table and division facts",
-        "url": "/lessons/g3-9-times-table-and-division-facts/",
-        "slug": "g3-9-times-table-and-division-facts",
-        "week": "W10",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g3-essential-w11-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 7,
-        "gap": 4,
-        "lesson": "G2_The_8_times_table"
-       },
-       "ccss": [
-        "3.OA.C.7",
-        "3.OA.A.3"
-       ],
-       "prompt": "How many?",
-       "form_prompt": "How many? 4 × 8 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32",
-       "accept": [
-        "32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "32",
-       "points": 1,
-       "help": "How many? What is 4 times 8?",
-       "read_aloud": "How many? What is 4 times 8?",
-       "model_boxes": false,
-       "answer_line": "4 × 8 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w11.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_The_8_times_table",
-        "title": "The 8 times-table",
-        "url": "/lessons/g2-the-8-times-table/",
-        "slug": "g2-the-8-times-table",
-        "week": "W07",
-        "problem": "You Do 3",
-        "helper": "ring_groups"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
     "w12": {
-     "name": "Week 8 quiz",
+     "name": "Week 7 quiz",
      "week": 12,
-     "unit_week": 8,
+     "unit_week": 7,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Multiplication and division",
      "paper": "quiz-g3-essential/w12.pdf",
@@ -2978,9 +2748,9 @@
      ]
     },
     "w13": {
-     "name": "Week 9 quiz",
+     "name": "Week 8 quiz",
      "week": 13,
-     "unit_week": 9,
+     "unit_week": 8,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Multiplication and division",
      "paper": "quiz-g3-essential/w13.pdf",
@@ -3261,9 +3031,9 @@
      ]
     },
     "w14": {
-     "name": "Week 10 quiz",
+     "name": "Week 9 quiz",
      "week": 14,
-     "unit_week": 10,
+     "unit_week": 9,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Measurement",
      "paper": "quiz-g3-essential/w14.pdf",
@@ -3330,7 +3100,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -3447,8 +3217,8 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3456,13 +3226,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "9",
-       "answer_full": "9; 9",
+       "paper_answer": "True; False",
+       "answer_full": "True; False (54); True",
        "points": 1,
-       "help": "Write the missing numbers. What number is missing in box times 9 equals 81? What number is missing in 72 divided by box equals 8?",
-       "read_aloud": "Write the missing numbers. What number is missing in box times 9 equals 81? What number is missing in 72 divided by box equals 8?",
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "___ × 9 = 81 72 ÷ ___ = 8",
+       "answer_line": "1 × 9 = 9 True False 9 × 6 = 56 True False 63 ÷ 9 = 7 True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3473,7 +3243,7 @@
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "slug": "g3-9-times-table-and-division-facts",
         "week": "W10",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -3487,9 +3257,9 @@
      ]
     },
     "w15": {
-     "name": "Week 11 quiz",
+     "name": "Week 10 quiz",
      "week": 15,
-     "unit_week": 11,
+     "unit_week": 10,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Operations and algebra",
      "paper": "quiz-g3-essential/w15.pdf",
@@ -3555,7 +3325,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 4
      },
      "items": [
       {
@@ -3714,41 +3484,44 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 11,
-        "gap": 4,
-        "lesson": "G3_11_times_table_and_division_facts"
+        "week": 10,
+        "gap": 5,
+        "lesson": "G3_Multiply_and_divide_by_7"
        },
        "ccss": [
-        "3.OA.B.6",
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
-       "prompt": "Use 10 and 1.",
-       "form_prompt": "Use 10 and 1. 10 × 3 = (a) ___ 1 × 3 = (b) ___ 11 × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Count the groups of 7.",
+       "form_prompt": "Count the groups of 7. 5 × 7 = (a) ___ 7 × 5 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 3; 33",
+       "answer": "35; 35",
        "accept": [
-        "30; 3; 33",
-        "30, 3, 33"
+        "35; 35",
+        "35, 35"
        ],
-       "paper_answer": "33",
-       "answer_full": "30; 3; 33",
+       "paper_answer": "35",
+       "answer_full": "35; 35",
        "points": 1,
-       "help": "Use 10 and 1. What numbers are missing in the number sentence?",
-       "read_aloud": "Use 10 and 1. What numbers are missing in the number sentence?",
+       "help": "Count the groups of 7. What numbers are missing in the number sentence?",
+       "read_aloud": "Count the groups of 7. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "10 × 3 = ___ 1 × 3 = ___ 11 × 3 = ___",
+       "answer_line": "5 × 7 = ___ 7 × 5 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w15.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "W11",
+        "id": "G3_Multiply_and_divide_by_7",
+        "title": "Multiply and divide by 7",
+        "url": "/lessons/g3-multiply-and-divide-by-7/",
+        "slug": "g3-multiply-and-divide-by-7",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": ""
        },
