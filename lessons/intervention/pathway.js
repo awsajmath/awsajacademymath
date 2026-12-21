@@ -542,9 +542,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       `<div class="pwp-tools">${views}<button type="button" class="pwp-how" data-pw-how aria-expanded="false" aria-controls="pw-when">${ic('info', 20)} How this works</button></div></div>` +
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
     const how = `<section class="pwp-howp" id="pw-when" data-pw-how-panel hidden><div class="pwl-hb"><span class="pwl-n">?</span><span class="pwl-hbt"><b>How this works</b></span><button type="button" class="pwp-x" data-pw-how aria-label="Close How this works">×</button></div><div class="pwp-hows">` +
-      `<div><h3>1 to 5, left to right</h3><p><b>1</b> Give the strand assessment once, Form A or Form B. <b>2</b> Pick the grade where the group starts. <b>3</b> Give the step check Before on the first day. <b>4</b> Teach the lessons in order. <b>5</b> Give the step check After on the last day, then go up a grade.</p>` +
+      `<div><h3>1 to 5, left to right</h3><p><b>1</b> Give the strand assessment once, Form A or Form B. <b>2</b> Pick the grade where the group starts. <b>3</b> Give the step check Before on the first day. <b>4</b> Teach the lessons in order. <b>5</b> Give the step check After at the end of each grade step, then keep going up the ladder.</p><p><b>When to stop:</b> when the grade level group finishes its domain, then retest. If every group is on the Intervention pathway, stop when the pathway's schedule for this strand ends.</p>` +
       `<p>The Short path has the key lessons only. The Full path has every lesson. A weekly quiz on each review day can help you catch gaps early.</p></div>` +
-      `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 38 school weeks shared between the 8 strands by their key lessons), or your own dates. It is saved on this device.</p></div>` +
+      `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 8 strands in order through the 38 school weeks, each in its own weeks by its key lessons), or your own dates. It is saved on this device.</p></div>` +
       (A && A.WHEN ? `<div><h3>When to give the assessments</h3><p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p><p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></div>` : '') + `</div></section>`;
     return poster + how + `<div class="ll-tl pw-ladder">${before}${s.rungs.map(card).join('')}</div>` + map;
   }
@@ -599,6 +599,14 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const PATH_WEEKS = 38;
   const paceOf = id => { let o = {}; try { o = JSON.parse(store.get(PACEK(id), '{}')) || {}; } catch (e) { } return o; };
   const keyN = x => x.rungs.reduce((a, r) => a + r.steps.filter(q => q.critical || q.connection).length, 0);
+  // the strand's fixed block in the year (Tim, 21 Dec): strands in the pathway's order, each gets its share of the school days
+  // by key lessons. a: first day (strand assessment), z: last day (retest), next: the next strand and its first day
+  function slotOf(s, strands, S) {
+    const all = strands.reduce((a, x) => a + keyN(x), 0) || 1, i = Math.max(0, strands.findIndex(x => x.id === s.id));
+    const pre = strands.slice(0, i).reduce((a, x) => a + keyN(x), 0), n = S.length;
+    const ia = Math.min(n - 1, Math.round(pre / all * n)), iz = Math.max(ia, Math.min(n - 1, Math.round((pre + keyN(s)) / all * n) - 1));
+    return { a: S[ia], z: S[iz], next: strands[i + 1] || null, nextDay: S[Math.min(n - 1, iz + 1)] };
+  }
   function countdown(el, ctx) {
     const box = el.querySelector('[data-pw-count]'); if (!box || !ctx) return;
     const s = ctx.s, t = todayY(), g = groupOf(s.id), st = paceOf(s.id), my = myTeaching();
@@ -622,7 +630,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const opt = (m, title, sub, extra) => `<div class="pwp-opt${mode === m ? ' on' : ''}"><label><input type="radio" name="pwpace-${esc(s.id)}" value="${m}" data-pw-pace-opt${mode === m ? ' checked' : ''}><b>${title}</b></label><small>${sub}</small>${extra || ''}</div>`;
       const menu = `<div class="pwp-menu" data-pw-pace-menu${open ? '' : ' hidden'}><div class="pwp-mk mono">${g ? 'This group is paced with' : 'This strand is paced with'}</div>` +
         opt('grade', "A grade's calendar", `Stop when <select data-pw-pace-grade aria-label="Which grade's calendar">${ORDER.map(x => `<option value="${x}"${x === G ? ' selected' : ''}>${GNAME[x]}</option>`).join('')}</select> stops this domain.${g && g.follow ? ' ' + esc(g.name) + ' follows ' + esc(GNAME[g.follow] || g.follow) + '.' : ''}`) +
-        opt('path', 'The pathway itself', `No grade. This strand gets ${share.toFixed(1)} of the ${PATH_WEEKS} school weeks (${keyN(s)} of ${all} key lessons).`) +
+        opt('path', 'The pathway itself', `No grade: the 8 strands in order through the year. This strand gets ${share.toFixed(1)} of the ${PATH_WEEKS} school weeks (${keyN(s)} of ${all} key lessons).`) +
         opt('own', 'My own dates', 'I pick the start and the stop day for this group.', mode === 'own' ? `<span class="pwp-dates"><label>Start <input type="date" data-pw-pace-a value="${esc(okDay(st.a) ? st.a : '')}"></label><label>Stop <input type="date" data-pw-pace-z value="${esc(okDay(st.z) ? st.z : '')}"></label></span>` : '') + '</div>';
       box.innerHTML = head + big + menu;
     };
@@ -634,11 +642,16 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return draw({ n: st.z > a ? daysTo(a, st.z) : 0, stop: st.z, stopLab: 'Your stop day', sub: (a > t ? 'Starts ' + niceD(a) + ' · ' : '') + 'Your own dates <button type="button" class="pwp-back" data-pw-pace-reset>Put back</button>', nextLab: 'Strand assessment', nextSub: 'next strand, first day' });
     }
     if (mode === 'path') {
+      // Tim, 21 Dec: fixed weeks for each strand, in the pathway's order (first to last through the year). Each strand's block
+      // is its share of the school days by key lessons; the strand assessment opens the block and the retest closes it.
       const S = schoolDays(); if (!S) return draw({ na: true });
-      const from = g && okDay(g.since) ? g.since : okDay(st.since) ? st.since : t;
-      let i0 = S.findIndex(d => d >= from); if (i0 < 0) i0 = S.length - 1;
-      const stop = S[Math.min(S.length - 1, i0 + Math.max(1, Math.round(share * 5)))];
-      return draw({ n: stop > t ? daysTo(t, stop) : 0, stop, stopLab: 'Stop: weeks used', sub: 'This strand: ' + share.toFixed(1) + ' weeks from ' + niceD(S[i0]), nextLab: 'Strand assessment', nextSub: 'next strand, first day' });
+      const sl = slotOf(s, strands, S), AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
+      const before = t < sl.a, stop = sl.z;
+      if (t > stop) { const now = strands.find(x => { const o = slotOf(x, strands, S); return t >= o.a && t <= o.z; });
+        return draw({ n: 0, stop, stopLab: 'Weeks ended', sub: 'This strand: ' + (wk(sl.a) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + ' · its weeks are over',
+          nextLab: now ? 'Now: ' + now.name : 'End of the year', nextSub: now ? 'the strand in this week' : '' }); }
+      return draw({ n: stop >= t ? daysTo(t, stop) : 0, stop, stopLab: 'Stop: retest', before: 'the retest', sub: 'This strand: ' + (wk(sl.a) && wk(stop) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + (before ? ' · starts ' + niceD(sl.a) : ''),
+        nextLab: sl.next ? 'Next: ' + sl.next.name : 'End of the year', nextSub: sl.next ? 'strand assessment, ' + niceD(sl.nextDay) : '' });
     }
     // a grade's calendar: the domain blocks of My Teaching's calendar (home/teaching.js view, home/progress.js gradeLists);
     // the stop is the domain assessment day (the block's last school day, or the day the group moved it to)
@@ -646,9 +659,17 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // the stop from a grade's domain blocks (L: in calendar order, enrichment left out), the block the group's view is on (vC)
     // and the group's moved assessment days: as below, with My Teaching's own view
     // D: the home app's data (My Teaching's lists), absent with home/calendar.js
-    const stopOf = (L, vC, moved, D) => { const i = L.findIndex(x => x.z >= t);
-      if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
-      const C = L[i], ek = typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key, md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
+    // audit 21 Dec: a block with no domain assessment (PK) stops on its last lesson day, not on a "domain assessment"
+    const ekOf = C => (typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key) || '';
+    // the domain assessment on its own day in the pacing (Tim, 17 Dec: tests take their own day): home/calendar.js t.exam, or
+    // My Teaching's examDay; the block's last school day when the pacing has none
+    const xOf = C => { if (!C || !ekOf(C)) return (C || {}).z || ''; const S = schoolDays() || [];
+      return (C.t && S[C.t.exam]) || (TT && TT.examDay && C.tAt ? TT.examDay(C) : '') || C.z; };
+    const endOf = C => (xOf(C) > C.z ? xOf(C) : C.z);
+    // the block with the next stop from today (G3 Base Ten's domain assessment comes after the OA block: Tim, 15 Dec)
+    const stopOf = (L, vC, moved, D) => { let i = -1; L.forEach((x, k) => { if (endOf(x) >= t && (i < 0 || xOf(x) < xOf(L[i]))) i = k; });
+      if (i < 0) return draw({ n: 0, stop: xOf(L[L.length - 1]) || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
+      const C = L[i], ek = ekOf(C), md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : xOf(C), N = L[i + 1];
       // the next domain's first unit: from My Teaching's lists (rows) or from home/calendar.js (l + un)
       const CFu = window.AWSAJ_CAL, u1 = !N ? '' : N.rows ? ((N.rows.find(r => r.id !== '_') || {}).name || '') : (() => { const r = (N.l || []).find(x => x[2] >= 0); const U = r && CFu && CFu.un && CFu.un[G] ? CFu.un[G][r[2]] : null; return U ? U[1] : ''; })();
       const AW = window.AwsajWhen, wh = o => (AW ? AW.whereLine(Object.assign({ grade: G }, o)) : '');
@@ -657,6 +678,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const nSl = !N ? [] : N.s || (N.start || []).map(x => (String(x.key).indexOf('strand:') === 0 ? x.key.slice(7) : '')).filter(Boolean);
       const nDays = nSl.map(sl => (N.l && AW && AW.strandDay ? AW.strandDay(G, N, sl) : D && TT && TT.strandDay ? TT.strandDay(N, sl, D) : N.a)).filter(okDay).sort();
       const nDay = N ? nDays[0] || N.a : '';
+      if (!ek) return draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: last lesson day', stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the end of these weeks', sub: 'No domain assessment here: stop on the last lesson day, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
+        nextLab: N ? 'Next block' : 'End of the year', next: N ? N.a : '', nextSub: N ? N.name : '' });
       draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
         nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: nDay, nextSub: (AW && AW.WHEN_STRAND ? AW.WHEN_STRAND : 'Before the strand is first taught').toLowerCase() }); };
     const CF = calFile();

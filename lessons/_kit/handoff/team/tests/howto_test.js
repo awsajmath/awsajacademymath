@@ -1,4 +1,5 @@
 // Help access, wave 4 (Tim, 19 Dec; home/howto.js + howto.css):
+//  - (21 Dec) "How this works" starts the section guide (home/guides.js); its See as a list opens the panel below
 //  - "How this works" in the header block of Home, the grade page, the Assessments pages (all, a grade, a strand) and
 //    number-fluency.html opens the one shared panel: cream, black heading bar, numbered gold circles, no "must"; Close and Esc
 //  - the strand page's own How this works panel closes with Esc too
@@ -23,7 +24,12 @@ const untipped = p => p.evaluate(SEL => {
   return { n: all.length, tips: !!window.AwsajTips, miss: all.filter(e => !window.AwsajTips || !has(e)).map(e => (e.innerText || '').trim().slice(0, 30)) };
 }, SEL);
 async function panel(p, L, btn) {
-  await p.click(btn || '[data-howto]:visible'); await p.waitForSelector('.aw-hw .aw-hwp', { timeout: 5000 }).catch(() => { });
+  // 21 Dec (Guides): the button now starts the section guide (lights up each part); its "See as a list" opens the shared panel
+  await p.click(btn || '[data-howto]:visible');
+  const tour = await p.waitForSelector('.awg-tc [data-awt-list]', { timeout: 5000 }).catch(() => null);
+  ok(!!tour, `${L}: How this works starts the section guide`);
+  if (tour) await tour.click();
+  await p.waitForSelector('.aw-hw .aw-hwp', { timeout: 5000 }).catch(() => { });
   const P = await p.evaluate(() => { const w = document.querySelector('.aw-hwp'); if (!w) return null;
     return { bg: getComputedStyle(w).backgroundColor, bar: getComputedStyle(w.querySelector('.aw-hwh')).backgroundColor, n: w.querySelectorAll('.aw-hws li i').length,
       gold: getComputedStyle(w.querySelector('.aw-hws li i')).backgroundColor, txt: w.innerText, close: !!w.querySelector('.aw-hwc') }; });
