@@ -1639,7 +1639,9 @@
       var nowOf = function (gr) { var t = TT(); if (!gr || !t || !t.lists || !t.sched || !D) return null;
         try { var day = t.today(), L = t.lists(gr, "Standard", D).filter(function (x) { return x.kind !== "enrich"; }), UN = (D.as && D.as.IU && D.as.IU.units) || {};
           for (var k = 0; k < L.length; k++) { if (L[k].z < day) continue; var q = t.sched(L[k]).find(function (q) { return q.date >= day && q.x.unit && UN[q.x.unit]; });
-            if (q) { var u = UN[q.x.unit]; return { unit: u.name || q.x.unit, strand: u.strand_slug || "", dom: L[k].name }; } }
+            if (q) { var u = UN[q.x.unit], stop = (t.examDay ? t.examDay(L[k]) : "") || L[k].z, AWn = window.AwsajWhen;
+              return { unit: u.name || q.x.unit, strand: u.strand_slug || "", dom: L[k].name, stop: stop, exam: !!(L[k].end && L[k].end.length),
+                n: AWn && AWn.daysBefore ? AWn.daysBefore(day, stop) : null }; } }
         } catch (e) { } return null; };
       var ivFill = function (g, follow) { var n = nowOf(follow), o = { follow: follow };
         if (n && n.strand && (!g.strand || g.strandAuto)) { o.strand = n.strand; o.strandAuto = 1;
@@ -1679,6 +1681,7 @@
                     h("label", { className: "hm2-f" }, h("span", null, "Pacing with"), h("select", { value: g.follow || "", "data-hm2-f": "follow", onChange: function (e) { setG(i, ivFill(g, e.target.value)); } }, h("option", { value: "" }, "Choose\u2026"), gradesFor.map(function (id) { return h("option", { key: id, value: id }, gradeLabel(id) + " calendar"); }))),
                     (function () { var n = nowOf(g.follow); if (!n) return null; var sn = (SL.find(function (x) { return x.id === n.strand; }) || {}).name || n.strand, same = g.strand === n.strand;
                       return h("p", { className: "hm2-now", "data-hm2-now": i }, h("b", null, gradeLabel(g.follow) + " calendar now: "), "Unit: " + n.unit + " \u00b7 Strand: " + sn + ". ",
+                        n.stop ? h("span", { "data-hm2-stop": i }, h("b", null, "Stops: "), (n.exam ? "domain assessment " : "last lesson day ") + niceD(n.stop) + (n.n != null ? " (" + n.n + (n.n === 1 ? " school day" : " school days") + " from today)" : "") + ". ") : null,
                         same ? h("span", null, "Strand picked to match.") : h("button", { type: "button", className: "hm-link-btn", "data-hm2-usenow": i, onClick: function () { setG(i, { strand: n.strand, strandAuto: 1 }); } }, "Use this strand")); })()));
             }),
             h("div", { className: "hm2-acts" },
