@@ -6,11 +6,11 @@
 - Kinds: double (0 to 50), whole from a half ("7 is half of"), missing double / half / doubles fact (share into 2), near double, double tens, odd or even (pairs to 20, the ones digit past 20), and since the check: lists by the ones digit, odd or even for 2 to 4 numbers, the hidden tens digit, several missing numbers, several doubles facts, double and halve tens, the times form "Double 7 = ☐ × 2", the 2 equal lines story.
 - Make it: counters on both sides of a line, "Put the same again on the other side: 5 blue counters." (no "mirror"); a double of 10 is 1 ten rod and the same again; counters in rows of 10; pairs drawn ("counters" or "cubes", never "dots" in Make it); shares onto 2 plates.
 - See it, one idea per step; the So step only says what to write.
-- Double up to 5: one ten frame, n red in the top row and n blue in the bottom row (the card's picture): "Double 4 means 4 and 4 more." / "Draw a ten frame. Draw 4 dots on top and 4 below." / "Count the top row. Then count on along the bottom row." / "So write double 4." 6 to 10: "Draw 2 ten frames, one under the other. Draw 7 dots in each." Double 10: "Draw 1 stick for 10. Draw the same again." / "Count in tens." 2-digit: 2 bars, split into tens and ones, "Add the 2 doubles.", "So write double 16." Quick doubles 6 to 9 in G3-G5: "Double 9 is 9 + 9. Make 10: 9 + 1, then 8 more."
+- Double up to 5: one ten frame, n red in the top row and n blue in the bottom row (the card's picture): "Double 4 means 4 and 4 more." / "Draw a ten frame. Draw 4 dots on top and 4 below." / "Count the top row. Then count on along the bottom row." / "So write double 4." 6 to 10: "Draw 2 ten frames, one under the other. Draw 7 dots in each." / "Count the top frame. Then count on in the bottom frame." Double 10: "Draw 1 stick for 10. Draw the same again." / "Count in tens." 2-digit: 2 bars, split into tens and ones, "Add the 2 doubles.", "So write double 16." Quick doubles 6 to 9 in G3-G5: "Double 9 is 9 + 9. Make 10: 9 + 1, then 8 more."
 - Missing double, half, doubles fact: "Draw a box with 2 equal parts." / "Draw the 4 dots, 1 in each part in turn, until all 4 are drawn." (2 dots and a ?) / "Count the dots in 1 part." (part 1 ringed) / "So write the number." ("So write it in both boxes.", "So circle that many counters."). No check in the So step.
-- Odd or even by pairs: "Draw 12 dots in pairs: 2 in each column." / "Draw a loop round each pair." (the odd dot stays outside) / then "Look at the end. No dot left over: even. 1 dot left over: odd." and "So circle odd or even."; with pairs and left over: "Count the loops: that is the pairs. Count the dots left over." / the rule / "So write both numbers. Circle odd or even."; with the doubles fact: the rule / "Count the top row. Count the bottom row. They are the same." / "So circle odd or even. Write the doubles fact." The ones digit: the digit boxed, its dots in pairs with loops, "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.", "So circle odd or even."
+- Odd or even by pairs: "Draw 12 dots in pairs: 2 in each column." / "Draw a loop around each pair." (the odd dot stays outside; "round" only where the card itself says "Draw loops round pairs.") / then "Look at the end. No dot left over: even. 1 dot left over: odd." and "So circle odd or even."; with pairs and left over: "Count the loops: that is the pairs. Count the dots left over." / the rule / "So write both numbers. Circle odd or even."; with the doubles fact: the rule / "Count the top row. Count the bottom row. They are the same." / "So circle odd or even. Write the doubles fact." The ones digit: the digit boxed, its dots in pairs with loops, "0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.", "So circle odd or even."; a card with "The ones digit is __" too: "Look at the ones digit of 45. The tens are always in pairs." and "So write the ones digit. Then circle odd or even."
 - Double tens: "20 is 2 tens. Double 2 tens: 2 tens and 2 tens more." with red sticks over blue sticks, "Count the sticks in tens.", "So write double 2. Then write double 20."
-- Stories start "Read the story two times." (K-G1: "Read it two times. Teacher reads, class says it back.") and "Circle 10 and 2."
+- Stories start "Read the story two times." (K-G1: "Read it two times. Teacher reads, class says it back.") and "Circle 10 and 2." (k-make-doubles youdo-7: "Circle 10."). Double 0: "Draw a ten frame. Leave it empty: 0 dots on top and 0 below."
 - No total or answer is drawn; US spelling, no em dashes.
 
 ## Left out
@@ -18,6 +18,9 @@
 
 ## Fable design check fixes (21 Dec)
 From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box finds the number in 1 part (8); k-find-a-half-of-a-quantity wedo-0 is now fraction-of-set, the same model as its "Color half" twins (fraction-of-set reads "Circle half of the X. Half of n is." in K as those); counting is its own step before every So line (34); one ten frame up to double 5 (24); double 10 with ten rods; loops round the pairs (14); g2 odd/even So steps split; double tens with sticks; "cubes" label; rows of 10 and a pairs picture in Make it. Recommendations taken: G3-G5 quick doubles make 10; the list kinds and multi-item doubles; "the same again". 16 claims: k-doubles youdo-3, k-recognise-a-half-of-a-quantity youdo-7, g1-doubling-and-halving youdo-7, g2-doubling-and-halving youdo-1, youdo-5, youdo-7, g2-odd-and-even-numbers youdo-2, youdo-3, wedo-3, youdo-5, youdo-4, g1-odd-and-even-numbers youdo-6, wedo-2, youdo-3, g2-measure-and-estimate-in-inches-and-feet warm-1, g2-metres-centimetres-and-millimetres warm-2.
+
+## Spot check fixes (21 Dec)
+From /tmp/review-doubles-halves/SPOTCHECK.md, L6 faults 1 to 4 fixed: 2 ten frames count by frame, not row (6, plus any other double of 6 to 10 on 2 frames); double 0 "Leave it empty"; Read + Circle in the k-make-doubles youdo-7 story (coordinator: the rule covers every story, not only bar models); g1-odd-and-even-numbers youdo-4 asks for the ones digit before odd or even. "round" to "around" in L6 and Write it (coordinator), except where the card says "round". The ☐ lines (g1-doubling-and-halving youdo-7, g2-doubling-and-halving youdo-7) are fine in Chrome (see place-value-large.md). Claims unchanged (109).
 
 ## Card faults for Tim (lesson data, not changed)
 - None found by the design check for this type.
@@ -77,7 +80,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Hold 2 empty cups: no counters in each cup.
   - M: Count them all.
   - S: Double 0 means 0 and 0 more.
-  - S: Draw a ten frame. Draw 0 dots on top and 0 below.
+  - S: Draw a ten frame. Leave it empty: 0 dots on top and 0 below.
   - S: So write double 0.
 - **exit-0** (pill): Complete the sentences. Double 3 is . 3 + 3 =
   - M: Put 3 red counters on one side of a line.
@@ -114,7 +117,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: The other half is the same. Put 7 more on a second ten frame.
   - S: Both halves are 7. The whole is 7 + 7.
   - S: Draw 2 ten frames, one under the other. Draw 7 dots in each.
-  - S: Count the top row. Then count on along the bottom row.
+  - S: Count the top frame. Then count on in the bottom frame.
   - S: So write the whole.
 - **exit-1** (pill): Find the missing number. 4 is half of .
   - M: Put 4 red counters in the top row of a ten frame. That is 1 half.
@@ -135,7 +138,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: The other half is the same. Put 6 more on a second ten frame.
   - S: Both halves are 6. The whole is 6 + 6.
   - S: Draw 2 ten frames, one under the other. Draw 6 dots in each.
-  - S: Count the top row. Then count on along the bottom row.
+  - S: Count the top frame. Then count on in the bottom frame.
   - S: So write the whole.
 
 ## k-find-a-quarter-of-a-quantity
@@ -201,7 +204,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count them all.
   - S: Double 7 means 7 and 7 more.
   - S: Draw 2 ten frames, one under the other. Draw 7 dots in each.
-  - S: Count the top row. Then count on along the bottom row.
+  - S: Count the top frame. Then count on in the bottom frame.
   - S: So write double 7.
 - **youdo-5** (line): ★★ Write the same number in both boxes. + = 8
   - M: Count out 8 counters.
@@ -221,6 +224,8 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 10 counters.
   - M: Put out 2 plates. Put 1 counter on each plate, then 1 more on each. Keep going until all are used.
   - M: Check that the 2 plates have the same number.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 10.
   - S: Draw a box with 2 equal parts.
   - S: Draw the 10 dots, 1 in each part in turn, until all 10 are drawn.
   - S: Count the dots in 1 part.
@@ -364,7 +369,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count them all.
   - S: Double 9 means 9 and 9 more.
   - S: Draw 2 ten frames, one under the other. Draw 9 dots in each.
-  - S: Count the top row. Then count on along the bottom row.
+  - S: Count the top frame. Then count on in the bottom frame.
   - S: So write the answer in each box.
 - **youdo-1** (line): ★ Double 6. Complete. 6 + 6 =
   - M: Put 6 red counters on one side of a line.
@@ -372,7 +377,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count them all.
   - S: Double 6 means 6 and 6 more.
   - S: Draw 2 ten frames, one under the other. Draw 6 dots in each.
-  - S: Count the top row. Then count on along the bottom row.
+  - S: Count the top frame. Then count on in the bottom frame.
   - S: So write double 6.
 - **youdo-5** (line): ★★ Double 3. Then double 30. 3 + 3 = 30 + 30 =
   - M: Make double 3 on a ten frame: 3 on top, 3 below.
@@ -409,14 +414,14 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 12 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 12 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Look at the end. No dot left over: even. 1 dot left over: odd.
   - S: So circle odd or even.
 - **ido-1** (full): Make groups of 2. Is 13 odd or even? odd even
   - M: Count out 13 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 13 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Look at the end. No dot left over: even. 1 dot left over: odd.
   - S: So circle odd or even.
 - **ido-2** (full): The even numbers are shaded. Is 38 odd or even? odd even
@@ -424,7 +429,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Each ten makes 5 pairs, with none left over.
   - M: Put the 8 ones cubes in pairs.
   - S: Look at the ones digit of 38. It is 8. The tens are always in pairs.
-  - S: Draw 8 dots in pairs. Draw a loop round each pair.
+  - S: Draw 8 dots in pairs. Draw a loop around each pair.
   - S: 0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.
   - S: So circle odd or even.
 - **wedo-0** (full): Draw loops round pairs. Is 9 odd or even? odd even
@@ -438,7 +443,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 16 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 16 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Look at the end. No dot left over: even. 1 dot left over: odd.
   - S: So circle odd or even.
 - **wedo-2** (line): Circle the odd numbers. 510132227
@@ -451,14 +456,14 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 8 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 8 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Look at the end. No dot left over: even. 1 dot left over: odd.
   - S: So circle odd or even.
 - **youdo-1** (line): ★ Is 11 odd or even? odd even
   - M: Count out 11 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 11 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Look at the end. No dot left over: even. 1 dot left over: odd.
   - S: So circle odd or even.
 - **youdo-3** (line): ★★ Circle the even numbers. 1215263140
@@ -471,7 +476,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Cover the tens digit with your hand.
   - M: Take 6 cubes for the ones. Put them in pairs.
   - S: Look at the ones digit: 6. The tens are always in pairs.
-  - S: Draw 6 dots in pairs. Draw a loop round each pair.
+  - S: Draw 6 dots in pairs. Draw a loop around each pair.
   - S: 0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.
   - S: So circle odd or even.
 - **exit-0** (pill): 1. Draw loops round pairs. 2. Is 18 odd or even? odd even
@@ -492,15 +497,15 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Make 45 with ten rods and cubes: 4 tens and 5 ones.
   - M: Each ten makes 5 pairs, with none left over.
   - M: Put the 5 ones cubes in pairs.
-  - S: Look at the ones digit of 45. It is 5. The tens are always in pairs.
-  - S: Draw 5 dots in pairs. Draw a loop round each pair.
+  - S: Look at the ones digit of 45. The tens are always in pairs.
+  - S: Draw 5 dots in pairs. Draw a loop around each pair.
   - S: 0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.
-  - S: So circle odd or even.
+  - S: So write the ones digit. Then circle odd or even.
 - **exit-1** (line): A number ends in 5. Is it odd or even? odd even
   - M: Take 5 cubes for the ones.
   - M: Put the 5 cubes in pairs.
   - S: The number ends in 5. The ones digit is 5. The tens are always in pairs.
-  - S: Draw 5 dots in pairs. Draw a loop round each pair.
+  - S: Draw 5 dots in pairs. Draw a loop around each pair.
   - S: 0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.
   - S: So circle odd or even.
 
@@ -534,7 +539,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count them all.
   - S: Double 7 is 7 + 7. Double means × 2.
   - S: Draw 2 ten frames, one under the other. Draw 7 dots in each.
-  - S: Count the top row. Then count on along the bottom row.
+  - S: Count the top frame. Then count on in the bottom frame.
   - S: So write the number that is doubled before × 2. Then write double 7.
 - **youdo-5** (line): ★★ Work out. Double 20 = Halve 60 = Double 50 =
   - M: Make each number with ten rods: 20 is 2 ten rods, 60 is 6 ten rods and 50 is 5 ten rods.
@@ -583,7 +588,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 9 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 9 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Count the loops: that is the pairs. Count the dots left over.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: So write both numbers. Circle odd or even.
@@ -591,7 +596,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 12 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 12 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: Count the top row. Count the bottom row. They are the same.
   - S: So circle odd or even. Write the doubles fact.
@@ -599,7 +604,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 11 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 11 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Count the loops: that is the pairs. Count the dots left over.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: So write both numbers. Circle odd or even.
@@ -614,7 +619,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 16 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 16 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: Count the top row. Count the bottom row. They are the same.
   - S: So circle odd or even. Write the doubles fact.
@@ -622,7 +627,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 7 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 7 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Count the loops: that is the pairs. Count the dots left over.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: So write both numbers. Circle odd or even.
@@ -630,7 +635,7 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 8 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 8 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: Count the top row. Count the bottom row. They are the same.
   - S: So circle odd or even. Write the doubles fact.
@@ -645,16 +650,16 @@ From /tmp/review-doubles-halves/REPORT.md, all 10 L6 faults fixed: the share box
   - M: Count out 15 counters.
   - M: Put them in pairs: 1 on top, 1 below, then the next pair.
   - S: Draw 15 dots in pairs: 2 in each column.
-  - S: Draw a loop round each pair.
+  - S: Draw a loop around each pair.
   - S: Count the loops: that is the pairs. Count the dots left over.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: So write both numbers. Circle odd or even.
 - **youdo-2** (line): ★ Circle odd or even. 4 is odd even 9 is odd even 6 is odd even
   - M: Make 4, 9 and 6 with cubes in pairs.
   - M: Look for a cube with no partner.
-  - S: Draw 4 dots in pairs. Draw a loop round each pair.
-  - S: Draw 9 dots in pairs. Draw a loop round each pair.
-  - S: Draw 6 dots in pairs. Draw a loop round each pair.
+  - S: Draw 4 dots in pairs. Draw a loop around each pair.
+  - S: Draw 9 dots in pairs. Draw a loop around each pair.
+  - S: Draw 6 dots in pairs. Draw a loop around each pair.
   - S: No dot left over: even. 1 dot left over: odd.
   - S: So circle odd or even for each number.
 - **youdo-4** (line): ★★ Circle the even numbers. 3121520 1781914

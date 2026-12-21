@@ -8,7 +8,8 @@
 - "Write the number." (frames, beads or a rod and cubes) ends "So write the number: the ten first, then the ones." (K students reverse teens). "Complete the number sentence. 10 + =" ends "So write the ones in the first box. Then write the number."
 - Draw: "The first frame on the card is full: 10." / "Say 10 for the full frame." / "Count on to 12. Draw 1 dot in the next frame for each number you say." / So.
 - Full with loose objects: "Draw a ten frame: 2 rows of 5 spaces. Draw 1 dot in a space for each cookie."
-- Rod and cubes: the rod yellow and the single cubes red (the card's colors).
+- Rod and cubes: the rod yellow and the single cubes red (the card's colors); "The full frame is 1 ten: say 10. Then tick each dot in the next frame as you count on." as in the frames kind.
+- The Rami story (g1-numbers-to-20 youdo-7) starts "Read it two times. Teacher reads, class says it back." / "Circle 1 full ten frame and 2."
 - Twenty: 2 full ten frames, "Each full frame is 1 ten. Write 10 under each frame." (gold 10 under both), then "Count in tens." / "Touch each full frame and count the tens." / "Each dot is 1 one. Say 10 for the first frame. Then count on every dot in the second frame." as the card asks; 19 and 1 more fills the last space (green); "Draw 10 more counters" counts the empty spaces; 10 red and 10 white beads.
 - Only the last step starts with So; US spelling, no em dashes.
 
@@ -19,9 +20,13 @@
 ## Fable design check fixes (21 Dec)
 From /tmp/review-teen-numbers/REPORT.md, all 3 L6 faults fixed (k-represent-objects youdo-9 wording; card colors for the rod and cubes; the draw step split in 2). Recommendations taken: groups A to F (15) and the twenty kind (7); "the ten first, then the ones".
 
+## Spot check fixes (21 Dec)
+From /tmp/review-teen-numbers/SPOTCHECK.md, L6 faults 1 and 2 fixed: Read + Circle in the g1-numbers-to-20 youdo-7 story (coordinator: every story); k-understand-14-15-and-16 youdo-2 (rod and cubes) says 10 and counts on. Left as it is: the bead kind's step 2 (optional split). Claims unchanged (48).
+
 ## Card faults for Tim (lesson data, not changed)
 - g1-recognise-tens-and-ones youdo-0, youdo-1, youdo-2: keys with card text glued in front ("1★Write the number.7 tens 2 ones · 72") and no picture in the dump.
 - k-understand-17-18-and-19 exit-1: the card draws all 18 counters red (no second color for the ones).
+- k-understand-17-18-and-19 youdo-7: the card says "Fill the first ten frame." but its picture already shows the first frame full (key: 10 counters in the first frame and 8 in the second). The steps say "The first frame on the card is full: 10."
 
 ## Problems
 
@@ -175,7 +180,7 @@ From /tmp/review-teen-numbers/REPORT.md, all 3 L6 faults fixed (k-represent-obje
   - M: Take 1 ten rod and some cubes, the same as the card.
   - M: The rod is 1 ten. Touch each cube that is not in the rod and count.
   - S: Draw 2 ten frames. Fill the first frame: that is the ten rod. Draw a dot in the next frame for each single cube.
-  - S: Count the dots in the next frame. Tick each one.
+  - S: The full frame is 1 ten: say 10. Then tick each dot in the next frame as you count on.
   - S: So write the number: the ten first, then the ones.
 - **exit-0** (pill): Write the number.
   - M: Fill 1 ten frame with 10 counters.
@@ -334,6 +339,8 @@ From /tmp/review-teen-numbers/REPORT.md, all 3 L6 faults fixed (k-represent-obje
   - M: Fill 1 ten frame with 10 counters.
   - M: Put 2 counters in the next frame.
   - M: Say 10 for the full frame. Then count on the counters in the next frame.
+  - S: Read it two times. Teacher reads, class says it back.
+  - S: Circle 1 full ten frame and 2.
   - S: Draw 2 ten frames. Fill the first frame. Draw 2 dots in the next frame.
   - S: The full frame is 1 ten: say 10. Then tick each dot in the next frame as you count on.
   - S: So write Rami's number.
