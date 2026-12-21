@@ -1634,6 +1634,17 @@
             h("button", { type: "button", className: "hm2-white", "data-hm2-to4": 1, onClick: function () { setStep(3); } }, "Make my groups now \u203a"))));
     } else {
       var SL = ((D && D.pw && D.pw.strands) || []);
+      // Tim, 21 Dec: an Intervention group's strand follows the grade calendar it paces with: the unit that calendar teaches
+      // now (or next), its strand picked for you and named in a short note. { unit, strand } or null
+      var nowOf = function (gr) { var t = TT(); if (!gr || !t || !t.lists || !t.sched || !D) return null;
+        try { var day = t.today(), L = t.lists(gr, "Standard", D).filter(function (x) { return x.kind !== "enrich"; }), UN = (D.as && D.as.IU && D.as.IU.units) || {};
+          for (var k = 0; k < L.length; k++) { if (L[k].z < day) continue; var q = t.sched(L[k]).find(function (q) { return q.date >= day && q.x.unit && UN[q.x.unit]; });
+            if (q) { var u = UN[q.x.unit]; return { unit: u.name || q.x.unit, strand: u.strand_slug || "", dom: L[k].name }; } }
+        } catch (e) { } return null; };
+      var ivFill = function (g, follow) { var n = nowOf(follow), o = { follow: follow };
+        if (n && n.strand && (!g.strand || g.strandAuto)) { o.strand = n.strand; o.strandAuto = 1;
+          var sr = SL.find(function (x) { return x.id === n.strand; }); if (g.start && sr && !sr.rungs.some(function (r) { return r.grade === g.start; })) o.start = ""; }
+        return o; };
       var groups = f.groups, setG = function (i, o) { var a = groups.slice(); a[i] = Object.assign({}, a[i], o); set({ groups: a }); };
       var miss = function (g) { return !String(g.name || "").trim() ? "a name" : g.path === "iv" ? (!g.strand ? "a strand" : !g.start ? "a starting grade" : !g.follow ? "a calendar grade" : "") : (!g.grade ? "a grade" : ""); };
       var bad = groups.map(miss), ok = groups.length > 0 && bad.every(function (b) { return !b; });
@@ -1657,15 +1668,18 @@
               return h("div", { key: g.id || i, className: "hm2-grow", style: { "--gc": g.color || GCOL[i % GCOL.length] }, "data-hm2-group-row": i },
                 h("div", { className: "hm2-gr1" },
                   h("label", { className: "hm2-f" }, h("span", null, "Group name"), h("input", { type: "text", value: g.name || "", maxLength: 40, placeholder: i === 0 ? "like Tigers" : i === 1 ? "like Falcons" : "like Lions", "data-hm2-f": "gname", "data-hm2-focus": i === 0 && !g.name ? 1 : null, onChange: function (e) { setG(i, { name: e.target.value }); } })),
-                  h("div", { className: "hm2-f" }, h("span", null, "Pathway"), h(Seg2, { label: "Pathway for group " + (i + 1), value: g.path === "iv" ? "iv" : "grade", items: [["grade", "Grade level"], ["iv", "Intervention"]], onChange: function (v) { setG(i, v === "iv" ? { path: "iv", follow: g.follow || g.grade || G } : { path: "grade", grade: g.grade || g.follow || G }); } })),
+                  h("div", { className: "hm2-f" }, h("span", null, "Pathway"), h(Seg2, { label: "Pathway for group " + (i + 1), value: g.path === "iv" ? "iv" : "grade", items: [["grade", "Grade level"], ["iv", "Intervention"]], onChange: function (v) { setG(i, v === "iv" ? Object.assign({ path: "iv" }, ivFill(g, g.follow || g.grade || G)) : { path: "grade", grade: g.grade || g.follow || G }); } })),
                   h("button", { type: "button", className: "hm2-x", "aria-label": "Remove group " + (g.name || i + 1), title: "Remove this group", onClick: function () { set({ groups: groups.filter(function (_, j) { return j !== i; }) }); } }, "\u00d7")),
                 g.path !== "iv" ? h("div", { className: "hm2-gr2" },
                   h("label", { className: "hm2-f" }, h("span", null, "Grade"), h("select", { value: g.grade || "", "data-hm2-f": "grade", onChange: function (e) { setG(i, { grade: e.target.value }); } }, h("option", { value: "" }, "Choose\u2026"), gradesFor.map(function (id) { return h("option", { key: id, value: id }, gradeLabel(id)); }))),
                   h("div", { className: "hm2-f" }, h("span", null, "Pacing"), h(Seg2, { label: "Pacing", value: g.pace || "Standard", items: PACES.map(function (p) { return [p, p]; }), onChange: function (v) { setG(i, { pace: v }); } })))
                   : h("div", { className: "hm2-gr2" },
-                    h("label", { className: "hm2-f" }, h("span", null, "Strand"), h("select", { value: g.strand || "", "data-hm2-f": "strand", onChange: function (e) { setG(i, { strand: e.target.value }); } }, h("option", { value: "" }, "Choose\u2026"), SL.map(function (x) { return h("option", { key: x.id, value: x.id }, x.name); }))),
+                    h("label", { className: "hm2-f" }, h("span", null, "Strand"), h("select", { value: g.strand || "", "data-hm2-f": "strand", onChange: function (e) { setG(i, { strand: e.target.value, strandAuto: 0 }); } }, h("option", { value: "" }, "Choose\u2026"), SL.map(function (x) { return h("option", { key: x.id, value: x.id }, x.name); }))),
                     h("label", { className: "hm2-f" }, h("span", null, "Starting grade"), h("select", { value: g.start || "", "data-hm2-f": "start", onChange: function (e) { setG(i, { start: e.target.value }); } }, h("option", { value: "" }, "Choose\u2026"), rungs.map(function (id) { return h("option", { key: id, value: id }, gradeLabel(id)); }))),
-                    h("label", { className: "hm2-f" }, h("span", null, "Pacing with"), h("select", { value: g.follow || "", "data-hm2-f": "follow", onChange: function (e) { setG(i, { follow: e.target.value }); } }, h("option", { value: "" }, "Choose\u2026"), gradesFor.map(function (id) { return h("option", { key: id, value: id }, gradeLabel(id) + " calendar"); })))));
+                    h("label", { className: "hm2-f" }, h("span", null, "Pacing with"), h("select", { value: g.follow || "", "data-hm2-f": "follow", onChange: function (e) { setG(i, ivFill(g, e.target.value)); } }, h("option", { value: "" }, "Choose\u2026"), gradesFor.map(function (id) { return h("option", { key: id, value: id }, gradeLabel(id) + " calendar"); }))),
+                    (function () { var n = nowOf(g.follow); if (!n) return null; var sn = (SL.find(function (x) { return x.id === n.strand; }) || {}).name || n.strand, same = g.strand === n.strand;
+                      return h("p", { className: "hm2-now", "data-hm2-now": i }, h("b", null, gradeLabel(g.follow) + " calendar now: "), "Unit: " + n.unit + " \u00b7 Strand: " + sn + ". ",
+                        same ? h("span", null, "Strand picked to match.") : h("button", { type: "button", className: "hm-link-btn", "data-hm2-usenow": i, onClick: function () { setG(i, { strand: n.strand, strandAuto: 1 }); } }, "Use this strand")); })()));
             }),
             h("div", { className: "hm2-acts" },
               groups.length < 3 ? h("button", { type: "button", className: "hm2-white", "data-hm2-add": 1, onClick: add }, "+ Add a group (up to 3)") : null,
