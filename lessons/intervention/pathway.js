@@ -659,9 +659,11 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // the stop from a grade's domain blocks (L: in calendar order, enrichment left out), the block the group's view is on (vC)
     // and the group's moved assessment days: as below, with My Teaching's own view
     // D: the home app's data (My Teaching's lists), absent with home/calendar.js
+    // audit 21 Dec: a block with no domain assessment (PK) stops on its last lesson day, not on a "domain assessment"
+    const ekOf = C => (typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key) || '';
     const stopOf = (L, vC, moved, D) => { const i = L.findIndex(x => x.z >= t);
       if (i < 0) return draw({ n: 0, stop: (L[L.length - 1] || {}).z || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
-      const C = L[i], ek = typeof C.end === 'string' ? C.end : C.end && C.end[0] && C.end[0].key, md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
+      const C = L[i], ek = ekOf(C), md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : C.z, N = L[i + 1];
       // the next domain's first unit: from My Teaching's lists (rows) or from home/calendar.js (l + un)
       const CFu = window.AWSAJ_CAL, u1 = !N ? '' : N.rows ? ((N.rows.find(r => r.id !== '_') || {}).name || '') : (() => { const r = (N.l || []).find(x => x[2] >= 0); const U = r && CFu && CFu.un && CFu.un[G] ? CFu.un[G][r[2]] : null; return U ? U[1] : ''; })();
       const AW = window.AwsajWhen, wh = o => (AW ? AW.whereLine(Object.assign({ grade: G }, o)) : '');
@@ -670,6 +672,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const nSl = !N ? [] : N.s || (N.start || []).map(x => (String(x.key).indexOf('strand:') === 0 ? x.key.slice(7) : '')).filter(Boolean);
       const nDays = nSl.map(sl => (N.l && AW && AW.strandDay ? AW.strandDay(G, N, sl) : D && TT && TT.strandDay ? TT.strandDay(N, sl, D) : N.a)).filter(okDay).sort();
       const nDay = N ? nDays[0] || N.a : '';
+      if (!ek) return draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: last lesson day', stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the end of these weeks', sub: 'No domain assessment here: stop on the last lesson day, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
+        nextLab: N ? 'Next block' : 'End of the year', next: N ? N.a : '', nextSub: N ? N.name : '' });
       draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
         nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: nDay, nextSub: (AW && AW.WHEN_STRAND ? AW.WHEN_STRAND : 'Before the strand is first taught').toLowerCase() }); };
     const CF = calFile();

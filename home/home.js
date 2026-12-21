@@ -970,6 +970,9 @@
         var bs = doms[dom].filter(function (b) { return plan.blocks[b].rows.length; }); if (!bs.length) return;
         var ex = A.domainExam ? A.domainExam(D, c.grade, dom) : null, b0 = bs[0], bE = bs.filter(function (b) { return typeof maBlockExam === "function" && maBlockExam(pg, plan.blocks[b].u); })[0] || bs[bs.length - 1];
         var nm = (ex && ex.name) || (typeof DOMAINS !== "undefined" && (DOMAINS[dom] || {}).name) || dom, p0 = at(b0, 0), rE = plan.blocks[bE].rows, p1 = at(bE, rE.length - 1);
+        // audit 21 Dec: the domain assessment on the block's last school day, the day My Teaching, the strand pages and the
+        // Assessments panel use (home/teaching.js examDay), not the day of the block's last lesson (it was 1 to 4 days earlier)
+        var lwE = rE.length ? rE[rE.length - 1].wk : p1.wk; p1 = { wk: lwE, day: weekInfo(lwE).days - 1 };
         preAt[b0] = 1;
         // Tim, 17 Dec: day 1 of the domain = the strand assessment of each strand the domain teaches; the domain assessment at the end
         // Tim, 17 Dec (card): each strand's placement test at the start of its first unit in the domain; the domain assessment at the end
