@@ -67,6 +67,12 @@
     if (!s.empty) { fill(0, a); if (two(s)) fill(1, b); }
   }
   function setup(cfg, G) {
+    // ask: "halfway" (the Hundred flat problem, Tim 21 Dec): the numbers halfway between two hundreds (450, 850). Show me
+    // draws each as flats and half a flat (renderHalf); Try it is an empty mat to build them on
+    if (/^half/i.test(String(cfg.ask || ''))) {
+      const L = [cfg.a, cfg.b].map(v => +String(v == null ? '' : v).replace(/,/g, '')).filter(v => Number.isInteger(v) && v > 0 && v < 1000 && v % 100 === 50);
+      if (L.length) { const s = setup({ a: L[0], op: 'show', start: 'empty', cols: ['H', 'T', 'O'] }, G); s.half = L; return s; }
+    }
     let op = String(cfg.op == null ? '' : cfg.op).trim();
     op = op === '+' || /^add|plus|sum/i.test(op) ? '+' : op === '-' || op === '−' || /^sub|minus|take/i.test(op) ? '-' : 'show';
     let A = digitsOf(cfg.a), B = digitsOf(cfg.b);
@@ -158,55 +164,72 @@
     return o;
   }
 
-  /* ---------------- geometry (drawing units) */
-  // tight, so the blocks fill the tool (Tim, 4 Dec): GUT (the + / − beside a second row) only with two rows
-  let GUT = 64, DD = 0, RW = 24; const HEAD = 52, DIG = 66, PAD = 12, CW = 50;
+  /* ---------------- geometry (drawing units). The calm look (Tim, 21 Dec; mockup tools-audit-18dec/45-base-ten-family):
+     true to scale, so a small cube is U, a rod 10 U long, a flat 10 x 10 U and a big cube's front face one flat; the blocks
+     of a column are laid out in rows and grids (never piled on top of each other), so each one can be counted. In decimal
+     mode the same blocks are re-valued (a flat is 1 whole, a rod a tenth, a cube a hundredth: one square of the flat). */
+  const U = 24, GAP = 12, FG = 24, BD = 4 * U, SD = BD / 10, PB = 12;  // cube, gap between cubes and rods, gap between flats / big cubes, big cube depth, small block depth (one cube deep, the same slant), cell padding
+  // GUT: the + / − beside a second row; FC / TC: flats / big cubes in a row (chosen for the room); TS: the text scale, so
+  // headings, digit boxes and the written column stay readable when the blocks are drawn small
+  let GUT = 64, FC = 2, TC = 1, TS = 1, HEAD = 52, DIG = 66, CW = 50; const PAD = 12;
+  // a block's box takes its front face and its depth (the top and side faces, Tim 21 Dec: the old solid look is back)
+  const UD = U + SD, RH = 10 * U + SD, side = k => k === 3 ? 10 * U + BD : 10 * U + SD;
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
-    if (k <= 0) { const lines = Math.ceil(n / 5), c = RW + 12; return [24 + 5 * (c + DD), 24 + lines * (c + DD) + Math.floor((lines - 1) / 2) * 12]; }
-    if (k === 1) { const per = Math.min(n, 10); return [24 + per * (RW + 10 + DD) + (per > 5 ? 14 : 0), 24 + Math.ceil(n / 10) * (252 + DD) - 12]; }
-    const piles = Math.ceil(n / 10), q = Math.min(n, 10) - 1;
-    if (k === 2) return [24 + piles * (240 + q * 14) + (piles - 1) * 20, 24 + 240 + q * 14];
-    return [24 + piles * (300 + q * 24) + (piles - 1) * 20, 24 + 300 + q * 8];
+    if (k <= 0) { const l = Math.ceil(n / 5), per = Math.min(n, 5); return [2 * PB + per * UD + (per - 1) * GAP, 2 * PB + l * UD + (l - 1) * GAP + Math.floor((l - 1) / 2) * GAP]; }
+    if (k === 1) { const per = Math.min(n, 10), rows = Math.ceil(n / 10); return [2 * PB + per * UD + (per - 1) * GAP + (per > 5 ? GAP : 0), 2 * PB + rows * RH + (rows - 1) * 2 * GAP]; }
+    const c = k === 2 ? FC : TC, sd = side(k), cols = Math.min(n, c), rows = Math.ceil(n / c);
+    return [2 * PB + cols * sd + (cols - 1) * FG, 2 * PB + rows * sd + (rows - 1) * FG];
   }
-  function blockAt(k, i, x, y) {                          // a block's box in its cell
-    if (k <= 0) { const l = Math.floor(i / 5), c = RW + 12; return [x + 12 + (i % 5) * (c + DD), y + 12 + l * (c + DD) + Math.floor(l / 2) * 12, RW + 2 + DD, RW + 2 + DD]; }
-    if (k === 1) { const j = i % 10; return [x + 12 + j * (RW + 10 + DD) + (j >= 5 ? 14 : 0), y + 12 + Math.floor(i / 10) * (252 + DD), RW + DD, 240 + DD]; }
-    const p = Math.floor(i / 10), q = i % 10;
-    if (k === 2) return [x + 12 + p * (240 + 9 * 14 + 20) + q * 14, y + 12 + q * 14, 240, 240];
-    return [x + 12 + p * (300 + 9 * 24 + 20) + q * 24, y + 12 + q * 8, 300, 300];
+  function blockAt(k, i, x, y) {                          // a block's box in its cell: ones 5 to a row (a gap after each 10), rods side by side
+    if (k <= 0) { const l = Math.floor(i / 5); return [x + PB + (i % 5) * (UD + GAP), y + PB + l * (UD + GAP) + Math.floor(l / 2) * GAP, UD, UD]; }
+    if (k === 1) { const j = i % 10; return [x + PB + j * (UD + GAP) + (j >= 5 ? GAP : 0), y + PB + Math.floor(i / 10) * (RH + 2 * GAP), UD, RH]; }
+    const c = k === 2 ? FC : TC, sd = side(k);
+    return [x + PB + (i % c) * (sd + FG), y + PB + Math.floor(i / c) * (sd + FG), sd, sd];
   }
   /* the mat fills its room (Tim, 4 Dec: the blocks big, no white margins): each cell is as wide and each row as tall as
      its blocks need (plus the digit box), the written column only when it does not make the blocks smaller (s._fit.wc),
      then the cells (or rows) stretch to the room's shape (s._fit.ra, its width / height), the blocks centred in them */
   function geo(s) {
     const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [], bx = {}, F = s._fit || {};
-    GUT = R > 1 ? 64 : 12; DD = F.dd || 0; RW = F.rw || 24;
-    E.forEach(e => { const n = Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1); cw[e] = Math.max(si(s, e) <= 0 ? 204 : 120, blockWH(si(s, e), n)[0] + 4, 100); });
-    for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
-    const colW0 = s.colm && two(s) && s.op !== 'show' && F.wc !== false ? (E.length + 1) * CW + 40 : 0;
+    FC = F.fc || 2; TC = F.tc || 1; TS = F.ts || 1; HEAD = 52 * TS; DIG = 66 * TS; CW = 50 * TS;
+    GUT = R > 1 ? 64 * TS : 12;
+    const nAt = e => Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1);
+    // a decimal place keeps its full name (no short name): room for it at 0.8 of the heading size
+    E.forEach(e => { cw[e] = Math.max(120, blockWH(si(s, e), nAt(e))[0] + 4, 84 * TS + 24, e < 0 ? PL[e][0].length * 26 * TS * 0.8 * 0.6 + 14 : 0); });
+    for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 * TS : 0));
+    const colW0 = s.colm && two(s) && s.op !== 'show' && F.wc !== false ? (E.length + 1) * CW + 40 * TS : 0;
     let matW = GUT + E.reduce((a, e) => a + cw[e], 0), matH = HEAD + rh.reduce((a, h) => a + h, 0) + (R - 1) * PAD;
     let W = matW + (colW0 ? colW0 + 40 : 0) + 16, H = matH + 16;
     if (F.ra > 0) {
       if (W / H < F.ra) { const add = (H * F.ra - W) / E.length; E.forEach(e => { cw[e] += add; }); matW += add * E.length; W = H * F.ra; }
       else { const add = (W / F.ra - H) / R; for (let r = 0; r < R; r++) rh[r] += add; matH += add * R; H = W / F.ra; }
     }
-    let cx = GUT; E.forEach(e => { x[e] = cx; bx[e] = cx + 4 + Math.max(0, (cw[e] - 4 - blockWH(si(s, e), Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1))[0]) / 2); cx += cw[e]; });
+    let cx = GUT; E.forEach(e => { x[e] = cx; bx[e] = cx + 4 + Math.max(0, (cw[e] - 4 - blockWH(si(s, e), nAt(e))[0]) / 2); cx += cw[e]; });
     const ry = [HEAD]; for (let r = 1; r < R; r++) ry.push(ry[r - 1] + rh[r - 1] + PAD);
     return { E, R, cw, x, bx, rh, ry, matW, matH, colX: matW + 40, colW: colW0, W, H };
   }
-  // choose the written column and the room's shape for this room (called by draw)
+  // the most flats (big cubes) any row of a column holds, and the ways to lay them out in rows
+  const most = (s, k) => Math.max(1, ...exps(s).filter(e => si(s, e) === k).map(e => Math.max(N(s, 0, e), two(s) ? N(s, 1, e) : 0)));
+  const ways = n => { const o = []; for (let c = 1; c <= Math.min(n, 5); c++) if (c === n || Math.ceil(n / c) < Math.ceil(n / (c - 1 || 1)) || c === 1) o.push(c); return o; };
+  // choose the written column, the rows of flats and big cubes, and the text scale for this room (called by draw)
   function fitRoom(ctx) {
     const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
     const set = f => Object.defineProperty(s, '_fit', { value: f, writable: true, configurable: true, enumerable: false });
-    if (!(rm.w > 40 && rm.h > 40)) return set({});
+    const n2 = most(s, 2), n3 = most(s, 3);
+    if (!(rm.w > 40 && rm.h > 40)) return set({ fc: n2 <= 3 ? n2 : n2 <= 4 ? 2 : 3, tc: Math.min(n3, 3) });
     const k = f => { set(f); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); };
-    const wc = !(s.colm && two(s) && s.op !== 'show') || k({ wc: true }) >= k({ wc: false }) * 0.92;
-    // rods and cubes as chunky as the spare width allows (Tim, 4 Dec: upright, wider, fill the space): a 3D depth face
-    const k0 = k({ wc }), dd = [14, 10, 6].find(d => k({ wc, dd: d }) >= k0 * 0.97) || 0;
-    // and the tens rods (and ones) wider, up to 1.75 units, while that does not make the mat smaller (Tim, 4 Dec)
-    const rw = [42, 38, 34, 30, 27].find(w => k({ wc, dd, rw: w }) >= k0 * 0.97) || 24;
-    set({ wc, dd, rw, ra: rm.w / rm.h });
+    const can = s.colm && two(s) && s.op !== 'show';
+    let best = null;
+    for (const wc of can ? [true, false] : [false]) for (const fc of ways(n2)) for (const tc of ways(n3)) {
+      // the written column stays unless it makes the blocks much smaller (0.92)
+      const f = { wc, fc, tc }, v = k(f) * (wc ? 1 / 0.92 : 1);
+      if (!best || v > best.v + 1e-9) best = { f, v };
+    }
+    const f = best.f;
+    // the smallest text (the headings, 26 units) at least 20 px on screen, up to 2.2 times its size
+    for (let i = 0; i < 3; i++) f.ts = clamp(20 / (26 * k(f)), 1, 2.2);
+    set(Object.assign(f, { ra: rm.w / rm.h }));
   }
   const cellAt = (s, G, px, py) => {
     if (px < GUT || px > G.matW || py < HEAD - 40 || py > G.matH) return null;
@@ -215,58 +238,60 @@
     return { r, e };
   };
 
-  /* ---------------- drawing */
+  /* ---------------- drawing: the old solid look (Tim, 21 Dec: "I like the old blocks, the new set-up"): strong fills, a
+     crisp grid in the block's dark edge colour (one square = one small cube), a front face square-on and a slanted top
+     (lighter) and side (darker) face, the grid carried over them; a thick dark outline on top. Every block is drawn the same
+     way, its depth one cube (a big cube's depth ten cubes), so the scale stays true */
   function blockSVG(s, k, b, id, cls) {
-    const [x, y, w, h] = b, c = s.col[id], st = c ? ` style="fill:${esc(c)}"` : '';
-    let g = '';
-    if (k <= 1) {                                    // a one or a ten: the front face, and a top and side face DD deep
-      const fw = w - DD, fh = h - DD, fy = y + DD, d = DD;
-      g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/>`;
-      if (d) g += `<path class="b10-b top" d="M${x} ${fy}l${d} ${-d}h${fw}l${-d} ${d}z"${st}/><path class="b10-b side" d="M${x + fw} ${fy}l${d} ${-d}v${fh}l${-d} ${d}z"${st}/>` +
-        `<path class="b10-shade t" d="M${x} ${fy}l${d} ${-d}h${fw}l${-d} ${d}z"/><path class="b10-shade s" d="M${x + fw} ${fy}l${d} ${-d}v${fh}l${-d} ${d}z"/>`;
-      g += `<rect class="b10-b front" x="${x}" y="${fy}" width="${fw}" height="${fh}" rx="${d ? 1 : 3}"${st}/>`;
-      if (k === 1) { let p = ''; for (let j = 1; j < 10; j++) p += `M${x} ${fy + j * 24}h${fw}` + (d ? `l${d} ${-d}` : ''); g += `<path class="b10-gl" d="${p}"/>`; }
-    }
-    else if (k === 2) { g = `<rect class="b10-b" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"${st}/>`; let d = ''; for (let j = 1; j < 10; j++) d += `M${x + j * 24} ${y}v${h}M${x} ${y + j * 24}h${w}`; g += `<path class="b10-gl" d="${d}"/>`; }
-    else {
-      const f = 240, dd = 60, fx = x, fy = y + dd;
-      g = `<path class="b10-b top" d="M${fx} ${fy}L${fx + dd} ${y}h${f}L${fx + f} ${fy}z"${st}/><path class="b10-b side" d="M${fx + f} ${fy}L${fx + f + dd} ${y}v${f}L${fx + f} ${fy + f}z"${st}/>` +
-        `<path class="b10-shade t" d="M${fx} ${fy}L${fx + dd} ${y}h${f}L${fx + f} ${fy}z"/><path class="b10-shade s" d="M${fx + f} ${fy}L${fx + f + dd} ${y}v${f}L${fx + f} ${fy + f}z"/>` +
-        `<rect class="b10-b" x="${fx}" y="${fy}" width="${f}" height="${f}"${st}/>`;
-      let d = ''; for (let j = 1; j < 10; j++) d += `M${fx + j * 24} ${fy}v${f}M${fx} ${fy + j * 24}h${f}M${fx + j * 24} ${fy}l${dd} ${-dd}M${fx + f} ${fy + j * 24}l${dd} ${-dd}`;
-      g += `<path class="b10-gl" d="${d}"/>`;
-    }
+    const [x, y, w, h] = b, c = s.col[id], st = c ? ` style="fill:${esc(c)}"` : '', d = k >= 3 ? BD : SD, fw = w - d, fh = h - d, fy = y + d;
+    const top = `M${x} ${fy}L${x + d} ${y}H${x + fw + d}L${x + fw} ${fy}Z`, sd = `M${x + fw} ${fy}L${x + fw + d} ${y}V${y + fh}L${x + fw} ${fy + fh}Z`;
+    let g = `<rect class="b10-hit" x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}"/>` +
+      `<path class="b10-b top" d="${top}"${st}/><path class="b10-b side" d="${sd}"${st}/><path class="b10-shade t" d="${top}"/><path class="b10-shade s" d="${sd}"/>` +
+      `<rect class="b10-b front" x="${x}" y="${fy}" width="${fw}" height="${fh}"${st}/>`;
+    let p = '';
+    // a column line runs up the front and on over the top; a row line across the front and on over the side
+    if (k >= 2) for (let j = 1; j < 10; j++) p += `M${x + j * U} ${fy + fh}V${fy}l${d} ${-d}`;
+    if (k >= 1) for (let j = 1; j < 10; j++) p += `M${x} ${fy + j * U}h${fw}l${d} ${-d}`;
+    if (k >= 3) for (let j = 1; j < 10; j++) { const q = d * j / 10; p += `M${x + q} ${fy - q}h${fw}v${fh}`; }   // the big cube's depth, ten layers on its top and side
+    if (p) g += `<path class="b10-gl" d="${p}"/>`;
+    g += `<path class="b10-o" d="${top}${sd}M${x} ${fy}h${fw}v${fh}h${-fw}Z"/>`;
     return `<g class="b10-p k${clamp(k, 0, 3)}${cls}" data-p="${id}">${g}</g>`;
   }
   function written(s, G, sel) {          // the column method beside the mat, filled in from the blocks
-    const E = G.E, x0 = G.colX, y0 = HEAD + 30, cx = i => x0 + 20 + (i + 1) * CW + CW / 2, dn = done(s), dpAt = E.indexOf(0);
+    const E = G.E, x0 = G.colX, z = TS, y0 = HEAD + 30 * z, cx = i => x0 + 20 * z + (i + 1) * CW + CW / 2, dn = done(s), dpAt = E.indexOf(0);
     const aD = digitsOf(fmtU(s, s.aU).replace(/,/g, '')), bD = digitsOf(fmtU(s, s.bU).replace(/,/g, ''));
     const dig = (D, e) => D && D.d[e] != null ? D.d[e] : (e > (D ? D.hi : 0) ? '' : 0);
-    let g = `<rect class="b10-wc" x="${x0}" y="${HEAD - 26}" width="${G.colW}" height="${Math.min(G.matH - HEAD + 26, 420)}" rx="18"/>` + T(x0 + G.colW / 2, HEAD - 4, 'Written', 22, 't-muted');
-    const yC = y0 + 34, yA = y0 + 90, yB = y0 + 150, yL = y0 + 186, yR = y0 + 230;
+    let g = `<rect class="b10-wc" x="${x0}" y="${HEAD - 26 * z}" width="${G.colW}" height="${Math.min(G.matH - HEAD + 26 * z, 420 * z)}" rx="18"/>` + T(x0 + G.colW / 2, HEAD - 4 * z, 'Written', 22 * z, 't-muted');
+    const yC = y0 + 34 * z, yA = y0 + 90 * z, yB = y0 + 150 * z, yL = y0 + 186 * z, yR = y0 + 230 * z;
     let lead = true;
     const ans = exps(s).map(e => { const v = N(s, 0, e); if (lead && !v && e > 0) return ''; lead = false; return v; });
     E.forEach((e, i) => {
       const hi = sel === e ? ' hi' : '';
-      g += `<g class="b10-wd${hi}" data-dig="${e}"><rect class="b10-hit" x="${cx(i) - CW / 2 + 2}" y="${y0}" width="${CW - 4}" height="${yR - y0 + 30}"/>`;
-      if (s.op === '+' && s.carry[e]) g += T(cx(i), yC, String(s.carry[e]), 26, 'b10-carry');
-      if (s.op === '-' && s.wk[e] != null) g += T(cx(i), yC, String(s.wk[e]), 24, 'b10-carry') + `<path class="b10-x" d="M${cx(i) - 14} ${yA + 14}L${cx(i) + 14} ${yA - 16}"/>`;
-      g += T(cx(i), yA, String(dig(aD, e)), 40, 't-ink') + T(cx(i), yB, String(dig(bD, e)), 40, 't-ink');
-      if (dn[e]) g += T(cx(i), yR, String(ans[i]), 40, 'b10-ans');
+      g += `<g class="b10-wd${hi}" data-dig="${e}"><rect class="b10-hit" x="${cx(i) - CW / 2 + 2}" y="${y0}" width="${CW - 4}" height="${yR - y0 + 30 * z}"/>`;
+      if (s.op === '+' && s.carry[e]) g += T(cx(i), yC, String(s.carry[e]), 26 * z, 'b10-carry');
+      if (s.op === '-' && s.wk[e] != null) g += T(cx(i), yC, String(s.wk[e]), 24 * z, 'b10-carry') + `<path class="b10-x" d="M${cx(i) - 14 * z} ${yA + 14 * z}L${cx(i) + 14 * z} ${yA - 16 * z}"/>`;
+      g += T(cx(i), yA, String(dig(aD, e)), 40 * z, 't-ink') + T(cx(i), yB, String(dig(bD, e)), 40 * z, 't-ink');
+      if (dn[e]) g += T(cx(i), yR, String(ans[i]), 40 * z, 'b10-ans');
       g += '</g>';
     });
-    if (dpAt >= 0 && dpAt < E.length - 1) [yA, yB, yR].forEach(y => { g += `<circle class="b10-dot" cx="${cx(dpAt) + CW / 2}" cy="${y + 16}" r="5"/>`; });
-    g += T(x0 + 20 + CW / 2, yB, s.op === '+' ? '+' : '−', 40, 't-ink') + `<path class="b10-rule" d="M${x0 + 24} ${yL}H${x0 + G.colW - 14}"/>`;
+    if (dpAt >= 0 && dpAt < E.length - 1) [yA, yB, yR].forEach(y => { g += `<circle class="b10-dot" cx="${cx(dpAt) + CW / 2}" cy="${y + 16 * z}" r="${5 * z}"/>`; });
+    g += T(x0 + 20 * z + CW / 2, yB, s.op === '+' ? '+' : '−', 40 * z, 't-ink') + `<path class="b10-rule" d="M${x0 + 24 * z} ${yL}H${x0 + G.colW - 14 * z}"/>`;
     return g;
   }
+  // a column's heading: the full name when it fits big enough, else its short name (Th H T O); a short bar in its block's colour
+  const SHORT = { 3: 'Th', 2: 'H', 1: 'T', 0: 'O' };
+  function heading(s, G, e) {
+    const nm = PL[e][0], w = G.cw[e] - 10, fs = 26 * TS, fit = W1.fitSize(nm, w, fs), k = clamp(si(s, e), 0, 3), cx = G.x[e] + G.cw[e] / 2;
+    const t = fit >= fs * 0.8 || SHORT[e] == null ? T(cx, HEAD * 0.42, nm, fit, 't-ink') : T(cx, HEAD * 0.42, SHORT[e], fs * 1.15, 't-ink');
+    return t + `<rect class="b10-hb k${k}" x="${cx - 22 * TS}" y="${HEAD * 0.8}" width="${44 * TS}" height="${6 * TS}" rx="${3 * TS}"/>`;
+  }
   function render(ctx) {
-    const { s } = ctx, G = geo(s), sel = ctx.sel || {}, fresh = new Set(s.fresh || []), selIds = new Set(sel.ids || []);
+    const { s } = ctx;
+    if (s.hv && s.half) return renderHalf(ctx);
+    const G = geo(s), sel = ctx.sel || {}, fresh = new Set(s.fresh || []), selIds = new Set(sel.ids || []);
     let g = `<rect class="b10-mat" x="4" y="4" width="${G.matW - 4}" height="${G.matH - 4}" rx="20" data-mat="1"/>`;
     const lit = ctx.hl != null ? ctx.hl : sel.e;
-    G.E.forEach(e => {
-      const nm = PL[e][0];
-      g += T(G.x[e] + G.cw[e] / 2, HEAD / 2 + 2, nm, W1.fitSize(nm, G.cw[e] - 10, 26), 't-ink');
-    });
+    G.E.forEach(e => { g += heading(s, G, e); });
     for (let r = 0; r < G.R; r++) {
       const y = G.ry[r], h = G.rh[r];
       G.E.forEach(e => {
@@ -274,18 +299,58 @@
         g += `<rect class="b10-cell c${clamp(k, 0, 3)}${ten ? ' ten' : ''}${hi ? ' hi' : ''}" data-cell="${r}:${e}" x="${G.x[e] + 4}" y="${y}" width="${G.cw[e] - 8}" height="${h}" rx="14"/>`;
         cell(s, r, e).forEach((id, i) => { g += blockSVG(s, k, blockAt(k, i, G.bx[e], y + 4), id, (fresh.has(id) ? ' new' : '') + (selIds.has(id) ? ' sel' : '')); });
         if (ten) {
-          const bx = G.x[e] + G.cw[e] / 2, by = y + h - DIG - 40;
-          g += `<g class="b10-xch" data-xch="${r}:${e}"><rect x="${bx - 100}" y="${by - 30}" width="200" height="62" rx="31"/>` + T(bx, by - 9, '10 or more', 17, 'b10-xt') + T(bx, by + 14, 'Exchange ▸', 21, 'b10-xt') + '</g>';
+          const z = TS, bx = G.x[e] + G.cw[e] / 2, by = y + h - DIG - 40 * z;
+          g += `<g class="b10-xch" data-xch="${r}:${e}"><rect x="${bx - 100 * z}" y="${by - 30 * z}" width="${200 * z}" height="${62 * z}" rx="${31 * z}"/>` + T(bx, by - 9 * z, '10 or more', 17 * z, 'b10-xt') + T(bx, by + 14 * z, 'Exchange ▸', 21 * z, 'b10-xt') + '</g>';
         }
-        g += W2.qbox(G.x[e] + G.cw[e] / 2, y + h - DIG / 2 - 4, 84, 58, `d${r}_${e}`, ctx.shown(`d${r}_${e}`), String(n), 34, 'b10-dig');
+        g += W2.qbox(G.x[e] + G.cw[e] / 2, y + h - DIG / 2 - 4, 84 * TS, 58 * TS, `d${r}_${e}`, ctx.shown(`d${r}_${e}`), String(n), 34 * TS, 'b10-dig');
       });
-      if (r === 1) g += T(GUT / 2 + 2, y + G.rh[r] / 2, s.op === '+' ? '+' : s.op === '-' ? '−' : '', 52, 't-ink');
+      if (r === 1) g += T(GUT / 2 + 2, y + G.rh[r] / 2, s.op === '+' ? '+' : s.op === '-' ? '−' : '', 52 * TS, 't-ink');
       if (G.R > 1 && r === 0) g += `<path class="b10-sep" d="M${GUT} ${y + h + PAD / 2}H${G.matW - 8}"/>`;
     }
     const i0 = G.E.indexOf(0);
-    if (i0 >= 0 && i0 < G.E.length - 1) { const dx = G.x[-1]; g += `<circle class="b10-dot" cx="${dx}" cy="${HEAD / 2 + 2}" r="8"/>`; for (let r = 0; r < G.R; r++) g += `<circle class="b10-dot" cx="${dx}" cy="${G.ry[r] + G.rh[r] - DIG / 2 + 10}" r="9"/>`; }
+    if (i0 >= 0 && i0 < G.E.length - 1) { const dx = G.x[-1]; g += `<circle class="b10-dot" cx="${dx}" cy="${HEAD * 0.42}" r="${8 * TS}"/>`; for (let r = 0; r < G.R; r++) g += `<circle class="b10-dot" cx="${dx}" cy="${G.ry[r] + G.rh[r] - DIG / 2 + 10}" r="${9 * TS}"/>`; }
     if (G.colW) g += written(s, G, lit);
-    return { svg: `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Base-ten blocks: ${esc(fmtU(s, rowU(s, 0)))}">${g}</svg>`, G };
+    return { svg: `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" style="${lineW(ctx, G)}" aria-label="Base-ten blocks: ${esc(fmtU(s, rowU(s, 0)))}">${g}</svg>`, G };
+  }
+  // the outlines and grid lines keep their screen width (vector-effect), thinner when the blocks are drawn very small (a
+  // small cube under 8 px), so a small rod still reads as yellow with lines, not as a dark bar
+  function lineW(ctx, G) {
+    const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, u = rm.w > 40 && rm.h > 40 ? U * Math.min(rm.w / G.W, rm.h / G.H) : 10;
+    const f = x => Math.round(x * 100) / 100;
+    return `--b10-ow:${f(clamp(u * 0.4, 1, 3))}px;--b10-cw:${f(clamp(u * 0.33, 0.8, 2.5))}px;--b10-gw:${f(clamp(u * 0.2, 0.5, 1.6))}px`;
+  }
+  /* the halfway picture (Show me for a number halfway between two hundreds, the Hundred flat problem: G2 Estimate on a
+     number line to 1,000, arrows at 450 and 850; mockup tools-audit-18dec/45 panel 5): the hundreds as flats in a row, the
+     next flat faint, the arrow over its middle; then 5 rods fill its left half; brackets "400" and "50"; 400 + 50 = 450.
+     s.hv = { i: which number, st: 1 (the hundreds), 2 (the rods), 3 (the sum and the answer) } */
+  function renderHalf(ctx) {
+    const s = ctx.s, v = s.half[s.hv.i], st = s.hv.st, h = Math.floor(v / 100), t = Math.floor(v % 100 / 10);
+    const n = Math.max(...s.half.map(x => Math.floor(x / 100))) + 1, F = 10 * U, gp = 30, Wd = Math.max(n * F + (n - 1) * gp, 1400) + 120;
+    const x0 = (Wd - ((h + 1) * F + h * gp)) / 2, y0 = 300, fs = 110;
+    const flat = (x, y) => blockSVG(s, 2, [x, y - SD, F + SD, F + SD], 'h' + x, '');
+    let g = '';
+    for (let i = 0; i < h; i++) g += flat(x0 + i * (F + gp), y0).replace(/data-p="[^"]*"/, '');
+    const x5 = x0 + h * (F + gp); let d = ''; for (let j = 1; j < 10; j++) d += `M${x5 + j * U} ${y0}v${F}M${x5} ${y0 + j * U}h${F}`;
+    g += `<rect class="b10-hf" x="${x5}" y="${y0}" width="${F}" height="${F}"/><path class="b10-hfg" d="${d}"/>`;
+    if (st >= 2) for (let k = 0; k < t; k++) g += blockSVG(s, 1, [x5 + k * U, y0 - SD, UD, F + SD], 'r' + k, '').replace(/data-p="[^"]*"/, '');
+    // the arrow (the problem's own arrow) over the halfway point
+    const ax = x5 + F / 2;
+    g += `<g class="b10-arr"><path class="l" d="M${ax} ${y0 - 260}V${y0 - 90}"/><path class="h" d="M${ax} ${y0 - 24}L${ax - 46} ${y0 - 104}H${ax + 46}Z"/></g>`;
+    // brackets: the hundreds, then the tens
+    const by = y0 + F + 30, br = (a, b) => `<path class="b10-br" d="M${a} ${by}V${by + 36}H${b}V${by}"/>`, xe = x5 - gp;
+    g += br(x0, xe) + T((x0 + xe) / 2, by + 36 + fs * 0.75, fmt(h * 100), fs, 't-ink');
+    if (st >= 2) g += br(x5, x5 + t * U) + T(x5 + t * U / 2, by + 36 + fs * 0.75, fmt(t * 10), fs, 't-ink');
+    else g += T(x5 + F / 2, by + 36 + fs * 0.75, fmt((h + 1) * 100), fs, 't-muted');
+    const H = by + 36 + fs * 1.6 + (st >= 3 ? fs * 1.9 : 0) + 40;
+    if (st >= 3) {
+      const ey = by + 36 + fs * 2.6, c = Wd / 2, A = fmt(h * 100), B = fmt(t * 10), R = fmt(v), bw = R.length * fs * 0.62 + 60;
+      const wA = A.length * fs * 0.6, wB = B.length * fs * 0.6, tot = wA + fs * 0.9 + wB + fs * 0.9 + bw, sx = c - tot / 2;
+      g += T(sx + wA / 2, ey, A, fs, 't-ink') + T(sx + wA + fs * 0.45, ey, '+', fs * 0.9, 't-muted') + T(sx + wA + fs * 0.9 + wB / 2, ey, B, fs, 't-ink') +
+        T(sx + wA + fs * 0.9 + wB + fs * 0.45, ey, '=', fs * 0.9, 't-muted') +
+        `<rect class="b10-ansb" x="${sx + tot - bw}" y="${ey - fs * 0.72}" width="${bw}" height="${fs * 1.44}" rx="22"/>` + T(sx + tot - bw / 2, ey, R, fs, 'b10-anst');
+    }
+    const G = { W: Wd, H, half: true };
+    return { svg: `<svg viewBox="0 0 ${Wd} ${H}" xmlns="${NS}" role="img" style="${lineW(ctx, { W: Wd, H })}" aria-label="${esc(fmt(h * 100))} and ${esc(fmt(t * 10))}${st >= 3 ? ' make ' + esc(fmt(v)) : ''}">${g}</svg>`, G };
   }
 
   /* ---------------- Show me (M18, Tim 11 Dec): the problem's own numbers, one move a step, ones first, the answer last.
@@ -302,6 +367,7 @@
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start); S0.col = S0.col || {}; S0.rev = S0.rev || {};
+    if (S0.half) return halfDemo(S0, P);
     const E = exps(S0);
     if (E.length > 4 || E.some(e => N(S0, 0, e) > 9 || N(S0, 1, e) > 9)) return null;
     const cfg = ctx.loaded || {};
@@ -316,7 +382,9 @@
     // the place colors: ones orange, tens green, hundreds purple (decimals: from the smallest place)
     const pc = e => DK[e - S0.lo], pcol = e => DC[e - S0.lo];
     const sp = (e, x) => pc(e) ? SP(pc(e), x) : esc(String(x));
-    const paint = (S, r, e) => { if (pcol(e)) cell(S, r, e).forEach(id => { S.col[id] = pcol(e); }); };
+    // the blocks keep their own colours in Show me (Tim, 21 Dec, the calm look: colour follows the block); the step lights
+    // its column instead. The words still colour the places
+    const paint = (S, r, e) => { void S; void r; void pcol(e); };
     if (S0.op === '+' || S0.op === '-') {
       if (B == null || S0.empty) return null;
       const R = S0.op === '+' ? A + B : A - B; if (R < 0) return null;
@@ -330,6 +398,24 @@
     if (ex) return null;                                      // a sum in the problem, but the mat shows numbers
     if (B != null) return inText(A) && inText(B) ? cmpDemo(S0, A, B, P, ans, sp, paint) : null;
     return oneDemo(S0, A, ans, txt, inText, sp, paint);
+  }
+  /* the halfway plan (the Hundred flat problem, Tim 21 Dec; sheets 44 and 45): the arrow is between two hundreds, 5 tens
+     fill half of the next flat, hundreds + 50 is the number; a second number the same way. Only when the problem's answers
+     have these numbers */
+  function halfDemo(S0, P) {
+    const L = S0.half, ans = (P.ans || []).map(Number);
+    if (ans.length && !L.every(v => ans.some(x => near(x, v)))) return null;      // "Answer: 450 · 850 (halfway between 400 and 500 ...)"
+    const steps = [];
+    L.forEach((v, i) => {
+      const h = Math.floor(v / 100), H = fmt(h * 100), N1 = fmt((h + 1) * 100), V = SP('a', fmt(v));
+      if (!i) {
+        steps.push({ say: `The arrow is between ${SP('y', H)} and ${SP('y', N1)}.<br>${h} flat${h === 1 ? '' : 's'} make${h === 1 ? 's' : ''} ${H}.`, run: S => { S.hv = { i, st: 1 }; } });
+        steps.push({ say: `It is halfway to the next flat.<br>5 tens fill half of it: half of 100 is 50.`, run: S => { S.hv = { i, st: 2 }; } });
+        steps.push({ say: `${H} + 50 = ${V}.<br>The missing number is ${V}.`, run: S => { S.hv = { i, st: 3 }; } });
+      } else steps.push({ say: `Same way: ${h} hundreds and 5 tens.<br>${H} + 50 = ${V}.`, run: S => { S.hv = { i, st: 3 }; } });
+    });
+    const eq = done => `<span class="eq-w">Missing number${L.length > 1 ? 's' : ''}:</span>` + L.map(v => TK.EQ.a(fmt(v), done)).join('');
+    return { eq, steps, hint: 'Build the number at the arrow: flats for the hundreds, rods for the tens.' };
   }
   const parts = (S, r, sp) => { const L = exps(S).filter(e => N(S, r, e)).map(e => sp ? sp(e, plural(S, e, N(S, r, e))) : plural(S, e, N(S, r, e)));
     return !L.length ? '0' : L.length < 3 ? L.join(' and ') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]; };
@@ -534,6 +620,13 @@
       if (a < b) { ctx.toast(`Not enough ${PL[e][2]}.${e < s.hi ? ` Break a ${PL[e + 1][1]}.` : ''}`); return false; }
       cell(s, 0, e).slice(a - b).forEach(i => delete s.col[i]); cell(s, 1, e).forEach(i => delete s.col[i]);
       s.r[0][e] = cell(s, 0, e).slice(0, a - b); s.r[1][e] = []; s.log.push(`${plural(s, e, a)} − ${plural(s, e, b)} = ${plural(s, e, a - b)}`);
+    },
+    // the same number on the Place value chart (Tim, 21 Dec: he likes its counters too): one small Counters button in the
+    // switch row (tk.js doSwap). The top row's number (in the halfway picture: the number at the arrow), its places
+    swap(ctx) {
+      const s = ctx.s, PVK = { 3: 'Th', 2: 'H', 1: 'T', 0: 'O', '-1': 't', '-2': 'h', '-3': 'th' };
+      const v = s.hv && s.half ? fmt(s.half[s.hv.i]) : fmtU(s, rowU(s, 0)), cols = exps(s).map(e => PVK[e]).filter(Boolean);
+      return { k: 'pvchart', label: 'Counters', ic: 'counters', title: 'Show this number with place value counters', cfg: { digits: v.replace(/,/g, '').replace('−', '-'), cols } };
     },
     // a tap acts at once (no pop-up): a "?" shows (or hides), a digit lights its blocks, Exchange ▸ exchanges, a block or a
     // column picks that column (its buttons under the picture)

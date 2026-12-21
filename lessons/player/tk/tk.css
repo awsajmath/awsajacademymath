@@ -7,8 +7,11 @@
 @font-face { font-family: Andika; src: url(../fonts/andika-700.woff) format('woff'); font-weight: 700; font-display: swap; }
 
 .wy {
-  /* base-ten pieces (Tim, 4 Dec, style A: the slides' look); the same in dark mode, like real blocks */
-  --b10-ten: #ffd21f; --b10-ten-edge: #7a5c00; --b10-one: #e8352e; --b10-one-edge: #6e1210; --b10-hun: #3d8be0; --b10-hun-edge: #123e6e;
+  /* base-ten pieces (Tim, 21 Dec, sheet 46): the old strong colours (style A, 4 Dec) with green hundreds, the green of the
+     place value counters; ones red, tens yellow, thousands blue. The grid in the dark edge colour, as the old blocks.
+     The same in dark mode, like real blocks */
+  --b10-one: #e8352e; --b10-one-gl: #6e1210; --b10-one-edge: #6e1210; --b10-ten: #ffd21f; --b10-ten-gl: #7a5c00; --b10-ten-edge: #7a5c00;
+  --b10-hun: #3f9b3a; --b10-hun-gl: #17461a; --b10-hun-edge: #17461a; --b10-th: #3d8be0; --b10-th-gl: #123e6e; --b10-th-edge: #123e6e;
   --bg: #efece5; --win: #ffffff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4;
   --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
   /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */
@@ -119,12 +122,13 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wy-note { flex: none; padding: 2px 18px 4px; color: var(--muted); font-size: calc(16px * var(--z)); min-height: 0; }
 .wy-note:empty { display: none; }
 /* A+ on a picture held by its room's height: the header stands in a column beside the picture (tk.js side, tool audit A8) */
-.wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto minmax(0, 1fr); }
-.wyt.wy-side > .wy-say { grid-column: 1; grid-row: 1; min-width: 0; font-size: calc(21px * var(--z, 1)); overflow-wrap: anywhere; padding: 8px 12px; }
+/* row 1: the switch row (Show me | Try it, the sister tool's button) when it shows; an empty row takes no room */
+.wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto auto minmax(0, 1fr); }
+.wyt.wy-side > .wy-say { grid-column: 1; grid-row: 2; min-width: 0; font-size: calc(21px * var(--z, 1)); overflow-wrap: anywhere; padding: 8px 12px; }
 .wyt.wy-side > .wy-say > * { min-width: 0; }   /* a step's words wrap in the column beside the picture */
-.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 2; padding-right: 10px; }
-.wyt.wy-side > .wy-top { grid-column: 1; grid-row: 3; border-top: 0; padding-right: 10px; }
-.wyt.wy-side > .wy-bar { grid-column: 1; grid-row: 4; align-self: start; border-radius: 0; flex-wrap: wrap; }
+.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 3; padding-right: 10px; }
+.wyt.wy-side > .wy-top { grid-column: 1; grid-row: 4; border-top: 0; padding-right: 10px; }
+.wyt.wy-side > .wy-bar { grid-column: 1; grid-row: 5; align-self: start; border-radius: 0; flex-wrap: wrap; }
 .wyt.wy-side > .wy-main { grid-column: 2; grid-row: 1 / -1; border-left: 1px solid var(--line); }
 .wyt.wy-side .wy-vals { flex-direction: column; align-items: stretch; }
 .wyt.wy-side .wy-right { margin-left: 0; }
@@ -550,6 +554,19 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wy-mode button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
 .wy-mi { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--line); background: var(--win); color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 .wy-mi .ic { width: 22px; height: 22px; }
+/* the sister tool's button (Base-ten blocks <-> Place value chart, Tim 21 Dec): one small pill in the switch row; with no
+   Show me for the problem the row holds only it, at the right */
+.wy-swap { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 56px; padding: 4px 16px 4px 12px; border-radius: 26px; border: 2px solid var(--line);
+  background: var(--win); color: var(--ink); font: 700 calc(17px * var(--z, 1)) var(--ui); cursor: pointer; white-space: nowrap; }
+.wy-swap .ic { width: 22px; height: 22px; color: var(--accent); }
+.wy-swap:hover { border-color: var(--accent); }
+.wy-mrow.wy-mrow-sw { justify-content: flex-end; min-height: 0; padding: 6px 10px 0; }
+/* controls in a column beside the picture (wy-side), Try it: the switch row wraps inside that column (the switch and the
+   sister tool's button ran over the picture) */
+.wy.wyt.wy-side:not(.wy-dmon) > .wy-mrow, .wy.wyt.wy-side.wy-hasdm:not(.wy-dmon) > .wy-mrow { grid-column: 1; grid-row: 1; min-width: 0; min-height: min-content; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 8px; padding: 6px 10px 2px 12px; }
+.wy.wyt.wy-side.wy-hasdm:not(.wy-dmon) > .wy-mrow .wy-eqn { flex: none; min-width: 0; max-width: 100%; justify-content: flex-start; }
+.wy.wyt.wy-side.wy-hasdm:not(.wy-dmon) > .wy-mrow .wy-hint { flex: none; align-self: stretch; }
+.wyt.wy-side > .wy-mrow.wy-mrow-sw { justify-content: flex-start; }
 .wyt.wy-dmon > .wy-main { gap: 14px; }
 .wy-dm { flex: none; width: calc(400px * var(--z, 1)); max-width: 42%; display: flex; flex-direction: column; gap: 12px; padding: 6px 4px 4px 0; }
 .wy-dm[hidden] { display: none; }
