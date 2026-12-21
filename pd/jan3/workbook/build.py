@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """January 3 PD participant workbook: writes workbook.html (all pages) from the content below.
-Render with render.js (A4 PDF, one PDF per guide sheet too). Screenshots: ../img/wb-*.png (taken from the current site
-by /tmp capture scripts; see README.md). Words: short plain sentences, "assessment", "instructional assistant", no em dashes."""
+Render with render.js (A4 PDF, one PDF per guide sheet too). Version 2 (21 Dec 2026): the new site. Screenshots:
+../img/v2-*.png (capture script: /tmp/pd2/cap.js) and a few older ../img/wb-*.png (paper only); onboarding guides ../img/ob-*.jpg. Words: short plain sentences, "assessment", "instructional assistant", no em dashes."""
 import os, html
 from PIL import Image
 
@@ -58,14 +58,32 @@ def talk(items):
 def notes(n, label='My notes and questions'):
     return f'<div class="notes"><div class="lab">{label}</div>' + ''.join('<div class="nl"></div>' for _ in range(n)) + '</div>'
 
+
+# ------------------------------------------------------------------------------------------------ v2 (21 Dec): the new site
+# Screenshots: ../img/v2-*.png (3200 px wide captures at 2x, so 1600 x 900 "page px"; v2-mt-tall is 1600 x 1500).
+# shotp() takes page px. Onboarding guides: ../img/ob-*.jpg (poster + checklist, captured from guides.html?print=...).
+def shotp(f, region=None, marks=(), boxes=(), w=None, cap='', style=''):
+    W, H = size(f); W, H = W / 2, H / 2
+    x0, y0, x1, y1 = region or (0, 0, W, H)
+    pc = lambda x, y: (x / W * 100, y / H * 100)
+    crop = (x0 / W * 100, y0 / H * 100, (x1 - x0) / W * 100, (y1 - y0) / H * 100)
+    mk = [(n,) + pc(x, y) for n, x, y in marks]
+    bx = [pc(a, b) + ((c - a) / W * 100, (d - b) / H * 100) for a, b, c, d in boxes]
+    return shot(f, crop, mk, bx, w=w, cap=cap, style=style)
+
 PAGES = []
-def page(body, pid='', cls='', foot=True):
-    PAGES.append((pid, cls, body, foot))
+def page(body, pid='', cls='', foot=True, g=''):
+    PAGES.append((pid, cls, body, foot, g))
 
 def head(part, title, sub, sq=None, h2=None):
     h = f'<div class="kick">{part}</div><h1>{title}</h1><p class="sub">{sub}</p><hr class="rule">'
     if h2: h += f'<h2><span class="sq">{sq}</span>{h2}</h2>'
     return h
+def rq(req): return f'<span class="rq{" req" if req else ""}">{"Required" if req else "Suggested"}</span>'
+
+# page numbers used in the text (checked against PAGES at the end)
+PG = dict(p1=3, p2=4, p3=6, p4=7, p5=8, p6=9, p7=12, p8=14, p9=14, guides=15, gassess=15, ggroups=17, gunits=19,
+          glesson=21, gplayer=22, gtools=23, grun=24, gteach=25, gstart=26, answers=27, exit=28)
 
 # ------------------------------------------------------------------------------------------------ cover
 page('''<div class="kick">Awsaj Academy · Professional learning · 2026-27</div>
@@ -76,146 +94,155 @@ page('''<div class="kick">Awsaj Academy · Professional learning · 2026-27</div
 <div class="fields"><div>NAME</div><div>GRADES I TEACH</div><div>ROLE</div></div>''', 'cover', 'cover', foot=False)
 
 # ------------------------------------------------------------------------------------------------ today
-AG = [('1', 'The curriculum', 'The site, Today, log in from Ma3loomat', '5', 3),
-      ('2', 'Pathways', 'Grade level and intervention. Sort the students', '10', 4),
-      ('3', 'Assessments', 'The strand assessment and four more kinds', '15', 6),
-      ('4', 'Lesson structure', 'Five parts and the extras. Find it race', '12 + 3', 7),
-      ('5', 'How to teach a lesson', 'Watch, spot it, try it', '10', 8),
-      ('6', 'The player', 'The screen you teach from', '10', 9),
-      ('7', 'Tools', 'Six tools, one try each', '12', 10),
-      ('8', 'Groups + Progress', 'Your class set-up. The Progress page', '8', 12),
-      ('9', 'Feedback + close', 'Send one note. Exit ticket', '5', 13)]
+AG = [('1', 'The curriculum', 'Why we built it. The site. Log in from Ma3loomat', '10', PG['p1']),
+      ('2', 'Pathways', 'Grade level and Intervention. Deciding on groups. Sort the students', '9', PG['p2']),
+      ('3', 'Assessments', 'The strand assessment. Required and suggested', '12', PG['p3']),
+      ('4', 'Lesson structure', 'Five parts and the extras. Your questions', '11 + 3', PG['p4']),
+      ('5', 'How to teach a lesson', 'Watch, spot it, try it', '9', PG['p5']),
+      ('6', 'The player and tools', 'The screen you teach from. Six tools, one try each', '12', PG['p6']),
+      ('7', 'Groups and My Teaching', 'Make your groups on your laptop. My Teaching', '12', PG['p7']),
+      ('8', 'Number Fluency', '2 minutes a day. Try one drill', '6', PG['p8']),
+      ('9', 'Feedback and close', 'Send one note. Exit ticket', '6', PG['p9'])]
+SEP = '<tr><td colspan="4" style="background:#FBF7EF;font:600 10px JetBrains Mono;letter-spacing:.14em;color:var(--ink3)">{}</td></tr>'
 rows = ''.join(f'<tr><td>{m(n)}</td><td><b>{t}</b><br><span style="color:var(--ink3)">{d}</span></td><td class="mono">{mi} min</td><td class="mono">p. {pg}</td></tr>'
-               + ('<tr><td colspan="4" style="background:#FBF7EF;font:600 10px JetBrains Mono;letter-spacing:.14em;color:var(--ink3)">LUNCH · THEN SESSION 2: HANDS-ON, ON THE SITE</td></tr>' if n == '4' else '')
+               + (SEP.format('LUNCH · THEN SESSION 2 · 45 MINUTES · HANDS-ON, ON THE SITE') if n == '4' else '')
                for n, t, d, mi, pg in AG)
 page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, with paper on the table. Session 2 is hands-on, on the site, in pairs.') + f'''
 <table><tr><th></th><th>Part</th><th>Time</th><th>Page</th></tr>
-<tr><td colspan="4" style="background:#FBF7EF;font:600 10px JetBrains Mono;letter-spacing:.14em;color:var(--ink3)">SESSION 1 · 45 MINUTES · THE BIG PICTURE</td></tr>{rows}</table>
+{SEP.format('SESSION 1 · 45 MINUTES · THE BIG PICTURE')}{rows}</table>
 <div class="cols">
 <div><div class="lab">How this workbook works</div>
 <ul class="onscreen">
 <li>{m(1)}<span><b>Blue circles on a picture</b> match the list "On the screen" beside it.</span></li>
-<li><span class="m" style="background:var(--ink);border-radius:5px">G</span><span><b>Guess first or True or false</b> opens each part. Vote, then we check on the site.</span></li>
+<li><span class="m" style="background:var(--ink);border-radius:5px">G</span><span><b>Guess first or True or false</b> opens most parts. Vote, then we check on the site.</span></li>
 <li>{m(1)}<span><b>Find it race</b> tasks have a blue number and lines to write on. Do them with your partner. They match the races on the screen.</span></li>
 </ul>
-{tip('The answers are on page 23. Try first, then check.')}
+{tip(f'The answers are on page {PG["answers"]}. Try first, then check.')}
 </div>
 <div><div class="lab">Work with your partner</div>
-<p>Sit with your own instructional assistant (IA) at your grade table. One laptop for the two of you is fine.</p>
-<p>The guide sheets (pages 14 to 22) are for later. Keep them by your desk.</p>
+<p>Sit with your own instructional assistant at your grade table. One laptop for the two of you is fine.</p>
+<p>The guide sheets (pages {PG["guides"]} to {PG["gstart"]}) are for later. Keep them by your desk. Three of them are the site's own Guides: a poster and a checklist each.</p>
 <p>The last page is your exit ticket. Tear it off and hand it in at the door.</p>
 <div class="lab">In your pack</div>
-<p>This workbook · one shared lesson, Grade 3 Week 15: Understand the denominators of unit fractions (student sheet, plus the teacher wording for the I Do and We Do; the header says Grade 2 because Grades 2 and 3 share it) · the Measurement strand assessment, Form A.</p>
+<p>This workbook · one shared lesson, Grade 3: Understand the denominators of unit fractions (student sheet, plus the teacher wording for the I Do and We Do; the header says Grade 2 because Grades 2 and 3 share it) · the Measurement strand assessment, Form A.</p>
 </div></div>''', 'agenda')
 
-# ------------------------------------------------------------------------------------------------ part 1
-page(head('Part 1 · The curriculum', 'The Awsaj site and <i>Today</i>',
-          'Every lesson for PK4 to Grade 5 is on one site. Today opens on your lesson for this week.') +
+# ------------------------------------------------------------------------------------------------ part 1 (page 3: the deck says "workbook, page 3")
+page(head('Part 1 · The curriculum', 'One site, <i>everything in one place</i>',
+          'Every lesson, sheet and assessment for PK4 to Grade 5 is on one site. Home opens on your groups and their lessons.') +
      talk(['What do <b>you</b> want from a math curriculum?', 'What gets in the way of teaching math well here at Awsaj?', 'What do your students need most in math?']) +
-     '<div style="display:grid;grid-template-columns:58% 1fr;gap:13px;align-items:start">' +
-     shot('wb-today.png', (0, 0, 82, 88), [(1, 26.4, 10.4), (2, 61.0, 10.4), (3, 11.8, 31.6), (4, 40.6, 31.6), (5, 68.6, 32.0), (6, 11.0, 74.6), (7, 35.6, 23.4)]) +
+     '<div style="display:grid;grid-template-columns:60% 1fr;gap:12px;align-items:start">' +
+     shotp('v2-home.png', (0, 0, 1600, 900), [(1, 184, 34), (2, 30, 109), (3, 30, 232), (4, 30, 532), (5, 30, 748), (6, 1340, 108)]) +
      '<div><div class="lab" style="margin-top:0">On the screen</div>' +
-     onscreen([(1, 'Grades', 'PK4 to Grade 5. Each grade has its own color.'),
-               (2, 'Two pathways', 'Grade level, or Intervention.'),
-               (3, 'Teach', 'Opens today\'s lesson in the player.'),
-               (4, 'Parts and Stations', 'The lesson parts, and the station rotation.'),
-               (5, 'Print today\'s pack', 'Warm-up, sheet, exit ticket and homework in one PDF.'),
-               (6, 'This week', 'Every lesson this week, in order.'),
-               (7, 'Week chip', 'Week 15, lesson 1 of 4.')]) + '</div></div>' +
-     '<div class="cols"><div><div class="lab" style="margin-top:0">What it is</div><p>The site has every lesson, sheet and assessment. It follows the school calendar: this is Week 15.</p>'
-     '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>Type your name. Tap the grades you teach.</li><li>Today shows this week\'s lessons. Tap <b>Teach</b>.</li></ol>' +
-     tip('Your set-up stays on this device. There is no student data on the site.') +
-     why('One site, one calendar: every class in a grade teaches the same week.') + TRIED + '</div>'
+     onscreen([(1, 'Top bar', 'My Teaching, Assessments, Number Fluency, the Grade level | Intervention switch, the grade pills, More.'),
+               (2, 'Your path', 'Six steps, from set-up to assessments.'),
+               (3, 'Current groups', 'Today\'s lesson for each group: PDF or Slides.'),
+               (4, 'Upcoming assessment', 'Required or Suggested, with its day and the Paper.'),
+               (5, 'Lessons', 'Both pathways: grade cards and 8 strand cards.'),
+               (6, 'Guides and How this works', 'Three short guides, and a tour of each page.')]) + '</div></div>' +
+     '<div class="cols"><div><div class="lab" style="margin-top:0">What it is</div><p>The site follows the school calendar: this is Week 15. Each grade has its own color.</p>'
+     '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>First time? Your path step 1, <b>Who you are</b>: type your name, tap your grades. No password.</li><li>Tap a grade pill in the top bar to open that grade.</li></ol>' +
+     tip('Your set-up stays on this computer. There is no student data on the site.') + TRIED + '</div>'
      '<div class="ph"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px"><b style="font-size:13.5px">Log in from Ma3loomat</b></div>'
      '<ol style="margin-top:5px;font-size:12px"><li>Sign in to your school Google account.</li><li>Open Ma3loomat, Elementary:<br><b style="font-size:11px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b></li><li>Top menu: <b>Elementary</b>, then <b>Elementary Math</b>. Our site opens inside Ma3loomat.</li></ol><img src="../img/ma3loomat.png" style="width:100%;border:1px solid var(--line2);border-radius:5px;display:block;margin-top:6px" alt=""></div></div>' +
-     find(1, 'Find it race. Open your grade. Find the unit you teach this week. Write its name. Then find your first lesson.', 'RACE · 2 MIN') + notes(3), 'p1')
+     find(1, 'Find it race. Open a grade you teach (the grade pills in the top bar). Find the unit you teach this week. Write its name.', 'RACE · 2 MIN') + notes(2), 'p1')
 
 # ------------------------------------------------------------------------------------------------ part 2 (a)
 page(head('Part 2 · Pathways', 'Two pathways',
-          'Every student is on the grade level pathway or the intervention pathway. The switch is in the top bar.') +
+          'Every group is on the Grade level pathway or the Intervention pathway. The Grade level | Intervention switch is in the top bar.') +
      guess('How many strands does the Intervention pathway have?', [('A', '4 strands'), ('B', '8 strands'), ('C', '12 strands')]) +
      '<h2><span class="sq">A</span>Grade level pathway</h2>' +
-     shot('wb-grade1.png', (0, 0, 100, 34), [(1, 66.0, 5.4)]) + '<div style="height:5px"></div>' + shot('wb-grade1.png', (0, 76, 100, 24), [(2, 21.0, 88.6), (3, 40.6, 88.6), (4, 60.8, 88.6)]) +
+     shotp('v2-grade3.png', (150, 112, 1450, 655), [(1, 1150, 152), (2, 885, 222), (3, 240, 330), (4, 825, 576)]) +
      '<div class="cols" style="margin-top:6px"><div>' +
-     onscreen([(1, 'This week', 'The domain you teach now. Grade 1: Measurement and Data.'),
-               (2, 'Standard', 'Every lesson. About 4 new lessons a week.'),
-               (3, 'Priority', 'About 3 new lessons a week.'),
-               (4, 'Essential', 'About 2 new lessons a week.')]) +
-     '<p style="margin-top:4px">All three paces finish the domain together. A class or group can move up or down when it needs to.</p></div><div>'
+     onscreen([(1, 'Pacing', 'Standard: every lesson, about 3 to 4 a week. Priority: a shorter path, about 3. Essential: the shortest path, about 2 to 3.'),
+               (2, 'Countdown', 'School days before the domain assessment.'),
+               (3, 'Teach | Plan the year', 'The lessons, or the whole year at a glance.'),
+               (4, 'This week', 'The year strip. The unit you teach now is marked.')]) +
+     '<p style="margin-top:4px">All three paces finish each domain together.</p></div><div>'
      '<h2 style="margin-top:0"><span class="sq">B</span>Intervention pathway</h2>' +
-     shot('wb-int.png', (0, 8, 62, 54), [(5, 1.6, 10.2), (6, 51.0, 10.2), (6, 1.6, 55.6)], boxes=[(50.3, 11.1, 11.4, 15.2)]) +
-     onscreen([(5, '8 strands', 'Counting and Place Value to Operations and Algebra.'),
-               (6, 'A ladder', 'One rung for each grade, PK4 to Grade 5. The strand assessment shows where a student starts.')]) +
-     '<p>An intervention group ends when that topic ends in the grade calendar.</p></div></div>' +
-     tip('Switch pathways with the two buttons at the top of every page.') +
-     why('Students who need more time get the same domain, with fewer new steps.') + TRIED +
-     find(2, 'Find it race. Open the Intervention pathway. Find the Fractions strand. How many critical lessons does it have?', 'RACE · 2 MIN'), 'p2')
+     shotp('v2-home-start.png', (45, 672, 612, 805), [(5, 64, 690)]) +
+     onscreen([(5, '8 strands', 'Counting and Place Value to Operations and Algebra. Each one has steps from PK4 to Grade 5, a short path and a full path.')]) +
+     '<p>The strand assessment shows each student\'s starting grade. An Intervention group is taught until the grade level group finishes its domain. Then everyone retakes the strand assessment.</p></div></div>' +
+     why('Students who need more time get the same domain, with fewer new lessons.') + TRIED +
+     find(2, 'Find it race. Find the Intervention pathway. Find the Fractions strand. How many lessons are in its short path?', 'RACE · 2 MIN'), 'p2')
 
 # ------------------------------------------------------------------------------------------------ part 2 (b)
 SORT = [('Amal, Grade 4', 'On grade level. Finishes work fast.'),
-        ('Yousef, Grade 3', 'New to English. Understands the math with pictures.'),
-        ('Noor, Grade 5', 'Strand assessment: secure only at Grade 2 in fractions. Cannot do the Grade 5 fractions work, even with help.'),
-        ('Hamad, Grade 2', 'Needs extra time. Keeps up with support from the IA.')]
-cards = ''.join(f'<div class="sort"><h4>{n}</h4><p style="margin:2px 0 0">{d}</p><div class="opts"><span>Whole group</span><span>Standard</span><span>Priority</span><span>Essential</span><span>Intervention group</span></div><div class="wl" style="margin:6px 0 0"></div></div>' for n, d in SORT)
-page(head('Part 2 · Pathways', 'Which pathway? <i>Sort the students</i>',
-          'Four made-up students. Circle your choice for each. Then compare with your table.') +
+        ('Yousef, Grade 3', 'New to English. Understands with pictures.'),
+        ('Noor, Grade 5', 'Strand assessment: Grade 2 in fractions. Cannot do the Grade 5 fraction lessons, even with help.'),
+        ('Hamad, Grade 5', 'Strand assessment: Grade 3 in fractions. Keeps up in Grade 5 lessons with help.')]
+cards = ''.join(f'<div class="sort"><h4>{n}</h4><p style="margin:2px 0 0">{d}</p><div class="opts"><span>Standard pace</span><span>Shorter pace</span><span>Intervention group</span></div><div class="wl" style="margin:6px 0 0"></div></div>' for n, d in SORT)
+page(head('Part 2 · Pathways', 'Deciding on groups, <i>then sort the students</i>',
+          'Give the strand assessment first. Then look at your class as a whole.') +
+     '<div class="msg"><div class="lab" style="color:#F4C76A;margin-top:0">Deciding on groups</div>'
+     '<ol style="margin:0 0 4px">'
+     '<li>Give the <b>strand assessment</b> first.</li>'
+     '<li>Look for <b>natural groups</b>. Think about <b>class dynamics</b>.</li>'
+     '<li><b>1 to 3 groups</b> is generally best. Whole class is fine when it works. Groups and pathways can change any time.</li></ol>'
+     '<p style="margin:0"><b>Intervention is a good fit</b> for students more than 2 years behind <b>and</b> who cannot access the grade level curriculum. Low but can access it? Generally stay on grade level.</p></div>'
+     '<h2 style="margin-top:10px"><span class="sq">S</span>Sort the students</h2><p class="sub" style="margin-top:-3px">Four made-up students. Circle one for each. Then compare with your table.</p>' +
      f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:9px">{cards}</div>' +
-     '<div class="msg" style="margin-top:10px"><div class="lab" style="color:#F4C76A;margin-top:0">How we decide</div>'
-     '<ul style="margin:0">'
-     '<li>We weigh <b>strand assessment results</b> together with your <b>class dynamics</b>.</li>'
-     '<li>The site gives <b>recommendations</b>. You make the call: <b>teacher judgement</b>.</li>'
-     '<li>Start a new group <b>only if</b> students are low <b>and</b> cannot access the curriculum at that pathway level.</li></ul></div>' +
-     '<div class="cols"><div><div class="lab">Where to set it</div><p>Today, then <b>change</b>, opens <b>My class</b>. Pick the pacing for your class. Add an intervention group there if you have one (Part 8).</p></div>'
-     '<div>' + tip('Language is not a math gap. An English learner with grade level math stays in the whole group, with the ELL supports.') + '</div></div>' +
-     '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Turn and talk.</b> A student in your class is two grades behind in fractions. Which pathway, and why?</div><div class="tag">PAIRS · 3 MIN</div></div>' + lines(2) + '</div>' +
-     notes(4), 'p2b')
+     '<div class="cols"><div><div class="lab">Where to set it</div><p>Home, Your path step 4: <b>Make 1 to 3 groups and choose pathways</b>. Later: My Teaching, <b>My groups</b>. You do this in Part 7.</p></div>'
+     '<div>' + tip('Language is not a math gap. An English learner with grade level math stays on grade level, with the ELL supports.') + '</div></div>' +
+     '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Turn and talk</b> (end of Part 4). A student in your class is two grades behind in fractions. Which pathway, and why?</div><div class="tag">PAIRS · 3 MIN</div></div>' + lines(2) + '</div>' +
+     notes(3), 'p2b')
 
 # ------------------------------------------------------------------------------------------------ part 3
-AS = [('wb-as-unit.png', 1, 'Unit assessment', 'Pre on the unit\'s first day. Post on its last day. One version for each pace.'),
-      ('wb-as-quiz.png', 2, 'Weekly quiz', 'End of each week. About 5 questions. You read every question aloud.'),
-      ('wb-as-rung.png', 3, 'Rung assessment', 'Intervention. "Step check" Before on the first day of a rung, After on the last day.'),
-      ('wb-as-domain.png', 4, 'Domain assessment', 'Day 1 of a domain (pre) and the end of the domain (post).')]
-th = ''.join(f'<figure><img src="../img/{f}" alt=""><figcaption><b>{m(n)}{t}</b>{d}</figcaption></figure>' for f, n, t, d in AS)
-page(head('Part 3 · Assessments', 'Five kinds of assessment',
-          'All are on the site, ready to print, each with a key. Real Grade 1 Measurement examples.') +
+AS = [('wb-as-unit.png', 1, 'Unit assessment', False, 'Pre and post. One for each pace.'),
+      ('wb-as-quiz.png', 2, 'Weekly quiz', False, 'Every week, on the review day. 5 questions.'),
+      ('wb-as-rung.png', 3, 'Step check', False, 'Intervention. Before and after a step.'),
+      ('wb-as-domain.png', 4, 'Domain assessment', True, 'End of each domain. All paces.')]
+th = ''.join(f'<figure><img src="../img/{f}" alt=""><figcaption><b>{m(n)}{t}</b>{rq(r)} {d}</figcaption></figure>' for f, n, t, r, d in AS)
+page(head('Part 3 · Assessments', 'When to <i>assess</i>',
+          'Two assessments are required. The rest are suggested: use what helps. All are on the site with the paper and a key.') +
      guess('How long is a weekly quiz?', [('A', '2 questions'), ('B', 'about 5 questions'), ('C', '20 questions')]) +
-     '<div style="display:grid;grid-template-columns:44mm 1fr;gap:12px;align-items:start">'
+     '<div style="display:grid;grid-template-columns:40mm 1fr;gap:12px;align-items:start">'
      '<div><img src="../img/wb-as-strand.png" style="width:100%;border:1px solid var(--line2);border-radius:5px;display:block" alt="">'
-     '<p class="cap" style="font-size:11.5px;color:var(--ink)"><b>5 The strand assessment</b> (you hold Form A). The site calls it the <b>Strand placement test</b>.</p></div>'
+     '<p class="cap" style="font-size:11.5px;color:var(--ink)"><b>5 The strand assessment.</b> You hold Measurement, Form A.</p></div>'
      '<div><div class="lab" style="margin-top:0">The strand assessment</div><ul>'
-     '<li>Day 1 of each domain. Optional again after the domain exam. Form A or Form B.</li><li>PK4 to Grade 5 on one paper: 3 questions for each grade.</li>'
-     '<li>The result shows the grade where each student starts.</li><li>Every student in a grade takes it at the same time.</li></ul>'
-     '<div class="lab">Where to find them</div>' +
-     shot('wb-g1w15.png', (0, 0, 100, 61), [(4, 13.0, 12.5), (5, 13.0, 44.8), (1, 55.5, 44.8)]) +
-     '<p class="cap">Grade 1, Week 15 on the Lessons tab: domain (4), strand (5) and unit (1) assessments. Each has Print and Key. The weekly quiz is at the end of the week.</p></div></div>'
-     f'<div class="thumbs" style="margin-top:8px">{th}</div>' +
-     '<div class="cols" style="margin-top:4px"><div>' + tip('Today and This week list the assessments due for your class. Press Mark given after you give one.') + '</div><div>' +
-     why('Small, regular checks show who needs re-teaching before the domain assessment.') + TRIED + '</div></div>' +
+     '<li>One strand, PK4 to Grade 5 on one paper: 3 questions for each grade.</li>'
+     '<li><b>Required</b> before a strand is first taught (often day 1 of a domain).</li>'
+     '<li>Again after the domain assessment if you want (suggested).</li>'
+     '<li>The result, with your class dynamics, helps you make groups.</li></ul>'
+     '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px">'
+     '<div class="gsec" style="margin:0;border-color:var(--ink);background:#FBF7EF"><h3>' + rq(True) + 'Two each domain</h3><p style="margin:0">The <b>strand assessment</b> before a strand is first taught. The <b>domain assessment</b> at the end of each domain.</p></div>'
+     '<div class="gsec" style="margin:0"><h3>' + rq(False) + 'Use what helps</h3><p style="margin:0">Unit pre and post assessments, weekly quizzes, the strand assessment again, step checks. Skip any of them.</p></div></div>'
+     '<p style="margin-top:5px"><b>Every assessment has its own day.</b> It does not count as a lesson day.</p></div></div>'
+     f'<div class="thumbs" style="margin-top:6px">{th}</div>'
+     '<div style="display:grid;grid-template-columns:76mm 1fr;gap:12px;margin-top:6px;align-items:start">' +
+     shotp('v2-assess.png', (305, 262, 1265, 830), [(1, 325, 294), (2, 325, 347), (3, 325, 405), (4, 325, 702)]) +
+     '<div>' + onscreen([(1, 'Rule', 'Required: the strand assessment and the domain assessment.'),
+                         (2, 'Assessment names', 'Every name on one list.'),
+                         (3, 'One page per grade', 'Every grade level assessment, in order.'),
+                         (4, 'One page per strand', 'Below: the Intervention pathway.')]) +
+     tip('Home and My Teaching show each group\'s <b>Upcoming assessment</b>: Print Paper, Show On the board, Check Key. Then press <b>Mark given</b>.') + '</div></div>' +
      find(3, 'Find it race. On your printed strand assessment: find the first Grade 2 question. What is its number?', 'RACE · 2 MIN'), 'p3')
 
 # ------------------------------------------------------------------------------------------------ part 4
-PARTS = [('Warm-up', '#D9731A', 'Review and the Check: "what do I already know?"'),
-         ('I Do', '#1F5FA8', 'You show. Students watch, then write it with you.'),
-         ('We Do', '#2E7D32', 'We solve together. Partners help.'),
-         ('You Do', '#C0392B', 'Students work alone. ★ start, ★★ next, ★★★ challenge.'),
-         ('Exit', '#4A4F5A', 'The last check. Every student, every day.')]
+PARTS = [('Warm-up', '#D9731A', 'Review. What do we already know?'),
+         ('I Do', '#1F5FA8', 'I show. Students watch and echo.'),
+         ('We Do', '#2E7D32', 'We do it together.'),
+         ('You Do', '#C0392B', 'Students do it on their own.'),
+         ('Exit', '#4A4F5A', 'Exit ticket. Did we get it?')]
 pb = ''.join(f'<div style="background:{c}">{n}<small>{d}</small></div>' for n, c, d in PARTS)
 page(head('Part 4 · Lesson structure', 'Five parts, <i>every lesson</i>',
           'Every lesson in every grade has the same five parts, in the same order. Then the extras.') +
-     truefalse(['Students do the You Do on their own.', 'Extra Practice is a part every student must do.', 'The Warm-up teaches the new idea.']) +
+     truefalse(['Students do the You Do on their own.', 'Every student does the Extra Practice.', 'The Warm-up teaches the new idea.']) +
      f'<div class="partbarv">{pb}</div>' +
-     shot('wb-player.png', (0, 0, 100, 15), [(1, 15.6, 9.0), (2, 73.9, 9.0), (3, 90.0, 7.5), (4, 85.0, 2.0), (5, 72.4, 2.0)]) +
-     '<div class="cols"><div><div class="lab">What it is</div><p>The part bar shows the five parts with one dot for each slide. The printed student sheet has the same parts.</p>'
-     '<div class="lab">How to use it</div><ol><li>Tap a part name to jump to it.</li><li>Teach in order. Do not skip the Exit.</li><li>The timer chip shows the minutes for each part.</li></ol>'
+     shotp('v2-player.png', (0, 56, 860, 136), [(1, 75, 118), (2, 745, 118)]) + '<div style="height:4px"></div>' + shotp('v2-player.png', (740, 56, 1600, 136), [(3, 1000, 118), (4, 1200, 118), (5, 1394, 118), (6, 1490, 118)]) +
+     '<div class="cols"><div><div class="lab">What it is</div><p>The <b>lesson parts row</b> shows the five parts, with one dot for each slide. The printed student sheet has the same parts.</p>'
+     '<div class="lab">How to use it</div><ol><li>Tap a part name to jump to it.</li><li>Teach in order. Keep the Exit, every day.</li><li>The Lesson clock shows the minutes for the part you are on.</li></ol>'
      '<table style="margin-top:4px"><tr><th>Grade</th><th>Warm</th><th>I</th><th>We</th><th>You</th><th>Exit</th></tr>'
      '<tr><td>PK4</td><td>4</td><td>5</td><td>7</td><td>6</td><td>3</td></tr><tr><td>K</td><td>5</td><td>6</td><td>8</td><td>8</td><td>3</td></tr>'
      '<tr><td>1-2</td><td>5</td><td>8</td><td>10</td><td>12</td><td>5</td></tr><tr><td>3-5</td><td>5</td><td>10</td><td>10</td><td>15</td><td>5</td></tr></table>'
-     '<p class="cap">Minutes for each part (the player\'s plan; you can change it).</p></div><div><div class="lab">On the screen</div>' +
-     onscreen([(1, 'Part bar', 'Warm-up, I Do, We Do, You Do, Exit.'),
-               (2, 'Extra Practice', 'More problems for early finishers or another day.'),
+     '<p class="cap">Minutes for each part (the Lesson clock\'s plan; you can change it).</p></div><div><div class="lab">On the screen</div>' +
+     onscreen([(1, 'Lesson parts row', 'Warm-up, I Do, We Do, You Do, Exit.'),
+               (2, 'Extra Practice', 'More problems, after the Exit. For early finishers or another day.'),
                (3, 'Homework', 'Its own slides and a sheet to take home.'),
-               (4, 'Resources', 'More resources: White Rose files, Twinkl, IXL, PD videos.'),
-               (5, 'Timer chip', 'The part now, and its minutes.')]) +
+               (4, 'Finish lesson', 'Marks the lesson Taught for your group.'),
+               (5, 'Stations timer', 'Groups rotate on a timer.'),
+               (6, 'Lesson clock', 'The part you are on, and its minutes.')]) +
+     '<p><b>More resources</b> (Resources, top bar): White Rose files, pre-teach, Twinkl, MW4K, IXL.</p>' +
      tip('The same order every day. Students know what comes next.') +
      why('A steady routine lowers the load for ELL and SPED students.') + TRIED + '</div></div>' +
      '<div class="find"><div class="fh">' + m(4) + '<div class="ft"><b>Find it race</b> on your printed lesson. First pair to finish stands up.</div><div class="tag">RACE · 2 MIN</div></div>'
@@ -242,132 +269,136 @@ page(head('Part 5 · How to teach a lesson', 'Watch, <i>spot it</i>, try it',
      tip('On the screen the Guide shows the same words: Say, Ask, Look for. You do not need the paper while you teach.') +
      why('Short, same-every-time teacher talk keeps the math clear for English learners.') + TRIED + '</div></div>' +
      find(5, 'Find it race. On your printed teacher wording: find the first SAY line in the We Do. Read it to your partner. Write it here.', 'RACE · 2 MIN', nl=2) +
-     '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Try it.</b> One pair at each table teaches the next We Do. One partner says, one partner asks. The table is the class.</div><div class="tag">PAIRS · 4 MIN</div></div></div>' +
+     '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Try it.</b> One pair at each table teaches the next We Do. One partner says, one partner asks. The table is the class.</div><div class="tag">PAIRS · 3 MIN</div></div></div>' +
      notes(3), 'p5')
 
-# ------------------------------------------------------------------------------------------------ part 6
-page(head('Part 6 · The player', 'The lesson player',
+# ------------------------------------------------------------------------------------------------ part 6 (player)
+page(head('Part 6 · The player and tools', 'The lesson player',
           'The page you teach from on the board. Every lesson in every grade looks the same.') +
      truefalse(['The Guide changes with every slide.', 'The Support tab is for students to read.', 'You can write on the slide with the pen.']) +
-     shot('wb-player.png', (0, 0, 100, 100), [(1, 44.0, 10.6), (2, 4.3, 30.0), (3, 71.2, 13.0), (4, 81.5, 13.0), (5, 82.4, 3.6), (6, 47.0, 94.2), (7, 90.3, 86.8)]) +
+     shotp('v2-player.png', None, [(1, 232, 36), (2, 838, 36), (3, 40, 98), (4, 1228, 100), (5, 36, 168), (6, 1165, 152), (7, 1345, 36), (8, 262, 872)]) +
      '<div class="cols"><div><div class="lab">What it is</div><p>The slide is big on the left. The Guide on the right tells you what to say for this problem.</p>'
-     '<div class="lab">How to use it</div><ol><li>On Today, tap <b>Teach</b>.</li><li>Use <b>Next</b> (or the arrow key) to move one slide.</li><li>Read the Guide as you teach.</li><li>Tap <b>Show answer</b> (A) after students try.</li></ol>' + tip('Keep the Guide open. It changes with every slide.') + why('The same screen every day means less to learn and more time to teach.') + TRIED + '</div><div><div class="lab">On the screen</div>' +
-     onscreen([(1, 'Part bar', 'One dot for each slide.'),
-               (2, 'Pen rail', 'Pointer, pen, Magic pen, board, zoom, undo. Slides or PDF.'),
-               (3, 'Guide', 'Best tools, then Say, Ask, Look for.'),
-               (4, 'Support', 'Concrete/visual, ELL, Tier 2-3, No writing access.'),
-               (5, 'Resources and Print', 'More files. Sheets and teacher wording.'),
-               (6, 'Lesson map', 'Every lesson in the unit. The ring is this lesson.'),
-               (7, 'Bottom bar', 'Back, Next, Clear, Show answer, More.')]) + '</div></div>' +
-     find(6, 'Find it race. In your own lesson: find the lesson timer. How many minutes is one lesson?', 'RACE · 2 MIN'), 'p6')
+     '<div class="lab">How to use it</div><ol><li>On Home or My Teaching, tap <b>Slides</b> for today\'s lesson.</li><li>Use <b>Next</b> (or the arrow key) to move one slide.</li><li>Read the Guide as you teach.</li><li>Tap <b>Show answer</b> after students try.</li><li>At the end, tap <b>Finish lesson</b>.</li></ol>'
+     '<p>The first time you open a lesson, a 4-step tour shows the screen.</p>' + why('The same screen every day means less to learn and more time to teach.') + TRIED + '</div><div><div class="lab">On the screen</div>' +
+     onscreen([(1, 'Lesson | Number Fluency', 'Switch any time. Both keep their place.'),
+               (2, 'Slides · PDF · Both', 'The slides, the student sheet, or both side by side.'),
+               (3, 'Lesson parts row', 'Warm-up to Exit, then the extras.'),
+               (4, 'Finish lesson', 'Marks it Taught for your group in My Teaching.'),
+               (5, 'Pens (left rail)', 'Pointer, Pen, Magic, Board, Zoom, Focus, Undo, Redo, Full screen.'),
+               (6, 'Guide and Support', 'What to say, Best tools, and the supports.'),
+               (7, 'How this works', 'A map of every button. More: Looks, Print, Settings, Feedback.'),
+               (8, 'Bottom bar', 'Unit button, Back, Next, Clear, Show answer.')]) + '</div></div>' +
+     find(6, 'Find it race. In your own lesson: find the Lesson clock. How many minutes is one lesson?', 'RACE · 2 MIN'), 'p6')
 
-# ------------------------------------------------------------------------------------------------ part 7 (two pages)
+# ------------------------------------------------------------------------------------------------ part 6 (tools, two pages)
 def tool(n, name, what, tryit, img):
     return (f'<div class="tool"><div>{img}</div><div><h3>{m(n)}{name}</h3><p>{what}</p>'
             f'<p class="try">Try it: {tryit}</p><div class="wl"></div><div class="tried" style="margin-top:5px"><i></i>Done</div></div></div>')
-page(head('Part 7 · Tools', 'Six tools, <i>one try each</i>',
-          'Tim shows a tool on the board. You try it in your own lesson. About 2 minutes each. There are many more features than we can show today: as you teach, experiment and try a new one each week.') +
-     guess('With 3 groups, how long is each Stations timer round?', [('A', '10 minutes'), ('B', '15 minutes'), ('C', '20 minutes')]) +
-     tool(1, 'Best tools', 'The 3 tools picked for this problem, at the top of the Guide. One tap opens the tool, already set up.',
+page(head('Part 6 · The player and tools', 'Six tools, <i>one try each</i>',
+          'Tim shows a tool on the board. You try it in your own lesson. About 2 minutes each. There are many more features than we can show today: as you teach, try one new button each week.') +
+     tool(1, 'Best tools', 'The tools picked for this problem, at the top of the Guide. One tap opens the tool, already set up.',
           'open Best tool 1 on a We Do problem. What opened?',
-          shot('wb-best.png', (0, 8, 100, 50), [(1, 69.5, 38.5)], boxes=[(71.3, 35.5, 23.0, 7.2)])) +
-     tool(2, 'Steps (Show me)', 'Tap the <b>+</b> at the corner of a problem, then <b>Show me</b>. It walks the problem one step at a time. Easier, Same and Harder make a new problem.',
-          'play Steps on a We Do problem. How many steps?',
-          shot('wb-steps.png', (2, 12, 66, 62), [(2, 5.0, 66.0)])) +
-     tool(3, 'Pen and Magic color', 'The pen writes on the slide. The Magic pen colors a part of a picture, a number, a box or a word with one tap.',
-          'color one part of a picture with the Magic pen. Then undo.',
-          shot('wb-magic.png', (0, 13, 70, 62), [(3, 3.6, 27.0)])) +
+          shotp('v2-wedo.png', (1150, 255, 1600, 568), [(1, 1168, 300)])) +
+     tool(2, 'Steps', 'In the Guide, under STEPS. Tap the arrows: it walks the problem one step at a time.',
+          'tap the arrows. How many steps?',
+          shotp('v2-steps.png', (1160, 395, 1600, 707), [(2, 1340, 457)])) +
+     tool(3, 'Pen and Magic', 'On the left rail, under PENS. The pen writes on the slide. Magic colors a part of a picture, a number, a box or a word with one tap.',
+          'color one part of a picture with Magic. Then Undo.',
+          shotp('v2-magic.png', (0, 115, 1135, 750), [(3, 36, 262)])) +
      notes(2), 'p7')
-page(head('Part 7 · Tools', 'Six tools, <i>one try each</i>', 'Three more. The Tools guide sheet (page 18) lists the rest.') +
-     tool(4, 'Class echo', 'You say the sentence. The class echoes it. The answers fill in with Show answer. It is Best tool 3 on many problems.',
+page(head('Part 6 · The player and tools', 'Six tools, <i>one try each</i>', f'Three more. The Tools guide sheet (page {PG["gtools"]}) lists the rest.') +
+     tool(4, 'Class echo', 'You say the sentence. The class echoes it. The answers fill in with Show answer. It is in Best tools on many problems.',
           'say the class echo with your partner.',
-          shot('wb-echo.png', (0, 20, 100, 72), [(4, 4.5, 81.0), (4, 74.0, 38.8)])) +
-     tool(5, 'Support tab', 'Beside the Guide. Concrete/visual first, then ELL access, Tier 2-3 access and No writing access, for the problem on screen.',
+          shotp('v2-echo.png', (100, 470, 700, 775), [(4, 120, 700)])) +
+     tool(5, 'Support tab', 'Next to the Guide. Concrete first, then ELL access, Tier 2-3 access and No writing access, for the problem on screen.',
           'what does Concrete say for this slide?',
-          shot('wb-support.png', (52, 12, 48, 58), [(5, 80.5, 14.5)])) +
-     tool(6, 'Stations timer', 'The clock at the top. 1, 2 or 3 groups rotate: lesson with the teacher, independent practice, small group with the IA.',
+          shotp('v2-support.png', (1155, 120, 1600, 432), [(5, 1400, 150)])) +
+     tool(6, 'Stations timer', 'The timer chip in the lesson parts row. 1, 2 or 3 groups rotate: lesson with the teacher, independent practice, small group with the instructional assistant.',
           'set 3 groups, 15 minutes each.',
-          shot('wb-timer.png', (48, 0, 52, 62), [(6, 70.5, 4.0)])) +
-     '<div class="find">' + '<div class="fh">' + m('+') + '<div class="ft"><b>Try it.</b> Find the <b>More</b> button on the bottom bar. Name two other tools you can pin to the toolbar.</div><div class="tag">PAIRS · 2 MIN</div></div>' + lines(1) + '</div>' +
+          shotp('v2-timer.png', (1150, 60, 1600, 400), [(6, 1238, 86)])) +
+     '<div class="find">' + '<div class="fh">' + m('+') + '<div class="ft"><b>Try it.</b> Open <b>More</b> (top right). Pick a Look: Light, Dark or Soft lavender. Name two buttons you can pin to the toolbar.</div><div class="tag">PAIRS · 2 MIN</div></div>' + lines(1) + '</div>' +
      notes(2), 'p7b')
 
-# ------------------------------------------------------------------------------------------------ part 8
-page(head('Part 8 · Groups + Progress', 'Your class and <i>your groups</i>',
-          'Set up your class once. Then the site opens on the right lessons for you.') +
-     guess('Where does the Progress page save your groups?', [('A', 'on this computer'), ('B', 'in Ma3loomat'), ('C', 'on paper')]) +
-     '<h2><span class="sq">A</span>Today: My class</h2>' +
-     '<div style="display:grid;grid-template-columns:74mm 1fr;gap:13px">' + shot('wb-myclass.png', (68, 0, 32, 100), [(1, 69.8, 27.5), (2, 69.8, 42.6), (3, 69.8, 58.2), (4, 69.8, 75.2), (5, 93.0, 96.3)]) +
-     '<div>' + onscreen([(1, 'Grades I teach', 'Tap every grade you teach.'),
-                         (2, 'Pacing', 'Standard, Priority or Essential for your class.'),
-                         (3, 'Intervention pathway', 'The strand and starting rung of an intervention group.'),
-                         (4, 'I teach', 'Grade level, Grade level with an intervention group, or Intervention only.'),
-                         (5, 'Done', 'Saved as you go.')]) +
-     '<p>Below: <b>Groups in my class</b> (ELL, Tier 2-3) shows those support lines in the Guide. <b>Another device</b> gives a link with the same set-up.</p>' + tip('Open it from Today: tap <b>change</b> at the top right.') + '</div></div>'
-     '<h2 style="margin-top:6px"><span class="sq">B</span>The Progress page <span style="font:600 10px JetBrains Mono;letter-spacing:.12em;color:var(--blue);background:var(--blue-t);border-radius:5px;padding:2px 7px">COMING SOON</span></h2>' +
-     '<div style="display:grid;grid-template-columns:1.25fr 1fr;gap:12px">' + shot('wb-progress-design.png', (0, 0, 100, 60), [(6, 3.0, 11.5), (7, 49.0, 22.0), (8, 95.0, 4.5)]) +
-     '<div>' + onscreen([(6, 'One card for each group', 'Its pathway, pace and domain or strand.'),
-                         (7, 'This week', 'Teach and Mark taught for each lesson.'),
-                         (8, 'My groups', 'Name your groups and pick their pathway.')]) +
-     '<p class="cap">The final design. It works in your browser only.</p>' + TRIED + '</div></div>' +
-     find(7, 'Find it race. On the Progress page: find the Teach button for your group\'s next lesson. Where is it? (Not open yet? Point to it in the picture.)', 'RACE · 2 MIN'), 'p8')
+# ------------------------------------------------------------------------------------------------ part 7 (two pages)
+page(head('Part 7 · Groups and My Teaching', 'Make your groups, <i>then My Teaching</i>',
+          'Pairs do the real set-up on a laptop: Your path steps 1 to 4. Then open My Teaching.') +
+     guess('Where does My Teaching save your groups?', [('A', 'on this computer'), ('B', 'in Ma3loomat'), ('C', 'on paper')]) +
+     '<h2><span class="sq">A</span>Make your groups: Your path on Home</h2>' +
+     shotp('v2-home-start.png', (38, 80, 800, 215), [(1, 62, 153), (2, 662, 145)]) + '<div style="height:4px"></div>' + shotp('v2-home-start.png', (800, 80, 1562, 215), [(3, 845, 145), (4, 1028, 145), (5, 1310, 104)]) +
+     '<div class="cols" style="margin-top:6px"><div>' +
+     onscreen([(1, 'Who you are', 'Your name, the grades you teach.'), (2, 'Where we are in the year', 'The week, from the school calendar.'),
+               (3, 'Give the strand assessment', 'Before you make groups.'), (4, 'Make 1 to 3 groups and choose pathways', 'Name each group. Pick its pathway and pace.'),
+               (5, 'Guides', 'Stuck? The three guides walk you through it.')]) + '</div><div>'
+     '<div class="find" style="margin-top:0"><div class="fh">' + m('P') + '<div class="ft"><b>Pairs.</b> Do steps 1 to 4 on your laptop. Then open <b>My Teaching</b> in the top bar.</div><div class="tag">PAIRS · 6 MIN</div></div>'
+     '<p style="margin:4px 0 0 35px;font-size:12.5px">Group names, not student names. Steps 5 and 6 (Teach the unit, Unit and domain assessments) come later.</p>' + lines(1) + '</div>' +
+     tip('Groups and pathways can change any time: My Teaching, <b>My groups</b>.') + '</div></div>'
+     '<h2 style="margin-top:6px"><span class="sq">B</span>My Teaching</h2>'
+     '<div style="display:grid;grid-template-columns:62mm 1fr;gap:13px;align-items:start">' +
+     shotp('v2-mt-tall.png', (233, 140, 1373, 1447), [(1, 900, 190), (2, 943, 437), (3, 980, 627), (4, 357, 891), (5, 387, 1412)]) +
+     '<div>' + onscreen([(1, 'Soonest assessment', 'For all your groups.'),
+                         (2, 'My groups', 'Change groups. <b>Use on another computer</b> makes a link.'),
+                         (3, 'Group band', 'Each group, with its Your path step. Fold or pin a band.'),
+                         (4, 'Upcoming assessment', 'Print the Paper, Show it on the board, Check with the Key.'),
+                         (5, 'Taught | Skip', 'After each lesson. The next one moves up.')]) +
+     '<p>Below each band: Coming up, This week, and the lessons to the end of the domain.</p>' +
+     why('One page for each group: what to teach today, and what is coming.') + TRIED + '</div></div>', 'p8')
 
-# ------------------------------------------------------------------------------------------------ part 9
-page(head('Part 9 · Feedback + close', 'Tell us <i>what to fix</i>',
-          'This is a pilot: expect errors and problems. Feedback buttons are everywhere, and the curriculum grows with your notes. Every pair sends one real note today.') +
+MV = [(1, 'Open today\'s lesson', 'My Teaching: today\'s lesson is the big tile.', None),
+      (2, 'Teach it', 'Tap Slides. The lesson opens on the board.', None),
+      (3, 'Taught or Skip', 'When you finish: Taught, or Skip. The next lesson moves up.', None),
+      (4, 'Weekly quiz', 'On the review day. It catches gaps early.', False),
+      (5, 'End of the unit', 'Unit post assessment on the last lesson day.', False),
+      (6, 'End of the domain', 'Domain assessment. Then the next domain, back to Your path step 2.', True)]
+mvc = ''.join(f'<div class="card"><h4 style="display:flex;gap:6px;align-items:center">{m(n)}{t}</h4>' + (rq(r) + ' ' if r is not None else '') + f'<span style="font-size:12px">{d}</span></div>' for n, t, d, r in MV)
+page(head('Part 7 · Groups and My Teaching', 'Moving through units, <i>running groups</i>',
+          'The same six steps for every unit. Then three ways to run a lesson.') +
+     f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">{mvc}</div>'
+     '<div class="msg" style="margin-top:8px"><b>Intervention groups.</b> Teach the lessons in order. Teach until the grade level group finishes its domain, then everyone retakes the strand assessment. All groups on Intervention? Follow that strand\'s Intervention schedule.</div>'
+     '<h2 style="margin-top:10px"><span class="sq">R</span>Running groups: three ways</h2>'
+     '<div class="cols3">'
+     '<div class="gsec" style="margin:0"><h3>' + m(1) + 'Whole class</h3><p style="margin:0">The full lesson, everyone together. The instructional assistant sits with students who need it, with Concrete tools.</p></div>'
+     '<div class="gsec" style="margin:0"><h3>' + m(2) + 'Two groups</h3><p style="margin:0">Short lesson: two parts, about 20 minutes each. Teacher: Teach at the board. Instructional assistant: Review at a table.</p></div>'
+     '<div class="gsec" style="margin:0"><h3>' + m(3) + 'Three groups</h3><p style="margin:0">Review (instructional assistant), Teach (teacher), Practice (on their own). 15 minutes each. The Stations timer runs the rounds.</p></div></div>'
+     '<div style="display:grid;grid-template-columns:1.1fr 1fr;gap:12px;margin-top:8px;align-items:start">' +
+     shotp('v2-lmenu.png', (1200, 300, 1590, 540), [('S', 1218, 505)]) +
+     f'<div><p style="margin:0"><b>Short lesson:</b> in the lesson, <b>More</b>, <b>Lesson menu</b>, then <b>Short lesson</b>. Pick 2 or 3 groups and what Review does. The Running groups guide sheet (page {PG["grun"]}) has every step.</p></div></div>' +
+     '<div class="msg" style="margin-top:8px;background:var(--blue-t);color:var(--ink)"><b style="color:var(--blue)">Your judgment.</b> 1 to 3 groups is generally best. Whole class is fine when it works. Intervention is a good fit for students more than 2 years behind and who cannot access grade level.</div>' +
+     find(7, 'Find it race. On My Teaching: find the Upcoming assessment for your group. What is it, and when?', 'RACE · 2 MIN') +
+     notes(3), 'p8b')
+
+# ------------------------------------------------------------------------------------------------ part 8 + part 9 (one page)
+page(head('Part 8 · Number Fluency', 'Number Fluency, <i>2 minutes a day</i>',
+          'Fast facts every day, with the whole class. Open it from the top bar, or in a lesson with the Lesson | Number Fluency switch.') +
+     '<div style="display:grid;grid-template-columns:96mm 1fr;gap:12px;align-items:start">' +
+     shotp('v2-nf.png', (40, 25, 1500, 900), [(1, 930, 140), (2, 925, 520), (3, 140, 670), (4, 600, 670), (5, 1060, 670)]) +
+     '<div>' + onscreen([(1, 'Your groups', 'Each group starts at its own grade and level.'),
+                         (2, 'Grade and level', 'Common Core facts, in order.'),
+                         (3, 'Run a drill', 'On the board, step by step.'),
+                         (4, 'Print practice', 'Sheets with answer keys. Number of the Day.'),
+                         (5, 'Follow the ladder', '18 levels per grade, about 2 school weeks each.')]) + '</div></div>'
+     '<div class="find"><div class="fh">' + m('T') + '<div class="ft"><b>Try it: one drill.</b> <b>1</b> Open Number Fluency in the top bar. <b>2</b> Tap your group chip: it sets the grade and level. <b>3</b> Run a drill: which facts, which drill, how long, how many. Start.<br><b>Done early?</b> Which level is your group on? Level ____</div><div class="tag">PAIRS · 4 MIN</div></div></div>'
+     '<div class="kick" style="margin-top:12px">Part 9 · Feedback and close</div><h1 style="font-size:26px">Tell us <i>what to fix</i></h1>'
+     '<p class="sub">This is a pilot: expect errors. Every problem, tool and page has a Feedback button. Your notes decide what we fix next.</p>' +
      truefalse(['Feedback needs your name.', 'You can send feedback about one problem.', 'You can only send feedback from the home page.']) +
-     '<div style="display:grid;grid-template-columns:92mm 1fr;gap:13px"><div>' + shot('wb-feedback.png', (31, 9, 38, 82), [(1, 32.2, 17.0), (2, 32.2, 22.2), (3, 32.2, 37.6), (4, 32.2, 55.5), (5, 67.6, 84.0)]) + '</div><div>' +
-     '<div class="lab" style="margin-top:0">On the screen</div>' +
-     onscreen([(1, 'Feedback on', 'This problem, This slide, or General.'),
-               (2, 'Where', 'The grade, lesson, slide and problem fill in by themselves.'),
-               (3, 'What kind?', 'Too hard, Too easy, Wrong answer, Confusing wording, Picture, Layout, Love it.'),
-               (4, 'Your note', 'Say what should change. Be specific.'),
-               (5, 'Send', 'It goes to the site team.')]) +
-     '<div class="lab">Where to find it</div><p>In a lesson: the speech bubble at the corner of a problem, or More, then Feedback (key K). On other pages: <b>Feedback</b> at the bottom right.</p>' +
-     tip('No internet? The note waits on your device and sends later.') + why('You see the lesson with real students. We fix what you tell us.') + TRIED + '</div></div>' +
-     find(8, 'Send one real feedback note from your own lesson. Every pair sends one. What did you send?', 'PAIRS · 3 MIN', nl=2) +
-     '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Turn and talk.</b> What will you and your IA do before your first lesson this week?</div><div class="tag">PAIRS · 2 MIN</div></div>' + lines(2) + '</div>' +
-     notes(3), 'p9')
+     '<div style="display:grid;grid-template-columns:62mm 1fr;gap:12px;align-items:start">' +
+     shotp('v2-fb.png', (564, 262, 1036, 640), [(1, 590, 355), (2, 590, 430), (3, 590, 525), (4, 955, 585)]) +
+     '<div>' + onscreen([(1, 'Pick a type', 'Bug, Idea, Hard to find, Slow, Love it, Other.'),
+                         (2, 'Your note', 'What should change? Be specific.'),
+                         (3, 'Your name', 'Optional.'),
+                         (4, 'Send', 'It goes to the site team.')]) +
+     '<p><b>Where:</b> site pages, Feedback at the bottom right. In a lesson: the speech bubble on a problem, or Feedback in More.</p></div></div>' +
+     find(8, 'Send one real feedback note. Every pair sends one. What did you send?', 'SEND · 3 MIN', nl=1) + notes(2), 'p9')
 
-# ------------------------------------------------------------------------------------------------ guide sheets
+# ------------------------------------------------------------------------------------------------ guide sheets: the 3 onboarding guides (site Guides), poster then checklist
+OB = [('guide-assessments', 'assess', 'When to give assessments', 3), ('guide-groups', 'groups', 'Keep your groups working', 1),
+      ('guide-units', 'units', 'Move through a unit', 2)]
+for gid, k, title, n in OB:
+    page(f'<img class="obrot" src="../img/ob-{k}-poster.jpg" alt=""><img class="obflat" src="../img/ob-{k}-poster.jpg" alt="">',
+         gid, 'gsheet obpage obpos', g=gid)
+    page(f'<img class="obchk" src="../img/ob-{k}-check.jpg" alt="">', gid + '-2', 'gsheet obpage', g=gid)
+
 def gpage(gid, title, sub, body):
-    page(f'<div class="guide"><span class="kick">Guide sheet</span></div><h1 style="margin-top:6px">{title}</h1><p class="sub">{sub}</p><hr class="rule">' + body, gid, 'gsheet')
-
-gpage('guide-pathways', 'Pathways', 'Two pathways. Every student is on one of them. You decide, with the strand assessment and your class.',
-      '<div class="gsec"><h3>' + m('A') + 'Grade level pathway</h3><p>Your grade\'s lessons, domain by domain, on the school calendar. Three paces:</p>'
-      '<table><tr><th>Pace</th><th>New lessons</th><th>For</th></tr>'
-      '<tr><td><b>Standard</b></td><td>about 4 a week</td><td>Every lesson. Students working at grade level.</td></tr>'
-      '<tr><td><b>Priority</b></td><td>about 3 a week</td><td>Keeps the key standards. The other days are support blocks.</td></tr>'
-      '<tr><td><b>Essential</b></td><td>about 2 a week</td><td>Fewest new steps, more practice.</td></tr></table>'
-      '<p style="margin-top:4px">All three finish each domain together. A class or group can move up toward Standard when secure, or down when struggling, in any week.</p>'
-      '<p><b>Where:</b> a grade page, Lessons tab, open a domain: the Standard, Priority and Essential pacing tabs.</p></div>'
-      '<div class="gsec"><h3>' + m('B') + 'Intervention pathway</h3><ul>'
-      '<li><b>8 strands:</b> Counting and Place Value, Addition and Subtraction, Multiplication and Division, Fractions, Decimals and Percentages, Measurement, Geometry, Statistics and Data, Operations and Algebra.</li>'
-      '<li>Each strand is a <b>ladder</b>: one rung for each grade, PK4 to Grade 5.</li>'
-      '<li><b>Start:</b> the strand assessment (Strand placement test, Form A or B) shows the grade where each student starts.</li>'
-      '<li><b>Each rung:</b> step check Before on the first day, a weekly quiz on review days, After on the last day.</li>'
-      '<li><b>End:</b> the group ends when that topic ends in the grade calendar.</li></ul>'
-      '<p><b>Where:</b> Intervention pathway at the top of any page. Pick a strand to see its ladder.</p></div>'
-      '<div class="gsec" style="background:#F6F8FC;border-color:var(--blue)"><h3>' + m('!') + 'How to decide</h3><ol>'
-      ''
-      '<li>Look at the strand assessment results <b>and</b> your class dynamics together.</li>'
-      '<li>The site makes recommendations. <b>You decide</b> (teacher judgement).</li>'
-      '<li>Start a new group <b>only if</b> students are low <b>and</b> cannot access the curriculum at that pathway level.</li>'
-      '<li>Language is not a math gap: English learners use the ELL supports in the whole group.</li></ol></div>'
-      '<div class="gsec"><h3>' + m('C') + 'Set it on the site</h3><p>Today, tap <b>change</b> to open My class. Pick your pacing. Under Intervention pathway pick the strand and the starting rung of your group. Under I teach pick Grade level, Grade level with an intervention group, or Intervention only.</p></div>')
-
-gpage('guide-assessments', 'Assessments', 'What to give, when, and where to find it. Every assessment has Print and Key on the site.',
-      '<table><tr><th>Assessment</th><th>When</th><th>What it tells you</th></tr>'
-      '<tr><td><b>Strand assessment</b><br><span class="cap">site name: Strand placement test, Form A / B</span></td><td>Day 1 of each domain; optional again after the domain exam. Every student in a grade at the same time.</td><td>The grade where each student starts. PK4 to Grade 5 on one paper, 3 questions for each grade. Read any question aloud.</td></tr>'
-      '<tr><td><b>Domain assessment</b><br><span class="cap">CCSS domain pre / post</span></td><td>Day 1 of a domain (pre). End of the domain (post).</td><td>What the class knows before, and what it learned. Domain exams count for the semester report.</td></tr>'
-      '<tr><td><b>Unit assessment</b><br><span class="cap">pre and post</span></td><td>Unit\'s first day (day 2 if the domain assessment is day 1). Post on the unit\'s last day.</td><td>Who needs re-teaching. The version matches the pace: Standard, Priority or Essential.</td></tr>'
-      '<tr><td><b>Weekly quiz</b></td><td>End of each week.</td><td>About 5 questions. You read every question. Quick check of the week.</td></tr>'
-      '<tr><td><b>Rung assessment</b><br><span class="cap">step check, intervention</span></td><td>Before: first day of a rung. After A: last day. After B: only for students who missed After A.</td><td>If an intervention student is ready for the next rung.</td></tr></table>'
-      '<div class="cols"><div class="gsec"><h3>' + m(1) + 'Where to find them</h3><ul><li><b>Today:</b> Assessments this week, with Print, Key and Mark given.</li><li><b>Grade page, Lessons tab:</b> each one sits in its week, in teaching order.</li><li><b>Grade page, Assessments tab:</b> the domain exams.</li><li><b>Intervention pathway:</b> the strand ladder, with the Strand placement test and step checks.</li></ul></div>'
-      '<div class="gsec"><h3>' + m(2) + 'Giving one</h3><ol><li>Print it (Print). Print the Key for you.</li><li>Read questions aloud when the paper says so.</li><li>Mark it with the Key.</li><li>Press <b>Mark given</b> on Today.</li><li>Use the results to plan groups and re-teaching.</li></ol></div></div>'
-      '<div class="thumbs" style="grid-template-columns:repeat(5,1fr)">' +
-      ''.join(f'<figure><img src="../img/{f}" alt=""><figcaption><b>{t}</b></figcaption></figure>' for f, t in
-              [('wb-as-strand.png', 'Strand'), ('wb-as-domain.png', 'Domain'), ('wb-as-unit.png', 'Unit'), ('wb-as-quiz.png', 'Weekly quiz'), ('wb-as-rung.png', 'Rung')]) + '</div>' +
-      tip('Use "assessment" with students and families. Results help us teach; they are not a grade on the student.'))
+    page(f'<div class="guide"><span class="kick">Guide sheet</span></div><h1 style="margin-top:6px">{title}</h1><p class="sub">{sub}</p><hr class="rule">' + body, gid, 'gsheet', g=gid)
 
 gpage('guide-lesson', 'Lesson structure', 'Every lesson, every grade: the same five parts in the same order, then the extras.',
       f'<div class="partbarv">{pb}</div>'
@@ -375,188 +406,180 @@ gpage('guide-lesson', 'Lesson structure', 'Every lesson, every grade: the same f
       '<tr><td><b style="color:#D9731A">Warm-up</b></td><td>Students, quickly. Then the Check.</td><td>Warm-up 1 to 4. "Check: what do I already know?"</td></tr>'
       '<tr><td><b style="color:#1F5FA8">I Do</b></td><td>You show and think aloud.</td><td>Key words, the Rule, "Say it". "Watch. Then write it with me."</td></tr>'
       '<tr><td><b style="color:#2E7D32">We Do</b></td><td>Together. Partners help.</td><td>"Work with your partner."</td></tr>'
-      '<tr><td><b style="color:#C0392B">You Do</b></td><td>Students alone. You and the IA walk around.</td><td>★ start here, ★★ next, ★★★ challenge.</td></tr>'
+      '<tr><td><b style="color:#C0392B">You Do</b></td><td>Students alone. You and the instructional assistant walk around.</td><td>★ start here, ★★ next, ★★★ challenge.</td></tr>'
       '<tr><td><b style="color:#4A4F5A">Exit</b></td><td>Every student, every day.</td><td>The exit ticket, last page.</td></tr></table>'
       '<div class="cols"><div class="gsec"><h3>' + m(1) + 'Minutes for each part</h3><table><tr><th>Grade</th><th>Warm</th><th>I</th><th>We</th><th>You</th><th>Exit</th><th>All</th></tr>'
       '<tr><td>PK4</td><td>4</td><td>5</td><td>7</td><td>6</td><td>3</td><td>25</td></tr><tr><td>K</td><td>5</td><td>6</td><td>8</td><td>8</td><td>3</td><td>30</td></tr>'
       '<tr><td>1-2</td><td>5</td><td>8</td><td>10</td><td>12</td><td>5</td><td>40</td></tr><tr><td>3-5</td><td>5</td><td>10</td><td>10</td><td>15</td><td>5</td><td>45</td></tr></table>'
-      '<p class="cap">The player\'s plan. Tap the timer chip to pause or change it.</p></div>'
-      '<div class="gsec"><h3>' + m(2) + 'The extras</h3><ul><li><b>Extra Practice:</b> more problems for early finishers or another day. Last part on the part bar.</li><li><b>Homework:</b> its own slides, and a sheet to take home.</li><li><b>More resources:</b> White Rose files, pre-teach for the IA, Twinkl, MW4K, IXL, PD videos (Resources button).</li></ul></div></div>'
-      '<div class="gsec"><h3>' + m(3) + 'Printing</h3><p><b>Today:</b> Print today\'s pack (warm-up, sheet, exit ticket, homework) or this week\'s pack. <b>In the player:</b> Print, For students (student sheet, cards and manipulatives) or For the teacher (teacher wording, materials list). Print what is ticked opens one document.</p></div>' +
-      tip('Do not skip the Exit. If time is short, cut You Do problems, not the Exit.'))
+      '<p class="cap">The Lesson clock\'s plan. Tap the clock (end of the lesson parts row) for Pause and Plan.</p></div>'
+      '<div class="gsec"><h3>' + m(2) + 'The extras</h3><ul><li><b>Extra Practice:</b> more problems for early finishers or another day. After the Exit in the lesson parts row.</li><li><b>Homework:</b> its own slides (lesson parts row), and a sheet to take home.</li><li><b>More resources:</b> White Rose files, pre-teach for the instructional assistant, Twinkl, MW4K, IXL, PD videos (Resources, top bar).</li></ul></div></div>'
+      '<div class="gsec"><h3>' + m(3) + 'Printing</h3><p><b>Home and My Teaching:</b> PDF beside today\'s lesson for each group, and Print Paper for each Upcoming assessment. <b>In the player:</b> Print (top bar) opens the print checklist: for students (student sheet, cards and manipulatives) or for the teacher (teacher wording, materials list). Print what is ticked opens one document.</p></div>' +
+      tip('Keep the Exit, every day. If time is short, cut You Do problems, not the Exit.'))
 
 gpage('guide-player', 'The player', 'The screen you teach from. Every button, by place.',
-      shot('wb-player.png', (0, 0, 100, 100), [(1, 33.5, 3.6), (2, 31.0, 10.6), (3, 4.3, 30.0), (4, 76.0, 13.0), (5, 72.3, 92.0), (6, 47.0, 94.2)], w='100%') +
+      shotp('v2-player.png', None, [(1, 232, 36), (2, 40, 98), (3, 36, 168), (4, 1165, 152), (5, 262, 872), (6, 1560, 36)], w='100%') +
       '<div class="cols"><div>'
-      '<div class="gsec"><h3>' + m(1) + 'Top bar</h3><p>Back · lesson title · Stations timer · lesson timer chip (Pause and Plan) · Resources · Print (Shift P).</p></div>'
-      '<div class="gsec"><h3>' + m(2) + 'Part bar</h3><p>Warm-up, I Do, We Do, You Do, Exit, Extra Practice. One dot for each slide. Homework on the right. Tap a name to jump.</p></div>'
-      '<div class="gsec"><h3>' + m(3) + 'Pen rail (left)</h3><p>Pointer (Esc) · Pen (P) · Magic pen (M) · Board · Zoom in, out · Focus · Undo, Redo · <b>Slides</b> or <b>PDF</b> (S: the student sheet, with the same pens) · Full screen.</p></div></div><div>'
+      '<div class="gsec"><h3>' + m(1) + 'Top bar</h3><p>Back to the website · SHOW <b>Lesson | Number Fluency</b> · the lesson title · VIEW <b>Slides / PDF / Both</b> · TOOLS <b>Resources</b>, <b>Print</b>, <b>How this works</b>, <b>More</b>.</p></div>'
+      '<div class="gsec"><h3>' + m(2) + 'Lesson parts row</h3><p>Warm-up, I Do, We Do, You Do, Exit, Extra Practice, one dot for each slide. Then <b>Homework</b>, <b>Finish lesson</b>, the <b>Stations timer</b> and the <b>Lesson clock</b>. Tap a name to jump.</p></div>'
+      '<div class="gsec"><h3>' + m(3) + 'Left rail</h3><p>PENS: Pointer, Pen, Magic, Board · ZOOM: In, Out, Focus · UNDO: Undo, Redo · Full screen.</p></div></div><div>'
       '<div class="gsec"><h3>' + m(4) + 'Guide and Support</h3><p><b>Guide:</b> Best tools, Materials, Teach it (This problem, Point, Say, Ask, Steps, Look for, Watch for, Class echo). <b>Support:</b> Concrete/visual, ELL access, Tier 2-3 access, No writing access. <b>Aa</b> text size. Fold the panel with the arrow.</p></div>'
-      '<div class="gsec"><h3>' + m(5) + 'Bottom bar</h3><p>Back (←) · Next (→) · Clear · Show answer (A) · <b>More</b>: highlighter, colors, Magic answer, Extra Practice, No writing access, Tools, Stations timer, Class echo always on, Print, Settings, Feedback. Pin any button to the toolbar.</p></div>'
-      '<div class="gsec"><h3>' + m(6) + 'Lesson map</h3><p>Every lesson in the unit, and the units around it. The big ring is this lesson. Diamonds are assessments.</p></div></div></div>' +
-      tip('There is more than this sheet shows. Experiment as you teach. Feedback: key K, or the speech bubble at the corner of any problem.'))
+      '<div class="gsec"><h3>' + m(5) + 'Bottom bar</h3><p><b>Unit</b> button (every lesson in the unit) · Back · Next · Clear · Show answer.</p></div>'
+      '<div class="gsec"><h3>' + m(6) + 'More</h3><p>Looks: Light, Dark, Soft lavender · Highlight, Color and size, Magic answer · Show problem big, Extra Practice, No writing access, <b>Lesson menu</b> (Short lesson, Whole guide, Print checklist), Tools, "I can" line, Class echo always on, Stations timer · Print, Settings, Feedback, Replay the tour. Pin any button to the toolbar.</p></div></div></div>' +
+      tip('There is more than this sheet shows. Tap How this works for a map of every button. Feedback: the speech bubble at the corner of any problem.'))
 
 gpage('guide-tools', 'Tools', 'The six tools from today, and the rest. All tools are set up for the problem on screen.',
       '<table><tr><th></th><th>Tool</th><th>Where</th><th>What it does</th></tr>' +
       ''.join(f'<tr><td>{m(n)}</td><td><b>{t}</b></td><td>{w}</td><td>{d}</td></tr>' for n, t, w, d in [
-          (1, 'Best tools', 'Top of the Guide', 'The 3 best tools for this problem. One tap opens it, set up.'),
-          (2, 'Steps (Show me)', '+ at a problem\'s corner', 'The problem one step at a time. See all steps at the end.'),
-          (3, 'Pen and Magic color', 'Pen rail', 'Write on the slide. Tap a part of a picture, number, box or word to color it.'),
+          (1, 'Best tools', 'Top of the Guide', 'The best tools for this problem. One tap opens it, set up.'),
+          (2, 'Steps', 'In the Guide, STEPS', 'The problem one step at a time. Tap the arrows.'),
+          (3, 'Pen and Magic', 'Left rail, PENS', 'Write on the slide. Tap a part of a picture, number, box or word to color it.'),
           (4, 'Class echo', 'Best tools, or More', 'The sentence the class says back. Answers fill in with Show answer.'),
-          (5, 'Support tab', 'Beside the Guide', 'Concrete/visual, ELL, Tier 2-3, No writing access, for this problem.'),
-          (6, 'Stations timer', 'Clock in the top bar', '1, 2 or 3 groups, 1 to 45 minutes (15 by default). Sound and Repeat.')]) + '</table>'
+          (5, 'Support tab', 'Next to the Guide', 'Concrete/visual, ELL, Tier 2-3, No writing access, for this problem.'),
+          (6, 'Stations timer', 'Lesson parts row', '1, 2 or 3 groups, 1 to 45 minutes (15 by default). Sound and Repeat.')]) + '</table>'
       '<div class="lab" style="margin-top:10px">And the rest</div><table>' +
       ''.join(f'<tr><td><b>{t}</b></td><td>{d}</td></tr>' for t, d in [
-          ('Easier, Same, Harder', 'In the + menu of a problem: a new problem a step easier, the same kind with new numbers, or a step harder.'),
-          ('Practice page', 'In the + menu: 8 problems like this one, easy to hard, with a key, to print.'),
-          ('Show answer / Magic answer', 'Show answer (A) shows the answer on screen. Magic answer reveals one answer box with a tap.'),
-          ('Board', 'A blank whiteboard with the same pens (pen rail).'),
-          ('Highlighter and eraser', 'In More, under Writing (H and E).'),
-          ('Zoom and Focus', 'Pen rail. Focus zooms to the problem; tap again for the whole slide.'),
-          ('All tools', 'Every tool for this problem: rulers, number lines, ten frames, counters and more.'),
+          ('Easier, Same, Harder', 'The + at the corner of a problem: a new problem a step easier, the same kind with new numbers, or a step harder.'),
+          ('Practice page', 'In the + menu: problems like this one, easy to hard, with a key, to print.'),
+          ('Show answer / Magic answer', 'Show answer (bottom bar) shows the answer on screen. Magic answer (More) reveals one answer box with a tap.'),
+          ('Board', 'Left rail: a blank whiteboard with the same pens.'),
+          ('Highlight, Color and size', 'In More, under Writing.'),
+          ('Zoom and Focus', 'Left rail. Focus zooms to the problem; tap again for the whole slide.'),
+          ('Tools', 'In More: every tool for this problem: rulers, number lines, ten frames, counters and more.'),
           ('No writing access', 'In More. Answer cards and the no-pencil way to answer.'),
           ('"I can" line', 'In More. The lesson goal under the slide title.'),
           ('Text size (Aa)', 'Makes the Guide and Support text bigger or smaller.'),
-          ('PDF view', 'Pen rail, PDF (S): the student sheet in the player, with the same pens.'),
+          ('Slides / PDF / Both', 'Top bar: the student sheet in the player, with the same pens, or both side by side.'),
+          ('Looks', 'In More: Light, Dark, Soft lavender. Number Fluency follows it.'),
           ('Resources', 'Top bar: White Rose files, Twinkl, MW4K, IXL, PD videos, standards.')]) + '</table>' +
       tip('Rest the pointer on any button for a short explanation. Pin the tools you use most from More.'))
 
-gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Then decide on groups.',
-      '<div class="gsec"><h3>' + m(1) + 'My class, step by step</h3><ol>'
-      '<li>On Today, tap <b>change</b> (top right). My class opens.</li><li><b>Your name</b> and <b>Grades I teach</b>.</li>'
-      '<li><b>Grade level pathway: pacing</b>: Standard, Priority or Essential.</li>'
-      '<li><b>Intervention pathway</b>: only if you have an intervention group. Pick the strand and the rung it starts on.</li>'
-      '<li><b>I teach</b>: Grade level, Grade level with an intervention group, or Intervention only.</li>'
-      '<li><b>Groups in my class</b>: ELL and Tier 2-3. The Guide then shows those support lines.</li>'
-      '<li><b>Assessments included</b>: what Today and This week list.</li><li><b>Another device</b>: copy the link to use the same set-up on another computer.</li></ol>'
-      '<p>Everything is saved on this device as you go. No student data.</p></div>'
-      '<div class="gsec" style="background:#F6F8FC;border-color:var(--blue)"><h3>' + m('!') + 'Before you make a group</h3><ul>'
-      '<li>Weigh strand assessment results with your class dynamics.</li>'
-      '<li>The site recommends. You decide.</li><li>A new group only if students are low <b>and</b> cannot access the curriculum at that pathway level.</li></ul></div>'
-      '<div class="gsec"><h3>' + m(2) + 'Stations with your IA</h3><p>Stations timer (top bar, or Stations on Today): with 3 groups, each round is 15 minutes. Lesson with the teacher, independent practice, small group with the instructional assistant.</p></div>'
-      '<div class="gsec"><h3>' + m(3) + 'The Progress page <span style="font:600 9.5px JetBrains Mono;letter-spacing:.12em;color:var(--blue);background:var(--blue-t);border-radius:5px;padding:2px 6px">COMING SOON</span></h3>'
-      '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">' + shot('wb-progress-design.png', (0, 0, 100, 60)) +
-      '<ul><li>Opens from <b>My Teaching</b>. Works in your browser only.</li><li>One card for each group: its pathway, pace, and domain or strand.</li>'
-      '<li>This week: <b>Teach</b> and <b>Mark taught</b> for each lesson.</li><li>Lessons to the end of the domain, and the calendar.</li>'
-      '<li>Assessment days that do not move. A strand ends when that topic ends in the calendar.</li></ul></div></div>')
-
 gpage('guide-run', 'Running groups', 'Three ways to run a lesson. When you use groups, the Short lesson sets them up for you.',
       '<div class="gsec"><h3>' + m(1) + 'Whole class</h3><p>The full lesson, everyone together. '
-      'The IA sits with students who need it and uses Concrete tools and the Support tab. Start a group only when students are low <b>and</b> cannot access the curriculum at that pathway level.</p></div>'
+      'The instructional assistant sits with students who need it and uses Concrete tools and the Support tab. 1 to 3 groups is generally best; whole class is fine when it works.</p></div>'
       '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(2) + 'Two groups, about 20 minutes each</h3><ul>'
-      '<li>One after the other (one adult), or side by side and swap.</li><li><b>Teacher:</b> Teach at the board (Learn, I Do, We Do, You Do 1, Exit).</li>'
-      '<li><b>IA:</b> Review at a table, from the folded pages.</li><li>Option D (Teach + Practice): best one after the other, so no group practices before it is taught.</li></ul></div>'
+      '<li>One after the other (one adult), or side by side and swap.</li><li><b>Teacher:</b> Teach at the board (Learn, I Do, We Do, You Do, Exit ticket).</li>'
+      '<li><b>Instructional assistant:</b> Review at a table, from the folded pages.</li><li>Option D (Teach + Practice): generally best one after the other, so no group practices before it is taught.</li></ul></div>'
       '<div class="gsec"><h3>' + m(3) + 'Three groups, 15 minutes each</h3><table><tr><th>Group</th><th>Who</th><th>What</th></tr>'
-      '<tr><td><b style="color:#D9731A">Review</b></td><td>IA</td><td>Folded pages at a table: warm-up, yesterday\'s practice.</td></tr>'
+      '<tr><td><b style="color:#D9731A">Review</b></td><td>Instructional assistant</td><td>Folded pages at a table: warm-up, yesterday\'s practice.</td></tr>'
       '<tr><td><b style="color:#1F5FA8">Teach</b></td><td>Teacher</td><td>9 slides at the board.</td></tr>'
-      '<tr><td><b style="color:#2E7D32">Practice</b></td><td>On their own</td><td>The practice sheet. Nothing new: Get it, Answer, Check.</td></tr></table>'
+      '<tr><td><b style="color:#2E7D32">Practice</b></td><td>On their own</td><td>The practice sheet. Nothing new.</td></tr></table>'
       '<p style="margin-top:4px">The <b>Stations timer</b> runs the rounds: 3 groups, 15 minutes, Repeat on.</p></div></div>'
       '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(4) + 'Set it up</h3><ol>'
-      '<li>In the lesson: <b>Lesson</b> menu, then <b>Short lesson</b>.</li><li>Pick 2 or 3 groups.</li><li>Pick what Review does (right).</li>'
-      '<li><b>Print</b>: one student packet, one adult set with the folded pages.</li><li>Start the Stations timer.</li></ol></div>'
+      '<li>In the lesson: <b>More</b>, <b>Lesson menu</b>, then <b>Short lesson</b>.</li><li>Pick 2 groups or 3 groups.</li><li>Pick what Review does (right).</li>'
+      '<li><b>Print</b>: one student packet, one adult set with the folded pages.</li><li>Start the Stations timer.</li></ol>' +
+      shotp('v2-short.png', (165, 95, 880, 175)) + '</div>'
       '<div class="gsec"><h3>' + m(5) + 'What Review does</h3><ul>'
       '<li><b>A Review + Teach</b> (default): warm-up, then yesterday\'s practice.</li><li><b>B Get ready + Teach:</b> warm-up, Check slides, problems from 2 grades below.</li>'
-      '<li><b>C Mixed:</b> a bit of both.</li><li><b>D Teach + Practice:</b> teach first, then practice today\'s lesson.</li><li><b>My setup:</b> tick each part yourself and save it.</li></ul></div></div>' +
+      '<li><b>C Mixed:</b> a bit of both.</li><li><b>D Teach + Practice:</b> teach first, then practice today\'s lesson.</li><li><b>My setup:</b> tick each part yourself and save it.</li></ul></div></div>'
+      '<div class="gsec" style="background:#F6F8FC;border-color:var(--blue)"><h3>' + m('!') + 'Who goes in which group</h3><p style="margin:0">Give the strand assessment first. Look for natural groups and think about class dynamics. Make 1 to 3 groups in My Teaching, <b>My groups</b>, and change them any time. Intervention is a good fit for students more than 2 years behind <b>and</b> who cannot access grade level.</p></div>' +
       tip('What you do not reach goes home as homework and comes back in tomorrow\'s Review. Only what was taught goes home.'))
 
-gpage('guide-teach', 'How to teach', 'Each part of the lesson: what the teacher does, what the IA does, and what to use in the Guide.',
+gpage('guide-teach', 'How to teach', 'Each part of the lesson: what the teacher does, what the instructional assistant does, and what to use in the Guide.',
       '<table><tr><th>Part</th><th>Teacher</th><th>Instructional assistant</th><th>In the Guide</th></tr>'
-      '<tr><td><b style="color:#D9731A">Warm-up</b></td><td>Students start at once. Then the Check: what do I already know?</td><td>Sits with students who need a start. Notes who gets the Check wrong.</td><td>Show answer (A) after they try.</td></tr>'
+      '<tr><td><b style="color:#D9731A">Warm-up</b></td><td>Students start at once. Then the Check: what do I already know?</td><td>Sits with students who need a start. Notes who gets the Check wrong.</td><td>Show answer after they try.</td></tr>'
       '<tr><td><b style="color:#1F5FA8">I Do</b></td><td>You show and think aloud. Use the SAY words. Students watch.</td><td>Sits by students who need it. Builds the same model with Concrete tools.</td><td>Point · Say · Teacher words · Best tools</td></tr>'
       '<tr><td><b style="color:#2E7D32">We Do</b></td><td>Together. Ask the ASK line. Partners help each other.</td><td>Checks partners. Listens for the Watch for mistake.</td><td>Ask · Look for · Watch for · Class echo</td></tr>'
       '<tr><td><b style="color:#C0392B">You Do</b></td><td>Students work alone: ★ start, ★★ next, ★★★ challenge. Walk around.</td><td>Walks the other side, or runs a group with the Stations timer.</td><td>Support tab: ELL, Tier 2-3, Concrete/visual, No writing access</td></tr>'
-      '<tr><td><b style="color:#4A4F5A">Exit</b></td><td>Every student, every day. Never cut it.</td><td>Collects the exit tickets. Sorts: got it, nearly, not yet.</td><td>Use the sort to plan tomorrow.</td></tr></table>'
+      '<tr><td><b style="color:#4A4F5A">Exit</b></td><td>Every student, every day.</td><td>Collects the exit tickets. Sorts: got it, nearly, not yet.</td><td>Use the sort to plan tomorrow. Then Finish lesson.</td></tr></table>'
       '<div class="cols"><div class="gsec"><h3>' + m(1) + 'Teacher talk</h3><ul>'
       '<li><b>Say:</b> your words. Short and the same every time.</li><li><b>Ask:</b> one question. Wait. Then a partner answers.</li>'
       '<li><b>Class echo:</b> you say a short line, the class says it back.</li><li><b>Look for / Watch for:</b> the right answer, and the common mistake with what to say.</li></ul></div>'
       '<div class="gsec"><h3>' + m(2) + 'Watch, spot it, try it</h3><ul>'
       '<li>Before a new lesson, read the teacher wording once (Print, For the teacher).</li>'
       '<li>Teach from the screen: the Guide shows the same words.</li>'
-      '<li>Plan with your IA: who sits where, who runs which group.</li>'
-      '<li>Short on time? Cut You Do problems, never the Exit.</li></ul></div></div>' +
+      '<li>Plan with your instructional assistant: who sits where, who runs which group.</li>'
+      '<li>Short on time? Cut You Do problems, and keep the Exit.</li></ul></div></div>' +
       tip('ELL and SPED: fewer words, the same words, and a picture or a tool for every idea.'))
 
-gpage('guide-start', 'Getting started + feedback', 'Get to the site, set up once, teach today. Tell us what to fix.',
+gpage('guide-start', 'Getting started and feedback', 'Get to the site, set up once, teach today. Tell us what to fix.',
       '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(1) + 'Get to the site</h3><ol>'
       '<li>Sign in to your school Google account.</li><li>Open Ma3loomat: <b>sites.google.com/edi.qfschools.qa/ma3loomat/elementary</b></li>'
       '<li>Top menu: <b>Elementary</b>, then <b>Elementary Math</b>.</li></ol></div>'
-      '<div class="gsec"><h3>' + m(2) + 'Set up once</h3><ol>'
-      '<li>Type your name. Tap the grades you teach. No password.</li><li>Your set-up stays on this computer. No student data on the site.</li>'
-      '<li>Use the same computer each day.</li></ol></div></div>'
+      '<div class="gsec"><h3>' + m(2) + 'Set up once: Your path</h3><ol>'
+      '<li><b>Who you are:</b> your name, the grades you teach. No password.</li><li><b>Where we are in the year.</b></li>'
+      '<li><b>Give the strand assessment.</b></li><li><b>Make 1 to 3 groups and choose pathways.</b></li></ol>'
+      '<p style="margin:0">Saved on this computer only. No student names. My Teaching, <b>Use on another computer</b> makes a link.</p></div></div>'
       '<div class="cols"><div class="gsec"><h3>' + m(3) + 'Teach today</h3><ol>'
-      '<li><b>Today</b> shows this week\'s lessons.</li><li>Tap <b>Teach</b> to open the lesson in the player.</li>'
-      '<li><b>Print today\'s pack</b>: warm-up, sheet, exit ticket and homework in one PDF.</li><li><b>F</b> or the full screen button for the board.</li></ol></div>'
+      '<li><b>Home</b>, Current groups: today\'s lesson for each group.</li><li>Tap <b>Slides</b> to open it in the player, or <b>PDF</b> for the student sheet.</li>'
+      '<li>At the end: <b>Finish lesson</b>, or <b>Taught</b> on My Teaching.</li><li>Full screen (left rail, or F) for the board.</li></ol></div>'
       '<div class="gsec"><h3>' + m(4) + 'Feedback</h3><ul>'
-      '<li><b>On a problem:</b> the speech bubble at its corner.</li><li><b>In a lesson:</b> More, then Feedback (key K).</li>'
+      '<li><b>On a problem:</b> the speech bubble at its corner.</li><li><b>In a lesson:</b> More, then Feedback.</li>'
       '<li><b>On any other page:</b> Feedback, bottom right.</li><li>Your name is optional. Be specific: what should change?</li></ul></div></div>'
-      '<div class="gsec"><h3>' + m(5) + 'This is a pilot</h3><p>Expect errors and problems. Every note helps: the curriculum grows with your feedback. '
+      '<div class="gsec"><h3>' + m(5) + 'Stuck?</h3><p><b>Guides</b> (Home, beside Your path): Keep your groups working, Move through a unit, When to give assessments. <b>How this works</b> on every page lights up each part in turn.</p></div>'
+      '<div class="gsec"><h3>' + m(6) + 'This is a pilot</h3><p>Expect errors and problems. Every note helps: the curriculum grows with your feedback. '
       'The player has many more features than we showed today, so experiment as you teach: try one new button each week.</p></div>' +
       tip('Keep this sheet by your computer for the first weeks.'))
 
 # ------------------------------------------------------------------------------------------------ answers
-FA = [('PK4', 'No PK4 lesson on the Week 15 calendar. Use the K lesson today: Sort objects.'),
-      ('K', 'Place Value within 10: Sort objects (a review lesson)'), ('Grade 1', 'Length and Height: Measure length using objects'),
-      ('Grade 2', 'Length and Perimeter: Measure and estimate in inches and feet'),
-      ('Grade 3', 'Fractions: Understand the denominators of unit fractions'), ('Grade 4', 'Fractions B: Use fractions as operators'),
-      ('Grade 5', 'Fractions B: Divide a whole number by a unit fraction')]
+FA = [('PK4', 'Numbers 6, 7 and 8; Doubles'), ('K', 'Mass and Volume'), ('Grade 1', 'Length and Height'),
+      ('Grade 2', 'Length and Perimeter'), ('Grade 3', 'Operations and Algebra'), ('Grade 4', 'Fractions A'), ('Grade 5', 'Fractions B')]
 page(head('Answers', 'Answers', 'Try first, then check. Ask Tim about anything that does not match your screen.') +
      '<div class="ans"><div class="cols" style="margin-top:0"><div>'
      '<h3>' + m('?') + 'Guess first and True or false</h3><table>'
      '<tr><td><b>1</b></td><td>Open questions: no right answers.</td></tr>'
      '<tr><td><b>2</b></td><td>B: 8 strands</td></tr>'
-     '<tr><td><b>3</b></td><td>B: about 5 questions, about 8 minutes. Questions 1 to 3: this week. 4 and 5: review.</td></tr>'
+     '<tr><td><b>3</b></td><td>B: about 5 questions, about 8 minutes. Questions 1 to 3: this week. 4 and 5: review. Suggested.</td></tr>'
      '<tr><td><b>4</b></td><td>A True · B False: an extra, after the Exit · C False: the Warm-up reviews; the I Do teaches the new idea</td></tr>'
      '<tr><td><b>5</b></td><td>A: the teacher. Students say the line in quotes back. ASK: the teacher asks it.</td></tr>'
-     '<tr><td><b>6</b></td><td>A True · B False: it is for you (concrete, ELL, Tier 2-3, no writing access) · C True</td></tr>'
-     '<tr><td><b>7</b></td><td>B: 15 minutes (2 groups: about 22)</td></tr>'
-     '<tr><td><b>8</b></td><td>A: in this browser, on this computer. Use the same computer each day.</td></tr>'
-     '<tr><td><b>9</b></td><td>A False: your name is optional · B True · C False: it is on the site pages and in every lesson</td></tr></table>'
+     '<tr><td><b>6</b></td><td>A True · B False: it is for you (Concrete first, ELL, Tier 2-3, No writing access) · C True: Pen and Magic, left rail</td></tr>'
+     '<tr><td><b>7</b></td><td>A: on this computer only. No student names: only group names and what is taught. Use on another computer makes a link.</td></tr>'
+     '<tr><td><b>8</b></td><td>A False: your name is optional · B True · C False: it is on the site pages and in every lesson</td></tr></table>'
      '<h3>' + m('S') + 'Sort the students (Part 2)</h3><table>'
-     '<tr><td><b>Amal</b></td><td>Whole group, Standard.</td></tr>'
-     '<tr><td><b>Yousef</b></td><td>Whole group. Use ELL access and the Support tab. Language is not a math gap.</td></tr>'
-     '<tr><td><b>Noor</b></td><td>Intervention group: Fractions strand, from the Grade 3 rung. She is low and cannot access Grade 5 fractions.</td></tr>'
-     '<tr><td><b>Hamad</b></td><td>Keep in whole group, with Tier 2-3 access and the IA. Priority only if the whole class needs more time.</td></tr></table>'
-     '<p class="cap">These are recommendations. Your judgement and your class decide.</p>'
-     '</div><div><h3>' + m(1) + 'Find it race: this week\'s unit and first lesson</h3><table>' +
+     '<tr><td><b>Amal</b></td><td>Grade level, Standard pace. Give Extra Practice.</td></tr>'
+     '<tr><td><b>Yousef</b></td><td>Grade level, Standard pace. Use the Support tab: ELL and Concrete. Language is not a math gap.</td></tr>'
+     '<tr><td><b>Noor</b></td><td>More than 2 years behind and cannot access it: Intervention group, Fractions strand, from Grade 2.</td></tr>'
+     '<tr><td><b>Hamad</b></td><td>Low but can access it: generally stays on grade level, Priority pace.</td></tr></table>'
+     '<p class="cap">Three of the four stay on grade level. These are recommendations: your judgment and your class decide.</p>'
+     '<h3>' + m('T') + 'Turn and talk (Part 4)</h3><p style="font-size:11.8px;margin:0">Look at the strand assessment and your class first. Two grades behind is not more than 2 years: if the student can access the lesson with support, grade level is generally a good fit, maybe a shorter pace. More than 2 years behind and cannot access it? An Intervention group on the Fractions strand, from their starting grade.</p>'
+     '</div><div><h3>' + m(1) + 'Find it race: this week\'s unit (Week 15)</h3><table>' +
      ''.join(f'<tr><td style="white-space:nowrap"><b>{g}</b></td><td>{t}</td></tr>' for g, t in FA) + '</table>'
+     '<p class="cap">The This week tag on the year strip marks it ("now").</p>'
      '<h3>' + m(2) + 'to ' + m(8) + ' Find it</h3><table>'
-     '<tr><td><b>2</b></td><td>61 critical lessons (128 in the full chain). The critical lessons are the shortest way up the strand.</td></tr>'
+     '<tr><td><b>2</b></td><td>61 lessons in the short path (128 in the full path). The short path is the shortest way up the strand.</td></tr>'
      '<tr><td><b>3</b></td><td>Question 10. PK4 1-3, K 4-6, Grade 1 7-9, Grade 2 10-12, Grade 3 13-15, Grade 4 16-18, Grade 5 19-21.</td></tr>'
-     '<tr><td><b>4</b></td><td>The first problem after the green We Do bar ("Work with your partner"). The Check is on page 1 after the Warm-up. The Exit ticket is on the last page (page 5).</td></tr>'
-     '<tr><td><b>5</b></td><td>We Do 2: "2 parts: halves. 3 parts: thirds. 4 parts: fourths." Every lesson puts SAY in the same place.</td></tr>'
-     '<tr><td><b>6</b></td><td>PK4 25 minutes, K 30, Grades 1-2 40, Grades 3-5 45. The timer also shows the part you are on.</td></tr>'
-     '<tr><td><b>+</b></td><td>More: highlighter, Magic answer, Extra Practice, No writing access, Tools, Stations timer, Class echo always on, "I can" line, Print, Feedback.</td></tr>'
-     '<tr><td><b>7</b></td><td>Under Today\'s lessons: the black Teach button.</td></tr>'
-     '<tr><td><b>8</b></td><td>Your own note. Site pages: Feedback, bottom right. In a lesson: the speech bubble on the problem.</td></tr></table>'
+     '<tr><td><b>4</b></td><td>The first problem after the green We Do bar ("Work with your partner"). On the site, We Do is green in the lesson parts row too. The Check is on page 1 after the Warm-up. The Exit ticket is on the last page.</td></tr>'
+     '<tr><td><b>5</b></td><td>We Do 2: "2 parts: halves. 3 parts: thirds. 4 parts: fourths." We Do 1 has no SAY line. Every lesson puts SAY in the same place.</td></tr>'
+     '<tr><td><b>6</b></td><td>PK4 25 minutes, K 30, Grades 1-2 40, Grades 3-5 45. On a part, the clock shows that part, for example We Do 10 min.</td></tr>'
+     '<tr><td><b>+</b></td><td>More: Looks (Light, Dark, Soft lavender). Any button with a pin, for example Highlight, Magic answer, Extra Practice, Tools, Stations timer, Class echo always on, Feedback.</td></tr>'
+     '<tr><td><b>7</b></td><td>In your group\'s band: Upcoming assessment. Its name, Required or Suggested, and the day. Example: Tigers, End of unit assessment, Wed 6 Jan, suggested.</td></tr>'
+     '<tr><td><b>Try</b></td><td>Number Fluency: the level is on your group chip, for example Tigers, Grade 3, Level 8.</td></tr>'
+     '<tr><td><b>8</b></td><td>Your own note. Site pages: Feedback, bottom right. In a lesson: the speech bubble on the problem, or Feedback in More.</td></tr></table>'
      '</div></div></div>', 'answers')
 
 # ------------------------------------------------------------------------------------------------ exit ticket
 page('<div class="kick">Last page · tear off · hand in at the door</div><h1>Exit ticket</h1>'
      '<div class="cols" style="grid-template-columns:2fr 1fr;margin:0 0 6px"><div style="display:flex;gap:10px"><div class="wl" style="flex:2;margin:0"></div></div><div></div></div>'
-     '<p class="cap" style="margin:-2px 0 10px">Name · grades you teach · teacher or IA (optional)</p>'
-     '<div style="display:flex;gap:10px;align-items:flex-start;margin:6px 0">' + m(1).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">One thing I will do this week:</b>' + lines(3).replace('margin-left:35px', '') .replace('class="wl"', 'class="wl" style="margin-left:0;height:28px"') + '</div></div>'
+     '<p class="cap" style="margin:-2px 0 10px">Name · grades you teach · teacher or instructional assistant (optional)</p>'
+     '<div style="display:flex;gap:10px;align-items:flex-start;margin:6px 0">' + m(1).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">One thing I will do this week:</b>' + lines(3).replace('class="wl"', 'class="wl" style="margin-left:0;height:28px"') + '</div></div>'
      '<div style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 6px">' + m(2).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">One question I still have:</b>' + lines(3).replace('class="wl"', 'class="wl" style="margin-left:0;height:28px"') + '</div></div>'
      '<div style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 6px">' + m(3).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">How ready do I feel to teach my first lesson?</b>'
      '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px">' +
      ''.join(f'<div style="border:2px solid var(--ink);border-radius:10px;padding:12px 6px;text-align:center;font:600 15px Archivo"><span style="font:700 22px Fraunces;display:block">{n}</span>{t}</div>' for n, t in [(1, 'Not yet'), (2, 'A little'), (3, 'Mostly'), (4, 'Ready')]) +
      '</div></div></div>'
      '<div class="msg" style="margin-top:18px;background:var(--blue-t);color:var(--ink)"><b style="color:var(--blue);font-size:15px">Next step, before your first lesson:</b><br>'
-     '<span style="font-size:15px">With your IA, open your first lesson on the site. Play the I Do once. Set up your groups.</span></div>'
-     '<div class="tried" style="margin-top:12px;font-size:14px"><i></i>Done with my IA on: ________________</div>'
+     '<span style="font-size:15px">With your instructional assistant: finish Your path steps 1 to 4, open your first lesson from My Teaching, and play the I Do once.</span></div>'
+     '<div class="tried" style="margin-top:12px;font-size:14px"><i></i>Done with my instructional assistant on: ________________</div>'
      '<div style="margin-top:auto;text-align:center;font:400 italic 22px Fraunces;color:var(--blue)">Thank you. Have a great first week.</div>', 'exit')
 
 # ------------------------------------------------------------------------------------------------ write
+ids = [p[0] for p in PAGES]
+for k, v in PG.items():
+    pid = {'p1': 'p1', 'p2': 'p2', 'p3': 'p3', 'p4': 'p4', 'p5': 'p5', 'p6': 'p6', 'p7': 'p8', 'p8': 'p9', 'p9': 'p9', 'guides': 'guide-assessments',
+           'gassess': 'guide-assessments', 'ggroups': 'guide-groups', 'gunits': 'guide-units', 'glesson': 'guide-lesson', 'gplayer': 'guide-player',
+           'gtools': 'guide-tools', 'grun': 'guide-run', 'gteach': 'guide-teach', 'gstart': 'guide-start', 'answers': 'answers', 'exit': 'exit'}[k]
+    assert ids.index(pid) + 1 == v, (k, v, ids.index(pid) + 1)
 out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teaching Awsaj Math with the Awsaj site · Workbook · January 3</title>'
        '<link rel="stylesheet" href="workbook.css"></head><body>']
 n = 0
-for pid, cls, body, foot in PAGES:
+for pid, cls, body, foot, g in PAGES:
     n += 1
     ft = (f'<div class="foot"><span><b>Awsaj Academy</b> · Math PD · January 3</span><span class="pn" data-pn="{n}">{n}</span></div>' if foot else '')
-    out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}">{body}{ft}</section>')
+    out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}"' + (f' data-g="{g}"' if g else '') + f'>{body}{ft}</section>')
 out.append('''<script>
-// ?solo=<page id>: that page alone (the guide sheets print alone too); its page number becomes "Guide sheet"
+// ?solo=<guide id>: that guide sheet alone (an onboarding guide is 2 pages: the poster, landscape, then the checklist);
+// its page number becomes "Guide sheet"
 const q=new URLSearchParams(location.search).get('solo');
-if(q){document.body.classList.add('solo');const p=document.getElementById(q);if(p){p.classList.add('on');const pn=p.querySelector('.pn');if(pn)pn.textContent='Guide sheet';}}
+if(q){document.body.classList.add('solo');document.querySelectorAll('.page[data-g="'+q+'"]').forEach(p=>{p.classList.add('on');const pn=p.querySelector('.pn');if(pn)pn.textContent='Guide sheet';});}
 </script></body></html>''')
 open(os.path.join(HERE, 'workbook.html'), 'w').write('\n'.join(out))
 print(n, 'pages')

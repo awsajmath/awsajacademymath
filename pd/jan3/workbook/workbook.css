@@ -118,3 +118,15 @@ td b{font-weight:700}
 .tool .try{color:var(--blue);font-weight:700;margin-top:3px}
 .tool .wl{margin-left:0}
 .page>*{flex-shrink:0}
+/* v2: Required / Suggested tags, the onboarding guide pages (poster turned on a portrait page; landscape when printed alone) */
+.rq{display:inline-block;font:700 8.5px "JetBrains Mono";letter-spacing:.1em;text-transform:uppercase;border:1.3px solid var(--ink);border-radius:3px;padding:1px 5px;margin-right:4px;vertical-align:1px;background:#fff;color:var(--ink)}
+.rq.req{background:var(--ink);color:#fff}
+.obpage{padding:8mm 8mm 13mm;align-items:center;justify-content:center}
+.obpage img{display:block}
+.obrot{width:262mm;height:auto;transform:rotate(-90deg);flex:none}
+.obpage .obflat{display:none}
+.obchk{height:264mm;width:auto;margin-top:2mm}
+@page land{size:A4 landscape;margin:0}
+body.solo .obpos{page:land;width:297mm;height:210mm;padding:7mm 7mm 13mm}
+body.solo .obpos .obrot{display:none}
+body.solo .obpos .obflat{display:block;height:186mm;width:auto}

@@ -8,6 +8,6 @@ const { chromium } = require('playwright'); const path = require('path');
   console.log('overflow', over.join(' '));
   await p.pdf({ path: path.join(__dirname, 'run-sheet.pdf'), preferCSSPageSize: true, printBackground: true });
   await p.emulateMedia({ media: 'print' }); const els = await p.$$('.page');
-  for (let i = 0; i < els.length; i++) await els[i].screenshot({ path: '/tmp/wb/rs' + (i + 1) + '.png' });
+  for (let i = 0; i < els.length; i++) await els[i].screenshot({ path: '/tmp/v3/rs' + (i + 1) + '.png' });
   await b.close();
 })();
