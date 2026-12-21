@@ -20,6 +20,9 @@
 - g2-divide-by-8 youdo-4 (56 dots: past the 40-dot limit).
 - "Is it equal" and true/false items (another kind).
 
+## Spot check fixes (21 Dec)
+From /tmp/review-share-group-divide/SPOTCHECK.md: no L6 fault; soft note 3 taken (the "still to share" dots in rows of 5, rows of 10 past 20, as in the count picture; pictures only). Soft note 2 not taken (the count step needs the dealt plates). Claims unchanged (54).
+
 ## Card faults (lesson data, for Tim)
 - g2-divide-by-4 warm-1 and g1-four-operations-with-mass warm-1: box title glued to the question ("Divide10 shared into 2 groups.", "SharingShare 10 into 2 equal groups.").
 - g1-divide-by-2 exit-1 asks "Circle grouping or sharing" on a card that says "2 equal groups. How many in each group?": the answer is in the question's words (sharing).

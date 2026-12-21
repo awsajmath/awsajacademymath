@@ -16429,6 +16429,16 @@
     s += txt(x0 - 26, r0 + (rows.length - 1) * rh + 30, op, { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + cols.length * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
     return svg(W, H, s);
   }
+  // the exchanges of a 2-number column calculation: + {ex, n} (the small numbers under the next place), − {mk, n} (crossed digits)
+  function dcmMarks(nums, op) {
+    const L = Math.max(...nums.map(dcmDp)), V = nums.map(x => dcmSc(x, L)), lo = -L, hi = Math.max(...V.map(v => String(Math.floor(v / 10 ** L)).length)) - 1;
+    const D = V.map(v => { const o = {}; for (let k = lo; k <= 5; k++) o[k] = Math.floor(v / 10 ** (k + L)) % 10; return o; });
+    if (op === '+') { const ex = {}; let c = 0; for (let k = lo; k <= hi; k++) { c = Math.floor((D.reduce((q, d) => q + d[k], 0) + c) / 10); if (c) ex[k + 1] = c; } return { ex, n: Object.keys(ex).length }; }
+    const d = Object.assign({}, D[0]), mk = {}; let n = 0;
+    for (let k = lo; k <= hi; k++) if (d[k] < D[1][k]) { let j = k + 1; while (j <= hi && !d[j]) j++; if (j > hi) return { mk, n };
+      n++; for (let i = j; i > k; i--) { d[i] -= 1; d[i - 1] += 10; (mk[i] = mk[i] || []).push(d[i]); (mk[i - 1] = mk[i - 1] || []).push(d[i - 1]); } }
+    return { mk, n };
+  }
   // a number line (not to scale) from start with jumps [{d, lab}] (lab '': an empty box), forward or o.back; o.stops {i: label} under
   // the stop after jump i; the end box is empty (o.ask: ?, o.endLab: a given number)
   function dcmHops(start, hops, o) {
@@ -16581,11 +16591,24 @@
       const left = (x, y) => ({ v: Math.max(num(x) - num(y), num(x) * .14), lab: 'left', dash: true });
       // the stories start Read + Circle (Tim, 19 Dec); the model decides the operation; a bar for each calculation
       see = [{ text: 'Read the story two times.' }, { text: `Circle ${cmdList(A.map(a => a.s))}.` }];
-      const chart = (o1, top) => ({ text: `Write ${s0} ${o1} ${s1} in columns. Line up the decimal points.`, pic: () => dcmChart([s0, s1], o1, { top, under: o1 === '+' }) });
-      if (ops === '+') see.push({ text: `Draw a bar model. The parts are ${Lb(s0)} and ${Lb(s1)}. The whole is what you find.`, pic: () => mqBar([[seg(s0, RED), seg(s1, BLUE)]], '?') },
-        chart('+', String(Math.floor((v[0] + v[1]) / 10 ** Ld)).length - 1), { text: `Add each column, from the ${plo}.` });
-      else if (ops === '−') see.push({ text: `Draw a bar model. The whole is ${Lb(s0)}. Take away ${Lb(s1)}. The other part is what is left.`, pic: () => mqBar([[seg(s1, BLUE), { v: Math.max(num(s0) - num(s1), num(s0) * .14), lab: '?', dash: true }]], Lb(s0), RED) },
-        chart('−', 0), { text: `Take away in each column, from the ${plo}.` });
+      const pad0 = dcmDp(s0) !== dcmDp(s1) ? ' Write 0 in the empty place.' : '';
+      const chart = (o1, top) => ({ text: `Write ${s0} ${o1} ${s1} in columns. Line up the decimal points.${pad0}`, pic: () => dcmChart([s0, s1], o1, { top, under: o1 === '+' }) });
+      const LID = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+      const mk1 = ops === '+' && /-across-1$/.test(LID) && Ld === 1 && v[0] < 10 && v[1] < 10 && v[0] + v[1] > 10;
+      if (mk1) {   // the lesson teaches make 1 first, then add the rest: ten frames, then jumps
+        const g1 = 10 - v[0], r1 = v[1] - g1;
+        make = [{ text: `Put ${v[0]} tenths counters on a ten frame. Put ${v[1]} more on the next frame.`, pic: () => dcmFrames2([[v[0], 0], [0, v[1]]]) },
+          { text: 'Move counters to fill the first frame. That frame is 1 whole.', pic: () => dcmFrames2([[v[0], g1], [0, r1]]) }];
+        see.push({ text: `Draw a bar model. The parts are ${Lb(s0)} and ${Lb(s1)}. The whole is what you find.`, pic: () => mqBar([[seg(s0, RED), seg(s1, BLUE)]], '?') },
+          { text: `Draw a number line. Start at ${s0}. Jump to 1. How far is it from ${s0} to 1?`, pic: () => dcmHops(s0, [{ d: g1, lab: '' }], { endLab: '1' }) },
+          { text: `Then jump the rest of ${s1}.`, pic: () => dcmHops(s0, [{ d: g1, lab: '' }, { d: r1, lab: '' }], { stops: { 0: '1' } }) });
+      }
+      else if (ops === '+') { const top = String(Math.floor((v[0] + v[1]) / 10 ** Ld)).length - 1, xm = dcmMarks([s0, s1], '+');
+        see.push({ text: `Draw a bar model. The parts are ${Lb(s0)} and ${Lb(s1)}. The whole is what you find.`, pic: () => mqBar([[seg(s0, RED), seg(s1, BLUE)]], '?') },
+          chart('+', top), { text: `Add each column, from the ${plo}.${xm.n ? ' Exchange when a place has 10 or more.' : ''}`, pic: () => dcmChart([s0, s1], '+', { top, under: true, ex: xm.ex, ask: true }) }); }
+      else if (ops === '−') { const xm = dcmMarks([s0, s1], '−');
+        see.push({ text: `Draw a bar model. The whole is ${Lb(s0)}. Take away ${Lb(s1)}. The other part is what is left.`, pic: () => mqBar([[seg(s1, BLUE), { v: Math.max(num(s0) - num(s1), num(s0) * .14), lab: '?', dash: true }]], Lb(s0), RED) },
+          chart('−', 0), { text: `Take away in each column, from the ${plo}.${xm.n ? ' Exchange when you need to.' : ''}`, pic: () => dcmChart([s0, s1], '−', { mk: xm.mk, ask: true }) }); }
       else if (ops === '−−' || ops === '−+') {
         const b1 = () => mqBar([[seg(s1, BLUE), left(s0, s1)]], Lb(s0), RED);
         see.push({ text: `Draw a bar model. The whole is ${Lb(s0)}. Mark ${Lb(s1)} on it.`, pic: b1 },
@@ -16814,7 +16837,7 @@
   // b plates; dealt counters (or ten rods) dealt so far, 1 at a time; the rest wait in a pile under the plates
   function sgdPlates(c, b, dealt, o) {
     o = o || {}; const rod = o.rod, n = rod ? c / 10 : c, q = n / b, cols = Math.min(b, 5), pw = rod ? 100 : 110, ph = rod ? 100 : 90, rows = Math.ceil(b / cols);
-    const left = n - dealt, per = 12, pileH = left ? Math.ceil(left / per) * (rod ? 74 : 26) + 40 : 0;
+    const left = n - dealt, per = rod ? 12 : n > 20 ? 10 : 5, pileH = left ? Math.ceil(left / per) * (rod ? 74 : 26) + 40 : 0;
     const W = Math.max(370, 40 + cols * (pw + 20)), top = 70, pTop = top + rows * (ph + 26), H = pTop + pileH + 14; let s = '';
     s += box(60, 30, rod ? n : c, RED, 24) + txt(110, 31, rod ? 'ten rods' : o.sketch ? 'dots' : 'counters', { anchor: 'start', size: 20, w: 500 })
       + txt(W - 24, 31, `${b} ${o.what || 'plates'}`, { anchor: 'end', size: 20, w: 600, fill: BLUE });
@@ -16825,7 +16848,7 @@
       for (let j = 0; j < k; j++) { if (rod) s += rodAt(px + pw / 2 + (j - (k - 1) / 2) * 22, py + ph / 2 - 35, RED);
         else { const pr = 4, cx = px + pw / 2 + ((j % pr) - (Math.min(k, pr) - 1) / 2) * 22, cy = py + ph / 2 + (Math.floor(j / pr) - (Math.ceil(k / pr) - 1) / 2) * 22; s += dot(cx, cy, RED); } } }
     if (left) { s += txt(20, pTop + 8, 'still to share', { anchor: 'start', size: 18, w: 500, fill: '#5F6B7A' });
-      for (let j = 0; j < left; j++) { const x = 34 + (j % per) * (rod ? 26 : 24), y = pTop + 30 + Math.floor(j / per) * (rod ? 74 : 26);
+      for (let j = 0; j < left; j++) { const x = 34 + (j % per) * (rod ? 26 : 24) + (!rod && per === 10 && j % 10 >= 5 ? 10 : 0), y = pTop + 30 + Math.floor(j / per) * (rod ? 74 : 26);
         s += rod ? rodAt(x, y - 4, RED) : dot(x, y, RED); } }
     return svg(W, H, s);
   }
@@ -17040,7 +17063,7 @@
       if (lab) g += txt(x, y + 64, cmNb(lab), { size: Math.min(24, Math.floor(260 / Math.max(6, String(lab).length))), fill: BLUE });
       return g; };
     s += side(Lt, xl, py - dy, (o.lab || [])[0], 'l') + side(Rt, xr, py + dy, (o.lab || [])[1], 'r');
-    return svg(W, 318, s);
+    return svg(W, 278, `<g transform="translate(0 -40)">${s}</g>`);   // no empty band over the pans (design check 11)
   }
   // a part-whole model: the whole on top, 2 parts under it (a value, or '?')
   function ebPW(whole, a, b) {
@@ -17135,7 +17158,7 @@
         // the answer must be more than 0: a whole number, or tenths (10g − 2 = 46)
         const ans = !op ? tot / a : op === '+' ? (tot - b) / a : op === '−' ? (tot + b) / a : tot * b;
         if (!bad && so && ans > 0 && Math.abs(ans * 10 - Math.round(ans * 10)) < 1e-9)
-          K = { k: two ? 'two-step' : 'one-step', a, v: vs, op, b, tot, left, so, av, txt: E.txt.replace('□', '?'), name: pre[1], thing: pre[2] };
+          K = { k: two ? 'two-step' : 'one-step', a, v: vs, op, b, tot, left, so, av, txt: E.txt.replace('□', '?'), name: pre[1], thing: pre[2], cup: /^Each cup has/.test(s) };
       }
     }
     /* ---- two unknowns: a sum and a difference, or a sum and times as many */
@@ -17166,7 +17189,8 @@
       const order = lbl ? ['smaller', 'larger'] : (tw.match(/^([a-z]) = ([a-z]) =$/) || []).slice(1);
       if (!lbl && !(order.length === 2 && order.sort().join() === [A1, B1].sort().join())) return null;
       const ord = lbl ? ['the smaller number', 'the larger number'] : (tw.match(/^([a-z]) = ([a-z]) =$/) || []).slice(1);
-      K = { k: 'two-unknowns', S, d, parts, big, small, ord, lbl };
+      const fb = tw !== tail && tw[0] !== '#' ? (d !== null ? `${fmt(S)} − ${d}` : `${fmt(S)} ÷ ${parts + 1}`) : null;   // the card's first blank
+      K = { k: 'two-unknowns', S, d, parts, big, small, ord, lbl, fb };
     }
     if (!K) return null;
     let make = [], see = [], qk = null;
@@ -17266,8 +17290,9 @@
         }
       } else {
         const plus = op === '+';
-        if (plus) make = [{ text: `Put ${a} bags marked ${v} and ${pl(b, 'counter')} on one side of a balance. Put ${pl(tot, 'counter')} on the other side. It is level.`, pic: scale(false) },
-          { text: `Take ${pl(b, 'counter')} off each side. It is still level.`, pic: scale(true) }, { text: `Share the counters that are left into ${a} equal groups, 1 for each bag.`, pic: scale(true, { rings: [K.left ? 'r' : 'l', a] }) }];
+        const bg = K.cup ? 'cup' : 'bag';   // the card's own word
+        if (plus) make = [{ text: `Put ${a} ${bg}s marked ${v} and ${pl(b, 'counter')} on one side of a balance. Put ${pl(tot, 'counter')} on the other side. It is level.`, pic: scale(false) },
+          { text: `Take ${pl(b, 'counter')} off each side. It is still level.`, pic: scale(true) }, { text: `Share the counters that are left into ${a} equal groups, 1 for each ${bg}.`, pic: scale(true, { rings: [K.left ? 'r' : 'l', a] }) }];
         else make = tot + b <= 100 && (tot + b) % a === 0 ? [{ text: `Put ${pl(tot, 'counter')} in a row. Put back the ${b} that were taken away.` }, { text: `Share all the counters into ${a} equal groups, 1 at a time.` }, { text: `${v} is 1 group.` }]
           : (tot + b) % a ? [{ text: `Make ${T0} with place value counters. Put back the ${b} that were taken away.` }, { text: `Share them into ${a} equal groups. Exchange each 1 for 10 tenths when you need to.` }, { text: `${v} is 1 group.` }]
           : [{ text: `Make ${T0} with place value counters. Put back the ${b} that were taken away.` }, { text: `Share them into ${a} equal groups. Exchange when you need to.` }, { text: `${v} is 1 group.` }];
@@ -17296,7 +17321,7 @@
         see = [{ text: `Draw 2 bars. ${Nm(small)} is the short bar. ${Nm(big)} is as long as ${nm(small)}, and ${d} more.`, pic: () => ebBars(r0(false)) },
           { text: `The 2 bars together make ${S0}.`, pic: () => ebBars(r0(false), { brace: S0 }) },
           { text: `Take away the extra ${d}: work out ${S0} − ${d}. What is left is 2 equal bars.`, pic: () => ebBars(r0(true), { brace: S0 }) },
-          { text: `Share it into 2 equal parts. 1 part is ${nm(small)}. Add ${d} to it to get ${nm(big)}.` }];
+          { text: `Share it into 2 equal parts. 1 part is ${nm(small)}.` }, { text: `Add ${d} to ${lbl ? 'it' : small} to get ${nm(big)}.` }];
         qk = { text: `Take away the extra ${d} from ${S0}. Then share what is left into 2 equal parts.` };
       } else {
         const k = parts;
@@ -17309,7 +17334,7 @@
           { text: `Share ${S0} into ${k + 1} equal parts. ${small} is 1 part. ${big} is ${k} parts.` }];
         qk = { text: `${k + 1} equal parts make ${S0}. Share ${S0} into ${k + 1} equal parts.` };
       }
-      see.push({ text: `So write ${ord[0]} and ${ord[1]}.` });
+      see.push({ text: K.fb ? `So write ${K.fb}. Then write ${ord[0]} and ${ord[1]}.` : `So write ${ord[0]} and ${ord[1]}.` });
     }
     if (quick) { if (!qk) return null; return { type: 'equation-balance', kind: K.k, make: [], see: [qk] }; }
     return { type: 'equation-balance', kind: K.k, make, see };
