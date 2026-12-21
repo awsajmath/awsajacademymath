@@ -273,7 +273,10 @@ T('tally', 'Tally chart', T2, 'Kind / Tally / Total rows; gates of 5; count in 5
   'cats, counts (or n), hide, table', {'cats': ['red', 'blue', 'green'], 'counts': [7, 4, 9]})
 T('pictogram', 'Picture graph', T2, 'Rows of pictures with a key (each = n); part pictures cut.', 'picture graphs, keys, comparing', '2.MD.D.10, 3.MD.B.3', '1-3',
   'cats, vals, key, unit, icon, hideKey', {'cats': ['Mon', 'Tue'], 'vals': [6, 4], 'key': 2}, variant_of='barchart')
-T('picturegraph', 'Picture graph', T2, 'Same as pictogram.', 'as pictogram', '2.MD.D.10', '1-3', 'as pictogram', {'cats': ['A', 'B'], 'vals': [3, 5]}, variant_of='barchart')
+T('picturegraph', 'Picture graph', 'tk/picturegraph.js', 'A picture graph that fills the stage: big clip-art pictures that match the problem (coins for riyals, balls, children, books, fruit, stickers, shells; thick outlines, flat colour), a KEY box ("each [picture] = N"; half = N/2, a quarter = N/4 when the key needs it), part pictures cut like a pie with the rest dashed, bold row labels. Show me reads the key, counts a row by the key with hop numbers (a +5 chip for a half), compares 2 rows (a dashed drop line, a bracket "7 more", 6 < 13), adds every row (partial sums), draws or completes a row (the new pictures glow, then the hops), says how many circles a number needs. Try it: tap a space to add a picture, tap again to take it away, the right side of a space makes a half (a quarter where the key needs it); build the problem\'s rows, a gentle hint ("Running is 10. Count in 5s: 5, 10."), then pick the number.',
+  'picture graphs, keys with scale, half pictures, reading, comparing, totals, drawing a scaled picture graph', '2.MD.D.10, 3.MD.B.3', '1-3',
+  'cats, vals (a "?" for the row to find), answers (fill the "?" rows in order), key, unit, icon ("coin"|"ball"|"kid"|"book"|"pear"|"apple"|"sticker"|"shell"|"dot"), ask ("read"|"compare"|"total"|"draw"|"complete"|"circles"), row (the row to draw or read), rows (the 2 rows to compare), title; with only cats/vals/key the problem\'s words choose the plan',
+  {'cats': ['Football', 'Swimming', 'Running'], 'vals': [20, 15, 10], 'key': 5, 'unit': 'children', 'ask': 'draw', 'row': 'Football'})
 T('barchart', 'Bar graph', T2, 'Bars on a scale (step 1, 2, 5, 10 ...), double bars, "?" bars; tap 2 bars to compare.',
   'reading and drawing bar graphs, scales, how many more', '2.MD.D.10, 3.MD.B.3', '1-5',
   'cats, vals, vals2 + series, step, max, title, axis, xlabel, showValues', {'cats': ['PE', 'Art', 'Math'], 'vals': [8, 6, 10], 'step': 2})
@@ -626,7 +629,7 @@ PLACE = {
              'countmat', 'zoomline', 'shapes2d'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
-              'calendar', 'jug', 'scale', 'thermometer', 'symmetry'],     # squarer drawings with small text in a tab (tool audit D15)
+              'calendar', 'jug', 'scale', 'thermometer', 'symmetry', 'picturegraph'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():

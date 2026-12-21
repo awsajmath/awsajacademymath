@@ -44133,5 +44133,518 @@
     "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
    ]
   }
+ ],
+ "g3-draw-scaled-picture-and-bar-graphs": [
+  {
+   "q": "picturegraph-21dec warm-2",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Pears"
+     ],
+     "vals": [
+      6
+     ],
+     "key": 2
+    },
+    {
+     "k": "countingstick",
+     "step": 2,
+     "ask": [
+      3
+     ],
+     "answer": 6
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 2,
+     "total": "?",
+     "answer": 6
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Apples",
+      "Pears"
+     ],
+     "vals": [
+      8,
+      6
+     ],
+     "key": 2,
+     "unit": "children",
+     "row": "Pears"
+    },
+    {
+     "k": "countingstick",
+     "step": 2,
+     "ask": [
+      3
+     ],
+     "answer": 6
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 2,
+     "total": "?",
+     "answer": 6
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the slide graph has an Apples row too (Apples 8, Pears 6); Show me counts the Pears row in 2s: 2, 4, 6"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec pre-2",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Riyals"
+     ],
+     "vals": [
+      30
+     ],
+     "key": 10
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    },
+    {
+     "k": "coins",
+     "notes": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Ali"
+     ],
+     "vals": [
+      30
+     ],
+     "key": 10,
+     "unit": "riyals"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    },
+    {
+     "k": "coins",
+     "notes": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the row is Ali (not \"Riyals\"); Show me counts the 3 coins in 10s: 10, 20, 30"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec ido-0",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Child 1",
+      "Omar",
+      "Mariam"
+     ],
+     "vals": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      8,
+      6,
+      10
+     ],
+     "key": 2
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 8,
+     "each": 2,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Sara",
+      "Omar",
+      "Mariam"
+     ],
+     "vals": [
+      8,
+      6,
+      10
+     ],
+     "key": 2,
+     "unit": "books",
+     "ask": "draw",
+     "row": "Sara"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 8,
+     "each": 2,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the table's rows (Sara, not \"Child 1\") and numbers; Show me draws Omar and Mariam, then Sara: 2, 4, 6, 8 is 4 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec wedo-1",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Sport 1",
+      "Swimming",
+      "Running"
+     ],
+     "vals": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      20,
+      15,
+      10
+     ],
+     "key": 5
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Football",
+      "Swimming",
+      "Running"
+     ],
+     "vals": [
+      20,
+      15,
+      10
+     ],
+     "key": 5,
+     "unit": "children",
+     "ask": "draw",
+     "row": "Football"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the table's rows (Football, not \"Sport 1\"); Show me draws Swimming and Running, then Football: 5, 10, 15, 20 is 4 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec youdo-0",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Child 1",
+      "Noor"
+     ],
+     "vals": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      6,
+      4
+     ],
+     "key": 2
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 6,
+     "each": 2,
+     "mode": "group",
+     "answer": 3
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Ali",
+      "Noor"
+     ],
+     "vals": [
+      6,
+      4
+     ],
+     "key": 2,
+     "unit": "stickers",
+     "ask": "draw",
+     "row": "Ali"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 2,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 6,
+     "each": 2,
+     "mode": "group",
+     "answer": 3
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the table's rows (Ali, not \"Child 1\"); Show me draws Noor, then Ali: 2, 4, 6 is 3 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec youdo-5",
+   "old": [
+    {
+     "k": "picturegraph",
+     "key": 10
+    },
+    {
+     "k": "fractionbar",
+     "den": 2,
+     "shaded": 1
+    },
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Class D"
+     ],
+     "vals": [
+      35
+     ],
+     "key": 10,
+     "unit": "riyals"
+    },
+    {
+     "k": "fractionbar",
+     "den": 2,
+     "shaded": 1
+    },
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the problem's own row (Class D, QR 35), not made-up A-D rows; Show me: 3 circles make 30, 5 more is half a circle"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec exit-0",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Books"
+     ],
+     "vals": [
+      "?"
+     ],
+     "answers": [
+      20
+     ],
+     "key": 5
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Ali"
+     ],
+     "vals": [
+      20
+     ],
+     "key": 5,
+     "unit": "books"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "sharemat",
+     "total": 20,
+     "each": 5,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the slide's row is Ali (not \"Books\"); Show me counts in 5s to 20: 4 circles"
+   ]
+  },
+  {
+   "q": "picturegraph-21dec youdo-4",
+   "old": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Shells"
+     ],
+     "vals": [
+      "?"
+     ],
+     "answers": [
+      45
+     ],
+     "key": 5
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 45,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 5,
+     "total": 45,
+     "answer": 9
+    }
+   ],
+   "new": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Huda"
+     ],
+     "vals": [
+      45
+     ],
+     "key": 5,
+     "unit": "shells"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 45,
+     "step": 5,
+     "labels": "all"
+    },
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 5,
+     "total": 45,
+     "answer": 9
+    }
+   ],
+   "why": [
+    "the Picture graph tool (built 21 Dec): the row is Huda (not \"Shells\"); Show me counts in 5s to 45: 9 circles"
+   ]
+  }
  ]
 }
