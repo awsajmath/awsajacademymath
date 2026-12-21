@@ -50,16 +50,16 @@ L = dict(
              notes="SAY: '8 is 2 × 4. Cut the array in half at the red line: 20 dots in each half. Now share one half into 4 rows: 5 in each row.' Fill the chain: 20, then 5. CHECK: 5 × 8 = 40."),
         dict(prompt="138 ÷ 6", svg=C(["138", None, None], ["÷ 2", "÷ 3"]), a="138 ÷ 2 = 69, 69 ÷ 3 = 23. So 138 ÷ 6 = 23",
              notes="THINK ALOUD: '6 is 2 × 3. Halving 138 is easy: 69. Then 69 ÷ 3: 23.' SAY: 'Two easy steps instead of one hard step.' CHECK: 23 × 6 = 138."),
-        dict(prompt="Tiny works out 252 ÷ 6 by dividing by 3, then by 3. Is Tiny right?", svg=col(T("Tiny", "6 = 3 + 3, so I divide by 3 and then by 3.", 460), C(["252", "84", "28"], ["÷ 3", "÷ 3"]), gap=10),
+        dict(prompt="Dalal works out 252 ÷ 6 by dividing by 3, then by 3. Is Dalal right?", svg=col(T("Dalal", "6 = 3 + 3, so I divide by 3 and then by 3.", 460), C(["252", "84", "28"], ["÷ 3", "÷ 3"]), gap=10),
              work=yes_no() + f'<p class="frame">252 ÷ 6 = {BOX}</p>', a="No. 3 + 3 = 6, but ÷ 3 ÷ 3 is ÷ 9. Split with ×: 6 = 2 × 3. 252 ÷ 2 = 126, 126 ÷ 3 = 42",
              notes="ASK: 'Check: 28 × 6 = 168. Is that 252?' SAY: 'Dividing by 3 then 3 is dividing by 9, because 3 × 3 = 9. Split the divisor with ×.' Redo: ÷ 2 then ÷ 3 = 42."),
     ],
     wedo=[
         dict(prompt="36 ÷ 9", svg=C(["36", None, None], ["÷ 3", "÷ 3"]), a="36 ÷ 3 = 12, 12 ÷ 3 = 4. So 36 ÷ 9 = 4",
              notes="ASK: 'What times what makes 9?' (3 × 3.) Partner A does step 1, partner B step 2. CHECK: 4 × 9 = 36."),
-        dict(prompt="Mo and Rosie work out 168 ÷ 8. Who is right?", svg=col(row(T("Mo", "÷ 2, then ÷ 4", 240), C(["168", None, None], ["÷ 2", "÷ 4"], minw=80, gap=80), gap=10),
-                                                                            row(T("Rosie", "÷ 2 three times", 240), C(["168", None, None, None], ["÷ 2", "÷ 2", "÷ 2"], minw=80, gap=80), gap=10), gap=12),
-             work=choices(["Mo", "Rosie", "Both"]), a="Both: Mo gets 84, then 21. Rosie gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
+        dict(prompt="Mo and Reem work out 168 ÷ 8. Who is right?", svg=col(row(T("Mo", "÷ 2, then ÷ 4", 240), C(["168", None, None], ["÷ 2", "÷ 4"], minw=80, gap=80), gap=10),
+                                                                            row(T("Reem", "÷ 2 three times", 240), C(["168", None, None, None], ["÷ 2", "÷ 2", "÷ 2"], minw=80, gap=80), gap=10), gap=12),
+             work=choices(["Mo", "Reem", "Both"]), a="Both: Mo gets 84, then 21. Reem gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
              notes="Partners each do one way. ASK: 'Why do both work?' (2 × 4 = 8 and 2 × 2 × 2 = 8.) SAY: 'Halving three times is dividing by 8.'"),
         dict(prompt="15 ÷ 5 = 3. Use it.", work=S("150 ÷ 5 = □", "1,500 ÷ 5 = □", "1,515 ÷ 5 = □"), a="30 · 300 · 303",
              notes="ASK: '150 is 15 tens. 15 tens ÷ 5?' (3 tens = 30.) Then 300. For 1,515: 1,500 ÷ 5 = 300 and 15 ÷ 5 = 3, so 303."),
@@ -101,15 +101,15 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>split the divisor</b> = 8 = 2 × 4</li><li><b>one step at a time</b> = ÷ 2, then ÷ 4</li><li><b>efficient</b> = quick and accurate</li></ul>
 <h4>Teacher words</h4><ul><li>“What times what makes 6?”</li><li>“Which way is quicker for these numbers?”</li><li>“Check with multiplication.”</li></ul>
 <h4>Routine</h4><p>Look at the numbers, choose a way, divide step by step, check with multiplication.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>40 ÷ 8: cut an array in half, then into 4 rows.</li><li>138 ÷ 6: ÷ 2, then ÷ 3.</li><li>Tiny's 252 ÷ 6: the split must use ×.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>40 ÷ 8: cut an array in half, then into 4 rows.</li><li>138 ÷ 6: ÷ 2, then ÷ 3.</li><li>Dalal's 252 ÷ 6: the split must use ×.</li></ol>
 <h4>Watch for</h4><ul><li><b>Splits with +:</b> “3 + 3 = 6, but ÷ 3 ÷ 3 is ÷ 9.”</li><li><b>Multiplies in step 2:</b> “Both steps divide.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A does step 1, partner B step 2. Then compare ways: “Which was quicker?”</p>
-<h4>Watch for</h4><ul><li><b>Thinks only one way is right:</b> “Mo and Rosie both split 8 with ×.”</li><li><b>1,515 ÷ 5 = 33:</b> “1,500 ÷ 5 is 300.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Thinks only one way is right:</b> “Mo and Reem both split 8 with ×.”</li><li><b>1,515 ÷ 5 = 33:</b> “1,500 ÷ 5 is 300.”</li></ul>
 <h4>If stuck</h4><p>Counters or a dot array: halve, then share.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, multiplication charts (read down the column) and squared paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: dividing in two steps with a split divisor. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>396 ÷ 6: 198, then 66. Shows: splits 6 into 2 × 3 and divides in two steps.</li><li>12 ÷ 4 = 3, so 1,200 ÷ 4 = 300. Shows: scales a known fact by 100.</li></ul>
-<h4>Show call</h4><p>“Tiny works out 486 ÷ 9 as 486 ÷ 3, then ÷ 3. Is that right?” (Yes: 162, then 54, because 3 × 3 = 9.)</p>""",
+<h4>Show call</h4><p>“Dalal works out 486 ÷ 9 as 486 ÷ 3, then ÷ 3. Is that right?” (Yes: 162, then 54, because 3 × 3 = 9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ = ___ × ___, so I divide by ___, then by ___.” “This way is quicker because ___.”</p><h4>Support</h4><p>Dot arrays, counters, multiplication chart.</p>""",
 }
@@ -142,14 +142,14 @@ for p, g in zip(L["ido"], [
         ell="Frame: “138 divided by 2 is ___.”", tier2="Counters for 69 ÷ 3.",
         steps="1. 138 ÷ 2 = 69. 2. 69 ÷ 3 = 23. 3. Check: 23 × 6.",
         watch="Writing 69 and stopping. Response: “Is there a second step?”"),
-    _gd(point="Split with ×, not + (Tiny).", say="“What is 3 × 3?”",
-        student="“Tiny is wrong. 3 × 3 = 9, so ÷ 3 ÷ 3 is ÷ 9.”",
-        ell="Frame: “Tiny split 6 with ___, but we need ___.”", tier2="Check Tiny's answer: 28 × 6.",
+    _gd(point="Split with ×, not + (Dalal).", say="“What is 3 × 3?”",
+        student="“Dalal is wrong. 3 × 3 = 9, so ÷ 3 ÷ 3 is ÷ 9.”",
+        ell="Frame: “Dalal split 6 with ___, but we need ___.”", tier2="Check Dalal's answer: 28 × 6.",
         steps="1. Check: 28 × 6 = 168. 2. Split 6 = 2 × 3. 3. 252 ÷ 2 = 126. 4. 126 ÷ 3 = 42.",
-        watch="Agreeing with Tiny. Response: “Does 28 × 6 make 252?”"),
+        watch="Agreeing with Dalal. Response: “Does 28 × 6 make 252?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="÷ 9 is ÷ 3, then ÷ 3.", say="“What times what makes 9?”", student="“9 = 3 × 3, so I divide by 3, then by 3.”",
+    _gd(point="÷ 9 is ÷ 3, then ÷ 3.", steps=["9 = 3 × 3, so divide by 3, then by 3.", "36 ÷ 3 = 12.", "12 ÷ 3 = 4."], say="“What times what makes 9?”", student="“9 = 3 × 3, so I divide by 3, then by 3.”",
         ell="Partner A says step 1, partner B says step 2.", tier2="Counters.",
         watch="Splitting 9 as 4 + 5. Response: “Split with ×.”"),
     _gd(point="Two ways to split 8.", say="“Why do both work?”", student="“Both are right because 2 × 4 and 2 × 2 × 2 make 8.”",
@@ -172,7 +172,7 @@ for p, g in zip(L["youdo"], [
         tell="“The answer from step 1 starts step 2.”", ell="Frame: “4 = 2 times 2.”",
         tier2="Counters.", watch="Writing 14 as the final answer. Response: “Halve again.”"),
     _gd(point="÷ 6 as ÷ 2, then ÷ 3.",
-        steps="1. 96 ÷ 2 = 48. 2. 48 ÷ 3 = 16.",
+        steps=["96 ÷ 2 = 48.", "48 ÷ 3 = 16."],
         tell="“Both arrows divide.”", ell="Frame: “6 = 2 times 3.”",
         tier2="Multiplication chart: 3s column for 48.", watch="Writing 144. Response: “÷ 3, not × 3.”"),
     _gd(point="★★ Choose the split.",
@@ -237,8 +237,8 @@ intros(L,
     prereq=["In this problem we find a missing factor.", "In this problem we divide with short division.",
             "In this problem we use a fact we know."],
     ido=["In this problem we split 8 into 2 × 4 with an array.", "In this problem we divide by 2, then by 3.",
-         "In this problem we check how Tiny splits 6."],
-    wedo=["In this problem we divide by 3, then by 3.", "In this problem we check Mo and Rosie.",
+         "In this problem we check how Dalal splits 6."],
+    wedo=["In this problem we divide by 3, then by 3.", "In this problem we check Mo and Reem.",
           "In this problem we use a fact we know.", "In this problem we halve, then halve again."],
     youdo=["In this problem we split the array.", "In this problem we circle the way that is the same as ÷ 8.",
            "In this problem we divide 96 by 6.", "In this problem we choose how to split 8.",
@@ -291,7 +291,7 @@ SUP = {
         sup(["Place value counters for 852: share each column into 4 rows."], ["Bar model: 852 in 4 equal parts."], "“Share each place, exchange what is left.”", [SH(852, 4)]),
     ],
     "ido": [two(40, 2, 4), two(138, 2, 3),
-            sup(["Check Tiny with counters: 28 groups of 6 is only 168.", "Split 6 as 2 × 3 and share 252 into 2, then 3."], ["Bar model: 252 in 2 parts of 126; 126 in 3 parts of 42."], "“Split the divisor with ×.”", [SH(252, 2), SH(126, 3)])],
+            sup(["Check Dalal with counters: 28 groups of 6 is only 168.", "Split 6 as 2 × 3 and share 252 into 2, then 3."], ["Bar model: 252 in 2 parts of 126; 126 in 3 parts of 42."], "“Split the divisor with ×.”", [SH(252, 2), SH(126, 3)])],
     "wedo": [two(36, 3, 3),
              sup(["168 counters (base 10): halve: 84; halve: 42; halve: 21.", "Or halve once (84) and share into 4 (21)."], ["Two chains: ÷ 2, ÷ 4 and ÷ 2, ÷ 2, ÷ 2."], "“2 × 4 = 8 and 2 × 2 × 2 = 8.”", [SH(168, 2), SH(84, 4), SH(84, 2)]),
              sup(["15 tens ÷ 5 = 3 tens; 15 hundreds ÷ 5 = 3 hundreds.", "1,515 is 1,500 and 15."], ["Place value chart: 1,500 and 15, each ÷ 5."], "“Use 15 ÷ 5 = 3 in each place.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,515"}]),

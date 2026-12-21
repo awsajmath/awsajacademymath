@@ -1,0 +1,276 @@
+{
+ "pre-0": {
+  "goal": "We find: 4, 6, ?, ?",
+  "steps": [
+   "Count in 2s. Each step adds 2.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "8 + 2 = 10.",
+   "So 4, 6, 8, 10."
+  ],
+  "why": "8 is 2 more than 6, and 10 is 2 more than 8.",
+  "say": [
+   "Counting in 2s adds 2 each time.",
+   "4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 8 and 10."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 3 = ?",
+  "steps": [
+   "Turn it: 10 × 3 = 3 × 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 10 × 3 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "10 × 3 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: 5 × 3 = ?",
+  "steps": [
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "exit-0": {
+  "goal": "We find: how many groups of 4 in 20.",
+  "steps": [
+   "Circle 4 at a time: 4, 8, 12, 16, 20.",
+   "Count the circles: 5.",
+   "So 20 ÷ 4 = 5. There are 5 groups."
+  ],
+  "why": "5 × 4 = 20.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "There are 5 groups."
+  ],
+  "answer": "20 ÷ 4 = 5. There are 5 groups.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many candies in each bag. 15 candies shared equally into 3 bags.",
+  "steps": [
+   "There are 15 candies and 3 bags.",
+   "Share: deal 1 into each bag, round and round.",
+   "Stop when none are left. Count 1 bag: 5.",
+   "So 15 ÷ 3 = 5. There are 5 candies in each bag."
+  ],
+  "why": "5 + 5 + 5 = 15.",
+  "say": [
+   "15 ÷ 3 = 5.",
+   "5 candies in each bag."
+  ],
+  "answer": "15 ÷ 3 = 5. There are 5 candies in each bag.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 12 counters shared equally into 3 groups.",
+  "steps": [
+   "There are 12 counters and 3 groups.",
+   "Draw 1 dot in each ring. Go around again until 12.",
+   "Count 1 ring: 4.",
+   "So 12 ÷ 3 = 4."
+  ],
+  "why": "4 + 4 + 4 = 12.",
+  "say": [
+   "4 in each.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "12 ÷ 3 = 4."
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 2 in 14.",
+  "steps": [
+   "Circle 2 at a time: 2, 4, 6, 8, 10, 12, 14.",
+   "Count the circles: 7.",
+   "So 14 ÷ 2 = 7."
+  ],
+  "why": "7 × 2 = 14.",
+  "say": [
+   "There are 7 groups.",
+   "14 ÷ 2 = 7."
+  ],
+  "answer": "14 ÷ 2 = 7."
+ },
+ "wedo-2": {
+  "goal": "We find: the number in each part. 30 ÷ 5 = ?",
+  "steps": [
+   "The whole is 30. There are 5 equal parts.",
+   "Think: ? × 5 = 30.",
+   "6 × 5 = 30.",
+   "So 30 ÷ 5 = 6. Write 6 in each part."
+  ],
+  "why": "5 parts of 6 make 30.",
+  "say": [
+   "6 × 5 = 30.",
+   "So 30 ÷ 5 = 6.",
+   "6 in each part."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "wedo-3": {
+  "goal": "We find: how many teams of 5 from 20 children. Is it sharing or grouping?",
+  "steps": [
+   "We know each team has 5. We make groups of 5: grouping.",
+   "Count in 5s to 20: 5, 10, 15, 20.",
+   "Count the groups: 4.",
+   "So 20 ÷ 5 = 4 teams. It is grouping."
+  ],
+  "why": "4 × 5 = 20.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 teams.",
+   "It is grouping."
+  ],
+  "answer": "20 ÷ 5 = 4 teams. It is grouping."
+ },
+ "youdo-0": {
+  "goal": "We find: 10 counters shared equally into 2 groups.",
+  "steps": [
+   "There are 10 counters and 2 groups.",
+   "Draw 1 in each ring. Go around again until 10.",
+   "Count 1 ring: 5.",
+   "So 10 ÷ 2 = 5."
+  ],
+  "why": "5 + 5 = 10.",
+  "say": [
+   "5 in each.",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "10 ÷ 2 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: the number in each part. 18 ÷ 2 = ?",
+  "steps": [
+   "The whole is 18. There are 2 equal parts.",
+   "Half of 18 is 9.",
+   "Check: 9 + 9 = 18.",
+   "So 18 ÷ 2 = 9. Write 9 in each part."
+  ],
+  "why": "2 parts of 9 make 18.",
+  "say": [
+   "9 + 9 = 18.",
+   "18 ÷ 2 = 9."
+  ],
+  "answer": "18 ÷ 2 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 27 = .",
+  "steps": [
+   "Write 36 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 36 + 27 = 63."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "36 + 27 = 63."
+  ],
+  "answer": "36 + 27 = 63."
+ },
+ "ido-0": {
+  "goal": "We find: 15 counters shared into 5 groups, and the division.",
+  "steps": [
+   "Draw a bar for 15. Split it into 5 equal parts.",
+   "There are 15 altogether. There are 5 groups.",
+   "Deal 1 at a time. Each part is 3.",
+   "Check: 3 + 3 + 3 + 3 + 3 = 15.",
+   "So 15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3."
+  ],
+  "why": "We know the number of groups, so we share to find how many in each.",
+  "say": [
+   "I know there are 5 groups.",
+   "I deal 1 at a time.",
+   "3 in each group.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3."
+ },
+ "ido-1": {
+  "goal": "We find: 15 counters in groups of 5, and the division.",
+  "steps": [
+   "Draw a bar for 15. Mark off parts of 5: 5, 10, 15.",
+   "There are 15 altogether. There are 5 in each group.",
+   "Count the parts: 3 groups.",
+   "Check: 5 + 5 + 5 = 15.",
+   "So 15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
+  ],
+  "why": "We know the size of each group, so we count how many groups.",
+  "say": [
+   "I know each group has 5.",
+   "I take 5 at a time.",
+   "3 groups of 5.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
+ },
+ "youdo-1": {
+  "goal": "We find: how many groups of 6.",
+  "steps": [
+   "Count the cubes: 30.",
+   "Circle 6 cubes. Then circle 6 more, until every one is in a ring.",
+   "Count in 6s: 6, 12, 18, 24, 30.",
+   "Count the rings: 5.",
+   "So there are 5 groups of 6."
+  ],
+  "why": "Each ring has 6, so the rings tell us how many groups.",
+  "say": [
+   "Each group has 6.",
+   "6, 12, 18, 24, 30.",
+   "There are 5 groups."
+  ],
+  "answer": "5 groups.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many groups of 5 can be made from 35.",
+  "steps": [
+   "Draw a bar for 35.",
+   "Mark off parts of 5: 5, 10, 15, 20, 25, 30, 35.",
+   "Count the parts: 7.",
+   "35 ÷ 5 = 7.",
+   "So 7 groups of 5 can be made from 35."
+  ],
+  "why": "We know 5 go in each group, so we count how many 5s make 35.",
+  "say": [
+   "I count in 5s to 35.",
+   "There are 7 fives.",
+   "35 ÷ 5 = 7."
+  ],
+  "answer": "7 groups."
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers each person gets.",
+  "steps": [
+   "Dana and 1 friend: that is 2 people.",
+   "Draw a bar for 16. Split it into 2 equal parts.",
+   "Each part is 8. Check: 8 + 8 = 16.",
+   "So 16 ÷ 2 = 8. Each person gets 8 stickers."
+  ],
+  "why": "Dana gets stickers too, so we share 16 into 2 equal parts.",
+  "say": [
+   "Dana and 1 friend.",
+   "That is 2 people.",
+   "16 ÷ 2 = 8."
+  ],
+  "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "youdo-8": {
+  "goal": "We find: 1 more than 12.",
+  "steps": [
+   "Start at 12.",
+   "Count on 1.",
+   "So 1 more than 12 is 13."
+  ],
+  "why": "13 comes just after 12.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 12 is 13."
+  ],
+  "answer": "1 more than 12 is 13."
+ },
+ "warm-0": {
+  "goal": "We find: 5 − 2 = ?",
+  "steps": [
+   "Count the cubes: 5.",
+   "Take away 2.",
+   "Count the cubes left: 1, 2, 3.",
+   "So 5 − 2 = 3."
+  ],
+  "why": "5 take away 2 leaves 3.",
+  "say": [
+   "5 take away 2.",
+   "Count the cubes left.",
+   "5 − 2 = 3."
+  ],
+  "answer": "5 − 2 = 3."
+ },
+ "pre-0": {
+  "goal": "We decide: is the ten frame full? How many?",
+  "steps": [
+   "Look for an empty space in the ten frame.",
+   "There are no empty spaces.",
+   "So the ten frame is full. There are 10 counters."
+  ],
+  "why": "A full ten frame has no empty spaces. A full frame is 10.",
+  "say": [
+   "No empty spaces.",
+   "A full frame is 10.",
+   "There are 10 counters."
+  ],
+  "answer": "Yes, the ten frame is full. There are 10 counters."
+ },
+ "ido-1": {
+  "goal": "We find: 1 ten and 2 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 2 ones from 10.",
+   "So 1 ten is 10. 2 more ones: 12."
+  ],
+  "why": "1 ten is 10. 2 more ones make 12.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 2 ones is 12."
+  ],
+  "answer": "1 ten and 2 ones is 12."
+ },
+ "wedo-1": {
+  "goal": "We find: 13 = ? ten and ? ones.",
+  "steps": [
+   "Draw 13 counters. Fill a ten frame first.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count the counters in the next frame. That is the ones.",
+   "So 13 has 1 ten and 3 ones."
+  ],
+  "why": "1 full frame is 1 ten. 3 more counters are 3 ones.",
+  "say": [
+   "Fill a ten frame first.",
+   "The full frame is 1 ten.",
+   "13 has 1 ten, 3 ones."
+  ],
+  "answer": "13 has 1 ten and 3 ones."
+ },
+ "youdo-0": {
+  "goal": "We find: 12 = ? ten and ? ones.",
+  "steps": [
+   "Draw 12 counters. Fill a ten frame first.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count the counters in the next frame. That is the ones.",
+   "So 12 has 1 ten and 2 ones."
+  ],
+  "why": "1 full frame is 1 ten. 2 more counters are 2 ones.",
+  "say": [
+   "Fill a ten frame first.",
+   "The full frame is 1 ten.",
+   "12 has 1 ten, 2 ones."
+  ],
+  "answer": "12 has 1 ten and 2 ones."
+ },
+ "exit-1": {
+  "goal": "We find: 1 ten and 3 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 3 ones from 10.",
+   "So 1 ten is 10. 3 more ones: 13."
+  ],
+  "why": "1 ten is 10. 3 more ones make 13.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 3 ones is 13."
+  ],
+  "answer": "1 ten and 3 ones is 13.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 13 = ? ten and ? ones.",
+  "steps": [
+   "Draw 13 counters. Fill a ten frame first.",
+   "Count the full frames. Each full frame is 1 ten.",
+   "Count the counters in the next frame. That is the ones.",
+   "So 13 has 1 ten and 3 ones."
+  ],
+  "why": "1 full frame is 1 ten. 3 more counters are 3 ones.",
+  "say": [
+   "Fill a ten frame first.",
+   "The full frame is 1 ten.",
+   "13 has 1 ten, 3 ones."
+  ],
+  "answer": "13 has 1 ten and 3 ones."
+ },
+ "youdo-4": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "So there are 1 ten and 3 ones."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "1 ten and 3 ones."
+  ],
+  "answer": "There are 1 ten and 3 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: 11 = ? ten and ? one.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 11 has 1 ten and 1 one."
+  ],
+  "why": "11 is 10 and 1 more. The 1 tells the ten. The 1 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "11 is 1 ten, 1 one."
+  ],
+  "answer": "11 has 1 ten and 1 one.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: 12 = 1 ten and ? ones.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 12 has 1 ten and 2 ones."
+  ],
+  "why": "12 is 10 and 2 more. The 1 tells the ten. The 2 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "12 is 1 ten, 2 ones."
+  ],
+  "answer": "12 has 1 ten and 2 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many beads? 1 ten and ? ones.",
+  "steps": [
+   "The 10 red beads are 1 ten.",
+   "Count the white beads: they are the ones.",
+   "Write 1 for the ten, then the ones digit.",
+   "So there are 1 ten and 2 ones. There are 12."
+  ],
+  "why": "10 and 2 more is 12.",
+  "say": [
+   "10 red beads: 1 ten.",
+   "Count the white beads.",
+   "1 ten, 2 ones: 12."
+  ],
+  "answer": "1 ten and 2 ones. There are 12.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: which number is twelve?",
+  "steps": [
+   "twelve is 1 ten and 2 ones.",
+   "Write 1 for the ten, then 2 for the ones.",
+   "2, 21 and 102 do not show 1 ten and 2 ones.",
+   "So circle 12."
+  ],
+  "why": "12 has 1 in the tens place and 2 in the ones place.",
+  "say": [
+   "twelve is 1 ten, 2 ones.",
+   "1, then 2.",
+   "Circle 12."
+  ],
+  "answer": "Circle 12."
+ },
+ "wedo-4": {
+  "goal": "We decide: is 1 ten and 3 ones 103?",
+  "steps": [
+   "Say 1 ten and 3 ones.",
+   "Write 1 for the ten.",
+   "Write 3 for the ones, right after it.",
+   "So circle False. It is 13."
+  ],
+  "why": "1 ten is written as the digit 1 in the tens place, not as 10.",
+  "say": [
+   "1 ten and 3 ones.",
+   "Write 1, then 3.",
+   "It is 13."
+  ],
+  "answer": "False. It is 13."
+ },
+ "exit-0": {
+  "goal": "We find: how many beads? 1 ten and ? ones.",
+  "steps": [
+   "The 10 red beads are 1 ten.",
+   "Count the white beads: they are the ones.",
+   "Write 1 for the ten, then the ones digit.",
+   "So there are 1 ten and 3 ones. There are 13."
+  ],
+  "why": "10 and 3 more is 13.",
+  "say": [
+   "10 red beads: 1 ten.",
+   "Count the white beads.",
+   "1 ten, 3 ones: 13."
+  ],
+  "answer": "1 ten and 3 ones. There are 13.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 11 = ? ten and ? one.",
+  "steps": [
+   "Point to the full frame: 1 ten.",
+   "Count the counters in the next frame.",
+   "So 11 has 1 ten and 1 one."
+  ],
+  "why": "11 is 10 and 1 more. The 1 tells the ten. The 1 tells the ones.",
+  "say": [
+   "The full frame is 1 ten.",
+   "Count the ones.",
+   "11 is 1 ten, 1 one."
+  ],
+  "answer": "11 has 1 ten and 1 one.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 10.",
+   "Count on the counters from 10.",
+   "So 10 and 1 more is 11."
+  ],
+  "why": "1 ten is 10. 1 more one makes 11.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 1 more is 11."
+  ],
+  "answer": "10 and 1 more is 11.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: which number is thirteen?",
+  "steps": [
+   "thirteen is 1 ten and 3 ones.",
+   "Write 1 for the ten, then 3 for the ones.",
+   "3, 31 and 103 do not show 1 ten and 3 ones.",
+   "So circle 13."
+  ],
+  "why": "13 has 1 in the tens place and 3 in the ones place.",
+  "say": [
+   "thirteen is 1 ten, 3 ones.",
+   "1, then 3.",
+   "Circle 13."
+  ],
+  "answer": "Circle 13."
+ },
+ "youdo-6": {
+  "goal": "We find: how to draw 12 on ten frames.",
+  "steps": [
+   "The first frame is full: 1 ten.",
+   "12 is 1 ten and some ones.",
+   "Draw the ones in the second frame.",
+   "So draw 2 counters in the second frame. 12 has 1 ten and 2 ones."
+  ],
+  "why": "10 and 2 more is 12.",
+  "say": [
+   "The full frame is 10.",
+   "Draw the ones.",
+   "12 is 1 ten, 2 ones."
+  ],
+  "answer": "Draw 2 counters in the second frame. 12 has 1 ten and 2 ones."
+ },
+ "youdo-7": {
+  "goal": "We find: how many beads?",
+  "steps": [
+   "The 10 red beads are 1 ten.",
+   "Count on the white beads from 10.",
+   "Write 1 for the ten, then the ones digit.",
+   "So there are 11 beads."
+  ],
+  "why": "10 and 1 more is 11.",
+  "say": [
+   "10 red beads: 1 ten.",
+   "Count on the white beads.",
+   "There are 11 beads."
+  ],
+  "answer": "There are 11 beads.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We decide: which pictures show 13?",
+  "steps": [
+   "A: a full frame and 3. 10 and 3 is 13. Yes.",
+   "B: a rod and 3 cubes. 1 ten and 3 ones is 13. Yes.",
+   "C: 10 and 2 is 12. No.",
+   "So circle A and B."
+  ],
+  "why": "13 is 1 ten and 3 ones. C has only 2 ones.",
+  "say": [
+   "13 is 1 ten, 3 ones.",
+   "Check each picture.",
+   "Circle A and B."
+  ],
+  "answer": "A and B show 13 (C shows 12).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the whole is 7, one part is 5. What is the other part?",
+  "steps": [
+   "The whole is 7.",
+   "One part is 5.",
+   "Count on from 5 to 7: 6, 7. That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "5 and 2 make 7.",
+  "say": [
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "warm-3": {
+  "goal": "We find: the difference between 6 and 4.",
+  "steps": [
+   "Line up 6 cubes and 4 cubes.",
+   "Match each of the 4 cubes to one of the 6.",
+   "2 cubes have no match.",
+   "So the difference is 2."
+  ],
+  "why": "The cubes with no match show how many more 6 is than 4.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 2."
+  ],
+  "answer": "The difference is 2."
+ }
+}

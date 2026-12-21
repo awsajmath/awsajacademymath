@@ -60,7 +60,7 @@
     {
      "id": "G1_Use_a_place_value_chart",
      "title": "Use a place value chart",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -253,7 +253,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-place-value/standard-pre.pdf",
      "key": "g1-place-value/standard-pre-key.pdf",
      "pages": 6,
@@ -332,7 +332,7 @@
         "id": "G1_Use_a_place_value_chart",
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "digits"
        },
@@ -601,7 +601,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-place-value/standard-post.pdf",
      "key": "g1-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -680,7 +680,7 @@
         "id": "G1_Use_a_place_value_chart",
         "title": "Use a place value chart",
         "url": "/lessons/g1-use-a-place-value-chart/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "digits"
        },
@@ -975,7 +975,7 @@
     {
      "id": "G1_Recognise_tens_and_ones",
      "title": "Recognize tens and ones",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -1042,7 +1042,7 @@
     {
      "id": "G1_10s_and_1s_on_the_number_line_to_100",
      "title": "10s and 1s on the number line to 100",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "1.NBT.A.1",
       "2.MD.B.6"
@@ -1071,7 +1071,7 @@
     {
      "id": "G1_Order_objects_and_numbers",
      "title": "Order objects and numbers",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "1.NBT.B.3"
      ],
@@ -1080,7 +1080,7 @@
     {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "1.NBT.A.1",
       "2.NBT.A.2"
@@ -1117,7 +1117,7 @@
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1141,13 +1141,13 @@
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"10s and 1s on the number line to 100\" (G1_10s_and_1s_on_the_number_line_to_100, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"10s and 1s on the number line to 100\" (G1_10s_and_1s_on_the_number_line_to_100, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1159,7 +1159,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-place-value/priority-pre.pdf",
      "key": "g1-place-value/priority-pre-key.pdf",
      "pages": 6,
@@ -1295,8 +1295,8 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Tiny says: “94 = 20 + 70.” Circle True or False.",
-       "form_prompt": "Tiny says: “94 = 20 + 70.” Circle True or False.",
+       "prompt": "Luay says: “94 = 20 + 70.” Circle True or False.",
+       "form_prompt": "Luay says: “94 = 20 + 70.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1308,8 +1308,8 @@
        "paper_answer": "False",
        "answer_full": "False. 20 + 70 = 90, not 94.",
        "points": 1,
-       "help": "Say: \"Tiny says: “94 = 20 + 70.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “94 = 20 + 70.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Luay says: “94 = 20 + 70.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Luay says: “94 = 20 + 70.” Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -1489,7 +1489,7 @@
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1508,7 +1508,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-place-value/priority-post.pdf",
      "key": "g1-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1643,8 +1643,8 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.B.2",
-       "prompt": "Tiny says: “94 = 40 + 50.” Circle True or False.",
-       "form_prompt": "Tiny says: “94 = 40 + 50.” Circle True or False.",
+       "prompt": "Luay says: “94 = 40 + 50.” Circle True or False.",
+       "form_prompt": "Luay says: “94 = 40 + 50.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1656,8 +1656,8 @@
        "paper_answer": "False",
        "answer_full": "False. 40 + 50 = 90, not 94.",
        "points": 1,
-       "help": "Say: \"Tiny says: “94 = 40 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “94 = 40 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Luay says: “94 = 40 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Luay says: “94 = 40 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -1837,7 +1837,7 @@
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1873,7 +1873,7 @@
     {
      "id": "G1_10s_on_the_number_line_to_100",
      "title": "10s on the number line to 100",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "1.NBT.A.1",
       "2.MD.B.6"
@@ -1901,7 +1901,7 @@
     {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "1.NBT.A.1",
       "2.NBT.A.2"
@@ -1911,7 +1911,7 @@
     {
      "id": "G1_Count_on_to_120",
      "title": "Count on to 120",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "1.NBT.A.1"
      ],
@@ -1938,7 +1938,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-place-value/essential-pre.pdf",
      "key": "g1-place-value/essential-pre-key.pdf",
      "pages": 5,
@@ -2015,7 +2015,7 @@
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": "NL"
        },
@@ -2142,7 +2142,7 @@
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2188,7 +2188,7 @@
         "id": "G1_Count_on_to_120",
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
-        "week": "W04",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "trk"
        },
@@ -2200,7 +2200,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-place-value/essential-post.pdf",
      "key": "g1-place-value/essential-post-key.pdf",
      "pages": 2,
@@ -2277,7 +2277,7 @@
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": "NL"
        },
@@ -2404,7 +2404,7 @@
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2449,7 +2449,7 @@
         "id": "G1_Count_on_to_120",
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
-        "week": "W04",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "bundles"
        },

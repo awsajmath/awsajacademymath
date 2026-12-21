@@ -1,0 +1,341 @@
+{
+ "warm-2": {
+  "goal": "We find: how many vertices a triangle has.",
+  "steps": [
+   "A vertex is a corner where 2 sides meet.",
+   "Put a finger on one corner. Mark it.",
+   "Count each corner once: 1, 2, 3.",
+   "So a triangle has 3 vertices."
+  ],
+  "why": "A triangle has 3 corners where 2 sides meet, so 3 vertices.",
+  "say": [
+   "A vertex is a corner",
+   "where 2 sides meet.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A triangle has 3 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: 30 + 20 = ?",
+  "steps": [
+   "30 is 3 tens. 20 is 2 tens.",
+   "Think 3 + 2 = 5.",
+   "5 tens is 50.",
+   "So 30 + 20 = 50."
+  ],
+  "why": "3 + 2 = 5, so 3 tens + 2 tens = 5 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "20 is 2 tens.",
+   "3 + 2 = 5.",
+   "30 + 20 = 50."
+  ],
+  "answer": "30 + 20 = 50."
+ },
+ "pre-1": {
+  "goal": "We decide: which glass has more?",
+  "steps": [
+   "The glasses are the same.",
+   "The water in B is higher.",
+   "So circle B. It has more."
+  ],
+  "why": "In the same glasses, the higher water is more.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "B has more."
+ },
+ "ido-1": {
+  "goal": "We decide: is the volume in A more or less than in B?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A and in B.",
+   "The water in A is higher.",
+   "So circle more. The volume in A is more than in B."
+  ],
+  "why": "In the same glasses, the higher water is more volume.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "The volume in A is more than the volume in B."
+ },
+ "ido-2": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Capacity is the most it can hold.",
+   "Think: fill A, the cup. Pour it into B, the bucket.",
+   "The cup does not fill the bucket.",
+   "So circle B. It has the greater capacity."
+  ],
+  "why": "A bucket holds much more than a cup.",
+  "say": [
+   "Capacity is the most it can hold.",
+   "B, the bucket, has the greater capacity."
+  ],
+  "answer": "B, the bucket, has the greater capacity."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the water in A and B.",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A and in B.",
+   "A has less water. B has more.",
+   "So write <: A < B."
+  ],
+  "why": "The open side of the sign faces the one with more water.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "A < B."
+ },
+ "wedo-3": {
+  "goal": "We find: the glasses in order, least water first.",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A, B and C.",
+   "B is lowest. C is highest.",
+   "So the order is B, A, C."
+  ],
+  "why": "In the same glasses, the lowest water is the least.",
+  "say": [
+   "I find the least first.",
+   "The order is B, A, C."
+  ],
+  "answer": "The order is B, A, C."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for the water in A and B.",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A and in B.",
+   "A has less water. B has more.",
+   "So write <: A < B."
+  ],
+  "why": "The open side of the sign faces the one with more water.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "A < B.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: which glass has more juice?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the juice line in A and in B.",
+   "The juice in B is higher.",
+   "So circle B. It has more juice."
+  ],
+  "why": "In the same glasses, the higher line is more.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "B has more juice."
+ },
+ "youdo-2": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Capacity is the most it can hold.",
+   "Think: fill B, the mug. Pour it into A, the bath.",
+   "The mug does not fill the bath.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "A bath holds much more than a mug.",
+  "say": [
+   "Capacity is the most it can hold.",
+   "A, the bath, has the greater capacity."
+  ],
+  "answer": "A, the bath, has the greater capacity."
+ },
+ "youdo-4": {
+  "goal": "We decide: is the volume in A more or less than in B?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A and in B.",
+   "The water in A is lower.",
+   "So circle less. The volume in A is less than in B."
+  ],
+  "why": "In the same glasses, the lower water is less volume.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "The volume in A is less than the volume in B."
+ },
+ "youdo-5": {
+  "goal": "We decide: which glasses have more water than A?",
+  "steps": [
+   "A is half full. Look across at its water line.",
+   "B: higher than A. Yes.",
+   "C: not higher than A. No.",
+   "D: higher than A. Yes.",
+   "So circle B and D."
+  ],
+  "why": "In the same glasses, a higher water line is more water.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "B and D have more water than A."
+ },
+ "ido-0": {
+  "goal": "We decide: is the glass full, half full or empty?",
+  "steps": [
+   "Look at the water line.",
+   "It is not at the top. It is not at the bottom.",
+   "It is halfway up the glass.",
+   "So circle half full."
+  ],
+  "why": "Water halfway up is half full.",
+  "say": [
+   "The water is halfway up.",
+   "The glass is half full."
+  ],
+  "answer": "The glass is half full."
+ },
+ "wedo-0": {
+  "goal": "We decide: which glass is nearly empty?",
+  "steps": [
+   "Nearly empty means a little water at the bottom.",
+   "Look at the water in A, B and C.",
+   "B has only a little water.",
+   "So circle B. It is nearly empty."
+  ],
+  "why": "Nearly empty means a little water.",
+  "say": [
+   "Nearly empty means a little water.",
+   "B is nearly empty."
+  ],
+  "answer": "B is nearly empty."
+ },
+ "wedo-2": {
+  "goal": "We decide: how can Dhiyab check?",
+  "steps": [
+   "The bottle and the pot are different shapes.",
+   "Looking is not enough.",
+   "Pour the water from one into the other. Does it fill or spill?",
+   "So circle pour one into the other."
+  ],
+  "why": "Different shapes: pour one into the other to check.",
+  "say": [
+   "Different shapes:",
+   "looking is not enough.",
+   "I pour to check."
+  ],
+  "answer": "Dhiyab can pour one into the other."
+ },
+ "youdo-0": {
+  "goal": "We decide: which glass is empty?",
+  "steps": [
+   "Empty means nothing in it.",
+   "Look inside each glass.",
+   "B has no water.",
+   "So circle B. It is empty."
+  ],
+  "why": "Empty means nothing in it.",
+  "say": [
+   "Empty means nothing in it.",
+   "B is empty."
+  ],
+  "answer": "B is empty."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for the water in A and B.",
+  "steps": [
+   "The tanks are the same.",
+   "Find the water line in A and in B.",
+   "The water is at the same height.",
+   "So write =: A = B."
+  ],
+  "why": "Same tanks and the same height: the same amount.",
+  "say": [
+   "Same tanks, same height.",
+   "Equal means the same amount."
+  ],
+  "answer": "A = B."
+ },
+ "youdo-6": {
+  "goal": "We find: the containers in order by capacity, smallest first.",
+  "steps": [
+   "Capacity is the most it can hold.",
+   "B is a spoon. C is a cup. A is a bucket.",
+   "A spoon holds least. A bucket holds most.",
+   "So the order is B, C, A."
+  ],
+  "why": "A spoon holds less than a cup. A cup holds less than a bucket.",
+  "say": [
+   "Capacity is the most it can hold.",
+   "I start with the smallest."
+  ],
+  "answer": "The order is B (spoon), C (cup), A (bucket)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "The glasses are the same. Find each water line.",
+   "A < B: the water in A is lower than in B. True.",
+   "A = C: the water in A and C is level. True.",
+   "So circle True, then True."
+  ],
+  "why": "In the same glasses, a lower water line is less.",
+  "say": [
+   "Same glasses:",
+   "higher water is more volume."
+  ],
+  "answer": "A < B is true. A = C is true.",
+  "note": "The guide's teaching point is cut off; the water lines are only in the picture. Both verdicts are from the key."
+ },
+ "exit-1": {
+  "goal": "We decide: how can Asma check?",
+  "steps": [
+   "The tall glass and the wide glass are different shapes.",
+   "Looking at which is taller is not enough.",
+   "Fill one. Pour it into the other. Does it spill?",
+   "So circle pour one into the other."
+  ],
+  "why": "Different shapes: pour one into the other to check.",
+  "say": [
+   "Different shapes:",
+   "looking is not enough.",
+   "I pour to check."
+  ],
+  "answer": "Asma can pour one into the other."
+ },
+ "pre-2": {
+  "goal": "We decide: is 7 greater than or less than 4.",
+  "steps": [
+   "Line up 7 dots and 4 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So 7 is greater than 4: 7 > 4."
+  ],
+  "why": "The row with dots left over is the greater number.",
+  "say": [
+   "7 has dots left over.",
+   "7 is greater than 4.",
+   "7 > 4."
+  ],
+  "answer": "7 is greater than 4: 7 > 4."
+ }
+}

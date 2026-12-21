@@ -54,7 +54,7 @@ L = dict(
         dict(wide=True, prompt="Round 547,639.", work=frs("Nearest hundred: {B}", "Nearest thousand: {B}", "Nearest ten thousand: {B}", "Nearest hundred thousand: {B}"),
              a="547,600; 548,000; 550,000; 500,000"),
         dict(prompt="Round 82,519 to the nearest 1,000. Circle the answer.", work=mc(["82,000", "83,000", "82,500", "80,000"]), a="b) 83,000"),
-        dict(prompt="A box has 10 tiles. Amir needs 84 tiles. Tiny says: “Amir needs 8 boxes.” Circle True or False.", work=TF,
+        dict(prompt="A box has 10 tiles. Amir needs 84 tiles. Laith says: “Amir needs 8 boxes.” Circle True or False.", work=TF,
              a="False. 8 boxes is only 80 tiles. Amir needs 9 boxes."),
     ],
     youdo=[

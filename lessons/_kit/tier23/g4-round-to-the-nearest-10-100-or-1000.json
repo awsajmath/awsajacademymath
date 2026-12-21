@@ -15,7 +15,7 @@
   "f9d91772d0": "Choice of 2: 0 or 100. Ask, is 86 before or after 50?",
   "b76f70805c": "Smaller: round 143 to the nearest 100 first (100). Then 6,143.",
   "393b09d75b": "Fewer: check 653 and 655 only. Say: 655 rounds up to 660.",
-  "e623182964": "Prerequisite first: say multiples of 1,000: 4,000, 5,000, 6,000. Ask, is 5,025 one of them?",
+  "7953090e80": "Prerequisite first: say multiples of 1,000: 4,000, 5,000, 6,000. Ask, is 5,025 one of them?",
   "2abcd393cf": "Smaller: round 639 to the nearest 10 and 100 first (640, 600). Then 547,639.",
   "1f7acc122a": "Smaller: round 4 to the nearest 10 first (0). Then 74.",
   "80bf0dcf4a": "Smaller: round 552 to the nearest 100 first (600). Then 1,552.",

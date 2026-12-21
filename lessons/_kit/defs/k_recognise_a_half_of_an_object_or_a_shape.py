@@ -269,17 +269,17 @@ L = dict(
         dict(prompt="Circle Yes or No. Is the orange cut in half?", svg=one("orange", size=180, cut=(V, 0)), work=YN,
              a="Yes. The whole is split into 2 equal parts.",
              notes="DO: Point to the whole orange, then to each part. ASK: “Are the 2 parts the same size?” SAY: “Yes. 2 equal parts. Each part is a half.”"),
-        dict(prompt="Tiny says: “I cut the cake in half.” Is Tiny right? Circle 2 answers.", svg=one("cake", size=180, cut=(H, 0.5)), work=YN + EQ,
+        dict(prompt="Eman says: “I cut the cake in half.” Is Eman right? Circle 2 answers.", svg=one("cake", size=180, cut=(H, 0.5)), work=YN + EQ,
              a="No. The parts are not equal.",
              notes="THINK ALOUD: “I see 2 parts. Is one part bigger? Yes. The parts are not equal, so it is not a half.” Fold a paper circle off-center to show it."),
     ],
     wedo=[
         dict(prompt="Circle the orange that is cut in half.", svg=row([dict(shape="orange", cut=(V, 0.5)), dict(shape="orange", cut=(V, 0))], size=150), a="B",
              notes="ASK for each: “Are the parts the same size?” Partners point and say “equal” or “not equal”. Circle B together."),
-        dict(prompt="Kim and Max each shade a half. Circle who is right.",
-             svg=row([dict(shape="circle", cut=(H, 0), shade=1), dict(shape="circle", cut=(-D, 0), shade=1)], size=150).replace(">A</text>", ">Kim</text>").replace(">B</text>", ">Max</text>"),
-             work=choices(["Kim", "Max", "both"]), a="both",
-             notes="SAY: “Kim cut across. Max cut on a slant.” ASK: “Are both cuts 2 equal parts?” Fold a paper circle both ways. Both show a half."),
+        dict(prompt="Khadija and Majid each shade a half. Circle who is right.",
+             svg=row([dict(shape="circle", cut=(H, 0), shade=1), dict(shape="circle", cut=(-D, 0), shade=1)], size=150).replace(">A</text>", ">Khadija</text>").replace(">B</text>", ">Majid</text>"),
+             work=choices(["Khadija", "Majid", "both"]), a="both",
+             notes="SAY: “Khadija cut across. Majid cut on a slant.” ASK: “Are both cuts 2 equal parts?” Fold a paper circle both ways. Both show a half."),
         dict(prompt="Circle the shapes that show a half.", svg=row([dict(shape="square", cut=(D, 0), dash=True), dict(shape="circle", cut=(V, 0.45), dash=True),
                                                                    dict(shape="tri", cut=(V, 0), dash=True)], size=130), a="A and C",
              notes="ASK for each shape: “Fold on the line. Do the parts match?” Use paper shapes. A and C match. B does not."),
@@ -297,7 +297,7 @@ L = dict(
         dict(stars=2, prompt="Circle the triangle that shows a half.", svg=row([dict(shape="tri", cut=(H, -0.35), shade=-1), dict(shape="tri", cut=(V, 0), shade=-1)], size=150),
              a="B"),
         dict(stars=3, prompt="Is half of the shape shaded? Circle Yes or No.", svg=strips(), work=YN, a="Yes. 2 of the 4 equal parts are shaded: the same size as the white part."),
-        dict(stars=3, prompt="Tiny says: “2 parts is always a half.” Circle True or False.", svg=one("rect", size=170, cut=(V, 0.9), fill="#fff0a8"), work=TF,
+        dict(stars=3, prompt="Ahmed says: “2 parts is always a half.” Circle True or False.", svg=one("rect", size=170, cut=(V, 0.9), fill="#fff0a8"), work=TF,
              a="False. The 2 parts must be equal."),
     ],
     exit=[
@@ -322,14 +322,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>equal parts</b> = parts that are the same size</li><li><b>half</b> = 1 of 2 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts?”</li><li>“Are the 2 parts equal: the same size?”</li><li>“Is this a half? How do you know?”</li><li>“Fold it. Do the parts match?”</li></ul>
 <h4>Routine</h4><p>Fold it, check the parts match, say “a half”, then circle. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show a whole orange. Cut it into 2 equal parts.</li><li>Ask: are the parts the same size? Yes: each part is a half.</li><li>Tiny's cake: 2 parts that are not equal. Not a half.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show a whole orange. Cut it into 2 equal parts.</li><li>Ask: are the parts the same size? Yes: each part is a half.</li><li>Eman's cake: 2 parts that are not equal. Not a half.</li></ol>
 <h4>Watch for</h4><ul><li><b>“2 parts is a half”:</b> “Are the parts the same size? Fold and check.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to a part and says “equal” or “not equal”. B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Only one cut is a half:</b> “Kim cut across, Max cut on a slant. Both make 2 equal parts.”</li><li><b>“The bigger half”:</b> “Halves are always equal. There is no bigger half.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Only one cut is a half:</b> “Khadija cut across, Majid cut on a slant. Both make 2 equal parts.”</li><li><b>“The bigger half”:</b> “Halves are always equal. There is no bigger half.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper shapes to fold on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: 2 equal parts is a half; 2 parts that are not equal is not a half. Leave the 4 strips (★★★) until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>B: picks the circle with 2 equal parts.</li><li>Yes, equal: accepts a corner to corner cut as a half.</li></ul>
-<h4>Show call</h4><p>Show Tiny's cake. “Tiny says, ‘I cut it in half.’ Do you agree?” (No. The parts are not equal.)</p>""",
+<h4>Show call</h4><p>Show Eman's cake. “Eman says, ‘I cut it in half.’ Do you agree?” (No. The parts are not equal.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is split into 2 equal parts.” “This is a half because the parts are equal.” “This is not a half because the parts are not equal.”</p><h4>Support</h4><p>Paper circles, squares and rectangles to fold.</p>""",
 }
@@ -364,7 +364,7 @@ for p, g in zip(L["ido"], [
         point="2 equal parts: each part is a half. The parts are the same size, so they match when we fold.", say="“The whole is split into 2 equal parts.”",
         student="“There are 2 halves in a whole.”", ell="Say “half” and point to each part; students echo.",
         tier2="Fold a paper circle in half; lay the 2 parts on top of each other.", watch="Saying 1 half in the whole. Response: “Count the halves: 1, 2.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says the cake is cut in half.",
+    _gd(intro="In this problem we check Eman. Eman says the cake is cut in half.",
         steps=["Count the parts: 2.", "Ask: “Are the parts the same size?”", "No: one part is bigger.", "Say: “Not equal, so not a half.”"],
         tools=[tool("circle")],
         point="2 parts is not enough: they must be equal to be halves.", say="“Is one part bigger?”", student="“No. The parts are not equal.”",
@@ -378,11 +378,11 @@ for p, g in zip(L["wedo"], [
         point="Equal parts make halves.", say="“Are the parts the same size?”", student="“B is cut in half because the parts are equal.”",
         ell="Partners point and say “equal” or “not equal”.", tier2="Forced choice: “Is A equal or not equal?”",
         watch="Circling A. Response: “Is one part of A bigger?”"),
-    _gd(intro="In this problem we check Kim and Max. They cut the circle in different ways.",
-        steps=["Kim cut across. Are the parts equal?", "Max cut on a slant. Are the parts equal?", "Both are equal. Circle “both”."], tools=[tool("circle")],
+    _gd(intro="In this problem we check Khadija and Majid. They cut the circle in different ways.",
+        steps=["Khadija cut across. Are the parts equal?", "Majid cut on a slant. Are the parts equal?", "Both are equal. Circle “both”."], tools=[tool("circle")],
         point="A half can be cut in different ways. Any line through the middle makes 2 equal parts.", say="“Is it still 2 equal parts?”",
         student="“Both show a half.”", ell="Gesture “across” and “slant” with a flat hand.",
-        tier2="Fold 2 paper circles: one across, one on a slant.", watch="Saying only Kim. Response: “Fold Max's circle. Do the parts match?”"),
+        tier2="Fold 2 paper circles: one across, one on a slant.", watch="Saying only Khadija. Response: “Fold Majid's circle. Do the parts match?”"),
     _gd(intro="In this problem we find the shapes that show a half.",
         steps=["Look at the line in each shape.", "Fold on the line in your head. Do the parts match?", "Circle the shapes with equal parts."], tools=[tool("square"), tool("triangle")],
         point="Fold on the line: if the parts match, they are halves.", say="“Fold on the line. Do the parts match?”", student="“A and C show a half.”",
@@ -426,7 +426,7 @@ for p, g in zip(L["youdo"], [
         tier2="Cut the 4 strips out of paper and move them.", tell="“The shaded parts can be apart.”",
         watch="Saying no because the shaded parts are apart. Response: “Move them together. Are they the same as the white part?”",
         reveals="Sees a half that is not in one piece. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny. Tiny says 2 parts is always a half.",
+    _gd(intro="In this problem we check Ahmed. Ahmed says 2 parts is always a half.",
         steps=["1. Count the parts: 2.", "2. Are they the same size? No.", "3. So it is not a half. Circle false."], tools=[tool("rectangle")],
         point="★★★ 2 parts are halves only if they are equal.", ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Cut a paper strip into 2 parts that are not equal.",
         tell="“Look at the picture. Are the parts equal?”", watch="Circling true. Response: “Is the small part the same as the big part?”",
@@ -479,8 +479,8 @@ add_support(L, {
     "ido": [
         S(["Cut a real orange or a paper circle in the middle.", "Lay one part on the other: they match."], ["Draw the orange and its line.", "Color one half."],
           "“2 equal parts. Each part is a half.”", [tool("circle"), HALF]),
-        S(["Cut a paper circle off the middle, like Tiny's cake.", "Lay one part on the other: they do not match."], ["Draw the cake.", "Ring the bigger part."],
-          "“2 parts that are not equal are not halves. Tiny is wrong.”", [tool("circle"), NOTH]),
+        S(["Cut a paper circle off the middle, like Eman's cake.", "Lay one part on the other: they do not match."], ["Draw the cake.", "Ring the bigger part."],
+          "“2 parts that are not equal are not halves. Eman is wrong.”", [tool("circle"), NOTH]),
     ],
     "wedo": [
         CHK("2 oranges", "Only B matches.", "“B has 2 equal parts, so B is cut in half.”", [tool("circle"), HALF]),
@@ -501,7 +501,7 @@ add_support(L, {
         S(["Cut a paper rectangle into the 4 strips.", "Put the 2 shaded strips together.", "Lay them on the 2 white strips: they match."], ["Draw the 4 strips.", "Draw the 2 shaded strips side by side, then the 2 white ones."],
           "“The shaded strips together are the same size as the white strips: half.”", [{"k": "fractionbar", "den": 4, "shaded": 2}, HALF]),
         S(["Cut a paper strip into 2 parts that are not equal.", "Lay one on the other: they do not match."], ["Draw the rectangle.", "Ring the bigger part."],
-          "“2 parts are halves only if they are equal. Tiny is wrong.”", [tool("rectangle"), NOTH]),
+          "“2 parts are halves only if they are equal. Ahmed is wrong.”", [tool("rectangle"), NOTH]),
     ],
     "exit": [
         CHK("2 circles", "Only B matches.", "“B has 2 equal parts.”", [tool("circle"), HALF]),
@@ -613,7 +613,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the orange cut in half?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. The whole is split into 2 equal parts.', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'shade': 1}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The parts are not equal.', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'shade': 1, 'unequal': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Eman right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The parts are not equal.', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'shade': 1, 'unequal': True}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the orange that is cut in half.', at=2, correct_when='Points to B', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'shade': 1}),
@@ -629,7 +629,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shapes that show a half.', correct_when='Points to A and C', tool={'k': 'partition', 'shape': 'square', 'parts': 2, 'ways': 2}),
         dict(mode='point', prompt='Point to the triangle that shows a half.', at=2, correct_when='Points to B', tool={'k': 'partition', 'shape': 'triangle', 'parts': 2, 'shade': 1}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is half of the shape shaded?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 2 of the 4 equal parts are shaded: the same size as the white part.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The 2 parts must be equal.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2, 'shade': 1, 'unequal': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The 2 parts must be equal.', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2, 'shade': 1, 'unequal': True}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to the circle that shows a half.', at=2, correct_when='Points to B', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'shade': 1}),

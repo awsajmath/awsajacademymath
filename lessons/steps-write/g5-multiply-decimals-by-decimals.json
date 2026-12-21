@@ -1,0 +1,201 @@
+{
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 m and 6 m. That makes 6 rows of 8 squares.",
+   "6 rows of 8: 8 × 6.",
+   "Count in 8s, 6 jumps: 8, 16, 24, 32, 40.",
+   "So 8 × 6 = 48. The area is 48 m²."
+  ],
+  "why": "6 rows of 8 squares is 8 × 6. Area counts every square inside.",
+  "say": [
+   "6 rows of 8.",
+   "Count in 8s, 6 jumps.",
+   "The area is 48 m²."
+  ],
+  "answer": "The area is 48 m²."
+ },
+ "pre-1": {
+  "goal": "We find: 12 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 12 hundredths is 1 tenth and 2 hundredths.",
+   "Write 1 in the tenths and 2 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 12 hundredths = 0.12."
+  ],
+  "why": "10 hundredths make 1 tenth, so 12 hundredths is 1 tenth and 2 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "1 tenth and 2 hundredths.",
+   "It is 0.12."
+  ],
+  "answer": "12 hundredths = 0.12."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 0.3 × 4 = ?",
+  "steps": [
+   "Use the fact: 3 × 4 = 12.",
+   "3 tenths × 4 = 12 tenths.",
+   "12 tenths is 1 one and 2 tenths.",
+   "So 0.3 × 4 = 1.2."
+  ],
+  "why": "12 tenths is 1.2.",
+  "say": [
+   "3 × 4 = 12.",
+   "0.3 × 4 = 1.2."
+  ],
+  "answer": "0.3 × 4 = 1.2."
+ },
+ "warm-2": {
+  "goal": "We find: 2,345 × 6 = .",
+  "steps": [
+   "Write 2,345 with 6 under the ones.",
+   "Ones: 5 × 6 = 30. Write 0, exchange 3 tens.",
+   "Tens: 4 × 6 + 3 = 27. Write 7, exchange 2 hundreds.",
+   "Hundreds: 3 × 6 + 2 = 20. Write 0, exchange 2 thousands.",
+   "Thousands: 2 × 6 + 2 = 14. Write 14.",
+   "So 2,345 × 6 = 14,070."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "2,345 × 6 = 14,070."
+  ],
+  "answer": "2,345 × 6 = 14,070."
+ },
+ "exit-0": {
+  "goal": "We find: 0.6 × 0.3.",
+  "steps": [
+   "0.6 is 6 tenths. 0.3 is 3 tenths.",
+   "Use the whole-number fact 6 × 3 = 18.",
+   "Tenths × tenths make hundredths: 18 hundredths.",
+   "18 hundredths is 0.18.",
+   "So 0.6 × 0.3 = 0.18."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "say": [
+   "Tenths × tenths = hundredths.",
+   "6 × 3 = 18.",
+   "0.6 × 0.3 = 0.18."
+  ],
+  "answer": "6 × 3 = 18, so 0.6 × 0.3 = 0.18.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 1.4 × 0.2.",
+  "steps": [
+   "1.4 is 14 tenths. 0.2 is 2 tenths.",
+   "Use the whole-number fact 14 × 2 = 28.",
+   "Tenths × tenths make hundredths: 28 hundredths.",
+   "28 hundredths is 0.28.",
+   "So 1.4 × 0.2 = 0.28."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "say": [
+   "Tenths × tenths = hundredths.",
+   "14 × 2 = 28.",
+   "1.4 × 0.2 = 0.28."
+  ],
+  "answer": "14 × 2 = 28, so 1.4 × 0.2 = 0.28.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 0.3 × 0.4.",
+  "steps": [
+   "0.3 is 3 tenths. 0.4 is 4 tenths.",
+   "Use the whole-number fact 3 × 4 = 12.",
+   "Tenths × tenths make hundredths: 12 hundredths.",
+   "On the grid, 12 small squares have both colors.",
+   "So 0.3 × 0.4 = 0.12."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "say": [
+   "Tenths × tenths = hundredths.",
+   "3 × 4 = 12.",
+   "0.3 × 0.4 = 0.12."
+  ],
+  "answer": "3 tenths × 4 tenths = 12 hundredths. 0.3 × 0.4 = 0.12."
+ },
+ "ido-1": {
+  "goal": "We find: 1.2 × 0.3.",
+  "steps": [
+   "1.2 is 12 tenths. 0.3 is 3 tenths.",
+   "Use the whole-number fact 12 × 3 = 36.",
+   "Tenths × tenths make hundredths: 36 hundredths.",
+   "36 hundredths is 0.36.",
+   "So 1.2 × 0.3 = 0.36."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "say": [
+   "Tenths × tenths = hundredths.",
+   "12 × 3 = 36.",
+   "1.2 × 0.3 = 0.36."
+  ],
+  "answer": "12 × 3 = 36. 12 tenths × 3 tenths = 36 hundredths. 1.2 × 0.3 = 0.36."
+ },
+ "youdo-1": {
+  "goal": "We find: 0.2 × 0.3.",
+  "steps": [
+   "0.2 is 2 tenths. 0.3 is 3 tenths.",
+   "Use the whole-number fact 2 × 3 = 6.",
+   "Tenths × tenths make hundredths: 6 hundredths.",
+   "On the grid, 6 small squares have both colors.",
+   "So 0.2 × 0.3 = 0.06."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "say": [
+   "Tenths × tenths = hundredths.",
+   "2 × 3 = 6.",
+   "0.2 × 0.3 = 0.06."
+  ],
+  "answer": "6 hundredths. 0.2 × 0.3 = 0.06."
+ },
+ "youdo-2": {
+  "goal": "We find: 1.3 × 0.2.",
+  "steps": [
+   "1.3 is 13 tenths. 0.2 is 2 tenths.",
+   "Use the whole-number fact 13 × 2 = 26.",
+   "Tenths × tenths make hundredths: 26 hundredths.",
+   "26 hundredths is 0.26.",
+   "So 1.3 × 0.2 = 0.26."
+  ],
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "say": [
+   "Tenths × tenths = hundredths.",
+   "13 × 2 = 26.",
+   "1.3 × 0.2 = 0.26."
+  ],
+  "answer": "13 × 2 = 26, so 1.3 × 0.2 = 0.26."
+ }
+}

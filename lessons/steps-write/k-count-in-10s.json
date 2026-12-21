@@ -1,0 +1,264 @@
+{
+ "ido-0": {
+  "goal": "We find: 10, 20, ?, ?, ? on the bead string.",
+  "steps": [
+   "Each color block is 10 beads: 1 ten.",
+   "Count the first 2 blocks in 10s: 10, 20.",
+   "Jump +10 each time: 30, 40, 50.",
+   "So 10, 20, 30, 40, 50."
+  ],
+  "why": "Each block is 1 more ten, and 5 blocks make 50.",
+  "say": [
+   "Each block is 1 ten.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 30, 40 and 50."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 0, 10.",
+   "Each step is 1 more ten. Jump +10.",
+   "Jump from 10: 20. Jump again: 30.",
+   "Check: 1 more ten after 30 is 40.",
+   "So the gaps are 20 and 30."
+  ],
+  "why": "Counting in 10s: 0, 10, 20, 30, 40, 50.",
+  "say": [
+   "Each step is 1 more ten.",
+   "0, 10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 20 and 30."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers when we count back in 10s.",
+  "steps": [
+   "Read the track: 40, 30. It counts back.",
+   "Each step is 1 ten less. Jump −10.",
+   "Jump back from 30: 20. Jump again: 10.",
+   "Check: 1 ten less than 10 is 0.",
+   "So the gaps are 20 and 10."
+  ],
+  "why": "Counting back in 10s: 40, 30, 20, 10, 0.",
+  "say": [
+   "Back in 10s:",
+   "1 ten less each time.",
+   "40, 30, 20, 10, 0."
+  ],
+  "answer": "The missing numbers are 20 and 10."
+ },
+ "wedo-2": {
+  "goal": "We decide: which numbers will Ebtisam say?",
+  "steps": [
+   "Count back in 10s from 50: 40, 30, 20, 10, 0.",
+   "12: not said. 40: said, circle it.",
+   "30: said, circle it. 28: not said.",
+   "20: said, circle it. 45: not said.",
+   "10: said, circle it. 0: said, circle it.",
+   "So Ebtisam says 40, 30, 20, 10 and 0."
+  ],
+  "why": "Counting back in 10s from 50, each number ends in 0.",
+  "say": [
+   "In 10s from 50,",
+   "the ones digit stays 0.",
+   "40, 30, 20, 10, 0."
+  ],
+  "answer": "Ebtisam says 40, 30, 20, 10 and 0."
+ },
+ "youdo-0": {
+  "goal": "We find: how many muffins?",
+  "steps": [
+   "Each tray has 10 muffins.",
+   "Count the trays: 3 trays.",
+   "Count the trays in 10s: 10, 20, 30.",
+   "So there are 3 trays and 30 muffins."
+  ],
+  "why": "3 trays of 10 is 10, 20, 30.",
+  "say": [
+   "Each tray is 1 ten.",
+   "10, 20, 30.",
+   "There are 30 muffins."
+  ],
+  "answer": "3 trays of 10 is 30 muffins."
+ },
+ "youdo-1": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Each group has 10 apples.",
+   "Count the groups: 2 groups.",
+   "Count the groups in 10s: 10, 20.",
+   "So 2 groups of 10 is 20 in all."
+  ],
+  "why": "2 groups of 10 is 10, 20.",
+  "say": [
+   "Each group is 1 ten.",
+   "10, 20.",
+   "There are 20 apples."
+  ],
+  "answer": "2 groups of 10 is 20 apples in all."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 10, 20.",
+   "Each step is 1 more ten. Jump +10.",
+   "Jump from 20: 30. Then 40, 50.",
+   "So the gaps are 30, 40, 50."
+  ],
+  "why": "Counting in 10s: 10, 20, 30, 40, 50.",
+  "say": [
+   "Each step is 1 more ten.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 30, 40 and 50."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers when we count back in 10s.",
+  "steps": [
+   "Read the track: 50, 40. It counts back.",
+   "Each step is 1 ten less. Jump −10.",
+   "Jump back from 40: 30. Jump again: 20.",
+   "Check: 1 ten less than 20 is 10.",
+   "So the gaps are 30 and 20."
+  ],
+  "why": "Counting back in 10s: 50, 40, 30, 20, 10.",
+  "say": [
+   "Back in 10s:",
+   "1 ten less each time.",
+   "50, 40, 30, 20, 10."
+  ],
+  "answer": "The missing numbers are 30 and 20."
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "A full ten frame has 10 counters.",
+   "Count the full frames: 2 frames.",
+   "Touch each frame and count in 10s: 10, 20.",
+   "So I have 2 full ten frames and 20 in total."
+  ],
+  "why": "2 full frames is 10, 20.",
+  "say": [
+   "A full ten frame is 1 ten.",
+   "10, 20.",
+   "20 in total."
+  ],
+  "answer": "I have 2 full ten frames, 20 counters in total."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers when we count back in 10s.",
+  "steps": [
+   "Read the track: 40, 20, 0. It counts back.",
+   "The box before 40 is 1 more ten: 50.",
+   "The box between 40 and 20 is 30.",
+   "After 20 is 1 ten less: 10. Then 0.",
+   "So the boxes are 50, 30, 10."
+  ],
+  "why": "Counting back in 10s: 50, 40, 30, 20, 10, 0.",
+  "say": [
+   "Back in 10s:",
+   "1 ten less each time.",
+   "50, 40, 30, 20, 10, 0."
+  ],
+  "answer": "The missing numbers are 50, 30 and 10."
+ },
+ "youdo-5": {
+  "goal": "We decide: what comes next when we count in 10s?",
+  "steps": [
+   "Read the track: 20, 30, 40.",
+   "Each step adds 1 whole ten. Jump +10.",
+   "1 more ten after 40 is 50.",
+   "41 is only 1 more. 60 is 2 more tens.",
+   "So 50 comes next. Circle 50."
+  ],
+  "why": "40 and 1 more ten is 50.",
+  "say": [
+   "Each step adds 1 whole ten.",
+   "20, 30, 40, 50."
+  ],
+  "answer": "50 comes next."
+ },
+ "youdo-6": {
+  "goal": "We decide: does Tariq have enough? How many balloons does Tariq have?",
+  "steps": [
+   "Each bag has 10 balloons.",
+   "Count the 5 bags in 10s: 10, 20, 30, 40, 50.",
+   "Tariq has 50 balloons.",
+   "Tariq needs 40. 50 is more than 40.",
+   "So yes, Tariq has enough. Tariq has 50 balloons."
+  ],
+  "why": "5 bags of 10 is 50, and 50 is more than 40.",
+  "say": [
+   "Each bag is 1 ten.",
+   "10, 20, 30, 40, 50.",
+   "50 is more than 40."
+  ],
+  "answer": "Yes, Tariq has enough: Tariq has 50 balloons."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Dawood right? How many counters are there?",
+  "steps": [
+   "A full ten frame has 10 counters.",
+   "Count the frames: 3.",
+   "Count the frames in 10s: 10, 20, 30.",
+   "Dawood counts the frames, not the counters.",
+   "So No, Dawood is not right. There are 30 counters."
+  ],
+  "why": "Each full frame is 10, so 3 frames is 30 counters, not 3.",
+  "say": [
+   "Each frame is 1 ten.",
+   "10, 20, 30.",
+   "There are 30 counters."
+  ],
+  "answer": "No: there are 30 counters, not 3."
+ },
+ "exit-1": {
+  "goal": "We decide: will Saad say 26?",
+  "steps": [
+   "Saad starts at 6. Jump +10 each time.",
+   "6 + 10 = 16.",
+   "16 + 10 = 26. Saad says 26.",
+   "Keep going: 36, 46.",
+   "So Yes, Saad says 26."
+  ],
+  "why": "In 10s, the ones digit stays 6: 6, 16, 26.",
+  "say": [
+   "In 10s,",
+   "the ones digit stays the same.",
+   "6, 16, 26, 36, 46."
+  ],
+  "answer": "Yes, Saad says 26."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The 3rd shape is round. It has no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ }
+}

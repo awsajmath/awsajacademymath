@@ -1,0 +1,341 @@
+{
+ "pre-1": {
+  "goal": "We find: 1 meter = ? centimeters.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 meter = 100 centimeters."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many centimeters in 1 meter?",
+   "1 meter = 100 centimeters."
+  ],
+  "answer": "1 meter = 100 centimeters."
+ },
+ "pre-2": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers on the double number line, and 4 inches ≈ ? cm.",
+  "steps": [
+   "Use the fact: 1 inch ≈ 2.5 cm.",
+   "Each inch on top adds 2.5 cm below.",
+   "So the line reads 2.5, 5, 7.5, 10. 4 inches ≈ 10 cm."
+  ],
+  "why": "4 steps of 2.5 cm: 4 × 2.5 = 10.",
+  "say": [
+   "1 inch ≈ 2.5 cm.",
+   "Count on 2.5 each time.",
+   "4 inches ≈ 10 cm."
+  ],
+  "answer": "The missing numbers are 5, 7.5 and 10. 4 inches ≈ 10 cm."
+ },
+ "ido-1": {
+  "goal": "We find: 3 kg ≈ ? lb.",
+  "steps": [
+   "Use the fact: 1 kg ≈ 2.2 lb.",
+   "3 kg is 3 steps of 2.2 lb.",
+   "So 3 kg ≈ 3 × 2.2 = 6.6 lb."
+  ],
+  "why": "Each kg is about 2.2 lb, so 3 of them is about 6.6.",
+  "say": [
+   "1 kg ≈ 2.2 lb.",
+   "Count on 2.2 each time.",
+   "3 kg ≈ 6.6 lb."
+  ],
+  "answer": "3 kg ≈ 6.6 lb."
+ },
+ "wedo-0": {
+  "goal": "We find: 6 inches ≈ ? cm.",
+  "steps": [
+   "Use the fact: 1 inch ≈ 2.5 cm.",
+   "6 inches is 6 steps of 2.5 cm.",
+   "So 6 inches ≈ 6 × 2.5 = 15 cm."
+  ],
+  "why": "Each inch is about 2.5 cm, so 6 of them is about 15.",
+  "say": [
+   "1 inch ≈ 2.5 cm.",
+   "Count on 2.5 each time.",
+   "6 inches ≈ 15 cm."
+  ],
+  "answer": "6 inches ≈ 15 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: 10 kg ≈ ? lb.",
+  "steps": [
+   "Use the fact: 1 kg ≈ 2.2 lb.",
+   "10 kg is 10 steps of 2.2 lb.",
+   "So 10 kg ≈ 10 × 2.2 = 22 lb."
+  ],
+  "why": "Each kg is about 2.2 lb, so 10 of them is about 22.",
+  "say": [
+   "1 kg ≈ 2.2 lb.",
+   "Count on 2.2 each time.",
+   "10 kg ≈ 22 lb."
+  ],
+  "answer": "10 kg ≈ 22 lb."
+ },
+ "wedo-2": {
+  "goal": "We find: 25 cm ≈ ? inches.",
+  "steps": [
+   "Use the fact: 1 inch ≈ 2.5 cm.",
+   "2 inches ≈ 5 cm.",
+   "25 cm is 5 times 5 cm.",
+   "So 25 cm ≈ 2 × 5 = 10 inches."
+  ],
+  "why": "5 cm is about 2 inches, and 25 cm is 5 times 5 cm.",
+  "say": [
+   "2.5 cm ≈ 1 inch.",
+   "Do the same to both.",
+   "25 cm ≈ 10 inches."
+  ],
+  "answer": "25 cm ≈ 10 inches."
+ },
+ "wedo-3": {
+  "goal": "We find: 5 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 1 mile ≈ 1.6 km.",
+   "5 miles is 5 steps of 1.6 km.",
+   "So 5 miles ≈ 5 × 1.6 = 8 km."
+  ],
+  "why": "Each mile is about 1.6 km, so 5 of them is about 8.",
+  "say": [
+   "1 mile ≈ 1.6 km.",
+   "Count on 1.6 each time.",
+   "5 miles ≈ 8 km."
+  ],
+  "answer": "5 miles ≈ 8 km."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 inches ≈ ? cm.",
+  "steps": [
+   "Use the fact: 1 inch ≈ 2.5 cm.",
+   "2 inches is 2 steps of 2.5 cm.",
+   "So 2 inches ≈ 2 × 2.5 = 5 cm."
+  ],
+  "why": "Each inch is about 2.5 cm, so 2 of them is about 5.",
+  "say": [
+   "1 inch ≈ 2.5 cm.",
+   "Count on 2.5 each time.",
+   "2 inches ≈ 5 cm."
+  ],
+  "answer": "2 inches ≈ 5 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 kg ≈ ? lb.",
+  "steps": [
+   "Use the fact: 1 kg ≈ 2.2 lb.",
+   "5 kg is 5 steps of 2.2 lb.",
+   "So 5 kg ≈ 5 × 2.2 = 11 lb."
+  ],
+  "why": "Each kg is about 2.2 lb, so 5 of them is about 11.",
+  "say": [
+   "1 kg ≈ 2.2 lb.",
+   "Count on 2.2 each time.",
+   "5 kg ≈ 11 lb."
+  ],
+  "answer": "5 kg ≈ 11 lb."
+ },
+ "youdo-2": {
+  "goal": "We find: 3 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 3 feet = 3 × 12 = 36 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "3 feet = 36 inches."
+  ],
+  "answer": "3 feet = 36 inches."
+ },
+ "youdo-3": {
+  "goal": "We find: 20 cm ≈ ? inches.",
+  "steps": [
+   "Use the fact: 1 inch ≈ 2.5 cm.",
+   "2 inches ≈ 5 cm.",
+   "20 cm is 4 times 5 cm.",
+   "So 20 cm ≈ 2 × 4 = 8 inches."
+  ],
+  "why": "5 cm is about 2 inches, and 20 cm is 4 times 5 cm.",
+  "say": [
+   "2.5 cm ≈ 1 inch.",
+   "Do the same to both.",
+   "20 cm ≈ 8 inches."
+  ],
+  "answer": "20 cm ≈ 8 inches."
+ },
+ "exit-0": {
+  "goal": "We find: 8 inches ≈ ? cm.",
+  "steps": [
+   "Use the fact: 1 inch ≈ 2.5 cm.",
+   "8 inches is 8 steps of 2.5 cm.",
+   "So 8 inches ≈ 8 × 2.5 = 20 cm."
+  ],
+  "why": "Each inch is about 2.5 cm, so 8 of them is about 20.",
+  "say": [
+   "1 inch ≈ 2.5 cm.",
+   "Count on 2.5 each time.",
+   "8 inches ≈ 20 cm."
+  ],
+  "answer": "8 inches ≈ 20 cm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 2 kg ≈ ? lb.",
+  "steps": [
+   "Use the fact: 1 kg ≈ 2.2 lb.",
+   "2 kg is 2 steps of 2.2 lb.",
+   "So 2 kg ≈ 2 × 2.2 = 4.4 lb."
+  ],
+  "why": "Each kg is about 2.2 lb, so 2 of them is about 4.4.",
+  "say": [
+   "1 kg ≈ 2.2 lb.",
+   "Count on 2.2 each time.",
+   "2 kg ≈ 4.4 lb."
+  ],
+  "answer": "2 kg ≈ 4.4 lb.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: Omar's height in inches.",
+  "steps": [
+   "Use the fact: 1 foot = 12 inches.",
+   "4 feet = 4 × 12 = 48 inches.",
+   "Add the 8 inches: 48 + 8.",
+   "So Omar is 56 inches tall."
+  ],
+  "why": "4 feet is 48 inches, and 8 inches more makes 56 inches.",
+  "say": [
+   "1 foot = 12 inches.",
+   "4 feet = 48 inches.",
+   "Omar is 56 inches."
+  ],
+  "answer": "Omar is 56 inches tall."
+ },
+ "youdo-4": {
+  "goal": "We find: about how many pounds is 4 kg.",
+  "steps": [
+   "Use the fact: 1 kg ≈ 2.2 lb.",
+   "4 kg is 4 steps of 2.2 lb.",
+   "So 4 kg ≈ 4 × 2.2 = 8.8 lb. Circle c)."
+  ],
+  "why": "2.2, 4.4, 6.6, 8.8: 4 steps of 2.2 lb.",
+  "say": [
+   "1 kg ≈ 2.2 lb.",
+   "4 steps of 2.2.",
+   "It is about 8.8 lb."
+  ],
+  "answer": "4 kg ≈ 8.8 lb. Circle c)."
+ },
+ "youdo-6": {
+  "goal": "We find: about how many pounds is 25 kg.",
+  "steps": [
+   "Use the fact: 1 kg ≈ 2.2 lb.",
+   "Split 25 kg: 20 kg and 5 kg.",
+   "20 kg ≈ 44 lb. 5 kg ≈ 11 lb.",
+   "So 25 kg ≈ 44 + 11 = 55 lb."
+  ],
+  "why": "20 × 2.2 = 44 and 5 × 2.2 = 11. 44 + 11 = 55.",
+  "say": [
+   "Split 25 kg.",
+   "44 lb and 11 lb.",
+   "About 55 lb."
+  ],
+  "answer": "25 kg ≈ 44 + 11 = 55 lb."
+ },
+ "youdo-5": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "10 miles: 10 × 1.6 = 16 km. True.",
+   "1 kg ≈ 2.2 lb, so 1 kg is heavier. True.",
+   "3 inches ≈ 3 × 2.5 = 7.5 cm, not 3 cm. False.",
+   "So circle True, True, False."
+  ],
+  "why": "Use each fact: 1 mile ≈ 1.6 km, 1 kg ≈ 2.2 lb, 1 inch ≈ 2.5 cm.",
+  "say": [
+   "Use the facts.",
+   "Check each one.",
+   "True, True, False."
+  ],
+  "answer": "Circle True, True, False."
+ },
+ "youdo-7": {
+  "goal": "We find: Ali's height in inches, then about how many cm.",
+  "steps": [
+   "1 foot = 12 inches, so 4 feet = 48 inches.",
+   "Add the 6 inches: 48 + 6 = 54 inches.",
+   "1 inch ≈ 2.5 cm. 50 × 2.5 = 125. 4 × 2.5 = 10.",
+   "So Ali is 54 inches, about 125 + 10 = 135 cm."
+  ],
+  "why": "Feet to inches is exact. Inches to cm is about: 54 × 2.5 = 135.",
+  "say": [
+   "4 feet 6 inches = 54 inches.",
+   "Each inch is about 2.5 cm.",
+   "About 135 cm."
+  ],
+  "answer": "Ali is 54 inches tall. That is about 135 cm."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 2, 5 and 2 cm.",
+   "Add: 5 + 2 = 7. 7 + 5 = 12.",
+   "So 12 + 2 = 14. The perimeter is 14 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "warm-3": {
+  "goal": "We find: 700 − 365 = .",
+  "steps": [
+   "Write 700 over 365, ones under ones.",
+   "Ones: 0 − 5? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 − 6 = 3. Hundreds: 6 − 3 = 3.",
+   "So 700 − 365 = 335."
+  ],
+  "why": "Exchanging keeps the number the same: 700 is also 6 hundreds, 9 tens, 10 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "700 − 365 = 335."
+  ],
+  "answer": "700 − 365 = 335."
+ }
+}

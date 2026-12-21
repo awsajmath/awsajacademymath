@@ -1,0 +1,383 @@
+{
+ "warm-1": {
+  "goal": "We find: how long from 9:40 to 10:15.",
+  "steps": [
+   "Jump to 10:00: 20 minutes.",
+   "Jump to 10:15: 15 minutes.",
+   "Add the jumps: 20 + 15 = 35 minutes.",
+   "So from 9:40 to 10:15 is 35 minutes."
+  ],
+  "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
+  "say": [
+   "Start at 9:40.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 9:40 to 10:15 is 35 minutes."
+ },
+ "pre-0": {
+  "goal": "We find: 7 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 7 tenths = 0.7."
+  ],
+  "why": "7 tenths is 7 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "7 tenths is 0.7."
+  ],
+  "answer": "7 tenths = 0.7."
+ },
+ "pre-1": {
+  "goal": "We find: 2/5 = ? tenths.",
+  "steps": [
+   "2/5 is 2 fifths.",
+   "Make the denominator 10: 5 × 2 = 10.",
+   "Multiply the top by 2 too.",
+   "So 2/5 = 4/10: 4 tenths."
+  ],
+  "why": "5 × 2 = 10, so 2 fifths is 4 tenths.",
+  "say": [
+   "Make the denominator 10.",
+   "2/5 is 4 tenths."
+  ],
+  "answer": "2/5 = 4/10 (4 tenths)."
+ },
+ "pre-2": {
+  "goal": "We find: 1/2 as a decimal.",
+  "steps": [
+   "Half of 10 tenths is 5 tenths.",
+   "Tenths go in the first place after the decimal point.",
+   "So 1/2 = 5 tenths = 0.5."
+  ],
+  "why": "1 half is 5 tenths.",
+  "say": [
+   "Half of 10 is 5.",
+   "1/2 is 0.5."
+  ],
+  "answer": "1/2 = 0.5."
+ },
+ "ido-0": {
+  "goal": "We find: the shaded part as a fraction and a decimal.",
+  "steps": [
+   "The whole is 10 equal parts: each part is 1 tenth, 0.1.",
+   "Count the shaded parts.",
+   "Tenths go in the first place after the decimal point.",
+   "So 7/10 = 0.7."
+  ],
+  "why": "7 parts of 1 tenth each make 7 tenths.",
+  "say": [
+   "Each part is 0.1.",
+   "7/10 is 0.7."
+  ],
+  "answer": "7/10 = 0.7.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We find: the shaded part as a fraction and a decimal.",
+  "steps": [
+   "Each small square is 1 hundredth: 0.01.",
+   "There is no full column: 0 tenths.",
+   "Count the small squares in 1s.",
+   "So 9/100 = 0.09."
+  ],
+  "why": "9 squares are 9 hundredths, with 0 tenths.",
+  "say": [
+   "Each square is 0.01.",
+   "9 hundredths is 0.09."
+  ],
+  "answer": "9/100 = 0.09.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: 2/5 as a decimal, with denominator 100.",
+  "steps": [
+   "2/5 is 2 fifths.",
+   "Make the denominator 100: 5 × 20 = 100.",
+   "Multiply the top by 20 too.",
+   "So 2/5 = 40/100 = 0.40 = 0.4."
+  ],
+  "why": "5 × 20 = 100, so 2 fifths is 40 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "2/5 is 40/100.",
+   "That is 0.4."
+  ],
+  "answer": "2/5 = 40/100 = 0.4."
+ },
+ "wedo-0": {
+  "goal": "We find: 7/20 as a decimal.",
+  "steps": [
+   "7/20 is 7 out of 20 equal parts.",
+   "Make the denominator 100: 20 × 5 = 100.",
+   "Multiply the top by 5 too.",
+   "So 7/20 = 35/100 = 0.35."
+  ],
+  "why": "20 × 5 = 100, so 7/20 is 35 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "7/20 is 35/100.",
+   "That is 0.35."
+  ],
+  "answer": "7/20 = 35/100 = 0.35."
+ },
+ "wedo-1": {
+  "goal": "We find: 146/200 simplified to hundredths, then as a decimal.",
+  "steps": [
+   "200 is more than 100. Divide to make it 100.",
+   "200 ÷ 2 = 100.",
+   "Divide the top by 2 too.",
+   "So 146/200 = 73/100 = 0.73."
+  ],
+  "why": "Dividing the top and the bottom by 2 keeps the value.",
+  "say": [
+   "Divide both by 2.",
+   "146/200 is 73/100.",
+   "That is 0.73."
+  ],
+  "answer": "146/200 = 73/100 = 0.73."
+ },
+ "wedo-2": {
+  "goal": "We find: 1/8 with denominator 1,000, then as a decimal.",
+  "steps": [
+   "8 does not go into 100. Use 1,000.",
+   "8 × 125 = 1,000.",
+   "Multiply the top by 125 too.",
+   "So 1/8 = 125/1,000 = 0.125."
+  ],
+  "why": "8 × 125 = 1,000, so 1 eighth is 125 thousandths.",
+  "say": [
+   "Make the denominator 1,000.",
+   "1/8 is 125/1,000.",
+   "That is 0.125."
+  ],
+  "answer": "1/8 = 125/1,000 = 0.125."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Talal right that 3/100 = 0.3?",
+  "steps": [
+   "3/100 is 3 hundredths.",
+   "Hundredths are the second place after the point.",
+   "0.3 is 3 tenths: 30 hundredths.",
+   "So circle No. 3/100 = 0.03."
+  ],
+  "why": "3 hundredths has the 3 in the second place: 0.03.",
+  "say": [
+   "3 hundredths.",
+   "The 3 is in the second place.",
+   "It is 0.03."
+  ],
+  "answer": "No. 3/100 = 0.03."
+ },
+ "youdo-0": {
+  "goal": "We find: the shaded part as a fraction and a decimal.",
+  "steps": [
+   "Each small square is 1 hundredth.",
+   "Count the full columns in 10s, then the squares in 1s.",
+   "Columns are tenths. Squares are hundredths.",
+   "So 23/100 = 0.23."
+  ],
+  "why": "2 columns and 3 squares are 23 hundredths.",
+  "say": [
+   "Columns in 10s.",
+   "Squares in 1s.",
+   "23/100 is 0.23."
+  ],
+  "answer": "23/100 = 0.23.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: 3/10, 9/100 and 41/100 as decimals.",
+  "steps": [
+   "Tenths: 1 place after the point. 3/10 is 3 tenths.",
+   "Hundredths: 2 places. 9/100 has no tenths.",
+   "41/100 is 4 tenths and 1 hundredth.",
+   "So 3/10 = 0.3, 9/100 = 0.09 and 41/100 = 0.41."
+  ],
+  "why": "Tenths take 1 place and hundredths take 2 places after the point.",
+  "say": [
+   "Tenths: 1 place.",
+   "Hundredths: 2 places."
+  ],
+  "answer": "3/10 = 0.3, 9/100 = 0.09 and 41/100 = 0.41."
+ },
+ "youdo-3": {
+  "goal": "We find: 3/5 and 11/25 with denominator 100, then as decimals.",
+  "steps": [
+   "3/5: 5 × 20 = 100. Multiply the top by 20 too.",
+   "11/25: 25 × 4 = 100. Multiply the top by 4 too.",
+   "Hundredths go 2 places after the point.",
+   "So 3/5 = 60/100 = 0.6 and 11/25 = 44/100 = 0.44."
+  ],
+  "why": "Make each denominator 100, then read the hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "3/5 is 0.6.",
+   "11/25 is 0.44."
+  ],
+  "answer": "3/5 = 60/100 = 0.6 and 11/25 = 44/100 = 0.44."
+ },
+ "youdo-6": {
+  "goal": "We find: 3/8 with denominator 1,000, then as a decimal.",
+  "steps": [
+   "8 does not go into 100. Use 1,000.",
+   "8 × 125 = 1,000.",
+   "Multiply the top by 125 too.",
+   "So 3/8 = 375/1,000 = 0.375."
+  ],
+  "why": "8 × 125 = 1,000, and 3 × 125 = 375.",
+  "say": [
+   "Make the denominator 1,000.",
+   "3/8 is 375/1,000.",
+   "That is 0.375."
+  ],
+  "answer": "3/8 = 375/1,000 = 0.375."
+ },
+ "exit-0": {
+  "goal": "We find: 17/20 as a decimal.",
+  "steps": [
+   "17/20 is 17 out of 20 equal parts.",
+   "Make the denominator 100: 20 × 5 = 100.",
+   "Multiply the top by 5 too.",
+   "So 17/20 = 85/100 = 0.85."
+  ],
+  "why": "20 × 5 = 100, so 17/20 is 85 hundredths.",
+  "say": [
+   "Make the denominator 100.",
+   "17/20 is 85/100.",
+   "That is 0.85."
+  ],
+  "answer": "17/20 = 85/100 = 0.85.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 137/500 as a decimal.",
+  "steps": [
+   "Make the denominator 1,000: 500 × 2 = 1,000.",
+   "Multiply the top by 2 too.",
+   "Thousandths go 3 places after the point.",
+   "So 137/500 = 274/1,000 = 0.274."
+  ],
+  "why": "500 × 2 = 1,000, and 137 × 2 = 274.",
+  "say": [
+   "Make the denominator 1,000.",
+   "137/500 is 274/1,000.",
+   "That is 0.274."
+  ],
+  "answer": "137/500 = 274/1,000 = 0.274.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 0.7 and 0.07 as fractions.",
+  "steps": [
+   "0.7 has 1 place after the point: 7 tenths.",
+   "0.07 has 2 places: 7 hundredths.",
+   "Tenths are over 10. Hundredths are over 100.",
+   "So 0.7 = 7/10 and 0.07 = 7/100."
+  ],
+  "why": "1 place after the point is tenths; 2 places is hundredths.",
+  "say": [
+   "0.7 is 7 tenths.",
+   "0.07 is 7 hundredths."
+  ],
+  "answer": "0.7 = 7/10 and 0.07 = 7/100."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are equal to 0.75?",
+  "steps": [
+   "0.75 is 75 hundredths.",
+   "a) 3/4: 4 × 25 = 100, 75/100. Yes. b) 75/100: Yes.",
+   "c) 7/5 is more than 1. No.",
+   "d) 75/10 is 7.5. No.",
+   "So circle a) 3/4 and b) 75/100."
+  ],
+  "why": "3/4 and 75/100 are both 75 hundredths.",
+  "say": [
+   "0.75 is 75 hundredths.",
+   "3/4 is 75 hundredths."
+  ],
+  "answer": "a) 3/4 and b) 75/100 are equal to 0.75."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "1/4 = 25/100 = 0.25. True.",
+   "2/5 = 40/100 = 0.4, not 0.25. False.",
+   "94/200 = 47/100 = 0.47. 0.47 > 0.37. True.",
+   "So circle True, False, True."
+  ],
+  "why": "1 fourth is 0.25, 2 fifths is 0.4, and 94/200 is 0.47.",
+  "say": [
+   "Make hundredths first.",
+   "Then compare."
+  ],
+  "answer": "1/4 = 0.25 is true; 2/5 = 0.25 is false (2/5 = 0.4); 94/200 > 0.37 is true (0.47)."
+ },
+ "youdo-7": {
+  "goal": "We decide: which is greater, 3/5 or 0.58?",
+  "steps": [
+   "Change 3/5 to a decimal.",
+   "Make the denominator 100: 5 × 20 = 100. 3/5 = 60/100 = 0.6.",
+   "Compare 0.60 and 0.58: 60 hundredths and 58 hundredths.",
+   "So 3/5 is greater: 0.6 > 0.58."
+  ],
+  "why": "3 fifths is 0.60, and 0.60 is more than 0.58.",
+  "say": [
+   "Same form first.",
+   "3/5 is 0.6.",
+   "0.6 is greater than 0.58."
+  ],
+  "answer": "3/5 is greater: 3/5 = 0.6, and 0.6 > 0.58."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 47,362 rounded to the nearest thousand.",
+  "steps": [
+   "47,362 is between 47,000 and 48,000.",
+   "Mark halfway: 47,500.",
+   "47,362 is before halfway.",
+   "47,362 is nearer 47,000 than 48,000.",
+   "So 47,362 rounds to 47,000."
+  ],
+  "why": "47,362 is before halfway, 47,500, so it is nearer 47,000.",
+  "say": [
+   "47,362 is between 47,000 and 48,000.",
+   "It is before halfway.",
+   "47,362 rounds to 47,000."
+  ],
+  "answer": "47,362 rounds to 47,000."
+ },
+ "warm-2": {
+  "goal": "We find: 5,608 − 2,749 = .",
+  "steps": [
+   "Write 5,608 over 2,749. Ones: 8 − 9? There are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Ones: 18 − 9 = 9. Tens: 9 − 4 = 5.",
+   "Hundreds: 5 − 7? Exchange 1 thousand for 10 hundreds. 15 − 7 = 8.",
+   "Thousands: 4 − 2 = 2.",
+   "So 5,608 − 2,749 = 2,859."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "5,608 − 2,749 = 2,859."
+  ],
+  "answer": "5,608 − 2,749 = 2,859."
+ }
+}

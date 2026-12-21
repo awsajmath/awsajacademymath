@@ -14,7 +14,7 @@
   "aab2ec9186": "Give the first step: n × 2 = 2n is written. Student adds 5 and = 19.",
   "58f2fb48ac": "Smaller: 2 cubes equal 8 first: 2x = 8. Then 3 cubes equal 18.",
   "36ef891335": "Smaller: 1 y part and 4 make 10 first: y + 4 = 10. Then 2 y parts.",
-  "7a2e554f24": "Pair it: build x + 3 and 3x side by side. Ask, are they the same?",
+  "7db80fca5c": "Pair it: build x + 3 and 3x side by side. Ask, are they the same?",
   "a12d982582": "Choice of 2: show only a) and b). Ask, which has an = sign?",
   "96013dd6ca": "Smaller: 2 cubes equal 6 first: 2c = 6. Then 4 cubes.",
   "d755332c6a": "Smaller: 1 cube and 1 counter equal 4 first: x + 1 = 4. Then x + 5.",
@@ -25,6 +25,6 @@
   "127bda2a4f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "3ca22dd8ff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "01151b61af": "Smaller: 2 pens cost 2p first. Then 5 pens and a QR 3 ruler.",
-  "e7caf5fb84": "Prerequisite first: 4 + 3 = 3 + 4. Then ask, is 2n + 3 the same as 3 + 2n?"
+  "1033f2face": "Prerequisite first: 4 + 3 = 3 + 4. Then ask, is 2n + 3 the same as 3 + 2n?"
  }
 }

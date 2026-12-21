@@ -59,7 +59,7 @@ L = dict(
         dict(prompt="Is 9 prime? Circle Yes or No.", svg=arrays(9, [(1, 9), (3, 3)], r=8, gap=22, label=False),
              work=yes_no() + S("9 = □ × □"), a="No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
              notes="ASK: 'How many rectangles can you make?' Two. 'So more than two factors.' Partners say: '9 is composite because 9 = 3 × 3.'"),
-        dict(prompt="Tiny says: “All prime numbers are odd.” Do you agree?",
+        dict(prompt="Nouf says: “All prime numbers are odd.” Do you agree?",
              work=yes_no() + lines(1), a="No. 2 is prime and even: its factors are 1 and 2.",
              notes="ASK: 'What are the factors of 2?' 1 and 2. 'Exactly two, so 2 is prime, and it is even.' Partners say: 'I disagree because 2 is prime.'"),
         dict(prompt="Complete the factor tree for 24.",
@@ -81,7 +81,7 @@ L = dict(
              svg=grid100(50, start=31, cell=44, fs=19, write=True), work=S("Primes: □ □ □ □ □"), a="31, 37, 41, 43, 47"),
         dict(stars=2, prompt="Complete the factor tree for 45.",
              svg=factor_tree((45, [(None, [None, None]), 5])), work=S("45 = □ × □ × □"), a="45 → 9 × 5 → 3 × 3 × 5."),
-        dict(stars=3, prompt="Tiny says: “87 is prime because it is odd.” Is Tiny right? Circle. Explain.",
+        dict(stars=3, prompt="Nouf says: “87 is prime because it is odd.” Is Nouf right? Circle. Explain.",
              work=yes_no() + S("8 + 7 = □", "87 = 3 × □"), a="No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29."),
         dict(stars=3, prompt="Two prime numbers add to 30. Find 2 pairs.",
              work=S("□ + □ = 30", "□ + □ = 30"), a="7 + 23, 11 + 19, 13 + 17 (any two)."),
@@ -109,7 +109,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Factors of 7 and 8: count them.</li><li>Settle 1 (not prime) and 2 (prime, even).</li><li>Sieve 1 to 30: the primes are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</li></ol>
 <h4>Watch for</h4><ul><li><b>“1 is prime”:</b> “List the factors of 1. Only one.”</li><li><b>Missing a factor pair:</b> “Work up from 1 in order.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the factors. Partner B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>“All primes are odd” (Tiny):</b> “Factors of 2? Only 1 and 2.”</li><li><b>Stops the factor tree early:</b> “Is 4 prime? Split again.”</li><li><b>57 looks prime:</b> “Use divisibility: 5 + 7 = 12.”</li></ul>
+<h4>Watch for</h4><ul><li><b>“All primes are odd” (Nouf):</b> “Factors of 2? Only 1 and 2.”</li><li><b>Stops the factor tree early:</b> “Is 4 prime? Split again.”</li><li><b>57 looks prime:</b> “Use divisibility: 5 + 7 = 12.”</li></ul>
 <h4>If stuck</h4><p>Use a friendly number first (is 6 prime? is 5 prime?), then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: the exactly-two-factors definition, primes to 19, one factor tree. Leave the ★★★ problems until those are secure.</p>""",
@@ -156,7 +156,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="9 makes two rectangles: composite.", say="“How many rectangles?”",
         ell="Frame: “9 is composite because 9 = 3 × 3.”", tier2="Build 9 counters: 1 × 9 and 3 × 3.",
         watch="Calling 9 prime because it is odd. “Odd does not mean prime. Try 3 × 3.”"),
-    _gd(point="2 is prime and even, so Tiny is wrong.", say="“What are the factors of 2?”",
+    _gd(point="2 is prime and even, so Nouf is wrong.", say="“What are the factors of 2?”",
         student="“I disagree because 2 is prime and even.”",
         ell="Frame: “I disagree because ___.” Partners rehearse.", tier2="Forced choice: “Is 2 odd or even? Prime or not?”",
         watch="Agreeing. “Name the factors of 2.”"),
@@ -268,7 +268,7 @@ upgrade(L, {
              watch="Writing 1 as prime, or 9 as prime (odd). Response: “List the factors. How many?”", tools=[HUN(window=[1, 30])]),
         dict(intro="In this problem we sieve 31 to 50.", tools=[HUN(window=[31, 50])]),
         dict(intro="In this problem we make a factor tree for 45.", tools=[ARR(5, 9)]),
-        dict(intro="In this problem we check Tiny's idea about 87.", tools=[MC(3)]),
+        dict(intro="In this problem we check Nouf's idea about 87.", tools=[MC(3)]),
         dict(intro="In this problem we find 2 primes that add to 30.", tools=[HUN(window=[1, 30])]),
     ],
     "exit": [

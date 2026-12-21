@@ -1,6 +1,6 @@
 """PK4 · Match pictures and objects (Block 1, W01).
 Sources: WRM Reception Autumn Block 1 Step 2: the teaching slides (four picture cards: pine cone, pear, sheep, button;
-"Match the object to the picture card. They are the same."; Sam and Jack's matching game, shout "match"), the step page
+"Match the object to the picture card. They are the same."; Saad and Jassim's matching game, shout "match"), the step page
 (key questions, sentence stems, adult-led activities: snap with picture cards, a memory game, match classroom objects to
 pictures, tidy-up time with picture labels; shadow matching in the notes) and its Guide D teaching guide.
 All pictures are redrawn."""

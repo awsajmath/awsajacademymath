@@ -3,7 +3,7 @@
 //  - order top to bottom: the strand assessment (1 Before the unit) first, then one card per grade from PK4 to Grade 5,
 //    each with 2 First day (rung pre-assessment), its lessons in chain order, then 3 Last day · STOP (rung post-assessment)
 //  - a grade marker on the left of each grade; every lesson row has the grade's colour as its side bar and a tinted card
-//  - every lesson row: the grade level row (Tim 16 Dec): PDF (when the lesson has one), Slides, Print, Group, HW, Extra Practice,
+//  - every lesson row: the grade level row (Tim 16 Dec): PDF (when the lesson has one), Slides, Print, Fluency (lessons with a fluency level), Group, HW, Extra Practice, Answer key,
 //    More resources (the big panel under the row); no Parts
 //  - every button is clicked: every link it opens resolves (local files exist on disk and answer 200 from the server;
 //    outside links are well-formed https URLs); every paperclip opens its pop-up, and every link in them is
@@ -66,10 +66,10 @@ async function linkOk(href) {
           stop: /Last day · STOP/i.test(sec.querySelector('.ll-ue .as-stop .as-when').textContent), n: rows.length, bars: new Set(bar).size, tint, u, steps };
       });
       // 13 Dec (v4): the start is the Strand placement test, once per strand, Form A or Form B
-      pw.strand = /Once per strand/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Strand placement test/.test(secs[0].textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
+      pw.strand = /Once per strand/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Strand assessment/.test(secs[0].textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
       return pw;
     });
-    ok(st.first && st.strand, `${L}: the Strand placement test (once per strand, Form A and Form B) comes first`);
+    ok(st.first && st.strand, `${L}: the Strand assessment (once per strand, Form A and Form B) comes first`);
     ok(st.grades.length >= 4 && st.grades.every((g, i) => !i || GO.indexOf(g) > GO.indexOf(st.grades[i - 1])), `${L}: one card per grade, low to high (${st.grades.join(' ')})`);
     ok(st.cards.every(c => /^card,fold,body,(review,)?stop$/.test(c.kids) && c.pre && c.stop), `${L}: each grade: First day card, its lessons, then (13 Dec, v4: the review day card) Last day · STOP ${JSON.stringify(st.cards.map(c => c.kids))}`);
     ok(st.cards.every(c => c.mk && c.mk.trim() === (c.g === 'PK' ? 'PK4' : c.g)), `${L}: a grade marker on the left of each grade`);
@@ -77,13 +77,16 @@ async function linkOk(href) {
     ok(st.cards.every(c => c.steps.every((n, i) => !i || n > c.steps[i - 1])), `${L}: lessons in chain order`);
     // every row's buttons
     const rows = await p.evaluate(() => [...document.querySelectorAll('.pw-body .ll-ls')].map(r => ({ id: r.dataset.lessonRow, none: !!r.querySelector('.ll-none'),
-      btns: [...r.querySelectorAll('.ll-lb > *:not(.awp-t)')].map(x => (x.dataset.mrBtn !== undefined) ? 'More' : x.textContent.trim().replace(/ · coming$/, '')),
+      btns: [...r.querySelectorAll('.ll-lb .ll-gb > *:not(.awp-t):not(.ll-sup)')].map(x => (x.dataset.mrBtn !== undefined) ? 'More' : x.textContent.trim().replace(/ · coming$/, '')),
       bo: [...r.querySelectorAll('.pwl-bo a')].map(a => a.href) })));
     const built = rows.filter(r => !r.none);
     ok(built.length > 10, `${L}: ${built.length} lesson rows`);
-    const want = btns => { const x = btns.filter(t => t !== 'PDF'); return x.join(',') === 'Slides,Print,Group,HW,Extra Practice,More' && (btns[0] === 'PDF' ? btns.length === 7 : true); };
+    // Tim 17-18 Dec: Answer key (with the PDF) and the daily Fluency chip (on lessons with a fluency level, home/nf_index.json)
+    // 19 Dec (mockup 07 B): TEACH (PDF, Slides, Fluency) · PRACTICE (Print, HW, Extra Practice, Answer key) · HELP (Group, More resources)
+    const want = btns => { const pdf = btns[0] === 'PDF', x = btns.filter(t => t !== 'PDF' && t !== 'Answer key' && t !== 'Fluency');
+      return x.join(',') === 'Slides,Print,HW,Extra Practice,Group,More' && (pdf === btns.includes('Answer key')) && (!btns.includes('Fluency') || btns[btns.indexOf('Slides') + 1] === 'Fluency'); };
     const badRows = built.filter(r => !want(r.btns));
-    ok(!badRows.length, `${L}: every row has PDF, Slides, Print, Group, HW, Extra Practice and More resources, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
+    ok(!badRows.length, `${L}: every row has PDF, Slides, Fluency | Print, HW, Extra Practice, Answer key | Group, More resources, in that order (${badRows.slice(0, 2).map(r => r.id + ':' + r.btns.join('|')).join('; ')})`);
     // click every link button: a capturing listener records where it goes (and stops the new tab), then the link is checked
     await p.evaluate(() => { window.__went = []; window.__goCap = e => { const a = e.target.closest('a'); if (a && a.closest('.pw-ladder')) { window.__went.push(a.href); e.preventDefault(); } }; document.addEventListener('click', window.__goCap, true); });
     const nA = await p.evaluate(() => { const as = [...document.querySelectorAll('.pw-ladder a')]; as.forEach(a => a.click()); return as.length; });
@@ -126,8 +129,9 @@ async function linkOk(href) {
     // no Parts button (Tim 16 Dec: the pathway rows are the grade level rows)
     ok(!(await p.evaluate(() => document.querySelectorAll('.pw-body [data-parts]').length)), `${L}: no Parts button on the rows`);
     // the Checklist chip of each grade, and More assessments
-    const ck = await p.evaluate(() => { const strand = !!document.querySelector('[data-before] a.as-b');
-      return [...document.querySelectorAll('.pw-rung')].map(r => [!!r.querySelector('.pwl-card .k .as-ck'), strand || !!r.querySelector('.pwl-card .as-strip a.as-b, .ll-ue a.as-b')]); });
+    // wave 2 (20 Dec): the papers are the shared three-part button (a.ab3-p) in place of the old a.as-b buttons
+    const ck = await p.evaluate(() => { const strand = !!document.querySelector('[data-before] a.as-b, [data-before] a.ab3-p');
+      return [...document.querySelectorAll('.pw-rung')].map(r => [!!r.querySelector('.pwl-card .k .as-ck'), strand || !!r.querySelector('.pwl-card .as-strip a.as-b, .ll-ue a.as-b, .pwl-card .as-strip a.ab3-p, .ll-ue a.ab3-p')]); });
     ok(ck.every(([has, any]) => has === any) && ck.some(([h]) => h), `${L}: a Checklist chip on every grade card that has an assessment (${ck.filter(x => x[0]).length} of ${ck.length})`);
     await p.click('.pwl-card .k .as-ck'); await p.waitForTimeout(100);
     ok(await p.evaluate(() => !!document.querySelector('.as-pop')), `${L}: the Checklist opens`);
@@ -160,10 +164,11 @@ async function linkOk(href) {
     await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
     await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 });
     await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(300);
-    await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
+    await p.waitForSelector('#maStrands [data-strand]');
     await p.click('#maStrands [data-strand=geometry]'); await p.waitForSelector('#maStrand .pw-rung [data-mr-btn]', { state: 'attached', timeout: 20000 });
     const h = await p.evaluate(() => ({ before: !!document.querySelector('#maStrand [data-before]'), cards: document.querySelectorAll('#maStrand .pwl-card').length, rows: document.querySelectorAll('#maStrand .pw-body .ll-ls').length, clips: document.querySelectorAll('#maStrand [data-mr-btn]').length }));
     ok(h.before && h.cards >= 4 && h.rows > 10 && h.clips > 0, `${L}: the strand's ladder in the grade level look ${JSON.stringify(h)}`);
+    await p.click('#maStrand [data-pw-step=G1]');   // wave 2 (20 Dec): step 2 picks the grade whose screen shows
     await p.click('#maStrand .pw-rung[data-grade=G1] .pw-rh');
     await p.click('#maStrand .pw-rung[data-grade=G1] [data-mr-btn]'); await p.waitForTimeout(100);
     ok(await p.evaluate(() => !!document.querySelector('#maStrand .ll-mrp [data-clip-sec]')), `${L}: More resources opens its panel under the row`);

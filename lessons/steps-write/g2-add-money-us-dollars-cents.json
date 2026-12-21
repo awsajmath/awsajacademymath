@@ -1,0 +1,267 @@
+{
+ "warm-0": {
+  "goal": "We find: 60 + 30 = ?",
+  "steps": [
+   "60 is 6 tens. 30 is 3 tens.",
+   "Think 6 + 3 = 9.",
+   "9 tens is 90.",
+   "So 60 + 30 = 90."
+  ],
+  "why": "6 + 3 = 9, so 6 tens + 3 tens = 9 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "30 is 3 tens.",
+   "6 + 3 = 9.",
+   "60 + 30 = 90."
+  ],
+  "answer": "60 + 30 = 90."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60 dh.",
+   "So the total is 60 dh."
+  ],
+  "why": "25 + 25 + 10 = 60 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60.",
+   "It is 60 dh."
+  ],
+  "answer": "The total is 60 dh."
+ },
+ "pre-0": {
+  "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85 dh.",
+   "So the total is 85 dh."
+  ],
+  "why": "50 + 25 + 10 = 85 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85.",
+   "It is 85 dh."
+  ],
+  "answer": "The total is 85 dh."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then count on the coins in dirhams: 25, 50, 60, 65, 66 dh.",
+   "So the total is QR 2 and 66 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 66 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 66 dh.",
+   "It is QR 2 and 66 dh."
+  ],
+  "answer": "The total is QR 2 and 66 dh."
+ },
+ "exit-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the note: QR 5.",
+   "Then count on the coins in dirhams: 50, 75, 85 dh.",
+   "So the total is QR 5 and 85 dh."
+  ],
+  "why": "The note is QR 5 and the coins make 85 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 5.",
+   "The coins make 85 dh.",
+   "It is QR 5 and 85 dh."
+  ],
+  "answer": "The total is QR 5 and 85 dh."
+ },
+ "warm-3": {
+  "goal": "We find: 4 × 10 = ?",
+  "steps": [
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: QR 4 and 25 dh + QR 2 and 30 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 4 and 25 dh.",
+   "The other part is QR 2 and 30 dh. The whole is the total.",
+   "Add the riyals: QR 4 + QR 2 = QR 6.",
+   "Add the dirhams: 25 dh + 30 dh = 55 dh.",
+   "So the total is QR 6 and 55 dh."
+  ],
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 6 and 55 dh."
+  ],
+  "answer": "QR 6 and 55 dh",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "ido-1": {
+  "goal": "We find: QR 2 and 50 dh + QR 7 and 50 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 2 and 50 dh.",
+   "The other part is QR 7 and 50 dh. The whole is the total.",
+   "Add the riyals: QR 2 + QR 7 = QR 9.",
+   "Add the dirhams: 50 dh + 50 dh = 100 dh.",
+   "Exchange 100 dh for QR 1. Add it to the riyals.",
+   "So QR 9 + QR 1 = QR 10. The total is QR 10 and 0 dh."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "Exchange 100 dh for QR 1.",
+   "QR 10 and 0 dh."
+  ],
+  "answer": "QR 10 and 0 dh (QR 10)"
+ },
+ "pre-1": {
+  "goal": "We find: 50 dh + 30 dh = ?",
+  "steps": [
+   "Start at 50 dh, the bigger amount.",
+   "Count on 30 dh in 10s.",
+   "So 50 dh + 30 dh = 80 dh."
+  ],
+  "why": "5 tens and 3 tens make 8 tens.",
+  "say": [
+   "Start at 50 dh.",
+   "Count on in 10s.",
+   "80 dh."
+  ],
+  "answer": "80 dh"
+ },
+ "pre-2": {
+  "goal": "We find: QR 4 + QR 3 = ?",
+  "steps": [
+   "Start at QR 4, the bigger amount.",
+   "Count on QR 3 in 1s.",
+   "So QR 4 + QR 3 = QR 7."
+  ],
+  "why": "We start at the bigger amount and count on.",
+  "say": [
+   "Start at QR 4.",
+   "Count on 3.",
+   "QR 7."
+  ],
+  "answer": "QR 7"
+ },
+ "wedo-0": {
+  "goal": "We find: QR 3 and 12 dh + QR 5 and 20 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 3 and 12 dh.",
+   "The other part is QR 5 and 20 dh. The whole is the total.",
+   "Add the riyals: QR 3 + QR 5 = QR 8.",
+   "Add the dirhams: 12 dh + 20 dh = 32 dh.",
+   "So the total is QR 8 and 32 dh."
+  ],
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 8 and 32 dh."
+  ],
+  "answer": "QR 8 and 32 dh"
+ },
+ "wedo-1": {
+  "goal": "We find: QR 6 and 30 dh + QR 1 and 41 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 6 and 30 dh.",
+   "The other part is QR 1 and 41 dh. The whole is the total.",
+   "Add the riyals: QR 6 + QR 1 = QR 7.",
+   "Add the dirhams: 30 dh + 41 dh = 71 dh.",
+   "So the total is QR 7 and 71 dh."
+  ],
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 7 and 71 dh."
+  ],
+  "answer": "QR 7 and 71 dh"
+ },
+ "youdo-2": {
+  "goal": "We find: QR 5 and 10 dh + QR 3 and 45 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 5 and 10 dh.",
+   "The other part is QR 3 and 45 dh. The whole is the total.",
+   "Add the riyals: QR 5 + QR 3 = QR 8.",
+   "Add the dirhams: 10 dh + 45 dh = 55 dh.",
+   "So the total is QR 8 and 55 dh."
+  ],
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 8 and 55 dh."
+  ],
+  "answer": "QR 8 and 55 dh"
+ },
+ "wedo-2": {
+  "goal": "We find: QR 6 and 55 dh + QR 2 and 25 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 6 and 55 dh.",
+   "The other part is QR 2 and 25 dh. The whole is the total.",
+   "Add the riyals: QR 6 + QR 2 = QR 8.",
+   "Add the dirhams: 55 dh + 25 dh = 80 dh.",
+   "So Ali and Huda have QR 8 and 80 dh altogether."
+  ],
+  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "QR 8 and 80 dh."
+  ],
+  "answer": "QR 8 and 80 dh"
+ },
+ "wedo-3": {
+  "goal": "We find: QR 4 and 50 dh + QR 5 and 75 dh = ?",
+  "steps": [
+   "Draw a bar model. One part is QR 4 and 50 dh.",
+   "The other part is QR 5 and 75 dh. The whole is the total.",
+   "Add the riyals: QR 4 + QR 5 = QR 9.",
+   "Add the dirhams: 50 dh + 75 dh = 125 dh.",
+   "125 dh is QR 1 and 25 dh. Exchange 100 dh for QR 1.",
+   "So QR 9 + QR 1 = QR 10. The total is QR 10 and 25 dh."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "Add the dirhams.",
+   "Exchange 100 dh for QR 1.",
+   "QR 10 and 25 dh."
+  ],
+  "answer": "QR 10 and 25 dh"
+ },
+ "youdo-4": {
+  "goal": "We find: QR 1 and 50 dh + QR 1 and 50 dh = ?",
+  "steps": [
+   "Draw a bar model. Both parts are QR 1 and 50 dh.",
+   "Add the riyals: QR 1 + QR 1 = QR 2.",
+   "Add the dirhams: 50 dh + 50 dh = 100 dh.",
+   "Exchange 100 dh for QR 1. Add it to the riyals.",
+   "So QR 2 + QR 1 = QR 3. Circle QR 3."
+  ],
+  "why": "100 dh make QR 1. We exchange 100 dh for a QR 1 note.",
+  "say": [
+   "Add the riyals.",
+   "100 dh make QR 1.",
+   "Circle QR 3."
+  ],
+  "answer": "QR 3"
+ }
+}

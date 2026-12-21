@@ -190,6 +190,7 @@ def cpv_lessons():
 
 def rows():
     sys.path.insert(0, str(KIT))
+    import tiny_names as TN
     defs = {}
     for f in sorted((KIT / "defs").glob("*.py")):
         for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
@@ -211,6 +212,9 @@ def rows():
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
+                # a find-the-mistake problem's local name reads as "Tiny" (the rules and params know that one word)
+                t = TN.canon_problem(L, part, k, t)
+                ans = TN.canon_problem(L, part, k, ans) if isinstance(ans, str) else ans
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(str(ans)),
                                 pic=bool(p.get("svg")) or "[PIC]" in t))
     return out, skipped
@@ -257,6 +261,9 @@ def key_number(t, text, answer):
             m = re.search(r["number"], text + " | " + (answer or ""), re.I)  # the text first, then the lesson's answer
             if m:
                 return int(m.group(1).replace(",", ""))
+    if t == "sequence":  # the track's own numbers, not the step ("Count back in 10s." is sized by its track, the answer)
+        n = _ints(re.sub(r"\bin [\d,]+s\b", " ", text) + " " + (answer or ""))
+        return max(n) if n else None
     if t == "moreless":
         m = re.search(r"than ([\d,]+)", text)
     elif t == "round":
@@ -304,7 +311,9 @@ def _wording_params(t, text, answer=None):
                 if not isinstance(how, list):
                     P[name] = how
                     continue
-                m = re.search(how[0], text, re.I)
+                # a 4th item "answer": read the lesson's answer too (the PK picture problems name their things there:
+                # "the set of 6 apples (bottom)")
+                m = re.search(how[0], text + (" | " + answer if len(how) > 3 and answer else ""), re.I)
                 if m:
                     v = m.group(how[1])
                     P[name] = int(v.replace(",", "")) if how[2] == "int" else v
@@ -338,7 +347,11 @@ def _wording_params(t, text, answer=None):
             P.update(op="×", power=len(m.group(1).replace(",", "")) - 1 if m else 1)
     elif t == "sequence":
         m = re.search(r"in ([\d,]+)s\b", text)
-        P["step"] = int(m.group(1).replace(",", "")) if m else 1
+        w = re.search(r"\bin (twos|threes|fours|fives|tens|fifties|hundreds|thousands)\b", text, re.I)
+        P["step"] = int(m.group(1).replace(",", "")) if m else STEP_WORDS[w.group(1).lower()] if w else 1
+        # "Count back in tens. 150, 140, 130," counts back (not "Count on, then back" or "on and back": both ways)
+        if re.search(r"\b(?:count|counts|counting) back(?:wards)?\b|\bbackwards\b", text, re.I) and not re.search(r"\bon,? (?:then|and) back|\b(?:count|counts) on\b", text, re.I):
+            P["dir"] = "back"
     elif t == "order":
         P["dir"] = "down" if re.search(r"greatest to smallest|greatest first|most to least|heaviest|tallest", text, re.I) else "up"
     if t in CIRCLE_TYPES and CIRCLE.search(text) and not CIRCLE_NOT.search(text):
@@ -347,6 +360,9 @@ def _wording_params(t, text, answer=None):
         if t == "compare":
             P["which"] = "smaller" if re.search(r"smaller|less|fewer", text, re.I) else "greater"
     return P
+
+
+STEP_WORDS = {"twos": 2, "threes": 3, "fours": 4, "fives": 5, "tens": 10, "fifties": 50, "hundreds": 100, "thousands": 1000}
 
 
 def wording_params(t, text, answer=None):
@@ -463,6 +479,13 @@ def params_for(t, text, grade, answer):
     P = dict(grade=grade)
     P.update(wording_params(t, text, answer or ""))
     P["n"] = key_number(t, text, answer)
+    # a rule with "nparam" (types/pk_rules.json): the lesson's number goes into that param and the type's own defaultTier
+    # puts Same on the tier with that number (never the lowest or the highest), instead of Regen.tierFor's size bands
+    r = next((r for r in FAMILY_BY_TYPE.get(t, []) if r.get("nparam") and _rule_ok(r, text, answer or "")), None)
+    if r:
+        if P["n"] is not None and r.get("number"):
+            P[r["nparam"]] = P["n"]
+        P["n"] = None
     return P
 
 
@@ -488,8 +511,10 @@ def main():
     rs, skipped = rows()
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
+    wp = {k: v["type"] for k, v in json.loads((Path(__file__).resolve().parent / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"].items()}
     for r in rs:
-        t = classify(r["text"], r["grade"], r["answer"])
+        # a word problem tagged by hand (banks/wp_tags.json) counts once, under its bank type
+        t = wp.get(f"{r['lesson']}|{r['part']}|{r['n']}") or classify(r["text"], r["grade"], r["answer"])
         total_grade[r["grade"]] += 1
         key = t or "not yet"
         by_type[key] += 1

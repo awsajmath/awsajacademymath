@@ -1,0 +1,372 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of QR 5, QR 5, QR 1 and QR 1.",
+  "steps": [
+   "Count on the notes: QR 5, QR 10, QR 11, QR 12.",
+   "So the total is QR 12."
+  ],
+  "why": "QR 5 + QR 5 + QR 1 + QR 1 = QR 12.",
+  "say": [
+   "Biggest first.",
+   "Count on: 5, 10, 11, 12.",
+   "It is QR 12."
+  ],
+  "answer": "The total is QR 12."
+ },
+ "ido-0": {
+  "goal": "We find: 2,400 ÷ 100.",
+  "steps": [
+   "Write 2,400 in a place value chart: 2 thousands and 4 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "2 thousands become 2 tens. 4 hundreds become 4 ones.",
+   "So 2,400 ÷ 100 = 24."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 24 × 100 = 2,400.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "2,400 ÷ 100 = 24."
+  ],
+  "answer": "2,400 ÷ 100 = 24."
+ },
+ "ido-1": {
+  "goal": "We find: 380 ÷ 10.",
+  "steps": [
+   "Write 380 in a place value chart: 3 hundreds and 8 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 8 tens become 8 ones.",
+   "So 380 ÷ 10 = 38."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 38 × 10 = 380.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "380 ÷ 10 = 38."
+  ],
+  "answer": "380 ÷ 10 = 38."
+ },
+ "wedo-0": {
+  "goal": "We find: 150 ÷ 10.",
+  "steps": [
+   "Write 150 in a place value chart: 1 hundred and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 hundred becomes 1 ten. 5 tens become 5 ones.",
+   "So 150 ÷ 10 = 15."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 15 × 10 = 150.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "150 ÷ 10 = 15."
+  ],
+  "answer": "150 ÷ 10 = 15."
+ },
+ "wedo-1": {
+  "goal": "We find: 7,000 ÷ 100.",
+  "steps": [
+   "Write 7,000 in a place value chart: 7 thousands.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "7 thousands become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 7,000 ÷ 100 = 70."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 70 × 100 = 7,000.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "7,000 ÷ 100 = 70."
+  ],
+  "answer": "7,000 ÷ 100 = 70."
+ },
+ "wedo-2": {
+  "goal": "We find: 5,000 ÷ 100.",
+  "steps": [
+   "Write 5,000 in a place value chart: 5 thousands.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "5 thousands become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 5,000 ÷ 100 = 50."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 50 × 100 = 5,000.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "5,000 ÷ 100 = 50."
+  ],
+  "answer": "5,000 ÷ 100 = 50."
+ },
+ "youdo-0": {
+  "goal": "We find: 260 ÷ 10.",
+  "steps": [
+   "Write 260 in a place value chart: 2 hundreds and 6 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "2 hundreds become 2 tens. 6 tens become 6 ones.",
+   "So 260 ÷ 10 = 26."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 26 × 10 = 260.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "260 ÷ 10 = 26."
+  ],
+  "answer": "260 ÷ 10 = 26."
+ },
+ "youdo-1": {
+  "goal": "We find: 5,000 ÷ 10, 5,000 ÷ 100 and 5,000 ÷ 1,000.",
+  "steps": [
+   "Write 5,000 in a place value chart.",
+   "5,000 ÷ 10: digits move 1 place right. 5,000 ÷ 10 = 500.",
+   "5,000 ÷ 100: digits move 2 places right. 5,000 ÷ 100 = 50.",
+   "5,000 ÷ 1,000: digits move 3 places right. 5,000 ÷ 1,000 = 5.",
+   "So the answers are 500, 50 and 5."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "500, 50, 5."
+  ],
+  "answer": "5,000 ÷ 10 = 500. 5,000 ÷ 100 = 50. 5,000 ÷ 1,000 = 5."
+ },
+ "youdo-2": {
+  "goal": "We find: 3,600 ÷ 100.",
+  "steps": [
+   "Write 3,600 in a place value chart: 3 thousands and 6 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "3 thousands become 3 tens. 6 hundreds become 6 ones.",
+   "So 3,600 ÷ 100 = 36."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 36 × 100 = 3,600.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "3,600 ÷ 100 = 36."
+  ],
+  "answer": "3,600 ÷ 100 = 36."
+ },
+ "youdo-3": {
+  "goal": "We find: 320 ÷ 10, 3,200 ÷ 100 and 32,000 ÷ 1,000.",
+  "steps": [
+   "320 ÷ 10: digits move 1 place right. 320 ÷ 10 = 32.",
+   "3,200 ÷ 100: digits move 2 places right. 3,200 ÷ 100 = 32.",
+   "32,000 ÷ 1,000: digits move 3 places right. 32,000 ÷ 1,000 = 32.",
+   "So the answers are 32, 32 and 32."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "32, 32, 32."
+  ],
+  "answer": "320 ÷ 10 = 32. 3,200 ÷ 100 = 32. 32,000 ÷ 1,000 = 32."
+ },
+ "youdo-4": {
+  "goal": "We find: 4,000 ÷ 100.",
+  "steps": [
+   "Write 4,000 in a place value chart: 4 thousands.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 thousands become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 4,000 ÷ 100 = 40."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 40 × 100 = 4,000.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "Write 0 in the ones.",
+   "4,000 ÷ 100 = 40."
+  ],
+  "answer": "4,000 ÷ 100 = 40."
+ },
+ "youdo-6": {
+  "goal": "We find: 8,000 ÷ 1,000.",
+  "steps": [
+   "Write 8,000 in a place value chart: 8 thousands.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "8 thousands become 8 ones.",
+   "So 8,000 ÷ 1,000 = 8."
+  ],
+  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 8 × 1,000 = 8,000.",
+  "say": [
+   "÷ 1,000: 3 places right.",
+   "The digits move.",
+   "8,000 ÷ 1,000 = 8."
+  ],
+  "answer": "8,000 ÷ 1,000 = 8."
+ },
+ "exit-0": {
+  "goal": "We find: 4,700 ÷ 100.",
+  "steps": [
+   "Write 4,700 in a place value chart: 4 thousands and 7 hundreds.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 thousands become 4 tens. 7 hundreds become 7 ones.",
+   "So 4,700 ÷ 100 = 47."
+  ],
+  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 47 × 100 = 4,700.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "The digits move.",
+   "4,700 ÷ 100 = 47."
+  ],
+  "answer": "4,700 ÷ 100 = 47."
+ },
+ "exit-1": {
+  "goal": "We find: 4,500 ÷ 10.",
+  "steps": [
+   "Write 4,500 in a place value chart: 4 thousands and 5 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 thousands become 4 hundreds. 5 hundreds become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 4,500 ÷ 10 = 450."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 450 × 10 = 4,500.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "4,500 ÷ 10 = 450."
+  ],
+  "answer": "4,500 ÷ 10 = 450."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "? ÷ 10 = 23. Use the inverse: 23 × 10.",
+   "× 10: every digit moves 1 place left.",
+   "Write 0 in the empty ones place: 230.",
+   "So 230 ÷ 10 = 23."
+  ],
+  "why": "Check: 230 ÷ 10 = 23.",
+  "say": [
+   "Use the inverse.",
+   "23 × 10 = 230.",
+   "230 ÷ 10 = 23."
+  ],
+  "answer": "230: 23 × 10 = 230."
+ },
+ "youdo-5": {
+  "goal": "We find: all that equal 60.",
+  "steps": [
+   "600 ÷ 10 = 60. Yes.",
+   "6,000 ÷ 100 = 60. Yes.",
+   "6,000 ÷ 10 = 600. No.",
+   "60,000 ÷ 1,000 = 60. Yes.",
+   "So circle 600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000."
+  ],
+  "why": "Each one moves the 6 to the tens.",
+  "say": [
+   "Move the digits right.",
+   "Three make 60.",
+   "6,000 ÷ 10 is 600."
+  ],
+  "answer": "600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000."
+ },
+ "youdo-7": {
+  "goal": "We find: the rope's length in meters.",
+  "steps": [
+   "100 cm = 1 m, so divide by 100.",
+   "900 ÷ 100: the 9 moves 2 places right.",
+   "9 hundreds become 9 ones: 9.",
+   "So the rope is 9 m long."
+  ],
+  "why": "Check: 9 × 100 = 900 cm.",
+  "say": [
+   "Divide by 100.",
+   "900 ÷ 100 = 9.",
+   "It is 9 m."
+  ],
+  "answer": "The rope is 9 m long (900 ÷ 100)."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "pre-2": {
+  "goal": "We find: the value of the 5 in 2,050.",
+  "steps": [
+   "Find the 5 in 2,050.",
+   "The 5 is in the tens column.",
+   "So the 5 is worth 50."
+  ],
+  "why": "The 5 is in the tens column: 5 tens is 50.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 tens is 50."
+  ],
+  "answer": "The 5 is worth 50."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "pre-0": {
+  "goal": "We find: 60 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the jumps: 6.",
+   "So 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "How many 10s in 60?",
+   "10, 20, 30, 40, 50, 60.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "60 ÷ 10 = 6."
+ },
+ "warm-1": {
+  "goal": "We find: 46 rounded to the nearest 10.",
+  "steps": [
+   "46 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "46 is after halfway.",
+   "46 is nearer 50 than 40.",
+   "So 46 rounds to 50."
+  ],
+  "why": "46 is after halfway, 45, so it is nearer 50.",
+  "say": [
+   "46 is between 40 and 50.",
+   "It is after halfway.",
+   "46 rounds to 50."
+  ],
+  "answer": "46 rounds to 50."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 7,050 or 7,005.",
+  "steps": [
+   "Line up the places. Start at the greatest place.",
+   "Thousands and hundreds: the same.",
+   "Tens: 5 and 0. 5 tens is more than 0 tens.",
+   "So circle 7,005."
+  ],
+  "why": "The tens decide: 5 tens is more than 0 tens, so 7,050 is greater.",
+  "say": [
+   "Start at the greatest place.",
+   "The first different place decides.",
+   "7,005 is the smaller."
+  ],
+  "answer": "7,005 is the smaller number.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ }
+}

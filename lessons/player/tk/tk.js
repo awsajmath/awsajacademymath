@@ -926,9 +926,11 @@
     v.dm.innerHTML = `<div class="dm-card${last ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${i}</span><span class="dm-t">${step.say}</span></div>` +
       (p.opt ? `<button type="button" class="dm-opt" data-dm="opt" aria-pressed="${!!p.opt.on}">${esc(p.opt.label)}</button>` : '') +
       `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 ? ' disabled' : ''}>${icon('back')}</button>` +
-      (last ? `<button type="button" class="dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
+      // the last step: All steps sits where Play steps was (17 Dec: three buttons in one row squeezed the card and the
+      // picture to a sliver in the side panel)
+      (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
-      (last ? '' : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+      (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
   }
   function demoClick(ctx, e) {
     const b = e.target.closest && e.target.closest('button'); if (!b) return;
@@ -1016,6 +1018,150 @@
       return `Take it away: ${FJ.sp(0, W(J.n[0]))} − ${FJ.sp(1, W(J.n[1]))} = ${EQ.a(W(J.total), true)} left.` + EQ.end(`Same size parts: take away the ${FJ.unit(J.d, 2)}.`, `<b>${J.n[0]}</b> ${FJ.unit(J.d, J.n[0])} take away <b>${J.n[1]}</b> is <b>${J.total}</b> ${FJ.unit(J.d, J.total)}.`);
     },
     count: J => J.op === '+' ? J.n.length + 1 : 3,
+  };
+
+  /* ---------------- fraction shapes (tools audit 18 Dec, Tim: "Build all of it as shown", 24-fraction-shapes-before-after.png
+     G-I): one shape kit for every fraction tool (mixedfrac, fractionbar, fractionstrips, fracamount, partition). Bars,
+     circles, squares, triangles and hexagons, cut into ANY number of exactly equal parts: a bar into strips; a circle into
+     sectors; a square, an (equilateral) triangle or a (regular) hexagon by a fan from its centre (the triangle's inside
+     centre) at equal steps round the edge. Every edge of these shapes is the same distance from that centre, so each part
+     (a triangle of base = one step of the edge, height = that distance) has exactly the same area. partition.js cuts its
+     shapes with the same geo / fan.
+     The teacher's pick is remembered (one localStorage key, no student data) and carried to the other fraction tools: a
+     tool uses the set-up's own shape first, else the pick, else its own default (bars for the bar tools).
+     FS.parts(kind, d, x, y, w, h) -> { kind, cx, cy, edge (svg path), parts: [{ path, poly, c: [x, y] (label point) }],
+     bb: { x, y, w, h } (what is drawn) }; FS.head(ctx, o) draws the pill row over the picture (Shapes, and Mixed |
+     Improper | Both on a tool that can go past 1 whole). */
+  const FS = {
+    KINDS: [['bar', 'Bars'], ['circle', 'Circles'], ['square', 'Squares'], ['triangle', 'Triangles'], ['hexagon', 'Hexagons']],
+    VIEWS: [['mixed', 'Mixed'], ['improper', 'Improper'], ['both', 'Both']],
+    KEY: 'awsajTK:fracShape',
+    norm(v) { const t = String(v == null ? '' : v).toLowerCase(); return /circ|pie|round/.test(t) ? 'circle' : /squ/.test(t) ? 'square' : /tri/.test(t) ? 'triangle' : /hex/.test(t) ? 'hexagon' : /bar|rect|strip/.test(t) ? 'bar' : null; },
+    pick(dflt) { const v = FS.norm(LS.get(FS.KEY, null)); return v || dflt || null; },
+    // a teacher's pick: kept, and every other open fraction tool that follows the pick draws again in it
+    setPick(v, from) { const k = FS.norm(v); if (!k) return; LS.set(FS.KEY, k); LIVE.forEach(c => { if (c !== from && c.def && c.def.fsTool && c.root.isConnected) { try { c.draw(); } catch (e) { /* */ } } }); },
+    // the shape a tool draws now: its own pick (this window), the set-up's shape, the teacher's pick, the tool's default
+    cur(ctx, setup, dflt) { return (ctx && ctx._fsShp) || FS.norm(setup) || FS.pick(dflt) || dflt || 'bar'; },
+    area(p) { let a = 0; for (let i = 0; i < p.length; i++) { const q = p[i], r = p[(i + 1) % p.length]; a += q[0] * r[1] - r[0] * q[1]; } return Math.abs(a) / 2; },
+    // an outline (points, clockwise on screen) walked by its edge length: at(t) is the point a fraction t of the way round;
+    // c is the fan's centre: the inside centre of a triangle, else the middle of the points (a regular shape's centre)
+    geo(pts, tri) {
+      const n = pts.length, seg = pts.map((p, i) => Math.hypot(pts[(i + 1) % n][0] - p[0], pts[(i + 1) % n][1] - p[1])), per = seg.reduce((a, b) => a + b, 0);
+      const cum = [0]; seg.forEach(l => cum.push(cum[cum.length - 1] + l / per));
+      const lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+      const at = t => { t = ((t % 1) + 1) % 1; let i = 0; while (i < n - 1 && cum[i + 1] <= t) i++; return lerp(pts[i], pts[(i + 1) % n], (t - cum[i]) / (cum[i + 1] - cum[i] || 1)); };
+      let c = [pts.reduce((a, p) => a + p[0], 0) / n, pts.reduce((a, p) => a + p[1], 0) / n];
+      if (tri && n === 3) { const [A, B, C] = pts, a = Math.hypot(B[0] - C[0], B[1] - C[1]), b = Math.hypot(A[0] - C[0], A[1] - C[1]), cc = Math.hypot(A[0] - B[0], A[1] - B[1]); c = [(a * A[0] + b * B[0] + cc * C[0]) / (a + b + cc), (a * A[1] + b * B[1] + cc * C[1]) / (a + b + cc)]; }
+      return { pts, cum, at, c };
+    },
+    // the fan: one part from each cut ts[i] round the edge to the next, all meeting at ctr (default the centre)
+    fan(G, ts, ctr) {
+      ts = ts.slice().sort((a, b) => a - b); ctr = ctr || G.c; const M = G.pts.length;
+      return ts.map((ta, i) => { let tb = i + 1 < ts.length ? ts[i + 1] : ts[0] + 1; if (tb <= ta) tb += 1; const poly = [ctr, G.at(ta)];
+        for (let k = 0; k < 2 * M; k++) { const tv = G.cum[k % M] + Math.floor(k / M); if (tv > ta + 1e-9 && tv < tb - 1e-9) poly.push(G.pts[k % M]); }
+        poly.push(G.at(tb)); return poly; });
+    },
+    // the outline of a shape, as big as fits the box, centred (squares start at the middle of the top edge, so 2 parts are
+    // left and right halves and 4 parts are 4 little squares; triangles and hexagons start at the top corner)
+    outline(kind, x, y, w, h) {
+      const cx = x + w / 2, cy = y + h / 2;
+      if (kind === 'square') { const s = Math.min(w, h) / 2; return [[cx, cy - s], [cx + s, cy - s], [cx + s, cy + s], [cx - s, cy + s], [cx - s, cy - s]]; }
+      if (kind === 'triangle') { const a = Math.min(w, h / 0.8660254), th = a * 0.8660254; return [[cx, cy - th / 2], [cx + a / 2, cy + th / 2], [cx - a / 2, cy + th / 2]]; }
+      if (kind === 'hexagon') { const R = Math.min(w / 1.7320508, h / 2); return Array.from({ length: 6 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 3; return [cx + R * Math.cos(a), cy + R * Math.sin(a)]; }); }
+      return [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+    },
+    parts(kind, d, x, y, w, h) {
+      kind = FS.norm(kind) || 'bar'; d = Math.max(1, Math.round(d) || 1);
+      const f = v => (+v).toFixed(2), pth = poly => 'M' + poly.map(p => f(p[0]) + ' ' + f(p[1])).join(' L') + 'Z', cen = poly => [poly.reduce((a, p) => a + p[0], 0) / poly.length, poly.reduce((a, p) => a + p[1], 0) / poly.length];
+      if (kind === 'bar') {
+        const parts = Array.from({ length: d }, (_, i) => { const poly = [[x + i * w / d, y], [x + (i + 1) * w / d, y], [x + (i + 1) * w / d, y + h], [x + i * w / d, y + h]]; return { path: pth(poly), poly, c: [x + (i + 0.5) * w / d, y + h / 2] }; });
+        return { kind, d, cx: x + w / 2, cy: y + h / 2, edge: `M${f(x)} ${f(y)}h${f(w)}v${f(h)}h${f(-w)}Z`, parts, bb: { x, y, w, h } };
+      }
+      if (kind === 'circle') {
+        const r = Math.min(w, h) / 2, cx = x + w / 2, cy = y + h / 2, pt = a => [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+        const parts = Array.from({ length: d }, (_, i) => {
+          const a0 = -Math.PI / 2 + i * 2 * Math.PI / d, a1 = a0 + 2 * Math.PI / d, n = Math.max(2, Math.ceil(48 / d)), poly = d === 1 ? [] : [[cx, cy]];
+          for (let k = 0; k <= n; k++) poly.push(pt(a0 + (a1 - a0) * k / n));
+          if (d === 1) poly.pop();
+          const am = (a0 + a1) / 2, lr = d === 1 ? 0 : d === 2 ? r * 0.5 : r * 0.62;
+          const path = d === 1 ? `M${f(cx - r)} ${f(cy)}A${f(r)} ${f(r)} 0 1 1 ${f(cx + r)} ${f(cy)}A${f(r)} ${f(r)} 0 1 1 ${f(cx - r)} ${f(cy)}Z`
+            : `M${f(cx)} ${f(cy)}L${f(pt(a0)[0])} ${f(pt(a0)[1])}A${f(r)} ${f(r)} 0 ${d === 2 ? 1 : 0} 1 ${f(pt(a1)[0])} ${f(pt(a1)[1])}Z`;
+          return { path, poly, c: [cx + lr * Math.cos(am), cy + lr * Math.sin(am)] };
+        });
+        return { kind, d, cx, cy, r, edge: `M${f(cx - r)} ${f(cy)}A${f(r)} ${f(r)} 0 1 1 ${f(cx + r)} ${f(cy)}A${f(r)} ${f(r)} 0 1 1 ${f(cx - r)} ${f(cy)}Z`, parts, bb: { x: cx - r, y: cy - r, w: 2 * r, h: 2 * r } };
+      }
+      const pts = FS.outline(kind, x, y, w, h), G2 = FS.geo(pts, kind === 'triangle');
+      // the square's outline starts at the middle of its top edge (a point on a side, so its parts stay exact): its centre is the box's
+      if (kind === 'square') G2.c = [x + w / 2, y + h / 2];
+      const polys = d === 1 ? [G2.pts.slice()] : FS.fan(G2, Array.from({ length: d }, (_, i) => i / d));
+      const xs = G2.pts.map(p => p[0]), ys = G2.pts.map(p => p[1]);
+      // a part's label: part way from the centre to the middle of its edge (inside every part, even a thin one)
+      const lab = poly => { if (d === 1) return G2.c; const m = cen(poly.slice(1)); const k = d <= 3 ? 0.55 : 0.62; return [G2.c[0] + (m[0] - G2.c[0]) * k / 0.75, G2.c[1] + (m[1] - G2.c[1]) * k / 0.75]; };
+      return { kind, d, cx: G2.c[0], cy: G2.c[1], edge: pth(G2.pts), parts: polys.map(poly => ({ path: pth(poly), poly, c: lab(poly) })), bb: { x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) }, G: G2 };
+    },
+    // the line from the centre to the edge a fraction t of the way round (a fraction wall's line on a shape)
+    ray(P, t) {
+      if (P.kind === 'circle') { const a = -Math.PI / 2 + 2 * Math.PI * t; return [[P.cx, P.cy], [P.cx + P.r * Math.cos(a), P.cy + P.r * Math.sin(a)]]; }
+      if (P.kind === 'bar') { const x = P.bb.x + P.bb.w * Math.min(1, t); return [[x, P.bb.y], [x, P.bb.y + P.bb.h]]; }
+      return [[P.cx, P.cy], P.G.at(t)];
+    },
+    // a small picture of each shape for its pill (a 3-part cut)
+    icon(kind) {
+      const P = FS.parts(kind, 3, 2, kind === 'bar' ? 8 : 2, 28, kind === 'bar' ? 14 : 28);
+      return `<svg class="fs-ic" viewBox="0 0 32 32" aria-hidden="true">${P.parts.map((p, i) => `<path d="${p.path}" fill="${i < 2 ? '#F6B26B' : '#fff'}" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>`).join('')}</svg>`;
+    },
+    css() {
+      if (document.getElementById('tk-css-fs')) return;
+      const st = document.createElement('style'); st.id = 'tk-css-fs';
+      st.textContent = `.wyt .wy-head.fs-on { overflow: visible; z-index: 3; }
+.wyt .fs-pills { position: absolute; left: 50%; top: 4px; transform: translateX(-50%); display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 8px; width: max-content; max-width: var(--fsw, 100%); }
+.wyt .fs-grp { display: flex; gap: 6px; align-items: center; background: var(--win2, #F6F3EC); border: 1px solid var(--line, #E5DED1); border-radius: 34px; padding: 3px; }
+.wyt .fs-pill { min-width: 52px; min-height: 52px; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 2px solid #1565C0; border-radius: 30px; background: #fff; color: #1565C0; font: 700 calc(15px * var(--z, 1)) Lexend, var(--ui, sans-serif); cursor: pointer; box-shadow: none; }
+.wyt .fs-pill.fs-sh { padding: 0 8px; }
+.wyt .fs-pill[aria-pressed="true"] { background: #1565C0; color: #fff; }
+.wyt .fs-pill .fs-ic { width: 30px; height: 30px; }
+.wyt .fs-pill .fs-t { white-space: nowrap; }
+.wyt.slim .fs-pill.fs-sh .fs-t, .wyt .fs-pills.fs-ico .fs-pill.fs-sh .fs-t { display: none; }
+.wyt.slim .fs-pill { min-width: 44px; min-height: 44px; padding: 0 9px; font-size: calc(14px * var(--z, 1)); }
+.wyt.slim .fs-pill.fs-sh { padding: 0 5px; }
+.wyt.slim .fs-pill .fs-ic { width: 26px; height: 26px; }
+.wyt.slim .fs-grp { gap: 3px; padding: 2px; }
+.wyt.slim .fs-pills { gap: 4px 5px; top: 2px; }
+@media (min-width: 1600px) { .wyt .fs-pill, .wyt.slim .fs-pill { min-width: 60px; min-height: 60px; } .wyt .fs-pill .fs-ic { width: 32px; height: 32px; } }`;
+      document.head.appendChild(st);
+    },
+    /* the pill row over the picture: o.kinds (the shapes this tool can draw; null: none), o.shape (the one drawn), o.view
+       (null: no Mixed | Improper | Both; '' none picked yet), o.hide (no row). A tap calls def.fsPick(ctx, kind) /
+       def.fsView(ctx, view). Call at the start of draw (it sets the head's height, the picture's room). */
+    head(ctx, o) {
+      const h = ctx.v.head;
+      if (!o || o.hide || (!o.kinds && o.view == null)) { if (h.dataset.fs) { h.innerHTML = ''; delete h.dataset.fs; h.classList.remove('fs-on'); ctx.headH = 0; h.style.height = '0px'; } return; }
+      FS.css();
+      const rw = (ctx.v.host && ctx.v.host.clientWidth) || 0;
+      const key = JSON.stringify([o.kinds, o.shape, o.view, rw, ctx.root.classList.contains('slim'), ctx.z]);
+      if (h.dataset.fs !== key) {
+        h.dataset.fs = key; h.classList.add('fs-on');
+        const sh = o.kinds ? `<div class="fs-grp" role="group" aria-label="Shape">${o.kinds.map(k => { const lab = (FS.KINDS.find(x => x[0] === k) || [k, k])[1];
+          return `<button type="button" class="fs-pill fs-sh" data-fs="${k}" aria-pressed="${k === o.shape}" title="${lab}" aria-label="${lab}">${FS.icon(k)}<span class="fs-t">${lab}</span></button>`; }).join('')}</div>` : '';
+        // a narrow room (under 480 px): the shapes only; Mixed | Improper | Both waits behind the gear (Count as)
+        const vw = o.view != null && !(o.kinds && rw && rw < 480) ? `<div class="fs-grp" role="group" aria-label="Count as">${FS.VIEWS.map(([k, lab]) => `<button type="button" class="fs-pill" data-fsv="${k}" aria-pressed="${k === o.view}">${lab}</button>`).join('')}</div>` : '';
+        // shapes and views in a room under 1000 px: the shapes show their pictures only, so the pills keep to one row
+        h.innerHTML = `<div class="fs-pills${sh && vw && rw && rw < 1000 ? ' fs-ico' : ''}" style="--fsw:${rw ? rw - 8 + 'px' : '100%'}">${sh}${vw}</div>`;
+        if (!h._fsOn) { h._fsOn = true; h.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button'); if (!b) return; const c = h.closest('.wyt')._tk; if (!c) return;
+          if (b.dataset.fs && c.def.fsPick) c.def.fsPick(c, b.dataset.fs); else if (b.dataset.fsv && c.def.fsView) c.def.fsView(c, b.dataset.fsv); }); }
+      }
+      const row = h.firstElementChild, hh = Math.ceil((row ? row.offsetHeight : 0) + (ctx.root.classList.contains('slim') ? 6 : 10));
+      if (hh > 10 && ctx.headH !== hh) { ctx.headH = hh; h.style.height = hh + 'px'; }
+    },
+    // the Mixed | Improper | Both words for c parts of d (panel H): mixed counts the wholes then the parts, improper counts every part
+    words(c, d) {
+      const w = Math.floor(c / d), r = c % d, U = n => FJ.unit(d, n);
+      const mx = w ? `${w === 1 ? '1 whole' : w + ' wholes'}${r ? ` and ${r} ${U(r)}` : ''}` : `${r} ${U(r)}`;
+      const cnt = c <= 4 ? Array.from({ length: c }, (_, i) => i + 1).join(', ') : `1, 2, 3 … ${c}`;
+      // the wholes counted on, then the parts: "1, 2 wholes and 3 fourths"
+      const wc = w > 1 ? (w <= 5 ? Array.from({ length: w }, (_, i) => i + 1).join(', ') : `1, 2 … ${w}`) + ' wholes' + (r ? ` and ${r} ${U(r)}` : '') : mx;
+      return { mixed: `Mixed counts wholes, then parts: ${wc}.`, improper: `Improper counts every part: ${cnt} ${U(c)}.`, mx, im: `${c} ${U(c)}` };
+    },
   };
 
   /* ---------------- models (TOOLS_PLAN decision 5): a set-up with models: [cfg, cfg, ...] and align: 'stack' | 'side' |
@@ -1636,7 +1782,7 @@
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
-    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ,
+    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();

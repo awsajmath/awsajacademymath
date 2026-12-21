@@ -1,0 +1,249 @@
+{
+ "ido-2": {
+  "goal": "We find: how many right angles the rectangle has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in each vertex (corner) of the rectangle.",
+   "Does it fit exactly? Check all 4 vertices.",
+   "It fits at all 4. Mark each with a small square.",
+   "Count the small squares: 4.",
+   "So the rectangle has 4 right angles."
+  ],
+  "why": "All 4 vertices of the rectangle are square corners, so it has 4 right angles.",
+  "say": [
+   "Every corner of a rectangle",
+   "is a square corner.",
+   "The rectangle has 4 right angles."
+  ],
+  "answer": "The rectangle has 4 right angles."
+ },
+ "pre-1": {
+  "goal": "We find: how many corners a rectangle has.",
+  "steps": [
+   "Touch each corner (vertex) of the rectangle once.",
+   "Count as you touch: 1, 2, 3, 4.",
+   "So a rectangle has 4 corners (vertices)."
+  ],
+  "why": "We touched each corner once and counted 4, so a rectangle has 4 corners.",
+  "say": [
+   "I touch each corner and count.",
+   "A rectangle has 4 corners."
+  ],
+  "answer": "A rectangle has 4 corners."
+ },
+ "wedo-1": {
+  "goal": "We find: how many right angles the shape has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in the 2 bottom vertices (corners). It fits exactly.",
+   "Fit it in the roof vertices. It does not fit.",
+   "Mark each right angle with a small square.",
+   "Count the small squares: 2.",
+   "So the shape has 2 right angles, the 2 bottom corners."
+  ],
+  "why": "Only the 2 bottom vertices are square corners; the roof vertices are not.",
+  "say": [
+   "The bottom corners are square corners.",
+   "The roof corners are not.",
+   "The shape has 2 right angles."
+  ],
+  "answer": "The shape has 2 right angles (the 2 bottom corners)."
+ },
+ "youdo-3": {
+  "goal": "We find: how many right angles the square has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in each vertex (corner) of the square.",
+   "It fits exactly at all 4 vertices.",
+   "Mark each right angle with a small square. Count: 4.",
+   "So the square has 4 right angles."
+  ],
+  "why": "All 4 vertices of the square are square corners, so it has 4 right angles.",
+  "say": [
+   "I test each corner.",
+   "A square has 4 right angles."
+  ],
+  "answer": "The square has 4 right angles."
+ },
+ "youdo-4": {
+  "goal": "We find: how many right angles the triangle has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in each of the 3 vertices (corners).",
+   "It fits exactly at 1 vertex. Mark it with a small square.",
+   "At the other 2 vertices it does not fit.",
+   "So the triangle has 1 right angle."
+  ],
+  "why": "Only 1 of the triangle's 3 vertices is a square corner, so it has 1 right angle.",
+  "say": [
+   "I test each corner.",
+   "This triangle has 1 right angle."
+  ],
+  "answer": "The triangle has 1 right angle."
+ },
+ "youdo-6": {
+  "goal": "We find: a shape to draw with exactly 2 right angles.",
+  "steps": [
+   "Draw a bottom line on a grid line.",
+   "From each end, draw a line straight up on the grid.",
+   "The 2 bottom vertices (corners) are square corners.",
+   "Join the 2 tops to one high point with slanted lines.",
+   "Test each vertex with a paper corner. Only the 2 bottom ones fit.",
+   "So my house shape has exactly 2 right angles."
+  ],
+  "why": "The 2 bottom vertices are square corners and the slanted roof vertices are not, so there are exactly 2.",
+  "say": [
+   "I draw 2 square corners.",
+   "The top lines slant.",
+   "My shape has 2 right angles."
+  ],
+  "answer": "Any shape with exactly 2 right angles is right, for example a house shape."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "exit-0": {
+  "goal": "We find: how many right angles are in a quarter turn and a full turn.",
+  "steps": [
+   "A right angle is a square corner.",
+   "Look at 1 quarter of the circle. Count its square corners.",
+   "A full turn goes all the way around: 4 quarters.",
+   "Count the square corners in all 4 quarters.",
+   "So a quarter turn is 1 right angle. A full turn is 4 right angles."
+  ],
+  "why": "Each quarter of the circle is 1 square corner, and a full turn is 4 quarters.",
+  "say": [
+   "A quarter turn is 1 right angle.",
+   "A full turn is 4 quarters.",
+   "A full turn is 4 right angles."
+  ],
+  "answer": "A quarter turn is 1 right angle. A full turn is 4 right angles.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many right angles are in a quarter turn and a full turn.",
+  "steps": [
+   "A right angle is a square corner.",
+   "Look at 1 quarter of the circle. Count its square corners.",
+   "A full turn goes all the way around: 4 quarters.",
+   "Count the square corners in all 4 quarters.",
+   "So a quarter turn is 1 right angle. A full turn is 4 right angles."
+  ],
+  "why": "Each quarter of the circle is 1 square corner, and a full turn is 4 quarters.",
+  "say": [
+   "A quarter turn is 1 right angle.",
+   "A full turn is 4 quarters.",
+   "A full turn is 4 right angles."
+  ],
+  "answer": "A quarter turn is 1 right angle. A full turn is 4 right angles."
+ },
+ "pre-0": {
+  "goal": "We find: what turn 4 quarter turns make.",
+  "steps": [
+   "A quarter turn is 1 of 4 equal parts of a circle.",
+   "Shade 4 parts. Look at how much is shaded.",
+   "We go all the way around and face the start again.",
+   "So the whole circle is shaded. 4 quarter turns make a full turn."
+  ],
+  "why": "4 quarters make the whole circle, so 4 quarter turns go all the way around.",
+  "say": [
+   "4 quarters make the whole circle.",
+   "We go all the way around.",
+   "4 quarter turns make a full turn."
+  ],
+  "answer": "4 quarter turns make a full turn."
+ },
+ "pre-2": {
+  "goal": "We find: what turn 2 quarter turns make.",
+  "steps": [
+   "A quarter turn is 1 of 4 equal parts of a circle.",
+   "Shade 2 parts. Look at how much is shaded.",
+   "We face the other way, the back.",
+   "So half of the circle is shaded. 2 quarter turns make a half turn."
+  ],
+  "why": "2 of the 4 equal parts is half of the circle.",
+  "say": [
+   "2 quarters is half the circle.",
+   "2 quarter turns make a half turn."
+  ],
+  "answer": "2 quarter turns make a half turn."
+ },
+ "warm-1": {
+  "goal": "We find: which way the arrow faces after a quarter turn clockwise.",
+  "steps": [
+   "N, E, S, W go around the circle clockwise.",
+   "Start at N.",
+   "A quarter turn moves 1 letter. Clockwise is the way clock hands go.",
+   "So N to E. The arrow faces E."
+  ],
+  "why": "A quarter turn clockwise moves 1 letter around the compass, from N to E.",
+  "say": [
+   "Start at N.",
+   "Move 1 letter clockwise.",
+   "The arrow faces E."
+  ],
+  "answer": "The arrow faces E."
+ },
+ "youdo-7": {
+  "goal": "We find: how many right angles Saad turned in all.",
+  "steps": [
+   "A quarter turn is 1 right angle.",
+   "A half turn is 2 right angles.",
+   "Add the 2 turns: 1 + 2.",
+   "So 1 + 2 = 3. Saad turned 3 right angles."
+  ],
+  "why": "We add the right angles in each turn to find the total turn.",
+  "say": [
+   "A quarter turn is 1.",
+   "A half turn is 2.",
+   "1 + 2 = 3 right angles."
+  ],
+  "answer": "1 + 2 = 3. Saad turned 3 right angles."
+ },
+ "warm-2": {
+  "goal": "We find: 54 − 23 = .",
+  "steps": [
+   "Write 54 and 23 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 54 − 23 = 31."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "4 − 3 = 1.",
+   "5 − 2 = 3 tens.",
+   "54 − 23 = 31."
+  ],
+  "answer": "54 − 23 = 31."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 42 = .",
+  "steps": [
+   "Write 36 and 42 in columns, ones under ones.",
+   "Ones: 6 + 2 = 8.",
+   "Tens: 3 + 4 = 7. That is 70.",
+   "So 36 + 42 = 78."
+  ],
+  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "say": [
+   "Ones under ones.",
+   "6 + 2 = 8.",
+   "3 + 4 = 7 tens.",
+   "36 + 42 = 78."
+  ],
+  "answer": "36 + 42 = 78."
+ }
+}

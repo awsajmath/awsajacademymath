@@ -1,0 +1,264 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "pre-0": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top pencil goes further.",
+   "So circle the top pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "I line up the ends.",
+   "The top pencil is longer."
+  ],
+  "answer": "The top pencil is longer."
+ },
+ "wedo-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "Measure A from 0: 7 cm.",
+   "Measure B from 0: 10 cm.",
+   "10 is greater than 7.",
+   "So circle B. It is longer."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "The greater number is longer.",
+   "B is longer: 10 cm."
+  ],
+  "answer": "B is longer: 10 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "Measure A from 0: 6 cm.",
+   "Measure B from 0: 11 cm.",
+   "11 is greater than 6.",
+   "So circle B. It is longer."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "The greater number is longer.",
+   "B is longer: 11 cm."
+  ],
+  "answer": "B is longer: 11 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "Measure A from 0: 5 cm.",
+   "Measure B from 0: 8 cm.",
+   "8 is greater than 5.",
+   "So circle B. It is longer."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "The greater number is longer.",
+   "B is longer: 8 cm."
+  ],
+  "answer": "B is longer: 8 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: how long the straw is in cm.",
+  "steps": [
+   "One end of the straw is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 11 jumps. The straw is 11 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 11 cm long."
+  ],
+  "answer": "The straw is 11 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the pencil is in cm.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 8 jumps. The pencil is 8 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 8 cm long."
+  ],
+  "answer": "The pencil is 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes long the cube train is.",
+  "steps": [
+   "Count the cubes under the cube train, from one end to the other.",
+   "So there are 6 cubes. The cube train is 6 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "Touch each one once.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The cube train is 6 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how long the crayon is in cm.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 6 jumps. The crayon is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 6 cm long."
+  ],
+  "answer": "The crayon is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the length of the object to the nearest centimeter.",
+  "steps": [
+   "One end of the object is lined up with 0.",
+   "The other end is between 5 and 6.",
+   "Find the halfway mark: 5 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 5. The object is about 5 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 5 and 6.",
+   "Look at the halfway mark.",
+   "It is about 5 cm."
+  ],
+  "answer": "The object is about 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the marker is in cm.",
+  "steps": [
+   "One end of the marker is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 4 jumps. The marker is 4 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 4 cm long."
+  ],
+  "answer": "The marker is 4 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the eraser is in cm.",
+  "steps": [
+   "One end of the eraser is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 3 jumps. The eraser is 3 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 3 cm long."
+  ],
+  "answer": "The eraser is 3 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how long the red ribbon is in cm.",
+  "steps": [
+   "One end of the red ribbon is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 9 jumps. The red ribbon is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 9 cm long."
+  ],
+  "answer": "The red ribbon is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the length of the glue stick to the nearest centimeter.",
+  "steps": [
+   "One end of the glue stick is lined up with 0.",
+   "The other end is between 7 and 8.",
+   "Find the halfway mark: 7 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is before halfway. It is nearer to 7. The glue stick is about 7 cm long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 7 and 8.",
+   "Look at the halfway mark.",
+   "It is about 7 cm."
+  ],
+  "answer": "The glue stick is about 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 4 and 3 more, how many.",
+  "steps": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "So 4 and 3 more is 7. 4 + 3 = 7."
+  ],
+  "why": "Each jump is 1 more, so 3 jumps from 4 lands on 7.",
+  "say": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
+ }
+}

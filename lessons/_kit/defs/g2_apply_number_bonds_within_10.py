@@ -58,8 +58,8 @@ L = dict(
         dict(prompt="Cross out 2 in each group. Complete.", svg=svg.stack(pv(0, 0, 9, r=14), pv(0, 9, 0, r=14), gap=12),
              work=eqn("9 − 2 = {B}") + eqn("90 − 20 = {B}"), a="7 · 70",
              notes="Cross out 2 ones, then 2 tens. SAY: '9 − 2 = 7, so 9 tens − 2 tens = 7 tens: 70.' ASK: 'What will 900 − 200 be? How do you know?'"),
-        dict(prompt="Kim has 400 pencils. Kim buys 500 more. Find how many pencils now.", svg=bm("?", [400, 500], W=360),
-             work=frame(f'Kim has {BOX} pencils.'), a="900 pencils (4 + 5 = 9, so 400 + 500 = 900)",
+        dict(prompt="Khadija has 400 pencils. Khadija buys 500 more. Find how many pencils now.", svg=bm("?", [400, 500], W=360),
+             work=frame(f'Khadija has {BOX} pencils.'), a="900 pencils (4 + 5 = 9, so 400 + 500 = 900)",
              notes="ASK: 'Which fact helps?' (4 + 5 = 9.) SAY: '4 hundreds + 5 hundreds = 9 hundreds: 900.' Point to the ? on the whole."),
         dict(prompt="Complete the part-whole model.", svg=WR(PW(100, [70, None], r=36)), work="", a="30",
              notes="ASK: 'What goes with 7 to make 10?' (3.) 'So what goes with 70 to make 100?' (30.) SAY: '7 tens and 3 tens make 10 tens: 100.'"),
@@ -76,7 +76,7 @@ L = dict(
              work=eqn("{B} + {B} = 60") + eqn("60 − {B} = {B}"),
              a="20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)"),
         dict(stars=2, prompt="Complete.", wide=True, work=eqn("{B} + 300 = 700") + eqn("900 − {B} = 600"), a="400 · 300"),
-        dict(stars=3, prompt="Max adds two tens numbers. The total is 70. Write 3 different additions.",
+        dict(stars=3, prompt="Majid adds two tens numbers. The total is 70. Write 3 different additions.",
              work=eqn("{B} + {B} = 70") + eqn("{B} + {B} = 70") + eqn("{B} + {B} = 70"),
              a="Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)"),
         dict(stars=3, prompt="There are 400 girls. There are 100 more boys than girls. Find how many children altogether.",
@@ -85,7 +85,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Use 7 + 2 = 9.", work=eqn("700 + 200 = {B}"), a="900", calc=True),
-        dict(prompt="Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.",
+        dict(prompt="Ahmed says 30 + 5 = 80. Is Ahmed right? Circle. Then fix it.",
              work=yes_no() + eqn("30 + {B} = 80"), a="No. 3 + 5 = 8, so 30 + 50 = 80"),
     ],
 )
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts on fingers:</b> go back to the ten frame and rehearse the bond.</li><li><b>Subtraction starts with a part:</b> “The whole comes first.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters out.</p>
 <h4>Skip if overloaded</h4><p>Protect: recall the bond, change it to tens, say the stem. Leave the ★★★ problems and the hundreds rows until tens are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: uses the bond for tens and hundreds.</li><li>Tiny is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: uses the bond for tens and hundreds.</li><li>Ahmed is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
 <h4>Show call</h4><p>Show “1 + 8 = 9”. “So what is 10 + 80? 100 + 800? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ + ___ = ___, so ___ + ___ = ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100) and ten frames.</p>""",
@@ -181,12 +181,12 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “I know 9 − 2 = 7, so 90 − 20 = ___.”",
         tier2="Cross out 2 counters in each row.",
         watch="90 − 20 = 7. Response: “7 what? 7 tens.”"),
-    _gd(intro="In this problem we find how many pencils Kim has now.",
+    _gd(intro="In this problem we find how many pencils Khadija has now.",
         steps=["Find the fact: 4 + 5 = 9.", "4 hundreds + 5 hundreds = 9 hundreds.", "Write 900."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900, "unit": "pencils"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 900}],
-        point="Use a bond in a story. Kim gets more, so we add the parts to find the whole.", say="“What fact helps? 4 + 5.”",
+        point="Use a bond in a story. Khadija gets more, so we add the parts to find the whole.", say="“What fact helps? 4 + 5.”",
         student="“I know 4 + 5 = 9, so 400 + 500 = 900.”",
-        ell="Pre-teach “buys more” means add. Frame: “Kim has ___ pencils.”",
+        ell="Pre-teach “buys more” means add. Frame: “Khadija has ___ pencils.”",
         tier2="Give hundreds counters: 4 and 5.",
         watch="Answering 9. Response: “9 hundreds. Write 900.”"),
     _gd(intro="In this problem we find the missing part. The whole is 100.",
@@ -274,10 +274,10 @@ for p, g in zip(L["exit"], [
         tier2="Allow tens and hundreds counters.",
         watch="Writing 9. Response: “9 tens.”",
         reveals="Uses one bond for tens and hundreds."),
-    _gd(intro="In this problem we check Tiny's work and fix it.",
+    _gd(intro="In this problem we check Ahmed's work and fix it.",
         steps=["Is 5 a ten? No.", "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.", "Write 50."],
         point="Spot the unit error: both numbers must be tens.",
-        ell="Frame: “Tiny is wrong because ___.”",
+        ell="Frame: “Ahmed is wrong because ___.”",
         tier2="Build 30 and 5 with counters: is it 80?",
         watch="Circling Yes. Response: “Is 5 a ten? 3 + 5 = 8, so 30 + 50.”",
         reveals="Reasons about the unit."),
@@ -350,7 +350,7 @@ _add_support(L, {
               [PWT("?", [20, 40], 60), PWT("?", [200, 400], 600)])],
     "wedo": [_unit(3, 1, "+", "hundreds", 100), _unit(9, 2, "-", "tens", 10),
              S(["Take 4 hundreds counters and 5 hundreds counters.", "Push them together.", "Count in hundreds: 900."],
-               ["Bar model: 400 and 500 make the whole.", "Write 900 in the whole."], "“Kim gets more, so we find the whole. 4 + 5 = 9, so 9 hundreds.”",
+               ["Bar model: 400 and 500 make the whole.", "Write 900 in the whole."], "“Khadija gets more, so we find the whole. 4 + 5 = 9, so 9 hundreds.”",
                [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900, "unit": "pencils"}]),
              S(["Put 7 tens counters in a ten frame (each square is 10).", "Count the empty squares: 3.", "3 tens is 30."],
                ["Draw a ten frame. Shade 7 squares. Label each 10.", "Count the empty squares in tens: 30."], "“7 and 3 make 10, so 70 and 30 make 100.”",
@@ -502,7 +502,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 300 + 100 with your number cards.', choices=[300, 400, 500], answer=400, correct_when='Shows 400 (number cards, arrow cards or base ten): 400', tool={'k': 'partwhole', 'whole': '?', 'parts': [300, 100], 'answer': 400}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 9 − 2 on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 · 70', tool={'k': 'partwhole', 'whole': 90, 'parts': [20, '?'], 'answer': 70}),
-        dict(mode='hold_up', card='number', prompt='Kim has 400 pencils and buys 500 more, so show how many pencils now.', choices=[800, 900, 1000], answer=900, correct_when='Shows 900 pencils (number cards, arrow cards or base ten): 900 pencils (4 + 5 = 9, so 400 + 500 = 900)', tool={'k': 'partwhole', 'whole': '?', 'parts': [400, 500], 'answer': 900}),
+        dict(mode='hold_up', card='number', prompt='Khadija has 400 pencils and buys 500 more, so show how many pencils now.', choices=[800, 900, 1000], answer=900, correct_when='Shows 900 pencils (number cards, arrow cards or base ten): 900 pencils (4 + 5 = 9, so 400 + 500 = 900)', tool={'k': 'partwhole', 'whole': '?', 'parts': [400, 500], 'answer': 900}),
         dict(mode='hold_up', card='number', prompt='Show the missing part: 100 is 70 and ___.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'partwhole', 'whole': 100, 'parts': [70, '?'], 'answer': 30}),
     ],
     "youdo": [
@@ -512,11 +512,11 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the missing part of each part-whole model, one at a time.', steps=[{'prompt': 'The whole is 100 and one part is 60: the other part is ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'The whole is 90 and one part is 20: the other part is ___.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 40 · 70', tool={'k': 'partwhole', 'whole': 100, 'parts': [60, '?'], 'answer': 40}),
         dict(mode='hold_up', card='number', prompt='The bar shows 60 = 20 + 40, so show each missing number, one at a time.', steps=[{'prompt': '___ + 40 = 60', 'choices': [10, 20, 30], 'answer': 20, 'card': 'number'}, {'prompt': '60 − 20 = ___', 'choices': [30, 40, 50], 'answer': 40, 'card': 'number'}], correct_when='Shows 20, then 40: 20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)', tool={'k': 'partwhole', 'whole': 60, 'parts': [20, 40]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [399, 400, 401], 'answer': 400, 'card': 'number'}, {'prompt': '400 and ___.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 400 · 300', tool={'k': 'partwhole', 'whole': 700, 'parts': ['?', 300], 'answer': 400}),
-        dict(mode='say', prompt='Max adds two tens numbers to make 70, so tell me one addition.', frame='My answer is ___.', correct_when='Says it (or points while the adult says it): Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)', tool={'k': 'partwhole', 'whole': 70, 'parts': ['?', '?']}),
+        dict(mode='say', prompt='Majid adds two tens numbers to make 70, so tell me one addition.', frame='My answer is ___.', correct_when='Says it (or points while the adult says it): Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)', tool={'k': 'partwhole', 'whole': 70, 'parts': ['?', '?']}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 400 + 100 with your number cards.', choices=[400, 500, 600], answer=500, correct_when='Shows 500 (number cards, arrow cards or base ten): Boys 500. Altogether 400 + 500 = 900', tool={'k': 'partwhole', 'whole': '?', 'parts': [400, 500], 'answer': 900}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 700 + 200 with your number cards.', choices=[800, 900, 1000], answer=900, correct_when='Shows 900 (number cards, arrow cards or base ten): 900', tool={'k': 'partwhole', 'whole': 900, 'parts': [700, 200]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 + 5 = 8, so 30 + 50 = 80', tool={'k': 'base10', 'a': 30, 'b': 5, 'op': '+'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 + 5 = 8, so 30 + 50 = 80', tool={'k': 'base10', 'a': 30, 'b': 5, 'op': '+'}),
     ],
 })

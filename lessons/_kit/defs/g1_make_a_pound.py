@@ -113,7 +113,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="How many 10 dh coins make QR 1?", svg=C(10), work=fr("{B} coins"), a="10 coins"),
-        dict(wide=True, prompt="Ben has 58 dh. How much more does he need to make QR 1?", work=fr("58 dh + {B} dh = 100 dh"), a="42 dh"),
+        dict(wide=True, prompt="Bilal has 58 dh. How much more does he need to make QR 1?", work=fr("58 dh + {B} dh = 100 dh"), a="42 dh"),
     ],
 )
 L["student_intro"] = "In this lesson we will make 1 riyal. 100 dirhams make QR 1."
@@ -205,7 +205,7 @@ attach(L, {
     "exit": [
         N("In this problem we count 10 dh coins.", "10 coins.", ["Count in 10s to 100."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 100. Note it.", reveals="Knows 100 dh = QR 1."),
-        N("In this problem Ben counts on.", "58 to 60 is 2; 60 to 100 is 40; 42.", ["To 60: 2.", "To 100: 40."], "Read the question aloud.", "Read aloud.",
+        N("In this problem Bilal counts on.", "58 to 60 is 2; 60 to 100 is 40; 42.", ["To 60: 2.", "To 100: 40."], "Read the question aloud.", "Read aloud.",
           "Writing 52. Note it for tomorrow.", reveals="Counts on through the next ten."),
     ],
 })

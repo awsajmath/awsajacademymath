@@ -61,7 +61,7 @@ def fix_text(text, slug, state, log):
         s = sent
         # 1 exchange
         if SWAP.search(s):
-            # swap means exchange only as "swap X for Y" ("Tiny swapped the tens and ones" is a reversed number);
+            # swap means exchange only as "swap X for Y" ("Saad swapped the tens and ones" is a reversed number);
             # regroup is always the place value word here
             ok = [m for m in SWAP.finditer(s) if m.group(0).lower().startswith('regroup') or re.match(r'[^.;:]{0,40}?\bfor\b', s[m.end():])
                   or re.search(r'\b(rods?|flats?|cubes?|ones|tens|hundreds|base[ -]?10)\b', s, re.I)]

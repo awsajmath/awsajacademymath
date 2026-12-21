@@ -64,8 +64,8 @@ L = dict(
         dict(wide=True, prompt="Use base 10. Work out 34 + 25.", svg=fit(to_chart([(3, 4), (2, 5)]), 300),
              work=place("+", "ones") + place("+", "tens") + ns("+", 34, 25), a="4 + 5 = 9 ones · 3 + 2 = 5 tens · 34 + 25 = 59",
              notes="DO: Build 34 and 25 in the Tens / Ones chart. SAY: 'Ones first. 4 ones + 5 ones = 9 ones.' Point to the cubes. 'Now the tens. 3 tens + 2 tens = 5 tens.' Point to the rods. '5 tens and 9 ones is 59. So 34 + 25 = 59.'"),
-        dict(prompt="Tiny says 21 + 46 = 58. Is Tiny correct?", svg=fit(to_chart([(2, 1), (4, 6)]), 380), work=choices(["Yes", "No"]) + ns("+", 21, 46), a="No. 21 + 46 = 67",
-             notes="SAY: 'Tiny's base 10 was not in order, so Tiny counted wrong.' Set it out in the chart: '1 one + 6 ones = 7 ones. 2 tens + 4 tens = 6 tens. 67.' ASK: 'Why does setting out the base 10 help?'"),
+        dict(prompt="Bilal says 21 + 46 = 58. Is Bilal correct?", svg=fit(to_chart([(2, 1), (4, 6)]), 380), work=choices(["Yes", "No"]) + ns("+", 21, 46), a="No. 21 + 46 = 67",
+             notes="SAY: 'Bilal's base 10 was not in order, so Bilal counted wrong.' Set it out in the chart: '1 one + 6 ones = 7 ones. 2 tens + 4 tens = 6 tens. 67.' ASK: 'Why does setting out the base 10 help?'"),
     ],
     wedo=[
         dict(prompt="Use base 10. Work out 41 + 35.", svg=fit(to_chart([(4, 1), (3, 5)]), 300), work=ns("+", 41, 35),
@@ -80,7 +80,7 @@ L = dict(
         dict(prompt="Mariam has 12 marbles. Khalid has 13 more than Mariam. How many does Khalid have? How many altogether?",
              svg=fit(named([("Mariam", svg.packs(1, 2, "ball")), ("Khalid: 13 more", svg.packs(1, 3, "ball"))], lw=140), 300),
              work=eq("Khalid: 12 + 13 = {B}") + eq("Altogether: 12 + {B} = {B}"), a="Khalid has 25 · altogether 12 + 25 = 37",
-             notes="ASK: 'Does Khalid have 13?' (no, 13 MORE than Mariam). Work out Khalid first: 12 + 13 = 25. Then altogether: 12 + 25 = 37. Tiny said 25 altogether: that is only Khalid."),
+             notes="ASK: 'Does Khalid have 13?' (no, 13 MORE than Mariam). Work out Khalid first: 12 + 13 = 25. Then altogether: 12 + 25 = 37. Joud said 25 altogether: that is only Khalid."),
     ],
     youdo=[
         dict(stars=1, prompt="Use base 10. Work out 32 + 15.", svg=to_chart([(3, 2), (1, 5)]), work=ns("+", 32, 15), a="32 + 15 = 47"),
@@ -89,7 +89,7 @@ L = dict(
              work=eq("Noor: 11 + 14 = {B}") + eq("Altogether: 11 + {B} = {B}"), a="Noor has 25 · altogether 36"),
         dict(stars=2, prompt="Draw the missing base 10. Complete.", svg=svg.side_by_side(to_chart([(3, 4)], s=11), draw_box(230, 150)),
              work=eq("34 + {B} = 76"), a="42 (4 tens and 2 ones)"),
-        dict(stars=2, prompt="Tiny says 31 + 14 = 54. Is Tiny correct?", svg=to_chart([(3, 1), (1, 4)]), work=choices(["Yes", "No"]) + ns("+", 31, 14), a="No. 31 + 14 = 45"),
+        dict(stars=2, prompt="Amna says 31 + 14 = 54. Is Amna correct?", svg=to_chart([(3, 1), (1, 4)]), work=choices(["Yes", "No"]) + ns("+", 31, 14), a="No. 31 + 14 = 45"),
         dict(stars=3, prompt="Find the missing digits.", work=eq("{S}2 + {S}3 = 65"),
              a="Any tens that make 6: 12 + 53, 22 + 43, 32 + 33, 42 + 23, 52 + 13"),
     ],
@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Add the ones to the ones. How many ones altogether?”</li><li>“Now add the tens to the tens. How many tens?”</li><li>“So how many tens and how many ones? What is the whole?”</li><li>“Does the order matter? Which number will you start with?”</li></ul>
 <h4>Routine</h4><p>Build it, combine the ones, combine the tens, say it, write it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Make both numbers in base 10 in a Tens / Ones chart.</li><li>Combine the ones: “___ ones altogether.”</li><li>Combine the tens: “___ tens altogether.”</li><li>Recombine: “___ tens and ___ ones is ___.”</li><li>Write the number sentence.</li><li>Only then: word problems, order, missing numbers.</li></ol>
-<h4>Watch for</h4><ul><li><b>Base 10 not organized (Tiny):</b> “Line them up under Tens and Ones, then count.”</li><li><b>Adds a ten to a one:</b> “Ones live with ones, tens with tens.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Base 10 not organized (Bilal):</b> “Line them up under Tens and Ones, then count.”</li><li><b>Adds a ten to a one:</b> “Ones live with ones, tens with tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the ones sentence, partner B the tens sentence; swap.</p>
 <h4>Watch for</h4><ul><li><b>“13 more than” read as the total:</b> “13 more than Mariam: Khalid has 12 + 13.”</li><li><b>Counts every cube one by one:</b> “Count the tens in tens: 10, 20, 30.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers first (13 + 24), then return. Cover the tens column while combining the ones.</p>""",
@@ -154,10 +154,10 @@ for p, g in zip(L["ido"], [
         ell="Point to the Ones column, then the Tens column, as you say each sentence; students echo.",
         tier2="Cover the tens column while combining the ones, then reveal it.",
         watch="Adding the tens first: fine today, but start with the ones to build the habit for exchanging."),
-    _gd(point="Organize the base 10 to count it correctly.", say="“Is Tiny correct? How do you know?”", student="“Tiny is wrong. 21 + 46 = 67.”",
-        ell="Pre-teach “correct” with thumbs up and down. Frame: “Tiny is not correct because…”",
+    _gd(point="Organize the base 10 to count it correctly.", say="“Is Bilal correct? How do you know?”", student="“Bilal is wrong. 21 + 46 = 67.”",
+        ell="Pre-teach “correct” with thumbs up and down. Frame: “Bilal is not correct because…”",
         tier2="Rebuild 21 and 46 in the chart with real base 10, then count tens then ones.",
-        watch="Agreeing with Tiny: rebuild it in the chart and count again.", reveals="Whether students check by setting out the base 10."),
+        watch="Agreeing with Bilal: rebuild it in the chart and count again.", reveals="Whether students check by setting out the base 10."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Say the two place sentences, then the number sentence.", say="“Which do we add first?”",
@@ -203,12 +203,12 @@ for p, g in zip(L["youdo"], [
         tier2="Build 76 next to 34 and see what is missing: 4 tens and 2 ones.",
         watch="Drawing 76 in full. Response: “34 is already there. What do we add to it?”",
         reveals="Thinks about tens and ones separately."),
-    _gd(point="★★ Tiny swaps the tens and ones.", student="“Tiny is wrong. 1 one + 4 ones = 5 ones, 3 tens + 1 ten = 4 tens. 45.”",
-        steps="1. Add the ones: 5. 2. Add the tens: 4. 3. Write 45 and compare with Tiny's 54.",
-        tell="“Check the tens digit and the ones digit in Tiny's answer.”",
-        ell="Frame: “Tiny is ___ because the answer is ___.”",
+    _gd(point="★★ Amna swaps the tens and ones.", student="“Amna is wrong. 1 one + 4 ones = 5 ones, 3 tens + 1 ten = 4 tens. 45.”",
+        steps="1. Add the ones: 5. 2. Add the tens: 4. 3. Write 45 and compare with Amna's 54.",
+        tell="“Check the tens digit and the ones digit in Amna's answer.”",
+        ell="Frame: “Amna is ___ because the answer is ___.”",
         tier2="Build 31 + 14 and count; forced choice “54 or 45?”",
-        watch="Agreeing with Tiny. Response: “How many rods? So the tens digit is…”",
+        watch="Agreeing with Amna. Response: “How many rods? So the tens digit is…”",
         reveals="Place value in the answer."),
     _gd(point="★★★ The tens must add to 6; the ones already make 5.",
         steps="1. Ones: 2 + 3 = 5. Done. 2. Tens must make 6. 3. Find two digits that make 6.",
@@ -228,12 +228,12 @@ for p, g in zip(L["exit"], [
 
 curly(L)
 intros(L, "prereq", ["In this problem we find the tens and ones in 42.", "In this problem we add tens to tens.", "In this problem we add 3 tens to 42."])
-intros(L, "ido", ["In this problem we add 34 and 25 with base 10.", "In this problem we check Tiny's answer."])
+intros(L, "ido", ["In this problem we add 34 and 25 with base 10.", "In this problem we check Bilal's answer."])
 intros(L, "wedo", ["In this problem we add 41 and 35 with base 10.", "In this problem we find how many pencils altogether.",
                    "In this problem we add in two orders.", "In this problem we find how many Khalid has, then how many altogether."])
 intros(L, "youdo", ["In this problem we add 32 and 15 with base 10.", "In this problem we add 53 and 24 with base 10.",
                     "In this problem we add with digits.", "In this problem we find how many Noor has, then how many altogether.",
-                    "In this problem we draw the missing base 10.", "In this problem we check Tiny's answer.",
+                    "In this problem we draw the missing base 10.", "In this problem we check Bilal's answer.",
                     "In this problem we find the missing digits."])
 intros(L, "exit", ["In this problem we add 43 and 25: the ones, then the tens."])
 L["student_intro"] = "In this lesson we will add two 2-digit numbers. We add the ones, then the tens."
@@ -394,7 +394,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Ones: ___ + ... = ... ones.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'Ones: 4 + ___ = ... ones.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'Ones: 4 + 5 = ___ ones.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}, {'prompt': 'Tens: ___ + ... = ... tens.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': 'Tens: 3 + ___ = ... tens.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'Tens: 3 + 2 = ___ tens.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '34 + 25 = ___.', 'choices': [58, 59, 60], 'answer': 59, 'card': 'number'}], correct_when='Says 4 + 5 = 9 ones · 3 + 2 = 5 tens · 34 + 25 = 59 (or holds up the cards): 4 + 5 = 9 ones · 3 + 2 = 5 tens ...', tool={'k': 'base10', 'a': 34, 'b': 25, 'op': '+', 'cols': ['T', 'O'], 'answer': 59}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 21 + 46 = 67', tool={'k': 'base10', 'a': 21, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Bilal correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 21 + 46 = 67', tool={'k': 'base10', 'a': 21, 'op': 'show', 'cols': ['T', 'O']}),
     ],
     "wedo": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='41 + 35 = ___', correct_when='Says 6, 7, 41, 35 and 76 (or holds up the cards): 6 ones · 7 tens · 41 + 35 = 76', tool={'k': 'base10', 'a': 41, 'b': 35, 'op': '+', 'cols': ['T', 'O'], 'answer': 76}),
@@ -405,7 +405,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 32 + 15 with your number cards.', choices=[46, 47, 48], answer=47, correct_when='Shows 47 after the steps: 32 + 15 = 47', tool={'k': 'base10', 'a': 32, 'b': 15, 'op': '+', 'cols': ['T', 'O'], 'answer': 47}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '21 + 13 = ___.', 'choices': [33, 34, 35], 'answer': 34, 'card': 'number'}, {'prompt': '17 + 32 = ___.', 'choices': [48, 49, 50], 'answer': 49, 'card': 'number'}], correct_when='Says 34 and 49 (or holds up the cards): 34 · 49', tool={'k': 'base10', 'a': 49, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 31 + 14 = 45', tool={'k': 'base10', 'a': 31, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Amna correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 31 + 14 = 45', tool={'k': 'base10', 'a': 31, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Noor: 11 + 14 = ___, Altogether: 11 + ___ = ___', correct_when='Says 25 and 36 (or holds up the cards): Noor has 25 · altogether 36', tool={'k': 'base10', 'a': 11, 'b': 14, 'op': '+', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[41, 42, 43], answer=42, correct_when='Shows 42 (the number cards): 42 (4 tens and 2 ones)', tool={'k': 'base10', 'a': 34, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ 2 + ___ 3 = 65', correct_when='Says Any tens that make 6: 12 + 53, 22 + 43, 32 + 33, 42 + 23, 52 + 13 (or holds up the cards): Any tens that ...', tool={'k': 'base10', 'a': 65, 'op': 'show', 'cols': ['T', 'O']}),

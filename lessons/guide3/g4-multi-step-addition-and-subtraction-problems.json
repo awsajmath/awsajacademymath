@@ -40,7 +40,7 @@
   {
    "n": 5,
    "say": "Answer the 3 checks on your own.",
-   "ask": "How many more does Dora have?",
+   "ask": "How many more does Dana have?",
    "look_for": {
     "right": "5: 5,105 · 6: 15 · 7: 280",
     "mistake": "Writes 75: adds instead of finding the difference."
@@ -49,7 +49,7 @@
   {
    "n": 6,
    "say": "Tick each answer you got right.",
-   "ask": "How many more does Dora have?",
+   "ask": "How many more does Dana have?",
    "look_for": {
     "right": "5: 5,105 · 6: 15 · 7: 280",
     "mistake": "Writes 75: adds instead of finding the difference."
@@ -67,7 +67,7 @@
   {
    "n": 8,
    "say": "First find Tuesday, then add both days.",
-   "ask": "How many pages does Eva read altogether?",
+   "ask": "How many pages does Eman read altogether?",
    "look_for": {
     "right": "Tuesday 44 pages. Altogether 82 pages.",
     "mistake": "Writes 44: stops at Tuesday."
@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "First find the children, then add.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
-    "right": "No. Children: 5,105. All: 12,219. Tiny added the two numbers.",
-    "mistake": "Agrees with Tiny: adds 7,114 + 2,009."
+    "right": "No. Children: 5,105. All: 12,219. Faisal added the two numbers.",
+    "mistake": "Agrees with Faisal: adds 7,114 + 2,009."
    }
   },
   {
@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Take off the 40 extra, then halve.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Lulwa right?",
    "look_for": {
     "right": "False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
-    "mistake": "Agrees with Tiny: does not check the total."
+    "mistake": "Agrees with Lulwa: does not check the total."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Add the 100 to make 1,000, then share it into 4 equal bars.",
    "ask": "How many stickers does each child have?",
    "look_for": {
-    "right": "Whitney 250, Jack 500, Amir 150",
+    "right": "Wafa 250, Jassim 500, Amir 150",
     "mistake": "Shares 900 into 4 bars to get 225: forgets to add the 100 first."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 82 pages read. 41 pages left. · 2: A spends 1,005, left 795. B spends 1,065, left 735. Family A has QR 60 more. · 3: 900 + 100 = 1,000 = 4 equal bars of 250. Whitney 250, Jack 500, Amir 150.",
+    "right": "1: 82 pages read. 41 pages left. · 2: A spends 1,005, left 795. B spends 1,065, left 735. Family A has QR 60 more. · 3: 900 + 100 = 1,000 = 4 equal bars of 250. Wafa 250, Jassim 500, Amir 150.",
     "mistake": "Writes 82 for problem 1: stops at the pages read, the hidden step."
    }
   },
@@ -184,19 +184,19 @@
   {
    "n": 21,
    "say": "Take off the 40 extra, then halve.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Lulwa right?",
    "look_for": {
     "right": "False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
-    "mistake": "Agrees with Tiny: does not check the total."
+    "mistake": "Agrees with Lulwa: does not check the total."
    }
   },
   {
    "n": 22,
-   "say": "Find Ben first.",
+   "say": "Find Bilal first.",
    "ask": "How many stickers are there altogether?",
    "look_for": {
-    "right": "Ben 325. Altogether 575.",
-    "mistake": "Writes 325: stops at Ben."
+    "right": "Bilal 325. Altogether 575.",
+    "mistake": "Writes 325: stops at Bilal."
    }
   },
   {

@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Check what Tiny divides by.",
+   "say": "Check what Khadija divides by.",
    "ask": "How many numbers are there?",
    "look_for": {
     "right": "False. Divide by the number of items (3), not the biggest number: 18 ÷ 3 = 6.",

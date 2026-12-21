@@ -10,7 +10,7 @@
   {"n": 8, "say": "I dot each square as I count.", "ask": "How many squares does the shape cover?", "look_for": {"right": "7 square units.", "mistake": "Writes 8: counts the corner square twice, once going up and once going across."}},
   {"n": 9, "say": "Each shape is made of the same 4 squares.", "ask": "Is each area the same?", "look_for": {"right": "4 square units: the areas are equal.", "mistake": "Thinks the longest shape has the most area."}},
   {"n": 10, "say": "Count the rectangle row by row.", "ask": "How many squares in 3 rows of 5?", "look_for": {"right": "15 square units", "mistake": "Counts only the squares on the edge and gets 12."}},
-  {"n": 11, "say": "Tiny covers a rectangle with 20 counters.", "ask": "Is the area exactly 20?", "look_for": {"right": "No: circles leave gaps, so use squares.", "mistake": "Says yes: forgets the gaps between the counters."}},
+  {"n": 11, "say": "Khadija covers a rectangle with 20 counters.", "ask": "Is the area exactly 20?", "look_for": {"right": "No: circles leave gaps, so use squares.", "mistake": "Says yes: forgets the gaps between the counters."}},
   {"n": 12, "say": "Count the squares in each shape.", "ask": "Which shape has an area of 5?", "look_for": {"right": "a", "mistake": "Picks the widest shape, not the one with 5 squares."}},
   {"n": 13, "say": "Count shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "6 and 8, so A < B", "mistake": "Writes A > B: the sign faces the wrong way."}},
   {"n": 14, "say": "Now do the problems on page 4.", "ask": "How many squares does the first shape cover?", "look_for": {"right": "9 square units", "mistake": "Counts a square twice in a shape with an odd outline."}},
@@ -23,7 +23,7 @@
   {"n": 21, "say": "Count the squares in A and B.", "ask": "Which shape has the greater area?", "look_for": {"right": "B, 9 squares", "mistake": "Picks A because it is longer."}},
   {"n": 22, "say": "There can be more than 1 answer.", "ask": "Which shapes have an area of 6?", "look_for": {"right": "a and c", "mistake": "Circles only a: stops at the first shape with 6 squares."}},
   {"n": 23, "say": "Count A and B first, then read each line.", "ask": "What is the area of B?", "look_for": {"right": "True, False, True", "mistake": "Circles True for line 2: does not count B."}},
-  {"n": 24, "say": "Teddy says a longer shape always has a greater area.", "ask": "Is Teddy right?", "look_for": {"right": "No: A covers 7 squares and B covers 9.", "mistake": "Agrees with Teddy and does not count the squares."}},
+  {"n": 24, "say": "Talal says a longer shape always has a greater area.", "ask": "Is Talal right?", "look_for": {"right": "No: A covers 7 squares and B covers 9.", "mistake": "Agrees with Talal and does not count the squares."}},
   {"n": 25, "say": "Count the squares in A and B.", "ask": "Which has the greater area?", "look_for": {"right": "A (10 squares)", "mistake": "Circles B because it looks taller."}},
   {"n": 26, "say": "Count shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "6 and 8, so A < B", "mistake": "Writes A > B: the sign faces the wrong way."}}
  ]}

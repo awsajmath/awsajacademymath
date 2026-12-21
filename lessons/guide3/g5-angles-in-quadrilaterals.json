@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "A rhombus has 4 equal sides but its angles are not all 90°.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Wafa right?",
    "look_for": {
     "right": "False; rhombus",
     "mistake": "Agreeing because a square has 4 equal sides."

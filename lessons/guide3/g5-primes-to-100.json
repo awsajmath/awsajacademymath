@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Tiny right?",
+   "ask": "” Is Nouf right?",
    "look_for": {
     "right": "No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
     "mistake": "Guesses without looking at the picture."

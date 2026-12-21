@@ -63,7 +63,7 @@ L = dict(
     wedo=[
         dict(prompt="Find the area of the rectangle.", svg=gmap(S_W1, cell=38),
              work=fr("The area is {B} square units."), a="15 square units"),
-        dict(prompt="Tiny covers a rectangle with 20 counters. Is the area exactly 20? Explain.",
+        dict(prompt="Khadija covers a rectangle with 20 counters. Is the area exactly 20? Explain.",
              svg=circles_cover(5, 4, 22), work=yes_no() + lines(1),
              a="No. Circles leave gaps. The gaps are not counted. Use squares to measure area."),
         dict(prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["ppp", "ppp"], ["gggg", "gggg"], cell=40),
@@ -92,7 +92,7 @@ L = dict(
              a="True. False (B is 5). True."),
         dict(stars=3, wide=True, prompt="Draw a shape with an area of 8 square units.", svg=blank(12, 5, 36), work="",
              a="Any shape of 8 whole squares joined side to side, for example 2 rows of 4."),
-        dict(stars=3, prompt="Teddy says: “A longer shape always has a greater area.” Is Teddy right? Explain.",
+        dict(stars=3, prompt="Talal says: “A longer shape always has a greater area.” Is Talal right? Explain.",
              svg=shapes(["#######"], ["###", "###", "###"], cell=30, gap=36), work=yes_no() + lines(1),
              a="No. A is longer but covers 7 squares. B covers 9 squares. B has the greater area."),
     ],
@@ -124,9 +124,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counters give the area:</b> “Look at the gaps. Are they covered?”</li></ul>
 <h4>If stuck</h4><p>Real square tiles on the picture: move each one off as you count.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and square tiles on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: count squares to find an area and the shaded shape on the grid (★★). Leave Teddy (★★★) until counting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count squares to find an area and the shaded shape on the grid (★★). Leave Talal (★★★) until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Area 8 square units: counts squares.</li><li>A (10) is greater than B (9): compares by counting, not by looks.</li></ul>
-<h4>Show call</h4><p>Show Tiny's counters. “Is 20 the exact area? How do you know?” (No: gaps.)</p>""",
+<h4>Show call</h4><p>Show Khadija's counters. “Is 20 the exact area? How do you know?” (No: gaps.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The area of the shape is ___ square units.” “Shape ___ has the greater area because ___.”</p><h4>Support</h4><p>Square tiles, squared paper, a pencil to dot each square.</p>""",
 }
@@ -208,10 +208,10 @@ for p, g in zip(L["youdo"], [
         tell="“Squares must touch on a full side.”", ell="Frame: “My shape has an area of 8 square units.”",
         tier2="Build it with 8 tiles first, then shade.", watch="Shading 7 or 9. Response: “Count your squares. Is it 8?”",
         reveals="Understands area as a count of squares. Skip if overloaded.", tools=[GR(12, 5)]),
-    _gd(intro="In this problem we check Teddy and explain.", point="★★★ A is longer but covers 7 squares; B covers 9. Length does not tell the area.",
-        steps="1. Count A. 2. Count B. 3. Compare. 4. Write why Teddy is not right.", tell="“Long is not the same as big area. Count.”",
-        ell="Frame: “Teddy is not right because ___ has ___ squares.”", tier2="Tiles for A and B.",
-        watch="Agreeing with Teddy. Response: “Which shape covers more squares?”", reveals="Separates length from area.", tools=[GR(10, 3)]),
+    _gd(intro="In this problem we check Talal and explain.", point="★★★ A is longer but covers 7 squares; B covers 9. Length does not tell the area.",
+        steps="1. Count A. 2. Count B. 3. Compare. 4. Write why Talal is not right.", tell="“Long is not the same as big area. Count.”",
+        ell="Frame: “Talal is not right because ___ has ___ squares.”", tier2="Tiles for A and B.",
+        watch="Agreeing with Talal. Response: “Which shape covers more squares?”", reveals="Separates length from area.", tools=[GR(10, 3)]),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find an area.", point="3 + 4 + 1 = 8 squares: 8 square units.", reveals="Counts squares for area.",

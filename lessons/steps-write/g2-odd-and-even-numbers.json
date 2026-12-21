@@ -1,0 +1,215 @@
+{
+ "pre-0": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Count in 2s. Each step adds 2.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Each step adds 2.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-2": {
+  "goal": "We find: how many vertices a quadrilateral has.",
+  "steps": [
+   "A vertex is a corner, where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Touch each vertex once: 1, 2, 3, 4.",
+   "Count only the vertices, not the sides.",
+   "So a quadrilateral has 4 vertices."
+  ],
+  "why": "A quadrilateral has 4 sides, and they meet at 4 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "I touch each vertex once.",
+   "A quadrilateral has 4 vertices."
+  ],
+  "answer": "A quadrilateral has 4 vertices."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 5: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 and 5 make 10. They fill the ten frame.",
+  "say": [
+   "5 and 5 make 10.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 47 + 38 = .",
+  "steps": [
+   "Write 47 over 38, ones under ones.",
+   "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten. 5 ones left.",
+   "Tens: 4 + 3 + the exchanged 1 = 8.",
+   "So 47 + 38 = 85."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "7 + 8 = 15.",
+   "Exchange 10 ones for 1 ten.",
+   "47 + 38 = 85."
+  ],
+  "answer": "47 + 38 = 85."
+ },
+ "exit-0": {
+  "goal": "We decide: is 15 odd or even.",
+  "steps": [
+   "Draw 15 dots in pairs: 2 in each column.",
+   "Count the pairs: 7 pairs.",
+   "1 dot is left over: odd.",
+   "So 7 pairs, 1 left over. 15 is odd."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "I make pairs.",
+   "Is one left over?",
+   "7 pairs, 1 left over.",
+   "15 is odd."
+  ],
+  "answer": "7 pairs. 1 left over. 15 is odd.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 18 as a doubles fact.",
+  "steps": [
+   "Draw a bar for 18. Split it into 2 equal parts.",
+   "Share 18 into 2 equal parts. 9 in each part.",
+   "Check: double 9 is 9 + 9 = 18.",
+   "So 18 = 9 + 9."
+  ],
+  "why": "Double means 2 equal parts, so 1 part of 18 is the number.",
+  "say": [
+   "Split 18 into 2 equal parts.",
+   "9 in each part.",
+   "Double 9 is 18."
+  ],
+  "answer": "18 = 9 + 9."
+ },
+ "ido-0": {
+  "goal": "We decide: is 9 odd or even.",
+  "steps": [
+   "Draw 9 dots in pairs: 2 in each column.",
+   "Count the pairs: 4 pairs.",
+   "1 dot is left over: odd.",
+   "So 4 pairs, 1 left over. 9 is odd."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "I make pairs.",
+   "Is one left over?",
+   "4 pairs, 1 left over.",
+   "9 is odd."
+  ],
+  "answer": "4 pairs. 1 left over. 9 is odd."
+ },
+ "ido-1": {
+  "goal": "We decide: is 12 odd or even? Then we find a doubles fact.",
+  "steps": [
+   "Draw 12 dots in pairs: 2 in each column.",
+   "Count the pairs: 6 pairs.",
+   "No dot is left over: even.",
+   "The top row has 6. The bottom row has 6.",
+   "So 12 is even. 12 = 6 + 6."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "No dot is left over.",
+   "12 is even.",
+   "12 = 6 + 6."
+  ],
+  "answer": "12 is even. 12 = 6 + 6."
+ },
+ "wedo-0": {
+  "goal": "We decide: is 11 odd or even.",
+  "steps": [
+   "Draw 11 dots in pairs: 2 in each column.",
+   "Count the pairs: 5 pairs.",
+   "1 dot is left over: odd.",
+   "So 5 pairs, 1 left over. 11 is odd."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "I make pairs.",
+   "Is one left over?",
+   "5 pairs, 1 left over.",
+   "11 is odd."
+  ],
+  "answer": "5 pairs. 1 left over. 11 is odd."
+ },
+ "wedo-2": {
+  "goal": "We find: 14 as a doubles fact.",
+  "steps": [
+   "Draw a bar for 14. Split it into 2 equal parts.",
+   "Share 14 counters into 2 equal groups. 7 in each group.",
+   "Check: double 7 is 7 + 7 = 14.",
+   "So 7 in each group. 14 = 7 + 7."
+  ],
+  "why": "Double means 2 equal parts, so 1 part of 14 is the number.",
+  "say": [
+   "Split 14 into 2 equal parts.",
+   "7 in each part.",
+   "Double 7 is 14."
+  ],
+  "answer": "7 in each group. 14 = 7 + 7."
+ },
+ "youdo-0": {
+  "goal": "We decide: is 7 odd or even.",
+  "steps": [
+   "Draw 7 dots in pairs: 2 in each column.",
+   "Count the pairs: 3 pairs.",
+   "1 dot is left over: odd.",
+   "So 3 pairs, 1 left over. 7 is odd."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "I make pairs.",
+   "Is one left over?",
+   "3 pairs, 1 left over.",
+   "7 is odd."
+  ],
+  "answer": "3 pairs. 1 left over. 7 is odd."
+ },
+ "youdo-1": {
+  "goal": "We decide: is 8 odd or even? Then we find a doubles fact.",
+  "steps": [
+   "Draw 8 dots in pairs: 2 in each column.",
+   "Count the pairs: 4 pairs.",
+   "No dot is left over: even.",
+   "The top row has 4. The bottom row has 4.",
+   "So 8 is even. 8 = 4 + 4."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "No dot is left over.",
+   "8 is even.",
+   "8 = 4 + 4."
+  ],
+  "answer": "8 is even. 8 = 4 + 4."
+ }
+}

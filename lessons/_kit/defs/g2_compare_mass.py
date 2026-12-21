@@ -57,7 +57,7 @@ L = dict(
         dict(prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("750 g", "50 kg"), a="750 g < 50 kg"),
         dict(prompt="Write &lt;, &gt; or =.", svg=labeled([digital("12 kg 750 g", w=240, fs=30), digital("12 kg 600 g", w=240, fs=30)], gap=30),
              work=SYM("12 kg 750 g", "12 kg 600 g"), a="12 kg 750 g > 12 kg 600 g"),
-        dict(prompt="Tiny says: “900 g is heavier than 1 kg.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"),
+        dict(prompt="Luay says: “900 g is heavier than 1 kg.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"),
              a="False. 1 kg = 1,000 g, so 1 kg is heavier."),
     ],
     youdo=[
@@ -69,7 +69,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("2 kg 400 g", "2 kg 900 g"), a="2 kg 400 g < 2 kg 900 g"),
         dict(stars=3, prompt="Order the masses. Start with the lightest.", svg=None, work=choices(["1 kg", "400 g", "3 kg"]) + fr("{B} {B} {B}"),
              a="400 g, 1 kg, 3 kg"),
-        dict(stars=3, prompt="Tiny says: “750 g is heavier than 50 kg because 750 is bigger.” Explain why Tiny is wrong.", svg=None,
+        dict(stars=3, prompt="Eman says: “750 g is heavier than 50 kg because 750 is bigger.” Explain why Eman is wrong.", svg=None,
              work=fr("Kilograms are {B} than grams.") + fr("So 50 kg is {B} than 750 g."), a="heavier; heavier"),
     ],
     exit=[
@@ -99,7 +99,7 @@ L["guide"] = guide(
     ido_watch=["<b>Says 750 g > 50 kg:</b> “Which unit is heavier, g or kg? Compare the unit first.”",
                "<b>Compares grams first:</b> “Look at the kilograms first.”"],
     talk="Partner A reads mass A, partner B reads mass B. Together say “___ is heavier than ___” and write the symbol.",
-    wedo_watch=["<b>Agrees with Tiny (900 g heavier):</b> “1 kg is 1,000 g. Is 900 more than 1,000?”",
+    wedo_watch=["<b>Agrees with Luay (900 g heavier):</b> “1 kg is 1,000 g. Is 900 more than 1,000?”",
                 "<b>Reads the dial wrong:</b> “What is each mark worth? Count the marks between the numbers.”"],
     stuck="Forced choice: “heavier or lighter?” before “How do you know?” Compare kg only first, add the grams after.",
     indep="Check every student's first ★ problem within 2 minutes. A balance and weights at a station. Read each question aloud.",
@@ -145,7 +145,7 @@ attach(L, {
           "Frame: “750 g is lighter than 50 kg.”", "Hold up a clip and a heavy bag.", "Writing > (750 is bigger). Response: “Compare the unit first.”", tools=[CMP(750, 50000)]),
         N("In this problem the kilograms are the same.", "12 kg = 12 kg, so compare the grams: 750 > 600.", ["Compare kg: the same.", "Compare g: 750 > 600.", "Write >."],
           "Frame: “The kilograms are the same, so I compare the grams.”", "Use a kg | g chart.", "Writing =. Response: “Look at the grams.”", tools=[CMP(750, 600)]),
-        N("In this problem we check Tiny's idea.", "1 kg is 1,000 g, so 1 kg is heavier than 900 g.", ["1 kg = 1,000 g.", "Compare 900 and 1,000.", "Circle False."],
+        N("In this problem we check Luay's idea.", "1 kg is 1,000 g, so 1 kg is heavier than 900 g.", ["1 kg = 1,000 g.", "Compare 900 and 1,000.", "Circle False."],
           "Frame: “False. 1 kg is heavier.”", "Use a number line to 1,000.", "Circling True. Response: “Is 900 more than 1,000?”", tools=[CMP(900, 1000)]),
     ],
     "youdo": [
@@ -166,8 +166,8 @@ attach(L, {
         N("In this problem we order 3 masses.", "400 g is the lightest; then 1 kg; then 3 kg.", ["Grams are lightest: 400 g.", "Then 1 kg.", "Then 3 kg."],
           "Frame: “400 g is the lightest.”", "Write each on a card and order.", "Putting 400 g last. Response: “Unit first.”",
           tell="“Look at the units first.”", reveals="Orders masses with units. Skip if overloaded.", tools=[CMP(400, 1000)]),
-        N("In this problem Tiny is wrong.", "Kilograms are heavier than grams; 50 kg is much heavier than 750 g.", ["Check the units.", "Write heavier.", "Write heavier."],
-          "Frame: “Kilograms are heavier than grams.”", "Hold a clip and a bag.", "Agreeing with Tiny. Response: “Which unit is heavier?”",
+        N("In this problem Eman is wrong.", "Kilograms are heavier than grams; 50 kg is much heavier than 750 g.", ["Check the units.", "Write heavier.", "Write heavier."],
+          "Frame: “Kilograms are heavier than grams.”", "Hold a clip and a bag.", "Agreeing with Eman. Response: “Which unit is heavier?”",
           tell="“Explain with the units.”", reveals="Explains why. Skip if overloaded.", tools=[CMP(750, 50000)]),
     ],
     "exit": [

@@ -1,0 +1,402 @@
+{
+ "exit-0": {
+  "goal": "We decide: the type of triangle with sides of 7 cm, 4 cm and 5 cm.",
+  "steps": [
+   "Read the 3 lengths: 7 cm, 4 cm, 5 cm.",
+   "Are any 2 the same? No.",
+   "No equal sides: scalene.",
+   "So circle c) scalene."
+  ],
+  "why": "7 cm, 4 cm and 5 cm are all different, so no sides are equal.",
+  "say": [
+   "7 cm, 4 cm, 5 cm.",
+   "No equal sides.",
+   "It is scalene.",
+   "I circle c."
+  ],
+  "answer": "It is a scalene triangle.",
+  "note": "The answer key is empty. The answer (c, scalene) is taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is a shape with 3 sides and one curved side a triangle?",
+  "steps": [
+   "A triangle has 3 straight sides.",
+   "This shape has one curved side.",
+   "A curved side is not allowed.",
+   "So circle False."
+  ],
+  "why": "Triangle sides must all be straight, and this shape has a curved side.",
+  "say": [
+   "Triangle sides are straight.",
+   "A curved side is not allowed.",
+   "It is false."
+  ],
+  "answer": "False: it is not a triangle, because one side is curved.",
+  "note": "The answer key is empty. The answer (False) is taken from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the triangle, and say why the others are not triangles.",
+  "steps": [
+   "A triangle is closed, with 3 straight sides.",
+   "A: one side is curved. Not a triangle.",
+   "B: it is not closed. Not a triangle.",
+   "C: it has 4 sides. Not a triangle.",
+   "D: closed, 3 straight sides. A triangle.",
+   "So the triangle is D."
+  ],
+  "why": "Only D is closed with 3 straight sides; A has a curve, B has a gap, C has 4 sides.",
+  "say": [
+   "A triangle is closed.",
+   "It has 3 straight sides",
+   "and 3 vertices.",
+   "The triangle is D."
+  ],
+  "answer": "The triangle is D."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the triangle.",
+  "steps": [
+   "Look at the marks on the sides.",
+   "2 sides have marks: 2 equal sides.",
+   "2 equal sides: isosceles.",
+   "So it is isosceles."
+  ],
+  "why": "The marks show exactly 2 equal sides, so it is isosceles.",
+  "say": [
+   "The marks show equal sides.",
+   "2 sides are equal,",
+   "so it is isosceles."
+  ],
+  "answer": "It is an isosceles triangle."
+ },
+ "ido-2": {
+  "goal": "We decide: the name of the triangle.",
+  "steps": [
+   "Read the 3 lengths: 7 cm, 5 cm, 4 cm.",
+   "Are any 2 the same? No.",
+   "No equal sides: scalene.",
+   "So it is scalene."
+  ],
+  "why": "7 cm, 5 cm and 4 cm are all different, so no sides are equal.",
+  "say": [
+   "7 cm, 5 cm, 4 cm.",
+   "No equal sides,",
+   "so it is scalene."
+  ],
+  "answer": "It is a scalene triangle."
+ },
+ "pre-0": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Touch each side once: 1, 2, 3.",
+   "So a triangle has 3 sides."
+  ],
+  "why": "A triangle is a shape with 3 straight sides.",
+  "say": [
+   "A triangle has",
+   "3 straight sides."
+  ],
+  "answer": "A triangle has 3 sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many vertices a square has.",
+  "steps": [
+   "A vertex is a corner where 2 sides meet.",
+   "Put a dot on each vertex.",
+   "Count the dots: 1, 2, 3, 4.",
+   "So a square has 4 vertices."
+  ],
+  "why": "A square has 4 sides, and they meet at 4 vertices.",
+  "say": [
+   "A vertex is a corner",
+   "where 2 sides meet.",
+   "A square has 4 vertices."
+  ],
+  "answer": "A square has 4 vertices."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Rashid right? We name the shape.",
+  "steps": [
+   "Count the sides: 3 straight sides, closed. A triangle.",
+   "Look at the marks: 3 equal sides. Equilateral.",
+   "Turning a shape does not change it.",
+   "Rashid is not right.",
+   "So circle no. It is an equilateral triangle."
+  ],
+  "why": "Turning does not change the sides: it still has 3 equal straight sides.",
+  "say": [
+   "Turning does not",
+   "change the shape.",
+   "Rashid is not right.",
+   "It is an equilateral triangle."
+  ],
+  "answer": "No, Rashid is not right: it is an equilateral triangle."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 names for this triangle.",
+  "steps": [
+   "Look at the square mark: 1 right angle. Right-angled.",
+   "Look at the side marks: 2 equal sides. Isosceles.",
+   "So it is right-angled and isosceles."
+  ],
+  "why": "It has a right angle and 2 equal sides, so both names fit.",
+  "say": [
+   "The square mark",
+   "shows a right angle.",
+   "2 marks show 2 equal sides.",
+   "Right-angled and isosceles."
+  ],
+  "answer": "It is a right-angled isosceles triangle."
+ },
+ "wedo-2": {
+  "goal": "We decide: where each triangle goes: equilateral, isosceles or scalene.",
+  "steps": [
+   "Count the marks on each triangle: 3, 2 or none.",
+   "B: 3 marks. Equilateral.",
+   "C: 2 marks. Isosceles.",
+   "A: no marks. Scalene.",
+   "D: no marks. Scalene.",
+   "So equilateral: B. Isosceles: C. Scalene: A and D."
+  ],
+  "why": "B has 3 equal sides, C has 2, and A and D have none.",
+  "say": [
+   "I count the marks:",
+   "3, 2 or none.",
+   "Equilateral B, isosceles C.",
+   "Scalene A and D."
+  ],
+  "answer": "Equilateral: B; isosceles: C; scalene: A and D."
+ },
+ "wedo-3": {
+  "goal": "We find: a way to draw a right-angled triangle on the grid.",
+  "steps": [
+   "Pick a dot on the grid.",
+   "Use a ruler. Draw across 4 squares.",
+   "From the same dot, draw down 3 squares.",
+   "Join the 2 ends with a straight line.",
+   "Check the right angle with a paper corner: it fits.",
+   "So my triangle has 1 right angle."
+  ],
+  "why": "The across and down lines meet at a square corner, so the triangle has a right angle.",
+  "say": [
+   "Across and down",
+   "make a right angle.",
+   "Then I join the ends."
+  ],
+  "answer": "I drew a triangle with 1 right angle on the grid."
+ },
+ "youdo-0": {
+  "goal": "We find: all the triangles.",
+  "steps": [
+   "A: closed, 3 straight sides. Yes.",
+   "B: one side is curved. No.",
+   "C: closed, 3 straight sides, turned. Yes.",
+   "D: it has 4 sides. No.",
+   "E: closed, 3 straight sides. Yes.",
+   "So circle A, C and E."
+  ],
+  "why": "A, C and E are closed with 3 straight sides; B has a curve and D has 4 sides.",
+  "say": [
+   "A triangle is closed,",
+   "with 3 straight sides.",
+   "Turning does not matter.",
+   "The triangles are A, C, E."
+  ],
+  "answer": "The triangles are A, C and E."
+ },
+ "youdo-1": {
+  "goal": "We decide: the name of the triangle.",
+  "steps": [
+   "Look at the marks on the sides.",
+   "All 3 sides have marks: 3 equal sides.",
+   "3 equal sides: equilateral.",
+   "So it is equilateral."
+  ],
+  "why": "All 3 sides are marked equal, so it is equilateral.",
+  "say": [
+   "3 marks show",
+   "3 equal sides.",
+   "It is equilateral."
+  ],
+  "answer": "It is an equilateral triangle."
+ },
+ "youdo-2": {
+  "goal": "We decide: the type of triangle with sides of 6 cm, 6 cm and 4 cm.",
+  "steps": [
+   "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
+   "6 cm and 6 cm are the same.",
+   "2 equal sides: isosceles.",
+   "So circle b) isosceles."
+  ],
+  "why": "Two sides are 6 cm, so it has exactly 2 equal sides.",
+  "say": [
+   "6 cm and 6 cm are equal.",
+   "2 equal sides.",
+   "It is isosceles.",
+   "I circle b."
+  ],
+  "answer": "It is an isosceles triangle."
+ },
+ "youdo-3": {
+  "goal": "We decide: is this shape a triangle because it has 3 sides?",
+  "steps": [
+   "Count the sides: 3.",
+   "Run a finger along each side. One side is curved.",
+   "Triangle sides must be straight.",
+   "So circle False, because one side is curved."
+  ],
+  "why": "One side is curved, and a triangle has only straight sides.",
+  "say": [
+   "Triangle sides are straight.",
+   "One side is curved.",
+   "It is not a triangle."
+  ],
+  "answer": "False: it is not a triangle, because one side is curved."
+ },
+ "youdo-4": {
+  "goal": "We find: all the isosceles triangles.",
+  "steps": [
+   "Isosceles means 2 equal sides. Look for 2 marks.",
+   "A: 2 marks. Yes.",
+   "B: no marks. No.",
+   "C: 2 marks. Yes.",
+   "D: no marks. No.",
+   "So circle A and C."
+  ],
+  "why": "A and C each have 2 equal sides; B and D have no equal sides.",
+  "say": [
+   "Isosceles means",
+   "2 equal sides.",
+   "I circle A and C."
+  ],
+  "answer": "The isosceles triangles are A and C."
+ },
+ "youdo-5": {
+  "goal": "We find: why this is not a triangle.",
+  "steps": [
+   "A triangle is closed. Its sides meet.",
+   "Trace the shape with a finger.",
+   "There is a gap. The sides do not meet.",
+   "So it is not a triangle because it is not closed."
+  ],
+  "why": "Its sides do not meet, so the shape is not closed.",
+  "say": [
+   "A triangle is closed.",
+   "The sides must meet.",
+   "This shape is not closed."
+  ],
+  "answer": "It is not a triangle because it is not closed."
+ },
+ "youdo-6": {
+  "goal": "We find: a way to draw 2 different right triangles on the grid.",
+  "steps": [
+   "Triangle 1: from a dot, draw across 3 and down 2.",
+   "Join the ends with a ruler.",
+   "Triangle 2: from a new dot, draw across 5 and down 4.",
+   "Join the ends with a ruler.",
+   "Check each right angle with a paper corner: it fits.",
+   "So I drew 2 different right triangles."
+  ],
+  "why": "Each one has a square corner, and their sides are different lengths.",
+  "say": [
+   "Each triangle needs",
+   "a right angle.",
+   "Different sizes make them different."
+  ],
+  "answer": "I drew 2 different right triangles on the grid."
+ },
+ "youdo-7": {
+  "goal": "We find: a way to draw an isosceles triangle on the grid.",
+  "steps": [
+   "Use a ruler. Draw a base 4 squares long.",
+   "Mark the middle of the base.",
+   "Count up 3 squares from the middle. Put a dot.",
+   "Join the dot to both ends of the base.",
+   "Mark the 2 slanted sides as equal.",
+   "So my triangle has 2 equal sides: it is isosceles."
+  ],
+  "why": "The top dot is above the middle, so the 2 slanted sides are equal.",
+  "say": [
+   "Isosceles means",
+   "2 equal sides.",
+   "I start from the middle."
+  ],
+  "answer": "I drew an isosceles triangle with 2 equal sides."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "warm-3": {
+  "goal": "We find: 24 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 24 ÷ 3 = 8."
+  ],
+  "why": "8 × 3 = 24.",
+  "say": [
+   "How many 3s in 24?",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: QR 500 take away QR 275.",
+  "steps": [
+   "Draw a number line. Start at QR 275. Count up to QR 500.",
+   "Jump QR 5 to QR 280.",
+   "Jump QR 220 to QR 500.",
+   "Add the jumps: 5 + 220 = 225.",
+   "So QR 500 − QR 275 = QR 225."
+  ],
+  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "say": [
+   "Start at QR 275.",
+   "Count up to QR 500.",
+   "It is QR 225."
+  ],
+  "answer": "QR 225"
+ },
+ "pre-1": {
+  "goal": "We decide: is this a right angle?",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner.",
+   "So yes, it is a right angle."
+  ],
+  "why": "A right angle is a square corner, so it fits the paper corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "Yes, it is a right angle."
+ }
+}

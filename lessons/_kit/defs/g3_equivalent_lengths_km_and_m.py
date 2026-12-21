@@ -80,7 +80,7 @@ L = dict(
              work=fr("2 km = {B} m") + fr(pick("Park", "Beach")), a="2,000 m; Beach"),
         dict(stars=3, prompt="Noor runs 1 km 200 m. Amir runs 900 m. How much farther does Noor run?",
              work=frs("1 km 200 m = {B} m", "Noor runs {B} m farther."), a="1,200 m; 300 m", multistep=True),
-        dict(stars=3, prompt="Tiny says: “4 km 70 m = 470 m.” Explain why Tiny is wrong.",
+        dict(stars=3, prompt="Badr says: “4 km 70 m = 470 m.” Explain why Badr is wrong.",
              work=fr("4 km 70 m = {B} m"), a="4,070 m. 4 km is 4,000 m, not 400 m.", multistep=True),
     ],
     exit=[
@@ -116,7 +116,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: whole km to m and back. Leave the mixed lengths with 0 in the hundreds (4 km 70 m) and the word problem until it is secure.",
     exits=["7,000 m; 9 km.", "6 km 450 m."],
-    show="Write 4 km 70 m. “Tiny wrote 470 m. Where is the mistake?” (4,070 m.)",
+    show="Write 4 km 70 m. “Badr wrote 470 m. Where is the mistake?” (4,070 m.)",
     stems="“___ km = ___ m, because there are 1,000 m in every km.” “___ m is ___ km and ___ m.”",
     support="A double number line, a place value chart, a bar of 1 km in 4 parts of 250 m.",
 )
@@ -177,7 +177,7 @@ attach(L, {
           "Pre-teach “farther”. Frame: “Noor runs ___ m farther.”", "Use a bar model: Noor's bar and Amir's bar.", "Writing 1 km 200 − 900. Response: “Make the units the same.”",
           tell="“Change to meters. Then subtract.”", reveals="Converts, then subtracts. Skip if overloaded.",
           tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Noor", "value": 1200}, {"label": "Amir", "value": 900}], "diff": "?"}]),
-        N("In this problem we explain Tiny's mistake.", "4 km is 4,000 m; 4,000 + 70 = 4,070 m, with 0 in the hundreds.", ["4 km = 4,000 m.", "Add 70: 4,070.", "Tiny used 400 m for 4 km."],
+        N("In this problem we explain Badr's mistake.", "4 km is 4,000 m; 4,000 + 70 = 4,070 m, with 0 in the hundreds.", ["4 km = 4,000 m.", "Add 70: 4,070.", "Badr used 400 m for 4 km."],
           "Frame: “4 km is 4,000 m, not 400 m.”", "Use a place value chart: 4 thousands, 0 hundreds, 7 tens.", "Writing 4,700. Response: “70 goes in the tens.”",
           tell="“Use a place value chart.”", reveals="Places a mixed length. Skip if overloaded.", tools=[{"k": "pvchart", "digits": 4070}]),
     ],

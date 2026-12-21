@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Look closely at where 51 goes on this scale.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dalal right?",
    "look_for": {
     "right": "No. 51 is a little above the 50 line.",
-    "mistake": "Agrees with Tiny: rounds 51 to 50."
+    "mistake": "Agrees with Dalal: rounds 51 to 50."
    }
   },
   {

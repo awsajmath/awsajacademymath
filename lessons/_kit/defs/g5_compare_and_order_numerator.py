@@ -80,7 +80,7 @@ L = dict(
         pcmp((3, 5), (3, 8), split=False, a="3/5 &gt; 3/8"),
         dict(prompt="Order from smallest to greatest.", svg=stack(bars3([(2, 3), (2, 9), (2, 5)]), order_row(3, "<", fs=36)), a="2/9, 2/5, 2/3"),
         dict(prompt="Write &lt;, &gt; or =.", svg=cnum((2, 5), (4, 9), 4), a="2/5 = 4/10; 4/10 &lt; 4/9, so 2/5 &lt; 4/9"),
-        dict(prompt="Tiny says 1/4 is less than 1/5 because 4 is less than 5. Is Tiny right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
+        dict(prompt="Rania says 1/4 is less than 1/5 because 4 is less than 5. Is Rania right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
              a="No. Fourths are bigger than fifths, so 1/4 &gt; 1/5."),
     ],
     youdo=[
@@ -101,6 +101,15 @@ L = dict(
         dict(prompt="Order 3/8, 3/11 and 3/5 from smallest to greatest.", svg=order_row(3, "<", fs=40), a="3/11, 3/8, 3/5"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    pcmp((3, 7), (3, 5), stars=1, extra=True, split=False, a="3/7 &lt; 3/5"),
+    pcmp((2, 9), (2, 11), stars=1, extra=True, split=False, a="2/9 &gt; 2/11"),
+    dict(stars=2, extra=True, prompt="Order 5/6, 5/12 and 5/9 from smallest to greatest.", svg=order_row(3, "<", fs=40), a="5/12, 5/9, 5/6"),
+    dict(stars=2, extra=True, prompt="Write &lt;, &gt; or =.", svg=cnum((3, 4), (6, 11), 6), a="3/4 = 6/8; 6/8 &gt; 6/11, so 3/4 &gt; 6/11"),
+    dict(stars=3, extra=True, prompt="Maryam drinks 3/5 of a bottle of water. Khalid drinks 6/11 of the same size bottle. Who drinks more?",
+         svg=cnum((3, 5), (6, 11), 6), work=choices(["Maryam", "Khalid"]), a="Maryam (3/5 = 6/10; 6/10 &gt; 6/11)"),
+]
 markall(L)
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 4 · Compare and order (numerator)"
@@ -120,7 +129,7 @@ L["guide"] = guide(
     route=["4/9 and 4/5 on bars: ninths are smaller.", "2/3 and 2/7: thirds are bigger, so 2/3 > 2/7.", "3/7 and 6/11: × 2 to make 6/14; 6/14 < 6/11."],
     ido_watch=["<b>4/9 > 4/5 because 9 > 5</b>: “Cut a bar into 9 and into 5. Which parts are bigger?”", "<b>Changing only the numerator</b>: “× top and bottom.”"],
     talk="Partner A says which parts are smaller, partner B writes the sign; then swap. Stem: “___ has smaller parts, so ___ is less.”",
-    wedo_watch=["<b>Ordering by the denominator</b> (2/3, 2/5, 2/9): “More parts, smaller parts.”", "<b>Agreeing with Tiny</b>: look at the two bars."],
+    wedo_watch=["<b>Ordering by the denominator</b> (2/3, 2/5, 2/9): “More parts, smaller parts.”", "<b>Agreeing with Rania</b>: look at the two bars."],
     stuck="Forced choice: “Which parts are bigger: fourths or fifths?” Then ask them to explain.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.",
     skip="Protect: the same-numerator rule and one way to make a common numerator. Leave the mixed numbers and the 1/2 problem for later.",
@@ -203,8 +212,8 @@ finish(L, {
               "Look at the three bars: which shaded part is shortest?", "Ordering 2/3, 2/5, 2/9. Response: “Which bar has the least shaded?”",
               [FL([3, 5, 9], ["2/3", "2/9", "2/5"])], you=False),
         cn_((2, 5), (4, 9), 4, you=False),
-        n_gen("We check what Tiny says.", "Fourths are bigger than fifths (the whole cut into fewer parts), so 1/4 > 1/5. Tiny is not right.",
-              ["Look at the bars.", "1 fourth is longer than 1 fifth.", "1/4 &gt; 1/5.", "Circle No."], "Frame: “Tiny is not right because ___.”",
+        n_gen("We check what Rania says.", "Fourths are bigger than fifths (the whole cut into fewer parts), so 1/4 > 1/5. Rania is not right.",
+              ["Look at the bars.", "1 fourth is longer than 1 fifth.", "1/4 &gt; 1/5.", "Circle No."], "Frame: “Rania is not right because ___.”",
               "Fold one strip into 4 and one into 5.", "Agreeing because 4 < 5. Response: “Which part is bigger?”", [FL([4, 5], ["1/4", "1/5"])], you=False),
     ],
     "youdo": [
@@ -225,6 +234,16 @@ finish(L, {
               ["The wholes are the same: 2.", "Make the numerators the same: 1/5 = 3/15.", "3/8 &gt; 3/15.", "Write &gt;."], "Frame: “The wholes are the same, so I compare ___.”",
               "Cover the 2s with a finger; compare the fractions.", "Comparing 3 and 1 only. Response: “Are the parts the same size?”",
               [FL([5, 8], ["3/8", "1/5"])], tell="“Check the wholes first.”", reveals="Compares mixed numbers with equal wholes."),
+        sn_((3, 7), (3, 5)),
+        sn_((2, 9), (2, 11)),
+        n_gen("We order 5/6, 5/12 and 5/9 from smallest to greatest.", "Same numerator: the more parts, the smaller each part. 5/12, 5/9, 5/6.",
+              ["The numerators are the same: 5.", "The greatest denominator is the smallest: 5/12.", "Then 5/9, then 5/6."], "Frame: “The smallest is ___.”",
+              "Draw three quick bars, cut into 6, 9 and 12.", "Writing 5/6 first. Response: “Smallest first: which has the smallest parts?”",
+              [FL([6, 9, 12], ["5/6", "5/12", "5/9"])], tell="“Smallest first. More parts means smaller parts.”"),
+        cn_((3, 4), (6, 11), 6),
+        cn_((3, 5), (6, 11), 6, intro="We find who drinks more water.",
+            steps=["1. Make the numerators the same: 3/5 × 2 = 6/10.", "2. Compare 6/10 and 6/11: tenths are bigger than elevenths.", "3. 3/5 &gt; 6/11.", "4. Circle Maryam."],
+            ell="Frame: “___ drinks more because ___ is greater than ___.”", tell="“Make the numerators the same first.”", reveals="Uses a common numerator in a context."),
     ],
     "exit": [
         n_gen("We compare two pairs.", "Same numerator each time: 4/7 < 4/5 (sevenths are smaller); 3/10 > 3/11 (tenths are bigger).",
@@ -302,7 +321,8 @@ SUP = {
                  [FL([2, 7, 8], ["5/7", "3/8"]), _fb(5, 7), _fb(3, 8)]),
               _S(["Show 2 wholes with 2 full strips for each number: the wholes match.", "Change 1/5 to 3/15: cut each fifth into 3.", "3/8 and 3/15: eighths are bigger, so 2 3/8 > 2 1/5."],
                  ["Cover the 2 wholes. Draw bars for 3/8 and 3/15.", "Write 2 3/8 > 2 1/5."], "“Same wholes: compare the fractions.”",
-                 [{"k": "mixedfrac", "whole": 2, "num": 3, "den": 8}, {"k": "mixedfrac", "whole": 2, "num": 1, "den": 5}, FL([5, 8, 15], ["3/8", "1/5"])])],
+                 [{"k": "mixedfrac", "whole": 2, "num": 3, "den": 8}, {"k": "mixedfrac", "whole": 2, "num": 1, "den": 5}, FL([5, 8, 15], ["3/8", "1/5"])]),
+              _sn((3, 7), (3, 5)), _sn((2, 9), (2, 11)), _ord([(5, 6), (5, 12), (5, 9)]), _cn((3, 4), (6, 11), 6), _cn((3, 5), (6, 11), 6)],
     "exit": [_S(["Shade 4 parts on a 7ths strip and a 5ths strip; then 3 parts on a 10ths and an 11ths strip.", "Line each pair up and compare."],
                 ["Draw the 2 pairs of bars. Shade and compare.", "4/7 &lt; 4/5; 3/10 > 3/11."], "“More parts in the whole means smaller parts.”",
                 [FL([5, 7], ["4/7", "4/5"]), FL([10, 11], ["3/10", "3/11"])]),
@@ -375,6 +395,11 @@ _sb(L, {
         [{"k": "fractionstrips", "dens": [1, 8, 13], "line": "3/8"}, {"k": "fractionlines", "dens": [8, 13], "to": 1, "marks": ["3/8", "6/13"]}, {"k": "multchart", "col": 3}],
         [{"k": "fractionstrips", "dens": [1, 2, 7, 8], "line": "5/7"}, {"k": "fractionlines", "dens": [2, 7, 8], "to": 1, "marks": ["5/7", "3/8"]}, {"k": "fractionbar", "den": 7, "shaded": 5, "bars": 1, "labelParts": True}],
         [{"k": "fractionstrips", "dens": [1, 5, 8], "line": "3/8"}, {"k": "fractionlines", "dens": [5, 8], "to": 1, "marks": ["3/8", "1/5"]}, {"k": "fractionbar", "den": 8, "shaded": 19, "bars": 3}],
+        [{"k": "fractionstrips", "dens": [1, 5, 7], "line": "3/7"}, {"k": "fractionlines", "dens": [5, 7], "to": 1, "marks": ["3/7", "3/5"]}, {"k": "fractionbar", "den": 7, "shaded": 3, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 9, 11], "line": "2/9"}, {"k": "fractionlines", "dens": [9, 11], "to": 1, "marks": ["2/9", "2/11"]}, {"k": "fractionbar", "den": 9, "shaded": 2, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 6, 9, 12], "line": "5/6"}, {"k": "fractionlines", "dens": [6, 9, 12], "to": 1, "marks": ["5/6", "5/12", "5/9"]}, {"k": "fractionbar", "den": 12, "shaded": 5, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 4, 11], "line": "3/4"}, {"k": "fractionlines", "dens": [4, 11], "to": 1, "marks": ["3/4", "6/11"]}, {"k": "multchart", "col": 3}],
+        [{"k": "fractionstrips", "dens": [1, 5, 11], "line": "3/5"}, {"k": "fractionlines", "dens": [5, 11], "to": 1, "marks": ["3/5", "6/11"]}, {"k": "multchart", "col": 3}],
     ],
     "exit": [
         [{"k": "fractionstrips", "dens": [1, 5, 7], "line": "4/7"}, {"k": "fractionlines", "dens": [5, 7], "to": 1, "marks": ["4/7", "4/5"]}],
@@ -413,6 +438,11 @@ _sst(L, {
         ({"k": "fractionstrips", "dens": [1, 8, 13, 16], "line": "3/8"}, {"k": "fractionlines", "dens": [8, 13, 16], "to": 1, "marks": ["3/8", "6/13"]}),
         ({"k": "paperfold", "shape": "strip", "parts": 7, "shade": 5}, {"k": "fractionbar", "den": 7, "shaded": 5, "bars": 1, "labelParts": True}),
         ({"k": "fractionstrips", "dens": [1, 5, 8, 15], "line": "3/8"}, {"k": "fractionbar", "den": 8, "shaded": 19, "bars": 3}),
+        ({"k": "fractionstrips", "dens": [1, 5, 7], "line": "3/7"}, {"k": "fractionbar", "den": 7, "shaded": 3, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 9, 11], "line": "2/9"}, {"k": "fractionbar", "den": 9, "shaded": 2, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 6, 9, 12], "line": "5/6"}, {"k": "fractionlines", "dens": [6, 9, 12], "to": 1, "marks": ["5/6", "5/12", "5/9"]}),
+        ({"k": "fractionstrips", "dens": [1, 4, 8, 11], "line": "3/4"}, {"k": "fractionlines", "dens": [4, 8, 11], "to": 1, "marks": ["3/4", "6/11"]}),
+        ({"k": "fractionstrips", "dens": [1, 5, 10, 11], "line": "3/5"}, {"k": "fractionlines", "dens": [5, 10, 11], "to": 1, "marks": ["3/5", "6/11"]}),
     ],
     "exit": [
         ({"k": "fractionlines", "dens": [5, 7], "to": 1, "marks": ["4/7", "4/5"]}, {"k": "fractionlines", "dens": [10, 11], "to": 1, "marks": ["3/10", "3/11"]}),

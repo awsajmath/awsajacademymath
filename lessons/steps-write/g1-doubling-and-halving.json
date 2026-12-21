@@ -1,0 +1,281 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ },
+ "pre-0": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 5: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 and 5 make 10. They fill the ten frame.",
+  "say": [
+   "5 and 5 make 10.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "exit-1": {
+  "goal": "We find: half of 14.",
+  "steps": [
+   "Draw a bar for 14 in 2 equal parts.",
+   "Share 14 into 2 equal parts. 7 in each part.",
+   "So half of 14 = 7. Draw 7 counters in each box."
+  ],
+  "why": "2 equal parts of 7 make 14.",
+  "say": [
+   "Share 14 into 2 parts.",
+   "7 in each part.",
+   "Half of 14 is 7."
+  ],
+  "answer": "Half of 14 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on the cubes from 40.",
+   "So 4 tens is 40. 3 more ones: 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "4 tens and 3 ones is 43.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1 ten and 7 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 7 ones from 10.",
+   "So 1 ten is 10. 7 more ones: 17."
+  ],
+  "why": "1 ten is 10. 7 more ones make 17.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "1 ten and 7 ones is 17."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 2 = ?",
+  "steps": [
+   "Count in 2s, 4 times: 2, 4, 6, 8.",
+   "That is 4 jumps.",
+   "So 4 × 2 = 8."
+  ],
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "Count in 2s, 4 times.",
+   "2, 4, 6, 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
+ },
+ "ido-0": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double means the same amount again.",
+   "Start with 3. Add 3 more: 3 + 3 = 6.",
+   "2 groups of 3: 3 × 2 = 6.",
+   "So double 3 is 6. 3 + 3 = 6 and 3 × 2 = 6."
+  ],
+  "why": "3 and 3 more make 6.",
+  "say": [
+   "Double is the same again.",
+   "3 + 3 = 6.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6. 3 + 3 = 6 and 3 × 2 = 6."
+ },
+ "ido-1": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 10 counters into 2 boxes, 1 at a time.",
+   "Count 1 box: 5.",
+   "So half of 10 is 5. 10 ÷ 2 = 5."
+  ],
+  "why": "5 and 5 make 10.",
+  "say": [
+   "Half is 2 equal parts.",
+   "10 ÷ 2 = 5.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 is 5. 10 ÷ 2 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: double 5.",
+  "steps": [
+   "Double means the same amount again.",
+   "Start with 5. Add 5 more: 5 + 5 = 10.",
+   "2 groups of 5: 5 × 2 = 10.",
+   "So double 5 is 10. 5 + 5 = 10 and 5 × 2 = 10."
+  ],
+  "why": "5 and 5 more fill the ten frame: 10.",
+  "say": [
+   "Double 5 is 5 and 5.",
+   "5 + 5 = 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "Double 5 is 10. 5 + 5 = 10 and 5 × 2 = 10."
+ },
+ "youdo-2": {
+  "goal": "We find: half of 8. We draw counters.",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Draw 1 in each box. Go around again until 8 are drawn.",
+   "Count 1 box: 4.",
+   "So half of 8 is 4. 8 ÷ 2 = 4."
+  ],
+  "why": "4 and 4 make 8.",
+  "say": [
+   "4 and 4.",
+   "8 ÷ 2 = 4.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4. 8 ÷ 2 = 4."
+ },
+ "youdo-3": {
+  "goal": "We decide: is Majid right that half of 12 is 10?",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Deal 12 into 2 parts, 1 at a time. Count 1 part: 6.",
+   "Majid says 10. 10 is 12 take away 2, not half.",
+   "So circle No. Half of 12 is 6. 12 ÷ 2 = 6."
+  ],
+  "why": "6 and 6 make 12. 10 and 10 make 20.",
+  "say": [
+   "Half of 12 is 6.",
+   "Majid is not right."
+  ],
+  "answer": "No. Half of 12 is 6. 12 ÷ 2 = 6."
+ },
+ "youdo-4": {
+  "goal": "We find: 16 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means 2 equal parts: half.",
+   "Look at the 2 boxes. Count 1 box: 8.",
+   "Check: 8 and 8 make 16.",
+   "So 16 ÷ 2 = 8."
+  ],
+  "why": "Half of 16 is 8, and 8 + 8 = 16.",
+  "say": [
+   "16 ÷ 2 = 8.",
+   "Half of 16 is 8."
+  ],
+  "answer": "16 ÷ 2 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The minute hand points to 12. That means o’clock.",
+   "The hour hand points to 4. That is the hour.",
+   "So the time is 4 o’clock."
+  ],
+  "why": "The minute hand on 12 means o’clock, and the hour hand shows the hour.",
+  "say": [
+   "The minute hand is on 12.",
+   "That means o’clock.",
+   "It is 4 o’clock."
+  ],
+  "answer": "The time is 4 o’clock."
+ },
+ "exit-0": {
+  "goal": "We find: 9 + 9 and double 9.",
+  "steps": [
+   "Draw a double ten frame: 9 on top, 9 below.",
+   "Count all the dots: 18.",
+   "So 9 + 9 = 18. Double 9 = 18."
+  ],
+  "why": "Double 9 is 9 and the same 9 again.",
+  "say": [
+   "Double is the same again.",
+   "9 and 9 more.",
+   "Double 9 is 18."
+  ],
+  "answer": "9 + 9 = 18. Double 9 = 18.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: double 2 and double 20.",
+  "steps": [
+   "Double 2 is 2 + 2 = 4.",
+   "20 is 2 tens. Double 2 tens is 4 tens.",
+   "4 tens is 40.",
+   "So 2 + 2 = 4 and 20 + 20 = 40."
+  ],
+  "why": "Doubling tens works like doubling ones: 2 tens doubled is 4 tens.",
+  "say": [
+   "Double tens like ones.",
+   "2 + 2 = 4.",
+   "2 tens doubled is 4 tens."
+  ],
+  "answer": "2 + 2 = 4, so 20 + 20 = 40."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 + 4.",
+  "steps": [
+   "Count the group in the picture: 4. Draw 4 more, the same again.",
+   "Draw a double ten frame: 4 on top, 4 below.",
+   "Count all the dots: 8.",
+   "So 4 + 4 = 8."
+  ],
+  "why": "Double 4 is 4 and the same 4 again.",
+  "say": [
+   "Double is the same again.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "4 + 4 = 8."
+ },
+ "youdo-1": {
+  "goal": "We find: 6 + 6.",
+  "steps": [
+   "Draw a double ten frame: 6 on top, 6 below.",
+   "Count all the dots: 12.",
+   "So 6 + 6 = 12."
+  ],
+  "why": "Double 6 is 6 and the same 6 again.",
+  "say": [
+   "Double is the same again.",
+   "6 and 6 more.",
+   "Double 6 is 12."
+  ],
+  "answer": "6 + 6 = 12."
+ },
+ "youdo-5": {
+  "goal": "We find: double 3 and double 30.",
+  "steps": [
+   "Double 3 is 3 + 3 = 6.",
+   "30 is 3 tens. Double 3 tens is 6 tens.",
+   "6 tens is 60.",
+   "So 3 + 3 = 6 and 30 + 30 = 60."
+  ],
+  "why": "Doubling tens works like doubling ones: 3 tens doubled is 6 tens.",
+  "say": [
+   "Double tens like ones.",
+   "3 + 3 = 6.",
+   "3 tens doubled is 6 tens."
+  ],
+  "answer": "3 + 3 = 6, so 30 + 30 = 60."
+ }
+}

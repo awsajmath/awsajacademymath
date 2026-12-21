@@ -1,0 +1,302 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 15 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 15: 5, 10, 15.",
+   "Count the jumps: 3.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "why": "3 × 5 = 15.",
+  "say": [
+   "How many 5s in 15?",
+   "5, 10, 15.",
+   "15 ÷ 5 = 3."
+  ],
+  "answer": "15 ÷ 5 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: 2,486 rounded to the nearest 10.",
+  "steps": [
+   "2,486 is between 2,480 and 2,490.",
+   "Mark halfway: 2,485.",
+   "2,486 is after halfway.",
+   "2,486 is nearer 2,490 than 2,480.",
+   "So 2,486 rounds to 2,490."
+  ],
+  "why": "2,486 is after halfway, 2,485, so it is nearer 2,490.",
+  "say": [
+   "2,486 is between 2,480 and 2,490.",
+   "It is after halfway.",
+   "2,486 rounds to 2,490."
+  ],
+  "answer": "2,486 rounds to 2,490."
+ },
+ "exit-0": {
+  "goal": "We find: 4/6 − 1/3.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 4/6 in orange and 1/3 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "1/3 = 2/6. Now both are sixths.",
+   "Cross out 2 sixths in the 4/6 bar.",
+   "So 4/6 − 2/6 = 2/6."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "1/3 = 2/6; 4/6 − 2/6 = 2/6",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 3/4 − 3/8.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 3/4 in orange and 3/8 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "3/4 = 6/8. Now both are eighths.",
+   "Cross out 3 eighths in the 3/4 bar.",
+   "So 6/8 − 3/8 = 3/8."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "3/4 = 6/8; 6/8 − 3/8 = 3/8"
+ },
+ "ido-1": {
+  "goal": "We find: 9/15 − 1/5.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 9/15 in orange and 1/5 in green.",
+   "The parts are not the same size. Split each fifth into 3.",
+   "1/5 = 3/15. Now both are fifteenths.",
+   "Cross out 3 fifteenths in the 9/15 bar.",
+   "So 9/15 − 3/15 = 6/15."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 3.",
+   "Then subtract the numerators."
+  ],
+  "answer": "1/5 = 3/15; 9/15 − 3/15 = 6/15"
+ },
+ "ido-2": {
+  "goal": "We find: the difference between 7/10 and 1/5.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 7/10 in orange and 1/5 in green.",
+   "The parts are not the same size. Split each fifth into 2.",
+   "1/5 = 2/10. Now both are tenths.",
+   "Line up the bars. Count the extra shaded tenths on the 7/10 bar.",
+   "So 7/10 − 2/10 = 5/10."
+  ],
+  "why": "We change to one size first. Then we line up the bars and count the extra parts.",
+  "say": [
+   "Make the parts the same size.",
+   "Line up the bars.",
+   "Count the extra parts."
+  ],
+  "answer": "1/5 = 2/10; 7/10 − 2/10 = 5/10"
+ },
+ "wedo-0": {
+  "goal": "We find: 5/6 − 1/3.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 5/6 in orange and 1/3 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "1/3 = 2/6. Now both are sixths.",
+   "Cross out 2 sixths in the 5/6 bar.",
+   "So 5/6 − 2/6 = 3/6."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "1/3 = 2/6; 5/6 − 2/6 = 3/6"
+ },
+ "wedo-1": {
+  "goal": "We find: 7/8 − 1/4.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 7/8 in orange and 1/4 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "1/4 = 2/8. Now both are eighths.",
+   "Cross out 2 eighths in the 7/8 bar.",
+   "So 7/8 − 2/8 = 5/8."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "1/4 = 2/8; 7/8 − 2/8 = 5/8"
+ },
+ "wedo-2": {
+  "goal": "We find: 11/12 − 2/3.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 11/12 in orange and 2/3 in green.",
+   "The parts are not the same size. Split each third into 4.",
+   "2/3 = 8/12. Now both are twelfths.",
+   "Cross out 8 twelfths in the 11/12 bar.",
+   "So 11/12 − 8/12 = 3/12."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 4.",
+   "Then subtract the numerators."
+  ],
+  "answer": "2/3 = 8/12; 11/12 − 8/12 = 3/12"
+ },
+ "youdo-0": {
+  "goal": "We find: 5/6 − 2/3.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 5/6 in orange and 2/3 in green.",
+   "The parts are not the same size. Split each third into 2.",
+   "2/3 = 4/6. Now both are sixths.",
+   "Cross out 4 sixths in the 5/6 bar.",
+   "So 5/6 − 4/6 = 1/6."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each third into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "2/3 = 4/6; 5/6 − 4/6 = 1/6"
+ },
+ "youdo-1": {
+  "goal": "We find: 7/8 − 3/4.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 7/8 in orange and 3/4 in green.",
+   "The parts are not the same size. Split each fourth into 2.",
+   "3/4 = 6/8. Now both are eighths.",
+   "Cross out 6 eighths in the 7/8 bar.",
+   "So 7/8 − 6/8 = 1/8."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fourth into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "3/4 = 6/8; 7/8 − 6/8 = 1/8"
+ },
+ "youdo-2": {
+  "goal": "We find: 9/10 − 2/5.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 9/10 in orange and 2/5 in green.",
+   "The parts are not the same size. Split each fifth into 2.",
+   "2/5 = 4/10. Now both are tenths.",
+   "Cross out 4 tenths in the 9/10 bar.",
+   "So 9/10 − 4/10 = 5/10."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 2.",
+   "Then subtract the numerators."
+  ],
+  "answer": "2/5 = 4/10; 9/10 − 4/10 = 5/10"
+ },
+ "youdo-3": {
+  "goal": "We find: 4/5 − 3/20.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 4/5 in orange and 3/20 in green.",
+   "The parts are not the same size. Split each fifth into 4.",
+   "4/5 = 16/20. Now both are twentieths.",
+   "Cross out 3 twentieths in the 4/5 bar.",
+   "So 16/20 − 3/20 = 13/20."
+  ],
+  "why": "We can only take away parts of the same size. We change to one size first.",
+  "say": [
+   "Make the parts the same size.",
+   "Split each fifth into 4.",
+   "Then subtract the numerators."
+  ],
+  "answer": "4/5 = 16/20; 16/20 − 3/20 = 13/20"
+ },
+ "youdo-6": {
+  "goal": "We find: how much further Jassim walks.",
+  "steps": [
+   "Draw a bar for each fraction, all the same length. Shade 7/9 in orange and 2/3 in green.",
+   "The parts are not the same size. Split each third into 3.",
+   "2/3 = 6/9. Now both are ninths.",
+   "Line up the bars. Count the extra shaded ninths on the 7/9 bar.",
+   "So 7/9 − 6/9 = 1/9. Jassim walks 1/9 km further."
+  ],
+  "why": "We change to one size first. Then we line up the bars and count the extra parts.",
+  "say": [
+   "Make the parts the same size.",
+   "Line up the bars.",
+   "Count the extra parts."
+  ],
+  "answer": "2/3 = 6/9; 7/9 − 6/9 = 1/9 km"
+ },
+ "pre-0": {
+  "goal": "We find: 7/10 − 3/10.",
+  "steps": [
+   "Shade 7 tenths on a bar of 10 equal parts. Cross out 3 tenths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 10.",
+   "So 7 − 3 = 4: 7/10 − 3/10 = 4/10."
+  ],
+  "why": "The parts are all tenths. We take some away, and the denominator stays 10.",
+  "say": [
+   "Tenths stay tenths.",
+   "I subtract the numerators.",
+   "The denominator stays 10."
+  ],
+  "answer": "4/10"
+ },
+ "warm-3": {
+  "goal": "We find: 506 − 245 = .",
+  "steps": [
+   "Write 506 over 245, ones under ones.",
+   "Ones: 6 − 5 = 1.",
+   "Tens: 0 − 4? Exchange 1 hundred for 10 tens. 10 − 4 = 6.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 506 − 245 = 261."
+  ],
+  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "say": [
+   "Ones under ones.",
+   "Not enough? Exchange.",
+   "Top take away bottom.",
+   "506 − 245 = 261."
+  ],
+  "answer": "506 − 245 = 261."
+ },
+ "warm-2": {
+  "goal": "We find: the sign between 3/5 and 4/5.",
+  "steps": [
+   "Draw 2 bars the same length, each in 5 equal parts.",
+   "Shade 3 parts and 4 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 4.",
+   "So 3/5 < 4/5. The open side faces 4/5."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "3/5 < 4/5."
+  ],
+  "answer": "3/5 < 4/5"
+ }
+}

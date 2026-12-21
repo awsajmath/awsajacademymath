@@ -1,0 +1,248 @@
+{
+ "warm-2": {
+  "goal": "We find: 7, 8, 9, ?",
+  "steps": [
+   "Count on. Each number is 1 more.",
+   "Start at 9. Jump +1.",
+   "9 + 1 = 10.",
+   "So the next number is 10."
+  ],
+  "why": "10 is 1 more than 9.",
+  "say": [
+   "Counting on, each is 1 more.",
+   "7, 8, 9, 10."
+  ],
+  "answer": "The next number is 10."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 6 stars."
+  ],
+  "answer": "There are 6 stars."
+ },
+ "pre-2": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "warm-3": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We decide: which tower is shorter?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower has the lower top.",
+   "So circle the 2nd tower. It is shorter."
+  ],
+  "why": "On the same floor, the one with the lower top is shorter. It has 3 cubes.",
+  "say": [
+   "Fewer cubes make a shorter tower.",
+   "The 2nd tower is shorter."
+  ],
+  "answer": "The 2nd tower is shorter."
+ },
+ "exit-0": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for 5, 2 and 8.",
+   "The row of 2 is the shortest.",
+   "The row of 8 is the longest.",
+   "5 goes between.",
+   "So, smallest first: 2, 5, 8."
+  ],
+  "why": "Shorter rows have fewer dots, so their numbers are smaller.",
+  "say": [
+   "Smallest first.",
+   "5 is between.",
+   "2, 5, 8."
+  ],
+  "answer": "2, 5, 8",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: the smallest number, 7, 4 or 9.",
+  "steps": [
+   "Draw a row of dots for 7, 4 and 9.",
+   "Start each row at the left.",
+   "The row of 4 is the shortest.",
+   "So 4 is the smallest. Circle 4."
+  ],
+  "why": "The shortest row has the fewest dots, so its number is the smallest.",
+  "say": [
+   "Line up the rows.",
+   "The row of 4 is shortest.",
+   "4 is the smallest."
+  ],
+  "answer": "4 is the smallest. Circle 4."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Draw a row of dots for 5, 9 and 3.",
+   "The row of 3 is the shortest.",
+   "The row of 9 is the longest.",
+   "5 goes between.",
+   "So, greatest first: 9, 5, 3."
+  ],
+  "why": "Shorter rows have fewer dots, so their numbers are smaller.",
+  "say": [
+   "Greatest first.",
+   "5 is between.",
+   "9, 5, 3."
+  ],
+  "answer": "9, 5, 3",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 4 or 6.",
+  "steps": [
+   "Line up 4 dots and 6 dots, one under the other.",
+   "Match each dot with a partner.",
+   "2 of the 6 dots have no partner.",
+   "So 6 is greater. Circle 6."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "2 dots have no partner.",
+   "6 is greater."
+  ],
+  "answer": "6 is greater. Circle 6."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 4 or 7.",
+  "steps": [
+   "Line up 4 dots and 7 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 7 dots have no partner.",
+   "So 7 is greater. Circle 7."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "7 is greater."
+  ],
+  "answer": "7 is greater. Circle 7."
+ },
+ "wedo-2": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for 6, 3 and 9.",
+   "The row of 3 is the shortest.",
+   "The row of 9 is the longest.",
+   "6 goes between.",
+   "So, smallest first: 3, 6, 9."
+  ],
+  "why": "Shorter rows have fewer dots, so their numbers are smaller.",
+  "say": [
+   "Smallest first.",
+   "6 is between.",
+   "3, 6, 9."
+  ],
+  "answer": "3, 6, 9",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for 2, 7 and 4.",
+   "The row of 2 is the shortest.",
+   "The row of 7 is the longest.",
+   "4 goes between.",
+   "So, smallest first: 2, 4, 7."
+  ],
+  "why": "Shorter rows have fewer dots, so their numbers are smaller.",
+  "say": [
+   "Smallest first.",
+   "4 is between.",
+   "2, 4, 7."
+  ],
+  "answer": "2, 4, 7",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the greatest number, 8, 3 or 5.",
+  "steps": [
+   "Draw a row of dots for 8, 3 and 5.",
+   "Start each row at the left.",
+   "The row of 8 is the longest.",
+   "So 8 is the greatest. Circle 8."
+  ],
+  "why": "The longest row has the most dots, so its number is the greatest.",
+  "say": [
+   "Line up the rows.",
+   "The row of 8 is longest.",
+   "8 is the greatest."
+  ],
+  "answer": "8 is the greatest. Circle 8."
+ },
+ "youdo-5": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Draw a row of dots for 1, 9 and 4.",
+   "The row of 1 is the shortest.",
+   "The row of 9 is the longest.",
+   "4 goes between.",
+   "So, smallest first: 1, 4, 9."
+  ],
+  "why": "Shorter rows have fewer dots, so their numbers are smaller.",
+  "say": [
+   "Smallest first.",
+   "4 is between.",
+   "1, 4, 9."
+  ],
+  "answer": "1, 4, 9",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers in order, greatest first.",
+  "steps": [
+   "Draw a row of dots for 0, 6 and 5.",
+   "The row for 0 has no dots: 0 is the smallest.",
+   "The row of 6 is the longest.",
+   "5 goes between.",
+   "So, greatest first: 6, 5, 0."
+  ],
+  "why": "Shorter rows have fewer dots, so their numbers are smaller.",
+  "say": [
+   "Greatest first.",
+   "5 is between.",
+   "6, 5, 0."
+  ],
+  "answer": "6, 5, 0",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

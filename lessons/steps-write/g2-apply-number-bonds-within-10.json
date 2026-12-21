@@ -1,0 +1,374 @@
+{
+ "warm-0": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "3 × 5 means 3 groups of 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 is 15."
+ },
+ "warm-1": {
+  "goal": "We find: how much money, 10 dh, 10 dh, 5 dh, 1 dh.",
+  "steps": [
+   "Start with the 10 dh coins: 10, 20.",
+   "Count on 5: 25.",
+   "Count on 1: 26.",
+   "So the money is 26 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 = 26.",
+  "say": [
+   "Count the 10s first.",
+   "Then count on.",
+   "10, 20, 25, 26."
+  ],
+  "answer": "There are 26 dirhams."
+ },
+ "warm-2": {
+  "goal": "We decide: halves, thirds or fourths.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "4 equal parts are fourths.",
+   "So the bar is split into fourths."
+  ],
+  "why": "The bar has 4 equal parts, and 4 equal parts are fourths.",
+  "say": [
+   "4 equal parts are fourths.",
+   "The bar is in fourths."
+  ],
+  "answer": "The bar is split into fourths."
+ },
+ "warm-3": {
+  "goal": "We decide: is 7 odd or even?",
+  "steps": [
+   "Make pairs with the 7 dots.",
+   "3 pairs use 6 dots.",
+   "1 dot has no pair.",
+   "So 7 is odd."
+  ],
+  "why": "Even numbers make pairs with none left over. 7 has 1 left over.",
+  "say": [
+   "Even numbers make pairs.",
+   "1 dot has no pair.",
+   "7 is odd."
+  ],
+  "answer": "7 is odd."
+ },
+ "pre-0": {
+  "goal": "We find: 10 − 7 = ?",
+  "steps": [
+   "Think of a bond to 10 with 7.",
+   "7 and 3 make 10.",
+   "So 10 − 7 = 3."
+  ],
+  "why": "7 + 3 = 10, so 10 take away 7 is 3.",
+  "say": [
+   "7 and 3 make 10.",
+   "10 − 7 = 3."
+  ],
+  "answer": "10 − 7 is 3."
+ },
+ "pre-1": {
+  "goal": "We find: the other part when the whole is 8 and one part is 5.",
+  "steps": [
+   "The whole is 8. One part is 5.",
+   "Count on from 5 to 8: 6, 7, 8. That is 3.",
+   "So the other part is 3."
+  ],
+  "why": "5 and 3 make 8.",
+  "say": [
+   "The whole is 8.",
+   "One part is 5.",
+   "The other part is 3."
+  ],
+  "answer": "The other part is 3."
+ },
+ "pre-2": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each counter is 10.",
+   "Count in 10s: 10, 20, 30, 40.",
+   "So 4 tens = 40."
+  ],
+  "why": "4 counters of 10 make 40.",
+  "say": [
+   "Each counter is 10.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ },
+ "ido-0": {
+  "goal": "We find: 5 tens + 2 tens = ?",
+  "steps": [
+   "Add the ones: 5 ones + 2 ones = 7 ones.",
+   "Now the counters are tens. Same picture.",
+   "5 tens + 2 tens = 7 tens.",
+   "So 5 tens + 2 tens = 7 tens = 70."
+  ],
+  "why": "5 + 2 = 7. Only the unit changes, so 5 tens + 2 tens = 7 tens.",
+  "say": [
+   "Same fact, bigger unit.",
+   "5 + 2 = 7.",
+   "5 tens and 2 tens.",
+   "That is 7 tens."
+  ],
+  "answer": "5 tens + 2 tens is 7 tens, 70."
+ },
+ "ido-1": {
+  "goal": "We find: the wholes for 20 + 40 and 200 + 400.",
+  "steps": [
+   "I know 2 + 4 = 6.",
+   "2 tens + 4 tens = 6 tens. That is 60.",
+   "2 hundreds + 4 hundreds = 6 hundreds. That is 600.",
+   "So 20 + 40 = 60 and 200 + 400 = 600."
+  ],
+  "why": "2 + 4 = 6, so 2 tens + 4 tens = 6 tens, and the same for hundreds.",
+  "say": [
+   "I know 2 + 4 = 6.",
+   "Same fact, bigger unit.",
+   "20 + 40 = 60.",
+   "200 + 400 = 600."
+  ],
+  "answer": "The wholes are 60 and 600."
+ },
+ "wedo-0": {
+  "goal": "We find: 300 + 100 = ?, using 3 + 1 = 4.",
+  "steps": [
+   "I know 3 + 1 = 4.",
+   "In tens: 30 + 10 = 40.",
+   "In hundreds: 3 hundreds + 1 hundred = 4 hundreds.",
+   "So 300 + 100 = 400."
+  ],
+  "why": "3 + 1 = 4, so 3 hundreds + 1 hundred = 4 hundreds.",
+  "say": [
+   "I know 3 + 1 = 4.",
+   "Same fact, bigger unit.",
+   "300 + 100 = 400."
+  ],
+  "answer": "300 + 100 is 400."
+ },
+ "wedo-1": {
+  "goal": "We find: 9 − 2 = ? and 90 − 20 = ?",
+  "steps": [
+   "Cross out 2 ones. 7 ones are left.",
+   "Cross out 2 tens. 7 tens are left.",
+   "7 tens is 70.",
+   "So 9 − 2 = 7 and 90 − 20 = 70."
+  ],
+  "why": "9 − 2 = 7, so 9 tens − 2 tens = 7 tens.",
+  "say": [
+   "I know 9 − 2 = 7.",
+   "Same fact, bigger unit.",
+   "90 − 20 = 70."
+  ],
+  "answer": "The answers are 7 and 70."
+ },
+ "wedo-2": {
+  "goal": "We find: how many pencils Khadija has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 400 and 500.",
+   "Draw a Put together bar. The parts are 400 and 500. The whole is the ? box.",
+   "Add the parts: 400 + 500.",
+   "Add the hundreds: 4 hundreds + 5 hundreds.",
+   "So 400 + 500 = 900. Khadija has 900 pencils now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 900 − 500 = 400.",
+  "say": [
+   "The whole is missing.",
+   "400 + 500 = 900.",
+   "Khadija has 900 pencils now."
+  ],
+  "answer": "Khadija has 900 pencils."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing part when the whole is 100 and one part is 70.",
+  "steps": [
+   "The whole is 100. One part is 70.",
+   "7 and 3 make 10.",
+   "Then 7 tens and 3 tens make 10 tens.",
+   "So the missing part is 30."
+  ],
+  "why": "7 + 3 = 10, and 10 tens is 100, so 70 + 30 = 100.",
+  "say": [
+   "7 and 3 make 10.",
+   "10 tens is 100.",
+   "70 and 30 make 100."
+  ],
+  "answer": "The missing part is 30."
+ },
+ "youdo-0": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "Count the tens: 4 tens and 3 tens.",
+   "I know 4 + 3 = 7.",
+   "4 tens + 3 tens = 7 tens.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "I know 4 + 3 = 7.",
+   "Same fact, bigger unit.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 is 70."
+ },
+ "youdo-1": {
+  "goal": "We find: 200 + 500 = ?",
+  "steps": [
+   "Count the hundreds: 2 hundreds and 5 hundreds.",
+   "I know 2 + 5 = 7.",
+   "2 hundreds + 5 hundreds = 7 hundreds.",
+   "So 200 + 500 = 700."
+  ],
+  "why": "2 + 5 = 7, so 2 hundreds + 5 hundreds = 7 hundreds.",
+  "say": [
+   "I know 2 + 5 = 7.",
+   "Same fact, bigger unit.",
+   "200 + 500 = 700."
+  ],
+  "answer": "200 + 500 is 700."
+ },
+ "youdo-2": {
+  "goal": "We find: 80 − 50 = ? and 800 − 500 = ?",
+  "steps": [
+   "I know 8 − 5 = 3.",
+   "8 tens − 5 tens = 3 tens. That is 30.",
+   "8 hundreds − 5 hundreds = 3 hundreds. That is 300.",
+   "So 80 − 50 = 30 and 800 − 500 = 300."
+  ],
+  "why": "8 − 5 = 3. Only the unit changes.",
+  "say": [
+   "I know 8 − 5 = 3.",
+   "Same fact, bigger unit.",
+   "80 − 50 = 30.",
+   "800 − 500 = 300."
+  ],
+  "answer": "The answers are 30 and 300."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing parts of 100 and of 90.",
+  "steps": [
+   "Whole 100, part 60. 6 and 4 make 10.",
+   "Then 6 tens and 4 tens make 10 tens. Write 40.",
+   "Whole 90, part 20. 2 and 7 make 9.",
+   "Then 2 tens and 7 tens make 9 tens. Write 70.",
+   "So 60 and 40 make 100. 20 and 70 make 90."
+  ],
+  "why": "6 + 4 = 10 gives 60 + 40 = 100. 2 + 7 = 9 gives 20 + 70 = 90.",
+  "say": [
+   "6 and 4 make 10.",
+   "60 and 40 make 100.",
+   "20 and 70 make 90."
+  ],
+  "answer": "The missing parts are 40 and 70."
+ },
+ "youdo-4": {
+  "goal": "We find: one addition and one subtraction for the bar.",
+  "steps": [
+   "The whole is 60. The parts are 20 and 40.",
+   "Add the parts: 2 + 4 = 6, so 20 + 40 = 60.",
+   "From the whole: 6 − 2 = 4, so 60 − 20 = 40.",
+   "So 20 + 40 = 60 and 60 − 20 = 40."
+  ],
+  "why": "The parts 20 and 40 make the whole 60.",
+  "say": [
+   "The parts make the whole.",
+   "20 + 40 = 60.",
+   "60 − 20 = 40."
+  ],
+  "answer": "20 + 40 = 60 and 60 − 20 = 40."
+ },
+ "youdo-5": {
+  "goal": "We find: ? + 300 = 700 and 900 − ? = 600",
+  "steps": [
+   "? + 3 = 7. I know 4 + 3 = 7.",
+   "Then 400 + 300 = 700.",
+   "9 − ? = 6. I know 9 − 3 = 6.",
+   "Then 900 − 300 = 600.",
+   "So the missing numbers are 400 and 300."
+  ],
+  "why": "4 + 3 = 7 and 9 − 3 = 6. Only the unit changes to hundreds.",
+  "say": [
+   "I know 4 + 3 = 7.",
+   "Same fact, bigger unit.",
+   "400 + 300 = 700.",
+   "900 − 300 = 600."
+  ],
+  "answer": "The missing numbers are 400 and 300."
+ },
+ "youdo-6": {
+  "goal": "We find: 3 different additions of tens that make 70.",
+  "steps": [
+   "70 is 7 tens. Think of bonds to 7.",
+   "1 + 6 = 7, so 10 + 60 = 70.",
+   "2 + 5 = 7, so 20 + 50 = 70.",
+   "3 + 4 = 7, so 30 + 40 = 70.",
+   "So 10 + 60 = 70, 20 + 50 = 70, 30 + 40 = 70."
+  ],
+  "why": "Each bond to 7 gives 7 tens, which is 70.",
+  "say": [
+   "I use bonds to 7.",
+   "7 tens is 70."
+  ],
+  "answer": "10 + 60, 20 + 50 and 30 + 40 make 70."
+ },
+ "youdo-7": {
+  "goal": "We find: how many children altogether.",
+  "steps": [
+   "There are 400 girls.",
+   "There are 100 more boys. So boys: 400 + 100 = 500.",
+   "Add girls and boys: 400 + 500.",
+   "4 + 5 = 9, so 400 + 500 = 900.",
+   "So there are 900 children altogether."
+  ],
+  "why": "Boys are 500. 400 girls and 500 boys make 900.",
+  "say": [
+   "Two steps.",
+   "Find the boys, then add.",
+   "Boys: 400 + 100 = 500.",
+   "400 + 500 = 900."
+  ],
+  "answer": "There are 900 children altogether."
+ },
+ "exit-0": {
+  "goal": "We find: 700 + 200 = ?, using 7 + 2 = 9.",
+  "steps": [
+   "I know 7 + 2 = 9.",
+   "7 tens + 2 tens = 9 tens: 90.",
+   "7 hundreds + 2 hundreds = 9 hundreds.",
+   "So 700 + 200 = 900."
+  ],
+  "why": "7 + 2 = 9, so 7 hundreds + 2 hundreds = 9 hundreds.",
+  "say": [
+   "I know 7 + 2 = 9.",
+   "Same fact, bigger unit.",
+   "700 + 200 = 900."
+  ],
+  "answer": "700 + 200 is 900."
+ },
+ "exit-1": {
+  "goal": "We decide: is Ahmed right that 30 + 5 = 80?",
+  "steps": [
+   "30 + 5 is 35, not 80.",
+   "Is 5 a ten? No. Both numbers must be tens.",
+   "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.",
+   "So Ahmed is not right. Circle No. 30 + 50 = 80."
+  ],
+  "why": "5 is ones, not tens. 3 + 5 = 8, so 30 + 50 = 80.",
+  "say": [
+   "Both numbers must be tens.",
+   "3 + 5 = 8.",
+   "30 + 50 = 80."
+  ],
+  "answer": "No. 30 + 50 = 80."
+ }
+}

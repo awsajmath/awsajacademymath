@@ -1,0 +1,79 @@
+{
+ "warm-1": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
+ },
+ "pre-2": {
+  "goal": "We find: 100 ÷ 2.",
+  "steps": [
+   "100 is 10 tens.",
+   "10 tens ÷ 2 = 5 tens.",
+   "So 100 ÷ 2 = 50."
+  ],
+  "why": "Share the tens like ones: 10 ÷ 2 = 5.",
+  "say": [
+   "Count in tens.",
+   "Share them into 2 groups.",
+   "50 in each."
+  ],
+  "answer": "100 ÷ 2 = 50."
+ },
+ "warm-2": {
+  "goal": "We find: 50 dh + 30 dh = ?",
+  "steps": [
+   "Start at 50 dh, the bigger amount.",
+   "Count on 30 dh in 10s.",
+   "So 50 dh + 30 dh = 80 dh."
+  ],
+  "why": "5 tens and 3 tens make 8 tens.",
+  "say": [
+   "Start at 50 dh.",
+   "Count on in 10s.",
+   "80 dh."
+  ],
+  "answer": "80 dh"
+ },
+ "warm-3": {
+  "goal": "We find: 618 − 245 = .",
+  "steps": [
+   "Write 618 over 245, ones under ones.",
+   "Ones: 8 − 5 = 3.",
+   "Tens: 1 is less than 4.",
+   "Exchange 1 hundred: 11 − 4 = 7.",
+   "Hundreds: 6 is now 5. 5 − 2 = 3.",
+   "So 618 − 245 = 373."
+  ],
+  "why": "1 hundred is 10 tens, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 hundred for 10 tens.",
+   "618 − 245 = 373."
+  ],
+  "answer": "618 − 245 = 373."
+ }
+}

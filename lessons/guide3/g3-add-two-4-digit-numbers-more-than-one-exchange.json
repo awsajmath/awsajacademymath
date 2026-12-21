@@ -12,7 +12,7 @@
   {"n": 10, "say": "I say the stem in every column of 357 + 465.", "ask": "How many tens are there with the small 1?", "look_for": {"right": "822", "mistake": "Writes 812: forgets a small 1."}},
   {"n": 11, "say": "Let's add 345 and 57.", "ask": "What is 4 + 5 + 1 in the tens?", "look_for": {"right": "402", "mistake": "Writes 392: forgets the small 1 from the ones."}},
   {"n": 12, "say": "Let's add 248 and 376.", "ask": "How many tens are there with the small 1?", "look_for": {"right": "624", "mistake": "Writes 12 in the tens column."}},
-  {"n": 13, "say": "Alex says 567 + 345 has only one exchange.", "ask": "Is the tens column 10 or more?", "look_for": {"right": "False: 2 exchanges. 912", "mistake": "Agrees with Alex: forgets the small 1 in the tens."}},
+  {"n": 13, "say": "Ahmed says 567 + 345 has only one exchange.", "ask": "Is the tens column 10 or more?", "look_for": {"right": "False: 2 exchanges. 912", "mistake": "Agrees with Ahmed: forgets the small 1 in the tens."}},
   {"n": 14, "say": "A farm has 368 chickens and 456 ducks.", "ask": "How many birds are there in all?", "look_for": {"right": "824 birds", "mistake": "Writes 714: misses the exchanges."}},
   {"n": 15, "say": "In this problem we add 457 and 365.", "ask": "Ask in every column: 10 or more?", "look_for": {"right": "822", "mistake": "722."}},
   {"n": 16, "say": "In this problem we add 679 and 248.", "ask": "What do you do first?", "look_for": {"right": "927", "mistake": "Writes 17 in the ones."}},

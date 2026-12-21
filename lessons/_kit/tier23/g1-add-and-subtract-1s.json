@@ -15,7 +15,7 @@
   "39244e7add": "Fewer: do 83 + 5 only. Point to the fact 3 + 5 = 8 first.",
   "548d2ecd9d": "Smaller: start at 19, count back 3 first. Then count back 13.",
   "edea650b37": "Give the first step: 3 + 5 = 8 is written. Student writes the tens.",
-  "615f3b3dae": "Prerequisite first: 3 + 1 = 4. Then ask, true or false, 23 + 1 = 33?",
+  "f7d3a1877f": "Prerequisite first: 3 + 1 = 4. Then ask, true or false, 23 + 1 = 33?",
   "77e24acb2d": "Prerequisite first: 2 + 3 = 5. Then 42 + 3.",
   "5ccfd0477b": "Give the first step: 9 − 4 = 5 is written. Student writes the tens.",
   "89286306fe": "Fewer: do the first one only (2 + 47). Then 54 + 5.",

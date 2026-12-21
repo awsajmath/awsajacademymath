@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "Check Tiny's answer with short division.",
+   "say": "Check Jaber's answer with short division.",
    "ask": "How many 4s are in 0 hundreds?",
    "look_for": {
-    "right": "False. 8,036 ÷ 4 = 2,009: Tiny lost the 0s.",
+    "right": "False. 8,036 ÷ 4 = 2,009: Jaber lost the 0s.",
     "mistake": "Saying True: forgets to write 0 in the quotient."
    }
   },

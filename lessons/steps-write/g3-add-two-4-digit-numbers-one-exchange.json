@@ -1,0 +1,260 @@
+{
+ "warm-1": {
+  "goal": "We find: the total of QR 1, 50 dh, 25 dh and 5 dh.",
+  "steps": [
+   "Start with the note: QR 1.",
+   "Then count on the coins in dirhams: 50, 75, 80 dh.",
+   "So the total is QR 1 and 80 dh."
+  ],
+  "why": "The note is QR 1 and the coins make 80 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 1.",
+   "The coins make 80 dh.",
+   "It is QR 1 and 80 dh."
+  ],
+  "answer": "The total is QR 1 and 80 dh."
+ },
+ "warm-3": {
+  "goal": "We find: the value of the 6 in 682.",
+  "steps": [
+   "Find the 6 in 682.",
+   "The 6 is in the hundreds column.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds column: 6 hundreds is 600.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 hundreds is 600."
+  ],
+  "answer": "The 6 is worth 600."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens make 1 hundred.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 1 hundred."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "10 tens make 1 hundred."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "youdo-3": {
+  "goal": "We find: how many books the school has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 346 and 528.",
+   "Draw a Put together bar. The parts are 346 and 528. The whole is the ? box.",
+   "Add the parts: 346 + 528.",
+   "Write 346 + 528 in columns. Start with the ones. Exchange when you need to.",
+   "So 346 + 528 = 874. The school has 874 books now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 874 − 528 = 346.",
+  "say": [
+   "The whole is missing.",
+   "346 + 528 = 874.",
+   "The school has 874 books now."
+  ],
+  "answer": "346 + 528 = 874. The school has 874 books."
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers Mo and Amir have altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 215 and 130.",
+   "Draw a Compare bar. Mo’s bar is 215. Amir’s bar is the same and 130 more. Both bars together are the ? box.",
+   "Step 1: Amir has 130 more than Mo: 215 + 130 = 345.",
+   "Step 2: add Mo’s 215 and 345.",
+   "So 215 + 345 = 560. They have 560 stickers altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 215 + 130 = 345.",
+   "Step 2: 215 + 345 = 560.",
+   "They have 560 stickers altogether."
+  ],
+  "answer": "Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560 stickers."
+ },
+ "wedo-2": {
+  "goal": "We find: 351 m + 263 m = ? m",
+  "steps": [
+   "Draw a bar model. The parts are 351 m and 263 m.",
+   "Ones: 1 + 3 = 4.",
+   "Tens: 5 + 6 = 11. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "So 351 m + 263 m = 614 m."
+  ],
+  "why": "Altogether means put the 2 parts together, so we add.",
+  "say": [
+   "Altogether means add.",
+   "5 + 6 = 11 tens: exchange.",
+   "351 + 263 = 614 m."
+  ],
+  "answer": "351 + 263 = 614 m."
+ },
+ "warm-2": {
+  "goal": "We decide: which is greater, 3 fifths or 3 eighths.",
+  "steps": [
+   "Draw 2 bars the same length, in 5 and 8 equal parts.",
+   "Shade 3 parts of each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Fifths are bigger parts than eighths.",
+   "So 3 fifths is greater. Circle 3 fifths."
+  ],
+  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "say": [
+   "Same numerator: 3 parts.",
+   "More parts, smaller parts.",
+   "3 fifths is greater."
+  ],
+  "answer": "3 fifths is greater."
+ },
+ "exit-0": {
+  "goal": "We find: 437 + 218.",
+  "steps": [
+   "Write 437 and 218 in a chart, ones under ones.",
+   "Ones: 7 + 8 = 15. Write 5, exchange 10 ones for 1 ten.",
+   "Tens: 3 + 1 + the exchanged 1 = 5.",
+   "Hundreds: 4 + 2 = 6.",
+   "So 437 + 218 = 655."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "437 + 218 = 655."
+  ],
+  "answer": "437 + 218 = 655.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 151 + 352.",
+  "steps": [
+   "Write 151 and 352 in a chart, ones under ones.",
+   "Ones: 1 + 2 = 3.",
+   "Tens: 5 + 5 = 10. Write 0, exchange 10 tens for 1 hundred.",
+   "Hundreds: 1 + 3 + the exchanged 1 = 5.",
+   "So 151 + 352 = 503."
+  ],
+  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange.",
+   "151 + 352 = 503."
+  ],
+  "answer": "151 + 352 = 503."
+ },
+ "ido-1": {
+  "goal": "We find: 125 + 346.",
+  "steps": [
+   "Write 125 and 346 in a chart, ones under ones.",
+   "Ones: 5 + 6 = 11. Write 1, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 4 + the exchanged 1 = 7.",
+   "Hundreds: 1 + 3 = 4.",
+   "So 125 + 346 = 471."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "125 + 346 = 471."
+  ],
+  "answer": "125 + 346 = 471."
+ },
+ "wedo-1": {
+  "goal": "We find: 563 + 281.",
+  "steps": [
+   "Write 563 and 281 in a chart, ones under ones.",
+   "Ones: 3 + 1 = 4.",
+   "Tens: 6 + 8 = 14. Write 4, exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8.",
+   "So 563 + 281 = 844."
+  ],
+  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange.",
+   "563 + 281 = 844."
+  ],
+  "answer": "563 + 281 = 844."
+ },
+ "youdo-0": {
+  "goal": "We find: 427 + 355.",
+  "steps": [
+   "Write 427 and 355 in a chart, ones under ones.",
+   "Ones: 7 + 5 = 12. Write 2, exchange 10 ones for 1 ten.",
+   "Tens: 2 + 5 + the exchanged 1 = 8.",
+   "Hundreds: 4 + 3 = 7.",
+   "So 427 + 355 = 782."
+  ],
+  "why": "10 ones make 1 ten, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange.",
+   "427 + 355 = 782."
+  ],
+  "answer": "427 + 355 = 782.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 264 + 173.",
+  "steps": [
+   "Write 264 and 173 in a chart, ones under ones.",
+   "Ones: 4 + 3 = 7.",
+   "Tens: 6 + 7 = 13. Write 3, exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 1 + the exchanged 1 = 4.",
+   "So 264 + 173 = 437."
+  ],
+  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange.",
+   "264 + 173 = 437."
+  ],
+  "answer": "264 + 173 = 437.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 482 + 365.",
+  "steps": [
+   "Write 482 and 365 in a chart, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 8 + 6 = 14. Write 4, exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 482 + 365 = 847."
+  ],
+  "why": "10 tens make 1 hundred, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 tens make 1 hundred.",
+   "I exchange.",
+   "482 + 365 = 847."
+  ],
+  "answer": "482 + 365 = 847."
+ }
+}

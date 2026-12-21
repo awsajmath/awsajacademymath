@@ -13,7 +13,7 @@
   "e9f5894259": "A *dot* on each vertex / so I count it once. | It has [5] vertices.",
   "d5d6ec898c": "A *dent* is a vertex too. / 2 sides meet there. | It has [6] vertices.",
   "3bfecfa471": "Each side ends / at a *vertex*. | Triangle: [3] sides, [3] vertices. / Square: [4] sides, [4] vertices. / They are the [same].",
-  "100f1ea3b0": "A star has *inside* / and outside vertices. | 5 outside and 5 inside / is [10]. / Tiny is [not right].",
+  "f781db82ca": "A star has *inside* / and outside vertices. | 5 outside and 5 inside / is [10]. / Dawood is [not right].",
   "94fa0a406c": "*4 vertices* / can be many shapes. | [A], [C] and [F] / have 4 vertices.",
   "9e3f8510ee": "A *vertex* is / where 2 sides meet. | A pentagon has [5] vertices. / A triangle has [3] vertices.",
   "d2f4b93718": "A star has *inside* / and outside vertices. | 4 outside and 4 inside. / 4 + 4 = [8].",

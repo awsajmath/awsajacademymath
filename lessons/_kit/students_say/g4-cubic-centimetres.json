@@ -13,7 +13,7 @@
   "54eafa3da4": "Same cubes, / different shapes: / the *volume stays* the same. | A is [4], B is [4], / C is [4] cubes.",
   "1a33cdfbc0": "I count by *layers*. / 1 cube is hidden / under the top layer. | 4 + 4 = [8]. / The volume is [8] cm³.",
   "5f6d261995": "Each cube is *1 cm³*. / I count each cube once. | The volume is [5] cm³.",
-  "bb72095a9f": "Some cubes are *hidden* / under the top layer. | Bottom [6] + top [4] = [10]. / Tiny is [not right].",
+  "86ce81f56e": "Some cubes are *hidden* / under the top layer. | Bottom [6] + top [4] = [10]. / Bilal is [not right].",
   "efcd6365b9": "*Taller* does not mean / greater volume. | A is [6] cm³. / B is [5] cm³. / [A] has the greater volume.",
   "b9c069ef9b": "Each cube is *1 cm³*. / I touch each cube once. | The volume is [5] cm³.",
   "e6424e8b00": "I count each cube *once*. / Front row, back, then top. | 3 + 2 + 1 = [6]. / The volume is [6] cm³.",
@@ -22,7 +22,7 @@
   "e136cc7363": "1 cube is *hidden* / under the top. | 4 on the bottom, / 2 on top. / 4 + 2 = [6] cm³.",
   "77d711aa97": "1 cm cube is 1 cm³. / *Volume* is in cm³, not cm². / Same cubes, same volume. | [True], [false], [true].",
   "ff087ff93f": "I build it first, / then draw. / *8 cubes* is the volume. | My solid has / [8] cubes, / like 2 by 2 by 2.",
-  "3c82eb9f7a": "The towers join, / so the cubes *add*. | 6 + 9 = [15]. / The volume is [15] cm³.",
+  "d96e8f72a0": "The towers join, / so the cubes *add*. | 6 + 9 = [15]. / The volume is [15] cm³.",
   "f4de7820f8": "I count *layer* by layer. / Each cube is 1 cm³. | The volume is [10] cm³.",
   "85a61add1b": "I build it first, / then draw. / *11 cubes* is the volume. | My solid has [11] cubes."
  }

@@ -1,0 +1,67 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "km to m is big to small, so multiply.",
+   "So 3 km = 3 × 1,000 = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Big to small: multiply.",
+   "3 km = 3,000 m."
+  ],
+  "answer": "3 km = 3,000 m."
+ },
+ "warm-3": {
+  "goal": "We find: 734 rounded to the nearest 10.",
+  "steps": [
+   "734 is between 730 and 740.",
+   "Mark halfway: 735.",
+   "734 is before halfway.",
+   "734 is nearer 730 than 740.",
+   "So 734 rounds to 730."
+  ],
+  "why": "734 is before halfway, 735, so it is nearer 730.",
+  "say": [
+   "734 is between 730 and 740.",
+   "It is before halfway.",
+   "734 rounds to 730."
+  ],
+  "answer": "734 rounds to 730."
+ },
+ "warm-0": {
+  "goal": "We find: 31 + 79 = .",
+  "steps": [
+   "Write 31 over 79, ones under ones.",
+   "Ones: 1 + 9 = 10. Exchange 10 ones for 1 ten. 0 ones left.",
+   "Tens: 3 + 7 + the exchanged 1 = 11.",
+   "Exchange 10 tens for 1 hundred. 1 ten left.",
+   "Hundreds: just the exchanged 1. That is 1 hundred.",
+   "So 31 + 79 = 110."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "31 + 79 = 110."
+  ],
+  "answer": "31 + 79 = 110."
+ },
+ "pre-1": {
+  "goal": "We find: where to plot (3, 4).",
+  "steps": [
+   "Start at 0. Go 3 across on the x-axis.",
+   "From there, go 4 up.",
+   "So mark the point at 3 across, 4 up."
+  ],
+  "why": "The first number tells how far across; the second tells how far up.",
+  "say": [
+   "Across first, then up.",
+   "3 across, 4 up."
+  ],
+  "answer": "3 across, 4 up."
+ }
+}

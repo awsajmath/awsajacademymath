@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Tiny wants to measure a desk in kilometers.",
-   "ask": "Is Tiny right?",
+   "say": "Esraa wants to measure a desk in kilometers.",
+   "ask": "Is Esraa right?",
    "look_for": {
     "right": "No. A km is far too long. Use cm or m (about 120 cm).",
     "mistake": "Says yes: thinks a long thing needs the biggest unit."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Eva right?",
+   "ask": "” Is Eman right?",
    "look_for": {
     "right": "No. 100 km is a long drive. A field is about 100 m long.",
     "mistake": "Guesses without looking at the picture."
@@ -201,8 +201,8 @@
   },
   {
    "n": 23,
-   "say": "Huan picks a unit for the mass of a car.",
-   "ask": "Is Huan right?",
+   "say": "Hamad picks a unit for the mass of a car.",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "No. A gram is very light, so the number is huge (about 1,000,000 g). Use t (about 1 t) or kg.",
     "mistake": "Says yes: thinks the smallest unit is always the best one."

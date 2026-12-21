@@ -1,0 +1,82 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ },
+ "wedo-0": {
+  "goal": "We find: the rule for the hoops.",
+  "steps": [
+   "Read the hoops: all circles, all triangles.",
+   "Check the colors: red, blue, yellow. Not the same.",
+   "Check the shapes: each hoop has 1 shape.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "Each hoop has only 1 shape, but the colors are mixed, so the rule is shape.",
+  "say": [
+   "Each hoop has 1 shape.",
+   "The colors are mixed.",
+   "Circles and triangles.",
+   "The rule is shape."
+  ],
+  "answer": "The rule is shape: circles in one hoop, triangles in the other."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "So there are 4 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 4 stars."
+  ],
+  "answer": "There are 4 stars."
+ },
+ "youdo-8": {
+  "goal": "We find: how many in each group.",
+  "steps": [
+   "Count the green leaves: 1, 2, 3, 4.",
+   "Count the orange leaves: 1, 2, 3.",
+   "So there are 4 green leaves and 3 orange leaves."
+  ],
+  "why": "We counted each group by itself, from 1.",
+  "say": [
+   "Count each group.",
+   "Start at 1 each time.",
+   "4 green leaves and 3 orange leaves."
+  ],
+  "answer": "There are 4 green leaves and 3 orange leaves."
+ },
+ "youdo-7": {
+  "goal": "We decide: are the shapes sorted by color? True or False.",
+  "steps": [
+   "Look at the first hoop: all red.",
+   "Look at the second hoop: all blue.",
+   "Each hoop has 1 color.",
+   "So it is True. Circle True."
+  ],
+  "why": "Every shape in the first hoop is red and every shape in the second hoop is blue.",
+  "say": [
+   "Check every hoop.",
+   "Red in one, blue in one.",
+   "It is True."
+  ],
+  "answer": "True. The red shapes are in one hoop and the blue shapes in the other."
+ }
+}

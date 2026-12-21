@@ -1,0 +1,292 @@
+{
+ "warm-0": {
+  "goal": "We find: 90 − 30 = ?",
+  "steps": [
+   "90 is 9 tens. 30 is 3 tens.",
+   "Think 9 − 3 = 6.",
+   "6 tens is 60.",
+   "So 90 − 30 = 60."
+  ],
+  "why": "9 − 3 = 6, so 9 tens − 3 tens = 6 tens.",
+  "say": [
+   "90 is 9 tens.",
+   "30 is 3 tens.",
+   "9 − 3 = 6.",
+   "90 − 30 = 60."
+  ],
+  "answer": "90 − 30 = 60."
+ },
+ "pre-0": {
+  "goal": "We find: 100 − 40 = ?",
+  "steps": [
+   "100 is 10 tens. 40 is 4 tens.",
+   "Think 10 − 4 = 6.",
+   "6 tens is 60.",
+   "So 100 − 40 = 60."
+  ],
+  "why": "10 − 4 = 6, so 10 tens − 4 tens = 6 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "40 is 4 tens.",
+   "10 − 4 = 6.",
+   "100 − 40 = 60."
+  ],
+  "answer": "100 − 40 = 60."
+ },
+ "pre-1": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So QR 1 = 100 dh."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "QR 1 = 100 dh."
+ },
+ "warm-3": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "exit-0": {
+  "goal": "We find: QR 6 and 75 dh − QR 2 and 40 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 6 and 75 dh.",
+   "One part is QR 2 and 40 dh. The other part is what is left.",
+   "Subtract the riyals: QR 6 − QR 2 = QR 4.",
+   "Subtract the dirhams: 75 dh − 40 dh = 35 dh.",
+   "So what is left is QR 4 and 35 dh."
+  ],
+  "why": "We take riyals from riyals and dirhams from dirhams.",
+  "say": [
+   "Take away the riyals.",
+   "Take away the dirhams.",
+   "QR 4 and 35 dh."
+  ],
+  "answer": "QR 4 and 35 dh",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: QR 4 and 80 dh − QR 1 and 90 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 4 and 80 dh, Ali's money.",
+   "Ali spends QR 1 and 90 dh. That part is taken away.",
+   "Not enough dirhams. Exchange QR 1 for 100 dh: QR 3 and 180 dh.",
+   "Subtract the riyals: QR 3 − QR 1 = QR 2.",
+   "Subtract the dirhams: 180 dh − 90 dh = 90 dh.",
+   "So Ali has QR 2 and 90 dh left."
+  ],
+  "why": "There were not enough dirhams. QR 1 is 100 dh, and the exchange gives more dirhams.",
+  "say": [
+   "Not enough dirhams.",
+   "Exchange QR 1 for 100 dh.",
+   "Ali has QR 2 and 90 dh."
+  ],
+  "answer": "QR 2 and 90 dh"
+ },
+ "ido-0": {
+  "goal": "We find: QR 5 and 50 dh − QR 2 and 10 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 5 and 50 dh.",
+   "One part is QR 2 and 10 dh. The other part is what is left.",
+   "Subtract the riyals: QR 5 − QR 2 = QR 3.",
+   "Subtract the dirhams: 50 dh − 10 dh = 40 dh.",
+   "So what is left is QR 3 and 40 dh."
+  ],
+  "why": "We take riyals from riyals and dirhams from dirhams.",
+  "say": [
+   "Take away the riyals.",
+   "Take away the dirhams.",
+   "QR 3 and 40 dh."
+  ],
+  "answer": "QR 3 and 40 dh"
+ },
+ "ido-1": {
+  "goal": "We find: QR 6 and 20 dh − QR 2 and 50 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 6 and 20 dh.",
+   "One part is QR 2 and 50 dh. The other part is what is left.",
+   "Not enough dirhams. Exchange QR 1 for 100 dh: QR 5 and 120 dh.",
+   "Subtract the riyals: QR 5 − QR 2 = QR 3.",
+   "Subtract the dirhams: 120 dh − 50 dh = 70 dh.",
+   "So what is left is QR 3 and 70 dh."
+  ],
+  "why": "There were not enough dirhams. QR 1 is 100 dh, and the exchange gives more dirhams.",
+  "say": [
+   "Not enough dirhams.",
+   "Exchange QR 1 for 100 dh.",
+   "QR 3 and 70 dh."
+  ],
+  "answer": "QR 3 and 70 dh"
+ },
+ "ido-2": {
+  "goal": "We find: QR 5 − QR 3 and 65 dh = ?",
+  "steps": [
+   "Draw a number line from QR 3 and 65 dh to QR 5.",
+   "Jump from QR 3 and 65 dh to QR 4: 35 dh.",
+   "Jump from QR 4 to QR 5: QR 1.",
+   "So the jumps make QR 1 and 35 dh. That is the difference."
+  ],
+  "why": "The difference is the gap from the smaller amount up to the bigger one.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then notes to QR 5.",
+   "QR 1 and 35 dh."
+  ],
+  "answer": "QR 1 and 35 dh"
+ },
+ "pre-2": {
+  "goal": "We find: QR 7 − QR 3 = ?",
+  "steps": [
+   "Start at QR 7.",
+   "Take away 3 notes of QR 1.",
+   "So QR 7 − QR 3 = QR 4."
+  ],
+  "why": "7 riyals take away 3 riyals. We count what is left.",
+  "say": [
+   "Start at QR 7.",
+   "Take away 3.",
+   "QR 4."
+  ],
+  "answer": "QR 4"
+ },
+ "wedo-0": {
+  "goal": "We find: QR 8 − QR 5 and 75 dh = ?",
+  "steps": [
+   "Draw a number line. Write QR 8 at the end.",
+   "Jump back QR 5. QR 8 − QR 5 = QR 3.",
+   "QR 3 is QR 2 and 100 dh.",
+   "Jump back 75 dh more. 100 dh − 75 dh = 25 dh.",
+   "So you land on QR 2 and 25 dh."
+  ],
+  "why": "We take away the riyals, then the dirhams. QR 1 is 100 dh.",
+  "say": [
+   "Jump back QR 5.",
+   "Then jump back 75 dh.",
+   "QR 2 and 25 dh."
+  ],
+  "answer": "QR 2 and 25 dh"
+ },
+ "wedo-2": {
+  "goal": "We find: QR 3 and 50 dh − QR 1 and 60 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 3 and 50 dh.",
+   "One part is QR 1 and 60 dh. The other part is what is left.",
+   "Not enough dirhams. Exchange QR 1 for 100 dh: QR 2 and 150 dh.",
+   "Subtract the riyals: QR 2 − QR 1 = QR 1.",
+   "Subtract the dirhams: 150 dh − 60 dh = 90 dh.",
+   "So what is left is QR 1 and 90 dh."
+  ],
+  "why": "There were not enough dirhams. QR 1 is 100 dh, and the exchange gives more dirhams.",
+  "say": [
+   "Not enough dirhams.",
+   "Exchange QR 1 for 100 dh.",
+   "QR 1 and 90 dh."
+  ],
+  "answer": "QR 1 and 90 dh"
+ },
+ "youdo-0": {
+  "goal": "We find: QR 7 and 90 dh − QR 4 and 40 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 7 and 90 dh.",
+   "One part is QR 4 and 40 dh. The other part is what is left.",
+   "Subtract the riyals: QR 7 − QR 4 = QR 3.",
+   "Subtract the dirhams: 90 dh − 40 dh = 50 dh.",
+   "So what is left is QR 3 and 50 dh."
+  ],
+  "why": "We take riyals from riyals and dirhams from dirhams.",
+  "say": [
+   "Take away the riyals.",
+   "Take away the dirhams.",
+   "QR 3 and 50 dh."
+  ],
+  "answer": "QR 3 and 50 dh"
+ },
+ "youdo-2": {
+  "goal": "We find: 85 dh take away 37 dh.",
+  "steps": [
+   "Write 85 dh on top and 37 dh under it, ones under ones.",
+   "Ones: 5 take away 7? Not enough.",
+   "Exchange 1 ten for 10 ones: 15 − 7 = 8.",
+   "Tens: 7 − 3 = 4.",
+   "So the answer is 48 dh. 85 − 37 = 48."
+  ],
+  "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
+  "say": [
+   "5 take 7: not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "15 take 7 is 8.",
+   "85 take 37 is 48."
+  ],
+  "answer": "48 dh"
+ },
+ "youdo-6": {
+  "goal": "We find: the money Huda spends, then what is left of QR 10.",
+  "steps": [
+   "Draw a bar model. The whole is QR 10.",
+   "Riyals: QR 4 + QR 2 = QR 6. Dirhams: 50 dh + 25 dh = 75 dh.",
+   "Huda spends QR 6 and 75 dh.",
+   "Jump from QR 6 and 75 dh to QR 7: 25 dh.",
+   "Jump from QR 7 to QR 10: QR 3.",
+   "So the jumps make QR 3 and 25 dh. That is the money left."
+  ],
+  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "say": [
+   "Add the prices first.",
+   "Count up to QR 10.",
+   "QR 3 and 25 dh is left."
+  ],
+  "answer": "QR 3 and 25 dh"
+ },
+ "wedo-1": {
+  "goal": "We find: QR 4 and 80 dh − QR 2 and 65 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 4 and 80 dh, Omar's money.",
+   "The cap costs QR 2 and 65 dh. That part is taken away.",
+   "Subtract the riyals: QR 4 − QR 2 = QR 2.",
+   "Subtract the dirhams: 80 dh − 65 dh = 15 dh.",
+   "So Omar has QR 2 and 15 dh left."
+  ],
+  "why": "We take riyals from riyals and dirhams from dirhams.",
+  "say": [
+   "Take away the riyals.",
+   "Take away the dirhams.",
+   "Omar has QR 2 and 15 dh."
+  ],
+  "answer": "QR 2 and 15 dh",
+  "note": "The cap's price, QR 2 and 65 dh, is only on the card's price tag picture."
+ },
+ "youdo-4": {
+  "goal": "We find: QR 3 and 50 dh − QR 1 and 60 dh = ?",
+  "steps": [
+   "Draw a bar model. The whole is QR 3 and 50 dh.",
+   "One part is QR 1 and 60 dh. The other part is what is left.",
+   "Not enough dirhams. Exchange QR 1 for 100 dh: QR 2 and 150 dh.",
+   "Subtract the riyals: QR 2 − QR 1 = QR 1.",
+   "Subtract the dirhams: 150 dh − 60 dh = 90 dh.",
+   "So what is left is QR 1 and 90 dh. Circle QR 1 and 90 dh."
+  ],
+  "why": "There were not enough dirhams. QR 1 is 100 dh, and the exchange gives more dirhams.",
+  "say": [
+   "Not enough dirhams.",
+   "Exchange QR 1 for 100 dh.",
+   "Circle QR 1 and 90 dh."
+  ],
+  "answer": "QR 1 and 90 dh"
+ }
+}

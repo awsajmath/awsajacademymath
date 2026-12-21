@@ -1,0 +1,201 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is on the right. Circle it."
+  ],
+  "why": "The shape on the right is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "on the right."
+  ],
+  "answer": "The circle is on the right."
+ },
+ "pre-0": {
+  "goal": "We find: 6 − 2 = ?",
+  "steps": [
+   "Count the counters: 6.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "6 take away 2 leaves 4.",
+  "say": [
+   "6 take away 2.",
+   "Count the counters left.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ },
+ "exit-0": {
+  "goal": "We find: how many more cars Ali has than Mo.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 5 and 9.",
+   "Draw a Compare bar: 2 bars that start together. Ali: 9. Mo: 5. The extra piece of the long bar is the ? box.",
+   "Find the difference: 9 − 5.",
+   "So 9 − 5 = 4. Ali has 4 more cars."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 5 + 4 = 9.",
+  "say": [
+   "I find the extra piece.",
+   "9 − 5 = 4.",
+   "Ali has 4 more cars."
+  ],
+  "answer": "9 − 5 = 4. Ali has 4 more cars.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many fewer cookies Bilal has than Joud.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 8.",
+   "Draw a Compare bar: 2 bars that start together. Joud: 8. Bilal: 4. The extra piece of the long bar is the ? box.",
+   "Find the difference: 8 − 4.",
+   "So 8 − 4 = 4. Bilal has 4 fewer than Joud."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 4 + 4 = 8.",
+  "say": [
+   "I find the extra piece.",
+   "8 − 4 = 4.",
+   "Bilal has 4 fewer than Joud."
+  ],
+  "answer": "8 − 4 = 4. Bilal has 4 fewer than Joud."
+ },
+ "youdo-5": {
+  "goal": "We find: the difference between 15 and 12.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 15.",
+   "Draw a Compare bar: 2 bars that start together. Majid: 15. Tariq: 12. The extra piece of the long bar is the ? box.",
+   "Find the difference: 15 − 12.",
+   "So 15 − 12 = 3. The difference between 15 and 12 is 3."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 12 + 3 = 15.",
+  "say": [
+   "I find the extra piece.",
+   "15 − 12 = 3."
+  ],
+  "answer": "The difference between 15 and 12 is 3."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is smaller, 17 or 12.",
+  "steps": [
+   "Line up 17 dots and 12 dots, one under the other.",
+   "Match each dot with a partner.",
+   "5 of the 17 dots have no partner.",
+   "The 12 row runs out first. 12 is less than 17.",
+   "So 12 is the smaller number. Circle 12."
+  ],
+  "why": "The row that runs out first has fewer dots, so 12 is less.",
+  "say": [
+   "Match each dot.",
+   "12 runs out first.",
+   "12 is smaller than 17."
+  ],
+  "answer": "12 is smaller than 17. Circle 12."
+ },
+ "ido-0": {
+  "goal": "We find: how many more apples Fatima has.",
+  "steps": [
+   "Make a row of 5 for Fatima. Make a row of 3 for Mo.",
+   "Match each of Mo's 3 apples to one of Fatima's.",
+   "2 of Fatima's apples have no match.",
+   "So Fatima has 2 more than Mo. The difference is 2."
+  ],
+  "why": "The apples with no match show how many more Fatima has: 5 − 3 = 2.",
+  "say": [
+   "Match one to one.",
+   "2 have no match.",
+   "Fatima has 2 more."
+  ],
+  "answer": "Fatima has 2 more than Mo. The difference between 5 and 3 is 2."
+ },
+ "wedo-1": {
+  "goal": "We find: the difference between 7 and 4.",
+  "steps": [
+   "Line up 7 cubes and 4 cubes.",
+   "Match each of the 4 cubes to one of the 7.",
+   "3 cubes have no match.",
+   "So the difference is 3. 7 − 4 = 3."
+  ],
+  "why": "The cubes with no match show how many more 7 is than 4.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 7 and 4 is 3. 7 − 4 = 3."
+ },
+ "youdo-2": {
+  "goal": "We find: the difference between 6 and 3.",
+  "steps": [
+   "Line up 6 cubes and 3 cubes.",
+   "Match each of the 3 cubes to one of the 6.",
+   "3 cubes have no match.",
+   "So the difference is 3."
+  ],
+  "why": "The cubes with no match show how many more 6 is than 3.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 6 and 3 is 3."
+ },
+ "youdo-4": {
+  "goal": "We find: the difference between 10 and 7.",
+  "steps": [
+   "Line up 10 cubes and 7 cubes.",
+   "Match each of the 7 cubes to one of the 10.",
+   "3 cubes have no match.",
+   "So the difference is 3. 10 − 7 = 3."
+  ],
+  "why": "The cubes with no match show how many more 10 is than 7.",
+  "say": [
+   "Match one to one.",
+   "Count the cubes with no match.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 10 and 7 is 3. 10 − 7 = 3."
+ },
+ "wedo-3": {
+  "goal": "We find: how many marbles Khawla has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 2.",
+   "Draw a Compare bar. Hamad’s bar is 6. Khawla’s bar is 2 shorter. Khawla’s bar is the ? box.",
+   "Khawla has 2 fewer: 6 − 2.",
+   "So 6 − 2 = 4. Khawla has 4 marbles."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 2 + 4 = 6.",
+  "say": [
+   "A part is missing.",
+   "6 − 2 = 4.",
+   "Khawla has 4 marbles."
+  ],
+  "answer": "4. 6 − 2 = 4."
+ },
+ "youdo-6": {
+  "goal": "We find: how many marbles Khawla has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 12 and 4.",
+   "Draw a Compare bar. Hamad’s bar is 12. Khawla’s bar is 4 shorter. Khawla’s bar is the ? box.",
+   "Khawla has 4 fewer: 12 − 4.",
+   "So 12 − 4 = 8. Khawla has 8 marbles."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 4 + 8 = 12.",
+  "say": [
+   "A part is missing.",
+   "12 − 4 = 8.",
+   "Khawla has 8 marbles."
+  ],
+  "answer": "8. 12 − 4 = 8."
+ }
+}

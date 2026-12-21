@@ -24,5 +24,5 @@
   {"n": 22, "say": "Think about big or small.", "ask": "Does a spoon hold 1 liter?", "look_for": {"right": "b) a big bottle", "mistake": "Circles c) a bath: thinks 1 liter is a lot of water."}},
   {"n": 23, "say": "Check if the water is on a line or between.", "ask": "Is the water halfway between 30 and 40?", "look_for": {"right": "35 L (halfway between 30 and 40)", "mistake": "Writes 30 L, reading the line under."}},
   {"n": 24, "say": "Count in 10s.", "ask": "What comes after 20 in 10s?", "look_for": {"right": "30 L", "mistake": "Writes 3 L, counting the bottles."}},
-  {"n": 25, "say": "Check what each line is worth.", "ask": "What is each line worth?", "look_for": {"right": "False. Each line is worth 2 L, so the volume is 6 L.", "mistake": "Agrees with Kim that each line is 1 L."}}
+  {"n": 25, "say": "Check what each line is worth.", "ask": "What is each line worth?", "look_for": {"right": "False. Each line is worth 2 L, so the volume is 6 L.", "mistake": "Agrees with Khadija that each line is 1 L."}}
  ]}

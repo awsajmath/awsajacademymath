@@ -1,0 +1,161 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 6 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 6 is 2 and 4.",
+   "10 and 4 more is 14.",
+   "So 8 + 6 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "8 and 2 make 10.",
+   "6 is 2 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "8 + 6 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 20 + 30 = ?",
+  "steps": [
+   "20 is 2 tens. 30 is 3 tens.",
+   "Think 2 + 3 = 5.",
+   "5 tens is 50.",
+   "So 20 + 30 = 50."
+  ],
+  "why": "2 + 3 = 5, so 2 tens + 3 tens = 5 tens.",
+  "say": [
+   "20 is 2 tens.",
+   "30 is 3 tens.",
+   "2 + 3 = 5.",
+   "20 + 30 = 50."
+  ],
+  "answer": "20 + 30 = 50."
+ },
+ "warm-2": {
+  "goal": "We find: half of 12.",
+  "steps": [
+   "Draw a bar for 12 in 2 equal parts.",
+   "Share 12 into 2 equal parts. 6 in each part.",
+   "So half of 12 = 6."
+  ],
+  "why": "2 equal parts of 6 make 12.",
+  "say": [
+   "Share 12 into 2 parts.",
+   "6 in each part.",
+   "Half of 12 is 6."
+  ],
+  "answer": "Half of 12 = 6."
+ },
+ "pre-2": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "warm-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "pre-0": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 4 single marks.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 6, 7, 8, 9. There are 9 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 9 tally marks."
+  ],
+  "answer": "There are 9 tally marks."
+ },
+ "wedo-1": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find the tennis row. The key: 1 square = 1 child.",
+   "Look for squares in the tennis row. Are there any?",
+   "So there are no squares. 0 children chose tennis."
+  ],
+  "why": "No squares in the row means 0.",
+  "say": [
+   "Find the tennis row.",
+   "There are no squares.",
+   "0 children chose tennis."
+  ],
+  "answer": "0 children chose tennis.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how many flowers there are in total.",
+  "steps": [
+   "Look at every row. The key: 1 star = 1 flower.",
+   "Count the stars in each row.",
+   "Sunflower is 4, daisy is 3 and tulip is 5.",
+   "Add 2 numbers first. Then add the next one.",
+   "So 4 + 3 = 7 and 7 + 5 = 12. 4 + 3 + 5 = 12 flowers."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 12 flowers."
+  ],
+  "answer": "4 + 3 + 5 = 12 flowers."
+ },
+ "pre-1": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 is 3 + 3.",
+   "Count 3 dots, then 3 more.",
+   "Count on from 3: 4, 5, 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same again: 3 and 3 more.",
+  "say": [
+   "Double 3 is 3 + 3.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6."
+ },
+ "exit-1": {
+  "goal": "We find: how many circles show 8 votes.",
+  "steps": [
+   "The key says 1 circle = 1 vote.",
+   "Draw 1 circle for each vote.",
+   "Count up to 8.",
+   "So 8 votes need 8 circles."
+  ],
+  "why": "Each circle shows 1 vote, so we draw 1 circle for each vote.",
+  "say": [
+   "1 circle is 1 vote.",
+   "Count up to 8.",
+   "8 circles show 8 votes."
+  ],
+  "answer": "8 circles.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ }
+}

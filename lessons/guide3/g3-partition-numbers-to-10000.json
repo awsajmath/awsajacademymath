@@ -23,6 +23,6 @@
   {"n": 21, "say": "Find the column of each digit.", "ask": "Which column is the 3 in?", "look_for": {"right": "7,000, 30 and 9", "mistake": "Writes 300 for the 3: puts it in the wrong column."}},
   {"n": 22, "say": "Count the counters in each column.", "ask": "What is the number?", "look_for": {"right": "5,308 = 5,000 + 300 + 8", "mistake": "Writes 538: leaves out the 0."}},
   {"n": 23, "say": "Check each sum with the values.", "ask": "What is 4 + 2 + 8 + 5?", "look_for": {"right": "4,000 + 200 + 80 + 5 and 5 + 80 + 200 + 4,000", "mistake": "Circles 4 + 2 + 8 + 5: uses the digits, not their values."}},
-  {"n": 24, "say": "Tiny says 7,000 + 3 + 20 + 700 = 7,327.", "ask": "Where does the 700 go?", "look_for": {"right": "No: 700 is 7 hundreds, so the number is 7,723.", "mistake": "Agrees with Tiny: writes the parts in the order given."}},
+  {"n": 24, "say": "Joud says 7,000 + 3 + 20 + 700 = 7,327.", "ask": "Where does the 700 go?", "look_for": {"right": "No: 700 is 7 hundreds, so the number is 7,723.", "mistake": "Agrees with Joud: writes the parts in the order given."}},
   {"n": 25, "say": "In this problem we choose the number that equals 9,108.", "ask": "Which is equal to 9,108?", "look_for": {"right": "b) 9,000 + 100 + 8", "mistake": "Chooses a) (80). Note it for tomorrow. This shows Value of each digit with a 0 ten."}}
  ]}

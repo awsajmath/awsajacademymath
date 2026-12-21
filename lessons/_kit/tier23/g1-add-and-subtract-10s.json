@@ -16,9 +16,9 @@
   "01dc3a5090": "Smaller: 23 + 20 first (2 jumps). Then 23 + 50.",
   "7aa3f4e1ae": "Fewer: do 90 − 60 only, with 9 − 6 = 3 first. Then 75 − 30.",
   "553a2de3dd": "Fewer: do 31 + 20 only, with 3 + 2 = 5 first. Then 17 + 50.",
-  "a089380144": "Fewer: do step 1 only (4 packs and 2 more packs). Then the second step.",
+  "4f171a4cca": "Fewer: do step 1 only (4 packs and 2 more packs). Then the second step.",
   "7e8e9dd755": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "150a893448": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
+  "e1e65a9cc0": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
   "fcd9629c53": "Fewer: do the first one only (triangle + square). Write 30 and 40 under the shapes.",
   "15abc5387f": "Give the first step: 77 − 20 = 57 is written. Student finds 37 + 20 and compares.",
   "2adaf05372": "Smaller: 23 + 20 first (2 jumps). Then 23 + 50."

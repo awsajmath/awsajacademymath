@@ -14,7 +14,7 @@
   "825ecdb1a9": "Close to the top, / but not at the top, / is *nearly full*. | The glass is / [nearly full].",
   "b87af5a5f9": "The jug can hold more. / It has a greater *capacity*. | I circle [B], / the jug.",
   "d18e104288": "A little water / at the bottom / is *nearly empty*. | The glass is / [nearly empty].",
-  "dd6d20c33e": "Both are close / to the top, / so both are *nearly full*. | It is [false].",
+  "5352a529bd": "Both are close / to the top, / so both are *nearly full*. | It is [false].",
   "57f3043ceb": "*Nearly full* is / close to the top, / with a small gap. | I draw the water / [close to the top].",
   "018eeffbc7": "The bucket / *holds more*. | I circle [A], / the bucket.",
   "2254d6ce71": "Nothing inside / is *empty*. | The glass is [empty].",
@@ -22,7 +22,7 @@
   "d585011af2": "Close to the top / is *nearly full*. | The jug is / [nearly full].",
   "fa35bf2b89": "The bucket / *holds the most*. | I circle [B], / the bucket.",
   "2f2732b000": "A little water / at the bottom / is *nearly empty*. | I circle [B].",
-  "7a8e4daf09": "A big jug / can be *empty*. / I look inside. | The glass has [more water]. / It is [false].",
+  "bc06abbab2": "A big jug / can be *empty*. / I look inside. | The glass has [more water]. / It is [false].",
   "c04392bf54": "*Nearly empty* is / a little water / at the bottom. | I draw [a little water] / at the bottom.",
   "5772c96276": "Water to the top / is *full*. | I circle [A] / and [C].",
   "b1570cbb4b": "Close to the top / is *nearly full*. | I circle [B]."

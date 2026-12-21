@@ -1,0 +1,338 @@
+{
+ "warm-3": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape on the right has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is on the right. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is on the right."
+  ],
+  "answer": "The square is on the right."
+ },
+ "warm-1": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 9 balls."
+  ],
+  "answer": "There are 9 balls."
+ },
+ "pre-0": {
+  "goal": "We decide: which tower is tall?",
+  "steps": [
+   "They stand on the same floor.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "Tall means it goes high up. B has 7 cubes.",
+  "say": [
+   "Tall means it goes high up.",
+   "B is taller."
+  ],
+  "answer": "B is taller."
+ },
+ "pre-1": {
+  "goal": "We decide: which ribbon is long?",
+  "steps": [
+   "They start at the same line.",
+   "B goes further.",
+   "So circle B. It is longer."
+  ],
+  "why": "Long means it goes far.",
+  "say": [
+   "Long means it goes far.",
+   "B is longer."
+  ],
+  "answer": "B is longer."
+ },
+ "ido-0": {
+  "goal": "We decide: is the pen longer or shorter than the pencil?",
+  "steps": [
+   "The pen and the pencil start at the same line.",
+   "Put your finger on the end of each one.",
+   "The pen goes further.",
+   "So circle longer. The pen is longer than the pencil."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "The pen is longer than the pencil."
+ },
+ "ido-1": {
+  "goal": "We decide: who is taller, Sara or Mo?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "Sara reaches higher.",
+   "So circle Sara. Sara is taller."
+  ],
+  "why": "On the same floor, the one whose head is higher is taller. Mo is shorter.",
+  "say": [
+   "Same floor.",
+   "Higher is taller."
+  ],
+  "answer": "Sara is taller. Mo is shorter."
+ },
+ "wedo-0": {
+  "goal": "We decide: which train is longer?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A goes further.",
+   "So circle A. It is longer."
+  ],
+  "why": "From the same start, the train that goes further is longer. A has 7 cubes.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "A is longer."
+ },
+ "wedo-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Same line.",
+   "Higher is taller."
+  ],
+  "answer": "B is taller."
+ },
+ "wedo-3": {
+  "goal": "We decide: is A longer or shorter than B?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A goes further.",
+   "So circle longer. A is longer than B."
+  ],
+  "why": "If A is longer than B, then B is shorter than A.",
+  "say": [
+   "If A is longer,",
+   "then B is shorter."
+  ],
+  "answer": "A is longer than B."
+ },
+ "youdo-0": {
+  "goal": "We decide: which flower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B reaches higher.",
+   "So circle B. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller.",
+  "say": [
+   "Same line.",
+   "Higher is taller."
+  ],
+  "answer": "B is taller."
+ },
+ "youdo-1": {
+  "goal": "We decide: which tree is shorter?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "B has the lower top.",
+   "So circle B. It is shorter."
+  ],
+  "why": "On the same floor, the one with the lower top is shorter.",
+  "say": [
+   "Not as high is shorter.",
+   "B is shorter."
+  ],
+  "answer": "B is shorter."
+ },
+ "youdo-2": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "B goes further.",
+   "So circle B. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "B is longer."
+ },
+ "youdo-4": {
+  "goal": "We decide: is A longer or shorter than B?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "A stops first. B goes further.",
+   "So circle shorter. A is shorter than B."
+  ],
+  "why": "B goes further, so A is shorter than B and B is longer than A.",
+  "say": [
+   "B goes further.",
+   "A is shorter."
+  ],
+  "answer": "A is shorter than B."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is taller, Ali or the tree?",
+  "steps": [
+   "They stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "The tree reaches higher.",
+   "So circle the tree. It is taller."
+  ],
+  "why": "On the same ground, the one that reaches higher is taller.",
+  "say": [
+   "Same ground.",
+   "Higher is taller."
+  ],
+  "answer": "The tree is taller."
+ },
+ "exit-1": {
+  "goal": "We decide: is the crayon longer or shorter than the pencil?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "The crayon stops first.",
+   "So circle shorter. The crayon is shorter than the pencil."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Same start.",
+   "The crayon stops first."
+  ],
+  "answer": "The crayon is shorter than the pencil."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim correct that A is longer?",
+  "steps": [
+   "The ribbons do not start at the same line.",
+   "Line them up at the same start first.",
+   "Now look at the ends. B goes further.",
+   "So circle No. B is longer."
+  ],
+  "why": "We must line them up first. Then the one that goes further is longer.",
+  "say": [
+   "I line up the starts first.",
+   "B is longer."
+  ],
+  "answer": "No. Lined up, B goes further, so B is longer."
+ },
+ "youdo-3": {
+  "goal": "We find: all the words for the elephant.",
+  "steps": [
+   "Look at the elephant.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "Is it long? Yes.",
+   "So circle heavy, large and long."
+  ],
+  "why": "More than 1 word can fit. Next to a butterfly, an elephant is heavy, large and long.",
+  "say": [
+   "More than 1 word can fit.",
+   "The elephant is heavy, large and long."
+  ],
+  "answer": "The elephant is heavy, large and long."
+ },
+ "exit-0": {
+  "goal": "We find: all the words for the butterfly.",
+  "steps": [
+   "Look at the butterfly.",
+   "Is it light? Yes.",
+   "Is it small? Yes.",
+   "Is it short? Yes.",
+   "So circle light, small and short."
+  ],
+  "why": "More than 1 word can fit. Next to an elephant, a butterfly is light, small and short.",
+  "say": [
+   "More than 1 word can fit.",
+   "The butterfly is light, small and short."
+  ],
+  "answer": "The butterfly is light, small and short.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "The pencils do not start at the same line.",
+   "B starts further along, so it only looks longer.",
+   "Line them up at the same start. A goes further.",
+   "So A is longer."
+  ],
+  "why": "Lined up from the same start, A goes further.",
+  "say": [
+   "I line up the starts first.",
+   "A is longer."
+  ],
+  "answer": "A is longer."
+ },
+ "youdo-7": {
+  "goal": "We find: a ribbon that is longer than this ribbon.",
+  "steps": [
+   "Put your pencil on the start line.",
+   "Draw along, past the end of the first ribbon.",
+   "Check: does it go further?",
+   "So the new ribbon is longer. It goes further from the same start."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Same start.",
+   "Further is longer."
+  ],
+  "answer": "Any ribbon from the start line that goes further than the first one is longer.",
+  "note": "Answers vary: any ribbon from the start line that goes further is right."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 8 or 5.",
+  "steps": [
+   "Line up 8 dots and 5 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 8 dots have no partner.",
+   "8 is more than 5.",
+   "So 8 is greater. Circle 8."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "8 is greater."
+  ],
+  "answer": "8 is greater than 5. Circle 8."
+ }
+}

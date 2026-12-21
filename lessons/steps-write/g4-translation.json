@@ -1,0 +1,286 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of a regular hexagon. 6 × 4 cm = ?",
+  "steps": [
+   "A regular hexagon has 6 equal sides of 4 cm.",
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "So 6 × 4 cm = 24 cm."
+  ],
+  "why": "6 sides of 4 cm make 24 cm.",
+  "say": [
+   "6 sides of 4 cm.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "6 × 4 cm = 24 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the shape after it moves 5 squares right and 3 squares down.",
+  "steps": [
+   "Put a dot on each vertex of the shape.",
+   "Move one vertex: count 5 squares right, then 3 squares down. Mark it.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new shape is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the shape does not change.",
+  "say": [
+   "Every vertex moves the same.",
+   "5 squares right,",
+   "then 3 squares down."
+  ],
+  "answer": "The same shape, with every vertex moved 5 squares right and 3 squares down.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 3 squares right.",
+   "Then count the squares up or down: 4 squares down.",
+   "So A to B is 3 squares right and 4 squares down."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "3 squares right,",
+   "4 squares down."
+  ],
+  "answer": "3 squares right; 4 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the square after it moves 3 squares right.",
+  "steps": [
+   "Put a dot on each vertex of the square.",
+   "Move one vertex: count 3 squares right. Mark the new vertex.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new square is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the square does not change.",
+  "say": [
+   "Every vertex moves 3 right.",
+   "Same size.",
+   "The square moves 3 right."
+  ],
+  "answer": "The same square, 3 squares to the right."
+ },
+ "ido-2": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right: 4 squares right.",
+   "Then count the squares down: 2 squares down.",
+   "So A to B is 4 squares right and 2 squares down."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "4 squares right,",
+   "2 squares down."
+  ],
+  "answer": "4 squares right and 2 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many squares it is from A to B.",
+  "steps": [
+   "Start at A. Count the squares until you reach B.",
+   "Count the jumps, not the dots: 1, 2, 3, 4, 5.",
+   "So B is 5 squares from A."
+  ],
+  "why": "Each jump across the grid line is 1 square.",
+  "say": [
+   "I count the jumps,",
+   "not the dots.",
+   "B is 5 squares from A."
+  ],
+  "answer": "5",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: where A is after it moves 3 squares down.",
+  "steps": [
+   "Start at A. Count 3 squares down, along the dashed line.",
+   "Count the jumps: 1, 2, 3.",
+   "So mark the new point 3 squares below A."
+  ],
+  "why": "Each jump down the grid line is 1 square.",
+  "say": [
+   "I count 3 jumps down.",
+   "A moves 3 squares down."
+  ],
+  "answer": "The point 3 squares below A."
+ },
+ "wedo-0": {
+  "goal": "We find: the triangle after it moves 5 squares left.",
+  "steps": [
+   "Put a dot on each vertex of the triangle.",
+   "Move one vertex: count 5 squares left. Mark the new vertex.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new triangle is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the triangle does not change.",
+  "say": [
+   "Every vertex moves 5 left.",
+   "Same size, same way."
+  ],
+  "answer": "Each vertex moves 5 squares left."
+ },
+ "wedo-1": {
+  "goal": "We find: the rectangle after it moves 2 squares right and 3 squares down.",
+  "steps": [
+   "Put a dot on each vertex of the rectangle.",
+   "Move one vertex: count 2 squares right, then 3 squares down. Mark it.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new rectangle is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the rectangle does not change.",
+  "say": [
+   "Every vertex moves the same.",
+   "2 squares right,",
+   "then 3 squares down."
+  ],
+  "answer": "The same rectangle, 2 squares right and 3 squares down."
+ },
+ "wedo-2": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 3 squares left.",
+   "Then count the squares up or down: 1 square up.",
+   "So A to B is 3 squares left and 1 square up."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "3 squares left,",
+   "1 square up."
+  ],
+  "answer": "3 squares left; 1 square up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: where the point is after 3 squares right and 1 square down.",
+  "steps": [
+   "Start at A. Count 3 squares right, along the dashed line.",
+   "From there, count 1 square down.",
+   "So mark the new point: 3 right and 1 down from A."
+  ],
+  "why": "We go across first, then down, from the same start.",
+  "say": [
+   "Across first, then down.",
+   "3 right, 1 down."
+  ],
+  "answer": "The point 3 squares right and 1 square down from A."
+ },
+ "youdo-1": {
+  "goal": "We find: the square after it moves 4 squares left.",
+  "steps": [
+   "Put a dot on each vertex of the square.",
+   "Move one vertex: count 4 squares left. Mark the new vertex.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new square is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the square does not change.",
+  "say": [
+   "Every vertex moves 4 left.",
+   "Tick each vertex."
+  ],
+  "answer": "Each vertex moves 4 squares left."
+ },
+ "youdo-2": {
+  "goal": "We find: how many squares A moves right to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right until you reach that vertex: 5.",
+   "So A moves 5 squares right to B."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "Count from the same vertex.",
+   "5 squares right."
+  ],
+  "answer": "5 squares",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the triangle after it moves 3 squares right and 2 squares up.",
+  "steps": [
+   "Put a dot on each vertex of the triangle.",
+   "Move one vertex: count 3 squares right, then 2 squares up. Mark it.",
+   "Do the same for each vertex. Count from the old vertex each time.",
+   "So join the new vertices. The new triangle is the same size and faces the same way."
+  ],
+  "why": "A translation is a slide: every vertex moves the same way, so the triangle does not change.",
+  "say": [
+   "Same move for every vertex.",
+   "3 squares right,",
+   "then 2 squares up."
+  ],
+  "answer": "Each vertex moves 3 squares right and 2 squares up."
+ },
+ "youdo-4": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 2 squares left.",
+   "Then count the squares up or down: 3 squares down.",
+   "So A to B is 2 squares left and 3 squares down."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "2 squares left,",
+   "3 squares down."
+  ],
+  "answer": "2 squares left; 3 squares down",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 456 + 378 = .",
+  "steps": [
+   "Write 456 over 378, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 5 + 7 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 456 + 378 = 834."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "456 + 378 = 834."
+  ],
+  "answer": "456 + 378 = 834."
+ },
+ "ido-0": {
+  "goal": "We find: where the point lands after the move.",
+  "steps": [
+   "Start at A. Count 4 squares right, along the dashed line.",
+   "From there, count 2 squares up.",
+   "So mark the new point: 4 right and 2 up from A."
+  ],
+  "why": "A translation slides the point: we count the squares right, then up.",
+  "say": [
+   "4 squares right.",
+   "Then 2 squares up.",
+   "Mark the point."
+  ],
+  "answer": "the point at 4 right, 2 up from A"
+ }
+}

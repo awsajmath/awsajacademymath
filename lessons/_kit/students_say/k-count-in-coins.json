@@ -18,7 +18,7 @@
   "2520886371": "The *value* is 5, / so I count in 5s. | 5, 10, 15, 20. / The total is [20] dirhams.",
   "9be27757aa": "The *value* is 10, / so I count in 10s. | 10, 20, 30, 40, 50. / The total is [50] dirhams.",
   "87bc5a3866": "I find each *total*, / then compare. | 10, [20]. / 5, 10, [15]. / [20 dirhams] is more.",
-  "b96798b546": "The *value* is 5, / so I count in 5s. / Not 1 each. | 6 coins is [30] dirhams, / not 6. / I circle [No].",
+  "cb67132afb": "The *value* is 5, / so I count in 5s. / Not 1 each. | 6 coins is [30] dirhams, / not 6. / I circle [No].",
   "26ed9e0d14": "*Fewer coins* / can be more money. | Two 5 dh coins: 5, [10]. / Four 1 dh coins: [4]. / [10 dirhams] is more."
  }
 }

@@ -4,7 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). WRM counts the point of a cone 
 vertices than a cone"; the cone matches "fewer than 5 vertices"), and a sphere and a cylinder have 0.
 Pictures: solids drawn from real 3D points (cube, cuboid, pyramids, prisms, including pentagonal and hexagonal prisms
 drawn here), visible faces shaded, hidden edges dashed, and orange "sticker" dots on the vertices (hidden ones paler),
-like Ron's stickers on the WRM slide. Helpers here are reused by G1_Sort_3D_shapes."""
+like Rashid's stickers on the WRM slide. Helpers here are reused by G1_Sort_3D_shapes."""
 import math
 import re
 import svg
@@ -223,12 +223,12 @@ L = dict(
              notes="Pass round a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
     ],
     wedo=[
-        dict(prompt="Ron says: “A cube has 7 vertices.” Is Ron right?", svg=mh(vsolid("cube", 160, "green", dots="visible"), 26),
-             work=yes_no() + verts("cube"), a="No. Ron only counted the vertices he can see. A cube has 8 vertices.",
-             notes="ASK: 'Is Ron right?' Count Ron's dots: 7. Hand out real cubes. Turn one round: one vertex is at the back. SAY: 'Ron only counted the vertices he can see. A cube has 8 vertices.'"),
-        dict(prompt="Tiny says: “A cuboid has 8 vertices, like a cube.” Is Tiny right?", svg=mh(vsolid("cuboid", 180, "blue", dots=True), 26),
+        dict(prompt="Rashid says: “A cube has 7 vertices.” Is Rashid right?", svg=mh(vsolid("cube", 160, "green", dots="visible"), 26),
+             work=yes_no() + verts("cube"), a="No. Rashid only counted the vertices he can see. A cube has 8 vertices.",
+             notes="ASK: 'Is Rashid right?' Count Rashid's dots: 7. Hand out real cubes. Turn one round: one vertex is at the back. SAY: 'Rashid only counted the vertices he can see. A cube has 8 vertices.'"),
+        dict(prompt="Esraa says: “A cuboid has 8 vertices, like a cube.” Is Esraa right?", svg=mh(vsolid("cuboid", 180, "blue", dots=True), 26),
              work=yes_no() + verts("cuboid"), a="Yes. A cuboid has 8 vertices: 4 on the top and 4 on the bottom, like a cube.",
-             notes="Partners: A touches each vertex of a box, B counts. ASK: 'How does Tiny know?' A cube and a cuboid have the same parts: 4 vertices on the top and 4 on the bottom. Faces 6, edges 12, vertices 8."),
+             notes="Partners: A touches each vertex of a box, B counts. ASK: 'How does Esraa know?' A cube and a cuboid have the same parts: 4 vertices on the top and 4 on the bottom. Faces 6, edges 12, vertices 8."),
         dict(prompt="How many vertices does a cone have?", svg=mh(vsolid("cone", 160, "green", dots=True), 26), work=choices([0, 1, 2]), a="1 (the point at the top)",
              notes="Feel a real cone. ASK: 'Where is the point?' SAY: 'The point at the top is a vertex. A cone has 1 vertex.' The bottom edge is curved and has no corner."),
         dict(prompt="These shapes are in order, fewest vertices first. Circle the shape in the wrong place.", wide=True,
@@ -249,7 +249,7 @@ L = dict(
              work=mf("A cube has ___ vertices than a sphere."), a="A cube has more vertices than a sphere (8 and 0)."),
         dict(stars=2, prompt="Choose a word. Complete the sentence.", svg=mh(vsolids(["sphere", "cone"], 120, ["red", "green"], letters=False, names=True), 26),
              work=mf("A sphere has ___ vertices than a cone."), a="A sphere has fewer vertices than a cone (0 and 1)."),
-        dict(stars=3, prompt="Dora says: “A hexagonal prism has 11 vertices.” Is Dora right?", svg=mh(vsolid("hexprism", 160, "teal"), 26),
+        dict(stars=3, prompt="Dana says: “A hexagonal prism has 11 vertices.” Is Dana right?", svg=mh(vsolid("hexprism", 160, "teal"), 26),
              work=yes_no() + verts("hexagonal prism"), a="No. 6 vertices on the top and 6 on the bottom: 12 vertices."),
         dict(stars=3, wide=True, prompt="Circle the shapes with fewer than 5 vertices.", svg=mh(vsolids(["cone", "cube", "tetra", "prism"], 120, ["purple", "green", "orange", "blue"]), 26),
              work=choices(["A", "B", "C", "D"]), a="A (cone, 1) and C (triangle-based pyramid, 4)"),
@@ -267,7 +267,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1--9p-U035OW3_mqTuTza7LnGg_0Y7
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A vertex is a corner point where edges meet. We mark each vertex as we count it, so we count every one once: “A ___ has ___ vertices.”</p>
 <div class="dnm"><b>Do not miss:</b> the vertex at the back (a cube has 8, not 7). A sphere and a cylinder have 0 vertices. The point of a cone is 1 vertex.</div>
-<h4>Key model</h4><p>A real solid with a sticker on each vertex as it is counted (Ron's stickers), turned round to find the hidden one.</p>
+<h4>Key model</h4><p>A real solid with a sticker on each vertex as it is counted (Rashid's stickers), turned round to find the hidden one.</p>
 <h4>Avoid</h4><p>Counting from a flat picture with no solid to check. Mixing up vertex, edge and face.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Add facts, sides of a 2D shape, tens and ones, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the faces of a cube: 6.</li><li>Name a cylinder.</li><li>Count the vertices of a triangle: 3.</li></ul>
@@ -278,9 +278,9 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Point to a vertex, an edge and a face on one cube.</li><li>Count a cube's vertices with stickers: 4 on the top, 4 on the bottom.</li><li>Count a triangular prism: 3 at the front, 3 at the back.</li><li>Sphere and cylinder: no corner points, 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says 7 for a cube:</b> “Turn the cube. Find the vertex at the back.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A puts a sticker on each vertex, partner B counts and says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Counts only the vertices in the picture (Ron: 7):</b> hand them a real cube.</li><li><b>Counts edges or faces:</b> “A vertex is a point. Edges are lines. Faces are flat.”</li><li><b>Cone has 0:</b> “Feel the point at the top. That is 1 vertex.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Counts only the vertices in the picture (Rashid: 7):</b> hand them a real cube.</li><li><b>Counts edges or faces:</b> “A vertex is a point. Edges are lines. Faces are flat.”</li><li><b>Cone has 0:</b> “Feel the point at the top. That is 1 vertex.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids and stickers on every table. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: count the vertices of a pyramid, a cuboid and a cylinder. Leave ordering, more or fewer, Dora and “fewer than 5” until counting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count the vertices of a pyramid, a cuboid and a cylinder. Leave ordering, more or fewer, Dana and “fewer than 5” until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A square-based pyramid has 5 vertices. Shows: counts with a system and uses the stem.</li><li>A cylinder has fewer vertices than a cube (0 and 8). Shows: reasons with 0 and compares.</li></ul>
 <h4>Show call</h4><p>Hold up a real cube and a sphere. “How many vertices? How do you know?” (Cube 8: 4 on the top and 4 on the bottom. Sphere 0: no corner points.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -331,16 +331,16 @@ for p, g in zip(L["ido"], [
         watch="Counting the cylinder's 2 curved edges as vertices. Response: “An edge is a line. A vertex is a point.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we check Ron's count of the vertices of a cube.",
-        steps=["Count Ron's dots: 7.", "Turn a real cube.", "Find the vertex at the back.", "Say: “A cube has 8 vertices.”"],
+    _gd(intro="In this problem we check Rashid's count of the vertices of a cube.",
+        steps=["Count Rashid's dots: 7.", "Turn a real cube.", "Find the vertex at the back.", "Say: “A cube has 8 vertices.”"],
         tools=[S3("cube")],
-        point="A picture hides a vertex: a cube has 8.", say="“Is Ron right? Count on a real cube.”", student="“Ron is not right. A cube has 8 vertices.”",
+        point="A picture hides a vertex: a cube has 8.", say="“Is Rashid right? Count on a real cube.”", student="“Rashid is not right. A cube has 8 vertices.”",
         ell="Teach “hidden” = at the back, we can not see it.", tier2="Real cube with stickers on all 8 vertices.",
-        watch="Agreeing with Ron. Response: “Turn the cube. Is there a vertex at the back?”", reveals="Whether students count the hidden vertex."),
-    _gd(intro="In this problem we check Tiny: a cuboid has 8 vertices like a cube.",
-        steps=["Count the top vertices: 4.", "Count the bottom vertices: 4.", "4 and 4 make 8.", "Say: “Tiny is right.”"],
+        watch="Agreeing with Rashid. Response: “Turn the cube. Is there a vertex at the back?”", reveals="Whether students count the hidden vertex."),
+    _gd(intro="In this problem we check Esraa: a cuboid has 8 vertices like a cube.",
+        steps=["Count the top vertices: 4.", "Count the bottom vertices: 4.", "4 and 4 make 8.", "Say: “Esraa is right.”"],
         tools=[S3("cuboid")],
-        point="A cuboid and a cube have the same number of vertices: 8.", say="“How does Tiny know?”", student="“Tiny is right. A cuboid has 8 vertices.”",
+        point="A cuboid and a cube have the same number of vertices: 8.", say="“How does Esraa know?”", student="“Esraa is right. A cuboid has 8 vertices.”",
         ell="Frame: “A cuboid has ___ vertices, like a cube.”", tier2="Hold a real box and a cube side by side; count both.",
         watch="Saying no because the cuboid is longer. Response: “Longer, but count the vertices. Still 8.”"),
     _gd(intro="In this problem we count the vertices of a cone.",
@@ -388,11 +388,11 @@ for p, g in zip(L["youdo"], [
         point="★★ 0 is fewer than 1: the cone's point is a vertex.", tell="“Does the cone have a point?”",
         ell="Frame: “A sphere has ___ vertices than a cone.”", tier2="Feel the point of a real cone.",
         watch="Thinking both have 0. Response: “Touch the cone's point. 1 vertex.”"),
-    _gd(intro="In this problem we check Dora's count for a hexagonal prism.", steps=["Count the top: 6.", "Count the bottom: 6.", "6 and 6 make 12.", "Say: “Dora is not right.”"],
+    _gd(intro="In this problem we check Dana's count for a hexagonal prism.", steps=["Count the top: 6.", "Count the bottom: 6.", "6 and 6 make 12.", "Say: “Dana is not right.”"],
         tools=[S3("hexagonal prism")],
         point="★★★ A hexagonal prism has 6 vertices on the top and 6 on the bottom: 12.", tell="“Count the top and the bottom.”",
-        ell="Frame: “Dora is not right. It has ___ vertices.”", tier2="Count the top hexagon, then count the bottom on a real prism.",
-        watch="Agreeing with Dora. Response: “How many at the top? How many at the bottom?”", reveals="Counts with a system, not a guess. Skip if overloaded."),
+        ell="Frame: “Dana is not right. It has ___ vertices.”", tier2="Count the top hexagon, then count the bottom on a real prism.",
+        watch="Agreeing with Dana. Response: “How many at the top? How many at the bottom?”", reveals="Counts with a system, not a guess. Skip if overloaded."),
     _gd(intro="In this problem we find the shapes with fewer than 5 vertices.", steps=["Count each shape's vertices.", "Write the number under it.", "Is it fewer than 5?", "Circle those letters."],
         tools=[S3s("cone", "cube", "triangular pyramid", "triangular prism")],
         point="★★★ Fewer than 5 means 0, 1, 2, 3 or 4: the cone (1) and the triangle-based pyramid (4).", tell="“There is more than 1 answer.”",
@@ -410,7 +410,7 @@ for p, g in zip(L["exit"], [
         tier2="Allow real shapes.", watch="Writing “more”. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
-# keep Ron and the cone on the sheet; the renderer may move the last We Do problems to Extra Practice
+# keep Rashid and the cone on the sheet; the renderer may move the last We Do problems to Extra Practice
 L["wedo"] = [L["wedo"][i] for i in (0, 2, 3, 1)]
 
 L["student_intro"] = "In this lesson we will count the vertices on 3D shapes. We will mark each vertex so we count it once."
@@ -454,7 +454,7 @@ add_support(L, {
     ],
     "wedo": [
         S(["Put a sticky dot on each vertex of a cube you can see: 7.", "Turn it round: 1 more at the back.", "Count: 8."], ["Draw the cube with a dashed back corner.", "Dot it: 8."],
-          "“Ron counted only what he can see. 8 vertices.”", [S3("cube"), {"k": "counters", "n": 8, "rows": 4}]),
+          "“Rashid counted only what he can see. 8 vertices.”", [S3("cube"), {"k": "counters", "n": 8, "rows": 4}]),
         S(["Feel a real cone.", "Put a sticky dot on the point.", "Run a finger round the curved edge: no corner."], ["Draw the cone.", "Dot the point."], "“1 vertex: the point at the top.”",
           [S3("cone")]),
         S(["Put stickers on the vertices of each real solid.", "Write the number on a card: 0, 8, 5, 6.", "Move the cards into order."], ["Write 0, 8, 5, 6 under the shapes.", "Circle the number out of order."],
@@ -608,10 +608,10 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'sphere ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}, {'prompt': 'cylinder ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 0 and 0 (or holds up the cards): sphere 0 · cylinder 0', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cylinder']}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ron right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Ron only counted the vertices he can see. A cube has 8 vertices.', tool={'k': 'shapes3d', 'shape': 'cube', 'show': ['vertices']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Rashid only counted the vertices he can see. A cube has 8 vertices.', tool={'k': 'shapes3d', 'shape': 'cube', 'show': ['vertices']}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[0, 1, 2], answer=1, correct_when='Points to or taps 1: 1 (the point at the top)', tool={'k': 'shapes3d', 'shape': 'cone', 'show': ['vertices']}),
         dict(mode='point', prompt='Point to the shape in the wrong place.', at=2, correct_when='Points to B, the cube. Sphere 0, cube 8, pyramid 5, prism 6. The cube (8) goes last.', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'square pyramid', 'triangular prism']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. A cuboid has 8 vertices: 4 on the top and 4 on the bottom, like a cube.', tool={'k': 'shapes3d', 'shape': 'cuboid', 'show': ['vertices']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Esraa right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. A cuboid has 8 vertices: 4 on the top and 4 on the bottom, like a cube.', tool={'k': 'shapes3d', 'shape': 'cuboid', 'show': ['vertices']}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many vertices on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A triangle-based pyramid has 4 vertices.', tool={'k': 'shapes3d', 'shape': 'triangular pyramid', 'show': ['vertices']}),
@@ -620,7 +620,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'D', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the fourth one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'B', 'card': 'word'}], correct_when='Says 4, 6, 8 and 10 (or holds up the cards): D (4), C (6), A (8), B (10)', tool={'k': 'shapes3d', 'shapes': ['cube', 'triangular prism', 'triangular pyramid']}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['more', 'fewer'], answer='more', correct_when='Shows more: A cube has more vertices than a sphere (8 and 0).', tool={'k': 'shapes3d', 'shapes': ['cube', 'sphere']}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['more', 'fewer'], answer='fewer', correct_when='Shows fewer: A sphere has fewer vertices than a cone (0 and 1).', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cone']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dora right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 vertices on the top and 6 on the bottom: 12 vertices.', tool={'k': 'shapes3d', 'shape': 'hexagonal prism', 'show': ['vertices']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dana right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 vertices on the top and 6 on the bottom: 12 vertices.', tool={'k': 'shapes3d', 'shape': 'hexagonal prism', 'show': ['vertices']}),
         dict(mode='point', prompt='Point to the shapes with fewer than 5 vertices.', correct_when='Points to A (cone, 1) and C (triangle-based pyramid, 4)', tool={'k': 'shapes3d', 'shapes': ['cone', 'cube', 'triangular pyramid', 'triangular prism']}),
     ],
     "exit": [

@@ -1,0 +1,444 @@
+{
+ "pre-0": {
+  "goal": "We find: 3 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 6 ones from 30.",
+   "So 3 tens is 30. 6 more ones: 36."
+  ],
+  "why": "3 tens is 30. 6 more ones make 36.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "3 tens and 6 ones is 36."
+ },
+ "warm-1": {
+  "goal": "We decide: which shape is cut into 2 equal parts?",
+  "steps": [
+   "Number the parts of each shape.",
+   "Look at the 2 parts. Are they the same size?",
+   "The first shape: yes, the 2 parts are the same size.",
+   "The other shapes: the parts are not the same size.",
+   "So circle the first shape."
+  ],
+  "why": "Halves are 2 equal parts, and only the first shape has 2 parts the same size.",
+  "say": [
+   "Equal parts are the same size.",
+   "2 equal parts are halves.",
+   "Circle the first shape."
+  ],
+  "answer": "The first shape is cut into 2 equal parts."
+ },
+ "pre-1": {
+  "goal": "We find: 100 = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 100 = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "100 = 10 tens."
+  ],
+  "answer": "100 = 10 tens."
+ },
+ "pre-2": {
+  "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 342."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
+  "say": [
+   "Each count in its column.",
+   "The number is 342."
+  ],
+  "answer": "The number is 342."
+ },
+ "ido-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count each kind of block. Write each count in its box.",
+   "Hundreds: 2. Tens: 4. Ones: 6.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 246. 246 = 200 + 40 + 6."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 4 tens and 6 ones is 246.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 246."
+  ],
+  "answer": "The number is 246. 246 = 200 + 40 + 6.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: 317 in words.",
+  "steps": [
+   "Write 317 in a place value chart.",
+   "Say the hundreds digit, then the word hundred.",
+   "Then say the last 2 digits as one number.",
+   "So 317 is three hundred seventeen."
+  ],
+  "why": "317 is 3 hundreds and 17. We say three hundred, then seventeen.",
+  "say": [
+   "Say the hundreds first.",
+   "Then the last 2 digits.",
+   "Three hundred seventeen."
+  ],
+  "answer": "Three hundred seventeen."
+ },
+ "ido-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 5. Tens: 0. Ones: 8. The 0 holds the place.",
+   "Read the digits from the left.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So the number is 508. 508 = 500 + 8."
+  ],
+  "why": "Each digit sits in its column: 5 hundreds, 0 tens and 8 ones is 508.",
+  "say": [
+   "Read each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 508."
+  ],
+  "answer": "The number is 508. 508 = 500 + 8.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing part in 351 = 300 + 50 + ?.",
+  "steps": [
+   "Write 351 in a place value chart.",
+   "Hundreds: 3. Tens: 5. Ones: 1.",
+   "300 and 50 are given. The ones part is missing.",
+   "So 351 = 300 + 50 + 1."
+  ],
+  "why": "The 1 is in the ones column: 1 one is 1.",
+  "say": [
+   "Find the missing column.",
+   "The digit gives its value.",
+   "The missing part is 1."
+  ],
+  "answer": "351 = 300 + 50 + 1."
+ },
+ "wedo-1": {
+  "goal": "We find: the numeral for four hundred twenty-three.",
+  "steps": [
+   "\"Four hundred\" goes over the hundreds: 4.",
+   "\"Twenty-three\" goes over the tens and ones: 2 tens, 3 ones.",
+   "Read the digits from the left.",
+   "So the numeral is 423."
+  ],
+  "why": "Each part of the name goes over its column.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 423."
+  ],
+  "answer": "The numeral is 423."
+ },
+ "wedo-2": {
+  "goal": "We find: the parts of 762.",
+  "steps": [
+   "Write 762 in a place value chart.",
+   "Hundreds: 7. Tens: 6. Ones: 2.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 762 = 700 + 60 + 2."
+  ],
+  "why": "Each part is a digit's value: 7 hundreds, 6 tens and 2 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "762 = 700 + 60 + 2."
+  ],
+  "answer": "762 = 700 + 60 + 2."
+ },
+ "wedo-3": {
+  "goal": "We find: 600 + 5 = ?",
+  "steps": [
+   "600 is 6 hundreds. 5 is 5 ones.",
+   "There are no tens. Write 0 in that column.",
+   "Read the digits from the left.",
+   "So the numeral for 600 + 5 is 605."
+  ],
+  "why": "Each part is one column's value. Together they make 605.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "600 + 5 = 605."
+  ],
+  "answer": "The numeral is 605."
+ },
+ "wedo-4": {
+  "goal": "We find: the numeral for six hundred fifty.",
+  "steps": [
+   "\"Six hundred\" goes over the hundreds: 6.",
+   "\"Fifty\" is 5 tens. No ones: write 0.",
+   "Read the digits from the left.",
+   "So the numeral is 650. Circle 650."
+  ],
+  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 650."
+  ],
+  "answer": "Circle 650."
+ },
+ "youdo-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 1. Tens: 5. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 153."
+  ],
+  "why": "Each digit sits in its column: 1 hundred, 5 tens and 3 ones is 153.",
+  "say": [
+   "Read each column.",
+   "Read the digits from the left.",
+   "The number is 153."
+  ],
+  "answer": "The number is 153.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-1": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 4. Tens: 0. Ones: 6.",
+   "The tens digit is 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 406."
+  ],
+  "why": "Each digit sits in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "say": [
+   "Read each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 406."
+  ],
+  "answer": "The number is 406.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-2": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 2. Tens: 7. Ones: 1.",
+   "Read the digits from the left.",
+   "So the number is 271."
+  ],
+  "why": "Each digit sits in its column: 2 hundreds, 7 tens and 1 one is 271.",
+  "say": [
+   "Read each column.",
+   "Read the digits from the left.",
+   "The number is 271."
+  ],
+  "answer": "The number is 271.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "exit-0": {
+  "goal": "We find: how many hundreds, tens and ones 325 has, and their values.",
+  "steps": [
+   "Write 325 in a place value chart.",
+   "Hundreds: 3. Tens: 2. Ones: 5.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 325 has 3 hundreds, 2 tens and 5 ones: 300, 20 and 5."
+  ],
+  "why": "Each digit tells how many of its place. 325 = 300 + 20 + 5.",
+  "say": [
+   "Each digit tells how many.",
+   "3 hundreds, 2 tens, 5 ones.",
+   "300 + 20 + 5."
+  ],
+  "answer": "325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: 359 in expanded form and in words.",
+  "steps": [
+   "Write 359 in a place value chart.",
+   "Hundreds: 3. Tens: 5. Ones: 9.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "In words: say the hundreds, then the last 2 digits.",
+   "So 359 = 300 + 50 + 9. In words: three hundred fifty-nine."
+  ],
+  "why": "Each part is a digit's value: 3 hundreds, 5 tens and 9 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "359 = 300 + 50 + 9."
+  ],
+  "answer": "359 = 300 + 50 + 9. Three hundred fifty-nine.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-3": {
+  "goal": "We find: the parts of 482.",
+  "steps": [
+   "Write 482 in a place value chart.",
+   "Hundreds: 4. Tens: 8. Ones: 2.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 482 = 400 + 80 + 2."
+  ],
+  "why": "Each part is a digit's value: 4 hundreds, 8 tens and 2 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "482 = 400 + 80 + 2."
+  ],
+  "answer": "482 = 400 + 80 + 2."
+ },
+ "youdo-4": {
+  "goal": "We find: the numeral for two hundred thirty-nine.",
+  "steps": [
+   "\"Two hundred\" goes over the hundreds: 2.",
+   "\"Thirty-nine\" goes over the tens and ones: 3 tens, 9 ones.",
+   "Read the digits from the left.",
+   "So the numeral is 239."
+  ],
+  "why": "Each part of the name goes over its column.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 239."
+  ],
+  "answer": "The numeral is 239."
+ },
+ "youdo-5": {
+  "goal": "We find: 560 in words.",
+  "steps": [
+   "Write 560 in a place value chart.",
+   "Say the hundreds digit, then the word hundred.",
+   "Then say the last 2 digits as one number.",
+   "So 560 is five hundred sixty."
+  ],
+  "why": "560 is 5 hundreds and 60. We say five hundred, then sixty.",
+  "say": [
+   "Say the hundreds first.",
+   "Then the last 2 digits.",
+   "Five hundred sixty."
+  ],
+  "answer": "Five hundred sixty."
+ },
+ "youdo-6": {
+  "goal": "We find: 40 + 7 + 900 = ?",
+  "steps": [
+   "40 is 4 tens. 7 is 7 ones. 900 is 9 hundreds.",
+   "Put each one in its column, biggest on the left.",
+   "Read the digits from the left.",
+   "So the numeral for 40 + 7 + 900 is 947."
+  ],
+  "why": "Each part is one column's value. Together they make 947.",
+  "say": [
+   "Each part in its column.",
+   "40 + 7 + 900 = 947."
+  ],
+  "answer": "The numeral is 947."
+ },
+ "youdo-7": {
+  "goal": "We find: the parts of 805.",
+  "steps": [
+   "Write 805 in a place value chart.",
+   "Hundreds: 8. Tens: 0. Ones: 5.",
+   "The tens digit is 0. There is no tens part.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 805 = 800 + 5."
+  ],
+  "why": "Each part is a digit's value: 8 hundreds and 5 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "A 0 gives no part.",
+   "805 = 800 + 5."
+  ],
+  "answer": "805 = 800 + 5."
+ },
+ "youdo-8": {
+  "goal": "We find: how many hundreds, tens and ones 325 has.",
+  "steps": [
+   "Write 325 in a place value chart, one digit in each column.",
+   "Read the hundreds, tens and ones digits.",
+   "So 325 has 3 hundreds, 2 tens and 5 ones."
+  ],
+  "why": "Each digit tells how many of its place. 300 + 20 + 5 shows the same number.",
+  "say": [
+   "Each digit tells how many.",
+   "3 hundreds, 2 tens, 5 ones."
+  ],
+  "answer": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number."
+ },
+ "warm-0": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "7 o’clock: no. The long hand is not on 12.",
+   "Half past 7: yes.",
+   "So circle half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7. Circle half past 7."
+ },
+ "youdo-10": {
+  "goal": "We decide: which 2 are the same as 470?",
+  "steps": [
+   "400 + 70 = 470: yes.",
+   "four hundred seven is 407: no.",
+   "four hundred seventy is 470: yes.",
+   "4 + 7 + 0 = 11: no.",
+   "So circle 400 + 70 and four hundred seventy."
+  ],
+  "why": "470 is 4 hundreds and 7 tens.",
+  "say": [
+   "Check each card.",
+   "470 is 400 + 70.",
+   "Say four hundred seventy."
+  ],
+  "answer": "400 + 70 and four hundred seventy.",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We decide: is three hundred four written 3004?",
+  "steps": [
+   "three hundred: 3 in the hundreds.",
+   "No tens: 0. Four: 4 ones.",
+   "So Khawla is not right: circle No. Three hundred four is 304."
+  ],
+  "why": "Three hundred four has 3 places; 3004 has 4.",
+  "say": [
+   "Three hundred is 3.",
+   "No tens: 0.",
+   "304, not 3004."
+  ],
+  "answer": "No. Three hundred four is 304."
+ },
+ "warm-3": {
+  "goal": "We find: 56 − 23 = .",
+  "steps": [
+   "Write 56 and 23 in columns, ones under ones.",
+   "Ones: 6 − 3 = 3.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 56 − 23 = 33."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "56 − 23 = 33."
+  ],
+  "answer": "56 − 23 = 33."
+ }
+}

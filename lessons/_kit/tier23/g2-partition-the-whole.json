@@ -11,7 +11,7 @@
   "ff04ed3ef5": "Smaller: 1 half + 1 half = 1 whole first. Then 3 sevenths + 4 sevenths.",
   "74649ff18c": "Smaller: 2 halves shaded first (2 halves is 1 whole). Then 4 fourths.",
   "2cb819af7f": "Smaller: 1 half + 1 half = 1 first. Then 1 third + 2 thirds.",
-  "d61bd53806": "Prerequisite first: 7 − 3 = 4 with cubes. Then say it in sevenths.",
+  "746ba74583": "Prerequisite first: 7 − 3 = 4 with cubes. Then say it in sevenths.",
   "35824eb6f5": "Give the fact: 2 and 3 make 5. Student says 2 fifths + 3 fifths.",
   "c4d218b6bc": "Prerequisite first: 5 and what make 8? Then say the other part in eighths.",
   "319ff04eb2": "Smaller: 2 halves = 1, true or false? Then 6 sixths = 1.",
@@ -25,6 +25,6 @@
   "6f1ece91a7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4fee9ef878": "Fewer: 2 fractions only, 5 fifths and one that is not 1. Ask, are the numbers the same?",
   "5d99d345f1": "Smaller: 2 parts first, 3 sixths + 3 sixths. Then 1 + 2 + ? = 6.",
-  "8e4ae925a7": "Prerequisite first: 3 + 3 = 6. Ask, is 6 the same as 8? Then find 3 + ? = 8."
+  "da691a147f": "Prerequisite first: 3 + 3 = 6. Ask, is 6 the same as 8? Then find 3 + ? = 8."
  }
 }

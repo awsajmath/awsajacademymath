@@ -1,0 +1,186 @@
+{
+ "pre-0": {
+  "goal": "We find: how many eighths are shaded.",
+  "steps": [
+   "Count all the equal parts: 8. Each part is 1 eighth.",
+   "Count the shaded parts: 1 eighth, 2 eighths, 3 eighths.",
+   "The numerator is 3. The denominator is 8.",
+   "So 3 eighths (3/8) are shaded."
+  ],
+  "why": "3 of the 8 equal parts are shaded, so it is 3 eighths.",
+  "say": [
+   "I count the unit fractions.",
+   "1 eighth, 2 eighths, 3 eighths.",
+   "3 eighths are shaded."
+  ],
+  "answer": "3 eighths (3/8) are shaded."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 18, 12, 18 and 12 cm.",
+   "Add: 18 + 12 = 30. 30 + 18 = 48.",
+   "So 48 + 12 = 60. The perimeter is 60 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 60 cm."
+  ],
+  "answer": "The perimeter is 60 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "exit-0": {
+  "goal": "We find: 2 different sums that make 4/6.",
+  "steps": [
+   "Draw a bar in 6 equal parts. Shade 4 parts.",
+   "Color them in 2 colors: 1 part and 3 parts.",
+   "Color them a different way: 2 parts and 2 parts.",
+   "So 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 2/6."
+  ],
+  "why": "Splitting the shaded parts splits the numerator. The parts stay the same size, and the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 6.",
+   "More than 1 way is right."
+  ],
+  "answer": "For example 4/6 = 1/6 + 3/6 and 4/6 = 2/6 + 2/6 (other sums of sixths that make 4/6 are also right)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2 different sums that make 3/8.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 3 parts.",
+   "Color each shaded part a new color.",
+   "Color them a different way: 1 part and 2 parts.",
+   "So 3/8 = 1/8 + 1/8 + 1/8 and 3/8 = 1/8 + 2/8."
+  ],
+  "why": "Splitting the shaded parts splits the numerator. The parts stay the same size, and the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 8.",
+   "More than 1 way is right."
+  ],
+  "answer": "3/8 = 1/8 + 1/8 + 1/8 and 3/8 = 1/8 + 2/8"
+ },
+ "ido-2": {
+  "goal": "We find: 2 1/8 as a sum of wholes and eighths.",
+  "steps": [
+   "Draw 3 bars. Split each bar into 8 equal parts.",
+   "Shade 2 whole bars and 1 eighth of the last bar.",
+   "Each full bar is 1 whole: 8 eighths.",
+   "So 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8."
+  ],
+  "why": "Each whole bar has 8 eighths. Each whole can be written as 8/8.",
+  "say": [
+   "Each whole is 8 eighths.",
+   "Then I add 1 eighth."
+  ],
+  "answer": "2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8",
+  "note": "The guide has no worked answer for this problem; the answer is taken from the key."
+ },
+ "wedo-0": {
+  "goal": "We find: a sum of 2 parts that makes 5/6.",
+  "steps": [
+   "Draw a bar in 6 equal parts. Shade 5 parts.",
+   "Color 2 parts in orange and 3 parts in green.",
+   "So 5/6 = 2/6 + 3/6."
+  ],
+  "why": "Splitting the shaded parts splits the numerator. The parts stay the same size, and the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 6."
+  ],
+  "answer": "For example 5/6 = 2/6 + 3/6 (or 1/6 + 4/6)"
+ },
+ "youdo-3": {
+  "goal": "We find: 4/5 as a sum of unit fractions.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 4 parts.",
+   "Each shaded part is 1/5.",
+   "So 4/5 = 1/5 + 1/5 + 1/5 + 1/5."
+  ],
+  "why": "Splitting the shaded parts splits the numerator. The parts stay the same size, and the denominator stays.",
+  "say": [
+   "Each part is a unit fraction.",
+   "The denominator stays 5."
+  ],
+  "answer": "4/5 = 1/5 + 1/5 + 1/5 + 1/5"
+ },
+ "youdo-4": {
+  "goal": "We find: 2 different sums that make 5/7.",
+  "steps": [
+   "Draw a bar in 7 equal parts. Shade 5 parts.",
+   "Color them in 2 colors: 1 part and 4 parts.",
+   "Color them a different way: 2 parts and 3 parts.",
+   "So 5/7 = 1/7 + 4/7 and 5/7 = 2/7 + 3/7."
+  ],
+  "why": "Splitting the shaded parts splits the numerator. The parts stay the same size, and the denominator stays.",
+  "say": [
+   "I split the numerator.",
+   "The denominator stays 7.",
+   "More than 1 way is right."
+  ],
+  "answer": "For example 5/7 = 1/7 + 4/7 and 5/7 = 2/7 + 3/7"
+ },
+ "youdo-6": {
+  "goal": "We find: 2 3/5 as a sum of wholes and fifths.",
+  "steps": [
+   "Draw 3 bars. Split each bar into 5 equal parts.",
+   "Shade 2 whole bars and 3 fifths of the last bar.",
+   "Each full bar is 1 whole: 5 fifths.",
+   "So 2 3/5 = 5/5 + 5/5 + 3/5."
+  ],
+  "why": "Each whole bar has 5 fifths. Each whole can be written as 5/5.",
+  "say": [
+   "Each whole is 5 fifths.",
+   "Then I add the fifths."
+  ],
+  "answer": "2 3/5 = 5/5 + 5/5 + 3/5"
+ },
+ "warm-1": {
+  "goal": "We find: 3/4 = ?/8.",
+  "steps": [
+   "Look at the denominators: 4 × 2 = 8.",
+   "Do the same to the numerator: 3 × 2 = 6.",
+   "So 3/4 = 6/8."
+  ],
+  "why": "Multiplying the top and bottom by the same number keeps the same amount.",
+  "say": [
+   "4 × 2 = 8.",
+   "3 × 2 = 6.",
+   "3 fourths = 6 eighths."
+  ],
+  "answer": "3/4 = 6/8."
+ },
+ "warm-3": {
+  "goal": "We find: the change from QR 50 for QR 37.",
+  "steps": [
+   "Count up from QR 37 to QR 50.",
+   "Jump from QR 37 to QR 40: QR 3.",
+   "Jump from QR 40 to QR 50: QR 10.",
+   "So QR 3 + QR 10 = QR 13. The change is QR 13."
+  ],
+  "why": "Change is the gap from the price up to the money paid.",
+  "say": [
+   "Count up to 40.",
+   "Then count up to 50.",
+   "The change is QR 13."
+  ],
+  "answer": "QR 13"
+ }
+}

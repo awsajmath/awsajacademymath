@@ -1,0 +1,176 @@
+{
+ "warm-0": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: 6 × 6 = ?",
+  "steps": [
+   "Count in 6s, 6 times: 6, 12, 18, 24, 30, 36.",
+   "That is 6 jumps.",
+   "So 6 × 6 = 36."
+  ],
+  "why": "6 jumps of 6 land on 36.",
+  "say": [
+   "Count in 6s, 6 times.",
+   "6, 12, 18, 24, 30, 36.",
+   "6 × 6 = 36."
+  ],
+  "answer": "6 × 6 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 30 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 30: 5, 10, 15, 20, 25, 30.",
+   "Count the jumps: 6.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30.",
+  "say": [
+   "How many 5s in 30?",
+   "5, 10, 15, 20, 25, 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: how many squares for each side of a 12 cm square. 1 square = 2 cm.",
+  "steps": [
+   "Read the key: 1 square represents 2 cm.",
+   "How many 2s in 12? 12 ÷ 2.",
+   "Count up in 2s to 12: 2, 4, 6, 8, 10, 12. That is 6.",
+   "So 12 ÷ 2 = 6. Draw 6 squares on each side."
+  ],
+  "why": "6 squares of 2 cm make 12 cm. A square has 4 equal sides.",
+  "say": [
+   "12 ÷ 2 = 6.",
+   "6 squares on each side."
+  ],
+  "answer": "12 ÷ 2 = 6. 6 squares on each side."
+ },
+ "wedo-0": {
+  "goal": "We find: the squares for a rectangle 30 cm by 6 cm. 1 square = 3 cm.",
+  "steps": [
+   "Read the key: 1 square represents 3 cm.",
+   "Length: 30 ÷ 3 = 10 squares.",
+   "Width: 6 ÷ 3 = 2 squares.",
+   "So draw 10 squares by 2 squares."
+  ],
+  "why": "10 × 3 = 30 and 2 × 3 = 6.",
+  "say": [
+   "30 ÷ 3 = 10.",
+   "6 ÷ 3 = 2.",
+   "10 squares by 2 squares."
+  ],
+  "answer": "30 ÷ 3 = 10. 6 ÷ 3 = 2. 10 squares by 2 squares."
+ },
+ "youdo-1": {
+  "goal": "We find: how many squares for each side of a 15 cm square. 1 square = 5 cm.",
+  "steps": [
+   "Read the key: 1 square represents 5 cm.",
+   "How many 5s in 15? 15 ÷ 5.",
+   "Count up in 5s to 15: 5, 10, 15. That is 3.",
+   "So 15 ÷ 5 = 3. Draw 3 squares on each side."
+  ],
+  "why": "3 squares of 5 cm make 15 cm.",
+  "say": [
+   "15 ÷ 5 = 3.",
+   "3 squares on each side."
+  ],
+  "answer": "15 ÷ 5 = 3. 3 squares on each side."
+ },
+ "youdo-3": {
+  "goal": "We find: the squares for a rectangle 20 m by 8 m. 1 square = 4 m.",
+  "steps": [
+   "Read the key: 1 square represents 4 m.",
+   "Length: 20 ÷ 4 = 5 squares.",
+   "Width: 8 ÷ 4 = 2 squares.",
+   "So draw 5 squares by 2 squares."
+  ],
+  "why": "5 × 4 = 20 and 2 × 4 = 8.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "8 ÷ 4 = 2.",
+   "5 squares by 2 squares."
+  ],
+  "answer": "20 ÷ 4 = 5. 8 ÷ 4 = 2. 5 squares by 2 squares."
+ },
+ "warm-3": {
+  "goal": "We find: 1,205 × 4.",
+  "steps": [
+   "Write 1,205 with 4 under the ones.",
+   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
+   "Tens: 0 × 4 = 0. Add 2: 2. Write 2.",
+   "Hundreds: 2 × 4 = 8. Write 8.",
+   "Thousands: 1 × 4 = 4.",
+   "So 1,205 × 4 = 4,820."
+  ],
+  "why": "Each place is multiplied by 4, and 10 of one place make 1 of the next.",
+  "say": [
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "Add the exchanged digit."
+  ],
+  "answer": "1,205 × 4 = 4,820."
+ },
+ "exit-0": {
+  "goal": "We find: the squares on each side of an 8 cm square.",
+  "steps": [
+   "Ratio table: 1 square, 2 cm.",
+   "Write 8 cm under the cm. 2 × ? = 8.",
+   "8 ÷ 2 = 4. Check: 2 × 4 = 8.",
+   "So there are 4 squares on each side."
+  ],
+  "why": "Each square stands for 2 cm, so we count how many 2s make 8.",
+  "say": [
+   "Each square is 2 cm.",
+   "8 ÷ 2 = 4.",
+   "4 squares on each side."
+  ],
+  "answer": "4 squares",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the squares for a 10 cm line.",
+  "steps": [
+   "Ratio table: 1 square, 2 cm.",
+   "Write 10 cm under the cm. 2 × ? = 10.",
+   "10 ÷ 2 = 5. Check: 2 × 5 = 10.",
+   "So the line is 5 squares."
+  ],
+  "why": "Each square stands for 2 cm, so we count how many 2s make 10.",
+  "say": [
+   "Each square is 2 cm.",
+   "10 ÷ 2 = 5.",
+   "The line is 5 squares."
+  ],
+  "answer": "5 squares"
+ },
+ "youdo-6": {
+  "goal": "We find: the real perimeter of the rectangle.",
+  "steps": [
+   "Ratio table: 1 square, 5 cm.",
+   "Length: 8 squares. 5 × 8 = 40 cm.",
+   "Width: 5 squares. 5 × 5 = 25 cm.",
+   "Add the 4 sides: 40 + 25 + 40 + 25 = 130.",
+   "So the real perimeter is 130 cm."
+  ],
+  "why": "Each square stands for 5 cm, so we find the real sides, then add all 4.",
+  "say": [
+   "Each square is 5 cm.",
+   "40 cm and 25 cm.",
+   "The perimeter is 130 cm."
+  ],
+  "answer": "130 cm"
+ }
+}

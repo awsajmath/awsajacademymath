@@ -13,9 +13,9 @@
   "eb47b92004": "Prerequisite first: say the number before 8, 7 and 6. Then 8 − 5, one finger up for each jump.",
   "09e353c822": "Smaller: draw 1 jump for 6 − 1 first. Then 6 − 2.",
   "20e451c2a7": "Smaller: 5 − 1 first, then 5 − 4. Ask, which leaves less?",
-  "4438d4dc27": "Choice of 2: is 5 − 2 equal to 7 or 3? Say: take away makes it less.",
+  "4fad26cfb6": "Choice of 2: is 5 − 2 equal to 7 or 3? Say: take away makes it less.",
   "ea3ff5f602": "Partly done: 10 − ? = ? with 10 written. Student counts the jumps, then says where they land.",
-  "e17ae13423": "Act it out: hold 4 stickers, give 2 away, count what is left. Then show 4 − 2 on the line.",
+  "763eb69300": "Act it out: hold 4 stickers, give 2 away, count what is left. Then show 4 − 2 on the line.",
   "b758bb5091": "Smaller: 6 − 1 first, then 6 − 4.",
   "6afc72e378": "Smaller: 9 − 1 first, then 9 − 2.",
   "06d0db681c": "Partly done: 8 − ? = ? with 8 written. Student counts the 7 jumps, then says where they land.",
@@ -23,7 +23,7 @@
   "42c51c013d": "Smaller: 10 − 2 first, then 10 − 8. Ask, what is the same?",
   "5ef3d1df69": "Pattern first: 3 − 3 = 0, 5 − 5 = 0. Then 7 − 7.",
   "63e2c32028": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "8e7c42380f": "Prerequisite first: 6 − 1 lands on 5. Then ask, is 6 − 2 also 5?",
+  "4cbe81ce9b": "Prerequisite first: 6 − 1 lands on 5. Then ask, is 6 − 2 also 5?",
   "c2627d50fa": "Choice of 2: is the start 8 or 9? Try each: jump back 5, do you land on 4?",
   "ae6c115f69": "Smaller: 8 − 1 first (1 jump), then 8 − 3. Point to where the last jump lands."
  }

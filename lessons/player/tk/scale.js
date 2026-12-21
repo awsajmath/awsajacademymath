@@ -1,5 +1,6 @@
 /* Kit tool: scale (Weighing scale; key balance = the same tool as a balance). Set-up keys as before:
-   { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide } or
+   { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide,
+   from (a sum of 2 masses: the needle starts here, value is the sum, a "?" until shown) } or
    { mode: 'balance', left: ['teddy'], right: ['leaf', 'leaf'] } (things on each pan: leaf cube ball cup apple teddy car book
    fish star), label.
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Dial: drag the red needle (it snaps to the marks); tap a
@@ -28,6 +29,7 @@
   const bestStep = max => STEPS.filter(v => okStep(max, v)).find(v => max / v <= 10) || STEPS.filter(v => okStep(max, v)).pop() || max / 10;
   const UNITS = [['g', 'g'], ['kg', 'kg'], ['lb', 'lb'], ['oz', 'oz'], ['', 'none']];
   const rdg = s => W3.nice(fix3(s.v)) + (s.unit ? ' ' + s.unit : '');
+  const sumTxt = s => W3.nice(fix3(s.ans)) + (s.unit ? ' ' + s.unit : '');
   const res = s => { const d = tot(s.R) - tot(s.L); return d === 0 ? 'They balance' : d > 0 ? 'The right side is heavier' : 'The left side is heavier'; };
   const def = {
     key: 'scale', aliases: ['balance'], title: 'Scale', icon: '⚖️', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-scale',
@@ -37,15 +39,23 @@
       const max = num(cfg.max) > 0 ? num(cfg.max) : 10, step = num(cfg.step) > 0 ? num(cfg.step) : (max > 20 ? max / 10 : 1);
       const L = (Array.isArray(cfg.left) ? cfg.left : []).map(String).slice(0, 6), R = (Array.isArray(cfg.right) ? cfg.right : []).map(String).slice(0, 6);
       if (bal && !L.length && !R.length && cfg.left == null) { L.push('teddy'); R.push('ball'); }
-      const vq = isQ(cfg.value), v0 = vq ? cfg.answer : cfg.value;
+      const vq = isQ(cfg.value), v0 = vq ? cfg.answer : cfg.value, v1 = clamp(num(v0) || (v0 == null ? 4 : 0), 0, max);
+      // from: a sum of 2 masses (450 g + 300 g): the needle starts at the first mass, the sum (value) is the answer, a "?"
+      // until the last step or Show answer (tool audit 18 Dec: the dial opened on 750 g)
+      let f = num(cfg.from, NaN);
+      // no from: the problem's own sum when it makes the value ("450 g + 300 g =" and value 750)
+      if (!Number.isFinite(f) && !bal && !vq && cfg.value != null) { try { const ex = TK.probExpr(String(TK.textOf(TK.probEl()) || '').replace(/(\d)\s*(kg|g|lb|oz)\b/g, '$1'));
+        if (ex && ex.op === '+' && ex.a > 0 && ex.b > 0 && Math.abs(ex.a + ex.b - v1) < 1e-9) f = ex.a; } catch (e) { /* no problem on screen */ } }
+      const add = !bal && Number.isFinite(f) && f > 0 && f < v1 ? f : null;
       // hq: the reading is a "?" (value "?", hide, hideAnswer, or a dial with no set-up: read the dial first)
-      return { bal, max, step, minor: clamp(int(cfg.minor, 2), 1, 16), unit: cfg.unit != null ? String(cfg.unit) : 'lb', v: clamp(num(v0) || (v0 == null ? 4 : 0), 0, max), L, R,
-        side: 0, hq: vq || !!cfg.hide || cfg.value == null, rev: {} };
+      return { bal, max, step, minor: clamp(int(cfg.minor, 2), 1, 16), unit: cfg.unit != null ? String(cfg.unit) : 'lb', v: add != null ? add : v1, add, ans: add != null ? v1 : null, L, R,
+        side: 0, hq: vq || !!cfg.hide || cfg.value == null || add != null, rev: {} };
     },
-    fix(ctx) { const s = ctx.s; if (s.side !== 1) s.side = 0; },
+    fix(ctx) { const s = ctx.s; if (s.side !== 1) s.side = 0; if (s.ans == null) { s.ans = null; s.add = null; } },
     // readings: the balance's result (a "?"); the dial's reading only while it is a "?" (else it is on the − / +)
     read(ctx) {
       const s = ctx.s; if (s.bal) return [{ k: 'r', label: 'Which is heavier?', val: res(s) }];
+      if (s.ans != null) return [{ k: 'v', label: `${W3.nice(s.add)}${s.unit ? ' ' + s.unit : ''} + ${W3.nice(fix3(s.ans - s.add))}${s.unit ? ' ' + s.unit : ''} =`, val: sumTxt(s), html: `<span style="color:var(--dm-blue)">${esc(sumTxt(s))}</span>`, big: true }];
       return s.hq && !ctx.shown('v') ? [{ k: 'v', label: 'The scale shows', val: rdg(s), html: (Number.isInteger(s.v) || s.step !== 1 ? esc(W3.nice(fix3(s.v))) : W3.fracH(s.v, s.minor)) + (s.unit ? ' ' + esc(s.unit) : ''), big: true }] : [];
     },
     controls(ctx) {
@@ -88,7 +98,20 @@
       return out;
     },
     // the reading is the problem's answer: it becomes a "?" (the needle stays where it is)
-    hideAnswer(cfg, A) { const v = num(cfg.value, NaN); if (cfg.mode !== 'balance' && Number.isFinite(v) && A.hit(v)) cfg.hide = true; return cfg; },
+    // with 2 given masses that make it (450 + 300 = 750), the needle starts at the first one (from)
+    hideAnswer(cfg, A) {
+      const v = num(cfg.value, NaN); if (cfg.mode === 'balance' || !Number.isFinite(v) || !A.hit(v)) return cfg;
+      cfg.hide = true; const g = A.gives || [];
+      const i = g.findIndex((a, j) => a > 0 && a < v && g.some((b, k) => k !== j && b > 0 && Math.abs(a + b - v) < 1e-9));
+      if (i >= 0 && cfg.from == null) cfg.from = g[i];
+      return cfg;
+    },
+    // the problem's sum (450 g + 300 g =): start at the first mass, the sum is the answer
+    fromSum(cfg, ex) {
+      if (cfg.mode === 'balance' || !ex || ex.op !== '+' || !(ex.a > 0) || !(ex.b > 0) || cfg.from != null) return null;
+      const v = num(cfg.value, NaN); if (Number.isFinite(v) && Math.abs(ex.a + ex.b - v) > 1e-9) return null;
+      return Object.assign({}, cfg, { value: ex.a + ex.b, from: ex.a, hide: true });
+    },
     // Show steps (Tim, 4 Dec): Dial: what the numbers and the small marks are worth, then the count up to the needle (one
     // jump of a number a step, then one small mark a step, a few a step when there are many), each lit, with the reading
     // so far; the last step lights the needle. Balance: each pan lit, then the side that goes down
@@ -101,6 +124,12 @@
           { say: d === 0 ? 'The beam is level. They balance.' : `The ${d > 0 ? 'right' : 'left'} side goes down. ${res(s)}.`, hi: d === 0 ? [P(0), P(1), '.sc-beam'] : P(d > 0 ? 1 : 0), run: S => { S.rev.r = true; } }];
       }
       const un = s.unit ? ' ' + s.unit : '', u = sub(s), N = v => W3.nice(fix3(v)), MK = k => `[data-mark="${k}"] circle`, TI = k => `[data-tick="${k}"]`;
+      if (s.ans != null) {
+        const a = s.add, b = fix3(s.ans - s.add);
+        return [{ say: `The needle starts at ${N(a)}${un}.`, hi: '[data-needle] .sc-needle', run: S => { S.v = S.add; } },
+          { say: `Put on ${N(b)}${un} more. The needle turns on.`, hi: '[data-needle] .sc-needle', run: S => { S.v = S.ans; } },
+          { say: `${N(a)} + ${N(b)} = ${N(s.ans)}${un}. The needle points to ${N(s.ans)}${un}.`, hi: '[data-needle] .sc-needle', run: S => { S.v = S.ans; S.rev.v = true; } }];
+      }
       const out = [{ say: `The numbers go up in ${N(s.step)}s.`, hi: [MK(0), MK(s.minor)], run: null }];
       if (s.minor > 1) { const t = []; for (let k = 1; k < s.minor; k++) t.push(TI(k)); out.push({ say: `Each small mark is ${N(u)}${un}.`, hi: t, run: null }); }
       const kv = Math.round(s.v / u), big = Math.floor(kv / s.minor), small = kv - big * s.minor;

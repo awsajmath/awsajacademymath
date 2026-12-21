@@ -1,0 +1,404 @@
+{
+ "warm-1": {
+  "goal": "We find: how many corners a square has.",
+  "steps": [
+   "A corner (vertex) is where 2 sides meet.",
+   "Put a finger on one corner. Mark the start.",
+   "Go round and count: 1, 2, 3, 4.",
+   "Stop at your start.",
+   "So a square has 4 corners."
+  ],
+  "why": "2 sides meet at 4 places on a square, so it has 4 corners.",
+  "say": [
+   "A corner is where",
+   "2 sides meet.",
+   "A square has 4 corners."
+  ],
+  "answer": "A square has 4 corners."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 6 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 6.",
+   "Count what is left: 1, 2, 3, 4.",
+   "So 10 − 6 = 4."
+  ],
+  "why": "10 take away 6 leaves 4. Check: 4 + 6 = 10.",
+  "say": [
+   "10 take away 6.",
+   "Count what is left.",
+   "10 − 6 = 4."
+  ],
+  "answer": "10 − 6 = 4."
+ },
+ "pre-1": {
+  "goal": "We find: the number halfway between 0 and 10.",
+  "steps": [
+   "There are 10 jumps from 0 to 10.",
+   "Half of 10 jumps is 5 jumps.",
+   "Start at 0. Count on 5 jumps.",
+   "So halfway is 5."
+  ],
+  "why": "5 is 5 jumps from 0 and 5 jumps from 10.",
+  "say": [
+   "10 jumps in all.",
+   "Half is 5 jumps.",
+   "Halfway is 5."
+  ],
+  "answer": "Halfway is 5."
+ },
+ "pre-2": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "Start at 0. Count on in 10s: 10, 20, ...",
+   "Stop at the arrow: 3 jumps.",
+   "So the arrow points to 30."
+  ],
+  "why": "3 jumps of 10 from 0 land on 30.",
+  "say": [
+   "Each interval is 10.",
+   "Start at 0. Count on.",
+   "The arrow points to 30."
+  ],
+  "answer": "The arrow points to 30."
+ },
+ "ido-0": {
+  "goal": "We decide: where 45 goes on the number line.",
+  "steps": [
+   "45 is between 40 and 50.",
+   "Half of 10 is 5. 40 + 5 = 45.",
+   "So draw the arrow halfway between 40 and 50."
+  ],
+  "why": "45 is 5 more than 40 and 5 less than 50.",
+  "say": [
+   "45 is between 40 and 50.",
+   "It is halfway.",
+   "Draw the arrow there."
+  ],
+  "answer": "Draw the arrow halfway between 40 and 50."
+ },
+ "ido-1": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "The arrow is between 50 and 60.",
+   "Halfway is 55.",
+   "The arrow is after halfway, near 60.",
+   "So it is between 50 and 60. It is about 58."
+  ],
+  "why": "The arrow is after halfway, 55, so it is a little less than 60.",
+  "say": [
+   "It is between 50 and 60.",
+   "It is after halfway.",
+   "It is about 58."
+  ],
+  "answer": "It is between 50 and 60. It is about 58."
+ },
+ "wedo-0": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 70 and 80.",
+   "Halfway is 75.",
+   "The arrow is before halfway, closer to 70.",
+   "So it is about 72."
+  ],
+  "why": "The arrow is before halfway, 75, so it is a little more than 70.",
+  "say": [
+   "It is between 70 and 80.",
+   "It is before halfway.",
+   "It is about 72."
+  ],
+  "answer": "It is about 72."
+ },
+ "wedo-1": {
+  "goal": "We decide: who is right, Amir or Noor?",
+  "steps": [
+   "The arrow is between 20 and 30.",
+   "Halfway is 25.",
+   "The arrow is after halfway.",
+   "So Amir is right. The arrow is closer to 30."
+  ],
+  "why": "After halfway means closer to the next 10, so 28 fits.",
+  "say": [
+   "Halfway is 25.",
+   "The arrow is past halfway.",
+   "Amir is right."
+  ],
+  "answer": "Amir is right. The arrow is closer to 30."
+ },
+ "wedo-2": {
+  "goal": "We decide: where 43, 97 and 61 go on the number line.",
+  "steps": [
+   "43 is between 40 and 50, before halfway.",
+   "97 is between 90 and 100, after halfway.",
+   "61 is between 60 and 70, before halfway.",
+   "So draw 43 near 40, 97 near 100, 61 near 60."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 43 near 40, 97 near 100, 61 near 60."
+ },
+ "wedo-3": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 30 and 40.",
+   "The arrow is right on halfway.",
+   "Half of 10 is 5.",
+   "So it is about 35."
+  ],
+  "why": "30 + 5 = 35, the number halfway between 30 and 40.",
+  "say": [
+   "It is between 30 and 40.",
+   "It is right on halfway.",
+   "It is about 35."
+  ],
+  "answer": "It is about 35."
+ },
+ "wedo-4": {
+  "goal": "We decide: does the arrow show 35?",
+  "steps": [
+   "The arrow is between 20 and 30.",
+   "Halfway between 20 and 30 is 25.",
+   "The arrow is on halfway.",
+   "So circle False. It is about 25."
+  ],
+  "why": "35 is between 30 and 40, but the arrow is between 20 and 30.",
+  "say": [
+   "Find the two 10s.",
+   "The arrow is halfway.",
+   "Circle False."
+  ],
+  "answer": "Circle False. It is about 25."
+ },
+ "youdo-0": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 0 and 10.",
+   "Halfway is 5.",
+   "The arrow is after halfway, near 10.",
+   "So it is about 8."
+  ],
+  "why": "The arrow is after halfway, 5, so it is a little less than 10.",
+  "say": [
+   "It is between 0 and 10.",
+   "It is after halfway.",
+   "It is about 8."
+  ],
+  "answer": "It is about 8."
+ },
+ "youdo-1": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "The arrow is between 50 and 60.",
+   "Halfway is 55.",
+   "The arrow is before halfway, near 50.",
+   "So it is between 50 and 60. It is about 52."
+  ],
+  "why": "The arrow is before halfway, 55, so it is a little more than 50.",
+  "say": [
+   "It is between 50 and 60.",
+   "It is before halfway.",
+   "It is about 52."
+  ],
+  "answer": "It is between 50 and 60. It is about 52."
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "The arrow is between 80 and 90.",
+   "Halfway is 85.",
+   "The arrow is after halfway, near 90.",
+   "So it is between 80 and 90. It is about 87."
+  ],
+  "why": "The arrow is after halfway, 85, so it is a little less than 90.",
+  "say": [
+   "It is between 80 and 90.",
+   "It is after halfway.",
+   "It is about 87."
+  ],
+  "answer": "It is between 80 and 90. It is about 87."
+ },
+ "exit-0": {
+  "goal": "We decide: where 65 goes on the number line.",
+  "steps": [
+   "65 is between 60 and 70.",
+   "Half of 10 is 5. 60 + 5 = 65.",
+   "So draw the arrow halfway between 60 and 70."
+  ],
+  "why": "65 is 5 more than 60 and 5 less than 70.",
+  "say": [
+   "65 is between 60 and 70.",
+   "It is halfway.",
+   "Draw the arrow there."
+  ],
+  "answer": "Draw the arrow halfway between 60 and 70.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-3": {
+  "goal": "We decide: where 15, 55 and 95 go on the number line.",
+  "steps": [
+   "15 is halfway between 10 and 20.",
+   "55 is halfway between 50 and 60.",
+   "95 is halfway between 90 and 100.",
+   "So draw 15, 55 and 95 each halfway between 2 marks."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 15, 55 and 95 each halfway between 2 marks."
+ },
+ "youdo-4": {
+  "goal": "We decide: which 10 each number is closer to.",
+  "steps": [
+   "38 is between 30 and 40. Halfway is 35.",
+   "38 is after 35.",
+   "62 is between 60 and 70. Halfway is 65.",
+   "62 is before 65.",
+   "So 38 is closer to 40. 62 is closer to 60."
+  ],
+  "why": "After halfway is closer to the next 10. Before halfway is closer to the 10 before.",
+  "say": [
+   "Find halfway.",
+   "Past halfway: next 10.",
+   "Before halfway: 10 before."
+  ],
+  "answer": "38 is closer to 40. 62 is closer to 60."
+ },
+ "youdo-5": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "The arrow is between 30 and 40.",
+   "Halfway is 35.",
+   "The arrow is before halfway, near 30.",
+   "So it is between 30 and 40. It is about 33."
+  ],
+  "why": "The arrow is before halfway, 35, so it is a little more than 30.",
+  "say": [
+   "It is between 30 and 40.",
+   "It is before halfway.",
+   "It is about 33."
+  ],
+  "answer": "It is between 30 and 40. It is about 33."
+ },
+ "youdo-6": {
+  "goal": "We decide: which letter shows each number.",
+  "steps": [
+   "36 is between 30 and 40: C.",
+   "63 is between 60 and 70: A.",
+   "84 is between 80 and 90: B.",
+   "So 36 is C, 63 is A, 84 is B."
+  ],
+  "why": "Each number sits between its two 10s.",
+  "say": [
+   "Find the two 10s.",
+   "Match each letter."
+  ],
+  "answer": "36 is C, 63 is A, 84 is B."
+ },
+ "youdo-7": {
+  "goal": "We decide: where 23, 31 and 98 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "23 is between 20 and 30, before halfway.",
+   "31 is between 30 and 40, before halfway.",
+   "98 is between 90 and 100, after halfway.",
+   "So draw 23 near 20, 31 near 30, 98 near 100."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 23 near 20, 31 near 30, 98 near 100."
+ },
+ "youdo-8": {
+  "goal": "We find: numbers the paint could cover.",
+  "steps": [
+   "The paint starts after 40.",
+   "The paint ends before 60.",
+   "The number is between 40 and 60.",
+   "So it could be 45 or 52."
+  ],
+  "why": "Any number between 40 and 60 is under the paint.",
+  "say": [
+   "The paint is between 40 and 60.",
+   "Pick 2 numbers."
+  ],
+  "answer": "It could be any 2 numbers between 40 and 60, such as 45 and 52."
+ },
+ "youdo-9": {
+  "goal": "We decide: are both arrows good estimates for 57?",
+  "steps": [
+   "57 is between 50 and 60.",
+   "Halfway is 55. 57 is just after 55.",
+   "Rami's arrow is just past halfway.",
+   "Omar's arrow is just past halfway.",
+   "So circle Yes. Both arrows are good estimates."
+  ],
+  "why": "Both arrows are just past halfway between 50 and 60.",
+  "say": [
+   "57 is past halfway.",
+   "Both arrows are past halfway.",
+   "Circle Yes."
+  ],
+  "answer": "Circle Yes. Both arrows are good estimates."
+ },
+ "exit-1": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 40 and 50.",
+   "Halfway is 45.",
+   "The arrow is before halfway, near 40.",
+   "So it is about 42."
+  ],
+  "why": "The arrow is before halfway, 45, so it is a little more than 40.",
+  "say": [
+   "It is between 40 and 50.",
+   "It is before halfway.",
+   "It is about 42."
+  ],
+  "answer": "It is about 42."
+ },
+ "warm-3": {
+  "goal": "We find: 2 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 6 ones from 20.",
+   "So 2 tens is 20. 6 more ones: 26."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 6 ones is 26."
+  ],
+  "answer": "2 tens and 6 ones is 26."
+ },
+ "warm-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
+   "Half past 7: yes.",
+   "Half past 6: no. The short hand is between 7 and 8, not 6 and 7.",
+   "So circle half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7. Circle half past 7."
+ }
+}

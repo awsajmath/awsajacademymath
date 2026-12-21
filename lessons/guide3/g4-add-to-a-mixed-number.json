@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's check Tiny's answer: the wholes, then the fractions.",
+   "say": "Let's check Ahmed's answer: the wholes, then the fractions.",
    "ask": "What is 4 2/9 + 5/9?",
    "look_for": {
-    "right": "No. 4 2/9 + 5/9 = 4 7/9. Tiny dropped the 4 wholes.",
-    "mistake": "Agrees with Tiny: drops the 4 wholes."
+    "right": "No. 4 2/9 + 5/9 = 4 7/9. Ahmed dropped the 4 wholes.",
+    "mistake": "Agrees with Ahmed: drops the 4 wholes."
    }
   },
   {

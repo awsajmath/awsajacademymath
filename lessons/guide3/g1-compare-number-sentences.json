@@ -11,8 +11,8 @@
   {"n": 9, "say": "Both have 14, so compare 7 and 9.", "ask": "Which adds more, 7 or 9?", "look_for": {"right": "14 + 7 < 14 + 9", "mistake": "Writes >: turns the open side to the smaller side."}},
   {"n": 10, "say": "Same length means equal.", "ask": "What is 6 + 3?", "look_for": {"right": "5 + 4 = 6 + 3 (9 = 9)", "mistake": "Writes < because 6 is bigger than 5."}},
   {"n": 11, "say": "Cross out on each row, then count what is left.", "ask": "What is 9 − 4?", "look_for": {"right": "9 − 3 > 9 − 4 (6 > 5)", "mistake": "Writes < because 4 is bigger than 3."}},
-  {"n": 12, "say": "When you take away more, less is left.", "ask": "Which one takes away more?", "look_for": {"right": "No. 45 − 11 > 45 − 24", "mistake": "Agrees with Tiny because 24 is bigger than 11."}},
-  {"n": 13, "say": "Same numbers, but the signs are different.", "ask": "What is 14 + 5?", "look_for": {"right": "No. 14 − 5 < 14 + 5 (9 < 19)", "mistake": "Agrees with Tommy because the numbers are the same."}},
+  {"n": 12, "say": "When you take away more, less is left.", "ask": "Which one takes away more?", "look_for": {"right": "No. 45 − 11 > 45 − 24", "mistake": "Agrees with Ahmed because 24 is bigger than 11."}},
+  {"n": 13, "say": "Same numbers, but the signs are different.", "ask": "What is 14 + 5?", "look_for": {"right": "No. 14 − 5 < 14 + 5 (9 < 19)", "mistake": "Agrees with Tamim because the numbers are the same."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is 4 + 3?", "look_for": {"right": "4 + 3 < 4 + 5", "mistake": "Writes > because 4 + 3 and 4 + 5 both start with 4."}},
   {"n": 15, "say": "Both sides add 22, so compare the other numbers.", "ask": "Which is greater, 7 or 4?", "look_for": {"right": "7 + 22 > 4 + 22", "mistake": "Writes = because both sides have 22."}},
   {"n": 16, "say": "Work out 12 + 6, then compare with 17.", "ask": "What is 12 + 6?", "look_for": {"right": "False. 12 + 6 = 18, and 17 is not 18.", "mistake": "Circles True for 17 = 12 + 6 without adding."}},
@@ -24,5 +24,5 @@
   {"n": 22, "say": "Ask which one takes away more.", "ask": "Which one takes away more, 5 or 6?", "look_for": {"right": "20 − 5 > 20 − 6", "mistake": "Writes < because 6 is bigger than 5."}},
   {"n": 23, "say": "Work out the side with + first.", "ask": "What is 10 + 5?", "look_for": {"right": "False. 10 + 5 = 15, not 16.", "mistake": "Says True because 16 starts with 1 like 10."}},
   {"n": 24, "say": "Work out both sides, then compare.", "ask": "What is 8 + 5?", "look_for": {"right": "True. 20 − 7 = 13 and 8 + 5 = 13.", "mistake": "Says False because the signs are different."}},
-  {"n": 25, "say": "Both start with 65, so look at what each one gets.", "ask": "Who gets more, 17 or 16?", "look_for": {"right": "Sam. 65 + 17 > 65 + 16", "mistake": "Picks Mo, thinking the smaller number is more."}}
+  {"n": 25, "say": "Both start with 65, so look at what each one gets.", "ask": "Who gets more, 17 or 16?", "look_for": {"right": "Saad. 65 + 17 > 65 + 16", "mistake": "Picks Mo, thinking the smaller number is more."}}
  ]}

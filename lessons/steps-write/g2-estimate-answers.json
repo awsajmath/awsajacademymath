@@ -1,0 +1,52 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "pre-0": {
+  "goal": "We find: 300 + 500 = ?",
+  "steps": [
+   "300 is 3 hundreds. 500 is 5 hundreds.",
+   "Think 3 + 5 = 8.",
+   "8 hundreds is 800.",
+   "So 300 + 500 = 800."
+  ],
+  "why": "3 + 5 = 8, so 3 hundreds + 5 hundreds = 8 hundreds.",
+  "say": [
+   "300 is 3 hundreds.",
+   "500 is 5 hundreds.",
+   "3 + 5 = 8.",
+   "300 + 500 = 800."
+  ],
+  "answer": "300 + 500 = 800."
+ },
+ "pre-2": {
+  "goal": "We find: 700 − 200 = ?",
+  "steps": [
+   "700 is 7 hundreds. 200 is 2 hundreds.",
+   "Think 7 − 2 = 5.",
+   "5 hundreds is 500.",
+   "So 700 − 200 = 500."
+  ],
+  "why": "7 − 2 = 5, so 7 hundreds − 2 hundreds = 5 hundreds.",
+  "say": [
+   "700 is 7 hundreds.",
+   "200 is 2 hundreds.",
+   "7 − 2 = 5.",
+   "700 − 200 = 500."
+  ],
+  "answer": "700 − 200 = 500."
+ }
+}

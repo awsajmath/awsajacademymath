@@ -394,3 +394,241 @@
 .pwl .ll-mrp{margin:-14px 0 0 18px}
 /* the standard lesson row in other lists (Units tab, Enrichment, Standards, Today) */
 .ll-rows{display:grid;gap:8px;margin:6px 0}
+/* ---- More resources, 16 Dec (thread "Make standards and IXL links work in More resources"; mockups
+   /mnt/project-files/standards-ixl/mockups): MW4K as big picture tiles, 3 across, the name only in the pop-up (Q4) */
+.ws-list.ws-grid .ws-gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.ws-list[data-ws-all="0"] .ws-tile.ws-more{display:none}
+.ws-tile{position:relative;display:block;margin:0}
+.ws-tile .ws-a{display:block}
+.ws-tile .ws-th{display:flex;width:100%;height:auto;aspect-ratio:17/22;border-radius:6px;border:1px solid var(--line-2,#D6CDBD);background:#fff}
+.ws-tile:hover .ws-th,.ws-tile .ws-a:focus-visible .ws-th{outline:3px solid #2E7D32;outline-offset:1px}
+.ws-tile .ws-pdf{font-size:14px}
+.ws-tile .ws-tb{position:absolute;left:5px;bottom:5px;display:flex;gap:3px;align-items:center}
+.ws-tile .ws-g{margin:0;font-size:10px;font-weight:700;color:#1A1614;background:#EDE8DE;border-radius:3px;padding:2px 5px}
+.ws-tile .ws-g[data-ws-g="PK"]{background:#F2C8A0}.ws-tile .ws-g[data-ws-g="K"]{background:#F6C96A}
+.ws-tile .ws-g[data-ws-g="G1"]{background:#E86A5C;color:#FFF7F3}.ws-tile .ws-g[data-ws-g="G2"]{background:#9AB88B}
+.ws-tile .ws-g[data-ws-g="G3"]{background:#7A9AC2;color:#F3F7FB}.ws-tile .ws-g[data-ws-g="G4"]{background:#C291B8;color:#FBF5FA}
+.ws-tile .ws-g[data-ws-g="G5"]{background:#8B7FC0;color:#F5F3FB}
+.ws-tile .ws-tag{margin:0}
+.ws-tile .ws-key{position:absolute;right:5px;bottom:5px;font-size:10px;padding:3px 6px}
+.ws-big.named{padding:0;border-color:#1b1b1f}
+.ws-big .ws-bn{background:#1b1b1f;color:#fff;padding:8px 10px;font-size:13px;line-height:1.35;border-radius:9px 9px 0 0}
+.ws-big .ws-bn b{display:block;font-weight:600}.ws-big .ws-bn small{display:block;color:#ffd54f;font-size:11px;margin-top:2px}
+.ws-big.named img,.ws-big.named .ws-bad{margin:6px;width:calc(100% - 12px)}
+/* IXL: smaller pills with the whole skill name (Q5) */
+.ll-mrp .mr-cs .mr-c.ixl{background:#E9F6EE;border-color:#BFE3CC;color:#1B7A3D;font:500 10px/1.25 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.01em;padding:4px 7px;white-space:normal;text-align:left;text-transform:none}
+.ll-mrp .mr-cs .mr-c.ixl small{font-weight:700;margin-right:2px;color:var(--ink-3)}
+/* clickable standards, CCSS blue and EE purple, each opens the list of its lessons (home/stdpop.js, Q1 and Q2) */
+.ll-mrp .mr-cs .mr-c.std,.mr-c.std[data-std]{cursor:pointer;border-color:#1565C0;color:#1565C0;background:#fff}
+.ll-mrp .mr-cs .mr-c.std.ee,.mr-c.std.ee[data-std]{border-color:#6B5CA5;color:#6B5CA5;background:#F4F1FA}
+.ll-mrp .mr-cs .mr-c.std[aria-expanded="true"]{background:#1565C0;color:#fff}
+.ll-mrp .mr-cs .mr-c.std.ee[aria-expanded="true"]{background:#6B5CA5;color:#fff}
+.mr-c.std i{font-style:normal;font-size:9px;font-weight:700;color:#8A5A00;background:#FFF4DC;border:1px solid #E8D2A8;border-radius:3px;padding:1px 4px}
+.sp-pop{position:fixed;z-index:9800;width:min(520px,calc(100vw - 16px));max-height:min(70vh,560px);overflow:auto;background:#0F0E0C;color:#F6F1E6;border-radius:8px;padding:10px 12px 12px;box-shadow:0 14px 30px rgba(0,0,0,.22),0 2px 6px rgba(0,0,0,.16);font:13px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif}
+.sp-h{display:flex;align-items:center;gap:8px}
+.sp-c{flex:1;font:700 12px "JetBrains Mono",ui-monospace,monospace;color:#F6C96A}
+.sp-x{border:1px solid #444;background:#222;color:#fff;border-radius:6px;width:34px;height:34px;font-size:18px;cursor:pointer}
+.sp-k{font:700 9.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;color:#C9B8F2;margin-top:4px}
+.sp-t{margin:4px 0 6px;font-size:13px}
+.sp-g{margin-top:6px}
+.sp-g summary{cursor:pointer;font:700 10.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;color:#B9B0A3;text-transform:uppercase;padding:4px 0}
+.sp-l{display:flex;align-items:center;gap:8px;padding:5px 4px;border-top:1px solid #2a2724;color:#F6F1E6;text-decoration:none}
+.sp-l:hover{background:#26231f}
+.sp-l b{flex:none;font:700 10px "JetBrains Mono",ui-monospace,monospace;border-radius:3px;padding:2px 5px;min-width:12px;text-align:center}
+.sp-l span{flex:1}
+.sp-l u{flex:none;text-decoration:none;font:600 10px "JetBrains Mono",ui-monospace,monospace;border:1px solid #555;border-radius:4px;padding:2px 7px}
+.sp-l.here{background:#1565C0;border-radius:4px}
+.sp-more{display:inline-block;margin-top:10px;font:700 11px "JetBrains Mono",ui-monospace,monospace;color:#90CAF9}
+.sp-flash{outline:3px solid #1565C0;outline-offset:2px;transition:outline-color 2s}
+.mr-c.std-none{font:600 10px "JetBrains Mono",ui-monospace,monospace;color:#6B6158;border:1px dashed #D6CDBD;border-radius:5px;padding:5px 8px;background:transparent}
+/* the Standards page: EE and counts under every CCSS row (Q7) */
+.std-eel{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 14px 9px 14px;margin-top:-3px}
+.std-eek{font-size:9px;font-weight:700;letter-spacing:.12em;color:#6B5CA5}
+.std-eel .mr-c.std{display:inline-flex;align-items:center;font:600 10.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em;padding:5px 8px;border-radius:5px;border:1px solid #6B5CA5;color:#6B5CA5;background:#F4F1FA;cursor:pointer}
+.std-eel .mr-c.std[aria-expanded="true"]{background:#6B5CA5;color:#fff}
+.std-eet{font-size:12px;color:var(--ink-2);max-width:520px}
+.std-cnt{font-size:9.5px;letter-spacing:.06em;color:#1565C0;border:1px solid #BBD3EA;background:#fff;border-radius:5px;padding:4px 7px;cursor:pointer}
+/* test rows (Tim, 17 Dec): every test, weekly quizzes too, has its own row in the pacing, in the lesson-row look */
+.ll-tr{--tc:#1565C0;--tb:#EEF4FB;border-left:6px solid var(--tc);background:var(--tb)}
+.ll-tr-strand{--tc:#6B4FBB;--tb:#F3F0FB}.ll-tr-unit{--tc:#1565C0;--tb:#EEF4FB}.ll-tr-stop{--tc:#B3261E;--tb:#FCEEEE}.ll-tr-quiz{--tc:#8A6410;--tb:#FFF6DC}.ll-tr-dom{--tc:#B3261E;--tb:#FCEEEE}
+.ll-tr .t b{display:flex!important;align-items:center;gap:10px;flex-wrap:wrap}
+.ll-trt{font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--tc);border-radius:6px;padding:5px 8px}
+.ll-trwrap{margin:14px 0 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-tr{--tb:var(--paper)}}
+
+
+/* the daily Number Fluency chip (approved mockup number-fluency/phase3-mockups/ideas/5-daily-chip): dark with a gold ring,
+   right after Print; opens the lesson with the Number Fluency panel on This lesson's mix */
+.ll-b.ll-nf{background:#1A1614;color:#FBF7EF;border:1px solid #1A1614;box-shadow:0 0 0 3px #F6C96A;padding:0 14px;gap:6px;margin:0 3px;font-size:16px;font-weight:700}
+.ll-b.ll-nf svg{color:#F6C96A}
+.ll-b.ll-nf:hover{background:#2A2420;filter:none}
+.ll-b.ll-nf:focus-visible{outline:3px solid #1F4E8C;outline-offset:4px}
+
+/* the standard lesson row (Tim, 19 Dec, mockup 07 B): every button stays, in three labeled groups. TEACH big (green PDF,
+   black Slides, white Fluency with the gold bolt); PRACTICE and HELP smaller outline buttons; the Answer key is purple (Key colour) */
+.ll-lb.ll-lb3{align-items:flex-end;gap:8px 0}
+.ll-g{display:inline-flex;flex-direction:column;gap:3px;padding:0 12px;border-left:2px solid var(--line)}
+.ll-g-teach{border-left:0;padding-left:0}
+.ll-lb3>:not(.ll-g){margin-right:12px}
+.ll-gl{font:700 10.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;color:var(--ink-3)}
+.ll-gb{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ll-g-practice .ll-b,.ll-g-help .ll-b{min-height:44px;padding:0 11px;font-size:15px;border-radius:10px;border-width:1.5px;gap:6px}
+.ll-g-practice .ll-b svg,.ll-g-help .ll-b svg{width:16px;height:16px}
+.ll-g-help .ll-mr{min-height:44px}
+.ll-g-help .ll-sup{border-left:0;padding-left:2px}
+.ll-lb3 .ll-b.ll-nf{background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);box-shadow:none;margin:0}
+.ll-lb3 .ll-b.ll-nf svg{color:#B8860B}
+.ll-lb3 .ll-b.ll-nf:hover{background:#FFF4DC}
+.ll-b.ll-akey{color:#5B3FA8;border:2px solid #5B3FA8;font-weight:800}
+.ll-b.ll-akey:hover{background:#F1EDFB}
+@media (max-width:700px){
+  .ll-lb.ll-lb3{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+  .ll-g,.ll-lb3>:not(.ll-g){margin-right:0}
+  .ll-gb{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .ll-gb .ll-b,.ll-gb .ll-mr{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
+  .ll-gb .ll-sup{grid-column:1/-1}
+}
+/* one line at 1440: compact PRACTICE and HELP (words only, like mockup 07 B), the support chips under the HELP label */
+.ll-lb.ll-lb3{flex:1 1 100%}
+.ll-g-teach .ll-b{padding:0 12px;font-size:16.5px}
+.ll-g-practice .ll-b,.ll-g-help .ll-b,.ll-g-help .ll-mr{padding:0 9px;font-size:14.5px}
+.ll-g-practice .ll-b svg,.ll-g-help .ll-mr span[aria-hidden]{display:none}
+.ll-g-help .ll-sup small{display:none}
+.ll-g-help .ll-sup .ll-sc{width:30px}
+.ll-g{padding:0 9px}.ll-g-teach{padding-left:0}.ll-gb{gap:5px}
+.ll-g-help .ll-sup{gap:3px}.ll-g-help .ll-sup .ll-sc{width:27px}
+.ll-g-teach .ll-b{padding:0 11px;font-size:16px}
+/* assessment rows in the lesson list: the three-part Poster block on its own line under the name (Tim, 19 Dec, 15c + 15d) */
+.ll-tr .ab3{flex:1 1 100%;margin:0 0 6px}
+
+/* ---------- The grade page, wave 2 (Tim, 20 Dec: mockups 33 right and 30 A, "bold look"): a poster in the open domain's colour
+   beside a black countdown block, the year strip, two tabs (Teach, Plan the year), cream panels with black heading bars. */
+#maUnits.ll.gp{max-width:1440px;padding:0 0 40px;gap:0}
+.gp-poster{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border-bottom:3px solid #1A1614}
+.gp-hl{background:var(--gp-col,#7A9AC2);color:#1A1614;padding:18px 40px 18px;min-width:0}
+.gp-kick{font:500 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#1A1614}
+.gp-t{margin:4px 0 0;font:800 clamp(56px,6vw,88px)/.88 Archivo,system-ui,sans-serif;letter-spacing:-.045em;color:#1A1614}
+.gp-t .serif{display:block;font:italic 500 clamp(28px,3vw,42px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.015em;margin-top:4px}
+.gp-meta{margin-top:10px;font:500 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+.gp-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.gp-tabs{display:inline-flex;border:3px solid #1A1614;border-radius:12px;overflow:hidden;background:#FBF7EF;box-shadow:3px 3px 0 #1A1614}
+.gp-tabs button{min-height:48px;padding:0 20px;border:0;background:transparent;color:#1A1614;font:700 17px Archivo,system-ui,sans-serif;cursor:pointer}
+.gp-tabs button[aria-selected="true"]{background:#1A1614;color:#FBF7EF}
+.gp-dl{position:relative}
+.gp-dl summary{list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border:3px solid #1A1614;border-radius:12px;background:#FBF7EF;color:#1A1614;font:700 17px Archivo,system-ui,sans-serif;cursor:pointer;box-shadow:3px 3px 0 #1A1614}
+.gp-dl summary::-webkit-details-marker{display:none}
+.gp-dl summary i{font-style:normal;font-size:14px}
+.gp-dlm{position:absolute;z-index:60;top:calc(100% + 8px);left:0;width:340px;max-width:calc(100vw - 32px);background:#FBF7EF;border:3px solid #1A1614;border-radius:14px;box-shadow:5px 5px 0 #1A1614;padding:6px}
+.gp-dlm a{display:block;padding:10px 12px;border-radius:9px;color:#1A1614;text-decoration:none;min-height:44px}
+.gp-dlm a:hover,.gp-dlm a:focus-visible{background:#F6EEDC}
+.gp-dlm b{display:block;font-size:16.5px}
+.gp-dlm small{display:block;font-size:14px;color:#3B322A;margin-top:2px}
+.gp-back{min-height:48px;padding:0 14px;border:2px solid #1A1614;border-radius:12px;background:#F6C96A;color:#1A1614;font:700 16px Archivo,system-ui,sans-serif;cursor:pointer}
+.gp-cd{background:#1A1614;color:#FBF7EF;padding:18px 32px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.gp-cdh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.gp-cdh .mono{font:500 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#CFC6B8}
+.gp-cdh .gp-pl{margin-left:auto}
+.gp-pace{display:inline-flex;border:2px solid #4A423B;border-radius:10px;overflow:hidden}
+.gp-pace button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;min-width:92px;padding:2px 10px;border:0;border-left:1px solid #4A423B;background:transparent;color:#FBF7EF;font:inherit;cursor:pointer}
+.gp-pace button:first-child{border-left:0}
+.gp-pace button b{font-size:15.5px;font-weight:700}
+.gp-pace button small{font-size:12px;color:#CFC6B8}
+.gp-pace button[aria-selected="true"]{background:#F6C96A;color:#1A1614}
+.gp-pace button[aria-selected="true"] small{color:#3B322A}
+.gp-big{display:flex;align-items:center;gap:16px;margin-top:4px}
+.gp-big>b{font:800 104px/.85 Archivo,system-ui,sans-serif;color:#F6C96A;letter-spacing:-.04em}
+.gp-big .serif{display:block;font:italic 500 34px/1.1 Fraunces,Georgia,serif;color:#FBF7EF}
+.gp-big small{display:block;font-size:16px;color:#E9E2D3;margin-top:4px}
+.gp-big small b{color:#FBF7EF}
+.gp-steps{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;position:relative}
+.gp-steps::before{content:'';position:absolute;left:8px;right:8px;top:7px;height:3px;background:#5A5149}
+.gp-steps li{position:relative;min-width:0}
+.gp-steps i{display:block;width:16px;height:16px;border-radius:50%;border:3px solid #FBF7EF;background:#1A1614;position:relative;margin-bottom:6px}
+.gp-steps .k-t i{background:#F6C96A;border-color:#F6C96A}
+.gp-steps .k-u i{background:#E86A5C;border-color:#E86A5C}
+.gp-steps .k-x i{background:#FBF7EF}
+.gp-steps b{display:block;font-size:14.5px;line-height:1.2}
+.gp-steps .k-u b{color:#F6A99F}
+.gp-steps small{display:block;font-size:13px;color:#CFC6B8;margin-top:2px}
+/* the year strip */
+.gp-year.ll-tiles{display:block;padding:12px 40px 4px}
+.gp-yh .mono{font:500 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.gp-yg{display:grid;grid-template-rows:auto auto;column-gap:4px;row-gap:4px;margin-top:4px}
+.gp-here{grid-row:1;position:relative;height:30px}
+.gp-here b{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#1A1614;color:#F6C96A;font-size:14px;font-weight:700;padding:4px 10px;border-radius:7px}
+.gp-here b::after{content:'';position:absolute;left:50%;bottom:-6px;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#1A1614}
+.gp-here.l b{left:0;transform:none}.gp-here.l b::after{left:12px}
+.gp-here.r b{left:auto;right:0;transform:none}.gp-here.r b::after{left:auto;right:6px}
+.gp-yb{grid-row:2;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:0;min-height:58px;padding:6px 10px;border:2px solid rgba(26,22,20,.35);border-radius:10px;color:#1A1614;font:inherit;text-align:left;cursor:pointer;overflow:hidden}
+.gp-yb b{display:block;max-width:100%;font-size:15.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gp-yb b .mono{font:700 14px "JetBrains Mono",ui-monospace,monospace}
+.gp-yb small{display:block;max-width:100%;font:500 12.5px "JetBrains Mono",ui-monospace,monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gp-yb.sel{border:3px solid #1A1614;box-shadow:3px 3px 0 #1A1614;outline:3px solid #F6C96A;outline-offset:-6px}
+.gp-yb:hover,.gp-yb:focus-visible{border-color:#1A1614}
+.gp-yb .gp-ok{position:absolute;top:4px;right:6px;font-style:normal;font-weight:800}
+/* panels */
+.gp-panel{background:#F6EEDC;border:3px solid #1A1614;border-radius:14px;box-shadow:4px 4px 0 #1A1614;min-width:0;overflow:hidden;color:#1A1614}
+.gp-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0;background:#1A1614;color:#FBF7EF;padding:10px 16px;font:800 20px/1.2 Archivo,system-ui,sans-serif}
+.gp-bar small{font:500 14.5px Archivo,system-ui,sans-serif;color:#E0D7C8;margin-left:10px}
+.gp-n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#F6C96A;color:#1A1614;font:800 17px Archivo,system-ui,sans-serif;font-style:normal;flex:0 0 auto}
+.gp-bar .ll-strands{display:inline-flex;gap:6px;flex-wrap:wrap}
+.gp-tw{margin-left:auto;min-height:44px;padding:0 14px;border:2px solid #F6C96A;border-radius:10px;background:#F6C96A;color:#1A1614;font:700 15.5px Archivo,system-ui,sans-serif;cursor:pointer}
+.gp-pb{padding:12px;display:grid;gap:8px}
+.gp-note{margin:0;font-size:16px;line-height:1.4}
+.gp-teach{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:start;padding:16px 40px 0}
+.gp-units{position:sticky;top:8px}
+.gp-u{display:flex;align-items:center;gap:8px;width:100%;min-height:56px;padding:8px 12px;border:2px solid #1A1614;border-radius:10px;background:#FFFDF8;color:#1A1614;font:inherit;text-align:left;cursor:pointer}
+.gp-u>span{flex:1;min-width:0}
+.gp-u b{display:block;font-size:16px;line-height:1.2}
+.gp-u small{display:block;font:500 13px "JetBrains Mono",ui-monospace,monospace;color:#3B322A;margin-top:2px}
+.gp-u.now{background:#1A1614;color:#FBF7EF;box-shadow:0 0 0 3px #F6C96A}
+.gp-u.now small{color:#F6C96A}
+.gp-ok{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#2E7D32;color:#fff;font-style:normal;font-weight:800;font-size:15px;flex:0 0 auto}
+.gp-go{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#F6C96A;color:#1A1614;font-style:normal;font-size:13px;flex:0 0 auto}
+.gp-dx{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;border:2px dashed #B3261E;border-radius:10px;background:#FFF1EF}
+.gp-dx .mono{font:700 12.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;background:#B3261E;color:#fff;padding:3px 7px;border-radius:5px}
+.gp-dx b{font-size:16px}
+.gp-oc{display:flex;gap:6px;flex-wrap:wrap}
+.gp-oc button{flex:1;min-height:44px;padding:0 8px;border:2px solid #1A1614;border-radius:10px;background:#FFFDF8;color:#1A1614;font:600 14.5px Archivo,system-ui,sans-serif;cursor:pointer}
+.gp-main{min-width:0}
+.gp-scroll{display:grid;gap:14px;min-width:0;padding:14px 14px 18px;max-height:max(560px,calc(100vh - 96px));overflow:auto;overscroll-behavior:contain;background:var(--bg,#FBF7EF)}
+.gp-scroll:focus{outline:none}
+/* Plan the year */
+.gp-plan{display:grid;gap:16px;padding:16px 40px 0}
+.gp-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.gp-q+.gp-q{border-top:2px solid #E0D3B8;padding-top:8px}
+.gp-qh{font:700 13px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;margin:2px 0 4px}
+.gp-li{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 10px;border:0;border-radius:9px;background:transparent;color:#1A1614;font:600 15.5px Archivo,system-ui,sans-serif;text-align:left;cursor:pointer}
+.gp-li span{flex:1;min-width:0}
+.gp-li small{font:500 13px "JetBrains Mono",ui-monospace,monospace;color:#3B322A;white-space:nowrap}
+.gp-li:hover,.gp-li:focus-visible{background:#FFFDF8;outline:2px solid #1A1614}
+.gp-li.now{background:#FFF1C9;font-weight:800}
+.gp-sw{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid rgba(26,22,20,.4);flex:0 0 auto}
+.gp-dc{flex:0 0 auto !important;min-width:44px;text-align:center;padding:4px 6px;border-radius:6px;font:700 13px "JetBrains Mono",ui-monospace,monospace}
+.gp-bl{display:block;margin-top:6px;padding:10px 12px;border-radius:10px;background:#FFF1C9;color:#1A1614;font-weight:600;min-height:44px}
+.gp-pt{width:100%;border:0;cursor:pointer;justify-content:space-between;text-align:left;min-height:56px}
+.gp-pt small{display:block;margin:2px 0 0}
+.gp-pt b{font-size:16px;color:#F6C96A;white-space:nowrap}
+.gp-pbody{background:var(--bg,#FBF7EF);color:var(--ink,#1A1614)}
+#maUnits.gp>.ma-gp,#maUnits.gp>[data-group-planner]{margin:16px 40px 0}
+@media (max-width:1100px){.gp-poster{grid-template-columns:1fr}.gp-sum{grid-template-columns:1fr}}
+@media (max-width:900px){.gp-teach{grid-template-columns:1fr}.gp-units{position:static}}
+@media (max-width:760px){
+  #maUnits.ll.gp{padding:0 0 30px !important}
+  .gp-hl,.gp-cd{padding:16px}
+  .gp-year.ll-tiles,.gp-teach,.gp-plan{padding-left:12px;padding-right:12px}
+  .gp-yg{display:flex;flex-direction:column}
+  .gp-here{height:auto}.gp-here b{position:static;transform:none;display:inline-block}.gp-here b::after{display:none}
+  .gp-yb{min-height:48px}
+  .gp-scroll{max-height:none;overflow:visible;padding:10px 8px}
+  .gp-steps{grid-auto-flow:row}.gp-steps::before{display:none}
+  .gp-cdh .gp-pl{margin-left:0}
+  .gp-pace{width:100%}.gp-pace button{flex:1;min-width:0}
+  .gp-big>b{font-size:72px}.gp-big .serif{font-size:26px}
+}
+/* a block of one or two weeks in the year strip: its code only (the full name is in its tip and label) */
+.gp-yb.nar{padding:4px 2px;align-items:center}
+.gp-yb.nar b{font-size:0}.gp-yb.nar b .mono{font-size:12.5px}
+.gp-yb.nar small,.gp-yb.nar .gp-ok{display:none}
+.gp-yb.nar.done{box-shadow:inset 0 -5px 0 #2E7D32}
+@media (max-width:760px){.gp-yb,.gp-yb.nar{min-height:52px;padding:6px 10px;align-items:flex-start;flex:0 0 auto}.gp-yb.nar b{font-size:15.5px}.gp-yb.nar small{display:block}}

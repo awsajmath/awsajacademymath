@@ -1,0 +1,65 @@
+{
+ "warm-3": {
+  "goal": "We find: 1/5 of 30.",
+  "steps": [
+   "Draw a bar for 30 in 5 equal parts.",
+   "1/5 is 1 part. Find 30 ÷ 5 = 6.",
+   "So 1/5 of 30 is 6."
+  ],
+  "why": "5 equal parts of 6 make 30.",
+  "say": [
+   "1/5 is 1 part.",
+   "30 ÷ 5 = 6.",
+   "1/5 of 30 is 6."
+  ],
+  "answer": "1/5 of 30 is 6."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 6 × 10, then that answer × 10.",
+  "steps": [
+   "× 10: every digit moves 1 place to the left.",
+   "6 ones become 6 tens: 6 × 10 = 60.",
+   "6 tens become 6 hundreds: 60 × 10 = 600.",
+   "So 6 × 10 = 60, then 60 × 10 = 600."
+  ],
+  "why": "Each × 10 makes the number 10 times bigger. The 0s hold the empty places.",
+  "say": [
+   "6 × 10 = 60.",
+   "60 × 10 = 600."
+  ],
+  "answer": "6 × 10 = 60. 60 × 10 = 600."
+ },
+ "warm-2": {
+  "goal": "We find: 476 + 358 = .",
+  "steps": [
+   "Write 476 over 358, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",
+   "Tens: 7 + 5 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred: 3 tens left.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
+   "So 476 + 358 = 834."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 14. Exchange 10.",
+   "Tens: 13. Exchange 10.",
+   "476 + 358 = 834."
+  ],
+  "answer": "476 + 358 = 834."
+ }
+}

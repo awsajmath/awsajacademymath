@@ -1,0 +1,332 @@
+{
+ "warm-0": {
+  "goal": "We find: 16 − 9 = ?",
+  "steps": [
+   "Start at 16.",
+   "Jump back 6 to 10. 9 is 6 and 3.",
+   "10 − 3 = 7.",
+   "So 16 − 9 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 9 = 16.",
+  "say": [
+   "Jump back 6 to 10.",
+   "3 more back is 7.",
+   "16 − 9 = 7."
+  ],
+  "answer": "16 − 9 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "pre-1": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: 10 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 10. Count the jumps.",
+   "So 10 mm = 1 cm. That is 1 jumps of 10."
+  ],
+  "why": "1 groups of 10 mm make 10 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "10 mm = 1 cm."
+  ],
+  "answer": "10 mm = 1 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "ido-0": {
+  "goal": "We decide: the best unit for a crayon.",
+  "steps": [
+   "Think of a real crayon.",
+   "It is a few cm long. mm gives a big number.",
+   "A meter is far too long.",
+   "So circle cm."
+  ],
+  "why": "A crayon is about as long as a hand, so cm fits.",
+  "say": [
+   "A crayon is short.",
+   "It is a few cm.",
+   "Circle cm."
+  ],
+  "answer": "Circle cm."
+ },
+ "ido-1": {
+  "goal": "We decide: <, > or = for 1 m and 1 cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "Compare 100 cm and 1 cm.",
+   "So 1 m > 1 cm. Write >."
+  ],
+  "why": "1 m is 100 cm, and 100 is more than 1.",
+  "say": [
+   "1 m = 100 cm.",
+   "100 cm is more.",
+   "Write >."
+  ],
+  "answer": "1 m > 1 cm. Write >."
+ },
+ "ido-2": {
+  "goal": "We find: 7 cm in mm, and the longer length.",
+  "steps": [
+   "1 cm = 10 mm, so 7 cm = 70 mm.",
+   "Compare 70 mm and 65 mm.",
+   "So 7 cm = 70 mm. Circle 7 cm. It is longer."
+  ],
+  "why": "70 mm is more than 65 mm.",
+  "say": [
+   "7 cm = 70 mm.",
+   "70 is more than 65.",
+   "Circle 7 cm."
+  ],
+  "answer": "7 cm = 70 mm. Circle 7 cm. It is longer."
+ },
+ "wedo-0": {
+  "goal": "We decide: the best unit for a football field.",
+  "steps": [
+   "Think of a real football field.",
+   "It is much longer than a meter stick.",
+   "So circle m."
+  ],
+  "why": "A field is very long, so meters fit.",
+  "say": [
+   "A field is very long.",
+   "Use meters.",
+   "Circle m."
+  ],
+  "answer": "Circle m."
+ },
+ "wedo-1": {
+  "goal": "We decide: the best unit for an ant.",
+  "steps": [
+   "Think of a real ant.",
+   "It is shorter than 1 cm.",
+   "So circle mm."
+  ],
+  "why": "An ant is tiny, shorter than 1 cm, so mm fits.",
+  "say": [
+   "An ant is tiny.",
+   "Shorter than 1 cm.",
+   "Circle mm."
+  ],
+  "answer": "Circle mm."
+ },
+ "wedo-3": {
+  "goal": "We find: which animal is longer.",
+  "steps": [
+   "1 cm = 10 mm, so 4 cm = 40 mm.",
+   "Compare 40 mm and 6 mm.",
+   "So 4 cm = 40 mm. Circle the worm. It is longer."
+  ],
+  "why": "40 mm is more than 6 mm.",
+  "say": [
+   "4 cm = 40 mm.",
+   "40 is more than 6.",
+   "Circle the worm."
+  ],
+  "answer": "4 cm = 40 mm. Circle the worm. It is longer."
+ },
+ "youdo-0": {
+  "goal": "We decide: the best unit for a door.",
+  "steps": [
+   "Think of a real door.",
+   "It is taller than a meter stick.",
+   "So circle m."
+  ],
+  "why": "A door is about 2 m tall, so meters fit.",
+  "say": [
+   "A door is tall.",
+   "Use meters.",
+   "Circle m."
+  ],
+  "answer": "Circle m."
+ },
+ "youdo-1": {
+  "goal": "We decide: the best unit for an eraser.",
+  "steps": [
+   "Think of a real eraser.",
+   "It is a few cm long.",
+   "So circle cm."
+  ],
+  "why": "An eraser is a few cm long, so cm fits.",
+  "say": [
+   "An eraser is short.",
+   "It is a few cm.",
+   "Circle cm."
+  ],
+  "answer": "Circle cm."
+ },
+ "youdo-2": {
+  "goal": "We decide: <, > or = for 1 cm and 1 mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "Compare 10 mm and 1 mm.",
+   "So 1 cm > 1 mm. Write >."
+  ],
+  "why": "1 cm is 10 mm, and 10 is more than 1.",
+  "say": [
+   "1 cm = 10 mm.",
+   "10 mm is more.",
+   "Write >."
+  ],
+  "answer": "1 cm > 1 mm. Write >."
+ },
+ "youdo-6": {
+  "goal": "We find: who is taller.",
+  "steps": [
+   "1 m = 100 cm.",
+   "Compare 100 cm and 131 cm.",
+   "So 1 m = 100 cm. Circle Omar. Omar is taller."
+  ],
+  "why": "131 cm is more than 100 cm.",
+  "say": [
+   "1 m = 100 cm.",
+   "131 is more than 100.",
+   "Circle Omar."
+  ],
+  "answer": "1 m = 100 cm. Circle Omar. Omar is taller."
+ },
+ "exit-0": {
+  "goal": "We decide: <, > or = for 50 cm and 1 m.",
+  "steps": [
+   "1 m = 100 cm.",
+   "Compare 50 cm and 100 cm.",
+   "So 50 cm < 1 m. Write <."
+  ],
+  "why": "50 is less than 100.",
+  "say": [
+   "1 m = 100 cm.",
+   "50 is less than 100.",
+   "Write <."
+  ],
+  "answer": "50 cm < 1 m. Write <.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 8 cm in mm, and the longer length.",
+  "steps": [
+   "1 cm = 10 mm, so 8 cm = 80 mm.",
+   "Compare 94 mm and 80 mm.",
+   "So 8 cm = 80 mm. Circle 94 mm. It is longer."
+  ],
+  "why": "94 mm is more than 80 mm.",
+  "say": [
+   "8 cm = 80 mm.",
+   "94 is more than 80.",
+   "Circle 94 mm."
+  ],
+  "answer": "8 cm = 80 mm. Circle 94 mm. It is longer.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "Change 3 m to cm: 3 × 100 = 300 cm.",
+   "Compare 2 cm, 98 cm and 300 cm.",
+   "So the order is 2 cm, 98 cm, 3 m."
+  ],
+  "why": "2 is less than 98, and 98 cm is less than 1 m.",
+  "say": [
+   "Find the longest.",
+   "Compare the cm.",
+   "2 cm, 98 cm, 3 m."
+  ],
+  "answer": "The order is 2 cm, 98 cm, 3 m."
+ },
+ "youdo-5": {
+  "goal": "We find: 6 cm in mm, and the longer length.",
+  "steps": [
+   "1 cm = 10 mm, so 6 cm = 60 mm.",
+   "Compare 60 mm and 50 mm.",
+   "So 6 cm = 60 mm. Circle 6 cm. It is longer."
+  ],
+  "why": "60 mm is more than 50 mm.",
+  "say": [
+   "6 cm = 60 mm.",
+   "60 is more than 50.",
+   "Circle 6 cm."
+  ],
+  "answer": "6 cm = 60 mm. Circle 6 cm. It is longer."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Khawla right about a door in mm?",
+  "steps": [
+   "Can mm measure a door? Yes, with many mm.",
+   "A door is about 2,000 mm. That is a very big number.",
+   "So circle No. The best unit for a door is m."
+  ],
+  "why": "You can use mm, but meters give a small, easy number.",
+  "say": [
+   "You can use mm.",
+   "The number is very big.",
+   "The best unit is m."
+  ],
+  "answer": "Circle No. The best unit for a door is m."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer: 1 m or 1 mm?",
+  "steps": [
+   "1 m = 1,000 mm.",
+   "1,000 has more digits than 1, so 1,000 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "mm is the smallest unit.",
+   "m is the longest unit."
+  ],
+  "answer": "1 m is longer than 1 mm."
+ },
+ "warm-3": {
+  "goal": "We find: 5 × 7 = ?",
+  "steps": [
+   "Turn it: 5 × 7 = 7 × 5.",
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 5 × 7 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "5 × 7 = 35."
+  ],
+  "answer": "5 × 7 = 35."
+ }
+}

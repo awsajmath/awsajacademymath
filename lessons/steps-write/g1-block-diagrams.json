@@ -1,0 +1,235 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 12 − 5 = ?",
+  "steps": [
+   "Start at 12.",
+   "Jump back 2 to 10. 5 is 2 and 3.",
+   "10 − 3 = 7.",
+   "So 12 − 5 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 5 = 12.",
+  "say": [
+   "Jump back 2 to 10.",
+   "3 more back is 7.",
+   "12 − 5 = 7."
+  ],
+  "answer": "12 − 5 = 7."
+ },
+ "pre-2": {
+  "goal": "We find: 9 − 7 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 7.",
+   "Count what is left: 1, 2.",
+   "So 9 − 7 = 2."
+  ],
+  "why": "9 take away 7 leaves 2. Check: 2 + 7 = 9.",
+  "say": [
+   "9 take away 7.",
+   "Count what is left.",
+   "9 − 7 = 2."
+  ],
+  "answer": "9 − 7 = 2."
+ },
+ "pre-1": {
+  "goal": "We decide: which tower is the tallest?",
+  "steps": [
+   "They stand on the same floor.",
+   "B reaches highest.",
+   "So circle B. It is the tallest."
+  ],
+  "why": "On the same floor, the one that reaches highest is the tallest. B has the most blocks: 7.",
+  "say": [
+   "The tallest tower has the most blocks.",
+   "B is the tallest."
+  ],
+  "answer": "B is the tallest."
+ },
+ "exit-0": {
+  "goal": "We find: how many more like yellow than red.",
+  "steps": [
+   "Find the yellow column and the red column. Each shaded block is 1.",
+   "Count the shaded blocks in each column.",
+   "Yellow is 11 and red is 5.",
+   "Subtract to find how many more.",
+   "So 11 − 5 = 6. 6 more like yellow than red."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Yellow is 11.",
+   "Red is 5.",
+   "11 − 5 = 6.",
+   "6 more like yellow than red."
+  ],
+  "answer": "6 more like yellow than red.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "exit-1": {
+  "goal": "We find: how many children chose mint.",
+  "steps": [
+   "Find the mint column.",
+   "Each shaded block is 1.",
+   "Count the shaded blocks in the mint column.",
+   "So there are 3 shaded blocks. 3 children chose mint."
+  ],
+  "why": "Each shaded block is 1, so we count the shaded blocks.",
+  "say": [
+   "Find the mint column.",
+   "Each block is 1.",
+   "3 children chose mint."
+  ],
+  "answer": "3 children chose mint.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "ido-0": {
+  "goal": "We find: how many children chose strawberry.",
+  "steps": [
+   "Find the strawberry column.",
+   "Each shaded block is 1.",
+   "Count the shaded blocks in the strawberry column.",
+   "So there are 7 shaded blocks. 7 children chose strawberry."
+  ],
+  "why": "Each shaded block is 1, so we count the shaded blocks.",
+  "say": [
+   "Find the strawberry column.",
+   "Each block is 1.",
+   "7 children chose strawberry."
+  ],
+  "answer": "7 children chose strawberry."
+ },
+ "ido-1": {
+  "goal": "We find: how many more chose chocolate than strawberry.",
+  "steps": [
+   "Find the chocolate column and the strawberry column. Each shaded block is 1.",
+   "Count the shaded blocks in each column.",
+   "Chocolate is 9 and strawberry is 7.",
+   "Subtract to find how many more.",
+   "So 9 − 7 = 2. 2 more chose chocolate than strawberry."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Chocolate is 9.",
+   "Strawberry is 7.",
+   "9 − 7 = 2.",
+   "2 more chose chocolate than strawberry."
+  ],
+  "answer": "2 more chose chocolate than strawberry."
+ },
+ "warm-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 1 single mark.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 10, 11. There are 11 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 11 tally marks."
+  ],
+  "answer": "There are 11 tally marks."
+ },
+ "wedo-2": {
+  "goal": "We find: how many more like yellow than red.",
+  "steps": [
+   "Find the yellow column and the red column. Each shaded block is 1.",
+   "Count the shaded blocks in each column.",
+   "Yellow is 11 and red is 5.",
+   "Subtract to find how many more.",
+   "So 11 − 5 = 6. 6 more like yellow than red."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Yellow is 11.",
+   "Red is 5.",
+   "11 − 5 = 6.",
+   "6 more like yellow than red."
+  ],
+  "answer": "6 more like yellow than red."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose a dog.",
+  "steps": [
+   "Find the dog column.",
+   "Each shaded block is 1.",
+   "Count the shaded blocks in the dog column.",
+   "So there are 8 shaded blocks. 8 children chose a dog."
+  ],
+  "why": "Each shaded block is 1, so we count the shaded blocks.",
+  "say": [
+   "Find the dog column.",
+   "Each block is 1.",
+   "8 children chose a dog."
+  ],
+  "answer": "8 children chose a dog."
+ },
+ "youdo-3": {
+  "goal": "We find: how many more chose a dog than a cat.",
+  "steps": [
+   "Find the dog column and the cat column. Each shaded block is 1.",
+   "Count the shaded blocks in each column.",
+   "Dog is 8 and cat is 6.",
+   "Subtract to find how many more.",
+   "So 8 − 6 = 2. 2 more chose a dog than a cat."
+  ],
+  "why": "The difference between the two numbers tells how many more.",
+  "say": [
+   "Dog is 8.",
+   "Cat is 6.",
+   "8 − 6 = 2.",
+   "2 more."
+  ],
+  "answer": "2 more chose a dog than a cat."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children chose a cat, a dog or a bird.",
+  "steps": [
+   "Find the cat, dog and bird columns. Each shaded block is 1.",
+   "Count the shaded blocks in each column.",
+   "Cat is 6, dog is 8 and bird is 5.",
+   "Add 2 numbers first. Then add the next one.",
+   "So 6 + 8 = 14 and 14 + 5 = 19. 6 + 8 + 5 = 19 children."
+  ],
+  "why": "All the columns added together give the total.",
+  "say": [
+   "Count each column.",
+   "Add 2 numbers at a time.",
+   "There are 19 children."
+  ],
+  "answer": "6 + 8 + 5 = 19 children."
+ },
+ "warm-3": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "Count 4 dots, then 4 more.",
+   "Count on from 4: 5, 6, 7, 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same again: 4 and 4 more.",
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ }
+}

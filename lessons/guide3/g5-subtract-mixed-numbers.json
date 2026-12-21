@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Tiny thinks we cannot do it.",
-   "ask": "Is Tiny right?",
+   "say": "Amal thinks we cannot do it.",
+   "ask": "Is Amal right?",
    "look_for": {
     "right": "No. Break a whole: 3 2/10 = 2 12/10 . 2 12/10 − 1 5/10 = 1 7/10 .",
     "mistake": "Saying Yes: thinks we cannot take a bigger part away."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much does Filip have left after 1 1/2 kg?",
+   "ask": "How much does Faisal have left after 1 1/2 kg?",
    "look_for": {
     "right": "1: 1/2 = 2/4 ; 3 − 1 = 2; 3/4 − 2/4 = 1/4 ; 2 1/4 · 2: 1/3 = 3/9 ; 4 3/9 = 3 12/9 ; 3 − 1 = 2; 12/9 − 5/9 = 7/9 ; 2 7/9 · 3: 4 2/5 − 1 1/2 = 4 4/10 − 1 5/10 = 2 9/10 ; 2 9/10 − 2 3/4 = 2 18/20 − 2 15/20 = 3/20 kg",
     "mistake": "Stopping at 2 9/10 kg for 3: answers only part of it."

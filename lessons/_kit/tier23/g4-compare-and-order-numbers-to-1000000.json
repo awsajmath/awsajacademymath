@@ -15,7 +15,7 @@
   "8f69e2984d": "Smaller: compare 380 and 308 first. Then 477,380 and 477,308.",
   "a78b461f5f": "Fewer: do the first pair only. Point to the thousands: 6 and 5.",
   "a8d39411d7": "Fewer: order 3 numbers, 45,985, 45,006 and 4,923. Then place 45,590.",
-  "21f0d79dae": "Smaller: is 74 > 740 because 7 > 4? Count the digits. Then 7,489 and 74,890.",
+  "0f09968e82": "Smaller: is 74 > 740 because 7 > 4? Count the digits. Then 7,489 and 74,890.",
   "b74998d71a": "Give the first step: point to the ten thousands, 6 and 5. Student says greater or less.",
   "b5d22a29fb": "Fewer: do 52,400 and 52,040 only. Point to the hundreds first.",
   "731e1bc95a": "Prerequisite first: 40,000 + 6 = 40,006 alone. Then compare.",

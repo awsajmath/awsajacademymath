@@ -1,0 +1,326 @@
+{
+ "ido-0": {
+  "goal": "We find: 4 km = ? m and 4,000 m = ? km and 3 m = ? cm.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "4 km: × 1,000, digits move 3 places left. 4 × 1,000 = 4,000.",
+   "4,000 m: ÷ 1,000, digits move 3 places right. 4,000 ÷ 1,000 = 4.",
+   "3 m: × 100, digits move 2 places left. 3 × 100 = 300.",
+   "So the answers are 4,000 m, 4 km and 300 cm."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "4 km = 4,000 m, 4,000 m = 4 km and 3 m = 300 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 kg = ? g and 1 L = ? mL and 1 m = ? cm and 1 cm = ? mm.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "1 L = 1,000 mL.",
+   "1 m = 100 cm.",
+   "1 cm = 10 mm.",
+   "So the answers are 1,000 g, 1,000 mL, 100 cm and 10 mm."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g. Milli means one thousandth: 1,000 mL fill 1 L. Centi means one hundredth: 100 cm make 1 m. Each cm is split into 10 equal mm.",
+  "say": [
+   "Kilo means 1,000.",
+   "1 m = 100 cm.",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 kg = 1,000 g, 1 L = 1,000 mL, 1 m = 100 cm and 1 cm = 10 mm."
+ },
+ "wedo-1": {
+  "goal": "We find: 3.4 km = ? m and 250 cm = ? m.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "3.4 km: × 1,000, digits move 3 places left. 3.4 × 1,000 = 3,400.",
+   "250 cm: ÷ 100, digits move 2 places right. 250 ÷ 100 = 2.5.",
+   "So 3.4 km = 3,400 m and 250 cm = 2.5 m."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "3.4 km = 3,400 m and 250 cm = 2.5 m."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 km = ? m and 7 m = ? cm.",
+  "steps": [
+   "2 km: × 1,000, digits move 3 places left. 2 × 1,000 = 2,000.",
+   "7 m: × 100, digits move 2 places left. 7 × 100 = 700.",
+   "So 2 km = 2,000 m and 7 m = 700 cm."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "1 km = 1,000 m.",
+   "2 km = 2,000 m."
+  ],
+  "answer": "2 km = 2,000 m and 7 m = 700 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: 2.5 kg = ? g and 0.5 L = ? mL and 1.25 m = ? cm.",
+  "steps": [
+   "2.5 kg: × 1,000, digits move 3 places left. 2.5 × 1,000 = 2,500.",
+   "0.5 L: × 1,000, digits move 3 places left. 0.5 × 1,000 = 500.",
+   "1.25 m: × 100, digits move 2 places left. 1.25 × 100 = 125.",
+   "So the answers are 2,500 g, 500 mL and 125 cm."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "2.5 kg = 2,500 g."
+  ],
+  "answer": "2.5 kg = 2,500 g, 0.5 L = 500 mL and 1.25 m = 125 cm."
+ },
+ "exit-0": {
+  "goal": "We find: 4 km = ? m and 9 m = ? cm.",
+  "steps": [
+   "4 km: × 1,000, digits move 3 places left. 4 × 1,000 = 4,000.",
+   "9 m: × 100, digits move 2 places left. 9 × 100 = 900.",
+   "So 4 km = 4,000 m and 9 m = 900 cm."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "1 km = 1,000 m.",
+   "4 km = 4,000 m."
+  ],
+  "answer": "4 km = 4,000 m and 9 m = 900 cm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 kg = ? g and 3 L = ? mL.",
+  "steps": [
+   "5 kg: × 1,000, digits move 3 places left. 5 × 1,000 = 5,000.",
+   "3 L: × 1,000, digits move 3 places left. 3 × 1,000 = 3,000.",
+   "So 5 kg = 5,000 g and 3 L = 3,000 mL."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "5 kg = 5,000 g."
+  ],
+  "answer": "5 kg = 5,000 g and 3 L = 3,000 mL."
+ },
+ "youdo-2": {
+  "goal": "We find: 6,000 g = ? kg and 80 mm = ? cm.",
+  "steps": [
+   "6,000 g: ÷ 1,000, digits move 3 places right. 6,000 ÷ 1,000 = 6.",
+   "80 mm: ÷ 10, digits move 1 place right. 80 ÷ 10 = 8.",
+   "So 6,000 g = 6 kg and 80 mm = 8 cm."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "1,000 g = 1 kg.",
+   "6,000 g = 6 kg."
+  ],
+  "answer": "6,000 g = 6 kg and 80 mm = 8 cm."
+ },
+ "ido-1": {
+  "goal": "We find: the mass of 3 bags in kg.",
+  "steps": [
+   "Multiply: 3 × 200 g = 600 g.",
+   "1,000 g = 1 kg. g to kg is small to big: divide by 1,000.",
+   "Write 600 in a place value chart. ÷ 1,000: digits move 3 places right.",
+   "So 3 × 200 g = 600 g = 600 ÷ 1,000 = 0.6 kg."
+  ],
+  "why": "6 hundreds move 3 places right to 6 tenths. Check: 0.6 × 1,000 = 600.",
+  "say": [
+   "3 bags make 600 g.",
+   "Divide by 1,000.",
+   "It is 0.6 kg."
+  ],
+  "answer": "3 × 200 g = 600 g = 0.6 kg."
+ },
+ "wedo-2": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "1.5 m: × 100 = 150 cm. 15 cm < 150 cm.",
+   "5.1 L: × 1,000 = 5,100 mL. Equal.",
+   "1 m = 100 cm. 101 cm > 100 cm.",
+   "So the signs are <, = and >."
+  ],
+  "why": "Change one side so both use the same unit, then compare.",
+  "say": [
+   "Same unit first.",
+   "Compare the numbers.",
+   "<, =, >."
+  ],
+  "answer": "15 cm < 1.5 m, 5.1 L = 5,100 mL and 101 cm > 1 m."
+ },
+ "wedo-3": {
+  "goal": "We decide: m to km, multiply by 1,000?",
+  "steps": [
+   "A km is the bigger unit. 1,000 m = 1 km.",
+   "Small to big gives fewer units, so divide.",
+   "So circle No. Divide by 1,000: 3,000 m = 3 km."
+  ],
+  "why": "There are fewer km than m, so the number gets smaller.",
+  "say": [
+   "km is the bigger unit.",
+   "Small to big: divide.",
+   "Circle No."
+  ],
+  "answer": "No. m to km is small to big, so divide by 1,000 (3,000 m = 3 km)."
+ },
+ "youdo-6": {
+  "goal": "We find: the car's mass in kg, then in g.",
+  "steps": [
+   "1 t = 1,000 kg. Big to small: × 1,000.",
+   "1.3 × 1,000: digits move 3 places left. 1.3 t = 1,300 kg.",
+   "1 kg = 1,000 g. × 1,000 again.",
+   "So 1.3 t = 1,300 kg, and 1,300 kg = 1,300,000 g."
+  ],
+  "why": "Each step is big to small, so multiply by 1,000 twice.",
+  "say": [
+   "t to kg: × 1,000.",
+   "kg to g: × 1,000.",
+   "1,300,000 g."
+  ],
+  "answer": "1.3 t = 1,300 kg = 1,300,000 g."
+ },
+ "exit-1": {
+  "goal": "We decide: which is greater, 15 cm or 1.5 m.",
+  "steps": [
+   "1 m = 100 cm. Big to small: × 100.",
+   "1.5 × 100: digits move 2 places left. Compare with 15 cm.",
+   "So 1.5 m = 150 cm. 1.5 m is greater."
+  ],
+  "why": "150 cm is more than 15 cm.",
+  "say": [
+   "Same unit first.",
+   "1.5 m = 150 cm.",
+   "1.5 m is greater."
+  ],
+  "answer": "1.5 m = 150 cm. 1.5 m is greater.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: <, > or = for each pair.",
+  "steps": [
+   "1 km = 1,000 m. 300 m < 1,000 m.",
+   "4.2 kg × 1,000 = 4,200 g. Equal.",
+   "5 cm × 10 = 50 mm. 60 mm > 50 mm.",
+   "So the signs are <, = and >."
+  ],
+  "why": "Change one side so both use the same unit, then compare.",
+  "say": [
+   "Same unit first.",
+   "Compare the numbers.",
+   "<, =, >."
+  ],
+  "answer": "300 m < 1 km, 4,200 g = 4.2 kg and 60 mm > 5 cm."
+ },
+ "youdo-5": {
+  "goal": "We decide: which equal 1.5 m?",
+  "steps": [
+   "1.5 m × 100 = 150 cm. 150 cm: yes. 15 cm: no.",
+   "1.5 m × 1,000 = 1,500 mm. Yes.",
+   "0.15 km × 1,000 = 150 m. No.",
+   "So circle 150 cm and 1,500 mm."
+  ],
+  "why": "1.5 m is 150 cm and 1,500 mm. 0.15 km is 150 m, far longer.",
+  "say": [
+   "Convert 1.5 m.",
+   "Check each one.",
+   "150 cm and 1,500 mm."
+  ],
+  "answer": "Circle 150 cm and 1,500 mm (0.15 km = 150 m)."
+ },
+ "youdo-7": {
+  "goal": "We decide: who is right, Dana or Amir?",
+  "steps": [
+   "Dana: 1.05 × 100 = 105. 105 × 10 = 1,050.",
+   "Amir: 1.05 × 1,000: digits move 3 places left. 1,050.",
+   "× 100 then × 10 is the same as × 1,000.",
+   "So circle Both. 1.05 m = 1,050 mm."
+  ],
+  "why": "100 × 10 = 1,000, so both ways multiply by 1,000.",
+  "say": [
+   "Do both ways.",
+   "Both give 1,050.",
+   "Both are right."
+  ],
+  "answer": "Both. × 100 then × 10 is the same as × 1,000. 1.05 m = 1,050 mm."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longest: 1 cm, 1 m or 1 mm?",
+  "steps": [
+   "Use mm for all 3. 1 cm = 10 mm.",
+   "1 m = 1,000 mm.",
+   "In mm: 10, 1,000, 1.",
+   "So circle 1 m. It is the longest."
+  ],
+  "why": "1 m = 100 cm = 1,000 mm, so the meter is the longest.",
+  "say": [
+   "1 m is 100 cm.",
+   "1 m is 1,000 mm."
+  ],
+  "answer": "1 m is the longest."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 12 = ?",
+  "steps": [
+   "Count in 12s, 7 times: 12, 24, 36, 48, 60, 72, 84.",
+   "That is 7 jumps.",
+   "So 7 × 12 = 84."
+  ],
+  "why": "7 jumps of 12 land on 84.",
+  "say": [
+   "Count in 12s, 7 times.",
+   "7 × 12 = 84."
+  ],
+  "answer": "7 × 12 = 84."
+ },
+ "pre-0": {
+  "goal": "We find: 3.4 × 1,000. Is it 340, 3,400 or 34,000?",
+  "steps": [
+   "Write 3.4 on a place value chart.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "3 ones become 3 thousands. 4 tenths become 4 hundreds.",
+   "So 3.4 × 1,000 = 3,400. Circle 3,400."
+  ],
+  "why": "Each digit is 1,000 times bigger.",
+  "say": [
+   "Digits move 3 places left.",
+   "3.4 × 1,000 = 3,400."
+  ],
+  "answer": "3.4 × 1,000 = 3,400."
+ },
+ "warm-3": {
+  "goal": "We find: 2,346 + 5,879.",
+  "steps": [
+   "Write 2,346 and 5,879 in columns, ones under ones.",
+   "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten. Write 5.",
+   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 8 + 1 = 12. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 2 + 5 + the exchanged 1 = 8. 2,346 + 5,879 = 8,225."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "2,346 + 5,879 = 8,225."
+  ],
+  "answer": "2,346 + 5,879 = 8,225."
+ },
+ "warm-2": {
+  "goal": "We find: 3 eighths + 4 eighths.",
+  "steps": [
+   "Shade 3 eighths and then 4 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 4 = 7: 3 eighths + 4 eighths = 7 eighths."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7 eighths"
+ }
+}

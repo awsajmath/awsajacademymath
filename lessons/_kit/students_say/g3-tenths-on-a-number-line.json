@@ -14,7 +14,7 @@
   "3004970ee3": "*5 equal jumps* / from 0 to 1. / I share 10 tenths into 5. | 10 ÷ 5 = [2] tenths each. / Each interval is [0.2]. / 0.2, 0.4, [0.6].",
   "265d221b0a": "Each jump is *0.1*. / I count on from 2. | 2.1, 2.2, 2.3, [2.4].",
   "4518a83307": "*10 tenths* make 1 whole. / I count on across 2. | 1.8, [1.9], [2], [2.1].",
-  "963b97751f": "*10 tenths* make 1 whole. | 1.9 + 0.1 = [2]. / Not 1.10. It is [false].",
+  "c700c29c71": "*10 tenths* make 1 whole. | 1.9 + 0.1 = [2]. / Not 1.10. It is [false].",
   "db9b742333": "*5 equal intervals* / from 0 to 1. / I share 10 tenths into 5. | 10 ÷ 5 = [2] tenths. / Each is [0.2]. / I circle [b].",
   "75536f0eac": "Each jump is *0.1*. / I count on from 0. | [0.2], [0.5], [0.9].",
   "a61afd33e2": "I find *0.5*, / then count on. | 0.6, [0.7]. / The arrow is at [0.7].",

@@ -1,0 +1,123 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 2 = ?",
+  "steps": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "So 8 + 2 = 10."
+  ],
+  "why": "8 and 2 make 10. They fill the ten frame.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 + 2 = 10."
+  ],
+  "answer": "8 + 2 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 60 + 30 = ?",
+  "steps": [
+   "60 is 6 tens. 30 is 3 tens.",
+   "Think 6 + 3 = 9.",
+   "9 tens is 90.",
+   "So 60 + 30 = 90."
+  ],
+  "why": "6 + 3 = 9, so 6 tens + 3 tens = 9 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "30 is 3 tens.",
+   "6 + 3 = 9.",
+   "60 + 30 = 90."
+  ],
+  "answer": "60 + 30 = 90."
+ },
+ "warm-1": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ },
+ "pre-1": {
+  "goal": "We find: how many ones are in 57?",
+  "steps": [
+   "Say 57.",
+   "The last digit tells the ones.",
+   "So 57 has 7 ones."
+  ],
+  "why": "57 is 5 tens and 7 ones. The 7 is in the ones place.",
+  "say": [
+   "Say 57.",
+   "The last digit tells the ones.",
+   "57 has 7 ones."
+  ],
+  "answer": "57 has 7 ones."
+ },
+ "pre-0": {
+  "goal": "We find: 7 + ? = 10",
+  "steps": [
+   "The whole is 10. One part is 7.",
+   "Count on from 7: 8, 9, 10. That is 3.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 7.",
+   "7 and 3 make 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 58 or 85.",
+  "steps": [
+   "Compare the tens: 5 and 8.",
+   "5 is less than 8.",
+   "So 85 is greater. Circle 85."
+  ],
+  "why": "The first different column decides: 8 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "85 is greater."
+  ],
+  "answer": "85 is the greater number."
+ },
+ "youdo-0": {
+  "goal": "We find: 8 + 2 = ? and 28 + 2 = ?",
+  "steps": [
+   "8 + 2 = 10.",
+   "28 has 8 ones. 8 ones and 2 ones make 1 ten.",
+   "2 tens and 1 more ten make 3 tens.",
+   "So 8 + 2 = 10 and 28 + 2 = 30."
+  ],
+  "why": "8 + 2 makes a ten, so 28 + 2 reaches the next ten, 30.",
+  "say": [
+   "8 + 2 = 10.",
+   "28 + 2 = 30."
+  ],
+  "answer": "8 + 2 = 10. 28 + 2 = 30."
+ },
+ "ido-0": {
+  "goal": "We find: 6 + 4 = ? and 16 + 4.",
+  "steps": [
+   "6 + 4: start at 6. Jump 4 to the next ten: 10.",
+   "16 + 4: start at 16. Jump 4 to the next ten: 20.",
+   "So 6 + 4 = 10 and 16 + 4 = 20."
+  ],
+  "why": "6 and 4 make 10, so 16 and 4 make the next ten, 20.",
+  "say": [
+   "6 and 4 make 10.",
+   "16 + 4 makes the next 10.",
+   "16 + 4 = 20."
+  ],
+  "answer": "6 + 4 = 10. 16 + 4 = 20."
+ }
+}

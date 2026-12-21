@@ -12,7 +12,7 @@
   {"n": 10, "say": "Count the jumps of 5.", "ask": "How many jumps of 5 make 30?", "look_for": {"right": "6", "mistake": "Counts the marks and gets 7."}},
   {"n": 11, "say": "Each coin is 5 dirhams.", "ask": "How many 5 dh coins make 25 dh?", "look_for": {"right": "5", "mistake": "Writes 25 coins, counting dirhams."}},
   {"n": 12, "say": "Use the times fact to help.", "ask": "What is 4 × 5?", "look_for": {"right": "20 · 4", "mistake": "Writes 20 ÷ 5 = 15, taking away 5."}},
-  {"n": 13, "say": "Find the 5 times fact that makes 35.", "ask": "What times 5 makes 35?", "look_for": {"right": "False. It is 7.", "mistake": "Agrees with Tiny and says 6."}},
+  {"n": 13, "say": "Find the 5 times fact that makes 35.", "ask": "What times 5 makes 35?", "look_for": {"right": "False. It is 7.", "mistake": "Agrees with Badr and says 6."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "How many groups of 5 make 10?", "look_for": {"right": "2", "mistake": "Writes 5, the size of each group."}},
   {"n": 15, "say": "Each hand is 1 group of 5.", "ask": "How many hands make 30 fingers?", "look_for": {"right": "6", "mistake": "Writes 25, taking away 5."}},
   {"n": 16, "say": "Share 50 into 5 equal groups.", "ask": "How much does each child get?", "look_for": {"right": "10 riyals", "mistake": "Writes 45 riyals, taking away 5."}},

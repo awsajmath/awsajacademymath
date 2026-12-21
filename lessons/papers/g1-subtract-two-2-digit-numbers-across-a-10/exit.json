@@ -44,22 +44,22 @@
   {
    "id": "G1_Subtract_two_2digit_across_10-exit-2",
    "n": 2,
-   "prompt": "Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made?",
+   "prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?",
    "kind": "text",
    "answer_line": "65 − 29 = ___",
-   "read_aloud": "Say: \"Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made?\"",
+   "read_aloud": "Say: \"Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?\"",
    "ccss": "1.NBT.C.6, 2.NBT.B.5",
    "source_lesson": {
     "title": "Subtract two 2-digit numbers (across a 10)",
     "url": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
     "problem": "Exit 2"
    },
-   "answer": "Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
-   "answer_full": "Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
+   "answer": "Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
+   "answer_full": "Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
    "work": "<p class=\"frame\">65 − 29 = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we find Tiny's mistake.",
-    "ell": "Read Tiny's words aloud. Frame: “Tiny's mistake is ___.”",
+    "introduce": "In this problem we find Joud's mistake.",
+    "ell": "Read Joud's words aloud. Frame: “Joud's mistake is ___.”",
     "tier2": "Allow base 10 to build 65; students may say the mistake to an adult."
    }
   }

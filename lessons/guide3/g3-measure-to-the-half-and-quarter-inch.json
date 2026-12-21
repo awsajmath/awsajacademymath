@@ -12,7 +12,7 @@
   {"n": 10, "say": "I find the inch before the end, then count the fourths.", "ask": "How long is the crayon?", "look_for": {"right": "4 3/4 inches", "mistake": "Says 5 3/4: starts from the inch after the end."}},
   {"n": 11, "say": "Let's find where the pencil ends.", "ask": "Is it halfway or all the way to 2?", "look_for": {"right": "1 1/2 inches", "mistake": "Says 2 inches: rounds up to the next inch."}},
   {"n": 12, "say": "Let's find the inch mark before the end of the pencil.", "ask": "How many quarters past 3?", "look_for": {"right": "3 1/4 inches", "mistake": "Says 3 1/2: thinks 1 small space is a half."}},
-  {"n": 13, "say": "Tiny says the pencil is 4 inches long.", "ask": "Where does the pencil start?", "look_for": {"right": "No: it starts at 1 and ends at 4, so it is 3 inches long.", "mistake": "Says yes: reads the end and forgets it does not start at 0."}},
+  {"n": 13, "say": "Dalal says the pencil is 4 inches long.", "ask": "Where does the pencil start?", "look_for": {"right": "No: it starts at 1 and ends at 4, so it is 3 inches long.", "mistake": "Says yes: reads the end and forgets it does not start at 0."}},
   {"n": 14, "say": "Let's find the inch mark before the arrow.", "ask": "How many quarters past 2?", "look_for": {"right": "2 3/4 inches", "mistake": "Says 3 1/4: counts from the inch after the arrow."}},
   {"n": 15, "say": "We measure to the half inch.", "ask": "What do you do first?", "look_for": {"right": "4 1/2 inches", "mistake": "Writes 5."}},
   {"n": 16, "say": "We measure to the quarter inch.", "ask": "What do you do first?", "look_for": {"right": "2 1/2 inches (2 2/4 )", "mistake": "Writes 2 2."}},

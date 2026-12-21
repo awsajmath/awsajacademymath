@@ -1,0 +1,288 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The shape in the middle is round. It has no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 7 balls."
+  ],
+  "answer": "There are 7 balls."
+ },
+ "warm-2": {
+  "goal": "We find: how many frogs there are now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 4 and 1.",
+   "Draw a Put together bar. The parts are 4 and 1. The whole is the ? box.",
+   "Add the parts: 4 + 1.",
+   "So 4 + 1 = 5. There are 5 frogs now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 5 − 1 = 4.",
+  "say": [
+   "The whole is missing.",
+   "4 + 1 = 5.",
+   "There are 5 frogs now."
+  ],
+  "answer": "4 + 1 = 5. There are 5 frogs."
+ },
+ "exit-0": {
+  "goal": "We find: the sign for 3 ○ 8 and for 7 ○ 7.",
+  "steps": [
+   "Match the dots for 3 and 8. 5 of the 8 have no partner.",
+   "8 is more, so the open side faces 8: 3 < 8.",
+   "Match the dots for 7 and 7. Every dot has a partner: 7 = 7.",
+   "So 3 < 8 and 7 = 7."
+  ],
+  "why": "Dots with no partner show the greater number. No dots left over means equal.",
+  "say": [
+   "3 is less than 8.",
+   "7 is equal to 7.",
+   "3 < 8 and 7 = 7."
+  ],
+  "answer": "3 < 8 and 7 = 7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the sign for 4 ○ 7.",
+  "steps": [
+   "Draw 4 dots in a row. Draw 7 dots under them.",
+   "Match each dot with a partner.",
+   "3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So the open side faces 7: 4 < 7."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "3 dots have no partner.",
+   "4 is less than 7.",
+   "4 < 7."
+  ],
+  "answer": "4 is less than 7. 4 < 7"
+ },
+ "ido-1": {
+  "goal": "We find: the sign for 5 ○ 2.",
+  "steps": [
+   "Five is 5. Two is 2.",
+   "Draw 5 dots in a row. Draw 2 dots under them.",
+   "Match each dot with a partner.",
+   "3 of the 5 dots have no partner.",
+   "5 is more than 2.",
+   "So the open side faces 5: 5 > 2."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "3 dots have no partner.",
+   "5 is greater than 2.",
+   "5 > 2."
+  ],
+  "answer": "Five is greater than two. 5 > 2"
+ },
+ "ido-2": {
+  "goal": "We find: the sign for 3 ○ 3.",
+  "steps": [
+   "Draw 3 dots in a row. Draw 3 dots under them.",
+   "Every dot has a partner. No dots are left over.",
+   "So they are equal: 3 = 3."
+  ],
+  "why": "Every dot has a partner, so the two numbers are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "3 is equal to 3.",
+   "3 = 3."
+  ],
+  "answer": "3 is equal to 3. 3 = 3"
+ },
+ "wedo-0": {
+  "goal": "We find: the sign for 6 ○ 9.",
+  "steps": [
+   "The card says 6 is less than 9.",
+   "Draw 6 dots in a row. Draw 9 dots under them.",
+   "Match each dot with a partner.",
+   "3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So the open side faces 9: 6 < 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "3 dots have no partner.",
+   "6 is less than 9.",
+   "6 < 9."
+  ],
+  "answer": "6 < 9"
+ },
+ "wedo-1": {
+  "goal": "We find: the sign for 8 ○ 6.",
+  "steps": [
+   "Draw 8 dots in a row. Draw 6 dots under them.",
+   "Match each dot with a partner.",
+   "2 of the 8 dots have no partner.",
+   "8 is more than 6.",
+   "So the open side faces 8: 8 > 6."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "2 dots have no partner.",
+   "8 is greater than 6.",
+   "8 > 6."
+  ],
+  "answer": "8 > 6"
+ },
+ "wedo-3": {
+  "goal": "We find: the sign for 3 ○ 5.",
+  "steps": [
+   "Count the cars: 3 on top, 5 below.",
+   "Draw 3 dots in a row. Draw 5 dots under them.",
+   "Match each dot with a partner.",
+   "2 of the 5 dots have no partner.",
+   "5 is more than 3.",
+   "So the open side faces 5: 3 < 5."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "2 dots have no partner.",
+   "3 is less than 5.",
+   "3 < 5."
+  ],
+  "answer": "3 < 5"
+ },
+ "youdo-0": {
+  "goal": "We find: the sign for 5 ○ 9.",
+  "steps": [
+   "Draw 5 dots in a row. Draw 9 dots under them.",
+   "Match each dot with a partner.",
+   "4 of the 9 dots have no partner.",
+   "9 is more than 5.",
+   "So the open side faces 9: 5 < 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "4 dots have no partner.",
+   "5 is less than 9.",
+   "5 < 9."
+  ],
+  "answer": "5 < 9"
+ },
+ "youdo-1": {
+  "goal": "We find: the sign for 8 ○ 3.",
+  "steps": [
+   "Draw 8 dots in a row. Draw 3 dots under them.",
+   "Match each dot with a partner.",
+   "5 of the 8 dots have no partner.",
+   "8 is more than 3.",
+   "So the open side faces 8: 8 > 3."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "5 dots have no partner.",
+   "8 is greater than 3.",
+   "8 > 3."
+  ],
+  "answer": "8 > 3"
+ },
+ "youdo-2": {
+  "goal": "We find: the sign for 2 ○ 6.",
+  "steps": [
+   "Draw 2 dots in a row. Draw 6 dots under them.",
+   "Match each dot with a partner.",
+   "4 of the 6 dots have no partner.",
+   "6 is more than 2.",
+   "So the open side faces 6: 2 < 6."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "4 dots have no partner.",
+   "2 is less than 6.",
+   "2 < 6."
+  ],
+  "answer": "2 < 6"
+ },
+ "youdo-3": {
+  "goal": "We find: the words that make it true for 4 and 5.",
+  "steps": [
+   "Draw 4 dots in a row. Draw 5 dots under them.",
+   "Match each dot with a partner.",
+   "1 of the 5 dots has no partner.",
+   "5 is more than 4.",
+   "So 4 is less than 5. Circle less than."
+  ],
+  "why": "The row with fewer dots has the smaller number, so 4 is less than 5.",
+  "say": [
+   "1 dot has no partner.",
+   "4 has fewer dots.",
+   "4 is less than 5."
+  ],
+  "answer": "4 is less than 5."
+ },
+ "youdo-4": {
+  "goal": "We find: the sign for 7 ○ 7.",
+  "steps": [
+   "Draw 7 dots in a row. Draw 7 dots under them.",
+   "Every dot has a partner. No dots are left over.",
+   "So they are equal: 7 = 7."
+  ],
+  "why": "Every dot has a partner, so the two numbers are the same.",
+  "say": [
+   "Every dot has a partner.",
+   "7 is equal to 7.",
+   "7 = 7."
+  ],
+  "answer": "7 = 7"
+ },
+ "youdo-5": {
+  "goal": "We find: the sign for 6 ○ 0.",
+  "steps": [
+   "Draw 6 dots in a row.",
+   "The row for 0 has no dots.",
+   "6 dots have no partner.",
+   "6 is more than 0.",
+   "So the open side faces 6: 6 > 0."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "0 means none.",
+   "6 is greater than 0.",
+   "6 > 0."
+  ],
+  "answer": "6 > 0"
+ },
+ "youdo-6": {
+  "goal": "We find: the sign for 1 ○ 2 and for 9 ○ 4.",
+  "steps": [
+   "Match the dots for 1 and 2. 1 of the 2 has no partner.",
+   "2 is more, so the open side faces 2: 1 < 2.",
+   "Match the dots for 9 and 4. 5 of the 9 have no partner.",
+   "9 is more, so the open side faces 9: 9 > 4.",
+   "So 1 < 2 and 9 > 4."
+  ],
+  "why": "Dots with no partner show the greater number. The open side faces it.",
+  "say": [
+   "1 is less than 2.",
+   "9 is greater than 4.",
+   "1 < 2 and 9 > 4."
+  ],
+  "answer": "1 < 2 and 9 > 4."
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 more make 10.",
+  "say": [
+   "6 and 4 more.",
+   "I count them all.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Count the counters: 10.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "10 take away 3 leaves 7.",
+  "say": [
+   "10 take away 3.",
+   "Count the counters left.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 8 dots."
+  ],
+  "answer": "There are 8 dots."
+ },
+ "warm-2": {
+  "goal": "We find: 1 full ten and 2 ones = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 2 ones from 10.",
+   "So 10 and 2 more is 12."
+  ],
+  "why": "1 ten is 10. 2 more ones make 12.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 2 more is 12."
+  ],
+  "answer": "10 and 2 more is 12."
+ },
+ "exit-0": {
+  "goal": "We decide: is the heart above or below the star.",
+  "steps": [
+   "Put your finger on the star.",
+   "Look at the heart. Above means higher up. Below means lower down.",
+   "The heart is higher than the star.",
+   "So circle above: the heart is above the star."
+  ],
+  "why": "Above means higher than the other thing.",
+  "say": [
+   "Above means higher than.",
+   "The heart is above",
+   "the star."
+  ],
+  "answer": "Above.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is the star above or below the square.",
+  "steps": [
+   "Put your finger on the square.",
+   "Look at the star. Above means higher up. Below means lower down.",
+   "The star is higher than the square.",
+   "So circle above: the star is above the square."
+  ],
+  "why": "Above means higher than the other thing.",
+  "say": [
+   "Above means higher than.",
+   "The star is above",
+   "the square."
+  ],
+  "answer": "Above."
+ },
+ "ido-1": {
+  "goal": "We decide: is the circle above or below the heart.",
+  "steps": [
+   "Put your finger on the heart.",
+   "Look at the circle. Above means higher up. Below means lower down.",
+   "The circle is lower than the heart.",
+   "So circle below: the circle is below the heart."
+  ],
+  "why": "Below means lower than the other thing.",
+  "say": [
+   "Below means lower than.",
+   "The circle is below",
+   "the heart."
+  ],
+  "answer": "Below."
+ },
+ "wedo-0": {
+  "goal": "We decide: is the blue cube above or below the red cube.",
+  "steps": [
+   "Put your finger on the red cube.",
+   "Look at the blue cube. Above means higher up. Below means lower down.",
+   "The blue cube is lower than the red cube.",
+   "So circle below: the blue cube is below the red cube."
+  ],
+  "why": "Below means lower than the other thing.",
+  "say": [
+   "Below means lower than.",
+   "The blue cube is below",
+   "the red cube."
+  ],
+  "answer": "Below."
+ },
+ "wedo-1": {
+  "goal": "We decide: is the cup above or below the book.",
+  "steps": [
+   "Put your finger on the book.",
+   "Look at the cup. Above means higher up. Below means lower down.",
+   "The cup is lower than the book.",
+   "So circle below: the cup is below the book."
+  ],
+  "why": "Below means lower than the other thing.",
+  "say": [
+   "Below means lower than.",
+   "The cup is below",
+   "the book."
+  ],
+  "answer": "Below."
+ },
+ "youdo-0": {
+  "goal": "We decide: is the triangle above or below the star.",
+  "steps": [
+   "Put your finger on the star.",
+   "Look at the triangle. Above means higher up. Below means lower down.",
+   "The triangle is higher than the star.",
+   "So circle above: the triangle is above the star."
+  ],
+  "why": "Above means higher than the other thing.",
+  "say": [
+   "Above means higher than.",
+   "The triangle is above",
+   "the star."
+  ],
+  "answer": "Above."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the apple above or below the cup.",
+  "steps": [
+   "Put your finger on the cup.",
+   "Look at the apple. Above means higher up. Below means lower down.",
+   "The apple is lower than the cup.",
+   "So circle below: the apple is below the cup."
+  ],
+  "why": "Below means lower than the other thing.",
+  "say": [
+   "Below means lower than.",
+   "The apple is below",
+   "the cup."
+  ],
+  "answer": "Below."
+ },
+ "youdo-2": {
+  "goal": "We decide: is the yellow cube above or below the green cube.",
+  "steps": [
+   "Put your finger on the green cube.",
+   "Look at the yellow cube. Above means higher up. Below means lower down.",
+   "The yellow cube is higher than the green cube.",
+   "So circle above: the yellow cube is above the green cube."
+  ],
+  "why": "Above means higher than the other thing.",
+  "say": [
+   "Above means higher than.",
+   "The yellow cube is above",
+   "the green cube."
+  ],
+  "answer": "Above."
+ },
+ "exit-1": {
+  "goal": "We find: where to draw the square.",
+  "steps": [
+   "Put your finger on the triangle.",
+   "Below means lower down. Go down from the triangle.",
+   "So draw the square below the triangle."
+  ],
+  "why": "Below means lower down than the triangle.",
+  "say": [
+   "Below means lower down.",
+   "I draw a square",
+   "below the triangle."
+  ],
+  "answer": "A square under (below) the triangle."
+ },
+ "wedo-3": {
+  "goal": "We find: where to draw the circle.",
+  "steps": [
+   "Put your finger on the square.",
+   "Below means lower down. Go down from the square.",
+   "So draw the circle below the square."
+  ],
+  "why": "Below means lower down than the square.",
+  "say": [
+   "Below means lower down.",
+   "I draw a circle",
+   "below the square."
+  ],
+  "answer": "A circle under (below) the square."
+ },
+ "youdo-4": {
+  "goal": "We find: where to draw the star.",
+  "steps": [
+   "Put your finger on the circle.",
+   "Above means higher up. Go up from the circle.",
+   "So draw the star above the circle."
+  ],
+  "why": "Above means higher up than the circle.",
+  "say": [
+   "Above means higher up.",
+   "I draw a star",
+   "above the circle."
+  ],
+  "answer": "A star above the circle."
+ },
+ "pre-1": {
+  "goal": "We decide: is the cat on or under the table.",
+  "steps": [
+   "Find the table. Then look at the cat.",
+   "On means on top, touching it. Under means lower down.",
+   "The cat is lower than the table top.",
+   "So the cat is under the table."
+  ],
+  "why": "The cat is below the table top, so it is under the table.",
+  "say": [
+   "Under means below something.",
+   "The cat is under the table."
+  ],
+  "answer": "Under."
+ },
+ "pre-2": {
+  "goal": "We decide: is the circle to the left or right of the square.",
+  "steps": [
+   "Find the square. Then look at the circle.",
+   "Left is the side of your left hand.",
+   "The circle is on the left side of the square.",
+   "So the circle is to the left of the square."
+  ],
+  "why": "The circle is on the same side as our left hand.",
+  "say": [
+   "I look at which side.",
+   "The circle is on the left."
+  ],
+  "answer": "Left."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the cat below or behind the table.",
+  "steps": [
+   "Put your finger on the table.",
+   "Below means lower down. Behind means at the back, partly hidden.",
+   "The cat is lower than the table top.",
+   "So circle below: the cat is below the table."
+  ],
+  "why": "The cat is lower than the table, not at the back of it.",
+  "say": [
+   "Below means lower.",
+   "Behind means at the back.",
+   "The cat is below the table."
+  ],
+  "answer": "Below."
+ },
+ "youdo-5": {
+  "goal": "We decide: is the heart above or behind the square.",
+  "steps": [
+   "Put your finger on the square.",
+   "Above means higher up. Behind means at the back, partly hidden.",
+   "The heart is higher than the square.",
+   "So circle above: the heart is above the square."
+  ],
+  "why": "The heart is higher than the square, not at the back of it.",
+  "say": [
+   "Above means higher.",
+   "Behind means at the back.",
+   "The heart is above the square."
+  ],
+  "answer": "Above."
+ },
+ "youdo-7": {
+  "goal": "We find: where to draw the circle and the heart.",
+  "steps": [
+   "Put your finger on the star.",
+   "Below means lower down. The circle goes in the square under the star.",
+   "Above means higher up. The heart goes in the square over the star.",
+   "So draw the circle below the star and the heart above it."
+  ],
+  "why": "Below is lower than the star; above is higher than the star.",
+  "say": [
+   "Below is under.",
+   "Above is over.",
+   "A circle below, a heart above."
+  ],
+  "answer": "A circle in the square under the star; a heart in the square over the star."
+ }
+}

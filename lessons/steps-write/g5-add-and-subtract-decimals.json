@@ -1,0 +1,288 @@
+{
+ "pre-2": {
+  "goal": "We find: the greater number, 0.5 or 0.45.",
+  "steps": [
+   "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 5 and 4.",
+   "5 is greater than 4.",
+   "So 0.5 is greater. Circle 0.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.5 is greater."
+  ],
+  "answer": "0.5 is the greater number."
+ },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 9 m and 7 m. That makes 7 rows of 9 squares.",
+   "7 rows of 9: 9 × 7.",
+   "Count in 9s, 7 jumps: 9, 18, 27, 36, 45, 54.",
+   "So 9 × 7 = 63. The area is 63 m²."
+  ],
+  "why": "7 rows of 9 squares is 9 × 7. Area counts every square inside.",
+  "say": [
+   "7 rows of 9.",
+   "Count in 9s, 7 jumps.",
+   "The area is 63 m²."
+  ],
+  "answer": "The area is 63 m²."
+ },
+ "pre-0": {
+  "goal": "We find: how many tenths are in 3.1.",
+  "steps": [
+   "Draw bars of 10 tenths. Shade 3.1: 3 whole bars and 1 part.",
+   "Each whole bar is 10 tenths. Count the whole bars in 10s: 10, 20, 30.",
+   "Then count on the 1 part.",
+   "So 3.1 = 31 tenths."
+  ],
+  "why": "Each one is 10 tenths, so 3 ones is 30 tenths. 1 more tenth makes 31.",
+  "say": [
+   "Each bar is 10 tenths.",
+   "Count in 10s, then 1s.",
+   "3.1 is 31 tenths."
+  ],
+  "answer": "3.1 = 31 tenths."
+ },
+ "pre-1": {
+  "goal": "We decide: 10 hundredths = 1 one, 1 tenth or 1 ten?",
+  "steps": [
+   "Ring the 10 hundredths. The ring goes to the next column to the left, the tenths.",
+   "One: that is 100 hundredths. No.",
+   "Tenth: one counter in the tenths. Yes.",
+   "Ten: that is 1,000 hundredths. No.",
+   "So 10 hundredths = 1 tenth."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 hundredths.",
+   "The ring goes to the tenths.",
+   "It is 1 tenth."
+  ],
+  "answer": "tenth: 10 hundredths = 1 tenth."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 3,406 + 2,875.",
+  "steps": [
+   "Write 3,406 and 2,875 in a chart, ones under ones.",
+   "Ones: 6 + 5 = 11. Write 1, exchange 10 ones for 1 ten.",
+   "Tens: 0 + 7 + the exchanged 1 = 8.",
+   "Hundreds: 4 + 8 = 12. Write 2, exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "So 3,406 + 2,875 = 6,281."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "3,406 + 2,875 = 6,281."
+  ],
+  "answer": "3,406 + 2,875 = 6,281."
+ },
+ "exit-0": {
+  "goal": "We find: 12.25 + 3.09.",
+  "steps": [
+   "Line up the decimal points.",
+   "Hundredths: 5 + 9 = 14. Write 4, exchange 10 hundredths for 1 tenth.",
+   "Tenths: 2 + 0 + the exchanged 1 = 3.",
+   "Ones: 2 + 3 = 5. Tens: 1.",
+   "So 12.25 + 3.09 = 15.34."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "I line up the points.",
+   "5 + 9 = 14: I exchange.",
+   "12.25 + 3.09 = 15.34."
+  ],
+  "answer": "12.25 + 3.09 = 15.34.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2.5 + 3.16.",
+  "steps": [
+   "Line up the decimal points. Write 2.5 as 2.50.",
+   "Hundredths: 0 + 6 = 6.",
+   "Tenths: 5 + 1 = 6.",
+   "Ones: 2 + 3 = 5.",
+   "So 2.5 + 3.16 = 5.66."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "I line up the points.",
+   "2.5 is 2.50.",
+   "2.5 + 3.16 = 5.66."
+  ],
+  "answer": "2.5 + 3.16 = 5.66."
+ },
+ "ido-1": {
+  "goal": "We find: 3.18 − 1.6.",
+  "steps": [
+   "Write 3.18 over 1.6. Line up the points. Write 1.60.",
+   "Hundredths: 8 − 0 = 8.",
+   "Tenths: 1 is less than 6. Exchange 1 one for 10 tenths.",
+   "Now ones 2, tenths 11. 11 − 6 = 5.",
+   "Ones: 2 − 1 = 1.",
+   "So 3.18 − 1.6 = 1.58."
+  ],
+  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "say": [
+   "1 − 6: not enough.",
+   "I exchange 1 one.",
+   "3.18 − 1.6 = 1.58."
+  ],
+  "answer": "3.18 − 1.6 = 1.58."
+ },
+ "wedo-0": {
+  "goal": "We find: 6.73 − 1.3.",
+  "steps": [
+   "Write 6.73 over 1.3. Line up the points. Write 1.30.",
+   "Hundredths: 3 − 0 = 3.",
+   "Tenths: 7 − 3 = 4.",
+   "Ones: 6 − 1 = 5.",
+   "So 6.73 − 1.3 = 5.43."
+  ],
+  "why": "Each column holds one place, so we take tenths from tenths and hundredths from hundredths.",
+  "say": [
+   "I line up the points.",
+   "1.3 is 1.30.",
+   "6.73 − 1.3 = 5.43."
+  ],
+  "answer": "6.73 − 1.3 = 5.43."
+ },
+ "wedo-1": {
+  "goal": "We find: 15.027 + 9.58.",
+  "steps": [
+   "Line up the decimal points. Write 9.58 as 9.580.",
+   "Thousandths: 7 + 0 = 7.",
+   "Hundredths: 2 + 8 = 10. Write 0, exchange for 1 tenth.",
+   "Tenths: 0 + 5 + the exchanged 1 = 6.",
+   "Ones: 5 + 9 = 14. Write 4, exchange for 1 ten. Tens: 2.",
+   "So 15.027 + 9.58 = 24.607."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "I line up the points.",
+   "I exchange 10 for 1.",
+   "15.027 + 9.58 = 24.607."
+  ],
+  "answer": "15.027 + 9.58 = 24.607."
+ },
+ "wedo-2": {
+  "goal": "We find: how much water is left.",
+  "steps": [
+   "Bar model: the whole is 1.5 L. Take away 0.65 L.",
+   "Write 1.5 as 1.50. Line up the decimal points.",
+   "Hundredths: 0 − 5? Exchange 1 tenth: 10 − 5 = 5.",
+   "Tenths: 4 − 6? Exchange 1 one: 14 − 6 = 8. Ones: 0.",
+   "So 1.5 − 0.65 = 0.85. 0.85 L is left."
+  ],
+  "why": "Drinking takes water away, so we subtract what she drinks.",
+  "say": [
+   "Left means subtract.",
+   "1.5 is 1.50.",
+   "0.85 L is left."
+  ],
+  "answer": "1.5 − 0.65 = 0.85. 0.85 L of water is left."
+ },
+ "youdo-0": {
+  "goal": "We find: 12.35 + 4.12.",
+  "steps": [
+   "Line up the decimal points.",
+   "Hundredths: 5 + 2 = 7.",
+   "Tenths: 3 + 1 = 4.",
+   "Ones: 2 + 4 = 6. Tens: 1.",
+   "So 12.35 + 4.12 = 16.47."
+  ],
+  "why": "Each column holds one place, so tenths add to tenths and hundredths to hundredths.",
+  "say": [
+   "I line up the points.",
+   "I add each column.",
+   "12.35 + 4.12 = 16.47."
+  ],
+  "answer": "12.35 + 4.12 = 16.47."
+ },
+ "youdo-1": {
+  "goal": "We find: 18.62 − 4.31.",
+  "steps": [
+   "Write 18.62 over 4.31. Line up the decimal points.",
+   "Hundredths: 2 − 1 = 1.",
+   "Tenths: 6 − 3 = 3.",
+   "Ones: 8 − 4 = 4. Tens: 1.",
+   "So 18.62 − 4.31 = 14.31."
+  ],
+  "why": "Each column holds one place, so we take tenths from tenths and hundredths from hundredths.",
+  "say": [
+   "I line up the points.",
+   "I subtract each column.",
+   "18.62 − 4.31 = 14.31."
+  ],
+  "answer": "18.62 − 4.31 = 14.31."
+ },
+ "youdo-2": {
+  "goal": "We find: 6.48 + 2.35.",
+  "steps": [
+   "Line up the decimal points.",
+   "Hundredths: 8 + 5 = 13. Write 3, exchange 10 hundredths for 1 tenth.",
+   "Tenths: 4 + 3 + the exchanged 1 = 8.",
+   "Ones: 6 + 2 = 8.",
+   "So 6.48 + 2.35 = 8.83."
+  ],
+  "why": "10 in one place make 1 of the next place, so the total stays the same.",
+  "say": [
+   "8 + 5 = 13 hundredths.",
+   "I exchange for 1 tenth.",
+   "6.48 + 2.35 = 8.83."
+  ],
+  "answer": "6.48 + 2.35 = 8.83."
+ },
+ "youdo-4": {
+  "goal": "We find: 23.42 − 1.06.",
+  "steps": [
+   "Write 23.42 over 1.06. Line up the decimal points.",
+   "Hundredths: 2 is less than 6. Exchange 1 tenth for 10 hundredths.",
+   "Now tenths 3, hundredths 12. 12 − 6 = 6.",
+   "Tenths: 3 − 0 = 3. Ones: 3 − 1 = 2. Tens: 2.",
+   "So 23.42 − 1.06 = 22.36."
+  ],
+  "why": "1 of a place is 10 of the next smaller place, so the number stays the same.",
+  "say": [
+   "2 − 6: not enough.",
+   "I exchange 1 tenth.",
+   "23.42 − 1.06 = 22.36."
+  ],
+  "answer": "23.42 − 1.06 = 22.36."
+ },
+ "warm-1": {
+  "goal": "We find: 2/5 + 1/5.",
+  "steps": [
+   "Shade 2 fifths and then 1 fifth more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 2 + 1 = 3: 2/5 + 1/5 = 3/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "3/5"
+ }
+}

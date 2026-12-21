@@ -1,0 +1,343 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 9 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 9 is 1 and 8.",
+   "10 and 8 more is 18.",
+   "So 9 + 9 = 18."
+  ],
+  "why": "9 + 9 is a double. We made 10 first. 10 and 8 make 18.",
+  "say": [
+   "9 and 1 make 10.",
+   "9 is 1 and 8.",
+   "10 and 8 is 18."
+  ],
+  "answer": "9 + 9 = 18."
+ },
+ "pre-1": {
+  "goal": "We find: 7 + 7 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 7 is 3 and 4.",
+   "10 and 4 more is 14.",
+   "So 7 + 7 = 14."
+  ],
+  "why": "7 + 7 is a double. We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 is 3 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "7 + 7 = 14."
+ },
+ "warm-3": {
+  "goal": "We find: half of 40.",
+  "steps": [
+   "Draw a bar for 40 in 2 equal parts.",
+   "Share 40 into 2 equal parts. 20 in each part.",
+   "So half of 40 = 20."
+  ],
+  "why": "40 is 4 tens. Half of 4 tens is 2 tens: 20.",
+  "say": [
+   "Share 40 into 2 parts.",
+   "20 in each part.",
+   "Half of 40 is 20."
+  ],
+  "answer": "Half of 40 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 40 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 40. Count the jumps.",
+   "So 40 mm = 4 cm. That is 4 jumps of 10."
+  ],
+  "why": "4 groups of 10 mm make 40 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "40 mm = 4 cm."
+  ],
+  "answer": "40 mm = 4 cm."
+ },
+ "pre-0": {
+  "goal": "We find: 30 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 30. Count the jumps.",
+   "So 30 mm = 3 cm. That is 3 jumps of 10."
+  ],
+  "why": "3 groups of 10 mm make 30 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "30 mm = 3 cm."
+  ],
+  "answer": "30 mm = 3 cm."
+ },
+ "ido-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 7, 3, 7 and 3 cm.",
+   "Start at the dot. Add each side once: 7 + 3 = 10. 10 + 7 = 17.",
+   "So 17 + 3 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Change mm to cm first. 10 mm = 1 cm. 30 mm = 3 cm.",
+   "All 4 sides are equal. Each side is 3 cm.",
+   "Start at the dot. Add each side once: 3 + 3 = 6. 6 + 3 = 9.",
+   "So 9 + 3 = 12. 30 mm = 3 cm. The perimeter is 12 cm."
+  ],
+  "why": "The card asks for cm. We change mm to cm first, then add every side once.",
+  "say": [
+   "Change mm to cm first.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "30 mm = 3 cm. The perimeter is 12 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Label every side: 2, 3, 4, 2, 6 and 5 cm.",
+   "Start at the dot. Add each side once: 2 + 3 = 5. 5 + 4 = 9.",
+   "Keep going: 9 + 2 = 11. 11 + 6 = 17.",
+   "So 17 + 5 = 22. The perimeter is 22 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 6, 2, 6 and 2 cm.",
+   "Start at the dot. Add each side once: 6 + 2 = 8. 8 + 6 = 14.",
+   "So 14 + 2 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "All 8 sides are equal. Each side is 4 inches.",
+   "Count in 4s, one for each side: 4, 8, 12, 16, 20, 24, 28.",
+   "So 28 + 4 = 32. The perimeter is 32 inches."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 4s, one per side.",
+   "The perimeter is 32 inches."
+  ],
+  "answer": "The perimeter is 32 inches."
+ },
+ "wedo-3": {
+  "goal": "We find: side a.",
+  "steps": [
+   "The 2 long sides: 6 + 6 = 12 cm.",
+   "Take them from the perimeter: 18 − 12 = 6 cm. That is the other 2 sides.",
+   "So half of 6 is 3. Side a is 3 cm."
+  ],
+  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
+  "say": [
+   "Take away the 2 sides we know.",
+   "Halve what is left.",
+   "Side a is 3 cm."
+  ],
+  "answer": "Side a is 3 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 5, 3, 5 and 3 cm.",
+   "Start at the dot. Add each side once: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 + 9 + 4 + 9 = ?",
+  "steps": [
+   "The 2 long sides are 9. The 2 short sides are 4.",
+   "Start at the dot. Add each side once: 4 + 9 = 13. 13 + 4 = 17.",
+   "So 17 + 9 = 26. 4 + 9 + 4 + 9 = 26."
+  ],
+  "why": "The sides go all the way around. We add each side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The sides add to 26."
+  ],
+  "answer": "4 + 9 + 4 + 9 = 26."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Label every side: 3, 3, 4, 2, 7 and 5 cm.",
+   "Start at the dot. Add each side once: 3 + 3 = 6. 6 + 4 = 10.",
+   "Keep going: 10 + 2 = 12. 12 + 7 = 19.",
+   "So 19 + 5 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: how wide the rectangle is.",
+  "steps": [
+   "The 2 long sides: 8 + 8 = 16 cm.",
+   "Take them from the perimeter: 24 − 16 = 8 cm. That is the other 2 sides.",
+   "So half of 8 is 4. The width is 4 cm."
+  ],
+  "why": "The perimeter is 2 long sides and 2 short sides. Take away the 2 sides we know. Half of what is left is 1 side.",
+  "say": [
+   "Take away the 2 sides we know.",
+   "Halve what is left.",
+   "The width is 4 cm."
+  ],
+  "answer": "The width is 4 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 7, 4, 7 and 4 cm.",
+   "Start at the dot. Add each side once: 7 + 4 = 11. 11 + 7 = 18.",
+   "So 18 + 4 = 22. The perimeter is 22 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm.",
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "All 8 sides are equal. Each side is 5 inches.",
+   "Count in 5s, one for each side: 5, 10, 15, 20, 25, 30, 35.",
+   "So 35 + 5 = 40. The perimeter is 40 inches."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, one per side.",
+   "The perimeter is 40 inches."
+  ],
+  "answer": "The perimeter is 40 inches.",
+  "note": "The answer key is empty. The answer (40 inches) is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "All 4 sides are equal. Each side is 7 m.",
+   "Start at the dot. Add each side once: 7 + 7 = 14. 14 + 7 = 21.",
+   "So 21 + 7 = 28. The perimeter is 28 m."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 28 m."
+  ],
+  "answer": "The perimeter is 28 m."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of the pentagon.",
+  "steps": [
+   "All 5 sides are equal. Each side is 6 cm.",
+   "Count in 6s, one for each side: 6, 12, 18, 24.",
+   "So 24 + 6 = 30. The perimeter is 30 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 6s, one per side.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm."
+ },
+ "youdo-5": {
+  "goal": "We decide: which shapes have a perimeter of 16 cm?",
+  "steps": [
+   "a) 8 + 2 + 8 + 2 = 20 cm. Not 16 cm.",
+   "b) 4 + 4 + 4 + 4 = 16 cm. Yes, 16 cm.",
+   "c) 6 + 2 + 6 + 2 = 16 cm. Yes, 16 cm.",
+   "d) 3 + 3 + 3 + 3 = 12 cm. Not 16 cm.",
+   "So circle b) and c)."
+  ],
+  "why": "We add the 4 sides of each shape. Only the shapes that make the number get a circle.",
+  "say": [
+   "Add the 4 sides of each.",
+   "Look for 16 cm.",
+   "Circle b) and c)."
+  ],
+  "answer": "Circle b) and c)."
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Change mm to cm first. 10 mm = 1 cm. 20 mm = 2 cm.",
+   "The 2 long sides are 5 cm. The 2 short sides are 2 cm.",
+   "Start at the dot. Add each side once: 5 + 2 = 7. 7 + 5 = 12.",
+   "So 12 + 2 = 14. The perimeter is 14 cm."
+  ],
+  "why": "The card asks for cm. We change mm to cm first, then add every side once.",
+  "say": [
+   "Change mm to cm first.",
+   "Add each side once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 100 cm − 30 cm = ? cm",
+  "steps": [
+   "Draw a bar model. The whole is 100 cm. One part is 30 cm.",
+   "100 is 10 tens. 30 is 3 tens.",
+   "10 − 3 = 7. 7 tens is 70.",
+   "So 100 cm − 30 cm = 70 cm."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "Take away 3 tens.",
+   "100 − 30 = 70 cm."
+  ],
+  "answer": "100 cm − 30 cm = 70 cm."
+ }
+}

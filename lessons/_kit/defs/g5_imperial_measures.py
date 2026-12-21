@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="Omar is 5 feet 8 inches tall. Convert to inches.", wide=True, svg=None,
              work=fr("5 feet = {B} inches") + fr("5 feet 8 inches = {B} inches"), a="60; 68"),
         dict(prompt="Compare. Write &lt;, &gt; or =.", wide=True, svg=None, work=fr("14 pounds {B} 96 ounces"), a="&gt; (96 ounces = 6 pounds)"),
-        dict(prompt="Tiny says: “1 inch is exactly 2.5 cm.” Circle True or False. Explain why.", wide=True, svg=None,
+        dict(prompt="Luay says: “1 inch is exactly 2.5 cm.” Circle True or False. Explain why.", wide=True, svg=None,
              work=TF + fr("I know because ___."), a="False: 1 inch ≈ 2.5 cm (approximately)"),
     ],
     youdo=[
@@ -146,7 +146,7 @@ attach(L, {
         N("In this problem we compare pounds and ounces.", "96 ounces = 6 pounds; 14 pounds is more.", ["96 ÷ 16 = 6.", "Compare 14 and 6.", "Write &gt;."],
           "Frame: “14 pounds is more than 96 ounces.”", "Use the table.", "Writing &lt; (14 &lt; 96). Response: “Change to the same unit first.”",
           tools=[CT("lb-oz", [1, 6, 14])]),
-        N("In this problem we check Tiny’s idea.", "1 inch ≈ 2.5 cm is approximate; the exact value is a little more.", ["Find the fact: ≈.", "≈ means approximately.", "Circle False."],
+        N("In this problem we check Luay’s idea.", "1 inch ≈ 2.5 cm is approximate; the exact value is a little more.", ["Find the fact: ≈.", "≈ means approximately.", "Circle False."],
           "Frame: “1 inch is approximately 2.5 cm.”", "Measure 1 inch on a ruler with cm.", "Circling True. Response: “Look at the sign: ≈.”"),
     ],
     "youdo": [

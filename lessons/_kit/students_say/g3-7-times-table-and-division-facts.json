@@ -4,7 +4,6 @@
   "2b13a37ef1": "5 *groups* of 4 / is 4 groups of 5. | 5, 10, 15, 20. / 5 × 4 = [20].",
   "67493c15b0": "*Half* is 1 of 2 / equal parts. | 9 + 9 = 18. / Half of 18 is [9].",
   "b6555c428d": "× 10 makes each digit / *10 times* greater. | 8 ones become 8 tens. / 8 × 10 = [80].",
-  "5790c86ac6": "11 ones is 1 ten / and 1 one. / I *exchange* 10 ones for 1 ten. | 3 + 8 = 11. / 63 + 28 = [91].",
   "8fe0501eb3": "6 × 7 is 5 × 7 / and *1 more 7*. | 35 + 7 = [42]. / 6 × 7 = [42].",
   "6da71dd64e": "*Divide undoes multiply*. / 4 × 7 = 28. | 28 ÷ 7 = [4].",
   "2438897d73": "× 10 makes each digit / *10 times* greater. | 28 ones become 28 tens. / 28 × 10 = [280].",
@@ -24,6 +23,7 @@
   "f2d3ef4d48": "*Divide undoes multiply*. / I think of the 7s fact. | 14 ÷ 7 = [2]. / 63 ÷ 7 = [9].",
   "bf683d9b19": "70 is *10 times* 7. / 7 × 4 = 28. | 70 × 4 = [280]. / 280 ÷ 7 = [40].",
   "58cac8cd2e": "I check *each fact*. / The numbers change places, / the answer stays the same. | 7 × 7 = 49: [true]. / 56 ÷ 7 = 7: [false]. / Change places: [true].",
-  "f8af457b65": "*Divide undoes multiply*. / 7 × [5] = 35. | 35 ÷ 7 = [5]. / Tiny is [not right]."
+  "2d844d3e2b": "*Divide undoes multiply*. / 7 × [5] = 35. | 35 ÷ 7 = [5]. / Dhiyab is [not right].",
+  "e3f25d9ea2": "11 ones is 1 ten / and 1 one. / I *exchange* 10 ones for 1 ten. | 3 + 8 = 11. / 63 + 28 = [91]."
  }
 }

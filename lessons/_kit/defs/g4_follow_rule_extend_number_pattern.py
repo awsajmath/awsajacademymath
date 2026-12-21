@@ -58,7 +58,7 @@ L = dict(
              notes="ASK: 'Which digit changes when we subtract 10?' (The tens.) 40, 30, 20."),
         dict(prompt="Find the rule. Then extend the pattern.", svg=T(["27", "25", "23", "21", None, None], rules=[None, None, None, "", ""], cw=66), a="Rule: subtract 2. 19, 17",
              notes="ASK: 'What happens from 27 to 25?' (− 2.) 'And 25 to 23?' (− 2.) 'Same every time: the rule is subtract 2.' 21 − 2 = 19, 19 − 2 = 17."),
-        dict(prompt="Tiny says, “The rule is add 5: 5, 10, 15, 21.” Circle the wrong jump. Complete.", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
+        dict(prompt="Wafa says, “The rule is add 5: 5, 10, 15, 21.” Circle the wrong jump. Complete.", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
              work=choices(["5 to 10", "10 to 15", "15 to 21"]) + f'<p class="frame">The 4th number should be {BOX}</p>', a="The jump from 15 to 21 is + 6. The 4th number should be 20.",
              notes="Check each jump aloud: 5 to 10 (+ 5), 10 to 15 (+ 5), 15 to 21 (+ 6!). Circle 15 to 21. SAY: 'Check every jump is the rule. 15 + 5 = 20, so the 4th number should be 20.'"),
     ],
@@ -79,6 +79,18 @@ L = dict(
         dict(wide=True, work=f'<p class="frame">The rule is {BOX}</p>', prompt="Find the rule. Write the next number.", svg=T(["50", "46", "42", "38", None], cw=72), a="Subtract 4. 34"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+from lessons import lines as _lines0
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Start at 8. Add 4 each time.", svg=T(["8", "12", None, None, None], rule="+ 4", cw=72), a="16, 20, 24"),
+    dict(stars=1, extra=True, prompt="Start at 90. Subtract 10 each time.", svg=T(["90", "80", None, None, None], rule="− 10", cw=72), a="70, 60, 50"),
+    dict(stars=2, extra=True, prompt="Find the rule. Then extend the pattern.", svg=T(["35", "31", "27", "23", None, None], rules=[None, None, None, "", ""], cw=66),
+         a="Rule: subtract 4. 19, 15"),
+    dict(stars=2, extra=True, prompt="Start at 1. Multiply by 3 each time.", svg=T(["1", "3", None, None, None], rule="× 3", cw=72), a="9, 27, 81"),
+    dict(stars=3, extra=True, prompt="Omar has QR 6. He saves QR 6 more each week. Will he have exactly QR 40? Explain why.",
+         svg=T(["6", "12", None, None, None, None], rule="+ 6", cw=62), work=yes_no() + _lines0(1),
+         a="No: 6, 12, 18, 24, 30, 36, 42 (it jumps from 36 to 42)."),
+]
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
@@ -98,7 +110,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Add 2 from 6 with hops, then a track.</li><li>Subtract 4 from 71: numbers get smaller.</li><li>Multiply by 2 from 3: the rule can be ×.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adds the rule to the start every time (6 + 2, 6 + 2):</b> “Do the rule to the LAST number.”</li><li><b>Counts on in ones:</b> “The rule says jumps of 2.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A hops or says the calculation; partner B writes the term; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Tiny (15 to 21):</b> “Check every jump.”</li><li><b>Rule not stated:</b> find the jump between two terms, then check another pair.</li></ul>
+<h4>Watch for</h4><ul><li><b>Wafa (15 to 21):</b> “Check every jump.”</li><li><b>Rule not stated:</b> find the jump between two terms, then check another pair.</li></ul>
 <h4>If stuck</h4><p>A number line under the track. A hundred square for + 10 / − 10.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add and subtract rules on a track. Leave × 2 and the ★★★ problems until the routine is secure.</p>""",
@@ -152,7 +164,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Find the rule from two terms, then check.", say="“What happens each time?”", student="“The rule is subtract 2.”",
         ell="Frame: “From ___ to ___ is ___.”", tier2="Write the jump in each top box first.",
         watch="Writing + 2. Response: “Are the numbers getting bigger or smaller?”"),
-    _gd(point="Check every jump (Tiny).", say="“Check each jump against the rule.”", student="“The jump from 15 to 21 is + 6. The 4th number should be 20.”",
+    _gd(point="Check every jump (Wafa).", say="“Check each jump against the rule.”", student="“The jump from 15 to 21 is + 6. The 4th number should be 20.”",
         ell="Frame: “The 4th number should be ___.”", tier2="Write each jump above the arc.",
         watch="Missing the error. Response: “Check 15 to 21. Is it + 5?”"),
 ]): p["guide"] = g
@@ -191,6 +203,27 @@ for p, g in zip(L["youdo"], [
         tell="“Keep going past 30, then look.”", ell="Frame: “No, because it jumps from ___ to ___.”",
         tier2="Hop on a number line to 31.", watch="Saying yes because 30 is close. Response: “Is 30 one of the terms?”",
         reveals="Uses the rule to predict."),
+    _gd(point="Add 4 rule.",
+        steps="1. Start at 12. 2. Add 4: 16. 3. Add 4 again: 20. 4. Then 24.",
+        tell="“Add to the last number, not the first.”", ell="Frame: “12 plus 4 is ___.”",
+        tier2="Count on 4 on a number line.", watch="Writing 16, 16, 16. Response: “Add to the last number.”"),
+    _gd(point="Subtract 10 rule.",
+        steps="1. Start at 80. 2. Subtract 10: 70. 3. Then 60. 4. Then 50.",
+        tell="“− 10: only the tens digit changes.”", ell="Frame: “80 minus 10 is ___.”",
+        tier2="Hundred square: go up one row.", watch="Writing 79. Response: “Subtract 10, not 1.”"),
+    _gd(point="★★ Find the rule, then extend.", student="“The rule is subtract 4, so 19 and 15.”",
+        steps="1. 35 to 31: − 4. 2. Check 31 to 27 and 27 to 23: − 4. 3. 23 − 4 = 19. 4. 19 − 4 = 15.",
+        tell="“Write the jump in the top boxes first.”", ell="Frame: “The rule is ___.”",
+        tier2="Count back 4 on a number line.", watch="Writing + 4. Response: “Are the numbers getting bigger or smaller?”"),
+    _gd(point="★★ A × 3 rule.",
+        steps="1. 3 × 3 = 9. 2. 9 × 3 = 27. 3. 27 × 3 = 81.",
+        tell="“× 3 means 3 groups of the last number.”", ell="Frame: “3 times 9 is ___.”",
+        tier2="Multiplication chart: the 3s column.", watch="Adding 2 each time (5, 7, 9). Response: “The rule is × 3, not + 2.”"),
+    _gd(point="★★★ Predict: is a number in the pattern?", student="“No. It goes 36, 42, so it skips 40.”",
+        steps="1. Extend: 18, 24, 30, 36, 42. 2. Is 40 there? 3. Explain.",
+        tell="“Keep going past 40, then look.”", ell="Frame: “No, because it jumps from ___ to ___.”",
+        tier2="Count in 6s on a hundred square.", watch="Saying yes because 40 is close. Response: “Is 40 one of the numbers?”",
+        reveals="Uses the rule to predict in a money context."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Apply a given rule.", ell="Read the prompt aloud. Frame: “The next number is ___.”",
@@ -241,9 +274,12 @@ upgrade28(L,
         prereq=["In this problem we count in 5s.", "In this problem we add 6 to 47.", "In this problem we subtract 8 from 60."],
         ido=["In this problem we add 2 each time from 6.", "In this problem we subtract 4 each time from 71.", "In this problem we multiply by 2 each time from 3."],
         wedo=["In this problem we add 8 each time from 18.", "In this problem we subtract 10 each time from 60.",
-              "In this problem we find the rule, then extend.", "In this problem we find Tiny's mistake."],
+              "In this problem we find the rule, then extend.", "In this problem we find Wafa's mistake."],
         youdo=["In this problem we add 5 each time.", "", "In this problem we add 2 each time from 12.", "In this problem we subtract 7 each time from 77.",
-               "In this problem we find the rule, then extend.", "", "In this problem we find the missing numbers.", "In this problem we decide if 30 is in the pattern."],
+               "In this problem we find the rule, then extend.", "", "In this problem we find the missing numbers.", "In this problem we decide if 30 is in the pattern.",
+               "In this problem we add 4 each time from 8.", "In this problem we subtract 10 each time from 90.",
+               "In this problem we find the rule, then extend.", "In this problem we multiply by 3 each time from 1.",
+               "In this problem we decide if Omar will have exactly QR 40."],
         exit=["In this problem we add 6 each time from 9.", "In this problem we find the rule and the next number."]),
     tools=dict(
         prereq=[[JL(15, 5, 2, 10, 35)], [JL(47, 3, 2, 45, 55)], [JL(60, -8, 1, 50, 62)]],
@@ -251,7 +287,10 @@ upgrade28(L,
         wedo=[[JL(18, 8, 5, 15, 60)], [JL(60, -10, 4, 10, 60), {"k": "hundred", "shade": [60, 50, 40, 30, 20]}], [JL(27, -2, 5, 15, 28)], [JL(5, 5, 3, 0, 25)]],
         youdo=[[JL(5, 5, 4, 0, 30), {"k": "hundred", "multiples": 5, "window": [1, 30]}], None, [JL(12, 2, 4, 10, 22)], [JL(77, -7, 4, 45, 80), {"k": "multchart", "col": 7}],
                [JL(3, 3, 5, 0, 20), {"k": "hundred", "multiples": 3, "window": [1, 20]}], None, [JL(48, -3, 5, 30, 50)],
-               [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}]],
+               [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}],
+               [JL(8, 4, 4, 5, 26)], [JL(90, -10, 4, 40, 92), {"k": "hundred", "shade": [90, 80, 70, 60, 50]}], [JL(35, -4, 5, 12, 36)],
+               [RT("× 3", (1, 3, 9, 27)), {"k": "multchart", "col": 3}],
+               [JL(6, 6, 6, 0, 45), {"k": "hundred", "shade": [6, 12, 18, 24, 30, 36, 42], "window": [1, 50]}]],
         exit=[[JL(9, 6, 4, 5, 35)], [JL(50, -4, 4, 30, 52)]]))
 fillpics(L)
 
@@ -283,7 +322,11 @@ SUPP = {
               SP(["Put counters on 3, 6, 9, 12 on a number line.", "Each gap is 3: hop on to 15, 18."], ["Write + 3 on each arc. Draw 2 more hops."], "“Find the jump, then keep going.”", [JL(3, 3, 5, 0, 20)]),
               SP(["Hop each pattern on a number line.", "Put a red counter where a hop is the wrong size."], ["Write the jump on each arc: 30 to 27 is 3, 27 to 23 is 4."], "“One wrong jump makes it False.”", [JL(30, -3, 3, 18, 32), RT("× 2", (1, 2, 4, 8))]),
               SP(["Put counters on 48 and 45: the gap is 3.", "Hop back 3 from 45: 42, 39, 36, 33."], ["Draw − 3 hops from 48 to 33. Fill the gaps."], "“Find the rule from 2 numbers side by side.”", [JL(48, -3, 5, 30, 50)]),
-              SP(["Hop + 4 from 7: 11, 15, 19, 23, 27, 31.", "Put a red counter on 30: no hop lands there."], ["Shade the pattern on a 100 square. 30 is not shaded."], "“27 + 4 = 31, so the pattern jumps over 30.”", [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}])],
+              SP(["Hop + 4 from 7: 11, 15, 19, 23, 27, 31.", "Put a red counter on 30: no hop lands there."], ["Shade the pattern on a 100 square. 30 is not shaded."], "“27 + 4 = 31, so the pattern jumps over 30.”", [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}]),
+              HOP(8, 4, 4, 5, 26), HOP(90, -10, 4, 40, 92, "“− 10: the tens digit goes down by 1.”"),
+              SP(["Put counters on 35, 31, 27, 23 on a number line.", "Each gap is 4 back: hop on to 19, 15."], ["Write − 4 on each arc. Draw 2 more hops."], "“Find the jump, check it every time, then use it.”", [JL(35, -4, 5, 12, 36)]),
+              SP(["Make 1 counter. Make 3 groups of it: 3.", "3 groups of 3: 9. 3 groups of 9: 27. 3 groups of 27: 81."], ["Write each number in a × 3 table: 1, 3, 9, 27, 81."], "“× 3 is the same rule every time, but the jumps get bigger.”", [RT("× 3", (1, 3, 9, 27)), {"k": "counters", "n": 27}]),
+              SP(["Put QR 6 in coins down each week: 6, 12, 18, 24, 30, 36, 42.", "Put a red counter on 40: no week lands there."], ["Shade the 6s on a 100 square. 40 is not shaded."], "“36 + 6 = 42, so Omar jumps over QR 40.”", [JL(6, 6, 6, 0, 45), {"k": "hundred", "shade": [6, 12, 18, 24, 30, 36, 42], "window": [1, 50]}])],
     "exit": [HOP(9, 6, 4, 5, 35), SP(["Put counters on 50, 46, 42, 38.", "Each gap is 4 back. Hop once more: 34."], ["Write − 4 on each arc."], "“The rule is subtract 4.”", [JL(50, -4, 4, 30, 52)])],
 }
 for sec, cards in SUPP.items():
@@ -347,6 +390,11 @@ _sb(L, {
         [{"k": "numberline", "from": 18, "to": 32, "jumps": [[30, 27, "− 3"], [27, 24, "− 3"], [24, 21, "− 3"]]}, {"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 3, 4]}, {"k": "hundred", "end": 100, "shade": [30, 27, 24, 21], "window": [1, 30]}],
         [{"k": "numberline", "from": 30, "to": 50, "jumps": [[48, 45, "− 3"], [45, 42, "− 3"], [42, 39, "− 3"], [39, 36, "− 3"], [36, 33, "− 3"]]}, {"k": "ruletable", "rule": "− 3", "inputs": [48, 45, 42, 39, 36], "outputs": [45, 42, 39, 36, 33]}, {"k": "hundred", "end": 100, "shade": [48, 45, 42, 39, 36, 33], "window": [1, 50]}],
         [{"k": "numberline", "from": 5, "to": 32, "jumps": [[7, 11, "+ 4"], [11, 15, "+ 4"], [15, 19, "+ 4"], [19, 23, "+ 4"], [23, 27, "+ 4"], [27, 31, "+ 4"]]}, {"k": "ruletable", "rule": "+ 4", "inputs": [7, 11, 15, 19, 23, 27], "outputs": [11, 15, 19, 23, 27, 31]}, {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}],
+        [{"k": "numberline", "from": 5, "to": 26, "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}, {"k": "ruletable", "rule": "+ 4", "inputs": [8, 12, 16, 20], "outputs": [12, 16, 20, 24]}, {"k": "hundred", "end": 100, "shade": [8, 12, 16, 20, 24], "window": [1, 30]}],
+        [{"k": "numberline", "from": 40, "to": 92, "jumps": [[90, 80, "− 10"], [80, 70, "− 10"], [70, 60, "− 10"], [60, 50, "− 10"]]}, {"k": "ruletable", "rule": "− 10", "inputs": [90, 80, 70, 60], "outputs": [80, 70, 60, 50]}, {"k": "hundred", "shade": [90, 80, 70, 60, 50]}],
+        [{"k": "numberline", "from": 12, "to": 36, "jumps": [[35, 31, "− 4"], [31, 27, "− 4"], [27, 23, "− 4"], [23, 19, "− 4"], [19, 15, "− 4"]]}, {"k": "ruletable", "rule": "− 4", "inputs": [35, 31, 27, 23, 19], "outputs": [31, 27, 23, 19, 15]}, {"k": "hundred", "end": 100, "shade": [35, 31, 27, 23, 19, 15], "window": [1, 40]}],
+        [{"k": "ruletable", "rule": "× 3", "inputs": [1, 3, 9, 27], "outputs": [3, 9, 27, 81]}, {"k": "multchart", "col": 3}, {"k": "hundred", "end": 100, "shade": [1, 3, 9, 27, 81], "window": [1, 90]}],
+        [{"k": "numberline", "from": 0, "to": 45, "jumps": [[6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"], [24, 30, "+ 6"], [30, 36, "+ 6"], [36, 42, "+ 6"]]}, {"k": "ruletable", "rule": "+ 6", "inputs": [6, 12, 18, 24, 30, 36], "outputs": [12, 18, 24, 30, 36, 42]}, {"k": "hundred", "end": 100, "shade": [6, 12, 18, 24, 30, 36, 42], "window": [1, 50]}],
     ],
     "exit": [
         [{"k": "numberline", "from": 5, "to": 35, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]]}, {"k": "ruletable", "rule": "+ 6", "inputs": [9, 15, 21, 27], "outputs": [15, 21, 27, 33]}, {"k": "hundred", "end": 100, "shade": [9, 15, 21, 27, 33], "window": [1, 40]}],
@@ -385,6 +433,11 @@ _sst(L, {
         ({"k": "numberline", "from": 18, "to": 32, "jumps": [[30, 27, "− 3"], [27, 24, "− 3"], [24, 21, "− 3"]]}, {"k": "numberline", "from": 18, "to": 32, "jumps": [[30, 27, "− 3"], [27, 24, "− 3"], [24, 21, "− 3"]]}),
         ({"k": "numberline", "from": 30, "to": 50, "jumps": [[48, 45, "− 3"], [45, 42, "− 3"], [42, 39, "− 3"], [39, 36, "− 3"], [36, 33, "− 3"]]}, {"k": "numberline", "from": 30, "to": 50, "jumps": [[48, 45, "− 3"], [45, 42, "− 3"], [42, 39, "− 3"], [39, 36, "− 3"], [36, 33, "− 3"]]}),
         ({"k": "numberline", "from": 5, "to": 32, "jumps": [[7, 11, "+ 4"], [11, 15, "+ 4"], [15, 19, "+ 4"], [19, 23, "+ 4"], [23, 27, "+ 4"], [27, 31, "+ 4"]]}, {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}),
+        ({"k": "numberline", "from": 5, "to": 26, "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}, {"k": "numberline", "from": 5, "to": 26, "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}),
+        ({"k": "numberline", "from": 40, "to": 92, "jumps": [[90, 80, "− 10"], [80, 70, "− 10"], [70, 60, "− 10"], [60, 50, "− 10"]]}, {"k": "numberline", "from": 40, "to": 92, "jumps": [[90, 80, "− 10"], [80, 70, "− 10"], [70, 60, "− 10"], [60, 50, "− 10"]]}),
+        ({"k": "numberline", "from": 12, "to": 36, "jumps": [[35, 31, "− 4"], [31, 27, "− 4"], [27, 23, "− 4"], [23, 19, "− 4"], [19, 15, "− 4"]]}, {"k": "numberline", "from": 12, "to": 36, "jumps": [[35, 31, "− 4"], [31, 27, "− 4"], [27, 23, "− 4"], [23, 19, "− 4"], [19, 15, "− 4"]]}),
+        ({"k": "counters", "n": 27}, {"k": "ruletable", "rule": "× 3", "inputs": [1, 3, 9, 27]}),
+        ({"k": "numberline", "from": 0, "to": 45, "jumps": [[6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"], [24, 30, "+ 6"], [30, 36, "+ 6"], [36, 42, "+ 6"]]}, {"k": "hundred", "shade": [6, 12, 18, 24, 30, 36, 42], "window": [1, 50]}),
     ],
     "exit": [
         ({"k": "numberline", "from": 5, "to": 35, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]]}, {"k": "numberline", "from": 5, "to": 35, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]]}),

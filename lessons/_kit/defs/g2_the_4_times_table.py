@@ -161,7 +161,7 @@ L = dict(
         dict(stars=3, prompt="Write &lt;, &gt; or =.",
              work=f'<p class="frame">4 × 5 {SBOX} 5 × 4</p><p class="frame">15 × 4 {SBOX} 17 × 4</p><p class="frame">3 × 4 {SBOX} 10</p>',
              a="= · < · >"),
-        dict(stars=3, prompt="Teddy says 3 × 4 = 6. Is Teddy correct? Circle Yes or No.", svg=svg.speech("Teddy", "3 × 2 = 6, so 3 × 4 = 6.", 250),
+        dict(stars=3, prompt="Talal says 3 × 4 = 6. Is Talal correct? Circle Yes or No.", svg=svg.speech("Talal", "3 × 2 = 6, so 3 × 4 = 6.", 250),
              work=yes_no() + f'<p class="frame">3 × 4 = {BOX}</p>', a="No. Double 6 again: 3 × 4 = 12"),
     ],
     exit=[
@@ -193,7 +193,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Doubles once, not twice</b> (gives 6 × 2 as 6 × 4): line up the tracks. “Double, then double again.”</li><li><b>Mixes up × and ÷ words:</b> point on the array while chorusing each fact.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 6 × 4 nearer 12 or 24?” Then explain with doubling.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and the 2s and 4s tracks visible.</p>
-<h4>Skip if overloaded</h4><p>Protect: array to four facts, and double from the 2s. Leave the ★★★ compare and Teddy problems until the core facts are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: array to four facts, and double from the 2s. Leave the ★★★ compare and Talal problems until the core facts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds). Shows: array to × and inverse ÷.</li><li>8 × 2 = 16, double it: 8 × 4 = 32. Shows: double-double from the 2s.</li></ul>
 <h4>Show call</h4><p>Show a 4 × 9 array. “Give me four facts. How do you know?” (4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9, 36 ÷ 9 = 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -297,12 +297,12 @@ for p, g in zip(L["youdo"], [
         tier2="Forced choice for each one: “< or >?” Use 3 × 4 = 12 on the 4s track.",
         watch="Working out 15 × 4 and 17 × 4 in full. Response: “Same 4s. Who has more groups?”",
         reveals="Reasoning with groups. Skip if overloaded."),
-    _gd(point="★★★ Teddy doubles once and stops.", student="“Teddy is wrong. 3 × 2 = 6. Double it again: 3 × 4 = 12.”",
-        steps="1. Check 3 × 2. 2. Double it to get 3 × 4. 3. Is Teddy correct? Write the right answer.",
-        tell="“Look at what Teddy did. How many times did Teddy double?”",
-        ell="Pre-teach “correct” = right. Frame: “Teddy is not correct because ___.”",
+    _gd(point="★★★ Talal doubles once and stops.", student="“Talal is wrong. 3 × 2 = 6. Double it again: 3 × 4 = 12.”",
+        steps="1. Check 3 × 2. 2. Double it to get 3 × 4. 3. Is Talal correct? Write the right answer.",
+        tell="“Look at what Talal did. How many times did Talal double?”",
+        ell="Pre-teach “correct” = right. Frame: “Talal is not correct because ___.”",
         tier2="Build 3 groups of 4 with counters and count them.",
-        watch="Agreeing with Teddy because 3 × 2 = 6 is right. Response: “That is 3 × 2. Is it 3 × 4?”",
+        watch="Agreeing with Talal because 3 × 2 = 6 is right. Response: “That is 3 × 2. Is it 3 × 4?”",
         reveals="Whether the student knows × 4 is double, then double again."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -343,7 +343,7 @@ _add_intros(L, {
              "In this problem we double to find 11 × 4."],
     "youdo": ["In this problem we count groups of 4.", "In this problem we count in 4s on a track.", "In this problem we complete 4 times-table facts.",
               "In this problem we write 4 facts from an array.", "In this problem we double to find 9 × 4.", "In this problem we find missing numbers.",
-              "In this problem we compare facts with <, > or =.", "In this problem we check if Teddy is correct."],
+              "In this problem we compare facts with <, > or =.", "In this problem we check if Talal is correct."],
     "exit": ["In this problem we write a × fact and a ÷ fact from an array.", "In this problem we double to find 8 × 4."],
 }, learn="In this part we learn 3 words: equal groups, array and double.")
 for _sec, _i in (("ido", 0), ("wedo", 2), ("youdo", 3)):
@@ -380,7 +380,7 @@ for p, a in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     ([MC4], TWO(9), ["Draw 2 rows of 9: 18.", "Draw 2 more rows: 36."], "“Double 18 is 36.”", DBL(9)),
     ([MC4, NL4(12)], ["Make towers of 4 until you have 28: count the towers (7).", "Make 48 with towers of 4: count the towers (12).", "Share 24 into 4 cups: 6 each."], ["Read down the 4 column of the multiplication chart.", "Find 28, 48 and 24."], "“Multiply and divide are inverses.”", [EG4(7), EG4(12), MC4]),
     ([AR(4, 5), AR(4, 15), MC4], ["Build 4 × 5 and turn it: 5 × 4.", "15 groups of 4 and 17 groups of 4: 17 has 2 more groups.", "Build 3 groups of 4: 12, more than 10."], ["Draw each pair as arrays.", "Same factor 4? Compare the other number."], "“Swapped: equal. More groups of 4: more.”", [AR(4, 5), AR(5, 4), EG4(3)]),
-    ([EG4(3), MC4], ["Make 3 cups of 2 cubes: 6.", "Make 3 cups of 4 cubes: 12.", "4 is double 2, so double 6: 12."], ["Draw 3 groups of 2 and 3 groups of 4.", "Count both."], "“Teddy did not double. 3 × 4 = 12.”", DBL(3)),
+    ([EG4(3), MC4], ["Make 3 cups of 2 cubes: 6.", "Make 3 cups of 4 cubes: 12.", "4 is double 2, so double 6: 12."], ["Draw 3 groups of 2 and 3 groups of 4.", "Count both."], "“Talal did not double. 3 × 4 = 12.”", DBL(3)),
     ([AR(4, 7), MC4], ["Build 4 rows of 7 counters: 28.", "Share them into 4 rows: 7 each."], ["Draw the array.", "Write 4 × 7 = 28 and 28 ÷ 4 = 7."], "“4 rows of 7 is 28, so 28 ÷ 4 = 7.”", [AR(4, 7)]),
     ([MC4], TWO(8), ["Draw 2 rows of 8: 16.", "Draw 2 more rows: 32."], "“Double 16 is 32.”", DBL(8)),
 ]):
@@ -526,7 +526,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 9 × 2 with your number cards.', choices=[17, 18, 19], answer=18, correct_when='Shows 18 (the number cards): 9 × 2 = 18, so 9 × 4 = 36', tool={'k': 'array', 'rows': 2, 'cols': 9, 'label': '9 × 2'}),
         dict(mode='hold_up', card='fingers', prompt='Show the missing number on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 · 12 · 6', tool={'k': 'array', 'rows': 12, 'cols': 4}),
         dict(mode='hold_up', card='word', prompt='Show the card: <, > or =?', choices=['<', '>', '='], answer='=', correct_when='Shows =: = ·', tool={'k': 'array', 'rows': 4, 'cols': 5, 'showTotal': True}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Teddy correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Double 6 again: 3 × 4 = 12', tool={'k': 'array', 'rows': 2, 'cols': 3, 'label': '3 × 2'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Talal correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Double 6 again: 3 × 4 = 12', tool={'k': 'array', 'rows': 2, 'cols': 3, 'label': '3 × 2'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[27, 28, 29], answer=28, correct_when='Shows 28 (the number cards): 4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)', tool={'k': 'array', 'rows': 4, 'cols': 7, 'showTotal': True}),

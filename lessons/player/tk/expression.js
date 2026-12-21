@@ -126,6 +126,8 @@
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Expression steps: ${esc(s.expr)}">${g}</svg>`;
       size(ctx, W, H);
     },
+    // taps on the picture reach def.tap through the shared touch frame
+    mount(ctx) { if (window.AwsajW1 && window.AwsajW1.gestures) window.AwsajW1.gestures(ctx, { noRing: () => true }); },
     parts: '[data-op]',
     partLabel: () => 'Tap: do this step',
     tap(ctx, el) {

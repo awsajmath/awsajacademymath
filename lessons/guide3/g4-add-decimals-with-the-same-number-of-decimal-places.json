@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Add 1.62 + 1.18, then decide if Tiny is right.",
-   "ask": "Is Tiny right about 1.62 + 1.18?",
+   "say": "Add 1.62 + 1.18, then decide if Talal is right.",
+   "ask": "Is Talal right about 1.62 + 1.18?",
    "look_for": {
     "right": "False. 1.62 + 1.18 = 2.80, and 2.80 = 2.8.",
-    "mistake": "Agrees with Tiny: thinks 2.80 and 2.8 are different numbers."
+    "mistake": "Agrees with Talal: thinks 2.80 and 2.8 are different numbers."
    }
   },
   {

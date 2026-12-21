@@ -423,6 +423,36 @@
   // ------------------------------------------------------------ context lines (checked lists)
   var NAMES = ['Omar', 'Noor', 'Mariam', 'Ali', 'Fatima', 'Hamad', 'Aisha', 'Yousef', 'Sara', 'Khalid', 'Maha', 'Saad'];
   function storyName(r) { return pick(r, NAMES); }
+  // The find-the-mistake character (Tim, 18 Dec: no more "Tiny"; a local first name). The same 36 names, in the same
+  // order, as lessons/_kit/tiny_names.py (boy, girl, boy, girl ...). The types still write "Tiny" in their text as a
+  // placeholder; mistakeName() picks the problem's name from its own numbers (no draw from the problem's random
+  // numbers, so every number and version code stays the same) and nameMistakes() writes it all through the problem
+  // (story, question, steps, key). Option A: set MISTAKE_FIXED = 'Hamad' (any name) for one fixed name everywhere.
+  var MISTAKE_NAMES = ['Ahmed', 'Amal', 'Badr', 'Amna', 'Bilal', 'Asma', 'Dawood', 'Dalal', 'Dhiyab', 'Dana', 'Faisal', 'Ebtisam',
+    'Hamad', 'Eman', 'Jaber', 'Esraa', 'Jassim', 'Fatima', 'Laith', 'Joud', 'Luay', 'Khadija', 'Majid', 'Khawla', 'Nasser', 'Lulwa',
+    'Rashid', 'Maha', 'Saad', 'Nouf', 'Talal', 'Rania', 'Tamim', 'Reem', 'Tariq', 'Wafa'];
+  var MISTAKE_FIXED = null;
+  function mistakeName(seedText, text) {
+    if (MISTAKE_FIXED) return MISTAKE_FIXED;
+    var i = fnv(String(seedText)) % MISTAKE_NAMES.length;
+    for (var k = 0; k < MISTAKE_NAMES.length; k++) {
+      var n = MISTAKE_NAMES[(i + k) % MISTAKE_NAMES.length];
+      if (!text || !new RegExp('\\b' + n + '\\b').test(text)) return n;   // never a name the problem already uses
+    }
+    return MISTAKE_NAMES[i];
+  }
+  function mapStrings(o, fn) {
+    if (typeof o === 'string') return fn(o);
+    if (Array.isArray(o)) return o.map(function (x) { return mapStrings(x, fn); });
+    if (o && typeof o === 'object') { var c = {}; Object.keys(o).forEach(function (k) { c[k] = mapStrings(o[k], fn); }); return c; }
+    return o;
+  }
+  function nameMistakes(type, core, values) {
+    var all = JSON.stringify(core);
+    if (!/\bTiny\b/.test(all)) return core;
+    var name = mistakeName(type + '|' + stable(values), all.replace(/\bTiny\b/g, ''));
+    return mapStrings(core, function (s) { return s.replace(/\bTiny\b/g, name); });
+  }
 
   // ------------------------------------------------------------ problem types
   var T = {};
@@ -979,7 +1009,7 @@
     label: 'Count in steps: complete the number track', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
     // Same is the plain count-on tier (not from 0, not the PK to-5 tier)
-    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (list[i].simple && !list[i].from0 && !list[i].upto) return i; return 1; },
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if ((list[i].simple || P.dir === 'back') && !list[i].from0 && !list[i].upto) return i; return 1; },
     tiers: function (P) {
       var all = [{ back: false, upto: 5, len: 5, grades: 'PK', simple: 1 }, { from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
         { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' },
@@ -988,7 +1018,9 @@
       // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
       var key = P.grade + '|' + (P.step || 1);
       if (!SEQ_OK[key]) SEQ_OK[key] = all.map(function (t) { try { T.sequence.pick(mulberry(7), t, P); return true; } catch (e) { return false; } });
-      return all.filter(function (t, i) { return SEQ_OK[key][i]; });
+      // params.dir 'on' (the lesson counts on) or 'back' (it counts back): keep only the tiers that count that way
+      var ok = all.filter(function (t, i) { return SEQ_OK[key][i]; }), way = ok.filter(function (t) { return !!t.back === (P.dir === 'back'); });
+      return (P.dir === 'on' && way.length >= 2) || (P.dir === 'back' && way.length) ? way : ok;
     },
     pick: function (r, t, P) {
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = t.len || 6;
@@ -1004,7 +1036,8 @@
       }
       var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
       for (var tries = 0; tries < 600; tries++) {
-        var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
+        // a track that counts back may end at 0 (5, 4, 3, 2, 1, 0), as the lessons do
+        var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : t.back ? 0 : 3, Math.floor(cap / s) - len) * s;
         if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
         var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
         if (seq[len - 1] > cap) continue;
@@ -1220,8 +1253,9 @@
     });
     return bad ? null : out;
   }
-  function finish(type, P, level, tierIdx, code, core) {
+  function finish(type, P, level, tierIdx, code, core, values) {
     if (P.lead) { var ld = leadText(P.lead, core.meta); if (ld) core = Object.assign({}, core, { prompt: ld }); }
+    core = nameMistakes(type, core, values);   // the lesson's lead may say "Tiny" too, so after it
     var a = answerFrom(core.ans, core.join);
     var p = {
       type: type, grade: P.grade, gradeLabel: (core.meta && core.meta.gradeLabel) || T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
@@ -1277,6 +1311,15 @@
     }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
+    // choices.boxes (round 8): a row to circle AND answer boxes in one problem ("Saad says: 47 has 7 tens." Circle True or
+    // False, then "47 has [] tens."). Circle style only. core.ans are the boxes' answers (one per [] in the frame); the
+    // circled item is choices.right. p.answer = "False; 4"; answerParts, answerDigits and boxes stay the boxes' own.
+    var bx = null;
+    if (ch.boxes) {
+      if (ch.style !== 'circle' || ch.pre != null || ch.post != null) throw new Error('choices.boxes: a plain circle row only');
+      if (!p.boxes.length || (p.frame.match(/\[\]/g) || []).length !== p.boxes.length) throw new Error('choices.boxes: one [] in the frame for each box');
+      bx = { answer: p.answer, parts: p.answerParts, digits: p.answerDigits, boxes: p.boxes };
+    }
     if (ch.style === 'circle' || ch.style === 'picture') {
       // style 'picture' (strands/compare.js): the things drawn in the picture ARE the choices (PK cannot read words); the
       // child circles one in the picture, the items only name them for the key ("the pink worm (top)", or the letter A)
@@ -1290,6 +1333,12 @@
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
       if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
+      if (bx) {
+        p.choices.boxes = true;
+        p.answer = right + '; ' + bx.answer; p.answerParts = bx.parts; p.answerDigits = bx.digits; p.boxes = bx.boxes;
+        p.key.answer = right + ' (circled); ' + bx.answer; p.key.parts = bx.parts;
+        p.readAloud = [p.story, p.prompt, it.join(' or ') + '.', p.frame.replace(/\[\]/g, 'blank')].filter(Boolean).join(' ');
+      }
       return;
     }
     var L = LETTERS[ch.right];
@@ -1312,7 +1361,7 @@
     var r = makeRng([type, stable(rk), level, code]);
     for (var tries = 0; tries < 60; tries++) {
       var v = T[type].pick(r, t, P), core = T[type].build(v, P);
-      var p = finish(type, P, level, lt.index, code, core);
+      var p = finish(type, P, level, lt.index, code, core, v);
       p.canEasier = lt.index > 0;
       if (P.avoid && P.avoid.indexOf(sig(p)) >= 0) continue;
       if (!leaks(p)) { p.values = v; p.canEasier = lt.index > 0; p.canHarder = lt.index < lt.list.length - 1; return p; }
@@ -1322,7 +1371,7 @@
   // The lesson's own problem, drawn by the same engine (Original).
   function build(type, params, values) {
     var P = norm(params); P.story = false;
-    var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core);
+    var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core, values);
     p.values = values; p.canEasier = canEasier(type, P); p.canHarder = canHarder(type, P);
     return p;
   }
@@ -1331,8 +1380,12 @@
     p.example = true; p.title = 'Example: watch first';
     return p;
   }
-  // a choice problem with no frame keeps its claim in the story (Tiny says: "..."), so the story counts there
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) : ''); }
+  // a choice problem with no frame keeps its claim in the story (Saad says: "..."), so the story counts there
+  // a rows card (True or False on each line) is told apart by its lines too: two cards with new sentences are new problems
+  // a word circled in a sentence (choices.pre / post: "4 is [less than] 5.") is told apart by its sentence, and a drawing the
+  // teacher checks (meta.check 'teacher', types/pk.js) by its picture: the things given to copy or count on from
+  // a claim to circle with boxes after it (choices.boxes) is told apart by its claim (the story) too
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && p.meta.check === 'teacher' ? '|' + p.picture : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {
@@ -1388,7 +1441,7 @@
   // { label, grades, defaults, tiers(P), pick(r, tier, P), build(values, P), defaultTier?, demo? }.
   // build() returns { prompt, story?, frame?, picture?, focus?, ans: [strings], join?, leak?, steps, mistake, meta, choices? }.
   // demo: [{ label, params, values, src }] adds the type to demo.html (Original is Regen.build(type, params, values)).
-  // CPV problem families (true or false, Tiny's mistakes, matching, sorting, estimating, story banks) live in
+  // CPV problem families (true or false, find the mistake, matching, sorting, estimating, story banks) live in
   // lessons/regen/types/<family>.js, with their solvers in <family>_solve.js (run by regen_test.js).
   Regen.register = function (type, def) {
     if (T[type]) throw new Error('Type already registered: ' + type);
@@ -1397,7 +1450,8 @@
   Regen.kit = {
     ri: ri, pick: pick, shuffle: shuffle, mulberry: mulberry, fnv: fnv, fmt: fmt, fmtDec: fmtDec, words: words,
     nd: nd, digitAt: digitAt, randD: randD, gi: gi, PLACE: PLACE, PLACE1: PLACE1, PLACE_SHORT: PLACE_SHORT, PV_COLOR: PV_COLOR,
-    unitWord: unitWord, storyName: storyName, NAMES: NAMES, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
+    unitWord: unitWord, storyName: storyName, NAMES: NAMES, MISTAKE_NAMES: MISTAKE_NAMES, mistakeName: mistakeName,
+    nameMistakes: nameMistakes, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
     svgWrap: svgWrap, blocks: blocks, counters: counters, numPicture: numPicture, tenFrames: tenFrames, rowsOf: rowsOf,
     scatter: scatter, numberLine: numberLine, hopsChart: hopsChart, placeDigits: placeDigits, pvChart: pvChart,
     track: track, sideBySide: sideBySide, decStr: decStr, LETTERS: LETTERS, roundTo: roundTo, GRADE_LABEL: GRADE_LABEL

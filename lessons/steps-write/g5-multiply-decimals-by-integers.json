@@ -1,0 +1,356 @@
+{
+ "pre-1": {
+  "goal": "We find: what 10 tenths make.",
+  "steps": [
+   "Take 10 tenth counters. Ring the 10.",
+   "Exchange the ring for a counter in the ones column.",
+   "Count the ones counters.",
+   "So 10 tenths = 1 one."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 tenths.",
+   "The ring goes to the ones.",
+   "10 tenths is 1 one."
+  ],
+  "answer": "10 tenths = 1 one."
+ },
+ "pre-2": {
+  "goal": "We find: 0.4 as tenths.",
+  "steps": [
+   "Write 0.4 in a place value chart.",
+   "Read the digit in the tenths column.",
+   "So 0.4 = 4 tenths."
+  ],
+  "why": "The tenths digit tells how many tenths.",
+  "say": [
+   "Write it in the chart.",
+   "Read the tenths digit.",
+   "It is 4 tenths."
+  ],
+  "answer": "0.4 = 4 tenths."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 7 = ?",
+  "steps": [
+   "Count in 7s, 7 times: 7, 14, 21, 28, 35, 42, 49.",
+   "That is 7 jumps.",
+   "So 7 × 7 = 49."
+  ],
+  "why": "7 jumps of 7 land on 49.",
+  "say": [
+   "Count in 7s, 7 times.",
+   "7 × 7 = 49."
+  ],
+  "answer": "7 × 7 = 49."
+ },
+ "exit-0": {
+  "goal": "We find: 4.3 × 4 with the column method.",
+  "steps": [
+   "Tenths: 3 × 4 = 12 tenths. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 4 × 4 = 16 ones. Add the 1: 17 ones.",
+   "Write the point under the point.",
+   "So 4.3 × 4 = 17.2."
+  ],
+  "why": "4 × 4 = 16 and 0.3 × 4 = 1.2. 16 + 1.2 = 17.2.",
+  "say": [
+   "Exchange 10 tenths for 1 one.",
+   "4.3 × 4 = 17.2."
+  ],
+  "answer": "4.3 × 4 = 17.2.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 0.5 × 3 and 0.05 × 3. We know 5 × 3 = 15.",
+  "steps": [
+   "5 × 3 = 15.",
+   "0.5 is 5 tenths. 5 tenths × 3 = 15 tenths = 1.5.",
+   "0.05 is 5 hundredths. 5 hundredths × 3 = 15 hundredths = 0.15.",
+   "So 0.5 × 3 = 1.5 and 0.05 × 3 = 0.15."
+  ],
+  "why": "Same digits, different places: 15 tenths and 15 hundredths.",
+  "say": [
+   "0.5 × 3 = 1.5.",
+   "0.05 × 3 = 0.15."
+  ],
+  "answer": "0.5 × 3 = 1.5 and 0.05 × 3 = 0.15.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 0.6 × 4. We exchange 10 tenths for 1 one.",
+  "steps": [
+   "4 groups of 6 tenths.",
+   "6 × 4 = 24, so there are 24 tenths.",
+   "Exchange 20 tenths for 2 ones: 2 ones and 4 tenths.",
+   "So 24 tenths = 2.4. 0.6 × 4 = 2.4."
+  ],
+  "why": "24 tenths is 2.4.",
+  "say": [
+   "6 × 4 = 24.",
+   "24 tenths = 2.4.",
+   "0.6 × 4 = 2.4."
+  ],
+  "answer": "24 tenths = 2.4."
+ },
+ "ido-1": {
+  "goal": "We find: 2.4 × 3.",
+  "steps": [
+   "Ones: 2 × 3 = 6 ones.",
+   "Tenths: 4 tenths × 3 = 12 tenths.",
+   "Exchange 10 tenths for 1 one: 7 ones and 2 tenths.",
+   "So 2.4 × 3 = 7.2."
+  ],
+  "why": "6 + 1.2 = 7.2.",
+  "say": [
+   "2 × 3 = 6.",
+   "4 tenths × 3 = 12 tenths.",
+   "2.4 × 3 = 7.2."
+  ],
+  "answer": "2.4 × 3 = 7.2."
+ },
+ "wedo-0": {
+  "goal": "We find: 0.6 × 7 and 0.06 × 7. We know 7 × 6 = 42.",
+  "steps": [
+   "7 × 6 = 42.",
+   "6 tenths × 7 = 42 tenths = 4.2.",
+   "6 hundredths × 7 = 42 hundredths = 0.42.",
+   "So 0.6 × 7 = 4.2 and 0.06 × 7 = 0.42."
+  ],
+  "why": "Same digits, different places: 42 tenths and 42 hundredths.",
+  "say": [
+   "6 tenths × 7 = 42 tenths.",
+   "0.6 × 7 = 4.2.",
+   "0.06 × 7 = 0.42."
+  ],
+  "answer": "0.6 × 7 = 4.2 and 0.06 × 7 = 0.42."
+ },
+ "wedo-1": {
+  "goal": "We find: how far Ahmed runs. 3.3 km every day for 3 days.",
+  "steps": [
+   "Multiply: 3.3 × 3.",
+   "Ones: 3 × 3 = 9.",
+   "Tenths: 3 tenths × 3 = 9 tenths.",
+   "So 3.3 × 3 = 9.9. Ahmed runs 9.9 km."
+  ],
+  "why": "3 days of 3.3 km make 9.9 km.",
+  "say": [
+   "3.3 × 3 = 9.9.",
+   "Ahmed runs 9.9 km."
+  ],
+  "answer": "Ahmed runs 9.9 km."
+ },
+ "wedo-2": {
+  "goal": "We find: 4.01 × 6 with the column method.",
+  "steps": [
+   "Hundredths: 1 × 6 = 6.",
+   "Tenths: 0 × 6 = 0. Write 0.",
+   "Ones: 4 × 6 = 24.",
+   "So 4.01 × 6 = 24.06."
+  ],
+  "why": "The 0 holds the tenths place. 24 + 0.06 = 24.06.",
+  "say": [
+   "0 tenths stays 0.",
+   "4.01 × 6 = 24.06."
+  ],
+  "answer": "4.01 × 6 = 24.06."
+ },
+ "youdo-0": {
+  "goal": "We find: 0.7 × 2 with the counters.",
+  "steps": [
+   "2 groups of 7 tenths.",
+   "7 × 2 = 14, so there are 14 tenths.",
+   "Exchange 10 tenths for 1 one: 1 one and 4 tenths.",
+   "So 0.7 × 2 = 1.4."
+  ],
+  "why": "14 tenths is 1.4.",
+  "say": [
+   "14 tenths = 1.4.",
+   "0.7 × 2 = 1.4."
+  ],
+  "answer": "0.7 × 2 = 1.4."
+ },
+ "youdo-1": {
+  "goal": "We find: 3.2 × 3 with the counters.",
+  "steps": [
+   "Ones: 3 × 3 = 9 ones.",
+   "Tenths: 2 tenths × 3 = 6 tenths.",
+   "No exchange.",
+   "So 3.2 × 3 = 9.6."
+  ],
+  "why": "9 ones and 6 tenths is 9.6.",
+  "say": [
+   "3 × 3 = 9.",
+   "2 tenths × 3 = 6 tenths.",
+   "3.2 × 3 = 9.6."
+  ],
+  "answer": "3.2 × 3 = 9.6."
+ },
+ "youdo-2": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "0.08 × 3: 8 × 3 = 24 hundredths = 0.24. True.",
+   "0.6 × 7: 6 × 7 = 42 tenths = 4.2, not 42. False.",
+   "1.5 × 2: 15 × 2 = 30 tenths = 3. True.",
+   "So 0.08 × 3: True. 0.6 × 7: False. 1.5 × 2: True."
+  ],
+  "why": "Use the whole-number fact, then keep the place value.",
+  "say": [
+   "0.08 × 3 is true.",
+   "0.6 × 7 is 4.2.",
+   "1.5 × 2 is true."
+  ],
+  "answer": "True, False (0.6 × 7 = 4.2), True."
+ },
+ "youdo-4": {
+  "goal": "We find: 2.09 × 6 with the column method.",
+  "steps": [
+   "Hundredths: 9 × 6 = 54. Write 4. Exchange 50 hundredths for 5 tenths.",
+   "Tenths: 0 × 6 = 0. Add the 5: 5 tenths.",
+   "Ones: 2 × 6 = 12.",
+   "So 2.09 × 6 = 12.54."
+  ],
+  "why": "12 + 0.54 = 12.54.",
+  "say": [
+   "0 tenths plus the 5.",
+   "2.09 × 6 = 12.54."
+  ],
+  "answer": "2.09 × 6 = 12.54."
+ },
+ "youdo-5": {
+  "goal": "We find: 5.2 × 4. We circle the answer.",
+  "steps": [
+   "Estimate: 5 × 4 = 20. The answer is about 20.",
+   "5.2 is 52 tenths. 52 × 4 = 208.",
+   "208 tenths = 20.8.",
+   "So 5.2 × 4 = 20.8. Circle a)."
+  ],
+  "why": "20.8 is close to the estimate of 20.",
+  "say": [
+   "52 × 4 = 208.",
+   "5.2 × 4 = 20.8.",
+   "I circle a."
+  ],
+  "answer": "a) 20.8."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Amir right that 3.4 × 4 = 1,360?",
+  "steps": [
+   "34 × 4 = 136.",
+   "3.4 is 34 ÷ 10, so the answer is 136 ÷ 10.",
+   "136 ÷ 10 = 13.6.",
+   "Estimate: 3 × 4 = 12, so 1,360 is far too big.",
+   "So circle No. 3.4 × 4 = 13.6."
+  ],
+  "why": "3.4 is smaller than 34, so the answer is smaller too.",
+  "say": [
+   "34 × 4 = 136.",
+   "3.4 × 4 = 13.6.",
+   "Amir is not correct."
+  ],
+  "answer": "No. 3.4 × 4 = 13.6."
+ },
+ "warm-1": {
+  "goal": "We find: 3,762 rounded to the nearest 100.",
+  "steps": [
+   "3,762 is between 3,700 and 3,800.",
+   "Mark halfway: 3,750.",
+   "3,762 is after halfway.",
+   "3,762 is nearer 3,800 than 3,700.",
+   "So 3,762 rounds to 3,800."
+  ],
+  "why": "3,762 is after halfway, 3,750, so it is nearer 3,800.",
+  "say": [
+   "3,762 is between 3,700 and 3,800.",
+   "It is after halfway.",
+   "3,762 rounds to 3,800."
+  ],
+  "answer": "3,762 rounds to 3,800."
+ },
+ "pre-0": {
+  "goal": "We find: 28 × 3 = .",
+  "steps": [
+   "Write 28 with 3 under the ones.",
+   "Ones: 8 × 3 = 24. Write 4, exchange 2 tens.",
+   "Tens: 2 × 3 = 6. 6 + 2 = 8.",
+   "So 28 × 3 = 84."
+  ],
+  "why": "We multiply each place by 3, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 3.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "28 × 3 = 84."
+  ],
+  "answer": "28 × 3 = 84."
+ },
+ "warm-2": {
+  "goal": "We find: 47 × 36.",
+  "steps": [
+   "Write 47 with 36 under it. Line up the ones.",
+   "Ones row: 47 × 6 = 282. Exchange 4 tens.",
+   "Tens row: write 0 first. 47 × 30 = 1,410.",
+   "Add the 2 rows: 282 + 1,410 = 1,692.",
+   "So 47 × 36 = 1,692."
+  ],
+  "why": "36 is 30 and 6, so 47 × 36 is 47 × 6 plus 47 × 30.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "47 × 36 = 1,692."
+  ],
+  "answer": "47 × 36 = 1,692."
+ },
+ "ido-2": {
+  "goal": "We find: 2.83 × 3 with the column method.",
+  "steps": [
+   "Write 2.83 with 3 under the ones.",
+   "Hundredths: 3 × 3 = 9. Less than 10: write 9.",
+   "Tenths: 8 × 3 = 24. Write 4, exchange 2 ones.",
+   "Ones: 2 × 3 = 6. 6 + 2 = 8.",
+   "Put the point in the answer, under the other point.",
+   "So 2.83 × 3 is 8.49."
+  ],
+  "why": "We multiply each place, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Start with the hundredths.",
+   "10 or more: exchange.",
+   "2.83 × 3 is 8.49."
+  ],
+  "answer": "2.83 × 3 is 8.49."
+ },
+ "wedo-3": {
+  "goal": "We find: 21.3 × 4 and 2.13 × 4, using 213 × 4 = 852.",
+  "steps": [
+   "Use the fact 213 × 4 = 852.",
+   "21.3 × 4 is 852 ÷ 10. Each digit moves 1 place right: 85.2.",
+   "2.13 × 4 is 852 ÷ 100. Each digit moves 2 places right: 8.52.",
+   "So 21.3 × 4 is 85.2 and 2.13 × 4 is 8.52."
+  ],
+  "why": "21.3 is 213 ÷ 10 and 2.13 is 213 ÷ 100, so the answers are 10 and 100 times smaller than 852.",
+  "say": [
+   "213 × 4 = 852.",
+   "21.3 × 4 is 85.2.",
+   "2.13 × 4 is 8.52."
+  ],
+  "answer": "21.3 × 4 is 85.2 and 2.13 × 4 is 8.52."
+ },
+ "youdo-3": {
+  "goal": "We find: 4.86 × 4 with the column method.",
+  "steps": [
+   "Write 4.86 with 4 under the ones.",
+   "Hundredths: 6 × 4 = 24. Write 4, exchange 2 tenths.",
+   "Tenths: 8 × 4 + 2 = 34. Write 4, exchange 3 ones.",
+   "Ones: 4 × 4 = 16. 16 + 3 = 19.",
+   "Put the point in the answer, under the other point.",
+   "So 4.86 × 4 is 19.44."
+  ],
+  "why": "We multiply each place, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Start with the hundredths.",
+   "Add each exchanged digit.",
+   "4.86 × 4 is 19.44."
+  ],
+  "answer": "4.86 × 4 is 19.44."
+ }
+}

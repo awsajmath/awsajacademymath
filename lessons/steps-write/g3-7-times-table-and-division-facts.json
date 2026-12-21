@@ -1,0 +1,391 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20. 4 groups of 5 is 20 too.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: half of 18 = ?",
+  "steps": [
+   "Half means 2 equal parts.",
+   "Share 18 into 2 equal parts.",
+   "Each part is 9.",
+   "So half of 18 = 9."
+  ],
+  "why": "9 + 9 = 18, so each half is 9.",
+  "say": [
+   "Half means 2 equal parts.",
+   "Share 18 into 2 parts.",
+   "Half of 18 is 9."
+  ],
+  "answer": "Half of 18 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 8 × 10 = ?",
+  "steps": [
+   "Count in 10s, 8 times: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "That is 8 jumps.",
+   "So 8 × 10 = 80."
+  ],
+  "why": "8 jumps of 10 land on 80. 8 ones become 8 tens.",
+  "say": [
+   "Count in 10s, 8 times.",
+   "That is 8 jumps.",
+   "8 × 10 = 80."
+  ],
+  "answer": "8 × 10 = 80."
+ },
+ "warm-3": {
+  "goal": "We find: 63 + 28 = ?",
+  "steps": [
+   "Line up the digits. Ones under ones.",
+   "Ones: 3 + 8 = 11. Write 1, exchange 1 ten.",
+   "Tens: 6 + 2 + 1 = 9.",
+   "So 63 + 28 = 91."
+  ],
+  "why": "11 ones is 1 ten and 1 one. Check: 91 − 28 = 63.",
+  "say": [
+   "Ones: 3 + 8 = 11.",
+   "Exchange 1 ten.",
+   "Tens make 9.",
+   "63 + 28 = 91."
+  ],
+  "answer": "63 + 28 = 91."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-1": {
+  "goal": "We find: 28 ÷ 7 = ? (use 4 × 7 = 28)",
+  "steps": [
+   "Count up in 7s to 28: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 4 × 7 = 28, and 28 ÷ 7 = 4."
+  ],
+  "why": "4 × 7 = 28, so 28 ÷ 7 = 4.",
+  "say": [
+   "Count up in 7s to 28.",
+   "That is 4 jumps.",
+   "4 × 7 = 28.",
+   "28 ÷ 7 = 4."
+  ],
+  "answer": "4 × 7 = 28, and 28 ÷ 7 = 4."
+ },
+ "pre-2": {
+  "goal": "We find: 28 × 10 = ?",
+  "steps": [
+   "× 10 makes each digit 10 times bigger.",
+   "Each digit moves 1 place to the left.",
+   "28 ones become 28 tens.",
+   "So 28 × 10 = 280."
+  ],
+  "why": "28 tens is 280.",
+  "say": [
+   "Each digit moves 1 place left.",
+   "28 ones become 28 tens.",
+   "28 × 10 = 280."
+  ],
+  "answer": "28 × 10 = 280."
+ },
+ "ido-0": {
+  "goal": "We find: the fact family for 8 rows of 7.",
+  "steps": [
+   "8 rows of 7: count in 7s, 8 times.",
+   "7, 14, 21, 28, 35, 42, 49, 56.",
+   "7 columns of 8 is the same 56.",
+   "Divide undoes multiply: 56 ÷ 7 = 8, 56 ÷ 8 = 7.",
+   "So 8 × 7 = 56, 7 × 8 = 56, 56 ÷ 7 = 8, 56 ÷ 8 = 7."
+  ],
+  "why": "8 × 7 = 56, so 56 ÷ 7 = 8 and 56 ÷ 8 = 7.",
+  "say": [
+   "8 rows of 7 is 56.",
+   "7 × 8 = 56.",
+   "56 ÷ 7 = 8.",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "8 × 7 = 56, 7 × 8 = 56, 56 ÷ 7 = 8, 56 ÷ 8 = 7."
+ },
+ "ido-1": {
+  "goal": "We find: 70 × 3 = ? and 210 ÷ 7 = ? (use 7 × 3 = 21)",
+  "steps": [
+   "7 × 3 = 21.",
+   "70 is 10 times 7, so 70 × 3 is 21 tens.",
+   "21 tens = 210.",
+   "210 ÷ 7: 21 tens ÷ 7 = 3 tens.",
+   "So 70 × 3 = 210 and 210 ÷ 7 = 30."
+  ],
+  "why": "7 × 3 = 21, so 70 × 3 is 21 tens and 210 ÷ 7 is 3 tens.",
+  "say": [
+   "7 × 3 = 21.",
+   "70 × 3 is 21 tens.",
+   "21 tens is 210.",
+   "210 ÷ 7 = 30."
+  ],
+  "answer": "70 × 3 = 210 and 210 ÷ 7 = 30."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing multiples of 7.",
+  "steps": [
+   "Each jump is 7.",
+   "Back from 21: 21 − 7 = 14.",
+   "On from 28: 28 + 7 = 35. Check: 35 + 7 = 42.",
+   "42 + 7 = 49.",
+   "So the missing numbers are 14, 35 and 49."
+  ],
+  "why": "Each number is 7 more: 14, 21, 28, 35, 42, 49.",
+  "say": [
+   "Each jump is 7.",
+   "21 − 7 = 14.",
+   "28 + 7 = 35.",
+   "42 + 7 = 49."
+  ],
+  "answer": "The missing numbers are 14, 35 and 49."
+ },
+ "wedo-1": {
+  "goal": "We find: 7 × 12 = ?",
+  "steps": [
+   "Split 12 into 10 and 2.",
+   "7 × 10 = 70.",
+   "7 × 2 = 14.",
+   "70 + 14 = 84.",
+   "So 7 × 10 = 70, 7 × 2 = 14, 7 × 12 = 84."
+  ],
+  "why": "7 groups of 12 is 7 groups of 10 and 7 groups of 2: 70 + 14 = 84.",
+  "say": [
+   "Split 12 into 10 and 2.",
+   "7 × 10 = 70.",
+   "7 × 2 = 14.",
+   "70 + 14 = 84."
+  ],
+  "answer": "7 × 10 = 70, 7 × 2 = 14, 7 × 12 = 84."
+ },
+ "wedo-2": {
+  "goal": "We find: 11 × ? = 33 and 18 ÷ ? = 9.",
+  "steps": [
+   "11 × ? = 33. Count in 11s: 11, 22, 33.",
+   "That is 3 jumps.",
+   "18 ÷ ? = 9. Think: 9 × ? = 18.",
+   "9 × 2 = 18.",
+   "So 11 × 3 = 33 and 18 ÷ 2 = 9."
+  ],
+  "why": "11 × 3 = 33, and 18 shared into 2 groups is 9.",
+  "say": [
+   "Count in 11s: 11, 22, 33.",
+   "11 × 3 = 33.",
+   "9 × 2 = 18.",
+   "18 ÷ 2 = 9."
+  ],
+  "answer": "11 × 3 = 33 and 18 ÷ 2 = 9."
+ },
+ "wedo-3": {
+  "goal": "We find: all the multiples of 7.",
+  "steps": [
+   "Count in 7s: 7, 14, 21, 28, 35.",
+   "Keep going: 42, 49, 56, 63.",
+   "21, 49 and 63 are in the count. Circle them.",
+   "27 is between 21 and 28. Not a multiple.",
+   "So we circle a) 21, c) 49 and d) 63."
+  ],
+  "why": "21, 49 and 63 are in the 7s count. 27 is not.",
+  "say": [
+   "Count in 7s to 63.",
+   "21, 49 and 63 are there.",
+   "27 is not."
+  ],
+  "answer": "We circle a) 21, c) 49 and d) 63."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 × 7 = ? and 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 3 times: 7, 14, 21.",
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "So 3 × 7 = 21 and 9 × 7 = 63."
+  ],
+  "why": "3 jumps of 7 land on 21. 9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s.",
+   "3 × 7 = 21.",
+   "9 × 7 = 63."
+  ],
+  "answer": "3 × 7 = 21 and 9 × 7 = 63."
+ },
+ "youdo-1": {
+  "goal": "We find: the fact family for 7, 5 and 35.",
+  "steps": [
+   "5 × 7: count in 7s, 5 times: 7, 14, 21, 28, 35.",
+   "7 × ? = 35. Switch the factors: 7 × 5 = 35.",
+   "35 ÷ 7: how many 7s make 35? 5.",
+   "35 ÷ ? = 7. Think: 7 × ? = 35. 7 × 5 = 35.",
+   "So 5 × 7 = 35, 7 × 5 = 35, 35 ÷ 7 = 5, 35 ÷ 5 = 7."
+  ],
+  "why": "5 × 7 = 35, so all 4 facts use 5, 7 and 35.",
+  "say": [
+   "5 × 7 = 35.",
+   "7 × 5 = 35.",
+   "35 ÷ 7 = 5.",
+   "35 ÷ 5 = 7."
+  ],
+  "answer": "5 × 7 = 35, 7 × 5 = 35, 35 ÷ 7 = 5, 35 ÷ 5 = 7."
+ },
+ "youdo-2": {
+  "goal": "We find: 14 ÷ 7 = ? and 63 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 14: 7, 14. That is 2 jumps.",
+   "Count up in 7s to 63: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 14 ÷ 7 = 2 and 63 ÷ 7 = 9."
+  ],
+  "why": "2 × 7 = 14 and 9 × 7 = 63.",
+  "say": [
+   "Count up in 7s.",
+   "To 14 is 2 jumps.",
+   "To 63 is 9 jumps."
+  ],
+  "answer": "14 ÷ 7 = 2 and 63 ÷ 7 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 7 × ? = 70, 48 ÷ ? = 8 and ? × 4 = 28.",
+  "steps": [
+   "7 × ? = 70. 10 jumps of 7 make 70.",
+   "48 ÷ ? = 8. Think: 8 × ? = 48. 8 × 6 = 48.",
+   "? × 4 = 28. Count in 4s to 28: 7 jumps.",
+   "So 7 × 10 = 70, 48 ÷ 6 = 8, 7 × 4 = 28."
+  ],
+  "why": "7 × 10 = 70, 6 × 8 = 48 and 7 × 4 = 28.",
+  "say": [
+   "7 × 10 = 70.",
+   "8 × 6 = 48.",
+   "Count in 4s to 28.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 10 = 70, 48 ÷ 6 = 8, 7 × 4 = 28."
+ },
+ "youdo-4": {
+  "goal": "We find: 70 × 4 = ? and 280 ÷ 7 = ? (use 7 × 4 = 28)",
+  "steps": [
+   "7 × 4 = 28.",
+   "70 is 10 times 7, so 70 × 4 is 28 tens.",
+   "28 tens = 280.",
+   "280 ÷ 7: 28 tens ÷ 7 = 4 tens.",
+   "So 70 × 4 = 280 and 280 ÷ 7 = 40."
+  ],
+  "why": "7 × 4 = 28, so 70 × 4 is 28 tens and 280 ÷ 7 is 4 tens.",
+  "say": [
+   "7 × 4 = 28.",
+   "70 × 4 is 28 tens.",
+   "28 tens is 280.",
+   "280 ÷ 7 = 40."
+  ],
+  "answer": "70 × 4 = 280 and 280 ÷ 7 = 40."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "7 × 7: 7, 14, 21, 28, 35, 42, 49. True.",
+   "56 ÷ 7: count up in 7s to 56. That is 8 jumps.",
+   "56 ÷ 7 = 8, not 7. False.",
+   "8 × 7 and 7 × 8 are both 56. True.",
+   "So 7 × 7 = 49 is true. 56 ÷ 7 = 7 is false. 8 × 7 = 7 × 8 is true."
+  ],
+  "why": "7 × 7 is 49. 56 ÷ 7 is 8, not 7. Switching the factors keeps 56.",
+  "say": [
+   "7 × 7 = 49. True.",
+   "56 ÷ 7 = 8. False.",
+   "8 × 7 and 7 × 8.",
+   "Both are 56. True."
+  ],
+  "answer": "7 × 7 = 49 is true, 56 ÷ 7 = 7 is false, and 8 × 7 = 7 × 8 is true."
+ },
+ "youdo-6": {
+  "goal": "We find: how many pencils are left?",
+  "steps": [
+   "We know: 9 packs, 7 pencils in each. 6 break.",
+   "Find all the pencils: 9 × 7.",
+   "Count in 7s, 9 times: 63 pencils.",
+   "Take away the broken ones: 63 − 6 = 57.",
+   "So there are 57 pencils left."
+  ],
+  "why": "9 packs of 7 is 63 pencils, and 63 − 6 = 57.",
+  "say": [
+   "9 packs of 7.",
+   "9 × 7 = 63.",
+   "63 − 6 = 57."
+  ],
+  "answer": "There are 57 pencils left."
+ },
+ "youdo-7": {
+  "goal": "We decide: why is Dhiyab wrong about 35 ÷ 7?",
+  "steps": [
+   "Dhiyab shared 5. We must share 35 into 7 groups.",
+   "Think: 7 × ? = 35.",
+   "Count in 7s: 7, 14, 21, 28, 35. That is 5 jumps.",
+   "7 × 5 = 35, so 35 ÷ 7 = 5.",
+   "So Dhiyab is wrong. 35 ÷ 7 = 5."
+  ],
+  "why": "7 × 5 = 35, so 35 shares into 7 groups of 5.",
+  "say": [
+   "Share 35 into 7 groups.",
+   "7 × 5 = 35.",
+   "35 ÷ 7 = 5.",
+   "Dhiyab is wrong."
+  ],
+  "answer": "Dhiyab is wrong, because 35 ÷ 7 = 5."
+ },
+ "exit-0": {
+  "goal": "We find: the fact family for 6, 7 and 42.",
+  "steps": [
+   "6 × 7: count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "7 × 6 is the same: 42.",
+   "42 ÷ 7: how many 7s make 42? 6.",
+   "42 ÷ 6: how many 6s make 42? 7.",
+   "So 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 7 = 6, 42 ÷ 6 = 7."
+  ],
+  "why": "6 × 7 = 42, so 42 ÷ 7 = 6 and 42 ÷ 6 = 7.",
+  "say": [
+   "6 × 7 = 42.",
+   "7 × 6 = 42.",
+   "42 ÷ 7 = 6.",
+   "42 ÷ 6 = 7."
+  ],
+  "answer": "6 × 7 = 42, 7 × 6 = 42, 42 ÷ 7 = 6, 42 ÷ 6 = 7."
+ },
+ "exit-1": {
+  "goal": "We find: 7 × ? = 77 and 24 ÷ ? = 8.",
+  "steps": [
+   "7 × ? = 77. Count in 7s: 7, 14, 21, 28, 35, 42.",
+   "Keep going: 49, 56, 63, 70, 77. That is 11 jumps.",
+   "24 ÷ ? = 8. Think: 8 × ? = 24. 8 × 3 = 24.",
+   "So 7 × 11 = 77 and 24 ÷ 3 = 8."
+  ],
+  "why": "7 × 11 = 77, and 24 shared into 3 groups is 8.",
+  "say": [
+   "Count in 7s to 77.",
+   "That is 11 jumps.",
+   "8 × 3 = 24.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "7 × 11 = 77 and 24 ÷ 3 = 8."
+ }
+}

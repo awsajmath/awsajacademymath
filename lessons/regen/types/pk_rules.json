@@ -1,0 +1,864 @@
+{
+ "note": "regen-80 (18 Dec): PK and K picture problems (types/pk.js). nparam: the lesson's number (the rule's number) goes into params.d; the type's defaultTier puts Same on that number's tier (coverage.params_for).",
+ "rules": [
+  {"type": "pk_towers", "match": "^Draw towers to show (\\d+) is less than (\\d+)\\. \\| \\d+ \\d+$", "grades": "K", "params": {"rel": "lt"}, "number": "less than (\\d+)", "nparam": "d", "note": "regen-80 round 6"},
+  {"type": "pk_towers", "match": "^Draw towers to show (\\d+) is greater than (\\d+)\\. \\| \\d+ \\d+$", "grades": "K", "params": {"rel": "gt"}, "number": "show (\\d+)", "nparam": "d"},
+  {"type": "pk_towers", "match": "^Draw a picture to show (\\d+) is equal to \\1\\. \\| \\d+ \\d+$", "grades": "K", "params": {"rel": "eq"}, "number": "show (\\d+)", "nparam": "d"},
+  {"type": "pk_draw", "match": "^\\|? ?Draw (\\d) counters? on the five frame\\.(?: \\|)?$", "grades": "PK K", "params": {"holder": "frame5"}, "number": "Draw (\\d+)", "nparam": "d", "note": "regen-80 round 6"},
+  {"type": "pk_draw", "match": "^Draw counters to show (1\\d)\\. \\| \\d+ is 10 and \\.$", "grades": "K", "params": {"ask": "teen", "box": "is10"}, "number": "show (\\d+)", "nparam": "d"},
+  {"type": "pk_draw", "match": "^Draw (1\\d)\\. Fill the first ten frame\\. Draw the ones in the next frame\\. \\|$", "grades": "K", "params": {"ask": "teen", "q": "fill"}, "number": "Draw (\\d+)", "nparam": "d"},
+  {"type": "pk_draw", "match": "^Draw the counters for (1\\d)\\. \\|$", "grades": "PK K", "params": {"ask": "teen10", "q": "for"}, "number": "for (\\d+)", "nparam": "d"},
+  {"type": "pk_draw", "match": "^Draw \\d pom-poms? in the empty box\\. Make (1\\d)\\. \\|$", "grades": "PK K", "params": {"ask": "teen10", "q": "make", "obj": "pom-poms"}, "number": "Make (\\d+)", "nparam": "d"},
+  {"type": "pk_colors", "match": "^Color (\\d+) (red|blue|yellow)\\. Color (\\d+) (red|blue|yellow)\\. \\|$", "grades": "PK K", "params": {"q": "color", "a": ["^Color (\\d+)", 1, "int"], "b": ["\\. Color (\\d+)", 1, "int"], "c1": ["^Color \\d+ (\\w+)", 1, "str"], "c2": ["\\. Color \\d+ (\\w+)", 1, "str"]}, "nparam": "x", "note": "regen-80 round 6: one right finished picture"},
+  {"type": "pk_colors", "match": "^Draw (\\d+) (red|blue|yellow) dots and (\\d+) (red|blue|yellow) dots\\. \\|$", "grades": "PK K", "params": {"q": "draw", "a": ["^Draw (\\d+)", 1, "int"], "b": ["and (\\d+)", 1, "int"], "c1": ["^Draw \\d+ (\\w+)", 1, "str"], "c2": ["and \\d+ (\\w+)", 1, "str"]}, "nparam": "x"},
+  {"type": "pk_colors", "match": "^Color (\\d+) (red|blue|yellow), (\\d+) (red|blue|yellow), (\\d+) (red|blue|yellow)\\. \\|$", "grades": "PK K", "params": {"q": "list", "a": ["^Color (\\d+)", 1, "int"], "b": [", (\\d+)", 1, "int"], "c": [", \\d+ \\w+, (\\d+)", 1, "int"], "c1": ["^Color \\d+ (\\w+)", 1, "str"], "c2": [", \\d+ (\\w+)", 1, "str"], "c3": [", \\d+ \\w+, \\d+ (\\w+)", 1, "str"]}, "nparam": "x"},
+  {"type": "pk_colors", "match": "^Color 10 cubes (red|blue|yellow)\\. Color (\\d+) cubes (red|blue|yellow)\\. \\|$", "grades": "PK K", "params": {"q": "cubes", "a": 10, "b": ["\\. Color (\\d+)", 1, "int"], "c1": ["^Color 10 cubes (\\w+)", 1, "str"], "c2": ["\\. Color \\d+ cubes (\\w+)", 1, "str"]}, "nparam": "x"},
+  {"type": "pk_split", "match": "^Draw (\\d+) (dots|sheep) in the 2 (hoops|fields)\\. \\|$", "grades": "PK", "params": {"q": "hoops", "obj": ["Draw \\d+ (\\w+)", 1, "str"], "place": ["the 2 (\\w+)", 1, "str"]}, "number": "Draw (\\d+)", "nparam": "d", "note": "regen-80 round 6: many right drawings, the key shows one (for example)"},
+  {"type": "pk_split", "match": "^Draw dots on both sides\\. Show (\\d+)\\. \\|$", "grades": "PK", "params": {"q": "sides"}, "number": "Show (\\d+)", "nparam": "d"},
+  {"type": "pk_split", "match": "^Color the counters (red|blue|yellow) and (red|blue|yellow)\\. \\|$", "grades": "PK", "params": {"q": "counters", "c1": ["counters (\\w+) and", 1, "str"], "c2": ["and (\\w+)\\.", 1, "str"]}, "number": "split of (\\d+)", "nparam": "d", "answer": "split of \\d+ "},
+  {"type": "pk_split", "match": "^Color the five frame (red|blue|yellow) and (red|blue|yellow)\\. \\|$", "grades": "PK", "params": {"q": "counters", "hw": "frame5", "d": 5, "c1": ["frame (\\w+) and", 1, "str"], "c2": ["and (\\w+)\\.", 1, "str"]}, "nparam": "x"},
+  {"type": "pk_split", "match": "^Color 2 parts: one (red|blue|yellow), one (red|blue|yellow)\\. Show (\\d+)\\. \\|$", "grades": "PK", "params": {"q": "show", "c1": ["one (\\w+),", 1, "str"], "c2": [", one (\\w+)\\.", 1, "str"]}, "number": "Show (\\d+)", "nparam": "d"},
+  {"type": "pk_split", "match": "^The whole is (\\d+)\\. Color 2 parts\\. \\|$", "grades": "PK", "params": {"q": "whole"}, "number": "whole is (\\d+)", "nparam": "d"},
+  {"type": "pk_split", "match": "^Show 2 parts of ([2-9])\\. Color some (red|blue|yellow)\\. Color the rest (red|blue|yellow)\\. \\|$", "grades": "PK", "params": {"q": "some", "c1": ["some (\\w+)\\.", 1, "str"], "c2": ["rest (\\w+)\\.", 1, "str"]}, "number": "parts of (\\d+)", "nparam": "d"},
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Count each group\\. Circle the greatest group\\. \\|",
+   "grades": "K",
+   "params": {
+    "lt": 1,
+    "k3": 1,
+    "q": "greatest",
+    "which": "more"
+   },
+   "number": "\\((\\d+)\\)",
+   "nparam": "d",
+   "answer": "^\\s*[ABC]\\b",
+   "note": "K: 3 lettered groups"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Count each group\\. Circle the smallest group\\. \\|",
+   "grades": "K",
+   "params": {
+    "lt": 1,
+    "k3": 1,
+    "q": "greatest",
+    "which": "fewer"
+   },
+   "number": "\\((\\d+)\\)",
+   "nparam": "d",
+   "answer": "^\\s*[ABC]\\b"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the box with (more|fewer) (apples|balls|cars|ducks|pears|fish|cookies|stars|strawberries|flowers|shells|frogs|beanbags|cubes|dates|oranges|birds|chicks|counters)\\. \\|(?: \\[PIC\\])*$",
+   "grades": "K",
+   "params": {
+    "lt": 1,
+    "named": 1,
+    "hw": "box",
+    "which": [
+     "with (more|fewer)",
+     1,
+     "str"
+    ],
+    "obj": [
+     "with (?:more|fewer) (\\w+)",
+     1,
+     "str"
+    ]
+   },
+   "number": "\\((\\d+)\\)",
+   "nparam": "d",
+   "answer": "^\\s*[ABC]\\b"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the tower with more cubes\\.(?: \\[PIC\\])*$",
+   "grades": "K",
+   "params": {
+    "look": "tower",
+    "named": 1,
+    "hw": "tower"
+   },
+   "number": "\\((\\d+) cubes\\)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?(Circle|Find) the ten frame with (more|fewer)\\. \\|(?: \\[PIC\\])*$",
+   "grades": "PK K",
+   "params": {
+    "look": "frame",
+    "hw": "ten frame",
+    "which": [
+     "with (more|fewer)",
+     1,
+     "str"
+    ],
+    "q": [
+     "^(Find)",
+     1,
+     "str"
+    ]
+   },
+   "number": "(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?(Circle|Find) the (set|group) with (more|fewer)\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK K",
+   "params": {
+    "hw": [
+     "the (set|group) with",
+     1,
+     "str"
+    ],
+    "which": [
+     "with (more|fewer)",
+     1,
+     "str"
+    ],
+    "q": [
+     "^\\|? ?(Find)",
+     1,
+     "str"
+    ],
+    "obj": [
+     "\\b(apples|balls|cars|ducks|pears|fish|cookies|stars|strawberries|flowers|shells|frogs|beanbags|cubes|dates|oranges|birds|chicks|counters)",
+     1,
+     "str",
+     "answer"
+    ]
+   },
+   "number": "(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Which set has more\\? \\|(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "q": "which",
+    "obj": [
+     "more (apples|balls|cars|ducks|pears|fish|cookies|stars|strawberries|flowers|shells|frogs|beanbags|cubes|dates|oranges|birds|chicks|counters)",
+     1,
+     "str",
+     "answer"
+    ]
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?(Circle|Color) the plates? with (\\d+) dots\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK K",
+   "params": {
+    "which": "n",
+    "look": "dots",
+    "hw": "plate",
+    "named": 1,
+    "q": [
+     "^\\|? ?(Color)",
+     1,
+     "str"
+    ]
+   },
+   "number": "with (\\d+) dots",
+   "nparam": "d",
+   "exclude": "plates with"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the box with (\\d+) (stars|balls)\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "which": "n",
+    "hw": "box",
+    "named": 1,
+    "obj": [
+     "\\d+ (stars|balls)",
+     1,
+     "str"
+    ]
+   },
+   "number": "with (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the box with (\\d+) (stars|balls)\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "K",
+   "params": {
+    "which": "n",
+    "hw": "box",
+    "named": 1,
+    "lt": 1,
+    "obj": [
+     "\\d+ (stars|balls)",
+     1,
+     "str"
+    ]
+   },
+   "number": "with (\\d+)",
+   "nparam": "d",
+   "answer": "^\\s*[ABC]\\b"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the ten frames? (?:with|that shows?) (\\d+) ?\\.(?: \\|)?(?: A B C?)?(?: \\[PIC\\])*$",
+   "grades": "K",
+   "params": {
+    "which": "n",
+    "look": "frame",
+    "hw": "ten frame",
+    "lt": 1,
+    "q": [
+     "(shows?) \\d",
+     1,
+     "str"
+    ]
+   },
+   "number": "(?:with|shows?) (\\d+)",
+   "nparam": "d",
+   "answer": "^\\s*[ABC]\\b"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the ten frames? (?:with|that shows?) (\\d+) ?\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "which": "n",
+    "look": "frame",
+    "hw": "ten frame",
+    "q": [
+     "(shows?) \\d",
+     1,
+     "str"
+    ]
+   },
+   "number": "(?:with|shows?) (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the group with (\\d+)\\. \\| A B C(?: \\[PIC\\])*$",
+   "grades": "K",
+   "params": {
+    "which": "n",
+    "hw": "group",
+    "lt": 1,
+    "k3": 1
+   },
+   "number": "with (\\d+)",
+   "nparam": "d",
+   "answer": "^\\s*[ABC]\\b"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the (bowl|plate) with (zero|0|none) ?(\\w+)?\\s?\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "which": "zero",
+    "hw": [
+     "the (bowl|plate)",
+     1,
+     "str"
+    ],
+    "named": 1,
+    "q": [
+     "with (none)",
+     1,
+     "str"
+    ],
+    "obj": [
+     "(?:zero|0) (\\w+)\\.",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_setpick",
+   "match": "^\\|? ?Circle the (card|picture) that shows (zero|0)\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "which": "zero",
+    "hw": [
+     "the (card|picture)",
+     1,
+     "str"
+    ],
+    "q": "shows",
+    "look": "dots"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw (\\d+|one|two|three|four|five|six|seven|eight|nine|ten) (counters|things|spoons|dots|counter)\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK K",
+   "params": {
+    "obj": [
+     "Draw \\S+ (\\w+)\\.",
+     1,
+     "str"
+    ],
+    "word": [
+     "Draw ([a-z]+) ",
+     1,
+     "str"
+    ]
+   },
+   "number": "(\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw (\\d+) dots on the plate\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "holder": "plate"
+   },
+   "number": "Draw (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw (\\d+) counters on the ten frame\\.( Fill the top row first\\.)?(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "holder": "frame10",
+    "top": [
+     "(Fill)",
+     1,
+     "str"
+    ]
+   },
+   "number": "Draw (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Color (\\d+) (cups|balls|circles|cubes)\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "color"
+   },
+   "number": "Color (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Color (\\d+)\\. Fill the top row first\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "color",
+    "holder": "frame10"
+   },
+   "number": "Color (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw 1 counter for each (bird|cookie|apple|star|ball)\\. \\| I need counters\\.$",
+   "grades": "K",
+   "params": {
+    "ask": "each",
+    "box": 1,
+    "obj": [
+     "each (\\w+)\\.",
+     1,
+     "str"
+    ]
+   },
+   "number": "(\\d+) counters",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw 1 more (date|flower|apple|cookie|star|ball)(?: on the dish)?\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "more",
+    "obj": [
+     "more (\\w+)",
+     1,
+     "str"
+    ]
+   },
+   "number": "(\\d+) \\w+$|(\\d+) dates|(\\d+) flowers",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw 1 more counter\\.(?: Write the number\\.)? \\| 1 more than (\\d+) is \\.$",
+   "grades": "K",
+   "params": {
+    "ask": "more",
+    "box": 1
+   },
+   "number": "than (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw 1 less dot than this\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "less"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw the same number of dots\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "same"
+   },
+   "number": "(\\d+) dots",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw counters to make 10\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "make10"
+   },
+   "number": "(\\d+) counters",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw counters to fill the ten frame\\. \\| \\d+ and make 10\\.$",
+   "grades": "K",
+   "params": {
+    "ask": "make10",
+    "box": 1
+   },
+   "number": "(\\d+)\\s*$",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Make (\\d+)\\. Draw more counters\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "makeN"
+   },
+   "number": "Make (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw counters to show (1\\d|20)\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "teen"
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_draw",
+   "match": "^\\|? ?Draw counters to show (1\\d|20)\\. \\| \\d+ has 1 ten and ones\\.$",
+   "grades": "K",
+   "params": {
+    "ask": "teen",
+    "box": 1
+   },
+   "number": "show (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?How many frogs are on the log\\? How many are in the pool\\?(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "both",
+    "scene": "pond"
+   },
+   "number": "The whole is (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?(?:(\\d+) beanbags\\.|Throw again\\.) How many are inside(?: the hoop)?\\? How many are outside\\?(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "both",
+    "scene": "hoop"
+   },
+   "number": "^(\\d+) beanbags",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?Count the frogs on the log\\. Circle the number\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "scene": "pond",
+    "part": "a"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?Count the frogs in the pool\\. Circle the number\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "scene": "pond",
+    "part": "b"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?The whole is (\\d+)\\. Draw the frogs in the pool\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "draw",
+    "scene": "pond"
+   },
+   "number": "whole is (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?Count the beanbags inside\\. Circle the number\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "scene": "hoop",
+    "part": "a"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?Count the beanbags outside\\. Circle the number\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "scene": "hoop",
+    "part": "b"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?The whole is (\\d+)\\. Draw the beanbags outside\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "draw",
+    "scene": "hoop"
+   },
+   "number": "whole is (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?There are (\\d+) frogs\\. (\\d+) (?:are|is) on the log\\. How many are in the pool\\? Circle the number\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "missing",
+    "scene": "pond"
+   },
+   "number": "There are (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?(\\d+) beanbags\\. (\\d+) (?:are|is) inside\\. How many are outside\\? Circle the number\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "missing",
+    "scene": "hoop"
+   },
+   "number": "(\\d+) beanbags",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?The whole is (\\d+)\\. How many spots on the other wing\\?(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "missing",
+    "scene": "bug",
+    "form": "box"
+   },
+   "number": "whole is (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?The whole is (\\d+)\\. Draw the other part\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "draw",
+    "scene": "bug",
+    "q": "other"
+   },
+   "number": "whole is (\\d+)",
+   "nparam": "d",
+   "answer": "spots"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?(?:The whole is (\\d+)\\. Draw the other part|Draw the other part\\. (?:The whole is|Make) (\\d+))\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "draw",
+    "scene": "plates",
+    "q": "other"
+   },
+   "number": "(?:whole is|Make) (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\|? ?Draw (\\d+) spots on the other wing\\. Make (\\d+)\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "draw",
+    "scene": "bug",
+    "q": "make"
+   },
+   "number": "Make (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Double or not double\\?(?: Circle\\.)?(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "ask": "is"
+   },
+   "number": "(\\d+) and \\1",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Circle the double\\.(?: \\|)?(?: \\[PIC\\])*$",
+   "grades": "PK",
+   "params": {
+    "ask": "pick"
+   },
+   "number": "(\\d+) and \\1",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Find double (\\d+)\\. Circle the number\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "find"
+   },
+   "number": "double (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Count\\. Circle the number\\. Double (\\d+) is ___\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "find",
+    "q": "count",
+    "look": "domino"
+   },
+   "number": "Double (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Put (\\d+) in the doubling pot\\. Circle what comes out\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "find",
+    "q": "pot"
+   },
+   "number": "Put (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?(?:Draw the same spots on the other wing|Make the wings the same\\. Draw the spots)\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "draw",
+    "q": "wing",
+    "look": "bug"
+   },
+   "number": "(\\d+) spots",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Draw the same dots on the other side\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "draw",
+    "q": "side",
+    "look": "domino"
+   },
+   "number": "(\\d+) dots",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^\\|? ?Draw the same again\\. Make double (\\d+)\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "draw",
+    "q": "again",
+    "look": "domino"
+   },
+   "number": "double (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^\\|? ?Count the (eyes|spots|teeth|arms|hairs|legs)\\. Find: odd or even\\.(?: \\|)?$",
+   "grades": "PK K",
+   "number": "(\\d+) (?:eyes|spots|teeth|arms|hairs|legs)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^\\|? ?(?:Make pairs|Join the (\\w+) in pairs)\\. Odd or even\\? Circle it\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "q": "pairs",
+    "obj": [
+     "Join the (\\w+)",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^\\|? ?Make pairs\\. Circle odd or even\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "q": "circle"
+   },
+   "number": "\\((\\d+):",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^\\|? ?Circle the (\\w+) with no partner\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "alone",
+    "obj": [
+     "Circle the (\\w+)",
+     1,
+     "str"
+    ]
+   },
+   "number": "(\\d+) is odd",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^\\|? ?Circle the group where everyone has a partner\\.(?: \\|)?$",
+   "grades": "PK K",
+   "params": {
+    "ask": "group"
+   },
+   "number": "group of (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^\\|? ?Draw a loop around each pair\\.(?: \\|)?$",
+   "grades": "PK",
+   "params": {
+    "ask": "loops"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_match",
+   "match": "^\\|? ?(?:\\d lines are drawn\\. Draw the last line\\. |Draw lines\\. )?Can each (\\w+) have an? (\\w+)\\?(?: Circle Yes or No\\.)? \\| Yes No$",
+   "grades": "K",
+   "params": {
+    "a": [
+     "each (\\w+) have",
+     1,
+     "str"
+    ],
+    "b": [
+     "have an? (\\w+)\\?",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_match",
+   "match": "^\\|? ?Tiny says: .Each (\\w+) can have an? (\\w+)\\.. Draw lines\\. Is Tiny right\\? \\| Yes No$",
+   "grades": "K",
+   "params": {
+    "claim": 1,
+    "a": [
+     "Each (\\w+) can",
+     1,
+     "str"
+    ],
+    "b": [
+     "have an? (\\w+)\\.",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_words",
+   "match": "^\\|? ?\\w+ has \\d+ (cubes|stars|counters)\\. \\w+ has \\d+ \\1\\. Circle the word\\. \\| (?:\\w+ has (?:more|fewer)\\. )?(?:\\w+ has \\.\\.\\. )?fewer more( same)?$",
+   "grades": "K",
+   "params": {
+    "ask": "fms",
+    "obj": [
+     "has \\d+ (\\w+)\\.",
+     1,
+     "str"
+    ],
+    "same": [
+     "more (same)$",
+     1,
+     "str"
+    ]
+   },
+   "number": "has (\\d+)",
+   "nparam": "d"
+  },
+  {
+   "type": "pk_words",
+   "match": "^\\|? ?(?:Count\\. Circle the words\\.|Circle the words\\.|Circle the words that fit\\.|Find \\d+ and \\d+ on the number line\\. Compare them\\.) \\| (?:\\d+ is \\w+\\. )*\\d+ is (?:less than greater than|greater than less than)(?: equal to)? \\d+\\.$",
+   "grades": "K G1",
+   "params": {
+    "ask": "lgt",
+    "eq": [
+     "(equal to) \\d+\\.$",
+     1,
+     "str"
+    ],
+    "lead": [
+     "^\\|? ?(Count\\. Circle the words\\.|Circle the words\\.)",
+     1,
+     "str"
+    ]
+   },
+   "number": "\\| (?:\\d+ is \\w+\\. )*(\\d+) is",
+   "nparam": "d"
+  }
+ ]
+}

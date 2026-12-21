@@ -14,7 +14,7 @@
   "ad3741967a": "Same units first. / 1 L is *1,000 mL*. | 3 L = [3,000] mL. / 3 L [>] 300 mL.",
   "6945249567": "The water is *halfway* / between 200 and 300. | The jug has [250] mL.",
   "01b4904348": "I read the *numbers*, / not the height. | A has [600] mL. / B has [400] mL. / A [>] B.",
-  "401810b36c": "Same units first. / 1 L is *1,000 mL*. | 1,000 mL is more / than 500 mL. / Tiny's idea is [false].",
+  "5d8ac9bf08": "Same units first. / 1 L is *1,000 mL*. | 1,000 mL is more / than 500 mL. / Tamim's idea is [false].",
   "dd6dddecf9": "Same units first. / 1 L is *1,000 mL*. | [1 L], [750 mL], / [300 mL].",
   "d683d37308": "I read the number / at the *water line*. | The jug has [400] mL.",
   "bc0d61ec98": "I read the *numbers*, / not the height. | 700 mL > 300 mL. / Jug [A] has more.",

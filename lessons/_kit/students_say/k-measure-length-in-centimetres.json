@@ -10,11 +10,11 @@
   "6ec7de596e": "I *count on* / 1 more. | 6, 7, [8].",
   "6486ebe11a": "A *centimeter* is / always the same size. | A centimeter is / a small unit / of [length].",
   "a21e1b0e1f": "Start on *0*. / Read the end number. | Start on 0. / End on 8. / It is [8] cm long.",
-  "4d08c2b432": "A length must / *start on 0*. | It starts on 2. / I circle [No]. / It is [4] cm long.",
+  "ba803f48d0": "A length must / *start on 0*. | It starts on 2. / I circle [No]. / It is [4] cm long.",
   "b835103788": "Start on *0*. / Read the end number. | Start on 0. / End on 6. / It is [6] cm long.",
   "e786937307": "The *greater number* / is longer. | A is 7 cm. / B is 10 cm. / [B] is longer.",
   "a59e33d9a1": "The end is / between 2 marks. / I choose the *nearer* one. | It is nearer to 5. / It is about [5] cm long.",
-  "1b5785c0c9": "*Longer* than 7, / *shorter* than 10. | It could be [8] cm.",
+  "238e5f2a7d": "*Longer* than 7, / *shorter* than 10. | It could be [8] cm.",
   "d724994282": "Start on *0*. / Read the end number. | It is [4] cm long.",
   "92bb66bfb7": "Start on *0*. / Read the end number. | It is [3] cm long.",
   "7f14c6b0c8": "Start on *0*. / Read the end number. | It is [9] cm long.",
@@ -22,8 +22,8 @@
   "afd647c3f0": "Start on *0*. / Read the end number. | It is [11] cm long.",
   "c4a1050b2d": "The *greater number* / is longer. | A is 6 cm. / B is 11 cm. / [B] is longer.",
   "7c9d660ae5": "The end is / between 2 marks. / I choose the *nearer* one. | It is about [7] cm long.",
-  "3c4a3f5e5a": "A length must / *start on 0*. | It starts on 1. / It is [false]. / It is [9] cm long.",
-  "f5bdf4b45b": "*Taller* than 5, / *shorter* than 9. | Sam's tower could be [7] cm.",
+  "b85b19fbb5": "A length must / *start on 0*. | It starts on 1. / It is [false]. / It is [9] cm long.",
+  "c6c43f60b4": "*Taller* than 5, / *shorter* than 9. | Saad's tower could be [7] cm.",
   "1fd6bf0f98": "The *greater number* / is longer. | A is 5 cm. / B is 8 cm. / [B] is longer."
  }
 }

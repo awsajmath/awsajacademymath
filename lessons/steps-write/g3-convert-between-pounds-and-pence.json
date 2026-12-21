@@ -1,0 +1,363 @@
+{
+ "wedo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 100, 125, 150, 160 dh.",
+   "Write it 2 ways: 100 dh is QR 1.",
+   "So the total is 160 dh, or QR 1 and 60 dh."
+  ],
+  "why": "50 + 50 + 25 + 25 + 10 = 160 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 100, 125, 150, 160.",
+   "It is 160 dh."
+  ],
+  "answer": "The total is 160 dh, or QR 1 and 60 dh."
+ },
+ "ido-0": {
+  "goal": "We find: QR 4 in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Count 4 notes in 100s: 100, 200, 300, 400.",
+   "So QR 4 = 400 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 4 × 100 = 400.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "100, 200, 300, 400.",
+   "QR 4 is 400 dh."
+  ],
+  "answer": "QR 4 = 400 dh."
+ },
+ "ido-1": {
+  "goal": "We find: QR 2 and 15 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 2 is 200 dh.",
+   "Add the dirhams: 200 + 15 = 215.",
+   "So QR 2 and 15 dh = 215 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 2 × 100 = 200, and 15 more is 215.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 2 is 200 dh.",
+   "Add 15: 215 dh."
+  ],
+  "answer": "QR 2 and 15 dh = 215 dh."
+ },
+ "ido-2": {
+  "goal": "We find: 387 dh in riyals and dirhams.",
+  "steps": [
+   "Split 387: 300 dh + 87 dh.",
+   "300 dh is QR 3. 87 dh stays.",
+   "So 387 dh = 300 dh + 87 dh = QR 3 and 87 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 300 dh is QR 3, and 87 dh is left.",
+  "say": [
+   "387 is 300 and 87.",
+   "300 dh is QR 3.",
+   "QR 3 and 87 dh."
+  ],
+  "answer": "387 dh = 300 dh + 87 dh = QR 3 and 87 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: QR 3 and 65 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 3 is 300 dh.",
+   "Add the dirhams: 300 + 65 = 365.",
+   "So QR 3 and 65 dh = 365 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 3 × 100 = 300, and 65 more is 365.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 3 is 300 dh.",
+   "Add 65: 365 dh."
+  ],
+  "answer": "QR 3 and 65 dh = 365 dh."
+ },
+ "wedo-1": {
+  "goal": "We find: 405 dh in riyals and dirhams.",
+  "steps": [
+   "Split 405: 400 + 5.",
+   "400 dh is QR 4. 5 dh stays.",
+   "So 405 dh = QR 4 and 5 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 400 dh is QR 4, and 5 dh is left.",
+  "say": [
+   "405 is 400 and 5.",
+   "400 dh is QR 4.",
+   "QR 4 and 5 dh."
+  ],
+  "answer": "405 dh = QR 4 and 5 dh."
+ },
+ "wedo-2": {
+  "goal": "We find: the amount equal to 250 dh.",
+  "steps": [
+   "Split 250: 200 + 50.",
+   "200 dh is QR 2. 50 dh stays.",
+   "250 dh = QR 2 and 50 dh.",
+   "So circle b) QR 2 and 50 dh."
+  ],
+  "why": "QR 2 is 200 dh, and 200 + 50 = 250.",
+  "say": [
+   "250 is 200 and 50.",
+   "200 dh is QR 2.",
+   "Circle b."
+  ],
+  "answer": "Circle b) QR 2 and 50 dh."
+ },
+ "youdo-0": {
+  "goal": "We find: QR 6 in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "6 notes: 6 × 100 = 600.",
+   "So QR 6 = 600 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 6 × 100 = 600.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "6 × 100 = 600.",
+   "QR 6 is 600 dh."
+  ],
+  "answer": "QR 6 = 600 dh."
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 missing amounts in the table.",
+  "steps": [
+   "QR 2 is 200 dh. 200 + 30 = 230.",
+   "Split 905: 900 + 5.",
+   "900 dh is QR 9. 5 dh stays.",
+   "So the table says 230 dh and QR 9 and 5 dh."
+  ],
+  "why": "Every QR 1 is 100 dh, both ways.",
+  "say": [
+   "QR 2 is 200 dh.",
+   "900 dh is QR 9.",
+   "230 dh. QR 9 and 5 dh."
+  ],
+  "answer": "QR 2 and 30 dh = 230 dh. 905 dh = QR 9 and 5 dh."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money Ali has in riyals and dirhams.",
+  "steps": [
+   "3 notes of QR 1: QR 3.",
+   "250 dh in coins is QR 2 and 50 dh.",
+   "QR 3 + QR 2 = QR 5. Keep the 50 dh.",
+   "So Ali has QR 5 and 50 dh."
+  ],
+  "why": "300 dh + 250 dh = 550 dh, which is QR 5 and 50 dh.",
+  "say": [
+   "Notes: QR 3.",
+   "250 dh: QR 2 and 50 dh.",
+   "QR 5 and 50 dh."
+  ],
+  "answer": "Ali has QR 5 and 50 dh."
+ },
+ "exit-0": {
+  "goal": "We find: QR 3 and 65 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 3 is 300 dh.",
+   "Add the dirhams: 300 + 65 = 365.",
+   "So QR 3 and 65 dh = 365 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 3 × 100 = 300, and 65 more is 365.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 3 is 300 dh.",
+   "Add 65: 365 dh."
+  ],
+  "answer": "QR 3 and 65 dh = 365 dh.",
+  "note": "Exit answer key is empty; 365 dh is worked out (QR 3 = 300 dh, + 65)."
+ },
+ "exit-1": {
+  "goal": "We find: 458 dh in riyals and dirhams.",
+  "steps": [
+   "Split 458: 400 + 58.",
+   "400 dh is QR 4. 58 dh stays.",
+   "So 458 dh = QR 4 and 58 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 400 dh is QR 4, and 58 dh is left.",
+  "say": [
+   "458 is 400 and 58.",
+   "400 dh is QR 4.",
+   "QR 4 and 58 dh."
+  ],
+  "answer": "458 dh = QR 4 and 58 dh.",
+  "note": "Exit answer key is empty; QR 4 and 58 dh is worked out."
+ },
+ "youdo-1": {
+  "goal": "We find: QR 5 and 40 dh in dirhams.",
+  "steps": [
+   "QR 1 is 100 dh, so QR 5 is 500 dh.",
+   "Add the dirhams: 500 + 40 = 540.",
+   "So QR 5 and 40 dh = 540 dh."
+  ],
+  "why": "Each riyal is 100 dirhams: 5 × 100 = 500, and 40 more is 540.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "QR 5 is 500 dh.",
+   "Add 40: 540 dh."
+  ],
+  "answer": "QR 5 and 40 dh = 540 dh."
+ },
+ "youdo-2": {
+  "goal": "We find: 724 dh in riyals and dirhams.",
+  "steps": [
+   "Split 724: 700 + 24.",
+   "700 dh is QR 7. 24 dh stays.",
+   "So 724 dh = QR 7 and 24 dh."
+  ],
+  "why": "Every 100 dh is QR 1: 700 dh is QR 7, and 24 dh is left.",
+  "say": [
+   "724 is 700 and 24.",
+   "700 dh is QR 7.",
+   "QR 7 and 24 dh."
+  ],
+  "answer": "724 dh = QR 7 and 24 dh."
+ },
+ "youdo-4": {
+  "goal": "We decide: is QR 4 and 5 dh equal to 450 dh?",
+  "steps": [
+   "QR 4 is 400 dh.",
+   "400 + 5 = 405.",
+   "QR 4 and 5 dh = 405 dh, not 450 dh.",
+   "So circle False. QR 4 and 5 dh = 405 dh."
+  ],
+  "why": "5 dh is 5 ones, not 5 tens: 405, not 450.",
+  "say": [
+   "QR 4 is 400 dh.",
+   "Add 5: 405.",
+   "It is false."
+  ],
+  "answer": "False. QR 4 and 5 dh = 400 dh + 5 dh = 405 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: all the amounts equal to 120 dh.",
+  "steps": [
+   "QR 12 is 1,200 dh. No.",
+   "100 dh + 20 dh = 120 dh. Yes.",
+   "QR 1 and 20 dh is 100 + 20 = 120 dh. Yes.",
+   "QR 1 and 2 dh is 102 dh. No.",
+   "So circle 100 dh + 20 dh and QR 1 and 20 dh."
+  ],
+  "why": "QR 1 is 100 dh, so 120 dh is QR 1 and 20 dh.",
+  "say": [
+   "120 is 100 and 20.",
+   "100 dh is QR 1.",
+   "Two of them match."
+  ],
+  "answer": "Circle 100 dh + 20 dh and QR 1 and 20 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: the amounts in order, smallest first.",
+  "steps": [
+   "Change all to dirhams.",
+   "QR 3 and 50 dh = 350 dh. QR 3 and 5 dh = 305 dh.",
+   "305, 315, 350.",
+   "So QR 3 and 5 dh, 315 dh, QR 3 and 50 dh."
+  ],
+  "why": "In dirhams they are 305, 315 and 350.",
+  "say": [
+   "Change to dirhams.",
+   "305, 315, 350.",
+   "Smallest is QR 3 and 5 dh."
+  ],
+  "answer": "QR 3 and 5 dh (305 dh), 315 dh, QR 3 and 50 dh (350 dh)."
+ },
+ "pre-2": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So QR 1 = 100 dh."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "QR 1 = 100 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: 68 rounded to the nearest 10.",
+  "steps": [
+   "68 is between 60 and 70.",
+   "Mark halfway: 65.",
+   "68 is after halfway.",
+   "68 is nearer 70 than 60.",
+   "So 68 rounds to 70."
+  ],
+  "why": "68 is after halfway, 65, so it is nearer 70.",
+  "say": [
+   "68 is between 60 and 70.",
+   "It is after halfway.",
+   "68 rounds to 70."
+  ],
+  "answer": "68 rounds to 70."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:45."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:45."
+  ],
+  "answer": "The time is 7:45."
+ },
+ "pre-0": {
+  "goal": "We find: the missing part of 522.",
+  "steps": [
+   "522 is 500 and 22 more.",
+   "Take 500 from 522: 22.",
+   "So 522 = 500 + 22."
+  ],
+  "why": "500 + 22 = 522.",
+  "say": [
+   "522 is the whole.",
+   "Find the part that is left.",
+   "It is 22."
+  ],
+  "answer": "The missing part is 22."
+ },
+ "warm-3": {
+  "goal": "We find: 435 + 287 = .",
+  "steps": [
+   "Write 435 over 287, ones under ones.",
+   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten: 2 ones left.",
+   "Tens: 3 + 8 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred: 2 tens left.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 435 + 287 = 722."
+  ],
+  "why": "10 ones make 1 ten, and 10 tens make 1 hundred. The exchanged 1 is added in the next column.",
+  "say": [
+   "Ones under ones.",
+   "Ones: 12. Exchange 10.",
+   "Tens: 12. Exchange 10.",
+   "435 + 287 = 722."
+  ],
+  "answer": "435 + 287 = 722."
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of QR 1, 50 dh and 25 dh.",
+  "steps": [
+   "Start with the note: QR 1.",
+   "Then count on the coins in dirhams: 50, 75 dh.",
+   "So the total is QR 1 and 75 dh."
+  ],
+  "why": "The note is QR 1 and the coins make 75 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 1.",
+   "The coins make 75 dh.",
+   "It is QR 1 and 75 dh."
+  ],
+  "answer": "The total is QR 1 and 75 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 2 = ?",
+  "steps": [
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "That is 3 jumps.",
+   "So 3 × 2 = 6."
+  ],
+  "why": "3 jumps of 2 land on 6.",
+  "say": [
+   "Count in 2s, 3 times.",
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ },
+ "pre-1": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "exit-1": {
+  "goal": "We decide: who has more combinations, Aisha or Khadija?",
+  "steps": [
+   "Aisha: 3 bands, 5 clips each. 3 × 5 = 15.",
+   "Khadija: 2 bands, 6 clips each. 2 × 6 = 12.",
+   "Compare: 15 is more than 12.",
+   "So Aisha has more combinations: 15, and Khadija has 12."
+  ],
+  "why": "Each band goes with every clip, so we multiply.",
+  "say": [
+   "Aisha: 3 × 5 = 15.",
+   "Khadija: 2 × 6 = 12.",
+   "Aisha has more."
+  ],
+  "answer": "Aisha has more: 15 combinations. Khadija has 12.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: all the combinations of 1 shirt and 1 cap.",
+  "steps": [
+   "There are 3 shirts and 2 caps.",
+   "List in order: each shirt goes with 2 caps.",
+   "3 shirts, 2 caps each. Count in 2s: 2, 4, 6.",
+   "So 3 × 2 = 6. There are 6 combinations."
+  ],
+  "why": "3 shirts with 2 choices each make 6.",
+  "say": [
+   "Each shirt has 2 caps.",
+   "3 × 2 = 6."
+  ],
+  "answer": "There are 6 combinations."
+ },
+ "ido-1": {
+  "goal": "We find: how many combinations with 3 caps now.",
+  "steps": [
+   "There are 3 shirts. Now there are 3 caps.",
+   "Each shirt goes with 3 caps.",
+   "Count in 3s, 3 times: 3, 6, 9.",
+   "So 3 × 3 = 9 combinations."
+  ],
+  "why": "3 shirts with 3 choices each make 9.",
+  "say": [
+   "More caps, more combinations.",
+   "3 × 3 = 9."
+  ],
+  "answer": "There are 9 combinations."
+ },
+ "ido-2": {
+  "goal": "We find: how many choices with 4 flavors and 2 sauces.",
+  "steps": [
+   "Flavors down the side: 4 rows.",
+   "Sauces across the top: 2 columns.",
+   "Each flavor goes with 2 sauces: 2, 4, 6, 8.",
+   "So 4 × 2 = 8 choices."
+  ],
+  "why": "The table has 4 rows of 2 cells.",
+  "say": [
+   "4 rows, 2 columns.",
+   "4 × 2 = 8."
+  ],
+  "answer": "There are 8 choices."
+ },
+ "pre-2": {
+  "goal": "We decide: which shows 3 groups of 2: 3 + 2 or 3 × 2?",
+  "steps": [
+   "Equal groups means multiply.",
+   "3 groups of 2 is 3 × 2.",
+   "3 + 2 is 3 and 2 more. That is not groups.",
+   "So circle 3 × 2."
+  ],
+  "why": "3 groups of 2 is 2 + 2 + 2 = 6, which is 3 × 2.",
+  "say": [
+   "Groups means multiply.",
+   "3 groups of 2 is 3 × 2."
+  ],
+  "answer": "3 × 2."
+ },
+ "warm-3": {
+  "goal": "We find: 2 × 3 × 5 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 2 × 3 = 6.",
+   "Then multiply by the next: 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "So 2 × 3 × 5 = 30."
+  ],
+  "why": "2 × 3 = 6 and 6 × 5 = 30.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 5 = 30."
+  ],
+  "answer": "2 × 3 × 5 = 30."
+ },
+ "wedo-0": {
+  "goal": "We find: how many drinks with 2 cups and 4 juices.",
+  "steps": [
+   "Each cup goes with 4 juices.",
+   "There are 2 cups: count in 4s, 2 times: 4, 8.",
+   "So 2 × 4 = 8 drinks."
+  ],
+  "why": "2 cups with 4 choices each make 8.",
+  "say": [
+   "Each cup has 4 juices.",
+   "2 × 4 = 8."
+  ],
+  "answer": "There are 8 drinks."
+ },
+ "wedo-1": {
+  "goal": "We find: the thick row of the table and how many pizzas.",
+  "steps": [
+   "The thin row is done: thin with cheese, olive and corn.",
+   "Write the thick row: thick + cheese, thick + olive, thick + corn.",
+   "2 crusts, 3 toppings each: 3, 6.",
+   "So 2 × 3 = 6 pizzas."
+  ],
+  "why": "2 rows of 3 cells make 6.",
+  "say": [
+   "Thick with each topping.",
+   "2 × 3 = 6 pizzas."
+  ],
+  "answer": "Thick + cheese, thick + olive, thick + corn. 2 × 3 = 6 pizzas."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Mo right that 3 rides and 5 games make 8 choices?",
+  "steps": [
+   "Each ride goes with every game: 5 games for each ride.",
+   "3 rides: count in 5s, 3 times: 5, 10, 15.",
+   "3 × 5 = 15. Mo added 3 + 5.",
+   "So circle False. There are 15 choices."
+  ],
+  "why": "We multiply, not add: 3 × 5 = 15.",
+  "say": [
+   "Each ride goes with every game.",
+   "3 × 5 = 15.",
+   "It is false."
+  ],
+  "answer": "False. 3 × 5 = 15."
+ },
+ "youdo-0": {
+  "goal": "We find: how many combinations with 2 shirts and 2 caps.",
+  "steps": [
+   "Each shirt goes with 2 caps.",
+   "2 shirts: count in 2s, 2 times: 2, 4.",
+   "So 2 × 2 = 4 combinations."
+  ],
+  "why": "2 shirts with 2 choices each make 4.",
+  "say": [
+   "Each shirt has 2 caps.",
+   "2 × 2 = 4."
+  ],
+  "answer": "There are 4 combinations."
+ },
+ "youdo-1": {
+  "goal": "We find: the combinations in the full table.",
+  "steps": [
+   "The table has 2 rows and 5 columns.",
+   "Count in 5s, 2 times: 5, 10.",
+   "So 2 × 5 = 10 combinations."
+  ],
+  "why": "2 rows of 5 cells make 10.",
+  "say": [
+   "Rows times columns.",
+   "2 × 5 = 10."
+  ],
+  "answer": "There are 10 combinations."
+ },
+ "youdo-12": {
+  "goal": "We find: how many meals with 3 breads, 2 fillings and 3 drinks.",
+  "steps": [
+   "Bread with filling: 3 × 2 = 6 sandwiches.",
+   "Each sandwich goes with 3 drinks.",
+   "6 × 3: count in 6s, 3 times: 6, 12, 18.",
+   "So 3 × 2 × 3 = 18 meals."
+  ],
+  "why": "6 sandwiches with 3 drinks each make 18.",
+  "say": [
+   "3 × 2 = 6.",
+   "6 × 3 = 18 meals."
+  ],
+  "answer": "3 × 2 × 3 = 18 meals."
+ },
+ "youdo-2": {
+  "goal": "We find: how many combinations with 4 shirts and 3 caps.",
+  "steps": [
+   "Each shirt goes with 3 caps.",
+   "4 shirts: count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 4 × 3 = 12 combinations."
+  ],
+  "why": "4 shirts with 3 choices each make 12.",
+  "say": [
+   "For each shirt, 3 caps.",
+   "4 × 3 = 12."
+  ],
+  "answer": "There are 12 combinations."
+ },
+ "youdo-6": {
+  "goal": "We find: how many meals with 2 breads, 3 fillings and 2 drinks.",
+  "steps": [
+   "Bread with filling: 2 × 3 = 6 sandwiches.",
+   "Each sandwich goes with 2 drinks.",
+   "6 × 2: count in 6s, 2 times: 6, 12.",
+   "So 2 × 3 × 2 = 12 meals."
+  ],
+  "why": "6 sandwiches with 2 drinks each make 12.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 2 = 12 meals."
+  ],
+  "answer": "2 × 3 × 2 = 12 meals."
+ },
+ "youdo-8": {
+  "goal": "We find: how many drinks with 2 cups and 3 juices.",
+  "steps": [
+   "Each cup goes with 3 juices.",
+   "2 cups: count in 3s, 2 times: 3, 6.",
+   "So 2 × 3 = 6 drinks."
+  ],
+  "why": "2 cups with 3 choices each make 6.",
+  "say": [
+   "Each cup has 3 juices.",
+   "2 × 3 = 6."
+  ],
+  "answer": "There are 6 drinks."
+ },
+ "youdo-9": {
+  "goal": "We find: the combinations in the full table.",
+  "steps": [
+   "The table has 3 rows and 4 columns.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "So 3 × 4 = 12 combinations."
+  ],
+  "why": "3 rows of 4 cells make 12.",
+  "say": [
+   "Rows times columns.",
+   "3 × 4 = 12."
+  ],
+  "answer": "There are 12 combinations."
+ },
+ "warm-1": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand is between 2 and 3. It has gone past 2. That is the hour.",
+   "2:25: yes.",
+   "5:10: no. At 5:10 the long hand points to 2.",
+   "So circle 2:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:25."
+  ],
+  "answer": "The time is 2:25. Circle 2:25."
+ },
+ "exit-0": {
+  "goal": "We find: how many sandwiches.",
+  "steps": [
+   "Draw a table: 4 breads down the side, 5 fillings across the top.",
+   "Each box is 1 way. Each row has 5 ways.",
+   "Count in 5s, row by row: 5, 10, 15, 20.",
+   "So 4 × 5 = 20. There are 20 sandwiches."
+  ],
+  "why": "For each one of the breads, there are 5 fillings.",
+  "say": [
+   "For each one, 5 ways.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20. There are 20 sandwiches.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many outfits.",
+  "steps": [
+   "Draw a table: 5 shirts down the side, 2 shorts across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6, 8, 10.",
+   "So 5 × 2 = 10. There are 10 outfits."
+  ],
+  "why": "For each one of the shirts, there are 2 shorts.",
+  "say": [
+   "For each one, 2 ways.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10. There are 10 outfits."
+ },
+ "youdo-10": {
+  "goal": "We find: how many combinations.",
+  "steps": [
+   "Draw a table: 5 shirts down the side, 3 caps across the top.",
+   "Each box is 1 way. Each row has 3 ways.",
+   "Count in 3s, row by row: 3, 6, 9, 12, 15.",
+   "So 5 × 3 = 15. There are 15 combinations."
+  ],
+  "why": "For each one of the shirts, there are 3 caps.",
+  "say": [
+   "For each one, 3 ways.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15. There are 15 combinations."
+ },
+ "youdo-3": {
+  "goal": "We find: how many meals.",
+  "steps": [
+   "Draw a table: 6 sandwiches down the side, 2 drinks across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2, 4, 6, 8, 10, 12.",
+   "So 6 × 2 = 12. There are 12 meals."
+  ],
+  "why": "For each one of the sandwiches, there are 2 drinks.",
+  "say": [
+   "For each one, 2 ways.",
+   "Count in 2s.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12. There are 12 meals."
+ },
+ "youdo-11": {
+  "goal": "We find: the missing number in 5 × ? = 10.",
+  "steps": [
+   "There are 10 ways in all.",
+   "Each one of the drinks gives 5 ways.",
+   "Count up in 5s to 10: 5, 10.",
+   "That is 2 jumps.",
+   "So 5 × 2 = 10. There are 2 drinks."
+  ],
+  "why": "Each jump of 5 is 1 more of the drinks.",
+  "say": [
+   "Count in 5s to 10.",
+   "5, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10. There are 2 drinks. The missing number is 2."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing number in 4 × ? = 12.",
+  "steps": [
+   "There are 12 ways in all.",
+   "Each one of the caps gives 4 ways.",
+   "Count up in 4s to 12: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 4 × 3 = 12. There are 3 caps."
+  ],
+  "why": "Each jump of 4 is 1 more of the caps.",
+  "say": [
+   "Count in 4s to 12.",
+   "4, 8, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12. There are 3 caps. The missing number is 3."
+ }
+}

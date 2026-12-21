@@ -1,0 +1,344 @@
+{
+ "exit-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 3.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top and 3 on the bottom.",
+   "So 1/3 (one third) is shaded."
+  ],
+  "why": "1 of the 3 equal parts is shaded, so it is 1/3.",
+  "say": [
+   "3 equal parts.",
+   "1 part is shaded.",
+   "1 third is shaded."
+  ],
+  "answer": "1/3 is shaded.",
+  "note": "Answer key is empty; the answer (1/3) is taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the unit fractions.",
+  "steps": [
+   "A unit fraction has 1 on top.",
+   "Look at the top number of each fraction.",
+   "1/2: 1 on top. Circle it.",
+   "1/4: 1 on top. Circle it.",
+   "3/4: 3 on top. Do not circle it.",
+   "So circle 1/2 and 1/4."
+  ],
+  "why": "1/2 and 1/4 have 1 on top, so they are unit fractions.",
+  "say": [
+   "A unit fraction",
+   "has 1 on top.",
+   "I circle 1 half",
+   "and 1 fourth."
+  ],
+  "answer": "1/2 and 1/4 are the unit fractions."
+ },
+ "ido-0": {
+  "goal": "We find: the fraction of the triangle that Amir shades.",
+  "steps": [
+   "Check: the 4 parts of the triangle are equal.",
+   "Count the equal parts: 4. Write 4 parts.",
+   "Count the shaded parts: 1. Write 1 shaded.",
+   "Write 1 on top and 4 on the bottom.",
+   "So 1/4 (one fourth) of the triangle is shaded."
+  ],
+  "why": "Amir shades 1 of the 4 equal parts, so 1/4 is shaded.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1/4 of the triangle is shaded."
+ },
+ "ido-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Each cube is 1 equal part of the tower.",
+   "Count all the cubes: 3 equal parts.",
+   "Count the shaded cubes: 1.",
+   "Write 1 on top and 3 on the bottom.",
+   "So 1/3 (one third) is shaded."
+  ],
+  "why": "1 of the 3 equal cubes is shaded, so 1/3 is shaded.",
+  "say": [
+   "Each cube is 1 equal part.",
+   "3 equal parts.",
+   "1 part is shaded.",
+   "1 third is shaded."
+  ],
+  "answer": "1/3 of the tower is shaded."
+ },
+ "ido-2": {
+  "goal": "We find: each fraction, and what is the same.",
+  "steps": [
+   "Count the equal parts of each shape: 2, 3, 4.",
+   "Each shape has 1 part shaded.",
+   "Write 1/2, 1/3 and 1/4.",
+   "Look at the top numbers: all are 1.",
+   "More equal parts means each part is smaller.",
+   "So the fractions are 1/2, 1/3 and 1/4. All have 1 on top."
+  ],
+  "why": "Each shape has 1 equal part shaded, so each fraction has 1 on top.",
+  "say": [
+   "All have 1 on top.",
+   "More equal parts",
+   "means smaller parts.",
+   "1 half is greater than 1 fourth."
+  ],
+  "answer": "The fractions are 1/2, 1/3 and 1/4, and all have 1 on top."
+ },
+ "pre-2": {
+  "goal": "We decide: are the parts equal?",
+  "steps": [
+   "Look at the 2 parts.",
+   "Compare the sizes: one part is bigger.",
+   "So the parts are not equal. Circle No."
+  ],
+  "why": "One part is bigger than the other, so the 2 parts are not equal.",
+  "say": [
+   "Equal parts are the same size.",
+   "One part is bigger.",
+   "I circle No."
+  ],
+  "answer": "No, the parts are not equal."
+ },
+ "wedo-0": {
+  "goal": "We find: the fraction that is circled.",
+  "steps": [
+   "Count all the balls: 3.",
+   "Each ball is 1 equal part.",
+   "Count the circled balls: 1.",
+   "Write 1 on top and 3 on the bottom.",
+   "So 1/3 (one third) is circled."
+  ],
+  "why": "1 of the 3 balls is circled, so 1/3 is circled.",
+  "say": [
+   "3 balls are 3 equal parts.",
+   "1 is circled.",
+   "1 third is circled."
+  ],
+  "answer": "1/3 is circled."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 2/4 a unit fraction?",
+  "steps": [
+   "Count the shaded parts: 2.",
+   "The top number is 2.",
+   "A unit fraction has 1 on top.",
+   "So circle No. 2/4 is not a unit fraction."
+  ],
+  "why": "2/4 has 2 on top, not 1, so it is not a unit fraction.",
+  "say": [
+   "A unit fraction",
+   "has 1 on top.",
+   "2 fourths has 2 on top.",
+   "I circle No."
+  ],
+  "answer": "No, 2/4 is not a unit fraction."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1/4 a unit fraction?",
+  "steps": [
+   "Check: the 4 parts are equal.",
+   "Count the shaded parts: 1.",
+   "The top number is 1.",
+   "So circle Yes. 1/4 is a unit fraction."
+  ],
+  "why": "1/4 has 1 on top, so it is a unit fraction.",
+  "say": [
+   "A unit fraction",
+   "has 1 on top.",
+   "1 fourth has 1 on top.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, 1/4 is a unit fraction."
+ },
+ "wedo-3": {
+  "goal": "We find: 2 equal parts of the square, and the fraction for 1 part.",
+  "steps": [
+   "Draw 1 line through the middle of the square.",
+   "Check: the 2 parts are the same size.",
+   "Shade 1 part.",
+   "Write 1 on top and 2 on the bottom.",
+   "So 1/2 (one half) of the square is shaded."
+  ],
+  "why": "1 line through the middle makes 2 equal parts, and 1 part is 1/2.",
+  "say": [
+   "1 line through the middle",
+   "makes 2 equal parts.",
+   "1 part is shaded.",
+   "That is 1 half."
+  ],
+  "answer": "1/2 of the square is shaded."
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Check: the 2 parts of the kite are equal.",
+   "Count the equal parts: 2.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top and 2 on the bottom.",
+   "So 1/2 (one half) of the kite is shaded."
+  ],
+  "why": "1 of the 2 equal parts of the kite is shaded, so it is 1/2.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "1 half is shaded."
+  ],
+  "answer": "1/2 of the kite is shaded."
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction that is circled.",
+  "steps": [
+   "Count all the apples: 4.",
+   "Each apple is 1 equal part.",
+   "Count the circled apples: 1.",
+   "Write 1 on top and 4 on the bottom.",
+   "So 1/4 (one fourth) is circled."
+  ],
+  "why": "1 of the 4 apples is circled, so 1/4 is circled.",
+  "say": [
+   "4 apples are 4 equal parts.",
+   "1 fourth is circled."
+  ],
+  "answer": "1/4 of the apples is circled."
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the parts of the bar: 5.",
+   "Count the shaded parts: 1.",
+   "Write 1 on top and 5 on the bottom.",
+   "So 1/5 (one fifth) is shaded."
+  ],
+  "why": "1 of the 5 equal parts is shaded, so it is 1/5.",
+  "say": [
+   "5 equal parts.",
+   "1 part is shaded.",
+   "1 fifth is shaded."
+  ],
+  "answer": "1/5 of the bar is shaded."
+ },
+ "youdo-3": {
+  "goal": "We find: the shapes with 1 equal part shaded.",
+  "steps": [
+   "A: are the parts equal? Yes. 1 is shaded. Circle A.",
+   "B: are the parts equal? No. Do not circle B.",
+   "C: are the parts equal? Yes. 1 is shaded. Circle C.",
+   "So circle A and C. Do not circle B."
+  ],
+  "why": "A and C have equal parts with 1 shaded; B has 1 part shaded, but its parts are not equal.",
+  "say": [
+   "I check the parts",
+   "are equal first.",
+   "I circle A and C.",
+   "B is not equal."
+  ],
+  "answer": "Circle A and C."
+ },
+ "youdo-4": {
+  "goal": "We find: the unit fractions.",
+  "steps": [
+   "A unit fraction has 1 on top.",
+   "1/2: 1 on top. Circle it.",
+   "1/4: 1 on top. Circle it.",
+   "1/3: 1 on top. Circle it.",
+   "3/4: 3 on top. Do not circle it.",
+   "So circle 1/2, 1/4 and 1/3."
+  ],
+  "why": "1/2, 1/4 and 1/3 each have 1 on top, so they are unit fractions.",
+  "say": [
+   "A unit fraction",
+   "has 1 on top.",
+   "I circle 1 half, 1 fourth",
+   "and 1 third."
+  ],
+  "answer": "1/2, 1/4 and 1/3 are the unit fractions."
+ },
+ "youdo-5": {
+  "goal": "We find: the fraction that is circled.",
+  "steps": [
+   "Count the groups, not the balls: 3.",
+   "Check: each group has 2 balls, so the groups are equal.",
+   "1 group is circled.",
+   "Write 1 on top and 3 on the bottom.",
+   "So 1/3 (one third) of the balls is circled."
+  ],
+  "why": "1 of the 3 equal groups is circled, so it is 1/3 of the balls.",
+  "say": [
+   "3 equal groups, 2 in each.",
+   "1 group is 1 third",
+   "of the balls."
+  ],
+  "answer": "1/3 of the balls is circled."
+ },
+ "youdo-6": {
+  "goal": "We find: 4 equal parts of the square, and the fraction for 1 part.",
+  "steps": [
+   "Draw 1 line down the middle of the square.",
+   "Draw 1 line across the middle.",
+   "Check: 4 parts, all the same size.",
+   "Shade 1 part.",
+   "Write 1 on top and 4 on the bottom.",
+   "So 1/4 (one fourth) of the square is shaded."
+  ],
+  "why": "2 lines through the middle make 4 equal parts, and 1 part is 1/4.",
+  "say": [
+   "2 lines through the middle",
+   "make 4 equal parts.",
+   "1 part is shaded.",
+   "That is 1 fourth."
+  ],
+  "answer": "1/4 of the square is shaded."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Nouf right that 2/3 is a unit fraction?",
+  "steps": [
+   "Look at 2/3: the top number is 2.",
+   "A unit fraction has 1 on top.",
+   "2 is not 1.",
+   "So circle No. Nouf is not right: 2/3 is not a unit fraction."
+  ],
+  "why": "2/3 has 2 on top, not 1, so it is not a unit fraction.",
+  "say": [
+   "A unit fraction has 1 on top.",
+   "2 thirds has 2 on top.",
+   "Nouf is not right."
+  ],
+  "answer": "No, Nouf is not right: 2/3 is not a unit fraction."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 7 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 7 is 3 and 4.",
+   "10 and 4 more is 14.",
+   "So 7 + 7 = 14."
+  ],
+  "why": "7 + 7 is a double. We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 is 3 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "7 + 7 = 14."
+ },
+ "pre-1": {
+  "goal": "We find: 1/2 of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts. 5 in each part.",
+   "So 1/2 of 10 is 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "1/2 of 10 is 5."
+  ],
+  "answer": "1/2 of 10 is 5."
+ }
+}

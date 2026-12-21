@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Sam fill?",
+   "ask": "How many pages can Saad fill?",
    "look_for": {
     "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
     "mistake": "Writes 8: rounds up."
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Check Tiny: 7 vans carry 7 × 5 = 35 people.",
-   "ask": "Is Tiny right, and how many vans are needed?",
+   "say": "Check Asma: 7 vans carry 7 × 5 = 35 people.",
+   "ask": "Is Asma right, and how many vans are needed?",
    "look_for": {
     "right": "No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans.",
-    "mistake": "Agrees with Tiny: drops the remainder, so 3 people have no van."
+    "mistake": "Agrees with Asma: drops the remainder, so 3 people have no van."
    }
   },
   {
@@ -238,7 +238,7 @@
   {
    "n": 27,
    "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Sam fill?",
+   "ask": "How many pages can Saad fill?",
    "look_for": {
     "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
     "mistake": "Writes 8: rounds up."

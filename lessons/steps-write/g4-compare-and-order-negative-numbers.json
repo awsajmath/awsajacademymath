@@ -1,0 +1,207 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 2 bars of 60.",
+   "Add: 60 + 60 = 120.",
+   "So 2 hours = 120 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 2 hours is 2 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 60 = 120.",
+   "It is 120 minutes."
+  ],
+  "answer": "2 hours = 120 minutes."
+ },
+ "pre-0": {
+  "goal": "We find: <, > or = for 24 and 42.",
+  "steps": [
+   "Compare the tens: 2 and 4.",
+   "2 is less than 4.",
+   "So write <: 24 < 42."
+  ],
+  "why": "The first different column decides: 4 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "42 is greater than 24."
+  ],
+  "answer": "24 < 42."
+ },
+ "pre-2": {
+  "goal": "We find: the greatest number, 35, 53 or 5.",
+  "steps": [
+   "5 has no tens. Compare the tens: 3 and 5.",
+   "So 53 is the greatest. Circle 53."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "53 is the greatest."
+  ],
+  "answer": "53 is the greatest number."
+ },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 5 cm and 3 cm. That makes 3 rows of 5 squares.",
+   "3 rows of 5: 3 × 5.",
+   "Count in 5s, 3 jumps: 5, 10.",
+   "So 3 × 5 = 15. The area is 15 square cm."
+  ],
+  "why": "3 rows of 5 squares is 3 × 5. Area counts every square inside.",
+  "say": [
+   "3 rows of 5.",
+   "Count in 5s, 3 jumps.",
+   "The area is 15 square cm."
+  ],
+  "answer": "The area is 15 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 345 + 278 = .",
+  "steps": [
+   "Write 345 over 278, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 7 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred. 2 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 345 + 278 = 623."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "345 + 278 = 623."
+  ],
+  "answer": "345 + 278 = 623."
+ },
+ "exit-0": {
+  "goal": "We find: < or > for −6 and −2.",
+  "steps": [
+   "Find −6 and −2 on the number line.",
+   "Up the line the numbers get greater.",
+   "−2 is higher than −6.",
+   "So −6 < −2."
+  ],
+  "why": "−6 is lower on the line than −2, so −6 is less.",
+  "say": [
+   "Up the line is greater.",
+   "−2 is higher than −6.",
+   "−6 is less than −2."
+  ],
+  "answer": "−6 < −2",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: < or > for −7 and −4.",
+  "steps": [
+   "Find −7 and −4 on the number line.",
+   "Up the line the numbers get greater.",
+   "−4 is higher than −7.",
+   "So −7 < −4."
+  ],
+  "why": "−7 is lower on the line than −4, so −7 is less, even though 7 > 4.",
+  "say": [
+   "Up the line is greater.",
+   "−4 is higher than −7.",
+   "−7 is less than −4."
+  ],
+  "answer": "−7 < −4"
+ },
+ "ido-1": {
+  "goal": "We find: < or > for −3 and −1, and the warmer one.",
+  "steps": [
+   "Find −3 and −1 on the thermometer.",
+   "Up the thermometer the numbers get greater.",
+   "−1 is higher than −3, so −1 is warmer.",
+   "So −3 < −1. Tuesday, at −1, is warmer."
+  ],
+  "why": "Higher on the thermometer means warmer and greater, and −1 is higher than −3.",
+  "say": [
+   "Higher is warmer.",
+   "−1 is higher than −3.",
+   "Tuesday is warmer."
+  ],
+  "answer": "−3 < −1: Tuesday is warmer"
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in 1, 0, ?, −2.",
+  "steps": [
+   "Each number is 1 less than the number before.",
+   "Do not skip 0. Jump back 1 from 0.",
+   "So the missing number is −1."
+  ],
+  "why": "1 less than 0 is −1, and 1 less than −1 is −2.",
+  "say": [
+   "1 less than 0",
+   "is −1."
+  ],
+  "answer": "−1"
+ },
+ "wedo-0": {
+  "goal": "We find: < or > for each pair.",
+  "steps": [
+   "Up the line the numbers get greater.",
+   "−2 and 1: 1 is higher than −2.",
+   "−6 and −9: −6 is higher than −9.",
+   "So −2 < 1 and −6 > −9."
+  ],
+  "why": "On the number line, the higher number is always the greater number.",
+  "say": [
+   "Up the line is greater.",
+   "−2 is less than 1.",
+   "−6 is greater than −9."
+  ],
+  "answer": "−2 < 1 · −6 > −9"
+ },
+ "youdo-0": {
+  "goal": "We find: < or > for −5 and −2.",
+  "steps": [
+   "Find −5 and −2 on the number line.",
+   "Up the line the numbers get greater.",
+   "−2 is higher than −5.",
+   "So −5 < −2."
+  ],
+  "why": "−5 is lower on the line than −2, so −5 is less.",
+  "say": [
+   "Up the line is greater.",
+   "−2 is higher than −5.",
+   "−5 is less than −2."
+  ],
+  "answer": "−5 < −2"
+ },
+ "youdo-1": {
+  "goal": "We find: < or > for each pair.",
+  "steps": [
+   "Up the line the numbers get greater.",
+   "−3 and 2: 2 is higher than −3.",
+   "0 and −4: 0 is higher than −4.",
+   "So −3 < 2 and 0 > −4."
+  ],
+  "why": "On the number line, the higher number is always the greater number.",
+  "say": [
+   "Up the line is greater.",
+   "−3 is less than 2.",
+   "0 is greater than −4."
+  ],
+  "answer": "−3 < 2 · 0 > −4"
+ }
+}

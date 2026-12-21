@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "In this problem we check Kim's answer and explain.",
+   "say": "In this problem we check Khadija's answer and explain.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
-    "mistake": "Agreeing with Kim."
+    "right": "Khadija is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "mistake": "Agreeing with Khadija."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 28.600 right for 14.3 × 200?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Khadija is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
     "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
    }
   },

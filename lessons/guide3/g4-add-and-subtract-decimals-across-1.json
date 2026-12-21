@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Make 1 first, then check Tiny's answer.",
+   "say": "Make 1 first, then check Khawla's answer.",
    "ask": "What is 0.9 + 0.4?",
    "look_for": {
     "right": "1.3",
-    "mistake": "Agrees with Tiny: writes 0.13."
+    "mistake": "Agrees with Khawla: writes 0.13."
    }
   },
   {

@@ -124,7 +124,7 @@
    "ask": "Is 7,489 greater than 74,890?",
    "look_for": {
     "right": "False. 74,890 has 5 digits; 7,489 has 4. 7,489 < 74,890.",
-    "mistake": "Agrees with Tiny: compares 7 and 4."
+    "mistake": "Agrees with Dana: compares 7 and 4."
    }
   },
   {

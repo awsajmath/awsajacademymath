@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="1 week is 7 days. Find the days in 3 weeks.", work=fr("3 × 7 = {B} days"), a="21 days"),
         dict(prompt="Split 7 into 5 + 2.", svg=sarr(3, 5, 2, r=15, gap=9), work=frs("5 × 3 = {B}" + SP + "2 × 3 = {B}", "7 × 3 = {B}"), a="15; 6; 21"),
         dict(prompt="Use 35 ÷ 7 = 5. Add 1 row of 7.", svg=arr(6, 7, r=13, gap=7), work=fr("42 ÷ 7 = {B}"), a="6"),
-        dict(prompt="Tiny says: “7 × 4 = 5 × 4 + 2 = 22.” Circle True or False.", work=TF, a="False. 5 × 4 + 2 × 4 = 20 + 8 = 28."),
+        dict(prompt="Khadija says: “7 × 4 = 5 × 4 + 2 = 22.” Circle True or False.", work=TF, a="False. 5 × 4 + 2 × 4 = 20 + 8 = 28."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Count the groups of 7.", work=vis(arr(5, 7, r=14, gap=8)) + fr("5 × 7 = {B}" + SP + "7 × 5 = {B}"), a="35; 35"),
@@ -85,7 +85,7 @@ L["guide"] = guide(
            "Say the stem.", "Divide by 7 from a known 7 fact.", "Then contexts: teams, weeks."],
     ido_watch=["<b>Adds 5 + 2:</b> “5 × 6 is 30. 2 × 6 is 12. Add those.”", "<b>Counts objects as groups:</b> “Point to 1 group of 7.”"],
     talk="Partner A says 5 × ___. Partner B says 2 × ___. Together say 7 × ___.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Split the array: 2 columns of 4 is 8, not 2.”", "<b>Writes 7 for 42 ÷ 7:</b> “Count the rows.”"],
+    wedo_watch=["<b>Agrees with Khadija:</b> “Split the array: 2 columns of 4 is 8, not 2.”", "<b>Writes 7 for 42 ÷ 7:</b> “Count the rows.”"],
     stuck="Give counters to build the array; put a ruler after 5 columns. Use a multiplication chart for 5s and 2s.",
     indep="Check every student's first ★ problem within 2 minutes. Counters and multiplication charts on the tables.",
     skip="Protect: the 5 + 2 split (★★) and dividing by 7. Leave the word problems until secure.",
@@ -123,7 +123,7 @@ _NOTES = {
           tools=[ARR_T(3, 7)]),
         N("In this problem we divide from a known fact.", "35 ÷ 7 = 5; 1 more row of 7 makes 42, so 42 ÷ 7 = 6.", ["5 rows is 35.", "1 more row: 42.", "6 rows."],
           "Frame: “42 ÷ 7 = 6 because 6 × 7 = 42.”", "Counters: add a row.", "Writing 7. Response: “Count the rows.”", tools=[BAR_T(42, 7, 6)]),
-        N("In this problem we check Tiny.", "Tiny added 2, not 2 × 4. 20 + 8 = 28. False.", ["5 × 4 = 20.", "2 × 4 = 8.", "28."], "Frame: “It is false because ___.”",
+        N("In this problem we check Khadija.", "Khadija added 2, not 2 × 4. 20 + 8 = 28. False.", ["5 × 4 = 20.", "2 × 4 = 8.", "28."], "Frame: “It is false because ___.”",
           "Array.", "Circling True. Response: “2 columns of 4 is how many?”", tools=[ARR_T(4, 7)]),
     ],
     "youdo": [

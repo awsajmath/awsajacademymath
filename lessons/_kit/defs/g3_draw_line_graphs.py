@@ -69,7 +69,7 @@ L = dict(
              work="", a="Points (0, 0), (1, 10), (2, 20), (3, 30), (4, 30), (5, 50), (6, 70) joined with a ruler."),
     ],
     wedo=[
-        dict(prompt="Tiny's scale stops at 8. The data goes up to 70. Complete a scale in 10s.", svg=None,
+        dict(prompt="Rania's scale stops at 8. The data goes up to 70. Complete a scale in 10s.", svg=None,
              work=big("30, {B}, 50, {B}, 70"), a="40, 60"),
         dict(wide=True, prompt="Plot the temperature for each hour. Join the points.",
              svg=tg("Hour", ["1", "2", "3", "4", "5"], "°C", [20, 25, 30, 35, 30], blank(["0", "1", "2", "3", "4", "5"], 40, 10, "hour", "temperature (°C)", minor=2)),
@@ -124,7 +124,7 @@ L["guide"] = guide(
            "Plot each pair: across, then up, mark a cross.", "Join neighbor points with a ruler.", "Read values back; a flat line means no change."],
     ido_watch=["<b>Plots between lines wrongly:</b> “What is each line worth?”", "<b>Joins with a curve:</b> “A ruler from one point to the next.”"],
     talk="A reads a column: “Hour 4, 30 km.” B goes across, then up, and marks it. Swap.",
-    wedo_watch=["<b>Keeps Tiny's scale:</b> “Can 70 fit on a scale that stops at 8?”", "<b>Picks 10s for 2, 6, 8, 12:</b> “Where would 6 go?”",
+    wedo_watch=["<b>Keeps Rania's scale:</b> “Can 70 fit on a scale that stops at 8?”", "<b>Picks 10s for 2, 6, 8, 12:</b> “Where would 6 go?”",
                 "<b>Says the flat line means faster:</b> “Did the distance change? 30, then 30.”"],
     stuck="Cover the table except 1 column. Plot only that point. Then the next.",
     indep="Check every student's first ★ graph within 2 minutes. A ruler for every student. Read each question aloud.",
@@ -161,7 +161,7 @@ _NOTES = {
           "Cover the other columns.", "Going up first. Response: “Across first, then up.”", say="“Across to the time, then up to the value.”", tools=[GR(6, 7), RU]),
     ],
     "wedo": [
-        N("In this problem we fix a scale.", "Tiny's scale stops at 8, but the data goes to 70. A scale in 10s reaches 70 with equal jumps.",
+        N("In this problem we fix a scale.", "Rania's scale stops at 8, but the data goes to 70. A scale in 10s reaches 70 with equal jumps.",
           ["Find the jump: 10.", "Fill 40, then 60."], "Frame: “The scale goes up in 10s.”", "Count in 10s.", "Writing 45. Response: “Same jump every line.”",
           tools=[NL(0, 70, 10)]),
         N("In this problem we plot a table.", "Each hour is one point. 25 is halfway between 20 and 30, on the small line.", ["Plot hour 1: 20.", "Plot each hour.", "Join with a ruler."],

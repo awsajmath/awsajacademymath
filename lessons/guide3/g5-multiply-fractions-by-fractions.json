@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Check if 6/12 can be simplified.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nasser right?",
    "look_for": {
     "right": "Yes. 6/12 = 1/2 (divide by 6).",
     "mistake": "Saying no because 6/12 looks different."

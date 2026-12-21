@@ -1,0 +1,374 @@
+{
+ "exit-0": {
+  "goal": "We find: a third of 24 when we share 24 into 3 equal groups.",
+  "steps": [
+   "Count out 24 counters.",
+   "Share them onto 3 plates, 1 at a time.",
+   "Count 1 plate: 8.",
+   "Check: 8, 16, 24.",
+   "So a third of 24 is 8."
+  ],
+  "why": "24 shared into 3 equal groups gives 8 in each, and 1 group is a third.",
+  "say": [
+   "I share into 3 equal groups.",
+   "8 in each group.",
+   "A third of 24 is 8."
+  ],
+  "answer": "A third of 24 is 8.",
+  "note": "Answer key is empty; answer taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: a third of 18.",
+  "steps": [
+   "A third is 1 of 3 equal parts.",
+   "Try 6 in each part: 6, 12, 18. Yes.",
+   "So a third of 18 is 6."
+  ],
+  "why": "3 equal parts of 6 make 18: 6, 12, 18.",
+  "say": [
+   "3 equal parts make 18.",
+   "6, 12, 18.",
+   "A third of 18 is 6."
+  ],
+  "answer": "A third of 18 is 6."
+ },
+ "ido-0": {
+  "goal": "We find: a third of 9 when we share 9 counters into 3 equal groups.",
+  "steps": [
+   "Count the counters: 9 altogether.",
+   "Share them onto 3 plates, 1 at a time.",
+   "Count 1 plate: 3.",
+   "So 3 in each group. A third of 9 is 3."
+  ],
+  "why": "9 shared into 3 equal groups gives 3 in each, and 1 group is a third.",
+  "say": [
+   "I share into 3 equal groups.",
+   "3 in each group.",
+   "A third of 9 is 3."
+  ],
+  "answer": "There are 3 in each group, so a third of 9 is 3."
+ },
+ "ido-1": {
+  "goal": "We find: a third of 15, and the number in each part.",
+  "steps": [
+   "The whole bar is 15, in 3 equal parts.",
+   "Try 5 in each part: 5, 10, 15. Yes.",
+   "Write 5 in each part.",
+   "So a third of 15 is 5."
+  ],
+  "why": "3 equal parts of 5 make 15: 5, 10, 15.",
+  "say": [
+   "3 equal parts make 15.",
+   "5, 10, 15.",
+   "A third of 15 is 5."
+  ],
+  "answer": "A third of 15 is 5, with 5 in each part."
+ },
+ "pre-0": {
+  "goal": "We decide: is the bar split into 3 equal parts?",
+  "steps": [
+   "Count the parts of the bar: 3.",
+   "Are they the same size? Yes.",
+   "So yes, the bar is split into 3 equal parts."
+  ],
+  "why": "The bar has 3 parts, and they are all the same size.",
+  "say": [
+   "3 equal parts are thirds.",
+   "The parts are equal.",
+   "I circle yes."
+  ],
+  "answer": "Yes, the bar is split into 3 equal parts."
+ },
+ "wedo-0": {
+  "goal": "We find: a third of 12, using the array.",
+  "steps": [
+   "Count the rows: 3. The rows are equal.",
+   "1 row is a third of the array.",
+   "Count 1 row: 4.",
+   "So a third of 12 is 4."
+  ],
+  "why": "12 is in 3 equal rows of 4, and 1 row is a third.",
+  "say": [
+   "3 equal rows.",
+   "1 row is a third.",
+   "A third of 12 is 4."
+  ],
+  "answer": "A third of 12 is 4."
+ },
+ "wedo-1": {
+  "goal": "We find: a third of 6 when we share 6 counters into 3 equal groups.",
+  "steps": [
+   "Draw 3 plates.",
+   "Draw 1 counter on each plate.",
+   "Go round again until you have drawn 6.",
+   "Count 1 plate: 2.",
+   "So a third of 6 is 2."
+  ],
+  "why": "6 shared into 3 equal groups gives 2 on each plate, and 1 plate is a third.",
+  "say": [
+   "I share one at a time.",
+   "2 on each plate.",
+   "A third of 6 is 2."
+  ],
+  "answer": "A third of 6 is 2."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1/3 of 12 = 6 true or false?",
+  "steps": [
+   "Share 12 onto 3 plates, 1 at a time.",
+   "Count 1 plate: 4. A third of 12 is 4.",
+   "4 is not 6. (6 is half of 12.)",
+   "So circle False."
+  ],
+  "why": "A third of 12 is 4; 6 is half of 12, not a third.",
+  "say": [
+   "6 is half of 12,",
+   "not a third.",
+   "A third of 12 is 4.",
+   "I circle False."
+  ],
+  "answer": "False: a third of 12 is 4, not 6."
+ },
+ "wedo-3": {
+  "goal": "We find: the number when a third of it is 4.",
+  "steps": [
+   "A third is 1 of 3 equal parts. 1 part is 4.",
+   "All 3 parts are equal: 4, 4, 4.",
+   "Count on: 4, 8, 12.",
+   "So the number is 12."
+  ],
+  "why": "3 equal parts of 4 make 12, so 4 is a third of 12.",
+  "say": [
+   "1 part is 4.",
+   "All 3 parts are equal.",
+   "4, 8, 12."
+  ],
+  "answer": "The number is 12."
+ },
+ "youdo-0": {
+  "goal": "We find: a third of 6.",
+  "steps": [
+   "6 is shared onto 3 plates.",
+   "Look at the ringed plate. Count: 2.",
+   "So a third of 6 is 2."
+  ],
+  "why": "6 on 3 equal plates is 2 on each, and 1 plate is a third.",
+  "say": [
+   "3 equal groups.",
+   "1 plate is a third.",
+   "A third of 6 is 2."
+  ],
+  "answer": "A third of 6 is 2."
+ },
+ "youdo-1": {
+  "goal": "We find: a third of 15, using the array.",
+  "steps": [
+   "Count the rows: 3. The rows are equal.",
+   "Count the ringed row: 5.",
+   "So a third of 15 is 5."
+  ],
+  "why": "15 is in 3 equal rows of 5, and 1 row is a third.",
+  "say": [
+   "3 equal rows.",
+   "1 row is a third.",
+   "A third of 15 is 5."
+  ],
+  "answer": "A third of 15 is 5."
+ },
+ "youdo-2": {
+  "goal": "We find: a third of 9, and the number in each part.",
+  "steps": [
+   "The whole bar is 9, in 3 equal parts.",
+   "Try 3 in each part: 3, 6, 9. Yes.",
+   "Write 3 in each part.",
+   "So a third of 9 is 3."
+  ],
+  "why": "3 equal parts of 3 make 9: 3, 6, 9.",
+  "say": [
+   "3 equal parts make 9.",
+   "3, 6, 9.",
+   "A third of 9 is 3."
+  ],
+  "answer": "A third of 9 is 3, with 3 in each part."
+ },
+ "youdo-3": {
+  "goal": "We find: a third of 18 when we share 18 into 3 equal groups.",
+  "steps": [
+   "Draw 3 plates.",
+   "Draw 1 on each plate, round and round.",
+   "Stop when you have drawn 18.",
+   "Count 1 plate: 6.",
+   "So a third of 18 is 6."
+  ],
+  "why": "18 shared into 3 equal groups gives 6 on each plate, and 1 plate is a third.",
+  "say": [
+   "I share one at a time.",
+   "6 on each plate.",
+   "A third of 18 is 6."
+  ],
+  "answer": "A third of 18 is 6."
+ },
+ "youdo-4": {
+  "goal": "We find: a third of 9, 18 and 21 for the table.",
+  "steps": [
+   "Share each number into 3 equal groups.",
+   "9: 3, 6, 9. A third of 9 is 3.",
+   "18: 6, 12, 18. A third of 18 is 6.",
+   "21: 7, 14, 21. A third of 21 is 7.",
+   "So 9: 3. 18: 6. 21: 7."
+  ],
+  "why": "3 equal groups of 3 make 9, of 6 make 18, and of 7 make 21.",
+  "say": [
+   "I share into 3 equal groups.",
+   "A third of 9 is 3.",
+   "A third of 18 is 6.",
+   "A third of 21 is 7."
+  ],
+  "answer": "A third of 9 is 3, a third of 18 is 6, and a third of 21 is 7."
+ },
+ "youdo-5": {
+  "goal": "We find: a third of 21.",
+  "steps": [
+   "Try a) 3: 3, 6, 9. Not 21.",
+   "Try b) 7: 7, 14, 21. Yes.",
+   "Try c) 10: 10, 20, 30. Not 21.",
+   "So circle b) 7. Not a) 3 or c) 10."
+  ],
+  "why": "3 equal parts of 7 make 21: 7, 14, 21.",
+  "say": [
+   "3 equal parts make 21.",
+   "7, 14, 21.",
+   "A third of 21 is 7.",
+   "I circle b."
+  ],
+  "answer": "A third of 21 is 7, so circle b."
+ },
+ "youdo-6": {
+  "goal": "We find: why Saad is wrong that a third of 12 is 3.",
+  "steps": [
+   "Count Saad's groups: 4 groups of 3.",
+   "A third needs 3 equal groups.",
+   "Share 12 into 3 equal groups: 4 in each.",
+   "Saad is not right: Saad made 4 groups, not 3.",
+   "So Saad made 4 groups. A third needs 3. 1/3 of 12 = 4."
+  ],
+  "why": "A third of 12 needs 3 equal groups of 4, but Saad made 4 groups of 3.",
+  "say": [
+   "A third needs 3 equal groups.",
+   "Saad made 4 groups.",
+   "A third of 12 is 4."
+  ],
+  "answer": "Saad made 4 groups, but a third needs 3 groups, so a third of 12 is 4."
+ },
+ "youdo-7": {
+  "goal": "We find: how many of the 18 balls are not red.",
+  "steps": [
+   "Step 1: find a third of 18. Share into 3 equal groups.",
+   "A third of 18 is 6 (6, 12, 18). 6 balls are red.",
+   "Step 2: take away the red balls: 18 − 6 = 12.",
+   "So 12 balls are not red."
+  ],
+  "why": "A third of 18 is 6 red balls, and 18 − 6 = 12 are not red.",
+  "say": [
+   "First find a third.",
+   "Then take away.",
+   "18 − 6 = 12.",
+   "12 balls are not red."
+  ],
+  "answer": "12 balls are not red."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 70 − 40 = ?",
+  "steps": [
+   "70 is 7 tens. 40 is 4 tens.",
+   "Think 7 − 4 = 3.",
+   "3 tens is 30.",
+   "So 70 − 40 = 30."
+  ],
+  "why": "7 − 4 = 3, so 7 tens − 4 tens = 3 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "40 is 4 tens.",
+   "7 − 4 = 3.",
+   "70 − 40 = 30."
+  ],
+  "answer": "70 − 40 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So half of 8 is 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 10 dh, 10 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 21 dh.",
+   "So the total is 21 dh."
+  ],
+  "why": "10 + 10 + 1 = 21 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 21.",
+   "It is 21 dh."
+  ],
+  "answer": "The total is 21 dh."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
+   "So the time is half past 3."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 3."
+  ],
+  "answer": "The time is half past 3."
+ },
+ "pre-1": {
+  "goal": "We find: how many on each plate when we share 9 onto 3.",
+  "steps": [
+   "Deal 9 counters onto 3 plates, 1 at a time.",
+   "Each plate has 3.",
+   "Check: 3 + 3 + 3 = 9. The groups are equal.",
+   "So 9 shared onto 3 plates is 3 on each plate."
+  ],
+  "why": "Dealing 1 at a time gives every plate the same number.",
+  "say": [
+   "1 for each plate.",
+   "Again until none are left.",
+   "3 on each plate."
+  ],
+  "answer": "3 on each plate."
+ }
+}

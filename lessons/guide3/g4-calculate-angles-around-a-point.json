@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Read what Tiny says, then check it with our rule.",
+   "say": "Read what Jassim says, then check it with our rule.",
    "ask": "What is angle x?",
    "look_for": {
-    "right": "False. Tiny used 180°. 360 − 130 = 230, so x is 230°.",
-    "mistake": "Agrees with Tiny: uses 180°."
+    "right": "False. Jassim used 180°. 360 − 130 = 230, so x is 230°.",
+    "mistake": "Agrees with Jassim: uses 180°."
    }
   },
   {

@@ -1,0 +1,359 @@
+{
+ "exit-0": {
+  "goal": "We find: the 2 rules for a regular polygon.",
+  "steps": [
+   "Think of a square: it is regular.",
+   "Check its sides: all the same length.",
+   "Check its angles: all the same size.",
+   "So all the sides are equal, and all the angles are equal."
+  ],
+  "why": "A polygon is regular only when its sides and its angles are both equal.",
+  "say": [
+   "Regular means all sides equal",
+   "and all angles equal."
+  ],
+  "answer": "All the sides are equal and all the angles are equal.",
+  "note": "Answer key is empty; answer taken from the guide (equal; equal)."
+ },
+ "exit-1": {
+  "goal": "We decide: is a shape with 5 equal sides and unequal angles regular or irregular?",
+  "steps": [
+   "Regular needs equal sides and equal angles.",
+   "Sides: all 5 are equal. Yes.",
+   "Angles: not all equal. No.",
+   "So circle irregular."
+  ],
+  "why": "The angles are not all equal, so the shape cannot be regular.",
+  "say": [
+   "The sides are equal.",
+   "The angles are not equal.",
+   "It is irregular."
+  ],
+  "answer": "The shape is irregular.",
+  "note": "Answer key is empty; answer taken from the guide (irregular)."
+ },
+ "ido-0": {
+  "goal": "We decide: is each shape, A and B, regular or irregular?",
+  "steps": [
+   "Regular needs equal sides and equal angles.",
+   "A: 4 equal sides, 4 right angles. Regular.",
+   "B: 4 right angles, but sides 6 cm and 3 cm. Irregular.",
+   "So A is regular and B is irregular."
+  ],
+  "why": "A has equal sides and equal angles; B has sides of 6 cm and 3 cm.",
+  "say": [
+   "Regular means all sides equal",
+   "and all angles equal.",
+   "A is regular. B is irregular."
+  ],
+  "answer": "A is regular and B is irregular."
+ },
+ "ido-1": {
+  "goal": "We decide: is this rhombus regular or irregular?",
+  "steps": [
+   "Check the sides: all 4 are equal.",
+   "Check the angles: 2 small (60°) and 2 big (120°).",
+   "The angles are not all equal.",
+   "So circle irregular: equal sides, but the angles are not equal."
+  ],
+  "why": "A rhombus like this has 4 equal sides, but its angles are 60° and 120°.",
+  "say": [
+   "The sides are equal.",
+   "The angles are not equal.",
+   "It is irregular."
+  ],
+  "answer": "It is irregular because the sides are equal but the angles are not."
+ },
+ "ido-2": {
+  "goal": "We decide: is this pentagon regular or irregular?",
+  "steps": [
+   "Check the sides: 5 equal marks, so 5 equal sides.",
+   "Check the angles: every angle is 108°.",
+   "Both rules are true.",
+   "So circle regular: all sides equal, all angles 108°."
+  ],
+  "why": "It has 5 equal sides and every angle is 108°, so both rules are true.",
+  "say": [
+   "5 equal sides.",
+   "Every angle is 108°.",
+   "It is regular."
+  ],
+  "answer": "It is regular because all sides are equal and all angles are 108°."
+ },
+ "pre-0": {
+  "goal": "We decide: is a circle a polygon?",
+  "steps": [
+   "A polygon is a closed shape with straight sides.",
+   "Is a circle closed? Yes.",
+   "Does a circle have straight sides? No, it has 0.",
+   "So a circle is not a polygon."
+  ],
+  "why": "A circle has 0 straight sides; it is one curved line.",
+  "say": [
+   "A polygon has straight sides.",
+   "A circle is curved.",
+   "A circle is not a polygon."
+  ],
+  "answer": "No, a circle is not a polygon."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a finger on one side of the hexagon. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5, 6.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "We counted 6 straight sides, and hexa means 6.",
+  "say": [
+   "Hexa means 6.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "wedo-0": {
+  "goal": "We find: the shapes with acute angles and the shapes with parallel lines.",
+  "steps": [
+   "Paper corner test: smaller than it is acute. Parallel lines never meet.",
+   "A: acute angle, yes. Parallel lines, yes.",
+   "B: acute angle, no. Parallel lines, no.",
+   "C: acute angle, yes. Parallel lines, no.",
+   "D: acute angle, yes. Parallel lines, yes.",
+   "So circle A, C and D. Box A and D."
+  ],
+  "why": "A, C and D each have an angle smaller than a right angle; only A and D have parallel lines.",
+  "say": [
+   "Acute means less than",
+   "a right angle.",
+   "Parallel lines never meet.",
+   "Acute: A, C, D. Parallel: A, D."
+  ],
+  "answer": "Acute angles: A, C and D; parallel lines: A and D.",
+  "note": "Card does not name the shapes, so steps check A to D by letter. Guide says 'the pentagon's angles are 108°', which only explains a non-acute shape (presumably B); please check B is the pentagon."
+ },
+ "wedo-1": {
+  "goal": "We find: which shapes are regular and which are irregular.",
+  "steps": [
+   "A: hexagon, equal sides and equal angles. Regular.",
+   "B: sides or angles not all equal. Irregular.",
+   "C: equilateral triangle, equal sides and equal angles. Regular.",
+   "D: rectangle, sides not all equal. Irregular.",
+   "So regular: A and C. Irregular: B and D."
+  ],
+  "why": "Only A and C have all sides equal and all angles equal.",
+  "say": [
+   "Regular means all sides equal",
+   "and all angles equal.",
+   "Regular: A, C. Irregular: B, D."
+  ],
+  "answer": "Regular: A and C; irregular: B and D."
+ },
+ "wedo-2": {
+  "goal": "We decide: is a triangle always regular? True or False.",
+  "steps": [
+   "Regular needs equal sides and equal angles.",
+   "Equilateral triangle: all sides and angles equal. Regular.",
+   "Isosceles triangle: only 2 sides equal. Irregular.",
+   "So circle False: only an equilateral triangle is regular."
+  ],
+  "why": "An isosceles or scalene triangle does not have all sides equal, so not every triangle is regular.",
+  "say": [
+   "Only an equilateral triangle",
+   "is regular.",
+   "I circle False."
+  ],
+  "answer": "False: only an equilateral triangle is regular."
+ },
+ "wedo-3": {
+  "goal": "We decide: is this square and triangle shape regular or irregular?",
+  "steps": [
+   "Check the sides: all sides are equal.",
+   "Check the angles: 90°, 150° and 60°.",
+   "The angles are not all equal.",
+   "So circle irregular: equal sides, but the angles are not equal."
+  ],
+  "why": "The top angle is 60° but the bottom angles are 90°, so the angles are not equal.",
+  "say": [
+   "The sides are equal.",
+   "The angles are not equal.",
+   "It is irregular."
+  ],
+  "answer": "It is irregular because the sides are equal but the angles (90°, 150°, 60°) are not."
+ },
+ "youdo-0": {
+  "goal": "We decide: is this hexagon regular or irregular?",
+  "steps": [
+   "Check the sides: all 6 have the same mark. Equal.",
+   "Check the angles: all 6 are equal.",
+   "Both rules are true.",
+   "So circle regular."
+  ],
+  "why": "All 6 sides are equal and all 6 angles are equal.",
+  "say": [
+   "Sides equal, angles equal.",
+   "It is regular."
+  ],
+  "answer": "The hexagon is regular."
+ },
+ "youdo-1": {
+  "goal": "We decide: is this rectangle regular or irregular?",
+  "steps": [
+   "Check the angles: 4 right angles. Equal.",
+   "Check the sides: 6 cm and 3 cm. Not equal.",
+   "Regular needs both rules.",
+   "So circle irregular."
+  ],
+  "why": "The angles are equal, but the sides are 6 cm and 3 cm.",
+  "say": [
+   "The angles are equal.",
+   "The sides are not equal.",
+   "It is irregular."
+  ],
+  "answer": "The rectangle is irregular."
+ },
+ "youdo-2": {
+  "goal": "We decide: what makes a polygon regular?",
+  "steps": [
+   "a) A rhombus has all sides equal, but it is irregular.",
+   "b) Sides and angles equal: a square has both. Regular.",
+   "c) A rectangle has all angles equal, but it is irregular.",
+   "So a) no, b) yes, c) no. Circle b)."
+  ],
+  "why": "A polygon needs both equal sides and equal angles to be regular.",
+  "say": [
+   "Regular needs both rules.",
+   "I circle b."
+  ],
+  "answer": "b) all sides equal and all angles equal."
+ },
+ "youdo-3": {
+  "goal": "We find: all the regular polygons.",
+  "steps": [
+   "A: square, equal sides and equal angles. Regular.",
+   "B: rhombus, equal sides, angles not equal. Irregular.",
+   "C: octagon, equal sides and equal angles. Regular.",
+   "D: pentagon, sides or angles not equal. Irregular.",
+   "So A yes, B no, C yes, D no: circle A, C."
+  ],
+  "why": "Only the square and the octagon have equal sides and equal angles.",
+  "say": [
+   "The square and the octagon.",
+   "I circle A and C."
+  ],
+  "answer": "A and C are the regular polygons."
+ },
+ "youdo-4": {
+  "goal": "We decide: is a shape with 5 equal sides and unequal angles regular or irregular?",
+  "steps": [
+   "Regular needs equal sides and equal angles.",
+   "Sides: all 5 are equal. Yes.",
+   "Angles: not all equal. No.",
+   "So circle irregular."
+  ],
+  "why": "The angles are not all equal, so the shape cannot be regular.",
+  "say": [
+   "The sides are equal.",
+   "The angles are not equal.",
+   "It is irregular."
+  ],
+  "answer": "It is irregular because the angles must be equal too."
+ },
+ "youdo-5": {
+  "goal": "We find: the perimeter of the regular octagon.",
+  "steps": [
+   "The octagon is regular. All 8 sides are equal. Each side is 4 cm.",
+   "8 sides of 4 cm: 8 × 4.",
+   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
+   "So 8 × 4 = 32. It has 8 sides. The perimeter is 32 cm."
+  ],
+  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 4s, 8 jumps.",
+   "The perimeter is 32 cm."
+  ],
+  "answer": "It has 8 sides. The perimeter is 32 cm."
+ },
+ "youdo-6": {
+  "goal": "We decide: how to draw an irregular quadrilateral on the grid.",
+  "steps": [
+   "Use a ruler. Draw straight lines on the grid.",
+   "Draw 4 sides of different lengths.",
+   "Close the shape: 4 sides, 4 vertices.",
+   "Check: the sides or angles are not all equal.",
+   "So the shape is an irregular quadrilateral."
+  ],
+  "why": "It has 4 straight sides that are not all equal, so it is irregular.",
+  "say": [
+   "Irregular means",
+   "sides or angles not all equal.",
+   "I draw 4 straight sides,",
+   "not all equal."
+  ],
+  "answer": "Any quadrilateral with sides or angles not all equal, for example 4 sides of different lengths.",
+  "note": "Open answer: any irregular quadrilateral is correct."
+ },
+ "youdo-7": {
+  "goal": "We decide: how to draw a shape with 4 equal sides that is not regular.",
+  "steps": [
+   "Use a ruler. Draw a side 5 squares across.",
+   "From each end, draw a line 3 right and 4 up.",
+   "Join the 2 top points: 5 squares across.",
+   "Check: 4 equal sides, but no right angles.",
+   "So it is a rhombus: equal sides, angles not equal."
+  ],
+  "why": "All 4 sides are 5 units long, but the angles are not right angles, so it is not regular.",
+  "say": [
+   "4 equal sides,",
+   "angles not 90°.",
+   "It is a rhombus."
+  ],
+  "answer": "A rhombus: 4 equal sides, but the angles are not 90°.",
+  "note": "Open answer: any rhombus that is not a square is correct; the steps follow the guide's 5-unit rhombus."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ },
+ "warm-3": {
+  "goal": "We find: 4,672 rounded to the nearest 100.",
+  "steps": [
+   "4,672 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,672 is after halfway.",
+   "4,672 is nearer 4,700 than 4,600.",
+   "So 4,672 rounds to 4,700."
+  ],
+  "why": "4,672 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,672 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,672 rounds to 4,700."
+  ],
+  "answer": "4,672 rounds to 4,700."
+ },
+ "pre-2": {
+  "goal": "We decide: is a 60° angle acute?",
+  "steps": [
+   "Acute is less than 90°.",
+   "60° is less than 90°.",
+   "So yes, a 60° angle is acute."
+  ],
+  "why": "An acute angle is less than 90°.",
+  "say": [
+   "Acute is less than 90°.",
+   "60 is less than 90.",
+   "Yes, it is acute."
+  ],
+  "answer": "Yes, a 60° angle is acute."
+ }
+}

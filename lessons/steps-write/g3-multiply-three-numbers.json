@@ -1,0 +1,279 @@
+{
+ "exit-0": {
+  "goal": "We find: 3 × 4 × 5. We circle the pair we multiply first.",
+  "steps": [
+   "Choose an easy pair: 4 × 5.",
+   "4 × 5 = 20.",
+   "Multiply by the third number: 20 × 3 = 60.",
+   "So 3 × 4 × 5 = 60."
+  ],
+  "why": "3 groups of 20 make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 3 = 60.",
+   "3 × 4 × 5 = 60."
+  ],
+  "answer": "3 × 4 × 5 = 60.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 2 × 7 × 4 = 4 × 7 × 2 true or false?",
+  "steps": [
+   "Look at the factors on each side: 2, 7 and 4.",
+   "They are the same factors in a new order.",
+   "The order does not change the product: 2 × 7 = 14, 14 × 4 = 56.",
+   "So it is true. Both are 56."
+  ],
+  "why": "4 × 7 = 28 and 28 × 2 = 56 too.",
+  "say": [
+   "Same factors.",
+   "Both are 56.",
+   "It is true."
+  ],
+  "answer": "True. Both are 56."
+ },
+ "ido-0": {
+  "goal": "We find: the multiplications for the arrays. 3 × 2 × 4.",
+  "steps": [
+   "Look at one array: 3 × 2 = 6.",
+   "Count the arrays: 4.",
+   "4 groups of 6: 6 × 4 = 24.",
+   "So 3 × 2 = 6, 6 × 4 = 24. 3 × 2 × 4 = 24."
+  ],
+  "why": "We multiply two first, then by the third.",
+  "say": [
+   "3 × 2 = 6.",
+   "6 × 4 = 24.",
+   "3 × 2 × 4 = 24."
+  ],
+  "answer": "3 × 2 = 6. 6 × 4 = 24. So 3 × 2 × 4 = 24."
+ },
+ "ido-2": {
+  "goal": "We find: 2 × 9 × 5. We find the easiest pair first.",
+  "steps": [
+   "Look for a pair that makes 10: 2 and 5.",
+   "2 × 5 = 10.",
+   "Then 10 × 9 = 90.",
+   "So 2 × 5 = 10 and 10 × 9 = 90."
+  ],
+  "why": "2 × 9 × 5 = 10 × 9 = 90.",
+  "say": [
+   "2 and 5 make 10.",
+   "10 × 9 = 90."
+  ],
+  "answer": "2 × 5 = 10. 10 × 9 = 90."
+ },
+ "pre-0": {
+  "goal": "We find: 5 × 6 and 6 × 5.",
+  "steps": [
+   "5 × 6: count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "6 × 5: count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "Same factors, same product.",
+   "So 5 × 6 = 30 and 6 × 5 = 30."
+  ],
+  "why": "The order of two factors does not change the product.",
+  "say": [
+   "5 × 6 = 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "5 × 6 = 30 and 6 × 5 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 3 rows of 4. 3 × 4 = ?",
+  "steps": [
+   "Count the rows: 3. There are 4 in each row.",
+   "Count in 4s, row by row: 4, 8, 12.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 rows of 4 make 12.",
+  "say": [
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "wedo-0": {
+  "goal": "We find: the multiplications for the arrays. 2 × 4 × 3.",
+  "steps": [
+   "Look at one array: 2 × 4 = 8.",
+   "Count the arrays: 3.",
+   "3 groups of 8: 8 × 3 = 24.",
+   "So 2 × 4 = 8 and 8 × 3 = 24."
+  ],
+  "why": "3 arrays of 8 make 24.",
+  "say": [
+   "2 × 4 = 8.",
+   "8 × 3 = 24."
+  ],
+  "answer": "2 × 4 = 8. 8 × 3 = 24."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 × 4 × 5. We find the easiest pair.",
+  "steps": [
+   "Look for a pair that makes 10: 2 and 5.",
+   "2 × 5 = 10.",
+   "Then 10 × 4 = 40.",
+   "So 2 × 5 = 10 and 10 × 4 = 40."
+  ],
+  "why": "2 × 4 × 5 = 10 × 4 = 40.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 × 4 = 40."
+  ],
+  "answer": "2 × 5 = 10. 10 × 4 = 40."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 12 × 4 = 2 × 6 × 4 true or false?",
+  "steps": [
+   "Look at 2 × 6. 2 × 6 = 12.",
+   "That means 2 × 6 × 4 is 12 × 4.",
+   "Both sides are 12 × 4 = 48.",
+   "So it is true. Circle True."
+  ],
+  "why": "2 × 6 = 12, so both sides are the same.",
+  "say": [
+   "2 × 6 = 12.",
+   "Both are 48.",
+   "It is true."
+  ],
+  "answer": "True. 2 × 6 = 12, so both sides are 12 × 4 = 48."
+ },
+ "wedo-3": {
+  "goal": "We find: the eggs in 4 boxes. Each box has 2 rows of 3.",
+  "steps": [
+   "Eggs in 1 box: 2 × 3 = 6.",
+   "Count the boxes: 4.",
+   "4 boxes of 6: count in 6s, 4 times: 6, 12, 18, 24.",
+   "So 6 × 4 = 24. There are 24 eggs."
+  ],
+  "why": "2 × 3 × 4 = 24.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 4 = 24.",
+   "There are 24 eggs."
+  ],
+  "answer": "2 × 3 = 6. 6 × 4 = 24 eggs."
+ },
+ "youdo-0": {
+  "goal": "We find: the multiplications for the arrays. 2 × 5 × 2.",
+  "steps": [
+   "Look at one array: 2 × 5 = 10.",
+   "Count the arrays: 2.",
+   "2 groups of 10: 10 × 2 = 20.",
+   "So 2 × 5 = 10 and 10 × 2 = 20."
+  ],
+  "why": "2 arrays of 10 make 20.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 × 2 = 20."
+  ],
+  "answer": "2 × 5 = 10. 10 × 2 = 20."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 × 3 × 6 = ?",
+  "steps": [
+   "Multiply two first: 2 × 3 = 6.",
+   "Then 6 × 6: count in 6s, 6 times: 6, 12, 18, 24, 30, 36.",
+   "So 2 × 3 × 6 = 36."
+  ],
+  "why": "2 × 3 = 6 and 6 × 6 = 36.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 6 = 36."
+  ],
+  "answer": "2 × 3 × 6 = 36."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × 5 × 7.",
+  "steps": [
+   "2 × 5 = 10.",
+   "Then 10 × 7 = 70.",
+   "So 2 × 5 = 10 and 10 × 7 = 70."
+  ],
+  "why": "Making 10 first is easy: 10 × 7 = 70.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 × 7 = 70."
+  ],
+  "answer": "2 × 5 = 10. 10 × 7 = 70."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 × 6 × 10 = ?",
+  "steps": [
+   "Do 3 × 6 first: 6, 12, 18. 3 × 6 = 18.",
+   "Then 18 × 10: the digits move one place to the left.",
+   "18 × 10 = 180.",
+   "So 3 × 6 × 10 = 180."
+  ],
+  "why": "3 × 6 = 18 and 18 tens is 180.",
+  "say": [
+   "3 × 6 = 18.",
+   "18 × 10 = 180."
+  ],
+  "answer": "3 × 6 × 10 = 180."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 7 × 8 = 7 × 4 × 2 true or false?",
+  "steps": [
+   "Look at 4 × 2. 4 × 2 = 8.",
+   "That means 7 × 4 × 2 is 7 × 8.",
+   "Both sides are 7 × 8 = 56.",
+   "So it is true. Circle True."
+  ],
+  "why": "4 × 2 = 8, so both sides are the same.",
+  "say": [
+   "4 × 2 = 8.",
+   "Both are 56.",
+   "It is true."
+  ],
+  "answer": "True. 4 × 2 = 8."
+ },
+ "youdo-6": {
+  "goal": "We find: the books. 3 bookcases, 4 shelves each, 5 books on each shelf.",
+  "steps": [
+   "Books in 1 bookcase: 4 × 5 = 20.",
+   "Count the bookcases: 3.",
+   "3 bookcases of 20: 20 × 3 = 60.",
+   "So 3 × 4 × 5 = 60 books."
+  ],
+  "why": "4 × 5 = 20 books in a bookcase, and 3 bookcases make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 3 = 60.",
+   "There are 60 books."
+  ],
+  "answer": "There are 60 books."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:35."
+  ],
+  "why": "The long hand shows 35 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 4:35."
+  ],
+  "answer": "The time is 4:35."
+ },
+ "warm-1": {
+  "goal": "We find: 2 sevenths + 3 sevenths.",
+  "steps": [
+   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 3 = 5: 2 sevenths + 3 sevenths = 5 sevenths."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "5 sevenths"
+ }
+}

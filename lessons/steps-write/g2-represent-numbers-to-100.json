@@ -1,0 +1,126 @@
+{
+ "warm-1": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Count in 2s. Each step adds 2.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Each step adds 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-3": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each step adds 5.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Each step adds 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 4: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 make 10. They fill the ten frame.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: 15 − 5 = ?",
+  "steps": [
+   "15 is 10 and 5.",
+   "Think 5 − 5 = 0.",
+   "Only the 10 is left.",
+   "So 15 − 5 = 10."
+  ],
+  "why": "The 10 stays. 5 − 5 = 0. Check: 10 + 5 = 15.",
+  "say": [
+   "15 is 10 and 5.",
+   "5 − 5 = 0.",
+   "15 − 5 = 10."
+  ],
+  "answer": "15 − 5 = 10."
+ },
+ "youdo-0": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on the cubes from 50.",
+   "So 5 tens is 50. 6 more ones: 56."
+  ],
+  "why": "5 tens is 50. 6 more ones make 56.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 6 ones is 56."
+  ],
+  "answer": "5 tens and 6 ones is 56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: 10 ones = ? ten.",
+  "steps": [
+   "Count 10 ones.",
+   "Ring the 10 ones.",
+   "Exchange them for a ten. Count the rings.",
+   "So 10 ones = 1 ten."
+  ],
+  "why": "10 ones make 1 ten. We exchange 10 ones for 1 ten.",
+  "say": [
+   "Count 10 ones.",
+   "Exchange them for a ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "10 ones = 1 ten."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten and 4 ones = ? cubes.",
+  "steps": [
+   "1 ten is 10 cubes.",
+   "Count on 4 cubes from 10.",
+   "So there are 14 cubes."
+  ],
+  "why": "1 ten is 10 cubes. 4 more cubes make 14.",
+  "say": [
+   "1 ten is 10.",
+   "Count on 4 more.",
+   "There are 14 cubes."
+  ],
+  "answer": "There are 14 cubes."
+ },
+ "ido-1": {
+  "goal": "We find: ? tens and ? ones. The number is ?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the rods in 10s. Then count on the cubes.",
+   "So there are 4 tens and 2 ones. The number is 42."
+  ],
+  "why": "4 tens is 40. 2 more ones make 42.",
+  "say": [
+   "Count the rods in 10s.",
+   "Then count on the cubes.",
+   "4 tens and 2 ones is 42."
+  ],
+  "answer": "There are 4 tens and 2 ones. The number is 42.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

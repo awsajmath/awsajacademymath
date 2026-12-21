@@ -4,7 +4,7 @@ answers, true or false and its Guide D teaching guide (Curriculum Hub). Name 6 s
 cone, pyramid) from real objects first, then from pictures: “This is a ___ because it has ___.” Cube or cuboid: are
 all the faces squares? A shape turned or a different color keeps its name. Name only: no counting faces, edges or
 vertices. Solids redrawn with defs/_g1_shapes.solid(). Test formats practised (CCSS K.G.A.3 test item): color the
-flat (2-D) shapes blue and the solid (3-D) shapes red; Yes / No (Tiny's cube); circle all. Year build yb58."""
+flat (2-D) shapes blue and the solid (3-D) shapes red; Yes / No (Rania's cube); circle all. Year build yb58."""
 from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, wq, Wm, calc, choices, row3, mixrow, named, match3, solid)
 from defs._yb40 import stack_v
 from defs._yb38 import glasses
@@ -77,7 +77,7 @@ L = dict(
              a="A and C"),
         dict(stars=2, prompt="Draw a line to match.", svg=match3([("cube", "blue"), ("cone", "purple"), ("sphere", "red")], ["hat", "dice", "ball"], size=80),
              a="cube to dice, cone to hat, sphere to ball"),
-        dict(stars=3, prompt="Tiny says: “This is a cube.” Is Tiny right? Circle.", svg=solid("cuboid", 150, "blue", pad=6), work=YN,
+        dict(stars=3, prompt="Rania says: “This is a cube.” Is Rania right? Circle.", svg=solid("cuboid", 150, "blue", pad=6), work=YN,
              a="No. It is a cuboid: not all the faces are squares."),
         dict(stars=3, prompt="It rolls. It has 2 flat faces. Circle it.", svg=row3([("sphere", "pink"), ("cylinder", "pink"), ("cube", "pink")], size=90),
              a="B, the cylinder"),
@@ -177,8 +177,8 @@ attach(L, {
         N("In this problem we match shapes to objects.", "A dice is a cube, a party hat is a cone, a ball is a sphere.", ["Name each shape.", "Find its object.", "Draw a line."],
           "Frame: “The ___ is like a ___.”", "Use real objects.", "Matching the cone to the dice. Response: “Does a dice have a point?”",
           tell="“Name the shape first.”", tools=SH3("cube", "cone", "sphere")),
-        N("In this problem we check Tiny.", "Not all the faces are squares, so it is a cuboid, not a cube.", ["Look at the faces.", "Some are long: No."],
-          "Frame: “Tiny is wrong. It is a ___.”", "Hold a box and a dice.", "Circling Yes. Response: “Are all the faces squares?”",
+        N("In this problem we check Rania.", "Not all the faces are squares, so it is a cuboid, not a cube.", ["Look at the faces.", "Some are long: No."],
+          "Frame: “Rania is wrong. It is a ___.”", "Hold a box and a dice.", "Circling Yes. Response: “Are all the faces squares?”",
           tell="“Check the faces.”", reveals="Cube or cuboid. Skip if overloaded.", tools=SH3("cuboid", "cube")),
         N("In this problem we use 2 clues.", "It rolls (a curved surface) and has 2 flat faces: a cylinder.", ["Which ones roll? A and B.", "Which has 2 flat faces? B."],
           "Frame: “It is a ___ because ___.”", "Roll real shapes; count flat faces by touch.", "Circling the sphere. Response: “Does a sphere have flat faces?”",
@@ -261,7 +261,7 @@ y = [find("cube", ["cube", "cylinder", "cone"], True), find("cone", ["pyramid", 
      cc("cuboid"),
      _S(["Roll a sphere, a cylinder and a cube.", "The sphere and the cylinder roll. Which one has 2 flat faces? Stand it up: the cylinder."],
         ["Look for 2 flat circle faces at the ends: the cylinder."], "“A cylinder rolls on its curved surface and stands on its 2 flat faces.”", [T3("sphere", "cylinder", "cube")])]
-y[6]["say"] = "“Tiny is not right. A cube has all square faces. This one has long faces, so it is a cuboid.”"
+y[6]["say"] = "“Rania is not right. A cube has all square faces. This one has long faces, so it is a cuboid.”"
 for p, s in zip(L["youdo"], y): _set(p, support=s, tools=s["tools"])
 for p, s in zip(L["exit"], [find("cylinder", ["cube", "cylinder", "cone"]), cc("cuboid")]): _set(p, support=s, tools=s["tools"])
 
@@ -381,7 +381,7 @@ set_nopencil(L, {
         dict(mode='sort', prompt='Move each one to its group.', groups={'blue': ['A', 'C', 'E'], 'red': ['B', 'D', 'F']}, correct_when='Sorts them: blue: A, C, E (flat) · red: B, D, F (solid)', tool={'k': 'sorter', 'items': ['square', 'cone', 'hexagon', 'triangular prism', 'triangle', 'cuboid'], 'groups': ['flat', 'solid']}),
         dict(mode='point', prompt='Point to all the pyramids.', correct_when='Points to A and C', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cone', 'cube'], 'show': ['faces']}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['cube', 'dice'], ['cone', 'hat'], ['sphere', 'ball']], correct_when='Moves or points each one to its match: cube to dice; cone to hat; sphere to ball', tool={'k': 'shapes3d', 'shapes': ['cube', 'cone', 'sphere'], 'show': ['faces']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. It is a cuboid: not all the faces are squares.', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid'], 'show': ['faces']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rania right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. It is a cuboid: not all the faces are squares.', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid'], 'show': ['faces']}),
         dict(mode='point', prompt='Point to the answer.', at=2, correct_when='Points to B, the cylinder', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cylinder', 'cube'], 'show': ['faces']}),
     ],
     "exit": [

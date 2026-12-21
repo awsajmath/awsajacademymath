@@ -1,0 +1,360 @@
+{
+ "pre-0": {
+  "goal": "We find: 15, 16, 17, ?",
+  "steps": [
+   "Each number is 1 more.",
+   "Start at 17. Jump +1.",
+   "17 + 1 = 18.",
+   "So 15, 16, 17, 18."
+  ],
+  "why": "18 is 1 more than 17.",
+  "say": [
+   "Count on: 1 more each time.",
+   "15, 16, 17, 18."
+  ],
+  "answer": "The next number is 18."
+ },
+ "pre-1": {
+  "goal": "We find: what comes after 19?",
+  "steps": [
+   "After means 1 more.",
+   "Start at 19. Jump +1.",
+   "19 + 1 = 20.",
+   "So 20 comes after 19."
+  ],
+  "why": "1 more than 19 makes 2 full tens: 20.",
+  "say": [
+   "After is 1 more.",
+   "10 ones make a new ten.",
+   "After 19 comes 20."
+  ],
+  "answer": "20 comes after 19."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers on the track, and the number after 20.",
+  "steps": [
+   "Read the track: 18, 19, 20.",
+   "Each box is 1 more. Jump +1.",
+   "1 more than 20 is 21.",
+   "Keep going: 22, 23.",
+   "So the boxes are 21, 22, 23. After 20 is 21."
+  ],
+  "why": "Each box is 1 more. 1 more than 20 is 21.",
+  "say": [
+   "10 ones make a new ten.",
+   "Then the ones start again.",
+   "After 20 comes 21."
+  ],
+  "answer": "The missing numbers are 21, 22 and 23, and after 20 is 21."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers on the track, and the number before 30.",
+  "steps": [
+   "Read the track: 32, 31. It counts back.",
+   "Each box is 1 less. Jump −1.",
+   "1 less than 31 is 30.",
+   "Keep going: 29, 28, 27.",
+   "So the boxes are 30, 29, 28, 27. Before 30 is 29."
+  ],
+  "why": "Counting back, each box is 1 less. 1 less than 30 is 29.",
+  "say": [
+   "Backwards is 1 less each time.",
+   "30 is 3 tens.",
+   "Before 30 comes 29."
+  ],
+  "answer": "The missing numbers are 30, 29, 28 and 27, and before 30 is 29."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing number on the track.",
+  "steps": [
+   "Read the track: 38, 39, 40, 41.",
+   "Each box is 1 more. Jump +1.",
+   "1 more than 41 is 42.",
+   "So the missing number is 42."
+  ],
+  "why": "42 comes right after 41.",
+  "say": [
+   "1 more each time.",
+   "After 39, a new ten.",
+   "38, 39, 40, 41, 42."
+  ],
+  "answer": "The missing number is 42."
+ },
+ "wedo-1": {
+  "goal": "We decide: which numbers does Dawood say?",
+  "steps": [
+   "Dawood starts at 24 and stops at 40.",
+   "49 is after 40. Dawood does not say it.",
+   "29 is between 24 and 40. Dawood says it.",
+   "19 is before 24. Dawood does not say it.",
+   "39 is between 24 and 40. Dawood says it.",
+   "So Dawood says 29 and 39. Circle them."
+  ],
+  "why": "29 and 39 are between 24 and 40. 49 and 19 are not.",
+  "say": [
+   "Dawood starts at 24.",
+   "Dawood stops at 40.",
+   "Dawood says 29 and 39."
+  ],
+  "answer": "Dawood says 29 and 39."
+ },
+ "wedo-2": {
+  "goal": "We decide: which number is forty-one?",
+  "steps": [
+   "Forty means 4 tens.",
+   "Forty-one is 4 tens and 1 one: 41.",
+   "14 is 1 ten and 4 ones. It is fourteen.",
+   "40 is 4 tens and no ones. It is forty.",
+   "So forty-one is 41. Circle 41."
+  ],
+  "why": "Forty-one has 4 tens and 1 one, and that is 41.",
+  "say": [
+   "Forty means 4 tens.",
+   "Forty-one is 4 tens and 1 one.",
+   "Forty-one is 41."
+  ],
+  "answer": "Forty-one is 41."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Find the numbers we know: 19, 20, 21.",
+   "Left is 1 less. Count back from 19: 18, 17, 16, 15.",
+   "Right is 1 more. Count on from 21: 22, 23, 24.",
+   "So the gaps are 15, 16, 17, 18 and 22, 23, 24."
+  ],
+  "why": "Each box is 1 more than the box on its left.",
+  "say": [
+   "I start from the numbers I know.",
+   "Left is 1 less.",
+   "Right is 1 more."
+  ],
+  "answer": "The missing numbers are 15, 16, 17, 18 and 22, 23, 24."
+ },
+ "wedo-4": {
+  "goal": "We find: what mistake does Rami make?",
+  "steps": [
+   "Rami counts back: 43, 42, 41, 40.",
+   "Counting back is 1 less each time.",
+   "After 40, Rami says 41. That is 1 more.",
+   "Rami turns around and counts forwards.",
+   "1 less than 40 is 39.",
+   "So Rami turns around at 40. Counting back, after 40 comes 39."
+  ],
+  "why": "Counting back, the numbers get smaller. 1 less than 40 is 39.",
+  "say": [
+   "I keep going the same way.",
+   "Counting back, 40 then 39."
+  ],
+  "answer": "Rami turns around at 40. Counting back, after 40 comes 39."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 26, 27.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 28, 29.",
+   "After 29 comes a new ten: 30. Then 31.",
+   "So the boxes are 28, 29, 30, 31."
+  ],
+  "why": "Each box is 1 more. 1 more than 29 is 30.",
+  "say": [
+   "I count forwards past 30.",
+   "After 29 comes a new ten.",
+   "28, 29, 30, 31."
+  ],
+  "answer": "The missing numbers are 28, 29, 30 and 31."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 38, 39.",
+   "Each box is 1 more. Jump +1.",
+   "After 39 comes a new ten: 40. Then 41.",
+   "Check: 1 more than 41 is 42.",
+   "So the boxes are 40 and 41."
+  ],
+  "why": "1 more than 39 is 40, and 1 more than 40 is 41.",
+  "say": [
+   "1 more each time.",
+   "A new ten starts.",
+   "38, 39, 40, 41, 42."
+  ],
+  "answer": "The missing numbers are 40 and 41."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 45, 46.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 47, 48, 49.",
+   "Check: 1 more than 49 is 50.",
+   "So the boxes are 47, 48, 49."
+  ],
+  "why": "Each box is 1 more: 46, 47, 48, 49, 50.",
+  "say": [
+   "1 more each time.",
+   "45, 46, 47, 48, 49, 50."
+  ],
+  "answer": "The missing numbers are 47, 48 and 49."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 33, 34.",
+   "Each box is 1 more. Jump +1.",
+   "Count on: 35, 36, 37, 38.",
+   "So the boxes are 35, 36, 37, 38."
+  ],
+  "why": "Each box is 1 more than the box before.",
+  "say": [
+   "1 more each time.",
+   "33, 34, 35, 36, 37, 38."
+  ],
+  "answer": "The missing numbers are 35, 36, 37 and 38."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 28, 27. It counts back.",
+   "Each box is 1 less. Jump −1.",
+   "Count back: 26, 25, 24, 23.",
+   "So the boxes are 26, 25, 24, 23."
+  ],
+  "why": "Counting back, each box is 1 less than the box before.",
+  "say": [
+   "Backwards is 1 less each time.",
+   "28, 27, 26, 25, 24, 23."
+  ],
+  "answer": "The missing numbers are 26, 25, 24 and 23."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 41, 42, 43. It counts on.",
+   "The first box is before 41: 1 less.",
+   "1 less than 41 is 40.",
+   "After 43, each box is 1 more: 44, 45.",
+   "So the boxes are 40, then 44 and 45."
+  ],
+  "why": "40 is 1 less than 41. 44 and 45 come after 43.",
+  "say": [
+   "Before is 1 less.",
+   "After is 1 more.",
+   "40, 41, 42, 43, 44, 45."
+  ],
+  "answer": "The missing numbers are 40, then 44 and 45."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read the track: 36, 35, 34. It counts back.",
+   "The box before 36 is 1 more: 37.",
+   "After 34, each box is 1 less.",
+   "Count back: 33, 32.",
+   "So the boxes are 37, then 33 and 32."
+  ],
+  "why": "The track goes down 1 each box: 37, 36, 35, 34, 33, 32.",
+  "say": [
+   "The track counts back.",
+   "Left is 1 more.",
+   "Right is 1 less."
+  ],
+  "answer": "The missing numbers are 37, then 33 and 32."
+ },
+ "youdo-6": {
+  "goal": "We find: the number before 31, after 47 and after 39.",
+  "steps": [
+   "Before is 1 less. After is 1 more.",
+   "Before 31: jump −1 to 30.",
+   "After 47: jump +1 to 48.",
+   "After 39: jump +1 to a new ten, 40.",
+   "So 30 is before 31, 48 is after 47, 40 is after 39."
+  ],
+  "why": "30 is 1 less than 31. 48 and 40 are 1 more than 47 and 39.",
+  "say": [
+   "Before is 1 less.",
+   "After is 1 more."
+  ],
+  "answer": "Before 31 is 30, after 47 is 48, and after 39 is 40."
+ },
+ "youdo-7": {
+  "goal": "We find: the missing numbers on the backwards track.",
+  "steps": [
+   "Read the track: 24, 23. It counts back.",
+   "Going left, each box is 1 more: 25, 26, 27.",
+   "Going right, each box is 1 less: 22, 21, 20.",
+   "Read it all: 27, 26, 25, 24, 23, 22, 21, 20.",
+   "So the boxes are 27, 26, 25 and 22, 21, 20."
+  ],
+  "why": "Each box is 1 less than the box on its left.",
+  "say": [
+   "The track counts back.",
+   "Left is 1 more.",
+   "Right is 1 less."
+  ],
+  "answer": "The missing numbers are 27, 26, 25 and 22, 21, 20."
+ },
+ "youdo-8": {
+  "goal": "We decide: do Mariam and Yousef both say 29?",
+  "steps": [
+   "Find 21, 29 and 36 on a number track.",
+   "29 is between 21 and 36.",
+   "Mariam counts on from 21 to 36. Mariam passes 29: Yes.",
+   "Yousef counts back from 36 to 21. Yousef passes 29: Yes.",
+   "So Mariam says 29: Yes. Yousef says 29: Yes."
+  ],
+  "why": "29 is between 21 and 36, so both counts pass it.",
+  "say": [
+   "Forwards or backwards,",
+   "the numbers are the same.",
+   "Both say 29."
+  ],
+  "answer": "Yes and yes: Mariam and Yousef both say 29."
+ },
+ "exit-1": {
+  "goal": "We find: the number before 44 and the number after 32.",
+  "steps": [
+   "Before is 1 less. After is 1 more.",
+   "Before 44: jump −1 to 43.",
+   "After 32: jump +1 to 33.",
+   "So before 44 is 43, and after 32 is 33."
+  ],
+  "why": "43 is 1 less than 44. 33 is 1 more than 32.",
+  "say": [
+   "Before is 1 less.",
+   "After is 1 more."
+  ],
+  "answer": "Before 44 is 43, and after 32 is 33."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 9 apples."
+  ],
+  "answer": "There are 9 apples."
+ },
+ "warm-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 1st tower reaches higher.",
+   "So circle the 1st tower. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller. It has 6 cubes.",
+  "say": [
+   "Same base line.",
+   "The higher tower is taller."
+  ],
+  "answer": "The 1st tower is taller."
+ }
+}

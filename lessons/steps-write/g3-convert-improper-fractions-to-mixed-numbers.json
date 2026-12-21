@@ -1,0 +1,50 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 503 − 278 = .",
+  "steps": [
+   "Write 503 over 278, ones under ones.",
+   "Ones: 3 is less than 8, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 13 ones. Ones: 13 − 8 = 5.",
+   "Tens: 9 − 7 = 2. Hundreds: 4 − 2 = 2.",
+   "So 503 − 278 = 225."
+  ],
+  "why": "A 0 has nothing to give, so we exchange from the next place that has some; the value stays the same.",
+  "say": [
+   "Ones under ones.",
+   "A 0? Exchange from the next place.",
+   "503 − 278 = 225."
+  ],
+  "answer": "503 − 278 = 225."
+ },
+ "warm-0": {
+  "goal": "We find: QR 10 + QR 5 + QR 5 = ?",
+  "steps": [
+   "Start at QR 10, the biggest amount.",
+   "Count on QR 5: QR 15.",
+   "So QR 15 + QR 5 = QR 20."
+  ],
+  "why": "We start with the biggest note, then count on the rest.",
+  "say": [
+   "Start with QR 10.",
+   "Count on 5, then 5.",
+   "QR 20."
+  ],
+  "answer": "QR 20"
+ }
+}

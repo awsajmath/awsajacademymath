@@ -1,0 +1,255 @@
+{
+ "youdo-6": {
+  "goal": "We find: x, the 2 equal angles of the kite.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the 2 known angles: 104 + 68 = 172.",
+   "Find what is left: 360 − 172 = 188.",
+   "The 2 x angles are equal: 188 ÷ 2 = 94.",
+   "So x is 94°."
+  ],
+  "why": "104 + 68 + 94 + 94 = 360, so x = 94° fits the kite.",
+  "say": [
+   "Same letter means same size.",
+   "360 − 172 = 188.",
+   "188 ÷ 2 = 94.",
+   "x is 94°."
+  ],
+  "answer": "x is 94°."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 8 = ?",
+  "steps": [
+   "Count in 8s, 12 times: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96.",
+   "That is 12 jumps.",
+   "So 12 × 8 = 96."
+  ],
+  "why": "12 jumps of 8 land on 96.",
+  "say": [
+   "Count in 8s, 12 times.",
+   "12 × 8 = 96."
+  ],
+  "answer": "12 × 8 = 96."
+ },
+ "exit-0": {
+  "goal": "We find: angle a in the quadrilateral.",
+  "steps": [
+   "156°, 64°, 43° and a are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 156° + 64° + 43° = 263°.",
+   "Take 263° from 360°.",
+   "So 360° − 263° = 97°. a = 97°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "156° + 64° + 43° = 263°.",
+   "360° − 263° = 97°."
+  ],
+  "answer": "a = 97°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "90°, 90°, 130° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 90° + 130° = 310°.",
+   "Take 310° from 360°.",
+   "So 360° − 310° = 50°. x = 50°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "90° + 90° + 130° = 310°.",
+   "360° − 310° = 50°."
+  ],
+  "answer": "x = 50°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "90°, 90°, 105° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 90° + 105° = 285°.",
+   "Take 285° from 360°.",
+   "So 360° − 285° = 75°. x = 75°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "90° + 90° + 105° = 285°.",
+   "360° − 285° = 75°."
+  ],
+  "answer": "x = 75°."
+ },
+ "pre-1": {
+  "goal": "We find: angle x.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 70° + 50° = 120°.",
+   "Take 120° from 180°.",
+   "So 180° − 120° = 60°. x = 60°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°. Take away the angles you know.",
+  "say": [
+   "Angles in a triangle make 180°.",
+   "180° − 120° = 60°."
+  ],
+  "answer": "x = 60°."
+ },
+ "wedo-0": {
+  "goal": "We find: angle y in the quadrilateral.",
+  "steps": [
+   "87°, 113°, 91° and y are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 87° + 113° + 91° = 291°.",
+   "Take 291° from 360°.",
+   "So 360° − 291° = 69°. y = 69°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "87° + 113° + 91° = 291°.",
+   "360° − 291° = 69°."
+  ],
+  "answer": "y = 69°."
+ },
+ "wedo-1": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "80°, 100°, 100° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 80° + 100° + 100° = 280°.",
+   "Take 280° from 360°.",
+   "So 360° − 280° = 80°. x = 80°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: x is opposite 80°. Opposite angles in a parallelogram are equal.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "80° + 100° + 100° = 280°.",
+   "360° − 280° = 80°."
+  ],
+  "answer": "x = 80°."
+ },
+ "youdo-0": {
+  "goal": "We find: angle a in the quadrilateral.",
+  "steps": [
+   "90°, 63°, 90° and a are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 63° + 90° = 243°.",
+   "Take 243° from 360°.",
+   "So 360° − 243° = 117°. a = 117°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "90° + 63° + 90° = 243°.",
+   "360° − 243° = 117°."
+  ],
+  "answer": "a = 117°."
+ },
+ "youdo-1": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "70°, 110°, 80° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 70° + 110° + 80° = 260°.",
+   "Take 260° from 360°.",
+   "So 360° − 260° = 100°. x = 100°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "70° + 110° + 80° = 260°.",
+   "360° − 260° = 100°."
+  ],
+  "answer": "x = 100°."
+ },
+ "youdo-2": {
+  "goal": "We find: angle b in the quadrilateral.",
+  "steps": [
+   "57°, 123°, 123° and b are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 57° + 123° + 123° = 303°.",
+   "Take 303° from 360°.",
+   "So 360° − 303° = 57°. b = 57°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "57° + 123° + 123° = 303°.",
+   "360° − 303° = 57°."
+  ],
+  "answer": "b = 57°."
+ },
+ "youdo-3": {
+  "goal": "We find: angle c in the quadrilateral.",
+  "steps": [
+   "45°, 135°, 135° and c are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 45° + 135° + 135° = 315°.",
+   "Take 315° from 360°.",
+   "So 360° − 315° = 45°. c = 45°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: c is opposite 45°. Opposite angles in a parallelogram are equal.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "45° + 135° + 135° = 315°.",
+   "360° − 315° = 45°."
+  ],
+  "answer": "c = 45°."
+ },
+ "youdo-5": {
+  "goal": "We find: angle x in the quadrilateral.",
+  "steps": [
+   "85°, 95°, 120° and x are the 4 angles of a quadrilateral.",
+   "The angles in a quadrilateral add to 360°.",
+   "Add the angles you know: 85° + 95° + 120° = 300°.",
+   "Take 300° from 360°.",
+   "So 360° − 300° = 60°. x = 60°."
+  ],
+  "why": "The 4 angles of a quadrilateral add to 360°. Check: all the angles add to 360°.",
+  "say": [
+   "Angles in a quadrilateral make 360°.",
+   "85° + 95° + 120° = 300°.",
+   "360° − 300° = 60°."
+  ],
+  "answer": "x = 60°."
+ },
+ "pre-2": {
+  "goal": "We find: 360 − 285 = .",
+  "steps": [
+   "Write 360 over 285, ones under ones.",
+   "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",
+   "Tens: 6 is now 5. 5 is less than 8.",
+   "Exchange 1 hundred: 15 − 8 = 7.",
+   "Hundreds: 3 is now 2. 2 − 2 = 0.",
+   "So 360 − 285 = 75."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "360 − 285 = 75."
+  ],
+  "answer": "360 − 285 = 75."
+ },
+ "warm-2": {
+  "goal": "We find: the volume of 5 cm × 3 cm × 2 cm.",
+  "steps": [
+   "1 layer: 5 × 3 = 15 cubes.",
+   "There are 2 layers.",
+   "15 × 2 = 30.",
+   "So the volume is 30 cm³."
+  ],
+  "why": "Volume counts the cubes: 1 layer, times the number of layers.",
+  "say": [
+   "1 layer, times the layers.",
+   "5 × 3 = 15.",
+   "15 × 2 = 30 cm³."
+  ],
+  "answer": "The volume is 30 cm³."
+ }
+}

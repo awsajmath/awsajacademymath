@@ -13,8 +13,8 @@
   "52f9fdd25a": "Smaller: 4 + 7 and 4 + 9 first. Ask, what is the same? Then 14 + 7 and 14 + 9.",
   "63e1e2f206": "Give the first step: 5 + 4 = 9 is written. Student finds 6 + 3, then compares.",
   "329e81a6c3": "Fewer: do 9 − 3 = 6 only. Then 9 − 4, and compare 6 and 5.",
-  "32a477ed20": "Smaller: 5 − 1 and 5 − 2 first. Ask, which leaves more? Then 45 − 11 and 45 − 24.",
-  "d562ca6b2f": "Give the first step: 14 − 5 = 9 is written. Student finds 14 + 5, then says yes or no.",
+  "08b933c3d4": "Smaller: 5 − 1 and 5 − 2 first. Ask, which leaves more? Then 45 − 11 and 45 − 24.",
+  "06d3290bf1": "Give the first step: 14 − 5 = 9 is written. Student finds 14 + 5, then says yes or no.",
   "15f9435bca": "Give the first step: 4 + 3 = 7 is written. Student finds 4 + 5, then compares.",
   "a46ade39f6": "Smaller: 7 + 2 and 4 + 2 first. Ask, what is the same? Then 7 + 22 and 4 + 22.",
   "1d43487442": "Give the first step: 12 + 6 = 18 is written. Student compares 17 and 18.",
@@ -26,6 +26,6 @@
   "b774a42148": "Smaller: 5 − 1 and 5 − 2 first. Ask, which leaves more? Then 20 − 5 and 20 − 6.",
   "a6ba984ceb": "Give the first step: 10 + 5 = 15 is written. Student compares 16 and 15.",
   "394e8bf168": "Give the first step: 20 − 7 = 13 is written. Student finds 8 + 5, then says true or false.",
-  "33da7da2e6": "Smaller: 5 + 7 and 5 + 6 first. Ask, what is the same? Then 65 + 17 and 65 + 16."
+  "695ecee12f": "Smaller: 5 + 7 and 5 + 6 first. Ask, what is the same? Then 65 + 17 and 65 + 16."
  }
 }

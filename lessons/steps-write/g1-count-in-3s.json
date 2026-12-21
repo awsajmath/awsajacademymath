@@ -1,0 +1,401 @@
+{
+ "ido-0": {
+  "goal": "We find: the next 2 numbers. Count the cubes in 3s.",
+  "steps": [
+   "Each tower has 3 more cubes.",
+   "Count the towers in 3s: 3, 6, 9, 12, 15.",
+   "Jump +3: 15 + 3 = 18.",
+   "Jump +3: 18 + 3 = 21.",
+   "So the next numbers are 18 and 21."
+  ],
+  "why": "Each tower is 3 more. 15, then 18, then 21.",
+  "say": [
+   "Each tower is 3 more.",
+   "Count in 3s.",
+   "3, 6, 9, 12, 15, 18, 21."
+  ],
+  "answer": "The next numbers are 18 and 21."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers. Count in 3s on the number line.",
+  "steps": [
+   "Start at 0. Each jump is +3.",
+   "Jump to 3, then to 6.",
+   "6 + 3 = 9.",
+   "Jump +3 to 12, then to 15.",
+   "So the missing numbers are 9, 12 and 15."
+  ],
+  "why": "Each jump is 3, so each number is 3 more.",
+  "say": [
+   "Each jump is 3.",
+   "Count in 3s: add 3 each time.",
+   "0, 3, 6, 9, 12, 15."
+  ],
+  "answer": "The missing numbers are 9, 12 and 15."
+ },
+ "ido-2": {
+  "goal": "We find: the next 3 numbers. Count in 3s: 30, 33, 36, ?, ?, ?",
+  "steps": [
+   "Start at 36. Each jump is +3.",
+   "Count on 3: 37, 38, 39.",
+   "Count on 3: 40, 41, 42.",
+   "Count on 3: 43, 44, 45.",
+   "So the next numbers are 39, 42 and 45."
+  ],
+  "why": "36 + 3 = 39. 39 + 3 = 42. 42 + 3 = 45.",
+  "say": [
+   "Count in 3s: add 3 each time.",
+   "30, 33, 36, 39, 42, 45."
+  ],
+  "answer": "The next numbers are 39, 42 and 45."
+ },
+ "wedo-0": {
+  "goal": "We find: the last number. Count the cubes in 3s.",
+  "steps": [
+   "Each tower has 3 more cubes.",
+   "The towers are counted: 3, 6, 9, 12, 15.",
+   "The last tower is 3 more. Count on 3: 16, 17, 18.",
+   "So the last number is 18."
+  ],
+  "why": "15 + 3 = 18.",
+  "say": [
+   "Each tower is 3 more.",
+   "The last tower is 3 more.",
+   "3, 6, 9, 12, 15, 18."
+  ],
+  "answer": "The last number is 18."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. Count in 3s: 3, 6, ?, ... 27",
+  "steps": [
+   "Start at 3, then 6. Each jump is +3.",
+   "6 + 3 = 9. 9 + 3 = 12.",
+   "Keep jumping +3: 15, 18, 21, 24.",
+   "Check: 24 + 3 = 27.",
+   "So the missing numbers are 9, 12, 15, 18, 21 and 24."
+  ],
+  "why": "Each number is 3 more. 24 + 3 = 27, the last number.",
+  "say": [
+   "Count in 3s: add 3 each time.",
+   "3, 6, 9, 12, 15,",
+   "18, 21, 24, 27."
+  ],
+  "answer": "The missing numbers are 9, 12, 15, 18, 21 and 24."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers. Count back in 3s: 39, 36, ?, ... 15",
+  "steps": [
+   "Start at 39, then 36. Each jump is −3.",
+   "36 − 3 = 33. 33 − 3 = 30.",
+   "Keep jumping −3: 27, 24, 21, 18.",
+   "Check: 18 − 3 = 15.",
+   "So the missing numbers are 33, 30, 27, 24, 21 and 18."
+  ],
+  "why": "Each number is 3 less. 18 − 3 = 15, the last number.",
+  "say": [
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "39, 36, 33, 30, 27,",
+   "24, 21, 18, 15."
+  ],
+  "answer": "The missing numbers are 33, 30, 27, 24, 21 and 18."
+ },
+ "wedo-3": {
+  "goal": "We find: the number Dalal misses in the 3s count.",
+  "steps": [
+   "Count in 3s. Touch each colored number.",
+   "3, 6, 9, 12, 15 are colored.",
+   "15 + 3 = 18. 18 is not colored.",
+   "So Dalal misses 18."
+  ],
+  "why": "18 is in the 3s count, but it is not colored.",
+  "say": [
+   "Count in 3s.",
+   "Each 3s number is colored.",
+   "12, 15, 18.",
+   "Dalal misses 18."
+  ],
+  "answer": "Dalal misses 18."
+ },
+ "wedo-4": {
+  "goal": "We find: the wrong number in Rami's count in 3s.",
+  "steps": [
+   "Start at 22. Check each jump is +3.",
+   "22 + 3 = 25. 25 + 3 = 28. Both are right.",
+   "28 + 3 = 31, not 30. 30 is wrong.",
+   "Check on: 31 + 3 = 34. 34 + 3 = 37.",
+   "So 30 is wrong. It should be 31."
+  ],
+  "why": "28 + 3 = 31. The jump from 28 to 30 is only 2.",
+  "say": [
+   "Each step must be +3.",
+   "28 + 3 = 31.",
+   "30 is wrong.",
+   "It should be 31."
+  ],
+  "answer": "30 is wrong. It should be 31."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers. Count the counters in 3s.",
+  "steps": [
+   "Each plate has 3 counters.",
+   "Touch the first plate: 3.",
+   "Jump +3: 6, 9.",
+   "Jump +3: 12, 15.",
+   "So the missing numbers are 6, 9, 12 and 15."
+  ],
+  "why": "There are 5 plates of 3. 5 jumps of 3 land on 15.",
+  "say": [
+   "Each plate has 3.",
+   "Count in 3s.",
+   "3, 6, 9, 12, 15."
+  ],
+  "answer": "The missing numbers are 6, 9, 12 and 15."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers. Count the cubes in 3s.",
+  "steps": [
+   "Each tower is 3 more.",
+   "Touch the first tower: 3.",
+   "Jump +3: 6, 9, 12.",
+   "So the missing numbers are 6, 9 and 12."
+  ],
+  "why": "There are 4 towers. 4 jumps of 3 land on 12.",
+  "say": [
+   "Each tower is 3 more.",
+   "Count in 3s.",
+   "3, 6, 9, 12."
+  ],
+  "answer": "The missing numbers are 6, 9 and 12."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers. Count the counters in 3s.",
+  "steps": [
+   "Each plate has 3 counters.",
+   "Touch each plate: 3, 6.",
+   "Jump +3: 9, 12.",
+   "Jump +3: 15, 18.",
+   "So the missing numbers are 9, 12, 15 and 18."
+  ],
+  "why": "There are 6 plates of 3. 6 jumps of 3 land on 18.",
+  "say": [
+   "Each plate has 3.",
+   "Count in 3s.",
+   "3, 6, 9, 12, 15, 18."
+  ],
+  "answer": "The missing numbers are 9, 12, 15 and 18."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers. Count in 3s: 63, 66, 69, ?, ?, 78",
+  "steps": [
+   "Start at 69. Each jump is +3.",
+   "69 + 3 = 72.",
+   "72 + 3 = 75.",
+   "Check: 75 + 3 = 78.",
+   "So the missing numbers are 72 and 75."
+  ],
+  "why": "Each number is 3 more. 75 + 3 = 78, the last number.",
+  "say": [
+   "Count in 3s: add 3 each time.",
+   "63, 66, 69, 72, 75, 78."
+  ],
+  "answer": "The missing numbers are 72 and 75."
+ },
+ "exit-1": {
+  "goal": "We find: the next 3 numbers. Count back in 3s from 90.",
+  "steps": [
+   "Start at 90. Each jump is −3.",
+   "90 − 3 = 87.",
+   "87 − 3 = 84.",
+   "84 − 3 = 81.",
+   "So the numbers are 87, 84 and 81."
+  ],
+  "why": "Each number is 3 less than the one before.",
+  "say": [
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "90, 87, 84, 81."
+  ],
+  "answer": "The numbers are 87, 84 and 81."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers. Count in 3s: 0, 3, ?, ?, 12, ?, ?, 21",
+  "steps": [
+   "Start at 0, then 3. Each jump is +3.",
+   "3 + 3 = 6. 6 + 3 = 9.",
+   "Check: 9 + 3 = 12.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "Check: 18 + 3 = 21.",
+   "So the missing numbers are 6, 9, 15 and 18."
+  ],
+  "why": "Each number is 3 more. The given numbers 12 and 21 fit.",
+  "say": [
+   "Count in 3s: add 3 each time.",
+   "0, 3, 6, 9, 12,",
+   "15, 18, 21."
+  ],
+  "answer": "The missing numbers are 6, 9, 15 and 18."
+ },
+ "youdo-4": {
+  "goal": "We find: the numbers we say when we count in 3s from 0.",
+  "steps": [
+   "Start at 0. Each jump is +3.",
+   "Jump 3: circle 3. Jump 3: circle 6.",
+   "Keep jumping +3: circle 9, 12, 15.",
+   "So circle 3, 6, 9, 12 and 15."
+  ],
+  "why": "Each jump of 3 lands on the next number in the 3s count.",
+  "say": [
+   "Each jump is 3.",
+   "I circle where I land.",
+   "3, 6, 9, 12, 15."
+  ],
+  "answer": "We circle 3, 6, 9, 12 and 15."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers. Count back in 3s: 60, 57, ?, ?, ?, 45",
+  "steps": [
+   "Start at 57. Each jump is −3.",
+   "57 − 3 = 54.",
+   "54 − 3 = 51. 51 − 3 = 48.",
+   "Check: 48 − 3 = 45.",
+   "So the missing numbers are 54, 51 and 48."
+  ],
+  "why": "Each number is 3 less. 48 − 3 = 45, the last number.",
+  "say": [
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "60, 57, 54, 51, 48, 45."
+  ],
+  "answer": "The missing numbers are 54, 51 and 48."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers. Count in 3s: 18, 21, ?, ?, ?, ?",
+  "steps": [
+   "Start at 21. Each jump is +3.",
+   "21 + 3 = 24. 24 + 3 = 27.",
+   "27 + 3 = 30.",
+   "30 + 3 = 33.",
+   "So the missing numbers are 24, 27, 30 and 33."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "Count in 3s: add 3 each time.",
+   "18, 21, 24, 27, 30, 33."
+  ],
+  "answer": "The missing numbers are 24, 27, 30 and 33."
+ },
+ "youdo-7": {
+  "goal": "We decide: count in 3s from 0. Do you say 9? Do you say 11?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12.",
+   "9 is in the count. Yes.",
+   "11 is between 9 and 12. It is not said. No.",
+   "So 9: Yes. 11: No."
+  ],
+  "why": "9 is in the 3s count. The count goes 9, then 12, so 11 is not said.",
+  "say": [
+   "Count in 3s: 3, 6, 9, 12.",
+   "11 is not said.",
+   "9: Yes. 11: No."
+  ],
+  "answer": "9: Yes. 11: No."
+ },
+ "youdo-8": {
+  "goal": "We find: how many stickers Khalid has after 4 days.",
+  "steps": [
+   "Khalid starts with 12 stickers.",
+   "Each day is 3 more. 4 days is 4 jumps of 3.",
+   "Day 1: 12 + 3 = 15. Day 2: 15 + 3 = 18.",
+   "Day 3: 18 + 3 = 21. Day 4: 21 + 3 = 24.",
+   "So the count is 12, 15, 18, 21, 24. Khalid has 24 stickers."
+  ],
+  "why": "4 jumps of 3 from 12 land on 24.",
+  "say": [
+   "Each day is 3 more.",
+   "4 days is 4 jumps.",
+   "12, 15, 18, 21, 24.",
+   "Khalid has 24 stickers."
+  ],
+  "answer": "15, 18, 21, 24. Khalid has 24 stickers."
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers in both counts, 2s to 20 and 3s to 18.",
+  "steps": [
+   "Count in 2s: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "Count in 3s: 3, 6, 9, 12, 15, 18.",
+   "Find the numbers in both lists: 6, 12, 18.",
+   "So 6, 12 and 18 are in both counts."
+  ],
+  "why": "6, 12 and 18 are in the 2s count and in the 3s count.",
+  "say": [
+   "Some numbers are in both counts.",
+   "6, 12 and 18 are in both."
+  ],
+  "answer": "6, 12 and 18 are in both counts."
+ },
+ "warm-2": {
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 sides.",
+   "So circle the triangle."
+  ],
+  "why": "The triangle is the shape with 3 straight sides.",
+  "say": [
+   "A triangle has 3 sides.",
+   "I count each side once.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle has 3 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5. Check: 5 + 4 = 9.",
+  "say": [
+   "9 take away 4.",
+   "Count what is left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + 40 = ?",
+  "steps": [
+   "30 is 3 tens. 40 is 4 tens.",
+   "Think 3 + 4 = 7.",
+   "7 tens is 70.",
+   "So 30 + 40 = 70."
+  ],
+  "why": "3 + 4 = 7, so 3 tens + 4 tens = 7 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "40 is 4 tens.",
+   "3 + 4 = 7.",
+   "30 + 40 = 70."
+  ],
+  "answer": "30 + 40 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "6 and 3 more make 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
+ }
+}

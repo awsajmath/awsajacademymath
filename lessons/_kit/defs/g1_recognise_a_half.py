@@ -60,7 +60,7 @@ L = dict(
              notes="2 equal parts. Color 1 of them. Say: “1 out of 2 equal parts is one half.”"),
         dict(prompt="Draw the other half of the house.", svg=other(HOUSE_H, 8, 7, 4), a="a matching half on the right of the red line",
              notes="The red line is the fold. Count squares from the line: the other half is the same on the other side."),
-        dict(prompt="Tiny says: “I shaded the bigger half.” Circle True or False.", svg=rect_parts([3, 2], shaded=(0,), w=220, h=100),
+        dict(prompt="Nouf says: “I shaded the bigger half.” Circle True or False.", svg=rect_parts([3, 2], shaded=(0,), w=220, h=100),
              work=TF, a="False. Halves are equal. There is no bigger half."),
     ],
     youdo=[
@@ -103,7 +103,7 @@ L["guide"] = guide(
     route=["A circle in 2 equal parts, 1 shaded: one half.", "Write 1 over 2: 2 equal parts, 1 shaded.", "2 unequal parts: not a half."],
     ido_watch=["<b>Calling unequal parts a half</b>: “Fold it. Do the parts match?”", "<b>Writing 2 over 1</b>: “The bottom says how many equal parts.”"],
     talk="Partner A says “equal” or “unequal”; partner B says “half” or “not a half” and why. Stem: “1 out of 2 equal parts is one half.”",
-    wedo_watch=["<b>Agreeing with Tiny</b>: “Can a half be bigger? Fold it.”", "<b>Circling C</b>: “How many parts? Are halves 3 parts?”"],
+    wedo_watch=["<b>Agreeing with Nouf</b>: “Can a half be bigger? Fold it.”", "<b>Circling C</b>: “How many parts? Are halves 3 parts?”"],
     stuck="Forced choice: “Are the parts equal: yes or no?” Then: “How many parts are shaded?”",
     indep="Check every student's first ★ problem within 2 minutes. Paper shapes to fold, a ruler and cubes ready.",
     skip="Protect: is it a half? and write 1 over 2. Leave the triangle and the cubes (★★★) for later.",
@@ -152,8 +152,8 @@ attach(L, {
         N("In this problem we draw the other half.", "The red line is the fold: the other half is the same, flipped.",
           ["Find the red line.", "Count squares from the line to each corner.", "Draw the same on the other side."], "Frame: “The other half is the same.”",
           "A mirror on the red line.", "A different shape. Response: “Count the squares from the line.”", tools=[{"k": "grid"}]),
-        N("In this problem Tiny says “the bigger half”.", "Halves are always equal. Unequal parts are not halves.", ["Look at the 2 parts.", "One is bigger.", "Circle False."],
-          "Thumbs down for false. Frame: “Halves are equal.”", "Fold the paper copy.", "Agreeing with Tiny. Response: “Can one half be bigger?”", tools=[SHP("rectangle")]),
+        N("In this problem Nouf says “the bigger half”.", "Halves are always equal. Unequal parts are not halves.", ["Look at the 2 parts.", "One is bigger.", "Circle False."],
+          "Thumbs down for false. Frame: “Halves are equal.”", "Fold the paper copy.", "Agreeing with Nouf. Response: “Can one half be bigger?”", tools=[SHP("rectangle")]),
     ],
     "youdo": [
         N("In this problem we check the kite.", "The line splits the kite into 2 equal parts; 1 is shaded.", ["1. Count the parts: 2.", "2. Equal? Yes.", "3. Circle Yes."],

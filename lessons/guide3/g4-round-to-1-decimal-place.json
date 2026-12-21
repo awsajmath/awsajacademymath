@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Let's look at what 1 decimal place means.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Luay right?",
    "look_for": {
     "right": "False. 34.0",
     "mistake": "Circles True: drops the tenths digit."

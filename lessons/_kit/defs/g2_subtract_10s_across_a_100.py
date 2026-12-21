@@ -1,6 +1,6 @@
 """G2 · Subtract 10s across a 100. WRM Y3 Autumn Block 2 Step 9.
 Sources: the step's teaching slides (240 − 60 on a 10s track, 430 − 80 counted back in 10s and in two jumps,
-247 − 70, missing digits, which calculations cross a hundred, Nijah's error) and its Guide D teaching guide.
+247 − 70, missing digits, which calculations cross a hundred, Nouf's error) and its Guide D teaching guide.
 Pictures (defs/_yb15.py, defs/_w07_g2.py): a big 10s number track, empty number lines with two jumps back (to the
 hundred, then the rest). A mental method: no column method. CCSS test formats: true or false, circle all that apply,
 explain, a 2-step word problem with a working grid."""
@@ -70,8 +70,8 @@ L = dict(
         dict(prompt="Find the missing number. 530 − ___ = 470.", svg=enl([470, 500, 530], jumps=[(530, 500, "−30"), (500, 470, "−30")], Wd=420),
              work=fr(f"530 − {BOX} = 470"), a="60",
              notes="SAY: “From 530 back to 500 is 3 tens. From 500 back to 470 is 3 tens. 6 tens altogether: 60.”"),
-        dict(prompt="Nijah says 728 − 50 = 723. Is Nijah right?", work=choices(["Yes", "No"]) + fr(f"728 − 50 = {BOX}"),
-             a="No. Nijah took away 5 ones. 728 − 50 = 678",
+        dict(prompt="Nouf says 728 − 50 = 723. Is Nouf right?", work=choices(["Yes", "No"]) + fr(f"728 − 50 = {BOX}"),
+             a="No. Nouf took away 5 ones. 728 − 50 = 678",
              notes="ASK: “50 is 5 what?” (tens). SAY: “Take away tens. The ones digit stays 8.” 728 − 20 = 700, 700 − 30 = 670 + 8: 678."),
     ],
     youdo=[
@@ -113,7 +113,7 @@ L["guide"] = guide(
     ido_watch=["<b>Stops at the hundred</b> (430 − 80 = 400): “How many tens are still to take away?”",
                "<b>Hundreds digit not changed</b> (430 − 80 = 450): “We went past 400. What is the hundred now?”"],
     talk="Partner A says the first jump (“− 40 to 207”), partner B says the rest (“− 30 to 177”). Swap.",
-    wedo_watch=["<b>Takes ones, not tens</b> (Nijah: 728 − 50 = 723): “50 is 5 tens. Which digit is the tens?”",
+    wedo_watch=["<b>Takes ones, not tens</b> (Nouf: 728 − 50 = 723): “50 is 5 tens. Which digit is the tens?”",
                 "<b>Jumps to 200 from 247</b>: “Jump in tens only: 247 − 40 = 207.”"],
     stuck="Give the first jump (430 − 30 = 400), then ask “How many tens are left?”",
     indep="Check every student's first ★ problem within 2 minutes. Base 10, a 10s track and blank number lines on the tables.",
@@ -166,9 +166,9 @@ finish(L, {
         N("In this problem we find the missing number: 530 − ___ = 470.", "Count the jumps back: 30 to 500, then 30 to 470. 60 in all.",
           ["530 back to 500: 30.", "500 back to 470: 30.", "30 + 30 = 60."], "Frame: “I took ___ and ___. That is ___.”",
           "Count rods back on a 10s track.", "Writing 470 or 6. Response: “How many tens did we jump?”", tools=[NL(530, 470, [(530, 500), (500, 470)])]),
-        N("In this problem we check Nijah: 728 − 50 = 723.", "Nijah took 5 ones. 50 is 5 tens: 728 − 20 = 708, 708 − 30 = 678.",
-          ["50 is 5 tens.", "728 − 20 = 708.", "708 − 30 = 678.", "Circle No."], "Frame: “Nijah is not right because ___.”",
-          "Build 728: take 5 rods, not 5 cubes.", "Agreeing with Nijah. Response: “Which digit is the tens?”", tools=[PV(728), NL(728, 678, [(728, 708), (708, 678)])]),
+        N("In this problem we check Nouf: 728 − 50 = 723.", "Nouf took 5 ones. 50 is 5 tens: 728 − 20 = 708, 708 − 30 = 678.",
+          ["50 is 5 tens.", "728 − 20 = 708.", "708 − 30 = 678.", "Circle No."], "Frame: “Nouf is not right because ___.”",
+          "Build 728: take 5 rods, not 5 cubes.", "Agreeing with Nouf. Response: “Which digit is the tens?”", tools=[PV(728), NL(728, 678, [(728, 708), (708, 678)])]),
     ],
     "youdo": [
         N("In this problem we count back in 10s past 500.", "10 less than 500 is 490: the hundreds digit changes.",
@@ -294,7 +294,7 @@ _add_support(L, {
                 "“420 has 2 tens. We take 5 tens: we pass 400.”", [PV(420), PV(610)]),
              _S(["Build 530.", "Take rods away until 470 is left: 3 rods to 500, swap, 3 more.", "Count the rods taken: 6 tens, 60."], ["Count the jumps back: −30 and −30."],
                 "“3 tens and 3 tens is 6 tens.”", [NL(530, 470, [(530, 500), (500, 470)])]),
-             _bk(728, 50, "Nijah took 5 cubes. Take 5 rods instead.")],
+             _bk(728, 50, "Nouf took 5 cubes. Take 5 rods instead.")],
     "youdo": [_S(["Build 520. Take a rod: 510. Take a rod: 500.", "Swap a flat for 10 rods. Take a rod: 490."], ["Draw a line 480 to 520. Jump back 10."], "“10 less than 500 is 490.”",
                  [{"k": "numbertrack", "from": 520, "to": 480}]),
               _bk(340, 60), _bk(210, 30), _bk(615, 50), _S(["Build 403: 4 flats, 0 rods, 3 cubes.", "No rods: swap 1 flat for 10 rods.", "Take 2 rods: 3 flats, 8 rods, 3 cubes, 383."],
@@ -409,7 +409,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 247 − 70 with your number cards.', choices=[176, 177, 178], answer=177, correct_when='Shows 177 (number cards, arrow cards or base ten): −40 to 207 · −30 to 177 · 177', tool={'k': 'numberline', 'from': 177, 'to': 247, 'step': 10, 'labels': [177, 207, 247], 'jumps': [[247, 207, '−40'], [207, 177, '−30']]}),
         dict(mode='point', prompt='Point to all that cross a hundred.', correct_when='Points to 420 − 50 and 610 − 20', tool={'k': 'base10', 'a': 420, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'base10', 'a': 530, 'b': 60, 'op': '-'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nijah right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Nijah took away 5 ones. 728 − 50 = 678', tool={'k': 'base10', 'a': 728, 'b': 50, 'op': '-'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nouf right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Nouf took away 5 ones. 728 − 50 = 678', tool={'k': 'base10', 'a': 728, 'b': 50, 'op': '-'}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[489, 490, 491], answer=490, correct_when='Points to or taps 490: 490', tool={'k': 'numberline', 'from': 480, 'to': 520, 'step': 1, 'labels': 'all'}),

@@ -263,7 +263,7 @@ L = dict(
              notes="ASK: “Where does the tower start? On the table, like the pot.” Follow the red line from the top of the plant to the tower: 7 cubes."),
         dict(wide=True, prompt="Draw a line 5 cubes long. Start at the dot.", svg=draw_on(10), a="A straight line from the dot along 5 cubes.",
              notes="Model with real cubes: pencil on the dot, draw along the cubes, stop at the end of cube 5. ASK: “Where do you stop?” Partners check each other's line."),
-        dict(wide=True, prompt="Tiny says the straw is 11 cubes long. Count only the cubes under the straw.", svg=hm("straw", 9, start=2, n=12, ask="box"), a="9 cubes. Tiny counted cubes that are not under the straw.",
+        dict(wide=True, prompt="Nasser says the straw is 11 cubes long. Count only the cubes under the straw.", svg=hm("straw", 9, start=2, n=12, ask="box"), a="9 cubes. Nasser counted cubes that are not under the straw.",
              notes="SAY: “The straw starts over cube 3, not cube 1.” Count only the green cubes, from the start to the end of the straw: 1, 2 ... 9. ASK: “Why is it not 11?”"),
     ],
     youdo=[
@@ -272,7 +272,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="How many cubes long is the pencil?", svg=hm("pencil", 11, ask="len"), a="11 cubes"),
         dict(stars=2, wide=True, prompt="Draw a line 7 cubes long. Start at the dot.", svg=draw_on(10), a="A straight line from the dot along 7 cubes."),
         dict(stars=2, prompt="Find the length of A and B.", svg=hset([("A", "glue", 3), ("B", "marker", 7)], n=8, ask=["A:", None, "cubes", "|", "B:", None, "cubes"]), a="A: 3 cubes · B: 7 cubes"),
-        dict(stars=2, prompt="Kim says the crayon is 6 cubes long. Kim is wrong. Find the length.", svg=hm("crayon", 5, start=1, n=7, ask="box", big=True), a="No. It starts over cube 2, not cube 1. It is 5 cubes long."),
+        dict(stars=2, prompt="Khadija says the crayon is 6 cubes long. Khadija is wrong. Find the length.", svg=hm("crayon", 5, start=1, n=7, ask="box", big=True), a="No. It starts over cube 2, not cube 1. It is 5 cubes long."),
         dict(stars=3, wide=True, prompt="The stick does not start at the first cube. How many cubes long is it?", svg=hm("stick", 7, start=3, n=12, ask="box"),
              a="7 cubes (only the cubes under the stick)."),
         dict(stars=3, wide=True, prompt="Draw a line longer than 5 cubes and shorter than 9 cubes. Write its length.", svg=draw_on(10, ask="line"),
@@ -306,7 +306,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep real cubes and classroom objects on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up the first cube, count each cube once, write the length. Leave the not-at-the-first-cube problems (★★★) until counting from the start is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Marker: 9 cubes. Shows: counts each cube from the start.</li><li>Line over cubes 3 to 8: 6 cubes. Shows: counts only the cubes under the object.</li></ul>
-<h4>Show call</h4><p>Show a crayon over cubes 2 to 6. “Tiny says 6 cubes. Do you agree? Which cubes are under the crayon?” (Only 5.)</p>""",
+<h4>Show call</h4><p>Show a crayon over cubes 2 to 6. “Nasser says 6 cubes. Do you agree? Which cubes are under the crayon?” (Only 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ is ___ cubes long.” “The cubes touch: no gaps, no overlaps.” “I count only the cubes under it.”</p>
 <h4>Support</h4><p>Real cubes (all the same size), classroom objects to measure (pencils, crayons, glue sticks).</p>""",
@@ -368,7 +368,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “My line is 5 cubes long.”", tier2="Lay 5 real cubes; draw along them.", watch="Stopping after 4 or 6 cubes. Response: “Count the cubes under your line.”"),
     _gd(intro="In this problem the straw starts over cube 3.", steps=["Find the start of the straw: over cube 3.", "Count only the green cubes under it.", "Write 9."],
         tools=[NLC(2, 9), CU(9, "straw")],
-        point="The length is the cubes under the object only. Tiny counted 2 cubes that are not under the straw.", say="“Where does the straw start? Count from there.”",
+        point="The length is the cubes under the object only. Nasser counted 2 cubes that are not under the straw.", say="“Where does the straw start? Count from there.”",
         student="“I count only the cubes under the straw. It is 9 cubes long.”", ell="Frame: “It starts over cube ___. It is ___ cubes long.”", tier2="Cover the gray cubes with a card.",
         watch="Writing 11. Response: “Is cube 1 under the straw?”"),
 ]): p["guide"] = g
@@ -390,10 +390,10 @@ for p, g in zip(L["youdo"], [
         tools=[CU(3, "glue"), CU(7, "marker", color="red")],
         point="★★ Measure more than one object, each from its start.", tell="“Count each row on its own.”", ell="Frame: “A is 3 cubes long. B is 7 cubes long.”", tier2="Cover B while they measure A.",
         watch="Counting both rows together (10). Response: “One object at a time.”"),
-    _gd(intro="In this problem Kim says the crayon is 6 cubes long.", steps=["Where does it start? Over cube 2.", "Count only the green cubes: 5.", "Kim counted cube 1 too.", "Write 5."],
+    _gd(intro="In this problem Khadija says the crayon is 6 cubes long.", steps=["Where does it start? Over cube 2.", "Count only the green cubes: 5.", "Khadija counted cube 1 too.", "Write 5."],
         tools=[NLC(1, 5), CU(5, "crayon", color="red")],
-        point="★★ Kim counted a cube that is not under the crayon.", tell="“Look at the start first.”", ell="Frame: “Kim is wrong. The crayon is 5 cubes long.”", tier2="Cover the gray cube with a finger.",
-        watch="Writing 6 like Kim. Response: “Is cube 1 under the crayon?”"),
+        point="★★ Khadija counted a cube that is not under the crayon.", tell="“Look at the start first.”", ell="Frame: “Khadija is wrong. The crayon is 5 cubes long.”", tier2="Cover the gray cube with a finger.",
+        watch="Writing 6 like Khadija. Response: “Is cube 1 under the crayon?”"),
     _gd(intro="In this problem the stick starts over cube 4.", steps=["Find the start: over cube 4.", "Count only the green cubes: 7.", "Write 7."],
         tools=[NLC(3, 7), CU(7, "stick")],
         point="★★★ Count only the cubes under the object.", tell="“It does not start at the first cube. Count from where it starts.”", ell="Frame: “It starts over cube ___. It is ___ cubes long.”",
@@ -602,7 +602,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes long on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 cubes', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'crayon', 'len': 6, 'color': 'red'}], 'unit': 'cubes', 'units': True}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 cubes', tool={'k': 'ruler', 'unit': 'cm', 'start': 0, 'end': 7, 'object': 'plant'}),
         dict(mode='build', prompt='Use cubes to show a line 5 cubes long.', correct_when='Builds it: A straight line from the dot along 5 cubes.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'line', 'len': 5, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
-        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9 cubes. Tiny counted cubes that are not under the straw.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'straw', 'len': 9, 'color': 'green'}], 'unit': 'cubes', 'units': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9 cubes. Nasser counted cubes that are not under the straw.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'straw', 'len': 9, 'color': 'green'}], 'unit': 'cubes', 'units': True}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes long on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 cubes', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'eraser', 'len': 4, 'color': 'green'}], 'unit': 'cubes', 'units': True}),

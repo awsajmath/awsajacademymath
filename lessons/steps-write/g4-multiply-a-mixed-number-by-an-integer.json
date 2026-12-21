@@ -1,0 +1,318 @@
+{
+ "warm-2": {
+  "goal": "We find: how long from 9:35 to 10:10.",
+  "steps": [
+   "Jump to 10:00: 25 minutes.",
+   "Jump to 10:10: 10 minutes.",
+   "Add the jumps: 25 + 10 = 35 minutes.",
+   "So from 9:35 to 10:10 is 35 minutes."
+  ],
+  "why": "The jumps 25 minutes + 10 minutes make 35 minutes.",
+  "say": [
+   "Start at 9:35.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 9:35 to 10:10 is 35 minutes."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
+ },
+ "warm-3": {
+  "goal": "We find: 34,567 rounded to the nearest 1,000.",
+  "steps": [
+   "34,567 is between 34,000 and 35,000.",
+   "Mark halfway: 34,500.",
+   "34,567 is after halfway.",
+   "34,567 is nearer 35,000 than 34,000.",
+   "So 34,567 rounds to 35,000."
+  ],
+  "why": "34,567 is after halfway, 34,500, so it is nearer 35,000.",
+  "say": [
+   "34,567 is between 34,000 and 35,000.",
+   "It is after halfway.",
+   "34,567 rounds to 35,000."
+  ],
+  "answer": "34,567 rounds to 35,000."
+ },
+ "warm-1": {
+  "goal": "We find: 702 − 348 = .",
+  "steps": [
+   "Write 702 over 348, ones under ones.",
+   "Ones: 2 − 8? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 6 hundreds, 9 tens, 12 ones. Ones: 12 − 8 = 4.",
+   "Tens: 9 − 4 = 5. Hundreds: 6 − 3 = 3.",
+   "So 702 − 348 = 354."
+  ],
+  "why": "Exchanging keeps the number the same: 702 is also 6 hundreds, 9 tens, 12 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "702 − 348 = 354."
+  ],
+  "answer": "702 − 348 = 354."
+ },
+ "pre-2": {
+  "goal": "We find: 6/5 as a mixed number.",
+  "steps": [
+   "6 fifths: 5 fifths make 1 whole.",
+   "6 − 5 = 1. 1 fifth is left.",
+   "So 6/5 = 1 1/5."
+  ],
+  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "1 whole, 1 left.",
+   "6/5 = 1 1/5."
+  ],
+  "answer": "6/5 = 1 1/5."
+ },
+ "exit-0": {
+  "goal": "We find: 1 1/7 × 3.",
+  "steps": [
+   "Partition 1 1/7 into 1 and 1/7.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 1 seventh × 3 = 3 sevenths.",
+   "So 1 1/7 × 3 is 3 3/7."
+  ],
+  "why": "3 groups of 1 1/7 is 3 groups of 1 and 3 groups of 1/7.",
+  "say": [
+   "Multiply both parts.",
+   "1 × 3 = 3.",
+   "1 seventh × 3 = 3 sevenths.",
+   "So 3 3/7."
+  ],
+  "answer": "3 3/7",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2 1/5 × 3.",
+  "steps": [
+   "Partition 2 1/5 into 2 and 1/5.",
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 1 fifth × 3 = 3 fifths.",
+   "So 2 1/5 × 3 is 6 3/5."
+  ],
+  "why": "3 groups of 2 1/5 is 3 groups of 2 and 3 groups of 1/5.",
+  "say": [
+   "Multiply both parts.",
+   "2 × 3 = 6.",
+   "1 fifth × 3 = 3 fifths.",
+   "So 6 3/5."
+  ],
+  "answer": "6 3/5"
+ },
+ "ido-2": {
+  "goal": "We find: 1 1/4 × 3.",
+  "steps": [
+   "Partition 1 1/4 into 1 and 1/4.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 1 fourth × 3 = 3 fourths.",
+   "So 1 1/4 × 3 is 3 3/4."
+  ],
+  "why": "3 groups of 1 1/4 is 3 groups of 1 and 3 groups of 1/4.",
+  "say": [
+   "Multiply both parts.",
+   "1 × 3 = 3.",
+   "1 fourth × 3 = 3 fourths.",
+   "So 3 3/4."
+  ],
+  "answer": "3 3/4"
+ },
+ "wedo-0": {
+  "goal": "We find: 1 2/7 × 3.",
+  "steps": [
+   "Partition 1 2/7 into 1 and 2/7.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 2 sevenths × 3 = 6 sevenths.",
+   "So 1 2/7 × 3 is 3 6/7."
+  ],
+  "why": "3 groups of 1 2/7 is 3 groups of 1 and 3 groups of 2/7.",
+  "say": [
+   "Multiply both parts.",
+   "1 × 3 = 3.",
+   "2 sevenths × 3 = 6 sevenths.",
+   "So 3 6/7."
+  ],
+  "answer": "3 6/7"
+ },
+ "wedo-1": {
+  "goal": "We find: 2 3/4 × 2.",
+  "steps": [
+   "Partition 2 3/4 into 2 and 3/4.",
+   "Multiply the wholes: 2 × 2 = 4.",
+   "Multiply the fraction: 3 fourths × 2 = 6 fourths.",
+   "4 fourths make 1 whole: 6/4 = 1 2/4.",
+   "So 2 3/4 × 2 is 4 and 1 2/4: 5 2/4."
+  ],
+  "why": "2 groups of 2 3/4 is 2 groups of 2 and 2 groups of 3/4.",
+  "say": [
+   "Multiply both parts.",
+   "6 fourths is 1 2/4.",
+   "Total: 5 2/4."
+  ],
+  "answer": "5 2/4"
+ },
+ "youdo-0": {
+  "goal": "We find: 1 1/6 × 4.",
+  "steps": [
+   "Partition 1 1/6 into 1 and 1/6.",
+   "Multiply the wholes: 1 × 4 = 4.",
+   "Multiply the fraction: 1 sixth × 4 = 4 sixths.",
+   "So 1 1/6 × 4 is 4 4/6."
+  ],
+  "why": "4 groups of 1 1/6 is 4 groups of 1 and 4 groups of 1/6.",
+  "say": [
+   "Multiply both parts.",
+   "1 × 4 = 4.",
+   "1 sixth × 4 = 4 sixths.",
+   "So 4 4/6."
+  ],
+  "answer": "4 4/6"
+ },
+ "youdo-1": {
+  "goal": "We find: 2 1/9 × 3.",
+  "steps": [
+   "Partition 2 1/9 into 2 and 1/9.",
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 1 ninth × 3 = 3 ninths.",
+   "So 2 1/9 × 3 is 6 3/9."
+  ],
+  "why": "3 groups of 2 1/9 is 3 groups of 2 and 3 groups of 1/9.",
+  "say": [
+   "Multiply both parts.",
+   "2 × 3 = 6.",
+   "1 ninth × 3 = 3 ninths.",
+   "So 6 3/9."
+  ],
+  "answer": "6 3/9"
+ },
+ "youdo-2": {
+  "goal": "We find: 1 1/2 × 3.",
+  "steps": [
+   "Partition 1 1/2 into 1 and 1/2.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 1 half × 3 = 3 halves.",
+   "2 halves make 1 whole: 3/2 = 1 1/2.",
+   "So 1 1/2 × 3 is 3 and 1 1/2: 4 1/2."
+  ],
+  "why": "3 groups of 1 1/2 is 3 groups of 1 and 3 groups of 1/2.",
+  "say": [
+   "Multiply both parts.",
+   "3 halves is 1 1/2.",
+   "Total: 4 1/2."
+  ],
+  "answer": "4 1/2"
+ },
+ "youdo-4": {
+  "goal": "We find: 1 3/4 × 3.",
+  "steps": [
+   "Partition 1 3/4 into 1 and 3/4.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 3 fourths × 3 = 9 fourths.",
+   "4 fourths make 1 whole: 9/4 = 2 1/4.",
+   "So 1 3/4 × 3 is 3 and 2 1/4: 5 1/4."
+  ],
+  "why": "3 groups of 1 3/4 is 3 groups of 1 and 3 groups of 3/4.",
+  "say": [
+   "Multiply both parts.",
+   "9 fourths is 2 1/4.",
+   "Total: 5 1/4."
+  ],
+  "answer": "5 1/4"
+ },
+ "exit-1": {
+  "goal": "We find: 3 × 2 2/5 as a mixed number.",
+  "steps": [
+   "Partition 2 2/5 into 2 and 2/5.",
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 2 fifths × 3 = 6 fifths.",
+   "5 fifths make 1 whole: 6/5 = 1 1/5.",
+   "So 3 × 2 2/5 is 6 and 1 1/5: 7 1/5."
+  ],
+  "why": "3 groups of 2 2/5 is 3 groups of 2 and 3 groups of 2/5.",
+  "say": [
+   "Multiply both parts.",
+   "6 fifths is 1 1/5.",
+   "Total: 7 1/5."
+  ],
+  "answer": "7 1/5"
+ },
+ "ido-1": {
+  "goal": "We find: 4/5 × 4 and 1 4/5 × 4.",
+  "steps": [
+   "Partition 1 4/5 into 1 and 4/5.",
+   "Multiply the wholes: 1 × 4 = 4.",
+   "Multiply the fraction: 4 fifths × 4 = 16 fifths. That is 16/5.",
+   "5 fifths make 1 whole: 16/5 = 3 1/5.",
+   "So 1 4/5 × 4 is 4 and 3 1/5: 7 1/5."
+  ],
+  "why": "4 groups of 1 4/5 is 4 groups of 1 and 4 groups of 4/5.",
+  "say": [
+   "Multiply both parts.",
+   "16 fifths is 3 1/5.",
+   "Total: 7 1/5."
+  ],
+  "answer": "4/5 × 4 is 16/5 = 3 1/5. 1 4/5 × 4 is 7 1/5."
+ },
+ "youdo-3": {
+  "goal": "We find: how many meters of ribbon Fatima needs.",
+  "steps": [
+   "4 ribbons of 2 2/5 m: 2 2/5 × 4. Partition into 2 and 2/5.",
+   "Multiply the wholes: 2 × 4 = 8.",
+   "Multiply the fraction: 2 fifths × 4 = 8 fifths.",
+   "5 fifths make 1 whole: 8/5 = 1 3/5.",
+   "So 2 2/5 × 4 is 8 and 1 3/5: 9 3/5 m."
+  ],
+  "why": "4 groups of 2 2/5 is 4 groups of 2 and 4 groups of 2/5.",
+  "say": [
+   "Multiply both parts.",
+   "8 fifths is 1 3/5.",
+   "Total: 9 3/5 m."
+  ],
+  "answer": "Fatima needs 9 3/5 m of ribbon."
+ },
+ "pre-0": {
+  "goal": "We find: 2/5 × 3.",
+  "steps": [
+   "2/5 × 3 is 3 groups of 2/5.",
+   "Multiply the numerator: 2 × 3 = 6. The denominator stays 5.",
+   "So 2/5 × 3 is 6/5."
+  ],
+  "why": "Every group is fifths, so we count fifths: 3 groups of 2 make 6.",
+  "say": [
+   "3 groups of 2/5.",
+   "2 × 3 = 6.",
+   "The answer is 6/5."
+  ],
+  "answer": "6/5"
+ }
+}

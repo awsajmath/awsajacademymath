@@ -1,0 +1,69 @@
+{
+ "pre-0": {
+  "goal": "We find: the triangle. We circle it.",
+  "steps": [
+   "Look at each shape.",
+   "Touch each corner once. Count the corners.",
+   "Find the shape with 3 corners.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 sides, 3 corners.",
+   "I circle the triangle."
+  ],
+  "answer": "I circle the triangle on the right."
+ },
+ "wedo-0": {
+  "goal": "We decide: which way the triangle must go to make the square.",
+  "steps": [
+   "Look at the empty space in the square.",
+   "Find the empty square corner: it is at the bottom right.",
+   "Find the square corner of the triangle.",
+   "Turn the triangle until its square corner fits there.",
+   "Check: no gap. 2 triangles make the square.",
+   "So turn the triangle. Its square corner goes at the bottom right."
+  ],
+  "why": "The empty square corner is at the bottom right, so the triangle's square corner goes there.",
+  "say": [
+   "I turn it until it fits.",
+   "I turned it."
+  ],
+  "answer": "I turn the triangle so its square corner is at the bottom right."
+ },
+ "wedo-2": {
+  "goal": "We find: the slot for the triangle.",
+  "steps": [
+   "Look at each slot.",
+   "Find the slot with 3 sides: the middle one.",
+   "Hold the triangle over the slot.",
+   "Turn it until the sides line up: point up.",
+   "So it goes in the middle slot. Turn it point up."
+  ],
+  "why": "The middle slot has 3 sides like the triangle, so it fits when turned point up.",
+  "say": [
+   "I turn it until the sides",
+   "line up.",
+   "The middle slot.",
+   "I turned it."
+  ],
+  "answer": "The triangle goes in the middle slot, turned point up."
+ },
+ "youdo-1": {
+  "goal": "We find: the slot for the square. We circle it.",
+  "steps": [
+   "Look at the square: 4 sides.",
+   "Count the sides of each slot.",
+   "Find the slot with 4 sides, all the same.",
+   "So the square slot is on the right. Circle it."
+  ],
+  "why": "The slot on the right has 4 sides, all the same, like the square.",
+  "say": [
+   "A square has 4 sides.",
+   "The square slot is",
+   "on the right."
+  ],
+  "answer": "I circle the square slot on the right."
+ }
+}

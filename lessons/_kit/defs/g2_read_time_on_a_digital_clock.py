@@ -57,7 +57,7 @@ L = dict(
         dict(prompt="Write the time on the digital clock.", svg=clock(11, 30, r=110), work=DIG, a="11:30"),
         dict(prompt="Write the time on the digital clock.", svg=clock(6, 45, r=110), work=DIG, a="6:45"),
         dict(prompt="Draw the hands. Show the time.", svg=drawd("10:40"), work="", a="minute hand on 8; hour hand between 10 and 11"),
-        dict(prompt="Tiny writes 20 past 4 as 20:4. Circle True or False.", svg=None, work=TF + DIG, a="False. 4:20"),
+        dict(prompt="Khawla writes 20 past 4 as 20:4. Circle True or False.", svg=None, work=TF + DIG, a="False. 4:20"),
     ],
     youdo=[
         dict(stars=1, prompt="Write the time on the digital clock.", svg=clock(7, 10, r=110), work=DIG, a="7:10"),
@@ -71,7 +71,7 @@ L = dict(
              svg=svg.stack(labeled([clock(6, 35, r=90), dclock("6:35", w=200, h=100, fs=50)], gap=60),   # 2 rows of 2: bigger clocks (audit G2)
                            str(labeled([clock(7, 35, r=90), dclock("7:25", w=200, h=100, fs=50)], gap=60)).replace(">A</text>", ">C</text>").replace(">B</text>", ">D</text>"), gap=24),
              work=choices(["A", "B", "C", "D"]), a="A and B"),
-        dict(stars=3, wide=True, prompt="Tiny says: “5 minutes to 6 is 6:05.” Explain why Tiny is wrong.", svg=clock(5, 55, r=100),
+        dict(stars=3, wide=True, prompt="Tariq says: “5 minutes to 6 is 6:05.” Explain why Tariq is wrong.", svg=clock(5, 55, r=100),
              work=frs("60 − 5 = {B}", "It is {B} : {B}"), a="55; 5:55"),
     ],
     exit=[
@@ -101,12 +101,12 @@ L["guide"] = guide(
     ido_watch=["<b>Writes 20:3:</b> “Which comes first on a digital clock, the hour or the minutes?”",
                "<b>Writes 6:05 for 5 to 6:</b> “Has it got to 6 yet? How many minutes past 5?”"],
     talk="Partner A sets an analog clock. Partner B writes the digital time and reads it: “___ minutes past ___.” Swap.",
-    wedo_watch=["<b>Draws the hour hand on 10:</b> “40 minutes past: is it nearly 11?”", "<b>Agrees with Tiny:</b> “Hour first, then minutes.”"],
+    wedo_watch=["<b>Draws the hour hand on 10:</b> “40 minutes past: is it nearly 11?”", "<b>Agrees with Khawla:</b> “Hour first, then minutes.”"],
     stuck="Give a digital frame card: hour box, colon, minutes box. Count the minutes past in 5s on the clock.",
     indep="Check every student's first ★ problem within 2 minutes. Clocks and digital frame cards at a station. Read each question aloud.",
     skip="Protect: hour first, minutes past, keep the zero. Leave “circle all” and Explain why until past times are secure.",
     exits=["9:45: writes a “to” time as minutes past.", "10:40: draws the hands for a digital time."],
-    show="Show 5 to 6. “Tiny writes 6:05. What should it be? Why?”",
+    show="Show 5 to 6. “Tariq writes 6:05. What should it be? Why?”",
     stems="“The hour is ___. It is ___ minutes past ___.” “60 − ___ = ___ minutes past.”",
     support="Teaching clocks, a digital clock or frame card, a number line from 0 to 60.",
 )
@@ -143,8 +143,8 @@ attach(L, {
           "Frame: “Quarter to 7 is 6:45.”", "Count in 5s from 12 to 9.", "Writing 7:15. Response: “Has it reached 7?”", tools=[CL("6:45")]),
         N("In this problem we draw the hands.", "10:40: minute hand on 8; hour hand past 10, nearer 11.", ["Minutes 40: count in 5s to 8.", "Hour hand past 10.", "Draw both."],
           "Frame: “The minute hand is on 8.”", "Set a teaching clock first.", "Minute hand on 4 (40 read as 4). Response: “Count in 5s to 40.”", tools=[CL("10:40")]),
-        N("In this problem we check Tiny.", "The hour comes first: 4:20.", ["Hour first.", "Circle False.", "Write 4 : 20."], "Frame: “False. It is 4:20.”",
-          "Frame card.", "Agreeing with Tiny. Response: “Which comes first?”", tools=[CL("4:20")]),
+        N("In this problem we check Khawla.", "The hour comes first: 4:20.", ["Hour first.", "Circle False.", "Write 4 : 20."], "Frame: “False. It is 4:20.”",
+          "Frame card.", "Agreeing with Khawla. Response: “Which comes first?”", tools=[CL("4:20")]),
     ],
     "youdo": [
         N("In this problem we write a past time.", "7:10.", ["Hour: 7.", "Minutes: 10."], "Frame: “It is 10 minutes past 7.”", "Frame card.",
@@ -165,7 +165,7 @@ attach(L, {
         N("In this problem we find all the 6:35s.", "A (analog) and B (digital) show 6:35.", ["Read each clock.", "Check hour and minutes.", "Circle A and B."],
           "Frame: “A shows 6:35.”", "Write each time under its clock.", "Circling C (7:35). Response: “Check the hour hand.”",
           tell="“There can be more than 1 answer.”", reveals="Matches analog and digital. Skip if overloaded.", tools=[CL("6:35")]),
-        N("In this problem Tiny is wrong.", "It is not 6 yet. 60 − 5 = 55 minutes past 5: 5:55.", ["60 − 5 = 55.", "Hour: 5.", "Write 5 : 55."],
+        N("In this problem Tariq is wrong.", "It is not 6 yet. 60 − 5 = 55 minutes past 5: 5:55.", ["60 − 5 = 55.", "Hour: 5.", "Write 5 : 55."],
           "Frame: “It is 55 minutes past 5.”", "Show the clock at 5:55.", "Writing 6:05. Response: “Has the hour hand got to 6?”",
           tell="“Digital counts past the hour.”", reveals="Explains to as past. Skip if overloaded.", tools=[CL("5:55")]),
     ],

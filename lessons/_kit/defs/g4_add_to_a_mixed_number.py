@@ -1,6 +1,6 @@
 """G4 · Add to a mixed number. WRM Y5 Autumn Block 4 (Fractions A) Step 12.
 Sources: the step's Guide D teaching guide, teaching slides (partition 1 1/3 = 1 + 1/3; 2 3/5 + 5; 4 1/7 + 4/7;
-2 1/3 + 5/9; 5 3/10 + 1/5; 1 1/3 + 5/6 crossing a whole) and worksheet (part-whole, bars, Tiny's error, missing numbers).
+2 1/3 + 5/9; 5 3/10 + 1/5; 1 1/3 + 5/6 crossing a whole) and worksheet (part-whole, bars, Ahmed's error, missing numbers).
 Adding two mixed numbers is the next step. Pictures are our own: whole bars and a part bar for each mixed number."""
 from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
                         scale, n_gen, tools_fb, tools_fl, tools_mx, stack, MC, markall, vis, M, mixbars, mwork, pmix,
@@ -46,8 +46,8 @@ L = dict(
         pmix(M(3, 2, 5), 4, a="3 + 4 = 7; 7 2/5"),
         pmix(M(1, 3, 8), (4, 8), a="1 3/8 + 4/8 = 1 7/8"),
         pmix(M(5, 3, 10), (1, 5), bars=scale(1, 5, 2, n2=None), a="1/5 = 2/10; 5 3/10 + 2/10 = 5 5/10"),
-        dict(prompt="Tiny says 4 2/9 + 5/9 = 7/9. Is Tiny right?", svg=mixbars(M(4, 2, 9), (5, 9)), work=choices(["Yes", "No"]),
-             a="No. 4 2/9 + 5/9 = 4 7/9. Tiny dropped the 4 wholes."),
+        dict(prompt="Ahmed says 4 2/9 + 5/9 = 7/9. Is Ahmed right?", svg=mixbars(M(4, 2, 9), (5, 9)), work=choices(["Yes", "No"]),
+             a="No. 4 2/9 + 5/9 = 4 7/9. Ahmed dropped the 4 wholes."),
     ],
     youdo=[
         pmix(M(1, 1, 4), 2, stars=1, a="1 + 2 = 3; 3 1/4"),
@@ -88,7 +88,7 @@ L["guide"] = guide(
                "<b>Dropping the whole</b>: “Where did the 4 go?”"],
     talk="Partner A adds the wholes, partner B adds the fractions; then swap. Stem: “I add the wholes: ___. I add the fractions: ___.”",
     wedo_watch=["<b>Adding the denominators</b>: “The denominator names the parts. It stays the same.”",
-                "<b>Agreeing with Tiny</b> (7/9): point to the 4 full bars."],
+                "<b>Agreeing with Ahmed</b> (7/9): point to the 4 full bars."],
     stuck="Forced choice: “Is 4 a whole or a part?” Then ask where it goes.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and the Mixed numbers tool ready.",
     skip="Protect: add a whole, add a fraction with the same denominator. Leave crossing a whole and the missing fraction for later.",
@@ -128,9 +128,9 @@ finish(L, {
         n_mix(M(3, 2, 5), 4, you=False),
         n_mix(M(1, 3, 8), (4, 8), you=False),
         n_mix(M(5, 3, 10), (1, 5), you=False, tier2="Use the arrows: 5 × 2 = 10, so 1 × 2 = 2."),
-        n_gen("We check what Tiny says.", "Tiny added the fractions but dropped the 4 wholes. 4 2/9 + 5/9 = 4 7/9.",
-              ["Look at the bars: 4 full bars.", "2/9 + 5/9 = 7/9.", "Keep the 4: 4 7/9.", "Circle No."], "Frame: “Tiny forgot the ___.”",
-              "Count the full bars on the picture: 4.", "Agreeing because 2 + 5 = 7. Response: “Where are the 4 full bars in Tiny's answer?”",
+        n_gen("We check what Ahmed says.", "Ahmed added the fractions but dropped the 4 wholes. 4 2/9 + 5/9 = 4 7/9.",
+              ["Look at the bars: 4 full bars.", "2/9 + 5/9 = 7/9.", "Keep the 4: 4 7/9.", "Circle No."], "Frame: “Ahmed forgot the ___.”",
+              "Count the full bars on the picture: 4.", "Agreeing because 2 + 5 = 7. Response: “Where are the 4 full bars in Ahmed's answer?”",
               [tools_mx(4, 7, 9)], you=False),
     ],
     "youdo": [
@@ -227,7 +227,7 @@ _add_sup(L, {
     "ido": [_sm(M(2, 3, 5), 5), _sm(M(4, 1, 7), (4, 7)), _sm(M(2, 1, 3), (5, 9))],
     "wedo": [_sm(M(3, 2, 5), 4), _sm(M(1, 3, 8), (4, 8)), _sm(M(5, 3, 10), (1, 5)),
              _sup(["Build 4 2/9: 4 whole strips and 2 ninths.", "Add 5 ninths: 7 ninths.", "The 4 whole strips are still there: 4 7/9."],
-                  ["Count the full bars in the picture: 4.", "Count the shaded ninths: 2 + 5 = 7.", "Tiny's 7/9 has no full bars."],
+                  ["Count the full bars in the picture: 4.", "Count the shaded ninths: 2 + 5 = 7.", "Ahmed's 7/9 has no full bars."],
                   "“Adding a fraction cannot make the wholes go away.”", [tools_mx(4, 7, 9), tools_fb(9, 7)])],
     "youdo": [_sm(M(1, 1, 4), 2), _sm(M(2, 2, 6), (3, 6)), _sm(M(3, 1, 5), (2, 5)), _sm(M(1, 1, 4), (3, 8)), _sm(M(6, 1, 3), (1, 6)),
               _sm(M(2, 1, 2), (1, 4), "“Sara runs more, so we add. 1/2 km is 2/4 km.”"), _sm(M(1, 2, 3), (5, 6)),

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Line up the digits: ones under ones, tens under tens.", "ask": "Which column does the 2 in 23 go in?", "look_for": {"right": "The tens column.", "mistake": "Putting the 2-digit number under the hundreds and tens."}},
   {"n": 8, "say": "I put 23 under the tens and ones, then add ones, tens, hundreds.", "ask": "What is 252 + 23?", "look_for": {"right": "275", "mistake": "Writing 23 under the 2 and 5."}},
   {"n": 9, "say": "5 + 7 = 12 ones, so I write 2 and exchange 10 ones.", "ask": "How much do Sara and Ali save altogether?", "look_for": {"right": "QR 192", "mistake": "Writing QR 1812: writing 12 in full."}},
-  {"n": 10, "say": "Tiny says 341 + 52 = 861, so let's check Tiny's columns.", "ask": "Is Tiny right?", "look_for": {"right": "No. 341 + 52 = 393", "mistake": "Says yes: lines up 52 under the 3 and 4."}},
+  {"n": 10, "say": "Dalal says 341 + 52 = 861, so let's check Dalal's columns.", "ask": "Is Dalal right?", "look_for": {"right": "No. 341 + 52 = 393", "mistake": "Says yes: lines up 52 under the 3 and 4."}},
   {"n": 11, "say": "8 + 6 = 14 ones, so exchange 10 ones for 1 ten.", "ask": "What is 328 + 36?", "look_for": {"right": "364", "mistake": "Writing 3514: writing 14 in full."}},
   {"n": 12, "say": "Add the ones, then the tens, and count the exchanges.", "ask": "What is 754 + 66?", "look_for": {"right": "820 (2 exchanges)", "mistake": "Writes 720: forgets to exchange the 12 tens."}},
   {"n": 13, "say": "Add the tens first, then the ones.", "ask": "What is 234 + 57?", "look_for": {"right": "291", "mistake": "Jumping +5 instead of +50."}},

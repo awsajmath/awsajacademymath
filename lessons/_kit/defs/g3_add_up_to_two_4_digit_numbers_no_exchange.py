@@ -195,7 +195,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Add 3,214 + 5,122. Use the place value chart.", svg=side(pvadd(3214, 5122), colsum(3214, 5122)), a="8,336"),
         dict(prompt="Add 4,122 + 2,605.", svg=colsum(4122, 2605), a="6,727"),
-        dict(prompt="Tiny adds 5,702 + 125. Tiny gets 6,952. Is Tiny correct?", svg=colsum(5702, 125, ans=6952, shift_b=1),
+        dict(prompt="Nouf adds 5,702 + 125. Nouf gets 6,952. Is Nouf correct?", svg=colsum(5702, 125, ans=6952, shift_b=1),
              work=choices(["Yes", "No"]) + fr(f"5,702 + 125 = {BOX}"), a="No. The digits are not lined up. 5,702 + 125 = 5,827."),
         dict(prompt="Find the missing digits.", svg=colsum(2431, 4526, ans=6957, hide={("a", 1), ("b", 2)}),
              a="2,431 + 4,526 = 6,957: the missing digits are 4 (hundreds) and 2 (tens)."),
@@ -235,12 +235,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>2,151 + 4,312: counters in the chart, then the column method beside it.</li><li>5,231 + 358: different lengths; the 8 goes under the ones.</li><li>3,123 + 3,075: a word problem; the 0 holds the hundreds.</li></ol>
 <h4>Watch for</h4><ul><li><b>Digits not lined up:</b> “Put each digit in its place. Where does the 8 in 358 go?”</li><li><b>Starting at the left:</b> “Always begin with the ones.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to a place; partner B says the stem “___ tens add ___ tens is equal to ___ tens”. Swap each place.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Tiny:</b> “Is the 5 in 125 under the ones?”</li><li><b>Missing digits:</b> “What do you add to 3 to make 5?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agreeing with Nouf:</b> “Is the 5 in 125 under the ones?”</li><li><b>Missing digits:</b> “What do you add to 3 to make 5?”</li></ul>
 <h4>If stuck</h4><p>Use two 3-digit numbers first, then return to 4 digits.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and squared paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up the digits and add each place from the ones. Leave the two-step problem and the missing digits until the method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4,135 + 2,614 = 6,749. Shows: column addition, no exchange.</li><li>6,214 + 573 = 6,787. Shows: lines up a 3-digit number under a 4-digit number.</li></ul>
-<h4>Show call</h4><p>Tiny: 1,234 + 345 = 4,684. “What mistake did Tiny make?” (The digits are not lined up: 1,579.)</p>""",
+<h4>Show call</h4><p>Nouf: 1,234 + 345 = 4,684. “What mistake did Nouf make?” (The digits are not lined up: 1,579.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ ones add ___ ones is equal to ___ ones.” “There are no tens, so I write 0.”</p><h4>Support</h4><p>Place value counters (1, 10, 100, 1,000), a Th | H | T | O chart and squared paper.</p>""",
 }
@@ -303,10 +303,10 @@ _NOTES = {
              steps=["Ones: 2 + 5 = 7.", "Tens: 2 + 0 = 2.", "Hundreds: 1 + 6 = 7.", "Thousands: 4 + 2 = 6."],
              ell="Frame: “___ tens add 0 tens is equal to ___ tens.”", tier2="Cover all places but one with a card.",
              watch="Writing 0 for the tens (0 makes 0). Response: “2 tens add no tens. How many tens?”", tools=[COL(4122, 2605)]),
-        dict(intro="In this problem we check Tiny's working.", point="Tiny lined up 125 on the left, so the digits are in the wrong places.",
+        dict(intro="In this problem we check Nouf's working.", point="Nouf lined up 125 on the left, so the digits are in the wrong places.",
              steps=["Look at the 5 in 125. Is it under the ones? No.", "Write 125 again: 5 under the ones.", "Add: 5,827.", "Circle No."],
-             say="“Where should the 5 go?”", student="“Tiny is not correct. The digits are not lined up.”",
-             ell="Frame: “Tiny is not correct because ___.”", tier2="Make 125 with counters: 1 hundred, 2 tens, 5 ones. Where do they go?",
+             say="“Where should the 5 go?”", student="“Nouf is not correct. The digits are not lined up.”",
+             ell="Frame: “Nouf is not correct because ___.”", tier2="Make 125 with counters: 1 hundred, 2 tens, 5 ones. Where do they go?",
              watch="Agreeing because each column adds correctly. Response: “Is 125 worth 1 thousand? No, 1 hundred.”", tools=[COL(5702, 125)],
              reveals="Whether the student lines up by place value."),
         dict(intro="In this problem we find the missing digits.", point="Use the total: what adds to the top digit to make the answer digit?",

@@ -44,10 +44,10 @@
   {
    "id": "G2_Apply_number_bonds_within_10-exit-2",
    "n": 2,
-   "prompt": "Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.",
+   "prompt": "Ahmed says 30 + 5 = 80. Is Ahmed right? Circle. Then fix it.",
    "kind": "text",
    "answer_line": "Yes No\n30 + ___ = 80",
-   "read_aloud": "Say: \"Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.\"",
+   "read_aloud": "Say: \"Ahmed says 30 + 5 = 80. Is Ahmed right? Circle. Then fix it.\"",
    "ccss": "2.OA.B.2",
    "source_lesson": {
     "title": "Apply number bonds within 10",
@@ -58,8 +58,8 @@
    "answer_full": "No. 3 + 5 = 8, so 30 + 50 = 80",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">30 + <span class=\"box\"></span> = 80</p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny's work and fix it.",
-    "ell": "Frame: “Tiny is wrong because ___.”",
+    "introduce": "In this problem we check Ahmed's work and fix it.",
+    "ell": "Frame: “Ahmed is wrong because ___.”",
     "tier2": "Build 30 and 5 with counters: is it 80?"
    }
   }

@@ -1,0 +1,333 @@
+{
+ "warm-1": {
+  "goal": "We find: 38 + 50.",
+  "steps": [
+   "50 is 5 tens.",
+   "Count on 5 tens: 48, 58, 68, 78, 88.",
+   "The 8 ones stay.",
+   "So 38 + 50 = 88."
+  ],
+  "why": "3 tens and 5 tens make 8 tens. The 8 ones stay.",
+  "say": [
+   "50 is 5 tens.",
+   "The ones stay.",
+   "38 + 50 = 88."
+  ],
+  "answer": "38 + 50 = 88."
+ },
+ "pre-1": {
+  "goal": "We find: 100 − 40.",
+  "steps": [
+   "4 and 6 make 10.",
+   "Then 40 and 60 make 100.",
+   "So 100 − 40 = 60."
+  ],
+  "why": "40 + 60 = 100, so 100 take away 40 is 60.",
+  "say": [
+   "4 and 6 make 10.",
+   "40 and 60 make 100.",
+   "100 − 40 = 60."
+  ],
+  "answer": "100 − 40 = 60."
+ },
+ "ido-0": {
+  "goal": "We find: 330 − 60. Count back 6 tens.",
+  "steps": [
+   "Start at 330.",
+   "Count back 6 tens: 320, 310, 300, 290, 280, 270.",
+   "We went past 300, so the hundreds digit changed too.",
+   "So 330 − 60 = 270."
+  ],
+  "why": "330 has only 3 tens, so taking 6 tens goes past 300 into the 200s.",
+  "say": [
+   "Taking tens can pass a hundred.",
+   "The hundreds change.",
+   "330 − 60 = 270."
+  ],
+  "answer": "330 − 60 = 270."
+ },
+ "ido-1": {
+  "goal": "We find: 430 − 80. Jump back to the hundred.",
+  "steps": [
+   "The hundred before 430 is 400.",
+   "Split 80 into 30 and 50.",
+   "Jump − 30: 430 − 30 = 400.",
+   "Jump − 50: 400 − 50 = 350.",
+   "So 430 − 80 = 350."
+  ],
+  "why": "30 and 50 make 80, and the jumps go 430, 400, 350.",
+  "say": [
+   "The hundred before is 400.",
+   "Split 80 into 30 and 50.",
+   "430 − 80 = 350."
+  ],
+  "answer": "430 − 80 = 350."
+ },
+ "wedo-0": {
+  "goal": "We find: 247 − 70. Fill in the jumps.",
+  "steps": [
+   "Split 70 into 40 and 30.",
+   "Jump − 40: 247 − 40 = 207. The ones stay 7.",
+   "Jump − 30: 207 − 30 = 177.",
+   "We went past 200, so the hundreds digit changed.",
+   "So 247 − 70 = 177."
+  ],
+  "why": "40 and 30 make 70, and the jumps go 247, 207, 177.",
+  "say": [
+   "I split 70 into 40 and 30.",
+   "The ones stay 7.",
+   "247 − 70 = 177."
+  ],
+  "answer": "247 − 70 = 177."
+ },
+ "wedo-1": {
+  "goal": "We decide: which subtractions cross a hundred.",
+  "steps": [
+   "450 − 30: 5 tens, take 3. No.",
+   "420 − 50: 2 tens, take 5. Yes.",
+   "610 − 20: 1 ten, take 2. Yes.",
+   "380 − 70: 8 tens, take 7. No.",
+   "So circle 420 − 50 and 610 − 20."
+  ],
+  "why": "It crosses a hundred when we take more tens than the number has.",
+  "say": [
+   "Read the tens digit.",
+   "Take more tens? It crosses.",
+   "420 − 50 and 610 − 20."
+  ],
+  "answer": "420 − 50 and 610 − 20 cross a hundred."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing number in 530 − ? = 470.",
+  "steps": [
+   "Count the jumps back.",
+   "530 back to 500 is 30.",
+   "500 back to 470 is 30.",
+   "30 + 30 = 60.",
+   "So 530 − 60 = 470. The missing number is 60."
+  ],
+  "why": "The jumps back from 530 to 470 are 30 and 30, which make 60.",
+  "say": [
+   "530 to 500 is 30.",
+   "500 to 470 is 30.",
+   "530 − 60 = 470."
+  ],
+  "answer": "The missing number is 60."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 728 − 50 = 723 right?",
+  "steps": [
+   "50 is 5 tens, not 5 ones. Nouf took 5 ones.",
+   "728 has 2 tens. Jump − 20: 708.",
+   "Split 50 into 20 and 30. Jump − 30: 678.",
+   "So circle No. 728 − 50 = 678."
+  ],
+  "why": "50 is 5 tens, so the tens and hundreds change, not the ones.",
+  "say": [
+   "50 is 5 tens.",
+   "728 − 50 = 678.",
+   "Nouf is not right."
+  ],
+  "answer": "No. 728 − 50 = 678."
+ },
+ "youdo-0": {
+  "goal": "We find: the next number after 520, 510, 500.",
+  "steps": [
+   "The numbers go back 10 each time.",
+   "Find 10 less than 500.",
+   "500 has 0 tens. Exchange 1 hundred for 10 tens.",
+   "Take 1 ten.",
+   "So circle 490, not 499 or 400."
+  ],
+  "why": "10 less than 500 is 4 hundreds and 9 tens: 490.",
+  "say": [
+   "Count back in 10s.",
+   "520, 510, 500, 490.",
+   "The hundreds change."
+  ],
+  "answer": "The next number is 490.",
+  "note": "Card text does not show the start 520, 510, 500; it comes from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 615 − 50 on the number line.",
+  "steps": [
+   "615 has 1 ten. Jump − 10: 605.",
+   "Split 50 into 10 and 40.",
+   "Jump − 40: 605 − 40 = 565.",
+   "The ones stay 5.",
+   "So 615 − 50 = 565."
+  ],
+  "why": "10 and 40 make 50, and the jumps go 615, 605, 565.",
+  "say": [
+   "I split 50 into 10 and 40.",
+   "The ones stay 5.",
+   "615 − 50 = 565."
+  ],
+  "answer": "615 − 50 = 565."
+ },
+ "youdo-6": {
+  "goal": "We decide: why 520 − 70 crosses a hundred.",
+  "steps": [
+   "520 has only 2 tens.",
+   "We take away 7 tens.",
+   "7 tens is more than 2 tens, so we go past 500.",
+   "520 − 20 = 500, then 500 − 50 = 450.",
+   "So 520 − 70 = 450. It crosses 500."
+  ],
+  "why": "We take more tens than 520 has, so the hundreds digit changes from 5 to 4.",
+  "say": [
+   "520 has only 2 tens.",
+   "I take 7 tens.",
+   "I go past 500.",
+   "520 − 70 = 450."
+  ],
+  "answer": "520 has only 2 tens, so taking 7 tens goes past 500. 520 − 70 = 450."
+ },
+ "exit-0": {
+  "goal": "We find: 436 − 70. Fill in the jumps.",
+  "steps": [
+   "Split 70 into 30 and 40.",
+   "Jump − 30: 436 − 30 = 406.",
+   "Jump − 40: 406 − 40 = 366.",
+   "The ones stay 6.",
+   "So 436 − 70 = 366."
+  ],
+  "why": "30 and 40 make 70, and the jumps go 436, 406, 366.",
+  "say": [
+   "I split 70 into 30 and 40.",
+   "The ones stay 6.",
+   "436 − 70 = 366."
+  ],
+  "answer": "436 − 70 = 366.",
+  "note": "Exit answer key is empty; 366 is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 340 − 60 on the number line.",
+  "steps": [
+   "Jump back to 300: − 40.",
+   "60 is 40 and 20.",
+   "Jump − 20: 300 − 20 = 280.",
+   "So 340 − 60 = 280."
+  ],
+  "why": "40 and 20 make 60, and the jumps go 340, 300, 280.",
+  "say": [
+   "Jump to the hundred first.",
+   "60 is 40 and 20.",
+   "340 − 60 = 280."
+  ],
+  "answer": "340 − 60 = 280."
+ },
+ "youdo-2": {
+  "goal": "We find: 210 − 30.",
+  "steps": [
+   "210 has 1 ten. Jump back to the hundred: 210 − 10 = 200.",
+   "30 is 10 and 20.",
+   "Jump − 20: 200 − 20 = 180.",
+   "So 210 − 30 = 180."
+  ],
+  "why": "10 and 20 make 30, and the jumps go 210, 200, 180.",
+  "say": [
+   "30 is 10 and 20.",
+   "210 − 10 = 200.",
+   "200 − 20 = 180."
+  ],
+  "answer": "210 − 30 = 180."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 403 − 20 = 383 true?",
+  "steps": [
+   "403 has 0 tens, so we go past 400.",
+   "Count back 2 tens: 393, 383.",
+   "Compare with 383.",
+   "So circle True."
+  ],
+  "why": "2 jumps of 10 back from 403 land on 383.",
+  "say": [
+   "403 has 0 tens.",
+   "403, 393, 383.",
+   "It is True."
+  ],
+  "answer": "True. 403 − 20 = 383."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing digit in 5?2 − 60 = 462.",
+  "steps": [
+   "Add undoes subtract. Work back from 462.",
+   "462 + 40 = 502.",
+   "502 + 20 = 522. That adds 60 in all.",
+   "So the number is 522. Circle 2."
+  ],
+  "why": "522 − 60 = 462, so the missing tens digit is 2.",
+  "say": [
+   "Add undoes subtract.",
+   "462 + 60 = 522.",
+   "The missing digit is 2."
+  ],
+  "answer": "The missing digit is 2. 522 − 60 = 462."
+ },
+ "youdo-7": {
+  "goal": "We find: how many pens are left.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 325, 40 and 50.",
+   "Draw a Take away bar. The whole is 325. 40 and 50 go away. The part that is left is the ? box.",
+   "Step 1: take away 40: 325 − 40 = 285.",
+   "Step 2: take away 50 from 285.",
+   "So 285 − 50 = 235. 235 pens are left."
+  ],
+  "why": "Each part that goes away comes off the whole, one at a time.",
+  "say": [
+   "Step 1: 325 − 40 = 285.",
+   "Step 2: 285 − 50 = 235.",
+   "235 pens are left."
+  ],
+  "answer": "235 pens are left."
+ },
+ "exit-1": {
+  "goal": "We find: 260 − 90, and which digits changed.",
+  "steps": [
+   "260 has 6 tens. Jump back to 200: 260 − 60 = 200.",
+   "90 is 60 and 30. Jump − 30: 200 − 30 = 170.",
+   "Compare 260 and 170: the hundreds and tens changed.",
+   "So 260 − 90 = 170. Circle the tens and the hundreds."
+  ],
+  "why": "We take more tens than 260 has, so we go past 200 and the hundreds change too.",
+  "say": [
+   "90 is 60 and 30.",
+   "260 − 90 = 170.",
+   "Tens and hundreds changed."
+  ],
+  "answer": "260 − 90 = 170. The tens and the hundreds changed."
+ },
+ "warm-0": {
+  "goal": "We find: 15 − 8 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 8 is 5 and 3.",
+   "10 − 3 = 7.",
+   "So 15 − 8 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 8 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "3 more back is 7.",
+   "15 − 8 = 7."
+  ],
+  "answer": "15 − 8 = 7."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 90 dh.",
+   "So the total is 90 dirhams."
+  ],
+  "why": "50 + 25 + 10 + 5 = 90 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 90.",
+   "It is 90 dirhams."
+  ],
+  "answer": "The total is 90 dirhams."
+ }
+}

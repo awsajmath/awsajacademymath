@@ -1,0 +1,268 @@
+{
+ "wedo-1": {
+  "goal": "We find: when the bus arrives.",
+  "steps": [
+   "Start at 8:45.",
+   "Jump on 1 hour to 9:45.",
+   "Jump on 15 minutes to 10:00.",
+   "Jump on 10 more minutes to 10:10.",
+   "So the bus arrives at 10:10."
+  ],
+  "why": "From 8:45 to 10:10 is 1 hour and 25 minutes.",
+  "say": [
+   "Start at 8:45.",
+   "Jump the hours first.",
+   "It ends at 10:10."
+  ],
+  "answer": "The bus arrives at 10:10."
+ },
+ "pre-0": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ },
+ "warm-2": {
+  "goal": "We find: 250 ÷ 5 = ?",
+  "steps": [
+   "2 is less than 5: start with 25. 25 ÷ 5 = 5. 0 ÷ 5 = 0.",
+   "So 250 ÷ 5 = 50."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "250 ÷ 5 = 50."
+  ],
+  "answer": "250 ÷ 5 = 50."
+ },
+ "pre-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 3, 5 and 3 cm.",
+   "Add: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "The area is 48 cm². The length is 8 cm.",
+   "8 × ☐ = 48. Count up in 8s to 48: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps. The width is 6 cm.",
+   "Now the perimeter. Add each side once: 8 + 6 = 14. 14 + 8 = 22.",
+   "So 22 + 6 = 28. The perimeter is 28 cm."
+  ],
+  "why": "8 × 6 = 48, so the width is 6 cm. The perimeter adds all 4 sides.",
+  "say": [
+   "8 times what is 48?",
+   "The width is 6 cm.",
+   "Add each side once.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "youdo-0": {
+  "goal": "We find: QR 20 − QR 4.75 = ?",
+  "steps": [
+   "Draw a number line from QR 4.75 to QR 20.",
+   "Jump from QR 4.75 to QR 5: 25 dh.",
+   "Jump from QR 5 to QR 20: QR 15.",
+   "So the jumps make QR 15 and 25 dh. QR 15.25 is left."
+  ],
+  "why": "What is left is the gap from the money spent up to the money at the start.",
+  "say": [
+   "Coins to the next riyal.",
+   "Then notes to QR 20.",
+   "QR 15.25 is left."
+  ],
+  "answer": "QR 15.25"
+ },
+ "exit-1": {
+  "goal": "We find: how much ribbon is left in cm.",
+  "steps": [
+   "Change 2 m to cm: 2 m = 200 cm.",
+   "Draw a bar. The whole is 200 cm. One part is 35 cm.",
+   "Take away: 200 − 35 = 165.",
+   "Check: 35 + 165 = 200.",
+   "So 165 cm is left."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "Make the units the same.",
+   "2 m is 200 cm.",
+   "200 − 35 = 165.",
+   "165 cm is left."
+  ],
+  "answer": "2 m = 200 cm. 200 − 35 = 165 cm.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "warm-3": {
+  "goal": "We find: 3,600 + 2,750.",
+  "steps": [
+   "Write 3,600 and 2,750 in a chart, ones under ones.",
+   "Ones: 0 + 0 = 0.",
+   "Tens: 0 + 5 = 5.",
+   "Hundreds: 6 + 7 = 13. Write 3, exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "So 3,600 + 2,750 = 6,350."
+  ],
+  "why": "10 hundreds make 1 thousand, so the exchange keeps the total the same.",
+  "say": [
+   "Ones under ones.",
+   "10 hundreds make 1 thousand.",
+   "I exchange.",
+   "3,600 + 2,750 = 6,350."
+  ],
+  "answer": "3,600 + 2,750 = 6,350."
+ },
+ "pre-1": {
+  "goal": "We find: 5.00 − 1.75.",
+  "steps": [
+   "Write 5.00 over 1.75. Line up the decimal points.",
+   "Hundredths: 0 is less than 5, and there are no tenths.",
+   "Exchange 1 one for 10 tenths, then 1 tenth for 10 hundredths.",
+   "Now 4 ones, 9 tenths, 10 hundredths. 10 − 5 = 5.",
+   "Tenths: 9 − 7 = 2. Ones: 4 − 1 = 3.",
+   "So 5.00 − 1.75 = 3.25."
+  ],
+  "why": "There are no tenths, so we exchange from the ones first. The number keeps its value.",
+  "say": [
+   "No tenths? Exchange a one first.",
+   "Then exchange 1 tenth.",
+   "5.00 − 1.75 = 3.25."
+  ],
+  "answer": "5.00 − 1.75 = 3.25."
+ },
+ "youdo-6": {
+  "goal": "We find: how much water is in the tank now.",
+  "steps": [
+   "The whole is 3.5 liters. Take away 1.75 liters.",
+   "3.5 is 3.50. 3.50 − 1.75 = 1.75.",
+   "Then put 0.8 liters with what is left.",
+   "0.8 is 0.80. 1.75 + 0.80 = 2.55.",
+   "So there are 2.55 liters in the tank now."
+  ],
+  "why": "Water used is taken away, and water added is put back, one step at a time.",
+  "say": [
+   "Take away 1.75 first.",
+   "3.5 − 1.75 = 1.75.",
+   "1.75 + 0.8 = 2.55."
+  ],
+  "answer": "2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)"
+ },
+ "warm-1": {
+  "goal": "We find: the volume of a 2 by 2 by 2 cube.",
+  "steps": [
+   "1 layer: 2 × 2 = 4 cubes.",
+   "There are 2 layers.",
+   "4 × 2 = 8.",
+   "So the volume is 8 cm³."
+  ],
+  "why": "Volume counts the unit cubes: 1 layer, times the number of layers.",
+  "say": [
+   "Volume counts the unit cubes.",
+   "2 × 2 = 4.",
+   "4 × 2 = 8 cm³."
+  ],
+  "answer": "The volume is 8 cm³."
+ },
+ "youdo-2": {
+  "goal": "We find: the mean of 6, 8 and 10.",
+  "steps": [
+   "Add all the numbers: 6 + 8 + 10 = 24.",
+   "There are 3 numbers.",
+   "Share the total equally: 24 ÷ 3 = 8.",
+   "So the mean is 8."
+  ],
+  "why": "The mean shares the total equally, like level towers.",
+  "say": [
+   "The mean shares the total.",
+   "6 + 8 + 10 = 24.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "The mean is 8 (24 ÷ 3 = 8)."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × QR 12.50, then the change from QR 50.",
+  "steps": [
+   "Draw a bar model. The whole is QR 50, the money paid.",
+   "Riyals: 3 × QR 12 = QR 36. Dirhams: 3 × 50 dh = 150 dh.",
+   "Exchange 100 dh for QR 1. The cost is QR 37.50.",
+   "Count up. Jump from QR 37.50 to QR 38: 50 dh.",
+   "Jump from QR 38 to QR 50: QR 12.",
+   "So the jumps make QR 12 and 50 dh. Sara's change is QR 12.50."
+  ],
+  "why": "First we find the total cost. Then we count up to the money paid.",
+  "say": [
+   "3 books cost QR 37.50.",
+   "Count up to QR 50.",
+   "The change is QR 12.50."
+  ],
+  "answer": "QR 12.50"
+ },
+ "youdo-3": {
+  "goal": "We find: QR 50 ÷ 4 = ?",
+  "steps": [
+   "Draw a bar model: QR 50 in 4 equal parts.",
+   "Share the riyals: QR 50 ÷ 4 = QR 12, with QR 2 left over.",
+   "Exchange the QR 2 left over for 200 dh.",
+   "Share the dirhams: 200 dh ÷ 4 = 50 dh.",
+   "So each friend gets QR 12 and 50 dh: QR 12.50."
+  ],
+  "why": "Share equally means each part is the same. The riyals left over are exchanged for dirhams.",
+  "say": [
+   "Share the riyals.",
+   "Exchange QR 2 for 200 dh.",
+   "QR 12.50 each."
+  ],
+  "answer": "QR 12.50"
+ },
+ "exit-0": {
+  "goal": "We find: 3 × QR 7.50 = ?",
+  "steps": [
+   "Draw a bar model with 3 equal parts. Each part is QR 7.50.",
+   "Multiply the riyals: 3 × QR 7 = QR 21.",
+   "Multiply the dirhams: 3 × 50 dh = 150 dh.",
+   "150 dh is QR 1 and 50 dh. Exchange 100 dh for QR 1.",
+   "So QR 21 + QR 1 = QR 22. QR 22 and 50 dh is QR 22.50."
+  ],
+  "why": "Each one costs the same. Equal parts mean we multiply.",
+  "say": [
+   "3 equal parts.",
+   "Multiply riyals, then dirhams.",
+   "QR 22.50."
+  ],
+  "answer": "QR 22.50",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "warm-2": {
+  "goal": "We find: 72 ÷ 3 = ?",
+  "steps": [
+   "7 tens into 3 rows: 2 tens each. 1 ten is left.",
+   "Exchange it: 12 ones into 3 rows, 4 in each row.",
+   "So 72 ÷ 3 = 24."
+  ],
+  "why": "We share the tens, exchange the ten left for 10 ones, then share the ones.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "72 ÷ 3 = 24."
+  ],
+  "answer": "72 ÷ 3 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 7 + 2 = 9.",
+   "That is half the way around. Double it: 2 × 9.",
+   "So 2 × 9 = 18. The perimeter is 18 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: how many right angles the rectangle has.",
+  "steps": [
+   "Put a paper corner in each corner of the rectangle.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. A rectangle has 4 right angles."
+  ],
+  "why": "Every corner of a rectangle is a square corner.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "4 right angles."
+ },
+ "pre-2": {
+  "goal": "We find: the size of the turn.",
+  "steps": [
+   "Start at the gray arrow. It points up.",
+   "Follow the blue arrow to the red arrow. It points down.",
+   "Count the quarters: 2 quarter turns.",
+   "So the arrow makes a half turn."
+  ],
+  "why": "2 quarter turns make a half turn.",
+  "say": [
+   "Up to down.",
+   "2 quarter turns.",
+   "It is a half turn."
+  ],
+  "answer": "A half turn."
+ },
+ "warm-3": {
+  "goal": "We find: the size of the clockwise turn.",
+  "steps": [
+   "Start at the gray arrow. It points up.",
+   "Count the quarters the blue arrow goes around.",
+   "So 1 quarter. The arrow makes a quarter turn clockwise."
+  ],
+  "why": "Up to right is 1 of 4 equal parts of a full turn.",
+  "say": [
+   "Up to right, clockwise.",
+   "Count 1 quarter.",
+   "It is a quarter turn."
+  ],
+  "answer": "A quarter turn."
+ },
+ "ido-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
+   "The other line fits along the paper corner. The angle is the same.",
+   "So the angle is a right angle. Circle right."
+  ],
+  "why": "A right angle fits a square corner exactly.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "The angle is a right angle."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
+   "The other line is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "An acute angle is smaller than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "ido-2": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "An acute angle is smaller than a right angle. An obtuse angle is bigger.",
+   "The other line opens past the paper corner. The angle is bigger.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "youdo-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line is inside the paper corner. The angle is smaller.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "An acute angle is smaller than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than a right angle.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "youdo-1": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line fits along the paper corner. The angle is the same.",
+   "So the angle is a right angle. Circle right."
+  ],
+  "why": "A right angle fits a square corner exactly.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "The angle is a right angle."
+ },
+ "youdo-2": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line opens past the paper corner. The angle is bigger.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check with a paper corner.",
+   "It is bigger than a right angle.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "wedo-3": {
+  "goal": "We decide: the name of the angle between the hands at 3 o'clock.",
+  "steps": [
+   "Put a paper corner at the middle of the clock, one side on the minute hand.",
+   "The hour hand lies along the other side of the paper corner. The angle is the same.",
+   "So the angle is a right angle. Circle b) right."
+  ],
+  "why": "At 3 o'clock the hands make a square corner.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits the corner.",
+   "It is a right angle."
+  ],
+  "answer": "b) right. The angle is a right angle."
+ }
+}

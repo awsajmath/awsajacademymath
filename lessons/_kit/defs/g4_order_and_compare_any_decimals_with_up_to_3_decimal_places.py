@@ -44,8 +44,8 @@ L = dict(
              a="> (4 tenths are more than 0 tenths)"),
     ],
     wedo=[
-        dict(prompt="Tiny says: “0.13 is greater than 0.2. It has more digits.” Is Tiny right?",
-             svg=svg.speech("Tiny", "0.13 is greater than 0.2.|It has more digits.", 200), work=yes_no() + fr("0.2 {B} 0.13"),
+        dict(prompt="Rashid says: “0.13 is greater than 0.2. It has more digits.” Is Rashid right?",
+             svg=svg.speech("Rashid", "0.13 is greater than 0.2.|It has more digits.", 200), work=yes_no() + fr("0.2 {B} 0.13"),
              a="No. 0.2 > 0.13 (2 tenths are more than 1 tenth)."),
         dict(prompt="1. Write 0.32 with 3 decimal places. 2. Compare.", work=frs("0.32 = {B}", "0.32 {B} 0.302"), a="0.320. &gt;."),
         dict(prompt="Order the heights. Start with the smallest.", svg=cards(["1.5 m", "1.45 m", "1.405 m", "1.54 m"]), wide=True,
@@ -129,9 +129,9 @@ for p, g in zip(L["ido"], [
         watch="3.063 &gt; 3.41 because 63 &gt; 41. Response: “Tenths first: 0 tenths or 4 tenths?”", tools=[PV("3.41")]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we check Tiny.", point="0.2 = 0.20. 2 tenths are more than 1 tenth, so 0.2 &gt; 0.13.",
-        say="“Does more digits mean greater?”", student="“Tiny is not right. 2 tenths are more than 1 tenth.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Shade 0.2 and 0.13 on decimal grids.", watch="Agreeing with Tiny. Response: “Write 0.2 as 0.20. Now compare.”",
+    _gd(intro="In this problem we check Rashid.", point="0.2 = 0.20. 2 tenths are more than 1 tenth, so 0.2 &gt; 0.13.",
+        say="“Does more digits mean greater?”", student="“Rashid is not right. 2 tenths are more than 1 tenth.”", ell="Frame: “Rashid is not right because ___.”",
+        tier2="Shade 0.2 and 0.13 on decimal grids.", watch="Agreeing with Rashid. Response: “Write 0.2 as 0.20. Now compare.”",
         tools=[{"k": "decimalgrid", "shaded": 20}]),
     _gd(intro="In this problem we add a zero and compare.", point="0.32 = 0.320. Hundredths: 2 &gt; 0, so 0.32 &gt; 0.302.",
         say="“Write a zero so both have 3 places.”", ell="Frame: “I write a placeholder zero in the thousandths.”", tier2="Write both in one chart.",

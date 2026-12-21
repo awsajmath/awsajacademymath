@@ -1,0 +1,365 @@
+{
+ "warm-3": {
+  "goal": "We find: the rectangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 4 straight sides: 2 long and 2 short.",
+   "So the rectangle is in the middle. Circle it."
+  ],
+  "why": "The middle shape has 4 straight sides, 2 long and 2 short, and 4 square corners, so it is a rectangle.",
+  "say": [
+   "A rectangle has 4 sides",
+   "and 4 square corners.",
+   "The rectangle is",
+   "in the middle."
+  ],
+  "answer": "The rectangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 and 1 more make 5.",
+  "say": [
+   "4 and 1 more.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: 6 − 2 = ?",
+  "steps": [
+   "Count the apples: 6.",
+   "Cross out 2.",
+   "Count the apples left: 1, 2, 3, 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "6 take away 2 leaves 4.",
+  "say": [
+   "6 take away 2.",
+   "Count the apples left.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
+ },
+ "youdo-3": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "The last number you say is how many.",
+   "So there are 10 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 10 apples."
+  ],
+  "answer": "There are 10 apples."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-2": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 9 stars."
+  ],
+  "answer": "There are 9 stars."
+ },
+ "ido-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter and move it.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9, 10.",
+   "The last number you say is how many.",
+   "So there are 10 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 10.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 10 counters."
+  ],
+  "answer": "There are 10 counters."
+ },
+ "wedo-0": {
+  "goal": "We find: is the ten frame full? How many?",
+  "steps": [
+   "Count the red counters: 1, 2, 3, 4, 5, 6, 7.",
+   "Keep counting the yellow counters: 8, 9, 10.",
+   "There are no empty spaces.",
+   "So yes, the ten frame is full. There are 10."
+  ],
+  "why": "7 and 3 make 10. A full ten frame is 10.",
+  "say": [
+   "No empty spaces.",
+   "A full ten frame is 10.",
+   "There are 10."
+  ],
+  "answer": "Yes, the ten frame is full. There are 10."
+ },
+ "wedo-4": {
+  "goal": "We find: 6 and ? make 10.",
+  "steps": [
+   "The whole is 10. 6 counters are on the frame.",
+   "Count the empty spaces: 1, 2, 3, 4.",
+   "Draw 4 counters. Now the frame is full.",
+   "So 6 and 4 make 10."
+  ],
+  "why": "6 counters and 4 empty spaces fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 6.",
+   "6 and 4 make 10."
+  ],
+  "answer": "6 and 4 make 10."
+ },
+ "youdo-6": {
+  "goal": "We find: 7 and ? make 10.",
+  "steps": [
+   "The whole is 10. 7 counters are on the frame.",
+   "Count the empty spaces: 1, 2, 3.",
+   "Draw 3 counters. Now the frame is full.",
+   "So 7 and 3 make 10."
+  ],
+  "why": "7 counters and 3 empty spaces fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 7.",
+   "7 and 3 make 10."
+  ],
+  "answer": "7 and 3 make 10."
+ },
+ "exit-1": {
+  "goal": "We find: 1 and ? make 10.",
+  "steps": [
+   "The whole is 10. 1 counter is on the frame.",
+   "Count the empty spaces: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "Draw 9 counters. Now the frame is full.",
+   "So 1 and 9 make 10."
+  ],
+  "why": "1 counter and 9 empty spaces fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 1.",
+   "1 and 9 make 10."
+  ],
+  "answer": "1 and 9 make 10."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 6 or 9.",
+  "steps": [
+   "Line up 6 dots and 9 dots, one under the other.",
+   "Match each dot with a partner. 3 of the 9 dots have no partner.",
+   "9 is more than 6.",
+   "So 9 is greater. Circle 9."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "Match each dot.",
+   "3 dots have no partner.",
+   "9 is greater."
+  ],
+  "answer": "9 is greater than 6. Circle 9."
+ },
+ "exit-0": {
+  "goal": "We decide: does the ten frame show 10.",
+  "steps": [
+   "Count the red counters: 1, 2.",
+   "Keep counting the yellow counters: 3, 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces. The frame is full.",
+   "So yes, it shows 10. Circle yes."
+  ],
+  "why": "2 and 8 make 10, and a full ten frame is 10 in any colors.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "2 and 8 make 10.",
+   "I circle yes."
+  ],
+  "answer": "Yes, it shows 10.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is the ten frame full? How many.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "There are no empty spaces.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "So yes, the ten frame is full. There are 10."
+  ],
+  "why": "No empty spaces means full, and a full ten frame is always 10.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "Full is 10.",
+   "There are 10."
+  ],
+  "answer": "Yes, the ten frame is full. There are 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 4 and 6 make .",
+  "steps": [
+   "Count the red dots: 1, 2, 3, 4.",
+   "Count on the yellow dots: 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So 4 and 6 make 10."
+  ],
+  "why": "4 red and 6 yellow fill the frame, and a full ten frame is 10.",
+  "say": [
+   "Two colors,",
+   "the frame is full.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 and 6 make 10."
+ },
+ "wedo-1": {
+  "goal": "We decide: is the ten frame full? How many more make 10.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "1 space has no dot. The frame is not full.",
+   "The empty space needs 1 more dot.",
+   "So no, it is not full. 1 more makes 10."
+  ],
+  "why": "9 is not full, and 1 more fills the frame: 10.",
+  "say": [
+   "1 space is empty.",
+   "It is not full.",
+   "I circle no.",
+   "1 more makes 10."
+  ],
+  "answer": "No. 1 more makes 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 5 and 5 make .",
+  "steps": [
+   "Count the red dots: 1, 2, 3, 4, 5.",
+   "Count on the yellow dots: 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So 5 and 5 make 10."
+  ],
+  "why": "5 and 5 fill the frame, and a full ten frame is 10.",
+  "say": [
+   "5 and 5",
+   "fill the frame.",
+   "5 and 5 make 10."
+  ],
+  "answer": "5 and 5 make 10."
+ },
+ "youdo-0": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "2 spaces have no dot.",
+   "So no, the ten frame is not full. Circle no."
+  ],
+  "why": "There are only 8 counters, and empty spaces mean not full.",
+  "say": [
+   "2 spaces are empty.",
+   "It is not full.",
+   "I circle no."
+  ],
+  "answer": "No, it is not full. There are 8.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So yes, the ten frame is full. Circle yes."
+  ],
+  "why": "No empty spaces means full, and a full ten frame is 10.",
+  "say": [
+   "No empty spaces",
+   "means full.",
+   "I circle yes."
+  ],
+  "answer": "Yes, it is full. There are 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: is the ten frame full.",
+  "steps": [
+   "Touch each space, 1 at a time.",
+   "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "1 space has no dot.",
+   "So no, the ten frame is not full. Circle no."
+  ],
+  "why": "There are only 9 counters, and an empty space means not full.",
+  "say": [
+   "1 space is empty.",
+   "It is not full.",
+   "I circle no."
+  ],
+  "answer": "No, it is not full. There are 9.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: 3 and 7 make .",
+  "steps": [
+   "Count the red dots: 1, 2, 3.",
+   "Count on the yellow dots: 4, 5, 6, 7, 8, 9, 10.",
+   "There are no empty spaces.",
+   "So 3 and 7 make 10."
+  ],
+  "why": "3 and 7 fill the frame, and a full ten frame is 10.",
+  "say": [
+   "3 and 7",
+   "fill the frame.",
+   "3 and 7 make 10."
+  ],
+  "answer": "3 and 7 make 10."
+ },
+ "youdo-7": {
+  "goal": "We find: how many ones are in 1 ten.",
+  "steps": [
+   "Draw the rod: a long box split into squares.",
+   "Tick each square as you count: 1, 2, 3, 4, 5.",
+   "Keep going: 6, 7, 8, 9, 10.",
+   "So there are 10 ones in 1 ten."
+  ],
+  "why": "A ten rod is 10 ones joined together.",
+  "say": [
+   "10 ones make",
+   "1 ten.",
+   "There are 10 ones."
+  ],
+  "answer": "There are 10 ones in 1 ten.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

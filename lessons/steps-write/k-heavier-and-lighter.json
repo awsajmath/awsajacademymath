@@ -1,0 +1,333 @@
+{
+ "warm-0": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 6 − 1 = ?",
+  "steps": [
+   "Count the balls: 6.",
+   "Cross out 1.",
+   "Count the balls left: 1, 2, 3, 4, 5.",
+   "So 6 − 1 = 5."
+  ],
+  "why": "6 take away 1 leaves 5.",
+  "say": [
+   "6 take away 1.",
+   "Count the balls left.",
+   "6 − 1 = 5."
+  ],
+  "answer": "6 − 1 = 5."
+ },
+ "pre-0": {
+  "goal": "We decide: which one is heavy?",
+  "steps": [
+   "Think: which one is hard to lift?",
+   "A melon is hard to lift. A paper clip is easy.",
+   "So circle A, the melon. It is heavy."
+  ],
+  "why": "Heavy is hard to lift.",
+  "say": [
+   "Heavy is hard to lift.",
+   "A, the melon, is heavy."
+  ],
+  "answer": "A, the melon, is heavy."
+ },
+ "pre-2": {
+  "goal": "We decide: which one is light?",
+  "steps": [
+   "Think: which one is easy to lift?",
+   "A pencil is easy to lift.",
+   "So circle B, the pencil. It is light."
+  ],
+  "why": "Light is easy to lift.",
+  "say": [
+   "Light is easy to lift.",
+   "B, the pencil, is light."
+  ],
+  "answer": "B, the pencil, is light."
+ },
+ "ido-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is down.",
+   "The sweet side is up.",
+   "So circle the apple. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The apple is heavier."
+  ],
+  "answer": "The apple is heavier."
+ },
+ "ido-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The pencil side is up.",
+   "The book side is down.",
+   "So circle the pencil. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The side that goes up is lighter.",
+   "The pencil is lighter."
+  ],
+  "answer": "The pencil is lighter."
+ },
+ "wedo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "The can side is up.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "youdo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "The clip side is up.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
+ },
+ "youdo-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The spoon side is up.",
+   "The bucket side is down.",
+   "So circle the spoon. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The side that goes up is lighter.",
+   "The spoon is lighter."
+  ],
+  "answer": "The spoon is lighter."
+ },
+ "youdo-3": {
+  "goal": "We decide: is the car heavier or lighter than the ball?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The car side is down.",
+   "The ball side is up.",
+   "So circle heavier. The car is heavier than the ball."
+  ],
+  "why": "Down is heavier. Up is lighter.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The car is heavier than the ball."
+  ],
+  "answer": "The car is heavier than the ball."
+ },
+ "exit-0": {
+  "goal": "We decide: is the bucket heavier or lighter than the ball?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The bucket side is down.",
+   "The ball side is up.",
+   "So circle heavier. The bucket is heavier than the ball."
+  ],
+  "why": "Down is heavier. Up is lighter.",
+  "say": [
+   "The side that goes down is heavier.",
+   "The bucket is heavier than the ball."
+  ],
+  "answer": "The bucket is heavier than the ball.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "ido-2": {
+  "goal": "We decide: are the two sides the same or not the same?",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level.",
+   "Level means both sides have the same mass.",
+   "So circle the same."
+  ],
+  "why": "Level means the same mass.",
+  "say": [
+   "Level means the same mass.",
+   "The two sides are the same."
+  ],
+  "answer": "The two sides are the same."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Majid right that the balloon is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The can side went down.",
+   "The balloon side is up.",
+   "So circle False. The can is heavier, even though the balloon is bigger."
+  ],
+  "why": "Bigger is not always heavier. The can side went down.",
+  "say": [
+   "Bigger is not always heavier.",
+   "The can side went down."
+  ],
+  "answer": "False. The can side went down, so the can is heavier."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Majid right that the ball is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The ball is higher. Its side is up.",
+   "Up is lighter.",
+   "So circle False. The ball is lighter."
+  ],
+  "why": "The side that goes up is lighter.",
+  "say": [
+   "The side that goes up is lighter.",
+   "The ball is lighter."
+  ],
+  "answer": "False. The ball is higher, so it is lighter."
+ },
+ "wedo-3": {
+  "goal": "We find: all the words for the car.",
+  "steps": [
+   "Think of a real car.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "So circle heavy and large."
+  ],
+  "why": "A real car is heavy and large. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The car is heavy and large."
+  ],
+  "answer": "The car is heavy and large."
+ },
+ "youdo-2": {
+  "goal": "We decide: are the two sides the same or not the same?",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level.",
+   "Level means both sides have the same mass.",
+   "So circle the same."
+  ],
+  "why": "Level means the same mass.",
+  "say": [
+   "Level means the same mass.",
+   "The two sides are the same."
+  ],
+  "answer": "The two sides are the same."
+ },
+ "youdo-4": {
+  "goal": "We decide: which picture shows the ball lighter than the bottle?",
+  "steps": [
+   "The lighter side goes up.",
+   "The ball is lighter, so its side must be up.",
+   "In A, the ball side is up.",
+   "So circle A."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "Circle A."
+  ],
+  "answer": "A shows this: the ball side is up."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Majid right that the bag is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The can side went down.",
+   "The bag side is up.",
+   "So circle False. The can is heavier, even though the bag is bigger."
+  ],
+  "why": "Bigger is not always heavier. The can side went down.",
+  "say": [
+   "Bigger is not always heavier.",
+   "The can side went down."
+  ],
+  "answer": "False. The can side went down, so the can is heavier."
+ },
+ "youdo-6": {
+  "goal": "We find: all the words for the paper clip.",
+  "steps": [
+   "Think of a real paper clip.",
+   "Is it light? Yes.",
+   "Is it small? Yes.",
+   "So circle light and small."
+  ],
+  "why": "A paper clip is light and small. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The paper clip is light and small."
+  ],
+  "answer": "The paper clip is light and small."
+ },
+ "youdo-7": {
+  "goal": "We decide: which picture is right for a book and a pencil?",
+  "steps": [
+   "A book is heavier than a pencil.",
+   "The heavier side goes down.",
+   "In A, the book side is down.",
+   "So circle A."
+  ],
+  "why": "A book is heavier than a pencil, so the book side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "Circle A."
+  ],
+  "answer": "A is right: the heavier book goes down."
+ },
+ "exit-1": {
+  "goal": "We find: all the words for the melon.",
+  "steps": [
+   "Think of a real melon.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "So circle heavy and large."
+  ],
+  "why": "A melon is heavy and large. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The melon is heavy and large."
+  ],
+  "answer": "The melon is heavy and large."
+ },
+ "warm-3": {
+  "goal": "We find: the difference between 7 and 4.",
+  "steps": [
+   "Line up 7 cubes and 4 cubes.",
+   "Match each of the 4 cubes with 1 cube.",
+   "Count the cubes with no match: 3.",
+   "So the difference is 3."
+  ],
+  "why": "The cubes with no match show how many more 7 is than 4.",
+  "say": [
+   "I match the cubes.",
+   "The extra cubes are the difference.",
+   "7 is 3 more than 4."
+  ],
+  "answer": "The difference is 3."
+ }
+}

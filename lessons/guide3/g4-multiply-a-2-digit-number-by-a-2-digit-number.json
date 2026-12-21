@@ -76,10 +76,10 @@
   {
    "n": 9,
    "say": "Estimate first: 30 × 40 is 1,200.",
-   "ask": "Is Sam right?",
+   "ask": "Is Saad right?",
    "look_for": {
-    "right": "No. Estimate 30 × 40 = 1,200. Sam forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
-    "mistake": "Agrees with Sam: does not estimate."
+    "right": "No. Estimate 30 × 40 = 1,200. Saad forgot the placeholder 0: 28 × 40 = 1,120, so 28 + 1,120 = 1,148",
+    "mistake": "Agrees with Saad: does not estimate."
    }
   },
   {
@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Check each partial product.",
-   "ask": "What is Tiny's mistake?",
+   "ask": "What is Majid's mistake?",
    "look_for": {
-    "right": "Tiny forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
+    "right": "Majid forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
     "mistake": "Says the mistake is in 720: does not check 36 × 4."
    }
   },
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Estimate first: 50 × 60 is 3,000.",
-   "ask": "Why is Kim wrong?",
+   "ask": "Why is Khadija wrong?",
    "look_for": {
-    "right": "No. 50 × 60 = 3,000, so 423 is far too small. Kim forgot the 0 placeholder. 47 × 63 = 2,961",
-    "mistake": "Agrees with Kim: does not estimate."
+    "right": "No. 50 × 60 = 3,000, so 423 is far too small. Khadija forgot the 0 placeholder. 47 × 63 = 2,961",
+    "mistake": "Agrees with Khadija: does not estimate."
    }
   }
  ]

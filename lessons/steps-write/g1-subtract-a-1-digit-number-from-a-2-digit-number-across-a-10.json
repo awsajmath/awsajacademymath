@@ -1,0 +1,202 @@
+{
+ "warm-1": {
+  "goal": "We find: the shape with no corners.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side.",
+   "Feel for a corner (vertex), where 2 sides meet.",
+   "The circle is curved all the way round. No corners.",
+   "So circle the circle."
+  ],
+  "why": "A circle is curved all the way round, so it has no corners.",
+  "say": [
+   "A circle is curved.",
+   "It has no corners.",
+   "I circle the circle."
+  ],
+  "answer": "The circle is the shape with no corners."
+ },
+ "warm-0": {
+  "goal": "We find: 9 − 3 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 9 − 3 = 6."
+  ],
+  "why": "9 take away 3 leaves 6. Check: 6 + 3 = 9.",
+  "say": [
+   "9 take away 3.",
+   "Count what is left.",
+   "9 − 3 = 6."
+  ],
+  "answer": "9 − 3 = 6."
+ },
+ "warm-3": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: 15 − 5 = ?",
+  "steps": [
+   "15 is 10 and 5.",
+   "Think 5 − 5 = 0.",
+   "Only the 10 is left.",
+   "So 15 − 5 = 10."
+  ],
+  "why": "The 10 stays. 5 − 5 = 0. Check: 10 + 5 = 15.",
+  "say": [
+   "15 is 10 and 5.",
+   "5 − 5 = 0.",
+   "15 − 5 = 10."
+  ],
+  "answer": "15 − 5 = 10."
+ },
+ "ido-0": {
+  "goal": "We find: 45 − 8 = ?",
+  "steps": [
+   "From 45, jump back 5 to reach 40.",
+   "Split 8: 5 and 3.",
+   "45 − 5 = 40.",
+   "40 − 3 = 37.",
+   "So 8 is 5 and 3, 45 − 5 = 40, and 40 − 3 = 37."
+  ],
+  "why": "We took 5 to get to 40. Then 3 more. 5 and 3 make 8.",
+  "say": [
+   "8 is 5 and 3.",
+   "45 − 5 = 40.",
+   "40 − 3 = 37."
+  ],
+  "answer": "8 is 5 and 3. 45 − 5 = 40. 40 − 3 = 37, so 45 − 8 = 37."
+ },
+ "ido-1": {
+  "goal": "We find: 23 − 7 = ?",
+  "steps": [
+   "23 is 2 tens and 3 ones.",
+   "3 ones: not enough to take 7.",
+   "Exchange 1 ten for 10 ones: 1 ten and 13 ones.",
+   "13 − 7 = 6. 1 ten and 6 ones is 16.",
+   "So 23 − 7 = 16."
+  ],
+  "why": "The number is still 23 after the exchange. Check on the number line: 23 − 3 = 20, 20 − 4 = 16.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "23 − 7 = 16."
+  ],
+  "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6, so 23 − 7 = 16."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Amna correct that 34 − 7 = 33?",
+  "steps": [
+   "7 is 4 and 3.",
+   "Take 4 first to reach 30: 34 − 4 = 30.",
+   "Take 3 more: 30 − 3 = 27.",
+   "So circle No. 34 − 7 = 27. Amna took 4 from 7."
+  ],
+  "why": "We take 7 away from 34, not 4 from 7.",
+  "say": [
+   "Back to 30 first.",
+   "Then take 3 more.",
+   "34 − 7 = 27."
+  ],
+  "answer": "No. 34 − 7 = 27."
+ },
+ "warm-2": {
+  "goal": "We find: 25 dh + 5 dh = ?",
+  "steps": [
+   "Start at 25 dh, the bigger amount.",
+   "Count on 5 dh.",
+   "So 25 dh + 5 dh = 30 dh. That is 30 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Start at 25 dh.",
+   "Count on 5.",
+   "30 dirhams."
+  ],
+  "answer": "30 dirhams"
+ },
+ "wedo-0": {
+  "goal": "We find: 43 − 7.",
+  "steps": [
+   "Draw a number line. Start at 43.",
+   "Split 7 into 3 and 4.",
+   "Jump back 3 to the ten: 43 − 3 = 40.",
+   "Jump back 4 more: 40 − 4 = 36.",
+   "So 43 − 7 = 36."
+  ],
+  "why": "We jumped back to 40 first, then took the rest. 3 and 4 make 7.",
+  "say": [
+   "7 is 3 and 4.",
+   "43 − 3 = 40.",
+   "40 − 4 = 36."
+  ],
+  "answer": "7 is 3 and 4. 43 − 3 = 40. 40 − 4 = 36, so 43 − 7 = 36."
+ },
+ "youdo-2": {
+  "goal": "We find: 31 − 4.",
+  "steps": [
+   "Write 31 over 4, ones under ones.",
+   "Ones: 1 is less than 4. Exchange 1 ten for 10 ones.",
+   "Now 2 tens and 11 ones. 11 − 4 = 7.",
+   "Tens: 2. Nothing to take away.",
+   "So 31 − 4 = 27."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "11 − 4 = 7.",
+   "31 − 4 = 27."
+  ],
+  "answer": "Exchange: 2 tens and 11 ones. 11 − 4 = 7. 31 − 4 = 27."
+ },
+ "youdo-3": {
+  "goal": "We find: 31 − 7, 64 − 9, 32 − 8 and 74 − 9.",
+  "steps": [
+   "Jump back to the ten first. Then take away the rest.",
+   "31 − 1 = 30. 30 − 6 = 24.",
+   "64 − 4 = 60. 60 − 5 = 55.",
+   "32 − 2 = 30. 30 − 6 = 24.",
+   "74 − 4 = 70. 70 − 5 = 65.",
+   "So the answers are 24, 55, 24 and 65."
+  ],
+  "why": "Jumping back to the ten first splits each take away into 2 easy parts.",
+  "say": [
+   "Jump back to the ten.",
+   "Then take away the rest.",
+   "24, 55, 24 and 65."
+  ],
+  "answer": "31 − 7 = 24. 64 − 9 = 55. 32 − 8 = 24. 74 − 9 = 65."
+ },
+ "wedo-1": {
+  "goal": "We find: 32 − 2 = ? and 32 − 5.",
+  "steps": [
+   "32 − 2: start at 32. Jump back 2 to the ten: 30.",
+   "32 − 5: 5 is 2 and 3. Jump back 2 to 30.",
+   "Then jump back 3 more: 30 − 3 = 27.",
+   "So 32 − 2 = 30 and 32 − 5 = 27."
+  ],
+  "why": "We jump back to the ten first, then take away the rest.",
+  "say": [
+   "I jump back to the ten.",
+   "5 is 2 and 3.",
+   "30 − 3 = 27."
+  ],
+  "answer": "32 − 2 = 30. 32 − 5 = 27."
+ }
+}

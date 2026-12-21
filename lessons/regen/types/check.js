@@ -111,7 +111,7 @@
       return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, v.b, c) });
     },
     demo: [{ label: 'G2, 548 + 30 = 848', params: { grade: 'G2', tier: 1 }, values: { a: 548, b: 30, op: '+', shown: 848, wrong: 848, why: '848 = changed the hundreds, not the tens.', ctx: 5 },
-      src: 'Grade 2 · Add and subtract 1s, 10s and 100s · "Tiny says 548 + 30 = 848. Circle True or False." (exact)' }]
+      src: 'Grade 2 · Add and subtract 1s, 10s and 100s · "Dawood says 548 + 30 = 848. Circle True or False." (exact)' }]
   });
 
   // ======================================================================== check_multdiv
@@ -163,7 +163,7 @@
       return finish(P, v, e + ' = ' + fmt(v.shown) + '.', e + ' = ' + fmt(c), v.shown === c, 'Work out ' + e + '.', v.why, { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, c) });
     },
     demo: [{ label: 'G4, 38 × 1,000 = 3,800', params: { grade: 'G4', tier: 2 }, values: { a: 38, b: 1000, op: '×', shown: 3800, wrong: 3800, why: '3,800 = wrote one zero too few.', ctx: 4 },
-      src: 'Grade 4 · Multiply by 10, 100 and 1,000 · "Tiny says 38 × 1,000 = 3,800. Is Tiny right?" (exact)' }]
+      src: 'Grade 4 · Multiply by 10, 100 and 1,000 · "Tariq says 38 × 1,000 = 3,800. Is Tariq right?" (exact)' }]
   });
 
   // ======================================================================== check_decimal
@@ -289,7 +289,7 @@
       return finish(P, v, v.e + ' = ' + v.shown + '.', v.e + ' = ' + v.C, v.shown === v.C, 'Work out ' + v.e + '.', v.why, {});
     },
     demo: [{ label: 'G4, 1/2 + 1/4 = 2/6', params: { grade: 'G4', tier: 2 }, values: { e: '1/2 + 1/4', C: '3/4', shown: '2/6', why: '2/6 = added the tops and the bottoms.', ctx: 1 },
-      src: 'Grade 4 · Add fractions · "Tiny says 1/2 + 1/4 = 2/6. Is Tiny right?" (exact)' }]
+      src: 'Grade 4 · Add fractions · "Nouf says 1/2 + 1/4 = 2/6. Is Nouf right?" (exact)' }]
   });
 
   // ======================================================================== statements (Tim, 5 Dec)

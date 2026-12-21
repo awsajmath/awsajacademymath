@@ -22,6 +22,6 @@
   {"n": 20, "say": "Let's share 9 stars into 3 groups.", "ask": "How many in each group?", "look_for": {"right": "3", "mistake": "Writes 9: counts all the stars."}},
   {"n": 21, "say": "Let's share 8 counters into 4 groups.", "ask": "How many in each group?", "look_for": {"right": "a) 2", "mistake": "Circles b) 4: picks the number of groups."}},
   {"n": 22, "say": "Let's share 20 balls into 5 boxes.", "ask": "How many in each box?", "look_for": {"right": "4", "mistake": "Writes 5: writes the number of boxes."}},
-  {"n": 23, "say": "Tiny shares 10 counters into 2 groups.", "ask": "Is Tiny right?", "look_for": {"right": "False. 6 and 4 are not equal: 5 in each.", "mistake": "Circles True: sees 2 groups and does not count them."}},
+  {"n": 23, "say": "Maha shares 10 counters into 2 groups.", "ask": "Is Maha right?", "look_for": {"right": "False. 6 and 4 are not equal: 5 in each.", "mistake": "Circles True: sees 2 groups and does not count them."}},
   {"n": 24, "say": "Let's share 15 counters into 5 groups.", "ask": "How many in each group?", "look_for": {"right": "3", "mistake": "Writes 5: writes the number of groups."}}
  ]}

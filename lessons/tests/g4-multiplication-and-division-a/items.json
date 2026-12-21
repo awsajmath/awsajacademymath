@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W30",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "G4_Multiply_by_10_100_and_1000",
      "title": "Multiply by 10, 100 and 1,000",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.2"
@@ -42,7 +42,7 @@
     {
      "id": "G4_Divide_by_10_100_and_1000",
      "title": "Divide by 10, 100 and 1,000",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.2"
@@ -52,7 +52,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -61,7 +61,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -70,7 +70,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -79,7 +79,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.2"
      ],
@@ -154,13 +154,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W33) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-a/standard-pre.pdf",
      "key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
      "pages": 6,
@@ -198,7 +198,7 @@
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -239,7 +239,7 @@
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g4-divide-by-10-100-and-1000/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -281,7 +281,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -320,7 +320,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -360,7 +360,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W29",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -399,7 +399,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -442,7 +442,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -458,7 +458,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-a/standard-post.pdf",
      "key": "g4-multiplication-and-division-a/standard-post-key.pdf",
      "pages": 2,
@@ -496,7 +496,7 @@
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W05",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -537,7 +537,7 @@
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g4-divide-by-10-100-and-1000/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "chart"
        },
@@ -578,7 +578,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -616,7 +616,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -654,7 +654,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "row"
        },
@@ -693,7 +693,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -736,7 +736,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -754,12 +754,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -768,7 +768,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -777,7 +777,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -786,7 +786,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -795,7 +795,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -804,7 +804,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "4.OA.A.2"
      ],
@@ -861,13 +861,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W29) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W33) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
      "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
      "pages": 5,
@@ -905,7 +905,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -944,7 +944,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -984,7 +984,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -1023,7 +1023,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1066,7 +1066,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1082,7 +1082,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-a/priority-post.pdf",
      "key": "g4-multiplication-and-division-a/priority-post-key.pdf",
      "pages": 2,
@@ -1119,7 +1119,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -1157,7 +1157,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -1195,7 +1195,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "row"
        },
@@ -1234,7 +1234,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1277,7 +1277,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1295,12 +1295,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W28",
+     "week": "W32",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1309,7 +1309,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1318,7 +1318,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1327,7 +1327,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -1336,7 +1336,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "4.OA.A.2"
      ],
@@ -1429,13 +1429,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W32) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-multiplication-and-division-a/essential-pre.pdf",
      "key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
      "pages": 6,
@@ -1473,7 +1473,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -1511,7 +1511,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -1550,7 +1550,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -1589,7 +1589,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1628,7 +1628,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1670,7 +1670,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "times_bars"
        },
@@ -1709,7 +1709,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1751,7 +1751,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 2",
         "helper": "U"
        },
@@ -1763,7 +1763,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-multiplication-and-division-a/essential-post.pdf",
      "key": "g4-multiplication-and-division-a/essential-post-key.pdf",
      "pages": 2,
@@ -1800,7 +1800,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1846,7 +1846,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1884,7 +1884,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -1926,7 +1926,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1965,7 +1965,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2008,7 +2008,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2047,7 +2047,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -2090,7 +2090,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 3",
         "helper": "M"
        },
@@ -2401,8 +2401,8 @@
     ],
     "review": false,
     "ccss_label": "1.NBT.B.2",
-    "prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
-    "form_prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
+    "prompt": "Luay says: “84 = 20 + 60.” Circle True or False.",
+    "form_prompt": "Luay says: “84 = 20 + 60.” Circle True or False.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
@@ -2414,8 +2414,8 @@
     "paper_answer": "False",
     "answer_full": "False. 20 + 60 = 80, not 84.",
     "points": 1,
-    "help": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Luay says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Luay says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "True False",
     "scoring": "auto",

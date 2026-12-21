@@ -1,0 +1,342 @@
+{
+ "warm-0": {
+  "goal": "We find: 36 + 20 = ?",
+  "steps": [
+   "20 is 2 tens.",
+   "36 has 3 tens and 6 ones.",
+   "3 tens + 2 tens = 5 tens. The 6 ones stay.",
+   "So 36 + 20 = 56."
+  ],
+  "why": "5 tens and 6 ones make 56.",
+  "say": [
+   "20 is 2 tens.",
+   "Only the tens change.",
+   "36, 46, 56.",
+   "36 + 20 = 56."
+  ],
+  "answer": "36 + 20 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 6 hundreds, 1 ten, 2 ones.",
+  "steps": [
+   "Hundreds: 6. Tens: 1. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 612."
+  ],
+  "why": "Each count is the digit in its column: 6 hundreds, 1 ten and 2 ones is 612.",
+  "say": [
+   "Each count in its column.",
+   "The number is 612."
+  ],
+  "answer": "The number is 612."
+ },
+ "warm-2": {
+  "goal": "We find: the money: 50 dh, 10 dh, 1 dh, 1 dh, 1 dh.",
+  "steps": [
+   "Start with the coin worth the most: 50 dh.",
+   "Add 10 dh: 60.",
+   "Count on the 1 dh coins: 61, 62, 63.",
+   "So the money is 63 dirhams."
+  ],
+  "why": "50 + 10 + 3 = 63.",
+  "say": [
+   "Start with the greatest coin.",
+   "50, 60, 61, 62, 63.",
+   "There are 63 dirhams."
+  ],
+  "answer": "The money is 63 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a dot on one side.",
+   "Count round the shape: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "Stop when you get back to the dot.",
+   "So the shape has 8 sides."
+  ],
+  "why": "We counted each side once, from the dot back to the dot.",
+  "say": [
+   "Mark the first side.",
+   "Count each side once.",
+   "The shape has 8 sides."
+  ],
+  "answer": "The shape has 8 sides."
+ },
+ "pre-0": {
+  "goal": "We find: count in 4s: 8, 12, ?",
+  "steps": [
+   "Each number is 4 more.",
+   "Check: 8 + 4 = 12.",
+   "12 + 4 = 16.",
+   "So the numbers are 8, 12, 16."
+  ],
+  "why": "One more jump of 4 from 12 lands on 16.",
+  "say": [
+   "Each number is 4 more.",
+   "8, 12, 16."
+  ],
+  "answer": "The numbers are 8, 12, 16."
+ },
+ "pre-1": {
+  "goal": "We find: double 6 = ?",
+  "steps": [
+   "Double means 2 groups of the same number.",
+   "Double 6 is 6 + 6.",
+   "Count on 6 from 6: 7, 8, 9, 10, 11, 12.",
+   "So double 6 = 12."
+  ],
+  "why": "2 groups of 6 make 12.",
+  "say": [
+   "Double is 2 groups.",
+   "6 + 6 = 12.",
+   "Double 6 is 12."
+  ],
+  "answer": "Double 6 is 12."
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 4?",
+  "steps": [
+   "Each group has 4.",
+   "Count the groups, not the counters: 1, 2, 3.",
+   "So there are 3 groups of 4."
+  ],
+  "why": "We count groups, not counters. There are 3 groups of 4.",
+  "say": [
+   "Count the groups.",
+   "Not the counters.",
+   "There are 3 groups of 4."
+  ],
+  "answer": "There are 3 groups of 4."
+ },
+ "ido-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "There are 8 groups of 4.",
+   "8 groups of 4 is 8 × 4.",
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "So there are 32 counters. 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "8 groups of 4.",
+   "Count in 4s.",
+   "8 × 4 = 32."
+  ],
+  "answer": "There are 32 counters."
+ },
+ "ido-1": {
+  "goal": "We find: double, then double again: 7 × 4.",
+  "steps": [
+   "Double 7: 7 + 7 = 14. That is 7 × 2.",
+   "Double again: 14 + 14 = 28.",
+   "Doubling twice is × 4.",
+   "So 7 × 2 = 14 and 7 × 4 = 28."
+  ],
+  "why": "4 is 2 twos, so we double twice: 7, 14, 28.",
+  "say": [
+   "× 4 is double, double again.",
+   "Double 7 is 14.",
+   "Double 14 is 28.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 2 = 14 and 7 × 4 = 28."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers when we count in 4s, and 5 × 4.",
+  "steps": [
+   "Each jump is + 4. We have 0, 4, 8.",
+   "8 + 4 = 12.",
+   "12 + 4 = 16.",
+   "16 + 4 = 20. That is 5 jumps.",
+   "So the missing numbers are 12, 16, 20. 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Each jump is 4.",
+   "12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "The missing numbers are 12, 16, 20, and 5 × 4 = 20."
+ },
+ "wedo-1": {
+  "goal": "We find: two multiplication sentences for the array.",
+  "steps": [
+   "The array has 4 rows of 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "By rows: 4 × 10 = 40.",
+   "By columns: 10 columns of 4. 10 × 4 = 40.",
+   "So 4 × 10 = 40 and 10 × 4 = 40."
+  ],
+  "why": "Rows and columns are the same 40 counters.",
+  "say": [
+   "4 rows of 10.",
+   "4 × 10 = 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "4 × 10 = 40 and 10 × 4 = 40."
+ },
+ "youdo-0": {
+  "goal": "We find: how many boxes, how many in each box, and how many in total.",
+  "steps": [
+   "Count the boxes: 5.",
+   "Count in one box: 4.",
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "So there are 5 boxes, 4 in each box, 20 in total."
+  ],
+  "why": "5 jumps of 4 land on 20. 5 × 4 = 20.",
+  "say": [
+   "5 boxes, 4 in each.",
+   "4, 8, 12, 16, 20.",
+   "20 in total."
+  ],
+  "answer": "There are 5 boxes, 4 in each box, and 20 in total."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 towers of 3 cubes. How many cubes?",
+  "steps": [
+   "4 towers. 3 cubes in each tower.",
+   "Add 3 for each tower: 3 + 3 + 3 + 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "4 towers of 3 is 4 × 3.",
+   "So there are 12 cubes. 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "4 towers of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "There are 12 cubes."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number: 7 × 4 = ?",
+  "steps": [
+   "Count the parts: 7.",
+   "Each part is 4.",
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "7 groups of 4.",
+   "Count in 4s.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "youdo-3": {
+  "goal": "We find: double 11, then double again: 11 × 4.",
+  "steps": [
+   "Double 11: 11 + 11 = 22.",
+   "Double 22: 22 + 22 = 44.",
+   "Doubling twice is × 4.",
+   "So the doubles are 22 and 44. 11 × 4 = 44."
+  ],
+  "why": "4 is 2 twos, so we double twice: 11, 22, 44.",
+  "say": [
+   "Double, then double again.",
+   "11, 22, 44.",
+   "11 × 4 = 44."
+  ],
+  "answer": "The doubles are 22 and 44, and 11 × 4 = 44."
+ },
+ "youdo-4": {
+  "goal": "We decide: Rashid says to multiply by 4, double, then double again. Is Rashid correct? Try 5 × 4.",
+  "steps": [
+   "Double 5: 5 + 5 = 10.",
+   "Double again: 10 + 10 = 20.",
+   "Check 5 × 4. Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "Both ways give 20.",
+   "So Yes, Rashid is correct. 5 → 10 → 20, and 5 × 4 = 20."
+  ],
+  "why": "Double, then double again is × 2 × 2, which is × 4.",
+  "say": [
+   "Double, then double again.",
+   "5, 10, 20.",
+   "5 × 4 = 20.",
+   "Rashid is correct."
+  ],
+  "answer": "Yes, Rashid is correct, because 5 × 4 = 20."
+ },
+ "youdo-5": {
+  "goal": "We decide: Ms Huda needs 30 liters. Are 7 bottles of 4 liters enough?",
+  "steps": [
+   "Each bottle holds 4 liters. Ms Huda has 7 bottles.",
+   "7 bottles of 4 is 7 × 4.",
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "Compare: 28 is less than 30.",
+   "So No, 7 bottles are not enough. 7 × 4 = 28 liters."
+  ],
+  "why": "7 × 4 = 28 liters, and 28 is less than 30.",
+  "say": [
+   "7 × 4 = 28.",
+   "28 is less than 30.",
+   "7 bottles are not enough."
+  ],
+  "answer": "No, 7 bottles are not enough, because 7 × 4 = 28 liters."
+ },
+ "exit-0": {
+  "goal": "We find: two × facts for an array with 4 rows of 5.",
+  "steps": [
+   "The array has 4 rows of 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "By rows: 4 × 5 = 20.",
+   "By columns: 5 columns of 4. 5 × 4 = 20.",
+   "So 4 × 5 = 20 and 5 × 4 = 20."
+  ],
+  "why": "Rows and columns are the same 20 counters.",
+  "say": [
+   "4 rows of 5.",
+   "4 × 5 = 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "4 × 5 = 20 and 5 × 4 = 20."
+ },
+ "exit-1": {
+  "goal": "We find: 6 × 4 by doubling twice.",
+  "steps": [
+   "× 4 is double, then double again.",
+   "Double 6 is 12.",
+   "Double 12 is 24.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "4 is 2 × 2, so double twice is × 4.",
+  "say": [
+   "6, 12, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "wedo-2": {
+  "goal": "We find: how much money Dana gets for 9 cards at 4 dirhams each.",
+  "steps": [
+   "Each card is 4 dirhams. Dana sells 9 cards.",
+   "The bar has 9 parts of 4 dirhams: 9 × 4.",
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "So 9 × 4 = 36. Dana gets 36 dirhams."
+  ],
+  "why": "9 parts of 4 dirhams make 36 dirhams.",
+  "say": [
+   "Each part is 4 dirhams.",
+   "9 × 4 = 36.",
+   "Dana gets 36 dirhams."
+  ],
+  "answer": "9 × 4 = 36. Dana gets 36 dirhams."
+ },
+ "wedo-3": {
+  "goal": "We decide: are 8 sets of 4 pencils enough for 29 children?",
+  "steps": [
+   "Find the total first: 8 sets of 4.",
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "8 × 4 = 32. Compare: 32 is more than 29.",
+   "So circle Yes. 8 × 4 = 32 pencils is enough."
+  ],
+  "why": "32 pencils is more than 29 children.",
+  "say": [
+   "8 × 4 = 32.",
+   "32 is more than 29.",
+   "I circle Yes."
+  ],
+  "answer": "8 × 4 = 32. Yes, 32 is more than 29."
+ }
+}

@@ -96,7 +96,7 @@ def _week_entries(g, tr):
 
 
 def _unit_entry(st, g, steps):
-    return st.get('f') not in ('exam', 'map') and not (st.get('g') and st.get('g') != g) and norm(st.get('n')) in steps
+    return st.get('f') not in ('exam', 'map', 'test') and not (st.get('g') and st.get('g') != g) and norm(st.get('n')) in steps
 
 
 def lessons_by_track(uid):

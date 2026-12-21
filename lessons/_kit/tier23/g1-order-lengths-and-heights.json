@@ -13,7 +13,7 @@
   "255d27a222": "Fewer: compare 2 lines, A and B, first. Then place C.",
   "ff08b953d9": "Fewer: compare B (8) and C (5) first. Then place A (6).",
   "e1493b8c84": "Fewer: find only the shortest first. Then the longest. Then the one left.",
-  "752481bda7": "Prerequisite first: a line from 0 to 6 is 6 cm. Then the crayon from 3 to 9: is it 6 cm too?",
+  "18c2d76cf0": "Prerequisite first: a line from 0 to 6 is 6 cm. Then the crayon from 3 to 9: is it 6 cm too?",
   "893dd4b73b": "Fewer: order 9 cm and 12 cm first. Then place 15 cm.",
   "01245a40ea": "Prerequisite first: show 1 m and 1 cm side by side. Then ask, which is longest: 9 cm, 12 cm or 2 m?",
   "3e951920ba": "Fewer: compare A and B first. Then place C.",
@@ -24,7 +24,7 @@
   "bdf3f24ba7": "Fewer: find only the longest first. Then order the other 2.",
   "b2bee80835": "Prerequisite first: say 1 m is 100 cm. Then compare 15 and 100.",
   "37df246fc5": "Fewer: check 8 cm and 12 cm only. Ask, longer than 10 cm? Then the rest.",
-  "fbfc0b9590": "Prerequisite first: say 1 m is 100 cm. Then compare 9 and 100.",
+  "6519001e85": "Prerequisite first: say 1 m is 100 cm. Then compare 9 and 100.",
   "71e8bb44d6": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

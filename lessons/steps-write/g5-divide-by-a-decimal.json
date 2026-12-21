@@ -1,0 +1,268 @@
+{
+ "pre-2": {
+  "goal": "We find: how many tenths are in 2.4.",
+  "steps": [
+   "Draw bars of 10 tenths. Shade 2.4: 2 whole bars and 4 parts.",
+   "Each whole bar is 10 tenths. Count the whole bars in 10s: 10, 20.",
+   "Then count on the 4 parts.",
+   "So 2.4 = 24 tenths."
+  ],
+  "why": "Each one is 10 tenths, so 2 ones is 20 tenths. 4 more tenths make 24.",
+  "say": [
+   "Each bar is 10 tenths.",
+   "Count in 10s, then 1s.",
+   "2.4 is 24 tenths."
+  ],
+  "answer": "2.4 = 24 tenths."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "ido-2": {
+  "goal": "We find: 3.6 ÷ 0.4. We make the divisor a whole number.",
+  "steps": [
+   "Multiply both numbers by 10.",
+   "3.6 × 10 = 36. 0.4 × 10 = 4.",
+   "36 ÷ 4: count up in 4s to 36: 9 jumps.",
+   "So 36 ÷ 4 = 9 and 3.6 ÷ 0.4 = 9."
+  ],
+  "why": "Check: 9 × 0.4 = 3.6.",
+  "say": [
+   "I multiply both by 10.",
+   "36 ÷ 4 = 9.",
+   "3.6 ÷ 0.4 = 9."
+  ],
+  "answer": "3.6 ÷ 0.4 = 36 ÷ 4 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: 0.6 × 10 = ?",
+  "steps": [
+   "× 10: every digit moves 1 place to the left.",
+   "6 tenths become 6 ones.",
+   "So 0.6 × 10 = 6."
+  ],
+  "why": "10 tenths make 1 one, so 60 tenths make 6.",
+  "say": [
+   "Digits move 1 place left.",
+   "0.6 × 10 = 6."
+  ],
+  "answer": "0.6 × 10 = 6."
+ },
+ "wedo-2": {
+  "goal": "We find: 4.8 ÷ 0.6. We make the divisor a whole number.",
+  "steps": [
+   "Multiply both numbers by 10.",
+   "4.8 × 10 = 48. 0.6 × 10 = 6.",
+   "48 ÷ 6: count up in 6s to 48: 8 jumps.",
+   "So 48 ÷ 6 = 8 and 4.8 ÷ 0.6 = 8."
+  ],
+  "why": "Check: 8 × 0.6 = 4.8.",
+  "say": [
+   "4.8 × 10 = 48.",
+   "0.6 × 10 = 6.",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: the volume of the cuboid.",
+  "steps": [
+   "It is 4 cm long, 3 cm wide and 2 cm tall.",
+   "1 layer: 4 × 3 = 12 cubes.",
+   "There are 2 layers.",
+   "2 layers: 12 × 2 = 24.",
+   "So the volume is 24 cm³."
+  ],
+  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "say": [
+   "1 layer is 4 × 3.",
+   "4 × 3 = 12.",
+   "12 × 2 = 24.",
+   "The volume is 24 cm³."
+  ],
+  "answer": "The volume is 24 cm³."
+ },
+ "warm-2": {
+  "goal": "We find: 46 × 23.",
+  "steps": [
+   "Write 46 with 23 under it. Line up the ones.",
+   "Ones row: 46 × 3 = 138. Exchange 1 ten.",
+   "Tens row: write 0 first. 46 × 20 = 920.",
+   "Add the 2 rows: 138 + 920 = 1,058.",
+   "So 46 × 23 = 1,058."
+  ],
+  "why": "23 is 20 and 3, so 46 × 23 is 46 × 3 plus 46 × 20.",
+  "say": [
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows.",
+   "46 × 23 = 1,058."
+  ],
+  "answer": "46 × 23 = 1,058."
+ },
+ "exit-0": {
+  "goal": "We find: 2.4 ÷ 0.3.",
+  "steps": [
+   "Make the divisor whole: multiply 0.3 by 10. It is 3.",
+   "Multiply 2.4 by 10 too. It is 24.",
+   "Both are 10 times bigger. The number of groups stays the same.",
+   "Divide the new numbers: 24 ÷ 3 = 8.",
+   "So 2.4 ÷ 0.3 = 8."
+  ],
+  "why": "Multiplying both numbers by 10 makes the jumps bigger, but the number of jumps stays the same.",
+  "say": [
+   "Multiply both by 10.",
+   "24 ÷ 3 = 8.",
+   "2.4 ÷ 0.3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8, so 2.4 ÷ 0.3 = 8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many 0.2s are in 1.",
+  "steps": [
+   "Jump 0.2 at a time from 0 to 1.",
+   "1 is 10 tenths. 0.2 is 2 tenths.",
+   "It is the same as 10 ÷ 2.",
+   "10 ÷ 2 = 5. That is 5 jumps.",
+   "So 1 ÷ 0.2 = 5."
+  ],
+  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "1 is 10 tenths.",
+   "How many 2 tenths fit?",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "There are 5 groups of 0.2 in 1. 1 ÷ 0.2 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: how many 0.3s are in 1.2.",
+  "steps": [
+   "Jump 0.3 at a time from 0 to 1.2.",
+   "1.2 is 12 tenths. 0.3 is 3 tenths.",
+   "It is the same as 12 ÷ 3.",
+   "12 ÷ 3 = 4. That is 4 jumps.",
+   "So 1.2 ÷ 0.3 = 4."
+  ],
+  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "1.2 is 12 tenths.",
+   "How many 3 tenths fit?",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "12 tenths ÷ 3 tenths = 4. 1.2 ÷ 0.3 = 4."
+ },
+ "wedo-0": {
+  "goal": "We find: how many groups of 0.12 are in 0.48.",
+  "steps": [
+   "Jump 0.12 at a time from 0 to 0.48.",
+   "0.48 is 48 hundredths. 0.12 is 12 hundredths.",
+   "It is the same as 48 ÷ 12.",
+   "48 ÷ 12 = 4. That is 4 jumps.",
+   "So 0.48 ÷ 0.12 = 4."
+  ],
+  "why": "Hundredths ÷ hundredths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "0.48 is 48 hundredths.",
+   "How many 12 hundredths fit?",
+   "48 ÷ 12 = 4."
+  ],
+  "answer": "There are 4 groups of 0.12 in 0.48. 0.48 ÷ 0.12 = 4."
+ },
+ "wedo-1": {
+  "goal": "We find: how many 0.5s are in 2.",
+  "steps": [
+   "Jump 0.5 at a time from 0 to 2.",
+   "2 is 20 tenths. 0.5 is 5 tenths.",
+   "It is the same as 20 ÷ 5.",
+   "20 ÷ 5 = 4. That is 4 jumps.",
+   "So 2 ÷ 0.5 = 4."
+  ],
+  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "2 is 20 tenths.",
+   "How many 5 tenths fit?",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "There are 4 groups of 0.5 in 2. 2 ÷ 0.5 = 4."
+ },
+ "youdo-0": {
+  "goal": "We find: how many 0.5s are in 1.",
+  "steps": [
+   "Jump 0.5 at a time from 0 to 1.",
+   "1 is 10 tenths. 0.5 is 5 tenths.",
+   "It is the same as 10 ÷ 5.",
+   "10 ÷ 5 = 2. That is 2 jumps.",
+   "So 1 ÷ 0.5 = 2."
+  ],
+  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "1 is 10 tenths.",
+   "How many 5 tenths fit?",
+   "10 ÷ 5 = 2."
+  ],
+  "answer": "There are 2 groups of 0.5 in 1. 1 ÷ 0.5 = 2."
+ },
+ "youdo-1": {
+  "goal": "We find: how many 0.2s are in 0.8.",
+  "steps": [
+   "Jump 0.2 at a time from 0 to 0.8.",
+   "0.8 is 8 tenths. 0.2 is 2 tenths.",
+   "It is the same as 8 ÷ 2.",
+   "8 ÷ 2 = 4. That is 4 jumps.",
+   "So 0.8 ÷ 0.2 = 4."
+  ],
+  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "0.8 is 8 tenths.",
+   "How many 2 tenths fit?",
+   "8 ÷ 2 = 4."
+  ],
+  "answer": "There are 4 groups of 0.2 in 0.8. 0.8 ÷ 0.2 = 4."
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups of 0.12 are in 0.36.",
+  "steps": [
+   "Jump 0.12 at a time from 0 to 0.36.",
+   "0.36 is 36 hundredths. 0.12 is 12 hundredths.",
+   "It is the same as 36 ÷ 12.",
+   "36 ÷ 12 = 3. That is 3 jumps.",
+   "So 0.36 ÷ 0.12 = 3."
+  ],
+  "why": "Hundredths ÷ hundredths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "say": [
+   "0.36 is 36 hundredths.",
+   "How many 12 hundredths fit?",
+   "36 ÷ 12 = 3."
+  ],
+  "answer": "There are 3 groups of 0.12 in 0.36. 0.36 ÷ 0.12 = 3."
+ },
+ "youdo-3": {
+  "goal": "We find: 2.7 ÷ 0.9, with a whole-number divisor.",
+  "steps": [
+   "Make the divisor whole: multiply 0.9 by 10. It is 9.",
+   "Multiply 2.7 by 10 too. It is 27.",
+   "Both are 10 times bigger. The number of groups stays the same.",
+   "Divide the new numbers: 27 ÷ 9 = 3.",
+   "So 2.7 ÷ 0.9 = 3."
+  ],
+  "why": "Multiplying both numbers by 10 makes the jumps bigger, but the number of jumps stays the same.",
+  "say": [
+   "Multiply both by 10.",
+   "27 ÷ 9 = 3.",
+   "2.7 ÷ 0.9 = 3."
+  ],
+  "answer": "27 ÷ 9 = 3, so 2.7 ÷ 0.9 = 3."
+ }
+}

@@ -87,7 +87,7 @@ L = dict(
              work=choices(["A", "B", "C"]), a="B"),
         dict(prompt="Draw a ray from C through D.", svg=dotpaper({(1, 1): "C", (5, 2): "D"}), a="A ray that starts at C, goes through D, with an arrow past D"),
         dict(prompt="Count the line segments.", svg=RECT_DIAG, work=frame(f'{BOX}'), a="5 line segments"),
-        dict(prompt="Tiny says this is a line segment. Circle Yes or No.", svg=figure("ray", labs=("G", "H")),
+        dict(prompt="Talal says this is a line segment. Circle Yes or No.", svg=figure("ray", labs=("G", "H")),
              work=choices(["Yes", "No"]), a="No. It has 1 endpoint and 1 arrow: it is a ray."),
     ],
     youdo=[
@@ -176,7 +176,7 @@ NOTES = {
         dict(intro="We count the line segments.", point="4 sides and 1 diagonal: 5 line segments.", steps=["Count the 4 sides.", "Count the line inside.", "5 line segments."],
              ell="Frame: “There are ___ line segments.”", tier2="Color each segment a different color as you count.",
              watch="Forgetting the line inside. Response: “Is the line inside a segment too? Look at its ends.”", tools=[GR]),
-        dict(intro="We check what Tiny says.", point="It has an arrow, so it is a ray, not a line segment.", steps=["Look at the ends.", "1 endpoint, 1 arrow.", "Circle No: it is a ray."],
+        dict(intro="We check what Talal says.", point="It has an arrow, so it is a ray, not a line segment.", steps=["Look at the ends.", "1 endpoint, 1 arrow.", "Circle No: it is a ray."],
              say="“Does it stop at both ends?”", student="“No. It is a ray. It has 1 arrow.”",
              ell="Frame: “I do not agree because ___.”", tier2="Gesture: fist and pointing hand.",
              watch="Agreeing because it has letters. Response: “Look at the ends, not the letters.”"),

@@ -1,0 +1,95 @@
+/* Wave 3, Team Flow: the Lesson | Number Fluency switch (nfswitch.js), the End of lesson card and Finish lesson
+   (endlesson.js), the first-visit tour (tour.js). Loaded by coach.js on the one-top-bar layout (ly44). Bold look: black,
+   gold = current, cream panels, thick ink outlines, hard shadows. */
+
+/* ---------- the switch: "Show" Lesson | Number Fluency, after Back; the Number Fluency tool button leaves the Tools */
+html.ly44 #aphdr .ly-show{flex-direction:column;align-items:flex-start;gap:3px;flex:none}
+html.ly44.fl-sw #aphdr #apNF{display:none!important}
+html.ly44 #aphdr .fl-seg button.fl-nf svg{color:var(--ly-gold)}
+html.ly44 #aphdr .fl-seg button.fl-nf.on svg{color:var(--ly-ink)}
+html.ly44 #aphdr .fl-seg button{padding:0 10px;gap:5px}
+html.ly44 #aphdr .fl-seg button span{white-space:nowrap}
+/* the switch takes room from the title: the title may wrap onto two shorter lines instead of being cut short */
+html.coach.ly44.fl-sw #aphdr .ttl b{font-size:16px;line-height:1.1;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html.coach.ly44.fl-sw #aphdr .ttl{gap:2px}
+@media (max-width:1400px){html.ly44 #aphdr .fl-seg button{padding:0 8px}}
+@media (max-width:1300px){html.ly44 #aphdr .ly-show{gap:0}}
+/* a narrow screen (as the old button did): "Fluency", and the Lesson half without its icon */
+@media (max-width:1300px){html.ly44 #aphdr .fl-seg button.fl-nf span::before{content:'Fluency';font-size:14px}html.ly44 #aphdr .fl-seg button.fl-nf span{font-size:0}html.ly44 #aphdr .fl-seg button[data-sw=lesson] svg{display:none}}
+
+/* ---------- Finish lesson: at the right end of the lesson-parts row, gold outline */
+html.ly44 #coachRow .fl-fin{flex:none;display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 12px;border:2.5px solid var(--ly-ink);border-radius:8px;
+  background:#fff;color:var(--ly-ink);font:800 14px/1 var(--ly-head);cursor:pointer;box-shadow:inset 0 0 0 2px var(--ly-gold),2px 2px 0 var(--ly-ink);white-space:nowrap}
+html.ly44 #coachRow .fl-fin svg{width:17px;height:17px;flex:none}
+html.ly44 #coachRow .fl-fin:hover{background:#FFF6DD}
+html.ly44 #coachRow .fl-fin.on{background:var(--ly-gold)}
+html.ly44 #coachRow .fl-fin:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px}
+@media (max-width:1366px){html.ly44 #coachRow .fl-fin .fl-fw{display:none}html.ly44 #coachRow .fl-fin{padding:0 9px}}
+
+/* ---------- the End of lesson card, on the stage (the Guide stays at the right) */
+html.ly44 .fl-end{position:fixed;z-index:2400;display:flex;align-items:stretch;justify-content:center;padding:14px;box-sizing:border-box;background:rgba(26,22,20,.55)}
+html.ly44 .fl-end[hidden]{display:none}
+html.ly44 .fl-end .fe-in{position:relative;width:100%;max-width:980px;margin:auto;max-height:100%;overflow:auto;box-sizing:border-box;background:#F6EEDC;border:3px solid #1A1614;border-radius:14px;box-shadow:7px 7px 0 #1A1614;
+  padding:0 22px 18px;display:flex;flex-direction:column;gap:12px;font-family:Lexend,'Segoe UI',sans-serif;color:#1A1614}
+html.ly44 .fl-end .fe-hd{margin:0 -22px;padding:16px 22px 14px;background:#1A1614;color:#fff;border-radius:10px 10px 0 0}
+html.ly44 .fl-end .fe-k{font:700 12px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#F6C96A;padding-right:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.ly44 .fl-end h2{margin:8px 0 4px;display:flex;align-items:center;gap:12px;font:800 44px/1 Archivo,Lexend,sans-serif;letter-spacing:-.02em;color:#fff}
+html.ly44 .fl-end h2 em{font:italic 400 40px Fraunces,Georgia,serif;color:#F6C96A}
+html.ly44 .fl-end .fe-ck{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#F6C96A;color:#1A1614;flex:none}
+html.ly44 .fl-end .fe-ck svg{width:28px;height:28px}
+html.ly44 .fl-end .fe-meta{font:600 14px/1.3 Lexend,sans-serif;color:#E9DFC9}
+html.ly44 .fl-end .fe-x{position:absolute;top:12px;right:14px;z-index:1;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border:2px solid #F6EEDC;border-radius:8px;background:transparent;color:#fff;font:700 14px Archivo,Lexend,sans-serif;cursor:pointer}
+html.ly44 .fl-end .fe-x svg{width:18px;height:18px}
+html.ly44 .fl-end .fe-mark{display:flex;gap:10px;margin-top:4px}
+html.ly44 .fl-end .fe-gold{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:6px 18px;border:3px solid #1A1614;border-radius:10px;background:#F6C96A;color:#1A1614;
+  font:800 24px/1.1 Archivo,Lexend,sans-serif;box-shadow:5px 5px 0 #1A1614;cursor:pointer}
+html.ly44 .fl-end .fe-gold svg{width:26px;height:26px;flex:none}
+html.ly44 .fl-end .fe-gold.on{background:#FFD23F}
+html.ly44 .fl-end .fe-not{flex:none;min-width:120px;min-height:64px;padding:0 18px;border:3px solid #1A1614;border-radius:10px;background:#fff;color:#1A1614;font:800 18px Archivo,Lexend,sans-serif;box-shadow:5px 5px 0 #1A1614;cursor:pointer}
+html.ly44 .fl-end .fe-gs{display:flex;flex-wrap:wrap;gap:8px}
+html.ly44 .fl-end .fe-gs button{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 12px;border:2px solid #1A1614;border-radius:18px;background:#fff;font:700 14px Lexend,sans-serif;color:#1A1614;cursor:pointer}
+html.ly44 .fl-end .fe-gs button i{width:12px;height:12px;border-radius:50%;border:1.5px solid #1A1614}
+html.ly44 .fl-end .fe-gs button.on{background:#1A1614;color:#F6C96A}
+html.ly44 .fl-end .fe-note{margin:0;font:500 14px Lexend,sans-serif;color:#3D3530}
+html.ly44 .fl-end .fe-wh{margin-top:4px;padding-top:10px;border-top:2px solid #1A1614;font:700 12px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
+html.ly44 .fl-end .fe-ts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+html.ly44 .fl-end .fe-t{display:flex;flex-direction:column;gap:5px;min-width:0;background:#fff;border:3px solid #1A1614;border-radius:10px;box-shadow:4px 4px 0 #1A1614;padding:0 12px 12px;overflow:hidden}
+html.ly44 .fl-end .fe-tk{display:flex;align-items:center;gap:7px;margin:0 -12px 4px;padding:8px 12px;background:#1A1614;color:#fff;font:700 13px/1.1 Archivo,Lexend,sans-serif}
+html.ly44 .fl-end .fe-tk svg{width:16px;height:16px;flex:none}
+html.ly44 .fl-end .fe-t.hw .fe-tk{background:#2E7D32}
+html.ly44 .fl-end .fe-t.ua .fe-tk{background:#1F4E8C}
+html.ly44 .fl-end .fe-t b{font:800 19px/1.15 Archivo,Lexend,sans-serif}
+html.ly44 .fl-end .fe-t small{font:500 13px/1.3 Lexend,sans-serif;color:#55606C}
+html.ly44 .fl-end .fe-tb{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+html.ly44 .fl-end .fe-tb button{display:inline-flex;align-items:center;gap:5px;height:38px;padding:0 12px;border:2px solid #1A1614;border-radius:8px;background:#1A1614;color:#fff;font:700 14px Lexend,sans-serif;cursor:pointer}
+html.ly44 .fl-end .fe-tb button svg{width:16px;height:16px}
+html.ly44 .fl-end .fe-tb button.pp{background:#2E7D32;border-color:#1B5E20}
+html.ly44 .fl-end .fe-tb button.ky{background:#1F4E8C;border-color:#163A69}
+html.ly44 .fl-end .fe-tb button:not(.pp):not(.ky):not(:first-child){background:#fff;color:#1A1614}
+html.ly44 .fl-end .fe-back{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;border:3px solid #1A1614;border-radius:10px;background:#fff;color:#1A1614;font:800 19px Archivo,Lexend,sans-serif;box-shadow:4px 4px 0 #1A1614;cursor:pointer}
+html.ly44 .fl-end .fe-back svg{width:22px;height:22px}
+html.ly44 .fl-end button:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px}
+@media (max-height:820px){html.ly44 .fl-end h2{font-size:36px}html.ly44 .fl-end h2 em{font-size:32px}html.ly44 .fl-end .fe-gold,html.ly44 .fl-end .fe-not{min-height:54px}html.ly44 .fl-end .fe-in{gap:9px}}
+
+/* ---------- the first-visit tour: the lit parts, one black tip with a gold title */
+html.ly44 .fl-tour{position:fixed;inset:0;z-index:100000}
+html.ly44 .fl-tour[hidden]{display:none}
+html.ly44 .fl-tour.ft-dim{background:rgba(26,22,20,.55)}
+html.ly44 .fl-tour .ft-mask{position:fixed;inset:0}
+html.ly44 .fl-tour .ft-mask path{fill:rgba(26,22,20,.55)}
+html.ly44 .fl-tour .ft-hole{position:fixed;border:3px solid #F6C96A;border-radius:8px;box-sizing:border-box;pointer-events:none}
+html.ly44 .fl-tour .ft-tip{position:fixed;width:380px;max-width:calc(100vw - 20px);box-sizing:border-box;background:#1A1614;color:#fff;border:3px solid #F6C96A;border-radius:12px;box-shadow:6px 6px 0 rgba(0,0,0,.6);padding:16px 18px 14px;font-family:Lexend,'Segoe UI',sans-serif}
+html.ly44 .fl-tour .ft-k{font:700 11px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#E9DFC9}
+html.ly44 .fl-tour .ft-tip b{display:block;margin-top:8px;font:800 26px/1.1 Archivo,Lexend,sans-serif;color:#F6C96A}
+html.ly44 .fl-tour .ft-tip p{margin:8px 0 12px;font:500 17px/1.4 Lexend,sans-serif}
+html.ly44 .fl-tour .ft-f{display:flex;align-items:center;gap:10px}
+html.ly44 .fl-tour .ft-dots{display:inline-flex;gap:5px}
+html.ly44 .fl-tour .ft-dots i{width:10px;height:10px;border-radius:50%;background:#55606C}
+html.ly44 .fl-tour .ft-dots i.on{background:#F6C96A}
+html.ly44 .fl-tour .ft-dots i.was{background:#E9DFC9}
+html.ly44 .fl-tour .ft-n{font:700 14px Lexend,sans-serif;color:#E9DFC9;margin-right:auto}
+html.ly44 .fl-tour .ft-f button{height:40px;padding:0 14px;border-radius:8px;font:800 15px Archivo,Lexend,sans-serif;cursor:pointer}
+html.ly44 .fl-tour .ft-skip{border:0;background:transparent;color:#fff;text-decoration:underline}
+html.ly44 .fl-tour .ft-bk{border:2px solid #E9DFC9;background:transparent;color:#fff}
+html.ly44 .fl-tour .ft-nx{border:2px solid #F6C96A;background:#F6C96A;color:#1A1614}
+html.ly44 .fl-tour .ft-f button:focus-visible{outline:3px solid #fff;outline-offset:2px}

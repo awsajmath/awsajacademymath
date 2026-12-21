@@ -1,0 +1,309 @@
+{
+ "pre-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 5 + 2 = 7.",
+   "That is half the way around. Double it: 2 × 7.",
+   "So 2 × 7 = 14. The perimeter is 14 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "ido-0": {
+  "goal": "We find: the perimeter of the regular triangle.",
+  "steps": [
+   "The triangle is regular. All 3 sides are equal. Each side is 5 cm.",
+   "Start at the dot. Add each side once: 5 + 5 = 10.",
+   "So 10 + 5 = 15. The perimeter is 15 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 15 cm."
+  ],
+  "answer": "The perimeter is 15 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the regular hexagon.",
+  "steps": [
+   "The hexagon is regular. All 6 sides are equal. Each side is 4 cm.",
+   "6 sides of 4 cm: 6 × 4.",
+   "Count in 4s, 6 jumps: 4, 8, 12, 16, 20.",
+   "So 6 × 4 = 24. The perimeter is 24 cm."
+  ],
+  "why": "All 6 sides are the same length. 6 sides of 4 is 6 × 4.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 4s, 6 jumps.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the regular triangle.",
+  "steps": [
+   "The triangle is regular. All 3 sides are equal. Each side is 7 cm.",
+   "Start at the dot. Add each side once: 7 + 7 = 14.",
+   "So 14 + 7 = 21. The perimeter is 21 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 21 cm."
+  ],
+  "answer": "The perimeter is 21 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "All 8 sides are equal. Each side is 5 inches.",
+   "8 sides of 5 inches: 8 × 5.",
+   "Count in 5s, 8 jumps: 5, 10, 15, 20, 25, 30, 35.",
+   "So 8 × 5 = 40. The perimeter is 40 inches."
+  ],
+  "why": "All 8 sides are the same length. 8 sides of 5 is 8 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 8 jumps.",
+   "The perimeter is 40 inches."
+  ],
+  "answer": "The perimeter is 40 inches."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "All 8 sides are equal. Each side is 4 inches.",
+   "8 sides of 4 inches: 8 × 4.",
+   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
+   "So 8 × 4 = 32. The perimeter is 32 inches."
+  ],
+  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 4s, 8 jumps.",
+   "The perimeter is 32 inches."
+  ],
+  "answer": "The perimeter is 32 inches.",
+  "note": "The answer key is empty. The answer (32 inches) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the length of 1 side.",
+  "steps": [
+   "The regular hexagon has 6 equal sides. They make 30 cm.",
+   "Share 30 into 6 equal parts: 30 ÷ 6. Think: 6 × ? = 30.",
+   "Count in 6s to 30: 6, 12, 18, 24, 30.",
+   "So 30 ÷ 6 = 5. 1 side is 5 cm."
+  ],
+  "why": "The 6 sides are equal. Sharing the perimeter into 6 equal parts gives 1 side.",
+  "say": [
+   "6 equal sides make 30.",
+   "Share 30 into 6 parts.",
+   "1 side is 5 cm."
+  ],
+  "answer": "1 side is 5 cm.",
+  "note": "The answer key is empty. The answer (5 cm) is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: the perimeter of the regular pentagon.",
+  "steps": [
+   "The pentagon is regular. All 5 sides are equal. Each side is 8 cm.",
+   "5 sides of 8 cm: 5 × 8.",
+   "Count in 8s, 5 jumps: 8, 16, 24, 32.",
+   "So 5 × 8 = 40. The perimeter is 40 cm."
+  ],
+  "why": "All 5 sides are the same length. 5 sides of 8 is 5 × 8.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 8s, 5 jumps.",
+   "The perimeter is 40 cm."
+  ],
+  "answer": "The perimeter is 40 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of the regular hexagon.",
+  "steps": [
+   "The hexagon is regular. All 6 sides are equal. Each side is 5 cm.",
+   "6 sides of 5 cm: 6 × 5.",
+   "Count in 5s, 6 jumps: 5, 10, 15, 20, 25.",
+   "So 6 × 5 = 30. The perimeter is 30 cm. Circle c) 30 cm."
+  ],
+  "why": "All 6 sides are the same length. 6 sides of 5 is 6 × 5.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 5s, 6 jumps.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm. Circle c) 30 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 27 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 27: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "Count the jumps: 9.",
+   "So 27 ÷ 3 = 9."
+  ],
+  "why": "9 × 3 = 27.",
+  "say": [
+   "How many 3s in 27?",
+   "27 ÷ 3 = 9."
+  ],
+  "answer": "27 ÷ 3 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "Turn it: 5 × 6 = 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "6 jumps of 5 land on 30.",
+  "say": [
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter of the regular pentagon.",
+  "steps": [
+   "The pentagon has 5 equal sides of 4 m.",
+   "Add: 4 + 4 + 4 + 4 + 4 = 20.",
+   "That is 5 groups of 4: 5 × 4 = 20.",
+   "So the perimeter is 20 m."
+  ],
+  "why": "5 sides of 4 m make 20 m.",
+  "say": [
+   "5 sides of 4 m.",
+   "5 × 4 = 20 m."
+  ],
+  "answer": "20 m. 5 × 4 = 20 m."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle. Area = 6 × 3.",
+  "steps": [
+   "The rectangle is 6 cm by 3 cm.",
+   "It has 3 rows of 6 squares.",
+   "Count in 6s, 3 times: 6, 12, 18.",
+   "So the area is 18 square cm."
+  ],
+  "why": "3 rows of 6 squares make 18 squares.",
+  "say": [
+   "3 rows of 6.",
+   "6 × 3 = 18 square cm."
+  ],
+  "answer": "Area = 18 square cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the regular octagon.",
+  "steps": [
+   "Count the sides: 8. Each side is 3 cm.",
+   "Count in 3s, 8 times: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "So 8 × 3 = 24. The perimeter is 24 cm."
+  ],
+  "why": "8 sides of 3 cm make 24 cm.",
+  "say": [
+   "8 sides of 3 cm.",
+   "8 × 3 = 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 side of a regular hexagon with a perimeter of 24 cm.",
+  "steps": [
+   "A hexagon has 6 equal sides.",
+   "6 sides share 24 cm: 24 ÷ 6.",
+   "Count up in 6s to 24: 6, 12, 18, 24. That is 4 jumps.",
+   "So 24 ÷ 6 = 4. 1 side is 4 cm."
+  ],
+  "why": "6 × 4 = 24.",
+  "say": [
+   "6 equal sides.",
+   "24 ÷ 6 = 4 cm."
+  ],
+  "answer": "1 side is 4 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides of 9 cm.",
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "So 4 × 9 = 36. The perimeter is 36 cm."
+  ],
+  "why": "4 sides of 9 cm make 36 cm.",
+  "say": [
+   "A square is regular.",
+   "4 × 9 = 36 cm."
+  ],
+  "answer": "The perimeter is 36 cm."
+ },
+ "youdo-5": {
+  "goal": "We find: 1 side of a regular pentagon with a perimeter of 35 cm.",
+  "steps": [
+   "A pentagon has 5 equal sides.",
+   "5 sides share 35 cm: 35 ÷ 5.",
+   "Count up in 5s to 35: 5, 10, 15, 20, 25, 30, 35. That is 7 jumps.",
+   "So 35 ÷ 5 = 7. 1 side is 7 cm."
+  ],
+  "why": "5 × 7 = 35.",
+  "say": [
+   "Divide by the number of sides.",
+   "35 ÷ 5 = 7 cm."
+  ],
+  "answer": "1 side is 7 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: 1 side of the square and 1 side of the triangle. Both perimeters are 24 cm.",
+  "steps": [
+   "Square: 4 equal sides. 24 ÷ 4 = 6 cm.",
+   "Triangle: 3 equal sides. 24 ÷ 3 = 8 cm.",
+   "Fewer sides means longer sides.",
+   "So the square side is 6 cm and the triangle side is 8 cm."
+  ],
+  "why": "4 × 6 = 24 and 3 × 8 = 24.",
+  "say": [
+   "Square: 24 ÷ 4 = 6 cm.",
+   "Triangle: 24 ÷ 3 = 8 cm."
+  ],
+  "answer": "Square: 6 cm. Triangle: 8 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 846 rounded to the nearest 10.",
+  "steps": [
+   "846 is between 840 and 850.",
+   "Mark halfway: 845.",
+   "846 is after halfway.",
+   "846 is nearer 850 than 840.",
+   "So 846 rounds to 850."
+  ],
+  "why": "846 is after halfway, 845, so it is nearer 850.",
+  "say": [
+   "846 is between 840 and 850.",
+   "It is after halfway.",
+   "846 rounds to 850."
+  ],
+  "answer": "846 rounds to 850."
+ }
+}

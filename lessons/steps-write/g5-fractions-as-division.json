@@ -1,0 +1,248 @@
+{
+ "warm-3": {
+  "goal": "We find: 1,476 ÷ 4 = ?",
+  "steps": [
+   "1 is less than 4: start with 14.",
+   "14 ÷ 4 = 3 r 2. Exchange: 2 small before the next digit.",
+   "27 ÷ 4 = 6 r 3. Exchange: 3 small before the next digit. 36 ÷ 4 = 9.",
+   "So 1,476 ÷ 4 = 369."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "1,476 ÷ 4 = 369."
+  ],
+  "answer": "1,476 ÷ 4 = 369."
+ },
+ "pre-1": {
+  "goal": "We find: how many tenths make 1 one.",
+  "steps": [
+   "The strip is 1 whole.",
+   "It is cut into equal parts. Each part is 1 tenth.",
+   "Count the parts.",
+   "So 1 one = 10 tenths."
+  ],
+  "why": "10 equal parts make 1 whole, so 10 tenths make 1 one.",
+  "say": [
+   "The strip is 1 whole.",
+   "Count the tenths.",
+   "1 one is 10 tenths."
+  ],
+  "answer": "1 one = 10 tenths."
+ },
+ "warm-0": {
+  "goal": "We find: 63 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 63: 9, 18, 27, 36, 45, 54, 63.",
+   "Count the jumps: 7.",
+   "So 63 ÷ 9 = 7."
+  ],
+  "why": "7 × 9 = 63.",
+  "say": [
+   "How many 9s in 63?",
+   "63 ÷ 9 = 7."
+  ],
+  "answer": "63 ÷ 9 = 7."
+ },
+ "pre-0": {
+  "goal": "We find: 12 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "warm-1": {
+  "goal": "We find: 2 ninths + 5 ninths.",
+  "steps": [
+   "Shade 2 ninths and then 5 ninths more on a bar of 9 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 9.",
+   "So 2 + 5 = 7: 2 ninths + 5 ninths = 7 ninths."
+  ],
+  "why": "The parts are all ninths. We count them, and the denominator stays 9.",
+  "say": [
+   "Ninths stay ninths.",
+   "I add the numerators.",
+   "The denominator stays 9."
+  ],
+  "answer": "7 ninths (7/9)"
+ },
+ "exit-1": {
+  "goal": "We find: how many dates each child gets.",
+  "steps": [
+   "Share 7 dates between 3: 7 ÷ 3 = 2 r 1.",
+   "Each child gets 2 whole dates. 1 date is left.",
+   "Cut the last date into 3 equal parts: 1/3 each.",
+   "So each child gets 2 and 1/3 dates."
+  ],
+  "why": "We share the whole dates first, then share the date that is left into 3 equal parts.",
+  "say": [
+   "7 ÷ 3 = 2 r 1.",
+   "Share the 1 left too.",
+   "2 and 1/3 dates."
+  ],
+  "answer": "Each child gets 2 and 1/3 dates.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 3 pizzas shared between 4 children.",
+  "steps": [
+   "Split each of the 3 pizzas into 4 equal parts.",
+   "Each child gets 1 part of each pizza: 3 parts.",
+   "Each part is 1/4 of a pizza.",
+   "So 3 ÷ 4 is 3 fourths: 3/4 of a pizza."
+  ],
+  "why": "Each child gets 1 fourth from each of the 3 pizzas, so 3 fourths.",
+  "say": [
+   "Cut each pizza into 4.",
+   "1 slice of each pizza.",
+   "3/4 of a pizza."
+  ],
+  "answer": "Each child gets 3/4 of a pizza."
+ },
+ "ido-1": {
+  "goal": "We find: 1 ÷ 2 as a decimal.",
+  "steps": [
+   "1/2 means 1 ÷ 2. Write 1 as 1.0.",
+   "1 ÷ 2 = 0 r 1. Write 0 and the point on top.",
+   "Exchange 1 one for 10 tenths. 10 ÷ 2 = 5 tenths.",
+   "So 1/2 = 0.5."
+  ],
+  "why": "1 one is the same as 10 tenths, and 10 tenths share into 2 as 5 tenths each.",
+  "say": [
+   "Exchange 1 one for 10 tenths.",
+   "10 tenths ÷ 2 = 5 tenths.",
+   "1/2 = 0.5."
+  ],
+  "answer": "1/2 = 0.5."
+ },
+ "ido-2": {
+  "goal": "We find: 3 ÷ 4 as a decimal.",
+  "steps": [
+   "3/4 means 3 ÷ 4. Write 3 as 3.00.",
+   "3 ÷ 4 = 0 r 3. Write 0 and the point on top.",
+   "Exchange 3 ones for 30 tenths. 30 ÷ 4 = 7 r 2.",
+   "Exchange 2 tenths for 20 hundredths. 20 ÷ 4 = 5.",
+   "So 3/4 = 0.75."
+  ],
+  "why": "We exchange what is left for the next smaller place and keep sharing until nothing is left.",
+  "say": [
+   "Exchange for 30 tenths.",
+   "30 ÷ 4 = 7 r 2.",
+   "20 hundredths ÷ 4 = 5.",
+   "3/4 = 0.75."
+  ],
+  "answer": "3/4 = 0.75."
+ },
+ "wedo-1": {
+  "goal": "We find: 4/5 as a decimal.",
+  "steps": [
+   "4/5 means 4 ÷ 5. Write 4 as 4.0.",
+   "4 ÷ 5 = 0 r 4. Write 0 and the point on top.",
+   "Exchange 4 ones for 40 tenths. 40 ÷ 5 = 8 tenths.",
+   "So 4/5 = 0.8."
+  ],
+  "why": "4 ones are the same as 40 tenths, and 40 tenths share into 5 as 8 tenths each.",
+  "say": [
+   "Exchange for 40 tenths.",
+   "40 tenths ÷ 5 = 8 tenths.",
+   "4/5 = 0.8."
+  ],
+  "answer": "4/5 = 0.8."
+ },
+ "wedo-2": {
+  "goal": "We find: each child's share of 22 dates, and the 2 whole numbers around it.",
+  "steps": [
+   "Share 22 dates between 4: 22 ÷ 4 = 5 r 2.",
+   "Each child gets 5 whole dates. 2 dates are left.",
+   "Cut each date left into 4 parts. Each child gets 2/4 more.",
+   "5 and 2/4 is the same as 5 and 1/2.",
+   "So each child gets 5 and 1/2 dates, between 5 and 6."
+  ],
+  "why": "We share the whole dates first, then share the 2 dates left into fourths.",
+  "say": [
+   "22 ÷ 4 = 5 r 2.",
+   "Share the 2 left too.",
+   "5 and 1/2 dates.",
+   "Between 5 and 6."
+  ],
+  "answer": "Each child gets 5 and 2/4 = 5 and 1/2 dates. It is between 5 and 6."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 ÷ 9 and 7 ÷ 10 as fractions.",
+  "steps": [
+   "2 ÷ 9: share 2 wholes into 9. 1 share is 2 ninths.",
+   "7 ÷ 10: share 7 wholes into 10. 1 share is 7 tenths.",
+   "So 2 ÷ 9 is 2/9 and 7 ÷ 10 is 7/10."
+  ],
+  "why": "The number shared is the numerator. The number of shares is the denominator.",
+  "say": [
+   "First number on top.",
+   "Second number on the bottom.",
+   "2/9 and 7/10."
+  ],
+  "answer": "2 ÷ 9 is 2/9. 7 ÷ 10 is 7/10."
+ },
+ "youdo-2": {
+  "goal": "We find: 1/4 as a decimal.",
+  "steps": [
+   "1/4 means 1 ÷ 4. Write 1 as 1.00.",
+   "1 ÷ 4 = 0 r 1. Write 0 and the point on top.",
+   "Exchange 1 one for 10 tenths. 10 ÷ 4 = 2 r 2.",
+   "Exchange 2 tenths for 20 hundredths. 20 ÷ 4 = 5.",
+   "So 1/4 = 0.25."
+  ],
+  "why": "We exchange what is left for the next smaller place and keep sharing until nothing is left.",
+  "say": [
+   "Exchange for 10 tenths.",
+   "10 ÷ 4 = 2 r 2.",
+   "20 hundredths ÷ 4 = 5.",
+   "1/4 = 0.25."
+  ],
+  "answer": "1/4 = 0.25."
+ },
+ "youdo-3": {
+  "goal": "We find: 3/8 as a decimal.",
+  "steps": [
+   "3/8 means 3 ÷ 8. Write 3 as 3.000.",
+   "3 ÷ 8 = 0 r 3. Exchange for 30 tenths.",
+   "30 ÷ 8 = 3 r 6. Exchange for 60 hundredths.",
+   "60 ÷ 8 = 7 r 4. Exchange for 40 thousandths.",
+   "40 ÷ 8 = 5. Nothing is left.",
+   "So 3/8 = 0.375."
+  ],
+  "why": "We exchange what is left for the next smaller place and keep sharing until nothing is left.",
+  "say": [
+   "Exchange the remainder.",
+   "3 tenths, 7 hundredths.",
+   "5 thousandths.",
+   "3/8 = 0.375."
+  ],
+  "answer": "3/8 = 0.375."
+ },
+ "youdo-6": {
+  "goal": "We find: each child's share of 12 cakes, and the 2 whole numbers around it.",
+  "steps": [
+   "12 cakes shared by 5 is 12 ÷ 5, or 12/5.",
+   "12 ÷ 5 = 2 r 2. Each child gets 2 whole cakes.",
+   "Cut each cake left into 5 parts. Each child gets 2/5 more.",
+   "So each child gets 12/5 = 2 and 2/5 cakes, between 2 and 3."
+  ],
+  "why": "We share the whole cakes first, then share the 2 cakes left into fifths.",
+  "say": [
+   "12 ÷ 5 = 2 r 2.",
+   "Share the 2 left too.",
+   "2 and 2/5 cakes.",
+   "Between 2 and 3."
+  ],
+  "answer": "12 ÷ 5 is 12/5 = 2 and 2/5 cakes. It is between 2 and 3."
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "warm-1": {
+  "goal": "We find: how long from 7:45 to 8:30.",
+  "steps": [
+   "Jump to 8:00: 15 minutes.",
+   "Jump to 8:30: 30 minutes.",
+   "Add the jumps: 15 + 30 = 45 minutes.",
+   "So from 7:45 to 8:30 is 45 minutes."
+  ],
+  "why": "The jumps 15 minutes + 30 minutes make 45 minutes.",
+  "say": [
+   "Start at 7:45.",
+   "Jump to the o’clock first.",
+   "It is 45 minutes."
+  ],
+  "answer": "From 7:45 to 8:30 is 45 minutes."
+ },
+ "ido-0": {
+  "goal": "We find: 0.3 × 10 and 0.5 × 100.",
+  "steps": [
+   "0.3 × 10: digits move 1 place left. 0.3 × 10 = 3.",
+   "0.5 × 100: digits move 2 places left. 0.5 × 100 = 50.",
+   "So 0.3 × 10 = 3 and 0.5 × 100 = 50."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "3, 50."
+  ],
+  "answer": "0.3 × 10 = 3 and 0.5 × 100 = 50."
+ },
+ "ido-1": {
+  "goal": "We find: 3.12 × 100.",
+  "steps": [
+   "Write 3.12 in a place value chart: 3 ones and 1 tenth and 2 hundredths.",
+   "× 100: every digit moves 2 places to the left.",
+   "So 3.12 × 100 = 312."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 312 ÷ 100 = 3.12.",
+  "say": [
+   "× 100: 2 places left.",
+   "The digits move.",
+   "3.12 × 100 = 312."
+  ],
+  "answer": "3.12 × 100 = 312."
+ },
+ "ido-2": {
+  "goal": "We find: 3.12 × 1,000.",
+  "steps": [
+   "Write 3.12 in a place value chart: 3 ones and 1 tenth and 2 hundredths.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "Write 0 in the empty ones place.",
+   "So 3.12 × 1,000 = 3,120."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 3,120 ÷ 1,000 = 3.12.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "3.12 × 1,000 = 3,120."
+  ],
+  "answer": "3.12 × 1,000 = 3,120."
+ },
+ "wedo-0": {
+  "goal": "We find: 2.3 × 100.",
+  "steps": [
+   "Write 2.3 in a place value chart: 2 ones and 3 tenths.",
+   "× 100: every digit moves 2 places to the left.",
+   "2 ones become 2 hundreds. 3 tenths become 3 tens.",
+   "Write 0 in the empty ones place.",
+   "So 2.3 × 100 = 230."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 230 ÷ 100 = 2.3.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "2.3 × 100 = 230."
+  ],
+  "answer": "2.3 × 100 = 230."
+ },
+ "wedo-1": {
+  "goal": "We find: 4.4 × 10, 4.4 × 100 and 4.4 × 1,000.",
+  "steps": [
+   "Write 4.4 in a place value chart.",
+   "4.4 × 10: digits move 1 place left. 4.4 × 10 = 44.",
+   "4.4 × 100: digits move 2 places left. 4.4 × 100 = 440.",
+   "4.4 × 1,000: digits move 3 places left. 4.4 × 1,000 = 4,400.",
+   "So the answers are 44, 440 and 4,400."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "44, 440, 4,400."
+  ],
+  "answer": "4.4 × 10 = 44. 4.4 × 100 = 440. 4.4 × 1,000 = 4,400."
+ },
+ "youdo-0": {
+  "goal": "We find: 5.7 × 10.",
+  "steps": [
+   "Write 5.7 in a place value chart: 5 ones and 7 tenths.",
+   "× 10: every digit moves 1 place to the left.",
+   "5 ones become 5 tens. 7 tenths become 7 ones.",
+   "So 5.7 × 10 = 57."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 57 ÷ 10 = 5.7.",
+  "say": [
+   "× 10: 1 place left.",
+   "The digits move.",
+   "5.7 × 10 = 57."
+  ],
+  "answer": "5.7 × 10 = 57."
+ },
+ "youdo-2": {
+  "goal": "We find: 0.86 × 100.",
+  "steps": [
+   "Write 0.86 in a place value chart: 8 tenths and 6 hundredths.",
+   "× 100: every digit moves 2 places to the left.",
+   "8 tenths become 8 tens. 6 hundredths become 6 ones.",
+   "So 0.86 × 100 = 86."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 86 ÷ 100 = 0.86.",
+  "say": [
+   "× 100: 2 places left.",
+   "The digits move.",
+   "0.86 × 100 = 86."
+  ],
+  "answer": "0.86 × 100 = 86."
+ },
+ "youdo-3": {
+  "goal": "We find: 26.53 × 10, 6.07 × 100 and 0.382 × 1,000.",
+  "steps": [
+   "26.53 × 10: digits move 1 place left. 26.53 × 10 = 265.3.",
+   "6.07 × 100: digits move 2 places left. 6.07 × 100 = 607.",
+   "0.382 × 1,000: digits move 3 places left. 0.382 × 1,000 = 382.",
+   "So the answers are 265.3, 607 and 382."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "265.3, 607, 382."
+  ],
+  "answer": "26.53 × 10 = 265.3. 6.07 × 100 = 607. 0.382 × 1,000 = 382."
+ },
+ "exit-0": {
+  "goal": "We find: 4.7 × 100.",
+  "steps": [
+   "Write 4.7 in a place value chart: 4 ones and 7 tenths.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 ones become 4 hundreds. 7 tenths become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 4.7 × 100 = 470."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 470 ÷ 100 = 4.7.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "4.7 × 100 = 470."
+  ],
+  "answer": "4.7 × 100 = 470."
+ },
+ "exit-1": {
+  "goal": "We find: 0.629 × 1,000.",
+  "steps": [
+   "Write 0.629 in a place value chart: 6 tenths and 2 hundredths and 9 thousandths.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "So 0.629 × 1,000 = 629."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 629 ÷ 1,000 = 0.629.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "The digits move.",
+   "0.629 × 1,000 = 629."
+  ],
+  "answer": "0.629 × 1,000 = 629."
+ },
+ "youdo-4": {
+  "goal": "We find: 1.03 × 100.",
+  "steps": [
+   "Write 1.03 in a place value chart: 1 one and 3 hundredths.",
+   "× 100: every digit moves 2 places to the left.",
+   "1 one becomes 1 hundred. 3 hundredths become 3 ones.",
+   "So 1.03 × 100 = 103."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 103 ÷ 100 = 1.03.",
+  "say": [
+   "× 100: 2 places left.",
+   "The digits move.",
+   "1.03 × 100 = 103."
+  ],
+  "answer": "1.03 × 100 = 103."
+ },
+ "youdo-5": {
+  "goal": "We find: 6.058 × 1,000.",
+  "steps": [
+   "Write 6.058 in a place value chart: 6 ones and 5 hundredths and 8 thousandths.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "So 6.058 × 1,000 = 6,058."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 6,058 ÷ 1,000 = 6.058.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "The digits move.",
+   "6.058 × 1,000 = 6,058."
+  ],
+  "answer": "6.058 × 1,000 = 6,058."
+ },
+ "wedo-2": {
+  "goal": "We find: 4.2 × 200.",
+  "steps": [
+   "× 200 is × 2, then × 100.",
+   "4.2 × 2 = 8.4.",
+   "8.4 × 100: digits move 2 places left. 840.",
+   "So 4.2 × 200 = 840."
+  ],
+  "why": "Check: 840 ÷ 200 = 4.2.",
+  "say": [
+   "× 2, then × 100.",
+   "4.2 × 2 = 8.4.",
+   "8.4 × 100 = 840."
+  ],
+  "answer": "8.4, then 840."
+ },
+ "wedo-3": {
+  "goal": "We decide: <, > or = for 7.2 × 10 × 10 and 7.2 × 1,000.",
+  "steps": [
+   "7.2 × 10 × 10 is 7.2 × 100: 720.",
+   "7.2 × 1,000: digits move 3 places left. 7,200.",
+   "720 is less than 7,200.",
+   "So circle <."
+  ],
+  "why": "× 10 × 10 is × 100, which is less than × 1,000.",
+  "say": [
+   "× 10 × 10 is × 100.",
+   "720 and 7,200.",
+   "Circle <."
+  ],
+  "answer": "< (720 is less than 7,200)."
+ },
+ "youdo-1": {
+  "goal": "We find: the one equal to 3.6 × 100.",
+  "steps": [
+   "× 100: every digit moves 2 places left.",
+   "3 ones become 3 hundreds. 6 tenths become 6 tens.",
+   "Write 0 in the empty ones place: 360.",
+   "So circle b) 360."
+  ],
+  "why": "Check: 360 ÷ 100 = 3.6.",
+  "say": [
+   "× 100: 2 places left.",
+   "3.6 becomes 360.",
+   "Circle b."
+  ],
+  "answer": "Circle b) 360."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Khadija right that 14.3 × 200 = 28.600?",
+  "steps": [
+   "× 200 is × 2, then × 100.",
+   "14.3 × 2 = 28.6.",
+   "28.6 × 100: digits move 2 places left. 2,860.",
+   "28.600 is still 28.6. It is not 2,860.",
+   "So circle No. 14.3 × 200 = 2,860."
+  ],
+  "why": "0s after the point do not change a number; × 100 moves the digits.",
+  "say": [
+   "14.3 × 2 = 28.6.",
+   "× 100: 2 places left.",
+   "The answer is 2,860."
+  ],
+  "answer": "No. Khadija is not correct. 14.3 × 200 = 2,860."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "2.5 × 10: 1 place left. 25. True.",
+   "0.4 × 100 = 40, not 4. False.",
+   "1.2 × 1,000: 3 places left. 1,200. True.",
+   "So True, False, True."
+  ],
+  "why": "× 10, × 100, × 1,000 move the digits 1, 2, 3 places left.",
+  "say": [
+   "Count the places.",
+   "0.4 × 100 = 40.",
+   "True, false, true."
+  ],
+  "answer": "True. False (0.4 × 100 = 40). True."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 9 + 4 = 13.",
+   "That is half the way around. Double it: 2 × 13.",
+   "So 2 × 13 = 26. The perimeter is 26 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "pre-1": {
+  "goal": "We decide: what is the 4 in 2.41 worth?",
+  "steps": [
+   "Find the 4 in 2.41. It is in the tenths column.",
+   "4 is 4 ones. No.",
+   "0.4 is 4 tenths. Yes.",
+   "0.04 is 4 hundredths. No.",
+   "So the 4 is worth 0.4."
+  ],
+  "why": "The 4 is in the tenths column, so it is worth 4 tenths.",
+  "say": [
+   "Find the 4.",
+   "It is in the tenths.",
+   "It is worth 0.4."
+  ],
+  "answer": "The 4 in 2.41 is worth 0.4 (4 tenths)."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-2": {
+  "goal": "We find: 6,203 − 2,875 = .",
+  "steps": [
+   "Write 6,203 over 2,875. Ones: 3 is less than 5. No tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Ones: 13 − 5 = 8. Tens: 9 − 7 = 2.",
+   "Hundreds: 1 is less than 8. Exchange 1 thousand: 11 − 8 = 3.",
+   "Thousands: 5 − 2 = 3.",
+   "So 6,203 − 2,875 = 3,328."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "6,203 − 2,875 = 3,328."
+  ],
+  "answer": "6,203 − 2,875 = 3,328."
+ }
+}

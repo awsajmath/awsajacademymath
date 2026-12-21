@@ -1,0 +1,166 @@
+{
+ "ido-1": {
+  "goal": "We find: the missing numbers on the 5s track and the 10s track.",
+  "steps": [
+   "5s track: start at 40. Jump +5 each time.",
+   "45, 50, 55, 60, 65.",
+   "10s track: start at 50. Jump +10 each time.",
+   "60, 70, 80, 90, 100.",
+   "So 5s: 45, 50, 55, 60, 65. 10s: 60, 70, 80, 90, 100."
+  ],
+  "why": "Each 5s box is 5 more. Each 10s box is 10 more.",
+  "say": [
+   "Two 5s make one 10.",
+   "5s: 45, 50, 55, 60, 65.",
+   "10s: 60, 70, 80, 90, 100."
+  ],
+  "answer": "5s: 45, 50, 55, 60, 65. 10s: 60, 70, 80, 90, 100."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers, counting in 5s.",
+  "steps": [
+   "Start at 15. Jump +5 each time.",
+   "15 + 5 = 20. 20 + 5 = 25.",
+   "Check: 25 + 5 = 30. 30 is on the track.",
+   "30 + 5 = 35. 35 + 5 = 40.",
+   "So the missing numbers are 20, 25, 35 and 40."
+  ],
+  "why": "Each number is 5 more, and 25 + 5 lands on 30.",
+  "say": [
+   "Each number is 5 more.",
+   "15, 20, 25, 30.",
+   "35, 40."
+  ],
+  "answer": "The missing numbers are 20, 25, 35 and 40."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers, counting in 10s.",
+  "steps": [
+   "Start at 20. Jump +10 each time.",
+   "20 + 10 = 30. Check: 30 + 10 = 40.",
+   "40 + 10 = 50. 50 + 10 = 60.",
+   "Check: 60 + 10 = 70. Then 70 + 10 = 80.",
+   "So the missing numbers are 30, 50, 60 and 80."
+  ],
+  "why": "Each number is 10 more, and the jumps land on 40 and 70.",
+  "say": [
+   "Each number is 10 more.",
+   "20, 30, 40, 50.",
+   "60, 70, 80."
+  ],
+  "answer": "The missing numbers are 30, 50, 60 and 80."
+ },
+ "warm-1": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Count each vertex once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the dot.",
+   "So the shape has 6 vertices."
+  ],
+  "why": "The shape is a hexagon: its 6 sides meet at 6 vertices.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "I count each one once.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "The shape has 6 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 17 − 8 = ?",
+  "steps": [
+   "Start at 17.",
+   "Jump back 7 to 10. 8 is 7 and 1.",
+   "10 − 1 = 9.",
+   "So 17 − 8 = 9."
+  ],
+  "why": "We jumped back to 10 first. Check: 9 + 8 = 17.",
+  "say": [
+   "Jump back 7 to 10.",
+   "1 more back is 9.",
+   "17 − 8 = 9."
+  ],
+  "answer": "17 − 8 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: half of 8.",
+  "steps": [
+   "Draw a bar for 8 in 2 equal parts.",
+   "Share 8 into 2 equal parts. 4 in each part.",
+   "So half of 8 = 4."
+  ],
+  "why": "2 equal parts of 4 make 8.",
+  "say": [
+   "Share 8 into 2 parts.",
+   "4 in each part.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 = 4."
+ },
+ "wedo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 30, 40, 45, 50, 55, 60 dh.",
+   "So the total is 60 dirhams."
+  ],
+  "why": "4 × 10 = 40 and 4 × 5 = 20: 60 in all.",
+  "say": [
+   "Biggest first.",
+   "Count on to 60.",
+   "It is 60 dirhams."
+  ],
+  "answer": "The total is 60 dirhams."
+ },
+ "youdo-5": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 30, 35, 40 dh.",
+   "So the total is 40 dirhams."
+  ],
+  "why": "10 + 10 + 10 + 5 + 5 = 40 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 30, 35, 40.",
+   "It is 40 dirhams."
+  ],
+  "answer": "The total is 40 dirhams."
+ },
+ "exit-1": {
+  "goal": "We decide: which of 45, 52, 70, 63 are multiples of 5?",
+  "steps": [
+   "Count in 5s: 5, 10, 15 ... 45, 50, 55 ... 70.",
+   "45 is in the count. Yes.",
+   "52 is between 50 and 55. No.",
+   "63 is between 60 and 65. No.",
+   "70 is in the count. Yes.",
+   "So circle 45 and 70."
+  ],
+  "why": "Multiples of 5 end in 5 or 0. 45 ends in 5 and 70 ends in 0.",
+  "say": [
+   "Count in 5s.",
+   "They end in 5 or 0.",
+   "Circle 45 and 70."
+  ],
+  "answer": "45 and 70 are multiples of 5."
+ },
+ "ido-0": {
+  "goal": "We find: how much money in 6 coins of 5 dh.",
+  "steps": [
+   "Each coin is 5 dh. There are 6 coins.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30. It is 30 dirhams."
+  ],
+  "why": "6 coins of 5 dh make 30 dh.",
+  "say": [
+   "Each coin is 5 dh.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30 dirhams."
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "warm-0": {
+  "goal": "We find: 10 − 4 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 10 − 4 = 6."
+  ],
+  "why": "10 take away 4 leaves 6. Check: 6 + 4 = 10.",
+  "say": [
+   "10 take away 4.",
+   "Count what is left.",
+   "10 − 4 = 6."
+  ],
+  "answer": "10 − 4 = 6."
+ },
+ "warm-2": {
+  "goal": "We find: 2 tens and 6 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 6 ones from 20.",
+   "So 2 tens is 20. 6 more ones: 26."
+  ],
+  "why": "2 tens is 20. 6 more ones make 26.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 6 ones is 26."
+  ],
+  "answer": "2 tens and 6 ones is 26."
+ },
+ "exit-0": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Touch each shape and say its name.",
+   "The part that repeats is circle, triangle, square.",
+   "The last ring is full. The last shape is a square.",
+   "Start the part again: circle.",
+   "So draw a circle."
+  ],
+  "why": "The pattern repeats circle, triangle, square, so after a square it starts again with a circle.",
+  "say": [
+   "Circle, triangle, square.",
+   "The last is a square.",
+   "Next is a circle."
+  ],
+  "answer": "a circle",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the 10th shape in the pattern.",
+  "steps": [
+   "Say the part that repeats: cone, cuboid, pyramid.",
+   "Each part has 3 solids. A cone starts each part.",
+   "Keep counting past the row: cones are 1st, 4th, 7th, 10th.",
+   "So the 10th shape is a cone. Circle cone."
+  ],
+  "why": "The part repeats every 3 solids, so cones come at 1, 4, 7 and 10.",
+  "say": [
+   "Cone, cuboid, pyramid.",
+   "Cones are 1st, 4th, 7th, 10th.",
+   "The 10th is a cone."
+  ],
+  "answer": "cone",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Touch each solid and say its name.",
+   "The part that repeats is cone, cuboid, pyramid.",
+   "The last solid is a cone.",
+   "After a cone comes a cuboid.",
+   "So the next shape is a cuboid. Circle cuboid."
+  ],
+  "why": "The same 3 solids repeat in the same order, so a cuboid always comes after a cone.",
+  "say": [
+   "Cone, cuboid, pyramid.",
+   "After a cone",
+   "comes a cuboid."
+  ],
+  "answer": "cuboid",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the next 2 shapes in the pattern.",
+  "steps": [
+   "The shapes are all the same color. Look at each shape.",
+   "The part that repeats is rectangle, square, triangle.",
+   "The last shape is a rectangle.",
+   "After a rectangle comes a square, then a triangle.",
+   "So draw a square, then a triangle."
+  ],
+  "why": "The same 3 shapes repeat in the same order, so after a rectangle come a square and a triangle.",
+  "say": [
+   "All the same color.",
+   "Rectangle, square, triangle.",
+   "Next a square, then a triangle."
+  ],
+  "answer": "a square, then a triangle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Say the sizes: big, small, small, big, small, small.",
+   "The part that repeats is big, small, small.",
+   "The last ring is full. Start the part again: big.",
+   "So the next shape is a big circle. Circle it."
+  ],
+  "why": "The sizes repeat big, small, small, so after small, small comes big.",
+  "say": [
+   "A pattern can change size.",
+   "Big, small, small.",
+   "Next is a big circle."
+  ],
+  "answer": "big circle",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Say it: cube, sphere, cube, sphere.",
+   "The part that repeats is cube, sphere.",
+   "The last ring is full. Start the part again: cube.",
+   "So the next shape is a cube. Circle cube."
+  ],
+  "why": "Cube and sphere take turns, so after a sphere comes a cube.",
+  "say": [
+   "Cube, sphere repeats.",
+   "After a sphere",
+   "comes a cube."
+  ],
+  "answer": "cube",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the next shape in the pattern.",
+  "steps": [
+   "Look at which way each triangle points.",
+   "Say it: up, down, up, down, up.",
+   "The part that repeats is up, down.",
+   "The last triangle points up. Next comes down.",
+   "So draw a triangle pointing down."
+  ],
+  "why": "The triangle turns up, then down, again and again, so after up comes down.",
+  "say": [
+   "A pattern can change turn.",
+   "The last points up.",
+   "Next points down."
+  ],
+  "answer": "a triangle pointing down",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the color of the next square.",
+  "steps": [
+   "All the shapes are squares. Look at the colors.",
+   "The part that repeats is red, blue, yellow.",
+   "The row ends with red.",
+   "After red comes blue.",
+   "So the next square is blue. Circle blue."
+  ],
+  "why": "The same 3 colors repeat in the same order, so blue always comes after red.",
+  "say": [
+   "Red, blue, yellow.",
+   "The row ends with red.",
+   "Next is blue."
+  ],
+  "answer": "blue",
+  "note": "The shapes are only in the card's picture; they are taken from the key and guide."
+ }
+}

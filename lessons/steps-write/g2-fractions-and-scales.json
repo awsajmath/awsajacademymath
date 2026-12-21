@@ -1,0 +1,67 @@
+{
+ "warm-1": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each number is 5 more.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "I count in 5s.",
+   "Each time is 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-3": {
+  "goal": "We find: 68 − 23 = .",
+  "steps": [
+   "Write 68 and 23 in columns, ones under ones.",
+   "Ones: 8 − 3 = 5.",
+   "Tens: 6 − 2 = 4. That is 40.",
+   "So 68 − 23 = 45."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "68 − 23 = 45."
+  ],
+  "answer": "68 − 23 = 45."
+ },
+ "pre-2": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "Find 2 labeled marks: 0 and 5. There are 5 small steps between them.",
+   "5 steps make 5. Each step is 1.",
+   "Start at 0. Count on 3 steps of 1.",
+   "So 1, 2, 3. The arrow points to 3."
+  ],
+  "why": "The 5 equal steps share 5. We count on from the last label.",
+  "say": [
+   "Each step is 1.",
+   "I start at 0.",
+   "I count on 3 steps.",
+   "The arrow points to 3."
+  ],
+  "answer": "3"
+ }
+}

@@ -103,8 +103,9 @@
       const l = lessonOf(x), nn = nOfN(j), un = unitName(x);
       const head = nn ? 'Lesson ' + nn.n + ' of ' + nn.N : SEQ.kind === 'grade' && x.y ? x.y + ' lesson' : 'Lesson';
       const where = SEQ.kind === 'grade' ? [un && !x.o ? 'Unit: ' + un : (x.y && un ? x.y + ' of Unit: ' + un : ''), l[2]] : [rungName(x.p), un ? 'Unit: ' + un : '', l[2]];
+      const pc = placeOf(j), wkw = pc ? (pc.wk ? wkName(pc.wk) + ' · lesson ' + pc.i + ' of ' + pc.n : '') : window.AwsajWhen ? '' : wkName(x.w);   // re-audit 20 Dec: the school calendar's week
       return `<b>${esc(head + (st === 'today' ? ' · this lesson' : stw))}</b><span class="t">${esc(l[1])}</span><small>${esc(where.filter(Boolean).join(' · '))}</small>` +
-        `<small>${esc([x.og ? gname(x.og) + ' lesson' : '', SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : ''].filter(Boolean).join(' · '))}${l[0] ? '' : ' Not built yet.'}</small>`;
+        `<small>${esc([x.og ? gname(x.og) + ' lesson' : '', SEQ.kind === 'grade' ? [gr, wkw].filter(Boolean).join(', ') : ''].filter(Boolean).join(' · '))}${l[0] ? '' : ' Not built yet.'}</small>`;
     }
     const un = unitName(x), when = SEQ.kind === 'grade' ? [gr, wkName(x.w)].filter(Boolean).join(', ') : '';
     const nb = x.h ? '' : '<small>Coming: not on the site yet.</small>';
@@ -117,7 +118,7 @@
     if (x.k === 'post') return SEQ.kind === 'grade'
       ? `<b>Unit post-assessment · STOP${esc(stw)}</b><span class="t">End of Unit: ${esc(un)} (${esc(SEQ.pace)})</span><small>Last day of the unit (${esc(when)}). Give it before the next unit.</small>${nb}`
       : `<b>Rung post-assessment · STOP${esc(stw)}</b><span class="t">End of the ${esc(rungName(x.p))}</span><small>Last day of the rung. Give it before the next rung.</small>${nb}`;
-    if (x.k === 'x') return `<b>CCSS assessment (domain exam)${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
+    if (x.k === 'x') return `<b>Domain assessment${esc(stw)}</b><span class="t">${esc(x.dn || '')}</span><small>At the end of the domain (${esc(when)}), after the unit post-assessment.</small>${nb}`;
     return '';
   }
   function label(j) { const x = SEQ.items[j].it; if (x.k === 'l') return lessonOf(x)[1];
@@ -257,8 +258,10 @@
   function frame() {
     if (!AP || !origFrame) return;
     const on = isOn() && !!SEQ;
-    root.classList.toggle('sq-on', on);
-    origFrame(base.h, base.b + (on ? ROW : 0));
+    // the one-top-bar layout (coach.js, 44a): the row lives in the bottom bar's Unit pop-up, so it takes no room
+    const pop = root.classList.contains('ly44');
+    root.classList.toggle('sq-on', on && !pop);
+    origFrame(base.h, base.b + (on && !pop ? ROW : 0));
     if (on) requestAnimationFrame(() => layout(false));
     try { window.AwsajBar && window.AwsajBar.sync(); } catch (e) { }
   }
@@ -292,15 +295,42 @@
     const A = window.AwsajAplus;
     if (!(A && A.ready && typeof A.frame === 'function') && tries++ < 200) return setTimeout(wait, 60);
     if (!(A && typeof A.frame === 'function')) return;
+    const calP = calReady();   // re-audit 20 Dec: the school calendar (home/when.js + home/calendar.js), as Home and My Teaching count
     SEQ = await load();
+    await calP;
     hook();
     new MutationObserver(() => { if (document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-sqset]')) injectSettings(); }).observe(document.body, { childList: true, subtree: true });
     if (!SEQ) { S.ready = true; S.none = true; return; }
     build(); frame();
     S.ready = true;
   })();
+  /* re-audit 20 Dec (R01): the week and the lesson numbers come from the ONE school calendar (home/when.js AwsajWhen.lessonAt over
+     home/calendar.js, made from My Teaching's calendar) for the teacher's grade and pacing, so the player says what Home, My
+     Teaching and the grade page say: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". A lesson that is not on
+     that calendar shows only its place in its unit (no week). */
+  function calReady() {
+    const add = f => new Promise(res => { const sc = document.createElement('script'); sc.src = new URL(f, SITE).href; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); });
+    return (window.AwsajWhen ? Promise.resolve() : add('home/when.js')).then(() => (window.AWSAJ_CAL ? null : add('home/calendar.js')));
+  }
+  const slugOf = p => (String(p || '').match(/lessons\/([a-z0-9][a-z0-9-]*)\/?$/) || [])[1] || '';
+  function placeOf(j) {   // the calendar place of item j (a lesson on the grade level pathway), or null
+    const W = window.AwsajWhen; if (!SEQ || SEQ.kind !== 'grade' || !W || !SEQ.items[j]) return null;
+    const x = SEQ.items[j].it; if (x.k !== 'l' || !x.g) return null;
+    return W.lessonAt(slugOf(lessonOf(x)[0]), x.g, W.paceFor(x.g));
+  }
+  // where this lesson is, in words (the one-top-bar layout: "Back to Grade 3 · Week 15", the kicker, the Unit button)
+  function where() {
+    if (!SEQ) return null;
+    const x = SEQ.items[SEQ.cur].it, nn = x.k === 'l' ? nOfN(SEQ.cur) : null, c = placeOf(SEQ.cur), W = window.AwsajWhen;
+    const n = c && c.ui ? c.ui : nn ? nn.n : null, N = c && c.ui ? c.un : nn ? nn.N : null, unit = (c && c.unit) || unitName(x);
+    const o = { kind: SEQ.kind, grade: x.g ? gname(x.g) : '', week: SEQ.kind === 'grade' ? (c ? (c.wk ? 'Week ' + parseInt(c.wk.slice(1), 10) : '') : (W ? '' : wkName(x.w))) : '', unit,
+      strand: SEQ.kind === 'intervention' ? SEQ.name : '', rung: SEQ.kind === 'intervention' ? rungName(x.p) : '', n, N, cal: c };
+    o.di = c ? c.i : null; o.dn = c ? c.n : null;
+    o.line = W ? W.lessonLine({ wk: c ? c.wk : '', i: o.di, n: o.dn, unit, ui: n, un: N }) : '';
+    return o;
+  }
   Object.assign(S, {
-    seq: () => SEQ, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
+    seq: () => SEQ, where, placeOf, on: isOn, set: setOn, go, href, tip: j => tipHtml(j),
     prev: () => (SEQ ? step(-1) : -1), next: () => (SEQ ? step(1) : -1), relayout: () => layout(false)
   });
 })();

@@ -1,0 +1,371 @@
+{
+ "exit-0": {
+  "goal": "We find: what fraction of the area each part is.",
+  "steps": [
+   "Count the parts of the rectangle: 3.",
+   "The parts are equal: they have the same area.",
+   "Each part is 1 of the 3 equal parts.",
+   "So each part is 1/3 of the area."
+  ],
+  "why": "The rectangle has 3 equal parts, so each part is 1 of 3: 1/3.",
+  "say": [
+   "3 equal parts.",
+   "Each part is 1 third",
+   "of the area."
+  ],
+  "answer": "Each part is 1/3 of the area."
+ },
+ "exit-1": {
+  "goal": "We decide: are the 3 parts equal?",
+  "steps": [
+   "Count the squares in the first part: 3.",
+   "Count the squares in the second part: 3.",
+   "Count the squares in the third part: 3.",
+   "Every part has 3 squares: the same area.",
+   "So circle equal: the 3 parts are equal."
+  ],
+  "why": "Each part has 3 squares, so the parts have equal area, even though their shapes are different.",
+  "say": [
+   "I count the squares",
+   "in each part.",
+   "3 squares in each part.",
+   "The parts are equal."
+  ],
+  "answer": "The 3 parts are equal."
+ },
+ "ido-0": {
+  "goal": "We find: what fraction of the area each part is.",
+  "steps": [
+   "Count the parts, not the lines: 4.",
+   "The parts are equal: they have the same area.",
+   "Each part is 1 of the 4 equal parts.",
+   "So each part is 1/4 of the area."
+  ],
+  "why": "The rectangle has 4 equal parts, so each part is 1 of 4: 1/4.",
+  "say": [
+   "Equal parts have",
+   "the same area.",
+   "4 equal parts.",
+   "Each is 1 fourth."
+  ],
+  "answer": "Each part is 1/4 of the area."
+ },
+ "ido-1": {
+  "goal": "We decide: are the 4 parts equal?",
+  "steps": [
+   "Count the squares in each part: 4, 4, 4, 4.",
+   "Every part has 4 squares: the same area.",
+   "The parts are equal, even with different shapes.",
+   "There are 4 equal parts, so each is 1/4.",
+   "So circle equal: each part is 1/4 of the area."
+  ],
+  "why": "Each part has 4 squares, so all 4 parts have equal area and each is 1/4.",
+  "say": [
+   "I count the squares",
+   "in each part.",
+   "Each part has 4 squares.",
+   "The parts are equal."
+  ],
+  "answer": "The parts are equal: each part is 1/4 of the area."
+ },
+ "ido-2": {
+  "goal": "We decide: is each part 1/4 of the area?",
+  "steps": [
+   "Count the squares in each part: 1, 2, 2, 3.",
+   "The numbers are not the same.",
+   "The parts are not equal, so they are not fourths.",
+   "So circle No: the parts are not 1/4 of the area."
+  ],
+  "why": "The parts have 1, 2, 2 and 3 squares, so they are not equal and are not fourths.",
+  "say": [
+   "4 parts is not enough.",
+   "They must be equal.",
+   "They are not equal.",
+   "I circle No."
+  ],
+  "answer": "No: the parts are not equal, so they are not fourths."
+ },
+ "pre-1": {
+  "goal": "We decide: which shape is cut into halves, A or B?",
+  "steps": [
+   "A: are the 2 parts the same size? Yes.",
+   "B: are the 2 parts the same size? No.",
+   "So circle A: A is cut into halves. B is not."
+  ],
+  "why": "A has 2 equal parts, and B has 2 parts that are not equal.",
+  "say": [
+   "Halves are 2 equal parts.",
+   "I circle A."
+  ],
+  "answer": "Shape A is cut into halves."
+ },
+ "pre-2": {
+  "goal": "We find: what 1 of 4 equal parts is called.",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "So it is called one fourth (1/4)."
+  ],
+  "why": "1 of 4 equal parts is one fourth.",
+  "say": [
+   "There are 4 equal parts.",
+   "1 of 4 equal parts",
+   "is 1 fourth."
+  ],
+  "answer": "It is called one fourth."
+ },
+ "wedo-0": {
+  "goal": "We find: how to split the rectangle into 3 equal parts and shade 1/3.",
+  "steps": [
+   "Count the squares: 18.",
+   "18 shared into 3 equal parts is 18 ÷ 3 = 6.",
+   "Draw 2 lines, 2 columns apart: 6 squares in each part.",
+   "Count each part to check: 6, 6, 6.",
+   "Shade 1 part.",
+   "So 1 of the 3 equal parts is shaded: 1/3."
+  ],
+  "why": "Each part has 6 of the 18 squares, so the 3 parts are equal and 1 part is 1/3.",
+  "say": [
+   "18 squares, 3 equal parts.",
+   "Each part has 6 squares.",
+   "I shade 1 third."
+  ],
+  "answer": "Each part has 6 squares, and 1 part is shaded to show 1/3."
+ },
+ "wedo-1": {
+  "goal": "We find: what fraction of the area is shaded.",
+  "steps": [
+   "Count all the parts of the hexagon: 6 triangles.",
+   "Check: the triangles are the same size.",
+   "Count the shaded parts: 1.",
+   "So the shaded part is 1/6 of the area."
+  ],
+  "why": "The hexagon has 6 equal triangles and 1 is shaded, so it is 1/6.",
+  "say": [
+   "6 equal triangles.",
+   "The shaded part is",
+   "1 sixth of the area."
+  ],
+  "answer": "The shaded part is 1/6 of the area."
+ },
+ "wedo-2": {
+  "goal": "We decide: are the 4 parts equal?",
+  "steps": [
+   "Count the squares in the 2 square parts: 4 and 4.",
+   "Count the squares in the 2 strips: 4 and 4.",
+   "Every part has 4 squares: the same area.",
+   "So circle equal: each part is 1/4 of the area."
+  ],
+  "why": "The squares and the strips each have 4 small squares, so all 4 parts are equal.",
+  "say": [
+   "Squares and strips can be",
+   "equal parts.",
+   "Each has 4 squares.",
+   "Each is 1 fourth."
+  ],
+  "answer": "The parts are equal: each part is 1/4 of the area."
+ },
+ "wedo-3": {
+  "goal": "We decide: is the circle split into fourths?",
+  "steps": [
+   "Count the parts of the circle: 4.",
+   "Compare the parts: they are not the same size.",
+   "Fourths need 4 equal parts.",
+   "So circle No: the circle is not split into fourths."
+  ],
+  "why": "The circle has 4 parts, but they are not equal, so they are not fourths.",
+  "say": [
+   "Fourths are 4 equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, the circle is not split into fourths."
+ },
+ "youdo-0": {
+  "goal": "We find: what fraction of the area the shaded part is.",
+  "steps": [
+   "Count the parts, not the lines: 6.",
+   "Check: the parts are equal.",
+   "Count the shaded parts: 1.",
+   "So the shaded part is 1/6 of the area."
+  ],
+  "why": "The rectangle has 6 equal parts and 1 is shaded, so it is 1/6.",
+  "say": [
+   "I count the parts.",
+   "6 equal parts.",
+   "The shaded part is 1 sixth."
+  ],
+  "answer": "The shaded part is 1/6 of the area."
+ },
+ "youdo-1": {
+  "goal": "We find: what fraction of the area the shaded part is.",
+  "steps": [
+   "Count the parts of the circle: 8.",
+   "Check: the parts are equal.",
+   "Count the shaded parts: 1.",
+   "So the shaded part is 1/8 of the area."
+  ],
+  "why": "The circle has 8 equal parts and 1 is shaded, so it is 1/8.",
+  "say": [
+   "I count the parts.",
+   "8 equal parts.",
+   "The shaded part is 1 eighth."
+  ],
+  "answer": "The shaded part is 1/8 of the area."
+ },
+ "youdo-2": {
+  "goal": "We find: which shapes are split into equal parts.",
+  "steps": [
+   "A: are the parts the same size? Yes.",
+   "B: are the parts the same size? No.",
+   "C: are the parts the same size? Yes.",
+   "D: is the line in the middle? No. Not equal.",
+   "So A and C have equal parts. B and D do not."
+  ],
+  "why": "Only A and C have parts that are all the same size.",
+  "say": [
+   "Equal parts are",
+   "the same size.",
+   "A and C have equal parts."
+  ],
+  "answer": "Shapes A and C are split into equal parts."
+ },
+ "youdo-3": {
+  "goal": "We decide: are the parts equal, and what fraction of the area is each part?",
+  "steps": [
+   "Count the squares in each part: 4, 4, 4.",
+   "Every part has 4 squares: the same area.",
+   "The parts are equal, even with different shapes.",
+   "Count the parts: 3. Each is 1 of 3.",
+   "So circle equal: each part is 1/3 of the area."
+  ],
+  "why": "Each of the 3 parts has 4 squares, so the parts are equal and each is 1/3.",
+  "say": [
+   "Equal area,",
+   "different shapes.",
+   "4 squares each.",
+   "Each is 1 third of the area."
+  ],
+  "answer": "The parts are equal, and each part is 1/3 of the area."
+ },
+ "youdo-4": {
+  "goal": "We find: how to split the rectangle into 4 equal parts and shade 1/4.",
+  "steps": [
+   "Count the squares: 16.",
+   "16 shared into 4 equal parts is 16 ÷ 4 = 4.",
+   "Draw lines every 2 columns: 4 squares in each part.",
+   "Count each part to check: 4, 4, 4, 4.",
+   "Shade 1 part.",
+   "So 1 of the 4 equal parts is shaded: 1/4."
+  ],
+  "why": "Each part has 4 of the 16 squares, so the 4 parts are equal and 1 part is 1/4.",
+  "say": [
+   "16 squares, 4 equal parts.",
+   "Each part has 4 squares.",
+   "I shade 1 part."
+  ],
+  "answer": "Each part has 4 squares, and 1 part is shaded to show 1/4."
+ },
+ "youdo-5": {
+  "goal": "We decide: is the shape split into thirds because it has 3 parts?",
+  "steps": [
+   "Count the squares in each part: 2, 2, 4.",
+   "The numbers are not the same.",
+   "Thirds need 3 equal parts.",
+   "So Rashid is not right: circle No. The parts are not equal."
+  ],
+  "why": "The parts have 2, 2 and 4 squares, so they are not equal and are not thirds.",
+  "say": [
+   "3 parts are thirds",
+   "only if they are equal.",
+   "2, 2 and 4 squares.",
+   "Rashid is not right."
+  ],
+  "answer": "Rashid is not right: the parts have 2, 2 and 4 squares, so they are not thirds."
+ },
+ "youdo-6": {
+  "goal": "We decide: who shaded more, Amira or Omar?",
+  "steps": [
+   "The 2 squares are the same size.",
+   "Each square is cut into 4 equal parts.",
+   "Amira shaded 1 part: 1/4. Omar shaded 1 part: 1/4.",
+   "1/4 of the same whole is the same area.",
+   "So circle The same: Amira and Omar shaded the same amount."
+  ],
+  "why": "Both shaded 1 of 4 equal parts of the same size square, so both shaded 1/4: the same area.",
+  "say": [
+   "1 fourth of the same whole",
+   "is the same area.",
+   "Both are 1 fourth.",
+   "They shaded the same."
+  ],
+  "answer": "Amira and Omar shaded the same amount: 1/4 each."
+ },
+ "youdo-7": {
+  "goal": "We find: how to split the rectangle into 3 equal parts with different shapes.",
+  "steps": [
+   "Count the squares: 12.",
+   "12 shared into 3 equal parts is 12 ÷ 3 = 4.",
+   "Draw a 2 by 2 square: 4 squares.",
+   "Draw 2 L shapes with 4 squares each.",
+   "Count each part to check: 4, 4, 4.",
+   "So the 3 parts are equal: each part has 4 squares."
+  ],
+  "why": "Each part has 4 of the 12 squares, so the parts are equal even though they look different.",
+  "say": [
+   "Equal parts can be",
+   "different shapes.",
+   "12 ÷ 3 = 4.",
+   "Each part has 4 squares."
+  ],
+  "answer": "Each part has 4 squares, for example a 2 by 2 square and two L shapes.",
+  "note": "In the 2 by 6 rectangle (guide), the key's two L shapes are the same shape turned; no split of 2 by 6 into parts of 4 squares gives 3 different shapes, so read 'different shapes' as not all the same."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 1, 50 dh, 25 dh and 10 dh.",
+  "steps": [
+   "Start with the note: QR 1.",
+   "Then count on the coins in dirhams: 50, 75, 85 dh.",
+   "So the total is QR 1 and 85 dh."
+  ],
+  "why": "The note is QR 1 and the coins make 85 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 1.",
+   "The coins make 85 dh.",
+   "It is QR 1 and 85 dh."
+  ],
+  "answer": "The total is QR 1 and 85 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 9 = ?",
+  "steps": [
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "That is 4 jumps.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "4 jumps of 9 land on 36.",
+  "say": [
+   "Count in 9s, 4 times.",
+   "9, 18, 27, 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 6 and 7. It has gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 6:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 6.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
+   "It is 6:40."
+  ],
+  "answer": "The time is 6:40."
+ }
+}

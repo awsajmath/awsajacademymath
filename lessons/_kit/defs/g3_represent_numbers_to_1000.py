@@ -286,8 +286,8 @@ for _sec, _ss in _SUP.items():
 
 # Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
 L["warm4_guides"] = [
-    _gd(intro="In this box we add.", steps=["Write 48 + 35 in columns.", "Ones: 8 + 5 = 13. Write 3, carry 1 ten.", "Tens: 4 + 3 + 1 = 8.", "Write 83."],
-        point="13 ones is 1 ten and 3 ones, so we regroup.", ell="Frame: “48 + 35 = ___.”", tier2="Give base 10 blocks.",
+    _gd(intro="In this box we add.", steps=["Write 48 + 35 in columns.", "Ones: 8 + 5 = 13. Write 3, exchange 10 ones for 1 ten.", "Tens: 4 + 3 + 1 = 8.", "Write 83."],
+        point="13 ones is 1 ten and 3 ones, so we exchange.", ell="Frame: “48 + 35 = ___.”", tier2="Give base 10 blocks.",
         watch="Writing 713. Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 48, "b": 35, "mode": "steps"}],
         support=S(["Make 48 and 35 with tens and ones.", "Swap 10 ones for 1 ten.", "Count: 83."], ["Draw a number line.", "Jump 30 from 48 to 78, then 5 to 83."], "“10 ones make 1 ten.”", "Add 48 + 30 first.",
                   [{"k": "numberline", "from": 45, "to": 85, "step": 5, "marks": [48], "jumps": [[48, 78, "+30"], [78, 83, "+5"]]}])),

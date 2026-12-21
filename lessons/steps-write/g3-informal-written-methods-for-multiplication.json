@@ -1,0 +1,198 @@
+{
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:20."
+  ],
+  "answer": "The time is 9:20."
+ },
+ "exit-0": {
+  "goal": "We find: 28 × 3.",
+  "steps": [
+   "Partition 28: 20 + 8.",
+   "20 × 3 = 60. 8 × 3 = 24.",
+   "60 + 24 = 84.",
+   "So 28 × 3 = 84."
+  ],
+  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "28 × 3 = 84.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the pens in 3 boxes of 46 pens.",
+  "steps": [
+   "The story is 46 × 3.",
+   "Partition 46: 40 + 6.",
+   "40 × 3 = 120. 6 × 3 = 18.",
+   "120 + 18 = 138.",
+   "So 46 × 3 = 138 pens."
+  ],
+  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "46 × 3 = 138 pens.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 24 × 3.",
+  "steps": [
+   "Partition 24: 20 + 4.",
+   "20 × 3 = 60. 4 × 3 = 12.",
+   "60 + 12 = 72.",
+   "So 24 × 3 = 72."
+  ],
+  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "24 × 3 = 72."
+ },
+ "wedo-0": {
+  "goal": "We find: 23 × 4.",
+  "steps": [
+   "Partition 23: 20 + 3.",
+   "20 × 4 = 80. 3 × 4 = 12.",
+   "80 + 12 = 92.",
+   "So 23 × 4 = 92."
+  ],
+  "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "23 × 4 = 92."
+ },
+ "youdo-0": {
+  "goal": "We find: 32 × 3.",
+  "steps": [
+   "Partition 32: 30 + 2.",
+   "30 × 3 = 90. 2 × 3 = 6.",
+   "90 + 6 = 96.",
+   "So 32 × 3 = 96."
+  ],
+  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "32 × 3 = 96."
+ },
+ "youdo-1": {
+  "goal": "We find: 13 × 4.",
+  "steps": [
+   "Partition 13: 10 + 3.",
+   "10 × 4 = 40. 3 × 4 = 12.",
+   "40 + 12 = 52.",
+   "So 13 × 4 = 52."
+  ],
+  "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "13 × 4 = 52."
+ },
+ "youdo-2": {
+  "goal": "We find: 21 × 4.",
+  "steps": [
+   "Partition 21: 20 + 1.",
+   "20 × 4 = 80. 1 × 4 = 4.",
+   "80 + 4 = 84.",
+   "So 21 × 4 = 84."
+  ],
+  "why": "Each part is multiplied by 4, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "21 × 4 = 84."
+ },
+ "youdo-4": {
+  "goal": "We find: 31 × 7.",
+  "steps": [
+   "Partition 31: 30 + 1.",
+   "30 × 7 = 210. 1 × 7 = 7.",
+   "210 + 7 = 217.",
+   "So 31 × 7 = 217."
+  ],
+  "why": "Each part is multiplied by 7, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "31 × 7 = 217."
+ },
+ "youdo-5": {
+  "goal": "We find: 36 × 3.",
+  "steps": [
+   "Partition 36: 30 + 6.",
+   "30 × 3 = 90. 6 × 3 = 18.",
+   "90 + 18 = 108.",
+   "So 36 × 3 = 108."
+  ],
+  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "36 × 3 = 108."
+ },
+ "youdo-6": {
+  "goal": "We find: the seats on 6 buses of 35 seats.",
+  "steps": [
+   "The story is 35 × 6.",
+   "Partition 35: 30 + 5.",
+   "30 × 6 = 180. 5 × 6 = 30.",
+   "180 + 30 = 210.",
+   "So 35 × 6 = 210 seats."
+  ],
+  "why": "Each part is multiplied by 6, so the parts add up to the whole answer.",
+  "say": [
+   "Partition the number.",
+   "Multiply each part.",
+   "Add the parts."
+  ],
+  "answer": "35 × 6 = 210 seats."
+ },
+ "warm-1": {
+  "goal": "We decide: which is greater, 3/8 or 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 5/8 is greater. Circle 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "5/8 is greater."
+  ],
+  "answer": "5/8 is greater."
+ }
+}

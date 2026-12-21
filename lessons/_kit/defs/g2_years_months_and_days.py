@@ -66,7 +66,7 @@ L = dict(
         dict(stars=2, prompt="Circle the days in February in a leap year.", svg=None, work=mc(["28", "29", "30", "31"]), a="b) 29"),
         dict(stars=3, prompt="Change 5 weeks to days. Then circle.", svg=None, multistep=True,
              work=fr("{B} days") + choices(["more than 30 days", "less than 30 days"]), a="35 days; more than 30 days"),
-        dict(stars=3, prompt="Tiny says: “Every month has 4 weeks.” Explain why Tiny is wrong.", svg=None,
+        dict(stars=3, prompt="Nasser says: “Every month has 4 weeks.” Explain why Nasser is wrong.", svg=None,
              work=fr("4 weeks = {B} days.") + fr("January has {B} days."), a="28; 31"),
     ],
     exit=[
@@ -160,7 +160,7 @@ attach(L, {
         N("In this problem we compare weeks and days.", "5 weeks = 5 × 7 = 35 days; 35 is more than 30.", ["Change 5 weeks to days: 5 × 7.", "Write 35.", "Circle more than 30 days."],
           "Frame: “5 weeks is 35 days, so it is more.”", "Use rows of 7.", "Circling less (5 is less than 30). Response: “Change the weeks first.”",
           tell="“Change the weeks to days first.”", reveals="Compares by changing units. Skip if overloaded.", tools=[CV([5]), GR]),
-        N("In this problem Tiny is wrong.", "4 weeks is only 28 days; January has 31 days, so it is more than 4 weeks.", ["4 × 7 = 28.", "January: 31.", "Write both."],
+        N("In this problem Nasser is wrong.", "4 weeks is only 28 days; January has 31 days, so it is more than 4 weeks.", ["4 × 7 = 28.", "January: 31.", "Write both."],
           "Frame: “4 weeks is 28 days. January has 31 days.”", "Lay 4 rows of 7 on January.", "Writing 30. Response: “Check the chart.”",
           tell="“Use the chart to prove it.”", reveals="Explains with days. Skip if overloaded.", tools=[CV([4])]),
     ],

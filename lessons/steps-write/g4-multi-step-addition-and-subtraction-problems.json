@@ -1,0 +1,79 @@
+{
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: how many more Dana has than Talal.",
+  "steps": [
+   "Read the story two times. Circle 45 and 30.",
+   "Draw a Compare bar: 2 bars that start together. Dana: 45. Talal: 30. The extra piece of the long bar is the ? box.",
+   "Find the difference: 45 − 30.",
+   "So 45 − 30 = 15. Dana has 15 more."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 30 + 15 = 45.",
+  "say": [
+   "I find the extra piece.",
+   "45 − 30 = 15.",
+   "Dana has 15 more."
+  ],
+  "answer": "45 − 30 = 15. Dana has 15 more."
+ },
+ "warm-2": {
+  "goal": "We find: the next number after 75.",
+  "steps": [
+   "25 to 50 is + 25. The numbers go up.",
+   "Check: 50 to 75 is + 25. Same jump.",
+   "Next: 75 + 25 = 100.",
+   "So the next number is 100."
+  ],
+  "why": "The pattern makes the same jump of 25 every time.",
+  "say": [
+   "Each jump is + 25.",
+   "75 + 25 = 100."
+  ],
+  "answer": "The next number is 100."
+ },
+ "youdo-1": {
+  "goal": "We find: how many stickers Bilal has, then the stickers altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 250 and 75.",
+   "Draw a Compare bar. Ali’s bar is 250. Bilal’s bar is the same and 75 more. Both bars together are the ? box.",
+   "Step 1: Bilal has 75 more than Ali: 250 + 75 = 325.",
+   "Step 2: add Ali’s 250 and 325.",
+   "So 250 + 325 = 575. Bilal has 325 stickers. They have 575 stickers altogether."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 250 + 75 = 325.",
+   "Step 2: 250 + 325 = 575."
+  ],
+  "answer": "Bilal 325. Altogether 575."
+ }
+}

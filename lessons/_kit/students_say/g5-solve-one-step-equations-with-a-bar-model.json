@@ -26,6 +26,6 @@
   "1e67162495": "42 is the whole. / Divide *undoes* multiply. | n = 42 ÷ 6 = [7]. / Check: 6 × 7 = 42.",
   "c403abaca1": "n is the whole. / Multiply *undoes* divide. | n = 9 × 5 = [45]. / Check: 45 ÷ 5 = 9.",
   "f258e6c0b5": "40 is the whole. / Divide *undoes* multiply. | n = 40 ÷ 5 = [8]. / Check: 5 × 8 = 40.",
-  "4b65524d9b": "*Put it back in*. / 16 + 6 is not 10. | 10 − 6 = [4]. / Tiny is [not right]."
+  "38d26e48ec": "*Put it back in*. / 16 + 6 is not 10. | 10 − 6 = [4]. / Luay is [not right]."
  }
 }

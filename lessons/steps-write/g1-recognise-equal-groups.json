@@ -1,0 +1,97 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the shape has 5 sides."
+  ],
+  "why": "It has 5 straight sides, so it is a pentagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "It has 5 sides."
+  ],
+  "answer": "The shape has 5 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 46 or 64.",
+  "steps": [
+   "Compare the tens: 4 and 6.",
+   "4 is less than 6.",
+   "So 64 is greater. Circle 64."
+  ],
+  "why": "The first different column decides: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "64 is greater."
+  ],
+  "answer": "64 is the greater number."
+ },
+ "ido-1": {
+  "goal": "We find: the groups, how many in each, and how many altogether.",
+  "steps": [
+   "Count the plates: 3. There are 3 equal groups.",
+   "Count 1 plate: 4 in each group.",
+   "Count in 4s: 4, 8, 12.",
+   "So 3 equal groups of 4. 12 altogether."
+  ],
+  "why": "The groups are equal, so we can count in 4s to find all.",
+  "say": [
+   "Groups first, then in each.",
+   "3 equal groups of 4.",
+   "12 altogether."
+  ],
+  "answer": "3 equal groups · 4 in each group · 12 altogether",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the plates: 4. There are 4 equal groups.",
+   "Count 1 plate: 2 in each group.",
+   "So 4 equal groups of 2."
+  ],
+  "why": "We count the plates for the groups, then look inside 1 plate.",
+  "say": [
+   "Groups first, then in each.",
+   "4 equal groups.",
+   "2 in each group."
+  ],
+  "answer": "4 equal groups · 2 in each group",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the groups, how many in each, and how many altogether.",
+  "steps": [
+   "Count the plates: 3. There are 3 equal groups.",
+   "Count 1 plate: 5 in each group.",
+   "Count in 5s: 5, 10, 15.",
+   "So 3 equal groups of 5. 15 altogether."
+  ],
+  "why": "The groups are equal, so we can count in 5s to find all.",
+  "say": [
+   "3 groups, 5 in each.",
+   "Count in 5s: 5, 10, 15.",
+   "15 altogether."
+  ],
+  "answer": "3 equal groups of 5 · 15 altogether",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

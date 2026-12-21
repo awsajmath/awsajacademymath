@@ -13,7 +13,7 @@
   "50bd0085b9": "30 = 10 × 3. / I divide by 10, / then by *3*. | 390 ÷ 10 = [39]. / 39 ÷ 3 = [13]. / 13 × 30 = 390.",
   "6916b2d9a3": "*Any factor pair* of 24 / gives the same answer. | 720 ÷ 6 ÷ 4 = [30]. / 720 ÷ 12 ÷ 2 = [30].",
   "ef62bf3049": "20 = 10 × 2. / I divide by 10, / then by *2*. | 260 ÷ 10 = [26]. / 26 ÷ 2 = [13].",
-  "e134f3eb26": "10 × 4 is *not 14*. / Use 2 × 7. | It is [false]. / 2,100 ÷ 2 ÷ 7 = [150].",
+  "b06fec91b5": "10 × 4 is *not 14*. / Use 2 × 7. | It is [false]. / 2,100 ÷ 2 ÷ 7 = [150].",
   "c3f16aa433": "The divisors must / *multiply* to make 32. | 4 × 8 = 32. / 2 × 4 × 4 = 32. / 5,440 ÷ 32 = [170].",
   "a6763c93df": "40 = 10 × 4. / I divide by 10, / then by *4*. | 360 ÷ 10 = [36]. / 36 ÷ 4 = [9]. / 360 ÷ 40 = [9].",
   "597017a98a": "30 = 10 × 3. / I divide by 10, / then by *3*. | 360 ÷ 10 = [36]. / 36 ÷ 3 = [12].",
@@ -24,7 +24,7 @@
   "dfb40ce632": "60 = 10 × 6. / I divide by 10, / then by *6*. | 240 ÷ 10 = [24]. / 24 ÷ 6 = [4].",
   "de918784c8": "15 = 5 × 3. / I divide by 5, / then by *3*. | 1,275 ÷ 5 = [255]. / 255 ÷ 3 = [85].",
   "8d5e1658ed": "The divisors must / *multiply* to make 36. | 6 × 6 = 36. / 9 × 4 = 36. / 3,024 ÷ 36 = [84].",
-  "c4f3afb3f0": "Divisors must *multiply* to 16. / 4 × 4 = 16. / 10 × 6 = 60. | [Dora] is correct. / 2,560 ÷ 4 = [640]. / 640 ÷ 4 = [160].",
-  "f0559578ec": "The divisors must / *multiply* to make 15. / 5 × 10 = 50, not 15. | 15 = 3 × 5. / I circle [b]. / 4,320 ÷ 15 = [288]."
+  "0e285fee6e": "Divisors must *multiply* to 16. / 4 × 4 = 16. / 10 × 6 = 60. | [Dana] is correct. / 2,560 ÷ 4 = [640]. / 640 ÷ 4 = [160].",
+  "522c2502ef": "The divisors must / *multiply* to make 15. / 5 × 10 = 50, not 15. | 15 = 3 × 5. / I circle [b]. / 4,320 ÷ 15 = [288]."
  }
 }

@@ -56,8 +56,8 @@ L = dict(
              notes="Partners: A says '1 = 8/8', B crosses out 5 and counts: 3/8."),
         dict(prompt="Find 3 − 5/3.", svg=pic(wb(3, 3, 5, h=36), E("3", MINUS, (5, 3), "=", (None, 3), "=", M(None, None, 3), fs=30)), work="", a="4/3 = 1 1/3",
              notes="ASK: 'Is 5/3 more than 1 whole?' (Yes.) Cross out one whole bar and 2 more thirds. Count: 1 whole and 1 third left. Write 4/3 = 1 1/3."),
-        dict(prompt="Huan says 3 − 2/5 = 1/5. Circle Yes or No.", svg=says("Huan", ["3", MINUS, (2, 5), "=", (1, 5)], w=300, fs=30),
-             work=yes_no() + f'<p class="frame">3 − 2/5 = {BOX}</p>', a="No. 3 = 15/5, so 3 − 2/5 = 13/5 = 2 3/5. Huan used 3 fifths, not 3 wholes.",
+        dict(prompt="Hamad says 3 − 2/5 = 1/5. Circle Yes or No.", svg=says("Hamad", ["3", MINUS, (2, 5), "=", (1, 5)], w=300, fs=30),
+             work=yes_no() + f'<p class="frame">3 − 2/5 = {BOX}</p>', a="No. 3 = 15/5, so 3 − 2/5 = 13/5 = 2 3/5. Hamad used 3 fifths, not 3 wholes.",
              notes="ASK: 'Is the 3 three fifths or three wholes?' Draw 3 bars. SAY: '3 is 3 wholes = 15 fifths. Cross out 2 fifths: 2 3/5.'"),
         dict(wide=True, prompt="2 − ? = 1 5/8. Count back from 2 to find the missing fraction.", svg=row(fnl(8, 1, lo=1, start=8, jump=-3, w=440, fs=24, marks={5: M(1, 5, 8)}), E("2", MINUS, (None, None), "=", M(1, 5, 8)), gap=30),
              work="", a="3/8",
@@ -71,7 +71,7 @@ L = dict(
         dict(stars=2, prompt="Find 3 − 8/5.", svg=pic(wb(5, 3, 8, h=34), E("3", MINUS, (8, 5), "=", M(None, None, 5), fs=30)), work="", a="1 2/5 (7/5)"),
         dict(stars=2, prompt="Aisha has 4 pies. Aisha gives 5/8 of a pie to Mo. Find the pie Aisha has left.", svg=WR(pies(8, 32, r=34, gap=12)),
              work=f'<div class="vis">{E(M(None, None, 8), "pies", fs=30)}</div>', a="3 whole pies and 3/8 (3 3/8)"),
-        dict(stars=3, prompt="Teddy has 4 liters of juice. Teddy pours 3/4 of a liter into each of 3 jugs. Find the juice left.",
+        dict(stars=3, prompt="Talal has 4 liters of juice. Talal pours 3/4 of a liter into each of 3 jugs. Find the juice left.",
              svg=WR(wb(4, 4, 0, h=30, w=300)), work=f'<p class="frame">{BOX} liters are left.</p>', a="3/4 + 3/4 + 3/4 = 9/4 = 2 1/4 liters poured. 4 − 2 1/4 = 1 3/4 liters left"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E("4", MINUS, (None, None), "=", M(3, 3, 8)), work="", a="5/8"),
     ],
@@ -98,12 +98,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Rewrite 1 whole as n/n.</li><li>1 − a fraction: 10/10 − 3/10.</li><li>From more than 1: one bar per whole (2 − 3/5).</li><li>A fraction bigger than 1: cross out a whole bar first (2 − 10/8).</li></ol>
 <h4>Watch for</h4><ul><li><b>Forgetting the wholes (2 − 2/3 = 1/3):</b> “Show 2 bars. How many wholes are left?”</li><li><b>One bar for 2 − 10/8:</b> “10/8 is more than 1 whole. Draw a second bar.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the whole as a fraction; partner B crosses out and counts; swap.</p>
-<h4>Watch for</h4><ul><li><b>3 − 2/5 = 1/5 (Huan):</b> “3 is 3 wholes = 15/5.”</li><li><b>Counting the wrong way on the number line:</b> start at 2, count back in eighths.</li></ul>
+<h4>Watch for</h4><ul><li><b>3 − 2/5 = 1/5 (Hamad):</b> “3 is 3 wholes = 15/5.”</li><li><b>Counting the wrong way on the number line:</b> start at 2, count back in eighths.</li></ul>
 <h4>If stuck</h4><p>Start with a fraction equal to 1 whole (8/8 − 2/8), and a smaller denominator.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: rewrite a whole as n/n, subtract with a bar, write a mixed number. Leave the word problems and missing fractions until single-whole subtraction is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 − 5/8 = 1 3/8. Shows: subtracting from more than 1; a mixed-number answer.</li><li>3 − 7/10 = 2 3/10. Shows: counting back to find the missing part.</li></ul>
-<h4>Show call</h4><p>Alex's 4 − 3/4 = 1/4. “Why is Alex wrong?” (4 = 16/4, so 3 1/4.)</p>""",
+<h4>Show call</h4><p>Ahmed's 4 − 3/4 = 1/4. “Why is Ahmed wrong?” (4 = 16/4, so 3 1/4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ eighths in 1 whole, so there are ___ eighths in ___ wholes.”</p><h4>Support</h4><p>Fraction strips: one strip per whole.</p>""",
 }
@@ -147,10 +147,10 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “4/3 is the same as 1 and ___ third.”",
         tier2="Three thirds strips: cross out one full strip, then 2 thirds on the next.",
         watch="Leaving 4/3 without the mixed number. Response: “How many wholes are in 4/3?”"),
-    _gd(point="Spot the error: 3 means 3 wholes.", student="“Huan is wrong. 3 is 15 fifths. 3 − 2/5 = 2 3/5.”",
-        ell="Frame: “Huan is not correct because 3 is 3 ___.”",
+    _gd(point="Spot the error: 3 means 3 wholes.", student="“Hamad is wrong. 3 is 15 fifths. 3 − 2/5 = 2 3/5.”",
+        ell="Frame: “Hamad is not correct because 3 is 3 ___.”",
         tier2="Draw 3 fifths bars and cross out 2 fifths on the last one.",
-        watch="Agreeing with Huan. Response: “Is the 3 three fifths or three wholes?”",
+        watch="Agreeing with Hamad. Response: “Is the 3 three fifths or three wholes?”",
         reveals="Understands the whole number as wholes."),
     _gd(point="Missing fraction: count back from 2 to 1 5/8.", say="“Start at 2. How many eighths back?”",
         ell="Teach “count back” with a hand hopping left. Students say each jump: “1 7/8, 1 6/8, 1 5/8.”",
@@ -256,7 +256,7 @@ upgrade(L, warm4=[
     "wedo": [
         dict(intro="In this problem we find 1 − 5/8.", steps=["1 = 8/8.", "Cross out 5 eighths.", "3/8 left."], tools=[FB(8, 8, 1)]),
         dict(intro="In this problem we find 3 − 5/3.", steps=["5/3 is 1 whole and 2/3.", "Cross out 1 whole and 2 thirds.", "4/3 = 1 1/3 left."], tools=[FB(3, 9, 3)]),
-        dict(intro="In this problem we check Huan: 3 − 2/5 = 1/5.", steps=["The 3 is 3 wholes: 15/5.", "15/5 − 2/5 = 13/5.", "13/5 = 2 3/5. Huan is not correct."], tools=[FB(5, 15, 3)]),
+        dict(intro="In this problem we check Hamad: 3 − 2/5 = 1/5.", steps=["The 3 is 3 wholes: 15/5.", "15/5 − 2/5 = 13/5.", "13/5 = 2 3/5. Hamad is not correct."], tools=[FB(5, 15, 3)]),
         dict(intro="In this problem we count back from 2 to 1 5/8.", steps=["Start at 2.", "Count back in eighths: 1 7/8, 1 6/8, 1 5/8.", "3 jumps: 3/8."], tools=[NLF(1, 2, 8)]),
     ],
     "youdo": [
@@ -266,7 +266,7 @@ upgrade(L, warm4=[
         dict(intro="In this problem we find 4 − 5/7.", tools=[FB(7, 28, 4)]),
         dict(intro="In this problem we find 3 − 8/5.", tools=[FB(5, 15, 3)]),
         dict(intro="In this problem we find the pie Aisha has left.", tools=[{"k": "fractioncircles", "den": 8, "shaded": 32}, FB(8, 32, 4)]),
-        dict(intro="In this problem we find the juice Teddy has left.", tools=[FB(4, 16, 4), NLF(0, 4, 4)]),
+        dict(intro="In this problem we find the juice Talal has left.", tools=[FB(4, 16, 4), NLF(0, 4, 4)]),
         dict(intro="In this problem we find the missing fraction: 4 − ? = 3 3/8.", tools=[NLF(3, 4, 8)]),
     ],
     "exit": [
@@ -330,7 +330,7 @@ done(L, warm=[
     "ido": [wsubf(1, 3, 10), wsubf(2, 3, 5), wsubf(2, 10, 8, "10/8 is 1 whole and 2 eighths, so take away more than 1 bar.")],
     "wedo": [
         wsubf(1, 5, 8), wsubf(3, 5, 3),
-        wsubf(3, 2, 5, "Huan took 2 fifths from 3 fifths. 3 is 3 wholes, not 3 fifths."),
+        wsubf(3, 2, 5, "Hamad took 2 fifths from 3 fifths. 3 is 3 wholes, not 3 fifths."),
         miss(2, 8, 13),
     ],
     "youdo": [

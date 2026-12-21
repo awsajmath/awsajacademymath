@@ -1,0 +1,355 @@
+{
+ "warm-1": {
+  "goal": "We find: 47 × 10.",
+  "steps": [
+   "Write 47 in a place value chart: 4 tens and 7 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds. 7 ones become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 47 × 10 = 470."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 470 ÷ 10 = 47.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "47 × 10 = 470."
+  ],
+  "answer": "47 × 10 = 470."
+ },
+ "ido-0": {
+  "goal": "We find: the factors of 21 by making arrays.",
+  "steps": [
+   "Make 1 row of 21: 1 × 21.",
+   "Try 2 rows: 1 counter is left over.",
+   "Try 3 rows: 3 rows of 7. 3 × 7 = 21.",
+   "4, 5 and 6 rows leave counters over. 7 is in a pair already.",
+   "So the factors of 21 are 1, 3, 7 and 21."
+  ],
+  "why": "Only 1 × 21 and 3 × 7 use all 21 counters in equal rows.",
+  "say": [
+   "Equal rows show factor pairs.",
+   "1 × 21 and 3 × 7.",
+   "The factors are 1, 3, 7, 21."
+  ],
+  "answer": "The factors of 21 are 1, 3, 7 and 21."
+ },
+ "ido-1": {
+  "goal": "We find: the factor pairs of 28 for the bug.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 28 = 28.",
+   "Try 2: 2 × 14 = 28.",
+   "3 does not work. Try 4: 4 × 7 = 28.",
+   "5 and 6 do not work. 7 is in a pair already. Stop.",
+   "So the bug shows 1 × 28, 2 × 14 and 4 × 7."
+  ],
+  "why": "1 × 28, 2 × 14 and 4 × 7 each make 28. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "28 has 6 factors."
+  ],
+  "answer": "The factors of 28 are 1, 2, 4, 7, 14 and 28."
+ },
+ "ido-2": {
+  "goal": "We find: all the factors of 36, using a factor rainbow.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 36 = 36.",
+   "Try 2 and 3: 2 × 18 and 3 × 12.",
+   "Try 4: 4 × 9 = 36.",
+   "5 does not work. Try 6: 6 × 6 = 36.",
+   "6 pairs with itself. Write 6 once.",
+   "So the factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36."
+  ],
+  "why": "Going in order from 1 finds every pair of 36. The other numbers leave a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "36 has 9 factors."
+  ],
+  "answer": "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36."
+ },
+ "wedo-0": {
+  "goal": "We find: the factor pairs of 22 for the bug.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 22 = 22.",
+   "Try 2: 2 × 11 = 22.",
+   "3 to 10 do not work. 11 is in a pair already. Stop.",
+   "So the bug shows 1 × 22 and 2 × 11."
+  ],
+  "why": "1 × 22 and 2 × 11 each make 22. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "22 has 4 factors."
+  ],
+  "answer": "The factors of 22 are 1, 2, 11 and 22."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 6 a factor of 42?",
+  "steps": [
+   "Count in 6s: 6, 12, 18, 24, 30, 36, 42.",
+   "We land on 42 after 7 jumps.",
+   "So circle Yes. 6 × 7 = 42. 6 is a factor of 42."
+  ],
+  "why": "42 ÷ 6 = 7 with no remainder.",
+  "say": [
+   "Count in 6s to 42.",
+   "No remainder.",
+   "6 is a factor of 42."
+  ],
+  "answer": "Yes, 6 is a factor of 42. 6 × 7 = 42."
+ },
+ "wedo-2": {
+  "goal": "We find: all the factors of 45.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 45 = 45.",
+   "2 does not work. Try 3: 3 × 15 = 45.",
+   "4 does not work. Try 5: 5 × 9 = 45.",
+   "6 to 8 do not work. 9 is in a pair already. Stop.",
+   "So the factors of 45 are 1, 3, 5, 9, 15 and 45."
+  ],
+  "why": "1 × 45, 3 × 15 and 5 × 9 each make 45. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "45 has 6 factors."
+  ],
+  "answer": "The factors of 45 are 1, 3, 5, 9, 15 and 45."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Mo right that 18, 27 and 36 are factors of 9?",
+  "steps": [
+   "Factors of 9 divide 9. They are not bigger than 9.",
+   "18, 27 and 36 are in the 9 times table.",
+   "They are multiples of 9, not factors.",
+   "Find the factors of 9: 1 × 9 and 3 × 3.",
+   "So circle No. The factors of 9 are 1, 3 and 9."
+  ],
+  "why": "18, 27 and 36 are multiples of 9. The factors of 9 are 1, 3 and 9.",
+  "say": [
+   "Factors divide 9.",
+   "Multiples are in the 9s.",
+   "The factors are 1, 3 and 9."
+  ],
+  "answer": "No. 18, 27 and 36 are multiples of 9. The factors of 9 are 1, 3 and 9."
+ },
+ "youdo-0": {
+  "goal": "We find: the factor pair of 15 shown by the array.",
+  "steps": [
+   "Count the rows: 3.",
+   "Count in each row: 5.",
+   "3 rows of 5 make 15.",
+   "So 3 × 5 = 15, and 3 and 5 are factors of 15."
+  ],
+  "why": "The array uses all 15 counters in 3 equal rows of 5.",
+  "say": [
+   "3 rows of 5.",
+   "The array shows a factor pair.",
+   "3 and 5 are factors of 15."
+  ],
+  "answer": "3 × 5 = 15, so 3 and 5 are factors of 15."
+ },
+ "youdo-1": {
+  "goal": "We find: the factor pairs of 26 for the bug.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 26 = 26.",
+   "Try 2: 2 × 13 = 26.",
+   "3 to 12 do not work. 13 is in a pair already. Stop.",
+   "So the bug shows 1 × 26 and 2 × 13."
+  ],
+  "why": "1 × 26 and 2 × 13 each make 26. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "26 has 4 factors."
+  ],
+  "answer": "The factors of 26 are 1, 2, 13 and 26."
+ },
+ "youdo-2": {
+  "goal": "We decide: which numbers are factors of 35?",
+  "steps": [
+   "1: 1 × 35 = 35. Yes.",
+   "5: 5 × 7 = 35. Yes.",
+   "7: 7 × 5 = 35. Yes.",
+   "35: 35 × 1 = 35. Yes.",
+   "3 and 10 leave a remainder. 70 is bigger than 35. No.",
+   "So circle 1, 5, 7 and 35."
+  ],
+  "why": "1 × 35 = 35, 5 × 7 = 35, 7 × 5 = 35 and 35 × 1 = 35. 3 and 10 leave a remainder, and 70 is bigger than 35.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 35.",
+   "Circle 1, 5, 7 and 35."
+  ],
+  "answer": "1, 5, 7 and 35 are factors of 35.",
+  "note": "The card's choice list runs together in the lesson text (1357103570). The numbers 1, 3, 5, 7, 10, 35, 70 are read from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: all the factors of 50.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 50 = 50.",
+   "Try 2: 2 × 25 = 50.",
+   "3 and 4 do not work. Try 5: 5 × 10 = 50.",
+   "6 to 9 do not work. 10 is in a pair already. Stop.",
+   "So the factors of 50 are 1, 2, 5, 10, 25 and 50."
+  ],
+  "why": "1 × 50, 2 × 25 and 5 × 10 each make 50. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "50 has 6 factors."
+  ],
+  "answer": "The factors of 50 are 1, 2, 5, 10, 25 and 50."
+ },
+ "youdo-6": {
+  "goal": "We find: Maryam's number between 30 and 40 with exactly 2 factors.",
+  "steps": [
+   "Exactly 2 factors means 1 and itself: a prime.",
+   "Cross out the even numbers: 32, 34, 36, 38.",
+   "Cross out 33, 35 and 39: they are in the 3s or 5s.",
+   "31 and 37 are left. Each has only 1 × itself.",
+   "So Maryam's number could be 31 or 37."
+  ],
+  "why": "31 and 37 have only 2 factors. Every other number from 31 to 39 has more.",
+  "say": [
+   "It has only 2 factors.",
+   "1 and itself.",
+   "It is 31 or 37."
+  ],
+  "answer": "Maryam's number could be 31 or 37."
+ },
+ "exit-0": {
+  "goal": "We find: all the factors of 54.",
+  "steps": [
+   "Go in order. Start at 1: 1 × 54 = 54.",
+   "Try 2: 2 × 27 = 54.",
+   "Try 3: 3 × 18 = 54.",
+   "4 and 5 do not work. Try 6: 6 × 9 = 54.",
+   "7 and 8 do not work. 9 is in a pair already. Stop.",
+   "So the factors of 54 are 1, 2, 3, 6, 9, 18, 27 and 54."
+  ],
+  "why": "1 × 54, 2 × 27, 3 × 18 and 6 × 9 each make 54. Every other number leaves a remainder.",
+  "say": [
+   "Go in order from 1.",
+   "Stop when the pairs repeat.",
+   "54 has 8 factors."
+  ],
+  "answer": "The factors of 54 are 1, 2, 3, 6, 9, 18, 27 and 54.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is Amal right that 17 has no factors?",
+  "steps": [
+   "1 and the number are always factors.",
+   "1 × 17 = 17.",
+   "That makes 1 and 17 factors of 17.",
+   "So circle No. 17 has 2 factors: 1 and 17."
+  ],
+  "why": "Every number has 1 and itself as factors. 17 has no others.",
+  "say": [
+   "1 and the number",
+   "are always factors.",
+   "17 has 2 factors."
+  ],
+  "answer": "No. 17 has 2 factors: 1 and 17.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 7 a factor of 56?",
+  "steps": [
+   "Count in 7s: 7, 14, 21, 28, 35, 42.",
+   "Keep going: 49, 56.",
+   "We land on 56 after 8 jumps.",
+   "So circle Yes. 7 × 8 = 56. 7 is a factor of 56."
+  ],
+  "why": "56 ÷ 7 = 8 with no remainder.",
+  "say": [
+   "Count in 7s to 56.",
+   "No remainder.",
+   "7 is a factor of 56."
+  ],
+  "answer": "Yes, 7 is a factor of 56. 7 × 8 = 56."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each factor claim.",
+  "steps": [
+   "A factor divides with no remainder.",
+   "3 × 9 = 27. True.",
+   "32 ÷ 5 = 6 r 2. There is a remainder. False.",
+   "8 × 6 = 48. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "3 divides 27 and 8 divides 48. 32 ÷ 5 leaves 2.",
+  "say": [
+   "A factor leaves no remainder.",
+   "3 for 27: true.",
+   "5 for 32: false.",
+   "8 for 48: true."
+  ],
+  "answer": "True, False, True."
+ },
+ "youdo-7": {
+  "goal": "We find: the 2-digit numbers with 1, 2, 3 and 7 as factors.",
+  "steps": [
+   "2, 3 and 7 must all be factors, so multiply them.",
+   "2 × 3 = 6. Then 6 × 7 = 42.",
+   "42 has 2 digits. It works.",
+   "Next: 42 × 2 = 84. 84 has 2 digits.",
+   "42 × 3 = 126 has 3 digits. Too big.",
+   "So the number is 42 or 84."
+  ],
+  "why": "42 = 2 × 3 × 7 and 84 = 2 × 42, so both have 1, 2, 3 and 7 as factors.",
+  "say": [
+   "2, 3 and 7 are all factors.",
+   "2 × 3 × 7 = 42.",
+   "The number is 42 or 84."
+  ],
+  "answer": "The number is 42 or 84."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-0": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Count in 3s, 9 times: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "That is 9 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Count in 3s, 9 times.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
+ },
+ "warm-2": {
+  "goal": "We find: 736 − 258 = .",
+  "steps": [
+   "Write 736 over 258, ones under ones.",
+   "Ones: 6 is less than 8. Exchange 1 ten: 16 − 8 = 8.",
+   "Tens: 3 is now 2. 2 is less than 5.",
+   "Exchange 1 hundred: 12 − 5 = 7.",
+   "Hundreds: 7 is now 6. 6 − 2 = 4.",
+   "So 736 − 258 = 478."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "I exchange 1 ten for 10 ones.",
+   "736 − 258 = 478."
+  ],
+  "answer": "736 − 258 = 478."
+ }
+}

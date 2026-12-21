@@ -13,7 +13,7 @@
   {"n": 11, "say": "Count the rows, then the squares in a row.", "ask": "How many squares are in 1 row?", "look_for": {"right": "3 rows of 5 squares; the area is 15 squares.", "mistake": "Writes 5 rows of 3: counts down, not across."}},
   {"n": 12, "say": "Number each square in the shape.", "ask": "Did you check every row?", "look_for": {"right": "9 squares", "mistake": "Writes 8: misses the 1 square at the bottom."}},
   {"n": 13, "say": "Count the squares in each shape before you circle.", "ask": "Which shape has 6 squares?", "look_for": {"right": "A (6 squares); B is 5, C is 7.", "mistake": "Circles C because it looks biggest."}},
-  {"n": 14, "say": "Jack says the area is 5 × 3 = 15 squares.", "ask": "Are all 15 squares there?", "look_for": {"right": "False: 2 squares are missing, so the area is 13 squares.", "mistake": "Says true: uses 5 × 3 for a shape that is not a whole rectangle."}},
+  {"n": 14, "say": "Jassim says the area is 5 × 3 = 15 squares.", "ask": "Are all 15 squares there?", "look_for": {"right": "False: 2 squares are missing, so the area is 13 squares.", "mistake": "Says true: uses 5 × 3 for a shape that is not a whole rectangle."}},
   {"n": 15, "say": "In this problem we count a rectangle.", "ask": "What do you do first?", "look_for": {"right": "12 squares", "mistake": "Writes 14 (counts edges)."}},
   {"n": 16, "say": "In this problem we find area in square units.", "ask": "What do you do first?", "look_for": {"right": "18 square units", "mistake": "Getting 17 or 19."}},
   {"n": 17, "say": "In this problem we check Mo's idea.", "ask": "Is Mo right?", "look_for": {"right": "No. The squares in B are bigger, so B covers more space. Area must be counted in squares of the same size.", "mistake": "Says yes (both 6)."}},

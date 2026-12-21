@@ -1,0 +1,204 @@
+{
+ "warm-2": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 6 = ?",
+  "steps": [
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
+  ],
+  "answer": "10 × 6 = 60."
+ },
+ "exit-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 7 jumps. The line is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The line is 7 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 8 jumps. The line is 8 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 8 cm long."
+  ],
+  "answer": "The line is 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 9 jumps. The line is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 9 cm long."
+  ],
+  "answer": "The line is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "One end of the line is lined up with 0.",
+   "Jump 1 cm at a time to the other end.",
+   "Count the jumps, not the marks.",
+   "So there are 3 jumps. The line is 3 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 3 cm long."
+  ],
+  "answer": "The line is 3 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line does not start at 0. It starts at 3.",
+   "Jump 1 cm at a time from 3 to the other end. Count the jumps.",
+   "Check: read the number at the other end. Take 3 away.",
+   "So there are 4 jumps. 7 − 3 = 4. The line is 4 cm long."
+  ],
+  "why": "The length is the jumps from the start to the end, not the number at the end.",
+  "say": [
+   "Start at 3, not 0.",
+   "Count the jumps to the end.",
+   "It is 4 cm long."
+  ],
+  "answer": "The line is 4 cm long (from 3 to 7).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 5 jumps. The line is 5 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 5 cm long."
+  ],
+  "answer": "The line is 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 4 cm.",
+   "4 cm = 40 mm.",
+   "Count the small marks after 4 cm, 1 mm each.",
+   "So 40 + 5 = 45. The line is 45 mm long."
+  ],
+  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "say": [
+   "4 cm is 40 mm.",
+   "Count on the small marks.",
+   "It is 45 mm long."
+  ],
+  "answer": "The line is 45 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 6 cm.",
+   "6 cm = 60 mm.",
+   "Count the small marks after 6 cm, 1 mm each.",
+   "So 60 + 3 = 63. The line is 63 mm long."
+  ],
+  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "say": [
+   "6 cm is 60 mm.",
+   "Count on the small marks.",
+   "It is 63 mm long."
+  ],
+  "answer": "The line is 63 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how long the line is in mm.",
+  "steps": [
+   "Each cm has 10 small steps. 1 cm = 10 mm.",
+   "The line starts at 0. The last cm mark is 5 cm.",
+   "5 cm = 50 mm.",
+   "Count the small marks after 5 cm, 1 mm each.",
+   "So 50 + 6 = 56. The line is 56 mm long."
+  ],
+  "why": "1 cm is 10 mm. We add the small marks after the last cm.",
+  "say": [
+   "5 cm is 50 mm.",
+   "Count on the small marks.",
+   "It is 56 mm long."
+  ],
+  "answer": "The line is 56 mm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

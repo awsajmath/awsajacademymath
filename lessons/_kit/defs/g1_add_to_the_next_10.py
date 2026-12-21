@@ -52,7 +52,7 @@ L = dict(
              notes="Partners: A says 'The bond to 10 for 4 is 6.' B says '84 + 6 = 90.' ASK: 'Why 90, not 100?'"),
         dict(prompt="Find the next 10.", work=eqs("The next 10 after 37 is {B}.", "37 + {B} = {B}"), a="40 · 37 + 3 = 40",
              notes="ASK: 'How many tens in 37? 3. The next ten is 4 tens: 40.' 'The bond to 10 for 7 is 3.'"),
-        dict(prompt="Rosie says: “2 + 8 = 10, so 72 + 8 = 80.” Is Rosie right?", svg=tall(bridge_line(70, 80, hops=[(72, 80)], unit=40)), work=yes_no(),
+        dict(prompt="Reem says: “2 + 8 = 10, so 72 + 8 = 80.” Is Reem right?", svg=tall(bridge_line(70, 80, hops=[(72, 80)], unit=40)), work=yes_no(),
              a="Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.",
              notes="ASK: 'Which ones digit? 2. Bond to 10 for 2? 8.' Jump on the line from 72 to 80 to check."),
         dict(prompt="Find the missing number.", svg=bridge_line(20, 30, unit=40, write=True), work=eq("{B} + 26 = 30"), a="4",
@@ -65,9 +65,9 @@ L = dict(
         dict(stars=2, prompt="Use the number line.", svg=bridge_line(30, 40, unit=60, write=True), work=eq("32 + {B} = 40"), a="8"),
         dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("47 + {S} = 50", "75 + {S} = 80", "18 + {S} = 20", "91 + {S} = 100"), a="3 · 5 · 2 · 9"),
         dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("{S} + 62 = 70", "{S} + 39 = 40", "80 = 74 + {S}", "100 = {S} + 93"), a="8 · 1 · 6 · 7"),
-        dict(stars=3, prompt="Max says: “4 + 6 = 10, so 14 + 6 = 20 and 24 + 6 = 30.” Write 3 more facts like Max.", work=eqs("{B} + 6 = {B}", "{B} + 6 = {B}", "{B} + 6 = {B}"),
+        dict(stars=3, prompt="Majid says: “4 + 6 = 10, so 14 + 6 = 20 and 24 + 6 = 30.” Write 3 more facts like Majid.", work=eqs("{B} + 6 = {B}", "{B} + 6 = {B}", "{B} + 6 = {B}"),
              a="e.g. 34 + 6 = 40, 44 + 6 = 50, 54 + 6 = 60"),
-        dict(stars=3, prompt="Sam says: “56 + 5 = 60.” Is Sam right?", svg=bridge_line(50, 60, unit=36, write=True), work=yes_no() + eq("56 + {B} = 60"),
+        dict(stars=3, prompt="Saad says: “56 + 5 = 60.” Is Saad right?", svg=bridge_line(50, 60, unit=36, write=True), work=yes_no() + eq("56 + {B} = 60"),
              a="No. The bond to 10 for 6 is 4. 56 + 4 = 60."),
     ],
     exit=[
@@ -127,7 +127,7 @@ for p, g in zip(L["wedo"], [
         watch="Writing 16 or saying 100. Response: “8 tens. The next ten is 90.”"),
     _gd(point="Name the next ten, then the bond.", say="“3 tens. The next ten is 4 tens.”", student="“37 + 3 = 40.”", ell="Frame: “The next 10 after 37 is 40.”",
         tier2="Use a 30 to 40 number line.", watch="Writing 30. Response: “30 is before 37.”"),
-    _gd(point="Check a claim with the bond.", say="“Which ones digit? Bond for 2?”", student="“Rosie is right. 2 + 8 = 10.”", ell="Thumbs up for yes, down for no.",
+    _gd(point="Check a claim with the bond.", say="“Which ones digit? Bond for 2?”", student="“Reem is right. 2 + 8 = 10.”", ell="Thumbs up for yes, down for no.",
         tier2="Jump on the line.", watch="Saying no because 72 + 8 looks big. Response: “Jump it: 72 to 80.”"),
     _gd(point="Missing number first.", say="“What goes with 26 to make 30?”", student="“4 + 26 = 30.”", ell="Read “___ + 26 = 30” as “what and 26 make 30?”",
         tier2="Draw the jump from 26 to 30.", watch="Writing 56 (adding). Response: “26 and what make 30?”"),
@@ -145,10 +145,10 @@ for p, g in zip(L["youdo"], [
         tell="“The answer is always the bond for the ones.”", watch="91 + 19. Response: “The next ten after 91 is 100.”"),
     _gd(point="★★ Missing number in any place.", ell="Teach “=” as “is the same as”.", tier2="Cover all but one line.", steps="1. Find the 2-digit number. 2. Bond for its ones. 3. Write it.",
         tell="“Look out: the box can be first, and the ten can be on the left.”", watch="___ + 39 = 40: writing 11. Response: “Bond for 9 is 1.”"),
-    _gd(point="★★★ The same bond each ten.", ell="Frame: “34 + 6 = 40.”", tier2="Use the hundred square: down one row each time.", steps="1. Max's ones are 4. 2. Keep 4 ones, next ten up: 34, 44, 54. 3. Add 6 each time.",
+    _gd(point="★★★ The same bond each ten.", ell="Frame: “34 + 6 = 40.”", tier2="Use the hundred square: down one row each time.", steps="1. Majid's ones are 4. 2. Keep 4 ones, next ten up: 34, 44, 54. 3. Add 6 each time.",
         tell="“The ones stay 4. The tens go up.”", watch="Writing 35 + 6. Response: “Keep 4 ones.”", reveals="Generalizes the bond. Skip if overloaded."),
-    _gd(point="★★★ Check with the bond.", ell="Frame: “Sam is wrong. 56 + 4 = 60.”", tier2="Jump on the line.", steps="1. Ones: 6. 2. Bond for 6 is 4. 3. Circle No. 4. Write 4.",
-        tell="“Check the ones digit.”", watch="Agreeing with Sam. Response: “56 + 5: jump it. Where do you land?”", reveals="Justifies with the bond. Skip if overloaded."),
+    _gd(point="★★★ Check with the bond.", ell="Frame: “Saad is wrong. 56 + 4 = 60.”", tier2="Jump on the line.", steps="1. Ones: 6. 2. Bond for 6 is 4. 3. Circle No. 4. Write 4.",
+        tell="“Check the ones digit.”", watch="Agreeing with Saad. Response: “56 + 5: jump it. Where do you land?”", reveals="Justifies with the bond. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Ones, bond, next ten.", reveals="3. Students who count on in ones or write 13 need tomorrow's pre-teach.", ell="Read aloud.",
@@ -179,10 +179,10 @@ finish(L, "In this lesson we will add to the next 10. We use a bond to 10.",
        "Read every box aloud. Let students point first. Help: a ten frame for 8 + 2; count the rods in 10s; compare the tens first; 6 tens and 3 tens with rods.",
        dict(prereq=["In this problem we find the bond to 10 for 7.", "In this problem we find the ones in 57.", "In this problem we find the next 10 after 43."],
             ido=["In this problem we add to 10, then to 20, with ten frames.", "In this problem we find 43 + ___ = 50 on a number line.", "In this problem we add ones to 57 to make 60."],
-            wedo=["In this problem we add ones to 84 to make 90.", "In this problem we find the next 10 after 37.", "In this problem we check Rosie.", "In this problem we find ___ + 26 = 30."],
+            wedo=["In this problem we add ones to 84 to make 90.", "In this problem we find the next 10 after 37.", "In this problem we check Reem.", "In this problem we find ___ + 26 = 30."],
             youdo=["In this problem we draw 2 counters to make 30.", "In this problem we draw ones to make 70.", "In this problem we write the next 10.",
                    "In this problem we use a number line to make 40.", "In this problem we fill in the missing numbers.", "",
-                   "In this problem we write 3 more facts like Max.", "In this problem we check Sam."],
+                   "In this problem we write 3 more facts like Majid.", "In this problem we check Saad."],
             exit=["In this problem we find 67 + ___ = 70.", "In this problem we find ___ + 53 = 60 and say the bond."]),
        dict(prereq=[[{"k": "tenframe", "count": 7}], [{"k": "bundles", "tens": 5, "ones": 7}], [{"k": "hundred", "end": 100, "window": [41, 50]}]],
             ido=[[{"k": "tenframe", "count": 10, "count2": 6}], [{"k": "numberline", "from": 40, "to": 50, "jumps": [[43, 50, "+7"]]}], [{"k": "bundles", "tens": 5, "ones": 7}]],
@@ -191,9 +191,9 @@ finish(L, "In this lesson we will add to the next 10. We use a bond to 10.",
             youdo=[[{"k": "tenframe", "count": 10, "count2": 8}], [{"k": "bundles", "tens": 6, "ones": 4}], [{"k": "hundred", "end": 100}],
                    [{"k": "numberline", "from": 30, "to": 40}], [{"k": "tenframe", "count": 7}], None, [{"k": "hundred", "end": 100}], [{"k": "numberline", "from": 50, "to": 60}]],
             exit=[[{"k": "numberline", "from": 60, "to": 70}], [{"k": "tenframe", "count": 3}]]))
-L["wedo"][2]["prompt"] = "Rosie says: “2 + 8 = 10, so 72 + 8 = 80.” Circle Yes or No."
+L["wedo"][2]["prompt"] = "Reem says: “2 + 8 = 10, so 72 + 8 = 80.” Circle Yes or No."
 L["youdo"][4]["prompt"] = "Complete the additions."
-L["youdo"][7]["prompt"] = "Sam says: “56 + 5 = 60.” Circle Yes or No."
+L["youdo"][7]["prompt"] = "Saad says: “56 + 5 = 60.” Circle Yes or No."
 
 
 # ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): problem tools with its numbers, support card on every problem, warm-up guides ----------
@@ -235,7 +235,7 @@ _settools(L["wedo"][0], [{"k": "bundles", "tens": 8, "ones": 4}, {"k": "numberli
 _sup(L["wedo"][0], **_nx(84))
 _settools(L["wedo"][1], [{"k": "hundred", "window": [31, 40], "shade": [37]}, {"k": "numberline", "from": 30, "to": 40, "jumps": [[37, 40, "+?"]], "answer": 3}])
 _sup(L["wedo"][1], **_nx(37))
-_sup(L["wedo"][2], **_nx(72) | dict(say="“72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80. Rosie is right.”"))
+_sup(L["wedo"][2], **_nx(72) | dict(say="“72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80. Reem is right.”"))
 _settools(L["wedo"][3], [{"k": "numberline", "from": 20, "to": 30, "jumps": [[26, 30, "+?"]], "answer": 4}, {"k": "tenframe", "count": 6}])
 _sup(L["wedo"][3], **_nx(26) | dict(say="“The box is first. It still asks: what goes with 26 to make 30? 4.”"))
 _settools(L["youdo"][0], [{"k": "tenframe", "count": 8, "count2": 2}, {"k": "tenframe", "count": 10, "count2": 8}])
@@ -392,7 +392,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='build', prompt='Put counters to make the next 10.', correct_when='Builds it: 6', tool={'k': 'tenframe', 'count': 4}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The next 10 after 37 is ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': '37 + ___ = ...', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '37 + 3 = ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}], correct_when='Says 40, 37, 3 and 40 (or holds up the cards): 40 · 37 + 3 = 40', tool={'k': 'numberline', 'from': 30, 'to': 40, 'jumps': [[37, 40, '+?']], 'answer': 3}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rosie right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.', tool={'k': 'numberline', 'from': 70, 'to': 80, 'jumps': [[72, 80, '+8']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Reem right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.', tool={'k': 'numberline', 'from': 70, 'to': 80, 'jumps': [[72, 80, '+8']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'tenframe', 'count': 6}),
     ],
     "youdo": [
@@ -403,7 +403,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '47 + ___ = 50.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '75 + ___ = 80.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '18 + ___ = 20.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '91 + ___ = 100.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}], correct_when='Says 3, 5, 2 and 9 (or holds up the cards): 3 · 5 · 2 · 9', tool={'k': 'tenframe', 'count': 7}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[4, 6, 16], answer=6, correct_when='Points to or taps 6: b) 6', tool={'k': 'tenframe', 'count': 4}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ + 6 = ...', 'choices': [33, 34, 35], 'answer': 34, 'card': 'number'}, {'prompt': '34 + 6 = ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': '___ + 6 = ...', 'choices': [43, 44, 45], 'answer': 44, 'card': 'number'}, {'prompt': '44 + 6 = ___.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '___ + 6 = ...', 'choices': [53, 54, 55], 'answer': 54, 'card': 'number'}, {'prompt': '54 + 6 = ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says e.g. 34 + 6 = 40, 44 + 6 = 50, 54 + 6 = 60 (or holds up the cards): e.g. 34 + 6 = 40, 44 + 6 = 50, 54 + ...', tool={'k': 'tenframe', 'count': 4, 'count2': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Sam right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The bond to 10 for 6 is 4. 56 + 4 = 60.', tool={'k': 'numberline', 'from': 50, 'to': 61, 'jumps': [[56, 61, '+5']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The bond to 10 for 6 is 4. 56 + 4 = 60.', tool={'k': 'numberline', 'from': 50, 'to': 61, 'jumps': [[56, 61, '+5']]}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'tenframe', 'count': 7}),

@@ -62,7 +62,7 @@ L = dict(
     wedo=[
         dict(prompt="Write the coordinates of D.", svg=G(pts={"D": (4, -1)}), work=XY, a="(4, −1)"),
         dict(prompt="Plot P (2, −4) and Q (−3, −1).", svg=G(write=True), work="", a="P: right 2, down 4. Q: left 3, down 1."),
-        dict(prompt="Tiny says: “E is at (−2, 3).” Circle True or False.", svg=G(pts={"E": (3, -2)}), work=TF, a="False. E is at (3, −2). Across first."),
+        dict(prompt="Dalal says: “E is at (−2, 3).” Circle True or False.", svg=G(pts={"E": (3, -2)}), work=TF, a="False. E is at (3, −2). Across first."),
         dict(prompt="Circle the quadrant of the point (−4, 5).", work=Q4, a="b) 2nd (x negative, y positive)"),
     ],
     youdo=[
@@ -104,7 +104,7 @@ L["guide"] = guide(
     ido_watch=["<b>Writes (4, 2) for B:</b> “Did you go left or right? Left of 0 is negative.”",
                "<b>Writes (−3, −2) for C:</b> “Across first: x. Then down: y.”"],
     talk="Partner A reads x with its sign; partner B reads y with its sign; together they say the point.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Which do we read first? Across: 3.”",
+    wedo_watch=["<b>Agrees with Dalal:</b> “Which do we read first? Across: 3.”",
                 "<b>Plots Q at (−1, −3):</b> “The first number is across.”"],
     stuck="Use a finger to walk from 0; give a card: “across = x, up/down = y”; color the negative parts of the axes red.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Remind: start at 0.",
@@ -143,7 +143,7 @@ attach(L, {
           "Writing (4, 1). Response: “Up or down?”", tools=XY_T([(4, -1)])),
         N("In this problem we plot points.", "P: right 2, down 4. Q: left 3, down 1.", ["Start at 0.", "Across first.", "Then up or down. Mark a cross."], "Frame: “For P I go right 2, down 4.”",
           "Plot with the grid tool first.", "Plotting Q at (−1, −3). Response: “x first.”", tools=XY_T([(2, -4), (-3, -1)])),
-        N("In this problem we check Tiny.", "E is right 3 and down 2: (3, −2). Tiny read y first.", ["Across: 3.", "Down: 2.", "Circle False."], "Frame: “False. E is at (3, −2).”",
+        N("In this problem we check Dalal.", "E is right 3 and down 2: (3, −2). Dalal read y first.", ["Across: 3.", "Down: 2.", "Circle False."], "Frame: “False. E is at (3, −2).”",
           "Walk from 0.", "Circling True. Response: “Which do we read first?”", tools=XY_T([(3, -2)])),
         N("In this problem the signs tell the quadrant.", "x negative (left) and y positive (up): the 2nd quadrant.", ["x is −4: left.", "y is 5: up.", "Left and up: 2nd."],
           "Frame: “It is in the 2nd quadrant because x is negative and y is positive.”", "Point to the quadrants in order.", "Circling 4th. Response: “Left and up: which part?”", tools=XY_T([(-4, 5)])),

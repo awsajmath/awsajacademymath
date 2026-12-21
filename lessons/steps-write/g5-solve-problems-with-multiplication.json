@@ -1,0 +1,170 @@
+{
+ "pre-0": {
+  "goal": "We find: 34 × 10.",
+  "steps": [
+   "Write 34 in a place value chart: 3 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 34 × 10 = 340."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 340 ÷ 10 = 34.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "34 × 10 = 340."
+  ],
+  "answer": "34 × 10 = 340."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 100.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "6 ones become 6 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 6 × 100 = 600."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 600 ÷ 100 = 6.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "6 × 100 = 600."
+  ],
+  "answer": "6 × 100 = 600."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "64 × 5: × 5 is × 10, then halve. 640 ÷ 2 = 320. True.",
+   "6 × 24: 24 = 2 × 12, so 6 × 2 × 12 = 12 × 12. True.",
+   "45 × 99 is 45 × 100 take away 45: 4,500 − 45, not 4,500 − 99. False.",
+   "So 64 × 5: True. 6 × 24: True. 45 × 99: False."
+  ],
+  "why": "99 groups of 45 is 100 groups take away 1 group of 45.",
+  "say": [
+   "True, true, false.",
+   "45 × 99 = 4,500 − 45."
+  ],
+  "answer": "True; True; False (45 × 99 = 4,500 − 45)."
+ },
+ "warm-2": {
+  "goal": "We find: 3,748,215 rounded to the nearest 100,000.",
+  "steps": [
+   "3,748,215 is between 3,700,000 and 3,800,000.",
+   "Mark halfway: 3,750,000.",
+   "3,748,215 is before halfway.",
+   "3,748,215 is nearer 3,700,000 than 3,800,000.",
+   "So 3,748,215 rounds to 3,700,000."
+  ],
+  "why": "3,748,215 is before halfway, 3,750,000, so it is nearer 3,700,000.",
+  "say": [
+   "3,748,215 is between 3,700,000 and 3,800,000.",
+   "It is before halfway.",
+   "3,748,215 rounds to 3,700,000."
+  ],
+  "answer": "3,748,215 rounds to 3,700,000."
+ },
+ "youdo-2": {
+  "goal": "We find: 126 × 5 = .",
+  "steps": [
+   "Write 126 with 5 under the ones.",
+   "Ones: 6 × 5 = 30. Write 0, exchange 3 tens.",
+   "Tens: 2 × 5 + 3 = 13. Write 3, exchange 1 hundred.",
+   "Hundreds: 1 × 5 + 1 = 6. Write 6.",
+   "So 126 × 5 = 630."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "126 × 5 = 630."
+  ],
+  "answer": "126 × 5 = 630."
+ },
+ "youdo-5": {
+  "goal": "We find: how many seats are on 6 buses of 44.",
+  "steps": [
+   "The story is 44 × 6. Write 44 with 6 under the ones.",
+   "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",
+   "Tens: 4 × 6 + 2 = 26. Write 26.",
+   "So there are 264 seats in all."
+  ],
+  "why": "We multiply each place, and 10 of one place is exchanged for 1 of the next place.",
+  "say": [
+   "Start with the ones.",
+   "Exchange 10 for 1 of the next.",
+   "44 × 6 = 264."
+  ],
+  "answer": "44 × 6 = 264. There are 264 seats."
+ },
+ "warm-1": {
+  "goal": "We find: 4,508 + 2,795.",
+  "steps": [
+   "Write 4,508 and 2,795 in columns, ones under ones.",
+   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. Write 3.",
+   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 7 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
+   "So thousands: 4 + 2 + the exchanged 1 = 7. 4,508 + 2,795 = 7,303."
+  ],
+  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "say": [
+   "Ones under ones.",
+   "10 or more? I exchange.",
+   "3 exchanges.",
+   "4,508 + 2,795 = 7,303."
+  ],
+  "answer": "4,508 + 2,795 = 7,303."
+ },
+ "exit-1": {
+  "goal": "We find: how many boxes 32 machines pack in 1 day.",
+  "steps": [
+   "The story is 1,010 × 32. Write 1,010 with 32 under it.",
+   "Ones row: 1,010 × 2 = 2,020.",
+   "Tens row: write 0 first. 1,010 × 30 = 30,300.",
+   "Add the 2 rows: 2,020 + 30,300 = 32,320.",
+   "So the machines pack 32,320 boxes in 1 day."
+  ],
+  "why": "32 machines that each pack 1,010 boxes are equal groups, so we multiply.",
+  "say": [
+   "32 groups of 1,010.",
+   "Ones row, then tens row.",
+   "Add the 2 rows.",
+   "32,320 boxes in 1 day."
+  ],
+  "answer": "1,010 × 32 = 32,320. They pack 32,320 boxes in 1 day."
+ },
+ "ido-0": {
+  "goal": "We find: 342 × 12 by splitting 12.",
+  "steps": [
+   "Split 12 into 10 and 2.",
+   "Draw a grid: 342 on top, 10 and 2 at the side.",
+   "First box: 342 × 10 = 3,420.",
+   "Second box: 342 × 2 = 684.",
+   "Add the 2 parts: 3,420 + 684 = 4,104.",
+   "So 342 × 12 = 4,104."
+  ],
+  "why": "12 is 10 and 2, so 342 × 12 is 342 × 10 plus 342 × 2.",
+  "say": [
+   "12 is 10 and 2.",
+   "Multiply each part.",
+   "Then add.",
+   "342 × 12 = 4,104."
+  ],
+  "answer": "342 × 10 = 3,420. 342 × 2 = 684. 3,420 + 684 = 4,104."
+ }
+}

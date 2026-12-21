@@ -26,6 +26,6 @@
   {"n": 24, "say": "Make halves first, then cut one half into 2 fourths.", "ask": "How many lines make 2 halves?", "look_for": {"right": "1 line across makes halves, then 1 line from the center makes 2 fourths.", "mistake": "Cuts the circle into 4 fourths."}},
   {"n": 25, "say": "Draw only 1 line, all the way across.", "ask": "How many half circles make a circle?", "look_for": {"right": "1 line across the middle (or 1 line from top to bottom): 2 half circles.", "mistake": "Draws 2 lines and makes fourths."}},
   {"n": 26, "say": "Make the trapezoid first.", "ask": "Which line makes the trapezoid?", "look_for": {"right": "1 line across the middle, then 2 lines from the center make 3 triangles.", "mistake": "Draws all the lines and gets 6 triangles."}},
-  {"n": 27, "say": "Count the sides of Tiny's shape.", "ask": "How many sides does Tiny's shape have?", "look_for": {"right": "False. These 2 triangles make a larger triangle.", "mistake": "Says True because 2 triangles often make a square."}},
+  {"n": 27, "say": "Count the sides of Lulwa's shape.", "ask": "How many sides does Lulwa's shape have?", "look_for": {"right": "False. These 2 triangles make a larger triangle.", "mistake": "Says True because 2 triangles often make a square."}},
   {"n": 28, "say": "Count the bottom row, then go up.", "ask": "How many cubes are there?", "look_for": {"right": "4 cubes", "mistake": "Misses a hidden cube and writes 3."}}
  ]}

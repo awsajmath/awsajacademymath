@@ -71,7 +71,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Count the straws. Write the number.", svg=bundles(10, loose=6, s=0.8, per=5), work=eqs("{S} tens and {S} ones.", "The number is {B}."), a="10 tens and 6 ones. 106."),
         dict(stars=2, prompt="Fill in the 120 chart.", svg=hwin(96, rows=3, cols=5, blanks=(98, 100, 107, 109, 118, 120), cell=58, fs=24),
              a="98, 100 · 107, 109 · 118, 120"),
-        dict(stars=3, prompt="Tiny counts: “108, 109, 200.” Write the number after 109.", svg=trk([108, 109, 200], **T), work=eq("After 109 comes {B}."),
+        dict(stars=3, prompt="Maha counts: “108, 109, 200.” Write the number after 109.", svg=trk([108, 109, 200], **T), work=eq("After 109 comes {B}."),
              a="After 109 comes 110, not 200."),
         dict(stars=3, prompt="Start at 100. Count on 10. Circle where you land.", work=choices([120, 109, 110, 111]), a="110"),
     ],
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes 1007 for one hundred seven:</b> “100 has 3 digits. The 7 goes in the ones: 107.”</li><li><b>Counts the start number:</b> “We start at 89. The first count is 90.”</li></ul>
 <p>We Do 1 is partly worked: 98, 99, 100, 101 are on the track. Students count on and write 102 and 103.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 120 chart and bundles on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: count on across 100 and 110 on tracks, and write the number. Leave Tiny and “count on 10” until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count on across 100 and 110 on tracks, and write the number. Leave Maha and “count on 10” until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>96, 97, 98, 99, 100, 101. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: writes the number for a set of objects.</li></ul>
 <h4>Show call</h4><p>Show 101, 110 and 111. “Which one is one hundred ten? How do you know?” (110: it comes after 109 on the 120 chart.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -201,7 +201,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the number after 109.",
         steps=["Count on: 108, 109.", "Say: “After 109 comes 110.”", "Is 200 one more than 109? No.", "Write 110."],
         tools=[{"k": "numbertrack", "from": 108, "to": 110, "hide": [110], "marker": 108}, {"k": "hundred", "end": 120, "window": [101, 120], "hide": [110]}],
-        point="★★★ 1 more than 109 is 110, not 200: only 1 more straw is added, so the number grows by 1.", ell="Frame: “Tiny is wrong. After 109 comes 110.”", tier2="Point on the chart: 109, 110.", tell="“Is 200 just 1 more?”", watch="Agreeing. Response: “Find 109 on the chart. What is next?”", reveals="Knows 110 follows 109. Skip if overloaded."),
+        point="★★★ 1 more than 109 is 110, not 200: only 1 more straw is added, so the number grows by 1.", ell="Frame: “Maha is wrong. After 109 comes 110.”", tier2="Point on the chart: 109, 110.", tell="“Is 200 just 1 more?”", watch="Agreeing. Response: “Find 109 on the chart. What is next?”", reveals="Knows 110 follows 109. Skip if overloaded."),
     _gd(intro="In this problem we start at 100. We count on 10.",
         steps=["Put your finger on 100.", "Count on 10: 101, 102 ... 110.", "Raise 1 finger for each number.", "Circle 110."],
         tools=[{"k": "numbertrack", "from": 100, "to": 110, "hide": [101, 102, 103, 104, 105, 106, 107, 108, 109, 110], "marker": 100}, {"k": "hundred", "end": 120, "window": [91, 120]}],
@@ -460,7 +460,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [117, 118, 119], 'answer': 118, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [116, 117, 118], 'answer': 117, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [115, 116, 117], 'answer': 116, 'card': 'number'}], correct_when='Says 118, 117 and 116 (or holds up the cards): 118, 117, 116', tool={'k': 'hundred', 'end': 120, 'window': [111, 120], 'hide': [116, 117, 118]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens and ... ones.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 tens and ___ ones.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'The number is ___.', 'choices': [105, 106, 107], 'answer': 106, 'card': 'number'}], correct_when='Says 10, 6 and 106 (or holds up the cards): 10 tens and 6 ones. 106.', tool={'k': 'hundred', 'end': 120, 'window': [101, 110], 'hide': [106]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [97, 98, 99], 'answer': 98, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [106, 107, 108], 'answer': 107, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [108, 109, 110], 'answer': 109, 'card': 'number'}, {'prompt': 'Show the 5th missing number.', 'choices': [117, 118, 119], 'answer': 118, 'card': 'number'}, {'prompt': 'Show the 6th missing number.', 'choices': [119, 120, 121], 'answer': 120, 'card': 'number'}], correct_when='Says 98, 100 · 107, 109 · 118, 120 (or holds up the cards): 98, 100 · 107, 109 · 118, 120', tool={'k': 'hundred', 'end': 120, 'window': [91, 120], 'hide': [98, 100, 107, 109, 118, 120]}),
-        dict(mode='hold_up', card='number', prompt='Tiny counts 108, 109, 200: show the number after 109 with your number cards.', choices=[109, 110, 200], answer=110, correct_when='Shows 110 (the number cards): After 109 comes 110, not 200.', tool={'k': 'hundred', 'end': 120, 'window': [101, 120], 'hide': [110]}),
+        dict(mode='hold_up', card='number', prompt='Maha counts 108, 109, 200: show the number after 109 with your number cards.', choices=[109, 110, 200], answer=110, correct_when='Shows 110 (the number cards): After 109 comes 110, not 200.', tool={'k': 'hundred', 'end': 120, 'window': [101, 120], 'hide': [110]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[120, 109, 110, 111], answer=110, correct_when='Points to or taps 110: 110', tool={'k': 'hundred', 'end': 120, 'window': [91, 120]}),
     ],
     "exit": [

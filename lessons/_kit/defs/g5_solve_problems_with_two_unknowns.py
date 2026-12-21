@@ -73,7 +73,7 @@ L = dict(
              a="51 − 13 = 38, 38 ÷ 2 = 19: f = 19, e = 32", multistep=True),
         dict(prompt="x + y = 16. x is 3 times y. Circle the value of y.", svg=sm("y", "x", "16", 3),
              work=mc(["y = 4", "y = 8", "y = 12", "y = 5"]), a="a) y = 4 (4 equal parts, 16 ÷ 4)"),
-        dict(prompt="a + b = 40. a is 6 more than b. Tiny says: “a = 20 and b = 20.” Circle True or False. Explain.",
+        dict(prompt="a + b = 40. a is 6 more than b. Khadija says: “a = 20 and b = 20.” Circle True or False. Explain.",
              work=TF + frs("b = {B}", "a = {B}"), a="False. The bars are not equal. 40 − 6 = 34, 34 ÷ 2 = 17: b = 17, a = 23."),
     ],
     youdo=[
@@ -123,7 +123,7 @@ L["guide"] = guide(
                "<b>Counts 2 parts for “double”:</b> “Count every box: 1 for p and 2 for q. How many?”"],
     talk="Partner A reads the sum and the clue. Partner B points to the longer bar and the extra part. Then both say the steps.",
     wedo_watch=["<b>Adds the difference to the sum:</b> “Point to the extra part. Do we take it off or add it?”",
-                "<b>Agrees with Tiny:</b> “Is a 6 more than b? Check: 20 − 20 = 0.”"],
+                "<b>Agrees with Khadija:</b> “Is a 6 more than b? Check: 20 − 20 = 0.”"],
     stuck="Give 2 paper strips. Make 1 longer, cut the extra part off, fold the rest in half.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to draw and work on.",
     skip="Protect: sum and difference with a drawn bar (take away, halve, add back). Leave the pens and rulers (★★ 6) and x − y (★★★ 8) until one bar method is secure.",
@@ -172,8 +172,8 @@ attach(L, {
           "Give a bar frame to fill in.", "Writing 64 and 13 (51 + 13). Response: “Take the difference off, do not add it.”", tools=[CMPB(32, 19, "e", "f"), GRID]),
         N("In this problem we choose the value of y.", "x is 3 parts, y is 1 part: 4 equal parts make 16. 16 ÷ 4 = 4.", ["Count the parts: 4.", "16 ÷ 4 = 4.", "Circle a)."],
           "Frame: “There are ___ equal parts.”", "Point to each part as you count.", "Circling 5 (16 ÷ 3). Response: “Count y's part too.”"),
-        N("In this problem we check Tiny's answer.", "20 and 20 have no difference, but a must be 6 more. Take 6 off: 34 ÷ 2 = 17. b = 17, a = 23.",
-          ["Is 20 six more than 20? No.", "Circle False.", "40 − 6 = 34, 34 ÷ 2 = 17.", "17 + 6 = 23."], "Frame: “Tiny is wrong because ___.”",
+        N("In this problem we check Khadija's answer.", "20 and 20 have no difference, but a must be 6 more. Take 6 off: 34 ÷ 2 = 17. b = 17, a = 23.",
+          ["Is 20 six more than 20? No.", "Circle False.", "40 − 6 = 34, 34 ÷ 2 = 17.", "17 + 6 = 23."], "Frame: “Khadija is wrong because ___.”",
           "Draw the 2 bars: are they equal?", "Circling True. Response: “What is the difference between 20 and 20?”", tools=[CMPB(23, 17)]),
     ],
     "youdo": [

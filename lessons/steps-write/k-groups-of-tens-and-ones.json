@@ -1,0 +1,380 @@
+{
+ "pre-1": {
+  "goal": "We find: the number after 39.",
+  "steps": [
+   "Read 38, 39.",
+   "39 and 1 more makes a new ten.",
+   "39 + 1 = 40.",
+   "So 40 comes after 39."
+  ],
+  "why": "39 and 1 more is 40. 10 ones make a new ten.",
+  "say": [
+   "After 39 comes a new ten.",
+   "38, 39, 40."
+  ],
+  "answer": "The number after 39 is 40."
+ },
+ "pre-2": {
+  "goal": "We find: 5 tens. Count in 10s.",
+  "steps": [
+   "Each rod is 10.",
+   "There are 5 rods.",
+   "Count in 10s: 10, 20, 30, 40, 50.",
+   "So 5 tens is 50."
+  ],
+  "why": "5 jumps of 10 land on 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "I count in 10s.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "5 tens is 50."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The shape on the right is round. It has no corners.",
+   "So the circle is on the right. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is on the right."
+  ],
+  "answer": "The circle is on the right."
+ },
+ "warm-3": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 balls."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 6 balls."
+  ],
+  "answer": "There are 6 balls."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The first frame is full: 10.",
+   "Count on along the second frame: 11, 12, 13, 14.",
+   "So there are 14 counters."
+  ],
+  "why": "A full frame is 10. 10 and 4 more make 14.",
+  "say": [
+   "A full frame is 10.",
+   "Count on from 10.",
+   "There are 14 counters."
+  ],
+  "answer": "There are 14 counters."
+ },
+ "ido-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 4 tens and 7 ones: 47."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "4 tens and 7 ones is 47."
+  ],
+  "answer": "There are 4 tens and 7 ones: 47.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each full ten frame is 1 ten. Count the full frames.",
+   "Each counter in the last frame is 1 one. Count them.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 3 tens and 5 ones: 35."
+  ],
+  "why": "The full frames are the tens. The counters left over are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "There are 3 tens and 5 ones: 35.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "1 rod is 10. Count on the cubes from 10.",
+   "So there are 1 ten and 8 ones: 18."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "1 ten and 8 ones is 18."
+  ],
+  "answer": "There are 1 ten and 8 ones: 18.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We find: how to draw 23 in tens and ones.",
+  "steps": [
+   "Say 23. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod for each ten. Draw a cube for each one.",
+   "So draw 2 rods and 3 cubes: 2 tens and 3 ones."
+  ],
+  "why": "23 is 2 tens and 3 ones.",
+  "say": [
+   "A rod for each ten.",
+   "A cube for each one.",
+   "2 rods and 3 cubes."
+  ],
+  "answer": "Draw 2 rods and 3 cubes: 2 tens and 3 ones."
+ },
+ "youdo-0": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 2 tens and 5 ones: 25."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "2 tens and 5 ones is 25."
+  ],
+  "answer": "There are 2 tens and 5 ones: 25.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: 4 ones and 2 tens = ?",
+  "steps": [
+   "Find the tens: 2 tens is 20.",
+   "Find the ones: 4 ones.",
+   "Write the tens digit first, then the ones digit.",
+   "So 4 ones and 2 tens = 24."
+  ],
+  "why": "2 tens is 20. 4 more ones make 24. The tens digit comes first.",
+  "say": [
+   "Find the tens first.",
+   "2 tens is 20.",
+   "Then the ones: 4.",
+   "The number is 24."
+  ],
+  "answer": "4 ones and 2 tens = 24.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 3 tens and 6 ones: 36."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "3 tens and 6 ones is 36."
+  ],
+  "answer": "There are 3 tens and 6 ones: 36.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "1 rod is 10. Count on the cubes from 10.",
+   "So there are 1 ten and 6 ones: 16."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "1 ten and 6 ones is 16."
+  ],
+  "answer": "There are 1 ten and 6 ones: 16.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 ones and 4 tens = ?",
+  "steps": [
+   "Find the tens: 4 tens is 40.",
+   "Find the ones: 3 ones.",
+   "Write the tens digit first, then the ones digit.",
+   "So 3 ones and 4 tens = 43."
+  ],
+  "why": "4 tens is 40. 3 more ones make 43. The tens digit comes first.",
+  "say": [
+   "Find the tens first.",
+   "4 tens is 40.",
+   "Then the ones: 3.",
+   "The number is 43."
+  ],
+  "answer": "3 ones and 4 tens = 43."
+ },
+ "youdo-4": {
+  "goal": "We find: ? = 3 tens and 9 ones.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 9 ones from 30.",
+   "So 39 = 3 tens and 9 ones."
+  ],
+  "why": "3 tens is 30. 9 more ones make 39.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 9 ones is 39."
+  ],
+  "answer": "39 = 3 tens and 9 ones."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 tens and 10 ones = ?",
+  "steps": [
+   "2 tens is 20.",
+   "10 ones make 1 ten. Exchange them for 1 ten rod.",
+   "Now count all the tens in 10s.",
+   "So 2 tens and 10 ones = 3 tens = 30."
+  ],
+  "why": "10 ones make 1 more ten: 3 tens. 3 tens is 30.",
+  "say": [
+   "10 ones make 1 ten.",
+   "Exchange them for 1 ten.",
+   "3 tens is 30."
+  ],
+  "answer": "2 tens and 10 ones = 30: 10 ones make 1 more ten, 3 tens."
+ },
+ "exit-1": {
+  "goal": "We find: how to draw 32 in tens and ones.",
+  "steps": [
+   "Say 32. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "Draw a rod for each ten. Draw a cube for each one.",
+   "So draw 3 rods and 2 cubes: 3 tens and 2 ones."
+  ],
+  "why": "32 is 3 tens and 2 ones.",
+  "say": [
+   "A rod for each ten.",
+   "A cube for each one.",
+   "3 rods and 2 cubes."
+  ],
+  "answer": "Draw 3 rods and 2 cubes: 3 tens and 2 ones."
+ },
+ "ido-0": {
+  "goal": "We find: how many pencils in tens and ones?",
+  "steps": [
+   "Each pack has 10 pencils: 1 ten. Count the packs in 10s.",
+   "Each single pencil is 1 one. Count the single pencils.",
+   "Count on the single pencils from 20.",
+   "So there are 2 tens and 8 ones: 28."
+  ],
+  "why": "2 tens is 20. 8 more ones make 28.",
+  "say": [
+   "Each pack is 1 ten.",
+   "Count on the single pencils.",
+   "2 tens and 8 ones is 28."
+  ],
+  "answer": "There are 2 tens and 8 ones: 28.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many pencils in tens and ones?",
+  "steps": [
+   "10, 20, 30: 3 tens.",
+   "Each single pencil is 1 one. Count them.",
+   "Count on the single pencils from 30.",
+   "So there are 3 tens and 7 ones: 37."
+  ],
+  "why": "3 tens is 30. 7 more ones make 37.",
+  "say": [
+   "3 packs is 3 tens.",
+   "Count on the single pencils.",
+   "3 tens and 7 ones is 37."
+  ],
+  "answer": "There are 3 tens and 7 ones: 37.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the number Aisha's tens and Amir's ones make.",
+  "steps": [
+   "Aisha's tens: 2 full frames. Count them in 10s: 10, 20.",
+   "Amir's ones: count them.",
+   "Join the tens and the ones.",
+   "So 2 tens and 3 ones make 23."
+  ],
+  "why": "2 tens is 20. 3 more ones make 23.",
+  "say": [
+   "Aisha has 2 tens: 20.",
+   "Amir has 3 ones.",
+   "20 and 3 make 23."
+  ],
+  "answer": "The number is 23 (2 tens and 3 ones).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the number Fatima's tens and Rami's ones make.",
+  "steps": [
+   "Fatima's tens: count the rods in 10s: 10, 20.",
+   "Rami has 9 ones.",
+   "Join the tens and the ones.",
+   "So 2 tens and 9 ones make 29."
+  ],
+  "why": "2 tens is 20. 9 more ones make 29.",
+  "say": [
+   "Fatima has 2 tens: 20.",
+   "Rami has 9 ones.",
+   "20 and 9 make 29."
+  ],
+  "answer": "The number is 29 (2 tens and 9 ones).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is bigger, 7 or 4.",
+  "steps": [
+   "Line up 7 dots and 4 dots, one under the other.",
+   "Match each dot with a partner.",
+   "3 of the 7 dots have no partner.",
+   "7 is more than 4.",
+   "So 7 is the bigger number. Circle 7."
+  ],
+  "why": "The row with dots left over has more, so 7 is bigger.",
+  "say": [
+   "Match each dot.",
+   "7 has dots left over.",
+   "7 is bigger than 4."
+  ],
+  "answer": "7 is bigger than 4. Circle 7."
+ }
+}

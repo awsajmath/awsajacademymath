@@ -108,7 +108,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-ratio/standard-pre.pdf",
      "key": "g5-ratio/standard-pre-key.pdf",
      "pages": 1,
@@ -238,7 +238,7 @@
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-ratio/standard-post.pdf",
      "key": "g5-ratio/standard-post-key.pdf",
      "pages": 1,

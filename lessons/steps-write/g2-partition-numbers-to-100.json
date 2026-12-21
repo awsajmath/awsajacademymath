@@ -1,0 +1,404 @@
+{
+ "warm-0": {
+  "goal": "We find: 60 + 10 = ?",
+  "steps": [
+   "60 is 6 tens.",
+   "Adding 10 adds 1 ten.",
+   "6 tens + 1 ten = 7 tens.",
+   "So 60 + 10 = 70."
+  ],
+  "why": "Adding 10 makes the tens digit go up by 1: 6 tens to 7 tens.",
+  "say": [
+   "Adding 10 adds 1 ten.",
+   "6 tens and 1 ten.",
+   "That is 7 tens.",
+   "60 + 10 = 70."
+  ],
+  "answer": "60 + 10 is 70."
+ },
+ "warm-1": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Split 7 into 5 and 2.",
+   "15 − 5 = 10.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We stopped at 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "7 is 5 and 2.",
+   "I stop at 10 first.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 is 8."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start at 10 dh. Count on 10 dh: 20 dh.",
+   "So 20 dh + 5 dh = 25 dh. The total is 25 dh."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Start with the 10s.",
+   "10, 20.",
+   "25 dh."
+  ],
+  "answer": "25 dh"
+ },
+ "warm-3": {
+  "goal": "We find: the next number in 30, 40, 50, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "50 and 10 more is 60.",
+   "So 30, 40, 50, 60."
+  ],
+  "why": "Each step adds 1 ten. 5 tens and 1 ten is 6 tens.",
+  "say": [
+   "Each step adds 1 ten.",
+   "30, 40, 50, 60."
+  ],
+  "answer": "The next number is 60."
+ },
+ "pre-0": {
+  "goal": "We find: how many tens in 47.",
+  "steps": [
+   "Count the rods: 4. Each rod is 1 ten.",
+   "Count the cubes: 7. These are ones.",
+   "So 47 has 4 tens."
+  ],
+  "why": "47 is 4 tens and 7 ones. The 4 is in the tens place.",
+  "say": [
+   "The place gives the value.",
+   "47 has 4 tens and 7 ones."
+  ],
+  "answer": "47 has 4 tens."
+ },
+ "pre-1": {
+  "goal": "We find: the other part when the whole is 20 and one part is 5.",
+  "steps": [
+   "The whole is 20. One part is 5.",
+   "Whole take away part: 20 − 5.",
+   "Count back 5 from 20: 19, 18, 17, 16, 15.",
+   "So the other part is 15."
+  ],
+  "why": "5 + 15 = 20.",
+  "say": [
+   "The whole is 20.",
+   "One part is 5.",
+   "The other part is 15."
+  ],
+  "answer": "The other part is 15."
+ },
+ "pre-2": {
+  "goal": "We find: what 6 tens are worth.",
+  "steps": [
+   "Each ten is worth 10.",
+   "Count 6 rods in 10s: 10, 20, 30, 40, 50, 60.",
+   "So 6 tens are worth 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Each ten is worth 10.",
+   "10, 20, 30, 40, 50, 60.",
+   "6 tens is 60."
+  ],
+  "answer": "6 tens are worth 60."
+ },
+ "ido-0": {
+  "goal": "We find: 32 = ? + ?, in tens and ones.",
+  "steps": [
+   "Count the rods: 10, 20, 30. That is 30.",
+   "Count the cubes: 2.",
+   "Write the parts: 30 and 2.",
+   "So 32 = 30 + 2."
+  ],
+  "why": "3 rods are worth 30 and 2 cubes are worth 2. 30 + 2 = 32.",
+  "say": [
+   "3 rods are worth 30.",
+   "2 cubes are worth 2.",
+   "32 = 30 + 2."
+  ],
+  "answer": "The parts are 30 and 2."
+ },
+ "ido-1": {
+  "goal": "We find: 53 = 40 + ?, after breaking 1 ten.",
+  "steps": [
+   "53 is 5 tens and 3 ones.",
+   "Break 1 ten into 10 ones.",
+   "Now there are 4 tens and 13 ones.",
+   "4 tens is 40. 13 ones is 13.",
+   "So 53 = 40 + 13."
+  ],
+  "why": "We exchanged 1 ten for 10 ones. The whole stays 53: 40 + 13 = 53.",
+  "say": [
+   "I exchange 1 ten for 10 ones.",
+   "The whole stays 53.",
+   "53 = 40 + 13."
+  ],
+  "answer": "The missing part is 13."
+ },
+ "wedo-0": {
+  "goal": "We find: 57 = 50 + ?",
+  "steps": [
+   "Count the rods: 5 tens is 50.",
+   "Count the cubes: 7 ones.",
+   "So 57 = 50 + 7."
+  ],
+  "why": "5 tens is 50 and 7 ones is 7. 50 + 7 = 57.",
+  "say": [
+   "5 rods are worth 50.",
+   "7 cubes are 7 ones.",
+   "57 = 50 + 7."
+  ],
+  "answer": "The missing part is 7."
+ },
+ "wedo-1": {
+  "goal": "We find: the parts of 65.",
+  "steps": [
+   "Count the rods in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count the cubes: 5.",
+   "So 65 = 60 + 5."
+  ],
+  "why": "6 tens is 60 and 5 ones is 5. 60 + 5 = 65.",
+  "say": [
+   "The parts are tens and ones.",
+   "65 = 60 + 5."
+  ],
+  "answer": "The parts are 60 and 5."
+ },
+ "wedo-2": {
+  "goal": "We find: 78 written 2 ways, ? + ? = 78 and 78 = ? + ?",
+  "steps": [
+   "78 has 7 tens. That is 70.",
+   "78 has 8 ones. That is 8.",
+   "= means the same. We can write it either way.",
+   "So 70 + 8 = 78 and 78 = 70 + 8."
+  ],
+  "why": "70 + 8 and 78 are the same amount, so the = can go either way.",
+  "say": [
+   "Equal means the same amount.",
+   "70 + 8 = 78.",
+   "78 = 70 + 8."
+  ],
+  "answer": "70 + 8 = 78 and 78 = 70 + 8."
+ },
+ "wedo-3": {
+  "goal": "We find: 34 = 20 + ?",
+  "steps": [
+   "34 is 3 tens and 4 ones.",
+   "Break 1 ten into 10 ones.",
+   "Now there are 2 tens and 14 ones.",
+   "So 34 = 20 + 14."
+  ],
+  "why": "We exchanged 1 ten for 10 ones. 20 + 14 is still 34.",
+  "say": [
+   "I exchange 1 ten for 10 ones.",
+   "2 tens and 14 ones.",
+   "34 = 20 + 14."
+  ],
+  "answer": "The missing part is 14."
+ },
+ "wedo-4": {
+  "goal": "We decide: is Talal right that 43 = 4 + 3?",
+  "steps": [
+   "4 + 3 is 7, not 43.",
+   "The 4 in 43 is 4 tens. It is worth 40.",
+   "43 = 40 + 3.",
+   "So Talal is not right. Circle No."
+  ],
+  "why": "The 4 is in the tens place, so it is worth 40, not 4.",
+  "say": [
+   "The 4 in 43 is 40.",
+   "4 + 3 = 7, not 43.",
+   "43 = 40 + 3."
+  ],
+  "answer": "No. 43 = 40 + 3."
+ },
+ "youdo-0": {
+  "goal": "We find: the parts of 46.",
+  "steps": [
+   "Count the rods: 10, 20, 30, 40.",
+   "Count the cubes: 6.",
+   "So 46 = 40 + 6."
+  ],
+  "why": "4 tens is 40 and 6 ones is 6. 40 + 6 = 46.",
+  "say": [
+   "The parts are tens and ones.",
+   "46 = 40 + 6."
+  ],
+  "answer": "The parts are 40 and 6."
+ },
+ "youdo-1": {
+  "goal": "We find: the parts of 72.",
+  "steps": [
+   "Count the rods: 7 tens is 70.",
+   "Count the cubes: 2 ones.",
+   "So 72 = 70 + 2."
+  ],
+  "why": "7 tens is 70 and 2 ones is 2. 70 + 2 = 72.",
+  "say": [
+   "7 rods are worth 70.",
+   "2 cubes are 2 ones.",
+   "72 = 70 + 2."
+  ],
+  "answer": "The parts are 70 and 2."
+ },
+ "youdo-2": {
+  "goal": "We find: the parts of 39.",
+  "steps": [
+   "Count the rods: 3 tens is 30.",
+   "Count the cubes: 9 ones.",
+   "So 39 = 30 + 9."
+  ],
+  "why": "3 tens is 30 and 9 ones is 9. 30 + 9 = 39.",
+  "say": [
+   "3 rods are worth 30.",
+   "9 cubes are 9 ones.",
+   "39 = 30 + 9."
+  ],
+  "answer": "The parts are 30 and 9."
+ },
+ "youdo-3": {
+  "goal": "We find: 91 = 90 + ?",
+  "steps": [
+   "The whole is 91. One part is 90.",
+   "Count on from 90 to 91. That is 1.",
+   "So 91 = 90 + 1."
+  ],
+  "why": "91 is 9 tens and 1 one. 90 + 1 = 91.",
+  "say": [
+   "Whole take away part.",
+   "91 − 90 = 1.",
+   "91 = 90 + 1."
+  ],
+  "answer": "The missing part is 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the whole for 70 and 4.",
+  "steps": [
+   "The parts are 70 and 4.",
+   "70 is 7 tens. 4 is 4 ones.",
+   "Put the parts together: 7 tens and 4 ones.",
+   "So 70 + 4 = 74."
+  ],
+  "why": "7 tens and 4 ones is 74.",
+  "say": [
+   "Part + part = the whole.",
+   "70 + 4 = 74."
+  ],
+  "answer": "The whole is 74."
+ },
+ "youdo-5": {
+  "goal": "We decide: which one is the same as 58.",
+  "steps": [
+   "58 is 5 tens and 8 ones.",
+   "a) 5 + 8 = 13. No.",
+   "b) 50 + 8 = 58. Yes.",
+   "c) 80 + 5 = 85. No.",
+   "d) 58 + 10 = 68. No.",
+   "So b) 50 + 8 is the same as 58."
+  ],
+  "why": "The 5 in 58 is worth 50, so 58 = 50 + 8.",
+  "say": [
+   "The 5 in 58 is 50.",
+   "58 = 50 + 8.",
+   "I circle b."
+  ],
+  "answer": "b) 50 + 8 is the same as 58."
+ },
+ "youdo-6": {
+  "goal": "We find: 62 = 50 + ? and 62 = ? + 32",
+  "steps": [
+   "62 = 50 + ?. Count on from 50 to 60: 10.",
+   "Then 60 to 62: 2 more. 10 + 2 = 12.",
+   "62 = ? + 32. Count on from 32 to 62: 30.",
+   "So 62 = 50 + 12 and 62 = 30 + 32."
+  ],
+  "why": "50 + 12 = 62 and 30 + 32 = 62.",
+  "say": [
+   "Whole take away part.",
+   "62 − 50 = 12.",
+   "62 − 32 = 30."
+  ],
+  "answer": "The missing numbers are 12 and 30."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "30 + 15 = 45. True.",
+   "20 + 15 = 35, not 45. False.",
+   "35 + 10 = 45. True.",
+   "So 45 = 30 + 15 is true. 45 = 20 + 15 is false. 45 = 35 + 10 is true."
+  ],
+  "why": "20 + 15 is only 35. The other two add to 45.",
+  "say": [
+   "I add each one, then check.",
+   "20 + 15 = 35, not 45."
+  ],
+  "answer": "True, false, true."
+ },
+ "youdo-8": {
+  "goal": "We find: 45 = 40 + ?, 45 = 30 + ?, 45 = 20 + ?",
+  "steps": [
+   "45 = 40 + 5.",
+   "1 less ten means 10 more ones: 45 = 30 + 15.",
+   "1 less ten again: 45 = 20 + 25.",
+   "So the missing parts are 5, 15 and 25."
+  ],
+  "why": "Each time the tens go down 10, the ones go up 10. The whole stays 45.",
+  "say": [
+   "1 less ten means 10 more ones.",
+   "45 = 40 + 5.",
+   "45 = 30 + 15.",
+   "45 = 20 + 25."
+  ],
+  "answer": "The missing parts are 5, 15 and 25."
+ },
+ "youdo-9": {
+  "goal": "We find: what 1 ten and 16 ones make.",
+  "steps": [
+   "Count the ones: 16.",
+   "Make a ten from 10 ones. 16 ones is 1 ten and 6 ones.",
+   "Add the 1 ten we had: 2 tens and 6 ones.",
+   "So 1 ten and 16 ones make 26."
+  ],
+  "why": "16 ones is 1 ten and 6 ones, so 10 + 16 = 2 tens 6 ones = 26.",
+  "say": [
+   "16 ones is 1 ten, 6 ones.",
+   "1 ten and 16 ones make 26."
+  ],
+  "answer": "1 ten and 16 ones make 26."
+ },
+ "exit-0": {
+  "goal": "We find: the tens and ones in 67.",
+  "steps": [
+   "The tens digit is 6: 6 tens. That is 60.",
+   "The ones digit is 7: 7 ones.",
+   "So 67 has 6 tens and 7 ones. 67 = 60 + 7."
+  ],
+  "why": "The 6 is worth 60 and the 7 is worth 7. 60 + 7 = 67.",
+  "say": [
+   "67 has 6 tens and 7 ones.",
+   "The 6 is worth 60.",
+   "67 = 60 + 7."
+  ],
+  "answer": "67 has 6 tens and 7 ones."
+ },
+ "exit-1": {
+  "goal": "We find: 67 = 50 + ?",
+  "steps": [
+   "67 is 6 tens and 7 ones.",
+   "Break 1 ten into 10 ones.",
+   "Now there are 5 tens and 17 ones.",
+   "So 67 = 50 + 17."
+  ],
+  "why": "We exchanged 1 ten for 10 ones. 50 + 17 is still 67.",
+  "say": [
+   "I exchange 1 ten for 10 ones.",
+   "5 tens and 17 ones.",
+   "67 = 50 + 17."
+  ],
+  "answer": "The missing part is 17."
+ }
+}

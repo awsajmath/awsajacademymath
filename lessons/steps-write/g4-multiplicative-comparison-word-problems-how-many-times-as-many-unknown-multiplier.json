@@ -1,0 +1,336 @@
+{
+ "warm-3": {
+  "goal": "We find: the time 15 minutes before 9:00.",
+  "steps": [
+   "Start at 9:00. Count back.",
+   "Jump back 15 minutes to 8:45.",
+   "So 15 minutes before 9:00 is 8:45."
+  ],
+  "why": "From 8:45 to 9:00 is 15 minutes.",
+  "say": [
+   "Count back from 9:00.",
+   "Count back 15 minutes.",
+   "It starts at 8:45."
+  ],
+  "answer": "15 minutes before 9:00 is 8:45."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 24 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 24: 6, 12, 18, 24.",
+   "Count the jumps: 4.",
+   "So 24 ÷ 6 = 4."
+  ],
+  "why": "4 × 6 = 24.",
+  "say": [
+   "How many 6s in 24?",
+   "6, 12, 18, 24.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "24 ÷ 6 = 4."
+ },
+ "ido-0": {
+  "goal": "We find: how many times as long the blue ribbon is. Red: 6 inches. Blue: 18 inches.",
+  "steps": [
+   "How many 6s fit in 18? 18 = n × 6.",
+   "Divide: big ÷ small. n = 18 ÷ 6.",
+   "Count up in 6s to 18: 6, 12, 18. That is 3 jumps.",
+   "So n = 3. The blue ribbon is 3 times as long."
+  ],
+  "why": "3 × 6 = 18.",
+  "say": [
+   "18 = n × 6.",
+   "n = 18 ÷ 6 = 3.",
+   "3 times as long."
+  ],
+  "answer": "n = 18 ÷ 6 = 3. 3 times as long."
+ },
+ "ido-1": {
+  "goal": "We find: how many more and how many times as many. Asma 12, Luay 4.",
+  "steps": [
+   "How many more: subtract. 12 − 4 = 8.",
+   "How many times as many: divide. 12 ÷ 4.",
+   "Count up in 4s to 12: 4, 8, 12. That is 3 jumps.",
+   "So 12 − 4 = 8 more, and 12 ÷ 4 = 3 times as many."
+  ],
+  "why": "4 + 8 = 12 and 3 × 4 = 12.",
+  "say": [
+   "12 − 4 = 8 more.",
+   "12 ÷ 4 = 3 times."
+  ],
+  "answer": "12 − 4 = 8 more. 12 ÷ 4 = 3 times as many."
+ },
+ "ido-2": {
+  "goal": "We find: the cost of the ball. The bike is QR 72. It costs 8 times as much as the ball.",
+  "steps": [
+   "8 copies of the ball make QR 72: 72 = 8 × b.",
+   "Divide: b = 72 ÷ 8.",
+   "Share QR 72 into 8 equal groups, 1 at a time.",
+   "Count 1 group: 9.",
+   "So b = 9. The ball costs QR 9."
+  ],
+  "why": "8 × 9 = 72.",
+  "say": [
+   "72 = 8 × b.",
+   "b = 72 ÷ 8 = 9.",
+   "The ball costs QR 9."
+  ],
+  "answer": "b = 72 ÷ 8 = 9. The ball costs QR 9."
+ },
+ "wedo-1": {
+  "goal": "We find: how many more and how many times as many laps. Joud 24, Majid 6.",
+  "steps": [
+   "How many more: subtract. 24 − 6 = 18.",
+   "How many times as many: divide. 24 ÷ 6.",
+   "Count up in 6s to 24: 6, 12, 18, 24. That is 4 jumps.",
+   "So 24 − 6 = 18 more laps, and 24 ÷ 6 = 4 times as many."
+  ],
+  "why": "6 + 18 = 24 and 4 × 6 = 24.",
+  "say": [
+   "24 − 6 = 18 more.",
+   "24 ÷ 6 = 4 times."
+  ],
+  "answer": "24 − 6 = 18 more laps. 24 ÷ 6 = 4 times as many."
+ },
+ "wedo-2": {
+  "goal": "We find: the weight of the dog. The cat is 12 pounds. The dog weighs 4 times as much.",
+  "steps": [
+   "The times is known: multiply.",
+   "d = 4 × 12.",
+   "Count in 12s, 4 times: 12, 24, 36, 48.",
+   "So d = 48. The dog weighs 48 pounds."
+  ],
+  "why": "4 copies of 12 make 48.",
+  "say": [
+   "d = 4 × 12 = 48.",
+   "The dog weighs 48 pounds."
+  ],
+  "answer": "d = 4 × 12 = 48 pounds."
+ },
+ "youdo-0": {
+  "goal": "We find: how many times as many 20 is as 4.",
+  "steps": [
+   "Small bar: 4. Long bar: 20.",
+   "Divide: 20 ÷ 4. Count up in 4s to 20: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 20 ÷ 4 = 5. 20 is 5 times as many as 4."
+  ],
+  "why": "5 × 4 = 20.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "20 is 5 times 4."
+  ],
+  "answer": "20 ÷ 4 = 5. 20 is 5 times as many as 4."
+ },
+ "warm-1": {
+  "goal": "We find: 362 rounded to the nearest 10.",
+  "steps": [
+   "362 is between 360 and 370.",
+   "Mark halfway: 365.",
+   "362 is before halfway.",
+   "362 is nearer 360 than 370.",
+   "So 362 rounds to 360."
+  ],
+  "why": "362 is before halfway, 365, so it is nearer 360.",
+  "say": [
+   "362 is between 360 and 370.",
+   "It is before halfway.",
+   "362 rounds to 360."
+  ],
+  "answer": "362 rounds to 360."
+ },
+ "youdo-2": {
+  "goal": "We find: how many more cards Ty has than Al.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 15 and 5.",
+   "Draw a Compare bar: 2 bars that start together. Ty: 15. Al: 5. The extra piece of the long bar is the ? box.",
+   "Find the difference: 15 − 5.",
+   "So 15 − 5 = 10. Ty has 10 more cards."
+  ],
+  "why": "The extra piece of the long bar is the difference. Check: 5 + 10 = 15.",
+  "say": [
+   "I find the extra piece.",
+   "15 − 5 = 10.",
+   "Ty has 10 more cards."
+  ],
+  "answer": "15 − 5 = 10 more cards."
+ },
+ "warm-2": {
+  "goal": "We find: 603 − 257 = .",
+  "steps": [
+   "Write 603 over 257, ones under ones.",
+   "Ones: 3 is less than 7. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 5 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 7 = 6. Tens: 9 − 5 = 4.",
+   "Hundreds: 5 − 2 = 3.",
+   "So 603 − 257 = 346."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "603 − 257 = 346."
+  ],
+  "answer": "603 − 257 = 346."
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in ? × 5 = 30",
+  "steps": [
+   "Undo × 5: share 30 into 5 equal parts.",
+   "30 ÷ 5 = 6.",
+   "Check: 6 × 5 = 30.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "Dividing undoes multiplying, so 30 ÷ 5 gives the missing number.",
+  "say": [
+   "What times 5 is 30?",
+   "Divide undoes multiply.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30. The missing number is 6."
+ },
+ "exit-0": {
+  "goal": "We find: how many times as long the rope is.",
+  "steps": [
+   "Rope: a long bar of 45 feet. String: a bar of 9 feet.",
+   "How many bars of 9 fit in 45? 45 = n × 9.",
+   "45 ÷ 9 = 5.",
+   "So n = 5. The rope is 5 times as long."
+  ],
+  "why": "5 bars of 9 make 45.",
+  "say": [
+   "Times as long? I divide.",
+   "45 ÷ 9 = 5.",
+   "5 times as long."
+  ],
+  "answer": "n = 45 ÷ 9 = 5. The rope is 5 times as long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how much money Saad has.",
+  "steps": [
+   "Lily: a bar of QR 28 in 4 equal parts.",
+   "Saad is 1 of those parts. 28 = 4 × s.",
+   "28 ÷ 4 = 7.",
+   "So s = 7. Saad has QR 7."
+  ],
+  "why": "4 copies of Saad's money make QR 28.",
+  "say": [
+   "4 copies of Saad's money",
+   "make QR 28.",
+   "28 ÷ 4 = 7."
+  ],
+  "answer": "s = 28 ÷ 4 = 7. Saad has QR 7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-2": {
+  "goal": "We find: how many times as many 15 is as 5.",
+  "steps": [
+   "Draw a long bar for 15. Draw a bar for 5.",
+   "Count the 5s in 15: 5, 10, 15. That is 3.",
+   "So 15 is 3 times as many as 5."
+  ],
+  "why": "3 bars of 5 make 15.",
+  "say": [
+   "The long bar is",
+   "3 copies of 5.",
+   "15 is 3 times as many."
+  ],
+  "answer": "15 is 3 times as many as 5."
+ },
+ "wedo-0": {
+  "goal": "We find: how many times as tall the tree is.",
+  "steps": [
+   "Tree: a long bar of 35 feet. Bush: a bar of 5 feet.",
+   "How many bars of 5 fit in 35? 35 = n × 5.",
+   "35 ÷ 5 = 7.",
+   "So n = 7. The tree is 7 times as tall."
+  ],
+  "why": "7 bars of 5 make 35.",
+  "say": [
+   "Times as tall? I divide.",
+   "35 ÷ 5 = 7.",
+   "7 times as tall."
+  ],
+  "answer": "n = 35 ÷ 5 = 7. The tree is 7 times as tall."
+ },
+ "wedo-3": {
+  "goal": "We find: how much the book costs.",
+  "steps": [
+   "Game: a bar of QR 40 in 5 equal parts.",
+   "The book is 1 of those parts. 40 = 5 × b.",
+   "40 ÷ 5 = 8.",
+   "So b = 8. The book costs QR 8."
+  ],
+  "why": "5 copies of the book make QR 40.",
+  "say": [
+   "5 copies of the book",
+   "make QR 40.",
+   "40 ÷ 5 = 8."
+  ],
+  "answer": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8."
+ },
+ "youdo-1": {
+  "goal": "We find: how many times as many apples Saad has.",
+  "steps": [
+   "Saad: a long bar of 27. Esraa: a bar of 9.",
+   "How many bars of 9 fit in 27? 27 = n × 9.",
+   "27 ÷ 9 = 3.",
+   "So n = 3. Saad has 3 times as many."
+  ],
+  "why": "3 bars of 9 make 27.",
+  "say": [
+   "Times as many? I divide.",
+   "27 ÷ 9 = 3.",
+   "Saad has 3 times as many."
+  ],
+  "answer": "n = 27 ÷ 9 = 3. Saad has 3 times as many."
+ },
+ "youdo-4": {
+  "goal": "We find: how much the helmet costs.",
+  "steps": [
+   "Bike: a bar of QR 90 in 9 equal parts.",
+   "The helmet is 1 of those parts. 90 = 9 × h.",
+   "90 ÷ 9 = 10. Check: 9 × 10 = 90.",
+   "So h = 10. The helmet costs QR 10."
+  ],
+  "why": "9 copies of the helmet make QR 90.",
+  "say": [
+   "9 copies of the helmet",
+   "make QR 90.",
+   "90 ÷ 9 = 10."
+  ],
+  "answer": "h = 90 ÷ 9 = 10. The helmet costs QR 10."
+ },
+ "youdo-5": {
+  "goal": "We find: how many times as many books Tariq read.",
+  "steps": [
+   "Tariq: a long bar of 42. Maha: a bar of 6.",
+   "How many bars of 6 fit in 42? 42 = n × 6.",
+   "42 ÷ 6 = 7.",
+   "So n = 7. Tariq read 7 times as many."
+  ],
+  "why": "7 bars of 6 make 42.",
+  "say": [
+   "Times as many? I divide.",
+   "42 = n × 6.",
+   "42 ÷ 6 = 7."
+  ],
+  "answer": "42 = n × 6. n = 42 ÷ 6 = 7. Tariq read 7 times as many."
+ }
+}

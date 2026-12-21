@@ -32,9 +32,9 @@ L = dict(
              notes="DO: Point to each place, left to right. SAY: '3 thousands, 2 hundreds, 3 tens, 5 ones.' Write one digit per place: 3,235. SAY: 'The comma comes after the thousands.' Read it: 'three thousand, two hundred and thirty-five.'"),
         dict(prompt="What number is shown?", svg=pv4(2, 0, 6, 4, "base10"), work=NUM, a="2 thousands, 0 hundreds, 6 tens, 4 ones. The number is 2,064.",
              notes="THINK ALOUD: '2 thousands. Hundreds: the place is empty. 0 hundreds. 6 tens, 4 ones.' SAY: 'The 0 is a placeholder. Without it, 264 is a different number.' Write 2,064."),
-        dict(prompt="Tiny says this number is 134. Tiny is wrong. What is the number?", svg=pv4(1, 3, 4, 0),
+        dict(prompt="Badr says this number is 134. Badr is wrong. What is the number?", svg=pv4(1, 3, 4, 0),
              work=NUM, a="1 thousand, 3 hundreds, 4 tens, 0 ones. The number is 1,340.",
-             notes="ASK: 'How many places are there?' (4). 'What is in the ones place?' (nothing, so 0). SAY: 'Tiny forgot the empty place. The number is 1,340.' Point to each counter: 'Its place tells you its value.'"),
+             notes="ASK: 'How many places are there?' (4). 'What is in the ones place?' (nothing, so 0). SAY: 'Badr forgot the empty place. The number is 1,340.' Point to each counter: 'Its place tells you its value.'"),
     ],
     wedo=[
         dict(prompt="Draw counters to show 1,025.", svg=pv4(0, 0, 0, 0, "blank", body=128),
@@ -122,10 +122,10 @@ for p, g in zip(L["ido"], [
         ell="Pre-teach “empty” with an open-hands gesture over the place. Students say “empty, write 0”.",
         tier2="Put a 0 card in the empty hundreds place before reading.",
         watch="Writing 264 (dropping the placeholder). Response: “Is 264 bigger than 1,000? Where did the thousands go?”"),
-    _K(intro='In this problem we check Tiny. Tiny says the number is 134.', steps=['Count the places: 4.', 'Thousands 1, hundreds 3, tens 4.', 'Ones: empty, write 0.', 'Write 1,340.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1340}], point="Counters in a chart: an empty ones place still needs a 0.", say="“How many places? What is in the ones place?”", student="“Tiny is wrong. The number is 1,340.”",
-        ell="Frame: “Tiny is not correct because the ones place is ___.”",
+    _K(intro='In this problem we check Badr. Badr says the number is 134.', steps=['Count the places: 4.', 'Thousands 1, hundreds 3, tens 4.', 'Ones: empty, write 0.', 'Write 1,340.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1340}], point="Counters in a chart: an empty ones place still needs a 0.", say="“How many places? What is in the ones place?”", student="“Badr is wrong. The number is 1,340.”",
+        ell="Frame: “Badr is not correct because the ones place is ___.”",
         tier2="Count the places aloud (4), then write one digit under each.",
-        watch="Agreeing with Tiny (reading only the counters, not the places). Response: “4 places, so 4 digits.”"),
+        watch="Agreeing with Badr (reading only the counters, not the places). Response: “4 places, so 4 digits.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _K(intro='In this problem we draw counters for 1,025.', steps=['1 thousand: 1 counter.', '0 hundreds: leave it empty.', '2 tens, 5 ones.', 'Check: 1,025.'], tools=[{'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 1025}], point="Build a number from words, with an empty hundreds place.", say="“One thousand and twenty-five. How many hundreds?” (0)",
@@ -236,7 +236,7 @@ _SUP = {
     "ido": [
         S(["Build 3,235 with base 10: 3 cubes, 2 flats, 3 rods, 5 ones.", "Read place by place."], ["Write one digit under each place.", "Put the comma after the thousands."], "“One digit for each place.”", MAT, [PV(3235)]),
         S(["Build 2,064 with base 10.", "Put a 0 card in the empty hundreds place."], ["Write 2, 0, 6, 4 under the places."], "“The 0 holds the empty place.”", "Compare 264 and 2,064 on 2 mats.", [PV(2064)]),
-        S(["Build Tiny's counters on a mat.", "Put a 0 card in the empty ones place.", "Read: 1,340."], ["Write one digit under each of the 4 places."], "“4 places, so 4 digits.”", MAT, [PV(1340)]),
+        S(["Build Badr's counters on a mat.", "Put a 0 card in the empty ones place.", "Read: 1,340."], ["Write one digit under each of the 4 places."], "“4 places, so 4 digits.”", MAT, [PV(1340)]),
     ],
     "wedo": [
         S(["Say “one thousand and twenty-five”.", "Put 1 thousand, 0 hundreds, 2 tens, 5 ones on a mat.", "Draw the counters."], ["Write 1, 0, 2, 5 above the places first."], "“Twenty-five is tens and ones. No hundreds.”", MAT, [PV(1025)]),

@@ -1,0 +1,348 @@
+{
+ "pre-2": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "6 and 3 more make 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "youdo-5": {
+  "goal": "We find: how many books the school has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 1,550 and 1,302.",
+   "Draw a Put together bar. The parts are 1,550 and 1,302. The whole is the ? box.",
+   "Add the parts: 1,550 + 1,302.",
+   "Write 1,550 + 1,302 in columns. Start with the ones.",
+   "So 1,550 + 1,302 = 2,852. The school has 2,852 books now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 2,852 − 1,302 = 1,550.",
+  "say": [
+   "The whole is missing.",
+   "1,550 + 1,302 = 2,852.",
+   "The school has 2,852 books now."
+  ],
+  "answer": "1,550 + 1,302 = 2,852 books."
+ },
+ "youdo-6": {
+  "goal": "We find: how many points Yusuf scores, then how many points they score altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 1,323 and 230.",
+   "Draw a Compare bar. Mariam’s bar is 1,323. Yusuf’s bar is the same and 230 more. Both bars together are the ? box.",
+   "Step 1: Yusuf scores 230 more than Mariam: 1,323 + 230 = 1,553.",
+   "Step 2: add Mariam’s 1,323 and 1,553.",
+   "So 1,323 + 1,553 = 2,876. Yusuf scores 1,553 points. Altogether they score 2,876 points."
+  ],
+  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "say": [
+   "Step 1: 1,323 + 230 = 1,553.",
+   "Step 2: 1,323 + 1,553 = 2,876."
+  ],
+  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points."
+ },
+ "ido-2": {
+  "goal": "We find: how far Omar runs in total.",
+  "steps": [
+   "Draw a bar model. The parts are 3,123 m and 3,075 m.",
+   "The whole is the total.",
+   "Ones: 3 + 5 = 8. Tens: 2 + 7 = 9.",
+   "Hundreds: 1 + 0 = 1. The 0 holds the place.",
+   "Thousands: 3 + 3 = 6.",
+   "So 3,123 m + 3,075 m = 6,198 m."
+  ],
+  "why": "In total means both days together, so we add the parts.",
+  "say": [
+   "In total means add.",
+   "The 0 holds the place.",
+   "3,123 + 3,075 = 6,198.",
+   "He runs 6,198 m."
+  ],
+  "answer": "3,123 m + 3,075 m = 6,198 m. He runs 6,198 m."
+ },
+ "exit-0": {
+  "goal": "We find: 4,135 + 2,614 = .",
+  "steps": [
+   "Write 4,135 and 2,614 in a place value chart, ones under ones.",
+   "Ones: 5 + 4 = 9.",
+   "Tens: 3 + 1 = 4.",
+   "Hundreds: 1 + 6 = 7.",
+   "Thousands: 4 + 2 = 6.",
+   "So 4,135 + 2,614 = 6,749."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "4,135 + 2,614 = 6,749."
+  ],
+  "answer": "4,135 + 2,614 = 6,749.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 6,214 + 573 = .",
+  "steps": [
+   "Write 6,214 and 573 in a place value chart, ones under ones.",
+   "Ones: 4 + 3 = 7.",
+   "Tens: 1 + 7 = 8.",
+   "Hundreds: 2 + 5 = 7.",
+   "Thousands: 6. 573 has no thousands.",
+   "So 6,214 + 573 = 6,787."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "6,214 + 573 = 6,787."
+  ],
+  "answer": "6,214 + 573 = 6,787.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2,151 + 4,312 = .",
+  "steps": [
+   "Write 2,151 and 4,312 in a place value chart, ones under ones.",
+   "Ones: 1 + 2 = 3.",
+   "Tens: 5 + 1 = 6.",
+   "Hundreds: 1 + 3 = 4.",
+   "Thousands: 2 + 4 = 6.",
+   "So 2,151 + 4,312 = 6,463."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "2,151 + 4,312 = 6,463."
+  ],
+  "answer": "2,151 + 4,312 = 6,463."
+ },
+ "ido-1": {
+  "goal": "We find: 5,231 + 358 = .",
+  "steps": [
+   "Write 5,231 and 358 in a place value chart, ones under ones.",
+   "Ones: 1 + 8 = 9.",
+   "Tens: 3 + 5 = 8.",
+   "Hundreds: 2 + 3 = 5.",
+   "Thousands: 5. 358 has no thousands.",
+   "So 5,231 + 358 = 5,589."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "5,231 + 358 = 5,589."
+  ],
+  "answer": "5,231 + 358 = 5,589."
+ },
+ "pre-0": {
+  "goal": "We find: 327 + 251 = .",
+  "steps": [
+   "Write 327 and 251 in columns, ones under ones.",
+   "Ones: 7 + 1 = 8.",
+   "Tens: 2 + 5 = 7.",
+   "Hundreds: 3 + 2 = 5.",
+   "So 327 + 251 = 578."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, then hundreds.",
+   "327 + 251 = 578."
+  ],
+  "answer": "327 + 251 = 578."
+ },
+ "warm-2": {
+  "goal": "We find: 85 − 42 = .",
+  "steps": [
+   "Write 85 and 42 in columns, ones under ones.",
+   "Ones: 5 − 2 = 3.",
+   "Tens: 8 − 4 = 4. That is 40.",
+   "So 85 − 42 = 43."
+  ],
+  "why": "We take away ones from ones and tens from tens. Check: 43 + 42 = 85.",
+  "say": [
+   "Ones first, then tens.",
+   "5 − 2 = 3 ones.",
+   "8 − 4 = 4 tens.",
+   "85 − 42 = 43."
+  ],
+  "answer": "85 − 42 = 43."
+ },
+ "wedo-0": {
+  "goal": "We find: 3,214 + 5,122 = .",
+  "steps": [
+   "Write 3,214 and 5,122 in a place value chart, ones under ones.",
+   "Ones: 4 + 2 = 6.",
+   "Tens: 1 + 2 = 3.",
+   "Hundreds: 2 + 1 = 3.",
+   "Thousands: 3 + 5 = 8.",
+   "So 3,214 + 5,122 = 8,336."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "3,214 + 5,122 = 8,336."
+  ],
+  "answer": "3,214 + 5,122 = 8,336."
+ },
+ "wedo-1": {
+  "goal": "We find: 4,122 + 2,605 = .",
+  "steps": [
+   "Write 4,122 and 2,605 in a place value chart, ones under ones.",
+   "Ones: 2 + 5 = 7.",
+   "Tens: 2 + 0 = 2.",
+   "Hundreds: 1 + 6 = 7.",
+   "Thousands: 4 + 2 = 6.",
+   "So 4,122 + 2,605 = 6,727."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "4,122 + 2,605 = 6,727."
+  ],
+  "answer": "4,122 + 2,605 = 6,727."
+ },
+ "youdo-0": {
+  "goal": "We find: 1,423 + 2,354 = .",
+  "steps": [
+   "Write 1,423 and 2,354 in a place value chart, ones under ones.",
+   "Ones: 3 + 4 = 7.",
+   "Tens: 2 + 5 = 7.",
+   "Hundreds: 4 + 3 = 7.",
+   "Thousands: 1 + 2 = 3.",
+   "So 1,423 + 2,354 = 3,777."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "1,423 + 2,354 = 3,777."
+  ],
+  "answer": "1,423 + 2,354 = 3,777."
+ },
+ "youdo-1": {
+  "goal": "We find: 6,105 + 3,452 = .",
+  "steps": [
+   "Write 6,105 and 3,452 in a place value chart, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 0 + 5 = 5.",
+   "Hundreds: 1 + 4 = 5.",
+   "Thousands: 6 + 3 = 9.",
+   "So 6,105 + 3,452 = 9,557."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "6,105 + 3,452 = 9,557."
+  ],
+  "answer": "6,105 + 3,452 = 9,557."
+ },
+ "youdo-2": {
+  "goal": "We find: 2,312 + 1,431 = .",
+  "steps": [
+   "Write 2,312 and 1,431 in a place value chart, ones under ones.",
+   "Ones: 2 + 1 = 3.",
+   "Tens: 1 + 3 = 4.",
+   "Hundreds: 3 + 4 = 7.",
+   "Thousands: 2 + 1 = 3.",
+   "So 2,312 + 1,431 = 3,743."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "2,312 + 1,431 = 3,743."
+  ],
+  "answer": "2,312 + 1,431 = 3,743."
+ },
+ "youdo-3": {
+  "goal": "We find: 247 + 1,032 = .",
+  "steps": [
+   "Write 247 and 1,032 in a place value chart, ones under ones.",
+   "Ones: 7 + 2 = 9.",
+   "Tens: 4 + 3 = 7.",
+   "Hundreds: 2 + 0 = 2.",
+   "Thousands: 1. 247 has no thousands.",
+   "So 247 + 1,032 = 1,279."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "247 + 1,032 = 1,279."
+  ],
+  "answer": "247 + 1,032 = 1,279."
+ },
+ "youdo-4": {
+  "goal": "We find: 3,007 + 560 = .",
+  "steps": [
+   "Write 3,007 and 560 in a place value chart, ones under ones.",
+   "Ones: 7 + 0 = 7.",
+   "Tens: 0 + 6 = 6.",
+   "Hundreds: 0 + 5 = 5.",
+   "Thousands: 3. 560 has no thousands.",
+   "So 3,007 + 560 = 3,567."
+  ],
+  "why": "We add each place to the same place; each column makes 9 or less.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, hundreds, thousands.",
+   "3,007 + 560 = 3,567."
+  ],
+  "answer": "3,007 + 560 = 3,567."
+ },
+ "warm-1": {
+  "goal": "We find: XIV as a number.",
+  "steps": [
+   "Split XIV into parts: X and IV.",
+   "X is 10. IV is 5 − 1 = 4.",
+   "Add the parts: 10 + 4 = 14.",
+   "So XIV = 14."
+  ],
+  "why": "I before V is 1 less than 5, and X after adds 10.",
+  "say": [
+   "X is 10.",
+   "I before V is 1 less.",
+   "IV is 4. XIV is 14."
+  ],
+  "answer": "XIV = 14."
+ }
+}

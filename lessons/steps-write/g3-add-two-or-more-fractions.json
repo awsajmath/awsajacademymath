@@ -1,0 +1,219 @@
+{
+ "pre-1": {
+  "goal": "We find: how many equal parts, and how many are shaded.",
+  "steps": [
+   "Count all the equal parts: 7.",
+   "Count the shaded parts: 2.",
+   "So there are 7 equal parts, and 2 are shaded (2/7)."
+  ],
+  "why": "The whole has 7 equal parts and 2 of them are shaded, so it shows 2/7.",
+  "say": [
+   "The denominator is",
+   "the number of equal parts.",
+   "7 equal parts.",
+   "2 are shaded."
+  ],
+  "answer": "There are 7 equal parts, and 2 are shaded."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "exit-0": {
+  "goal": "We find: 3/8 + 1/8.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 3 eighths in orange.",
+   "Shade 1 eighth more in green, next to the orange parts.",
+   "The parts are all eighths. Add the numerators. The denominator stays 8.",
+   "So 3 + 1 = 4: 3/8 + 1/8 = 4/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "4/8",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 3/5 + 4/5.",
+  "steps": [
+   "Draw 2 bars, each in 5 equal parts. Shade 3 fifths in orange.",
+   "Shade 4 fifths more in green, next to the orange parts.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "5 fifths make 1 whole. Ring the full bar.",
+   "So 3 + 4 = 7: 3/5 + 4/5 = 7/5 = 1 2/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5. 5 fifths make 1 whole.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "7/5 = 1 2/5",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2/7 + 4/7.",
+  "steps": [
+   "Draw a bar in 7 equal parts. Shade 2 sevenths in orange.",
+   "Shade 4 sevenths more in green, next to the orange parts.",
+   "The parts are all sevenths. Add the numerators. The denominator stays 7.",
+   "So 2 + 4 = 6: 2/7 + 4/7 = 6/7."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "6/7"
+ },
+ "ido-1": {
+  "goal": "We find: 4/8 + 1/8 + 2/8.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 4 eighths in orange.",
+   "Shade 1 eighth more in green and 2 eighths more in purple, next to the orange parts.",
+   "The parts are all eighths. Add the numerators. The denominator stays 8.",
+   "So 4 + 1 + 2 = 7: 4/8 + 1/8 + 2/8 = 7/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7/8"
+ },
+ "wedo-1": {
+  "goal": "We find: 2/5 + 4/5.",
+  "steps": [
+   "Draw 2 bars, each in 5 equal parts. Shade 2 fifths in orange.",
+   "Shade 4 fifths more in green, next to the orange parts.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "5 fifths make 1 whole. Ring the full bar.",
+   "So 2 + 4 = 6: 2/5 + 4/5 = 6/5 = 1 1/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5. 5 fifths make 1 whole.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5.",
+   "5 fifths make 1 whole."
+  ],
+  "answer": "6/5 = 1 1/5"
+ },
+ "youdo-0": {
+  "goal": "We find: 1/5 + 2/5.",
+  "steps": [
+   "Draw a bar in 5 equal parts. Shade 1 fifth in orange.",
+   "Shade 2 fifths more in green, next to the orange part.",
+   "The parts are all fifths. Add the numerators. The denominator stays 5.",
+   "So 1 + 2 = 3: 1/5 + 2/5 = 3/5."
+  ],
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
+  "say": [
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
+  ],
+  "answer": "3/5"
+ },
+ "youdo-1": {
+  "goal": "We find: 3/8 + 3/8.",
+  "steps": [
+   "Draw a bar in 8 equal parts. Shade 3 eighths in orange.",
+   "Shade 3 eighths more in green, next to the orange parts.",
+   "The parts are all eighths. Add the numerators. The denominator stays 8.",
+   "So 3 + 3 = 6: 3/8 + 3/8 = 6/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "6/8"
+ },
+ "youdo-3": {
+  "goal": "We find: 4/11 + 4/11 + 6/11.",
+  "steps": [
+   "Draw 2 bars, each in 11 equal parts. Shade 4 elevenths in orange.",
+   "Shade 4 elevenths more in green and 6 elevenths more in purple, next to the orange parts.",
+   "The parts are all elevenths. Add the numerators. The denominator stays 11.",
+   "11 elevenths make 1 whole. Ring the full bar.",
+   "So 4 + 4 + 6 = 14: 4/11 + 4/11 + 6/11 = 14/11 = 1 3/11."
+  ],
+  "why": "The parts are all elevenths. We count them, and the denominator stays 11. 11 elevenths make 1 whole.",
+  "say": [
+   "Elevenths stay elevenths.",
+   "I add the numerators.",
+   "The denominator stays 11.",
+   "11 elevenths make 1 whole."
+  ],
+  "answer": "14/11 = 1 3/11"
+ },
+ "youdo-6": {
+  "goal": "We find: how far they walk altogether.",
+  "steps": [
+   "Draw 2 bars, each in 8 equal parts. Shade 5 eighths in orange.",
+   "Shade 7 eighths more in green and 3 eighths more in purple, next to the orange parts.",
+   "The parts are all eighths. Add the numerators. The denominator stays 8.",
+   "8 eighths make 1 whole. Ring the full bar.",
+   "So 5 + 7 + 3 = 15: 5/8 + 7/8 + 3/8 = 15/8 = 1 7/8. They walk 1 7/8 km."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8. 8 eighths make 1 whole.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "15/8 km = 1 7/8 km"
+ },
+ "warm-2": {
+  "goal": "We find: 475 + 238.",
+  "steps": [
+   "Write 475 and 238 in a chart, ones under ones.",
+   "Ones: 5 + 8 = 13. Write 3, exchange 10 ones for 1 ten.",
+   "Tens: 7 + 3 + the exchanged 1 = 11. Write 1, exchange 1 hundred.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 475 + 238 = 713."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "475 + 238 = 713."
+  ],
+  "answer": "475 + 238 = 713."
+ },
+ "warm-3": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "Put a paper corner in each corner of the rectangle.",
+   "Count the corners where it fits.",
+   "So it fits 4 times. A rectangle has 4 right angles."
+  ],
+  "why": "Every corner of a rectangle is a square corner.",
+  "say": [
+   "Check every corner.",
+   "The paper corner fits 4 times.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "4 right angles."
+ }
+}

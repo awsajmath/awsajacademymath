@@ -1,0 +1,257 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "Find the shape with 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the shape with 4 same sides is the square. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "I circle the square."
+  ],
+  "answer": "The shape with 4 sides, all the same length, is the square."
+ },
+ "warm-3": {
+  "goal": "We find: 7 + 2 = ?",
+  "steps": [
+   "Count the red counters: 7.",
+   "Keep counting the blue: 8, 9.",
+   "So 7 + 2 = 9."
+  ],
+  "why": "7 and 2 more make 9.",
+  "say": [
+   "7 and 2 more.",
+   "I count them all.",
+   "7 + 2 = 9."
+  ],
+  "answer": "7 + 2 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 dots."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 6 dots."
+  ],
+  "answer": "There are 6 dots."
+ },
+ "warm-2": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The cup side is up.",
+   "So circle the cup. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The cup is lighter."
+  ],
+  "answer": "The cup is lighter."
+ },
+ "exit-0": {
+  "goal": "We find: the number sentence for the groups in the picture.",
+  "steps": [
+   "There are 3 plates. Each plate has 2.",
+   "Write one 2 for each plate: 2 + 2 + 2.",
+   "Count in 2s: 2, 4, 6.",
+   "So 2 + 2 + 2 = 6."
+  ],
+  "why": "Each 2 is one plate, so counting in 2s adds all the plates.",
+  "say": [
+   "One 2 for each plate.",
+   "3 groups of 2.",
+   "Count in 2s: 2, 4, 6."
+  ],
+  "answer": "2 + 2 + 2 = 6",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many fingers on 4 hands.",
+  "steps": [
+   "There are 4 hands. Each hand has 5 fingers.",
+   "Draw a number line from 0. Make 4 jumps of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 5 + 5 + 5 + 5 = 20 fingers."
+  ],
+  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "say": [
+   "One 5 for each group.",
+   "I count in 5s.",
+   "4 groups of 5 is 20."
+  ],
+  "answer": "5 + 5 + 5 + 5 = 20 fingers"
+ },
+ "ido-0": {
+  "goal": "We find: how many groups of 2, and 2 + 2 + 2.",
+  "steps": [
+   "There are 3 groups. Each group has 2.",
+   "Draw a number line from 0. Make 3 jumps of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "So 3 groups of 2. 2 + 2 + 2 = 6."
+  ],
+  "why": "Each 2 is one group, so counting in 2s adds all the groups.",
+  "say": [
+   "One 2 for each plate.",
+   "3 groups of 2.",
+   "2 + 2 + 2 = 6."
+  ],
+  "answer": "3 groups of 2; 6"
+ },
+ "ido-1": {
+  "goal": "We find: 5 + 5 + 5 + 5 = .",
+  "steps": [
+   "There are 4 groups of 5.",
+   "Draw a number line from 0. Make 4 jumps of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 5 + 5 + 5 + 5 = 20."
+  ],
+  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "say": [
+   "One 5 for each group.",
+   "I count in 5s.",
+   "4 groups of 5 is 20."
+  ],
+  "answer": "5 + 5 + 5 + 5 = 20"
+ },
+ "wedo-0": {
+  "goal": "We find: 10 + 10 + 10 = .",
+  "steps": [
+   "Each rod is 10. There are 3 rods.",
+   "Draw a number line from 0. Make 3 jumps of 10.",
+   "Count in 10s: 10, 20, 30.",
+   "So 10 + 10 + 10 = 30."
+  ],
+  "why": "Each 10 is one group, so counting in 10s adds all the groups.",
+  "say": [
+   "One 10 for each group.",
+   "I count in 10s.",
+   "3 groups of 10 is 30."
+  ],
+  "answer": "10 + 10 + 10 = 30"
+ },
+ "wedo-2": {
+  "goal": "We find: 2 + 2 + 2 + 2 + 2 = .",
+  "steps": [
+   "There are 5 groups of 2.",
+   "Draw a number line from 0. Make 5 jumps of 2.",
+   "Count in 2s: 2, 4, 6, 8, 10.",
+   "So 2 + 2 + 2 + 2 + 2 = 10."
+  ],
+  "why": "Each 2 is one group, so counting in 2s adds all the groups.",
+  "say": [
+   "One 2 for each group.",
+   "I count in 2s.",
+   "5 groups of 2 is 10."
+  ],
+  "answer": "2 + 2 + 2 + 2 + 2 = 10"
+ },
+ "youdo-0": {
+  "goal": "We find: 2 + 2 + 2 + 2 = .",
+  "steps": [
+   "There are 4 groups of 2.",
+   "Draw a number line from 0. Make 4 jumps of 2.",
+   "Count in 2s: 2, 4, 6, 8.",
+   "So 2 + 2 + 2 + 2 = 8."
+  ],
+  "why": "Each 2 is one group, so counting in 2s adds all the groups.",
+  "say": [
+   "One 2 for each group.",
+   "I count in 2s.",
+   "4 groups of 2 is 8."
+  ],
+  "answer": "2 + 2 + 2 + 2 = 8"
+ },
+ "youdo-1": {
+  "goal": "We find: 5 + 5 = .",
+  "steps": [
+   "There are 2 groups of 5.",
+   "Draw a number line from 0. Make 2 jumps of 5.",
+   "Count in 5s: 5, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "Each 5 is one group, so counting in 5s adds all the groups.",
+  "say": [
+   "One 5 for each group.",
+   "I count in 5s.",
+   "2 groups of 5 is 10."
+  ],
+  "answer": "5 + 5 = 10"
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups, and how many in each.",
+  "steps": [
+   "Count the plates: 3. There are 3 groups.",
+   "Count on 1 plate: 3. Each group has 3.",
+   "So 3 groups of 3."
+  ],
+  "why": "We count the groups first, then how many are in 1 group.",
+  "say": [
+   "I count the plates.",
+   "Then I count one plate.",
+   "3 groups of 3."
+  ],
+  "answer": "3 groups of 3",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 10 + 10 + 10 + 10 = .",
+  "steps": [
+   "There are 4 groups of 10.",
+   "Draw a number line from 0. Make 4 jumps of 10.",
+   "Count in 10s: 10, 20, 30, 40.",
+   "So 10 + 10 + 10 + 10 = 40."
+  ],
+  "why": "Each 10 is one group, so counting in 10s adds all the groups.",
+  "say": [
+   "One 10 for each group.",
+   "I count in 10s.",
+   "4 groups of 10 is 40."
+  ],
+  "answer": "10 + 10 + 10 + 10 = 40"
+ },
+ "youdo-4": {
+  "goal": "We find: the number sentence for the groups in the picture.",
+  "steps": [
+   "There are 3 plates. Each plate has 5.",
+   "Write one 5 for each plate: 5 + 5 + 5.",
+   "Count in 5s: 5, 10, 15.",
+   "So 5 + 5 + 5 = 15."
+  ],
+  "why": "Each 5 is one plate, so counting in 5s adds all the plates.",
+  "say": [
+   "One 5 for each plate.",
+   "3 groups of 5.",
+   "Count in 5s: 5, 10, 15."
+  ],
+  "answer": "5 + 5 + 5 = 15",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how many in all in 7 groups of 5.",
+  "steps": [
+   "There are 7 equal groups. Each group has 5.",
+   "Draw a number line from 0. Make 7 jumps of 5.",
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "So 7 groups of 5 is 35 in all."
+  ],
+  "why": "Each jump of 5 is one group, so 7 jumps count all 7 groups.",
+  "say": [
+   "1 hand for each group.",
+   "I count in 5s.",
+   "7 groups of 5 is 35."
+  ],
+  "answer": "35 in all"
+ }
+}

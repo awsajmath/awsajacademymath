@@ -132,7 +132,7 @@ L = dict(
              work=choices(["A", "B", "C", "D"]), a="A (cylinder) and C (cone)"),
         dict(stars=2, prompt="How have the shapes been sorted? Circle the rule.", svg=mh(shoops([None], [["cylinder", "sphere", "cone"]], w=320, h=200, write=False), 40),
              work=choices(["curved surface", "8 vertices", "6 faces"]), a="curved surface"),
-        dict(stars=2, wide=True, prompt="Kay sorted these. Is Kay right?",
+        dict(stars=2, wide=True, prompt="Khawla sorted these. Is Khawla right?",
              svg=mh(shoops(["rolls", "does not roll"], [["sphere", "cylinder", "cube"], ["pyramid", "cuboid"]], w=270, h=190, size=64, write=False), 42),
              work=yes_no() + frame(f'The {GAP} is in the wrong group.'), a="No. The cube does not roll."),
         dict(stars=2, prompt="Which group does this prism go in? Circle it.", svg=vsolid("prism", 150, "teal"),
@@ -140,7 +140,7 @@ L = dict(
         dict(stars=3, wide=True, prompt="Make your own rule. Write the labels. Sort.",
              svg=sortpic(["cube", "pyramid", "sphere", "prism", "tetra", "cuboid"], [None, None]),
              a="e.g. has a triangle face: B, D, E · no triangle face: A, C, F (or curved surface: C · no curved surface: A, B, D, E, F)"),
-        dict(wide=True, stars=3, prompt="Tiny asks: “Why are the cube and the cuboid always in the same group?” Complete.",
+        dict(wide=True, stars=3, prompt="Khadija asks: “Why are the cube and the cuboid always in the same group?” Complete.",
              svg=vsolids(["cube", "cuboid"], 110, ["yellow", "blue"], letters=False, names=True),
              work=frame(f'They both have {BOX} faces.') + frame(f'They both have {BOX} vertices.'), a="They both have 6 faces and 8 vertices (and 12 edges)."),
     ],
@@ -171,7 +171,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A places a shape in a hoop, partner B says the rule with the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>The pyramid in 6 or more vertices:</b> “Count: 4 at the bottom and 1 at the top. 5.”</li><li><b>Cube and cuboid in different groups:</b> “Count the faces of both: 6.”</li><li><b>The cube rolls (like a dice):</b> “It tips over. No curved surface, so it does not roll.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real shapes and 2 hoops on every table. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: odd one out and the curved surface sort, said with the stem. Leave the vertex sort, “make your own rule” and Tiny until one-rule sorting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: odd one out and the curved surface sort, said with the stem. Leave the vertex sort, “make your own rule” and Khadija until one-rule sorting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cube, cuboid, sphere: the sphere is the odd one out, the only one with a curved surface. Shows: sorts by a property and says why.</li><li>The cylinder rolls. Shows: links rolling to a curved surface.</li></ul>
 <h4>Show call</h4><p>Show a cube, a sphere and a cylinder. “Sort these into curved surface and no curved surface. Which is the odd one out, and why?” (The cube: the only one with no curved surface.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -263,7 +263,7 @@ for p, g in zip(L["youdo"], [
         point="★★ Read a sort: all 3 have a curved surface.", tell="“The rule must fit every shape.”",
         ell="Read the 3 rules aloud.", tier2="Test each rule on one shape at a time.",
         watch="Circling 6 faces. Response: “Does a sphere have 6 faces?”"),
-    _gd(intro="In this problem we check Kay's sort.", steps=["Read the labels.", "Test each shape: does it roll?", "Find the shape in the wrong group."],
+    _gd(intro="In this problem we check Khawla's sort.", steps=["Read the labels.", "Test each shape: does it roll?", "Find the shape in the wrong group."],
         tools=[T3("sphere", "cylinder", "cube", "pyramid", "cuboid")],
         point="★★ The cube does not roll: no curved surface.", tell="“Check every shape, even the ones that look right.”",
         ell="Frame: “The ___ is in the wrong group.”", tier2="Roll real shapes on a tray.",
@@ -345,7 +345,7 @@ add_support(L, {
           [SH3(["cylinder", "cube", "cone", "square pyramid"], show=["faces"])]),
         S(["Hold the 3 shapes: cylinder, sphere, cone.", "What is the same? They all roll.", "They all have a curved surface."], ["Write what each one has under it."], "“They all have a curved surface.”",
           [SH3(["cylinder", "sphere", "cone"])]),
-        S(["Put out the shapes in Kay's groups.", "Push each one: does it roll?", "The cube does not roll: it is in the wrong group."], ["Write rolls or does not roll under each.", "Find the one in the wrong hoop."],
+        S(["Put out the shapes in Khawla's groups.", "Push each one: does it roll?", "The cube does not roll: it is in the wrong group."], ["Write rolls or does not roll under each.", "Find the one in the wrong hoop."],
           "“Test each shape with the rule.”", [SH3(["sphere", "cylinder", "cube", "square pyramid", "cuboid"])]),
         S(["Hold a triangular prism (a tent shape).", "Put a dot on each vertex: 3 at the front, 3 at the back: 6."], ["Draw the prism. Dot each vertex."], "“6 vertices: 6 or more.”",
           [SH3("triangular prism", show=["vertices"])]),
@@ -487,7 +487,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the sphere', tool={'k': 'shapes3d', 'shapes': ['cube', 'sphere']}),
         dict(mode='point', prompt='Point to the shapes with a curved surface.', correct_when='Points to A (cylinder) and C (cone)', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'cube', 'cone', 'square pyramid']}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['curved surface', '8 vertices', '6 faces'], answer='curved surface', correct_when='Points to or taps curved surface: curved surface', tool={'k': 'shapes3d', 'shapes': ['cylinder', 'sphere', 'cone']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The cube does not roll.', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cylinder', 'cube', 'square pyramid', 'cuboid']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khawla right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The cube does not roll.', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cylinder', 'cube', 'square pyramid', 'cuboid']}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['fewer than 6 vertices', '6 or more vertices'], answer='6 or more vertices', correct_when='Points to or taps 6 or more vertices: 6 or more vertices (a triangular prism has 6)', tool={'k': 'shapes3d', 'shapes': ['triangular prism']}),
         dict(mode='say', prompt='Sort them, then tell me your rule.', frame='I sorted by ___.', correct_when='Says a rule that fits: e.g. has a triangle face: B, D, E · no triangle face: A, C, F (or curved surface: C · ...', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'sphere', 'triangular prism', 'triangular pyramid', 'cuboid']}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'They both have ___ faces.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'They both have ___ vertices.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says 6, 8 and 12 (or holds up the cards): They both have 6 faces and 8 vertices (and 12 edges).', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid']}),

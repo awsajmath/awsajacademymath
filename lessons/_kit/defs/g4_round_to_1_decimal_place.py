@@ -60,7 +60,7 @@ L = dict(
     wedo=[
         dict(prompt="Round 5.63 to 1 decimal place.", svg=rl(5.6, 5.63), work=fr("{B}"), a="5.6"),
         dict(prompt="Round 3.75 to 1 decimal place.", svg=rl(3.7, 3.75), work=fr("{B}"), a="3.8"),
-        dict(prompt="Tiny says: “34.04 rounds to 34 to 1 decimal place.” Circle True or False. Explain.", work=TF + fr("34.04: {B}"),
+        dict(prompt="Luay says: “34.04 rounds to 34 to 1 decimal place.” Circle True or False. Explain.", work=TF + fr("34.04: {B}"),
              a="False. 1 decimal place keeps a tenths digit: 34.0."),
         dict(prompt="Round 10.65 to 1 decimal place. Circle it.", work=mc(["10.6", "10.7", "11"]), a="b) 10.7 (halfway rounds up)"),
     ],
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=2, prompt="A bottle holds 1.68 L. Round it to 1 decimal place.", work=fr("{B} L"), a="1.7 L"),
         dict(stars=3, prompt="A number has 2 decimal places. It rounds to 4.3. Find the smallest and the largest number it can be.",
              work=frs("smallest: {B}", "largest: {B}"), a="4.25 and 4.34"),
-        dict(stars=3, prompt="Max says: “9.96 rounds to 9.10.” Circle True or False. Explain.", work=TF + fr("9.96: {B}"),
+        dict(stars=3, prompt="Majid says: “9.96 rounds to 9.10.” Circle True or False. Explain.", work=TF + fr("9.96: {B}"),
              a="False. 9.96 is between 9.90 and 10.00, after halfway: 10.0."),
     ],
     exit=[
@@ -81,6 +81,15 @@ L = dict(
         dict(wide=True, prompt="Round 8.45 to 1 decimal place.", work=fr("8.45: {B}"), a="8.5"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Round 5.43 to 1 decimal place.", svg=rl(5.4, 5.43), work=fr("{B}"), a="5.4"),
+    dict(stars=1, extra=True, prompt="Round 7.86 to 1 decimal place.", svg=rl(7.8, 7.86), work=fr("{B}"), a="7.9"),
+    dict(stars=2, extra=True, prompt="Hamad's bag of rice weighs 2.35 kg. Round it to 1 decimal place.", work=fr("{B} kg"), a="2.4 kg (halfway rounds up)"),
+    dict(stars=2, extra=True, prompt="Circle all the numbers that round to 6.2.", work=mc(["6.15", "6.24", "6.25", "6.19"]), a="a) 6.15, b) 6.24 and d) 6.19"),
+    dict(stars=3, extra=True, prompt="A number has 2 decimal places. It rounds to 8.0. Find the smallest and the largest number it can be.",
+         work=frs("smallest: {B}", "largest: {B}"), a="7.95 and 8.04"),
+]
 L["student_intro"] = "In this lesson we will round a number to 1 decimal place. We find the closest tenth."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line for box 2, the column method for box 3 and a decimal grid for box 4.")
 
@@ -103,7 +112,7 @@ L["guide"] = guide(
            "Then the rule: hundredths 0 to 4 round down, 5 to 9 round up.", "Cross a whole: 6.95 rounds to 7.0."],
     ido_watch=["<b>Rounds to a whole number:</b> “1 decimal place: the answer has 1 digit after the point.”", "<b>Unsure at 6.95:</b> “Halfway rounds up: 7.0.”"],
     talk="Partner A says the 2 tenths and halfway. Partner B says the stem.",
-    wedo_watch=["<b>Agrees with Tiny (34):</b> “How many decimal places does 34 have? We need 1.”", "<b>Circles 11:</b> “That is the nearest whole number.”"],
+    wedo_watch=["<b>Agrees with Luay (34):</b> “How many decimal places does 34 have? We need 1.”", "<b>Circles 11:</b> “That is the nearest whole number.”"],
     stuck="Give a number line strip with the 2 tenths and halfway already marked.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: 2 tenths, halfway, closer, 1 decimal place. Leave the smallest and largest problem (★★★) until rounding is secure.",
@@ -144,7 +153,7 @@ attach(L, {
           "Count the hundredths.", "Writing 6. Response: “1 decimal place.”", tools=[NL(5.6, 5.63)]),
         N("In this problem we round a halfway number.", "3.75 is exactly halfway: round up to 3.8.", ["3.70 and 3.80.", "Halfway.", "Round up: 3.8."],
           "Frame: “At halfway we round up.”", "Point to the dashed mark.", "Writing 3.7. Response: “What do we do at halfway?”", tools=[NL(3.7, 3.75)]),
-        N("In this problem we test Tiny's answer.", "34.04 is between 34.00 and 34.10, closer to 34.0. To 1 decimal place we write 34.0, not 34.",
+        N("In this problem we test Luay's answer.", "34.04 is between 34.00 and 34.10, closer to 34.0. To 1 decimal place we write 34.0, not 34.",
           ["34.00 and 34.10.", "Closer to 34.0.", "Circle False."], "Frame: “1 decimal place means ___.”", "Place value chart: show the tenths column.",
           "Circling True. Response: “How many digits after the point?”", tools=[PVC(34.04)]),
         N("In this problem we choose the rounded number.", "10.65 is halfway between 10.60 and 10.70: round up to 10.7.", ["10.60 and 10.70.", "Halfway.", "Circle b)."],
@@ -171,9 +180,24 @@ attach(L, {
           ["Halfway below 4.3: 4.25.", "Largest before 4.35: 4.34."], "Frame: “The smallest is ___. The largest is ___.”", "Number line 4.20 to 4.40.",
           "Writing 4.35. Response: “4.35 rounds up to 4.4.”", tell="“Use both halfway points.”",
           tools=[{"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4]}], reveals="Reasons with halfway points."),
-        N("In this problem we test Max's answer.", "9.96 is between 9.90 and 10.00, after halfway (9.95): 10.0. 9.10 is smaller than 9.96.",
-          ["9.90 and 10.00.", "After halfway.", "10.0. Circle False."], "Frame: “Max is wrong because ___.”", "Number line 9.90 to 10.00.",
+        N("In this problem we test Majid's answer.", "9.96 is between 9.90 and 10.00, after halfway (9.95): 10.0. 9.10 is smaller than 9.96.",
+          ["9.90 and 10.00.", "After halfway.", "10.0. Circle False."], "Frame: “Majid is wrong because ___.”", "Number line 9.90 to 10.00.",
           "Circling True. Response: “What comes after 9.9?”", tell="“What comes after 9.9?”", tools=[NL(9.9, 9.96)]),
+        N("In this problem we round 5.43.", "5.43 is before halfway (5.45): 5.4.", ["5.40 and 5.50.", "Before halfway.", "5.4."], "Frame: “5.43 rounds to ___.”",
+          "Count the hundredths.", "Writing 5. Response: “1 decimal place.”", tell="“Find halfway first.”", tools=[NL(5.4, 5.43)]),
+        N("In this problem we round 7.86.", "7.86 is after halfway (7.85): 7.9.", ["7.80 and 7.90.", "After halfway.", "7.9."], "Frame: “7.86 rounds to ___.”",
+          "Count the hundredths.", "Writing 7.8. Response: “Which end is closer?”", tell="“Which tenth is closer?”", tools=[NL(7.8, 7.86)]),
+        N("In this problem we round a mass.", "★★ 2.35 kg is exactly halfway between 2.30 and 2.40. Halfway rounds up: 2.4 kg.", ["2.30 and 2.40.", "Halfway: round up.", "2.4 kg."],
+          "Frame: “2.35 kg is about ___ kg.”", "Number line 2.30 to 2.40.", "Writing 2.3 kg. Response: “What do we do at halfway?”", tell="“At halfway we round up.”",
+          tools=[NL(2.3, 2.35)]),
+        N("In this problem we circle all that round to 6.2.", "★★ 6.15 is halfway: up to 6.2. 6.24 and 6.19 are closer to 6.2. 6.25 rounds up to 6.3.",
+          ["Test each number.", "Find its 2 tenths and halfway.", "Circle 6.15, 6.24 and 6.19."], "Frame: “___ rounds to 6.2.”",
+          "Number line 6.10 to 6.30.", "Circling 6.25. Response: “Halfway rounds up: 6.3.”", tell="“Test every number.”",
+          tools=[{"k": "numberline", "from": 6.1, "to": 6.3, "step": 0.01, "decimals": 2, "labels": [6.1, 6.15, 6.2, 6.25, 6.3]}]),
+        N("In this problem we find the smallest and largest.", "★★★ From 7.95 (halfway, rounds up) to 8.04 round to 8.0. 8.05 would round to 8.1.",
+          ["Halfway below 8.0: 7.95.", "Largest before 8.05: 8.04."], "Frame: “The smallest is ___. The largest is ___.”", "Number line 7.90 to 8.10.",
+          "Writing 8.05, or 8.00 as the smallest. Response: “8.05 rounds up to 8.1. Which numbers below 8 round up to 8.0?”", tell="“Use both halfway points.”",
+          tools=[{"k": "numberline", "from": 7.9, "to": 8.1, "step": 0.01, "decimals": 2, "labels": [7.9, 7.95, 8.0, 8.05, 8.1]}], reveals="Reasons with halfway points across a whole number."),
     ],
     "exit": [
         N("In this problem we round 6.51.", "6.51 is before halfway (6.55): 6.5.", ["6.50 and 6.60.", "6.5."], "Read the question aloud.",
@@ -263,6 +287,15 @@ _sup(L["youdo"][6], [{"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "
      ["1. Lay a strip from 4.20 to 4.40 in hundredths.", "2. Put counters on the 2 halfway points: 4.25 and 4.35.", "3. 4.25 rounds up to 4.3; 4.35 rounds up to 4.4, so stop at 4.34."],
      ["1. Shade from 4.25 to 4.34.", "2. The ends are the smallest and largest."], "“Halfway below 4.3 rounds up to 4.3. Halfway above 4.3 rounds up past it.”")
 RD(L["youdo"][7], 9.9, 9.96, "10.0")
+RD(L["youdo"][8], 5.4, 5.43, "5.4")
+RD(L["youdo"][9], 7.8, 7.86, "7.9")
+RD(L["youdo"][10], 2.3, 2.35, "2.4", " kg")
+_sup(L["youdo"][11], [{"k": "numberline", "from": 6.1, "to": 6.3, "step": 0.01, "decimals": 2, "labels": [6.1, 6.15, 6.2, 6.25, 6.3], "marks": [6.15, 6.24, 6.25, 6.19]}],
+     ["1. Lay a strip from 6.10 to 6.30. Mark 6.15 and 6.25: the edges of the 6.2 zone.", "2. Put a counter on each number. Is it from 6.15 up to before 6.25?"],
+     ["1. Shade from 6.15 to 6.24 on a number line.", "2. Circle the numbers in the shaded part: 6.15, 6.24, 6.19."], "“Every number from 6.15 to 6.24 rounds to 6.2.”")
+_sup(L["youdo"][12], [{"k": "numberline", "from": 7.9, "to": 8.1, "step": 0.01, "decimals": 2, "labels": [7.9, 7.95, 8.0, 8.05, 8.1], "marks": [7.95, 8.04]}],
+     ["1. Lay a strip from 7.90 to 8.10 in hundredths.", "2. Put counters on the 2 halfway points: 7.95 and 8.05.", "3. 7.95 rounds up to 8.0; 8.05 rounds up to 8.1, so stop at 8.04."],
+     ["1. Shade from 7.95 to 8.04.", "2. The ends are the smallest and largest."], "“Halfway below 8.0 rounds up to 8.0. Halfway above 8.0 rounds up past it.”")
 RD(L["exit"][0], 6.5, 6.51, "6.5")
 RD(L["exit"][1], 8.4, 8.45, "8.5")
 
@@ -325,6 +358,11 @@ _sb(L, {
         [{"k": "numberline", "from": 1.6, "to": 1.7, "step": 0.01, "decimals": 2, "labels": [1.6, 1.65, 1.7], "marks": [1.68]}, {"k": "zoomline", "n": "1.68", "from": "1.6", "to": "1.7", "levels": 2}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 1.68}],
         [{"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}, {"k": "zoomline", "n": "4.25", "from": "4.2", "to": "4.4", "levels": 2}, {"k": "pvchart", "digits": "4.25"}],
         [{"k": "numberline", "from": 9.9, "to": 10.0, "step": 0.01, "decimals": 2, "labels": [9.9, 9.95, 10.0], "marks": [9.96]}, {"k": "zoomline", "n": "9.96", "from": "9.9", "to": 10, "levels": 2}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 9.96}],
+        [{"k": "numberline", "from": 5.4, "to": 5.5, "step": 0.01, "decimals": 2, "labels": [5.4, 5.45, 5.5], "marks": [5.43]}, {"k": "zoomline", "n": "5.43", "from": 5, "to": 6, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 5.43}],
+        [{"k": "numberline", "from": 7.8, "to": 7.9, "step": 0.01, "decimals": 2, "labels": [7.8, 7.85, 7.9], "marks": [7.86]}, {"k": "zoomline", "n": "7.86", "from": 7, "to": 8, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 7.86}],
+        [{"k": "numberline", "from": 2.3, "to": 2.4, "step": 0.01, "decimals": 2, "labels": [2.3, 2.35, 2.4], "marks": [2.35]}, {"k": "zoomline", "n": "2.35", "from": 2, "to": 3, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 2.35}],
+        [{"k": "numberline", "from": 6.1, "to": 6.3, "step": 0.01, "decimals": 2, "labels": [6.1, 6.15, 6.2, 6.25, 6.3], "marks": [6.15, 6.24, 6.25, 6.19]}, {"k": "zoomline", "n": "6.15", "from": "6.1", "to": "6.3", "levels": 2}, {"k": "pvchart", "digits": "6.15"}],
+        [{"k": "numberline", "from": 7.9, "to": 8.1, "step": 0.01, "decimals": 2, "labels": [7.9, 7.95, 8.0, 8.05, 8.1], "marks": [7.95, 8.04]}, {"k": "zoomline", "n": "7.95", "from": "7.9", "to": "8.1", "levels": 2}, {"k": "pvchart", "digits": "7.95"}],
     ],
     "exit": [
         [{"k": "numberline", "from": 6.5, "to": 6.6, "step": 0.01, "decimals": 2, "labels": [6.5, 6.55, 6.6], "marks": [6.51]}, {"k": "zoomline", "n": "6.51", "from": 6, "to": 7, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 6.51}],
@@ -363,6 +401,11 @@ _sst(L, {
         ([{"k": "zoomline", "n": "1.68", "from": "1.6", "to": "1.7", "levels": 2}, {"k": "numberline", "from": 1.6, "to": 1.7, "step": 0.01, "decimals": 2, "labels": [1.6, 1.65, 1.7], "marks": [1.68]}], {"k": "numberline", "from": 1.6, "to": 1.7, "step": 0.01, "decimals": 2, "labels": [1.6, 1.65, 1.7], "marks": [1.68]}),
         ([{"k": "zoomline", "n": "4.25", "from": "4.2", "to": "4.4", "levels": 2}, {"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}], {"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}),
         ([{"k": "zoomline", "n": "9.96", "from": "9.9", "to": 10, "levels": 2}, {"k": "numberline", "from": 9.9, "to": 10.0, "step": 0.01, "decimals": 2, "labels": [9.9, 9.95, 10.0], "marks": [9.96]}], {"k": "numberline", "from": 9.9, "to": 10.0, "step": 0.01, "decimals": 2, "labels": [9.9, 9.95, 10.0], "marks": [9.96]}),
+        ([{"k": "zoomline", "n": "5.43", "from": 5, "to": 6, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 5.4, "to": 5.5, "step": 0.01, "decimals": 2, "labels": [5.4, 5.45, 5.5], "marks": [5.43]}], {"k": "numberline", "from": 5.4, "to": 5.5, "step": 0.01, "decimals": 2, "labels": [5.4, 5.45, 5.5], "marks": [5.43]}),
+        ([{"k": "zoomline", "n": "7.86", "from": 7, "to": 8, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 7.8, "to": 7.9, "step": 0.01, "decimals": 2, "labels": [7.8, 7.85, 7.9], "marks": [7.86]}], {"k": "numberline", "from": 7.8, "to": 7.9, "step": 0.01, "decimals": 2, "labels": [7.8, 7.85, 7.9], "marks": [7.86]}),
+        ([{"k": "zoomline", "n": "2.35", "from": 2, "to": 3, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 2.3, "to": 2.4, "step": 0.01, "decimals": 2, "labels": [2.3, 2.35, 2.4], "marks": [2.35]}], {"k": "numberline", "from": 2.3, "to": 2.4, "step": 0.01, "decimals": 2, "labels": [2.3, 2.35, 2.4], "marks": [2.35]}),
+        ([{"k": "zoomline", "n": "6.15", "from": "6.1", "to": "6.3", "levels": 2}, {"k": "numberline", "from": 6.1, "to": 6.3, "step": 0.01, "decimals": 2, "labels": [6.1, 6.15, 6.2, 6.25, 6.3], "marks": [6.15, 6.24, 6.25, 6.19]}], {"k": "numberline", "from": 6.1, "to": 6.3, "step": 0.01, "decimals": 2, "labels": [6.1, 6.15, 6.2, 6.25, 6.3], "marks": [6.15, 6.24, 6.25, 6.19]}),
+        ([{"k": "zoomline", "n": "7.95", "from": "7.9", "to": "8.1", "levels": 2}, {"k": "numberline", "from": 7.9, "to": 8.1, "step": 0.01, "decimals": 2, "labels": [7.9, 7.95, 8.0, 8.05, 8.1], "marks": [7.95, 8.04]}], {"k": "numberline", "from": 7.9, "to": 8.1, "step": 0.01, "decimals": 2, "labels": [7.9, 7.95, 8.0, 8.05, 8.1], "marks": [7.95, 8.04]}),
     ],
     "exit": [
         ([{"k": "zoomline", "n": "6.51", "from": 6, "to": 7, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 6.5, "to": 6.6, "step": 0.01, "decimals": 2, "labels": [6.5, 6.55, 6.6], "marks": [6.51]}], {"k": "numberline", "from": 6.5, "to": 6.6, "step": 0.01, "decimals": 2, "labels": [6.5, 6.55, 6.6], "marks": [6.51]}),

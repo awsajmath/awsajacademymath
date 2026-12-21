@@ -12,7 +12,7 @@
   "6cef58347e": "A *polygon* is closed / with straight sides. | I circle [A], [D] and [F].",
   "1963b28553": "*Regular* needs 2 tests: / sides and angles. | Sides equal: yes. / Angles equal: [no]. / It is [irregular].",
   "07ec7f41f2": "I count the *sides*. | [8] sides: / it is an [octagon].",
-  "4c56280da6": "*Regular* needs 2 tests: / sides and angles. | The angles are [not equal]. / It is [False].",
+  "4e85e1f8b1": "*Regular* needs 2 tests: / sides and angles. | The angles are [not equal]. / It is [False].",
   "054023f76e": "*Regular* means equal sides / and equal angles. | I circle [A], [C] and [E].",
   "1c51717281": "*Regular*: all sides / are 4 cm. | 6 × 4 = [24] cm.",
   "781d3a781e": "I count the *sides*. | [5] sides: / it is a [pentagon].",

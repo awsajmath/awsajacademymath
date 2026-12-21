@@ -1,0 +1,197 @@
+{
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9.",
+   "1 space is empty.",
+   "So there are 9 counters."
+  ],
+  "why": "A full frame is 10. 1 space is empty, so it is 1 less.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 9 counters."
+  ],
+  "answer": "There are 9 counters."
+ },
+ "warm-1": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top pencil goes further.",
+   "So circle the top pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The ends line up.",
+   "The longer pencil goes further."
+  ],
+  "answer": "The top pencil is longer."
+ },
+ "warm-3": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on the cubes from 40.",
+   "So 4 tens is 40. 2 more ones: 42."
+  ],
+  "why": "4 tens is 40. 2 more ones make 42.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 2 ones is 42."
+  ],
+  "answer": "4 tens and 2 ones is 42.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: the other part when the whole is 7 and one part is 5.",
+  "steps": [
+   "Point to the whole: 7. Point to the part: 5.",
+   "Start at 5. Count on to 7: 6, 7.",
+   "That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "5 and 2 make 7.",
+  "say": [
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "exit-1": {
+  "goal": "We find: the whole when the parts are 4 and 5.",
+  "steps": [
+   "Point to the parts: 4 and 5.",
+   "The whole is both parts together.",
+   "Start at 5. Count on 4: 6, 7, 8, 9.",
+   "So the whole is 9. Write 9 in the top circle."
+  ],
+  "why": "4 and 5 make 9, so the whole is 9.",
+  "say": [
+   "The parts are 4 and 5.",
+   "Put them together.",
+   "The whole is 9."
+  ],
+  "answer": "The whole is 9.",
+  "note": "The Exit key is empty in the lesson data; the answer (9) is worked out and agrees with the card's teaching point."
+ },
+ "wedo-1": {
+  "goal": "We find: how many cars there are in all.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 3 and 6.",
+   "Draw a Put together bar. The parts are 3 and 6. The whole is the ? box.",
+   "Add the parts: 3 + 6.",
+   "Start at 6. Count on 3.",
+   "So 3 + 6 = 9. There are 9 cars in all."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 9 − 6 = 3.",
+  "say": [
+   "The whole is missing.",
+   "3 + 6 = 9.",
+   "There are 9 cars in all."
+  ],
+  "answer": "3 + 6 = 9 cars."
+ },
+ "warm-2": {
+  "goal": "We decide: which number is bigger, 12 or 18.",
+  "steps": [
+   "Line up 12 dots and 18 dots, one under the other.",
+   "Match each dot with a partner.",
+   "6 of the 18 dots have no partner.",
+   "18 is more than 12.",
+   "So 18 is the bigger number. Circle 18."
+  ],
+  "why": "The row with dots left over has more, so 18 is bigger.",
+  "say": [
+   "Match each dot.",
+   "18 has dots left over.",
+   "18 is bigger than 12."
+  ],
+  "answer": "18 is bigger than 12. Circle 18."
+ },
+ "exit-0": {
+  "goal": "We find: 5 + 3.",
+  "steps": [
+   "The parts are 5 and 3.",
+   "Draw 5 red dots and 3 yellow dots.",
+   "Count the 5 red. Count on the 3 yellow: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "The whole is both parts together: 5 and 3 make 8.",
+  "say": [
+   "The parts are 5 and 3.",
+   "Count all the dots.",
+   "The whole is 8."
+  ],
+  "answer": "5 + 3 = 8.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many candies in all.",
+  "steps": [
+   "The parts are 6 and 1.",
+   "Draw 6 yellow dots and 1 green dot.",
+   "Count the 6 yellow. Count on the 1 green: 7.",
+   "So 6 + 1 = 7. There are 7 candies."
+  ],
+  "why": "The whole is both parts together: 6 and 1 make 7.",
+  "say": [
+   "The parts are 6 and 1.",
+   "Count all the dots.",
+   "The whole is 7."
+  ],
+  "answer": "6 + 1 = 7. There are 7 candies."
+ },
+ "youdo-2": {
+  "goal": "We find: 6 + 2.",
+  "steps": [
+   "The parts are 6 and 2.",
+   "Draw 6 red dots and 2 blue dots.",
+   "Count the 6 red. Count on the 2 blue: 7, 8.",
+   "So 6 + 2 = 8. Write 8 in the top circle."
+  ],
+  "why": "The whole is both parts together: 6 and 2 make 8.",
+  "say": [
+   "The parts are 6 and 2.",
+   "Count all the dots.",
+   "The whole is 8."
+  ],
+  "answer": "6 + 2 = 8. Write 8 in the top circle."
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars in all.",
+  "steps": [
+   "The parts are 1 and 8.",
+   "Draw 1 blue dot and 8 red dots.",
+   "Start at 1. Count on 8: 2, 3, 4, 5, 6, 7, 8, 9.",
+   "So 1 + 8 = 9. There are 9 cars."
+  ],
+  "why": "The whole is both parts together: 1 and 8 make 9.",
+  "say": [
+   "The parts are 1 and 8.",
+   "Count all the dots.",
+   "The whole is 9."
+  ],
+  "answer": "1 + 8 = 9. There are 9 cars."
+ },
+ "youdo-5": {
+  "goal": "We find: how many pets Rashid has.",
+  "steps": [
+   "The parts are 1 and 4.",
+   "Draw 1 red dot and 4 blue dots.",
+   "Count the 1 red. Count on the 4 blue: 2, 3, 4, 5.",
+   "So 1 + 4 = 5. Rashid has 5 pets."
+  ],
+  "why": "The whole is both parts together: 1 and 4 make 5.",
+  "say": [
+   "The parts are 1 and 4.",
+   "Count all the dots.",
+   "The whole is 5."
+  ],
+  "answer": "1 + 4 = 5. Rashid has 5 pets."
+ }
+}

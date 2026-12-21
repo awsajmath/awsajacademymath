@@ -1,0 +1,164 @@
+{
+ "ido-0": {
+  "goal": "We find: the amount in riyals and dirhams, then as a decimal.",
+  "steps": [
+   "Count the notes: QR 3.",
+   "Count the coins, the biggest first: 25, 35, 45 dh.",
+   "Write QR 3 and 45 dh.",
+   "The dirhams go after the point: 3.45.",
+   "So QR 3 and 45 dh = QR 3.45."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 45 dh is 0.45 of a riyal.",
+  "say": [
+   "Notes: QR 3.",
+   "Coins: 45 dh.",
+   "QR 3.45."
+  ],
+  "answer": "QR 3 and 45 dh = QR 3.45.",
+  "note": "The coins are only in the picture; the guide counts 25, 35, 45 dh."
+ },
+ "wedo-0": {
+  "goal": "We find: the amount as a decimal.",
+  "steps": [
+   "Count the notes: QR 10, QR 15.",
+   "Count the coins, the biggest first: they make 90 dh.",
+   "QR 15 and 90 dh. The dirhams go after the point.",
+   "So the amount is QR 15.90."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 90 dh is 0.90.",
+  "say": [
+   "Notes: QR 15.",
+   "Coins: 90 dh.",
+   "QR 15.90."
+  ],
+  "answer": "The amount is QR 15.90.",
+  "note": "The coins are only in the picture; the key gives QR 15.90."
+ },
+ "youdo-0": {
+  "goal": "We find: the amount as a decimal.",
+  "steps": [
+   "Count the notes: QR 5, QR 6.",
+   "Count the coins, the biggest first: they make 62 dh.",
+   "QR 6 and 62 dh. The dirhams go after the point.",
+   "So the amount is QR 6.62."
+  ],
+  "why": "Dirhams are hundredths of a riyal: 62 dh is 0.62.",
+  "say": [
+   "Notes: QR 6.",
+   "Coins: 62 dh.",
+   "QR 6.62."
+  ],
+  "answer": "The amount is QR 6.62.",
+  "note": "The coins are only in the picture; the key gives QR 6.62."
+ },
+ "youdo-5": {
+  "goal": "We find: notes and coins that show QR 6.46.",
+  "steps": [
+   "QR 6.46 is QR 6 and 46 dh.",
+   "Notes for QR 6: QR 5 and QR 1.",
+   "Coins for 46 dh: 25, 10, 10, 1. Count on: 25, 35, 45, 46.",
+   "So draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
+  ],
+  "why": "QR 5 + QR 1 = QR 6, and 25 + 10 + 10 + 1 = 46 dh.",
+  "say": [
+   "QR 6 and 46 dh.",
+   "Notes: QR 5, QR 1.",
+   "Coins make 46 dh."
+  ],
+  "answer": "Draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
+ },
+ "pre-0": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So 100 dirhams make QR 1."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "100 dirhams make QR 1."
+ },
+ "warm-1": {
+  "goal": "We find: 7 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 7 tenths = 0.7."
+  ],
+  "why": "7 tenths is 7 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "7 tenths is 0.7."
+  ],
+  "answer": "7 tenths = 0.7."
+ },
+ "pre-1": {
+  "goal": "We find: 45 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 45 hundredths is 4 tenths and 5 hundredths.",
+   "Write 4 in the tenths and 5 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 45 hundredths = 0.45."
+  ],
+  "why": "10 hundredths make 1 tenth, so 45 hundredths is 4 tenths and 5 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "4 tenths and 5 hundredths.",
+   "It is 0.45."
+  ],
+  "answer": "45 hundredths = 0.45."
+ },
+ "pre-2": {
+  "goal": "We find: 3 tenths and 2 hundredths as a decimal.",
+  "steps": [
+   "3 tenths: write 3 in the tenths column.",
+   "2 hundredths: write 2 in the hundredths column.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 3 tenths and 2 hundredths = 0.32."
+  ],
+  "why": "Tenths come first after the point, then hundredths.",
+  "say": [
+   "Tenths first after the point.",
+   "Then hundredths.",
+   "It is 0.32."
+  ],
+  "answer": "3 tenths and 2 hundredths = 0.32."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "warm-3": {
+  "goal": "We find: 345 rounded to the nearest 10.",
+  "steps": [
+   "345 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "345 is exactly halfway.",
+   "Halfway rounds up to 350.",
+   "So 345 rounds to 350."
+  ],
+  "why": "345 is exactly halfway between 340 and 350, and halfway rounds up.",
+  "say": [
+   "345 is between 340 and 350.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "345 rounds to 350."
+  ],
+  "answer": "345 rounds to 350."
+ }
+}

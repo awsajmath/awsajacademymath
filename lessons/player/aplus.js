@@ -20,7 +20,7 @@
    - Focus: a slide with several boxes focuses one box (tap it, or ◀ ▶): framed, the rest dimmed; a drag, a pinch or
      ⤢ lets go smoothly. The sheet moves freely (drag, two fingers with the pen, wheel, + −): a tap on a
      problem focuses it again; a drag past 8 px lets go exactly where the page is (no jump).
-   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides and sheet stay white.
+   - Looks: Light / Dark / Soft lavender and Slides (Keep white / Match the look) in More (looks.js, looks.css). The sheet stays white.
    - Two views, Slides | Sheet (Tim, 28 Nov): the Sheet is the interactive student sheet (sheet.html); the PDF is not a
      view any more: Print prints it and Lesson ▾ → Whole lesson → Open the PDF opens it. A lesson with only a sheet PDF
      shows its pages in the Sheet view (Magic answer is off there, with a note; Magic color fills pen shapes).
@@ -66,7 +66,7 @@
   };
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, DUR = RM ? 0 : 220;
   // HDR and BAR: the top and bottom bars' heights; the Coach layout (coach.js) changes them with A.frame()
-  let HDR = 64, BAR = 92; const RAIL = 76, CAMW = 80, PENW = 48, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
+  let HDR = 64, BAR = 92, PENW = 48; const RAIL = 76, CAMW = 80, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
   const PINNED = ['guide', 'support', 'contents'];
   const SLIDE_W = 1600, SLIDE_H = 900;
 
@@ -74,16 +74,19 @@
   const mq = matchMedia('(prefers-color-scheme: dark)');
   let themePref = LS.get('theme', 'auto'), dimSlides = LS.get('dim', false), themeT;
   const isDark = () => themePref === 'dark' || (themePref === 'auto' && mq.matches);
+  // the look (wave 3): Light / Dark / Soft lavender, chosen in More (looks.js owns the choice; this sets it early, no flash)
   function applyTheme(anim) {
     if (anim) { root.classList.add('theming'); clearTimeout(themeT); themeT = setTimeout(() => root.classList.remove('theming'), 320); }
     const d = isDark();
     root.dataset.theme = d ? 'dark' : 'light';
-    root.toggleAttribute('data-dim', d && dimSlides);
+    root.dataset.look = d ? 'dark' : themePref === 'lavender' ? 'lavender' : 'light';
+    root.dataset.slides = dimSlides ? 'match' : 'white';
+    root.removeAttribute('data-dim');
     root.dataset.tkTheme = d ? 'dark' : 'light';       // the kit tools (lessons/player/tk) follow the A+ theme
-    $$('[data-th]').forEach(x => x.classList.toggle('on', x.dataset.th === themePref));
   }
   applyTheme(false);
   if (mq.addEventListener) mq.addEventListener('change', () => { if (themePref === 'auto') applyTheme(true); });
+  addEventListener('awsaj:look', () => { themePref = LS.get('theme', 'light'); dimSlides = LS.get('dim', false); applyTheme(true); });
 
   // the catalogue's place of each tool (aplus_places.js, written by tools_catalog.py)
   if (!window.AWSAJ_TOOL_PLACES && DIR) { const s = document.createElement('script'); s.src = DIR + 'aplus_places.js'; document.head.appendChild(s); }
@@ -231,7 +234,9 @@
     const whereName = w => w.where === 'float' ? 'floating' : w.where === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)] || 'out';
 
     /* ================================================================ geometry: what is free for the problem */
-    const defW = () => (innerWidth <= 1500 ? Math.min(520, Math.max(360, innerWidth * 0.34)) : Math.min(640, Math.max(440, innerWidth * 0.3)));
+    // the one-top-bar layout (coach.js, 44a): a wider rail with words, the Guide narrower by as much, so the slide keeps its size (A.ly)
+    const LY = { shift: 0, deckW: null, extraR: 0 };
+    const defW = () => (innerWidth <= 1500 ? Math.min(520, Math.max(360, innerWidth * 0.34)) : Math.min(640, Math.max(440, innerWidth * 0.3))) - LY.shift;
     const maxW = () => Math.max(340, Math.min(innerWidth * 0.6, innerWidth - 560));
     // A+ on a kit tool grows its room with its writing (tool audit A8): its tab (the deck), band or split is z times bigger,
     // so the picture grows and still fits (tk.js fit keeps every picture inside its room)
@@ -251,7 +256,7 @@
     const twoSide = () => !!S.two && innerWidth - 560 >= 720;
     const twoW = () => Math.round(Math.min(innerWidth - 560, Math.max(720, S.width2 || openW() * 1.7)));
     const bodyW = () => (twoSide() ? twoW() : openW());
-    const deckW = () => (folded() ? RAIL : bodyW());
+    const deckW = () => (folded() ? RAIL : LY.deckW != null ? LY.deckW : bodyW());
     const mainR = () => ({ x: 0, y: HDR, w: innerWidth, h: innerHeight - HDR - BAR });
     const slideCells = () => view === 'slides' && !P.popOpen() && P.probs().length > 1;
     // the pen rail only: the old camera column at the left (boxes, + −, Focus, Page, Page up / down) is gone (Tim, 6 Dec:
@@ -280,7 +285,7 @@
     // free area in screen coordinates (the problem goes here), avoiding floating tool windows
     function freeRect(aspect) {
       const m = mainR(), b = curBox(), g = 14;
-      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + (b && b.e === 'right' ? b.w : 0) };
+      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + LY.extraR + (b && b.e === 'right' ? b.w : 0) };
       const F = { x: m.x + I.left + g, y: m.y + I.top + g, w: m.w - I.left - I.right - 2 * g, h: m.h - I.top - I.bottom - 2 * g };
       const O = Object.values(W).filter(w => w.where === 'float' && w.el.isConnected).map(w => w.el.getBoundingClientRect())
         .map(r => ({ x: r.left, y: r.top, w: r.width, h: r.height })).filter(o => o.w > 0 && inter(o, F));
@@ -363,7 +368,7 @@
       }
       if (af !== autoFold) { autoFold = af; render(); }
       deck.style.width = deckW() + 'px';
-      $('#apBody').style.width = bodyW() + 'px';
+      $('#apBody').style.width = (LY.deckW != null && !folded() ? LY.deckW : bodyW()) + 'px';
       const b = curBox();
       stHost.classList.toggle('on', !!b);
       ['top', 'bottom', 'left', 'right'].forEach(e => stHost.classList.toggle('e-' + e, !!b && b.e === e));
@@ -749,7 +754,7 @@
           s.innerHTML = card.innerHTML; card.replaceWith(s);
           s.querySelectorAll('.gstool').forEach(el => { try { P.bestFill(el); } catch (e) { } });
           s.querySelectorAll('.gtools').forEach(gt => { let list = []; try { list = JSON.parse(gt.dataset.tools || '[]'); } catch (e) { }
-            gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(cfg => { const t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+            gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(c0 => { const sw = window.AwsajPlayer && window.AwsajPlayer.toolSwap, cfg = sw ? sw(c0) : c0, t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
               if (t) b.onclick = () => openTool(cfg); else { b.disabled = true; b.title = 'Coming soon'; } gt.appendChild(b); }); });
         }
         box.appendChild(c);
@@ -1435,7 +1440,10 @@
       const m = curInk(), mg = m === 'color', R = P.penRange || { w: [2, 40], t: TR };
       if (mg) own = 'magic'; else if (m === 'pen' || m === 'hl') own = 'pen';
       if (flyOpen === 'magic' && !MG) flyOpen = null;
-      const rb = (i, t, on, at = '', inner = '') => `<button class="ap-ib ap-rb${on ? ' on' : ''}" type="button" ${at} title="${t}" aria-label="${t}">${inner || ic(i)}</button>`;
+      // each rail button carries its word (data-w) and the rail its group names: shown by the one-top-bar layout (coach.css, 44a)
+      const RW = { point: 'Pointer', pen: 'Pen', wand: 'Magic', board: 'Board', zin: 'In', zout: 'Out', undo: 'Undo', redo: 'Redo' };
+      const rb = (i, t, on, at = '', inner = '') => `<button class="ap-ib ap-rb${on ? ' on' : ''}" type="button" ${at} data-w="${RW[i] || ''}" title="${t}" aria-label="${t}">${inner || ic(i)}</button>`;
+      const rg = w => `<i class="ap-rg" aria-hidden="true">${w}</i>`;
       const sl = (k, lab, lo, hi, st) => `<label class="ap-sl"><span>${lab}</span><input type="range" data-sl="${k}" min="${lo}" max="${hi}" step="${st}" aria-label="${lab}"><output data-slo="${k}"></output></label>`;
       const penOn = m === 'pen' || m === 'hl' || (m === 'eraser' && own === 'pen'), mgOn = mg || (m === 'eraser' && own === 'magic');
       const pc = P.color(), mc = MG ? MG.color() : '#1E88E5';
@@ -1451,21 +1459,21 @@
           `<button class="ap-ib ap-tb red" type="button" data-pa="clear" data-clear title="Clear all: the ink and the Magic marks here go at once (Undo brings them back)" aria-label="Clear">${ic('trash')}<span>Clear</span></button></div>` +
           (isMg ? `<span class="hint">Tap part of a picture, a number, a box or a word to color it in.</span><button class="ap-lk" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span>Feedback on the magic pen</span></button>` : '');
       }
-      const html = rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
+      const html = rg('Pens') + rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
         rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
         (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
         // the Board (M21, Tim 11 Dec): a blank whiteboard over the stage, same pens (board.js)
         (window.AwsajBoard ? rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"') : '') +
-        '<hr>' + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
-        `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
-        '<hr>' + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
+        '<hr>' + rg('Zoom') + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
+        `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" data-w="Focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
+        '<hr>' + rg('Undo') + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
         // Slides | Sheet just above Full screen (Tim, 13 Dec: "move the pdf screen buttons to the left bar above the full screen");
         // the bottom bar's own #apViews stays, hidden, so simplebar.js and the keys still press it
         `<div class="ap-rviews" role="group" aria-label="View">` +
         `<button class="ap-ib${view === 'slides' ? ' on' : ''}" type="button" data-rv="slides" aria-pressed="${view === 'slides'}" title="Slides" aria-label="Slides">${ic('slides')}<span>Slides</span></button>` +
         `<button class="ap-ib${view === 'sheet' ? ' on' : ''}" type="button" data-rv="sheet" aria-pressed="${view === 'sheet'}" ${!hasHtmlSheet && !L.sheet ? 'disabled' : ''} title="PDF: the student sheet here in the player, with the same pens (S)" aria-label="PDF">${ic('sheet')}<span>PDF</span></button></div>` +
         // Full screen at the foot of the rail (Tim, 6 Dec: "at the bottom of the left railing"): the lesson in a new tab, full screen
-        `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
+        `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" data-w="Full screen" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
         `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
       if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
       penPop.querySelectorAll('[data-rk=pen], [data-rk=color]').forEach(b => b.classList.toggle('open', flyOpen === (b.dataset.rk === 'pen' ? 'pen' : 'magic')));
@@ -1547,8 +1555,7 @@
         const tk = window.AwsajTK;
         setDlg.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="Settings"><div class="sh-h"><h3>${ic('gear')}Settings</h3><span class="hint">Remembered on this device</span><button class="ap-ib" data-x aria-label="Close" title="Close (Esc)">${ic('x')}</button></div>
           <div class="cols"><div>
-            <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
-              ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
+            <div class="sec"><h4>Look</h4><p class="hint">Light, Dark or Soft lavender, and the slides in Dark: in <b>More</b> at the top right. Number Fluency follows it.</p></div>
             <div class="sec ap-sides"><h4>Sides</h4>${[['pen', 'Pens'], ['deck', 'Guide']].map(([k, n]) => `<div class="ap-sd-row"><b>${n}</b><div class="ap-seg" role="group" aria-label="${n}: left or right">${[['l', 'Left', 'pleft'], ['r', 'Right', 'pright']].map(([v, t, i]) => `<button type="button" data-side="${k}" data-sv="${v}" class="${SD[k] === v ? 'on' : ''}" aria-pressed="${SD[k] === v}">${ic(i)}<span>${t}</span></button>`).join('')}</div></div>`).join('')}
               <div class="ap-sd-row"><button type="button" class="ap-btn" data-act="swapsides">${ic('swap')}<span>Swap both</span></button><span class="hint">Slides and the PDF view both follow.</span></div></div>
             <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Always show the whole page', 'Off: the sheet opens on the whole page; tap a problem to zoom in to it.')}</div>
@@ -1566,13 +1573,11 @@
     }
     setDlg.addEventListener('click', e => {
       if (e.target === setDlg || e.target.closest('[data-x]')) return settings(false);
-      const t = e.target.closest('[data-th]'); if (t) { themePref = t.dataset.th; LS.set('theme', themePref); applyTheme(true); }
       const z = e.target.closest('[data-psz]'); if (z) { P.setSize(+z.dataset.psz); $$('[data-psz]').forEach(b => b.classList.toggle('on', b === z)); syncInk(); }
       const s = e.target.closest('[data-set]');
       if (s) {
         const on = s.getAttribute('aria-checked') !== 'true', k = s.dataset.set;
         s.setAttribute('aria-checked', on ? 'true' : 'false'); s.classList.toggle('on', on);
-        if (k === 'dim') { dimSlides = on; LS.set('dim', dimSlides); applyTheme(true); }
         if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(on); toast(on ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
         if (k === 'loadp' && window.AwsajTK) { window.AwsajTK.setLoadProblem(on); toast(on ? 'Tools open with this problem\'s numbers' : 'Tools open blank'); }
         if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }
@@ -1721,6 +1726,10 @@
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
     A.focusBox = i => { released = false; P.setPick(i); animNext = true; N.fit(); };      // focus box i (the old camera column's box buttons)
+    // the one-top-bar layout (coach.js): the rail's width, the Guide's default narrower by shift, a fixed Guide width and
+    // room kept free at the right of the slide (Both view); sheetEntry: the sheet's place of the problem in focus
+    A.ly = o => { if (o) { if ('penW' in o) PENW = o.penW; ['shift', 'deckW', 'extraR'].forEach(k => { if (k in o) LY[k] = o[k]; }); render(); layout(false); } return Object.assign({ penW: PENW, deckWNow: deckW(), leftW: leftW(), rightW: rightW() }, LY); };
+    A.sheetEntry = () => sheetEntry(P.currentProblem());
     A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools;
     // panels already open (none, normally): adopt them
     $$('body > .panel').forEach(adopt);

@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Multiply before you add.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "False. Multiply first: 4 × 5 = 20, then 6 + 20 = 26.",
     "mistake": "Agrees with 50: adds 6 + 4 first, then multiplies."

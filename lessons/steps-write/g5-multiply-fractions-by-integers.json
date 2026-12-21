@@ -1,0 +1,323 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: 9 twelfths in simplest form.",
+  "steps": [
+   "The biggest number that divides 9 and 12 is 3.",
+   "9 ÷ 3 = 3 and 12 ÷ 3 = 4.",
+   "So 9/12 = 3/4 in simplest form."
+  ],
+  "why": "Dividing top and bottom by the same number makes bigger parts, so the amount stays the same.",
+  "say": [
+   "Divide top and bottom by 3.",
+   "Same amount, bigger parts.",
+   "9 twelfths = 3 fourths."
+  ],
+  "answer": "9/12 = 3/4 (3 fourths)"
+ },
+ "warm-2": {
+  "goal": "We find: 3.45 + 1.2.",
+  "steps": [
+   "Write 3.45 over 1.2. Line up the decimal points.",
+   "1.2 is 1.20.",
+   "Hundredths: 5 + 0 = 5.",
+   "Tenths: 4 + 2 = 6.",
+   "Ones: 3 + 1 = 4.",
+   "So 3.45 + 1.2 = 4.65."
+  ],
+  "why": "Lining up the points puts each place under the same place, so we add like with like.",
+  "say": [
+   "Points under points.",
+   "Start with the smallest place.",
+   "Add each place.",
+   "3.45 + 1.2 = 4.65."
+  ],
+  "answer": "3.45 + 1.2 = 4.65."
+ },
+ "pre-1": {
+  "goal": "We find: 13/5 as a mixed number.",
+  "steps": [
+   "13 fifths: 5 fifths make 1 whole.",
+   "2 wholes use 10 fifths; 3 fifths are left.",
+   "So 13/5 = 2 3/5."
+  ],
+  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "say": [
+   "5 fifths make 1 whole.",
+   "2 wholes, 3 left.",
+   "13/5 = 2 3/5."
+  ],
+  "answer": "13/5 = 2 3/5."
+ },
+ "exit-0": {
+  "goal": "We find: 3/7 × 4 two ways.",
+  "steps": [
+   "3/7 × 4 means 4 groups of 3/7.",
+   "Count the sevenths: 3 × 4 = 12. That is 12/7.",
+   "7 sevenths make 1 whole. 12 sevenths is 1 full bar and 5 sevenths.",
+   "So 3/7 × 4 is 12/7 = 1 5/7."
+  ],
+  "why": "7 sevenths make 1 whole, so 12 sevenths is 1 whole and 5 sevenths.",
+  "say": [
+   "4 groups of 3 sevenths.",
+   "That is 12 sevenths.",
+   "12 sevenths is 1 5/7."
+  ],
+  "answer": "12/7 = 1 5/7.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-1": {
+  "goal": "We find: 1 3/4 × 3.",
+  "steps": [
+   "Partition 1 3/4 into 1 and 3/4.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 3/4 × 3. 3 × 3 = 9 fourths.",
+   "4 fourths make 1 whole. 9/4 = 2 1/4.",
+   "So 3 and 2 1/4 make 5 1/4."
+  ],
+  "why": "1 3/4 is 1 and 3/4, so we multiply each part and add.",
+  "say": [
+   "1 × 3 = 3.",
+   "9 fourths is 2 1/4.",
+   "Together: 5 1/4."
+  ],
+  "answer": "Wholes: 3. Fraction: 9/4 = 2 1/4. 1 3/4 × 3 is 5 1/4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2/5 × 4 two ways.",
+  "steps": [
+   "2/5 × 4 means 4 groups of 2/5.",
+   "Count the fifths: 2 × 4 = 8. That is 8/5.",
+   "5 fifths make 1 whole. 8 fifths is 1 full bar and 3 fifths.",
+   "So 2/5 × 4 is 8/5 = 1 3/5."
+  ],
+  "why": "5 fifths fill 1 bar, so 8 fifths is 1 whole and 3 fifths.",
+  "say": [
+   "4 groups of 2 fifths.",
+   "That is 8 fifths.",
+   "8 fifths is 1 3/5."
+  ],
+  "answer": "8/5 = 1 3/5."
+ },
+ "ido-1": {
+  "goal": "We find: 2 1/5 × 3.",
+  "steps": [
+   "Partition 2 1/5 into 2 and 1/5.",
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 1/5 × 3. 1 × 3 = 3 fifths.",
+   "So 6 and 3/5 make 6 3/5."
+  ],
+  "why": "2 1/5 is 2 and 1/5, so we multiply each part and add.",
+  "say": [
+   "2 × 3 = 6.",
+   "1/5 times 3 is 3/5.",
+   "Together: 6 3/5."
+  ],
+  "answer": "Wholes: 6. Fraction: 3/5. 2 1/5 × 3 is 6 3/5."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 1/6.",
+  "steps": [
+   "4 × 1/6 means 4 groups of 1/6.",
+   "Each group is 1 sixth. The parts are all sixths.",
+   "Count the sixths: 1 × 4 = 4.",
+   "The denominator stays 6.",
+   "So 4 × 1/6 is 4/6."
+  ],
+  "why": "We add 4 groups of the same sixths, so the denominator stays 6.",
+  "say": [
+   "4 groups of 1 sixths.",
+   "1 × 4 = 4.",
+   "That is 4 sixths."
+  ],
+  "answer": "4/6 (4 sixths)."
+ },
+ "wedo-0": {
+  "goal": "We find: 3/4 × 2 as a mixed number in simplest form.",
+  "steps": [
+   "3/4 × 2 means 2 groups of 3/4.",
+   "Count the fourths: 3 × 2 = 6. That is 6/4.",
+   "4 fourths make 1 whole. 6/4 = 1 2/4.",
+   "Simplify 2/4: divide 2 and 4 by 2. That is 1/2.",
+   "So 3/4 × 2 is 6/4 = 1 1/2."
+  ],
+  "why": "4 fourths make 1 whole, and 2/4 is the same amount as 1/2.",
+  "say": [
+   "2 groups of 3 fourths.",
+   "That is 6 fourths.",
+   "6 fourths is 1 2/4.",
+   "1 2/4 is 1 1/2."
+  ],
+  "answer": "6/4 = 1 2/4 = 1 1/2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 5/12 × 4 as a mixed number in simplest form.",
+  "steps": [
+   "5/12 × 4 means 4 groups of 5/12.",
+   "Count the twelfths: 5 × 4 = 20. That is 20/12.",
+   "12 twelfths make 1 whole. 20/12 = 1 8/12.",
+   "Simplify 8/12: divide 8 and 12 by 4. That is 2/3.",
+   "So 5/12 × 4 is 20/12 = 1 2/3."
+  ],
+  "why": "12 twelfths make 1 whole, and 8/12 is the same amount as 2/3.",
+  "say": [
+   "4 groups of 5 twelfths.",
+   "That is 20 twelfths.",
+   "20 twelfths is 1 8/12.",
+   "1 8/12 is 1 2/3."
+  ],
+  "answer": "20/12 = 1 8/12 = 1 2/3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 1 1/2 × 3.",
+  "steps": [
+   "Partition 1 1/2 into 1 and 1/2.",
+   "Multiply the wholes: 1 × 3 = 3.",
+   "Multiply the fraction: 1/2 × 3. 1 × 3 = 3 halves.",
+   "2 halves make 1 whole. 3/2 = 1 1/2.",
+   "So 3 and 1 1/2 make 4 1/2."
+  ],
+  "why": "1 1/2 is 1 and 1/2, so we multiply each part and add.",
+  "say": [
+   "1 × 3 = 3.",
+   "3 halves is 1 1/2.",
+   "Together: 4 1/2."
+  ],
+  "answer": "Wholes: 3. Fraction: 3/2 = 1 1/2. 1 1/2 × 3 is 4 1/2.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: 2/7 × 3.",
+  "steps": [
+   "2/7 × 3 means 3 groups of 2/7.",
+   "Each group is 2 sevenths. The parts are all sevenths.",
+   "Count the sevenths: 2 × 3 = 6.",
+   "The denominator stays 7.",
+   "So 2/7 × 3 is 6/7."
+  ],
+  "why": "We add 3 groups of the same sevenths, so the denominator stays 7.",
+  "say": [
+   "3 groups of 2 sevenths.",
+   "2 × 3 = 6.",
+   "That is 6 sevenths."
+  ],
+  "answer": "6/7 (6 sevenths).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 3/5 × 2 two ways.",
+  "steps": [
+   "3/5 × 2 means 2 groups of 3/5.",
+   "Count the fifths: 3 × 2 = 6. That is 6/5.",
+   "5 fifths make 1 whole. 6 fifths is 1 full bar and 1 fifth.",
+   "So 3/5 × 2 is 6/5 = 1 1/5."
+  ],
+  "why": "5 fifths make 1 whole, so 6 fifths is 1 whole and 1 fifth.",
+  "say": [
+   "2 groups of 3 fifths.",
+   "That is 6 fifths.",
+   "6 fifths is 1 1/5."
+  ],
+  "answer": "6/5 = 1 1/5."
+ },
+ "youdo-2": {
+  "goal": "We find: 4 × 2/9.",
+  "steps": [
+   "4 × 2/9 means 4 groups of 2/9.",
+   "Each group is 2 ninths. The parts are all ninths.",
+   "Count the ninths: 2 × 4 = 8.",
+   "The denominator stays 9.",
+   "So 4 × 2/9 is 8/9."
+  ],
+  "why": "We add 4 groups of the same ninths, so the denominator stays 9.",
+  "say": [
+   "4 groups of 2 ninths.",
+   "2 × 4 = 8.",
+   "That is 8 ninths."
+  ],
+  "answer": "8/9 (8 ninths).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 2/5 × 3.",
+  "steps": [
+   "Partition 2 2/5 into 2 and 2/5.",
+   "Multiply the wholes: 2 × 3 = 6.",
+   "Multiply the fraction: 2/5 × 3. 2 × 3 = 6 fifths.",
+   "5 fifths make 1 whole. 6/5 = 1 1/5.",
+   "So 6 and 1 1/5 make 7 1/5."
+  ],
+  "why": "2 2/5 is 2 and 2/5, so we multiply each part and add.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 fifths is 1 1/5.",
+   "Together: 7 1/5."
+  ],
+  "answer": "Wholes: 6. Fraction: 6/5 = 1 1/5. 2 2/5 × 3 is 7 1/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: 2/9 × 3 in simplest form.",
+  "steps": [
+   "2/9 × 3 means 3 groups of 2/9.",
+   "Count the ninths: 2 × 3 = 6. That is 6/9.",
+   "Simplify: divide both by 3. 6 ÷ 3 = 2. 9 ÷ 3 = 3.",
+   "So 2/9 × 3 is 6/9 = 2/3."
+  ],
+  "why": "Dividing the numerator and the denominator by 3 keeps the same amount.",
+  "say": [
+   "3 groups of 2 ninths.",
+   "That is 6 ninths.",
+   "6/9 is 2/3."
+  ],
+  "answer": "6/9 = 2/3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 3 eighths + 4 eighths.",
+  "steps": [
+   "Shade 3 eighths and then 4 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 4 = 7: 3 eighths + 4 eighths = 7 eighths."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "7 eighths"
+ },
+ "pre-0": {
+  "goal": "We find: 2/7 + 2/7 + 2/7.",
+  "steps": [
+   "Shade 2 sevenths and then 2 sevenths and 2 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 2 + 2 = 6: 2/7 + 2/7 + 2/7 = 6/7."
+  ],
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
+  "say": [
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
+  ],
+  "answer": "6/7"
+ }
+}

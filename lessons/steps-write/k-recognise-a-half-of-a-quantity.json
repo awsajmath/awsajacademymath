@@ -1,0 +1,284 @@
+{
+ "exit-0": {
+  "goal": "We decide: is each group of 6 grapes half?",
+  "steps": [
+   "Count the groups: 2.",
+   "Count each group: 6 and 6.",
+   "6 and 6 are equal.",
+   "So circle Yes. Each group is half of 12."
+  ],
+  "why": "The 2 groups have 6 and 6, which are equal, so each group is half of 12.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "6 and 6 are equal.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, each group of 6 is half of 12."
+ },
+ "exit-1": {
+  "goal": "We decide: are the groups of 5 and 2 halves?",
+  "steps": [
+   "Count each group: 5 and 2.",
+   "5 and 2 are not the same.",
+   "So circle No. The groups are not halves."
+  ],
+  "why": "5 and 2 are not equal, so the 2 groups are not halves.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "5 and 2 are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, the groups are not halves, because 5 and 2 are not equal."
+ },
+ "ido-0": {
+  "goal": "We decide: are the groups halves? Then we find the whole.",
+  "steps": [
+   "Count the groups: 2.",
+   "Count each group: 3 and 3.",
+   "3 and 3 are equal, so they are halves.",
+   "Count them all: 6.",
+   "So circle Yes, and each group is half of 6."
+  ],
+  "why": "The 2 groups have 3 and 3, which are equal, and 3 and 3 make 6.",
+  "say": [
+   "3 and 3 are equal.",
+   "Each group is half of 6.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the groups are halves, and each group is half of 6."
+ },
+ "wedo-0": {
+  "goal": "We decide: are the groups halves?",
+  "steps": [
+   "Count each group: 2 and 4.",
+   "2 and 4 are not the same.",
+   "So circle No. The groups are not halves."
+  ],
+  "why": "2 and 4 are not equal, so the groups are not halves.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "2 and 4 are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, the groups are not halves, because 2 and 4 are not equal."
+ },
+ "wedo-1": {
+  "goal": "We decide: which picture shows halves?",
+  "steps": [
+   "Look at A: 1 and 5. Not equal. No.",
+   "Look at B: 3 and 3. Equal. Yes.",
+   "Look at C: 3 groups. Halves need 2. No.",
+   "So A no, B yes, C no. Circle B."
+  ],
+  "why": "Only B has 2 equal groups, 3 and 3.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "B has 3 and 3.",
+   "I circle B."
+  ],
+  "answer": "B shows halves, so circle B."
+ },
+ "wedo-2": {
+  "goal": "We decide: is half of the stars circled?",
+  "steps": [
+   "Count the stars in the ring: 4.",
+   "Count the stars outside the ring: 4.",
+   "4 and 4 are equal.",
+   "So circle Yes. Half of the stars are circled."
+  ],
+  "why": "4 stars are circled and 4 are not, and 4 and 4 are equal.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "4 circled, 4 not.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, half of the stars are circled."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jaber right that each of the 2 groups is half?",
+  "steps": [
+   "Count the groups: 2.",
+   "Count each plate: 2 and 3.",
+   "2 and 3 are not equal.",
+   "So Jaber is not right. Circle No."
+  ],
+  "why": "There are 2 groups, but 2 and 3 are not equal, so they are not halves.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "2 and 3 are not equal.",
+   "I circle No."
+  ],
+  "answer": "Jaber is not right, because 2 and 3 are not equal groups."
+ },
+ "youdo-0": {
+  "goal": "We decide: are the groups halves?",
+  "steps": [
+   "Count each group: 2 and 2.",
+   "2 and 2 are the same.",
+   "So circle Yes. The groups are halves."
+  ],
+  "why": "2 and 2 are equal, so the 2 groups are halves.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "2 and 2 are equal.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, the groups are halves, because 2 and 2 are equal."
+ },
+ "youdo-1": {
+  "goal": "We decide: are the groups halves?",
+  "steps": [
+   "Count each group: 1 and 3.",
+   "1 and 3 are not the same.",
+   "So circle No. The groups are not halves."
+  ],
+  "why": "1 and 3 are not equal, so the groups are not halves.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "1 and 3 are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, the groups are not halves, because 1 and 3 are not equal."
+ },
+ "youdo-2": {
+  "goal": "We find: each group is half of what number.",
+  "steps": [
+   "Count each plate: 4 and 4.",
+   "4 and 4 are equal, so each plate is half.",
+   "Count all the cookies: 8.",
+   "So each group is half of 8."
+  ],
+  "why": "The 2 plates have 4 and 4, which are equal, and 4 and 4 make 8.",
+  "say": [
+   "4 and 4 are equal.",
+   "Each plate is half.",
+   "4 and 4 make 8."
+  ],
+  "answer": "Each group is half of 8."
+ },
+ "youdo-3": {
+  "goal": "We decide: which picture shows halves?",
+  "steps": [
+   "Look at A: 4 and 4. Equal. Yes.",
+   "Look at B: not 2 equal groups. No.",
+   "Look at C: 6 and 2. Not equal. No.",
+   "So A yes, B no, C no. Circle A."
+  ],
+  "why": "Only A has 2 equal groups, 4 and 4.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "A has 4 and 4.",
+   "I circle A."
+  ],
+  "answer": "A shows halves, so circle A."
+ },
+ "youdo-4": {
+  "goal": "We decide: is half of the counters circled?",
+  "steps": [
+   "Count the counters in the ring: 5.",
+   "Count the counters outside the ring: 5.",
+   "5 and 5 are equal.",
+   "So circle Yes. Half of the counters are circled."
+  ],
+  "why": "5 counters are circled and 5 are not, and 5 and 5 are equal.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "5 circled, 5 not.",
+   "I circle Yes."
+  ],
+  "answer": "Yes, half of the counters are circled."
+ },
+ "youdo-5": {
+  "goal": "We decide: is half of the counters circled?",
+  "steps": [
+   "Count the counters in the ring: 4.",
+   "Count the counters outside the ring: 2.",
+   "4 and 2 are not equal.",
+   "So circle No. Half is not circled."
+  ],
+  "why": "4 counters are circled and 2 are not, and 4 and 2 are not equal.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "4 and 2 are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, half of the counters is not circled, because 4 and 2 are not equal."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Dana right that each plate is half?",
+  "steps": [
+   "Count each plate: 3 and 4.",
+   "3 and 4 are not the same.",
+   "So Dana is not right. Circle No. Write 3 and 4."
+  ],
+  "why": "The plates have 3 and 4, which are not equal, so they are not halves.",
+  "say": [
+   "Halves are 2 equal groups.",
+   "3 and 4 are not equal.",
+   "I circle No."
+  ],
+  "answer": "Dana is not right, because 3 and 4 are not equal."
+ },
+ "youdo-7": {
+  "goal": "We find: half of the counters, and circle it.",
+  "steps": [
+   "Count all the counters: 10.",
+   "Share them into 2 equal groups, 1 at a time.",
+   "Count 1 group: 5.",
+   "Circle 5 counters. Check: 5 are left.",
+   "So circle 5 counters. Each group is half of 10."
+  ],
+  "why": "5 circled and 5 left are equal groups, so each group is half of 10.",
+  "say": [
+   "10 in 2 equal groups.",
+   "I circle 5.",
+   "5 are left."
+  ],
+  "answer": "Circle 5 counters, because each group of 5 is half of 10."
+ },
+ "pre-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "So there are 5 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 5 apples."
+  ],
+  "answer": "There are 5 apples."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 12 or 21.",
+  "steps": [
+   "Compare the tens: 1 and 2.",
+   "1 is less than 2.",
+   "So 21 is greater. Circle 21."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "21 is greater."
+  ],
+  "answer": "21 is the greater number."
+ },
+ "warm-3": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "Count 4 dots, then 4 more: 8.",
+   "So double 4 is 8."
+  ],
+  "why": "Double means the same number again: 4 and 4 more.",
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 and 4 more.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ }
+}

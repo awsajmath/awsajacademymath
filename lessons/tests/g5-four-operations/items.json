@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W07",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -60,7 +60,7 @@
     {
      "id": "G5_Division_using_factors",
      "title": "Division using factors",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6",
       "3.OA.B.5"
@@ -70,7 +70,7 @@
     {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -107,7 +107,7 @@
     {
      "id": "G5_Reason_from_known_facts",
      "title": "Reason from known facts",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.5",
       "3.OA.B.5"
@@ -117,7 +117,7 @@
     {
      "id": "G5_Multiply_by_10_100_and_1000",
      "title": "Multiply by 10, 100 and 1,000",
-     "week": "W07",
+     "week": "W05",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -126,7 +126,7 @@
     {
      "id": "G5_Divide_by_10_100_and_1000",
      "title": "Divide by 10, 100 and 1,000",
-     "week": "W07",
+     "week": "W05",
      "codes": [
       "5.NBT.A.2",
       "5.NBT.B.7"
@@ -232,19 +232,19 @@
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-four-operations/standard-pre.pdf",
      "key": "g5-four-operations/standard-pre-key.pdf",
      "pages": 6,
@@ -360,7 +360,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -476,7 +476,7 @@
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -514,7 +514,7 @@
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -556,7 +556,7 @@
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -571,7 +571,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-four-operations/standard-post.pdf",
      "key": "g5-four-operations/standard-post-key.pdf",
      "pages": 2,
@@ -687,7 +687,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -808,7 +808,7 @@
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -846,7 +846,7 @@
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -888,7 +888,7 @@
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -905,7 +905,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W07",
+   "test_week": "W06",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -929,7 +929,7 @@
     {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -957,7 +957,7 @@
     {
      "id": "G5_Introduction_to_long_division",
      "title": "Introduction to long division",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -1121,13 +1121,13 @@
       "level": "WARN",
       "where": "G5.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-four-operations/priority-pre.pdf",
      "key": "g5-four-operations/priority-pre-key.pdf",
      "pages": 6,
@@ -1244,7 +1244,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1450,7 +1450,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-four-operations/priority-post.pdf",
      "key": "g5-four-operations/priority-post-key.pdf",
      "pages": 3,
@@ -1565,7 +1565,7 @@
         "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
         "title": "Divide by a 2-digit number with an area model",
         "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1778,7 +1778,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W07",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -1838,7 +1838,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W06",
+     "week": "W05",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -1962,7 +1962,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-four-operations/essential-pre.pdf",
      "key": "g5-four-operations/essential-pre-key.pdf",
      "pages": 6,
@@ -2233,7 +2233,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W06",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2245,7 +2245,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-four-operations/essential-post.pdf",
      "key": "g5-four-operations/essential-post-key.pdf",
      "pages": 2,
@@ -2514,7 +2514,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W06",
+        "week": "W05",
         "problem": "You Do 2",
         "helper": "pw"
        },

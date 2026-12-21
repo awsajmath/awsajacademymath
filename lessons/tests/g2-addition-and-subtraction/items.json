@@ -51,7 +51,7 @@
     {
      "id": "G2_Add_and_subtract_100s",
      "title": "Add and subtract 100s",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "2.NBT.B.7",
       "2.NBT.B.8"
@@ -61,7 +61,7 @@
     {
      "id": "G2_Spot_the_pattern",
      "title": "Spot the pattern",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "2.NBT.B.5",
       "2.NBT.B.8"
@@ -89,7 +89,7 @@
     {
      "id": "G2_Subtract_1s_across_a_10",
      "title": "Subtract 1s across a 10",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.5"
      ],
@@ -98,7 +98,7 @@
     {
      "id": "G2_Subtract_10s_across_a_100",
      "title": "Subtract 10s across a 100",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.7"
      ],
@@ -135,7 +135,7 @@
     {
      "id": "G2_Add_two_numbers_across_a_10",
      "title": "Add two numbers (across a 10)",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "2.NBT.B.7"
      ],
@@ -171,7 +171,7 @@
     {
      "id": "G2_Add_2digit_and_3digit_numbers",
      "title": "Add 2-digit and 3-digit numbers",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "2.NBT.B.7"
      ],
@@ -208,7 +208,7 @@
     {
      "id": "G2_Make_decisions",
      "title": "Make decisions",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "2.NBT.B.5",
       "2.NBT.B.7"
@@ -281,7 +281,7 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract 1s across a 10\" (G2_Subtract_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -299,7 +299,7 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -317,7 +317,7 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -329,13 +329,13 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Make decisions\" (G2_Make_decisions, W09) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-addition-and-subtraction/standard-pre.pdf",
      "key": "g2-addition-and-subtraction/standard-pre-key.pdf",
      "pages": 7,
@@ -373,7 +373,7 @@
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
         "url": "/lessons/g2-add-and-subtract-100s/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "roomy"
        },
@@ -412,7 +412,7 @@
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
         "url": "/lessons/g2-spot-the-pattern/",
-        "week": "W04",
+        "week": "W05",
         "problem": "Exit ticket 2",
         "helper": "machine"
        },
@@ -454,7 +454,7 @@
         "id": "G2_Subtract_10s_across_a_100",
         "title": "Subtract 10s across a 100",
         "url": "/lessons/g2-subtract-10s-across-a-100/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 4",
         "helper": "back"
        },
@@ -679,7 +679,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-addition-and-subtraction/standard-post.pdf",
      "key": "g2-addition-and-subtraction/standard-post-key.pdf",
      "pages": 3,
@@ -717,7 +717,7 @@
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
         "url": "/lessons/g2-add-and-subtract-100s/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 3",
         "helper": "roomy"
        },
@@ -756,7 +756,7 @@
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
         "url": "/lessons/g2-spot-the-pattern/",
-        "week": "W04",
+        "week": "W05",
         "problem": "Exit ticket 2",
         "helper": "machine"
        },
@@ -798,7 +798,7 @@
         "id": "G2_Subtract_10s_across_a_100",
         "title": "Subtract 10s across a 100",
         "url": "/lessons/g2-subtract-10s-across-a-100/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 4",
         "helper": "back"
        },
@@ -1029,7 +1029,7 @@
     {
      "id": "G2_Add_and_subtract_1s",
      "title": "Add and subtract 1s",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "2.NBT.B.5"
      ],
@@ -1038,7 +1038,7 @@
     {
      "id": "G2_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "2.NBT.B.5",
       "2.NBT.B.8"
@@ -1048,7 +1048,7 @@
     {
      "id": "G2_Add_and_subtract_100s",
      "title": "Add and subtract 100s",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.7",
       "2.NBT.B.8"
@@ -1058,7 +1058,7 @@
     {
      "id": "G2_Spot_the_pattern",
      "title": "Spot the pattern",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.5",
       "2.NBT.B.8"
@@ -1068,7 +1068,7 @@
     {
      "id": "G2_Add_1s_across_a_10",
      "title": "Add 1s across a 10",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.5"
      ],
@@ -1086,7 +1086,7 @@
     {
      "id": "G2_Make_connections",
      "title": "Make connections",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "2.NBT.B.5",
       "2.NBT.B.9"
@@ -1096,7 +1096,7 @@
     {
      "id": "G2_Add_two_numbers_no_exchange",
      "title": "Add two numbers (no exchange)",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "2.NBT.B.7"
      ],
@@ -1199,25 +1199,25 @@
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W05) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Spot the pattern\" (G2_Spot_the_pattern, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Spot the pattern\" (G2_Spot_the_pattern, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add two numbers (no exchange)\" (G2_Add_two_numbers_no_exchange, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (no exchange)\" (G2_Add_two_numbers_no_exchange, W07) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1241,7 +1241,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-addition-and-subtraction/priority-pre.pdf",
      "key": "g2-addition-and-subtraction/priority-pre-key.pdf",
      "pages": 7,
@@ -1278,7 +1278,7 @@
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g2-add-and-subtract-1s/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 3",
         "helper": "colsum"
        },
@@ -1321,7 +1321,7 @@
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
         "url": "/lessons/g2-add-and-subtract-100s/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "roomy"
        },
@@ -1402,7 +1402,7 @@
         "id": "G2_Make_connections",
         "title": "Make connections",
         "url": "/lessons/g2-make-connections/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "len_bars"
        },
@@ -1583,7 +1583,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-addition-and-subtraction/priority-post.pdf",
      "key": "g2-addition-and-subtraction/priority-post-key.pdf",
      "pages": 3,
@@ -1620,7 +1620,7 @@
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g2-add-and-subtract-1s/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 3",
         "helper": "colsum"
        },
@@ -1663,7 +1663,7 @@
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
         "url": "/lessons/g2-add-and-subtract-100s/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 3",
         "helper": "roomy"
        },
@@ -1744,7 +1744,7 @@
         "id": "G2_Make_connections",
         "title": "Make connections",
         "url": "/lessons/g2-make-connections/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "len_bars"
        },
@@ -1930,7 +1930,7 @@
     {
      "id": "G2_Add_and_subtract_1s",
      "title": "Add and subtract 1s",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.5"
      ],
@@ -1939,7 +1939,7 @@
     {
      "id": "G2_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "2.NBT.B.5",
       "2.NBT.B.8"
@@ -1949,7 +1949,7 @@
     {
      "id": "G2_Add_and_subtract_100s",
      "title": "Add and subtract 100s",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "2.NBT.B.7",
       "2.NBT.B.8"
@@ -1959,7 +1959,7 @@
     {
      "id": "G2_Add_1s_across_a_10",
      "title": "Add 1s across a 10",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "2.NBT.B.5"
      ],
@@ -2004,7 +2004,7 @@
     {
      "id": "G2_Inverse_operations",
      "title": "Inverse operations",
-     "week": "W09",
+     "week": "W08",
      "codes": [
       "2.NBT.B.7",
       "3.NBT.A.2"
@@ -2053,19 +2053,19 @@
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.2 Essential",
       "rule": "sampled",
-      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W07) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-addition-and-subtraction/essential-pre.pdf",
      "key": "g2-addition-and-subtraction/essential-pre-key.pdf",
      "pages": 7,
@@ -2102,7 +2102,7 @@
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g2-add-and-subtract-1s/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 3",
         "helper": "colsum"
        },
@@ -2145,7 +2145,7 @@
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
         "url": "/lessons/g2-add-and-subtract-100s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "roomy"
        },
@@ -2351,7 +2351,7 @@
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
         "url": "/lessons/g2-inverse-operations/",
-        "week": "W09",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "WR"
        },
@@ -2406,7 +2406,7 @@
      "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-addition-and-subtraction/essential-post.pdf",
      "key": "g2-addition-and-subtraction/essential-post-key.pdf",
      "pages": 3,
@@ -2443,7 +2443,7 @@
         "id": "G2_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g2-add-and-subtract-1s/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 3",
         "helper": "colsum"
        },
@@ -2486,7 +2486,7 @@
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
         "url": "/lessons/g2-add-and-subtract-100s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 3",
         "helper": "roomy"
        },
@@ -2692,7 +2692,7 @@
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
         "url": "/lessons/g2-inverse-operations/",
-        "week": "W09",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "WR"
        },

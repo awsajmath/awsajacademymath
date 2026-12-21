@@ -24,5 +24,5 @@
   {"n": 22, "say": "Count the gaps from 0 to 1.", "ask": "What is each interval?", "look_for": {"right": "1/10", "mistake": "Writing 1 eleventh: counting the marks."}},
   {"n": 23, "say": "Split the line so you see 4 equal parts.", "ask": "How many lines do you draw?", "look_for": {"right": "3 lines at the dots", "mistake": "Draws 4 lines: thinks 4 parts need 4 lines."}},
   {"n": 24, "say": "Count the fifths from 0, one jump at a time.", "ask": "Which letter shows 1 fifth?", "look_for": {"right": "B", "mistake": "Choosing A because it is read first."}},
-  {"n": 25, "say": "Count the gaps, not the marks.", "ask": "Is Tom right?", "look_for": {"right": "No. 5 equal gaps, so 1/5. Tom counted the 6 marks.", "mistake": "Says Yes: counts the 6 marks, like Tom."}}
+  {"n": 25, "say": "Count the gaps, not the marks.", "ask": "Is Tariq right?", "look_for": {"right": "No. 5 equal gaps, so 1/5. Tariq counted the 6 marks.", "mistake": "Says Yes: counts the 6 marks, like Tariq."}}
  ]}

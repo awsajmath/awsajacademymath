@@ -15,7 +15,7 @@
   "4878ab7f58": "Odd + 2 / is still *odd*. | 3, 5, 7, [9], [11], [13]. / They are [all odd].",
   "252e4245a0": "Even + 6 / is still *even*. | 4, 10, 16, [22], [28], [34]. / [All even]. / The units digits [repeat].",
   "7d95ca36fd": "Adding 5 / changes odd to even / each time. | 7, 12, 17, [22], [27], [32]. / The units go 7, 2, 7, 2. / Odd and even [alternate].",
-  "4d6e30af01": "Odd and even / *alternate*. / Every 2nd number is even. | The 8th number is [22]. / Ann is [right].",
+  "23cc90ee0c": "Odd and even / *alternate*. / Every 2nd number is even. | The 8th number is [22]. / Amal is [right].",
   "c5aca5c995": "Even + 2 / is still *even*. | 2, 4, [6], [8], [10]. / They are [all even].",
   "d255040924": "Odd + 4 / is still *odd*. | 1, 5, 9, [13], [17], [21]. / They are [all odd].",
   "b89df8cd4a": "Even + 4 / is still *even*. / Every number is even. | 47 is odd, / so it is [not] in the pattern.",

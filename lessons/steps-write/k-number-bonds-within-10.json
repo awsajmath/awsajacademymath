@@ -1,0 +1,335 @@
+{
+ "warm-0": {
+  "goal": "We find: how many balls?",
+  "steps": [
+   "Touch each ball once.",
+   "Say one number for each: 1 to 8.",
+   "So there are 8 balls."
+  ],
+  "why": "The last number we said was 8.",
+  "say": [
+   "The last number tells how many.",
+   "There are 8 balls."
+  ],
+  "answer": "There are 8 balls."
+ },
+ "warm-1": {
+  "goal": "We find: which line is longer?",
+  "steps": [
+   "Line up the ends.",
+   "Look at the other ends.",
+   "The bottom line goes further.",
+   "So the bottom line is longer."
+  ],
+  "why": "The ends line up, and the bottom line goes further.",
+  "say": [
+   "Line up the ends.",
+   "The longer line goes further.",
+   "The bottom line is longer."
+  ],
+  "answer": "The bottom line is longer."
+ },
+ "warm-2": {
+  "goal": "We find: 8, 7, 6, ?",
+  "steps": [
+   "Each number is 1 less.",
+   "Start at 6.",
+   "Count back 1: 5.",
+   "So 8, 7, 6, 5."
+  ],
+  "why": "5 is 1 less than 6.",
+  "say": [
+   "Counting back is 1 less.",
+   "8, 7, 6, 5."
+  ],
+  "answer": "The next number is 5."
+ },
+ "warm-3": {
+  "goal": "We find: which is greater, 4 or 7?",
+  "steps": [
+   "Build 4 cubes and 7 cubes.",
+   "The 7 tower is taller.",
+   "So 7 is greater. Circle 7."
+  ],
+  "why": "7 comes after 4 when we count.",
+  "say": [
+   "7 comes after 4.",
+   "7 is greater than 4."
+  ],
+  "answer": "7 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Touch each cube once.",
+   "Say the numbers: 1, 2, 3, 4.",
+   "So there are 4 cubes."
+  ],
+  "why": "The last number we said was 4.",
+  "say": [
+   "I touch each cube once.",
+   "There are 4 cubes."
+  ],
+  "answer": "There are 4 cubes."
+ },
+ "pre-1": {
+  "goal": "We find: the parts are 5 and 3. What is the whole?",
+  "steps": [
+   "The parts are 5 and 3.",
+   "Start at 5. Count on 3: 6, 7, 8.",
+   "So the whole is 8."
+  ],
+  "why": "5 + 3 = 8. The whole is both parts.",
+  "say": [
+   "5 and 3 are the parts.",
+   "5 + 3 = 8.",
+   "The whole is 8."
+  ],
+  "answer": "The whole is 8."
+ },
+ "pre-2": {
+  "goal": "We find: 3 red and 7 yellow. How many in all?",
+  "steps": [
+   "The parts are 3 and 7.",
+   "Start at 7. Count on 3: 8, 9, 10.",
+   "So there are 10 in all."
+  ],
+  "why": "3 and 7 make 10.",
+  "say": [
+   "I start at 7.",
+   "8, 9, 10.",
+   "3 + 7 = 10."
+  ],
+  "answer": "There are 10 in all."
+ },
+ "ido-0": {
+  "goal": "We find: the number sentence for the red and yellow",
+  "steps": [
+   "Count the red: 3.",
+   "Count the yellow: 1.",
+   "Start at 3. Count on 1: 4.",
+   "So 3 + 1 = 4. 3 and 1 are a bond to 4."
+  ],
+  "why": "3 and 1 make 4.",
+  "say": [
+   "3 and 1 are a number bond.",
+   "3 + 1 = 4."
+  ],
+  "answer": "3 + 1 = 4."
+ },
+ "ido-1": {
+  "goal": "We find: the number sentence for the 2 boxes",
+  "steps": [
+   "Count the dots in box 1: 8.",
+   "Box 2 is empty: 0.",
+   "0 adds nothing. The whole is still 8.",
+   "So 8 + 0 = 8."
+  ],
+  "why": "0 is a part that adds nothing, so 8 stays 8.",
+  "say": [
+   "0 can be a part.",
+   "0 adds nothing.",
+   "8 + 0 = 8."
+  ],
+  "answer": "8 + 0 = 8."
+ },
+ "wedo-0": {
+  "goal": "We find: the number sentence for the dots",
+  "steps": [
+   "Count box 1: 4.",
+   "Count box 2: 5.",
+   "Start at 4. Count on 5: 5, 6, 7, 8, 9.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "4 and 5 make 9.",
+  "say": [
+   "I see 2 parts.",
+   "4 and 5.",
+   "4 + 5 = 9."
+  ],
+  "answer": "4 + 5 = 9."
+ },
+ "wedo-1": {
+  "goal": "We find: the bond to 9 on the frame",
+  "steps": [
+   "Count the red: 8.",
+   "Count the yellow: 1.",
+   "Count the counters, not the squares: 9.",
+   "So 8 + 1 = 9."
+  ],
+  "why": "8 and 1 make 9.",
+  "say": [
+   "I count the counters.",
+   "Not the squares.",
+   "8 + 1 = 9."
+  ],
+  "answer": "The bond is 8 + 1 = 9."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 ways to make 4",
+  "steps": [
+   "Color 3 counters red.",
+   "Color the rest yellow: 1. That is 3 + 1 = 4.",
+   "Now color 2 red and 2 yellow.",
+   "So 3 + 1 = 4 and 2 + 2 = 4."
+  ],
+  "why": "The parts change, but the whole stays 4.",
+  "say": [
+   "The parts change.",
+   "The whole stays 4.",
+   "3 + 1 = 4.",
+   "2 + 2 = 4."
+  ],
+  "answer": "For example, 3 + 1 = 4 and 2 + 2 = 4."
+ },
+ "wedo-3": {
+  "goal": "We decide: which are bonds to 5? Circle them.",
+  "steps": [
+   "Check 1 + 4 = 5. Yes.",
+   "Check 3 + 3 = 6. No.",
+   "Check 4 + 1 = 5. Yes.",
+   "Check 4 + 2 = 6. No.",
+   "So 1 + 4 yes, 3 + 3 no, 4 + 1 yes, 4 + 2 no."
+  ],
+  "why": "Only 1 + 4 and 4 + 1 have a whole of 5.",
+  "say": [
+   "Is the whole 5?",
+   "I check each one.",
+   "1 + 4 makes 5.",
+   "4 + 1 makes 5."
+  ],
+  "answer": "1 + 4 and 4 + 1 are bonds to 5."
+ },
+ "youdo-0": {
+  "goal": "We find: the number sentence for the dots",
+  "steps": [
+   "Count box 1: 4.",
+   "Count box 2: 3.",
+   "Start at 4. Count on 3: 5, 6, 7.",
+   "So 4 + 3 = 7."
+  ],
+  "why": "4 and 3 make 7.",
+  "say": [
+   "I see 2 parts.",
+   "4 and 3.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
+ },
+ "youdo-1": {
+  "goal": "We find: the bond in the cube tower",
+  "steps": [
+   "Count the red cubes: 4.",
+   "Count the yellow cubes: 2.",
+   "Count the whole tower: 6.",
+   "So 4 + 2 = 6."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "Red is 1 part.",
+   "Yellow is the other part.",
+   "4 + 2 = 6."
+  ],
+  "answer": "The bond is 4 + 2 = 6."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 ways to make 6",
+  "steps": [
+   "Color 5 counters red.",
+   "Color the rest yellow: 1. That is 5 + 1 = 6.",
+   "Now color 4 red and 2 yellow.",
+   "So 5 + 1 = 6 and 4 + 2 = 6."
+  ],
+  "why": "The whole stays 6. Any 2 bonds to 6 are right.",
+  "say": [
+   "The parts change.",
+   "The whole stays 6.",
+   "5 + 1 = 6.",
+   "4 + 2 = 6."
+  ],
+  "answer": "For example, 5 + 1 = 6 and 4 + 2 = 6."
+ },
+ "youdo-3": {
+  "goal": "We decide: which are bonds to 6? Circle them.",
+  "steps": [
+   "Check 0 + 6 = 6. Yes.",
+   "Check 3 + 4 = 7. No.",
+   "Check 5 + 1 = 6. Yes.",
+   "Check 2 + 2 = 4. No.",
+   "So 0 + 6 yes, 3 + 4 no, 5 + 1 yes, 2 + 2 no."
+  ],
+  "why": "Only 0 + 6 and 5 + 1 have a whole of 6.",
+  "say": [
+   "Is the whole 6?",
+   "I check each one.",
+   "0 + 6 makes 6.",
+   "5 + 1 makes 6."
+  ],
+  "answer": "0 + 6 and 5 + 1 are bonds to 6."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are bonds to 9? Color them.",
+  "steps": [
+   "Check 2 + 7 = 9. Yes. 8 + 2 = 10. No.",
+   "Check 7 + 2 = 9. Yes. 0 + 9 = 9. Yes.",
+   "Check 6 + 2 = 8. No. 9 + 0 = 9. Yes.",
+   "So 2 + 7 yes, 8 + 2 no, 7 + 2 yes, 0 + 9 yes, 6 + 2 no, 9 + 0 yes."
+  ],
+  "why": "2 + 7, 7 + 2, 0 + 9 and 9 + 0 make 9. 8 + 2 is 10 and 6 + 2 is 8.",
+  "say": [
+   "Is the whole 9?",
+   "I check each one.",
+   "2 + 7 and 7 + 2.",
+   "0 + 9 and 9 + 0."
+  ],
+  "answer": "2 + 7, 7 + 2, 0 + 9 and 9 + 0 are bonds to 9."
+ },
+ "youdo-5": {
+  "goal": "We find: the whole is 7. One part is 7. What is the other part?",
+  "steps": [
+   "The whole is 7.",
+   "One part is 7. That is all of them.",
+   "Nothing is left.",
+   "So the other part is 0. 7 + 0 = 7."
+  ],
+  "why": "7 is already the whole, so nothing is left: 0.",
+  "say": [
+   "One part is all 7.",
+   "Nothing is left.",
+   "7 + 0 = 7."
+  ],
+  "answer": "The other part is 0."
+ },
+ "exit-0": {
+  "goal": "We find: the whole is 8. One part is 6. What is the other part?",
+  "steps": [
+   "The whole is 8. One part is 6.",
+   "Count on from 6 to 8: 7, 8.",
+   "That is 2.",
+   "So the other part is 2. 6 + 2 = 8."
+  ],
+  "why": "6 and 2 make 8.",
+  "say": [
+   "The whole is 8.",
+   "One part is 6.",
+   "6 + 2 = 8."
+  ],
+  "answer": "The other part is 2."
+ },
+ "exit-1": {
+  "goal": "We decide: Joud says 5 + 1 is a bond to 5. Is Joud right?",
+  "steps": [
+   "Count the counters: 5 and 1.",
+   "Start at 5. Count on 1: 6.",
+   "The whole is 6, not 5.",
+   "So no, Joud is not right. 5 + 1 = 6."
+  ],
+  "why": "5 + 1 makes 6, not 5.",
+  "say": [
+   "I check the whole.",
+   "5 + 1 = 6, not 5.",
+   "I circle No."
+  ],
+  "answer": "No. 5 + 1 = 6, not 5."
+ }
+}

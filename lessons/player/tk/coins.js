@@ -1,7 +1,8 @@
 /* Kit tool: coins (Money: Qatari dirham coins and riyal notes) and its alias money. Keys and set-up keys as before:
    { k: 'coins', coins: [50, 25, 10, 5, 1] (dh; "25 dh", 0.25, old p n d q h), bills | notes: [1, 5, 10, ...] (QR), price ("45 dh",
-   "QR 4.50"; a plain number is dirhams unless only notes are shown), total: true (the total shows at once), grade }.
-   Money words by grade (TOOL_SPECS 1.5, as tools.js): up to Grade 2 in dirhams, Grade 3 "QR 1 and 25 dh", Grade 4+ "QR 1.25".
+   "QR 4.50"; a plain number is dirhams unless only notes are shown), total: true (the total shows at once when it is given: with a price; else it is the answer, a "?" shown in blue), grade }.
+   Money words by grade (TOOL_SPECS 1.5, as tools.js): up to Grade 2 in dirhams, Grade 3 "QR 1 and 25 dh", Grade 4+ "QR 1.25";
+   the coins themselves always say their dirhams ("50 dh") at every grade.
    Generic plain coins (circles with the amount) and notes (rectangles): never the real designs.
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a coin or note in the bank (top) = put one on the mat; tap
    one on the mat = swap it for smaller ones (10 dh = 5 dh + 5 dh); drag from the bank onto the mat = a new one there; drag
@@ -37,15 +38,24 @@
     });
   }
   const H = s => Math.max(TRAY + 240, ...s.it.map(it => it.y + dim(it.v)[1] / 2 + 24));
+  // Qatar's own money colors (Tim, 18 Dec: "match actual denominations"): fifth-series notes QR 1 green, 5 brown, 10 blue,
+  // 50 red, 100 teal, 200 orange, 500 violet; 1 / 5 / 10 dh coins copper, 25 / 50 dh silver. [fill, edge]; a Magic color wins.
+  const REAL = { 1: ['#E3A67C', '#9C5A2E'], 5: ['#E3A67C', '#9C5A2E'], 10: ['#E3A67C', '#9C5A2E'], 25: ['#DADEE3', '#7D858F'], 50: ['#DADEE3', '#7D858F'],
+    100: ['#CDE8C4', '#3E8E41'], 500: ['#E8D2B8', '#8B5A2B'], 1000: ['#C8DAF2', '#2F5FA8'], 5000: ['#F4C7C2', '#B83A32'],
+    10000: ['#BFE5E3', '#1F8A86'], 20000: ['#F9D3AC', '#D2691E'], 50000: ['#DDCCEE', '#6E4A9E'] };
+  const paint = (v, cc) => { const c = REAL[v]; return cc ? ` style="fill:${cc}"` : c ? ` style="fill:${c[0]};stroke:${c[1]}"` : ''; };
+  const edge = (v, cc) => { const c = REAL[v]; return !cc && c ? ` style="stroke:${c[1]}"` : ''; };
+  const ink = (v, cc) => !cc && REAL[v] ? ' style="fill:#1A1614"' : '';
   function coinSVG(ctx, v, x, y, attrs, cc) {
     const g = G(ctx);
-    if (isNote(v)) return `<g class="mo-note" ${attrs}><rect class="n" x="${x - NW / 2}" y="${y - NH / 2}" width="${NW}" height="${NH}" rx="8"${cc ? ` style="fill:${cc}"` : ''}/>` +
-      `<rect class="r" x="${x - NW / 2 + 7}" y="${y - NH / 2 + 7}" width="${NW - 14}" height="${NH - 14}" rx="5"/>` +
-      `<text class="mo-t" x="${x}" y="${y + 1}" font-size="${String(v / 100).length > 2 ? 28 : 32}" text-anchor="middle" dominant-baseline="middle">QR ${(v / 100).toLocaleString('en-US')}</text></g>`;
-    const r = CR[v] || 40, t = W2.coinTxt(v, g), fs = g >= 4 ? r * 0.62 : r * (String(v).length > 1 ? 0.78 : 0.9);
-    return `<g class="mo-coin" ${attrs}><circle class="c" cx="${x}" cy="${y}" r="${r}"${cc ? ` style="fill:${cc}"` : ''}/><circle class="r" cx="${x}" cy="${y}" r="${r - 6}"/>` +
-      (g >= 4 ? `<text class="mo-t" x="${x}" y="${y + 1}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${t}</text>`
-        : `<text class="mo-t" x="${x}" y="${y - r * 0.12}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${t}</text><text class="mo-t" x="${x}" y="${y + r * 0.5}" font-size="${r * 0.46}" text-anchor="middle" dominant-baseline="middle">dh</text>`) + '</g>';
+    if (isNote(v)) return `<g class="mo-note" ${attrs}><rect class="n" x="${x - NW / 2}" y="${y - NH / 2}" width="${NW}" height="${NH}" rx="8"${paint(v, cc)}/>` +
+      `<rect class="r" x="${x - NW / 2 + 7}" y="${y - NH / 2 + 7}" width="${NW - 14}" height="${NH - 14}" rx="5"${edge(v, cc)}/>` +
+      `<text class="mo-t"${ink(v, cc)} x="${x}" y="${y + 1}" font-size="${String(v / 100).length > 2 ? 28 : 32}" text-anchor="middle" dominant-baseline="middle">QR ${(v / 100).toLocaleString('en-US')}</text></g>`;
+    // every grade: a coin says its dirhams, "50" over "dh" (tool audit 18 Dec: Grade 4+ coins said 0.50 / 0.25 while
+    // others said 50 dh; Qatar's coins are dirhams). The totals still follow the grade's money words.
+    void g; const r = CR[v] || 40, t = String(v), fs = r * (t.length > 1 ? 0.78 : 0.9);
+    return `<g class="mo-coin" ${attrs}><circle class="c" cx="${x}" cy="${y}" r="${r}"${paint(v, cc)}/><circle class="r" cx="${x}" cy="${y}" r="${r - 6}"${edge(v, cc)}/>` +
+      `<text class="mo-t"${ink(v, cc)} x="${x}" y="${y - r * 0.12}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${t}</text><text class="mo-t"${ink(v, cc)} x="${x}" y="${y + r * 0.5}" font-size="${r * 0.46}" text-anchor="middle" dominant-baseline="middle">dh</text>` + '</g>';
   }
   function bankPos(g) {        // coins in the top row, then 2 notes; the other notes in the second row
     const B = bank(g), out = {};
@@ -53,7 +63,8 @@
     B.filter(isNote).forEach((v, i) => { out[v] = i < 2 ? [x - 4 + NW / 2 + i * (NW + 14), 74] : [24 + NW / 2 + (i - 2) * (NW + 16), 180]; });
     return out;
   }
-  const word = (v, ctx) => isNote(v) ? 'QR ' + (v / 100).toLocaleString('en-US') + ' note' : (G(ctx) >= 4 ? 'QR ' + (v / 100).toFixed(2) : v + ' dh') + ' coin';
+  const BL = x => `<span style="color:var(--dm-blue)">${TK.util.esc(x)}</span>`;          // an answer: blue
+  const word = (v, ctx) => { void ctx; return isNote(v) ? 'QR ' + (v / 100).toLocaleString('en-US') + ' note' : v + ' dh coin'; };
   const def = {
     key: 'coins', aliases: ['money'], title: 'Money', icon: '🪙', place: 'split', kit: 'Counting', headH: 0, winId: 'p-coins',
     winW: (ctx, AW) => Math.min(AW * 0.58, 980),
@@ -66,15 +77,18 @@
       const it = []; let id = 0;
       W2.list(st.bills).forEach(v => { const n = Math.round(parseFloat(String(v).replace(/qr|\$|,/ig, ''))); if (n > 0) it.push({ id: id++, v: n * 100 }); });
       cs.forEach(c => { const o = W2.coinOf(c); if (o) it.push({ id: id++, v: o.v }); });
-      const s = { it, nid: id, price: st.price != null ? st.price : null, grade: st.grade != null ? st.grade : null, rev: Object.assign({ p: true }, st.total === true ? { t: true } : {}) };
+      // total: true shows the total at once only when it is given (a price, or the problem gives it); with no price the
+      // total is the answer: a "?", blue once shown (tool audit 18 Dec: "QR 6 and 50 dh" showed at once)
+      const tOn = st.total === true && (st.price != null || !!st.totalGiven);
+      const s = { it, nid: id, price: st.price != null ? st.price : null, grade: st.grade != null ? st.grade : null, tq: !tOn, rev: Object.assign({ p: true }, tOn ? { t: true } : {}) };
       layout(s); return s;
     },
     fix(ctx) { const s = ctx.s; s.it = s.it || []; s.nid = Math.max(s.nid || 0, ...s.it.map(x => x.id + 1), 0); },
     read(ctx) {
       const s = ctx.s, g = G(ctx), t = total(s), p = priceDh(s), out = [];
       if (p != null) out.push({ k: 'p', label: 'Price', val: W2.money(p, g) });
-      out.push({ k: 't', label: 'Total', val: W2.money(t, g), big: p == null });
-      if (p != null && t !== p) out.push({ k: 'd', label: t > p ? 'Change' : 'Still to pay', val: W2.money(Math.abs(t - p), g), small: true });
+      out.push({ k: 't', label: 'Total', val: W2.money(t, g), html: s.tq !== false ? BL(W2.money(t, g)) : undefined, big: p == null });
+      if (p != null && t !== p) out.push({ k: 'd', label: t > p ? 'Change' : 'Still to pay', val: W2.money(Math.abs(t - p), g), html: BL(W2.money(Math.abs(t - p), g)), small: true });
       return out;
     },
     controls(ctx) {
@@ -89,13 +103,14 @@
     // what the model shows (tools_touch_test): the money on the mat (as written on it), the price, the total and change once shown
     shows(ctx) {
       const s = ctx.s, g = G(ctx), out = [], p = priceDh(s);
-      [...new Set(s.it.map(x => x.v))].forEach(v => out.push(isNote(v) ? String(v / 100) : W2.coinTxt(v, g)));
+      [...new Set(s.it.map(x => x.v))].forEach(v => out.push(isNote(v) ? String(v / 100) : String(v)));
       this.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); });
       void p; return out;
     },
     // the total that is the problem's answer stays a "?" (total: true would show it at once)
     hideAnswer(cfg, A) {
-      if (cfg.total === true) { try { const s = def.init(Object.assign({}, cfg, { total: false }), {}); if (A.hit(total(s)) || A.hit(total(s) / 100)) cfg.total = false; } catch (e) { /* an odd set-up */ } }
+      if (cfg.total === true) { try { const s = def.init(Object.assign({}, cfg, { total: false }), {}), T = total(s); if (A.hit(T) || A.hit(T / 100)) cfg.total = false;
+        else if ((A.gives || []).some(x => Math.abs(x - T) < 1e-9 || Math.abs(x - T / 100) < 1e-9)) cfg.totalGiven = true; } catch (e) { /* an odd set-up */ } }
       return cfg;
     },
     // Show steps (Tim, 4 Dec): line them up biggest first, then light each coin (or note) in turn with its amount and the

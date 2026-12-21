@@ -1,0 +1,148 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 side of a square with a perimeter of 36 cm.",
+  "steps": [
+   "A square has 4 equal sides.",
+   "4 sides share 36 cm: 36 ÷ 4.",
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 36 ÷ 4 = 9. 1 side is 9 cm."
+  ],
+  "why": "4 × 9 = 36.",
+  "say": [
+   "4 equal sides.",
+   "36 ÷ 4 = 9.",
+   "1 side is 9 cm."
+  ],
+  "answer": "36 ÷ 4 = 9. 1 side is 9 cm."
+ },
+ "exit-0": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "28° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 28° from 90°.",
+   "So 90° − 28° = 62°. a = 62°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 28° = 62°."
+  ],
+  "answer": "a = 62°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "35° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 35° from 90°.",
+   "So 90° − 35° = 55°. a = 55°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 35° = 55°."
+  ],
+  "answer": "a = 55°."
+ },
+ "youdo-0": {
+  "goal": "We find: angle a.",
+  "steps": [
+   "60° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 60° from 90°.",
+   "So 90° − 60° = 30°. a = 30°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 60° = 30°."
+  ],
+  "answer": "a = 30°."
+ },
+ "pre-0": {
+  "goal": "We find: how many degrees in a right angle.",
+  "steps": [
+   "A full turn is 360°.",
+   "A right angle is 1 of 4 equal parts of a full turn.",
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
+  ],
+  "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
+  "say": [
+   "A full turn is 360°.",
+   "4 right angles make a turn.",
+   "360 ÷ 4 = 90.",
+   "A right angle is 90°."
+  ],
+  "answer": "A right angle is 90°."
+ },
+ "pre-1": {
+  "goal": "We find: how many degrees in a straight line.",
+  "steps": [
+   "A straight line is a half turn: 2 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A straight line is 180°."
+  ],
+  "why": "2 right angles side by side make a straight line.",
+  "say": [
+   "A straight line is 2 right angles.",
+   "90 + 90 = 180.",
+   "A straight line is 180°."
+  ],
+  "answer": "A straight line is 180°."
+ },
+ "warm-1": {
+  "goal": "We find: 500 − 125 = .",
+  "steps": [
+   "Write 500 over 125, ones under ones.",
+   "Ones: 0 − 5? There are no tens to exchange.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 4 hundreds, 9 tens, 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 − 2 = 7. Hundreds: 4 − 1 = 3.",
+   "So 500 − 125 = 375."
+  ],
+  "why": "Exchanging keeps the number the same: 500 is also 4 hundreds, 9 tens, 10 ones.",
+  "say": [
+   "No tens, so exchange",
+   "1 hundred, then 1 ten.",
+   "Top take away bottom.",
+   "500 − 125 = 375."
+  ],
+  "answer": "500 − 125 = 375."
+ },
+ "pre-2": {
+  "goal": "We find: 90 − 35.",
+  "steps": [
+   "Write 90 over 35, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 is now 8. 8 − 3 = 5.",
+   "So 90 − 35 = 55."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 8 − 3 = 5.",
+   "90 − 35 = 55."
+  ],
+  "answer": "90 − 35 = 55."
+ }
+}

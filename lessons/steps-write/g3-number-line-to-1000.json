@@ -1,0 +1,390 @@
+{
+ "pre-0": {
+  "goal": "We find: 100 less than 700.",
+  "steps": [
+   "Find 700 on the number line.",
+   "Jump back 100.",
+   "7 hundreds become 6 hundreds.",
+   "So 100 less than 700 is 600."
+  ],
+  "why": "100 less changes only the hundreds digit.",
+  "say": [
+   "100 less: the hundreds change.",
+   "100 less than 700 is 600."
+  ],
+  "answer": "100 less than 700 is 600."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "Count on in 100s from 0: 100, 200, 300, 400, 500.",
+   "Keep going: 600, 700, 800, 900.",
+   "So the missing numbers are 100, 200, 300, 400, 500, 600, 700, 800 and 900."
+  ],
+  "why": "Each mark is 100 more than the mark before it.",
+  "say": [
+   "Each interval is 100.",
+   "Count on from 0."
+  ],
+  "answer": "The missing numbers are 100, 200, 300, 400, 500, 600, 700, 800 and 900."
+ },
+ "ido-1": {
+  "goal": "We find: what each interval is worth, and the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: 3 intervals after 0 is 300.",
+   "Second arrow: 2 intervals after 500 is 700.",
+   "So each interval is 100. The arrows point to 300 and 700."
+  ],
+  "why": "Each interval is 100, so count on to each arrow.",
+  "say": [
+   "Each interval is 100.",
+   "Count on to each arrow.",
+   "300 and 700."
+  ],
+  "answer": "Each interval is 100. The arrows point to 300 and 700."
+ },
+ "ido-2": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: halfway between 300 and 400. 300 + 50 = 350.",
+   "Second arrow: halfway between 500 and 600. 500 + 50 = 550.",
+   "So the arrows point to 350 and 550."
+  ],
+  "why": "Halfway between 2 marks is half an interval past the first mark.",
+  "say": [
+   "Find the 2 marks.",
+   "Find halfway between them.",
+   "350 and 550."
+  ],
+  "answer": "The arrows point to 350 and 550."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "From 500 to 1,000 is 500. There are 5 intervals.",
+   "500 ÷ 5 = 100. Each interval is 100.",
+   "Count on in 100s from 500: 600, 700, 800, 900.",
+   "So the missing numbers are 600, 700, 800 and 900."
+  ],
+  "why": "Each mark is 100 more than the mark before it.",
+  "say": [
+   "Each interval is 100.",
+   "Count on from 500.",
+   "600, 700, 800 and 900."
+  ],
+  "answer": "The missing numbers are 600, 700, 800 and 900."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "From 300 to 400 is 100. There are 10 intervals.",
+   "100 ÷ 10 = 10. Each interval is 10.",
+   "Count on in 10s from 300: 310, 320, 330, 340, 350.",
+   "Keep going: 360, 370, 380, 390.",
+   "So the missing numbers are 310, 320, 330, 340, 350, 360, 370, 380 and 390."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 300."
+  ],
+  "answer": "The missing numbers are 310, 320, 330, 340, 350, 360, 370, 380 and 390."
+ },
+ "wedo-2": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 500.",
+   "500 ÷ 10 = 50. Each interval is 50.",
+   "First arrow: 3 intervals after 0 is 150.",
+   "Second arrow: 4 intervals after 150 is 350.",
+   "Third arrow: 2 intervals after 350 is 450.",
+   "So the arrows point to 150, 350 and 450."
+  ],
+  "why": "Each interval is 50, so count on to each arrow.",
+  "say": [
+   "Each interval is 50.",
+   "Count on to each arrow.",
+   "150, 350 and 450."
+  ],
+  "answer": "The arrows point to 150, 350 and 450."
+ },
+ "wedo-3": {
+  "goal": "We decide: where 250 and 650 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "250 is halfway between 200 and 300.",
+   "650 is halfway between 600 and 700.",
+   "So draw 250 and 650 each halfway between 2 marks."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 250 and 650 each halfway between 2 marks."
+ },
+ "wedo-4": {
+  "goal": "We find: the midpoint of the number line.",
+  "steps": [
+   "From 500 to 600 is 100.",
+   "Half of 100 is 50.",
+   "So the midpoint is 500 + 50 = 550."
+  ],
+  "why": "550 is 50 more than 500 and 50 less than 600.",
+  "say": [
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "The midpoint is 550."
+  ],
+  "answer": "The midpoint is 500 + 50 = 550."
+ },
+ "youdo-0": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 5 intervals from 0 to 500.",
+   "500 ÷ 5 = 100. Each interval is 100.",
+   "First arrow: 2 intervals after 0 is 200.",
+   "Second arrow: 2 intervals after 200 is 400.",
+   "So the arrows point to 200 and 400."
+  ],
+  "why": "Each interval is 100, so count on to each arrow.",
+  "say": [
+   "Each interval is 100.",
+   "Count on to each arrow.",
+   "200 and 400."
+  ],
+  "answer": "The arrows point to 200 and 400."
+ },
+ "youdo-1": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "From 500 to 1,000 is 500. There are 5 intervals.",
+   "500 ÷ 5 = 100. Each interval is 100.",
+   "First arrow: 1 interval after 500 is 600.",
+   "Second arrow: 3 intervals after 600 is 900.",
+   "So the arrows point to 600 and 900."
+  ],
+  "why": "Each interval is 100, so count on to each arrow.",
+  "say": [
+   "Each interval is 100.",
+   "Count on to each arrow.",
+   "600 and 900."
+  ],
+  "answer": "The arrows point to 600 and 900."
+ },
+ "youdo-2": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: 4 intervals after 0 is 400.",
+   "Second arrow: 5 intervals after 400 is 900.",
+   "So the arrows point to 400 and 900."
+  ],
+  "why": "Each interval is 100, so count on to each arrow.",
+  "say": [
+   "Each interval is 100.",
+   "Count on to each arrow.",
+   "400 and 900."
+  ],
+  "answer": "The arrows point to 400 and 900."
+ },
+ "exit-0": {
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "The arrow is 2 intervals before 1,000.",
+   "So the number is 1,000 − 100 − 100 = 800."
+  ],
+  "why": "Each interval is 100, so 2 jumps back from 1,000 is 800.",
+  "say": [
+   "The difference is 1,000.",
+   "There are 10 intervals.",
+   "Count back 2."
+  ],
+  "answer": "The number is 1,000 − 100 − 100 = 800.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the midpoint of 800 and 900.",
+  "steps": [
+   "From 800 to 900 is 100.",
+   "Half of 100 is 50.",
+   "So the midpoint is 800 + 50 = 850."
+  ],
+  "why": "850 is 50 more than 800 and 50 less than 900.",
+  "say": [
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "The midpoint is 850."
+  ],
+  "answer": "The midpoint is 800 + 50 = 850.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 100s.",
+   "Count on in 100s from 100: 200, 300.",
+   "So the missing numbers are 200 and 300."
+  ],
+  "why": "Each mark is 100 more than the mark before it.",
+  "say": [
+   "Each interval is 100.",
+   "Count on from 100.",
+   "200 and 300."
+  ],
+  "answer": "The missing numbers are 200 and 300."
+ },
+ "youdo-4": {
+  "goal": "We find: the number at B.",
+  "steps": [
+   "Each interval is 250.",
+   "Start at 0.",
+   "B is 1 interval after 0.",
+   "So B = 0 + 250 = 250."
+  ],
+  "why": "B is one jump of 250 from 0, halfway to 500.",
+  "say": [
+   "Each interval is 250.",
+   "Jump 1 from 0."
+  ],
+  "answer": "B = 0 + 250 = 250."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each interval 10?",
+  "steps": [
+   "The difference is 200 − 0 = 200.",
+   "Count the intervals: 10.",
+   "200 ÷ 10 = 20.",
+   "So circle No. Each interval is 20."
+  ],
+  "why": "10 intervals share 200, so each one is 20, not 10.",
+  "say": [
+   "The difference is 200.",
+   "There are 10 intervals.",
+   "Each is 20."
+  ],
+  "answer": "No. 200 ÷ 10 = 20, so each interval is 20."
+ },
+ "youdo-6": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "From 400 to 500 is 100. There are 10 intervals.",
+   "100 ÷ 10 = 10. Each interval is 10.",
+   "First arrow: 2 intervals after 400 is 420.",
+   "Second arrow: 3 intervals after 420 is 450.",
+   "Third arrow: 3 intervals after 450 is 480.",
+   "So the arrows point to 420, 450 and 480."
+  ],
+  "why": "Each interval is 10, so count on to each arrow.",
+  "say": [
+   "Each interval is 10.",
+   "Count on to each arrow.",
+   "420, 450 and 480."
+  ],
+  "answer": "The arrows point to 420, 450 and 480."
+ },
+ "youdo-7": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "First arrow: halfway between 0 and 500. About 250.",
+   "Second arrow: between 500 and 1,000, after halfway. About 900.",
+   "So the arrows show about 250 and 900."
+  ],
+  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "About 250 and 900."
+  ],
+  "answer": "The arrows show about 250 and 900."
+ },
+ "youdo-8": {
+  "goal": "We find: each interval, then where 300 g goes.",
+  "steps": [
+   "The scale goes from 0 g to 1,000 g.",
+   "Count the intervals: 10.",
+   "1,000 ÷ 10 = 100. Each interval is 100 g.",
+   "Count in 100s: 100, 200, 300.",
+   "So each interval is 100 g. Draw the arrow on the 3rd mark."
+  ],
+  "why": "A scale is a number line, and each interval is 100 g.",
+  "say": [
+   "A scale is a number line.",
+   "Each interval is 100 g.",
+   "Count to 300."
+  ],
+  "answer": "Each interval is 100 g. Draw the arrow on the 3rd mark after 0 g."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 10 = ?",
+  "steps": [
+   "1,000 is 10 hundreds.",
+   "Share 1,000 into 10 equal groups: 100 in each.",
+   "So 1,000 ÷ 10 = 100."
+  ],
+  "why": "10 × 100 = 1,000.",
+  "say": [
+   "10 groups of 100.",
+   "1,000 ÷ 10 = 100."
+  ],
+  "answer": "1,000 ÷ 10 = 100."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:40."
+  ],
+  "answer": "The time is 3:40."
+ },
+ "warm-1": {
+  "goal": "We find: 84 − 37.",
+  "steps": [
+   "Write 84 over 37, ones under ones.",
+   "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 84 − 37 = 47."
+  ],
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "14 − 7 = 7.",
+   "84 − 37 = 47."
+  ],
+  "answer": "84 − 37 = 47."
+ }
+}

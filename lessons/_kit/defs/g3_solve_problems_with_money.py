@@ -52,16 +52,16 @@ L = dict(
              work=QR, a="QR 4 and 75 dh", notes="Difference: count up. + 30 dh to QR 4, + QR 4 to QR 8, + 45 dh to QR 8 and 45 dh. QR 4 + 30 dh + 45 dh = QR 4 and 75 dh."),
     ],
     wedo=[
-        dict(prompt="Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", work=QR, a="QR 7 and 25 dh", multistep=True,
+        dict(prompt="Reem buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", work=QR, a="QR 7 and 25 dh", multistep=True,
              notes="Step 1: 2 × QR 1 and 50 dh = QR 3. Step 2: QR 3 + QR 4 and 25 dh = QR 7 and 25 dh."),
         dict(prompt="5 friends share QR 15 and 50 dh equally. How much does each friend get?", svg=bar2(["?", "?", "?", "?", "?"], whole="QR 15 and 50 dh", w=440, h=56, fs=28),
              work=QR, a="QR 3 and 10 dh", notes="Share means divide. Riyals: 15 ÷ 5 = 3. Dirhams: 50 ÷ 5 = 10. QR 3 and 10 dh. Check: 5 × QR 3 and 10 dh = QR 15 and 50 dh."),
         dict(prompt="Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.",
              work=mc(["1,000 dh + 675 dh", "1,000 dh − 675 dh", "675 dh − 1,000 dh"]) + fr("Her change is QR {B} and {B} dh"), a="b) 1,000 dh − 675 dh; QR 3 and 25 dh",
              notes="Change is the missing part: price + ? = what she pays. Count up: + 25 dh to QR 7, + QR 3 to QR 10: QR 3 and 25 dh (325 dh)."),
-        dict(prompt="A toy costs QR 7 and 95 dh. A book costs QR 4 and 50 dh. Tiny says the book is QR 3 and 45 dh cheaper. Is Tiny right? Explain.",
+        dict(prompt="A toy costs QR 7 and 95 dh. A book costs QR 4 and 50 dh. Hamad says the book is QR 3 and 45 dh cheaper. Is Hamad right? Explain.",
              work=fr(pick("yes", "no")) + fr("because") + lines(1), a="Yes. QR 7 and 95 dh − QR 4 and 50 dh = QR 3 and 45 dh.",
-             notes="Cheaper by: find the difference. Riyals 7 − 4 = 3, dirhams 95 − 50 = 45: QR 3 and 45 dh. Tiny is right."),
+             notes="Cheaper by: find the difference. Riyals 7 − 4 = 3, dirhams 95 − 50 = 45: QR 3 and 45 dh. Hamad is right."),
     ],
     youdo=[
         dict(stars=1, prompt="A juice costs QR 2 and 25 dh. A bag costs QR 3 and 50 dh. Find the total.", svg=shop([("juice", "QR 2 and 25 dh"), ("bag", "QR 3 and 50 dh")], s=90, fs=26),
@@ -80,7 +80,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find the difference between QR 3 and 70 dh and QR 8 and 45 dh.", work=QR, a="QR 4 and 75 dh"),
-        dict(wide=True, prompt="Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", work=QR, a="QR 7 and 25 dh", multistep=False),
+        dict(wide=True, prompt="Reem buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", work=QR, a="QR 7 and 25 dh", multistep=False),
     ],
 )
 L["student_intro"] = "In this lesson we will solve word problems with money. We draw a bar model first."
@@ -101,11 +101,11 @@ L["guide"] = guide(
            "“First I need to ___. Then I need to ___.”", "“Does the answer make sense? Check with an estimate.”"],
     routine="Read it, draw the bar, say the steps, calculate, check with an estimate.",
     route=["More than: add to the smaller amount (pen and book).", "Each: equal parts, multiply (3 caps).",
-           "Difference: count up on a number line.", "2 steps: multiply, then add (Rosie).", "Share: divide (5 friends).", "Change: subtract from what is paid."],
+           "Difference: count up on a number line.", "2 steps: multiply, then add (Reem).", "Share: divide (5 friends).", "Change: subtract from what is paid."],
     ido_watch=["<b>Adds 3 caps as QR 3 and 60 dh + 3:</b> “Each cap costs QR 3 and 60 dh. Draw 3 equal parts.”",
                "<b>Subtracts digit by digit for the difference:</b> “Count up from the smaller amount.”"],
     talk="Partner A draws the bar. Partner B says the steps. Together: “First I need to ___. Then I need to ___.” Swap.",
-    wedo_watch=["<b>Stops after step 1 (QR 3):</b> “Did Rosie buy only the drinks?”", "<b>Shares only the riyals (QR 3 and 50 dh):</b> “Share the riyals. Then share the dirhams.”"],
+    wedo_watch=["<b>Stops after step 1 (QR 3):</b> “Did Reem buy only the drinks?”", "<b>Shares only the riyals (QR 3 and 50 dh):</b> “Share the riyals. Then share the dirhams.”"],
     stuck="Act it out with notes and coins, then draw the bar. Use smaller numbers first (3 caps at QR 3).",
     indep="Check every student's first ★ problem within 2 minutes. Keep notes, coins and bar model strips on the tables. Read each question aloud.",
     skip="Protect: 1-step problems with a bar model. Leave the ★★★ problems until students choose the operation well.",
@@ -143,7 +143,7 @@ attach(L, {
           tools=[{"k": "numberline", "from": 370, "to": 850, "step": 10, "labels": "ends", "jumps": [[370, 400, "+30 dh"], [400, 800, "+QR 4"], [800, 845, "+45 dh"]]}]),
     ],
     "wedo": [
-        N("In this problem Rosie buys 3 things.", "Two steps: multiply for the 2 drinks, then add the sandwich.", ["2 × QR 1 and 50 dh = QR 3.", "QR 3 + QR 4 and 25 dh = QR 7 and 25 dh."],
+        N("In this problem Reem buys 3 things.", "Two steps: multiply for the 2 drinks, then add the sandwich.", ["2 × QR 1 and 50 dh = QR 3.", "QR 3 + QR 4 and 25 dh = QR 7 and 25 dh."],
           "Frame: “First I need to multiply. Then I need to add.”", "Draw the bar on the grid: 2 equal parts and 1 more part.",
           "Adding QR 1 and 50 dh + QR 4 and 25 dh only. Response: “How many drinks?”", tools=[PW("?", [150, 150, 425])]),
         N("In this problem friends share money.", "Share equally: divide the riyals into 5 equal parts, then the dirhams.", ["Riyals: 15 ÷ 5 = 3.", "Dirhams: 50 ÷ 5 = 10.", "QR 3 and 10 dh each.", "Check: 5 × QR 3 = QR 15, 5 × 10 dh = 50 dh."],
@@ -152,8 +152,8 @@ attach(L, {
         N("In this problem we choose the calculation.", "Change is what is left after paying: subtract the price from QR 10.",
           ["Change: subtract.", "Big amount first: 1,000 dh − 675 dh.", "Count up: + 25 dh, + QR 3.", "QR 3 and 25 dh."], "Frame: “Change means subtract.”",
           "Draw a part-whole bar: QR 10, QR 6 and 75 dh and ?", "Circling a). Response: “Does Huda get more money or less?”", tools=[PW(1000, [675, "?"])]),
-        N("In this problem we check Tiny's idea.", "Cheaper by means the difference: QR 7 and 95 dh − QR 4 and 50 dh.", ["Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.", "QR 3 and 45 dh: Tiny is right."],
-          "Frame: “Tiny is right because ___.”", "Draw 2 bars to compare.", "Adding the prices. Response: “Cheaper: how much less?”", tools=[CMP(795, 450)]),
+        N("In this problem we check Hamad's idea.", "Cheaper by means the difference: QR 7 and 95 dh − QR 4 and 50 dh.", ["Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.", "QR 3 and 45 dh: Hamad is right."],
+          "Frame: “Hamad is right because ___.”", "Draw 2 bars to compare.", "Adding the prices. Response: “Cheaper: how much less?”", tools=[CMP(795, 450)]),
     ],
     "youdo": [
         N("In this problem we find a total.", "Put together: add the 2 prices.", ["Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.", "QR 5 and 75 dh."], "Frame: “The total is ___.”",
@@ -180,7 +180,7 @@ attach(L, {
     "exit": [
         N("In this problem we find a difference.", "QR 4 and 75 dh.", ["Count up 30 dh, QR 4, 45 dh."], "Read the question aloud.", "Read aloud.",
           "Writing QR 12 and 15 dh (adds). Note it; do not correct now.", reveals="Difference: subtract."),
-        N("In this problem Rosie buys 3 things.", "QR 7 and 25 dh.", ["2 × QR 1 and 50 dh = QR 3.", "QR 3 + QR 4 and 25 dh."], "Read the question aloud.", "Read aloud.",
+        N("In this problem Reem buys 3 things.", "QR 7 and 25 dh.", ["2 × QR 1 and 50 dh = QR 3.", "QR 3 + QR 4 and 25 dh."], "Read the question aloud.", "Read aloud.",
           "Writing QR 5 and 75 dh (one drink). Note it for tomorrow.", reveals="Plans 2 steps."),
     ],
 })
@@ -241,7 +241,7 @@ done(L, warm=[
         S(["Make QR 15 and 50 dh with play money.", "Share it into 5 piles: QR 3 each, then 10 dh each.", "Each friend gets QR 3 and 10 dh."], ["Draw a bar of 1,550 dh split into 5 equal parts.", "1,550 ÷ 5 = 310 dh."], "“Share the riyals, then the dirhams.”",
           [BM(mode="share", total=1550, groups=5, each="?"), COL("/", 1550, 5)]),
         S(["Make QR 10 with play money. Take away QR 6 and 75 dh.", "Count the change: QR 3 and 25 dh."], ["Draw a bar of 1,000 dh. One part is 675 dh.", "1,000 − 675 = 325 dh."], "“Change is what is left.”", [BM(mode="partwhole", whole=1000, parts=[675, "?"]), COL("-", 1000, 675)]),
-        diff(795, 450, "Tiny is right: the book is QR 3 and 45 dh cheaper."),
+        diff(795, 450, "Hamad is right: the book is QR 3 and 45 dh cheaper."),
     ],
     "youdo": [
         add([225, 350]),
@@ -281,7 +281,7 @@ set_best(L, {
         [{"k": "numberline", "from": 370, "to": 850, "step": 10, "labels": "ends", "jumps": [[370, 400, "+30 dh"], [400, 800, "+QR 4"], [800, 845, "+45 dh"]]}, {"k": "coins", "bills": [5, 1, 1, 1], "coins": [25, 10, 10], "grade": 3}, {"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 845}, {"label": "B", "value": 370}], "diff": "?"}],
     ],
     "wedo": [
-        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}, {"k": "barbuilder", "story": "Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", "target": {"mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}}, {"k": "column", "op": "+", "a": 150, "b": 150, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}, {"k": "barbuilder", "story": "Reem buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", "target": {"mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}}, {"k": "column", "op": "+", "a": 150, "b": 150, "mode": "steps"}],
         [{"k": "barmodel", "mode": "share", "total": 1550, "groups": 5, "each": "?", "unit": "dh"}, {"k": "barbuilder", "story": "5 friends share QR 15 and 50 dh equally. How much does each friend get?", "target": {"mode": "share", "total": 1550, "groups": 5, "each": "?", "unit": "dh"}}, {"k": "column", "op": "÷", "a": 1550, "b": 5, "mode": "steps"}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [675, "?"], "unit": "dh"}, {"k": "barbuilder", "story": "Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.", "target": {"mode": "partwhole", "whole": 1000, "parts": [675, "?"], "unit": "dh"}}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": "ends", "jumps": [[0, 675, "+675"], [675, 1000, "+325"]], "label": "dh"}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 795}, {"label": "B", "value": 450}], "diff": "?", "unit": "dh"}, {"k": "column", "op": "-", "a": 795, "b": 450, "mode": "steps"}, {"k": "estimateline", "from": 400, "to": 800, "half": True, "ticks": "none", "n": 450}],
@@ -298,7 +298,7 @@ set_best(L, {
     ],
     "exit": [
         [{"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 845}, {"label": "B", "value": 370}], "diff": "?"}, {"k": "column", "op": "-", "a": 845, "b": 370, "mode": "steps"}, {"k": "estimateline", "from": 300, "to": 900, "half": True, "ticks": "none", "n": 370}],
-        [{"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}, {"k": "barbuilder", "story": "Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", "target": {"unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}}, {"k": "column", "op": "+", "a": 150, "b": 150, "mode": "steps"}],
+        [{"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}, {"k": "barbuilder", "story": "Reem buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", "target": {"unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}}, {"k": "column", "op": "+", "a": 150, "b": 150, "mode": "steps"}],
     ],
 })
 set_support_tools(L, {
@@ -361,7 +361,7 @@ WP.rcdws(L, {}, {
                     "Solve: use the inverse, ? = 1,000 − 675.", "Circle b: 1,000 dh − 675 dh.", "Check: add back, 675 + 325 = 1,000.",
                     WP.UNDO),
     ("wedo", 3): _R("QR 7 and 95 dh, and QR 4 and 50 dh", "Draw a Compare bar.", "Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.",
-                    "Solve: QR 3 and 45 dh. Tiny is right.", "Why? Point to the gap."),
+                    "Solve: QR 3 and 45 dh. Hamad is right.", "Why? Point to the gap."),
     ("youdo", 0): _R("QR 2 and 25 dh, and QR 3 and 50 dh", "Draw a Put together bar.", "Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.",
                      "Solve: QR 5 and 75 dh.", "Why? Point to the whole."),
     ("youdo", 1): _R("QR 10 and QR 6 and 40 dh", "QR 10 is 1,000 dh.", "Draw a Take away bar.", "Write 640 + ? = 1,000.",

@@ -1,0 +1,280 @@
+{
+ "warm-1": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on each vertex.",
+   "Count the dots once: 1, 2, 3, 4, 5, 6.",
+   "So the shape has 6 vertices. It is a hexagon."
+  ],
+  "why": "It has 6 vertices where its 6 sides meet, so it is a hexagon.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "It has 6 vertices."
+  ],
+  "answer": "The shape has 6 vertices, so it is a hexagon."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 50 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 60, 65 dh.",
+   "So the total is 65 dh."
+  ],
+  "why": "50 + 10 + 5 = 65 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 60, 65.",
+   "It is 65 dh."
+  ],
+  "answer": "The total is 65 dh."
+ },
+ "pre-2": {
+  "goal": "We find: 72 = 70 + ?",
+  "steps": [
+   "The whole is 72. One part is 70.",
+   "70 is the tens part.",
+   "The other part is the ones digit.",
+   "So 72 = 70 + 2."
+  ],
+  "why": "72 is 7 tens and 2 ones. 70 + 2 = 72.",
+  "say": [
+   "The whole is 72.",
+   "One part is 70.",
+   "The other part is 2."
+  ],
+  "answer": "72 = 70 + 2."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "warm-3": {
+  "goal": "We decide: which is greater, 2/9 or 6/9.",
+  "steps": [
+   "Draw 2 bars the same length, each in 9 equal parts.",
+   "Shade 2 parts and 6 parts.",
+   "The parts are the same size. Compare the shaded parts: 2 and 6.",
+   "So 6/9 is greater. Circle 6/9."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "6/9 is greater."
+  ],
+  "answer": "6/9 is greater."
+ },
+ "exit-0": {
+  "goal": "We find: 64 and 99 in Roman numerals.",
+  "steps": [
+   "64 is 60 and 4. 60 is 50 + 10: LX.",
+   "4 is 5 − 1: IV.",
+   "64 is LX and IV: LXIV.",
+   "99 is 90 and 9. 90 is 100 − 10: XC.",
+   "9 is 10 − 1: IX. 99 is XC and IX: XCIX.",
+   "So 64 = LXIV and 99 = XCIX."
+  ],
+  "why": "We write the tens, then the ones, and join them, biggest part first.",
+  "say": [
+   "I split into",
+   "tens and ones.",
+   "64 is LXIV.",
+   "99 is XCIX."
+  ],
+  "answer": "64 = LXIV. 99 = XCIX.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: what number XCVII is.",
+  "steps": [
+   "Split XCVII into parts: XC and VII.",
+   "X is before C, so take away: 100 − 10 = 90.",
+   "VII is 5 + 1 + 1 = 7.",
+   "Add the parts: 90 + 7 = 97.",
+   "So XC = 90, VII = 7 and XCVII = 97."
+  ],
+  "why": "X before C means subtract, so XC is 90, and VII after it adds 7.",
+  "say": [
+   "X before C",
+   "means subtract.",
+   "XC is 90, VII is 7.",
+   "XCVII is 97."
+  ],
+  "answer": "XC = 90. VII = 7. XCVII = 97, because X before C means 100 − 10.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: what number LXXVI is.",
+  "steps": [
+   "Split LXXVI into parts: LXX and VI.",
+   "LXX is 50 + 10 + 10 = 70.",
+   "VI is 5 + 1 = 6.",
+   "Add them all: 50 + 10 + 10 + 5 + 1 = 76.",
+   "So LXXVI = 76."
+  ],
+  "why": "The values get smaller from left to right, so we add them.",
+  "say": [
+   "The values get less,",
+   "so I add.",
+   "50, 60, 70, 75, 76.",
+   "LXXVI is 76."
+  ],
+  "answer": "50 + 10 + 10 + 5 + 1 = 76. LXXVI = 76."
+ },
+ "ido-1": {
+  "goal": "We find: XL, VI and XLVI as numbers.",
+  "steps": [
+   "Split XLVI into parts: XL and VI.",
+   "X is before L, so take away: 50 − 10 = 40.",
+   "VI is 5 + 1 = 6.",
+   "Add the parts: 40 + 6 = 46.",
+   "So XL = 40, VI = 6 and XLVI = 46."
+  ],
+  "why": "A smaller value before a bigger one subtracts, so XL is 40.",
+  "say": [
+   "X before L",
+   "means subtract.",
+   "XL is 40, VI is 6.",
+   "XLVI is 46."
+  ],
+  "answer": "XL = 40. VI = 6. XLVI = 46."
+ },
+ "ido-2": {
+  "goal": "We find: 94 in Roman numerals.",
+  "steps": [
+   "Split 94 into parts: 90 and 4.",
+   "90 is 100 − 10: X before C. 90 is XC.",
+   "4 is 5 − 1: I before V. 4 is IV.",
+   "Join them, biggest part first: XC and IV.",
+   "So 90 = XC, 4 = IV and 94 = XCIV."
+  ],
+  "why": "We write each part in Roman numerals, then join them, tens first.",
+  "say": [
+   "I split 94",
+   "into 90 and 4.",
+   "90 is XC. 4 is IV.",
+   "94 is XCIV."
+  ],
+  "answer": "90 = XC. 4 = IV. 94 = XCIV."
+ },
+ "wedo-1": {
+  "goal": "We find: 59 in Roman numerals and XCV as a number.",
+  "steps": [
+   "Split 59 into parts: 50 and 9. 50 is L.",
+   "9 is 10 − 1: IX. 59 is L and IX: LIX.",
+   "Split XCV into parts: XC and V.",
+   "XC is 100 − 10 = 90. V is 5. 90 + 5 = 95.",
+   "So 59 = LIX and XCV = 95."
+  ],
+  "why": "A smaller one before a bigger one takes away; after, it adds.",
+  "say": [
+   "I split into",
+   "tens and ones.",
+   "59 is LIX.",
+   "XCV is 95."
+  ],
+  "answer": "59 = LIX. XCV = 95.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: 7, 12 and 23 in Roman numerals.",
+  "steps": [
+   "7 is 5 + 1 + 1: VII.",
+   "12 is 10 and 2. 2 is 1 + 1: XII.",
+   "23 is 20 and 3. 20 is XX. 3 is III: XXIII.",
+   "So 7 = VII, 12 = XII and 23 = XXIII."
+  ],
+  "why": "We split into tens and ones and write the biggest part first.",
+  "say": [
+   "I split into",
+   "tens and ones.",
+   "7 is VII. 12 is XII.",
+   "23 is XXIII."
+  ],
+  "answer": "7 = VII. 12 = XII. 23 = XXIII."
+ },
+ "youdo-1": {
+  "goal": "We find: the number Eman lives at, XXIV.",
+  "steps": [
+   "Split XXIV into parts: XX and IV.",
+   "XX is 10 + 10 = 20.",
+   "I is before V, so take away: 5 − 1 = 4.",
+   "Add the parts: 20 + 4 = 24.",
+   "So Eman lives at number 24."
+  ],
+  "why": "I before V subtracts, so IV is 4, and XX adds 20.",
+  "say": [
+   "I before V: subtract.",
+   "XX is 20, IV is 4.",
+   "Eman lives at number 24."
+  ],
+  "answer": "Eman lives at number 24 (XXIV).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: LXXI = ? and XVIII.",
+  "steps": [
+   "LXXI: LXX is 50 + 10 + 10 = 70.",
+   "I is 1. 70 + 1 = 71.",
+   "XVIII: X is 10. VIII is 5 + 1 + 1 + 1 = 8.",
+   "10 + 8 = 18.",
+   "So LXXI = 71 and XVIII = 18."
+  ],
+  "why": "The values get smaller from left to right, so we add them.",
+  "say": [
+   "The values get less,",
+   "so I add.",
+   "LXXI is 71.",
+   "XVIII is 18."
+  ],
+  "answer": "LXXI = 71. XVIII = 18."
+ },
+ "youdo-3": {
+  "goal": "We find: 55, 72 and 41 in Roman numerals.",
+  "steps": [
+   "55 is 50 and 5: L and V. 55 is LV.",
+   "72 is 70 and 2. 70 is LXX. 72 is LXXII.",
+   "41 is 40 and 1. 40 is 50 − 10: XL. 41 is XLI.",
+   "So 55 = LV, 72 = LXXII and 41 = XLI."
+  ],
+  "why": "We write the tens, then the ones; 40 is 10 less than 50, so XL.",
+  "say": [
+   "I split into",
+   "tens and ones.",
+   "40 is XL.",
+   "55 is LV. 72 is LXXII."
+  ],
+  "answer": "55 = LV. 72 = LXXII. 41 = XLI."
+ },
+ "youdo-5": {
+  "goal": "We find: 26 in Roman numerals, and XIII as a number and in words.",
+  "steps": [
+   "Split 26 into parts: 20 and 6. 20 is XX. 6 is VI.",
+   "26 is XX and VI: XXVI.",
+   "Split XIII into parts: X and III. 10 + 3 = 13.",
+   "13 in words is thirteen.",
+   "So 26 = XXVI, and XIII = 13, thirteen."
+  ],
+  "why": "All three boxes in a row show the same number.",
+  "say": [
+   "I split into",
+   "tens and ones.",
+   "26 is XXVI.",
+   "XIII is 13, thirteen."
+  ],
+  "answer": "26 = XXVI. XIII = 13, thirteen.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

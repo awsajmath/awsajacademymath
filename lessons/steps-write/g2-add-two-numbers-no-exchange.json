@@ -1,0 +1,197 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "6 and 3 more make 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 26 dh.",
+   "So the total is 26 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 = 26 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26.",
+   "It is 26 dirhams."
+  ],
+  "answer": "The total is 26 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: 4 + ? = 9",
+  "steps": [
+   "The whole is 9. One part is 4.",
+   "Count on from 4 to 9: 5, 6, 7, 8, 9. That is 5.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "4 and 5 make 9. Check: 9 − 4 = 5.",
+  "say": [
+   "The whole is 9.",
+   "One part is 4.",
+   "4 and 5 make 9."
+  ],
+  "answer": "4 + 5 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: the number for 2 hundreds, 4 tens, 3 ones.",
+  "steps": [
+   "Hundreds: 2. Tens: 4. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 243."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 4 tens and 3 ones is 243.",
+  "say": [
+   "Each count in its column.",
+   "The number is 243."
+  ],
+  "answer": "The number is 243."
+ },
+ "exit-0": {
+  "goal": "We find: 345 + 432 = .",
+  "steps": [
+   "Write 345 and 432 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7.",
+   "Hundreds: 3 + 4 = 7.",
+   "So 345 + 432 = 777."
+  ],
+  "why": "We add in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "345 + 432 = 777."
+  ],
+  "answer": "345 + 432 = 777.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 212 + 147 = .",
+  "steps": [
+   "Write 212 and 147 in columns, ones under ones.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 1 + 4 = 5.",
+   "Hundreds: 2 + 1 = 3.",
+   "So 212 + 147 = 359."
+  ],
+  "why": "We add in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "212 + 147 = 359."
+  ],
+  "answer": "212 + 147 = 359."
+ },
+ "ido-1": {
+  "goal": "We find: 351 + 213 = .",
+  "steps": [
+   "Write 351 and 213 in columns, ones under ones.",
+   "Ones: 1 + 3 = 4.",
+   "Tens: 5 + 1 = 6.",
+   "Hundreds: 3 + 2 = 5.",
+   "So 351 + 213 = 564."
+  ],
+  "why": "We add in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "351 + 213 = 564."
+  ],
+  "answer": "351 + 213 = 564."
+ },
+ "pre-2": {
+  "goal": "We find: 43 + 23 = .",
+  "steps": [
+   "Write 43 and 23 in columns, ones under ones.",
+   "Ones: 3 + 3 = 6.",
+   "Tens: 4 + 2 = 6. That is 60.",
+   "So 43 + 23 = 66."
+  ],
+  "why": "We add ones with ones and tens with tens.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "43 + 23 = 66."
+  ],
+  "answer": "43 + 23 = 66."
+ },
+ "wedo-1": {
+  "goal": "We find: 206 + 503 = .",
+  "steps": [
+   "Write 206 and 503 in columns, ones under ones.",
+   "Ones: 6 + 3 = 9.",
+   "Tens: 0 + 0 = 0.",
+   "Hundreds: 2 + 5 = 7.",
+   "So 206 + 503 = 709."
+  ],
+  "why": "We add in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then each place.",
+   "206 + 503 = 709."
+  ],
+  "answer": "206 + 503 = 709."
+ },
+ "youdo-0": {
+  "goal": "We find: 34 + 53 and 711 + 140.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "34 + 53: ones 4 + 3 = 7, tens 3 + 5 = 8.",
+   "711 + 140: ones 1, tens 5, hundreds 8. That is 851.",
+   "So 34 + 53 = 87 and 711 + 140 = 851."
+  ],
+  "why": "We work in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "34 + 53 = 87.",
+   "711 + 140 = 851."
+  ],
+  "answer": "34 + 53 = 87 and 711 + 140 = 851."
+ },
+ "youdo-3": {
+  "goal": "We find: 624 + 53 and 405 + 361.",
+  "steps": [
+   "Write each pair in columns, ones under ones.",
+   "624 + 53: ones 7, tens 7, hundreds 6. That is 677.",
+   "405 + 361: ones 6, tens 6, hundreds 7. That is 766.",
+   "So 624 + 53 = 677 and 405 + 361 = 766."
+  ],
+  "why": "We work in each place on its own, ones first.",
+  "say": [
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "624 + 53 = 677.",
+   "405 + 361 = 766."
+  ],
+  "answer": "624 + 53 = 677 and 405 + 361 = 766."
+ },
+ "youdo-1": {
+  "goal": "We find: 230 km + 169 km = ? km",
+  "steps": [
+   "Draw a bar model. The parts are 230 km and 169 km.",
+   "Ones: 0 + 9 = 9.",
+   "Tens: 3 + 6 = 9.",
+   "Hundreds: 2 + 1 = 3.",
+   "So 230 km + 169 km = 399 km."
+  ],
+  "why": "The total is the 2 parts together, so we add.",
+  "say": [
+   "The total is both parts.",
+   "230 + 169 = 399.",
+   "The bus drives 399 km."
+  ],
+  "answer": "230 + 169 = 399 km."
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "warm-1": {
+  "goal": "We find: how long from 3:15 to 3:45.",
+  "steps": [
+   "Jump to 3:20: 5 minutes.",
+   "Jump to 3:45: 25 minutes.",
+   "Add the jumps: 5 + 25 = 30 minutes.",
+   "So from 3:15 to 3:45 is 30 minutes."
+  ],
+  "why": "The jumps 5 minutes + 25 minutes make 30 minutes.",
+  "say": [
+   "Start at 3:15.",
+   "Jump to 3:20 first.",
+   "It is 30 minutes."
+  ],
+  "answer": "From 3:15 to 3:45 is 30 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: 1/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1/4 is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1/4 of 20 = 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1/4 is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1/4 of 20 is 5."
+  ],
+  "answer": "1/4 of 20 = 5."
+ },
+ "ido-0": {
+  "goal": "We find: the whole when 1/4 of a number is 5.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "All 4 parts: 4 × 5 = 20.",
+   "So the whole is 5 × 4 = 20."
+  ],
+  "why": "Check: 20 ÷ 4 = 5.",
+  "say": [
+   "1 part is 5.",
+   "4 parts make the whole.",
+   "The whole is 20."
+  ],
+  "answer": "The whole is 5 × 4 = 20."
+ },
+ "ido-1": {
+  "goal": "We find: the whole when 2/5 of a number is 6.",
+  "steps": [
+   "Draw a bar in 5 equal parts. 2 parts are 6.",
+   "Find 1 part: 6 ÷ 2 = 3.",
+   "All 5 parts: 5 × 3 = 15.",
+   "So 1 part is 3. The whole is 3 × 5 = 15."
+  ],
+  "why": "Check: 15 ÷ 5 = 3, and 2 parts are 2 × 3 = 6.",
+  "say": [
+   "2 parts are 6.",
+   "1 part is 3.",
+   "The whole is 15."
+  ],
+  "answer": "1 part is 3. The whole is 3 × 5 = 15."
+ },
+ "wedo-0": {
+  "goal": "We find: the whole when 1/3 of a number is 8.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 1 part is 8.",
+   "Each part is 8. Write 8 in every part.",
+   "All 3 parts: 3 × 8 = 24.",
+   "So the parts are 8, 8 and 8. The whole is 24."
+  ],
+  "why": "Check: 24 ÷ 3 = 8.",
+  "say": [
+   "1 part is 8.",
+   "3 parts make the whole.",
+   "The whole is 24."
+  ],
+  "answer": "The parts are 8, 8 and 8. The whole is 24."
+ },
+ "wedo-1": {
+  "goal": "We find: the whole when 3/4 of a number is 30.",
+  "steps": [
+   "Draw a bar in 4 equal parts. 3 parts are 30.",
+   "Find 1 part: 30 ÷ 3 = 10.",
+   "All 4 parts: 4 × 10 = 40.",
+   "So 1 part is 10. The whole is 40."
+  ],
+  "why": "Check: 40 ÷ 4 = 10, and 3 parts are 3 × 10 = 30.",
+  "say": [
+   "3 parts are 30.",
+   "1 part is 10.",
+   "The whole is 40."
+  ],
+  "answer": "1 part is 10. The whole is 40."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Ali right that the whole is 20 ÷ 7?",
+  "steps": [
+   "Draw a bar in 7 equal parts. 2 parts are 20.",
+   "Find 1 part: 20 ÷ 2 = 10.",
+   "All 7 parts: 7 × 10 = 70.",
+   "So circle No. The whole is 70."
+  ],
+  "why": "20 is 2 parts, so we divide by 2, not 7. The whole is bigger than 20.",
+  "say": [
+   "2 parts are 20.",
+   "1 part is 10.",
+   "The whole is 70."
+  ],
+  "answer": "No. 1 part is 20 ÷ 2 = 10. The whole is 10 × 7 = 70."
+ },
+ "wedo-3": {
+  "goal": "We find: how long the race is.",
+  "steps": [
+   "Sara has run 2/3. 3,000 m is 2 parts.",
+   "Draw a bar in 3 equal parts. 2 parts are 3,000 m.",
+   "Find 1 part: 3,000 ÷ 2 = 1,500.",
+   "All 3 parts: 3 × 1,500 = 4,500.",
+   "So the race is 4,500 m."
+  ],
+  "why": "Check: 4,500 ÷ 3 = 1,500, and 2 parts are 2 × 1,500 = 3,000.",
+  "say": [
+   "2 parts are 3,000.",
+   "1 part is 1,500.",
+   "The whole is 4,500."
+  ],
+  "answer": "The race is 4,500 m."
+ },
+ "youdo-0": {
+  "goal": "We find: the whole when 1/6 of a number is 5.",
+  "steps": [
+   "Draw a bar in 6 equal parts. 1 part is 5.",
+   "Each part is 5. Write 5 in every part.",
+   "All 6 parts: 6 × 5 = 30.",
+   "So the whole is 30."
+  ],
+  "why": "Check: 30 ÷ 6 = 5.",
+  "say": [
+   "1 part is 5.",
+   "6 parts make the whole.",
+   "The whole is 30."
+  ],
+  "answer": "The whole is 30."
+ },
+ "youdo-1": {
+  "goal": "We find: the whole when 2/3 of a number is 30.",
+  "steps": [
+   "Draw a bar in 3 equal parts. 2 parts are 30.",
+   "Find 1 part: 30 ÷ 2 = 15.",
+   "All 3 parts: 3 × 15 = 45.",
+   "So 1 part is 15. The whole is 45."
+  ],
+  "why": "Check: 45 ÷ 3 = 15, and 2 parts are 2 × 15 = 30.",
+  "say": [
+   "2 parts are 30.",
+   "1 part is 15.",
+   "The whole is 45."
+  ],
+  "answer": "1 part is 15. The whole is 45."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole when 1/8 of a number is 7.",
+  "steps": [
+   "Draw a bar in 8 equal parts. 1 part is 7.",
+   "Each part is 7. Write 7 in every part.",
+   "All 8 parts: 8 × 7 = 56.",
+   "So the whole is 56."
+  ],
+  "why": "Check: 56 ÷ 8 = 7.",
+  "say": [
+   "1 part is 7.",
+   "8 parts make the whole.",
+   "The whole is 56."
+  ],
+  "answer": "The whole is 56."
+ },
+ "youdo-3": {
+  "goal": "We find: the whole when 5/6 is 45, and circle it.",
+  "steps": [
+   "Draw a bar in 6 equal parts. 5 parts are 45.",
+   "Find 1 part: 45 ÷ 5 = 9.",
+   "All 6 parts: 6 × 9 = 54.",
+   "So circle b) 54."
+  ],
+  "why": "Check: 54 ÷ 6 = 9, and 5 parts are 45.",
+  "say": [
+   "5 parts are 45.",
+   "1 part is 9.",
+   "The whole is 54."
+  ],
+  "answer": "The whole is b) 54."
+ },
+ "youdo-4": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "1/5 is 4. All 5 parts: 5 × 4 = 20. True.",
+   "2/3 is 12. 1 part is 6. All 3 parts: 3 × 6 = 18. False.",
+   "3/4 is 9. 1 part is 3. All 4 parts: 4 × 3 = 12. True.",
+   "So True, False, True."
+  ],
+  "why": "Find 1 part, then all the parts: 20, 18 and 12.",
+  "say": [
+   "1/5 is 4: true.",
+   "2/3 is 12: whole is 18.",
+   "3/4 is 9: true."
+  ],
+  "answer": "True. False (the whole is 18). True."
+ },
+ "youdo-5": {
+  "goal": "We find: how much juice was in the full bottle.",
+  "steps": [
+   "Draw a bar in 4 equal parts. Majid drinks 3 parts.",
+   "1 part is left: 100 ml.",
+   "All 4 parts: 4 × 100 = 400.",
+   "So the full bottle had 400 ml."
+  ],
+  "why": "100 ml is 1 fourth, and 4 fourths make the whole: 400 ml.",
+  "say": [
+   "1 fourth is left.",
+   "1 fourth is 100 ml.",
+   "The whole is 400 ml."
+  ],
+  "answer": "The full bottle had 400 ml."
+ },
+ "youdo-6": {
+  "goal": "We decide: which whole is greater, A or B.",
+  "steps": [
+   "A: 3 parts are 30. 1 part is 10. 4 parts: 4 × 10 = 40.",
+   "B: 5 parts are 30. 1 part is 6. 6 parts: 6 × 6 = 36.",
+   "40 is more than 36.",
+   "So circle A. Its whole is 40."
+  ],
+  "why": "A’s whole is 40 and B’s whole is 36.",
+  "say": [
+   "A: whole is 40.",
+   "B: whole is 36.",
+   "A is greater."
+  ],
+  "answer": "A is greater: 40 > 36."
+ },
+ "exit-0": {
+  "goal": "We find: the whole when 1/5 of a number is 9.",
+  "steps": [
+   "Draw a bar in 5 equal parts. 1 part is 9.",
+   "Each part is 9. Write 9 in every part.",
+   "All 5 parts: 5 × 9 = 45.",
+   "So the whole is 45."
+  ],
+  "why": "Check: 45 ÷ 5 = 9.",
+  "say": [
+   "1 part is 9.",
+   "5 parts make the whole.",
+   "The whole is 45."
+  ],
+  "answer": "The whole is 45.",
+  "note": "Exit answer key is empty; 45 is worked out (9 × 5)."
+ },
+ "exit-1": {
+  "goal": "We find: the whole when 2/7 of a number is 8.",
+  "steps": [
+   "Draw a bar in 7 equal parts. 2 parts are 8.",
+   "Find 1 part: 8 ÷ 2 = 4.",
+   "All 7 parts: 7 × 4 = 28.",
+   "So 1 part is 4. The whole is 28."
+  ],
+  "why": "Check: 28 ÷ 7 = 4, and 2 parts are 2 × 4 = 8.",
+  "say": [
+   "2 parts are 8.",
+   "1 part is 4.",
+   "The whole is 28."
+  ],
+  "answer": "1 part is 4. The whole is 28.",
+  "note": "Exit answer key is empty; 4 and 28 are worked out (8 ÷ 2, 4 × 7)."
+ },
+ "youdo-7": {
+  "goal": "We find: the school’s money, and how much is left.",
+  "steps": [
+   "Draw a bar in 5 equal parts. 2 parts are QR 600.",
+   "Find 1 part: 600 ÷ 2 = 300.",
+   "All 5 parts: 5 × 300 = 1,500.",
+   "Left: 1,500 − 600 = 900.",
+   "So the school has QR 1,500. QR 900 is left."
+  ],
+  "why": "Check: 2 parts of 300 are 600, and the other 3 parts are 900.",
+  "say": [
+   "2 parts are QR 600.",
+   "1 part is QR 300.",
+   "The whole is QR 1,500."
+  ],
+  "answer": "The school has QR 1,500. QR 900 is left."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Turn it: 6 × 5 = 5 × 6.",
+   "Count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "That is 5 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "5 jumps of 6 land on 30.",
+  "say": [
+   "Count in 6s, 5 times.",
+   "6, 12, 18, 24, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 20 ÷ 2 = ?",
+  "steps": [
+   "Count up in 2s to 20: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "Count the jumps: 10.",
+   "So 20 ÷ 2 = 10."
+  ],
+  "why": "10 × 2 = 20.",
+  "say": [
+   "How many 2s in 20?",
+   "20 ÷ 2 = 10."
+  ],
+  "answer": "20 ÷ 2 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: 347 + 286 = .",
+  "steps": [
+   "Write 347 over 286, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 8 + the exchanged 1 = 13.",
+   "Exchange 10 tens for 1 hundred. 3 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 347 + 286 = 633."
+  ],
+  "why": "10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+  "say": [
+   "Ones, then tens, then hundreds.",
+   "Exchange 10 ones for 1 ten.",
+   "Exchange 10 tens for 1 hundred.",
+   "347 + 286 = 633."
+  ],
+  "answer": "347 + 286 = 633."
+ }
+}

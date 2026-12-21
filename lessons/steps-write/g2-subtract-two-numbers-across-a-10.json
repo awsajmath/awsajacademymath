@@ -1,0 +1,246 @@
+{
+ "warm-0": {
+  "goal": "We find: 13 − 6 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 6 is 3 and 3.",
+   "10 − 3 = 7.",
+   "So 13 − 6 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 6 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "3 more back is 7.",
+   "13 − 6 = 7."
+  ],
+  "answer": "13 − 6 = 7."
+ },
+ "warm-1": {
+  "goal": "We decide: is the shaded part one half or one quarter?",
+  "steps": [
+   "Count the equal parts: 2.",
+   "Put a check on each shaded part. Count the checks: 1.",
+   "One half is 1 of 2 equal parts. One quarter is 1 of 4.",
+   "So one half (1/2) is shaded."
+  ],
+  "why": "The shape has 2 equal parts and 1 is shaded. That is one half.",
+  "say": [
+   "There are 2 equal parts.",
+   "1 part is shaded.",
+   "One half is shaded."
+  ],
+  "answer": "One half (1/2) is shaded."
+ },
+ "pre-1": {
+  "goal": "We find: the missing part in 562 = 500 + 50 + ?.",
+  "steps": [
+   "50 uses 5 of the 6 tens. Exchange the last ten for 10 ones.",
+   "Add the 10 ones to the 2 ones.",
+   "So 562 = 500 + 50 + 12."
+  ],
+  "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "Now 12 ones."
+  ],
+  "answer": "The missing part is 12. 562 = 500 + 50 + 12."
+ },
+ "youdo-5": {
+  "goal": "We find: the difference between the 2 ribbons.",
+  "steps": [
+   "Draw 2 bars from the same start: 262 cm and 129 cm.",
+   "The extra part of the longer bar is the difference.",
+   "Ones: 2 − 9? Not enough. Exchange 1 ten for 10 ones.",
+   "12 − 9 = 3.",
+   "Tens: 5 − 2 = 3. Hundreds: 2 − 1 = 1.",
+   "So 262 cm − 129 cm = 133 cm."
+  ],
+  "why": "The difference is the gap between the bars, so we subtract.",
+  "say": [
+   "Difference means subtract.",
+   "2 − 9: I exchange.",
+   "262 − 129 = 133.",
+   "The difference is 133 cm."
+  ],
+  "answer": "262 cm − 129 cm = 133 cm. The difference is 133 cm."
+ },
+ "pre-2": {
+  "goal": "We find: 234 − 123 = .",
+  "steps": [
+   "Write 234 and 123 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 3 − 2 = 1.",
+   "Hundreds: 2 − 1 = 1.",
+   "So 234 − 123 = 111."
+  ],
+  "why": "We take away each place from the same place. Check: 111 + 123 = 234.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "Then tens, then hundreds.",
+   "234 − 123 = 111."
+  ],
+  "answer": "234 − 123 = 111."
+ },
+ "warm-3": {
+  "goal": "We find: 36 + 48 = .",
+  "steps": [
+   "Write 36 over 48, ones under ones.",
+   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. 4 ones left.",
+   "Tens: 3 + 4 + the exchanged 1 = 8.",
+   "So 36 + 48 = 84."
+  ],
+  "why": "10 ones make 1 ten, so we exchange them and add the ten to the tens.",
+  "say": [
+   "Add the ones first.",
+   "6 + 8 = 14.",
+   "Exchange 10 ones for 1 ten.",
+   "36 + 48 = 84."
+  ],
+  "answer": "36 + 48 = 84."
+ },
+ "exit-0": {
+  "goal": "We find: 62 − 18.",
+  "steps": [
+   "Write 62 over 18, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 6 is now 5. 5 − 1 = 4.",
+   "So 62 − 18 = 44."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 5 − 1 = 4.",
+   "62 − 18 = 44."
+  ],
+  "answer": "62 − 18 = 44.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 451 − 325.",
+  "steps": [
+   "Write 451 over 325, ones under ones. Ones: 1 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 11 − 5 = 6.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "Hundreds: 4 − 3 = 1.",
+   "So 451 − 325 = 126."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 11 − 5 = 6.",
+   "Tens: 4 − 2 = 2.",
+   "451 − 325 = 126."
+  ],
+  "answer": "Exchange: 4 tens and 11 ones. 11 − 5 = 6. 4 − 2 = 2. 4 − 3 = 1. 451 − 325 = 126."
+ },
+ "wedo-0": {
+  "goal": "We find: 362 − 147.",
+  "steps": [
+   "Write 362 over 147, ones under ones. Ones: 2 is less than 7.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 7 = 5.",
+   "Tens: 6 is now 5. 5 − 4 = 1.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 362 − 147 = 215."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 7 = 5.",
+   "Tens: 5 − 4 = 1.",
+   "362 − 147 = 215."
+  ],
+  "answer": "Exchange: 5 tens and 12 ones. 12 − 7 = 5. 5 − 4 = 1. 3 − 1 = 2. 362 − 147 = 215."
+ },
+ "wedo-1": {
+  "goal": "We find: 380 − 164.",
+  "steps": [
+   "Write 380 over 164, ones under ones. Ones: 0 is less than 4.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 4 = 6.",
+   "Tens: 8 is now 7. 7 − 6 = 1.",
+   "Hundreds: 3 − 1 = 2.",
+   "So 380 − 164 = 216."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 4 = 6.",
+   "Tens: 7 − 6 = 1.",
+   "380 − 164 = 216."
+  ],
+  "answer": "Exchange: 7 tens and 10 ones. 10 − 4 = 6. 7 − 6 = 1. 3 − 1 = 2. 380 − 164 = 216."
+ },
+ "youdo-0": {
+  "goal": "We find: 254 − 125 = ? and 735 − 218.",
+  "steps": [
+   "Write each one in columns, ones under ones. Start with the ones.",
+   "254 − 125 = 129. Exchange 1 ten: 14 − 5 = 9 ones.",
+   "735 − 218 = 517. Exchange 1 ten: 15 − 8 = 7 ones.",
+   "So 254 − 125 = 129 and 735 − 218 = 517."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "254 − 125 = 129.",
+   "735 − 218 = 517."
+  ],
+  "answer": "254 − 125 = 129. 735 − 218 = 517."
+ },
+ "youdo-1": {
+  "goal": "We find: 482 − 136.",
+  "steps": [
+   "Write 482 over 136, ones under ones. Ones: 2 is less than 6.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 6 = 6.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 482 − 136 = 346."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 12 − 6 = 6.",
+   "Tens: 7 − 3 = 4.",
+   "482 − 136 = 346."
+  ],
+  "answer": "After the exchange: 4 hundreds, 7 tens and 12 ones. 482 − 136 = 346.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 415 − 109.",
+  "steps": [
+   "Write 415 over 109, ones under ones. Ones: 5 is less than 9.",
+   "Exchange 1 ten for 10 ones. Ones: 15 − 9 = 6.",
+   "Tens: 1 is now 0. 0 − 0 = 0. Write the 0.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 415 − 109 = 306."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 15 − 9 = 6.",
+   "Tens: 0 − 0 = 0.",
+   "415 − 109 = 306."
+  ],
+  "answer": "415 − 109 = 306.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: how many marbles Khalid has.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 243 and 135.",
+   "Draw a Compare bar. Ahmed’s bar is 243. Khalid’s bar is 135 shorter. Khalid’s bar is the ? box.",
+   "Khalid has 135 fewer: 243 − 135.",
+   "Write 243 − 135 in columns. Start with the ones. Exchange when you need to.",
+   "So 243 − 135 = 108. Khalid has 108 marbles."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 135 + 108 = 243.",
+  "say": [
+   "A part is missing.",
+   "243 − 135 = 108.",
+   "Khalid has 108 marbles."
+  ],
+  "answer": "Khalid has 108 marbles."
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "warm-0": {
+  "goal": "We find: 4, 5, 6, ?",
+  "steps": [
+   "Read 4, 5, 6.",
+   "Each number is 1 more.",
+   "1 more than 6 is 7.",
+   "So the next number is 7."
+  ],
+  "why": "Counting forwards, 7 is 1 more than 6.",
+  "say": [
+   "Each number is 1 more.",
+   "4, 5, 6, 7."
+  ],
+  "answer": "The next number is 7."
+ },
+ "warm-1": {
+  "goal": "We find: the row with more.",
+  "steps": [
+   "Match the top and bottom counters 1 to 1.",
+   "The top row has some left over.",
+   "So the top row has more. Circle it."
+  ],
+  "why": "The top row has counters left over after matching.",
+  "say": [
+   "I match them 1 to 1.",
+   "Some are left over.",
+   "The top row has more."
+  ],
+  "answer": "The top row has more."
+ },
+ "warm-2": {
+  "goal": "We find: the bigger number, 17 or 12.",
+  "steps": [
+   "17 and 12 both have 1 ten.",
+   "Look at the ones: 7 and 2.",
+   "7 ones is more than 2 ones.",
+   "So 17 is bigger. Circle 17."
+  ],
+  "why": "The tens are the same, and 7 ones is more than 2 ones.",
+  "say": [
+   "Both have 1 ten.",
+   "7 ones is more than 2.",
+   "17 is bigger."
+  ],
+  "answer": "17 is bigger."
+ },
+ "warm-3": {
+  "goal": "We find: what number is the arrow on?",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s to the arrow.",
+   "10, 20, 30, 40, 50, 60, 70.",
+   "So the arrow is on 70."
+  ],
+  "why": "The arrow is 7 tens from 0, and 7 tens is 70.",
+  "say": [
+   "Each mark is 10 more.",
+   "I count in 10s.",
+   "The arrow is on 70."
+  ],
+  "answer": "The arrow is on 70."
+ },
+ "pre-0": {
+  "goal": "We find: the whole. The parts are 4 and 2.",
+  "steps": [
+   "The parts are 4 and 2.",
+   "Count on from 4: 5, 6.",
+   "So the whole is 6."
+  ],
+  "why": "4 and 2 make 6.",
+  "say": [
+   "The parts are 4 and 2.",
+   "4 and 2 make 6.",
+   "The whole is 6."
+  ],
+  "answer": "The whole is 6."
+ },
+ "pre-1": {
+  "goal": "We find: 3 red and 1 yellow. 3 + 1 = ?",
+  "steps": [
+   "Count the red: 3.",
+   "Count on the yellow: 4.",
+   "So 3 + 1 = 4."
+  ],
+  "why": "1 more than 3 is 4.",
+  "say": [
+   "I count on from 3.",
+   "3 + 1 = 4."
+  ],
+  "answer": "3 + 1 = 4."
+ },
+ "pre-2": {
+  "goal": "We decide: is 6 = 5 + 1 true or false?",
+  "steps": [
+   "Read it: 6 is equal to 5 plus 1.",
+   "Count on 1 from 5: 6.",
+   "5 + 1 is 6. Both sides are 6.",
+   "So 6 = 5 + 1 is True."
+  ],
+  "why": "5 and 1 make 6, so both sides are the same.",
+  "say": [
+   "Equal means the same amount.",
+   "5 and 1 make 6.",
+   "It is true."
+  ],
+  "answer": "It is True. 6 = 5 + 1."
+ },
+ "ido-0": {
+  "goal": "We find: 1 + 4 = ? We know 4 + 1 = 5.",
+  "steps": [
+   "4 + 1 = 5. The parts are 4 and 1.",
+   "Switch the parts: 1 + 4.",
+   "Same parts, same whole.",
+   "So 1 + 4 = 5."
+  ],
+  "why": "We switched the parts, but the counters are the same, so still 5.",
+  "say": [
+   "The parts change places.",
+   "The whole stays the same.",
+   "So 1 + 4 = 5."
+  ],
+  "answer": "1 + 4 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: ? = 5 + 3. The whole goes first.",
+  "steps": [
+   "The parts are 5 and 3.",
+   "Count on from 5: 6, 7, 8.",
+   "The whole is 8. Write it first.",
+   "So 8 = 5 + 3, and 8 = 3 + 5."
+  ],
+  "why": "5 and 3 make 8, and the whole can go first.",
+  "say": [
+   "The whole can go first.",
+   "5 + 3 = 8.",
+   "So 8 = 5 + 3."
+  ],
+  "answer": "8 = 5 + 3."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 + 5 = ? We know 5 + 4 = 9.",
+  "steps": [
+   "5 + 4 = 9. The whole is 9.",
+   "Switch the parts: 4 + 5.",
+   "The whole stays 9.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "Same parts in a new order, so the whole is still 9.",
+  "say": [
+   "The parts change places.",
+   "The whole stays 9.",
+   "So 4 + 5 = 9."
+  ],
+  "answer": "4 + 5 = 9."
+ },
+ "wedo-1": {
+  "goal": "We find: 10 = 6 + ?",
+  "steps": [
+   "The whole on top is 10.",
+   "One part is 6.",
+   "Count on from 6 to 10: 7, 8, 9, 10.",
+   "That is 4.",
+   "So 10 = 6 + 4."
+  ],
+  "why": "6 and 4 make 10.",
+  "say": [
+   "The whole is on top.",
+   "The parts are below.",
+   "10 = 6 + 4."
+  ],
+  "answer": "10 = 6 + 4."
+ },
+ "wedo-2": {
+  "goal": "We decide: Bilal writes 4 = 9 + 5. Is Bilal right?",
+  "steps": [
+   "The whole is 9. The parts are 5 and 4.",
+   "Bilal put 4 first, as the whole.",
+   "4 is a part, not the whole.",
+   "So No, Bilal is not right. 9 = 5 + 4."
+  ],
+  "why": "9 is the whole, the biggest number, so 9 goes first.",
+  "say": [
+   "The whole is the biggest.",
+   "9 is the whole, not 4.",
+   "9 = 5 + 4."
+  ],
+  "answer": "No. The right fact is 9 = 5 + 4."
+ },
+ "wedo-3": {
+  "goal": "We find: both parts are 5. 5 + 5 = ? and ? = 5 + 5",
+  "steps": [
+   "Both parts are 5.",
+   "Count on from 5: 6, 7, 8, 9, 10.",
+   "The whole is 10.",
+   "Switch the parts: still 5 + 5. No new fact.",
+   "So 5 + 5 = 10 and 10 = 5 + 5. Only 2 facts."
+  ],
+  "why": "The parts are the same, so switching them gives the same fact.",
+  "say": [
+   "The parts are the same.",
+   "5 + 5 = 10.",
+   "10 = 5 + 5.",
+   "Only 2 facts."
+  ],
+  "answer": "5 + 5 = 10 and 10 = 5 + 5."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 + 4 = ? We know 4 + 2 = 6.",
+  "steps": [
+   "4 + 2 = 6. The whole is 6.",
+   "Switch the parts: 2 + 4.",
+   "The whole stays 6.",
+   "So 2 + 4 = 6."
+  ],
+  "why": "Same parts in a new order, so the whole is still 6.",
+  "say": [
+   "The parts change places.",
+   "The whole stays 6.",
+   "So 2 + 4 = 6."
+  ],
+  "answer": "2 + 4 = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 facts with the whole last.",
+  "steps": [
+   "The whole on top is 3.",
+   "The parts below are 2 and 1.",
+   "Parts first, whole last: 2 + 1 = 3.",
+   "Switch the parts: 1 + 2 = 3.",
+   "So 2 + 1 = 3 and 1 + 2 = 3."
+  ],
+  "why": "2 and 1 make 3, in any order.",
+  "say": [
+   "The whole is on top.",
+   "2 + 1 = 3.",
+   "1 + 2 = 3."
+  ],
+  "answer": "2 + 1 = 3 and 1 + 2 = 3."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 more facts with the whole first.",
+  "steps": [
+   "The whole is 3. Write it first.",
+   "3 = 2 + 1.",
+   "Switch the parts: 3 = 1 + 2.",
+   "So 3 = 2 + 1 and 3 = 1 + 2."
+  ],
+  "why": "2 and 1 make 3, and the whole can go first.",
+  "say": [
+   "The whole can go first.",
+   "3 = 2 + 1.",
+   "3 = 1 + 2."
+  ],
+  "answer": "3 = 2 + 1 and 3 = 1 + 2."
+ },
+ "youdo-3": {
+  "goal": "We find: a fact from the cards 6, 9, 3. The whole goes first.",
+  "steps": [
+   "Find the biggest card: 9. That is the whole.",
+   "The parts are 6 and 3.",
+   "Write the whole first, then the parts.",
+   "So 9 = 6 + 3 (or 9 = 3 + 6)."
+  ],
+  "why": "6 and 3 make 9, so 9 is the whole.",
+  "say": [
+   "The whole is the biggest.",
+   "6 and 3 make 9.",
+   "9 = 6 + 3."
+  ],
+  "answer": "9 = 6 + 3."
+ },
+ "exit-0": {
+  "goal": "We find: 2 facts with the whole first. Parts 6 and 1, whole 7.",
+  "steps": [
+   "The whole is 7. Write it first.",
+   "7 = 6 + 1.",
+   "Switch the parts: 7 = 1 + 6.",
+   "So 7 = 6 + 1 and 7 = 1 + 6."
+  ],
+  "why": "6 and 1 make 7, in any order.",
+  "say": [
+   "The whole goes first.",
+   "7 = 6 + 1.",
+   "7 = 1 + 6."
+  ],
+  "answer": "7 = 6 + 1 and 7 = 1 + 6."
+ },
+ "exit-1": {
+  "goal": "We decide: is 3 = 5 + 2 right?",
+  "steps": [
+   "The parts are 3 and 2. The whole is 5.",
+   "3 is put first, as the whole.",
+   "3 is a part, not the whole.",
+   "So No, it is not right. 5 = 3 + 2."
+  ],
+  "why": "5 is the whole, so 5 goes first: 5 = 3 + 2.",
+  "say": [
+   "The whole is the biggest.",
+   "5 is the whole, not 3.",
+   "5 = 3 + 2."
+  ],
+  "answer": "No. The right fact is 5 = 3 + 2."
+ }
+}

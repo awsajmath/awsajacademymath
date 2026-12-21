@@ -1,0 +1,243 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-1": {
+  "goal": "We find: 3 tens and 4 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 4 ones from 30.",
+   "So 3 tens is 30. 4 more ones: 34."
+  ],
+  "why": "3 tens is 30. 4 more ones make 34.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 4 ones is 34."
+  ],
+  "answer": "3 tens and 4 ones is 34."
+ },
+ "warm-2": {
+  "goal": "We decide: is 1 quarter or 3 quarters shaded?",
+  "steps": [
+   "Count the equal parts: 4. They are quarters.",
+   "Put a check on each shaded part. Count the checks: 3.",
+   "So 3 quarters is shaded. Circle 3 quarters."
+  ],
+  "why": "3 of the 4 equal parts are shaded, so it is 3 quarters.",
+  "say": [
+   "4 equal parts are quarters.",
+   "3 parts are shaded.",
+   "It is 3 quarters."
+  ],
+  "answer": "3 quarters is shaded."
+ },
+ "pre-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 3. That is the hour.",
+   "3 o’clock: yes.",
+   "6 o’clock: no. The short hand points to 3, not 6.",
+   "So circle 3 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The time is 3 o’clock. Circle 3 o’clock."
+ },
+ "exit-0": {
+  "goal": "We decide: which arrow shows the half turn.",
+  "steps": [
+   "The arrow starts facing up. The circle has 4 quarters.",
+   "A half turn is 2 quarter turns.",
+   "Move 2 quarters: 1, 2. Up turns to down.",
+   "So circle C. The arrow points down."
+  ],
+  "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "Up turns to down.",
+   "I circle C."
+  ],
+  "answer": "C: the arrow points down.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is it a full, half or quarter turn.",
+  "steps": [
+   "Look at the start and the end of the turn.",
+   "Count the quarter turns: 1, 2, 3, 4.",
+   "It ends where it started: all the way round.",
+   "So it is a full turn."
+  ],
+  "why": "4 quarter turns go all the way round, and that is a full turn.",
+  "say": [
+   "Back where it started.",
+   "All the way round.",
+   "It is a full turn."
+  ],
+  "answer": "It is a full turn."
+ },
+ "pre-1": {
+  "goal": "We decide: is the pencil left of or right of the lollipop.",
+  "steps": [
+   "Find the lollipop. Then look at the pencil.",
+   "Left is the side of your left hand.",
+   "The pencil is on the left hand side.",
+   "So the pencil is left of the lollipop."
+  ],
+  "why": "Your left hand makes an L, and the pencil is on that side.",
+  "say": [
+   "Left is my left hand.",
+   "The pencil is left of",
+   "the lollipop."
+  ],
+  "answer": "The pencil is left of the lollipop."
+ },
+ "wedo-0": {
+  "goal": "We find: where the arrow points after a half turn.",
+  "steps": [
+   "Lay your pencil on the arrow. It points up.",
+   "A half turn is 2 quarter turns.",
+   "Turn the pencil 1 quarter, then 2 quarters.",
+   "So draw the arrow pointing down."
+  ],
+  "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "Up turns to down.",
+   "The arrow points down."
+  ],
+  "answer": "The arrow points down."
+ },
+ "wedo-1": {
+  "goal": "We decide: which turn completes the sentence.",
+  "steps": [
+   "Look at the start and the end. Up to down.",
+   "Count the quarter turns: 1, 2. That is a half turn.",
+   "The arrow goes the other way from clock hands: counterclockwise.",
+   "So it is a half turn counterclockwise."
+  ],
+  "why": "2 quarter turns make a half turn, and the other way from clock hands is counterclockwise.",
+  "say": [
+   "Up to down is halfway.",
+   "It turns the other way.",
+   "A half turn counterclockwise."
+  ],
+  "answer": "It is a half turn counterclockwise."
+ },
+ "wedo-2": {
+  "goal": "We find: where the pencil points after a quarter turn clockwise.",
+  "steps": [
+   "Lay your pencil on the pencil in the picture. It points up.",
+   "Clockwise is the way clock hands go: 12 to 3.",
+   "Turn the pencil 1 quarter turn clockwise.",
+   "So draw the pencil pointing right."
+  ],
+  "why": "Clock hands go from 12 to 3 in a quarter turn, so up turns to right.",
+  "say": [
+   "Clockwise is the clock way.",
+   "12 to 3.",
+   "Up turns to right."
+  ],
+  "answer": "The pencil points right."
+ },
+ "youdo-0": {
+  "goal": "We decide: which turn is it.",
+  "steps": [
+   "Look at the start: up. Look at the end: down.",
+   "Count the quarter turns: 1, 2.",
+   "2 quarter turns make a half turn.",
+   "So circle half. It is a half turn."
+  ],
+  "why": "Up to down is halfway round, and halfway round is a half turn.",
+  "say": [
+   "Up to down.",
+   "It is halfway round.",
+   "It is a half turn."
+  ],
+  "answer": "Half: it is a half turn."
+ },
+ "youdo-1": {
+  "goal": "We decide: which way does it turn.",
+  "steps": [
+   "Look at the start and the end of the turn.",
+   "Clockwise is the way clock hands go.",
+   "Trace the arrow. It goes the other way from clock hands.",
+   "So circle counterclockwise."
+  ],
+  "why": "Counterclockwise is the other way from the way clock hands go.",
+  "say": [
+   "Clock hands go one way.",
+   "The arrow goes the other way.",
+   "It turns counterclockwise."
+  ],
+  "answer": "It turns counterclockwise."
+ },
+ "youdo-2": {
+  "goal": "We find: where the arrow points after a full turn.",
+  "steps": [
+   "Lay your pencil on the arrow. It points right.",
+   "A full turn is 4 quarter turns: all the way round.",
+   "Turn the pencil 4 quarter turns: 1, 2, 3, 4.",
+   "So draw the arrow pointing right, back where it started."
+  ],
+  "why": "A full turn goes all the way round, so it ends where it started.",
+  "say": [
+   "A full turn is 4 quarters.",
+   "Back where it started.",
+   "The arrow points right."
+  ],
+  "answer": "The arrow points right, back where it started."
+ },
+ "youdo-4": {
+  "goal": "We find: where the pencil points after a half turn counterclockwise.",
+  "steps": [
+   "Lay your pencil on the pencil in the picture. It points up.",
+   "Counterclockwise is the other way from clock hands.",
+   "A half turn is 2 quarter turns. Turn 2 quarters: 1, 2.",
+   "So draw the pencil pointing down."
+  ],
+  "why": "A half turn goes halfway round, so the pencil faces the opposite way, either way round.",
+  "say": [
+   "A half turn is 2 quarters.",
+   "Up turns to down.",
+   "The pencil points down."
+  ],
+  "answer": "The pencil points down."
+ },
+ "youdo-5": {
+  "goal": "We decide: which arrow shows the turn.",
+  "steps": [
+   "The arrow starts facing right.",
+   "Clockwise is the way clock hands go: 3 to 6.",
+   "Move 1 quarter clockwise. Right turns to down.",
+   "So circle C. The arrow points down."
+  ],
+  "why": "On a clock, a quarter turn clockwise from 3 goes to 6, so right turns to down.",
+  "say": [
+   "Clockwise is the clock way.",
+   "3 to 6.",
+   "Right turns to down.",
+   "I circle C."
+  ],
+  "answer": "C: the arrow points down."
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "warm-2": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ },
+ "warm-1": {
+  "goal": "We find: 682 rounded to the nearest hundred.",
+  "steps": [
+   "682 is between 600 and 700.",
+   "Mark halfway: 650.",
+   "682 is after halfway.",
+   "682 is nearer 700 than 600.",
+   "So 682 rounds to 700."
+  ],
+  "why": "682 is after halfway, 650, so it is nearer 700.",
+  "say": [
+   "682 is between 600 and 700.",
+   "It is after halfway.",
+   "682 rounds to 700."
+  ],
+  "answer": "682 rounds to 700."
+ },
+ "pre-0": {
+  "goal": "We find: how many degrees in a right angle.",
+  "steps": [
+   "A full turn is 360°.",
+   "A right angle is 1 of 4 equal parts of a full turn.",
+   "Share 360° into 4 equal parts: 360 ÷ 4.",
+   "So 360 ÷ 4 = 90. A right angle is 90°."
+  ],
+  "why": "4 right angles make a full turn, so each one is a quarter of 360°.",
+  "say": [
+   "A full turn is 360°.",
+   "4 right angles make a turn.",
+   "360 ÷ 4 = 90.",
+   "A right angle is 90°."
+  ],
+  "answer": "A right angle = 90 degrees."
+ },
+ "pre-1": {
+  "goal": "We find: how many degrees in a straight line.",
+  "steps": [
+   "A straight line is a half turn: 2 right angles.",
+   "Each right angle is 90°.",
+   "Add: 90° + 90°.",
+   "So 90° + 90° = 180°. A straight line is 180°."
+  ],
+  "why": "2 right angles side by side make a straight line.",
+  "say": [
+   "A straight line is 2 right angles.",
+   "90 + 90 = 180.",
+   "A straight line is 180°."
+  ],
+  "answer": "A straight line = 180 degrees."
+ },
+ "pre-2": {
+  "goal": "We decide: is the angle less than or greater than a right angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The other line is inside the paper corner.",
+   "So the angle is less than a right angle."
+  ],
+  "why": "An angle that fits inside a square corner turns less than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It fits inside.",
+   "It is less than a right angle."
+  ],
+  "answer": "Less than a right angle."
+ },
+ "wedo-2": {
+  "goal": "We find: which angles are acute, obtuse and reflex.",
+  "steps": [
+   "Acute: less than 90°. Obtuse: 90° to 180°. Reflex: more than 180°.",
+   "12° is less than 90°: acute.",
+   "91° is between 90° and 180°: obtuse.",
+   "199° is more than 180°: reflex.",
+   "89° is less than 90°: acute.",
+   "So acute: 12° and 89°. Obtuse: 91°. Reflex: 199°."
+  ],
+  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
+  "say": [
+   "Compare with 90°.",
+   "Then compare with 180°.",
+   "89 is acute. 91 is obtuse."
+  ],
+  "answer": "Acute: 12° and 89°. Obtuse: 91°. Reflex: 199°."
+ },
+ "warm-3": {
+  "goal": "We find: 756 − 389 = .",
+  "steps": [
+   "Write 756 over 389, ones under ones.",
+   "Ones: 6 is less than 9. Exchange 1 ten: 16 − 9 = 7.",
+   "Tens: 4 is less than 8. Exchange 1 hundred: 14 − 8 = 6.",
+   "Hundreds: 6 − 3 = 3.",
+   "So 756 − 389 = 367."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "756 − 389 = 367."
+  ],
+  "answer": "756 − 389 = 367."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 25 = .",
+  "steps": [
+   "Write 25 with 4 under the ones.",
+   "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",
+   "Tens: 2 × 4 = 8. 8 + 2 = 10.",
+   "So 4 × 25 = 100."
+  ],
+  "why": "We multiply each place by 4, and 10 of one place make 1 of the next place.",
+  "say": [
+   "Multiply each place by 4.",
+   "Start with the ones.",
+   "10 or more: exchange.",
+   "4 × 25 = 100."
+  ],
+  "answer": "4 × 25 = 100."
+ },
+ "ido-0": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle is smaller than the paper corner.",
+   "So the angle is acute. Circle acute."
+  ],
+  "why": "An acute angle is smaller than a right angle.",
+  "say": [
+   "Check with a paper corner.",
+   "It is smaller than the corner.",
+   "It is acute."
+  ],
+  "answer": "The angle is acute."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle is bigger than the paper corner. It is smaller than the straight line.",
+   "So the angle is obtuse. Circle obtuse."
+  ],
+  "why": "An obtuse angle is bigger than a right angle and smaller than a straight line.",
+  "say": [
+   "Check the corner and the straight line.",
+   "It is between them.",
+   "It is obtuse."
+  ],
+  "answer": "The angle is obtuse."
+ },
+ "ido-2": {
+  "goal": "We decide: the name of the angle.",
+  "steps": [
+   "Put a paper corner on the angle, one side on a line.",
+   "The gold line is a straight line: 2 right angles.",
+   "Acute is smaller than a right angle. Obtuse is between a right angle and a straight line. Reflex is bigger than a straight line.",
+   "The angle goes past the gold straight line. It is bigger than the straight line.",
+   "So the angle is reflex. Circle reflex."
+  ],
+  "why": "A reflex angle is bigger than a straight line.",
+  "say": [
+   "Check with a straight line.",
+   "It goes past the straight line.",
+   "It is reflex."
+  ],
+  "answer": "The angle is reflex."
+ },
+ "youdo-2": {
+  "goal": "We decide: the name of each angle.",
+  "steps": [
+   "Acute is less than 90°. Obtuse is between 90° and 180°. Reflex is more than 180°.",
+   "45° is less than 90°: acute.",
+   "120° is between 90° and 180°: obtuse.",
+   "300° is more than 180°: reflex.",
+   "So 45° acute, 120° obtuse, 300° reflex."
+  ],
+  "why": "A right angle is 90° and a straight line is 180°, so we compare each angle with them.",
+  "say": [
+   "Compare with 90°.",
+   "Then compare with 180°.",
+   "Name each angle."
+  ],
+  "answer": "45° acute, 120° obtuse, 300° reflex."
+ },
+ "youdo-5": {
+  "goal": "We decide: which angle is obtuse.",
+  "steps": [
+   "Obtuse is between 90° and 180°.",
+   "85° is less than 90°. 90° is a right angle.",
+   "190° is more than 180°.",
+   "So 105° is obtuse. Circle 105°."
+  ],
+  "why": "105° is more than a right angle and less than a straight line.",
+  "say": [
+   "Obtuse is between 90° and 180°.",
+   "85 and 90 are too small.",
+   "190 is too big.",
+   "105° is obtuse."
+  ],
+  "answer": "105°."
+ }
+}

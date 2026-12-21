@@ -14,7 +14,7 @@
   "c55915e67e": "Choice of 2: show only B and an empty glass. Ask, which is halfway up?",
   "a9a2b0a5e6": "Pair it: point to the higher bottle (more), then the lower bottle (less).",
   "f712da4476": "Fewer: compare 2 glasses first, then all 4. Ask, which is highest?",
-  "361ba3e455": "Say it first: same height, wider glass, more water. Then ask, true or false?",
+  "fda5d7d3e5": "Say it first: same height, wider glass, more water. Then ask, true or false?",
   "9af9662c55": "Give the first step: A's level is marked across B. Student colors below it.",
   "ab0c5b953f": "Say it first: higher water is more. Then circle.",
   "2109e12cf1": "Say it first: lower water is less. Then circle.",
@@ -23,7 +23,7 @@
   "771378ec21": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "53156b474a": "Point: student points to jug B first. Ask, is B higher or lower?",
   "184cc55c0f": "Partly done: B (least) is placed. Student orders A and C.",
-  "86e3a6dbcb": "Say it first: same height, wider glass, more water. Then ask, true or false?",
+  "6f31166438": "Say it first: same height, wider glass, more water. Then ask, true or false?",
   "cb1cf5fe7e": "Give the first step: B's level is marked across A. Student colors below it.",
   "5d795a775e": "Partly done: a line marks the middle. Student colors up to it."
  }

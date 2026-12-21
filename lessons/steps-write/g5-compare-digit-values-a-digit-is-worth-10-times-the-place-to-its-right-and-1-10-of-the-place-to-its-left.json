@@ -1,0 +1,116 @@
+{
+ "pre-1": {
+  "goal": "We find: 30 × 10.",
+  "steps": [
+   "Write 30 in a place value chart: 3 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 30 × 10 = 300."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 300 ÷ 10 = 30.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "30 × 10 = 300."
+  ],
+  "answer": "30 × 10 = 300."
+ },
+ "pre-2": {
+  "goal": "We find: 500 ÷ 10.",
+  "steps": [
+   "Write 500 in a place value chart: 5 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "5 hundreds become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 500 ÷ 10 = 50."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 50 × 10 = 500.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "500 ÷ 10 = 50."
+  ],
+  "answer": "500 ÷ 10 = 50."
+ },
+ "wedo-2": {
+  "goal": "We find: 10 × 0.07.",
+  "steps": [
+   "10 × 0.07 is the same as 0.07 × 10.",
+   "Write 0.07 in a place value chart: 7 hundredths.",
+   "× 10: every digit moves 1 place to the left.",
+   "7 hundredths become 7 tenths.",
+   "Write 0 in the ones.",
+   "So 10 × 0.07 = 0.7."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 0.7 ÷ 10 = 0.07.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 0.07 = 0.7."
+  ],
+  "answer": "10 × 0.07 = 0.7."
+ },
+ "youdo-1": {
+  "goal": "We find: 10 × 40.",
+  "steps": [
+   "10 × 40 is the same as 40 × 10.",
+   "Write 40 in a place value chart: 4 tens.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 40 = 400."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 400 ÷ 10 = 40.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 40 = 400."
+  ],
+  "answer": "10 × 40 = 400."
+ },
+ "pre-0": {
+  "goal": "We find: the value of the 4 in 3,456.",
+  "steps": [
+   "Find the 4 in 3,456.",
+   "The 4 is in the hundreds column.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds column: 4 hundreds is 400.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The 4 is worth 400."
+ },
+ "warm-1": {
+  "goal": "We find: 84 ÷ 4 = ?",
+  "steps": [
+   "8 ÷ 4 = 2. 4 ÷ 4 = 1.",
+   "So 84 ÷ 4 = 21."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "84 ÷ 4 = 21."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ }
+}

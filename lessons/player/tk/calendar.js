@@ -6,7 +6,9 @@
    days between; in the year, tap a month to open it. Under the picture: Month − / + (the next or last month) and
    1 week later (from the picked date). Behind the gear: Month | Year, Week starts Sunday | Monday, The 1st is a − / +,
    Days in the month − / +, Highlight the picked date. Readings: Days between (a "?"), and in the
-   year, Days in the year (a "?"). Show steps: count on a week at a time from the first date, then the days left. */
+   year, Months in the year (or Days in the year when the problem asks for days) (a "?"). highlight: [2, 1] (2 dates side by
+   side): today lit, the other date is the answer (The day before / after, a "?", blue once shown). Show steps (and Show me):
+   count on a week at a time from the first date, then the days left; or today, then 1 day back (or on). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
@@ -22,6 +24,10 @@
   const yearDays = s => mLen(1, s.y) === 29 ? '366' : '365';
   const between = s => s.pick.length === 2 ? Math.abs(s.pick[1] - s.pick[0]) : null;
   const daysTxt = n => { const w = Math.floor(n / 7), r = n % 7; return W2.plural(n, 'day') + (w ? ` = ${W2.plural(w, 'week')}${r ? ' and ' + W2.plural(r, 'day') : ''}` : ''); };
+  const BL = x => `<span style="color:var(--dm-blue)">${TK.util.esc(x)}</span>`;          // an answer: blue
+  const ansOn = s => s.view === 'month' && s.ans != null && s.ans <= s.len && !s.pick.length;
+  const today = s => +Object.keys(s.hl).find(d => Math.abs(d - s.ans) === 1);
+  const dayName = (s, d) => `${WD[(s.first + d - 1) % 7]} ${d}`;
   const def = {
     key: 'calendar', title: 'Calendar', icon: '📅', place: 'tab', kit: 'Table', headH: 0, winId: 'p-calendar',
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
@@ -30,14 +36,22 @@
       const y = Number.isFinite(num(cfg.year, NaN)) ? int(cfg.year, now.getFullYear()) : now.getFullYear();
       const s0 = dayIdx(cfg.start), first = s0 >= 0 ? s0 : new Date(y, m, 1).getDay();
       const len = Number.isFinite(num(cfg.days, NaN)) ? clamp(int(cfg.days, 30), 28, 31) : mLen(m, y);
-      const hl = {}; W2.list(cfg.highlight).map(x => int(x, NaN)).filter(d => d >= 1 && d <= len).forEach(d => { hl[d] = 1; });
+      const hl = {}, hs = W2.list(cfg.highlight).map(x => int(x, NaN)).filter(d => d >= 1 && d <= len);
       const pick = [num(cfg.from, NaN), num(cfg.to, NaN)].filter(Number.isFinite).map(Math.round).filter(d => d >= 1 && d <= len);
-      return { m, y, first, len, ws: /mon/i.test(String(cfg.weekStart || '')) ? 1 : 0, hl, pick, view: cfg.mode === 'year' ? 'year' : 'month', title: cfg.title || null, rev: {} };
+      // "find yesterday" / "the day after": 2 dates side by side, the first is today, the second is the answer (a "?",
+      // blue once shown) (tool audit 18 Dec: both lit gave the answer away)
+      const ans = !pick.length && hs.length === 2 && Math.abs(hs[0] - hs[1]) === 1 ? hs[1] : null;
+      hs.forEach(d => { if (d !== ans) hl[d] = 1; });
+      // the year: count the months, or the days when the problem asks for the days (tool audit 18 Dec)
+      let pt = ''; try { pt = TK.textOf(TK.probEl()) || ''; } catch (e) { pt = ''; }
+      const ask = cfg.ask === 'days' || cfg.ask === 'months' ? cfg.ask : /how many days|days in (a|the|1) year|\b36[56]\b|leap/i.test(pt) ? 'days' : 'months';
+      return { m, y, first, len, ws: /mon/i.test(String(cfg.weekStart || '')) ? 1 : 0, hl, pick, ans, ask, view: cfg.mode === 'year' ? 'year' : 'month', title: cfg.title || null, rev: {} };
     },
-    fix(ctx) { const s = ctx.s; s.hl = s.hl || {}; s.pick = s.pick || []; },
+    fix(ctx) { const s = ctx.s; s.hl = s.hl || {}; s.pick = s.pick || []; if (s.ans == null) s.ans = null; s.ask = s.ask || 'days'; },
     read(ctx) {
       const s = ctx.s;
-      if (s.view === 'year') return [{ k: 'yd', label: 'Days in the year', val: yearDays(s), big: true }];
+      if (s.view === 'year') return s.ask === 'months' ? [{ k: 'yd', label: 'Months in the year', val: '12', html: BL('12'), big: true }] : [{ k: 'yd', label: 'Days in the year', val: yearDays(s), html: BL(yearDays(s)), big: true }];
+      if (ansOn(s)) return [{ k: 'a', label: s.ans < today(s) ? 'The day before' : 'The day after', val: dayName(s, s.ans), html: BL(dayName(s, s.ans)), big: true }];
       if (s.pick.length === 2) { const [a, z] = span(s); return [{ k: 'n', label: 'Days between', val: daysTxt(z - a), html: W2.plural(z - a, 'day'), big: true }]; }
       return [];
     },
@@ -58,8 +72,9 @@
     // days between on show (each date of the month is the calendar itself)
     shows(ctx) {
       const s = ctx.s, out = [];
-      if (s.view === 'year') { out.push(String(s.y), '12'); if (ctx.shown('yd')) out.push(yearDays(s)); return out; }
+      if (s.view === 'year') { out.push(String(s.y), '12'); if (s.ask !== 'months' && ctx.shown('yd')) out.push(yearDays(s)); return out; }
       out.push(MONTHS[s.m] + ' ' + s.y, String(s.len)); Object.keys(s.hl).forEach(d => out.push(String(d))); s.pick.forEach(d => out.push(String(d)));
+      if (ansOn(s) && ctx.shown('a')) out.push(dayName(s, s.ans));
       if (s.pick.length === 2 && ctx.shown('n')) out.push(daysTxt(between(s)));
       return out;
     },
@@ -67,7 +82,10 @@
     // left (lit), then the days between; the year: its months, then its days
     steps(ctx) {
       const s = ctx.s, d0 = x => `[data-d="${x}"]`;
-      if (s.view === 'year') return [{ say: 'A year has 12 months', hi: '[data-month]', run: () => { } }, { say: `Add the days of the 12 months: ${yearDays(s)} days`, hi: '[data-month]', run: S => { S.rev.yd = true; } }];
+      if (s.view === 'year') return s.ask === 'months' ? [{ say: 'Point to each month and count: 1, 2, 3 ...', hi: '[data-month] rect', run: () => { } }, { say: 'A year has 12 months.', hi: '[data-month="11"] rect', run: S => { S.rev.yd = true; } }]
+        : [{ say: 'A year has 12 months', hi: '[data-month]', run: () => { } }, { say: `Add the days of the 12 months: ${yearDays(s)} days`, hi: '[data-month]', run: S => { S.rev.yd = true; } }];
+      if (ansOn(s)) { const t0 = today(s); return [{ say: `Start on ${dayName(s, t0)}.`, hi: d0(t0) + ' rect', run: () => { } },
+        { say: `1 day ${s.ans < t0 ? 'back' : 'on'}: ${dayName(s, s.ans)}.`, run: S => { S.rev.a = true; } }]; }
       if (s.pick.length !== 2) return [];
       const [a, z] = span(s), out = [{ say: `Start on ${WD[(s.first + a - 1) % 7]} ${a}`, hi: d0(a), run: S => { S.upto = a; } }];
       let d = a, w = 0;
@@ -77,7 +95,16 @@
       out.push({ say: `From ${a} to ${z}: ${daysTxt(z - a)}`, hi: [d0(a), d0(z)], run: S => { S.upto = null; S.rev.n = true; } });
       return out;
     },
-    go(s, k) { const t = new Date(s.y, s.m + k, 1); s.m = t.getMonth(); s.y = t.getFullYear(); s.first = t.getDay(); s.len = mLen(s.m, s.y); s.pick = []; s.hl = {}; s.col = {}; s.title = null; },
+    // Show me: the same steps (the answer, blue, on the last one)
+    demo(ctx) {
+      const s = ctx.s, st = def.steps(ctx); if (!st.length) return null;
+      const Q = (t, a) => done => `<span class="eq-op">${t} =</span>${TK.EQ.a(a, done)}`;
+      const eq = s.view === 'year' ? (s.ask === 'months' ? Q('Months in the year', '12') : Q('Days in the year', yearDays(s)))
+        : ansOn(s) ? Q(`1 day ${s.ans < today(s) ? 'before' : 'after'} ${WD[(s.first + today(s) - 1) % 7]}`, WD[(s.first + s.ans - 1) % 7])
+          : s.pick.length === 2 ? Q(`From ${span(s)[0]} to ${span(s)[1]}`, W2.plural(between(s), 'day')) : () => '';
+      return { eq, steps: st };
+    },
+    go(s, k) { const t = new Date(s.y, s.m + k, 1); s.m = t.getMonth(); s.y = t.getFullYear(); s.first = t.getDay(); s.len = mLen(s.m, s.y); s.pick = []; s.hl = {}; s.ans = null; s.col = {}; s.title = null; },
     summary: ctx => { const s = ctx.s; return { view: s.view, month: MONTHS[s.m], first: s.first, len: s.len, ws: s.ws, pick: s.pick.slice(), between: between(s), hl: Object.keys(s.hl).map(Number), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx;
@@ -93,9 +120,9 @@
         g += `<g><rect class="w2-tray" x="${X0}" y="6" width="${7 * CW}" height="${TT - 12}" rx="12"/><text class="cl-t" x="${X0 + 3.5 * CW}" y="${TT / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle">${TK.util.esc(s.title || MONTHS[s.m] + ' ' + s.y)}</text></g>`;
         for (let k = 0; k < 7; k++) { const d = (k + s.ws) % 7; g += `<text class="cl-dn" x="${X0 + k * CW + CW / 2}" y="${TT + DH / 2}" font-size="22" text-anchor="middle" dominant-baseline="middle">${WD[d].slice(0, 3)}</text>`; }
         for (let d = 1; d <= s.len; d++) {
-          const [x, y] = G.at(d), wd = (s.first + d - 1) % 7, h = s.hl[d], c = s.col[d];
+          const [x, y] = G.at(d), wd = (s.first + d - 1) % 7, h = s.hl[d], c = s.col[d], an = ansOn(s) && d === s.ans && ctx.shown('a');
           const cls = 'cl-d' + (wd === 0 || wd === 6 ? ' we' : '') + (h ? ' hl' : '') + (a && d > a && d < z ? ' rg' : '') + ((s.pick.length === 2 ? d === a || d === z : s.pick.includes(d)) ? ' pk' : '');
-          g += `<g data-d="${d}"><rect class="${cls}" x="${x + 2}" y="${y + 2}" width="${CW - 4}" height="${CH - 4}" rx="10"${c ? ` style="fill:${c}"` : ''}/><text class="cl-t" x="${x + CW / 2}" y="${y + CH / 2 + 1}" font-size="36" text-anchor="middle" dominant-baseline="middle">${d}</text></g>`;
+          g += `<g data-d="${d}"><rect class="${cls}" x="${x + 2}" y="${y + 2}" width="${CW - 4}" height="${CH - 4}" rx="10"${c ? ` style="fill:${c}"` : an ? ' style="fill:var(--dm-blue);stroke:var(--dm-blue)"' : ''}/><text class="cl-t" x="${x + CW / 2}" y="${y + CH / 2 + 1}" font-size="36" text-anchor="middle" dominant-baseline="middle"${an ? ' style="fill:#fff"' : ''}>${d}</text></g>`;
         }
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Calendar">${g}</svg>`;

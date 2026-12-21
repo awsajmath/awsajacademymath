@@ -1,0 +1,62 @@
+{
+ "warm-1": {
+  "goal": "We find: 936 ÷ 4 = ?",
+  "steps": [
+   "9 ÷ 4 = 2 r 1. Exchange: 1 small before the next digit.",
+   "13 ÷ 4 = 3 r 1. Exchange: 1 small before the next digit. 16 ÷ 4 = 4.",
+   "So 936 ÷ 4 = 234."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "936 ÷ 4 = 234."
+  ],
+  "answer": "936 ÷ 4 = 234."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 12, 7, 12 and 7 cm.",
+   "Add: 12 + 7 = 19. 19 + 12 = 31.",
+   "So 31 + 7 = 38. The perimeter is 38 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The perimeter is 38 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 12 = ?",
+  "steps": [
+   "Count in 12s, 9 times: 12, 24, 36, 48, 60, 72, 84, 96, 108.",
+   "That is 9 jumps.",
+   "So 9 × 12 = 108."
+  ],
+  "why": "9 jumps of 12 land on 108.",
+  "say": [
+   "Count in 12s, 9 times.",
+   "9 × 12 = 108."
+  ],
+  "answer": "9 × 12 = 108."
+ },
+ "warm-2": {
+  "goal": "We find: the value of the 4 in 2,048,300.",
+  "steps": [
+   "Write 2,048,300 in a place value chart.",
+   "The 4 is in the ten thousands place.",
+   "4 ten thousands is 40,000.",
+   "So the 4 is worth 40,000."
+  ],
+  "why": "The 4 is in the ten thousands place, so it is worth 4 ten thousands.",
+  "say": [
+   "Find the 4.",
+   "It is in the ten thousands.",
+   "It is worth 40,000."
+  ],
+  "answer": "The 4 in 2,048,300 is worth 40,000."
+ }
+}

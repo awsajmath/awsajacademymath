@@ -15,7 +15,7 @@
   "ea752989cd": "Fewer: move 1 vertex 5 left only. Then the other 2.",
   "98ebf14e49": "Give the first step: 1 vertex is moved 2 right, 3 down. Student moves the others.",
   "4bbadbe8d4": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex.",
-  "cb9effeb63": "Prerequisite first: is B the same size as A? Then count 1 vertex move.",
+  "8aae4a1a29": "Prerequisite first: is B the same size as A? Then count 1 vertex move.",
   "6c595701b1": "Fewer: move 3 right only and mark it. Then 1 down.",
   "f927bdd403": "Fewer: move 1 vertex 4 left only. Then the other 3.",
   "39c13be0c0": "Give the first step: the same vertex is marked on A and B. Student counts.",

@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Look at how many pints fill 1 quart.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "No. 3 quarts = 6 pints.",
-    "mistake": "Agrees with Tiny: thinks a quart and a pint are the same."
+    "mistake": "Agrees with Eman: thinks a quart and a pint are the same."
    }
   },
   {

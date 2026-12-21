@@ -1,0 +1,193 @@
+{
+ "warm-0": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Touch and count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the start.",
+   "So the shape has 6 sides."
+  ],
+  "why": "It has 6 straight sides, so it is a hexagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "The shape has 6 sides."
+ },
+ "warm-1": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 60 + 10 = ?",
+  "steps": [
+   "60 is 6 tens. 10 is 1 ten.",
+   "Think 6 + 1 = 7.",
+   "7 tens is 70.",
+   "So 60 + 10 = 70."
+  ],
+  "why": "6 + 1 = 7, so 6 tens + 1 ten = 7 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "10 is 1 ten.",
+   "6 + 1 = 7.",
+   "60 + 10 = 70."
+  ],
+  "answer": "60 + 10 = 70."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25 dh.",
+   "So the total is 25 dh."
+  ],
+  "why": "10 + 10 + 5 = 25 dh.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25.",
+   "It is 25 dh."
+  ],
+  "answer": "The total is 25 dh."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer, A or B?",
+  "steps": [
+   "They start at the same line.",
+   "A goes further.",
+   "So circle A. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "Then look at the ends."
+  ],
+  "answer": "A is longer."
+ },
+ "ido-1": {
+  "goal": "We decide: is the chair taller or shorter than 1 m?",
+  "steps": [
+   "The chair and the 1 m stick stand on the same floor.",
+   "Look at the two tops.",
+   "The top of the chair is below the top of the stick.",
+   "So circle shorter. The chair is shorter than 1 m."
+  ],
+  "why": "Both start on the floor. A lower top is shorter.",
+  "say": [
+   "Both start on the floor.",
+   "I compare the tops."
+  ],
+  "answer": "The chair is shorter than 1 m."
+ },
+ "wedo-0": {
+  "goal": "We decide: is the bookcase taller or shorter than 1 m?",
+  "steps": [
+   "The bookcase and the 1 m stick stand on the same floor.",
+   "Look at the two tops.",
+   "The top of the bookcase is above the top of the stick.",
+   "So circle taller. The bookcase is taller than 1 m."
+  ],
+  "why": "Both start on the floor. A higher top is taller.",
+  "say": [
+   "Both start on the floor.",
+   "I compare the tops."
+  ],
+  "answer": "The bookcase is taller than 1 m."
+ },
+ "youdo-1": {
+  "goal": "We decide: is the school bag taller or shorter than 1 m?",
+  "steps": [
+   "Both stand on the same floor.",
+   "Put your finger on the top of each one.",
+   "The top of the bag is below the top of the stick.",
+   "So circle shorter. The school bag is shorter than 1 m."
+  ],
+  "why": "Same start on the floor: the lower top is shorter.",
+  "say": [
+   "Both start on the floor.",
+   "I compare the tops.",
+   "The bag is shorter than 1 meter."
+  ],
+  "answer": "The school bag is shorter than 1 m.",
+  "note": "The bag and the meter stick are only in the picture; the steps follow the guide and the key (shorter). The card's teaching point in the dump is for another problem (a rug and meter sticks)."
+ },
+ "wedo-2": {
+  "goal": "We find: the length of the bench to the nearest meter.",
+  "steps": [
+   "One end of the bench is lined up with 0.",
+   "The other end is between 2 and 3.",
+   "Find the halfway mark: 2 and a half.",
+   "Is the end before the halfway mark, or past it?",
+   "So the end is past halfway. It is nearer to 3. The bench is about 3 m long."
+  ],
+  "why": "We pick the whole number that the end is nearer to.",
+  "say": [
+   "The end is between 2 and 3.",
+   "Look at the halfway mark.",
+   "It is about 3 m."
+  ],
+  "answer": "The bench is about 3 m long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "So there are 7 jumps. The crayon is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 7 cm long."
+  ],
+  "answer": "The crayon is 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the table is.",
+  "steps": [
+   "The meter sticks start at one end of the table. They go end to end with no gaps.",
+   "Touch each meter stick once and count. Each one is 1 m.",
+   "So there are 2 meter sticks. The table is 2 m long."
+  ],
+  "why": "Each meter stick is 1 m long, with no gaps. The count is the length in meters.",
+  "say": [
+   "Each meter stick is 1 m.",
+   "No gaps.",
+   "It is 2 m long."
+  ],
+  "answer": "The table is 2 m long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "exit-0": {
+  "goal": "We find: how long the rope is.",
+  "steps": [
+   "The meter sticks start at one end of the rope. They go end to end with no gaps.",
+   "Touch each meter stick once and count. Each one is 1 m.",
+   "So there are 4 meter sticks. The rope is 4 m long."
+  ],
+  "why": "Each meter stick is 1 m long, with no gaps. The count is the length in meters.",
+  "say": [
+   "Each meter stick is 1 m.",
+   "No gaps.",
+   "It is 4 m long."
+  ],
+  "answer": "The rope is 4 m long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ }
+}

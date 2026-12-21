@@ -1,0 +1,48 @@
+{
+ "warm-0": {
+  "goal": "We find: 5, 10, ?, 20",
+  "steps": [
+   "Each number is 5 more.",
+   "Start at 10. Jump +5.",
+   "10 + 5 = 15.",
+   "Check: 15 + 5 = 20.",
+   "So the missing number is 15."
+  ],
+  "why": "15 is 5 more than 10 and 5 less than 20.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 15."
+ },
+ "warm-1": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "say": [
+   "5 and 5 is a double.",
+   "I count them all.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 15 or 51.",
+  "steps": [
+   "Compare the tens: 1 and 5.",
+   "1 is less than 5.",
+   "So 51 is greater. Circle 51."
+  ],
+  "why": "The first different column decides: 5 tens is more than 1 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "51 is greater."
+  ],
+  "answer": "51 is the greater number."
+ }
+}

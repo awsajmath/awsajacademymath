@@ -45,9 +45,9 @@ L = dict(
         dict(wide=True, prompt="What numbers are the arrows pointing to?", svg=nline(8000, 9000, 5, labels="all", arrows=[(8100, None), (8600, None)], W=W),
              work=EACH, a="8,100 and 8,600 (each interval is 200)",
              notes="ASK: 'What is each interval worth?' (200: the labels go 8,000, 8,200 …). 8,600 is on a mark. 8,100 is halfway between 8,000 and 8,200: half of 200 is 100."),
-        dict(wide=True, prompt="Kim says each interval is 500 ÷ 6. Is Kim right? Complete the number line.", svg=nline(5000, 5500, 5, labels=[5000, 5500], boxes=[5100, 5200, 5300, 5400], W=W),
+        dict(wide=True, prompt="Khadija says each interval is 500 ÷ 6. Is Khadija right? Complete the number line.", svg=nline(5000, 5500, 5, labels=[5000, 5500], boxes=[5100, 5200, 5300, 5400], W=W),
              work=yes_no() + f'<p class="frame">500 ÷ {BOX} = {BOX} each</p>', a="No. 5 intervals, not 6 marks: 500 ÷ 5 = 100. 5,100, 5,200, 5,300, 5,400",
-             notes="ASK: 'Kim counted 6. What did Kim count?' (the marks). 'Count the gaps with me.' (5). SAY: '500 ÷ 5 = 100.' Partners fill the boxes, counting on in 100s."),
+             notes="ASK: 'Khadija counted 6. What did Khadija count?' (the marks). 'Count the gaps with me.' (5). SAY: '500 ÷ 5 = 100.' Partners fill the boxes, counting on in 100s."),
         dict(prompt="Draw arrows to 3,000 and 7,000.", svg=nline(0, 10000, 10, labels=[0, 10000], W=380, fs=22),
              work="", a="3,000: the 3rd mark after 0 · 7,000: the 7th mark",
              notes="ASK: 'What is each interval?' (10,000 ÷ 10 = 1,000). Students count the jumps from 0 with a finger: 1,000, 2,000, 3,000, and draw the arrow. Same for 7,000. Show a partner."),
@@ -68,7 +68,7 @@ L = dict(
              work=EACH, a="7,140 (100 ÷ 10 = 10 each)"),
         dict(stars=2, wide=True, prompt="Complete the number line.", svg=nline(2000, 3000, 5, labels=[2000, 2200, 3000], boxes=[2400, 2600, 2800], W=W),
              work="", a="2,400 · 2,600 · 2,800 (each interval is 200)"),
-        dict(stars=3, prompt="Annie says this number line goes up in 1,000s. Is Annie correct?", svg=nline(0, 10000, 20, labels=[0, 10000], W=380, fs=22),
+        dict(stars=3, prompt="Amna says this number line goes up in 1,000s. Is Amna correct?", svg=nline(0, 10000, 20, labels=[0, 10000], W=380, fs=22),
              work=yes_no() + f'<p class="frame">10,000 ÷ 20 = {BOX}</p>', a="No. There are 20 intervals: 10,000 ÷ 20 = 500. It goes up in 500s."),
         dict(stars=3, prompt="What could the missing numbers be?", svg=nline(2300, 2500, 2, labels=[2400], boxes=[2300, 2500], W=380, fs=22),
              work="", a="e.g. 2,300 and 2,500, or 2,200 and 2,600 (equal steps each side of 2,400)"),
@@ -97,10 +97,10 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Read the start and end values.</li><li>Find the difference (end − start).</li><li>Count the intervals (gaps, not marks).</li><li>Divide: difference ÷ intervals = one interval.</li><li>Count on in that value to read or place the number.</li><li>Only then find midpoints.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counting divisions:</b> “6 marks make only 5 gaps: divide by 5.”</li><li><b>Assuming steps of 1,000:</b> “Read BOTH ends first, then work out one interval.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to each gap and counts; partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Kim's 500 ÷ 6:</b> Kim counted marks. Count the jumps.</li><li><b>Stuck on the midpoint:</b> “Half of one interval: 1,000 ÷ 2 = 500.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Khadija's 500 ÷ 6:</b> Khadija counted marks. Count the jumps.</li><li><b>Stuck on the midpoint:</b> “Half of one interval: 1,000 ÷ 2 = 500.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is the arrow nearer 2,000 or 3,000?” before asking for the exact number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big 0 to 10,000 line on the board.</p>
-<h4>Skip if overloaded</h4><p>Protect: read both ends, difference ÷ intervals, read a marked point. Leave the ★★★ Annie and missing numbers problems until the interval method is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read both ends, difference ÷ intervals, read a marked point. Leave the ★★★ Amna and missing numbers problems until the interval method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 5,000 with 5 intervals: 1,000 each, the arrow is at 3,000. Shows: difference ÷ intervals, then count on.</li><li>Halfway between 2,000 and 3,000: 2,500. Shows: the midpoint of an interval.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 10,000 line with 10 gaps and one arrow at 4,000. “What is one interval worth? What number is the arrow on?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -126,7 +126,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro='In this problem we read two arrows from 8,000 to 9,000.', steps=['Read the labels: 8,000, 8,200.', 'Each interval is 200.', '8,600 is on a mark.', '8,100 is halfway to 8,200.'], tools=[{'k': 'numberline', 'from': 8000, 'to': 9000, 'step': 200, 'labels': 'all', 'marks': [8100, 8600]}], point="Read the labels to find the interval (200), then find a midpoint (8,100).", say="“The labels go up in 200. Half of 200 is 100.”",
         ell="Partner frame: “Each interval is ___. The arrow is at ___.”", tier2="Count on in 200s with a finger touching each mark.", watch="Reading 8,100 as 8,200. Response: “Is it on the mark or between?”"),
-    _gd(intro='In this problem we check Kim. Kim divides 500 by 6.', steps=['Count the gaps: 5, not 6.', '500 ÷ 5 = 100.', 'Count on in 100s.'], tools=[{'k': 'numberline', 'from': 5000, 'to': 5500, 'step': 100, 'labels': 'ends'}], point="Kim's mistake: count the intervals (5), not the marks (6). 500 ÷ 5 = 100.", say="“Kim counted 6. What did Kim count?”", student="“Kim counted the marks. There are 5 intervals.”",
+    _gd(intro='In this problem we check Khadija. Khadija divides 500 by 6.', steps=['Count the gaps: 5, not 6.', '500 ÷ 5 = 100.', 'Count on in 100s.'], tools=[{'k': 'numberline', 'from': 5000, 'to': 5500, 'step': 100, 'labels': 'ends'}], point="Khadija's mistake: count the intervals (5), not the marks (6). 500 ÷ 5 = 100.", say="“Khadija counted 6. What did Khadija count?”", student="“Khadija counted the marks. There are 5 intervals.”",
         ell="Contrast words: “marks” (point to the lines) and “gaps” (sweep between).", tier2="Number each gap 1 to 5 above the line.", watch="500 ÷ 6. Response: “6 marks make only 5 gaps.”"),
     _gd(intro='In this problem we draw arrows to 3,000 and 7,000.', steps=['Each interval: 10,000 ÷ 10 = 1,000.', 'Count 3 jumps from 0: 3,000.', 'Count 7 jumps from 0: 7,000.'], tools=[{'k': 'numberline', 'from': 0, 'to': 10000, 'step': 1000, 'labels': 'ends'}], point="Place numbers: count the intervals from 0.", say="“Each interval is 1,000. Count the jumps: 1,000, 2,000, 3,000.”", ell="Students say each number as they touch each mark.",
         tier2="Label each mark lightly in pencil first.", watch="Putting 3,000 on the 4th mark (counting 0 as one). Response: “Start at 0. Jump.”"),
@@ -151,9 +151,9 @@ for p, g in zip(L["youdo"], [
         watch="Writing 7,500 (steps of 100). Response: “What is the difference between the ends?”"),
     _gd(intro='In this problem we fill the boxes in 200s.', tools=[{'k': 'numberline', 'from': 2000, 'to': 3000, 'step': 200, 'labels': [2000, 2200, 3000]}], point="★★ Use the labels to find the interval: 200.", steps="1. Look at the first two labels: 2,000 and 2,200. 2. Each interval is 200. 3. Count on to fill the boxes.",
         tell="“The labels tell you the jump.”", ell="Frame: “It goes up in ___.”", tier2="Draw the jumps and write +200 on each.", watch="Writing 2,300, 2,400. Response: “Each jump is 200.”"),
-    _gd(intro='In this problem we check Annie. Annie says 1,000s.', tools=[{'k': 'numberline', 'from': 0, 'to': 10000, 'step': 500, 'labels': 'ends'}], point="★★★ Annie's mistake: 20 intervals, so 10,000 ÷ 20 = 500.", steps="1. Count the gaps: 20. 2. 10,000 ÷ 20 = 500. 3. Say if Annie is correct and why.",
-        tell="“Count every gap. Are there 10?”", student="“Annie is wrong. There are 20 intervals, so it goes up in 500s.”", ell="Frame: “Annie is ___ because ___.”",
-        tier2="Count the gaps in 5s with a partner.", watch="Agreeing with Annie. Response: “Count the gaps: 20, not 10.”", reveals="Interval value is computed, not assumed."),
+    _gd(intro='In this problem we check Amna. Amna says 1,000s.', tools=[{'k': 'numberline', 'from': 0, 'to': 10000, 'step': 500, 'labels': 'ends'}], point="★★★ Amna's mistake: 20 intervals, so 10,000 ÷ 20 = 500.", steps="1. Count the gaps: 20. 2. 10,000 ÷ 20 = 500. 3. Say if Amna is correct and why.",
+        tell="“Count every gap. Are there 10?”", student="“Amna is wrong. There are 20 intervals, so it goes up in 500s.”", ell="Frame: “Amna is ___ because ___.”",
+        tier2="Count the gaps in 5s with a partner.", watch="Agreeing with Amna. Response: “Count the gaps: 20, not 10.”", reveals="Interval value is computed, not assumed."),
     _gd(intro='In this problem we find the missing end numbers.', tools=[{'k': 'numberline', 'from': 2200, 'to': 2600, 'step': 100, 'labels': [2400]}], point="★★★ Open: equal steps either side of 2,400.", steps="1. Choose a jump (for example 100). 2. One less jump: 2,400 − 100. 3. One more jump: 2,400 + 100.",
         tell="“The two jumps must be the same size.”", ell="Compare answers with a partner: “My jump is ___.”", tier2="Give the jump: 100.",
         watch="Unequal steps (2,300 and 2,600). Response: “Are the two gaps the same length?”", reveals="Reasoning about interval size. Skip if overloaded."),

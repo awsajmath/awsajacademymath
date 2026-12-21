@@ -22,7 +22,7 @@
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is halfway between 800 and 900?", "look_for": {"right": "1: 800 · 2: 850", "mistake": "Writes 50 for the midpoint: forgets to start at 800."}},
   {"n": 21, "say": "Add one jump each time.", "ask": "What is one jump worth?", "look_for": {"right": "200 · 300", "mistake": "Writes 110 and 120: counts on in 10s, not 100s."}},
   {"n": 22, "say": "Each interval is 250.", "ask": "What is B?", "look_for": {"right": "B = 250", "mistake": "Writes 100: thinks every jump is 100."}},
-  {"n": 23, "say": "Tiny says each interval is 10.", "ask": "Is Tiny correct?", "look_for": {"right": "No: 200 ÷ 10 = 20, so each interval is 20.", "mistake": "Says yes: does not find the difference first."}},
+  {"n": 23, "say": "Khadija says each interval is 10.", "ask": "Is Khadija correct?", "look_for": {"right": "No: 200 ÷ 10 = 20, so each interval is 20.", "mistake": "Says yes: does not find the difference first."}},
   {"n": 24, "say": "Find the difference first, then divide by the gaps.", "ask": "What is 100 ÷ 10?", "look_for": {"right": "420 · 450 · 480", "mistake": "Writes 600, 900: counts in 100s."}},
   {"n": 25, "say": "Look at where each arrow is between the numbers.", "ask": "Is the first arrow halfway between 0 and 500?", "look_for": {"right": "about 250 · about 900", "mistake": "Guesses far off, like 100 for the first arrow."}},
   {"n": 26, "say": "Find each interval, then count jumps from 0 g.", "ask": "How many jumps to 300 g?", "look_for": {"right": "Arrow on the 3rd mark after 0 g; each interval is 100 g.", "mistake": "Counts the marks from the right end."}},

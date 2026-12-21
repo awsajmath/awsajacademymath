@@ -11,7 +11,7 @@
   {"n": 9, "say": "3D shapes make a pattern.", "ask": "Which 2 shapes come next?", "look_for": {"right": "A (pyramid, sphere)", "mistake": "Chooses B (cube, pyramid): skips the sphere after the pyramid."}},
   {"n": 10, "say": "Let's find the part that repeats.", "ask": "What is the next shape?", "look_for": {"right": "cone", "mistake": "Circles cylinder: copies the last shape."}},
   {"n": 11, "say": "Let's find the part that repeats.", "ask": "Can you draw the next shape?", "look_for": {"right": "circle (circle, circle, square repeats)", "mistake": "Draws a square: thinks 1 circle comes before each square."}},
-  {"n": 12, "say": "Let's check Tiny's pattern.", "ask": "Is Tiny correct?", "look_for": {"right": "No. cube, pyramid, sphere does not repeat in the same order.", "mistake": "Says Yes: sees the same 3 shapes, misses the order."}},
+  {"n": 12, "say": "Let's check Fatima's pattern.", "ask": "Is Fatima correct?", "look_for": {"right": "No. cube, pyramid, sphere does not repeat in the same order.", "mistake": "Says Yes: sees the same 3 shapes, misses the order."}},
   {"n": 13, "say": "Let's draw a pattern.", "ask": "Can you draw a pattern: rectangle, square, triangle?", "look_for": {"right": "rectangle, square, triangle, rectangle, square, triangle", "mistake": "Draws rectangle, triangle, square: changes the order."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "blue circle, yellow circle", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Can you draw the next shape?", "look_for": {"right": "square", "mistake": "Guesses without looking at the picture."}},

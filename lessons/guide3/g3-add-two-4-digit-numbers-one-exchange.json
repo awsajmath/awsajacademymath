@@ -9,7 +9,7 @@
   {"n": 7, "say": "Start with the ones; 10 or more in a column means exchange.", "ask": "Where do we write the small 1?", "look_for": {"right": "Under the next column, then we add it in.", "mistake": "Forgets to add the small 1 in the next column."}},
   {"n": 8, "say": "I add 151 and 352 with counters.", "ask": "Can 10 tens stay in the tens column?", "look_for": {"right": "503", "mistake": "Writes 10 in the tens: does not exchange 10 tens."}},
   {"n": 9, "say": "I add 125 and 346 in columns.", "ask": "What is 5 + 6?", "look_for": {"right": "471", "mistake": "Writes 461: forgets the small 1 in the tens."}},
-  {"n": 10, "say": "Tiny says 146 + 336 = 4,712.", "ask": "Is 100 + 300 near 4,712?", "look_for": {"right": "Tiny wrote 12 in the ones. 482", "mistake": "Agrees with Tiny: puts 12 in one column."}},
+  {"n": 10, "say": "Nouf says 146 + 336 = 4,712.", "ask": "Is 100 + 300 near 4,712?", "look_for": {"right": "Nouf wrote 12 in the ones. 482", "mistake": "Agrees with Nouf: puts 12 in one column."}},
   {"n": 11, "say": "Find the column that makes 10 or more.", "ask": "What is 5 + 6?", "look_for": {"right": "ones (5 + 6 = 11). 571", "mistake": "Circles hundreds: thinks the exchange is always in the biggest place."}},
   {"n": 12, "say": "Let's add 563 and 281.", "ask": "What is 6 tens + 8 tens?", "look_for": {"right": "844", "mistake": "Writes 7,144: puts 14 tens in the tens column."}},
   {"n": 13, "say": "Ali runs 351 m and Sara runs 263 m.", "ask": "How far do they run in all?", "look_for": {"right": "614 m", "mistake": "Writes 5,114 m: puts 11 tens in one column."}},

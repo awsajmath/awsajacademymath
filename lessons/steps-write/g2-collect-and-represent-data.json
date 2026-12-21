@@ -1,0 +1,133 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 50 dh + 25 dh = ?",
+  "steps": [
+   "Start at 50 dh, the bigger amount.",
+   "Count on 20 dh: 60, 70.",
+   "So 70 dh + 5 dh = 75 dh."
+  ],
+  "why": "We count on the tens, then the ones.",
+  "say": [
+   "Start at 50 dh.",
+   "60, 70, then 5 more.",
+   "75 dh."
+  ],
+  "answer": "75 dh"
+ },
+ "wedo-0": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
+   "Fish has no marks.",
+   "So Cat is 7, Dog is 5, Fish is 0 and Bird is 3."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks. No marks means 0.",
+  "say": [
+   "A gate is 5 marks.",
+   "Fish has no marks.",
+   "Cat 7, Dog 5.",
+   "Fish 0, Bird 3."
+  ],
+  "answer": "Cat 7, Dog 5, Fish 0, Bird 3."
+ },
+ "youdo-1": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "Look at one row at a time. Count the gates in 5s.",
+   "Then count on the single marks in 1s.",
+   "So Apple is 6 and Pear is 9."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count in 5s, then count on.",
+   "Apple 6, Pear 9."
+  ],
+  "answer": "Apple 6, Pear 9."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 27 = .",
+  "steps": [
+   "Write 46 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 2 + the exchanged 1 = 7.",
+   "So 46 + 27 = 73."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "4 + 2 + 1 = 7.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73."
+ },
+ "pre-0": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 1 single mark.",
+   "Count the gates in 5s. Then count on the single marks in 1s.",
+   "So 5, 10, 11. There are 11 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 11 tally marks."
+  ],
+  "answer": "There are 11 tally marks."
+ },
+ "youdo-2": {
+  "goal": "We find: how many chose blue.",
+  "steps": [
+   "Find the Blue row.",
+   "The key: 1 circle = 1 child.",
+   "Count the circles in the Blue row.",
+   "So there are 5 circles. 5 children chose blue."
+  ],
+  "why": "Each circle is 1, so we count the circles.",
+  "say": [
+   "Find the Blue row.",
+   "Count the circles.",
+   "5 children chose blue."
+  ],
+  "answer": "5 children chose blue."
+ },
+ "exit-1": {
+  "goal": "We find: how many circles show 5 children.",
+  "steps": [
+   "The key says 1 circle = 1 child.",
+   "Draw 1 circle for each child.",
+   "Count up to 5.",
+   "So 5 children need 5 circles."
+  ],
+  "why": "Each circle shows 1 child, so we draw 1 circle for each child.",
+  "say": [
+   "1 circle is 1 child.",
+   "Count up to 5.",
+   "5 circles show 5 children."
+  ],
+  "answer": "5 circles.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ }
+}

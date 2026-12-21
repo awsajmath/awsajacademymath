@@ -82,16 +82,22 @@
     if (o === cur) return; hide(); cur = o; stash(o);
     timer = setTimeout(() => { if (cur === o && o.isConnected) show(o); }, now ? 0 : DELAY);
   }
-  document.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return; const o = owner(e.target); if (o) enter(o); else if (cur && !cur.contains(e.target)) hide(); }, true);
-  document.addEventListener('pointerout', e => { if (cur && (!e.relatedTarget || !cur.contains(e.relatedTarget))) hide(); }, true);
-  document.addEventListener('focusin', e => { const o = owner(e.target); if (o && e.target.matches(':focus-visible')) enter(o, true); }, true);
-  document.addEventListener('focusout', () => hide(), true);
-  document.addEventListener('pointerdown', e => {
-    if (e.pointerType !== 'touch') { hide(); return; }
-    const o = owner(e.target); clearTimeout(press); if (!o) return;
-    press = setTimeout(() => enter(o, true), 550);
-  }, true);
-  ['pointerup', 'pointercancel', 'scroll', 'wheel'].forEach(n => document.addEventListener(n, () => { clearTimeout(press); if (n !== 'pointerup') hide(); }, true));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); }, true);
-  window.AwsajTipsApi = { show: o => { if (o) enter(o, true); }, hide };
+  // the listeners, on the page and on any shadow root that asks (watch(root): the Number Fluency panel lives in one, and
+  // moves inside a shadow root never reach the page's own listeners)
+  function watch(R) {
+    if (!R || R.__awTips) return; R.__awTips = 1;
+    R.addEventListener('pointerover', e => { if (e.pointerType === 'touch') return; const o = owner(e.target); if (o) enter(o); else if (cur && !cur.contains(e.target)) hide(); }, true);
+    R.addEventListener('pointerout', e => { if (cur && (!e.relatedTarget || !cur.contains(e.relatedTarget))) hide(); }, true);
+    R.addEventListener('focusin', e => { const o = owner(e.target); if (o && e.target.matches(':focus-visible')) enter(o, true); }, true);
+    R.addEventListener('focusout', () => hide(), true);
+    R.addEventListener('pointerdown', e => {
+      if (e.pointerType !== 'touch') { hide(); return; }
+      const o = owner(e.target); clearTimeout(press); if (!o) return;
+      press = setTimeout(() => enter(o, true), 550);
+    }, true);
+    ['pointerup', 'pointercancel', 'scroll', 'wheel'].forEach(n => R.addEventListener(n, () => { clearTimeout(press); if (n !== 'pointerup') hide(); }, true));
+    R.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); }, true);
+  }
+  watch(document);
+  window.AwsajTipsApi = { show: o => { if (o) enter(o, true); }, hide, watch };
 })();

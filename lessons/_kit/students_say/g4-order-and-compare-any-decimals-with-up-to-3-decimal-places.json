@@ -12,7 +12,7 @@
   "6877a42b0d": "A *zero at the end* / does not change the value. | 0.32 = [0.320]. / Then I compare / column by column.",
   "c995873632": "I line up / the *points*. / The first different digit decides. | 4 hundredths is less / than 6 hundredths. / 0.441 [<] 0.463.",
   "f0304eebd9": "A *zero at the end* / does not change the value. | 4 tenths is more / than 0 tenths. / 3.41 [>] 3.063.",
-  "ac78f24180": "*More digits* does not / mean greater. | 2 tenths is more / than 1 tenth. / 0.2 [>] 0.13. Tiny is [not right].",
+  "ac78f24180": "*More digits* does not / mean greater. | 2 tenths is more / than 1 tenth. / 0.2 [>] 0.13. Rashid is [not right].",
   "df0c5bbdae": "A *zero at the end* / does not change the value. | 0.32 = [0.320]. / 2 hundredths is more / than 0 hundredths. 0.32 [>] 0.302.",
   "e8137a3275": "I give each number / *3 places*. / Then I compare the tenths. | [1.405 m], [1.45 m], / [1.5 m], [1.54 m].",
   "ab6252c4e7": "A *zero at the end* / does not change the value. | 2.5 = [2.50] = [2.500] / = [2 and 5 tenths].",

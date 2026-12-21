@@ -1,0 +1,219 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides a square has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4.",
+   "Stop when you get back to the start.",
+   "So a square has 4 sides. Write 4."
+  ],
+  "why": "We counted each straight side once and got 4, so a square has 4 sides.",
+  "say": [
+   "I count",
+   "each side once.",
+   "A square has",
+   "4 sides."
+  ],
+  "answer": "A square has 4 sides."
+ },
+ "warm-3": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "say": [
+   "5 and 5 is a double.",
+   "I count them all.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: how many cars?",
+  "steps": [
+   "Touch each car once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 cars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each car once.",
+   "Say 1 number for each.",
+   "There are 7 cars."
+  ],
+  "answer": "There are 7 cars."
+ },
+ "warm-2": {
+  "goal": "We find: 1 ten and 7 ones = ?",
+  "steps": [
+   "1 ten is 10.",
+   "Count on 7 ones from 10.",
+   "So 1 ten is 10. 7 more ones: 17."
+  ],
+  "why": "1 ten is 10. 7 more ones make 17.",
+  "say": [
+   "1 ten is 10.",
+   "Then count on the ones.",
+   "1 ten and 7 ones is 17."
+  ],
+  "answer": "1 ten and 7 ones is 17."
+ },
+ "ido-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The minute hand points to 12. That means o’clock.",
+   "The hour hand points to 3. That is the hour.",
+   "So the hour hand points to 3. It is 3 o’clock."
+  ],
+  "why": "The minute hand on 12 means o’clock, and the hour hand shows the hour.",
+  "say": [
+   "The minute hand is on 12.",
+   "That means o’clock.",
+   "It is 3 o’clock."
+  ],
+  "answer": "The hour hand points to 3. It is 3 o’clock."
+ },
+ "ido-1": {
+  "goal": "We find: where the hands go for 10 o’clock.",
+  "steps": [
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 10."
+  ],
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10 o’clock."
+  ],
+  "answer": "The long hand points to 12. The short hand points to 10."
+ },
+ "wedo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 8. That is the hour.",
+   "So the time is 8 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 8 o’clock."
+  ],
+  "answer": "The time is 8 o’clock."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for 4 o’clock.",
+  "steps": [
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 4."
+  ],
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 4 o’clock."
+  ],
+  "answer": "The long hand points to 12. The short hand points to 4."
+ },
+ "youdo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 2. That is the hour.",
+   "So the time is 2 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 2 o’clock."
+  ],
+  "answer": "The time is 2 o’clock."
+ },
+ "youdo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 6. That is the hour.",
+   "So the time is 6 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 6 o’clock."
+  ],
+  "answer": "The time is 6 o’clock."
+ },
+ "youdo-3": {
+  "goal": "We find: where the hands go for 1 o’clock.",
+  "steps": [
+   "O’clock: the long hand goes all the way round, back to the top.",
+   "The short hand points to the hour.",
+   "So draw both hands: the long hand points to 12, and the short hand points to 1."
+  ],
+  "why": "At o’clock the long hand is on 12 and the short hand is on the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 1 o’clock."
+  ],
+  "answer": "The long hand points to 12. The short hand points to 1."
+ },
+ "exit-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 2. That is the hour.",
+   "So the time is 2 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 2 o’clock."
+  ],
+  "answer": "The time is 2 o’clock.",
+  "note": "Exit key is empty on the card; the time 2:00 is read from the card’s clock."
+ },
+ "youdo-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 11. That is the hour.",
+   "11 o’clock: yes.",
+   "12 o’clock: no. The short hand points to 11, not 12.",
+   "So circle 11 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 11 o’clock."
+  ],
+  "answer": "The time is 11 o’clock. Circle 11 o’clock."
+ },
+ "exit-1": {
+  "goal": "We decide: where the minute hand points at 5 o’clock.",
+  "steps": [
+   "O’clock: the minute hand goes all the way round, back to the top.",
+   "5: no. That is where the hour hand points.",
+   "12: yes. It is at the top.",
+   "6: no. That is half past.",
+   "So circle 12."
+  ],
+  "why": "At o’clock the minute hand is on 12. The hour hand shows the hour.",
+  "say": [
+   "It is o’clock.",
+   "The minute hand is at the top.",
+   "It points to 12."
+  ],
+  "answer": "At 5 o’clock, the minute hand points to 12."
+ }
+}

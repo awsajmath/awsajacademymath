@@ -1,0 +1,320 @@
+{
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "6 is 4 and 2.",
+   "Take 4 to get to 10.",
+   "Take 2 more: 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "Check: 8 + 6 = 14.",
+  "say": [
+   "6 is 4 and 2.",
+   "14 − 4 = 10.",
+   "10 − 2 = 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: the number for 2 hundreds, 5 tens, 3 ones.",
+  "steps": [
+   "Hundreds: 2. Tens: 5. Ones: 3.",
+   "Read the digits from the left.",
+   "So the number is 253."
+  ],
+  "why": "Each count is the digit in its column: 2 hundreds, 5 tens and 3 ones is 253.",
+  "say": [
+   "Each count in its column.",
+   "The number is 253."
+  ],
+  "answer": "The number is 253."
+ },
+ "warm-2": {
+  "goal": "We find: the money in 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh.",
+  "steps": [
+   "Start with the biggest coins: 10 and 10 is 20.",
+   "Count on 5: 25.",
+   "Count on 1, 1, 1: 26, 27, 28.",
+   "So the money is 28 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 + 1 + 1 = 28.",
+  "say": [
+   "Start with the greatest coins.",
+   "20, 25, 26, 27, 28.",
+   "There are 28 dirhams."
+  ],
+  "answer": "The money is 28 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 11. That is the hour.",
+   "So the time is 11 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 11 o’clock."
+  ],
+  "answer": "The time is 11 o’clock."
+ },
+ "pre-0": {
+  "goal": "We find: 4 groups of 2 = ?",
+  "steps": [
+   "Count the groups: 4. Each group has 2.",
+   "Count in 2s, 4 times: 2, 4, 6, 8.",
+   "That is 4 jumps.",
+   "So 4 groups of 2 = 8."
+  ],
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "4 groups of 2.",
+   "2, 4, 6, 8.",
+   "4 groups of 2 = 8."
+  ],
+  "answer": "4 groups of 2 = 8."
+ },
+ "ido-0": {
+  "goal": "We find: the addition and the × fact for the rows.",
+  "steps": [
+   "Count the rows: 3.",
+   "Count one row: 5.",
+   "Add the rows: 5 + 5 + 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "3 rows of 5: 3 × 5.",
+   "So 5 + 5 + 5 = 15 and 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 use all 15 counters.",
+  "say": [
+   "3 rows of 5.",
+   "5 + 5 + 5 = 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "5 + 5 + 5 = 15 and 3 × 5 = 15."
+ },
+ "ido-1": {
+  "goal": "We find: the addition and the × fact for the columns.",
+  "steps": [
+   "Count the columns: 5.",
+   "Count one column: 3.",
+   "Add the columns: 3 + 3 + 3 + 3 + 3.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "5 columns of 3: 5 × 3.",
+   "So 3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+  ],
+  "why": "The same 15 counters, read down, make 5 columns of 3.",
+  "say": [
+   "5 columns of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+ },
+ "wedo-0": {
+  "goal": "We find: two multiplications for the array.",
+  "steps": [
+   "Read the rows: 3 rows of 4.",
+   "Count in 4s, 3 times: 4, 8, 12. 3 × 4 = 12.",
+   "Read the columns: 4 columns of 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12. 4 × 3 = 12.",
+   "So 3 × 4 = 12 and 4 × 3 = 12."
+  ],
+  "why": "Rows and columns use the same 12 counters, so both facts make 12.",
+  "say": [
+   "One array, two multiplications.",
+   "Rows: 3 × 4 = 12.",
+   "Columns: 4 × 3 = 12."
+  ],
+  "answer": "3 × 4 = 12 and 4 × 3 = 12."
+ },
+ "wedo-2": {
+  "goal": "We find: an array for 2 × 6.",
+  "steps": [
+   "2 × 6 means 2 rows of 6.",
+   "Draw a row of 6 dots.",
+   "Draw the next row of 6 under it.",
+   "Check the columns line up. Count in 6s: 6, 12.",
+   "So the array is 2 rows of 6. 2 × 6 = 12."
+  ],
+  "why": "2 rows of 6 dots make 12.",
+  "say": [
+   "2 rows of 6.",
+   "6, 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "The array is 2 rows of 6, and 2 × 6 = 12."
+ },
+ "youdo-0": {
+  "goal": "We find: the multiplication for the rows.",
+  "steps": [
+   "Count the rows: 4.",
+   "Count one row: 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "So 4 rows of 6: 4 × 6 = 24."
+  ],
+  "why": "4 rows of 6 make 24.",
+  "say": [
+   "4 rows of 6.",
+   "6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4 rows of 6 is 4 × 6 = 24."
+ },
+ "youdo-1": {
+  "goal": "We find: the multiplication for the columns.",
+  "steps": [
+   "Count the columns: 4.",
+   "Count one column: 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 4 columns of 3: 4 × 3 = 12."
+  ],
+  "why": "4 columns of 3 make 12.",
+  "say": [
+   "4 columns of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 columns of 3 is 4 × 3 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: two multiplications for the array.",
+  "steps": [
+   "Read the rows: 2 rows of 4.",
+   "Count in 4s, 2 times: 4, 8. 2 × 4 = 8.",
+   "Read the columns: 4 columns of 2.",
+   "Count in 2s, 4 times: 2, 4, 6, 8. 4 × 2 = 8.",
+   "So 2 × 4 = 8 and 4 × 2 = 8."
+  ],
+  "why": "Rows and columns use the same 8 counters.",
+  "say": [
+   "One array, two facts.",
+   "2 × 4 = 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "2 × 4 = 8 and 4 × 2 = 8."
+ },
+ "youdo-3": {
+  "goal": "We find: an array for 3 + 3 + 3 + 3 + 3 = 15.",
+  "steps": [
+   "Count the 3s in the addition: 5.",
+   "Each 3 is one row of 3 dots.",
+   "Draw a row of 3. Draw 4 more rows under it.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "So the array is 5 rows of 3. 5 × 3 = 15."
+  ],
+  "why": "Five 3s make 5 rows of 3, which is 15 dots.",
+  "say": [
+   "Each 3 is 1 row.",
+   "5 rows of 3.",
+   "5 × 3 = 15."
+  ],
+  "answer": "The array is 5 rows of 3, and 5 × 3 = 15."
+ },
+ "youdo-4": {
+  "goal": "We find: an array to show 3 × 10, and both facts.",
+  "steps": [
+   "Draw 3 rows of 10 dots.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "3 rows of 10: 3 × 10.",
+   "Read the columns: 10 columns of 3: 10 × 3.",
+   "So 3 × 10 = 30 and 10 × 3 = 30."
+  ],
+  "why": "3 rows of 10 and 10 columns of 3 are the same 30 dots.",
+  "say": [
+   "3 rows of 10.",
+   "3 × 10 = 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "3 × 10 = 30 and 10 × 3 = 30."
+ },
+ "youdo-5": {
+  "goal": "We decide: which cards match the array? We circle them.",
+  "steps": [
+   "The array is 4 rows of 5. Count in 5s: 5, 10, 15, 20.",
+   "5 + 5 + 5 + 5 = 20. Match.",
+   "4 × 5 = 20. Match. 5 × 4 = 20. Match.",
+   "4 × 4 = 16, not 20. No match.",
+   "4 + 4 + 4 + 4 + 4 = 20. Match.",
+   "So circle 5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4. The total is 20."
+  ],
+  "why": "4 rows of 5 is 20, and each circled card makes 20. 4 × 4 makes 16.",
+  "say": [
+   "4 rows of 5 is 20.",
+   "4 × 4 is 16, no match.",
+   "Circle the other four."
+  ],
+  "answer": "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match, and the total is 20."
+ },
+ "youdo-6": {
+  "goal": "We decide: what is Asma's mistake? We find 4 × 5.",
+  "steps": [
+   "Look at the dots. Only the outside is filled.",
+   "The middle is empty. That is Asma's mistake.",
+   "An array is filled in. Every row is full.",
+   "4 rows of 5: count in 5s: 5, 10, 15, 20.",
+   "So circle 'The middle is empty.' 4 × 5 = 20, not 14."
+  ],
+  "why": "A full array of 4 rows of 5 has 20 dots. The empty outline has only 14.",
+  "say": [
+   "An array is filled in.",
+   "The middle is empty.",
+   "4 × 5 = 20, not 14."
+  ],
+  "answer": "Asma's mistake is that the middle is empty, and 4 × 5 = 20, not 14."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 arrays Mo can make with all of the counters.",
+  "steps": [
+   "Mo has 8 counters. Mo gets 10 more.",
+   "Gets more means add: 8 + 10 = 18.",
+   "Try 2 rows: 2 rows of 9 make 18. It works.",
+   "Try 3 rows: 3 rows of 6 make 18. It works.",
+   "So Mo can make 2 × 9 = 18 and 3 × 6 = 18."
+  ],
+  "why": "2 × 9 = 18 and 3 × 6 = 18 use all 18 counters.",
+  "say": [
+   "8 + 10 = 18.",
+   "2 rows of 9.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "Mo can make 2 × 9 = 18 and 3 × 6 = 18."
+ },
+ "exit-0": {
+  "goal": "We find: two multiplications for 4 rows of 10.",
+  "steps": [
+   "Read the rows: 4 rows of 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "4 rows of 10: 4 × 10.",
+   "Read the columns: 10 columns of 4: 10 × 4.",
+   "So 4 × 10 = 40 and 10 × 4 = 40."
+  ],
+  "why": "4 rows of 10 and 10 columns of 4 are the same 40 counters.",
+  "say": [
+   "4 rows of 10.",
+   "4 × 10 = 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "4 × 10 = 40 and 10 × 4 = 40."
+ },
+ "wedo-3": {
+  "goal": "We decide: what mistake did Badr make with 5 × 5 = 24?",
+  "steps": [
+   "An array needs equal rows.",
+   "Look at the rows: the last row has only 4.",
+   "The rows are not equal, so it is not 5 × 5.",
+   "So the mistake is: the rows are not equal. 5 × 5 = 25."
+  ],
+  "why": "5 equal rows of 5 make 25.",
+  "say": [
+   "An array needs equal rows.",
+   "The rows are not equal.",
+   "5 × 5 = 25."
+  ],
+  "answer": "The rows are not equal. 5 × 5 = 25."
+ }
+}

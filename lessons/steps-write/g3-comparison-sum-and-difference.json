@@ -1,0 +1,277 @@
+{
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 4, 4, 4 and 4 cm.",
+   "Add: 4 + 4 = 8. 8 + 4 = 12.",
+   "So 12 + 4 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We decide: is 13 greater than, less than or equal to 6.",
+  "steps": [
+   "Draw 13 dots in a row. Draw 6 dots under them.",
+   "Match each dot with a partner.",
+   "7 of the 13 dots have no partner.",
+   "13 is more than 6.",
+   "So 13 is greater than 6: 13 > 6."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "7 dots have no partner.",
+   "13 is greater than 6.",
+   "13 > 6."
+  ],
+  "answer": "13 > 6 (13 is greater than 6)."
+ },
+ "wedo-1": {
+  "goal": "We find: the sign to circle for 6 ○ 13.",
+  "steps": [
+   "Team A is 6. Team C is 13.",
+   "Draw 6 dots in a row. Draw 13 dots under them.",
+   "Match each dot with a partner.",
+   "7 of the 13 dots have no partner.",
+   "13 is more than 6.",
+   "So the open side faces 13: 6 < 13."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "7 dots have no partner.",
+   "6 is less than 13.",
+   "6 < 13."
+  ],
+  "answer": "6 < 13 (6 is less than 13). Circle <."
+ },
+ "youdo-4": {
+  "goal": "We find: the sign to circle for 12 ○ 8.",
+  "steps": [
+   "Apple is 12. Orange is 8.",
+   "Draw 12 dots in a row. Draw 8 dots under them.",
+   "Match each dot with a partner.",
+   "4 of the 12 dots have no partner.",
+   "12 is more than 8.",
+   "So the open side faces 12: 12 > 8."
+  ],
+  "why": "The row with dots left over has more, so its number is greater.",
+  "say": [
+   "4 dots have no partner.",
+   "12 is greater than 8.",
+   "12 > 8."
+  ],
+  "answer": "12 > 8 (12 is greater than 8). Circle >."
+ },
+ "warm-3": {
+  "goal": "We find: 503 − 276 = .",
+  "steps": [
+   "Write 503 over 276, ones under ones.",
+   "Ones: 3 is less than 6. No tens: exchange 1 hundred for 10 tens.",
+   "Then 1 ten for 10 ones: 4 hundreds, 9 tens, 13 ones.",
+   "Ones: 13 − 6 = 7. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 2 = 2.",
+   "So 503 − 276 = 227."
+  ],
+  "why": "1 hundred is 10 tens and 1 ten is 10 ones, so the number stays the same.",
+  "say": [
+   "Ones under ones.",
+   "No tens: I exchange 1 hundred.",
+   "503 − 276 = 227."
+  ],
+  "answer": "503 − 276 = 227."
+ },
+ "exit-0": {
+  "goal": "We find: how many more hours of sun on Wednesday than on Friday.",
+  "steps": [
+   "Find the Wed bar and the Fri bar. The scale goes up in 2s.",
+   "Wednesday is 5 and Friday is 3.",
+   "How many more: subtract. 5 − 3 = 2.",
+   "So there are 2 more hours of sun on Wednesday."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "How many more is the difference.",
+   "5 − 3 = 2.",
+   "2 more hours."
+  ],
+  "answer": "5 − 3 = 2 more hours.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many hours of sun on Monday and Tuesday in all.",
+  "steps": [
+   "Find the Mon and Tue bars. The scale goes up in 2s.",
+   "Monday is 7 and Tuesday is 4.",
+   "In all means add: 7 + 4 = 11.",
+   "So there are 11 hours of sun in all."
+  ],
+  "why": "In all means we put the 2 bars together.",
+  "say": [
+   "In all means add.",
+   "7 + 4 = 11.",
+   "11 hours in all."
+  ],
+  "answer": "7 + 4 = 11 hours.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many more hours of sun on Monday than on Friday.",
+  "steps": [
+   "Find the Mon bar and the Fri bar. The scale goes up in 2s.",
+   "Monday is 7 and Friday is 3.",
+   "How many more: subtract. 7 − 3 = 4.",
+   "So there are 4 more hours of sun on Monday."
+  ],
+  "why": "How many more is the difference, the gap between the 2 bars.",
+  "say": [
+   "How many more is the difference.",
+   "7 − 3 = 4.",
+   "4 more hours."
+  ],
+  "answer": "7 − 3 = 4 more hours.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how many hours of sun in all.",
+  "steps": [
+   "Look at every bar. The scale goes up in 2s.",
+   "Mon is 7, Tue is 4, Wed is 5 and Fri is 3.",
+   "Thu has no bar, so Thu is 0.",
+   "Make 10: 7 + 3 = 10. Then 4 + 5 = 9.",
+   "So 7 + 4 + 5 + 0 + 3 = 19 hours."
+  ],
+  "why": "In all means add every day, even the day with 0.",
+  "say": [
+   "In all means add every bar.",
+   "7 and 3 make 10.",
+   "4 + 5 = 9.",
+   "10 + 9 = 19 hours."
+  ],
+  "answer": "7 + 4 + 5 + 0 + 3 = 19 hours.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the number the bar shows.",
+  "steps": [
+   "Find the bar. The scale goes up in 2s.",
+   "Count up the scale in 2s: 0, 2, 4, 6.",
+   "Read across from the top of the bar: it is on 6.",
+   "So the bar shows 6."
+  ],
+  "why": "We read the scale numbers, not the count of lines.",
+  "say": [
+   "I read the scale.",
+   "0, 2, 4, 6.",
+   "The bar shows 6."
+  ],
+  "answer": "The bar shows 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose banana.",
+  "steps": [
+   "Find the Banana bar. The scale goes up in 4s.",
+   "Read across from the top of the bar to the scale.",
+   "The top is right on 20.",
+   "So 20 children chose banana."
+  ],
+  "why": "The top of the bar lines up with its number on the scale.",
+  "say": [
+   "I read the scale,",
+   "then the bar.",
+   "20 children chose banana."
+  ],
+  "answer": "20 children chose banana.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how many more children chose banana than apple.",
+  "steps": [
+   "Find the Banana bar and the Apple bar. The scale goes up in 4s.",
+   "Banana is 20 and Apple is 12.",
+   "How many more: subtract. 20 − 12 = 8.",
+   "So 8 more children chose banana than apple."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "How many more is the difference.",
+   "20 − 12 = 8.",
+   "8 more children."
+  ],
+  "answer": "20 − 12 = 8 more children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many fewer children chose grape than orange.",
+  "steps": [
+   "Find the Grape bar and the Orange bar. The scale goes up in 4s.",
+   "Grape is 6 and Orange is 8.",
+   "How many fewer: subtract. 8 − 6 = 2.",
+   "So 2 fewer children chose grape than orange."
+  ],
+  "why": "How many fewer is also the difference between the 2 bars.",
+  "say": [
+   "How many fewer is a difference.",
+   "8 − 6 = 2.",
+   "2 fewer children."
+  ],
+  "answer": "8 − 6 = 2 fewer children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how many children in all.",
+  "steps": [
+   "Look at every bar. The scale goes up in 4s.",
+   "Apple is 12, Banana is 20, Grape is 6 and Orange is 8.",
+   "Make 20: 12 + 8 = 20.",
+   "20 + 20 = 40. 40 + 6 = 46.",
+   "So 12 + 20 + 6 + 8 = 46 children."
+  ],
+  "why": "In all means we add every bar.",
+  "say": [
+   "Total means add all 4 bars.",
+   "12 and 8 make 20.",
+   "20 + 20 + 6 = 46."
+  ],
+  "answer": "12 + 20 + 6 + 8 = 46 children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how many more children chose apple and grape than orange.",
+  "steps": [
+   "Find the Apple, Grape and Orange bars. The scale goes up in 4s.",
+   "Apple is 12, Grape is 6 and Orange is 8.",
+   "Add Apple and Grape: 12 + 6 = 18.",
+   "Subtract Orange: 18 − 8 = 10.",
+   "So 10 more children chose apple and grape than orange."
+  ],
+  "why": "We put apple and grape together first, then find the difference with orange.",
+  "say": [
+   "First add, then subtract.",
+   "12 + 6 = 18.",
+   "18 − 8 = 10.",
+   "10 more children."
+  ],
+  "answer": "12 + 6 = 18. 18 − 8 = 10 more children.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

@@ -1,0 +1,2890 @@
+{
+ "grade": "G5",
+ "skills": {
+  "0": {
+   "l": [
+    "g5-numbers-to-10000000",
+    "g5-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "1": {
+   "l": [
+    "g5-numbers-to-10000000",
+    "g5-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "2": {
+   "l": [
+    "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+   ],
+   "fit": "close"
+  },
+  "3": {
+   "l": [
+    "g5-read-and-write-numbers-to-10000000"
+   ],
+   "fit": "close"
+  },
+  "4": {
+   "l": [
+    "g5-read-and-write-numbers-to-10000000"
+   ],
+   "fit": "close"
+  },
+  "5": {
+   "l": [
+    "g5-read-and-write-numbers-to-10000000"
+   ],
+   "fit": "loose"
+  },
+  "6": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "7": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "8": {
+   "l": [
+    "g5-add-and-subtract-integers"
+   ],
+   "fit": "close"
+  },
+  "9": {
+   "l": [
+    "g5-add-and-subtract-integers"
+   ],
+   "fit": "close"
+  },
+  "10": {
+   "l": [
+    "g5-add-and-subtract-integers"
+   ],
+   "fit": "close"
+  },
+  "11": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "12": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "13": {
+   "l": [
+    "g5-powers-of-10"
+   ],
+   "fit": "close"
+  },
+  "14": {
+   "l": [
+    "g5-powers-of-10"
+   ],
+   "fit": "close"
+  },
+  "15": {
+   "l": [
+    "g5-powers-of-10",
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+   ],
+   "fit": "close"
+  },
+  "16": {
+   "l": [
+    "g5-reason-from-known-facts",
+    "g5-multiply-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "17": {
+   "l": [
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "18": {
+   "l": [
+    "g5-reason-from-known-facts",
+    "g5-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "19": {
+   "l": [
+    "g5-multiply-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "20": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "21": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "22": {
+   "l": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "loose"
+  },
+  "23": {
+   "l": [
+    "g5-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "24": {
+   "l": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "25": {
+   "l": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "26": {
+   "l": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "27": {
+   "l": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "28": {
+   "l": [
+    "g5-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "29": {
+   "l": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "loose"
+  },
+  "30": {
+   "l": [
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "31": {
+   "l": [
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "32": {
+   "l": [
+    "g5-find-pairs-of-values"
+   ],
+   "fit": "close"
+  },
+  "33": {
+   "l": [
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "34": {
+   "l": [
+    "g5-divide-by-10-100-and-1000",
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "35": {
+   "l": [
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "36": {
+   "l": [
+    "g5-reason-from-known-facts",
+    "g5-solve-problems-with-division"
+   ],
+   "fit": "close"
+  },
+  "37": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "38": {
+   "l": [
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "39": {
+   "l": [
+    "g5-short-division"
+   ],
+   "fit": "close"
+  },
+  "40": {
+   "l": [
+    "g5-solve-problems-with-division",
+    "g5-short-division"
+   ],
+   "fit": "close"
+  },
+  "41": {
+   "l": [
+    "g5-solve-problems-with-division"
+   ],
+   "fit": "close"
+  },
+  "42": {
+   "l": [
+    "g5-introduction-to-long-division"
+   ],
+   "fit": "close"
+  },
+  "43": {
+   "l": [
+    "g5-divide-by-a-2-digit-number-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "44": {
+   "l": [
+    "g5-divide-by-a-2-digit-number-with-an-area-model",
+    "g5-introduction-to-long-division"
+   ],
+   "fit": "close"
+  },
+  "45": {
+   "l": [
+    "g5-introduction-to-long-division"
+   ],
+   "fit": "close"
+  },
+  "46": {
+   "l": [
+    "g5-solve-problems-with-division"
+   ],
+   "fit": "close"
+  },
+  "47": {
+   "l": [
+    "g5-introduction-to-long-division",
+    "g5-long-division-with-remainders"
+   ],
+   "fit": "close"
+  },
+  "48": {
+   "l": [
+    "g5-solve-problems-with-division"
+   ],
+   "fit": "close"
+  },
+  "49": {
+   "l": [
+    "g5-introduction-to-long-division"
+   ],
+   "fit": "close"
+  },
+  "50": {
+   "l": [
+    "g5-reason-from-known-facts"
+   ],
+   "fit": "close"
+  },
+  "51": {
+   "l": [
+    "g5-introduction-to-long-division"
+   ],
+   "fit": "close"
+  },
+  "52": {
+   "l": [
+    "g5-find-pairs-of-values"
+   ],
+   "fit": "close"
+  },
+  "53": {
+   "l": [
+    "g5-factors"
+   ],
+   "fit": "close"
+  },
+  "54": {
+   "l": [
+    "g5-common-multiples"
+   ],
+   "fit": "close"
+  },
+  "55": {
+   "l": [
+    "g5-primes-to-100"
+   ],
+   "fit": "close"
+  },
+  "56": {
+   "l": [
+    "g5-primes-to-100",
+    "g5-factors"
+   ],
+   "fit": "loose"
+  },
+  "57": {
+   "l": [
+    "g5-rules-of-divisibility"
+   ],
+   "fit": "close"
+  },
+  "58": {
+   "l": [
+    "g5-rules-of-divisibility"
+   ],
+   "fit": "close"
+  },
+  "59": {
+   "l": [
+    "g5-factors"
+   ],
+   "fit": "close"
+  },
+  "60": {
+   "l": [
+    "g5-common-multiples"
+   ],
+   "fit": "close"
+  },
+  "61": {
+   "l": [
+    "g5-consolidation-of-arithmetic"
+   ],
+   "fit": "close"
+  },
+  "62": {
+   "l": [
+    "g5-consolidation-of-arithmetic"
+   ],
+   "fit": "close"
+  },
+  "63": {
+   "l": [
+    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+   ],
+   "fit": "close"
+  },
+  "64": {
+   "l": [
+    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+   ],
+   "fit": "close"
+  },
+  "65": {
+   "l": [
+    "g5-order-of-operations"
+   ],
+   "fit": "close"
+  },
+  "66": {
+   "l": [
+    "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
+   ],
+   "fit": "close"
+  },
+  "67": {
+   "l": [
+    "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
+   ],
+   "fit": "close"
+  },
+  "68": {
+   "l": [
+    "g5-order-of-operations"
+   ],
+   "fit": "close"
+  },
+  "69": {
+   "l": [
+    "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
+   ],
+   "fit": "close"
+  },
+  "70": {
+   "l": [
+    "g5-order-of-operations"
+   ],
+   "fit": "close"
+  },
+  "71": {
+   "l": [
+    "g5-consolidation-of-arithmetic"
+   ],
+   "fit": "close"
+  },
+  "72": {
+   "l": [
+    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+   ],
+   "fit": "close"
+  },
+  "73": {
+   "l": [
+    "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
+   ],
+   "fit": "loose"
+  },
+  "74": {
+   "l": [
+    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+   ],
+   "fit": "close"
+  },
+  "75": {
+   "l": [
+    "g5-solve-multi-step-problems"
+   ],
+   "fit": "close"
+  },
+  "76": {
+   "l": [
+    "g5-solve-multi-step-problems",
+    "g5-form-equations"
+   ],
+   "fit": "close"
+  },
+  "77": {
+   "l": [
+    "g5-solve-multi-step-problems",
+    "g5-form-equations"
+   ],
+   "fit": "close"
+  },
+  "78": {
+   "l": [
+    "g5-solve-multi-step-problems"
+   ],
+   "fit": "close"
+  },
+  "79": {
+   "l": [
+    "g5-solve-multi-step-problems",
+    "g5-solve-problems-with-division"
+   ],
+   "fit": "close"
+  },
+  "80": {
+   "l": [
+    "g5-solve-multi-step-problems",
+    "g5-mental-calculations-and-estimation"
+   ],
+   "fit": "close"
+  },
+  "81": {
+   "l": [
+    "g5-solve-multi-step-problems",
+    "g5-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "82": {
+   "l": [
+    "g5-equivalent-fractions-and-simplifying"
+   ],
+   "fit": "loose"
+  },
+  "83": {
+   "l": [
+    "g5-equivalent-fractions-and-simplifying",
+    "g5-equivalent-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "84": {
+   "l": [
+    "g5-equivalent-fractions-and-simplifying"
+   ],
+   "fit": "close"
+  },
+  "85": {
+   "l": [
+    "g5-fractions-as-division",
+    "g5-add-mixed-numbers"
+   ],
+   "fit": "loose"
+  },
+  "86": {
+   "l": [
+    "g5-add-and-subtract-any-two-fractions",
+    "g5-common-multiples"
+   ],
+   "fit": "close"
+  },
+  "87": {
+   "l": [
+    "g5-add-mixed-numbers"
+   ],
+   "fit": "loose"
+  },
+  "88": {
+   "l": [
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "loose"
+  },
+  "89": {
+   "l": [
+    "g5-equivalent-fractions-on-a-number-line",
+    "g5-compare-and-order-denominator"
+   ],
+   "fit": "close"
+  },
+  "90": {
+   "l": [
+    "g5-compare-and-order-denominator"
+   ],
+   "fit": "close"
+  },
+  "91": {
+   "l": [
+    "g5-compare-and-order-denominator"
+   ],
+   "fit": "close"
+  },
+  "92": {
+   "l": [
+    "g5-compare-and-order-denominator",
+    "g5-compare-and-order-numerator"
+   ],
+   "fit": "close"
+  },
+  "93": {
+   "l": [
+    "g5-add-and-subtract-simple-fractions"
+   ],
+   "fit": "close"
+  },
+  "94": {
+   "l": [
+    "g5-add-and-subtract-simple-fractions"
+   ],
+   "fit": "close"
+  },
+  "95": {
+   "l": [
+    "g5-add-and-subtract-simple-fractions",
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "96": {
+   "l": [
+    "g5-add-and-subtract-simple-fractions"
+   ],
+   "fit": "close"
+  },
+  "97": {
+   "l": [
+    "g5-add-and-subtract-simple-fractions",
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "98": {
+   "l": [
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "99": {
+   "l": [
+    "g5-add-and-subtract-any-two-fractions",
+    "g5-multi-step-problems"
+   ],
+   "fit": "close"
+  },
+  "100": {
+   "l": [
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "101": {
+   "l": [
+    "g5-multi-step-problems"
+   ],
+   "fit": "close"
+  },
+  "102": {
+   "l": [
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "103": {
+   "l": [
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "104": {
+   "l": [
+    "g5-add-mixed-numbers",
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "105": {
+   "l": [
+    "g5-add-mixed-numbers",
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "106": {
+   "l": [
+    "g5-add-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "107": {
+   "l": [
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "108": {
+   "l": [
+    "g5-add-mixed-numbers",
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "109": {
+   "l": [
+    "g5-add-mixed-numbers",
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "110": {
+   "l": [
+    "g5-multi-step-problems"
+   ],
+   "fit": "close"
+  },
+  "111": {
+   "l": [
+    "g5-multi-step-problems"
+   ],
+   "fit": "close"
+  },
+  "112": {
+   "l": [
+    "g5-add-mixed-numbers",
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "113": {
+   "l": [
+    "g5-add-mixed-numbers",
+    "g5-subtract-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "114": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "115": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "116": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "117": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "118": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "119": {
+   "l": [
+    "g5-fraction-of-an-amount"
+   ],
+   "fit": "close"
+  },
+  "120": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "121": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "122": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "123": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "124": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "125": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "126": {
+   "l": [
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "127": {
+   "l": [
+    "g5-fraction-of-an-amount"
+   ],
+   "fit": "close"
+  },
+  "128": {
+   "l": [
+    "g5-fraction-of-an-amount"
+   ],
+   "fit": "close"
+  },
+  "129": {
+   "l": [
+    "g5-fraction-of-an-amount"
+   ],
+   "fit": "close"
+  },
+  "130": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "131": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "132": {
+   "l": [
+    "g5-multiply-fractions-by-fractions",
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "133": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "134": {
+   "l": [
+    "g5-multiply-fractions-by-fractions"
+   ],
+   "fit": "close"
+  },
+  "135": {
+   "l": [
+    "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths"
+   ],
+   "fit": "close"
+  },
+  "136": {
+   "l": [
+    "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths"
+   ],
+   "fit": "close"
+  },
+  "137": {
+   "l": [
+    "g5-mixed-questions-with-fractions",
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "138": {
+   "l": [
+    "g5-mixed-questions-with-fractions",
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "139": {
+   "l": [
+    "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "140": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "141": {
+   "l": [
+    "g5-mixed-questions-with-fractions",
+    "g5-multiply-fractions-by-integers"
+   ],
+   "fit": "close"
+  },
+  "142": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "143": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "144": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "145": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "146": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "147": {
+   "l": [
+    "g5-mixed-questions-with-fractions",
+    "g5-recipes"
+   ],
+   "fit": "close"
+  },
+  "148": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "149": {
+   "l": [
+    "g5-multiplication-as-scaling"
+   ],
+   "fit": "close"
+  },
+  "150": {
+   "l": [
+    "g5-multiplication-as-scaling"
+   ],
+   "fit": "close"
+  },
+  "151": {
+   "l": [
+    "g5-multiplication-as-scaling"
+   ],
+   "fit": "close"
+  },
+  "152": {
+   "l": [
+    "g5-multiplication-as-scaling"
+   ],
+   "fit": "close"
+  },
+  "153": {
+   "l": [
+    "g5-multiplication-as-scaling"
+   ],
+   "fit": "close"
+  },
+  "154": {
+   "l": [
+    "g5-fractions-as-division"
+   ],
+   "fit": "close"
+  },
+  "155": {
+   "l": [
+    "g5-fractions-as-division"
+   ],
+   "fit": "close"
+  },
+  "156": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "157": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "158": {
+   "l": [
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "159": {
+   "l": [
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "160": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer",
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "161": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer",
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "162": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "163": {
+   "l": [
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "164": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer",
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "165": {
+   "l": [
+    "g5-divide-a-fraction-by-an-integer",
+    "g5-divide-a-whole-number-by-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "166": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "167": {
+   "l": [
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "168": {
+   "l": [
+    "g5-multi-step-problems",
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "169": {
+   "l": [
+    "g5-place-value-within-1"
+   ],
+   "fit": "close"
+  },
+  "170": {
+   "l": [
+    "g5-place-value-within-1"
+   ],
+   "fit": "close"
+  },
+  "171": {
+   "l": [
+    "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "172": {
+   "l": [
+    "g5-place-value-integers-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "173": {
+   "l": [
+    "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+   ],
+   "fit": "close"
+  },
+  "174": {
+   "l": [
+    "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "175": {
+   "l": [
+    "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "176": {
+   "l": [
+    "g5-place-value-integers-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "177": {
+   "l": [
+    "g5-round-decimals"
+   ],
+   "fit": "close"
+  },
+  "178": {
+   "l": [
+    "g5-place-value-within-1"
+   ],
+   "fit": "close"
+  },
+  "179": {
+   "l": [
+    "g5-place-value-within-1"
+   ],
+   "fit": "close"
+  },
+  "180": {
+   "l": [
+    "g5-place-value-within-1"
+   ],
+   "fit": "close"
+  },
+  "181": {
+   "l": [
+    "g5-place-value-within-1"
+   ],
+   "fit": "close"
+  },
+  "182": {
+   "l": [
+    "g5-place-value-integers-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "183": {
+   "l": [
+    "g5-place-value-within-1",
+    "g5-place-value-integers-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "184": {
+   "l": [
+    "g5-place-value-integers-and-decimals",
+    "g5-order-fractions-decimals-and-percentages"
+   ],
+   "fit": "close"
+  },
+  "185": {
+   "l": [
+    "g5-place-value-integers-and-decimals",
+    "g5-round-decimals"
+   ],
+   "fit": "close"
+  },
+  "186": {
+   "l": [
+    "g5-decimal-and-fraction-equivalents"
+   ],
+   "fit": "close"
+  },
+  "187": {
+   "l": [
+    "g5-decimal-and-fraction-equivalents"
+   ],
+   "fit": "close"
+  },
+  "188": {
+   "l": [
+    "g5-decimal-and-fraction-equivalents"
+   ],
+   "fit": "close"
+  },
+  "189": {
+   "l": [
+    "g5-decimal-and-fraction-equivalents"
+   ],
+   "fit": "close"
+  },
+  "190": {
+   "l": [
+    "g5-decimal-and-fraction-equivalents"
+   ],
+   "fit": "close"
+  },
+  "191": {
+   "l": [
+    "g5-decimal-and-fraction-equivalents",
+    "g5-order-fractions-decimals-and-percentages"
+   ],
+   "fit": "close"
+  },
+  "192": {
+   "l": [
+    "g5-order-fractions-decimals-and-percentages"
+   ],
+   "fit": "close"
+  },
+  "193": {
+   "l": [
+    "g5-order-fractions-decimals-and-percentages"
+   ],
+   "fit": "close"
+  },
+  "194": {
+   "l": [
+    "g5-order-fractions-decimals-and-percentages"
+   ],
+   "fit": "close"
+  },
+  "195": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "196": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "197": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "198": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "199": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "200": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "201": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "202": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "203": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "204": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "205": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "206": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "207": {
+   "l": [
+    "g5-add-and-subtract-decimals",
+    "g5-round-decimals"
+   ],
+   "fit": "close"
+  },
+  "208": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "209": {
+   "l": [
+    "g5-multiply-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "210": {
+   "l": [
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+   ],
+   "fit": "close"
+  },
+  "211": {
+   "l": [
+    "g5-multiply-decimals-by-decimals",
+    "g5-divide-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "212": {
+   "l": [
+    "g5-multiply-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "213": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "214": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "215": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "216": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "217": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "218": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "219": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "220": {
+   "l": [
+    "g5-multiply-decimals-by-integers",
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "221": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "222": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "223": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "224": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "225": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "226": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "227": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "228": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "229": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "230": {
+   "l": [
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "231": {
+   "l": [
+    "g5-divide-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "232": {
+   "l": [
+    "g5-divide-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "233": {
+   "l": [
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+   ],
+   "fit": "close"
+  },
+  "234": {
+   "l": [
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+   ],
+   "fit": "close"
+  },
+  "235": {
+   "l": [
+    "g5-divide-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "236": {
+   "l": [
+    "g5-divide-by-a-decimal"
+   ],
+   "fit": "close"
+  },
+  "237": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "238": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "239": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "240": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "241": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "242": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "243": {
+   "l": [
+    "g5-divide-decimals-by-integers",
+    "g5-round-decimals"
+   ],
+   "fit": "close"
+  },
+  "244": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "245": {
+   "l": [
+    "g5-divide-by-a-decimal"
+   ],
+   "fit": "close"
+  },
+  "246": {
+   "l": [
+    "g5-divide-by-a-decimal"
+   ],
+   "fit": "close"
+  },
+  "247": {
+   "l": [
+    "g5-divide-by-a-decimal"
+   ],
+   "fit": "close"
+  },
+  "248": {
+   "l": [
+    "g5-add-and-subtract-decimals",
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "249": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "250": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context",
+    "g5-problem-solving-across-strands"
+   ],
+   "fit": "close"
+  },
+  "251": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "252": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "253": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "254": {
+   "l": [
+    "g5-add-and-subtract-decimals",
+    "g5-problem-solving-across-strands"
+   ],
+   "fit": "close"
+  },
+  "255": {
+   "l": [
+    "g5-multiply-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "256": {
+   "l": [
+    "g5-multiply-decimals-by-integers",
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "257": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "258": {
+   "l": [
+    "g5-divide-decimals-by-integers"
+   ],
+   "fit": "close"
+  },
+  "259": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "260": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "261": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "close"
+  },
+  "262": {
+   "l": [
+    "g5-solve-problems-with-two-unknowns"
+   ],
+   "fit": "close"
+  },
+  "263": {
+   "l": [
+    "g5-convert-metric-measures"
+   ],
+   "fit": "loose"
+  },
+  "264": {
+   "l": [
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+   ],
+   "fit": "close"
+  },
+  "265": {
+   "l": [
+    "g5-convert-customary-units-of-weight-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "266": {
+   "l": [
+    "g5-convert-customary-units-of-weight-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "267": {
+   "l": [
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+    "g5-convert-customary-units-of-weight-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "268": {
+   "l": [
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+    "g5-convert-customary-units-of-weight-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "269": {
+   "l": [
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+    "g5-convert-customary-units-of-weight-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "270": {
+   "l": [
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+    "g5-convert-customary-units-of-weight-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "271": {
+   "l": [
+    "g5-imperial-measures",
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+   ],
+   "fit": "close"
+  },
+  "272": {
+   "l": [
+    "g5-imperial-measures",
+    "g5-convert-customary-units-of-length-inches-feet-yards-miles"
+   ],
+   "fit": "close"
+  },
+  "273": {
+   "l": [
+    "g5-imperial-measures",
+    "g5-problem-solving-across-strands"
+   ],
+   "fit": "close"
+  },
+  "274": {
+   "l": [
+    "g5-convert-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "275": {
+   "l": [
+    "g5-convert-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "276": {
+   "l": [
+    "g5-convert-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "277": {
+   "l": [
+    "g5-convert-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "278": {
+   "l": [
+    "g5-convert-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "279": {
+   "l": [
+    "g5-metric-measures",
+    "g5-convert-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "280": {
+   "l": [
+    "g5-calculate-with-metric-measures"
+   ],
+   "fit": "close"
+  },
+  "281": {
+   "l": [
+    "g5-calculate-with-metric-measures",
+    "g5-problem-solving-across-strands"
+   ],
+   "fit": "close"
+  },
+  "282": {
+   "l": [
+    "g5-problem-solving-across-strands"
+   ],
+   "fit": "close"
+  },
+  "283": {
+   "l": [
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "284": {
+   "l": [
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "285": {
+   "l": [
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "286": {
+   "l": [
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "287": {
+   "l": [
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "288": {
+   "l": [
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "289": {
+   "l": [
+    "g5-the-first-quadrant"
+   ],
+   "fit": "close"
+  },
+  "290": {
+   "l": [
+    "g5-the-first-quadrant"
+   ],
+   "fit": "close"
+  },
+  "291": {
+   "l": [
+    "g5-the-first-quadrant"
+   ],
+   "fit": "close"
+  },
+  "292": {
+   "l": [
+    "g5-the-first-quadrant",
+    "g5-solve-problems-with-coordinates"
+   ],
+   "fit": "close"
+  },
+  "293": {
+   "l": [
+    "g5-form-ordered-pairs-from-corresponding-terms"
+   ],
+   "fit": "close"
+  },
+  "294": {
+   "l": [
+    "g5-form-ordered-pairs-from-corresponding-terms",
+    "g5-generate-two-sequences-using-two-different-rules"
+   ],
+   "fit": "close"
+  },
+  "295": {
+   "l": [
+    "g5-form-ordered-pairs-from-corresponding-terms"
+   ],
+   "fit": "close"
+  },
+  "296": {
+   "l": [
+    "g5-solve-problems-with-coordinates"
+   ],
+   "fit": "close"
+  },
+  "297": {
+   "l": [
+    "g5-solve-problems-with-coordinates"
+   ],
+   "fit": "close"
+  },
+  "298": {
+   "l": [
+    "g5-form-expressions"
+   ],
+   "fit": "close"
+  },
+  "299": {
+   "l": [
+    "g5-form-expressions"
+   ],
+   "fit": "close"
+  },
+  "300": {
+   "l": [
+    "g5-substitution"
+   ],
+   "fit": "close"
+  },
+  "301": {
+   "l": [
+    "g5-form-equations"
+   ],
+   "fit": "close"
+  },
+  "302": {
+   "l": [
+    "g5-substitution"
+   ],
+   "fit": "close"
+  },
+  "303": {
+   "l": [
+    "g5-1-step-function-machines",
+    "g5-2-step-function-machines"
+   ],
+   "fit": "close"
+  },
+  "304": {
+   "l": [
+    "g5-form-ordered-pairs-from-corresponding-terms"
+   ],
+   "fit": "close"
+  },
+  "305": {
+   "l": [
+    "g5-form-ordered-pairs-from-corresponding-terms"
+   ],
+   "fit": "close"
+  },
+  "306": {
+   "l": [
+    "g5-form-ordered-pairs-from-corresponding-terms"
+   ],
+   "fit": "close"
+  },
+  "307": {
+   "l": [
+    "g5-formulae"
+   ],
+   "fit": "close"
+  },
+  "308": {
+   "l": [
+    "g5-fraction-line-plots"
+   ],
+   "fit": "close"
+  },
+  "309": {
+   "l": [
+    "g5-fraction-line-plots"
+   ],
+   "fit": "close"
+  },
+  "310": {
+   "l": [
+    "g5-fraction-line-plots"
+   ],
+   "fit": "close"
+  },
+  "311": {
+   "l": [
+    "g5-fraction-line-plots"
+   ],
+   "fit": "close"
+  },
+  "312": {
+   "l": [
+    "g5-fraction-line-plots"
+   ],
+   "fit": "close"
+  },
+  "313": {
+   "l": [
+    "g5-line-graphs"
+   ],
+   "fit": "close"
+  },
+  "314": {
+   "l": [
+    "g5-line-graphs"
+   ],
+   "fit": "close"
+  },
+  "315": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "316": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "317": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "318": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "loose"
+  },
+  "319": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "loose"
+  },
+  "320": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "loose"
+  },
+  "321": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "loose"
+  },
+  "322": {
+   "l": [
+    "g5-dual-bar-charts"
+   ],
+   "fit": "loose"
+  },
+  "323": {
+   "l": [
+    "g5-line-graphs"
+   ],
+   "fit": "loose"
+  },
+  "324": {
+   "l": [
+    "g5-line-graphs"
+   ],
+   "fit": "loose"
+  },
+  "325": {
+   "l": [
+    "g5-line-graphs"
+   ],
+   "fit": "loose"
+  },
+  "326": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "327": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "close"
+  },
+  "328": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "329": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "330": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "close"
+  },
+  "331": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "332": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "333": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "334": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "close"
+  },
+  "335": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "336": {
+   "l": [
+    "g5-the-mean"
+   ],
+   "fit": "loose"
+  },
+  "337": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy",
+    "g5-angles-in-a-triangle-special-cases"
+   ],
+   "fit": "close"
+  },
+  "338": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy",
+    "g5-angles-in-a-triangle-special-cases"
+   ],
+   "fit": "close"
+  },
+  "339": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "340": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "341": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "342": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "343": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "344": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "345": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "346": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "347": {
+   "l": [
+    "g5-draw-shapes-accurately",
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "348": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "349": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "350": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "351": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "352": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "353": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "354": {
+   "l": [
+    "g5-classify-two-dimensional-figures-in-a-hierarchy"
+   ],
+   "fit": "close"
+  },
+  "355": {
+   "l": [
+    "g5-area-and-perimeter"
+   ],
+   "fit": "close"
+  },
+  "356": {
+   "l": [
+    "g5-area-and-perimeter",
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "close"
+  },
+  "357": {
+   "l": [
+    "g5-area-and-perimeter",
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "fit": "close"
+  },
+  "358": {
+   "l": [
+    "g5-area-and-perimeter"
+   ],
+   "fit": "close"
+  },
+  "359": {
+   "l": [
+    "g5-area-and-perimeter"
+   ],
+   "fit": "close"
+  },
+  "360": {
+   "l": [
+    "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths"
+   ],
+   "fit": "close"
+  },
+  "361": {
+   "l": [
+    "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+    "g5-mixed-questions-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "362": {
+   "l": [
+    "g5-area-and-perimeter"
+   ],
+   "fit": "loose"
+  },
+  "363": {
+   "l": [
+    "g5-area-and-perimeter"
+   ],
+   "fit": "loose"
+  },
+  "364": {
+   "l": [
+    "g5-shapes-same-area"
+   ],
+   "fit": "close"
+  },
+  "365": {
+   "l": [
+    "g5-area-and-perimeter"
+   ],
+   "fit": "close"
+  },
+  "366": {
+   "l": [
+    "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+    "g5-area-and-perimeter"
+   ],
+   "fit": "close"
+  },
+  "367": {
+   "l": [
+    "g5-area-and-perimeter",
+    "g5-multiply-decimals-by-decimals"
+   ],
+   "fit": "close"
+  },
+  "368": {
+   "l": [
+    "g5-area-and-perimeter",
+    "g5-problem-solving-across-strands"
+   ],
+   "fit": "close"
+  },
+  "369": {
+   "l": [
+    "g5-volume-counting-cubes"
+   ],
+   "fit": "close"
+  },
+  "370": {
+   "l": [
+    "g5-volume-counting-cubes"
+   ],
+   "fit": "close"
+  },
+  "371": {
+   "l": [
+    "g5-volume-counting-cubes"
+   ],
+   "fit": "close"
+  },
+  "372": {
+   "l": [
+    "g5-volume-counting-cubes"
+   ],
+   "fit": "close"
+  },
+  "373": {
+   "l": [
+    "g5-volume-of-a-cuboid"
+   ],
+   "fit": "close"
+  },
+  "374": {
+   "l": [
+    "g5-volume-of-a-cuboid"
+   ],
+   "fit": "close"
+  },
+  "375": {
+   "l": [
+    "g5-volume-of-a-cuboid"
+   ],
+   "fit": "close"
+  },
+  "376": {
+   "l": [
+    "g5-volume-of-a-cuboid"
+   ],
+   "fit": "close"
+  },
+  "377": {
+   "l": [
+    "g5-volume-of-composite-solids"
+   ],
+   "fit": "close"
+  },
+  "378": {
+   "l": [
+    "g5-volume-of-a-cuboid"
+   ],
+   "fit": "close"
+  },
+  "379": {
+   "l": [
+    "g5-volume-counting-cubes"
+   ],
+   "fit": "close"
+  },
+  "380": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  },
+  "381": {
+   "l": [
+    "g5-percentage-of-an-amount-one-step"
+   ],
+   "fit": "loose"
+  },
+  "382": {
+   "l": [
+    "g5-percentage-of-an-amount-one-step"
+   ],
+   "fit": "loose"
+  },
+  "383": {
+   "l": [
+    "g5-percentage-of-an-amount-one-step"
+   ],
+   "fit": "loose"
+  },
+  "384": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  },
+  "385": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  },
+  "386": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "loose"
+  },
+  "387": {
+   "l": [
+    "g5-multiply-and-divide-decimals-in-context"
+   ],
+   "fit": "loose"
+  },
+  "388": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  },
+  "389": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  },
+  "390": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  },
+  "391": {
+   "l": [
+    "g5-add-and-subtract-decimals"
+   ],
+   "fit": "loose"
+  }
+ },
+ "top": {
+  "g5-1-step-function-machines": [
+   303
+  ],
+  "g5-2-step-function-machines": [
+   303
+  ],
+  "g5-add-and-subtract-any-two-fractions": [
+   98,
+   95,
+   97,
+   99
+  ],
+  "g5-add-and-subtract-decimals": [
+   196,
+   199,
+   200,
+   202
+  ],
+  "g5-add-and-subtract-integers": [
+   8,
+   9,
+   10
+  ],
+  "g5-add-and-subtract-simple-fractions": [
+   93,
+   94,
+   96,
+   95
+  ],
+  "g5-add-mixed-numbers": [
+   106,
+   108,
+   105,
+   109
+  ],
+  "g5-angles-in-a-triangle-special-cases": [
+   337,
+   338
+  ],
+  "g5-area-and-perimeter": [
+   359,
+   355,
+   365,
+   358
+  ],
+  "g5-calculate-with-metric-measures": [
+   280,
+   281
+  ],
+  "g5-classify-two-dimensional-figures-in-a-hierarchy": [
+   345,
+   346,
+   339,
+   348
+  ],
+  "g5-common-multiples": [
+   54,
+   60,
+   86
+  ],
+  "g5-compare-and-order-denominator": [
+   90,
+   91,
+   92,
+   89
+  ],
+  "g5-compare-and-order-numerator": [
+   92
+  ],
+  "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left": [
+   2,
+   173
+  ],
+  "g5-consolidation-of-arithmetic": [
+   61,
+   62,
+   71
+  ],
+  "g5-convert-customary-units-of-length-inches-feet-yards-miles": [
+   264,
+   267,
+   271,
+   268
+  ],
+  "g5-convert-customary-units-of-weight-and-capacity": [
+   265,
+   266,
+   267,
+   270
+  ],
+  "g5-convert-metric-measures": [
+   277,
+   274,
+   275,
+   276
+  ],
+  "g5-decimal-and-fraction-equivalents": [
+   187,
+   189,
+   186,
+   188
+  ],
+  "g5-divide-a-fraction-by-an-integer": [
+   162,
+   156,
+   157,
+   165
+  ],
+  "g5-divide-a-whole-number-by-a-unit-fraction": [
+   163,
+   158,
+   159,
+   165
+  ],
+  "g5-divide-by-10-100-and-1000": [
+   231,
+   232,
+   235,
+   34
+  ],
+  "g5-divide-by-a-2-digit-number-with-an-area-model": [
+   43,
+   44
+  ],
+  "g5-divide-by-a-decimal": [
+   236,
+   245,
+   246,
+   247
+  ],
+  "g5-divide-decimals-by-integers": [
+   240,
+   241,
+   239,
+   242
+  ],
+  "g5-draw-shapes-accurately": [
+   347
+  ],
+  "g5-dual-bar-charts": [
+   316,
+   315,
+   317
+  ],
+  "g5-equivalent-fractions-and-simplifying": [
+   84,
+   83
+  ],
+  "g5-equivalent-fractions-on-a-number-line": [
+   89,
+   83
+  ],
+  "g5-evaluate-expressions-with-parentheses-brackets-and-braces": [
+   66,
+   67,
+   69
+  ],
+  "g5-factors": [
+   53,
+   59
+  ],
+  "g5-find-pairs-of-values": [
+   32,
+   52
+  ],
+  "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths": [
+   136,
+   135,
+   360,
+   366
+  ],
+  "g5-form-equations": [
+   301,
+   76,
+   77
+  ],
+  "g5-form-expressions": [
+   298,
+   299
+  ],
+  "g5-form-ordered-pairs-from-corresponding-terms": [
+   293,
+   306,
+   295,
+   305
+  ],
+  "g5-formulae": [
+   307
+  ],
+  "g5-fraction-line-plots": [
+   308,
+   309,
+   310,
+   311
+  ],
+  "g5-fraction-of-an-amount": [
+   119,
+   127,
+   128,
+   129
+  ],
+  "g5-fractions-as-division": [
+   154,
+   155
+  ],
+  "g5-generate-two-sequences-using-two-different-rules": [
+   284,
+   283,
+   286,
+   287
+  ],
+  "g5-imperial-measures": [
+   271,
+   272,
+   273
+  ],
+  "g5-introduction-to-long-division": [
+   45,
+   47,
+   42,
+   49
+  ],
+  "g5-line-graphs": [
+   313,
+   314
+  ],
+  "g5-long-division-with-remainders": [
+   47
+  ],
+  "g5-mental-calculations-and-estimation": [
+   6,
+   20,
+   38,
+   7
+  ],
+  "g5-metric-measures": [
+   279
+  ],
+  "g5-mixed-questions-with-fractions": [
+   143,
+   141,
+   144,
+   146
+  ],
+  "g5-multi-step-problems": [
+   101,
+   110,
+   111,
+   168
+  ],
+  "g5-multiplication-as-scaling": [
+   149,
+   150,
+   151,
+   152
+  ],
+  "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern": [
+   210,
+   233,
+   234,
+   15
+  ],
+  "g5-multiply-and-divide-decimals-in-context": [
+   249,
+   220,
+   244,
+   261
+  ],
+  "g5-multiply-by-10-100-and-1000": [
+   19,
+   209,
+   212,
+   16
+  ],
+  "g5-multiply-decimals-by-decimals": [
+   227,
+   225,
+   226,
+   228
+  ],
+  "g5-multiply-decimals-by-integers": [
+   217,
+   219,
+   218,
+   220
+  ],
+  "g5-multiply-fractions-by-fractions": [
+   130,
+   121,
+   131,
+   133
+  ],
+  "g5-multiply-fractions-by-integers": [
+   123,
+   124,
+   115,
+   125
+  ],
+  "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number": [
+   25,
+   26,
+   27,
+   24
+  ],
+  "g5-numbers-to-1000000": [
+   0,
+   1
+  ],
+  "g5-numbers-to-10000000": [
+   0,
+   1
+  ],
+  "g5-order-fractions-decimals-and-percentages": [
+   192,
+   193,
+   194,
+   184
+  ],
+  "g5-order-of-operations": [
+   65,
+   68,
+   70
+  ],
+  "g5-percentage-of-an-amount-one-step": [
+   381,
+   382,
+   383
+  ],
+  "g5-place-value-integers-and-decimals": [
+   172,
+   182,
+   184,
+   176
+  ],
+  "g5-place-value-within-1": [
+   169,
+   170,
+   180,
+   178
+  ],
+  "g5-powers-of-10": [
+   13,
+   14,
+   15
+  ],
+  "g5-primes-to-100": [
+   55
+  ],
+  "g5-problem-solving-across-strands": [
+   282,
+   281,
+   273,
+   250
+  ],
+  "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form": [
+   171,
+   174,
+   175
+  ],
+  "g5-read-and-write-numbers-to-10000000": [
+   3,
+   4
+  ],
+  "g5-reason-from-known-facts": [
+   17,
+   35,
+   16,
+   31
+  ],
+  "g5-recipes": [
+   147
+  ],
+  "g5-round-decimals": [
+   177,
+   185,
+   207,
+   243
+  ],
+  "g5-rules-of-divisibility": [
+   57,
+   58
+  ],
+  "g5-shapes-same-area": [
+   364
+  ],
+  "g5-short-division": [
+   39,
+   40
+  ],
+  "g5-solve-multi-step-problems": [
+   78,
+   75,
+   77,
+   76
+  ],
+  "g5-solve-problems-with-coordinates": [
+   296,
+   297,
+   292
+  ],
+  "g5-solve-problems-with-division": [
+   41,
+   46,
+   48,
+   40
+  ],
+  "g5-solve-problems-with-multiplication": [
+   23,
+   28,
+   18,
+   81
+  ],
+  "g5-solve-problems-with-two-unknowns": [
+   262
+  ],
+  "g5-substitution": [
+   300,
+   302
+  ],
+  "g5-subtract-mixed-numbers": [
+   107,
+   108,
+   105,
+   109
+  ],
+  "g5-the-first-quadrant": [
+   289,
+   290,
+   291,
+   292
+  ],
+  "g5-the-mean": [
+   327,
+   330,
+   334
+  ],
+  "g5-volume-counting-cubes": [
+   369,
+   370,
+   371,
+   372
+  ],
+  "g5-volume-of-a-cuboid": [
+   373,
+   374,
+   375,
+   376
+  ],
+  "g5-volume-of-composite-solids": [
+   377
+  ],
+  "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words": [
+   63,
+   64,
+   72,
+   74
+  ]
+ }
+}

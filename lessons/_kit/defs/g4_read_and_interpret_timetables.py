@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="The 08:10 train leaves Al Bahar. Find how long the trip to the Museum takes.",
              svg=tline([(0, "08:10"), (0.75, ""), (1, "09:16")], [(0, 1, ""), (1, 2, "")], w=560),
              work=frs("{B} hour", "{B} minutes"), a="1 hour 6 minutes (08:10 to 09:10 is 1 hour, then 6 minutes)", multistep=True),
-        dict(prompt="Tiny says: “The 08:30 train and the 09:30 train take the same time to City Center.” Circle True or False. Complete the sentence.",
+        dict(prompt="Faisal says: “The 08:30 train and the 09:30 train take the same time to City Center.” Circle True or False. Complete the sentence.",
              svg=train(), work=TF + fr("The 09:30 train takes {B} minutes longer."),
              a="False. 08:30 to 09:49 is 1 hour 19 minutes. 09:30 to 10:53 is 1 hour 23 minutes. 4", multistep=True),
     ],

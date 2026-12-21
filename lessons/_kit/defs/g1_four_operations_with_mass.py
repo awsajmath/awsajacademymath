@@ -87,7 +87,7 @@ L = dict(
              work=fr("Each part = {B} g"), a="10 g"),
         dict(stars=3, prompt="A bag of apples is 8 kg. A bag of oranges is 3 kg lighter. Find the total mass of the 2 bags.",
              work=frs("Oranges: {B} kg", "Total: {B} kg"), a="5 kg; 13 kg", multistep=True),
-        dict(stars=3, prompt="3 bags of 5 kg are on one side. 12 kg and 8 kg are on the other side. Tiny says: “1 more 5 kg bag makes it balance.” "
+        dict(stars=3, prompt="3 bags of 5 kg are on one side. 12 kg and 8 kg are on the other side. Khawla says: “1 more 5 kg bag makes it balance.” "
                              "Circle True or False. Explain.", work=TF + frs("12 kg + 8 kg = {B} kg", "4 bags of 5 kg = {B} kg"),
              a="True. 12 + 8 = 20 kg and 4 × 5 = 20 kg."),
     ],
@@ -191,7 +191,7 @@ attach(L, {
         N("In this problem we do 2 steps.", "Oranges: 8 − 3 = 5 kg. Total: 8 + 5 = 13 kg.", ["1. Oranges: 8 − 3 = 5 kg.", "2. Total: 8 + 5.", "3. 13 kg."],
           "Frame: “The oranges are ___ kg. The total is ___ kg.”", "Draw 2 bars on the grid.", "Writing 5 (stops after step 1). Response: “What does the question ask for?”",
           tell="“Find the oranges first.”", tools=[CMP(8, 5, "apples", "oranges")], reveals="Does 2 steps."),
-        N("In this problem we check Tiny's idea.", "One side: 12 + 8 = 20 kg. 4 bags of 5 kg is also 20 kg. So it balances: True.",
+        N("In this problem we check Khawla's idea.", "One side: 12 + 8 = 20 kg. 4 bags of 5 kg is also 20 kg. So it balances: True.",
           ["1. 12 + 8 = 20.", "2. 5, 10, 15, 20.", "3. Both 20 kg: True."], "Frame: “Both sides are ___ kg.”",
           "Draw the 2 sides and count.", "Circling False (3 bags only). Response: “Add 1 more bag. Count again.”",
           tell="“Find the mass of each side.”", reveals="Compares 2 totals.", tools=[BM("?", [12, 8]), EQ(4, 5)]),

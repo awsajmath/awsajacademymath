@@ -15,7 +15,7 @@
   "91197beae3": "Fewer: count 1 row first, 5. Then 3 rows of 5.",
   "570948c671": "Fewer: number rows 1 and 2 first, 4 squares. Then rows 3 and 4.",
   "84cc056f0d": "Fewer: count A and B only. Ask, which has 6?",
-  "526b33ced8": "Prerequisite first: 5 × 3 = 15 for a whole rectangle. Then count the missing squares.",
+  "331be367d8": "Prerequisite first: 5 × 3 = 15 for a whole rectangle. Then count the missing squares.",
   "2290e882a9": "Fewer: count 1 row first, 4. Then 3 rows of 4.",
   "9135d4ddfc": "Fewer: count the top row first. Then go on, row by row.",
   "3dc1d53f09": "Point: point to 1 square in A and 1 square in B. Ask, which is bigger?",

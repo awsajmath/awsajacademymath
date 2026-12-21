@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W27",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Perimeter_of_rectangles",
      "title": "Perimeter of rectangles",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "4.MD.A.3",
       "3.MD.D.8"
@@ -42,7 +42,7 @@
     {
      "id": "G4_Area_of_rectangles",
      "title": "Area of rectangles",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -52,7 +52,7 @@
     {
      "id": "G4_Area_of_compound_shapes",
      "title": "Area of compound shapes",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -62,7 +62,7 @@
     {
      "id": "G4_Line_plots_with_fractions",
      "title": "Line plots with fractions",
-     "week": "W23",
+     "week": "W29",
      "codes": [
       "4.MD.B.4"
      ],
@@ -71,7 +71,7 @@
     {
      "id": "G4_Customary_capacity",
      "title": "Customary capacity: cups, pints, quarts and gallons",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -80,7 +80,7 @@
     {
      "id": "G4_Customary_length_and_weight",
      "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -89,7 +89,7 @@
     {
      "id": "G4_Measurement_word_problems",
      "title": "Measurement word problems: distance, time, mass, money and capacity",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.2"
      ],
@@ -176,7 +176,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-perimeter-and-area/standard-pre.pdf",
      "key": "g4-perimeter-and-area/standard-pre-key.pdf",
      "pages": 6,
@@ -213,7 +213,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -252,7 +252,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -295,7 +295,7 @@
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
         "url": "/lessons/g4-area-of-compound-shapes/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "tri"
        },
@@ -333,7 +333,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "show"
        },
@@ -371,7 +371,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "eqs"
        },
@@ -409,7 +409,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -447,7 +447,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "bm"
        },
@@ -459,7 +459,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 19"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-perimeter-and-area/standard-post.pdf",
      "key": "g4-perimeter-and-area/standard-post-key.pdf",
      "pages": 2,
@@ -496,7 +496,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -535,7 +535,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W22",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -577,7 +577,7 @@
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
         "url": "/lessons/g4-area-of-compound-shapes/",
-        "week": "W22",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "tri"
        },
@@ -615,7 +615,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "diff"
        },
@@ -653,7 +653,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "TAB"
        },
@@ -691,7 +691,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -729,7 +729,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -743,12 +743,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W27",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "G4_Perimeter_of_rectangles",
      "title": "Perimeter of rectangles",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "4.MD.A.3",
       "3.MD.D.8"
@@ -758,7 +758,7 @@
     {
      "id": "G4_Area_of_rectangles",
      "title": "Area of rectangles",
-     "week": "W23",
+     "week": "W27",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -768,7 +768,7 @@
     {
      "id": "G4_Line_plots_with_fractions",
      "title": "Line plots with fractions",
-     "week": "W23",
+     "week": "W29",
      "codes": [
       "4.MD.B.4"
      ],
@@ -777,7 +777,7 @@
     {
      "id": "G4_Customary_capacity",
      "title": "Customary capacity: cups, pints, quarts and gallons",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -786,7 +786,7 @@
     {
      "id": "G4_Customary_length_and_weight",
      "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-     "week": "W27",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -795,7 +795,7 @@
     {
      "id": "G4_Measurement_word_problems",
      "title": "Measurement word problems: distance, time, mass, money and capacity",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -870,7 +870,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-perimeter-and-area/priority-pre.pdf",
      "key": "g4-perimeter-and-area/priority-pre-key.pdf",
      "pages": 6,
@@ -907,7 +907,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -946,7 +946,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -988,7 +988,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "show"
        },
@@ -1026,7 +1026,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "eqs"
        },
@@ -1064,7 +1064,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1102,7 +1102,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "bm"
        },
@@ -1114,7 +1114,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-perimeter-and-area/priority-post.pdf",
      "key": "g4-perimeter-and-area/priority-post-key.pdf",
      "pages": 2,
@@ -1151,7 +1151,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -1190,7 +1190,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -1232,7 +1232,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "diff"
        },
@@ -1270,7 +1270,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W26",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "TAB"
        },
@@ -1308,7 +1308,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1346,7 +1346,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W27",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1360,12 +1360,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Perimeter_of_rectangles",
      "title": "Perimeter of rectangles",
-     "week": "W23",
+     "week": "W27",
      "codes": [
       "4.MD.A.3",
       "3.MD.D.8"
@@ -1375,7 +1375,7 @@
     {
      "id": "G4_Line_plots_with_fractions",
      "title": "Line plots with fractions",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "4.MD.B.4"
      ],
@@ -1384,7 +1384,7 @@
     {
      "id": "G4_Area_of_rectangles",
      "title": "Area of rectangles",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "4.MD.A.3",
       "3.MD.C.7"
@@ -1394,7 +1394,7 @@
     {
      "id": "G4_Customary_capacity",
      "title": "Customary capacity: cups, pints, quarts and gallons",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1403,7 +1403,7 @@
     {
      "id": "G4_Customary_length_and_weight",
      "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-     "week": "W27",
+     "week": "W30",
      "codes": [
       "4.MD.A.1"
      ],
@@ -1412,7 +1412,7 @@
     {
      "id": "G4_Measurement_word_problems",
      "title": "Measurement word problems: distance, time, mass, money and capacity",
-     "week": "W28",
+     "week": "W30",
      "codes": [
       "4.MD.A.2"
      ],
@@ -1487,7 +1487,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-perimeter-and-area/essential-pre.pdf",
      "key": "g4-perimeter-and-area/essential-pre-key.pdf",
      "pages": 6,
@@ -1524,7 +1524,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -1562,7 +1562,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "show"
        },
@@ -1601,7 +1601,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W25",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -1643,7 +1643,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "eqs"
        },
@@ -1681,7 +1681,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1719,7 +1719,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "bm"
        },
@@ -1731,7 +1731,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-perimeter-and-area/essential-post.pdf",
      "key": "g4-perimeter-and-area/essential-post-key.pdf",
      "pages": 2,
@@ -1768,7 +1768,7 @@
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
-        "week": "W23",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "rect"
        },
@@ -1806,7 +1806,7 @@
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
         "url": "/lessons/g4-line-plots-with-fractions/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "diff"
        },
@@ -1845,7 +1845,7 @@
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
         "url": "/lessons/g4-area-of-rectangles/",
-        "week": "W25",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "rect"
        },
@@ -1887,7 +1887,7 @@
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
         "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "TAB"
        },
@@ -1925,7 +1925,7 @@
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1963,7 +1963,7 @@
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
-        "week": "W28",
+        "week": "W30",
         "problem": "Exit ticket 2",
         "helper": ""
        },

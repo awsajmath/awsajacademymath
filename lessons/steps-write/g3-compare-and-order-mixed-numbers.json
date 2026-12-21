@@ -1,0 +1,101 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of QR 1, 25 dh and 25 dh.",
+  "steps": [
+   "Start with the note: QR 1.",
+   "Then count on the coins in dirhams: 25, 50 dh.",
+   "So the total is QR 1 and 50 dh."
+  ],
+  "why": "The note is QR 1 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The note is QR 1.",
+   "The coins make 50 dh.",
+   "It is QR 1 and 50 dh."
+  ],
+  "answer": "The total is QR 1 and 50 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the minute hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The hour hand is between 4 and 5. It has gone past 4. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 4:45."
+  ],
+  "why": "The minute hand shows 45 minutes, and the hour hand has gone past 4.",
+  "say": [
+   "Count in 5s to the minute hand.",
+   "The hour hand is past 4.",
+   "It is 4:45."
+  ],
+  "answer": "The time is 4:45."
+ },
+ "pre-1": {
+  "goal": "We find: the sign for 7 ○ 4.",
+  "steps": [
+   "Draw 7 dots in a row. Draw 4 dots under it.",
+   "Draw a line from each top dot to its partner.",
+   "3 of the 7 dots have no partner.",
+   "7 is greater than 4.",
+   "The open side faces the bigger number: 7 > 4.",
+   "So write >: 7 > 4."
+  ],
+  "why": "The open side of the sign always faces the greater number.",
+  "say": [
+   "7 has dots left over.",
+   "7 is greater than 4.",
+   "The open side faces 7."
+  ],
+  "answer": "7 > 4. 7 is greater than 4."
+ },
+ "warm-3": {
+  "goal": "We find: 345 + 278 = .",
+  "steps": [
+   "Write 345 over 278, ones under ones.",
+   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 4 + 7 + the exchanged 1 = 12.",
+   "Exchange 10 tens for 1 hundred. 2 tens left.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6.",
+   "So 345 + 278 = 623."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "Ones: 5 + 8 = 13.",
+   "4 + 7 + 1 = 12.",
+   "3 + 2 + 1 = 6.",
+   "345 + 278 = 623."
+  ],
+  "answer": "345 + 278 = 623."
+ },
+ "pre-0": {
+  "goal": "We find: the sign between 3/8 and 5/8.",
+  "steps": [
+   "Draw 2 bars the same length, each in 8 equal parts.",
+   "Shade 3 parts and 5 parts.",
+   "The parts are the same size. Compare the shaded parts: 3 and 5.",
+   "So 3/8 < 5/8. The open side faces 5/8."
+  ],
+  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "say": [
+   "Same denominator: same size parts.",
+   "More parts is more.",
+   "3/8 < 5/8."
+  ],
+  "answer": "3/8 < 5/8"
+ }
+}

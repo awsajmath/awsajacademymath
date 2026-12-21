@@ -60,9 +60,9 @@ L = dict(
         dict(stars=2, prompt="Which times-table does the number line show? Circle it.", svg=nline(5, 3, unit=64),
              work=mc(["1 times-table", "2 times-table", "5 times-table"]), a="c) 5 times-table: the jumps are 5"),
         dict(stars=2, wide=True, prompt="Compare. Circle <, > or =.", work=big("6 × 5 &nbsp;?&nbsp; 4 × 5 + 2 × 5") + choices(["<", ">", "="]), a="= (both are 30)"),
-        dict(stars=3, work=True, multistep=True, prompt="A sandwich costs 5 dh. Jack buys 4 sandwiches. Jack pays with 50 dh. How much change does Jack get?",
+        dict(stars=3, work=True, multistep=True, prompt="A sandwich costs 5 dh. Jassim buys 4 sandwiches. Jassim pays with 50 dh. How much change does Jassim get?",
              a="30 dh. 4 × 5 = 20, 50 − 20 = 30."),
-        dict(stars=3, prompt="Tiny says: “5 × 7 = 30.” Is Tiny right?", svg=nline(5, 7, unit=50), work=yes_no() + eq("5 × 7 = {B}"), a="No. 7 jumps of 5: 35."),
+        dict(stars=3, prompt="Asma says: “5 × 7 = 30.” Is Asma right?", svg=nline(5, 7, unit=50), work=yes_no() + eq("5 × 7 = {B}"), a="No. 7 jumps of 5: 35."),
     ],
     exit=[
         dict(wide=True, prompt="Find the missing numbers.", work=eqs("10 × 5 = {B}", "{B} × 5 = 15"), a="50 · 3"),
@@ -147,12 +147,12 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we compare. Find each side.", steps=["4 × 5 + 2 × 5 = 20 + 10 = 30.", "6 × 5 = 30.", "Both are 30: circle =."], tools=[MC5],
         point="★★ 4 fives and 2 fives make 6 fives.", ell="Teach =: the same.", tier2="Draw the groups.", tell="“Find each side first.”",
         watch="Writing >. Response: “How many 5s on each side?”"),
-    _gd(intro="In this problem we solve a money story in 2 steps.", steps=["Step 1: 4 × 5 = 20 dh.", "Step 2: 50 − 20 = 30 dh.", "Write: Jack gets 30 dh change."],
+    _gd(intro="In this problem we solve a money story in 2 steps.", steps=["Step 1: 4 × 5 = 20 dh.", "Step 2: 50 − 20 = 30 dh.", "Write: Jassim gets 30 dh change."],
         tools=[COINS(4), {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"]}], point="★★★ Multiply, then find the change.",
         ell="Teach “change”: money you get back.", tier2="Act it out with 5 dh coins and a 50 dh note.", tell="“2 steps. Write each step on the grid.”",
-        watch="Stopping at 20. Response: “Jack pays 50. What does Jack get back?”", reveals="Two-step money problem. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny. Is 5 × 7 = 30?", steps=["5 × 7 = 7 × 5: 7 jumps of 5.", "Count: 35.", "Circle No."], tools=[NL(7)],
-        point="★★★ 5 × 7 = 35.", ell="Frame: “Tiny is wrong because ___.”", tier2="Count jumps on the line.", tell="“Count 7 jumps.”",
+        watch="Stopping at 20. Response: “Jassim pays 50. What does Jassim get back?”", reveals="Two-step money problem. Skip if overloaded."),
+    _gd(intro="In this problem we check Asma. Is 5 × 7 = 30?", steps=["5 × 7 = 7 × 5: 7 jumps of 5.", "Count: 35.", "Circle No."], tools=[NL(7)],
+        point="★★★ 5 × 7 = 35.", ell="Frame: “Asma is wrong because ___.”", tier2="Count jumps on the line.", tell="“Count 7 jumps.”",
         watch="Agreeing. Response: “Count the jumps.”", reveals="Checks a fact. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -205,7 +205,7 @@ _add("youdo", [_five(2, [{"k": "array", "rows": 2, "cols": 5}]), _five(4), _five
                _s(["Make towers of 5: 11 towers is 55.", "Count towers to 35: 7.", "0 towers: 0.", "Count towers to 10: 2."], ["Use a number line in 5s to 60.", "Count the jumps for each one."], "“5 × 0 is 5 groups of nothing: 0.”", [MC5, NL(11)]),
                _s(["Put a counter on 0, jump it to 5, 10, 15.", "Each jump is 5 cubes long."], ["Look at the gap between the numbers: 5."], "“The jump size tells the times-table.”", [NL(3)]),
                _s(["Make 4 towers of 5 and 2 towers of 5: 6 towers.", "Make 6 towers of 5.", "Both are 30: equal."], ["Draw 4 jumps of 5, then 2 more: 6 jumps."], "“4 fives and 2 fives make 6 fives.”", [EGt(6), NL(6)]),
-               _s(["Put out 4 coins of 5 dh: 20 dh.", "Start with a 50 dh note. Take 20 dh away.", "30 dh is left: the change."], ["Draw a bar of 50 split into 20 and ?.", "50 − 20 = 30."], "“First find what Jack pays for, then what comes back.”",
+               _s(["Put out 4 coins of 5 dh: 20 dh.", "Start with a 50 dh note. Take 20 dh away.", "30 dh is left: the change."], ["Draw a bar of 50 split into 20 and ?.", "50 − 20 = 30."], "“First find what Jassim pays for, then what comes back.”",
                   [COINS(4), {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "answer": 30}]),
                _five(7, say="“5 × 7 is 7 groups of 5: 35, not 30.”")])
 _add("exit", [_five(10, [NL(3)], "“10 groups of 5 is 50. 15 is 3 groups of 5.”"), _five(5, [COINS(5)], "“5 coins of 5 dh: 25 dirhams.”")])
@@ -264,7 +264,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['1 times-table', '2 times-table', '5 times-table'], answer='5 times-table', correct_when='Points to or taps 5 times-table: c) 5 times-table: the jumps are 5', tool={'k': 'numberline', 'from': 0, 'to': 15, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5']]}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: = (both are 30)', tool={'k': 'multchart', 'col': 5, 'upTo': 12}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['20 dh', '30 dh', '40 dh'], answer='30 dh', correct_when='Points to or taps 30 dh: 30 dh. 4 × 5 = 20, 50 − 20 = 30.', tool={'k': 'coins', 'coins': [5, 5, 5, 5]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 7 jumps of 5: 35.', tool={'k': 'numberline', 'from': 0, 'to': 35, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Asma right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 7 jumps of 5: 35.', tool={'k': 'numberline', 'from': 0, 'to': 35, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5']]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 × 5 = ___.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '___ × 5 = 15.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 50 and 3 (or holds up the cards): 50 · 3', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5'], [35, 40, '+5'], [40, 45, '+5'], [45, 50, '+5']]}),

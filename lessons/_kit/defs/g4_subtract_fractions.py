@@ -1,6 +1,6 @@
 """G4 · Subtract fractions. WRM Y5 Autumn Block 4 (Fractions A) Step 14.
 Sources: the step's Guide D teaching guide, teaching slides (3/4 − 3/8 on a bar, 9/15 − 1/5, difference on a number
-line) and worksheet (bars, match equivalent calculations, Jack and Aisha walk, missing fractions, perimeter).
+line) and worksheet (bars, match equivalent calculations, Jassim and Aisha walk, missing fractions, perimeter).
 One denominator is a multiple of the other. Pictures are our own (defs/_yb32.py): the first fraction shaded in the
 common denominator, the parts we take away crossed out. CCSS test formats: true or false, circle all that apply,
 explain, a 2-step word problem with a working grid."""
@@ -53,7 +53,7 @@ L = dict(
         psub((5, 6), (1, 3), a="1/3 = 2/6; 5/6 − 2/6 = 3/6"),
         psub((7, 8), (1, 4), a="1/4 = 2/8; 7/8 − 2/8 = 5/8"),
         psub((11, 12), (2, 3), bars=False, a="2/3 = 8/12; 11/12 − 8/12 = 3/12"),
-        dict(prompt="Tiny says 5/6 − 1/2 = 4/4. Is Tiny right?", svg=twobars((5, 6), (1, 2)),
+        dict(prompt="Wafa says 5/6 − 1/2 = 4/4. Is Wafa right?", svg=twobars((5, 6), (1, 2)),
              work=choices(["Yes", "No"]), a="No. 1/2 = 3/6, so 5/6 − 3/6 = 2/6."),
     ],
     youdo=[
@@ -65,7 +65,7 @@ L = dict(
              a="False. 5/7 = 15/21; 15/21 − 4/21 = 11/21"),
         dict(stars=2, prompt="Circle all that equal 3/8.", work=choices(["3/4 − 3/8", "1/2 − 1/8", "7/8 − 1/2", "5/8 − 1/4"]),
              a="3/4 − 3/8, 7/8 − 1/2 and 5/8 − 1/4 (all = 3/8); 1/2 − 1/8 = 3/8 too", ),
-        dict(stars=3, work=True, multistep=True, prompt="Jack walks 7/9 km to school. Aisha walks 2/3 km. How much further does Jack walk?",
+        dict(stars=3, work=True, multistep=True, prompt="Jassim walks 7/9 km to school. Aisha walks 2/3 km. How much further does Jassim walk?",
              a="2/3 = 6/9; 7/9 − 6/9 = 1/9 km"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E((3, 4), "−", (None, None), "=", (5, 12), fs=48),
              a="4/12 (3/4 = 9/12; 9/12 − 4/12 = 5/12)"),
@@ -101,7 +101,7 @@ L["guide"] = guide(
                "<b>Changing only the top</b> (1/5 = 3/5): “× 3 top and bottom.”"],
     talk="Partner A changes one fraction, partner B subtracts; then swap. Stem: “I change ___ to ___. Then ___ − ___ = ___.”",
     wedo_watch=["<b>Changing the wrong fraction</b>: “Which denominator is the multiple? Keep that one.”",
-                "<b>Agreeing with Tiny</b> (4/4 is 1 whole): “Can the answer be more than 5/6?”"],
+                "<b>Agreeing with Wafa</b> (4/4 is 1 whole): “Can the answer be more than 5/6?”"],
     stuck="Forced choice: “Do we make both halves or both sixths?” Then ask why.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and a multiplication chart on the tables.",
     skip="Protect: change one fraction, subtract the numerators. Leave the missing fraction for later.",
@@ -146,7 +146,7 @@ finish(L, {
         n_sub((5, 6), (1, 3), you=False),
         n_sub((7, 8), (1, 4), you=False),
         n_sub((11, 12), (2, 3), you=False, tier2="Use the arrows: 3 × 4 = 12, so 2 × 4 = 8."),
-        N("In this problem we check what Tiny says.", "Tiny subtracted the tops and the bottoms. Make both sixths: 1/2 = 3/6, so 5/6 − 3/6 = 2/6.",
+        N("In this problem we check what Wafa says.", "Wafa subtracted the tops and the bottoms. Make both sixths: 1/2 = 3/6, so 5/6 − 3/6 = 2/6.",
           ["Look at the bars.", "1/2 = 3/6.", "5/6 − 3/6 = 2/6.", "Circle No."], "Frame: “I do not agree because ___.”",
           "Count on a bar of 6: shade 5, cross out 3.", "Agreeing because 5 − 1 = 4 and 6 − 2 = 4. Response: “4/4 is 1 whole. Can it be more than 5/6?”",
           [tools_fb(6, 2), tools_fl([2, 6])]),
@@ -164,7 +164,7 @@ finish(L, {
           ["1. Change each card to eighths.", "2. Subtract each.", "3. Circle every card that makes 3/8."], "Frame: “___ equals 3/8.”",
           "Check each card on a bar of 8.", "Circling only one card. Response: “More than one can be right.”", [tools_fb(8, 3)],
           tell="“More than one card is right.”", reveals="Checks each subtraction with a common denominator."),
-        N("In this problem we find how much further Jack walks.", "How much further means find the difference: 7/9 − 2/3. 2/3 = 6/9, so 1/9 km.",
+        N("In this problem we find how much further Jassim walks.", "How much further means find the difference: 7/9 − 2/3. 2/3 = 6/9, so 1/9 km.",
           ["1. Further means subtract.", "2. 2/3 = 6/9.", "3. 7/9 − 6/9 = 1/9.", "4. Write 1/9 km."], "Pre-teach “further” with two paper strips.",
           "Draw 2 bars in ninths and compare.", "Adding (13/9). Response: “How much more, not how much in total.”", [tools_fl([3, 9])],
           tell="“Use the grid. Change 2/3 first. Write km.”", reveals="Chooses subtraction and converts in context."),

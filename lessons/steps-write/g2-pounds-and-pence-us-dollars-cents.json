@@ -1,0 +1,355 @@
+{
+ "warm-1": {
+  "goal": "We find: 50 + 10 = ?",
+  "steps": [
+   "50 is 5 tens. 10 is 1 ten.",
+   "Think 5 + 1 = 6.",
+   "6 tens is 60.",
+   "So 50 + 10 = 60."
+  ],
+  "why": "5 + 1 = 6, so 5 tens + 1 ten = 6 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "10 is 1 ten.",
+   "5 + 1 = 6.",
+   "50 + 10 = 60."
+  ],
+  "answer": "50 + 10 = 60."
+ },
+ "warm-3": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: the total of 10 dh, 10 dh, 10 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 30, 35 dh.",
+   "So the total is 35 dirhams."
+  ],
+  "why": "10 + 10 + 10 + 5 = 35 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 30, 35.",
+   "It is 35 dirhams."
+  ],
+  "answer": "The total is 35 dirhams."
+ },
+ "ido-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 85, 90, 91 dh.",
+   "So the total is 91 dirhams."
+  ],
+  "why": "50 + 25 + 10 + 5 + 1 = 91 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 85, 90, 91.",
+   "It is 91 dirhams."
+  ],
+  "answer": "The total is 91 dirhams."
+ },
+ "ido-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6.",
+   "Then count on the coins in dirhams: 50, 60, 65, 66 dh.",
+   "So the total is 6 riyals and 66 dirhams."
+  ],
+  "why": "The notes make QR 6 and the coins make 66 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 66 dh.",
+   "It is 6 riyals and 66 dirhams."
+  ],
+  "answer": "The total is 6 riyals and 66 dirhams."
+ },
+ "wedo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 50, 60, 70, 75 dh.",
+   "So the total is 75 dirhams."
+  ],
+  "why": "25 + 25 + 10 + 10 + 5 = 75 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 50, 60, 70, 75.",
+   "It is 75 dirhams."
+  ],
+  "answer": "The total is 75 dirhams."
+ },
+ "wedo-1": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then count on the coins in dirhams: 25, 50, 60, 65, 66 dh.",
+   "So the total is 2 riyals and 66 dirhams."
+  ],
+  "why": "The notes make QR 2 and the coins make 66 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 66 dh.",
+   "It is 2 riyals and 66 dirhams."
+  ],
+  "answer": "The total is 2 riyals and 66 dirhams."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 26, 27 dh.",
+   "So the total is 27 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 + 1 = 27 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26, 27.",
+   "It is 27 dirhams."
+  ],
+  "answer": "The total is 27 dirhams."
+ },
+ "youdo-3": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15.",
+   "Then count on the coins in dirhams: 25, 35, 36 dh.",
+   "So the total is 15 riyals and 36 dirhams."
+  ],
+  "why": "The notes make QR 15 and the coins make 36 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 15.",
+   "The coins make 36 dh.",
+   "It is 15 riyals and 36 dirhams."
+  ],
+  "answer": "The total is 15 riyals and 36 dirhams."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 75, 100, 110 dh.",
+   "Write it 2 ways: 100 dh is QR 1.",
+   "So the total is 110 dirhams, or 1 riyal and 10 dirhams."
+  ],
+  "why": "50 + 25 + 25 + 10 = 110 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 75, 100, 110.",
+   "It is 110 dirhams."
+  ],
+  "answer": "The total is 110 dirhams, or 1 riyal and 10 dirhams."
+ },
+ "youdo-2": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6, QR 7.",
+   "So the total is 7 riyals."
+  ],
+  "why": "QR 5 + QR 1 + QR 1 = QR 7.",
+  "say": [
+   "Biggest first.",
+   "Count on: 5, 6, 7.",
+   "It is 7 riyals."
+  ],
+  "answer": "The total is 7 riyals."
+ },
+ "ido-0": {
+  "goal": "We find: the money with the greater value.",
+  "steps": [
+   "Read the units: QR 5 and 50 dh.",
+   "QR 1 is 100 dirhams, so QR 5 is 500 dirhams.",
+   "500 is more than 50.",
+   "So circle QR 5. 5 riyals is 500 dirhams."
+  ],
+  "why": "A riyal is 100 dirhams, so QR 5 is much more than 50 dh.",
+  "say": [
+   "QR 5 is 500 dirhams.",
+   "500 is more than 50.",
+   "Circle QR 5."
+  ],
+  "answer": "Circle QR 5. 5 riyals is 500 dirhams."
+ },
+ "wedo-2": {
+  "goal": "We find: who has more money.",
+  "steps": [
+   "Count Mo: 50, 100, 150. Mo has 150 dirhams.",
+   "Count Joud: 10, 20, 30, 35, 40, 45. Joud has 45 dirhams.",
+   "150 is more than 45.",
+   "So circle Mo. Mo has 150 dirhams."
+  ],
+  "why": "150 dirhams is more than 45 dirhams.",
+  "say": [
+   "Mo has 150.",
+   "Joud has 45.",
+   "Circle Mo."
+  ],
+  "answer": "Circle Mo. Mo has 150 dirhams.",
+  "note": "The coins are only in the picture; the guide gives the counts."
+ },
+ "wedo-3": {
+  "goal": "We find: 2 coins that make 75 dirhams.",
+  "steps": [
+   "Start with the biggest coin that fits: 50 dh.",
+   "75 − 50 = 25. We need 25 more.",
+   "A 25 dh coin fits.",
+   "So circle 50 dh and 25 dh."
+  ],
+  "why": "50 + 25 = 75, with 2 coins.",
+  "say": [
+   "Biggest first: 50.",
+   "25 more makes 75.",
+   "50 dh and 25 dh."
+  ],
+  "answer": "Circle 50 dh and 25 dh."
+ },
+ "youdo-1": {
+  "goal": "We find: the money with the greater value.",
+  "steps": [
+   "Read the units: QR 1 and 50 dh.",
+   "QR 1 is 100 dirhams.",
+   "100 is more than 50.",
+   "So circle QR 1. It is 100 dirhams."
+  ],
+  "why": "A riyal is 100 dirhams, more than 50 dirhams.",
+  "say": [
+   "QR 1 is 100 dirhams.",
+   "100 is more than 50.",
+   "Circle QR 1."
+  ],
+  "answer": "Circle QR 1. It is 100 dirhams."
+ },
+ "exit-0": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6, QR 7.",
+   "Then count on the coins in dirhams: 50, 60, 65 dh.",
+   "So the total is 7 riyals and 65 dirhams."
+  ],
+  "why": "The notes make QR 7 and the coins make 65 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 7.",
+   "The coins make 65 dh.",
+   "It is 7 riyals and 65 dirhams."
+  ],
+  "answer": "The total is 7 riyals and 65 dirhams.",
+  "note": "Exit answer key is empty; the guide says notes 7 riyals and coins 65 dirhams."
+ },
+ "youdo-4": {
+  "goal": "We find: the coins that make 60 dirhams.",
+  "steps": [
+   "Start with the biggest coin that fits: 50 dh.",
+   "60 − 50 = 10. We need 10 more.",
+   "A 10 dh coin fits.",
+   "So circle 50 dh and 10 dh."
+  ],
+  "why": "50 + 10 = 60.",
+  "say": [
+   "Biggest first: 50.",
+   "10 more makes 60.",
+   "50 dh and 10 dh."
+  ],
+  "answer": "Circle 50 dh and 10 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: the set that shows 2 riyals and 35 dirhams.",
+  "steps": [
+   "Check A: 2 riyals. Coins 25 + 10 = 35. Yes.",
+   "Check B: only 1 riyal. No.",
+   "Check C: coins 25 + 5 = 30. No.",
+   "So circle A."
+  ],
+  "why": "Only A has 2 riyal notes and 35 dirhams in coins.",
+  "say": [
+   "A: 2 riyals, 35 dirhams.",
+   "B and C do not.",
+   "Circle A."
+  ],
+  "answer": "Circle A.",
+  "note": "The money is only in the picture; the guide checks A, B and C."
+ },
+ "youdo-7": {
+  "goal": "We decide: are 6 coins more money than 3 coins?",
+  "steps": [
+   "Count the 6 coins: they make 6 dirhams.",
+   "Count the 3 coins: they make 75 dirhams.",
+   "75 is more than 6.",
+   "So circle No. 6 coins is 6 dirhams and 3 coins is 75 dirhams."
+  ],
+  "why": "We add the values, not count the coins.",
+  "say": [
+   "6 coins: 6 dirhams.",
+   "3 coins: 75 dirhams.",
+   "Luay is not right."
+  ],
+  "answer": "No. 6 coins is 6 dirhams. 3 coins is 75 dirhams.",
+  "note": "The coins are only in the picture; the key gives 6 and 75 dirhams."
+ },
+ "exit-1": {
+  "goal": "We decide: can you make 1 riyal with coins?",
+  "steps": [
+   "1 riyal is 100 dirhams.",
+   "Count 25 dh coins: 25, 50, 75, 100.",
+   "4 coins of 25 dh make 100 dirhams.",
+   "So circle True. 4 coins of 25 dh make 1 riyal."
+  ],
+  "why": "100 dirhams is 1 riyal, and coins can add to 100.",
+  "say": [
+   "1 riyal is 100 dirhams.",
+   "25, 50, 75, 100.",
+   "It is true."
+  ],
+  "answer": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 2 = ?",
+  "steps": [
+   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "That is 8 jumps.",
+   "So 8 × 2 = 16."
+  ],
+  "why": "8 jumps of 2 land on 16.",
+  "say": [
+   "Count in 2s, 8 times.",
+   "8 × 2 = 16."
+  ],
+  "answer": "8 × 2 = 16."
+ },
+ "warm-2": {
+  "goal": "We find: 75 + 25 = .",
+  "steps": [
+   "Write 75 over 25, ones under ones.",
+   "Ones: 5 + 5 = 10. Exchange 10 ones for 1 ten. 0 ones left.",
+   "Tens: 7 + 2 + the exchanged 1 = 10.",
+   "Exchange 10 tens for 1 hundred. 0 tens left.",
+   "Hundreds: the exchanged 1 makes 1 hundred.",
+   "So 75 + 25 = 100."
+  ],
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
+  "say": [
+   "5 + 5 = 10 ones.",
+   "7 + 2 + 1 = 10.",
+   "10 tens make 1 hundred.",
+   "75 + 25 = 100."
+  ],
+  "answer": "75 + 25 = 100."
+ }
+}

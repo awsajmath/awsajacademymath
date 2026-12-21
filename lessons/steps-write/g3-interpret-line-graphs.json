@@ -1,0 +1,223 @@
+{
+ "warm-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "1 fourth is 1 part. Find 20 ÷ 4 = 5.",
+   "So 1 fourth of 20 is 5."
+  ],
+  "why": "4 equal parts of 5 make 20.",
+  "say": [
+   "1 fourth is 1 part.",
+   "20 ÷ 4 = 5.",
+   "1 fourth of 20 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "warm-1": {
+  "goal": "We find: 47 rounded to the nearest 10.",
+  "steps": [
+   "47 is between 40 and 50.",
+   "Mark halfway: 45.",
+   "47 is after halfway.",
+   "47 is nearer 50 than 40.",
+   "So 47 rounds to 50."
+  ],
+  "why": "47 is after halfway, 45, so it is nearer 50.",
+  "say": [
+   "47 is between 40 and 50.",
+   "It is after halfway.",
+   "47 rounds to 50."
+  ],
+  "answer": "47 rounds to 50."
+ },
+ "warm-3": {
+  "goal": "We find: 342 + 157 = .",
+  "steps": [
+   "Write 342 and 157 in columns, ones under ones.",
+   "Ones: 2 + 7 = 9.",
+   "Tens: 4 + 5 = 9.",
+   "Hundreds: 3 + 1 = 4.",
+   "So 342 + 157 = 499."
+  ],
+  "why": "We add each place to the same place, starting with the ones.",
+  "say": [
+   "Ones under ones.",
+   "Start with the ones.",
+   "342 + 157 = 499."
+  ],
+  "answer": "342 + 157 = 499."
+ },
+ "exit-0": {
+  "goal": "We find: the height of the tree in year 2.",
+  "steps": [
+   "Find year 2 at the bottom. Go up to the line.",
+   "Go across to the scale on the side.",
+   "It is halfway between 10 and 12. Halfway is 11.",
+   "So the tree is 11 m tall in year 2."
+  ],
+  "why": "Up from the time, then across, reads the amount at that time.",
+  "say": [
+   "I start at the time.",
+   "Up to the line, then across.",
+   "Year 2 is 11 m."
+  ],
+  "answer": "The tree is 11 m tall in year 2.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the year when the tree was 7 m.",
+  "steps": [
+   "Find 7 m on the side. It is halfway between 6 and 8.",
+   "Go across from 7 m to the line.",
+   "Go down to the bottom. Read the year.",
+   "So the tree was 7 m in year 4."
+  ],
+  "why": "Across from the amount, then down, reads the time for that amount.",
+  "say": [
+   "I start at the amount.",
+   "Across to the line, then down.",
+   "7 m is at year 4."
+  ],
+  "answer": "The tree was 7 m in year 4.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the temperature at 10 o'clock.",
+  "steps": [
+   "Find 10 o'clock at the bottom. Go up to the line.",
+   "Go across to the scale. It is on a small line.",
+   "From 20 to 30 there are 2 steps, so each step is 5.",
+   "Count up from 20 in 5s: 25.",
+   "So it is 25 °C at 10 o'clock."
+  ],
+  "why": "Up from the time, then across, reads the temperature at that time.",
+  "say": [
+   "Up to the line, then across.",
+   "Each small step is 5.",
+   "Halfway between 20 and 30 is 25.",
+   "It is 25 °C."
+  ],
+  "answer": "It is 25 °C at 10 o'clock.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the time when it was 35 °C.",
+  "steps": [
+   "Find 35 °C on the side. Count up from 30 in 5s: 35.",
+   "Go across from 35 °C to the line.",
+   "Go down to the bottom. Read the time.",
+   "So it was 35 °C at 12 o'clock."
+  ],
+  "why": "Across from the amount, then down, reads the time for that amount.",
+  "say": [
+   "I start at the amount.",
+   "Across to the line, then down.",
+   "35 °C is at 12 o'clock."
+  ],
+  "answer": "It was 35 °C at 12 o'clock.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how much warmer it is at 12 o'clock than at 8 o'clock.",
+  "steps": [
+   "Read 12 o'clock: up, then across. Count from 30 in 5s: 35 °C.",
+   "Read 8 o'clock: it is on the 20 line. 20 °C.",
+   "How much warmer means subtract: 35 − 20 = 15.",
+   "So it is 15 °C warmer at 12 o'clock."
+  ],
+  "why": "The difference between 2 readings tells how much warmer.",
+  "say": [
+   "How much warmer is the difference.",
+   "12 o'clock is 35.",
+   "8 o'clock is 20.",
+   "35 − 20 = 15 °C."
+  ],
+  "answer": "35 − 20 = 15. It is 15 °C warmer at 12 o'clock.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: about how tall the plant is on day 5.",
+  "steps": [
+   "Find day 5 at the bottom. There is no point there.",
+   "Day 4 is 8 cm. Day 6 is 12 cm.",
+   "Go up to the line between the points, then across.",
+   "Halfway between 8 and 12 is 10.",
+   "So on day 5 the plant is about 10 cm."
+  ],
+  "why": "Day 5 is between day 4 and day 6, so its height is between too.",
+  "say": [
+   "An estimate is a good guess.",
+   "Day 4: 8. Day 6: 12.",
+   "Day 5 is about 10 cm."
+  ],
+  "answer": "About 10 cm: between 8 cm (day 4) and 12 cm (day 6).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the temperature at 11 o'clock.",
+  "steps": [
+   "Find 11 o'clock at the bottom. Go up to the line.",
+   "Go across to the scale on the side.",
+   "It is right on the 30 line.",
+   "So it is 30 °C at 11 o'clock."
+  ],
+  "why": "Up from the time, then across, reads the temperature at that time.",
+  "say": [
+   "I start at the time.",
+   "Up to the line, then across.",
+   "11 o'clock is 30 °C."
+  ],
+  "answer": "It is 30 °C at 11 o'clock.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the height of the plant on day 3.",
+  "steps": [
+   "Find day 3 at the bottom. Go up to the line.",
+   "Go across to the scale. The scale goes up in 2s.",
+   "It is right on the 6 line.",
+   "So the plant is 6 cm on day 3."
+  ],
+  "why": "Up from the day, then across, reads the height on that day.",
+  "say": [
+   "I start at the day.",
+   "Up to the line, then across.",
+   "Day 3 is 6 cm."
+  ],
+  "answer": "The plant is 6 cm on day 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how much the plant grew from day 1 to day 7.",
+  "steps": [
+   "Read day 1: up, then across. It is 2 cm.",
+   "Read day 7: up, then across. It is 14 cm.",
+   "How much it grew means subtract: 14 − 2 = 12.",
+   "So the plant grew 12 cm."
+  ],
+  "why": "The difference between the 2 heights is how much it grew.",
+  "say": [
+   "How much it grew is the difference.",
+   "Day 7: 14. Day 1: 2.",
+   "14 − 2 = 12 cm."
+  ],
+  "answer": "14 − 2 = 12. The plant grew 12 cm.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

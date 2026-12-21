@@ -1,0 +1,182 @@
+{
+ "pre-1": {
+  "goal": "We find: 24, 26, 28, ?",
+  "steps": [
+   "Count in 2s. Each number is 2 more.",
+   "Start at 28. Jump +2.",
+   "28 + 2 = 30.",
+   "So 24, 26, 28, 30."
+  ],
+  "why": "30 is 2 more than 28.",
+  "say": [
+   "Each number is 2 more.",
+   "24, 26, 28, 30."
+  ],
+  "answer": "The next number is 30."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers on the 2s number line.",
+  "steps": [
+   "Start at 10. Jump +2 each time.",
+   "10 + 2 = 12. 12 + 2 = 14.",
+   "14 + 2 = 16. 16 + 2 = 18.",
+   "18 + 2 = 20.",
+   "So the numbers are 12, 14, 16, 18 and 20."
+  ],
+  "why": "Each jump adds 2, so we land on 12, 14, 16, 18, 20.",
+  "say": [
+   "I count in 2s.",
+   "Each jump is 2 more.",
+   "10, 12, 14, 16.",
+   "18, 20."
+  ],
+  "answer": "The missing numbers are 12, 14, 16, 18 and 20."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers on both tracks.",
+  "steps": [
+   "Track 1: count on. Jump +2 from 72.",
+   "74, 76, 78, 80.",
+   "Check: 80 + 2 = 82. 82 is on the track.",
+   "Track 2: count back. Jump −2 from 106.",
+   "104, 102, 100. Check: 100 − 2 = 98.",
+   "So track 1 is 74, 76, 78, 80. Track 2 is 104, 102, 100."
+  ],
+  "why": "On adds 2 each time to reach 82. Back takes 2 each time to reach 98.",
+  "say": [
+   "Count on adds 2.",
+   "Count back takes away 2.",
+   "74, 76, 78, 80.",
+   "104, 102, 100."
+  ],
+  "answer": "Track 1: 74, 76, 78, 80. Track 2: 104, 102, 100."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers, counting in 2s.",
+  "steps": [
+   "Start at 6. Jump +2 each time.",
+   "6 + 2 = 8. 8 + 2 = 10.",
+   "Check: 10 + 2 = 12. 12 is on the track.",
+   "12 + 2 = 14. 14 + 2 = 16.",
+   "So the missing numbers are 8, 10, 14 and 16."
+  ],
+  "why": "Each number is 2 more, and 10 + 2 lands on 12.",
+  "say": [
+   "Each number is 2 more.",
+   "6, 8, 10, 12.",
+   "14, 16."
+  ],
+  "answer": "The missing numbers are 8, 10, 14 and 16."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers, counting back in 2s.",
+  "steps": [
+   "Count back. Jump −2 each time.",
+   "16 − 2 = 14.",
+   "Check: 14 − 2 = 12. 12 is on the track.",
+   "12 − 2 = 10. 10 − 2 = 8.",
+   "Check: 8 − 2 = 6. Then 6 − 2 = 4.",
+   "So the missing numbers are 14, 10, 8 and 4."
+  ],
+  "why": "Each number is 2 less, and 8 − 2 lands on 6.",
+  "say": [
+   "Each number is 2 less.",
+   "18, 16, 14, 12.",
+   "10, 8, 6, 4."
+  ],
+  "answer": "The missing numbers are 14, 10, 8 and 4."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-1": {
+  "goal": "We decide: which of 30, 45, 70 are multiples of 10?",
+  "steps": [
+   "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
+   "30 is in the count. Yes.",
+   "45 is between 40 and 50. No.",
+   "70 is in the count. Yes.",
+   "So circle 30 and 70."
+  ],
+  "why": "30 = 10 × 3 and 70 = 10 × 7. 45 is not in the 10s count.",
+  "say": [
+   "Count in 10s.",
+   "30 and 70 are in the count.",
+   "Circle 30 and 70."
+  ],
+  "answer": "30 and 70 are multiples of 10."
+ },
+ "ido-1": {
+  "goal": "We find: how many groups of 2 in 16 counters.",
+  "steps": [
+   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "Count the groups: 8. None are left over.",
+   "8 × 2 = 16.",
+   "So there are 8 groups of 2. 16 is a multiple of 2."
+  ],
+  "why": "16 makes groups of 2 with none left over.",
+  "say": [
+   "8 × 2 = 16.",
+   "16 is a multiple of 2."
+  ],
+  "answer": "8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 × 6 and 2 × 15 from facts we know.",
+  "steps": [
+   "6 is 1 more than 5. 2 × 5 = 10, then add one more 2.",
+   "2 × 6 = 10 + 2 = 12.",
+   "15 is 10 and 5. 2 × 10 = 20 and 2 × 5 = 10.",
+   "So 2 × 6 = 10 + 2 = 12 and 2 × 15 = 20 + 10 = 30."
+  ],
+  "why": "6 twos are 5 twos and 1 more. 15 twos are 10 twos and 5 twos.",
+  "say": [
+   "10 + 2 = 12.",
+   "20 + 10 = 30."
+  ],
+  "answer": "2 × 6 = 10 + 2 = 12. 2 × 15 = 20 + 10 = 30."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false. Then we finish the sentence about 19.",
+  "steps": [
+   "2 × 8: count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16. True.",
+   "2 × 9: count in 2s, 9 times: 18. It is 18, not 19. False.",
+   "19 ends in 9. 9 is odd, so 19 is odd.",
+   "So 2 × 8 = 16: True. 2 × 9 is 18: False. 19 is odd."
+  ],
+  "why": "A multiple of 2 is always even. 19 is odd.",
+  "say": [
+   "2 × 8 = 16 is true.",
+   "2 × 9 = 18, not 19.",
+   "19 is odd."
+  ],
+  "answer": "True. False (2 × 9 = 18). 19 is odd, so it is not a multiple of 2."
+ },
+ "warm-3": {
+  "goal": "We find: 25 dh + 25 dh + 10 dh = ?",
+  "steps": [
+   "Start at 25 dh. Count on 25 dh: 50 dh.",
+   "So 50 dh + 10 dh = 60 dh. That is 60 dirhams."
+  ],
+  "why": "We start with the biggest coin, then count on the rest.",
+  "say": [
+   "Two 25s make 50.",
+   "10 more.",
+   "60 dirhams."
+  ],
+  "answer": "60 dirhams"
+ }
+}

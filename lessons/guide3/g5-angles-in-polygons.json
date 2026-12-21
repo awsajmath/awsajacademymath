@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Let's check Tiny's way against lines from 1 vertex.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Eman's way against lines from 1 vertex.",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "False. Lines from the center add 360° extra. From 1 vertex: 3 triangles, 540°.",
     "mistake": "Circles True: does not see the extra 360° around the center."
@@ -223,7 +223,7 @@
    "ask": "How many triangles does a decagon make?",
    "look_for": {
     "right": "8; 8, 1,440",
-    "mistake": "Agrees with Dani: uses 10 triangles, one per side."
+    "mistake": "Agrees with Dalal: uses 10 triangles, one per side."
    }
   }
  ]

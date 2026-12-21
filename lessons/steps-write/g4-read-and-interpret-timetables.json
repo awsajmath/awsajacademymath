@@ -1,0 +1,96 @@
+{
+ "pre-0": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "pre-1": {
+  "goal": "We find: how long from 8:15 to 8:50.",
+  "steps": [
+   "Jump to 8:20: 5 minutes.",
+   "Jump to 8:50: 30 minutes.",
+   "Add the jumps: 5 + 30 = 35 minutes.",
+   "So from 8:15 to 8:50 is 35 minutes."
+  ],
+  "why": "The jumps 5 minutes + 30 minutes make 35 minutes.",
+  "say": [
+   "Start at 8:15.",
+   "Jump to 8:20 first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 8:15 to 8:50 is 35 minutes."
+ },
+ "exit-1": {
+  "goal": "We find: how long the trip takes.",
+  "steps": [
+   "Start at 12:15. Jump to 13:00: 45 minutes.",
+   "Jump to 14:00: 1 hour.",
+   "Jump to 14:31: 31 minutes.",
+   "Add the minutes: 45 + 31 = 76. That is 1 hour and 16 minutes.",
+   "1 hour + 1 hour and 16 minutes = 2 hours and 16 minutes.",
+   "So the trip takes 2 hours 16 minutes."
+  ],
+  "why": "The jumps 45 minutes, 1 hour and 31 minutes make 2 hours 16 minutes.",
+  "say": [
+   "Jump to the o’clock first.",
+   "45 + 31 = 76 minutes.",
+   "It takes 2 hours 16 minutes."
+  ],
+  "answer": "The trip takes 2 hours 16 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 9 cm.",
+   "4 sides of 9 cm: 4 × 9.",
+   "Count in 9s, 4 jumps: 9, 18, 27.",
+   "So 4 × 9 = 36. The perimeter is 36 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 9 is 4 × 9.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 9s, 4 jumps.",
+   "The perimeter is 36 cm."
+  ],
+  "answer": "The perimeter is 36 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "warm-2": {
+  "goal": "We decide: is 45° acute, right or obtuse?",
+  "steps": [
+   "A right angle is 90°.",
+   "45° is less than 90°.",
+   "So 45° is acute."
+  ],
+  "why": "An acute angle is less than 90°.",
+  "say": [
+   "Compare with 90°.",
+   "45 is less than 90.",
+   "45° is acute."
+  ],
+  "answer": "45° is acute."
+ }
+}

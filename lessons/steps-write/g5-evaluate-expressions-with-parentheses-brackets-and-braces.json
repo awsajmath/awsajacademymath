@@ -1,0 +1,348 @@
+{
+ "warm-1": {
+  "goal": "We decide: which of 16, 18, 24 is a common multiple of 4 and 6?",
+  "steps": [
+   "Count in 4s: 4, 8, 12, 16, 20, 24.",
+   "Count in 6s: 6, 12, 18, 24.",
+   "16 is only in the 4s. 18 is only in the 6s.",
+   "So circle 24. It is in both counts."
+  ],
+  "why": "24 = 4 × 6, so it is a multiple of 4 and of 6.",
+  "say": [
+   "A common multiple is in both.",
+   "Count in 4s, then in 6s.",
+   "Circle 24."
+  ],
+  "answer": "24 is a common multiple of 4 and 6."
+ },
+ "pre-2": {
+  "goal": "We find: 12 − 6 ÷ 2 = ?",
+  "steps": [
+   "÷ comes before −. Divide first.",
+   "6 ÷ 2 = 3.",
+   "Now 12 − 3. Jump back 2 from 12 to 10.",
+   "3 is 2 and 1. Jump back 1 more: 9.",
+   "So 12 − 6 ÷ 2 = 9."
+  ],
+  "why": "We divide before we subtract: 6 ÷ 2 = 3, and 12 − 3 = 9.",
+  "say": [
+   "Divide before you subtract.",
+   "6 ÷ 2 = 3.",
+   "12 − 3 = 9."
+  ],
+  "answer": "12 − 6 ÷ 2 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 6 = ?",
+  "steps": [
+   "Count in 6s, 12 times: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72.",
+   "That is 12 jumps.",
+   "So 12 × 6 = 72."
+  ],
+  "why": "12 jumps of 6 land on 72.",
+  "say": [
+   "Count in 6s, 12 times.",
+   "12 × 6 = 72."
+  ],
+  "answer": "12 × 6 = 72."
+ },
+ "pre-0": {
+  "goal": "We find: 3 + 4 × 2 = ?",
+  "steps": [
+   "× comes before +.",
+   "4 × 2 = 8.",
+   "Then 3 + 8 = 11.",
+   "So 3 + 4 × 2 = 11."
+  ],
+  "why": "Multiply before you add.",
+  "say": [
+   "4 × 2 = 8.",
+   "3 + 8 = 11."
+  ],
+  "answer": "3 + 4 × 2 = 11."
+ },
+ "wedo-2": {
+  "goal": "We decide: is (12 − 4) × 2 equal to 12 − 4 × 2? We circle = or ≠.",
+  "steps": [
+   "(12 − 4) × 2: parentheses first. 8 × 2 = 16.",
+   "12 − 4 × 2: × first. 4 × 2 = 8. 12 − 8 = 4.",
+   "16 and 4 are not equal.",
+   "So circle ≠. (12 − 4) × 2 = 16 and 12 − 4 × 2 = 4."
+  ],
+  "why": "Parentheses change the order, so they change the value.",
+  "say": [
+   "(12 − 4) × 2 = 16.",
+   "12 − 4 × 2 = 4.",
+   "16 ≠ 4."
+  ],
+  "answer": "16 and 4. ≠ (not equal)."
+ },
+ "warm-3": {
+  "goal": "We find: 248,615 rounded to the nearest 10,000.",
+  "steps": [
+   "248,615 is between 240,000 and 250,000.",
+   "Mark halfway: 245,000.",
+   "248,615 is after halfway.",
+   "248,615 is nearer 250,000 than 240,000.",
+   "So 248,615 rounds to 250,000."
+  ],
+  "why": "248,615 is after halfway, 245,000, so it is nearer 250,000.",
+  "say": [
+   "248,615 is between 240,000 and 250,000.",
+   "It is after halfway.",
+   "248,615 rounds to 250,000."
+  ],
+  "answer": "248,615 rounds to 250,000."
+ },
+ "warm-2": {
+  "goal": "We find: 4,312 − 1,856 = .",
+  "steps": [
+   "Write 4,312 over 1,856, ones under ones.",
+   "Ones: 2 is less than 6. Exchange 1 ten: 12 − 6 = 6.",
+   "Tens: 0 is less than 5. Exchange 1 hundred: 10 − 5 = 5.",
+   "Hundreds: 2 is less than 8. Exchange 1 thousand: 12 − 8 = 4.",
+   "Thousands: 3 − 1 = 2.",
+   "So 4,312 − 1,856 = 2,456."
+  ],
+  "why": "When a top digit is too small, we exchange 1 from the next place for 10. The number keeps its value.",
+  "say": [
+   "Start with the ones.",
+   "Not enough? I exchange.",
+   "Take away in each column.",
+   "4,312 − 1,856 = 2,456."
+  ],
+  "answer": "4,312 − 1,856 = 2,456."
+ },
+ "exit-0": {
+  "goal": "We find: [(8 + 2) × 3] − 4.",
+  "steps": [
+   "Work out 8 + 2 first. It is inside the ( ): 10.",
+   "Then the [ ]: 10 × 3 = 30.",
+   "Then the − outside: 30 − 4 = 26.",
+   "So ( ) = 10, [ ] = 30, and the answer is 26."
+  ],
+  "why": "We work from the inside out: each layer becomes one number before the next.",
+  "say": [
+   "I work from the inside out.",
+   "8 + 2 = 10.",
+   "10 × 3 = 30.",
+   "30 − 4 = 26."
+  ],
+  "answer": "( ) = 10; [ ] = 30; [(8 + 2) × 3] − 4 = 26.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: {24 ÷ [2 × (1 + 2)]} + 5.",
+  "steps": [
+   "Work out 1 + 2 first. It is inside the ( ): 3.",
+   "Then the [ ]: 2 × 3 = 6.",
+   "Then the { }: 24 ÷ 6 = 4.",
+   "Then the + outside: 4 + 5 = 9.",
+   "So the layers are 3, 6 and 4. The answer is 9."
+  ],
+  "why": "We work from the inside out, so the ÷ waits until the [ ] is one number.",
+  "say": [
+   "Parentheses, then brackets, then braces.",
+   "Layers: 3, then 6, then 4.",
+   "4 + 5 = 9."
+  ],
+  "answer": "( ) = 3; [ ] = 6; { } = 4; {24 ÷ [2 × (1 + 2)]} + 5 = 9.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 2 × [3 + (10 − 4)].",
+  "steps": [
+   "Work out 10 − 4 first. It is inside the ( ): 6.",
+   "Rewrite the line: 2 × [3 + 6].",
+   "Then the [ ]: 3 + 6 = 9. Rewrite: 2 × 9.",
+   "Then 2 × 9 = 18.",
+   "So 2 × [3 + (10 − 4)] = 18."
+  ],
+  "why": "We work from the inside out: parentheses first, then brackets, then the × outside.",
+  "say": [
+   "Parentheses first, then brackets.",
+   "10 − 4 = 6.",
+   "3 + 6 = 9.",
+   "2 × 9 = 18."
+  ],
+  "answer": "2 × [3 + 6]; 2 × 9; 18.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: {20 − [2 × (3 + 1)]} ÷ 4.",
+  "steps": [
+   "Work out 3 + 1 first. It is inside the ( ): 4.",
+   "Rewrite the line: {20 − [2 × 4]} ÷ 4.",
+   "Then the [ ]: 2 × 4 = 8. Rewrite: {20 − 8} ÷ 4.",
+   "Then the { }: 20 − 8 = 12. Rewrite: 12 ÷ 4.",
+   "Then the ÷ outside: 12 ÷ 4 = 3.",
+   "So {20 − [2 × (3 + 1)]} ÷ 4 = 3."
+  ],
+  "why": "We work from the inside out and copy every part we did not use yet.",
+  "say": [
+   "Parentheses, then brackets, then braces.",
+   "4, then 8, then 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "{20 − [2 × 4]} ÷ 4; {20 − 8} ÷ 4; 12 ÷ 4; 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: (3 + 4) × 2.",
+  "steps": [
+   "Work out 3 + 4 first. It is inside the ( ): 7.",
+   "Then 7 × 2 = 14.",
+   "So (3 + 4) × 2 = 14."
+  ],
+  "why": "The ( ) is a group, so we work it out before we multiply.",
+  "say": [
+   "Parentheses first.",
+   "3 + 4 = 7.",
+   "7 × 2 = 14."
+  ],
+  "answer": "(3 + 4) × 2 = 14."
+ },
+ "wedo-0": {
+  "goal": "We find: [(6 + 4) × 3] − 5.",
+  "steps": [
+   "Work out 6 + 4 first. It is inside the ( ): 10.",
+   "Then the [ ]: 10 × 3 = 30.",
+   "Then the − outside: 30 − 5 = 25.",
+   "So ( ) = 10, [ ] = 30, and the answer is 25."
+  ],
+  "why": "The − 5 is outside the [ ], so we finish the [ ] first.",
+  "say": [
+   "I work from the inside out.",
+   "6 + 4 = 10.",
+   "10 × 3 = 30.",
+   "30 − 5 = 25."
+  ],
+  "answer": "( ) = 10; [ ] = 30; Answer 25.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: 40 ÷ [2 × (7 − 2)].",
+  "steps": [
+   "Work out 7 − 2 first. It is inside the ( ): 5.",
+   "Then the [ ]: 2 × 5 = 10.",
+   "Then the ÷ outside: 40 ÷ 10 = 4.",
+   "So ( ) = 5, [ ] = 10, and the answer is 4."
+  ],
+  "why": "The ÷ waits outside until the [ ] is one number.",
+  "say": [
+   "The ÷ waits.",
+   "7 − 2 = 5.",
+   "2 × 5 = 10.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "( ) = 5; [ ] = 10; Answer 4.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: (5 + 3) × 2.",
+  "steps": [
+   "Work out 5 + 3 first. It is inside the ( ): 8.",
+   "Rewrite the line: 8 × 2.",
+   "Then 8 × 2 = 16.",
+   "So ( ) = 8, and the answer is 16."
+  ],
+  "why": "The ( ) comes first, so × does not go first here.",
+  "say": [
+   "Parentheses first.",
+   "5 + 3 = 8.",
+   "8 × 2 = 16."
+  ],
+  "answer": "( ) = 8; Answer 16.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: [10 − (2 + 3)] × 4.",
+  "steps": [
+   "Work out 2 + 3 first. It is inside the ( ): 5.",
+   "Then the [ ]: 10 − 5 = 5.",
+   "Then the × outside: 5 × 4 = 20.",
+   "So ( ) = 5, [ ] = 5, and the answer is 20."
+  ],
+  "why": "We start with the inside layer, then work out to the next one.",
+  "say": [
+   "I work from the inside out.",
+   "2 + 3 = 5.",
+   "10 − 5 = 5.",
+   "5 × 4 = 20."
+  ],
+  "answer": "( ) = 5; [ ] = 5; Answer 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × [12 − (4 + 5)].",
+  "steps": [
+   "Work out 4 + 5 first. It is inside the ( ): 9.",
+   "Then the [ ]: 12 − 9 = 3.",
+   "Then the × outside: 2 × 3 = 6.",
+   "So ( ) = 9, [ ] = 3, and the answer is 6."
+  ],
+  "why": "The 2 × waits outside until the [ ] is one number.",
+  "say": [
+   "I work from the inside out.",
+   "4 + 5 = 9.",
+   "12 − 9 = 3.",
+   "2 × 3 = 6."
+  ],
+  "answer": "( ) = 9; [ ] = 3; Answer 6.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: [(9 − 3) × 5] ÷ 3.",
+  "steps": [
+   "Work out 9 − 3 first. It is inside the ( ): 6.",
+   "Then the [ ]: 6 × 5 = 30.",
+   "Then the ÷ outside: 30 ÷ 3 = 10.",
+   "So ( ) = 6, [ ] = 30, and the answer is 10."
+  ],
+  "why": "We work from the inside out, then do the ÷ that waits outside.",
+  "say": [
+   "The ÷ waits outside.",
+   "9 − 3 = 6.",
+   "6 × 5 = 30.",
+   "30 ÷ 3 = 10."
+  ],
+  "answer": "( ) = 6; [ ] = 30; Answer 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: {50 − [4 × (2 + 3)]} ÷ 3.",
+  "steps": [
+   "Work out 2 + 3 first. It is inside the ( ): 5.",
+   "Then the [ ]: 4 × 5 = 20.",
+   "Then the { }: 50 − 20 = 30.",
+   "Then the ÷ outside: 30 ÷ 3 = 10.",
+   "So the layers are 5, 20 and 30. The answer is 10."
+  ],
+  "why": "We work from the inside out: parentheses, brackets, braces, then outside.",
+  "say": [
+   "Parentheses, then brackets, then braces.",
+   "5, then 20, then 30.",
+   "30 ÷ 3 = 10."
+  ],
+  "answer": "( ) = 5; [ ] = 20; { } = 30; Answer 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: {[(3 + 5) × 2] − 6} × 5.",
+  "steps": [
+   "Work out 3 + 5 first. It is inside the ( ): 8.",
+   "Then the [ ]: 8 × 2 = 16.",
+   "Then the { }: 16 − 6 = 10.",
+   "Then the × outside: 10 × 5 = 50.",
+   "So the layers are 8, 16 and 10. The answer is 50."
+  ],
+  "why": "We keep the braces until there is one number inside, then multiply.",
+  "say": [
+   "Parentheses, then brackets, then braces.",
+   "8, then 16, then 10.",
+   "10 × 5 = 50."
+  ],
+  "answer": "( ) = 8; [ ] = 16; { } = 10; Answer 50.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

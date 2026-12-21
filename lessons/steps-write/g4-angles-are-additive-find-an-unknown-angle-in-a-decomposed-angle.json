@@ -1,0 +1,326 @@
+{
+ "warm-3": {
+  "goal": "We find: how long from 3:35 to 4:10.",
+  "steps": [
+   "Jump to 4:00: 25 minutes.",
+   "Jump to 4:10: 10 minutes.",
+   "Add the jumps: 25 + 10 = 35 minutes.",
+   "So from 3:35 to 4:10 is 35 minutes."
+  ],
+  "why": "The jumps 25 minutes + 10 minutes make 35 minutes.",
+  "say": [
+   "Start at 3:35.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 3:35 to 4:10 is 35 minutes."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
+ },
+ "exit-0": {
+  "goal": "We find: the whole angle made by 45° and 25°.",
+  "steps": [
+   "45° and 25° make the whole angle.",
+   "The parts do not overlap. Add them: 45° + 25°.",
+   "So 45° + 25° = 70°. The whole angle is 70°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "45° + 25° = 70°.",
+   "The whole is 70°."
+  ],
+  "answer": "The whole angle is 70°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "30° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 30° from 90°.",
+   "So 90° − 30° = 60°. The missing angle is 60°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 30° = 60°."
+  ],
+  "answer": "The missing angle is 60°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the whole angle made by 30° and 45°.",
+  "steps": [
+   "30° and 45° make the whole angle.",
+   "The parts do not overlap. Add them: 30° + 45°.",
+   "So 30° + 45° = 75°. The whole angle is 75°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "30° + 45° = 75°.",
+   "The whole is 75°."
+  ],
+  "answer": "The whole angle is 75°."
+ },
+ "ido-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "60° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 60° from 90°.",
+   "So 90° − 60° = 30°. The missing angle is 30°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 60° = 30°."
+  ],
+  "answer": "The missing angle is 30°."
+ },
+ "ido-2": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "85° and the missing angle make the whole angle.",
+   "The whole angle is 120°.",
+   "Take 85° from 120°.",
+   "So 120° − 85° = 35°. The missing angle is 35°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 120°.",
+  "say": [
+   "The whole angle is 120°.",
+   "120° − 85° = 35°."
+  ],
+  "answer": "The missing angle is 35°."
+ },
+ "wedo-0": {
+  "goal": "We find: the whole angle made by 50° and 40°.",
+  "steps": [
+   "50° and 40° make the whole angle.",
+   "The parts do not overlap. Add them: 50° + 40°.",
+   "So 50° + 40° = 90°. The whole angle is 90°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "50° + 40° = 90°.",
+   "The whole is 90°."
+  ],
+  "answer": "The whole angle is 90°."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "25° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 25° from 90°.",
+   "So 90° − 25° = 65°. The missing angle is 65°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 25° = 65°."
+  ],
+  "answer": "The missing angle is 65°."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "70° and the missing angle make the whole angle.",
+   "The whole angle is 140°.",
+   "Take 70° from 140°.",
+   "So 140° − 70° = 70°. The missing angle is 70°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 140°.",
+  "say": [
+   "The whole angle is 140°.",
+   "140° − 70° = 70°."
+  ],
+  "answer": "The missing angle is 70°."
+ },
+ "youdo-0": {
+  "goal": "We find: the whole angle made by 20° and 60°.",
+  "steps": [
+   "20° and 60° make the whole angle.",
+   "The parts do not overlap. Add them: 20° + 60°.",
+   "So 20° + 60° = 80°. The whole angle is 80°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "20° + 60° = 80°.",
+   "The whole is 80°."
+  ],
+  "answer": "The whole angle is 80°."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "40° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Take 40° from 90°.",
+   "So 90° − 40° = 50°. The missing angle is 50°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "90° − 40° = 50°."
+  ],
+  "answer": "The missing angle is 50°."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole angle made by 35° and 55°.",
+  "steps": [
+   "35° and 55° make the whole angle.",
+   "The parts do not overlap. Add them: 35° + 55°.",
+   "So 35° + 55° = 90°. The whole angle is 90°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "35° + 55° = 90°.",
+   "The whole is 90°."
+  ],
+  "answer": "The whole angle is 90°."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "90° and the missing angle make the whole angle.",
+   "The whole angle is 150°.",
+   "Take 90° from 150°.",
+   "So 150° − 90° = 60°. The missing angle is 60°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 150°.",
+  "say": [
+   "The whole angle is 150°.",
+   "150° − 90° = 60°."
+  ],
+  "answer": "The missing angle is 60°."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "The whole angle is 110°. One part is 45°.",
+   "Write the whole first. Then take away the part.",
+   "So 110° − 45° = 65°. The missing angle is 65°."
+  ],
+  "why": "The 2 parts add up to the whole angle. Check: the parts add to 110°.",
+  "say": [
+   "The whole angle is 110°.",
+   "110° − 45° = 65°."
+  ],
+  "answer": "110° − 45° = 65°."
+ },
+ "youdo-5": {
+  "goal": "We find: the whole angle.",
+  "steps": [
+   "30°, 30° and 30° make the whole angle.",
+   "The parts do not overlap. Add them: 30° + 30° + 30°.",
+   "So 30° + 30° + 30° = 90°. The whole angle is 90°."
+  ],
+  "why": "The parts sit side by side with no gap. Together they make the whole angle.",
+  "say": [
+   "The parts add to the whole.",
+   "30° + 30° + 30° = 90°.",
+   "The whole is 90°."
+  ],
+  "answer": "The whole angle is 90°."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing angle.",
+  "steps": [
+   "25°, 40° and the missing angle make a right angle.",
+   "A right angle is 90°.",
+   "Add the angles you know: 25° + 40° = 65°.",
+   "Take 65° from 90°.",
+   "So 90° − 65° = 25°. The missing angle is 25°."
+  ],
+  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "say": [
+   "A right angle is 90°.",
+   "25° + 40° = 65°.",
+   "90° − 65° = 25°."
+  ],
+  "answer": "The missing angle is 25°."
+ },
+ "youdo-7": {
+  "goal": "We find: the total turn of the fan.",
+  "steps": [
+   "The fan turns 35°, then 40° more.",
+   "More turn means add.",
+   "Add: 35° + 40°.",
+   "So 35° + 40° = 75°. The total turn is 75°."
+  ],
+  "why": "The 2 turns sit side by side with no gap, so their sizes add.",
+  "say": [
+   "More turn means add.",
+   "35 + 40 = 75.",
+   "The fan turns 75°."
+  ],
+  "answer": "35° + 40° = 75°."
+ },
+ "warm-1": {
+  "goal": "We find: the missing numerator in 1/2 = ?/4.",
+  "steps": [
+   "Look at the denominators: 2 × 2 = 4.",
+   "Do the same to the numerator: 1 × 2 = 2.",
+   "So 1/2 = 2/4."
+  ],
+  "why": "Multiplying top and bottom by the same number splits each part, so the amount stays the same.",
+  "say": [
+   "2 × 2 = 4.",
+   "Multiply the top by 2 too.",
+   "1 half = 2 fourths."
+  ],
+  "answer": "1/2 = 2/4"
+ },
+ "pre-0": {
+  "goal": "We find: 90 − 35.",
+  "steps": [
+   "Write 90 over 35, ones under ones. Ones: 0 is less than 5.",
+   "Exchange 1 ten for 10 ones. Ones: 10 − 5 = 5.",
+   "Tens: 9 is now 8. 8 − 3 = 5.",
+   "So 90 − 35 = 55."
+  ],
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "say": [
+   "Not enough ones: exchange.",
+   "Ones: 10 − 5 = 5.",
+   "Tens: 8 − 3 = 5.",
+   "90 − 35 = 55."
+  ],
+  "answer": "90 − 35 = 55."
+ },
+ "warm-2": {
+  "goal": "We find: 456 + 278.",
+  "steps": [
+   "Write 456 and 278 in a chart, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
+   "Tens: 5 + 7 + the exchanged 1 = 13. Write 3, exchange 1 hundred.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "So 456 + 278 = 734."
+  ],
+  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "say": [
+   "Ones under ones.",
+   "10 ones make 1 ten.",
+   "I exchange two times.",
+   "456 + 278 = 734."
+  ],
+  "answer": "456 + 278 = 734."
+ }
+}

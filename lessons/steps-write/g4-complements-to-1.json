@@ -1,0 +1,323 @@
+{
+ "warm-1": {
+  "goal": "We find: 3 hours in minutes.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Draw 3 bars of 60.",
+   "Add: 60 + 60 + 60 = 180.",
+   "So 3 hours = 180 minutes."
+  ],
+  "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "60 + 60 + 60 = 180.",
+   "It is 180 minutes."
+  ],
+  "answer": "3 hours = 180 minutes."
+ },
+ "warm-3": {
+  "goal": "We find: 3 fourths as a decimal.",
+  "steps": [
+   "Split 100 squares into 4 equal parts: 25 squares each.",
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 3 groups of 25 hundredths.",
+   "So 3 fourths = 75 hundredths = 0.75."
+  ],
+  "why": "A fourth of 1 whole is 25 hundredths, so 3 fourths is 75 hundredths.",
+  "say": [
+   "1 fourth is 25 hundredths.",
+   "3 fourths is 75 hundredths.",
+   "That is 0.75."
+  ],
+  "answer": "3 fourths = 0.75."
+ },
+ "pre-2": {
+  "goal": "We find: 0.2 = ? hundredths.",
+  "steps": [
+   "0.2 is 2 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.2 = 20 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.2 is 20 hundredths."
+  ],
+  "answer": "0.2 = 20 hundredths."
+ },
+ "ido-0": {
+  "goal": "We find: the complement of 0.3 to 1.",
+  "steps": [
+   "0.3 is 3 tenths.",
+   "1 whole is 10 tenths.",
+   "Count on from 3 tenths to 10 tenths.",
+   "So 0.3 + 0.7 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.3 and 0.7 make 1."
+  ],
+  "answer": "0.3 + 0.7 = 1."
+ },
+ "ido-1": {
+  "goal": "We find: 43 + ? = 100 and 0.43 + ? = 1.",
+  "steps": [
+   "Count on from 43 to the next 10, then in 10s to 100.",
+   "0.43 is 43 hundredths. 1 whole is 100 hundredths.",
+   "The same bond: count on the same way.",
+   "So 43 + 57 = 100 and 0.43 + 0.57 = 1."
+  ],
+  "why": "43 hundredths + 57 hundredths = 100 hundredths = 1 whole.",
+  "say": [
+   "43 and 57 make 100.",
+   "0.43 and 0.57 make 1."
+  ],
+  "answer": "43 + 57 = 100, so 0.43 + 0.57 = 1."
+ },
+ "ido-2": {
+  "goal": "We find: 744 + ? = 1,000 and 0.744 + ? = 1.",
+  "steps": [
+   "Count on from 744 to 750, then to 800.",
+   "Then count on in 100s from 800 to 1,000.",
+   "0.744 is 744 thousandths. 1 whole is 1,000 thousandths.",
+   "So 744 + 256 = 1,000 and 0.744 + 0.256 = 1."
+  ],
+  "why": "Thousandths work like hundredths: the bond to 1,000 gives the bond to 1.",
+  "say": [
+   "744 and 256 make 1,000.",
+   "0.744 and 0.256 make 1."
+  ],
+  "answer": "744 + 256 = 1,000, so 0.744 + 0.256 = 1."
+ },
+ "wedo-0": {
+  "goal": "We find: the complement of 0.35 to 1.",
+  "steps": [
+   "0.35 is 35 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 35 to the next 10, then in 10s to 100.",
+   "So 0.35 + 0.65 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.35 and 0.65 make 1."
+  ],
+  "answer": "0.35 + 0.65 = 1."
+ },
+ "wedo-1": {
+  "goal": "We find: 0.49 + ? = 1 in the bar model.",
+  "steps": [
+   "0.49 is 49 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 49 to the next 10, then in 10s to 100.",
+   "So 0.49 + 0.51 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.49 and 0.51 make 1."
+  ],
+  "answer": "0.49 + 0.51 = 1."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Fatima right that 0.22 + 0.88 = 1?",
+  "steps": [
+   "0.22 is 22 hundredths. 0.88 is 88 hundredths.",
+   "22 + 88 = 110 hundredths: more than 1 whole.",
+   "Count on from 22 to 30, then in 10s to 100.",
+   "So circle False. 0.22 + 0.78 = 1."
+  ],
+  "why": "22 + 78 = 100, so 0.22 + 0.78 = 1, not 0.88.",
+  "say": [
+   "22 and 88 make 110.",
+   "22 and 78 make 100."
+  ],
+  "answer": "False. 22 + 88 = 110 hundredths, more than 1; 0.22 + 0.78 = 1."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is the complement of 0.6 to 1?",
+  "steps": [
+   "0.6 is 6 tenths. 1 whole is 10 tenths.",
+   "Count on from 6 tenths to 10 tenths.",
+   "0.04 is 4 hundredths, 4 is 4 ones, and 0.6 + 0.5 is 11 tenths.",
+   "So circle a) 0.4."
+  ],
+  "why": "6 tenths + 4 tenths = 10 tenths = 1.",
+  "say": [
+   "6 tenths and 4 tenths.",
+   "They make 1 whole."
+  ],
+  "answer": "a) 0.4 is the complement of 0.6 to 1."
+ },
+ "youdo-0": {
+  "goal": "We find: the complement of 0.7 to 1.",
+  "steps": [
+   "0.7 is 7 tenths.",
+   "1 whole is 10 tenths.",
+   "Count on from 7 tenths to 10 tenths.",
+   "So 0.7 + 0.3 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.7 and 0.3 make 1."
+  ],
+  "answer": "0.7 + 0.3 = 1."
+ },
+ "youdo-3": {
+  "goal": "We decide: which pairs make 1?",
+  "steps": [
+   "0.12 + 0.88: 12 + 88 = 100 hundredths. Yes.",
+   "0.3 + 0.8: 3 + 8 = 11 tenths. No.",
+   "0.21 + 0.79: 21 + 79 = 100 hundredths. Yes.",
+   "0.45 + 0.65: 45 + 65 = 110 hundredths. No.",
+   "So circle 0.12 + 0.88 and 0.21 + 0.79."
+  ],
+  "why": "Only 0.12 + 0.88 and 0.21 + 0.79 make 100 hundredths.",
+  "say": [
+   "Make 100 hundredths.",
+   "That is 1 whole."
+  ],
+  "answer": "0.12 + 0.88 and 0.21 + 0.79 make 1.",
+  "note": "The card's choice list runs together in the lesson text (\"0.12 + 0.880.3 + 0.8...\"); read with the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: A + B + C, and the length of piece D.",
+  "steps": [
+   "Add A, B and C: 0.4 + 0.04 + 0.004.",
+   "That is 4 tenths, 4 hundredths and 4 thousandths: 0.444 m.",
+   "1 m is 1,000 thousandths. Count on from 444 to 1,000.",
+   "So A + B + C = 0.444 m and D = 0.556 m."
+  ],
+  "why": "0.444 + 0.556 = 1, so D is the rest of the 1 m ribbon.",
+  "say": [
+   "Add the 3 pieces.",
+   "D makes 1 m."
+  ],
+  "answer": "A + B + C = 0.444 m, and D = 0.556 m."
+ },
+ "exit-0": {
+  "goal": "We find: 0.58 + ? = 1 and 58 + ? = 100.",
+  "steps": [
+   "1 whole is 100 hundredths.",
+   "0.58 is 58 hundredths.",
+   "Count on from 58 to 60, then in 10s to 100.",
+   "So 0.58 + 0.42 = 1 and 58 + 42 = 100."
+  ],
+  "why": "The bond 58 + 42 = 100 gives 0.58 + 0.42 = 1.",
+  "say": [
+   "58 and 42 make 100.",
+   "0.58 and 0.42 make 1."
+  ],
+  "answer": "0.58 + 0.42 = 1 and 58 + 42 = 100.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how long the rest of the ribbon is.",
+  "steps": [
+   "1 m is 1,000 thousandths of a meter.",
+   "0.385 m is 385 thousandths.",
+   "Count on from 385 to 400, then in 100s to 1,000.",
+   "So the rest is 0.615 m: 385 + 615 = 1,000."
+  ],
+  "why": "385 + 615 = 1,000, so 0.385 + 0.615 = 1.",
+  "say": [
+   "1 m is 1,000 thousandths.",
+   "385 and 615 make 1,000."
+  ],
+  "answer": "The rest is 0.615 m.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the complement of 0.25 to 1.",
+  "steps": [
+   "0.25 is 25 hundredths.",
+   "1 whole is 100 hundredths.",
+   "Count on from 25 to the next 10, then in 10s to 100.",
+   "So 0.25 + 0.75 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.25 and 0.75 make 1."
+  ],
+  "answer": "0.25 + 0.75 = 1."
+ },
+ "youdo-2": {
+  "goal": "We find: 64 + ? = 100 and 0.64 + ? = 1.",
+  "steps": [
+   "Count on from 64 to the next 10, then in 10s to 100.",
+   "0.64 is 64 hundredths. 1 whole is 100 hundredths.",
+   "The same bond: count on the same way.",
+   "So 64 + 36 = 100 and 0.64 + 0.36 = 1."
+  ],
+  "why": "64 hundredths + 36 hundredths = 1 whole.",
+  "say": [
+   "64 and 36 make 100.",
+   "0.64 and 0.36 make 1."
+  ],
+  "answer": "64 + 36 = 100, so 0.64 + 0.36 = 1."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 = 0.01 + ? and 1 = 0.999 + ?.",
+  "steps": [
+   "0.01 is 1 hundredth. 1 whole is 100 hundredths.",
+   "Count on from 1 hundredth to 100 hundredths.",
+   "0.999 is 999 thousandths. 1 whole is 1,000 thousandths.",
+   "So 1 = 0.01 + 0.99 and 1 = 0.999 + 0.001."
+  ],
+  "why": "1 + 99 = 100 and 999 + 1 = 1,000.",
+  "say": [
+   "1 and 99 make 100.",
+   "999 and 1 make 1,000."
+  ],
+  "answer": "1 = 0.01 + 0.99 and 1 = 0.999 + 0.001."
+ },
+ "youdo-5": {
+  "goal": "We find: 0.236 + ? = 1 in the bar model.",
+  "steps": [
+   "0.236 is 236 thousandths. 1 whole is 1,000 thousandths.",
+   "Count on from 236 to 240, then to 300.",
+   "Then count on in 100s from 300 to 1,000.",
+   "So 0.236 + 0.764 = 1."
+  ],
+  "why": "236 + 764 = 1,000, so 0.236 + 0.764 = 1.",
+  "say": [
+   "The whole is 1,000 thousandths.",
+   "236 and 764 make 1,000."
+  ],
+  "answer": "0.236 + 0.764 = 1."
+ },
+ "youdo-7": {
+  "goal": "We find: QR 1 − QR 0.65 = ?",
+  "steps": [
+   "QR 0.65 is 65 dh. QR 1 is 100 dh.",
+   "Draw a number line from QR 0.65 to QR 1.",
+   "Jump from QR 0.65 to QR 0.70: 5 dh.",
+   "Jump from QR 0.70 to QR 1: 30 dh.",
+   "So 5 dh + 30 dh = 35 dh. Sara has QR 0.35 left."
+  ],
+  "why": "QR 1 is the whole: 100 dh. We count up from the price.",
+  "say": [
+   "QR 1 is 100 dh.",
+   "65 and 35 make 100.",
+   "QR 0.35 is left."
+  ],
+  "answer": "QR 0.35"
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ }
+}

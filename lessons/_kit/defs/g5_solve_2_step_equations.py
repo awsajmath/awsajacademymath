@@ -3,7 +3,7 @@ Sources: WRM Y6 Spring Block 2 (Algebra) Step 8 teaching slides, worksheet, TA p
 (Curriculum Hub). A 2-step equation has 2 operations on the letter (2s + 2 = 10: × 2, then + 2). We undo them in
 reverse: the + or − first, then the × or ÷, and we do the same to both sides to keep it balanced. Then we check by
 substituting back. Models: a level balance with letter cubes and counters, cups hiding equal counters, an equation bar
-model. Then the subtraction case (add first), word problems (Jo's number, ages) and a perimeter problem.
+model. Then the subtraction case (add first), word problems (Joud's number, ages) and a perimeter problem.
 Pictures are our own. Test formats practised: multiple choice, "circle all that apply", True / False with "Explain",
 multi-step problems with their own working grid. Year build yb68."""
 from defs._yb68 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, calc, mc, choices, xcubes, ebar, abal,
@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="The bar model shows 3b + 10 = 46. Solve it.", svg=ebar([("b", 1), ("b", 1), ("b", 1), ("10", 1.2)], "46"),
              work=frs("3b = {B}", "b = {B}"), a="36; 12"),
         dict(prompt="Solve 5x + 1 = 31. Circle the value of x.", work=mc(["x = 6", "x = 7", "x = 30", "x = 150"]), a="a) x = 6 (5x = 30)"),
-        dict(prompt="Tiny solves 2x + 6 = 20: “20 ÷ 2 = 10. 10 − 6 = 4. So x = 4.” Circle True or False. Explain.",
+        dict(prompt="Ebtisam solves 2x + 6 = 20: “20 ÷ 2 = 10. 10 − 6 = 4. So x = 4.” Circle True or False. Explain.",
              work=TF + frs("2x = {B}", "x = {B}"), a="False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20."),
     ],
     youdo=[
@@ -67,13 +67,13 @@ L = dict(
         dict(stars=2, prompt="Solve 10g − 2 = 46.", work=frs("10g = {B}", "g = {B}"), a="48; 4.8"),
         dict(stars=2, prompt="x = 4. Circle all the equations that are true.",
              work=choices(["2x + 1 = 9", "3x − 2 = 10", "5x + 4 = 20", "4x − 6 = 10"]), a="2x + 1 = 9, 3x − 2 = 10 and 4x − 6 = 10 (5 × 4 + 4 = 24)"),
-        dict(stars=2, prompt="Jo thinks of a number, n. She doubles it. Then she adds 3. She gets 15. Write an equation. Find n.",
+        dict(stars=2, prompt="Joud thinks of a number, n. She doubles it. Then she adds 3. She gets 15. Write an equation. Find n.",
              work=fr("n = {B}"), a="2n + 3 = 15, so 2n = 12 and n = 6", multistep=True),
         dict(stars=3, prompt="The perimeter of the rectangle is 40 cm. Find x. Then find the area.",
              svg=rect_dims("(2x + 1) cm", "5 cm", w=380, h=150), work=frs("x = {B}", "Area = {B} cm²"),
              a="x = 7 (2 × (2x + 1) + 10 = 40, so 2x + 1 = 15); area = 15 × 5 = 75 cm²", multistep=True),
-        dict(stars=3, prompt="Alex is y years old. Brett is 3 years older. Their ages add up to 25. How old is each?",
-             work=frs("Alex = {B}", "Brett = {B}"), a="y + y + 3 = 25, so 2y = 22: Alex 11, Brett 14", multistep=True),
+        dict(stars=3, prompt="Ahmed is y years old. Badr is 3 years older. Their ages add up to 25. How old is each?",
+             work=frs("Ahmed = {B}", "Badr = {B}"), a="y + y + 3 = 25, so 2y = 22: Ahmed 11, Badr 14", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Solve 3b + 4 = 19. Show both steps.", work=frs("3b = {B}", "b = {B}"), a="15; 5"),
@@ -105,12 +105,12 @@ L["guide"] = guide(
     ido_watch=["<b>Divides first (10 ÷ 2 = 5, then 5 − 2 = 3):</b> “Which happened to s last? Undo that one first.”",
                "<b>Takes 2 off one side only:</b> “Is the scale still level? Do the same to both sides.”"],
     talk="Partner A says what happened to the letter. Partner B says the 2 undo steps with “both sides”. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Put x = 4 back in. Do you get 20?”", "<b>Circles 30 for 5x + 1 = 31:</b> “30 is 5x. What is 1 x?”"],
+    wedo_watch=["<b>Agrees with Ebtisam:</b> “Put x = 4 back in. Do you get 20?”", "<b>Circles 30 for 5x + 1 = 31:</b> “30 is 5x. What is 1 x?”"],
     stuck="Give cups and counters: hide the same number under each cup, then take counters off both sides.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to work on.",
     skip="Protect: subtract then divide on equations like 3x + 2 = 14, with a check. Leave the perimeter (★★★ 7) and the ages (★★★ 8) until the order is secure.",
     exits=["3b = 15, b = 5.", "4b = 24, b = 6, check 4 × 6 + 2 = 26."],
-    show="Show Tiny's “20 ÷ 2 = 10, 10 − 6 = 4”. “Do you agree? Put 4 back in. What went wrong?” Subtract 6 first: x = 7.",
+    show="Show Ebtisam's “20 ÷ 2 = 10, 10 − 6 = 4”. “Do you agree? Put 4 back in. What went wrong?” Subtract 6 first: x = 7.",
     stems="“First I subtract ___ from both sides.” “Then I divide both sides by ___.” “So x = ___.” “I checked by putting my answer back in.”",
     support="Cups and counters, letter cubes, a balance picture, bar model strips, a multiplication chart.",
 )
@@ -154,8 +154,8 @@ attach(L, {
           "Writing b + 10 = 46 (b = 36). Response: “Count the b parts. There are 3.”", tools=[BAR(46, ["b", "b", "b", 10])]),
         N("In this problem we choose the solution.", "5x + 1 = 31. Subtract 1: 5x = 30. Divide by 5: x = 6.", ["31 − 1 = 30.", "30 ÷ 5 = 6.", "Circle a)."],
           "Frame: “5x = ___, so x = ___.”", "Check each option by substituting.", "Circling 30. Response: “30 is 5x. What is 1 x?”"),
-        N("In this problem we check Tiny's working.", "Tiny divided first. 6 was added last, so subtract 6 first: 2x = 14, x = 7. Check: 2 × 7 + 6 = 20.",
-          ["Substitute 4: 2 × 4 + 6 = 14.", "14 is not 20: False.", "20 − 6 = 14, 14 ÷ 2 = 7."], "Frame: “Tiny is wrong because ___.”",
+        N("In this problem we check Ebtisam's working.", "Ebtisam divided first. 6 was added last, so subtract 6 first: 2x = 14, x = 7. Check: 2 × 7 + 6 = 20.",
+          ["Substitute 4: 2 × 4 + 6 = 14.", "14 is not 20: False.", "20 − 6 = 14, 14 ÷ 2 = 7."], "Frame: “Ebtisam is wrong because ___.”",
           "Balance picture: take the 6 off first.", "Circling True. Response: “Put 4 back in. Do you get 20?”"),
     ],
     "youdo": [
@@ -175,17 +175,17 @@ attach(L, {
           ["Write 4 under each x.", "Calculate each left side.", "Circle each one that matches."], "Frame: “When x = 4, ___ = ___.”",
           "Do the first one together.", "Circling only 1. Response: “Check every one. There can be more than 1.”", tell="“Check every equation.”"),
         N("In this problem we write and solve.", "Doubles it: 2n. Adds 3: 2n + 3. Gets 15: 2n + 3 = 15. Subtract 3: 2n = 12, n = 6.",
-          ["Write 2n + 3 = 15.", "15 − 3 = 12.", "12 ÷ 2 = 6."], "Frame: “Jo's number is ___ because ___.”",
-          "Draw a bar: n, n, 3, whole 15.", "Writing 9 (15 ÷ 2 + 3 confusion) or 2n + 3n. Response: “What did Jo do first? Write it in order.”",
-          tell="“Write each thing Jo does, in order.”", tools=[BAR(15, ["n", "n", 3])]),
+          ["Write 2n + 3 = 15.", "15 − 3 = 12.", "12 ÷ 2 = 6."], "Frame: “Joud's number is ___ because ___.”",
+          "Draw a bar: n, n, 3, whole 15.", "Writing 9 (15 ÷ 2 + 3 confusion) or 2n + 3n. Response: “What did Joud do first? Write it in order.”",
+          tell="“Write each thing Joud does, in order.”", tools=[BAR(15, ["n", "n", 3])]),
         N("In this problem we use the perimeter.", "Perimeter = 2 lengths + 2 widths: 2(2x + 1) + 10 = 40. So 2 lengths are 30, 1 length is 15. 2x + 1 = 15, x = 7. Area = 15 × 5 = 75 cm².",
           ["40 − 10 = 30 (2 lengths).", "30 ÷ 2 = 15 (1 length).", "2x + 1 = 15, x = 7.", "15 × 5 = 75 cm²."], "Frame: “1 length is ___, so x is ___.”",
           "Label all 4 sides of the rectangle first.", "Using x = 7 as the length (area 35). Response: “The length is 2x + 1, not x.”",
           tell="“Label all 4 sides first.”", tools=[GRID], reveals="Forms and solves an equation from a shape."),
-        N("In this problem we solve an age problem.", "Alex is y, Brett is y + 3. Together: 2y + 3 = 25. Subtract 3: 2y = 22, y = 11. Brett is 14.",
-          ["Write y + y + 3 = 25.", "25 − 3 = 22.", "22 ÷ 2 = 11.", "Brett: 11 + 3 = 14."], "Frame: “Alex is ___. Brett is ___.”",
-          "Bar model: 2 bars, Brett's has an extra 3.", "Writing 12.5 and 12.5 (halving 25). Response: “Brett is 3 older. Take the 3 away first.”",
-          tell="“Brett is older. The ages are not equal.”", tools=[BAR(25, ["y", "y", 3])], reveals="Forms an equation from words."),
+        N("In this problem we solve an age problem.", "Ahmed is y, Badr is y + 3. Together: 2y + 3 = 25. Subtract 3: 2y = 22, y = 11. Badr is 14.",
+          ["Write y + y + 3 = 25.", "25 − 3 = 22.", "22 ÷ 2 = 11.", "Badr: 11 + 3 = 14."], "Frame: “Ahmed is ___. Badr is ___.”",
+          "Bar model: 2 bars, Badr's has an extra 3.", "Writing 12.5 and 12.5 (halving 25). Response: “Badr is 3 older. Take the 3 away first.”",
+          tell="“Badr is older. The ages are not equal.”", tools=[BAR(25, ["y", "y", 3])], reveals="Forms an equation from words."),
     ],
     "exit": [
         N("In this problem we solve 3b + 4 = 19.", "19 − 4 = 15, 15 ÷ 3 = 5.", ["Subtract 4.", "Divide by 3."], "Read the question aloud.",
@@ -257,17 +257,17 @@ _cards("prereq", [
 _cards("ido", [EQ(2, "s", "+", 2, 10, 4, "On a balance: 2 cups and 2 counters on one side, 10 counters on the other. Take 2 off both sides."),
                EQ(3, "x", "+", 3, 21, 6), EQ(4, "t", "−", 4, 36, 10)])
 _cards("wedo", [EQ(2, "y", "+", 4, 16, 6), EQ(3, "b", "+", 10, 46, 12), EQ(5, "x", "+", 1, 31, 6),
-                EQ(2, "x", "+", 6, 20, 7, "Tiny divided first. Check Tiny's 4: 2 × 4 + 6 = 14, not 20.")])
+                EQ(2, "x", "+", 6, 20, 7, "Ebtisam divided first. Check Ebtisam's 4: 2 × 4 + 6 = 14, not 20.")])
 _cards("youdo", [EQ(3, "x", "+", 2, 14, 4), EQ(2, "a", "+", 9, 21, 6), EQ(3, "n", "+", 2, 17, 5), _sup(["Undo − 2: add 2 to both sides. 46 + 2 = 48, so 10g = 48.", "Put 48 on a place value chart with counters.", "÷ 10: slide every counter 1 place right: 4.8."],
                       ["Bar model: 10 boxes of g = 46 + 2 = 48.", "48 ÷ 10: each digit moves 1 place right: g = 4.8."], "“Undo the − first, then the ×. Check: 10 × 4.8 − 2 = 46.”",
                       [FMQ(["× 10", "− 2"], 46, 4.8), {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 48}]),
                  _sup(["Put 4 counters in each x cup.", "2x + 1: 2 cups and 1 = 9. True.", "3x − 2: 12 − 2 = 10. True.", "5x + 4: 20 + 4 = 24, not 20. 4x − 6: 16 − 6 = 10. True."],
                       ["Replace x with 4 in each equation."], "“Put 4 in for x. Are both sides the same?”",
                       [{"k": "functionmachine", "input": 4, "rules": ["× 5", "+ 4"], "output": "?", "answer": 24}]),
-                 EQ(2, "n", "+", 3, 15, 6, "Jo's number: doubled is 2n, add 3: 2n + 3 = 15."),
+                 EQ(2, "n", "+", 3, 15, 6, "Joud's number: doubled is 2n, add 3: 2n + 3 = 15."),
                  _sup(["Make the rectangle with string: 2 long sides (2x + 1) and 2 short sides (5).", "40 − 10 = 30 for the 2 long sides: each is 15.", "2x + 1 = 15: 2x = 14, x = 7.", "Area: 15 × 5 = 75 cm²."],
                       ["Bar: 40 = long + 5 + long + 5."], "“Find the long side first. Then solve for x.”", [PW(40, ["?", 5, "?", 5]), {"k": "array", "rows": 5, "cols": 15, "showTotal": True}]),
-                 EQ(2, "y", "+", 3, 25, 11, "Alex is y, Brett is y + 3: y + y + 3 = 25. Brett is 11 + 3 = 14.")])
+                 EQ(2, "y", "+", 3, 25, 11, "Ahmed is y, Badr is y + 3: y + y + 3 = 25. Badr is 11 + 3 = 14.")])
 _cards("exit", [EQ(3, "b", "+", 4, 19, 5), EQ(4, "b", "+", 2, 26, 6, "26 = 4b + 2 is the same as 4b + 2 = 26.")])
 
 L["warm4_guides"] = [

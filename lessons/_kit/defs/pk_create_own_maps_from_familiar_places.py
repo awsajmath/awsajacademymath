@@ -1,5 +1,5 @@
 """PK4 · Create own maps from familiar places (WRM Reception Summer Block 5 Step 10).
-Sources: the teaching slides (Ron draws a map of the journey to school on a blank road, built up in order: first the
+Sources: the teaching slides (Rashid draws a map of the journey to school on a blank road, built up in order: first the
 house, next some trees, then the park, finally the school; Your turn: draw a simple map of your own route to school),
 the step page (notes and guidance, key questions "Where does the ___ go?" and "Where did you find the treasure?",
 sentence stems "First, I need to ...", "Go straight until you get to the ___.", "The ___ is next to the ___.",

@@ -78,9 +78,9 @@ L = dict(
              svg=vstack(expr("(12 − 4) × 2", blank_answer=True, steps=True), expr("12 − 4 × 2", blank_answer=True, steps=True), gap=14),
              work=f'<p class="frame">(12 − 4) × 2 &nbsp; <b>=</b> &nbsp; or &nbsp; <b>≠</b> &nbsp; 12 − 4 × 2</p>', a="16 and 4. ≠ (not equal)",
              notes="Same numbers, same signs. ASK: 'What is different?' (the parentheses). Top: 8 × 2 = 16. Bottom: × first, 4 × 2 = 8, 12 − 8 = 4. Teach ≠: 'is not equal to'."),
-        dict(prompt="Tiny says 3 × [2 + (8 − 6)] = 8. Is Tiny correct?", svg=LAD("3 × [2 + (8 − 6)]"),
-             work=choices(["Yes", "No"]), a="No. " + A("3 × [2 + (8 − 6)]") + ". Tiny did 3 × 2 + 2 (left to right).",
-             notes="Work it out together on the lines: 8 − 6 = 2, 2 + 2 = 4, 3 × 4 = 12. ASK: 'How did Tiny get 8?' (3 × 2 = 6, + 2 = 8: started on the left and ignored the brackets.)"),
+        dict(prompt="Jaber says 3 × [2 + (8 − 6)] = 8. Is Jaber correct?", svg=LAD("3 × [2 + (8 − 6)]"),
+             work=choices(["Yes", "No"]), a="No. " + A("3 × [2 + (8 − 6)]") + ". Jaber did 3 × 2 + 2 (left to right).",
+             notes="Work it out together on the lines: 8 − 6 = 2, 2 + 2 = 4, 3 × 4 = 12. ASK: 'How did Jaber get 8?' (3 × 2 = 6, + 2 = 8: started on the left and ignored the brackets.)"),
     ],
     youdo=[
         dict(stars=1, prompt="Work it out. Write the value of each layer.", svg=LAD("(5 + 3) × 2"), work="", a=A("(5 + 3) × 2")),
@@ -126,7 +126,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Colored pencils (blue, green, purple) help students trace each layer.</p>
 <h4>Skip if overloaded</h4><p>Protect: one and two layers, inside out, one step per box. Reduce or skip: the three-layer ★★★ problem and drawing brackets.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>[(8 + 2) × 3] − 4 = 26. Shows: two layers, inside out.</li><li>{24 ÷ [2 × (1 + 2)]} + 5 = 9. Shows: three layers, and ÷ inside a group.</li></ul>
-<h4>Show call</h4><p>Show Tiny's working for 4 × [5 − (3 − 1)]: 4 × 5 = 20, 20 − 3 = 17, 17 − 1 = 16. “Where did Tiny start? Where should Tiny start?” (The blue layer: 3 − 1 = 2, then 5 − 2 = 3, then 4 × 3 = 12.)</p>""",
+<h4>Show call</h4><p>Show Jaber's working for 4 × [5 − (3 − 1)]: 4 × 5 = 20, 20 − 3 = 17, 17 − 1 = 16. “Where did Jaber start? Where should Jaber start?” (The blue layer: 3 − 1 = 2, then 5 − 2 = 3, then 4 × 3 = 12.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I work out the ( ): ___. Then the [ ]: ___. Then the { }: ___.”</p><h4>Support</h4><p>Each ladder gives one box per step. The color key is on the Learn page.</p>""",
 }
@@ -172,10 +172,10 @@ for p, g in zip(L["wedo"], [
         tier2="Counters: (12 − 4) × 2 as 2 rows of 8; then 12 take away 2 rows of 4.",
         watch="Circling = because the numbers and signs are the same. Say: “Work both out first. Then decide.”",
         reveals="Understands grouping changes the order, so the value."),
-    _gd(point="Find the error: Tiny ignored the brackets.", say="“How did Tiny get 8?”", student="“Tiny is wrong. The ( ) is first, so it is 12.”",
-        ell="Frame: “Tiny is wrong because Tiny started ___.” Partners rehearse.",
-        tier2="Forced choice: “Did Tiny start with the blue layer or with 3 × 2?”",
-        watch="Agreeing with Tiny after doing 3 × 2 first themselves. Say: “Find the blue layer. Start there.”",
+    _gd(point="Find the error: Jaber ignored the brackets.", say="“How did Jaber get 8?”", student="“Jaber is wrong. The ( ) is first, so it is 12.”",
+        ell="Frame: “Jaber is wrong because Jaber started ___.” Partners rehearse.",
+        tier2="Forced choice: “Did Jaber start with the blue layer or with 3 × 2?”",
+        watch="Agreeing with Jaber after doing 3 × 2 first themselves. Say: “Find the blue layer. Start there.”",
         reveals="Can explain the inside-out rule."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -258,7 +258,7 @@ intros(L,
             "In this problem we divide before we subtract."],
     ido=["In this problem we work from the inside out with 2 layers.", "In this problem we work from the inside out with 3 layers."],
     wedo=["In this problem we write the value of each layer.", "In this problem we write the value of each layer.",
-          "In this problem we compare two expressions.", "In this problem we check what Tiny says."],
+          "In this problem we compare two expressions.", "In this problem we check what Jaber says."],
     youdo=["In this problem we work out one layer.", "In this problem we work from the inside out.", "In this problem we work from the inside out.",
            "In this problem we work from the inside out.", "In this problem we work out 3 layers.", "In this problem we compare two expressions.",
            "In this problem we work out 3 layers.", "In this problem we draw ( ) and [ ] to make it true."],
@@ -294,7 +294,7 @@ _SUP = {
         _LY("40 ÷ [2 × (7 − 2)]", "7 − 2 = 5, 2 × 5 = 10, 40 ÷ 10 = 4.", [EG(2, 5), {"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}], "“The ÷ waits until the [ ] is one number.”"),
         _S(["Make (12 − 4) × 2: 8 counters, 2 times: 16.", "Make 12 − 4 × 2: 12 counters, take away 2 groups of 4: 4."], ["Draw 2 rows of 8.", "Draw 12, cross out 2 rows of 4."],
            "“Same numbers, different order, different value.”", [EG(2, 8), EG(2, 4)]),
-        _LY("3 × [2 + (8 − 6)]", "8 − 6 = 2, 2 + 2 = 4, 3 × 4 = 12 (not 8).", [EG(3, 4)], "“Where did Tiny start? Start at the blue layer.”"),
+        _LY("3 × [2 + (8 − 6)]", "8 − 6 = 2, 2 + 2 = 4, 3 × 4 = 12 (not 8).", [EG(3, 4)], "“Where did Jaber start? Start at the blue layer.”"),
     ],
     "youdo": [
         _LY("(5 + 3) × 2", "5 + 3 = 8, 8 × 2 = 16.", [EG(2, 8)]),

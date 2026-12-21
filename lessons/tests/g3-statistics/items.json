@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "3.MD.B.3"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Draw_scaled_picture_and_bar_graphs",
      "title": "Draw scaled picture and bar graphs",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "3.MD.B.3"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "3.MD.B.3"
      ],
@@ -125,7 +125,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-statistics/standard-pre.pdf",
      "key": "g3-statistics/standard-pre-key.pdf",
      "pages": 4,
@@ -162,7 +162,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -177,8 +177,8 @@
        ],
        "review": false,
        "ccss_label": "3.MD.B.3",
-       "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
-       "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
+       "form_prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -190,8 +190,8 @@
        "paper_answer": "False",
        "answer_full": "False. 1 circle = 2 children.",
        "points": 1,
-       "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -201,7 +201,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
@@ -239,7 +239,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -281,7 +281,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -319,7 +319,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
@@ -357,7 +357,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "SUN"
        },
@@ -369,7 +369,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-statistics/standard-post.pdf",
      "key": "g3-statistics/standard-post-key.pdf",
      "pages": 2,
@@ -406,7 +406,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
@@ -444,7 +444,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -482,7 +482,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -524,7 +524,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -562,7 +562,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
@@ -600,7 +600,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "FRUIT"
        },
@@ -614,12 +614,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "3.MD.B.3"
      ],
@@ -628,7 +628,7 @@
     {
      "id": "G3_Draw_scaled_picture_and_bar_graphs",
      "title": "Draw scaled picture and bar graphs",
-     "week": "W27",
+     "week": "W28",
      "codes": [
       "3.MD.B.3"
      ],
@@ -637,7 +637,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "3.MD.B.3"
      ],
@@ -712,7 +712,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-statistics/priority-pre.pdf",
      "key": "g3-statistics/priority-pre-key.pdf",
      "pages": 4,
@@ -749,7 +749,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -764,8 +764,8 @@
        ],
        "review": false,
        "ccss_label": "3.MD.B.3",
-       "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
-       "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
+       "form_prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -777,8 +777,8 @@
        "paper_answer": "False",
        "answer_full": "False. 1 circle = 2 children.",
        "points": 1,
-       "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -788,7 +788,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
@@ -826,7 +826,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -868,7 +868,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
@@ -906,7 +906,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
@@ -944,7 +944,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "SUN"
        },
@@ -956,7 +956,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-statistics/priority-post.pdf",
      "key": "g3-statistics/priority-post-key.pdf",
      "pages": 2,
@@ -993,7 +993,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
@@ -1031,7 +1031,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -1069,7 +1069,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -1111,7 +1111,7 @@
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
         "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W27",
+        "week": "W28",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -1149,7 +1149,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
@@ -1187,7 +1187,7 @@
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "FRUIT"
        },
@@ -1201,21 +1201,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W27",
-     "codes": [
-      "3.MD.B.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Draw_scaled_picture_and_bar_graphs",
-     "title": "Draw scaled picture and bar graphs",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "3.MD.B.3"
      ],
@@ -1224,7 +1215,16 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W28",
+     "week": "W29",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Draw_scaled_picture_and_bar_graphs",
+     "title": "Draw scaled picture and bar graphs",
+     "week": "W29",
      "codes": [
       "3.MD.B.3"
      ],
@@ -1249,21 +1249,21 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.5 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.5 Essential pre 5",
+      "where": "G3.MD.5 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.MD.5 Essential pre 6",
+      "where": "G3.MD.5 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1279,27 +1279,27 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.5 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.5 Essential post 5",
+      "where": "G3.MD.5 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.MD.5 Essential post 6",
+      "where": "G3.MD.5 Essential post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g3-statistics/essential-pre.pdf",
      "key": "g3-statistics/essential-pre-key.pdf",
      "pages": 4,
@@ -1336,7 +1336,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
@@ -1351,8 +1351,8 @@
        ],
        "review": false,
        "ccss_label": "3.MD.B.3",
-       "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
-       "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
+       "form_prompt": "Eman says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1364,8 +1364,8 @@
        "paper_answer": "False",
        "answer_full": "False. 1 circle = 2 children.",
        "points": 1,
-       "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Eman says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "True False",
        "scoring": "auto",
@@ -1375,7 +1375,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
@@ -1385,86 +1385,6 @@
       {
        "id": "G3_MD_5-essential-pre-3",
        "n": 3,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.3",
-       "prompt": "1 circle stands for 6 books. Draw the circles for 30 books.",
-       "form_prompt": "1 circle stands for 6 books. Draw the circles for 30 books. ___ circles",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"1 circle stands for 6 books. Draw the circles for 30 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 circle stands for 6 books. Draw the circles for 30 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ circles",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G3_Draw_scaled_picture_and_bar_graphs",
-        "title": "Draw scaled picture and bar graphs",
-        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "picgraph"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "4": "5",
-        "20": "30"
-       }
-      },
-      {
-       "id": "G3_MD_5-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.3",
-       "prompt": "Draw the bar for Red: 30. The scale counts in 10s.",
-       "form_prompt": "Draw the bar for Red: 30. The scale counts in 10s. The bar stops at ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "30",
-       "accept": [
-        "30"
-       ],
-       "paper_answer": "30",
-       "answer_full": "30",
-       "points": 1,
-       "help": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture. Read the answer line: \"The bar stops at blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture. Read the answer line: \"The bar stops at blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The bar stops at ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G3_Draw_scaled_picture_and_bar_graphs",
-        "title": "Draw scaled picture and bar graphs",
-        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "bar_graph"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_5-essential-pre-5",
-       "n": 5,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1488,12 +1408,12 @@
        "answer_line": "___ more hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-5.png",
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
@@ -1501,8 +1421,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_MD_5-essential-pre-6",
-       "n": 6,
+       "id": "G3_MD_5-essential-pre-4",
+       "n": 4,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1526,14 +1446,94 @@
        "answer_line": "___ hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-6.png",
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 6 books. Draw the circles for 30 books.",
+       "form_prompt": "1 circle stands for 6 books. Draw the circles for 30 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 6 books. Draw the circles for 30 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 6 books. Draw the circles for 30 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "4": "5",
+        "20": "30"
+       }
+      },
+      {
+       "id": "G3_MD_5-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Draw the bar for Red: 30. The scale counts in 10s.",
+       "form_prompt": "Draw the bar for Red: 30. The scale counts in 10s. The bar stops at ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture. Read the answer line: \"The bar stops at blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture. Read the answer line: \"The bar stops at blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The bar stops at ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1543,7 +1543,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g3-statistics/essential-post.pdf",
      "key": "g3-statistics/essential-post-key.pdf",
      "pages": 2,
@@ -1580,7 +1580,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
@@ -1618,7 +1618,7 @@
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
@@ -1628,86 +1628,6 @@
       {
        "id": "G3_MD_5-essential-post-3",
        "n": 3,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.3",
-       "prompt": "1 circle stands for 4 books. Draw the circles for 12 books.",
-       "form_prompt": "1 circle stands for 4 books. Draw the circles for 12 books. ___ circles",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ circles",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-3.png",
-       "source_lesson": {
-        "id": "G3_Draw_scaled_picture_and_bar_graphs",
-        "title": "Draw scaled picture and bar graphs",
-        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "picgraph"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "4": "3",
-        "20": "12"
-       }
-      },
-      {
-       "id": "G3_MD_5-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.3",
-       "prompt": "Draw the picture graph. 1 circle stands for 2 stickers.",
-       "form_prompt": "Draw the picture graph. 1 circle stands for 2 stickers. Ali: ___ circles",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 circles",
-       "answer_full": "3 circles. Noor 2 circles.",
-       "points": 1,
-       "help": "Say: \"Draw the picture graph. 1 circle stands for 2 stickers.\" Point to the picture. Read the answer line: \"Ali: blank circles\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the picture graph. 1 circle stands for 2 stickers.\" Point to the picture. Read the answer line: \"Ali: blank circles\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Ali: ___ circles",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-4.png",
-       "source_lesson": {
-        "id": "G3_Draw_scaled_picture_and_bar_graphs",
-        "title": "Draw scaled picture and bar graphs",
-        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_5-essential-post-5",
-       "n": 5,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1731,12 +1651,12 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-5.png",
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
@@ -1744,8 +1664,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_MD_5-essential-post-6",
-       "n": 6,
+       "id": "G3_MD_5-essential-post-4",
+       "n": 4,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1769,14 +1689,94 @@
        "answer_line": "___ more children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-6.png",
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 4 books. Draw the circles for 12 books.",
+       "form_prompt": "1 circle stands for 4 books. Draw the circles for 12 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-5.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3",
+        "20": "12"
+       }
+      },
+      {
+       "id": "G3_MD_5-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Draw the picture graph. 1 circle stands for 2 stickers.",
+       "form_prompt": "Draw the picture graph. 1 circle stands for 2 stickers. Ali: ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 circles",
+       "answer_full": "3 circles. Noor 2 circles.",
+       "points": 1,
+       "help": "Say: \"Draw the picture graph. 1 circle stands for 2 stickers.\" Point to the picture. Read the answer line: \"Ali: blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the picture graph. 1 circle stands for 2 stickers.\" Point to the picture. Read the answer line: \"Ali: blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Ali: ___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-6.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

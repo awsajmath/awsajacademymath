@@ -1,0 +1,129 @@
+{
+ "warm-2": {
+  "goal": "We find: 2 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 2 kg = 2 × 1,000 = 2,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "2 kg = 2,000 g."
+  ],
+  "answer": "2 kg = 2,000 g."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 12 = ?",
+  "steps": [
+   "Count in 12s, 12 times: 12, 24, 36, 48, 60, 72, 84, 96, 108, 120, 132, 144.",
+   "That is 12 jumps.",
+   "So 12 × 12 = 144."
+  ],
+  "why": "12 jumps of 12 land on 144.",
+  "say": [
+   "Count in 12s, 12 times.",
+   "12 × 12 = 144."
+  ],
+  "answer": "12 × 12 = 144."
+ },
+ "pre-0": {
+  "goal": "We find: 18 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "Count the jumps: 6.",
+   "So 18 ÷ 3 = 6."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "How many 3s in 18?",
+   "3, 6, 9, 12, 15, 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "18 ÷ 3 = 6."
+ },
+ "wedo-1": {
+  "goal": "We find: the pairs that make ab = 18.",
+  "steps": [
+   "ab means a × b.",
+   "1 × 18 = 18.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18.",
+   "So 1 × 18, 2 × 9, 3 × 6."
+  ],
+  "why": "Each pair is a factor pair of 18.",
+  "say": [
+   "1 × 18 = 18.",
+   "2 × 9 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "1 × 18, 2 × 9, 3 × 6."
+ },
+ "youdo-1": {
+  "goal": "We find: the pairs that make m × n = 12.",
+  "steps": [
+   "Use factor pairs of 12.",
+   "1 × 12 = 12.",
+   "2 × 6 = 12.",
+   "3 × 4 = 12.",
+   "So 1 × 12, 2 × 6, 3 × 4."
+  ],
+  "why": "Each pair is a factor pair of 12. 4 × 3, 6 × 2 and 12 × 1 also work.",
+  "say": [
+   "1 × 12 = 12.",
+   "2 × 6 = 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "1 × 12, 2 × 6, 3 × 4."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Ahmed right that a and b must both be odd in ab + b = 18?",
+  "steps": [
+   "Test a = 2, b = 6.",
+   "2 × 6 = 12. 12 + 6 = 18. It works.",
+   "2 and 6 are both even.",
+   "So circle False. 2 × 6 + 6 = 18."
+  ],
+  "why": "One example is enough to show it is false.",
+  "say": [
+   "12 + 6 = 18.",
+   "Both are even.",
+   "Ahmed is not right."
+  ],
+  "answer": "False. 2 × 6 + 6 = 12 + 6 = 18, and 2 and 6 are even."
+ },
+ "warm-1": {
+  "goal": "We find: 7,350 rounded to the nearest thousand.",
+  "steps": [
+   "7,350 is between 7,000 and 8,000.",
+   "Mark halfway: 7,500.",
+   "7,350 is before halfway.",
+   "7,350 is nearer 7,000 than 8,000.",
+   "So 7,350 rounds to 7,000."
+  ],
+  "why": "7,350 is before halfway, 7,500, so it is nearer 7,000.",
+  "say": [
+   "7,350 is between 7,000 and 8,000.",
+   "It is before halfway.",
+   "7,350 rounds to 7,000."
+  ],
+  "answer": "7,350 rounds to 7,000."
+ },
+ "pre-1": {
+  "goal": "We find: a in a + 3 = 10",
+  "steps": [
+   "Undo + 3: take 3 away from 10.",
+   "10 − 3 = 7.",
+   "Check: 7 + 3 = 10.",
+   "So a = 7."
+  ],
+  "why": "Subtracting undoes adding, so a is 10 − 3.",
+  "say": [
+   "Subtract undoes add.",
+   "10 − 3 = 7.",
+   "So a = 7."
+  ],
+  "answer": "a = 7"
+ }
+}

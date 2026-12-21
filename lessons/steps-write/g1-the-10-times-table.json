@@ -1,0 +1,247 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark it as the start.",
+   "Count each side once as you go round.",
+   "1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the start.",
+   "So the shape has 6 sides."
+  ],
+  "why": "Each side counted once makes 6, so the shape has 6 sides: it is a hexagon.",
+  "say": [
+   "I count each side once.",
+   "1, 2, 3, 4, 5, 6.",
+   "The shape has 6 sides."
+  ],
+  "answer": "The shape has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 10s.",
+   "Count on in 10s from 10: 20, 30, 40, 50.",
+   "So the missing numbers are 20, 40 and 50."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 10.",
+   "20, 40 and 50."
+  ],
+  "answer": "The missing numbers are 20, 40 and 50."
+ },
+ "exit-0": {
+  "goal": "We find: how many cookies in 4 jars of 10.",
+  "steps": [
+   "Count the jars: 4. Each jar has 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40. There are 40 cookies."
+  ],
+  "why": "4 groups of 10 are 4 tens: 40.",
+  "say": [
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "There are 40 cookies. 4 × 10 = 40.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how old is Gran? Khadija is 6. Gran is 10 times as old.",
+  "steps": [
+   "Khadija is 6. 10 times as old means × 10.",
+   "6 × 10 is 6 groups of 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "So 6 × 10 = 60. Gran is 60 years old."
+  ],
+  "why": "6 tens make 60.",
+  "say": [
+   "6 × 10 = 60.",
+   "Gran is 60 years old."
+  ],
+  "answer": "Gran is 60 years old.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the missing numbers on the number line and 7 × 10.",
+  "steps": [
+   "Start at 0. Each jump is 10.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60.",
+   "Write 30, 40, 50 and 60 on the line.",
+   "Count 7 jumps: 70.",
+   "So the numbers are 30, 40, 50, 60. 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70.",
+  "say": [
+   "Each jump is 10.",
+   "7 jumps of 10.",
+   "7 × 10 = 70."
+  ],
+  "answer": "30, 40, 50, 60. 7 × 10 = 70."
+ },
+ "pre-2": {
+  "goal": "We find: 2 jars, 5 in each. 2 × 5 = ?",
+  "steps": [
+   "Count the jars: 2. There are 5 in each.",
+   "Count in 5s, 2 times: 5, 10.",
+   "So 2 × 5 = 10."
+  ],
+  "why": "2 groups of 5 make 10.",
+  "say": [
+   "5, 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "2 × 5 = 10."
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes in 5 rods of 10.",
+  "steps": [
+   "Count the rods: 5. Each rod is 10.",
+   "Count in 10s, 5 times: 10, 20, 30, 40, 50.",
+   "That is 5 jumps.",
+   "So 5 × 10 = 50. There are 50 cubes."
+  ],
+  "why": "5 rods are 5 tens: 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "10, 20, 30, 40, 50.",
+   "5 × 10 = 50."
+  ],
+  "answer": "There are 50 cubes. 5 × 10 = 50."
+ },
+ "wedo-1": {
+  "goal": "We find: the whole of the bar. 7 × 10 = ?",
+  "steps": [
+   "Count the parts: 7. Each part is 10.",
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "Write 70 at the top.",
+   "So the whole is 70. 7 × 10 = 70."
+  ],
+  "why": "7 parts of 10 make 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "The whole is 70."
+  ],
+  "answer": "The whole is 70. 7 × 10 = 70."
+ },
+ "wedo-3": {
+  "goal": "We find: how old is Gran? Khadija is 7. Gran is 10 times as old.",
+  "steps": [
+   "Khadija is 7. 10 times as old means × 10.",
+   "7 × 10 is 7 groups of 10.",
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "So 7 × 10 = 70. Gran is 70 years old."
+  ],
+  "why": "7 tens make 70.",
+  "say": [
+   "7 × 10 = 70.",
+   "Gran is 70 years old."
+  ],
+  "answer": "Gran is 70 years old."
+ },
+ "youdo-0": {
+  "goal": "We find: how many cookies in 3 jars of 10.",
+  "steps": [
+   "Count the jars: 3. Each jar has 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "So 3 × 10 = 30. There are 30 cookies."
+  ],
+  "why": "3 groups of 10 are 3 tens: 30.",
+  "say": [
+   "10, 20, 30.",
+   "3 × 10 = 30."
+  ],
+  "answer": "There are 30 cookies. 3 × 10 = 30."
+ },
+ "youdo-1": {
+  "goal": "We find: 2 × 10 = ?",
+  "steps": [
+   "2 × 10 is 2 tens.",
+   "Count in 10s, 2 times: 10, 20.",
+   "So 2 × 10 = 20."
+  ],
+  "why": "2 groups of 10 make 20.",
+  "say": [
+   "10, 20.",
+   "2 × 10 = 20."
+  ],
+  "answer": "2 × 10 = 20."
+ },
+ "youdo-2": {
+  "goal": "We find: the whole of the bar. 5 × 10 = ?",
+  "steps": [
+   "Count the parts: 5. Each part is 10.",
+   "Count in 10s, 5 times: 10, 20, 30, 40, 50.",
+   "Write 50 at the top.",
+   "So the whole is 50. 5 × 10 = 50."
+  ],
+  "why": "5 parts of 10 make 50.",
+  "say": [
+   "10, 20, 30, 40, 50.",
+   "5 × 10 = 50."
+  ],
+  "answer": "The whole is 50. 5 × 10 = 50."
+ },
+ "youdo-4": {
+  "goal": "We find: 9 × 10 = ? We circle it.",
+  "steps": [
+   "Count in 10s, 9 times: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
+   "9 tens is 90. It is not 19, 9 or 910.",
+   "So 9 × 10 = 90. Circle 90."
+  ],
+  "why": "9 groups of 10 are 9 tens: 90.",
+  "say": [
+   "9 tens.",
+   "9 × 10 = 90."
+  ],
+  "answer": "9 × 10 = 90."
+ },
+ "youdo-7": {
+  "goal": "We find: how many pens altogether? Ali has 3 bags of 10. Sara has 2 bags of 10.",
+  "steps": [
+   "Ali: 3 bags of 10. 3 × 10 = 30.",
+   "Sara: 2 bags of 10. 2 × 10 = 20.",
+   "Add: 30 + 20 = 50.",
+   "So there are 50 pens altogether."
+  ],
+  "why": "3 bags and 2 bags are 5 bags of 10: 50.",
+  "say": [
+   "3 × 10 = 30.",
+   "2 × 10 = 20.",
+   "30 + 20 = 50 pens."
+  ],
+  "answer": "30 + 20 = 50. There are 50 pens altogether."
+ },
+ "warm-1": {
+  "goal": "We find: double 7.",
+  "steps": [
+   "Double 7 is 7 + 7.",
+   "Count 7 dots, then 7 more: 14.",
+   "So double 7 is 14."
+  ],
+  "why": "Double means the same number again: 7 and 7 more.",
+  "say": [
+   "Double 7 is 7 + 7.",
+   "7 and 7 more.",
+   "Double 7 is 14."
+  ],
+  "answer": "Double 7 is 14."
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "warm-2": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape on the right has 3 straight sides.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "warm-1": {
+  "goal": "We find: 1 less than 60.",
+  "steps": [
+   "Find 60 on the track.",
+   "Step 1 to the left.",
+   "We go back past a ten.",
+   "So 1 less than 60 is 59."
+  ],
+  "why": "59 comes just before 60.",
+  "say": [
+   "1 less is 1 step left.",
+   "1 less than 60 is 59."
+  ],
+  "answer": "1 less than 60 is 59."
+ },
+ "warm-3": {
+  "goal": "We find: 4 + 3 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6, 7.",
+   "So 4 + 3 = 7."
+  ],
+  "why": "4 and 3 more make 7.",
+  "say": [
+   "4 and 3 more.",
+   "I count them all.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "pre-1": {
+  "goal": "We find: 5 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 5 tens in 10s. Touch each one.",
+   "So 5 tens is 50."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "Count in 10s.",
+   "Count 5 tens.",
+   "5 tens is 50."
+  ],
+  "answer": "5 tens is 50."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 34 or 36.",
+  "steps": [
+   "The tens are the same. Compare the ones: 4 and 6.",
+   "4 is less than 6.",
+   "So 36 is greater. Circle 36."
+  ],
+  "why": "The first different column decides: 6 ones is more than 4 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "36 is greater."
+  ],
+  "answer": "36 is the greater number."
+ },
+ "ido-0": {
+  "goal": "We find: <, > or = for 40 and 70.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 4 and 7.",
+   "4 is less than 7.",
+   "So write <: 40 < 70."
+  ],
+  "why": "The first different column decides: 7 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "70 is greater than 40."
+  ],
+  "answer": "40 < 70."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 55 and 44.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5 and 4.",
+   "5 is greater than 4.",
+   "So write >: 55 > 44."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "55 is greater than 44."
+  ],
+  "answer": "55 > 44."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "79 and 80: the tens are 7 and 8. 79 is less.",
+   "100 and 93: 93 has no hundreds. 100 is greater.",
+   "So 79 < 80 and 100 > 93."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "79 < 80 and 100 > 93."
+ },
+ "wedo-0": {
+  "goal": "We find: <, > or = for 19 and 41.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 1 and 4.",
+   "1 is less than 4.",
+   "So write <: 19 < 41."
+  ],
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "41 is greater than 19."
+  ],
+  "answer": "19 < 41."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "75 and 86: the tens are 7 and 8. 75 is less.",
+   "75 and 68: the tens are 7 and 6. 75 is greater.",
+   "So 75 < 86 and 75 > 68."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "75 < 86 and 75 > 68."
+ },
+ "wedo-3": {
+  "goal": "We decide: which one is true?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5 and 2.",
+   "5 is greater than 2.",
+   "So 51 > 24 is true. Circle it."
+  ],
+  "why": "The first different column decides: 5 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "51 is greater than 24."
+  ],
+  "answer": "51 > 24 is true."
+ },
+ "youdo-0": {
+  "goal": "We find: <, > or = for 30 and 60.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 3 and 6.",
+   "3 is less than 6.",
+   "So write <: 30 < 60."
+  ],
+  "why": "The first different column decides: 6 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "60 is greater than 30."
+  ],
+  "answer": "30 < 60."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 37 and 52.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 3 and 5.",
+   "3 is less than 5.",
+   "So write <: 37 < 52."
+  ],
+  "why": "The first different column decides: 5 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "52 is greater than 37."
+  ],
+  "answer": "37 < 52."
+ },
+ "youdo-2": {
+  "goal": "We find: the greater number, 26 or 62.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 2 and 6.",
+   "2 is less than 6.",
+   "So 62 is greater. Circle 62."
+  ],
+  "why": "The first different column decides: 6 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "62 is greater."
+  ],
+  "answer": "62 is the greater number."
+ },
+ "youdo-3": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "48 and 84: the tens are 4 and 8. 48 is less.",
+   "90 and 89: the tens are 9 and 8. 90 is greater.",
+   "So 48 < 84 and 90 > 89."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "48 < 84 and 90 > 89."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "100 and 99: 99 has no hundreds. 100 is greater.",
+   "43 and 34: the tens are 4 and 3. 43 is greater.",
+   "So 100 > 99 and 43 > 34."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "100 > 99 and 43 > 34."
+ },
+ "youdo-5": {
+  "goal": "We find: all the numbers greater than 45.",
+  "steps": [
+   "Line up each number under 45. Start at the left.",
+   "54: tens 5 and 4. It is greater.",
+   "39: tens 3 and 4. It is less.",
+   "47: same tens, ones 7 and 5. It is greater.",
+   "40: same tens, ones 0 and 5. It is less.",
+   "So circle 54 and 47."
+  ],
+  "why": "Compare each number with 45, from the left. The first different column decides.",
+  "say": [
+   "Line up under 45.",
+   "Start at the left.",
+   "Circle each one greater than 45."
+  ],
+  "answer": "54 and 47."
+ },
+ "exit-1": {
+  "goal": "We find: <, > or = for 61 and 59.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 6 and 5.",
+   "6 is greater than 5.",
+   "So write >: 61 > 59."
+  ],
+  "why": "The first different column decides: 6 tens is more than 5 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "61 is greater than 59."
+  ],
+  "answer": "61 > 59."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tamim right that 19 > 41?",
+  "steps": [
+   "Tamim compared the ones. Compare the tens first.",
+   "Count the tens: 1 ten and 4 tens.",
+   "1 ten is less than 4 tens.",
+   "So circle False. 19 < 41."
+  ],
+  "why": "The tens decide, not the ones: 4 tens is more than 1 ten.",
+  "say": [
+   "Compare the tens first.",
+   "1 ten is less than 4 tens.",
+   "It is False."
+  ],
+  "answer": "False. 1 ten is less than 4 tens, so 19 < 41."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Compare the tens.",
+   "9 tens and 2 tens: 9 tens is more.",
+   "70 and 80: 7 tens is less than 8 tens.",
+   "So 9 tens > 2 tens and 70 < 80."
+  ],
+  "why": "In each pair, more tens is greater.",
+  "say": [
+   "Compare the tens.",
+   "More tens is greater.",
+   "Then write the sign."
+  ],
+  "answer": "9 tens > 2 tens and 70 < 80.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: a number greater than 50 made with the cards 2 and 6.",
+  "steps": [
+   "With 2 and 6 we can make 26 or 62.",
+   "26 has 2 tens. 2 tens is less than 5 tens.",
+   "62 has 6 tens. 6 tens is more than 5 tens.",
+   "So the number is 62."
+  ],
+  "why": "62 has 6 tens, and 6 tens is more than 5 tens.",
+  "say": [
+   "Make 26 and 62.",
+   "6 tens is more than 5 tens.",
+   "62 is greater than 50."
+  ],
+  "answer": "62 is greater than 50."
+ },
+ "youdo-7": {
+  "goal": "We find: a number greater than 48 and less than 61.",
+  "steps": [
+   "Find 48 and 61 on a hundred square.",
+   "The numbers after 48 and before 61 fit.",
+   "So any number from 49 to 60 works, for example 55."
+  ],
+  "why": "55 is after 48 and before 61, so 48 < 55 < 61.",
+  "say": [
+   "Start after 48.",
+   "Stop before 61.",
+   "Pick a number between."
+  ],
+  "answer": "Any number from 49 to 60 works, for example 48 < 55 < 61."
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "warm-0": {
+  "goal": "We find: how many birds?",
+  "steps": [
+   "Touch each bird once.",
+   "Say one number for each bird.",
+   "The last number we say is 6.",
+   "So there are 6 birds."
+  ],
+  "why": "We said 6 for the last bird, so there are 6.",
+  "say": [
+   "I touch each bird once.",
+   "The last number is how many.",
+   "There are 6 birds."
+  ],
+  "answer": "There are 6 birds."
+ },
+ "warm-1": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Find 4 straight sides, all the same.",
+   "The middle shape has 4 sides the same.",
+   "So the square is the middle shape."
+  ],
+  "why": "It has 4 straight sides, all the same length, and 4 corners.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is the middle shape."
+ },
+ "warm-2": {
+  "goal": "We find: how many apples there are now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 6 and 3.",
+   "Draw a Put together bar. The parts are 6 and 3. The whole is the ? box.",
+   "Add the parts: 6 + 3.",
+   "So 6 + 3 = 9. There are 9 apples now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 9 − 3 = 6.",
+  "say": [
+   "The whole is missing.",
+   "6 + 3 = 9.",
+   "There are 9 apples now."
+  ],
+  "answer": "There are 9 apples now."
+ },
+ "warm-3": {
+  "goal": "We find: 78, 79, ?",
+  "steps": [
+   "Read 78, 79.",
+   "Each number is 1 more.",
+   "1 more than 79 is 80.",
+   "So the next number is 80."
+  ],
+  "why": "After 79 comes 80: 8 tens.",
+  "say": [
+   "After 79 we have 8 tens.",
+   "After 79 comes 80."
+  ],
+  "answer": "The next number is 80."
+ },
+ "pre-0": {
+  "goal": "We find: 7 red and 1 yellow. How many in all?",
+  "steps": [
+   "Count the red: 7.",
+   "Count on the yellow: 8.",
+   "So there are 8 in all."
+  ],
+  "why": "7 and 1 make 8.",
+  "say": [
+   "2 parts make the whole.",
+   "7 and 1 make 8.",
+   "7 + 1 = 8."
+  ],
+  "answer": "There are 8 in all."
+ },
+ "pre-1": {
+  "goal": "We find: 10 = 8 + ?",
+  "steps": [
+   "The whole is 10. One part is 8.",
+   "Count on from 8 to 10: 9, 10.",
+   "That is 2.",
+   "So 10 = 8 + 2."
+  ],
+  "why": "8 and 2 make 10.",
+  "say": [
+   "The whole can go first.",
+   "10 = 8 + 2."
+  ],
+  "answer": "10 = 8 + 2."
+ },
+ "pre-2": {
+  "goal": "We find: 7 counters. Take away 1. How many are left?",
+  "steps": [
+   "There are 7 counters.",
+   "Take away 1.",
+   "Count back 1 from 7: 6.",
+   "So 6 are left."
+  ],
+  "why": "7 take away 1 is 6.",
+  "say": [
+   "Take away makes it less.",
+   "7 take away 1 is 6."
+  ],
+  "answer": "6 are left."
+ },
+ "ido-0": {
+  "goal": "We find: 2 + 3, 3 + 2, 5 − 2 and 5 − 3.",
+  "steps": [
+   "2 red and 3 green make 5 in total.",
+   "Add: 2 + 3 = 5 and 3 + 2 = 5.",
+   "Cover the 2 red: 3 are left. 5 − 2 = 3.",
+   "Cover the 3 green: 2 are left. 5 − 3 = 2.",
+   "So 2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3, 5 − 3 = 2."
+  ],
+  "why": "2 and 3 make 5, so taking away one part leaves the other.",
+  "say": [
+   "2 parts make the whole.",
+   "2 + 3 = 5.",
+   "5 − 2 = 3.",
+   "5 − 3 = 2."
+  ],
+  "answer": "2 + 3 = 5, 3 + 2 = 5, 5 − 2 = 3, 5 − 3 = 2."
+ },
+ "ido-1": {
+  "goal": "We find: all 8 facts. The whole is 9. The parts are 5 and 4.",
+  "steps": [
+   "Add: 5 + 4 = 9 and 4 + 5 = 9.",
+   "Whole first: 9 = 5 + 4 and 9 = 4 + 5.",
+   "Take away: 9 − 5 = 4 and 9 − 4 = 5.",
+   "Turn them around: 4 = 9 − 5 and 5 = 9 − 4.",
+   "So the 8 facts are 5 + 4 = 9, 4 + 5 = 9, 9 = 5 + 4, 9 = 4 + 5, 9 − 5 = 4, 9 − 4 = 5, 4 = 9 − 5, 5 = 9 − 4."
+  ],
+  "why": "5 and 4 make 9, so 4 facts add the parts and 4 take one away.",
+  "say": [
+   "1 model makes 8 facts.",
+   "4 add, 4 subtract.",
+   "5 + 4 = 9.",
+   "9 − 4 = 5."
+  ],
+  "answer": "The 8 facts are 5 + 4 = 9, 4 + 5 = 9, 9 = 5 + 4, 9 = 4 + 5, 9 − 5 = 4, 9 − 4 = 5, 4 = 9 − 5, 5 = 9 − 4."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 + 7 = ? and 10 − 3 = ?",
+  "steps": [
+   "The whole is at the bottom: 10.",
+   "The parts are 3 and 7.",
+   "Add the parts: 3 + 7 = 10.",
+   "Take away 3 from 10: 7 are left.",
+   "So 3 + 7 = 10 and 10 − 3 = 7."
+  ],
+  "why": "3 and 7 make 10, so 10 take away 3 leaves 7.",
+  "say": [
+   "The whole can be at the bottom.",
+   "3 + 7 = 10.",
+   "10 − 3 = 7."
+  ],
+  "answer": "3 + 7 = 10 and 10 − 3 = 7."
+ },
+ "wedo-2": {
+  "goal": "We find: 4 red and 3 yellow. The 2 subtract facts.",
+  "steps": [
+   "The whole is 7. The parts are 4 and 3.",
+   "Cover the 4 red: 3 are left. 7 − 4 = 3.",
+   "Cover the 3 yellow: 4 are left. 7 − 3 = 4.",
+   "So 7 − 4 = 3 and 7 − 3 = 4."
+  ],
+  "why": "4 and 3 make 7, so taking away one part leaves the other.",
+  "say": [
+   "I cover a part.",
+   "The other part is left.",
+   "7 − 4 = 3.",
+   "7 − 3 = 4."
+  ],
+  "answer": "7 − 4 = 3 and 7 − 3 = 4."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 + 1 = ? and 1 + 2 = ?",
+  "steps": [
+   "The parts are 2 and 1.",
+   "Count on 1 from 2: 3. The whole is 3.",
+   "Switch the parts: 1 + 2. The whole stays 3.",
+   "So 2 + 1 = 3 and 1 + 2 = 3."
+  ],
+  "why": "2 and 1 make 3, in any order.",
+  "say": [
+   "The parts change places.",
+   "The whole stays 3.",
+   "2 + 1 = 3.",
+   "1 + 2 = 3."
+  ],
+  "answer": "2 + 1 = 3 and 1 + 2 = 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 8 − 6 = ? and 8 − 2 = ?",
+  "steps": [
+   "The whole is 8. The parts are 6 and 2.",
+   "Take away 6 from 8: 2 are left.",
+   "Take away 2 from 8: 6 are left.",
+   "So 8 − 6 = 2 and 8 − 2 = 6."
+  ],
+  "why": "6 and 2 make 8, so taking away one part leaves the other.",
+  "say": [
+   "The whole goes first.",
+   "I take away a part.",
+   "8 − 6 = 2.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 6 = 2 and 8 − 2 = 6."
+ },
+ "youdo-2": {
+  "goal": "We find: 3 sheep and 5 cows. 3 + 5 = ? and 8 − 3 = ?",
+  "steps": [
+   "Count the sheep: 3.",
+   "Count the cows: 5.",
+   "Count on from 3: 4, 5, 6, 7, 8. The whole is 8.",
+   "Take away the 3 sheep: 5 cows are left.",
+   "So 3 + 5 = 8 and 8 − 3 = 5."
+  ],
+  "why": "3 sheep and 5 cows make 8 animals, so 8 take away 3 leaves 5.",
+  "say": [
+   "Sheep and cows are the parts.",
+   "3 + 5 = 8.",
+   "8 − 3 = 5."
+  ],
+  "answer": "3 + 5 = 8 and 8 − 3 = 5."
+ },
+ "youdo-3": {
+  "goal": "We find: ? = 2 + 7 and ? = 9 − 2",
+  "steps": [
+   "The whole is 9. The parts are 2 and 7.",
+   "The parts make the whole: 9 = 2 + 7.",
+   "Take away 2 from 9: 7 are left. 7 = 9 − 2.",
+   "So 9 = 2 + 7 and 7 = 9 − 2."
+  ],
+  "why": "2 and 7 make 9, so 9 take away 2 leaves 7.",
+  "say": [
+   "The whole can go first.",
+   "9 = 2 + 7.",
+   "7 = 9 − 2."
+  ],
+  "answer": "9 = 2 + 7 and 7 = 9 − 2."
+ },
+ "youdo-4": {
+  "goal": "We find: the 4 subtract facts for 9, 6 and 3.",
+  "steps": [
+   "The whole is 9. The parts are 6 and 3.",
+   "Take away 6 from 9: 3 are left. 9 − 6 = 3.",
+   "Take away 3 from 9: 6 are left. 9 − 3 = 6.",
+   "Turn them around: 3 = 9 − 6 and 6 = 9 − 3.",
+   "So 9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3."
+  ],
+  "why": "6 and 3 make 9, so taking away one part leaves the other.",
+  "say": [
+   "The whole is 9.",
+   "I take away a part.",
+   "9 − 6 = 3.",
+   "9 − 3 = 6."
+  ],
+  "answer": "9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3."
+ },
+ "youdo-5": {
+  "goal": "We decide: Jassim wrote 1 − 6 = 5. Is Jassim right?",
+  "steps": [
+   "The whole is 6. The parts are 1 and 5.",
+   "In take away, the whole comes first.",
+   "Jassim put 1 first. 1 is a part.",
+   "So No, Jassim is not right. 6 − 1 = 5."
+  ],
+  "why": "We take a part away from the whole, so 6 must go first.",
+  "say": [
+   "In subtract, the whole comes first.",
+   "Jassim is not right.",
+   "6 − 1 = 5."
+  ],
+  "answer": "No. The right fact is 6 − 1 = 5."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 subtract facts from the cards 4, 6, 10.",
+  "steps": [
+   "The biggest card is the whole: 10.",
+   "The parts are 4 and 6.",
+   "Take away 4 from 10: 6 are left.",
+   "Take away 6 from 10: 4 are left.",
+   "So 10 − 4 = 6 and 10 − 6 = 4."
+  ],
+  "why": "4 and 6 make 10, so taking away one part leaves the other.",
+  "say": [
+   "The biggest card is the whole.",
+   "10 − 4 = 6.",
+   "10 − 6 = 4."
+  ],
+  "answer": "10 − 4 = 6 and 10 − 6 = 4."
+ },
+ "youdo-7": {
+  "goal": "We find: all 8 facts. 1 T-shirt has spots. 3 do not.",
+  "steps": [
+   "Spots: 1. Plain: 3. The whole is 4.",
+   "Add: 1 + 3 = 4 and 3 + 1 = 4.",
+   "Whole first: 4 = 1 + 3 and 4 = 3 + 1.",
+   "Take away: 4 − 1 = 3 and 4 − 3 = 1.",
+   "Turn them around: 3 = 4 − 1 and 1 = 4 − 3.",
+   "So the 8 facts are 1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3."
+  ],
+  "why": "1 and 3 make 4, so 4 facts add the parts and 4 take one away.",
+  "say": [
+   "1 model makes 8 facts.",
+   "4 add, 4 subtract.",
+   "1 + 3 = 4.",
+   "4 − 3 = 1."
+  ],
+  "answer": "The 8 facts are 1 + 3 = 4, 3 + 1 = 4, 4 = 1 + 3, 4 = 3 + 1, 4 − 1 = 3, 4 − 3 = 1, 3 = 4 − 1, 1 = 4 − 3."
+ },
+ "exit-0": {
+  "goal": "We find: the subtract facts. The whole is 7. The parts are 2 and 5.",
+  "steps": [
+   "The whole is 7. It goes first.",
+   "Take away 2 from 7: 5 are left.",
+   "Take away 5 from 7: 2 are left.",
+   "So 7 − 2 = 5 and 7 − 5 = 2."
+  ],
+  "why": "2 and 5 make 7, so taking away one part leaves the other.",
+  "say": [
+   "The whole goes first.",
+   "7 − 2 = 5.",
+   "7 − 5 = 2."
+  ],
+  "answer": "7 − 2 = 5 and 7 − 5 = 2."
+ }
+}

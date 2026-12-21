@@ -78,16 +78,16 @@ L = dict(
              notes="ASK: 'What is the same about every shape in this group?' Count the sides of each: 3, 3, 3. Then 4, 4, 4. SAY: 'These shapes are grouped together because they have 3 sides.' Write the labels in the blank boxes. ASK: 'Did color help? No: the colors are mixed.'"),
     ],
     wedo=[
-        dict(prompt="Tiny sorted these. Circle 2 mistakes.",
+        dict(prompt="Rashid sorted these. Circle 2 mistakes.",
              svg=hp(["squares", "pentagons"], [[(SQUARE, "blue"), (THIN, "blue"), (turn(SQUARE, 25), "blue")], [(PENT, "green"), (HEX, "green"), (PENT_IRR, "green")]], write=True),
              a="The rectangle is not a square. The hexagon is not a pentagon.",
-             notes="ASK: 'What mistakes has Tiny made?' Count the sides of every shape before you decide. The thin shape has 4 sides but they are not equal: a rectangle. One green shape has 6 sides: a hexagon. Circle both."),
+             notes="ASK: 'What mistakes has Rashid made?' Count the sides of every shape before you decide. The thin shape has 4 sides but they are not equal: a rectangle. One green shape has 6 sides: a hexagon. Circle both."),
         dict(prompt="Sort: triangle or not a triangle.", svg=sortpic([(TRI, "yellow"), (TRI5, "blue"), (SCALENE, "pink"), (SQUARE, "green"), (TRI_R, "orange")], ["triangle", "not a triangle"]),
              a="triangle: A, C, E · not a triangle: B, D",
              notes="ASK: 'Which shape was hardest to sort? Why?' B looks a bit like a triangle, but count: it has 5 sides. SAY: 'Count, do not guess.'"),
-        dict(prompt="Annie orders them. Fewest sides first.", svg=pics([(HEX, "pink"), (TRI, "blue"), (PENT, "green"), (SQUARE, "yellow")], size=90, per=4, letters=True),
+        dict(prompt="Amna orders them. Fewest sides first.", svg=pics([(HEX, "pink"), (TRI, "blue"), (PENT, "green"), (SQUARE, "yellow")], size=90, per=4, letters=True),
              work=order_boxes(4), a="B (3), D (4), C (5), A (6)",
-             notes="SAY: 'Annie finds the shape with the fewest sides first.' Count each: A 6, B 3, C 5, D 4. Order: B, D, C, A. ASK: 'What if we order by vertices?' (The same order.)"),
+             notes="SAY: 'Amna finds the shape with the fewest sides first.' Count each: A 6, B 3, C 5, D 4. Order: B, D, C, A. ASK: 'What if we order by vertices?' (The same order.)"),
         dict(prompt="Sort: straight sides or curved sides.", svg=sortpic([("circle", "blue"), (SQUARE, "pink"), ("semi", "yellow"), (TRI, "green"), ("oval", "orange")], ["straight", "curved"]),
              a="straight: B, D · curved: A, C, E",
              notes="SAY: 'Run your finger round the edge. Straight sides only, or a curve?' The half circle has a straight side AND a curve, so it goes in curved. ASK: 'Is a circle a polygon?' (No: no straight sides.)"),
@@ -102,7 +102,7 @@ L = dict(
         dict(stars=1, prompt="Write the sorting rule.",
              svg=hp([None, None], [[(SQUARE, "blue"), (turn(SQUARE, 30), "blue"), (SQUARE, "blue")], [("circle", "orange"), ("circle", "orange")]]),
              work=frame(f'{GAP} and {GAP}'), a="squares and circles"),
-        dict(stars=2, prompt="Kay sorted these. Is Kay right? Circle.",
+        dict(stars=2, prompt="Khawla sorted these. Is Khawla right? Circle.",
              svg=hp(["3 sides", "5 sides"], [[(TRI, "pink"), (KITE, "pink"), (TRI_R, "pink")], [(PENT, "green"), (HOUSE, "green")]], write=False),
              work=yes_no() + frame(f'One shape has {BOX} sides.'), a="No. The kite has 4 sides, so it is not in the 3 sides group."),
         dict(stars=2, wide=True, prompt="Order by number of sides. Fewest first.",
@@ -117,7 +117,7 @@ L = dict(
              a="e.g. 3 sides: A, C, E · 4 sides: B, D, F"),
     ],
     exit=[
-        dict(wide=True, prompt="Kay sorted these. Is Kay right? Circle.",
+        dict(wide=True, prompt="Khawla sorted these. Is Khawla right? Circle.",
              svg=hp(["triangles", "hexagons"], [[(TRI, "pink"), (TRI_R, "pink"), (SCALENE, "pink")], [(HEX, "green"), (L_SHAPE, "green"), (C_HEX, "green")]]),
              work=yes_no(), a="Yes. The triangles have 3 sides. The hexagons have 6 sides."),
         dict(wide=True, prompt="Circle the word that names this shape.", svg=pic(TRI_R, 110, "blue", write=False),
@@ -141,10 +141,10 @@ L["guide"] = {
 <h4>Routine</h4><p>See it, touch (count the sides), place it, say the rule.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the shapes and count sides and vertices.</li><li>Sort into given labeled groups first (triangles, squares).</li><li>Read a finished sort: “What is the rule?”</li><li>Choose your own rule and sort.</li><li>Order shapes from fewest to most sides.</li><li>Draw shapes that fit a rule.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A places a shape, partner B says the rule; swap.</p>
-<h4>Watch for</h4><ul><li><b>Mis-grouped irregular shapes (Tiny):</b> “Count the sides of every shape before you group it.”</li><li><b>Judging by look:</b> the 5-sided shape that looks like a triangle.</li><li><b>Curved shapes:</b> a half circle has a curve, so it goes in curved.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Mis-grouped irregular shapes (Rashid):</b> “Count the sides of every shape before you group it.”</li><li><b>Judging by look:</b> the 5-sided shape that looks like a triangle.</li><li><b>Curved shapes:</b> a half circle has a curve, so it goes in curved.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ sort within 2 minutes. Shape tiles and hoops on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: sort by number of sides into two labeled hoops and say the rule. Leave ordering, drawing and “make your own rule” until sorting by one rule is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Kay's triangles and hexagons: correct. Shows: reads a sort by counting sides, not by look.</li><li>The right triangle: a) triangle. Shows: names a shape by counting its sides, not by look.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Khawla's triangles and hexagons: correct. Shows: reads a sort by counting sides, not by look.</li><li>The right triangle: a) triangle. Shows: names a shape by counting its sides, not by look.</li></ul>
 <h4>Show call</h4><p>Two new hoops with blank labels: a square, a kite and a long rectangle in one; two different octagons in the other. “How have these shapes been sorted? Which rule is more useful: color or number of sides? Why?” (4 sides and 8 sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“These shapes are grouped together because ___.” “I put the ___ in this group because ___.”</p><h4>Support</h4><p>Flat shape tiles, two hoops or circles of string, a feely bag.</p>""",
@@ -176,7 +176,7 @@ for p, g in zip(L["ido"], [
         watch="Saying “color” when colors are mixed. Response: “Look again: count the sides.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we find Tiny's 2 mistakes.", point="Check a sort by counting every shape.", say="“What mistakes has Tiny made?”", student="“The rectangle is not a square because its sides are not equal.”",
+    _gd(intro="In this problem we find Rashid's 2 mistakes.", point="Check a sort by counting every shape.", say="“What mistakes has Rashid made?”", student="“The rectangle is not a square because its sides are not equal.”",
         ell="Teach “mistake” = in the wrong group.", tier2="Count each shape's sides and write the number beside it.",
         watch="Missing the thin rectangle. Response: “4 sides, but are they all the same length?”", reveals="Counts every shape, not just the look."),
     _gd(intro="In this problem we sort: triangle or not a triangle.", point="Triangle or not: count the sides, do not guess.", say="“Which shape was hardest to sort? Why?”", student="“B is not a triangle because it has 5 sides.”",
@@ -200,7 +200,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the sorting rule.", point="Read a finished sort: squares and circles.", steps="1. Look at hoop 1. 2. What is the same? 3. Look at hoop 2. 4. Write both rules.", tell="“Look at the shape, not the color.”",
         ell="Word bank: squares, circles, triangles.", tier2="Forced choice: “squares or triangles?”",
         watch="Writing a color. Response: “Is there a rule about the shape?”"),
-    _gd(intro="In this problem we check if Kay is right.", point="★★ Check Kay's sort: one shape is in the wrong group.", steps="1. Count the sides of every shape. 2. Check it matches the label. 3. Find the one that does not.", tell="“Check every shape, even the ones that look right.”",
+    _gd(intro="In this problem we check if Khawla is right.", point="★★ Check Khawla's sort: one shape is in the wrong group.", steps="1. Count the sides of every shape. 2. Check it matches the label. 3. Find the one that does not.", tell="“Check every shape, even the ones that look right.”",
         ell="Frame: “The ___ has ___ sides.”", tier2="Write the count next to each shape.",
         watch="Saying yes without counting. Response: “Count the kite's sides.”"),
     _gd(intro="In this problem we order shapes by the number of sides.", point="★★ Order by sides: a circle has 0 straight sides.", steps="1. Count the sides of each shape. 2. Write the number under it. 3. Order from fewest to most.", tell="“The circle has no straight sides. That is 0.”",
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
         watch="Sorting by color. Response: “Color is one way. Now sort by number of sides.”", reveals="Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we check if Kay is right.", point="Check a sort: triangles have 3 sides, hexagons have 6.", ell="Read the labels aloud.", tier2="Allow counting marks on the shapes.",
+    _gd(intro="In this problem we check if Khawla is right.", point="Check a sort: triangles have 3 sides, hexagons have 6.", ell="Read the labels aloud.", tier2="Allow counting marks on the shapes.",
         watch="Saying no because the hexagons look different. Response tomorrow: count each one.", reveals="Reads a sort by counting sides, not by look."),
     _gd(intro="In this problem we choose the word for a shape. Assessments ask it this way.", point="3 straight sides make a triangle, even when it does not look like the usual one.", ell="Read the 3 words aloud and point.", tier2="Count the sides first: 3 sides is a triangle.",
         watch="Circling trapezoid or square. Response: “Count the sides: 3.”", reveals="Names a shape by counting its sides."),
@@ -284,7 +284,7 @@ SUPPORT = {
     "ido": [S_sort("triangles", "squares", ["triangle", {"name": "square", "rotate": 20}, "isosceles triangle", "square"]),
             S(["Put the tiles of each hoop in 2 piles.", "Count the sides of every tile in pile 1: 3, 3, 3.", "Pile 2: 4, 4, 4."], ["Write the number of sides under each shape.", "What number is the same in each hoop?"],
               "“The rule is what every shape in the group has.”", [SH("triangle", "right triangle", "square", "rectangle", "kite")])],
-    "wedo": [S(["Make Tiny's 2 hoops with tiles.", "Count the sides of every tile.", "Lay a ruler on each side of the thin shape: not equal, a rectangle.", "Find the 6-sided one."],
+    "wedo": [S(["Make Rashid's 2 hoops with tiles.", "Count the sides of every tile.", "Lay a ruler on each side of the thin shape: not equal, a rectangle.", "Find the 6-sided one."],
                ["Write the side count next to each shape.", "Circle the ones that do not match the label."], "“Count every shape. Do not trust the look.”",
                [SH("square", "rectangle", "pentagon", "hexagon")]),
              S_sort("triangle", "not a triangle", ["triangle", IRR("pentagon"), IRR("triangle"), "square", "right triangle"]),
@@ -296,7 +296,7 @@ SUPPORT = {
               S_sort("4 sides", "not 4 sides", ["rectangle", "triangle", "kite", "hexagon", "parallelogram", "circle"]),
               S(["Put the tiles of each hoop in 2 piles.", "What is the same in pile 1? Pile 2?", "Say the rule: squares and circles."], ["Write the side count under each shape.", "Write the rule for each hoop."],
                 "“Look at the shape, not the color.”", [SH("square", {"name": "square", "rotate": 30}, "circle")]),
-              S(["Make Kay's hoops with tiles.", "Count the sides of every tile.", "The kite has 4 sides: it does not fit 3 sides."], ["Write the side count next to each shape.", "Circle the one that does not match."],
+              S(["Make Khawla's hoops with tiles.", "Count the sides of every tile.", "The kite has 4 sides: it does not fit 3 sides."], ["Write the side count next to each shape.", "Circle the one that does not match."],
                 "“Check every shape against the label.”", [SH("triangle", "kite", "right triangle")]),
               S(["Line up the 5 tiles.", "Count the straight sides: the circle has 0.", "Order the number cards 0, 3, 4, 5, 8."], ["Write the count under each shape.", "Order the letters."],
                 "“A circle has no straight sides: 0 is the fewest.”", [SH("pentagon", "parallelogram", "octagon", "triangle", "circle"), {"k": "numcards", "from": 0, "to": 8}]),
@@ -307,7 +307,7 @@ SUPPORT = {
                 [SH({"name": "square", "rotate": 30}, "rectangle", "parallelogram", show=("sides", "angles"))]),
               S(["Spread out the 6 tiles.", "Choose a rule card: 3 sides or 4 sides.", "Sort the tiles into 2 hoops."], ["Write the side count under each shape.", "Write your 2 labels and the letters."],
                 "“Pick a rule about the shape. Every shape fits one hoop.”", [SH("triangle", "square", "right triangle", "rectangle", "kite")])],
-    "exit": [S(["Make Kay's hoops with tiles.", "Count the sides: 3, 3, 3 and 6, 6, 6.", "Every shape fits: yes."], ["Write the side count next to each shape."],
+    "exit": [S(["Make Khawla's hoops with tiles.", "Count the sides: 3, 3, 3 and 6, 6, 6.", "Every shape fits: yes."], ["Write the side count next to each shape."],
                "“The hexagons look different, but they all have 6 sides.”", [SH("triangle", "hexagon", IRR("hexagon"))]),
              S(["Hold a right triangle tile.", "Count the sides: 3.", "3 sides: triangle."], ["Trace it. Number the sides 1 to 3."], "“3 straight sides make a triangle.”", [SH("right triangle", "triangle")])],
 }
@@ -452,7 +452,7 @@ set_nopencil(L, {
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'triangles': ['A', 'D', 'F'], 'pentagons': ['B', 'C', 'E']}, correct_when='Sorts: triangles: A, D, F · pentagons: B, C, E', tool={'k': 'shapes2d', 'shapes': ['triangle', {'name': 'pentagon', 'regular': False}, 'pentagon', {'name': 'triangle', 'regular': False}, {'name': 'pentagon', 'regular': False}, 'isosceles triangle'], 'show': ['sides']}),
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'4 sides': ['A', 'C', 'E'], 'not 4 sides': ['B', 'D', 'F']}, correct_when='Sorts: 4 sides: A, C, E · not 4 sides: B, D, F', tool={'k': 'shapes2d', 'shapes': ['rectangle', 'triangle', 'kite', 'hexagon', 'parallelogram', 'circle'], 'show': ['sides']}),
         dict(mode='say', prompt='Tell me the sorting rule.', frame='I sorted by ___.', correct_when='Says a rule that fits: squares and circles', tool={'k': 'shapes2d', 'shapes': ['square', {'name': 'square', 'rotate': 30}, 'circle'], 'show': ['sides']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The kite has 4 sides, so it is not in the 3 sides group.', tool={'k': 'shapes2d', 'shapes': ['triangle', 'kite', 'right triangle', 'pentagon', {'name': 'pentagon', 'regular': False}], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khawla right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The kite has 4 sides, so it is not in the 3 sides group.', tool={'k': 'shapes2d', 'shapes': ['triangle', 'kite', 'right triangle', 'pentagon', {'name': 'pentagon', 'regular': False}], 'show': ['sides']}),
         dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C', 'D', 'E'], 'answer': 'E', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C', 'D', 'E'], 'answer': 'D', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C', 'D', 'E'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the fourth one.', 'choices': ['A', 'B', 'C', 'D', 'E'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the fifth one.', 'choices': ['A', 'B', 'C', 'D', 'E'], 'answer': 'C', 'card': 'word'}], correct_when='Points to them in order: E (0), D (3), B (4), A (5), C (8)', tool={'k': 'shapes2d', 'shapes': ['pentagon', 'parallelogram', 'octagon', 'triangle', 'circle'], 'show': ['sides']}),
         dict(mode='build', prompt='Use shape cards to show 2 different shapes with 4 sides.', correct_when='Builds it: e.g. a square and a rectangle (each has 4 vertices)', tool={'k': 'shapes2d', 'shapes': ['square', 'rectangle'], 'show': ['sides']}),
         dict(mode='tap', card='word', prompt='Point to all the rectangles.', choices=['A', 'B', 'C', 'D', 'E', 'F'], answers=['A', 'B', 'E'], correct_when='Points to A, B and E (4 straight sides and 4 square corners; a square is a special rectangle; C has no square ...', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 30}, 'rectangle', 'parallelogram', 'triangle', 'rectangle', 'hexagon'], 'show': ['sides', 'angles']}),
@@ -460,6 +460,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['triangle', 'trapezoid', 'square'], answer='triangle', correct_when='Points to or taps triangle: a) triangle (3 sides)', tool={'k': 'shapes2d', 'shapes': ['right triangle'], 'show': ['sides']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kay right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. The triangles have 3 sides. The hexagons have 6 sides.', tool={'k': 'shapes2d', 'shapes': ['triangle', 'right triangle', {'name': 'triangle', 'regular': False}, 'hexagon', {'name': 'hexagon', 'regular': False}, {'name': 'hexagon', 'regular': False}], 'show': ['sides']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khawla right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. The triangles have 3 sides. The hexagons have 6 sides.', tool={'k': 'shapes2d', 'shapes': ['triangle', 'right triangle', {'name': 'triangle', 'regular': False}, 'hexagon', {'name': 'hexagon', 'regular': False}, {'name': 'hexagon', 'regular': False}], 'show': ['sides']}),
     ],
 })

@@ -1,0 +1,141 @@
+{
+ "warm-3": {
+  "goal": "We find: 1/5 of 35.",
+  "steps": [
+   "Draw a bar for 35 in 5 equal parts.",
+   "1/5 is 1 part. Find 35 ÷ 5 = 7.",
+   "So 1/5 of 35 is 7."
+  ],
+  "why": "5 equal parts of 7 make 35.",
+  "say": [
+   "1/5 is 1 part.",
+   "35 ÷ 5 = 7.",
+   "1/5 of 35 is 7."
+  ],
+  "answer": "1/5 of 35 is 7."
+ },
+ "warm-1": {
+  "goal": "We find: 3/10 as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3/10 = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3/10 is 0.3."
+  ],
+  "answer": "3/10 = 0.3."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: 402 − 156 = .",
+  "steps": [
+   "Write 402 over 156, ones under ones.",
+   "Ones: 2 is less than 6, and there are no tens.",
+   "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+   "Now 3 hundreds, 9 tens, 12 ones. 12 − 6 = 6.",
+   "Tens: 9 − 5 = 4. Hundreds: 3 − 1 = 2.",
+   "So 402 − 156 = 246."
+  ],
+  "why": "There are no tens, so we exchange from the next place first. The number keeps its value.",
+  "say": [
+   "No tens? Exchange a hundred first.",
+   "Then exchange 1 ten.",
+   "Take away in each column.",
+   "402 − 156 = 246."
+  ],
+  "answer": "402 − 156 = 246."
+ },
+ "pre-0": {
+  "goal": "We find: 3/8 + 2/8.",
+  "steps": [
+   "Shade 3 eighths and then 2 eighths more on a bar of 8 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 8.",
+   "So 3 + 2 = 5: 3/8 + 2/8 = 5/8."
+  ],
+  "why": "The parts are all eighths. We count them, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I add the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "5/8"
+ },
+ "pre-2": {
+  "goal": "We find: 7/8 − 3/8.",
+  "steps": [
+   "Shade 7 eighths on a bar of 8 equal parts. Cross out 3 eighths.",
+   "The parts are the same size. Subtract the numerators. The denominator stays 8.",
+   "So 7 − 3 = 4: 7/8 − 3/8 = 4/8."
+  ],
+  "why": "The parts are all eighths. We take some away, and the denominator stays 8.",
+  "say": [
+   "Eighths stay eighths.",
+   "I subtract the numerators.",
+   "The denominator stays 8."
+  ],
+  "answer": "4/8"
+ },
+ "pre-1": {
+  "goal": "We find: how many X marks are above 2/4.",
+  "steps": [
+   "Find 2/4 on the number line.",
+   "Touch each X above 2/4 and count.",
+   "So there are 3 X marks above 2/4."
+  ],
+  "why": "We count only the Xs in the stack above that number.",
+  "say": [
+   "Find 2/4 on the line.",
+   "Count the Xs above 2/4.",
+   "There are 3 X marks."
+  ],
+  "answer": "There are 3 X marks above 2/4."
+ },
+ "wedo-2": {
+  "goal": "We find: how many leaves are longer than 4/8 inch.",
+  "steps": [
+   "Each X is 1 leaf.",
+   "Longer than 4/8 inch means the numbers to the right of 4/8: 5/8, 6/8 and 7/8.",
+   "Count the Xs above each one.",
+   "So 1 + 2 + 1 = 4. 4 leaves are longer than 4/8 inch."
+  ],
+  "why": "Longer than 4/8 means every number to the right of 4/8, so we add those stacks.",
+  "say": [
+   "Longer than 4/8 is right of 4/8.",
+   "1 + 2 + 1 = 4.",
+   "4 leaves are longer."
+  ],
+  "answer": "4 leaves are longer than 4/8 inch."
+ },
+ "youdo-0": {
+  "goal": "We find: how many shells are 5/8 inch long.",
+  "steps": [
+   "Each X is 1 shell.",
+   "Find 5/8 on the number line.",
+   "Touch each X above 5/8 and count.",
+   "So there are 3 Xs above 5/8. 3 shells are 5/8 inch long."
+  ],
+  "why": "Each X is 1 shell, so the Xs above 5/8 show how many are 5/8 inch long.",
+  "say": [
+   "Each X is 1 shell.",
+   "Count the Xs above 5/8.",
+   "3 shells are 5/8 inch long."
+  ],
+  "answer": "3 shells are 5/8 inch long."
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "pre-1": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So the next number is 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "In 2s, each number is 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "pre-2": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "ido-1": {
+  "goal": "We find: the total value. Count in 5s.",
+  "steps": [
+   "Each counter is worth 5.",
+   "There are 4 counters.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So the total is 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Each counter is worth 5.",
+   "I count in 5s.",
+   "5, 10, 15, 20.",
+   "The total is 20."
+  ],
+  "answer": "The total value is 20."
+ },
+ "wedo-1": {
+  "goal": "We find: the total value. Count in 2s.",
+  "steps": [
+   "Each counter is worth 2.",
+   "There are 3 counters.",
+   "Count in 2s: 2, 4, 6.",
+   "So the total is 6."
+  ],
+  "why": "3 jumps of 2 land on 6.",
+  "say": [
+   "Each counter is worth 2.",
+   "I count in 2s.",
+   "2, 4, 6.",
+   "The total is 6."
+  ],
+  "answer": "The total value is 6."
+ },
+ "wedo-2": {
+  "goal": "We find: the total value. Count in 10s.",
+  "steps": [
+   "Each counter is worth 10.",
+   "There are 3 counters.",
+   "Count in 10s: 10, 20, 30.",
+   "So the total is 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Each counter is worth 10.",
+   "I count in 10s.",
+   "10, 20, 30.",
+   "The total is 30."
+  ],
+  "answer": "The total value is 30."
+ },
+ "youdo-3": {
+  "goal": "We find: the total value. Count in 2s.",
+  "steps": [
+   "Each counter is worth 2.",
+   "There are 4 counters.",
+   "Count in 2s: 2, 4, 6, 8.",
+   "So the total is 8."
+  ],
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "Each counter is worth 2.",
+   "I count in 2s.",
+   "2, 4, 6, 8.",
+   "The total is 8."
+  ],
+  "answer": "The total value is 8."
+ },
+ "exit-0": {
+  "goal": "We find: the total value. Count in 2s.",
+  "steps": [
+   "Each counter is worth 2.",
+   "There are 5 counters.",
+   "Count in 2s: 2, 4, 6, 8, 10.",
+   "So the total is 10."
+  ],
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "Each counter is worth 2.",
+   "I count in 2s.",
+   "2, 4, 6, 8, 10.",
+   "The total is 10."
+  ],
+  "answer": "The total value is 10."
+ },
+ "youdo-4": {
+  "goal": "We find: the total value. Count in 5s.",
+  "steps": [
+   "Each counter is worth 5.",
+   "There are 3 counters.",
+   "Count in 5s: 5, 10, 15.",
+   "So the total is 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Each counter is worth 5.",
+   "I count in 5s.",
+   "5, 10, 15.",
+   "The total is 15."
+  ],
+  "answer": "The total value is 15."
+ },
+ "warm-1": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 4 straight sides, all the same length.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "The middle shape has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "The square is",
+   "in the middle."
+  ],
+  "answer": "The square is in the middle."
+ },
+ "warm-3": {
+  "goal": "We find: 3 + 2 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
+  ],
+  "answer": "3 + 2 = 5."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ }
+}
