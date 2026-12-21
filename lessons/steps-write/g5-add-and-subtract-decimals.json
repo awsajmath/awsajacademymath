@@ -81,18 +81,18 @@
  "warm-2": {
   "goal": "We find: 3,406 + 2,875.",
   "steps": [
-   "Write 3,406 and 2,875 in a chart, ones under ones.",
-   "Ones: 6 + 5 = 11. Write 1, exchange 10 ones for 1 ten.",
-   "Tens: 0 + 7 + the exchanged 1 = 8.",
-   "Hundreds: 4 + 8 = 12. Write 2, exchange 10 hundreds for 1 thousand.",
-   "Thousands: 3 + 2 + the exchanged 1 = 6.",
+   "Write 3,406 and 2,875 in columns, ones under ones.",
+   "Ones: 6 + 5 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 0 + 7 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 4 + 8 = 12. Write 2. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
    "So 3,406 + 2,875 = 6,281."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "3,406 + 2,875 = 6,281."
   ],
   "answer": "3,406 + 2,875 = 6,281."

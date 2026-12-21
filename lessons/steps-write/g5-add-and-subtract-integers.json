@@ -196,18 +196,18 @@
  "exit-0": {
   "goal": "We find: 46,729 + 28,456.",
   "steps": [
-   "Write 46,729 and 28,456 in columns, ones under ones.",
-   "Ones: 9 + 6 = 15. Exchange 10 ones for 1 ten. Write 5.",
-   "Tens: 2 + 5 + the exchanged 1 = 8.",
-   "Hundreds: 7 + 4 = 11. Exchange 10 hundreds for 1 thousand. Write 1.",
-   "Thousands: 6 + 8 + 1 = 15. Exchange 10 thousands for 1 ten thousand.",
-   "So ten thousands: 4 + 2 + the exchanged 1 = 7. 46,729 + 28,456 = 75,185."
+   "Ones: 9 + 6 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 2 + 5 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 7 + 4 = 11. Write 1. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 6 + 8 + the exchanged 1 = 15. Write 5. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "So 46,729 + 28,456 = 75,185."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "46,729 + 28,456 = 75,185."
   ],
   "answer": "46,729 + 28,456 = 75,185.",
@@ -216,18 +216,18 @@
  "wedo-1": {
   "goal": "We find: 245,872 + 136,519.",
   "steps": [
-   "Ones: 2 + 9 = 11. Exchange 10 ones for 1 ten. Write 1.",
-   "Tens: 7 + 1 + the exchanged 1 = 9.",
-   "Hundreds: 8 + 5 = 13. Exchange 10 hundreds for 1 thousand. Write 3.",
-   "Thousands: 5 + 6 + 1 = 12. Exchange 10 thousands for 1 ten thousand.",
-   "Ten thousands: 4 + 3 + the exchanged 1 = 8.",
-   "So hundred thousands: 2 + 1 = 3. 245,872 + 136,519 = 382,391."
+   "Ones: 2 + 9 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 7 + 1 + the exchanged 1 = 9. Write 9.",
+   "Hundreds: 8 + 5 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 5 + 6 + the exchanged 1 = 12. Write 2. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 4 + 3 + the exchanged 1 = 8. Write 8. Hundred thousands: 2 + 1 = 3. Write 3.",
+   "So 245,872 + 136,519 = 382,391."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "245,872 + 136,519 = 382,391."
   ],
   "answer": "245,872 + 136,519 = 382,391."
@@ -235,20 +235,39 @@
  "youdo-0": {
   "goal": "We find: 8,113 + 3,926.",
   "steps": [
-   "Write 8,113 and 3,926 in columns, ones under ones.",
-   "Ones: 3 + 6 = 9.",
-   "Tens: 1 + 2 = 3.",
-   "Hundreds: 1 + 9 = 10. Exchange 10 hundreds for 1 thousand. Write 0.",
-   "Thousands: 8 + 3 + 1 = 12. Exchange 10 thousands for 1 ten thousand.",
+   "Ones: 3 + 6 = 9. Write 9.",
+   "Tens: 1 + 2 = 3. Write 3.",
+   "Hundreds: 1 + 9 = 10. Write 0. Exchange 10 hundreds for 1 thousand: a small 1 under the thousands.",
+   "Thousands: 8 + 3 + the exchanged 1 = 12. Write 2. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: only the exchanged 1. Write 1.",
    "So 8,113 + 3,926 = 12,039."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "8,113 + 3,926 = 12,039."
   ],
   "answer": "8,113 + 3,926 = 12,039."
+ },
+ "youdo-4": {
+  "goal": "We find: 1,245,630 + 368,452.",
+  "steps": [
+   "Ones: 0 + 2 = 2. Write 2. Tens: 3 + 5 = 8. Write 8.",
+   "Hundreds: 6 + 4 = 10. Write 0. Exchange 10 hundreds for 1 thousand: a small 1 under the thousands.",
+   "Thousands: 5 + 8 + the exchanged 1 = 14. Write 4. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 4 + 6 + the exchanged 1 = 11. Write 1. Exchange 10 ten thousands for 1 hundred thousand.",
+   "Hundred thousands: 2 + 3 + the exchanged 1 = 6. Write 6. Millions: only 1,245,630 has a digit. Write 1.",
+   "So 1,245,630 + 368,452 = 1,614,082."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "1,245,630 + 368,452 = 1,614,082."
+  ],
+  "answer": "1,245,630 + 368,452 = 1,614,082."
  }
 }

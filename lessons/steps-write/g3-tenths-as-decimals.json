@@ -352,16 +352,17 @@
   "goal": "We find: 2,346 + 1,528.",
   "steps": [
    "Write 2,346 and 1,528 in columns, ones under ones.",
-   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
-   "Tens: 4 + 2 + the exchanged 1 = 7.",
-   "Hundreds: 3 + 5 = 8.",
-   "So thousands: 2 + 1 = 3. 2,346 + 1,528 = 3,874."
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "Hundreds: 3 + 5 = 8. Write 8.",
+   "Thousands: 2 + 1 = 3. Write 3.",
+   "So 2,346 + 1,528 = 3,874."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "2,346 + 1,528 = 3,874."
   ],
   "answer": "2,346 + 1,528 = 3,874."

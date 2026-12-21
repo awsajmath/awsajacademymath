@@ -66,15 +66,16 @@
   "goal": "We find: 456 + 238.",
   "steps": [
    "Write 456 and 238 in columns, ones under ones.",
-   "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten. Write 4.",
-   "Tens: 5 + 3 + the exchanged 1 = 9.",
-   "So hundreds: 4 + 2 = 6. 456 + 238 = 694."
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 3 + the exchanged 1 = 9. Write 9.",
+   "Hundreds: 4 + 2 = 6. Write 6.",
+   "So 456 + 238 = 694."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "456 + 238 = 694."
   ],
   "answer": "456 + 238 = 694."

@@ -308,17 +308,17 @@
  "warm-2": {
   "goal": "We find: 456 + 278.",
   "steps": [
-   "Write 456 and 278 in a chart, ones under ones.",
-   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
-   "Tens: 5 + 7 + the exchanged 1 = 13. Write 3, exchange 1 hundred.",
-   "Hundreds: 4 + 2 + the exchanged 1 = 7.",
+   "Write 456 and 278 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 7 + the exchanged 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 2 + the exchanged 1 = 7. Write 7.",
    "So 456 + 278 = 734."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "456 + 278 = 734."
   ],
   "answer": "456 + 278 = 734."

@@ -84,17 +84,17 @@
  "warm-3": {
   "goal": "We find: 246 + 178.",
   "steps": [
-   "Write 246 and 178 in a chart, ones under ones.",
-   "Ones: 6 + 8 = 14. Write 4, exchange 10 ones for 1 ten.",
-   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2, exchange 1 hundred.",
-   "Hundreds: 2 + 1 + the exchanged 1 = 4.",
+   "Write 246 and 178 in columns, ones under ones.",
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 1 + the exchanged 1 = 4. Write 4.",
    "So 246 + 178 = 424."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "246 + 178 = 424."
   ],
   "answer": "246 + 178 = 424."

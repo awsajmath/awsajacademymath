@@ -66,16 +66,15 @@
  "exit-0": {
   "goal": "We find: the simplest sentence for 6 red and 3 yellow.",
   "steps": [
-   "Draw a ratio table: 6 red, 3 yellow.",
-   "6 and 3 can both be divided by 3. ÷ 3.",
-   "Red: 6 ÷ 3 = 2. Yellow: 3 ÷ 3 = 1.",
-   "So for every 2 red, there is 1 yellow."
+   "Draw the 6 red and 3 yellow in a row.",
+   "6 and 3 can both be divided by 3. Ring 3 equal groups.",
+   "Look at 1 group. Count the red and the yellow.",
+   "So 6 ÷ 3 = 2 and 3 ÷ 3 = 1: for every 2 red, there is 1 yellow."
   ],
-  "why": "We divide both numbers by the same number, so the ratio stays the same.",
+  "why": "6 and 3 make 3 equal groups of 2 red and 1 yellow.",
   "say": [
-   "Divide both by 3.",
-   "6 ÷ 3 = 2.",
-   "3 ÷ 3 = 1.",
+   "Ring 3 equal groups.",
+   "Look at 1 group.",
    "2 red, 1 yellow."
   ],
   "answer": "For every 2 red, there is 1 yellow.",
@@ -85,31 +84,29 @@
   "goal": "We find: 2 sentences for 4 apples and 2 pears.",
   "steps": [
    "Draw 4 apples and 2 pears in 2 rows.",
-   "Apples first: for every 4 apples, there are 2 pears.",
-   "Pears first: for every 2 pears, there are 4 apples.",
-   "So the ratio can be said 2 ways."
+   "Sentence 1: the apples first.",
+   "Sentence 2: the pears first.",
+   "So for every 4 apples, there are 2 pears. For every 2 pears, there are 4 apples."
   ],
-  "why": "The order of the words tells which number comes first.",
+  "why": "The same things can be said in either order.",
   "say": [
    "4 apples, 2 pears.",
-   "Say apples first.",
-   "Then say pears first."
+   "Apples first, then pears first."
   ],
   "answer": "For every 4 apples, there are 2 pears. For every 2 pears, there are 4 apples."
  },
  "ido-2": {
   "goal": "We find: the simplest sentence for 12 squares and 6 circles.",
   "steps": [
-   "Draw a ratio table: 12 squares, 6 circles.",
-   "Divide both by 6. ÷ 6.",
-   "Squares: 12 ÷ 6 = 2. Circles: 6 ÷ 6 = 1.",
-   "So for every 2 squares, there is 1 circle."
+   "Draw the 12 squares and 6 circles in a row.",
+   "Divide both by 6. Ring 6 equal groups.",
+   "Look at 1 group. Count the squares and the circles.",
+   "So 12 ÷ 6 = 2 and 6 ÷ 6 = 1: for every 2 squares, there is 1 circle."
   ],
   "why": "12 and 6 make 6 equal groups of 2 squares and 1 circle.",
   "say": [
-   "Divide both by 6.",
-   "12 ÷ 6 = 2.",
-   "6 ÷ 6 = 1.",
+   "Ring 6 equal groups.",
+   "Look at 1 group.",
    "2 squares, 1 circle."
   ],
   "answer": "For every 2 squares, there is 1 circle."
@@ -117,18 +114,18 @@
  "youdo-6": {
   "goal": "We find: the red cubes for 12 green cubes.",
   "steps": [
-   "Draw a ratio table: 1 red cube, 3 green cubes.",
-   "Write 12 under the green cubes. 12 ÷ 3 = 4 groups. × 4.",
-   "Each group has 1 red cube: 1 × 4 = 4.",
-   "So there are 4 red cubes."
+   "Ratio table: 1 red cube, 3 green cubes.",
+   "12 green cubes: how many groups of 3?",
+   "Each group has 1 red cube.",
+   "So 12 ÷ 3 = 4 groups: there are 4 red cubes."
   ],
-  "why": "Each group has 1 red and 3 green, so 12 green make 4 groups.",
+  "why": "Each group of 3 green cubes has 1 red cube.",
   "say": [
-   "Each group: 1 red, 3 green.",
-   "12 ÷ 3 = 4 groups.",
+   "1 red for 3 green.",
+   "12 green is 4 groups.",
    "4 red cubes."
   ],
-  "answer": "4 red cubes (12 ÷ 3 = 4 groups)"
+  "answer": "4 red cubes"
  },
  "pre-0": {
   "goal": "We find: how many times as many 12 is as 4.",
@@ -144,5 +141,22 @@
    "12 is 3 times as many."
   ],
   "answer": "12 is 3 times as many as 4."
+ },
+ "exit-1": {
+  "goal": "We find: the red cubes for 12 green cubes.",
+  "steps": [
+   "Ratio table: 1 red cube, 3 green cubes.",
+   "12 green cubes: how many groups of 3?",
+   "Each group has 1 red cube.",
+   "So 12 ÷ 3 = 4 groups: there are 4 red cubes."
+  ],
+  "why": "Each group of 3 green cubes has 1 red cube.",
+  "say": [
+   "1 red for 3 green.",
+   "12 green is 4 groups.",
+   "4 red cubes."
+  ],
+  "answer": "For every 1 red cube, there are 3 green cubes. There are 4 red cubes.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  }
 }

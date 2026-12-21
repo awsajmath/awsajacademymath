@@ -137,15 +137,15 @@
  "warm-1": {
   "goal": "We find: the blue beads for 3 red beads.",
   "steps": [
-   "Draw a ratio table: 1 red bead, 4 blue beads.",
-   "Put 3 under the red beads. 3 is 3 groups of 1: × 3.",
-   "Do the same to the blue beads: 4 × 3 = 12.",
-   "So there are 12 blue beads."
+   "Ratio table: 1 red bead, 4 blue beads.",
+   "3 red beads make 3 groups. Write × 3.",
+   "Do the same to the blue beads: × 3.",
+   "So there are 4 × 3 = 12 blue beads."
   ],
-  "why": "Each red bead comes with 4 blue beads, so 3 red beads come with 3 groups of 4.",
+  "why": "Each group keeps the same ratio. Both rows change in the same way.",
   "say": [
-   "1 red, 4 blue.",
-   "3 groups of 4.",
+   "For every 1 red, 4 blue.",
+   "3 red is 3 groups.",
    "12 blue beads."
   ],
   "answer": "12 blue beads"

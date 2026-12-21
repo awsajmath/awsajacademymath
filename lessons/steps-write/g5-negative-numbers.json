@@ -52,16 +52,17 @@
   "goal": "We find: 2,450 + 380.",
   "steps": [
    "Write 2,450 and 380 in columns, ones under ones.",
-   "Ones: 0 + 0 = 0.",
-   "Tens: 5 + 8 = 13. Exchange 10 tens for 1 hundred. Write 3.",
-   "Hundreds: 4 + 3 + the exchanged 1 = 8.",
-   "So thousands: 2, and 380 has none. 2,450 + 380 = 2,830."
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 5 + 8 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Thousands: only 2,450 has a digit. Write 2.",
+   "So 2,450 + 380 = 2,830."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "2,450 + 380 = 2,830."
   ],
   "answer": "2,450 + 380 = 2,830."

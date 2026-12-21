@@ -116,16 +116,17 @@
   "goal": "We find: 4,508 + 2,795.",
   "steps": [
    "Write 4,508 and 2,795 in columns, ones under ones.",
-   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 0 + 9 + 1 = 10. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 5 + 7 + 1 = 13. Exchange 10 hundreds for 1 thousand.",
-   "So thousands: 4 + 2 + the exchanged 1 = 7. 4,508 + 2,795 = 7,303."
+   "Ones: 8 + 5 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 0 + 9 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 7 + the exchanged 1 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 2 + the exchanged 1 = 7. Write 7.",
+   "So 4,508 + 2,795 = 7,303."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "3 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,508 + 2,795 = 7,303."
   ],
   "answer": "4,508 + 2,795 = 7,303."
