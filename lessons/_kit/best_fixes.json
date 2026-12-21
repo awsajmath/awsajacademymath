@@ -38951,6 +38951,71 @@
     "Position word from the problem: under."
    ],
    "ctx": "uot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>"
+  },
+  {
+   "q": "tangram-21dec ido-1",
+   "old": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "trapezoid",
+      "triangle"
+     ],
+     "outline": "triangle",
+     "big": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "trapezoid",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    }
+   ],
+   "new": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "trapezoid",
+      "triangle"
+     ],
+     "outline": "triangle",
+     "big": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "trapezoid",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "triangle",
+     "ask": "pieces",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides and turns the pieces in, then counts them"
+   ]
   }
  ],
  "k-describe-position-left-and-right": [
@@ -43155,6 +43220,917 @@
    ],
    "why": [
     "add the Symmetry tool (built 19 Dec): Show me copies the given half square by square, counting from the line."
+   ]
+  }
+ ],
+ "pk-decompose-shapes": [
+  {
+   "q": "tangram-21dec check-6",
+   "old": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "square"
+    }
+   ],
+   "new": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "square",
+     "ask": "pieces",
+     "pieces": [
+      "large triangle",
+      "large triangle"
+     ],
+     "move": [
+      "slide"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides and turns the pieces in, then counts them"
+   ]
+  },
+  {
+   "q": "tangram-21dec ido-2",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "tangram",
+     "target": "triangle",
+     "ask": "shape",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me joins the 2 small triangles short side to short side and counts 3 sides"
+   ]
+  },
+  {
+   "q": "tangram-21dec wedo-1",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "parallelogram"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "parallelogram"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "parallelogram",
+     "ask": "sides",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "turn",
+      "slide"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me turns one triangle to make a new shape with 4 sides"
+   ]
+  },
+  {
+   "q": "tangram-21dec youdo-3",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "triangle",
+     "ask": "shape",
+     "pieces": [
+      "small triangle",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    },
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me joins the 2 small triangles short side to short side and counts 3 sides"
+   ]
+  },
+  {
+   "q": "tangram-21dec exit-1",
+   "old": [
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "right triangle",
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "outline": "triangle"
+    }
+   ],
+   "new": [
+    {
+     "k": "paperfold",
+     "shape": "rectangle",
+     "folds": [
+      "diagonal"
+     ],
+     "cut": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "right triangle",
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    },
+    {
+     "k": "tangram",
+     "target": "rectangle",
+     "ask": "cut",
+     "move": [
+      "slide"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me cuts the rectangle on the line into 2 triangles"
+   ]
+  }
+ ],
+ "pk-manipulate-shapes": [
+  {
+   "q": "tangram-21dec ido-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "house",
+     "ask": "moves",
+     "pieces": [
+      "square",
+      "small triangle"
+     ],
+     "move": [
+      "slide",
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ]
+  },
+  {
+   "q": "tangram-21dec ido-2",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "shape": "parallelogram"
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "boat",
+     "ask": "moves",
+     "pieces": [
+      "medium triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "flip"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "shape": "parallelogram"
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ]
+  },
+  {
+   "q": "tangram-21dec wedo-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "square",
+     "ask": "moves",
+     "pieces": [
+      "large triangle",
+      "large triangle"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“I turned it so the square corner fits.”</p></details>"
+  },
+  {
+   "q": "tangram-21dec wedo-2",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "right triangle",
+      "circle"
+     ]
+    },
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 1
+      }
+     ],
+     "mode": "missing",
+     "diff": {
+      "shape": "triangle",
+      "kind": "missing"
+     }
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "square",
+      "small triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "right triangle",
+      "circle"
+     ]
+    },
+    {
+     "k": "shapepicture",
+     "picture": [
+      {
+       "name": "triangle",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "name": "square",
+       "x": 0,
+       "y": 1
+      }
+     ],
+     "mode": "missing",
+     "diff": {
+      "shape": "triangle",
+      "kind": "missing"
+     }
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ]
+  },
+  {
+   "q": "tangram-21dec wedo-4",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "triangle"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "square",
+      "parallelogram"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "picture",
+     "ask": "free",
+     "pieces": [
+      "parallelogram",
+      "medium triangle",
+      "small triangle",
+      "square"
+     ],
+     "move": [
+      "slide",
+      "turn",
+      "flip"
+     ]
+    },
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "triangle"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "square",
+      "parallelogram"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me makes a boat with 4 pieces (flip, turn, slide); Try it is free"
+   ]
+  },
+  {
+   "q": "tangram-21dec youdo-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "square",
+      "small triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ],
+   "ctx": "</div><h5>Teacher words</h5><p>“I turn the triangle to make it fit.”</p></details>"
+  },
+  {
+   "q": "tangram-21dec exit-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "square",
+      "small triangle",
+      "parallelogram"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle",
+      "right triangle"
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ]
+  },
+  {
+   "q": "tangram-21dec extra-1",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "space",
+     "ask": "fit",
+     "pieces": [
+      "parallelogram",
+      "square",
+      "small triangle"
+     ],
+     "move": [
+      "flip"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "parallelogram"
+     ]
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me counts the sides of the space and turns (or flips) the piece that fits"
+   ]
+  }
+ ],
+ "pk-rotate-shapes": [
+  {
+   "q": "tangram-21dec wedo-2",
+   "old": [
+    {
+     "k": "tangram"
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "new": [
+    {
+     "k": "tangram",
+     "target": "sail",
+     "ask": "moves",
+     "pieces": [
+      "medium triangle"
+     ],
+     "move": [
+      "turn"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "right triangle",
+       "rotate": 180
+      }
+     ]
+    },
+    {
+     "k": "turns",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "why": [
+    "the Tangram tool (built 21 Dec): Show me slides, turns or flips each piece into the outline, one at a time"
    ]
   }
  ]

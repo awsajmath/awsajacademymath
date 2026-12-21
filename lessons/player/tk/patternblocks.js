@@ -1,4 +1,5 @@
-/* Kit tool: patternblocks (Pattern blocks; key tangram = the same tool with the 7 tangram pieces). Set-up keys as before:
+/* Kit tool: patternblocks (Pattern blocks; set "tangram" = the same tool with the 7 tangram pieces; the key tangram opens the
+   Tangram tool now, tk/tangram.js, tools audit 18 Dec). Set-up keys as before:
    { k: 'patternblocks', pieces: ['triangle', 'square'] (or { k, rot }), set: 'blocks' | 'tangram', outline: 'hexagon' |
    'triangle' | 'square' | 'rectangle' (a shape to fill), big: true (a bigger outline), hideCount: true (how many blocks is ?) }.
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Drag a block from the tray onto the mat; drag a block to move it
@@ -29,7 +30,7 @@
   const many = (n, w) => `${n} ${n === 1 ? w : /s$/.test(w) ? w + 'es' : w + 's'}`;
   const OUTS = [['', 'None'], ['hexagon', 'Hexagon'], ['triangle', 'Big triangle'], ['square', 'Square'], ['rectangle', 'Rectangle']];
   const def = {
-    key: 'patternblocks', aliases: ['tangram'], title: 'Pattern blocks', icon: '⬢', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-patternblocks',
+    key: 'patternblocks', title: 'Pattern blocks', icon: '⬢', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-patternblocks',
     winW: (ctx, AW) => Math.min(AW * 0.6, 880),
     init(cfg, ctx) {
       const s = { set: cfg.set === 'tangram' || (ctx.key === 'tangram' && cfg.set !== 'blocks') ? 'tangram' : 'blocks', outline: ['hexagon', 'triangle', 'square', 'rectangle'].includes(cfg.outline) ? cfg.outline : '', big: !!cfg.big, pc: [], nid: 0, cnt: 0, rev: cfg.hideCount ? {} : { n: true } };
