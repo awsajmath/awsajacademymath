@@ -1,19 +1,19 @@
 {
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "counts": {
-  "quizzes": 765,
-  "questions": 3605,
-  "week": 2418,
-  "as_is": 2849,
-  "same_question": 565,
-  "new_problem": 2988,
+  "quizzes": 762,
+  "questions": 3587,
+  "week": 2406,
+  "as_is": 2834,
+  "same_question": 564,
+  "new_problem": 2971,
   "gate_fail": 0,
-  "gate_warn": 4414,
+  "gate_warn": 4398,
   "layout_fail": 0,
-  "layout_warn": 1247,
-  "review": 1187,
-  "numbers": 756,
+  "layout_warn": 1225,
+  "review": 1181,
+  "numbers": 753,
   "same_problem": 52
  },
  "quizzes": [
@@ -6961,12 +6961,10 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w07.items",
-   "questions": 5,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g1-add-and-subtract-10s",
-    "g1-add-two-2-digit-numbers-not-across-a-10",
-    "g1-add-two-2-digit-numbers-across-a-10"
+    "g1-add-and-subtract-10s"
    ],
    "ccss": [
     "1.NBT.B.2",
@@ -6978,42 +6976,6 @@
    "gate": {
     "fail": 0,
     "warn": 5,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G1",
-   "pacing": "standard",
-   "strand": null,
-   "week": 8,
-   "title": "Week 8 quiz",
-   "subtitle": "Addition and subtraction",
-   "files": {
-    "paper": "lessons/tests/quiz-g1-standard/w08.pdf",
-    "key": "lessons/tests/quiz-g1-standard/w08-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g1-standard/w08.html",
-    "key_html": "lessons/tests/quiz-g1-standard/w08-key.html",
-    "items": "lessons/tests/quiz-g1-standard/items.json"
-   },
-   "path": "versions.standard.forms.w08.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g1-mixed-addition-and-subtraction"
-   ],
-   "ccss": [
-    "1.NBT.B.3",
-    "1.NBT.C.4",
-    "1.OA.A.1",
-    "1.OA.C.6"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -7047,7 +7009,7 @@
     "1.G.A.1",
     "1.NBT.A.1",
     "1.NBT.C.4",
-    "1.OA.A.1"
+    "1.NBT.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -7085,7 +7047,7 @@
    "ccss": [
     "1.G.A.1",
     "1.NBT.C.4",
-    "1.OA.A.1",
+    "1.NBT.C.6",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
@@ -7161,7 +7123,7 @@
     "1.G.A.1",
     "1.G.A.3",
     "1.NBT.C.4",
-    "1.OA.A.1"
+    "1.NBT.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -7801,13 +7763,11 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w07.items",
-   "questions": 6,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g1-10-more-10-less",
-    "g1-add-and-subtract-10s",
-    "g1-add-two-2-digit-numbers-not-across-a-10",
-    "g1-add-two-2-digit-numbers-across-a-10"
+    "g1-add-and-subtract-10s"
    ],
    "ccss": [
     "1.NBT.A.1",
@@ -7830,7 +7790,7 @@
    "strand": null,
    "week": 8,
    "title": "Week 8 quiz",
-   "subtitle": "Addition and subtraction · Geometry",
+   "subtitle": "Geometry",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w08.pdf",
     "key": "lessons/tests/quiz-g1-priority/w08-key.pdf"
@@ -7841,17 +7801,15 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w08.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g1-mixed-addition-and-subtraction",
     "g1-count-sides-on-2d-shapes"
    ],
    "ccss": [
     "1.G.A.1",
     "1.NBT.A.1",
     "1.NBT.C.4",
-    "1.OA.A.1",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
@@ -7888,9 +7846,7 @@
    ],
    "ccss": [
     "1.G.A.1",
-    "1.NBT.A.1",
-    "1.NBT.C.4",
-    "1.OA.A.1"
+    "1.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -7929,7 +7885,6 @@
     "1.G.A.1",
     "1.G.A.2",
     "1.NBT.C.4",
-    "1.OA.A.1",
     "1.OA.C.6"
    ],
    "merged_weeks": [],
@@ -7965,10 +7920,9 @@
     "g1-recognise-a-half"
    ],
    "ccss": [
+    "1.G.A.1",
     "1.G.A.2",
-    "1.G.A.3",
-    "1.NBT.C.4",
-    "1.OA.A.1"
+    "1.G.A.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -8579,46 +8533,8 @@
    "grade": "G1",
    "pacing": "essential",
    "strand": null,
-   "week": 6,
-   "title": "Week 6 quiz",
-   "subtitle": "Addition and subtraction",
-   "files": {
-    "paper": "lessons/tests/quiz-g1-essential/w06.pdf",
-    "key": "lessons/tests/quiz-g1-essential/w06-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g1-essential/w06.html",
-    "key_html": "lessons/tests/quiz-g1-essential/w06-key.html",
-    "items": "lessons/tests/quiz-g1-essential/items.json"
-   },
-   "path": "versions.essential.forms.w06.items",
-   "questions": 5,
-   "review": 2,
-   "lessons": [
-    "g1-add-two-2-digit-numbers-not-across-a-10",
-    "g1-add-two-2-digit-numbers-across-a-10",
-    "g1-mixed-addition-and-subtraction"
-   ],
-   "ccss": [
-    "1.NBT.B.2",
-    "1.NBT.B.3",
-    "1.NBT.C.4",
-    "1.OA.A.1"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G1",
-   "pacing": "essential",
-   "strand": null,
    "week": 7,
-   "title": "Week 7 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Geometry",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w07.pdf",
@@ -8640,7 +8556,7 @@
     "1.G.A.1",
     "1.NBT.A.1",
     "1.NBT.C.4",
-    "1.OA.A.1"
+    "1.NBT.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -8655,7 +8571,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 8,
-   "title": "Week 8 quiz",
+   "title": "Week 7 quiz",
    "subtitle": "Geometry",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w08.pdf",
@@ -8675,12 +8591,13 @@
    "ccss": [
     "1.G.A.1",
     "1.NBT.B.2",
-    "1.NBT.C.4"
+    "1.NBT.C.4",
+    "1.NBT.C.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -8747,7 +8664,7 @@
     "1.G.A.1",
     "1.G.A.2",
     "1.NBT.C.4",
-    "1.OA.A.1"
+    "1.NBT.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9186,7 +9103,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -12861,13 +12778,11 @@
     "items": "lessons/tests/quiz-g3-standard/items.json"
    },
    "path": "versions.standard.forms.w10.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g3-multiply-and-divide-by-7",
     "g3-7-times-table-and-division-facts",
-    "g3-11-times-table-and-division-facts",
-    "g3-12-times-table-and-division-facts",
     "g3-multiply-three-numbers"
    ],
    "ccss": [
@@ -12952,7 +12867,6 @@
     "3.OA.A.3",
     "3.OA.A.4",
     "3.OA.B.5",
-    "3.OA.B.6",
     "3.OA.C.7",
     "3.OA.D.8"
    ],
@@ -13025,7 +12939,7 @@
    ],
    "ccss": [
     "3.OA.A.4",
-    "3.OA.B.6",
+    "3.OA.B.5",
     "3.OA.C.7",
     "3.OA.D.8",
     "3.OA.D.9"
@@ -13308,7 +13222,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -13347,7 +13261,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -13495,7 +13409,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -14003,12 +13917,10 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w10.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-7-times-table-and-division-facts",
-    "g3-11-times-table-and-division-facts",
-    "g3-12-times-table-and-division-facts"
+    "g3-7-times-table-and-division-facts"
    ],
    "ccss": [
     "3.OA.A.3",
@@ -15137,44 +15049,8 @@
    "grade": "G3",
    "pacing": "essential",
    "strand": null,
-   "week": 11,
-   "title": "Week 7 quiz",
-   "subtitle": "Multiplication and division",
-   "files": {
-    "paper": "lessons/tests/quiz-g3-essential/w11.pdf",
-    "key": "lessons/tests/quiz-g3-essential/w11-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g3-essential/w11.html",
-    "key_html": "lessons/tests/quiz-g3-essential/w11-key.html",
-    "items": "lessons/tests/quiz-g3-essential/items.json"
-   },
-   "path": "versions.essential.forms.w11.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g3-11-times-table-and-division-facts",
-    "g3-12-times-table-and-division-facts"
-   ],
-   "ccss": [
-    "3.OA.A.3",
-    "3.OA.B.6",
-    "3.OA.C.7"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G3",
-   "pacing": "essential",
-   "strand": null,
    "week": 12,
-   "title": "Week 8 quiz",
+   "title": "Week 7 quiz",
    "subtitle": "Multiplication and division",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w12.pdf",
@@ -15209,7 +15085,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 13,
-   "title": "Week 9 quiz",
+   "title": "Week 8 quiz",
    "subtitle": "Multiplication and division",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w13.pdf",
@@ -15246,7 +15122,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 14,
-   "title": "Week 10 quiz",
+   "title": "Week 9 quiz",
    "subtitle": "Measurement",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w14.pdf",
@@ -15282,7 +15158,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 15,
-   "title": "Week 11 quiz",
+   "title": "Week 10 quiz",
    "subtitle": "Operations and algebra",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w15.pdf",
@@ -15301,7 +15177,7 @@
     "g3-find-the-rule-in-an-input-output-table"
    ],
    "ccss": [
-    "3.OA.B.6",
+    "3.OA.B.5",
     "3.OA.C.7",
     "3.OA.D.8",
     "3.OA.D.9"

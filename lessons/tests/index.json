@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -2812,9 +2812,6 @@
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
-       "G1_Add_two_2digit_not_across_10",
-       "G1_Add_two_2digit_across_10",
-       "G1_Mixed_addition_and_subtraction",
        "G1_Bonds_to_10",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Related_facts",
@@ -2831,7 +2828,7 @@
         "paper": "g1-addition-and-subtraction/standard-pre.pdf",
         "key": "g1-addition-and-subtraction/standard-pre-key.pdf",
         "items": 10,
-        "pages": 7
+        "pages": 6
        },
        "post": {
         "paper": "g1-addition-and-subtraction/standard-post.pdf",
@@ -2849,9 +2846,6 @@
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
-       "G1_Add_two_2digit_not_across_10",
-       "G1_Add_two_2digit_across_10",
-       "G1_Mixed_addition_and_subtraction",
        "G1_Bonds_to_10",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Related_facts",
@@ -2868,7 +2862,7 @@
         "paper": "g1-addition-and-subtraction/priority-pre.pdf",
         "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
         "items": 10,
-        "pages": 7
+        "pages": 6
        },
        "post": {
         "paper": "g1-addition-and-subtraction/priority-post.pdf",
@@ -2885,9 +2879,6 @@
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
-       "G1_Add_two_2digit_not_across_10",
-       "G1_Add_two_2digit_across_10",
-       "G1_Mixed_addition_and_subtraction",
        "G1_Bonds_to_10",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Add_and_subtract_1s",
@@ -4515,8 +4506,6 @@
        "G3_The_3_6_and_9_times_tables",
        "G3_Multiply_and_divide_by_7",
        "G3_7_times_table_and_division_facts",
-       "G3_11_times_table_and_division_facts",
-       "G3_12_times_table_and_division_facts",
        "G3_Multiply_three_numbers"
       ],
       "files": {
@@ -4544,9 +4533,7 @@
        "G3_9_times_table_and_division_facts",
        "G3_The_3_6_and_9_times_tables",
        "G3_Multiply_and_divide_by_7",
-       "G3_7_times_table_and_division_facts",
-       "G3_11_times_table_and_division_facts",
-       "G3_12_times_table_and_division_facts"
+       "G3_7_times_table_and_division_facts"
       ],
       "files": {
        "pre": {
@@ -4564,7 +4551,7 @@
       }
      },
      "essential": {
-      "test_week": "W11",
+      "test_week": "W10",
       "lessons": [
        "G3_Multiples_of_3",
        "G3_Multiply_and_divide_by_6",
@@ -4572,21 +4559,19 @@
        "G3_Multiply_and_divide_by_9",
        "G3_9_times_table_and_division_facts",
        "G3_Multiply_and_divide_by_7",
-       "G3_7_times_table_and_division_facts",
-       "G3_11_times_table_and_division_facts",
-       "G3_12_times_table_and_division_facts"
+       "G3_7_times_table_and_division_facts"
       ],
       "files": {
        "pre": {
         "paper": "g3-multiplication-and-division-a/essential-pre.pdf",
         "key": "g3-multiplication-and-division-a/essential-pre-key.pdf",
-        "items": 8,
-        "pages": 5
+        "items": 7,
+        "pages": 4
        },
        "post": {
         "paper": "g3-multiplication-and-division-a/essential-post.pdf",
         "key": "g3-multiplication-and-division-a/essential-post-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 2
        }
       }

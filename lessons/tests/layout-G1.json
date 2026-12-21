@@ -1,6 +1,6 @@
 {
  "G1.OA.1 standard-pre": {
-  "pages": 7,
+  "pages": 6,
   "fail": 0,
   "warn": 3,
   "findings": []
@@ -12,7 +12,7 @@
   "findings": []
  },
  "G1.OA.1 priority-pre": {
-  "pages": 7,
+  "pages": 6,
   "fail": 0,
   "warn": 3,
   "findings": []
