@@ -118,7 +118,7 @@
    "1 ten and 8 ones. Write the ten first, then the ones.",
    "So the number is 18."
   ],
-  "why": "1 full ten frame is 10, and 8 more make 18.",
+  "why": "A full ten frame is 10. 10 and 8 more make 18.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",
@@ -268,7 +268,7 @@
    "1 ten and 7 ones. Write the ten first, then the ones.",
    "So the number is 17."
   ],
-  "why": "1 full ten frame is 10, and 7 more make 17.",
+  "why": "A full ten frame is 10. 10 and 7 more make 17.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",
@@ -331,16 +331,15 @@
  "youdo-7": {
   "goal": "We find: how to draw 18 on ten frames.",
   "steps": [
-   "Fill the first ten frame: 10 counters.",
-   "18 is 1 ten and some ones.",
-   "Draw the ones in the next frame.",
-   "Check: count on from 10 to 18.",
-   "So draw 10 counters in the first frame and 8 in the second frame."
+   "The first frame is full: say 10.",
+   "Count on to 18: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "Draw 1 dot in the next frame for each number after 10.",
+   "So there are 10 counters in the first frame. Draw 8 in the second frame."
   ],
   "why": "10 and 8 more is 18.",
   "say": [
-   "Fill the first frame.",
-   "Draw 8 ones.",
+   "The full frame is 10.",
+   "Count on to 18.",
    "10 and 8 more is 18."
   ],
   "answer": "Draw 10 counters in the first frame and 8 in the second frame."
@@ -387,7 +386,7 @@
    "1 ten and 8 ones. Write the ten first, then the ones.",
    "So the number is 18."
   ],
-  "why": "1 full ten frame is 10, and 8 more make 18.",
+  "why": "A full ten frame is 10. 10 and 8 more make 18.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",

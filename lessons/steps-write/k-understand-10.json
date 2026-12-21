@@ -301,7 +301,7 @@
    "Touch each space, 1 at a time.",
    "Count the dots: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
    "There are no empty spaces.",
-   "So yes, the ten frame is full. Circle yes."
+   "So yes, the ten frame is full. There are 10."
   ],
   "why": "No empty spaces means full, and a full ten frame is 10.",
   "say": [
@@ -309,7 +309,7 @@
    "means full.",
    "I circle yes."
   ],
-  "answer": "Yes, it is full. There are 10.",
+  "answer": "Yes, the ten frame is full. There are 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {

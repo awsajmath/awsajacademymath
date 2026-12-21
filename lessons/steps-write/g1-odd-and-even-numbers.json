@@ -100,7 +100,7 @@
   "steps": [
    "The number ends in 5. The ones digit is 5.",
    "The tens are always in pairs.",
-   "Draw 5 dots in pairs. Draw a loop round each pair.",
+   "Draw 5 dots in pairs. Draw a loop around each pair.",
    "1 dot is left over.",
    "So the number is odd."
   ],
@@ -116,7 +116,7 @@
   "goal": "We decide: is 12 odd or even.",
   "steps": [
    "Draw 12 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. No dot is left over.",
    "So 12 is even."
   ],
@@ -132,7 +132,7 @@
   "goal": "We decide: is 13 odd or even.",
   "steps": [
    "Draw 13 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. 1 dot is left over.",
    "So 13 is odd."
   ],
@@ -164,7 +164,7 @@
   "goal": "We decide: is 16 odd or even.",
   "steps": [
    "Draw 16 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. No dot is left over.",
    "So 16 is even."
   ],
@@ -180,7 +180,7 @@
   "goal": "We decide: is 8 odd or even.",
   "steps": [
    "Draw 8 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. No dot is left over.",
    "So 8 is even."
   ],
@@ -196,7 +196,7 @@
   "goal": "We decide: is 11 odd or even.",
   "steps": [
    "Draw 11 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. 1 dot is left over.",
    "So 11 is odd."
   ],
@@ -229,7 +229,7 @@
   "steps": [
    "Look at the ones digit of 38. It is 8.",
    "The tens are always in pairs.",
-   "Draw 8 dots in pairs. Draw a loop round each pair.",
+   "Draw 8 dots in pairs. Draw a loop around each pair.",
    "No dot is left over.",
    "So 38 is even."
   ],
@@ -246,9 +246,9 @@
   "steps": [
    "Look at the ones digit of 45. It is 5.",
    "The tens are always in pairs.",
-   "Draw 5 dots in pairs. Draw a loop round each pair.",
+   "Draw 5 dots in pairs. Draw a loop around each pair.",
    "1 dot is left over.",
-   "So 45 is odd."
+   "So the ones digit is 5. 45 is odd."
   ],
   "why": "The tens always make pairs, so only the ones digit tells odd or even.",
   "say": [
@@ -263,7 +263,7 @@
   "steps": [
    "Look at the ones digit: 6.",
    "The tens are always in pairs.",
-   "Draw 6 dots in pairs. Draw a loop round each pair.",
+   "Draw 6 dots in pairs. Draw a loop around each pair.",
    "No dot is left over.",
    "So the number is even."
   ],

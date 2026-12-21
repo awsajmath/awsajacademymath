@@ -261,7 +261,7 @@
    "1 ten and 1 one. Write the ten first, then the ones.",
    "So the number is 11."
   ],
-  "why": "1 full ten frame is 10, and 1 more make 11.",
+  "why": "A full ten frame is 10. 10 and 1 more make 11.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",
@@ -289,18 +289,18 @@
  "youdo-6": {
   "goal": "We find: how to draw 12 on ten frames.",
   "steps": [
-   "The first frame is full: 1 ten.",
-   "12 is 1 ten and some ones.",
-   "Draw the ones in the second frame.",
-   "So draw 2 counters in the second frame. 12 has 1 ten and 2 ones."
+   "The first frame is full: say 10.",
+   "Count on to 12: 11, 12.",
+   "Draw 1 dot in the next frame for each number after 10.",
+   "So draw 2 counters in the next frame. 12 has 1 ten and 2 ones."
   ],
   "why": "10 and 2 more is 12.",
   "say": [
    "The full frame is 10.",
-   "Draw the ones.",
+   "Count on to 12.",
    "12 is 1 ten, 2 ones."
   ],
-  "answer": "Draw 2 counters in the second frame. 12 has 1 ten and 2 ones."
+  "answer": "Draw 2 counters in the next frame. 12 has 1 ten and 2 ones."
  },
  "youdo-7": {
   "goal": "We find: how many beads.",

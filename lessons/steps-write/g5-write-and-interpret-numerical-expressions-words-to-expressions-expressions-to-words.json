@@ -71,8 +71,9 @@
   "goal": "We find: double 9.",
   "steps": [
    "Double 9 is 9 + 9.",
+   "Split one 9 into 1 and 8.",
    "Make 10: 9 + 1 = 10.",
-   "Then add the other 8: 10 + 8.",
+   "Then add the 8: 10 + 8.",
    "So double 9 is 18."
   ],
   "why": "Double means the same number again: 9 and 9 more.",

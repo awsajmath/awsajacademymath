@@ -109,9 +109,9 @@
  "ido-0": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
-   "Read the thousands part: 4, 0, 6: 406.",
+   "Thousands part: 4, 0, 6. Write 406.",
    "Say thousand.",
-   "Read the ones part: 3, 2, 0: 320.",
+   "Ones part: 3, 2, 0. Write 320.",
    "So the number is 406,320."
   ],
   "why": "Read in 2 groups of 3; 0 holds the empty places.",
@@ -237,8 +237,8 @@
  "youdo-0": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
-   "Thousands part: 2, 1, 5: 215.",
-   "Ones part: 4, 0, 3: 403.",
+   "Thousands part: 2, 1, 5. Write 215.",
+   "Ones part: 4, 0, 3. Write 403.",
    "So the number is 215,403."
   ],
   "why": "Read in 2 groups of 3.",
@@ -253,8 +253,8 @@
  "youdo-1": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
-   "Thousands part: 1, 3, 2: 132.",
-   "Ones part: 0, 5, 1: 051.",
+   "Thousands part: 1, 3, 2. Write 132.",
+   "Ones part: 0, 5, 1. Write 051.",
    "So the number is 132,051."
   ],
   "why": "Read in 2 groups of 3; 0 holds the empty hundreds.",
@@ -269,8 +269,8 @@
  "youdo-2": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
-   "Thousands part: 2, 4, 1: 241.",
-   "Ones part: 3, 2, 0: 320.",
+   "Thousands part: 2, 4, 1. Write 241.",
+   "Ones part: 3, 2, 0. Write 320.",
    "So the number is 241,320."
   ],
   "why": "Read in 2 groups of 3.",

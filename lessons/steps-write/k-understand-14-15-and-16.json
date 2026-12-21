@@ -198,7 +198,7 @@
    "1 ten and 6 ones. Write the ten first, then the ones.",
    "So the number is 16."
   ],
-  "why": "1 full ten frame is 10, and 6 more make 16.",
+  "why": "A full ten frame is 10. 10 and 6 more make 16.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",
@@ -215,7 +215,7 @@
    "1 ten and 5 ones. Write the ten first, then the ones.",
    "So the number is 15."
   ],
-  "why": "1 full ten frame is 10, and 5 more make 15.",
+  "why": "A full ten frame is 10. 10 and 5 more make 15.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",
@@ -249,7 +249,7 @@
    "1 ten and 4 ones. Write the ten first, then the ones.",
    "So the number is 14."
   ],
-  "why": "1 full ten frame is 10, and 4 more make 14.",
+  "why": "A full ten frame is 10. 10 and 4 more make 14.",
   "say": [
    "A full frame is 1 ten.",
    "Write the ten first.",

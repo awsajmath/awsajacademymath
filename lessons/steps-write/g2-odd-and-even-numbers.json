@@ -81,7 +81,7 @@
   "goal": "We decide: is 15 odd or even.",
   "steps": [
    "Draw 15 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Count the loops: 7 pairs.",
    "1 dot is left over.",
    "So 7 pairs, 1 left over. 15 is odd."
@@ -116,7 +116,7 @@
   "goal": "We decide: is 9 odd or even.",
   "steps": [
    "Draw 9 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Count the loops: 4 pairs.",
    "1 dot is left over.",
    "So 4 pairs, 1 left over. 9 is odd."
@@ -134,7 +134,7 @@
   "goal": "We decide: is 12 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 12 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "No dot is left over.",
    "The top row has 6. The bottom row has 6.",
    "So 12 is even. 12 = 6 + 6."
@@ -151,7 +151,7 @@
   "goal": "We decide: is 11 odd or even.",
   "steps": [
    "Draw 11 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Count the loops: 5 pairs.",
    "1 dot is left over.",
    "So 5 pairs, 1 left over. 11 is odd."
@@ -185,7 +185,7 @@
   "goal": "We decide: is 7 odd or even.",
   "steps": [
    "Draw 7 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Count the loops: 3 pairs.",
    "1 dot is left over.",
    "So 3 pairs, 1 left over. 7 is odd."
@@ -203,7 +203,7 @@
   "goal": "We decide: is 8 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 8 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "No dot is left over.",
    "The top row has 4. The bottom row has 4.",
    "So 8 is even. 8 = 4 + 4."
@@ -220,7 +220,7 @@
   "goal": "We decide: is 16 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 16 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "No dot is left over.",
    "The top row has 8. The bottom row has 8.",
    "So 16 is even. 16 = 8 + 8."

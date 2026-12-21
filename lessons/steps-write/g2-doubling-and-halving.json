@@ -273,7 +273,7 @@
    "50 is 5 tens. Double 5 tens is 10 tens.",
    "So double 20 = 40, halve 60 = 30 and double 50 = 100."
   ],
-  "why": "Double and halve tens like ones: 2 tens doubled is 4 tens, and 6 tens halved is 3 tens.",
+  "why": "Double and halve tens like ones: 2 tens doubled is 4 tens. 10 tens is 100.",
   "say": [
    "Double tens like ones.",
    "Half of 6 tens is 3 tens.",

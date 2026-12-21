@@ -212,8 +212,8 @@
   "goal": "We find: double 0.",
   "steps": [
    "Double 0 means 0 and 0 more.",
-   "Draw a ten frame. Draw 0 dots on top and 0 below.",
-   "Look at the frame. It is still empty.",
+   "Draw a ten frame. Leave it empty: 0 dots on top and 0 below.",
+   "Look at the frame. There are no dots to count.",
    "So double 0 is 0."
   ],
   "why": "Double means the same again. 0 and 0 more is still nothing.",

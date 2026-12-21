@@ -66,7 +66,7 @@
    "Write 34,605 in a place value chart.",
    "3 ten thousands is 30,000. 4 thousands is 4,000.",
    "6 hundreds is 600. 5 ones is 5.",
-   "A 0 digit gets no part: tens.",
+   "The tens digit is 0: it gets no part.",
    "So 34,605 = 30,000 + 4,000 + 600 + 5."
   ],
   "why": "Each digit is worth its place, so the parts add up to 34,605.",

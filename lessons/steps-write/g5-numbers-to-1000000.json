@@ -176,7 +176,8 @@
  "wedo-3": {
   "goal": "We find: the total of the parts.",
   "steps": [
-   "Put each part in its place: 7 HTh, 6 TTh, 2 Th, 5 H.",
+   "Put each part in its place: 7 hundred thousands, 6 ten thousands.",
+   "2 thousands, 5 hundreds.",
    "No tens: write 0. 8 ones.",
    "So the total is 762,508."
   ],
@@ -208,8 +209,8 @@
  "youdo-0": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Thousands group: 4, 3, 0: 430.",
-   "Ones group: 5, 6, 2: 562.",
+   "Thousands group: 4, 3, 0. Write 430.",
+   "Ones group: 5, 6, 2. Write 562.",
    "So the number is 430,562."
   ],
   "why": "Read in 2 groups of 3.",
@@ -224,8 +225,8 @@
  "youdo-1": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Thousands group: 2, 7, 4: 274.",
-   "Ones group: 0, 3, 1: 031.",
+   "Thousands group: 2, 7, 4. Write 274.",
+   "Ones group: 0, 3, 1. Write 031.",
    "So the number is 274,031."
   ],
   "why": "Read in 2 groups of 3; 0 holds the empty hundreds.",
@@ -240,8 +241,8 @@
  "youdo-2": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Thousands group: 6, 0, 5: 605.",
-   "Ones group: 2, 8, 0: 280.",
+   "Thousands group: 6, 0, 5. Write 605.",
+   "Ones group: 2, 8, 0. Write 280.",
    "So the number is 605,280."
   ],
   "why": "Read in 2 groups of 3; 0 holds the empty places.",
@@ -275,7 +276,7 @@
    "3 hundred thousands is 300,000. 5 ten thousands is 50,000.",
    "2 thousands is 2,000. 1 hundred is 100.",
    "4 tens is 40.",
-   "A 0 digit gets no part: ones.",
+   "The ones digit is 0: it gets no part.",
    "So 352,140 = 300,000 + 50,000 + 2,000 + 100 + 40."
   ],
   "why": "Each digit is worth its place, so the parts add up to 352,140.",
