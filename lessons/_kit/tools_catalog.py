@@ -195,8 +195,10 @@ T('decimalgrid', 'Decimal grid', T2, '10 × 10 (or 1 × 10) grid shaded in two c
 T('patternblocks', 'Pattern blocks', T2, 'Hexagon, trapezoid, rhombus, triangle, square pieces; fill an outline; snap.',
   'composing shapes, fractions of a hexagon, symmetry, angles', 'K.G.B.6, 1.G.A.2, 2.G, 3.NF', 'PK-3',
   'set ("blocks"|"tangram"), pieces [...], outline ("hexagon"|...), big', {'outline': 'hexagon', 'pieces': ['trapezoid', 'triangle']})
-T('tangram', 'Tangram', T2, 'The 7 tangram pieces to turn, flip and fit.', 'composing and decomposing shapes', '1.G.A.2, K.G.B.6', 'K-3',
-  'outline, pieces', {}, variant_of='patternblocks')
+T('tangram', 'Tangram', 'tk/tangram.js', 'Only the tangram pieces the problem needs, in the classic bright colours (thick dark outlines, true proportions: small triangle legs = square side; medium legs ×√2; large legs ×2; parallelogram sides 1 and √2), and a dashed outline to fill. Show me slides, turns and flips each piece into the outline one at a time (a chip and a curved arrow for each move, a tick on each piece that lands): 2 small triangles make a big triangle (3 sides) or a shape with 4 sides that leans, 2 large triangles make the square (count 2 pieces; or turn the second one until its square corner fits), the house (slide, turn), the boat (the bottom piece only fits after a flip), which piece fits the space (count its sides; the triangle turns in; the blue-green piece flips in), turn the sail (a half turn), cut a rectangle into 2 triangles, your own picture with 4 pieces. Try it: drag pieces into the outline (they snap when close and the right way round), tap a piece to turn it, Flip where the problem needs it, a gentle hint ("Point it up. Tap the triangle to turn it."), then how many or what shape.',
+  'composing and decomposing shapes, slide / turn / flip, which shape fits a space', 'K.G.B.6, 1.G.A.2', 'PK-2',
+  'target ("triangle"|"square"|"parallelogram"|"rectangle"|"house"|"boat"|"space"|"sail"|"picture"), ask ("pieces"|"shape"|"sides"|"moves"|"fit"|"cut"|"free"), pieces (list: "small triangle", "medium triangle", "large triangle", "square", "parallelogram"), move (list: "slide", "turn", "flip"); with only {k} the problem\'s words choose the plan',
+  {'target': 'house', 'ask': 'moves', 'pieces': ['square', 'small triangle'], 'move': ['slide', 'turn']})
 # --- measurement, time, money
 T('ruler', 'Ruler', T2, 'An inch or cm ruler with an object; drag; starts need not be at 0.',
   'measuring length, starting at 0, length as distance between marks', '2.MD.A.1-4, 3.MD.B.4', '1-4',
