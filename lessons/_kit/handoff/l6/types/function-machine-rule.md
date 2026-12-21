@@ -1,28 +1,68 @@
 # function-machine-rule: problem list for L5 (Write it pass)
 
-102 problems in 17 lessons (by grade: G2 5, G3 22, G4 31, G5 44). Template: lessons/player/cpa_types.js, function-machine-rule. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+107 problems in 21 lessons (by grade: G2 5, G3 22, G4 34, G5 46). Template: lessons/player/cpa_types.js, function-machine-rule. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
 
+## Rules (design check fixes, 21 Dec 2026)
+- From /tmp/review-function-machine-rule/REPORT.md, L6 faults 1 to 9.
+- Make it on every machine (in, out, 2-step, table): cubes when every number is 30 or less, else place value counters at any size ("Make 231 with place value counters. It goes in." / "The rule is + 50: put in 5 tens counters." / "Count the counters. That number comes out."). Backwards: "Hold 11 cubes. This is the output." / "Undo + 1: take away 1 cube." / "Undo × 2: share them into 2 equal piles. Keep 1 pile." The exchange sentence only when an exchange happens. × and ÷ with counters only when no exchange is needed.
+- Make it step 1 has a picture: In box with the cubes, the rule cards, a dashed Out box; or the counters on a place value chart; towers for patterns.
+- Tables: Make it does the first missing row. Find the rule: "Look at the 2 piles. Is the Out pile bigger or smaller?" / "Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles." Stories (tables, books, eggs): "1 table has 4 chairs. Put 4 cubes for 1 table." / "Add a table: put 4 more cubes." / "Count the cubes for 2 tables. Do you get 8?"; See it step 1 is the story sentence alone.
+- Quick In/Out boxes: "2 goes in, 8 comes out. 3 goes in, 12 comes out. Find the rule. Use it on 4."
+- "Start at" tracks read the card's own boxes and numbers (only empty boxes are gold ?): "Start at 6. The pattern has 6 numbers. 3 are missing." Falls back to the old track when the card's boxes cannot be read (g4-follow wedo-0, exit-0). Make it: towers when small, tens and ones counters otherwise, double the tower for × 2.
+- Sequences: "Look at 2.7 and 2.9. Do the numbers go up or down?" / "Find the jump from 2.7 to 2.9."; gaps: "1.4 and 2.0 have 1 empty box between them. That is 2 equal jumps." / "Find the size of 1 jump." Decimals written as the card writes them (10.20, 19.0). Make it with ones and tenths (and hundredths) counters, exchange as its own step.
+- Table picture: 12 px under the Rule box; the band between the rows closes when no arrow is drawn.
+
+## Claims (21 Dec): 102 to 107 (G2 5, G3 22, G4 31 to 34, G5 44 to 46)
+- New: g4-decimal-sequences ido-1 (rule add 0.4, the card's track), g4-find-emergent-features-e-g-units-digit-cycle pre-2, g4-convert-mixed-numbers-to-improper-fractions warm-1 ("7, 11, 15, ,"), g5-circles warm-1 (0.25, 0.5, 0.75), g5-equivalent-fractions-on-a-number-line warm-2 ("Rule: add 3. 0, 3, 6, ,"). Quick Warm-ups keep the numbers as the text writes them.
+
+## Left out
+- g5-1-step-function-machines ido-0 (dogs): the blank is the rule's sign ("The rule is _ 4"), so any See it step names the answer.
+- Possible claims not added: g4-decimal-sequences youdo-7 (5th term), g4-follow youdo-1 (choices), g2-spot-the-pattern youdo-6 (a chain with sentences).
+- Two-patterns Make it has no picture yet; machine-rule ("find the missing function") has no Make it.
+
+## Card faults (lesson data, for Tim)
+- g4-follow-a-given-rule-to-extend-a-number-pattern youdo-0, youdo-8, youdo-9: the teaching text says "Start at 10 / 12 / 80" but the problem starts at 5 / 8 / 90.
+
+## Questions for Tim
+- None (report picks used).
 
 ## g2-spot-the-pattern
 - **ido-2** (full): 231 goes into the machine. What comes out?
+  - M: Make 231 with place value counters. It goes in.
+  - M: The rule is + 50: put in 5 tens counters.
+  - M: Count the counters. That number comes out.
   - S: The input is 231. It goes into the machine.
   - S: The machine does + 50 to every input. Work out 231 + 50.
   - S: So write the output.
 - **wedo-1** (line): 317 goes into the machine. What comes out?
+  - M: Make 317 with place value counters. It goes in.
+  - M: The rule is + 50: put in 5 tens counters.
+  - M: Count the counters. That number comes out.
   - S: The input is 317. It goes into the machine.
   - S: The machine does + 50 to every input. Work out 317 + 50.
   - S: So write the output.
 - **wedo-2** (line): 895 comes out of the machine. What number went in?
+  - M: Make 895 with place value counters. This number came out.
+  - M: Undo + 50: take away 5 tens counters.
+  - M: Count the counters. That number went in.
   - S: The output is 895. Work backwards: start at the output.
   - S: The machine did + 50. To go back, do the opposite of + 50 to 895.
   - S: Check: put your number into the machine. It must come out as 895.
   - S: So write the input.
 - **exit-1** (pill): 495 comes out of the machine. What number went in?
+  - M: Make 495 with place value counters. This number came out.
+  - M: Undo + 50: take away 5 tens counters.
+  - M: Count the counters. That number went in.
   - S: The output is 495. Work backwards: start at the output.
   - S: The machine did + 50. To go back, do the opposite of + 50 to 495.
   - S: Check: put your number into the machine. It must come out as 495.
   - S: So write the input.
 - **youdo-7** (line): ★★★ 476 goes into the machine. Write the number after each step. What comes out?
+  - M: Make 476 with place value counters. It goes in.
+  - M: First box, + 200: put in 2 hundreds counters.
+  - M: Next box, + 20: put in 2 tens counters.
+  - M: Next box, + 2: put in 2 ones counters.
+  - M: Count the counters. That number comes out.
   - S: The input is 476. It goes into the machine.
   - S: First box: + 200. Work out 476 + 200.
   - S: Next box: + 20. Do + 20 to the answer from the box before.
@@ -32,30 +72,32 @@
 ## g3-find-the-rule-in-an-input-output-table
 - **ido-0** (full): Find the rule.
   - M: Make a pile of 2 cubes for In. Make a pile of 6 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 3 cubes. Do you get 7?
   - S: Look at the first pair: 2 goes in, 6 comes out. What do you do to 2 to get 6? Try +, −, × and ÷.
   - S: Check the other pairs: 3 and 7, 4 and 8, 5 and 9. The rule must work for every pair.
   - S: So write the rule.
 - **ido-1** (full): Find the rule. Check every pair.
   - M: Make a pile of 1 cube for In. Make a pile of 5 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 2 cubes. Do you get 10?
   - S: Look at the first pair: 1 goes in, 5 comes out. What do you do to 1 to get 5? Try +, −, × and ÷.
   - S: Check the other pairs: 2 and 10, 3 and 15, 4 and 20. The rule must work for every pair.
   - S: So write the rule.
 - **ido-2** (full): The rule is subtract 3. Write the missing outputs.
   - M: Make a pile of 15 cubes. It goes in.
-  - M: Read the rule card: subtract 3. Take 3 cubes away.
+  - M: The rule is − 3: take away 3 cubes.
   - M: Count the cubes. That pile comes out.
-  - M: Do the same with 20 cubes.
   - S: The rule is subtract 3. Do it to each input to get the output.
   - S: Check it on a pair you know: 10 − 3 = 7.
   - S: Now do the same to each input with no output: 15 − 3 and 20 − 3.
   - S: So write the missing outputs.
 - **wedo-0** (full): Find the rule. Write the missing output.
   - M: Make a pile of 3 cubes for In. Make a pile of 13 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 5 cubes. Do you get 15?
   - S: Look at the first pair: 3 goes in, 13 comes out. What do you do to 3 to get 13? Try +, −, × and ÷.
   - S: Check the other pairs: 5 and 15, 7 and 17. The rule must work for every pair.
@@ -63,23 +105,26 @@
   - S: So write the rule and the missing output.
 - **wedo-1** (line): Find the rule. Write the missing output.
   - M: Make a pile of 2 cubes for In. Make a pile of 6 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 3 cubes. Do you get 9?
   - S: Look at the first pair: 2 goes in, 6 comes out. What do you do to 2 to get 6? Try +, −, × and ÷.
   - S: Check the other pairs: 3 and 9, 4 and 12. The rule must work for every pair.
   - S: Then use the same rule on 6.
   - S: So write the rule and the missing output.
 - **wedo-3** (line): 1 table has 4 chairs. Write the missing numbers.
-  - M: Make a pile of 1 cube for tables. Make a pile of 4 cubes for chairs.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
-  - M: Try the same thing with 2 cubes. Do you get 8?
-  - S: 1 table has 4 chairs. Look at the first pair in the table: 1 and 4. What do you do to 1 to get 4? Try +, −, × and ÷.
+  - M: 1 table has 4 chairs. Put 4 cubes for 1 table.
+  - M: Add a table: put 4 more cubes.
+  - M: Count the cubes for 2 tables. Do you get 8?
+  - S: 1 table has 4 chairs.
+  - S: Look at the first pair in the table: 1 and 4. What do you do to 1 to get 4? Try +, −, × and ÷.
   - S: Check the other pairs: 2 and 8. The rule must work for every pair.
   - S: Then use the same rule on 3 and 4.
   - S: So write the missing numbers.
 - **youdo-0** (line): ★ Find the rule. Write the missing output.
   - M: Make a pile of 1 cube for In. Make a pile of 3 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 2 cubes. Do you get 4?
   - S: Look at the first pair: 1 goes in, 3 comes out. What do you do to 1 to get 3? Try +, −, × and ÷.
   - S: Check the other pairs: 2 and 4, 3 and 5. The rule must work for every pair.
@@ -87,16 +132,16 @@
   - S: So write the rule and the missing output.
 - **youdo-1** (line): ★ The rule is add 5. Write the missing outputs.
   - M: Make a pile of 6 cubes. It goes in.
-  - M: Read the rule card: add 5. Put 5 more cubes with them.
+  - M: The rule is + 5: put in 5 cubes.
   - M: Count the cubes. That pile comes out.
-  - M: Do the same with 8 cubes.
   - S: The rule is add 5. Do it to each input to get the output.
   - S: Check it on a pair you know: 2 + 5 = 7.
   - S: Now do the same to each input with no output: 6 + 5 and 8 + 5.
   - S: So write the missing outputs.
 - **youdo-2** (line): ★ Find the rule. Write the missing output.
   - M: Make a pile of 10 cubes for In. Make a pile of 8 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 9 cubes. Do you get 7?
   - S: Look at the first pair: 10 goes in, 8 comes out. What do you do to 10 to get 8? Try +, −, × and ÷.
   - S: Check the other pairs: 9 and 7, 8 and 6. The rule must work for every pair.
@@ -104,7 +149,8 @@
   - S: So write the rule and the missing output.
 - **youdo-3** (line): ★★ Find the rule. Write the missing output.
   - M: Make a pile of 2 cubes for In. Make a pile of 10 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 3 cubes. Do you get 15?
   - S: Look at the first pair: 2 goes in, 10 comes out. What do you do to 2 to get 10? Try +, −, × and ÷.
   - S: Check the other pairs: 3 and 15, 4 and 20. The rule must work for every pair.
@@ -112,31 +158,34 @@
   - S: So write the rule and the missing output.
 - **youdo-4** (line): ★★ Find the rule. Write the missing output.
   - M: Make a pile of 6 cubes for In. Make a pile of 3 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 8 cubes. Do you get 4?
   - S: Look at the first pair: 6 goes in, 3 comes out. What do you do to 6 to get 3? Try +, −, × and ÷.
   - S: Check the other pairs: 8 and 4, 10 and 5. The rule must work for every pair.
   - S: Then use the same rule on 12.
   - S: So write the rule and the missing output.
 - **youdo-5** (line): ★★ The rule is add 6. Write the missing inputs.
-  - M: Make a pile of 13 cubes. This pile came out.
-  - M: The rule put 6 cubes in. Take 6 away to go back.
-  - M: Count the cubes left. That pile went in.
+  - M: Hold 13 cubes. This is the output.
+  - M: Undo + 6: take away 6 cubes.
+  - M: Count the cubes. That pile went in.
   - S: The rule is add 6. Do it to each input to get the output.
   - S: Check it on a pair you know: 4 + 6 = 10.
   - S: To find an input, go back from the output. What number + 6 makes 13? What number + 6 makes 20?
   - S: So write the missing inputs.
 - **youdo-7** (line): ★★★ 1 book costs QR 3. Write the missing costs.
-  - M: Make a pile of 1 cube for books. Make a pile of 3 cubes for cost.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
-  - M: Try the same thing with 2 cubes. Do you get 6?
-  - S: 1 book costs QR 3. Look at the first pair in the table: 1 and 3. What do you do to 1 to get 3? Try +, −, × and ÷.
+  - M: 1 book costs QR 3. Put 3 cubes for 1 book.
+  - M: Add a book: put 3 more cubes.
+  - M: Count the cubes for 2 books. Do you get 6?
+  - S: 1 book costs QR 3.
+  - S: Look at the first pair in the table: 1 and 3. What do you do to 1 to get 3? Try +, −, × and ÷.
   - S: Check the other pairs: 2 and 6. The rule must work for every pair.
   - S: Then use the same rule on 4 and 5.
   - S: So write the missing costs. Then write the rule.
 - **exit-0** (pill): Find the rule. Write the missing output.
   - M: Make a pile of 1 cube for In. Make a pile of 8 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 3 cubes. Do you get 10?
   - S: Look at the first pair: 1 goes in, 8 comes out. What do you do to 1 to get 8? Try +, −, × and ÷.
   - S: Check the other pairs: 3 and 10, 5 and 12. The rule must work for every pair.
@@ -144,7 +193,8 @@
   - S: So write the rule and the missing output.
 - **exit-1** (pill): Find the rule. Write the missing output.
   - M: Make a pile of 1 cube for In. Make a pile of 10 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 2 cubes. Do you get 20?
   - S: Look at the first pair: 1 goes in, 10 comes out. What do you do to 1 to get 10? Try +, −, × and ÷.
   - S: Check the other pairs: 2 and 20, 3 and 30. The rule must work for every pair.
@@ -152,7 +202,8 @@
   - S: So write the rule and the missing output.
 - **youdo-8** (line): ★ Find the rule. Write the missing output.
   - M: Make a pile of 2 cubes for In. Make a pile of 5 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 3 cubes. Do you get 6?
   - S: Look at the first pair: 2 goes in, 5 comes out. What do you do to 2 to get 5? Try +, −, × and ÷.
   - S: Check the other pairs: 3 and 6, 4 and 7. The rule must work for every pair.
@@ -160,144 +211,225 @@
   - S: So write the rule and the missing output.
 - **youdo-9** (line): ★ The rule is subtract 4. Write the missing outputs.
   - M: Make a pile of 12 cubes. It goes in.
-  - M: Read the rule card: subtract 4. Take 4 cubes away.
+  - M: The rule is − 4: take away 4 cubes.
   - M: Count the cubes. That pile comes out.
-  - M: Do the same with 15 cubes.
   - S: The rule is subtract 4. Do it to each input to get the output.
   - S: Check it on a pair you know: 9 − 4 = 5.
   - S: Now do the same to each input with no output: 12 − 4 and 15 − 4.
   - S: So write the missing outputs.
 - **youdo-10** (line): ★★ Find the rule. Write the missing output.
   - M: Make a pile of 3 cubes for In. Make a pile of 6 cubes for Out.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
+  - M: Look at the 2 piles. Is the Out pile bigger or smaller?
+  - M: Change the In pile to match: put cubes in, take cubes away, make more piles just like it, or share into equal piles.
   - M: Try the same thing with 4 cubes. Do you get 8?
   - S: Look at the first pair: 3 goes in, 6 comes out. What do you do to 3 to get 6? Try +, −, × and ÷.
   - S: Check the other pairs: 4 and 8, 5 and 10. The rule must work for every pair.
   - S: Then use the same rule on 7.
   - S: So write the rule and the missing output.
 - **youdo-11** (line): ★★ The rule is add 8. Write the missing inputs.
-  - M: Make a pile of 12 cubes. This pile came out.
-  - M: The rule put 8 cubes in. Take 8 away to go back.
-  - M: Count the cubes left. That pile went in.
+  - M: Hold 12 cubes. This is the output.
+  - M: Undo + 8: take away 8 cubes.
+  - M: Count the cubes. That pile went in.
   - S: The rule is add 8. Do it to each input to get the output.
   - S: Check it on a pair you know: 2 + 8 = 10.
   - S: To find an input, go back from the output. What number + 8 makes 12? What number + 8 makes 19?
   - S: So write the missing inputs.
 - **youdo-12** (line): ★★★ 1 box has 6 eggs. Write the missing numbers.
-  - M: Make a pile of 1 cube for boxes. Make a pile of 6 cubes for eggs.
-  - M: What do you do to the first pile to make the second? Put more cubes in, take some away, or make more piles just like it?
-  - M: Try the same thing with 2 cubes. Do you get 12?
-  - S: 1 box has 6 eggs. Look at the first pair in the table: 1 and 6. What do you do to 1 to get 6? Try +, −, × and ÷.
+  - M: 1 box has 6 eggs. Put 6 cubes for 1 box.
+  - M: Add a box: put 6 more cubes.
+  - M: Count the cubes for 2 boxes. Do you get 12?
+  - S: 1 box has 6 eggs.
+  - S: Look at the first pair in the table: 1 and 6. What do you do to 1 to get 6? Try +, −, × and ÷.
   - S: Check the other pairs: 2 and 12. The rule must work for every pair.
   - S: Then use the same rule on 4 and 5.
   - S: So write the missing numbers. Then write the rule.
 
 ## g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models
 - **warm-3** (quick): PatternsIn 2, 3, 4. Out 8, 12, . Find the rule.
-  - S: Look at the first pair: 2 goes in, 8 comes out. What do you do to 2 to get 8? Try +, −, × and ÷.
+  - S: 2 goes in, 8 comes out. 3 goes in, 12 comes out. Find the rule. Use it on 4.
 
 ## g3-two-step-word-problems-with-the-four-operations
 - **warm-0** (quick): PatternsIn 1, 2, 3. Out 4, 5, . Find the rule.
-  - S: Look at the first pair: 1 goes in, 4 comes out. What do you do to 1 to get 4? Try +, −, × and ÷.
+  - S: 1 goes in, 4 comes out. 2 goes in, 5 comes out. Find the rule. Use it on 3.
 
 ## g4-add-to-a-mixed-number
 - **warm-1** (quick): Patterns5, 9, 13, 17, (add 4)
   - S: The rule is add 4. Each number is 4 more than the number before. Add 4 to 17.
 
+## g4-convert-mixed-numbers-to-improper-fractions
+- **warm-1** (quick): Patterns7, 11, 15, ,
+  - S: Look at 7 and 11. Find the jump from 7 to 11. Then make the same jump from 15.
+
 ## g4-decimal-sequences
 - **pre-0** (quick): 3, 7, 11, (add 4)
   - S: The rule is add 4. Each number is 4 more than the number before. Add 4 to 11.
 - **ido-0** (full): Find the rule. Find the next term. Rule: add
-  - S: Look at 2.7 and 2.9. Find the jump from 2.7 to 2.9. The numbers go up, so the rule is add.
+  - M: Make 2.7 with ones and tenths counters.
+  - M: Put in 2 tenths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: Look at 2.7 and 2.9. Do the numbers go up or down?
+  - S: Find the jump from 2.7 to 2.9.
   - S: Check the other jumps: 2.9 to 3.1. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 3.1.
   - S: So write the rule. Then write the next term.
+- **ido-1** (full): The rule is add 0.4. Find the next term.
+  - M: Make 16.0 with tens, ones and tenths counters.
+  - M: Put in 4 tenths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: The rule is add 0.4. Each number is 0.4 more than the number before.
+  - S: Check: 16.0 + 0.4 = 16.4.
+  - S: For the next term, make the same jump from 16.8.
+  - S: So write the next term.
 - **ido-2** (full): Find the rule. Find the next term. Rule: subtract
-  - S: Look at 13.74 and 13.72. Find the jump from 13.74 to 13.72. The numbers go down, so the rule is subtract.
+  - M: Make 13.74 with ones, tenths and hundredths counters.
+  - M: Take away 2 hundredths counters. Read the number. Do it again.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - S: Look at 13.74 and 13.72. Do the numbers go up or down?
+  - S: Find the jump from 13.74 to 13.72.
   - S: Check the other jumps: 13.72 to 13.70. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 13.70.
   - S: So write the rule. Then write the next term.
 - **wedo-0** (full): Find the next 2 terms.
-  - S: Look at 1.0 and 1.2. Find the jump from 1.0 to 1.2. Do the numbers go up or down?
+  - M: Make 1.0 with ones and tenths counters.
+  - M: Put in 2 tenths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: Look at 1.0 and 1.2. Do the numbers go up or down?
+  - S: Find the jump from 1.0 to 1.2.
   - S: Check the other jumps: 1.2 to 1.4, 1.4 to 1.6. A rule makes the same jump every time.
   - S: For the next terms, make the same jump from 1.6, then again.
   - S: So write the next 2 terms.
 - **wedo-1** (line): Find the rule. Find the next term. Rule: subtract
-  - S: Look at 2.4 and 2.1. Find the jump from 2.4 to 2.1. The numbers go down, so the rule is subtract.
+  - M: Make 2.4 with ones and tenths counters.
+  - M: Take away 3 tenths counters. Read the number. Do it again.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - S: Look at 2.4 and 2.1. Do the numbers go up or down?
+  - S: Find the jump from 2.4 to 2.1.
   - S: Check the other jumps: 2.1 to 1.8. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 1.8.
   - S: So write the rule. Then write the next term.
 - **wedo-2** (line): Find the rule. Find the next term. Rule: add
-  - S: Look at 10.2 and 10.32. Find the jump from 10.2 to 10.32. The numbers go up, so the rule is add.
+  - M: Make 10.20 with ones, tenths and hundredths counters.
+  - M: Put in 1 tenth and 2 hundredths counters. Read the number. Do it again.
+  - S: Look at 10.20 and 10.32. Do the numbers go up or down?
+  - S: Find the jump from 10.20 to 10.32.
   - S: Check the other jumps: 10.32 to 10.44. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 10.44.
   - S: So write the rule. Then write the next term.
 - **youdo-0** (line): ★ Find the next 2 terms.
-  - S: Look at 0.1 and 0.3. Find the jump from 0.1 to 0.3. Do the numbers go up or down?
+  - M: Make 0.1 with ones and tenths counters.
+  - M: Put in 2 tenths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: Look at 0.1 and 0.3. Do the numbers go up or down?
+  - S: Find the jump from 0.1 to 0.3.
   - S: Check the other jumps: 0.3 to 0.5, 0.5 to 0.7. A rule makes the same jump every time.
   - S: For the next terms, make the same jump from 0.7, then again.
   - S: So write the next 2 terms.
 - **youdo-1** (line): ★ Find the next term.
-  - S: Look at 5.5 and 5.4. Find the jump from 5.5 to 5.4. Do the numbers go up or down?
+  - M: Make 5.5 with ones and tenths counters.
+  - M: Take away 1 tenth counter. Read the number. Do it again.
+  - S: Look at 5.5 and 5.4. Do the numbers go up or down?
+  - S: Find the jump from 5.5 to 5.4.
   - S: Check the other jumps: 5.4 to 5.3. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 5.3.
   - S: So write the next term.
 - **youdo-2** (line): ★ Find the next term.
-  - S: Look at 4.5 and 4.7. Find the jump from 4.5 to 4.7. Do the numbers go up or down?
+  - M: Make 4.5 with ones and tenths counters.
+  - M: Put in 2 tenths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: Look at 4.5 and 4.7. Do the numbers go up or down?
+  - S: Find the jump from 4.5 to 4.7.
   - S: Check the other jumps: 4.7 to 4.9. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 4.9.
   - S: So write the next term.
 - **youdo-3** (line): ★★ Find the rule. Rule: add
-  - S: Look at 3.25 and 3.30. Find the jump from 3.25 to 3.30. The numbers go up, so the rule is add.
+  - M: Make 3.25 with ones, tenths and hundredths counters.
+  - M: Put in 5 hundredths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: Look at 3.25 and 3.30. Do the numbers go up or down?
+  - S: Find the jump from 3.25 to 3.30.
   - S: Check the other jumps: 3.30 to 3.35, 3.35 to 3.40. A rule makes the same jump every time.
   - S: So write the rule.
 - **youdo-6** (line): ★★★ Find the missing terms. Rule: add
-  - S: Look at 1.4 and 2.0. From 1.4 to 2.0 there are 2 equal jumps. Find the size of one jump. The numbers go up, so the rule is add.
+  - M: Make 1.4 with ones and tenths counters.
+  - M: Put in 3 tenths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: 1.4 and 2.0 have 1 empty box between them. That is 2 equal jumps.
+  - S: Find the size of 1 jump.
   - S: Check with 2.6: the jumps must be the same all the way.
   - S: For a missing number, make the same jump from the number before it.
   - S: So write the rule and the missing terms.
 - **exit-0** (pill): Find the rule. Find the next term. Rule: add
-  - S: Look at 2.36 and 2.39. Find the jump from 2.36 to 2.39. The numbers go up, so the rule is add.
+  - M: Make 2.36 with ones, tenths and hundredths counters.
+  - M: Put in 3 hundredths counters. Read the number. Do it again.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - S: Look at 2.36 and 2.39. Do the numbers go up or down?
+  - S: Find the jump from 2.36 to 2.39.
   - S: Check the other jumps: 2.39 to 2.42. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 2.42.
   - S: So write the rule. Then write the next term.
 - **exit-1** (pill): Find the rule. Find the next term. Rule: subtract
-  - S: Look at 19 and 18.4. Find the jump from 19 to 18.4. The numbers go down, so the rule is subtract.
+  - M: Make 19.0 with tens, ones and tenths counters.
+  - M: Take away 6 tenths counters. Read the number. Do it again.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - S: Look at 19.0 and 18.4. Do the numbers go up or down?
+  - S: Find the jump from 19.0 to 18.4.
   - S: Check the other jumps: 18.4 to 17.8. A rule makes the same jump every time.
   - S: For the next term, make the same jump from 17.8.
   - S: So write the rule. Then write the next term.
 - **youdo-4** (line): ★★ Find the next 2 terms. Rule: subtract
-  - S: Look at 7.9 and 7.6. Find the jump from 7.9 to 7.6. The numbers go down, so the rule is subtract.
+  - M: Make 7.9 with ones and tenths counters.
+  - M: Take away 3 tenths counters. Read the number. Do it again.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - S: Look at 7.9 and 7.6. Do the numbers go up or down?
+  - S: Find the jump from 7.9 to 7.6.
   - S: Check the other jumps: 7.6 to 7.3. A rule makes the same jump every time.
   - S: For the next terms, make the same jump from 7.3, then again.
   - S: So write the rule. Then write the next 2 terms.
+
+## g4-find-emergent-features-e-g-units-digit-cycle
+- **pre-2** (quick): Start at 1. Add 3: 1, 4, 7,
+  - S: The rule is add 3. Each number is 3 more than the number before. Add 3 to 7.
 
 ## g4-follow-a-given-rule-to-extend-a-number-pattern
 - **ido-0** (full): Start at 6. Add 2 each time.
   - M: Build a tower of 6 cubes.
   - M: Build the next tower: the same, and 2 more cubes.
   - M: Keep going. Each new tower has 2 cubes more than the one before. Count each tower.
-  - S: Start at 6. It is the first number.
+  - S: Start at 6. The pattern has 6 numbers. 3 are missing.
   - S: The rule is add 2. Each number is 2 more than the number before.
   - S: Jump + 2 from 6. Then jump + 2 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **ido-1** (full): Start at 71. Subtract 4 each time.
-  - S: Start at 71. It is the first number.
+  - M: Make 71 with tens and ones counters.
+  - M: Take away 4 ones counters. Read the number.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - M: Do it again for each number in the pattern.
+  - S: Start at 71. The pattern has 5 numbers. 3 are missing.
   - S: The rule is subtract 4. Each number is 4 less than the number before.
   - S: Jump − 4 from 71. Then jump − 4 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **ido-2** (full): Start at 3. Multiply by 2 each time.
-  - S: Start at 3. It is the first number.
+  - M: Build a tower of 3 cubes.
+  - M: Build the next tower: double it. Put the same again on top.
+  - M: Keep going from each new tower. Count each tower.
+  - S: Start at 3. The pattern has 5 numbers. 2 are missing.
   - S: The rule is multiply by 2. Each number is 2 times the number before.
   - S: Jump × 2 from 3. Then jump × 2 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **wedo-0** (full): Start at 18. Add 8 each time.
+  - M: Make 18 with tens and ones counters.
+  - M: Put in 8 ones counters. Read the number.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - M: Do it again for each number in the pattern.
   - S: Start at 18. It is the first number.
   - S: The rule is add 8. Each number is 8 more than the number before.
   - S: Jump + 8 from 18. Then jump + 8 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **wedo-1** (line): Start at 60. Subtract 10 each time.
-  - S: Start at 60. It is the first number.
+  - M: Make 60 with tens and ones counters.
+  - M: Take away 1 ten counter. Read the number.
+  - M: Do it again for each number in the pattern.
+  - S: Start at 60. The pattern has 5 numbers. 2 are missing.
   - S: The rule is subtract 10. Each number is 10 less than the number before.
   - S: Jump − 10 from 60. Then jump − 10 again from the new number, and again.
   - S: So write the numbers in the pattern.
@@ -305,7 +437,8 @@
   - M: Build a tower of cubes for each number you know: 27, 25, 23, 21.
   - M: Put the towers in order. How many cubes does each tower gain or lose?
   - M: Build the missing towers the same way.
-  - S: Look at 27 and 25. Find the jump from 27 to 25. Do the numbers go up or down?
+  - S: Look at 27 and 25. Do the numbers go up or down?
+  - S: Find the jump from 27 to 25.
   - S: Check the other jumps: 25 to 23, 23 to 21. A rule makes the same jump every time.
   - S: For the next terms, make the same jump from 21, then again.
   - S: So write the rule. Then write the next 2 terms.
@@ -313,7 +446,7 @@
   - M: Build a tower of 5 cubes.
   - M: Build the next tower: the same, and 5 more cubes.
   - M: Keep going. Each new tower has 5 cubes more than the one before. Count each tower.
-  - S: Start at 5. It is the first number.
+  - S: Start at 5. The pattern has 5 numbers. 3 are missing.
   - S: The rule is add 5. Each number is 5 more than the number before.
   - S: Jump + 5 from 5. Then jump + 5 again from the new number, and again.
   - S: So write the numbers in the pattern.
@@ -326,7 +459,11 @@
   - S: Jump + 2 from 12. Then jump + 2 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **youdo-3** (line): ★★ Start at 77. Subtract 7 each time.
-  - S: Start at 77. It is the first number.
+  - M: Make 77 with tens and ones counters.
+  - M: Take away 7 ones counters. Read the number.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - M: Do it again for each number in the pattern.
+  - S: Start at 77. The pattern has 5 numbers. 3 are missing.
   - S: The rule is subtract 7. Each number is 7 less than the number before.
   - S: Jump − 7 from 77. Then jump − 7 again from the new number, and again.
   - S: So write the numbers in the pattern.
@@ -334,11 +471,16 @@
   - M: Build a tower of cubes for each number you know: 3, 6, 9, 12.
   - M: Put the towers in order. How many cubes does each tower gain or lose?
   - M: Build the missing towers the same way.
-  - S: Look at 3 and 6. Find the jump from 3 to 6. Do the numbers go up or down?
+  - S: Look at 3 and 6. Do the numbers go up or down?
+  - S: Find the jump from 3 to 6.
   - S: Check the other jumps: 6 to 9, 9 to 12. A rule makes the same jump every time.
   - S: For the next terms, make the same jump from 12, then again.
   - S: So write the rule. Then write the next 2 terms.
 - **exit-0** (pill): Start at 9. Add 6 each time.
+  - M: Make 9 with tens and ones counters.
+  - M: Put in 6 ones counters. Read the number.
+  - M: 10 in a place? Exchange them for 1 of the next place.
+  - M: Do it again for each number in the pattern.
   - S: Start at 9. It is the first number.
   - S: The rule is add 6. Each number is 6 more than the number before.
   - S: Jump + 6 from 9. Then jump + 6 again from the new number, and again.
@@ -347,41 +489,60 @@
   - M: Build a tower of 8 cubes.
   - M: Build the next tower: the same, and 4 more cubes.
   - M: Keep going. Each new tower has 4 cubes more than the one before. Count each tower.
-  - S: Start at 8. It is the first number.
+  - S: Start at 8. The pattern has 5 numbers. 3 are missing.
   - S: The rule is add 4. Each number is 4 more than the number before.
   - S: Jump + 4 from 8. Then jump + 4 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **youdo-9** (line): ★ Start at 90. Subtract 10 each time.
-  - S: Start at 90. It is the first number.
+  - M: Make 90 with tens and ones counters.
+  - M: Take away 1 ten counter. Read the number.
+  - M: Do it again for each number in the pattern.
+  - S: Start at 90. The pattern has 5 numbers. 3 are missing.
   - S: The rule is subtract 10. Each number is 10 less than the number before.
   - S: Jump − 10 from 90. Then jump − 10 again from the new number, and again.
   - S: So write the numbers in the pattern.
 - **youdo-10** (line): ★★ Find the rule. Then extend the pattern.
-  - S: Look at 35 and 31. Find the jump from 35 to 31. Do the numbers go up or down?
+  - M: Make 35 with tens and ones counters.
+  - M: Take away 4 ones counters. Read the number. Do it again.
+  - M: Not enough in a place? Exchange 1 from the next place for 10.
+  - S: Look at 35 and 31. Do the numbers go up or down?
+  - S: Find the jump from 35 to 31.
   - S: Check the other jumps: 31 to 27, 27 to 23. A rule makes the same jump every time.
   - S: For the next terms, make the same jump from 23, then again.
   - S: So write the rule. Then write the next 2 terms.
 - **youdo-11** (line): ★★ Start at 1. Multiply by 3 each time.
-  - S: Start at 1. It is the first number.
+  - M: Build a tower of 1 cube.
+  - M: Build the next tower: 3 towers like it, one on top of the other.
+  - M: Keep going from each new tower. Count each tower.
+  - S: Start at 1. The pattern has 5 numbers. 3 are missing.
   - S: The rule is multiply by 3. Each number is 3 times the number before.
   - S: Jump × 3 from 1. Then jump × 3 again from the new number, and again.
   - S: So write the numbers in the pattern.
 
 ## g4-multi-step-addition-and-subtraction-problems
 - **warm-2** (quick): Patterns25, 50, 75,
-  - S: Look at 25 and 50. Find the jump from 25 to 50. Do the numbers go up or down? Then make the same jump from 75.
+  - S: Look at 25 and 50. Find the jump from 25 to 50. Then make the same jump from 75.
 
 ## g5-1-step-function-machines
 - **ido-2** (full): Find the input. Work backwards. 46 + 3 =
+  - M: Make 46 with tens and ones counters. This number came out.
+  - M: Undo − 3: put in 3 ones counters.
+  - M: Count the counters. That number went in.
   - S: The output is 46. Work backwards: start at the output.
   - S: The machine did − 3. To go back, do the opposite of − 3 to 46.
   - S: Check: put your number into the machine. It must come out as 46.
   - S: So write the input.
 - **wedo-0** (full): Find the output. 27 + 9 =
+  - M: Make 27 with tens and ones counters. It goes in.
+  - M: The rule is + 9: put in 9 ones counters. 10 in a place? Exchange them for 1 of the next place.
+  - M: Count the counters. That number comes out.
   - S: The input is 27. It goes into the machine.
   - S: The machine does + 9 to every input. Work out 27 + 9.
   - S: So write the output.
 - **wedo-1** (line): Find the input. Work backwards. The input is
+  - M: Make 32 with tens and ones counters. This number came out.
+  - M: Undo + 15: take away 1 ten and 5 ones counters. Not enough in a place? Exchange 1 from the next place for 10.
+  - M: Count the counters. That number went in.
   - S: The output is 32. Work backwards: start at the output.
   - S: The machine did + 15. To go back, do the opposite of + 15 to 32.
   - S: Check: put your number into the machine. It must come out as 32.
@@ -391,16 +552,25 @@
   - S: Check the next pair: 112 and 127. The same rule must work for every pair.
   - S: So write the rule.
 - **youdo-0** (line): ★ Find the output. 50 − 7 =
+  - M: Make 50 with tens and ones counters. It goes in.
+  - M: The rule is − 7: take away 7 ones counters. Not enough in a place? Exchange 1 from the next place for 10.
+  - M: Count the counters. That number comes out.
   - S: The input is 50. It goes into the machine.
   - S: The machine does − 7 to every input. Work out 50 − 7.
   - S: So write the output.
 - **youdo-2** (line): ★ Each bicycle has 2 wheels. Complete the table.
+  - M: Make a pile of 2 cubes. It goes in.
+  - M: The rule is × 2: make 1 more pile just like it.
+  - M: Count the cubes. That pile comes out.
   - S: Each bicycle has 2 wheels. The rule is × 2: bicycles × 2 = wheels.
   - S: Check it on a pair you know: 1 × 2 = 2.
   - S: Now do the same to each number of bicycles with no wheels under it: 2 × 2, 5 × 2 and 16 × 2.
   - S: To find the missing bicycles, go back from the wheels. What number × 2 makes 18?
   - S: So write the missing numbers.
 - **youdo-3** (line): ★★ Find the input. Work backwards. The input is
+  - M: Hold 21 cubes. This is the output.
+  - M: Undo − 2: put in 2 cubes.
+  - M: Count the cubes. That pile went in.
   - S: The output is 21. Work backwards: start at the output.
   - S: The machine did − 2. To go back, do the opposite of − 2 to 21.
   - S: Check: put your number into the machine. It must come out as 21.
@@ -411,6 +581,9 @@
   - S: Check: put your number into the machine. It must come out as 350.
   - S: So write the input.
 - **youdo-5** (line): ★★ Complete the function machine.
+  - M: Make a pile of 8 cubes. It goes in.
+  - M: The rule is + 10: put in 10 cubes.
+  - M: Count the cubes. That pile comes out.
   - S: Every input goes through the same machine: + 10.
   - S: For each input, do + 10: 8, 25.
   - S: For an output with no input, work backwards from 14 and 40: do the opposite of + 10.
@@ -424,6 +597,9 @@
   - S: The machine does × 2 to every input. Work out 50 × 2.
   - S: So write the output.
 - **exit-1** (line): Find the input. Rule + 9, output 45. The input is
+  - M: Make 45 with tens and ones counters. This number came out.
+  - M: Undo + 9: take away 9 ones counters. Not enough in a place? Exchange 1 from the next place for 10.
+  - M: Count the counters. That number went in.
   - S: The output is 45. Work backwards: start at the output.
   - S: The machine did + 9. To go back, do the opposite of + 9 to 45.
   - S: Check: put your number into the machine. It must come out as 45.
@@ -435,86 +611,122 @@
 - **pre-2** (quick): ? → − 8 → 2
   - S: Start at the output, 2. Work backwards: do the opposite of − 8.
 - **ido-0** (full): Find the output. Do the first box, then the next box.
-  - M: Make a pile of 3 cubes. Put it in the In box.
-  - M: First box says × 2. Make more piles just like it, until there are 2 piles.
-  - M: Next box says + 1. Put 1 more cube with them.
-  - M: Count the cubes. They come out of the machine.
+  - M: Make a pile of 3 cubes. It goes in.
+  - M: First box, × 2: make 1 more pile just like it.
+  - M: Next box, + 1: put in 1 cube.
+  - M: Count the cubes. That pile comes out.
   - S: The input is 3. It goes into the machine.
   - S: First box: × 2. Work out 3 × 2.
   - S: Last box: + 1. Do + 1 to the answer from the box before.
   - S: So write the output.
 - **ido-1** (full): Find the input. Start at the output. Undo the last box first.
+  - M: Hold 11 cubes. This is the output.
+  - M: Undo + 1: take away 1 cube.
+  - M: Undo × 2: share them into 2 equal piles. Keep 1 pile.
+  - M: Count the cubes. That pile went in.
   - S: The output is 11. Work backwards: start at the output.
   - S: Undo the last box first: do the opposite of + 1 to 11.
   - S: Then undo the first box: do the opposite of × 2.
   - S: Check: put your number into the machine. It must come out as 11.
   - S: So write the input.
 - **wedo-1** (line): Use the function machine to complete the table.
+  - M: Make a pile of 1 cube. It goes in.
+  - M: First box, × 5: make piles just like it, until there are 5 piles.
+  - M: Next box, + 2: put in 2 cubes.
+  - M: Count the cubes. That pile comes out.
   - S: Every input goes through the same machine: × 5, then + 2.
   - S: For each input, do × 5, then + 2: 1, 2, 3, 10.
   - S: So write each missing number.
 - **wedo-2** (line): Find the input. Undo the last box first.
+  - M: Hold 8 cubes. This is the output.
+  - M: Undo − 3: put in 3 cubes.
+  - M: Undo + 10: take away 10 cubes.
+  - M: Count the cubes. That pile went in.
   - S: The output is 8. Work backwards: start at the output.
   - S: Undo the last box first: do the opposite of − 3 to 8.
   - S: Then undo the first box: do the opposite of + 10.
   - S: Check: put your number into the machine. It must come out as 8.
   - S: So write the input.
 - **youdo-0** (line): ★ Find the output.
-  - M: Make a pile of 2 cubes. Put it in the In box.
-  - M: First box says × 5. Make more piles just like it, until there are 5 piles.
-  - M: Next box says + 2. Put 2 more cubes with them.
-  - M: Count the cubes. They come out of the machine.
+  - M: Make a pile of 2 cubes. It goes in.
+  - M: First box, × 5: make piles just like it, until there are 5 piles.
+  - M: Next box, + 2: put in 2 cubes.
+  - M: Count the cubes. That pile comes out.
   - S: The input is 2. It goes into the machine.
   - S: First box: × 5. Work out 2 × 5.
   - S: Last box: + 2. Do + 2 to the answer from the box before.
   - S: So write the output.
 - **youdo-3** (line): ★★ Find the input. Undo the last box first.
+  - M: Hold 19 cubes. This is the output.
+  - M: Undo + 4: take away 4 cubes.
+  - M: Undo × 3: share them into 3 equal piles. Keep 1 pile.
+  - M: Count the cubes. That pile went in.
   - S: The output is 19. Work backwards: start at the output.
   - S: Undo the last box first: do the opposite of + 4 to 19.
   - S: Then undo the first box: do the opposite of × 3.
   - S: Check: put your number into the machine. It must come out as 19.
   - S: So write the input.
 - **exit-0** (pill): Find the output. Input 3, then × 5, then + 4. The output is
-  - M: Make a pile of 3 cubes. Put it in the In box.
-  - M: First box says × 5. Make more piles just like it, until there are 5 piles.
-  - M: Next box says + 4. Put 4 more cubes with them.
-  - M: Count the cubes. They come out of the machine.
+  - M: Make a pile of 3 cubes. It goes in.
+  - M: First box, × 5: make piles just like it, until there are 5 piles.
+  - M: Next box, + 4: put in 4 cubes.
+  - M: Count the cubes. That pile comes out.
   - S: The input is 3. It goes into the machine.
   - S: First box: × 5. Work out 3 × 5.
   - S: Last box: + 4. Do + 4 to the answer from the box before.
   - S: So write the output.
 - **youdo-1** (line): ★ Find the output.
-  - M: Make a pile of 13 cubes. Put it in the In box.
-  - M: First box says − 3. Take 3 cubes away.
-  - M: Next box says ÷ 2. Share them into 2 equal piles. Keep 1 pile.
-  - M: Count the cubes. They come out of the machine.
+  - M: Make a pile of 13 cubes. It goes in.
+  - M: First box, − 3: take away 3 cubes.
+  - M: Next box, ÷ 2: share them into 2 equal piles. Keep 1 pile.
+  - M: Count the cubes. That pile comes out.
   - S: The input is 13. It goes into the machine.
   - S: First box: − 3. Work out 13 − 3.
   - S: Last box: ÷ 2. Do ÷ 2 to the answer from the box before.
   - S: So write the output.
 - **youdo-2** (line): ★ Use the function machine to complete the table.
+  - M: Make a pile of 1 cube. It goes in.
+  - M: First box, × 5: make piles just like it, until there are 5 piles.
+  - M: Next box, + 4: put in 4 cubes.
+  - M: Count the cubes. That pile comes out.
   - S: Every input goes through the same machine: × 5, then + 4.
   - S: For each input, do × 5, then + 4: 1, 5, 8.
   - S: For an output with no input, work backwards from 39: undo the last box first.
   - S: So write each missing number.
 - **youdo-4** (line): ★★ Find the input. Undo the last box first.
+  - M: Make 40 with tens and ones counters. This number came out.
+  - M: Undo × 4: share them into 4 equal piles. Keep 1 pile.
+  - M: Undo − 3: put in 3 ones counters.
+  - M: Count the counters. That number went in.
   - S: The output is 40. Work backwards: start at the output.
   - S: Undo the last box first: do the opposite of × 4 to 40.
   - S: Then undo the first box: do the opposite of − 3.
   - S: Check: put your number into the machine. It must come out as 40.
   - S: So write the input.
 - **exit-1** (line): Find the input. × 5, then − 4, output 51. The input is
+  - M: Make 51 with tens and ones counters. This number came out.
+  - M: Undo − 4: put in 4 ones counters.
+  - M: Undo × 5: share them into 5 equal piles. Keep 1 pile.
+  - M: Count the counters. That number went in.
   - S: The output is 51. Work backwards: start at the output.
   - S: Undo the last box first: do the opposite of − 4 to 51.
   - S: Then undo the first box: do the opposite of × 5.
   - S: Check: put your number into the machine. It must come out as 51.
   - S: So write the input.
 
+## g5-circles
+- **warm-1** (quick): Decimal sequences0.25, 0.5, 0.75,
+  - S: Look at 0.25 and 0.5. Find the jump from 0.25 to 0.5. Then make the same jump from 0.75.
+
 ## g5-compare-and-order-numerator
 - **warm-1** (quick): Function machinesInput 5, × 3, then + 2. Find the output.
   - S: Put 5 into the machine. Do × 3 first, then + 2.
 - **warm-2** (quick): Sequences2, 5, 8, 11,
-  - S: Look at 2 and 5. Find the jump from 2 to 5. Do the numbers go up or down? Then make the same jump from 11.
+  - S: Look at 2 and 5. Find the jump from 2 to 5. Then make the same jump from 11.
+
+## g5-equivalent-fractions-on-a-number-line
+- **warm-2** (quick): SequencesRule: add 3. 0, 3, 6, ,
+  - S: The rule is add 3. Each number is 3 more than the number before. Add 3 to 6.
 
 ## g5-form-ordered-pairs-from-corresponding-terms
 - **pre-1** (quick): Add 3 from 0: 0, 3, 6,
@@ -522,9 +734,9 @@
 
 ## g5-generate-two-sequences-using-two-different-rules
 - **pre-0** (quick): Continue the pattern: 4, 8, 12,
-  - S: Look at 4 and 8. Find the jump from 4 to 8. Do the numbers go up or down? Then make the same jump from 12.
+  - S: Look at 4 and 8. Find the jump from 4 to 8. Then make the same jump from 12.
 - **pre-1** (quick): 5, 10, 15, 20. What is the rule?
-  - S: Look at 5 and 10. Find the jump from 5 to 10. Do the numbers go up or down?
+  - S: Look at 5 and 10. Find the jump from 5 to 10.
 - **ido-0** (full): Start at 0. The rule is Add 3. Write the next terms.
   - M: Start with no cubes.
   - M: Build the next tower: the same, and 3 more cubes.
@@ -592,7 +804,7 @@
 
 ## g5-mixed-questions-with-fractions
 - **warm-2** (quick): Sequences4, 7, 10, 13. Write the next term.
-  - S: Look at 4 and 7. Find the jump from 4 to 7. Do the numbers go up or down? Then make the same jump from 13.
+  - S: Look at 4 and 7. Find the jump from 4 to 7. Then make the same jump from 13.
 
 ## g5-nets-of-3d-shapes
 - **warm-2** (quick): Patterns: add 47, 11, 15, 19,
@@ -604,4 +816,4 @@
 
 ## g5-solve-ratio-problems-with-a-ratio-table
 - **warm-3** (quick): Patterns5, 10, 15,
-  - S: Look at 5 and 10. Find the jump from 5 to 10. Do the numbers go up or down? Then make the same jump from 15.
+  - S: Look at 5 and 10. Find the jump from 5 to 10. Then make the same jump from 15.
