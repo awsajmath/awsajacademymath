@@ -49,14 +49,15 @@
  "pre-2": {
   "goal": "We find: 8/7 as a mixed number.",
   "steps": [
-   "8 sevenths: 7 sevenths make 1 whole.",
-   "8 − 7 = 1. 1 seventh is left.",
-   "So 8/7 = 1 1/7."
+   "8/7 is 8 sevenths. 7 sevenths make 1 whole.",
+   "Shade 8 sevenths on bars of 7 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the sevenths left over.",
+   "So 1 full bar and 1 seventh left over. 8/7 = 1 1/7."
   ],
-  "why": "7 sevenths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "7 sevenths make 1 whole. The full bars are the wholes. The sevenths left over are the fraction.",
   "say": [
    "7 sevenths make 1 whole.",
-   "1 whole, 1 left.",
+   "Ring the wholes, count the rest.",
    "8/7 = 1 1/7."
   ],
   "answer": "8/7 = 1 1/7."

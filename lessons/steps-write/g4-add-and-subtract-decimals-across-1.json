@@ -283,14 +283,14 @@
   "steps": [
    "5 is 2 and 3.",
    "8 + 2 = 10. That fills the ten.",
-   "Then add the 3 left: 10 + 3 = 13.",
-   "So 8 + 5 = 13."
+   "Then add the 3 left to 10.",
+   "So 10 + 3 = 13. 8 + 5 = 13."
   ],
-  "why": "We made 10 first. 10 and 3 make 13.",
+  "why": "We made 10 first. Then we added the 3 left.",
   "say": [
    "8 and 2 make 10.",
    "5 is 2 and 3.",
-   "10 + 3 = 13."
+   "Then add the 3."
   ],
   "answer": "8 + 5 = 13."
  },

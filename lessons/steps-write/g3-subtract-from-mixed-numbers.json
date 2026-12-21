@@ -225,14 +225,15 @@
  "pre-0": {
   "goal": "We find: the whole and the fraction in 3 and 2 sixths.",
   "steps": [
-   "The 3 whole bars make the whole number: 3.",
-   "The part bar has 2 of 6 parts shaded: 2/6.",
+   "Draw 3 2/6: the full bars and the part bar.",
+   "The full bars make the whole number.",
+   "The part bar makes the fraction.",
    "So 3 2/6 is the whole 3 and the fraction 2/6."
   ],
   "why": "A mixed number is wholes and a fraction put together.",
   "say": [
-   "The whole number is 3.",
-   "The fraction is 2/6.",
+   "Full bars make the whole number.",
+   "The part bar makes the fraction.",
    "3 and 2 sixths."
   ],
   "answer": "Whole 3 and fraction 2/6 (3 2/6)."
@@ -268,5 +269,21 @@
    "5 − 3 = 2 fourths."
   ],
   "answer": "1 1/4 − 3/4 = 2/4. It is possible."
+ },
+ "pre-1": {
+  "goal": "We find: 2 and 2 thirds as an improper fraction.",
+  "steps": [
+   "Each whole is 3 thirds.",
+   "Count the thirds in 2 wholes: 3, 6.",
+   "Add the 2 thirds: 6 + 2.",
+   "So 6 + 2 = 8. 2 2/3 = 8/3."
+  ],
+  "why": "Each whole is 3 thirds. We count the thirds in the wholes, then add the part.",
+  "say": [
+   "Each whole is 3 thirds.",
+   "Count the wholes, then add the part.",
+   "2 and 2 thirds = 8 thirds."
+  ],
+  "answer": "2 and 2 thirds = 8 thirds (8/3)."
  }
 }

@@ -293,14 +293,15 @@
  "pre-0": {
   "goal": "We find: 19/15 as a mixed number.",
   "steps": [
-   "19 fifteenths: 15 fifteenths make 1 whole.",
-   "19 − 15 = 4. 4 fifteenths are left.",
-   "So 19/15 = 1 4/15."
+   "19/15 is 19 fifteenths. 15 fifteenths make 1 whole.",
+   "Shade 19 fifteenths on bars of 15 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fifteenths left over.",
+   "So 1 full bar and 4 fifteenths left over. 19/15 = 1 4/15."
   ],
-  "why": "15 fifteenths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "15 fifteenths make 1 whole. The full bars are the wholes. The fifteenths left over are the fraction.",
   "say": [
    "15 fifteenths make 1 whole.",
-   "1 whole, 4 left.",
+   "Ring the wholes, count the rest.",
    "19/15 = 1 4/15."
   ],
   "answer": "19/15 = 1 4/15."

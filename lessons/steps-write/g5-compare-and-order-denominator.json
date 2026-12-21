@@ -412,10 +412,10 @@
   "goal": "We find: (12 − 4) × 3.",
   "steps": [
    "Work out 12 − 4 first. It is inside the ( ): 8.",
-   "Then 8 × 3 = 24.",
-   "So (12 − 4) × 3 = 24."
+   "Then multiply 8 by 3.",
+   "So 8 × 3 = 24. (12 − 4) × 3 = 24."
   ],
-  "why": "The ( ) is a group we work out first, so we make 3 groups of 8.",
+  "why": "The ( ) is a group we work out first. Then we make 3 groups of 8.",
   "say": [
    "Parentheses first.",
    "12 − 4 = 8.",

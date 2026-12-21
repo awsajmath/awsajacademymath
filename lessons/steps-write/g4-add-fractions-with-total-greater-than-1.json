@@ -319,14 +319,15 @@
  "pre-1": {
   "goal": "We find: 9/6 as a mixed number.",
   "steps": [
-   "9 sixths: 6 sixths make 1 whole.",
-   "9 − 6 = 3. 3 sixths are left.",
-   "So 9/6 = 1 3/6."
+   "9/6 is 9 sixths. 6 sixths make 1 whole.",
+   "Shade 9 sixths on bars of 6 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the sixths left over.",
+   "So 1 full bar and 3 sixths left over. 9/6 = 1 3/6."
   ],
-  "why": "6 sixths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "6 sixths make 1 whole. The full bars are the wholes. The sixths left over are the fraction.",
   "say": [
    "6 sixths make 1 whole.",
-   "1 whole, 3 left.",
+   "Ring the wholes, count the rest.",
    "9/6 = 1 3/6."
   ],
   "answer": "9/6 = 1 3/6."

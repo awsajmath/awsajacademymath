@@ -82,17 +82,16 @@
  "exit-0": {
   "goal": "We find: the next 3 numbers, counting on in eighths.",
   "steps": [
-   "Each jump is 1/8. 8/8 make 1 whole.",
-   "Count on: 6/8, 7/8, 8/8. 8/8 is 1.",
-   "Past 1, keep the 1: 1 1/8, 1 2/8, 1 3/8.",
-   "So the next 3 numbers are 1 1/8, 1 2/8 and 1 3/8."
+   "Draw a number line from 0 to 2 in eighths. Mark the numbers you know.",
+   "Each jump is 1/8. 8 eighths make 1 whole.",
+   "Count on 1 eighth for each jump. Past 1, write the 1, then the eighths.",
+   "So 6/8, 7/8, 8/8 = 1, then 1 1/8, 1 2/8, 1 3/8. The next 3 numbers are 1 1/8, 1 2/8 and 1 3/8."
   ],
-  "why": "8 eighths make 1 whole, so after 1 we keep the 1 and count eighths again.",
+  "why": "8 eighths make 1 whole. After 1 we keep the 1 and count eighths again.",
   "say": [
    "After 1, keep the 1.",
-   "1 and 1 eighth,",
-   "1 and 2 eighths,",
-   "1 and 3 eighths."
+   "Count on 1 eighth each jump.",
+   "8 eighths make 1 whole."
   ],
   "answer": "The next 3 numbers are 1 1/8, 1 2/8 and 1 3/8.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -100,18 +99,17 @@
  "exit-1": {
   "goal": "We find: the next 2 numbers, counting on in 3/7.",
   "steps": [
-   "Each jump is 3/7. 7/7 make 1 whole.",
+   "Draw a number line from 1 to 3 in sevenths. Mark the numbers you know.",
+   "Each jump is 3/7. 7 sevenths make 1 whole.",
    "Start at 1 1/7. Jump 3/7: 1 4/7.",
-   "1 4/7 and 3/7 more is 1 7/7. That is 2.",
-   "2 and 3/7 more is 2 3/7.",
-   "So the next 2 numbers are 2 and 2 3/7."
+   "Jump 3/7 two more times. Past a whole, write the whole number, then the sevenths.",
+   "So 1 4/7 + 3/7 = 1 7/7 = 2, and 2 + 3/7 = 2 3/7. The next 2 numbers are 2 and 2 3/7."
   ],
-  "why": "7 sevenths make 1 whole, so 1 and 7 sevenths is 2.",
+  "why": "7 sevenths make 1 whole. 1 and 7 sevenths is 2.",
   "say": [
    "Each jump is 3 sevenths.",
    "7 sevenths make 1.",
-   "1 and 4 sevenths, 2,",
-   "then 2 and 3 sevenths."
+   "Write the whole, then the sevenths."
   ],
   "answer": "The next 2 numbers are 2 and 2 3/7.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -119,15 +117,15 @@
  "ido-0": {
   "goal": "We find: the number the arrow points to.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "Start at 0. Count each jump to the arrow: 1/5, 2/5, 3/5.",
-   "So the arrow points to 3/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "Start at 0. Count 1 fifth for each jump to the arrow.",
+   "So 1/5, 2/5, 3/5. The arrow points to 3/5."
   ],
-  "why": "5 equal intervals make 1 whole, so each jump is 1 fifth.",
+  "why": "5 equal intervals make 1 whole. Each jump is 1 fifth.",
   "say": [
    "5 equal parts: fifths.",
    "I count the jumps from 0.",
-   "The arrow is at 3 fifths."
+   "I touch each mark."
   ],
   "answer": "The arrow points to 3/5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -135,36 +133,33 @@
  "ido-1": {
   "goal": "We find: the numbers in the boxes, counting on in fourths.",
   "steps": [
-   "0 to 1 has 4 equal intervals. Each interval is 1/4.",
-   "4/4 make 1 whole. Past 1, keep the 1.",
-   "Start at 1. Count on: 1 1/4, 1 2/4, 1 3/4.",
-   "Then 1 4/4 is 2.",
-   "So the boxes are 1 1/4, 1 2/4 and 1 3/4."
+   "0 to 1 has 4 equal intervals. Each interval is 1 fourth.",
+   "4 fourths make 1 whole. Past 1, write the 1, then the fourths.",
+   "Start at 1. Count on 1 fourth for each jump. Say each number.",
+   "So 1 1/4, 1 2/4, 1 3/4, then 2. The boxes are 1 1/4, 1 2/4 and 1 3/4."
   ],
-  "why": "After 1 we have 1 whole and some fourths, so we keep the 1.",
+  "why": "After 1 we have 1 whole and some fourths. We keep the 1.",
   "say": [
    "After 1, keep the 1.",
-   "1 and 1 fourth,",
-   "1 and 2 fourths,",
-   "1 and 3 fourths."
+   "Count on 1 fourth each jump.",
+   "Then the next whole is 2."
   ],
   "answer": "The boxes are 1 1/4, 1 2/4 and 1 3/4."
  },
  "ido-2": {
   "goal": "We find: the next 2 numbers, counting on in 2/6.",
   "steps": [
-   "Each jump is 2/6. 6/6 make 1 whole.",
-   "4/6 and 2/6 more is 6/6. That is 1.",
-   "1, then 1 2/6.",
-   "1 2/6 and 2/6 more is 1 4/6.",
-   "1 4/6 and 2/6 more is 1 6/6. That is 2.",
-   "So the next 2 numbers are 1 4/6 and 2."
+   "Draw a number line from 0 in sixths. Mark the numbers you know.",
+   "Each jump is 2/6. 6 sixths make 1 whole.",
+   "The last number is 1 2/6. Jump 2/6, two times.",
+   "Past a whole, write the whole number, then the sixths.",
+   "So 1 2/6 + 2/6 = 1 4/6, and 1 4/6 + 2/6 = 1 6/6 = 2. The next 2 numbers are 1 4/6 and 2."
   ],
-  "why": "6 sixths make 1 whole, so 1 and 6 sixths is 2.",
+  "why": "6 sixths make 1 whole. 1 and 6 sixths is 2.",
   "say": [
    "Each jump is 2 sixths.",
    "6 sixths make 1.",
-   "1 and 4 sixths, 2."
+   "Jump two times."
   ],
   "answer": "The next 2 numbers are 1 4/6 and 2."
  },
@@ -172,46 +167,46 @@
   "goal": "We find: the next number: 1 fifth, 2 fifths, .",
   "steps": [
    "Each jump is 1 fifth.",
-   "1 fifth, 2 fifths, then 1 more fifth.",
+   "Start at 2 fifths. Count on 1 more fifth.",
    "So the next number is 3 fifths (3/5)."
   ],
-  "why": "Each jump adds 1 fifth, so the top number goes up by 1.",
+  "why": "Each jump adds 1 fifth.",
   "say": [
-   "Each step is 1 fifth.",
-   "1 fifth, 2 fifths,",
-   "3 fifths."
+   "Each jump is 1 fifth.",
+   "1 fifth, 2 fifths.",
+   "Then 1 more fifth."
   ],
   "answer": "The next number is 3 fifths (3/5)."
  },
  "wedo-0": {
   "goal": "We find: the numbers in the boxes, counting on in thirds.",
   "steps": [
-   "0 to 1 has 3 equal intervals. Each interval is 1/3.",
-   "1/3, 2/3, 3/3. 3/3 is 1.",
-   "Past 1, keep the 1: 1 1/3, 1 2/3.",
-   "So the boxes are 1 1/3 and 1 2/3."
+   "0 to 1 has 3 equal intervals. Each interval is 1 third.",
+   "3 thirds make 1 whole. Past 1, write the 1, then the thirds.",
+   "Start at 1. Count on 1 third for each jump. Say each number.",
+   "So 1 1/3, 1 2/3, then 2. The boxes are 1 1/3 and 1 2/3."
   ],
-  "why": "3 thirds make 1 whole, so after 1 we keep the 1 and count thirds again.",
+  "why": "3 thirds make 1 whole. After 1 we keep the 1 and count thirds again.",
   "say": [
    "After 1, keep the 1.",
-   "1 and 1 third,",
-   "1 and 2 thirds."
+   "Count on 1 third each jump.",
+   "Then the next whole is 2."
   ],
   "answer": "The boxes are 1 1/3 and 1 2/3."
  },
  "wedo-1": {
   "goal": "We find: the number the arrow points to.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "The arrow is after 1. Start at 1.",
-   "Count on: 1 1/5, 1 2/5, 1 3/5.",
-   "So the arrow points to 1 3/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "The arrow is after 1. Keep the 1.",
+   "Start at 1. Count 1 fifth for each jump to the arrow.",
+   "So 1 1/5, 1 2/5, 1 3/5. The arrow points to 1 3/5."
   ],
-  "why": "The arrow is past 1, so the number is 1 whole and some fifths.",
+  "why": "The arrow is past 1. The number is 1 whole and some fifths.",
   "say": [
-   "5 steps make 1: fifths.",
-   "I start at 1.",
-   "It is 1 and 3 fifths."
+   "5 jumps make 1: fifths.",
+   "The arrow is past 1.",
+   "I start at 1."
   ],
   "answer": "The arrow points to 1 3/5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -219,65 +214,64 @@
  "wedo-3": {
   "goal": "We find: the next 2 numbers, counting back in fourths.",
   "steps": [
-   "Each jump back is 1/4. 4/4 make 1 whole.",
-   "Start at 2. Count back: 1 3/4, 1 2/4.",
-   "Back 1/4 again: 1 1/4. Then 1.",
-   "So the next 2 numbers are 1 1/4 and 1."
+   "Draw a number line up to 2 in fourths. Mark the numbers you know.",
+   "Each jump back is 1/4. 4 fourths make 1 whole.",
+   "The last number is 1 2/4. Count back 1 fourth, two times.",
+   "So 1 1/4, then 1. The next 2 numbers are 1 1/4 and 1."
   ],
-  "why": "Counting back takes away 1 fourth each time, so the fraction part gets smaller.",
+  "why": "Counting back takes away 1 fourth each time. The fraction part gets smaller.",
   "say": [
    "Back means smaller.",
-   "1 and 2 fourths,",
-   "1 and 1 fourth, 1."
+   "Count back 1 fourth.",
+   "Say each number."
   ],
   "answer": "The next 2 numbers are 1 1/4 and 1."
  },
  "youdo-0": {
   "goal": "We find: the numbers in the boxes, counting on in fifths.",
   "steps": [
-   "0 to 1 has 5 equal intervals. Each interval is 1/5.",
-   "5/5 make 1 whole. Past 1, keep the 1.",
-   "Start at 1. Count on: 1 1/5, 1 2/5, 1 3/5, 1 4/5.",
-   "So the boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
+   "0 to 1 has 5 equal intervals. Each interval is 1 fifth.",
+   "5 fifths make 1 whole. Past 1, write the 1, then the fifths.",
+   "Start at 1. Count on 1 fifth for each jump. Say each number.",
+   "So 1 1/5, 1 2/5, 1 3/5, 1 4/5, then 2. The boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
   ],
-  "why": "5 fifths make 1 whole, so after 1 we keep the 1 and count fifths again.",
+  "why": "5 fifths make 1 whole. After 1 we keep the 1 and count fifths again.",
   "say": [
    "After 1, keep the 1.",
-   "1 1/5, 1 2/5.",
-   "Then 1 3/5, 1 4/5."
+   "Count on 1 fifth each jump.",
+   "Then the next whole is 2."
   ],
   "answer": "The boxes are 1 1/5, 1 2/5, 1 3/5 and 1 4/5."
  },
  "youdo-1": {
   "goal": "We find: the next 2 numbers, counting on in tenths.",
   "steps": [
-   "Each jump is 1/10. 10/10 make 1 whole.",
-   "8/10, 9/10, then 10/10 is 1.",
-   "Past 1, keep the 1: 1 1/10, 1 2/10.",
-   "So the next 2 numbers are 1 1/10 and 1 2/10."
+   "Draw a number line from 0 to 2 in tenths. Mark the numbers you know.",
+   "Each jump is 1/10. 10 tenths make 1 whole.",
+   "Count on 1 tenth for each jump. Past 1, write the 1, then the tenths.",
+   "So 9/10, 10/10 = 1, then 1 1/10, 1 2/10. The next 2 numbers are 1 1/10 and 1 2/10."
   ],
-  "why": "10 tenths make 1 whole, so after 1 we keep the 1 and count tenths again.",
+  "why": "10 tenths make 1 whole. After 1 we keep the 1 and count tenths again.",
   "say": [
    "After 9 tenths comes 1.",
    "Keep the 1.",
-   "1 and 1 tenth,",
-   "1 and 2 tenths."
+   "Count on 1 tenth each jump."
   ],
   "answer": "The next 2 numbers are 1 1/10 and 1 2/10."
  },
  "youdo-2": {
   "goal": "We find: the number the arrow points to.",
   "steps": [
-   "0 to 1 has 6 equal intervals. Each interval is 1/6.",
-   "The arrow is after 1. Start at 1.",
-   "Count on: 1 1/6, 1 2/6, 1 3/6, 1 4/6, 1 5/6.",
-   "So the arrow points to 1 5/6."
+   "0 to 1 has 6 equal intervals. Each interval is 1 sixth.",
+   "The arrow is after 1. Keep the 1.",
+   "Start at 1. Count 1 sixth for each jump to the arrow.",
+   "So 1 1/6, 1 2/6, 1 3/6, 1 4/6, 1 5/6. The arrow points to 1 5/6."
   ],
-  "why": "The arrow is past 1, so the number is 1 whole and some sixths.",
+  "why": "The arrow is past 1. The number is 1 whole and some sixths.",
   "say": [
-   "6 steps make 1: sixths.",
-   "I start at 1.",
-   "It is 1 and 5 sixths."
+   "6 jumps make 1: sixths.",
+   "The arrow is past 1.",
+   "I start at 1."
   ],
   "answer": "The arrow points to 1 5/6.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -285,68 +279,68 @@
  "youdo-3": {
   "goal": "We find: the missing numbers, counting on in fifths.",
   "steps": [
-   "Each jump is 1/5. 5/5 make 1 whole.",
-   "After 1 3/5 comes 1 4/5.",
-   "1 4/5 and 1/5 more is 1 5/5. That is 2.",
-   "After 2 comes 2 1/5.",
-   "So the missing numbers are 1 4/5 and 2 1/5."
+   "Draw a number line from 1 to 3 in fifths. Mark the numbers you know.",
+   "Each jump is 1/5. 5 fifths make 1 whole.",
+   "Start at 1 3/5. Count on 1 fifth for each jump. Say each number.",
+   "Past a whole, write the whole number, then the fifths.",
+   "So 1 4/5, then 1 5/5 = 2, then 2 1/5. The missing numbers are 1 4/5 and 2 1/5."
   ],
-  "why": "5 fifths make 1 whole, so 1 and 5 fifths is 2.",
+  "why": "5 fifths make 1 whole. 1 and 5 fifths is 2.",
   "say": [
-   "After 1 and 4 fifths",
-   "comes 2,",
-   "then 2 and 1 fifth."
+   "Count on 1 fifth each jump.",
+   "5 fifths make 1 whole.",
+   "Write the whole, then the fifths."
   ],
   "answer": "The missing numbers are 1 4/5 and 2 1/5."
  },
  "youdo-5": {
   "goal": "We find: the next 2 numbers, counting back in eighths.",
   "steps": [
-   "Each jump back is 1/8. 8/8 make 1 whole.",
-   "Start at 2 1/8. Back 1/8 is 2.",
-   "2 is 1 8/8. Back 1/8 is 1 7/8.",
-   "Back 1/8 again is 1 6/8.",
-   "So the next 2 numbers are 1 7/8 and 1 6/8."
+   "Draw a number line from 1 to 3 in eighths. Mark the numbers you know.",
+   "Each jump back is 1/8. 8 eighths make 1 whole.",
+   "Start at 2 1/8. Back 1/8 is 2. 2 is the same as 1 8/8.",
+   "Count back 1 eighth, two more times.",
+   "So 1 7/8, then 1 6/8. The next 2 numbers are 1 7/8 and 1 6/8."
   ],
-  "why": "2 is the same as 1 and 8 eighths, so 1 eighth back from 2 is 1 and 7 eighths.",
+  "why": "2 is the same as 1 and 8 eighths. 1 eighth back from 2 is 1 and 7 eighths.",
   "say": [
    "Back 1 eighth each jump.",
-   "2 1/8, 2,",
-   "1 7/8, 1 6/8."
+   "2 is 1 and 8 eighths.",
+   "Say each number."
   ],
   "answer": "The next 2 numbers are 1 7/8 and 1 6/8."
  },
  "youdo-6": {
   "goal": "We find: the size of each jump and the next 2 numbers.",
   "steps": [
-   "Compare 1 2/8 and 1 4/8: 2/8 more.",
-   "Each jump is 2/8. 8/8 make 1 whole.",
-   "1 6/8 and 2/8 more is 1 8/8. That is 2.",
-   "2 and 2/8 more is 2 2/8.",
-   "So each jump is 2/8. The next 2 numbers are 2 and 2 2/8."
+   "Draw a number line from 1 to 3 in eighths. Mark the numbers you know.",
+   "Find the jump: how many eighths from 1 2/8 to 1 4/8?",
+   "Make the same jump each time. 8 eighths make 1 whole.",
+   "Past a whole, write the whole number, then the eighths.",
+   "So each jump is 2/8. 1 6/8 + 2/8 = 1 8/8 = 2, and 2 + 2/8 = 2 2/8. The next 2 numbers are 2 and 2 2/8."
   ],
-  "why": "8 eighths make 1 whole, so 1 and 8 eighths is 2.",
+  "why": "8 eighths make 1 whole. 1 and 8 eighths is 2.",
   "say": [
    "Find the jump first.",
-   "Each jump is 2 eighths.",
-   "Then 2, then 2 and 2 eighths."
+   "Make the same jump each time.",
+   "8 eighths make 1 whole."
   ],
   "answer": "Each jump is 2/8. The next 2 numbers are 2 and 2 2/8."
  },
  "youdo-7": {
   "goal": "We find: the missing numbers, counting back in 2/5 from 2.",
   "steps": [
-   "Each jump back is 2/5. 5/5 make 1 whole.",
-   "2, then 1 3/5, then 1 1/5.",
-   "1 1/5 is 6/5. Back 2/5 is 4/5.",
-   "4/5, back 2/5 is 2/5. Back 2/5 again is 0.",
-   "So the missing numbers are 4/5, 2/5 and 0."
+   "Draw a number line up to 2 in fifths. Mark the numbers you know.",
+   "Each jump back is 2/5. 5 fifths make 1 whole.",
+   "2, then 1 3/5, then 1 1/5. 1 1/5 is the same as 6/5.",
+   "Count back 2/5 for each jump. Say each number.",
+   "So 6 fifths take away 2 fifths is 4 fifths. Then 2/5, then 0. The missing numbers are 4/5, 2/5 and 0."
   ],
-  "why": "1 and 1 fifth is 6 fifths, so 2 fifths back is 4 fifths.",
+  "why": "1 and 1 fifth is 6 fifths. 2 fifths back is 4 fifths.",
   "say": [
    "1 and 1 fifth is 6 fifths.",
    "Each jump back is 2 fifths.",
-   "4 fifths, 2 fifths, 0."
+   "Say each number."
   ],
   "answer": "The missing numbers are 4/5, 2/5 and 0."
  }

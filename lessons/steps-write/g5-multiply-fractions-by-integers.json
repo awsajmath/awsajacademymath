@@ -48,14 +48,15 @@
  "pre-1": {
   "goal": "We find: 13/5 as a mixed number.",
   "steps": [
-   "13 fifths: 5 fifths make 1 whole.",
-   "2 wholes use 10 fifths; 3 fifths are left.",
-   "So 13/5 = 2 3/5."
+   "13/5 is 13 fifths. 5 fifths make 1 whole.",
+   "Shade 13 fifths on bars of 5 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fifths left over.",
+   "So 2 full bars and 3 fifths left over. 13/5 = 2 3/5."
   ],
-  "why": "5 fifths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "5 fifths make 1 whole. The full bars are the wholes. The fifths left over are the fraction.",
   "say": [
    "5 fifths make 1 whole.",
-   "2 wholes, 3 left.",
+   "Ring the wholes, count the rest.",
    "13/5 = 2 3/5."
   ],
   "answer": "13/5 = 2 3/5."

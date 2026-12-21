@@ -285,8 +285,8 @@
   "goal": "We find: (6 + 9) ÷ 3.",
   "steps": [
    "Work out 6 + 9 first. It is inside the ( ): 15.",
-   "Then 15 ÷ 3 = 5.",
-   "So (6 + 9) ÷ 3 = 5."
+   "Then divide 15 by 3.",
+   "So 15 ÷ 3 = 5. (6 + 9) ÷ 3 = 5."
   ],
   "why": "The ( ) tell us what to do first.",
   "say": [
@@ -301,8 +301,8 @@
   "goal": "We find: (8 + 4) × 3.",
   "steps": [
    "Work out 8 + 4 first. It is inside the ( ): 12.",
-   "Then 12 × 3 = 36.",
-   "So (8 + 4) × 3 = 36."
+   "Then multiply 12 by 3.",
+   "So 12 × 3 = 36. (8 + 4) × 3 = 36."
   ],
   "why": "The ( ) tell us what to do first.",
   "say": [
@@ -316,15 +316,15 @@
   "goal": "We find: 20 − (3 + 5) × 2.",
   "steps": [
    "Work out 3 + 5 first. It is inside the ( ): 8.",
-   "Then 8 × 2 = 16. × comes before −.",
-   "Then 20 − 16 = 4.",
-   "So 20 − (3 + 5) × 2 = 4."
+   "× comes before −. Multiply: 8 × 2 = 16.",
+   "Then take 16 away from 20.",
+   "So 20 − 16 = 4. 20 − (3 + 5) × 2 = 4."
   ],
   "why": "We do the ( ) first, then × before −.",
   "say": [
    "( ) first, then ×.",
-   "Then take away.",
    "8 × 2 = 16.",
+   "Then take it away from 20.",
    "20 − 16 = 4."
   ],
   "answer": "20 − (3 + 5) × 2 = 4."
@@ -333,8 +333,8 @@
   "goal": "We find: 3 × (5 + 2).",
   "steps": [
    "Work out 5 + 2 first. It is inside the ( ): 7.",
-   "Then 3 × 7 = 21.",
-   "So 3 × (5 + 2) = 21."
+   "Then multiply 3 by 7.",
+   "So 3 × 7 = 21. 3 × (5 + 2) = 21."
   ],
   "why": "The ( ) tell us what to do first.",
   "say": [

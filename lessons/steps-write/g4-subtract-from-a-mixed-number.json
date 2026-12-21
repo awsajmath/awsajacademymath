@@ -343,5 +343,21 @@
    "The answer is 2 5/6."
   ],
   "answer": "4 5/6 − 2 = 2 5/6."
+ },
+ "pre-0": {
+  "goal": "We find: 3 4/5 as a whole number + a fraction.",
+  "steps": [
+   "Draw 3 4/5: the full bars and the part bar.",
+   "The full bars make the whole number.",
+   "The part bar makes the fraction.",
+   "So 3 4/5 = 3 + 4/5."
+  ],
+  "why": "A mixed number is wholes and a fraction put together.",
+  "say": [
+   "Full bars make the whole number.",
+   "The part bar makes the fraction.",
+   "3 4/5 = 3 + 4/5."
+  ],
+  "answer": "3 4/5 = 3 + 4/5."
  }
 }

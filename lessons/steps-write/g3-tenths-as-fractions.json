@@ -50,15 +50,15 @@
  "ido-2": {
   "goal": "We find: the missing tenths on the number line.",
   "steps": [
-   "The line goes from 0 to 1 in tenths.",
-   "Count in tenths: the top number goes up by 1.",
-   "The bottom number stays 10.",
-   "So 3/10, 6/10, 9/10, then 10/10 = 1."
+   "0 to 1 has 10 equal intervals. Each interval is 1 tenth.",
+   "Every part is a tenth. Only the count changes.",
+   "Start at 2/10. Count on 1 tenth for each jump. Say each number.",
+   "So 3/10, then 6/10, then 9/10, then 10/10 = 1."
   ],
-  "why": "The numerator counts on; 10 tenths make 1 whole.",
+  "why": "Each jump adds 1 tenth. 10 tenths make 1 whole.",
   "say": [
    "Count in tenths.",
-   "The top goes up by 1.",
+   "Only the count changes.",
    "10 tenths is 1."
   ],
   "answer": "The missing numbers are 3/10, 6/10, 9/10, and 10/10 = 1.",

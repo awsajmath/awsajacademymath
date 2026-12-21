@@ -262,5 +262,21 @@
    "Count what is left."
   ],
   "answer": "3 3/8 pies"
+ },
+ "pre-2": {
+  "goal": "We find: how many wholes are in 8 fourths.",
+  "steps": [
+   "8 fourths: 4 fourths make 1 whole.",
+   "Shade 8 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the full bars.",
+   "So 8 fourths fill 2 bars. 8 fourths = 2 wholes."
+  ],
+  "why": "4 fourths make 1 whole. Each full bar is 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "Count the full bars.",
+   "8 fourths = 2 wholes."
+  ],
+  "answer": "8 fourths = 2 wholes."
  }
 }

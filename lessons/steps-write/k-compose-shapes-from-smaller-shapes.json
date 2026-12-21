@@ -64,7 +64,7 @@
  "exit-0": {
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
-   "Put the 2 triangles side by side. Match the 2 long sides.",
+   "Put the 2 triangles together. Match the 2 long sides.",
    "Leave no gap between them.",
    "Trace the outside: 2 long sides, 2 short sides.",
    "So they make a rectangle. Circle rectangle."
@@ -83,14 +83,14 @@
   "steps": [
    "Look at the dashed lines inside the rectangle.",
    "Color one small square. Say 1.",
-   "Color each next square once: 2, 3, 4.",
-   "So there are 4 squares. Write 4."
+   "Color each square once. Count as you go.",
+   "So 1, 2, 3, 4. There are 4 squares. Write 4."
   ],
-  "why": "The dashed lines show where the pieces join, and we count each piece once.",
+  "why": "The dashed lines show where the pieces join. We count each piece once.",
   "say": [
    "I touch each piece once.",
-   "1, 2, 3, 4.",
-   "I see 4 squares."
+   "I count as I go.",
+   "I color each piece once."
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -98,12 +98,12 @@
  "ido-0": {
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
-   "Turn one triangle. Put the 2 long sides together.",
+   "Put the 2 triangles together. Match the 2 long sides.",
    "Leave no gap between them.",
    "Trace the outside: 4 sides, all the same, 4 corners.",
    "So they make a square. Circle square."
   ],
-  "why": "With the long sides joined and no gap, the 2 triangles make 4 equal sides and 4 corners.",
+  "why": "The long sides join with no gap. The outside has 4 equal sides and 4 corners.",
   "say": [
    "I join the long sides.",
    "4 equal sides, 4 corners.",
@@ -116,14 +116,14 @@
   "steps": [
    "Look at the dashed lines inside the hexagon.",
    "Start at the top. Color one triangle. Say 1.",
-   "Go around once. Color each triangle once: 2, 3, 4, 5, 6.",
-   "So there are 6 triangles. Write 6."
+   "Go around once. Color each triangle once. Count as you go.",
+   "So 1, 2, 3, 4, 5, 6. There are 6 triangles. Write 6."
   ],
-  "why": "The dashed lines show where the pieces join, and we count each piece once.",
+  "why": "The dashed lines show where the pieces join. We count each piece once.",
   "say": [
    "The dashed lines show the pieces.",
    "I go around once.",
-   "I see 6 triangles."
+   "I color each piece once."
   ],
   "answer": "6",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -131,12 +131,12 @@
  "wedo-0": {
   "goal": "We find: the shape the 2 squares make.",
   "steps": [
-   "Put the 2 squares side by side. Match 2 sides.",
+   "Put the 2 squares together. Match 2 sides that are the same length.",
    "Leave no gap between them.",
    "Trace the outside: 2 long sides, 2 short sides.",
    "So they make a rectangle. Circle rectangle."
   ],
-  "why": "2 squares side by side make 2 long sides and 2 short sides, so the new shape is a rectangle.",
+  "why": "2 squares joined make 2 long sides and 2 short sides.",
   "say": [
    "I join 2 squares.",
    "2 long sides, 2 short.",
@@ -147,16 +147,16 @@
  "wedo-1": {
   "goal": "We find: how many squares are in the rectangle.",
   "steps": [
-   "Look at the 2 dashed lines inside the rectangle.",
+   "Look at the dashed lines inside the rectangle.",
    "Color one small square. Say 1.",
-   "Color each next square once: 2, 3.",
-   "So there are 3 squares. Write 3."
+   "Color each square once. Count as you go.",
+   "So 1, 2, 3. There are 3 squares. Write 3."
   ],
-  "why": "The 2 dashed lines cut the rectangle into pieces, and we count each piece once.",
+  "why": "The 2 dashed lines cut the rectangle into pieces. We count each piece once.",
   "say": [
    "The dashed lines show the pieces.",
-   "2 lines make 3 squares.",
-   "I see 3 squares."
+   "I color each piece once.",
+   "I count as I go."
   ],
   "answer": "3",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -164,24 +164,24 @@
  "wedo-2": {
   "goal": "We find: the shape the 2 triangles make.",
   "steps": [
-   "Put the 2 triangles side by side. Match the 2 short straight sides.",
-   "The joined sides go inside.",
-   "Trace the outside: 3 sides, 3 corners.",
+   "Put the 2 triangles together. Match the 2 short straight sides.",
+   "Leave no gap between them.",
+   "The joined sides go inside. Trace the outside: 3 sides, 3 corners.",
    "So they make a larger triangle. Circle triangle."
   ],
-  "why": "The joined sides go inside, so the outside of the new shape has only 3 sides.",
+  "why": "The joined sides go inside. The outside of the new shape has only 3 sides.",
   "say": [
    "Joined sides go inside.",
    "The outside has 3 sides.",
-   "A larger triangle."
+   "It is a larger triangle."
   ],
   "answer": "a larger triangle"
  },
  "youdo-0": {
   "goal": "We find: the shape the 2 rectangles make.",
   "steps": [
-   "Put one rectangle on top of the other.",
-   "Match the 2 long sides. Leave no gap.",
+   "Put the 2 rectangles together. Match the 2 long sides.",
+   "Leave no gap between them.",
    "Trace the outside: 4 sides, all the same length.",
    "So they make a square. Circle square."
   ],
@@ -198,14 +198,14 @@
   "steps": [
    "Look at the dashed line inside the square.",
    "Color one triangle. Say 1.",
-   "Color the other triangle. Say 2.",
-   "So there are 2 triangles. Write 2."
+   "Color the other triangle. Count on.",
+   "So 1, 2. There are 2 triangles. Write 2."
   ],
-  "why": "The dashed line cuts the square into pieces, and we count each piece once.",
+  "why": "The dashed line cuts the square into pieces. We count each piece once.",
   "say": [
    "The dashed line shows the pieces.",
-   "1, 2.",
-   "I see 2 triangles."
+   "I color each piece once.",
+   "I count as I go."
   ],
   "answer": "2",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -215,14 +215,14 @@
   "steps": [
    "Look at the dashed lines inside the big square.",
    "Color one small square. Say 1.",
-   "Count the top, then the bottom: 2, 3, 4.",
-   "So there are 4 squares. Write 4."
+   "Count the top, then the bottom. Color each square once.",
+   "So 1, 2, 3, 4. There are 4 squares. Write 4."
   ],
-  "why": "The dashed lines show where the pieces join, and we count each piece once.",
+  "why": "The dashed lines show where the pieces join. We count each piece once.",
   "say": [
    "The dashed lines show the pieces.",
    "Top, then bottom.",
-   "I see 4 squares."
+   "I color each piece once."
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -232,14 +232,14 @@
   "steps": [
    "Look at the dashed lines inside the big triangle.",
    "Color one small triangle. Say 1.",
-   "Color the rest once: 2, 3, 4. Count the middle one too.",
-   "So there are 4 triangles. Write 4."
+   "Color the rest once. Count the middle one too.",
+   "So 1, 2, 3, 4. There are 4 triangles. Write 4."
   ],
-  "why": "The dashed lines show where the pieces join, and the middle piece counts too.",
+  "why": "The dashed lines show where the pieces join. The middle piece counts too.",
   "say": [
    "The dashed lines show the pieces.",
    "I count the middle one too.",
-   "I see 4 triangles."
+   "I color each piece once."
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -248,15 +248,15 @@
   "goal": "We find: how many squares are in the shape.",
   "steps": [
    "Look at the dashed lines inside the big shape.",
-   "Count the top row first, then the bottom row.",
-   "Color each square once: 1, 2, 3, 4.",
-   "So there are 4 squares. Write 4."
+   "Color one small square. Say 1.",
+   "Count the top row first, then the bottom row. Color each square once.",
+   "So 1, 2, 3, 4. There are 4 squares. Write 4."
   ],
-  "why": "The dashed lines show where the pieces join, and we count each piece once.",
+  "why": "The dashed lines show where the pieces join. We count each piece once.",
   "say": [
    "The dashed lines show the pieces.",
    "Top row, then bottom.",
-   "I see 4 squares."
+   "I color each piece once."
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -267,14 +267,14 @@
    "Look at the dashed lines inside the rectangle.",
    "Count the triangles in the left square: 2.",
    "Count the triangles in the right square: 2.",
-   "2 + 2 = 4.",
-   "So there are 4 triangles. Write 4."
+   "Add the two numbers.",
+   "So 2 + 2 = 4. There are 4 triangles. Write 4."
   ],
-  "why": "Each square in the rectangle has 2 triangles, and 2 and 2 make 4.",
+  "why": "Each square in the rectangle has 2 triangles. We add the two squares.",
   "say": [
    "Each square has 2 triangles.",
-   "2 and 2",
-   "make 4 triangles."
+   "Add the two squares.",
+   "2 and 2 make 4."
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."

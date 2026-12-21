@@ -114,14 +114,15 @@
  "warm-2": {
   "goal": "We find: 9 fourths as a mixed number.",
   "steps": [
-   "9 fourths: 4 fourths make 1 whole.",
-   "2 wholes use 8 fourths; 1 fourth is left.",
-   "So 9/4 = 2 1/4."
+   "9/4 is 9 fourths. 4 fourths make 1 whole.",
+   "Shade 9 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the fourths left over.",
+   "So 2 full bars and 1 fourth left over. 9/4 = 2 1/4."
   ],
-  "why": "4 fourths make 1 whole, so we make as many wholes as we can and keep the rest.",
+  "why": "4 fourths make 1 whole. The full bars are the wholes. The fourths left over are the fraction.",
   "say": [
    "4 fourths make 1 whole.",
-   "2 wholes, 1 left.",
+   "Ring the wholes, count the rest.",
    "9/4 = 2 1/4."
   ],
   "answer": "9/4 = 2 1/4 (2 and 1 fourth)."
@@ -245,5 +246,21 @@
    "Both are 10."
   ],
   "answer": "5/6 × 12 is 10. 5/6 of 12 is 10."
+ },
+ "pre-1": {
+  "goal": "We find: how many wholes are in 8/4.",
+  "steps": [
+   "8 fourths: 4 fourths make 1 whole.",
+   "Shade 8 fourths on bars of 4 parts. Fill one bar before the next.",
+   "Ring each full bar. Count the full bars.",
+   "So 8 fourths fill 2 bars. 8/4 = 2 wholes."
+  ],
+  "why": "4 fourths make 1 whole. Each full bar is 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "Count the full bars.",
+   "8/4 = 2 wholes."
+  ],
+  "answer": "8/4 = 2 wholes."
  }
 }
