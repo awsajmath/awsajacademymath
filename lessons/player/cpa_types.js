@@ -15690,7 +15690,9 @@
       make = [{ text: `Take ${mat(hi)}.`, pic: () => pvlChart(hi, { cnt: {} }) },
         { text: `Put ${tool} on, one place at a time, from the left, the same as the ${fromW ? 'words' : 'chart'}.`, pic: () => pvlChart(hi, { cnt: c }) },
         { text: `Count the counters in each place.${emptyP(miss)}`, pic: miss.length ? () => pvlChart(hi, { cnt: c, gray: miss }) : null }];
-      see = [{ text: `Write each count in its place in a place value chart.${miss.length ? ' ' + noP(miss) : ''} Each group of 3 places is one part of the number.`, pic: () => pvlChart(hi, { cells }) }];
+      qk = { text: `Write each count in its place in a place value chart.${miss.length ? ' ' + noP(miss) : ''} Each group of 3 places is one part of the number.`, pic: () => pvlChart(hi, { cells }) };
+      see = miss.length ? [{ text: 'Write each count in its place in a place value chart.', pic: () => pvlChart(hi, { cells }) },
+        { text: `${noP(miss)} Each group of 3 places is one part of the number.`, pic: () => pvlChart(hi, { cells, gray: miss }) }] : [qk];
       if (extra) { const GR = grpOf(fmt(Object.keys(c).reduce((v, k) => v + c[k] * Math.pow(10, +k), 0)), hi);
         GR.forEach(([g], i) => see.push({ text: g === 'Ones' ? 'Then read the ones group.' : `Read the ${gl(g)} group. Say it, then say "${g === 'Millions' ? 'million' : 'thousand'}".`, pic: () => pvlChart(hi, { cells, shade: g }) }));
         see.push({ text: 'So write the number. Then write it in words.' }); }
@@ -15733,8 +15735,11 @@
       const [dg, x] = items[0], d = dig(x), hi = hiOf(x), k = +Object.keys(d).find(q => String(d[q]) === dg);
       make = [{ text: `Make ${x} with ${tool} on ${mat(hi)}.`, pic: () => pvlChart(hi, { cnt: d }) },
         { text: `Find the ${dg} counters. Which counters are they? What are they worth together?`, pic: () => pvlChart(hi, { cnt: d, ring: k }) }];
-      see = [{ text: `Write ${x} in a place value chart. Ring the ${dg}. Which place is it in?`, pic: () => pvlChart(hi, { cells: d, ring: k }) },
-        { text: `So write the value of the ${dg}.${items.length > 1 ? ` Do ${cmdList(items.slice(1).map(z => z[1]))} the same way.` : ''}` }];
+      qk = { text: `Write ${x} in a place value chart. Ring the ${dg}. Which place is it in?`, pic: () => pvlChart(hi, { cells: d, ring: k }) };
+      see = [{ text: `Write ${x} in a place value chart.`, pic: () => pvlChart(hi, { cells: d }) },
+        { text: `Ring the ${dg}. Which place is it in?`, pic: () => pvlChart(hi, { cells: d, ring: k }) }];
+      if (items.length > 1) see.push({ text: `Do the same for ${cmdList(items.slice(1).map(z => z[1]))}: write ${items.length > 2 ? 'each' : 'it'} in the chart and ring the ${dg}.` }, { text: `So write the value of each ${dg}.` });
+      else see.push({ text: `So write the value of the ${dg}.` });
     } else if (kind === 'standard') {
       const cc = {}, pk = {}; parts.forEach(p => { const pd = dig(p), k = +Object.keys(pd).find(q => pd[q]); cc[k] = pd[k]; pk[k] = p; });
       const hi = Math.max(...Object.keys(cc).map(Number)), cells = {}, cnt = {}, miss = [];
@@ -15768,7 +15773,9 @@
       const z = Object.keys(d).map(Number).filter(k => !d[k]);
       make = [{ text: `Make ${n} with ${tool} on ${mat(hi)}.`, pic: () => pvlChart(hi, { cnt: d }) },
         { text: `Each place is one part. What is each group of counters worth?${parts.length ? ' The given parts are gray.' : ''}`, pic: () => pvlChart(hi, { cnt: d, gray: giv }) }];
-      see = [{ text: `Write ${n} in a place value chart. Under each digit${parts.length ? ' with no part given' : ''}, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) },
+      qk = { text: `Write ${n} in a place value chart. Under each digit${parts.length ? ' with no part given' : ''}, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) };
+      see = [{ text: `Write ${n} in a place value chart.`, pic: () => pvlChart(hi, { cells: d, gray: giv }) },
+        { text: `Under each digit${parts.length ? ' with no part given' : ''}, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) },
         { text: `So write the missing part${un.length > 1 ? 's' : ''} in the part-whole model.` }];
     }
     if (quick) return { type: 'place-value-large', kind, make: [], see: [qk || see[0]] };
@@ -15906,7 +15913,8 @@
     const ten = n => n <= 10, cs = (n, x) => `${n} ${x}${n === 1 ? '' : 's'}`;
     const tensOnes = n => { const tt = Math.floor(n / 10), u = n % 10; return `${tt} ten${tt === 1 ? '' : 's'}${u ? ` and ${u} one${u === 1 ? '' : 's'}` : ''}`; };
     const rule = 'No dot left over: even. 1 dot left over: odd.', dRule = '0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.';
-    const countOn = 'Count the top row. Then count on along the bottom row.';
+    const countOn = 'Count the top row. Then count on along the bottom row.', countOnF = n => n <= 5 ? countOn : 'Count the top frame. Then count on in the bottom frame.';   // 2 frames from 6
+    const loopT = `Draw a loop ${/\bround\b/.test(w) ? 'round' : 'around'} each pair.`;   // the card's own word if it says "round"
     const shareSee = n => [{ text: 'Draw a box with 2 equal parts.', pic: () => dhShare(n, { shown: 0 }) },
       { text: `Draw the ${n} dots, 1 in each part in turn, until all ${n} are drawn.`, pic: () => dhShare(n, { shown: 2 }) },
       { text: 'Count the dots in 1 part.', pic: () => dhShare(n, { ring: true }) }];
@@ -15922,7 +15930,7 @@
       return ret('double', [{ text: `Put ${cs(n, 'red counter')} on one side of a line.`, pic: () => dhMirror(n, { one: true }) },
         { text: `Put the same again on the other side: ${cs(n, 'blue counter')}.`, pic: () => dhMirror(n) }, { text: 'Count them all.' }],
         [{ text: `Double ${n} is ${n} + ${n}. Double means × 2.` }, { text: dhDraw(n), pic: () => dhF(n) },
-          { text: countOn, pic: () => dhF(n, { ask: true }) }, { text: `So write the number that is doubled before × 2. Then write double ${n}.` }]);
+          { text: countOnF(n), pic: () => dhF(n, { ask: true }) }, { text: `So write the number that is doubled before × 2. Then write double ${n}.` }]);
     }
     if (/\b(True|False|Explain|Why|Which|Match|Choose|correct|right|wrong|always|sometimes|never|know|says?|thinks?|same number of|not the same|not equal)\b|Yes ?No|[a-d]\)|[×÷\/<>−]|\d\.\d|\b(cm|m|mm|km|kg|g|ml|l|QR|dh|hours?|minutes?)\b/.test(w)) return null;
 
@@ -15941,14 +15949,14 @@
     if (m) {
       const ns = m[1].match(/\d+/g).map(Number); if (ns.some(v => v < 1 || v > 20)) return null;
       return ret('odd-even', [{ text: `Make ${cmdList(ns.map(String))} with cubes in pairs.` }, { text: 'Look for a cube with no partner.' }],
-        ns.map(v => ({ text: `Draw ${v} dots in pairs. Draw a loop round each pair.`, pic: () => dhPairs(v, { loops: true }) })).concat([{ text: rule }, { text: 'So circle odd or even for each number.' }]));
+        ns.map(v => ({ text: `Draw ${v} dots in pairs. ${loopT}`, pic: () => dhPairs(v, { loops: true }) })).concat([{ text: rule }, { text: 'So circle odd or even for each number.' }]));
     }
     // the hidden tens digit: "The tens digit is hidden. Is it odd or even? ?6 odd even"
     m = /^The tens digit is hidden\. Is it odd or even\? ?\?(\d) odd even$/.exec(w);
     if (m) {
       const d = +m[1];
       return ret('odd-even', [{ text: 'Cover the tens digit with your hand.' }, { text: d ? `Take ${cs(d, 'cube')} for the ones. Put them in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d, { lab: 'cubes' }) : null }],
-        [{ text: `Look at the ones digit: ${d}. The tens are always in pairs.`, pic: () => dhDigit('?' + d) }].concat(d ? [{ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. Draw a loop round each pair.`, pic: () => dhPairs(d, { loops: true }) }] : [], [{ text: dRule }, { text: 'So circle odd or even.' }]));
+        [{ text: `Look at the ones digit: ${d}. The tens are always in pairs.`, pic: () => dhDigit('?' + d) }].concat(d ? [{ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. ${loopT}`, pic: () => dhPairs(d, { loops: true }) }] : [], [{ text: dRule }, { text: 'So circle odd or even.' }]));
     }
 
     // odd or even for 1 number: "Make groups of 2. Is 12 odd or even? odd even", "Circle the pairs. Is 11 odd or even? pairs. left over. 11 is odd even"
@@ -15970,7 +15978,7 @@
       if (m && n <= 20) {
         if (quick) return ret('odd-even', [], [{ text: `Put ${n} dots in pairs. Is 1 dot left over?`, pic: () => dhPairs(n, { ask: true }) }]);
         const lp = o => () => dhPairs(n, Object.assign({ loops: true }, o));
-        const sk = [{ text: `Draw ${n} dots in pairs: 2 in each column.`, pic: () => dhPairs(n) }, { text: 'Draw a loop round each pair.', pic: lp() }];
+        const sk = [{ text: `Draw ${n} dots in pairs: 2 in each column.`, pic: () => dhPairs(n) }, { text: loopT, pic: lp() }];
         if (pairs) sk.push({ text: 'Count the loops: that is the pairs. Count the dots left over.', pic: lp({ ask: true }) }, { text: rule }, { text: 'So write both numbers. Circle odd or even.' });
         else if (fact) sk.push({ text: rule }, { text: 'Count the top row. Count the bottom row. They are the same.', pic: lp({ ask: true }) }, { text: 'So circle odd or even. Write the doubles fact.' });
         else sk.push({ text: `Look at the end. ${rule}`, pic: lp({ ask: true }) }, { text: 'So circle odd or even.' });
@@ -15982,9 +15990,10 @@
       const mk = m ? [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: n < 100 ? () => dhRods([n]) : null },
         { text: 'Each ten makes 5 pairs, with none left over.' }, { text: d ? `Put the ${d} ones cubes in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d, { lab: 'cubes' }) : null }]
         : [{ text: `Take ${d} cube${d === 1 ? '' : 's'} for the ones.` }, { text: d ? `Put the ${d} cube${d === 1 ? '' : 's'} in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d, { lab: 'cubes' }) : null }];
-      const sk = [{ text: m ? `Look at the ones digit of ${n}. It is ${d}. The tens are always in pairs.` : `The number ends in ${d}. The ones digit is ${d}. The tens are always in pairs.`, pic: m ? () => dhDigit(n) : null }];
-      if (d) sk.push({ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. Draw a loop round each pair.`, pic: () => dhPairs(d, { loops: true }) });
-      sk.push({ text: dRule }, { text: 'So circle odd or even.' });
+      const oBlank = m && /The ones digit is/.test(w);   // the card asks for the ones digit too
+      const sk = [{ text: m ? `Look at the ones digit of ${n}.${oBlank ? '' : ` It is ${d}.`} The tens are always in pairs.` : `The number ends in ${d}. The ones digit is ${d}. The tens are always in pairs.`, pic: m ? () => dhDigit(n) : null }];
+      if (d) sk.push({ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. ${loopT}`, pic: () => dhPairs(d, { loops: true }) });
+      sk.push({ text: dRule }, { text: oBlank ? 'So write the ones digit. Then circle odd or even.' : 'So circle odd or even.' });
       return ret('odd-even', mk, sk);
     }
 
@@ -16007,7 +16016,7 @@
         : [{ text: `Put ${cs(n, 'counter')} on a ten frame. That is 1 half.`, pic: () => dhTwo(n, { one: true }) }, { text: `The other half is the same. Put ${n} more on a second ten frame.`, pic: () => dhTwo(n) }];
       return ret('half-missing', mk,
         [{ text: `Both halves are ${n}. The whole is ${n} + ${n}.` }, { text: dhDraw(n), pic: () => dhF(n) },
-          { text: countOn, pic: () => dhF(n, { ask: true }) }, { text: 'So write the whole.' }]);
+          { text: countOnF(n), pic: () => dhF(n, { ask: true }) }, { text: 'So write the whole.' }]);
     }
 
     // a missing double: "Use counters to help. Complete. Double is 4.", "I double a number. I get 8. Find the number. Double is 8.", "Write the same number in both boxes. + = 8"
@@ -16015,8 +16024,9 @@
       || /^Write the same number in both boxes\. \+ = (\d+)$/.exec(w) || /^[A-Z][a-z]+ doubles some [a-z]+\. Now there are (\d+)\. How many were there first\? Double is \1\.$/.exec(w);
     if (m) {
       const n = +m[1], boxes = /both boxes/.test(w); if (n < 2 || n % 2 || n > 20) return null;
+      const story = /^[A-Z][a-z]+ doubles some/.test(w) ? [{ text: /^(K|G1)$/.test(G) ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' }, { text: `Circle ${n}.` }] : [];
       return ret('double-missing', plates(n).concat([{ text: 'Check that the 2 plates have the same number.' }]),
-        shareSee(n).concat([{ text: boxes ? 'So write it in both boxes.' : 'So write the number.' }]), shareQ(n));
+        story.concat(shareSee(n)).concat([{ text: boxes ? 'So write it in both boxes.' : 'So write the number.' }]), shareQ(n));
     }
     // a story of 2 equal lines: "10 children stand in 2 equal lines. How many in each line? 10 = +"
     m = /^(\d+) ([a-z]+) stand in 2 equal lines\. How many in each line\? \1 = \+$/.exec(w);
@@ -16094,7 +16104,7 @@
       const n = ns[0]; if (n < 0 || n > 50) return null;
       const soT = fills > 1 ? 'So write the answer in each box.' : `So write double ${n}.`;
       if (n === 0) return ret('double', [{ text: 'Hold 2 empty cups: no counters in each cup.' }, { text: 'Count them all.' }],
-        [{ text: 'Double 0 means 0 and 0 more.' }, { text: 'Draw a ten frame. Draw 0 dots on top and 0 below.', pic: () => dhOne(0, { ask: true }) }, { text: soT }]);
+        [{ text: 'Double 0 means 0 and 0 more.' }, { text: 'Draw a ten frame. Leave it empty: 0 dots on top and 0 below.', pic: () => dhOne(0, { ask: true }) }, { text: soT }]);
       if (n === 10) return ret('double', [{ text: 'Take 1 ten rod.', pic: () => dhRods([10]) }, { text: 'Take the same again: 1 more ten rod.', pic: () => dhRods([10, 10]) }],
         [{ text: 'Draw 1 stick for 10. Draw the same again.', pic: () => dhRods([10, 10]) }, { text: 'Count in tens.' }, { text: soT }],
         { text: 'Double 10 is 1 ten and 1 more ten. Count in tens.', pic: () => dhRods([10, 10]) });
@@ -16105,7 +16115,7 @@
           { text: `Put the same again on the other side: ${cs(n, 'blue counter')}.`, pic: () => dhMirror(n) },
           { text: 'Count them all.' }],
           [{ text: `Double ${n} means ${n} and ${n} more.` }, { text: dhDraw(n), pic: () => dhF(n) },
-            { text: countOn, pic: () => dhF(n, { ask: true }) }, { text: soT }], q);
+            { text: countOnF(n), pic: () => dhF(n, { ask: true }) }, { text: soT }], q);
       }
       const tt = Math.floor(n / 10) * 10, u = n % 10;
       if (quick) return ret('double', [], [{ text: u ? `Double ${n}: double ${tt}, double ${u}, then add.` : `Double ${n}: double ${tt / 10} tens.`, pic: () => dhBars(n, { split: u ? [tt, u] : null, ask: true }) }]);
@@ -16313,12 +16323,13 @@
         qk = { text: 'The red beads are 1 ten. Say 10. Count on the white beads.', pic: () => tnBeads(O, { ten: true }) };
       } else if (K.cubes) {
         make = [{ text: 'Take 1 ten rod and some cubes, the same as the card.', pic: () => toB10(1, O, { oc: RED }) }, { text: 'The rod is 1 ten. Touch each cube that is not in the rod and count.' }];
-        see = [{ text: 'Draw 2 ten frames. Fill the first frame: that is the ten rod. Draw a dot in the next frame for each single cube.', pic: fr({}) }, { text: 'Count the dots in the next frame. Tick each one.', pic: fr({ ten: true, tick: 1 }) }, { text: so }];
+        see = [{ text: 'Draw 2 ten frames. Fill the first frame: that is the ten rod. Draw a dot in the next frame for each single cube.', pic: fr({}) }, { text: 'The full frame is 1 ten: say 10. Then tick each dot in the next frame as you count on.', pic: fr({ ten: true, tick: 1 }) }, { text: so }];
         qk = { text: 'The rod is 1 ten. Count the cubes that are not in the rod.', pic: () => toB10(1, O, { oc: RED }) };
       } else {
         make = [{ text: 'Fill 1 ten frame with 10 counters.', pic: fr0 }, { text: `Put ${os} in the next frame.`, pic: fr({}) }, { text: 'Say 10 for the full frame. Then count on the counters in the next frame.' }];
         see = [{ text: `Draw 2 ten frames. Fill the first frame. Draw ${ds} in the next frame.`, pic: fr({}) },
           { text: 'The full frame is 1 ten: say 10. Then tick each dot in the next frame as you count on.', pic: fr({ ten: true, tick: 1 }) }, { text: so }];
+        if (K.ask === 'name') see.unshift({ text: 'Read it two times. Teacher reads, class says it back.' }, { text: `Circle 1 full ten frame and ${O}.` });   // a story
         qk = { text: K.ask === 'make' ? `Think of a full ten frame and ${O} more counter${O === 1 ? '' : 's'}. Say 10. Then count on ${O}.` : 'The full frame is 10. Say 10. Then count on the counters in the next frame.', pic: fr({ ten: true }) };
       }
     } else if (K.k === 'draw') {
