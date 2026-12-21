@@ -1349,6 +1349,7 @@
     return h("div", { className: "hm2-path big", "data-hm2-path": mode },
       h("div", { className: "hm2-pk" }, h("span", { className: "mono" }, "Your path" + (mode === "ended" ? " \u00b7 new unit" : "")), h("span", { className: "hm2-pt" }, title),
         mode === "new" ? h("button", { type: "button", className: "hm-link-btn hm2-ms", "data-act": "setup", onClick: openSetup }, "More settings") : null,
+        h("button", { type: "button", className: "aw-how awg-gb", "data-act": "guides", title: "Guides: groups, units and when to give assessments, step by step", onClick: function (e) { if (window.AwsajGuides) window.AwsajGuides.open("groups", 0, e.currentTarget); else location.href = "guides.html"; } }, "Guides"),
         h("button", { type: "button", className: "aw-how", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works")),
       h("ol", { className: "hm2-steps" }, STEPS.map(function (n, k) {
         var st = k < cur ? "done" : k === cur ? "now" : "";
@@ -1385,7 +1386,8 @@
       props.sub ? h("span", { className: "hm2-slims" }, props.sub) : null,
       props.go ? h("button", { type: "button", className: "hm2-black", "data-act": "setup2", onClick: function () { openSetup2(props.cur); } }, props.go) : null,
       h("button", { type: "button", className: "hm2-lk", "data-act": "showsteps", "aria-expanded": "false", onClick: props.onOpen }, "Show steps \u25be"),
-      h("button", { type: "button", className: "aw-how", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works"),
+      h("button", { type: "button", className: "aw-how awg-gb", "data-act": "guides", title: "Guides: groups, units and when to give assessments, step by step", onClick: function (e) { if (window.AwsajGuides) window.AwsajGuides.open("groups", 0, e.currentTarget); else location.href = "guides.html"; } }, "Guides"),
+        h("button", { type: "button", className: "aw-how", "data-howto": "home", title: "How this works: a short guide to this page" }, "How this works"),
       help[1]);
   }
 

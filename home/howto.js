@@ -8,6 +8,8 @@
   if (window.AwsajHowto) return;
   const me = document.currentScript && document.currentScript.src;
   if (me && !document.querySelector('link[href*="howto.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.replace(/howto\.js(\?.*)?$/, 'howto.css'); document.head.appendChild(l); }
+  // the Guides (Tim 21 Dec): the three teacher guides and a guide on every section (home/guides.js, its own CSS)
+  if (me && !window.AwsajGuides && !document.querySelector('script[src*="guides.js"]')) { const g = document.createElement('script'); g.src = me.replace(/howto\.js(\?.*)?$/, 'guides.js'); document.head.appendChild(g); }
   const GROUPING = 'Analyze your class for natural groupings, and take class dynamics into account. 1 to 3 groups is generally best. Groups and pathways can be changed any time.';
   const PAGES = {
     home: { title: 'Home', sub: 'Your class at a glance',
@@ -94,7 +96,9 @@
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-howto]');
     if (!b || !PAGES[b.dataset.howto]) return;
-    e.preventDefault(); open(b.dataset.howto, b);
+    e.preventDefault();
+    // a guide on every section (Tim 21 Dec): light up each part of the page in turn; the list panel stays one click away
+    if (window.AwsajGuides && !b.hasAttribute('data-howto-list')) window.AwsajGuides.tour(b.dataset.howto, b); else open(b.dataset.howto, b);
   });
 
   /* Hover tips (help access 1): buttons, chips and assessment names that had no tip get a title, so tips.js shows the
