@@ -1,7 +1,6 @@
 /* Symmetry: the drawings and the shape geometry (tools audit 18 Dec; Tim approved the mockup "Build it as shown"). Approved
    mockup: mockups/symmetry_mock.html (panels A1, A-G), 36-symmetry-rebuild-before-after.png. The mockup's draw functions are
-   here as they were: big clip-art shapes (a flat bright fill, a darker band bottom-right, a white shine near the top-left
-   corner, a thick dark outline, a soft shadow), a thick dashed mirror line with a light halo, the fold result (a match: the
+   here as they were: big clip-art shapes (a flat bright fill, a thick dark outline), a thick dashed mirror line with a light halo, the fold result (a match: the
    half green; no match: the part that sticks out solid orange, the gap orange stripes), round tick / cross badges, numbered
    dots, chips, a readout bubble, arrows whose heads follow the curve, the grid with clip-art squares, the hand.
    window.AwsajSymArt is used by tk/symmetry.js. Every draw function returns an SVG string. Clip and pattern ids come from a
@@ -209,29 +208,10 @@
   }
 
   /* ---------- drawing ---------- */
-  // a clip-art shape: fill, a dark band bottom-right, a white shine near the top-left corner, a thick outline
-  function shapeArt(pts, col, { sh = 9, shine = true, shadow = true, w = LW, circ = null } = {}) {
-    const d = circ ? `M${f2(circ[0] - circ[2])} ${f2(circ[1])}A${f2(circ[2])} ${f2(circ[3])} 0 1 0 ${f2(circ[0] + circ[2])} ${f2(circ[1])}A${f2(circ[2])} ${f2(circ[3])} 0 1 0 ${f2(circ[0] - circ[2])} ${f2(circ[1])}Z` : P(pts), id = uid('k'), [cx] = cen(pts);
-    let o = '';
-    if (shadow) { const ys = Math.max(...pts.map(p => p[1])), xs = pts.map(p => p[0]); o += `<ellipse cx="${f2(cx + 6)}" cy="${f2(ys + 14)}" rx="${f2((Math.max(...xs) - Math.min(...xs)) * 0.46)}" ry="9" fill="#3A2A1A" opacity=".13"/>`; }
-    o += `<clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="${col.d}"/><g clip-path="url(#${id})"><path d="${d}" transform="translate(${-sh} ${-sh})" fill="${col.f}"/></g>`;
-    if (shine && circ) {
-      const [x, y, rx, ry] = circ;
-      o += `<path d="M${f2(x - rx * 0.72)} ${f2(y - ry * 0.36)}A${f2(rx * 0.8)} ${f2(ry * 0.8)} 0 0 1 ${f2(x - rx * 0.3)} ${f2(y - ry * 0.74)}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/>`;
-    } else if (shine && pts.length >= 3) {
-      // a short white streak inset along the edges at the top-left-most corner
-      let k = 0, best = 1e9; pts.forEach((p, i) => { const v = p[0] + p[1]; if (v < best) { best = v; k = i; } });
-      const n = pts.length, a = pts[(k - 1 + n) % n], v = pts[k], b = pts[(k + 1) % n];
-      const la = Math.hypot(a[0] - v[0], a[1] - v[1]) || 1, lb = Math.hypot(b[0] - v[0], b[1] - v[1]) || 1;
-      const bis = [(a[0] - v[0]) / la + (b[0] - v[0]) / lb, (a[1] - v[1]) / la + (b[1] - v[1]) / lb];
-      const bl = Math.hypot(...bis) || 1, inset = Math.min(20, Math.min(la, lb) * 0.22), V = [v[0] + bis[0] / bl * inset, v[1] + bis[1] / bl * inset];
-      const ln = (q, t) => { const L = Math.hypot(q[0] - v[0], q[1] - v[1]) || 1; return [V[0] + (q[0] - v[0]) / L * t, V[1] + (q[1] - v[1]) / L * t]; };
-      const ta = Math.min(46, la * 0.3), tb = Math.min(46, lb * 0.3), A2 = ln(a, ta), B2 = ln(b, tb);
-      o += `<path d="M${f2(A2[0])} ${f2(A2[1])}L${f2(V[0])} ${f2(V[1])}L${f2(B2[0])} ${f2(B2[1])}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>`;
-      if (la > 60) { const D2 = ln(a, ta + 16); o += `<circle cx="${f2(D2[0])}" cy="${f2(D2[1])}" r="4" fill="#fff" opacity=".9"/>`; }
-    }
-    o += `<path d="${d}" fill="none" ${SK(1, w)}/>`;
-    return o;
+  // a plain shape: a flat fill and a thick outline
+  function shapeArt(pts, col, { w = LW, circ = null } = {}) {
+    const d = circ ? `M${f2(circ[0] - circ[2])} ${f2(circ[1])}A${f2(circ[2])} ${f2(circ[3])} 0 1 0 ${f2(circ[0] + circ[2])} ${f2(circ[1])}A${f2(circ[2])} ${f2(circ[3])} 0 1 0 ${f2(circ[0] - circ[2])} ${f2(circ[1])}Z` : P(pts);
+    return `<path d="${d}" fill="${col.f}" ${SK(1, w)}/>`;
   }
   /* a thick dashed mirror line with a light halo */
   const mirror = (A, B, { c = C.ink, w = 7 } = {}) => `<line x1="${f2(A[0])}" y1="${f2(A[1])}" x2="${f2(B[0])}" y2="${f2(B[1])}" stroke="${C.paper}" stroke-width="${w + 8}" stroke-linecap="round"/><line class="sy-ml" x1="${f2(A[0])}" y1="${f2(A[1])}" x2="${f2(B[0])}" y2="${f2(B[1])}" stroke="${c}" stroke-width="${w}" stroke-dasharray="18 12" stroke-linecap="round"/>`;
@@ -244,8 +224,8 @@
   const hatchDef = (id, c) => `<pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FFF1E2"/><rect width="5" height="12" fill="${c}" opacity=".55"/></pattern>`;
   /* the fold result: the half that stays (base), the folded half on it (flap). A match: the half green; no match: where the
      flap sticks out solid orange, the gap (base not covered) orange stripes, where they meet green */
-  function foldResult(base, flap, { match, shine = true }) {
-    if (match) return shapeArt(base, COL.green, { shadow: false, sh: 8, shine });
+  function foldResult(base, flap, { match }) {
+    if (match) return shapeArt(base, COL.green, {});
     const hid = uid('p'), cb = uid('c'), db = P(base), df = P(flap);
     let o = `<defs>${hatchDef(hid, C.ord)}</defs><clipPath id="${cb}"><path d="${db}"/></clipPath>`;
     o += `<path d="${db}" fill="url(#${hid})"/>`;
@@ -267,9 +247,9 @@
     const fin = t => ({ n: nb ? t.n / nb : 0, at: t.n ? [t.sx / t.n, t.sy / t.n] : null });
     return { over: fin(o.over), gap: fin(o.gap) };
   }
-  /* the grid's squares: a clip-art square (orange: given, green: copied); 'bad': a dashed orange square (a wrong tap) */
-  const cellArt = (x, y, cs, f, d) => `<rect x="${f2(x + 2)}" y="${f2(y + 2)}" width="${f2(cs - 4)}" height="${f2(cs - 4)}" rx="5" fill="${d}"/><rect x="${f2(x + 2)}" y="${f2(y + 2)}" width="${f2(cs - 4)}" height="${f2(cs - 11)}" rx="5" fill="${f}"/><path d="M${f2(x + 9)} ${f2(y + 10)}h${f2(cs * 0.32)}" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/><rect x="${f2(x + 2)}" y="${f2(y + 2)}" width="${f2(cs - 4)}" height="${f2(cs - 4)}" rx="5" fill="none" stroke="${OL}" stroke-width="3.5"/>`;
-  const cellO = (x, y, cs) => cellArt(x, y, cs, C.orf, '#E9872C'), cellG = (x, y, cs) => cellArt(x, y, cs, C.gnf, '#43AE68');
+  /* the grid's squares: a flat square (orange: given, green: copied); 'bad': a dashed orange square (a wrong tap) */
+  const cellArt = (x, y, cs, f) => `<rect x="${f2(x + 2)}" y="${f2(y + 2)}" width="${f2(cs - 4)}" height="${f2(cs - 4)}" rx="4" fill="${f}" stroke="${OL}" stroke-width="3.5"/>`;
+  const cellO = (x, y, cs) => cellArt(x, y, cs, C.orf), cellG = (x, y, cs) => cellArt(x, y, cs, C.gnf);
   const cellBad = (x, y, cs) => `<rect x="${f2(x + 4)}" y="${f2(y + 4)}" width="${f2(cs - 8)}" height="${f2(cs - 8)}" rx="6" fill="#FFF1E2" stroke="${C.ord}" stroke-width="4" stroke-dasharray="8 6"/>` + TX(x + cs / 2, y + cs / 2 + 1, '?', { sz: Math.min(26, cs * 0.55), c: C.ord });
   function gridLines(x0, y0, cols, rows, cs) {
     let s = '';
