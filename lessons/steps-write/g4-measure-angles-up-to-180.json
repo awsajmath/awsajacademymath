@@ -71,7 +71,7 @@
    "Find the 0 on the right. Use the scale that starts at that 0.",
    "Count up in 10s along that scale to the other arm.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 70°, not 110°."
+   "So the angle is 70°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -90,7 +90,7 @@
    "Count up in 10s along that scale to the other arm.",
    "The arm is halfway between 2 tens. Count 5 more from the last ten.",
    "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the 0 on the left is on the arm. The angle is 125°, not 55°."
+   "So the 0 on the left is on the arm. The angle is 125°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
@@ -109,7 +109,7 @@
    "Count up in 10s along that scale to the other arm.",
    "The arm is halfway between 2 tens. Count 5 more from the last ten.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 45°, not 135°."
+   "So the angle is 45°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -127,7 +127,7 @@
    "Find the 0 on the left. Use the scale that starts at that 0.",
    "Count up in 10s along that scale to the other arm.",
    "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the angle is 110°, not 70°."
+   "So the angle is 110°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
@@ -146,7 +146,7 @@
    "Count up in 10s along that scale to the other arm.",
    "The arm is halfway between 2 tens. Count 5 more from the last ten.",
    "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the angle is 135°, not 45°."
+   "So the angle is 135°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
@@ -164,7 +164,7 @@
    "Find the 0 on the right. Use the scale that starts at that 0.",
    "Count up in 10s along that scale to the other arm.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 60°, not 120°."
+   "So the angle is 60°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -183,7 +183,7 @@
    "Count up in 10s along that scale to the other arm.",
    "The arm is halfway between 2 tens. Count 5 more from the last ten.",
    "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the angle is 135°, not 45°."
+   "So the angle is 135°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
@@ -221,7 +221,7 @@
    "Count up in 10s along that scale to the other arm.",
    "The arm is halfway between 2 tens. Count 5 more from the last ten.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 55°, not 125°."
+   "So the angle is 55°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -240,7 +240,7 @@
    "Find the 0 on the left. Use the scale that starts at that 0.",
    "Count up in 10s along that scale to the other arm.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 30°, not 150°."
+   "So the angle is 30°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -259,7 +259,7 @@
    "Count up in 10s along that scale to the other arm.",
    "The arm is halfway between 2 tens. Count 5 more from the last ten.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 85°, not 95°."
+   "So the angle is 85°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -277,7 +277,7 @@
    "Find the 0 on the right. Use the scale that starts at that 0.",
    "Count up in 10s along that scale to the other arm.",
    "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
-   "So the angle is 120°, not 60°."
+   "So the angle is 120°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [

@@ -138,7 +138,7 @@
    "How many fourths are in 3? That is 3 ÷ 1/4.",
    "Each bar has 4 fourths. There are 3 bars: 3 × 4.",
    "Check with ×: that number × 1/4 makes 3 wholes.",
-   "So 3 × 4 = 12. 3 ÷ 1/4 = 12, and 12 × 1/4 = 3."
+   "So 3 × 4 = 12, and 12 × 1/4 = 3. 3 ÷ 1/4 = 12."
   ],
   "why": "Each whole has 4 fourths, so we count 3 groups of 4.",
   "say": [

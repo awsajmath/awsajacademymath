@@ -69,7 +69,7 @@
    "Find the 0 on the right. Use the scale that starts at that 0.",
    "Count up in 10s along that scale to the other arm.",
    "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
-   "So the angle is 50°, not 130°."
+   "So the angle is 50°."
   ],
   "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
@@ -342,7 +342,7 @@
    "Use the scale that starts at that 0. Count up in 10s to 50. Mark 50.",
    "Take the protractor away. Join the dot to the mark with a ruler.",
    "Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?",
-   "So it is a 50° angle. 50° is smaller than 90°: the angle is acute."
+   "So it is a 50° angle, and it is acute."
   ],
   "why": "The scale that starts at the 0 on the line counts the turn from the line. The mark is at the right size.",
   "say": [

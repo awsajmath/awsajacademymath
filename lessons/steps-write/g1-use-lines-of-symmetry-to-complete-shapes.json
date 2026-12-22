@@ -295,7 +295,7 @@
    "Take 1 other vertex. Count the squares across to the line.",
    "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
    "Join the new vertices in order with a ruler.",
-   "So it is an arrow. The new vertices are 2 and 1 squares right of the line."
+   "So it is an arrow. The new vertices are 1 and 2 squares right of the line."
   ],
   "why": "Every vertex has a partner the same number of squares from the line.",
   "say": [
@@ -303,7 +303,7 @@
    "I count from each vertex.",
    "I join in order."
   ],
-  "answer": "An arrow: the new vertices are 2 and 1 squares right of the line.",
+  "answer": "An arrow: the new vertices are 1 and 2 squares right of the line.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }
