@@ -108,10 +108,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 509 + 416 = 925",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -199,10 +202,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 476 + 259 = 735",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -245,7 +251,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Work out.",
-       "form_prompt": "Work out.",
+       "form_prompt": "Work out. 658 + 247 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],

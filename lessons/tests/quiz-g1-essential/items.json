@@ -86,13 +86,18 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count the cubes. Write how many in numerals and in words.",
-       "form_prompt": "Count the cubes. Write how many in numerals and in words.",
+       "form_prompt": "Count the cubes. Write how many in numerals: (a) ___ and in words: (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "53; fifty-three",
        "accept": [
-        "53"
+        "53; fifty-three",
+        "53, fifty-three",
+        "53; fifty three",
+        "53, fifty three",
+        "53; fiftythree",
+        "53, fiftythree"
        ],
        "paper_answer": "53; fifty-three",
        "answer_full": "53; fifty-three",
@@ -1087,13 +1092,14 @@
         "1.NBT.C.6"
        ],
        "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line. 90 − 60 = (a) ___ 75 − 30 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "30; 45",
        "accept": [
-        "90 − 60 = 30"
+        "30; 45",
+        "30, 45"
        ],
        "paper_answer": "90 − 60 = 30",
        "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
@@ -1417,13 +1423,14 @@
         "1.NBT.C.6"
        ],
        "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line. 90 − 60 = (a) ___ 75 − 30 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "30; 45",
        "accept": [
-        "90 − 60 = 30"
+        "30; 45",
+        "30, 45"
        ],
        "paper_answer": "90 − 60 = 30",
        "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
@@ -1590,15 +1597,14 @@
         "1.G.A.1"
        ],
        "prompt": "Draw a square.",
-       "form_prompt": "Draw a square. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form_prompt": "Draw a square. A square has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "e.g. 3 by 3 squares. A square has 4; 4",
+       "answer": "4; 4",
        "accept": [
-        "e.g. 3 by 3 squares. A square has 4; 4",
-        "e.g. 3 by 3 squares. A square has 4, 4",
-        "e.g. 3 by 3 squares. a square has 4; 4"
+        "4; 4",
+        "4, 4"
        ],
        "paper_answer": "e.g",
        "answer_full": "e.g. 3 by 3 squares. A square has 4 sides and 4 vertices.",
@@ -1607,7 +1613,7 @@
        "read_aloud": "Draw a square. How many sides and how many vertices?",
        "model_boxes": false,
        "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1841,15 +1847,21 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Order by number of sides. Fewest first.",
-       "form_prompt": "Order by number of sides. Fewest first. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order by number of sides. Fewest first. Write the letters.",
+       "form_prompt": "Order by number of sides. Fewest first. Write the letters. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 3; 4; 5; 8",
+       "answer": "E; D; B; A; C",
        "accept": [
-        "0; 3; 4; 5; 8",
-        "0, 3, 4, 5, 8"
+        "E; D; B; A; C",
+        "e; d; b; a; c",
+        "E, D, B, A, C",
+        "e, d, b, a, c",
+        "E D B A C",
+        "e d b a c",
+        "EDBAC",
+        "edbac"
        ],
        "paper_answer": "E",
        "answer_full": "E (0), D (3), B (4), A (5), C (8)",
@@ -1893,12 +1905,11 @@
        "prompt": "How many faces?",
        "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A cube has 6",
+       "answer": "6",
        "accept": [
-        "A cube has 6",
-        "a cube has 6"
+        "6"
        ],
        "paper_answer": "A cube has 6 faces",
        "answer_full": "A cube has 6 faces.",
@@ -1944,15 +1955,14 @@
         "1.G.A.1"
        ],
        "prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares.",
-       "form_prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form_prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. A rectangle has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "a 6 by 2 rectangle. A rectangle has 4; 4",
+       "answer": "4; 4",
        "accept": [
-        "a 6 by 2 rectangle. A rectangle has 4; 4",
-        "a 6 by 2 rectangle. A rectangle has 4, 4",
-        "a 6 by 2 rectangle. a rectangle has 4; 4"
+        "4; 4",
+        "4, 4"
        ],
        "paper_answer": "a 6 by 2 rectangle",
        "answer_full": "a 6 by 2 rectangle. A rectangle has 4 sides and 4 vertices.",
@@ -1961,7 +1971,7 @@
        "read_aloud": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. How many sides and how many vertices?",
        "model_boxes": false,
        "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2165,15 +2175,14 @@
         "1.G.A.1"
        ],
        "prompt": "Draw a tall, thin triangle.",
-       "form_prompt": "Draw a tall, thin triangle. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form_prompt": "Draw a tall, thin triangle. A triangle has (a) ___ sides and (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "any tall, thin triangle. A triangle has 3; 3",
+       "answer": "3; 3",
        "accept": [
-        "any tall, thin triangle. A triangle has 3; 3",
-        "any tall, thin triangle. A triangle has 3, 3",
-        "any tall, thin triangle. a triangle has 3; 3"
+        "3; 3",
+        "3, 3"
        ],
        "paper_answer": "any tall, thin triangle",
        "answer_full": "any tall, thin triangle. A triangle has 3 sides and 3 vertices.",
@@ -2182,7 +2191,7 @@
        "read_aloud": "Draw a tall, thin triangle. How many sides and how many vertices?",
        "model_boxes": false,
        "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2220,13 +2229,14 @@
         "1.NBT.C.6"
        ],
        "prompt": "Subtract. Write the answer under the line.",
-       "form_prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line. 90 − 60 = (a) ___ 75 − 30 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "90 − 60 = 30",
+       "answer": "30; 45",
        "accept": [
-        "90 − 60 = 30"
+        "30; 45",
+        "30, 45"
        ],
        "paper_answer": "90 − 60 = 30",
        "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
@@ -2346,9 +2356,11 @@
         "door",
         "window"
        ],
-       "answer": "roof, door, window",
+       "answer": "roof; door; window",
        "accept": [
-        "roof, door, window"
+        "roof",
+        "door",
+        "window"
        ],
        "paper_answer": "roof, door, window",
        "answer_full": "roof, door, window",
@@ -2379,7 +2391,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-essential-w11-2",
@@ -2574,13 +2587,13 @@
         "1.G.A.3"
        ],
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -3083,12 +3096,11 @@
        "prompt": "How many faces?",
        "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A rectangular prism has 6",
+       "answer": "6",
        "accept": [
-        "A rectangular prism has 6",
-        "a rectangular prism has 6"
+        "6"
        ],
        "paper_answer": "A rectangular prism has 6 faces",
        "answer_full": "A rectangular prism has 6 faces.",
@@ -3205,12 +3217,14 @@
         "1.G.A.3"
        ],
        "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "(a) ___ parts. Write the fraction that is circled: 1/ (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 1/4",
+       "answer": "4; 4",
        "accept": [
+        "4; 4",
+        "4, 4",
         "4; 1/4",
         "4, 1/4"
        ],
@@ -3479,12 +3493,14 @@
         "1.G.A.3"
        ],
        "prompt": "1 group is circled. Write the fraction that is circled.",
-       "form_prompt": "1 group is circled. Write the fraction that is circled. (a) ___ groups 1 (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "1 group is circled. (a) ___ groups. Write the fraction that is circled: 1/ (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1/3",
+       "answer": "3; 3",
        "accept": [
+        "3; 3",
+        "3, 3",
         "3; 1/3",
         "3, 1/3"
        ],
@@ -3541,9 +3557,11 @@
         "nail",
         "thumb"
        ],
-       "answer": "finger, thumb, nail",
+       "answer": "finger; nail; thumb",
        "accept": [
-        "finger, thumb, nail"
+        "finger",
+        "nail",
+        "thumb"
        ],
        "paper_answer": "finger, thumb, nail",
        "answer_full": "finger, thumb, nail",
@@ -3571,7 +3589,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -3668,14 +3687,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 4 cubes",
+       "answer": "4; 5",
        "accept": [
-        "A: 4 cubes",
-        "a: 4 cubes"
+        "4; 5",
+        "4, 5"
        ],
        "paper_answer": "A: 4 cubes",
        "answer_full": "A: 4 cubes · B: 5 cubes",
@@ -3729,9 +3748,10 @@
         "12 cm",
         "21 cm"
        ],
-       "answer": "12 cm and 21 cm",
+       "answer": "12 cm; 21 cm",
        "accept": [
-        "12 cm and 21 cm"
+        "12 cm",
+        "21 cm"
        ],
        "paper_answer": "12 cm and 21 cm",
        "answer_full": "12 cm and 21 cm",
@@ -3759,7 +3779,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-essential-w16-3",
@@ -3824,12 +3845,14 @@
         "1.G.A.3"
        ],
        "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "(a) ___ parts. Write the fraction that is circled: 1/ (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 1/4",
+       "answer": "4; 4",
        "accept": [
+        "4; 4",
+        "4, 4",
         "4; 1/4",
         "4, 1/4"
        ],
@@ -4052,14 +4075,14 @@
         "1.MD.A.1"
        ],
        "prompt": "Find the length of A and B.",
-       "form_prompt": "Find the length of A and B.",
+       "form_prompt": "Find the length of A and B. A: (a) ___ cubes, B: (b) ___ cubes. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 2 cubes",
+       "answer": "2; 5",
        "accept": [
-        "A: 2 cubes",
-        "a: 2 cubes"
+        "2; 5",
+        "2, 5"
        ],
        "paper_answer": "A: 2 cubes",
        "answer_full": "A: 2 cubes · B: 5 cubes",
@@ -4340,12 +4363,14 @@
         "1.G.A.3"
        ],
        "prompt": "1 group is circled. Write the fraction that is circled.",
-       "form_prompt": "1 group is circled. Write the fraction that is circled. (a) ___ groups 1 (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "1 group is circled. (a) ___ groups. Write the fraction that is circled: 1/ (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1/3",
+       "answer": "3; 3",
        "accept": [
+        "3; 3",
+        "3, 3",
         "3; 1/3",
         "3, 1/3"
        ],
@@ -4570,9 +4595,10 @@
         "yellow",
         "green"
        ],
-       "answer": "yellow and purple",
+       "answer": "purple; yellow",
        "accept": [
-        "yellow and purple"
+        "purple",
+        "yellow"
        ],
        "paper_answer": "yellow and purple",
        "answer_full": "yellow and purple",
@@ -4603,7 +4629,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g1-essential-w19-4",
@@ -5171,10 +5198,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -5205,7 +5232,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },

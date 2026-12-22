@@ -1893,13 +1893,14 @@
     "review": false,
     "ccss_label": "K.MD.B.3 · K.CC.B.5",
     "prompt": "Count each group. Find the total.",
-    "form_prompt": "Count each group. Find the total.",
+    "form_prompt": "Count each group. Find the total. Balls: (a) ___ Bears: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "balls 3, bears 2, total 5",
+    "answer": "3; 2; 5",
     "accept": [
-     "balls 3, bears 2, total 5"
+     "3; 2; 5",
+     "3, 2, 5"
     ],
     "paper_answer": "balls 3, bears 2, total 5",
     "answer_full": "balls 3, bears 2, total 5",

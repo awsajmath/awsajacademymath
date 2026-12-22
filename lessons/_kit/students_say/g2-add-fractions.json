@@ -2,9 +2,9 @@
  "slug": "g2-add-fractions",
  "scripts": {
   "3476c1ba6d": "*The digit's place* / gives its value. | 6 hundreds, 3 tens, 2 ones / is [632].",
-  "a75ce9ea0c": "5 + 8 = 13. / *10 ones make 1 ten*. / The tens go up by 1. | 4 + 3 + 1 = [8]. / 45 + 38 = [83].",
+  "a75ce9ea0c": "5 + 8 = [13]. / *10 ones make 1 ten*. / The tens go up by 1. | 4 + 3 + 1 = [8]. / 45 + 38 = [83].",
   "965d62ba70": "I start with the *greatest* coin / and count on. | 50, 60, 70, 75, / [76]. / The total is [76] dirhams.",
-  "6db7d4b940": "Short hand just before 9: / the hour is *8*. / Long hand on 9: 45 minutes. | It is [8:45].",
+  "6db7d4b940": "Short hand just before 9: / the hour is [8]. / Long hand on 9: [45] minutes. | It is [8:45].",
   "77b3716fd3": "The *word stays* the same. / I add the numbers. | 2 apples + 4 apples / = [6] apples.",
   "b58a5db2f8": "The *denominator* is all the parts. / The numerator is the shaded parts. | [4] of 5 parts. / It is [4 fifths].",
   "1481b1908b": "The *numerator* says / how many to shade. / The bar has 7 parts. | I shade [3] of the 7 parts.",
@@ -25,6 +25,7 @@
   "3669b7264e": "Tenths *stay tenths*. / I add the numerators. | 2 + 5 = [7]. / I land on [7 tenths].",
   "3892c3d303": "Sevenths *stay sevenths*. / I add all the numerators. | 2 + 3 + 1 = [6]. / The total is [6 sevenths].",
   "4562a07aeb": "I *add the numerators*. / The denominator stays the same. | 2 + 1 = [3]. / The total is [3 fifths], / not 3 tenths. It is [false].",
-  "9ad21624c2": "I start with the *greatest* coin / and count on. | 50, 60, 70, 75, / [76]. / The total is [76] dirhams."
+  "9ad21624c2": "I start with the *greatest* coin / and count on. | 50, 60, 70, 75, / [76]. / The total is [76] dirhams.",
+  "7c7c825bc1": "I *add the numerators*. / The denominator stays the same. | 2 + 1 = [3]. / The total is [3 fifths], / [not 3 tenths]. It is [false]."
  }
 }

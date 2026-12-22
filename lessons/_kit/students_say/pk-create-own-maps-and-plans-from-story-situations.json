@@ -1,8 +1,8 @@
 {
  "slug": "pk-create-own-maps-and-plans-from-story-situations",
  "scripts": {
-  "0f2dc38016": "One touch, / *one number*. | 1, 2, 3, 4, 5. / [5] dots.",
-  "85025a13a1": "One touch, / *one number*. | 1, 2, 3, 4, 5, 6, 7. / [7] stars.",
+  "0f2dc38016": "One touch, / *one number*. | 1, 2, 3, 4, [5]. / [5] dots.",
+  "85025a13a1": "One touch, / *one number*. | 1, 2, 3, 4, 5, 6, [7]. / [7] stars.",
   "afe4663f79": "The *heavier* side / goes down. | The [teddy] / is heavier.",
   "75abde87e3": "Apple, banana / *repeats*. | After apple, / the [banana] comes next.",
   "2f1456abf1": "A route goes / *in order* / from the start. | First we pass / the [shop].",

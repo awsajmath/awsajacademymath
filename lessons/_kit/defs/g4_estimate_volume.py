@@ -162,7 +162,7 @@ attach(L, {
           "Frame: “The can is only an estimate.”", "Hold a can and a box.", "Circling A. Response: “Do cubes fill A exactly?”", tell="“Look for curved sides.”", tools=[S3("cube", "rectangular prism", "cylinder")]),
         N("In this problem we estimate a tissue box.", "12 × 9 = 108: about 108 cm³.", ["1 layer: about 12.", "About 9 layers.", "12 × 9 = 108."], "Frame: “The volume is about 108 cm³.”",
           "Split 12 × 9 into 10 × 9 and 2 × 9.", "Writing 21. Response: “Multiply.”", tell="“Layer × layers.”", tools=[VOL(6, 2, 9)]),
-        N("In this problem we choose a sensible volume.", "A pencil case is about 20 cm by 8 cm by 4 cm: about 500 to 600 cubes.", ["Picture 1 layer: about 160.", "About 4 layers: about 600.", "Circle b."],
+        N("In this problem we choose a sensible volume.", "A pencil case is about 20 cm by 8 cm by 4 cm: about 640 cubes.", ["Picture 1 layer: about 160.", "About 4 layers: about 640.", "Circle b."],
           "Frame: “A pencil case is about 500 cm³.”", "Compare with 1 cube and a box of 100 cubes.", "Circling 5 cm³. Response: “5 cubes fit in your hand.”", tell="“Think: how many cubes would fit?”"),
         N("In this problem we compare 2 volumes.", "A is 3 × 3 × 2 = 18; B is 4 × 2 × 2 = 16: A is greater.", ["A: 9 in a layer × 2 = 18.", "B: 8 in a layer × 2 = 16.", "Circle A."],
           "Frame: “A is 18 cm³. B is 16 cm³.”", "Build both with cubes.", "Circling B (it looks longer). Response: “Count the cubes.”", tell="“Find both volumes first.”", tools=[VOL(3, 3, 2), VOL(4, 2, 2)]),

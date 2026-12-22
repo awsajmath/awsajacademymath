@@ -226,10 +226,18 @@ def pd_unused_shown():
     return [n for n in PD_UNUSED if re.search(r'(?<![\w.-])' + re.escape(n), txt)]
 
 
+def jekyll_exclude():
+    """EXCLUDE as Jekyll must see it. Jekyll drops every path that STARTS with a plain exclude line, so "lessons/player/res"
+    also dropped lessons/player/resbtn.js (no Resources button on GitHub Pages until 22 Dec). A folder whose name starts
+    a published file's name is written as "folder/*", which drops only what is inside it."""
+    files = published()
+    return [p + '/*' if not re.search(r'[*?\[]', p) and any(f.startswith(p) for f in files) else p for p in EXCLUDE]
+
+
 def write():
     yml = ['# GitHub Pages (Jekyll). Made by lessons/_kit/publish.py --write: edit EXCLUDE there, not here.',
            '# The site is plain HTML: Jekyll only copies it. Folders starting with "_" or "." are skipped by Jekyll.',
-           'exclude:'] + [f'  - "{p}"' for p in EXCLUDE]
+           'exclude:'] + [f'  - "{p}"' for p in jekyll_exclude()]
     if INCLUDE:
         yml += ['include:'] + [f'  - "{p}"' for p in INCLUDE]
     open(os.path.join(ROOT, '_config.yml'), 'w').write('\n'.join(yml) + '\n')
@@ -272,6 +280,10 @@ def check():
     shown = pd_unused_shown()
     if shown:
         print(f"PD pictures left off the site but used on a PD page: {', '.join(shown)}. Take them off PD_UNUSED and run --write"); ok = False
+    have = re.findall(r'^  - "(.*)"$', open(os.path.join(ROOT, '_config.yml'), encoding='utf-8').read(), re.M)
+    r = have == jekyll_exclude() + INCLUDE
+    print(f"_config.yml: {'up to date' if r else 'OUT OF DATE (GitHub Pages would skip or serve the wrong files): run publish.py --write and commit'}")
+    ok &= r
     stale = share_styles(write=False)
     r = not stale
     print(f"{STYLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ', e.g. ' + stale[0] + '): run publish.py --write and commit'}")

@@ -544,13 +544,14 @@
        "review": false,
        "ccss_label": "1.OA.C.6",
        "prompt": "Add or subtract.",
-       "form_prompt": "Add or subtract.",
+       "form_prompt": "Add or subtract. 6 + 2 = (a) ___, 7 − 4 = (b) ___, 17 − 9 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "8; 3; 8",
        "accept": [
-        "8"
+        "8; 3; 8",
+        "8, 3, 8"
        ],
        "paper_answer": "8",
        "answer_full": "8 · 3 · 8",
@@ -1598,13 +1599,14 @@
        "review": false,
        "ccss_label": "1.OA.C.6",
        "prompt": "Subtract.",
-       "form_prompt": "Subtract.",
+       "form_prompt": "Subtract. 14 − 8 = (a) ___, 12 − 5 = (b) ___, 16 − 9 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6; 7; 7",
        "accept": [
-        "6"
+        "6; 7; 7",
+        "6, 7, 7"
        ],
        "paper_answer": "6",
        "answer_full": "6 · 7 · 7",
@@ -1722,13 +1724,14 @@
        "review": false,
        "ccss_label": "1.NBT.C.5",
        "prompt": "Write the answers under the line.",
-       "form_prompt": "Write the answers under the line.",
+       "form_prompt": "Write the answers under the line. 15 + 10 = (a) ___ 72 − 10 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "25; 62",
        "accept": [
-        "25"
+        "25; 62",
+        "25, 62"
        ],
        "paper_answer": "25",
        "answer_full": "25 · 62",
@@ -1762,13 +1765,14 @@
        "review": false,
        "ccss_label": "1.NBT.C.5",
        "prompt": "Complete the column. Look at the ones digit.",
-       "form_prompt": "Complete the column. Look at the ones digit. The ones digit is always ___ .",
+       "form_prompt": "Complete the column. 16, (a) ___, 36, (b) ___, 56. Look at the ones digit. The ones digit is always (c) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "26",
+       "answer": "26; 46; 6",
        "accept": [
-        "26"
+        "26; 46; 6",
+        "26, 46, 6"
        ],
        "paper_answer": "26",
        "answer_full": "26 · 46 · the ones digit is always 6",

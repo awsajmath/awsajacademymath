@@ -272,14 +272,14 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of each part. Add.",
-       "form_prompt": "Find the area of each part. Add.",
+       "form_prompt": "Find the area of each part. Add. Part A is 5 by 4. Part B is 3 by 4. A = (a) ___ B = (b) ___ Total = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 20",
+       "answer": "20; 12; 32",
        "accept": [
-        "A = 20",
-        "a = 20"
+        "20; 12; 32",
+        "20, 12, 32"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -517,13 +517,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6 equal parts",
+       "answer": "1/6",
        "accept": [
-        "6 equal parts"
+        "1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
@@ -610,14 +610,13 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of the L shape.",
-       "form_prompt": "Find the area of the L shape.",
+       "form_prompt": "Find the area of the L shape. Part A is 6 cm by 2 cm. Part B is 4 cm by 3 cm. Area = ___ square cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A = 6 × 2 = 12",
+       "answer": "24",
        "accept": [
-        "A = 6 × 2 = 12",
-        "a = 6 × 2 = 12"
+        "24"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -854,13 +853,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8 equal parts",
+       "answer": "1/8",
        "accept": [
-        "8 equal parts"
+        "1/8"
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
@@ -1121,14 +1120,14 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of each part. Add.",
-       "form_prompt": "Find the area of each part. Add.",
+       "form_prompt": "Find the area of each part. Add. Part A is 5 by 4. Part B is 3 by 4. A = (a) ___ B = (b) ___ Total = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 20",
+       "answer": "20; 12; 32",
        "accept": [
-        "A = 20",
-        "a = 20"
+        "20; 12; 32",
+        "20, 12, 32"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -1360,13 +1359,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6 equal parts",
+       "answer": "1/6",
        "accept": [
-        "6 equal parts"
+        "1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
@@ -1448,14 +1447,13 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of the L shape.",
-       "form_prompt": "Find the area of the L shape.",
+       "form_prompt": "Find the area of the L shape. Part A is 6 cm by 2 cm. Part B is 4 cm by 3 cm. Area = ___ square cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A = 6 × 2 = 12",
+       "answer": "24",
        "accept": [
-        "A = 6 × 2 = 12",
-        "a = 6 × 2 = 12"
+        "24"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -1687,13 +1685,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8 equal parts",
+       "answer": "1/8",
        "accept": [
-        "8 equal parts"
+        "1/8"
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
@@ -1929,14 +1927,14 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of each part. Add.",
-       "form_prompt": "Find the area of each part. Add.",
+       "form_prompt": "Find the area of each part. Add. Part A is 5 by 4. Part B is 3 by 4. A = (a) ___ B = (b) ___ Total = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 20",
+       "answer": "20; 12; 32",
        "accept": [
-        "A = 20",
-        "a = 20"
+        "20; 12; 32",
+        "20, 12, 32"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -2164,13 +2162,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6 equal parts",
+       "answer": "1/6",
        "accept": [
-        "6 equal parts"
+        "1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
@@ -2257,14 +2255,13 @@
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of the L shape.",
-       "form_prompt": "Find the area of the L shape.",
+       "form_prompt": "Find the area of the L shape. Part A is 6 cm by 2 cm. Part B is 4 cm by 3 cm. Area = ___ square cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A = 6 × 2 = 12",
+       "answer": "24",
        "accept": [
-        "A = 6 × 2 = 12",
-        "a = 6 × 2 = 12"
+        "24"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -2492,13 +2489,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8 equal parts",
+       "answer": "1/8",
        "accept": [
-        "8 equal parts"
+        "1/8"
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
@@ -2971,13 +2968,20 @@
     "review": false,
     "ccss_label": "1.G.A.1",
     "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "6",
+    "answer": "No; 6; hexagon",
     "accept": [
-     "6"
+     "No; 6; hexagon",
+     "No, 6, hexagon",
+     "no; 6; hexagon",
+     "no, 6, hexagon",
+     "No; 6; a hexagon",
+     "No, 6, a hexagon",
+     "no; 6; a hexagon",
+     "no, 6, a hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",

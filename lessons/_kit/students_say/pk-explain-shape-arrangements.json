@@ -1,9 +1,9 @@
 {
  "slug": "pk-explain-shape-arrangements",
  "scripts": {
-  "99d22837d2": "I touch each / finger *once*. | 1, 2, 3, 4. / [4] fingers.",
+  "99d22837d2": "I touch each / finger *once*. | 1, 2, 3, [4]. / [4] fingers.",
   "78127f0804": "2 drive away. / *Take away* makes it less. | 5 take away 2 / is [3]. / [3] cars are left.",
-  "5e350bf009": "3 and 3. / The same: a *double*. | 3. 4, 5, 6. / [6] dots.",
+  "5e350bf009": "3 and 3. / The same: a *double*. | 3. 4, 5, [6]. / [6] dots.",
   "c5057472eb": "*Taller* goes / up higher. | The [red] tower / is taller.",
   "9c9e8fdd0a": "A *rectangle* has / 2 long sides, / 2 short sides. | [The middle shape] / is the rectangle.",
   "d9db8e8dca": "*On* means / on top of. | The [second picture]. / The ball is on the box.",

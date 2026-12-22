@@ -6,7 +6,7 @@
   "c489d60995": "The minute hand goes / *all the way* around. | 1 hour = [60] minutes.",
   "0e0555cd02": "*Perimeter* is the distance / all around. | 6 + 3 + 6 + 3 / = [18] cm.",
   "f4b050391a": "The digit's *place* / gives its value. | 342 = 300 + [40] + 2.",
-  "a66ec779d6": "The 2 is in / the *thousands* column. | The 2 is worth [2,000].",
+  "a66ec779d6": "The 2 is in / the [thousands] column. | The 2 is worth [2,000].",
   "76db0f6e77": "*One digit* / in each column. | The number is [4,315].",
   "f3f5ff00a0": "*Partition* means split / into parts. | 2 thousands is [2,000]. / 2,144 = [2,000] + [100] / + [40] + [4].",
   "59cfc7f2f6": "Each *column* gives a part. | 2,144 = [2,000] + [100] / + [40] + [4].",
@@ -22,9 +22,9 @@
   "7fae155062": "Each *column* gives a part. | 8,294 = [8,000] + [200] / + [90] + [4].",
   "817287df0d": "Each *column* gives a part. | 3,421 = [3,000] + [400] / + [20] + [1].",
   "343541fea4": "*Zero* hundreds: / no hundreds part. | 7,039 = [7,000] + [30] + [9].",
-  "b6d223bc3b": "The *column* gives the value, / not the color. | The number is [5,308]. / 5,308 = [5,000] + [300] + [8].",
+  "b6d223bc3b": "The *column* gives the value, / not the color. | The number is [5,308]. / [5,308] = [5,000] + [300] + [8].",
   "f767ce44f8": "The parts must be / the *column values*, / in any order. | [4,000 + 200 + 80 + 5] / [5 + 80 + 200 + 4,000] / make 4,285.",
   "620218cc68": "I put each part / in its *column*. / 700 is 7 hundreds. | Joud is [not right]. / The number is [7,723].",
-  "de509d0e52": "*Zero* tens: / no tens part. | 9,108 = 9,000 + 100 + 8. / I circle [b]."
+  "de509d0e52": "*Zero* tens: / no tens part. | 9,108 = [9,000 + 100 + 8]. / I circle [b]."
  }
 }

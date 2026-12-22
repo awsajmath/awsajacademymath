@@ -12,7 +12,7 @@ exclude:
   - "lessons/papers/k-*"
   - "lessons/papers/g[1-5]-*"
   - "lessons/guide3"
-  - "lessons/player/res"
+  - "lessons/player/res/*"
   - "lessons/player/paper_matches"
   - "*.py"
   - "*_test.js"

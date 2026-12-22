@@ -2,12 +2,12 @@
  "slug": "g5-common-factors",
  "scripts": {
   "c8eddafa22": "8 × 6 is 5 eights / and *1 more* eight. | 40 + 8 = [48]. / 8 × 6 = [48].",
-  "73b1516d56": "7.46 is between / 7.4 and 7.5. / It is *closer* to 7.5. | 7.46 rounds / to [7.5].",
+  "73b1516d56": "7.46 is between / 7.4 and 7.5. / It is *closer* to [7.5]. | 7.46 rounds / to [7.5].",
   "75f624a63d": "6,000 has 0 hundreds, 0 tens. / I *exchange* 1 thousand / for 10 hundreds. | 6,000 − 2,450 / = [3,550].",
-  "ff2dc028f0": "A *line of symmetry* / folds the shape / onto itself. | 2 across, 2 corner to corner. / A square has [4]. / I circle [c].",
+  "ff2dc028f0": "A *line of symmetry* / folds the shape / onto itself. | [2] across, [2] corner to corner. / A square has [4]. / I circle [c].",
   "e6df774942": "*Factors* come in pairs: / 1 × 16, 2 × 8, / 4 × 4. | The factors are [2], [4] and [8].",
   "7d884a48bf": "A *factor* divides / with no remainder. | 7 × 3 = 21. / So 7 is a factor: [yes].",
-  "e71783c752": "Some numbers have / only *1 and themselves*. | 1 × 11 = 11. / The factors of 11 / are [1] and [11].",
+  "e71783c752": "Some numbers have / only [1 and themselves]. | [1 × 11] = 11. / The factors of 11 / are [1] and [11].",
   "a16a9dcb59": "A *common factor* / is a factor / of both numbers. | The *overlap* shows / the [common factors].",
   "c1c02e943c": "A *common factor* / is a factor / of both numbers. | 10: 1, 2, 5, 10. / The common factors / are [1, 2, 5] and [10].",
   "7a486a0192": "The *middle* holds / factors of both. | The common factors / of 12 and 8 / are [1, 2] and [4].",
@@ -25,6 +25,11 @@
   "7319932c2d": "A *common factor* divides both. | 32 ÷ 4 = [8]. / 44 ÷ 4 = [11]. / [Yes], 4 divides both.",
   "89ce79dc98": "A *common factor* / is a factor / of both numbers. | 5 for 15 and 20: [true]. / 4 for 12 and 18: [false]. / 1 for 7 and 9: [true].",
   "361b67ed74": "The *greatest common factor* / is the greatest / that divides both. | The greatest is [6]. / [6] bags, each with / [4] pencils and [3] erasers.",
-  "1f99651974": "A *common factor* / is a factor / of both numbers. | 6 is a factor of 60, / not of 20. / I circle [c]."
+  "1f99651974": "A *common factor* / is a factor / of both numbers. | 6 is a factor of 60, / not of 20. / I circle [c].",
+  "a80044f89f": "*Factors* come in pairs: / [1 × 16], [2 × 8], / [4 × 4]. | The factors are [2], [4] and [8].",
+  "387e0a1a36": "A *factor* divides / with no remainder. | 7 × [3] = 21. / So 7 is a factor: [yes].",
+  "feb214f0f7": "The *greatest common factor* / is the greatest / that divides both. | Common: [1, 2, 3, 4, 6, 12]. / The greatest is [12].",
+  "3abf93365a": "*Factors* come in pairs. / [1 × 24], [2 × 12], / [3 × 8], [4 × 6]. | The factors of 24 / are [1, 2, 3, 4], / [6, 8, 12] and [24].",
+  "2d640febf0": "A *common factor* / is a factor / of both numbers. | [6] is a factor of 60, / not of 20. / I circle [c]."
  }
 }

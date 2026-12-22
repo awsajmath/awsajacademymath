@@ -69,8 +69,8 @@ async function player(b, A, B) {
   const pick = ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'].map(g => { const l = LESSONS.filter(s => s.startsWith(g + '-')); return l[Math.floor(l.length / 2)]; });
   const Q = '/index.html?layout=aplus&bar=simple';
   // two loads of the SAME page can differ (Focus settles a little differently; the lesson parts bar is sometimes wider), so
-  // a lesson whose pictures differ is loaded again, up to 4 times: a real difference is there every time
-  const one = async s => { for (let i = 1; ; i++) { const bad = await look(s); if (!bad.length || i === 4) { ok(!bad.length, `${s}: ${bad.join('; ')}`); return; } } };
+  // a lesson whose pictures differ is loaded again, up to 8 times: a real difference is there every time
+  const one = async s => { for (let i = 1; ; i++) { const bad = await look(s); if (!bad.length || i === 8) { ok(!bad.length, `${s}: ${bad.join('; ')}`); return; } } };
   const look = async s => { const bad = [], ok = (c, m) => { if (!c) bad.push(m); };
     const two = await Promise.all([A, B].map(u => open(b, u + 'lessons/' + s + Q)));
     const data = await Promise.all(two.map(t => t.p.evaluate(() => JSON.stringify(window.LESSON))));

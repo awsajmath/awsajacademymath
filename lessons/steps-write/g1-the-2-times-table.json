@@ -318,20 +318,20 @@
  "youdo-6": {
   "goal": "We find: how many stickers Sara has.",
   "steps": [
-   "We know: Omar has 8 stickers.",
-   "Sara has 2 times as many. Draw 2 bars of 8.",
-   "2 bars of 8 is 8 + 8.",
-   "8 + 8 = 16.",
-   "So Sara has 16 stickers."
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 8 and 2 times.",
+   "Draw a bar for Omar: 8 stickers.",
+   "Draw 2 bars the same size for Sara.",
+   "2 bars of 8 is 2 × 8.",
+   "So 2 × 8 = 16. Sara has 16 stickers."
   ],
-  "why": "2 times as many is 2 bars of 8. 8 + 8 = 16.",
+  "why": "2 times as many means 2 equal bars of 8 stickers.",
   "say": [
    "2 times as many is 2 bars.",
-   "2 bars of 8.",
-   "8 + 8 = 16.",
+   "2 × 8 = 16.",
    "Sara has 16 stickers."
   ],
-  "answer": "Sara has 16 stickers."
+  "answer": "2 × 8 = 16. Sara has 16 stickers."
  },
  "youdo-7": {
   "goal": "We find: 11 × 2. We decide: is it odd or even?",

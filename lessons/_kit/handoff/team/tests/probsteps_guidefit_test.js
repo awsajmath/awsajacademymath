@@ -165,8 +165,8 @@ const LAST = () => {
     // the split (Tim, 11 Dec)
     if (slug === 'g1-add-to-the-next-10') {
       // 67 + □ = 70 is read in the slide's order (once read as 70 + □ = 67, the engine's answer was −3): Steps for 3
-      const r = await p.evaluate(async () => { const S = window.AwsajSteps; await S._resolve('exit-0'); const d = S._item('exit-0').data; return { h: S.hidden()['exit-0'] || '', a: d ? d.src.answer : null }; });
-      ok(!r.h && r.a === '3', `${slug} exit-0: 67 + □ = 70 gets the engine's Steps for 3, not −3 (${JSON.stringify(r)})`); }
+      const r = await p.evaluate(async () => { const S = window.AwsajSteps; await S._resolve('exit-0'); const d = S._item('exit-0').data; return { h: S.hidden()['exit-0'] || '', a: d ? d.src.answer : null, w: d && d.src.from === 'write' ? d.src.steps[d.src.steps.length - 1].text : '' }; });
+      ok(!r.h && (r.a === '3' || /^So the jump is 3\. 67 \+ 3 = 70\.$/.test(r.w)),   /* or its own Write it steps, since 22 Dec */ `${slug} exit-0: 67 + □ = 70 gets the engine's Steps for 3, not −3 (${JSON.stringify(r)})`); }
     if (slug === 'g4-equivalent-fractions-and-decimals-hundredths') { await p.waitForFunction(() => window.AwsajSteps.pruned, null, { timeout: 30000 }).catch(() => { });
       const r = await p.evaluate(async () => { const S = window.AwsajSteps, o = { h: S.hidden(), btn: !!S._item('pre-1').cl.querySelector('[data-pm="steps"]') }; if (await S.open('pre-1')) { const st = S.state(); o.src = st.source; o.last = st.steps[st.steps.length - 1]; S.close(); } return o; });
       // since the fraction-decimal-percent pass it has Write it steps for the card's 100 (never the engine's 10)

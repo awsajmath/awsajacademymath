@@ -3,11 +3,11 @@
  "scripts": {
   "944f005b1c": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
   "0c7b0ff98d": "A *side* / is a straight edge. / I count each side once. | The hexagon / has [6] sides.",
-  "45cd258f51": "Take away *tens* / like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens / = [30].",
+  "45cd258f51": "Take away *tens* / like ones. / 5 − 2 = [3]. | 5 tens − 2 tens / = [3] tens / = [30].",
   "ee68023d4a": "I *count in 2s*. / Add 2 each time. | 2, 4, 6, [8].",
-  "d35389f90f": "*Vertical* means / straight up and down. | The line is vertical. / I circle [Yes].",
-  "203773a5b0": "I *fold* on the line. / Both halves match. | The halves [match]. / I circle [Yes].",
-  "a42880f827": "I count the *squares* / from the line. | 1, 2, 3. / The dot is [3] squares / from the line.",
+  "d35389f90f": "*Vertical* means / straight up and down. | The line [is] vertical. / I circle [Yes].",
+  "203773a5b0": "I *fold* on the line. / Both halves [match]. | The halves [match]. / I circle [Yes].",
+  "a42880f827": "I count the *squares* / from the line. | 1, 2, [3]. / The dot is [3] squares / from the line.",
   "3933e3b8f2": "Each vertex has a *partner* / the same distance away. | 2 squares this side, / [2] squares on the other side.",
   "e1a81f2fc1": "Each vertex has a *partner* / the same distance away. | 2 squares this side, / [2] squares on the other side.",
   "920a2b23c0": "I mark the *vertex* first, / then I join. | 2 squares this side, / [2] squares on the other side.",
@@ -24,6 +24,6 @@
   "9fba349ed1": "I count the squares. / The *same* on / the other side. | The top is [1] square away. / The bottom is [2] squares away.",
   "3af6be5113": "A *line of symmetry*: / both halves match / when I fold. | I circle [A], [C] and [E].",
   "55a946148a": "I count to *every vertex*, / the inside corners too. | I mark each and join. / It is an [I shape].",
-  "fba8c3c958": "A *reflection* keeps / the same distance / from the line. | 2 squares, then [2] squares. / It is [true]."
+  "fba8c3c958": "A *reflection* keeps / [the same] distance / from the line. | 2 squares, then [2] squares. / It is [true]."
  }
 }

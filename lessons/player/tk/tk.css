@@ -531,6 +531,8 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 /* the column beside the picture: tight padding, so the controls and the bar fit a tab's height */
 .wyt.wy-side > .wy-top { padding-top: 4px; padding-bottom: 4px; }
 .wyt.wy-side > .wy-bar { padding: 6px 8px; gap: 8px; }
+html .wyt.dmstack.wy-side .wy-sg .wy-sb, html.aplus .wyt.dmstack.wy-side .wy-sg .wy-sb { width: 46px; min-width: 46px; }   /* a stepper fits its column (Jug: + went under the picture) */
+html .wyt.dmstack.wy-side .wy-sg .wy-cv { min-width: 0; }
 .wyt.wy-side .wy-bl { gap: 8px; }
 
 /* Show steps: the part this step is about (Tim, 4 Dec), a thick accent outline and glow; HTML parts get an outline */
@@ -636,7 +638,7 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 /* a tool with Show me, in Try it: the buttons Show me replaced (Load, Show steps, Play) take no room, and in a side panel
    the switch row and the bar take one row each, so the picture keeps its room */
 .wyt.wy-hasdm .wy-bar .wy-b[hidden], .wyt.wy-hasdm .wy-bar .wy-eye[hidden] { display: none; }
-.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mrow { flex-wrap: nowrap; padding-top: 6px; min-height: 0; }
+.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mrow { flex-wrap: wrap; padding-top: 6px; min-height: 0; }
 .wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-eqn { flex: 1 1 auto; font-size: calc(26px * var(--z, 1)); gap: 6px; }
 .wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mode button { padding: 6px 12px; }
 .wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-hint { font-size: calc(16px * var(--z, 1)); padding: 5px 10px; }

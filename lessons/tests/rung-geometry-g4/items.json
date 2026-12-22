@@ -1316,7 +1316,9 @@
        "answer": "GH",
        "accept": [
         "GH",
-        "gh"
+        "gh",
+        "HG",
+        "hg"
        ],
        "paper_answer": "line segment GH",
        "answer_full": "line segment GH (or HG)",

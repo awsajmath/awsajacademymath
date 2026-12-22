@@ -252,17 +252,16 @@
         "2.OA.C.4"
        ],
        "prompt": "Can you make 5 equal rows with 12 counters? Circle why.",
-       "form_prompt": "Can you make 5 equal rows with 12 counters? Circle why.",
+       "form_prompt": "Can you make 5 equal rows with 12 counters? Choose the answer and why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "The rows are not equal.",
-        "The rows are equal."
+        "Yes. The rows are equal",
+        "No. The rows are not equal"
        ],
-       "answer": "No: the rows would not be equal",
+       "answer": "No. The rows are not equal",
        "accept": [
-        "No: the rows would not be equal",
-        "no: the rows would not be equal"
+        "No. The rows are not equal"
        ],
        "paper_answer": "No: the rows would not be equal",
        "answer_full": "No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)",
@@ -352,16 +351,28 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the multiples of 10.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "50, 700, 120, 510",
-       "accept": [
-        "50, 700, 120, 510"
+       "kind": "choice",
+       "choices": [
+        "50",
+        "65",
+        "700",
+        "120",
+        "243",
+        "510",
+        "91",
+        "302"
        ],
-       "paper_answer": "50, 700, 120, 510",
-       "answer_full": "50, 700, 120, 510",
+       "answer": "50; 700; 120; 510",
+       "accept": [
+        "50",
+        "700",
+        "120",
+        "510"
+       ],
+       "paper_answer": "50, 700, 120, 510. Example: I know 50 is a multiple of 10 because the ones digit is 0.",
+       "answer_full": "50, 700, 120, 510. Example: I know 50 is a multiple of 10 because the ones digit is 0.",
        "points": 1,
        "help": "Circle the multiples of 10.",
        "read_aloud": "Circle the multiples of 10.",
@@ -389,7 +400,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -724,14 +736,14 @@
         "2.OA.C.4"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. (a) ___ groups of 3 (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Complete. (a) ___ groups of 3. (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; . 2; 6",
+       "answer": "2; 2; 6",
        "accept": [
-        "2; . 2; 6",
-        "2, . 2, 6"
+        "2; 2; 6",
+        "2, 2, 6"
        ],
        "paper_answer": "6",
        "answer_full": "2 groups of 3. 2 × 3 = 6",
@@ -924,10 +936,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 3; 1; 5, 15; 3; 5",
+       "answer": "5; 3; 15; 15; 3; 5",
        "accept": [
-        "5; 3; 1; 5, 15; 3; 5",
-        "5, 3, 1, 5, 15, 3, 5"
+        "5; 3; 15; 15; 3; 5",
+        "5; 3; 15; 15; 5; 3",
+        "3; 5; 15; 15; 3; 5",
+        "3; 5; 15; 15; 5; 3",
+        "5, 3, 15, 15, 3, 5",
+        "5, 3, 15, 15, 5, 3",
+        "3, 5, 15, 15, 3, 5",
+        "3, 5, 15, 15, 5, 3"
        ],
        "paper_answer": "5 × 3 = 15",
        "answer_full": "5 × 3 = 15 (or 3 × 5 = 15), 15 ÷ 3 = 5 (or 15 ÷ 5 = 3)",
@@ -1175,9 +1193,12 @@
         "19",
         "14"
        ],
-       "answer": "12, 20, 8, 14",
+       "answer": "12; 20; 8; 14",
        "accept": [
-        "12, 20, 8, 14"
+        "12",
+        "20",
+        "8",
+        "14"
        ],
        "paper_answer": "12, 20, 8, 14",
        "answer_full": "12, 20, 8, 14",
@@ -1205,7 +1226,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     }
