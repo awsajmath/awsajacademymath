@@ -376,7 +376,7 @@ P('perimeter', 'Area and perimeter explorer (rectilinear shapes)', 13, 320, '2-5
   'the edges to walk round (perimeter, each side highlighted as it is added). "Split" draws a line to cut an L-shape into '
   'two rectangles (area = 4 × 3 + 2 × 5). Missing side lengths as "?" worked out from the opposite sides. Same area, '
   'different perimeter (drag to reshape).',
-  'cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units',
+  'cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units, walk (true: Walk the edge, not the geoboard)',
   {'sides': [6, 4, 2, 2, 4, 2], 'show': 'both', 'unknown': 5},
   'Tiles on a table and string around them → the shape on squares → area and perimeter calculations.',
   near='areatiles, grid')

@@ -18,7 +18,7 @@
   const { clamp, int, NS, P2S, elC, HELPBTN, size, esc } = TK.util;
   const MAX = 20, TB = 540, CUBE = ['#e5484d', '#3b7dd8'], X0 = 150;
   const KW = { cups: 'cup', saucers: 'saucer', buns: 'bun', apples: 'apple', cubes: 'cube', counters: 'counter' };
-  const kindOf = k => { const t = String(k || 'counter').toLowerCase().trim(); const x = KW[t] || t; return PC.hasKind(x) ? x : PC.hasKind(x.replace(/s$/, '')) ? x.replace(/s$/, '') : 'counter'; };
+  const kindOf = k => { const t = String(k || 'counter').toLowerCase().trim().replace(/ (card|shadow|box)$/, ''), n = noun1(t); if (n && drawable(n)) return n; const x = KW[t] || t; return PC.hasKind(x) ? x : PC.hasKind(x.replace(/s$/, '')) ? x.replace(/s$/, '') : 'counter'; };
   const plural = (n, k) => W2.plural(n, k, k === 'teddy' ? 'teddies' : k === 'fish' ? 'fish' : k === 'sweet' ? 'sweets' : /(sh|ch|x|s)$/.test(k) ? k + 'es' : k + 's');
   const WORDS = { objects: ['Top row', 'Bottom row', 'Which has more?', 'more', 'fewer'], lengths: ['Top row', 'Bottom row', 'Which is longer?', 'longer', 'shorter'], towers: ['Left tower', 'Right tower', 'Which is taller?', 'taller', 'shorter'] };
   /* the rows' geometry (objects, lengths): few pictures draw big, and the drawing is only as wide as the rows need
@@ -31,8 +31,240 @@
     const YA = 22 + z / 2 + 16, YB = YA + z + 110;
     return { W, z, even, YA, YB, H: YB + z / 2 + 40 };
   }
+  /* ------------------------------------------------------------- the pictures: the kit's own (p1.js) and the ones the matching lessons name */
+  const E1 = '#5b4636', SW1 = `stroke="${E1}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`, OWN = {
+    bird: ['#6db3e8', c => `<path d="M12 52C12 34 28 22 46 24C54 10 78 10 82 28L94 34L82 40C84 66 62 78 44 74C24 72 12 66 12 52Z" fill="${c}" ${SW1}/><path d="M30 48Q44 66 60 48" fill="none" ${SW1}/><circle cx="70" cy="28" r="4" fill="${E1}"/><path d="M42 75V90M54 74V90" ${SW1}/>`],
+    worm: ['#ee9aa8', c => `<path d="M10 66Q24 34 40 56T68 56T88 36" fill="none" stroke="${E1}" stroke-width="22" stroke-linecap="round"/><path d="M10 66Q24 34 40 56T68 56T88 36" fill="none" stroke="${c}" stroke-width="15" stroke-linecap="round"/><circle cx="87" cy="35" r="3" fill="${E1}"/>`],
+    dog: ['#c98d4a', c => `<path d="M24 30L10 58L26 60ZM76 30L90 58L74 60Z" fill="#8a5a2a" ${SW1}/><circle cx="50" cy="52" r="32" fill="${c}" ${SW1}/><circle cx="38" cy="46" r="4" fill="${E1}"/><circle cx="62" cy="46" r="4" fill="${E1}"/><ellipse cx="50" cy="61" rx="8" ry="6" fill="${E1}"/><path d="M50 67V74M40 74Q50 82 60 74" fill="none" ${SW1}/>`],
+    bone: ['#fff6e0', c => `<path d="M26 40H74C70 24 92 22 90 38C98 46 92 62 84 58C78 72 66 66 72 58H28C34 66 22 72 16 58C8 62 2 46 10 38C8 22 30 24 26 40Z" fill="${c}" ${SW1}/>`],
+    cat: ['#f2a65a', c => `<path d="M20 48L18 14L42 28H58L82 14L80 48C82 72 66 86 50 86S18 72 20 48Z" fill="${c}" ${SW1}/><circle cx="38" cy="50" r="4" fill="${E1}"/><circle cx="62" cy="50" r="4" fill="${E1}"/><path d="M46 62H54L50 67ZM30 66H10M70 66H90" fill="${E1}" ${SW1}/>`],
+    cow: ['#fff', c => `<path d="M24 34L8 28L16 46ZM76 34L92 28L84 46Z" fill="#8a5a2a" ${SW1}/><path d="M24 26H76V62C76 80 64 90 50 90S24 80 24 62Z" fill="${c}" ${SW1}/><path d="M24 26H46C48 44 36 50 24 46Z" fill="#6b5b4d"/><ellipse cx="50" cy="74" rx="20" ry="13" fill="#f4b6a6" ${SW1}/><circle cx="38" cy="52" r="4" fill="${E1}"/><circle cx="62" cy="52" r="4" fill="${E1}"/><path d="M42 74H43M57 74H58" ${SW1}/>`],
+    seat: ['#7fb9e2', c => `<path d="M24 10H48V54H80V68H24Z" fill="${c}" ${SW1}/><path d="M30 68V92M74 68V92" ${SW1}/>`],
+    acorn: ['#c98d4a', c => `<path d="M24 44H76C76 66 62 82 50 92C38 82 24 66 24 44Z" fill="${c}" ${SW1}/><path d="M16 44C16 24 34 18 50 18S84 24 84 44Z" fill="#8a5a2a" ${SW1}/><path d="M50 18V8" ${SW1}/>`],
+    orange: ['#f28c28', c => `<circle cx="50" cy="54" r="36" fill="${c}" ${SW1}/><path d="M50 18C56 6 70 6 76 12C70 22 58 22 50 18Z" fill="#2fb36b" ${SW1}/>`],
+    shoe: ['#3b7dd8', c => `<path d="M10 28H40L54 48C66 54 90 52 92 74V80H10Z" fill="${c}" ${SW1}/><path d="M10 80H92M44 46L36 52M52 54L44 60" ${SW1}/>`],
+    sweet: ['#ec7fb0', c => `<path d="M30 50L8 34V66ZM70 50L92 34V66Z" fill="${c}" ${SW1}/><circle cx="50" cy="50" r="24" fill="${c}" ${SW1}/>`],
+    pear: ['#a8cf5a', c => `<path d="M50 20C62 20 62 38 66 48C82 60 76 92 50 92S18 60 34 48C38 38 38 20 50 20Z" fill="${c}" ${SW1}/><path d="M50 20Q50 10 58 6" fill="none" ${SW1}/>`],
+    key: ['#f5c518', c => `<path d="M44 44H92V58H84V68H74V58H66V68H56V58H44Z" fill="${c}" ${SW1}/><circle cx="28" cy="50" r="22" fill="${c}" ${SW1}/><circle cx="28" cy="50" r="8" fill="#fff" ${SW1}/>`],
+    stone: ['#9aa4ae', c => `<path d="M10 66C10 44 28 28 50 28S92 46 90 68C88 82 14 84 10 66Z" fill="${c}" ${SW1}/>`],
+    stick: ['#a9713d', c => `<path d="M8 74L88 22L92 30L12 84ZM50 48L46 26L54 24L60 42Z" fill="${c}" ${SW1}/>`] };
+  const pic = (k, c, x, y, z) => { const P1 = window.AwsajP1; if (OWN[k]) return `<svg x="${x}" y="${y}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k][1](c || OWN[k][0])}</svg>`; return P1 && P1.hasKind(k) ? P1.pic(k, c || P1.kindCol(k), x, y, z) : PC.pic(PC.hasKind(k) ? k : 'counter', c || PC.kindCol(k), x, y, z); };
+  const drawable = k => !!OWN[k] || !!(window.AwsajP1 && window.AwsajP1.hasKind(k)) || PC.hasKind(k);
+  const picCol = k => OWN[k] ? OWN[k][0] : window.AwsajP1 && window.AwsajP1.hasKind(k) ? window.AwsajP1.kindCol(k) : PC.kindCol(k);
+  window.AwsajMLPics = { has: k => !!OWN[k], pic, col: picCol };
+  // the things the problem names, as the tool's kinds ("each child ... an apple" -> child, apple)
+  const NOUN = { children: 'child', kids: 'child', candy: 'sweet', candies: 'sweet', mug: 'cup', mugs: 'cup', shoes: 'shoe', strawberries: 'strawberry', bears: 'teddy', bear: 'teddy', teddies: 'teddy', dots: 'dot', spot: 'dot', spots: 'dot', leaves: 'leaf', beanbags: 'beanbag', grapes: 'counter', fingers: 'finger' };
+  const KNOWN = 'bird worm dog bone cat cow child frog cookie seat ball star shell button strawberry sock shoe cube counter dot finger chick spoon cup bowl acorn leaf orange duck fish car teddy sweet sheep date banana pencil beanbag apple bun flower pear key stone stick marble candle bowl'.split(' ');
+  const noun1 = w => NOUN[w] || (KNOWN.includes(w) ? w : KNOWN.includes(w.replace(/s$/, '')) ? w.replace(/s$/, '') : '');
+  function kindsOf(low, ka, kb) {
+    const L = [...new Set((String(low || '').match(/[a-z]+/g) || []).map(noun1).filter(Boolean))], e = String(low || '').match(/each (\w+)/), x = e && noun1(e[1]); let a = ka, b = kb;
+    if (x && L.length > 1) { a = x; b = L.includes('seat') ? 'seat' : L.find(k => k !== x); } else if (L.length === 1 && a === b && (a === 'apple' || a === 'counter' || a === 'cube' && L[0] === 'counter')) a = b = L[0];
+    return [a, b];
+  }
+  let MUG = 0; const words1 = (n, k) => { const P1 = window.AwsajP1, w = { sweet: 'candy', teddy: 'bear', cup: MUG ? 'mug' : 'cup' }[k] || k; return n === 1 || w === 'fish' ? w : w === 'candy' ? 'candies' : w === 'leaf' ? 'leaves' : P1 ? P1.kindWord(w, n) : w + 's'; };
+
+  /* ------------------------------------------------------------- Show me: two rows (or two towers) matched one to one, or two lengths lined up at the start line.
+     S.dm: { m: 'rows' | 'towers' | 'bars' | 'high', n: [a, b], k: [kinds], nm: [names], num: [shown counts], link, left, ring, res, look, off: [a, b] units, ends, extra } */
+  const SM = window.AwsajSM, INK = '#22303c', BLUE = '#1857b8', OG = [['#ffd8b5', '#e07a1f'], ['#cdeedb', '#1e8a4c']], COLS = { red: '#e5484d', blue: '#3b7dd8', green: '#2fb36b', yellow: '#f5c518', orange: '#f28c28', purple: '#9b59b6', pink: '#ec7fb0', brown: '#a9713d' };
+  let NOW = null; const els = q => NOW ? [...NOW.querySelectorAll(q)] : [], tw = (t, z) => String(t).length * z * 0.56;
+  const TX = (x, y, t, z, col, an) => `<text x="${x}" y="${y}" font-size="${z}" font-weight="800" fill="${col || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle">${esc(t)}</text>`;
+  function shape(k, x, y, L, h, c) { // a length drawn to the right from x, middle y
+    const st = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, t = y - h / 2, b = y + h / 2;
+    if (k === 'pencil' || k === 'crayon' || k === 'pen') { const p = Math.min(L * .3, h * 1.1), q = h * .45; return `<rect x="${x}" y="${t}" width="${L - p}" height="${h}" fill="${c}" ${st}/><rect x="${x}" y="${t}" width="${q}" height="${h}" fill="${k === 'pencil' ? '#f4b6a6' : c}" ${st}/><path d="M${x + L - p} ${t}L${x + L} ${y}L${x + L - p} ${b}Z" fill="${k === 'pencil' ? '#f3d9a4' : c}" ${st}/>`; }
+    if (k === 'line') return `<path d="M${x} ${y}H${x + L}" stroke="${c}" stroke-width="${h * .3}" fill="none"/>`;
+    if (k === 'worm') return `<rect x="${x}" y="${t}" width="${L}" height="${h}" rx="${h / 2}" fill="${c}" ${st}/>${Array.from({ length: Math.max(1, Math.floor(L / 60)) }, (_, i) => `<path d="M${x + 45 + i * 60} ${t + 4}Q${x + 54 + i * 60} ${y} ${x + 45 + i * 60} ${b - 4}" fill="none" stroke="${INK}" stroke-width="3"/>`).slice(0, -1).join('')}<circle cx="${x + L - h * .4}" cy="${y - h * .12}" r="5" fill="${INK}"/>`;
+    if (k === 'ribbon') { const v = h * .4; return `<path d="M${x} ${t}H${x + L}L${x + L - v} ${y}L${x + L} ${b}H${x}Z" fill="${c}" ${st}/>`; }
+    return `<rect x="${x}" y="${t}" width="${L}" height="${h}" rx="6" fill="${c}" ${st}/>`;
+  }
+  function tall(k, x, y, H, w, c, n) { // a height standing on y, middle x
+    const st = `stroke="${INK}" stroke-width="4" stroke-linejoin="round"`, t = y - H;
+    if (k === 'flower') { const r = Math.min(w * .42, H * .3); return `<path d="M${x} ${y}V${t + r}" stroke="#1e8a4c" stroke-width="12"/><path d="M${x} ${y - H * .25}q${r} ${-r * .9} ${r * 1.3} ${-r * .2}q${-r * .6} ${r * .6} ${-r * 1.3} ${r * .2}Z" fill="#2fb36b" ${st}/>${[0, 72, 144, 216, 288].map(d => `<circle cx="${x + Math.sin(d * Math.PI / 180) * r * .55}" cy="${t + r - Math.cos(d * Math.PI / 180) * r * .55}" r="${r * .45}" fill="${c}" ${st}/>`).join('')}<circle cx="${x}" cy="${t + r}" r="${r * .36}" fill="#f5c518" ${st}/>`; }
+    if (k === 'tree') return `<rect x="${x - w * .11}" y="${y - H * .45}" width="${w * .22}" height="${H * .45}" fill="#a9713d" ${st}/><ellipse cx="${x}" cy="${t + H * .33}" rx="${w * .46}" ry="${H * .33}" fill="${c}" ${st}/>`;
+    if (k === 'person') { const r = Math.min(w * .22, H * .14); return `<path d="M${x - w * .2} ${y}V${t + r * 3}Q${x - w * .2} ${t + r * 2.1} ${x} ${t + r * 2.1}T${x + w * .2} ${t + r * 3}V${y}Z" fill="${c}" ${st}/><circle cx="${x}" cy="${t + r}" r="${r}" fill="#f2c9a0" ${st}/>`; }
+    if (k === 'cubes') { const q = H / n; return Array.from({ length: n }, (_, i) => `<rect x="${x - w * .3}" y="${y - (i + 1) * q}" width="${w * .6}" height="${q}" fill="${c}" ${st}/>`).join(''); }
+    return `<rect x="${x - w * .32}" y="${t}" width="${w * .64}" height="${H}" rx="8" fill="${c}" ${st}/>`;
+  }
+  function drawDm(ctx, D) {
+    const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, on = rm.w > 40 && rm.h > 40, W = 900, H = on ? Math.max(380, Math.min(1050, W * rm.h / rm.w)) : 620, fz = on ? Math.max(26, Math.min(42, 17 * W / rm.w)) : 27, g = [], rh = fz * 2.5, B = H - rh, [a, b] = D.n, mx = Math.max(a, b, 1), nm = D.nm || ['', ''];
+    const col = i => D.col && D.col[i] ? D.col[i] : OG[i][1], lab = (i, x, y, an) => nm[i] ? TX(x, y, nm[i], Math.min(fz * 1.1, 150 / Math.max(1, tw(nm[i], 1))), OG[i][1], an) : '';
+    if (D.m === 'rows') {
+      const lw = nm[0] || nm[1] ? 176 : 100, max = D.max || mx, z = Math.min((W - lw - 24) / max, B * .36), gap = Math.max(50, Math.min(B - 2 * z - 30, z * 1.4)), y0 = (B - 2 * z - gap) / 2, Y = [y0 + z / 2 + 4, y0 + z * 1.5 + gap + 4], X = i => lw + (i + .5) * z, p = z * .86;
+      D.n.forEach((n, r) => { const y = Y[r], hd = D.hide && D.hide[r];
+        g.push(`<rect x="${lw - 8}" y="${y - z / 2 - 6}" width="${W - lw}" height="${z + 12}" rx="16" fill="${OG[r][0]}" fill-opacity=".45" stroke="${OG[r][1]}" stroke-width="4"/>`);
+        g.push(lab(r, lw / 2 - 6, y - fz * .85) + (D.num && D.num[r] ? `<g data-num="${r}">${TX(lw / 2 - 6, nm[r] ? y + fz * .65 : y, String(n), fz * 1.9, OG[r][1])}</g>` : ''));
+        if (!hd) for (let i = 0; i < n; i++) { const out = D.left && i >= Math.min(a, b), k = D.k[r]; g.push(`<g data-it="${r}-${i}">${out ? `<circle data-left="1" cx="${X(i)}" cy="${y}" r="${z * .47}" fill="#dbe8fb" stroke="${BLUE}" stroke-width="6"/>` : ''}${k === 'cube' ? `<rect x="${X(i) - p * (out ? .29 : .42)}" y="${y - p * (out ? .29 : .42)}" width="${p * (out ? .58 : .84)}" height="${p * (out ? .58 : .84)}" rx="5" fill="${r ? '#5cc48a' : '#f5a04e'}" stroke="${INK}" stroke-width="4"/>` : pic(k, D.col && D.col[r], X(i) - (out ? p * .38 : p / 2), y - (out ? p * .38 : p / 2), out ? p * .76 : p)}</g>`); }
+        if (D.slot && r === 1) for (let i = n; i < D.slot; i++) g.push(`<circle data-slot="1" cx="${X(i)}" cy="${y}" r="${z * .36}" fill="none" stroke="${BLUE}" stroke-width="4" stroke-dasharray="9 8"/>`); });
+      for (let i = 0; i < (D.link || 0); i++) g.push(`<path data-link="${i}" d="M${X(i)} ${Y[0] + z / 2 + 10}V${Y[1] - z / 2 - 10}" stroke="${INK}" stroke-width="7" stroke-linecap="round" fill="none"/>`);
+      if (D.loop) for (let i = 0; i < D.loop; i++) g.push(`<rect data-link="${i}" x="${X(i) - z * .46}" y="${Y[0] - z / 2 + 2}" width="${z * .92}" height="${Y[1] - Y[0] + z - 4}" rx="${z * .4}" fill="none" stroke="${INK}" stroke-width="6"/>`);
+    } else if (D.m === 'towers' || D.m === 'high') {
+      const base = B - fz * 2.1, max = D.max || Math.max(a, b, 1), q = Math.min((base - 20) / max, 78), X = [W * .3, W * .7], w = D.m === 'towers' ? Math.min(130, q * 1.5) : 200;
+      g.push(`<path d="M${W * .08} ${base}H${W * .92}" stroke="${INK}" stroke-width="6"/>`);
+      D.n.forEach((n, r) => { const x = X[r];
+        if (D.m === 'towers') { for (let i = 0; i < n; i++) g.push(`<rect data-it="${r}-${i}"${D.left && i >= Math.min(a, b) ? ' data-left="1"' : ''} x="${x - w / 2}" y="${base - (i + 1) * q}" width="${w}" height="${q}" fill="${D.left && i >= Math.min(a, b) ? '#9cc2f5' : D.col && D.col[r] || (r ? '#5cc48a' : '#f5a04e')}" stroke="${INK}" stroke-width="4"/>`); }
+        else if (n && !(D.hide && D.hide[r])) g.push(`<g data-bar="${r}">${tall(D.k[r], x, base, n * q, w, D.col && D.col[r] || (r ? '#5cc48a' : '#f5a04e'), n)}</g>`);
+        const t = nm[r], N = D.num && D.num[r], z = Math.min(fz * 1.25, 300 / Math.max(1, tw(t + (N ? ': ' + n : ''), 1))); g.push(`<g data-num="${r}">${TX(x, base + fz * 1.15, t ? t + (N ? ': ' + n : '') : N ? String(n) : '', t ? z : fz * 1.7, OG[r][1])}</g>`); });
+      for (let i = 0; i < (D.link || 0); i++) g.push(`<path data-link="${i}" d="M${X[0] + w / 2 + 8} ${base - (i + .5) * q}H${X[1] - w / 2 - 8}" stroke="${INK}" stroke-width="5" stroke-dasharray="12 9" fill="none"/>`);
+      if (D.ends) D.n.forEach((n, r) => { if (D.hide && D.hide[r]) return; const y = base - n * q; g.push(`<path data-end="${r}" d="M${r ? X[1] + w * .55 : X[0] - w * .55} ${y}H${r ? W * .08 : W * .92}" stroke="${BLUE}" stroke-width="5" stroke-dasharray="14 10" fill="none"/>`); });
+      if (D.ring != null) [].concat(D.ring).forEach(r => { const h = Math.max(D.n[r], .3) * q; g.push(`<rect data-ring="1" x="${X[r] - w * .72}" y="${Math.max(4, base - h - 12)}" width="${w * 1.44}" height="${Math.min(h + 15, base)}" rx="18" fill="none" stroke="${BLUE}" stroke-width="8"/>`); });
+    } else {
+      const lw = Math.min(200, Math.max(90, 26 + Math.max(tw(nm[0], fz * 1.1), tw(nm[1], fz * 1.1)))), max = D.max || mx, u = (W - lw - 60) / max, h = Math.min(B * .24, 100), Y = [B * .27, B * .7], of = D.off || [0, 0];
+      g.push(`<path data-start="1" d="M${lw} ${B * .06}V${B * .92}" stroke="${INK}" stroke-width="6"/>`);
+      D.n.forEach((n, r) => { g.push(lab(r, lw / 2 - 4, Y[r])); if (n && !(D.hide && D.hide[r])) g.push(`<g data-bar="${r}" data-u="${u}">${D.k[r] === 'train' || D.k[r] === 'rod' ? Array.from({ length: n }, (_, i) => `<rect x="${lw + (of[r] + i) * u}" y="${Y[r] - Math.min(h, u) / 2}" width="${u}" height="${Math.min(h, u)}" fill="${D.col && D.col[r] || (r ? '#5cc48a' : '#f5a04e')}" stroke="${INK}" stroke-width="4"/>`).join('') : shape(D.k[r], lw + of[r] * u, Y[r], n * u, D.k[r] === 'worm' ? h * .7 : h, D.col && D.col[r] || (r ? '#5cc48a' : '#f5a04e'))}</g>`); });
+      if (D.ends) D.n.forEach((n, r) => { if (D.hide && D.hide[r]) return; const x = lw + (of[r] + n) * u; g.push(`<path data-end="${r}" d="M${x} ${r ? Y[1] + h * .6 : Y[0] - h * .6}V${r ? B * .06 : B * .92}" stroke="${BLUE}" stroke-width="5" stroke-dasharray="14 10" fill="none"/>`); });
+      if (D.ring != null) [].concat(D.ring).forEach(r => g.push(`<rect data-ring="1" x="${lw - 10}" y="${Y[r] - h * .68}" width="${D.n[r] * u + 24}" height="${h * 1.36}" rx="18" fill="none" stroke="${BLUE}" stroke-width="8"/>`));
+      if (D.max > mx && D.more) g.push(`<path data-more="1" d="M${lw + mx * u + 6} ${Y[1]}H${W - 40}" stroke="${BLUE}" stroke-width="7" stroke-dasharray="16 12"/>`);
+    }
+    if (D.res) { const z = Math.min(fz * 1.6, (W - 60) / Math.max(1, tw(D.res, 1))); g.push(`<g data-res="1"><rect x="${W / 2 - Math.min(W - 16, tw(D.res, z) + 56) / 2}" y="${H - rh + 6}" width="${Math.min(W - 16, tw(D.res, z) + 56)}" height="${rh - 14}" rx="16" fill="#fff" stroke="${BLUE}" stroke-width="5"/>${TX(W / 2, H - rh / 2 + 1, D.res, z, BLUE)}</g>`); }
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Match and compare">${g.join('')}</svg>`; NOW = ctx.v.box.querySelector('svg'); size(ctx, W, H);
+  }
+  const EQT = (t, v, d) => `${TK.EQ.op(t)}${TK.EQ.op('=')}${TK.EQ.a(v, d)}`, cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+  const NUMW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+  function planOf(s, I) {
+    const Q = I.low, { y, o, g, a } = SM, A = SM.lower(I.answer), near = A + (I.exact ? '' : ' ' + SM.lower(I.how.join(' ')).replace(/circle yes or no|yes or no/g, ' ') + ' ' + Q.replace(/yes ?no|yes or no|circle (yes|no)\b.*|\?.*\bno\b/g, ' ')), YN = /^(circle |answer:? )?(yes|true|no|false)\b/.exec(A), yn = YN ? /yes|true/.test(YN[2]) : / circle (yes|no)\b|(yes|no)\.?$/.test(near) ? /yes/.test(/ circle (yes|no)\b|(yes|no)\.?$/.exec(near)[0]) : null;
+    let n = [s.A.length, s.bq && !s.B.length ? s.bans == null ? s.A.length : s.bans : s.B.length], [ka, kb] = kindsOf(Q, s.ka, s.kb); MUG = /\bmug/.test(Q); const T = I.text, st = [];
+    const push = (say, d, mo) => { const D = JSON.parse(JSON.stringify(Object.assign(cur, d))); st.push({ say, run: S => { S.dm = JSON.parse(JSON.stringify(D)); }, mo }); }, cur = {};
+    /* names for the two rows: "Ali has 5 ... Sara has 7", "KhalidYousef", A and B, or the counts */
+    const NOTN = /^(Circle|Draw|Count|Write|Yes|No|True|False|Is|Can|Compare|Which|The|Who|Find|Is|You)$/, hs = [...T.matchAll(/([A-Z][a-z]+) has (\d+)/g)].filter(m => !NOTN.test(m[1])), run = T.match(/\b([A-Z][a-z]+)([A-Z][a-z]+)\b/); let nm = null;
+    if (hs.length > 1 && +hs[0][2] === n[0] && +hs[1][2] === n[1]) nm = [hs[0][1], hs[1][1]]; else if (hs.length > 1 && +hs[0][2] === n[1] && +hs[1][2] === n[0]) { nm = [hs[0][1], hs[1][1]]; n.reverse(); } else if (run && !NOTN.test(run[1]) && !/^(Qr|Mm)/.test(run[1])) nm = [run[1], run[2]]; else if (/(^|[^A-Za-z])AB($|[^A-Za-z])/.test(T)) nm = ['A', 'B'];
+    const d = Math.abs(n[0] - n[1]), hi = n[0] >= n[1] ? 0 : 1, lo = 1 - hi, m = Math.min(...n), sp = i => (i ? g : o), same = d === 0;
+
+    /* ---- lengths and heights */
+    const isL = s.mode === 'lengths' || s.mode === 'towers' && /tall|short|high|height/.test(Q + near) && !/more|<|less|greater/.test(Q); if (/which word is/.test(Q)) return null;
+    const tower = s.mode === 'towers', M = tower ? 'towers' : 'rows', kn = i => words1(n[i], tower ? 'cube' : [ka, kb][i]), NM = i => nm ? nm[i] : tower ? `the tower of ${n[i]}` : /plate/.test(Q) ? `the plate of ${n[i]}` : `the set of ${n[i]}`, one = n[0] + n[1] === 2 && n[0] === 1;
+    const base = { m: M, n, k: [ka, kb], nm: nm || ['', ''], num: [1, 1], max: Math.max(...n, 1) };
+    const nl = [T.match(/\d+/) ? 0 : 0], showN = i => `${nm ? nm[i] + ': ' : ''}${n[i]} ${kn(i)}`; void nl;
+    const s1 = say => push(say || (n[0] === n[1] && !nm && ka === kb ? `Here are the 2 ${tower ? 'towers' : /plate/.test(Q) ? 'plates' : 'groups'}: ${o(String(n[0]))} and ${g(String(n[1]))}.` : `Count each one. ${o(showN(0))}. ${g(showN(1))}.`), base, q => { q.appear(els('[data-it^="0-"]'), { gap: 90 }); q.appear(els('[data-it^="1-"]'), { gap: 90 }); q.fade(els('[data-num]')); });
+    const s2 = say => { if (m) push(say || `Match them: 1 with 1. ${W2.plural(m, 'pair')}.`, { link: m }, q => q.draw(els('[data-link]'), { gap: 120 })); };
+    const s3 = say => push(say || (same ? 'All have a partner. 0 left over.' : `${sp(hi)(cap(NM(hi)))} has ${y(String(d))} left over.`), { left: !same }, q => same ? q.light(els('[data-link]')) : q.ring(els('[data-left]')));
+    const end = (say, why, echo, res, d2, mo) => push(say + SM.end(why, echo), Object.assign({ res }, d2), q => { if (mo) mo(q); q.fade(els('[data-res]')); });
+    const fin = (kind, eq) => ({ kind, eq: eq ? z => EQT(eq[0], eq[1], z) : () => '', steps: st }), sgn = (p, q) => p < q ? '<' : p > q ? '>' : '=', rel = (p, q) => p < q ? 'less than' : p > q ? 'greater than' : 'equal to';
+
+    if (isL) return lengths();
+    /* <, > or = ; "4 is less than ... 5" ; which card is true or false */
+    const claimed = I.claim ? SM.lower(I.claim.say) : Q, NW = t => t.replace(new RegExp('\\b(' + NUMW.join('|') + ')\\b', 'g'), w => String(NUMW.indexOf(w)));
+    if (/<, > or =|write the sign|<|>/.test(Q) || /is less than|is greater than|is equal to|is bigger than|bigger than/.test(NW(claimed)) && /\d/.test(NW(Q)) || /^\d+ \d+$/.test(Q) && /[<>=]/.test(near)) {
+      const cards = [...Q.replace(/<, > or =/g, '').matchAll(/(\d)\s*([<>=])\s*(\d+)/g)].map(z => [+z[1], z[2], +z[3]]).map(z => z), pair = `${n[0]} ${sgn(...n)} ${n[1]}`;
+      const tail = NW(Q).split(/or =\.?|sign\./).pop().match(/\d+/g) || [], two = tail.length === 4 ? [[+tail[0], +tail[1]], [+tail[2], +tail[3]]].filter(z => !(z[0] === n[0] && z[1] === n[1])) : [];
+      const cl = NW(claimed).match(/(\d+) ?(?:is )?(less than|greater than|equal to|bigger than|smaller than|<|>|=) ?(\d+)/), isC = /true|false/.test(Q) || I.claim, bad = /false card|card is false/.test(Q);
+      s1(); s2(); s3(same ? 'All have a partner. They are the same.' : `${sp(hi)(String(n[hi]))} has ${y(String(d))} left over. So ${n[hi]} is more.`);
+      if (/card/.test(Q)) { if (!near.replace(/ /g, '').includes(`${n[0]}${bad ? '' : sgn(...n)}`) ) return null; const w = bad ? `${n[0]} ${sgn(n[1], n[0])} ${n[1]}` : pair; if (!near.includes(w)) return null;
+        end(`${n[0]} is ${rel(...n)} ${n[1]}. So the ${bad ? 'false' : 'true'} card is ${a(w)}.`, same ? 'The 2 towers are the same.' : `${n[hi]} has cubes left over.`, `<b>${n[0]}</b> is ${rel(...n)} <b>${n[1]}</b>.`, bad ? `${w} is false. ${pair}` : pair); return fin('card', [bad ? 'False card' : 'True card', w]); }
+      if (isC && cl) { if (+cl[1] !== n[0] || +cl[3] !== n[1]) return null; const ok = { '<': n[0] < n[1], '>': n[0] > n[1], '=': same, 'less than': n[0] < n[1], 'smaller than': n[0] < n[1], 'greater than': n[0] > n[1], 'bigger than': n[0] > n[1], 'equal to': same }[cl[2]]; if (yn == null || yn !== ok) return null; const w = ok ? 'True' : 'False';
+        end(`${n[0]} is ${rel(...n)} ${n[1]}. The answer is ${a(w)}.`, same ? 'All have a partner.' : `${n[hi]} has ${d} left over.`, `<b>${n[0]}</b> is ${rel(...n)} <b>${n[1]}</b>.`, `${w}: ${pair}`); return fin('claim', ['The answer', w]); }
+      if (two.length) push(`Now the other one: ${o(String(two[0][0]))} and ${g(String(two[0][1]))}. ${two[0][0]} is ${rel(...two[0])} ${two[0][1]}.`, { n: two[0], link: Math.min(...two[0]), left: two[0][0] !== two[0][1], max: Math.max(...n, ...two[0]) }, q => { q.appear(els('[data-it]'), { gap: 60 }); q.draw(els('[data-link]'), { gap: 60 }); });
+      const words = /circle the words/.test(Q), all = [n].concat(two), ord = two.length && NW(Q).indexOf(`${two[0][0]} ${two[0][1]}`) < NW(Q).indexOf(`${n[0]} ${n[1]}`) ? all.slice().reverse() : all, R = ord.map(z => `${z[0]} ${sgn(...z)} ${z[1]}`); if (I.exact && !words && !R.every(r => NW(near).includes(r) || NW(near).trim() === r[r.indexOf(' ') + 1])) return null; if (words && I.exact && !near.includes(rel(...n))) return null;
+      end(words ? `${n[0]} is ${a(rel(...n))} ${n[1]}.` : `Write the sign: ${R.map(a).join(' and ')}.`, same ? 'The 2 numbers are the same.' : 'The open side looks at the greater number.', `<b>${n[0]}</b> is ${rel(...n)} <b>${n[1]}</b>.`, words ? `${n[0]} is ${rel(...n)} ${n[1]}` : R.join(' and ')); return fin('sign', [words ? 'Words' : 'Sign', words ? rel(...n) : R.map(r => r.split(' ')[1]).join(' and ')]);
+    }
+    /* 1 for each: can each child have an apple? */
+    const each = Q.match(/each (\w+)/), L0 = each && noun1(each[1]) === ka && ka !== kb && /can each|for each|each \w+ (can|sit)|1 \w+ for/.test(Q);
+    if (s.odd && !tower && !(each && L0)) return null;
+    if (L0 || /for each/.test(Q) && each && noun1(each[1])) {
+      const X = words1(2, ka), x = words1(1, ka), yy = words1(2, kb), y1 = words1(1, kb), ok = n[1] >= n[0], cap1 = cap(x);
+      if (/draw 1|1 \w+ for each/.test(Q)) { if (n[0] !== n[1] || !I.ans.concat(TK.numsIn(near)).includes(n[0])) return null; push(`There are ${o(String(n[0]))} ${words1(n[0], ka)}.`, Object.assign({}, base, { hide: [0, 1], num: [1, 0] }), q => q.appear(els('[data-it]'), { gap: 120 })); push(`Give each ${x} 1 ${y1}.`, { hide: null, link: m }, q => { q.appear(els('[data-it^="1-"]'), { gap: 160 }); q.draw(els('[data-link]'), { gap: 100 }); });
+        end(`Count the ${yy}: ${a(String(n[1]))}.`, `${cap(yy)} match ${X}: 1 with 1.`, `<b>${n[0]}</b> ${X}, <b>${n[1]}</b> ${yy}.`, `${n[1]} ${words1(n[1], kb)}`, { num: [1, 1] }, q => q.ring(els('[data-it^="1-"]'))); return fin('one each', [cap(yy), String(n[1])]); }
+      if (yn == null ? I.exact : yn !== ok) return null; const w = ok ? 'Yes' : 'No';
+      push(`There are ${o(`${n[0]} ${words1(n[0], ka)}`)} and ${g(`${n[1]} ${words1(n[1], kb)}`)}.`, base, q => { q.appear(els('[data-it^="0-"]'), { gap: 100 }); q.appear(els('[data-it^="1-"]'), { gap: 100 }); }); push(`Draw a line from each ${x} to 1 ${y1}.`, { link: m }, q => q.draw(els('[data-link]'), { gap: 260 }));
+      push(ok ? `Each ${x} has 1 ${y1}.${d ? ` ${d} ${words1(d, kb)} left over.` : ''}` : `${d} ${words1(d, ka)} ${d === 1 ? 'has' : 'have'} no ${y1}.`, { left: !same }, q => same ? q.light(els('[data-it]')) : q.ring(els('[data-left]')));
+      end(`Can each ${x} have 1 ${y1}? ${a(w)}.`, ok ? `No ${x} is left over.` : `There are not enough ${yy}.`, ok ? `Each <b>${x}</b> has a <b>${y1}</b>.` : `<b>${d}</b> ${words1(d, ka)} ${d === 1 ? 'has' : 'have'} no <b>${y1}</b>.`, `${w}. ${ok ? `Each ${x} has 1 ${y1}` : `${d} ${words1(d, ka)} ${d === 1 ? 'has' : 'have'} no ${y1}`}`); void cap1; return fin('each', ['Yes or no', w]);
+    }
+    if (/difference|how many (more|fewer)/.test(Q) || !Q && /partner|extra/.test(near)) {
+      const cl = Q.match(/is (\d+)\. ?circle true/) || I.claim && SM.lower(I.claim.say).match(/is (\d+)/), few = /how many fewer/.test(Q), fw = few ? lo : hi; if (!cl && !TK.numsIn(near).includes(d)) return null; if (cl && (yn == null || (+cl[1] === d) !== yn)) return null;
+      s1(); s2(); s3(`${W2.plural(d, words1(1, tower ? 'cube' : [ka, kb][hi])).replace(/^(\d+) .*/, '$1')} left over. That is the difference.`);
+      const w = cl ? (yn ? 'True' : 'False') : String(d); end(cl ? `The difference is ${d}, not ${cl[1]}. The answer is ${a(w)}.`.replace(`, not ${d}`, '') : nm && /how many/.test(Q) ? `${nm[fw]} has ${a(String(d))} ${few ? 'fewer' : 'more'}.` : `The difference is ${a(w)}.`, `${n[hi]} − ${n[lo]} = ${d}.`, nm && /how many/.test(Q) ? `${nm[fw]} has <b>${d}</b> ${few ? 'fewer' : 'more'}.` : `The difference is <b>${d}</b>.`, `${n[hi]} − ${n[lo]} = ${d}`); return fin('difference', cl ? ['The answer', w] : ['Difference', w]);
+    }
+    /* pairs: odd or even */
+    if (/odd|even\b|make pairs|each pair|no partner/.test(Q)) {
+      const N = n[0] + n[1], ev = N % 2 === 0; if (d > 1) return null; if (/odd or even|even or odd|evenodd/.test(Q) && !new RegExp('\\b' + (ev ? 'even' : 'odd') + '\\b').test(near)) return null; if (!/odd or even|even or odd|evenodd/.test(Q) && I.exact && !TK.numsIn(near).includes(m) && !/no partner/.test(near)) return null;
+      const w = kn(0) === 'child' ? 'children' : words1(2, ka), po = /odd|even\b/.test(Q + near); push(`Count them all: ${y(`${N} ${words1(N, ka)}`)}. Put them in 2 rows.`, Object.assign({}, base, { num: [0, 0] }), q => q.appear(els('[data-it]'), { gap: 120 })); push(`Make pairs. A pair is 2. We have ${o(W2.plural(m, 'pair'))}.`, { loop: m }, q => q.draw(els('[data-link]'), { gap: 260 }));
+      push(ev ? `Is 1 left over? No. All the ${w} have a partner.` : `Is 1 left over? Yes. 1 ${words1(1, ka)} has no partner.`, { left: !ev }, q => ev ? q.light(els('[data-link]')) : q.ring(els('[data-left]')));
+      end(/no partner/.test(Q) ? `Circle the ${a(`1 ${words1(1, ka)}`)} left over.` : po ? `${N} is ${a(ev ? 'even' : 'odd')}.` : `${N} ${w} make ${a(W2.plural(m, 'pair'))}.`, ev ? 'Even: 0 left over.' : 'Odd: 1 left over.', po ? `<b>${N}</b> is <b>${ev ? 'even' : 'odd'}</b>.` : `<b>${m}</b> pairs${ev ? '' : ', 1 left over'}.`, `${W2.plural(m, 'pair')}${ev ? '' : ' and 1 left over'}${po ? `: ${ev ? 'even' : 'odd'}` : ''}`); return fin('pairs', po ? [String(N), ev ? 'even' : 'odd'] : ['Pairs', String(m)]);
+    }
+    /* draw more, fewer or the same; make it fair */
+    if (/make it fair|make the sets the same/.test(Q) && d) {
+      const mv = /move/.test(near); if (mv && d % 2) return null; const k = mv ? d / 2 : d; if (!TK.numsIn(near).includes(k)) return null; s1(); s2(); s3(`${sp(hi)(cap(NM(hi)))} has ${y(String(d))} more. ${mv ? 'It is not fair.' : 'They are not the same.'}`);
+      const e = mv ? n[hi] - k : n[hi], nn = [e, e]; end(mv ? `Move ${a(String(k))} to the other one. Now both have ${e}.` : `Add ${a(String(k))} more ${words1(k, [ka, kb][lo])}. Now both have ${e}.`, 'The same number in each one.', `Now <b>${e}</b> and <b>${e}</b>.`, `${e} and ${e}`, { n: nn, link: e, left: false }, q => q.appear(els(`[data-it="${lo}-${e - 1}"], [data-link="${e - 1}"]`), { gap: 200 })); return fin('make it fair', [mv ? 'Move' : 'Add', String(k)]);
+    }
+    /* the doubling pot: put n in, the same again comes out */
+    if (/doubling pot|on the other side/.test(Q) && same) {
+      const N = 2 * m, w = words1(2, ka), b1 = /doubling pot/.test(Q); if (I.exact && !TK.numsIn(near).includes(N)) return null;
+      push(b1 ? `Put ${o(`${m} ${words1(m, ka)}`)} in the pot.` : `Count one side: ${o(`${m} ${words1(m, ka)}`)}.`, Object.assign({}, base, { nm: ['', ''], hide: [0, 1], num: [1, 0] }), q => q.appear(els('[data-it^="0-"]'), { gap: 160 }));
+      push(`Double means the same again. Put ${g(`${m} more`)}: 1 under 1.`, { hide: null, num: [1, 1], link: m }, q => { q.appear(els('[data-it^="1-"]'), { gap: 200 }); q.draw(els('[data-link]'), { gap: 90 }); });
+      end(`Count them all: ${a(`${N} ${w}`)}.`, `Double ${m} is ${m} and ${m}.`, `Double <b>${m}</b> is <b>${N}</b>.`, `${m} + ${m} = ${N}`, {}, q => q.ring(els('[data-it]'), { gap: 120 })); return fin('double', ['Double ' + m, String(N)]);
+    }
+    const dr = Q.match(/draw (more|fewer)|draw the same|same (amount|dots|spots)|show double|make (a )?double/);
+    if (dr && !/\?/.test(Q.replace(/double or not.*/, '?'))) {
+      const more = dr[1]; if (more && !(s.bq && s.bans != null) && !same) { if ((more === 'more') !== (n[1] > n[0])) return null; } if (more) n[1] = more === 'more' ? n[0] + 1 : Math.max(0, n[0] - 1); else if (!same) return null;
+      const dbl = /double/.test(Q + near), k1 = words1(2, kb); if (more ? !new RegExp(`\\b${n[1]}\\b|\\b0 to`).test(near) && I.exact : I.exact && !TK.numsIn(near).includes(dbl ? 2 * n[0] : n[0]) && !TK.numsIn(near).includes(n[0])) return null;
+      push(`Count the first one: ${o(`${n[0]} ${words1(n[0], ka)}`)}.`, Object.assign({}, base, { n: [n[0], n[1]], hide: [0, 1], num: [1, 0], max: Math.max(...n) }), q => q.ring(els('[data-it^="0-"]')));
+      push(more ? `${cap(more)} than ${n[0]}: we need ${more === 'more' ? 'a greater' : 'a smaller'} number. ${more === 'more' ? n[1] : n[1]} is ${more === 'more' ? '1 more' : '1 fewer'}.` : `Put 1 under each one. Stop when all have a partner.`, { hide: null, link: Math.min(...n) }, q => { q.appear(els('[data-it^="1-"]'), { gap: 200 }); q.draw(els('[data-link]'), { gap: 80 }); });
+      const L = more === 'more' ? `${n[0] + 1} or more` : `0 to ${n[0] - 1}`; end(more ? `Draw ${a(L)} ${k1}. We drew ${n[1]}.` : dbl ? `${n[0]} and ${n[1]}: the same. Double ${n[0]} is ${a(String(2 * n[0]))}.` : `Draw ${a(String(n[1]))} ${k1}. They are the same.`, more ? `Any number ${more === 'more' ? 'greater' : 'less'} than ${n[0]} is right.` : 'Each one has a partner.', more ? `<b>${n[1]}</b> is ${more} than <b>${n[0]}</b>.` : dbl ? `Double <b>${n[0]}</b> is <b>${2 * n[0]}</b>.` : `<b>${n[0]}</b> and <b>${n[1]}</b>: the same.`, more ? `${L} ${k1}` : dbl ? `${n[0]} + ${n[1]} = ${2 * n[0]}` : `${n[1]} ${k1}`, { num: [1, 1] }); return fin(more ? 'draw ' + more : dbl ? 'double' : 'the same', [more ? 'Draw' : dbl ? 'Double ' + n[0] : 'Draw', more ? L : String(dbl ? 2 * n[0] : n[1])]);
+    }
+    /* one thing and its match */
+    if (one && ka === kb && /match|same|shadow|circle the \w+\.?$|where does/.test(Q)) {
+      if (/which|2 that/.test(Q) && !/match|same/.test(near)) return null; const w = words1(1, ka); push(`Look at the ${y(w)}.`, Object.assign({}, base, { num: [0, 0], hide: [0, 1], max: 3 }), q => q.appear(els('[data-it]'))); push('Find the one that looks the same.', { hide: null, link: 1 }, q => { q.appear(els('[data-it="1-0"]')); q.draw(els('[data-link]')); });
+      end(/different/.test(Q) ? `They are ${a('the same')}.` : `The ${w} matches ${a('the ' + w)}.`, 'They are the same kind.', `The <b>${w}</b> matches the <b>${w}</b>.`, `The ${w} matches the ${w}`, {}, q => q.ring(els('[data-it]'))); return fin('match', ['Match', w]);
+    }
+    /* are they the same? fair, equal, halves, a double, an array */
+    const word = /fair/.test(Q) ? 'fair' : /hal(f|ves)/.test(Q) ? 'halves' : /double/.test(Q) ? 'a double' : /array/.test(Q) ? 'an array' : /equal(ly)?|the same|both|6 too/.test(Q) ? 'equal' : /same amount|dots/.test(Q) && ka !== kb ? 'the same' : /share/.test(Q + near) || !Q && /each: \d/.test(near) ? 'shared' : '';
+    if (word && !/more/.test(Q)) {
+      if (word === 'shared' || !Q && !/circle (yes|no)/.test(near)) { const to = NW(Q + ' ' + near).match(/(?:between|among|for|with) (?:the )?(\d) (?!each)[a-z]/); if (to && +to[1] !== 2) return null; if (d > 1 || !TK.numsIn(near).includes(m)) return null; s1(`Share 1 at a time. 1 here, 1 there.`); s2(`Match them: 1 with 1. ${W2.plural(m, 'pair')}.`); if (d) s3('1 is left over. We do not share it.'); end(`Each one gets ${a(String(m))}.${d ? ' 1 is left over.' : ''}`, 'Both have the same number.', `<b>${m}</b> and <b>${m}</b>. It is fair.`, `${m} each${d ? ', 1 left over' : ''}`); return fin('share', ['Each', String(m)]); }
+      const pick = /\b(circle|find|point to) the|which shows/.test(Q) && !/yes|no\b/.test(Q.replace(/not? /g, '')), neg = /^not|not a double|not (fair|equal|double|the same|an array)|\bno\b/.test(near); if (pick && !same) return null; if (!pick && (I.exact || yn != null) && (yn != null ? yn !== same : neg === same)) return null; const TF = /yes ?or ?no|yes ?no|are the|is the|is it|is \w+ right|is half|too\?/.test(Q) && !/double or not/.test(Q);
+      s1(); s2(); s3(same ? 'All have a partner. 0 left over.' : `${sp(hi)(String(n[hi]))} has ${y(String(d))} left over. They are not the same.`);
+      const Z = word === 'halves' ? `half of ${2 * m}` : word, res = same ? `${n[0]} and ${n[1]}: ${word === 'halves' ? 'halves' : word}` : `${n[0]} and ${n[1]}: not ${word}`; end(`${TF ? a(same ? 'Yes' : 'No') + '. ' : ''}${n[0]} and ${n[1]} are ${same ? 'the same' : 'not the same'}${word === 'halves' && !same ? `: they are ${TF ? 'not halves' : a('not halves')}` : word === 'equal' || word === 'the same' ? '' : `: ${same ? (word === 'halves' ? 'each group is ' : 'it is ') : 'it is '}${TF ? Z : a((same ? '' : 'not ') + word)}`.replace(/: it is (fair|a double|an array)/, same ? '$&' : ': it is not $1')}.`, word === 'halves' ? 'Halves are 2 equal groups.' : word === 'fair' ? 'Fair means the same for each one.' : word === 'a double' ? 'A double is the same number 2 times.' : word === 'an array' ? 'In an array, the rows are equal.' : 'The same number means equal.', word === 'a double' && same ? `Double <b>${m}</b> is <b>${2 * m}</b>.` : `<b>${n[0]}</b> and <b>${n[1]}</b>: ${same ? '' : 'not '}${word === 'halves' ? 'halves' : word}.`, res); return fin(word.replace(/^an? /, ''), [cap(word.replace(/^an? /, '')) + '?', same ? 'Yes' : 'No']);
+    }
+    /* which has more, fewer, is greater ... */
+    const less = /fewer|less|smaller|smallest/.test(Q.replace(/fewer ?more ?(same)?|fewermore(same)?|more ?fewer/g, '')), more = /more|bigger|greater|most|greatest|compare/.test(Q.replace(/fewer ?more ?(same)?|fewermore(same)?/g, '')), pickW = /circle the word/.test(Q), num = /number|bigger|greater|smaller/.test(Q) && !/set|group|box|tower/.test(Q);
+    if (pickW) { const sb = (T.match(/([A-Z][a-z]+) has ?(?:\.\.\.|…|fewer|more)/g) || []).map(z => z.split(' ')[0]).filter(z => nm && nm.includes(z)).pop(), i = sb ? nm.indexOf(sb) : 0, w = same ? 'the same' : n[i] < n[1 - i] ? 'fewer' : 'more'; if (!near.includes(w.replace('the ', '')) || !nm) return null; s1(); s2(); s3(); end(`${nm[i]} has ${a(w)}${same ? ' as' : ''} ${same ? '' : 'than '}${nm[1 - i]}.`.replace('</span> as ', '</span> number as '), same ? 'All have a partner.' : `${nm[hi]} has ${d} left over.`, same ? `<b>${n[0]}</b> and <b>${n[1]}</b>: the same.` : `<b>${n[i]}</b> is ${w} than <b>${n[1 - i]}</b>.`, `${nm[i]}: ${w}`); return fin('the word', [nm[i], w]); }
+    if (less || more) {
+      if (/fewer than \d|more than \d/.test(Q)) return null; const both = less && more || /compare the/.test(Q) || /show the set with more/.test(Q), w = less && !both ? lo : hi, nn = n[w], O = n[1 - w]; if (same) { if (!/same/.test(near)) return null; s1(); s2(); s3(); end(`They have ${a('the same')} amount.`, 'All have a partner.', `<b>${n[0]}</b> and <b>${n[1]}</b>: the same.`, `${n[0]} and ${n[1]}: the same`); return fin('more', ['Compare', 'the same']); }
+      const kW = [ka, kb][w], hit = TK.numsIn(near).includes(nn) || nm && new RegExp('\\b' + nm[w].toLowerCase() + '\\b').test(near) || ka !== kb && near.includes(words1(2, kW)) && !near.startsWith(words1(2, [ka, kb][1 - w])), pos = /\b(top|bottom|on top)\b/.exec(near); if (I.exact && !hit && !both && !/\w+ (set|socks)|taller|more/.test(near)) return null; void pos; if (I.exact && TK.numsIn(A).length && !TK.numsIn(A).includes(nn) && !both && !(ka !== kb && A.includes(`circle the ${words1(2, kW)}`))) return null;
+      const cW = [...A.matchAll(/(red|blue|green|yellow|orange|purple|pink)/g)].map(z => z[1]); if (cW.length && ka === kb && !cur.col) { const c = [null, null]; c[/fewer (red|blue|green|yellow)/.test(A) && !/more \w+ \w+; fewer/.test(A) ? lo : hi] = COLS[cW[0]]; if (cW[1]) c[c[0] ? 1 : 0] = COLS[cW[1]]; if (c[0] || c[1]) base.col = c.map((q, i) => q || (cW[0] === 'blue' ? COLS.yellow : COLS.blue)); }
+      if (num && !nm) s1(`Show each number: ${o(String(n[0]))} and ${g(String(n[1]))}.`); else s1(); s2(); s3(num && !nm ? `${sp(hi)(String(n[hi]))} has ${y(String(d))} left over. ${sp(lo)(String(n[lo]))} has 0 left over.` : null);
+      const nW = num && !nm ? String(nn) : ka !== kb && !nm ? 'the ' + words1(2, kW) : nm ? nm[w] : NM(w), v = num ? (less ? 'smaller' : /bigger/.test(Q) ? 'bigger' : 'greater') : less && !both ? 'fewer' : 'more';
+      end(both ? `More: ${a(nm ? nm[hi] : `${n[hi]} ${words1(n[hi], [ka, kb][hi])}`)}. Fewer: ${a(nm ? nm[lo] : `${n[lo]} ${words1(n[lo], [ka, kb][lo])}`)}.` : num && !nm ? `The ${v} number is ${a(nW)}.` : `${a(cap(nW))} ${/^the \w+s$/.test(nW) ? 'have' : 'has'} ${v}.`, `${n[hi]} has ${d} left over.`, `<b>${n[w]}</b> is ${num ? v : less && !both ? 'fewer' : 'more'} than <b>${O}</b>.`, both ? `More: ${n[hi]}   Fewer: ${n[lo]}` : num && !nm ? `${n[w]} is ${v} than ${O}` : `${cap(nW)}: ${v}`); return fin(v, [cap(v), nm || num ? nW : String(nn)]);
+    }
+    /* how many? */
+    if (/how many|count the|box with|hoop with|ten frames? that/.test(Q)) {
+      const wn = Q.match(/(?:with|shows?) (\d+)/); if (wn) { const v = +wn[1], i = n.indexOf(v); if (i < 0 || same) return null; if (nm && I.exact && !new RegExp('\\b' + nm[i].toLowerCase() + '\\b').test(near)) return null; s1(); push(`Find ${y(String(v))}. The other one has ${n[1 - i]}. That is ${n[1 - i] < v ? 'too few' : 'too many'}.`, {}, q => q.ring(els(`[data-it^="${1 - i}-"]`), { gap: 60 })); end(`Circle ${a(nm ? nm[i] : NM(i))}.`, `It has ${v}.`, `This one shows <b>${v}</b>.`, `${nm ? nm[i] + ' shows ' : ''}${v}`, {}, q => q.ring(els(`[data-it^="${i}-"]`), { gap: 60 })); return fin('find', ['Circle', nm ? nm[i] : String(v)]); }
+      const i = ka !== kb && !Q.includes(words1(2, ka)) || ka !== kb && new RegExp('count the ' + words1(2, kb)).test(Q) ? 1 : 0; if (!TK.numsIn(near).includes(n[i])) return null; const w = words1(n[i], [ka, kb][i]), solo = ka === kb; push(solo ? `Touch each ${words1(1, ka)} 1 time.` : `Look at the 2 rows. 1 ${words1(1, kb)} for each ${words1(1, ka)}.`, Object.assign({}, base, solo ? { hide: [0, 1], nm: ['', ''] } : { link: m }, { num: [0, 0] }), q => q.appear(els('[data-it]'), { gap: 100 }));
+      push(`Count: ${Array.from({ length: n[i] }, (_, j) => j + 1).join(', ')}.`, {}, q => q.ring(els(`[data-it^="${i}-"]`), { gap: 420 })); end(`There ${n[i] === 1 ? 'is' : 'are'} ${a(`${n[i]} ${w}`)}.`, 'The last number we say tells how many.', `There are <b>${n[i]}</b> ${w}.`, `${n[i]} ${w}`); return fin('how many', ['How many', String(n[i])]);
+    }
+    return null;
+
+    function lengths() {
+      const high = s.mode === 'towers' || /tall|height|tower|flower|tree|higher/.test(Q.replace(/lengths? and heights?/g, '')); let it = (Q.match(/ribbon|pencil|line\b|worm|rod\b|train|tower|flower|tree|crayon|pen\b/) || [])[0] || (high ? '' : 'ribbon');
+      const cw = (near.match(/\b(red|blue|green|yellow|orange|purple|pink)\b/g) || []), P2 = near.match(/(?:the )?([a-z]+(?: noor| tree| ribbon| pencil| worm| rod| tower)?) (?:is|was) (?:taller|longer|shorter) than (?:the )?([a-z]+(?: noor| tree| ribbon| pencil| worm| rod| tower)?)/), sho = /short/.test(Q.replace(/longer ?shorter|taller ?shorter/g, '').replace(/show the tall.*/, '')), wn = same ? -1 : sho ? lo : hi;
+      // the winner's place on the slide ("the pink worm (top)"): the row that wins must be that one
+      const pos = I.exact || /\((at the |on the )?(top|bottom|left|right)|on top|\bthe (top|bottom)/.test(Q) ? (Q + ' ' + near).match(/\bon top\b|\btop\b(?! line or)|\bbottom\b|\bon the (left|right)\b/) : null; let N = n.slice(); const V = high ? ['Left', 'Right'] : ['Top', 'Bottom']; let L = nm || V;
+      if (pos && !same && !/2 (towers|ribbons)/.test(Q)) { const r = /bottom|right/.test(pos[0]) ? 1 : 0; if (r !== wn) N.reverse(); }
+      const H1 = N[0] >= N[1] ? 0 : 1, L1 = 1 - H1, win = same ? -1 : sho ? L1 : H1; if (nm && I.exact && !same && !P2 && /^[ab]\b/.test(A) && A[0] !== nm[win].toLowerCase()) return null;
+      const lc = Q.match(/^(?:the )?.*?\bthe (\w+) is than the (\w+)/); let col = null;
+      if (lc) L = [cap(lc[1]), cap(lc[2])]; else if (!nm && P2 && !same) { const ls = /is shorter than/.test(near), u = [0, 0]; u[ls ? L1 : H1] = P2[1]; u[ls ? H1 : L1] = P2[2]; L = u.map(z => cap(z.replace(/^ms noor$/, 'Ms Noor').replace(/noor$/, 'Noor'))); if (L.some(z => z.length < 2 || /^(It|One|This|That)$/.test(z))) L = V; if (/ms noor|omar/i.test(L.join())) L = L.map(z => z.replace(/^Noor/, 'Ms Noor')); }
+      const cl = L.map(z => (z.toLowerCase().match(/red|blue|green|yellow|orange|purple|pink/) || [])[0]); if (cl[0] && cl[1]) col = cl.map(c => COLS[c]); else if (cw.length && !same) { col = [0, 0]; col[win] = COLS[cw[0]]; col[1 - win] = COLS[cw.find(c => c !== cw[0]) || (cw[0] === 'blue' ? 'red' : 'blue')]; } else if (same && cw.length > 1) col = [COLS[cw[0]], COLS[cw[1]]];
+      const up = high ? 'taller' : 'longer', w3 = it && !L.some(z => z.toLowerCase().includes(it)) ? ' ' + it : '', X = i => (nm || lc ? (nm && nm[i].length > 1 ? nm[i] : lc ? 'the ' + L[i].toLowerCase() : `${it ? it + ' ' : ''}${L[i]}`) : /^ms |^omar/i.test(L[i]) ? L[i] : `the ${L[i].toLowerCase()}${L === V ? (it ? ' ' + it : ' one') : ''}`); void w3;
+      const kd = i => high ? (it === 'flower' ? 'flower' : /tree/.test(L[i].toLowerCase()) || it === 'tree' && L[i].length < 7 ? 'tree' : nm && nm[i].length > 1 || /^(ms |omar|sara|mo$)/i.test(L[i]) ? 'person' : it === 'tower' || !it && L === V ? 'cubes' : 'bar') : /pen$|pencil|crayon/i.test(L[i]) ? L[i].toLowerCase().match(/pencil|crayon|pen/)[0] : it === 'rod' || it === 'train' ? it : it || 'ribbon', K = [kd(0), kd(1)];
+      const draw = /\bdraw (a|an) |show a tower/.test(Q) && !/ and a /.test(Q), off = /not start at|line them up|not fair: |start further/.test(Q + near) && !high ? (() => { const f = [0, 0]; f[L1] = N[H1] - N[L1] + 1; return f; })() : null, claim = I.claim ? SM.lower(I.claim.say) : null, B0 = { m: high ? 'high' : 'bars', n: N, k: K, nm: L.map(z => /ribbon|pencil|worm|rod|tower/i.test(z) && z.includes(' ') ? cap(z.split(' ')[0]) : z), col, off: off || [0, 0], max: Math.max(...N) + (off ? 2 : 0) };
+      const LN = high ? 'floor' : 'start line', sb = i => sp(i)(cap(X(i)));
+      if (draw) { const wantL = /longer|taller/.test(Q); if (!wantL && !/shorter/.test(Q)) return null; const big = Math.max(...N) + (N[0] === N[1] ? 2 : 0), sm = Math.min(...N), w = it || 'one'; B0.n = wantL ? [sm, big] : [big, Math.max(1, Math.min(sm, big - 1))]; const UP = wantL ? up : 'shorter'; B0.nm = ['This one', 'New one']; B0.max = big + 1; B0.col = null; B0.off = [0, 0];
+        push(`Look where this ${y(w)} ${high ? 'stops at the top' : 'ends'}.`, Object.assign({}, B0, { hide: [0, 1], ends: 1 }), q => { q.grow(els('[data-bar="0"]'), { from: high ? 'bottom' : 'left' }); q.draw(els('[data-end="0"]')); }); push(`Start your ${w} on the same ${LN}. ${wantL ? 'Go' : 'Stop'} ${wantL ? (high ? 'higher' : 'further') + ' than' : 'before'} the dashed line.`, { hide: null }, q => q.grow(els('[data-bar="1"]'), { from: high ? 'bottom' : 'left' }));
+        end(`Your ${w} is ${a(UP)}. Any ${w} that ${wantL ? 'goes ' + (high ? 'higher' : 'further') : 'stops before the line'} is right.`, wantL ? `It goes past the end of the first one.` : 'It stops first.', `My ${w} is <b>${UP}</b>.`, `The new ${w} is ${UP}`, { ring: 1 }, q => q.draw(els('[data-ring]'))); return fin('draw ' + UP, ['New ' + w, UP]); }
+      push(off ? `Look at the starts. They do not start at the same line.` : `Both ${high ? 'stand on the same floor' : 'start at the same line'}. Now we can compare.`, B0, q => { q.grow(els('[data-bar="0"]'), { from: high ? 'bottom' : 'left', ms: 700 }); q.grow(els('[data-bar="1"]'), { from: high ? 'bottom' : 'left', ms: 700, with: true }); if (!high) q.light(els('[data-start]')); });
+      if (off) push('Slide them to the start line.', { off: [0, 0] }, q => off.forEach((f, r) => { if (f) { const e = els(`[data-bar="${r}"]`)[0]; q.move(e, { dx: f * +e.dataset.u, ms: 900 }); } }));
+      push(same ? `Look at the ${high ? 'tops' : 'other ends'}. They stop at the same place.` : `Look at the ${high ? 'tops' : 'other ends'}. ${sb(H1)} goes ${high ? 'higher' : 'further'}.`, { ends: 1 }, q => q.draw(els('[data-end]'), { gap: 300 }));
+      if (same || /same (length|height|size)/.test(Q)) { if (!same || !/same|both|match/.test(near + Q)) return null; end(`They are ${a('the same ' + (high ? 'height' : 'length'))}.`, high ? 'Same floor, same top.' : 'Same start, same end.', `Both are the <b>same</b> ${high ? 'height' : 'length'}.`, `The same ${high ? 'height' : 'length'}`, { ring: [0, 1] }, q => q.draw(els('[data-ring]'))); return fin('same ' + (high ? 'height' : 'length'), ['Compare', 'the same']); }
+      if (claim) { const c = claim.match(/(\w+) is (longer|taller|shorter)/), i = c && L.findIndex(z => z.toLowerCase() === c[1]); if (!c || i < 0 || yn == null) return null; const ok = (c[2] === 'shorter') === (i === L1); if (ok !== yn) return null; end(`${cap(X(H1))} is ${up}. The answer is ${a(ok ? 'Yes' : 'No')}.`, 'Line up the starts first. Then compare the ends.', `<b>${cap(X(H1))}</b> is ${up}.`, `${ok ? 'Yes' : 'No'}: ${X(H1)} is ${up}`, { ring: H1 }, q => q.draw(els('[data-ring]'))); return fin('claim', ['The answer', ok ? 'Yes' : 'No']); }
+      if (/circle the word|is than/.test(Q)) { const v = H1 === 0 ? up : 'shorter'; if (!near.includes(v)) return null; end(`${cap(X(0))} is ${a(v)} than ${X(1)}.`, H1 === 0 ? `It goes ${high ? 'higher' : 'further'}.` : 'It stops first.', `<b>${cap(X(0))}</b> is ${v} than ${X(1)}.`, `${cap(X(0))} is ${v}`, { ring: 0 }, q => q.draw(els('[data-ring]'))); return fin('the word', [cap(X(0)), v]); }
+      const two = /compare|show the tall|who is taller\?.*shorter/.test(Q) && !/(find|circle) the/.test(Q); if (!sho && !/long|tall|high|compare/.test(Q)) return null;
+      // the answer's own name for the winner ("the tree"): said, and written on it, in the last step
+      let wnm = ''; if (I.exact && L === V && !cw.length && !two) { const z = A.match(/^the ([a-z]+(?: [a-z]+)?)(?=$|[ .(])/); wnm = z ? z[1].replace(/ (is|to|on).*/, '') : ''; if (!wnm) return null; if (!it || !wnm.includes(it)) { it = ''; B0.k = B0.k.map((_, i) => i === win && /tree|flower/.test(wnm) ? wnm.match(/tree|flower/)[0] : 'bar'); st.length = 0; push(`Both ${high ? 'stand on the same floor' : 'start at the same line'}. Now we can compare.`, B0, q => { q.grow(els('[data-bar="0"]'), { from: high ? 'bottom' : 'left', ms: 700 }); q.grow(els('[data-bar="1"]'), { from: high ? 'bottom' : 'left', ms: 700, with: true }); }); push(`Look at the ${high ? 'tops' : 'other ends'}. ${sb(H1)} goes ${high ? 'higher' : 'further'}.`, { ends: 1 }, q => q.draw(els('[data-end]'), { gap: 300 })); } }
+ if (nm && nm[0].length === 1 && I.answer && !new RegExp('\\b' + nm[win].toLowerCase() + '\\b').test(near)) return null; if (nm && nm[0].length > 1 && I.answer && !near.includes(nm[win].toLowerCase())) return null;
+      const cn = wnm ? 'the ' + wnm : L === V && cw.length ? `the ${cw[0]} ${it || 'one'}` : X(win), v = sho ? 'shorter' : up, vs = /\btall\b|\blong\b|\bshort\b/.exec(Q.replace(/show the tall.*/, ''));
+      end(two ? `${cap(X(H1))} is ${a(up)}. ${cap(X(L1))} is ${a('shorter')}.` : `The ${vs ? vs[0] : v} one is ${a(cn)}.`, `${cap(two ? X(H1) : cn)} ${sho && !two ? 'stops first' : 'goes ' + (high ? 'higher' : 'further')}.`, `<b>${cap(cn)}</b> is ${v}.`, two ? `${cap(X(H1))}: ${up}` : `${cap(cn)}: ${v}`, Object.assign({ ring: win }, wnm ? { nm: B0.nm.map((z, i) => i === win ? cap(wnm) : z) } : {}), q => q.draw(els('[data-ring]'))); return fin(v, [cap(v), cn]);
+    }
+  }
+
   const def = {
-    key: 'matchline', title: 'Match and compare', icon: '🔗', place: 'tab', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-matchline',
+    key: 'matchline', fluid: 'both', title: 'Match and compare', icon: '🔗', place: 'tab', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-matchline',
     winW: (ctx, AW) => Math.min(AW * 0.6, 980),
     init(cfg) {
       const mode = ['towers', 'lengths'].includes(String(cfg.mode)) ? String(cfg.mode) : 'objects';
@@ -40,7 +272,8 @@
       const ka = kindOf(cfg.kind_a || cfg.kind), kb = kindOf(cfg.kind_b || cfg.kind_a || cfg.kind), tricky = String(cfg.spread || '') === 'tricky';
       let id = 0; const A = Array.from({ length: a }, () => id++), B = Array.from({ length: b }, () => id++);
       const bans = bq ? clamp(int(cfg.answer, a), 0, MAX) : null;
-      return { mode, A, B, nid: id, ka, kb, bq, bans, tricky, links: [], match: false, offA: 0, offB: tricky && mode !== 'objects' ? (mode === 'towers' ? 3 : 2) : 0, rev: {} };
+      const odd = [cfg.kind_a || cfg.kind, cfg.kind_b || cfg.kind_a || cfg.kind].some(k => k && !drawable(kindOf(k)) || k && kindOf(k) === 'counter' && !/counter/.test(k));
+      return { mode, A, B, nid: id, ka, kb, odd, bq, bans, tricky, links: [], match: false, offA: 0, offB: tricky && mode !== 'objects' ? (mode === 'towers' ? 3 : 2) : 0, rev: {} };
     },
     fix(ctx) { const s = ctx.s; s.links = (s.links || []).filter(([x, y]) => s.A.includes(x) && s.B.includes(y)); },
     words: s => WORDS[s.mode],
@@ -49,7 +282,7 @@
       if (a === b) return { val: 'The same', txt: s.mode === 'objects' ? 'The same: every one has a partner.' : `The same ${s.mode === 'towers' ? 'height' : 'length'}.` };
       const big = a > b ? w[0].toLowerCase() : w[1].toLowerCase(), k = a > b ? s.ka : s.kb;
       if (s.mode === 'objects') return { val: `${a > b ? 'Top' : 'Bottom'}: ${d} more`, txt: `${plural(d, k).replace(/^(\d+)/, '$1 more')} in the ${big}. The ${a > b ? w[1].toLowerCase() : w[0].toLowerCase()} has fewer.` };
-      return { val: `${a > b ? w[0] : w[1]}`, txt: `The ${big} is ${w[3]}, by ${s.mode === 'towers' ? W2.plural(d, 'cube') : W2.plural(d, k)}.` };
+      return { val: `${a > b ? w[0] : w[1]}`, txt: `The ${big} is ${w[3]}, by ${s.mode === 'towers' ? W2.plural(d, 'cube') : d}.` };
     },
     // each row's count is a "?" box on the picture: only the verdict is a reading
     read(ctx) { const s = ctx.s; return [{ k: 'm', label: this.words(s)[2], val: this.verdict(s).val, big: true }]; },
@@ -76,7 +309,7 @@
     },
     allMatched(s) { return s.mode === 'objects' ? s.links.length >= Math.min(s.A.length, s.B.length) && (s.A.length || s.B.length) : s.match; },
     note(ctx) {
-      const s = ctx.s;
+      const s = ctx.s; if (s.dm && ctx.mode === 'show') return '';
       if (s.bq && !s.B.length) return 'Make the bottom row: tap it to add one.';
       if (this.allMatched(s) || s.all) return esc(this.verdict(s).txt).replace(/(\d+)/, n => ctx.shown('m') ? n : '?');
       return s.mode === 'objects' ? 'Drag a line from each one to a partner.' : s.mode === 'towers' ? 'Line up the bottoms, then match the cubes.' : 'Line up the ends, then match them.';
@@ -93,6 +326,7 @@
           : { t: 'btn', k: 'line', label: T ? 'Line up the bottoms' : 'Line up the ends', ic: 'split', opt: true, dis: !s.offA && !s.offB, why: 'They are already lined up', run: () => { s.offA = s.offB = 0; } },
         { t: 'btn', k: 'clear', label: 'Take the lines off', ic: 'trash', opt: true, dis: O ? !s.links.length : !s.match, why: 'There are no lines', run: () => { s.links = []; s.match = false; } }];
     },
+    demo(ctx, P) { const s0 = JSON.parse(ctx.start || 'null'); return s0 && SM ? SM.demo(ctx, planOf(s0, SM.info(P))) : null; },
     // Show steps: match one pair at a time (towers, lengths: line them up, then match), then which has more
     // Show steps (Tim, 4 Dec): one pair a step (a group of pairs when there are many), both lit, with the pairs so far;
     // then what is left over, lit, and which has more
@@ -139,6 +373,7 @@
         `<text class="${on ? 'atxt' : 'qtxt'}" x="${x}" y="${y + 2}" font-size="54" text-anchor="middle" dominant-baseline="middle">${on ? n : '?'}</text></g>`;
     },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, G = geo(s), P = this.pos(s), sel = ctx.sel || {}, done = this.allMatched(s), W = G.W, H = G.H;
       const lefts = new Set(); if (done || s.all) { if (s.mode === 'objects') { const la = new Set(s.links.map(l => l[0])), lb = new Set(s.links.map(l => l[1])); s.A.forEach(x => { if (!la.has(x)) lefts.add('a' + x); }); s.B.forEach(x => { if (!lb.has(x)) lefts.add('b' + x); }); }
         else { const n = Math.min(s.A.length, s.B.length); s.A.slice(n).forEach(x => lefts.add('a' + x)); s.B.slice(n).forEach(x => lefts.add('b' + x)); } }
@@ -163,7 +398,7 @@
           if (s.bq && r === 'B' && !s.B.length) g += `<text class="w2-lab" x="${(X0 + W) / 2}" y="${y + 2}" font-size="30" text-anchor="middle" dominant-baseline="middle" pointer-events="none">Tap here to add one</text>`;
           s[r].forEach((id, i) => { const [x, yy] = P[r][i], k = (r === 'A' ? 'a' : 'b') + id;
             g += `<g class="ml-it${lefts.has(k) ? ' left' : ''}${sel.it === k ? ' sel' : ''}" data-it="${k}"><rect class="w2-hit" x="${x - z / 2 - 3}" y="${yy - z / 2 - 3}" width="${z + 6}" height="${z + 6}" rx="12"/>` +
-              (lefts.has(k) ? `<circle class="ml-glow" cx="${x}" cy="${yy}" r="${z / 2 + 4}"/>` : '') + PC.pic(k0, s.col[k] || PC.kindCol(k0), x - z / 2 + 2, yy - z / 2 + 2, z - 4) + '</g>'; });
+              (s.mode === 'lengths' ? `<rect x="${x - z / 2}" y="${yy - Math.min(z, 80) / 2}" width="${z}" height="${Math.min(z, 80)}" fill="${s.col[k] || (lefts.has(k) ? '#9cc2f5' : r === 'A' ? '#f5a04e' : '#5cc48a')}" stroke="#22303c" stroke-width="4"/></g>` : lefts.has(k) ? `<circle class="ml-glow" cx="${x}" cy="${yy}" r="${z / 2 + 4}"/>` : '') + (s.mode === 'lengths' ? '' : pic(k0, s.col[k] || picCol(k0), x - z / 2 + 2, yy - z / 2 + 2, z - 4) + '</g>'); });
         });
         if (s.mode === 'objects') s.links.forEach(([x, y]) => { const i = s.A.indexOf(x), j = s.B.indexOf(y); if (i < 0 || j < 0) return; const a = P.A[i], b = P.B[j];
           g += `<line class="ml-link" x1="${a[0]}" y1="${a[1] + z / 2 + 6}" x2="${b[0]}" y2="${b[1] - z / 2 - 6}"/>`; });
