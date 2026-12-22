@@ -380,13 +380,13 @@ page(head('Part 8 · Number Fluency', 'Number Fluency, <i>2 minutes a day</i>',
      '<div class="kick" style="margin-top:12px">Part 9 · Feedback and close</div><h1 style="font-size:26px">Tell us <i>what to fix</i></h1>'
      '<p class="sub">This is a pilot: expect errors. Every problem, tool and page has a Feedback button. Your notes decide what we fix next.</p>' +
      truefalse(['Feedback needs your name.', 'You can send feedback about one problem.', 'You can only send feedback from the home page.']) +
-     '<div style="display:grid;grid-template-columns:62mm 1fr;gap:12px;align-items:start">' +
-     shotp('v2-fb.png', (564, 262, 1036, 640), [(1, 590, 355), (2, 590, 430), (3, 590, 525), (4, 955, 585)]) +
-     '<div>' + onscreen([(1, 'Pick a type', 'Bug, Idea, Hard to find, Slow, Love it, Other.'),
-                         (2, 'Your note', 'What should change? Be specific.'),
-                         (3, 'Your name', 'Optional.'),
+     '<div style="display:grid;grid-template-columns:52mm 1fr;gap:12px;align-items:start">' +
+     shotp('v2-fb.png', (569, 200, 1034, 690), [(1, 585, 300), (2, 585, 390), (3, 585, 480), (4, 950, 657)]) +
+     '<div>' + onscreen([(1, 'Something wrong?', 'Pick any that fit.'),
+                         (2, 'What works, or an idea', 'Tell us what to keep, too.'),
+                         (3, 'Your note', 'Be specific. Your name is optional.'),
                          (4, 'Send', 'It goes to the site team.')]) +
-     '<p><b>Where:</b> site pages, Feedback at the bottom right. In a lesson: the speech bubble on a problem, or Feedback in More.</p></div></div>' +
+     '<p><b>Where:</b> site pages, Feedback at the bottom right. In a lesson: the speech bubble on a problem, or Feedback in More. Then choose <b>This problem</b>, <b>This slide</b> or <b>General</b>.</p></div></div>' +
      find(8, 'Send one real feedback note. Every pair sends one. What did you send?', 'SEND · 3 MIN', nl=1) + notes(2), 'p9')
 
 # ------------------------------------------------------------------------------------------------ guide sheets: the 3 onboarding guides (site Guides), poster then checklist
