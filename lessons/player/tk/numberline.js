@@ -105,13 +105,13 @@
     Object.keys(s.hide || {}).forEach(k => up(k, 3)); s.marks.forEach(m => { if (m.q) up(key(m.v), 3); else if (s.names) up(key(m.v), 2); });
     Object.keys(s.flip || {}).forEach(k => { if (s.flip[k]) up(k, 2); });
     const qw = k => { const m = s.marks.find(x => x.q && key(x.v) === k), a = m && m.ans != null ? String(m.ans) : ''; return m ? Math.max(68, (a ? a.length * 18 : fmtV(s, m.v).length * 18) + 26) : 0; };
-    const rows = [[], []], free = (r, a, b) => rows[r].every(q => b < q[0] || a > q[1]), base = q => s.lmode === 'none' || s.lmode === 'ends' && q.v !== s.a && q.v !== s.z || s.lmode === 'set' && !(s.setVals || []).some(x => Math.abs(x - q.v) < 1e-6);
+    const rows = s.names ? [[], [], [], []] : [[], []], free = (r, a, b) => rows[r].every(q => b < q[0] || a > q[1]), base = q => s.lmode === 'none' || s.lmode === 'ends' && q.v !== s.a && q.v !== s.z || s.lmode === 'set' && !(s.setVals || []).some(x => Math.abs(x - q.v) < 1e-6);
     // hidden numbers close together: smaller "?" boxes, so every other one fits in a row
     const need = G.pts.filter(p => (E[p.key] || 0) >= 2).sort((a, b) => a.x - b.x); G.qw = Math.max(44, Math.min(68, ...need.slice(2).map((p, i) => p.x - need[i].x - 4)));
     G.pts.map(p => ({ p, pr: E[p.key] || (p.i === 0 || p.i === G.n ? .5 : 0) })).filter(o => o.pr >= 1 || (!base(o.p) && (G.open || s.lmode === 'ends' || s.lmode === 'set' || G.thin(o.p)))).sort((a, b) => b.pr - a.pr || a.p.x - b.p.x).forEach(({ p, pr }) => {
-      const w = Math.max(p.w + (pr >= 2 ? 8 : 3), pr >= 3 ? qw(p.key) || G.qw : 0) + 2, a = p.x - w / 2, b = p.x + w / 2, r = free(0, a, b) ? 0 : pr >= 1.5 && free(1, a, b) ? 1 : -1;
-      if (r < 0) { p.on = false; return; } rows[r].push([a, b]); p.dy = r ? G.LH + 18 : 0; });
-    if (rows[1].length) G.H += G.LH + 18;
+      const w = Math.max(p.w + (pr >= 2 ? 8 : 3), pr >= 3 ? qw(p.key) || G.qw : 0) + 2, a = p.x - w / 2, b = p.x + w / 2, r = free(0, a, b) ? 0 : pr >= 1.5 ? rows.findIndex((_, i) => i && free(i, a, b)) : -1;
+      if (r < 0) { p.on = false; return; } rows[r].push([a, b]); p.dy = r * (G.LH + 18); });
+    G.H += rows.slice(1).filter(l => l.length).length * (G.LH + 18);
     // the sizes over the jumps: the same size again is not written twice on top of itself, a different one goes higher
     const put = [], step = G.jfs + 8; let last = null, lift = 0; G.arcs.slice().sort((a, b) => a.xa + a.xb - b.xa - b.xb).forEach(r => { const t = r.j.t === '?' ? '?' : r.j.t || (r.j.user ? diffTxt(s, r.j.b - r.j.a) : ''); r.up = 0; r.noT = false; if (!t) return;
       const w = Math.max(t === '?' ? 84 : 0, tw(t, G.jfs) + 10), x = (r.xa + r.xb) / 2, a = x - w / 2, b = x + w / 2, hit = u => put.some(q => a < q.b && b > q.a && Math.abs(q.h - r.h - u) < G.jfs);
@@ -611,7 +611,7 @@
       const un = /^(kg|L|m)$/.test(L.un) ? L.un : '', m = un ? UN2[un][0] : 1, D = !un && L.st < 1 && !/\d\.\d/.test(An + W) && !/QR/.test(W) && Math.abs(1 / L.st - Math.round(1 / L.st)) < 1e-6 ? Math.round(1 / L.st) : 0, st = D ? 1 / D : rnd(L.st * m), X = v => rnd(v * m), a = X(L.a), b = X(L.b);
       const cfg = { k: C.k, from: a, to: b, labels: L.labels.map(X) }; if (D) cfg.den = D; else cfg.step = st; if (un) cfg.un = un; if (/\d\.\d0\b/.test(An) && !D && st < 1) cfg.decimals = 2;
       const snap = v => { const r = (v - a) / st, h = Math.round(r * 2) / 2; return Math.abs(r - h) < .07 ? rnd(a + h * st) : null; }, tick = v => { const r = (v - a) / st; return Math.abs(r - Math.round(r)) < 1e-6; };
-      const uv = t => { const l = amts(t).filter(x => un && x.g === FAC[un][0]).map(x => x.v / FAC[un][1] * m); return l; }, Au = un ? uv(An) : [], okV = v => un ? !An || has(Au, v) || Au.length === 0 && has(A, v) : hit(v);
+      const uv = t => { const l = amts(t).filter(x => un && x.g === FAC[un][0]).map(x => x.v / FAC[un][1] * m); return l; }, Au = un ? uv(An) : [], okV = v => un ? !An || has(Au, v) || Au.length === 0 && (has(A, v) || /□ (?:kg|L|m) □ (?:g|mL|cm)/.test(W) && has(A, Math.floor(v / m)) && has(A, rnd(v % m))) : hit(v);
       const from = V => { const lo = Math.min(...V), k = cfg.labels.filter(v => v <= lo + 1e-9 && !has(V, v) && (!D || isI(v))); return k.length ? k[k.length - 1] : a; }, o1 = V => ({ from: from(V), dn: 1, st, nS: L.n }), far = (V, f) => (Math.max(...V) - f) / st;
       const claim = (/(?:says|says:).{0,60}?\b(?:on|to|at|is|shows) (\d[\d,.]*\d|\d)/i.exec(W) || [])[1], cl = claim ? pn(claim) * 1 : null;
       if (L.arrows.length && L.arrows.length <= 4) {
@@ -1050,7 +1050,7 @@
         const wn = clamp(G.H * rm.w / rm.h, Math.min(G1.W, Math.max(420, rm.w * ref / (2 * T0))), G1.W);
         if (Math.abs(wn - G.W) < 4) break;
         // never so narrow that the line writes fewer of its numbers
-        const nOn = X => X.pts.filter(p => X.thin(p)).length, n1 = nOn(G1); let Gn = geom(s, wn);
+        const nOn = X => s.un ? 0 : X.pts.filter(p => X.thin(p)).length, /* 1 kg 300 g: long names, only the ones the steps use are written */ n1 = nOn(G1); let Gn = geom(s, wn);
         if (nOn(Gn) < n1) { let lo = wn, hi = G.W; for (let b = 0; b < 6; b++) { const m = (lo + hi) / 2; if (nOn(geom(s, m)) < n1) lo = m; else hi = m; } Gn = geom(s, hi); if (hi >= G.W - 4) break; }
         G = Gn;
       }
