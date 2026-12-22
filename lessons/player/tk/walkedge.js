@@ -125,6 +125,8 @@
   }
 
   /* ---------------- Show me */
+  // the problem's own unit, when it names just one ("8 m", "Perimeter = ___ m"); the set-up's unit is often another problem's
+  const unitOf = t => { const L = [...new Set([...String(t).matchAll(/(?:\d ?|= ?|is (?:_+ ?)?)(cm|mm|km|m|inches|feet|yards|miles)(?![a-z²])/g)].map(x => x[1]))]; return L.length === 1 ? L[0] : null; };
   // "Dana adds: 4 + 2 + 2 + 3 + 5 = 16": the sum leaves out a side, so the set-up's sides stand
   const claim = (t, w, S) => !!w && Array.isArray(S) && w.sides.length < S.length && /true or false|\b(says|adds)\b/i.test(t);
   function plan(s, P) {
@@ -132,8 +134,8 @@
     const SM = window.AwsajSM, I = SM && P && P.text ? SM.info(P) : null, w = I ? wordSides(P.text) : null;
     if (SM && P && P.text === '') return null;
     if (I) { const dp = drawPlan(s, I); if (dp) return dp;
-      const um = (P.text.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/) || [])[1], same = !w || claim(P.text, w, s.sides) || (w.sides.length === s.sides.length && w.sides.slice().sort().join() === s.sides.slice().sort().join());
-      if (!same) s = parse({ sides: w.sides, units: w.units }); else if (um && (!s.u || s.u === 'units')) s.u = um;
+      const um = unitOf(P.text), same = !w || claim(P.text, w, s.sides) || (w.sides.length === s.sides.length && w.sides.slice().sort().join() === s.sides.slice().sort().join());
+      if (!same) s = parse({ sides: w.sides, units: w.units }); else if (um) s.u = um;
       if (!/perimeter|\d \+ \d+ \+ /.test(I.low) || /^\W*draw\b/.test(I.low)) return null;
       const v = s.unk >= 0 ? s.sides[s.unk] : total(s); if ((I.exact || (I.how.length && !w)) && !(claim(P.text, w, s.sides) && I.how.join(' ').includes(String(v))) && !SM.agrees(I, v)) return null;
     }
@@ -192,7 +194,7 @@
     // the problem's own sum wins when it lists the sides ("8 + 5 + 8 + 5 ="; some set-ups carry another problem's sides)
     init(cfg) {
       let c = cfg || {};
-      try { if (c.unknown == null) { const t0 = TK.textOf(TK.probEl()), ds = drawSides(t0); if (ds) return Object.assign(parse({ sides: ds, units: '', show: 'both' }), { tru: true }); const w = wordSides(t0), S = w && w.sides; if (S && S.length >= 3 && !claim(t0, w, c.sides) && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); } } catch (e) { /* the set-up as written */ }
+      try { if (c.unknown == null) { const t0 = TK.textOf(TK.probEl()), ds = drawSides(t0); if (ds) return Object.assign(parse({ sides: ds, units: '', show: 'both' }), { tru: true }); const w = wordSides(t0), S = w && w.sides; if (S && S.length >= 3 && !claim(t0, w, c.sides) && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); const un = unitOf(t0); if (un && c.units !== un) c = Object.assign({}, c, { units: un }); } } catch (e) { /* the set-up as written */ }
       return parse(c);
     },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; ctx.s.walked = ctx.s.walked || []; ctx.s.seen = ctx.s.seen || {}; },
