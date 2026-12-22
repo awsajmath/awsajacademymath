@@ -372,5 +372,20 @@
    "It is 10:20."
   ],
   "answer": "The time is 10:20."
+ },
+ "warm-1": {
+  "goal": "We find: 56 − 20 = ?",
+  "steps": [
+   "Take away the tens: 5 − 2 = 3 tens.",
+   "The ones stay the same: 6.",
+   "So 56 − 20 = 36."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "56 − 20 = 36."
+  ],
+  "answer": "56 − 20 = 36."
  }
 }

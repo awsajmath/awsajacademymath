@@ -7,8 +7,6 @@
   "counters",
   "cubes",
   "plates",
-  "paper_to_fold",
-  "objects",
   "ten_frames"
  ],
  "materials": [
@@ -28,11 +26,11 @@
     "Check 5",
     "Check 6",
     "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "You Do (slide 18)",
-    "... 8 more"
+    "... 14 more"
    ]
   },
   {
@@ -64,7 +62,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 2 hoops (or plates) on the table.",
+   "example": "Put 2 hoops on the table.",
    "sources": [
     "I Do (slide 9)",
     "We Do (slide 10)",
@@ -75,38 +73,6 @@
     "You Do (slide 15)",
     "You Do (slide 17)",
     "... 7 more"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put a strip of paper (the log) and a blue paper (the pond).",
-   "sources": [
-    "You Do (slide 16)",
-    "3 · ★"
-   ]
-  },
-  {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "5 objects per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "Put 2 toy animals in one hoop and 1 in the other.",
-   "sources": [
-    "You Do (slide 15)",
-    "2 · ★"
    ]
   },
   {

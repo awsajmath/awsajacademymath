@@ -4,31 +4,84 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "pv_counters",
-  "mult_chart",
-  "digit_cards",
-  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
+  "mult_chart",
+  "pv_counters",
+  "counters",
   "pv_chart",
   "clock",
   "objects"
  ],
  "materials": [
   {
-   "id": "pv_counters",
-   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Place value counters, a Tens, Ones chart and a multiplication chart.",
+   "example": "Build 45: 4 rods and 5 cubes.",
    "sources": [
-    "Support line (Student sheet note)"
+    "Warm-up 1",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 10 cubes for 1 rod: 53.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 16 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "25 cubes per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put all the cubes together: 25 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 12 more"
    ]
   },
   {
@@ -47,18 +100,19 @@
    ]
   },
   {
-   "id": "digit_cards",
-   "item": "Digit or number cards",
-   "amount": "1 set per student (11 for the class with the teacher set)",
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Pick 3 digit cards. Make a 2-digit number and a 1-digit number.",
+   "used_in": "warm-up or check only",
+   "example": "Put 4 hundreds counters on a place value chart.",
    "sources": [
-    "You Do (slide 23)"
+    "Warm-up 2",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -73,54 +127,8 @@
    "used_in": "warm-up or check only",
    "example": "Make 4 groups of 3 counters.",
    "sources": [
+    "Warm-up 2",
     "Check 5"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 4 groups of 3 rods (3 tens).",
-   "sources": [
-    "Warm-up 1",
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange 10 cubes for 1 rod: 5 tens and 3 ones.",
-   "sources": [
-    "Warm-up 1",
-    "Check 6"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 45. Add 8 cubes.",
-   "sources": [
-    "Warm-up 1"
    ]
   },
   {
@@ -133,7 +141,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 4 hundreds and 6 ones on a place value chart.",
+   "example": "Put 4 hundreds counters on a place value chart.",
    "sources": [
     "Warm-up 2"
    ]

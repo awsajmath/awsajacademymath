@@ -8,20 +8,23 @@
   "counters",
   "pv_chart",
   "grid_paper",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "clock"
  ],
  "materials": [
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 2,532 with place value counters: 2 thousands, 5 hundreds, 3 tens, 2 ones.",
+   "example": "Lay out 5 hundreds counters.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -29,9 +32,9 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 10 more"
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 15 more"
    ]
   },
   {
@@ -44,17 +47,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Ones: 7 counters. Add counters until there are 8: 1.",
+   "example": "Take 6 counters.",
    "sources": [
     "Warm-up 1",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
-    "We Do (slide 14)",
-    "You Do (slide 18)",
-    "4 · ★★★",
-    "You Do (slide 21)",
-    "... 1 more"
+    "... 15 more"
    ]
   },
   {
@@ -67,8 +70,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 2,151 with place value counters on a Th H T O chart.",
+   "example": "Make 2,532 with place value counters on a place value chart.",
    "sources": [
+    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
@@ -76,8 +80,7 @@
     "You Do (slide 15)",
     "You Do (slide 16)",
     "You Do (slide 17)",
-    "1 · ★",
-    "... 7 more"
+    "... 8 more"
    ]
   },
   {
@@ -93,6 +96,53 @@
    "example": "Place value counters (1, 10, 100, 1,000), a Th | H | T | O chart and squared paper.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 327 and 251 with base 10 flats, rods and cubes.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 85 with 8 rods and 5 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 327 and 251 with base 10 flats, rods and cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5"
    ]
   },
   {

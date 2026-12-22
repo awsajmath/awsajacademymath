@@ -10,28 +10,33 @@
   "mult_chart",
   "plates",
   "coins_notes",
+  "objects",
+  "base10_rods",
+  "base10_units",
   "paper_to_fold"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "35 counters per student (385 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 35,
+   "class_total": 385,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 18 counters, add 3: 21.",
+   "example": "Put 8 counters in each of 4 cups for the crayons.",
    "sources": [
-    "Warm-up 2",
     "Check 5",
     "I Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 20)",
-    "Support line (Student sheet note)"
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "Exit 1",
+    "... 3 more"
    ]
   },
   {
@@ -44,12 +49,16 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a tower of 20 cubes: 12 red, the rest blue.",
+   "example": "Make a tower of 20 cubes.",
    "sources": [
     "Warm-up 1",
     "Check 7",
+    "You Do (slide 14)",
     "You Do (slide 15)",
-    "3 · ★★★"
+    "2 · ★★",
+    "3 · ★★★",
+    "Exit 2",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -85,36 +94,83 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "amount": "5 plates per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 5 date counters in each of 3 cups: 15.",
+   "example": "Put 4 counters in each of 5 cups for the oranges.",
    "sources": [
     "I Do (slide 8)",
-    "Exit 1"
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 19)",
+    "You Do (slide 21)"
    ]
   },
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 5 QR 10 notes (QR 50).",
+   "example": "Counters, a multiplication chart, a number line 0 to 50, QR 1 notes.",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 14)",
-    "2 · ★★",
-    "You Do (slide 18)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Break 8 cubes off a stick for each toy: 3 times.",
+   "sources": [
+    "You Do (slide 14)",
+    "2 · ★★"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 35: 3 rods and 5 cubes.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 35: 3 rods and 5 cubes.",
+   "sources": [
+    "Check 6"
    ]
   },
   {

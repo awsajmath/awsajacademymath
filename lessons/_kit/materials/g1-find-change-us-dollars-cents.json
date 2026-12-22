@@ -10,6 +10,8 @@
   "bead_string",
   "number_line",
   "coins_notes",
+  "ruler",
+  "objects",
   "counters",
   "cubes",
   "ten_frames",
@@ -29,7 +31,8 @@
    "used_in": "lesson",
    "example": "Show 100 with 1 hundred flat.",
    "sources": [
-    "We Do (slide 12)"
+    "We Do (slide 12)",
+    "You Do (slide 21)"
    ]
   },
   {
@@ -42,7 +45,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Add rods until you have 10 rods: 4 more.",
+   "example": "Add rods until you have 10 rods.",
    "sources": [
     "Warm-up 3",
     "Check 6",
@@ -101,24 +104,54 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange QR 1 for 10 coins of 10 dh: 100 dh.",
+   "example": "Pay 60 dh: give the 50 dh coin and 1 coin of 10 dh.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 13)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "... 12 more"
+    "You Do (slide 16)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Give 56 dh for the ruler.",
+   "sources": [
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Give 65 dh for the toy.",
+   "sources": [
+    "You Do (slide 23)"
    ]
   },
   {

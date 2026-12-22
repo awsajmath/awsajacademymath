@@ -59,11 +59,12 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 7 red counters and 1 yellow counter on a part-whole mat.",
+   "example": "Put 7 red counters in one part of a part-whole mat.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 12)",
     "Support line (Student sheet note)"
    ]
   },

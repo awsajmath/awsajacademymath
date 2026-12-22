@@ -62,5 +62,52 @@
    "52 is greater."
   ],
   "answer": "52 is the greater number."
+ },
+ "pre-0": {
+  "goal": "We find: which number is 25?",
+  "steps": [
+   "Twenty-five is 2 tens and 5 ones.",
+   "52 has 5 tens. It is fifty-two.",
+   "The other number has a 2, then a 5.",
+   "So circle 25."
+  ],
+  "why": "The tens come first: 2 tens, then 5 ones.",
+  "say": [
+   "2 tens and 5 ones.",
+   "It is twenty-five.",
+   "52 is fifty-two."
+  ],
+  "answer": "25 is twenty-five: 2 tens and 5 ones."
+ },
+ "pre-1": {
+  "goal": "We find: which number is 50?",
+  "steps": [
+   "Fifty is 5 tens.",
+   "5 is only 5 ones.",
+   "The other number has a 5, then a 0.",
+   "So circle 50."
+  ],
+  "why": "5 tens and no ones is 50.",
+  "say": [
+   "5 tens is fifty.",
+   "50 has a 5 and a 0.",
+   "5 is just five."
+  ],
+  "answer": "50 is fifty: 5 tens."
+ },
+ "pre-2": {
+  "goal": "We find: which is more, 10 or 1?",
+  "steps": [
+   "1 is just 1 dot.",
+   "10 is a whole row of dots.",
+   "10 comes after 1 when we count.",
+   "So 10 is more. Circle 10."
+  ],
+  "why": "10 dots are more than 1 dot.",
+  "say": [
+   "10 is more than 1.",
+   "1 is less than 10."
+  ],
+  "answer": "10 is more than 1."
  }
 }

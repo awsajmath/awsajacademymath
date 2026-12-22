@@ -375,5 +375,19 @@
    "7 tens is 70."
   ],
   "answer": "7 tens is 70."
+ },
+ "warm-3": {
+  "goal": "We find: the tallest tower.",
+  "steps": [
+   "The towers are 6, 10 and 8 cubes tall.",
+   "10 is more than 6, and 10 is more than 8.",
+   "So the tower with 10 cubes is the tallest."
+  ],
+  "why": "More cubes make a taller tower.",
+  "say": [
+   "10 is the greatest number.",
+   "10 cubes is the tallest."
+  ],
+  "answer": "The tower with 10 cubes is the tallest."
  }
 }

@@ -5,13 +5,12 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
-  "number_line",
-  "coins_notes",
-  "stickers",
   "counters",
-  "straws",
-  "plates",
-  "paper_to_fold"
+  "number_line",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "straws"
  ],
  "materials": [
   {
@@ -24,17 +23,37 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Write each number on a card. Build each with ones, tenths and hundredths counters.",
+   "example": "Build 6.19 and 4.76 with place value counters.",
    "sources": [
+    "Check 5",
+    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 18)",
-    "... 8 more"
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Circle the numbers that are between the 2 counters.",
+   "sources": [
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 17)",
+    "2 · ★",
+    "5 · ★★",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -47,58 +66,61 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Ones / Tenths / Hundredths charts, place value counters, number lines 0 to 2 in tenths.",
+   "example": "On your desk number line, 0 to 2, put a counter on each red dot.",
    "sources": [
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 17)",
+    "2 · ★",
+    "5 · ★★",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "6 flats per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 602 with base 10 blocks: 6 flats and 2 cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a floor line from 1 to 2.2. Put sticky notes on 1.5 and 2.",
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
    "sources": [
-    "You Do (slide 17)",
-    "5 · ★★"
+    "Warm-up 4",
+    "Check 7"
    ]
   },
   {
-   "id": "stickers",
-   "item": "Stickers or sticky notes",
-   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a floor line from 1 to 2.2. Put sticky notes on 1.5 and 2.",
-   "sources": [
-    "You Do (slide 17)",
-    "5 · ★★"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Share 54 counters into 6 cups, one at a time.",
+   "example": "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
    "sources": [
-    "Warm-up 1",
-    "Check 5",
-    "Check 6"
+    "Warm-up 4"
    ]
   },
   {
@@ -114,36 +136,6 @@
    "example": "Make the rectangle with straws: 2 of 6 cm and 2 of 3 cm.",
    "sources": [
     "Warm-up 3"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "6 plates per student (66 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Share 54 counters into 6 cups, one at a time.",
-   "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fold a strip into 10 parts. Shade 7.",
-   "sources": [
-    "Warm-up 2"
    ]
   }
  ],

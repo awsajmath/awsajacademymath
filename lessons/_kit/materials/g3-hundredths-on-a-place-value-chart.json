@@ -6,9 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "base10_rods",
+  "base10_units",
   "hundred_chart",
   "pv_chart",
   "digit_cards",
+  "cubes",
   "paper_to_fold",
   "coins_notes"
  ],
@@ -16,17 +19,21 @@
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count 87 hundredth counters.",
+   "example": "Count out 26 hundredth counters.",
    "sources": [
-    "I Do (slide 10)",
+    "Check 6",
+    "Check 7",
+    "We Do (slide 13)",
+    "You Do (slide 19)",
     "You Do (slide 21)",
+    "5 · ★★",
     "7 · ★★★"
    ]
   },
@@ -40,10 +47,47 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 7 rows of 8 counters.",
+   "example": "Build 3.50 and 3.5 with counters.",
    "sources": [
-    "Warm-up 1",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "2 · ★",
+    "3 · ★",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 87 hundredths: 8 rods and 7 cubes. A cube is 1 hundredth.",
+   "sources": [
+    "I Do (slide 10)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 87 hundredths: 8 rods and 7 cubes. A cube is 1 hundredth.",
+   "sources": [
+    "I Do (slide 10)"
    ]
   },
   {
@@ -89,9 +133,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay the digit cards. Put the biggest digit in the ones.",
+   "example": "Lay out the 3 digit cards.",
    "sources": [
     "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 cube sticks of 8 cubes.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {
@@ -104,7 +163,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a paper line from 400 to 500. Fold it in half.",
+   "example": "Cut a paper strip. Write 400 at one end and 500 at the other.",
    "sources": [
     "Warm-up 2",
     "Warm-up 3"
@@ -113,14 +172,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count on: 50, 100, 125, 130. Exchange 100 dh for a QR 1 note.",
+   "example": "Lay the play coins biggest first.",
    "sources": [
     "Warm-up 4"
    ]

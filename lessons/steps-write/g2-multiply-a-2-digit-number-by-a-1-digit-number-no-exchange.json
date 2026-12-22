@@ -239,5 +239,68 @@
    "XI is 11."
   ],
   "answer": "XI = 11."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 30 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "3 × 3 = 9. That is 9 tens.",
+   "So 3 × 30 = 90."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "3 groups of 30.",
+   "3 × 30 = 90."
+  ],
+  "answer": "3 × 30 = 90."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 34 × 2 = 14?",
+  "steps": [
+   "Ones: 4 × 2 = 8.",
+   "The 3 is 3 tens: 30 × 2 = 60.",
+   "Add: 60 + 8 = 68.",
+   "68 is not 14.",
+   "So circle False. 34 × 2 = 68."
+  ],
+  "why": "The 3 in 34 is worth 30, not 3.",
+  "say": [
+   "4 × 2 = 8.",
+   "30 × 2 = 60.",
+   "60 + 8 = 68."
+  ],
+  "answer": "False. 4 × 2 = 8, 30 × 2 = 60 and 34 × 2 = 68."
+ },
+ "youdo-3": {
+  "goal": "We find: 33 × 3 = ?",
+  "steps": [
+   "33 is 3 tens and 3 ones.",
+   "Ones: 3 × 3 = 9.",
+   "Tens: 30 × 3 = 90.",
+   "Add: 90 + 9 = 99.",
+   "So circle b) 99."
+  ],
+  "why": "We multiply the ones and the tens, then add.",
+  "say": [
+   "3 × 3 = 9.",
+   "30 × 3 = 90.",
+   "90 + 9 = 99."
+  ],
+  "answer": "33 × 3 = 99. Circle b)."
+ },
+ "youdo-5": {
+  "goal": "We find: 13 × 3 − 9 = ?",
+  "steps": [
+   "3 boxes of 13 pens.",
+   "3 × 3 = 9 and 10 × 3 = 30: 13 × 3 = 39.",
+   "Mr. Ali gives away 9: 39 − 9 = 30.",
+   "So Mr. Ali has 30 pens now."
+  ],
+  "why": "First we find all the pens. Then we take away 9.",
+  "say": [
+   "13 × 3 = 39.",
+   "39 − 9 = 30."
+  ],
+  "answer": "Mr. Ali has 30 pens now."
  }
 }

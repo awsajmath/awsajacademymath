@@ -5,53 +5,36 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "ten_frames",
   "number_track",
   "plates",
   "whiteboard",
   "cubes",
   "straws",
+  "ten_frames",
   "tiles"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 20 counters.",
+   "example": "Count out 30 counters.",
    "sources": [
     "Warm-up 1",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 18)",
-    "... 8 more"
-   ]
-  },
-  {
-   "id": "ten_frames",
-   "item": "Ten frames",
-   "amount": "3 frames per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fill 3 ten frames with counters.",
-   "sources": [
-    "Warm-up 1",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "... 17 more"
    ]
   },
   {
@@ -79,7 +62,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 3 counters on each of 3 plates.",
+   "example": "Put counters on 3 plates, the same as the apples on the slide.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -89,7 +72,7 @@
     "We Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 14)",
-    "... 13 more"
+    "... 15 more"
    ]
   },
   {
@@ -117,7 +100,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make pairs of cubes: 2, then 2 more.",
+   "example": "Make 4 pairs of cubes.",
    "sources": [
     "Check 5",
     "Support line (Student sheet note)"
@@ -136,6 +119,21 @@
    "example": "Add 1 straw: 10 loose straws make a bundle.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 9 counters on a ten frame.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {

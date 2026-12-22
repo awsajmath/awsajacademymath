@@ -4,18 +4,80 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
+  "base10_rods",
+  "base10_units",
   "straws",
   "number_line",
   "paper_to_fold",
   "ruler",
   "string",
-  "counters",
-  "base10_rods",
-  "base10_units",
+  "grid_paper",
   "cubes",
   "ten_frames"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 17 counters in pairs.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 3",
+    "You Do (slide 17)",
+    "3 · ★★"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 76 with rods and cubes.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "I Do (slide 9)",
+    "We Do (slide 14)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange 10 cubes for 1 rod.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "I Do (slide 9)",
+    "We Do (slide 14)",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
+   ]
+  },
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
@@ -26,7 +88,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Make a triangle with 3 straws. Put a counter where 2 straws meet.",
+   "example": "Make a triangle with 3 straws.",
    "sources": [
     "Warm-up 2",
     "We Do (slide 12)"
@@ -42,7 +104,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk a number line on the floor from 17 to 54.",
+   "example": "Put a counter on 17 on a number line, 0 to 60.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★",
@@ -52,16 +114,24 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "amount": "10 pieces per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cubes, paper strips, rulers, a number line to 100.",
+   "example": "Cut a 64 cm paper strip for black.",
    "sources": [
-    "Support line (Student sheet note)"
+    "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 7 more"
    ]
   },
   {
@@ -89,60 +159,32 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut a strip of 24 cm for the green ribbon.",
+   "example": "Cut a 24 cm paper strip for the green ribbon.",
    "sources": [
+    "We Do (slide 13)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut a 64 cm paper strip for black.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
     "We Do (slide 13)",
+    "You Do (slide 15)",
     "You Do (slide 18)",
-    "4 · ★★★"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 17 counters in pairs.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 2",
-    "Warm-up 3"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "15 rods per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 67 and 76 with rods and cubes.",
-   "sources": [
-    "Warm-up 4",
-    "Check 5"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 67 and 76 with rods and cubes.",
-   "sources": [
-    "Warm-up 4",
-    "Check 5"
+    "1 · ★",
+    "4 · ★★★",
+    "... 2 more"
    ]
   },
   {
@@ -155,7 +197,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a tower of 20 cubes. Break off 12.",
+   "example": "Make a tower of 20 cubes.",
    "sources": [
     "Check 7",
     "Support line (Student sheet note)"

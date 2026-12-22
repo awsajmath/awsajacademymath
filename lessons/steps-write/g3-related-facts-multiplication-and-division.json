@@ -348,5 +348,36 @@
    "Joud is not right."
   ],
   "answer": "No. 120 ÷ 3 = 40. 12 ÷ 30 is not 40."
+ },
+ "pre-2": {
+  "goal": "We find: 15 tens = ?",
+  "steps": [
+   "10 tens make 1 hundred: 100.",
+   "5 more tens make 50.",
+   "So 15 tens = 100 + 50 = 150."
+  ],
+  "why": "10 tens is 100, and 5 tens is 50.",
+  "say": [
+   "10 tens make 100.",
+   "5 tens make 50.",
+   "15 tens is 150."
+  ],
+  "answer": "15 tens is the same as 150."
+ },
+ "wedo-3": {
+  "goal": "We find: 7 × 30 = ?",
+  "steps": [
+   "7 tickets cost QR 30 each: 7 × 30.",
+   "30 is 3 tens.",
+   "7 × 3 = 21. 7 × 3 tens = 21 tens.",
+   "So 21 tens = 210. 7 tickets cost QR 210."
+  ],
+  "why": "7 groups of 3 tens is 21 tens.",
+  "say": [
+   "7 × 3 = 21.",
+   "7 × 3 tens = 21 tens.",
+   "21 tens is 210."
+  ],
+  "answer": "7 tickets cost QR 210."
  }
 }

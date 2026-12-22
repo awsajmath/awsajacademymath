@@ -387,6 +387,7 @@
     coach: [HELPBTN],
     keeps, parse, geo, plan,
   };
+  if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
   TK.define(def);
   const open = c => TK.open('sortcircles', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { sortcircles: ['⭕ Sort circles', open] });

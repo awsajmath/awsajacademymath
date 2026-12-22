@@ -215,5 +215,19 @@
    "It points to 12."
   ],
   "answer": "At 5 o’clock, the minute hand points to 12."
+ },
+ "pre-2": {
+  "goal": "We find: which comes first in the day?",
+  "steps": [
+   "We eat breakfast in the morning.",
+   "We eat lunch later, in the middle of the day.",
+   "So breakfast comes first. Circle breakfast."
+  ],
+  "why": "Morning comes before the middle of the day.",
+  "say": [
+   "First breakfast.",
+   "Then lunch."
+  ],
+  "answer": "Breakfast comes first."
  }
 }

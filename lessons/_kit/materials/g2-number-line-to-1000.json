@@ -4,17 +4,32 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "counters",
-  "number_line",
-  "paper_to_fold",
-  "string",
   "base10_flats",
   "base10_rods",
+  "number_line",
+  "paper_to_fold",
   "base10_units",
   "ten_frames",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 10 hundreds counters onto the 10 gaps.",
+   "sources": [
+    "Exit 1"
+   ]
+  },
   {
    "id": "counters",
    "item": "Two-color counters",
@@ -35,7 +50,41 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 7 more"
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 4 hundred flats onto the 2 halves.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 14)",
+    "Exit 2",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 10 ten rods onto the 2 halves.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -48,9 +97,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A blank number line strip and a pencil to label marks.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 100.",
    "sources": [
-    "Support line (Student sheet note)"
+    "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 15)",
+    "You Do (slide 16)",
+    "... 12 more"
    ]
   },
   {
@@ -70,53 +127,6 @@
     "Exit 2",
     "You Do (slide 22)",
     "You Do (slide 23)"
-   ]
-  },
-  {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Lay a string from 0 to 1000 on the floor.",
-   "sources": [
-    "Exit 1",
-    "You Do (slide 24)",
-    "You Do (slide 26)"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay out hundred flats one at a time: 100, 200, 300, 400.",
-   "sources": [
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 64 and 25 with rods and cubes.",
-   "sources": [
-    "Warm-up 4"
    ]
   },
   {
@@ -159,7 +169,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay out 50 dh coins: 50, 100, 150.",
+   "example": "Lay out 50 dh coins one at a time: 50, 100.",
    "sources": [
     "Check 7"
    ]

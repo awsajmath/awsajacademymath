@@ -341,5 +341,20 @@
    "8 is the greatest."
   ],
   "answer": "8 is the greatest number. Circle 8."
+ },
+ "warm-1": {
+  "goal": "We find: 2, 4, 6, 8, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "8 and 2 more is 10.",
+   "So the missing number is 10."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing number is 10."
  }
 }

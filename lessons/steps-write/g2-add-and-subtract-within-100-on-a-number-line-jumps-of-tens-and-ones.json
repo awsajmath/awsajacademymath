@@ -176,5 +176,34 @@
    "49 − 21 = 28."
   ],
   "answer": "49 − 21 = 28."
+ },
+ "pre-0": {
+  "goal": "We find: 44 + 10 = ?",
+  "steps": [
+   "Add the tens: 4 + 1 = 5 tens.",
+   "The ones stay the same: 4.",
+   "So 44 + 10 = 54."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "44 + 10 = 54."
+  ],
+  "answer": "44 + 10 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 20 + 3 = ?",
+  "steps": [
+   "20 is 2 tens. 3 is 3 ones.",
+   "Put the tens and the ones together.",
+   "So 20 + 3 = 23."
+  ],
+  "why": "20 fills the tens. 3 fills the ones.",
+  "say": [
+   "20 is 2 tens.",
+   "20 + 3 = 23."
+  ],
+  "answer": "20 + 3 = 23."
  }
 }

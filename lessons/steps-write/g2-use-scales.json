@@ -253,5 +253,21 @@
    "58 + 26 = 84."
   ],
   "answer": "58 + 26 = 84."
+ },
+ "warm-3": {
+  "goal": "We find: one fourth of 12 = ?",
+  "steps": [
+   "One fourth is 1 of 4 equal parts.",
+   "Share 12 into 4 equal groups: 12 ÷ 4.",
+   "3 + 3 + 3 + 3 = 12. Each group has 3.",
+   "So one fourth of 12 = 3."
+  ],
+  "why": "4 equal groups of 3 make 12.",
+  "say": [
+   "Share 12 into 4 equal groups.",
+   "12 ÷ 4 = 3.",
+   "One fourth of 12 is 3."
+  ],
+  "answer": "One fourth of 12 is 3."
  }
 }

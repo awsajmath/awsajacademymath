@@ -231,5 +231,69 @@
    "The rope is 232 cm."
   ],
   "answer": "386 − 154 = 232 cm."
+ },
+ "pre-0": {
+  "goal": "We find: the tens in 769.",
+  "steps": [
+   "Write 769 in a place value chart.",
+   "Read each column: 7 hundreds, 6 tens, 9 ones.",
+   "So 769 has 6 tens."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "769 has 6 tens."
+  ],
+  "answer": "769 has 6 tens."
+ },
+ "exit-1": {
+  "goal": "We find: why there is no exchange, and 579 − 236.",
+  "steps": [
+   "Ones: 9 is more than 6. 9 − 6 = 3.",
+   "Tens: 7 is more than 3. 7 − 3 = 4.",
+   "Hundreds: 5 is more than 2. 5 − 2 = 3.",
+   "So there is no exchange, and 579 − 236 = 343."
+  ],
+  "why": "Each top digit is bigger than the digit under it.",
+  "say": [
+   "Every top digit is big enough.",
+   "No exchange.",
+   "579 − 236 = 343."
+  ],
+  "answer": "Each top digit is bigger than the digit under it. 579 − 236 = 343."
+ },
+ "youdo-3": {
+  "goal": "We decide: is 849 − 36 = 813?",
+  "steps": [
+   "Ones: 9 − 6 = 3.",
+   "Tens: 4 − 3 = 1.",
+   "Hundreds: 8 stay.",
+   "849 − 36 = 813. It matches.",
+   "So circle True."
+  ],
+  "why": "36 has only tens and ones, and the 8 hundreds stay.",
+  "say": [
+   "9 − 6 = 3.",
+   "4 − 3 = 1.",
+   "8 hundreds stay. 813. True."
+  ],
+  "answer": "True. 849 − 36 = 813."
+ },
+ "youdo-4": {
+  "goal": "We find: all that need no exchange.",
+  "steps": [
+   "685 − 432: 5 and 2, 8 and 3, 6 and 4. All big enough.",
+   "571 − 238: 1 is less than 8. It needs an exchange.",
+   "394 − 160: 4 and 0, 9 and 6, 3 and 1. All big enough.",
+   "462 − 147: 2 is less than 7. It needs an exchange.",
+   "So circle 685 − 432 and 394 − 160."
+  ],
+  "why": "There is no exchange when every top digit is big enough.",
+  "say": [
+   "Check the ones.",
+   "Check the tens.",
+   "Big enough? No exchange."
+  ],
+  "answer": "685 − 432 and 394 − 160 need no exchange."
  }
 }

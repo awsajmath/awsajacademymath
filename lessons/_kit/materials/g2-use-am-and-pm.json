@@ -4,39 +4,17 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "word_cards",
   "coins_notes",
   "clock",
   "stickers",
   "base10_rods",
   "cubes",
+  "plates",
+  "word_cards",
   "ruler",
   "tiles"
  ],
  "materials": [
-  {
-   "id": "word_cards",
-   "item": "Word or picture cards",
-   "amount": "1 set per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Give picture cards: breakfast, bed.",
-   "sources": [
-    "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "1 · ★",
-    "... 4 more"
-   ]
-  },
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
@@ -56,7 +34,8 @@
     "You Do (slide 19)",
     "4 · ★★",
     "5 · ★★★",
-    "You Do (slide 25)"
+    "You Do (slide 22)",
+    "... 2 more"
    ]
   },
   {
@@ -73,10 +52,13 @@
    "sources": [
     "Warm-up 4",
     "Check 5",
-    "Check 6",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
     "We Do (slide 14)",
-    "You Do (slide 23)",
-    "Support line (Student sheet note)"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 7 more"
    ]
   },
   {
@@ -98,7 +80,8 @@
     "You Do (slide 19)",
     "4 · ★★",
     "5 · ★★★",
-    "You Do (slide 25)"
+    "You Do (slide 22)",
+    "... 2 more"
    ]
   },
   {
@@ -119,16 +102,47 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 3 towers of 5 cubes.",
+   "example": "Put 5 cubes on each of 3 plates.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 5 cubes on each of 3 plates.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Give 2 picture cards: breakfast and bed.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
    ]
   },
   {

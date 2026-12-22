@@ -287,5 +287,37 @@
    "There are 9 tally marks."
   ],
   "answer": "There are 9 tally marks."
+ },
+ "pre-0": {
+  "goal": "We find: 2, 4, ?, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "4 and 2 more is 6.",
+   "6 and 2 more is 8.",
+   "So the missing numbers are 6 and 8."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing numbers are 6 and 8."
+ },
+ "wedo-2": {
+  "goal": "We decide: does all the data fit on a scale from 0 to 5?",
+  "steps": [
+   "The greatest total is 9.",
+   "The scale stops at 5.",
+   "9 is greater than 5. The bar for 9 does not fit.",
+   "So circle False."
+  ],
+  "why": "The scale must go up to the greatest total or past it.",
+  "say": [
+   "The greatest total is 9.",
+   "The scale stops at 5.",
+   "9 does not fit."
+  ],
+  "answer": "False. 9 is greater than 5."
  }
 }

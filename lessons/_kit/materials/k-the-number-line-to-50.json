@@ -6,12 +6,11 @@
  "manipulatives": [
   "counters",
   "base10_rods",
+  "base10_units",
   "number_line",
   "digit_cards",
-  "base10_units",
   "cubes",
-  "tiles",
-  "objects"
+  "tiles"
  ],
  "materials": [
   {
@@ -24,13 +23,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a counter on each side. Find the one with 3.",
+   "example": "Put 8 counters in 2 rows of 4. They are the cars.",
    "sources": [
-    "Warm-up 2",
+    "Warm-up 1",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 19)",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 9 more"
    ]
   },
   {
@@ -43,7 +46,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "3 rods is 30.",
+   "example": "Lay 5 ten rods end to end, from 0 to 50.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -52,6 +55,23 @@
     "You Do (slide 22)",
     "You Do (slide 24)",
     "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 27 with 2 rods and 7 cubes.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -64,17 +84,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay number cards 30 to 40 on a floor number line, 1 on each mark.",
+   "example": "Now put the same cards on the marks of a desk number line.",
    "sources": [
+    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "2 · ★",
-    "3 · ★",
-    "... 5 more"
+    "... 10 more"
    ]
   },
   {
@@ -87,7 +107,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put number cards in the boxes of a floor track.",
+   "example": "At your desk: put number cards in the boxes of a printed track.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -97,23 +117,7 @@
     "You Do (slide 16)",
     "1 · ★",
     "2 · ★",
-    "... 3 more"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 27 with 2 rods and 7 cubes.",
-   "sources": [
-    "Check 5",
-    "Check 7"
+    "... 2 more"
    ]
   },
   {
@@ -126,7 +130,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add 1 cube at a time: 37, 38, 39.",
+   "example": "Add 1 cube at a time: 37, 38.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -146,21 +150,6 @@
    "example": "Hold a square, a circle and a triangle tile.",
    "sources": [
     "Warm-up 2"
-   ]
-  },
-  {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "warm-up or check only",
-   "example": "Put 8 toy cars in 2 rows of 4.",
-   "sources": [
-    "Warm-up 1"
    ]
   }
  ],

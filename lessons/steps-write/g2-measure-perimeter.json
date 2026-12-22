@@ -215,5 +215,112 @@
    "63 is odd."
   ],
   "answer": "63 is odd."
+ },
+ "warm-2": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-0": {
+  "goal": "We find: how many sides a square has.",
+  "steps": [
+   "Start at one corner.",
+   "Touch each side once: 1, 2, 3, 4.",
+   "So a square has 4 sides."
+  ],
+  "why": "A square has 4 equal sides.",
+  "say": [
+   "Touch each side once.",
+   "1, 2, 3, 4.",
+   "A square has 4 sides."
+  ],
+  "answer": "A square has 4 sides."
+ },
+ "pre-2": {
+  "goal": "We decide: do we start at 0 or at 1?",
+  "steps": [
+   "The length is the space from the start to the end.",
+   "The first space goes from 0 to 1.",
+   "So we start measuring at 0."
+  ],
+  "why": "If we start at 1, we miss the first space.",
+  "say": [
+   "Start at 0.",
+   "Then read the other end."
+  ],
+  "answer": "We start measuring at 0."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter of a sticky note.",
+  "steps": [
+   "Measure each side from 0. Yours can be different.",
+   "Example: each side is 8 cm.",
+   "Add all 4 sides: 8 + 8 + 8 + 8.",
+   "So the perimeter of this sticky note is 32 cm."
+  ],
+  "why": "Perimeter is all the way around: 4 sides.",
+  "say": [
+   "Start at 0.",
+   "Measure each side.",
+   "Add all 4 sides."
+  ],
+  "answer": "Example: 8 + 8 + 8 + 8 = 32 cm. Answers vary."
+ },
+ "wedo-2": {
+  "goal": "We decide: can the top be 8 cm and the bottom 6 cm?",
+  "steps": [
+   "The top and the bottom are opposite sides.",
+   "Opposite sides of a rectangle are equal.",
+   "8 cm and 6 cm are not equal.",
+   "So circle No. Faisal needs to measure again."
+  ],
+  "why": "In a rectangle, the top and the bottom are the same length.",
+  "say": [
+   "Opposite sides are equal.",
+   "8 is not equal to 6.",
+   "Measure again."
+  ],
+  "answer": "No. Opposite sides of a rectangle are equal. Faisal needs to measure again."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of an eraser.",
+  "steps": [
+   "Measure from 0. Yours can be different.",
+   "Example: length 5 cm and width 2 cm.",
+   "Add all 4 sides: 5 + 2 + 5 + 2.",
+   "So the perimeter of this eraser is 14 cm."
+  ],
+  "why": "An eraser has 2 lengths and 2 widths.",
+  "say": [
+   "Measure the length.",
+   "Measure the width.",
+   "Add all 4 sides."
+  ],
+  "answer": "Example: 5 + 2 + 5 + 2 = 14 cm. Answers vary."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "Square: 5 + 5 + 5 + 5 = 20 cm. It is the same as 20. True.",
+   "Rectangle: 6 + 2 + 6 + 2 = 16 cm. It is not 8. False.",
+   "So circle True, then False."
+  ],
+  "why": "Perimeter is all 4 sides, not only 2 sides.",
+  "say": [
+   "Add all 4 sides.",
+   "5 + 5 + 5 + 5 = 20.",
+   "6 + 2 + 6 + 2 = 16."
+  ],
+  "answer": "True. False: the rectangle has a perimeter of 16 cm."
  }
 }

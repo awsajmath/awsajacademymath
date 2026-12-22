@@ -8,30 +8,30 @@
   "cubes",
   "number_line",
   "hundred_chart",
-  "coins_notes",
-  "pv_counters",
+  "base10_rods",
+  "base10_units",
   "clock"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "35 counters per student (385 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 35,
-   "class_total": 385,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 33 counters.",
+   "example": "Take 27 counters.",
    "sources": [
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "You Do (slide 16)",
     "3 · ★★★",
     "Exit 2",
+    "You Do (slide 19)",
     "You Do (slide 20)",
     "... 1 more"
    ]
@@ -46,7 +46,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build a tower of 7 cubes.",
+   "example": "Build a tower of 7 cubes for Omar.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -55,8 +55,8 @@
     "You Do (slide 15)",
     "1 · ★",
     "2 · ★★",
-    "You Do (slide 23)",
-    "... 1 more"
+    "Exit 1",
+    "... 3 more"
    ]
   },
   {
@@ -69,8 +69,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, cube towers of 3, a number line in 3s, a hundred square to 30.",
+   "example": "Put a counter on 21 on your desk number line.",
    "sources": [
+    "You Do (slide 19)",
     "Support line (Student sheet note)"
    ]
   },
@@ -91,31 +92,31 @@
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Count the notes in 3s: 3, 6, 9, 12, 15.",
-   "sources": [
-    "We Do (slide 13)"
-   ]
-  },
-  {
-   "id": "pv_counters",
-   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build both numbers with place value counters.",
+   "example": "Build 468 and 486 with base 10: flats, rods and cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 468 and 486 with base 10: flats, rods and cubes.",
    "sources": [
     "Warm-up 3"
    ]

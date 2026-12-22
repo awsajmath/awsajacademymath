@@ -118,5 +118,114 @@
   ],
   "answer": "The pencil is 5 inches long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: 46 + 27 = ?",
+  "steps": [
+   "Add the tens: 40 + 20 = 60.",
+   "Add the ones: 6 + 7 = 13.",
+   "Put them together: 60 + 13 = 73.",
+   "So 46 + 27 = 73."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73."
+ },
+ "pre-2": {
+  "goal": "We decide: is 12 inches 1 foot or 1 yard?",
+  "steps": [
+   "1 ruler has 12 inches. That is 1 foot.",
+   "1 yard is 3 feet. That is 36 inches.",
+   "So 12 inches is the same as 1 foot."
+  ],
+  "why": "A yard is 3 times as long as a foot.",
+  "say": [
+   "12 inches make 1 foot.",
+   "3 feet make 1 yard."
+  ],
+  "answer": "12 inches is the same as 1 foot."
+ },
+ "exit-1": {
+  "goal": "We find: the unit that gives the bigger number.",
+  "steps": [
+   "It is the same pencil, measured 2 times.",
+   "1 centimeter is shorter than 1 inch.",
+   "A smaller unit fits more times along the pencil.",
+   "So circle centimeters."
+  ],
+  "why": "Smaller units: we need more of them.",
+  "say": [
+   "Same pencil, 2 units.",
+   "A centimeter is smaller.",
+   "Smaller unit, bigger number."
+  ],
+  "answer": "Centimeters give the bigger number."
+ },
+ "ido-2": {
+  "goal": "We find: the units in order, shortest first.",
+  "steps": [
+   "A centimeter is about as wide as a finger. It is the shortest.",
+   "An inch is a little longer: about 2 and a half centimeters.",
+   "A foot is 12 inches: 1 ruler.",
+   "A yard is 3 feet: the longest.",
+   "So the order is centimeter, inch, foot, yard."
+  ],
+  "why": "Each unit is longer than the one before it.",
+  "say": [
+   "Centimeter, then inch.",
+   "Then foot, then yard.",
+   "Shortest to longest."
+  ],
+  "answer": "The order is centimeter, inch, foot, yard."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Sara's number bigger or smaller?",
+  "steps": [
+   "Ali and Sara measure the same book.",
+   "1 centimeter is shorter than 1 inch.",
+   "A smaller unit fits more times.",
+   "So Sara's number is bigger. Circle bigger."
+  ],
+  "why": "Centimeters are smaller than inches, and more of them fit along the book.",
+  "say": [
+   "Same book, 2 units.",
+   "A centimeter is smaller.",
+   "Smaller unit, bigger number."
+  ],
+  "answer": "Sara's number is bigger than 10."
+ },
+ "youdo-5": {
+  "goal": "We decide: in feet, is the number bigger or smaller?",
+  "steps": [
+   "The door is 2 yards tall.",
+   "1 yard = 3 feet. A foot is smaller than a yard.",
+   "2 yards is 3 + 3 = 6 feet.",
+   "So the number is bigger: 6 is greater than 2. Circle bigger."
+  ],
+  "why": "Feet are smaller than yards, and more of them fit.",
+  "say": [
+   "1 yard is 3 feet.",
+   "2 yards is 6 feet.",
+   "Smaller unit, bigger number."
+  ],
+  "answer": "The number is bigger: 2 yards = 6 feet."
+ },
+ "youdo-7": {
+  "goal": "We find: which is longer, 3 feet or 1 yard.",
+  "steps": [
+   "Change 1 yard to feet: 1 yard = 3 feet.",
+   "Compare 3 feet and 3 feet.",
+   "So circle the same."
+  ],
+  "why": "1 yard is 3 feet long, and the 2 bars match.",
+  "say": [
+   "1 yard is 3 feet.",
+   "3 feet and 3 feet.",
+   "They are the same."
+  ],
+  "answer": "They are the same: 3 feet = 1 yard."
  }
 }
