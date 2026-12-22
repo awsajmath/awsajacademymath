@@ -196,5 +196,37 @@
    "It is a right angle."
   ],
   "answer": "b) right. The angle is a right angle."
+ },
+ "exit-1": {
+  "goal": "We decide: is an acute angle a greater turn than a right angle?",
+  "steps": [
+   "A right angle is a quarter turn.",
+   "An acute angle opens less than a quarter turn.",
+   "An acute angle is a smaller turn, not a greater turn.",
+   "So circle False."
+  ],
+  "why": "An acute angle fits inside a right angle.",
+  "say": [
+   "A right angle: a quarter turn.",
+   "Acute is less.",
+   "It is False."
+  ],
+  "answer": "False. An acute angle is less than a quarter turn."
+ },
+ "wedo-2": {
+  "goal": "We decide: is an obtuse angle less than a right angle?",
+  "steps": [
+   "A right angle is a quarter turn.",
+   "An obtuse angle opens more than a quarter turn.",
+   "An obtuse angle is greater, not less.",
+   "So circle False."
+  ],
+  "why": "An obtuse angle opens past a right angle.",
+  "say": [
+   "A right angle: a quarter turn.",
+   "Obtuse is greater.",
+   "It is False."
+  ],
+  "answer": "False. An obtuse angle is greater than a right angle."
  }
 }

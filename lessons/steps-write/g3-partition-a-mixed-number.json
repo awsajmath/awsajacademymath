@@ -96,5 +96,22 @@
   ],
   "answer": "Whole number 4, fraction 2/3: 4 2/3 = 4 + 2/3.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-5": {
+  "goal": "We decide: which ways make 3 5/8?",
+  "steps": [
+   "3 + 5/8 is 3 wholes and 5 eighths. Yes.",
+   "2 + 1 5/8: 2 + 1 = 3 wholes, and 5 eighths. Yes.",
+   "1 + 3 5/8: 1 + 3 = 4 wholes. No.",
+   "3 1/8 + 4/8: 3 wholes, and 1 + 4 = 5 eighths. Yes.",
+   "So circle 3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8."
+  ],
+  "why": "Each one we circle has 3 wholes and 5 eighths.",
+  "say": [
+   "Add the wholes.",
+   "Add the eighths.",
+   "Is it 3 and 5 eighths?"
+  ],
+  "answer": "3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8 make 3 5/8."
  }
 }

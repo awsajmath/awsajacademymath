@@ -214,5 +214,50 @@
    "Step 2: 11 + 25 = 36."
   ],
   "answer": "Noor has 25. Altogether 36."
+ },
+ "pre-2": {
+  "goal": "We find: 42 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 2.",
+   "So 42 + 30 = 72."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "42 + 30 = 72."
+  ],
+  "answer": "42 + 30 = 72."
+ },
+ "pre-1": {
+  "goal": "We find: 3 tens + 4 tens = ? tens",
+  "steps": [
+   "Start with 3 tens.",
+   "Count on 4 more tens: 4, 5, 6, 7.",
+   "So 3 tens + 4 tens = 7 tens."
+  ],
+  "why": "3 + 4 = 7. We are counting tens.",
+  "say": [
+   "3 + 4 = 7.",
+   "3 tens + 4 tens = 7 tens."
+  ],
+  "answer": "3 tens + 4 tens = 7 tens."
+ },
+ "youdo-5": {
+  "goal": "We find the missing digits: ?2 + ?3 = 65.",
+  "steps": [
+   "Ones: 2 + 3 = 5. The ones are done.",
+   "65 has 6 tens. The two boxes must make 6.",
+   "4 + 2 = 6. Write 4 and 2.",
+   "So 42 + 23 = 65 works. 12 + 53, 22 + 43, 32 + 33 and 52 + 13 work too."
+  ],
+  "why": "There is no exchange. The two tens digits make 6.",
+  "say": [
+   "2 + 3 = 5 ones.",
+   "The tens make 6.",
+   "42 + 23 = 65."
+  ],
+  "answer": "42 + 23 = 65 is one way. The tens digits make 6."
  }
 }

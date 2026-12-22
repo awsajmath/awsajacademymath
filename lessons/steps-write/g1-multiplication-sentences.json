@@ -278,5 +278,64 @@
   ],
   "answer": "3 groups of 4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: 3 + 3 + 3 + 3 with ×.",
+  "steps": [
+   "Count the 3s: there are 4 of them.",
+   "That is 4 groups of 3.",
+   "So 3 + 3 + 3 + 3 is 4 × 3."
+  ],
+  "why": "× means groups of, and there are 4 groups of 3.",
+  "say": [
+   "4 groups of 3.",
+   "4 × 3."
+  ],
+  "answer": "3 + 3 + 3 + 3 = 4 × 3."
+ },
+ "pre-1": {
+  "goal": "We decide: what × means.",
+  "steps": [
+   "2 × 3 shows 2 groups with 3 in each.",
+   "Nothing is taken away.",
+   "So circle groups of."
+  ],
+  "why": "We read 2 × 3 as 2 groups of 3.",
+  "say": [
+   "2 × 3.",
+   "2 groups of 3."
+  ],
+  "answer": "× means groups of."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 multiplications that make 10.",
+  "steps": [
+   "2 rows of 5 make 10.",
+   "Turn it: 5 rows of 2 make 10.",
+   "So 2 × 5 = 10 and 5 × 2 = 10."
+  ],
+  "why": "10 dots make equal rows in more than one way.",
+  "say": [
+   "2 groups of 5.",
+   "5 groups of 2.",
+   "Both make 10."
+  ],
+  "answer": "2 × 5 = 10 and 5 × 2 = 10 (1 × 10 and 10 × 1 are right too)."
+ },
+ "youdo-7": {
+  "goal": "We find: a multiplication that makes 15.",
+  "steps": [
+   "Put 15 dots in rows of 5.",
+   "5, 10, 15: that is 3 rows.",
+   "None are left.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 equal groups of 5 make 15.",
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15 (5 × 3, 1 × 15 and 15 × 1 are right too)."
  }
 }

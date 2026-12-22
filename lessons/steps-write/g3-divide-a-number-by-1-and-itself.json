@@ -281,5 +281,81 @@
    "5 eighths is greater."
   ],
   "answer": "5 eighths is greater."
+ },
+ "wedo-1": {
+  "goal": "We find: all the divisions with an answer of 1.",
+  "steps": [
+   "5 ÷ 5: 1 group of 5. The answer is 1. Yes.",
+   "9 ÷ 1: 9 groups of 1. The answer is 9. No.",
+   "12 ÷ 12: 1 group of 12. The answer is 1. Yes.",
+   "6 ÷ 2: 3 groups of 2. The answer is 3. No.",
+   "So circle 5 ÷ 5 and 12 ÷ 12."
+  ],
+  "why": "A number divided by itself is 1.",
+  "say": [
+   "5 ÷ 5 = 1.",
+   "12 ÷ 12 = 1.",
+   "A number ÷ itself is 1."
+  ],
+  "answer": "Circle 5 ÷ 5 and 12 ÷ 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 13 ÷ 1 = ?",
+  "steps": [
+   "Share 13 into 1 group.",
+   "All 13 go in the group.",
+   "So 13 ÷ 1 = 13."
+  ],
+  "why": "A number divided by 1 stays the same.",
+  "say": [
+   "1 group gets all of them.",
+   "13 ÷ 1 = 13."
+  ],
+  "answer": "13 ÷ 1 = 13."
+ },
+ "youdo-4": {
+  "goal": "We find: the 2 missing numbers.",
+  "steps": [
+   "Divide by 1: the number stays the same. 18 ÷ 1 = 18.",
+   "A number divided by itself is 1. 15 ÷ 15 = 1.",
+   "So the missing numbers are 18 and 15."
+  ],
+  "why": "Check: 18 × 1 = 18 and 1 × 15 = 15.",
+  "say": [
+   "18 ÷ 1 = 18.",
+   "15 ÷ 15 = 1."
+  ],
+  "answer": "18 ÷ 1 = 18 and 15 ÷ 15 = 1."
+ },
+ "youdo-5": {
+  "goal": "We find: how many children get a card.",
+  "steps": [
+   "There are 16 cards.",
+   "Each child gets 1 card: groups of 1.",
+   "16 ÷ 1 = 16.",
+   "So 16 children get a card."
+  ],
+  "why": "16 groups of 1 make 16.",
+  "say": [
+   "Groups of 1.",
+   "16 ÷ 1 = 16.",
+   "16 children get a card."
+  ],
+  "answer": "16 children get a card."
+ },
+ "youdo-6": {
+  "goal": "We find: 30 ÷ 1 ÷ 6.",
+  "steps": [
+   "30 ÷ 1 = 30. The number stays the same.",
+   "30 ÷ 6: count in 6s: 6, 12, 18, 24, 30.",
+   "That is 5 counts: 30 ÷ 6 = 5.",
+   "So 30 ÷ 1 ÷ 6 = 5."
+  ],
+  "why": "Check: 6 × 5 = 30.",
+  "say": [
+   "30 ÷ 1 = 30.",
+   "30 ÷ 6 = 5."
+  ],
+  "answer": "30 ÷ 1 ÷ 6 = 5."
  }
 }

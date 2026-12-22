@@ -243,5 +243,135 @@
    "4 pencils cost QR 5."
   ],
   "answer": "QR 5 (QR 5 and 0 dh)"
+ },
+ "pre-1": {
+  "goal": "We find: 35 + ? = 100",
+  "steps": [
+   "Jump to the next ten: 35 + 5 = 40.",
+   "Jump to 100: 40 + 60 = 100.",
+   "Add the jumps: 5 + 60 = 65.",
+   "So 35 + 65 = 100."
+  ],
+  "why": "35 and 65 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 65.",
+   "35 + 65 = 100."
+  ],
+  "answer": "35 + 65 = 100."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × QR 2 = ?",
+  "steps": [
+   "3 × QR 2 is 3 groups of QR 2.",
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "So 3 × QR 2 = QR 6."
+  ],
+  "why": "3 groups of 2 make 6. The unit is riyals.",
+  "say": [
+   "3 groups of 2.",
+   "3 × 2 = 6. 6 riyals."
+  ],
+  "answer": "3 × QR 2 = QR 6."
+ },
+ "wedo-2": {
+  "goal": "We find: which calculation gives the change, and how much it is.",
+  "steps": [
+   "QR 10 = 1,000 dh. QR 6 and 75 dh = 675 dh.",
+   "The change is what is left: 1,000 − 675.",
+   "1,000 − 600 = 400. 400 − 75 = 325 dh.",
+   "300 dh is QR 3. 25 dh is left over.",
+   "So circle b). The change is QR 3 and 25 dh."
+  ],
+  "why": "675 + 325 = 1,000, so the change is 325 dh.",
+  "say": [
+   "Take the price from the money.",
+   "1,000 − 675 = 325.",
+   "QR 3 and 25 dh."
+  ],
+  "answer": "b) 1,000 dh − 675 dh. Her change is QR 3 and 25 dh."
+ },
+ "wedo-3": {
+  "goal": "We decide: is the book QR 3 and 45 dh cheaper?",
+  "steps": [
+   "Find the gap between the 2 prices.",
+   "Riyals: 7 − 4 = 3.",
+   "Dirhams: 95 − 50 = 45.",
+   "The gap is QR 3 and 45 dh, the same as Hamad's.",
+   "So circle yes. Hamad is right."
+  ],
+  "why": "QR 4 and 50 dh + QR 3 and 45 dh = QR 7 and 95 dh.",
+  "say": [
+   "7 − 4 = 3 riyals.",
+   "95 − 50 = 45 dirhams.",
+   "Hamad is right."
+  ],
+  "answer": "Yes. The book is QR 3 and 45 dh cheaper."
+ },
+ "youdo-4": {
+  "goal": "We decide: does the pen cost QR 3 and 50 dh?",
+  "steps": [
+   "The pen is half of QR 6 and 50 dh.",
+   "Riyals: 6 ÷ 2 = 3.",
+   "Dirhams: 50 ÷ 2 = 25.",
+   "The pen costs QR 3 and 25 dh, not QR 3 and 50 dh.",
+   "So circle False. Ali did not halve the dirhams."
+  ],
+  "why": "QR 3 and 25 dh, 2 times, is QR 6 and 50 dh.",
+  "say": [
+   "Half of 6 is 3.",
+   "Half of 50 is 25.",
+   "QR 3 and 25 dh."
+  ],
+  "answer": "False. The pen costs QR 3 and 25 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: which totals are less than QR 10 (1,000 dh).",
+  "steps": [
+   "2 × 480 dh = 960 dh. Less than 1,000 dh. Yes.",
+   "650 dh + 375 dh = 1,025 dh. More than 1,000 dh. No.",
+   "3 × 320 dh = 960 dh. Less than 1,000 dh. Yes.",
+   "So circle 2 × QR 4 and 80 dh, and 3 × QR 3 and 20 dh."
+  ],
+  "why": "960 dh is less than 1,000 dh, and 1,025 dh is more.",
+  "say": [
+   "QR 10 is 1,000 dh.",
+   "960 is less than 1,000.",
+   "1,025 is more than 1,000."
+  ],
+  "answer": "2 × QR 4 and 80 dh, and 3 × QR 3 and 20 dh, are less than QR 10."
+ },
+ "youdo-6": {
+  "goal": "We find: how much Ali pays for 3 caps with QR 5 off.",
+  "steps": [
+   "QR 3 and 60 dh = 360 dh.",
+   "3 caps: 3 × 360 = 1,080 dh.",
+   "Take off QR 5, which is 500 dh: 1,080 − 500 = 580 dh.",
+   "580 dh is QR 5 and 80 dh.",
+   "So Ali pays QR 5 and 80 dh."
+  ],
+  "why": "580 + 500 = 1,080, the price of 3 caps.",
+  "say": [
+   "3 × 360 = 1,080.",
+   "1,080 − 500 = 580.",
+   "QR 5 and 80 dh."
+  ],
+  "answer": "Ali pays QR 5 and 80 dh."
+ },
+ "youdo-7": {
+  "goal": "We find: how much Sara and her brother each get.",
+  "steps": [
+   "2 books: 2 × 475 dh = 950 dh.",
+   "QR 15 = 1,500 dh.",
+   "Money left: 1,500 − 950 = 550 dh.",
+   "2 people share: 550 ÷ 2 = 275 dh.",
+   "So each gets QR 2 and 75 dh."
+  ],
+  "why": "275 + 275 = 550, and 550 + 950 = 1,500.",
+  "say": [
+   "2 × 475 = 950.",
+   "1,500 − 950 = 550.",
+   "550 ÷ 2 = 275."
+  ],
+  "answer": "Each gets QR 2 and 75 dh."
  }
 }

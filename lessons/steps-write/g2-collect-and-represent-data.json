@@ -129,5 +129,21 @@
   ],
   "answer": "5 circles.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+ },
+ "pre-1": {
+  "goal": "We find: 5, 10, ?, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "10 and 5 more is 15.",
+   "15 and 5 more is 20.",
+   "So the missing numbers are 15 and 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing numbers are 15 and 20."
  }
 }

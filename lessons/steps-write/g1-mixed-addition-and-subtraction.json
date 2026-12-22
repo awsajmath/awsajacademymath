@@ -178,5 +178,51 @@
    "34 − 17 = 17."
   ],
   "answer": "34 − 17 = 17 green"
+ },
+ "warm-3": {
+  "goal": "We find: 10 more than 46.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "4 tens and 1 more is 5 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 46 is 56."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 46 + 10.",
+   "10 more than 46 is 56."
+  ],
+  "answer": "10 more than 46 is 56."
+ },
+ "pre-0": {
+  "goal": "We decide: add or subtract?",
+  "steps": [
+   "Read the sign: 63 minus 21.",
+   "Minus means take away.",
+   "So circle subtract."
+  ],
+  "why": "The sign − means subtract.",
+  "say": [
+   "The sign is minus.",
+   "Minus means subtract."
+  ],
+  "answer": "63 − 21 means subtract."
+ },
+ "youdo-7": {
+  "goal": "We find: Noor's number, then Huda's number.",
+  "steps": [
+   "Noor has 16 less than 35: 35 − 16.",
+   "35 − 10 = 25. 25 − 6 = 19. Noor has 19.",
+   "Huda has 28 more than 19: 19 + 28.",
+   "19 + 20 = 39. 39 + 8 = 47.",
+   "So Noor has 19 and Huda has 47."
+  ],
+  "why": "We need Noor's number first, because Huda's clue uses it.",
+  "say": [
+   "Find Noor first.",
+   "35 − 16 = 19.",
+   "19 + 28 = 47."
+  ],
+  "answer": "Noor: 35 − 16 = 19. Huda: 19 + 28 = 47."
  }
 }

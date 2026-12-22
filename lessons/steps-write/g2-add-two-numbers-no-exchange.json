@@ -193,5 +193,64 @@
    "The bus drives 399 km."
   ],
   "answer": "230 + 169 = 399 km."
+ },
+ "warm-3": {
+  "goal": "We find: 340 + 20 = ?",
+  "steps": [
+   "Add the tens: 34 + 2 = 36 tens.",
+   "There are 0 ones.",
+   "So 340 + 20 = 360."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "340 + 20 = 360."
+  ],
+  "answer": "340 + 20 = 360."
+ },
+ "pre-0": {
+  "goal": "We find: the tens in 345.",
+  "steps": [
+   "Write 345 in a place value chart.",
+   "Read each column: 3 hundreds, 4 tens, 5 ones.",
+   "So 345 has 4 tens."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "345 has 4 tens."
+  ],
+  "answer": "345 has 4 tens."
+ },
+ "exit-1": {
+  "goal": "We find: 524 + 373, and if we exchange.",
+  "steps": [
+   "Ones: 4 + 3 = 7. Less than 10.",
+   "Tens: 2 + 7 = 9. Less than 10.",
+   "Hundreds: 5 + 3 = 8. Less than 10.",
+   "So 524 + 373 = 897. No exchange."
+  ],
+  "why": "We exchange only when a column is 10 or more.",
+  "say": [
+   "7 ones, 9 tens, 8 hundreds.",
+   "Every column is under 10.",
+   "No exchange. 897."
+  ],
+  "answer": "524 + 373 = 897. No, we do not exchange."
+ },
+ "youdo-7": {
+  "goal": "We find: 432 + 215 and 215 + 432. Are they the same?",
+  "steps": [
+   "432 + 215: ones 7, tens 4, hundreds 6. That is 647.",
+   "215 + 432: ones 7, tens 4, hundreds 6. That is 647.",
+   "So Yes, both totals are 647."
+  ],
+  "why": "The parts are the same, so the order does not change the total.",
+  "say": [
+   "432 + 215 = 647.",
+   "215 + 432 = 647.",
+   "The total is the same."
+  ],
+  "answer": "Both are 647. Yes, the totals are the same."
  }
 }

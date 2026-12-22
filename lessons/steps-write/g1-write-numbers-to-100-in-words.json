@@ -378,5 +378,33 @@
    "ninety-one is 91."
   ],
   "answer": "ninety-one = 91."
+ },
+ "pre-0": {
+  "goal": "We find: 9 in words.",
+  "steps": [
+   "Count to 9: ... seven, eight, nine.",
+   "Find the word in the word bank.",
+   "So 9 is nine."
+  ],
+  "why": "nine is the word for the number 9.",
+  "say": [
+   "n, i, n, e.",
+   "9 is nine."
+  ],
+  "answer": "9 in words is nine."
+ },
+ "pre-1": {
+  "goal": "We find: 17 in words.",
+  "steps": [
+   "17 is 1 ten and 7 ones.",
+   "Start with seven. End with teen.",
+   "So 17 is seventeen."
+  ],
+  "why": "The numbers 13 to 19 end in teen.",
+  "say": [
+   "seven, teen.",
+   "17 is seventeen."
+  ],
+  "answer": "17 in words is seventeen."
  }
 }

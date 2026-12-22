@@ -205,5 +205,67 @@
    "The total is 80 g."
   ],
   "answer": "30 g + 50 g = 80 g."
+ },
+ "warm-2": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "5 to 10 is 5 more.",
+   "Every number goes up 5.",
+   "15 and 5 more is 20.",
+   "So the missing number is 20."
+  ],
+  "why": "We count on in 5s. Every jump is the same size.",
+  "say": [
+   "Count on in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "6 and 2 more is 8.",
+   "So the missing number is 8."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing number is 8."
+ },
+ "wedo-2": {
+  "goal": "We decide: do we measure a can of juice in liters?",
+  "steps": [
+   "1 liter is a big bottle of water.",
+   "A can is small. It holds less than 1 liter.",
+   "We use milliliters for small amounts.",
+   "So circle False. A can is small."
+  ],
+  "why": "Liters are for big amounts, and a can is small.",
+  "say": [
+   "A can is small.",
+   "Small amounts: milliliters.",
+   "It is false."
+  ],
+  "answer": "False. A can is small. I use milliliters."
+ },
+ "youdo-2": {
+  "goal": "We decide: which one holds about 1 liter.",
+  "steps": [
+   "a) A spoon holds much less than 1 liter.",
+   "b) A big bottle of water holds about 1 liter.",
+   "c) A bath holds much more than 1 liter.",
+   "So circle b) a big bottle."
+  ],
+  "why": "1 liter is about 1 big bottle of water.",
+  "say": [
+   "A spoon is too small.",
+   "A bath is too big.",
+   "A big bottle: 1 liter."
+  ],
+  "answer": "b) A big bottle holds about 1 liter."
  }
 }

@@ -104,5 +104,166 @@
    "93 is greater."
   ],
   "answer": "93 is the greater number."
+ },
+ "exit-1": {
+  "goal": "We find: ? + 4 = 11 and 11 − 4 = ?",
+  "steps": [
+   "4 and 6 more make 10.",
+   "10 and 1 more make 11.",
+   "6 + 1 = 7. The missing part is 7.",
+   "So 7 + 4 = 11 and 11 − 4 = 7."
+  ],
+  "why": "Both use the same 3 numbers: 7, 4 and 11.",
+  "say": [
+   "7 + 4 = 11.",
+   "11 − 4 = 7.",
+   "The same 3 numbers."
+  ],
+  "answer": "7 + 4 = 11 and 11 − 4 = 7."
+ },
+ "wedo-2": {
+  "goal": "We find: ? + 7 = 13 and 13 − 7 = ?",
+  "steps": [
+   "7 and 3 more make 10.",
+   "10 and 3 more make 13.",
+   "3 + 3 = 6. The missing part is 6.",
+   "So 6 + 7 = 13 and 13 − 7 = 6."
+  ],
+  "why": "Both use the same 3 numbers: 6, 7 and 13.",
+  "say": [
+   "6 + 7 = 13.",
+   "13 − 7 = 6.",
+   "The same 3 numbers."
+  ],
+  "answer": "6 + 7 = 13 and 13 − 7 = 6."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 + 8 = ? and ? + 10 = 90",
+  "steps": [
+   "1 + 8 = 9.",
+   "10 is 1 ten. 90 is 9 tens.",
+   "8 tens + 1 ten = 9 tens.",
+   "8 tens is 80.",
+   "So 1 + 8 = 9 and 80 + 10 = 90."
+  ],
+  "why": "The tens fact works like the ones fact.",
+  "say": [
+   "1 + 8 = 9.",
+   "8 tens + 1 ten = 9 tens.",
+   "80 + 10 = 90."
+  ],
+  "answer": "1 + 8 = 9 and 80 + 10 = 90."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Mo right that 30 + 10 = 400?",
+  "steps": [
+   "30 is 3 tens. 10 is 1 ten.",
+   "3 tens + 1 ten = 4 tens.",
+   "4 tens is 40. 400 is 4 hundreds.",
+   "So circle No. 30 + 10 = 40."
+  ],
+  "why": "We count tens. 4 tens is 40, not 400.",
+  "say": [
+   "3 tens + 1 ten = 4 tens.",
+   "4 tens is 40.",
+   "30 + 10 = 40."
+  ],
+  "answer": "No. 30 + 10 = 40."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 + 2 = ? and 40 + 20 = ?",
+  "steps": [
+   "4 + 2 = 6.",
+   "40 is 4 tens. 20 is 2 tens.",
+   "4 tens + 2 tens = 6 tens.",
+   "So 4 + 2 = 6 and 40 + 20 = 60."
+  ],
+  "why": "6 ones is 6. 6 tens is 60.",
+  "say": [
+   "4 + 2 = 6.",
+   "4 tens + 2 tens = 6 tens.",
+   "40 + 20 = 60."
+  ],
+  "answer": "4 + 2 = 6 and 40 + 20 = 60."
+ },
+ "youdo-1": {
+  "goal": "We find: 50 − 30 = ?",
+  "steps": [
+   "We know 5 − 3 = 2.",
+   "50 is 5 tens. 30 is 3 tens.",
+   "5 tens − 3 tens = 2 tens.",
+   "So 50 − 30 = 20."
+  ],
+  "why": "2 tens is 20.",
+  "say": [
+   "5 − 3 = 2.",
+   "5 tens − 3 tens = 2 tens.",
+   "50 − 30 = 20."
+  ],
+  "answer": "50 − 30 = 20."
+ },
+ "youdo-3": {
+  "goal": "We find: ? + 8 = 15, 15 − 8, ? + 9 = 12, 12 − 9",
+  "steps": [
+   "8 + 2 = 10 and 10 + 5 = 15.",
+   "2 + 5 = 7. The first missing part is 7.",
+   "9 + 1 = 10 and 10 + 2 = 12.",
+   "1 + 2 = 3. The next missing part is 3.",
+   "So 7 + 8 = 15, 15 − 8 = 7, 3 + 9 = 12, 12 − 9 = 3."
+  ],
+  "why": "Adding and taking away use the same 3 numbers.",
+  "say": [
+   "7 + 8 = 15. 15 − 8 = 7.",
+   "3 + 9 = 12. 12 − 9 = 3."
+  ],
+  "answer": "7 + 8 = 15 and 15 − 8 = 7. 3 + 9 = 12 and 12 − 9 = 3."
+ },
+ "youdo-4": {
+  "goal": "We find: the fact related to 4 + 5 = 9.",
+  "steps": [
+   "4 ones + 5 ones = 9 ones.",
+   "4 tens + 5 tens = 9 tens.",
+   "40 + 5 = 45 and 4 + 50 = 54. They are not 90.",
+   "So circle a) 40 + 50 = 90."
+  ],
+  "why": "Both parts change from ones to tens.",
+  "say": [
+   "4 + 5 = 9.",
+   "4 tens + 5 tens = 9 tens.",
+   "40 + 50 = 90."
+  ],
+  "answer": "a) 40 + 50 = 90."
+ },
+ "youdo-5": {
+  "goal": "We find: how many dates Sara has now.",
+  "steps": [
+   "3 tens + 5 tens = 8 tens. 30 + 50 = 80.",
+   "Sara eats 10, which is 1 ten.",
+   "8 tens − 1 ten = 7 tens. 80 − 10 = 70.",
+   "So Sara has 70 dates now."
+  ],
+  "why": "First more dates come. Then some are eaten.",
+  "say": [
+   "30 + 50 = 80.",
+   "80 − 10 = 70.",
+   "Sara has 70 dates."
+  ],
+  "answer": "Sara has 70 dates now."
+ },
+ "youdo-6": {
+  "goal": "We decide: is each tens fact true?",
+  "steps": [
+   "2 tens + 7 tens = 9 tens. 20 + 70 = 90.",
+   "6 tens − 2 tens = 4 tens. 60 − 20 = 40, not 4.",
+   "8 tens − 3 tens = 5 tens. 80 − 30 = 50.",
+   "So circle True, False, True."
+  ],
+  "why": "Rods are tens. 4 rods is 40, not 4.",
+  "say": [
+   "20 + 70 = 90. True.",
+   "60 − 20 = 40. False.",
+   "80 − 30 = 50. True."
+  ],
+  "answer": "True, False (60 − 20 = 40), True."
  }
 }

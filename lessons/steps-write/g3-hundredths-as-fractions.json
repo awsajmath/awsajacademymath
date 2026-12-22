@@ -321,5 +321,20 @@
    "452 − 138 = 314."
   ],
   "answer": "452 − 138 = 314."
+ },
+ "warm-1": {
+  "goal": "We find: 6 tenths, 7 tenths, □ tenths.",
+  "steps": [
+   "Each count is 1 more tenth.",
+   "7 tenths and 1 more tenth is 8 tenths.",
+   "So the next number is 8 tenths."
+  ],
+  "why": "Counting in tenths goes up by 1 tenth each time.",
+  "say": [
+   "6 tenths, 7 tenths.",
+   "1 more tenth.",
+   "8 tenths."
+  ],
+  "answer": "6 tenths, 7 tenths, 8 tenths."
  }
 }

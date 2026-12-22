@@ -289,5 +289,67 @@
    "34 + 25 = 59."
   ],
   "answer": "34 + 25 = 59."
+ },
+ "pre-2": {
+  "goal": "We find: 4, 8, 12, ?",
+  "steps": [
+   "4 to 8 is 4 more.",
+   "Every number goes up 4.",
+   "12 and 4 more is 16.",
+   "So the missing number is 16."
+  ],
+  "why": "We count on in 4s. Every jump is the same size.",
+  "say": [
+   "Count on in 4s.",
+   "4, 8, 12, 16."
+  ],
+  "answer": "The missing number is 16."
+ },
+ "wedo-2": {
+  "goal": "We decide: do 4 shirts and 3 shorts make 7 outfits?",
+  "steps": [
+   "1 shirt goes with 3 shorts: 3 outfits.",
+   "There are 4 shirts. Each one makes 3 outfits.",
+   "Count the groups: 3 + 3 + 3 + 3 = 12.",
+   "So Mo is not correct: circle No. 4 × 3 = 12 outfits."
+  ],
+  "why": "Each shirt goes with every one of the shorts, and that is 4 groups of 3.",
+  "say": [
+   "1 shirt makes 3 outfits.",
+   "4 groups of 3.",
+   "4 × 3 = 12."
+  ],
+  "answer": "No. 4 × 3 = 12 outfits."
+ },
+ "youdo-6": {
+  "goal": "We decide: do 4 shirts and 5 shorts make 9 outfits?",
+  "steps": [
+   "1 shirt goes with 5 shorts: 5 outfits.",
+   "There are 4 shirts. Each one makes 5 outfits.",
+   "Count the groups: 5 + 5 + 5 + 5 = 20.",
+   "So Saad is not correct: circle No. 4 × 5 = 20 outfits."
+  ],
+  "why": "Each shirt goes with every one of the shorts, and that is 4 groups of 5.",
+  "say": [
+   "1 shirt makes 5 outfits.",
+   "4 groups of 5.",
+   "4 × 5 = 20."
+  ],
+  "answer": "No. 4 × 5 = 20 outfits."
+ },
+ "youdo-7": {
+  "goal": "We find: 2 × 3 × 2 = ?",
+  "steps": [
+   "Drinks and fruits: 2 × 3 = 6 pairs.",
+   "Each pair goes with 2 snacks.",
+   "6 × 2 = 12.",
+   "So 2 × 3 × 2 = 12 ways."
+  ],
+  "why": "Each pair makes 2 ways, one with each snack.",
+  "say": [
+   "2 × 3 = 6 pairs.",
+   "6 × 2 = 12 ways."
+  ],
+  "answer": "There are 12 ways."
  }
 }
