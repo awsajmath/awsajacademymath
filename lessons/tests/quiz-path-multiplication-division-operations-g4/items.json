@@ -1233,10 +1233,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; 56",
+       "answer": "7; 8",
        "accept": [
-        "8; 56",
-        "8, 56"
+        "7; 8",
+        "7, 8"
        ],
        "paper_answer": "Yes: 7 × 8 = 56",
        "answer_full": "Yes: 7 × 8 = 56",
