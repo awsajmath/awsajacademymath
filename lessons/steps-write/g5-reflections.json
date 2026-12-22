@@ -1599,7 +1599,7 @@
      }
     ],
     [
-     "So circle True when the arrow lands on the card's point. Circle False when it does not.",
+     "So circle True when the card has the correct point. Circle False when it does not.",
      {
       "k": "tab",
       "head": [

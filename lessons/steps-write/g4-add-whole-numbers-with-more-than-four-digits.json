@@ -787,7 +787,7 @@
      }
     ],
     [
-     "So circle every sum that is to the right of 50,000 on the line.",
+     "So circle every sum that is greater than 50,000.",
      {
       "k": "cards",
       "items": [

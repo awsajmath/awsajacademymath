@@ -556,7 +556,7 @@
      }
     ],
     [
-     "So circle the pair whose bar is just as long as the bar of 10.",
+     "So circle the pair that makes a total of 10.",
      {
       "k": "cards",
       "items": [
@@ -875,7 +875,7 @@
      }
     ],
     [
-     "So circle every pair where the jump up from q to p is 5 steps.",
+     "So circle every pair where p is 5 more than q.",
      {
       "k": "cards",
       "items": [
@@ -999,7 +999,7 @@
      }
     ],
     [
-     "So circle True when the card and your picture show the same number.",
+     "So check each line. Circle True when it is correct. Circle False when it is not.",
      {
       "k": "tab",
       "head": [

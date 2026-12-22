@@ -13,7 +13,7 @@
   "37ffd60956": "Close to the estimate / means *reasonable*. | 12,091 is close to [12,000]. / It is reasonable: [Yes].",
   "e41c100fea": "Rounding to *100* / gives a closer estimate. | 4,600 + 7,500 = [12,100]. / [12,100] is closer / to 12,091.",
   "44e5e4a11b": "I *round* each number, / then add. / That is the estimate. | 3,000 + 2,000 = [5,000]. / 2,937 + 1,870 = [4,807]. / It is close: [reasonable].",
-  "dc573ccff9": "An *estimate* / catches a big mistake. | 30,000 + 7,000 = [37,000]. / 96,497 is far too big. / I circle [No].",
+  "dc573ccff9": "An *estimate* / catches a big mistake. | 31,000 + 7,000 = [38,000]. / 96,497 is far too big. / I circle [No].",
   "2ed564d8ff": "5,957 is past halfway. / It rounds to *6,000*. | 7,000 − 6,000 = [1,000]. / I circle [False].",
   "d12ff7d704": "I *round* each number, / then add. / That is the estimate. | A: [16,000]. B: [15,000]. / C: [17,000]. / Shop [C] made the most.",
   "0a0e0ccfd4": "I *round* each number, / then add. / That is the estimate. | 4,000 + 2,000 = [6,000].",

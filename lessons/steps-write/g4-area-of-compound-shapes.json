@@ -305,7 +305,7 @@
   "answer": "False. A corner is missing. The area is 16 + 30 = 46 cm²."
  },
  "warm-1": {
-  "goal": "We decide: is a rectangle a regular polygon?",
+  "goal": "We decide: is every rectangle a regular polygon?",
   "steps": [
    "A regular polygon has all sides equal and all angles equal.",
    "A rectangle has 4 right angles. The angles are equal.",
@@ -317,9 +317,9 @@
    "The angles are equal.",
    "The sides are not all equal."
   ],
-  "answer": "No, a rectangle is not a regular polygon.",
+  "answer": "No, not every rectangle is a regular polygon.",
   "pic": {
-   "fp": "184acwv",
+   "fp": "178w7om",
    "see": [
     [
      "Regular means 2 things: all angles are equal AND all sides are equal. Check the angles first.",
@@ -403,7 +403,7 @@
     ]
    ]
   },
-  "note": "A square is a special rectangle, and it is regular. The card means rectangles in general."
+  "note": "A square is a rectangle too, and it is regular. One rectangle with 2 long and 2 short sides shows that not every rectangle is."
  },
  "warm-2": {
   "goal": "We decide: how 2/8 and 5/8 compare.",

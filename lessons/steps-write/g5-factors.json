@@ -1100,7 +1100,7 @@
      }
     ],
     [
-     "So circle every number that lands on 30.",
+     "So circle every number that divides 30 with none left over.",
      {
       "k": "cards",
       "items": [

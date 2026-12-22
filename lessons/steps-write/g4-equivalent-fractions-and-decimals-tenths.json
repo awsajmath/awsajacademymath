@@ -484,7 +484,7 @@
      ]
     ],
     [
-     "So circle every card that covers the same amount as 0.7.",
+     "So circle every card that is equal to 0.7.",
      {
       "k": "cards",
       "items": [
