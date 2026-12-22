@@ -33,7 +33,7 @@
     assess: chip('st', 'Strand assessment', 1, 'Before the strand is first taught') + three,
     pathway: '<div class="awg-seg"><span class="on">Grade level<small>Most groups</small></span><span>Intervention<small>More than 2 years behind</small></span></div>',
     follow: '<div class="awg-small awg-mono">Grade level</div><div class="awg-bar"><i style="width:55%"></i></div><div class="awg-small">Lesson 6 of 11 \u00b7 to the end of the unit</div>' +
-      '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-small">Until the grade level group finishes, then retest.</div>',
+      '<div class="awg-small awg-mono" style="margin-top:8px">Intervention</div><div class="awg-small">Until the grade level group finishes, then reassess.</div>',
     reassess: chip('dm', 'Domain assessment', 1) + '<div class="awg-loop">Look at the results <b>\u203a</b> keep or change groups <b>\u203a</b> back to step 2</div>',
     today: '<div class="awg-tile"><span class="n" style="background:#7A9AC2">6</span><div><span class="awg-mono awg-small">Today \u00b7 Week 15</span><b>Unit fractions on a number line</b></div><span class="t">Teach</span></div>',
     teach: '<div class="awg-player"><span class="sec">I Do</span><span class="circ">1</span><span class="q">What fraction is shaded?</span></div>',
@@ -48,14 +48,14 @@
   // ---------- the three guides (go: where Go there takes you; where: the words on the checklist)
   const HOME = null, TRACK = { p: 'track' }, ASSESS = { p: 'assess' };
   const GUIDES = {
-    groups: { n: 1, title: 'Keep your groups working', tab: 'Maintaining groups', note: 'Groups and pathways can be changed any time. These are recommendations: use your judgement.', steps: [
-      ['Write your name', 'Type your name and tap your grade. Your name greets you on Home.', 'name', HOME, 'Home \u00b7 Your path step 1'],
+    groups: { n: 1, title: 'Keep your groups working', tab: 'Maintaining groups', note: 'Groups and pathways can be changed any time. These are recommendations: use your judgment.', steps: [
+      ['Write your name', 'Type your name and tap your grade or grades. Your name greets you on Home.', 'name', HOME, 'Home \u00b7 Your path step 1'],
       ['Give the assessment', 'Give the strand assessment before the strand is first taught. It is required. It shows where each student starts.', 'assess', ASSESS, 'Assessments'],
       ['Make your groups', 'Look at the results for natural groups. Think about class dynamics. 1 to 3 groups is best. Whole class is fine when it works.', 'groups', TRACK, 'My Teaching'],
       ['Choose their pathway', 'Grade level for most groups. Intervention only for students more than 2 years behind AND who cannot access grade level.', 'pathway', HOME, 'Home \u00b7 Your path step 4'],
-      ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach until the grade level group finishes, then retest. If every group is on Intervention, teach until the Intervention schedule for that strand ends.', 'follow', TRACK, 'My Teaching'],
-      ['Reassess', 'Give the domain assessment (required). Retest the intervention groups. Look at your groups again and change them if needed.', 'reassess', ASSESS, 'Assessments']] },
-    units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then retest. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
+      ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach until the grade level group finishes, then retake the strand assessment. If every group is on Intervention, teach until the Intervention schedule for that strand ends.', 'follow', TRACK, 'My Teaching'],
+      ['Reassess', 'Give the domain assessment (required). Give the strand assessment again. Look at your groups again and change them if needed.', 'reassess', ASSESS, 'Assessments']] },
+    units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then retake the strand assessment. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
       ['Open today\u2019s lesson', 'My Teaching shows each group. Today\u2019s lesson is the big tile.', 'today', TRACK, 'My Teaching'],
       ['Teach it', 'Press Teach. The lesson opens on the board, part by part.', 'teach', TRACK, 'Lesson player'],
       ['Mark it Taught', 'When you finish, press Taught. Or press Skip. The next lesson moves up.', 'mark', TRACK, 'My Teaching'],

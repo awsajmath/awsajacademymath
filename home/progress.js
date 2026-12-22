@@ -73,7 +73,7 @@
       if (rest.length) rows.push({ id: "_", name: rows.length ? "Other lessons in this " + (u.kind === "enrich" ? "block" : "domain") : "Lessons", items: withQuiz(rest) });
       var start = [], seen = {};
       (B.main || []).forEach(function (id) { var sl = (UN[id] || {}).strand_slug, I = plan.unitInfo[id] || {}; if (sl && !seen[sl] && I.first && I.first.b === b) { seen[sl] = 1; start.push({ t: "a", key: "strand:" + sl, label: "Strand assessment: " + ((UN[id] || {}).strand || sl), full: "Strand assessment: " + ((UN[id] || {}).strand || sl), cls: "strand" }); } });
-      var end = typeof maBlockExam === "function" && maBlockExam(pg, u) ? [{ t: "a", key: "exam:" + grade + ":" + b, label: "Domain exam", full: "CCSS domain exam: " + u.n, cls: "ccss" }] : [];
+      var end = typeof maBlockExam === "function" && maBlockExam(pg, u) ? [{ t: "a", key: "exam:" + grade + ":" + b, label: "Domain assessment", full: "CCSS domain assessment: " + u.n, cls: "ccss" }] : [];
       return { id: "d:" + b, b: b, kind: u.kind === "enrich" ? "enrich" : "domain", pathway: "grade", name: u.n || "Block " + (B.bi + 1), sub: (u.kind === "enrich" ? "Enrichment" : "Domain " + nDom) + " · " + GNAME[grade] + " · " + u.a + " to " + u.z,
         color: DOM_COL[u.dom] || "#F6C96A", dom: u.dom || "", start: start, rows: rows, end: end, lessons: ls, href: null, grade: grade,
         // the pacing these dates follow and the block's assessments at their own steps (index.html maStepDay / maBlockTests)

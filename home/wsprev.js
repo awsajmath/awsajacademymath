@@ -5,7 +5,7 @@
    Each sheet: a page thumbnail (the Google Drive thumbnail of the PDF, "PDF" when it cannot load), its title, the note on how
    it fits, its grade, the ACTIVITY / LOOSE FIT tags and its answer KEY. Hover a sheet: a big preview of its first page beside
    it ("Preview not available. Sign in to the school Google account to see it." when Drive will not show it). Click: the PDF
-   opens in Google Drive in a new tab. Three lists (practise this skill, prerequisite skills, related skills), each showing
+   opens in Google Drive in a new tab. Three lists (practice this skill, prerequisite skills, related skills), each showing
    the first few with "show all N".
    The look is in home/lessonlist.css (.ws-*). Styles taken from the Weekly Pacing's own inline styles.
    A sheet is {i: Drive file id, t: title, g: grade, k: answer key Drive id, n: note, c: code ("a" activity, "w" loose fit)}.
@@ -17,7 +17,7 @@
   const fileUrl = id => `https://drive.google.com/file/d/${id}/view`;
   const thumbUrl = (id, w) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
   const NOTE = 'Preview not available. Sign in to the school Google account to see it.';
-  const LISTS = [['c', 'PRACTISE THIS SKILL', '#2E7D32', 4], ['p', 'PREREQUISITE SKILLS', '#6A1B9A', 3], ['r', 'RELATED SKILLS', '#B26A00', 3]];
+  const LISTS = [['c', 'PRACTICE THIS SKILL', '#2E7D32', 4], ['p', 'PREREQUISITE SKILLS', '#6A1B9A', 3], ['r', 'RELATED SKILLS', '#B26A00', 3]];
   const idOf = u => (/\/d\/([^/?#]+)/.exec(String(u || '')) || [])[1] || '';
 
   function sheet(e, S) {
@@ -59,7 +59,7 @@
     const L0 = k => (((e || {})[k]) || []).map(x => sheet(x, S)).filter(Boolean);
     const L = k => { const a = L0(k), b = ((xt || {})[k] || []).filter(y => !a.some(x => x.t === y.t)); return a.concat(b); };
     const c = L('c'), p = L('p'), r = L('r');
-    let h = !c.length ? `<div class="ws-none">No worksheet practises this exact skill yet${r.length || p.length ? ', try the related or prerequisite sheets.' : '.'}</div>` : '';
+    let h = !c.length ? `<div class="ws-none">No worksheet practices this exact skill yet${r.length || p.length ? ', try the related or prerequisite sheets.' : '.'}</div>` : '';
     LISTS.forEach(([k, label, tone, start]) => {
       const xs = k === 'c' ? c : k === 'p' ? p : r;
       if (!xs.length) return;

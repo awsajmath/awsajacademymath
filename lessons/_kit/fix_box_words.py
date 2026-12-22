@@ -44,8 +44,9 @@ def wide(an, b):
         body, size = e, .62 if len(an) < 9 else .52
         width = max(1.2, round(len(an) * size * .62 + .5, 2))
     st = re.search(r'style="[^"]*"', b).group(0)
+    cls = 'kd ans' if '"kd ans"' in b else 'kd'                                # an answers slide shows its boxes at once
     return (f'<span class="jbox" data-an="{H.escape(an)}" {st}><span class="jd" style="width:calc(var(--js) * {width:.2f})">'
-            f'<span class="kd ans" style="font-size:calc(var(--js) * {size});white-space:nowrap">{body}</span></span></span>')
+            f'<span class="{cls}" style="font-size:calc(var(--js) * {size});white-space:nowrap">{body}</span></span></span>')
 
 
 def blank(an, b):
