@@ -273,6 +273,8 @@
     if (D.look === 'box') return boxScene(D, w, h);
     if (D.look === 'plates') return plateScene(D, w, h);
     if (D.look === 'frac') return fracScene(D, w, h);
+    if (D.look === 'pairs') return pairScene(D, w, h);
+    if (D.look === 'two') return listScene(D, w, h);
     const R = D.R, C = D.C, tiles = D.look === 'tiles', fs = clamp(Math.min(w / 22, h / 9), 19, 32), pad = 8, ax = D.ax === 'c';
     const sp = D.sp > 0 && D.sp < C ? D.sp : 0, sr = D.sr > 0 && D.sr < R ? D.sr : 0, gap = (sp || sr) && !D.join ? fs * 0.9 : 0;
     const L = D.rl ? chipW(D.rl.t, fs, D.rl.k) + 26 : 0, top = D.cl ? fs * 1.35 + 20 : 4;
@@ -378,6 +380,19 @@
     g += `<path data-m="lab" d="M${e1(x0 + 2)} ${e1(by + 5)} V${e1(by)} H${e1(x0 + aw - 2)} V${e1(by + 5)}" fill="none" stroke="#e07a1f" stroke-width="4"/>` + chip('la', x0 + aw / 2, by - 7 - fs * 0.67, an, fs, 'o');
     if (st >= 2) g += `<path data-m="lbb" d="M${e1(bx + 5)} ${e1(y0 + 2)} H${e1(bx)} V${e1(y0 + bh - 2)} H${e1(bx + 5)}" fill="none" stroke="#1e8a4c" stroke-width="4"/>` + chip('lb', bx - 8, y0 + bh / 2, `${D.bn}/${D.bd}`, fs, 'g', { a: 'end' });
     if (D.cap) g += chip('cap', w / 2, y0 + sq + 10 + fs * 0.67, D.cap.t, fs, D.cap.k);
+    return { svg: g, W: w, H: h };
+  }
+  // factor pairs: the pairs found so far in a column, and the last one as rows of dots
+  function pairScene(D, w, h) {
+    const n = Math.max(D.slots || 1, D.list.length), f = clamp(Math.min(w / 21, (h - 12) / (n * 1.6)), 15, 32), cw = Math.max(...D.list.map(x => chipW(x.t, f, x.k)), chipW('10 × 10', f, 'n')), lx = Math.min(w * 0.3, cw + 30), y0 = h / 2 - (n - 1) * f * 0.8;
+    const sub = ARR.scene({ look: 'dots', R: D.R, C: D.C, col: 'row', ex: D.ex, exl: D.exl }, w - lx - 12, h);
+    return { svg: D.list.map((x, i) => chip('li' + i, lx / 2 + 10, y0 + i * f * 1.6, x.t, f, x.k)).join('') + `<g transform="translate(${e1(lx + 8)} 0)">${sub.svg}</g>`, W: w, H: h };
+  }
+  // lists side by side: a number, then its factors in a row
+  function listScene(D, w, h) {
+    const R = D.rows, n = Math.max(2, R.length), mx = Math.max(6, ...R.map(r => r.F.length)), f = clamp(Math.min(h / (n * 2.1), w / (mx * 1.9 + 5)), 16, 34), lh = Math.min(h / n, f * 2.6), y0 = h / 2 - (n - 1) * lh / 2, lw = Math.max(...R.map(r => chipW(String(r.n), f * 1.1, 'y'))), gp = f * 0.42;
+    const tw = Math.max(...R.map(r => r.F.reduce((a, x) => a + chipW(x.t, f, x.k) + gp, 0)), f * 8), x0 = Math.max(6, (w - lw - 30 - tw) / 2); let g = '';
+    R.forEach((r, i) => { const y = y0 + i * lh; g += chip('n' + i, x0 + lw / 2, y, String(r.n), f * 1.1, 'y'); let x = x0 + lw + 30; r.F.forEach((q, j) => { g += chip(`f${i}_${j}.`, x, y, q.t, f, q.k, { a: 'start' }); x += chipW(q.t, f, q.k) + gp; }); });
     return { svg: g, W: w, H: h };
   }
   // draw the step's picture in a tool's box; true when it did (the tool's own drawing is for Try it)
