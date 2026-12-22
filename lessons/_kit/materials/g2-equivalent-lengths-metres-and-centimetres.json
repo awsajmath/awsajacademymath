@@ -5,6 +5,8 @@
  "class_size": 10,
  "manipulatives": [
   "base10_flats",
+  "base10_rods",
+  "base10_units",
   "number_line",
   "part_whole_mat",
   "paper_to_fold",
@@ -12,8 +14,6 @@
   "string",
   "grid_paper",
   "counters",
-  "base10_rods",
-  "base10_units",
   "ten_frames",
   "ruler"
  ],
@@ -31,11 +31,45 @@
    "example": "Put out 4 hundred flats.",
    "sources": [
     "Warm-up 4",
-    "Check 6",
     "Check 7",
+    "I Do (slide 10)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 380 with flats and rods.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
     "I Do (slide 10)",
     "Exit 2",
     "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 316: 3 flats, 1 rod and 6 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "I Do (slide 10)",
+    "Exit 2"
    ]
   },
   {
@@ -94,7 +128,7 @@
    "type": "real",
    "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "lesson",
-   "example": "Lay 9 meter sticks (or 100 cm strips) end to end.",
+   "example": "Lay 9 meter sticks end to end.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -117,7 +151,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut off 120 cm of string.",
+   "example": "Cut a string as long as 3 meter sticks for the rope.",
    "sources": [
     "You Do (slide 24)"
    ]
@@ -150,38 +184,6 @@
    "example": "Put 12 counters in 2 ten frames.",
    "sources": [
     "Warm-up 1"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 45: 4 rods, 5 cubes.",
-   "sources": [
-    "Warm-up 3",
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 45: 4 rods, 5 cubes.",
-   "sources": [
-    "Warm-up 3",
-    "Check 6"
    ]
   },
   {

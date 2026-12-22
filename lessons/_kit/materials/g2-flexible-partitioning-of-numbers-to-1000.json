@@ -8,7 +8,6 @@
   "base10_rods",
   "base10_units",
   "cubes",
-  "pv_chart",
   "counters",
   "straws",
   "ten_frames",
@@ -18,37 +17,37 @@
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 454. Exchange 1 flat for 10 rods: 3 flats, 15 rods, 4 cubes.",
+   "example": "Build 538: 5 flats, 3 rods, 8 cubes.",
    "sources": [
+    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 9 more"
+    "... 14 more"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "25 rods per student (275 for the class with the teacher set)",
+   "amount": "20 rods per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 25,
-   "class_total": 275,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange 2 flats for 20 rods: 1 flat, 24 rods, 5 cubes.",
+   "example": "Exchange 2 of the flats for 20 rods.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -71,7 +70,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange 1 rod for 10 cubes: 4 flats, 1 rod, 17 cubes.",
+   "example": "Count: 2 flats, 1 rod, 16 cubes is still 226.",
    "sources": [
     "Warm-up 4",
     "Check 6",
@@ -81,7 +80,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "... 15 more"
    ]
   },
   {
@@ -94,32 +93,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "18 cubes is only 18.",
+   "example": "Put out 18 cubes for 18 ones.",
    "sources": [
+    "Check 7",
+    "You Do (slide 22)",
     "You Do (slide 24)"
-   ]
-  },
-  {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build the number with base 10 on a place value chart.",
-   "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "2 · ★",
-    "Exit 1",
-    "... 1 more"
    ]
   },
   {
@@ -132,7 +110,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 9 and 5 counters in 2 ten frames. Move 1 over: 10 and 4.",
+   "example": "Put 9 counters in a ten frame.",
    "sources": [
     "Warm-up 1"
    ]
@@ -147,7 +125,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Make it with 6 straws.",
+   "example": "Lay 6 straws to make a hexagon.",
    "sources": [
     "Warm-up 2",
     "Support line (Student sheet note)"
@@ -156,14 +134,14 @@
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 9 and 5 counters in 2 ten frames. Move 1 over: 10 and 4.",
+   "example": "Put 9 counters in a ten frame.",
    "sources": [
     "Warm-up 1"
    ]
@@ -178,7 +156,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Use play coins. Count on: 10, 20, 25, 26, 27.",
+   "example": "Put out play coins: 10, 10, 5, 1 and 1 dh.",
    "sources": [
     "Warm-up 3"
    ]

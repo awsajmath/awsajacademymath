@@ -1,417 +1,598 @@
 # divide-fractions: problem list for L5 (Write it pass)
 
-53 problems in 5 lessons (by grade: G5 53). Template: lessons/player/cpa_types.js, divide-fractions. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+54 problems in 5 lessons (by grade: G5 54). Template: lessons/player/cpa_types.js, divide-fractions. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+
+STATUS: audit fixes done. Every step has a picture. Colors as in the fraction tools: orange = what is shared, green = 1 share, blue is not used. 54 problems (was 53). New claim: g5-fractions-as-division exit-0.
+
+## For the L5 writer
+- The share is green now, not gold. Change "gold" in Write it lines to "green".
+- Say "hops" on the number line, as on the card.
+- Story problems start with "Read the story two times." and "Circle ... and ..."; the division is said after the drawing.
+- Last step: "So write the fraction." / "So write the number of cups." The working is before it.
+- g5-fractions-as-division exit-0 needs a Write it entry.
+
+## Write it (L5, 22 Dec)
+- 54 of 54 problems have a Write it entry (1 new: g5-fractions-as-division exit-0).
+- How many: the last working step stops at 2 × 3. Checks say "that number × 1/4".
+- Sharing: the steps say how to count the parts in 1 share and in the whole. The fraction is only in the So line.
+- Number lines say "hops". The words are "shaded parts", as on the cards, and no share color is named.
+- Whole and mixed shares: the steps say how many are shared and how many are left, not the share.
+- 2-part problems: a drawing line and a counting line for each part, then one So line.
+
+## Card faults (lesson data, for Tim)
+- g5-divide-a-fraction-by-an-integer youdo-7: the card's Make it and See it text belongs to another problem.
+- g5-divide-any-fraction-by-an-integer wedo-3: "shares it equally with 4 children" should be "among 4 children" (with 4 children can mean 5 people).
 
 
 ## g5-divide-a-fraction-by-an-integer
 - **pre-1** (quick): Share 6 sevenths between 2. How many sevenths each?
-  - S: Share the 6 shaded sevenths into 2 equal groups. The parts stay sevenths: the denominator stays 7.
+  - S: Share the 6 orange sevenths into 2 equal groups. The parts stay sevenths: the denominator stays 7.
 - **ido-0** (full): Share 6/7 between 2. Look at the bar. 6/7 ÷ 2 = /
-  - M: Take 6 seventh pieces from a fraction strip set. Each piece is 1/7.
-  - M: Deal the pieces into 2 equal piles, 1 at a time.
-  - M: Count the pieces in 1 pile. They are still sevenths.
-  - S: Draw a bar split into 7 equal parts. Shade 6 parts: that is 6/7.
-  - S: Share the 6 shaded parts into 2 equal groups. Ring each group.
-  - S: 1 group is 1 share. The parts are still sevenths, so the denominator stays 7.
-  - S: So write the parts in 1 group over 7.
+  - M: Mark a paper strip in 7 equal parts. Cut out 6 parts. Each part is 1/7.
+  - M: Deal the parts into 2 equal piles, 1 at a time.
+  - M: Count the parts in 1 pile. They are still sevenths.
+  - S: Draw a bar with 7 equal parts. Color 6 parts orange: that is 6/7.
+  - S: Share the 6 orange parts into 2 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its parts.
+  - S: The parts are still sevenths: the denominator stays 7.
+  - S: So write the fraction.
 - **ido-1** (full): 1 ninth will not share into 3. Split every part into 3. 1/9 ÷ 3 = /
-  - M: Fold a paper strip into 9 equal parts. Shade 1 part.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 9 equal parts. Shade 1 part: that is 1/9.
-  - S: 1 ninth will not share into 3. Split every part into 3 with dashed lines. Now the whole has 9 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Mark a paper strip in 9 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of the orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 9 equal parts. Color 1 part orange: that is 1/9.
+  - S: 1 ninth will not share into 3. Split every part into 3.
+  - S: Color 1 small part of the orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 9 × 3.
+  - S: So write the fraction.
 - **wedo-0** (full): Share the shaded parts between 3. 9/10 ÷ 3 = /
   - M: Take 9 tenth pieces from a fraction strip set. Each piece is 1/10.
   - M: Deal the pieces into 3 equal piles, 1 at a time.
   - M: Count the pieces in 1 pile. They are still tenths.
-  - S: Draw a bar split into 10 equal parts. Shade 9 parts: that is 9/10.
-  - S: Share the 9 shaded parts into 3 equal groups. Ring each group.
-  - S: 1 group is 1 share. The parts are still tenths, so the denominator stays 10.
-  - S: So write the parts in 1 group over 10.
+  - S: Draw a bar with 10 equal parts. Color 9 parts orange: that is 9/10.
+  - S: Share the 9 orange parts into 3 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its parts.
+  - S: The parts are still tenths: the denominator stays 10.
+  - S: So write the fraction.
 - **wedo-2** (line): Split every part into 2. 1/4 ÷ 2 = /
-  - M: Fold a paper strip into 4 equal parts. Shade 1 part.
-  - M: Fold it again so every part is split into 2. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 4 equal parts. Shade 1 part: that is 1/4.
-  - S: 1 fourth will not share into 2. Split every part into 2 with dashed lines. Now the whole has 4 × 2 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Fold a paper strip into 4 equal parts. Color 1 part orange.
+  - M: Fold it in half again to split every part into 2. Open the strip.
+  - M: Color 1 small part of the orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 4 equal parts. Color 1 part orange: that is 1/4.
+  - S: 1 fourth will not share into 2. Split every part into 2.
+  - S: Color 1 small part of the orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 4 × 2.
+  - S: So write the fraction.
 - **youdo-0** (line): ★ Share the shaded parts between 2. 4/5 ÷ 2 = /
   - M: Take 4 fifth pieces from a fraction strip set. Each piece is 1/5.
   - M: Deal the pieces into 2 equal piles, 1 at a time.
   - M: Count the pieces in 1 pile. They are still fifths.
-  - S: Draw a bar split into 5 equal parts. Shade 4 parts: that is 4/5.
-  - S: Share the 4 shaded parts into 2 equal groups. Ring each group.
-  - S: 1 group is 1 share. The parts are still fifths, so the denominator stays 5.
-  - S: So write the parts in 1 group over 5.
+  - S: Draw a bar with 5 equal parts. Color 4 parts orange: that is 4/5.
+  - S: Share the 4 orange parts into 2 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its parts.
+  - S: The parts are still fifths: the denominator stays 5.
+  - S: So write the fraction.
 - **youdo-3** (line): ★★ Split every part. Find the answers. 1/5 ÷ 2 = / 1/9 ÷ 3 = /
-  - M: 1/5 ÷ 2: fold a paper strip into 5 parts and shade 1. Fold every part into 2. Color 1 small part in each shaded part.
-  - M: 1/9 ÷ 3: fold a paper strip into 9 parts and shade 1. Fold every part into 3. Color 1 small part in each shaded part.
-  - S: 1/5 ÷ 2: shade 1 of 5 equal parts. Split every part into 2. 1 share is 1 small part from each shaded part.
-  - S: 1/9 ÷ 3: shade 1 of 9 equal parts. Split every part into 3. 1 share is 1 small part from each shaded part.
-  - S: So write each answer: the parts in 1 share over all the parts of that size in the whole.
+  - M: 1/5 ÷ 2: mark a paper strip in 5 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 2. Color 1 small part of the orange part green.
+  - M: 1/9 ÷ 3: mark a paper strip in 9 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 3. Color 1 small part of the orange part green.
+  - S: 1/5 ÷ 2: draw a bar with 5 equal parts. Color 1 orange.
+  - S: Split every part into 2. Color 1 small part of the orange part green: 1 share.
+  - S: 1/9 ÷ 3: draw a bar with 9 equal parts. Color 1 orange.
+  - S: Split every part into 3. Color 1 small part of the orange part green: 1 share.
+  - S: For each one, count the green parts. Then count all the parts of that size in the whole.
+  - S: So write both fractions.
 - **exit-0** (pill): Find the answer. 6/7 ÷ 3 = /
-  - M: Take 6 seventh pieces from a fraction strip set. Each piece is 1/7.
-  - M: Deal the pieces into 3 equal piles, 1 at a time.
-  - M: Count the pieces in 1 pile. They are still sevenths.
-  - S: Draw a bar split into 7 equal parts. Shade 6 parts: that is 6/7.
-  - S: Share the 6 shaded parts into 3 equal groups. Ring each group.
-  - S: 1 group is 1 share. The parts are still sevenths, so the denominator stays 7.
-  - S: So write the parts in 1 group over 7.
+  - M: Mark a paper strip in 7 equal parts. Cut out 6 parts. Each part is 1/7.
+  - M: Deal the parts into 3 equal piles, 1 at a time.
+  - M: Count the parts in 1 pile. They are still sevenths.
+  - S: Draw a bar with 7 equal parts. Color 6 parts orange: that is 6/7.
+  - S: Share the 6 orange parts into 3 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its parts.
+  - S: The parts are still sevenths: the denominator stays 7.
+  - S: So write the fraction.
 - **exit-1** (pill): Find the answer. 1/9 ÷ 3 = /
-  - M: Fold a paper strip into 9 equal parts. Shade 1 part.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 9 equal parts. Shade 1 part: that is 1/9.
-  - S: 1 ninth will not share into 3. Split every part into 3 with dashed lines. Now the whole has 9 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Mark a paper strip in 9 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of the orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 9 equal parts. Color 1 part orange: that is 1/9.
+  - S: 1 ninth will not share into 3. Split every part into 3.
+  - S: Color 1 small part of the orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 9 × 3.
+  - S: So write the fraction.
 - **youdo-1** (line): ★ Find the answer. 6/11 ÷ 3 = /
-  - M: Take 6 eleventh pieces from a fraction strip set. Each piece is 1/11.
-  - M: Deal the pieces into 3 equal piles, 1 at a time.
-  - M: Count the pieces in 1 pile. They are still elevenths.
-  - S: Draw a bar split into 11 equal parts. Shade 6 parts: that is 6/11.
-  - S: Share the 6 shaded parts into 3 equal groups. Ring each group.
-  - S: 1 group is 1 share. The parts are still elevenths, so the denominator stays 11.
-  - S: So write the parts in 1 group over 11.
+  - M: Mark a paper strip in 11 equal parts. Cut out 6 parts. Each part is 1/11.
+  - M: Deal the parts into 3 equal piles, 1 at a time.
+  - M: Count the parts in 1 pile. They are still elevenths.
+  - S: Draw a bar with 11 equal parts. Color 6 parts orange: that is 6/11.
+  - S: Share the 6 orange parts into 3 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its parts.
+  - S: The parts are still elevenths: the denominator stays 11.
+  - S: So write the fraction.
 - **youdo-2** (line): ★ Find the answers. 12/13 ÷ 4 = / 10/17 ÷ 5 = /
-  - M: 12/13 ÷ 4: deal 12 thirteenth pieces into 4 equal piles. Count 1 pile.
-  - M: 10/17 ÷ 5: deal 10 seventeenth pieces into 5 equal piles. Count 1 pile.
-  - S: 12/13 ÷ 4: shade 12 of 13 equal parts. Share the shaded parts into 4 equal groups. The parts stay thirteenths.
-  - S: 10/17 ÷ 5: shade 10 of 17 equal parts. Share the shaded parts into 5 equal groups. The parts stay seventeenths.
-  - S: So write each answer: the parts in 1 share over all the parts of that size in the whole.
+  - M: 12/13 ÷ 4: mark a paper strip in 13 equal parts. Cut out 12 parts.
+  - M: Deal them into 4 equal piles. Count 1 pile.
+  - M: 10/17 ÷ 5: mark a paper strip in 17 equal parts. Cut out 10 parts.
+  - M: Deal them into 5 equal piles. Count 1 pile.
+  - S: 12/13 ÷ 4: draw a bar with 13 equal parts. Color 12 orange.
+  - S: Share the 12 orange parts into 4 equal groups. Color 1 group green: 1 share.
+  - S: 10/17 ÷ 5: draw a bar with 17 equal parts. Color 10 orange.
+  - S: Share the 10 orange parts into 5 equal groups. Color 1 group green: 1 share.
+  - S: For each one, count the green parts. The denominator stays the same.
+  - S: So write both fractions.
 - **youdo-7** (line): ★★★ Ali has 5/9 of a pizza. He cuts it into 3 equal pieces. What fraction of the whole pizza is each piece? / of the pizza
-  - M: Fold a paper strip into 9 equal parts. Shade 5 parts.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Ali cuts 5/9 of a pizza into 3 equal pieces: 5/9 ÷ 3. Draw a bar split into 9 equal parts. Shade 5 parts: that is 5/9.
-  - S: 5 parts will not share into 3 equal groups. Split every part into 3 with dashed lines. Now the whole has 9 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole. That is the fraction of the whole pizza in each piece.
+  - M: Mark a paper strip in 9 equal parts. Color 5 parts orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Read the story two times.
+  - S: Circle 5/9 and 3.
+  - S: Draw a bar with 9 equal parts. Color 5 parts orange: that is 5/9.
+  - S: Share it into 3 equal pieces. That is 5/9 ÷ 3.
+  - S: 5 parts will not share into 3 equal groups. Split every part into 3.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 9 × 3.
+  - S: So write the fraction.
 
 ## g5-divide-a-whole-number-by-a-unit-fraction
 - **ido-0** (full): Find how many thirds are in 2. 2 ÷ 1/3 =
   - M: Take 2 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 3 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/3.
-  - S: 2 ÷ 1/3 asks: how many thirds are in 2? Draw 2 bars. Each bar is 1 whole.
+  - M: Fold each strip in 3 equal parts.
+  - M: Cut the parts out. Each piece is 1/3. Count all the pieces.
+  - S: Draw 2 bars. Each bar is 1 whole.
   - S: Split each bar into 3 equal parts. Each part is 1/3.
+  - S: How many thirds are in 2? That is 2 ÷ 1/3.
   - S: Each bar has 3 thirds. There are 2 bars: work out 2 × 3.
   - S: So write the number of thirds.
 - **ido-1** (full): Find how many fourths are in 3. Then check. 3 ÷ 1/4 = × 1/4 = 3
   - M: Take 3 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 4 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/4. Then put the pieces back: they make 3 whole strips.
-  - S: 3 ÷ 1/4 asks: how many fourths are in 3? Draw 3 bars. Each bar is 1 whole.
+  - M: Fold each strip in 4 equal parts.
+  - M: Cut the parts out. Each piece is 1/4. Count all the pieces.
+  - M: Check: put the pieces back. They make 3 whole strips.
+  - S: Draw 3 bars. Each bar is 1 whole.
   - S: Split each bar into 4 equal parts. Each part is 1/4.
+  - S: How many fourths are in 3? That is 3 ÷ 1/4.
   - S: Each bar has 4 fourths. There are 3 bars: work out 3 × 4.
-  - S: So write the number of fourths. Check: that number × 1/4 makes 3 again.
+  - S: Check with ×: that number × 1/4 makes 3 wholes.
+  - S: So write the number of fourths.
 - **ido-2** (full): Count the hops of 1/5 from 0 to 2. 2 ÷ 1/5 =
   - M: Take 2 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 5 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/5.
-  - S: Draw a number line from 0 to 2. Split each whole into 5 equal parts. Each part is 1/5.
-  - S: Hop 1/5 at a time, from 0 to 2.
+  - M: Mark each strip in 5 equal parts. Each part is 1 hop of 1/5.
+  - M: Cut the parts out. Each piece is 1/5. Count all the pieces.
+  - S: Draw a number line from 0 to 2. Split each whole into 5 equal parts.
+  - S: Each part is 1/5. Hop 1/5 from 0.
+  - S: Keep hopping 1/5 until you reach 2.
   - S: Each whole has 5 hops. There are 2 wholes: work out 2 × 5.
-  - S: So write the number of hops. That is how many 1/5 are in 2.
+  - S: So write the number of hops.
 - **wedo-0** (full): Find how many halves are in 4. 4 ÷ 1/2 =
   - M: Take 4 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 2 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/2.
-  - S: 4 ÷ 1/2 asks: how many halves are in 4? Draw 4 bars. Each bar is 1 whole.
+  - M: Fold each strip in 2 equal parts.
+  - M: Cut the parts out. Each piece is 1/2. Count all the pieces.
+  - S: Draw 4 bars. Each bar is 1 whole.
   - S: Split each bar into 2 equal parts. Each part is 1/2.
+  - S: How many halves are in 4? That is 4 ÷ 1/2.
   - S: Each bar has 2 halves. There are 4 bars: work out 4 × 2.
   - S: So write the number of halves.
 - **wedo-1** (line): Find how many thirds are in 3. 3 ÷ 1/3 =
   - M: Take 3 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 3 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/3.
-  - S: 3 ÷ 1/3 asks: how many thirds are in 3? Draw 3 bars. Each bar is 1 whole.
+  - M: Fold each strip in 3 equal parts.
+  - M: Cut the parts out. Each piece is 1/3. Count all the pieces.
+  - S: Draw 3 bars. Each bar is 1 whole.
   - S: Split each bar into 3 equal parts. Each part is 1/3.
+  - S: How many thirds are in 3? That is 3 ÷ 1/3.
   - S: Each bar has 3 thirds. There are 3 bars: work out 3 × 3.
   - S: So write the number of thirds.
 - **wedo-2** (line): There are 2 cups of rice. Each person eats 1/4 cup. Find the number of people. people
   - M: Take 2 paper strips: 1 strip for each cup.
-  - M: Fold each strip into 4 equal parts. Cut along the folds.
-  - M: Each piece is 1 person. Count all the pieces.
-  - S: 2 cups of rice, 1/4 cup for each person: 2 ÷ 1/4. Draw 2 bars. Each bar is 1 cup.
-  - S: Split each bar into 4 equal parts. Each part is 1/4. Each part is 1 person.
+  - M: Fold each strip in 4 equal parts.
+  - M: Cut the parts out. Each piece is 1/4 cup: 1 person. Count all the pieces.
+  - S: Read the story two times.
+  - S: Circle 2 and 1/4.
+  - S: Draw 2 bars: 1 bar for each cup.
+  - S: Split each bar into 4 equal parts. Each part is 1/4 cup: 1 person.
+  - S: How many fourths are in 2? That is 2 ÷ 1/4.
   - S: Each bar has 4 fourths. There are 2 bars: work out 2 × 4.
-  - S: So count all the parts. Write the number of people.
+  - S: So write the number of people.
 - **wedo-3** (line): Complete. Then check. 5 ÷ 1/2 = × 1/2 = 5
   - M: Take 5 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 2 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/2. Then put the pieces back: they make 5 whole strips.
-  - S: 5 ÷ 1/2 asks: how many halves are in 5? Draw 5 bars. Each bar is 1 whole.
+  - M: Fold each strip in 2 equal parts.
+  - M: Cut the parts out. Each piece is 1/2. Count all the pieces.
+  - M: Check: put the pieces back. They make 5 whole strips.
+  - S: Draw 5 bars. Each bar is 1 whole.
   - S: Split each bar into 2 equal parts. Each part is 1/2.
+  - S: How many halves are in 5? That is 5 ÷ 1/2.
   - S: Each bar has 2 halves. There are 5 bars: work out 5 × 2.
-  - S: So write the number of halves. Check: that number × 1/2 makes 5 again.
+  - S: Check with ×: that number × 1/2 makes 5 wholes.
+  - S: So write the number of halves.
 - **youdo-0** (line): ★ Find how many fifths are in 1. 1 ÷ 1/5 =
   - M: Take 1 paper strip. It is 1 whole.
-  - M: Fold the strip into 5 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/5.
-  - S: 1 ÷ 1/5 asks: how many fifths are in 1? Draw 1 bar. It is 1 whole.
+  - M: Mark the strip in 5 equal parts.
+  - M: Cut the parts out. Each piece is 1/5. Count all the pieces.
+  - S: Draw 1 bar. It is 1 whole.
   - S: Split the bar into 5 equal parts. Each part is 1/5.
+  - S: How many fifths are in 1? That is 1 ÷ 1/5.
   - S: So write the number of fifths.
 - **youdo-1** (line): ★ Find how many fourths are in 2. 2 ÷ 1/4 =
   - M: Take 2 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 4 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/4.
-  - S: 2 ÷ 1/4 asks: how many fourths are in 2? Draw 2 bars. Each bar is 1 whole.
+  - M: Fold each strip in 4 equal parts.
+  - M: Cut the parts out. Each piece is 1/4. Count all the pieces.
+  - S: Draw 2 bars. Each bar is 1 whole.
   - S: Split each bar into 4 equal parts. Each part is 1/4.
+  - S: How many fourths are in 2? That is 2 ÷ 1/4.
   - S: Each bar has 4 fourths. There are 2 bars: work out 2 × 4.
   - S: So write the number of fourths.
 - **youdo-3** (line): ★★ Count the hops of 1/3 from 0 to 4. 4 ÷ 1/3 =
   - M: Take 4 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 3 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/3.
-  - S: Draw a number line from 0 to 4. Split each whole into 3 equal parts. Each part is 1/3.
-  - S: Hop 1/3 at a time, from 0 to 4.
+  - M: Fold each strip in 3 equal parts. Each part is 1 hop of 1/3.
+  - M: Cut the parts out. Each piece is 1/3. Count all the pieces.
+  - S: Draw a number line from 0 to 4. Split each whole into 3 equal parts.
+  - S: Each part is 1/3. Hop 1/3 from 0.
+  - S: Keep hopping 1/3 until you reach 4.
   - S: Each whole has 3 hops. There are 4 wholes: work out 4 × 3.
-  - S: So write the number of hops. That is how many 1/3 are in 4.
+  - S: So write the number of hops.
 - **youdo-6** (line): ★★★ Lina has 4 liters of juice. Each cup holds 1/6 liter. Find the number of cups. cups
   - M: Take 4 paper strips: 1 strip for each liter.
-  - M: Fold each strip into 6 equal parts. Cut along the folds.
-  - M: Each piece is 1 cup. Count all the pieces.
-  - S: Lina has 4 liters of juice. Each cup is 1/6 liter: 4 ÷ 1/6. Draw 4 bars. Each bar is 1 liter.
-  - S: Split each bar into 6 equal parts. Each part is 1/6. Each part is 1 cup.
+  - M: Fold each strip in 6 equal parts.
+  - M: Cut the parts out. Each piece is 1/6 liter: 1 cup. Count all the pieces.
+  - S: Read the story two times.
+  - S: Circle 4 and 1/6.
+  - S: Draw 4 bars: 1 bar for each liter.
+  - S: Split each bar into 6 equal parts. Each part is 1/6 liter: 1 cup.
+  - S: How many sixths are in 4? That is 4 ÷ 1/6.
   - S: Each bar has 6 sixths. There are 4 bars: work out 4 × 6.
-  - S: So count all the parts. Write the number of cups.
+  - S: So write the number of cups.
 - **exit-0** (pill): Find how many fifths are in 3. 3 ÷ 1/5 =
   - M: Take 3 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 5 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/5.
-  - S: 3 ÷ 1/5 asks: how many fifths are in 3? Draw 3 bars. Each bar is 1 whole.
+  - M: Mark each strip in 5 equal parts.
+  - M: Cut the parts out. Each piece is 1/5. Count all the pieces.
+  - S: Draw 3 bars. Each bar is 1 whole.
   - S: Split each bar into 5 equal parts. Each part is 1/5.
+  - S: How many fifths are in 3? That is 3 ÷ 1/5.
   - S: Each bar has 5 fifths. There are 3 bars: work out 3 × 5.
   - S: So write the number of fifths.
 - **exit-1** (pill): Omar has 4 m of rope. Each piece is 1/3 m long. Find the number of pieces. pieces
   - M: Take 4 paper strips: 1 strip for each meter.
-  - M: Fold each strip into 3 equal parts. Cut along the folds.
-  - M: Count all the pieces.
-  - S: Omar has 4 m of rope. Each piece is 1/3 m: 4 ÷ 1/3. Draw 4 bars. Each bar is 1 meter.
-  - S: Split each bar into 3 equal parts. Each part is 1/3.
+  - M: Fold each strip in 3 equal parts.
+  - M: Cut the parts out. Each piece is 1/3 meter. Count all the pieces.
+  - S: Read the story two times.
+  - S: Circle 4 and 1/3.
+  - S: Draw 4 bars: 1 bar for each meter.
+  - S: Split each bar into 3 equal parts. Each part is 1/3 meter: 1 piece.
+  - S: How many thirds are in 4? That is 4 ÷ 1/3.
   - S: Each bar has 3 thirds. There are 4 bars: work out 4 × 3.
-  - S: So count all the parts. Write the number of pieces.
+  - S: So write the number of pieces.
 - **youdo-2** (line): ★ Find how many halves are in 3. 3 ÷ 1/2 =
   - M: Take 3 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 2 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/2.
-  - S: 3 ÷ 1/2 asks: how many halves are in 3? Draw 3 bars. Each bar is 1 whole.
+  - M: Fold each strip in 2 equal parts.
+  - M: Cut the parts out. Each piece is 1/2. Count all the pieces.
+  - S: Draw 3 bars. Each bar is 1 whole.
   - S: Split each bar into 2 equal parts. Each part is 1/2.
+  - S: How many halves are in 3? That is 3 ÷ 1/2.
   - S: Each bar has 2 halves. There are 3 bars: work out 3 × 2.
   - S: So write the number of halves.
 - **youdo-4** (line): ★★ Complete. 6 ÷ 1/2 =
   - M: Take 6 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 2 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/2.
-  - S: 6 ÷ 1/2 asks: how many halves are in 6? Draw 6 bars. Each bar is 1 whole.
+  - M: Fold each strip in 2 equal parts.
+  - M: Cut the parts out. Each piece is 1/2. Count all the pieces.
+  - S: Draw 6 bars. Each bar is 1 whole.
   - S: Split each bar into 2 equal parts. Each part is 1/2.
+  - S: How many halves are in 6? That is 6 ÷ 1/2.
   - S: Each bar has 2 halves. There are 6 bars: work out 6 × 2.
   - S: So write the number of halves.
 - **youdo-5** (line): ★★ A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces. pieces
   - M: Take 3 paper strips: 1 strip for each meter.
-  - M: Fold each strip into 5 equal parts. Cut along the folds.
-  - M: Count all the pieces.
-  - S: The ribbon is 3 m. Each piece is 1/5 m: 3 ÷ 1/5. Draw 3 bars. Each bar is 1 meter.
-  - S: Split each bar into 5 equal parts. Each part is 1/5.
+  - M: Mark each strip in 5 equal parts.
+  - M: Cut the parts out. Each piece is 1/5 meter. Count all the pieces.
+  - S: Read the story two times.
+  - S: Circle 3 and 1/5.
+  - S: Draw 3 bars: 1 bar for each meter.
+  - S: Split each bar into 5 equal parts. Each part is 1/5 meter: 1 piece.
+  - S: How many fifths are in 3? That is 3 ÷ 1/5.
   - S: Each bar has 5 fifths. There are 3 bars: work out 3 × 5.
-  - S: So count all the parts. Write the number of pieces.
+  - S: So write the number of pieces.
 - **youdo-8** (line): ★★ Count the hops of 1/8 from 0 to 2. 2 ÷ 1/8 =
   - M: Take 2 paper strips. Each strip is 1 whole.
-  - M: Fold each strip into 8 equal parts. Cut along the folds.
-  - M: Count all the pieces. Each piece is 1/8.
-  - S: Draw a number line from 0 to 2. Split each whole into 8 equal parts. Each part is 1/8.
-  - S: Hop 1/8 at a time, from 0 to 2.
+  - M: Fold each strip in 8 equal parts. Each part is 1 hop of 1/8.
+  - M: Cut the parts out. Each piece is 1/8. Count all the pieces.
+  - S: Draw a number line from 0 to 2. Split each whole into 8 equal parts.
+  - S: Each part is 1/8. Hop 1/8 from 0.
+  - S: Keep hopping 1/8 until you reach 2.
   - S: Each whole has 8 hops. There are 2 wholes: work out 2 × 8.
-  - S: So write the number of hops. That is how many 1/8 are in 2.
+  - S: So write the number of hops.
 - **youdo-9** (line): ★★★ There are 6 cups of rice. Each bowl gets 1/3 cup. Find the number of bowls. bowls
   - M: Take 6 paper strips: 1 strip for each cup.
-  - M: Fold each strip into 3 equal parts. Cut along the folds.
-  - M: Each piece is 1 bowl. Count all the pieces.
-  - S: 6 cups of rice, 1/3 cup for each bowl: 6 ÷ 1/3. Draw 6 bars. Each bar is 1 cup.
-  - S: Split each bar into 3 equal parts. Each part is 1/3. Each part is 1 bowl.
+  - M: Fold each strip in 3 equal parts.
+  - M: Cut the parts out. Each piece is 1/3 cup: 1 bowl. Count all the pieces.
+  - S: Read the story two times.
+  - S: Circle 6 and 1/3.
+  - S: Draw 6 bars: 1 bar for each cup.
+  - S: Split each bar into 3 equal parts. Each part is 1/3 cup: 1 bowl.
+  - S: How many thirds are in 6? That is 6 ÷ 1/3.
   - S: Each bar has 3 thirds. There are 6 bars: work out 6 × 3.
-  - S: So count all the parts. Write the number of bowls.
+  - S: So write the number of bowls.
 
 ## g5-divide-any-fraction-by-an-integer
 - **pre-0** (quick): 8/9 ÷ 4 =
-  - S: Share the 8 shaded ninths into 4 equal groups. The parts stay ninths: the denominator stays 9.
+  - S: Share the 8 orange ninths into 4 equal groups. The parts stay ninths: the denominator stays 9.
 - **ido-0** (full): 1 fourth (quarter) will not share into 2. Split every part into 2. 1/4 ÷ 2 = /
-  - M: Fold a paper strip into 4 equal parts. Shade 1 part.
-  - M: Fold it again so every part is split into 2. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 4 equal parts. Shade 1 part: that is 1/4.
-  - S: 1 fourth will not share into 2. Split every part into 2 with dashed lines. Now the whole has 4 × 2 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Fold a paper strip into 4 equal parts. Color 1 part orange.
+  - M: Fold it in half again to split every part into 2. Open the strip.
+  - M: Color 1 small part of the orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 4 equal parts. Color 1 part orange: that is 1/4.
+  - S: 1 fourth will not share into 2. Split every part into 2.
+  - S: Color 1 small part of the orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 4 × 2.
+  - S: So write the fraction.
 - **ido-1** (full): Split every fifth into 2. Find 3/5 ÷ 2. 3/5 ÷ 2 = /
-  - M: Fold a paper strip into 5 equal parts. Shade 3 parts.
-  - M: Fold it again so every part is split into 2. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 5 equal parts. Shade 3 parts: that is 3/5.
-  - S: 3 parts will not share into 2 equal groups. Split every part into 2 with dashed lines. Now the whole has 5 × 2 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Mark a paper strip in 5 equal parts. Color 3 parts orange.
+  - M: Draw lines to split every part into 2.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 5 equal parts. Color 3 parts orange: that is 3/5.
+  - S: 3 parts will not share into 2 equal groups. Split every part into 2.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 5 × 2.
+  - S: So write the fraction.
 - **ido-2** (full): Make an equivalent fraction first. Then divide. 2/3 = / 8/12 ÷ 4 = / 2/3 ÷ 4 = /
-  - M: Fold a paper strip into 3 equal parts. Shade 2.
-  - M: Fold every part again into 4. Count the shaded small parts and all the small parts.
-  - M: Share the shaded small parts into 4 equal piles. Count 1 pile.
-  - S: Draw a bar split into 3 equal parts. Shade 2: that is 2/3.
-  - S: 2 parts will not share into 4 equal groups. Split every part into 4. Now the whole has 3 × 4 small parts. Count the shaded small parts: it is 2/3 written another way.
-  - S: Share the shaded small parts into 4 equal groups. Ring each group.
-  - S: So write 2/3 in small parts. Then write the small parts in 1 group over all the small parts. 8/12 ÷ 4 and 2/3 ÷ 4 are the same.
+  - M: Fold a paper strip into 3 equal parts. Color 2 parts orange.
+  - M: Draw lines to split every part into 4. Count the orange small parts and all the small parts.
+  - M: Share the orange small parts into 4 equal groups.
+  - M: Count the small parts in 1 group.
+  - S: Draw a bar with 3 equal parts. Color 2 parts orange: that is 2/3.
+  - S: 2 parts will not share into 4 equal groups. Split every part into 4.
+  - S: Count the orange small parts. Then count all the small parts. That is 2/3 in small parts.
+  - S: Share the orange small parts into 4 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its small parts.
+  - S: 8/12 and 2/3 are the same amount. Both divisions have the same answer.
+  - S: So write the 3 fractions.
 - **wedo-0** (full): Split every part into 4. 1/3 ÷ 4 = /
-  - M: Fold a paper strip into 3 equal parts. Shade 1 part.
-  - M: Fold it again so every part is split into 4. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 3 equal parts. Shade 1 part: that is 1/3.
-  - S: 1 third will not share into 4. Split every part into 4 with dashed lines. Now the whole has 3 × 4 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Fold a paper strip into 3 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 4.
+  - M: Color 1 small part of the orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 3 equal parts. Color 1 part orange: that is 1/3.
+  - S: 1 third will not share into 4. Split every part into 4.
+  - S: Color 1 small part of the orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 3 × 4.
+  - S: So write the fraction.
 - **wedo-1** (line): Split every part into 3. 4/5 ÷ 3 = /
-  - M: Fold a paper strip into 5 equal parts. Shade 4 parts.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 5 equal parts. Shade 4 parts: that is 4/5.
-  - S: 4 parts will not share into 3 equal groups. Split every part into 3 with dashed lines. Now the whole has 5 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Mark a paper strip in 5 equal parts. Color 4 parts orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 5 equal parts. Color 4 parts orange: that is 4/5.
+  - S: 4 parts will not share into 3 equal groups. Split every part into 3.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 5 × 3.
+  - S: So write the fraction.
 - **wedo-3** (line): Dana has 3/5 of a cake. She shares it equally with 4 children. Find the fraction of the cake each child gets. / of the cake
-  - M: Fold a paper strip into 5 equal parts. Shade 3 parts.
-  - M: Fold it again so every part is split into 4. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Dana shares 3/5 of a cake into 4 equal shares: 3/5 ÷ 4. Draw a bar split into 5 equal parts. Shade 3 parts: that is 3/5.
-  - S: 3 parts will not share into 4 equal groups. Split every part into 4 with dashed lines. Now the whole has 5 × 4 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole. That is the fraction of the cake each child gets.
+  - M: Mark a paper strip in 5 equal parts. Color 3 parts orange.
+  - M: Draw lines to split every part into 4.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Read the story two times.
+  - S: Circle 3/5 and 4.
+  - S: Draw a bar with 5 equal parts. Color 3 parts orange: that is 3/5.
+  - S: Share it into 4 equal shares. That is 3/5 ÷ 4.
+  - S: 3 parts will not share into 4 equal groups. Split every part into 4.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 5 × 4.
+  - S: So write the fraction.
 - **youdo-0** (line): ★ Split every part into 3. 1/2 ÷ 3 = /
-  - M: Fold a paper strip into 2 equal parts. Shade 1 part.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 2 equal parts. Shade 1 part: that is 1/2.
-  - S: 1 half will not share into 3. Split every part into 3 with dashed lines. Now the whole has 2 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Fold a paper strip into 2 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of the orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 2 equal parts. Color 1 part orange: that is 1/2.
+  - S: 1 half will not share into 3. Split every part into 3.
+  - S: Color 1 small part of the orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 2 × 3.
+  - S: So write the fraction.
 - **exit-0** (pill): Find the answer. 4/5 ÷ 3 = /
-  - M: Fold a paper strip into 5 equal parts. Shade 4 parts.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 5 equal parts. Shade 4 parts: that is 4/5.
-  - S: 4 parts will not share into 3 equal groups. Split every part into 3 with dashed lines. Now the whole has 5 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Mark a paper strip in 5 equal parts. Color 4 parts orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 5 equal parts. Color 4 parts orange: that is 4/5.
+  - S: 4 parts will not share into 3 equal groups. Split every part into 3.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 5 × 3.
+  - S: So write the fraction.
 - **youdo-1** (line): ★ Find the answer. 2/7 ÷ 3 = /
-  - M: Fold a paper strip into 7 equal parts. Shade 2 parts.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: Draw a bar split into 7 equal parts. Shade 2 parts: that is 2/7.
-  - S: 2 parts will not share into 3 equal groups. Split every part into 3 with dashed lines. Now the whole has 7 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole.
+  - M: Mark a paper strip in 7 equal parts. Color 2 parts orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Draw a bar with 7 equal parts. Color 2 parts orange: that is 2/7.
+  - S: 2 parts will not share into 3 equal groups. Split every part into 3.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 7 × 3.
+  - S: So write the fraction.
 - **youdo-2** (line): ★ Find the answers. 1/6 ÷ 2 = / 5/8 ÷ 2 = /
-  - M: 1/6 ÷ 2: fold a paper strip into 6 parts and shade 1. Fold every part into 2. Color 1 small part in each shaded part.
-  - M: 5/8 ÷ 2: fold a paper strip into 8 parts and shade 5. Fold every part into 2. Color 1 small part in each shaded part.
-  - S: 1/6 ÷ 2: shade 1 of 6 equal parts. Split every part into 2. 1 share is 1 small part from each shaded part.
-  - S: 5/8 ÷ 2: shade 5 of 8 equal parts. Split every part into 2. 1 share is 1 small part from each shaded part.
-  - S: So write each answer: the parts in 1 share over all the parts of that size in the whole.
+  - M: 1/6 ÷ 2: fold a paper strip into 6 equal parts. Color 1 part orange.
+  - M: Draw lines to split every part into 2. Color 1 small part of the orange part green.
+  - M: 5/8 ÷ 2: fold a paper strip into 8 equal parts. Color 5 parts orange.
+  - M: Draw lines to split every part into 2. Color 1 small part of each orange part green.
+  - S: 1/6 ÷ 2: draw a bar with 6 equal parts. Color 1 orange.
+  - S: Split every part into 2. Color 1 small part of the orange part green: 1 share.
+  - S: 5/8 ÷ 2: draw a bar with 8 equal parts. Color 5 orange.
+  - S: Split every part into 2. Color 1 small part of each orange part green: 1 share.
+  - S: For each one, count the green parts. Then count all the parts of that size in the whole.
+  - S: So write both fractions.
 - **exit-1** (line): 2/3 of a pizza is shared equally by 3 children. Find the fraction of the pizza each child gets. / of the pizza
-  - M: Fold a paper strip into 3 equal parts. Shade 2 parts.
-  - M: Fold it again so every part is split into 3. Open the strip.
-  - M: Color 1 small part in each shaded part. Count all the small parts in the strip.
-  - S: 2/3 of a pizza is shared by 3 children: 2/3 ÷ 3. Draw a bar split into 3 equal parts. Shade 2 parts: that is 2/3.
-  - S: 2 parts will not share into 3 equal groups. Split every part into 3 with dashed lines. Now the whole has 3 × 3 small parts.
-  - S: 1 share is 1 small part from each shaded part. Color them gold.
-  - S: So write the gold parts over all the small parts in the whole. That is the fraction of the pizza each child gets.
+  - M: Fold a paper strip into 3 equal parts. Color 2 parts orange.
+  - M: Draw lines to split every part into 3.
+  - M: Color 1 small part of each orange part green. That is 1 share.
+  - M: Count the green parts and all the small parts.
+  - S: Read the story two times.
+  - S: Circle 2/3 and 3.
+  - S: Draw a bar with 3 equal parts. Color 2 parts orange: that is 2/3.
+  - S: Share it into 3 equal shares. That is 2/3 ÷ 3.
+  - S: 2 parts will not share into 3 equal groups. Split every part into 3.
+  - S: Color 1 small part of each orange part green. That is 1 share.
+  - S: Count the green parts. Then count all the small parts in the whole: 3 × 3.
+  - S: So write the fraction.
 
 ## g5-fractions-as-division
 - **ido-0** (full): Share 3 pizzas between 4 children. Each child gets 1 slice of each pizza. 3 ÷ 4 = / of a pizza
-  - M: Take 3 paper pizzas. Cut each into 4 equal slices.
-  - M: Give each of the 4 children 1 slice of each pizza.
-  - M: Count the slices 1 child has. Each slice is 1/4 of a pizza.
-  - S: Draw 3 bars, 1 for each pizza. Split each bar into 4 equal parts.
-  - S: Each of the 4 children gets 1 part of each pizza. Shade the parts of 1 child.
-  - S: Each part is 1/4 of a pizza. The shaded parts are 1 child's share: 3 ÷ 4.
-  - S: So write the shaded parts over 4.
+  - M: Take 3 paper pizzas.
+  - M: Cut each one into 4 equal slices.
+  - M: Give child 1 a slice of each pizza. Do the same for each child.
+  - M: Count the slices child 1 has. Each slice is 1/4 of a pizza.
+  - S: Read the story two times.
+  - S: Circle 3 and 4.
+  - S: Draw 3 bars: 1 for each pizza.
+  - S: Share them between 4 children. That is 3 ÷ 4. Split each bar into 4 equal parts.
+  - S: 1 child gets 1 part of each pizza. Color those parts green.
+  - S: Each part is 1/4 of a pizza. Count the green parts.
+  - S: So write the fraction.
 - **ido-1** (full): Find 1 ÷ 2. Exchange 1 one for 10 tenths. 1/2 = 1 ÷ 2 =
-  - M: Put 1 one counter on a place value chart. Draw 2 groups.
-  - M: 1 one will not share into 2. Exchange each one for 10 tenths.
-  - M: Share the tenths into 2 equal groups, 1 at a time.
+  - M: Make 1: 1 one. Draw 2 groups.
+  - M: 1 one will not share into 2. Exchange it for 10 tenths.
+  - M: Share the tenths: 1 to each group at a time.
   - M: Count the counters in 1 group.
-  - S: 1/2 means 1 ÷ 2. Write it as short division: 2 outside, 1 inside. Write 1 as 1.0: it is the same number.
-  - S: 1 one will not share into 2. Exchange for 10 tenths. Share the tenths into 2 groups.
-  - S: So write each answer on top. Put the decimal point on top, over the point inside.
+  - S: The fraction bar means ÷. 1/2 is 1 ÷ 2.
+  - S: Write 2 outside and 1 inside. Write 1 as 1.0: it is the same number.
+  - S: Put the decimal point on top, over the point inside.
+  - S: 1 one will not share into 2. Write 0 on top. Exchange it for 10 tenths.
+  - S: Divide the tenths: 10 ÷ 2. Write how many on top.
+  - S: So write the decimal.
 - **ido-2** (full): Find 3 ÷ 4. Exchange. Then keep dividing. 3/4 = 3 ÷ 4 =
-  - M: Put 3 one counters on a place value chart. Draw 4 groups.
-  - M: 3 ones will not share into 4. Exchange each one for 10 tenths.
-  - M: Share the tenths into 4 equal groups, 1 at a time. Exchange any left over for hundredths and share again.
+  - M: Make 3: 3 ones. Draw 4 groups.
+  - M: 3 ones will not share into 4. Exchange them for 30 tenths.
+  - M: Share the tenths: 1 to each group at a time. Exchange the tenths left over for hundredths.
+  - M: Share the hundredths: 1 to each group.
   - M: Count the counters in 1 group.
-  - S: 3/4 means 3 ÷ 4. Write it as short division: 4 outside, 3 inside. Write 3 as 3.00: it is the same number.
-  - S: 3 ones will not share into 4. Exchange for 30 tenths. Share the tenths into 4 groups. Exchange any tenths left over for hundredths, then share again.
-  - S: So write each answer on top. Put the decimal point on top, over the point inside.
+  - S: The fraction bar means ÷. 3/4 is 3 ÷ 4.
+  - S: Write 4 outside and 3 inside. Write 3 as 3.00: it is the same number.
+  - S: Put the decimal point on top, over the point inside.
+  - S: 3 ones will not share into 4. Write 0 on top. Exchange them for 30 tenths.
+  - S: Divide the tenths: 30 ÷ 4. Write how many on top. Exchange what is left for hundredths: write it small.
+  - S: Divide the hundredths: 20 ÷ 4. Write how many on top.
+  - S: So write the decimal.
 - **wedo-1** (line): Use short division. Find the decimal. 4/5 =
-  - M: Put 4 one counters on a place value chart. Draw 5 groups.
-  - M: 4 ones will not share into 5. Exchange each one for 10 tenths.
-  - M: Share the tenths into 5 equal groups, 1 at a time.
+  - M: Make 4: 4 ones. Draw 5 groups.
+  - M: 4 ones will not share into 5. Exchange them for 40 tenths.
+  - M: Share the tenths: 1 to each group at a time.
   - M: Count the counters in 1 group.
-  - S: 4/5 means 4 ÷ 5. Write it as short division: 5 outside, 4 inside. Write 4 as 4.0: it is the same number.
-  - S: 4 ones will not share into 5. Exchange for 40 tenths. Share the tenths into 5 groups.
-  - S: So write each answer on top. Put the decimal point on top, over the point inside.
+  - S: The fraction bar means ÷. 4/5 is 4 ÷ 5.
+  - S: Write 5 outside and 4 inside. Write 4 as 4.0: it is the same number.
+  - S: Put the decimal point on top, over the point inside.
+  - S: 4 ones will not share into 5. Write 0 on top. Exchange them for 40 tenths.
+  - S: Divide the tenths: 40 ÷ 5. Write how many on top.
+  - S: So write the decimal.
 - **wedo-2** (line): 4 children share 22 dates equally. 1. How many dates does each child get? 2. Between which 2 whole numbers is the answer? Each child gets / dates. Between and
-  - M: Take 22 counters for the dates. Deal them onto 4 plates, 1 at a time, while there are enough to go round.
-  - M: Cut each date left over into 4 equal parts. Put 1 part of each on every plate.
+  - M: Take 22 counters for the dates. Put out 4 plates.
+  - M: Deal the counters, 1 to each plate at a time, while there are enough for everyone.
+  - M: Use a paper circle for each date left over. Cut each one into 4 equal parts.
+  - M: Put 1 part of each on every plate.
   - M: Count what is on 1 plate.
-  - S: 4 children share 22 dates. Give each child whole dates first, 1 at a time, while there are enough to go round.
-  - S: The dates left over will not go round. Cut each one into 4 equal parts. Each child gets 1 part of each.
-  - S: Each part is 1/4 of a date. 1 child has the whole dates on a plate and the gold parts.
-  - S: So write the share as a fraction: 22 ÷ 4. Then write the 2 whole numbers it is between: the whole dates on a plate, and 1 more.
+  - S: Read the story two times.
+  - S: Circle 4 and 22.
+  - S: Draw 22 dates and 4 plates. Share the dates: that is 22 ÷ 4.
+  - S: Give 1 whole date to each child at a time, while there are enough for everyone.
+  - S: There are not enough left for everyone. Cut each one into 4 equal parts.
+  - S: Give each child 1 part of each date. Each part is 1/4 of a date.
+  - S: Count what child 1 has: the whole dates, then the parts.
+  - S: The share is between the whole dates on 1 plate and 1 more.
+  - S: So write the mixed number and the 2 whole numbers.
 - **youdo-3** (line): ★★ Use short division. Find the decimal. 3/8 =
-  - M: Put 3 one counters on a place value chart. Draw 8 groups.
-  - M: 3 ones will not share into 8. Exchange each one for 10 tenths.
-  - M: Share the tenths into 8 equal groups, 1 at a time. Exchange any left over for hundredths, then thousandths and share again.
+  - M: Make 3: 3 ones. Draw 8 groups.
+  - M: 3 ones will not share into 8. Exchange them for 30 tenths.
+  - M: Share the tenths: 1 to each group at a time. Exchange the tenths left over for hundredths.
+  - M: Share the hundredths: 1 to each group. Exchange the hundredths left over for thousandths.
+  - M: Share the thousandths: 1 to each group.
   - M: Count the counters in 1 group.
-  - S: 3/8 means 3 ÷ 8. Write it as short division: 8 outside, 3 inside. Write 3 as 3.000: it is the same number.
-  - S: 3 ones will not share into 8. Exchange for 30 tenths. Share the tenths into 8 groups. Exchange any tenths left over for hundredths, then share again. Then the thousandths.
-  - S: So write each answer on top. Put the decimal point on top, over the point inside.
+  - S: The fraction bar means ÷. 3/8 is 3 ÷ 8.
+  - S: Write 8 outside and 3 inside. Write 3 as 3.000: it is the same number.
+  - S: Put the decimal point on top, over the point inside.
+  - S: 3 ones will not share into 8. Write 0 on top. Exchange them for 30 tenths.
+  - S: Divide the tenths: 30 ÷ 8. Write how many on top. Exchange what is left for hundredths: write it small.
+  - S: Divide the hundredths: 60 ÷ 8. Write how many on top. Exchange what is left for thousandths: write it small.
+  - S: Divide the thousandths: 40 ÷ 8. Write how many on top.
+  - S: So write the decimal.
 - **youdo-6** (line): ★★★ 5 children share 12 cakes equally. 1. How many cakes does each child get? 2. Between which 2 whole numbers is the answer?
-  - M: Take 12 counters for the cakes. Deal them onto 5 plates, 1 at a time, while there are enough to go round.
-  - M: Cut each cake left over into 5 equal parts. Put 1 part of each on every plate.
+  - M: Take 12 counters for the cakes. Put out 5 plates.
+  - M: Deal the counters, 1 to each plate at a time, while there are enough for everyone.
+  - M: Use a paper circle for each cake left over. Cut each one into 5 equal parts.
+  - M: Put 1 part of each on every plate.
   - M: Count what is on 1 plate.
-  - S: 5 children share 12 cakes. Give each child whole cakes first, 1 at a time, while there are enough to go round.
-  - S: The cakes left over will not go round. Cut each one into 5 equal parts. Each child gets 1 part of each.
-  - S: Each part is 1/5 of a cake. 1 child has the whole cakes on a plate and the gold parts.
-  - S: So write 12 ÷ 5 as a fraction and as a mixed number. Then write the 2 whole numbers it is between: the whole cakes on a plate, and 1 more.
-- **exit-1** (pill): 3 children share 7 dates equally. How many dates does each child get? ___ / dates
-  - M: Take 7 counters for the dates. Deal them onto 3 plates, 1 at a time, while there are enough to go round.
-  - M: Cut each date left over into 3 equal parts. Put 1 part of each on every plate.
-  - M: Count what is on 1 plate.
-  - S: 3 children share 7 dates. Give each child whole dates first, 1 at a time, while there are enough to go round.
-  - S: The dates left over will not go round. Cut each one into 3 equal parts. Each child gets 1 part of each.
-  - S: Each part is 1/3 of a date. 1 child has the whole dates on a plate and the gold parts.
-  - S: So write the whole dates and the parts of 1 child as a mixed number.
-- **youdo-1** (line): ★ Write each division as a fraction. 2 ÷ 9 = / 7 ÷ 10 = /
-  - M: 2 ÷ 9: cut 2 paper circles into 9 equal slices each. Give 1 slice of each circle to each of 9 children.
-  - M: 7 ÷ 10: cut 7 paper circles into 10 equal slices each. Give 1 slice of each circle to each of 10 children.
-  - S: 2 ÷ 9: share 2 wholes into 9 equal shares. Split each whole into 9 parts. 1 share is 1 part of each whole.
-  - S: 7 ÷ 10: share 7 wholes into 10 equal shares. Split each whole into 10 parts. 1 share is 1 part of each whole.
-  - S: So write each share as a fraction: the shaded parts over the parts in 1 whole.
-- **youdo-2** (line): ★ Use short division. Find the decimal. 1/4 =
-  - M: Put 1 one counter on a place value chart. Draw 4 groups.
-  - M: 1 one will not share into 4. Exchange each one for 10 tenths.
-  - M: Share the tenths into 4 equal groups, 1 at a time. Exchange any left over for hundredths and share again.
+  - S: Read the story two times.
+  - S: Circle 5 and 12.
+  - S: Draw 12 cakes and 5 plates. Share the cakes: that is 12 ÷ 5.
+  - S: Give 1 whole cake to each child at a time, while there are enough for everyone.
+  - S: There are not enough left for everyone. Cut each one into 5 equal parts.
+  - S: Give each child 1 part of each cake. Each part is 1/5 of a cake.
+  - S: Count what child 1 has: the whole cakes, then the parts.
+  - S: The share is between the whole cakes on 1 plate and 1 more.
+  - S: As a fraction: the cakes shared go on top. The children go under the bar.
+  - S: So write the fraction, the mixed number and the 2 whole numbers.
+- **exit-0** (pill): Write 1/8 as a division. Then find the decimal. 1/8 = ÷ =
+  - M: Make 1: 1 one. Draw 8 groups.
+  - M: 1 one will not share into 8. Exchange it for 10 tenths.
+  - M: Share the tenths: 1 to each group at a time. Exchange the tenths left over for hundredths.
+  - M: Share the hundredths: 1 to each group. Exchange the hundredths left over for thousandths.
+  - M: Share the thousandths: 1 to each group.
   - M: Count the counters in 1 group.
-  - S: 1/4 means 1 ÷ 4. Write it as short division: 4 outside, 1 inside. Write 1 as 1.00: it is the same number.
-  - S: 1 one will not share into 4. Exchange for 10 tenths. Share the tenths into 4 groups. Exchange any tenths left over for hundredths, then share again.
-  - S: So write each answer on top. Put the decimal point on top, over the point inside.
+  - S: The fraction bar means ÷. Write the top number ÷ the bottom number.
+  - S: Write 8 outside and 1 inside. Write 1 as 1.000: it is the same number.
+  - S: Put the decimal point on top, over the point inside.
+  - S: 1 one will not share into 8. Write 0 on top. Exchange it for 10 tenths.
+  - S: Divide the tenths: 10 ÷ 8. Write how many on top. Exchange what is left for hundredths: write it small.
+  - S: Divide the hundredths: 20 ÷ 8. Write how many on top. Exchange what is left for thousandths: write it small.
+  - S: Divide the thousandths: 40 ÷ 8. Write how many on top.
+  - S: So write the division and the decimal.
+- **exit-1** (pill): 3 children share 7 dates equally. How many dates does each child get? ___ / dates
+  - M: Take 7 counters for the dates. Put out 3 plates.
+  - M: Deal the counters, 1 to each plate at a time, while there are enough for everyone.
+  - M: Use a paper circle for each date left over. Cut it into 3 equal parts.
+  - M: Put 1 part of each on every plate.
+  - M: Count what is on 1 plate.
+  - S: Read the story two times.
+  - S: Circle 3 and 7.
+  - S: Draw 7 dates and 3 plates. Share the dates: that is 7 ÷ 3.
+  - S: Give 1 whole date to each child at a time, while there are enough for everyone.
+  - S: There are not enough left for everyone. Cut it into 3 equal parts.
+  - S: Give each child 1 part of it. Each part is 1/3 of a date.
+  - S: Count what child 1 has: the whole dates, then the parts.
+  - S: So write the mixed number.
+- **youdo-1** (line): ★ Write each division as a fraction. 2 ÷ 9 = / 7 ÷ 10 = /
+  - M: 2 ÷ 9: take 2 paper circles. Cut each one into 9 equal slices.
+  - M: Give each of 9 children 1 slice of each circle. Count the slices child 1 has.
+  - M: 7 ÷ 10: take 7 paper circles. Cut each one into 10 equal slices.
+  - M: Give each of 10 children 1 slice of each circle. Count the slices child 1 has.
+  - S: 2 ÷ 9: draw 2 wholes. Split each whole into 9 equal parts.
+  - S: 1 share is 1 part of each whole. Color it green. Each part is 1/9.
+  - S: 7 ÷ 10: draw 7 wholes. Split each whole into 10 equal parts.
+  - S: 1 share is 1 part of each whole. Color it green. Each part is 1/10.
+  - S: For each one, count the green parts. Then count the parts in 1 whole.
+  - S: So write both fractions.
+- **youdo-2** (line): ★ Use short division. Find the decimal. 1/4 =
+  - M: Make 1: 1 one. Draw 4 groups.
+  - M: 1 one will not share into 4. Exchange it for 10 tenths.
+  - M: Share the tenths: 1 to each group at a time. Exchange the tenths left over for hundredths.
+  - M: Share the hundredths: 1 to each group.
+  - M: Count the counters in 1 group.
+  - S: The fraction bar means ÷. 1/4 is 1 ÷ 4.
+  - S: Write 4 outside and 1 inside. Write 1 as 1.00: it is the same number.
+  - S: Put the decimal point on top, over the point inside.
+  - S: 1 one will not share into 4. Write 0 on top. Exchange it for 10 tenths.
+  - S: Divide the tenths: 10 ÷ 4. Write how many on top. Exchange what is left for hundredths: write it small.
+  - S: Divide the hundredths: 20 ÷ 4. Write how many on top.
+  - S: So write the decimal.
 
 ## g5-mixed-questions-with-fractions
 - **youdo-1** (line): ★ Find the answer. 3/4 ÷ 3 = /
   - M: Take 3 fourth pieces from a fraction strip set. Each piece is 1/4.
   - M: Deal the pieces into 3 equal piles, 1 at a time.
   - M: Count the pieces in 1 pile. They are still fourths.
-  - S: Draw a bar split into 4 equal parts. Shade 3 parts: that is 3/4.
-  - S: Share the 3 shaded parts into 3 equal groups. Ring each group.
-  - S: 1 group is 1 share. The parts are still fourths, so the denominator stays 4.
-  - S: So write the parts in 1 group over 4.
+  - S: Draw a bar with 4 equal parts. Color 3 parts orange: that is 3/4.
+  - S: Share the 3 orange parts into 3 equal groups. Ring each group.
+  - S: 1 group is 1 share. Color it green. Count its parts.
+  - S: The parts are still fourths: the denominator stays 4.
+  - S: So write the fraction.

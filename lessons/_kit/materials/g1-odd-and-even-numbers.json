@@ -4,18 +4,36 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
   "number_line",
   "hundred_chart",
-  "counters",
   "ten_frames",
   "coins_notes",
   "clock",
   "objects"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 counters on one ten frame and 5 on another.",
+   "sources": [
+    "Warm-up 4",
+    "Check 6",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -30,8 +48,12 @@
    "sources": [
     "Warm-up 1",
     "Check 7",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 22)"
+    "You Do (slide 17)",
+    "3 · ★★",
+    "You Do (slide 22)",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -48,7 +70,11 @@
    "sources": [
     "Warm-up 1",
     "Check 7",
-    "You Do (slide 22)"
+    "We Do (slide 13)",
+    "You Do (slide 17)",
+    "3 · ★★",
+    "You Do (slide 22)",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -71,7 +97,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 11 more"
+    "... 13 more"
    ]
   },
   {
@@ -84,7 +110,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Jump along a number line in 2s: 14, 16 ...",
+   "example": "Put a counter on 16 on a desk number line.",
    "sources": [
     "You Do (slide 23)"
    ]
@@ -105,23 +131,6 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "15 counters per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 15 counters on two ten frames.",
-   "sources": [
-    "Warm-up 4",
-    "Check 6",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
    "id": "ten_frames",
    "item": "Ten frames",
    "amount": "1 frame per student (11 for the class with the teacher set)",
@@ -131,7 +140,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 15 counters on two ten frames.",
+   "example": "Put 10 counters on one ten frame and 5 on another.",
    "sources": [
     "Warm-up 4",
     "Check 6",

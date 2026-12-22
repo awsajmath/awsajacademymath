@@ -94,14 +94,16 @@
  "ido-0": {
   "goal": "We find: 2.4 ÷ 2 and 0.24 ÷ 2. We know 24 ÷ 2 = 12.",
   "steps": [
-   "24 ÷ 2 = 12.",
-   "2.4 is 10 times smaller than 24. The answer is 10 times smaller: 1.2.",
-   "0.24 is 100 times smaller. The answer is 0.12.",
+   "We know 24 ÷ 2 = 12.",
+   "2.4 is 10 times smaller than 24. The answer is 10 times smaller too: move each digit 1 place right.",
+   "0.24 is 100 times smaller than 24. The answer is 100 times smaller too: move each digit 2 places right.",
    "So 2.4 ÷ 2 = 1.2 and 0.24 ÷ 2 = 0.12."
   ],
   "why": "1.2 × 2 = 2.4 and 0.12 × 2 = 0.24.",
   "say": [
+   "2.4 is 10 times smaller.",
    "2.4 ÷ 2 = 1.2.",
+   "0.24 is 100 times smaller.",
    "0.24 ÷ 2 = 0.12."
   ],
   "answer": "2.4 ÷ 2 = 1.2 and 0.24 ÷ 2 = 0.12."
@@ -109,6 +111,7 @@
  "ido-2": {
   "goal": "We find: 5.28 ÷ 4. We exchange what is left over.",
   "steps": [
+   "Write 4 outside and 5.28 inside. Put the decimal point on top, over the point inside.",
    "Ones: 5 ÷ 4 = 1 r 1.",
    "Exchange the 1 one left for 10 tenths: 10 + 2 = 12 tenths.",
    "Tenths: 12 ÷ 4 = 3.",
@@ -126,13 +129,15 @@
  "wedo-0": {
   "goal": "We find: 4.08 ÷ 4.",
   "steps": [
+   "Write 4 outside and 4.08 inside. Put the decimal point on top, over the point inside.",
    "Ones: 4 ÷ 4 = 1.",
-   "Tenths: 0 ÷ 4 = 0. Write 0 to hold the tenths place.",
+   "There are no tenths. Write 0 on top to hold the tenths place.",
    "Hundredths: 8 ÷ 4 = 2.",
    "So 4.08 ÷ 4 = 1.02."
   ],
   "why": "Check: 1.02 × 4 = 4.08.",
   "say": [
+   "I share the ones.",
    "0 holds the tenths place.",
    "4.08 ÷ 4 = 1.02."
   ],
@@ -141,14 +146,16 @@
  "wedo-3": {
   "goal": "We find: 3.6 ÷ 6 and 0.36 ÷ 6. We know 36 ÷ 6 = 6.",
   "steps": [
-   "36 ÷ 6 = 6.",
-   "3.6 is 10 times smaller. The answer is 10 times smaller: 0.6.",
-   "0.36 is 100 times smaller. The answer is 0.06.",
+   "We know 36 ÷ 6 = 6.",
+   "3.6 is 10 times smaller than 36. The answer is 10 times smaller too: move each digit 1 place right.",
+   "0.36 is 100 times smaller than 36. The answer is 100 times smaller too: move each digit 2 places right.",
    "So 3.6 ÷ 6 = 0.6 and 0.36 ÷ 6 = 0.06."
   ],
   "why": "0.6 × 6 = 3.6 and 0.06 × 6 = 0.36.",
   "say": [
+   "3.6 is 10 times smaller.",
    "3.6 ÷ 6 = 0.6.",
+   "0.36 is 100 times smaller.",
    "0.36 ÷ 6 = 0.06."
   ],
   "answer": "3.6 ÷ 6 = 0.6 and 0.36 ÷ 6 = 0.06."
@@ -156,15 +163,15 @@
  "youdo-0": {
   "goal": "We find: 3.9 ÷ 3. We share the counters into 3 equal groups.",
   "steps": [
-   "Share the ones: 3 ones into 3 groups is 1 each.",
-   "Share the tenths: 9 tenths into 3 groups is 3 each.",
-   "Read one group: 1 one and 3 tenths.",
+   "Write 3 outside and 3.9 inside. Put the decimal point on top, over the point inside.",
+   "Share the ones: 3 ones into 3 groups is 1 one each.",
+   "Share the tenths: 9 tenths into 3 groups is 3 tenths each.",
    "So 3.9 ÷ 3 = 1.3."
   ],
   "why": "Check: 1.3 × 3 = 3.9.",
   "say": [
-   "3 ÷ 3 = 1.",
-   "9 tenths ÷ 3 = 3 tenths.",
+   "I share the ones first.",
+   "Then I share the tenths.",
    "3.9 ÷ 3 = 1.3."
   ],
   "answer": "3.9 ÷ 3 = 1.3."
@@ -172,15 +179,15 @@
  "youdo-2": {
   "goal": "We find: 8.4 ÷ 4. We share the counters into 4 equal groups.",
   "steps": [
-   "Share the ones: 8 ones into 4 groups is 2 each.",
-   "Share the tenths: 4 tenths into 4 groups is 1 each.",
-   "Read one group: 2 ones and 1 tenth.",
+   "Write 4 outside and 8.4 inside. Put the decimal point on top, over the point inside.",
+   "Share the ones: 8 ones into 4 groups is 2 ones each.",
+   "Share the tenths: 4 tenths into 4 groups is 1 tenth each.",
    "So 8.4 ÷ 4 = 2.1."
   ],
   "why": "Check: 2.1 × 4 = 8.4.",
   "say": [
-   "8 ÷ 4 = 2.",
-   "4 tenths ÷ 4 = 1 tenth.",
+   "I share the ones first.",
+   "Then I share the tenths.",
    "8.4 ÷ 4 = 2.1."
   ],
   "answer": "8.4 ÷ 4 = 2.1."
@@ -578,36 +585,36 @@
  "exit-0": {
   "goal": "We find: 7.32 ÷ 3 with short division.",
   "steps": [
-   "Write 3 outside and 7.32 inside.",
-   "Ones: 7 ÷ 3 = 2 r 1. Exchange 1 one for 10 tenths.",
+   "Write 3 outside and 7.32 inside. Put the decimal point on top, over the point inside.",
+   "Ones: 7 ÷ 3 = 2 r 1. Exchange the 1 one left for 10 tenths.",
    "Tenths: 10 + 3 = 13. 13 ÷ 3 = 4 r 1.",
-   "Exchange 1 tenth: 10 + 2 = 12 hundredths. 12 ÷ 3 = 4.",
-   "Put the point on top, over the point inside.",
-   "So 7.32 ÷ 3 is 2.44."
+   "Exchange the 1 tenth left for 10 hundredths: 10 + 2 = 12 hundredths.",
+   "Hundredths: 12 ÷ 3 = 4.",
+   "So 7.32 ÷ 3 = 2.44."
   ],
   "why": "We share each place in turn, and what is left becomes 10 of the next place.",
   "say": [
-   "Share each place.",
-   "Exchange what is left.",
-   "7.32 ÷ 3 is 2.44."
+   "I share each place.",
+   "I exchange what is left.",
+   "7.32 ÷ 3 = 2.44."
   ],
-  "answer": "7.32 ÷ 3 is 2.44.",
+  "answer": "7.32 ÷ 3 = 2.44.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-1": {
   "goal": "We find: how long each piece is.",
   "steps": [
-   "Draw a bar: 3.96 m in 3 equal parts.",
-   "Write 3 outside and 3.96 inside.",
+   "Read the story two times. Circle 3.96 and 3.",
+   "Draw a bar: 3.96 m in 3 equal parts. 1 part is missing: divide.",
+   "Write 3 outside and 3.96 inside. Put the decimal point on top, over the point inside.",
    "Ones: 3 ÷ 3 = 1. Tenths: 9 ÷ 3 = 3.",
    "Hundredths: 6 ÷ 3 = 2.",
-   "Put the point on top, over the point inside.",
    "So each piece is 1.32 m long."
   ],
-  "why": "We share each place in turn, and what is left becomes 10 of the next place.",
+  "why": "We know the whole and one part is missing, so we divide. We share each place in turn.",
   "say": [
-   "Share each place into 3.",
-   "1 one, 3 tenths, 2 hundredths.",
+   "One part is missing: I divide.",
+   "I share each place into 3.",
    "Each piece is 1.32 m."
   ],
   "answer": "3.96 m ÷ 3 = 1.32 m. Each piece is 1.32 m long."
@@ -615,74 +622,74 @@
  "wedo-1": {
   "goal": "We find: 6.45 ÷ 3 with short division.",
   "steps": [
-   "Write 3 outside and 6.45 inside.",
+   "Write 3 outside and 6.45 inside. Put the decimal point on top, over the point inside.",
    "Ones: 6 ÷ 3 = 2.",
-   "Tenths: 4 ÷ 3 = 1 r 1. Exchange 1 tenth for 10 hundredths.",
-   "Hundredths: 10 + 5 = 15. 15 ÷ 3 = 5.",
-   "Put the point on top, over the point inside.",
-   "So 6.45 ÷ 3 is 2.15."
+   "Tenths: 4 ÷ 3 = 1 r 1.",
+   "Exchange the 1 tenth left for 10 hundredths: 10 + 5 = 15 hundredths.",
+   "Hundredths: 15 ÷ 3 = 5.",
+   "So 6.45 ÷ 3 = 2.15."
   ],
   "why": "We share each place in turn, and what is left becomes 10 of the next place.",
   "say": [
-   "Share each place.",
-   "Exchange what is left.",
-   "6.45 ÷ 3 is 2.15."
+   "I share each place.",
+   "I exchange what is left.",
+   "6.45 ÷ 3 = 2.15."
   ],
-  "answer": "6.45 ÷ 3 is 2.15."
+  "answer": "6.45 ÷ 3 = 2.15."
  },
  "wedo-2": {
   "goal": "We find: 4.2 ÷ 4 with short division.",
   "steps": [
    "Write 4.2 as 4.20. It is the same number.",
-   "Write 4 outside and 4.20 inside.",
+   "Write 4 outside and 4.20 inside. Put the decimal point on top, over the point inside.",
    "Ones: 4 ÷ 4 = 1.",
-   "Tenths: 2 ÷ 4 = 0 r 2. Exchange 2 tenths for 20 hundredths.",
-   "Hundredths: 20 ÷ 4 = 5. Put the point on top.",
-   "So 4.2 ÷ 4 is 1.05."
+   "2 tenths will not share into 4. Write 0 on top. Exchange them for 20 hundredths.",
+   "Hundredths: 20 ÷ 4 = 5.",
+   "So 4.2 ÷ 4 = 1.05."
   ],
   "why": "4.2 is the same as 4.20, so the 2 tenths left can be shared as 20 hundredths.",
   "say": [
    "2 tenths are left.",
-   "Exchange for 20 hundredths.",
-   "4.2 ÷ 4 is 1.05."
+   "I exchange for 20 hundredths.",
+   "4.2 ÷ 4 = 1.05."
   ],
-  "answer": "4.2 ÷ 4 is 1.05."
+  "answer": "4.2 ÷ 4 = 1.05."
  },
  "youdo-3": {
   "goal": "We find: 13.2 ÷ 6 with short division.",
   "steps": [
-   "Write 6 outside and 13.2 inside.",
-   "1 ten cannot be shared into 6 groups. Look at 13 ones.",
-   "Ones: 13 ÷ 6 = 2 r 1. Exchange 1 one for 10 tenths.",
-   "Tenths: 10 + 2 = 12. 12 ÷ 6 = 2.",
-   "Put the point on top, over the point inside.",
-   "So 13.2 ÷ 6 is 2.2."
+   "Write 6 outside and 13.2 inside. Put the decimal point on top, over the point inside.",
+   "1 ten will not share into 6. Look at 13 ones.",
+   "Ones: 13 ÷ 6 = 2 r 1.",
+   "Exchange the 1 one left for 10 tenths: 10 + 2 = 12 tenths.",
+   "Tenths: 12 ÷ 6 = 2.",
+   "So 13.2 ÷ 6 = 2.2."
   ],
   "why": "We share each place in turn, and what is left becomes 10 of the next place.",
   "say": [
-   "Look at 13 ones.",
-   "Exchange 1 one for 10 tenths.",
-   "13.2 ÷ 6 is 2.2."
+   "I look at 13 ones.",
+   "I exchange 1 one for 10 tenths.",
+   "13.2 ÷ 6 = 2.2."
   ],
-  "answer": "13.2 ÷ 6 is 2.2."
+  "answer": "13.2 ÷ 6 = 2.2."
  },
  "youdo-4": {
   "goal": "We find: 25.6 ÷ 8 with short division.",
   "steps": [
-   "Write 8 outside and 25.6 inside.",
-   "2 tens cannot be shared into 8 groups. Look at 25 ones.",
-   "Ones: 25 ÷ 8 = 3 r 1. Exchange 1 one for 10 tenths.",
-   "Tenths: 10 + 6 = 16. 16 ÷ 8 = 2.",
-   "Put the point on top, over the point inside.",
-   "So 25.6 ÷ 8 is 3.2."
+   "Write 8 outside and 25.6 inside. Put the decimal point on top, over the point inside.",
+   "2 tens will not share into 8. Look at 25 ones.",
+   "Ones: 25 ÷ 8 = 3 r 1.",
+   "Exchange the 1 one left for 10 tenths: 10 + 6 = 16 tenths.",
+   "Tenths: 16 ÷ 8 = 2.",
+   "So 25.6 ÷ 8 = 3.2."
   ],
   "why": "We share each place in turn, and what is left becomes 10 of the next place.",
   "say": [
-   "Look at 25 ones.",
-   "Exchange 1 one for 10 tenths.",
-   "25.6 ÷ 8 is 3.2."
+   "I look at 25 ones.",
+   "I exchange 1 one for 10 tenths.",
+   "25.6 ÷ 8 = 3.2."
   ],
-  "answer": "25.6 ÷ 8 is 3.2."
+  "answer": "25.6 ÷ 8 = 3.2."
  },
  "warm-1": {
   "goal": "We find: 2/5 + 1/5.",

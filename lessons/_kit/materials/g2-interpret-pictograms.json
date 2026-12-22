@@ -5,10 +5,9 @@
  "class_size": 10,
  "manipulatives": [
   "base10_rods",
+  "base10_units",
   "cubes",
   "number_track",
-  "ruler",
-  "base10_units",
   "plates",
   "coins_notes",
   "clock"
@@ -24,37 +23,58 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "7 rods and 5 cubes: 75.",
+   "example": "Push Monday, Tuesday and Wednesday together: 9 rods, 90.",
    "sources": [
     "Warm-up 3",
     "Check 5",
     "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)"
+    "We Do (slide 13)",
+    "... 2 more"
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 cubes on 2 plates, 1 at a time.",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7",
+    "We Do (slide 13)",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Class 3: put 5 cubes on each of 4 circles.",
    "sources": [
     "Warm-up 1",
     "Check 6",
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "You Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 7 more"
+    "1 · ★",
+    "... 6 more"
    ]
   },
   {
@@ -70,37 +90,6 @@
    "example": "Number tracks in 2s, 5s and 10s, cubes, the pictogram printed big.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "ruler",
-   "item": "Ruler (cm)",
-   "amount": "1 ruler per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put a ruler at 8 cubes.",
-   "sources": [
-    "You Do (slide 19)"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange 1 rod for 10 cubes; take away 5: 25.",
-   "sources": [
-    "Warm-up 3",
-    "Check 7"
    ]
   },
   {

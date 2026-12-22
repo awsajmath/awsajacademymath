@@ -9,7 +9,8 @@
   "ten_frames",
   "number_track",
   "dice",
-  "digit_cards"
+  "digit_cards",
+  "word_cards"
  ],
  "materials": [
   {
@@ -38,14 +39,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build the next tower: 9 cubes.",
+   "example": "Build the next tower with 1 more cube.",
    "sources": [
     "Warm-up 3",
     "Check 6",
@@ -86,9 +87,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A 0 to 10 number track, ten frames, counters, a dice for starting numbers.",
+   "example": "Put a counter on 3 on a number track.",
    "sources": [
-    "Support line (Student sheet note)"
+    "I Do (slide 10)",
+    "We Do (slide 14)",
+    "Exit 1",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "You Do (slide 23)",
+    "You Do (slide 25)",
+    "You Do (slide 27)",
+    "... 1 more"
    ]
   },
   {
@@ -121,6 +130,22 @@
     "Check 7",
     "We Do (slide 13)",
     "You Do (slide 28)"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay word cards two, five and four.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 24)"
    ]
   }
  ],

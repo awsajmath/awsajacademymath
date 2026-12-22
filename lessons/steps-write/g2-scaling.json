@@ -144,15 +144,16 @@
  "exit-0": {
   "goal": "We find: how many bananas Ebtisam has.",
   "steps": [
-   "Rashid: 1 bar of 5.",
-   "Ebtisam: 6 bars of 5.",
-   "6 × 5 = 30.",
-   "So Ebtisam has 30 bananas."
+   "Read the story two times.",
+   "Circle 5 and 6 times.",
+   "Draw a bar for Rashid: 5 bananas.",
+   "Draw 6 bars the same size for Ebtisam.",
+   "6 bars of 5 is 6 × 5.",
+   "So 6 × 5 = 30. Ebtisam has 30 bananas."
   ],
-  "why": "6 times as many means 6 equal bars of 5.",
+  "why": "6 times as many means 6 equal bars of 5 bananas.",
   "say": [
-   "6 times as many",
-   "is 6 equal bars.",
+   "6 times as many is 6 bars.",
    "6 × 5 = 30.",
    "Ebtisam has 30 bananas."
   ],
@@ -162,15 +163,16 @@
  "youdo-1": {
   "goal": "We find: the length of the blue rope.",
   "steps": [
-   "Red rope: 1 bar of 5 m.",
-   "Twice means 2 times. Blue rope: 2 bars of 5 m.",
-   "2 × 5 = 10.",
-   "So the blue rope is 10 m."
+   "Read the story two times.",
+   "Circle 5 and twice.",
+   "Draw a bar for the red rope: 5 m.",
+   "Twice is 2 times. Draw 2 bars the same size for the blue rope.",
+   "2 bars of 5 is 2 × 5.",
+   "So 2 × 5 = 10. The blue rope is 10 m."
   ],
-  "why": "2 times as many means 2 equal bars of 5.",
+  "why": "Twice as long means 2 equal bars of 5 m.",
   "say": [
-   "2 times as many",
-   "is 2 equal bars.",
+   "Twice as long is 2 bars.",
    "2 × 5 = 10.",
    "The blue rope is 10 m."
   ],
@@ -179,15 +181,16 @@
  "youdo-3": {
   "goal": "We find: the length of the blue rope.",
   "steps": [
-   "Red rope: 1 bar of 8 m.",
-   "Blue rope: 5 bars of 8 m.",
-   "5 × 8 = 40.",
-   "So the blue rope is 40 m."
+   "Read the story two times.",
+   "Circle 8 and 5 times.",
+   "Draw a bar for the red rope: 8 m.",
+   "Draw 5 bars the same size for the blue rope.",
+   "5 bars of 8 is 5 × 8.",
+   "So 5 × 8 = 40. The blue rope is 40 m."
   ],
-  "why": "5 times as many means 5 equal bars of 8.",
+  "why": "5 times as long means 5 equal bars of 8 m.",
   "say": [
-   "5 times as many",
-   "is 5 equal bars.",
+   "5 times as long is 5 bars.",
    "5 × 8 = 40.",
    "The blue rope is 40 m."
   ],
@@ -196,15 +199,16 @@
  "youdo-4": {
   "goal": "We find: how many apples Ebtisam has.",
   "steps": [
-   "Draw Rashid's bar: 4 apples.",
-   "Draw Ebtisam's bar: 5 bars of 4 apples.",
-   "5 × 4 = 20.",
-   "So Ebtisam has 20 apples."
+   "Read the story two times.",
+   "Circle 4 and 5 times.",
+   "Draw a bar for Rashid: 4 apples.",
+   "Draw 5 bars the same size for Ebtisam.",
+   "5 bars of 4 is 5 × 4.",
+   "So 5 × 4 = 20. Ebtisam has 20 apples."
   ],
-  "why": "5 times as many means 5 equal bars of 4.",
+  "why": "5 times as many means 5 equal bars of 4 apples.",
   "say": [
-   "5 times as many",
-   "is 5 equal bars.",
+   "5 times as many is 5 bars.",
    "5 × 4 = 20.",
    "Ebtisam has 20 apples."
   ],

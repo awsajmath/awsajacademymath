@@ -227,15 +227,14 @@
  "warm-2": {
   "goal": "We find: XI.",
   "steps": [
-   "Split XI into parts: X and I.",
+   "Split XI: X and I.",
    "X is 10. I is 1.",
-   "I is after X, so add: 10 + 1 = 11.",
+   "I is after X. Add: 10 + 1.",
    "So XI = 11."
   ],
-  "why": "A smaller numeral after a bigger one adds on.",
+  "why": "A smaller letter after a bigger one adds.",
   "say": [
-   "A smaller numeral",
-   "after a bigger one adds on.",
+   "I after X adds 1.",
    "XI is 11."
   ],
   "answer": "XI = 11."

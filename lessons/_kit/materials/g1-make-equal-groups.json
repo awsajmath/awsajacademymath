@@ -9,6 +9,7 @@
   "ten_frames",
   "plates",
   "dice",
+  "paper_to_fold",
   "coins_notes"
  ],
  "materials": [
@@ -22,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 4 counters on each one.",
+   "example": "Put 18 counters on 2 ten frames: 10 and 8.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -32,20 +33,20 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 13 more"
+    "... 15 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 5 cubes in each.",
+   "example": "Put 5 cubes in each cup. They are the dates.",
    "sources": [
     "Check 7",
     "You Do (slide 17)",
@@ -56,14 +57,14 @@
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "3 frames per student (33 for the class with the teacher set)",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill 3 ten frames.",
+   "example": "Put 18 counters on 2 ten frames: 10 and 8.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -74,14 +75,14 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "5 plates per student (55 for the class with the teacher set)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put out 5 plates.",
+   "example": "Put out 4 plates.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -91,7 +92,7 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 17)",
-    "... 9 more"
+    "... 10 more"
    ]
   },
   {
@@ -104,10 +105,25 @@
    "type": "real",
    "print_instead": "printed spinner with a pencil and paper clip",
    "used_in": "lesson",
-   "example": "Put out 2 dice.",
+   "example": "Put out 2 paper squares. They are the dice.",
    "sources": [
     "We Do (slide 11)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 2 paper squares. They are the dice.",
+   "sources": [
+    "We Do (slide 11)"
    ]
   },
   {

@@ -5,8 +5,8 @@
  "class_size": 10,
  "manipulatives": [
   "number_line",
-  "paper_to_fold",
   "clock",
+  "objects",
   "counters",
   "base10_rods",
   "base10_units",
@@ -30,21 +30,6 @@
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold a paper clock in half: same place.",
-   "sources": [
-    "You Do (slide 23)"
-   ]
-  },
-  {
    "id": "clock",
    "item": "Geared or paper clock",
    "amount": "1 clock per student (11 for the class with the teacher set)",
@@ -65,6 +50,24 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "... 15 more"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Copy the clock on the slide with a toy clock.",
+   "sources": [
+    "Check 5",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -122,7 +125,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make towers of 5 cubes.",
+   "example": "Make a tower of 5 cubes for each box on the slide.",
    "sources": [
     "Check 6"
    ]

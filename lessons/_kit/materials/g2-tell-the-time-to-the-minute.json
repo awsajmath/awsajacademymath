@@ -93,7 +93,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add 9 cubes: 50 (exchange for a rod).",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Warm-up 4",
     "Check 6"
@@ -102,15 +102,17 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count cubes into a line: 20, 21, 22, 23.",
+   "example": "Put 20 cubes in a line.",
    "sources": [
+    "Warm-up 4",
+    "Check 6",
     "Check 7"
    ]
   },

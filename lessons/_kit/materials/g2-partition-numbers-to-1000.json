@@ -11,6 +11,7 @@
   "base10_units",
   "pv_chart",
   "part_whole_mat",
+  "cubes",
   "ten_frames",
   "coins_notes",
   "clock"
@@ -44,9 +45,11 @@
    "example": "Put 7 counters in a ten frame and 6 in another.",
    "sources": [
     "Warm-up 1",
+    "Check 6",
     "We Do (slide 12)",
     "You Do (slide 16)",
-    "2 · ★"
+    "2 · ★",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -67,9 +70,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 17)",
-    "... 7 more"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -82,40 +83,39 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 673 with base 10: 6 flats, 7 rods, 3 cubes.",
+   "example": "Build 60 + 2 + 400 with flats, rods and cubes.",
    "sources": [
     "Warm-up 4",
-    "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
-    "... 7 more"
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 738 with base 10: 7 flats, 3 rods, 8 cubes.",
+   "example": "Build 500 + 3 + 8 with 5 flats and 11 cubes.",
    "sources": [
     "Warm-up 4",
-    "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 14)",
-    "... 9 more"
+    "You Do (slide 23)",
+    "... 1 more"
    ]
   },
   {
@@ -128,11 +128,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 137 and 390 on 2 place value charts.",
+   "example": "Build 38 on a place value chart with counters.",
    "sources": [
     "Check 6",
     "We Do (slide 13)",
-    "You Do (slide 22)",
     "You Do (slide 25)"
    ]
   },
@@ -157,6 +156,21 @@
     "You Do (slide 15)",
     "You Do (slide 17)",
     "... 6 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count on the cubes in 1s.",
+   "sources": [
+    "Check 7"
    ]
   },
   {

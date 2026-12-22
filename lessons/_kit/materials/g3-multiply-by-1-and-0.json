@@ -4,14 +4,37 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "mult_chart",
   "plates",
   "string",
-  "counters",
   "number_line"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 5 rows of 6 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "You Do (slide 29)",
+    "... 1 more"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -22,17 +45,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 3 cubes on each plate.",
+   "example": "Put 14 cubes on 1 plate.",
    "sources": [
     "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 10 more"
+    "You Do (slide 16)",
+    "... 16 more"
    ]
   },
   {
@@ -60,7 +83,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "37 plates: what goes on each to make 0? Nothing: 0.",
+   "example": "Put out 15 empty plates.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -70,7 +93,7 @@
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 15 more"
+    "... 19 more"
    ]
   },
   {
@@ -83,27 +106,10 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Match the cards with string.",
+   "example": "Match the same numbers with string.",
    "sources": [
     "You Do (slide 21)",
     "7 · ★★★"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 8 groups of 3 counters.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 4",
-    "Support line (Student sheet note)"
    ]
   },
   {
@@ -127,6 +133,11 @@
    "item": "Student sheet",
    "file": "lessons/g3-multiply-by-1-and-0/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-multiply-by-1-and-0/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -148,5 +159,5 @@
   }
  ],
  "support_line": "Paper plates and cubes, counters, a multiplication chart.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

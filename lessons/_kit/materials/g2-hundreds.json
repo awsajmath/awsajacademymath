@@ -4,28 +4,46 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
   "base10_flats",
   "base10_rods",
-  "base10_units",
-  "straws",
   "pv_chart",
+  "digit_cards",
+  "base10_units",
+  "cubes",
+  "straws",
   "coins_notes",
   "clock"
  ],
  "materials": [
   {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "10 rods is the same as 1 flat: 100.",
+   "example": "Put out 10 hundreds counters.",
    "sources": [
-    "Check 6",
+    "You Do (slide 25)",
+    "You Do (slide 29)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 5 hundreds flats. They are the bags.",
+   "sources": [
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
@@ -33,7 +51,8 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "... 14 more"
+    "You Do (slide 16)",
+    "... 13 more"
    ]
   },
   {
@@ -46,7 +65,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 9 rods. Add 1 more: 10 rods.",
+   "example": "Lay 10 rods on a flat: they cover it. 100 is 10 tens.",
    "sources": [
     "Warm-up 4",
     "Check 5",
@@ -57,48 +76,6 @@
     "You Do (slide 21)",
     "You Do (slide 23)",
     "... 1 more"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build 26. Take away 9: take 6, exchange a rod, take 3 more: 17.",
-   "sources": [
-    "Warm-up 4",
-    "Check 5",
-    "Check 6",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
-   ]
-  },
-  {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "50 straws per student (550 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Use base 10 flats (or bags of 100 straws). Count them: 100, 200, 300.",
-   "sources": [
-    "Warm-up 1",
-    "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
-    "... 10 more"
    ]
   },
   {
@@ -114,6 +91,68 @@
    "example": "Base 10 flats and rods; a place value chart with a Hundreds column.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Hold up each number card.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes. Take away 3 more.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take away 6 cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Lay 5 straws to make the pentagon.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {

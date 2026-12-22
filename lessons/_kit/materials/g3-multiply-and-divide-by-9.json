@@ -6,7 +6,6 @@
  "manipulatives": [
   "counters",
   "cubes",
-  "straws",
   "ten_frames",
   "mult_chart",
   "plates",
@@ -20,59 +19,47 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "40 counters per student (440 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 40,
+   "class_total": 440,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 90 counters.",
+   "example": "Put 9 counters in each of 4 ten frames.",
    "sources": [
     "Warm-up 1",
     "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 13)",
-    "... 10 more"
+    "1 · ★",
+    "... 1 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 7 groups of 9 cubes, 1 for each team.",
+   "example": "Take 11 cube sticks of 10.",
    "sources": [
+    "I Do (slide 9)",
     "You Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
     "You Do (slide 19)",
     "2 · ★",
-    "7 · ★★★"
-   ]
-  },
-  {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Make 5 groups of 9 straws, 1 group for each prism.",
-   "sources": [
-    "You Do (slide 16)",
     "4 · ★★",
-    "Exit 1"
+    "6 · ★★",
+    "... 3 more"
    ]
   },
   {
@@ -133,7 +120,7 @@
    "type": "real",
    "print_instead": "nets printed on card",
    "used_in": "lesson",
-   "example": "Make 5 groups of 9 straws, 1 group for each prism.",
+   "example": "Make 5 cube sticks of 9: 1 stick for each prism.",
    "sources": [
     "You Do (slide 16)",
     "4 · ★★"
@@ -157,15 +144,16 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take 4 ten rods.",
+   "example": "Make 75 and 18 with base 10 rods and cubes.",
    "sources": [
+    "Warm-up 3",
     "Check 5",
     "Check 6"
    ]
@@ -173,15 +161,16 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take 4 ten rods.",
+   "example": "Make 75 and 18 with base 10 rods and cubes.",
    "sources": [
+    "Warm-up 3",
     "Check 5",
     "Check 6"
    ]

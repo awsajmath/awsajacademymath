@@ -6,14 +6,13 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "cubes",
-  "pv_chart",
-  "coins_notes",
-  "containers",
-  "grid_paper",
-  "stickers",
   "base10_flats",
   "base10_rods",
+  "base10_units",
+  "pv_chart",
+  "coins_notes",
+  "grid_paper",
+  "stickers",
   "straws"
  ],
  "materials": [
@@ -54,29 +53,62 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
-    "Check 5",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "... 16 more"
+    "We Do (slide 12)",
+    "... 10 more"
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "9 flats per student (99 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 9,
+   "class_total": 99,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 900 ml with 9 flats.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 14)",
+    "You Do (slide 19)",
+    "5 · ★★★"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 417: 4 flats, 1 rod and 7 cubes.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 14)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill a jug with 900 ml of water (or use 9 cubes, 1 cube = 100 ml).",
+   "example": "Put them together. Exchange 10 cubes for 1 rod.",
    "sources": [
-    "You Do (slide 19)",
-    "5 · ★★★"
+    "We Do (slide 14)"
    ]
   },
   {
@@ -92,14 +124,14 @@
    "example": "Make 42 with place value counters on a H | T | O chart.",
    "sources": [
     "Check 5",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 10 more"
+    "... 11 more"
    ]
   },
   {
@@ -115,22 +147,6 @@
    "example": "Put a sticky note on each column that needs an exchange.",
    "sources": [
     "We Do (slide 12)"
-   ]
-  },
-  {
-   "id": "containers",
-   "item": "Jugs, cups and containers with water or rice",
-   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 2,
-   "class_total": 8,
-   "type": "real",
-   "print_instead": "picture card of the jug scale",
-   "used_in": "lesson",
-   "example": "Fill a jug with 900 ml of water (or use 9 cubes, 1 cube = 100 ml).",
-   "sources": [
-    "You Do (slide 19)",
-    "5 · ★★★"
    ]
   },
   {
@@ -161,36 +177,6 @@
    "example": "Put a sticky note on each column that needs an exchange.",
    "sources": [
     "We Do (slide 12)"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "1 flat per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 1 hundred flat.",
-   "sources": [
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay 10 ten rods on it: they cover it.",
-   "sources": [
-    "Check 6"
    ]
   },
   {

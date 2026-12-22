@@ -11,8 +11,8 @@
   "angle_tools",
   "base10_rods",
   "base10_units",
+  "cubes",
   "clock",
-  "timer",
   "string",
   "weights"
  ],
@@ -70,7 +70,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Slide a ruler between them: the gap stays the same.",
+   "example": "Slide a ruler between the pencils from end to end.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -144,6 +144,21 @@
    ]
   },
   {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put the 11 cubes together.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
    "id": "clock",
    "item": "Geared or paper clock",
    "amount": "1 clock per student (11 for the class with the teacher set)",
@@ -153,22 +168,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Watch a timer for 1 minute. Count in 5s on the clock marks: 5, 10 ... 60.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "timer",
-   "item": "Sand timer or stopwatch",
-   "amount": "1 for the class",
-   "per": "class",
-   "per_amount": 1,
-   "class_total": 1,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Watch a timer for 1 minute. Count in 5s on the clock marks: 5, 10 ... 60.",
+   "example": "Watch the second hand on a classroom clock.",
    "sources": [
     "Warm-up 4"
    ]
@@ -183,7 +183,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hold a string with a weight on the end. It hangs straight down: vertical.",
+   "example": "Hold a string with a weight on the end.",
    "sources": [
     "Warm-up 3"
    ]
@@ -198,7 +198,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hold a string with a weight on the end. It hangs straight down: vertical.",
+   "example": "Hold a string with a weight on the end.",
    "sources": [
     "Warm-up 3"
    ]

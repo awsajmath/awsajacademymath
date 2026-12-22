@@ -7,7 +7,6 @@
   "counters",
   "paper_to_fold",
   "ruler",
-  "string",
   "geoboard",
   "grid_paper",
   "stickers",
@@ -77,26 +76,6 @@
    ]
   },
   {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Join the stickers in order with string.",
-   "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "You Do (slide 21)"
-   ]
-  },
-  {
    "id": "geoboard",
    "item": "Geoboard and bands",
    "amount": "1 board per student (11 for the class with the teacher set)",
@@ -106,7 +85,7 @@
    "type": "real",
    "print_instead": "dot paper",
    "used_in": "lesson",
-   "example": "Use a floor grid or a geoboard.",
+   "example": "Find each point on a geoboard: across first, then up.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -144,15 +123,9 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk across first, then up, to each point. Put a sticker on it.",
+   "example": "Put a sticker on A, B and C on a grid.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "Exit 1",
-    "You Do (slide 21)"
+    "Exit 1"
    ]
   },
   {
@@ -180,7 +153,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange 1 note for 2 coins of 50 dh. Give back 50 dh.",
+   "example": "Exchange 1 bill for 2 coins of 50 dh.",
    "sources": [
     "Warm-up 3"
    ]

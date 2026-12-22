@@ -44,7 +44,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 15: 1 rod (10) and 5 cubes.",
+   "example": "Build 15: 1 ten rod and 5 cubes.",
    "sources": [
     "You Do (slide 27)"
    ]
@@ -59,7 +59,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 15: 1 rod (10) and 5 cubes.",
+   "example": "Build 15: 1 ten rod and 5 cubes.",
    "sources": [
     "You Do (slide 27)"
    ]
@@ -97,8 +97,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Counters, ten frames and a number track 10 to 20 on the tables.",
+   "example": "Put a counter on 15 on your desk number track.",
    "sources": [
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },

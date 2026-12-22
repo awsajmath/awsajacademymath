@@ -5,14 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
+  "counters",
+  "base10_flats",
   "base10_rods",
   "base10_units",
   "cubes",
   "number_line",
   "pv_chart",
-  "coins_notes",
-  "counters",
-  "base10_flats",
   "plates"
  ],
  "materials": [
@@ -26,9 +25,50 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Base 10, place value counters, a place value chart and a number line.",
+   "example": "Build 328 with place value counters.",
    "sources": [
+    "We Do (slide 11)",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 18 counters into 2 cups, 1 at a time.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 476: 4 flats, 7 rods, 6 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "... 6 more"
    ]
   },
   {
@@ -41,35 +81,40 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 83 with 8 rods and 3 cubes. Add them.",
+   "example": "Exchange 10 rods for 1 flat.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
     "Check 5",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 16 more"
+    "We Do (slide 10)",
+    "... 14 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 45 with 4 rods and 5 cubes.",
+   "example": "Push the cubes together and exchange 10 cubes for 1 rod.",
    "sources": [
+    "Warm-up 3",
     "Check 5",
     "Check 6",
-    "You Do (slide 17)",
-    "3 · ★★★"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 8 more"
    ]
   },
   {
@@ -82,12 +127,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Add 7 cubes: 291.",
+   "example": "Add 7 cubes one at a time.",
    "sources": [
     "Warm-up 2",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
     "We Do (slide 13)",
-    "You Do (slide 24)",
-    "You Do (slide 27)"
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "... 8 more"
    ]
   },
   {
@@ -115,62 +165,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 156 with base 10 on a place value chart.",
+   "example": "Base 10, place value counters, a place value chart and a number line.",
    "sources": [
-    "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 10 more"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put the notes together. Exchange 10 QR 1 notes for 1 QR 10 note.",
-   "sources": [
-    "You Do (slide 22)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Share 18 counters into 2 cups, 1 at a time.",
-   "sources": [
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 252 with base 10: 2 flats, 5 rods, 2 cubes.",
-   "sources": [
-    "Check 5"
+    "Support line (Student sheet note)"
    ]
   },
   {

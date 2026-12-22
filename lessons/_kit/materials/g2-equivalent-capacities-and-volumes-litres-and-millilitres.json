@@ -4,12 +4,12 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "base10_flats",
+  "pv_counters",
+  "counters",
   "base10_rods",
   "base10_units",
   "plates",
   "containers",
-  "counters",
   "ten_frames",
   "clock",
   "balance",
@@ -17,21 +17,39 @@
  ],
  "materials": [
   {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Exchange each rod for a flat: 3 flats and 7 flats: 1,000.",
+   "example": "Show 6 hundreds counters.",
    "sources": [
     "I Do (slide 10)",
     "We Do (slide 13)",
     "You Do (slide 16)",
     "2 · ★★",
+    "Exit 2",
+    "You Do (slide 20)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 6 and 7 counters on 2 ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 13)",
     "Exit 2",
     "You Do (slide 20)",
     "You Do (slide 24)"
@@ -51,10 +69,7 @@
    "sources": [
     "Warm-up 3",
     "Check 5",
-    "I Do (slide 10)",
-    "We Do (slide 13)",
-    "Exit 2",
-    "You Do (slide 20)"
+    "I Do (slide 10)"
    ]
   },
   {
@@ -67,7 +82,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take away 4 rods. Exchange 1 rod for 10 cubes.",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Warm-up 3",
     "I Do (slide 10)"
@@ -83,7 +98,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Pour ten 100 mL cups into a 1 L jug.",
+   "example": "Pour 100 mL cups into a 1 L jug until it is full.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -117,21 +132,6 @@
     "We Do (slide 14)",
     "You Do (slide 15)",
     "... 10 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 6 and 7 counters on 2 ten frames.",
-   "sources": [
-    "Warm-up 1"
    ]
   },
   {
