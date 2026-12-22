@@ -185,7 +185,9 @@
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
     const card = cardPicShown(box);   // multi-part look: its own picture stays, the step keeps its column
     pic = card ? '' : pic || slidePic(st);
-    box.querySelector('.ps-parts').innerHTML = pic;
+    const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || !st.moSeen, was = Mo && fwd ? Mo.shot(host) : null, fresh = i === 0 || L2[i - 1].stage !== x.stage;   // tk/motion.js
+    if (Mo && !fwd && host._mo) host._mo.stop();
+    host.innerHTML = pic;
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text)}</span></div>`;
@@ -201,6 +203,10 @@
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;   // All steps comes after the answer (Write it)
     box.dataset.step = String(i + 1);
     foldBtn(st, show); stageRow(st, show, x.stage);
+    // the picture moves from the step before to this one (tk/motion.js): going forward only
+    const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
+    st.moAt = i; st.moSeen = true;
+    if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: x.text, fresh, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
   }
   function paintWrite(st, show) {
@@ -280,6 +286,8 @@
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
   }
 
+  // the shared motion kit (tk/motion.js)
+  if (!window.AwsajMotion && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'tk/motion.js'; document.head.appendChild(sc); } catch (e) { } }
   // the problem types' Make it and See it (cpa_types.js), loaded beside this file
   if (!window.AwsajCPATypes && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; document.head.appendChild(sc); } catch (e) { } }
   window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON ? pre(el) : null, paintPre, paintWrite, paintKnow, sayOf, pic: null };
