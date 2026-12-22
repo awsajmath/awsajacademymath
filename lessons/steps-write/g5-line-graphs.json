@@ -84,15 +84,15 @@
  "exit-0": {
   "goal": "We find: how far the bike has gone after 5 hours.",
   "steps": [
-   "One square on the side is 4 km.",
    "Find 5 hours at the bottom. Go up to the line.",
-   "Go across to the scale. It reads 16.",
+   "Go across to the numbers on the side. The scale goes up in 4s.",
+   "It is right on a number. Read it.",
    "So after 5 hours the bike has gone 16 km."
   ],
   "why": "Up from the time, then across, reads the distance at that time.",
   "say": [
-   "One square is 4 km.",
    "I go up from 5 hours.",
+   "Then across to the side.",
    "The distance is 16 km."
   ],
   "answer": "After 5 hours the bike has gone 16 km.",
@@ -101,17 +101,18 @@
  "exit-1": {
   "goal": "We find: how much colder London is than Doha in March.",
   "steps": [
-   "Find March at the bottom.",
-   "Go up to the London line, then across: 10 °C.",
-   "Go up to the Doha line, then across: 25 °C.",
-   "How much colder means subtract: 25 − 10 = 15.",
-   "So London is 15 °C colder than Doha in March."
+   "The London line is blue. The Doha line is red.",
+   "Find March. Go up to the London line, then across. It is 10 °C.",
+   "Go up to the Doha line, then across. It is 25 °C.",
+   "The London line is below the Doha line. Find the gap: 25 − 10.",
+   "So 25 − 10 = 15. London is 15 °C colder than Doha in March."
   ],
-  "why": "The difference between the 2 lines at March tells how much colder.",
+  "why": "The gap between the 2 lines at March shows how much colder London is.",
   "say": [
-   "How much colder means the difference.",
-   "Doha 25, London 10.",
-   "25 − 10 = 15."
+   "London is 10.",
+   "Doha is 25.",
+   "The gap is 25 − 10 = 15.",
+   "London is 15 °C colder."
   ],
   "answer": "25 − 10 = 15. London is 15 °C colder than Doha in March.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -119,15 +120,15 @@
  "ido-0": {
   "goal": "We find: how far the bike has gone after 2 hours.",
   "steps": [
-   "One square on the side is 4 km.",
    "Find 2 hours at the bottom. Go up to the line.",
-   "Go across to the scale. It is right on 8.",
+   "Go across to the numbers on the side. The scale goes up in 4s.",
+   "It is right on a number. Read it.",
    "So after 2 hours the bike has gone 8 km."
   ],
   "why": "Up from the time, then across, reads the distance at that time.",
   "say": [
-   "One square is 4 km.",
-   "Up from 2 hours, then across.",
+   "I go up from 2 hours.",
+   "Then across to the side.",
    "The distance is 8 km."
   ],
   "answer": "After 2 hours the bike has gone 8 km.",
@@ -136,15 +137,15 @@
  "wedo-0": {
   "goal": "We find: the height of the plant after 3 weeks.",
   "steps": [
-   "The labels go up in 4s. One line is 1 cm.",
    "Find 3 weeks at the bottom. Go up to the line.",
-   "Go across. Count the lines from 8: 9.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 1s. It is right on a number. Read it.",
    "So after 3 weeks the plant is 9 cm."
   ],
   "why": "Up from the time, then across, reads the height at that time.",
   "say": [
-   "One square is 1 cm.",
-   "I go up from week 3.",
+   "I go up from 3 weeks.",
+   "Then across to the side.",
    "The plant is 9 cm."
   ],
   "answer": "After 3 weeks the plant is 9 cm.",
@@ -153,15 +154,15 @@
  "wedo-1": {
   "goal": "We find: how much water is in the tank after 1 minute.",
   "steps": [
-   "The labels go up in 10s. One line is 5.",
    "Find 1 minute at the bottom. Go up to the line.",
-   "Go across to the scale. It is right on 40.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 10s. It is right on a number. Read it.",
    "So after 1 minute there are 40 liters in the tank."
   ],
   "why": "Up from the time, then across, reads the water at that time.",
   "say": [
-   "Labels go up in 10s.",
-   "One line is 5.",
+   "I go up from 1 minute.",
+   "Then across to the side.",
    "There are 40 liters."
   ],
   "answer": "After 1 minute there are 40 liters in the tank.",
@@ -170,15 +171,15 @@
  "youdo-0": {
   "goal": "We find: how far the bike has gone after 1 hour.",
   "steps": [
-   "One square on the side is 4 km.",
    "Find 1 hour at the bottom. Go up to the line.",
-   "Go across to the scale. It is right on 4.",
+   "Go across to the numbers on the side. The scale goes up in 4s.",
+   "It is right on a number. Read it.",
    "So after 1 hour the bike has gone 4 km."
   ],
   "why": "Up from the time, then across, reads the distance at that time.",
   "say": [
-   "One square is 4 km.",
    "I go up from 1 hour.",
+   "Then across to the side.",
    "The distance is 4 km."
   ],
   "answer": "After 1 hour the bike has gone 4 km.",
@@ -188,14 +189,14 @@
   "goal": "We find: the height of the plant after 5 weeks.",
   "steps": [
    "Find 5 weeks at the bottom. Go up to the line.",
-   "Go across to the scale on the side.",
-   "One line is 1 cm. It reads 14.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 1s. It is right on a number. Read it.",
    "So after 5 weeks the plant is 14 cm."
   ],
   "why": "Up from the time, then across, reads the height at that time.",
   "say": [
    "I go up from 5 weeks.",
-   "Then across.",
+   "Then across to the side.",
    "The plant is 14 cm."
   ],
   "answer": "After 5 weeks the plant is 14 cm.",
@@ -204,15 +205,15 @@
  "youdo-2": {
   "goal": "We find: the temperature in Doha in April.",
   "steps": [
-   "Check the key: red is Doha.",
-   "Find April at the bottom. Go up to the red line.",
-   "Go across to the scale. It is right on 30.",
-   "So Doha is 30 °C in April."
+   "Find the Doha line. It is red.",
+   "Find April at the bottom. Go up to the Doha line.",
+   "Go across to the numbers on the side. It is right on a number. Read it.",
+   "So the temperature in Doha in April is 30 °C."
   ],
   "why": "The key tells which line to read.",
   "say": [
-   "The key tells me which line.",
    "Red is Doha.",
+   "Up to the red line, then across.",
    "In April, Doha is 30 °C."
   ],
   "answer": "Doha is 30 °C in April.",
@@ -221,19 +222,21 @@
  "youdo-3": {
   "goal": "We find: how much the plant grew from week 1 to week 4.",
   "steps": [
-   "Read week 1: up, then across. It is 4 cm.",
-   "Read week 4: up, then across. It is 12 cm.",
-   "How much it grew means subtract: 12 − 4 = 8.",
-   "So the plant grew 8 cm."
+   "Find week 1. Go up to the line, then across. It is 4 cm.",
+   "Do the same for week 4. It is 12 cm.",
+   "The line goes up from 4 to 12. Find how far it goes up.",
+   "Write the bigger number first: 12 − 4.",
+   "So 12 − 4 = 8. The plant grew 8 cm."
   ],
-  "why": "Growth is the difference between the 2 heights.",
+  "why": "The line goes up as the plant grows. The gap between the 2 heights is how much it grew.",
   "say": [
-   "Growth is the difference.",
-   "Week 4 take away week 1.",
-   "12 − 4 = 8 cm."
+   "Week 1 is 4.",
+   "Week 4 is 12.",
+   "The gap is 12 − 4 = 8.",
+   "The plant grew 8 cm."
   ],
   "answer": "12 − 4 = 8. The plant grew 8 cm.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are read from its graph (week 1 is 4 cm, week 4 is 12 cm)."
  },
  "warm-2": {
   "goal": "We find: the mean of 10, 20 and 30.",

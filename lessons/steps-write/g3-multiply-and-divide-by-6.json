@@ -325,11 +325,11 @@
  "youdo-7": {
   "goal": "We decide: why is Jaber wrong?",
   "steps": [
-   "6 groups of 4 is 24.",
-   "6 groups of 5 is 30.",
+   "Can 25 make 6 equal groups? Try 4 in each group.",
+   "6 × 4 = 24. That is close to 25.",
+   "Now try 5 in each group. 6 × 5 = 30. That is too many.",
    "25 is between 24 and 30. It is not in the 6s.",
-   "6 groups of 4 use 24. 1 counter is left over.",
-   "So 6 × 4 = 24 and 6 × 5 = 30. Jaber is wrong: 1 is left over."
+   "So Jaber is wrong. 6 groups of 4 use 24, and 1 is left over."
   ],
   "why": "25 is not in the 6 times table, so 6 equal groups leave 1 over.",
   "say": [
