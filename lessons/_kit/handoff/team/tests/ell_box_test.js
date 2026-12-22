@@ -1,5 +1,5 @@
-// ELL box in the Support tab (Tim, 22 Dec; guide3.js echoLine): on every problem the box shows the Class echo with blanks,
-// never the raw script, and the answers come and go with Show answer.
+// ELL box in the Support tab (Tim, 22 Dec; guide3.js echoLine): on every problem the box shows the Class echo with its answers
+// filled in (Tim, 22 Dec), never the raw script, before and after Show answer.
 //   node lessons/_kit/handoff/team/tests/ell_box_test.js PORT [slug ...]     (python3 -m http.server PORT from the repo root)
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -18,12 +18,12 @@ async function one(b, slug) {
   for (let i = 0; i < n; i++) {
     await p.evaluate(i => AwsajPlayer.show(i), i); await p.waitForTimeout(90);
     const a = await box(); if (!a) continue;
-    ok(a.echo && a.blanks > 0 && !a.ans && !/[[\]*|]/.test(a.text), `${slug} slide ${i + 1} before Show answer: ${JSON.stringify(a)}`);
+    ok(a.echo && !a.blanks && a.ans > 0 && !/[[\]*|]/.test(a.text), `${slug} slide ${i + 1} before Show answer: ${JSON.stringify(a)}`);
     if (!a.has) continue;
     await p.click('button.ans:visible'); await p.waitForTimeout(200); const s = await box();
-    ok(s && s.ans === a.blanks && !s.blanks && !/[[\]*|]/.test(s.text), `${slug} slide ${i + 1} after Show answer: ${JSON.stringify(s)}`);
+    ok(s && s.ans === a.ans && !s.blanks && !/[[\]*|]/.test(s.text), `${slug} slide ${i + 1} after Show answer: ${JSON.stringify(s)}`);
     await p.click('button.ans:visible'); await p.waitForTimeout(200); const h = await box();
-    ok(h && !h.ans && h.blanks === a.blanks, `${slug} slide ${i + 1} answer hidden again: ${JSON.stringify(h)}`);
+    ok(h && h.ans === a.ans && !h.blanks, `${slug} slide ${i + 1} answer hidden again: ${JSON.stringify(h)}`);
   }
   await p.close();
 }

@@ -2,10 +2,9 @@
    - "I can" under the slide title: the lesson's objective (its studentIntro "In this lesson we will ..."; else the Title
      slide's "I can"), small, the same place and style in every grade.
    - "Students say" strip at the bottom (Tim, 11 Dec; mockups /mnt/project-files/d0/mockups/students-say-*.png): this
-     problem's sentence from the Guide's ELL access box, numbers bold blue. Before Show answer its answers are blue blanks;
-     after Show answer they fill in (bold blue) and the class echoes the whole sentence. In the sentence an answer is
-     written in square brackets: “I know 9 − 4 = [5], so 19 − 4 = [15].” An old frame's ___ stays a blank; an old full
-     sentence (no blank, no [answer]) gives the answer away, so it shows only after Show answer. No general stem.
+     problem's sentence from the Guide's ELL access box, numbers bold blue. Its answers always show, bold blue (Tim,
+     22 Dec; they were blanks until Show answer before that). In the sentence an answer is written in square brackets:
+     “I know 9 − 4 = [5], so 19 − 4 = [15].” An old frame's ___ stays a blank. No general stem.
      In the PDF view the same sentence is a blue "Students say" card in the Guide panel (guide3.js).
    Both sit in one layer over the slide (#stemLayer, no taps: the pens draw through it). The slide's fill area
    (player.js fillSlide) is told to leave their room (CSS variables on the section), so the problem still fills, large
@@ -74,10 +73,13 @@
     const quotes = [...String(txt || '').matchAll(/[“"]([^”"]{3,300})[”"]/g)].map(m => m[1].trim().replace(/\s+/g, ' ')).filter(q => q !== GEN);
     return quotes.find(x => /_{2,}|\[[^\]]+\]/.test(x)) || quotes[0] || '';
   }
-  // the sentence as HTML: numbers bold blue; [answer] a blank until shown; ___ a blank. '' when there is nothing to show yet
-  // (a full sentence with no blank and no [answer] waits for Show answer: it would give the answer away)
+  // the sentence as HTML: numbers bold blue; [answer] bold blue; ___ a blank. '' when there is no sentence
+  // Tim, 22 Dec: "I want the answer to always be shown on the echo", so every Class echo (ELL box, strip, PDF banner) comes
+  // filled in. false = blanks until Show answer or Next, as from 11 to 22 Dec
+  const ALWAYS = true;
   function sayHtml(q, shown) {
     if (!q) return '';
+    shown = shown || ALWAYS;
     if (!shown && !/_{2,}|\[[^\]]+\]/.test(q)) return '';
     q = q.replace(/\s+/g, ' ');
     const num = t => esc(t).replace(/\d+(?:[.,]\d+)*/g, n => `<span class="st-n">${n}</span>`);
@@ -95,7 +97,8 @@
   }
   const ansOn = () => { try { const A = P && P.answer; return !!(A && A.has && A.has() && A.shown()); } catch (e) { return false; } };
   // Next fills the answers in first (Tim, 11 Dec: "until show answer OR until you click through to the next problem"):
-  // the first Next on a problem whose script still has blanks reveals them; the next Next moves on
+  // the first Next on a problem whose script still has blanks reveals them; the next Next moves on. Off while ALWAYS is
+  // true: nothing is hidden, so Next moves on at once
   let revealedAt = '';
   const where = () => { try { const m = P.nav.mode(); if (m === 'sheet') { const q = P.nav.sheetQ(); return 'sheet:' + (q ? q.q : ''); } return 'slide:' + cur() + ':' + (P.pick ? P.pick() : ''); } catch (e) { return ''; } };
   // a warm-up box shows its answer in the box itself (warmans.js .wshow), so Show answer there fills that box's script
@@ -197,7 +200,7 @@
       return h && h.nextElementSibling ? sayOf(h.nextElementSibling.textContent) : ''; } catch (e) { return ''; }
   }
   const curStem = () => { const m = P && P.nav ? P.nav.mode() : 'slides'; return m === 'sheet' ? sheetStem() : ellStem(cur(), P.pick ? P.pick() : -1); };
-  const hidden = () => { const q = curStem(); return !!q && /\[[^\]]+\]/.test(q) && !ansShown(); };
+  const hidden = () => { if (ALWAYS) return false; const q = curStem(); return !!q && /\[[^\]]+\]/.test(q) && !ansShown(); };
   function reveal() { revealedAt = where(); draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched(); }
   function refill() { reserve(); try { P.show(cur()); } catch (e) { } draw(); }
   function set(which, v) {
@@ -251,7 +254,7 @@
     layer = document.createElement('div'); layer.id = 'stemLayer'; layer.setAttribute('aria-live', 'polite'); layer.hidden = true;
     document.getElementById('stage').appendChild(layer);
     if (on) refill(); else draw();
-    // Next (button, arrow keys, Page Down) first fills in the answers of a script with blanks
+    // Next (button, arrow keys, Page Down) first fills in the answers of a script with blanks (only when ALWAYS is false)
     const wantsReveal = () => { if (!echoOn()) return false; const m = P.nav.mode();
       if (m === 'sheet' ? !(banner && !banner.hidden) : !(document.querySelector('#stemLayer:not([hidden]) .st-say'))) return false; return hidden(); };
     const step0 = P.step;

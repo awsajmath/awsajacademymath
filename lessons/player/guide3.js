@@ -459,7 +459,7 @@
   }
   // Show answer turned on or off (button, A key): the Students say card fills in or goes back to blanks
   let ssOn = null, ssAns = null;           // set on the first check, so a first click (the groups picker) does not redraw the card
-  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()), o = !!(S && S.say && S.say()); if (ssOn === null) { ssOn = o; ssAns = a; if (a && document.querySelector('.g3echo')) sched(); return; } if (a !== ssAns || o !== ssOn) { const so = o !== ssOn; ssAns = a; ssOn = o; if (so || ssShown || a || document.querySelector('.g3echo')) sched(); } }, 60);
+  const ssCheck = () => setTimeout(() => { const S = window.AwsajStems, a = !!(S && S.ansShown && S.ansShown()), o = !!(S && S.say && S.say()); if (ssOn === null) { ssOn = o; ssAns = a; return; } if (a !== ssAns || o !== ssOn) { const so = o !== ssOn; ssAns = a; ssOn = o; if (so || ssShown || a) sched(); } }, 60);
   document.addEventListener('click', ssCheck, true); document.addEventListener('keyup', ssCheck);
   window.addEventListener('awsaj-class', () => sched());                   // Class setup (home page) or another tab changed it
   window.addEventListener('storage', e => { if (e.key === 'awsaj_class' || String(e.key || '').startsWith(SHOW_K)) { syncSettings(); sched(); } });
@@ -485,15 +485,13 @@
     return s;
   }
   // The ELL box shows the Class echo script the way the strip does (Tim, 22 Dec: the box printed the raw script, "I draw [4]
-  // worms", answer and all): the key idea line, then the answer line with blanks that fill in on Show answer. The note's own
-  // line stays in the page (hidden), so stems.js and the Teacher words still read it. null: a line with no script (a teacher tip)
+  // worms"): the key idea line, then the answer line, answers always filled in, bold blue. The note's own line stays in the
+  // page (hidden), so stems.js and the Teacher words still read it. null: a line with no script (a teacher tip)
   function echoLine(e) {
     const SS = window.AwsajStems; if (!SS || !SS.sayOf || !SS.sayHtml) return null;
     const m = txt(e).match(/^(?:ELL access:?\s*)?(?:Students say|Frame):\s*[“"]([^”"]+)[”"]\s*([\s\S]*)$/); if (!m) return null;
-    const shown = SS.ansShown(), blank = /_{2,}|\[[^\]]+\]/.test(m[1]), sh = SS.sayHtml(m[1], shown);
-    const [idea, ans] = sh.split('<br>'), c = document.createElement('div'); c.className = 'g3echo';
-    c.innerHTML = '<b class="g3echo-k">Class echo</b>' + (sh ? `<p>${idea}</p>` + (ans ? `<p>${ans}</p>` : '') : '') +
-      (shown ? '' : `<small>${blank ? 'Answers fill in with Show answer.' : 'Shows with Show answer.'}</small>`) +
+    const [idea, ans] = SS.sayHtml(m[1], true).split('<br>'), c = document.createElement('div'); c.className = 'g3echo';
+    c.innerHTML = `<b class="g3echo-k">Class echo</b><p>${idea}</p>` + (ans ? `<p>${ans}</p>` : '') +
       (m[2].trim() ? `<p class="g3echo-t"><b>Teacher:</b> ${esc(m[2].trim())}</p>` : '');
     return c;
   }
@@ -732,7 +730,6 @@
       const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
         html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
-          (!shown ? `<small>${sh ? 'Answers fill in with Show answer.' : 'Shows with Show answer.'}</small>` : '') +
           `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
     }
     if (AP) card.classList.add('g3teach', 'g3grpbox', 'g3c-teach');
