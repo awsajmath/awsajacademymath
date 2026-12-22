@@ -168,7 +168,7 @@
     if (/[a-z] : [a-z]|circle the one that is not|on the bottom|circle all\b.* make \d|which one\?/i.test(q) && k !== 'more' && k !== 'ord') return true;
     if (/\bexchange\b|\b3 dice\b|\bthirds?\b.*remaining|\broman\b/i.test(q) || /\d there\b.*\d there\b/i.test(at)) return true;
     if (k === 'even') { const v = numsOf(q); return v.length > 0 && !v.includes(J.n); }
-    if (k === 'count' && (/^circle all\b.* with \d|\bnot circled\b|^sort\b/i.test(q) || J.n && /\bfind zero\b/i.test(q) || (q.match(/\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\b ?□/gi) || []).length > 1)) return true;
+    if (k === 'count' && (/^\W*circle all\b.* with \d|\bnot circled\b|^\W*sort\b/i.test(q) || J.n && /\bfind zero\b/i.test(q) || (q.match(/\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\b ?□/gi) || []).length > 1)) return true;
     if (k === 'sum' && /count each group/i.test(q) && (at.match(/[a-z]+ \d+/gi) || []).length > 3) return true;
     if (k === 'count') return !J.word && (u.test(q.replace(/\blast number\b/i, '')) && !J.n0 || /how many (?:full )?tens|□ tens?\b|(?<!circle the )groups? of (?!10\b|ten\b)\d|groups of ten\. □ tens/i.test(q) || /\b(?:doubl|halv)/i.test(at) || J.give && (numsOf(q).length > 1 && !/draw \d+ counters?\.?$/i.test(q) || /for each/i.test(q)));
     if (/\d ?[+\-] ?\d+ ?= ?\d+ ?[+\-] ?\d+.*\bright\b/i.test(q) && !J.same) return true;

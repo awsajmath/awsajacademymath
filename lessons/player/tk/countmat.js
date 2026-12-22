@@ -69,7 +69,7 @@
   const def = {
     // Show me with the set-up's own things (one-to-one: touch each once, the last number tells how many)
     demo(ctx, P) {
-      const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.target != null ? s0.target : s0.it.length + (s0.from || 0); if (s0.from || !s0.it.length && !/\b(0|zero|none|no|empty)\b/i.test(C.read(P).at)) return null;
+      const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.target != null ? s0.target : s0.it.length + (s0.from || 0); if (/not circled/i.test(C.read(P).q) || s0.from || !s0.it.length && !/\b(0|zero|none|no|empty)\b/i.test(C.read(P).at)) return null;
       const w = [label(s0, 1), label(s0, 2)], give = s0.target != null && !C.jobs(P).some(J => J.kind === 'count' && J.n === n);
       if (give) { const J = { kind: 'count', n, give: 1 }, t = C.read(P).q; if (!new RegExp('(?<!\\d)' + n + '(?!\\d)').test(t) || !/\b(give|put|draw|color|colour|count|show|take|get|make|find|circle)\b/i.test(t)) return null; const sc = C.scenes(Object.assign({ out: s0.it.length }, J), w); return sc && C.fromScenes(J, sc, { hint: `Now you try: count out ${n}.` }); }
       return C.things(ctx, P, w, J => /^(count|groups)$/.test(J.kind) ? n === J.n : J.kind === 'skip' ? !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : true, { set: { n } });
