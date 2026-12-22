@@ -54,30 +54,33 @@
     }
     const brace = (x1, x2, y, up, c, id) => { const m = (x1 + x2) / 2, s = up ? -1 : 1, r = Math.min(12, (x2 - x1) / 5);
       return `<path data-id="${id}" d="M${f1(x1)} ${f1(y)}q0 ${s * r} ${r} ${s * r}H${f1(m - r)}q${r} 0 ${r} ${s * r}q0 ${-s * r} ${r} ${-s * r}H${f1(x2 - r)}q${r} 0 ${r} ${-s * r}" fill="none" stroke="${c}" stroke-width="4" pointer-events="none"/>`; };
-    const cross = (p, bar) => { const xs = p.poly.map(q => q[0]), ys = p.poly.map(q => q[1]), w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys), r = bar ? Math.min(26, w * 0.32, h * 0.32) : clamp(Math.sqrt(FS.area(p.poly)) * 0.3, 5, 24), [cx, cy] = p.c;
+    const cross = (p, bar) => { const x0 = Math.min(...p.poly.map(q => q[0])), w0 = Math.max(...p.poly.map(q => q[0])) - x0, h0 = Math.max(...p.poly.map(q => q[1])) - Math.min(...p.poly.map(q => q[1]));
+      if (bar && w0 < 26 && h0 > w0 * 2) { const k = Math.min(h0 * 0.32, 24); return `<path class="fh-x" d="M${f1(x0 + w0 * 0.2)} ${f1(p.c[1] + k)}L${f1(x0 + w0 * 0.8)} ${f1(p.c[1] - k)}" stroke="#A3320A" stroke-width="${w0 < 12 ? 2.5 : 4}" stroke-linecap="round" fill="none" pointer-events="none"/>`; }
+      const xs = p.poly.map(q => q[0]), ys = p.poly.map(q => q[1]), w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys), r = bar ? Math.min(26, w * 0.32, h * 0.32) : clamp(Math.sqrt(FS.area(p.poly)) * 0.3, 5, 24), [cx, cy] = p.c;
       return `<path class="fh-x" d="M${f1(cx - r)} ${f1(cy - r)}L${f1(cx + r)} ${f1(cy + r)}M${f1(cx + r)} ${f1(cy - r)}L${f1(cx - r)} ${f1(cy + r)}" stroke="#A3320A" stroke-width="5" stroke-linecap="round" fill="none" pointer-events="none"/>`; };
     /* ---------------- the picture, in a room of W x H (css px, so a font size is its size on screen) */
     function render(D, rep, W, H, z) {
       const R = D.rows, n = R.length, F = clamp(Math.min(H * 0.075, W * 0.042), 24, 46) * Math.min(z || 1, 1.25), pad = 16;
+      if (H < 250 && rep !== 'bar' && rep !== 'line' && D.rows.length > 1 && D.nc === 'a' || (D.L && D.L.note && H < 250 && rep !== 'bar' && rep !== 'line' && D.rows.length > 1)) { D = Object.assign({}, D, { note: null, L: Object.assign({}, D.L, { note: null }) }); }
       const nt = D.note || (D.L && D.L.note), noteFs = nt ? fitF(nt, W - 40, F, 18) : 0, noteH = nt ? noteFs * (hasF(nt) ? 2.3 : 1.6) + 8 : 0;
       const HH = H - noteH - pad * 2; let g = '';
       const maxW = Math.max(...R.map(r => r.W || 1)), L0 = D.L || { labs: [], vals: [], ov: {}, un: {} };
       const partOf = (ri, i, r, p, o) => { const ch = r.c[i] || 'w', f = COLS[ch] || COLS.w;
         return `<g data-id="p${ri}_${i}" data-on="${ch}"><path d="${p.path}" fill="${f[0]}" stroke="${o.thin ? 'none' : TC.k}" stroke-width="${o.sw}" stroke-linejoin="round"/>${ch === 'x' ? cross(p, o.bar) : ''}</g>`; };
-      const ptxt = (ri, i, r, p, w, h, fs0) => { const t = r.pt && r.pt[i]; if (t == null || t === '') return ''; const fs = fitF(t, w * (/^\d+$/.test(t) ? 0.74 : 0.86), Math.min(fs0, hasF(t) ? h * 0.36 : h * 0.62), 9); return fs < 13 ? '' : rich(p.c[0], p.c[1], t, fs, r.pc || 'k', 'middle', `t${ri}_${i}`); };
+      const ptxt = (ri, i, r, p, w, h, fs0) => { const t = r.pt && r.pt[i]; if (t == null || t === '') return ''; const lt = r.pt.reduce((a, b) => (b && width(b, 20) > width(a, 20) ? b : a), t), fs = fitF(r.uq ? t : lt, w * (/^\d+$/.test(lt) ? 0.74 : 0.86), Math.min(fs0, hasF(t) ? h * 0.36 : h * 0.62), 9); return fs < 13 ? '' : rich(p.c[0], p.c[1], t, fs, r.pc || 'k', 'middle', `t${ri}_${i}`); };
       if (rep === 'bar') {
         const Ls = R.map(r => r.lab).concat(L0.labs).filter(Boolean), Rs = R.map(r => r.val).concat(L0.vals).filter(Boolean), lf = F * 1.05;
         const lw = Ls.length ? clamp(Math.max(...Ls.map(s => width(s, lf))) + 30, 70, W * 0.26) : pad, rw = Math.max(Rs.length ? clamp(Math.max(...Rs.map(s => width(s, lf))) + 30, 70, W * 0.3) : 0, D.rr ? W * D.rr : pad);
-        const bw = Math.min(W - lw - rw, 1300), X = lw + (W - lw - rw - bw) / 2, wg = maxW > 1 ? 14 : 0, Uw = (bw - (maxW - 1) * wg) / maxW;
-        const oT = r => (r.over && r.over.t) || L0.ov[R.indexOf(r)], uT = r => (r.under && r.under.t) || L0.un[R.indexOf(r)], oh = r => (oT(r) ? F * (hasF(oT(r)) ? 2.5 : 1.5) + 34 : 0), uh = r => (uT(r) ? F * (hasF(uT(r)) ? 2.5 : 1.5) + 34 : 0), pw0 = r => Uw / r.d, fewR = r => n === 1 && r.pt && /^\d+$/.test(String(r.pt.filter(Boolean).pop() || '')) && width(String(r.pt.filter(Boolean).pop()), 19) > pw0(r) * 0.74, extra = R.reduce((a, r) => a + oh(r) + uh(r), 0), hF = fewR(R[0]) ? F * 1.5 : 0;
-        const gapR = 0.34, rh = clamp((HH - extra - hF) / (n + (n - 1) * gapR), 16, n === 1 ? Math.min(300, HH * 0.6, maxW > 2 ? Math.max(90, Uw) : 999) : Math.min(200, HH * 0.42)), gp = rh * gapR;
-        let y = pad + (hF && !R[0].over ? hF : 0) + Math.max(0, (HH - hF - (n * rh + (n - 1) * gp + extra)) / 2); const tops = [], ends = [];
+        const bw = Math.min(W - lw - rw, 1300), X = lw + (W - lw - rw - bw) / 2, wg = maxW > 1 ? 14 : 0, wrap = n === 1 && maxW > 3, cols = wrap ? Math.ceil(maxW / 2) : maxW, Uw = (bw - (cols - 1) * wg) / cols, lg = wrap ? F * 1.7 : 0;
+        const oT = r => (r.over && r.over.t) || L0.ov[R.indexOf(r)], uT = r => (r.under && r.under.t) || L0.un[R.indexOf(r)], oh = r => wrap ? 0 : (oT(r) ? F * (hasF(oT(r)) ? 2.5 : 1.5) + 34 : 0), uh = r => (uT(r) ? F * (hasF(uT(r)) ? 2.5 : 1.5) + 34 : 0), pw0 = r => Uw / r.d, fewR = r => n === 1 && r.pt && /^\d+$/.test(String(r.pt.filter(Boolean).pop() || '')) && width(String(r.pt.filter(Boolean).pop()), 19) > pw0(r) * 0.74, extra = R.reduce((a, r) => a + oh(r) + uh(r), 0), hF = wrap || fewR(R[0]) ? F * 1.5 : 0;
+        const gapR = 0.34, rh = wrap ? clamp((HH - hF - lg) / 2, 16, 200) : clamp((HH - extra - hF) / (n + (n - 1) * gapR), 16, n === 1 ? Math.min(300, HH * 0.6, maxW > 2 ? Math.max(90, Uw) : 999) : Math.min(200, HH * 0.42)), gp = rh * gapR;
+        let y = pad + (hF && (wrap || !R[0].over) ? hF : 0) + Math.max(0, (HH - hF - (wrap ? 2 * rh + lg : n * rh + (n - 1) * gp + extra)) / 2); const tops = [], ends = [];
         const px = (r, i) => { const k = Math.min((r.W || 1) - 1, Math.floor(i / r.d)); return X + k * (Uw + wg) + (i - k * r.d) * Uw / r.d; };
         const pe = (r, i) => { const k = Math.max(0, Math.ceil(i / r.d) - 1); return X + k * (Uw + wg) + (i - k * r.d) * Uw / r.d; };
         R.forEach((r, ri) => {
-          y += oh(r); tops.push(y); const Wn = r.W || 1; let cuts = '';
+          y += oh(r); tops.push(y); const Wn = r.W || 1, y0 = y; let cuts = '';
           for (let k = 0; k < Wn; k++) {
-            const bx = X + k * (Uw + wg), P = r.uq ? uqParts('bar', r.uq, bx, y, Uw, rh) : FS.parts('bar', r.d, bx, y, Uw, rh), pw = Uw / r.d, thin = pw < 9;
+            y = y0 + (wrap && k >= cols ? rh + lg : 0); const bx = X + (k % cols) * (Uw + wg), P = r.uq ? uqParts('bar', r.uq, bx, y, Uw, rh) : FS.parts('bar', r.d, bx, y, Uw, rh), pw = Uw / r.d, thin = pw < 9;
             P.parts.forEach((p, j) => { const i = k * r.d + j; g += partOf(ri, i, r, p, { sw: 0, thin: true, bar: true }); });
             const cx = r.uq ? P.parts.slice(1).map(p => p.poly[0][0]) : Array.from({ length: r.d - 1 }, (_, j) => bx + (j + 1) * pw);
             cx.forEach((x, j) => { const isNew = r.cut && (j + 1) % r.cut; if (r.hide) return;
@@ -85,13 +88,15 @@
             cuts += `<path data-id="e${ri}_${k}" d="M${f1(bx)} ${f1(y)}h${f1(Uw)}v${f1(rh)}h${f1(-Uw)}Z" fill="none" stroke="${TC.k}" stroke-width="5" stroke-linejoin="round" pointer-events="none"/>`;
             // parts too narrow for their count: the count stands over the last counted part of each whole
             const pn = r.pt ? r.pt.slice(k * r.d, k * r.d + r.d) : [], wide = String(pn.filter(Boolean).pop() || ''), few = fewR(r) && wide;
-            if (few) { const j = pn.reduce((a, t, i) => (t ? i : a), 0), ov = r.over; cuts += rich(bx + (j + 0.5) * pw, ov ? y + rh + F * 0.8 : y - F * 0.75, wide, F, 'k', 'middle', `t${ri}_${k}n`); }
-            else P.parts.forEach((p, j) => { cuts += ptxt(ri, k * r.d + j, r, p, r.uq ? p.poly[1][0] - p.poly[0][0] : pw, rh, F * 0.95); });
+            if (few && !(wrap && r.over)) { const j = pn.reduce((a, t, i) => (t ? i : a), 0), ov = r.over; cuts += rich(bx + (j + 0.5) * pw, ov ? y + rh + F * 0.8 : y - F * 0.75, wide, F, 'k', 'middle', `t${ri}_${k}n`); }
+            else P.parts.forEach((p, j) => { cuts += ptxt(ri, k * r.d + j, r, p, r.uq ? p.poly[1][0] - p.poly[0][0] : pw, rh, F * (n === 1 ? 1.35 : 1)); });
           }
+          if (wrap && r.over && r.over.b % r.d === 0) for (let k = 0; k < r.over.b / r.d; k++) cuts += rich(X + (k % cols) * (Uw + wg) + Uw / 2, y0 + (k >= cols ? rh + lg : 0) - F * 0.78, k ? `${k + 1} wholes` : '1 whole', F * 0.9, r.over.c || 'k', 'middle', `ot${ri}_${k}`);
+          y = wrap ? y0 + (rh + lg) / 2 : y0;
           g += cuts;
           if (r.lab) g += rich(X - 18, y + rh / 2, r.lab, Math.min(fitF(r.lab, lw - 26, lf, 16), hasF(r.lab) ? rh * 0.5 : 99), r.lc || 'k', 'end', `l${ri}`);
           if (r.val) g += rich(X + bw + 18, y + rh / 2, r.val, Math.min(fitF(r.val, rw - 26, lf * 1.05, 16), hasF(r.val) ? rh * 0.55 : 99), r.vc || 'a', 'start', `v${ri}`);
-          if (r.over) g += brace(px(r, r.over.a), pe(r, r.over.b), y - 10, true, TC[r.over.c] || TC.k, `bo${ri}`) + rich((px(r, r.over.a) + pe(r, r.over.b)) / 2, y - 32 - F * (hasF(r.over.t) ? 1.1 : 0.6), r.over.t, F, r.over.c || 'k', 'middle', `ot${ri}`);
+          if (r.over && !wrap) g += brace(px(r, r.over.a), pe(r, r.over.b), y - 10, true, TC[r.over.c] || TC.k, `bo${ri}`) + rich((px(r, r.over.a) + pe(r, r.over.b)) / 2, y - 32 - F * (hasF(r.over.t) ? 1.1 : 0.6), r.over.t, F, r.over.c || 'k', 'middle', `ot${ri}`);
           if (r.under) g += brace(px(r, r.under.a), pe(r, r.under.b), y + rh + 10, false, TC[r.under.c] || TC.k, `bu${ri}`) + rich((px(r, r.under.a) + pe(r, r.under.b)) / 2, y + rh + 32 + F * (hasF(r.under.t) ? 1.1 : 0.6), r.under.t, F, r.under.c || 'k', 'middle', `ut${ri}`);
           if (r.ring) g += `<rect data-id="r${ri}" x="${f1(X - 9)}" y="${f1(y - 9)}" width="${f1((Wn * Uw) + (Wn - 1) * wg + 18)}" height="${f1(rh + 18)}" rx="12" fill="none" stroke="${TC.a}" stroke-width="6" pointer-events="none"/>`;
           if (r.end) ends.push([pe(r, endOf(r)), ri]);
@@ -100,29 +105,31 @@
         const yT = tops[0] - 10, yB = tops[n - 1] + rh + 10;
         ends.forEach(([x, ri]) => { g += `<path data-id="d${ri}" d="M${f1(x)} ${f1(yT)}V${f1(yB)}" fill="none" stroke="${TC.a}" stroke-width="5" stroke-dasharray="12 8" pointer-events="none"/>`; });
       } else if (rep === 'line') {
-        const Ls = R.map(r => r.lab).concat(L0.labs).filter(Boolean), lf = F, lw = Ls.length ? clamp(Math.max(...Ls.map(s => width(s, lf))) + 24, 60, W * 0.24) : 34, X = lw + 14, U = (W - X - 40) / maxW;
-        const tkH = R.some(r => r.tk) ? F * (R.some(r => r.tk && Object.keys(r.tk).length > 2 && Math.max(...Object.values(r.tk).map(t => width(t, 15))) > U / r.d * 0.7) ? 3.2 : 2.1) : F * 1.35, vH = R.some(r => r.val || r.pt) || L0.vals.length ? F * (R.some(r => hasF(r.val)) || L0.vals.some(hasF) ? 2.1 : 1.4) : 14;
-        const block = clamp(HH / n, vH + tkH + 40, vH + tkH + 110), y0 = pad + Math.max(0, (HH - block * n) / 2); const ys = [], ends = [];
+        const F0 = F, tk0 = R.some(r => r.tk), k0 = 1.35 + (tk0 ? 0.75 : 0) + (R.some(r => r.pt) ? 1.4 : R.some(r => r.val) ? 1.4 : 0.3) + 1; return drawLines(n > 2 ? clamp((HH / n - 14) / k0, 12, F0) : F0); function drawLines(F) {
+        const Ls = R.map(r => r.lab).concat(L0.labs).filter(Boolean), lf = Math.max(F, 18), lw = Ls.length ? clamp(Math.max(...Ls.map(s => width(s, lf))) + 24, 60, W * 0.24) : 34, X = lw + 14, U = (W - X - 40) / maxW;
+        const tkH = R.some(r => r.tk) ? F * (R.some(r => r.tk && (r.W || 1) > 1 || r.tk && Object.keys(r.tk).length > 2 && Math.max(...Object.values(r.tk).map(t => width(t, 15))) > U / r.d * 0.7) ? 3.2 : 2.1) : F * 1.35, vH = (R.some(r => r.val || r.pt) || L0.vals.length ? F * (R.some(r => hasF(r.val)) || L0.vals.some(hasF) ? 2.1 : 1.4) : 14) + (n === 1 && L0.vals.length ? F * 0.95 : 0);
+        const block = clamp(HH / n, n > 2 ? 0 : vH + tkH + 40, vH + tkH + 110), y0 = pad + Math.max(0, (HH - block * n) / 2); const ys = [], ends = [];
         R.forEach((r, ri) => {
-          const y = y0 + block * ri + (block - vH - tkH) / 2 + vH, Wn = r.W || 1, st = U / r.d, tl = clamp(F * 0.55, 14, 24); ys.push(y);
+          const y = y0 + block * ri + (block - vH - tkH) / 2 + vH, Wn = r.W || 1, st = U / r.d, tl = clamp(F * 0.55, 7, 24); ys.push(y);
           g += `<path data-id="a${ri}" d="M${f1(X - 12)} ${f1(y)}H${f1(X + Wn * U + 12)}" fill="none" stroke="${TC.k}" stroke-width="5" stroke-linecap="round"/>`;
           for (let i = 0; i < r.c.length; i++) { const ch = r.c[i], f = COLS[ch]; if (ch === 'w') { g += `<g data-id="p${ri}_${i}" data-on="w"></g>`; continue; } g += `<g data-id="p${ri}_${i}" data-on="${ch}"><path d="M${f1(X + i * st)} ${f1(y - 7)}h${f1(st)}v14h${f1(-st)}Z" fill="${f[0]}" stroke="${f[1]}" stroke-width="2.5"${ch === 'x' ? ' stroke-dasharray="6 5"' : ''}/></g>`; }
           // labels wider than a step stand on two levels
-          const tkW = r.tk ? Math.max(...Object.values(r.tk).map(t => width(t, 15))) : 0, two = tkW > st * 0.7 && Object.keys(r.tk).length > 2;
+          const tkW = r.tk ? Math.max(...Object.values(r.tk).map(t => width(t, 15))) : 0, many = r.tk && Object.keys(r.tk).length > 2, two = tkW > st * 0.7 && many, low = r.tk && !many && Wn > 1 && Object.entries(r.tk).some(([i, t]) => i % r.d && width(t, F) > st * 0.8);
           for (let i = 0; i <= Wn * r.d; i++) { const wh = i % r.d === 0, isNew = r.cut && i % r.cut; if (r.hide && !wh) continue; g += `<path data-id="c${ri}_${i}${isNew ? 'n' : ''}" d="M${f1(X + i * st)} ${f1(y - (wh ? tl * 1.35 : tl))}V${f1(y + (wh ? tl * 1.35 : tl))}" stroke="${isNew ? TC.q : TC.k}" stroke-width="${wh ? 5 : st < 12 ? 2 : 3.5}" fill="none"/>`;
-            const t = r.tk && r.tk[i] != null ? r.tk[i] : wh ? String(i / r.d) : ''; if (t === '') continue; const fs = r.tk && r.tk[i] != null && !wh ? fitF(t, Math.max(st * (two ? 1.75 : 0.92), 22), F * 0.95, 13) : F; g += rich(X + i * st, y + tl * 1.35 + 8 + (hasF(t) ? fs : fs * 0.55) + (two && i % 2 ? fs * (hasF(t) ? 1.9 : 1.15) : 0), t, fs, r.tkc && r.tkc[i] || 'k', 'middle', `k${ri}_${i}`); }
+            const t = r.tk && r.tk[i] != null ? r.tk[i] : wh ? String(i / r.d) : ''; if (r.up && r.up[i]) g += txt(X + i * st, y - tl - F * 0.7, r.up[i], F, 'a', 'middle', `u${ri}_${i}`); if (t === '') continue; const lo1 = low && !wh; if (lo1) { g += rich(X + i * st, y + tl * 1.35 + 8 + F * 2.05, t, F, r.tkc && r.tkc[i] || 'k', 'middle', `k${ri}_${i}`); continue; } const fs = r.tk && r.tk[i] != null && !wh ? fitF(t, Math.max(st * (two ? 1.75 : 0.92), 22), F * 0.95, 13) : F; g += rich(X + i * st, y + tl * 1.35 + 8 + (hasF(t) ? fs : fs * 0.55) + (two && i % 2 ? fs * (hasF(t) ? 1.9 : 1.15) : 0), t, fs, r.tkc && r.tkc[i] || 'k', 'middle', `k${ri}_${i}`); }
           (r.pt || []).forEach((t, i) => { if (t != null && t !== '' && st > 20) g += rich(X + (i + 0.5) * st, y - tl - F * 0.55, t, fitF(t, st * 0.9, F * 0.8, 12), r.pc || 'm', 'middle', `t${ri}_${i}`); });
-          const e = endOf(r);
-          if (e && !r.nodot) g += `<circle data-id="o${ri}" cx="${f1(X + e * st)}" cy="${f1(y)}" r="${f1(clamp(F * 0.3, 9, 14))}" fill="${COLS[r.c[e - 1]][1]}" stroke="#fff" stroke-width="3"/>`;
-          if (r.val) g += rich(clamp(X + e * st, X, W - 40), y - tl - 10 - F * (hasF(r.val) ? 0.95 : 0.5), r.val, F * 1.05, r.vc || 'a', 'middle', `v${ri}`);
+          const nx = r.c.indexOf('x'), e = nx >= 0 ? nx : endOf(r), gs = r.c.indexOf('g'), at = r.took ? [nx, endOf(r)] : r.over && gs >= 0 ? [gs, endOf(r)] : null, vx = X + (at ? (at[0] + at[1]) / 2 : e) * st;
+          if (e && !r.nodot) g += `<circle data-id="o${ri}" cx="${f1(X + e * st)}" cy="${f1(y)}" r="${f1(clamp(F * 0.3, 9, 14))}" fill="${(COLS[r.c[e - 1]] || COLS.o)[1]}" stroke="#fff" stroke-width="3"/>`;
+          if (r.val) g += rich(clamp(vx, X, W - 20 - width(r.val, F * 1.05) / 2), y - tl - 10 - F * (hasF(r.val) ? 0.95 : 0.5) - (r.pt && st > 20 ? F * 0.95 : 0), r.val, F * 1.05, r.vc || 'a', 'middle', `v${ri}`);
           if (r.lab) g += rich(X - 30, y, r.lab, fitF(r.lab, lw - 20, lf, 15), r.lc || 'k', 'end', `l${ri}`);
           if (r.ring) g += `<rect data-id="r${ri}" x="${f1(X - 22)}" y="${f1(y - tl * 1.9)}" width="${f1(Wn * U + 44)}" height="${f1(tl * 3.8)}" rx="14" fill="none" stroke="${TC.a}" stroke-width="5"/>`;
           if (r.end) ends.push([X + e * st, ri]);
         });
         if (n > 1) ends.forEach(([x, ri]) => { g += `<path data-id="d${ri}" d="M${f1(x)} ${f1(ys[0] - 26)}V${f1(ys[n - 1] + 26)}" fill="none" stroke="${TC.a}" stroke-width="5" stroke-dasharray="12 8" pointer-events="none"/>`; });
+        if (D.note) g += rich(W / 2, H - pad - noteH / 2 + 2, D.note, noteFs, D.nc || 'k', 'middle', 'note'); return g; }
       } else {
         // shapes or grids: the rows side by side (or one under the other), the label under (or beside) each; every whole the same size
-        let lh; const lf = F * 1.05, allT = R.flatMap(r => [r.lab, r.val, r.under && r.under.t]).concat(L0.labs, L0.vals, Object.values(L0.un)).filter(Boolean), lh0 = allT.length ? lf * (allT.some(hasF) ? 2.35 : 1.5) + 6 : 0, ovh = R.some(r => r.over) || Object.keys(L0.ov).length ? F * 1.6 : 0;
+        let lh; const lf = F * 1.05, allT = R.flatMap(r => [r.lab, r.val, r.under && r.under.t]).concat(L0.labs, L0.vals, Object.values(L0.un)).filter(Boolean), lh0 = allT.length ? lf * (allT.some(hasF) ? 2.35 : 1.5) + 6 : 0, ovh = R.some(r => r.over) || Object.keys(L0.ov).length ? F * (R.some(r => r.over && hasF(r.over.t)) || Object.values(L0.ov).some(hasF) ? 2.5 : 1.6) : 0;
         lh = lh0; const cg = 18, gg = 46; let best = null;
         // one whole in a wide room: its label at the left and its value at the right, so the shape can be tall
         const side = n === 1 && maxW === 1 && W > HH * 1.5, HS = side ? HH + 16 : HH; if (side) lh = 0;
@@ -293,6 +300,7 @@
     /* equivalent fractions: a = {n, d, w}; to: the other bottom number (or top number) of each partner; names: what the box is */
     function pEquiv(L) {
       // L: [{ c, d (parts of the given), D (the new bottom number), form: 'mix' | '' , ask: 'n' | 'd' }]
+      if (L.length === 1 && L[0].D === 1 && L[0].c === L[0].d) return Object.assign(pWhole(L[0].d), { ans: null });
       if (!L.length || L.length > 3) return null; const st = [], ans = [], eqs = [], fl = [];
       for (const e of L) { if (!okD(e.d) || !okD(e.D) || e.d === e.D || (e.D % e.d && e.d % e.D)) return null; const C = e.c * e.D / e.d; if (Math.abs(C - Math.round(C)) > 1e-9) return null; e.C = Math.round(C); e.W = Math.max(1, Math.ceil(e.c / e.d)); if (e.W > 4 || e.W * Math.max(e.d, e.D) > 100) return null; }
       const W = Math.max(...L.map(e => e.W)), nt = (e, c, d) => e.form === 'mix' ? mx(c, d) : T(c, d), given = [];
@@ -395,7 +403,7 @@
     const mxc = (c, d, x) => x && x.dec ? decT(c, d) : x && x.mix && c > d ? mx(c, d) : T(c, d);
     const decT = (c, d) => { const p = d === 10 ? 1 : d === 100 ? 2 : d === 1000 ? 3 : 0; return p ? (c / d).toFixed(p) : String(c / d); };
     function pSub(a, b, o) {
-      o = o || {}; const D = lcm(a.d, b.d); if (D < 2 || D > (o.dec ? 1000 : 60)) return null; const ca = a.c * D / a.d, cb = b.c * D / b.d, S = ca - cb, W = Math.max(1, Math.ceil(ca / D)); if (S < 0 || cb === 0 || W > 8 || W * D > (o.dec ? 3000 : 140)) return null;
+      o = o || {}; const D = lcm(a.d, b.d); if (D < 2 || D > (o.dec ? 1000 : 60)) return null; const ca = a.c * D / a.d, cb = b.c * D / b.d, S = ca - cb, W = Math.max(1, Math.ceil(ca / D)); if (o.on) return pMiss(b, a, o); if (S < 0 || cb === 0 || W > 8 || W * D > (o.dec ? 3000 : 140)) return null;
       const conv = (a.d !== D && a.d !== 1) || (b.d !== D && b.d !== 1), la = conv ? mxc(ca, D, a) : a.t, lb = conv ? mxc(cb, D, b) : b.t, rt = o.dec ? decT(S, D) : S % D === 0 ? String(S / D) : S > D ? (o.mixed ? mx(S, D) : `${T(S, D)} = ${mx(S, D)}`) : T(S, D), st = [], R0 = row(D, W, [['o', ca]]);
       if (conv) { st.push({ say: `Show ${O(a.t)} and ${Gr(b.t)}. The parts are not the same size.`, D: { rows: [row(a.d, W, [['o', a.c]], { lab: a.t, lc: 'o' }), row(b.d, W, [['g', b.c]], { lab: b.t, lc: 'g' })] } });
         st.push({ say: `Make the parts the same size: ${U(D, 2)}. ${[[a, ca], [b, cb]].filter(q => q[0].d !== D && q[0].d !== 1).map(q => `${q[0].t} = ${mxc(q[1], D, q[0])}`).join(' and ')}.`, D: { rows: [row(D, W, [['o', ca]], { lab: la, lc: 'o', cut: a.d === D ? 0 : D / a.d }), row(D, W, [['g', cb]], { lab: lb, lc: 'g', cut: b.d === D ? 0 : D / b.d })] } }); }
@@ -421,7 +429,7 @@
       return { kind: 'took', ans: S / D, st: [
         { say: `Show ${O(a.t)}: ${cntW(ca, D)}.`, D: { rows: [row(D, W, [['o', ca]], { pt: D * W <= 24 ? nums(ca) : null })] } },
         { say: `Keep ${O(r.t)}: ${cntW(cr, D)}. Cross out the rest.`, D: { rows: [row(D, W, [['o', cr], ['x', S]])] } },
-        { say: `Count the crossed out parts: ${An(cntW(S, D))}. ${a.t} − ${An(rt)} = ${r.t}.` + end(`${ca} − ${S} = ${cr}. The parts are the same size.`, `${Bo(cntW(ca, D))} minus ${Bo(cntW(S, D))} is ${Bo(cntW(cr, D))}.`), D: { rows: [row(D, W, [['o', cr], ['x', S]], { val: rt })] } }],
+        { say: `Count the crossed out parts: ${An(cntW(S, D))}. ${a.t} − ${An(rt)} = ${r.t}.` + end(`${ca} − ${S} = ${cr}. The parts are the same size.`, `${Bo(cntW(ca, D))} minus ${Bo(cntW(S, D))} is ${Bo(cntW(cr, D))}.`), D: { rows: [row(D, W, [['o', cr], ['x', S]], { val: rt, took: true })] } }],
         eq: f => EQg(a.t) + EQo('-') + EQa(rt, f) + EQo('=') + EQg(r.t), tr: [{ d: D, W, n: ca, name: a.t }] };
     }
     /* a fraction times a whole number */
@@ -501,8 +509,8 @@
       const c = w * d + n, W = Math.ceil(c / d); if (d < 2 || w < 1 || W > 8 || W * d > 100) return null; const t = n ? `${w} ${n}/${d}` : String(w);
       return { kind: 'to-improper', ans: c / d, st: [
         { say: `Show ${O(t)}: ${wh(w)}${n ? ` and ${Gr(cntW(n, d))}` : ''}.`, D: { rows: [Object.assign(row(d, W, [['o', w * d], ['g', n]]), { over: { a: 0, b: w * d, t: wh(w), c: 'o' } })] } },
-        { say: `Each whole is ${T(d, d)}. ${wh(w)}: ${w} × ${d} = ${Bo(cntW(w * d, d))}.`, D: { rows: [row(d, W, [['o', w * d], ['g', n]], { pt: W * d <= 24 ? nums(w * d) : null, over: { a: 0, b: w * d, t: `${w * d}/${d}`, c: 'o' } })] } },
-        { say: `${n ? `Add the ${n} more: ${w * d} + ${n} = ${c}. ` : ''}So ${t} = ${An(T(c, d))}.` + end(`Count every ${U(d, 1)}: the full wholes first${n ? ', then the rest' : ''}.`, `${Bo(wh(w))}${n ? ` and ${Bo(cntW(n, d))}` : ''} is ${Bo(cntW(c, d))}.`), D: { rows: [row(d, W, [['o', w * d], ['g', n]], { pt: W * d <= 24 ? nums(c) : null, val: T(c, d) })] } }],
+        n ? { say: `Each whole is ${T(d, d)}. ${wh(w)}: ${w} × ${d} = ${Bo(cntW(w * d, d))}.`, D: { rows: [row(d, W, [['o', w * d], ['g', n]], { pt: W * d <= 24 ? nums(w * d) : null, over: { a: 0, b: w * d, t: `${w * d}/${d}`, c: 'o' } })] } } : { say: `Cut each whole into ${Bo(d)} equal parts. 1 whole is ${Bo(cntW(d, d))}.`, D: { rows: [row(d, W, [['o', w * d]], { pt: W * d <= 24 ? nums(d) : null, over: w > 1 ? { a: 0, b: d, t: '1 whole', c: 'o' } : null })] } },
+        { say: `${n ? `Add the ${n} more: ${w * d} + ${n} = ${c}. ` : w > 1 ? `${wh(w)}: ${w} × ${d} = ${c}. ` : `Count all the ${U(d, 2)}: ${c}. `}So ${t} = ${An(T(c, d))}.` + end(`Count every ${U(d, 1)}: the full wholes first${n ? ', then the rest' : ''}.`, `${Bo(wh(w))}${n ? ` and ${Bo(cntW(n, d))}` : ''} is ${Bo(cntW(c, d))}.`), D: { rows: [row(d, W, [['o', w * d], ['g', n]], { pt: W * d <= 24 ? nums(c) : null, val: T(c, d) })] } }],
         eq: f => EQg(t) + EQo('=') + EQa(T(c, d), f), tr: [{ d, W, n: c, name: t }] };
     }
     /* tenths, hundredths, thousandths: a fraction, a decimal and a percent are one amount. from / to: 'f' 'd' 'p' 'w' (words) */
@@ -534,9 +542,9 @@
       const ln = L => L.map(c => An(t(c))).join(', '), seen = list.filter(c => c < max).length, st0 = back ? Math.min(d * W, max + 1) : Math.max(1, max - (seen ? seen + 1 : 1)), lst = list[list.length - 1];
       return { kind: 'count', ans: list.map(c => c / d), st: [
         { say: `From 0 to 1 there are ${Bo(d)} equal parts. Each part is ${Bo(t(1))}.`, D: { rows: [row(d, W, [['o', 1]], { tk: { 1: t(1) } })] } },
-        { say: back ? `Count back in ${U(d, 2)}: ${dec ? `each number is ${t(1)} less` : 'the top number goes down by 1 each time'}.` : `Count on in ${U(d, 2)}: ${dec ? `each number is ${t(1)} more` : 'the top number goes up by 1 each time'}.`, D: { rows: [row(d, W, [['o', st0]], { tk: giv })] } },
+        { say: back ? `Count back in ${U(d, 2)}: ${dec ? `each number is ${t(1)} less` : 'the top number goes down by 1 each time'}.` : `Count on in ${U(d, 2)}: ${dec ? `each number is ${t(1)} more` : 'the top number goes up by 1 each time'}.`, D: { rows: [row(d, W, [['o', st0]], { tk: Object.assign({}, giv, Object.fromEntries(list.filter(c => c % d).map(c => [c, '?']))) })] } },
         { say: `Write the missing number${list.length > 1 ? 's' : ''}: ${ln(list)}.` + end(dec ? `The parts are the same size: 1 ${U(d, 1)} each.` : `The parts are the same size, so the bottom number stays ${d}.`, `Count ${back ? 'back ' : ''}in ${U(d, 2)}: ${Bo(cntW(list[0], d))}.`), D: { rows: [row(d, W, [['o', back ? lst : max]], { tk: Object.assign({}, giv, tk(max)), tkc: col, val: null })] } }],
-        eq: f => EQt('Count in ' + U(d, 2) + ':') + list.slice(0, 4).map(c => EQa(t(c), f)).join(''), tr: [{ d, W, n: lo }] };
+        eq: f => EQt('Count in ' + U(d, 2) + ':') + list.slice(0, 4).map(c => EQa(t(c), f)).join(''), tr: [{ d, W, q: true, n: 0, a: list[0] }] };
     }
     /* are the parts equal? A shape cut into parts that are not equal, or that are */
     function pEqual(d, eq, shape, q) {
@@ -554,7 +562,7 @@
         { say: `Count the equal parts from 0 to 1: ${Bo(d)}. Each part is ${Bo(o.dec ? decT(1, d) : `1/${d}`)}.`, D: { rows: [row(d, W, [['o', 1]], { tk: Object.assign({ 1: o.dec ? decT(1, d) : `1/${d}` }, q) })] } },
         { say: `Count the parts from 0 to the ${L.length > 1 ? 'first ' : ''}${o.miss ? 'missing number' : 'arrow'}: ${O(cntW(L[0], d))}.${L[0] > d ? ` That is ${wh(Math.floor(L[0] / d))}${L[0] % d ? ` and ${cntW(L[0] % d, d)}` : ''}.` : ''}`, D: { rows: [row(d, W, [['o', L[0]]], { tk: q, pt: d * W <= 24 ? nums(L[0]) : null })] } },
         { say: `${o.miss ? `The missing number${L.length > 1 ? 's are' : ' is'}` : `The arrow${L.length > 1 ? 's point' : ' points'} to`} ${L.map(c => An(t(c))).join(' and ')}.` + end(`The space from 0 to 1 has ${d} equal parts. Count each part.`, `${Bo(cntW(L[0], d))} from 0 is ${Bo(t(L[0]))}.`), D: { rows: [row(d, W, [['o', max]], { tk, tkc: col })] } }],
-        eq: f => EQt(o.miss ? (L.length > 1 ? 'Missing numbers' : 'Missing number') : L.length > 1 ? 'Arrows' : 'Arrow') + EQo('=') + L.map(c => EQa(t(c), f)).join(''), tr: [{ d, W, n: 0, name: '0' }], line: true };
+        eq: f => EQt(o.miss ? (L.length > 1 ? 'Missing numbers' : 'Missing number') : L.length > 1 ? 'Arrows' : 'Arrow') + EQo('=') + L.map(c => EQa(t(c), f)).join(''), tr: [{ d, W, q: true, n: 0, a: L[0] }], line: true };
     }
     /* cut a whole into equal parts */
     function pCut(d) {
@@ -632,7 +640,7 @@
       return { kind: 'lines', ans: d - 1, line: true, st: [
         { say: `We need ${Bo(d)} equal parts from 0 to 1.`, D: { rows: [row(1, 1, [])] } },
         { say: `Draw the lines inside. Every part is the same size. Count the parts: ${Bo(d)}.`, D: { rows: [row(d, 1, [], { pt: nums(d) })] } },
-        { say: `Count the lines inside 0 and 1: ${An(d - 1)}.` + end(`The ends are already there, so ${d} parts need ${d - 1} lines.`, `${Bo(d)} equal parts: ${Bo(d - 1)} lines inside.`), D: { rows: [row(d, 1, [], { tk: m, val: `${d - 1} ${d === 2 ? 'line' : 'lines'}`, tkc: Object.fromEntries(Object.keys(m).map(k => [k, 'a'])) })] } }],
+        { say: `Count the lines inside 0 and 1: ${An(d - 1)}.` + end(`The ends are already there, so ${d} parts need ${d - 1} lines.`, `${Bo(d)} equal parts: ${Bo(d - 1)} lines inside.`), D: { rows: [row(d, 1, [], { up: m })], note: `${d - 1} ${d === 2 ? 'line' : 'lines'} inside`, nc: 'a' } }],
         eq: f => EQt(`${d} equal parts`) + EQo('=') + EQa(d - 1, f) + EQt(d === 2 ? 'line inside' : 'lines inside'), tr: [{ d, W: 1, n: 0 }] };
     }
     function pMark(L, d, W) {
@@ -641,7 +649,7 @@
         { say: `Count the equal parts from 0 to 1: ${Bo(d)}. Each part is ${Bo(dc ? decT(1, d) : `1/${d}`)}.`, D: { rows: [row(d, W, [['o', 1]], { tk: { 1: dc ? decT(1, d) : `1/${d}` } })] } },
         { say: `Find ${O(a.t)}: ${w ? `go to ${w}${r ? `, then count ${cntW(r, d)} more` : ''}` : `count ${cntW(r, d)} from 0`}.`, D: { rows: [row(d, W, [['o', a.c]], { pt: d * W <= 24 ? Array(w * d).fill('').concat(nums(r)) : null })] } },
         { say: `Mark ${L.map(x => An(x.t)).join(' and ')} on the line.` + end(`Each space is 1 ${U(d, 1)}.`, `${Bo(a.t)} is ${w ? `${Bo(wh(w))}${r ? ` and ${Bo(cntW(r, d))}` : ''}` : Bo(cntW(r, d))} from 0.`), D: { rows: [row(d, W, [['o', Math.max(...L.map(x => x.c))]], { tk, tkc: col })] } }],
-        eq: f => EQt('Mark') + L.map(x => EQg(x.t)).join(EQt('and')) + (f ? EQt('✓') : ''), tr: [{ d, W, n: 0, name: '0' }] };
+        eq: f => EQt('Mark') + L.map(x => EQg(x.t)).join(EQt('and')) + (f ? EQt('✓') : ''), tr: [{ d, W, n: 0, name: a.t }] };
     }
     function pEach(d) {
       if (d < 2 || d > 20) return null; const P = pParts(d); P.kind = 'each-part'; P.ans = 1 / d; P.st[2] = { say: `There are ${Bo(d + ' equal parts')}. Each part is ${An(`1/${d}`)}.` + end('The bottom number is how many equal parts make 1 whole.', `${Bo(d)} equal parts: each is ${Bo('1 ' + U(d, 1))}.`), D: { rows: [row(d, 1, [['o', 1]], { pt: d <= 12 ? Array(d).fill(`1/${d}`) : null, val: `1/${d}`, over: { a: 0, b: d, t: '1 whole', c: 'k' } })] } };
@@ -804,6 +812,7 @@
         if (p.kind === 'decompose' && /jump|\bfind\b.*\d ?-/i.test(raw)) return true;
         if (p.kind === 'equiv' && /ascending|descending|in order/i.test(raw)) return true;
         if (p.kind === 'arrow' && /\badd\b|subtract/i.test(raw)) return true;
+        if (p.kind === 'count' && (/each jump/i.test(raw) || (raw.match(/\bin (\d+)\/\d+/i) || [0, '1'])[1] !== '1')) return true;
         if (p.kind === 'make-whole' && /longest|longer/i.test(raw)) return true;
         if (p.kind === 'to-mixed' && /< (or|,)/.test(raw)) return true;
         if (p.src === 'cut' && /^\W*no\b/i.test(Q.A || '')) return true;
@@ -831,6 +840,7 @@
       if (/\border\b/i.test(q) && !/order of/i.test(q)) {
         const up = /(smallest|least|shortest|lowest)( number)? (first|to)|ascending|from (the )?(smallest|least)|smallest\s*→/i.test(q + ' ' + pt) ? true : /(greatest|largest|biggest|longest)( number)? (first|to)|descending|from (the )?(greatest|largest)|greatest\s*→/i.test(q + ' ' + pt) ? false : null;
         let L = (chI.filter(Boolean).length > 2 ? chI.filter(Boolean) : Iq.length > 2 ? Iq : Ip.length > 2 ? Ip : I.length > 2 && I.every(x => x.box != null) ? I : []); const u = []; L.forEach(x => { if (!u.some(y => y.t === x.t)) u.push(x); }); L = u.slice(0, 6);
+        if (L.length < 3 && AF.length > 2) L = [...new Map(AF.map(x => [x.v.toFixed(6), x])).values()].reverse().slice(0, 6).reverse();
         if (L.some(x => !x.int)) { const D0 = L.find(x => !x.int); L = L.map(x => x.int ? same1(x, D0) : x); if (up != null && (p = add(() => pOrder(L, up), 'order'))) return p; }
         if (L.length) return null;
       }
@@ -846,7 +856,7 @@
       const mg = q.match(new RegExp('\\b(' + bigNm + '|' + smlNm + ')\\b', 'i')), big = mg && new RegExp('^(' + bigNm + ')$', 'i').test(mg[1]);
       if (mg && !yn && !RQ.some(r => r.op.some(o => /[+×÷]/.test(o)))) { const L = (C2.length >= 2 && C2.some(x => !x.int) ? C2 : ch.length ? (Iq.length >= 2 ? Iq.filter(x => !x.int) : Ip.filter(x => !x.int)) : Iq.filter(x => !x.int).length >= 2 ? Iq.filter(x => !x.int) : Ip.filter(x => !x.int)).slice(0, 5); const f = L.find(x => !x.int); if (L.length >= 2 && f && !/how (many|much)|difference/i.test(q)) { const M = L.map(x => x.int ? same1(x, f) : x); if ((p = add(() => pMost(M, big), 'most'))) return p; if (L.length === 2 && (p = add(() => cmp(M), 'cmp2'))) return p; } }
       // a claim: "0.22 + 0.88 = 1", "2/5 is equivalent to 2/4", "3/8 > 1/4"
-      const qc = q.replace(/ (?:is|are) (?:equal|equivalent) to | is the same (?:amount )?as /gi, ' = ').replace(/ is (?:greater|more|bigger) than /gi, ' > ').replace(/ is (?:less|smaller) than /gi, ' < ').replace(/(\d\/\d+) (?:is|make|are) 1 whole/gi, '$1 = 1 ').replace(/\bIs (\S+) = /, '$1 = ').replace(/ equivalent to /, ' = ').replace(/\bIs (?=\d)/g, ''), RC = yn ? runs(qc).concat(RR) : RR;
+      const qc = q.replace(/= \d+ and \[[^;]*/g, '= []').replace(/ (?:is|are) (?:equal|equivalent) to | is the same (?:amount )?as /gi, ' = ').replace(/ is (?:greater|more|bigger) than /gi, ' > ').replace(/ is (?:less|smaller) than /gi, ' < ').replace(/(\d\/\d+) (?:is|make|are) 1 whole/gi, '$1 = 1 ').replace(/\bIs (\S+) = /, '$1 = ').replace(/ equivalent to /, ' = ').replace(/\bIs (?=\d)/g, ''), RC = yn ? runs(qc).concat(/= \d+ and \[/.test(q) ? RP : RR) : RR;
       const claims = RC.map(r => ({ r, S: sides(r) })).filter(c => c.S.rel.length === 1 && c.S.S.every(full) && /[=<>]/.test(c.S.rel[0]));
       if (yn || /\{(true|false)\}/i.test(q)) {
         for (const c of claims.slice(0, 1)) {
@@ -978,7 +988,7 @@
       /* 6 a story: the sum that gives the lesson's own answer */
       const Fp = Ip.filter(x => !x.int), F0 = F.length ? F : Fp.length < 5 ? Fp : [];
       if (F0.length && (AF.length || bx.length) && !ch.length) {
-        const X = F0.slice(0, 4), dec = DEC(X), mixed = X.some(x => x.mix), o = { dec, mixed }, C = [], sumOf = L => { const D = L.reduce((a, x) => lcm(a, x.d), 1); return item(L.map(x => x.t).join(' + '), D, L.reduce((a, x) => a + x.c * D / x.d, 0), { dec, mix: false }); };
+        const X = F0.slice(0, 4), dec = DEC(X), mixed = X.some(x => x.mix), o = { dec, mixed, on: /\bcount on\b/i.test(raw) }, C = [], sumOf = L => { const D = L.reduce((a, x) => lcm(a, x.d), 1); return item(L.map(x => x.t).join(' + '), D, L.reduce((a, x) => a + x.c * D / x.d, 0), { dec, mix: false }); };
         const less = /\b(left|remains?|remaining|than|difference|gives?|gave|eats?|ate|uses?|used|cuts?|spills?|takes?|pours?|loses?|further|rest|still|other part|subtract|take away|count back|away|how (?:many|much) more)\b/i.test(q), more = /\b(total|altogether|in all|sum|add|adds|then|and|count on|start|how far|how long|how much|part-whole|join|both|together)\b/i.test(q) || RP.some(r => r.op.includes('+')), times = /\b(each|every|times|per|needs?|altogether|for 1|packs?|groups?|same)\b/i.test(q) || RP.some(r => r.op.includes('×'));
         if (X.length >= 2) { const s = () => pAdd(X, o), t = () => X.length > 2 ? pSub(X[0], sumOf(X.slice(1)), o) : X[0].v >= X[1].v ? pSub(X[0], X[1], o) : pSub(X[1], X[0], o); C.push(...(less ? (more ? [t, s] : [t]) : more ? [s] : [])); if (less) C.push(() => pMiss(sumOf(X), item('1', 1, 1), o)); }
         if (X.length < 3) N.filter(x => x.c > 1 && x.c <= 12).slice(0, 2).forEach(n => { C.push(...(less ? [() => pSub(n, X[0], o)] : []), ...(more && X.length === 1 ? [() => pAdd([X[0], n], o)] : []), () => (dec || !times ? null : pMul(X[0], n.c, { first: 'n', mixed })), () => (dec || X[0].mix || !/share|equal|each|split|divid/i.test(q) ? null : pDivF(X[0], n.c)), () => (dec || !/each|how many/i.test(q) ? null : pDivW(n.c, X[0]))); });
@@ -1021,7 +1031,7 @@
     // a picture of more than 1 whole: the parts, then the wholes
     function pToMixedPic(c, d, mix) { const P = pToMixed(c, d); if (!P || mix) return P; const l = P.st[2]; P.kind = 'name-more'; P.st[0].say = `Each whole has ${d} equal parts. Count the shaded parts: ${O(c)}.`; l.say = l.say.replace(/So .*? = <span class="dm-a">(.*?)<\/span>\./, (m, t) => `The shaded amount is ${An(T(c, d))}, or ${An(t)}.`); P.eq = f => EQt('Shaded') + EQo('=') + EQa(T(c, d), f) + EQo('=') + EQa(mx(c, d), f); P.st.forEach(s => { s.D.rows[0].val = s === l ? `${T(c, d)} = ${mx(c, d)}` : null; }); return P; }
     /* ---------------- the plan as def.demo gives it, its picture and its motion */
-    const LAY = st => { const all = st.map(x => x.D), byN = {}; if (all.some(D => D.rows.some(r => r.tk))) all.forEach(D => { D.line = true; }); all.forEach(D => { const n = D.rows.length, L = byN[n] = byN[n] || { labs: [], vals: [], ov: {}, un: {}, note: null }; D.rows.forEach((r, i) => { if (r.lab) L.labs.push(r.lab); if (r.val) L.vals.push(r.val); if (r.over) L.ov[i] = r.over.t; if (r.under) L.un[i] = r.under.t; }); if (D.note) L.note = D.note; }); all.forEach(D => { D.L = byN[D.rows.length]; }); };
+    const LAY = (st, ln) => { const all = st.map(x => x.D), byN = {}; if (ln || all.some(D => D.rows.some(r => r.tk))) all.forEach(D => { D.line = true; }); all.forEach(D => { const n = D.rows.length, L = byN[n] = byN[n] || { labs: [], vals: [], ov: {}, un: {}, note: null }; D.rows.forEach((r, i) => { if (r.lab) L.labs.push(r.lab); if (r.val) L.vals.push(r.val); if (r.over) L.ov[i] = r.over.t; if (r.under) L.un[i] = r.under.t; }); if (D.note) L.note = D.note; }); all.forEach(D => { D.L = byN[D.rows.length]; }); };
     const HINT = { name: 'Count all the parts. Then count the shaded parts.', shade: 'Tap the parts to shade them.', parts: 'Tap each part and count.', whole: 'Tap every part to fill the whole.', equiv: 'Shade the second one to match the first.', compare: 'Tap the parts to shade each number. Which is more?', add: 'Shade the first number. Then shade the second number.', 'add-unlike': 'Cut the parts to the same size. Then add.', sub: 'Tap the parts you take away.', 'sub-unlike': 'Cut the parts to the same size. Then take away.', 'sub-whole': 'Tap the parts you take away.', 'make-whole': 'Tap the empty parts to fill the whole.', missing: 'Tap the empty parts to add more.', multiply: 'Shade one group at a time.', 'of-amount': 'Tap the parts you take.', decimal: 'Tap or drag to shade the amount.' };
     let memo = null;
     const src = (cfg, key) => (cfg && cfg._c0) || cfg || {};
@@ -1033,7 +1043,7 @@
       const c0 = src(cfg), sig = key + '|' + JSON.stringify(c0) + '|' + el.textContent.length + '|' + el.textContent.slice(0, 200); if (memo && memo.el === el && memo.sig === sig) return memo.p;
       const Q = read(el); try { Q.pf = TK.FJ.svgText(el); } catch (e) { Q.pf = ''; }
       let p = null; try { p = plan(Q, c0, key); } catch (e) { p = null; }
-      if (p) LAY(p.st); memo = { el, sig, p }; return p;
+      if (p) LAY(p.st, p.line); memo = { el, sig, p, Q }; return p;
     }
     const dfl = ctx => (keyOf(ctx.loaded, ctx.key) === 'fractioncircles' ? 'circle' : 'bar');
     const DEC10 = d => [1, 10, 100, 1000].includes(d);
@@ -1058,7 +1068,7 @@
     // draws the step's picture; o.kinds: the shapes of the tool's pill row
     function draw(ctx, o) {
       const D = live(ctx); if (!D) return false; const v = ctx.v, rep = repOf(ctx, D);
-      if (o && o.kinds) FS.head(ctx, { kinds: o.kinds, shape: FS.cur(ctx, src(ctx.loaded).shape, dfl(ctx)), view: null, hide: v.host.clientHeight < 250 || rep === 'line' || rep === 'grid' });
+      if (o && o.kinds) FS.head(ctx, { kinds: o.kinds, shape: FS.cur(ctx, src(ctx.loaded).shape, dfl(ctx)), view: null, hide: v.host.clientHeight < 380 || rep === 'line' || rep === 'grid' });
       const rm = ctx.room(), W = Math.max(320, Math.round(rm.w) - 4), HT = Math.max(150, Math.round(rm.h) - 4), z = ctx.z || 1;
       v.box.innerHTML = `<svg class="fh-svg" viewBox="0 0 ${W} ${HT}" xmlns="${NS}" role="img" aria-label="The fraction picture">${render(D, rep, W, HT, z)}</svg>`;
       ctx._fh = { W, H: HT, z, rep }; ctx.minFs = 0; size(ctx, W, HT); return true;
@@ -1082,6 +1092,10 @@
       const an = E.filter(e => /^(v\d|note)/.test(id(e)) && (fresh(e) || diff(e))); if (an.length) q.appear(an, { gap: 120, ms: 350 });
       return q.play();
     }
+    function judge(cfg, key, v) {
+      now(cfg, key); const Q = memo && memo.Q; if (!Q) return null; let V = values(units((Q.A || '').replace(/\([^)]*\)/g, ' ')));
+      if (!V.length) V = tokens(units(Q.q)).filter(x => x.k === 'n' && x.box != null && x.v != null).map(x => x.v); return V.length ? near(V[V.length - 1], v) : null;
+    }
     // the numbers the problem gives: those in the sum before its answer is shown
     const says = p => (p.eq(false).replace(/<\/span><span>/g, '/').replace(/<[^>]+>/g, ' ').match(/\d+(?:\.\d+)?(?:\/\d+)?%?/g) || []).map(x => (/%/.test(x) ? parseFloat(x) / 100 : /\//.test(x) ? x.split('/')[0] / x.split('/')[1] : +x));
     // does a picture of the amount v show the answer before its step?
@@ -1094,7 +1108,7 @@
       if (!M.some(m => m.ask) && given.every(m => dflt.some(x => same(x, m))) && dflt.filter(x => x.tgt == null).length <= given.length && dflt.every(x => x.tgt != null || M.some(m => same(x, m)))) return null;
       return M;
     }
-    return { read, plan, keyOf, near, says, tells, now, demo, draw, live, src, fit, render, H, picText, units, tokens };
+    return { judge, read, plan, keyOf, near, says, tells, now, demo, draw, live, src, fit, render, H, picText, units, tokens };
   })();
   TK.FracShow = SH;
 })();

@@ -568,7 +568,12 @@
   const def = {
     key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
     // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, tk/fracplan.js)
-    demo: (ctx, P) => demo(ctx, P) || (TK.FracShow ? TK.FracShow.demo(ctx) : null),
+    demo(ctx, P) {
+      const own = demo(ctx, P), X = TK.FracShow; if (!X) return own; const p = X.demo(ctx), v = own && own.tr.ans.c / own.tr.ans.d;
+      // the shared steps win when the two do not agree; on its own, this tool's plan has to land on the lesson's answer
+      if (own && p) return typeof p.ans === 'number' && X.near(p.ans, v) ? own : p;
+      return own && X.judge(ctx.loaded, X.keyOf(ctx.loaded, 'mixedfrac'), v) !== false ? own : p;
+    },
     // fraction circles without the problem's numbers, or with its answer shaded, open with the problem's first fraction
     fromProb(cfg) {
       const X = TK.FracShow; if (!X || cfg.k !== 'fractioncircles') return null; const c0 = X.src(cfg), p = X.now(cfg, 'fractioncircles'), t = p && p.tr && p.tr[0]; if (!t || t.q || t.d > 12) return null;
@@ -603,12 +608,12 @@
     },
     hasAnswer: ctx => guided(ctx) || !!(ctx.s && ctx.s.dm),
     controls(ctx) {
-      const s = ctx.s, c = cnt(s), G = guided(ctx), tr = G ? ctx.dplan.tr : null;
+      const s = ctx.s, c = cnt(s), G = guided(ctx), tr = G ? ctx.dplan.tr : null, F = G || !!ctx.dplan;   // F: with a problem on, the steppers wait behind the gear
       const pick = G && (s.tr.st >= 3 || s.tr.done || s.all) ? { t: 'seg', k: 'pick', label: 'Answer', val: s.tr.done || s.all ? tr.ans.c : '', opts: tr.choices.map(x => [x.c, x.h]), pick: v => def.choose(ctx, +v) } : null;
       return [
         pick,
-        { t: 'step', k: 'd', label: 'Parts in a whole', val: s.d, min: 1, max: 12, opt: G, inc: () => def.reshape(s, s.d + 1, s.nW), dec: () => def.reshape(s, s.d - 1, s.nW) },
-        { t: 'step', k: 'w', label: 'Wholes', val: s.nW, min: 1, max: 8, opt: G, inc: () => def.reshape(s, s.d, s.nW + 1), dec: () => def.reshape(s, s.d, s.nW - 1) },
+        { t: 'step', k: 'd', label: 'Parts in a whole', val: s.d, min: 1, max: 12, opt: F, inc: () => def.reshape(s, s.d + 1, s.nW), dec: () => def.reshape(s, s.d - 1, s.nW) },
+        { t: 'step', k: 'w', label: 'Wholes', val: s.nW, min: 1, max: 8, opt: F, inc: () => def.reshape(s, s.d, s.nW + 1), dec: () => def.reshape(s, s.d, s.nW - 1) },
         { t: 'seg', k: 'sh', label: 'Shape', val: shapeOf(ctx), opt: true, opts: FS.KINDS.filter(k => SHAPES.includes(k[0])), pick: v => { def.fsPick(ctx, v, true); } },
         { t: 'seg', k: 'vw', label: 'Count as', val: viewOf(ctx) || 'none', opt: true, opts: [['none', 'Off']].concat(FS.VIEWS), pick: v => { ctx._fsView = v === 'none' ? null : v; } },
         G ? { t: 'btn', k: 'clr', label: 'Clear: start Try it again', ic: 'trash', opt: true, dis: s.tr.st === 1 && !s.tr.done && !(s.tr.tc || []).some(Boolean), why: 'Nothing to clear yet', run: () => { s.tr = freshTr(); } } : null,

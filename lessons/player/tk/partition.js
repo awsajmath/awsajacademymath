@@ -85,7 +85,7 @@
   const areas = polys => polys.map(p => Math.abs(PC.area(p)));
   const isEq = A => { const m = A.reduce((a, b) => a + b, 0) / A.length; return A.every(a => Math.abs(a - m) / m < 0.01); };
   const def = {
-    key: 'partition', title: 'Equal parts', icon: '✂', place: 'split', kit: 'Fractions', headH: 0, winId: 'p-partition',
+    key: 'partition', fluid: 'both', title: 'Equal parts', icon: '✂', place: 'split', kit: 'Fractions', headH: 0, winId: 'p-partition',
     winW: (ctx, AW) => Math.min(AW * 0.62, Math.max(720, 140 + ctx.s.P.length * 400)),
     init(cfg) {
       const bare = cfg.shape == null && cfg.parts == null && cfg.ways == null;

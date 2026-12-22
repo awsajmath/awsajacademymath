@@ -106,7 +106,7 @@
 
 
   const def = {
-    key: 'decimalgrid', title: 'Decimal grid', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-decimalgrid',
+    key: 'decimalgrid', fluid: 'both', title: 'Decimal grid', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-decimalgrid',
     winW: (ctx, AW) => Math.min(ctx.s.G > 1 ? 1000 : 760, AW * 0.55),
     swatches: [[A, 'Light blue (the lesson\'s shading)'], [B, 'Light orange (the second number)']].concat(COLORS),
     init(cfg, ctx) {
