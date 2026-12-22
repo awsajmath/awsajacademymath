@@ -4883,61 +4883,167 @@
   // the first column (from hi) where the numbers differ, or null when they are the same
   function cmdFirst(ns, hi, lo) { for (let k = hi; k >= lo; k--) if (new Set(ns.map(n => cmdDig(n, k))).size > 1) return k; return null; }
   // the place value chart: one row per number (digits), o.ring k: the column circled; o.same [k]: columns grayed; o.zeros: 0 in the
-  // empty places at the end of a decimal (gray); o.dim [i]: rows grayed; o.cols {i: color}
+  // empty places at the end of a decimal (gold); o.dim [i]: rows grayed; o.cols {i: color}
+  // o.tour: the gold box goes round these in this order: [i, k] one digit, ['row', i] a number, ['col', k] a column
+  // o.at: row i of the chart is written when its box comes; o.tag {'i,k': word} a word under a digit; o.side {i: word} a word after a row
+  // (o.sideNew [i]: written when the box of that row comes); o.room: always room for the words; o.pick [i]: numbers circled in blue
   function cmdChart(ns, hi, lo, o) {
-    o = o || {}; const nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = ns.length > 3 ? 54 : 66, Y0 = 14;
-    const W = X0 + nc * CW + 20, H = Y0 + head + ns.length * rh + (o.same && o.same.length ? 30 : 12), xk = k => X0 + (hi - k) * CW;
-    const col = i => o.dim && o.dim.includes(i) ? MUTE : o.cols && o.cols[i] ? o.cols[i] : ns.length === 2 ? (i ? BLUE : RED) : INK;
+    o = o || {}; const nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = o.tag ? 78 : ns.length > 3 ? 54 : 66, Y0 = 14, sw = o.side ? 96 : 0, dy = o.tag ? -9 : 0;
+    const W = X0 + nc * CW + 20 + sw, H = Y0 + head + ns.length * rh + (o.room || o.same && o.same.length ? 30 : 12), xk = k => X0 + (hi - k) * CW, yr = i => Y0 + head - 6 + i * rh;
+    const col = i => o.dim && o.dim.includes(i) ? MUTE : o.cols && o.cols[i] ? o.cols[i] : ns.length === 2 ? (i ? BLUE : RED) : INK, tour = o.tour || [];
+    const tAt = (f, z) => { const j = tour.findIndex(f); return j < 0 ? z : fdpAt(j, z); };
     let s = '';
-    for (let k = hi; k >= lo; k--) { const x = xk(k), same = o.same && o.same.includes(k);
-      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
-      ns.forEach((n, i) => { const y = Y0 + head - 6 + i * rh, dg = n.d[k];
+    for (let k = hi; k >= lo; k--) { const x = xk(k), CWk = CW, same = o.same && o.same.includes(k);
+      s += `<rect x="${x}" y="${Y0}" width="${CWk}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
+      ns.forEach((n, i) => { const y = yr(i), dg = n.d[k], tg = o.tag && o.tag[`${i},${k}`];
         s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
-        if (dg != null) s += txt(x + CW / 2, y + rh / 2 + 2, dg, { size: rh > 60 ? 40 : 34, w: 800, fill: same ? '#8893A0' : col(i) });
-        else if (o.zeros && k < 0 && k >= lo) s += txt(x + CW / 2, y + rh / 2 + 2, 0, { size: rh > 60 ? 40 : 34, w: 800, fill: GOLD }); });
-      if (same) s += txt(x + CW / 2, Y0 + head - 6 + ns.length * rh + 16, 'same', { size: 15, w: 600, fill: '#5F6B7A' }); }
-    ns.forEach((n, i) => { s += txt(X0 - 14, Y0 + head - 6 + i * rh + rh / 2 + 1, n.s, { size: n.s.length > 7 ? 18 : 22, anchor: 'end', fill: col(i) }); });
+        let g = '';
+        if (dg != null) g = txt(x + CW / 2, y + rh / 2 + 2 + dy, dg, { size: rh > 60 ? 40 : 34, w: 800, fill: same && !(o.dim && o.dim.includes(i)) ? '#5F6B7A' : col(i) });
+        else if (o.zeros && k < 0 && k >= lo) { g = txt(x + CW / 2, y + rh / 2 + 2 + dy, 0, { size: rh > 60 ? 40 : 34, w: 800, fill: GOLD }); g = tAt(t => t[0] === i && t[1] === k && t[2] === 'zero', g); }
+        s += o.at ? tAt(t => t[0] === 'row' && t[1] === i, g) : g;
+        if (tg) s += tAt(t => t[0] === i && t[1] === k && t[2] === 'tag', txt(x + CW / 2, y + rh - 15, tg, { size: CW > 80 ? 18 : 15, w: 700, fill: '#6E4300' })); });
+      if (same) s += txt(x + CW / 2, yr(ns.length) + 16, 'same', { size: 15, w: 600, fill: '#5F6B7A' }); }
+    ns.forEach((n, i) => { const fs = n.s.length > 7 ? 18 : 22, w = n.s.length * fs * .62 + 14; s += txt(X0 - 14, yr(i) + rh / 2 + 1, n.s, { size: fs, anchor: 'end', fill: o.pick && o.pick.includes(i) ? BLUE : col(i) });
+      if (o.pick && o.pick.includes(i)) s += `<rect x="${X0 - 14 - w + 6}" y="${yr(i) + rh / 2 - 20}" width="${w + 2}" height="40" rx="20" fill="none" stroke="${BLUE}" stroke-width="4"/>`;
+      if (o.side && o.side[i]) { const z = txt(xk(lo) + CW + 14, yr(i) + rh / 2 + 1, o.side[i], { size: 20, w: 700, anchor: 'start', fill: o.pick && o.pick.includes(i) ? BLUE : '#6E4300' }); s += o.sideNew && o.sideNew.includes(i) ? tAt(t => t[0] === i && t[2] !== 'zero' || t[0] === 'row' && t[1] === i, z) : z; } });
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="${head - 6 + ns.length * rh - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
-    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xk(0) + CW}" cy="${Y0 + head - 6 + i * rh + rh / 2 + 2}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xk(0) + CW}" cy="${yr(i) + rh / 2 + 2 + dy}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+    tour.forEach((t, j) => { s += t[0] === 'row' ? fdpG(j, X0 + 8, yr(t[1]) + 8, nc * CW - 16, rh - 16) : t[0] === 'col' ? fdpG(j, xk(t[1]) + 12, Y0 + 10, CW - 24, head - 6 + ns.length * rh - 20) : fdpG(j, xk(t[1]) + 14, yr(t[0]) + 9, CW - 28, rh - 18); });
     return svg(W, H, s);
   }
   // the numbers built on a place value chart: base ten blocks (o.blocks) or place value counters, one row per number;
-  // each row as tall as its most blocks or counters; a hundred flat as tall as a ten rod; counter labels on all columns or none
+  // each row as tall as its most blocks or counters; a hundred flat as tall as a ten rod; counter labels on all columns or none.
+  // o.empty [i]: a row still to be built; o.make i: that row's blocks come column by column; o.rows [i]: these rows come one by one;
+  // o.dim [i]: rows not looked at now; o.tour [[i, k]]: the gold box goes round these columns of these rows
   function cmdBuild(ns, hi, lo, o) {
-    o = o || {}; const blk = !!o.blocks, nc = hi - lo + 1, X0 = 130, head = 40, Y0 = 14;
-    const L = 80, U = L / 10, CB = 11, FP = 3;   // blocks: rod length, rod width (one cube of the rod), loose cube, flats per line
-    const per = nc >= 5 ? 2 : 3, CWc = Math.min(120, Math.floor(450 / nc)), cr = Math.min(17, Math.floor((CWc - 8) / per / 2) - 2), cg = 2 * cr + 4;
-    const maxAt = k => Math.max(0, ...ns.map(n => cmdDig(n, k)));
-    const cw = {}; for (let k = hi; k >= lo; k--) cw[k] = !blk ? CWc : k === 2 ? Math.min(FP, Math.max(1, maxAt(2))) * (L + 4) + 16 : k === 1 ? 130 : 90;
+    o = o || {}; const blk = !!o.blocks, nc = hi - lo + 1, many = ns.length > 2, fs0 = ns.length > 3 ? (blk ? Math.min(44, 8 * ns.length) : 28) : 22, X0 = Math.max(130, Math.max(...ns.map(n => n.s.length)) * fs0 * .62 + 30), head = many ? 52 : 40, Y0 = 14;
+    const L = 80, U = L / 10, CB = 11;   // blocks: rod length, rod width (one cube of the rod), loose cube
+    const per = many ? (nc >= 6 ? 3 : 5) : nc >= 5 ? 2 : 3, CWc = many ? Math.min(200, Math.floor(620 / nc)) : Math.min(120, Math.floor(450 / nc)), cr = Math.min(17, Math.floor((CWc - 8) / per / 2) - 2), cg = 2 * cr + 4;
+    const maxAt = k => Math.max(0, ...ns.map(n => cmdDig(n, k))), top = maxAt(2), lap = many && top > 3, FP = lap ? 9 : top > 3 ? 5 : 3, FG = lap ? 20 : L + 4;   // 3 numbers or more with many hundreds: the flats lie one on the other, every edge to see
+    const cw = {}; for (let k = hi; k >= lo; k--) cw[k] = !blk ? CWc : k === 3 ? 122 : k === 2 ? (Math.min(FP, Math.max(1, top)) - 1) * FG + L + 20 : k === 1 ? 130 : 90;
     const xs = {}; { let x = X0; for (let k = hi; k >= lo; k--) { xs[k] = x; x += cw[k]; } }
     const rowH = n => { let h = 0; for (let k = hi; k >= lo; k--) { const m = cmdDig(n, k); if (!m) continue;
-      h = Math.max(h, !blk ? Math.ceil(m / per) * cg - 4 : k === 2 ? Math.ceil(m / FP) * (L + 4) - 4 : k === 1 ? L : Math.ceil(m / 3) * (CB + 4) - 4); }
+      h = Math.max(h, !blk ? Math.ceil(m / per) * cg - 4 : k === 3 ? L + 22 : k === 2 ? Math.ceil(m / FP) * (L + 4) - 4 : k === 1 ? L : Math.ceil(m / 3) * (CB + 4) - 4); }
       return Math.max(blk ? 56 : cg + 8, h + 16); };
     const rhs = ns.map(rowH), ys = []; { let y = Y0 + head - 6; rhs.forEach(h => { ys.push(y); y += h; }); }
     const bodyH = rhs.reduce((a, b) => a + b, 0), W = xs[lo] + cw[lo] + 20, H = Y0 + head - 6 + bodyH + 18;
-    const col = i => ns.length <= 2 ? (i ? BLUE : RED) : INK;
+    const col = i => ns.length <= 2 ? (i ? BLUE : RED) : i === 0 && o.first ? RED : INK, no = i => o.empty && o.empty.includes(i), dim = i => o.dim && o.dim.includes(i);
     const labOK = !blk && (() => { for (let k = hi; k >= lo; k--) { if (!maxAt(k)) continue; const lab = P10_V(k); if (Math.floor((2 * cr - 2) / (0.58 * lab.length)) < 8) return false; } return true; })();
+    const tour = o.make != null ? Array.from({ length: nc }, (_, j) => [o.make, hi - j]).filter(([i, k]) => cmdDig(ns[i], k)) : o.rows ? o.rows.map(i => ['row', i]) : o.tour || [];
     let s = '';
     for (let k = hi; k >= lo; k--) { const x = xs[k], CW = cw[k], same = o.same && o.same.includes(k);
-      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 17, P10_HD[k], { size: 18, fill: P10_COL[k] });
-      ns.forEach((n, i) => { const y = ys[i], rh = rhs[i], m = cmdDig(n, k);
-        s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head - 6}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + head / 2 - 3, P10_HD[k], { size: Math.min(34, Math.max(18, fs0 * .9)), fill: P10_COL[k] });
+      ns.forEach((n, i) => { const y = ys[i], rh = rhs[i], m = no(i) ? 0 : cmdDig(n, k); let g = '';
+        s += `<rect x="${x}" y="${y}" width="${CW}" height="${rh}" fill="${same || dim(i) ? '#EEF1F5' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
         if (blk) {
-          if (k === 2) for (let j = 0; j < m; j++) { const inLine = Math.min(FP, m), bx = x + (CW - (inLine * (L + 4) - 4)) / 2 + (j % FP) * (L + 4), by = y + 8 + Math.floor(j / FP) * (L + 4);
-            s += `<rect x="${bx}" y="${by}" width="${L}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
-            for (let c = 1; c < 10; c++) s += `<path d="M${bx + c * U} ${by}V${by + L}M${bx} ${by + c * U}H${bx + L}" stroke="#0D3C78" stroke-width="0.5"/>`; }
+          if (k === 3) for (let j = 0; j < m; j++) { const bx = x + 10, by = y + 28, q = 20; g += `<rect x="${bx}" y="${by}" width="${L}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/><path d="M${bx} ${by}L${bx + q} ${by - q}H${bx + L + q}L${bx + L} ${by}Z" fill="#A9CDEF" stroke="${INK}" stroke-width="1.4"/><path d="M${bx + L} ${by}L${bx + L + q} ${by - q}V${by + L - q}L${bx + L} ${by + L}Z" fill="#5B95CF" stroke="${INK}" stroke-width="1.4"/>`;
+            for (let c = 1; c < 10; c++) g += `<path d="M${bx + c * U} ${by}V${by + L}M${bx} ${by + c * U}H${bx + L}" stroke="#0D3C78" stroke-width="0.5"/>`; }
+          else if (k === 2) for (let j = 0; j < m; j++) { const inLine = Math.min(FP, m), bx = x + (CW - ((inLine - 1) * FG + L)) / 2 + (j % FP) * FG, by = y + 8 + Math.floor(j / FP) * (L + 4);
+            g += `<rect x="${bx}" y="${by}" width="${L}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="${lap ? 2.4 : 1.4}"/>`;
+            for (let c = 1; c < 10; c++) g += `<path d="M${bx + c * U} ${by}V${by + L}M${bx} ${by + c * U}H${bx + L}" stroke="#0D3C78" stroke-width="0.5"/>`; }
           else if (k === 1) for (let j = 0; j < m; j++) { const rx = x + (CW - (m * (U + 4) - 4)) / 2 + j * (U + 4), ry = y + 8;
-            s += `<rect x="${rx}" y="${ry}" width="${U}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
-            for (let c = 1; c < 10; c++) s += `<line x1="${rx}" x2="${rx + U}" y1="${ry + c * U}" y2="${ry + c * U}" stroke="#0D3C78" stroke-width="0.7"/>`; }
+            g += `<rect x="${rx}" y="${ry}" width="${U}" height="${L}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`;
+            for (let c = 1; c < 10; c++) g += `<path d="M${rx} ${ry + c * U}H${rx + U}" stroke="#0D3C78" stroke-width="0.7"/>`; }
           else { const cols = 3, gx = x + (CW - (Math.min(m, cols) * (CB + 4) - 4)) / 2, gy = y + 8;
-            for (let j = 0; j < m; j++) s += `<rect x="${gx + (j % cols) * (CB + 4)}" y="${gy + Math.floor(j / cols) * (CB + 4)}" width="${CB}" height="${CB}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`; }
+            for (let j = 0; j < m; j++) g += `<rect x="${gx + (j % cols) * (CB + 4)}" y="${gy + Math.floor(j / cols) * (CB + 4)}" width="${CB}" height="${CB}" fill="#7FB2E5" stroke="${INK}" stroke-width="1.4"/>`; }
         } else { const lab = P10_V(k), fs = Math.min(lab.length <= 2 ? 14 : lab.length <= 3 ? 12 : 10, Math.floor((2 * cr - 2) / (0.58 * lab.length)));
-          for (let j = 0; j < m; j++) { const cx = x + CW / 2 + ((j % per) - (per - 1) / 2) * cg, cy = y + 8 + cr + Math.floor(j / per) * cg;
-            s += `<circle cx="${cx}" cy="${cy}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + (labOK ? txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }) : ''); } } }); }
-    ns.forEach((n, i) => { s += txt(X0 - 14, ys[i] + rhs[i] / 2 + 1, n.s, { size: n.s.length > 7 ? 18 : 22, anchor: 'end', fill: col(i) }); });
-    if (o.ring != null) s += `<rect x="${xs[o.ring] + 3}" y="${Y0 + 2}" width="${cw[o.ring] - 6}" height="${head - 6 + bodyH - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
-    if (lo < 0) ns.forEach((n, i) => { s += `<circle cx="${xs[0] + cw[0]}" cy="${ys[i] + rhs[i] / 2}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+          for (let j = 0; j < m; j++) { const cx = x + CW / 2 + ((j % per) - (Math.min(per, m) - 1) / 2) * cg, cy = y + 8 + cr + Math.floor(j / per) * cg;
+            g += `<circle cx="${cx}" cy="${cy}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + (labOK ? txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }) : ''); } }
+        if (g && dim(i)) g = `<g opacity="0.35">${g}</g>`;
+        const j = o.make === i ? tour.findIndex(t => t[1] === k) : o.rows ? o.rows.indexOf(i) : -1; s += g && j >= 0 ? fdpAt(j, g) : g; }); }
+    ns.forEach((n, i) => { if (!no(i)) s += txt(X0 - 14, ys[i] + rhs[i] / 2 + 1, n.s, { size: many ? fs0 : n.s.length > 7 ? 18 : 22, anchor: 'end', fill: dim(i) ? MUTE : col(i) }); });
+    if (o.ring != null) s += `<rect x="${xs[o.ring] + 3}" y="${Y0 + 2}" width="${cw[o.ring] - 6}" height="${head - 6 + bodyH - 2}" rx="14" fill="none" stroke="${GOLD}" stroke-width="${many ? 7 : 5}"/>`;
+    if (lo < 0) ns.forEach((n, i) => { if (!no(i)) s += `<circle cx="${xs[0] + cw[0]}" cy="${ys[i] + rhs[i] / 2}" r="8" fill="${INK}"/>`; });   // the decimal point on top of the ring
+    tour.forEach((t, j) => { s += t[0] === 'row' ? fdpG(j, X0 + 8, ys[t[1]] + 8, W - 36 - X0, rhs[t[1]] - 16) : fdpG(j, xs[t[1]] + 8, ys[t[0]] + 8, cw[t[1]] - 16, rhs[t[0]] - 16); });
     return svg(W, H, s);
+  }
+  // what the card asks to write, beside or under the chart: 65 [ ] 25, 0.5 < 0.72 True False, greatest [ ], or the boxes of an order.
+  // The answer (o.last) in blue; o.now j: the pair looked at; o.read t: the boxes go round True and False, from box t on
+  function cmdFoot(C, side, o) {
+    o = o || {}; const tw = (z, f) => String(z).length * f * .61, BX = (x, y, w, h, v, f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#fff" stroke="${v == null ? MUTE : BLUE}" stroke-width="${v == null ? 2.4 : 3.4}"/>` + (v == null ? '' : txt(x + w / 2, y + h / 2 + 2, v, { size: f, w: 800, fill: BLUE }));
+    let s = '';
+    if (C.pairs) { const f = 30, rh = 58, wa = Math.max(...C.pairs.map(p => tw(p[0].s, f))) + 6, wb = Math.max(...C.pairs.map(p => tw(p[1].s, f))) + 6, bw = C.kind === 'words' ? 214 : C.kind === 'tf' ? 34 : 54, tf = C.kind === 'tf' ? 210 : 0, W = 24 + wa + bw + 24 + wb + tf + 12;
+      C.pairs.forEach((p, j) => { const y = 6 + j * rh, c = y + 25, x1 = 16 + wa, sg = p[0].v < p[1].v ? '<' : p[0].v > p[1].v ? '>' : '=', L = q => q === '<' ? '&lt;' : q === '>' ? '&gt;' : '=';
+        if (o.now === j && C.pairs.length > 1) s += `<rect x="4" y="${y}" width="${W - 8}" height="50" rx="10" fill="#FFF3D6"/>`;
+        s += txt(x1, c + 1, p[0].s, { size: f, anchor: 'end' }) + txt(x1 + 24 + bw, c + 1, p[1].s, { size: f, anchor: 'start' });
+        if (tf) { s += txt(x1 + 12 + bw / 2, c + 1, L(p.sign), { size: f }); const yes = p.sign === sg, x2 = x1 + 24 + bw + wb + 14;
+          [['True', 74], ['False', 84]].forEach(([w, q], i) => { const x = x2 + i * 92, on = o.last && yes === !i; s += (on ? `<rect x="${x}" y="${y + 3}" width="${q}" height="44" rx="22" fill="#fff" stroke="${BLUE}" stroke-width="4"/>` : '') + txt(x + q / 2, c + 1, w, { size: 24, w: on ? 800 : 600, fill: on ? BLUE : INK }) + (o.read != null ? fdpG(o.read + i, x + 4, y + 6, q - 8, 38) : ''); }); }
+        else s += BX(x1 + 12, y + 2, bw, 46, !o.last ? null : C.kind === 'words' ? (sg === '<' ? 'is less than' : sg === '>' ? 'is greater than' : 'is equal to') : L(sg), C.kind === 'words' ? 24 : 32); });
+      return [W, 12 + C.pairs.length * rh, s]; }
+    const up = C.set.slice().sort((a, b) => a.v - b.v), f = 28, w = Math.max(...C.set.map(n => tw(n.s, f))) + 22;
+    if (C.than) return [2 * w + 236, 62, BX(8, 6, w, 50, o.last ? up[1].s : null, f) + txt(w + 118, 32, 'is greater than', { size: 26, w: 600 }) + BX(w + 228, 6, w, 50, o.last ? up[0].s : null, f)];
+    if (C.kind === 'pick') { const g = C.dir < 0, word = C.set.length === 2 ? (g ? 'greater' : 'smaller') : g ? 'greatest' : 'smallest', a = g ? up[up.length - 1] : up[0], ww = tw(word, 26) + 14;
+      return side ? [Math.max(w, ww) + 20, 104, txt((Math.max(w, ww) + 20) / 2, 22, word, { size: 26, w: 600 }) + BX((Math.max(w, ww) + 20 - w) / 2, 44, w, 50, o.last ? a.s : null, f)] : [ww + w + 24, 62, txt(ww, 32, word, { size: 26, w: 600, anchor: 'end' }) + BX(ww + 12, 6, w, 50, o.last ? a.s : null, f)]; }
+    if (C.dir < 0) up.reverse(); const ends = C.dir < 0 ? ['greatest', 'smallest'] : ['smallest', 'greatest'], n = up.length;
+    if (side) { up.forEach((q, i) => { s += BX(8, 6 + i * 50, w, 42, o.last ? q.s : null, f); if (!i || i === n - 1) s += txt(w + 18, 28 + i * 50, ends[i ? 1 : 0], { size: 19, w: 600, anchor: 'start' }); }); return [w + 110, 8 + n * 50, s]; }
+    const q0 = Math.max(w, 78), W = n * (q0 + 14) + 6; up.forEach((q, i) => { s += BX(10 + i * (q0 + 14), 6, q0, 46, o.last ? q.s : null, f); if (!i || i === n - 1) s += txt(10 + i * (q0 + 14) + q0 / 2, 68, ends[i ? 1 : 0], { size: 18, w: 600 }); }); return [W, 82, s];
+  }
+  // the chart with what the card asks to write beside it or under it, where both are larger on the screen (a wide, low space)
+  function cmdLay(p, C, o) {
+    const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p), w = +m[1], h = +m[2], fit = (a, b) => Math.min(780 / a, 364 / b), A = cmdFoot(C, false, o), B = cmdFoot(C, true, o);
+    if (fit(w + B[0] + 24, Math.max(h, B[1])) > fit(Math.max(w, A[0]), h + A[1] + 6)) { const H = Math.max(h, B[1]); return svg(w + B[0] + 24, H, `<g transform="translate(0 ${(H - h) / 2})">${fdpIn(p)}</g><g transform="translate(${w + 24} ${(H - B[1]) / 2})">${B[2]}</g>`); }
+    const W = Math.max(w, A[0]); return svg(W, h + A[1] + 6, `<g transform="translate(${(W - w) / 2} 0)">${fdpIn(p)}</g><g transform="translate(${(W - A[0]) / 2} ${h + 6})">${A[2]}</g>`);
+  }
+  const cmdZz = ns => ns.some(n => n.dec) && new Set(ns.map(n => n.lo)).size > 1;
+  const cmdSame = (ns, hi, k, lo) => { const o = []; for (let q = hi; q > (k == null ? lo - 1 : k); q--) o.push(q); return o; };
+  // the places a sentence names, biggest first in the words' order: "the ten thousands and thousands" -> [4, 3]
+  function cmdPlNames(z) { const o = []; [...z.matchAll(/\b(hundred thousand|ten thousand|million|thousand|hundred|ten|one)(th)?s?\b/gi)].forEach(m => { const k = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 }[m[1].toLowerCase()], q = m[2] ? -k : k; if (!o.includes(q)) o.push(q); }); return o; }
+  // Write it: the chart follows the words of each step. C: { kind, pairs } or { kind, set, dir, target }
+  function cmdWrite(C) {
+    const two = C.pairs || (C.set.length === 2 ? [C.set] : null), numsIn = z => [...z.matchAll(CMD_NUM)].map(m => m[0]), rng = ns => [Math.max(...ns.map(n => n.hi)), Math.min(...ns.map(n => n.lo))];
+    const cells = (L, k, x) => L.map(i => [i, k, x]), full = ns => ns.map((n, i) => ['row', i]);
+    /* two numbers, or two or three pairs of them, one pair at a time */
+    const pairPic = (said, now, o) => {
+      const multi = two.length > 1, at = t => two.findIndex(p => new RegExp(`^\\W*${p[0].s.replace(/\./g, '\\.')} and ${p[1].s.replace(/\./g, '\\.')}\\b`).test(t));
+      let j = 0; o.all.slice(0, o.k + 1).forEach(t => { const q = at(t); if (q >= 0) j = q; });
+      const p = two[j], [hi, lo] = rng(p), k = cmdFirst(p, hi, lo), S = multi ? (at(now) >= 0 ? now : '') : said, z = cmdZz(p), last = o.last, tour = [], tag = {}, side = /Count the digits/i.test(o.all.join(' ')) ? {} : null;
+      const zeros = z && (last || (multi ? S !== '' : /write (?:a )?0/i.test(S))), any = t => multi ? at(t) >= 0 : false, SAME = /\bsame\b|\bboth have 0\b|\bequal\b|\bare all 0\b/i, CMP = /\b(?:compare|look at) the\b|\bhas no\b|\b(?:more|less|greater) than\b|\bis (?:less|greater)\b/i;
+      const same = last || SAME.test(S) || CMP.test(S) || any(now) ? cmdSame(p, hi, k, lo) : [], ring = k != null && (last || CMP.test(S)) ? k : undefined;
+      if (side) { side[0] = `${Object.keys(p[0].d).length} digits`; side[1] = `${Object.keys(p[1].d).length} digits`; }
+      const lt = p[0].v < p[1].v, TAG = /\b(?:more|less|greater) than\b|\bis (?:less|greater)\b/i; if (k != null && (last || TAG.test(S))) { tag[`0,${k}`] = lt ? 'less' : 'greater'; tag[`1,${k}`] = lt ? 'greater' : 'less'; }
+      let at0 = false;
+      if (!last) {
+        if (/Count the digits/i.test(now)) tour.push(['row', 0], ['row', 1]);
+        else if (/^\W*Line up/i.test(now)) { if (!CMP.test(now)) { tour.push(['row', 0], ['row', 1], ['col', hi]); at0 = !side; } }
+        if (z && (/write (?:a )?0|write [\d.]+ as/i.test(now))) p.forEach((n, i) => { for (let q = n.lo - 1; q >= lo; q--) tour.push([i, q, 'zero']); });
+        if (SAME.test(now)) same.forEach(q => tour.push(['col', q]));
+        if (k != null && (CMP.test(now) || /^\W*[\d.,]+ has \d+ /.test(now))) { const more = [...now.matchAll(/([\d.,]+)(?: \w+)? (?:is|are) (?:more|less|greater) than/g)][0], f = !multi && more && +more[1].replace(/,/g, '') === cmdDig(p[1], k) && cmdDig(p[0], k) !== cmdDig(p[1], k) ? [1, 0] : [0, 1]; tour.push(...cells(f, k, TAG.test(now) ? 'tag' : '')); }
+      }
+      const c = cmdChart(p, hi, lo, { zeros, same, ring, tag, tour, at: at0, room: true, side, sideNew: tour.length && /Count the digits/i.test(now) ? [0, 1] : null, pick: last && C.kind === 'pick' ? [(C.dir < 0) === lt ? 1 : 0] : null });
+      return cmdLay(c, C, { last, now: multi && !last && at(now) >= 0 ? j : null, read: /True, False/.test(now) ? tour.length : null }); };
+    /* three numbers or more: the column looked at, the numbers with the same digit, the others gray */
+    const setPic = (said, now, o) => {
+      const ns = C.set, [hi, lo] = rng(ns), who = z => numsIn(z).map(q => { const v = cmdNum(q); return v ? ns.findIndex(n => n.v === v.v && (n.s === q || n.dec)) : -1; }).filter(i => i >= 0), all = ns.map((_, i) => i);
+      let group = null, ring = null, same = [], zeros = false, tour = [], at0 = false; const gone = new Set(), tag = {};
+      o.all.slice(0, o.k + 1).forEach((t, si) => { tour = []; Object.keys(tag).forEach(q => delete tag[q]); let lastPl = [];
+        if (/^\W*Read the choices/i.test(t)) { tour = full(ns); return; }
+        t.split(/(?<=[.?])\s+/).forEach(z => {
+          const cut = z.search(/\b(?:has|have|are|both)\b/), names = cut > 0 && !/^\W*(?:Compare|Now)/i.test(z) ? who(z.slice(0, cut)) : [], pl = cmdPlNames(z).filter(q => q <= hi && q >= lo);
+          if (/Line up/i.test(z)) { tour = full(ns).concat([['col', hi]]); at0 = si === o.k; }
+          else if (/Start at the left/i.test(z)) return;
+          else if (/write (?:a )?0/i.test(z)) { zeros = true; ns.forEach((n, i) => { for (let q = n.lo - 1; q >= lo; q--) tour.push([i, q, 'zero']); }); }
+          else if (/\bothers have the same\b/i.test(z) || (/\bthe same\b/i.test(z) && names.length > 1)) { group = names.length > 1 ? names : all.filter(i => !gone.has(i)); lastPl = /until/.test(z) ? [] : pl; lastPl.forEach(q => tour.push(...cells(group, q))); }
+          else if (/\bare (?:all )?(?:the same|0)\b/i.test(z)) { same = same.concat(pl); pl.forEach(q => tour.push(['col', q])); }
+          else if (/^\W*(?:Compare|Look at) the\b/i.test(z)) { const of = / of ([^:]*)/.exec(z); if (of && who(of[1]).length > 1) group = who(of[1]); if (pl.length) { ring = pl[0]; tour.push(...cells((group || all).filter(i => !gone.has(i) || (ns[i].d[ring] != null)), ring)); } }
+          else if (/\b(?:has|have) no\b/i.test(z) && names.length && pl.length) { if (ring == null || !group) ring = pl[0]; names.forEach(i => gone.add(i)); tour.push(...cells(names, pl[0])); }
+          else if (/\bnumbers are \w+/i.test(z) && pl.length) { ring = pl[0]; tour.push(...cells(all, ring)); }
+          else if (/\bOrder the digits/i.test(z) && ring != null) tour.push(...cells(all.slice().sort((a, b) => (cmdDig(ns[a], ring) - cmdDig(ns[b], ring)) * (C.dir || 1)), ring));
+          else if (names.length && pl.length) { ring = pl[0]; tour.push(...cells(names, ring)); }
+          else if (/\bis the (?:most|fewest|least)\b/i.test(z) && ring != null) { const m = +/\d+/.exec(z)[0]; tour.push(...cells(all.filter(i => cmdDig(ns[i], ring) === m), ring)); }
+          else if (/\bis (?:less|greater|more) than\b/i.test(z) && ring != null && group && group.length === 2) { const [a, b] = numsIn(z).map(Number); group.forEach(i => { const d = cmdDig(ns[i], ring); if (d === a || d === b) tag[`${i},${ring}`] = d < Math.max(a, b) ? 'less' : 'greater'; }); tour.push(...cells(group.slice().sort((x, y) => (cmdDig(ns[y], ring) === a) - (cmdDig(ns[x], ring) === a)), ring, 'tag')); }
+        }); });
+      const lt = o.last, up = ns.map((n, i) => [n.v, i]).sort((a, b) => a[0] - b[0]);
+      const c = cmdChart(ns, hi, lo, { zeros: zeros || lt && cmdZz(ns), same: lt ? [] : same, ring: lt || ring == null ? undefined : ring, dim: lt || !group ? null : all.filter(i => !group.includes(i)), tour: lt ? [] : tour, at: at0 && !lt, tag: Object.keys(tag).length && !lt ? tag : null, room: true, pick: lt && C.kind === 'pick' ? [up[C.dir < 0 ? up.length - 1 : 0][1]] : null });
+      return cmdLay(c, C, { last: lt }); };
+    /* each number compared with the one on top: the first column that is different, then greater, less or equal */
+    const filPic = (said, now, o) => {
+      const T = C.target, rows = [T].concat(C.set), [hi, lo] = rng(rows), side = {}, neu = [], tour = [], line = /^\W*Line up/i.test(now), zer = /write (?:a )?0/i;
+      const told = t => zer.test(t) || /^\W*(?:Line up|So\b)/i.test(t) ? [] : [...t.matchAll(/(?<![\d.,])(\d[\d,]*(?:\.\d+)?):/g)].map(m => C.set.findIndex(n => n.s === m[1]) + 1).filter(i => i > 0), kOf = i => cmdFirst([T, rows[i]], hi, lo), w = i => rows[i].v > T.v ? 'greater' : rows[i].v < T.v ? 'less' : 'equal';
+      o.all.slice(0, o.k + 1).forEach(t => told(t).forEach(i => { side[i] = w(i); })); if (o.last) C.set.forEach((n, i) => { side[i + 1] = w(i + 1); });
+      if (!o.last) { if (line) tour.push(...full(rows)); if (zer.test(now)) rows.forEach((n, i) => { for (let q = n.lo - 1; q >= lo; q--) tour.push([i, q, 'zero']); });
+        told(now).forEach(i => { const k = kOf(i); neu.push(i); if (k == null) tour.push(['row', 0], ['row', i]); else tour.push([0, k], [i, k]); }); }
+      return cmdChart(rows, hi, lo, { cols: { 0: RED }, zeros: cmdZz(rows) && (o.last || zer.test(said)), tour, at: line, room: true, side, sideNew: neu, pick: o.last ? rows.map((n, i) => i && (n.v - T.v) * C.dir > 0 ? i : 0).filter(Boolean) : null }); };
+    return (said, now, o) => { const z = Object.assign({ all: [now], k: 0, last: false }, o); return (C.kind === 'filter' ? filPic : two ? pairPic : setPic)(z.all.slice(0, z.k + 1).join(' '), now, z); };
   }
   // the numbers in the card's own picture: number cards (every text a different number), or place value charts read row by row
   // (headings H, T, O ... then the digits, or each heading with its digit); null when the picture is anything else
@@ -5003,9 +5109,9 @@
       if (!ms.length || rest.replace(/((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.? ?True ?False/g, '').replace(/[\s.]/g, '')) {
         // "True or false? 0.5 < 0.72. 0.5 < 0.72 True False": the statement written twice
         const m2 = /^ ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) ([<>=]) ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\. \1 \2 \3 ?True ?False$/.exec(rest);
-        if (!m2) return null; pairs = [N([m2[1], m2[3]])];
-      } else pairs = ms.map(m => N([m[1], m[3]]));
-      if (pairs.some(p => !p)) return null; kind = 'tf'; last = alt === 'true' ? 'So read each sign. Circle the one that is true.' : pairs.length > 1 ? 'So read each sign. Is it true? Circle True or False for each one.' : 'So read the sign. Is it true? Circle True or False.';
+        if (!m2) return null; pairs = [N([m2[1], m2[3]])]; if (pairs[0]) pairs[0].sign = m2[2];
+      } else pairs = ms.map(m => { const p = N([m[1], m[3]]); if (p) p.sign = m[2]; return p; });
+      if (pairs.some(p => !p)) return null; kind = alt === 'true' ? 'sym' : 'tf'; last = alt === 'true' ? 'So read each sign. Circle the one that is true.' : pairs.length > 1 ? 'So read each sign. Is it true? Circle True or False for each one.' : 'So read the sign. Is it true? Circle True or False.';
     } else if (sm && !/greater|smaller|smallest|greatest|less|order/i.test(t.replace(/\b\d+ (?:\w+ )?is (?:less|more)\./g, ''))) {
       let rest = t.slice(sm[0].length).trim();
       const cm = /^Compare ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?) and ((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\.\s*\1 \2$/.exec(t);
@@ -5066,7 +5172,7 @@
     const make = [], see = [];
     const range = ns => [Math.max(...ns.map(n => n.hi)), Math.min(...ns.map(n => n.lo))];
     const builtAs = n => blocks ? cmdList(Object.keys(n.d).map(Number).filter(k => n.d[k]).sort((a, b) => b - a).map(k => `${n.d[k]} ${CMD_B[k][n.d[k] === 1 ? 0 : 1]}`)) : p10Parts(n.d);
-    const dp = n => -n.lo, padStep = (ns, hi, lo, pre, cols) => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1 ? { text: `${pre || ''}Write 0 in the empty places at the end. Now each number has ${-lo} decimal places.`, pic: () => cmdChart(ns, hi, lo, { zeros: true, cols }) } : null;
+    const dp = n => -n.lo, padStep = (ns, hi, lo, pre, cols) => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1 ? { text: `${pre || ''}Write 0 in the empty places at the end. Now each number has ${-lo} decimal places.`, pic: () => cmdChart(ns, hi, lo, { zeros: true, cols, tour: ns.flatMap((n, i) => cmdSame(ns, n.lo - 1, lo - 1, lo).map(q => [i, q, 'zero'])) }) } : null;
     const zz = ns => ns.some(n => n.dec) && new Set(ns.map(dp)).size > 1;
     // numbers named in a step: 3 or more with commas read as one long number, so count them
     const longList = ns => ns.length >= 3 && ns.some(n => n.s.includes(','));
@@ -5082,38 +5188,41 @@
       const noK = miss.map(n => `${n.s} has no ${cmdName(k)}.`).join(' ');
       const mk = [], sv = [];
       if (first) {
-        mk.push({ text: `Make ${p[0].s} with ${tool}: ${builtAs(p[0])}.`, pic: () => cmdBuild([p[0]], hi, lo, { blocks }) });
-        mk.push({ text: `Make ${p[1].s} under it: ${builtAs(p[1])}. Line up the columns.`, pic: () => cmdBuild(p, hi, lo, { blocks }) });
-        if (same.length && k != null) mk.push({ text: `Start with the biggest column. ${allZero(p, same) ? `No ${names} in both. Go to the ${cmdName(k)}.` : `The ${names} are the same. Go to the next column.`}`, pic: () => cmdBuild(p, hi, lo, { blocks, same }) });
+        mk.push({ text: `Make ${p[0].s} with ${tool}: ${builtAs(p[0])}.`, pic: () => cmdBuild(p, hi, lo, { blocks, empty: [1], make: 0 }) });
+        mk.push({ text: `Make ${p[1].s} under it: ${builtAs(p[1])}. Line up the columns.`, pic: () => cmdBuild(p, hi, lo, { blocks, make: 1 }) });
+        if (same.length && k != null) mk.push({ text: `Start with the biggest column. ${allZero(p, same) ? `No ${names} in both. Go to the ${cmdName(k)}.` : `The ${names} are the same. Go to the next column.`}`, pic: () => cmdBuild(p, hi, lo, { blocks, same, tour: same.flatMap(q => [[0, q], [1, q]]) }) });
         const more = blocks ? 'Which has more?' : 'Which has more counters?';
-        mk.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?' }
-          : { text: miss.length ? `Start with the biggest column, the ${cmdName(k)}. ${noK} ${more}` : `${same.length ? '' : 'Start with the biggest column. '}Compare the ${cmdName(k)}: ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}. ${more}`, pic: () => cmdBuild(p, hi, lo, { blocks, same, ring: k }) });
-        sv.push({ text: `Write ${p[0].s} and ${p[1].s} in a ${hi <= 1 && lo === 0 ? 'tens and ones' : 'place value'} chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(p, hi, lo) });
+        mk.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?', pic: () => cmdBuild(p, hi, lo, { blocks, tour: cmdSame(p, hi, null, lo).flatMap(q => [[0, q], [1, q]]) }) }
+          : { text: miss.length ? `Start with the biggest column, the ${cmdName(k)}. ${noK} ${more}` : `${same.length ? '' : 'Start with the biggest column. '}Compare the ${cmdName(k)}: ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}. ${more}`, pic: () => cmdBuild(p, hi, lo, { blocks, same, ring: k, tour: [[0, k], [1, k]] }) });
+        sv.push({ text: `Write ${p[0].s} and ${p[1].s} in a ${hi <= 1 && lo === 0 ? 'tens and ones' : 'place value'} chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(p, hi, lo, { at: true, tour: [['row', 0], ['row', 1]] }) });
         if (z) sv.push(padStep(p, hi, lo));
-        if (same.length && k != null) sv.push({ text: `Start with the biggest column. The ${names} are the same.`, pic: () => cmdChart(p, hi, lo, { same, zeros: z }) });
-        sv.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?', pic: () => cmdChart(p, hi, lo, { zeros: z }) }
-          : { text: `The first different column is the ${cmdName(k)}. ${miss.length ? noK : 'Circle it.'} Which is greater, ${cmdDig(p[0], k)} or ${cmdDig(p[1], k)}?`, pic: () => cmdChart(p, hi, lo, { same, ring: k, zeros: z }) });
+        if (same.length && k != null) sv.push({ text: `Start with the biggest column. The ${names} are the same.`, pic: () => cmdChart(p, hi, lo, { same, zeros: z, tour: same.map(q => ['col', q]) }) });
+        sv.push(k == null ? { text: 'Compare each column, from the biggest. Is any column different?', pic: () => cmdChart(p, hi, lo, { zeros: z, tour: cmdSame(p, hi, null, lo).map(q => ['col', q]) }) }
+          : { text: `The first different column is the ${cmdName(k)}. ${miss.length ? noK : 'Circle it.'} Which is greater, ${cmdDig(p[0], k)} or ${cmdDig(p[1], k)}?`, pic: () => cmdChart(p, hi, lo, { same, ring: k, zeros: z, tour: [[0, k], [1, k]] }) });
       } else if (z || miss.length) {
-        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}.${z ? ' Write 0 in the empty places at the end.' : ''}`, pic: () => cmdChart(p, hi, lo, { zeros: z }) });
-        sv.push({ text: k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. ${noK ? noK + ' ' : ''}Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z }) });
+        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}.${z ? ' Write 0 in the empty places at the end.' : ''}`, pic: () => cmdChart(p, hi, lo, { zeros: z, at: true, tour: [['row', 0], ['row', 1]] }) });
+        sv.push({ text: k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. ${noK ? noK + ' ' : ''}Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z, tour: k == null ? cmdSame(p, hi, null, lo).map(q => ['col', q]) : [[0, k], [1, k]] }) });
       } else {
-        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}. ${k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`}`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z }) });
+        sv.push({ text: `Line up ${p[0].s} and ${p[1].s}. ${k == null ? 'Is any column different?' : `The first different column is the ${cmdName(k)}. Compare ${cmdDig(p[0], k)} and ${cmdDig(p[1], k)}.`}`, pic: () => cmdChart(p, hi, lo, { same, ring: k == null ? undefined : k, zeros: z, tour: k == null ? cmdSame(p, hi, null, lo).map(q => ['col', q]) : [[0, k], [1, k]] }) });
       }
       return { mk, sv, k };
     };
+    const C = pairs.length ? { kind, pairs } : { kind, set, dir, target, than: kind === 'pick' && /number\.\s*is greater than\s*\.?$/.test(t) }, W = cmdWrite(C);
+    // the last See it picture of two numbers: the chart as it is now, and the empty box to write in
+    const ask = p => { const [hi, lo] = range(p), k = cmdFirst(p, hi, lo); return cmdLay(cmdChart(p, hi, lo, { same: cmdSame(p, hi, k, lo), ring: k == null ? undefined : k, zeros: zz(p), room: true }), C); };
     if (pairs.length) {
       const r0 = pairSteps(pairs[0], true); make.push(...r0.mk); see.push(...r0.sv);
-      pairs.slice(1).forEach(p => { make.push({ text: `Do the same for ${p[0].s} and ${p[1].s}.` }); see.push(...pairSteps(p, false).sv); });
+      pairs.slice(1).forEach(p => { make.push({ text: `Do the same for ${p[0].s} and ${p[1].s}.`, pic: () => { const [hi, lo] = range(p), k = cmdFirst(p, hi, lo); return cmdBuild(p, hi, lo, { blocks: blocks && p.every(n => n.v < 1000), same: cmdSame(p, hi, k, lo).filter(() => k != null), ring: k == null ? undefined : k, rows: [0, 1] }); } }); see.push(...pairSteps(p, false).sv); });
       if (quick) { const pq = pairs[0], [hi, lo] = range(pq), k = cmdFirst(pq, hi, lo);
-        return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${pairs.length > 1 ? 'each pair' : `${pq[0].s} and ${pq[1].s}`}${zz(pq) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(pq, hi, lo, { ring: k == null ? undefined : k, zeros: zz(pq) }) }] }; }
-      see.push({ text: last });
-      return { type: 'compare-multi-digit', kind, make, see };
+        return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${pairs.length > 1 ? 'each pair' : `${pq[0].s} and ${pq[1].s}`}${zz(pq) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(pq, hi, lo, { ring: k == null ? undefined : k, zeros: zz(pq), tour: cmdSame(pq, hi, k, lo).concat(k == null ? [] : [k]).map(q => ['col', q]) }) }] }, W); }
+      see.push({ text: last, pic: () => ask(pairs[pairs.length - 1]) });
+      return cuMark({ type: 'compare-multi-digit', kind, make, see }, W);
     }
     // ---- 2 to 6 numbers: pick, order, filter
     if (kind === 'pick' && set.length === 2) {
       const r0 = pairSteps(set, true);
-      if (quick) { const [hi, lo] = range(set), k = r0.k; return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${set[0].s} and ${set[1].s}${zz(set) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(set, hi, lo, { ring: k == null ? undefined : k, zeros: zz(set) }) }] }; }
-      return { type: 'compare-multi-digit', kind, make: r0.mk, see: r0.sv.concat({ text: last }) };
+      if (quick) { const [hi, lo] = range(set), k = r0.k; return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up ${set[0].s} and ${set[1].s}${zz(set) ? '. Write 0 in the empty places at the end. Compare the first column that is different.' : ' in a place value chart. Find the first column that is different. Compare those digits.'}`, pic: () => cmdChart(set, hi, lo, { ring: k == null ? undefined : k, zeros: zz(set), tour: cmdSame(set, hi, k, lo).concat(k == null ? [] : [k]).map(q => ['col', q]) }) }] }, W); }
+      return cuMark({ type: 'compare-multi-digit', kind, make: r0.mk, see: r0.sv.concat({ text: last, pic: () => ask(set) }) }, W);
     }
     const rows = kind === 'filter' ? [target].concat(set) : set, [hi, lo] = range(rows), z = zz(rows);
     const cols = kind === 'filter' ? { 0: RED } : null;
@@ -5122,17 +5231,17 @@
       const eh = n => { for (let q = n.hi; q > n.lo; q--) if (cmdDig(n, q)) return q; return n.lo; };   // the first column with a digit that is not 0 (0.7: the tenths)
       const th = eh(target), big = set.filter(n => eh(n) > th), small = set.filter(n => eh(n) < th), eq = set.some(n => n.v === target.v);
       const bigI = rows.map((n, i) => i && eh(n) > th ? i : -1).filter(i => i >= 0), bigHi = new Set(big.map(eh)).size === 1 ? eh(big[0]) : null;
-      make.push({ text: `Make ${target.s} with ${tool}: ${builtAs(target)}.`, pic: () => cmdBuild([target], target.hi, lo, { blocks }) });
-      make.push({ text: `Make each number under it, one at a time. Compare it with ${target.s}, column by column. Start with the biggest column.` });
-      see.push({ text: `Write ${target.s} at the top of a place value chart. Write each number under it.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { cols }) });
+      make.push({ text: `Make ${target.s} with ${tool}: ${builtAs(target)}.`, pic: () => cmdBuild([target], target.hi, lo, { blocks, make: 0 }) });
+      make.push({ text: `Make each number under it, one at a time. Compare it with ${target.s}, column by column. Start with the biggest column.`, pic: () => cmdBuild(rows, hi, lo, { blocks, first: true, rows: rows.map((_, i) => i) }) });
+      see.push({ text: `Write ${target.s} at the top of a place value chart. Write each number under it.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { cols, at: true, tour: rows.map((_, i) => ['row', i]) }) });
       if (z) see.push(padStep(rows, hi, lo, '', cols));
-      if (big.length) see.push({ text: `${bigHi != null ? `${nList(big)} ${has(big)} ${cmdName(bigHi)}. ${target.s} has none.` : `${nList(big)} ${has(big)} more columns than ${target.s}.`} Is ${big.length > 1 ? 'each one' : 'it'} greater or less than ${target.s}?`, pic: () => cmdChart(rows, hi, lo, { cols, ring: hi, zeros: z }) });
-      see.push({ text: `Circle the ${cmdName(th)}. ${dir > 0 ? `More ${cmdName(th)} than ${target.s}: the number is greater.` : `Fewer ${cmdName(th)} than ${target.s}: the number is less.`}${small.length ? ` ${nList(small)} ${has(small)} no ${cmdName(th)}.` : ''}`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z, dim: bigI }) });
-      see.push({ text: `The same ${cmdName(th)} as ${target.s}? Compare the next column. Go on until a column is different.` });
-      if (eq) see.push({ text: 'No column different? It is equal. Do not circle it.' });
-      if (quick) return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up each number under ${target.s}. Compare from the biggest column.`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z }) }] };
-      see.push({ text: last });
-      return { type: 'compare-multi-digit', kind, make, see };
+      if (big.length) see.push({ text: `${bigHi != null ? `${nList(big)} ${has(big)} ${cmdName(bigHi)}. ${target.s} has none.` : `${nList(big)} ${has(big)} more columns than ${target.s}.`} Is ${big.length > 1 ? 'each one' : 'it'} greater or less than ${target.s}?`, pic: () => cmdChart(rows, hi, lo, { cols, ring: hi, zeros: z, tour: rows.map((n, i) => [i, hi]).filter(([i]) => !i || bigI.includes(i)) }) });
+      see.push({ text: `Circle the ${cmdName(th)}. ${dir > 0 ? `More ${cmdName(th)} than ${target.s}: the number is greater.` : `Fewer ${cmdName(th)} than ${target.s}: the number is less.`}${small.length ? ` ${nList(small)} ${has(small)} no ${cmdName(th)}.` : ''}`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z, dim: bigI, tour: rows.map((n, i) => [i, th]).filter(([i]) => !bigI.includes(i)) }) });
+      see.push({ text: `The same ${cmdName(th)} as ${target.s}? Compare the next column. Go on until a column is different.`, pic: () => { const k2 = i => cmdFirst([target, rows[i]], hi, lo), tie = rows.map((_, i) => i).filter(i => i && (k2(i) == null || k2(i) < th)); return cmdChart(rows, hi, lo, { cols, zeros: z, same: cmdSame(rows, th, th - 1, lo).filter(() => tie.length), dim: rows.map((_, i) => i).filter(i => i && !tie.includes(i)), tour: tie.filter(i => k2(i) != null).flatMap(i => cmdSame(rows, th - 1, k2(i) - 1, lo).map(q => [i, q])) }); } });
+      if (eq) see.push({ text: 'No column different? It is equal. Do not circle it.', pic: () => { const e = rows.findIndex((n, i) => i && n.v === target.v); return cmdChart(rows, hi, lo, { cols, zeros: z, dim: rows.map((_, i) => i).filter(i => i && i !== e), tour: [['row', 0], ['row', e]] }); } });
+      if (quick) return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up each number under ${target.s}. Compare from the biggest column.`, pic: () => cmdChart(rows, hi, lo, { cols, ring: th, zeros: z }) }] }, W);
+      see.push({ text: last, pic: () => cmdChart(rows, hi, lo, { cols, zeros: z }) });
+      return cuMark({ type: 'compare-multi-digit', kind, make, see }, W);
     }
     // order or pick from 3 or more: the first column that is not the same for all, then each group with the same digits
     // (pick: only the group that can hold the answer, the most for greatest, the fewest for smallest)
@@ -5150,17 +5259,18 @@
         ties.push({ g, k2, text: `${who} have ${what}. Compare the ${cmdName(k2)}: ${digs(g, k2)}.` }); rec(g, k2); }); };
     rec(rows, k0);
     if (ties.length > 4) return null;
-    make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.`, pic: () => cmdBuild(rows, hi, lo, { blocks }) });
-    make.push({ text: `${top.length ? allZero(rows, top) ? `No number has ${cmdList(top.map(cmdName))}.` : `The ${cmdList(top.map(cmdName))} are the same.` : 'Start with the biggest column.'} Look at the ${cmdName(k0)}. Which has the ${dir > 0 ? 'fewest' : 'most'}${blocks ? '' : ' counters'}?`, pic: () => cmdBuild(rows, hi, lo, { blocks, same: top, ring: k0 }) });
-    if (ties.length) make.push({ text: 'The same number there? Compare the next column.' });
-    see.push({ text: `Write the numbers in a place value chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo) });
+    make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.`, pic: () => cmdBuild(rows, hi, lo, { blocks, rows: rows.map((_, i) => i) }) });
+    make.push({ text: `${top.length ? allZero(rows, top) ? `No number has ${cmdList(top.map(cmdName))}.` : `The ${cmdList(top.map(cmdName))} are the same.` : 'Start with the biggest column.'} Look at the ${cmdName(k0)}. Which has the ${dir > 0 ? 'fewest' : 'most'}${blocks ? '' : ' counters'}?`, pic: () => cmdBuild(rows, hi, lo, { blocks, same: top, ring: k0, tour: rows.map((_, i) => [i, k0]) }) });
+    const out = x => rows.map((n, i) => x.g.includes(n) ? -1 : i).filter(i => i >= 0), inn = x => rows.map((n, i) => x.g.includes(n) ? i : -1).filter(i => i >= 0);
+    if (ties.length) make.push({ text: 'The same number there? Compare the next column.', pic: () => cmdBuild(rows, hi, lo, { blocks, ring: ties[0].k2, dim: out(ties[0]), tour: inn(ties[0]).map(i => [i, ties[0].k2]) }) });
+    see.push({ text: `Write the numbers in a place value chart, one under the other.${lo < 0 ? ' Line up the decimal points.' : ''}`, pic: () => cmdChart(rows, hi, lo, { at: true, tour: rows.map((_, i) => ['row', i]) }) });
     if (z) see.push(padStep(rows, hi, lo));
-    if (top.length) see.push({ text: `Start with the biggest column. The ${cmdList(top.map(cmdName))} are the same.`, pic: () => cmdChart(rows, hi, lo, { same: top, zeros: z }) });
-    see.push({ text: `${top.length ? `Circle the ${cmdName(k0)}.` : `Circle the biggest column, the ${cmdName(k0)}.`} ${miss0.length ? `${nList(miss0)} ${has(miss0)} no ${cmdName(k0)}. ` : ''}Compare ${digs(rows, k0)}.`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z }) });
-    ties.forEach(x => see.push({ text: x.text, pic: () => cmdChart(rows, hi, lo, { ring: x.k2, zeros: z, dim: rows.map((n, i) => x.g.includes(n) ? -1 : i).filter(i => i >= 0) }) }));
-    if (quick) return { type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up the numbers in a place value chart.${z ? ' Write 0 in the empty places at the end.' : ''} Compare from the biggest column.${ties.length ? ' Go to the next column when the digits are the same.' : ''}`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z }) }] };
-    see.push({ text: last });
-    return { type: 'compare-multi-digit', kind, make, see };
+    if (top.length) see.push({ text: `Start with the biggest column. The ${cmdList(top.map(cmdName))} are the same.`, pic: () => cmdChart(rows, hi, lo, { same: top, zeros: z, tour: top.map(q => ['col', q]) }) });
+    see.push({ text: `${top.length ? `Circle the ${cmdName(k0)}.` : `Circle the biggest column, the ${cmdName(k0)}.`} ${miss0.length ? `${nList(miss0)} ${has(miss0)} no ${cmdName(k0)}. ` : ''}Compare ${digs(rows, k0)}.`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z, tour: rows.map((_, i) => [i, k0]) }) });
+    ties.forEach(x => see.push({ text: x.text, pic: () => cmdChart(rows, hi, lo, { ring: x.k2, zeros: z, dim: out(x), tour: inn(x).map(i => [i, x.k2]) }) }));
+    if (quick) return cuMark({ type: 'compare-multi-digit', kind, make: [], see: [{ text: `Line up the numbers in a place value chart.${z ? ' Write 0 in the empty places at the end.' : ''} Compare from the biggest column.${ties.length ? ' Go to the next column when the digits are the same.' : ''}`, pic: () => cmdChart(rows, hi, lo, { same: top, ring: k0, zeros: z, tour: top.concat(k0).map(q => ['col', q]) }) }] }, W);
+    see.push({ text: last, pic: () => cmdLay(cmdChart(rows, hi, lo, { zeros: z, room: true }), C) });
+    return cuMark({ type: 'compare-multi-digit', kind, make, see }, W);
   } });
 
   /* ---------------------------------------------------------------- place-value-3-4-digit: 3- and 4-digit place value (G1-G5)
