@@ -742,6 +742,8 @@
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; ctx._unit = unitOf(cleanT(P && P.text), answerText(P)) || null; } catch (e) { /* the problem as read (tests) */ }
+    // circle the shapes that fit, or the kind of triangle: look at the shapes of the problem first
+    if (/circle (?:all )?the|what (?:type|kind) (?:of|is)/i.test(P && P.text || '')) { try { const G = window.AwsajPoly, q = G && G.geo && G.geo(P, { pegs: true }); if (q && /^(pick|triname)$/.test(q.kind)) return q; } catch (e) { /* the board's own plan */ } }
     let p = null; try { p = planOf(S0, P); } catch (e) { p = null; }
     if (p && p.steps.some(x => /NaN|undefined|Infinity/.test(x.say))) p = null;
     ctx._gb = p;
