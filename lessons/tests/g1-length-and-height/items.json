@@ -1912,14 +1912,16 @@
     "review": false,
     "ccss_label": "K.MD.A.2",
     "prompt": "Compare the ends. Circle the longer one.",
-    "form_prompt": "Compare the ends. Circle the longer one.",
+    "form_prompt": "Compare the ends. Which one is longer? Type pencil or ribbon.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "answer": "ribbon",
     "accept": [
-     "the purple ribbon. “The ribbon is longer than the pencil.”",
-     "the purple ribbon. “the ribbon is longer than the pencil.”"
+     "ribbon",
+     "the ribbon",
+     "purple ribbon",
+     "the purple ribbon"
     ],
     "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
     "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",

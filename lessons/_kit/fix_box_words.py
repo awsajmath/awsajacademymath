@@ -125,10 +125,11 @@ def test_box(an, b, grade, key):
     return f'<span class="box" style="width:{em};height:{h:.2f}mm">{fill}</span>'
 
 
-def fix_tests(write=True):
+def fix_tests(write=True, only='*'):
+    """only: one test folder (fix_test_keys.fix_built passes the one just built)."""
     import answer_boxes as AB
     table, used, changed = rows('box_words_tests.tsv'), set(), []
-    for kf in sorted(glob.glob(os.path.join(LESSONS, 'tests', '*', '*-key.html'))):
+    for kf in sorted(glob.glob(os.path.join(LESSONS, 'tests', only, '*-key.html'))):
         d, form = os.path.basename(os.path.dirname(kf)), os.path.basename(kf)[:-9]
         h = open(kf, encoding='utf-8').read(); hits = {}
         m = re.search(r'<body class="[^"]*\b(pk|k|g[1-5])\b', h); grade = AB.GRADE_OF.get(m.group(1)) if m else None

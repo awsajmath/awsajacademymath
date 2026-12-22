@@ -289,6 +289,7 @@ def build_strand(s, grades, F, fc, report):
     images = RU.export_images(grades[0]['R']['uid'], byid, fc)
     files['images'] = f'strand-{s["id"]}/img/'; files['image_count'] = sum(1 for v in images.values() if v)
     json.dump(items_json(s, grades, images, F), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    import fix_test_keys as TK; TK.fix_built(d)     # corrections found when every question was solved fresh (22 Dec)
     files['items'] = f'strand-{s["id"]}/items.json'
     return files
 

@@ -486,13 +486,15 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form_prompt": "Count the sides. Write the name. It is a ___.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
        "answer": "hexagon",
        "accept": [
-        "hexagon"
+        "hexagon",
+        "Hexagon",
+        "a hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -526,14 +528,13 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Explain why this is not a triangle.",
-       "form_prompt": "Explain why this is not a triangle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why this is not a triangle. It is not a triangle because ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "It is not closed",
+       "answer": "1",
        "accept": [
-        "It is not closed",
-        "it is not closed"
+        "1"
        ],
        "paper_answer": "It is not closed",
        "answer_full": "It is not closed.",
@@ -608,14 +609,18 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
+       ],
+       "answer": "parallelogram",
        "accept": [
-        "1"
+        "parallelogram"
        ],
        "paper_answer": "parallelogram",
        "answer_full": "parallelogram",

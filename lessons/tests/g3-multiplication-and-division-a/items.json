@@ -2596,8 +2596,8 @@
     ],
     "review": false,
     "ccss_label": "K.CC.A.1",
-    "prompt": "6 full ten frames. How many tens? What number?",
-    "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+    "prompt": "Count the full ten frames. How many tens? What number?",
+    "form_prompt": "Count the full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
@@ -2732,10 +2732,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5 groups of 3. 5; 15",
+    "answer": "5; 15",
     "accept": [
-     "5 groups of 3. 5; 15",
-     "5 groups of 3. 5, 15"
+     "5; 15",
+     "5, 15"
     ],
     "paper_answer": "15",
     "answer_full": "5 groups of 3. 5 × 3 = 15",

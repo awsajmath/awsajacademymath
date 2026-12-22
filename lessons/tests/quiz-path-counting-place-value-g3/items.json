@@ -220,13 +220,16 @@
         "2.NBT.A.3"
        ],
        "prompt": "Partition 364.",
-       "form_prompt": "Partition 364.",
+       "form_prompt": "Partition 364. 364 = 300 + (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "364 = 300 + 60 + 4",
+       "answer": "60; 4",
        "accept": [
-        "364 = 300 + 60 + 4"
+        "60; 4",
+        "4; 60",
+        "60, 4",
+        "4, 60"
        ],
        "paper_answer": "364 = 300 + 60 + 4",
        "answer_full": "364 = 300 + 60 + 4",
@@ -269,13 +272,24 @@
         "2.NBT.A.3"
        ],
        "prompt": "Write the number shown. Partition it.",
-       "form_prompt": "Write the number shown. Partition it.",
+       "form_prompt": "Write the number shown. Partition it. (a) ___ = (b) ___ + (c) ___ + (d) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "216 = 200 + 10 + 6",
+       "answer": "216; 200; 10; 6",
        "accept": [
-        "216 = 200 + 10 + 6"
+        "216; 200; 10; 6",
+        "216; 200; 6; 10",
+        "216; 10; 200; 6",
+        "216; 10; 6; 200",
+        "216; 6; 200; 10",
+        "216; 6; 10; 200",
+        "216, 200, 10, 6",
+        "216, 200, 6, 10",
+        "216, 10, 200, 6",
+        "216, 10, 6, 200",
+        "216, 6, 200, 10",
+        "216, 6, 10, 200"
        ],
        "paper_answer": "216 = 200 + 10 + 6",
        "answer_full": "216 = 200 + 10 + 6",
@@ -328,9 +342,11 @@
         "385",
         "395"
        ],
-       "answer": "389, 391, 385",
+       "answer": "389; 391; 385",
        "accept": [
-        "389, 391, 385"
+        "389",
+        "391",
+        "385"
        ],
        "paper_answer": "389, 391, 385",
        "answer_full": "389, 391, 385",
@@ -366,7 +382,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g3-w01-6",
@@ -388,9 +405,11 @@
         "475",
         "485"
        ],
-       "answer": "479, 481, 475",
+       "answer": "479; 481; 475",
        "accept": [
-        "479, 481, 475"
+        "479",
+        "481",
+        "475"
        ],
        "paper_answer": "479, 481, 475",
        "answer_full": "479, 481, 475",
@@ -426,7 +445,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-g3-w01-7",
