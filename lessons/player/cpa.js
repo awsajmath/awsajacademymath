@@ -229,12 +229,14 @@
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
-    const host = st.box.querySelector('.ps-parts'); if (!host || cardPicShown(st.box)) return;
-    const own = st.pre.lines.concat(st.pre.fold).filter(x => x.pic && x.stage === 'see').pop(); if (!own) return;
+    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.fold).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
+    const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
+    if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
     if (!(own.always && ((st.data || {}).model || {}).kind !== 'b10') && (host.querySelector('svg, img, table') || host.textContent.trim())) return;
     const said = own.write ? ((st.data.src || {}).steps || []).slice(0, st.k + 1).map(s => s.text || '').join(' ') : '';
-    let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[st.k] || {}).text || '')) : own.pic(); } catch (e) { return; } if (!h) return;
+    let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[st.k] || {}).text || ''), { k: st.k, last: st.k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
+    if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     if (a && qs.length === 1 && st.k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
@@ -297,7 +299,8 @@
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
     { const h = box.querySelector('.ps-parts'), ag = box.querySelector('.mo-again'); if (h && h._mo) h._mo.stop(); if (ag) ag.hidden = true; }   // tk/motion.js
-    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
+    const drawn = box.dataset.stage === 'write' && box.classList.contains('cpa-ownpic');   // Write it drew over the slide's picture: Know it keeps that
+    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); if (drawn) box.classList.add('cpa-ownpic'); box.dataset.stage = 'know';
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
       + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${esc(x)}</span>`).join('')}` : '')

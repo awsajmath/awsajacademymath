@@ -115,7 +115,7 @@
     const w = String(text).replace(/\u00a0/g, ' ').replace(/\bplace value\b/gi, '').replace(/^So\b.*/i, m => /\bread\b/i.test(m) ? 'read the digits' : ''), all = q => [...svg.querySelectorAll(q)].map(e => ({ e, b: e.getBBox(), m: e.getScreenCTM(), n: e.getAttribute('data-col') || e.getAttribute('data-n'), col: e.hasAttribute('data-col') }));
     const cols = all('[data-col]').sort((x, y) => x.b.x - y.b.x), bits = all('[data-n]'); if (!w.trim() || cols.length + bits.length < 2) return [];
     const names = []; [...w.matchAll(PLACE_RE)].forEach(m => { const x = m[0].toLowerCase(), n = /cube/.test(x) ? 'ones' : /last 2/.test(x) ? 'last' : m[2].toLowerCase() === 'rings' ? 'rings' : m[1] || m[3] ? m[2].toLowerCase() + 's' : ''; if (n && !names.includes(n)) names.push(n); });
-    const each = /\b(each|the digits|which column)\b/i.test(w), count = /\bcount|how many\b/i.test(w), by = /\bin 10s\b/i.test(w);
+    const each = /\b(each|the digits|which column)\b/i.test(w), count = /\bcount|how many\b|\bis \d+ (?:groups|steps|times)\b/i.test(w), by = /\bin 10s\b/i.test(w);
     if (cols.length > 1) {
       const pick = names.length ? names.map(n => n === 'last' ? cols.filter(c => /^(tens|ones)$/.test(c.n)) : cols.filter(c => c.n === n)).filter(g => g.length) : each ? cols.filter(c => !(c.e.hasAttribute('data-none') && /\b(worth|value|group)\b/i.test(w))).map(c => [c]) : [];
       const mine = pick.length === 1 && count && names[0] !== 'last' ? bits.filter(b => b.n === pick[0][0].n) : [];
@@ -250,7 +250,8 @@
       // round each one in turn; one column to count: round each piece in it. Pictures mark them with data-col and data-n
       const tourP = !o.still && !jumps.length && ((still && !lines.length) || /\bhow many\b.*\bnow\b|\bcount\b.*\b(now|left|each column)\b/i.test(text)) ? placesOf(svg, text) : [];
       if (tourP.length) { const gap = Math.min(tourP.length > 7 ? 600 : 850, 12000 / tourP.length); t += 300;
-        tourP.forEach((g, i) => { const c = boxRound(g); if (g[0].col) { ['x', 'y'].forEach(k => c.setAttribute(k, +attr(c, k) + 9)); ['width', 'height'].forEach(k => c.setAttribute(k, +attr(c, k) - 18)); } svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += tourP.length * gap; }
+        tourP.forEach((g, i) => { const c = boxRound(g); if (g[0].col) { ['x', 'y'].forEach(k => c.setAttribute(k, +attr(c, k) + 9)); ['width', 'height'].forEach(k => c.setAttribute(k, +attr(c, k) - 18)); } svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); note('count');
+          svg.querySelectorAll(`[data-at="${i}"]`).forEach(z => done(go(z, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: t + i * gap + gap * .3 }))); }); t += tourP.length * gap; }   // data-at: the running total under the part
       else if (old2.length) { const gap = Math.min(700, 8000 / old2.length); t += 300; old2.sort((x, y) => x.b.x - y.b.x).forEach((n, i) => { const c = n.e.cloneNode(false); ['class', 'id', 'marker-end'].forEach(z => c.removeAttribute(z)); c.setAttribute('class', 'mo-x'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', (+attr(n.e, 'stroke-width') || 3) * 2.6); c.style.opacity = '0'; n.e.parentNode.insertBefore(c, n.e); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += old2.length * gap; }
       else if (still && (countStep || onesStep)) { const by = +(/\bcount (?:up )?(?:in|by) (\d+)s\b/i.exec(text) || [])[1] || 0, sets = by > 1 && cn.length > by && cn.length % by === 0 ? chunks(cn, by) : null;
         const one = /\bcount (?:the \w+ (?:on|in) )?(?:1|one) (?:plate|group|bag|box|row|team|hoop)\b/i.test(text), many = /\bcount the (?:groups|plates|bags|boxes|teams|hoops|rings)\b/i.test(text);
