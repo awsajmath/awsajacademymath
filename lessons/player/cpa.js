@@ -233,7 +233,7 @@
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
-    if (!(own.always && ((st.data || {}).model || {}).kind !== 'b10') && (host.querySelector('svg, img, table') || host.textContent.trim())) return;
+    if (!all && !(own.always && ((st.data || {}).model || {}).kind !== 'b10') && (host.querySelector('svg, img, table') || host.textContent.trim())) return;
     const said = own.write ? ((st.data.src || {}).steps || []).slice(0, st.k + 1).map(s => s.text || '').join(' ') : '';
     let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[st.k] || {}).text || ''), { k: st.k, last: st.k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
     if (all) st.box.classList.add('cpa-ownpic');

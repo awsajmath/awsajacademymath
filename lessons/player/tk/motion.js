@@ -248,7 +248,8 @@
       const old2 = arcs && still && /\b(count the jumps|that is \d+ jumps?|how many jumps)\b/i.test(text) ? now.filter(n => jumpOf(n, now, true)) : [];
       // a place value chart: the step names its columns ("Count the tens", "Read the digits from the left"), so a gold box goes
       // round each one in turn; one column to count: round each piece in it. Pictures mark them with data-col and data-n
-      const tourP = !o.still && !jumps.length && ((still && !lines.length) || /\bhow many\b.*\bnow\b|\bcount\b.*\b(now|left|each column)\b/i.test(text)) ? placesOf(svg, text) : [];
+      const marked = [...svg.querySelectorAll('[data-tour]')].reduce((g, e) => { (g[+e.getAttribute('data-tour')] = g[+e.getAttribute('data-tour')] || []).push({ e, b: e.getBBox(), m: e.getScreenCTM() }); return g; }, []).filter(Boolean);   // data-tour="0", "1" ...: the picture itself says what this step counts, and in which order
+      const tourP = marked.length ? (o.still ? [] : marked) : !o.still && !jumps.length && ((still && !lines.length) || /\bhow many\b.*\bnow\b|\bcount\b.*\b(now|left|each column)\b/i.test(text)) ? placesOf(svg, text) : [];
       if (tourP.length) { const gap = Math.min(tourP.length > 7 ? 600 : 850, 12000 / tourP.length); t += 300;
         tourP.forEach((g, i) => { const c = boxRound(g); if (g[0].col) { ['x', 'y'].forEach(k => c.setAttribute(k, +attr(c, k) + 9)); ['width', 'height'].forEach(k => c.setAttribute(k, +attr(c, k) - 18)); } svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); note('count');
           svg.querySelectorAll(`[data-at="${i}"]`).forEach(z => done(go(z, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: t + i * gap + gap * .3 }))); }); t += tourP.length * gap; }   // data-at: the running total under the part
