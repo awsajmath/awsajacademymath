@@ -388,6 +388,8 @@
     tall = L === 'side' && tab;
     if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || r.classList.contains('wy-dmon') || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
+    // a slim tab: a column would leave the picture less room than the controls, and the picture ran over the buttons (22 Dec)
+    if (tab && r.clientWidth && r.clientWidth < 520) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     // (the switch row is in the column too when it shows: Try it of a tool with Show me, or the sister tool's button)

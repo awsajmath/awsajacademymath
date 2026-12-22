@@ -198,14 +198,15 @@
   "steps": [
    "Add all the numbers: 6 + 8 + 10 = 24.",
    "There are 3 numbers.",
-   "Share the total equally: 24 ÷ 3 = 8.",
-   "So the mean is 8."
+   "Share the total equally into 3 parts: 24 ÷ 3.",
+   "So 24 ÷ 3 = 8. The mean is 8."
   ],
   "why": "The mean shares the total equally, like level towers.",
   "say": [
    "The mean shares the total.",
-   "6 + 8 + 10 = 24.",
-   "24 ÷ 3 = 8."
+   "The total is 24.",
+   "24 ÷ 3 = 8.",
+   "The mean is 8."
   ],
   "answer": "The mean is 8 (24 ÷ 3 = 8)."
  },
