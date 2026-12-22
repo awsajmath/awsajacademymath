@@ -80,9 +80,9 @@
   "steps": [
    "The whole circle is all 100 children, in 5 equal parts.",
    "1 TV is 3 of the 5 parts: 3/5 of 100.",
-   "Find 1 part first: 100 ÷ 5 = 20.",
-   "3 parts: 3 × 20 = 60.",
-   "So 60 children have 1 TV."
+   "Find 1 part: 100 ÷ 5 = 20.",
+   "Multiply 1 part by 3: 3 × 20.",
+   "So 3 × 20 = 60. The 1 TV part is 60 children."
   ],
   "why": "1 fifth of 100 is 20, and 3 fifths is 3 times that.",
   "say": [
@@ -97,15 +97,15 @@
   "goal": "We find: how many chose mango or apple.",
   "steps": [
    "The whole circle is all 56 children, in 8 equal parts.",
-   "Mango is 4 parts and apple is 1 part: 5 parts.",
-   "Find 1 part first: 56 ÷ 8 = 7.",
-   "5 parts: 5 × 7 = 35.",
-   "So 5/8 of 56 = 35. 35 children chose mango or apple."
+   "Mango is 4 parts and apple is 1 part. Together they are 5 parts: 5/8 of 56.",
+   "Find 1 part: 56 ÷ 8 = 7.",
+   "Multiply 1 part by 5: 5 × 7.",
+   "So 5 × 7 = 35. 35 children chose mango or apple."
   ],
-  "why": "Mango or apple means we add their parts: 5 of the 8 parts.",
+  "why": "The mango and apple parts together are 5 of the 8 parts. Each part is 7 children.",
   "say": [
-   "Mango or apple: add.",
-   "56 ÷ 8 = 7.",
+   "Mango and apple are 5 parts.",
+   "1 part is 56 ÷ 8 = 7.",
    "5 × 7 = 35."
   ],
   "answer": "5/8 of 56 = 35 children"
@@ -114,8 +114,8 @@
   "goal": "We find: what fraction of the circle is blue.",
   "steps": [
    "Count all the equal parts: 5.",
-   "Count the blue parts: 2.",
-   "So blue is 2/5 of the circle."
+   "Find the blue part. Count its equal parts.",
+   "So 2 of the 5 parts are blue. Blue is 2/5 of the circle."
   ],
   "why": "The bottom number is all the equal parts; the top number is the blue parts.",
   "say": [
@@ -129,15 +129,17 @@
  "wedo-0": {
   "goal": "We find: how many trees there are altogether.",
   "steps": [
-   "The circle has 6 equal parts.",
-   "Palm is 1 part: 5 trees.",
-   "Every part is 5 trees: 6 × 5 = 30.",
-   "So there are 30 trees altogether."
+   "Read the story two times.",
+   "Circle 5 palm trees.",
+   "The circle has 6 equal parts. Palm is 1 part: 5 trees.",
+   "Every part is worth the same.",
+   "Multiply: 6 × 5.",
+   "So 6 × 5 = 30. There are 30 trees altogether."
   ],
   "why": "All 6 parts are equal, so each part is 5 trees.",
   "say": [
    "Palm is 1 part.",
-   "1 part is 5.",
+   "1 part is 5 trees.",
    "6 × 5 = 30."
   ],
   "answer": "Altogether: 30 trees",
@@ -146,16 +148,17 @@
  "wedo-1": {
   "goal": "We find: what fraction did NOT choose lemon.",
   "steps": [
-   "The circle is cut into 8 equal parts.",
-   "Lemon is 1 part.",
-   "Not lemon is all the other parts: 8 − 1 = 7.",
-   "So 7/8 did NOT choose lemon."
+   "The circle is cut into 8 equal parts. Each part is 1/8.",
+   "Lemon is 1 part. All the other parts are NOT lemon.",
+   "Count the other parts: 8 − 1 = 7.",
+   "Write that number over all 8 parts.",
+   "So 7 of the 8 parts are NOT lemon: 8/8 − 1/8 = 7/8."
   ],
   "why": "NOT lemon means all the parts that are not the lemon part.",
   "say": [
-   "8 parts in all.",
-   "1 is lemon.",
-   "7 eighths are not."
+   "There are 8 equal parts.",
+   "Lemon is 1 part.",
+   "7 eighths are not lemon."
   ],
   "answer": "7/8",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -163,15 +166,15 @@
  "youdo-1": {
   "goal": "We find: what fraction of the children chose grapes.",
   "steps": [
-   "The circle is cut into 8 equal parts.",
-   "Grapes is 2 parts: 2/8.",
-   "2/8 is the same as 1/4.",
-   "So 2/8 (or 1/4) of the children chose grapes."
+   "The circle is cut into 8 equal parts. Each part is 1/8.",
+   "Find grapes in the key. Grapes has 2 parts: 1 + 1 = 2.",
+   "Write the grapes parts over all 8 parts.",
+   "So 2/8 of the children chose grapes. 2/8 = 1/4."
   ],
   "why": "The bottom number is all 8 parts, and the top number is the grapes parts.",
   "say": [
-   "8 equal parts.",
-   "2 are grapes.",
+   "There are 8 equal parts.",
+   "2 parts are grapes.",
    "2 eighths is 1 fourth."
   ],
   "answer": "2/8 = 1/4",
@@ -182,9 +185,9 @@
   "steps": [
    "The whole circle is all 1,200 people, in 10 equal parts.",
    "2 TVs is 3 of the 10 parts: 3/10 of 1,200.",
-   "Find 1 part first: 1,200 ÷ 10 = 120.",
-   "3 parts: 3 × 120 = 360.",
-   "So 360 people have 2 TVs."
+   "Find 1 part: 1,200 ÷ 10. That is 120.",
+   "Multiply 1 part by 3: 3 × 120.",
+   "So 3 × 120 = 360. The 2 TVs part is 360 people."
   ],
   "why": "1 tenth of 1,200 is 120, and 3 tenths is 3 times that.",
   "say": [
@@ -197,16 +200,17 @@
  "youdo-5": {
   "goal": "We find: what fraction have fewer than 3 TVs.",
   "steps": [
+   "The circle is cut into 10 equal parts. Each part is 1/10.",
    "Fewer than 3 TVs means 1 TV and 2 TVs.",
-   "1 TV is 2 parts. 2 TVs is 3 parts.",
-   "2 + 3 = 5. That is 5/10.",
-   "Divide the top and bottom by 5: 5/10 = 1/2.",
-   "So 1/2 of the people have fewer than 3 TVs."
+   "1 TV is 2 parts and 2 TVs is 3 parts: 2 + 3 = 5.",
+   "Write those parts over all 10 parts: 5/10.",
+   "Write it in its simplest form. Divide the top and the bottom by 5.",
+   "So fewer than 3 TVs: 5/10 = 1/2."
   ],
   "why": "We add the 2 sectors, then divide the top and bottom by the same number.",
   "say": [
-   "Fewer than 3: 1 or 2.",
-   "2 tenths and 3 tenths.",
+   "1 TV and 2 TVs.",
+   "2 parts and 3 parts.",
    "5 tenths is 1 half."
   ],
   "answer": "5/10 = 1/2",
@@ -215,11 +219,12 @@
  "youdo-7": {
   "goal": "We find: how many yellow counters there are.",
   "steps": [
-   "The circle has 6 equal parts.",
-   "Red is 2 parts: 30 counters.",
+   "Read the story two times.",
+   "Circle 30 red counters.",
+   "The circle has 6 equal parts. Red is 2 parts: 30 counters.",
    "Find 1 part: 30 ÷ 2 = 15.",
-   "Yellow is 3 parts: 3 × 15 = 45.",
-   "So there are 45 yellow counters."
+   "Every part is worth the same. Yellow is 3 parts: 3 × 15.",
+   "So 3 × 15 = 45. There are 45 yellow counters."
   ],
   "why": "Red tells us 2 parts, so we find 1 part, then 3 parts.",
   "say": [

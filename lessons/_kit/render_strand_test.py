@@ -4,7 +4,7 @@
     python3 render_strand_test.py multiplication-division-operations    # some strands (by pathway slug)
     python3 render_strand_test.py --check-only                          # the item gate only
 
-Given at the start of each strand: on day 1 of the first domain block of the year that teaches a lesson of the strand
+Given before the strand is first taught (Tim, 22 Dec); items.json lists the first domain block that teaches the strand
 (from lessons/_kit/assess/sequence.json; QUESTIONS 1). One section per grade rung of the strand pathway, PK4 to Grade 5,
 3 questions each, pass a grade with 2 of 3. The student starts 3 grades below their own grade (PK4 at the lowest), goes
 down a grade while the first grade is missed, then climbs and stops after 2 grades missed in a row
@@ -235,10 +235,8 @@ def notes(s, grades, form):
     have = [G['grade'] for G in grades]
     starts = ', '.join(f'{RU.GNAME[sg] if sg != "PK" else "K"} → {RU.GNAME[next((x for x in have if PL.NUM[x] >= PL.NUM[PL.start_grade(sg)]), have[-1])]}'
                        for sg in ('K', 'G1', 'G2', 'G3', 'G4', 'G5'))
-    fb = first_blocks(s)
-    when = '; '.join(f'{g} {H.escape(b)}' for g, b in fb.items()) or 'the first block of the strand'
-    lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> One placement check per strand, given <b>on day 1 of the first domain block that uses '
-            f'the strand</b>: {when}. Use Form A, and Form B for a second check later. About 3 to 4 minutes per grade; no timer, no calculator.</p>'
+    lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> Give the strand assessment before the strand is first taught. '
+            f'Use Form A, and Form B for a second check later. About 3 to 4 minutes per grade; no timer, no calculator.</p>'
             f'<ul class="rules"><li><b>Where to start: 3 grades below the student\'s grade</b> (PK4 at the lowest). Student grade → first section: {starts}. '
             f'If the student misses the first section, go down one grade at a time until they pass one (or reach the first section).</li>'
             f'<li><b>Pass a grade:</b> 2 of 3 right. <b>Climb</b> one grade at a time. <b>Stop rule:</b> stop after <b>2 grades missed in a row</b> '

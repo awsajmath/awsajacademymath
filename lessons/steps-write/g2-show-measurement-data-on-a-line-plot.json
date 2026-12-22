@@ -197,13 +197,13 @@
   "steps": [
    "Find pencil in the Object column.",
    "Go across to the Length column.",
-   "The number in that box is 6.",
+   "Read the number in that box.",
    "So the pencil is 6 inches long."
   ],
   "why": "Each row is one object and its length, so we read across the row.",
   "say": [
-   "I find the row,",
-   "then read across.",
+   "I find the pencil row.",
+   "I read across the row.",
    "The pencil is 6 inches."
   ],
   "answer": "The pencil is 6 inches long.",

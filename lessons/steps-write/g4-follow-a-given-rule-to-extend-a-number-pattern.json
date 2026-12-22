@@ -377,16 +377,17 @@
  "pre-1": {
   "goal": "We find: 47 + 6.",
   "steps": [
-   "Start at 47. 47 needs 3 to make 50.",
-   "6 is 3 and 3. Jump 3 to 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Then jump 3 more.",
    "So 47 + 6 = 53."
   ],
-  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "47 needs 3 to make 50.",
    "6 is 3 and 3.",
-   "50 + 3 = 53."
+   "47 + 6 = 53."
   ],
   "answer": "47 + 6 = 53."
  },
@@ -650,7 +651,7 @@
      }
     ],
     [
-     "So circle True when every jump follows the rule. One wrong jump makes it False.",
+     "So circle True when every number follows the rule. One wrong number makes it False.",
      {
       "k": "tab",
       "head": [
