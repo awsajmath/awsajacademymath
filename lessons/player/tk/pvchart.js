@@ -1160,6 +1160,7 @@
   function shareOf(P, v) {
     const t = probWords(P).replace(/(\d),(?=\d{3})/g, '$1'), w = String(P.work || '').replace(/(\d),(?=\d{3})/g, '$1'), an = (P.ans || []).filter(Number.isFinite);
     if (/true or false|\btrue\b.*\bfalse\b|which (?:one|calculation|number|division)|estimate|remainder is|<|>|◯|mistake|compare|percent|%|\/\d|match|write (?:the|a) (?:division|multiplication) (?:sentence|fact)/i.test(t)) return null;
+    if (/÷ \d,? then .*who is right|who is right.*÷ \d,? then|which digits|has no remainder|by dividing by \d+,? then/i.test(t)) return null; // these ask about the way, not for a quotient
     // a fact is given for another sum (36 ÷ 4 = 9, so 360 ÷ 4 = ?): that is the related facts plan, not this one
     if (!P.again && [...t.matchAll(/(?<![\d.])(\d+(?:\.\d+)?) ?([×÷]) ?(\d+(?:\.\d+)?) = (\d+(?:\.\d+)?)(?!\.?\d| ?[×÷+−])/g)].some(m => near(m[2] === '÷' ? m[1] / m[3] : m[1] * m[3], +m[4])) && (t.match(/\d ?[×÷] ?\d/g) || []).length > 1) return null;
     const tidy = [], add = (a, b, op, why) => { a = nv(a); b = nv(b); if (a > 0 && b > 0) tidy.push({ a, b, op, why }); };
@@ -1168,6 +1169,7 @@
     [...t.matchAll(new RegExp(`${okA}${NM}\\s*([÷×])\\s*(\\d+)(?!\\d|\\.\\d)\\s*=`, 'g'))].forEach(m => add(m[1], m[3], m[2], 1));
     const wl = [...w.matchAll(new RegExp(`${okA}${NM}\\s*([÷×])\\s*(\\d+)\\s*=\\s*${NM}`, 'g'))]; if (wl.length) { const m = wl[wl.length - 1], inT = x => new RegExp(`(?<!\\d)${String(x).replace('.', '\\.')}(?!\\d)`).test(t); if (inT(m[1]) && (inT(m[3]) || /half|twice|double/i.test(t))) add(m[1], m[3], m[2], wl.length === 1 ? 2 : 1); }
     if (P.ex && (P.ex.op === '/' || P.ex.op === '*') && P.ex.miss !== 'b' && P.ex.a != null && P.ex.b != null) add(P.ex.a, P.ex.b, P.ex.op === '/' ? '÷' : '×', 1);
+    { const hv = t.match(/^\W*(\d+) ÷ (\d)\. (?:halve|split)/i); if (hv) { tidy.length = 0; add(hv[1], hv[2], '÷', 2); } } // "468 ÷ 4. Halve, then halve again.": 468 ÷ 4 is the question
     let L = tidy.filter((z, i) => tidy.findIndex(y => y.a === z.a && y.b === z.b && y.op === z.op) === i); if (!L.length) return null;
     const res = z => z.op === '÷' ? Math.floor(E3(z.a) / z.b + 1e-9) / 1000 : +(z.a * z.b).toFixed(3);
     // parts of one problem (600 ÷ 6, 36 ÷ 6, 636 ÷ 6): the whole one
@@ -1361,6 +1363,7 @@
     const go = x => { if (Array.isArray(x)) x.forEach(go); else if (typeof x === 'number' || (typeof x === 'string' && /^\d[\d,]*(\.\d+)?$/.test(x.trim()))) o.push(nv(x)); }; Object.keys(c).forEach(k => { if (!/^(k|cols|ones|tens|hundreds|color|show|mode|frames|step|max|min|hide|_.*)$/.test(k)) go(c[k]); }); return o; };
   const sayIn = (d, line) => { const L = d.steps[d.steps.length - 1], i = L.say.indexOf('<span class="dm-whyl">'), j = i < 0 ? L.say.indexOf('<span class="dm-echo">') : i; L.say = j < 0 ? L.say + '<br>' + line : L.say.slice(0, j) + '<br>' + line + L.say.slice(j); return d; };
   function readAgain(P, V) {
+    if (/÷ \d,? then .*who is right|who is right.*÷ \d,? then|which digits|has no remainder|by dividing by \d+,? then/i.test(String(P && P.text || ''))) return [];
     if (!P || P.again) return [];
     const t = probWords(P).replace(/(\d),(?=\d{3})/g, '$1').replace(/(\d+)\s?(?:mL|ml|g|kg|cm|m|L)(?=\s*[+−–=-])/g, '$1'), w = String(P.work || '').replace(/(\d),(?=\d{3})/g, '$1'), an = (P.ans || []).filter(Number.isFinite), out = [], M = '−';
     if (/\bround|nearest|estimate|fraction|\d\/\d|°|angle|missing digits?|\bodd\b|\beven\b/i.test(t)) return [];
