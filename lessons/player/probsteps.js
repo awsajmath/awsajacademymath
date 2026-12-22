@@ -4793,8 +4793,8 @@
   };
 
   /* ---------------------------------------------------------------- start */
-  // the shared clock drawing (lessons/_kit/clock.js), for the clock steps
-  if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
+  // the shared clock drawing (lessons/paper/clock.js: lessons/_kit is not on the live site), for the clock steps
+  if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../paper/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   // the shape library (shapes3d.js): the shape counting Steps
   if (!window.AwsajShapes && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + 'shapes3d.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;
