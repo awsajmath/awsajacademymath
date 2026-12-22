@@ -2299,6 +2299,20 @@ async function zoomDemo(b) {
     ['Round 384 to the nearest 100. 384 rounds to □.', '400', Z({ n: 384, from: 300, to: 400, showHalf: true, round: '100' }), { kind: 'round', n: 4, last: '384 is after halfway. Round up to 400.', blue: [] }],
     ['Round 650 to the nearest 100.', '700', Z({ n: 650, round: '100' }), { kind: 'round', n: 4, last: '650 is halfway. Round up to 700.', blue: [] }],
     ['Round 6.51 to the nearest tenth.', '6.5', Z({ n: 6.51, round: '0.1' }), { kind: 'round', n: 4, last: 'Round down to 6.5.', blue: [] }],
+    ['Round 4,682 to the nearest thousand.', '5,000', Z({ n: 4500, round: '1000' }), { kind: 'round', n: 4, last: '4,682 is after halfway. Round up to 5,000.', blue: [] }],
+    ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '6,000 − 2,000 = 4,000', Z({ n: 5867, round: '1000' }), { kind: 'est', n: 5, last: '6,000 − 2,000 = 4,000. So 5,867 − 2,134 is about 4,000.', blue: [] }],
+    ['Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000. 4,996 → □ 2,006 → □', '5,000 ; 2,000', Z({ n: 4996, round: '100' }), { kind: 'est', n: 4, last: '2,006 is before halfway. Round down to 2,000.', blue: [] }],
+    ['Round 7.349. nearest whole number: □ nearest tenth: □ nearest hundredth: □', '7 ; 7.3 ; 7.35', Z({ n: 7.349, round: '1' }), { kind: 'many', n: 4, last: 'Round up to 7.35.', blue: [] }],
+    ['Is 599 closer to 500 or 600?', '600', Z({ n: 599, round: '100' }), { kind: 'round', n: 4, last: 'It is closer to 600.', blue: [] }],
+    ['What number is halfway between 400 and 500?', '450', Z({ n: 450, from: 400, to: 500, round: '100' }), { kind: 'half', n: 3, last: 'Halfway between 400 and 500 is 450.', blue: ['450'] }],
+    ['4,823 is between 4,000 and □ .', '5,000', Z({ n: 4823, from: 4000, to: 5000 }), { kind: 'betw', n: 3, last: '4,823 is past 4,000. It is before 5,000.', blue: [] }],
+    ['Circle the numbers that round to 380. 389 379 371 381 375 385', '379, 381, 375', Z({ n: 371, from: 370, to: 390, round: '10' }), { kind: 'zone', n: 4, last: 'Halfway rounds up: 375 rounds to 380, and 385 rounds to 390.', blue: ['375', '379', '381'] }],
+    ['What is the smallest and the greatest whole number that rounds to 400? smallest □ greatest □', '350 and 449', Z({ n: 350, from: 300, to: 500, round: '100' }), { kind: 'zone', n: 3, last: 'The smallest is 350. The greatest is 449.', blue: ['350', '449'] }],
+    ['Find the greatest whole number that rounds to 70,000 (nearest 10,000).', '74,999', Z({ n: 75000, round: '10000' }), { kind: 'zone', n: 3, last: 'The greatest is 74,999.', blue: ['74,999'] }],
+    ['Circle all the numbers greater than 2.5. 2.48 2.6 2.05 3.1 2.52', '2.6, 3.1, 2.52', Z({ n: 2.5, from: 2, to: 3 }), { kind: 'zone', n: 3, last: '2.6, 3.1, 2.52 are more than 2.5.', blue: ['2.52', '2.6', '3.1'] }],
+    ['Draw an arrow to estimate 7,300. 7,300 is closer to □ than □ .', 'Just left of 7,500. 7,300 is closer to 7,500 than 5,000.', Z({ n: 7300, from: 0, to: 10000 }), { kind: 'about', n: 4, last: '7,300 is closer to 7,500 than 5,000.', blue: null }],
+    ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '3,000', Z({ n: 5867, round: '1000' }), null],
+    ['Circle the numbers that round to 380. 389 379 371 381 375 385', '379, 381', Z({ n: 371, from: 370, to: 390, round: '10' }), null],
     ['Round 384 to the nearest 100. 384 rounds to □.', '300', Z({ n: 384, round: '100' }), null],
     ['Write the number the arrow points to.', '147', T(47), null],
   ];
@@ -2322,7 +2336,7 @@ async function zoomDemo(b) {
     ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n})`);
     ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
     ok(r.echo && r.echo.split(/[.!?:,]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
-    ok(JSON.stringify(r.blue) === JSON.stringify(want.blue) && !r.early.length, `${tag}: blue only at the end: ${want.blue} (${r.early} -> ${r.blue})`);
+    if (want.blue) ok(JSON.stringify(r.blue) === JSON.stringify(want.blue) && !r.early.length, `${tag}: blue only at the end: ${want.blue} (${r.early} -> ${r.blue})`);
     ok(!r.still.length, `${tag}: every step moves (${r.still})`); ok(!r.off.length, `${tag}: nothing outside the picture (${r.off})`);
   }
   // Try it: a block opens, the arrow moves by the numbers
