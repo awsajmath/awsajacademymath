@@ -309,7 +309,10 @@
   // every number given: "Which number is the whole?" (the words ask for the whole: not a "part-whole model"), or the answer
   // key is the whole alone ("Circle how many in all": the whole, found by joining the parts), or the words ask for it
   function asksWhole(D) {
-    const t = D.text.replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+    const t = D.text.replace(/(\d),(?=\d{3}(?!\d))/g, '$1'), wk = String(D.P.work || '');
+    // the printed answer names each part and the whole ("5 is a part. 3 is a part. The whole is 8."), or lists the add and take-away facts
+    if (/is a part\b/.test(wk) && /the whole is \d/i.test(wk)) return 'say';
+    if (D.n === 2 && D.ps[0] > 0 && D.ps[1] > 0 && (wk.match(/\d \+ \d+ = \d/g) || []).length > 1 && (wk.match(/\d [−-] \d+ = \d/g) || []).length > 1) return 'facts';
     if (/(which|circle|find|what|colou?r|point|ring|tick)\b[^.?!]{0,40}(?<!part[- ])\bwhole\b(?![- ]model)/i.test(t)) return 'which';
     // 952 ÷ 7 with 700 and 252, 14 × 6 with 10 and 4: the same thing is done to each part
     if (/[×÷]|\bdivided? by \d/.test(t)) return eachOf(D) ? 'eachop' : false;
