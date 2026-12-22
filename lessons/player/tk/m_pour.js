@@ -392,6 +392,6 @@
     coach: [HELPBTN],
     parse, plan,
   };
-  TK.define(def);
+  TK.define(def); if (window.AwsajTask) window.AwsajTask.hook(def);   // the set-up's own task (tk/scale.js)
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { pour: ['🫗 Pour and compare', c => TK.open('pour', c)] });
 })();
