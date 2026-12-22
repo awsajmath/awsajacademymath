@@ -852,17 +852,24 @@
     K: [{ nlo: 10, nhi: 20, tens: 1 }, { nlo: 30, nhi: 50, tens: 1 }, { nlo: 60, nhi: 90, tens: 1 }, { nlo: 60, nhi: 90, tens: 1, near: 1 }],
     G: [{ nlo: 11, nhi: 19 }, { nlo: 21, nhi: 49 }, { nlo: 51, nhi: 98 }, { nlo: 21, nhi: 98, flex: 1 }, { nlo: 21, nhi: 49, flex: 1, r3: 1 }, { nlo: 51, nhi: 98, flex: 1, r3: 1 }]
   };
-  function psCard(c, x, y, W, H) {
+  // the widest a card's rods and cubes (or counters) get at full size; when one card of a picture is too wide (8 or 9 tens and
+  // many ones), all its cards use thinner rods and smaller counters, so nothing leaves its box
+  function psWide(c, W) {
+    if (c.s === 'disks') return (c.t ? (c.t > 4 ? 3 : 2) * 39 : 0) + (c.o ? (c.o > 4 ? 3 : 2) * 39 : 0) + (c.t && c.o ? 14 : 0) > W - 16;
+    return c.t * 19 + (c.o ? (c.o > 10 ? 4 : c.o > 6 ? 3 : 2) * 21 + 12 : 0) > W - 16;
+  }
+  function psThin(cards, W) { return cards.some(function (c) { return psWide(c, W); }); }
+  function psCard(c, x, y, W, H, thin) {
     var g = '<rect x="' + r1(x) + '" y="' + r1(y) + '" width="' + W + '" height="' + H + '" rx="12" fill="#fff" stroke="#7a7a7a" stroke-width="2.5"/>';
     if (c.s === 'disks') {   // place value counters: a 10 counter for each ten, a 1 counter for each one
-      var R = 17, d = 2 * R + 5, tc = c.t > 4 ? 3 : 2, oc = c.o > 4 ? 3 : 2, tw = c.t ? tc * d : 0, ow = c.o ? oc * d : 0;
+      var R = thin ? 14 : 17, d = 2 * R + 5, tc = c.t > 4 ? 3 : 2, oc = c.o > 4 ? 3 : 2, tw = c.t ? tc * d : 0, ow = c.o ? oc * d : 0;
       var dx = x + (W - tw - ow - (c.t && c.o ? 14 : 0)) / 2, ty = y + (H - Math.ceil(c.t / tc) * d) / 2, oy = y + (H - Math.ceil(c.o / oc) * d) / 2;
-      for (var a = 0; a < c.t; a++) { var ax = dx + (a % tc) * d + d / 2, ay = ty + Math.floor(a / tc) * d + d / 2; g += '<g data-pv="10"><circle cx="' + r1(ax) + '" cy="' + r1(ay) + '" r="' + R + '" fill="#f2c300" stroke="#222" stroke-width="1.5"/>' + text(ax, ay + 6, '10', 15, '#222') + '</g>'; }
+      for (var a = 0; a < c.t; a++) { var ax = dx + (a % tc) * d + d / 2, ay = ty + Math.floor(a / tc) * d + d / 2; g += '<g data-pv="10"><circle cx="' + r1(ax) + '" cy="' + r1(ay) + '" r="' + R + '" fill="#f2c300" stroke="#222" stroke-width="1.5"/>' + text(ax, ay + 5, '10', thin ? 13 : 15, '#222') + '</g>'; }
       var ox = dx + tw + (c.t ? 14 : 0);
-      for (var b = 0; b < c.o; b++) { var bx = ox + (b % oc) * d + d / 2, by = oy + Math.floor(b / oc) * d + d / 2; g += '<g data-pv="1"><circle cx="' + r1(bx) + '" cy="' + r1(by) + '" r="' + R + '" fill="#d62828" stroke="#222" stroke-width="1.5"/>' + text(bx, by + 6, '1', 16, '#fff') + '</g>'; }
+      for (var b = 0; b < c.o; b++) { var bx = ox + (b % oc) * d + d / 2, by = oy + Math.floor(b / oc) * d + d / 2; g += '<g data-pv="1"><circle cx="' + r1(bx) + '" cy="' + r1(by) + '" r="' + R + '" fill="#d62828" stroke="#222" stroke-width="1.5"/>' + text(bx, by + 5, '1', thin ? 14 : 16, '#fff') + '</g>'; }
       return g;
     }
-    var rw = 14, rh = 120, gap = 5, rodsW = c.t * (rw + gap), cs = 18, ccols = c.o > 10 ? 4 : c.o > 6 ? 3 : 2, cubesW = c.o ? ccols * (cs + 3) : 0;
+    var rw = thin ? 11 : 14, rh = 120, gap = thin ? 3 : 5, rodsW = c.t * (rw + gap), cs = 18, ccols = c.o > 10 ? 4 : c.o > 6 ? 3 : 2, cubesW = c.o ? ccols * (cs + 3) : 0;
     var x0 = x + (W - rodsW - (c.o ? cubesW + 12 : 0)) / 2, y0 = y + (H - rh) / 2;
     for (var i = 0; i < c.t; i++) g += '<rect data-pv="10" x="' + r1(x0 + i * (rw + gap)) + '" y="' + r1(y0) + '" width="' + rw + '" height="' + rh + '" fill="#f2c300" stroke="#9a7a00" stroke-width="1.5"/>';
     var cx0 = x0 + rodsW + 12, cy0 = y + (H - Math.ceil(c.o / ccols) * (cs + 3)) / 2;
@@ -873,7 +880,7 @@
     var W = 230, H = 170, gap = 22, top = 36, body = '';
     cards.forEach(function (c, i) {
       var x = (i % 2) * (W + gap), y = top + Math.floor(i / 2) * (H + gap + top);
-      body += text(x + W / 2, y - 8, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
+      body += text(x + W / 2, y - 8, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H, psThin(cards, W)) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
     });
     var rows = Math.ceil(cards.length / 2);
     return svgWrap(2 * W + gap + 20, rows * (H + gap + top) - gap + 20, '<g transform="translate(10,10)">' + body + '</g>', 'base 10 pictures');
@@ -1018,10 +1025,10 @@
   // (ones). The tiers go by the biggest number: teens, 20s, 30 to 49, 50 to 69, 70 to 99. params.d: the lesson's biggest number.
   var OP_TIERS = [{ lo: 11, hi: 19 }, { lo: 20, hi: 29 }, { lo: 30, hi: 49 }, { lo: 50, hi: 69 }, { lo: 70, hi: 99 }];
   function opPic(ns) {
-    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    var W = 230, H = 170, gap = 22, top = 36, body = '', cards = ns.map(function (n) { return { t: Math.floor(n / 10), o: n % 10, s: 'rods' }; });
     ns.forEach(function (n, i) {
       var x = i * (W + gap);
-      body += text(x + W / 2, top - 8, 'ABC'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard({ t: Math.floor(n / 10), o: n % 10, s: 'rods' }, x, top, W, H) + '</g>';
+      body += text(x + W / 2, top - 8, 'ABC'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard({ t: Math.floor(n / 10), o: n % 10, s: 'rods' }, x, top, W, H, psThin(cards, W)) + '</g>';
     });
     return svgWrap(3 * W + 2 * gap + 8, top + H + 8, '<g transform="translate(4,4)">' + body + '</g>', 'base 10 groups');
   }

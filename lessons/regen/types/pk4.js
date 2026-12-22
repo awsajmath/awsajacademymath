@@ -142,7 +142,7 @@
         var mixedOrder = parts.some(function (x, i) { return i > 0 && x > parts[i - 1]; });
         // mixed order (60, 300, 4): the slip is to read the digits as shown (634)
         if (mixedOrder && parts.every(function (x) { return /^[1-9]0*$/.test(String(x)); }) && lead !== String(w)) mistake = fmt(+lead) + ' = wrote the digits in the order shown; put each one in its place.';
-        else mistake = side !== String(w) ? side + ' = wrote the parts side by side; add them.' : 'Writing a part in the whole.';
+        else mistake = side !== String(w) ? fmt(+side) + ' = wrote the parts side by side; add them.' : 'Writing a part in the whole.';
       } else {
         ans = blanks.map(function (i) { return S[i]; });
         var given = parts.filter(function (x, i) { return blanks.indexOf(i) < 0; });
@@ -280,7 +280,8 @@
       }
       var wrongs = why.filter(Boolean);
       return { prompt: prompt, frame: '', picture: '', ans: [items[rightI]], steps: steps,
-        choices: { items: items, right: rightI, why: why }, mistake: wrongs.length ? 'Choosing a number where ' + wrongs[0].replace(/\.$/, '') + '.' : '',
+        choices: { items: items, right: rightI, why: why }, mistake: wrongs.length ? 'Choosing ' + items[why.indexOf(wrongs[0])] + ': ' +
+          wrongs[0].replace(/^[\d,]+ rounds/, 'it rounds').replace(/^the (\d) in [\d,]+ is/, 'its $1 is') : '',
         meta: { max: Math.max.apply(null, v.items) } };
     }
   });
@@ -358,7 +359,7 @@
         ans.push(String(o + 10 * i));
       }
       var prompt = P.say === 'exch' ? 'Exchange 1 ten for 10 ones. Complete.' : P.say === 'find' ? 'Find ' + w + ' ways to partition ' + n + '.' : 'Partition ' + n + ' in ' + w + ' ways.';
-      var steps = [{ text: 'Partition by place first.', change: n + ' = ' + (10 * t) + ' + ' + o, say: n + ' is ' + t + ' tens and ' + o + ' ones.' },
+      var steps = [{ text: 'Partition by place first.', change: n + ' = ' + (10 * t) + ' + ' + o, say: n + ' is ' + t + ' tens and ' + o + (o === 1 ? ' one.' : ' ones.') },
         { text: '1 ten less means 10 more ones.', change: (10 * (t - 1)) + ' + ' + (o + 10), say: 'Move 1 ten to the ones.' },
         { text: 'Fill each line.', change: ans.join(', '), say: 'The parts still make ' + n + '.' }];
       return { prompt: prompt, frame: lines.join('\n'), picture: '', ans: ans, steps: steps,

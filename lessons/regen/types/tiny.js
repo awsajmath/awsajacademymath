@@ -316,7 +316,7 @@
       else { da = sa[sa.length - 1]; db = sb[sb.length - 1]; why = 'compared the ones, not the biggest place.'; }
       var tiny = fmt(v.a) + ' ' + wrong + ' ' + fmt(v.b);
       steps.push(tinyStep(tiny));
-      if (sa.length !== sb.length) steps.push(lead('Count the digits.', sa.length + ' digits and ' + sb.length + ' digits', 'More digits means a greater number.'));
+      if (sa.length !== sb.length) steps.push(lead('Count the digits.', sa.length + (sa.length === 1 ? ' digit' : ' digits') + ' and ' + sb.length + (sb.length === 1 ? ' digit' : ' digits'), 'More digits means a greater number.'));
       else {
         var j = 0; while (sa[j] === sb[j]) j++;
         var k = sa.length - 1 - j;

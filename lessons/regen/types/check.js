@@ -506,7 +506,7 @@
         var right = cores.map(function (c) { return c.steps[0].change; });
         var ans = rows.map(function (x) { return ITEMS[x.right]; });
         var steps = cores.map(function (c, i) {
-          return { text: 'Work out line ' + (i + 1) + '. Compare.', change: right[i] + ': ' + ans[i], say: rows[i].right ? 'The numbers do not match.' : 'The numbers match.' };
+          return { text: 'Work out line ' + (i + 1) + '. Compare.', change: right[i] + ', so ' + ans[i], say: rows[i].right ? 'Line ' + (i + 1) + ' does not match. It is false.' : 'Line ' + (i + 1) + ' matches. It is true.' };
         });
         steps.push({ text: 'Circle True or False on each line.', change: ans.map(function (a, i) { return (i + 1) + ' ' + a; }).join(', '), say: 'Check each line on its own.' });
         var mistake = rows.map(function (x, i) {

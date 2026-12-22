@@ -268,7 +268,7 @@ process.stdin.on('end', () => {
       const g = C.tiers.map(t => { const ps = ['v1', 'v2', 'v3'].map(k => make(it.type, tp(t), k)).filter(Boolean);
         const out = ps.filter(p => !LD.within(p, it.grade, same)); if (!out.length) return it.grade;
         const f = out.map(p => LD.gradeFor(p)).sort((a, b) => gi(b) - gi(a))[0]; return gi(f) > gi(it.grade) ? f : ORDER[Math.min(7, gi(it.grade) + 1)]; });
-      const floorMax = big(it.type, tp(C.tiers[0])), topMax = big(it.type, tp(C.tiers[C.tiers.length - 1]));
+      const floorMax = big(it.type, tp(C.tiers[0])), topMax = Math.max(...(R.TYPES[it.type].ladderOrder ? C.tiers : C.tiers.slice(-1)).map(t => big(it.type, tp(t))));
       // a level is the same level as another when it makes the same problem (or is the same type, model and kind)
       const sigs = new Set(C.tiers.map(t => { const p = make(it.type, tp(t), 'v1'); return p ? R.signature(p) : ''; }));
       const pick = (cands, max, test) => { const got = [];

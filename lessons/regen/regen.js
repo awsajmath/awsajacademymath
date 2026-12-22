@@ -208,6 +208,8 @@
       var t = s.slice(); t[i] = s[i - 1]; t[i - 1] = s[i];
       return fmt(Number(t.join(''))) + ' = places swapped.';
     }
+    // 11, 222: every digit the same; the mistake is counting each block as 1
+    if (s.length > 1 && s.indexOf('0') < 0) return s.length * s[0] + ' = counted each ten as 1' + (s.length > 2 ? ', and each hundred as 1.' : '.');
     // 100, 3,000: no two digits to swap; the mistake is leaving out a 0 that holds a place
     return s.length > 1 ? fmt(Number(s.slice(0, -1).join(''))) + ' = left out a 0 that holds a place.' : '';
   }
@@ -368,8 +370,9 @@
       body += '<text x="' + (x + cw / 2) + '" y="' + (top + 21) + '" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">' + (k >= 0 ? SHORT[k] : names[k]) + '</text>';
       body += '<rect x="' + x + '" y="' + (top + 30) + '" width="' + cw + '" height="48" fill="#fff" stroke="#555" stroke-width="1.5"/>';
       if (digs[k] != null) body += '<text x="' + (x + cw / 2) + '" y="' + (top + 64) + '" text-anchor="middle" font-size="28" font-weight="700" font-family="Andika,sans-serif">' + digs[k] + '</text>';
-      if (k === 0 && cols.indexOf(-1) >= 0) body += '<circle cx="' + (x + cw) + '" cy="' + (top + 66) + '" r="4.5" fill="#111"/>';
     });
+    // the decimal point, on the line between ones and tenths: drawn after the cells, so no cell covers half of it
+    if (cols.indexOf(-1) >= 0) body += '<circle cx="' + cols.indexOf(-1) * cw + '" cy="' + (top + 66) + '" r="4.5" fill="#111"/>';
     var lead = Math.max.apply(null, Object.keys(digs).map(Number));
     var i0 = cols.indexOf(lead), sgn = dir === 'left' ? -1 : 1, gap = 6;
     for (var h = 0; h < p; h++) {
@@ -377,7 +380,7 @@
       var mx = (x1 + x2) / 2, yb = top - 4;
       body += '<path d="M' + x1 + ' ' + yb + ' Q' + mx + ' ' + (yb - 46) + ' ' + x2 + ' ' + (yb - 4) + '" fill="none" stroke="#C45500" stroke-width="2.6"/>';
       // head: its base sits on the arc end; the tip points down toward the column, short of the next arc
-      body += '<polygon points="' + (x2 - 6) + ',' + (yb - 9) + ' ' + (x2 + 6) + ',' + (yb - 3) + ' ' + (x2 + sgn * 9) + ',' + (yb + 4) + '" fill="#C45500"/>';
+      body += '<polygon points="' + (x2 + sgn * 6) + ',' + (yb - 9) + ' ' + (x2 - sgn * 6) + ',' + (yb - 3) + ' ' + (x2 + sgn * 9) + ',' + (yb + 4) + '" fill="#C45500"/>';
       body += '<text x="' + mx + '" y="' + (yb - 30) + '" text-anchor="middle" font-size="14" font-weight="700" fill="#C45500">' + (dir === 'left' ? '×10' : '÷10') + '</text>';
     }
     return svgWrap(W + 2, top + 80, '<g transform="translate(1,0)">' + body + '</g>', 'place value chart with hops');
@@ -672,7 +675,9 @@
       for (var D = 2; D <= 7; D++) { list.push({ D: D, kind: 'lead', simple: 1 }); list.push({ D: D, kind: 'inner' }); }
       return list;
     },
-    pick: function (r, t) {
+    pick: function (r, t, P) {
+      // about 1 in 8 is the same number twice ("Write <, > or =": = is the answer sometimes, as in the lessons), never when circling
+      var same = !(P && P.form === 'circle') && ['small', 'teen', 'lead', 'inner'].indexOf(t.kind) >= 0 && r() < 0.125;
       for (var tries = 0; tries < 400; tries++) {
         var a, b;
         if (t.kind === 'small') { a = ri(r, 1, 5); b = ri(r, 1, 5); }
@@ -693,15 +698,18 @@
           }
         }
         if (a === b) continue;
+        if (same) b = a;
         if (r() < 0.5) { var x = a; a = b; b = x; }
-        return { a: a, b: b, pic: t.D <= 2 && t.kind !== 'inner' };
+        return { a: a, b: b, pic: t.D <= 2 && t.kind !== 'inner', in: t.kind === 'inner' ? 1 : 0 };
       }
       throw new Error('compare');
     },
     build: function (v, P) {
-      var sym = v.a > v.b ? '>' : '<', steps = [], Da = nd(v.a), Db = nd(v.b);
-      if (Da !== Db) {
-        steps.push({ text: 'Count the digits.', change: Da + ' digits and ' + Db + ' digits', say: 'More digits means a greater number.' });
+      var sym = v.a > v.b ? '>' : v.a < v.b ? '<' : '=', steps = [], Da = nd(v.a), Db = nd(v.b);
+      if (v.a === v.b) {
+        steps.push({ text: Da > 1 ? 'Compare each place.' : 'Compare the numbers.', change: fmt(v.a) + ' and ' + fmt(v.b), say: Da > 1 ? 'Every digit is the same.' : 'They are the same.' });
+      } else if (Da !== Db) {
+        steps.push({ text: 'Count the digits.', change: digitsText(Da) + ' and ' + digitsText(Db), say: 'More digits means a greater number.' });
       } else if (Da === 1) {
         steps.push({ text: 'Find both numbers on a number line.', change: v.a + ' and ' + v.b, say: 'The number further along is greater.' });
       } else {
@@ -727,12 +735,12 @@
           meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), pic: !!v.pic }
         };
       }
-      steps.push({ text: 'Write the sign.', change: fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), say: fmt(v.a) + (sym === '>' ? ' is greater than ' : ' is less than ') + fmt(v.b) + '.' });
+      steps.push({ text: 'Write the sign.', change: fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), say: fmt(v.a) + { '>': ' is greater than ', '<': ' is less than ', '=': ' is equal to ' }[sym] + fmt(v.b) + '.' });
       return {
         prompt: 'Write <, > or =.', frame: fmt(v.a) + ' [] ' + fmt(v.b),
         picture: v.pic ? (v.a <= 10 && v.b <= 10 && gi(P.grade) <= 1 ? sideBySide(tenFrames(v.a, 'counters', 30), tenFrames(v.b, 'counters', 30)) : sideBySide(blocks(v.a, { c: 9 }), blocks(v.b, { c: 9 }))) : '',
-        ans: [sym], steps: steps, mistake: (sym === '>' ? '<' : '>') + ' = the sign turned around.',
-        meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), pic: !!v.pic }
+        ans: [sym], steps: steps, mistake: sym === '=' ? 'Writing < or >: the numbers are the same.' : (sym === '>' ? '<' : '>') + ' = the sign turned around.',
+        meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), pic: !!v.pic, in: v.in }
       };
     }
   };
@@ -746,6 +754,7 @@
     for (var i = j + 1; i < D; i++) if (small ? sw[i] < sr[i] : sw[i] > sr[i]) return 'looked at the ' + PLACE[D - 1 - i] + ', not the ' + PLACE[k];
     return 'chose the ' + word + ' number';
   }
+  function digitsText(n) { return n + (n === 1 ? ' digit' : ' digits'); }
   function sideBySide(s1, s2) {
     var w1 = +/width="([\d.]+)"/.exec(s1)[1], w2 = +/width="([\d.]+)"/.exec(s2)[1];
     var h1 = +/height="([\d.]+)"/.exec(s1)[1], h2 = +/height="([\d.]+)"/.exec(s2)[1], g = 70, H = Math.max(h1, h2);
@@ -957,6 +966,26 @@
       }
       return list.concat([{ D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }]);
     },
+    // the tier of a lesson problem from its start number a: a decimal start or answer (4.7 × 100, 6 ÷ 10) takes the decimal
+    // tiers, a whole one never does; then by the digits that move (audit, 22 Dec)
+    tierOf: function (P, a) {
+      var list = T.times10.tiers(P), f = Math.pow(10, P.power || 1), mul = (P.op || '×') === '×';
+      var ans = Math.round(mul ? a * f * 1e6 : a / f * 1e6) / 1e6, base = mul ? a : ans, big = Math.max(a, ans), at = 0;
+      var find = function (kind, D) { for (var i = 0; i < list.length; i++) if (list[i].kind === kind && (D == null || list[i].D === D)) return i; return 0; };
+      if (a % 1 || ans % 1) return find('dec', String(a).replace(/[.]/g, '').replace(/^0+/, '').length <= 2 ? 2 : 3);
+      if (base >= 1000 || big >= 1000 * f) {
+        list.forEach(function (t, i) { if (t.kind === 'big' && Math.pow(10, t.e) <= big) at = i; });
+        return at || find('whole', 3);
+      }
+      if (base >= 100) return /^.0[1-9]/.test(String(base)) ? find('zero') : find('whole', 3);
+      return base >= (mul ? 10 : 50) ? 1 : 0;
+    },
+    // easy to hard: a whole-number lesson keeps whole numbers first and decimals last (Grade 3: no decimals);
+    // a decimal lesson starts with whole numbers, then its decimals
+    ladderOrder: function (P, tiers, at) {
+      var list = T.times10.tiers(P), dec = function (i) { return list[i].kind === 'dec'; };
+      return tiers.filter(function (i) { return i === at || (dec(at) ? list[i].kind !== 'big' : !(dec(i) && P.grade === 'G3')); }).sort(function (x, y) { return x - y; });
+    },
     pick: function (r, t, P) {
       var op = P.op || '×', p = P.power || 1, f = Math.pow(10, p);
       for (var tries = 0; tries < 400; tries++) {
@@ -1091,10 +1120,24 @@
       steps.push({ text: 'Write the number.', change: fmt(v.n), say: w + ' is ' + fmt(v.n) + '.' });
       return {
         prompt: 'Write the number.', frame: w, picture: '', ans: [fmt(v.n)], steps: steps,
-        mistake: 'Leaving out the 0 placeholder.', meta: { n: v.n, max: v.n }
+        mistake: wordsMistake(v.n), meta: { n: v.n, max: v.n }
       };
     }
   };
+
+  // the mistake behind a number word written wrong: the 0 left out (only when the number has a 0 inside), "sixteen" as 61,
+  // "sixty" as 6, "forty-seven" as 407, "two hundred thirty-five" as 20,035
+  function wordsMistake(n) {
+    var s = String(n), t = Math.floor(n / 10) * 10;
+    if (n < 10) return 'Writing the word, not the number.';
+    if (n <= 12) return n === 10 ? '1 = left out the 0.' : fmt(n === 11 ? 10 : 20) + ' = did not know the word ' + words(n) + '.';
+    if (n < 20) return s[1] + s[0] + ' = wrote the ' + s[1] + ' first, as you hear it.';
+    if (/^[1-9]0+$/.test(s)) return fmt(n / 10) + ' = left out a 0.';
+    if (/0/.test(s.slice(1))) return fmt(Number(s.replace(/0/, ''))) + ' = left out a 0 that holds a place.';
+    if (n < 100) return fmt(Number(t + s[1])) + ' = wrote ' + t + ' and then ' + s[1] + '.';
+    if (n < 1000) return fmt(Number(s[0] + '00' + s.slice(1))) + ' = wrote ' + s[0] + '00 and then ' + s.slice(1) + '.';
+    return swapMistake(n);
+  }
 
   // ------------------------------------------------------------ engine
   function tiersFor(type, P) { return T[type].tiers(P); }
@@ -1141,6 +1184,7 @@
     return p.meta.max;
   }
   function tierFor(type, params, n) {
+    if (T[type].tierOf) return T[type].tierOf(norm(params), n);
     var P = norm(params), list = tiersFor(type, P), want = band(n), best = -1, bestHits = 0, near = 0, nearGap = 1e9;
     // a type with a kindParam (addsub_pwmodel k: tens, flex ...): the lesson's own kind keeps only the tiers of that kind
     var kp = T[type].kindParam, kind = function (i) { return !kp || P[kp] == null || list[i][kp] === P[kp]; };

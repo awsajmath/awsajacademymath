@@ -239,7 +239,46 @@ def classify(text, grade, answer=""):
                 return None
             if t in EXCLUDE_ANSWER and EXCLUDE_ANSWER[t].search(answer or ""):
                 return None
-            return t if grade in GRADES[t].split() else None
+            return part_type(t, text, answer) or t if grade in GRADES[t].split() else None
+    return None
+
+
+# A decimal or a fraction is not a whole number (audit, 22 Dec): "Write <, > or =. | 0.63 0.7" gave "47 [] 74",
+# "Round 4.7 to the nearest whole number" gave "Round 43 to the nearest 10". These go to the strand type of the same skill;
+# params_for reads them the strand way (coverage_strands.params_for).
+PART_TYPES = {"compare": ("fractions_dec_compare", "fractions_compare"), "round": ("fractions_dec_round", None),
+              "digitvalue": ("fractions_dec_digit", None), "sequence": ("fractions_dec_sequence", None)}
+
+
+def part_type(t, text, answer=""):
+    dec, frac = PART_TYPES.get(t, (None, None))
+    blob = text if t == "sequence" else text + " # " + (answer or "")
+    if dec and re.search(r"\d\.\d", blob):
+        return dec
+    if frac and re.search(r"\bfractions?\b|\d ?/ ?\d", blob, re.I):
+        return frac
+    return None
+
+
+def _decimal_tier(t, text, answer):
+    """the tier (strands/fractions.js) of a decimal comparison or rounding, from the lesson's own numbers"""
+    ds = re.findall(r"\d+(?:\.\d+)?", text if re.search(r"\d\.\d", text) else answer)
+    if t == "fractions_dec_compare" and len(ds) >= 2:
+        (a, fa), (b, fb) = [(x.split(".") + [""])[:2] for x in ds[:2]]
+        if a != b:
+            return 0
+        diff = len(fa) != len(fb)
+        n = max(len(fa), len(fb))
+        first = next((i + 1 for i, (x, y) in enumerate(zip(fa.ljust(n, "0"), fb.ljust(n, "0"))) if x != y), 2)
+        return (3 if first == 1 else 4) if diff else min(first, 2)
+    if t == "fractions_dec_round" and ds:
+        dp = len((ds[0].split(".") + [""])[1])
+        to = 0 if "whole number" in text else 2 if re.search(r"hundredth|2 decimal", text) else 1
+        if to == 2:
+            return 6
+        if to == 1:  # 4.96 to 5.0 goes past the whole number
+            return 5 if re.search(r"\.9[5-9]", ds[0]) else 4
+        return 3 if dp >= 2 else 1 if ds[0].endswith(".5") else 0
     return None
 
 
@@ -272,14 +311,12 @@ def key_number(t, text, answer):
         m = re.search(r" in ([\d,]+)", text)
     elif t == "partition":
         m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
-    elif t == "times10":  # the first ask: the bigger of its start number and its answer
-        P = wording_params(t, text)
-        m = re.search(r"(?:times|one-tenth|one tenth|one-hundredth) the size of ([\d,]+)|([\d,]+) ?[×÷] ?(?:10|100|1,000)\b", text, re.I)
+    elif t == "times10":  # the start number of the first ask, decimals too: 4.7 in "4.7 × 100" (regen.js T.times10.tierOf reads it)
+        N = r"([\d,]+(?:\.\d+)?)"
+        m = re.search(r"\b(?:10|100|1,000) × " + N + "|(?:times|tenth|hundredth) the size of " + N + "|one[- ]tenth of " + N + "|" + N + r" ?[×÷] ?(?:10|100|1,000)\b", text, re.I)
         if m:
-            n = int((m.group(1) or m.group(2)).replace(",", ""))
-            f = 10 ** P.get("power", 1)
-            return max(n, n * f) if P.get("op") == "×" else n
-        m = None
+            x = float(next(g for g in m.groups() if g).replace(",", ""))
+            return int(x) if x == int(x) else x
     if m:
         return int(m.group(1).replace(",", ""))
     m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", answer)
@@ -336,7 +373,10 @@ def _wording_params(t, text, answer=None):
             P.update(op="÷", power=2 if "hundredth" in prompt else 1)
             return P
         m = m or re.search(r"(×|÷) ?(10|100|1,000)\b", text)
-        if m:
+        w = not m and re.search(r"\b(10|100|1,000) × [\d,]+ =", text)  # "100 × 35 =": the 100 comes first
+        if w:
+            P.update(op="×", power=len(w.group(1).replace(",", "")) - 1)
+        elif m:
             P.update(op=m.group(1), power=len(m.group(2).replace(",", "")) - 1)
         elif re.search(r"one-?tenth|one tenth", text, re.I):
             P.update(op="÷", power=1)
@@ -476,6 +516,19 @@ def ask_params(t, text, P):
 def params_for(t, text, grade, answer):
     """the regen params for one lesson problem: grade, the wording's parameters and n, its own number
     (tiers_for() turns n into params.tier)"""
+    if t in [x for v in PART_TYPES.values() for x in v if x]:
+        import coverage_strands as cs  # here, not at the top: coverage_strands imports this file
+        # "| 1 3 1 5": two fractions written with their bars lost
+        text = re.sub(r"\| (\d+) (\d+) (\d+) (\d+)\s*$", r"| \1/\2 \3/\4", text) if t == "fractions_compare" else text
+        text = re.sub(r"(\d) / (\d)", r"\1/\2", text)
+        P = cs.params_for(t, text, grade, answer or "")
+        if t == "fractions_compare":
+            P.setdefault("kind", "den")  # the fractions are in the picture
+            P = {k: P[k] for k in ("grade", "kind", "key") if k in P}  # "a) 2/3 b) 2/9" writes the sign too
+        tier = _decimal_tier(t, text, answer or "")
+        if tier is not None:
+            P.update(tier=tier, key=None)
+        return P
     P = dict(grade=grade)
     P.update(wording_params(t, text, answer or ""))
     P["n"] = key_number(t, text, answer)
@@ -492,12 +545,12 @@ def params_for(t, text, grade, answer):
 def tiers_for(items):
     """items: [(type, params with n)] -> the same params with tier set from n (one node call for all)"""
     import subprocess
-    req = [dict(type=t, params={k: v for k, v in P.items() if k != "n"}, n=P.get("n")) for t, P in items]
+    req = [dict(type=t, params={k: v for k, v in P.items() if k not in ("n", "key")}, n=P.get("n"), key=P.get("key")) for t, P in items]
     out = json.loads(subprocess.run(["node", str(Path(__file__).resolve().parent / "tier_for.js")], input=json.dumps(req),
                                     capture_output=True, text=True, check=True).stdout)
     res = []
     for (t, P), tier in zip(items, out):
-        Q = {k: v for k, v in P.items() if k != "n"}
+        Q = {k: v for k, v in P.items() if k not in ("n", "key")}
         if tier is not None:
             Q["tier"] = tier
         res.append(Q)

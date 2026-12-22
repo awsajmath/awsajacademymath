@@ -46,7 +46,7 @@
     { lines: [[10, 10], [100, 10], [200, 2]], off: 1 }, { lines: [[200, 10], [500, 10]], off: 1 }];
   var SCALE = { K: 1, G1: 1, G2: 1, G3: 1, G4: 1000, G5: 10000 }, AMAX = { K: 100, G1: 120, G2: 1000, G3: 1000, G4: 1000000, G5: 10000000 };
   function arrowsPic(v, P, slotsAt) {
-    var m = v.m, ip = m === 10 ? 46 : m === 5 ? 80 : 180, x0 = 50, W = x0 * 2 + m * ip, y = 118, body = '';
+    var m = v.m, ip = m === 10 ? 46 : m === 5 ? 80 : 180, x0 = fmt(v.a + v.span).length >= 9 ? 66 : 50, W = x0 * 2 + m * ip, y = 118, body = '';
     var iv = v.span / m, q = P.q || 'write', H = q === 'iv' ? 212 : 168;
     body += '<line x1="' + (x0 - 14) + '" y1="' + y + '" x2="' + (x0 + m * ip + 14) + '" y2="' + y + '" stroke="#222" stroke-width="3"/>';
     for (var k = 0; k <= m; k++) {
@@ -182,7 +182,7 @@
       else { prompt = form === 'apples' ? 'Count the groups of ten. Count the ones.' : 'Circle groups of ten. Count.'; frame = '[] tens and [] ones\n[] in all'; ans = [String(v.g), String(v.l), fmt(tot)]; }
       var tensWord = v.g === 1 ? '1 ten' : v.g + ' tens';
       var steps = [st(form === 'loose' ? 'Circle 10 crayons at a time.' : 'Count the groups of 10.', tensWord, 'Each group has 10.'),
-        st('Count in tens: ' + Array.from({ length: Math.min(v.g, 6) }, function (x, i) { return (i + 1) * 10; }).join(', ') + (v.g > 6 ? ' \u2026' : '') + '.', fmt(10 * v.g), v.g + ' tens is ' + 10 * v.g + '.')];
+        st('Count in tens: ' + Array.from({ length: Math.min(v.g, 6) }, function (x, i) { return (i + 1) * 10; }).join(', ') + (v.g > 6 ? ' \u2026' : '') + '.', fmt(10 * v.g), tensWord + ' is ' + 10 * v.g + '.')];
       if (v.l) steps.push(st('Count on the ones: ' + v.l + '.', String(v.l), 'Count on from ' + 10 * v.g + '.'));
       steps.push(st('Write the numbers.', ans.join(', '), 'There are ' + fmt(tot) + ' in all.'));
       var mistake = v.l ? fmt(v.g + v.l) + ' = counted each group of 10 as 1; each group is 10.' : fmt(v.g) + ' = counted the bundles as ones; each bundle is 10 straws.';
@@ -304,9 +304,9 @@
       else { prompt = v.name + ' wants to make ' + v.n + '. ' + v.name + ' has ' + v.have.map(plural).filter(function (s, i) { return true; }).join(', ').replace(/, ([^,]*)$/, ' and $1') + '. What counters are missing?'; }
       var ans = miss.map(String);
       var steps = [st(v.n + ' is ' + d.map(plural).join(', ') + '.', d.join(', '), 'Read the digits.'),
-        st('Count the pieces you see.', v.have.join(', '), 'These are shown.'),
+        form === 'text' ? st('Read what ' + v.name + ' has.', v.have.join(', '), v.name + ' has these counters now.') : st('Count the pieces you see.', v.have.join(', '), 'These are shown.'),
         st('Take away: ' + d.map(function (x, i) { return x + ' \u2212 ' + v.have[i]; }).join(', ') + '.', ans.join(', '), 'Find what is missing.')];
-      var mistake = d.join(', ') + ' = wrote the digits of ' + v.n + '; take away the pieces you see.';
+      var mistake = d.join(', ') + ' = wrote the digits of ' + v.n + '; take away the ' + (form === 'text' ? 'counters ' + v.name + ' has.' : 'pieces you see.');
       return { prompt: prompt, story: story, frame: '[] hundreds\n[] tens\n[] ones', picture: pic, ans: ans, join: ', ', steps: steps, mistake: mistake, meta: { n: v.n } };
     },
     demo: [
@@ -355,7 +355,7 @@
     build: function (v, P) {
       var n = v.digits.length, k = n - 1 - v.col, num = +v.digits.join(''), now = num + v.add * Math.pow(10, k), place = PLACE[k];
       var steps = [st('Read the number in the chart: ' + fmt(num) + '.', fmt(num), 'Count the counters in each column.'),
-        st('Add ' + v.add + ' counters to the ' + place + '.', String(v.add * Math.pow(10, k)), v.add + ' ' + place + ' is ' + fmt(v.add * Math.pow(10, k)) + '.')];
+        st('Add ' + v.add + ' counters to the ' + place + '.', fmt(v.add * Math.pow(10, k)), v.add + ' ' + place + ' is ' + fmt(v.add * Math.pow(10, k)) + '.')];
       if (v.digits[v.col] + v.add > 9) steps.push(st('10 counters make 1 in the next column.', 'exchange', 'Exchange 10 for 1.'));
       steps.push(st(fmt(num) + ' + ' + fmt(v.add * Math.pow(10, k)) + ' = ' + fmt(now) + '.', fmt(now), 'The number is ' + fmt(now) + ' now.'));
       var wrong = k === 0 ? num + v.add * 10 : num + v.add;
@@ -397,7 +397,7 @@
       var steps = [st('Count the tens: ' + T + '.', String(T), 'There are ' + T + ' tens.'),
         st('10 tens make 1 hundred.', '10 tens = 100', 'Make a group of 10 tens.'),
         form === 'ten' ? st(T + ' tens is ' + h + ' groups of 10 tens.', ans.join(', '), T + ' tens make ' + h + ' hundreds.') :
-        st(T + ' tens is ' + h + ' ' + gw + ' of 10 tens and ' + left + ' more.', ans.join(', '), h + ' ' + hw + ' and ' + left + ' tens left.')];
+        st(T + ' tens is ' + h + ' ' + gw + ' of 10 tens and ' + left + ' more.', ans.join(', '), h + ' ' + hw + ' and ' + left + (left === 1 ? ' ten left.' : ' tens left.'))];
       return { prompt: prompt, frame: frame, picture: pic, ans: ans, join: ', ', steps: steps,
         mistake: T + ' hundreds = called each ten a hundred; 10 tens make 1 hundred.', meta: { tens: T } };
     },
@@ -422,7 +422,7 @@
       body += '</g>';
     });
     // the part-whole model: the whole on top, 3 parts below, each an answer slot
-    var wy = 230, py = 340, R = 56, xs = [64, 196, 328];
+    var wy = 230, py = 352, R = 56, xs = [64, 196, 328];
     xs.forEach(function (x) { body += '<line x1="196" y1="' + wy + '" x2="' + x + '" y2="' + py + '" stroke="#222" stroke-width="2"/>'; });
     body += '<g data-part="whole"><circle cx="196" cy="' + wy + '" r="' + R + '" fill="#fff8e1" stroke="#222" stroke-width="2.2"/></g>' + slot(0, 196 - 48, wy - 24, 96, 48);
     xs.forEach(function (x, i) { body += '<g data-part="part' + (i + 1) + '"><circle cx="' + x + '" cy="' + py + '" r="' + R + '" fill="#fff" stroke="#222" stroke-width="2.2"/></g>' + slot(i + 1, x - 48, py - 24, 96, 48); });
@@ -460,13 +460,14 @@
           mistake: s.join(', ') + ' = wrote the counter counts as the parts; ' + s[0] + ' hundreds is ' + parts[0] + '.', meta: { slots: 4, answerText: ans.join(', '), n: n } };
       }
       var pic = blocksPic(s[0], s[1], s[2]);
-      var steps = [st('Count the hundreds: ' + s[0] + '.', String(s[0] * 100), s[0] + ' hundreds is ' + s[0] * 100 + '.'),
+      var steps = [st('Count the hundreds: ' + s[0] + '.', String(s[0] * 100), s[0] + (s[0] === 1 ? ' hundred is ' : ' hundreds is ') + s[0] * 100 + '.'),
         st('Count the tens: ' + s[1] + '. That is ' + s[1] * 10 + '.', String(s[1] * 10), 'Count in tens.'),
         st('Count the ones: ' + s[2] + '.', String(s[2]), 'Count the cubes.'),
         st(s[0] * 100 + ' + ' + s[1] * 10 + ' + ' + s[2] + ' = ' + n + '.', String(n), 'The number is ' + n + '.')];
-      var wrong = s[1] > 9 || s[2] > 9 ? s.join('') : String(s[2] * 100 + s[1] * 10 + s[0]);
+      // more than 9 in a place: the counts side by side (1, 12, 3 as 1,123); else each block counted as 1 (3, 5, 2 as 10)
+      var side = s[1] > 9 || s[2] > 9, wrong = side ? fmt(+s.join('')) : String(s[0] + s[1] + s[2]);
       return { prompt: 'What is the number?', frame: '', picture: pic, ans: [String(n)], join: ', ', steps: steps,
-        mistake: wrong + ' = wrote the counts side by side; add ' + s[0] * 100 + ' + ' + s[1] * 10 + ' + ' + s[2] + '.', meta: { n: n } };
+        mistake: wrong + (side ? ' = wrote the counts side by side; add ' : ' = counted each block as 1; add ') + s[0] * 100 + ' + ' + s[1] * 10 + ' + ' + s[2] + '.', meta: { n: n } };
     },
     demo: [
       { label: 'G2, 1 hundred 12 tens 3 ones', params: { grade: 'G2', form: 'blocks', tier: 1 }, values: { n: 223, show: [1, 12, 3] }, src: 'Grade 2 · Flexible partitioning of numbers to 1,000 · We Do 2: "What is the number?" (223)' },
