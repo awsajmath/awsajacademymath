@@ -25,6 +25,7 @@
   "760ab6febc": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / [200] [>] 150. / 2 m [>] 150 cm.",
   "9e7cc5d4bb": "*Same unit* first. / Then compare the numbers. | 390 mm = [39] cm. / 1 m = 100 cm. / It is [false].",
   "804bc02bce": "I measure from *0*. / *Difference* is longer / take away shorter. | Length − width / = the [difference] in cm.",
-  "3c2a4b5a28": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / [200] − 145 = [55]. / Red is [55] cm longer."
+  "3c2a4b5a28": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / [200] − 145 = [55]. / Red is [55] cm longer.",
+  "4aa2b4abfe": "*Same unit* first. / Then compare the numbers. | 9 cm = [90] mm. / [90] [>] 85. / [9 cm] is longer."
  }
 }

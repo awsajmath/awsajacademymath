@@ -12,7 +12,7 @@
   "83ab4fb234": "I read millions, / then the *thousands group*, / then the ones group. | 2 millions, 080 thousands, / 201 ones. / The number is [2,080,201].",
   "43f6ccce18": "I put a *comma* / after every 3 digits / from the right. | 842, then 367. / The number is [367,842].",
   "89eb8ab796": "I read millions, / then the *thousands group*, / then the ones group. | 4 millions, 317 thousands, / 052 ones. / The number is [4,317,052].",
-  "90cc92ab7c": "The digit's place / gives its *value*. / The 4 is in the hundred thousands. | The 4 is worth [400,000].",
+  "90cc92ab7c": "The digit's place / gives its *value*. / The 4 is in the [hundred thousands]. | The 4 is worth [400,000].",
   "9204d91566": "I *partition*: / each digit times its place. / The 2 is in the hundred thousands. | The missing part is [200,000].",
   "19bae9cb57": "I put a *comma* / after every 3 digits / from the right. | 053, then 104, then 4. / The number is [4,104,053].",
   "3639a2211c": "1 million is / *10 hundred thousands*. / 5 million is 50. | 50 + 2 = [52] hundred thousands. / It is [true].",

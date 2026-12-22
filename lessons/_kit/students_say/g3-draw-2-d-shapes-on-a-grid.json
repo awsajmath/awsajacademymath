@@ -10,7 +10,7 @@
   "2980b712a8": "A *vertex* is / a corner. | A triangle has / [3] vertices.",
   "5c7c483b39": "I *plot* every vertex. / I *join* them in order. / I count the vertices. | A corner is / a [vertex].",
   "9044355eb3": "I *join* the vertices / in order. | It has [4] vertices. / It is a [rectangle].",
-  "34123b4d66": "3 *vertices* / make a triangle. | It has [3] vertices. / It is a [triangle].",
+  "34123b4d66": "3 *vertices* / make a [triangle]. | It has [3] vertices. / It is a [triangle].",
   "a0a7186502": "A rectangle has / *square corners*. / Opposite sides are equal. | D is under C, / level with A. / D is at [(5, 1)].",
   "868e3e041f": "A *square* has / 4 equal sides. | Each side is / [2] squares. / It is a [square].",
   "9da6729b64": "I count the *vertices* / to name the shape. | It has [4] vertices. / It is a [quadrilateral].",

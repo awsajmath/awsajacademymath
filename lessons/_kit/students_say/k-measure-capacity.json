@@ -12,7 +12,7 @@
   "fa64bb55d2": "Each *full* cup / is 1 unit. | [4] cups fill the jug. / The capacity is [4] cups.",
   "f3e52ac8f9": "I count the *full* cups. | [6] cups fill the bucket. / The capacity is [6] cups.",
   "cfb167f5a5": "I count the *full* cups. | The capacity is [3] cups.",
-  "ddeb0cbca0": "Only *full* cups count. | The cups are not full. / It is [false].",
+  "ddeb0cbca0": "Only *full* cups count. | The cups are [not full]. / It is [false].",
   "54f4b41241": "4 cups fill 1 jug. / *4 more* fill the next. | 4 and 4 more / is [8] cups.",
   "cad5628ebc": "More cups means / *greater* capacity. | 4 cups is more / than 2 cups. / I circle [A].",
   "7661b6e824": "I count the *full* cups. | The capacity is [5] cups.",

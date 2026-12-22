@@ -14,7 +14,7 @@
   "382b12177e": "*Minutes past* / the hour. / The hour is still 5. | 60 − 5 = [55]. / 5 to 6 is [5:55].",
   "6ba27713b9": "Half past is / *30 minutes past*. | Half past 11 / is [11:30].",
   "3a1a133acc": "Quarter to 7 is / *45 minutes past* 6. | 60 − 15 = [45]. / It is [6:45].",
-  "926d28e8dc": "Each number is / *5 more minutes*. / 40 minutes: long hand on 8. | Long hand on [8]. / Short hand between [10 and 11].",
+  "926d28e8dc": "Each number is / *5 more minutes*. / 40 minutes: long hand on [8]. | Long hand on [8]. / Short hand between [10 and 11].",
   "70b523b0e1": "The *hour* comes first, / then the minutes. | 20:4 is [false]. / 20 past 4 is [4:20].",
   "c88445e4bc": "*Hour*, colon, / then minutes past. | 10 minutes past 7 / is [7:10].",
   "b954506a03": "Minutes have / *2 digits*. / 5 minutes is [05]. | 5 minutes past 8 / is [8:05].",
