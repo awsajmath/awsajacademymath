@@ -1300,6 +1300,7 @@
       if (/shaded parts are the same amount/i.test(q) && /^True/.test(A) && (m = AF.match(/shows\s*(\d+)\/(\d+)/))) { const a = item(`${m[1]}/${m[2]}`, +m[2], +m[1]); return pCmp([[a, Object.assign({}, a)]], { tail: () => `The sentence is ${An('true')}.` }); }
       if (/^both jugs hold 1 liter/i.test(q) && (m = A.match(/both (?:have )?(\d+)\/(\d+) liter/i))) { const a = item(`${m[1]}/${m[2]}`, +m[2], +m[1]); return pCmp([[a, Object.assign({}, a)]], { tail: () => `The jugs have ${An('the same')} amount.` }); }
       if (/circle the words/i.test(q) && opts.length > 1 && (m = AF.trim().match(/^(\d+)\/(\d+)$/)) && +m[1] === +(cfg.shaded || cfg.shade) && +m[2] === +(cfg.den || cfg.parts || 0)) return pName(+m[1], +m[2], { tail: `We say ${An(A)}.` });
+      if ((m = q.match(/^share (\d+) (\w+) between (\d+)\. how many \2 each/i)) && WD[m[2].toLowerCase()] && m[1] % m[3] === 0) return pDivF(item(`${m[1]}/${WD[m[2].toLowerCase()]}`, WD[m[2].toLowerCase()], +m[1]), +m[3]);
       if ((m = wordFr(q).match(/share (\d+)\/(\d+) between (\d+)/i)) && m[1] % m[3] === 0) return pDivF(item(`${m[1]}/${m[2]}`, +m[2], +m[1]), +m[3]);
       // the lesson's working is one sum of fractions, or two take aways
       if (/^(★ ?)*(find|how much|how many|what is)|\. find|how much (is|was) left/i.test(q) && !/how many more/i.test(q)) {
@@ -1313,11 +1314,80 @@
       }
       return null;
     }
+    // words added to the last step before Why, or before the first step
+    const tailOn = (p, t) => { if (p && t) { const l = p.st[p.st.length - 1], i = l.say.indexOf('<span class="dm-whyl"'); l.say = i < 0 ? l.say + ' ' + t : l.say.slice(0, i) + ' ' + t + l.say.slice(i); } return p; }, leadOn = (p, t) => { if (p && t) p.st[0].say = t + ' ' + p.st[0].say; return p; };
+    const gcd2 = (a, b) => b ? gcd2(b, a % b) : a;
+    /* parts of a whole that is 100%: n of d parts */
+    function pPct(n, d, tail) {
+      if (100 % d || d > 20 || n < 1 || n > d) return null; const e = 100 / d, P = k => Array(k).fill(e + '%');
+      return { kind: 'percent', ans: null, st: [
+        { say: `The whole bar is ${Bo('100%')}. It has ${Bo(d)} equal parts.`, D: { rows: [row(d, 1, [], { over: { a: 0, b: d, t: '100%', c: 'k' } })] } },
+        { say: `Find 1 part: 100 ÷ ${d} = ${e}. Each part is ${Bo(e + '%')}.`, D: { rows: [row(d, 1, [], { over: { a: 0, b: d, t: '100%', c: 'k' }, pt: P(d) })] } },
+        { say: `Shade ${O(n)}: ${n} × ${e} = ${n * e}. ${T(n, d)} is ${An(n * e + '%')}.${tail ? ' ' + tail : ''}` + end(`Each of the ${d} parts is ${e}%, not 1%.`, `${Bo(cntW(n, d))} is ${Bo(n * e + '%')}.`), D: { rows: [row(d, 1, [['o', n]], { over: { a: 0, b: d, t: '100%', c: 'k' }, pt: P(d), val: n * e + '%' })] } }],
+        eq: f => EQg(T(n, d)) + EQo('=') + EQa(n * e + '%', f), tr: [{ d, W: 1, n: 0, name: T(n, d) }] };
+    }
+    /* 100% is the whole: two parts are known, the last one is what is left */
+    function pPctLeft(L, name) {
+      const g = L.reduce((a, b) => gcd2(a, b), 100), d = 100 / g, s = L.reduce((a, b) => a + b, 0), x = 100 - s; if (d > 20 || x <= 0 || L.length !== 2) return null; const C = L.map(p => p / g), P = Array(d).fill(g + '%'), ov = { a: 0, b: d, t: '100%', c: 'k' };
+      return { kind: 'percent-left', ans: null, st: [
+        { say: `The whole is ${Bo('100%')}. Show ${O(L[0] + '%')}.`, D: { rows: [row(d, 1, [['o', C[0]]], { over: ov })] } }, { say: `Show ${Gr(L[1] + '%')}. ${L[0]} + ${L[1]} = ${Bo(s + '%')}.`, D: { rows: [row(d, 1, [['o', C[0]], ['g', C[1]]], { over: ov, pt: P })] } },
+        { say: `What is left? 100 − ${s} = ${An(x + '%')}.${name ? ` ${name} is ${An(x + '%')}.` : ''}` + end('All the parts together make 100%.', `${Bo(s + '%')} and ${Bo(x + '%')} make ${Bo('100%')}.`), D: { rows: [row(d, 1, [['o', C[0]], ['g', C[1]]], { over: ov, pt: P, under: { a: C[0] + C[1], b: d, t: x + '%', c: 'a' } })] } }],
+        eq: f => EQt('100% −') + EQg(s + '%') + EQo('=') + EQa(x + '%', f), tr: null };
+    }
+    /* which fraction is in its simplest form? the parts of the others can be joined */
+    function pSimplest(L) {
+      if (L.length < 2 || L.length > 5 || L.some(x => x.d > 24 || x.c >= x.d)) return null; const G = L.map(x => gcd2(x.c, x.d)), hit = L.filter((x, i) => G[i] === 1); if (hit.length !== 1) return null; const h = hit[0], R = f => L.map((x, i) => row(x.d, 1, [[f && x === h ? 'g' : 'o', x.c]], Object.assign({ lab: x.t }, f ? { val: x === h ? 'simplest' : `= ${T(x.c / G[i], x.d / G[i])}`, vc: x === h ? 'a' : 'k', lc: x === h ? 'a' : 'k' } : {})));
+      const o = L.filter(x => x !== h), J = L.map((x, i) => G[i] === 1 ? row(x.d, 1, [['o', x.c]], { lab: x.t }) : row(x.d / G[i], 1, [['o', x.c / G[i]]], { lab: x.t }));
+      return { kind: 'simplest', ans: null, st: [{ say: `Show each fraction: ${L.map(x => Bo(x.t)).join(', ')}.`, D: { rows: R(0) } }, { say: `Can we join the parts into bigger equal parts? ${o.map(x => `${x.t}: yes, in ${gcd2(x.c, x.d)}s`).join('. ')}.`, D: { rows: J } }, { say: `${h.t}: no. No number but 1 divides both ${h.c} and ${h.d}. ${An(h.t)} is in its simplest form.` + end('Simplest form: only 1 divides the top and the bottom number.', `No bigger parts: ${Bo('simplest form')}.`), D: { rows: J.map((r, i) => L[i] === h ? Object.assign({}, r, { val: 'simplest', vc: 'a', lc: 'a' }) : Object.assign({}, r, { val: T(L[i].c / G[i], L[i].d / G[i]), vc: 'k' })) } }],
+        eq: f => EQt('Simplest form:') + EQa(h.t, f), tr: null };
+    }
+    /* can this one be simplified? no: the parts do not join into equal groups */
+    function pNoJoin(n, d) {
+      if (gcd2(n, d) !== 1 || d > 24 || n < 2 || n >= d) return null; const F = []; for (let i = 2; i < d; i++) if (d % i === 0) F.push(i); if (!F.length) return null; const S = F.slice(0, 2), gp = k => { const a = []; for (let i = 0; i < Math.floor(n / k); i++) a.push([i % 2 ? 'g' : 'o', k]); a.push(['n', n % k]); return a; };
+      return { kind: 'no-join', ans: null, st: [{ say: `Show ${O(T(n, d))}: ${n} of ${d} equal parts.`, D: { rows: [row(d, 1, [['o', n]], { pt: nums(n) })] } }].concat(S.map((k, i) => ({ say: `${i ? 'Now join' : 'Join'} the parts in ${k}s. ${d} parts can be joined. ${n} shaded parts: ${n % k} left over.`, D: { rows: [row(d, 1, gp(k))] } })), [{ say: `Only 1 divides both ${n} and ${d}. ${An('No')}, ${T(n, d)} is in its simplest form.` + end('To simplify, the same number must divide the top and the bottom.'.replace('must divide', 'divides'), `Only ${Bo(1)} divides both: ${Bo('simplest')}.`), D: { rows: [row(d, 1, [['o', n]], { val: T(n, d) })] } }]),
+        eq: f => EQt('Simplify') + EQg(T(n, d)) + EQt('?') + EQa('No', f), tr: null };
+    }
+    // the kinds of the last lessons (22 Dec): mixed numbers added in the print, simplest form, percents of a circle, quarter to
+    function lateFr(Q, cfg, key) {
+      const q = Q.q.replace(/★+/g, ' ').replace(/[−–]/g, '-').replace(/\s+/g, ' ').trim(), A = (Q.A || '').replace(/[−–]/g, '-').trim(), pic = Q.pic.map(x => String(x).trim()), P = pic.join('|'), opts = [...q.matchAll(/\{([^}]*)\}/g)].map(m => m[1].trim()); let m; void key;
+      const frs = L => L.length === 3 ? { c: L[0] * L[2] + L[1], d: L[2] } : L.length === 2 ? { c: L[0], d: L[1] } : L.length === 1 ? { c: L[0], d: 1 } : null, itm = (c, d) => item(d === 1 ? String(c) : mx(c, d), d, c);
+      /* 1 1/5 + 3/5 in the print, the answer in the lesson's line */
+      if (/find the total|is (\w+) right|answer is not finished|in all/i.test(q) && A && /(\d+) and (\d+) \w+/.test(A) && !/line plot/i.test(q)) {
+        const NN = (AF => { const o = []; AF.replace(/(\d+) and (\d+) (\w+)/g, (w, a, n, u) => { const d = WD[u.toLowerCase()]; if (d) o.push([+a * d + +n, d]); }); return o; })(A); if (!NN.length) return null; let G = null; const T0 = pic.map(t => /^\d+$/.test(t) ? +t : t);
+        const e0 = T0.indexOf('='), st0 = T0.findIndex(t => typeof t === 'number');
+        if (T0.includes('+') && e0 > 0) { G = [[]]; for (let i = st0; i < e0; i++) { if (T0[i] === '+') G.push([]); else if (typeof T0[i] === 'number') G[G.length - 1].push(T0[i]); else return null; } }
+        else if (/in all/i.test(q)) { G = []; let on = null; for (const t of T0) { if (/^in all/i.test(t)) break; if (/:$/.test(String(t))) { on = []; G.push(on); } else if (typeof t === 'number' && on) on.push(t); } }
+        if (!G || G.length < 2 || G.length > 3) return null; const F = G.map(frs); if (F.some(f => !f || !f.d) || G.every(g => g.length < 2)) return null; const D = Math.max(...F.map(f => f.d)); if (F.some(f => f.d !== D && f.d !== 1)) return null; const S = F.reduce((a, f) => a + f.c * D / f.d, 0); if (!NN.some(x => x[1] === D && x[0] === S)) return null;
+        const L = F.map(f => itm(f.c, f.d)), p = pAdd(L, { mixed: true }); if (!p) return null; const lt = (A.match(/^([a-d])\) /) || [])[1], who = (q.match(/is (\w+) right/i) || [])[1];
+        return tailOn(p, lt ? `The answer is ${An(lt)}.` : who && /^No/.test(A) ? `${An('No')}, ${who} is not right. The whole number is wholes, not parts.` : /not finished/i.test(q) ? `${D} ${U(D, D)} make 1 whole, so do not leave ${T(F.reduce((a, f) => a + f.c % f.d, 0), D)}.` : '');
+      }
+      /* simplest form */
+      if ((m = q.match(/^simplify (?:(\d+) )?(\d+)\/(\d+)/i))) { const g = gcd2(+m[2], +m[3]), D = m[3] / g, C = m[2] / g; if (g < 2 || D < 2 || (A && !A.startsWith(`${m[1] ? m[1] + ' ' : ''}${C}/${D}`))) return null; const p = pEquiv([{ c: +m[2], d: +m[3], D, form: '', ask: 'n' }]); if (!p) return null; if (m[1]) { leadOn(p, `Keep the ${wh(+m[1])}. Simplify the fraction.`); tailOn(p, `So ${m[1]} ${m[2]}/${m[3]} = ${An(`${m[1]} ${C}/${D}`)}.`); const e0 = `${m[1]} ${m[2]}/${m[3]}`, e1 = `${m[1]} ${C}/${D}`; p.eq = f => EQg(e0) + EQo('=') + EQa(e1, f); } p.ans = null; return p; }
+      if ((m = q.match(/^can (\d+)\/(\d+) be simplified/i))) { const g = gcd2(+m[1], +m[2]); if (g === 1) return /^Yes/.test(A) ? null : pNoJoin(+m[1], +m[2]); return /^No/.test(A) ? null : tailOn(pEquiv([{ c: +m[1], d: +m[2], D: m[2] / g, form: '', ask: 'n' }]), `${An('Yes')}, it can be simplified.`); }
+      if (/circle the fraction in its simplest form/i.test(q) && opts.length > 1) { const L = opts.map(o => { const f = o.match(/^(\d+)\/(\d+)$/); return f && item(o, +f[2], +f[1]); }); if (L.some(x => !x)) return null; const h = L.find(x => gcd2(x.c, x.d) === 1); return h && (!A || A.startsWith(h.t)) ? pSimplest(L) : null; }
+      if ((m = q.match(/write 2 fractions that simplify to (\d+)\/(\d+)/i))) { const L = [...A.matchAll(/(\d+)\/(\d+)/g)].slice(0, 2).map(x => ({ c: +m[1], d: +m[2], D: +x[2], C0: +x[1], form: '', ask: 'n' })); if (L.length !== 2 || L.some(e => e.D % e.d || e.c * e.D / e.d !== e.C0)) return null; const p = pEquiv(L); if (p) p.ans = null; return p; }
+      /* tenths and hundredths of the same bar */
+      if (/5 equal intervals|(\d) equal intervals/i.test(q) && (m = A.match(/^1\/(\d+) and (0\.\d+)$/)) && near(1 / m[1], +m[2]) && 10 % m[1] === 0) return tailOn(pEquiv([{ c: 1, d: +m[1], D: 10, form: '', ask: 'n' }]), `${T(10 / m[1], 10)} is ${An(m[2])}.`);
+      if (/explain the mistake/i.test(q) && (m = q.match(/(\d)\/(\d+) = (0\.\d+)/)) && !near(m[1] / m[2], +m[3]) && 100 % m[2] === 0 && A.includes(String(m[1] / m[2]))) { const p = pEquiv([{ c: +m[1], d: +m[2], D: 100, form: '', ask: 'n' }]); if (p) p.ans = null; return tailOn(p, `${T(m[1] * 100 / m[2], 100)} is ${An(String(m[1] / m[2]))}, not ${m[3]}.`); }
+      /* percents */
+      if ((m = q.match(/shades (\d+) parts of a (\d+)-part bar.*?that is (\d+)%/i)) && /^No/.test(A) && +m[3] === +m[1] && A.includes(`${m[1] * 100 / m[2]}%`)) return pPct(+m[1], +m[2], `${An('No')}, it is not ${m[3]}%.`);
+      if ((m = q.match(/(\d+) tenths of a bar is (\d+)%\. \{True\} \{False\}/i)) && +m[1] === +m[2] && (A.match(/\b(?:True|False)\b/g) || []).length === 3 && A.includes(`${m[1]} tenths = ${m[1] * 10}%`)) return tailOn(pPct(+m[1], 10), `${m[1]} tenths is not ${m[2]}%. In order: ${A.match(/\b(?:True|False)\b/g).map(An).join(' ')}.`);
+      if ((m = q.match(/^(\d+)% of (\d+) = \[(\d+)\]/)) && near(m[1] * m[2] / 100, +m[3])) { const g = gcd2(+m[1], 100), p = pOf(m[1] / g, 100 / g, +m[2]); return p && leadOn(p, `${m[1]}% is ${T(m[1] / g, 100 / g)}.`); }
+      if ((m = q.match(/(\d+)% part is worth (\d+)\. find the total.*?\[(\d+)\]/i)) && 100 % m[1] === 0 && near(m[2] * 100 / m[1], +m[3])) return leadOn(pFindW(1, 100 / m[1], +m[2]), `100 ÷ ${m[1]} = ${100 / m[1]}, so ${m[1]}% is 1 of ${100 / m[1]} equal parts.`);
+      const pc = pic.filter(t => /^\d+%$/.test(t)).map(t => parseInt(t, 10));
+      if (/find the missing percent/i.test(q) && pc.length === 2 && pic.includes('?')) { const x = 100 - pc[0] - pc[1]; return String(x) === (A.match(/\d+/) || [])[0] ? pPctLeft(pc, (q.match(/\b([A-Z]) = \[/) || [])[1]) : null; }
+      if ((m = q.match(/^(\d+) (\w+) chose an? (\w+)\. find how many chose (?:each )?(\w+)/i)) && pc.length > 1 && pc.reduce((a, b) => a + b, 0) === 100) {
+        const nm = pic.filter(t => /^[A-Z][a-z]+$/.test(t)), tot = +m[1]; if (nm.length !== pc.length) return null; const one = nm.findIndex(x => x.toLowerCase() === m[4].toLowerCase()), g = pc.reduce((a, b) => gcd2(a, b), 100), k = one >= 0 ? one : 0, gk = one >= 0 ? gcd2(pc[k], 100) : g, v = i => pc[i] * tot / 100; if (one < 0 && !/each/i.test(q)) return null; if (!A.startsWith(String(v(k)))) return null;
+        const p = pOf(pc[k] / gk, 100 / gk, tot); if (!p) return null; leadOn(p, `${nm[k]} is ${pc[k]}%, ${T(pc[k] / gk, 100 / gk)}.`); if (one < 0) { if (!pc.every((x, i) => i === 0 || A.includes(String(v(i))))) return null; tailOn(p, nm.slice(1).map((x, i) => `${x}: ${pl(pc[i + 1] / gk, 'part')}, ${An(v(i + 1))}.`).join(' ')); } return p; }
+      /* a clock at quarter past, quarter to, half past */
+      if (/clock|hands?\b|time|minute hand|quarter (?:to|past)/i.test(q)) { const t = (A.match(/quarter (past|to) (\d+)/i) || q.replace(/[\[\]]/g, '').match(/quarter (past|to) (\d+)(?!\})/i)); if (/show half past (\d+)/i.test(q)) return pHalfPast(+q.match(/show half past (\d+)/i)[1]); if (!t || (opts.length && !/quarter/.test(A)) || (!A && !/\[\d+\]/.test(q))) return null; const h = +t[2], to = /to/i.test(t[1]), p = pClock(to ? (h + 10) % 12 + 1 : h, to ? 45 : 15); return tailOn(p, `That is ${An(`quarter ${to ? 'to' : 'past'} ${h}`)}.${to && /draw|show/i.test(q) ? ` The hour hand is just before ${h}.` : ''}`); }
+      return null;
+    }
     // the kinds the first planner leaves
     function more(Q, cfg, key, el) {
       if (!Q || !Q.q) return null;
       if (key === 'fractioncircles') { const p = turnOf(Q, cfg, el); if (p) return p; }
-      return moreFr(Q, cfg, key);
+      return moreFr(Q, cfg, key) || lateFr(Q, cfg, key);
     }
     /* ---------------- the plan as def.demo gives it, its picture and its motion */
     const LAY = (st, ln) => { const all = st.map(x => x.D), byN = {}; if (ln || all.some(D => D.rows.some(r => r.tk))) all.forEach(D => { D.line = true; }); all.forEach(D => { const n = D.rows.length, L = byN[n] = byN[n] || { labs: [], vals: [], ov: {}, un: {}, note: null }; D.rows.forEach((r, i) => { if (r.lab) L.labs.push(r.lab); if (r.val) L.vals.push(r.val); if (r.over) L.ov[i] = r.over.t; if (r.under) L.un[i] = r.under.t; }); if (D.note) L.note = D.note; }); all.forEach(D => { D.L = byN[D.rows.length]; }); };
