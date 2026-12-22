@@ -224,7 +224,7 @@
   "answer": "80 ÷ 4 = b) 20."
  },
  "wedo-2": {
-  "goal": "We check: is 240 ÷ 80 = 30?",
+  "goal": "We decide: is 240 ÷ 80 = 30?",
   "steps": [
    "24 ÷ 8 = 3.",
    "240 is 24 tens. 80 is 8 tens.",

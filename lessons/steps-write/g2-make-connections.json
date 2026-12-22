@@ -201,7 +201,7 @@
   "answer": "20 + 70 = 90 and 200 + 700 = 900."
  },
  "wedo-1": {
-  "goal": "We check 3 facts with tens and hundreds.",
+  "goal": "We decide: which of the 3 facts are true?",
   "steps": [
    "5 tens + 6 tens = 11 tens. That is 110, not 111.",
    "7 tens − 3 tens = 4 tens. That is 40.",
@@ -232,7 +232,7 @@
   "answer": "8 tens + 5 tens = b) 130."
  },
  "youdo-6": {
-  "goal": "We check: is 60 + 50 = 1,100?",
+  "goal": "We decide: is 60 + 50 = 1,100?",
   "steps": [
    "6 + 5 = 11.",
    "6 tens + 5 tens = 11 tens.",

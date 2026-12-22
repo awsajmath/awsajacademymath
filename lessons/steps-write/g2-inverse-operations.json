@@ -77,7 +77,7 @@
   "answer": "55 − 10 = 45."
  },
  "exit-1": {
-  "goal": "We check: does 22 + 28 make 50?",
+  "goal": "We decide: does 22 + 28 make 50?",
   "steps": [
    "50 is the whole. 28 and 22 are the parts.",
    "Add the ones: 2 + 8 = 10.",
@@ -109,7 +109,7 @@
   "answer": "36 − 10 = 26."
  },
  "youdo-5": {
-  "goal": "We check: is 74 − 46 the same as 38?",
+  "goal": "We decide: is 74 − 46 the same as 38?",
   "steps": [
    "74 − 40 = 34. Then 34 − 6 = 28.",
    "28 is not 38. The total 74 is wrong.",

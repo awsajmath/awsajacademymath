@@ -248,7 +248,7 @@
   "answer": "6 tens and 3 ones is 63."
  },
  "youdo-0": {
-  "goal": "We exchange 10 ones for 1 ten.",
+  "goal": "We find: what 10 ones make.",
   "steps": [
    "Count the ones: 12.",
    "10 ones make 1 ten.",

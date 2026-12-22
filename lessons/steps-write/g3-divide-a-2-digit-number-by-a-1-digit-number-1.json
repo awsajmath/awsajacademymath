@@ -339,7 +339,7 @@
   "answer": "46 + 38 = 84."
  },
  "youdo-6": {
-  "goal": "We compare: 90 ÷ 6 and 64 ÷ 4.",
+  "goal": "We decide: which is more, 90 ÷ 6 or 64 ÷ 4?",
   "steps": [
    "90 is 60 and 30. 60 ÷ 6 = 10. 30 ÷ 6 = 5. 10 + 5 = 15.",
    "64 is 40 and 24. 40 ÷ 4 = 10. 24 ÷ 4 = 6. 10 + 6 = 16.",

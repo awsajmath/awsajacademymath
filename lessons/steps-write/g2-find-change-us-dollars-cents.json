@@ -287,7 +287,7 @@
   "answer": "50 + 50 = 100."
  },
  "warm-2": {
-  "goal": "We compare: 512 and 521.",
+  "goal": "We decide: which is more, 512 or 521?",
   "steps": [
    "The hundreds are the same: 5.",
    "Look at the tens: 1 and 2. 2 is more.",
@@ -301,7 +301,7 @@
   "answer": "512 < 521."
  },
  "wedo-2": {
-  "goal": "We check: is QR 5 and 25 dh + 75 dh the same as QR 6?",
+  "goal": "We decide: is QR 5 and 25 dh + 75 dh the same as QR 6?",
   "steps": [
    "Put the dirhams together: 25 + 75 = 100 dh.",
    "100 dh = QR 1.",
@@ -333,7 +333,7 @@
   "answer": "The juice costs QR 1 and 60 dh."
  },
  "youdo-5": {
-  "goal": "We check: is QR 5 − QR 2 and 50 dh the same as QR 2 and 50 dh?",
+  "goal": "We decide: is QR 5 − QR 2 and 50 dh the same as QR 2 and 50 dh?",
   "steps": [
    "Start at QR 2 and 50 dh.",
    "Jump 50 dh to QR 3.",

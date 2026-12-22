@@ -273,7 +273,7 @@
   "answer": "The cat is above the dog."
  },
  "youdo-3": {
-  "goal": "We check: is the circle to the left of the square?",
+  "goal": "We decide: is the circle to the left of the square?",
   "steps": [
    "Start at the square.",
    "Point to the circle. You point right.",

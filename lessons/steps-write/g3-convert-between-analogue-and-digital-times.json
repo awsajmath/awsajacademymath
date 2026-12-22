@@ -332,7 +332,7 @@
   "answer": "706 − 348 = 358."
  },
  "pre-1": {
-  "goal": "We choose a.m. or p.m. for lunch.",
+  "goal": "We decide: a.m. or p.m. for lunch?",
   "steps": [
    "Before 12 noon is a.m. After 12 noon is p.m.",
    "We eat lunch after 12 noon.",
@@ -361,7 +361,7 @@
   "answer": "There are 14 days in 2 weeks."
  },
  "youdo-7": {
-  "goal": "We explain why we write a.m. or p.m.",
+  "goal": "We find: why we write a.m. or p.m.",
   "steps": [
    "The hour hand goes around the clock 2 times a day.",
    "The clock shows 7:00 before noon and after noon.",

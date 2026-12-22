@@ -114,7 +114,7 @@
   "answer": "B."
  },
  "exit-1": {
-  "goal": "We draw: 1 horizontal line and 1 vertical line.",
+  "goal": "We find: how to draw 1 horizontal line and 1 vertical line.",
   "steps": [
    "Horizontal means straight across.",
    "Vertical means straight up and down.",
@@ -129,7 +129,7 @@
   "answer": "One line goes straight across. One line goes straight up and down."
  },
  "wedo-2": {
-  "goal": "We draw: a horizontal line 4 squares long.",
+  "goal": "We find: how to draw a horizontal line 4 squares long.",
   "steps": [
    "Start on a corner.",
    "Go straight across along a grid line.",
@@ -144,7 +144,7 @@
   "answer": "The line goes straight across and is 4 squares long."
  },
  "youdo-2": {
-  "goal": "We draw: a vertical line 3 squares long.",
+  "goal": "We find: how to draw a vertical line 3 squares long.",
   "steps": [
    "Start on a corner.",
    "Go straight down along a grid line.",

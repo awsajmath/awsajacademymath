@@ -306,7 +306,7 @@
   "answer": "The missing number is 16."
  },
  "wedo-2": {
-  "goal": "We check: do 4 shirts and 3 shorts make 7 outfits?",
+  "goal": "We decide: do 4 shirts and 3 shorts make 7 outfits?",
   "steps": [
    "1 shirt goes with 3 shorts: 3 outfits.",
    "There are 4 shirts. Each one makes 3 outfits.",
@@ -322,7 +322,7 @@
   "answer": "No. 4 × 3 = 12 outfits."
  },
  "youdo-6": {
-  "goal": "We check: do 4 shirts and 5 shorts make 9 outfits?",
+  "goal": "We decide: do 4 shirts and 5 shorts make 9 outfits?",
   "steps": [
    "1 shirt goes with 5 shorts: 5 outfits.",
    "There are 4 shirts. Each one makes 5 outfits.",

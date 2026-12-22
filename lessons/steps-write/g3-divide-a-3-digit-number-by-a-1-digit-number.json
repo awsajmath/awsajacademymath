@@ -340,7 +340,7 @@
   "answer": "Each class has 53 pencils now."
  },
  "youdo-7": {
-  "goal": "We check: is 317 ÷ 5 = 63 r 2?",
+  "goal": "We decide: is 317 ÷ 5 = 63 r 2?",
   "steps": [
    "5 × 60 = 300. 5 × 3 = 15. 5 × 63 = 315.",
    "Add the remainder: 315 + 2 = 317.",

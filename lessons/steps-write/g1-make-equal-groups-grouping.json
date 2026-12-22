@@ -271,7 +271,7 @@
   "answer": "b) 7"
  },
  "wedo-3": {
-  "goal": "We check: do 40 counters only make groups of 4 and 10?",
+  "goal": "We decide: do 40 counters only make groups of 4 and 10?",
   "steps": [
    "Test groups of 5: 5, 10, 15, 20, 25, 30, 35, 40.",
    "We land on 40. None are left. Groups of 5 work.",

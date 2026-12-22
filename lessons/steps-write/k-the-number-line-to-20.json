@@ -374,7 +374,7 @@
   "answer": "The missing number is 16."
  },
  "pre-2": {
-  "goal": "We write the number seventeen.",
+  "goal": "We find: how to write the number seventeen.",
   "steps": [
    "Seventeen is 1 ten and 7 ones.",
    "Write 1 for the ten.",

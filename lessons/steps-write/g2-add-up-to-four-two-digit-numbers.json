@@ -178,7 +178,7 @@
   "answer": "Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers."
  },
  "warm-3": {
-  "goal": "We choose: cm or m for a bus.",
+  "goal": "We decide: cm or m for a bus?",
   "steps": [
    "12 cm is as long as a pencil. That is too short.",
    "12 m is about 12 big steps. That fits a bus.",

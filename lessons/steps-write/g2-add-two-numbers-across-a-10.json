@@ -170,7 +170,7 @@
   "answer": "46 + 37 = 83 and 517 + 234 = 751."
  },
  "warm-2": {
-  "goal": "We compare: 452 and 425.",
+  "goal": "We decide: which is more, 452 or 425?",
   "steps": [
    "The hundreds are the same: 4.",
    "Look at the tens: 5 and 2. 5 is more.",

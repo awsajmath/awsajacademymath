@@ -267,7 +267,7 @@
   "answer": "5 + 2 + 2 = 9 and 5 + 2 + 1 + 1 = 9."
  },
  "youdo-7": {
-  "goal": "We explain: why we use kilograms for a dog.",
+  "goal": "We find: why we use kilograms for a dog.",
   "steps": [
    "Lift a dog. It is very heavy.",
    "1 gram is very light, like 1 small cube.",

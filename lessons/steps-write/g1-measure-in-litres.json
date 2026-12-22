@@ -237,7 +237,7 @@
   "answer": "The missing number is 8."
  },
  "wedo-2": {
-  "goal": "We check: do we measure a can of juice in liters?",
+  "goal": "We decide: do we measure a can of juice in liters?",
   "steps": [
    "1 liter is a big bottle of water.",
    "A can is small. It holds less than 1 liter.",

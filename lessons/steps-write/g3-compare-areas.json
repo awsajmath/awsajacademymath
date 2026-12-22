@@ -277,7 +277,7 @@
   "answer": "40 × 2 = 80."
  },
  "pre-2": {
-  "goal": "We put 15, 9 and 12 in order, smallest first.",
+  "goal": "We find: the order of 15, 9 and 12, smallest first.",
   "steps": [
    "9 has no tens. It is the smallest.",
    "12 and 15 both have 1 ten. 2 ones is less than 5 ones.",

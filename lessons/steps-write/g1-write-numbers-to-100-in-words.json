@@ -380,7 +380,7 @@
   "answer": "ninety-one = 91."
  },
  "pre-0": {
-  "goal": "We write: 9 in words.",
+  "goal": "We find: 9 in words.",
   "steps": [
    "Count to 9: ... seven, eight, nine.",
    "Find the word in the word bank.",
@@ -394,7 +394,7 @@
   "answer": "9 in words is nine."
  },
  "pre-1": {
-  "goal": "We write: 17 in words.",
+  "goal": "We find: 17 in words.",
   "steps": [
    "17 is 1 ten and 7 ones.",
    "Start with seven. End with teen.",

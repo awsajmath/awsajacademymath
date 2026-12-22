@@ -265,7 +265,7 @@
   "answer": "QR 3"
  },
  "warm-1": {
-  "goal": "We compare: 384 and 348.",
+  "goal": "We decide: which is more, 384 or 348?",
   "steps": [
    "The hundreds are the same: 3.",
    "Look at the tens: 8 and 4. 8 is more.",

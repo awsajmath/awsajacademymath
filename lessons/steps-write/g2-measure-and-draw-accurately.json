@@ -231,7 +231,7 @@
   "answer": "40 + 6 = 46."
  },
  "exit-1": {
-  "goal": "We draw: a line 5 cm long.",
+  "goal": "We find: how to draw a line 5 cm long.",
   "steps": [
    "Draw a dot. Put 0 on the dot.",
    "Count 5 cm along the ruler. Draw a dot at 5.",
@@ -247,7 +247,7 @@
   "answer": "The line is 5 cm long, from 0 to 5."
  },
  "wedo-2": {
-  "goal": "We draw: a line 6 cm long.",
+  "goal": "We find: how to draw a line 6 cm long.",
   "steps": [
    "Draw a dot. Put 0 on the dot.",
    "Count 6 cm along the ruler. Draw a dot at 6.",
@@ -263,7 +263,7 @@
   "answer": "The line is 6 cm long, from 0 to 6."
  },
  "youdo-2": {
-  "goal": "We draw: a line 7 cm long.",
+  "goal": "We find: how to draw a line 7 cm long.",
   "steps": [
    "Draw a dot. Put 0 on the dot.",
    "Count 7 cm along the ruler. Draw a dot at 7.",
@@ -279,7 +279,7 @@
   "answer": "The line is 7 cm long, from 0 to 7."
  },
  "wedo-3": {
-  "goal": "We draw: a line 40 mm long.",
+  "goal": "We find: how to draw a line 40 mm long.",
   "steps": [
    "10 mm = 1 cm.",
    "Count in 10s: 10, 20, 30, 40. That is 4 tens.",
@@ -296,7 +296,7 @@
   "answer": "The line is 4 cm long, and 4 cm = 40 mm."
  },
  "youdo-5": {
-  "goal": "We draw: a line 80 mm long.",
+  "goal": "We find: how to draw a line 80 mm long.",
   "steps": [
    "10 mm = 1 cm.",
    "Count in 10s: 10, 20, 30, 40, 50, 60, 70, 80. That is 8 tens.",
@@ -313,7 +313,7 @@
   "answer": "The line is 8 cm long, and 8 cm = 80 mm."
  },
  "youdo-6": {
-  "goal": "We draw: a rectangle 6 cm long and 3 cm wide.",
+  "goal": "We find: how to draw a rectangle 6 cm long and 3 cm wide.",
   "steps": [
    "Draw a 6 cm line.",
    "Go up 3 cm from each end. Keep the corners square.",

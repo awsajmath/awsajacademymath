@@ -337,7 +337,7 @@
   "answer": "56 + 32 = 88."
  },
  "pre-0": {
-  "goal": "We compare: 350 and 400.",
+  "goal": "We decide: which is more, 350 or 400?",
   "steps": [
    "Start with the greatest place.",
    "Look at the hundreds: 3 and 4. 4 is more.",

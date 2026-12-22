@@ -364,7 +364,7 @@
   "answer": "Each cup has a) 15 mL."
  },
  "youdo-7": {
-  "goal": "We check: is there 13 L now?",
+  "goal": "We decide: is there 13 L now?",
   "steps": [
    "Omar uses 7 L: 12 − 7 = 5.",
    "Rain adds 6 L: 5 + 6 = 11.",

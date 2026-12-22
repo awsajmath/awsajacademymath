@@ -208,7 +208,7 @@
   "answer": "The ones digit in 45 is 5."
  },
  "warm-2": {
-  "goal": "We choose the unit: 70 cm or 70 m?",
+  "goal": "We decide: 70 cm or 70 m?",
   "steps": [
    "1 m is as long as a meter stick. 70 m is taller than a big building.",
    "A desk is a little shorter than 1 meter stick.",

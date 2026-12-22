@@ -217,7 +217,7 @@
   "answer": "845 + 72 = 917."
  },
  "warm-2": {
-  "goal": "We compare: 476 and 467.",
+  "goal": "We decide: which is more, 476 or 467?",
   "steps": [
    "The hundreds are the same: 4.",
    "Look at the tens: 7 and 6. 7 is more.",

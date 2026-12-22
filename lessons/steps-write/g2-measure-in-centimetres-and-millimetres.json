@@ -282,7 +282,7 @@
   "answer": "Yes. 8 cm = 80 mm, and 80 mm + 5 mm = 85 mm."
  },
  "wedo-2": {
-  "goal": "We draw: a line 5 cm and 6 mm long.",
+  "goal": "We find: how to draw a line 5 cm and 6 mm long.",
   "steps": [
    "Put a dot at 0.",
    "Count 5 cm. Then count 6 small spaces: 6 mm.",
@@ -299,7 +299,7 @@
   "answer": "The line is 5 cm and 6 mm long: 56 mm."
  },
  "youdo-4": {
-  "goal": "We draw: a line 5 cm and 7 mm long.",
+  "goal": "We find: how to draw a line 5 cm and 7 mm long.",
   "steps": [
    "Put a dot at 0.",
    "Count 5 cm. Then count 7 small spaces: 7 mm.",
