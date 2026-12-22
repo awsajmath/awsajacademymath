@@ -232,13 +232,15 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
@@ -432,13 +434,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -761,13 +763,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",
@@ -841,14 +843,26 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Find the taller one. Explain: “The ___ is taller.”",
-       "form_prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form_prompt": "Find the taller one. Explain: “The ___ is taller.” Which one is taller? Type left or right.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the child in green. “The girl is taller than the boy.”",
+       "answer": "right",
        "accept": [
-        "the child in green. “The girl is taller than the boy.”",
-        "the child in green. “the girl is taller than the boy.”"
+        "right",
+        "the right one",
+        "girl",
+        "the girl",
+        "woman",
+        "the woman",
+        "lady",
+        "the lady",
+        "mom",
+        "the mom",
+        "the girl is taller",
+        "green",
+        "the one in green",
+        "the child in green"
        ],
        "paper_answer": "the child in green. “The girl is taller than the boy.”",
        "answer_full": "the child in green. “The girl is taller than the boy.”",
@@ -891,13 +905,15 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
@@ -1091,13 +1107,13 @@
        "review": false,
        "ccss_label": "K.MD.A.1",
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",

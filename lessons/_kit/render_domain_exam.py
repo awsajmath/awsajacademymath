@@ -509,6 +509,7 @@ def _run(E, check_only, fc, report, images=True):
         lf += sum(1 for x in r['findings'] if x['level'] == 'FAIL')
     if images: RU.add_images(E['uid'], {TR: P}, fc)
     write_items(E, P)
+    import fix_test_keys as TK; TK.fix_built(os.path.join(OUT, E['slug']))     # corrections found when every question was solved fresh (22 Dec)
     return dict(E=E, P=P, fail=nf, layout_fail=lf)
 
 

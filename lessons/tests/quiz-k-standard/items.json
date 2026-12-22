@@ -96,14 +96,16 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "1 space is empty. How many counters?",
-       "form_prompt": "1 space is empty. How many counters? There are ___ counters.",
+       "prompt": "2 spaces are empty. How many counters?",
+       "form_prompt": "2 spaces are empty in the ten frame. How many counters? There are ___ counters.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "8",
        "accept": [
-        "8"
+        "8",
+        "eight",
+        "8 counters"
        ],
        "paper_answer": "8",
        "answer_full": "8",
@@ -198,7 +200,7 @@
         "K.CC.A.2"
        ],
        "prompt": "Circle the number that comes before 20.",
-       "form_prompt": "Circle the number that comes before 20. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes before 20. Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1419,13 +1421,15 @@
         "K.CC.A.2"
        ],
        "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks. 10, 11, 12, (a) ___, (b) ___. 20, 19, (c) ___, (d) ___, (e) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13, 14",
+       "answer": "13; 14; 18; 17; 16",
        "accept": [
-        "13, 14"
+        "13; 14; 18; 17; 16",
+        "13, 14, 18, 17, 16",
+        "13, 14; 18, 17, 16"
        ],
        "paper_answer": "13, 14",
        "answer_full": "13, 14. 18, 17, 16.",
@@ -2897,13 +2901,30 @@
         "K.CC.A.2"
        ],
        "prompt": "Estimate the numbers at the arrows.",
-       "form_prompt": "Estimate the numbers at the arrows.",
+       "form_prompt": "Estimate the numbers at the arrows. The number line goes from 30 to 40. First arrow: (a) ___ Second arrow: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "about 31",
+       "answer": "31; 37",
        "accept": [
-        "about 31"
+        "31; 37",
+        "31, 37",
+        "31; 36",
+        "31, 36",
+        "31; 38",
+        "31, 38",
+        "32; 37",
+        "32, 37",
+        "32; 36",
+        "32, 36",
+        "32; 38",
+        "32, 38",
+        "about 31; about 37",
+        "about 31; about 36",
+        "about 31; about 38",
+        "about 32; about 37",
+        "about 32; about 36",
+        "about 32; about 38"
        ],
        "paper_answer": "about 31",
        "answer_full": "about 31 (accept 31 or 32) · about 37 (accept 36, 37 or 38)",
@@ -4304,13 +4325,14 @@
         "K.CC.B.5"
        ],
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "cookies 8, stars 3, total 11",
+       "answer": "8; 3; 11",
        "accept": [
-        "cookies 8, stars 3, total 11"
+        "8; 3; 11",
+        "8, 3, 11"
        ],
        "paper_answer": "cookies 8, stars 3, total 11",
        "answer_full": "cookies 8, stars 3, total 11",
@@ -4357,17 +4379,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "form_prompt": "Circle the word. A is ___ than B.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "longer",
         "shorter"
        ],
-       "answer": "A is shorter than B",
+       "answer": "shorter",
        "accept": [
-        "A is shorter than B",
-        "a is shorter than b"
+        "shorter"
        ],
        "paper_answer": "A is shorter than B",
        "answer_full": "A is shorter than B. (B is longer than A.)",
@@ -4417,9 +4438,9 @@
         "clip",
         "book"
        ],
-       "answer": "the book",
+       "answer": "book",
        "accept": [
-        "the book"
+        "book"
        ],
        "paper_answer": "the book",
        "answer_full": "the book",
@@ -4799,9 +4820,9 @@
         "tree",
         "Ali"
        ],
-       "answer": "the tree",
+       "answer": "tree",
        "accept": [
-        "the tree"
+        "tree"
        ],
        "paper_answer": "the tree",
        "answer_full": "the tree",
@@ -4847,13 +4868,16 @@
         "K.NBT.A.1"
        ],
        "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "8",
        "accept": [
-        "first"
+        "8",
+        "eight",
+        "8 counters",
+        "8 ones"
        ],
        "paper_answer": "10 counters in the first frame and 8 in the second frame",
        "answer_full": "10 counters in the first frame and 8 in the second frame",
@@ -5128,13 +5152,14 @@
         "K.CC.B.5"
        ],
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Cookies: (a) ___ Stars: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "cookies 6, stars 4, total 10",
+       "answer": "6; 4; 10",
        "accept": [
-        "cookies 6, stars 4, total 10"
+        "6; 4; 10",
+        "6, 4, 10"
        ],
        "paper_answer": "cookies 6, stars 4, total 10",
        "answer_full": "cookies 6, stars 4, total 10",
@@ -5367,12 +5392,22 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. Which square is the triangle in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "4",
        "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
         "a triangle in the 4th square"
        ],
        "paper_answer": "a triangle in the 4th square",
@@ -5870,17 +5905,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "form_prompt": "Circle the word. A is ___ than B.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "longer",
         "shorter"
        ],
-       "answer": "A is shorter than B",
+       "answer": "shorter",
        "accept": [
-        "A is shorter than B",
-        "a is shorter than b"
+        "shorter"
        ],
        "paper_answer": "A is shorter than B",
        "answer_full": "A is shorter than B. (B is longer than A.)",
@@ -6007,16 +6041,16 @@
         "K.G.A.3"
        ],
        "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. (a) ___ sides 2. Type the name: rectangle or triangle. (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "rectangle",
-        "triangle"
-       ],
-       "answer": "3 sides",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; triangle",
        "accept": [
-        "3 sides"
+        "3; triangle",
+        "3; Triangle",
+        "3, triangle",
+        "3, Triangle"
        ],
        "paper_answer": "3 sides",
        "answer_full": "3 sides · triangle",
@@ -6155,13 +6189,36 @@
         "K.G.B.4"
        ],
        "prompt": "Sort by sides. Write the letters.",
-       "form_prompt": "Sort by sides. Write the letters. How many do you sort? Type the number.",
+       "form_prompt": "Sort by sides. Write the letters. 3 sides: (a) ___ (b) ___ 4 sides: (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "B; D; A; C; E",
        "accept": [
-        "3"
+        "B; D; A; C; E",
+        "B; D; A; E; C",
+        "B; D; C; A; E",
+        "B; D; C; E; A",
+        "B; D; E; A; C",
+        "B; D; E; C; A",
+        "D; B; A; C; E",
+        "D; B; A; E; C",
+        "D; B; C; A; E",
+        "D; B; C; E; A",
+        "D; B; E; A; C",
+        "D; B; E; C; A",
+        "B, D, A, C, E",
+        "B, D, A, E, C",
+        "B, D, C, A, E",
+        "B, D, C, E, A",
+        "B, D, E, A, C",
+        "B, D, E, C, A",
+        "D, B, A, C, E",
+        "D, B, A, E, C",
+        "D, B, C, A, E",
+        "D, B, C, E, A",
+        "D, B, E, A, C",
+        "D, B, E, C, A"
        ],
        "paper_answer": "3 sides: B, D",
        "answer_full": "3 sides: B, D · 4 sides: A, C, E",
@@ -6207,12 +6264,22 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. Which square is the dot in? Count from the left. Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 4th square",
+       "answer": "4",
        "accept": [
+        "4",
+        "four",
+        "4th",
+        "fourth",
+        "the 4th",
+        "square 4",
+        "4th square",
+        "the 4th square",
+        "fourth square",
+        "the fourth square",
         "a dot in the 4th square"
        ],
        "paper_answer": "a dot in the 4th square",
@@ -6494,13 +6561,13 @@
         "K.G.B.6"
        ],
        "prompt": "Draw 1 line. Make 2 rectangles.",
-       "form_prompt": "Draw 1 line. Make 2 rectangles. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Make 2 rectangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "a line across the middle",
        "answer_full": "a line across the middle (or down the middle)",
@@ -6889,13 +6956,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -7020,14 +7087,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence. 9 = ___ + 4 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the sentence. 9 = ___ + 4",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 5",
+       "answer": "5",
        "accept": [
-        "5; 5",
-        "5, 5"
+        "5"
        ],
        "paper_answer": "5",
        "answer_full": "5. 9 = 5 + 4 (9 is the whole)",
@@ -7119,13 +7185,16 @@
         "K.OA.A.3"
        ],
        "prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no.",
-       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Circle yes or no. Yes No 3 + 1 = ___",
+       "form_prompt": "Joud says 3 + 1 is a bond to 3. Is Joud right? Type yes or no. (a) ___ 3 + 1 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "No; 4",
        "accept": [
-        "4"
+        "No; 4",
+        "no; 4",
+        "No, 4",
+        "no, 4"
        ],
        "paper_answer": "No",
        "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
@@ -7219,7 +7288,7 @@
         "K.OA.A.4"
        ],
        "prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
-       "form_prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have? Mo has ___ sweets.",
+       "form_prompt": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -7430,13 +7499,17 @@
         "K.OA.A.1"
        ],
        "prompt": "The parts are 3 and 6. Write the whole in the top circle.",
-       "form_prompt": "The parts are 3 and 6. Write the whole in the top circle.",
+       "form_prompt": "The parts are 3 and 6. Write the whole in the top circle. Type the whole.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9 in the top circle",
+       "answer": "9",
        "accept": [
-        "9 in the top circle"
+        "9",
+        "nine",
+        "9 in the top circle",
+        "3 + 6 = 9",
+        "6 + 3 = 9"
        ],
        "paper_answer": "9 in the top circle",
        "answer_full": "9 in the top circle. 3 + 6 = 9",
@@ -7533,14 +7606,18 @@
         "K.OA.A.2"
        ],
        "prompt": "5 children are on a bus. Then 3 more get on. How many now?",
-       "form_prompt": "5 children are on a bus. Then 3 more get on. How many now? (a) ___ + (b) ___ = (c) ___ children Type the answers in order, with a ; between them.",
+       "form_prompt": "5 children are on a bus. Then 3 more get on. How many now? (a) ___ + (b) ___ = (c) ___ children. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 3; 8. 8",
+       "answer": "5; 3; 8",
        "accept": [
-        "5; 3; 8. 8",
-        "5, 3, 8. 8"
+        "5; 3; 8",
+        "5, 3, 8",
+        "3; 5; 8",
+        "3, 5, 8",
+        "5 + 3 = 8",
+        "3 + 5 = 8"
        ],
        "paper_answer": "8 children now",
        "answer_full": "5 + 3 = 8. 8 children now",
@@ -7589,7 +7666,7 @@
         "K.OA.A.4"
        ],
        "prompt": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
-       "form_prompt": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have? Mo has ___ sweets.",
+       "form_prompt": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -7762,14 +7839,13 @@
         "K.OA.A.3"
        ],
        "prompt": "The whole is 5. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 5. One part is 2. Find the other part. If the whole is 5 and 2 is a part, then the other part is ___ . Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "The whole is 5. One part is 2. Find the other part. If the whole is 5 and 2 is a part, then the other part is ___ .",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 5",
+       "answer": "3",
        "accept": [
-        "3; 5",
-        "3, 5"
+        "3"
        ],
        "paper_answer": "3",
        "answer_full": "3. 2 + 3 = 5",
@@ -7820,10 +7896,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 1; 3; and 1; 2; 3",
+       "answer": "2; 1; 3; 1; 2; 3",
        "accept": [
-        "2; 1; 3; and 1; 2; 3",
-        "2, 1, 3, and 1, 2, 3"
+        "2; 1; 3; 1; 2; 3",
+        "1; 2; 3; 2; 1; 3",
+        "2, 1, 3, 1, 2, 3",
+        "1, 2, 3, 2, 1, 3"
        ],
        "paper_answer": "2 + 1 = 3 and 1 + 2 = 3",
        "answer_full": "2 + 1 = 3 and 1 + 2 = 3",
@@ -7990,9 +8068,9 @@
         "K.OA.A.1"
        ],
        "prompt": "2 sheep and 6 cows. Finish the facts.",
-       "form_prompt": "2 sheep and 6 cows. Finish the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "2 sheep and 6 cows. Finish the facts. 2 + 6 = (a) ___ 8 − 2 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
        "answer": "8; 6",
        "accept": [
@@ -8147,13 +8225,13 @@
         "K.OA.A.3"
        ],
        "prompt": "Complete the number sentence.",
-       "form_prompt": "Complete the number sentence. 3 + ___ = 7 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the number sentence. 3 + ___ = 7",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+       "answer": "4",
        "accept": [
-        "4. 3 + 4 = 7, the bond to 7 for 3 is 4"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
@@ -9120,13 +9198,13 @@
         "K.OA.A.3"
        ],
        "prompt": "Complete the number sentence.",
-       "form_prompt": "Complete the number sentence. 3 + ___ = 7 Type the 2 answers in order, with a ; between them.",
+       "form_prompt": "Complete the number sentence. 3 + ___ = 7",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+       "answer": "4",
        "accept": [
-        "4. 3 + 4 = 7, the bond to 7 for 3 is 4"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
@@ -9446,9 +9524,9 @@
         "K.OA.A.1"
        ],
        "prompt": "Finish the facts.",
-       "form_prompt": "Finish the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Finish the facts. (a) ___ = 3 + 6 (b) ___ = 9 − 3 Type the answers in order, with a ; between them.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
        "answer": "9; 6",
        "accept": [

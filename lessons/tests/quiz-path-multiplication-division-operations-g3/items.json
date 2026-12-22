@@ -156,7 +156,7 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle all the multiples of 3.",
-       "form_prompt": "Circle all the multiples of 3.",
+       "form_prompt": "Choose all the multiples of 3.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -166,9 +166,11 @@
         "20",
         "18"
        ],
-       "answer": "9, 15 and 18",
+       "answer": "9; 15; 18",
        "accept": [
-        "9, 15 and 18"
+        "9",
+        "15",
+        "18"
        ],
        "paper_answer": "9, 15 and 18",
        "answer_full": "9, 15 and 18",
@@ -196,7 +198,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-multiplication-division-operations-g3-w01-3",
@@ -1232,18 +1235,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 4 = ?",
+       "answer": "3; 4; 12; 12",
        "accept": [
-        "3 × 4 = ?"
+        "3; 4; 12; 12",
+        "4; 3; 12; 12",
+        "3; 4; ?; 12",
+        "4; 3; ?; 12",
+        "3, 4, 12, 12",
+        "4, 3, 12, 12",
+        "3, 4, ?, 12",
+        "4, 3, ?, 12"
        ],
-       "paper_answer": "3 × 4 = ?",
-       "answer_full": "3 × 4 = ? · ? = 12 chairs",
+       "paper_answer": "Bar: 3 equal parts, 4 in each part. 3 × 4 = 12. There are 12 chairs.",
+       "answer_full": "Bar: 3 equal parts, 4 in each part. 3 × 4 = 12. There are 12 chairs.",
        "points": 1,
        "help": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
        "read_aloud": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1284,18 +1294,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 7 = ?",
+       "answer": "6; 7; 42; 42",
        "accept": [
-        "6 × 7 = ?"
+        "6; 7; 42; 42",
+        "7; 6; 42; 42",
+        "6; 7; ?; 42",
+        "7; 6; ?; 42",
+        "6, 7, 42, 42",
+        "7, 6, 42, 42",
+        "6, 7, ?, 42",
+        "7, 6, ?, 42"
        ],
-       "paper_answer": "6 × 7 = ?",
-       "answer_full": "6 × 7 = ? · ? = 42 chairs",
+       "paper_answer": "Bar: 6 equal parts, 7 in each part. 6 × 7 = 42. There are 42 chairs.",
+       "answer_full": "Bar: 6 equal parts, 7 in each part. 6 × 7 = 42. There are 42 chairs.",
        "points": 1,
        "help": "A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?",
        "read_aloud": "A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1339,7 +1356,9 @@
        "answer": "3; 4",
        "accept": [
         "3; 4",
-        "3, 4"
+        "4; 3",
+        "3, 4",
+        "4, 3"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12 (or 4 × 3)",

@@ -224,13 +224,15 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Count on: 10, 11, 12. Say what comes next.",
-       "form_prompt": "Count on: 10, 11, 12. Say what comes next.",
+       "form_prompt": "Count on: 10, 11, 12. What comes next? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "13: 10, 11, 12, 13",
+       "answer": "13",
        "accept": [
-        "13: 10, 11, 12, 13"
+        "13",
+        "thirteen",
+        "10, 11, 12, 13"
        ],
        "paper_answer": "13: 10, 11, 12, 13",
        "answer_full": "13: 10, 11, 12, 13",
@@ -302,18 +304,17 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Find the missing tower. Say: “___ comes after ___.”",
-       "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “(a) ___ comes after (b) ___.” Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "answer": "13; 12",
        "accept": [
-        "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-        "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
-        "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+        "13; 12",
+        "13, 12"
        ],
-       "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-       "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "paper_answer": "13: “13 comes after 12.”",
+       "answer_full": "13: “13 comes after 12.”",
        "points": 1,
        "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -381,13 +382,14 @@
        "review": false,
        "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle what comes next.",
-       "form_prompt": "Circle what comes next. How many do you circle? Type the number.",
+       "form_prompt": "Circle what comes next. 17, 18, 19, (a) ___ Circle 20 or 10. 27, 28, 29, (b) ___ Circle 20 or 30. Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "20",
+       "answer": "20; 30",
        "accept": [
-        "20"
+        "20; 30",
+        "20, 30"
        ],
        "paper_answer": "20",
        "answer_full": "20 (after 19), then 30 (after 29)",
@@ -468,13 +470,14 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Circle the number that comes after 11.",
-       "form_prompt": "Circle the number that comes after 11. How many do you circle? Type the number.",
+       "form_prompt": "Which number comes after 11? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "12",
        "accept": [
-        "12"
+        "12",
+        "twelve"
        ],
        "paper_answer": "12",
        "answer_full": "12",
@@ -623,13 +626,14 @@
        "review": false,
        "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle the number that comes after 39.",
-       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes after 39. Type the number that you circle.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "40",
        "accept": [
-        "40"
+        "40",
+        "forty"
        ],
        "paper_answer": "40",
        "answer_full": "40",
@@ -856,13 +860,15 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Count on: 10, 11, 12. Say what comes next.",
-       "form_prompt": "Count on: 10, 11, 12. Say what comes next.",
+       "form_prompt": "Count on: 10, 11, 12. What comes next? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "13: 10, 11, 12, 13",
+       "answer": "13",
        "accept": [
-        "13: 10, 11, 12, 13"
+        "13",
+        "thirteen",
+        "10, 11, 12, 13"
        ],
        "paper_answer": "13: 10, 11, 12, 13",
        "answer_full": "13: 10, 11, 12, 13",
@@ -934,18 +940,17 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Find the missing tower. Say: “___ comes after ___.”",
-       "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “(a) ___ comes after (b) ___.” Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "answer": "13; 12",
        "accept": [
-        "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-        "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
-        "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+        "13; 12",
+        "13, 12"
        ],
-       "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-       "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "paper_answer": "13: “13 comes after 12.”",
+       "answer_full": "13: “13 comes after 12.”",
        "points": 1,
        "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1013,13 +1018,14 @@
        "review": false,
        "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle what comes next.",
-       "form_prompt": "Circle what comes next. How many do you circle? Type the number.",
+       "form_prompt": "Circle what comes next. 17, 18, 19, (a) ___ Circle 20 or 10. 27, 28, 29, (b) ___ Circle 20 or 30. Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "20",
+       "answer": "20; 30",
        "accept": [
-        "20"
+        "20; 30",
+        "20, 30"
        ],
        "paper_answer": "20",
        "answer_full": "20 (after 19), then 30 (after 29)",
@@ -1100,13 +1106,14 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Circle the number that comes after 11.",
-       "form_prompt": "Circle the number that comes after 11. How many do you circle? Type the number.",
+       "form_prompt": "Which number comes after 11? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "12",
        "accept": [
-        "12"
+        "12",
+        "twelve"
        ],
        "paper_answer": "12",
        "answer_full": "12",
@@ -1255,13 +1262,14 @@
        "review": false,
        "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle the number that comes after 39.",
-       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes after 39. Type the number that you circle.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "40",
        "accept": [
-        "40"
+        "40",
+        "forty"
        ],
        "paper_answer": "40",
        "answer_full": "40",
@@ -1488,13 +1496,15 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Count on: 10, 11, 12. Say what comes next.",
-       "form_prompt": "Count on: 10, 11, 12. Say what comes next.",
+       "form_prompt": "Count on: 10, 11, 12. What comes next? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "13: 10, 11, 12, 13",
+       "answer": "13",
        "accept": [
-        "13: 10, 11, 12, 13"
+        "13",
+        "thirteen",
+        "10, 11, 12, 13"
        ],
        "paper_answer": "13: 10, 11, 12, 13",
        "answer_full": "13: 10, 11, 12, 13",
@@ -1566,18 +1576,17 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Find the missing tower. Say: “___ comes after ___.”",
-       "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “(a) ___ comes after (b) ___.” Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "answer": "13; 12",
        "accept": [
-        "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-        "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
-        "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+        "13; 12",
+        "13, 12"
        ],
-       "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
-       "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "paper_answer": "13: “13 comes after 12.”",
+       "answer_full": "13: “13 comes after 12.”",
        "points": 1,
        "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1645,13 +1654,14 @@
        "review": false,
        "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle what comes next.",
-       "form_prompt": "Circle what comes next. How many do you circle? Type the number.",
+       "form_prompt": "Circle what comes next. 17, 18, 19, (a) ___ Circle 20 or 10. 27, 28, 29, (b) ___ Circle 20 or 30. Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "20",
+       "answer": "20; 30",
        "accept": [
-        "20"
+        "20; 30",
+        "20, 30"
        ],
        "paper_answer": "20",
        "answer_full": "20 (after 19), then 30 (after 29)",
@@ -1732,13 +1742,14 @@
        "review": false,
        "ccss_label": "K.CC.A.2 · K.CC.B.4",
        "prompt": "Circle the number that comes after 11.",
-       "form_prompt": "Circle the number that comes after 11. How many do you circle? Type the number.",
+       "form_prompt": "Which number comes after 11? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "12",
        "accept": [
-        "12"
+        "12",
+        "twelve"
        ],
        "paper_answer": "12",
        "answer_full": "12",
@@ -1887,13 +1898,14 @@
        "review": false,
        "ccss_label": "K.CC.A.1 · K.CC.A.2",
        "prompt": "Circle the number that comes after 39.",
-       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes after 39. Type the number that you circle.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "40",
        "accept": [
-        "40"
+        "40",
+        "forty"
        ],
        "paper_answer": "40",
        "answer_full": "40",

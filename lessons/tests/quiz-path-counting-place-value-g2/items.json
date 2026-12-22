@@ -148,10 +148,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 lines, 0 dots. 5; 0",
+       "answer": "5; 0",
        "accept": [
-        "5 lines, 0 dots. 5; 0",
-        "5 lines, 0 dots. 5, 0"
+        "5; 0",
+        "5, 0"
        ],
        "paper_answer": "5 lines, 0 dots",
        "answer_full": "5 lines, 0 dots. 5 tens and 0 ones.",
@@ -160,7 +160,7 @@
        "read_aloud": "Draw 50 with lines and dots. How many tens and how many ones?",
        "model_boxes": false,
        "answer_line": "___ tens and ___ ones",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -524,14 +524,14 @@
        "prompt": "Draw base 10 to show 307.",
        "form_prompt": "Draw base 10 to show 307. ___ tens",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 hundreds, 0",
+       "answer": "0",
        "accept": [
-        "3 hundreds, 0"
+        "0"
        ],
        "paper_answer": "3 hundreds, 0 tens, 7 ones",
-       "answer_full": "3 hundreds, 0 tens, 7 ones (0 tens)",
+       "answer_full": "3 hundreds, 0 tens, 7 ones",
        "points": 1,
        "help": "Draw base 10 to show 307. How many tens?",
        "read_aloud": "Draw base 10 to show 307. How many tens?",
@@ -618,14 +618,24 @@
         "2.NBT.A.3"
        ],
        "prompt": "1. Write 359 in expanded form. 2. Write it in words.",
-       "form_prompt": "1. Write 359 in expanded form. 2. Write it in words. (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "1. Write 359 in expanded form. (a) ___ + (b) ___ + (c) ___ 2. Write 359 in words. (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "300; 50; 9",
+       "answer": "300; 50; 9; three hundred fifty-nine",
        "accept": [
-        "300; 50; 9",
-        "300, 50, 9"
+        "300; 50; 9; three hundred fifty-nine",
+        "300; 50; 9; three hundred fifty nine",
+        "300; 50; 9; three hundred and fifty-nine",
+        "300; 50; 9; three hundred and fifty nine",
+        "300; 50; 9; Three hundred fifty-nine",
+        "300; 50; 9; Three hundred fifty nine",
+        "300, 50, 9, three hundred fifty-nine",
+        "300, 50, 9, three hundred fifty nine",
+        "300, 50, 9, three hundred and fifty-nine",
+        "300, 50, 9, three hundred and fifty nine",
+        "300, 50, 9, Three hundred fifty-nine",
+        "300, 50, 9, Three hundred fifty nine"
        ],
        "paper_answer": "300 + 50 + 9",
        "answer_full": "300 + 50 + 9 · three hundred fifty-nine",
@@ -634,7 +644,7 @@
        "read_aloud": "1. Write 359 in expanded form. 2. Write it in words. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -873,13 +883,16 @@
         "2.NBT.A.1"
        ],
        "prompt": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No.",
-       "form_prompt": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No. Yes No The number is ___ .",
+       "form_prompt": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? (a) ___ Type Yes or No. The number is (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "326",
+       "answer": "No; 326",
        "accept": [
-        "326"
+        "No; 326",
+        "no; 326",
+        "No, 326",
+        "no, 326"
        ],
        "paper_answer": "No",
        "answer_full": "No. The number is 326",
@@ -1321,10 +1334,13 @@
         "2.NBT.A.1"
        ],
        "prompt": "Circle the closer number.",
-       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form_prompt": "Circle the closer number. Is the arrow closer to 400 or 500?",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "400",
+        "500"
+       ],
        "answer": "400",
        "accept": [
         "400"
@@ -1374,10 +1390,13 @@
         "2.NBT.A.1"
        ],
        "prompt": "Circle the closer number.",
-       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form_prompt": "Circle the closer number. Is the arrow closer to 200 or 300?",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "200",
+        "300"
+       ],
        "answer": "200",
        "accept": [
         "200"
@@ -1427,14 +1446,13 @@
         "2.NBT.A.1"
        ],
        "prompt": "Estimate where 250 belongs. Draw an arrow.",
-       "form_prompt": "Estimate where 250 belongs. Draw an arrow.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Estimate where 250 belongs. Draw an arrow. 250 is more / less than halfway. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Less than halfway: halfway between 0 and 500",
+       "answer": "1",
        "accept": [
-        "Less than halfway: halfway between 0 and 500",
-        "less than halfway: halfway between 0 and 500"
+        "1"
        ],
        "paper_answer": "Less than halfway: halfway between 0 and 500",
        "answer_full": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",

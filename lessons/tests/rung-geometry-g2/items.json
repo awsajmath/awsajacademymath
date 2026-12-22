@@ -191,9 +191,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
-        "hexagon, 6"
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon; six",
+        "hexagon, 6",
+        "Hexagon, 6",
+        "hexagon, six"
        ],
        "paper_answer": "hexagon, 6",
        "answer_full": "hexagon, 6",
@@ -482,10 +487,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A square, B pentagon, C hexagon",
+       "answer": "square; pentagon; hexagon",
        "accept": [
-        "A square, B pentagon, C hexagon",
-        "a square, b pentagon, c hexagon"
+        "square; pentagon; hexagon",
+        "Square; Pentagon; Hexagon",
+        "square, pentagon, hexagon",
+        "Square, Pentagon, Hexagon"
        ],
        "paper_answer": "A square, B pentagon, C hexagon",
        "answer_full": "A square, B pentagon, C hexagon",
@@ -607,13 +614,13 @@
        "review": false,
        "ccss_label": "2.G.A.1",
        "prompt": "Draw the last side. Make a triangle.",
-       "form_prompt": "Draw the last side. Make a triangle. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw the last side. Make a triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "Join the top vertex to the bottom left vertex",
        "answer_full": "Join the top vertex to the bottom left vertex.",
@@ -782,16 +789,17 @@
        "review": false,
        "ccss_label": "2.G.A.1",
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Complete the table. Rectangular prism: (a) ___ faces, (b) ___ edges, (c) ___ vertices. Square pyramid: (d) ___ faces, (e) ___ edges, (f) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "6; 12; 8; 5; 8; 5",
        "accept": [
-        "1"
+        "6; 12; 8; 5; 8; 5",
+        "6, 12, 8, 5, 8, 5"
        ],
-       "paper_answer": "Rectangular prism 6, 12, 8",
-       "answer_full": "Rectangular prism 6, 12, 8. Pyramid 5, 8, 5.",
+       "paper_answer": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
+       "answer_full": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",

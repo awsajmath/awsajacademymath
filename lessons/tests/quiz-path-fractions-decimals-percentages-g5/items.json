@@ -269,11 +269,10 @@
         "c) 4.300",
         "d) 43"
        ],
-       "answer": "a) and c)",
+       "answer": "a) 4.30; c) 4.300",
        "accept": [
-        "a) and c)",
-        "a",
-        "and c)"
+        "a) 4.30",
+        "c) 4.300"
        ],
        "paper_answer": "a) and c)",
        "answer_full": "a) and c).",
@@ -301,7 +300,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-fractions-decimals-percentages-g5-w01-5",
@@ -316,11 +316,12 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "800 is 1/10 of 80.",
-        "800 is 10 times 80."
+        "800 is 1/10 of 80",
+        "800 is 10 times 80"
        ],
-       "answer": "10 times 80",
+       "answer": "800 is 10 times 80",
        "accept": [
+        "800 is 10 times 80",
         "10 times 80"
        ],
        "paper_answer": "10 times 80",
@@ -1326,12 +1327,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Simplify 9/12.",
-       "form_prompt": "Simplify 9/12.",
+       "form_prompt": "Simplify 9/12. 9/12 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "÷ 3: 9/12 = 3/4",
+       "answer": "3/4",
        "accept": [
+        "3/4",
+        "9/12 = 3/4",
         "÷ 3: 9/12 = 3/4"
        ],
        "paper_answer": "÷ 3: 9/12 = 3/4",
@@ -1474,13 +1477,20 @@
         "4.NF.A.1"
        ],
        "prompt": "Write the point two ways.",
-       "form_prompt": "Write the point two ways.",
+       "form_prompt": "Write the point two ways. Line A: 0, 1/4, (a) ___ , 3/4, 1. Line B, same point: 0, (b) ___ , 1. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/4 = 1/2",
+       "answer": "2/4; 1/2",
        "accept": [
-        "2/4 = 1/2"
+        "2/4; 1/2",
+        "2/4, 1/2",
+        "1/2; 2/4",
+        "1/2, 2/4",
+        "2/4 and 1/2",
+        "1/2 and 2/4",
+        "2/4 = 1/2",
+        "1/2 = 2/4"
        ],
        "paper_answer": "2/4 = 1/2",
        "answer_full": "2/4 = 1/2",
@@ -1668,16 +1678,21 @@
         "4.NF.A.2"
        ],
        "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. 2/3, 5/9, 7/9 Type the 3 fractions in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/9, 5/9, 7/9: 5/9, 2/3, 7/9",
+       "answer": "5/9; 2/3; 7/9",
        "accept": [
-        "6/9, 5/9, 7/9: 5/9, 2/3, 7/9"
+        "5/9; 2/3; 7/9",
+        "5/9, 2/3, 7/9",
+        "5/9; 6/9; 7/9",
+        "5/9, 6/9, 7/9",
+        "5/9 < 2/3 < 7/9",
+        "5/9 < 6/9 < 7/9"
        ],
-       "paper_answer": "6/9, 5/9, 7/9: 5/9, 2/3, 7/9",
-       "answer_full": "6/9, 5/9, 7/9: 5/9, 2/3, 7/9",
+       "paper_answer": "2/3 = 6/9. Order: 5/9, 2/3, 7/9",
+       "answer_full": "2/3 = 6/9. Order: 5/9, 2/3, 7/9",
        "points": 1,
        "help": "Order from smallest to greatest.",
        "read_aloud": "Order from smallest to greatest.",
@@ -1716,12 +1731,13 @@
         "5.NF.A.1"
        ],
        "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -1764,12 +1780,15 @@
         "5.NF.A.1"
        ],
        "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "1/2",
        "accept": [
+        "1/2",
+        "5/10",
+        "5/10 = 1/2",
         "9/10 − 4/10 = 5/10 = 1/2"
        ],
        "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
@@ -2082,7 +2101,7 @@
         "5.NF.B.5.A"
        ],
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
-       "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
+       "form_prompt": "Compare. Do not multiply. Circle >, < or =. 7/2 × 20 ○ 20",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -2136,7 +2155,7 @@
         "5.NF.B.5.A"
        ],
        "prompt": "Compare. Circle >, < or =.",
-       "form_prompt": "Compare. Circle >, < or =.",
+       "form_prompt": "Compare. Circle >, < or =. 1/2 × 7 ○ 7",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -2375,12 +2394,13 @@
         "5.NF.B.4"
        ],
        "prompt": "Find the product. Write it in simplest form.",
-       "form_prompt": "Find the product. Write it in simplest form.",
+       "form_prompt": "Find the product. Write it in simplest form. 3/8 × 2/5 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6/40 = 3/20",
+       "answer": "3/20",
        "accept": [
+        "3/20",
         "6/40 = 3/20"
        ],
        "paper_answer": "6/40 = 3/20",
@@ -2473,10 +2493,11 @@
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 1/2 × 1/4 = ___ square units",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1/8 square units",
+       "answer": "1/8",
        "accept": [
+        "1/8",
         "1/8 square units"
        ],
        "paper_answer": "1/8 square units",
@@ -2521,10 +2542,11 @@
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 1/3 = ___ square units",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "2/9 square units",
+       "answer": "2/9",
        "accept": [
+        "2/9",
         "2/9 square units"
        ],
        "paper_answer": "2/9 square units",
@@ -2691,13 +2713,15 @@
         "5.NF.B.7"
        ],
        "prompt": "Split every part. Find the answers.",
-       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1/27",
+       "answer": "1/10; 1/27",
        "accept": [
-        "1/27"
+        "1/10; 1/27",
+        "1/10, 1/27",
+        "1/10 and 1/27"
        ],
        "paper_answer": "1/27",
        "answer_full": "1/10. 1/27.",
@@ -2839,7 +2863,7 @@
         "5.NF.B.4"
        ],
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3/5 of 200 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2884,7 +2908,7 @@
         "5.NF.B.4"
        ],
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 2/5 of 45 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -3099,13 +3123,18 @@
         "4.NF.C.6"
        ],
        "prompt": "Write each decimal as a fraction.",
-       "form_prompt": "Write each decimal as a fraction. 0.9 = (a) ___ / 0.09 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each decimal as a fraction. 0.9 = (a) ___ 0.09 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9/10",
+       "answer": "9/10; 9/100",
        "accept": [
-        "9/10"
+        "9/10; 9/100",
+        "9/10, 9/100",
+        "90/100; 9/100",
+        "90/100, 9/100",
+        "9/10 and 9/100",
+        "90/100 and 9/100"
        ],
        "paper_answer": "9/10",
        "answer_full": "9/10. 9/100.",
@@ -3114,7 +3143,7 @@
        "read_aloud": "Write each decimal as a fraction. What number is missing in 0.9 equals box /? What number is missing in 0.09 equals box /?",
        "model_boxes": false,
        "answer_line": "0.9 = ___ / 0.09 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -3148,13 +3177,20 @@
         "4.NF.C.6"
        ],
        "prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.",
-       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. Fraction: (a) ___ Decimal: (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "33/100 = 0.33",
+       "answer": "33/100; 0.33",
        "accept": [
-        "33/100 = 0.33"
+        "33/100; 0.33",
+        "33/100, 0.33",
+        "33/100; .33",
+        "33/100, .33",
+        "33/100 and 0.33",
+        "33/100 and .33",
+        "33/100 = 0.33",
+        "33/100 = .33"
        ],
        "paper_answer": "33/100 = 0.33",
        "answer_full": "33/100 = 0.33",

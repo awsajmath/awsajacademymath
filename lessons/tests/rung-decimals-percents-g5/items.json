@@ -1144,12 +1144,13 @@
        "review": false,
        "ccss_label": "5.NBT.A.2",
        "prompt": "Write the missing exponents.",
-       "form_prompt": "Write the missing exponents.",
+       "form_prompt": "Write the missing exponents. 2.5 × 10^(a) ___ = 2,500. 47 ÷ 10^(b) ___ = 0.47. 0.08 × 10^(c) ___ = 0.8. The small raised number is the exponent. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3, 2, 1",
+       "answer": "3; 2; 1",
        "accept": [
+        "3; 2; 1",
         "3, 2, 1"
        ],
        "paper_answer": "3, 2, 1",
@@ -1640,11 +1641,10 @@
         "c) 8.5",
         "d) 7.09"
        ],
-       "answer": "a) 7.5 and b) 8.49",
+       "answer": "a) 7.5; b) 8.49",
        "accept": [
-        "a) 7.5 and b) 8.49",
-        "a",
-        "7.5 and b) 8.49"
+        "a) 7.5",
+        "b) 8.49"
        ],
        "paper_answer": "a) 7.5 and b) 8.49",
        "answer_full": "a) 7.5 and b) 8.49",
@@ -1667,7 +1667,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g5-round-decimals"
+       "step": "g5-round-decimals",
+       "multi": true
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-postb-6",

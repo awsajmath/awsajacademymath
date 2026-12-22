@@ -421,7 +421,9 @@
        "answer": "5; 4; 20; 20",
        "accept": [
         "5; 4; 20; 20",
-        "5, 4, 20, 20"
+        "5, 4, 20, 20",
+        "4; 5; 20; 20",
+        "4, 5, 20, 20"
        ],
        "paper_answer": "20 square cm",
        "answer_full": "5 × 4 = 20. 20 square cm.",
@@ -466,7 +468,9 @@
        "answer": "10; 5; 50; 50",
        "accept": [
         "10; 5; 50; 50",
-        "10, 5, 50, 50"
+        "10, 5, 50, 50",
+        "5; 10; 50; 50",
+        "5, 10, 50, 50"
        ],
        "paper_answer": "50 square m",
        "answer_full": "10 × 5 = 50. 50 square m.",
@@ -503,8 +507,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -543,13 +547,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "6/8 − 2/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "6/8 − 2/8 = 4/8"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
        "answer_full": "6/8 − 2/8 = 4/8 inch",
@@ -1003,7 +1010,9 @@
        "answer": "6; 5; 30; 30",
        "accept": [
         "6; 5; 30; 30",
-        "6, 5, 30, 30"
+        "6, 5, 30, 30",
+        "5; 6; 30; 30",
+        "5, 6, 30, 30"
        ],
        "paper_answer": "30 square cm",
        "answer_full": "6 × 5 = 30. 30 square cm.",
@@ -1048,7 +1057,9 @@
        "answer": "10; 2; 20; 20",
        "accept": [
         "10; 2; 20; 20",
-        "10, 2, 20, 20"
+        "10, 2, 20, 20",
+        "2; 10; 20; 20",
+        "2, 10, 20, 20"
        ],
        "paper_answer": "20 square m",
        "answer_full": "10 × 2 = 20. 20 square m.",
@@ -1125,8 +1136,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1411,9 +1422,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "7.50",
        "accept": [
-        "7"
+        "7.50",
+        "7.5"
        ],
        "paper_answer": "QR 7.50",
        "answer_full": "QR 7.50",
@@ -1453,7 +1465,10 @@
        "choices": [],
        "answer": "6/4",
        "accept": [
-        "6/4"
+        "6/4",
+        "3/2",
+        "1 1/2",
+        "1 2/4"
        ],
        "paper_answer": "6/4",
        "answer_full": "6/4",
@@ -1583,7 +1598,9 @@
        "answer": "8; 5; 40; 40",
        "accept": [
         "8; 5; 40; 40",
-        "8, 5, 40, 40"
+        "8, 5, 40, 40",
+        "5; 8; 40; 40",
+        "5, 8, 40, 40"
        ],
        "paper_answer": "40 square cm",
        "answer_full": "8 × 5 = 40. 40 square cm.",
@@ -1628,7 +1645,9 @@
        "answer": "10; 4; 40; 40",
        "accept": [
         "10; 4; 40; 40",
-        "10, 4, 40, 40"
+        "10, 4, 40, 40",
+        "4; 10; 40; 40",
+        "4, 10, 40, 40"
        ],
        "paper_answer": "40 square m",
        "answer_full": "10 × 4 = 40. 40 square m.",
@@ -1665,13 +1684,16 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inch",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "7/8 − 3/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
-        "7/8 − 3/8 = 4/8 inch"
+        "4/8",
+        "1/2",
+        "2/4",
+        "7/8 − 3/8 = 4/8"
        ],
        "paper_answer": "7/8 − 3/8 = 4/8 inch",
        "answer_full": "7/8 − 3/8 = 4/8 inch",
@@ -1705,8 +1727,8 @@
        "review": false,
        "ccss_label": "4.MD.B.4",
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",

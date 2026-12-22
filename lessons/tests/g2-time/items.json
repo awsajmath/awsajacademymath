@@ -364,17 +364,16 @@
        "review": false,
        "ccss_label": "2.MD.C.7",
        "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? (a) ___ Type Yes or No. 327 seconds = (b) ___ minutes and (c) ___ seconds. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No: 5 minutes and 27 seconds",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 5; 27",
        "accept": [
-        "No: 5 minutes and 27 seconds",
-        "no: 5 minutes and 27 seconds"
+        "No; 5; 27",
+        "no; 5; 27",
+        "No, 5, 27",
+        "no, 5, 27"
        ],
        "paper_answer": "No: 5 minutes and 27 seconds",
        "answer_full": "No: 5 minutes and 27 seconds",
@@ -996,17 +995,16 @@
        "review": false,
        "ccss_label": "2.MD.C.7",
        "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? (a) ___ Type Yes or No. 327 seconds = (b) ___ minutes and (c) ___ seconds. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No: 5 minutes and 27 seconds",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 5; 27",
        "accept": [
-        "No: 5 minutes and 27 seconds",
-        "no: 5 minutes and 27 seconds"
+        "No; 5; 27",
+        "no; 5; 27",
+        "No, 5, 27",
+        "no, 5, 27"
        ],
        "paper_answer": "No: 5 minutes and 27 seconds",
        "answer_full": "No: 5 minutes and 27 seconds",
@@ -1503,17 +1501,16 @@
        "review": false,
        "ccss_label": "2.MD.C.7",
        "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+       "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? (a) ___ Type Yes or No. 327 seconds = (b) ___ minutes and (c) ___ seconds. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No: 5 minutes and 27 seconds",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 5; 27",
        "accept": [
-        "No: 5 minutes and 27 seconds",
-        "no: 5 minutes and 27 seconds"
+        "No; 5; 27",
+        "no; 5; 27",
+        "No, 5, 27",
+        "no, 5, 27"
        ],
        "paper_answer": "No: 5 minutes and 27 seconds",
        "answer_full": "No: 5 minutes and 27 seconds",
@@ -1825,16 +1822,21 @@
     "review": false,
     "ccss_label": "K.G.B.6",
     "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-    "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "the 2 triangles",
+    "answer": "B",
     "accept": [
-     "the 2 triangles"
+     "B",
+     "b",
+     "the 2 triangles",
+     "2 triangles",
+     "triangles",
+     "two triangles"
     ],
-    "paper_answer": "the 2 triangles",
-    "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+    "paper_answer": "B, the 2 triangles",
+    "answer_full": "B, the 2 triangles",
     "points": 1,
     "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1915,8 +1917,12 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "half past 7; 7:30",
+    "answer": "7; 7; 30",
     "accept": [
+     "7; 7; 30",
+     "7, 7, 30",
+     "7; 7:30",
+     "7, 7:30",
      "half past 7; 7:30",
      "half past 7, 7:30"
     ],
@@ -1927,7 +1933,7 @@
     "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "It is half past ___ . ___ : ___",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-time/img/G2_MD_4-part1-G1-1.png",
     "source_lesson": {

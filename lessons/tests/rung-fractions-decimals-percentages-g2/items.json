@@ -259,13 +259,13 @@
        "review": true,
        "ccss_label": "Review · 1.G.A.3",
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -419,14 +419,13 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.3",
-       "prompt": "All 3 parts are shaded. Complete.",
-       "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
        "paper_answer": "3 thirds = 1 whole",
        "answer_full": "3 thirds = 1 whole",
@@ -979,9 +978,11 @@
         "3 quarters",
         "4 quarters"
        ],
-       "answer": "3 thirds, 2 halves and 4 quarters",
+       "answer": "3 thirds; 2 halves; 4 quarters",
        "accept": [
-        "3 thirds, 2 halves and 4 quarters"
+        "3 thirds",
+        "2 halves",
+        "4 quarters"
        ],
        "paper_answer": "3 thirds, 2 halves and 4 quarters",
        "answer_full": "3 thirds, 2 halves and 4 quarters",
@@ -1004,7 +1005,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g2-understand-the-whole"
+       "step": "g2-understand-the-whole",
+       "multi": true
       }
      ]
     }
