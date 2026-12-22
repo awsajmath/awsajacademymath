@@ -1,5 +1,5 @@
 {
- "about": "Strand placement test (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "about": "Strand assessment (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
  "strand": "Operations and Algebra",
  "slug": "operations-algebra",
  "pass_mark": 2,
@@ -685,10 +685,10 @@
        "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "2; 0. 20; 14",
+       "answer": "20; 20; 14",
        "accept": [
-        "2; 0. 20; 14",
-        "2, 0. 20, 14"
+        "20; 20; 14",
+        "20, 20, 14"
        ],
        "paper_answer": "14 oranges",
        "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
@@ -1421,10 +1421,10 @@
        "help": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "2; 8. 28; 7",
+       "answer": "28; 28; 7",
        "accept": [
-        "2; 8. 28; 7",
-        "2, 8. 28, 7"
+        "28; 28; 7",
+        "28, 28, 7"
        ],
        "paper_answer": "7 teams",
        "read_aloud": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",

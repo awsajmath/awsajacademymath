@@ -733,6 +733,8 @@
     else { const su = setupFor(key); if (su) { cfg = norm(su); src = 'row'; } }
     // a fraction tool on a problem with no set-up for it: the problem's own fractions (FJ, Tim 14 Dec)
     if (!cfg && def.fromFJ) { try { const J = FJ.parse(); const c = J && def.fromFJ(J); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'fj'; } } catch (e) { } }
+    // a tool that reads the problem on screen by itself (Rounding): it says what it would load, or null
+    if (!cfg && def.fromScreen) { try { const c = def.fromScreen(); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'screen'; } } catch (e) { } }
     if (!cfg) return null;
     const steps = t && Array.isArray(t.steps) ? t.steps : null;
     ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });

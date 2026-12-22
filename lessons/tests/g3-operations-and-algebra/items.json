@@ -410,10 +410,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 0. 20; 14",
+       "answer": "20; 20; 14",
        "accept": [
-        "2; 0. 20; 14",
-        "2, 0. 20, 14"
+        "20; 20; 14",
+        "20, 20, 14"
        ],
        "paper_answer": "14 oranges",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -449,10 +449,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 8. 28; 7",
+       "answer": "28; 28; 7",
        "accept": [
-        "2; 8. 28; 7",
-        "2, 8. 28, 7"
+        "28; 28; 7",
+        "28, 28, 7"
        ],
        "paper_answer": "7 teams",
        "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
@@ -1189,10 +1189,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 0. 20; 14",
+       "answer": "20; 20; 14",
        "accept": [
-        "2; 0. 20; 14",
-        "2, 0. 20, 14"
+        "20; 20; 14",
+        "20, 20, 14"
        ],
        "paper_answer": "14 oranges",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -1228,10 +1228,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 8. 28; 7",
+       "answer": "28; 28; 7",
        "accept": [
-        "2; 8. 28; 7",
-        "2, 8. 28, 7"
+        "28; 28; 7",
+        "28, 28, 7"
        ],
        "paper_answer": "7 teams",
        "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",

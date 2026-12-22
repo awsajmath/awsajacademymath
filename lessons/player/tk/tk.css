@@ -559,7 +559,7 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wy-mode button { flex: none; white-space: nowrap; box-shadow: none; display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 6px 18px; border: 0; border-radius: 26px; background: none;
   font: 700 calc(18px * var(--z, 1)) var(--ui); color: var(--muted); cursor: pointer; }
 .wy-mode button .ic { width: 18px; height: 18px; }
-.wy-mode button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
+.wy-mode button[aria-pressed="true"], .wyt .wy-mrow .wy-mode button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
 .wy-mi { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--line); background: var(--win); color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 .wy-mi .ic { width: 22px; height: 22px; }
 /* the sister tool's button (Base-ten blocks <-> Place value chart, Tim 21 Dec): one small pill in the switch row; with no
