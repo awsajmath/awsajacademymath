@@ -39,8 +39,11 @@
   const diffTxt = (s, d) => (d >= 0 ? '+' : '−') + fmtV(s, Math.abs(d)).replace('−', '');
   const ansTxt = (s, j) => j.t === '?' ? (j.ans != null ? String(j.ans) : diffTxt(s, j.b - j.a)) : (j.t || diffTxt(s, j.b - j.a));
 
+  const tw = (t, fs) => [...String(t)].reduce((n, c) => n + (/[.,\s]/.test(c) ? .34 : .66), 0) * fs; // how wide a text is
   function geom(s, W = W0, ak = 1) {
-    const a = s.a, z = s.z, st = stepOf(s), frac = !!s.D, open = !!s.open;
+    const a = s.a, st = stepOf(s), frac = !!s.D, open = !!s.open;
+    // an end between two ticks (0 to 55 by tens): the line goes on to the next tick
+    const z = open ? s.z : Math.max(s.z, +(a + Math.min(400, Math.round((s.z - a) / st)) * st).toFixed(9));
     const n = clamp(Math.round((z - a) / st), 1, 400);
     const N0 = frac ? Math.round(a * s.D) : 0, aligned = !frac && Math.abs(a / st - Math.round(a / st)) < 1e-6;
     const gIdx = i => frac ? N0 + i : aligned ? Math.round(a / st) + i : i;
@@ -48,7 +51,7 @@
     const fs = open ? 30 : n <= 10 ? 34 : n <= 16 ? 30 : n <= 24 ? 26 : n <= 40 ? 22 : 20;
     const f2 = Math.round(fs * 0.78), LH = frac ? 2 * f2 + 14 : fs + 10;
     const inR = v => v >= a - 1e-9 && v <= z + 1e-9;
-    const labW = v => { if (!frac) return fmtV(s, v).length * fs * 0.58; const N = Math.round(v * s.D), A = Math.abs(N), w = Math.floor(A / s.D), r = A % s.D;
+    const labW = v => { if (!frac) return tw(fmtV(s, v), fs); const N = Math.round(v * s.D), A = Math.abs(N), w = Math.floor(A / s.D), r = A % s.D;
       if (!r) return String(w).length * fs * 0.7; return (w ? String(w).length * fs * 0.6 + 5 : 0) + Math.max(String(r).length, String(s.D).length) * f2 * 0.62 + 10; };
     let pts;
     if (open) {
@@ -80,17 +83,17 @@
     arcs.forEach(r => { r.h = Math.max(r.h, Math.min(mh0, Math.abs(r.xb - r.xa) * 0.9)); });
     // the room over the line is for every jump the model has (shown or not): revealing one draws it in place, the line never moves
     // the numbers over plain marks: one that would sit on the one before goes a row higher
-    const mr = {}; let mrows = 0; if (!halfOn(s)) { const ends = [-1e9, -1e9, -1e9]; s.marks.map((m, i) => ({ m, i, x: X(m.v) })).filter(o => !o.m.q && inR(o.m.v)).sort((p, q) => p.x - q.x).forEach(o => { const w = (o.m.t || fmtV(s, o.m.v)).length * fs * 0.6 + 12; let r = ends.findIndex(e => o.x - w / 2 > e); if (r < 0) r = 2; ends[r] = o.x + w / 2; mr[o.i] = r; mrows = Math.max(mrows, r + 1); }); }
+    const mr = {}; let mrows = 0; if (!halfOn(s)) { const ends = [-1e9, -1e9, -1e9]; s.marks.map((m, i) => ({ m, i, x: X(m.v) })).filter(o => !o.m.q && inR(o.m.v)).sort((p, q) => p.x - q.x).forEach(o => { const w = tw(o.m.t || fmtV(s, o.m.v), fs) + 12; let r = ends.findIndex(e => o.x - w / 2 > e); if (r < 0) r = 2; ends[r] = o.x + w / 2; mr[o.i] = r; mrows = Math.max(mrows, r + 1); }); }
     const jfs = Math.max(30, fs), top0 = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40, top = arcs.length ? top0 : Math.max(top0, mrows ? 12 + mrows * (fs + 6) : 0);
     const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 14 + (halfOn(s) ? Math.round(fs * 0.8) + 16 : 0);
-    const G = { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W, mr };
+    const G = { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W, mr, z };
     layLabels(s, G); return G;
   }
   /* which numbers are written, and where (22 Dec): never one on top of another. First the "?" and the marks, then the
      numbers the steps use (s.ess, the jumps' ends), then the rest where there is room. A number the steps need that has no
      room goes to a second row under the line. p.on: written; p.dy: how far down. The same in every step (the line never moves) */
   function layLabels(s, G) {
-    G.pts.forEach(p => { p.on = true; p.dy = 0; }); if (halfOn(s)) return;
+    G.qw = 68; G.pts.forEach(p => { p.on = true; p.dy = 0; }); if (halfOn(s)) return;
     const E = {}, up = (k, n) => { E[k] = Math.max(E[k] || 0, n); }, few = s.jumps.length <= 5;
     s.jumps.forEach((j, i) => { up(key(j.a), few || !i ? 2 : 1); up(key(j.b), few || i === s.jumps.length - 1 ? 2 : 1); });
     (s.ess || []).forEach(v => up(key(v), 2)); (s.setVals || []).forEach(v => up(key(v), 1.5)); if (s.marker != null) up(key(s.marker), 2);
@@ -98,35 +101,39 @@
     Object.keys(s.flip || {}).forEach(k => { if (s.flip[k]) up(k, 2); });
     const qw = k => { const m = s.marks.find(x => x.q && key(x.v) === k), a = m && m.ans != null ? String(m.ans) : ''; return m ? Math.max(68, (a ? a.length * 18 : fmtV(s, m.v).length * 18) + 26) : 0; };
     const rows = [[], []], free = (r, a, b) => rows[r].every(q => b < q[0] || a > q[1]), base = q => s.lmode === 'none' || s.lmode === 'ends' && q.v !== s.a && q.v !== s.z || s.lmode === 'set' && !(s.setVals || []).some(x => Math.abs(x - q.v) < 1e-6);
-    G.pts.map(p => ({ p, pr: E[p.key] || (p.i === 0 || p.i === G.n ? .5 : 0) })).filter(o => o.pr >= 1 || (!base(o.p) && (G.open || G.thin(o.p)))).sort((a, b) => b.pr - a.pr || a.p.x - b.p.x).forEach(({ p, pr }) => {
-      const w = Math.max(p.w + (pr >= 2 ? 10 : 3), pr >= 3 ? qw(p.key) || 68 : 0) + 2, a = p.x - w / 2, b = p.x + w / 2, r = free(0, a, b) ? 0 : pr >= 1.5 && free(1, a, b) ? 1 : -1;
+    // hidden numbers close together: smaller "?" boxes, so every other one fits in a row
+    const need = G.pts.filter(p => (E[p.key] || 0) >= 2).sort((a, b) => a.x - b.x); G.qw = Math.max(44, Math.min(68, ...need.slice(2).map((p, i) => p.x - need[i].x - 4)));
+    G.pts.map(p => ({ p, pr: E[p.key] || (p.i === 0 || p.i === G.n ? .5 : 0) })).filter(o => o.pr >= 1 || (!base(o.p) && (G.open || s.lmode === 'ends' || s.lmode === 'set' || G.thin(o.p)))).sort((a, b) => b.pr - a.pr || a.p.x - b.p.x).forEach(({ p, pr }) => {
+      const w = Math.max(p.w + (pr >= 2 ? 8 : 3), pr >= 3 ? qw(p.key) || G.qw : 0) + 2, a = p.x - w / 2, b = p.x + w / 2, r = free(0, a, b) ? 0 : pr >= 1.5 && free(1, a, b) ? 1 : -1;
       if (r < 0) { p.on = false; return; } rows[r].push([a, b]); p.dy = r ? G.LH + 18 : 0; });
     if (rows[1].length) G.H += G.LH + 18;
     // the sizes over the jumps: the same size again is not written twice on top of itself, a different one goes higher
-    let last = null, lift = false; G.arcs.slice().sort((a, b) => a.xa + a.xb - b.xa - b.xb).forEach(r => { const t = r.j.t === '?' ? '?' : r.j.t || (r.j.user ? diffTxt(s, r.j.b - r.j.a) : ''); r.up = 0; r.noT = false; if (!t) return;
-      const w = Math.max(t === '?' ? 84 : 0, t.length * G.jfs * 0.6 + 10), x = (r.xa + r.xb) / 2, a = x - w / 2, b = x + w / 2;
-      if (last && a < last.b && Math.abs(last.h - r.h) < G.jfs) { if (t === last.t && G.arcs.length > 2) { r.noT = true; return; } if (!last.up) { r.up = G.jfs + 8; lift = true; } } last = { b, t, h: r.h, up: r.up }; });
-    if (lift) { const d = G.jfs + 8; G.lineY += d; G.y0 += d; G.H += d; }
+    const put = [], step = G.jfs + 8; let last = null, lift = 0; G.arcs.slice().sort((a, b) => a.xa + a.xb - b.xa - b.xb).forEach(r => { const t = r.j.t === '?' ? '?' : r.j.t || (r.j.user ? diffTxt(s, r.j.b - r.j.a) : ''); r.up = 0; r.noT = false; if (!t) return;
+      const w = Math.max(t === '?' ? 84 : 0, tw(t, G.jfs) + 10), x = (r.xa + r.xb) / 2, a = x - w / 2, b = x + w / 2, hit = u => put.some(q => a < q.b && b > q.a && Math.abs(q.h - r.h - u) < G.jfs);
+      if (last && a < last.b && Math.abs(last.h - r.h) < G.jfs && t === last.t && G.arcs.length > 2) { r.noT = true; return; }
+      while (r.up < 3 * step && hit(r.up)) r.up += step; if (r.up) lift = Math.max(lift, r.h + r.up); put.push({ a, b, h: r.h + r.up }); last = { b, t, h: r.h }; });
+    const d = Math.max(0, lift - Math.max(0, ...G.arcs.map(r => r.h)));
+    if (d) { G.lineY += d; G.y0 += d; G.H += d; }
   }
   // a number's label: plain, or stacked fraction (whole number bigger), in a text class
   function label(s, G, v, x, y, cls = 't-ink') {
     if (!G.frac) return `<text x="${x}" y="${y + G.fs * 0.9}" font-size="${G.fs}" style="font-size:${G.fs}px" text-anchor="middle" class="${cls}">${esc(fmtV(s, v))}</text>`;
     const D = s.D, N = Math.round(v * D), sg = N < 0 ? '−' : '', A = Math.abs(N), w = Math.floor(A / D), r = A % D, fs = G.fs, f2 = G.f2, LH = G.LH;
-    if (!r) { const F = Math.round(fs * 1.15); return `<text x="${x}" y="${y + LH / 2 + F * 0.35}" font-size="${F}" font-weight="700" text-anchor="middle" class="${cls}">${sg + w}</text>`; }
+    if (!r) { const F = Math.round(fs * 1.15); return `<text x="${x}" y="${y + LH / 2 + F * 0.35}" font-size="${F}" style="font-size:${F}px" font-weight="700" text-anchor="middle" class="${cls}">${sg + w}</text>`; }
     const wt = w ? sg + w : sg, ww = wt ? wt.length * fs * 0.6 + 5 : 0, fw = Math.max(String(r).length, String(D).length) * f2 * 0.62 + 10, x0 = x - (ww + fw) / 2, fx = x0 + ww + fw / 2;
-    return (wt ? `<text x="${x0}" y="${y + LH / 2 + fs * 0.35}" font-size="${fs}" font-weight="700" class="${cls}">${wt}</text>` : '') +
-      `<text x="${fx}" y="${y + f2 * 0.95}" font-size="${f2}" text-anchor="middle" class="${cls}">${r}</text>` +
+    return (wt ? `<text x="${x0}" y="${y + LH / 2 + fs * 0.35}" font-size="${fs}" style="font-size:${fs}px" font-weight="700" class="${cls}">${wt}</text>` : '') +
+      `<text x="${fx}" y="${y + f2 * 0.95}" font-size="${f2}" style="font-size:${f2}px" text-anchor="middle" class="${cls}">${r}</text>` +
       `<line x1="${fx - fw / 2 + 3}" y1="${y + f2 + 4}" x2="${fx + fw / 2 - 3}" y2="${y + f2 + 4}" stroke-width="2.5" class="nl-tick"/>` +
-      `<text x="${fx}" y="${y + 2 * f2 + 7}" font-size="${f2}" text-anchor="middle" class="${cls}">${D}</text>`;
+      `<text x="${fx}" y="${y + 2 * f2 + 7}" font-size="${f2}" style="font-size:${f2}px" text-anchor="middle" class="${cls}">${D}</text>`;
   }
   // an answer drawn in a box: a fraction answer stacked
   function ansSVG(cx, cy, h, ans) {
     const m = String(ans).trim().match(/^([+−-]?)\s*(?:(\d+)\s+)?(\d+)\/(\d+)$/);
     if (!m) return `<text x="${cx}" y="${cy + 1}" font-size="30" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="atxt">${esc(ans)}</text>`;
-    const pre = m[1] + (m[2] || ''), F = Math.min(20, (h - 8) / 2.3), fw = Math.max(m[3].length, m[4].length) * F * 0.62 + 8, pw = pre ? pre.length * 17 + 4 : 0, x0 = cx - (pw + fw) / 2, fx = x0 + pw + fw / 2;
-    return (pre ? `<text x="${x0}" y="${cy + 10}" font-size="28" font-weight="700" class="atxt">${esc(pre)}</text>` : '') +
-      `<text x="${fx}" y="${cy - 4}" font-size="${F}" font-weight="700" text-anchor="middle" class="atxt">${m[3]}</text><line x1="${fx - fw / 2 + 2}" y1="${cy}" x2="${fx + fw / 2 - 2}" y2="${cy}" stroke="var(--good)" stroke-width="2.5"/>` +
-      `<text x="${fx}" y="${cy + F + 1}" font-size="${F}" font-weight="700" text-anchor="middle" class="atxt">${m[4]}</text>`;
+    const pre = m[1] + (m[2] || ''), F = Math.min(24, (h - 8) / 2.3), fw = Math.max(m[3].length, m[4].length) * F * 0.62 + 8, pw = pre ? pre.length * 17 + 4 : 0, x0 = cx - (pw + fw) / 2, fx = x0 + pw + fw / 2;
+    return (pre ? `<text x="${x0}" y="${cy + 10}" font-size="28" style="font-size:28px" font-weight="700" class="atxt">${esc(pre)}</text>` : '') +
+      `<text x="${fx}" y="${cy - 4}" font-size="${F}" style="font-size:${F}px" font-weight="700" text-anchor="middle" class="atxt">${m[3]}</text><line x1="${fx - fw / 2 + 2}" y1="${cy}" x2="${fx + fw / 2 - 2}" y2="${cy}" stroke="var(--good)" stroke-width="2.5"/>` +
+      `<text x="${fx}" y="${cy + F + 1}" font-size="${F}" style="font-size:${F}px" font-weight="700" text-anchor="middle" class="atxt">${m[4]}</text>`;
   }
   /* the halfway mark of a rounding line (tool audit 18 Dec: round 270 to the nearest 100 had no halfway mark): a line from
      one multiple of 10 (100, 1,000, 0.1 ...) to the next, its numbers the two ends and the middle (labels [200, 250, 300]),
@@ -206,7 +213,7 @@
     const c = el.cloneNode(true);
     c.querySelectorAll('.answer, .a, .aval, .bar, .badge, .st, small').forEach(x => x.remove());
     c.querySelectorAll('.jbox, .sbox').forEach(x => { x.textContent = ' □ '; });
-    const words = plainT(TK.textOf(c, false, true).replace(/_{2,}/g, ' □ ').replace(/[★]+/g, ' '));
+    const words = plainT(TK.textOf(c, false, true).replace(/_{2,}/g, ' □ ').replace(/[★]+/g, ' ').replace(/([1-9])\.(?=0\.\d)/g, '$1. '));
     if (!words && !ans) return null;
     const An = numsOf(ans); if (/QR/.test(words) && /dh/.test(words) && An.length === 2 && An.every(v => Number.isInteger(v) && v >= 0) && An[1] < 100) An.push(An[0] * 100 + An[1]);
     return { words, ans: plainT(ans), A: An, key, el };
@@ -296,8 +303,17 @@
   }
   // does the plan end on what the problem asks (the same form: 3/6 is not 1/2, a decimal is not a fraction)? If not: no plan
   const DEN = { half: 2, halves: 2, third: 3, fourth: 4, quarter: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, twelfth: 12, hundredth: 100, thousandth: 1000 };
+  // 0.3 + □ = 1 on a line set to two places: 0.3 and 0.7, as the problem writes them (not 0.30)
+  function plain(c) {
+    const p = c._p, d = +c.decimals; if (!(d > 0) || /\$|QR|\d\.\d*0(?!\d)/.test(p.words || '')) return c;
+    const A = [c.from, c.to].concat((c.marks || []).map(m => m && typeof m === 'object' ? m.at : m), Array.isArray(c.labels) ? c.labels : c.step || [], p.V || [], p.st || [], (p.L || []).map(x => x.v)); (p.jumps || []).forEach(j => A.push(j.a, j.b, rnd(j.b - j.a)));
+    if ((c.marks || []).some(m => m && /\.\d*0$/.test(String(m.answer || '')))) return c;
+    const L = A.map(x => +(+x).toFixed(6)); if (L.some(x => !Number.isFinite(x))) return c; const n = Math.max(...L.map(dpl)); return n < d ? Object.assign({}, c, { decimals: n }) : c;
+  }
   function answers(c) {
     const p = c._p, Q = problem(); if (!Q) return true; const W = Q.words, An = Q.ans, E = p.E;
+    if (p.kind === 'times' && /use (it|these facts|this fact)/i.test(W)) return false;
+    if (p.kind === 'part' && p.jumps && Math.abs(p.jumps[0].a) > 1e-9) return false;
     if ((p.jumps || []).some(j => /^[a-z]$/.test(j.t || ''))) return false;
     if (E && E.op && E.op[0] === '÷' && E.miss > 0 && p.rem) return false; if (E && E.rem && E.miss > 0) return false;
     if (/(longer|taller|heavier|shorter) than/i.test(W) && /\d ?cm/.test(W) && /\d ?m\b/.test(W)) return false;
@@ -681,7 +697,7 @@
     key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-nl',
     demo,
     // the problem's own numbers, the answer hidden (22 Dec): think() makes the line for the problem on screen
-    fromProb(c, P) { if (c._p) return c; try { const t = think(c, P); return t && answers(t) ? t : null; } catch (e) { return null; } },
+    fromProb(c, P) { if (c._p) return c; try { const t = think(c, P); return t && answers(t) ? plain(t) : null; } catch (e) { return null; } },
     winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;
@@ -713,7 +729,7 @@
       const fixed = C.decimals != null && Number.isFinite(parseNum(C.decimals)) ? clamp(int(C.decimals, 0), 0, 6) : null;
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
-      return { a, z, step, D, open: !!C.open, fixed, setVals, half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
+      return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
         marks, jumps, shown: 0, marker: null, hide, flip: {}, jhide: {} };
     },
     col0: () => ({}),
@@ -804,7 +820,7 @@
       let g = ''; const SH = ctx._shows = [];
       if (s.shown < s.jumps.length) g += `<rect data-nj="1" class="nl-next" x="0" y="0" width="${W}" height="${G.lineY - 24}" fill="transparent"/>`;
       // the line with an arrowhead at each end: each head's tip is the line's end, pointing along the line (Tim, 27 Nov)
-      { const L0 = X(s.a) - 30, L1 = X(s.z) + 30, y = G.lineY;
+      { const L0 = X(s.a) - 30, L1 = X(G.z) + 30, y = G.lineY;
         g += `<line class="nl-line" x1="${L0 + 3}" y1="${y}" x2="${L1 - 3}" y2="${y}"/>` +
           `<polygon class="nl-end" data-tip="${L0},${y}" data-dir="-1,0" points="${L0},${y} ${L0 + 20},${y - 11} ${L0 + 20},${y + 11}"/>` +
           `<polygon class="nl-end" data-tip="${L1},${y}" data-dir="1,0" points="${L1},${y} ${L1 - 20},${y - 11} ${L1 - 20},${y + 11}"/>`; }
@@ -828,7 +844,7 @@
         // a "?" mark on a number the line writes (3 when the answer is 12/4): the number goes over the line
         const qm = qAt.has(p.key) && base(p) && s.marks.find(m => m.q && key(m.v) === p.key);
         if (qm && qm.ans != null && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
-        if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - 34}" y="${G.y0 + p.dy - 4}" width="68" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + p.dy + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
+        if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - G.qw / 2}" y="${G.y0 + p.dy - 4}" width="${G.qw}" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + p.dy + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
         // a "?" number once shown is an answer: blue (Tim: answers in blue)
         else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab"${s.hide[p.key] ? ' style="--good:var(--dm-blue)"' : ''}>${label(s, G, p.v, p.x, G.y0 + p.dy, s.hide[p.key] ? 'atxt' : 't-ink')}</g>`; SH.push(fmtV(s, p.v)); }
         g += '</g>';
@@ -869,7 +885,7 @@
           `<path class="nl-arc" style="stroke-width:7" d="${arcTo(r.xa, y1, xm, cy, r.xb, y1, 10)}"/><polygon class="nl-head" data-tip="${r.xb},${y1}" data-dir="${dx.toFixed(4)},${dy.toFixed(4)}" points="${r.xb},${y1} ${bx - dy * 8},${by + dx * 8} ${bx + dy * 8},${by - dx * 8}"/>`;
         const hid = (j.t === '?' || s.jhide[i]) && !ctx.shown('j' + i), lab = ansTxt(s, j);
         if (hid) g += `<g data-q="j${i}"><rect class="qbox" x="${xm - 40}" y="${y1 - r.h - G.jfs - 22 - (r.up || 0)}" width="80" height="${G.jfs + 16}" rx="10"/><text x="${xm}" y="${y1 - r.h - 14 - G.jfs / 2 + 2 - (r.up || 0)}" font-size="30" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text></g>`;
-        else if (j.t === '?' || s.jhide[i]) { SH.push(lab); const w = Math.max(70, lab.length * 18 + 24); g += `<g data-q="j${i}"><rect class="abox" x="${xm - w / 2}" y="${y1 - r.h - G.jfs - 22 - (r.up || 0)}" width="${w}" height="${G.jfs + 16}" rx="10"/>${ansSVG(xm, y1 - r.h - 14 - G.jfs / 2 - (r.up || 0), G.jfs + 16, lab)}</g>`; }
+        else if (j.t === '?' || s.jhide[i]) { SH.push(lab); const w = Math.max(70, lab.length * 18 + 24), fx = /\/\d/.test(lab) ? 18 : 0; g += `<g data-q="j${i}"><rect class="abox" x="${xm - w / 2}" y="${y1 - r.h - G.jfs - 22 - (r.up || 0) - fx}" width="${w}" height="${G.jfs + 16 + fx}" rx="10"/>${ansSVG(xm, y1 - r.h - 14 - G.jfs / 2 - (r.up || 0) - fx / 2, G.jfs + 16 + fx, lab)}</g>`; }
         else if (j.t || j.user) { SH.push(lab); if (!r.noT) g += `<text x="${xm}" y="${y1 - r.h - 12 - (r.up || 0)}" font-size="${G.jfs}" text-anchor="middle" class="nl-jl" pointer-events="none">${esc(lab)}</text>`; }
         g += '</g>';
       });
@@ -889,7 +905,7 @@
           const el = v.box.querySelector(`.nl-num[data-tick="${id.slice(1)}"]`); if (!el) return;
           const tick = el.querySelector('.nl-tick'), x = +tick.getAttribute('x1'); tick.style.stroke = c; tick.style.strokeWidth = 7; const cp = G.pts.find(p => p.key === id.slice(1)); if (!cp || !el.querySelector('.nl-lab, [data-q]')) return;
           const r = document.createElementNS(NS, 'rect');
-          Object.entries({ x: x - Math.max(44, cp.w + 10) / 2, y: G.y0 + cp.dy - 6, width: Math.max(44, cp.w + 10), height: G.LH + 12, rx: 12, class: 'wy-cf' }).forEach(([a, b]) => r.setAttribute(a, b));
+          Object.entries({ x: x - Math.max(44, cp.w + 8) / 2, y: G.y0 + cp.dy - 6, width: Math.max(44, cp.w + 8), height: G.LH + 12, rx: 12, class: 'wy-cf' }).forEach(([a, b]) => r.setAttribute(a, b));
           r.style.fill = c; r.style.fillOpacity = '.35'; r.style.stroke = c; r.style.strokeWidth = 3; el.insertBefore(r, el.children[1]);
         }
       });
