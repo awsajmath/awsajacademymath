@@ -2841,7 +2841,7 @@
     evs.forEach(e => { if (e.step === k || e.step === last) now.push(key(e)); else if (e.step < k) done.push(key(e)); });
     const reached = w => evs.some(e => e.what === w && e.step <= k) || k === pl.M - 1, isNow = w => evs.some(e => e.what === w && e.step === k);
     const startEv = evs.find(e => e.what === 'start');
-    return { k, done, now, reached, isNow, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n,
+    return { k, done, now, reached, isNow, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n, text: pl.ms[k].t,
       showStart: true, startRole: startEv && startEv.step === k ? 'now' : pi > 0 ? 'res' : 'given' };   // a later part starts from the result carried down
   }
   function partOfStep(pl, k) {
@@ -2850,6 +2850,25 @@
     const before = pl.evs.filter(e => e.step < k && !e.final); if (before.length) { const e = before[before.length - 1]; return e.part; }
     if (k === pl.M - 1) return pl.parts.length - 1 + (pl.model.check ? 1 : 0);
     return 0;
+  }
+  // the card's own part-whole model beside steps in words: its one empty circle shows "?" and, on the last step, the answer;
+  // on a step that adds the ones ("Add the ones: 3 + 4 = 7.") the ones digits of the parts are gold and underlined
+  function bondPic(p, st) {
+    const html = p.html || ''; if (!/<circle/i.test(html) || !/<line/i.test(html)) return html;
+    const d = document.createElement('div'); d.innerHTML = html; const sv = d.querySelector('svg'); if (!sv) return html;
+    const cs = [...sv.querySelectorAll('circle')], tx = [...sv.querySelectorAll('text')], A = (e, k) => +e.getAttribute(k) || 0;
+    if (cs.length !== 3 || sv.querySelectorAll('line').length !== 2 || cs.some(c => A(c, 'r') < 12)) return html;
+    const B = cs.map(c => ({ c, t: tx.filter(t => Math.hypot(A(t, 'x') - A(c, 'cx'), A(t, 'y') - A(c, 'cy')) < A(c, 'r')) })).map(b => Object.assign(b, { s: b.t.map(t => t.textContent.trim()).join('') }));
+    const E = B.filter(b => b.s === ''), K = B.filter(b => /^\d+$/.test(b.s)); if (E.length !== 1 || K.length !== 2) return html;
+    // the whole is the circle on its own row (above or below the 2 parts)
+    const ys = B.map(b => A(b.c, 'cy')), W = B.find((b, i) => ys.every((y, j) => j === i || Math.abs(y - ys[i]) > A(b.c, 'r'))); if (!W || B.filter(b => b !== W).some((b, i, a) => Math.abs(A(b.c, 'cy') - A(a[0].c, 'cy')) > 4)) return html;
+    const v = E[0] === W ? +K[0].s + +K[1].s : +W.s - +K.find(b => b !== W).s, an = nums(p.ans);
+    if (!(v >= 0) || !(!an.length || an.some(x => near(x, v)) || (an.length === 2 && K.every(b => an.some(x => near(x, +b.s)))))) return html;   // "= 6 + 3" is a key too; an Exit card has none
+    const t = K[0].t[0].cloneNode(false), c = E[0].c; t.setAttribute('x', A(c, 'cx')); t.setAttribute('y', A(c, 'cy') + (A(K[0].t[0], 'y') - A(K[0].c, 'cy')));
+    t.textContent = st.final ? fmt(v) : '?'; t.setAttribute('fill', st.final ? C.res : '#B77900'); t.setAttribute('font-weight', '800'); t.setAttribute('class', 'ps-bondq'); c.after(t); sv.appendChild(t);
+    if (!st.final && /\bones\b[^.]*\d\s*\+\s*\d/.test(st.text || '') && E[0] === W && K.some(b => b.s.length === 2)) K.forEach(b => { const n = b.t[0], q = b.s;
+      n.innerHTML = `${q.slice(0, -1)}<tspan fill="#B77900" text-decoration="underline">${q.slice(-1)}</tspan>`; });
+    return d.innerHTML;
   }
   function drawPart(p, st, color) {
     const v = p.vis || p.kind;
@@ -2878,7 +2897,7 @@
     if (v === 'shape' && window.AwsajShapes) return window.AwsajShapes.draw(p, st, { C, tag });
     if (v === 'b10' || v === 'b10pic') return drawB10(p, st);
     if (v === 'eq') return drawEq(p, st);
-    if (v === 'words') return p.html || '';   // steps in words only (the picture did not fit): the card's own picture, big, in its place
+    if (v === 'words') return bondPic(p, st);   // steps in words only (the picture did not fit): the card's own picture, big, in its place
     return drawChips(p, st);
   }
   const partTitle = (p) => p && p.a != null && p.op ? `${fmt(p.a)} ${OPS[p.op]} ${fmt(p.b)}` : p && p.start != null && p.hops ? `${fmt(p.start)} ${p.op === '-' ? '−' : '+'} ${fmt(Math.abs((p.end != null ? p.end : p.ans) - p.start))}` : '';
@@ -3079,7 +3098,7 @@
       let m, did = false;
       const d = (m = /\bin (\d+)s\b/.exec(t)) ? +m[1] : /\bin tens\b|\bjumps? of (?:10|ten)\b|\bone ten at a time\b/.test(t) ? 10 : /\bin hundreds\b/.test(t) ? 100 : /\bin ones\b|\bone at a time\b/.test(t) ? 1 : (m = /\b(?:jumps?|hops?) of (\d+)\b/.exec(t)) ? +m[1] : null;
       // where the line starts
-      if ((m = /\b(?:start|begin|starting)\s+(?:at|on|from|with)\s+(?:the\s+(?:larger|bigger|greater|smaller|first|whole)\s+(?:number\s*)?,?\s*)?(\d+)\b/.exec(t)) || (m = /\b(?:find|put (?:your )?finger on|point to|mark)\s+(\d+)\b(?!\s*(?:more|less|jumps?|hops?|times|tens|ones))/.exec(t))) {
+      if ((m = /\b(?:start|begin|starting)\s+(?:at|on|from|with)\s+(?:the\s+(?:larger|bigger|greater|smaller|first|whole)\s+(?:number\s*)?,?\s*)?(\d+)\b/.exec(t)) || (m = /\b(?:find|put (?:your )?finger on|point to|mark)\s+(\d+)\b(?!\s*(?:more|less|jumps?|hops?|times|tens|ones|numbers?|parts?|pairs?|groups?|facts?|digits?|ways?))/.exec(t))) {
         if (start == null || !hops.length) { start = cur = +m[1]; startStep = k; } }
       // a count: "Count on: 8, 9." / "Count back 3: 9, 8, 7." / "Count in 10s: 20, 30, 40."
       const run = /\bcount/.test(t) && (m = /(\d+(?:\s*,\s*\d+)+)/.exec(t.replace(/^.*?\bcount[^:]*?:\s*/, ' '))) ? nums(m[1]) : null;
@@ -3727,20 +3746,21 @@
       out.push(stepOf({ text: `Jump ${W} ${fmt(a)} to make ${fmt(T)}: ${fmt(S)} ${O} ${fmt(a)} = ${fmt(T)}.`, say: `${fmt(a)} more makes ${fmt(T)}.` }));
       out.push(stepOf({ text: `Jump ${W} ${fmt(b)} more: ${fmt(T)} ${O} ${fmt(b)} = ${fmt(R)}.`, say: `Then ${fmt(b)} more. We land on ${fmt(R)}.` })); }
     else if (unit) { const L = []; for (let i = 1; i <= A; i++) { hops.push({ from: S + sg * (i - 1), to: S + sg * i, size: 1, step: 1 }); L.push(fmt(S + sg * i)); }
-      out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
+      if (src.from === 'write') out.push(stepOf({ text: `Make ${A} ${A === 1 ? 'jump' : 'jumps'} ${sg > 0 ? '' : 'back '}of 1. Say ${A === 1 ? 'the' : 'each'} number.` }), stepOf(src.steps[src.steps.length - 1]));   // the written So line stays its own last step
+      else out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
     else { let k = 0; for (let i = 0; i < p.hops.length; i++) { const h = p.hops[i], z = Math.abs(h.to - h.from);
         if (z === 1) { const L = []; while (i < p.hops.length && Math.abs(p.hops[i].to - p.hops[i].from) === 1) { hops.push(Object.assign({}, p.hops[i], { step: k + 1 })); L.push(fmt(p.hops[i].to)); i++; } i--;
           out.push(stepOf({ text: L.length > 1 ? `Count ${W} ${L.length}: ${L.join(', ')}.` : `Jump ${W} 1 to ${L[0]}.` })); }
         else { hops.push(Object.assign({}, h, { step: k + 1 })); out.push(stepOf({ text: `Jump ${W} ${fmt(z)} to ${fmt(h.to)}.` })); }
         k++; } }
     if (p.blank === 'b') out.push(stepOf({ text: unit ? `That is ${A} jumps.` : `The jump is ${fmt(A)}.` }));
-    else { const L = out[out.length - 1], so = e && e.r != null && !e.blank ? `So ${fmt(e.a)} ${e.op === '-' ? '−' : '+'} ${fmt(e.b)} = ${fmt(e.r)}.` : `So ${fmt(S)} ${O} ${fmt(A)} = ${fmt(R)}.`;
+    else if (src.from !== 'write' || !unit) { const L = out[out.length - 1], so = e && e.r != null && !e.blank ? `So ${fmt(e.a)} ${e.op === '-' ? '−' : '+'} ${fmt(e.b)} = ${fmt(e.r)}.` : `So ${fmt(S)} ${O} ${fmt(A)} = ${fmt(R)}.`;
       L.text = L.text.replace(/\s*$/, ' ') + so; L.say = (L.say || '').replace(/\s*$/, ' ') + so; }
     p.hops = hops; p.words = true; p.startStep = 0; p.end = R;
     return out;
   }
   function largerFirst(src, model) {
-    if (model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
+    if (src.from === 'write' || model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;   // a written run keeps its own start (its line is rebuilt from its words)
     const p = model.parts[0], e = p.eq;
     if (p.vis !== 'hops' || p.op !== '+' || !e || e.op !== '+' || p.blank || !(e.b > e.a) || p.start !== e.b || !p.hops.length) return null;
     const first = String((src.steps[0] || {}).text || '') + ' ' + String((src.steps[0] || {}).change || '');
