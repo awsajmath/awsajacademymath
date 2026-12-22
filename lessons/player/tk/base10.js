@@ -572,7 +572,7 @@
   function roomStyle() {
     if (document.getElementById('b10-room')) return; const e = document.createElement('style'); e.id = 'b10-room';
     e.textContent = `.wyt.wy-side[data-tool="base10"] > .b10-wside{container-type:size}@container (max-height:110px){.wyt.wy-side > .b10-wside svg{display:none}}` +
-      `html.aplus .wyt.wy-side[data-tool="base10"] .wy-sb{width:54px;min-width:54px;height:54px}.wyt[data-tool="base10"].wy-hasdm:not(.wy-dmon):not(.wy-side) .wy-eqn{min-width:44%}`;
+      `@media (max-width:1599px){html.aplus .wyt.wy-side[data-tool="base10"] .wy-sb{width:54px;min-width:54px;height:54px}}.wyt[data-tool="base10"].wy-hasdm:not(.wy-dmon):not(.wy-side) .wy-eqn{min-width:44%}`;
     document.head.appendChild(e);
   }
 

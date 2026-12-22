@@ -314,21 +314,25 @@
     if (/\d\s*[+\-−–×÷=]|[+\-−–×÷=]\s*[\d(]/.test(t) || otherJob(t)) return false;
     return !(W.length && !W.some(x => near(x.n, val)) && !/\b(write|what|which) (is )?(the |this )?number\b|as a (decimal|number)|\bhow many\b|(ones?|tens?|tenths?|hundredths?)\s*(=|is)/i.test(t));
   }
+  const NOREAD = /Write <|[<>] or =|\bwhich number has\b|\btakes? away\b|\b(?:how many|there are) [_ ]*(?:ones|tens|hundreds|thousands|ten thousands|tenths|hundredths) (?:are|make|in|equal)\b|\d has [_ ]*(?:ones|tens|hundreds|thousands)\b/i;
+  // the problem asks for this number (to read, write or count it)
+  function canRead(P, val) {
+    const ans = (P.ans || []).filter(Number.isFinite);
+    // the problem is about another job with this number (compare it, how many tens are in it, take some away)
+    if (NOREAD.test(P.text || '')) return false;
+    // no answer to check (or one that is not a number, "the rod"): only when the words ask to write, read or count a
+    // number (design review 12 Dec: "Circle the ten: the rod or the cube?" ended "The number is 10.")
+    if (!ans.length) return asksNumber(P, val);
+    // the answer is this number, and the words do not give it (a sum with 17 in it is not "write 17")
+    const tx = probWords(P), sum = /\d\s*[+\-−–×÷]\s*(\d|_|=)|[+\-−–×÷]\s*=/.test(tx);
+    return ans.some(x => near(x, val)) && !otherJob(tx) && !((sum || ans.length > 2) && wordNums(tx).some(x => near(x.n, val)));
+  }
   function readPlan(S0, P) {
     if (!S0 || !Array.isArray(S0.cols) || (S0.mode !== 'counters' && S0.mode !== 'digits')) return null;
     const cols = S0.cols.slice(), c = p => (S0.n && S0.n[p]) || 0;
     if (cols.some(p => c(p) > 9) || !cols.some(p => c(p))) return null;
     const val = milli({ cols, n: S0.n }) / 1000, ans = (P.ans || []).filter(Number.isFinite);
-    if (ans.length) {
-      // the answer is this number, and the words do not give it (a sum with 17 in it is not "write 17")
-      const tx = probWords(P), sum = /\d\s*[+\-−–×÷]\s*(\d|_|=)|[+\-−–×÷]\s*=/.test(tx);
-      if (!ans.some(x => near(x, val)) || otherJob(tx) || ((sum || ans.length > 2) && wordNums(tx).some(x => near(x.n, val)))) return null;
-    } else {
-      // no answer to check (or one that is not a number, "the rod"): only when the words ask to write, read or count a
-      // number (design review 12 Dec: "Circle the ten: the rod or the cube?" ended "The number is 10."), the number is in
-      // the words or asked for, and they have no sum in them
-      if (!asksNumber(P, val)) return null;
-    }
+    if (!canRead(P, val)) return null;
     const E = TK.EQ, B = E.b, place = p => INFO(p)[5];
     const top = cols.find(p => c(p)), use = cols.filter(p => p <= top && (p >= 0 || c(p) || cols.some(q => q < p && c(q))) || p === 0);
     const vt0 = valueTxt({ cols, n: S0.n }), txt = /\.\d*0$/.test(vt0) && !probWords(P).includes(vt0) ? numTxt(val) : vt0, lead = cols.filter(p => p > top);
@@ -625,9 +629,24 @@
         { say: `${r} ${nmN(k, r)} is ${A1(fmt(R))}.` + E.end(`${u} ${dv ? '÷' : '×'} ${y} = ${r}, so ${fmt(x)} ${dv ? '÷' : '×'} ${y} = ${fmt(R)}.`, `${fmt(ex.a)} ${dv ? 'divided by' : 'times'} ${fmt(ex.b)} is ${B(fmt(R))}.`), v: fmt(R), lit: [], open: 'all', blue: 'all' }] };
     }
 
+    /* ---- how many tens are in 2,000? (each bigger place is changed into tens) */
+    m = t.match(new RegExp(`(?:how many ${PW} (?:are there in|are in|are|make|equal|in)|there are [_ ]*${PW} in) (${NUM.replace(/^\(|\)$/g, '')})(?![\\d,.]*\\d)`, 'i'));
+    if (m && inT(v)) {
+      const u = pOf(m[1] || m[2]), X = nv(m[3]), top = topP(X), q0 = +(X / Math.pow(10, u)).toFixed(3), ps = topDown(X).filter(p => dAt(X, p)), up = ps.filter(p => p > u);
+      if (near(X, v) && u != null && Number.isInteger(q0) && ps.length < 4 && up.length < 3 && ans.every(x => near(x, q0)) && !(ps.length === 1 && dAt(X, top) === 1 && top - u === 1)) {
+        const part = p => fmt(dAt(X, p) * Math.pow(10, p - u)), Q = fmt(q0), last = `${A1(Q)} ${nmN(u, q0)}`, lits = [];
+        for (let p = top; p >= u; p--) lits.push(p);
+        return { kind: 'many', v: N, eq: done => `${E.g(N)}${EQOP}${E.a(Q, done)}<span class="eq-w">${nmN(u, q0)}</span>`, steps: [
+          { say: up.length ? `${Y1(N)} is ${andList(ps.map(p => `${dAt(X, p)} ${nmN(p, dAt(X, p))}`))}.` : `Look at ${Y1(N)}.<br>Find the ${n1(u)}s place.`, lit: ps, open: 'all' },
+          ...up.map(p => ({ say: `1 ${n1(p)} is ${fmt(Math.pow(10, p - u))} ${pl(u)}.${dAt(X, p) > 1 && ps.length > 1 ? `<br>${dAt(X, p)} ${nmN(p, dAt(X, p))} is ${part(p)} ${pl(u)}.` : ''}`, lit: [p], open: 'all' })),
+          { say: (ps.length > 1 ? `${ps.map(part).join(' + ')} = ${Q}.<br>` : '') + `${N} is ${last}.` + E.end(up.length ? 'One place to the left is 10 times as much.' : 'Each digit tells how many are in its place.', `${N} is ${B(Q)} ${nmN(u, q0)}.`), lit: [], open: 'all', blue: lits }] };
+      }
+    }
+
     /* ---- 10 tens make 1 hundred */
     m = t.match(new RegExp(`how many ${PW} (?:make|are in|equal|are there in|in) (?:1|one|a) ${PW}\\b`, 'i')); let hv = null;
     if (m) hv = [pOf(m[2]), pOf(m[1])];
+    else if ((m = t.match(new RegExp(`how many ${PW} (?:make|are in|equal|are there in|in) (10{1,3}|1,000)(?![\\d,.]*\\d)`, 'i')))) hv = [Math.round(Math.log10(nv(m[2]))), pOf(m[1])];
     else if ((m = t.match(new RegExp(`^(?:Complete\\.?\\s*)?10 ${PW} = (?:1 |_+ |\\? )?${PW}\\.?$`, 'i')))) hv = [pOf(m[2]), pOf(m[1]), 1];
     if (hv && hv[0] - hv[1] === 1 && (!ans.length || has(hv[2] ? 1 : 10))) {
       const [p, w] = hv, V = numTxt(Math.pow(10, p));
@@ -981,7 +1000,7 @@
       s.cols = cols; cols.forEach(p => { if (s.n[p] == null) s.n[p] = 0; }); Object.keys(s.n).forEach(p => { if (!cols.includes(+p)) delete s.n[p]; });
     },
     answer(ctx, on) { void on; },
-    fitRow, placeRead, sumIn, sumWords, cmpTwo, cmpNums, pickNums, probWords, asksNumber, numTxt, nmN, dAt, topDown, nv,
+    fitRow, canRead, placeRead, sumIn, sumWords, cmpTwo, cmpNums, pickNums, probWords, asksNumber, numTxt, nmN, dAt, topDown, nv,
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx; this.sync(s); ctx._inDraw = true; fitRoom(ctx);
