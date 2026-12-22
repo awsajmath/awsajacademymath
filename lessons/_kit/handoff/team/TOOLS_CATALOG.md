@@ -1,7 +1,7 @@
 # Tool catalog (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**90 tools the player opens today** (79 distinct, 11 variants/aliases) and **26 planned tools** to build.
+**92 tools the player opens today** (81 distinct, 11 variants/aliases) and **26 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -72,7 +72,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Purpose:** Rectilinear shapes on squares: count area inside and perimeter around, split into rectangles, missing sides.
 - **Grades / CCSS:** 2-5 · 3.MD.C.5-7, 3.MD.D.8, 4.MD.A.3, 5.MD.C (readiness)
 - **Build spec:** A shape on a square grid (or a sketch with side lengths, not to scale). Tap the inside to count squares (area), tap the edges to walk round (perimeter, each side highlighted as it is added). "Split" draws a line to cut an L-shape into two rectangles (area = 4 × 3 + 2 × 5). Missing side lengths as "?" worked out from the opposite sides. Same area, different perimeter (drag to reshape).
-- **Setup keys:** cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units
+- **Setup keys:** cells [[x, y], ...] or sides [6, 4, 2, ...], show ("area"|"perimeter"|"both"), split, unknown (side index), units, walk (true: Walk the edge, not the geoboard)
 - **Example:** `{"k": "perimeter", "sides": [6, 4, 2, 2, 4, 2], "show": "both", "unknown": 5}`
 - **Bridges understanding:** Tiles on a table and string around them → the shape on squares → area and perimeter calculations.
 - **Use today instead:** areatiles, grid
@@ -379,6 +379,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `shapes2d` | 2D shapes | Named 2D shapes; tap sides/vertices to count; symmetry lines and angles; turn. | naming and describing 2D shapes, sides and vertices, symmetry, right angles | K.G, 1.G.A.1, 2.G.A.1, 3.G.A.1, 4.G.A.1-3 | PK-5 | tools3d.js | band |
 | `shapes3d` | 3D shapes | 3D shapes to turn; tap faces, edges, vertices; flat faces as 2D shapes; nets. | naming and describing 3D shapes, faces/edges/vertices, nets | K.G, 1.G.A.1, 2.G.A.1 | PK-5 | tools3d.js | split |
 | `sharemat` | Share and group (deal one by one) | A pile dealt one at a time onto plates (the shares stay equal; a remainder is left over), grouped into hoops of n, or an uneven share made fair; the words build "12 shared between 4 is 3 each". | sharing and grouping, division as equal shares, remainders, fair shares, halves and doubles | K.OA.A.1 (readiness), 1.OA, 2.OA.C.3-4, 3.OA.A.2 | PK-3 | tk/pb_sharemat.js | split |
+| `sortcircles` | Sort circles | Venn circles or a 2 x 2 grid for 2 or 3 rules; drag the cards in. | sorting shapes and numbers by rules, common multiples and factors | K.MD.B.3, 3.G.A.1, 4.OA.B.4, 5.G.B.3 | PK-5 | tk/sortcircles.js | tab |
 | `sorter` | Sorter | Cards to tap into labeled boxes (by ones digit, even/odd, any groups). | sorting and classifying numbers or shapes by a rule | 2.OA.C.3, 4.OA.B.4, K.MD.B.3 | K-5 | tools2.js | band |
 | `symmetry` | Symmetry (fold and grid) | Big bright shapes with thick outlines and a thick dashed mirror line; Show me folds the half over the line (it lifts, shows its paler back, then lands): a match turns green with a tick, a mismatch shows the corner that sticks out (solid orange) and the gap (orange stripes); counts lines of symmetry one by one with numbered chips and small trial folds (up-down, side to side, corner to corner), the circle (4 lines … and more), sorting 3-5 shapes (has a line, more than 1, a line on each); grid mode copies the given orange half square by square, counting from the line, for vertical, horizontal and diagonal lines. Try it: tap the line that folds into matching halves, tap the shapes, tap squares to complete the other half (a wrong square gets a hint counting from the line). | lines of symmetry, is this a line of symmetry, how many lines, drawing the line, completing a symmetric figure on squared paper, reflection in a mirror line | 4.G.A.3, 1.G (readiness), 3.G (readiness) | 1-5 | tk/symmetry.js | split |
 | `tally` | Tally chart | Kind / Tally / Total rows; gates of 5; count in 5s. | collecting and counting data | 1.MD.C.4, 2.MD.D.10 | K-3 | tools2.js | band |
@@ -390,36 +391,37 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 | `turns` | Turns and directions | An arrow or picture turning quarter/half/three-quarter/full, clockwise or counterclockwise. | turns, clockwise, quarter turns, angles as turns | K.G.A.1 (readiness), 4.MD.C.5 | K-4 | tools2.js | tab |
 | `unitmeasure` | Measure with units | Ribbons or cube towers to line up and measure with cubes or clips. | comparing lengths/heights, measuring with non-standard units, no gaps no overlaps | K.MD.A.2, 1.MD.A.1-2 | PK-1 | tools2.js | band |
 | `volume` | Volume explorer | A cuboid of unit cubes in 3D, built layer by layer; l × w × h. | volume as packing unit cubes, layers, l × w × h | 5.MD.C.3-5 | 4-5 | tools3d.js | split |
+| `walkedge` | Walk the edge | A shape with its side lengths; the walker goes around the edge and each side is added; area by rows beside it. | perimeter, area and perimeter compared, missing sides | 3.MD.D.8, 4.MD.A.3 | 2-5 | tk/walkedge.js | tab |
 | `zoomline` | Zoom number line (decimals, rounding) | A number line you zoom into (3 to 4 opens into tenths, again into hundredths) with a funnel; rounding marks the two neighbors, halfway and "rounds to". | decimals on a line, place value of tenths and hundredths, rounding and estimating | 3.NBT.A.1, 4.NBT.A.3, 4.NF.C.6, 5.NBT.A.3-4 | 3-5 | tk/pa_zoomline.js | band |
 
 ### Setup keys and an example for each built tool
 
-- `angle`: deg, split, parts [a, b], hideDeg, protractor. Example: `{"k": "angle", "deg": 60, "split": 25}`
+- `angle`: deg, split, parts [a, b], hideDeg, protractor; job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "angle", "deg": 60, "split": 25}`
 - `areamodel`: a, b (factors), split ("place" | [[parts of a], [parts of b]]), units, showParts, write, answer; mode "divide": area, b, a "?"; mode "fraction": a, b ("1/2", "1 1/2"). Example: `{"k": "areamodel", "a": 34, "b": 23, "split": "place"}`
 - `areatiles`: cols, rows. Example: `{"k": "areatiles", "cols": 6, "rows": 4}`
 - `array`: rows, cols, split (column), showTotal, total. Example: `{"k": "array", "rows": 4, "cols": 7, "split": 5}`
 - `arrowcards`: n (the number, up to 9,999,999 and 3 decimal places; "?" takes answer), split (true: start apart), words (true), cols ["H","T","O",...], target (build mode), blocks (true: base-ten pictures, up to 999), ask (a place shown "?"), answer. Example: `{"k": "arrowcards", "n": 347, "split": true}`
-- `balance`: left [kinds], right [kinds]. Example: `{"k": "balance", "left": ["apple", "apple"], "right": ["teddy"]}`
+- `balance`: left [kinds], right [kinds]; task {t} (tk/scale.js): the problem's own picture for Show me. Example: `{"k": "balance", "left": ["apple", "apple"], "right": ["teddy"]}`
 - `bar`: parts [a, b], whole. Example: `{"k": "bar", "parts": [41, 19]}`
 - `barbuilder`: story, target (a barmodel set-up to check against), start ("blank" | "bars" | "partial"), scale, allowSplit, answer. Example: `{"k": "barbuilder", "story": "Amir has 45 stickers. Noor has 28. How many more does Amir have?", "target": {"mode": "compare", "bars": [{"label": "Amir", "value": 45}, {"label": "Noor", "value": 28}], "diff": "?"}}`
-- `barchart`: cats, vals, vals2 + series, step, max, title, axis, xlabel, showValues. Example: `{"k": "barchart", "cats": ["PE", "Art", "Math"], "vals": [8, 6, 10], "step": 2}`
+- `barchart`: cats, vals, vals2 + series, step, max, title, axis, xlabel, showValues; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "barchart", "cats": ["PE", "Art", "Math"], "vals": [8, 6, 10], "step": 2}`
 - `bargraph`: as barchart. Example: `{"k": "bargraph", "cats": ["A", "B"], "vals": [4, 7]}`
 - `barmodel`: mode ("partwhole": whole, parts; "compare": bars [{label, value}], diff; "equal"/"share"/"group": total, groups, each), unit, labels, answer. Example: `{"k": "barmodel", "mode": "compare", "bars": [{"label": "Amir", "value": 45}, {"label": "Noor", "value": 28}], "diff": "?", "answer": 17}`
 - `base10`: a, b (whole numbers to 4 digits or decimals; any "?"), op ("show" | "+" | "-"; show with b = compare), cols (the least places: ["T","O"], ["H","T","O"], ["Th","H","T","O"], ["O","t","h"], ["T","O","t","h"]; a place a number or the sum needs is added), whole ("cube" | "flat": flat = 1; 3 decimal places or cube with decimals: the thousands cube = 1), answer, steps, column, start ("empty"), words. Example: `{"k": "base10", "a": 46, "b": 27, "op": "+"}`
 - `bundles`: tens, ones. Example: `{"k": "bundles", "tens": 3, "ones": 6}`
 - `calendar`: month, start, days, year, highlight, from, to, mode ("year"). Example: `{"k": "calendar", "month": "March", "from": 3, "to": 20}`
-- `clock`: time ("3:45"), to (end time), digital, hands. Example: `{"k": "clock", "time": "9:20", "to": "9:45"}`
+- `clock`: time ("3:45"), to (end time), digital, hands; task {t} (tk/scale.js): the problem's own picture for Show me. Example: `{"k": "clock", "time": "9:20", "to": "9:45"}`
 - `coins`: coins [50, 25, 10, 5, 1], bills / notes [1, 5, 10, ...], price ("45 dh", "QR 4.50"), total, grade. Example: `{"k": "coins", "coins": [25, 25, 10, 5], "price": "65 dh"}`
 - `column`: op ("+"|"-"|"x"|"÷"), a, b, mode ("steps"|"manual"), layout ("long"|"short" for ÷), carry ("below"|"above"). Example: `{"k": "column", "op": "-", "a": 506, "b": 248, "mode": "steps"}`
 - `compare`: a, b, towers (false hides the towers). Example: `{"k": "compare", "a": 14, "b": 9}`
-- `convert`: pair ("m-cm", "kg-g", "l-ml", "ft-in", "h-min" ...) or from, to, factor; rows [1, 2, 3]. Example: `{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}`
+- `convert`: pair ("m-cm", "kg-g", "l-ml", "ft-in", "h-min" ...) or from, to, factor; rows [1, 2, 3]; job {t} (own file): the problem's own picture for Show me. Example: `{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}`
 - `coordgrid`: xmax, ymax, points [[x, y, "A"]], plot. Example: `{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 7, "A"]], "plot": true}`
 - `counters`: n, color ("red"|"yellow"), rows (counters in each row). Example: `{"k": "counters", "n": 7, "color": "red", "rows": 5}`
 - `countingstick`: step (7, 0.1, "1/4"; 0 too), from (0), hide (true: marks start blank), marks (which to show), ask (mark index or list shown "?"; past 10 makes the stick longer, up to 12), answer. Example: `{"k": "countingstick", "step": 7, "ask": [6]}`
 - `countmat`: n, kind (any picture word: counter, cube, apple, duck, frog, strawberry ...; unknown = counter), layout ("line"|"array"|"ring"|"scatter"), target (count out), done_side, speak, track, start_from, answer. Example: `{"k": "countmat", "n": 7, "kind": "apple", "layout": "scatter"}`
-- `cube`: towers [a, b] or n / count. Example: `{"k": "cube", "towers": [6, 4]}`
+- `cube`: towers [a, b] or n / count; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "cube", "towers": [6, 4]}`
 - `cubes`: towers [a, b] or n. Example: `{"k": "cubes", "towers": [5, 3]}`
-- `datatable`: cols, rows, data, corner, totals, hideTotals, highlight, title. Example: `{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["G4", "G5"], "data": [[12, 14], [11, "?"]], "answers": [15]}`
+- `datatable`: cols, rows, data, corner, totals, hideTotals, highlight, title; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["G4", "G5"], "data": [[12, 14], [11, "?"]], "answers": [15]}`
 - `decimalgrid`: grid (100|10), shaded, shaded2, show ("hidden"). Example: `{"k": "decimalgrid", "grid": 100, "shaded": 30, "shaded2": 25}`
 - `dice`: n (dice), values [a, b], value, sides, doubles, numerals. Example: `{"k": "dice", "n": 2, "values": [3, 4]}`
 - `dotcards`: n, layout ("dice"|"domino"|"frame"|"line"|"scatter"), parts [a, b], flash. Example: `{"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2]}`
@@ -437,11 +439,11 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `functionmachine`: input, rules (["× 6"] or ["+ 2", "× 3"]), output, answer / answers. Example: `{"k": "functionmachine", "input": 7, "rules": ["× 6"], "output": "?", "answer": 42}`
 - `geoboard`: size (pegs per side), shapes [[[col, row], ...], ...] (row 0 is the top), show ["sides","vertices","area","perimeter","angles"], copy (true: shapes beside an empty board). Example: `{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 2], [0, 2]]], "show": ["area", "perimeter"]}`
 - `grid`: cols, rows, split, label. Example: `{"k": "grid", "cols": 10, "rows": 6}`
-- `gridmap`: size or cols, rows; start; face; goal; obstacles; items; route; showRoute; mode ("turns"|"arrows"); coords. Example: `{"k": "gridmap", "size": 5, "start": [0, 0], "goal": [3, 2], "mode": "arrows"}`
+- `gridmap`: size or cols, rows; start; face; goal; obstacles; items; route; showRoute; mode ("turns"|"arrows"); coords; job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "gridmap", "size": 5, "start": [0, 0], "goal": [3, 2], "mode": "arrows"}`
 - `hundred`: start (0|1), end (100|120), shade [n], hide [n], multiples (n), window [first, last]. Example: `{"k": "hundred", "end": 100, "shade": [34, 44, 54], "window": [31, 60]}`
-- `jug`: value, max, step, minor, unit; or scale false with jugs [0.9, 0.4]. Example: `{"k": "jug", "value": 400, "max": 1000, "step": 100, "unit": "ml"}`
+- `jug`: value, max, step, minor, unit; or scale false with jugs [0.9, 0.4]; task {t} (tk/scale.js): the problem's own picture for Show me. Example: `{"k": "jug", "value": 400, "max": 1000, "step": 100, "unit": "ml"}`
 - `lineplot`: from, to, den, data, title. Example: `{"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", "1 1/4"]}`
-- `matchline`: a, b ("?" = build the bottom row), kind_a, kind_b, spread ("even"|"tricky"), mode ("objects"|"towers"|"lengths"). Example: `{"k": "matchline", "a": 5, "b": 7, "kind_a": "cup", "kind_b": "saucer", "spread": "tricky"}`
+- `matchline`: a, b ("?" = build the bottom row), kind_a, kind_b, spread ("even"|"tricky"), mode ("objects"|"towers"|"lengths"); work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "matchline", "a": 5, "b": 7, "kind_a": "cup", "kind_b": "saucer", "spread": "tricky"}`
 - `mixedfrac`: whole, num, den, shape ("square"|"circle"), show ("both"|"mixed"|"improper"). Example: `{"k": "mixedfrac", "num": 11, "den": 4}`
 - `money`: as coins. Example: `{"k": "money", "bills": [5, 1], "coins": [50]}`
 - `multchart`: col, row, hit [row, col], upTo. Example: `{"k": "multchart", "col": 6, "hit": [7, 6]}`
@@ -449,16 +451,16 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `numbertrack`: from, to (from > to counts back), hide [values], marker. Example: `{"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 4}`
 - `numcards`: from, to (up to 21 cards), order ("shuffle"), hide [values face down]. Example: `{"k": "numcards", "from": 11, "to": 20, "order": "shuffle"}`
 - `objects`: kind, n, color, or items [{kind, n, color, size}]. Example: `{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}, {"kind": "apple", "n": 2, "color": "green"}]}`
-- `paperfold`: shape ("strip"|"square"), parts or folds (["half","half"]: flat paper, 👁 plays the folds), shade, line (true), cols, rows, shadeCols, shadeRows (square). Example: `{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3, "line": true}`
+- `paperfold`: shape ("strip"|"square"), parts or folds (["half","half"]: flat paper, 👁 plays the folds), shade, line (true), cols, rows, shadeCols, shadeRows (square); job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3, "line": true}`
 - `partition`: shape, parts (2 to 12), shade, ways (copies cut different ways), unequal (true: a non-example beside), cut ("line"|"triangle"), free (true: no snapping). Example: `{"k": "partition", "shape": "rectangle", "parts": 4, "ways": 2}`
 - `partmat`: whole, parts [a, b] ("?" allowed), kind ("counter"|picture kind|"ten"), start ("whole"|"parts"), side ("top"|"left"|"right"|"bottom"), hide ("part": a cup over the second part; "whole"), facts (true), answer. Example: `{"k": "partmat", "whole": 6, "parts": [5, 1], "start": "whole"}`
 - `partwhole`: whole, parts [2 to 4], answer / answers, facts (true: the fact family). Example: `{"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}`
-- `patternblocks`: set ("blocks"|"tangram"), pieces [...], outline ("hexagon"|...), big. Example: `{"k": "patternblocks", "outline": "hexagon", "pieces": ["trapezoid", "triangle"]}`
-- `patternmaker`: pattern, repeats, blanks, items ("shapes"|"colors"|"objects"), mistake. Example: `{"k": "patternmaker", "pattern": "ABB", "blanks": 2}`
-- `pictogram`: cats, vals, key, unit, icon, hideKey. Example: `{"k": "pictogram", "cats": ["Mon", "Tue"], "vals": [6, 4], "key": 2}`
+- `patternblocks`: set ("blocks"|"tangram"), pieces [...], outline ("hexagon"|...), big; job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "patternblocks", "outline": "hexagon", "pieces": ["trapezoid", "triangle"]}`
+- `patternmaker`: pattern, repeats, blanks, items ("shapes"|"colors"|"objects"), mistake; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "patternmaker", "pattern": "ABB", "blanks": 2}`
+- `pictogram`: cats, vals, key, unit, icon, hideKey; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "pictogram", "cats": ["Mon", "Tue"], "vals": [6, 4], "key": 2}`
 - `picturegraph`: cats, vals (a "?" for the row to find), answers (fill the "?" rows in order), key, unit, icon ("coin"|"ball"|"kid"|"book"|"pear"|"apple"|"sticker"|"shell"|"dot"), ask ("read"|"compare"|"total"|"draw"|"complete"|"circles"), row (the row to draw or read), rows (the 2 rows to compare), title; with only cats/vals/key the problem's words choose the plan. Example: `{"k": "picturegraph", "cats": ["Football", "Swimming", "Running"], "vals": [20, 15, 10], "key": 5, "unit": "children", "ask": "draw", "row": "Football"}`
-- `position`: obj, color, hide. Example: `{"k": "position", "obj": "teddy"}`
-- `protractor`: deg, hideDeg. Example: `{"k": "protractor", "deg": 135}`
+- `position`: obj, color, hide; job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "position", "obj": "teddy"}`
+- `protractor`: deg, hideDeg; job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "protractor", "deg": 135}`
 - `pv1`: (none). Example: `{"k": "pv1"}`
 - `pv10`: (none). Example: `{"k": "pv10"}`
 - `pv100`: (none). Example: `{"k": "pv100"}`
@@ -466,21 +468,23 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - `rekenrek`: beads (20|100), show (beads slid across). Example: `{"k": "rekenrek", "beads": 20, "show": 13}`
 - `rod`: n (rods). Example: `{"k": "rod", "n": 4}`
 - `rounding`: n ("6,482" or "3.75"), to (10, 100 ... | "tenth" ...), table (true), est ("34 + 44"); with no keys it reads the problem on screen. Example: `{"k": "rounding", "n": "6,482", "to": 100}`
-- `ruler`: unit ("in"|"cm"), length, start, end, marks (1|2|4|8), mm, object. Example: `{"k": "ruler", "unit": "cm", "start": 2, "end": 9, "object": "pencil"}`
+- `ruler`: unit ("in"|"cm"), length, start, end, marks (1|2|4|8), mm, object; job {t} (own file): the problem's own picture for Show me. Example: `{"k": "ruler", "unit": "cm", "start": 2, "end": 9, "object": "pencil"}`
 - `ruletable`: rule ("× 2 + 1"), inputs, outputs, hideRule. Example: `{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4]}`
-- `scale`: mode ("balance": left, right | "dial": value, max, step, minor, unit). Example: `{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "unit": "g"}`
-- `shapes2d`: shape or shapes (names or {name, regular, rotate}), show ["sides","vertices","symmetry","angles"], hideNames. Example: `{"k": "shapes2d", "shapes": ["triangle", "square", "hexagon"], "show": ["sides"]}`
-- `shapes3d`: shape or shapes, show ["faces","edges","vertices","faces2d","net"], hideNames. Example: `{"k": "shapes3d", "shape": "cube", "show": ["faces"]}`
+- `scale`: mode ("balance": left, right | "dial": value, max, step, minor, unit); task {t} (tk/scale.js): the problem's own picture for Show me. Example: `{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "unit": "g"}`
+- `shapes2d`: shape or shapes (names or {name, regular, rotate}), show ["sides","vertices","symmetry","angles"], hideNames; task (tk/shapes2d.js): the problem's own picture for Show me. Example: `{"k": "shapes2d", "shapes": ["triangle", "square", "hexagon"], "show": ["sides"]}`
+- `shapes3d`: shape or shapes, show ["faces","edges","vertices","faces2d","net"], hideNames; task (tk/shapes2d.js): the problem's own picture for Show me. Example: `{"k": "shapes3d", "shape": "cube", "show": ["faces"]}`
 - `sharemat`: total (alias n; "?": deal from a bag and count the whole), groups, each (alias size), mode ("share"|"group"|"groups"|"fair"), pairs (true: each share in one row), start ([6, 4]: uneven share), item (alias kind), plate ("plate"|"child"|"box"|"hoop"), answer. Example: `{"k": "sharemat", "total": 12, "groups": 4, "mode": "share", "answer": 3}`
-- `sorter`: items, groups, sort ("ones"|"even"), answers. Example: `{"k": "sorter", "items": [12, 15, 20, 7], "groups": ["even", "odd"], "sort": "even"}`
-- `symmetry`: shape ("square", "right triangle", "kite" …) and line ("vertical"|"horizontal"|"diagonal"|"slant"); or shapes (list, A, B, C …); or grid {cols, rows}, line ("v"|"h"|"d"), at (the line: columns or rows before it), cells [[col, row], …] (the given half). Example: `{"k": "symmetry", "grid": {"cols": 8, "rows": 6}, "line": "v", "at": 4, "cells": [[1, 1], [2, 1], [3, 2]]}`
-- `tally`: cats, counts (or n), hide, table. Example: `{"k": "tally", "cats": ["red", "blue", "green"], "counts": [7, 4, 9]}`
-- `tangram`: target ("triangle"|"square"|"parallelogram"|"rectangle"|"house"|"boat"|"space"|"sail"|"picture"), ask ("pieces"|"shape"|"sides"|"moves"|"fit"|"cut"|"free"), pieces (list: "small triangle", "medium triangle", "large triangle", "square", "parallelogram"), move (list: "slide", "turn", "flip"); with only {k} the problem's words choose the plan. Example: `{"k": "tangram", "target": "house", "ask": "moves", "pieces": ["square", "small triangle"], "move": ["slide", "turn"]}`
+- `sortcircles`: rules [2 or 3], items, type ("venn"|"carroll"); task (tk/shapes2d.js): the problem's own picture for Show me. Example: `{"k": "sortcircles", "rules": ["even", "multiple of 5"], "items": [4, 5, 10], "type": "venn"}`
+- `sorter`: items, groups, sort ("ones"|"even"), answers; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "sorter", "items": [12, 15, 20, 7], "groups": ["even", "odd"], "sort": "even"}`
+- `symmetry`: shape ("square", "right triangle", "kite" …) and line ("vertical"|"horizontal"|"diagonal"|"slant"); or shapes (list, A, B, C …); or grid {cols, rows}, line ("v"|"h"|"d"), at (the line: columns or rows before it), cells [[col, row], …] (the given half); task (tk/shapes2d.js): the problem's own picture for Show me. Example: `{"k": "symmetry", "grid": {"cols": 8, "rows": 6}, "line": "v", "at": 4, "cells": [[1, 1], [2, 1], [3, 2]]}`
+- `tally`: cats, counts (or n), hide, table; work {do} (tk/cube.js): the problem's own picture for Show me. Example: `{"k": "tally", "cats": ["red", "blue", "green"], "counts": [7, 4, 9]}`
+- `tangram`: target ("triangle"|"square"|"parallelogram"|"rectangle"|"house"|"boat"|"space"|"sail"|"picture"), ask ("pieces"|"shape"|"sides"|"moves"|"fit"|"cut"|"free"), pieces (list: "small triangle", "medium triangle", "large triangle", "square", "parallelogram"), move (list: "slide", "turn", "flip"); with only {k} the problem's words choose the plan; task (tk/shapes2d.js): the problem's own picture for Show me. Example: `{"k": "tangram", "target": "house", "ask": "moves", "pieces": ["square", "small triangle"], "move": ["slide", "turn"]}`
 - `tenframe`: count (or n), count2 (second color), frames (2, or 3+), five (true: five frame). Example: `{"k": "tenframe", "count": 8, "count2": 5}`
 - `thermometer`: min, max, step (one mark), value, value2 (the change: + warmer, − colder; or the difference), lab (a label every lab degrees), unit ("°C"). Example: `{"k": "thermometer", "min": 0, "max": 20, "step": 2, "value": 14, "unit": "°C"}`
-- `timeline`: start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through). Example: `{"k": "timeline", "start": "9:40", "end": "11:15", "ticks": 5}`
-- `timer`: (none). Example: `{"k": "timer"}`
-- `turns`: start, turn, dir, end, hide, char, around. Example: `{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}`
-- `unitmeasure`: mode ("length"|"height"), items [{name, len, color}], unit ("cubes"|"clips"), units, aligned. Example: `{"k": "unitmeasure", "items": [{"name": "red", "len": 8, "color": "red"}, {"name": "blue", "len": 5, "color": "blue"}], "unit": "cubes"}`
+- `timeline`: start ("9:40"), end ("11:15"), ticks (5|10|30), clock (true: small clocks), jumps (list of times to hop through); task {t} (tk/scale.js): the problem's own picture for Show me. Example: `{"k": "timeline", "start": "9:40", "end": "11:15", "ticks": 5}`
+- `timer`: (none); task {t} (tk/scale.js): the problem's own picture for Show me. Example: `{"k": "timer"}`
+- `turns`: start, turn, dir, end, hide, char, around; job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}`
+- `unitmeasure`: mode ("length"|"height"), items [{name, len, color}], unit ("cubes"|"clips"), units, aligned; job {t} (own file): the problem's own picture for Show me. Example: `{"k": "unitmeasure", "items": [{"name": "red", "len": 8, "color": "red"}, {"name": "blue", "len": 5, "color": "blue"}], "unit": "cubes"}`
 - `volume`: l, w, h (any "?"), volume, layers, built, unit. Example: `{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": true}`
+- `walkedge`: sides [6, 4, 6, 4], unknown (side index), units, show; job (a picture of its own: see THING_JOBS below); job (tk/position.js + each tool file): the problem's own picture for Show me. Example: `{"k": "walkedge", "sides": [12, 8, 12, 8], "units": "cm"}`
 - `zoomline`: n, from, to, levels (lines open at the start), round ("100" | "1" | "0.1" ...), showHalf, answer. Example: `{"k": "zoomline", "n": 3.47, "from": 3, "to": 4, "levels": 2}`
