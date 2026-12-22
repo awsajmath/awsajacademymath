@@ -794,7 +794,7 @@
   ],
   "answer": "True, False (1 less than −3 is −4), True.",
   "pic": {
-   "fp": "iniwd",
+   "fp": "10wu377",
    "make": [
     [
      "Stand on 0 on the floor line. Count back: take 1 step. Is it −1?",
@@ -885,7 +885,7 @@
    ],
    "see": [
     [
-     "After 0 comes −1. Count back from 0: draw 1 jump to the left.",
+     "Count back from 0: draw 1 jump to the left.",
      {
       "k": "line",
       "lo": -6,
@@ -978,7 +978,7 @@
       ],
       "rows": [
        [
-        "After 0 comes −1.",
+        "1 less than 0 is −1.",
         "count back 1 from 0"
        ],
        [
@@ -993,8 +993,7 @@
      }
     ]
    ]
-  },
-  "note": "The first sentence is about counting back: 1, 0, −1. When we count up, 1 comes after 0. Say \"count back\" to the class."
+  }
  },
  "youdo-7": {
   "goal": "We find: 5 back from 3, and what it means.",

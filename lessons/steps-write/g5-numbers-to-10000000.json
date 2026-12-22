@@ -901,8 +901,7 @@
      }
     ]
    ]
-  },
-  "note": "The printed key leaves out 8,130,562. It is 8 millions, 1 hundred thousand, 3 ten thousands and 562, so its 3 is worth 30,000 too."
+  }
  },
  "youdo-7": {
   "goal": "We find: the missing parts of 6,040,300.",
@@ -1070,8 +1069,7 @@
      }
     ]
    ]
-  },
-  "note": "The printed key says the 2 moves. Without the 2 zeros the number is 52,000: the 2 is still in the thousands, and it is the 5 that moves, from the millions to the ten thousands."
+  }
  },
  "warm-3": {
   "goal": "We find: QR 4.75 + QR 2.50 = ?",
