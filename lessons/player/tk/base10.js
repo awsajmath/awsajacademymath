@@ -304,7 +304,7 @@
     for (let r = 0; r < G.R; r++) {
       const y = G.ry[r], h = G.rh[r];
       G.E.forEach(e => {
-        const n = N(s, r, e), k = si(s, e), ten = n >= 10 && e < 3 - s.off, hi = lit === e || (s.lit || []).includes(e) || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
+        const n = N(s, r, e), k = si(s, e), ten = n >= 10 && e < 3 - s.off && s.op !== '-', hi = lit === e || (s.lit || []).includes(e) || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
         g += `<rect class="b10-cell c${clamp(k, 0, 3)}${ten ? ' ten' : ''}${hi ? ' hi' : ''}" data-cell="${r}:${e}" x="${G.x[e] + 4}" y="${y}" width="${G.cw[e] - 8}" height="${h}" rx="14"/>`;
         cell(s, r, e).forEach((id, i) => { g += blockSVG(s, k, blockAt(k, i, G.bx[e], y + 4), id, (fresh.has(id) ? ' new' : '') + (selIds.has(id) ? ' sel' : '')); });
         if (ten) {
@@ -377,7 +377,7 @@
   /* Show me (22 Dec: every place value kind, and every step moves): the sum (its missing part too), 2 numbers to compare,
      one question about one number (PV.placeRead: the same words as the place value chart and the arrow cards), what number? */
   function demo(ctx, P) {
-    if (!ctx.start || !PV()) return null;
+    if (!ctx.start || !PV() || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
     const pl = plan(ctx, P || {}); if (!pl) return null;
     return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveBlocks(i) })) });
   }
@@ -594,7 +594,7 @@
     },
     // the problem's own numbers: a missing part (60 + ? = 100 is 100 − 60), 3/10 + 4/100 in blocks, both numbers of a comparison
     fromProb(c, P) {
-      if (!c || !P || !PV() || c.start || c.ask || c.words) return null;
+      if (!c || !P || !PV() || c.start || c.ask || c.words || /missing digits?/i.test(String((P && P.text) || ''))) return null;
       const n = x => { const D = digitsOf(x); return D ? +String(x).replace(/[,\s]/g, '') : null; }, a = n(c.a), t = String(P.text || ''), two0 = c.op === '+' || c.op === '-';
       if (a == null && !isQ(c.a)) return null;
       const fits = L => { const D = L.map(x => digitsOf(String(x))); if (D.some(d => !d || d.dp > 3)) return false; const dp = Math.max(...D.map(d => d.dp)); return Math.max(...D.map(d => d.hi)) <= (dp > 2 ? 0 : dp ? 1 : 3); };

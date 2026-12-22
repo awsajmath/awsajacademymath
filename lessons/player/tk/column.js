@@ -205,7 +205,7 @@
     return P.length > 1 ? `${andL(P.map(x => `${f(x)} × ${f(sm)}`))}: ${P.map(x => f(x * sm)).join(' + ')} = ${f(r)}.` : `Check: ${f(r)} ÷ ${f(b)} = ${f(a)}.`;
   }
   function demo(ctx, P) {
-    if (!ctx.start) return null;
+    if (!ctx.start || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // missing digits: the set-up has them filled in, so there is nothing to show
     const S0 = JSON.parse(ctx.start), z = sumOf(ctx.loaded || S0, P || {}); if (!z) return null;
     if (S0.op !== z.op || numV(S0.a) !== z.a && !(z.op === 'x' && numV(S0.a) === z.b) || (z.op !== 'x' && numV(S0.b) !== z.b)) return null;
     const c1 = { s: Object.assign({}, S0, { mode: 'steps' }) }, m = model(c1); if (!m) return null;
@@ -277,7 +277,7 @@
     demo,
     // the problem's own numbers, when the set-up has others (or a missing number); with a plan, Try it is "Write it myself"
     fromProb(c, P) {
-      const z = sumOf(c, P); if (!z) return null;
+      if (/missing digits?/i.test(String((P && P.text) || ''))) return null; const z = sumOf(c, P); if (!z) return null;
       const o = Object.assign({}, c, { op: z.op }), keep = normOp(c.op) === z.op && (numV(c.a) === z.a && numV(c.b) === z.b || (z.op === 'x' && numV(c.a) === z.b && numV(c.b) === z.a));
       if (!keep) { o.a = clean(z.a); o.b = clean(z.b); delete o.layout; }
       if (z.op === 'x' && String(numV(o.b)).length > String(numV(o.a)).length) [o.a, o.b] = [o.b, o.a];

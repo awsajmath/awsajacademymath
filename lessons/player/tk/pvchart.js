@@ -134,10 +134,18 @@
   const startVal = cfg => { const w = mkRow(cfg.digits != null ? cfg.digits : cfg.n != null ? cfg.n : cfg.value); return w ? rowVal(w) : null; };
   // Compare (spec 1, "Compare 2 numbers"): the numbers to compare, read from the problem's words; the set-up's number is one of them
   const CMPW = /\b(greater|greatest|smaller|smallest|larger|largest|bigger|biggest|less|least|lowest|highest|compare|order|fewer|fewest|most|heavier|heaviest|lighter|lightest|taller|tallest|shorter|shortest|longer|longest|older|younger)\b|[<>]/i;
+  // the lesson's name can stand in the problem's words ("Compare and order numbers to 100,000"): its numbers and words are not the problem's
+  const noTitle = t => { const ti = String((window.LESSON || {}).title || '').trim(); return ti.length > 7 ? String(t || '').split(ti).join(' ') : String(t || ''); };
   function cmpNums(t, v) {
+    t = noTitle(t).replace(/\bbecause \d+ (?:is (?:greater|more|less) than|[<>]) \d+(?![\d,.]*\d)/gi, ' ');      // the reason's digits ("because 7 > 4") are not numbers to compare
+    t = t.replace(/\(\d+ (?:tenths|hundredths)[^)]*\)/g, ' ');
+    if (/\d-digit|\bis\s*_*\s*times\b/i.test(t)) return null;
+    if (/\d\s*(?:kg|km|L|m)(?![A-Za-z]).*\d\s*(?:g|mL|cm|mm|m)(?![A-Za-z])|\d\s*(?:g|mL|cm|mm|m)(?=\s|\d).*\d\s*(?:kg|km|L|m)(?![A-Za-z])/.test(t) && new Set([...t.matchAll(/\d\s*(kg|km|L|mL|cm|mm|g|m)(?![A-Za-z])/g)].map(x => x[1])).size > 1) return null;      // "800 g, 1 kg"
     // "4,597,0934,597,093": two numbers with commas run together; "8,849 mB6,190 m": a unit and the next letter
     t = String(t || '').replace(/(\d,\d{3})(?=\d{1,3},\d{3})/g, '$1 ').replace(/(?<=\d) ?(?:km|cm|mm|kg|mL|m|g|L)(?=[A-Z])/g, ' ');
     const two = t.trim().match(new RegExp(`^(?:★|\\s)*${NUM}\\s+${NUM}$`)); if (two && v != null && [two[1], two[2]].some(x => near(nv(x), v))) return [nv(two[1]), nv(two[2])];
+    // no compare: a digit to fill in ("12 ,345 < 127,345"), equal numbers to find, a number said in tenths or hundredths, two units, "=" already there
+    if (/\d ,\d{3}|\d,\s?[_□]|[_□]\s?,?\d/.test(t) || /\bequal to\b|=\s*(tenths|hundredths)|missing digit/i.test(t)) return null;
     if (!CMPW.test(t) || /\d\s*[+\-−–×÷*]\s*\d|\d\s+(more|less|fewer) than|\bround/i.test(t) || v == null) return null;
     let L = wordNums(t);
     if ((!L.some(x => near(x.n, v)) || L.some(x => x.n >= 1e7)) && Number.isInteger(v)) {
@@ -148,6 +156,8 @@
     }
     const last2 = /[<>]/.test(t) && t.match(new RegExp(`(?<![\\d.,])${NUM}\\s+(?:_+\\s*)?${NUM}\\s*\\.?\\s*$`));
     if (last2 && [nv(last2[1]), nv(last2[2])].some(x => near(x, v))) L = [1, 2].map(i => ({ s: last2[i], n: nv(last2[i]) }));
+    // "538,204 538,402  87,650 87,560": two comparisons; the first one, or the one with the set-up's number
+    if (/Write\s*[<>]/i.test(t) && L.length === 4) { const i = near(L[0].n, v) || near(L[1].n, v) ? 0 : 2; L = L.slice(i, i + 2); }
     // "247612247162 247,612 247,162": the digits in the picture's chart run together before the numbers themselves
     L = L.filter(x => x.n < 1e7 || L.length < 3);
     const out = []; L.forEach(x => { if (!out.some(y => near(y, x.n))) out.push(x.n); });
@@ -157,7 +167,7 @@
     return out;
   }
   function cmpPlan(S0, P) {
-    const t = String(P.text || ''), R = S0.rows, N = R.length, vals = R.map(rowVal), txt = R.map(rowTxt);
+    const t = noTitle(P.text), R = S0.rows, N = R.length, vals = R.map(rowVal), txt = R.map(rowTxt);
     if (N < 2 || N > 4) return null;
     const ord = /\border\b|\b(smallest|least|lowest) to\b|\b(greatest|largest|biggest|highest) to\b|ascending|descending/i.test(t);
     if (ord) return orderPlan(S0, P);
@@ -182,7 +192,8 @@
     }
     if (cand.length !== 1) return null;
     const ans = (P.ans || []).filter(Number.isFinite);
-    if (ans.length && !ans.some(x => near(x, vals[cand[0]]))) return null;     // the problem's answer is another number
+    // the problem's answer is another number (an answer of single digits, "2 < 4", is the place that decides)
+    if (ans.length && !ans.some(x => near(x, vals[cand[0]])) && ans.some(x => x >= 10 || x % 1 || vals.some(y => near(x, y)))) return null;
     const w = cand[0], E = TK.EQ, B = E.b, why = 'We compare the biggest place first.';
     let fin, eq;
     if (N === 2) {
@@ -250,8 +261,9 @@
      smallest." (its row numbered 1 and dimmed) "50,500 and 55,000: same ten thousands. Look at the thousands: 0 and 5."
      "0 thousands is less. So 5,550 < 50,500 < 55,000." More than 5 steps: no plan. */
   function orderPlan(S0, P) {
-    const t = String(P.text || ''), R = S0.rows, N = R.length, vals = R.map(rowVal), txt = R.map(rowTxt);
+    const t = noTitle(P.text), R = S0.rows, N = R.length, vals = R.map(rowVal), txt = R.map(rowTxt);
     if (N < 2 || N > 4 || new Set(vals.map(v => v.toFixed(3))).size < N) return null;
+    const an = (P.ans || []).filter(Number.isFinite); if (an.length > 2 && !vals.every(v => an.some(x => near(x, v)))) return null;      // the order in the answer has other numbers
     const desc = /\b(greatest|largest|biggest|highest) to\b|descending/i.test(t);
     const ks = [].concat(...R.map(w => Object.keys(w.d).map(Number))), TOP = Math.max(...ks), LOW = Math.min(...ks);
     const dg = (i, p) => R[i].d[p] || 0, has = (i, p) => R[i].d[p] != null, hi = p => [`.pv-col[data-col="${p}"]`];
@@ -1021,6 +1033,7 @@
     // Show me: the plan that fits the problem (compare, × ÷ 10, + and −, read a number: round 2, 12 Dec; one number, one
     // question: placeRead, 22 Dec); none when the set-up cannot work it out. Every step moves (stepAnim)
     demo(ctx, P) {
+      if (/missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
       const pl = this.plan(ctx, P || {}); if (!pl) return null;
       return Object.assign(pl, { eq: fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.anim || stepAnim(i) })) });
     },
@@ -1040,7 +1053,7 @@
     },
     // a problem that compares numbers ("Which is greater? 46, 64") loads them all, one row each (spec 1)
     fromProb(c, P) {
-      if (!c || c.rows) return null;
+      if (!c || c.rows || /missing digits?/i.test(String((P && P.text) || ''))) return null;
       const L = /%/.test((P && P.text) || '') ? null : cmpNums(P && P.text, startVal(c)); if (L) return { k: c.k || 'pvchart', rows: L };
       const K = P && pickNums(P, startVal(c)); if (K) return { k: c.k || 'pvchart', rows: K, pick: true };
       const v = P && startVal(c), M = v != null && Number.isFinite(+v) && /×/.test(P.text || '') ? placeRead(P, v) : null; return M && M.kind === 'mul' && nv(M.v) !== +v ? Object.assign({}, c, { digits: M.v }) : null;

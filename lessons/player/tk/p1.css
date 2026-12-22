@@ -29,6 +29,11 @@ html[data-tk-theme="dark"] .wyt .b10-hb { fill: var(--muted); }
 .wyt .b10-p.k2 .b10-b { fill: var(--b10-hun); } .wyt .b10-p.k2 .b10-gl { stroke: var(--b10-hun-gl); } .wyt .b10-p.k2 .b10-o { stroke: var(--b10-hun-edge); }
 .wyt .b10-p.k3 .b10-b { fill: var(--b10-th); } .wyt .b10-p.k3 .b10-gl { stroke: var(--b10-th-gl); } .wyt .b10-p.k3 .b10-o { stroke: var(--b10-th-edge); }
 .wyt .b10-hit { fill: transparent; }
+/* a block lit in Show me keeps its own look, with an orange glow round it (an orange outline hid the small blocks) */
+.wyt svg g.b10-p.wy-shi { filter: drop-shadow(0 0 2.5px var(--wy-shi)) drop-shadow(0 0 2.5px var(--wy-shi)); }
+.wyt svg g.b10-p.wy-shi > * { stroke: none; } .wyt svg g.b10-p.wy-shi > .b10-gl { stroke-width: var(--b10-gw, 1.6px); } .wyt svg g.b10-p.wy-shi > .b10-o { stroke-width: var(--b10-ow, 3px); }
+.wyt svg g.b10-p.wy-shi.k0 > .b10-o { stroke: var(--b10-one-edge); stroke-width: var(--b10-cw, 2.5px); } .wyt svg g.b10-p.wy-shi.k1 > .b10-gl { stroke: var(--b10-ten-gl); } .wyt svg g.b10-p.wy-shi.k1 > .b10-o { stroke: var(--b10-ten-edge); }
+.wyt svg g.b10-p.wy-shi.k2 > .b10-gl { stroke: var(--b10-hun-gl); } .wyt svg g.b10-p.wy-shi.k2 > .b10-o { stroke: var(--b10-hun-edge); } .wyt svg g.b10-p.wy-shi.k3 > .b10-gl { stroke: var(--b10-th-gl); } .wyt svg g.b10-p.wy-shi.k3 > .b10-o { stroke: var(--b10-th-edge); }
 .wyt .b10-p.sel .b10-o { stroke: var(--accent); stroke-width: 5; }
 .wyt .b10-p.new { animation: p1pop .45s ease-out; transform-box: fill-box; transform-origin: center; }
 @keyframes p1pop { from { opacity: .2; transform: scale(.85); } to { opacity: 1; transform: none; } }

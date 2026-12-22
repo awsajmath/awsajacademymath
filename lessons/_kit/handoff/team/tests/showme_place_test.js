@@ -14,7 +14,7 @@ const CASES = [
   ["column","subzero","g1-find-change-us-dollars-cents",11,-1,{"op":"-","a":100,"b":45},6,["55"]],
   ["column","decadd","g5-multiply-fractions-by-integers",1,2,{"op":"+","a":3.45,"b":1.2},6,["4.65"]],
   ["column","decsub","g5-area-of-any-triangle",1,2,{"op":"-","a":6.2,"b":2.5},5,["3.7"]],
-  ["column","miss","g2-add-two-numbers-across-a-100",12,-1,{"op":"+","a":346,"b":281},3,["1"]],
+  ["column","miss","g2-add-two-numbers-across-a-100",12,-1,{"op":"+","a":346,"b":281},0,[]],      // missing digits: the set-up holds the answer, no plan
   ["column","mul1","g5-area-and-perimeter",1,3,{"op":"x","a":345,"b":6},5,["2,070"]],
   ["column","short","g5-subtract-mixed-numbers",1,3,{"op":"÷","a":"2,016","b":6,"layout":"short"},6,["336"]],
   ["column","long1","g5-circles",4,1,{"op":"÷","a":"74","b":"2"},9,["37"]],
@@ -45,7 +45,8 @@ const CASES = [
   ["pvchart","pick","g4-numbers-to-1000000",12,-1,{"digits":834492,"show":"hidden","cols":["HTh","TTh","Th","H","T","O"]},3,["328,704"]],
   ["pvchart","cmp","g5-mixed-questions-with-fractions",1,3,{"cols":["O","t","h"],"digits":"0.70"},4,["0.7",">"]],
   ["pvchart","same","g5-compare-and-order-any-integers",18,2,{"digits":4597093},3,["="]],
-  ["pvchart","order","g5-compare-and-order-any-integers",12,-1,{"cols":["HTh","TTh","Th","H","T","O"],"digits":"127345"},4,["12 < 345 < 127,345"]],
+  ["pvchart","order","g4-compare-and-order-numbers-to-1000000",18,1,{"cols":["HTh","TTh","Th","H","T","O"],"digits":50500},4,["5,550 < 50,500 < 55,000"]],
+  ["pvchart","blankdigit","g5-compare-and-order-any-integers",12,-1,{"cols":["HTh","TTh","Th","H","T","O"],"digits":"127345"},0,[]],      // 127,345 > 12_,345: a digit to find, no compare plan
   ["pvchart","read","g5-place-value-within-1",7,-1,{"digits":"0.352","cols":["O","t","h","th"]},5,["0.352"]],
   ["pvchart","period","g5-read-and-write-numbers-to-10000000",8,-1,{"digits":2046143,"show":"hidden","cols":["M","HTh","TTh","Th","H","T","O"]},4,["2,046,143"]],
   ["pvchart","mul","g5-multiply-decimals-by-integers",8,-1,{"cols":["O","t"],"digits":"2.4"},4,["7.2"]],
