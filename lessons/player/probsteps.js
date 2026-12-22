@@ -1927,12 +1927,12 @@
   // jumps on a number line, not equal groups; SKIP is the size it counts in, set while that run's model is built
   let SKIPN = 0, SHARES = false;   // SHARES: the written steps deal or share, so the parts are the people or plates, not groups of that size
   const bareP = /^\s*\d+\s*×\s*\d+\s*=?\s*□?\s*$/;   // "10 × 7 =" and nothing else
-  const sumPic = pc => !!pc && !/<(circle|ellipse|image|path|polygon)\b/.test(pc.inner || '') && /^[\d\s×=□?]+$/.test(String(pc.inner || '').replace(/<[^>]*>/g, ' '));   // a picture that only writes the sum again
+  const sumPic = pc => !!pc && !/<(circle|ellipse|image|path|polygon)\b/.test(pc.inner || '') && /^\s*\d+\s*×\s*\d[\d\s=□?]*$/.test(String(pc.inner || '').replace(/<[^>]*>/g, ' '));   // a picture that only writes the sum again
   function skipOf(src) { if (!src || src.from !== 'write') return 0; if ((src.pic && !sumPic(src.pic)) || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '').replace(/\bgroups? of\b/gi, bareP.test(src.prompt || '') ? '' : '$&')))) return 0;   // an array, a bar or sharing keeps its own picture
     for (const x of src.steps || []) { const m = /\bcount (?:up )?in (\d+)s\b/i.exec(String(x.text || '')); if (m) return +m[1]; } return 0; }
   // "10 × 3 =" with nothing else to look at (no picture, or a picture of the sum itself), and steps that count in jumps
   function bareFact(it, src) { if (!bareP.test(String(src.prompt || '')) || !skipOf(src) || !/\bjumps?\b|\bcount in \d+s, \d+ times/i.test(src.steps.map(x => x.text).join(' '))) return false;
-    const t = String(cardPicHTML(it) || ''); return !t || (!/<(circle|image|img|ellipse)\b/.test(t) && /^[\d\s×=□?]*$/.test(t.replace(/<[^>]*>/g, ' '))); }
+    const t = String(cardPicHTML(it) || ''); return !t || (!/<(circle|image|img|ellipse)\b/.test(t) && /^\s*\d+\s*×\s*\d[\d\s=□?]*$/.test(t.replace(/<[^>]*>/g, ' '))); }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
     const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
