@@ -251,7 +251,7 @@
     g += gv ? T('sbt', sx + sb / 2, cy + 4, sg, sb * 0.7, C.ink) : R('sb', sx, cy - sb / 2, sb, sb, '#fff', sg ? C.bl : C.q, { sw: 4, dash: sg ? '' : '10 7', rx: 16 }) + T('sbt', sx + sb / 2, cy + 4, sg || '?', sb * 0.66, sg ? C.bk : C.q);
     return { g };
   }
-  const DRAW = { A: drawA, B: drawB, C: drawC, E: drawC, D: drawD, P: drawP };
+  const DRAW = { A: drawA, B: drawB, C: drawC, E: drawC, D: drawD, P: drawP, L: (V, bx) => drawL(V, bx) };
   function renderDemo(V, H) {
     // a short room (a side panel in Show me): no words under the picture (the step card says them)
     const nt = V.note && H >= 340 ? V.note : null, bot = nt ? 92 : 14, r = DRAW[V.look](V, { x: 20, y: 12, w: DW - 40, h: H - 12 - bot }, false);
@@ -404,7 +404,85 @@
     }
     return true;
   }
+  /* ---------------- the list look (22 Dec): 2 to 5 rows in columns. Money (riyals | dirhams), calculations (start | add),
+     two things needed; the column that decides boxed blue, a row that is out goes grey, a row's place in the order at its end */
+  function drawL(V, bx) {
+    const n = V.rows.length, nc = V.heads.length, hh = 58, rh = Math.min(118, (bx.h - hh - 10) / n), gap = Math.min(14, rh * 0.12), bh = rh - gap, ord = V.rows.some(r => r.o);
+    const fs = Math.min(66, bh * 0.62, ...V.rows.flatMap(r => r.c.map(t => 330 / (String(t).length * 0.62)))), nl = Math.max(...V.rows.map(r => r.n.length)), nfs = Math.min(46, bh * 0.5), nw = Math.max(70, nl * nfs * 0.6 + 26);
+    const cw = Math.min(330, (bx.w - nw - (ord ? 110 : 0)) / nc), W = nw + cw * nc + (ord ? 110 : 0), x0 = bx.x + (bx.w - W) / 2, y0 = bx.y + (bx.h - hh - rh * n) / 2, F = [['#FCE5CD', C.oe], ['#DDEFD2', C.ge]]; let g = '';
+    V.heads.forEach((h, j) => { g += T('h' + j, x0 + nw + cw * (j + 0.5), y0 + hh / 2, h, Math.min(34, cw / (h.length * 0.6)), V.hc === j ? C.bk : C.mut); });
+    V.rows.forEach((r, i) => {
+      const y = y0 + hh + rh * i, out = r.st === 'out', win = r.st === 'win';
+      g += T('n' + i, x0 + nw - 22, y + bh / 2 + 2, r.n, nfs, out ? C.same : win ? C.bk : C.ink, { a: 'end' });
+      r.c.forEach((t, j) => { g += R(`c${i}_${j}`, x0 + nw + cw * j + 4, y, cw - 8, bh, out ? '#F1EDE5' : F[j % 2][0], out ? C.line : F[j % 2][1], { rx: 10, sw: 3, o: i }) + T(`t${i}_${j}`, x0 + nw + cw * (j + 0.5), y + bh / 2 + 3, t, fs, out ? C.same : C.ink, { o: i }); });
+      if (r.o) g += T('o' + i, x0 + nw + cw * nc + 56, y + bh / 2 + 2, r.o, 40, C.bk);
+      if (win) g += R('hi' + i, x0 + nw - 3, y - 5, cw * nc + 6, bh + 10, 'none', C.bl, { sw: 6, rx: 14 });
+    });
+    if (V.hc != null) g += R('hic', x0 + nw + cw * V.hc - 1, y0 + 4, cw + 2, hh + rh * n - gap + 6, 'none', C.bl, { sw: 4, rx: 12, dash: '12 8' });
+    return { g };
+  }
+  const LV = (heads, rows, o) => Object.assign({ look: 'L', heads, rows: rows.map(r => Object.assign({}, r)) }, o || {}), tn = v => Number(v).toLocaleString('en-US', { maximumFractionDigits: 6 }), pick = (V, f, o) => LV(V.heads, V.rows.map((r, i) => Object.assign({}, r, f(r, i))), Object.assign({ note: V.note }, o));
+  const rowsOK = L => L.length > 1 && L.length < 6;
+  const amt = r => `QR ${tn(r.v[0])}${r.v[1] ? ` and ${r.v[1]} dh` : ''}`, plainEq = (q, a) => done => q + TK.EQ.a(done ? a : '', done), Wd = t => `<span class="eq-w">${esc(t)}</span>`;
+  // the one amount that is the most (or the least)
+  function mostOf(rows, most, who) {
+    const V = LV(['riyals', 'dirhams'], rows), s = most ? 1 : -1, best = Math.max(...rows.map(r => r.v[0] * s)) * s, on = rows.filter(r => r.v[0] === best), w = rows.slice().sort((p, q) => s * ((q.v[0] - p.v[0]) || (q.v[1] - p.v[1])))[0]; if (rows.filter(r => r.v[0] === w.v[0] && r.v[1] === w.v[1]).length > 1) return null;
+    const few = rows.length === 2, sup = most ? (few ? 'more' : 'the most') : (few ? 'less' : 'the least'), wi = rows.indexOf(w), fin = pick(V, (r, i) => ({ st: i === wi ? 'win' : 'out' }));
+    const st = [{ say: `Write each amount: riyals first, then dirhams.`, D: V }];
+    if (on.length > 1) { st.push({ say: `Riyals first. ${on.length} amounts have QR ${B(tn(best))}. ${on.length < rows.length ? 'The others are out.' : 'The riyals are the same.'}`, D: pick(V, r => on.includes(r) || r.v[0] === best ? {} : { st: 'out' }, { hc: 0 }) }); st.push({ say: `Now the dirhams: ${on.map(r => r.v[1]).join(' or ')}. ${w.v[1]} is ${on.length === 2 ? (most ? 'more' : 'less') : sup}.`, D: pick(V, r => r.v[0] === best ? {} : { st: 'out' }, { hc: 1 }) }); }
+    else st.push({ say: `Riyals first: ${rows.map(r => r.v[0]).join(', ')}. ${B(tn(best))} is ${sup}.`, D: pick(V, () => ({}), { hc: 0 }) });
+    const ans = who ? w.n : amt(w); st.push({ say: `${who ? `${Aa(w.n)} has ${sup}` : `${w.n}: ${Aa(amt(w))} is ${few ? (most ? 'greater' : 'less') : most ? 'the greatest' : 'the least'}`}.` + TK.EQ.end('A riyal is worth more than a dirham (QR 1 = 100 dh), so riyals decide first.', `Look at ${B('riyals')} first, then ${B('dirhams')}.`), D: fin });
+    return { ans, w, st, eq: plainEq(Wd(who ? `Has ${few ? (most ? 'more' : 'less') : sup}:` : most ? 'Greatest:' : 'Least:'), ans) };
+  }
+  function orderOf(rows, up) {
+    const s = up ? 1 : -1, L = rows.slice().sort((p, q) => s * ((p.v[0] - q.v[0]) || (p.v[1] - q.v[1]))), V = LV(['riyals', 'dirhams'], rows), R0 = [...new Set(L.map(r => r.v[0]))], ties = R0.filter(v => rows.filter(r => r.v[0] === v).length > 1), nth = ['1st', '2nd', '3rd', '4th', '5th'], at = r => L.findIndex(z => z.n === r.n);
+    if (L.some((r, i) => i && r.v[0] === L[i - 1].v[0] && r.v[1] === L[i - 1].v[1])) return null; const w = up ? 'smallest' : 'greatest', cm = up ? 'less' : 'more';
+    const st = [{ say: `Order from ${w}. Write each amount: riyals, then dirhams.`, D: V }, { say: `Riyals first, ${w} to ${up ? 'greatest' : 'smallest'}: ${R0.map(v => B(tn(v))).join(', ')}.`, D: pick(V, () => ({}), { hc: 0 }) }];
+    if (ties.length && ties.length < 3) st.push({ say: `Same riyals? Use the dirhams. ${ties.map(v => { const t = L.filter(r => r.v[0] === v); return `QR ${tn(v)}: ${t.map(r => r.v[1]).join(', then ')}.`; }).join(' ')}`, D: pick(V, () => ({}), { hc: 1 }) });
+    const A = L.map(r => r.n); st.push({ say: `In order: ${A.map(Aa).join(' ')}.` + TK.EQ.end(`Riyals are worth more, so they go first. The dirhams decide when the riyals are the same.`, `Same ${B('riyals')}? Look at the ${B('dirhams')}.`), D: pick(V, r => ({ o: nth[at(r)] })) }); void cm;
+    return { ans: A.join(', '), L, st, eq: plainEq(Wd('Order:'), A.join(', ')) };
+  }
+  function calcRows(C) {
+    const op = C[0].op, n = C.length; if (n < 2 || n > 4 || C.some(c => c.op !== op || (op === '-' && c.a < c.b))) return null; const pl = op === '+', val2 = c => pl ? c.a + c.b : c.a - c.b, v = C.map(val2), mx = Math.max(...v), wi = v.indexOf(mx), two = n === 2, tie = two && Math.abs(v[0] - v[1]) < 1e-9; if (!tie && v.filter(x => Math.abs(x - mx) < 1e-9).length > 1) return null;
+    const rows = C.map((c, i) => ({ n: 'ABCD'[i], c: [tn(c.a), `${pl ? '+' : '−'} ${tn(c.b)}`] })), V = LV(['start', pl ? 'add' : 'take away'], rows), sA = C.every(c => c.a === C[0].a), sB = C.every(c => c.b === C[0].b), T2 = c => `${tn(c.a)} ${pl ? '+' : '−'} ${tn(c.b)}`, w = C[wi], fin = pick(V, (r, i) => tie ? {} : { st: i === wi ? 'win' : 'out', o: '' }); let mid, rl, ec, hc, xt = null;
+    if (tie) { if (!(pl && C[0].a === C[1].b)) return null; mid = `Both add ${B(tn(C[0].a))} and ${B(tn(C[0].b))}. Only the order changed.`; rl = 'You can add in any order. The total is the same.'; ec = `${B('Add')} in any order: same total.`; }
+    else if (sA) { hc = 1; mid = `${two ? 'Both' : 'All'} start with ${B(tn(w.a))}. ${'ABCD'[wi]} ${pl ? 'adds' : 'takes away'} ${pl ? (two ? 'more' : 'the most') : two ? 'less' : 'the least'}: ${B(tn(w.b))}.`; rl = pl ? 'The start is the same. Add more and the total is greater.' : 'The start is the same. Take away less and more is left.'; ec = pl ? `${B('Add more')}: a greater total.` : `${B('Take away less')}: more is left.`; }
+    else if (sB) { hc = 0; mid = `${two ? 'Both' : 'All'} ${pl ? 'add' : 'take away'} ${B(tn(w.b))}. ${'ABCD'[wi]} starts with ${two ? 'more' : 'the most'}: ${B(tn(w.a))}.`; rl = `${pl ? 'We add' : 'We take away'} the same number, so the greater start gives the greater answer.`; ec = `${B('Start with more')}: a greater answer.`; }
+    else { if (!pl || two || C[0].a !== Math.min(...C.map(c => c.a)) || C[0].b !== Math.min(...C.map(c => c.b))) return null; const d = C.slice(1).map((c, i) => [c.a - C[0].a, c.b - C[0].b, 'BCD'[i]]); if (d.some(x => x[0] && x[1])) return null; xt = ['', ...d.map(x => `+${tn(x[0] || x[1])}`)]; mid = `Compare with A. ${d.map(x => `${x[2]} ${x[0] ? 'starts with' : 'adds'} ${B(tn(x[0] || x[1]))} more.`).join(' ')}`; rl = 'The extra amount tells you which total is the greatest.'; ec = `${B('More extra')}: a greater total.`; }
+    return { w, v, T2, tie, mk: sign => ({ st: [{ say: `Do not work them out. Write the ${two ? '2' : n} calculations in columns.`, D: V }, { say: mid, D: pick(V, (r, i) => xt ? { o: xt[i] } : {}, hc == null ? {} : { hc }) }, { say: (sign ? `So ${T2(C[0])} ${Aa(tie ? '=' : v[0] > v[1] ? '>' : '<')} ${T2(C[1])}.` : `So ${Aa(T2(w))} has the ${two ? 'greater' : 'greatest'} answer.`) + TK.EQ.end(rl, ec), D: fin }], eq: sign ? done => TK.EQ.g(T2(C[0])) + TK.EQ.a(tie ? '=' : v[0] > v[1] ? '>' : '<', done) + TK.EQ.g(T2(C[1])) : plainEq(Wd(two ? 'Greater:' : 'Greatest:'), T2(w)) }) };
+  }
+  function readP() { const el = TK.probEl && TK.probEl(); if (!el || !TK.FracShow) return null; const Q = TK.FracShow.read(el), z = t => String(t || '').replace(/★+/g, ' ').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/[−–]/g, '-').replace(/\s+/g, ' ').trim(); return { q: z(Q.q), A: z(Q.A), pic: Q.pic.map(z) }; }
+  const calcOf = t => { const m = String(t).replace(/^[a-d][):] ?/i, '').match(/^\s*(\d+(?:\.\d+)?) ([-+]) (\d+(?:\.\d+)?)\s*$/); return m ? { a: +m[1], op: m[2], b: +m[3] } : null; };
+  // calculations with one number the same: the 2 numbers alone (800 - 250 and 800 - 350: "250 < 350") give the wrong sign
+  function calcPlan(Z) {
+    const { q, A } = Z; let m; const N = '(\\d+(?:\\.\\d+)? [-+] \\d+(?:\\.\\d+)?)';
+    if ((m = q.match(new RegExp(`${N} \\[[^\\]]*\\] ${N}(?! ?[-+×÷])`))) && /<, > or =/.test(q)) { const r = calcRows([calcOf(m[1]), calcOf(m[2])]); if (!r) return null; const s = r.tie ? '=' : r.v[0] > r.v[1] ? '>' : '<'; return !A || A.trim()[0] === s ? r.mk(1) : null; }
+    const O = [...q.matchAll(/\{([^}]*)\}/g)].map(x => calcOf(x[1].trim())); if (O.length > 1 && O.every(Boolean) && /(?:greater|greatest) answer|answer is greater/i.test(q)) { const r = calcRows(O); return r && !r.tie && (!A || A.includes(`${r.w.a} ${r.w.op} ${r.w.b}`)) ? r.mk(0) : null; }
+    return null;
+  }
+  function listPlan(Z) {
+    const { q, A } = Z; let m; const M = 'QR (\\d+)(?: and (\\d+) dh)?', am = t => { const x = String(t).match(new RegExp(M)); return x ? [+x[1], +(x[2] || 0)] : null; }, mk = (n, v) => ({ n, v, c: [`QR ${tn(v[0])}`, `${v[1]} dh`] }), opts = [...q.matchAll(/\{([^}]*)\}/g)].map(x => x[1].trim());
+    if (/circle (?:the greatest|the least)|which amount is the (?:greatest|least)/i.test(q) && rowsOK(opts)) { const R0 = opts.map((t, i) => { const v = am(t); return v && mk('ABCDE'[i], v); }); if (R0.some(x => !x)) return null; const r = mostOf(R0, /greatest/i.test(q)); return r && (!A || new RegExp(`^${r.w.n}\\)`, 'i').test(A)) ? r : null; }
+    if (/^order from|order from (?:smallest|greatest)/i.test(q)) { const t = Z.pic.join(' '), R0 = [...t.matchAll(/\b([A-E]) QR (\d+)(?: and (\d+) dh)?/g)].map(x => mk(x[1], [+x[2], +(x[3] || 0)])); if (!rowsOK(R0)) return null; const r = orderOf(R0, /from smallest/i.test(q)); return r && (!A || A.startsWith(r.ans)) ? r : null; }
+    if ((m = q.match(new RegExp(`true or false\\? ${M} ([<>]) ${M}`, 'i')))) { const a = [+m[1], +(m[2] || 0)], b = [+m[4], +(m[5] || 0)], c = (a[0] - b[0]) || (a[1] - b[1]); if (!c) return null; const s = c > 0 ? '>' : '<', T = s === m[3], R0 = [mk('A', a), mk('B', b)], r = mostOf(R0, true); if (!r || (A && !new RegExp(T ? '^True' : '^False').test(A))) return null; const l = r.st[r.st.length - 1]; l.say = l.say.replace(/^.*?(?=<span class="dm-whyl")/, `${amt(R0[0])} ${Aa(s)} ${amt(R0[1])}. So it is ${Aa(T ? 'True' : 'False')}. `); if (l.say.indexOf(amt(R0[0])) !== 0) return null; r.eq = plainEq(Wd('True or false?'), T ? 'True' : 'False'); return r; }
+    if (/which class saves more|who has more|who saves more/i.test(q) && opts.length === 2) { const R0 = opts.map(o => { const x = q.match(new RegExp(`\\b${o.replace(/[^\w ]/g, '')} (?:has|saves) ${M}`)); return x && mk(o, [+x[1], +(x[2] || 0)]); }); if (R0.some(x => !x)) return null; const r = mostOf(R0, true, 1); return r && (!A || A.startsWith(r.w.n)) ? r : null; }
+    if ((m = q.match(new RegExp(`(\\w+) has ${M}\\. (\\w+) has ${M}\\. (\\w+) has more than \\1 but less than \\4\\.`))) && opts.length > 2 && opts.length < 5) {
+      const lo = [+m[2], +(m[3] || 0)], hi = [+m[5], +(m[6] || 0)], O = opts.map(am); if (O.some(x => !x || x[0] !== lo[0]) || lo[0] !== hi[0] || !(lo[1] < hi[1])) return null; const R0 = O.map((v, i) => mk('ABCDE'[i], v)), V = LV(['riyals', 'dirhams'], R0), lw = O.filter(v => v[1] <= lo[1]), hg = O.filter(v => v[1] >= hi[1]), ok = R0.filter(r => r.v[1] > lo[1] && r.v[1] < hi[1]); if (!ok.length || !lw.length || !hg.length || (A && (!ok.every(r => A.includes(amt(r))) || R0.some(r => !ok.includes(r) && A.includes(amt(r)))))) return null;
+      return { st: [{ say: `${m[7]} has more than QR ${lo[0]} and ${lo[1]} dh, less than QR ${hi[0]} and ${hi[1]} dh.`, D: V }, { say: `The riyals are the same. More than ${B(lo[1])} dh: ${lw.map(v => v[1]).join(', ')} is out.`, D: pick(V, r => r.v[1] <= lo[1] ? { st: 'out' } : {}, { hc: 1 }) }, { say: `Less than ${B(hi[1])} dh: ${hg.map(v => v[1]).join(', ')} is out.`, D: pick(V, r => ok.includes(r) || (r.v[1] > lo[1] && r.v[1] < hi[1]) ? {} : { st: 'out' }, { hc: 1 }) }, { say: `${m[7]} could have ${ok.map(r => `${Aa(r.n)} (${amt(r)})`).join(' or ')}.` + TK.EQ.end(`Between means more than ${lo[1]} dh and less than ${hi[1]} dh.`, `${B('Between')}: more than one, less than the other.`), D: pick(V, r => r.v[1] > lo[1] && r.v[1] < hi[1] ? { st: 'win' } : { st: 'out' }) }], eq: plainEq(Wd(`${m[7]} could have:`), ok.map(r => r.n).join(' and ')) };
+    }
+    if ((m = q.match(/(\w+) has (\d+) (\w+) and (\d+) ([\w ]+?)\. can \1 make (.+?)\?/i)) && /needs/.test(q)) { const nd = A.match(new RegExp(`needs (\\d+) ${m[3]} and (\\d+) ${m[5]}`)); if (!nd) return null; const h = [+m[2], +m[4]], n = [+nd[1], +nd[2]], ok = [h[0] >= n[0], h[1] >= n[1]], Y = ok[0] && ok[1]; if (!new RegExp(Y ? '^Yes' : '^No').test(A)) return null; const V = LV([m[3], m[5]], [{ n: 'has', c: h.map(String) }, { n: 'needs', c: n.map(String) }]), w = i => `${[m[3], m[5]][i][0].toUpperCase() + [m[3], m[5]][i].slice(1)}: ${h[i]} is ${h[i] > n[i] ? 'more than' : h[i] < n[i] ? 'less than' : 'equal to'} ${n[i]}. That is ${ok[i] ? 'enough' : 'not enough'}.`;
+      return { st: [{ say: `It needs ${B(n[0])} ${m[3]} and ${B(n[1])} ${m[5]}. ${m[1]} has ${h[0]} and ${h[1]}.`, D: V }, { say: w(0), D: pick(V, () => ({}), { hc: 0 }) }, { say: w(1), D: pick(V, () => ({}), { hc: 1 }) }, { say: `${Aa(Y ? 'Yes' : 'No')}, ${m[1]} can${Y ? '' : 'not'} make it.` + TK.EQ.end(Y ? 'There is enough of both.' : 'There is not enough of one of them.', `Check ${B('both')} numbers.`), D: pick(V, r => r.n === 'has' ? { st: 'win' } : {}) }], eq: plainEq(Wd('Enough?'), Y ? 'Yes' : 'No') }; }
+    if (/compare the wholes/i.test(q) && (m = A.match(/^(\d+) (\d+\/\d+) ([<>]) (\d+) (\d+\/\d+) and (\d+) (\d+\/\d+) ([<>]) (\d+) (\d+\/\d+)$/))) { const p = [[m[1], m[2], m[3], m[4], m[5]], [m[6], m[7], m[8], m[9], m[10]]]; if (p.some(x => (+x[0] > +x[3] ? '>' : '<') !== x[2] || x[0] === x[3])) return null; const V = p.map(x => LV(['wholes', 'parts'], [{ n: 'A', c: [x[0], x[1]] }, { n: 'B', c: [x[3], x[4]] }])), gt = x => `${x[0]} wholes is ${+x[0] > +x[3] ? 'more' : 'less'} than ${x[3]} wholes`, fn = (v, x) => pick(v, r => ({ st: (r.n === 'A') === (+x[0] > +x[3]) ? 'win' : 'out' }), { hc: 0 }), nb = (u, v) => `${u}\u00a0${v}`, se = (x, f) => `${nb(x[0], x[1])} ${f(x[2])} ${nb(x[3], x[4])}`;
+      return { st: [{ say: `Compare ${nb(p[0][0], p[0][1])} and ${nb(p[0][3], p[0][4])}. Look at the wholes first.`, D: pick(V[0], () => ({}), { hc: 0 }) }, { say: `${gt(p[0])}. So ${se(p[0], B)}.`, D: fn(V[0], p[0]) }, { say: `Now ${nb(p[1][0], p[1][1])} and ${nb(p[1][3], p[1][4])}. Wholes first.`, D: pick(V[1], () => ({}), { hc: 0 }) }, { say: `${gt(p[1])}. So ${se(p[1], Aa)}.` + TK.EQ.end('The wholes are different, so they decide. The parts are less than 1 whole.', `Compare the ${B('wholes')} first.`), D: fn(V[1], p[1]) }], eq: done => TK.EQ.g(p[0][0]) + TK.EQ.a(p[0][2], done) + TK.EQ.g(p[0][3]) + Wd('and') + TK.EQ.g(p[1][0]) + TK.EQ.a(p[1][2], done) + TK.EQ.g(p[1][3]) }; }
+    return null;
+  }
   function demo(ctx, P) {
+    if (!ctx.start) return null; let Z = null, r = null; const go = f => { try { return Z && f(Z); } catch (e) { if (window.__dbg) console.log(e.stack); return null; } }; try { Z = readP(); } catch (e) { Z = null; }
+    r = go(calcPlan); if (!r) { const d = demo0(ctx, P); if (d) return d; r = go(listPlan); }
+    if (!r || r.st.length < 3 || r.st.length > 6 || r.st.some(x => /NaN|undefined/.test(x.say))) return null; try { ctx._P = P; } catch (e) { /* tests */ }
+    return { look: 'L', steps: frameSteps(r.st), eq: done => { const s = ctx.s || {}; if (ctx.mode !== 'try') return r.eq(done); return TK.EQ.g(show(s.a)) + TK.EQ.a(right(s), !!s.all || !!(s.tr || {}).done) + TK.EQ.g(show(s.b)); } };
+  }
+  function demo0(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
