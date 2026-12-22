@@ -353,7 +353,7 @@
     const res = mxT(c, D), out = JSON.parse(JSON.stringify(base)), W0 = out.groups[0].wh;
     // cross out b's wholes (from the first) and its parts (from the end of the parts, the broken whole's parts after)
     let bw = -1;
-    if (brk) { bw = wa - 1; W0[bw].ring = 2; W0[bw].lab = `broken into ${D}/${D}`; W0[bw].lc = 'b'; }
+    if (brk) { bw = wa - 1; W0[bw].ring = 2; W0[bw].lab = `1 = ${D}/${D}`; W0[bw].lc = 'b'; }
     if (brk) {
       const V2 = JSON.parse(JSON.stringify(out)); V2.notes = [{ t: `Not enough ${U(D, 2)}: break 1 whole into ${D} ${U(D, D)}. ${mxT(ca, D)} = ${wa - 1 ? wa - 1 + ' ' : ''}${ra + D}/${D}.`, c: 'm' }];
       st.push({ say: `${ra ? `Only ${ra} ${U(D, ra)}` : `No ${U(D, 2)}`}: not enough to take away ${rb} ${U(D, rb)}. Break 1 whole into ${D} ${U(D, D)}: ${mxT(ca, D)} = ${wa - 1 ? wa - 1 + ' ' : ''}${ra + D}/${D}.`, D: V2 });
@@ -569,9 +569,10 @@
     key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
     // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, tk/fracplan.js)
     demo(ctx, P) {
-      const own = demo(ctx, P), X = TK.FracShow; if (!X) return own; const p = X.demo(ctx), v = own && own.tr.ans.c / own.tr.ans.d;
+      const own = demo(ctx, P), X = TK.FracShow; if (!X || !ctx.def) return own; const p = X.demo(ctx), v = own && own.tr.ans.c / own.tr.ans.d;
       // the shared steps win when the two do not agree; on its own, this tool's plan has to land on the lesson's answer
-      if (own && p) return typeof p.ans === 'number' && X.near(p.ans, v) ? own : p;
+      const same = { A: /^(to-improper|parts|count|claim)$/, B: /^(to-mixed|name-more|claim)$/, C: /^add/, D: /^sub/, E: /^(multiply|groups)$/ };
+      if (own && p) return typeof p.ans === 'number' && X.near(p.ans, v) && same[own.tr.kind].test(p.kind) ? own : p;
       return own && X.judge(ctx.loaded, X.keyOf(ctx.loaded, 'mixedfrac'), v) !== false ? own : p;
     },
     // fraction circles without the problem's numbers, or with its answer shaded, open with the problem's first fraction
