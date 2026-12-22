@@ -10,6 +10,14 @@ STATUS: audit fixes done. Every Make it and See it step has its own picture. 55 
 - The 2 new claims need Write it entries.
 - The open L5 faults in the review report are not touched here.
 
+## Write it (L5, 22 Dec)
+- 55 of 55 problems have a Write it entry (2 new: g5-divide-by-a-decimal exit-1, g5-multiply-decimals-by-decimals wedo-0).
+- How many: number line marked, both numbers in tenths or hundredths, the whole-number division, count the jumps. The quotient is only in the So line.
+- Fact pairs: 10 and 100 times smaller, move the digits; the So line gives both answers.
+- Columns: multiplier under the last digit, smallest place first. Division: set-up line first, one place a step. The digit of each place is working and stays in the steps.
+- Stories: step 1 reads the story and circles the numbers, step 2 draws the bar and names the missing part. The operation comes from the bar.
+- By decimals: the fact and the hundredths are card blanks, one line each. The decimal is only in the So line.
+
 ## Card faults (lesson data, for Tim)
 - None new. See the review report for lesson notes.
 

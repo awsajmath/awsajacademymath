@@ -118,17 +118,17 @@
  "pre-0": {
   "goal": "We find: QR 2.50 × 4.",
   "steps": [
-   "Write 2.50 with 4 under the ones.",
+   "Write 2.50. Write 4 under the last digit.",
    "Hundredths: 0 × 4 = 0.",
-   "Tenths: 5 × 4 = 20. Write 0, exchange 2 ones.",
-   "Ones: 2 × 4 = 8. 8 + 2 = 10.",
-   "Put the point in the answer, under the other point: 10.00.",
-   "So QR 2.50 × 4 = QR 10."
+   "Tenths: 5 × 4 = 20. Write 0. Exchange 20 tenths for 2 ones.",
+   "Ones: 2 × 4 = 8. Add the 2 ones. Write both digits.",
+   "Put the point in the answer, under the other point.",
+   "So QR 2.50 × 4 = QR 10.00. That is QR 10."
   ],
   "why": "We multiply each place, and 10 of one place make 1 of the next place.",
   "say": [
-   "Start with the hundredths.",
-   "10 or more: exchange.",
+   "I start with the hundredths.",
+   "10 or more: I exchange.",
    "QR 2.50 × 4 = QR 10."
   ],
   "answer": "QR 2.50 × 4 = QR 10."

@@ -245,20 +245,20 @@
  "pre-2": {
   "goal": "We find: 2.68 × 3.",
   "steps": [
-   "Write 2.68 with 3 under the ones.",
-   "Hundredths: 8 × 3 = 24. Write 4, exchange 2 tenths.",
-   "Tenths: 6 × 3 + 2 = 20. Write 0, exchange 2 ones.",
-   "Ones: 2 × 3 = 6. 6 + 2 = 8.",
+   "Write 2.68. Write 3 under the last digit.",
+   "Hundredths: 8 × 3 = 24. Write 4. Exchange 20 hundredths for 2 tenths.",
+   "Tenths: 6 × 3 = 18. Add the 2 tenths: 20. Write 0. Exchange 20 tenths for 2 ones.",
+   "Ones: 2 × 3 = 6. Add the 2 ones: 8.",
    "Put the point in the answer, under the other point.",
-   "So 2.68 × 3 is 8.04."
+   "So 2.68 × 3 = 8.04."
   ],
   "why": "We multiply each place, and 10 of one place make 1 of the next place.",
   "say": [
-   "Start with the hundredths.",
-   "10 or more: exchange.",
-   "2.68 × 3 is 8.04."
+   "I start with the hundredths.",
+   "10 or more: I exchange.",
+   "2.68 × 3 = 8.04."
   ],
-  "answer": "2.68 × 3 is 8.04."
+  "answer": "2.68 × 3 = 8.04."
  },
  "wedo-3": {
   "goal": "We find: the cost of 2 stickers, then circle it.",
