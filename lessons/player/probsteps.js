@@ -4061,7 +4061,7 @@
     for (const m of P.matchAll(E)) { if (/[\d.\u2044×÷+−=]\s*$/.test(P.slice(0, m.index)) && !/=\s*□\s*$|\d\s$/.test(P.slice(0, m.index))) continue;
       const first = (P.slice(0, m.index).match(/□/g) || []).length, n = (m[0].match(/□/g) || []).length, sh = m[0].replace(/\s+/g, ''); const nth = seen[sh] = (seen[sh] || 0) + 1;
       if (i < first || i >= first + n || n < 1) continue;
-      const re = new RegExp('(?<![\\d.\\u2044]|[×÷+−]\\s?)' + sh.replace(/[+]/g, '\\+').split('').join('\\s*').replace(/□/g, '(\\d[\\d,]*)') + '(?![\\d.]*\\s*[\\u2044×÷+−]|\\d|\\.\\d|\\s+r\\s)', 'g');
+      const re = new RegExp('(?<![\\d.\\u2044]|[×÷+−]\\s?)' + sh.split(/([×÷+−=])/).map(t => t === '+' ? '\\+' : t === '□' ? '(\\d[\\d,]*)' : t).join('\\s*') + '(?![\\d.]*\\s*[\\u2044×÷+−]|\\d|\\.\\d|\\s+r\\s)', 'g');
       for (let j = steps.length - 1; j >= 0; j--) { const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
           return o.length === 1 && near({ '×': a[0] * a[1], '÷': a[0] / a[1], '+': a[0] + a[1], '−': a[0] - a[1] }[o[0]], Number(t[1])); });
         if (h.length >= nth) return h[nth - 1][1 + i - first].replace(/,$/, ''); }
