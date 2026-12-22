@@ -337,5 +337,404 @@
    "0.45 + 0.3 = 0.75."
   ],
   "answer": "b) 0.75"
+ },
+ "wedo-2": {
+  "goal": "We decide: is Hamad right that 0.15 + 0.4 = 0.19?",
+  "steps": [
+   "0.4 is 4 tenths. That is 40 hundredths.",
+   "0.15 is 15 hundredths.",
+   "15 + 40 = 55 hundredths.",
+   "So circle False. 0.15 + 0.4 = 0.55, not 0.19. Hamad used 4 hundredths, not 4 tenths."
+  ],
+  "why": "Add tenths to tenths and hundredths to hundredths.",
+  "say": [
+   "0.4 is 4 tenths.",
+   "4 tenths is 40 hundredths.",
+   "15 and 40 make 55."
+  ],
+  "answer": "False. 0.15 + 0.4 = 0.55. 0.4 is 4 tenths, 40 hundredths.",
+  "pic": {
+   "fp": "5y55zd",
+   "make": [
+    [
+     "Make 0.15: 1 tenth and 5 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 1,
+        "h": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.4 under it. The 4 is in the tenths column.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 1,
+        "h": 5
+       },
+       {
+        "t": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Put them together. Count the tenths. Count the hundredths. Is it 0.19?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 5,
+        "h": 5
+       }
+      ],
+      "add": {
+       "t": 4
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at what Hamad did: 5 + 4 = 9 in the hundredths. Hamad used 4 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "hl": [
+       "h"
+      ],
+      "rows": [
+       "0.15",
+       "0.04",
+       "0.19"
+      ]
+     }
+    ],
+    [
+     "Write 0.4 in the chart. The 4 is 4 tenths, not 4 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "ring": [
+       [
+        1,
+        "t"
+       ]
+      ],
+      "hl": [
+       "t"
+      ],
+      "rows": [
+       "0.15",
+       "0.4"
+      ]
+     }
+    ],
+    [
+     "Shade 0.15: 15 squares. 0.4 is 4 tenths: 4 columns of 10, 40 more squares.",
+     {
+      "k": "sq100",
+      "n": 15,
+      "n2": 40,
+      "names": [
+       "15 and 40 squares"
+      ]
+     }
+    ],
+    [
+     "So count all the squares. Write the sum. Circle True or False.",
+     [
+      {
+       "k": "sq100",
+       "n": 15,
+       "n2": 40
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.15 + 0.4 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the sums that equal 0.6.",
+  "steps": [
+   "0.2 + 0.4 = 0.6. Yes.",
+   "0.25 + 0.35 = 0.60. It is the same as 0.6. Yes.",
+   "0.51 + 0.1 = 0.61. No.",
+   "0.3 + 0.03 = 0.33. No.",
+   "So circle 0.2 + 0.4 and 0.25 + 0.35."
+  ],
+  "why": "0.6 is 60 hundredths. The two parts must make 60 hundredths.",
+  "say": [
+   "0.6 is 60 hundredths.",
+   "25 and 35 make 60."
+  ],
+  "answer": "0.2 + 0.4 and 0.25 + 0.35 equal 0.6.",
+  "pic": {
+   "fp": "s34qve",
+   "make": [
+    [
+     "Make 0.2 + 0.4. Put the counters together. Do you have 6 tenths?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 2
+       },
+       {
+        "t": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.25 + 0.35. Put them together. Exchange 10 hundredths for 1 tenth.",
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "cnt": [
+        {
+         "t": 2,
+         "h": 5
+        },
+        {
+         "t": 3,
+         "h": 5
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "cnt": [
+        {
+         "t": 6
+        }
+       ],
+       "add": {
+        "t": 1
+       }
+      }
+     ]
+    ],
+    [
+     "Make 0.51 + 0.1. Are there any hundredths?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 5,
+        "h": 1
+       },
+       {
+        "t": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.3 + 0.03. How many tenths are there?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 3
+       },
+       {
+        "h": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "0.6 is 60 squares: 6 full columns. Shade 0.2 + 0.4: 20 and 40 squares.",
+     {
+      "k": "sq100",
+      "n": 20,
+      "n2": 40,
+      "names": [
+       "0.2 + 0.4"
+      ]
+     }
+    ],
+    [
+     "Shade 0.25 + 0.35: 25 and 35 squares.",
+     {
+      "k": "sq100",
+      "n": 25,
+      "n2": 35,
+      "names": [
+       "0.25 + 0.35"
+      ]
+     }
+    ],
+    [
+     "Shade 0.51 + 0.1: 51 and 10 squares.",
+     {
+      "k": "sq100",
+      "n": 51,
+      "n2": 10,
+      "names": [
+       "0.51 + 0.1"
+      ]
+     }
+    ],
+    [
+     "Shade 0.3 + 0.03: 30 and 3 squares.",
+     {
+      "k": "sq100",
+      "n": 30,
+      "n2": 3,
+      "names": [
+       "0.3 + 0.03"
+      ]
+     }
+    ],
+    [
+     "So circle every sum that shades 6 full columns and no more.",
+     {
+      "k": "cards",
+      "items": [
+       "0.2 + 0.4",
+       "0.25 + 0.35",
+       "0.51 + 0.1",
+       "0.3 + 0.03"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Rashid right that 0.63 − 0.1 = 0.62?",
+  "steps": [
+   "0.63 is 63 hundredths.",
+   "0.1 is 1 tenth. That is 10 hundredths, not 1 hundredth.",
+   "63 − 10 = 53 hundredths.",
+   "So circle False. 0.63 − 0.1 = 0.53, not 0.62. Rashid took away 1 hundredth."
+  ],
+  "why": "0.63 is 63 hundredths and 0.1 is 10 hundredths.",
+  "say": [
+   "0.1 is 1 tenth.",
+   "1 tenth is 10 hundredths.",
+   "63 minus 10 is 53."
+  ],
+  "answer": "False. 0.63 − 0.1 = 0.53. 0.1 is 1 tenth, 10 hundredths.",
+  "pic": {
+   "fp": "fjwch0",
+   "make": [
+    [
+     "Make 0.63: 6 tenths and 3 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 6,
+        "h": 3
+       }
+      ],
+      "rows": [
+       "0.63"
+      ]
+     }
+    ],
+    [
+     "0.1 is 1 tenth. Take away 1 tenth counter.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 6,
+        "h": 3
+       }
+      ],
+      "gone": {
+       "t": 1
+      }
+     }
+    ],
+    [
+     "Count what is left. Is it 0.62?",
+     "="
+    ]
+   ],
+   "see": [
+    [
+     "Look at what Rashid did. 63 − 1 takes away 1 hundredth.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 6,
+        "h": 3
+       }
+      ],
+      "gone": {
+       "h": 1
+      },
+      "rows": [
+       "0.62"
+      ]
+     }
+    ],
+    [
+     "Shade 0.1 and 0.01. 0.1 is 10 hundredths. It is not 1 hundredth.",
+     {
+      "k": "sq100",
+      "n": [
+       10,
+       1
+      ],
+      "names": [
+       "0.1",
+       "0.01"
+      ]
+     }
+    ],
+    [
+     "Write 0.63 − 0.1 in columns. The 1 goes under the tenths.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "0.63",
+       "0.1"
+      ],
+      "ans": "?",
+      "heads": true,
+      "hi": [
+       -1
+      ]
+     }
+    ],
+    [
+     "So take 1 tenth from 6 tenths. Write the answer. Circle True or False.",
+     "="
+    ]
+   ]
+  }
  }
 }

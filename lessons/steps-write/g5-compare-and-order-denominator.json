@@ -422,5 +422,139 @@
    "8 × 3 = 24."
   ],
   "answer": "(12 − 4) × 3 = 24."
+ },
+ "pre-1": {
+  "goal": "We find: the first common multiple of 4 and 6.",
+  "steps": [
+   "Count in 4s: 4, 8, 12, 16.",
+   "Count in 6s: 6, 12, 18.",
+   "Look for the first number in both lists.",
+   "So the first common multiple is 12."
+  ],
+  "why": "A common multiple is in both lists. We want the first one.",
+  "say": [
+   "Count in 4s.",
+   "Count in 6s.",
+   "12 is in both lists."
+  ],
+  "answer": "The first common multiple of 4 and 6 is 12.",
+  "pic": {
+   "fp": "4f531m",
+   "see": [
+    [
+     "Jump in 4s from 0. Each landing is a multiple of 4: 4, 8 and more.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 2,
+      "lab": 2,
+      "jumps": [
+       [
+        0,
+        4,
+        "4"
+       ],
+       [
+        4,
+        8,
+        "4"
+       ],
+       [
+        8,
+        12,
+        "4"
+       ],
+       [
+        12,
+        16,
+        "4"
+       ],
+       [
+        16,
+        20,
+        "4"
+       ],
+       [
+        20,
+        24,
+        "4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump in 6s under the line. Each landing is a multiple of 6: 6 and more.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        4,
+        "4"
+       ],
+       [
+        4,
+        8,
+        "4"
+       ],
+       [
+        8,
+        12,
+        "4"
+       ],
+       [
+        12,
+        16,
+        "4"
+       ],
+       [
+        16,
+        20,
+        "4"
+       ],
+       [
+        20,
+        24,
+        "4"
+       ],
+       [
+        0,
+        6,
+        "6",
+        "b"
+       ],
+       [
+        6,
+        12,
+        "6",
+        "b"
+       ],
+       [
+        12,
+        18,
+        "6",
+        "b"
+       ],
+       [
+        18,
+        24,
+        "6",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the first number after 0 where both jumps land.",
+     {
+      "+": 1,
+      "ask": [
+       12
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

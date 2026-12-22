@@ -307,5 +307,701 @@
   ],
   "answer": "89° acute, 91° obtuse, 174° obtuse, 90° right.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+ },
+ "warm-2": {
+  "goal": "We find: which is greater, 0.63 or 0.7.",
+  "steps": [
+   "0.63 has 6 tenths. It is 63 hundredths.",
+   "The other number has 7 tenths. It is 70 hundredths.",
+   "So 70 hundredths is more than 63 hundredths. 0.7 is greater."
+  ],
+  "why": "Compare the biggest place first. More digits does not mean a greater number.",
+  "say": [
+   "Compare the tenths first.",
+   "7 tenths is more than 6 tenths."
+  ],
+  "answer": "0.7 is greater than 0.63.",
+  "pic": {
+   "fp": "xkrr94",
+   "see": [
+    [
+     "Write both numbers in the chart. Compare the tenths first: 6 tenths and 7 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.63",
+       "0.7"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Shade each number on a hundred square. 0.7 is 7 full columns: 70 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       63,
+       70
+      ],
+      "names": [
+       "0.63",
+       "0.7"
+      ]
+     }
+    ],
+    [
+     "So see which one covers more. Write the greater number.",
+     "="
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the angle greater than 90° and less than 180°.",
+  "steps": [
+   "45° is less than 90°. No.",
+   "90° is equal to 90°, not greater. No.",
+   "200° is greater than 180°. No.",
+   "135° is greater than 90° and less than 180°. Yes.",
+   "So circle c) 135°."
+  ],
+  "why": "An angle between 90° and 180° is wider than a square corner. It is not a straight line yet.",
+  "say": [
+   "Greater than 90°.",
+   "Less than 180°.",
+   "Both must be true."
+  ],
+  "answer": "135° is greater than 90° and less than 180°.",
+  "pic": {
+   "fp": "uwsxg3",
+   "make": [
+    [
+     "Put a paper corner on the protractor. It is 90°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "prot": true
+     }
+    ],
+    [
+     "Open the angle maker until it is a straight line. It is 180°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        180,
+        "180°"
+       ]
+      ],
+      "prot": true
+     }
+    ],
+    [
+     "Make each angle on the card. Is it wider than the corner, and not as wide as the straight line?",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          45,
+          ""
+         ]
+        ],
+        "t": "a) 45°"
+       },
+       {
+        "parts": [
+         [
+          90,
+          ""
+         ]
+        ],
+        "t": "b) 90°"
+       },
+       {
+        "parts": [
+         [
+          135,
+          ""
+         ]
+        ],
+        "t": "c) 135°"
+       },
+       {
+        "parts": [
+         [
+          200,
+          ""
+         ]
+        ],
+        "t": "d) 200°"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 0° to 360°. Shade the part between 90° and 180°.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 90,
+      "shade": [
+       [
+        90,
+        180
+       ]
+      ],
+      "u": "°"
+     }
+    ],
+    [
+     "Put 45° and 90° on the line. 90 is on the edge. It is not greater than 90.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 90,
+      "shade": [
+       [
+        90,
+        180
+       ]
+      ],
+      "u": "°",
+      "pts": [
+       [
+        45,
+        "45"
+       ],
+       [
+        90,
+        "90"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 135° and 200° on the line. Look where each dot is.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 90,
+      "shade": [
+       [
+        90,
+        180
+       ]
+      ],
+      "u": "°",
+      "pts": [
+       [
+        45,
+        "45"
+       ],
+       [
+        90,
+        "90"
+       ],
+       [
+        135,
+        "135",
+        "g"
+       ],
+       [
+        200,
+        "200",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the angle inside the shaded part, not on the edge.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 360,
+       "step": 10,
+       "lab": 90,
+       "shade": [
+        [
+         90,
+         180
+        ]
+       ],
+       "u": "°",
+       "pts": [
+        [
+         45,
+         "45"
+        ],
+        [
+         90,
+         "90"
+        ],
+        [
+         135,
+         "135",
+         "g"
+        ],
+        [
+         200,
+         "200",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 45°",
+        "b) 90°",
+        "c) 135°",
+        "d) 200°"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each statement True or False?",
+  "steps": [
+   "2 right angles: 2 × 90 = 180. True.",
+   "A full turn: 4 × 90 = 360, not 300. False.",
+   "3 quarter turns: 3 × 90 = 270. True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "A quarter turn is a right angle: 90°. Count the 90s.",
+  "say": [
+   "A quarter turn is 90°.",
+   "A full turn is 360°."
+  ],
+  "answer": "The answers are True, False, True.",
+  "pic": {
+   "fp": "psc4as",
+   "make": [
+    [
+     "Cut a paper circle into 4 quarters. Each corner is 90°. Put 2 corners together. Count: 90, 180.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "turn": 360,
+      "t": "2 right angles"
+     }
+    ],
+    [
+     "Put all 4 corners together. This is a full turn. Count: 90, 180, 270, 360.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "turn": 360,
+      "t": "a full turn"
+     }
+    ],
+    [
+     "Take 1 corner away. This is 3 quarter turns. Count the 90s again.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "turn": 360,
+      "t": "3 quarter turns"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Line 1: 2 right angles. Make 2 jumps of 90. Is the end 180?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 90,
+      "u": "°",
+      "jumps": [
+       [
+        0,
+        90,
+        "90"
+       ],
+       [
+        90,
+        180,
+        "90"
+       ]
+      ]
+     }
+    ],
+    [
+     "Line 2: a full turn is 4 right angles. Make 4 jumps of 90. Is the end 300?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 90,
+      "u": "°",
+      "jumps": [
+       [
+        0,
+        90,
+        "90"
+       ],
+       [
+        90,
+        180,
+        "90"
+       ],
+       [
+        180,
+        270,
+        "90"
+       ],
+       [
+        270,
+        360,
+        "90"
+       ]
+      ],
+      "pts": [
+       [
+        300,
+        "300?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Line 3: 3 quarter turns. Make 3 jumps of 90. Is the end 270?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 90,
+      "u": "°",
+      "jumps": [
+       [
+        0,
+        90,
+        "90"
+       ],
+       [
+        90,
+        180,
+        "90"
+       ],
+       [
+        180,
+        270,
+        "90"
+       ]
+      ]
+     }
+    ],
+    [
+     "So decide for each line. Circle True or False.",
+     {
+      "k": "tab",
+      "head": [
+       "Statement",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "2 right angles = 180°",
+        "?"
+       ],
+       [
+        "A full turn = 300°",
+        "?"
+       ],
+       [
+        "3 quarter turns = 270°",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is a 360° turn the same as a 300° turn?",
+  "steps": [
+   "4 quarter turns are 4 × 90 = 360 degrees. You are back at the start.",
+   "300° stops before the start. 360 − 300 = 60, and 60° is missing.",
+   "So Amna's sentence is False. A 360° turn is a full turn."
+  ],
+  "why": "A full turn comes back to the start. 300° stops 60° too soon.",
+  "say": [
+   "360° is a full turn.",
+   "300° stops too soon."
+  ],
+  "answer": "False: a 360° turn is a full turn, and 300° stops 60° short.",
+  "pic": {
+   "fp": "k3ulv8",
+   "make": [
+    [
+     "Stand up. Point at the door. Make 4 quarter turns: 90°, 180°, 270°, 360°. Where do you point now?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Point at the door again. Make 3 quarter turns: 270°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ],
+       [
+        90,
+        "90°"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Turn 30° more. 270 + 30 = 300. Do you point at the door?",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°",
+        "o"
+       ],
+       [
+        90,
+        "90°",
+        "o"
+       ],
+       [
+        90,
+        "90°",
+        "o"
+       ],
+       [
+        30,
+        "30°",
+        "g"
+       ]
+      ],
+      "turn": 360
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a turn of 360° and a turn of 300° side by side.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          360,
+          ""
+         ]
+        ],
+        "t": "360°"
+       },
+       {
+        "parts": [
+         [
+          300,
+          ""
+         ]
+        ],
+        "t": "300°"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the end of each turn. The 300° turn leaves a gap.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          360,
+          ""
+         ]
+        ],
+        "t": "360°"
+       },
+       {
+        "parts": [
+         [
+          300,
+          ""
+         ],
+         [
+          60,
+          "gap",
+          "w"
+         ]
+        ],
+        "t": "300°"
+       }
+      ]
+     }
+    ],
+    [
+     "Find the gap on a line. From 300 to 360 is 60 more degrees.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 360,
+      "step": 10,
+      "lab": 60,
+      "u": "°",
+      "shade": [
+       [
+        300,
+        360
+       ]
+      ],
+      "pts": [
+       [
+        300,
+        "300°"
+       ],
+       [
+        360,
+        "360°",
+        "g"
+       ]
+      ],
+      "jumps": [
+       [
+        300,
+        360,
+        "60",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So decide: are the 2 turns the same? Circle True or False. Then name the 360° turn.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          360,
+          ""
+         ]
+        ],
+        "t": "?"
+       },
+       {
+        "parts": [
+         [
+          300,
+          ""
+         ],
+         [
+          60,
+          "60°",
+          "w"
+         ]
+        ],
+        "t": "300°"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

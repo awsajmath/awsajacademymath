@@ -267,5 +267,436 @@
    "The missing number is 35."
   ],
   "answer": "47 + 38 = 50 + 35. The missing number is 35."
+ },
+ "pre-2": {
+  "goal": "We find: how much pizza each person gets.",
+  "steps": [
+   "Cut 1 pizza into 4 equal parts.",
+   "Each person gets 1 of the 4 parts.",
+   "So 1 ÷ 4 = 1/4. Each person gets 1/4 of the pizza."
+  ],
+  "why": "4 equal parts make the whole. 1 part is one fourth.",
+  "say": [
+   "4 equal parts.",
+   "Each person gets one fourth."
+  ],
+  "answer": "Each person gets 1/4 of the pizza.",
+  "pic": {
+   "fp": "1xyah8k",
+   "see": [
+    [
+     "Draw 1 whole pizza for 4 people.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        1,
+        "1 pizza"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Cut it into 4 equal parts. Give each person 1 part.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        4,
+        "4 equal parts"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "So write the fraction of the pizza that 1 person gets.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "?"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: are 7 vans enough?",
+  "steps": [
+   "38 ÷ 5 = 7 r 3.",
+   "7 vans hold 7 × 5 = 35 people.",
+   "3 people are left. They need a van too.",
+   "So 7 + 1 = 8. Circle No. They need 8 vans."
+  ],
+  "why": "Everyone needs a seat. The 3 people left over need 1 more van.",
+  "say": [
+   "7 vans hold 35 people.",
+   "3 people are left.",
+   "They need 1 more van."
+  ],
+  "answer": "No. 3 people are left, and they need 8 vans.",
+  "pic": {
+   "fp": "x0zujz",
+   "make": [
+    [
+     "Take 38 counters for the 38 people.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 10,
+      "on": 38
+     }
+    ],
+    [
+     "Put 5 people in each van. Fill 7 vans: 35 people.",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 5,
+      "left": 3
+     }
+    ],
+    [
+     "Look at the counters at the side. Do these people have a van?",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 5,
+      "left": 3,
+      "names": "van"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 38 people, 5 per van and 7 vans.",
+     {
+      "k": "story",
+      "nums": [
+       "38 people",
+       "5 per van",
+       "7 vans"
+      ],
+      "q": "Are 7 vans right?"
+     }
+    ],
+    [
+     "Draw 7 vans of 5. 7 × 5 = 35 people.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "7 vans: 35 people",
+        "n": [
+         7,
+         5,
+         "5",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw all 38 people under it. 38 is longer than 35.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "vans",
+        "n": [
+         7,
+         5,
+         "5",
+         "o"
+        ]
+       },
+       {
+        "lab": "people",
+        "parts": [
+         [
+          35,
+          "35",
+          "g"
+         ],
+         [
+          3,
+          "3",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So look at the 3 people with no van. Circle Yes or No. Write how many vans.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "vans",
+        "n": [
+         7,
+         5,
+         "5",
+         "o"
+        ]
+       },
+       {
+        "lab": "people",
+        "parts": [
+         [
+          35,
+          "35",
+          "g"
+         ],
+         [
+          3,
+          "3",
+          "y"
+         ]
+        ],
+        "under": [
+         [
+          1,
+          1,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many buses, and how many empty seats.",
+  "steps": [
+   "All the children: 3 × 25 = 75.",
+   "75 ÷ 30 = 2 r 15. 2 buses are full.",
+   "15 children need a bus too: 2 + 1 = 3 buses.",
+   "3 buses have 3 × 30 = 90 seats.",
+   "So 90 − 75 = 15. They need 3 buses. 15 seats are empty."
+  ],
+  "why": "The children left over need 1 more bus. That bus is not full.",
+  "say": [
+   "75 children in all.",
+   "We need 3 buses.",
+   "15 seats are empty."
+  ],
+  "answer": "They need 3 buses, and 15 seats are empty.",
+  "pic": {
+   "fp": "1lz7nm0",
+   "make": [
+    [
+     "Make 3 classes of 25 with counters. Count them: 75 children.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 2,
+        "O": 5
+       },
+       {
+        "T": 2,
+        "O": 5
+       },
+       {
+        "T": 2,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "A bus has 30 seats. Fill 2 buses, 1 row for each bus: 60 children.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 30,
+      "top": "2 buses of 30"
+     }
+    ],
+    [
+     "75 − 60 = 15 children are left. Do they need a bus?",
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 30,
+       "top": "2 buses of 30"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 30,
+       "on": 15,
+       "top": "15 children left"
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3 classes, 25 and 30.",
+     {
+      "k": "story",
+      "nums": [
+       "3 classes",
+       "25 in a class",
+       "30 on a bus"
+      ],
+      "q": "How many buses? How many empty seats?"
+     }
+    ],
+    [
+     "Draw 3 classes of 25: 3 × 25 = 75 children.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "75 children",
+        "n": [
+         3,
+         25,
+         "25",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 75 children on buses of 30. 2 buses are full. 15 are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "75 children",
+        "parts": [
+         [
+          30,
+          "30",
+          "g"
+         ],
+         [
+          30,
+          "30",
+          "g"
+         ],
+         [
+          15,
+          "15",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Give the 15 children a bus too. It has 30 seats. Some seats are empty.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          30,
+          "30",
+          "g"
+         ],
+         [
+          30,
+          "30",
+          "g"
+         ],
+         [
+          15,
+          "15",
+          "y"
+         ],
+         [
+          15,
+          "?",
+          "w",
+          "d"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "bus"
+         ],
+         [
+          1,
+          1,
+          "bus"
+         ],
+         [
+          2,
+          3,
+          "bus"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many buses. Then write how many seats are empty.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          30,
+          "30",
+          "g"
+         ],
+         [
+          30,
+          "30",
+          "g"
+         ],
+         [
+          15,
+          "15",
+          "y"
+         ],
+         [
+          15,
+          "?",
+          "w",
+          "d"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "? buses"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

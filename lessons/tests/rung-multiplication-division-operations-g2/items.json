@@ -1069,10 +1069,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15,; 40",
+       "answer": "40; 90",
        "accept": [
-        "15,; 40",
-        "15,, 40"
+        "40; 90",
+        "40, 90"
        ],
        "paper_answer": "15, 40, 65, 90",
        "answer_full": "15, 40, 65, 90 · 40 and 90",
@@ -1111,9 +1111,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "469",
+       "answer": "470",
        "accept": [
-        "469"
+        "470"
        ],
        "paper_answer": "469 should be 470",
        "answer_full": "469 should be 470",

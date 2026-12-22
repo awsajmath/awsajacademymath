@@ -269,7 +269,222 @@
    "8,048 ÷ 4 = 2,012.",
    "It is true."
   ],
-  "answer": "True. 8,048 ÷ 4 = 2,012."
+  "answer": "True. 8,048 ÷ 4 = 2,012.",
+  "pic": {
+   "fp": "17nleno",
+   "make": [
+    [
+     "Make 8,048 with counters. There are 0 hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 8,
+        "T": 4,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Make 4 rows. Share the 8 thousands: 2 in each row.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "T": 4,
+         "O": 8
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 0 hundreds to share. The H column stays empty.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "T": 4,
+         "O": 8
+        }
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        }
+       ],
+       "hl": [
+        "H"
+       ]
+      }
+     ]
+    ],
+    [
+     "Share the tens: 1 in each row. Share the ones: 2 in each row. Is each row 2,012?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "T": 1,
+        "O": 2
+       },
+       {
+        "Th": 2,
+        "T": 1,
+        "O": 2
+       },
+       {
+        "Th": 2,
+        "T": 1,
+        "O": 2
+       },
+       {
+        "Th": 2,
+        "T": 1,
+        "O": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The card says each of the 4 equal parts is 2,012. Let us check.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "8,048",
+        "n": [
+         4,
+         1,
+         "2,012 ?",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Split 8,048 by place: 8,000, 40 and 8. The side is 4.",
+     {
+      "k": "area",
+      "w": [
+       8000,
+       40,
+       8
+      ],
+      "h": [
+       4
+      ],
+      "cells": [
+       [
+        "8,000",
+        "40",
+        "8"
+       ]
+      ],
+      "wl": [
+       "?",
+       "?",
+       "?"
+      ]
+     }
+    ],
+    [
+     "8,000 ÷ 4 = 2,000. 40 ÷ 4 = 10. 8 ÷ 4 = 2.",
+     {
+      "+": 1,
+      "wl": [
+       "2,000",
+       "10",
+       "2"
+      ]
+     }
+    ],
+    [
+     "Put the parts in a chart. There are no hundreds. Write 0 there.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "2,000 + 10 + 2",
+        "2,012"
+       ]
+      ],
+      "hl": [
+       "H"
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare your number with 2,012 on the card. Circle True or False.",
+     {
+      "+": 1,
+      "rows": [
+       [
+        "your number",
+        "2,012"
+       ],
+       [
+        "on the card",
+        "2,012"
+       ]
+      ],
+      "ring": []
+     }
+    ]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 462 rounded to the nearest 100.",
@@ -287,5 +502,539 @@
    "462 rounds to 500."
   ],
   "answer": "462 rounds to 500."
+ },
+ "pre-0": {
+  "goal": "We find: 480 ÷ 4.",
+  "steps": [
+   "We know 48 ÷ 4 = 12.",
+   "480 is 48 tens.",
+   "48 tens ÷ 4 = 12 tens.",
+   "So 480 ÷ 4 = 120."
+  ],
+  "why": "480 is 10 times 48. The answer is 10 times 12.",
+  "say": [
+   "480 is 48 tens.",
+   "48 tens ÷ 4 is 12 tens.",
+   "12 tens is 120."
+  ],
+  "answer": "480 ÷ 4 = 120.",
+  "pic": {
+   "fp": "18lm945",
+   "see": [
+    [
+     "We know 48 ÷ 4 = 12. Draw 48 in 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "48",
+        "n": [
+         4,
+         12,
+         "12",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "480 is 48 tens. Share 48 tens. Each part is 12 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "48 tens",
+        "n": [
+         4,
+         12,
+         "12 tens",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the number that is the same as 12 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "480",
+        "n": [
+         4,
+         12,
+         "12 tens",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 4,628 ÷ 2, one place at a time.",
+  "steps": [
+   "4 thousands ÷ 2 = 2 thousands.",
+   "6 hundreds ÷ 2 = 3 hundreds.",
+   "2 tens ÷ 2 = 1 ten.",
+   "8 ones ÷ 2 = 4 ones.",
+   "So the parts are 2, 3, 1 and 4, and this is the answer: 4,628 ÷ 2 = 2,314."
+  ],
+  "why": "Each place is shared into 2 equal parts. Then the parts make one number.",
+  "say": [
+   "2 thousands, 3 hundreds,",
+   "1 ten and 4 ones.",
+   "That is 2,314."
+  ],
+  "answer": "4,628 ÷ 2 = 2,314. The parts are 2 thousands, 3 hundreds, 1 ten and 4 ones.",
+  "pic": {
+   "fp": "3kjrc7",
+   "make": [
+    [
+     "Make 4,628 with counters: 4 thousands, 6 hundreds, 2 tens and 8 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 6,
+        "T": 2,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Make 2 rows. Share the 4 thousands: 2 thousands in each row.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "H": 6,
+         "T": 2,
+         "O": 8
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2
+        },
+        {
+         "Th": 2
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Share the 6 hundreds: 3 hundreds in each row.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "T": 2,
+         "O": 8
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2,
+         "H": 3
+        },
+        {
+         "Th": 2,
+         "H": 3
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Share the 2 tens. Then share the 8 ones. Read one row.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "T": 2,
+         "O": 8
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2,
+         "H": 3
+        },
+        {
+         "Th": 2,
+         "H": 3
+        }
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "÷ 2 means 2 equal parts. Draw a bar for 4,628. Cut it into 2 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "4,628",
+        "n": [
+         2,
+         1,
+         "?",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Split 4,628 by place: 4,000, 600, 20 and 8. The side is 2.",
+     {
+      "k": "area",
+      "w": [
+       4000,
+       600,
+       20,
+       8
+      ],
+      "h": [
+       2
+      ],
+      "cells": [
+       [
+        "4,000",
+        "600",
+        "20",
+        "8"
+       ]
+      ],
+      "wl": [
+       "?",
+       "?",
+       "?",
+       "?"
+      ]
+     }
+    ],
+    [
+     "4 thousands ÷ 2 = 2 thousands. 6 hundreds ÷ 2 = 3 hundreds.",
+     {
+      "+": 1,
+      "wl": [
+       "2,000",
+       "300",
+       "?",
+       "?"
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Now divide the 2 tens and the 8 ones by 2.",
+     {
+      "+": 1,
+      "hi": [
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how many of each place. Put the 4 parts together for one number.",
+     {
+      "+": 1,
+      "hi": []
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many boxes go on each truck.",
+  "steps": [
+   "Find the boxes first: 8,532 ÷ 9 = 948.",
+   "4 trucks share the boxes: 948 ÷ 4. Split 948 into 800, 120 and 28.",
+   "800 ÷ 4 = 200. 120 ÷ 4 = 30. 28 ÷ 4 = 7.",
+   "So 200 + 30 + 7 = 237. 237 boxes go on each truck."
+  ],
+  "why": "First the dates make boxes of 9. Then 4 trucks share the boxes equally.",
+  "say": [
+   "8,532 ÷ 9 = 948 boxes.",
+   "948 ÷ 4 = 237.",
+   "237 boxes on each truck."
+  ],
+  "answer": "237 boxes go on each truck.",
+  "pic": {
+   "fp": "gd57ef",
+   "make": [
+    [
+     "Act it out. Put 9 counters in a box. This is 1 box of dates.",
+     {
+      "k": "grp",
+      "n": 1,
+      "each": 9,
+      "as": "dot",
+      "names": "1 box"
+     }
+    ],
+    [
+     "8,532 ÷ 9 = 948, and that is how many boxes there are. Make 948 with counters.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 9,
+        "T": 4,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Make 4 rows for 4 trucks. Share the hundreds: 2 in each row. 1 hundred is left.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 1,
+         "T": 4,
+         "O": 8
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 2
+        },
+        {
+         "H": 2
+        },
+        {
+         "H": 2
+        },
+        {
+         "H": 2
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Exchange the 1 hundred for 10 tens. Share the 14 tens. Then share the ones the same way.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "T": 14,
+         "O": 8
+        }
+       ],
+       "add": {
+        "T": 10
+       }
+      },
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 2
+        },
+        {
+         "H": 2
+        },
+        {
+         "H": 2
+        },
+        {
+         "H": 2
+        }
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 8,532 dates, boxes of 9 and 4 trucks.",
+     {
+      "k": "story",
+      "nums": [
+       "8,532 dates",
+       "boxes of 9",
+       "4 trucks"
+      ],
+      "q": "How many boxes go on each truck?"
+     }
+    ],
+    [
+     "First find the boxes. Each box is a part of 9 dates. How many 9s are in 8,532?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "8,532 dates",
+        "parts": [
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          50,
+          "more 9s",
+          "o",
+          "d"
+         ],
+         [
+          9,
+          "9",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Split 8,532 into 8,100, 360 and 72. The 9s are 900 + 40 + 8 = 948 boxes.",
+     {
+      "k": "area",
+      "w": [
+       900,
+       40,
+       8
+      ],
+      "h": [
+       9
+      ],
+      "cells": [
+       [
+        "8,100",
+        "360",
+        "72"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now share the 948 boxes. 4 trucks take the same number. Draw 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "948 boxes",
+        "n": [
+         4,
+         1,
+         "?",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1 truck"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So divide 948 by 4. Split 948 into 800, 120 and 28 and add the 3 parts.",
+     {
+      "k": "area",
+      "w": [
+       200,
+       30,
+       7
+      ],
+      "h": [
+       4
+      ],
+      "cells": [
+       [
+        "800",
+        "120",
+        "28"
+       ]
+      ],
+      "wl": [
+       "?",
+       "?",
+       "?"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

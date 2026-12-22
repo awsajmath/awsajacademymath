@@ -296,7 +296,157 @@
    "2.05 is not equal."
   ],
   "answer": "2.50, 2.500 and 2 and 5 tenths are equal to 2.5.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "94cj0r",
+   "make": [
+    [
+     "Make 2.5 with counters: 2 ones and 5 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make 2.50 under it. 0 hundredths means no hundredth counters. Does it look the same?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5
+       },
+       {
+        "O": 2,
+        "t": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Now make 2.05 under 2.5. Does it look the same?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5
+       },
+       {
+        "O": 2,
+        "h": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make 2.005 under 2.5. Does it look the same?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 5
+       },
+       {
+        "O": 2,
+        "th": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 2.5 in the chart: 2 ones and 5 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "2.5"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Write 2.50 and 2.500 under it. Look at the 5. The end zeros add nothing.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "2.5",
+       "2.50",
+       "2.500"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Write 2.05 and 2.005. Look at the 5 again. Now it is in a new place.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "2.5",
+       "2.50",
+       "2.500",
+       "2.05",
+       "2.005"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "2 and 5 tenths in words: 2 ones and 5 tenths. Compare it with 2.5.",
+     {
+      "k": "pv",
+      "cols": "O . t",
+      "rows": [
+       [
+        "2.5",
+        "2.5"
+       ],
+       [
+        "2 and 5 tenths",
+        "2.5"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "So circle every number with 2 ones and 5 tenths, and nothing more.",
+     {
+      "k": "cards",
+      "items": [
+       "2.50",
+       "2.05",
+       "2.500",
+       "2.005",
+       "2 and 5 tenths"
+      ],
+      "w": 3
+     }
+    ]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the masses in order, smallest first.",
@@ -330,7 +480,130 @@
    "Count on in thousandths.",
    "Pick one."
   ],
-  "answer": "Any number from 0.401 to 0.409, for example 0.4 < 0.405 < 0.41."
+  "answer": "Any number from 0.401 to 0.409, for example 0.4 < 0.405 < 0.41.",
+  "note": "Many answers are possible: any number from 0.401 to 0.409, and longer decimals such as 0.4055.",
+  "pic": {
+   "fp": "l0xslf",
+   "make": [
+    [
+     "Make 0.4 and 0.41 with counters. 0.41 has 1 more hundredth.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       },
+       {
+        "t": 4,
+        "h": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange the 1 hundredth for 10 thousandths. It is still 0.41.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       },
+       {
+        "t": 4,
+        "th": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Take some thousandths away, but not all. Read your number. It is between 0.4 and 0.41.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       },
+       {
+        "t": 4,
+        "th": 10
+       }
+      ],
+      "hl": [
+       "th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write both numbers with 3 places. 0.4 = 0.400 and 0.41 = 0.410.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "0.400",
+       "0.410"
+      ]
+     }
+    ],
+    [
+     "Put them at the ends of a line. There are 10 equal jumps. Each jump is 0.001.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.41,
+      "step": 0.001,
+      "lab": "ends",
+      "fmt": "d3"
+     }
+    ],
+    [
+     "The numbers between are greater than 0.400 and less than 0.410.",
+     {
+      "k": "line",
+      "lo": 0.4,
+      "hi": 0.41,
+      "step": 0.001,
+      "lab": "ends",
+      "fmt": "d3",
+      "shade": [
+       [
+        0.4,
+        0.41
+       ]
+      ]
+     }
+    ],
+    [
+     "So pick one mark inside the line. Count the jumps from 0.400 and write it.",
+     [
+      {
+       "k": "line",
+       "lo": 0.4,
+       "hi": 0.41,
+       "step": 0.001,
+       "lab": "ends",
+       "fmt": "d3",
+       "shade": [
+        [
+         0.4,
+         0.41
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.4 < ? < 0.41"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Noor right that 0.8 is less than 0.75?",
@@ -346,7 +619,144 @@
    "8 tenths is more.",
    "Noor is not right."
   ],
-  "answer": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75."
+  "answer": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75.",
+  "pic": {
+   "fp": "y9jx9k",
+   "make": [
+    [
+     "Take a hundred square. For 0.8, shade 8 columns.",
+     {
+      "k": "sq100",
+      "n": [
+       80
+      ],
+      "names": [
+       "0.8"
+      ]
+     }
+    ],
+    [
+     "Take one more. For 0.75, shade 7 columns and 5 small squares.",
+     {
+      "k": "sq100",
+      "n": [
+       80,
+       75
+      ],
+      "names": [
+       "0.8",
+       "0.75"
+      ]
+     }
+    ],
+    [
+     "Count the full columns on each square. Which number covers more?",
+     [
+      {
+       "k": "sq100",
+       "n": [
+        80,
+        75
+       ],
+       "names": [
+        "0.8",
+        "0.75"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "8 columns",
+        "7 columns and 5 squares"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Write 0.8 and 0.75 in the chart. Each digit goes in its own place.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.8",
+       "0.75"
+      ]
+     }
+    ],
+    [
+     "Write 0.8 as 0.80. The end zero adds nothing.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.80",
+       "0.75"
+      ]
+     }
+    ],
+    [
+     "Compare the tenths first. Noor compares 8 and 75, but the 8 is 8 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.80",
+       "0.75"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Put both numbers on a line. Which one is farther right?",
+     {
+      "k": "line",
+      "lo": 0.7,
+      "hi": 0.85,
+      "step": 0.01,
+      "lab": 0.05,
+      "fmt": "d2",
+      "pts": [
+       [
+        0.8,
+        "0.8"
+       ],
+       [
+        0.75,
+        "0.75",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So decide: is 0.8 less than 0.75? Circle Yes or No. Explain with tenths.",
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "0.80",
+        "0.75"
+       ],
+       "hl": [
+        "t"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "Yes",
+        "No"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 503 − 276 = .",
@@ -365,5 +775,99 @@
    "503 − 276 = 227."
   ],
   "answer": "503 − 276 = 227."
+ },
+ "warm-2": {
+  "goal": "We find: 1 fourth of 24.",
+  "steps": [
+   "1 fourth is 1 of 4 equal parts.",
+   "Share 24 into 4 equal parts.",
+   "So 24 ÷ 4 = 6. 1 fourth of 24 is 6."
+  ],
+  "why": "To find 1 fourth, divide by 4.",
+  "say": [
+   "Share 24 into 4 equal parts.",
+   "1 fourth of 24 is 6."
+  ],
+  "answer": "1 fourth of 24 is 6.",
+  "pic": {
+   "fp": "9ivmjo",
+   "see": [
+    [
+     "Draw a bar for 24. Cut it into 4 equal parts. Each part is 1/4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         6,
+         "1/4",
+         "w"
+        ],
+        "top": "24"
+       }
+      ]
+     }
+    ],
+    [
+     "Shade 1 part. This is 1 fourth of 24.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         6,
+         "",
+         "o"
+        ],
+        "shade": 1,
+        "top": "24",
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So share 24 into the 4 parts. Write how much is in 1 part.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          4,
+          6,
+          "",
+          "o"
+         ],
+         "shade": 1,
+         "top": "24",
+         "under": [
+          [
+           0,
+           0,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "24 ÷ 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

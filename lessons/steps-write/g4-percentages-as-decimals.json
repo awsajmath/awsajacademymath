@@ -118,7 +118,156 @@
    "5% is 5 hundredths.",
    "5 hundredths is 0.05."
   ],
-  "answer": "b) 0.05 is equal to 5%."
+  "answer": "b) 0.05 is equal to 5%.",
+  "pic": {
+   "fp": "7w7mu4",
+   "make": [
+    [
+     "Take a hundred square. Shade 5 small squares. This is 5%.",
+     {
+      "k": "sq100",
+      "n": [
+       5
+      ],
+      "names": [
+       "5%"
+      ]
+     }
+    ],
+    [
+     "Take one more. For 0.5, shade 5 columns. Is it the same as 5%?",
+     {
+      "k": "sq100",
+      "n": [
+       5,
+       50
+      ],
+      "names": [
+       "5%",
+       "0.5"
+      ]
+     }
+    ],
+    [
+     "Make 5% with counters. 1 small square is 1 hundredth. Read the number.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "h": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "5% means 5 out of 100. That is 5 hundredths.",
+     {
+      "k": "sq100",
+      "n": [
+       5
+      ],
+      "names": [
+       "5%"
+      ]
+     }
+    ],
+    [
+     "Write the 4 choices in a chart.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       [
+        "a",
+        "0.5"
+       ],
+       [
+        "b",
+        "0.05"
+       ],
+       [
+        "c",
+        "5.0"
+       ],
+       [
+        "d",
+        "0.005"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the hundredths column. We need a 5 in this place.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       [
+        "a",
+        "0.5"
+       ],
+       [
+        "b",
+        "0.05"
+       ],
+       [
+        "c",
+        "5.0"
+       ],
+       [
+        "d",
+        "0.005"
+       ]
+      ],
+      "hl": [
+       "h"
+      ]
+     }
+    ],
+    [
+     "So circle the number with 5 hundredths.",
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h th",
+       "rows": [
+        [
+         "a",
+         "0.5"
+        ],
+        [
+         "b",
+         "0.05"
+        ],
+        [
+         "c",
+         "5.0"
+        ],
+        [
+         "d",
+         "0.005"
+        ]
+       ],
+       "hl": [
+        "h"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 0.5",
+        "b) 0.05",
+        "c) 5.0",
+        "d) 0.005"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Laith right that 0.6 is 6%?",
@@ -148,7 +297,156 @@
    "Same form first.",
    "Then compare."
   ],
-  "answer": "0.34 < 87%, 0.24 < 42% and 60% = 0.6."
+  "answer": "0.34 < 87%, 0.24 < 42% and 60% = 0.6.",
+  "pic": {
+   "fp": "b3gmjf",
+   "make": [
+    [
+     "Shade 0.34 and 87% on 2 hundred squares. Which one covers more?",
+     {
+      "k": "sq100",
+      "n": [
+       34,
+       87
+      ],
+      "names": [
+       "0.34",
+       "87%"
+      ]
+     }
+    ],
+    [
+     "Shade 0.24 and 42%. Which one covers more?",
+     {
+      "k": "sq100",
+      "n": [
+       24,
+       42
+      ],
+      "names": [
+       "0.24",
+       "42%"
+      ]
+     }
+    ],
+    [
+     "Shade 60% and 0.6. 0.6 is 6 full columns. Does one cover more?",
+     {
+      "k": "sq100",
+      "n": [
+       60,
+       60
+      ],
+      "names": [
+       "60%",
+       "0.6"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Change each decimal to a percent. Hundredths tell how many out of 100.",
+     {
+      "k": "tab",
+      "head": [
+       "Decimal",
+       "Hundredths",
+       "Percent"
+      ],
+      "rows": [
+       [
+        "0.34",
+        "34",
+        "34%"
+       ],
+       [
+        "0.24",
+        "24",
+        "24%"
+       ],
+       [
+        "0.6 = 0.60",
+        "60",
+        "60%"
+       ]
+      ]
+     }
+    ],
+    [
+     "First pair: put 0.34 and 87% on a percent line. Which one is farther right?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "u": "%",
+      "lab": 20,
+      "pts": [
+       [
+        34,
+        "0.34"
+       ],
+       [
+        87,
+        "87%",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Second pair: put 0.24 and 42% on the line. Which one is farther right?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "u": "%",
+      "lab": 20,
+      "pts": [
+       [
+        24,
+        "0.24"
+       ],
+       [
+        42,
+        "42%",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Last pair: put 0.6 and 60% on the line. Look: is it 1 place or 2?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "u": "%",
+      "lab": 20,
+      "pts": [
+       [
+        60,
+        "0.6 and 60%"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write <, > or = in each box.",
+     {
+      "k": "eq",
+      "rows": [
+       "0.34 ? 87%",
+       "0.24 ? 42%",
+       "60% ? 0.6"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 0.4 as a percent, and the decimal for 90%.",
@@ -211,7 +509,148 @@
    "Same form first.",
    "Then compare."
   ],
-  "answer": "0.2 = 20%, 0.01 < 10% and 0.56 > 51%."
+  "answer": "0.2 = 20%, 0.01 < 10% and 0.56 > 51%.",
+  "pic": {
+   "fp": "1nq2dva",
+   "make": [
+    [
+     "Shade 0.2 and 20% on 2 hundred squares. 0.2 is 2 full columns. Does one cover more?",
+     {
+      "k": "sq100",
+      "n": [
+       20,
+       20
+      ],
+      "names": [
+       "0.2",
+       "20%"
+      ]
+     }
+    ],
+    [
+     "Shade 0.01 and 10%. 0.01 is 1 small square. Which one covers more?",
+     {
+      "k": "sq100",
+      "n": [
+       1,
+       10
+      ],
+      "names": [
+       "0.01",
+       "10%"
+      ]
+     }
+    ],
+    [
+     "Shade 0.56 and 51%. Which one covers more?",
+     {
+      "k": "sq100",
+      "n": [
+       56,
+       51
+      ],
+      "names": [
+       "0.56",
+       "51%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "A percent is out of 100. Write each percent as hundredths in the chart.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "20%",
+        "0.20"
+       ],
+       [
+        "10%",
+        "0.10"
+       ],
+       [
+        "51%",
+        "0.51"
+       ]
+      ]
+     }
+    ],
+    [
+     "First pair: 0.2 and 20%. Compare the tenths, then the hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "0.2",
+        "0.20"
+       ],
+       [
+        "20%",
+        "0.20"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Second pair: 0.01 and 10%. Compare the tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "0.01",
+        "0.01"
+       ],
+       [
+        "10%",
+        "0.10"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Last pair: 0.56 and 51%. The tenths are the same. Compare the hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "0.56",
+        "0.56"
+       ],
+       [
+        "51%",
+        "0.51"
+       ]
+      ],
+      "hl": [
+       "h"
+      ]
+     }
+    ],
+    [
+     "So write <, > or = in each box.",
+     {
+      "k": "eq",
+      "rows": [
+       "0.2 ? 20%",
+       "0.01 ? 10%",
+       "0.56 ? 51%"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the missing part as a decimal.",
@@ -293,7 +732,208 @@
    "Greater means more than 0.5."
   ],
   "answer": "0.6, 0.55 and 0.9 are greater than 50%.",
-  "note": "The card's choice list runs together in the lesson text (\"0.50.60.490.050.550.9\"); read with the key as 0.5, 0.6, 0.49, 0.05, 0.55, 0.9."
+  "note": "The card's choice list runs together in the lesson text (\"0.50.60.490.050.550.9\"); read with the key as 0.5, 0.6, 0.49, 0.05, 0.55, 0.9.",
+  "pic": {
+   "fp": "bt2w92",
+   "make": [
+    [
+     "Take a hundred square. For 50%, shade 5 full columns: 50 small squares.",
+     {
+      "k": "sq100",
+      "n": [
+       50
+      ],
+      "names": [
+       "50%"
+      ]
+     }
+    ],
+    [
+     "Take a new square. Shade 0.6 next to it. Does it cover more than 50%?",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       60
+      ],
+      "names": [
+       "50%",
+       "0.6"
+      ]
+     }
+    ],
+    [
+     "Now shade 0.49 and 0.05. Does each one cover more than 50%?",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       49,
+       5
+      ],
+      "names": [
+       "50%",
+       "0.49",
+       "0.05"
+      ]
+     }
+    ],
+    [
+     "Shade 0.55, 0.9 and 0.5. Look for the ones that cover more than 50%.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       55,
+       90,
+       50
+      ],
+      "names": [
+       "50%",
+       "0.55",
+       "0.9",
+       "0.5"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "50% is half of the line from 0 to 1. Mark it: 50% = 0.5.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "lab": [
+       0,
+       0.5,
+       1
+      ],
+      "pts": [
+       [
+        0.5,
+        "50%",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Greater than 50% is to the right of the mark. Shade this part.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "lab": [
+       0,
+       0.5,
+       1
+      ],
+      "pts": [
+       [
+        0.5,
+        "50%",
+        "b"
+       ]
+      ],
+      "shade": [
+       [
+        0.5,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 0.05, 0.5, 0.6 and 0.9 on the line. 0.5 is on the mark: it is equal.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "lab": [
+       0,
+       0.5,
+       1
+      ],
+      "pts": [
+       [
+        0.5,
+        "0.5",
+        "b"
+       ],
+       [
+        0.05,
+        "0.05"
+       ],
+       [
+        0.6,
+        "0.6"
+       ],
+       [
+        0.9,
+        "0.9"
+       ]
+      ],
+      "shade": [
+       [
+        0.5,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closer, near the mark. Put 0.49 and 0.55. Which side is each one on?",
+     {
+      "k": "line",
+      "lo": 0.45,
+      "hi": 0.6,
+      "step": 0.01,
+      "lab": 0.05,
+      "fmt": "d2",
+      "pts": [
+       [
+        0.5,
+        "50%",
+        "b"
+       ],
+       [
+        0.49,
+        "0.49"
+       ],
+       [
+        0.55,
+        "0.55"
+       ]
+      ],
+      "shade": [
+       [
+        0.5,
+        0.6
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every number to the right of the mark. Do not circle an equal one.",
+     {
+      "k": "cards",
+      "items": [
+       "0.5",
+       "0.6",
+       "0.49",
+       "0.05",
+       "0.55",
+       "0.9"
+      ],
+      "w": 6
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Saad right that 4% is 0.4?",

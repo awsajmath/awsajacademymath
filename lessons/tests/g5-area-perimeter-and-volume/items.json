@@ -398,9 +398,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1046,9 +1046,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1694,9 +1694,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½",
+       "answer": "1 1/2",
        "accept": [
-        "1¾ − ¼ = 1½"
+        "1 1/2"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",

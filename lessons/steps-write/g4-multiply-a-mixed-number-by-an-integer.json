@@ -325,5 +325,1848 @@
    "The denominator stays 5."
   ],
   "answer": "6/5"
+ },
+ "wedo-2": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "Line 1: 2 × 1 = 2 and 2 × 1/3 = 2/3. That is 2 2/3: true.",
+   "Line 2: 3 × 2 = 6 and 3 × 1/4 = 3/4. That is 6 3/4, not 6 1/4: false.",
+   "So 1 1/3 × 2 = 2 2/3 is True. 2 1/4 × 3 = 6 1/4 is False."
+  ],
+  "why": "Multiply the wholes and the fraction. In line 2 the fraction was not multiplied.",
+  "say": [
+   "Multiply the wholes.",
+   "Multiply the fraction too."
+  ],
+  "answer": "1 1/3 × 2 = 2 2/3: True. 2 1/4 × 3 = 6 1/4: False (it is 6 3/4).",
+  "pic": {
+   "fp": "1iatnp1",
+   "make": [
+    [
+     "Line 1: build 1 1/3 with strips. Build it 2 times.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        3,
+        "1 1/3"
+       ],
+       [
+        4,
+        3,
+        "1 1/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the whole strips together. Put the thirds together. Count both. Is it 2 2/3?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Line 2: build 2 1/4 with strips. Build it 3 times.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        9,
+        4,
+        "2 1/4"
+       ],
+       [
+        9,
+        4,
+        "2 1/4"
+       ],
+       [
+        9,
+        4,
+        "2 1/4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the whole strips together. Put the fourths together. Count both. Is it 6 1/4?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Line 1: 1 1/3 is 1 whole and 1/3. Draw it 2 times.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 1/3",
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "1 1/3",
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Multiply both parts by 2. Wholes: 2 × 1. Thirds: 2 × 1/3. Compare with 2 2/3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "2 × 1"
+         ],
+         [
+          2,
+          3,
+          "2 × 1/3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Line 2: 2 1/4 is 2 wholes and 1/4. Draw it 3 times. Count the fourths: 1, 2, 3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 1/4",
+        "parts": [
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "2 1/4",
+        "parts": [
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "2 1/4",
+        "parts": [
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Multiply both parts by 3. Wholes: 3 × 2. Fourths: 3 × 1/4. Compare with 6 1/4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          4,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ],
+         [
+          1,
+          "1/4",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "3 × 2"
+         ],
+         [
+          6,
+          8,
+          "3 × 1/4"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each line. Check the wholes and the fraction.",
+     {
+      "k": "tab",
+      "head": [
+       "line",
+       "wholes",
+       "fraction"
+      ],
+      "rows": [
+       [
+        "1 1/3 × 2",
+        "2 × 1",
+        "2 × 1/3"
+       ],
+       [
+        "card: 2 2/3",
+        "2",
+        "2/3"
+       ],
+       [
+        "2 1/4 × 3",
+        "3 × 2",
+        "3 × 1/4"
+       ],
+       [
+        "card: 6 1/4",
+        "6",
+        "1/4"
+       ]
+      ],
+      "hr": [
+       1,
+       3
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 3 × 1 3/8.",
+  "steps": [
+   "Multiply the wholes: 3 × 1 = 3.",
+   "Multiply the fraction: 3 × 3/8 = 9/8.",
+   "9/8 is 8/8 and 1/8: 1 whole and 1/8.",
+   "So 3 + 1 1/8 = 4 1/8. Circle b)."
+  ],
+  "why": "8 eighths make 1 whole. We exchange them for 1 whole.",
+  "say": [
+   "3 wholes and 9 eighths.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "3 × 1 3/8 = 4 1/8. The answer is b).",
+  "pic": {
+   "fp": "1ijg0k",
+   "make": [
+    [
+     "Build 1 3/8 with strips: 1 whole and 3 eighths. Build it 3 times.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        11,
+        8,
+        "1 3/8"
+       ],
+       [
+        11,
+        8,
+        "1 3/8"
+       ],
+       [
+        11,
+        8,
+        "1 3/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the 3 wholes together. Put the eighths together: 3 + 3 + 3 = 9 eighths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        24,
+        8,
+        "3"
+       ],
+       [
+        9,
+        8,
+        "9/8",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "8 eighths make 1 whole. Count all the wholes. How many eighths are left over?",
+     {
+      "+": 1,
+      "ring": [
+       1
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1 3/8 is 1 whole and 3/8. Draw it 3 times.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 3/8",
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "3/8",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "1 3/8",
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "3/8",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "1 3/8",
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "3/8",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Multiply both parts by 3: 3 × 1 = 3 and 3 × 3/8 = 9/8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "3 × 1"
+         ],
+         [
+          3,
+          11,
+          "9/8"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "9/8 is more than 1 whole. 8 eighths make 1 whole, and 1 eighth is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "3 × 1"
+         ],
+         [
+          3,
+          10,
+          "8/8"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So put the wholes and the eighth together. Circle that mixed number.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "1",
+          "o"
+         ],
+         [
+          8,
+          "8/8",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          4,
+          4,
+          "1/8"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "note": "Choice c) 3 9/8 has the same value as b) 4 1/8, but it is not finished: 9/8 is more than 1 whole. The card wants b)."
+ },
+ "youdo-5": {
+  "goal": "We find: 4 × 1 2/3.",
+  "steps": [
+   "Multiply the wholes: 4 × 1 = 4.",
+   "Multiply the fraction: 4 × 2/3 = 8/3.",
+   "3 thirds make 1 whole: 8/3 = 2 2/3.",
+   "So 4 + 2 2/3 = 6 2/3. Circle c)."
+  ],
+  "why": "Multiply the wholes and the fraction. Then make new wholes from the thirds.",
+  "say": [
+   "4 groups of 1 is 4.",
+   "4 groups of 2/3 is 8/3.",
+   "8/3 is 2 and 2/3."
+  ],
+  "answer": "c) 4 × 1 2/3 = 6 2/3.",
+  "pic": {
+   "fp": "10t06gm",
+   "make": [
+    [
+     "Take 1 whole circle and 2 thirds. This is 1 2/3.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        3,
+        "1 2/3"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Make 4 groups of 1 2/3.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        3,
+        "1 2/3"
+       ],
+       [
+        5,
+        3,
+        "1 2/3"
+       ],
+       [
+        5,
+        3,
+        "1 2/3"
+       ],
+       [
+        5,
+        3,
+        "1 2/3"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Put the 4 wholes in a row. Fill new circles with the 8 thirds. 3 thirds make 1 whole.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        12,
+        3,
+        "4 wholes"
+       ],
+       [
+        8,
+        3,
+        "8 thirds",
+        "g"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Count the full circles. Then count the thirds in the last circle.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        12,
+        3,
+        "4 wholes"
+       ],
+       [
+        8,
+        3,
+        "?",
+        "g"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "4 × 1 2/3 means 4 groups of 1 2/3. Each group is 1 and 2/3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "group 1",
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "group 2",
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "group 3",
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "group 4",
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the wholes together: 4 × 1 = 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ],
+         [
+          2,
+          "2/3",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the thirds together: 4 × 2/3 = 8/3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4"
+         ],
+         [
+          4,
+          11,
+          "8/3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "3 thirds make 1 whole. 8/3 is 2 wholes and 2/3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          3,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ],
+         [
+          1,
+          "1/3",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4"
+         ],
+         [
+          4,
+          6,
+          "1"
+         ],
+         [
+          7,
+          9,
+          "1"
+         ],
+         [
+          10,
+          11,
+          "2/3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add all the wholes and the thirds. Circle the answer that matches.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           3,
+           "1",
+           "o"
+          ],
+          [
+           3,
+           "1",
+           "o"
+          ],
+          [
+           3,
+           "1",
+           "o"
+          ],
+          [
+           3,
+           "1",
+           "o"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ],
+          [
+           1,
+           "1/3",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "4"
+          ],
+          [
+           4,
+           6,
+           "1"
+          ],
+          [
+           7,
+           9,
+           "1"
+          ],
+          [
+           10,
+           11,
+           "2/3"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 2 2/3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is 6 9/5 finished?",
+  "steps": [
+   "2 × 3 = 6 and 3/5 × 3 = 9/5. Talal has 6 9/5.",
+   "9/5 is more than 1 whole: 5/5 = 1.",
+   "Make a new whole: 9/5 = 1 4/5.",
+   "Add it to the 6 wholes.",
+   "So 6 + 1 4/5 = 7 4/5. Circle No. The finished answer is 7 4/5."
+  ],
+  "why": "In a finished mixed number, the fraction is less than 1.",
+  "say": [
+   "9/5 is more than 1.",
+   "9/5 is 1 and 4/5.",
+   "Add the new whole to 6."
+  ],
+  "answer": "No. 9/5 is more than 1, so the finished answer is 7 4/5.",
+  "pic": {
+   "fp": "ybbtcu",
+   "make": [
+    [
+     "Take 2 whole circles and 3 fifths. This is 2 3/5.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        13,
+        5,
+        "2 3/5"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Make 3 groups. Count: 6 wholes, and 3 + 3 + 3 = 9 fifths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        13,
+        5,
+        "2 3/5"
+       ],
+       [
+        13,
+        5,
+        "2 3/5"
+       ],
+       [
+        13,
+        5,
+        "2 3/5"
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Take the 9 fifths. Fill a whole circle first. Is there more than 1 whole?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        9,
+        5,
+        "9/5",
+        "g"
+       ]
+      ],
+      "as": "circle"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw Talal's answer: 6 wholes and 9 fifths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "6"
+         ],
+         [
+          6,
+          14,
+          "9/5"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 9/5 beside 1 whole. Which is longer?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        5,
+        "1",
+        "o"
+       ],
+       [
+        9,
+        5,
+        "9/5",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "5 fifths make 1 new whole. 4 fifths are left: 9/5 = 1 4/5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          5,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "6"
+         ],
+         [
+          6,
+          10,
+          "1"
+         ],
+         [
+          11,
+          14,
+          "4/5"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So decide: can we still make a new whole? Circle Yes or No. Then write the finished answer.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "1",
+           "o"
+          ],
+          [
+           5,
+           "1",
+           "o"
+          ],
+          [
+           5,
+           "1",
+           "o"
+          ],
+          [
+           5,
+           "1",
+           "o"
+          ],
+          [
+           5,
+           "1",
+           "o"
+          ],
+          [
+           5,
+           "1",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           5,
+           "6"
+          ],
+          [
+           6,
+           10,
+           "1"
+          ],
+          [
+           11,
+           14,
+           "4/5"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 + 1 4/5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the missing whole number.",
+  "steps": [
+   "Check the fourths: 1/4 × 3 = 3/4. They match.",
+   "Look at the wholes: 3 equal groups make 9.",
+   "Divide to find the wholes in 1 group.",
+   "So 9 ÷ 3 = 3. The missing number is 3."
+  ],
+  "why": "The wholes and the fraction are both multiplied by 3.",
+  "say": [
+   "The wholes make 9.",
+   "3 groups of 3 is 9."
+  ],
+  "answer": "The missing number is 3: 3 1/4 × 3 = 9 3/4.",
+  "pic": {
+   "fp": "1jm15x",
+   "make": [
+    [
+     "Take 9 whole circles and 3 fourths. This is 9 3/4.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        9,
+        1
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "× 3 means 3 equal groups. Share the 3 fourths: 1/4 in each group.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "1/4"
+     }
+    ],
+    [
+     "Now share the 9 wholes into the 3 groups. Count the wholes in one group.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 3,
+      "names": "and 1/4",
+      "c": "o"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split 9 3/4 into 9 wholes and 3/4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "9 3/4",
+        "parts": [
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          0.75,
+          "3/4",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The same length is 3 equal groups. Each group is a missing whole number and 1/4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "9 3/4",
+        "parts": [
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          0.75,
+          "3/4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "3 groups",
+        "parts": [
+         [
+          3.25,
+          "? and 1/4",
+          "w"
+         ],
+         [
+          3.25,
+          "? and 1/4",
+          "w"
+         ],
+         [
+          3.25,
+          "? and 1/4",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Check the fourths: 1/4 × 3 = 3/4. They match.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4",
+        "g"
+       ],
+       [
+        3,
+        4,
+        "1/4 × 3",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the wholes. 3 equal groups make 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "9",
+        "n": [
+         3,
+         3,
+         "?",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the whole number that is in each group.",
+     {
+      "k": "eq",
+      "rows": [
+       "? × 3 = 9"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

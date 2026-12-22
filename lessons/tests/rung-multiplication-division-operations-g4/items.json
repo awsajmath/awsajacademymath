@@ -1725,10 +1725,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "144,; 864",
+       "answer": "124; 864",
        "accept": [
-        "144,; 864",
-        "144,, 864"
+        "124; 864",
+        "124, 864"
        ],
        "paper_answer": "864",
        "answer_full": "Majid forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
@@ -2056,10 +2056,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "200; 200; 136",
+       "answer": "200; 136; 136",
        "accept": [
-        "200; 200; 136",
-        "200, 200, 136"
+        "200; 136; 136",
+        "200, 136, 136"
        ],
        "paper_answer": "8 × 25 = 200, 200 − 64 = 136 pens",
        "answer_full": "8 × 25 = 200, 200 − 64 = 136 pens",

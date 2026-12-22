@@ -140,7 +140,7 @@
 
   /* ---------------- reading the problem */
   const norm = t => String(t || '').replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').trim();
-  const LONG = /how long|how many minutes|how much time|how many hours|\bduration\b|find the time from|the time between|minutes are in|minutes in (?:an?|\d+|half)|(?:\d+ hours?|an hour|half an hour)(?: and \d+ minutes?)? ?= ?(?:_+ )?minutes|\d:\d\d to \d{1,2}:\d\d(?::| is)|from \d{1,2}:\d\d to \d{1,2}:\d\d is/i;
+  const LONG = /how long|how many minutes|how much time|how many hours|\bduration\b|find the time from|the time between|for longer\?|minutes are in|minutes in (?:an?|\d+|half)|(?:\d+ hours?|an hour|half an hour)(?: and \d+ minutes?)? ?= ?(?:_+ )?minutes|\d:\d\d to \d{1,2}:\d\d(?::| is)|from \d{1,2}:\d\d to \d{1,2}:\d\d is/i;
   const CLAIM = /true or false|\bsays?\b|\bexplain\b|\bwho\b|\bwhich\b|\bfaster\b|\bslower\b|same time|\bnext (?:bus|train)\b|\blatest\b|does not stop|\bgr[ae]y\b|\bdash\b|\bcircle the (?:train|bus)\b/i;
   const asksMins = t => /how many minutes|minutes are in|minutes in|= ?(?:_+ )?minutes|is (?:_+ )?minutes|\bminutes\?/i.test(t) && !/hours? (?:and )?(?:_+ )?minutes\??\s*$/i.test(t);
   // reading words: "half past 9", "quarter to 9", "25 minutes past 4", "9 o'clock" -> [{ v (12-hour minutes), w (the words), to }]

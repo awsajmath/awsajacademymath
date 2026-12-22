@@ -301,7 +301,149 @@
    "The midpoint is halfway.",
    "Both halves are equal."
   ],
-  "answer": "The end is 6,000,000 + 2,000,000 = 8,000,000."
+  "answer": "The end is 6,000,000 + 2,000,000 = 8,000,000.",
+  "pic": {
+   "fp": "11m7f3t",
+   "make": [
+    [
+     "Put a card for the start, 4,000,000, on the floor. Put a card for the midpoint, 6,000,000.",
+     {
+      "k": "open",
+      "stops": [
+       "4,000,000",
+       "6,000,000",
+       ""
+      ],
+      "at": [
+       0,
+       2,
+       4
+      ]
+     }
+    ],
+    [
+     "Lay a string from the start to the midpoint. The gap is 2,000,000.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        "2,000,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "Lay the same string again, past the midpoint. Where does it end?",
+     {
+      "+": 1,
+      "stops": [
+       "4,000,000",
+       "6,000,000",
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "2,000,000"
+       ],
+       [
+        1,
+        2,
+        "same string"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line. Mark the start, the midpoint and the end. We do not know the end.",
+     {
+      "k": "open",
+      "stops": [
+       "4,000,000",
+       "6,000,000",
+       "?"
+      ],
+      "at": [
+       0,
+       2,
+       4
+      ]
+     }
+    ],
+    [
+     "Find the first half: 6,000,000 − 4,000,000 = 2,000,000.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        "2,000,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "The midpoint is halfway. The 2 halves are equal.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        "2,000,000"
+       ],
+       [
+        1,
+        2,
+        "2,000,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add 2,000,000 to the midpoint. Write the end.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "4,000,000",
+        "6,000,000",
+        "?"
+       ],
+       "at": [
+        0,
+        2,
+        4
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "2,000,000"
+        ],
+        [
+         1,
+         2,
+         "2,000,000"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6,000,000 + 2,000,000 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: the midpoint of 3,000,000 and 4,000,000.",
@@ -333,18 +475,87 @@
   "answer": "8 × 8 = 64."
  },
  "pre-0": {
-  "goal": "We find: 10,000,000 ÷ 10 = ?",
+  "goal": "We find: 10,000,000 ÷ 10.",
   "steps": [
+   "10,000,000 is 1 ten million.",
    "÷ 10: every digit moves 1 place to the right.",
-   "1 ten million becomes 1 million.",
-   "So 10,000,000 ÷ 10 = 1,000,000."
+   "So 1 ten million becomes 1 million. 10,000,000 ÷ 10 = 1,000,000."
   ],
-  "why": "10 × 1,000,000 = 10,000,000.",
+  "why": "10 groups of 1 million make 10 million.",
   "say": [
-   "Each digit moves 1 place right.",
-   "10,000,000 ÷ 10 = 1,000,000."
+   "Divide by 10.",
+   "Each digit moves 1 place right."
   ],
-  "answer": "10,000,000 ÷ 10 = 1,000,000."
+  "answer": "10,000,000 ÷ 10 = 1,000,000.",
+  "pic": {
+   "fp": "h57d6m",
+   "see": [
+    [
+     "Show 10,000,000 with 1 counter. It goes in the ten millions, TM.",
+     {
+      "k": "pv",
+      "cols": "TM M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TM": 1
+       }
+      ]
+     }
+    ],
+    [
+     "÷ 10 means share into 10 equal groups. Exchange 1 ten million for 10 millions.",
+     {
+      "k": "pv",
+      "cols": "TM M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 10
+       }
+      ]
+     }
+    ],
+    [
+     "So give 1 counter to each of the 10 groups. Write how much 1 group is worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "TM M HTh TTh Th H T O",
+       "cnt": [
+        {
+         "M": 10
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "10,000,000",
+         "n": [
+          10,
+          1,
+          [
+           "?",
+           "",
+           "",
+           "",
+           "",
+           "",
+           "",
+           "",
+           "",
+           ""
+          ],
+          "o"
+         ],
+         "shade": 1
+        }
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: 1,000,000 ÷ 2 = ?",

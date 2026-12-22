@@ -1085,10 +1085,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "19; 80; 30",
+       "answer": "<; >; =",
        "accept": [
-        "19; 80; 30",
-        "19, 80, 30"
+        "<; >; =",
+        "<, >, ="
        ],
        "paper_answer": "30",
        "answer_full": "19 < 90 · 80 > 9 · 30 = 30",

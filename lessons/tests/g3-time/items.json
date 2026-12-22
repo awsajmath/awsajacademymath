@@ -399,10 +399,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "120; 120",
+       "answer": "120; shorter",
        "accept": [
-        "120; 120",
-        "120, 120"
+        "120; shorter",
+        "120, shorter"
        ],
        "paper_answer": "120; shorter",
        "answer_full": "120; shorter (90 < 120)",
@@ -1051,10 +1051,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "120; 120",
+       "answer": "120; shorter",
        "accept": [
-        "120; 120",
-        "120, 120"
+        "120; shorter",
+        "120, shorter"
        ],
        "paper_answer": "120; shorter",
        "answer_full": "120; shorter (90 < 120)",
@@ -1745,10 +1745,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "120; 120",
+       "answer": "120; shorter",
        "accept": [
-        "120; 120",
-        "120, 120"
+        "120; shorter",
+        "120, shorter"
        ],
        "paper_answer": "120; shorter",
        "answer_full": "120; shorter (90 < 120)",
