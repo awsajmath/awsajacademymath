@@ -80,15 +80,15 @@
   "steps": [
    "Draw a bar of 5 equal parts. Shade 4 parts: 4/5.",
    "4 parts will not share into 3 equal groups. Split every part into 3.",
-   "Now the whole has 5 × 3 = 15 small parts.",
-   "1 share is 1 small part from each shaded part: 4 small parts.",
-   "So 4 fifths ÷ 3 = 4/15."
+   "1 share is 1 small part of each shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 5 × 3.",
+   "So 5 × 3 = 15 small parts, and 4 fifths ÷ 3 = 4/15."
   ],
-  "why": "Splitting every part into 3 makes 15 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 3 makes 15 equal parts in the whole. 1 share takes 1 small part of each shaded part.",
   "say": [
-   "Split every part into 3.",
-   "5 × 3 = 15 parts.",
-   "The answer is 4/15."
+   "I split every part into 3.",
+   "5 × 3 = 15 small parts.",
+   "1 share is 4/15."
   ],
   "answer": "4 fifths ÷ 3 = 4/15.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -96,16 +96,17 @@
  "exit-1": {
   "goal": "We find: the fraction of the pizza each child gets.",
   "steps": [
-   "2/3 shared by 3 children: 2 thirds ÷ 3.",
-   "2 parts will not share into 3. Split every third into 3.",
-   "Now the whole has 3 × 3 = 9 small parts.",
-   "1 child gets 1 small part from each shaded part: 2 small parts.",
-   "So each child gets 2/9 of the pizza."
+   "Read the story two times. Circle 2/3 and 3.",
+   "Draw a bar of 3 equal parts. Shade 2 parts. Share it into 3 equal shares: 2/3 ÷ 3.",
+   "2 parts will not share into 3 equal groups. Split every part into 3.",
+   "1 child gets 1 small part of each shaded part. Count them.",
+   "Count all the small parts in the whole pizza: 3 × 3.",
+   "So 3 × 3 = 9 small parts. Each child gets 2/9 of the pizza."
   ],
-  "why": "Splitting every third into 3 makes 9 equal parts in the whole pizza. Each child takes 1 small part from each shaded third.",
+  "why": "Splitting every third into 3 makes 9 equal parts in the whole pizza. Each child gets 1 small part of each shaded third.",
   "say": [
-   "2 thirds ÷ 3.",
-   "Split every third into 3.",
+   "2 thirds will not share into 3.",
+   "I split every third into 3.",
    "Each child gets 2/9."
   ],
   "answer": "Each child gets 2/9 of the pizza."
@@ -115,15 +116,15 @@
   "steps": [
    "Draw a bar of 4 equal parts. Shade 1 part: 1/4.",
    "1 part will not share into 2 equal groups. Split every part into 2.",
-   "Now the whole has 4 × 2 = 8 small parts.",
-   "1 share is 1 small part from each shaded part: 1 small part.",
-   "So 1 fourth ÷ 2 = 1/8."
+   "1 share is 1 small part of the shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 4 × 2.",
+   "So 4 × 2 = 8 small parts, and 1 fourth ÷ 2 = 1/8."
   ],
-  "why": "Splitting every part into 2 makes 8 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 2 makes 8 equal parts in the whole. 1 share takes 1 small part of the shaded part.",
   "say": [
-   "Split every part into 2.",
-   "4 × 2 = 8 parts.",
-   "The answer is 1/8."
+   "I split every part into 2.",
+   "4 × 2 = 8 small parts.",
+   "1 share is 1/8."
   ],
   "answer": "1 fourth ÷ 2 = 1/8."
  },
@@ -132,31 +133,32 @@
   "steps": [
    "Draw a bar of 5 equal parts. Shade 3 parts: 3/5.",
    "3 parts will not share into 2 equal groups. Split every part into 2.",
-   "Now the whole has 5 × 2 = 10 small parts.",
-   "1 share is 1 small part from each shaded part: 3 small parts.",
-   "So 3 fifths ÷ 2 = 3/10."
+   "1 share is 1 small part of each shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 5 × 2.",
+   "So 5 × 2 = 10 small parts, and 3 fifths ÷ 2 = 3/10."
   ],
-  "why": "Splitting every part into 2 makes 10 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 2 makes 10 equal parts in the whole. 1 share takes 1 small part of each shaded part.",
   "say": [
-   "Split every part into 2.",
-   "5 × 2 = 10 parts.",
-   "The answer is 3/10."
+   "I split every part into 2.",
+   "5 × 2 = 10 small parts.",
+   "1 share is 3/10."
   ],
   "answer": "3 fifths ÷ 2 = 3/10."
  },
  "ido-2": {
   "goal": "We find: 2/3 as twelfths, then 8/12 ÷ 4 and 2/3 ÷ 4.",
   "steps": [
-   "Shade 2 of 3 parts. 2 will not share into 4.",
-   "Split every part into 4: 3 × 4 = 12 small parts.",
-   "8 small parts are shaded: 2/3 = 8/12.",
-   "8 twelfths ÷ 4: 8 ÷ 4 = 2, so 2 twelfths.",
-   "So 2/3 = 8/12, and 8/12 ÷ 4 and 2/3 ÷ 4 both equal 2/12."
+   "Draw a bar of 3 equal parts. Shade 2 parts: 2/3.",
+   "2 parts will not share into 4 equal groups. Split every part into 4: 3 × 4 = 12 small parts.",
+   "Count the shaded small parts: 2 × 4 = 8. That makes 2/3 = 8/12.",
+   "Share the 8 shaded parts into 4 equal groups: 8 ÷ 4. The parts stay twelfths.",
+   "8/12 and 2/3 are the same amount. Both divisions have the same answer.",
+   "So 2/3 = 8/12. 8/12 ÷ 4 = 2/12 and 2/3 ÷ 4 = 2/12."
   ],
   "why": "8/12 is the same amount as 2/3, and its numerator shares into 4.",
   "say": [
-   "2/3 = 8/12.",
-   "8 ÷ 4 = 2.",
+   "2/3 is the same as 8/12.",
+   "I share 8 twelfths into 4.",
    "Both answers are 2/12."
   ],
   "answer": "2/3 = 8/12. 8 twelfths ÷ 4 = 2/12. 2 thirds ÷ 4 = 2/12."
@@ -166,13 +168,13 @@
   "steps": [
    "Draw a bar of 9 equal parts. Shade 8 parts: 8/9.",
    "Share the 8 shaded parts into 4 equal groups.",
-   "Each group has 8 ÷ 4 = 2 parts.",
+   "1 group is 1 share. Count its parts: 8 ÷ 4.",
    "The parts are still ninths. The denominator stays 9.",
    "So 8 ninths ÷ 4 = 2 ninths: 2/9."
   ],
   "why": "We share the shaded parts. The parts do not change size, so the denominator stays the same.",
   "say": [
-   "Share the shaded parts.",
+   "I share the shaded parts.",
    "The denominator stays 9.",
    "8 ninths ÷ 4 = 2 ninths."
   ],
@@ -183,15 +185,15 @@
   "steps": [
    "Draw a bar of 3 equal parts. Shade 1 part: 1/3.",
    "1 part will not share into 4 equal groups. Split every part into 4.",
-   "Now the whole has 3 × 4 = 12 small parts.",
-   "1 share is 1 small part from each shaded part: 1 small part.",
-   "So 1 third ÷ 4 = 1/12."
+   "1 share is 1 small part of the shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 3 × 4.",
+   "So 3 × 4 = 12 small parts, and 1 third ÷ 4 = 1/12."
   ],
-  "why": "Splitting every part into 4 makes 12 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 4 makes 12 equal parts in the whole. 1 share takes 1 small part of the shaded part.",
   "say": [
-   "Split every part into 4.",
-   "3 × 4 = 12 parts.",
-   "The answer is 1/12."
+   "I split every part into 4.",
+   "3 × 4 = 12 small parts.",
+   "1 share is 1/12."
   ],
   "answer": "1 third ÷ 4 = 1/12."
  },
@@ -200,31 +202,32 @@
   "steps": [
    "Draw a bar of 5 equal parts. Shade 4 parts: 4/5.",
    "4 parts will not share into 3 equal groups. Split every part into 3.",
-   "Now the whole has 5 × 3 = 15 small parts.",
-   "1 share is 1 small part from each shaded part: 4 small parts.",
-   "So 4 fifths ÷ 3 = 4/15."
+   "1 share is 1 small part of each shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 5 × 3.",
+   "So 5 × 3 = 15 small parts, and 4 fifths ÷ 3 = 4/15."
   ],
-  "why": "Splitting every part into 3 makes 15 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 3 makes 15 equal parts in the whole. 1 share takes 1 small part of each shaded part.",
   "say": [
-   "Split every part into 3.",
-   "5 × 3 = 15 parts.",
-   "The answer is 4/15."
+   "I split every part into 3.",
+   "5 × 3 = 15 small parts.",
+   "1 share is 4/15."
   ],
   "answer": "4 fifths ÷ 3 = 4/15."
  },
  "wedo-3": {
   "goal": "We find: the fraction of the cake each child gets.",
   "steps": [
-   "3/5 shared by 4 children: 3 fifths ÷ 4.",
-   "3 parts will not share into 4. Split every fifth into 4.",
-   "Now the whole has 5 × 4 = 20 small parts.",
-   "1 child gets 1 small part from each shaded part: 3 small parts.",
-   "So each child gets 3/20 of the cake."
+   "Read the story two times. Circle 3/5 and 4.",
+   "Draw a bar of 5 equal parts. Shade 3 parts. Share it into 4 equal shares: 3/5 ÷ 4.",
+   "3 parts will not share into 4 equal groups. Split every part into 4.",
+   "1 child gets 1 small part of each shaded part. Count them.",
+   "Count all the small parts in the whole cake: 5 × 4.",
+   "So 5 × 4 = 20 small parts. Each child gets 3/20 of the cake."
   ],
-  "why": "Splitting every fifth into 4 makes 20 equal parts in the whole cake. Each child takes 1 small part from each shaded fifth.",
+  "why": "Splitting every fifth into 4 makes 20 equal parts in the whole cake. Each child gets 1 small part of each shaded fifth.",
   "say": [
-   "3 fifths ÷ 4.",
-   "Split every fifth into 4.",
+   "3 fifths will not share into 4.",
+   "I split every fifth into 4.",
    "Each child gets 3/20."
   ],
   "answer": "Each child gets 3/20 of the cake."
@@ -234,15 +237,15 @@
   "steps": [
    "Draw a bar of 2 equal parts. Shade 1 part: 1/2.",
    "1 part will not share into 3 equal groups. Split every part into 3.",
-   "Now the whole has 2 × 3 = 6 small parts.",
-   "1 share is 1 small part from each shaded part: 1 small part.",
-   "So 1 half ÷ 3 = 1/6."
+   "1 share is 1 small part of the shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 2 × 3.",
+   "So 2 × 3 = 6 small parts, and 1 half ÷ 3 = 1/6."
   ],
-  "why": "Splitting every part into 3 makes 6 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 3 makes 6 equal parts in the whole. 1 share takes 1 small part of the shaded part.",
   "say": [
-   "Split every part into 3.",
-   "2 × 3 = 6 parts.",
-   "The answer is 1/6."
+   "I split every part into 3.",
+   "2 × 3 = 6 small parts.",
+   "1 share is 1/6."
   ],
   "answer": "1 half ÷ 3 = 1/6."
  },
@@ -251,30 +254,33 @@
   "steps": [
    "Draw a bar of 7 equal parts. Shade 2 parts: 2/7.",
    "2 parts will not share into 3 equal groups. Split every part into 3.",
-   "Now the whole has 7 × 3 = 21 small parts.",
-   "1 share is 1 small part from each shaded part: 2 small parts.",
-   "So 2 sevenths ÷ 3 = 2/21."
+   "1 share is 1 small part of each shaded part.",
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 7 × 3.",
+   "So 7 × 3 = 21 small parts, and 2 sevenths ÷ 3 = 2/21."
   ],
-  "why": "Splitting every part into 3 makes 21 equal parts in the whole. Each share takes 1 small part from each shaded part.",
+  "why": "Splitting every part into 3 makes 21 equal parts in the whole. 1 share takes 1 small part of each shaded part.",
   "say": [
-   "Split every part into 3.",
-   "7 × 3 = 21 parts.",
-   "The answer is 2/21."
+   "I split every part into 3.",
+   "7 × 3 = 21 small parts.",
+   "1 share is 2/21."
   ],
   "answer": "2 sevenths ÷ 3 = 2/21."
  },
  "youdo-2": {
   "goal": "We find: 1/6 ÷ 2 and 5/8 ÷ 2.",
   "steps": [
-   "1 sixth ÷ 2: split each sixth into 2. 6 × 2 = 12: 1/12.",
-   "5 eighths ÷ 2: split each eighth into 2. 8 × 2 = 16: 5/16.",
-   "So the answers are 1/12 and 5/16."
+   "1/6 ÷ 2: shade 1 of 6 equal parts. Split every sixth into 2. 1 share is 1 small part of the shaded sixth.",
+   "Count the small parts in the whole: 6 × 2.",
+   "5/8 ÷ 2: shade 5 of 8 equal parts. Split every eighth into 2. 1 share is 1 small part of each shaded eighth.",
+   "Count the small parts in the whole: 8 × 2.",
+   "So 6 × 2 = 12 and 8 × 2 = 16. 1/6 ÷ 2 = 1/12 and 5/8 ÷ 2 = 5/16."
   ],
-  "why": "The numerator will not share, so we split every part. 1 share is 1 small part from each shaded part.",
+  "why": "The shaded parts will not share into 2, so we split every part. 1 share is 1 small part of each shaded part.",
   "say": [
-   "Split every part into 2.",
-   "Count all the small parts.",
-   "1/12 and 5/16."
+   "I split every part into 2.",
+   "I count all the small parts.",
+   "1/6 ÷ 2 = 1/12.",
+   "5/8 ÷ 2 = 5/16."
   ],
   "answer": "1 sixth ÷ 2 = 1/12. 5 eighths ÷ 2 = 5/16."
  }

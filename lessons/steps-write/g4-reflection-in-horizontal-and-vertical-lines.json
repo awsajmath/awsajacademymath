@@ -253,13 +253,13 @@
   "goal": "We find: how many squares from A to the line.",
   "steps": [
    "Start at A.",
-   "Count the squares straight across to the line: 1, 2, 3.",
+   "Count the squares straight across. Stop at the line.",
    "So A is 3 squares from the line."
   ],
-  "why": "We count the squares between A and the line, not the line's number.",
+  "why": "We count the squares between A and the line. We do not read the number under the line.",
   "say": [
-   "I count the squares",
-   "from A to the line.",
+   "I start at A.",
+   "I count to the line.",
    "A is 3 squares away."
   ],
   "answer": "3 squares.",
@@ -268,14 +268,14 @@
  "pre-2": {
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
-   "Picture folding one half of the rectangle onto the other half.",
-   "The halves fit exactly, corner on corner.",
+   "Picture 1 half of the rectangle folding onto the other half.",
+   "Check each corner. Do the 2 halves fit exactly?",
    "So yes, the dashed line is a line of symmetry."
   ],
   "why": "When the 2 halves fit exactly on a fold, each half is a reflection of the other.",
   "say": [
-   "A line of symmetry",
-   "makes 2 matching halves.",
+   "I fold on the line.",
+   "The halves match.",
    "I circle Yes."
   ],
   "answer": "Yes."

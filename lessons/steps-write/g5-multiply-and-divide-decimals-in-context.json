@@ -33,14 +33,15 @@
  "pre-0": {
   "goal": "We find: 0.3 × 6 = ?",
   "steps": [
-   "0.3 is 3 tenths.",
-   "3 tenths × 6 = 18 tenths.",
-   "Exchange 10 tenths for 1 one: 1 one and 8 tenths.",
+   "0.3 is 3 tenths. 0.3 × 6 is 6 groups of 3 tenths.",
+   "3 × 6 = 18. That is 18 tenths.",
+   "Write 18 tenths as a decimal. Exchange 10 tenths for 1 one.",
    "So 0.3 × 6 = 1.8."
   ],
-  "why": "18 tenths is 1.8.",
+  "why": "3 tenths × 6 is 18 tenths, and 10 tenths make 1 one.",
   "say": [
-   "18 tenths = 1.8.",
+   "0.3 is 3 tenths.",
+   "3 × 6 is 18 tenths.",
    "0.3 × 6 = 1.8."
   ],
   "answer": "0.3 × 6 = 1.8."
@@ -48,14 +49,15 @@
  "pre-1": {
   "goal": "We find: 8.4 ÷ 4 = ?",
   "steps": [
-   "Share the ones: 8 ÷ 4 = 2.",
-   "Share the tenths: 4 tenths ÷ 4 = 1 tenth.",
+   "Write 4 outside and 8.4 inside. Put the decimal point on top, over the point inside.",
+   "Ones: 8 ÷ 4 = 2.",
+   "Tenths: 4 ÷ 4 = 1.",
    "So 8.4 ÷ 4 = 2.1."
   ],
   "why": "Check: 2.1 × 4 = 8.4.",
   "say": [
-   "8 ÷ 4 = 2.",
-   "4 tenths ÷ 4 = 1 tenth.",
+   "I share the ones first.",
+   "Then I share the tenths.",
    "8.4 ÷ 4 = 2.1."
   ],
   "answer": "8.4 ÷ 4 = 2.1."
@@ -63,47 +65,56 @@
  "wedo-0": {
   "goal": "We find: the mass of one marble. 3 marbles have a total mass of 12.6 g.",
   "steps": [
-   "The whole is 12.6 g. There are 3 equal parts.",
-   "Divide: 12.6 ÷ 3.",
-   "Ones: 12 ÷ 3 = 4. Tenths: 6 ÷ 3 = 2.",
-   "So 12.6 ÷ 3 = 4.2. One marble is 4.2 g."
+   "Read the story two times. Circle 3 and 12.6.",
+   "Draw a bar: 12.6 g in 3 equal parts. 1 part is missing: divide.",
+   "Write 3 outside and 12.6 inside. Put the decimal point on top, over the point inside.",
+   "1 ten will not share into 3. Ones: 12 ÷ 3 = 4.",
+   "Tenths: 6 ÷ 3 = 2.",
+   "So 12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g."
   ],
-  "why": "Check: 4.2 × 3 = 12.6.",
+  "why": "We know the whole and one part is missing, so we divide. Check: 4.2 × 3 = 12.6.",
   "say": [
-   "12.6 ÷ 3 = 4.2.",
+   "One part is missing.",
+   "I divide 12.6 by 3.",
    "One marble is 4.2 g."
   ],
-  "answer": "One marble is 4.2 g."
+  "answer": "12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g."
  },
  "wedo-1": {
   "goal": "We find: the length of 8 tables in a row. Each is 0.7 m.",
   "steps": [
-   "The whole is unknown: multiply. 0.7 × 8.",
-   "7 tenths × 8 = 56 tenths.",
-   "56 tenths is 5 ones and 6 tenths.",
+   "Read the story two times. Circle 0.7 and 8.",
+   "Draw a bar: 8 equal parts. Each part is 0.7 m. The whole is missing: multiply.",
+   "0.7 is 7 tenths. 0.7 × 8 is 8 groups of 7 tenths.",
+   "7 × 8 = 56. That is 56 tenths.",
+   "Write 56 tenths as a decimal: move each digit 1 place right.",
    "So 0.7 × 8 = 5.6. The length is 5.6 m."
   ],
-  "why": "7 × 8 = 56, and the answer is in tenths.",
+  "why": "We know one part and the whole is missing, so we multiply. 7 × 8 = 56, and the answer is in tenths.",
   "say": [
+   "The whole is missing.",
    "7 tenths × 8 = 56 tenths.",
-   "0.7 × 8 = 5.6 m."
+   "The length is 5.6 m."
   ],
-  "answer": "5.6 m."
+  "answer": "0.7 × 8 = 5.6. The length is 5.6 m."
  },
  "youdo-0": {
   "goal": "We find: the mass of 6 cakes. Each cake is 0.3 kg.",
   "steps": [
-   "The whole is unknown: multiply. 0.3 × 6.",
-   "3 tenths × 6 = 18 tenths.",
-   "18 tenths is 1 one and 8 tenths.",
+   "Read the story two times. Circle 0.3 and 6.",
+   "Draw a bar: 6 equal parts. Each part is 0.3 kg. The whole is missing: multiply.",
+   "0.3 is 3 tenths. 0.3 × 6 is 6 groups of 3 tenths.",
+   "3 × 6 = 18. That is 18 tenths.",
+   "Write 18 tenths as a decimal: move each digit 1 place right.",
    "So 0.3 × 6 = 1.8. The mass is 1.8 kg."
   ],
-  "why": "3 × 6 = 18, and the answer is in tenths.",
+  "why": "We know one part and the whole is missing, so we multiply. 3 × 6 = 18, and the answer is in tenths.",
   "say": [
+   "The whole is missing.",
    "3 tenths × 6 = 18 tenths.",
-   "0.3 × 6 = 1.8 kg."
+   "The mass is 1.8 kg."
   ],
-  "answer": "1.8 kg."
+  "answer": "0.3 × 6 = 1.8. The mass is 1.8 kg."
  },
  "youdo-1": {
   "goal": "We decide: true or false for each one.",
@@ -142,17 +153,17 @@
  "ido-0": {
   "goal": "We find: the mass of 7 bananas.",
   "steps": [
-   "Draw a bar: 7 equal parts. Each part is 0.18 kg.",
-   "The whole is missing, so multiply. Write 0.18 with 7 under it.",
-   "Hundredths: 8 × 7 = 56. Write 6, exchange 5 tenths.",
-   "Tenths: 1 × 7 + 5 = 12. Write 2, exchange 1 one.",
-   "Ones: 0 × 7 = 0. 0 + 1 = 1. Point under the point.",
+   "Read the story two times. Circle 0.18 and 7.",
+   "Draw a bar: 7 equal parts. Each part is 0.18 kg. The whole is missing: multiply.",
+   "Write 0.18. Write 7 under the last digit. Hundredths: 8 × 7 = 56. Write 6. Exchange 50 hundredths for 5 tenths.",
+   "Tenths: 1 × 7 = 7. Add the 5 tenths: 12. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 0 × 7 = 0. Add the 1 one. Put the point in the answer, under the other point.",
    "So 7 bananas have a mass of 1.26 kg."
   ],
   "why": "We know one part and the whole is missing, so we multiply.",
   "say": [
-   "The whole is unknown.",
-   "So I multiply.",
+   "The whole is missing.",
+   "I multiply 0.18 by 7.",
    "The mass is 1.26 kg."
   ],
   "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg."
@@ -160,17 +171,17 @@
  "ido-1": {
   "goal": "We find: how much Rashid got each time.",
   "steps": [
-   "Draw a bar: QR 29.40 in 7 equal parts. One part is missing.",
-   "2 tens cannot be shared into 7 groups. Look at 29 ones.",
-   "Ones: 29 ÷ 7 = 4 r 1. Exchange 1 one for 10 tenths.",
-   "Tenths: 10 + 4 = 14. 14 ÷ 7 = 2.",
-   "Hundredths: 0 ÷ 7 = 0. Put the point on top.",
+   "Read the story two times. Circle 7 and 29.40.",
+   "Draw a bar: QR 29.40 in 7 equal parts. 1 part is missing: divide.",
+   "Write 7 outside and 29.40 inside. Put the decimal point on top. 2 tens will not share into 7. Look at 29 ones.",
+   "Ones: 29 ÷ 7 = 4 r 1. Exchange the 1 one left for 10 tenths: 10 + 4 = 14 tenths.",
+   "Tenths: 14 ÷ 7 = 2. There are no hundredths: write 0.",
    "So Rashid got QR 4.20 each time."
   ],
   "why": "We know the whole and one part is missing, so we divide.",
   "say": [
-   "One part is unknown.",
-   "So I divide.",
+   "One part is missing.",
+   "I divide 29.40 by 7.",
    "Rashid got QR 4.20."
   ],
   "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time."
@@ -178,16 +189,17 @@
  "exit-0": {
   "goal": "We find: the length of one rod.",
   "steps": [
-   "Draw a bar: 0.84 m in 7 equal parts.",
-   "The whole is shared into equal parts: divide 0.84 by 7.",
-   "Ones: 0 ÷ 7 = 0. Tenths: 8 ÷ 7 = 1 r 1.",
-   "Exchange 1 tenth: 10 + 4 = 14 hundredths. 14 ÷ 7 = 2.",
-   "So one rod is 0.12 m long."
+   "Read the story two times. Circle 7 and 0.84.",
+   "Draw a bar: 0.84 m in 7 equal parts. 1 part is missing: divide.",
+   "Write 7 outside and 0.84 inside. Put the decimal point on top, over the point inside.",
+   "There are no ones: write 0 on top. Tenths: 8 ÷ 7 = 1 r 1.",
+   "Exchange the 1 tenth left for 10 hundredths: 10 + 4 = 14. Hundredths: 14 ÷ 7 = 2.",
+   "So 0.84 ÷ 7 = 0.12. One rod is 0.12 m long."
   ],
   "why": "We know the whole and one part is missing, so we divide.",
   "say": [
-   "One part is unknown.",
-   "So I divide.",
+   "One part is missing.",
+   "I divide 0.84 by 7.",
    "One rod is 0.12 m."
   ],
   "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
@@ -213,17 +225,17 @@
  "youdo-2": {
   "goal": "We find: how much Hamad saved each week.",
   "steps": [
-   "Draw a bar: QR 16.65 in 5 equal parts. One part is missing.",
-   "1 ten cannot be shared into 5 groups. Look at 16 ones.",
-   "Ones: 16 ÷ 5 = 3 r 1. Exchange: 10 + 6 = 16 tenths.",
-   "Tenths: 16 ÷ 5 = 3 r 1. Exchange: 10 + 5 = 15 hundredths.",
-   "Hundredths: 15 ÷ 5 = 3. Put the point on top.",
+   "Read the story two times. Circle 5 and 16.65.",
+   "Draw a bar: QR 16.65 in 5 equal parts. 1 part is missing: divide.",
+   "Write 5 outside and 16.65 inside. Put the decimal point on top. 1 ten will not share into 5. Look at 16 ones.",
+   "Ones: 16 ÷ 5 = 3 r 1. Exchange the 1 one left for 10 tenths: 10 + 6 = 16 tenths.",
+   "Tenths: 16 ÷ 5 = 3 r 1. Exchange the 1 tenth left: 10 + 5 = 15 hundredths. Hundredths: 15 ÷ 5 = 3.",
    "So Hamad saved QR 3.33 each week."
   ],
   "why": "We know the whole and one part is missing, so we divide.",
   "say": [
-   "One part is unknown.",
-   "So I divide.",
+   "One part is missing.",
+   "I divide 16.65 by 5.",
    "Hamad saved QR 3.33."
   ],
   "answer": "QR 16.65 ÷ 5 = QR 3.33. Hamad saved QR 3.33 each week."

@@ -11,6 +11,14 @@ STATUS: audit fixes done. Every step has a picture. Colors as in the fraction to
 - Last step: "So write the fraction." / "So write the number of cups." The working is before it.
 - g5-fractions-as-division exit-0 needs a Write it entry.
 
+## Write it (L5, 22 Dec)
+- 54 of 54 problems have a Write it entry (1 new: g5-fractions-as-division exit-0).
+- How many: the last working step stops at 2 × 3. Checks say "that number × 1/4".
+- Sharing: the steps say how to count the parts in 1 share and in the whole. The fraction is only in the So line.
+- Number lines say "hops". The words are "shaded parts", as on the cards, and no share color is named.
+- Whole and mixed shares: the steps say how many are shared and how many are left, not the share.
+- 2-part problems: a drawing line and a counting line for each part, then one So line.
+
 ## Card faults (lesson data, for Tim)
 - g5-divide-a-fraction-by-an-integer youdo-7: the card's Make it and See it text belongs to another problem.
 - g5-divide-any-fraction-by-an-integer wedo-3: "shares it equally with 4 children" should be "among 4 children" (with 4 children can mean 5 people).

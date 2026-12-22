@@ -67,17 +67,17 @@
  "ido-0": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s along that scale to 70.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
    "So the angle is 70°, not 110°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 70°."
   ],
   "answer": "The angle is 70°."
@@ -85,17 +85,18 @@
  "ido-1": {
   "goal": "We find: which 0 is on the arm, and the size of the angle.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the left. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 120, then 5 small marks: 125.",
-   "So the angle is 125°, not 55°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Which 0 is on the arm? Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+   "So the 0 on the left is on the arm. The angle is 125°, not 55°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 125°."
   ],
   "answer": "The 0 on the left is on the arm. The angle is 125°."
@@ -103,17 +104,18 @@
  "wedo-0": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30, 40, then 5 small marks: 45.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
    "So the angle is 45°, not 135°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 45°."
   ],
   "answer": "The angle is 45°."
@@ -121,17 +123,17 @@
  "wedo-1": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the left. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 110.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the left. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
    "So the angle is 110°, not 70°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 110°."
   ],
   "answer": "The angle is 110°."
@@ -139,17 +141,18 @@
  "wedo-3": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 130, then 5 small marks: 135.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
    "So the angle is 135°, not 45°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 135°."
   ],
   "answer": "The angle is 135°."
@@ -157,17 +160,17 @@
  "youdo-0": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30, 40, 50, 60.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
    "So the angle is 60°, not 120°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 60°."
   ],
   "answer": "The angle is 60°."
@@ -175,17 +178,18 @@
  "youdo-3": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the left. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 130, then 5 small marks: 135.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the left. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
    "So the angle is 135°, not 45°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 135°."
   ],
   "answer": "The angle is 135°."
@@ -193,17 +197,18 @@
  "youdo-6": {
   "goal": "We find: an estimate of the angle, then its measure.",
   "steps": [
-   "Hold a square corner next to the angle. It is a bit smaller.",
-   "Estimate: a bit less than 90°, about 70° to 80°.",
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "Use the scale from the 0 on the arm. Count up in 10s to 70.",
-   "The arm is halfway between 70 and 80. Add 5: 75.",
-   "So the estimate is about 70° to 80°, and the measure is 75°."
+   "Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?",
+   "About how much? Write your estimate.",
+   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
+   "Use the scale that starts at the 0 on that arm. Count up in 10s to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "So a good estimate is about 70° to 80°. The measure is 75°."
   ],
-  "why": "A square corner is 90°, so the estimate tells us the reading must be less than 90.",
+  "why": "A square corner is 90°. The estimate tells us which scale is right.",
   "say": [
-   "Estimate first: less than 90°.",
-   "Then measure from 0.",
+   "I estimate first.",
+   "It is less than 90°.",
+   "Then I measure from 0.",
    "The angle is 75°."
   ],
   "answer": "Estimate: about 70° to 80°. Measure: 75°."
@@ -211,17 +216,18 @@
  "exit-0": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the left. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30, 40, 50, then 5 small marks: 55.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the left. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
    "So the angle is 55°, not 125°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 55°."
   ],
   "answer": "The angle is 55°.",
@@ -230,17 +236,17 @@
  "youdo-1": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the left. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the left. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
    "So the angle is 30°, not 150°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 30°."
   ],
   "answer": "The angle is 30°."
@@ -248,17 +254,18 @@
  "youdo-4": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s along that scale to 80, then 5 small marks: 85.",
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
    "So the angle is 85°, not 95°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 85°."
   ],
   "answer": "The angle is 85°."
@@ -266,17 +273,17 @@
  "exit-1": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "Find the 0 on that arm. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 120.",
+   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
    "So the angle is 120°, not 60°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 120°."
   ],
   "answer": "The angle is 120°."
