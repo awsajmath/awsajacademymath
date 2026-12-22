@@ -23,11 +23,13 @@
   const tx = (x, y, t, o) => { o = o || {}; return `<text x="${f2(x)}" y="${f2(y)}" text-anchor="${o.a || 'middle'}" dominant-baseline="central" font-size="${o.sz || 24}" font-weight="${o.w || 700}" fill="${o.c || OUT}" pointer-events="none">${esc(t)}</text>`; };
   // a number that may be a fraction: stacked, never a slash
   const nt = (x, y, t, sz, c) => /\d\/\d/.test(t) ? textSVG(x, y, t, sz, 'bs-t').replace(/class="bs-t"/g, `style="fill:${c || INK}"`).replace(/class="w1-fbar"/g, `stroke="${c || INK}" stroke-width="2.5"`) : tx(x, y, t, { sz, c: c || INK });
+  // "QR 4 and 20 dh" where one line would be small: two lines, "QR 4" over "and 20 dh"; '' when the words are not money like that
+  const two = (x, y, t, w, max, c) => { const p = / and \d+ dh$/.test(t) ? t.split(/ (?=and )/) : null; if (!p) return ''; const sz = Math.min(max, w / (Math.max(p[0].length, p[1].length) * 0.56)), d = sz * 0.56; return tx(x, y - d, p[0], { sz, c }) + tx(x, y + d, p[1], { sz, c }); };
   function cell(m, x, y, w, t, c, o) {
     o = o || {}; const h = o.h || BH, k = C[c] || C.o, col = c === 'q' ? k[1] : c === 'a' ? k[1] : INK;
     const sz = o.sz || (t === '?' ? Math.min(32, w * 0.8) : fitSize(t, w, 30));
     return `<g data-m="${m}" data-p="${o.p || m}"><rect x="${f2(x)}" y="${f2(y)}" width="${f2(w)}" height="${h}" rx="5" fill="${k[0]}" stroke="${k[1]}" stroke-width="${c === 'a' ? 4 : 3}" vector-effect="non-scaling-stroke"${c === 'q' ? ' stroke-dasharray="9 6"' : ''}/>` +
-      (t === '' || t == null || w < 13 ? '' : `<g data-m="${m}t">${nt(x + w / 2, y + h / 2 + 1, t, sz, col)}</g>`) + '</g>';
+      (t === '' || t == null || w < 13 || /^\d[\d,]*$/.test(t) && t.length * 6.6 > w ? '' : `<g data-m="${m}t">${sz < 22 && two(x + w / 2, y + h / 2 + 1, t, w - 8, 20, col) || nt(x + w / 2, y + h / 2 + 1, t, sz, col)}</g>`) + '</g>';
   }
   const slot = (x, y, w, h) => `<rect x="${f2(x)}" y="${y}" width="${f2(w)}" height="${h || BH}" rx="5" fill="${PAPER}" stroke="${DK}" stroke-width="2.5" stroke-dasharray="9 7" opacity=".75"/>`;
   // a brace over (dir -1) or under (dir 1) x1..x2
@@ -51,13 +53,13 @@
   /* the choice of sign, the same picture for all four: what we know, what is missing, the sign */
   const SIGN = { '+': 'Add', '-': 'Subtract', '*': 'Multiply', '/': 'Divide' }, SG = { '+': '+', '-': '−', '*': '×', '/': '÷' };
   function logic(W, y, know, miss, op) {
-    const sz = 20, w1 = Math.max(110, wOf(know, sz) + 46), w2 = Math.max(96, wOf(miss, sz) + 46), w3 = 60 + wOf(SIGN[op], 24) + 10, gap = 14, tot = w1 + w2 + w3 + 2 * gap, k = Math.min(1, (W - 16) / tot);
+    const sz = 24, w1 = Math.max(110, wOf(know, sz) + 46), w2 = Math.max(96, wOf(miss, sz) + 46), w3 = 60 + wOf(SIGN[op], 27) + 10, gap = 14, tot = w1 + w2 + w3 + 2 * gap, k = Math.min(1, (W - 12) / tot);
     let x = (W - tot * k) / 2; const g = [];
     const pill = (m, w, t, f, s, d, c, ic) => { const cx = x + w * k / 2; x += (w + gap) * k; return M(m, box(cx, y, w * k, 48, f, s, d) + tx(cx - 13 * k, y + 1, t, { sz: sz * k, c }) + tx(cx + w * k / 2 - 18 * k, y + 1, ic, { sz: 22 * k, c })); };
     g.push(pill('l1', w1, know, '#ffffff', '#1d2733', 0, INK, '✓'));
     g.push(pill('l2', w2, miss, C.q[0], C.q[1], 1, C.q[1], '?'));
     const cx = x + w3 * k / 2;
-    g.push(M('l3', `<rect x="${f2(cx - w3 * k / 2)}" y="${y - 26}" width="${f2(w3 * k)}" height="52" rx="26" fill="${BL}"/>` + tx(cx - w3 * k / 2 + 28 * k, y, SG[op], { sz: 34 * k, c: '#fff' }) + tx(cx + 18 * k, y + 1, SIGN[op], { sz: 23 * k, c: '#fff' })));
+    g.push(M('l3', `<rect x="${f2(cx - w3 * k / 2)}" y="${y - 26}" width="${f2(w3 * k)}" height="52" rx="26" fill="${BL}"/>` + tx(cx - w3 * k / 2 + 28 * k, y, SG[op], { sz: 34 * k, c: '#fff' }) + tx(cx + 18 * k, y + 1, SIGN[op], { sz: 26 * k, c: '#fff' })));
     return g.join('');
   }
   const logicMo = (q, $) => { q.appear([...$('l1'), ...$('l2')], { gap: 450 }).wait(250).appear($('l3')); };
@@ -66,11 +68,12 @@
      until ans. The numbers written: the start and every landing. */
   function line(W, y, v0, js, show, ans, F, c0, c1) {
     const L = [v0]; js.forEach(j => L.push(r6(L[L.length - 1] + j)));
-    const x1 = 52, x2 = W - 52, back = js[0] < 0;
+    const back = js[0] < 0, long = L.some(v => / and \d+ dh$/.test(F(v))), hw = v => long ? 54 : Math.min(74, wOf(F(v), 23) / 2 + 4);
+    const x1 = Math.max(52, hw(back ? L[L.length - 1] : v0)), x2 = W - Math.max(52, hw(back ? v0 : L[L.length - 1])); if (long) y -= 15;
     // the jumps keep their order; a tiny jump is drawn wide enough to read
-    const ws = fitW(js.map(j => Math.abs(j)), x2 - x1, Math.min(Math.max(76, ...L.map(v => Math.min(96, wOf(F(v), 23)) + 10)), (x2 - x1) / js.length)), xs = [back ? x2 : x1]; js.forEach((j, i) => xs.push(xs[i] + (back ? -ws[i] : ws[i])));
+    const ws = fitW(js.map(j => Math.abs(j)), x2 - x1, Math.min(Math.max(76, ...L.map(v => Math.min(long ? 96 : 130, wOf(F(v), 23)) + 10)), (x2 - x1) / js.length)), xs = [back ? x2 : x1]; js.forEach((j, i) => xs.push(xs[i] + (back ? -ws[i] : ws[i])));
     let g = `<line x1="${x1 - 16}" x2="${x2 + 16}" y1="${y}" y2="${y}" stroke="${DK}" stroke-width="3" stroke-linecap="round"/>`;
-    const tick = (i, t, c) => `<line x1="${f2(xs[i])}" x2="${f2(xs[i])}" y1="${y - 8}" y2="${y + 8}" stroke="${DK}" stroke-width="3"/>` + nt(xs[i], y + 26, t, fitSize(t, 124, 23), c);
+    const tick = (i, t, c) => `<line x1="${f2(xs[i])}" x2="${f2(xs[i])}" y1="${y - 8}" y2="${y + 8}" stroke="${DK}" stroke-width="3"/>` + (two(xs[i], y + 33, t, 104, 20, c) || nt(xs[i], y + 26, t, fitSize(t, 124, 23), c));
     g += tick(0, F(v0), c0 || OUT);
     js.forEach((j, i) => {
       const n = i + 1, last = n === js.length;
@@ -97,7 +100,9 @@
     const l = lead(b), x = r6(b - l); return x > 0 ? [-l, -x] : [-b];
   }
   // the gap from s up to b, when the two jumps are easy to add (20 + 150); else null (take the short bar away)
-  function jumpsUp(s, b) {
+  function jumpsUp(s, b, dh) {
+    // money: up to the next whole riyal, then the riyals (35 dh, then QR 1)
+    if (dh) { const r = Math.ceil(s / 100) * 100; return r > s && r < b ? [r - s, b - r] : null; }
     if (!isI(s) || !isI(b)) return null;
     const sig = n => String(n).replace(/0+$/, '').length;
     for (let p = Math.pow(10, String(b).length - 1); p >= 10; p /= 10) {
@@ -109,7 +114,7 @@
   }
 
   /* ---------------- the words of the story */
-  const STOP = /^(more|fewer|less|and|in|on|at|of|to|from|is|are|was|has|have|times|groups?|equal|parts?|per|plus|minus|the|a|an|left|long|wide|tall|high|each|by|or|for|with|then|than|as|altogether|total|cm|mm|m|km|g|kg|ml|l|qr|dh|digit|digits|degrees|inches|feet|yards|ounces|pounds|hours?|minutes?|seconds?|days?|weeks?|does|do|did|can|could|will|would|much|many|find|write|complete|how|what|make|makes|step|warm|lesson|extra|whole|hundreds?|tens|ones|thousands?|tenths?|hundredths?|halves|thirds|fourths|quarters|fifths|sixths|eighths|numbers?|sides?|cards?)$/i;
+  const STOP = /^(into|more|fewer|less|and|in|on|at|of|to|from|is|are|was|has|have|times|groups?|equal|parts?|per|plus|minus|the|a|an|left|long|wide|tall|high|each|by|or|for|with|then|than|as|altogether|total|cm|mm|m|km|g|kg|ml|l|qr|dh|digit|digits|degrees|inches|feet|yards|ounces|pounds|hours?|minutes?|seconds?|days?|weeks?|does|do|did|can|could|will|would|much|many|find|write|complete|how|what|make|makes|step|warm|lesson|extra|whole|hundreds?|tens|ones|thousands?|tenths?|hundredths?|halves|thirds|fourths|quarters|fifths|sixths|eighths|numbers?|sides?|cards?)$/i;
   const reN = v => { const s = String(v), c = fin(+v) ? (+v).toLocaleString('en-US', { maximumFractionDigits: 6 }) : s; return '(?:' + [s, c].map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')'; };
   function nounAfter(text, v) {
     const m = new RegExp('(?<![\\d.,/])' + reN(v) + '\\s+(?:(red|blue|green|yellow|big|small|new|old)\\s+)?([a-z]{3,12})\\b(?:\\s+on\\s+((?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day))?').exec(text);
@@ -127,7 +132,8 @@
   const B = x => `<b>${x}</b>`, br = '<br>';
   const chip = (c, t) => `<span class="dm-${c}">${esc(t)}</span>`, Q = '<span class="dm-q">?</span>';
   const andL = a => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
-  const eqOf = (l, op, a) => done => l.map(x => TK.EQ.g(x)).join(TK.EQ.op(op)) + '<span class="eq-op">=</span>' + TK.EQ.a(a, done);
+  // riyals and dirhams are long: the sum on top is set smaller so it stays on one or two lines
+  const eqOf = (l, op, a) => done => { const h = l.map(x => TK.EQ.g(x)).join(TK.EQ.op(op)) + '<span class="eq-op">=</span>' + TK.EQ.a(a, done); return l.concat(a).some(x => / and \d+ dh$/.test(x)) ? `<span class="bm-long">${h}</span>` : h; };
   // the end of the last step (Why line and Class echo), marked so that chain() can take it off
   const EM = '<!--end-->', END = (why, echo) => EM + TK.EQ.end(why, echo);
   const low = D => /^(PK|K|G1)/i.test(String(D.grade || ''));
@@ -135,6 +141,8 @@
   // a plan from its steps: [say, pic(W), moves(q, $), k]; k = the value the last step shows (tests)
   function plan(eq, H, st) {
     const list = st.filter(Boolean);
+    // a long answer is not said twice in a row ("= QR 6 and 25 dh. That is the whole.")
+    list.forEach(z => { z[0] = z[0].replace(/ The (whole|missing part|gap) is <span class="dm-a">QR \d+ and \d+ dh<\/span>\./, ' That is the $1.'); });
     return { eq, H, list, pics: list.map(s => s[1]), steps: list.map((s, i) => ({ say: s[0], k: s[3], run: S => { S.sc = i; if (s[3]) S.dmA = s[3]; }, anim: s[2] ? ctx => play(ctx, s[2]) : undefined })) };
   }
   // two sums, one after the other ("31 + 46 = 77, then 77 − 20"): the first plan without its Why line, then the second from
@@ -183,13 +191,13 @@
   function perimeter(D, sh, total, F, U, ansT, eq) {
     // sh.v: the sides in order; total: their sum; F: a number, U: with its unit
     const v = sh.v, n = v.length, same = v.every(x => near(x, v[0])), dv = [...new Set(v)], c = i => same ? 'o' : SEQ[dv.indexOf(v[i]) % 4];
-    const H = 408, SY = 48, SH = 100, BY = 262;
+    const H = 376, SY = 46, SH = 82, BY = 242;
     const geo = W => { const w = fitW(v, W - 2 * X0, 26), x = [X0]; w.forEach((z, i) => x.push(x[i] + z)); return { w, x, P: corners(sh, W / 2, SY, Math.min(230, W - 200), SH) }; };
     // thin sides with a soft glow (Tim, 22 Dec: "too thick; thin, with a bit of glow"); once unfolded: thin dashes
     const side = (P, i, on) => { const a = P[i], b = P[i + 1], d = `x1="${f2(a[0])}" y1="${f2(a[1])}" x2="${f2(b[0])}" y2="${f2(b[1])}" stroke-linecap="round"`, k = C[c(i)][1];
       return on ? `<g data-m="side"><line ${d} stroke="${k}" stroke-width="13" opacity=".13"/><line ${d} stroke="${k}" stroke-width="8" opacity=".22"/><line ${d} stroke="${k}" stroke-width="3"/></g>` : `<line ${d} stroke="${DK}" stroke-width="2.5" stroke-dasharray="7 7" opacity=".7"/>`; };
-    const lab = (P, i, off) => { const a = P[i], b = P[i + 1], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, nx = -(b[1] - a[1]) / L, ny = (b[0] - a[0]) / L, t = U(v[i]), hw = wOf(t, 19) / 2 + 10;
-      const x = mx + nx * (hw + 9), y = my + ny * 25; return M('lab' + i, `<rect x="${f2(x - hw)}" y="${f2(y - 16)}" width="${f2(2 * hw)}" height="32" rx="16" fill="${C[c(i)][0]}" stroke="${C[c(i)][1]}" stroke-width="2"/>` + tx(x, y + 1, t, { sz: 19, c: INK }), { off }); };
+    const lab = (P, i, off) => { const a = P[i], b = P[i + 1], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, nx = -(b[1] - a[1]) / L, ny = (b[0] - a[0]) / L, t = U(v[i]), hw = wOf(t, 23) / 2 + 10;
+      const x = mx + nx * (hw + 9), y = my + ny * 26; return M('lab' + i, `<rect x="${f2(x - hw)}" y="${f2(y - 16)}" width="${f2(2 * hw)}" height="32" rx="16" fill="${C[c(i)][0]}" stroke="${C[c(i)][1]}" stroke-width="2"/>` + tx(x, y + 1, t, { sz: 23, c: INK }), { off }); };
     const pic = o => W => { const g = geo(W), all = v.map((_, i) => i);
       return `<polygon points="${g.P.slice(0, n).map(p => p.map(f2).join(',')).join(' ')}" fill="${PAPER}"/>` + all.map(i => side(g.P, i, !o.bar)).join('') + (o.bar === 2 ? '' : all.map(i => lab(g.P, i, !!o.bar)).join('')) +
         slot(X0, BY, W - 2 * X0) + over(X0, W - X0, BY, ansT, o.ans ? 'a' : 'q') + (o.bar ? all.map(i => cell('s' + i, g.x[i], BY, g.w[i], F(v[i]), c(i))).join('') : '') + (o.low ? o.low(W, g) : ''); };
@@ -206,12 +214,12 @@
     st.push([same ? `Unfold the sides into one bar. Every side is ${chip('o', U(v[0]))}.` : `Unfold the sides into one bar: ${andL(v.map((x, i) => chip(c(i), F(x))))}.`, pic({ bar: 1 }), unfold]);
     const echo = `The perimeter is ${B(esc(ansT))}.`;
     if (same && !(low(D) && n <= 4)) {
-      st.push([`The sides are equal. The whole is ${Q}. Equal parts: <b>multiply</b>.`, pic({ bar: 2, low: W => logic(W, BY + BH + 46, 'Equal parts', 'Whole', '*') }), logicMo]);
+      st.push([`The sides are equal. The whole is ${Q}. Equal parts: <b>multiply</b>.`, pic({ bar: 2, low: W => logic(W, BY + BH + 40, 'Equal parts', 'Whole', '*') }), logicMo]);
       st.push([`Count by ${F(v[0])}: ${countT(n, v[0], F)}.`, pic({ bar: 2, low: (W, g) => counts(g.x, BY + BH + 26, v[0], F, true) }), pop('ct')]);
       st.push([`${n} × ${F(v[0])} = ${chip('a', F(total))}. The perimeter is ${chip('a', ansT)}.` + END(`${n} equal sides of ${F(v[0])} make ${F(total)}.`, echo), pic({ bar: 2, ans: 1, low: (W, g) => counts(g.x, BY + BH + 26, v[0], F, false) }), pop('ans'), 'w']);
       return plan(eqOf([F(n), F(v[0])], '*', F(total)), H, st);
     }
-    st.push([`We know every part. The whole is ${Q}. Put the parts together: <b>add</b>.`, pic({ bar: 2, low: W => logic(W, BY + BH + 46, 'Parts', 'Whole', '+') }), logicMo]);
+    st.push([`We know every part. The whole is ${Q}. Put the parts together: <b>add</b>.`, pic({ bar: 2, low: W => logic(W, BY + BH + 40, 'Parts', 'Whole', '+') }), logicMo]);
     sums(st, v, F, (k, tot, last) => pic({ bar: 2, ans: last, low: (W, g) => under('u', X0, g.x[k], BY + BH, F(tot), last) }), c, ` The perimeter is ${chip('a', ansT)}.` + END(`All ${n} sides are in the bar: ${v.map(F).join(' + ')} = ${F(total)}.`, echo));
     return plan(eq, H, st);
   }
@@ -473,7 +481,7 @@
   function gap(D, a, b, names, F, U) {
     // how many more: the longer bar take away the shorter
     const bg = a > b ? 0 : 1, sm = 1 - bg, v = [a, b], big = v[bg], s = v[sm], X = r6(big - s), c = [bg ? 'g' : 'o', bg ? 'o' : 'g'], N = i => names ? esc(names[i]) : i === bg ? 'The long bar' : 'The short bar', NY = 268, H = 312;
-    const fr = cmpFrame(names, v, { F, c }), pic = o => W => fr(W, o), up = jumpsUp(s, big), js = up || jumpsSub(big, s), mid = r6(big + (up ? 0 : js[0])), ln = (k, z) => W => up ? line(W, NY, s, js, k, true, F, C.g[1], C.y[1]).replace(new RegExp(BL.replace(/[()]/g, '\\$&'), 'g'), C.o[1]) : line(W, NY, big, js, k, z, F, C.o[1], C.g[1]);
+    const fr = cmpFrame(names, v, { F, c }), pic = o => W => fr(W, o), up = jumpsUp(s, big, F(100) === 'QR 1'), js = up || jumpsSub(big, s), mid = r6(big + (up ? 0 : js[0])), ln = (k, z) => W => up ? line(W, NY, s, js, k, true, F, C.g[1], C.y[1]).replace(new RegExp(BL.replace(/[()]/g, '\\$&'), 'g'), C.o[1]) : line(W, NY, big, js, k, z, F, C.o[1], C.g[1]);
     const st = [[`${N(0)}: ${chip(c[0], U(a))}.`, pic({ on: 1 }), growB(0)], [`${N(1)}: ${chip(c[1], U(b))}. Start both bars on the same line.`, pic({ on: 2 }), (q, $) => { q.draw($('ln')); growB(1)(q, $); }],
       [`We know both bars. The gap is ${Q}. Take the short bar from the long bar: <b>subtract</b>.`, pic({ on: 2, gap: 'q', low: W => logic(W, 248, 'Both bars', 'Gap', '-') }), (q, $) => { q.draw($('ln2')).fade($('d')); logicMo(q, $); }]];
     const end = END(`${F(s)} + ${F(X)} = ${F(big)}.`, `${B(esc(U(big)))} is ${B(esc(U(X)))} more than ${B(esc(U(s)))}.`), g = ` The gap is ${chip('a', U(X))}.`;

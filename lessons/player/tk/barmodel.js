@@ -153,17 +153,68 @@
   }
   // "3 + 6", "45 − 11": a bar named by a sum
   const sumOf = l => { const m = /^\s*(\d[\d,]*(?:\.\d+)?)\s*([+−-])\s*(\d[\d,]*(?:\.\d+)?)\s*$/.exec(String(l || '')); return m ? { a: num(m[1].replace(/,/g, '')), b: num(m[3].replace(/,/g, '')), op: m[2] === '+' ? '+' : '-' } : null; };
+  // the set-up as the bar can work it: a letter is the "?" (x + 3 = 8), and a whole already split to divide it
+  // (560 into 400 and 160 for 560 ÷ 4) is that division
+  const LET = /^[a-z]$/;
+  function ready(L0, text) {
+    let x = '';
+    const go = c => {
+      c = Object.assign({}, c); const ps = Array.isArray(c.parts) ? c.parts : [];
+      const dv = c.mode === 'partwhole' && ps.length > 1 && fin(num(c.whole)) && new RegExp('(?<![\\d.,])' + fmtU(num(c.whole), '') + '\\s*÷\\s*(\\d+)(?![\\d.,])').exec(text), known = ps.map(num).filter(fin);
+      if (dv && +dv[1] > 1 && known.every(v => v < num(c.whole)) && Number.isInteger(num(c.whole) / +dv[1])) return { k: c.k, mode: 'share', total: num(c.whole), groups: +dv[1], each: '?', unit: c.unit };
+      const ls = [c.whole, c.each, c.total].concat(ps).filter(v => LET.test(v)), one = new Set(ls).size === 1;
+      if (!one) return c;
+      x = ls[0];
+      // a + a = 140: equal parts
+      if (c.mode === 'partwhole' && ps.length > 1 && ps.every(v => v === x)) return { k: c.k, mode: 'share', total: c.whole, groups: ps.length, each: '?', unit: c.unit };
+      if (ls.length > 1) { x = ''; return c; }
+      ['whole', 'each', 'total'].forEach(k => { if (c[k] === x) c[k] = '?'; }); if (ps.length) c.parts = ps.map(v => v === x ? '?' : v);
+      if (c.mode === 'equal' && c.each === '?') c.mode = 'share';
+      return c;
+    };
+    const L = go(L0); if (L0.raw) L.raw = go(L0.raw); else delete L.raw;
+    return { L, x };
+  }
+  // the plan with the letter in place of every "?", and x = 5 at the end
+  function named(r, x) {
+    const pics = r.pics.map(f => W => f(W).replace(/>\?<\/text>/g, `>${x}</text>`)), eq = r.eq;
+    r.steps.forEach((s, i) => { s.say = s.say.replace(/<span class="dm-q">\?<\/span>/g, `<span class="dm-q">${x}</span>`); });
+    const z = r.steps[r.steps.length - 1]; z.say = z.say.replace(/(?:The missing part|One part|The whole) is (<span class="dm-a">)/, `So <b>${x}</b> = $1`);
+    return Object.assign(r, { pics, eq: done => eq(done).replace(/>\?</g, `>${x}<`) });
+  }
   function demo(ctx, P) {
     if (!ctx.start || !window.AwsajBarShow) return null;
-    const L = ctx.loaded || {}, text = String(P.text || ''), ans = P.ans && P.ans.length ? P.ans : worked(text), raw = L.raw;
+    const text = String(P.text || ''), { L, x } = ready(ctx.loaded || {}, text), ans = P.ans && P.ans.length ? P.ans : worked(text), raw = L.raw;
     for (const c of raw ? asks(raw, text, ans) : asks(L, text, ans)) {
       const S = def.init(c, ctx); S.st = S.st || {};
-      const r = planFor(S, c, P); if (r) return r;
+      const r = planFor(S, c, P); if (r) return x ? named(r, x) : r;
     }
     return null;
   }
   const MIX = [['kg', 'g', 1000], ['L', 'mL', 1000], ['l', 'ml', 1000], ['km', 'm', 1000], ['m', 'cm', 100], ['cm', 'mm', 10]];
-  function mixed(S) {
+  // riyals and dirhams ("QR 5 and 50 dh"): worked in dirhams, written as the problem writes it
+  const QRD = /^\s*(?:QR\s*(\d[\d,]*))?\s*(?:and\s*)?(?:(\d+)\s*dh)?\s*$/, dhOf = v => { const m = QRD.exec(String(v)); return m && (m[1] || m[2]) ? (+(m[1] || '0').replace(/,/g, '')) * 100 + (+m[2] || 0) : NaN; };
+  const sayDh = v => { const n = Math.floor(v / 100 + 1e-9), g = rnd(v - n * 100); return [n ? `QR ${n}` : '', g || !n ? `${g} dh` : ''].filter(Boolean).join(' and '); };
+  function riyals(S, text) {
+    const m = S.m, cmp = S.mode === 'compare', vs = cmp ? m.bars.map(b => b.value).concat([m.diff]) : S.mode === 'partwhole' ? [m.whole].concat(m.parts) : [];
+    const two = /(?:QR\s*\d+|riyals?)\s*and\s*\d*\s*(?:dh|dirhams?)/i;
+    const small = S.unit === 'dh' || !S.unit && vs.every(v => isQ(v) || v == null || Number.isInteger(v) && v >= 100);
+    if (S.unit !== 'QR' && !small || !vs.length || !vs.concat(cmp ? m.bars.map(b => b.label) : [], text).some(v => two.test(String(v)))) return null;
+    const x = vs.map(v => isQ(v) || v == null ? v : typeof v === 'number' ? rnd(small ? v : v * 100) : /^[\d.]+$/.test(v) ? rnd(+v * 100) : dhOf(v)); if (x.some(v => typeof v === 'number' && !fin(v))) return null;
+    if (cmp) { m.bars.forEach((b, i) => { b.value = x[i]; }); m.diff = x[x.length - 1]; } else { m.whole = x[0]; m.parts = x.slice(1); }
+    S.st = {}; S.unit = ''; S.dhIn = small;
+    return sayDh;
+  }
+  // parts of 1 whole (3/7 and the rest): worked in sevenths, written as fractions
+  function parts1(S) {
+    if (S.mode !== 'partwhole' || num(S.m.whole) !== 1) return null;
+    const fs = S.m.parts.map(p => isQ(p) ? null : /^(\d+)\/(\d+)$/.exec(String(p))), kn = S.m.parts.filter(p => !isQ(p)); if (!kn.length || kn.length === S.m.parts.length) return null;
+    const d = fs.find(Boolean) && +fs.find(Boolean)[2]; if (!d || fs.some((f, i) => !isQ(S.m.parts[i]) && !(f && +f[2] === d))) return null;
+    S.m.whole = d; S.m.parts = S.m.parts.map((p, i) => fs[i] ? +fs[i][1] : p); S.st = {}; S.unit = '';
+    return Object.assign(v => v === d ? '1' : `${v}/${d}`, { of: d });
+  }
+  function mixed(S, text) {
+    const q = riyals(S, text) || parts1(S); if (q) return q;
     if (S.mode !== 'partwhole') return null; const all = [S.m.whole].concat(S.m.parts), str = all.filter(v => typeof v === 'string' && !isQ(v)); if (!str.length) return null;
     for (const [b, s, k] of MIX) {
       const re = new RegExp(`^(?:(\\d+)\\s*${b})?\\s*(?:(\\d+)\\s*${s})?$`), val = v => { if (isQ(v)) return v; const m = re.exec(String(v).trim()); return m && (m[1] || m[2]) ? (+m[1] || 0) * k + (+m[2] || 0) : NaN; }, x = all.map(val);
@@ -179,8 +230,8 @@
   const noList = t => t.replace(/\d{1,2}:\d\d/g, ' ').replace(/\d[\d,.]*(?:,\s*\d[\d,.]*)*\s+or\s+\d[\d,.]*/g, ' ');
   function planFor(S0, cfg, P) {
     // "1 kg 100 g": worked in the small unit, written as the problem writes it
-    const mix = mixed(S0);
-    const it = solve(S0), text = String(P.text || ''), given = !!(P.ans && P.ans.length), ans = given ? P.ans : worked(text), unit = S0.unit;
+    const mix = mixed(S0, String(P.text || ''));
+    const it = solve(S0), text = String(P.text || ''), given = !!(P.ans && P.ans.length), ans = (given ? P.ans : worked(text)).map(a => mix && mix.of ? rnd(a * mix.of) : a), unit = S0.unit;
     // money values keep QR in the sums (QR 1.20 + QR 0.50); other units are said in the words only (27 cm, 8 candies, 75°)
     const strQ = it.some(x => typeof x.v === 'string' && /^QR \d/.test(x.v)), money = strQ ? 'QR' : ['QR', '$', 'dh', '¢', 'c'].includes(unit) ? unit : '', uw = W1.unitWord(unit);
     // "78 min" asked for as "1 h 18 min" (4,300 m as 4 km 300 m)
@@ -189,7 +240,7 @@
     const D = { text, grade: P.grade }, ang = unit === '°' || /angle|°/i.test(text), ns = numsOf(text);
     // algebra pairs ("3a + b = 12, find every pair"): many answers, no plan
     if (/\bpairs?\b/i.test(text) && (/\b\d*[a-z]\s*[+−-]\s*\d*[a-z]\b/i.test(text) || /\b(every|all|possible|find)\s+(the\s+)?pairs?\b/i.test(text))) return null;
-    const A = cfg.answer != null ? num(cfg.answer) : NaN, inAns = v => ans.some((a, i) => near(a, v) || i + 1 < ans.length && [60, 100, 1000].some(k => ans[i + 1] < k && (mix || hm(v)) && near(a * k + ans[i + 1], v))) || !!mix && ans.some(a => near(a * 1000, v)), seen = v => ns.some(n => near(n, v));
+    const A = cfg.answer == null ? NaN : mix === sayDh ? (typeof cfg.answer === 'number' ? rnd(cfg.answer * (S0.dhIn ? 1 : 100)) : dhOf(cfg.answer)) : num(cfg.answer) * (mix && mix.of || 1), inAns = v => ans.some((a, i) => near(a, v) || i + 1 < ans.length && [60, 100, 1000].some(k => ans[i + 1] < k && (mix || hm(v)) && near(a * k + ans[i + 1], v))) || !!mix && ans.some(a => near(a * 1000, v)), seen = v => ns.some(n => near(n, v));
     // a set-up made for another problem: its answer is not one of this problem's, and its numbers are not in the words
     const giv = it.filter(x => !x.q).map(x => num(x.v)).filter(fin);
     const z = ans.length ? ans[ans.length - 1] : NaN;
@@ -256,7 +307,9 @@
     if (r.steps.some(s => /NaN|undefined/.test(s.say))) return null;
     // no answer to check against: every number the problem writes must be one the plan uses (6 cookies use 60 g, 240 g:
     // the greatest number of cookies is not 240 ÷ 60), else no plan
-    if (!given && !fin(A)) {
+    if (!given) {
+      // a split the problem already gives leaves nothing to find (he splits 43 into 40 and 3)
+      if (/\b(splits?|partitions?|breaks?)\s+(QR\s*)?[\d,.]+\s+into\s+(QR\s*)?\d/i.test(text) && giv.every(seen) && seen(got)) return null;
       const used = it.map(x => num(x.v)).filter(fin).concat(numsOf(giv.filter(g => !inQ(g)).map(g => howOf(g, text)).filter(Boolean).join(' ; ')), numsOf(r.steps.map(s => s.say.replace(/<[^>]+>/g, ' ')).join(' ')));
       // a picture's labels run together in the words ("425" and "238" read as 425238): those are numbers the plan uses
       if (/\d\s*\/\s*\d|\b(half|third|fourth|quarter|fifth|sixth|eighth|tenth)/i.test(text)) used.push(1);
@@ -265,7 +318,10 @@
       if (mix) return r;
       const per = /perimeter/i.test(text), conv = [1, 10, 100, 1000];
       const nq = qn.length ? (qx > 0 ? numsOf(noList(text.slice(0, qx + 1))) : qn) : numsOf(noList(text)), dec = n => { const m = /^(\d+)\.(\d+)$/.exec(String(n)); return !!m && us.includes(m[1]) && us.some(u => u.startsWith(m[2])); };       // the numbers of the question itself, not those of a worked answer or a list of choices after it
-      if (nq.some(n => !conv.includes(n) && !dec(n) && !(per && n === 2) && !used.some(u => near(u, n)) && !(Number.isInteger(n) && glued(String(n), 0)))) return null;
+      const extra = nq.filter(n => !conv.includes(n) && !dec(n) && !(per && n === 2) && !used.some(u => near(u, n)) && !(Number.isInteger(n) && glued(String(n), 0)));
+      // the set-up has its own answer: trust it, unless an unused number counts the very thing asked for (6 cookies ... how many cookies)
+      const asked = (/\b(?:how many|number of)\s+([a-z]{3,})/i.exec(text) || [])[1];
+      if (extra.length && (!fin(A) || asked && extra.some(n => new RegExp('(^|[^\\d.,])' + fmtU(n, '') + ' ' + asked + '\\b', 'i').test(text)))) return null;
     }
     return r;
   }
@@ -532,7 +588,7 @@
       if (ctx.mode === 'show' && s.sc != null && dp && dp.pics && dp.pics[s.sc]) {
         const PW = clamp(Math.round(dp.H * (rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 1.4)), 440, 900);
         v.box.innerHTML = `<svg viewBox="0 0 ${PW} ${dp.H}" xmlns="${NS}" role="img" aria-label="Bar model">${dp.pics[s.sc](PW)}</svg>`;
-        ctx.minFs = 19; return size(ctx, PW, dp.H);
+        ctx.minFs = 22; return size(ctx, PW, dp.H);
       }
       // the bar height for the room's shape (the drawing's height is linear in it): taller bars in a taller room
       const setBh = b => Object.defineProperty(s, '_bh', { value: b, writable: true, configurable: true, enumerable: false });
