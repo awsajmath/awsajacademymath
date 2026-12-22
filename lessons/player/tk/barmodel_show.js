@@ -139,11 +139,12 @@
   const low = D => /^(PK|K|G1)/i.test(String(D.grade || ''));
 
   // a plan from its steps: [say, pic(W), moves(q, $), k]; k = the value the last step shows (tests)
-  function plan(eq, H, st) {
+  // cut = the step where a second sum starts
+  function plan(eq, H, st, cut) {
     const list = st.filter(Boolean);
     // a long answer is not said twice in a row ("= QR 6 and 25 dh. That is the whole.")
     list.forEach(z => { z[0] = z[0].replace(/ The (whole|missing part|gap) is <span class="dm-a">QR \d+ and \d+ dh<\/span>\./, ' That is the $1.'); });
-    return { eq, H, list, pics: list.map(s => s[1]), steps: list.map((s, i) => ({ say: s[0], k: s[3], run: S => { S.sc = i; if (s[3]) S.dmA = s[3]; }, anim: s[2] ? ctx => play(ctx, s[2]) : undefined })) };
+    return { eq, H, list, cut, pics: list.map(s => s[1]), steps: list.map((s, i) => ({ say: s[0], k: s[3], run: S => { S.sc = i; if (s[3]) S.dmA = s[3]; }, anim: s[2] ? ctx => play(ctx, s[2]) : undefined })) };
   }
   // two sums, one after the other ("31 + 46 = 77, then 77 − 20"): the first plan without its Why line, then the second from
   // its choice of sign on, starting with the number just found
@@ -152,8 +153,9 @@
     const A = a.list.map(s => s.slice()), z = A[A.length - 1]; z[0] = z[0].split(EM)[0]; z[3] = undefined;
     const i = b.list.findIndex(s => /<b>(add|subtract|multiply|divide)<\/b>/i.test(s[0])); if (i < 0) return null;
     const B2 = b.list.slice(i).map(s => s.slice()); B2[0][0] = `Now use ${chip('o', x)}. ` + B2[0][0];
-    const dot = '<span class="eq-op">·</span>';
-    return plan(done => a.eq(done) + (done ? dot + b.eq(done) : ''), Math.max(a.H, b.H), A.concat(B2));
+    // two sums: each on its own line, so a sum is never cut in the middle
+    const sum = e => `<span class="bm-sum">${e}</span>`;
+    return plan(done => done ? sum(a.eq(done)) + ' ' + sum(b.eq(done)) : a.eq(done), Math.max(a.H, b.H), A.concat(B2), A.length);
   }
   function play(ctx, mo) {
     const svg = ctx.v.box.querySelector('svg'); if (!svg || !window.AwsajMotion) return null;
@@ -313,6 +315,8 @@
     const nm = [...new Set((text.match(/\b[A-Z][a-z]{2,8}\b(?=\s+(?:has|is|was|reads?|saves?|scores?|runs?|walks?|buys?|bought|picks?|makes?|sells?|collects?|jumps?|weighs?|pays?|spends?|earns?|drinks?|eats?))/g) || []).filter(x => !/^(The|She|There|This|That|They|Each|Who|What|How|One|Box|Bar|Rope)$/.test(x)))]; if (nm.length === 2) return nm;
     return ['1 time', `${n} times`];
   }
+  // how many parts: a plain number, never money (6 parts, not QR 6 parts)
+  const N = v => fmtU(v, '');
   function equal(D, n, e, tot, F, U, swap, eq) {
     if (n < 2 || n > 1000) return null;
     const sh = n >= 3 && n <= 8 && /perimeter/i.test(D.text) && !/how many sides/i.test(D.text) ? shapeOf(D.text, Array(n).fill(e)) : null;
@@ -331,9 +335,9 @@
     const st = [], mult = kids ? '+' : '*', yy = BY + BH;
     if (tn) st.push([`One bar for ${esc(tn[0] === '1 time' ? '1 time' : tn[0])}: ${chip('o', U(e))}.`, pic({ k: 0, blank: 1 }), pop('one')]);
     else st.push([`One part is ${chip('o', U(e))}.`, pic({ k: cells ? 1 : 1, blank: 1 }), (q, $) => q.grow($('e0').map(g => g.querySelector('rect')), { from: 'left' })]);
-    st.push([tn ? `${esc(tn[1] === `${n} times` ? 'The other bar' : cap(tn[1]))} is ${B(n + ' times')} that: copy the part ${n} times.` : `There are ${B(F(n))} equal parts. Each part is ${chip('o', E)}.`, pic({ k: n }), (q, $) => { if (!cells) return q.grow($('e0'), { from: 'left', ms: 1200 }); const el = Array.from({ length: n }, (_, i) => $('e' + i)[0]), s = tn && $('one')[0]; s ? q.move(el, { from: s, gap: Math.min(380, 2000 / n), ms: 600 }) : q.appear(el, { gap: Math.min(350, 2200 / n) }); }]);
+    st.push([tn ? `${esc(tn[1] === `${n} times` ? 'The other bar' : cap(tn[1]))} is ${B(n + ' times')} that: copy the part ${n} times.` : `There are ${B(N(n))} equal parts. Each part is ${chip('o', E)}.`, pic({ k: n }), (q, $) => { if (!cells) return q.grow($('e0'), { from: 'left', ms: 1200 }); const el = Array.from({ length: n }, (_, i) => $('e' + i)[0]), s = tn && $('one')[0]; s ? q.move(el, { from: s, gap: Math.min(380, 2000 / n), ms: 600 }) : q.appear(el, { gap: Math.min(350, 2200 / n) }); }]);
     st.push([kids ? `The parts are equal. The whole is ${Q}. <b>Add</b> the same number again and again.` : `The parts are equal. The whole is ${Q}. Equal parts: <b>multiply</b>.`, pic({ k: n, w: 'q', low: W => logic(W, yy + 62, 'Equal parts', 'Whole', mult) }), (q, $) => { q.appear($('q')); logicMo(q, $); }]);
-    const ord = swap ? [E, F(n)] : [F(n), E], why = n <= 5 ? `${Array(n).fill(E).join(' + ')} = ${F(tot)}.` : `${F(n)} groups of ${E} make ${F(tot)}.`, echo = `${B(F(n))} groups of ${B(esc(U(e)))} make ${B(esc(ansS))}.`;
+    const ord = swap ? [E, N(n)] : [N(n), E], why = n <= 5 ? `${Array(n).fill(E).join(' + ')} = ${F(tot)}.` : `${N(n)} groups of ${E} make ${F(tot)}.`, echo = `${B(N(n))} groups of ${B(esc(U(e)))} make ${B(esc(ansS))}.`;
     const last = p => `${p}${ord[0]} × ${ord[1]} = ${chip('a', F(tot))}. The whole is ${chip('a', ansT)}.` + END(why, echo);
     if (cells) {
       const hops = (k, a) => W => { const x = xs(W), y = yy + 82; let s = `<line x1="${LX}" x2="${W - X0}" y1="${y}" y2="${y}" stroke="${DK}" stroke-width="3" stroke-linecap="round"/>` + `<line x1="${LX}" x2="${LX}" y1="${y - 8}" y2="${y + 8}" stroke="${DK}" stroke-width="3"/>` + tx(LX, y + 25, '0', { sz: 20, c: MUT }); const wd = one(W), sk = Math.max(1, Math.ceil((Math.max(...x.slice(1).map((_, i) => wOf(F(r6((i + 1) * e)), 20))) + 6) / wd));
@@ -343,10 +347,10 @@
       st.push([last(''), pic({ k: n, w: 'a', low: hops(n, 1) }), pop('ans'), 't']);
     } else {
       const a = r6(t10 * e), b = r6(r * e), lo = (k, z) => W => r && k > 1 ? under2(LX, LX + w10(W), W - X0, yy, F(a), F(b), W) : under('u1', LX, LX + w10(W), yy, F(a), !r && z), dr = m => (q, $) => { q.fade($(m)); q.draw($(m).map(g => g.querySelector('path')), { with: true }); };
-      if (r) { st.push([`Do ${F(t10)} parts first.${br}${F(t10)} × ${E} = ${B(F(a))}.`, pic({ k: n, w: 'q', split: 1, low: lo(1) }), dr('u1')]);
-        st.push([`Now the other ${F(r)}.${br}${F(r)} × ${E} = ${B(F(b))}.`, pic({ k: n, w: 'q', split: 1, low: lo(2) }), dr('u2')]);
+      if (r) { st.push([`Do ${N(t10)} parts first.${br}${N(t10)} × ${E} = ${B(F(a))}.`, pic({ k: n, w: 'q', split: 1, low: lo(1) }), dr('u1')]);
+        st.push([`Now the other ${N(r)}.${br}${N(r)} × ${E} = ${B(F(b))}.`, pic({ k: n, w: 'q', split: 1, low: lo(2) }), dr('u2')]);
         st.push([last(`${F(a)} + ${F(b)} = ${F(tot)}. `), pic({ k: n, w: 'a', split: 1, low: lo(2) }), pop('ans'), 't']);
-      } else { const p = Math.pow(10, Math.floor(Math.log10(t10) + 1e-9)), m = t10 / p; if (m > 1) st.push([`${F(p)} parts are ${F(p)} × ${E} = ${B(F(r6(p * e)))}.${br}There are ${m} sets of ${F(p)} parts.`, pic({ k: n, w: 'q', low: W => under('u1', LX, LX + (W - X0 - LX) / m, yy, F(r6(p * e))) }), dr('u1')]);
+      } else { const p = Math.pow(10, Math.floor(Math.log10(t10) + 1e-9)), m = t10 / p; if (m > 1) st.push([`${N(p)} parts are ${N(p)} × ${E} = ${B(F(r6(p * e)))}.${br}There are ${m} sets of ${N(p)} parts.`, pic({ k: n, w: 'q', low: W => under('u1', LX, LX + (W - X0 - LX) / m, yy, F(r6(p * e))) }), dr('u1')]);
         st.push([last(m > 1 ? `${m} × ${F(r6(p * e))} = ${F(tot)}. ` : ''), pic({ k: n, w: 'a' }), pop('ans'), 't']); }
     }
     return plan(eq || eqOf(ord, '*', F(tot)), H, st);
@@ -371,31 +375,31 @@
       else s += many(W, o.v === 1 ? 'a' : 'q');
       if (unit && o.cut && !o.low && cells) s += M('un', nt(g[0] + w / 2, yy + 34, unit, 21, C.q[1]));
       return s + (o.low ? o.low(W, g) : ''); };
-    const st = [], unitN = who ? 'person' : 'part', eqP = n === 1 ? `${B('1')} part: it stays whole` : `${B(F(n))} equal parts`;
+    const st = [], unitN = who ? 'person' : 'part', eqP = n === 1 ? `${B('1')} part: it stays whole` : `${B(N(n))} equal parts`;
     st.push([fr ? `The whole is ${B(esc(wT))}.${fr.pct ? ' That is 100%.' : ''}` : `We know the whole: ${B(esc(wT))}.`, pic({}), (q, $) => { q.grow($('w').map(g => g.querySelector('rect')), { from: 'left' }).fade($('wt'), { ms: 200 }); }]);
     st.push([who && who.me ? `${esc(who.me)} and ${who.k} ${who.w}: 1 + ${who.k} = ${n} people.${br}Cut the bar into ${eqP}.` : who ? `Cut the bar into ${eqP}: one for each ${unitN}.` : `Cut the bar into ${eqP}.${fr && !fr.scale ? ` Each part is ${fr.pct ? unit : `one ${FR[n] || `part of ${n}`}`}.` : ''}`, pic({ cut: 1 }), (q, $) => { if (who) q.appear($('ppl'), { gap: 160 }); if (cells) q.appear(Array.from({ length: n }, (_, i) => $('e' + i)[0]), { gap: Math.min(280, 2000 / n) }); else q.fade($('e0'), { ms: 700 }); q.fade($('un')); }]);
     st.push([`We know the whole. The parts are equal. One part is ${Q}. Share equally: <b>divide</b>.`, pic({ cut: 1, low: W => logic(W, yy + 58, 'Whole', 'One part', '/') }), logicMo]);
-    const echo = `${B(F(n))} ${n === 1 ? 'part' : 'equal parts'} of ${B(esc(U(e)))} make ${B(esc(U(tot)))}.`, why = `${F(n)} × ${F(e)} = ${F(tot)}.`, endL = END(why, echo), ones = who ? `Each person gets ${chip('a', U(e))}.` : `${fr && fr.rest && !take ? 'Take away ' + fr.rest + ' parts. One part is left:' : 'One part is'} ${chip('a', U(e))}.`;
-    const row = (W, y, v, c, l, t) => { const L = 74, w = (W - X0 - L) / n; let s = tx(L / 2 + 4, y + 21, F(l), { sz: fitSize(F(l), 62, 23) }); if (n <= 12 && w >= 22) for (let i = 0; i < n; i++) s += cell(t + i, L + i * w, y, w, F(v), c, { h: 42, sz: fitSize(F(v), w, 23) }); else s += cell(t + '0', L, y, W - X0 - L, `${F(n)} parts of ${F(v)}`, c, { h: 42, sz: 22 }); return s; };
+    const echo = `${B(N(n))} ${n === 1 ? 'part' : 'equal parts'} of ${B(esc(U(e)))} make ${B(esc(U(tot)))}.`, why = `${N(n)} × ${F(e)} = ${F(tot)}.`, endL = END(why, echo), ones = who ? `Each person gets ${chip('a', U(e))}.` : `${fr && fr.rest && !take ? 'Take away ' + fr.rest + ' parts. One part is left:' : 'One part is'} ${chip('a', U(e))}.`;
+    const row = (W, y, v, c, l, t) => { const L = 74, w = (W - X0 - L) / n; let s = tx(L / 2 + 4, y + 21, F(l), { sz: fitSize(F(l), 62, 23) }); if (n <= 12 && w >= 22) for (let i = 0; i < n; i++) s += cell(t + i, L + i * w, y, w, F(v), c, { h: 42, sz: fitSize(F(v), w, 23) }); else s += cell(t + '0', L, y, W - X0 - L, `${N(n)} parts of ${F(v)}`, c, { h: 42, sz: 22 }); return s; };
     if (two) {
       const a = r6(q1 * n), b = r6(q2 * n), low2 = k => W => row(W, yy + 18, q1, 'o', a, 'r') + (k > 1 ? row(W, yy + 70, q2, 'g', b, 's') : '');
       const ap = t => (q, $) => q.appear(Array.from({ length: n }, (_, i) => $(t + i)[0]).filter(Boolean), { gap: Math.min(220, 1600 / n) });
-      st.push([`Split ${F(tot)} into ${F(a)} and ${F(b)}. Share ${F(a)} first.${br}${chip('o', F(a))} ÷ ${F(n)} = ${B(F(q1))}.`, pic({ cut: 1, low: low2(1) }), ap('r')]);
-      st.push([`Share the other ${F(b)}.${br}${chip('g', F(b))} ÷ ${F(n)} = ${B(F(q2))}.`, pic({ cut: 1, low: low2(2) }), ap('s')]);
+      st.push([`Split ${F(tot)} into ${F(a)} and ${F(b)}. Share ${F(a)} first.${br}${chip('o', F(a))} ÷ ${N(n)} = ${B(F(q1))}.`, pic({ cut: 1, low: low2(1) }), ap('r')]);
+      st.push([`Share the other ${F(b)}.${br}${chip('g', F(b))} ÷ ${N(n)} = ${B(F(q2))}.`, pic({ cut: 1, low: low2(2) }), ap('s')]);
       st.push([`${F(q1)} + ${F(q2)} = ${chip('a', F(e))}. ${ones}` + (take ? '' : endL), pic({ cut: 1, v: 1, low: low2(2) }), (q, $) => q.light($('e0').concat($('e1')).map(g => g.querySelector('rect'))), take ? undefined : 'e']);
     } else {
       const dots = isI(e) && e >= 1 && e <= 10 && tot <= 40 && cells;
       // the dots fall in short rows under each part (5 and 5, 4 and 3), so they can be counted at a glance
       const deal = (W, g) => { let s = ''; const w = g[1] - g[0], most = clampN(Math.floor((w - 4) / 21), 1, 5), per = e <= most ? e : Math.ceil(e / 2) <= most ? Math.ceil(e / 2) : most; for (let j = 0; j < e; j++) for (let i = 0; i < n; i++) { const row = Math.floor(j / per), k = Math.min(per, e - row * per); s += `<circle data-m="dot" cx="${f2(g[i] + w / 2 + (j % per - (k - 1) / 2) * 21)}" cy="${f2(yy + 22 + row * 21)}" r="8" fill="${C.o[0]}" stroke="${C.o[1]}" stroke-width="2.5"/>`; } return s; };
       if (dots) st.push([`Share ${F(tot)}, one at a time, until none are left. How many in each part?`, pic({ cut: 1, low: deal }), (q, $) => q.appear($('dot'), { gap: Math.min(170, 2600 / tot), ms: 160 })]);
-      else st.push([`Think: ${F(n)} times what number is ${F(tot)}?${br}${F(n)} × ${Q} = ${F(tot)}.`, pic({ cut: 1, low: W => M('tk', tx(W / 2, yy + 50, `${F(n)} × ? = ${F(tot)}`, { sz: 30 })) }), pop('tk')]);
-      st.push([`${F(tot)} ÷ ${F(n)} = ${chip('a', F(e))}. ${ones}` + (take ? '' : endL), pic({ cut: 1, v: 1, low: dots ? deal : W => M('tk', nt(W / 2, yy + 50, `${F(n)} × ${F(e)} = ${F(tot)}`, 30, OUT)) }), (q, $) => q.light(Array.from({ length: n }, (_, i) => $('e' + i)[0]).filter(Boolean).map(g => g.querySelector('rect'))), take ? undefined : 'e']);
+      else st.push([`Think: ${N(n)} times what number is ${F(tot)}?${br}${N(n)} × ${Q} = ${F(tot)}.`, pic({ cut: 1, low: W => M('tk', tx(W / 2, yy + 50, `${N(n)} × ? = ${F(tot)}`, { sz: 30 })) }), pop('tk')]);
+      st.push([`${F(tot)} ÷ ${N(n)} = ${chip('a', F(e))}. ${ones}` + (take ? '' : endL), pic({ cut: 1, v: 1, low: dots ? deal : W => M('tk', nt(W / 2, yy + 50, `${N(n)} × ${F(e)} = ${F(tot)}`, 30, OUT)) }), (q, $) => q.light(Array.from({ length: n }, (_, i) => $('e' + i)[0]).filter(Boolean).map(g => g.querySelector('rect'))), take ? undefined : 'e']);
     }
     if (take) { const A = r6(take * e), nm = fr.pct ? `${F(fr.pct)}%` : `${take} ${(FR[n] || 'part')}${FR[n] === 'half' ? '' : 's'}`;
       if (cells) st.push([`${fr.scale ? `Read the scale from 0. ${fr.scale.length > 1 ? 'The arrows are' : 'It is'} ${andL(fr.scale.map(k => B(k)))} parts along.` : fr.rest ? `Take away ${fr.rest} ${FR[n] ? FR[n] + (fr.rest > 1 ? 's' : '') : fr.rest > 1 ? 'parts' : 'part'}. ${B(take + ' equal parts')} are left.` : `We want ${B(nm)}: ${take} equal parts.`} Equal parts: <b>multiply</b>.${br}${fr.scale && fr.scale.length > 1 ? fr.scale.slice(0, -1).map(k => `${k} × ${F(e)} = ${chip('a', F(r6(k * e)))}. `).join('') : ''}${take} × ${F(e)} = ${chip('a', F(A))}.` + END(`One part is ${F(e)}, so ${take} parts are ${F(A)}.`, fr.scale ? `${take} parts of ${B(esc(U(e)))} make ${B(esc(U(A)))}.` : fr.rest ? `${B(esc(U(A)))} left.` : `${B(nm)} of ${B(esc(U(tot)))} is ${B(esc(U(A)))}.`), pic({ cut: 1, v: 1, take: 1, low: (W, g) => under('u', X0, g[take], yy, F(A), true) }), (q, $) => { q.fade($('u')); q.draw($('u').map(g => g.querySelector('path')), { with: true }); }, 'e']);
       else return null; }
     if (fr && fr.scale) return plan(eqOf([String(take), F(e)], '*', F(r6(take * e))), H, st);
-    return plan(take ? (fr.pct ? eqW([`${F(fr.pct)}%`], F(r6(take * e)), F(tot)) : eqW([`${take}/${n}`], F(r6(take * e)), F(tot))) : fr && !fr.pct ? eqW([`1/${n}`], F(e), F(tot)) : fr ? eqW([unit], F(e), F(tot)) : eqOf([F(tot), F(n)], '/', F(e)), H, st);
+    return plan(take ? (fr.pct ? eqW([`${F(fr.pct)}%`], F(r6(take * e)), F(tot)) : eqW([`${take}/${n}`], F(r6(take * e)), F(tot))) : fr && !fr.pct ? eqW([`1/${n}`], F(e), F(tot)) : fr ? eqW([unit], F(e), F(tot)) : eqOf([F(tot), N(n)], '/', F(e)), H, st);
   }
   // "3/4 of 12 ="
   const eqW = (l, a, of) => done => `<span class="eq-g">${TK.util.fracText ? TK.util.fracText(l[0]) : esc(l[0])}</span><span class="eq-w">of</span>${TK.EQ.g(of)}<span class="eq-op">=</span>${TK.EQ.a(a, done)}`;
@@ -404,7 +408,7 @@
   function groups(D, tot, e, n, F, U, eT, times) {
     // times: "how many times as long": the count is said as "3 times"
     // eT: "1/3" when each part is a unit fraction (2 ÷ 1/3): every whole is cut into thirds
-    const um = eT && /^1\/(\d+)$/.exec(String(eT).trim()), an = D.mid ? null : askNoun(D.text), nT = times ? `${F(n)} times` : an ? `${F(n)} ${n === 1 ? an.replace(/s$/, '') : an}` : `${F(n)} ${n === 1 ? 'part' : 'parts'}`;
+    const um = eT && /^1\/(\d+)$/.exec(String(eT).trim()), an = D.mid ? null : askNoun(D.text), nT = times ? `${N(n)} times` : an ? `${N(n)} ${n === 1 ? an.replace(/s$/, '') : an}` : `${N(n)} ${n === 1 ? 'part' : 'parts'}`;
     if (!isI(n) || n < 1) return um ? null : remain(D, tot, e, F, U);
     const BY = 92, yy = BY + BH, H = 306;
     if (um) {
@@ -415,8 +419,8 @@
         [`Each part is one ${nm}. Cut 1 whole into ${pls}: ${B(d)} parts.`, pic({ cut: 1 }), pop('f')],
         [`We know the whole and the size of one part. How many parts is ${Q}. How many fit? <b>Divide</b>.`, pic({ cut: 1, low: W => logic(W, yy + 62, 'Whole, one part', 'How many', '/') }), logicMo],
         tot > 1 ? [`Cut every whole into ${pls}. Each whole has ${B(d)} parts.${br}${F(tot)} wholes have ${F(tot)} × ${d} parts.`, pic({ cut: 2 }), (q, $) => q.appear($('f').slice(d), { gap: Math.min(220, 2400 / n) })] : null,
-        [`Count: ${n <= 6 * d && tot <= 6 ? Array.from({ length: tot }, (_, i) => i === tot - 1 ? chip('a', F(n)) : F((i + 1) * d)).join(', ') : chip('a', F(n))}. ${chip('a', nT)}.` + END(`Each whole has ${d} ${pls}, so ${F(tot)} × ${d} = ${F(n)}.`, `There are ${B(F(n))} ${pls} in ${B(F(tot))}.`), pic({ cut: 2, ct: 1 }), pop('ct'), 'g']];
-      return plan(done => TK.EQ.g(F(tot)) + TK.EQ.op('/') + `<span class="eq-g">${TK.util.fracText(`1/${d}`)}</span><span class="eq-op">=</span>` + TK.EQ.a(F(n), done), H, st);
+        [`Count: ${n <= 6 * d && tot <= 6 ? Array.from({ length: tot }, (_, i) => i === tot - 1 ? chip('a', N(n)) : F((i + 1) * d)).join(', ') : chip('a', N(n))}. ${chip('a', nT)}.` + END(`Each whole has ${d} ${pls}, so ${F(tot)} × ${d} = ${N(n)}.`, `There are ${B(N(n))} ${pls} in ${B(F(tot))}.`), pic({ cut: 2, ct: 1 }), pop('ct'), 'g']];
+      return plan(done => TK.EQ.g(F(tot)) + TK.EQ.op('/') + `<span class="eq-g">${TK.util.fracText(`1/${d}`)}</span><span class="eq-op">=</span>` + TK.EQ.a(N(n), done), H, st);
     }
     const wn = nounAfter(D.text, tot), wT = wn && U(tot) === F(tot) ? `${F(tot)} ${wn.noun}` : U(tot), cells = n <= 12, E = F(e), t10 = cells ? n : lead(n), r = n - t10;
     if (n > 1000) return null;
@@ -424,12 +428,12 @@
     const pic = o => W => { const x = xs(W), w = x[1] - x[0]; let s = cell('w', X0, BY, W - 2 * X0, o.k ? '' : F(tot), 'w') + over(X0, W - X0, BY, wT);
       if (cells) for (let i = 0; i < o.k; i++) s += cell('e' + i, x[i], BY, w, w >= 20 ? E : '', i % 2 ? 'g' : 'o', { p: 'e' + i });
       else if (o.k === 1) s += cell('e0', x[0], BY, Math.max(w, 26), E, 'o');
-      else if (o.k) { const a = (W - 2 * X0) * t10 / n; s += cell('A', X0, BY, a, `${F(t10)} parts`, 'o'); if (r && o.k > 2) s += cell('B', X0 + a, BY, W - 2 * X0 - a, W - 2 * X0 - a > 76 ? `${F(r)} parts` : F(r), 'g'); }
+      else if (o.k) { const a = (W - 2 * X0) * t10 / n; s += cell('A', X0, BY, a, `${N(t10)} parts`, 'o'); if (r && o.k > 2) s += cell('B', X0 + a, BY, W - 2 * X0 - a, W - 2 * X0 - a > 76 ? `${N(r)} parts` : N(r), 'g'); }
       return s + (o.low ? o.low(W, x) : ''); };
     const st = [[`We know the whole: ${B(esc(wT))}.`, pic({ k: 0 }), (q, $) => q.grow($('w').map(g => g.querySelector('rect')), { from: 'left' }).fade($('wt'), { ms: 200 })],
       [`One part is ${chip('o', U(e))}. Mark one part.`, pic({ k: 1 }), (q, $) => q.grow($('e0').map(g => g.querySelector('rect')), { from: 'left' }).fade($('e0t'), { ms: 200 })],
       [`We know the whole and one part. How many parts is ${Q}. How many ${E}s fit in ${F(tot)}? <b>Divide</b>.`, pic({ k: 1, low: W => logic(W, yy + 62, 'Whole, one part', 'How many', '/') }), logicMo]];
-    const end = END(`${F(n)} × ${E} = ${F(tot)}.`, times ? `${B(esc(U(tot)))} is ${B(F(n))} times ${B(esc(U(e)))}.` : `There are ${B(F(n))} groups of ${B(esc(U(e)))} in ${B(esc(U(tot)))}.`), fin2 = `${F(tot)} ÷ ${E} = ${chip('a', F(n))}. ${chip('a', nT)}.` + end;
+    const end = END(`${N(n)} × ${E} = ${F(tot)}.`, times ? `${B(esc(U(tot)))} is ${B(N(n))} times ${B(esc(U(e)))}.` : `There are ${B(N(n))} groups of ${B(esc(U(e)))} in ${B(esc(U(tot)))}.`), fin2 = `${F(tot)} ÷ ${E} = ${chip('a', N(n))}. ${chip('a', nT)}.` + end;
     if (cells) {
       const ct = (W, x) => counts(x, yy + 24, e, F, false).replace(new RegExp(BL.replace(/[()]/g, '\\$&'), 'g'), OUT);
       const nums = (W, x) => { let s = ''; const w = x[1] - x[0], rr = Math.min(14, w / 2 - 2); for (let i = 0; i < n; i++) s += M('nm', `<circle cx="${f2(x[i] + w / 2)}" cy="${yy + 62}" r="${f2(rr)}" fill="${BL}"/>` + tx(x[i] + w / 2, yy + 63, i + 1, { sz: rr * 1.25, c: '#fff' })); return s + M('u', brace(X0, W - X0, yy + 88, 1, BL)) + M('ans', tx(W / 2, yy + 122, nT, { sz: 25, c: BL })); };
@@ -437,11 +441,11 @@
       st.push([`Count the parts. ${fin2}`, pic({ k: n, low: (W, x) => ct(W, x) + nums(W, x) }), (q, $) => { q.appear($('nm'), { gap: Math.min(260, 2000 / n) }).draw($('u').map(g => g.firstChild)).appear($('ans')); }, 'g']);
     } else {
       const a = r6(t10 * e), b = r6(r * e), aw = W => X0 + (W - 2 * X0) * t10 / n, lo = (k, z) => W => (r && k > 1 ? under2(X0, aw(W), W - X0, yy, F(a), F(b), W) : under('u1', X0, aw(W), yy, F(a))) + (z ? M('ans', tx(W / 2, yy + 92, nT, { sz: 27, c: BL })) : ''), gr = (m, u) => (q, $) => { q.grow($(m).map(g => g.querySelector('rect')), { from: 'left', ms: 900 }).fade([...$(m + 't'), ...$(u)]); };
-      st.push([`Fit in ${F(t10)} parts first.${br}${F(t10)} × ${E} = ${B(F(a))}.`, pic({ k: 2, low: lo(1) }), gr('A', 'u1')]);
-      if (r) st.push([`${F(r6(tot - a))} is left. Fit in ${F(r)} more.${br}${F(r)} × ${E} = ${B(F(b))}.`, pic({ k: 3, low: lo(2) }), gr('B', 'u2')]);
-      st.push([(r ? `${F(t10)} + ${F(r)} = ${F(n)}. ` : '') + fin2, pic({ k: 3, low: lo(2, 1) }), pop('ans'), 'g']);
+      st.push([`Fit in ${N(t10)} parts first.${br}${N(t10)} × ${E} = ${B(F(a))}.`, pic({ k: 2, low: lo(1) }), gr('A', 'u1')]);
+      if (r) st.push([`${F(r6(tot - a))} is left. Fit in ${N(r)} more.${br}${N(r)} × ${E} = ${B(F(b))}.`, pic({ k: 3, low: lo(2) }), gr('B', 'u2')]);
+      st.push([(r ? `${N(t10)} + ${N(r)} = ${N(n)}. ` : '') + fin2, pic({ k: 3, low: lo(2, 1) }), pop('ans'), 'g']);
     }
-    return plan(eqOf([F(tot), E], '/', F(n)), H, st);
+    return plan(eqOf([F(tot), E], '/', N(n)), H, st);
   }
 
   // equal groups with some left over ("26 children, 4 in each car"): the full groups, the part left, then what the story asks
@@ -458,13 +462,13 @@
       if (o.k > N) s += cell('lf', x[N], BY, x[N + 1] - x[N], F(left), 'y');
       if (o.c) { for (let i = 0; i < N; i++) if (nos[i]) s += M('nm', `<circle cx="${f2((x[i] + x[i + 1]) / 2)}" cy="${yy + 28}" r="14" fill="${BL}"/>` + tx((x[i] + x[i + 1]) / 2, yy + 29, nos[i], { sz: nos[i] > 99 ? 14 : 18, c: '#fff' })); s += M('nl', tx((x[N] + x[N + 1]) / 2, yy + 28, 'left', { sz: 20, c: C.y[1] })) + M('ans', tx(W / 2, yy + 84, o.c, { sz: 28, c: BL })); }
       return s + (o.low ? o.low(W) : ''); };
-    const res = `${F(n)} r ${F(left)}`, fin2 = ask === 'left' ? `${F(left)} left over` : ask === 'up' ? `${F(n + 1)}${nn}` : ask === 'down' ? `${F(n)}${nn}` : res;
-    const tail = ask === 'left' ? ` ${chip('a', fin2)}.` : ask === 'up' ? ` The ${F(left)} left need one more: ${n} + 1 = ${chip('a', fin2)}.` : ask === 'down' ? ` Only full groups count: ${chip('a', fin2)}.` : ` ${F(n)} groups and ${F(left)} left.`;
+    const res = `${fmtU(n, '')} r ${F(left)}`, fin2 = ask === 'left' ? `${F(left)} left over` : ask === 'up' ? `${fmtU(n + 1, '')}${nn}` : ask === 'down' ? `${fmtU(n, '')}${nn}` : res;
+    const tail = ask === 'left' ? ` ${chip('a', fin2)}.` : ask === 'up' ? ` The ${F(left)} left need one more: ${n} + 1 = ${chip('a', fin2)}.` : ask === 'down' ? ` Only full groups count: ${chip('a', fin2)}.` : ` ${fmtU(n, '')} groups and ${F(left)} left.`;
     return plan(eqOf([F(tot), E], '/', res), H, [[`We know the whole: ${B(esc(wT))}.`, pic({ k: 0 }), (q, $) => q.grow($('w').map(g => g.querySelector('rect')), { from: 'left' }).fade($('wt'), { ms: 200 })],
       [`One group is ${chip('o', U(e))}. Mark one group.`, pic({ k: 1 }), (q, $) => q.grow($('e0').map(g => g.querySelector('rect')), { from: 'left' }).fade($('e0t'), { ms: 200 })],
       [`We know the whole and one group. How many groups is ${Q}. How many ${E}s fit in ${F(tot)}? <b>Divide</b>.`, pic({ k: 1, low: W => logic(W, yy + 62, 'Whole, one part', 'How many', '/') }), logicMo],
-      [`Fit in ${E}s until no more fit. ${F(n)} × ${E} = ${B(F(n * e))}.${br}${F(tot)} − ${F(n * e)} = ${chip('y', F(left))} left.`, pic({ k: N + 1 }), (q, $) => { q.appear(Array.from({ length: N }, (_, i) => $('e' + i)[0]).slice(1), { gap: Math.min(420, 2400 / N) }); q.appear($('lf')); }],
-      [`${F(tot)} ÷ ${E} = ${chip('a', res)}.${tail}` + END(`${F(n)} × ${E} = ${F(n * e)}, and ${F(n * e)} + ${F(left)} = ${F(tot)}.`, `${B(F(tot))} is ${B(F(n))} groups of ${B(E)} and ${B(F(left))} left.`), pic({ k: N + 1, c: fin2 }), (q, $) => { q.appear($('nm'), { gap: Math.min(260, 1800 / n) }).appear($('nl')).appear($('ans')); }, 'g']]);
+      [`Fit in ${E}s until no more fit. ${fmtU(n, '')} × ${E} = ${B(F(n * e))}.${br}${F(tot)} − ${F(n * e)} = ${chip('y', F(left))} left.`, pic({ k: N + 1 }), (q, $) => { q.appear(Array.from({ length: N }, (_, i) => $('e' + i)[0]).slice(1), { gap: Math.min(420, 2400 / N) }); q.appear($('lf')); }],
+      [`${F(tot)} ÷ ${E} = ${chip('a', res)}.${tail}` + END(`${fmtU(n, '')} × ${E} = ${F(n * e)}, and ${F(n * e)} + ${F(left)} = ${F(tot)}.`, `${B(F(tot))} is ${B(fmtU(n, ''))} groups of ${B(E)} and ${B(F(left))} left.`), pic({ k: N + 1, c: fin2 }), (q, $) => { q.appear($('nm'), { gap: Math.min(260, 1800 / n) }).appear($('nl')).appear($('ans')); }, 'g']]);
   }
 
   /* ================================================================ compare two bars */
@@ -524,7 +528,8 @@
      other part decides, with no working out; else the two totals are compared. a, b: [first, second], op '+' or '-' */
   function sentences(D, a, b, op, F) {
     const v = [a, b].map(p => r6(op === '+' ? p[0] + p[1] : p[0] - p[1])), S = [a, b].map(p => p.map(F).join(op === '+' ? ' + ' : ' − ')), minus = op === '-';
-    if (minus && !near(a[0], b[0])) return null;
+    const from = minus && near(a[1], b[1]) && !near(a[0], b[0]);
+    if (minus && !from && !near(a[0], b[0])) return null;
     const k = minus ? 0 : near(a[0], b[0]) ? 0 : near(a[1], b[1]) ? 1 : near(a[0], b[1]) && near(a[1], b[0]) ? 2 : -1, eqv = near(v[0], v[1]), H = 300, Y = [44, 160], lx = X0;
     // the shared part first in both bars, so what is different sits at the ends
     const P = [a, b].map(p => k === 1 ? [p[1], p[0]] : minus ? [r6(p[0] - p[1]), p[1]] : p), swap2 = k === 2 ? [P[0], [P[1][1], P[1][0]]] : P;
@@ -539,10 +544,10 @@
     const st = [[`Draw ${B(S[0])} as a bar.`, pic({ on: 1 }), g0(0)], [`Draw ${B(S[1])}. Start on the same line.`, pic({ on: 2 }), g0(1)]];
     let why;
     if (k === 2) { st.push([`Both bars have the same two parts: ${F(a[0])} and ${F(a[1])}. The order does not matter.`, pic({ on: 2 }), (q, $) => q.light(['m0', 'm1'].map(m => $(m)[0].querySelector('rect')))]); why = 'The same parts make the same whole.'; }
-    else if (k >= 0) { st.push([minus ? `Both start with ${B(same)}. Look at what is taken away: ${chip('o', oa)} and ${chip('o', ob)}.` : `Both have ${B(same)}. Look at the other part: ${chip('o', oa)} and ${chip('o', ob)}.`, pic({ on: 2 }), (q, $) => q.light(['x0', 'x1'].map(m => $(m)[0].querySelector('rect')))]);
-      why = eqv ? 'Both bars are the same.' : minus ? `Take away less, and more is left. ${F(Math.min(a[1], b[1]))} is less than ${F(Math.max(a[1], b[1]))}.` : `The same part and more makes more. ${oa} is ${v[0] > v[1] ? 'more' : 'less'} than ${ob}.`; }
+    else if (k >= 0) { st.push([from ? `Both take away ${chip('o', oa)}. Look at the start: ${B(F(a[0]))} and ${B(F(b[0]))}.` : minus ? `Both start with ${B(same)}. Look at what is taken away: ${chip('o', oa)} and ${chip('o', ob)}.` : `Both have ${B(same)}. Look at the other part: ${chip('o', oa)} and ${chip('o', ob)}.`, pic({ on: 2 }), (q, $) => q.light(['x0', 'x1'].map(m => $(m)[0].querySelector('rect')))]);
+      why = eqv ? 'Both bars are the same.' : from ? `Start with more, and more is left. ${F(Math.max(a[0], b[0]))} is more than ${F(Math.min(a[0], b[0]))}.` : minus ? `Take away less, and more is left. ${F(Math.min(a[1], b[1]))} is less than ${F(Math.max(a[1], b[1]))}.` : `The same part and more makes more. ${oa} is ${v[0] > v[1] ? 'more' : 'less'} than ${ob}.`; }
     else { st.push([`Put the parts together: <b>add</b>. ${S[0]} = ${B(F(v[0]))}. ${S[1]} = ${B(F(v[1]))}.`, pic({ on: 2, v: 1 }), pop('v0', 'v1')]); why = `${F(v[0])} is ${eqv ? 'the same as' : v[0] > v[1] ? 'more than' : 'less than'} ${F(v[1])}.`; }
-    st.push([(eqv ? 'The bars end at the same place. ' : `The ${hi ? 'second' : 'first'} bar is longer. `) + `${chip('a', `${S[0]} ${sy} ${S[1]}`)}.` + END(why, `${B(S[0])} is ${eqv ? 'equal to' : v[0] > v[1] ? 'greater than' : 'less than'} ${B(S[1])}.`), pic({ on: 2, sy, v: k < 0 }), pop('sy'), 'b']);
+    st.push([(eqv ? 'The bars end at the same place. ' : minus ? `The white part is what is left. It is longer in the ${hi ? 'second' : 'first'} bar. ` : `The ${hi ? 'second' : 'first'} bar is longer. `) + `${chip('a', `${S[0]} ${sy} ${S[1]}`)}.` + END(why, `${B(S[0])} is ${eqv ? 'equal to' : v[0] > v[1] ? 'greater than' : 'less than'} ${B(S[1])}.`), pic({ on: 2, sy, v: k < 0 }), pop('sy'), 'b']);
     return plan(() => '', H, st);
   }
   // how many times as long: copies of the short bar fill the long bar
@@ -560,5 +565,59 @@
       [`Put them in order, shortest to longest: ${chip('a', up.join(', '))}.` + END(`${idx.map(i => F(v[i])).join(' < ')}.`, `${B(up[0])} is smallest. ${B(up[n - 1])} is greatest.`), pic(idx), (q, $) => q.fade(base.map(i => $('b' + i)[0]), { ms: 500 }), 'b']]);
   }
 
-  window.AwsajBarShow = { whole, missing, equal, share, groups, gap, other, which, times, sentences, order, chain, X0 };
+  /* ================================================================ two unknowns: "a + b = 30, a is 4 more than b", "q is 2 times p" */
+  // T = both together; d = how many more the big one is, or k = how many times the small one it is
+  function pair(D, T, big, small, d, k, F, U) {
+    const n = k ? k + 1 : 2, R = k ? T : r6(T - d), s = r6(R / n), b = r6(T - s); if (!(s > 0) || !(R > 0)) return null;
+    const Y = [24, 106], H = 330, TY = 206, let1 = /^[a-z]$/.test(small), is = (nm, v) => let1 ? `So <i>${nm}</i> = ${chip('a', F(v))}.` : `${esc(nm)}: ${chip('a', U(v))}.`;
+    const pic = o => W => { const wu = (W - LX - X0) / (k || b), one = k ? wu : Math.max(60, Math.min(W - LX - X0 - 60, s * wu)), t = o.v ? F(s) : let1 && !o.v ? small : '?', c = o.v ? 'a' : 'q';
+      let g = nameAt(LX / 2, Y[0] + BH / 2, big, LX - 10) + nameAt(LX / 2, Y[1] + BH / 2, small, LX - 10);
+      if (k) for (let i = 0; i < k; i++) g += cell('u' + i, LX + i * one, Y[0], one, t, c); else g += cell('u0', LX, Y[0], one, t, c) + (o.x ? cell('x', LX + one, Y[0], W - X0 - LX - one, F(d), 'y') : slot(LX + one, Y[0], W - X0 - LX - one));
+      g += cell('s', LX, Y[1], one, t, c);
+      if (o.tot) g += M('tot', tx(W / 2, TY, o.tot, { sz: 27 }));
+      return g + (o.low ? o.low(W) : ''); };
+    const st = [], R0 = (m, d2) => (q, $) => q.grow($(m).map(g => g.querySelector('rect')), { from: 'left' }).fade($(d2 || m + 't'), { ms: 200 }), N = x => let1 ? `<i>${x}</i>` : esc(x);
+    st.push([k ? `${N(big)} is ${B(k)} times ${N(small)}. ${N(small)} is 1 part, so ${N(big)} is ${B(k)} parts.` : `${N(big)} and ${N(small)} have the same part. ${N(big)} has ${chip('y', F(d))} extra.`, pic({ x: 1 }), (q, $) => { q.appear([...$('s'), ...$('u0'), ...Array.from({ length: k || 0 }, (_, i) => $('u' + i)[0]).slice(1)], { gap: 300 }); if (!k) q.appear($('x')); }]);
+    st.push([`Together they make ${B(esc(U(T)))}.${k ? ` That is ${B(n)} equal parts.` : ''}`, pic({ x: 1, tot: `Together: ${U(T)}` }), pop('tot')]);
+    if (!k) st.push([`Take away the extra ${chip('y', F(d))}: <b>subtract</b>.${br}${F(T)} − ${F(d)} = ${B(F(R))}. Now the 2 parts are equal.`, pic({ tot: `2 equal parts: ${F(R)}` }), pop('tot')]);
+    st.push([`${B(n)} equal parts make ${B(F(R))}. One part is ${Q}. Share equally: <b>divide</b>.`, pic({ tot: `${n} equal parts: ${F(R)}`, low: W => logic(W, 274, 'Whole', 'One part', '/') }), logicMo]);
+    st.push([`${F(R)} ÷ ${n} = ${chip('a', F(s))}. ${is(small, s)}`, pic({ v: 1, tot: `${n} equal parts: ${F(R)}` }), (q, $) => q.light($('s').map(g => g.querySelector('rect')))]);
+    st.push([(k ? `${N(big)} is ${k} parts: <b>multiply</b>.${br}${k} × ${F(s)} = ${chip('a', F(b))}. ` : `Put the extra ${chip('y', F(d))} back: <b>add</b>.${br}${F(s)} + ${F(d)} = ${chip('a', F(b))}. `) + is(big, b) + END(`${F(b)} + ${F(s)} = ${F(T)}.`, `${B(F(b))} and ${B(F(s))} make ${B(F(T))}.`), pic({ v: 1, x: 1, tot: `${F(b)} + ${F(s)} = ${F(T)}` }), (q, $) => { if (!k) q.appear($('x')); q.appear($('tot')); }, 'b0']);
+    const lab = x => `<span class="eq-w">${esc(x)}${let1 ? ' =' : ':'}</span>`;
+    return plan(done => lab(big) + TK.EQ.a(F(b), done) + lab(small) + TK.EQ.a(F(s), done), H, st);
+  }
+
+  /* ================================================================ write the equation of a bar: x, x and 3 make 11 is 2x + 3 = 11 */
+  function equation(D, x, m, c, T, F) {
+    const H = 270, BY = 92, yy = BY + BH, mx = m > 1 ? m + x : x, ex = c ? `${mx} + ${F(c)}` : mx, all = T == null ? ex : `${ex} = ${F(T)}`, st = [];
+    const pic = o => W => { const w = (W - 2 * X0) / (m + (c ? 0.8 : 0)); let g = T == null ? '' : over(X0, W - X0, BY, F(T));
+      for (let i = 0; i < o.n; i++) g += cell('x' + i, X0 + i * w, BY, w, x, 'o'); if (c) g += o.c ? cell('c', X0 + m * w, BY, W - X0 - (X0 + m * w), F(c), 'g') : slot(X0 + m * w, BY, W - X0 - (X0 + m * w));
+      return g + (o.t ? M(o.a ? 'ans' : 'ex', tx(W / 2, yy + 62, o.t, { sz: 36, c: o.a ? BL : OUT })) : ''); };
+    st.push([`One part is ${chip('o', x)}. We do not know its number yet.${T == null ? '' : ` The whole is ${B(F(T))}.`}`, pic({ n: 1 }), pop('x0')]);
+    const end = T == null ? END(`${m > 1 ? `${m}${x} is ${m} × ${x}` : `${x} is 1 part`}${c ? `, and ${F(c)} more` : ''}.`, `${B(m > 1 ? `${m} times ${x}` : x)}${c ? `, add ${B(F(c))}` : ''}.`) : END(`All the parts together make the whole, ${F(T)}.`, `${B(ex.replace(/(\d+)([a-z])/, '$1 $2').replace('+', 'plus'))} equals ${B(F(T))}.`);
+    const lastX = T == null && !c;
+    st.push([`There ${m > 1 ? `are ${B(m)} equal parts of ${chip('o', x)}` : `is ${B('1')} part of ${chip('o', x)}`}. ${m > 1 ? 'Equal parts: <b>multiply</b>.' : ''}${br}${m > 1 ? `${m} × ${x} is written ${lastX ? chip('a', mx) : B(mx)}.` : ''}` + (lastX ? end : ''), pic({ n: m, t: mx, a: lastX }), (q, $) => { q.appear(Array.from({ length: m }, (_, i) => $('x' + i)[0]).slice(1), { gap: 350 }).appear($(lastX ? 'ans' : 'ex')); }, lastX ? 'b0' : undefined]);
+    if (c) st.push([`One more part is ${chip('g', F(c))}. Put it with ${B(mx)}: <b>add</b>.${br}${T == null ? chip('a', ex) : B(ex)}.` + (T == null ? end : ''), pic({ n: m, c: 1, t: ex, a: T == null }), (q, $) => { q.appear($('c')).appear($(T == null ? 'ans' : 'ex')); }, T == null ? 'b0' : undefined]);
+    if (T != null) st.push([`The parts make the whole. So we write ${chip('a', all)}.` + end, pic({ n: m, c: 1, t: all, a: 1 }), pop('ans'), 'b0']);
+    return plan(done => TK.EQ.a(all, done), H, st);
+  }
+
+  /* ================================================================ share with some left over, the biggest place first (6,253 ÷ 4 = 1,563 r 1) */
+  function shareRem(D, tot, n, F, U) {
+    const rows = []; let R = tot; for (let p = Math.pow(10, String(tot).length - 1); p >= 1; p /= 10) { const q = Math.floor(R / p / n) * p; if (q > 0) { rows.push([q * n, q, R - q * n]); R -= q * n; } }
+    if (!rows.length || rows.length > 4 || n > 12 || R <= 0) return null;
+    const e = sum(rows.map(x => x[1])), BY = 92, yy = BY + BH, H = Math.max(300, yy + 26 + rows.length * 46), res = `${F(e)} r ${F(R)}`;
+    const pic = o => W => { const w = (W - 2 * X0) / n; let s = over(X0, W - X0, BY, U(tot)); if (!o.cut) return s + cell('w', X0, BY, W - 2 * X0, F(tot), 'w');
+      for (let i = 0; i < n; i++) s += cell('e' + i, X0 + i * w, BY, w, o.v ? F(e) : '?', o.v ? 'a' : 'q');
+      rows.slice(0, o.r || 0).forEach((z, j) => { const L = 84, c = SEQ[j % 4], cw = (W - X0 - L) / n, y = yy + 16 + j * 46; s += M('r' + j, tx(L / 2 + 4, y + 20, F(z[0]), { sz: fitSize(F(z[0]), 74, 22) }) + (cw >= 34 ? Array.from({ length: n }, (_, i) => cell('r' + j + '_' + i, L + i * cw, y, cw, F(z[1]), c, { h: 40, sz: fitSize(F(z[1]), cw, 22) })).join('') : cell('r' + j + '_', L, y, W - X0 - L, `${n} parts of ${F(z[1])}`, c, { h: 40, sz: 21 }))); });
+      return s + (o.low ? o.low(W) : ''); };
+    const st = [[`We know the whole: ${B(esc(U(tot)))}.`, pic({}), (q, $) => q.grow($('w').map(g => g.querySelector('rect')), { from: 'left' }).fade($('wt'), { ms: 200 })],
+      [`Cut the bar into ${B(n)} equal parts.`, pic({ cut: 1 }), (q, $) => q.appear(Array.from({ length: n }, (_, i) => $('e' + i)[0]), { gap: Math.min(280, 2000 / n) })],
+      [`We know the whole. The parts are equal. One part is ${Q}. Share equally: <b>divide</b>.`, pic({ cut: 1, low: W => logic(W, yy + 58, 'Whole', 'One part', '/') }), logicMo]];
+    rows.forEach((z, j) => st.push([`${j ? 'Now share' : 'Share'} ${chip(SEQ[j % 4], F(z[0]))}. ${F(z[0])} ÷ ${n} = ${B(F(z[1]))}.${br}${j === rows.length - 1 ? `${B(F(z[2]))} left. It is too few to share.` : `${B(F(z[2]))} still to share.`}`, pic({ cut: 1, r: j + 1 }), pop('r' + j)]));
+    st.push([`${rows.length > 1 ? rows.map(z => F(z[1])).join(' + ') + ` = ${F(e)}. ` : ''}${F(R)} left over: ${chip('a', res)}.` + END(`${n} × ${F(e)} = ${F(n * e)}, and ${F(n * e)} + ${F(R)} = ${F(tot)}.`, `${B(F(tot))} is ${B(n)} parts of ${B(F(e))} and ${B(F(R))} left.`), pic({ cut: 1, v: 1, r: rows.length }), (q, $) => q.light(Array.from({ length: n }, (_, i) => $('e' + i)[0]).map(g => g.querySelector('rect'))), 'e']);
+    return plan(eqOf([F(tot), F(n)], '/', res), H, st);
+  }
+
+  window.AwsajBarShow = { pair, equation, shareRem, whole, missing, equal, share, groups, gap, other, which, times, sentences, order, chain, X0 };
 })();

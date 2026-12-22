@@ -157,9 +157,14 @@
   // (560 into 400 and 160 for 560 ÷ 4) is that division
   const LET = /^[a-z]$/;
   function ready(L0, text) {
-    let x = '';
+    let x = '', many = 0;
     const go = c => {
       c = Object.assign({}, c); const ps = Array.isArray(c.parts) ? c.parts : [];
+      // a gap in a table (5, blank, 10)
+      if (c.mode === 'partwhole' && ps.filter(v => v === null).length === 1 && !ps.some(isQ)) { c.parts = ps.map(v => v === null ? '?' : v); return c; }
+      // "3 minutes in seconds": 3 groups of 60 with no total set up; "50% of 624" with the number of parts not set
+      if (c.mode === 'group' && c.total == null && fin(num(c.groups)) && fin(num(c.each))) return Object.assign(c, { mode: 'equal', total: '?' });
+      const pc = /(\d+)\s*%\s+of\b/.exec(text); if (pc && isQ(c.groups) && c.each != null && !isQ(c.each) && 100 % +pc[1] === 0 && near(num(c.total) * +pc[1] / 100, num(c.each))) return Object.assign(c, { mode: 'share', groups: 100 / +pc[1], each: '?' });
       const dv = c.mode === 'partwhole' && ps.length > 1 && fin(num(c.whole)) && new RegExp('(?<![\\d.,])' + fmtU(num(c.whole), '') + '\\s*÷\\s*(\\d+)(?![\\d.,])').exec(text), known = ps.map(num).filter(fin);
       if (dv && +dv[1] > 1 && known.every(v => v < num(c.whole)) && Number.isInteger(num(c.whole) / +dv[1])) return { k: c.k, mode: 'share', total: num(c.whole), groups: +dv[1], each: '?', unit: c.unit };
       const ls = [c.whole, c.each, c.total].concat(ps).filter(v => LET.test(v)), one = new Set(ls).size === 1;
@@ -167,27 +172,65 @@
       x = ls[0];
       // a + a = 140: equal parts
       if (c.mode === 'partwhole' && ps.length > 1 && ps.every(v => v === x)) return { k: c.k, mode: 'share', total: c.whole, groups: ps.length, each: '?', unit: c.unit };
-      if (ls.length > 1) { x = ''; return c; }
+      // 3x + 3 = 21: the equal parts not known are found together, then shared
+      if (ls.length > 1) { if (c.mode !== 'partwhole' || LET.test(c.whole) || ps.length - ls.length < 1) { x = ''; return c; } many = ls.length; }
       ['whole', 'each', 'total'].forEach(k => { if (c[k] === x) c[k] = '?'; }); if (ps.length) c.parts = ps.map(v => v === x ? '?' : v);
       if (c.mode === 'equal' && c.each === '?') c.mode = 'share';
       return c;
     };
     const L = go(L0); if (L0.raw) L.raw = go(L0.raw); else delete L.raw;
-    return { L, x };
+    return { L, x, many };
+  }
+  // problems a plain set-up can not say: read from the words
+  function special(L, text, ans, P) {
+    L = L.raw || L;
+    const BS = window.AwsajBarShow, F = v => fmtU(v, ''), n0 = t => num(String(t).replace(/,/g, '')), D = { text, grade: P.grade }, ps = Array.isArray(L.parts) ? L.parts : [], uw = L.unit ? W1.unitWord(L.unit) : '', U = v => uw ? F(v) + (uw === '°' ? '°' : ' ' + uw) : F(v);
+    const has = v => !ans.length || ans.some(a => near(a, v));
+    // 6,253 ÷ 4 = 1,563 r 1
+    const rm = /^(\d[\d,]*) r (\d+)$/.exec(String(L.answer || '').trim()), g = num(L.groups), t = num(L.total);
+    if (L.mode === 'share' && rm && Number.isInteger(g) && Number.isInteger(t) && Math.floor(t / g) === n0(rm[1]) && t % g === +rm[2]) return BS.shareRem(D, t, g, F, U);
+    // write the equation, or the expression, of a bar
+    const ls = (L.mode === 'partwhole' ? ps : L.mode === 'equal' && LET.test(L.each) ? Array(num(L.groups) || 0).fill(L.each) : []).filter(v => LET.test(v)), cs = L.mode === 'partwhole' ? ps.filter(v => !LET.test(v)).map(num) : [], T = L.mode === 'equal' ? L.total : L.whole;
+    if (ls.length && ls.length < 9 && new Set(ls).size === 1 && cs.length < 2 && cs.every(v => v > 0) && (isQ(T) || T == null || fin(num(T))) && /\bwrite\b[^.?]*\b(equation|expression)|\bform\b/i.test(text.replace(/Form equations/g, '')) && !/\b(solve|find)\b/i.test(text) || ls.length > 1 && isQ(T) && new Set(ls).size === 1 && !cs.length && /=/.test(text)) return BS.equation(D, ls[0], ls.length, cs[0] || 0, isQ(T) || T == null ? null : num(T), F);
+    // two unknowns: both together, and how they compare
+    const N = '([A-Za-z]+)', tot = /\b([a-z]) \+ ([a-z]) = (\d[\d,]*)/.exec(text) || /\bsum of ([a-z]) and ([a-z]) is (\d[\d,]*)/.exec(text), inAll = /(?:they|there) (?:have|are|has|collect|score|read)\s+(\d[\d,]*) [a-z]+(?: [a-z]+)? ?(?:altogether|in total|in all|\.)/i.exec(text), df = new RegExp('\\b([a-z]) is (\\d[\\d,]*) (more|less|greater) than ([a-z])\\b').exec(text), tm = /\b([a-z]) is (double|twice|(\d+) times) ([a-z])\b/.exec(text), pl = /(\d[\d,]*) more ([a-z]+) than ([a-z]+)/.exec(text), as = /\b([A-Z][a-z]+) has (twice|double|(\d+) times) as many [a-z]+ as ([A-Z][a-z]+)/.exec(text);
+    // "983 + 410 or 983 + 510, which is greater?": the set-up is the first sum, the second one is next to it
+    if (L.mode === 'partwhole' && ps.length === 2 && /\b(?:compare|greater|greatest)|</i.test(text)) {
+      const w = num(L.whole), v = ps.map(num), hd = (a, o, b) => { const e = `${F(a)} ${o} ${F(b)}`, i = text.lastIndexOf(e), t = i < 0 ? '' : text.slice(i + e.length), m = /^\s*(\d[\d,]*) ([+−]) (\d[\d,]*?)(?=$|[^\d,]*$)/.exec(t); return m && m[2] === o ? [[a, b], [n0(m[1]), n0(m[3])]] : null; };
+      const f = v.every(fin) && isQ(L.whole) ? hd(v[0], '+', v[1]) || hd(v[1], '+', v[0]) : fin(w) && fin(v[0]) ? hd(w, '−', v[0]) : null;
+      if (f && f.every(z => z[0] > 0 && z[1] > 0)) { const o = isQ(L.whole) ? '+' : '-'; if (o === '+' || f.every(z => z[0] > z[1])) { const q = BS.sentences(D, f[0], f[1], o, F); if (q) return q; } }
+    }
+    const nn = /sum of 2 numbers is (\d[\d,]*)\. One number is (\d[\d,]*) more/i.exec(text), mi = tot && new RegExp(`\\b${tot[1]} − ${tot[2]} = (\\d[\\d,]*)`).exec(text), hf = /\b([a-z]) is half of ([a-z])\b/.exec(text);
+    const TT = nn ? n0(nn[1]) : tot ? n0(tot[3]) : inAll ? n0(inAll[1]) : NaN; if (!fin(TT)) return null;
+    const cap = w => w[0].toUpperCase() + w.slice(1);
+    let a = null;
+    if (nn) a = ['Larger', 'Smaller', n0(nn[2]), 0];
+    else if (tot && mi) a = [tot[1], tot[2], n0(mi[1]), 0];
+    else if (tot && hf) a = [hf[2], hf[1], 0, 2];
+    else if (tot && df) { const more = df[3] !== 'less'; a = [more ? df[1] : df[4], more ? df[4] : df[1], n0(df[2]), 0]; }
+    else if (tot && tm) a = [tm[1], tm[4], 0, tm[3] ? +tm[3] : 2];
+    else if (inAll && pl) a = [cap(pl[2]), cap(pl[3]), n0(pl[1]), 0];
+    else if (inAll && as) a = [as[1], as[4], 0, as[3] ? +as[3] : 2];
+    if (!a) return null;
+    const lo = a[3] ? TT / (a[3] + 1) : (TT - a[2]) / 2, hi = TT - lo; if (!Number.isInteger(lo) || lo <= 0 || a[3] > 6 || !(has(lo) || has(hi))) return null;
+    return BS.pair(D, TT, a[0], a[1], a[2], a[3], F, F);
   }
   // the plan with the letter in place of every "?", and x = 5 at the end
-  function named(r, x) {
-    const pics = r.pics.map(f => W => f(W).replace(/>\?<\/text>/g, `>${x}</text>`)), eq = r.eq;
-    r.steps.forEach((s, i) => { s.say = s.say.replace(/<span class="dm-q">\?<\/span>/g, `<span class="dm-q">${x}</span>`); });
+  function named(r, x, many) {
+    // before the second sum starts, the "?" is all the equal parts together: 3x
+    const at = i => many && r.cut && i < r.cut ? many + x : x;
+    const pics = r.pics.map((f, i) => W => f(W).replace(/>\?<\/text>/g, `>${at(i)}</text>`)), eq = r.eq;
+    r.steps.forEach((s, i) => { s.say = s.say.replace(/<span class="dm-q">\?<\/span>/g, `<span class="dm-q">${at(i)}</span>`); });
+    if (many && r.cut) { const k = r.steps[r.cut - 1]; k.say = k.say.replace(/The missing part is (<span class="dm-a">)/, `So <b>${many}${x}</b> = $1`); }
     const z = r.steps[r.steps.length - 1]; z.say = z.say.replace(/(?:The missing part|One part|The whole) is (<span class="dm-a">)/, `So <b>${x}</b> = $1`);
     return Object.assign(r, { pics, eq: done => eq(done).replace(/>\?</g, `>${x}<`) });
   }
   function demo(ctx, P) {
     if (!ctx.start || !window.AwsajBarShow) return null;
-    const text = String(P.text || ''), { L, x } = ready(ctx.loaded || {}, text), ans = P.ans && P.ans.length ? P.ans : worked(text), raw = L.raw;
+    const text = String(P.text || ''), { L, x, many } = ready(ctx.loaded || {}, text), ans = P.ans && P.ans.length ? P.ans : worked(text), raw = L.raw, sp = special(ctx.loaded || {}, text, ans, P); if (sp) return sp;
     for (const c of raw ? asks(raw, text, ans) : asks(L, text, ans)) {
       const S = def.init(c, ctx); S.st = S.st || {};
-      const r = planFor(S, c, P); if (r) return x ? named(r, x) : r;
+      const r = planFor(S, c, many ? Object.assign({}, P, { many }) : P); if (r) return x ? named(r, x, many) : r;
     }
     return null;
   }
@@ -198,8 +241,8 @@
   function riyals(S, text) {
     const m = S.m, cmp = S.mode === 'compare', vs = cmp ? m.bars.map(b => b.value).concat([m.diff]) : S.mode === 'partwhole' ? [m.whole].concat(m.parts) : [];
     const two = /(?:QR\s*\d+|riyals?)\s*and\s*\d*\s*(?:dh|dirhams?)/i;
-    const small = S.unit === 'dh' || !S.unit && vs.every(v => isQ(v) || v == null || Number.isInteger(v) && v >= 100);
-    if (S.unit !== 'QR' && !small || !vs.length || !vs.concat(cmp ? m.bars.map(b => b.label) : [], text).some(v => two.test(String(v)))) return null;
+    const str = !S.unit && vs.some(v => typeof v === 'string' && /QR\s*\d|\d\s*dh/.test(v)), small = !str && (S.unit === 'dh' || !S.unit && vs.every(v => isQ(v) || v == null || Number.isInteger(v) && v >= 100));
+    if (S.unit !== 'QR' && !small && !str || !vs.length || !vs.concat(cmp ? m.bars.map(b => b.label) : [], text).some(v => two.test(String(v)))) return null;
     const x = vs.map(v => isQ(v) || v == null ? v : typeof v === 'number' ? rnd(small ? v : v * 100) : /^[\d.]+$/.test(v) ? rnd(+v * 100) : dhOf(v)); if (x.some(v => typeof v === 'number' && !fin(v))) return null;
     if (cmp) { m.bars.forEach((b, i) => { b.value = x[i]; }); m.diff = x[x.length - 1]; } else { m.whole = x[0]; m.parts = x.slice(1); }
     S.st = {}; S.unit = ''; S.dhIn = small;
@@ -213,8 +256,15 @@
     S.m.whole = d; S.m.parts = S.m.parts.map((p, i) => fs[i] ? +fs[i][1] : p); S.st = {}; S.unit = '';
     return Object.assign(v => v === d ? '1' : `${v}/${d}`, { of: d });
   }
+  // "3 caps at QR 3 and 60 dh each": the number of groups stays a plain number
+  function riyalGroups(S, text) {
+    const m = S.m, n = num(m.groups), k = S.unit === 'dh' ? 1 : S.unit === 'QR' ? 100 : 0; if (!k || !['equal', 'share'].includes(S.mode) || !Number.isInteger(n) || n > 12 || !/QR\s*\d/.test(text) || k === 100 && !/\d\s*dh\b/.test(text)) return null;
+    const val = v => isQ(v) ? v : typeof v === 'number' || /^[\d.]+$/.test(v) ? rnd(+v * k) : dhOf(v), t = val(m.total), e = val(m.each); if ([t, e].some(v => typeof v === 'number' && (!fin(v) || v <= n))) return null;
+    m.total = t; m.each = e; S.st = {}; S.unit = ''; S.dhIn = k === 1;
+    return Object.assign(v => v <= n ? fmtU(v, '') : sayDh(v), { dh: 1 });
+  }
   function mixed(S, text) {
-    const q = riyals(S, text) || parts1(S); if (q) return q;
+    const q = riyals(S, text) || riyalGroups(S, text) || parts1(S); if (q) return q;
     if (S.mode !== 'partwhole') return null; const all = [S.m.whole].concat(S.m.parts), str = all.filter(v => typeof v === 'string' && !isQ(v)); if (!str.length) return null;
     for (const [b, s, k] of MIX) {
       const re = new RegExp(`^(?:(\\d+)\\s*${b})?\\s*(?:(\\d+)\\s*${s})?$`), val = v => { if (isQ(v)) return v; const m = re.exec(String(v).trim()); return m && (m[1] || m[2]) ? (+m[1] || 0) * k + (+m[2] || 0) : NaN; }, x = all.map(val);
@@ -237,10 +287,10 @@
     // "78 min" asked for as "1 h 18 min" (4,300 m as 4 km 300 m)
     const BIG = { min: [60, 'h'], m: [1000, 'km'], g: [1000, 'kg'], mL: [1000, 'L'], cm: [100, 'm'], dh: [100, 'QR'] }[unit], hm = v => !!BIG && v > BIG[0] && ans.some((a, i) => i + 1 < ans.length && ans[i + 1] < BIG[0] && near(a * BIG[0] + ans[i + 1], v));
     const F = v => mix ? mix(v) : fmtU(v, money), U = v => { const t = F(v); if (mix) return t; if (hm(v)) { const n = Math.floor(v / BIG[0]), g = v % BIG[0]; return unit === 'dh' ? `QR ${n} and ${g} dh` : `${n} ${BIG[1]} ${g} ${unit}`; } return !uw ? t : uw === '°' ? t + '°' : t + ' ' + uw; };
-    const D = { text, grade: P.grade }, ang = unit === '°' || /angle|°/i.test(text), ns = numsOf(text);
+    const D = { text, grade: P.grade, many: P.many }, ang = unit === '°' || /angle|°/i.test(text), ns = numsOf(text);
     // algebra pairs ("3a + b = 12, find every pair"): many answers, no plan
     if (/\bpairs?\b/i.test(text) && (/\b\d*[a-z]\s*[+−-]\s*\d*[a-z]\b/i.test(text) || /\b(every|all|possible|find)\s+(the\s+)?pairs?\b/i.test(text))) return null;
-    const A = cfg.answer == null ? NaN : mix === sayDh ? (typeof cfg.answer === 'number' ? rnd(cfg.answer * (S0.dhIn ? 1 : 100)) : dhOf(cfg.answer)) : num(cfg.answer) * (mix && mix.of || 1), inAns = v => ans.some((a, i) => near(a, v) || i + 1 < ans.length && [60, 100, 1000].some(k => ans[i + 1] < k && (mix || hm(v)) && near(a * k + ans[i + 1], v))) || !!mix && ans.some(a => near(a * 1000, v)), seen = v => ns.some(n => near(n, v));
+    const A = cfg.answer == null ? NaN : (mix && (mix === sayDh || mix.dh)) ? (typeof cfg.answer === 'number' ? rnd(cfg.answer * (S0.dhIn ? 1 : 100)) : dhOf(cfg.answer)) : num(cfg.answer) * (mix && mix.of || 1), inAns = v => ans.some((a, i) => near(a, v) || i + 1 < ans.length && [60, 100, 1000].some(k => ans[i + 1] < k && (mix || hm(v)) && near(a * k + ans[i + 1], v))) || !!mix && ans.some(a => near(a * ((mix && (mix === sayDh || mix.dh)) ? 100 : 1000), v)), seen = v => ns.some(n => near(n, v));
     // a set-up made for another problem: its answer is not one of this problem's, and its numbers are not in the words
     const giv = it.filter(x => !x.q).map(x => num(x.v)).filter(fin);
     const z = ans.length ? ans[ans.length - 1] : NaN;
@@ -283,14 +333,14 @@
     const twoSums = S0.mode === 'compare' && it.filter(x => x.k[0] === 'b').every(b => sumOf(b.label));
     let r = null;
     const build = () => { let r = S0.mode === 'compare' ? storyPlan(D, it, F, U, ansOk) : null; if (r) return r;
-      if (S0.mode === 'partwhole') r = partPlan(D, S0, it, F, U, ansOk, strQ, P);
+      if (S0.mode === 'partwhole') r = partPlan(D, S0, it, F, U, ansOk, strQ, P, ans);
       else if (S0.mode === 'compare') r = cmpPlan(D, it, F, U, ansOk, ans);
       else r = grpPlan(D, S0, it, F, U, ansOk, ans, P.ex);
       return r; };
     const story = S0.mode === 'compare' && !!storyPlan(D, it, F, U, ansOk);
     if (!story && !twoSums && !it.every(inProb)) return null;
     r = build();
-    if (!r || r.steps.length < 2 || r.steps.length > 7) return null;
+    if (!r || r.steps.length < 2 || r.steps.length > (r.cut ? 9 : 7)) return null;
     // never find a number the question gives from one it does not
     const qx = text.lastIndexOf('?'), qn = qx > 0 ? numsOf(text.slice(0, qx)) : given ? ns : [], inQ = v => qn.some(n => near(n, v));
     if (qn.length && inQ(got) && !(ans.length && near(z, got)) && !fin(A) && giv.some(v => !inQ(v))) return null;
@@ -301,6 +351,12 @@
       const b = op === '-' ? BS.missing(D2, got, [{ v: n }, { v: z, q: true }], null, F, U) : op === '+' ? BS.whole(D2, [got, n], null, z, F, U, strQ) : op === '*' ? BS.equal(D2, n, got, z, F, U, false) : BS.share(D2, got, n, z, F, U, null);
       const c = BS.chain(r, b, F(got)); if (c && c.steps.length <= 9) r = c;
     }
+    // a known part the problem does not write is two of its amounts put together (36 dh and 25 dh: 61 dh)
+    if (!how.length && S0.mode === 'partwhole' && !nx && !ang && !/\b(estimate|about|perimeter|volume|table|chart|graph|angles?)\b|\d:\d\d/i.test(text)) giv.forEach(v => {
+      const am = [...text.matchAll(/QR\s*(\d+)(?:\.(\d\d))?(?:\s*and\s*(\d+)\s*dh)?|(\d+)\s*dh\b/g)].map(m => m[4] ? +m[4] : +m[1] * 100 + +(m[2] || m[3] || 0)), lab = F(v), u = /QR|dh/.test(U(v)) ? dhOf(/QR|dh/.test(lab) ? lab : U(v)) : NaN;
+      if (fin(u) && am.length > 1) { if (seen(v) || seen(v / 100) || am.some(n => near(n, u))) return; for (let i = 0; i < am.length; i++) for (let j = i + 1; j < am.length; j++) if (near(am[i] + am[j], u)) { how.push(`${sayDh(am[i])} + ${sayDh(am[j])} = ${sayDh(u)}`); return; } }
+      else if (!mix && fin(A) && !seen(v) && giv.filter(g => !seen(g)).length === 1) { const h = howOf(v, text) || '', m = /^([\d,.]+) [+×] ([\d,.]+) = [\d,.]+$/.exec(h); if (m ? ![m[1], m[2]].some(n => near(num(n.replace(/,/g, '')), got)) : /^[\d.,]+ (m|kg|km|L) = /.test(h)) how.push(h); }
+    });
     // where a number the problem does not write comes from, said first
     if (how.length) { const f = how.join(', '), s0 = r.steps[0]; s0.say = `First: <b>${f}</b>. ` + s0.say; }
     // never a number that is not a number: a NaN anywhere is no plan
@@ -325,12 +381,12 @@
     }
     return r;
   }
-  function partPlan(D, S0, it, F, U, ansOk, qr, P) {
+  function partPlan(D, S0, it, F, U, ansOk, qr, P, ans) {
     const BS = window.AwsajBarShow, w = it[0], ps = it.slice(1), qp = ps.filter(p => p.q), lab = Array.isArray(S0.m.labels) ? S0.m.labels : null;
-    // two equal parts not known (an isosceles triangle): take away the part we know, then share what is left by 2
-    if (qp.length === 2 && ps.length === 3 && fin(num(w.v)) && /isosceles|equal/i.test(D.text)) {
-      const k = num(ps.find(p => !p.q).v), rest = rnd(num(w.v) - k), x = rnd(rest / 2); if (!(k > 0 && rest > 0) || !ansOk(x)) return null;
-      D.mid = true; const one = BS.missing(D, num(w.v), [{ v: k }, { v: rest, q: true }], null, F, U), two = BS.share({ text: '', grade: D.grade }, rest, 2, x, F, U, null); return BS.chain(one, two, F(rest));
+    // equal parts not known (an isosceles triangle, 3x + 3 = 21, the 2 widths of a rectangle): take away what we know, then share what is left
+    if (qp.length > 1 && qp.length < ps.length && fin(num(w.v)) && !w.q && (D.many === qp.length || qp.length === 2 && /isosceles|equal|width|length/i.test(D.text))) {
+      const kn = ps.filter(p => !p.q).map(p => num(p.v)), rest = rnd(num(w.v) - sum(kn)), x = rnd(rest / qp.length); if (!kn.every(v => v > 0) || !(rest > 0) || !(ansOk(x) || /isosceles|\ba and b\b/i.test(D.text) && ans.some(a => near(a, x)))) return null;
+      D.mid = true; const one = BS.missing(D, num(w.v), kn.map(v => ({ v })).concat({ v: rest, q: true }), null, F, U), two = BS.share({ text: '', grade: D.grade }, rest, qp.length, x, F, U, null); return BS.chain(one, two, F(rest));
     }
     if (ps.some(p => !fin(num(p.v)) || !(num(p.v) > 0)) || !fin(num(w.v))) return null;
     const strs = ps.concat([w]).filter(x => !x.q && typeof x.v === 'string' && /[a-z]/i.test(x.v)); if (strs.length && !qr) return null;

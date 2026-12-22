@@ -71,6 +71,30 @@ const CASES = [
     ['One part is 425.', 'The other part is 238.', 'We know both parts. The whole is ? . Put the parts together: add.', 'Add 238 in 2 jumps: 200, then 38. 425 + 200 = 625.', '625 + 38 = 663. The whole is 663 books. Why? The parts make the whole: 425 + 238 = 663. Class echo 425 and 238 make 663.']],
   ['regression: share 1,000 ÷ 10', '1,000 ÷ 10 =', [100], { mode: 'share', total: 1000, groups: 10, each: '?', answer: 100 },
     ['We know the whole: 1,000.', 'Cut the bar into 10 equal parts.', 'We know the whole. The parts are equal. One part is ? . Share equally: divide.', 'Think: 10 times what number is 1,000? 10 × ? = 1,000.', '1,000 ÷ 10 = 100. One part is 100. Why? 10 × 100 = 1,000. Class echo 10 equal parts of 100 make 1,000.']],
+  ['two answers: a sum and a gap','a + b = 30. a is 4 more than b. Find a and b.',[17,13],{mode:'compare',bars:[{label:'a',value:17},{label:'b',value:13}],diff:'?'},
+    ['a and b have the same part. a has 4 extra.', 'Together they make 30.', 'Take away the extra 4: subtract. 30 − 4 = 26. Now the 2 parts are equal.', '2 equal parts make 26. One part is ? . Share equally: divide.', '26 ÷ 2 = 13. So b = 13.', 'Put the extra 4 back: add. 13 + 4 = 17. So a = 17. Why? 17 + 13 = 30. Class echo 17 and 13 make 30.']],
+  ['two answers: s is half of r','r + s = 18. s is half of r. Find r and s.',[],{mode:'equal',groups:3,each:6,total:18},
+    ['r is 2 times s. s is 1 part, so r is 2 parts.', 'Together they make 18. That is 3 equal parts.', '3 equal parts make 18. One part is ? . Share equally: divide.', '18 ÷ 3 = 6. So s = 6.', 'r is 2 parts: multiply. 2 × 6 = 12. So r = 12. Why? 12 + 6 = 18. Class echo 12 and 6 make 18.']],
+  ['two answers: 3x + 3 = 21','Solve 3x + 3 = 21. 3x = x =',[18,6],{mode:'partwhole',whole:21,parts:['x','x','x',3]},
+    ['We know the whole: 21.', 'One part is 3. The other part is 3x.', 'We know the whole and one part. One part is 3x. Take away what we know: subtract.', 'Take away 3 in 2 jumps: 1, then 2. 21 − 1 = 20.', '20 − 2 = 18. So 3x = 18.', 'Now use 18. We know the whole. The parts are equal. One part is x. Share equally: divide.', 'Share 18, one at a time, until none are left. How many in each part?', '18 ÷ 3 = 6. So x = 6. Why? 3 × 6 = 18. Class echo 3 equal parts of 6 make 18.']],
+  ['write the equation','1 cube is y. 1 counter is 1. Write the equation. y y = 20 ___ = 20',[],{mode:'partwhole',whole:20,parts:['y','y',4]},
+    ['One part is y. We do not know its number yet. The whole is 20.', 'There are 2 equal parts of y. Equal parts: multiply. 2 × y is written 2y.', 'One more part is 4. Put it with 2y: add. 2y + 4.', 'The parts make the whole. So we write 2y + 4 = 20. Why? All the parts together make the whole, 20. Class echo 2 y plus 4 equals 20.']],
+  ['long division with a remainder','6,253 ÷ 4 Th H T O 4 6 2 5 3 r',[1563,1],{mode:'share',total:6253,groups:4,each:'?',answer:'1563 r 1'},
+    ['We know the whole: 6,253.', 'Cut the bar into 4 equal parts.', 'We know the whole. The parts are equal. One part is ? . Share equally: divide.', 'Share 4,000. 4,000 ÷ 4 = 1,000. 2,253 still to share.', 'Now share 2,000. 2,000 ÷ 4 = 500. 253 still to share.', 'Now share 240. 240 ÷ 4 = 60. 13 still to share.', 'Now share 12. 12 ÷ 4 = 3. 1 left. It is too few to share.', '1,000 + 500 + 60 + 3 = 1,563. 1 left over: 1,563 r 1. Why? 4 × 1,563 = 6,252, and 6,252 + 1 = 6,253. Class echo 6,253 is 4 parts of 1,563 and 1 left.']],
+  ['compare calculations, add','Write <, > or =. 345 + 120 345 + 150',[],{mode:'partwhole',whole:'?',parts:[345,120]},
+    ['Draw 345 + 120 as a bar.', 'Draw 345 + 150. Start on the same line.', 'Both have 345. Look at the other part: 120 and 150.', 'The second bar is longer. 345 + 120 < 345 + 150. Why? The same part and more makes more. 120 is less than 150. Class echo 345 + 120 is less than 345 + 150.']],
+  ['compare calculations, take away from the same','Which answer is greater? Circle. ?410?510 983 − 410983 − 510',[983,510],{mode:'partwhole',whole:983,parts:[410,'?']},
+    ['Draw 983 − 410 as a bar.', 'Draw 983 − 510. Start on the same line.', 'Both start with 983. Look at what is taken away: 410 and 510.', 'The white part is what is left. It is longer in the first bar. 983 − 410 > 983 − 510. Why? Take away less, and more is left. 410 is less than 510. Class echo 983 − 410 is greater than 983 − 510.']],
+  ['compare calculations, take away the same','Write <, > or =. 789 − 593 889 − 593',[],{mode:'partwhole',whole:789,parts:[593,'?']},
+    ['Draw 789 − 593 as a bar.', 'Draw 889 − 593. Start on the same line.', 'Both take away 593. Look at the start: 789 and 889.', 'The white part is what is left. It is longer in the second bar. 789 − 593 < 889 − 593. Why? Start with more, and more is left. 889 is more than 789. Class echo 789 − 593 is less than 889 − 593.']],
+  ['money groups in riyals and dirhams','Caps cost QR 3 and 60 dh each. Find the cost of 3 caps.',[10,80],{mode:'equal',groups:3,each:360,total:'?',unit:'dh'},
+    ['One part is QR 3 and 60 dh.', 'There are 3 equal parts. Each part is QR 3 and 60 dh.', 'The parts are equal. The whole is ? . Equal parts: multiply.', 'Count by QR 3 and 60 dh: QR 3 and 60 dh, QR 7 and 20 dh, ? .', '3 × QR 3 and 60 dh = QR 10 and 80 dh. That is the whole. Why? QR 3 and 60 dh + QR 3 and 60 dh + QR 3 and 60 dh = QR 10 and 80 dh. Class echo 3 groups of QR 3 and 60 dh make QR 10 and 80 dh.']],
+  ['a gap in a table','Find the missing number. Class A Class B Total Car 5 10',[5],{mode:'partwhole',whole:10,parts:[5,null]},
+    ['We know the whole: 10.', 'One part is 5. The other part is ? .', 'We know the whole and one part. One part is ? . Take away what we know: subtract.', '10 − 5 = 5. The missing part is 5. Why? The parts make the whole: 5 + 5 = 10. Class echo 5 and 5 make 10.']],
+  ['price times a number of things: 3 parts, not QR 3 parts','Ali buys 3 toys. Each toy costs QR 18. How much does he pay?',[54],{mode:'equal',groups:3,each:18,total:'?',unit:'QR'},
+    ['One part is QR 18.', 'There are 3 equal parts. Each part is QR 18.', 'The parts are equal. The whole is ? . Equal parts: multiply.', 'Count by QR 18: QR 18, QR 36, ? .', '3 × QR 18 = QR 54. The whole is QR 54. Why? QR 18 + QR 18 + QR 18 = QR 54. Class echo 3 groups of QR 18 make QR 54.']],
+  ['change: where the 61 dh comes from','Ali buys a pencil for 36 dh and a ruler for 25 dh. Ali pays with QR 1. How much change does Ali get?',[39],{mode:'partwhole',whole:100,parts:[61,'?'],unit:'dh',answer:39},
+    ['First: 36 dh + 25 dh = 61 dh. We know the whole: 100 dh.', 'One part is 61 dh. The other part is ? .', 'We know the whole and one part. One part is ? . Take away what we know: subtract.', 'Take away 61 dh in 2 jumps: 60 dh, then 1 dh. 100 dh − 60 dh = 40 dh.', '40 dh − 1 dh = 39 dh. The missing part is 39 dh. Why? The parts make the whole: 61 dh + 39 dh = 100 dh. Class echo 61 dh and 39 dh make 100 dh.']],
 ];
 (async () => {
   const b = await chromium.launch(), p = await b.newPage(); let pass = 0, fail = 0;
@@ -107,13 +131,15 @@ const CASES = [
     ok(!r.none, `${name}: has a plan`); if (r.none) continue;
     const says = r.says.map(s => s.replace(/Why\? ?/, 'Why? ').replace(/Class echo ?/, 'Class echo '));
     ok(says.length === want.length && says.every((s, i) => s === want[i]), `${name}:\n   got  ${says.join(' | ')}\n   want ${want.join(' | ')}`);
-    ok(says.length >= 2 && says.length <= 7, `${name}: 2 to 7 steps`);
+    // (a second sum, and long division place by place, may take 9)
+    const most = /3x \+ 3|long division/.test(name) ? 9 : 7;
+    ok(says.length >= 2 && says.length <= most, `${name}: 2 to ${most} steps`);
     ok(!says.some(s => /NaN|undefined/.test(s)), `${name}: no NaN`);
     const last = says[says.length - 1];
     ok(/Why\?/.test(last) && /Class echo/.test(last), `${name}: the last step has Why and Class echo`);
     ok(!says.slice(0, -1).some(s => /Class echo|Why\?/.test(s)), `${name}: Why and echo only on the last step`);
     ok(!r.runErr, `${name}: every step runs on the picture (${r.runErr})`);
-    ok(!r.early || /altogether|in all/.test(name), `${name}: no answer box in the picture before the last step (${r.early})`);
+    ok(!r.early || /altogether|in all|two answers/.test(name), `${name}: no answer box in the picture before the last step (${r.early})`);
     ok(!!r.dmA, `${name}: the last step shows the answer blue on the picture`);
     // (chips: their text joined without the spaces the layout gives them)
     const sq = x => x.replace(/\s+/g, '');
