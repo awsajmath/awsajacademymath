@@ -202,3 +202,10 @@
 ## Card faults
 - g5-line-graphs youdo-3: the key said 9 − 4 = 5. The card's graph reads 4 at week 1 and 12 at week 4. Fixed on 22 Dec to 12 − 4 = 8 in the lesson, sheet page, guide, Write it, materials and their sources. The printed sheet.pdf does not show the key, but its first answer box is still 1 digit wide.
 - tests/rung-statistics-data-g5, item rung-postb-6 (and FORM_REPHRASED.md): the same graph and question still has the old wrong key 9; 4; 5. It should be 12; 4; 8. Not changed: assessments are off limits here.
+
+## Write it (L5, 22 Dec 2026)
+26 entries rewritten. Each follows the See it steps.
+- Read a point: up to the line, across to the side, read; the number is only in the So line.
+- The 8 difference problems reason from the graph: how far the line goes up, which point is higher, or the gap between the 2 lines. No key words.
+- g5-line-graphs youdo-3 is 12 − 4 = 8.
+- g5-line-graphs wedo-0: the card labels every 1 cm; the guide says the labels go up in 4s. Write it follows the card.
