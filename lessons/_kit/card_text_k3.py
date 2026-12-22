@@ -99,7 +99,12 @@ def fix_card(card, entries, at=None):
         hit = next((en for en in cands if at and list(at) in en['at']), (near or cands)[0])
         for name in ('visual', 'concrete'):          # visual first: it comes after concrete, so the spans stay valid
             sp = part_span(card, name)
-            if not sp: continue
+            if not sp:                               # a card with no Visual part gets one, after its Concrete part
+                con = part_span(card, 'concrete')
+                if name == 'visual' and con and hit['new'].get('visual'):
+                    card = (card[:con[2]] + '<h5>%s</h5>' % PART[name] + body_html(hit['new'][name])
+                            + tool_div(name, hit['new'].get(name + '_tool')) + card[con[2]:])
+                continue
             s, e, te, body, tool = sp
             nb = body_html(hit['new'][name]) if name in hit['new'] else body
             tail = tool_div(name, hit['new'][name + '_tool']) + card[te:] if name + '_tool' in hit['new'] else card[e:]
