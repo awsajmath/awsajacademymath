@@ -22,11 +22,11 @@
   "22443cdd74": "A rod is *1 ten*. / A cube is 1 one. | [4] tens and [7] ones. / The number is [47].",
   "ad5c0b9c69": "The digit's *place* / gives its value. | 2 tens and 6 ones / is [26].",
   "b9a20a4991": "*0 tens* / means no tens. | 0 tens and 9 ones. / The number is [9].",
-  "2ae7deafb4": "36 is / 3 *tens* and 6 *ones*. | I draw [3] rods in Tens / and [6] cubes in Ones.",
+  "2ae7deafb4": "36 is / [3] *tens* and [6] *ones*. | I draw [3] rods in Tens / and [6] cubes in Ones.",
   "93e2ec26d9": "1 digit / in each *column*. | [9] in Tens, [4] in Ones. / The number is [94].",
   "2d64c51901": "The *tens* digit / comes first. | 8 tens and 1 one / is [81]. / I circle [b)].",
   "1f712cf2c4": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
-  "a7ddce8b7d": "60 is / 6 tens and *0 ones*. | [6] in Tens, / [0] in Ones.",
+  "a7ddce8b7d": "60 is / [6] tens and [0 ones]. | [6] in Tens, / [0] in Ones.",
   "24bddfca49": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Saad is [correct]."
  }
 }

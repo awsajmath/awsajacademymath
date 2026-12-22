@@ -211,13 +211,15 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
@@ -363,14 +365,17 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
+       "form_prompt": "Copy the train. Add the next cube. What color is the next cube? Type the color.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "blue",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "blue",
+        "a blue cube",
+        "blue cube",
+        "the blue",
+        "the blue comes next"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -639,13 +644,19 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Circle the mistake.",
-       "form_prompt": "Circle the mistake. Which one? Type first, second or third.",
+       "form_prompt": "Circle the mistake. Which picture is the mistake? Count from the left. Type 1, 2, 3, 4 or 5.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "second",
+       "answer": "5",
        "accept": [
-        "second"
+        "5",
+        "five",
+        "5th",
+        "fifth",
+        "the 5th picture",
+        "the last one",
+        "last"
        ],
        "paper_answer": "the second banana in a row",
        "answer_full": "the second banana in a row (the 5th picture)",
@@ -831,13 +842,15 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
@@ -1021,14 +1034,17 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
+       "form_prompt": "Copy the train. Add the next cube. What color is the next cube? Type the color.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "blue",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "blue",
+        "a blue cube",
+        "blue cube",
+        "the blue",
+        "the blue comes next"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1454,13 +1470,15 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
@@ -1606,14 +1624,17 @@
        "review": false,
        "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
+       "form_prompt": "Copy the train. Add the next cube. What color is the next cube? Type the color.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "blue",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "blue",
+        "a blue cube",
+        "blue cube",
+        "the blue",
+        "the blue comes next"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",

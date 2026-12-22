@@ -3,7 +3,7 @@
  "scripts": {
   "a5ef282ca7": "5 and 5 is a *double*. | 5 + 5 = [10].",
   "2d823b1d1e": "*10 less* / is 1 ten less. | 4 tens − 1 ten / = [3] tens. / 10 less than 40 is [30].",
-  "ae75eacc95": "Subtract *tens* like ones. / 6 − 2 = 4. | 6 tens − 2 tens / = [4] tens. / 60 − 20 = [40].",
+  "ae75eacc95": "Subtract *tens* like ones. / 6 − 2 = [4]. | 6 tens − 2 tens / = [4] tens. / 60 − 20 = [40].",
   "caa3fc71df": "Each step adds *1 ten*. / The ones stay 3. | 43, 53, / then [63].",
   "a343aa2fd7": "*Vertical* means / straight up and down. | The line is [vertical].",
   "810e6a9a08": "The halves *match* / like a mirror. | The two halves / are the same: [Yes].",
@@ -24,6 +24,10 @@
   "00efc2837b": "I draw the *same* / on the other side. | It is a [triangle] / with [3] sides / and [3] vertices.",
   "ec21570f3f": "I draw the *same* / on the other side. | It is a [pentagon] / with [5] sides / and [5] vertices.",
   "a6119614f1": "I draw *half*, / then the same / on the other side. | My shape has [6] sides. / Both sides are [the same].",
-  "698bdbbc07": "I *fold* on the line. / Do the halves match? | [No]. The two sides / do not match."
+  "698bdbbc07": "I *fold* on the line. / Do the halves match? | [No]. The two sides / do not match.",
+  "00fdc856e5": "[Vertical] means / straight up and down. | The line is [vertical].",
+  "927a2ce2e3": "The halves [match] / like a mirror. | The two halves / are the same: [Yes].",
+  "55987add97": "A [rectangle] has 4 sides, / 2 long and 2 short. | The shape is / a [rectangle].",
+  "2ea5e7327a": "I *fold* on the line. / Do the halves match? | [No]. The two sides / [do not match]."
  }
 }

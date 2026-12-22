@@ -2,8 +2,8 @@
  "slug": "g3-compare-and-order-non-unit-fractions",
  "scripts": {
   "1954665072": "× 2 is *double*. | 9 + 9 = [18]. / 2 × 9 = [18].",
-  "29d60c72f6": "I take away 47 / in *parts*: 40, 3, 4. | 83 − 40 = [43]. / 43 − 3 = [40]. / 40 − 4 = [36].",
-  "f461b1e3fb": "The digit's *place* / gives its value. / The 4 is in the tens. | The 4 is worth [40].",
+  "29d60c72f6": "I take away 47 / in *parts*: 40, 3, 4. | 83 − 40 = [43]. / [43] − 3 = [40]. / [40] − 4 = [36].",
+  "f461b1e3fb": "The digit's *place* / gives its value. / The 4 is in the [tens]. | The 4 is worth [40].",
   "6bb9b421c2": "I *count on* / from the coin worth most. | 25, 50, 60, [65]. / It is [65] dirhams.",
   "6ab7068532": "*Denominator*: all the equal parts. / Numerator: the shaded parts. | [2] of 7 parts. / It is [2 sevenths].",
   "a7c6f8a891": "The white parts / are part of the *same whole*. | [5] parts are not shaded. / It is [5 sevenths].",
@@ -26,6 +26,6 @@
   "c8d34b322a": "Same numerator. / More equal parts means / *smaller parts*. | 4 sixths [>] 4 tenths. / 4 twelfths [<] 4 ninths.",
   "88706e53a0": "All are ninths: / I order the *numerators*. | [1 ninth], [2 ninths], / [4 ninths], [7 ninths].",
   "f6899dfd71": "All are ninths, / so I compare the *numerators*: / more than 2, less than 6. | The card is [4] or [5].",
-  "c131feb78a": "Same numerator: 4 parts. / *Fifths are bigger parts* / than sevenths. | 4 fifths is [greater than] / 4 sevenths."
+  "c131feb78a": "Same numerator: 4 parts. / Fifths are [bigger] parts / than sevenths. | 4 fifths is [greater than] / 4 sevenths."
  }
 }

@@ -829,10 +829,10 @@
         "4C",
         "4A"
        ],
-       "answer": "4A and 4C",
+       "answer": "4C; 4A",
        "accept": [
-        "4A and 4C",
-        "4a and 4c"
+        "4C",
+        "4A"
        ],
        "paper_answer": "4A and 4C",
        "answer_full": "4A and 4C",
@@ -855,7 +855,8 @@
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g4-read-and-interpret-tables"
+       "step": "g4-read-and-interpret-tables",
+       "multi": true
       },
       {
        "id": "RUNG_statistics-data_G4-rung-postb-3",

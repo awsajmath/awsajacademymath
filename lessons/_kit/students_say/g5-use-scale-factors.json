@@ -1,8 +1,8 @@
 {
  "slug": "g5-use-scale-factors",
  "scripts": {
-  "a597ecde44": "7 × 6 is 7 × 5 / and *one more 7*. | 35 + 7 = [42]. / 7 × 6 = [42].",
-  "f6acdc9b59": "1 fifth = *2 tenths*. / 2 fifths = 4 tenths. | 2 fifths = [0.4].",
+  "a597ecde44": "7 × 6 is 7 × 5 / and *one more 7*. | [35] + 7 = [42]. / 7 × 6 = [42].",
+  "f6acdc9b59": "1 fifth = *2 tenths*. / 2 fifths = [4 tenths]. | 2 fifths = [0.4].",
   "1e5aa567e7": "*Area* is the squares inside. / 4 rows of 6. | 6 × 4 = [24]. / The area is [24] square cm.",
   "7bd3992fb1": "I multiply *each place* by 6. / I *exchange* 10 for 1. | 324 × 6 = [1,944].",
   "d2d0df8aa0": "*3 times as big* / means I multiply by 3. | 5 × 3 = [15].",
@@ -24,8 +24,11 @@
   "29485c5557": "I *work backwards*. / Divide undoes multiply. | 9 ÷ 3 = [3]. / The original side is [3] cm.",
   "0f29ae9eb5": "The *scale factor* is / how many times as long. | 3 times as long: [3]. / 2 times as long: [2].",
   "84fcf09166": "Scale factor 3 means *multiply* by 3. | 4 × 3 = [12]. / I circle [b], [12 cm].",
-  "d15311a711": "An enlargement multiplies / *both sides* by the same number. | 4 by 2, 6 by 3 / and 10 by 5. / I circle [a], [b] and [d].",
+  "d15311a711": "An enlargement multiplies / *both sides* by the same number. | [4 by 2], [6 by 3] / and [10 by 5]. / I circle [a], [b] and [d].",
   "614b4a1898": "*Scale factor 3*: / every side × 3. | Perimeter A is [12] cm, / B is [36] cm: / [3 times] as long.",
-  "75375e02b1": "I multiply *each place* by 6. / I *exchange* 10 for 1. | 324 × 6 = [1,944]."
+  "75375e02b1": "I multiply *each place* by 6. / I *exchange* 10 for 1. | 324 × 6 = [1,944].",
+  "71128b04ed": "*Divide undoes multiply*. / [6] × 4 = 24. | 24 ÷ 4 = [6].",
+  "fd10a6a935": "1 and 1 half times / is *1 lot and a half lot*. | Half of 12 is [6]. / 12 + [6] = [18]. / The side is [18] cm.",
+  "a9308f3e09": "I match the sides. / The *scale factor* is / how many times as long. | 20 ÷ 5 = [4]. / 2 × [4] = [8]. / The scale factor is [4]."
  }
 }

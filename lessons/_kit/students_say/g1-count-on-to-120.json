@@ -1,9 +1,9 @@
 {
  "slug": "g1-count-on-to-120",
  "scripts": {
-  "11bb2c6e33": "6 and 4 *make 10*. | 6 + 4 = [10].",
+  "11bb2c6e33": "6 and 4 make [10]. | 6 + 4 = [10].",
   "100f611955": "A rod is *1 ten*. / A cube is *1 one*. | [4] tens / and [3] ones / is [43].",
-  "401b2e434c": "I look at the *tens* first. | 6 tens is the most. / [64] is the greatest.",
+  "401b2e434c": "I look at the *tens* first. | [6] tens is the most. / [64] is the greatest.",
   "92ed7bd24e": "5 is 3 and 2. / I *take away* to 10 first. | 13 − 3 = 10. / 10 − 2 = [8].",
   "af4e91ccbe": "Each number is *1 more*. / 9 tens 9 ones and 1 more / is 10 tens. | 97, 98, 99, [100].",
   "a4810d55df": "9 ones and 1 more / make a *new ten*. | 58, 59, [60].",

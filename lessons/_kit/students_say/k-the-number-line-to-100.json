@@ -1,9 +1,9 @@
 {
  "slug": "k-the-number-line-to-100",
  "scripts": {
-  "04ae6d8039": "7 needs 3 / to *make 10*. | 7 and [3] / make 10.",
+  "04ae6d8039": "7 needs [3] / to *make 10*. | 7 and [3] / make 10.",
   "2d585f23da": "Both have 1 ten. / More *ones* is greater. | [18] is greater / than 12.",
-  "1188c79893": "*Add* makes it more. / I count on from 5. | 6, 7. / 5 and 2 more / is [7].",
+  "1188c79893": "*Add* makes it more. / I count on from 5. | 6, [7]. / 5 and 2 more / is [7].",
   "a3f57056fb": "In *10s*, / each number is 10 more. | 40, 50, 60, / [70].",
   "de6709cdeb": "After 69 / comes a *new ten*. | 68, 69, [70].",
   "55ea12eef4": "10 more ones / make a *new ten*. | After 79 / comes [80].",

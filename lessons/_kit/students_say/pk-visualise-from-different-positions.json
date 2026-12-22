@@ -1,7 +1,7 @@
 {
  "slug": "pk-visualise-from-different-positions",
  "scripts": {
-  "359ed08fee": "The last number / tells *how many*. | 1, 2, 3, 4. / [4] dots.",
+  "359ed08fee": "The last number / tells *how many*. | 1, 2, 3, [4]. / [4] dots.",
   "57b36298cb": "3 is / *1 more* than 2. | I circle / [the hoop on the right].",
   "19db43e4ab": "I line up / the *bottoms*. | I circle / [the tower of 3].",
   "32f7933ce0": "Each plate / gets the *same*. | [3] on each plate.",
@@ -17,6 +17,6 @@
   "c73d6c4ade": "*From the top* / I see only the top. | The box looks like a [square]. / The ball looks like a [circle].",
   "cb9aee3cd8": "When I *move*, / it looks different. | Seat 1: [behind]. / Seat 2: [in front of]. / I circle [seat 2].",
   "0b3f5034b8": "The box is / *in the way*. | I circle / [the picture on the right].",
-  "d2f379afe7": "From the *other side*, / in front of / becomes behind. | Sara sees / the duck [behind] / the log."
+  "d2f379afe7": "From the *other side*, / in front of / becomes [behind]. | Sara sees / the duck [behind] / the log."
  }
 }

@@ -1,13 +1,13 @@
 {
  "slug": "g1-recognise-tens-and-ones",
  "scripts": {
-  "154cd40371": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "154cd40371": "7 and 3 make [10]. | 7 + 3 = [10].",
   "6b6fbff4e1": "The lines *start together*. / The longer line / goes further. | The [top line] / is longer.",
   "dcd0ecd410": "9 ones and 1 more / make a *new ten*. | After 49 / comes [50].",
   "f0057a1403": "Counting in 5s / *adds 5* each time. | 15 and 5 more / is [20].",
   "3b34241d3c": "A full ten frame / is *1 ten*. | It is [10].",
   "3834fc6a0b": "I *count in tens*. / Each ten is 10 more. | 10, 20, 30, / [40], [50].",
-  "acd52c9339": "A rod is *1 ten*. / A cube is 1 one. | I circle / [the rod].",
+  "acd52c9339": "A [rod] is *1 ten*. / A cube is 1 one. | I circle / [the rod].",
   "fb6a1571f9": "10 ones make *1 ten*. / Count tens, then ones. | 3 tens and 2 ones / is [32].",
   "4b981cbbd7": "Each full frame / is *1 ten*. / Count tens, then ones. | [3] tens and [2] ones / is [32].",
   "1bc3ae155e": "A rod is *1 ten*. / The tens digit / is written first. | [4] tens and [7] ones / is [47].",
@@ -23,8 +23,8 @@
   "aaf241ce78": "No loose straws / is *0 ones*. / The 0 holds the ones place. | [6] tens and [0] ones / is [60].",
   "68872ed418": "A rod is *1 ten*. / Keep counting in tens. | [8] tens and [3] ones / is [83].",
   "54e1d9fd2d": "A bundle is *1 ten*. / Keep counting in tens. | [9] tens and [4] ones / is [94].",
-  "56a037ce1a": "42 is 4 tens and 2 ones. / I draw *1 rod* for each ten. | I draw [4] rods / and [2] cubes.",
-  "9999ffde60": "Each bundle / is worth *10*. / Count the value. | 2 tens and 5 ones / is [25], not 70. / I circle [No].",
+  "56a037ce1a": "42 is [4] tens and [2] ones. / I draw *1 rod* for each ten. | I draw [4] rods / and [2] cubes.",
+  "9999ffde60": "Each bundle / is worth *10*. / Count the value. | 2 tens and 5 ones / is [25], [not 70]. / I circle [No].",
   "10deb29200": "68 is 6 tens and 8 ones. / 4 boxes is *4 tens*. | Yousef needs [2] tens / and [8] ones. / That is [28].",
   "7b6928969c": "A rod is *1 ten*. / Count the *value*, / not the pieces. | [8] tens and [6] ones / is [86], not 14."
  }

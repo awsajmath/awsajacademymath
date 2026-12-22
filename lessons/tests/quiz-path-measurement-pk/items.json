@@ -144,13 +144,15 @@
         "K.MD.A.2"
        ],
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "left",
        "accept": [
-        "left"
+        "left",
+        "the left one",
+        "the left apple"
        ],
        "paper_answer": "the left apple is bigger; the right apple is smaller",
        "answer_full": "the left apple is bigger; the right apple is smaller",
@@ -597,13 +599,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -645,14 +647,16 @@
         "K.MD.A.2"
        ],
        "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
+       "form_prompt": "Compare the ends. Which one is longer? Type pencil or ribbon.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "ribbon",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "ribbon",
+        "the ribbon",
+        "purple ribbon",
+        "the purple ribbon"
        ],
        "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
        "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",

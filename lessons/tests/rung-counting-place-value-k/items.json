@@ -344,9 +344,10 @@
         "8",
         "2"
        ],
-       "answer": "7 and 2",
+       "answer": "7; 2",
        "accept": [
-        "7 and 2"
+        "7",
+        "2"
        ],
        "paper_answer": "7 and 2",
        "answer_full": "7 and 2",
@@ -369,7 +370,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "k-compare-numbers"
+       "step": "k-compare-numbers",
+       "multi": true
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-5",
@@ -767,13 +769,16 @@
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Circle the words that fit.",
-       "form_prompt": "Circle the words that fit. How many do you circle? Type the number.",
+       "form_prompt": "Circle the words that fit. 7 is ___ seven.",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
+       "kind": "choice",
+       "choices": [
+        "equal to",
+        "greater than"
+       ],
+       "answer": "equal to",
        "accept": [
-        "7"
+        "equal to"
        ],
        "paper_answer": "7 is equal to seven",
        "answer_full": "7 is equal to seven.",
@@ -935,13 +940,20 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
-       "form_prompt": "Noor says: “After 79 comes 90.” Circle True or False. True False After 79 comes ___ .",
+       "form_prompt": "Noor says: “After 79 comes 90.” Type True or False: (a) ___ After 79 comes (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "80",
+       "answer": "False; 80",
        "accept": [
-        "80"
+        "False; 80",
+        "False, 80",
+        "false; 80",
+        "false, 80",
+        "F; 80",
+        "F, 80",
+        "f; 80",
+        "f, 80"
        ],
        "paper_answer": "False",
        "answer_full": "False. After 79 comes 80.",
@@ -1201,9 +1213,10 @@
         "8",
         "2"
        ],
-       "answer": "7 and 2",
+       "answer": "7; 2",
        "accept": [
-        "7 and 2"
+        "7",
+        "2"
        ],
        "paper_answer": "7 and 2",
        "answer_full": "7 and 2",
@@ -1226,7 +1239,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "k-compare-numbers"
+       "step": "k-compare-numbers",
+       "multi": true
       },
       {
        "id": "RUNG_counting-place-value_K-rung-postb-5",

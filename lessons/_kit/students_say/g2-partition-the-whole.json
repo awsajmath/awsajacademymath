@@ -1,7 +1,7 @@
 {
  "slug": "g2-partition-the-whole",
  "scripts": {
-  "fe6dcfdefb": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "fe6dcfdefb": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 5 × 4 = [20].",
   "4b61aac331": "I start with the *greatest* coin / and count on. | 50, 75, [80]. / There are [80] dirhams.",
   "593c92796f": "*0 holds* the tens place. | 6 hundreds, 0 tens, 4 ones / is [604].",
   "71770584e3": "More equal parts means / *smaller parts*. | 1 third is [greater] / than 1 fifth.",
@@ -20,11 +20,11 @@
   "a79b9fb267": "9 ninths make / *1 whole*. | 3 + [6] = 9. / 1 = 3 ninths / + [6] ninths.",
   "14af4ddd8e": "The numerators / *add to 10*. | 7 and [3] make 10. / The other part / is [3] tenths.",
   "9ff113a46c": "The parts make / the *whole*, 1. / 1 is 7 sevenths. | 2 + [5] = 7. / The other part / is [5] sevenths.",
-  "30d2a4acb1": "The whole class / is *1 whole*: / 28 twenty-eighths. | 12 + 9 = [21]. / 28 − 21 = [7]. / Juice is [7] twenty-eighths.",
+  "30d2a4acb1": "The whole class / is *1 whole*: / 28 twenty-eighths. | 12 + 9 = [21]. / 28 − [21] = [7]. / Juice is [7] twenty-eighths.",
   "fde642fbbe": "9 ninths make / *1 whole*. | 5 + [4] = 9. / The missing part / is [4] ninths.",
-  "6f1ece91a7": "All the equal parts / is *1 whole*. | Numerator and denominator / the same is 1. / It is [true].",
+  "6f1ece91a7": "All the equal parts / is *1 whole*. | Numerator and denominator / the same is [1]. / It is [true].",
   "4fee9ef878": "Numerator and denominator / the same / is *1 whole*. | [5 fifths] is 1. / [8 eighths] is 1.",
   "5d99d345f1": "3 parts still make / the *whole*. | 1 + 2 + [3] = 6. / The rest is [3] sixths.",
-  "da691a147f": "1 whole is / *8 eighths*. | 3 + 3 = 6, not 8. / It is [false]. / 3 eighths + [5] eighths = 1."
+  "da691a147f": "1 whole is / *8 eighths*. | 3 + 3 = [6], [not 8]. / It is [false]. / 3 eighths + [5] eighths = 1."
  }
 }

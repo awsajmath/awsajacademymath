@@ -1,12 +1,12 @@
 {
  "slug": "g2-draw-polygons",
  "scripts": {
-  "58d83dde1c": "Add *tens* like ones. / 4 + 3 = 7. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].",
-  "2dbb005989": "The short hand / is the *hour*. / The long hand counts 5s. | The hour is 2. / 5, 10 ... 45. / It is [2:45].",
-  "3912a015a9": "3 − 8: not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 5 − 2 = [3] tens. / 63 − 28 = [35].",
+  "58d83dde1c": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].",
+  "2dbb005989": "The short hand / is the *hour*. / The long hand counts 5s. | The hour is [2]. / 5, 10 ... [45]. / It is [2:45].",
+  "3912a015a9": "3 − 8: not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / [5] − 2 = [3] tens. / 63 − 28 = [35].",
   "8b84237e1a": "I *count in 5s*. / Each step is 5 more. | 5, 10, 15, [20].",
   "82a9e59a15": "A *side* is / a straight edge. | A triangle / has [3] sides.",
-  "abdce8b1cd": "A *polygon* is closed / with straight sides. | The hexagon is closed. / I circle [B].",
+  "abdce8b1cd": "A *polygon* is closed / with straight sides. | The [hexagon] is closed. / I circle [B].",
   "fb15abb37e": "A *vertex* is where / 2 sides meet. | A square / has [4] vertices.",
   "89400bf2d9": "A *polygon* is closed / with straight sides. / Sides meet at vertices. | A square has / [4] sides / and [4] vertices.",
   "9abfd823bb": "The last side / makes it *closed*. | I join the last vertex / to the [first] vertex. / It is a [square].",

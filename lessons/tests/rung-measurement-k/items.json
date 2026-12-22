@@ -199,13 +199,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 3, cats 2, total 5",
+       "answer": "3; 2; 5",
        "accept": [
-        "frogs 3, cats 2, total 5"
+        "3; 2; 5",
+        "3, 2, 5"
        ],
        "paper_answer": "frogs 3, cats 2, total 5",
        "answer_full": "frogs 3, cats 2, total 5",
@@ -425,9 +426,9 @@
         "pear",
         "apple"
        ],
-       "answer": "the apple",
+       "answer": "apple",
        "accept": [
-        "the apple"
+        "apple"
        ],
        "paper_answer": "the apple",
        "answer_full": "the apple",
@@ -559,13 +560,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 4, cats 2, total 6",
+       "answer": "4; 2; 6",
        "accept": [
-        "frogs 4, cats 2, total 6"
+        "4; 2; 6",
+        "4, 2, 6"
        ],
        "paper_answer": "frogs 4, cats 2, total 6",
        "answer_full": "frogs 4, cats 2, total 6",
@@ -747,9 +749,9 @@
         "crayon",
         "book"
        ],
-       "answer": "the crayon",
+       "answer": "crayon",
        "accept": [
-        "the crayon"
+        "crayon"
        ],
        "paper_answer": "the crayon",
        "answer_full": "the crayon",
@@ -924,13 +926,14 @@
        "review": false,
        "ccss_label": "K.MD.B.3 · K.CC.B.5",
        "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total. Frogs: (a) ___ Cats: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 6, cats 2, total 8",
+       "answer": "6; 2; 8",
        "accept": [
-        "frogs 6, cats 2, total 8"
+        "6; 2; 8",
+        "6, 2, 8"
        ],
        "paper_answer": "frogs 6, cats 2, total 8",
        "answer_full": "frogs 6, cats 2, total 8",

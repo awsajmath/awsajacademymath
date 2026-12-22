@@ -1,9 +1,9 @@
 {
  "slug": "pk-manipulate-shapes",
  "scripts": {
-  "605283004a": "Touch each dot / *once*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "605283004a": "Touch each dot / *once*. | 1, 2, 3, 4, [5]. / [5] dots.",
   "2c4c19b820": "*Take away* / makes it less. | 6 take away 2 / is [4]. / [4] cookies left.",
-  "a049565e68": "A full ten frame / is *10*. | 10, 11, 12. / [12] counters.",
+  "a049565e68": "A full ten frame / is *10*. | 10, 11, [12]. / [12] counters.",
   "7b2ee03a61": "Red, blue / *repeats*. | After red / comes [blue].",
   "478877d96e": "A *triangle* / has 3 sides. | The triangle / is on the [right].",
   "d0f6ad8b55": "A turned triangle / is *still* / a triangle. | I circle / the [2] triangles.",
@@ -17,7 +17,7 @@
   "2a6b656ca7": "The space / has *3 sides*. | The [triangle] fits. / I [turn] it.",
   "12d9e4dec8": "A *square* / has 4 sides. | The square slot / is on the [right].",
   "b35a4c9e0d": "The bottom / has *4 sides*. / The roof has *3*. | A [square] / and a [triangle].",
-  "b1f3ccd660": "I *turn* it / to make it fit. | The [triangle]. / I [turned] it.",
+  "b1f3ccd660": "I [turn] it / to make it fit. | The [triangle]. / I [turned] it.",
   "9fcb73f393": "A flipped shape / is the *same* shape. | The [blue-green] piece. / I [flip] it."
  }
 }

@@ -1,9 +1,9 @@
 {
  "slug": "pk-combine-2-groups",
  "scripts": {
-  "0316802187": "The last number / is *how many*. | 1, 2, 3, 4, 5. / [5] fingers.",
+  "0316802187": "The last number / is *how many*. | 1, 2, 3, 4, [5]. / [5] fingers.",
   "31e03c3f54": "A *double* is / 2 the same. | [2] and [2] / is a double.",
-  "9a1a97b347": "Count the stones / in the *jug*. | 1, 2, 3. / [3] stones.",
+  "9a1a97b347": "Count the stones / in the *jug*. | 1, 2, [3]. / [3] stones.",
   "ed65e647ff": "In the *day* / we see the sun. | The [sun] picture / is day.",
   "54b457b49b": "Touch each one / *once*. | There are / [7] fish.",
   "cde88b0b20": "I *see* it. / I do not count. | [4] dots.",

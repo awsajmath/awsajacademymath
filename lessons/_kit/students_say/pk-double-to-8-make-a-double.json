@@ -1,10 +1,10 @@
 {
  "slug": "pk-double-to-8-make-a-double",
  "scripts": {
-  "6f1cbbe7cf": "I touch each duck / *once*. | 1, 2, 3, 4, 5. / [5] ducks.",
-  "916f6a63e4": "A *pair* is 2 things / the same. | 2 red socks. / [The bottom pair].",
+  "6f1cbbe7cf": "I touch each duck / *once*. | 1, 2, 3, 4, [5]. / [5] ducks.",
+  "916f6a63e4": "A *pair* is 2 things / the same. | [2 red socks]. / [The bottom pair].",
   "cab73f12f4": "*Empty* means / nothing in it. | [The glass on the right] / is empty.",
-  "90c77c5a46": "Car, ball, car. / After car comes *ball*. | [The ball] / comes next.",
+  "90c77c5a46": "Car, ball, car. / After car comes [ball]. | [The ball] / comes next.",
   "18804a2134": "A *double* is / the same number twice. | 2 and 2. / It is [a double].",
   "39896c1f29": "I stop / when I say *3*. | 1, 2, 3. / [The middle group].",
   "5abc284f57": "I make *the same again*. / Then I count all. | 1 and 1 make [2]. / Double 1 is [2].",
