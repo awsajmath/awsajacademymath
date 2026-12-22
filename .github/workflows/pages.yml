@@ -1,0 +1,59 @@
+# GitHub Pages, the live site (https://awsajmath.github.io/awsajacademymath/): publishes main with the lesson data packed,
+# about 170 MB smaller (handoff/SITE_SIZE_OPTION3.md; Pages allows 1 GB). The repo's lesson pages stay plain.
+# It only deploys once Settings > Pages > Build and deployment > Source is "GitHub Actions". While the source is
+# "Deploy from a branch" the last step is skipped and Pages publishes the branch as before. To go back: set the source to
+# "Deploy from a branch" (main, / (root)) again.
+# Runs on every push to main, and by hand from the Actions tab ("Run workflow").
+name: Publish GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      source: ${{ steps.source.outputs.build_type }}
+    steps:
+      - name: Look up the Pages source
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          echo "build_type=$t" >> "$GITHUB_OUTPUT"
+          [ "$t" = workflow ] || echo "::notice::Pages source is '$t', not GitHub Actions: the packed site is built and checked, not deployed."
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Copy the published files and pack the lesson data
+        run: python3 lessons/_kit/publish.py --stage _site --compress
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.source.outputs.build_type == 'workflow'
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.source == 'workflow'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
