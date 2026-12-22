@@ -282,5 +282,65 @@
    "Mark the point."
   ],
   "answer": "the point at 4 right, 2 up from A"
+ },
+ "warm-2": {
+  "goal": "We find: 0.35 as a fraction.",
+  "steps": [
+   "0.35 has 3 tenths and 5 hundredths.",
+   "3 tenths is the same as 30 hundredths. There are 5 more hundredths.",
+   "So 30 + 5 = 35 hundredths. 0.35 = 35/100."
+  ],
+  "why": "Hundredths are parts of a whole cut into 100 equal parts.",
+  "say": [
+   "The last digit is in the hundredths.",
+   "Count the hundredths."
+  ],
+  "answer": "0.35 = 35/100.",
+  "pic": {
+   "fp": "kuuku",
+   "see": [
+    [
+     "Write 0.35 in the chart. The last digit, 5, is in the hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.35"
+      ],
+      "hl": [
+       "h"
+      ]
+     }
+    ],
+    [
+     "Shade 0.35 of a hundred square: 3 full columns and 5 more squares.",
+     {
+      "k": "sq100",
+      "n": 35,
+      "names": [
+       "0.35"
+      ]
+     }
+    ],
+    [
+     "So count the shaded squares out of 100. Write the fraction.",
+     [
+      {
+       "k": "sq100",
+       "n": 35,
+       "names": [
+        "0.35"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.35 = ?/?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

@@ -15,22 +15,162 @@
   "answer": "2 kilograms = 2,000 grams."
  },
  "youdo-9": {
-  "goal": "We decide: why 1,505,000 says “five hundred five thousand”.",
+  "goal": "We find: why 1,505,000 says “five hundred five thousand”.",
   "steps": [
    "Split 1,505,000 at the commas: 1 | 505 | 000.",
-   "The 1 is the millions part: one million.",
-   "The 3 digits between the commas are the thousands part: 505.",
+   "The 3 digits between the commas are one part.",
    "Read 505 as one number: five hundred five.",
-   "Then say its label once: thousand.",
-   "So 505 is one part, the thousands: five hundred five thousand."
+   "Then say its label one time, at the end.",
+   "So 505 is the thousands part. We say five hundred five thousand."
   ],
-  "why": "The 3 digits between the commas make one number, 505, so we read it once and then say thousand.",
+  "why": "The 3 digits between the commas make one number. We read it once, then say its label.",
   "say": [
-   "3 digits between commas: one part.",
-   "Read the part, then its label.",
-   "Five hundred five thousand."
+   "Split at the commas.",
+   "505 is one part.",
+   "Read it, then say its label."
   ],
-  "answer": "Thousands. The three digits between the commas make one number: five hundred five thousand."
+  "answer": "505 is one part, the thousands. The three digits between the commas make one number: five hundred five thousand.",
+  "pic": {
+   "fp": "rf0m1u",
+   "make": [
+    [
+     "Build 1,505,000 with counters.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 1,
+        "HTh": 5,
+        "Th": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Cover the other parts. Read the 3 yellow columns together as one number.",
+     {
+      "+": 1,
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Now build “five hundred, five thousand” as 2 numbers: 500 and 5,000. Is it the same?",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 1,
+        "HTh": 5,
+        "Th": 5
+       },
+       {
+        "Th": 5,
+        "H": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split 1,505,000 at the commas. The 3 digits between the commas are one part.",
+     {
+      "k": "tab",
+      "head": [
+       "millions",
+       "?",
+       "ones"
+      ],
+      "rows": [
+       [
+        "1",
+        "505",
+        "000"
+       ]
+      ],
+      "hc": [
+       1
+      ]
+     }
+    ],
+    [
+     "Look at the names of the 3 yellow columns. What do they all count?",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       "1,505,000"
+      ],
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     }
+    ],
+    [
+     "5, 0, 5 is one number: five hundred five. Say its label one time, at the end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "five hundred five",
+          "y"
+         ],
+         [
+          1,
+          "?",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "number"
+         ],
+         [
+          1,
+          1,
+          "label"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the name of the part. Explain why 505 is read as one number.",
+     {
+      "k": "tab",
+      "head": [
+       "millions",
+       "?",
+       "ones"
+      ],
+      "rows": [
+       [
+        "1",
+        "505",
+        "000"
+       ]
+      ],
+      "hc": [
+       1
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: the greater number, 0.45 or 0.5.",
@@ -196,17 +336,195 @@
  "wedo-3": {
   "goal": "We find: half a million and three and a half million.",
   "steps": [
-   "Half of 1,000,000 is 500,000.",
-   "3 million + half a million = 3,000,000 + 500,000.",
-   "So three and a half million is 3,500,000."
+   "1 million is 1,000,000.",
+   "1,000,000 is 10 hundred thousands. Half of that is 5 hundred thousands.",
+   "Three and a half million is 3,000,000 and half a million more.",
+   "So half a million is 500,000, and 3,000,000 + 500,000 = 3,500,000."
   ],
   "why": "Half a million is 5 hundred thousands.",
   "say": [
-   "Half a million: 500,000.",
-   "Add 3 million.",
-   "3,500,000."
+   "Half of 1 million.",
+   "5 hundred thousands.",
+   "Add it to 3 million."
   ],
-  "answer": "500,000; 3,500,000"
+  "answer": "Half a million = 500,000. Three and a half million = 3,500,000.",
+  "pic": {
+   "fp": "imn1bc",
+   "make": [
+    [
+     "Lay a line from 0 to 1 million on the floor. Fold it in half. Stand at the fold.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1000000,
+      "step": 100000,
+      "lab": "ends",
+      "half": 500000,
+      "ask": [
+       500000
+      ]
+     }
+    ],
+    [
+     "Walk from 0 to the fold. Each mark is 100,000. Count the marks.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1000000,
+      "step": 100000,
+      "lab": "ends",
+      "ask": [
+       500000
+      ],
+      "jumps": [
+       [
+        0,
+        100000,
+        ""
+       ],
+       [
+        100000,
+        200000,
+        ""
+       ],
+       [
+        200000,
+        300000,
+        ""
+       ],
+       [
+        300000,
+        400000,
+        ""
+       ],
+       [
+        400000,
+        500000,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Now start at 3 million. Walk half a million more. Where are you?",
+     {
+      "k": "line",
+      "lo": 3000000,
+      "hi": 4000000,
+      "step": 100000,
+      "lab": "ends",
+      "ask": [
+       3500000
+      ],
+      "jumps": [
+       [
+        3000000,
+        3500000,
+        "half a million"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 million: 1,000,000. Cut it into 2 equal halves.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,000,000",
+        "n": [
+         2,
+         500000,
+         "half a million",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 million is 10 hundred thousands. Half of 10 is 5. Each half is 5 hundred thousands.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,000,000",
+        "n": [
+         2,
+         500000,
+         "half a million",
+         "o"
+        ]
+       },
+       {
+        "n": [
+         10,
+         100000,
+         "100,000",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Three and a half million is 3 full millions and half a million more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1000000,
+          "1 million",
+          "g"
+         ],
+         [
+          1000000,
+          "1 million",
+          "g"
+         ],
+         [
+          1000000,
+          "1 million",
+          "g"
+         ],
+         [
+          500000,
+          "half",
+          "o"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "3,000,000"
+         ],
+         [
+          3,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write half a million. Then add it to 3,000,000.",
+     {
+      "k": "eq",
+      "rows": [
+       "half of 1,000,000 = ?",
+       "3,000,000 + ? = ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: is 7,010,005 seven million, ten thousand, five?",
@@ -222,7 +540,194 @@
    "Say the labels.",
    "Circle True."
   ],
-  "answer": "True"
+  "answer": "True",
+  "pic": {
+   "fp": "1wilme5",
+   "make": [
+    [
+     "Build 7,010,005 with counters.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 7,
+        "TTh": 1,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the thousands part, in yellow. 1 ten thousand. Read it.",
+     {
+      "+": 1,
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Look at the ones part, in yellow. Read it. Then read all 3 parts.",
+     {
+      "+": 1,
+      "hl": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split 7,010,005 at the commas. There are 3 parts.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "number",
+        "7",
+        "010",
+        "005"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "The millions part is 7. Say: seven million.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "number",
+        "7",
+        "010",
+        "005"
+       ],
+       [
+        "we say",
+        "seven million",
+        "",
+        ""
+       ]
+      ],
+      "first": true,
+      "hc": [
+       1
+      ]
+     }
+    ],
+    [
+     "The thousands part is 010. That is 10. Say: ten thousand.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "number",
+        "7",
+        "010",
+        "005"
+       ],
+       [
+        "we say",
+        "seven million",
+        "ten thousand",
+        ""
+       ]
+      ],
+      "first": true,
+      "hc": [
+       2
+      ]
+     }
+    ],
+    [
+     "The ones part is 005. Say: five.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "number",
+        "7",
+        "010",
+        "005"
+       ],
+       [
+        "we say",
+        "seven million",
+        "ten thousand",
+        "five"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       3
+      ]
+     }
+    ],
+    [
+     "So compare our words with Hamad's words. Circle True or False.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "number",
+        "7",
+        "010",
+        "005"
+       ],
+       [
+        "we say",
+        "seven million",
+        "ten thousand",
+        "five"
+       ],
+       [
+        "Hamad",
+        "seven million",
+        "ten thousand",
+        "five"
+       ]
+      ],
+      "first": true
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 2,615,307 in words.",
@@ -324,24 +829,360 @@
    "Circle b)."
   ],
   "answer": "b) 6,013,030",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "1nihzdq",
+   "make": [
+    [
+     "Build six million: 6 counters in the M column.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Add thirteen thousand: 1 ten thousand and 3 thousands.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 6,
+        "TTh": 1,
+        "Th": 3
+       }
+      ],
+      "add": {
+       "TTh": 1,
+       "Th": 3
+      }
+     }
+    ],
+    [
+     "Add thirty: 3 tens. Read the chart. An empty column is a 0.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 6,
+        "TTh": 1,
+        "Th": 3,
+        "T": 3
+       }
+      ],
+      "add": {
+       "T": 3
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split the words into 3 parts.",
+     {
+      "k": "tab",
+      "head": [
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "six",
+        "thirteen",
+        "thirty"
+       ]
+      ]
+     }
+    ],
+    [
+     "The thousands part and the ones part need 3 digits each. Where does a 0 go?",
+     {
+      "k": "tab",
+      "head": [
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "six",
+        "thirteen",
+        "thirty"
+       ],
+       [
+        "6",
+        "?",
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the thousands part of each choice. Thirteen has no hundreds. Which ones fit?",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "a)",
+        "6,130,030"
+       ],
+       [
+        "b)",
+        "6,013,030"
+       ],
+       [
+        "c)",
+        "6,013,300"
+       ],
+       [
+        "d)",
+        "6,300,013"
+       ]
+      ],
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Now look at the ones part. Thirty is 3 tens and no more. Which ones fit?",
+     {
+      "+": 1,
+      "hl": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    [
+     "So circle the choice where all 3 parts fit.",
+     {
+      "+": 1,
+      "hl": []
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: which numbers are greater than half a million?",
   "steps": [
    "Half a million is 500,000.",
-   "499,000 is less. 550,000 is greater.",
-   "1,500,000 is greater. 50,000 is less.",
+   "499,000: 4 hundred thousands. Less: no.",
+   "550,000: 5 hundred thousands and 5 ten thousands more. Greater: yes.",
+   "1,500,000: it has 1 million. Greater: yes.",
+   "50,000: no hundred thousands. Less: no.",
    "So circle 550,000 and 1,500,000."
   ],
-  "why": "Compare each number with 500,000.",
+  "why": "Compare from the left, place by place.",
   "say": [
-   "Write 500,000.",
-   "Compare each one.",
-   "550,000 and 1,500,000."
+   "Half a million is 500,000.",
+   "Compare from the left.",
+   "Look at the next place."
   ],
-  "answer": "550,000 and 1,500,000",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "answer": "550,000 and 1,500,000 are greater than half a million.",
+  "pic": {
+   "fp": "1c4gctj",
+   "make": [
+    [
+     "Lay a line from 0 to 1,500,000 on the floor. Mark half a million: 500,000.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1500000,
+      "step": 50000,
+      "ring": [
+       500000
+      ],
+      "lab": [
+       0,
+       500000,
+       1000000,
+       1500000
+      ]
+     }
+    ],
+    [
+     "Put the cards 50,000, 550,000 and 1,500,000 on the line. Greater numbers are to the right.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1500000,
+      "step": 50000,
+      "ring": [
+       500000
+      ],
+      "pts": [
+       [
+        50000,
+        "50,000"
+       ],
+       [
+        550000,
+        "550,000"
+       ],
+       [
+        1500000,
+        "1,500,000"
+       ]
+      ],
+      "lab": [
+       0,
+       500000,
+       1000000,
+       1500000
+      ]
+     }
+    ],
+    [
+     "Look close to 500,000. Each mark is 1,000. Put the card 499,000. Which side is it on?",
+     {
+      "k": "line",
+      "lo": 495000,
+      "hi": 505000,
+      "step": 1000,
+      "lab": [
+       495000,
+       500000,
+       505000
+      ],
+      "ring": [
+       500000
+      ],
+      "pts": [
+       [
+        499000,
+        "499,000"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Half a million is 500,000: 5 hundred thousands. Write it in the chart.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "half",
+        "500,000"
+       ]
+      ],
+      "hl": [
+       "HTh"
+      ]
+     }
+    ],
+    [
+     "Write 499,000 and 550,000. Compare from the left: first the hundred thousands.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "half",
+        "500,000"
+       ],
+       [
+        "",
+        "499,000"
+       ],
+       [
+        "",
+        "550,000"
+       ]
+      ],
+      "hl": [
+       "HTh"
+      ]
+     }
+    ],
+    [
+     "550,000 also has 5 hundred thousands. Look at the next column, the ten thousands.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "half",
+        "500,000"
+       ],
+       [
+        "",
+        "499,000"
+       ],
+       [
+        "",
+        "550,000"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "TTh"
+       ],
+       [
+        2,
+        "TTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write 1,500,000 and 50,000. Which one has millions? Which has no hundred thousands?",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "half",
+        "500,000"
+       ],
+       [
+        "",
+        "499,000"
+       ],
+       [
+        "",
+        "550,000"
+       ],
+       [
+        "",
+        "1,500,000"
+       ],
+       [
+        "",
+        "50,000"
+       ]
+      ],
+      "hl": [
+       "M",
+       "HTh"
+      ]
+     }
+    ],
+    [
+     "So circle every number that is greater than the top row.",
+     {
+      "+": 1,
+      "hl": []
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: 9,080,800 in words.",
@@ -374,7 +1215,148 @@
    "Not 700.",
    "1,070,012."
   ],
-  "answer": "False: 1,070,012. Seventy thousand is 070 in the thousands part."
+  "answer": "False: 1,070,012. Seventy thousand is 070 in the thousands part.",
+  "pic": {
+   "fp": "1orz37b",
+   "make": [
+    [
+     "Build one million: 1 counter in the M column.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Add seventy thousand. Seventy is 7 tens, so put 7 ten thousands.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 1,
+        "TTh": 7
+       }
+      ],
+      "add": {
+       "TTh": 7
+      }
+     }
+    ],
+    [
+     "Add twelve: 1 ten and 2 ones. Read your number. Is it Ali's number?",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "cnt": [
+       {
+        "M": 1,
+        "TTh": 7,
+        "T": 1,
+        "O": 2
+       }
+      ],
+      "add": {
+       "T": 1,
+       "O": 2
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split the words into 3 parts.",
+     {
+      "k": "tab",
+      "head": [
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "one million",
+        "seventy thousand",
+        "twelve"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write Ali's number in the chart. Ali's 7 is in HTh: seven hundred thousand.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "Ali",
+        "1,700,012"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "HTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write seventy thousand under it: 70,000. Its 7 is in TTh.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "Ali",
+        "1,700,012"
+       ],
+       [
+        "words",
+        "70,000"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "HTh"
+       ],
+       [
+        1,
+        "TTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write 3 digits in each empty part to make the correct number.",
+     {
+      "k": "tab",
+      "head": [
+       "millions",
+       "thousands",
+       "ones"
+      ],
+      "rows": [
+       [
+        "one million",
+        "seventy thousand",
+        "twelve"
+       ],
+       [
+        "1",
+        "?",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: where the commas go in 4326509.",
@@ -392,5 +1374,162 @@
    "4,326,509."
   ],
   "answer": "4,326,509"
+ },
+ "pre-0": {
+  "goal": "We find: 326 in words.",
+  "steps": [
+   "326 is 3 hundreds, 2 tens and 6 ones.",
+   "300 is three hundred.",
+   "20 is twenty, and 6 is six. Join them with a hyphen.",
+   "So 326 is three hundred twenty-six."
+  ],
+  "why": "Say the hundreds first. Then say the tens and ones together.",
+  "say": [
+   "Say the hundreds.",
+   "Say the tens and ones.",
+   "Put a hyphen between them."
+  ],
+  "answer": "326 in words is three hundred twenty-six.",
+  "pic": {
+   "fp": "1affu3r",
+   "see": [
+    [
+     "Write 326 in the chart. Look at each digit's place.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "326"
+      ]
+     }
+    ],
+    [
+     "Split 326 by place: 300, 20 and 6.",
+     {
+      "k": "tab",
+      "head": [
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "3 hundreds",
+        "2 tens",
+        "6 ones"
+       ],
+       [
+        "300",
+        "20",
+        "6"
+       ]
+      ]
+     }
+    ],
+    [
+     "So say each part in words. Put a hyphen between the tens word and the ones word.",
+     {
+      "k": "tab",
+      "head": [
+       "H",
+       "T",
+       "O"
+      ],
+      "rows": [
+       [
+        "3 hundreds",
+        "2 tens",
+        "6 ones"
+       ],
+       [
+        "300",
+        "20",
+        "6"
+       ],
+       [
+        "?",
+        "?",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the factors of 12 in the list.",
+  "steps": [
+   "1 × 12 = 12: 1 and 12 are factors.",
+   "2 × 6 = 12: 2 and 6 are factors.",
+   "5: 12 ÷ 5 leaves 2 over. No.",
+   "8: 12 ÷ 8 leaves 4 over. No.",
+   "So the factors of 12 are 1, 2, 6 and 12."
+  ],
+  "why": "A factor makes 12 in equal rows with none left over.",
+  "say": [
+   "Make equal rows.",
+   "None left over: a factor.",
+   "Factors come in pairs."
+  ],
+  "answer": "The factors of 12 in the list are 1, 2, 6 and 12.",
+  "pic": {
+   "fp": "spx45l",
+   "see": [
+    [
+     "Put 12 dots in equal rows. 1 row of 12 is full. 2 rows of 6 are full.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 12,
+       "side": "1",
+       "top": "12"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 6,
+       "side": "2",
+       "top": "6"
+      }
+     ]
+    ],
+    [
+     "Try rows of 5, then rows of 8. Look at the last row. Is it full?",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 5,
+       "on": 12,
+       "side": "5s"
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 8,
+       "on": 12,
+       "side": "8s"
+      }
+     ]
+    ],
+    [
+     "So write every number that makes full rows of 12 with none left over.",
+     {
+      "k": "cards",
+      "items": [
+       "1",
+       "2",
+       "5",
+       "6",
+       "8",
+       "12"
+      ],
+      "w": 6
+     }
+    ]
+   ]
+  }
  }
 }

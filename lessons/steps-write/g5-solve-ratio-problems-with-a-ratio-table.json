@@ -361,5 +361,117 @@
    "The next term is 20."
   ],
   "answer": "5, 10, 15, 20. The next number is 20."
+ },
+ "pre-1": {
+  "goal": "We find: how many 3s make 15.",
+  "steps": [
+   "3 × ? = 15 asks: how many 3s make 15?",
+   "Count in 3s: 3, 6, 9, 12, 15. Count the jumps.",
+   "So 3 × 5 = 15. The missing number is 5."
+  ],
+  "why": "The missing number tells how many 3s fit in 15.",
+  "say": [
+   "Count in 3s to 15.",
+   "5 threes make 15."
+  ],
+  "answer": "3 × 5 = 15.",
+  "pic": {
+   "fp": "375yse",
+   "see": [
+    [
+     "Draw a number line to 15. Jump 3 from 0.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 15,
+      "step": 3,
+      "jumps": [
+       [
+        0,
+        3,
+        "3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep making jumps of 3. Stop at 15.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        3,
+        "3"
+       ],
+       [
+        3,
+        6,
+        "3"
+       ],
+       [
+        6,
+        9,
+        "3"
+       ],
+       [
+        9,
+        12,
+        "3"
+       ],
+       [
+        12,
+        15,
+        "3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Write that number in the box.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 15,
+       "step": 3,
+       "jumps": [
+        [
+         0,
+         3,
+         "3"
+        ],
+        [
+         3,
+         6,
+         "3"
+        ],
+        [
+         6,
+         9,
+         "3"
+        ],
+        [
+         9,
+         12,
+         "3"
+        ],
+        [
+         12,
+         15,
+         "3"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × ? = 15"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

@@ -170,5 +170,615 @@
    "Perimeter: 130 cm."
   ],
   "answer": "130 cm"
+ },
+ "pre-2": {
+  "goal": "We find: 15 shared into 2 equal parts.",
+  "steps": [
+   "14 ÷ 2 = 7.",
+   "1 is left. 1 ÷ 2 = 0.5.",
+   "So 15 ÷ 2 = 7 + 0.5 = 7.5."
+  ],
+  "why": "The 1 that is left can be cut in half. One half is 0.5.",
+  "say": [
+   "Half of 14 is 7.",
+   "Half of 1 is 0.5."
+  ],
+  "answer": "15 ÷ 2 = 7.5.",
+  "pic": {
+   "fp": "375x7h",
+   "see": [
+    [
+     "Draw 15. Make 2 equal parts of 7. That uses 14, and 1 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7"
+         ],
+         [
+          1,
+          "1",
+          "w"
+         ],
+         [
+          7,
+          "7",
+          "g"
+         ]
+        ],
+        "top": "15"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the last 1 into 2 halves.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7"
+         ],
+         [
+          0.5,
+          ""
+         ],
+         [
+          0.5,
+          "",
+          "g"
+         ],
+         [
+          7,
+          "7",
+          "g"
+         ]
+        ],
+        "top": "15",
+        "under": [
+         [
+          1,
+          2,
+          "1/2 + 1/2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So put one half with each 7. Write how much 1 part is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "7"
+         ],
+         [
+          0.5,
+          ""
+         ]
+        ],
+        "top": "?"
+       },
+       {
+        "parts": [
+         [
+          0.5,
+          "",
+          "g"
+         ],
+         [
+          7,
+          "7",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180 − 65.",
+  "steps": [
+   "65 is 60 and 5.",
+   "Take 60 away first: 180 − 60 = 120.",
+   "So 120 − 5 = 115. The other angle is 115°."
+  ],
+  "why": "Two angles on a straight line make 180° together.",
+  "say": [
+   "A straight line is 180°.",
+   "180 take away 65 is 115."
+  ],
+  "answer": "180 − 65 = 115.",
+  "pic": {
+   "fp": "1k4wu3v",
+   "see": [
+    [
+     "Angles on a straight line make 180°. One angle is 65°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        65,
+        "65°",
+        "o"
+       ],
+       [
+        115,
+        "?",
+        "b"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Draw 180 as a bar. Mark the 65. The rest is the other angle.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          65,
+          "65"
+         ],
+         [
+          115,
+          "?",
+          "b"
+         ]
+        ],
+        "top": "180"
+       }
+      ]
+     }
+    ],
+    [
+     "So take 65 from 180. Jump back 60 to 120. Jump back 5 more. Write where you land.",
+     {
+      "k": "open",
+      "stops": [
+       "?",
+       "120",
+       "180"
+      ],
+      "at": [
+       0,
+       13,
+       65
+      ],
+      "jumps": [
+       [
+        2,
+        1,
+        "− 60"
+       ],
+       [
+        1,
+        0,
+        "− 5"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how long the real wall is.",
+  "steps": [
+   "1 square is 4 m.",
+   "The wall is 5 squares: 5 groups of 4 m.",
+   "So 5 × 4 = 20. The real wall is 20 m. Circle b)."
+  ],
+  "why": "Every square on the drawing is 4 m of the real wall.",
+  "say": [
+   "1 square is 4 meters.",
+   "5 groups of 4 is 20."
+  ],
+  "answer": "b) The real wall is 20 m long.",
+  "pic": {
+   "fp": "1tcwt31",
+   "make": [
+    [
+     "Take 5 cubes. Put them in a line. This is the wall.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5,
+      "as": "cube"
+     }
+    ],
+    [
+     "Each cube stands for 4 m. Write 4 m on a paper for each cube.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         4,
+         "4 m",
+         "b"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Touch the cubes one by one. Count in 4s to the end of the wall.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         4,
+         [
+          "4",
+          "8",
+          "12",
+          "16",
+          "?"
+         ],
+         "b"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 4 m and 5 squares.",
+     {
+      "k": "story",
+      "nums": [
+       "1 square is 4 m",
+       "5 squares"
+      ],
+      "q": "How long is the real wall?"
+     }
+    ],
+    [
+     "Draw squares on top and meters under. 1 square is 4 m.",
+     {
+      "k": "dline",
+      "top": [
+       "squares",
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "bot": [
+       "m",
+       0,
+       4,
+       "",
+       "",
+       "",
+       "?"
+      ]
+     }
+    ],
+    [
+     "Each square is 4 m more. Count on in 4s.",
+     {
+      "+": 1,
+      "bot": [
+       "m",
+       0,
+       4,
+       8,
+       12,
+       16,
+       "?"
+      ]
+     }
+    ],
+    [
+     "So find 5 groups of 4 m. Circle the letter beside that length.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 9 m",
+       "b) 20 m",
+       "c) 5 m",
+       "d) 1 m"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is it true that a 3 m wall cannot be drawn?",
+  "steps": [
+   "1 square is 2 m.",
+   "3 m is 2 m and 1 m more.",
+   "1 m is half of a square.",
+   "So 3 ÷ 2 = 1 1/2. We can draw 1 1/2 squares. Circle False."
+  ],
+  "why": "A line on the drawing can stop halfway along a square.",
+  "say": [
+   "1 square is 2 meters.",
+   "Half a square is 1 meter.",
+   "We can draw half a square."
+  ],
+  "answer": "False. The wall is 1 1/2 squares long.",
+  "pic": {
+   "fp": "5320di",
+   "make": [
+    [
+     "Take a paper square. Its side stands for 2 m.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "sides": [
+         "2 m",
+         "",
+         "",
+         ""
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Fold the square in half. Each half stands for 1 m.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "sides": [
+         "2 m",
+         "",
+         "",
+         ""
+        ]
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "cut": [
+         [
+          1,
+          0,
+          1,
+          2
+         ]
+        ],
+        "t": "1 m and 1 m"
+       }
+      ]
+     }
+    ],
+    [
+     "Put a strip for 3 m under 2 squares. How much of the second square does it use?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "1 square",
+          "w"
+         ],
+         [
+          2,
+          "1 square",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "3 m"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2 m and 3 m.",
+     {
+      "k": "story",
+      "nums": [
+       "1 square is 2 m",
+       "3 m wall"
+      ],
+      "q": "Can we draw a wall 3 m long?"
+     }
+    ],
+    [
+     "Draw squares on top and meters under. 1 square is 2 m. 2 squares are 4 m.",
+     {
+      "k": "dline",
+      "top": [
+       "squares",
+       0,
+       1,
+       2
+      ],
+      "bot": [
+       "m",
+       0,
+       2,
+       4
+      ],
+      "at": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "Find 3 m. It is halfway between 2 m and 4 m.",
+     {
+      "k": "dline",
+      "top": [
+       "squares",
+       0,
+       1,
+       "?",
+       2
+      ],
+      "bot": [
+       "m",
+       0,
+       2,
+       3,
+       4
+      ],
+      "at": [
+       0,
+       1,
+       1.5,
+       2
+      ]
+     }
+    ],
+    [
+     "Draw the wall on squared paper. Stop in the middle of a square. This is allowed.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "2 m",
+          "w"
+         ],
+         [
+          2,
+          "2 m",
+          "w"
+         ]
+        ],
+        "lab": "squares"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "2 m"
+         ],
+         [
+          1,
+          "1 m"
+         ]
+        ],
+        "lab": "wall"
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many squares the wall is. Circle True or False.",
+     {
+      "k": "dline",
+      "top": [
+       "squares",
+       0,
+       1,
+       "?",
+       2
+      ],
+      "bot": [
+       "m",
+       0,
+       2,
+       3,
+       4
+      ],
+      "at": [
+       0,
+       1,
+       1.5,
+       2
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

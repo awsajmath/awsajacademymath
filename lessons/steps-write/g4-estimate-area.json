@@ -13,7 +13,283 @@
    "Join part squares to make wholes.",
    "True, False, True."
   ],
-  "answer": "True. False (put part squares together). True."
+  "answer": "True. False (put part squares together). True.",
+  "pic": {
+   "fp": "whjwpc",
+   "make": [
+    [
+     "Take a paper square. Fold it corner to corner. Cut on the fold.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "cut": [
+         [
+          0,
+          2
+         ]
+        ],
+        "c": "o",
+        "t": "1 square"
+       }
+      ]
+     }
+    ],
+    [
+     "You have 2 half squares. Put them back together. What do they make?",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          2
+         ]
+        ],
+        "c": "o",
+        "t": "half"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "c": "g",
+        "t": "half"
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 paper square on the middle of a grid. It touches 4 squares. Is it as big as 4 squares?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       4
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1.5,
+          1.5
+         ],
+         [
+          2.5,
+          1.5
+         ],
+         [
+          2.5,
+          2.5
+         ],
+         [
+          1.5,
+          2.5
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Sentence 1. Draw 2 half squares next to each other. Do they fill 1 whole square?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       4
+      ],
+      "y": [
+       0,
+       2
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          1,
+          1
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Sentence 2. This shape touches 4 squares. It covers only a part of each one. The parts join to make 1 whole.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       4
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1.5,
+          1.5
+         ],
+         [
+          2.5,
+          1.5
+         ],
+         [
+          2.5,
+          2.5
+         ],
+         [
+          1.5,
+          2.5
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "Sentence 3. This shape covers a little more than 6 squares. We estimate: about 6. Is that close?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       5
+      ],
+      "y": [
+       0,
+       3
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3.15,
+          0
+         ],
+         [
+          3.15,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence.",
+     {
+      "k": "tab",
+      "head": [
+       "Sentence",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "2 halves make 1 whole",
+        "?"
+       ],
+       [
+        "Every touched square is 1 whole",
+        "?"
+       ],
+       [
+        "An estimate is close",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -64,5 +340,209 @@
    "456 + 278 = 734."
   ],
   "answer": "456 + 278 = 734."
+ },
+ "warm-3": {
+  "goal": "We find: how many sixths are equal to 2/3.",
+  "steps": [
+   "Cut each third into 2 equal parts. Each third is 2 sixths.",
+   "2/3 is 2 groups of 2 sixths.",
+   "So 2 × 2 = 4. 2/3 = 4/6."
+  ],
+  "why": "The parts are smaller, but the shaded amount stays the same.",
+  "say": [
+   "One third is 2 sixths.",
+   "Two thirds is 4 sixths."
+  ],
+  "answer": "2/3 is 4 sixths.",
+  "pic": {
+   "fp": "1hystol",
+   "see": [
+    [
+     "Draw a bar with 3 equal parts. Shade 2 parts. This is 2/3.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut each third into 2 equal parts. Now the bar has 6 parts: sixths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3",
+        "o",
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the shaded sixths. Write the number.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        3,
+        "2/3"
+       ],
+       [
+        4,
+        6,
+        "?/6"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: about how big the park is.",
+  "steps": [
+   "The park covers about 14 squares.",
+   "1 square is 100 m².",
+   "We need 14 groups of 100 m².",
+   "So 14 × 100 = 1,400. The park is about 1,400 m²."
+  ],
+  "why": "Every square on the map is 100 m² of the park. 14 squares are 14 groups of 100.",
+  "say": [
+   "1 square is 100 m².",
+   "14 squares: 14 × 100.",
+   "The park is about 1,400 m²."
+  ],
+  "answer": "The park is about 1,400 m².",
+  "pic": {
+   "fp": "weqad5",
+   "make": [
+    [
+     "Take 14 paper squares. Write 100 m² on each one. This is the park.",
+     {
+      "k": "cards",
+      "items": [
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²",
+       "100 m²"
+      ],
+      "w": 5
+     }
+    ],
+    [
+     "Count 10 squares in 100s. 10 hundreds are 1,000.",
+     {
+      "+": 1,
+      "now": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     }
+    ],
+    [
+     "Count the last 4 squares: 4 hundreds are 400. Put 1,000 and 400 together.",
+     {
+      "+": 1,
+      "now": [
+       10,
+       11,
+       12,
+       13
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 14 squares and 100 m².",
+     {
+      "k": "story",
+      "nums": [
+       "14 squares",
+       "100 m²"
+      ],
+      "q": "Estimate the area of the park."
+     }
+    ],
+    [
+     "Draw 2 lines: squares on top, m² below. 1 square is 100 m².",
+     {
+      "k": "dline",
+      "top": [
+       "squares",
+       0,
+       1,
+       10,
+       14
+      ],
+      "bot": [
+       "m²",
+       0,
+       "100",
+       "",
+       ""
+      ],
+      "at": [
+       0,
+       1.6,
+       10,
+       14
+      ]
+     }
+    ],
+    [
+     "10 squares are 10 × 100 = 1,000 m².",
+     {
+      "+": 1,
+      "bot": [
+       "m²",
+       0,
+       "100",
+       "1,000",
+       ""
+      ]
+     }
+    ],
+    [
+     "So find 14 × 100. Write the area of the park with m².",
+     {
+      "+": 1,
+      "bot": [
+       "m²",
+       0,
+       "100",
+       "1,000",
+       "?"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

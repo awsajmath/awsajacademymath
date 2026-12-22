@@ -273,7 +273,470 @@
    "Multiply by 12.",
    "They jump 132 inches."
   ],
-  "answer": "6 feet + 5 feet = 11 feet, and 11 feet = 132 inches."
+  "answer": "6 feet + 5 feet = 11 feet, and 11 feet = 132 inches.",
+  "pic": {
+   "fp": "yuugu",
+   "make": [
+    [
+     "Lay 6 one-foot rulers for Ali. Lay 5 more for Omar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1 ft",
+          "o"
+         ],
+         [
+          1,
+          "1 ft",
+          "o"
+         ],
+         [
+          1,
+          "1 ft",
+          "o"
+         ],
+         [
+          1,
+          "1 ft",
+          "o"
+         ],
+         [
+          1,
+          "1 ft",
+          "o"
+         ],
+         [
+          1,
+          "1 ft",
+          "o"
+         ],
+         [
+          1,
+          "1 ft",
+          "g"
+         ],
+         [
+          1,
+          "1 ft",
+          "g"
+         ],
+         [
+          1,
+          "1 ft",
+          "g"
+         ],
+         [
+          1,
+          "1 ft",
+          "g"
+         ],
+         [
+          1,
+          "1 ft",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "Ali"
+         ],
+         [
+          6,
+          10,
+          "Omar"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Each ruler is 12 inches. Write 12 on each one.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "Ali"
+         ],
+         [
+          6,
+          10,
+          "Omar"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 10 rulers together: 10 × 12 = 120 inches. 1 ruler more is 12 inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "o"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ],
+         [
+          1,
+          "12",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "120"
+         ],
+         [
+          10,
+          10,
+          "12"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 6 feet and 5 feet.",
+     {
+      "k": "story",
+      "nums": [
+       "6 feet",
+       "5 feet"
+      ],
+      "q": "How many inches do they jump in all?"
+     }
+    ],
+    [
+     "Draw the 2 jumps in feet. Put them together: 6 + 5 = 11 feet.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "11 feet",
+        "parts": [
+         [
+          6,
+          "Ali 6 feet",
+          "o"
+         ],
+         [
+          5,
+          "Omar 5 feet",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 foot is 12 inches. Draw 11 groups of 12 inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "11 feet",
+        "n": [
+         11,
+         12,
+         "12",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Split 11 into 10 and 1. 10 × 12 = 120 and 1 × 12 = 12.",
+     {
+      "+": 1,
+      "rows": [
+       {
+        "top": "11 feet",
+        "parts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "120"
+         ],
+         [
+          10,
+          10,
+          "12"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write the feet, then the inches.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "11 feet",
+         "parts": [
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           12,
+           "12",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           9,
+           "120"
+          ],
+          [
+           10,
+           10,
+           "12"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "120 + 12 = ? inches"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: >, < or = for 4 feet and 50 inches.",
@@ -289,7 +752,184 @@
    "4 feet = 48 inches.",
    "Circle <."
   ],
-  "answer": "4 feet < 50 inches. Circle <."
+  "answer": "4 feet < 50 inches. Circle <.",
+  "pic": {
+   "fp": "1fxwvcy",
+   "make": [
+    [
+     "Take a 1-foot ruler. It is 12 inches.",
+     {
+      "k": "rule",
+      "hi": 12,
+      "unit": "in"
+     }
+    ],
+    [
+     "Lay 4 rulers in a row for 4 feet.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "4 feet",
+        "n": [
+         4,
+         12,
+         "12 in",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Lay a tape of 50 inches under them. Start at the same place. Which is longer?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "4 feet",
+        "n": [
+         4,
+         12,
+         "12 in",
+         "o"
+        ]
+       },
+       {
+        "lab": "tape",
+        "parts": [
+         [
+          50,
+          "50 in",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 foot is 12 inches: jump 12.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 2,
+      "lab": [
+       0,
+       12,
+       60
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+ 12"
+       ]
+      ]
+     }
+    ],
+    [
+     "4 feet is 4 jumps of 12: 12, 24, 36, 48.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 2,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       48,
+       60
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "+ 12"
+       ],
+       [
+        12,
+        24,
+        "+ 12"
+       ],
+       [
+        24,
+        36,
+        "+ 12"
+       ],
+       [
+        36,
+        48,
+        "+ 12"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark 4 feet at 48 inches. Mark 50 inches.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 60,
+      "step": 2,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       60
+      ],
+      "pts": [
+       [
+        48,
+        "48",
+        "o"
+       ],
+       [
+        50,
+        "50",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare 48 and 50. Circle the sign.",
+     [
+      {
+       "k": "line",
+       "lo": 44,
+       "hi": 54,
+       "step": 1,
+       "lab": 2,
+       "pts": [
+        [
+         48,
+         "4 feet",
+         "o"
+        ],
+        [
+         50,
+         "50 inches",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 feet ? 50 inches"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: how many feet of rope are left.",
@@ -305,7 +945,242 @@
    "21 − 5.",
    "16 feet are left."
   ],
-  "answer": "16 feet of rope are left."
+  "answer": "16 feet of rope are left.",
+  "pic": {
+   "fp": "1l3xjpm",
+   "make": [
+    [
+     "Lay 7 strips of 1 yard end to end. This is the rope.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         7,
+         3,
+         "1 yard",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 yard is 3 feet. Cut each strip into 3 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         21,
+         1,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "1 yard"
+         ],
+         [
+          3,
+          5,
+          "1 yard"
+         ],
+         [
+          6,
+          8,
+          "1 yard"
+         ],
+         [
+          9,
+          11,
+          "1 yard"
+         ],
+         [
+          12,
+          14,
+          "1 yard"
+         ],
+         [
+          15,
+          17,
+          "1 yard"
+         ],
+         [
+          18,
+          20,
+          "1 yard"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 5 feet. Count the feet that are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         21,
+         1,
+         "",
+         "o"
+        ],
+        "gone": 5,
+        "under": [
+         [
+          0,
+          15,
+          "?"
+         ],
+         [
+          16,
+          20,
+          "5 feet"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 7 yards and 5 feet.",
+     {
+      "k": "story",
+      "nums": [
+       "7 yards",
+       "5 feet"
+      ],
+      "q": "How many feet of rope are left?"
+     }
+    ],
+    [
+     "Draw 7 yards. Each yard is 3 feet.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "7 yards",
+        "n": [
+         7,
+         3,
+         "3 feet",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Jump 3 feet for each yard: 7 × 3 = 21 feet.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 21,
+      "step": 1,
+      "lab": 3,
+      "jumps": [
+       [
+        0,
+        3,
+        "+ 3"
+       ],
+       [
+        3,
+        6,
+        "+ 3"
+       ],
+       [
+        6,
+        9,
+        "+ 3"
+       ],
+       [
+        9,
+        12,
+        "+ 3"
+       ],
+       [
+        12,
+        15,
+        "+ 3"
+       ],
+       [
+        15,
+        18,
+        "+ 3"
+       ],
+       [
+        18,
+        21,
+        "+ 3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Ali cuts off 5 feet. Jump back 5 from 21.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 21,
+      "step": 1,
+      "lab": 3,
+      "jumps": [
+       [
+        21,
+        16,
+        "− 5"
+       ]
+      ],
+      "pts": [
+       [
+        16,
+        "?",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how many feet are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "21 feet",
+        "parts": [
+         [
+          16,
+          "?",
+          "w"
+         ],
+         [
+          5,
+          "",
+          "o",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          1,
+          1,
+          "5 feet"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how many laps make 1 mile.",
@@ -320,7 +1195,209 @@
    "Count in 440s.",
    "It is 4 laps."
   ],
-  "answer": "There are 4 laps in 1 mile."
+  "answer": "There are 4 laps in 1 mile.",
+  "pic": {
+   "fp": "12ptlme",
+   "make": [
+    [
+     "Cut a long strip for 1 mile. Write 1,760 yards on it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 mile",
+        "parts": [
+         [
+          1760,
+          "1,760 yards",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut a strip for 1 lap: 440 yards. Lay it under the mile.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 mile",
+        "parts": [
+         [
+          1760,
+          "1,760 yards",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "laps",
+        "parts": [
+         [
+          440,
+          "440",
+          "g"
+         ],
+         [
+          1320,
+          "",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Lay more laps end to end until they reach the end of the mile. Count them.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 mile",
+        "parts": [
+         [
+          1760,
+          "1,760 yards",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "laps",
+        "parts": [
+         [
+          440,
+          "440",
+          "g"
+         ],
+         [
+          440,
+          "440",
+          "g"
+         ],
+         [
+          880,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 440 yards and 1,760 yards.",
+     {
+      "k": "story",
+      "nums": [
+       "1 lap: 440 yards",
+       "1 mile: 1,760 yards"
+      ],
+      "q": "How many laps are in 1 mile?"
+     }
+    ],
+    [
+     "Draw a line from 0 to 1,760 yards. 1 lap is a jump of 440.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1760,
+      "step": 440,
+      "lab": [
+       0,
+       440,
+       1760
+      ],
+      "jumps": [
+       [
+        0,
+        440,
+        "+ 440"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep jumping 440 to the end: 440, 880, 1,320, 1,760.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1760,
+      "step": 440,
+      "lab": 440,
+      "jumps": [
+       [
+        0,
+        440,
+        "+ 440"
+       ],
+       [
+        440,
+        880,
+        "+ 440"
+       ],
+       [
+        880,
+        1320,
+        "+ 440"
+       ],
+       [
+        1320,
+        1760,
+        "+ 440"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Write how many laps.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 1760,
+       "step": 440,
+       "lab": 440,
+       "jumps": [
+        [
+         0,
+         440,
+         ""
+        ],
+        [
+         440,
+         880,
+         ""
+        ],
+        [
+         880,
+         1320,
+         ""
+        ],
+        [
+         1320,
+         1760,
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,760 ÷ 440 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 × 12 = ?",

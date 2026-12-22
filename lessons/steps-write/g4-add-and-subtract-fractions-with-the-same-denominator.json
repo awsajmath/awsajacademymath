@@ -265,5 +265,105 @@
    "The change is QR 4."
   ],
   "answer": "QR 4"
+ },
+ "warm-2": {
+  "goal": "We find: how many minutes the game lasts.",
+  "steps": [
+   "From 3:35 to 4:00 is 25 minutes.",
+   "From 4:00 to 4:20 is 20 minutes.",
+   "So the game lasts 25 + 20 = 45 minutes."
+  ],
+  "why": "Stop at the next hour. Then add the jumps.",
+  "say": [
+   "Jump to 4:00: 25 minutes.",
+   "Jump to 4:20: 20 minutes.",
+   "45 minutes in all."
+  ],
+  "answer": "The game lasts 45 minutes.",
+  "pic": {
+   "fp": "18rbjo7",
+   "see": [
+    [
+     "Draw a time line from 3:35 to 4:20. Put the next hour, 4:00, on it.",
+     {
+      "k": "open",
+      "stops": [
+       "3:35",
+       "4:00",
+       "4:20"
+      ],
+      "at": [
+       0,
+       25,
+       45
+      ]
+     }
+    ],
+    [
+     "Jump to 4:00: 25 minutes. Then jump to 4:20: 20 minutes.",
+     {
+      "k": "open",
+      "stops": [
+       "3:35",
+       "4:00",
+       "4:20"
+      ],
+      "at": [
+       0,
+       25,
+       45
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "25 min"
+       ],
+       [
+        1,
+        2,
+        "20 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "3:35",
+        "4:00",
+        "4:20"
+       ],
+       "at": [
+        0,
+        25,
+        45
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "25 min"
+        ],
+        [
+         1,
+         2,
+         "20 min"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "25 + 20 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

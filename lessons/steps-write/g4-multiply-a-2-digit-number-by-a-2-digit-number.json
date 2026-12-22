@@ -219,5 +219,615 @@
    "Add the 2 rows."
   ],
   "answer": "52 × 28 = 1,456. 1,456 students can go."
+ },
+ "exit-1": {
+  "goal": "We find: why is 47 × 63 = 423 wrong?",
+  "steps": [
+   "Estimate: 47 is about 50 and 63 is about 60.",
+   "50 × 60 = 3,000. 423 is far too small.",
+   "47 × 3 = 141. Khadija did 47 × 6 = 282, not 47 × 60.",
+   "47 × 60 = 2,820. Khadija did not write the placeholder 0.",
+   "So 47 × 63 = 141 + 2,820 = 2,961. Khadija is wrong."
+  ],
+  "why": "The 6 in 63 is 6 tens. The placeholder 0 shows that we multiply by tens.",
+  "say": [
+   "The answer is about 3,000.",
+   "423 is far too small.",
+   "The 6 means 6 tens."
+  ],
+  "answer": "423 is far too small. Khadija forgot the placeholder 0. 47 × 63 = 2,961.",
+  "pic": {
+   "fp": "1e541vo",
+   "make": [
+    [
+     "Estimate with hundred squares. 50 × 60: make 5 rows of 6. Each square is 10 × 10 = 100.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 6,
+      "top": "60",
+      "side": "50",
+      "as": "sq"
+     }
+    ],
+    [
+     "Make Khadija's answer, 423, with counters: 4 hundreds, 2 tens, 3 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 2,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Put 4 hundred squares next to 50 × 60. Is 423 big enough?",
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 6,
+       "top": "60",
+       "side": "50",
+       "as": "sq"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 4,
+       "c1": "o",
+       "as": "sq"
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Round: 47 is about 50. 63 is about 60. Mark 50 × 60 and 423 on a line.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 3500,
+      "step": 500,
+      "lab": [
+       0,
+       1000,
+       2000
+      ],
+      "pts": [
+       [
+        423,
+        "423"
+       ],
+       [
+        3000,
+        "50 × 60"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 47 × 63 as an area. 63 is 60 and 3. The part × 3 is 141.",
+     {
+      "k": "area",
+      "w": [
+       47
+      ],
+      "h": [
+       60,
+       3
+      ],
+      "cells": [
+       [
+        "47 × 6 tens"
+       ],
+       [
+        "141"
+       ]
+      ]
+     }
+    ],
+    [
+     "Khadija did 47 × 6 = 282 and 141 + 282 = 423. Khadija used 6, not 6 tens.",
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "47",
+       "63"
+      ],
+      "more": [
+       "141",
+       "282"
+      ],
+      "ans": "423"
+     }
+    ],
+    [
+     "The second row is 47 × 6 tens. It needs a 0 in the ones place.",
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "47",
+       "63"
+      ],
+      "more": [
+       "141",
+       "2,820"
+      ],
+      "ans": "?",
+      "hi": [
+       0
+      ]
+     }
+    ],
+    [
+     "So write the estimate. Then explain what Khadija forgot.",
+     {
+      "k": "eq",
+      "rows": [
+       "50 × 60 = ?",
+       "47 × 63 = 141 + 2,820 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: 7 × 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "7 × 3 tens = 21 tens.",
+   "So 7 × 30 = 210."
+  ],
+  "why": "30 is 10 times as big as 3. The answer is 10 times as big too.",
+  "say": [
+   "7 × 3 is 21.",
+   "21 tens is 210."
+  ],
+  "answer": "7 × 30 = 210.",
+  "pic": {
+   "fp": "376273",
+   "see": [
+    [
+     "30 is 3 tens. Draw 7 rows of 3 tens.",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 3,
+      "top": "3 tens",
+      "side": "7"
+     }
+    ],
+    [
+     "7 × 3 = 21. Write 21 tens. The digits move 1 place.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "7 × 3",
+        "21"
+       ],
+       [
+        "7 × 30",
+        "??0"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write how much 21 tens is.",
+     {
+      "k": "eq",
+      "rows": [
+       "7 × 3 tens = 21 tens = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 4 answers. A small fact helps with a big one.",
+  "steps": [
+   "8 × 7: 40 + 16 = 56.",
+   "8 × 70 is 10 times as big as 8 × 7: 560.",
+   "23 × 3: 60 + 9 = 69.",
+   "23 × 30 is 10 times as big as 23 × 3: 690.",
+   "So the answers are 56, 560, 69 and 690."
+  ],
+  "why": "70 is 10 times 7. 30 is 10 times 3. The answers are 10 times as big too.",
+  "say": [
+   "First the ones fact.",
+   "Then 10 times as big."
+  ],
+  "answer": "The answers are 56, 560, 69 and 690.",
+  "pic": {
+   "fp": "culieh",
+   "make": [
+    [
+     "Make 8 rows of 7 ones. This is 8 × 7.",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 7,
+      "top": "7 ones",
+      "side": "8",
+      "c1": "o"
+     }
+    ],
+    [
+     "Now use tens counters in place of the ones. This is 8 × 7 tens: 8 × 70.",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 7,
+      "top": "7 tens",
+      "side": "8",
+      "c1": "g"
+     }
+    ],
+    [
+     "Make 3 rows of 23. This is 23 × 3.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 2,
+        "O": 3
+       },
+       {
+        "T": 2,
+        "O": 3
+       },
+       {
+        "T": 2,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Now use counters 10 times as big in the same rows. This is 23 × 30.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 3
+       },
+       {
+        "H": 2,
+        "T": 3
+       },
+       {
+        "H": 2,
+        "T": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 8 × 7 in 2 parts: 8 × 5 and 8 × 2. Add 40 and 16.",
+     {
+      "k": "area",
+      "w": [
+       5,
+       2
+      ],
+      "h": [
+       8
+      ],
+      "cells": [
+       [
+        "40",
+        "16"
+       ]
+      ]
+     }
+    ],
+    [
+     "8 × 70 is 8 × 7 tens. The digits move 1 place. Put 0 in the ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "8 × 7",
+        "??"
+       ],
+       [
+        "8 × 70",
+        "??0"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Draw 23 × 3 in 2 parts: 20 × 3 and 3 × 3. Add 60 and 9.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       3
+      ],
+      "h": [
+       3
+      ],
+      "cells": [
+       [
+        "60",
+        "9"
+       ]
+      ]
+     }
+    ],
+    [
+     "23 × 30 is 23 × 3 tens. The digits move 1 place. Put 0 in the ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "23 × 3",
+        "??"
+       ],
+       [
+        "23 × 30",
+        "??0"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the 4 answers.",
+     {
+      "k": "eq",
+      "rows": [
+       "8 × 7 = ?",
+       "8 × 70 = ?",
+       "23 × 3 = ?",
+       "23 × 30 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 356 × 47.",
+  "steps": [
+   "Ones row: 356 × 7 = 2,492.",
+   "Tens row: write the placeholder 0 first.",
+   "356 × 40 = 14,240.",
+   "Add the 2 rows.",
+   "So 2,492 + 14,240 = 16,732. 356 × 47 = 16,732."
+  ],
+  "why": "47 is 40 and 7. We multiply by each part and add.",
+  "say": [
+   "Multiply by 7 ones.",
+   "Multiply by 4 tens.",
+   "Add the 2 rows."
+  ],
+  "answer": "356 × 47 = 16,732.",
+  "pic": {
+   "fp": "19771v7",
+   "make": [
+    [
+     "Make 356 with counters: 3 hundreds, 5 tens, 6 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 5,
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Cut a paper rectangle: 356 across, 47 down. Fold it at 300, 50 and 6, and at 40 and 7.",
+     {
+      "k": "area",
+      "w": [
+       300,
+       50,
+       6
+      ],
+      "h": [
+       40,
+       7
+      ]
+     }
+    ],
+    [
+     "Write the size of the 3 parts in the row for 7.",
+     {
+      "k": "area",
+      "w": [
+       300,
+       50,
+       6
+      ],
+      "h": [
+       40,
+       7
+      ],
+      "cells": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "2,100",
+        "350",
+        "42"
+       ]
+      ],
+      "hi": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Write the size of the 3 parts in the row for 40.",
+     {
+      "k": "area",
+      "w": [
+       300,
+       50,
+       6
+      ],
+      "h": [
+       40,
+       7
+      ],
+      "cells": [
+       [
+        "12,000",
+        "2,000",
+        "240"
+       ],
+       [
+        "2,100",
+        "350",
+        "42"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Estimate first. 356 is about 400. 47 is about 50. 400 × 50 = 20,000.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 25000,
+      "step": 5000,
+      "pts": [
+       [
+        20000,
+        "400 × 50"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write 356 × 47. First multiply by 7 ones: 356 × 7 = 2,492.",
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "356",
+       "47"
+      ],
+      "more": [
+       "2,492"
+      ],
+      "ans": "?"
+     }
+    ],
+    [
+     "Now multiply by 4 tens. Write 0 in the ones place first.",
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "356",
+       "47"
+      ],
+      "more": [
+       "2,492",
+       "____0"
+      ],
+      "ans": "?",
+      "hi": [
+       0
+      ]
+     }
+    ],
+    [
+     "356 × 4 = 1,424. In the tens row it is 14,240.",
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "356",
+       "47"
+      ],
+      "more": [
+       "2,492",
+       "14,240"
+      ],
+      "ans": "?"
+     }
+    ],
+    [
+     "So add the 2 rows. Compare your answer with 20,000.",
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "2,492",
+       "14,240"
+      ],
+      "ans": "?"
+     }
+    ]
+   ]
+  },
+  "note": "The lesson text of this card does not show the numbers. 356 × 47 is read from the guide and the key."
  }
 }

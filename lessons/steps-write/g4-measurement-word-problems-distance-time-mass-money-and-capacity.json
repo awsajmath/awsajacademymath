@@ -323,5 +323,74 @@
    "The change is QR 7."
   ],
   "answer": "cost QR 13 · change QR 7"
+ },
+ "pre-1": {
+  "goal": "We find: how many minutes are in 1 hour.",
+  "steps": [
+   "The minute hand goes once around the clock in 1 hour.",
+   "The clock has 12 big numbers. From one to the next is 5 minutes.",
+   "So 12 × 5 = 60. 1 hour = 60 minutes. Circle 60."
+  ],
+  "why": "Once around the clock is 1 hour. It is 60 minutes.",
+  "say": [
+   "Once around is 1 hour.",
+   "Count in 5s to 60.",
+   "1 hour = 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes.",
+  "pic": {
+   "fp": "e1gg8j",
+   "see": [
+    [
+     "In 1 hour the minute hand goes once around. Count in 5s as it moves: 5, 10, 15.",
+     {
+      "k": "clock",
+      "times": [
+       "12:15"
+      ],
+      "shade": [
+       0,
+       15
+      ]
+     }
+    ],
+    [
+     "Keep counting in 5s. Halfway around is 30 minutes.",
+     {
+      "k": "clock",
+      "times": [
+       "12:30"
+      ],
+      "shade": [
+       0,
+       30
+      ]
+     }
+    ],
+    [
+     "So count all the way around and circle that number.",
+     [
+      {
+       "k": "clock",
+       "times": [
+        "1:00"
+       ],
+       "shade": [
+        0,
+        60
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "10",
+        "60",
+        "100"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

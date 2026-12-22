@@ -30,6 +30,9 @@
   function parse(cfg, text) {
     let den = Math.round(+cfg.den) || 4, num = Math.round(+cfg.num) || 1;
     den = Math.max(2, Math.min(12, den)); num = Math.max(1, Math.min(den, num));
+    // a total that the words never give, with its part in the words ("125 people voted"): the whole is the answer
+    const nums = (String(text || '').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map(Number), tot = +cfg.total, inv = tot > 0 && !cfg.answer && nums.length > 2 && !nums.includes(tot) && nums.includes(tot * num / den);
+    if (inv) cfg = Object.assign({}, cfg, { unknown: 'whole', answer: tot });
     const unk = cfg.unknown === 'whole' || (cfg.total === '?' || cfg.total == null) ? 'whole' : 'part';
     let whole, part;
     if (unk === 'whole') {
@@ -44,7 +47,33 @@
   const M = (s, n) => (s.pre || '') + fmt(n);
 
   /* ---------------- Show me */
-  function plan(s) {
+  // a second part of the problem (1/4 of what is left): the lesson's own next sums, after the one that gives this part
+  function moreOf(s, P) {
+    const ARR = window.AwsajArr; if (!ARR || !P || s.unk === 'whole') return null; const t = ARR.words(P).t, at = ARR.words(P).at.replace(/\s+/g, ' '), m = at.match(new RegExp('= (?:QR )?' + fmt(s.part) + '(?![\\d.]*\\d)')); if (!m || !/\?|find/i.test(t)) return null;
+    const rest = at.slice(m.index + m[0].length).replace(/[()]/g, ' ').replace(/^[^.;]*[.;]\s*/, '').trim().replace(/[.;]\s*$/, ''); if (!/=/.test(rest)) return null;
+    const L = rest.split(/[.;]\s+/), end = L[L.length - 1].match(/^(.*= (?:QR )?)(\d+(?:\.\d+)?)(.*)$/); return end ? { L: L.slice(0, -1), end } : null;
+  }
+  // the moves of a step: the cuts draw, one part's number goes in every part, the shaded parts light up and the total comes in
+  const move = how => ctx => {
+    const M = window.AwsajMotion, svg = ctx.svg(); if (!M || !svg) return null; const q = M.seq(svg), pt = [...svg.querySelectorAll('[data-pt]')], on = pt.filter((e, i) => i < ctx.s.shaded), v = [...svg.querySelectorAll('.fa-v')], pn = [...svg.querySelectorAll('.fa-p')], wn = [...svg.querySelectorAll('.fa-w')];
+    if (how === 'cut') q.appear(pt, { gap: Math.min(260, 1600 / pt.length) });
+    if (how === 'part') { q.light(on); if (pn.length) q.fade(pn); }
+    if (how === 'fill') q.appear(v, { gap: Math.min(260, 1800 / v.length) });
+    if (how === 'take') { q.ring(on, { gap: Math.min(420, 2400 / on.length) }); q.fade(pn); }
+    if (how === 'whole') { q.ring(pt, { gap: Math.min(420, 2400 / pt.length) }); q.fade(wn); }
+    if (how === 'end') q.fade(pn);
+    return q.play();
+  };
+  function plan(s, P) {
+    const p = plan0(s), hs = s.unk === 'whole' ? ['part', 'fill', 'whole'] : ['cut', 'fill', 'take'], mo = moreOf(s, P); p.steps.forEach((x, i) => { x.anim = move(hs[i]); });
+    if (mo) {      // this part is not the end: it stays orange, the next sums follow, the last number is the answer
+      const x = p.steps[2], r3 = x.run; x.say = x.say.split(TK.EQ.end('\u0001', '\u0001').split('\u0001')[0])[0].replace('dm-a', 'dm-o'); x.run = X => { r3(X); X.mid = true; };
+      p.steps.push({ say: `${mo.L.map(esc).join('.<br>')}${mo.L.length ? '.<br>' : ''}${esc(mo.end[1])}${A(mo.end[2])}${esc(mo.end[3])}.` + TK.EQ.end('Find the first part. Then use it for the next part.', `First find the part. / Then go on.`), run: X => { r3(X); X.mid = true; }, anim: move('take') });
+      p.eq = d => `<b>answer</b> ${TK.EQ.a(mo.end[2], d)}`;
+    }
+    return p;
+  }
+  function plan0(s) {
     const { den, num, whole, part } = s, o = one(s);
     if (s.unk === 'whole') {
       const steps = [
@@ -89,7 +118,7 @@
     check(s) { s.fin = s.shaded === s.num && s.vals; },
     shows(ctx) { const s = ctx.s, done = s.fin || s.all; return [s.unk === 'whole' && !done ? '?' : fmt(s.whole), s.unk === 'part' && !done ? '?' : fmt(s.part)]; },
     steps(ctx) { const p = def.demo(ctx); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx, P) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0, P) : null; },
     answer(ctx, on) { const s = ctx.s; s.all = !!on; if (on) { s.shaded = s.num; s.vals = true; } },
     draw(ctx) {
       const s = ctx.s, done = s.fin || s.all, pw = BW / s.den, o = one(s), fs = s.den <= 6 ? 30 : s.den <= 8 ? 26 : 22, shp = shapeOf(ctx);
@@ -99,16 +128,16 @@
       for (let i = 0; i < s.den; i++) {
         const x = X0 + i * pw, on = i < s.shaded;
         g += `<rect data-pt="${i}" x="${x.toFixed(1)}" y="${BY}" width="${pw.toFixed(1)}" height="${BH}" fill="${on ? ORF : '#fff'}" stroke="${on ? OR : '#9aa3ad'}" stroke-width="3"/>`;
-        if (s.vals) g += `<text x="${(x + pw / 2).toFixed(1)}" y="${BY + BH / 2 + fs * 0.36}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`;
+        if (s.vals) g += `<text class="fa-v" x="${(x + pw / 2).toFixed(1)}" y="${BY + BH / 2 + fs * 0.36}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`;
       }
       g += `<rect x="${X0}" y="${BY}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="4" rx="3" pointer-events="none"/>`;
       // the whole on top: given (ink), or "?" until found (then blue)
       const wq = s.unk === 'whole' && !done, wc = s.unk === 'whole' && done ? BLUE : wq ? GREY : INK;
-      g += braceUp(X0, X0 + BW, BY - 12, wc) + `<text x="${X0 + BW / 2}" y="${BY - 56}" text-anchor="middle" font-size="34" font-weight="800" fill="${wq ? '#d33' : wc}" pointer-events="none">${wq ? '?' : esc(M(s, s.whole))}</text>`;
+      g += braceUp(X0, X0 + BW, BY - 12, wc) + `<text class="fa-w" x="${X0 + BW / 2}" y="${BY - 56}" text-anchor="middle" font-size="34" font-weight="800" fill="${wq ? '#d33' : wc}" pointer-events="none">${wq ? '?' : esc(M(s, s.whole))}</text>`;
       // the part under the shaded parts: shown once the right number is shaded ("?" until found when it is the answer)
       if (s.shaded === s.num) {
-        const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? BLUE : GREY) : ORT, x2 = X0 + s.num * pw;
-        g += braceDn(X0, x2, BY + BH + 12, pc) + `<text x="${(X0 + x2) / 2}" y="${BY + BH + 76}" text-anchor="middle" font-size="34" font-weight="800" fill="${pq ? '#d33' : pc}" pointer-events="none">${pq ? '?' : esc(M(s, s.part))}</text>`;
+        const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? (s.mid ? ORT : BLUE) : GREY) : ORT, x2 = X0 + s.num * pw;
+        g += braceDn(X0, x2, BY + BH + 12, pc) + `<text class="fa-p" x="${(X0 + x2) / 2}" y="${BY + BH + 76}" text-anchor="middle" font-size="34" font-weight="800" fill="${pq ? '#d33' : pc}" pointer-events="none">${pq ? '?' : esc(M(s, s.part))}</text>`;
       } else if (ctx.mode === 'try') g += `<text x="${W / 2}" y="${BY + BH + 60}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' parts shaded' : 'Tap the parts to shade ' + FRt(s)}</text>`;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Fraction of an amount">${g}</svg>`;
       size(ctx, W, H);
@@ -119,14 +148,14 @@
       let g = '';
       P.parts.forEach((p, i) => { const on = i < s.shaded, ar = Math.sqrt(FS.area(p.poly)), fz = Math.max(14, Math.min(40, ar * 0.4, ar * 1.6 / Math.max(1, fmt(o).length)));
         g += `<path data-pt="${i}" d="${p.path}" fill="${on ? ORF : '#fff'}" stroke="${on ? OR : '#9aa3ad'}" stroke-width="3" stroke-linejoin="round"/>`;
-        if (s.vals) g += `<text x="${p.c[0].toFixed(1)}" y="${p.c[1].toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-size="${fz.toFixed(1)}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`; });
+        if (s.vals) g += `<text class="fa-v" x="${p.c[0].toFixed(1)}" y="${p.c[1].toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-size="${fz.toFixed(1)}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`; });
       g += `<path d="${P.edge}" fill="none" stroke="${INK}" stroke-width="4" stroke-linejoin="round" pointer-events="none"/>`;
       // the whole at the left, the shaded parts' amount at the right (a short wide room, like the bar's)
       const wq = s.unk === 'whole' && !done, wc = s.unk === 'whole' && done ? BLUE : wq ? GREY : INK, xl = (SW / 2 - SS / 2) / 2, xr = SW - xl, ym = SY + SS / 2;
       const two = (x, a, b, ca, cb) => `<text x="${x}" y="${ym - 26}" text-anchor="middle" font-size="28" font-weight="800" fill="${ca}" pointer-events="none">${a}</text><text x="${x}" y="${ym + 30}" text-anchor="middle" font-size="48" font-weight="800" fill="${cb}" pointer-events="none">${b}</text>`;
       g += two(xl, 'The whole', wq ? '?' : esc(M(s, s.whole)), wc, wq ? '#d33' : wc);
       if (s.shaded === s.num) {
-        const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? BLUE : GREY) : ORT;
+        const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? (s.mid ? ORT : BLUE) : GREY) : ORT;
         g += two(xr, `${s.num}/${s.den} of it`, pq ? '?' : esc(M(s, s.part)), ORT, pq ? '#d33' : pc);
       } else if (ctx.mode === 'try') g += `<text x="${xr}" y="${ym}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' shaded' : 'Tap ' + s.num + ' parts'}</text>`;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${SW} ${SH}" xmlns="${NS}" role="img" aria-label="Fraction of an amount, as a ${shp}">${g}</svg>`;

@@ -122,5 +122,808 @@
    "250 × 4 = 1,000."
   ],
   "answer": "250 × 4 = 1,000."
+ },
+ "wedo-2": {
+  "goal": "We decide: the best estimate for a spoon.",
+  "steps": [
+   "500 mL is a small water bottle. Too much.",
+   "50 mL is about 10 spoons. Too much.",
+   "5 L is 10 small water bottles. Too much.",
+   "So circle a) 5 mL. A spoon holds a tiny amount."
+  ],
+  "why": "A spoon is very small, so its capacity is only a few mL.",
+  "say": [
+   "A spoon is very small.",
+   "It holds about 5 mL."
+  ],
+  "answer": "a) 5 mL.",
+  "pic": {
+   "fp": "fai5cv",
+   "make": [
+    [
+     "Take a small jug. Fill a spoon with water 10 times. Pour each one in.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "spoon"
+     }
+    ],
+    [
+     "Read the jug. 10 spoons of water make 50 mL.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 100,
+        "step": 10,
+        "lev": 50,
+        "unit": "mL",
+        "t": "10 spoons"
+       }
+      ]
+     }
+    ],
+    [
+     "Share 50 mL into 10 equal spoons. How much water is in 1 spoon?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         5,
+         "?",
+         "w"
+        ],
+        "top": "50 mL"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "500 mL fills a small water bottle. It is too much for a spoon.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 500,
+        "step": 100,
+        "lev": 500,
+        "unit": "mL",
+        "t": "500 mL"
+       }
+      ]
+     }
+    ],
+    [
+     "50 mL is 10 spoons of water. It is too much for 1 spoon.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 500,
+        "step": 100,
+        "lev": 500,
+        "unit": "mL",
+        "t": "500 mL"
+       },
+       {
+        "max": 500,
+        "step": 100,
+        "lev": 50,
+        "unit": "mL",
+        "t": "50 mL"
+       }
+      ]
+     }
+    ],
+    [
+     "5 mL is a tiny amount. It only just covers the bottom.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 500,
+        "step": 100,
+        "lev": 500,
+        "unit": "mL",
+        "t": "500 mL"
+       },
+       {
+        "max": 500,
+        "step": 100,
+        "lev": 50,
+        "unit": "mL",
+        "t": "50 mL"
+       },
+       {
+        "max": 500,
+        "step": 100,
+        "lev": 5,
+        "unit": "mL",
+        "t": "5 mL"
+       }
+      ]
+     }
+    ],
+    [
+     "5 L is very big: 10 bottles of 500 mL. Look at the L.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "500 mL"
+     }
+    ],
+    [
+     "So circle the amount that fits in 1 spoon.",
+     {
+      "k": "cards",
+      "items": [
+       "5 mL",
+       "50 mL",
+       "500 mL",
+       "5 L"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: the best estimate for a bucket.",
+  "steps": [
+   "10 mL is 2 spoons. Too little.",
+   "100 mL is less than a cup. Too little.",
+   "1 L is 1 big bottle. Too little.",
+   "So circle d) 10 L. A bucket holds about 10 big bottles."
+  ],
+  "why": "A bucket is big, so we measure it in liters.",
+  "say": [
+   "A bucket is big.",
+   "It holds about 10 L."
+  ],
+  "answer": "d) 10 L.",
+  "pic": {
+   "fp": "oapc1f",
+   "make": [
+    [
+     "Take an empty bucket and a 1 L bottle. Pour in 1 bottle. The water covers only the bottom.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 10,
+        "step": 1,
+        "lev": 1,
+        "unit": "",
+        "t": "1 bottle",
+        "lab": 100
+       }
+      ]
+     }
+    ],
+    [
+     "Pour in more bottles. After 5 bottles the bucket is half full.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 10,
+        "step": 1,
+        "lev": 5,
+        "unit": "",
+        "t": "5 bottles",
+        "lab": 100
+       }
+      ]
+     }
+    ],
+    [
+     "Keep pouring until the bucket is full. Count all the bottles.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 10,
+        "step": 1,
+        "lev": 10,
+        "unit": "",
+        "t": "?",
+        "lab": 100
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "10 mL is 2 spoons of water. Is that enough for a bucket?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 10,
+        "unit": "mL",
+        "t": "10 mL",
+        "lab": 500
+       }
+      ]
+     }
+    ],
+    [
+     "100 mL is less than 1 small cup of water. Is that enough for a bucket?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 10,
+        "unit": "mL",
+        "t": "10 mL",
+        "lab": 500
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 100,
+        "unit": "mL",
+        "t": "100 mL",
+        "lab": 500
+       }
+      ]
+     }
+    ],
+    [
+     "1 L is 1 big bottle of water. A bucket is much bigger than 1 bottle.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 10,
+        "unit": "mL",
+        "t": "10 mL",
+        "lab": 500
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 100,
+        "unit": "mL",
+        "t": "100 mL",
+        "lab": 500
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "1 L",
+        "lab": 500
+       }
+      ]
+     }
+    ],
+    [
+     "10 L is 10 big bottles of water.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "1 L"
+     }
+    ],
+    [
+     "So circle the amount that fills a bucket.",
+     {
+      "k": "cards",
+      "items": [
+       "10 mL",
+       "100 mL",
+       "1 L",
+       "10 L"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: True or False for each statement.",
+  "steps": [
+   "The water inside now is the volume. Capacity is how much it holds when full. False.",
+   "A full jug is full to the top. Its volume is the same as its capacity. True.",
+   "1 L is 1,000 mL. True.",
+   "So circle False, True, True."
+  ],
+  "why": "Volume is what is inside now. Capacity is how much it can hold when it is full.",
+  "say": [
+   "Volume is inside now.",
+   "Capacity is when full.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "False, True, True.",
+  "pic": {
+   "fp": "633ekn",
+   "make": [
+    [
+     "Take a jug that holds 1,000 mL. Pour in 300 mL. The water inside now is the volume.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 300,
+        "unit": "mL",
+        "t": "now"
+       }
+      ]
+     }
+    ],
+    [
+     "Fill the jug to the top. How much it holds when it is full is the capacity.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "full"
+       }
+      ]
+     }
+    ],
+    [
+     "Fill a 1 L bottle. Pour it into the empty jug. Which mark does the water reach?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1,
+        "step": 1,
+        "lev": 1,
+        "unit": "L",
+        "t": "1 L bottle"
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "jug"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Statement 1. The volume now is 300 mL. The full jug holds 1,000 mL. Which one is the capacity?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 300,
+        "unit": "mL",
+        "t": "now"
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "full"
+       }
+      ]
+     }
+    ],
+    [
+     "Statement 2. Look at the full jug. Read the volume. Read the capacity. Are they the same?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "full"
+       }
+      ]
+     }
+    ],
+    [
+     "Statement 3. Match liters and milliliters. Look under 1 L.",
+     {
+      "k": "dline",
+      "top": [
+       "L",
+       0,
+       "1/2",
+       1,
+       2
+      ],
+      "bot": [
+       "mL",
+       0,
+       "500",
+       "1,000",
+       "2,000"
+      ],
+      "at": [
+       0,
+       0.5,
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each statement.",
+     {
+      "k": "tab",
+      "head": [
+       "Statement",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "Capacity is the water inside now",
+        "?"
+       ],
+       [
+        "Full jug: volume = capacity",
+        "?"
+       ],
+       [
+        "1,000 mL = 1 L",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: the order of bucket, spoon and cup, smallest to largest.",
+  "steps": [
+   "A spoon holds about 5 mL.",
+   "A cup holds about 250 mL.",
+   "A bucket holds about 10 L. That is 10,000 mL.",
+   "So the order is spoon, cup, bucket."
+  ],
+  "why": "Use the same unit, then compare the numbers.",
+  "say": [
+   "A spoon holds the least.",
+   "A bucket holds the most."
+  ],
+  "answer": "spoon, cup, bucket.",
+  "pic": {
+   "fp": "z4r032",
+   "make": [
+    [
+     "Pour 1 spoon of water into a cup. It covers only the bottom. You need many spoons.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 250,
+        "step": 50,
+        "lev": 5,
+        "unit": "mL",
+        "t": "cup"
+       }
+      ]
+     }
+    ],
+    [
+     "Pour 1 cup of water into a bucket. It covers only the bottom. You need many cups.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 10,
+        "step": 1,
+        "lev": 0.25,
+        "unit": "L",
+        "t": "bucket"
+       }
+      ]
+     }
+    ],
+    [
+     "Put the word cards on the table. Which one holds the least? Which one holds the most?",
+     {
+      "k": "cards",
+      "items": [
+       "bucket",
+       "spoon",
+       "cup"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write about how much each one holds.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "bucket",
+        "10 L"
+       ],
+       [
+        "spoon",
+        "5 mL"
+       ],
+       [
+        "cup",
+        "250 mL"
+       ]
+      ]
+     }
+    ],
+    [
+     "Use the same unit. 1 L is 1,000 mL, and 10 L is 10,000 mL.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "in mL"
+      ],
+      "rows": [
+       [
+        "bucket",
+        "10,000 mL"
+       ],
+       [
+        "spoon",
+        "5 mL"
+       ],
+       [
+        "cup",
+        "250 mL"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "Put the numbers in a chart. Look at the place where each number starts.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "bucket",
+        "10,000"
+       ],
+       [
+        "spoon",
+        "5"
+       ],
+       [
+        "cup",
+        "250"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the 3 names from smallest to largest.",
+     {
+      "k": "tab",
+      "head": [
+       "smallest",
+       "",
+       "largest"
+      ],
+      "rows": [
+       [
+        "?",
+        "?",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Jaber is wrong.",
+  "steps": [
+   "200 mL is inside now. That is the volume.",
+   "The jug is half full. The other half holds 200 mL too.",
+   "Capacity is how much the full jug holds.",
+   "So 200 + 200 = 400. The capacity is about 400 mL, not 200 mL."
+  ],
+  "why": "Volume is what is inside now. Capacity is how much the full jug holds.",
+  "say": [
+   "200 mL is the volume.",
+   "The jug is half full.",
+   "The capacity is about 400 mL."
+  ],
+  "answer": "200 mL is the volume. The capacity is about 400 mL.",
+  "pic": {
+   "fp": "b95prr",
+   "make": [
+    [
+     "Take an empty jug. Pour in 200 mL. The jug is half full.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 400,
+        "step": 200,
+        "lev": 200,
+        "unit": "",
+        "t": "half full",
+        "lab": 1000
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the empty top half. It is the same size as the bottom half.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 400,
+        "step": 200,
+        "lev": 200,
+        "unit": "",
+        "t": "top half: empty",
+        "lab": 1000
+       }
+      ]
+     }
+    ],
+    [
+     "Pour in 200 mL more. Now the jug is full. How much water did you pour in all?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 400,
+        "step": 200,
+        "lev": 400,
+        "unit": "",
+        "t": "full: ? mL",
+        "lab": 1000
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the jug as a bar. Cut it into 2 equal halves.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         200,
+         "",
+         "w"
+        ],
+        "top": "full jug"
+       }
+      ]
+     }
+    ],
+    [
+     "Half is full. 200 mL is inside now. That is the volume.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          200,
+          "200 mL",
+          "o"
+         ],
+         [
+          200,
+          "",
+          "w"
+         ]
+        ],
+        "top": "full jug",
+        "under": [
+         [
+          0,
+          0,
+          "inside now"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The other half holds the same: 200 mL more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          200,
+          "200 mL",
+          "o"
+         ],
+         [
+          200,
+          "200 mL",
+          "w"
+         ]
+        ],
+        "top": "full jug",
+        "under": [
+         [
+          0,
+          0,
+          "inside now"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the volume now. Add the 2 halves to find the capacity.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          200,
+          "200 mL",
+          "o"
+         ],
+         [
+          200,
+          "200 mL",
+          "w"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          0,
+          "inside now"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -104,5 +104,1143 @@
    "6.2 − 2.5 = 3.7."
   ],
   "answer": "6.2 − 2.5 = 3.7."
+ },
+ "wedo-3": {
+  "goal": "We find: the height of the triangle.",
+  "steps": [
+   "The triangle is half of a rectangle. The rectangle is 2 × 12 = 24 square cm.",
+   "Base times height is the rectangle: 8 × ? = 24.",
+   "So 24 ÷ 8 = 3. The height is 3 cm."
+  ],
+  "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+  "say": [
+   "The triangle is half.",
+   "The rectangle is 24.",
+   "I divide by 8."
+  ],
+  "answer": "The height is 3 cm.",
+  "pic": {
+   "fp": "fnxtj2",
+   "make": [
+    [
+     "Cut out 2 equal paper triangles. Each one has an area of 12 squares.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          3,
+          3
+         ]
+        ],
+        "c": "o",
+        "t": "12 squares"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          3,
+          3
+         ]
+        ],
+        "c": "g",
+        "t": "12 squares"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 12 = 24 squares.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       3
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          3,
+          3
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          3
+         ],
+         [
+          3,
+          3
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Take 24 square tiles. The base is 8. Put 8 tiles in the first row.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "as": "sq",
+      "top": "8"
+     }
+    ],
+    [
+     "Make more rows of 8 until all 24 tiles are used. Count the rows.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 8,
+      "as": "sq",
+      "top": "8",
+      "side": "?"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the triangle. The base is 8 cm. We do not know the height.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          3,
+          3
+         ]
+        ],
+        "c": "o",
+        "t": "12 square cm",
+        "sides": [
+         "8 cm",
+         "",
+         ""
+        ],
+        "cut": [
+         [
+          3,
+          0,
+          3,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 12 = 24.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       3
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "c": "g",
+        "dash": true
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          3,
+          3
+         ]
+        ],
+        "c": "o",
+        "t": "12"
+       }
+      ]
+     }
+    ],
+    [
+     "How many rows of 8 make 24? Count in 8s: 8, 16, 24.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 4,
+      "lab": 8,
+      "jumps": [
+       [
+        0,
+        8,
+        "8"
+       ],
+       [
+        8,
+        16,
+        "8"
+       ],
+       [
+        16,
+        24,
+        "8"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the rows of 8. That is the height in cm.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 8,
+       "as": "sq",
+       "top": "8",
+       "side": "?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 × ? = 24"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the height of the triangle.",
+  "steps": [
+   "The triangle is half of a rectangle. The rectangle is 2 × 24 = 48 square cm.",
+   "Base times height is the rectangle: 12 × ? = 48.",
+   "So 48 ÷ 12 = 4. The height is 4 cm."
+  ],
+  "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+  "say": [
+   "The triangle is half.",
+   "The rectangle is 48.",
+   "I divide by 12."
+  ],
+  "answer": "The height is 4 cm.",
+  "pic": {
+   "fp": "q4lm4o",
+   "make": [
+    [
+     "Cut out 2 equal paper triangles. Each one has an area of 24 squares.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          5,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "24 squares"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          5,
+          4
+         ]
+        ],
+        "c": "g",
+        "t": "24 squares"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 24 = 48 squares.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          5,
+          4
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          12,
+          0
+         ],
+         [
+          12,
+          4
+         ],
+         [
+          5,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Take 48 square tiles. The base is 12. Put 12 tiles in the first row.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 12,
+      "as": "sq",
+      "top": "12"
+     }
+    ],
+    [
+     "Make more rows of 12 until all 48 tiles are used. Count the rows.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 12,
+      "as": "sq",
+      "top": "12",
+      "side": "?"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the triangle. The base is 12 cm. We do not know the height.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          5,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "24 square cm",
+        "sides": [
+         "12 cm",
+         "",
+         ""
+        ],
+        "cut": [
+         [
+          5,
+          0,
+          5,
+          4,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 24 = 48.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          12,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g",
+        "dash": true
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          5,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "24"
+       }
+      ]
+     }
+    ],
+    [
+     "How many rows of 12 make 48? Count in 12s: 12, 24, 36, 48.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 48,
+      "step": 12,
+      "lab": 12,
+      "jumps": [
+       [
+        0,
+        12,
+        "12"
+       ],
+       [
+        12,
+        24,
+        "12"
+       ],
+       [
+        24,
+        36,
+        "12"
+       ],
+       [
+        36,
+        48,
+        "12"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the rows of 12. That is the height in cm.",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 12,
+       "as": "sq",
+       "top": "12",
+       "side": "?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 × ? = 48"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Split 20 into 4 equal parts: 20 ÷ 4 = 5.",
+   "Take 3 of the parts.",
+   "So 3 × 5 = 15. 3/4 of 20 is 15."
+  ],
+  "why": "The bottom number tells how many equal parts. The top number tells how many parts we take.",
+  "say": [
+   "One fourth of 20 is 5.",
+   "I take 3 parts."
+  ],
+  "answer": "3 fourths of 20 is 15.",
+  "pic": {
+   "fp": "hvo5qj",
+   "see": [
+    [
+     "Draw a bar for 20. The bottom number is 4. Cut the bar into 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share 20 into the 4 parts: 20 ÷ 4 = 5 in each part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "5",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So shade 3 parts. Write how much is in the 3 parts together.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "5",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is the triangle 24 square cm or 12 square cm?",
+  "steps": [
+   "The rectangle is 6 × 4 = 24 square cm.",
+   "24 is the whole rectangle, not the triangle: False.",
+   "The triangle is half: 24 ÷ 2 = 12 square cm: True.",
+   "So circle False, then True."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "Base times height is the rectangle.",
+   "The triangle is half."
+  ],
+  "answer": "24 square cm is False. 12 square cm is True.",
+  "pic": {
+   "fp": "ffr0e",
+   "make": [
+    [
+     "Cut out 2 equal paper triangles. The base is 6 and the height is 4.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the 2nd triangle straight down from its top corner. Now you have 2 pieces.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Turn the 2 pieces. Put them in the corners. They make a 6 by 4 rectangle.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "half"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Count the squares in the rectangle: 4 rows of 6. How much of it is the first triangle?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 6,
+      "as": "sq",
+      "top": "6",
+      "side": "4"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the triangle. The base is 6 cm. The height goes straight up: 4 cm.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o",
+        "sides": [
+         "6 cm",
+         "",
+         ""
+        ],
+        "cut": [
+         [
+          2,
+          0,
+          2,
+          4,
+          "4 cm"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle around the triangle. 6 × 4 = 24 squares.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g",
+        "dash": true
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "Color the 2 empty corners. Together they are as big as the triangle.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "half"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "The triangle is half of the 24 squares: 24 ÷ 2 = 12.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24 squares",
+        "parts": [
+         [
+          12,
+          "triangle: 12",
+          "o"
+         ],
+         [
+          12,
+          "corners: 12",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence. Look at the triangle only.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "half"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

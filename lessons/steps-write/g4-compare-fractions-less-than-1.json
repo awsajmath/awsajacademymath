@@ -272,5 +272,253 @@
    "Sara has 12."
   ],
   "answer": "3 × 4 = 12. Sara has 12 stickers."
+ },
+ "pre-1": {
+  "goal": "We find: the numerator in 3/8.",
+  "steps": [
+   "The numerator is the top number. It tells how many parts we have.",
+   "In 3/8 the bottom number is 8: 8 equal parts in the whole.",
+   "So the numerator is 3."
+  ],
+  "why": "The numerator counts the parts we have.",
+  "say": [
+   "The numerator is on top.",
+   "It is 3."
+  ],
+  "answer": "The numerator is 3.",
+  "pic": {
+   "fp": "qtkfmy",
+   "see": [
+    [
+     "Draw a bar for 1 whole. Cut it into 8 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "8 = denominator"
+         ]
+        ],
+        "shade": 0
+       }
+      ]
+     }
+    ],
+    [
+     "Shade the parts for 3/8.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        8,
+        "3/8"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the shaded parts. That number is the numerator.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "?"
+         ]
+        ],
+        "shade": 3
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is 3/8 less than 1/2?",
+  "steps": [
+   "Half of 8 is 4: 1/2 = 4/8.",
+   "3 parts are less than 4 parts: 3/8 < 4/8.",
+   "So yes, 3/8 is less than 1/2."
+  ],
+  "why": "The parts are the same size. 3 of them are less than 4 of them.",
+  "say": [
+   "1/2 is 4/8.",
+   "3/8 is less than 4/8."
+  ],
+  "answer": "Yes, 3/8 is less than 1/2.",
+  "pic": {
+   "fp": "3wsw19",
+   "see": [
+    [
+     "Draw a bar. Shade 1/2 of it.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut the same bar into 8 equal parts. 1/2 is as long as 4/8.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2",
+        "g"
+       ],
+       [
+        4,
+        8,
+        "4/8",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So shade 3/8. Does it stop before the half? Write yes or no.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2",
+        "g"
+       ],
+       [
+        4,
+        8,
+        "4/8",
+        "g"
+       ],
+       [
+        3,
+        8,
+        "3/8"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 70 = ?",
+  "steps": [
+   "70 is 7 tens.",
+   "6 × 7 = 42. That is 42 tens.",
+   "So 6 × 70 = 420."
+  ],
+  "why": "6 groups of 7 tens is 42 tens. 10 tens make 100.",
+  "say": [
+   "70 is 7 tens.",
+   "6 × 7 tens is 42 tens.",
+   "42 tens is 420."
+  ],
+  "answer": "6 × 70 = 420.",
+  "pic": {
+   "fp": "9iquwj",
+   "see": [
+    [
+     "Draw 6 groups of 70.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         6,
+         70,
+         "70",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "70 is 7 tens. Count all the tens: 6 × 7 = 42 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         6,
+         70,
+         "7 tens",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "42 tens"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write 42 tens as a number.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          6,
+          70,
+          "7 tens",
+          "o"
+         ],
+         "under": [
+          [
+           0,
+           5,
+           "42 tens"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "42 tens = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

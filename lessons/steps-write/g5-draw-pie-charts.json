@@ -174,5 +174,2024 @@
    "Running 80, basketball 70."
   ],
   "answer": "4 labeled sectors: football 120°, swimming 90°, running 80°, basketball 70° (they add to 360°)."
+ },
+ "pre-0": {
+  "goal": "We find: the degrees in a full turn.",
+  "steps": [
+   "1 right angle is 90°.",
+   "A full turn is 4 right angles.",
+   "So 4 × 90 = 360. A full turn is 360°."
+  ],
+  "why": "4 right angles fit round a point with no gap.",
+  "say": [
+   "A right angle is 90°.",
+   "4 right angles, 1 full turn."
+  ],
+  "answer": "There are 360 degrees in a full turn.",
+  "pic": {
+   "fp": "1frt9bl",
+   "see": [
+    [
+     "Start with 1 right angle. It is 90°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°",
+        "o"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Turn again: 2 right angles. 90 + 90 = 180°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°",
+        "o"
+       ],
+       [
+        90,
+        "90°",
+        "g"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "So turn 2 more times, all the way round. Write how many degrees 4 right angles are.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "90°",
+         "o"
+        ],
+        [
+         90,
+         "90°",
+         "g"
+        ],
+        [
+         90,
+         "90°",
+         "p"
+        ],
+        [
+         90,
+         "90°",
+         "y"
+        ]
+       ],
+       "turn": 360
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 90 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 360 ÷ 36.",
+  "steps": [
+   "360 is 36 tens.",
+   "Share the 36 tens into 36 equal groups.",
+   "So each group gets 1 ten. 360 ÷ 36 = 10."
+  ],
+  "why": "36 tens shared into 36 groups is 1 ten each.",
+  "say": [
+   "360 is 36 tens.",
+   "1 ten in each group."
+  ],
+  "answer": "360 ÷ 36 = 10.",
+  "pic": {
+   "fp": "392fy4",
+   "see": [
+    [
+     "360 is 36 tens. Draw 36 dots. Each dot is 1 ten.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 6,
+      "as": "dot",
+      "top": "36 tens"
+     }
+    ],
+    [
+     "Share the 36 tens into 36 equal groups. Color what 1 group gets.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 6,
+      "as": "dot",
+      "on": 1,
+      "top": "36 tens"
+     }
+    ],
+    [
+     "So write how much is in 1 group.",
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 6,
+       "as": "dot",
+       "on": 1,
+       "top": "36 tens"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "360 ÷ 36 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 5 out of 20 as a simple fraction.",
+  "steps": [
+   "5 out of 20 is 5/20.",
+   "5 goes into 5 and into 20. Divide the top and the bottom by 5.",
+   "So 5 ÷ 5 = 1 and 20 ÷ 5 = 4. 5/20 = 1/4."
+  ],
+  "why": "20 makes 4 equal groups of 5. We have 1 of the 4 groups.",
+  "say": [
+   "5 out of 20.",
+   "1 group out of 4."
+  ],
+  "answer": "5 out of 20 = 1/4.",
+  "pic": {
+   "fp": "1q2oj2w",
+   "see": [
+    [
+     "Draw 20 dots in rows of 5. Color 5 dots.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 5,
+      "on": 5,
+      "as": "dot"
+     }
+    ],
+    [
+     "The 5 dots are 1 row. Count the equal rows.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 5,
+      "on": 5,
+      "hr": [
+       0
+      ],
+      "side": "? rows",
+      "as": "dot"
+     }
+    ],
+    [
+     "So write 5/20. Then write 1 row out of all the rows.",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 5,
+       "on": 5,
+       "hr": [
+        0
+       ],
+       "side": "? rows",
+       "as": "dot"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5/20 = ?/?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 40.",
+  "steps": [
+   "40 is 4 tens.",
+   "9 × 4 tens = 36 tens.",
+   "So 9 × 40 = 360."
+  ],
+  "why": "40 is 10 times as much as 4. The answer is 10 times as much too.",
+  "say": [
+   "40 is 4 tens.",
+   "9 times 4 tens is 36 tens."
+  ],
+  "answer": "9 × 40 = 360.",
+  "pic": {
+   "fp": "9rtwq7",
+   "see": [
+    [
+     "40 is 4 tens. Draw a row of 4 squares. Each square is 1 ten.",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 4,
+      "top": "4 tens",
+      "as": "sq",
+      "on": 4
+     }
+    ],
+    [
+     "Draw 9 rows. 9 × 4 = 36 squares. That is 36 tens.",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 4,
+      "top": "4 tens",
+      "as": "sq",
+      "side": "9 rows"
+     }
+    ],
+    [
+     "So write 36 tens as a number.",
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 4,
+       "top": "4 tens",
+       "as": "sq",
+       "side": "9 rows"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 40 = 36 tens",
+        "36 tens = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is the football sector 170°?",
+  "steps": [
+   "1 child: 360 ÷ 30 = 12°.",
+   "10 children: 10 × 12 = 120°. 7 children: 7 × 12 = 84°.",
+   "Add the 2 parts. Compare with Bilal's 170°.",
+   "So 17 × 12 = 204. The sector is 204°. Circle False."
+  ],
+  "why": "The full turn is shared by 30 children. Each child gets 12°, not 10°.",
+  "say": [
+   "30 children share 360°.",
+   "1 child is 12°.",
+   "17 groups of 12."
+  ],
+  "answer": "False. 360 ÷ 30 = 12° and 17 × 12° = 204°.",
+  "pic": {
+   "fp": "wwiz8t",
+   "make": [
+    [
+     "Cut a paper circle into 30 equal parts. Each part is 1 child.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "t": "30 children"
+       }
+      ]
+     }
+    ],
+    [
+     "Color 15 parts. 15 is half of 30. Half a circle is 180°.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "t": "30 children"
+       }
+      ]
+     }
+    ],
+    [
+     "Color 2 more parts: 17 children. Is this more or less than 180°? Can it be 170°?",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "t": "30 children"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for the full turn: 360°. Cut it into 30 equal parts, 1 for each child.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "n": [
+         30,
+         12,
+         "",
+         "o"
+        ],
+        "top": "360°",
+        "shade": 0
+       }
+      ]
+     }
+    ],
+    [
+     "1 child is 360 ÷ 30 = 12°.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "n": [
+         30,
+         12,
+         "",
+         "o"
+        ],
+        "top": "360°",
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "12°"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Color 17 children. 10 children are 120°. 7 children are 7 × 12 = 84°.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "n": [
+         30,
+         12,
+         "",
+         "o"
+        ],
+        "top": "360°",
+        "shade": 17,
+        "under": [
+         [
+          0,
+          9,
+          "120°"
+         ],
+         [
+          10,
+          16,
+          "84°"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Bilal's 170° under it. Is it the same length?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "17 children",
+        "n": [
+         30,
+         12,
+         "",
+         "o"
+        ],
+        "shade": 17,
+        "under": [
+         [
+          0,
+          9,
+          "120°"
+         ],
+         [
+          10,
+          16,
+          "84°"
+         ]
+        ]
+       },
+       {
+        "lab": "Bilal",
+        "parts": [
+         [
+          170,
+          "170°",
+          "p"
+         ],
+         [
+          190,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Compare with 170°. Circle True or False.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "17 children",
+         "n": [
+          30,
+          12,
+          "",
+          "o"
+         ],
+         "shade": 17,
+         "under": [
+          [
+           0,
+           9,
+           "120°"
+          ],
+          [
+           10,
+           16,
+           "84°"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "120 + 84 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the degrees in a full turn, a half and a fourth.",
+  "steps": [
+   "A full turn is 4 right angles: 4 × 90 = 360°.",
+   "Half of the circle: 360 ÷ 2 = 180°.",
+   "A fourth of the circle: 360 ÷ 4 = 90°.",
+   "So write 360, 180 and 90."
+  ],
+  "why": "A full turn is 360°. Equal parts of the circle share it equally.",
+  "say": [
+   "A full turn is 360°.",
+   "Half is 360 ÷ 2.",
+   "A fourth is 360 ÷ 4."
+  ],
+  "answer": "A full turn is 360°. Half is 180°. A fourth is 90°.",
+  "pic": {
+   "fp": "19e5j92",
+   "make": [
+    [
+     "Cut out a paper circle. Fold it in half.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        2
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Fold it in half again. Open it. You see 4 equal parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        4
+       ]
+      ],
+      "as": "circle"
+     }
+    ],
+    [
+     "Put the corner of a sheet of paper on 1 part. It fits: 1 right angle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "right angle",
+        "o"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Count the corners in half the circle. Count the corners in the full circle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "",
+        "o"
+       ],
+       [
+        90,
+        "",
+        "g"
+       ],
+       [
+        90,
+        "",
+        "p"
+       ],
+       [
+        90,
+        "",
+        "y"
+       ]
+      ],
+      "turn": 360
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a full turn. It has 4 right angles.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "",
+         "o"
+        ],
+        [
+         90,
+         "",
+         "g"
+        ],
+        [
+         90,
+         "",
+         "p"
+        ],
+        [
+         90,
+         "",
+         "y"
+        ]
+       ],
+       "turn": 360
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Part of the circle",
+        "Right angles",
+        "Degrees"
+       ],
+       "rows": [
+        [
+         "full turn",
+         "4",
+         "?"
+        ],
+        [
+         "half",
+         "",
+         "?"
+        ],
+        [
+         "a fourth",
+         "",
+         "?"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Draw half. It has 2 right angles.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "",
+         "o"
+        ],
+        [
+         90,
+         "",
+         "g"
+        ]
+       ],
+       "turn": 360
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Part of the circle",
+        "Right angles",
+        "Degrees"
+       ],
+       "rows": [
+        [
+         "full turn",
+         "4",
+         "?"
+        ],
+        [
+         "half",
+         "2",
+         "?"
+        ],
+        [
+         "a fourth",
+         "",
+         "?"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Draw a fourth. It has 1 right angle. How many degrees is a right angle?",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         90,
+         "",
+         "o"
+        ]
+       ],
+       "turn": 360
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Part of the circle",
+        "Right angles",
+        "Degrees"
+       ],
+       "rows": [
+        [
+         "full turn",
+         "4",
+         "?"
+        ],
+        [
+         "half",
+         "2",
+         "?"
+        ],
+        [
+         "a fourth",
+         "1",
+         "?"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So count the right angles. Write the degrees for each part.",
+     {
+      "k": "tab",
+      "head": [
+       "Part of the circle",
+       "Right angles",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "full turn",
+        "4",
+        "?"
+       ],
+       [
+        "half",
+        "2",
+        "?"
+       ],
+       [
+        "a fourth",
+        "1",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the angle of the fish sector.",
+  "steps": [
+   "60 people share 360°.",
+   "1 person: 360 ÷ 60 = 6°.",
+   "15 people chose fish. Multiply 6° by 15.",
+   "So 15 × 6 = 90. The angle is 90°. Circle c)."
+  ],
+  "why": "15 is a fourth of 60, and a fourth of a full turn is a right angle.",
+  "say": [
+   "60 people share 360°.",
+   "1 person is 6°.",
+   "15 groups of 6°."
+  ],
+  "answer": "The angle of the fish sector is c) 90°.",
+  "pic": {
+   "fp": "6c3zab",
+   "make": [
+    [
+     "Take 60 counters. They are the 60 people. Take 15 for fish.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 15,
+      "on": 15,
+      "as": "dot"
+     }
+    ],
+    [
+     "Make rows of 15. How many equal rows? Fish is 1 row out of 4.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 15,
+      "rcuts": [
+       1,
+       2,
+       3
+      ],
+      "hr": [
+       0
+      ],
+      "as": "dot"
+     }
+    ],
+    [
+     "Fold a paper circle into 4 equal parts. Color 1 part for fish. Look at its corner.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          15,
+          "fish",
+          "o"
+         ],
+         [
+          15,
+          "15",
+          "w"
+         ],
+         [
+          15,
+          "15",
+          "w"
+         ],
+         [
+          15,
+          "15",
+          "w"
+         ]
+        ],
+        "t": "60 people"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 60 people and 15.",
+     {
+      "k": "story",
+      "nums": [
+       "60 people",
+       "15 chose fish"
+      ],
+      "q": "What is the angle of the fish sector?"
+     }
+    ],
+    [
+     "All 60 people share the full turn: 360°.",
+     {
+      "k": "tab",
+      "head": [
+       "People",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "60",
+        "360°"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 1 person. Divide by 60: 360 ÷ 60 = 6°.",
+     {
+      "k": "tab",
+      "head": [
+       "People",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "60",
+        "360°"
+       ],
+       [
+        "1",
+        "6°"
+       ]
+      ],
+      "side": [
+       [
+        0,
+        1,
+        "÷ 60"
+       ]
+      ]
+     }
+    ],
+    [
+     "15 people chose fish. Multiply 6° by 15.",
+     {
+      "k": "tab",
+      "head": [
+       "People",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "60",
+        "360°"
+       ],
+       [
+        "1",
+        "6°"
+       ],
+       [
+        "15",
+        "?"
+       ]
+      ],
+      "side": [
+       [
+        0,
+        1,
+        "÷ 60"
+       ],
+       [
+        1,
+        2,
+        "× 15"
+       ]
+      ]
+     }
+    ],
+    [
+     "So find 15 × 6. Circle the angle.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "15 × 6 = ?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 15°",
+        "b) 60°",
+        "c) 90°",
+        "d) 150°"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the chicken angle and the number of people for fish.",
+  "steps": [
+   "1 person: 360 ÷ 60 = 6°.",
+   "Chicken: 20 people. 20 × 6 = 120°.",
+   "Fish: 96°. Find how many 6s are in 96.",
+   "So 96 ÷ 6 = 16. Chicken is 120°. 16 people chose fish."
+  ],
+  "why": "Each person is 6°. People to degrees: multiply. Degrees to people: divide.",
+  "say": [
+   "1 person is 6°.",
+   "People to degrees: multiply.",
+   "Degrees to people: divide."
+  ],
+  "answer": "Chicken is 120°. Fish is 16 people.",
+  "pic": {
+   "fp": "1o2luu5",
+   "make": [
+    [
+     "Cut a paper circle into 6 equal slices. 60 people: 10 people in each slice.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "w"
+         ],
+         [
+          10,
+          "10",
+          "w"
+         ],
+         [
+          10,
+          "10",
+          "w"
+         ],
+         [
+          10,
+          "10",
+          "w"
+         ],
+         [
+          10,
+          "10",
+          "w"
+         ],
+         [
+          10,
+          "10",
+          "w"
+         ]
+        ],
+        "t": "60 people"
+       }
+      ]
+     }
+    ],
+    [
+     "6 slices make 360°. 1 slice is 360 ÷ 6 = 60°.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ]
+        ],
+        "t": "60 people"
+       }
+      ]
+     }
+    ],
+    [
+     "Chicken is 20 people. Color 2 slices. Add their degrees.",
+     {
+      "k": "pie",
+      "pies": [
+       {
+        "parts": [
+         [
+          10,
+          "60°",
+          "o"
+         ],
+         [
+          10,
+          "60°",
+          "o"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ],
+         [
+          10,
+          "60°",
+          "w"
+         ]
+        ],
+        "t": "60 people"
+       }
+      ]
+     }
+    ],
+    [
+     "Make the fish angle: 96°. 1 slice of 60° fits. 36° is left. Each 6° is 1 person.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        60,
+        "60°",
+        "o"
+       ],
+       [
+        36,
+        "36°",
+        "g"
+       ]
+      ],
+      "prot": true
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 60 people, 20 and 96°.",
+     {
+      "k": "story",
+      "nums": [
+       "60 people",
+       "20 chose chicken",
+       "fish is 96°"
+      ],
+      "q": "What is the chicken angle? How many people chose fish?"
+     }
+    ],
+    [
+     "60 people share 360°. 1 person is 360 ÷ 60 = 6°.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "People",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "All",
+        "60",
+        "360°"
+       ],
+       [
+        "1 person",
+        "1",
+        "6°"
+       ]
+      ],
+      "first": true,
+      "side": [
+       [
+        0,
+        1,
+        "÷ 60"
+       ]
+      ]
+     }
+    ],
+    [
+     "Chicken: 20 people. We know the people. Multiply 6° by 20.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "People",
+       "Degrees"
+      ],
+      "rows": [
+       [
+        "All",
+        "60",
+        "360°"
+       ],
+       [
+        "1 person",
+        "1",
+        "6°"
+       ],
+       [
+        "Chicken",
+        "20",
+        "?"
+       ]
+      ],
+      "first": true,
+      "side": [
+       [
+        0,
+        1,
+        "÷ 60"
+       ],
+       [
+        1,
+        2,
+        "× 20"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fish: 96°. We know the degrees. How many 6s are in 96? 60 is 10 sixes. Then 36 more.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "People",
+        "Degrees"
+       ],
+       "rows": [
+        [
+         "All",
+         "60",
+         "360°"
+        ],
+        [
+         "1 person",
+         "1",
+         "6°"
+        ],
+        [
+         "Chicken",
+         "20",
+         "?"
+        ],
+        [
+         "Fish",
+         "?",
+         "96°"
+        ]
+       ],
+       "first": true,
+       "hr": [
+        3
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "96°",
+         "parts": [
+          [
+           60,
+           "60° = 10 people",
+           "o"
+          ],
+          [
+           36,
+           "36° = ? people",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "So multiply for chicken and divide for fish. Write both answers.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "People",
+        "Degrees"
+       ],
+       "rows": [
+        [
+         "All",
+         "60",
+         "360°"
+        ],
+        [
+         "1 person",
+         "1",
+         "6°"
+        ],
+        [
+         "Chicken",
+         "20",
+         "?"
+        ],
+        [
+         "Fish",
+         "?",
+         "96°"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 × 6 = ?",
+        "96 ÷ 6 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Omar's pie chart is wrong.",
+  "steps": [
+   "A full pie chart is 360°.",
+   "Add 3 angles: 100 + 50 + 30 = 180.",
+   "Add the last angle, 170. Compare with 360.",
+   "So 180 + 170 = 350. It is wrong because the angles must add to 360°. 10° is missing."
+  ],
+  "why": "The sectors must fill the full turn with no gap.",
+  "say": [
+   "Add all the angles.",
+   "A full turn is 360°.",
+   "There is a gap."
+  ],
+  "answer": "The angles add to 350°. They must add to 360°.",
+  "pic": {
+   "fp": "1e96kcu",
+   "make": [
+    [
+     "Cut Omar's 4 sectors from paper. Put down 100° first.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        100,
+        "100°",
+        "o"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Put the 50° and 30° sectors next to it.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        100,
+        "100°",
+        "o"
+       ],
+       [
+        50,
+        "50°",
+        "g"
+       ],
+       [
+        30,
+        "30°",
+        "p"
+       ]
+      ],
+      "turn": 360
+     }
+    ],
+    [
+     "Put the 170° sector next. Do the sectors fill the circle? Look for a gap.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        100,
+        "100°",
+        "o"
+       ],
+       [
+        50,
+        "50°",
+        "g"
+       ],
+       [
+        30,
+        "30°",
+        "p"
+       ],
+       [
+        170,
+        "170°",
+        "y"
+       ]
+      ],
+      "turn": 360
+     }
+    ]
+   ],
+   "see": [
+    [
+     "A full pie chart is a full turn: 360°. Draw a bar for it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw Omar's first 3 angles under it: 100 + 50 + 30 = 180°.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          50,
+          "50°",
+          "g"
+         ],
+         [
+          30,
+          "30°",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "180°"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add the last angle: 170°. Look at the ends. Is there a gap?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "full turn",
+        "parts": [
+         [
+          360,
+          "360°",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "Omar",
+        "parts": [
+         [
+          100,
+          "100°",
+          "o"
+         ],
+         [
+          50,
+          "50°",
+          "g"
+         ],
+         [
+          30,
+          "30°",
+          "p"
+         ],
+         [
+          170,
+          "170°",
+          "y"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "180°"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add Omar's angles. Compare with 360°. Write why the chart is wrong.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "full turn",
+         "parts": [
+          [
+           360,
+           "360°",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "Omar",
+         "parts": [
+          [
+           100,
+           "100°",
+           "o"
+          ],
+          [
+           50,
+           "50°",
+           "g"
+          ],
+          [
+           30,
+           "30°",
+           "p"
+          ],
+          [
+           170,
+           "170°",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           2,
+           "180°"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "180 + 170 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

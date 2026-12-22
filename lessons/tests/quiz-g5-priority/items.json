@@ -3955,9 +3955,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 1/8 cups",
+       "answer": "1 1/8",
        "accept": [
-        "1 1/8 cups"
+        "1 1/8",
+        "9/8"
        ],
        "paper_answer": "1 1/8 cups",
        "answer_full": "1 1/8 cups (9/4 × 1/2 = 9/8)",
@@ -7407,9 +7408,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (5 + 6)",
        "accept": [
-        "4"
+        "4 × (5 + 6)",
+        "4 x (5 + 6)",
+        "(5 + 6) × 4",
+        "(5 + 6) x 4",
+        "4(5 + 6)"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (5 + 6)",
@@ -8961,9 +8966,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2.95",
+       "answer": "0.13",
        "accept": [
-        "2.95"
+        "0.13"
        ],
        "paper_answer": "add 0.13; 2.95",
        "answer_full": "add 0.13; 2.95",

@@ -46,7 +46,139 @@
    "is in the 7 times table.",
    "35, 70 and 84."
   ],
-  "answer": "35, 70 and 84 are in the 7 times table."
+  "answer": "35, 70 and 84 are in the 7 times table.",
+  "pic": {
+   "fp": "t1hx59",
+   "make": [
+    [
+     "Make rows of 7 cubes. 5 full rows is 35.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 7,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 5 cubes. Can you fill a row of 7?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 7,
+      "on": 5,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 15 cubes. Fill rows of 7. Is the last row full?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 7,
+      "on": 15,
+      "as": "cube"
+     }
+    ],
+    [
+     "Try the other numbers. Are all the rows full, or are cubes left over?",
+     {
+      "k": "cards",
+      "items": [
+       "70",
+       "84",
+       "43",
+       "79"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Count in 7s on the number chart. Color 7, 14, 21, 28, 35.",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 90,
+      "shade": [
+       7,
+       14,
+       21,
+       28,
+       35
+      ]
+     }
+    ],
+    [
+     "Count on in 7s. Color every number you land on.",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 90,
+      "shade": [
+       7,
+       14,
+       21,
+       28,
+       35,
+       42,
+       49,
+       56,
+       63,
+       70,
+       77,
+       84
+      ]
+     }
+    ],
+    [
+     "Find each number from the question. Look: is its square colored?",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 90,
+      "shade": [
+       7,
+       14,
+       21,
+       28,
+       35,
+       42,
+       49,
+       56,
+       63,
+       70,
+       77,
+       84
+      ],
+      "ring": [
+       35,
+       84,
+       5,
+       70,
+       15,
+       43,
+       79
+      ]
+     }
+    ],
+    [
+     "So circle the numbers that are on colored squares.",
+     {
+      "k": "cards",
+      "items": [
+       "35",
+       "84",
+       "5",
+       "70",
+       "15",
+       "43",
+       "79"
+      ],
+      "w": 7
+     }
+    ]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the numbers the rows show, and what they are multiples of.",
@@ -148,24 +280,342 @@
    "25, 40, 70 and 85."
   ],
   "answer": "25, 40, 70 and 85 are multiples of 5.",
-  "note": "The card's choice list runs together in the lesson text (122540537085). The numbers 12, 25, 40, 53, 70, 85 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (122540537085). The numbers 12, 25, 40, 53, 70, 85 are read from the guide and key.",
+  "pic": {
+   "fp": "1awqics",
+   "make": [
+    [
+     "Make 2 rows of 5 cubes. 2 rows make 10.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 5,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 12 cubes. Fill rows of 5. Is the last row full?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 5,
+      "on": 12,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 25 cubes. Fill rows of 5. Is the last row full?",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 5,
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Count in 5s on the number chart. Color each number you land on.",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 90,
+      "shade": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30,
+       35,
+       40,
+       45,
+       50,
+       55,
+       60,
+       65,
+       70,
+       75,
+       80,
+       85,
+       90
+      ]
+     }
+    ],
+    [
+     "Look at the 2 colored columns. What is the ones digit in each column?",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 90,
+      "shade": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30,
+       35,
+       40,
+       45,
+       50,
+       55,
+       60,
+       65,
+       70,
+       75,
+       80,
+       85,
+       90
+      ],
+      "ring": [
+       5,
+       10
+      ]
+     }
+    ],
+    [
+     "Find each number from the question. Look at its ones digit. Is it colored?",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 90,
+      "shade": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30,
+       35,
+       40,
+       45,
+       50,
+       55,
+       60,
+       65,
+       70,
+       75,
+       80,
+       85,
+       90
+      ],
+      "ring": [
+       12,
+       25,
+       40,
+       53,
+       70,
+       85
+      ]
+     }
+    ],
+    [
+     "So circle the numbers that are on colored squares.",
+     {
+      "k": "cards",
+      "items": [
+       "12",
+       "25",
+       "40",
+       "53",
+       "70",
+       "85"
+      ],
+      "w": 6
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: all the multiples of 15 between 100 and 160.",
   "steps": [
-   "Start from a fact: 15 × 10 = 150.",
-   "Count back in 15s: 135, 120, 105.",
-   "105 − 15 = 90. 90 is less than 100. Stop.",
-   "Count on: 150 + 15 = 165. Too big.",
-   "So the multiples are 105, 120, 135 and 150."
+   "15 × 6 = 90. 90 is less than 100. It is too small.",
+   "Add 15 each time. Stay between 100 and 160.",
+   "15 × 11 = 165. 165 is more than 160. It is too big.",
+   "So 90 + 15 = 105, 105 + 15 = 120, 120 + 15 = 135 and 135 + 15 = 150. Write 105, 120, 135, 150."
   ],
-  "why": "105, 120, 135 and 150 are 15 × 7, 8, 9 and 10. All are between 100 and 160.",
+  "why": "Multiples of 15 go up in equal steps of 15.",
   "say": [
-   "15 × 10 = 150.",
-   "I count back in 15s.",
+   "15 × 6 = 90.",
+   "I add 15 each time.",
    "105, 120, 135, 150."
   ],
-  "answer": "The multiples of 15 between 100 and 160 are 105, 120, 135 and 150."
+  "answer": "The multiples of 15 between 100 and 160 are 105, 120, 135 and 150.",
+  "pic": {
+   "fp": "tb2863",
+   "make": [
+    [
+     "Make 1 row of 15: 1 ten and 5 ones.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 15,
+      "cuts": [
+       10
+      ],
+      "as": "cube"
+     }
+    ],
+    [
+     "Make 6 rows of 15. That is 90. 90 is less than 100.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 15,
+      "cuts": [
+       10
+      ],
+      "top": "90",
+      "as": "cube"
+     }
+    ],
+    [
+     "Add 1 row of 15. How many now? Is it between 100 and 160?",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 15,
+      "cuts": [
+       10
+      ],
+      "top": "90 + 15 = ?",
+      "as": "cube"
+     }
+    ],
+    [
+     "Add 1 more row each time. Write each total. Stop when it is more than 160.",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 15,
+      "cuts": [
+       10
+      ],
+      "top": "1 more row: + 15",
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line. Color the part from 100 to 160.",
+     {
+      "k": "line",
+      "lo": 90,
+      "hi": 165,
+      "step": 5,
+      "lab": [
+       90,
+       100,
+       160
+      ],
+      "shade": [
+       [
+        100,
+        160,
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "15 × 6 = 90. Start at 90. It is too small. Jump 15.",
+     {
+      "k": "line",
+      "lo": 90,
+      "hi": 165,
+      "step": 5,
+      "lab": [
+       90,
+       160
+      ],
+      "shade": [
+       [
+        100,
+        160,
+        "y"
+       ]
+      ],
+      "ask": [
+       105
+      ],
+      "jumps": [
+       [
+        90,
+        105,
+        "+ 15"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep jumping 15. The last jump goes past the colored part. Stop.",
+     {
+      "k": "line",
+      "lo": 90,
+      "hi": 165,
+      "step": 5,
+      "lab": [
+       90
+      ],
+      "shade": [
+       [
+        100,
+        160,
+        "y"
+       ]
+      ],
+      "ask": [
+       105,
+       120,
+       135,
+       150
+      ],
+      "jumps": [
+       [
+        90,
+        105,
+        "+ 15"
+       ],
+       [
+        105,
+        120,
+        "+ 15"
+       ],
+       [
+        120,
+        135,
+        "+ 15"
+       ],
+       [
+        135,
+        150,
+        "+ 15"
+       ],
+       [
+        150,
+        165,
+        "+ 15"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the numbers where the jumps land in the colored part.",
+     {
+      "k": "eq",
+      "rows": [
+       "90 + 15 = ?",
+       "? + 15 = ?",
+       "? + 15 = ?",
+       "? + 15 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the first 5 multiples of 6.",
@@ -267,7 +717,213 @@
    "6 is not a multiple of 8."
   ],
   "answer": "6 is not a multiple of 8.",
-  "note": "The card's choice list runs together in the lesson text (856616). The numbers 8, 56, 6, 16 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (856616). The numbers 8, 56, 6, 16 are read from the guide and key.",
+  "pic": {
+   "fp": "1e5zrnj",
+   "make": [
+    [
+     "1 row is 8 cubes. Take 16 cubes. Fill rows of 8.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 8,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 56 cubes. Fill rows of 8. Is every row full?",
+     {
+      "k": "arr",
+      "r": 7,
+      "c": 8,
+      "as": "cube"
+     }
+    ],
+    [
+     "Take 6 cubes. Can you fill 1 row of 8?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "on": 6,
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Jump in 8s from 0. Every place you land is a multiple of 8.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 56,
+      "step": 2,
+      "lab": 8,
+      "jumps": [
+       [
+        0,
+        8,
+        "8"
+       ],
+       [
+        8,
+        16,
+        "8"
+       ],
+       [
+        16,
+        24,
+        "8"
+       ],
+       [
+        24,
+        32,
+        "8"
+       ],
+       [
+        32,
+        40,
+        "8"
+       ],
+       [
+        40,
+        48,
+        "8"
+       ],
+       [
+        48,
+        56,
+        "8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 8, 16 and 56. Do the jumps land on them?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 56,
+      "step": 2,
+      "lab": 8,
+      "ring": [
+       8,
+       16,
+       56
+      ],
+      "jumps": [
+       [
+        0,
+        8,
+        "8"
+       ],
+       [
+        8,
+        16,
+        "8"
+       ],
+       [
+        16,
+        24,
+        "8"
+       ],
+       [
+        24,
+        32,
+        "8"
+       ],
+       [
+        32,
+        40,
+        "8"
+       ],
+       [
+        40,
+        48,
+        "8"
+       ],
+       [
+        48,
+        56,
+        "8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 6. Is it on a landing place?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 56,
+      "step": 2,
+      "lab": 8,
+      "pts": [
+       [
+        6,
+        "6"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        8,
+        "8",
+        "b"
+       ],
+       [
+        8,
+        16,
+        "8",
+        "b"
+       ],
+       [
+        16,
+        24,
+        "8",
+        "b"
+       ],
+       [
+        24,
+        32,
+        "8",
+        "b"
+       ],
+       [
+        32,
+        40,
+        "8",
+        "b"
+       ],
+       [
+        40,
+        48,
+        "8",
+        "b"
+       ],
+       [
+        48,
+        56,
+        "8",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number that the jumps of 8 do not land on.",
+     {
+      "k": "cards",
+      "items": [
+       "8",
+       "56",
+       "6",
+       "16"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: could Reem and Jassim think of the same number?",
@@ -351,5 +1007,219 @@
    "506 − 248 = 258."
   ],
   "answer": "506 − 248 = 258."
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers.",
+  "steps": [
+   "The numbers go up by 5 each time.",
+   "The last number is 10. Add 5, then add 5 again.",
+   "So 10 + 5 = 15 and 15 + 5 = 20. Write 15, 20."
+  ],
+  "why": "Every jump is the same size: 5.",
+  "say": [
+   "I count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next 2 numbers are 15, 20.",
+  "pic": {
+   "fp": "i6ktf8",
+   "see": [
+    [
+     "Start at 0. Jump 5 each time: 5, 10.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 25,
+      "step": 5,
+      "lab": [
+       0,
+       5,
+       10
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "+ 5"
+       ],
+       [
+        5,
+        10,
+        "+ 5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 5 more, two times. Where do the jumps land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 25,
+      "step": 5,
+      "lab": [
+       0,
+       5,
+       10
+      ],
+      "ask": [
+       15,
+       20
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "+ 5"
+       ],
+       [
+        5,
+        10,
+        "+ 5"
+       ],
+       [
+        10,
+        15,
+        "+ 5"
+       ],
+       [
+        15,
+        20,
+        "+ 5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add 5 to 10. Then add 5 again. Write the 2 numbers.",
+     {
+      "k": "eq",
+      "rows": [
+       "0, 5, 10, ?, ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is 30 in the 5 times table?",
+  "steps": [
+   "Count in 5s: 5, 10, 15, 20, 25, 30.",
+   "6 jumps of 5 land on 30.",
+   "So 5 × 6 = 30. Circle Yes."
+  ],
+  "why": "30 is 6 full groups of 5. Nothing is left over.",
+  "say": [
+   "I count in 5s.",
+   "5 × 6 = 30.",
+   "30 is in the 5s."
+  ],
+  "answer": "Yes, 30 is in the 5 times table.",
+  "pic": {
+   "fp": "6du3cd",
+   "see": [
+    [
+     "Count in 5s from 0. Jump to 20.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 5,
+      "lab": [
+       0,
+       5,
+       10,
+       15,
+       20,
+       30
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "5"
+       ],
+       [
+        5,
+        10,
+        "5"
+       ],
+       [
+        10,
+        15,
+        "5"
+       ],
+       [
+        15,
+        20,
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep going in 5s. Do you land on 30, or do you jump over it?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 5,
+      "lab": [
+       0,
+       5,
+       10,
+       15,
+       20,
+       25,
+       30
+      ],
+      "ring": [
+       30
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "5"
+       ],
+       [
+        5,
+        10,
+        "5"
+       ],
+       [
+        10,
+        15,
+        "5"
+       ],
+       [
+        15,
+        20,
+        "5"
+       ],
+       [
+        20,
+        25,
+        "5"
+       ],
+       [
+        25,
+        30,
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at 30 dots in rows of 5. Is any row not full? Circle Yes or No.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 5
+     }
+    ]
+   ]
+  }
  }
 }

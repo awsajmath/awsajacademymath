@@ -65,6 +65,10 @@
   const text = L => L.map(x => x.t === 'n' ? fmt(x.v) : x.v).join(' ').replace(/([([{]) /g, '$1').replace(/ ([)\]}])/g, '$1');
 
   const W = 680;
+  // one move of the Show me on the shared motion kit (tk/motion.js): it waits, then plays
+  const seqOf = svg => { const M = window.AwsajMotion; if (!svg || !M || !Element.prototype.animate) return null; const q = M.seq(svg); let n = 0;
+    return { go: (el, kf, delay, dur, ease) => { if (!el) return; n++; const T = delay + dur, e = ease || 'cubic-bezier(.3,.7,.25,1)'; q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: e }, k, { offset: (delay + dur * (k.offset != null ? k.offset : i / (kf.length - 1))) / T }))), { ms: T, with: true }); }, play: () => n ? q.play() : null }; };
+  const FADE = [{ opacity: 0 }, { opacity: 1 }];
   const def = {
     key: 'expression', title: 'Expression steps', icon: '🧮', place: 'tab', kit: 'Number', headH: 0, winId: 'p-expr', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 900),
@@ -81,19 +85,29 @@
     },
     shows(ctx) { const s = ctx.s, out = [s.expr]; if (!s.sol) return out; s.sol.did.slice(0, s.all ? s.sol.did.length : s.k).forEach(d => out.push(fmt(d.v))); return out; },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) {
+    demo(ctx, P) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0 || !s0.sol) return null;
+      if (/^draw (?:brackets|parentheses)/i.test(String((P && P.text) || '').trim())) return null;      // the brackets are the answer: this line has none yet
       const D = s0.sol.did, ans = D.length ? D[D.length - 1].v : s0.sol.lines[0][0].v, hasBr = s0.T.some(x => x.t === '('), mixed = D.some(d => !d.inBr && (d.op === '×' || d.op === '÷')) && D.some(d => d.op === '+' || d.op === '−');
       const addLeft = i => s0.sol.lines[i].some(x => x.t === 'o' && (x.v === '+' || x.v === '−'));
       const lead = (d, i) => d.inBr ? 'Brackets first' : (d.op === '×' || d.op === '÷') && addLeft(i) ? (d.op === '×' ? 'Multiply before you add or subtract' : 'Divide before you add or subtract') : d.op === '+' ? 'Now add' : d.op === '−' ? 'Now subtract' : d.op === '×' ? 'Now multiply' : 'Now divide';
-      const steps = [{ say: hasBr ? 'Look for brackets. Do the inside ones first.' : mixed ? 'No brackets. Multiply and divide first, left to right.' : 'Work left to right.', run: S => { S.lit = 0; } }];
+      const steps = [{ say: hasBr ? 'Look for brackets. Do the inside ones first.' : mixed ? 'No brackets. Multiply and divide first, left to right.' : 'Work left to right.', run: S => { S.lit = 0; }, anim: c => def.line(c, 0) }];
       D.forEach((d, i) => {
         const last = i === D.length - 1, eqs = `${fmt(d.a)} ${d.op} ${fmt(d.b)} = ${last ? SP('a', fmt(d.v)) : SP('o', fmt(d.v))}`;
         const why = hasBr ? 'We work from the inside brackets out.' : mixed ? 'We multiply and divide before we add and subtract.' : 'The same kind of step goes left to right.';
         const echo = (hasBr ? 'Brackets first. Then the rest. ' : mixed ? 'Multiply first. Then add or subtract. ' : 'Left to right. ') + `The answer is ${B(fmt(ans))}.`;
-        steps.push({ say: `${lead(d, i)}: ${eqs}.` + (last ? TK.EQ.end(why, echo) : ''), run: S => { S.k = i + 1; S.lit = i + 1 < D.length ? i + 1 : -1; } });
+        steps.push({ say: `${lead(d, i)}: ${eqs}.` + (last ? TK.EQ.end(why, echo) : ''), run: S => { S.k = i + 1; S.lit = i + 1 < D.length ? i + 1 : -1; }, anim: c => def.line(c, i + 1) });
       });
       return { eq: dn => `<span class="eq-op">${esc(s0.expr)} =</span>${TK.EQ.a(fmt(ans), dn)}`, steps, hint: 'Tap the sign of the step to do first.', hidden: true };
+    },
+    // Show me: the 2 numbers of this step slide down and become 1 number; the rest of the line comes down with them
+    line(ctx, r) {
+      const svg = ctx.svg(), mq = seqOf(svg), L = svg && svg.querySelector(`[data-ln="${r}"]`); if (!mq || !L) return null;
+      const h = +L.dataset.h || 60, old = [...L.children].filter(e => !e.dataset.fr), fr = [...L.children].filter(e => e.dataset.fr);
+      if (!r) { old.forEach((e, k) => mq.go(e, FADE, k * 90, 300)); return mq.play(); }
+      old.forEach(e => mq.go(e, [{ opacity: 0, transform: `translate(0px,${-h}px)` }, { opacity: 1, transform: 'none' }], 0, 800));
+      fr.forEach(e => mq.go(e, [{ opacity: 0, transform: 'translate(0px,-16px)' }, { opacity: 1, transform: 'none' }], old.length ? 900 : 100, 500));
+      return mq.play();
     },
     draw(ctx) {
       const s = ctx.s;
@@ -110,17 +124,19 @@
         const tot = parts.reduce((a, p, i) => a + wOf(p) + (i < parts.length - 1 ? gapAfter(i) * fs : 0), 0);
         let x = (W - tot) / 2; const y = 30 + r * lh + fs;
         const D = s.sol.did[r], hl = cur && D && (s.lit === r || ctx.mode !== 'show') ? [D.k - 1, D.k + 1] : null;
+        g += `<g data-ln="${r}" data-h="${lh}">`;
         parts.forEach((p, i) => {
           const w = wOf(p), inHl = hl && i >= hl[0] && i <= hl[1];
           if (inHl && i === hl[0]) { const ww = parts.slice(hl[0], hl[1] + 1).reduce((a, q, j) => a + wOf(q) + (j < 2 ? gapAfter(hl[0] + j) * fs : 0), 0); g += `<rect x="${x - 8}" y="${y - fs * 0.92}" width="${ww + 16}" height="${fs * 1.22}" rx="12" fill="${C_Y}" stroke="${C_YB}" stroke-width="3"/>`; }
           const fresh = p.x.fresh && r > 0, LAYER = { '(': '#2f6fd1', ')': '#2f6fd1', '[': '#2e8b3a', ']': '#2e8b3a', '{': '#8e44ad', '}': '#8e44ad' };
           const fill = done && line.length === 1 ? BLUE : s.layers && LAYER[p.s] ? LAYER[p.s] : old ? GREY : fresh ? C_OB : INK;
-          if (fresh && !done) g += `<rect x="${x - 6}" y="${y - fs * 0.92}" width="${w + 12}" height="${fs * 1.22}" rx="10" fill="${C_O}" opacity="${old ? 0.4 : 1}"/>`;
-          if (done && line.length === 1) g += `<rect x="${x - 10}" y="${y - fs * 0.95}" width="${w + 20}" height="${fs * 1.3}" rx="12" fill="#fff" stroke="${BLUE}" stroke-width="4"/>`;
-          g += `<text ${p.x.t === 'o' && cur ? `data-op="${i}" ` : ''}x="${x + w / 2}" y="${y}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${s.bad === i && cur ? '#c0392b' : fill}" font-family="Lexend, Andika, sans-serif">${esc(p.s)}</text>`;
+          if (fresh && !done) g += `<rect data-fr="1" x="${x - 6}" y="${y - fs * 0.92}" width="${w + 12}" height="${fs * 1.22}" rx="10" fill="${C_O}" opacity="${old ? 0.4 : 1}"/>`;
+          if (done && line.length === 1) g += `<rect data-fr="1" x="${x - 10}" y="${y - fs * 0.95}" width="${w + 20}" height="${fs * 1.3}" rx="12" fill="#fff" stroke="${BLUE}" stroke-width="4"/>`;
+          g += `<text ${fresh || (done && line.length === 1) ? 'data-fr="1" ' : ''}${p.x.t === 'o' && cur ? `data-op="${i}" ` : ''}x="${x + w / 2}" y="${y}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${s.bad === i && cur ? '#c0392b' : fill}" font-family="Lexend, Andika, sans-serif">${esc(p.s)}</text>`;
           if (p.x.t === 'o' && cur && ctx.mode !== 'show') g += `<rect data-op="${i}" class="w2-hit" x="${x - fs * 0.35}" y="${y - fs}" width="${w + fs * 0.7}" height="${fs * 1.4}" fill="transparent"/>`;
           x += w + (i < parts.length - 1 ? gapAfter(i) * fs : 0);
         });
+        g += '</g>';
         if (r > 0) g += `<text x="20" y="${y}" font-size="${fs * 0.8}" font-weight="800" fill="${old ? GREY : INK}">=</text>`;
       }
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Expression steps: ${esc(s.expr)}">${g}</svg>`;

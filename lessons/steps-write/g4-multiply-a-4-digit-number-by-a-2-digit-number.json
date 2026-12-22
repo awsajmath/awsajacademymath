@@ -251,5 +251,1451 @@
    "The denominator stays 8."
   ],
   "answer": "5/8"
+ },
+ "exit-1": {
+  "goal": "We find: the mistake in Dana's tens line.",
+  "steps": [
+   "The 3 in 34 is 3 tens. It is worth 30.",
+   "Dana's line: 3,152 × 3 = 9,456. That is only 3 groups.",
+   "The tens line needs 30 groups. That is 10 times as many.",
+   "So circle a): the 0 placeholder is missing. It should be × 30."
+  ],
+  "why": "The 3 is in the tens place. It means 30 groups, not 3 groups.",
+  "say": [
+   "The 3 is 3 tens.",
+   "3 tens is 30.",
+   "The tens line is times 30."
+  ],
+  "answer": "a) The 0 placeholder is missing: it should be × 30.",
+  "pic": {
+   "fp": "uv2ina",
+   "make": [
+    [
+     "Take counters for 34. Look at the 3. It is 3 tens.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Dana's line is 3,152 × 3. Put out 3 cards of 3,152.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "txt",
+      "t": "3,152"
+     }
+    ],
+    [
+     "The 3 tens are 30. The tens line needs 30 cards of 3,152.",
+     {
+      "k": "grp",
+      "n": 30,
+      "as": "txt",
+      "t": "3,152"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 34 in a chart. The 3 is in the tens place.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "rows": [
+       "34"
+      ],
+      "hl": [
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "T"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle for 3,152 × 34. The big part is the tens line.",
+     {
+      "k": "area",
+      "w": [
+       3152
+      ],
+      "h": [
+       30,
+       4
+      ],
+      "cells": [
+       [
+        "tens line"
+       ],
+       [
+        "ones line"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Dana's line: 3,152 × 3 = 9,456. Estimate the big part: 3,000 × 30 = 90,000.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100000,
+      "step": 10000,
+      "lab": 50000,
+      "pts": [
+       [
+        9456,
+        "Dana: 9,456",
+        "r"
+       ],
+       [
+        90000,
+        "estimate",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Compare the 2 numbers. How many times as big should the tens line be?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        9456,
+        90000,
+        "about × 10"
+       ]
+      ],
+      "pts": [
+       [
+        9456,
+        null,
+        "r"
+       ],
+       [
+        90000,
+        null,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the choice that says what is wrong in Dana's line.",
+     {
+      "k": "cards",
+      "items": [
+       "a) The 0 placeholder is missing: it is × 30.",
+       "b) Dana added.",
+       "c) There is no mistake."
+      ],
+      "w": 1
+     }
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 2,313 × 30.",
+  "steps": [
+   "30 is 3 × 10.",
+   "2,313 × 3 = 6,939.",
+   "6,939 × 10: every digit moves 1 place left.",
+   "So the answer is 69,390."
+  ],
+  "why": "30 groups is 10 times as many as 3 groups.",
+  "say": [
+   "First times 3.",
+   "Then times 10.",
+   "Every digit moves 1 place left."
+  ],
+  "answer": "2,313 × 30 = 69,390.",
+  "pic": {
+   "fp": "zkq9qj",
+   "see": [
+    [
+     "30 is 3 × 10. First draw 2,313 three times. Count each column: 6,939.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 3,
+        "T": 1,
+        "O": 3
+       },
+       {
+        "Th": 2,
+        "H": 3,
+        "T": 1,
+        "O": 3
+       },
+       {
+        "Th": 2,
+        "H": 3,
+        "T": 1,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Now multiply 6,939 by 10. Every digit moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "6,939",
+       "?????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the new number. Fill the empty ones place.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "6,939",
+        "?????"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,313 × 30 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: an estimate for 2,313 × 32.",
+  "steps": [
+   "2,313 is about 2,000. 32 is about 30.",
+   "2,000 × 3 = 6,000.",
+   "30 is 3 × 10. Now multiply 6,000 by 10.",
+   "So 6,000 × 10 = 60,000. The estimate is 60,000."
+  ],
+  "why": "An estimate uses round numbers near the real numbers.",
+  "say": [
+   "2,313 is about 2,000.",
+   "32 is about 30.",
+   "2 thousands times 3 tens."
+  ],
+  "answer": "2,000 × 30 = 60,000.",
+  "pic": {
+   "fp": "u61xnh",
+   "see": [
+    [
+     "Find 2,313 and 32 on number lines. They are near 2,000 and 30.",
+     [
+      {
+       "k": "line",
+       "lo": 2000,
+       "hi": 3000,
+       "step": 100,
+       "lab": 500,
+       "pts": [
+        [
+         2313,
+         "2,313"
+        ]
+       ],
+       "half": 2500
+      },
+      {
+       "k": "line",
+       "lo": 30,
+       "hi": 40,
+       "step": 1,
+       "pts": [
+        [
+         32,
+         "32"
+        ]
+       ],
+       "half": 35
+      }
+     ]
+    ],
+    [
+     "Work out 2,000 × 3 first. 3 groups of 2 thousands make 6 thousands.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 2
+       },
+       {
+        "Th": 2
+       },
+       {
+        "Th": 2
+       }
+      ]
+     }
+    ],
+    [
+     "So move the 6 one place left for × 10. Write 2,000 × 30.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "6,000",
+       "?????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Jaber's tens line right?",
+  "steps": [
+   "The 4 in 42 is 4 tens. It is worth 40.",
+   "Jaber multiplied by 4: 2,541 × 4 = 10,164.",
+   "The tens line is 10 times as big. Multiply 10,164 by 10.",
+   "So 2,541 × 40 = 101,640. Circle False."
+  ],
+  "why": "The 4 is in the tens place. The tens line is 40 groups, not 4 groups.",
+  "say": [
+   "The 4 is worth 40.",
+   "First times 4, then times 10.",
+   "Write 0 in the ones place."
+  ],
+  "answer": "False. The 4 is 4 tens: 2,541 × 40 = 101,640.",
+  "pic": {
+   "fp": "19c1ky8",
+   "make": [
+    [
+     "Take counters for 2,541. Make 4 groups.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 5,
+        "T": 4,
+        "O": 1
+       },
+       {
+        "Th": 2,
+        "H": 5,
+        "T": 4,
+        "O": 1
+       },
+       {
+        "Th": 2,
+        "H": 5,
+        "T": 4,
+        "O": 1
+       },
+       {
+        "Th": 2,
+        "H": 5,
+        "T": 4,
+        "O": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Put them together and exchange each 10 counters. 4 groups make 10,164.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1,
+        "H": 1,
+        "T": 6,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "42 has 4 tens. That is 40 groups. Move every counter 1 column left.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1,
+        "H": 1,
+        "T": 6,
+        "O": 4
+       },
+       {
+        "HTh": 1,
+        "Th": 1,
+        "H": 6,
+        "T": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 4 in 42. It is in the tens place, worth 40.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "rows": [
+       "42"
+      ],
+      "hl": [
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "T"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle for 2,541 × 42. The tens line is the big part.",
+     {
+      "k": "area",
+      "w": [
+       2541
+      ],
+      "h": [
+       40,
+       2
+      ],
+      "cells": [
+       [
+        "2,541 × 40"
+       ],
+       [
+        "2,541 × 2"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Estimate the big part: 2,500 × 40 = 100,000. Mark Jaber's 10,164.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 120000,
+      "step": 10000,
+      "lab": 20000,
+      "pts": [
+       [
+        10164,
+        "Jaber: 10,164",
+        "r"
+       ],
+       [
+        100000,
+        "estimate",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "10,164 is only 4 groups. For 40 groups, every digit moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "10,164",
+       "??????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then write 2,541 × 40.",
+     [
+      {
+       "k": "pv",
+       "cols": "HTh TTh Th H T O",
+       "rows": [
+        "10,164",
+        "??????"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,541 × 40 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the closest estimate for 4,958 × 26.",
+  "steps": [
+   "4,958 is about 5,000.",
+   "26 is about 30.",
+   "Multiply the round numbers: 5,000 × 30.",
+   "So 5,000 × 30 = 150,000. Circle b) 150,000."
+  ],
+  "why": "An estimate uses round numbers near the real numbers. 5 thousands × 3 tens is 15 ten thousands.",
+  "say": [
+   "4,958 is about 5,000.",
+   "26 is about 30.",
+   "5,000 times 30 is 150,000."
+  ],
+  "answer": "b) 150,000, because 5,000 × 30 = 150,000.",
+  "pic": {
+   "fp": "191b3lz",
+   "make": [
+    [
+     "Make a floor number line from 4,000 to 5,000. Stand on 4,958. Which thousand is nearer?",
+     {
+      "k": "line",
+      "lo": 4000,
+      "hi": 5000,
+      "step": 100,
+      "lab": 500,
+      "pts": [
+       [
+        4958,
+        "4,958"
+       ]
+      ],
+      "half": 4500
+     }
+    ],
+    [
+     "Make a line from 20 to 30. Stand on 26. Which ten is nearer?",
+     {
+      "k": "line",
+      "lo": 20,
+      "hi": 30,
+      "step": 1,
+      "pts": [
+       [
+        26,
+        "26"
+       ]
+      ],
+      "half": 25
+     }
+    ],
+    [
+     "Use 5,000 and 30. Make 3 groups of 5 thousands. 30 groups is 10 times as many.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 5
+       },
+       {
+        "Th": 5
+       },
+       {
+        "Th": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Round each number. 4,958 is about 5,000. 26 is about 30.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "4,958",
+        "about 5,000"
+       ],
+       [
+        "26",
+        "about 30"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle for the estimate. Cut the 30 into 3 tens.",
+     {
+      "k": "area",
+      "w": [
+       5000
+      ],
+      "h": [
+       10,
+       10,
+       10
+      ]
+     }
+    ],
+    [
+     "Work out each part: 5,000 × 10 = 50,000.",
+     {
+      "+": 1,
+      "cells": [
+       [
+        "50,000"
+       ],
+       [
+        "50,000"
+       ],
+       [
+        "50,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 3 parts. Circle the choice that is closest.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "50,000 + 50,000 + 50,000 = ?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 10,000",
+        "b) 150,000",
+        "c) 1,000,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 1,423 × 20.",
+  "steps": [
+   "20 is 2 × 10.",
+   "1,423 × 2 = 2,846.",
+   "2,846 × 10: every digit moves 1 place left. Write 0 in the ones place.",
+   "So the answer is 28,460."
+  ],
+  "why": "20 groups is 10 times as many as 2 groups.",
+  "say": [
+   "First times 2.",
+   "Then times 10.",
+   "Write 0 in the ones place."
+  ],
+  "answer": "1,423 × 20 = 28,460.",
+  "pic": {
+   "fp": "16xo1zy",
+   "make": [
+    [
+     "Take counters for 1,423. Make 2 groups.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 4,
+        "T": 2,
+        "O": 3
+       },
+       {
+        "Th": 1,
+        "H": 4,
+        "T": 2,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 groups together. Count: 2,846.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 8,
+        "T": 4,
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "20 groups is 10 times as many. Move every counter 1 column left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 8,
+        "T": 4,
+        "O": 6
+       },
+       {
+        "TTh": 2,
+        "Th": 8,
+        "H": 4,
+        "T": 6
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "20 is 2 × 10. Multiply in 2 steps: first × 2, then × 10.",
+     {
+      "k": "mach",
+      "in": "1,423",
+      "ops": [
+       "× 2",
+       "× 10"
+      ],
+      "out": "?"
+     }
+    ],
+    [
+     "First step: 1,423 × 2 = 2,846.",
+     {
+      "+": 1,
+      "mid": [
+       "2,846"
+      ]
+     }
+    ],
+    [
+     "Next step: × 10. Every digit moves 1 place left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "2,846",
+       "?????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the new number. Remember the 0 in the ones place.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "2,846",
+        "?????"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,423 × 20 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: all the products greater than 100,000.",
+  "steps": [
+   "a) 4,000 × 30 = 120,000. Yes.",
+   "b) 2,500 × 20 = 50,000. No.",
+   "c) 5,100 × 21 = 107,100. Yes.",
+   "d) 3,000 × 25 = 75,000. No.",
+   "So circle a) and c)."
+  ],
+  "why": "Work out each product. Then compare it with 100,000.",
+  "say": [
+   "Work out each product.",
+   "Compare with 100,000.",
+   "2 products are greater."
+  ],
+  "answer": "a) 120,000 and c) 107,100 are greater than 100,000.",
+  "pic": {
+   "fp": "r0w4sm",
+   "make": [
+    [
+     "Take 10 ten thousands counters. This row is 100,000.",
+     {
+      "k": "pv",
+      "cols": "TTh Th",
+      "cnt": [
+       {
+        "TTh": 10
+       }
+      ]
+     }
+    ],
+    [
+     "a) 4 thousands × 3 tens is 12 ten thousands. Put 12 counters under. Is it more?",
+     {
+      "k": "pv",
+      "cols": "TTh Th",
+      "cnt": [
+       {
+        "TTh": 10
+       },
+       {
+        "TTh": 12
+       }
+      ]
+     }
+    ],
+    [
+     "b) is 5 ten thousands. d) is 7 ten thousands and 5 thousands. Compare each row with 100,000.",
+     {
+      "k": "pv",
+      "cols": "TTh Th",
+      "cnt": [
+       {
+        "TTh": 10
+       },
+       {
+        "TTh": 5
+       },
+       {
+        "TTh": 7,
+        "Th": 5
+       }
+      ]
+     }
+    ],
+    [
+     "c) 5,100 × 20 is already 102,000. Put 10 ten thousands and 2 thousands under. Compare.",
+     {
+      "k": "pv",
+      "cols": "TTh Th",
+      "cnt": [
+       {
+        "TTh": 10
+       },
+       {
+        "TTh": 10,
+        "Th": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 40,000 to 130,000. Ring 100,000. Mark a) 4,000 × 30 = 120,000.",
+     {
+      "k": "line",
+      "lo": 40000,
+      "hi": 130000,
+      "step": 10000,
+      "lab": [
+       50000,
+       100000
+      ],
+      "ring": [
+       100000
+      ],
+      "pts": [
+       [
+        120000,
+        "a) 120,000",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "b) 2,500 × 20 = 50,000. Mark it. Which side of 100,000 is it on?",
+     {
+      "k": "line",
+      "lo": 40000,
+      "hi": 130000,
+      "step": 10000,
+      "lab": [
+       50000,
+       100000
+      ],
+      "ring": [
+       100000
+      ],
+      "pts": [
+       [
+        120000,
+        "a) 120,000",
+        "o"
+       ],
+       [
+        50000,
+        "b) 50,000",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "c) For 5,100 × 21, add 20 groups and 1 group: 102,000 + 5,100 = 107,100.",
+     {
+      "k": "line",
+      "lo": 40000,
+      "hi": 130000,
+      "step": 10000,
+      "lab": [
+       50000,
+       100000
+      ],
+      "ring": [
+       100000
+      ],
+      "pts": [
+       [
+        120000,
+        "a) 120,000",
+        "o"
+       ],
+       [
+        50000,
+        "b) 50,000",
+        "p"
+       ],
+       [
+        107100,
+        "c) 107,100",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "d) 3,000 × 25 = 75,000. Mark it.",
+     {
+      "k": "line",
+      "lo": 40000,
+      "hi": 130000,
+      "step": 10000,
+      "lab": [
+       50000,
+       100000
+      ],
+      "ring": [
+       100000
+      ],
+      "pts": [
+       [
+        120000,
+        "a) 120,000",
+        "o"
+       ],
+       [
+        50000,
+        "b) 50,000",
+        "p"
+       ],
+       [
+        107100,
+        "c) 107,100",
+        "g"
+       ],
+       [
+        75000,
+        "d) 75,000",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle all the products to the right of 100,000.",
+     [
+      {
+       "k": "line",
+       "lo": 40000,
+       "hi": 130000,
+       "step": 10000,
+       "lab": [
+        50000,
+        100000
+       ],
+       "ring": [
+        100000
+       ],
+       "pts": [
+        [
+         120000,
+         "a) 120,000",
+         "o"
+        ],
+        [
+         50000,
+         "b) 50,000",
+         "p"
+        ],
+        [
+         107100,
+         "c) 107,100",
+         "g"
+        ],
+        [
+         75000,
+         "d) 75,000",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 4,000 × 30",
+        "b) 2,500 × 20",
+        "c) 5,100 × 21",
+        "d) 3,000 × 25"
+       ],
+       "w": 2
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: which plane flies farther, and how much farther.",
+  "steps": [
+   "Plane A: 2,345 × 14 = 32,830.",
+   "Plane B: 1,860 × 16 = 29,760.",
+   "32,830 is greater than 29,760. Subtract to find the gap.",
+   "So 32,830 − 29,760 = 3,070. Plane A flies 3,070 km farther."
+  ],
+  "why": "Find the whole distance for each plane first. Then subtract to find the gap.",
+  "say": [
+   "Multiply for each plane.",
+   "Compare the 2 distances.",
+   "Subtract to find the gap."
+  ],
+  "answer": "Plane A flies 3,070 km farther: 32,830 km and 29,760 km.",
+  "pic": {
+   "fp": "1y7v644",
+   "make": [
+    [
+     "Take 14 cards. Write 2,345 on each. Each card is 1 day for Plane A.",
+     {
+      "k": "grp",
+      "n": 14,
+      "as": "txt",
+      "t": "2,345"
+     }
+    ],
+    [
+     "Take 16 cards. Write 1,860 on each. Each card is 1 day for Plane B.",
+     {
+      "k": "grp",
+      "n": 16,
+      "as": "txt",
+      "t": "1,860"
+     }
+    ],
+    [
+     "Put 10 days of each plane in a pile. Compare the piles. Count the days left over.",
+     {
+      "k": "tab",
+      "head": [
+       "Plane",
+       "10 days",
+       "more days"
+      ],
+      "rows": [
+       [
+        "A",
+        "23,450 km",
+        "4 × 2,345"
+       ],
+       [
+        "B",
+        "18,600 km",
+        "6 × 1,860"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2,345 km, 14 days, 1,860 km and 16 days.",
+     {
+      "k": "story",
+      "nums": [
+       "2,345 km",
+       "14 days",
+       "1,860 km",
+       "16 days"
+      ],
+      "q": "Which plane flies farther, and how much farther?"
+     }
+    ],
+    [
+     "Plane A: cut 14 into 10 and 4. Add the parts: 23,450 + 9,380 = 32,830.",
+     {
+      "k": "area",
+      "w": [
+       2345
+      ],
+      "h": [
+       10,
+       4
+      ],
+      "cells": [
+       [
+        "23,450"
+       ],
+       [
+        "9,380"
+       ]
+      ]
+     }
+    ],
+    [
+     "Plane B: cut 16 into 10 and 6. Add the parts: 18,600 + 11,160 = 29,760.",
+     {
+      "k": "area",
+      "w": [
+       1860
+      ],
+      "h": [
+       10,
+       6
+      ],
+      "cells": [
+       [
+        "18,600"
+       ],
+       [
+        "11,160"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a bar for each plane. Look at the gap at the end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Plane A",
+        "parts": [
+         [
+          32830,
+          "32,830",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Plane B",
+        "parts": [
+         [
+          29760,
+          "29,760",
+          "g"
+         ],
+         [
+          3070,
+          "",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write which plane flies farther. Subtract to find the gap.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Plane A",
+         "parts": [
+          [
+           32830,
+           "32,830",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "Plane B",
+         "parts": [
+          [
+           29760,
+           "29,760",
+           "g"
+          ],
+          [
+           3070,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32,830 − 29,760 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Khadija's tens line right?",
+  "steps": [
+   "The 2 in 24 is 2 tens. It is worth 20.",
+   "Khadija multiplied by 2: 5,402 × 2 = 10,804.",
+   "The tens line is 10 times as big. Multiply 10,804 by 10.",
+   "So 5,402 × 20 = 108,040. Circle False."
+  ],
+  "why": "The 2 is in the tens place. The tens line is 20 groups, not 2 groups.",
+  "say": [
+   "The 2 is worth 20.",
+   "First times 2, then times 10.",
+   "Write 0 in the ones place."
+  ],
+  "answer": "False. Khadija forgot the 0 placeholder: 5,402 × 20 = 108,040.",
+  "pic": {
+   "fp": "yckgws",
+   "make": [
+    [
+     "Take counters for 5,402. Make 2 groups.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 4,
+        "O": 2
+       },
+       {
+        "Th": 5,
+        "H": 4,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange 10 thousands for 1 ten thousand. 2 groups make 10,804.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1,
+        "H": 8,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "24 has 2 tens. That is 20 groups. Move every counter 1 column left.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1,
+        "H": 8,
+        "O": 4
+       },
+       {
+        "HTh": 1,
+        "Th": 8,
+        "T": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 in 24. It is in the tens place, worth 20.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "rows": [
+       "24"
+      ],
+      "hl": [
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "T"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a rectangle for 5,402 × 24. The tens line is 20 groups of 5,402.",
+     {
+      "k": "area",
+      "w": [
+       5402
+      ],
+      "h": [
+       10,
+       10,
+       4
+      ],
+      "cells": [
+       [
+        "10 groups"
+       ],
+       [
+        "10 groups"
+       ],
+       [
+        "4 groups"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Khadija wrote 10,804. One 10 groups part is already 54,020. Compare.",
+     {
+      "k": "area",
+      "w": [
+       5402
+      ],
+      "h": [
+       10,
+       10,
+       4
+      ],
+      "cells": [
+       [
+        "54,020"
+       ],
+       [
+        "54,020"
+       ],
+       [
+        ""
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then add the 2 tens parts to find 5,402 × 20.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       [
+        "10 groups",
+        "54,020"
+       ],
+       [
+        "10 groups",
+        "54,020"
+       ],
+       [
+        "20 groups",
+        "??????"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

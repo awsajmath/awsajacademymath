@@ -233,5 +233,215 @@
    "732 − 458 = 274."
   ],
   "answer": "732 − 458 = 274."
+ },
+ "pre-0": {
+  "goal": "We find: the unit fractions.",
+  "steps": [
+   "A unit fraction has 1 on top.",
+   "1/4 has 1 on top. Unit.",
+   "3/4 has 3 on top. Not a unit fraction.",
+   "1/7 has 1 on top. Unit.",
+   "2/5 has 2 on top. Not a unit fraction.",
+   "So circle 1/4 and 1/7."
+  ],
+  "why": "A unit fraction is 1 equal part of the whole.",
+  "say": [
+   "Look at the top number.",
+   "1 on top: unit fraction.",
+   "1/4 and 1/7 are unit fractions."
+  ],
+  "answer": "1/4 and 1/7 are the unit fractions.",
+  "pic": {
+   "fp": "50dnxr",
+   "see": [
+    [
+     "The top number tells how many parts are colored. Draw 1/4 and 3/4.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4"
+       ],
+       [
+        3,
+        4,
+        "3/4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 1/7 and 2/5. Count the colored parts in each bar.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        4,
+        "1/4"
+       ],
+       [
+        3,
+        4,
+        "3/4"
+       ],
+       [
+        1,
+        7,
+        "1/7"
+       ],
+       [
+        2,
+        5,
+        "2/5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fractions with only 1 part colored.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many eggs are in 5 boxes.",
+  "steps": [
+   "Each box holds 6 eggs.",
+   "5 boxes are 5 groups of 6.",
+   "So 5 × 6 = 30. There are 30 eggs."
+  ],
+  "why": "Equal groups are found by multiplying.",
+  "say": [
+   "5 groups of 6.",
+   "5 × 6 = 30.",
+   "30 eggs."
+  ],
+  "answer": "There are 30 eggs in 5 boxes.",
+  "pic": {
+   "fp": "1bk9nio",
+   "see": [
+    [
+     "Read the story two times. Circle 6 eggs and 5 boxes.",
+     {
+      "k": "story",
+      "nums": [
+       "6 eggs",
+       "5 boxes"
+      ],
+      "q": "How many eggs are in 5 boxes?"
+     }
+    ],
+    [
+     "Draw 5 boxes with 6 eggs in each. This is 5 groups of 6.",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 6
+     }
+    ],
+    [
+     "So count in 6s, one jump for each box. Write the number of eggs.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 6,
+      "ask": [
+       30
+      ],
+      "jumps": [
+       [
+        0,
+        6,
+        "6"
+       ],
+       [
+        6,
+        12,
+        "6"
+       ],
+       [
+        12,
+        18,
+        "6"
+       ],
+       [
+        18,
+        24,
+        "6"
+       ],
+       [
+        24,
+        30,
+        "6"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We decide: which is bigger, 1 third or 1 fifth?",
+  "steps": [
+   "Both fractions have 1 part.",
+   "1 whole cut into 3 parts makes bigger parts than 1 whole cut into 5.",
+   "So 1 third is bigger. Circle 1 third."
+  ],
+  "why": "Fewer equal parts means bigger parts.",
+  "say": [
+   "Fewer parts, bigger parts.",
+   "1 third is bigger than 1 fifth."
+  ],
+  "answer": "1 third is bigger than 1 fifth.",
+  "pic": {
+   "fp": "12yo5jc",
+   "see": [
+    [
+     "Draw a bar. Cut it into 3 equal parts. Color 1 part: 1 third.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        3,
+        "1/3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a bar of the same length. Cut it into 5 equal parts. Color 1 part: 1 fifth.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        3,
+        "1/3"
+       ],
+       [
+        1,
+        5,
+        "1/5",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fraction with the longer colored part.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  }
 }

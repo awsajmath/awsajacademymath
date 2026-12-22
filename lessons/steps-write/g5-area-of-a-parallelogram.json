@@ -108,5 +108,922 @@
    "The denominator stays 3."
   ],
   "answer": "2 thirds × 6 is 12/3 = 4."
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 6 × ? = 24.",
+  "steps": [
+   "6 times a number makes 24.",
+   "Count in 6s to 24: 6, 12, 18, 24.",
+   "So 24 ÷ 6 = 4. The missing number is 4."
+  ],
+  "why": "Division finds a missing factor.",
+  "say": [
+   "How many 6s make 24?",
+   "I count in 6s to 24."
+  ],
+  "answer": "6 × 4 = 24.",
+  "pic": {
+   "fp": "3761c1",
+   "see": [
+    [
+     "6 × ? = 24. How many 6s make 24? Start with 1 row of 6 squares.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "as": "sq",
+      "top": "6"
+     }
+    ],
+    [
+     "Count in 6s on the number line: 6, 12, 18, 24. Stop at 24.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "lab": 6,
+      "jumps": [
+       [
+        0,
+        6,
+        "6"
+       ],
+       [
+        6,
+        12,
+        "6"
+       ],
+       [
+        12,
+        18,
+        "6"
+       ],
+       [
+        18,
+        24,
+        "6"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the rows of 6. Write that number in the box.",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 6,
+       "as": "sq",
+       "top": "6",
+       "side": "?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × ? = 24"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "Sentence 1: 5 × 4 = 20 cm². True.",
+   "Sentence 2: we multiply the base by the perpendicular height, not the slant side. False.",
+   "Sentence 3: 6 × 3 = 18 cm² for both shapes. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The end triangle moves to make a rectangle with the same base and the same height.",
+  "say": [
+   "The triangle moves.",
+   "It makes a rectangle.",
+   "I use the height, not the slant."
+  ],
+  "answer": "1 is True. 2 is False: use the perpendicular height. 3 is True.",
+  "pic": {
+   "fp": "ip5ko",
+   "make": [
+    [
+     "Cut a parallelogram from squared paper. The base is 5 and the height is 4.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "b"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut straight down to make a triangle at one end.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          2,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "Move the triangle to the other end. Count the squares in the rectangle.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          2,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          0
+         ],
+         [
+          7,
+          4
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "Measure the slant side of the first shape. It is longer than the height, 4.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "b",
+        "trace": [
+         1
+        ],
+        "sides": [
+         "5",
+         "slant",
+         "",
+         ""
+        ],
+        "cut": [
+         [
+          2,
+          0,
+          2,
+          4,
+          "4"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Sentence 1: base 5, height 4. Move the end triangle. It makes a rectangle: 5 × 4 = 20 squares.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          2,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          5,
+          0
+         ],
+         [
+          7,
+          0
+         ],
+         [
+          7,
+          4
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "r",
+        "dash": true
+       }
+      ]
+     }
+    ],
+    [
+     "Sentence 2: both have base 6 and slant side 5. 6 × 5 = 30. Now count the squares: 24 and 18.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       20
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          9,
+          4
+         ],
+         [
+          3,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "height 4"
+       },
+       {
+        "p": [
+         [
+          10,
+          0
+         ],
+         [
+          16,
+          0
+         ],
+         [
+          20,
+          3
+         ],
+         [
+          14,
+          3
+         ]
+        ],
+        "c": "g",
+        "t": "height 3"
+       }
+      ]
+     }
+    ],
+    [
+     "Sentence 3: draw a 6 by 3 rectangle. Draw a parallelogram with base 6 and height 3.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       16
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          7,
+          0
+         ],
+         [
+          13,
+          0
+         ],
+         [
+          15,
+          3
+         ],
+         [
+          9,
+          3
+         ]
+        ],
+        "c": "g"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the end triangle and move it. What shape does the parallelogram make?",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       16
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "c": "b"
+       },
+       {
+        "p": [
+         [
+          9,
+          0
+         ],
+         [
+          13,
+          0
+         ],
+         [
+          15,
+          3
+         ],
+         [
+          9,
+          3
+         ]
+        ],
+        "c": "g"
+       },
+       {
+        "p": [
+         [
+          13,
+          0
+         ],
+         [
+          15,
+          0
+         ],
+         [
+          15,
+          3
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          7,
+          0
+         ],
+         [
+          9,
+          0
+         ],
+         [
+          9,
+          3
+         ]
+        ],
+        "c": "r",
+        "dash": true
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence. Use the 3 pictures.",
+     {
+      "k": "tab",
+      "first": true,
+      "head": [
+       "",
+       "What the picture shows"
+      ],
+      "rows": [
+       [
+        "1",
+        "5 × 4 = 20 squares"
+       ],
+       [
+        "2",
+        "same slant side, but 24 and 18 squares"
+       ],
+       [
+        "3",
+        "same base, same height"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: which flag has the greater area, and how much greater.",
+  "steps": [
+   "Parallelogram: 8 × 5 = 40 cm².",
+   "Square: 6 × 6 = 36 cm².",
+   "40 is greater than 36. Take away to find the difference.",
+   "So 40 − 36 = 4. The parallelogram flag is 4 cm² greater."
+  ],
+  "why": "A parallelogram has the same area as a rectangle with the same base and height.",
+  "say": [
+   "Base times height is 40.",
+   "6 times 6 is 36.",
+   "I find the difference."
+  ],
+  "answer": "The parallelogram flag has the greater area. It is 4 cm² greater.",
+  "pic": {
+   "fp": "1f1mpcd",
+   "make": [
+    [
+     "Cut the parallelogram flag from squared paper. Base 8, height 5.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          11,
+          5
+         ],
+         [
+          3,
+          5
+         ]
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the end triangle and move it. Now it is a rectangle: 5 rows of 8 squares, 40.",
+     {
+      "k": "grid",
+      "noax": true,
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          3,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          11,
+          5
+         ],
+         [
+          3,
+          5
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          8,
+          0
+         ],
+         [
+          11,
+          0
+         ],
+         [
+          11,
+          5
+         ]
+        ],
+        "c": "y"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          5
+         ]
+        ],
+        "c": "r",
+        "dash": true
+       }
+      ]
+     }
+    ],
+    [
+     "Make the square flag with tiles: 6 rows of 6, 36 tiles.",
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 6,
+      "as": "sq",
+      "top": "6",
+      "side": "6"
+     }
+    ],
+    [
+     "Put the 36 tiles on the 40 squares. Count the squares that are still empty.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 8,
+      "as": "sq",
+      "on": 36
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 8 cm, 5 cm and 6 cm by 6 cm.",
+     {
+      "k": "story",
+      "nums": [
+       "8 cm",
+       "5 cm",
+       "6 cm by 6 cm"
+      ],
+      "q": "Which flag has the greater area? How much greater?"
+     }
+    ],
+    [
+     "Draw the parallelogram flag. Base times height: 8 × 5 = 40 cm².",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          11,
+          5
+         ],
+         [
+          3,
+          5
+         ]
+        ],
+        "c": "o",
+        "sides": [
+         "8 cm",
+         "",
+         "",
+         ""
+        ],
+        "cut": [
+         [
+          3,
+          0,
+          3,
+          5,
+          "5 cm"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the square flag. 6 × 6 = 36 cm².",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "g",
+        "sides": [
+         "6 cm",
+         "6 cm",
+         "",
+         ""
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a bar for each area. Start them at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "parallelogram",
+        "parts": [
+         [
+          40,
+          "40 cm²",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "square",
+        "parts": [
+         [
+          36,
+          "36 cm²",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write which flag is greater, and how much is in the gap.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "parallelogram",
+        "parts": [
+         [
+          40,
+          "40 cm²",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "square",
+        "parts": [
+         [
+          36,
+          "36 cm²",
+          "g"
+         ],
+         [
+          4,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

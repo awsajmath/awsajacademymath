@@ -273,7 +273,184 @@
    "Take away 2 pints.",
    "4 pints are left."
   ],
-  "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left."
+  "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left.",
+  "pic": {
+   "fp": "17zlz17",
+   "make": [
+    [
+     "Take 3 cartons of milk. Each carton is 1 quart.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "txt",
+      "t": "1 quart"
+     }
+    ],
+    [
+     "Each quart fills 2 pint cartons. Put 2 cubes in each quart: 1 cube is 1 pint.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "cube",
+      "names": "1 quart",
+      "each": 2
+     }
+    ],
+    [
+     "Put the pints in one row. Mr. Ali uses 2. Take 2 away. Count what is left.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "as": "cube",
+      "xo": 2
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3 quarts and 2 pints.",
+     {
+      "k": "story",
+      "nums": [
+       "3 quarts",
+       "2 pints"
+      ],
+      "q": "How many pints are left?"
+     }
+    ],
+    [
+     "The units are different. Draw 3 quarts first.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "quarts",
+        "n": [
+         3,
+         2,
+         "1 quart",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 quart = 2 pints. Draw 2 pints under each quart. Count the pints.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "quarts",
+        "n": [
+         3,
+         2,
+         "1 quart",
+         "g"
+        ]
+       },
+       {
+        "lab": "pints",
+        "n": [
+         6,
+         1,
+         "1 pint",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mr. Ali uses 2 pints. Cross out 2 pints.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "quarts",
+        "n": [
+         3,
+         2,
+         "1 quart",
+         "g"
+        ]
+       },
+       {
+        "lab": "pints",
+        "n": [
+         6,
+         1,
+         [
+          "1 pint",
+          "1 pint",
+          "1 pint",
+          "1 pint",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "gone": 2,
+        "under": [
+         [
+          4,
+          5,
+          "used"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many pints 3 quarts are, then how many are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "quarts",
+        "n": [
+         3,
+         2,
+         "1 quart",
+         "g"
+        ]
+       },
+       {
+        "lab": "pints",
+        "n": [
+         6,
+         1,
+         [
+          "1 pint",
+          "1 pint",
+          "1 pint",
+          "1 pint",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "gone": 2,
+        "under": [
+         [
+          0,
+          3,
+          "?"
+         ],
+         [
+          4,
+          5,
+          "used"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: which holds more?",

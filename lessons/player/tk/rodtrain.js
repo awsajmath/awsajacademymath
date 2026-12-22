@@ -29,19 +29,29 @@
     const kinds = [...new Set(want)], tray = [...new Set([1, 2, 3].filter(x => x < rod).concat(kinds))].sort((a, b) => a - b);
     return { rod, want, same: kinds.length === 1, tray, train: [], fin: false, all: false };
   }
+  // one move of the Show me on the shared motion kit (tk/motion.js): it waits, then plays
+  const seqOf = svg => { const M = window.AwsajMotion; if (!svg || !M || !Element.prototype.animate) return null; const q = M.seq(svg); let n = 0;
+    return { go: (el, kf, delay, dur, ease) => { if (!el) return; n++; const T = delay + dur, e = ease || 'cubic-bezier(.3,.7,.25,1)'; q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: e }, k, { offset: (delay + dur * (k.offset != null ? k.offset : i / (kf.length - 1))) / T }))), { ms: T, with: true }); }, play: () => n ? q.play() : null }; };
+  const FADE = [{ opacity: 0 }, { opacity: 1 }];
   const sum = a => a.reduce((x, y) => x + y, 0);
 
   /* ---------------- Show me */
+  // the new rods slide in one after another
+  function slideIn(ctx, from, tr) {
+    const svg = ctx.svg(), mq = seqOf(svg); if (!mq) return null;
+    const L = tr ? [...svg.querySelectorAll('[data-rod]')].filter(e => +e.dataset.rod >= from) : [svg.firstElementChild];
+    L.forEach((e, k) => mq.go(e, [{ opacity: 0, transform: `translate(${tr ? 60 : -60}px,0px)` }, { opacity: 1, transform: 'none' }], k * Math.min(420, 3000 / L.length), 480)); return mq.play();
+  }
   function plan(s) {
     const n = s.want.length, p = s.want[0], top = cname(s.rod), half = Math.max(1, Math.ceil(n / 2) === n ? n - 1 : Math.ceil(n / 2));
     const what = s.same ? `${pl(2, cname(p) + ' rod')}` : 'rods';
     const steps = [
-      { say: `This is 1 ${B(top)} rod.`, run: X => { X.train = []; X.fin = false; } },
-      { say: `Lay ${what} under it, end to end: ${s.want.slice(0, half).map((_, i) => i + 1).join(', ')}…`, run: X => { X.train = s.want.slice(0, half); X.fin = false; } },
+      { say: `This is 1 ${B(top)} rod.`, run: X => { X.train = []; X.fin = false; }, anim: c => slideIn(c, 0) },
+      { say: `Lay ${what} under it, end to end: ${s.want.slice(0, half).map((_, i) => i + 1).join(', ')}…`, run: X => { X.train = s.want.slice(0, half); X.fin = false; }, anim: c => slideIn(c, 0, 1) },
       { say: (s.same ? `They match! ${A(n)} ${pl(n, cname(p) + ' rod')} make 1 ${top} rod.` : `They match! ${s.want.join(' + ')} make 1 ${top} rod.`) + (s.same && n === 2 ? ` Double ${p} is ${s.rod}.` : '') + TK.EQ.end(
           `The ${pl(n, 'rod')} line up from end to end with no gap: the train is as long as the ${top} rod.`,
           s.same ? `${n} ${pl(n, cname(p) + ' rod')} / make 1 ${top} rod.` : `${s.want.join(' and ')} / make ${s.rod}.`),
-        run: X => { X.train = s.want.slice(); X.fin = true; } }];
+        run: X => { X.train = s.want.slice(); X.fin = true; }, anim: c => slideIn(c, half, 1) }];
     return { eq: d => s.same ? `<span class="eq-op">1 ${esc(top)} rod =</span>${TK.EQ.a(String(n), d)}<span class="eq-op">${esc(pl(n, cname(p) + ' rod'))}</span>` : `<span class="eq-op">${s.want.join(' + ')} =</span>${TK.EQ.a(String(s.rod), d)}`,
       steps, hint: `Make a train as long as the ${top} rod.`, hidden: true };
   }
@@ -74,8 +84,10 @@
       let g = rodSvg(x0, Y1, s.rod, u);
       let x = x0;
       s.train.forEach((n, i) => {
+        g += `<g data-rod="${i}">`;
         g += rodSvg(x, Y2, n, u, `data-tr="${i}"`);
         const cx = x + n * u / 2 - 2; g += `<g pointer-events="none"><circle cx="${cx}" cy="${Y2 + RH / 2}" r="20" fill="${full ? BLUE : '#1F4E8C'}"/><text x="${cx}" y="${Y2 + RH / 2 + 8}" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">${i + 1}</text></g>`;
+        g += '</g>';
         x += n * u;
       });
       // the space still to fill: dashed (Show me shows where the train's next rods go)
