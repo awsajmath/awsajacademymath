@@ -84,7 +84,7 @@ class Element extends Node {
 class Fragment extends Node { constructor() { super(11); } }
 class Doc extends Element {
   constructor() { super('#document'); }
-  createElement(t) { return new Element(String(t).toLowerCase()); }
+  createElement(t) { return new Element(String(t).toLowerCase()); } addEventListener() {} removeEventListener() {}
   createTextNode(d) { return new Text(d); }
   createDocumentFragment() { return new Fragment(); }
   getElementById(id) { const f = n => { for (const k of n.children) { if (k.id === id) return k; const r = f(k); if (r) return r; } return null; }; return f(this); }
