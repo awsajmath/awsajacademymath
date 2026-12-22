@@ -1,10 +1,10 @@
 {
  "slug": "g2-odd-and-even-numbers",
  "scripts": {
-  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, 15. / 3 × 5 = [15].",
-  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and 4 tens / make 100. | 60 + [40] = 100.",
+  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, [15]. / 3 × 5 = [15].",
+  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and [4] tens / make 100. | 60 + [40] = 100.",
   "5e8192dd39": "A *vertex* is a corner. / I touch each corner once. | A quadrilateral has [4] vertices.",
-  "4edc659a93": "15 ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
+  "4edc659a93": "[15] ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
   "1cc27569cf": "Each step adds / *2*. | 2, 4, 6, [8].",
   "944d64d6bd": "5 + 5 is / a *double*. | 5 + 5 = [10].",
   "65ef390ddf": "*Equal* means / the same amount. | 3 and 3: / the groups are [equal]. / [Yes].",

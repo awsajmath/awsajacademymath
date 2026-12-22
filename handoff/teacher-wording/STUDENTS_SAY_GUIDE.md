@@ -68,6 +68,10 @@ Examples:
    Never use numbers from another problem.
 3. **Given numbers are not in brackets**, only what the student works out. A known fact on the slide ("I know 9 − 4 = 5")
    stays plain.
+   **Hide the answer everywhere (Tim, 22 Dec).** Students see everything outside `[ ]` while they work, in the ELL box and
+   the strip. Put brackets round the answer each time it is said: also in the idea line, at the end of a count
+   (`5, 10, [15]. / 3 × 5 = [15].`), as a worked-out value in the next step (`6 × 4 = [24]. / [24] × 2 = [48].`) and in the
+   reason for a yes/no choice (`1 bird has [no] worm. / I circle [No].`). A definition or a method stays visible.
 4. **House words:** exchange (not swap, regroup, trade); fourth leads ("fourth (quarter)" first time in a lesson is in
    the teacher notes, the script just says fourth); take away or subtract (minus only when reading the sign aloud);
    "assessment", not test. US spelling. No em dashes.

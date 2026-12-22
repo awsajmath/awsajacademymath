@@ -1,10 +1,10 @@
 {
  "slug": "g5-shapes-same-area",
  "scripts": {
-  "13991168a3": "8 is 2 fours, / so I *double* 7 × 4. | 7 × 4 = 28. / 7 × 8 = [56].",
-  "3b27e22215": "1 *foot* is 12 inches. | 1 foot = [12] inches.",
+  "13991168a3": "8 is 2 fours, / so I *double* 7 × 4. | 7 × 4 = [28]. / 7 × 8 = [56].",
+  "3b27e22215": "1 *foot* is [12] inches. | 1 foot = [12] inches.",
   "0ed4be8302": "1 tenth is / *10 hundredths*. | 0.6 is 6 tenths. / 0.6 = [60] hundredths.",
-  "0ae4ffaf42": "Look at the *hundreds*. / 4 rounds down. | 3,462 is nearer / [3,000].",
+  "0ae4ffaf42": "Look at the *hundreds*. / 4 rounds [down]. | 3,462 is nearer / [3,000].",
   "eb32f585ec": "*Area* counts the squares. / 2 rows of 3. | 3 + 3 = [6] squares.",
   "8e81bb20f4": "*Multiply* is equal groups. / 4 groups of 6. | 6 × 4 = [24].",
   "8707ae2390": "Each *factor pair* / multiplies to 8. | [1 × 8] and [2 × 4]. / 3 × 3 is 9, not 8.",

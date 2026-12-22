@@ -1,7 +1,7 @@
 {
  "slug": "pk-conceptual-subitising",
  "scripts": {
-  "b32e2b17f8": "One touch, / *one number*. | 1, 2, 3, 4. / [4] bees.",
+  "b32e2b17f8": "One touch, / *one number*. | 1, 2, 3, [4]. / [4] bees.",
   "a36f0ccd22": "A *double* is / 2 groups the same. | 3 and 3 / make [6].",
   "53ac68b2c2": "*1 less* is / the number before. | 1 less than 6 / is [5].",
   "ada18df4f5": "A *rectangle* has / 4 sides, 4 corners. | I circle / [the rectangle].",
@@ -21,6 +21,6 @@
   "5be7772de3": "I see the *parts*, / then the whole. | 2 and 6 / make [8].",
   "4e3e46c5b9": "A loop shows / each *part*. | I loop [4]. / I loop [2].",
   "db8b2b152e": "Each *color* / is a part. | [4] red, [3] blue. / The whole is 7.",
-  "6814682af4": "I see the *parts*, / then the whole. | 4 and 4 / make 8. / [The bottom card]."
+  "6814682af4": "I see the *parts*, / then the whole. | [4] and [4] / make 8. / [The bottom card]."
  }
 }
