@@ -226,5 +226,1331 @@
   ],
   "answer": "5 squares right and 2 squares up",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We decide: is a translation a slide, a flip or a turn?",
+  "steps": [
+   "A flip turns the shape over.",
+   "A turn spins the shape round a point.",
+   "In a translation, every corner moves the same way. The shape does not flip or turn.",
+   "So a translation is a slide."
+  ],
+  "why": "In a translation, every point moves the same distance the same way.",
+  "say": [
+   "It does not turn.",
+   "It does not flip.",
+   "Every corner moves the same way."
+  ],
+  "answer": "A translation is a slide.",
+  "pic": {
+   "fp": "1bzj5or",
+   "see": [
+    [
+     "The orange triangle is translated to the green one. Look at the 3 arrows. They are all the same.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          9,
+          2
+         ],
+         [
+          12,
+          2
+         ],
+         [
+          9,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ],
+      "arrows": [
+       [
+        1,
+        1,
+        9,
+        2
+       ],
+       [
+        4,
+        1,
+        12,
+        2
+       ],
+       [
+        1,
+        3,
+        9,
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Now compare. The green triangle is a flip. The purple triangle is a turn. The square corner is in a new place.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "c": "o",
+        "t": "start",
+        "right": [
+         0
+        ]
+       },
+       {
+        "p": [
+         [
+          8,
+          1
+         ],
+         [
+          8,
+          3
+         ],
+         [
+          5,
+          1
+         ]
+        ],
+        "c": "g",
+        "t": "flip",
+        "right": [
+         0
+        ]
+       },
+       {
+        "p": [
+         [
+          12,
+          1
+         ],
+         [
+          12,
+          4
+         ],
+         [
+          10,
+          1
+         ]
+        ],
+        "c": "p",
+        "t": "turn",
+        "right": [
+         0
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So look at the translation again. Does it point a new way, or only move? Write its name.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       14
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          9,
+          2
+         ],
+         [
+          12,
+          2
+         ],
+         [
+          9,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ],
+      "arrows": [
+       [
+        1,
+        1,
+        9,
+        2
+       ],
+       [
+        4,
+        1,
+        12,
+        2
+       ],
+       [
+        1,
+        3,
+        9,
+        4
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the new point after the translation.",
+  "steps": [
+   "Go 4 right: x changes. −1 + 4 = 3.",
+   "Go 3 down: y changes.",
+   "So the new y is 2 − 3 = −1. The new point is (3, −1): circle a)."
+  ],
+  "why": "Right and left change x. Up and down change y.",
+  "say": [
+   "Right changes x.",
+   "Down changes y."
+  ],
+  "answer": "The new point is a) (3, −1).",
+  "pic": {
+   "fp": "7vtja1",
+   "make": [
+    [
+     "Put a counter on (−1, 2) on a grid mat.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       8
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        2,
+        "(−1, 2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide it 4 right. Count each square aloud. It stops at (3, 2).",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       8
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        2,
+        "start"
+       ],
+       [
+        3,
+        2,
+        "(3, 2)",
+        "g"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        2,
+        3,
+        2
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Slide it 3 down. Count each square. This is the new point.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       8
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        2,
+        "start"
+       ],
+       [
+        3,
+        -1,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        2,
+        3,
+        2
+       ],
+       [
+        3,
+        2,
+        3,
+        -0.65,
+        "3 down"
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 moves. Right or left changes x. Up or down changes y.",
+     {
+      "k": "tab",
+      "head": [
+       "Move",
+       "It changes"
+      ],
+      "rows": [
+       [
+        "4 right",
+        "x"
+       ],
+       [
+        "3 down",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw (−1, 2). Draw an arrow 4 right. x is now −1 + 4 = 3.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       8
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        2,
+        "(−1, 2)"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        2,
+        3,
+        2
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "From there, draw an arrow 3 down. The new y is 2 − 3.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       8
+      ],
+      "y": [
+       -3,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        2,
+        "(−1, 2)"
+       ],
+       [
+        3,
+        -1,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        2,
+        3,
+        2
+       ],
+       [
+        3,
+        2,
+        3,
+        -0.65,
+        "3 down"
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          1.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "So read the new point in the ? box. Find it in the choices and circle it.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        -6,
+        8
+       ],
+       "y": [
+        -3,
+        5
+       ],
+       "pts": [
+        [
+         -1,
+         2,
+         "(−1, 2)"
+        ],
+        [
+         3,
+         -1,
+         "?"
+        ]
+       ],
+       "arrows": [
+        [
+         -1,
+         2,
+         3,
+         2
+        ],
+        [
+         3,
+         2,
+         3,
+         -0.65,
+         "3 down"
+        ]
+       ],
+       "polys": [
+        {
+         "p": [
+          [
+           1.0,
+           1.5
+          ]
+         ],
+         "c": "y",
+         "t": "4 right"
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) (3, −1)",
+        "b) (−5, 5)",
+        "c) (3, 5)",
+        "d) (−1, −1)"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 90° − 35°.",
+  "steps": [
+   "First take away 90: 180 − 90 = 90.",
+   "Then take away 35.",
+   "So 90 − 35 = 55. The answer is 55°."
+  ],
+  "why": "The 3 angles of a triangle make 180°. Take away 2 angles to find the third.",
+  "say": [
+   "All 3 angles make 180°.",
+   "Take away one angle, then the next."
+  ],
+  "answer": "180° − 90° − 35° = 55°.",
+  "pic": {
+   "fp": "iwqs1p",
+   "see": [
+    [
+     "These are the 3 angles of a right triangle. Together they make 180°.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          0,
+          7
+         ]
+        ],
+        "ang": [
+         "90°",
+         "35°",
+         "?"
+        ],
+        "right": [
+         0
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a bar of 180. Take away 90: 180 − 90 = 90 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180",
+        "parts": [
+         [
+          90,
+          "90",
+          "o",
+          "x"
+         ],
+         [
+          90,
+          "90",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take 35 away from the 90. Write what is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180",
+        "parts": [
+         [
+          90,
+          "90",
+          "o",
+          "x"
+         ],
+         [
+          35,
+          "35",
+          "g",
+          "x"
+         ],
+         [
+          55,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          2,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "A translation only slides. It does not turn. False.",
+   "3 left: x is 2 − 3 = −1, and y stays 1. The point is (−1, 1). True.",
+   "Up and down change y, not x. False.",
+   "So the answers are False, True, False."
+  ],
+  "why": "A translation slides. Left and right change x, up and down change y.",
+  "say": [
+   "It slides. It does not turn.",
+   "Left changes x.",
+   "Up and down change y."
+  ],
+  "answer": "The answers are False, True, False.",
+  "pic": {
+   "fp": "130ch3j",
+   "make": [
+    [
+     "Slide a paper triangle across a grid. Do not lift it. Does it turn?",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       12
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          1,
+          1
+         ],
+         [
+          4,
+          1
+         ],
+         [
+          1,
+          3
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          8,
+          2
+         ],
+         [
+          11,
+          2
+         ],
+         [
+          8,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ],
+      "arrows": [
+       [
+        1,
+        3,
+        8,
+        4
+       ],
+       [
+        4,
+        1,
+        11,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a counter on (2, 1). Slide it 3 squares left. Count each square and stop.",
+     {
+      "k": "grid",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -2,
+       5
+      ],
+      "pts": [
+       [
+        2,
+        1,
+        "(2, 1)"
+       ]
+      ],
+      "arrows": [
+       [
+        2,
+        1,
+        -1,
+        1,
+        "3 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the counter back on (2, 1). Slide it 3 up. Which number changes?",
+     {
+      "k": "grid",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -2,
+       5
+      ],
+      "pts": [
+       [
+        2,
+        1,
+        "(2, 1)"
+       ],
+       [
+        2,
+        4,
+        "(2, 4)",
+        "g"
+       ]
+      ],
+      "arrows": [
+       [
+        2,
+        1,
+        2,
+        3.8,
+        "3 up"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Sentence 1: a translation turns a shape. Look: the triangle moves. Does it point a new way?",
+     {
+      "k": "grid",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -2,
+       5
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          -2,
+          -1
+         ],
+         [
+          0,
+          -1
+         ],
+         [
+          -2,
+          1
+         ]
+        ],
+        "c": "o"
+       },
+       {
+        "p": [
+         [
+          2,
+          2
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "g"
+       }
+      ],
+      "arrows": [
+       [
+        -2,
+        1,
+        2,
+        4
+       ],
+       [
+        0,
+        -1,
+        4,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "Sentence 2: (2, 1) moved 3 left. Left changes x. Work out 2 − 3 on a number line.",
+     {
+      "k": "line",
+      "lo": -3,
+      "hi": 5,
+      "step": 1,
+      "pts": [
+       [
+        2,
+        "x = 2"
+       ]
+      ],
+      "jumps": [
+       [
+        2,
+        -1,
+        "3 left",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Check it on the grid. Where does the arrow end? Is it at (−1, 1)?",
+     {
+      "k": "grid",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -2,
+       5
+      ],
+      "pts": [
+       [
+        2,
+        1,
+        "(2, 1)"
+       ]
+      ],
+      "arrows": [
+       [
+        2,
+        1,
+        -1,
+        1,
+        "3 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "Sentence 3: up and down change x. Move up and down from (2, 1). Read both numbers.",
+     {
+      "k": "grid",
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -2,
+       5
+      ],
+      "pts": [
+       [
+        2,
+        1,
+        "(2, 1)"
+       ],
+       [
+        2,
+        4,
+        "(2, 4)",
+        "g"
+       ],
+       [
+        2,
+        -1,
+        "(2, −1)",
+        "p"
+       ]
+      ],
+      "arrows": [
+       [
+        2,
+        1,
+        2,
+        3.8
+       ],
+       [
+        2,
+        1,
+        2,
+        -0.8
+       ]
+      ]
+     }
+    ],
+    [
+     "So decide for each sentence. Circle True or False.",
+     {
+      "k": "tab",
+      "head": [
+       "Sentence",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "It turns a shape.",
+        "?"
+       ],
+       [
+        "(2, 1), 3 left: (−1, 1)",
+        "?"
+       ],
+       [
+        "Up, down: x changes",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the point where the move started.",
+  "steps": [
+   "Work backwards. Undo 4 left: go 4 right. −1 + 4 = 3.",
+   "Undo 2 up: go 2 down.",
+   "So y is 3 − 2 = 1. The point started at (3, 1)."
+  ],
+  "why": "To go back to the start, do the opposite moves.",
+  "say": [
+   "Undo left: go right.",
+   "Undo up: go down."
+  ],
+  "answer": "The point started at (3, 1).",
+  "pic": {
+   "fp": "au4uuc",
+   "make": [
+    [
+     "Put a counter on (−1, 3). This is the end of the move.",
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        3,
+        "(−1, 3)"
+       ]
+      ]
+     }
+    ],
+    [
+     "The move was 4 left. Undo it: slide the counter 4 right. Count across 0.",
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        3,
+        "(−1, 3)"
+       ],
+       [
+        3,
+        3,
+        "(3, 3)",
+        "g"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        3,
+        2.7,
+        3
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          2.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "The move was 2 up. Undo it: slide the counter 2 down. This is the start.",
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        3,
+        "(−1, 3)"
+       ],
+       [
+        3,
+        3,
+        "(3, 3)",
+        "g"
+       ],
+       [
+        3,
+        1,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        3,
+        2.7,
+        3
+       ],
+       [
+        3,
+        3,
+        3,
+        1.4,
+        "2 down"
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          2.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "We know the end, not the start. Go backwards: do the opposite of each move.",
+     {
+      "k": "tab",
+      "head": [
+       "The move",
+       "Go back"
+      ],
+      "rows": [
+       [
+        "4 left",
+        "4 right"
+       ],
+       [
+        "2 up",
+        "2 down"
+       ]
+      ]
+     }
+    ],
+    [
+     "Go 4 right from x = −1. First 1 to get to 0, then 3 more.",
+     {
+      "k": "line",
+      "lo": -4,
+      "hi": 6,
+      "step": 1,
+      "pts": [
+       [
+        -1,
+        "end"
+       ]
+      ],
+      "jumps": [
+       [
+        -1,
+        0,
+        "1",
+        "b"
+       ],
+       [
+        0,
+        3,
+        "3",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw both back moves on the grid: 4 right, then 2 down.",
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        3,
+        "(−1, 3)"
+       ],
+       [
+        3,
+        1,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        -1,
+        3,
+        3,
+        3
+       ],
+       [
+        3,
+        3,
+        3,
+        1.4,
+        "2 down"
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          1.0,
+          2.5
+         ]
+        ],
+        "c": "y",
+        "t": "4 right"
+       }
+      ]
+     }
+    ],
+    [
+     "Check: from the ? box, go 4 left and 2 up. You must end at (−1, 3).",
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        3,
+        "(−1, 3)"
+       ],
+       [
+        3,
+        1,
+        "?"
+       ]
+      ],
+      "arrows": [
+       [
+        2.6,
+        1,
+        -1,
+        1,
+        "4 left"
+       ],
+       [
+        -1,
+        1,
+        -1,
+        2.8,
+        "2 up"
+       ]
+      ]
+     }
+    ],
+    [
+     "So read the point in the ? box. Write x first, then y.",
+     {
+      "k": "grid",
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -1,
+       5
+      ],
+      "pts": [
+       [
+        -1,
+        3,
+        "(−1, 3)"
+       ],
+       [
+        3,
+        1,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

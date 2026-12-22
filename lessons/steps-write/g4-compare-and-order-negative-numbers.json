@@ -222,5 +222,988 @@
    "Circle B: −2 °C."
   ],
   "answer": "B: −2 °C"
+ },
+ "wedo-1": {
+  "goal": "We decide: is −10 greater than 5?",
+  "steps": [
+   "−10 is left of 0.",
+   "5 is right of 0.",
+   "Numbers further left are less.",
+   "So −10 < 5. Circle False."
+  ],
+  "why": "Every negative number is left of 0. Every positive number is right of 0.",
+  "say": [
+   "−10 is left of 0.",
+   "5 is right of 0.",
+   "−10 is less than 5."
+  ],
+  "answer": "False. −10 is less than 5.",
+  "pic": {
+   "fp": "45gmyu",
+   "make": [
+    [
+     "Put tape on the floor. Write −10 to 10 with 0 in the middle.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5
+     }
+    ],
+    [
+     "Student A stands on 5. Student B stands on 10. B is further right.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5,
+        "A",
+        "b"
+       ],
+       [
+        10,
+        "B"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now B walks to −10. B must walk left, past 0.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        5,
+        "A",
+        "b"
+       ],
+       [
+        -10,
+        "B"
+       ]
+      ],
+      "jumps": [
+       [
+        10,
+        -10,
+        "walk left"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look again. Who is further right now, A or B?",
+     {
+      "+": 1,
+      "jumps": [],
+      "pts": [
+       [
+        5,
+        "A",
+        "b"
+       ],
+       [
+        -10,
+        "B"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mark 5 and 10. 10 is further right than 5. For these 2 numbers Luay is right.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5,
+      "pts": [
+       [
+        5,
+        "5",
+        "b"
+       ],
+       [
+        10,
+        "10",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now find −10. The minus sign puts it on the other side: 10 jumps left of 0.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5,
+      "jumps": [
+       [
+        0,
+        -10,
+        "10 left"
+       ]
+      ],
+      "pts": [
+       [
+        -10,
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark −10 and 5. Which one is further right? That number is greater.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5,
+      "pts": [
+       [
+        -10,
+        "−10"
+       ],
+       [
+        5,
+        "5",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So check what Luay says about −10 and 5. Circle True or False.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the numbers less than −3.",
+  "steps": [
+   "Less than −3 means left of −3.",
+   "−1 is right of −3. No. 2 is right of −3. No.",
+   "−8 is left of −3. Yes. −5 is left of −3. Yes.",
+   "−3 is the same number. No.",
+   "So circle −8 and −5."
+  ],
+  "why": "On a number line, numbers get less as we go left.",
+  "say": [
+   "Find −3.",
+   "Less means further left.",
+   "−8 and −5 are less."
+  ],
+  "answer": "−8 and −5 are less than −3.",
+  "pic": {
+   "fp": "oynvgr",
+   "make": [
+    [
+     "Put tape on the floor. Write −10 to 10 with 0 in the middle.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5
+     }
+    ],
+    [
+     "One student stands on −3.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -3,
+        "−3",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Four students take the cards −1, −8, 2 and −5. Stand on your number.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -3,
+        "−3",
+        "b"
+       ],
+       [
+        -1,
+        "−1"
+       ],
+       [
+        -8,
+        "−8"
+       ],
+       [
+        2,
+        "2"
+       ],
+       [
+        -5,
+        "−5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look from −3. Who is on the left side? Put a hand up.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        -10,
+        -3,
+        "y"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find −3 on the number line. Put a ring on it.",
+     {
+      "k": "line",
+      "lo": -9,
+      "hi": 3,
+      "step": 1,
+      "lab": [
+       -9,
+       -8,
+       -7,
+       -6,
+       -5,
+       -4,
+       -3,
+       -2,
+       -1,
+       0,
+       1,
+       2,
+       3
+      ],
+      "ring": [
+       -3
+      ]
+     }
+    ],
+    [
+     "Less than −3 means left of −3. Color the line to the left.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        -9,
+        -3,
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark the 5 numbers. −3 is not less than −3: it is the same number.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -1,
+        null
+       ],
+       [
+        -8,
+        null
+       ],
+       [
+        2,
+        null
+       ],
+       [
+        -5,
+        null
+       ],
+       [
+        -3,
+        null,
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the numbers with a dot in the yellow part, left of −3.",
+     [
+      {
+       "k": "line",
+       "lo": -9,
+       "hi": 3,
+       "step": 1,
+       "lab": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+       ],
+       "ring": [
+        -3
+       ],
+       "shade": [
+        [
+         -9,
+         -3,
+         "y"
+        ]
+       ],
+       "pts": [
+        [
+         -1,
+         null
+        ],
+        [
+         -8,
+         null
+        ],
+        [
+         2,
+         null
+        ],
+        [
+         -5,
+         null
+        ],
+        [
+         -3,
+         null,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "w": 5,
+       "items": [
+        "−1",
+        "−8",
+        "2",
+        "−5",
+        "−3"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the smallest number.",
+  "steps": [
+   "Put −4, 0, −10 and 3 on a number line.",
+   "3 and 0 are further right.",
+   "−10 is further left than −4.",
+   "So circle c) −10."
+  ],
+  "why": "The smallest number is furthest left. −10 is 10 steps below 0.",
+  "say": [
+   "Mark all 4 numbers.",
+   "Look furthest left.",
+   "−10 is the smallest."
+  ],
+  "answer": "The smallest number is c) −10.",
+  "pic": {
+   "fp": "l5vbxg",
+   "make": [
+    [
+     "Put tape on the floor. Write −10 to 10 with 0 in the middle.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5
+     }
+    ],
+    [
+     "Four students take the cards −4, 0, −10 and 3. Stand on your number.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -4,
+        "−4"
+       ],
+       [
+        0,
+        "0",
+        "b"
+       ],
+       [
+        -10,
+        "−10"
+       ],
+       [
+        3,
+        "3",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Face the line. Smaller numbers are further left. Who has nobody on the left?",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line from −10 to 4. Mark a) −4.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 4,
+      "step": 1,
+      "lab": [
+       -10,
+       -5,
+       0
+      ],
+      "pts": [
+       [
+        -4,
+        "a"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark b) 0, c) −10 and d) 3 on the same line.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -4,
+        "a"
+       ],
+       [
+        0,
+        "b",
+        "b"
+       ],
+       [
+        -10,
+        "c"
+       ],
+       [
+        3,
+        "d",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at the right. Walk left. The numbers get smaller and smaller.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        3,
+        0,
+        ""
+       ],
+       [
+        0,
+        -4,
+        ""
+       ],
+       [
+        -4,
+        -10,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the letter that is furthest left.",
+     [
+      {
+       "k": "line",
+       "lo": -10,
+       "hi": 4,
+       "step": 1,
+       "lab": [
+        -10,
+        -5,
+        0
+       ],
+       "pts": [
+        [
+         -4,
+         "a"
+        ],
+        [
+         0,
+         "b",
+         "b"
+        ],
+        [
+         -10,
+         "c"
+        ],
+        [
+         3,
+         "d",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) −4",
+        "b) 0",
+        "c) −10",
+        "d) 3"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "−8 is left of −3. −8 < −3 is True.",
+   "−1 is left of 0. −1 > 0 is False.",
+   "−81 is left of −45. The order is False.",
+   "So the answers are True, False, False. The right order is −81, −45, 0, 56."
+  ],
+  "why": "Numbers get greater from left to right. Ascending goes from left to right.",
+  "say": [
+   "Left is less.",
+   "Right is greater.",
+   "−81 is less than −45."
+  ],
+  "answer": "True, False, False. The ascending order is −81, −45, 0, 56.",
+  "pic": {
+   "fp": "1f2ojnz",
+   "make": [
+    [
+     "Put tape on the floor: −10 to 10. One student stands on −8, one on −3. Who is on the left?",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5,
+      "pts": [
+       [
+        -8,
+        "−8"
+       ],
+       [
+        -3,
+        "−3",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now stand on −1 and 0. Who is on the right?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -1,
+        "−1"
+       ],
+       [
+        0,
+        "0",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Make a longer line in tens. Put the cards −45, −81, 0 and 56 on it.",
+     {
+      "k": "line",
+      "lo": -90,
+      "hi": 60,
+      "step": 10,
+      "lab": [
+       -90,
+       -60,
+       -30,
+       0,
+       30,
+       60
+      ],
+      "pts": [
+       [
+        -45,
+        "−45"
+       ],
+       [
+        -81,
+        "−81"
+       ],
+       [
+        0,
+        "0",
+        "b"
+       ],
+       [
+        56,
+        "56",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Read your cards from left to right. Is it the same order as on the page?",
+     [
+      {
+       "k": "line",
+       "lo": -90,
+       "hi": 60,
+       "step": 10,
+       "lab": [
+        -90,
+        -60,
+        -30,
+        0,
+        30,
+        60
+       ],
+       "pts": [
+        [
+         -45,
+         "−45"
+        ],
+        [
+         -81,
+         "−81"
+        ],
+        [
+         0,
+         "0",
+         "b"
+        ],
+        [
+         56,
+         "56",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "−45",
+        "−81",
+        "0",
+        "56"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "First: −8 < −3. Mark both. Is −8 on the left of −3?",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 2,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        -8,
+        "−8"
+       ],
+       [
+        -3,
+        "−3",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Next: −1 > 0. Mark both. Is −1 on the right of 0?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -1,
+        "−1"
+       ],
+       [
+        0,
+        "0",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Last: −45, −81, 0, 56. Mark them. Ascending means each jump goes right.",
+     {
+      "k": "line",
+      "lo": -90,
+      "hi": 60,
+      "step": 10,
+      "lab": [
+       -90,
+       -60,
+       -30,
+       0,
+       30,
+       60
+      ],
+      "pts": [
+       [
+        -45,
+        "−45"
+       ],
+       [
+        -81,
+        "−81"
+       ],
+       [
+        0,
+        "0",
+        "b"
+       ],
+       [
+        56,
+        "56",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump in the card's order: −45, −81, 0, 56. Do all the jumps go right?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        -45,
+        -81,
+        ""
+       ],
+       [
+        -81,
+        0,
+        "",
+        "b"
+       ],
+       [
+        0,
+        56,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "−8 is less than −3",
+        "True or False"
+       ],
+       [
+        "−1 is greater than 0",
+        "True or False"
+       ],
+       [
+        "−45, −81, 0, 56 is ascending",
+        "True or False"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 3 numbers greater than −4 and less than 0.",
+  "steps": [
+   "Greater than −4: right of −4.",
+   "Less than 0: left of 0.",
+   "Look at the marks between −4 and 0.",
+   "So the numbers are −3, −2 and −1. They are right of −4 and left of 0."
+  ],
+  "why": "Numbers between −4 and 0 are right of −4 and left of 0.",
+  "say": [
+   "Right of −4.",
+   "Left of 0.",
+   "−3, −2 and −1."
+  ],
+  "answer": "−3, −2 and −1. They are right of −4 and left of 0.",
+  "pic": {
+   "fp": "pu5u9o",
+   "make": [
+    [
+     "Put tape on the floor. Write −10 to 10 with 0 in the middle.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5
+     }
+    ],
+    [
+     "One student stands on −4. One student stands on 0.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -4,
+        "A"
+       ],
+       [
+        0,
+        "B",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Other students stand on the marks between A and B. Read the numbers under your feet.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        -4,
+        0,
+        "y"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mark −4 and 0 on a number line.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 2,
+      "step": 1,
+      "hide": [
+       -3,
+       -2,
+       -1
+      ],
+      "pts": [
+       [
+        -4,
+        null
+       ],
+       [
+        0,
+        null,
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Greater than −4 means right of −4. Draw an arrow to the right.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        -4,
+        2,
+        "right of −4"
+       ]
+      ]
+     }
+    ],
+    [
+     "Less than 0 means left of 0. Draw an arrow to the left.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        -4,
+        2,
+        "right of −4"
+       ],
+       [
+        0,
+        -6,
+        "left of 0",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "The numbers must be in both parts: between −4 and 0. −4 and 0 do not count.",
+     {
+      "+": 1,
+      "jumps": [],
+      "shade": [
+       [
+        -4,
+        0,
+        "y"
+       ]
+      ],
+      "ask": [
+       -3,
+       -2,
+       -1
+      ],
+      "hide": []
+     }
+    ],
+    [
+     "So write the 3 numbers in the yellow part. Say how you know.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  },
+  "note": "With whole numbers the only answer is −3, −2, −1. A number such as −1.5 is also between −4 and 0."
  }
 }

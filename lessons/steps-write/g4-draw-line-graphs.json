@@ -63,5 +63,2253 @@
    "3 across, 4 up."
   ],
   "answer": "3 across, 4 up."
+ },
+ "ido-1": {
+  "goal": "We decide: the best scale for 20, 45, 60 and 90.",
+  "steps": [
+   "The biggest number is 90.",
+   "1s: 90 jumps. That is too many.",
+   "100s: 1 jump goes past 90. That is too big.",
+   "10s: 90 ÷ 10 = 9 jumps. All the data fits.",
+   "So circle b) 10s."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 90.",
+   "Try each scale.",
+   "10s fit."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "pic": {
+   "fp": "1u7x8ok",
+   "make": [
+    [
+     "Put the data cards in order. Find the biggest number.",
+     {
+      "k": "cards",
+      "items": [
+       "20",
+       "45",
+       "60",
+       "90"
+      ],
+      "now": [
+       3
+      ]
+     }
+    ],
+    [
+     "Take a paper strip. Mark it in 100s. The first jump goes past all the data.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 100,
+      "pts": [
+       [
+        20,
+        ""
+       ],
+       [
+        45,
+        ""
+       ],
+       [
+        60,
+        ""
+       ],
+       [
+        90,
+        ""
+       ]
+      ],
+      "lab": [
+       0,
+       100
+      ]
+     }
+    ],
+    [
+     "Mark a new strip in 10s. Put counters on 20, 45, 60 and 90.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 10,
+      "pts": [
+       [
+        20,
+        ""
+       ],
+       [
+        45,
+        ""
+       ],
+       [
+        60,
+        ""
+       ],
+       [
+        90,
+        ""
+       ]
+      ],
+      "lab": 10
+     }
+    ],
+    [
+     "Mark a strip in 1s. Is it quick to make? Can you read it from far away?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 1,
+      "pts": [
+       [
+        20,
+        ""
+       ],
+       [
+        45,
+        ""
+       ],
+       [
+        60,
+        ""
+       ],
+       [
+        90,
+        ""
+       ]
+      ],
+      "lab": "ends"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the data. The biggest number is 90. The scale must reach 90.",
+     {
+      "k": "cards",
+      "items": [
+       "20",
+       "45",
+       "60",
+       "90"
+      ],
+      "now": [
+       3
+      ]
+     }
+    ],
+    [
+     "Try 100s. There are only 2 lines, 0 and 100. Can you read 45 and 60?",
+     {
+      "k": "chart",
+      "as": "line",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       20,
+       45,
+       60,
+       90
+      ],
+      "max": 100,
+      "step": 100
+     }
+    ],
+    [
+     "Try 10s. The lines are 0, 10, 20 and on. Can you read 45 and 60 now?",
+     {
+      "k": "chart",
+      "as": "line",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       20,
+       45,
+       60,
+       90
+      ],
+      "max": 100,
+      "step": 10
+     }
+    ],
+    [
+     "Try 1s. You need 90 jumps to reach 90. Are the marks easy to count?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 90,
+      "step": 1,
+      "lab": "ends"
+     }
+    ],
+    [
+     "So circle the scale that reaches 90 and is easy to read.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "20",
+        "45",
+        "60",
+        "90"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers in 5s.",
+  "steps": [
+   "Each jump is 5.",
+   "Add 5 to 15. Then add 5 again.",
+   "So 15 + 5 = 20 and 20 + 5 = 25. Write 20, 25."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 5.",
+  "say": [
+   "Count in 5s.",
+   "Every jump is the same."
+  ],
+  "answer": "The next numbers are 20 and 25.",
+  "pic": {
+   "fp": "1ieeup4",
+   "see": [
+    [
+     "Draw the numbers on a line: 0, 5, 10, 15. What is each jump?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 5,
+      "ask": [],
+      "jumps": [
+       [
+        0,
+        5,
+        "+ 5"
+       ],
+       [
+        5,
+        10,
+        "+ 5"
+       ],
+       [
+        10,
+        15,
+        "+ 5"
+       ]
+      ],
+      "lab": [
+       0,
+       5,
+       10,
+       15,
+       30
+      ]
+     }
+    ],
+    [
+     "Each jump is 5. Jump 5 more, two times.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 5,
+      "ask": [
+       20,
+       25
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "+ 5"
+       ],
+       [
+        5,
+        10,
+        "+ 5"
+       ],
+       [
+        10,
+        15,
+        "+ 5"
+       ],
+       [
+        15,
+        20,
+        "+ 5"
+       ],
+       [
+        20,
+        25,
+        "+ 5"
+       ]
+      ],
+      "lab": [
+       0,
+       5,
+       10,
+       15,
+       30
+      ]
+     }
+    ],
+    [
+     "So add 5, and add 5 again. Write the 2 numbers.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 30,
+       "step": 5,
+       "ask": [
+        20,
+        25
+       ],
+       "jumps": [
+        [
+         0,
+         5,
+         "+ 5"
+        ],
+        [
+         5,
+         10,
+         "+ 5"
+        ],
+        [
+         10,
+         15,
+         "+ 5"
+        ],
+        [
+         15,
+         20,
+         "+ 5"
+        ],
+        [
+         20,
+         25,
+         "+ 5"
+        ]
+       ],
+       "lab": [
+        0,
+        5,
+        10,
+        15,
+        30
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15 + 5 = ?",
+        "? + 5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 125°.",
+  "steps": [
+   "Count on from 125: 125 + 5 = 130.",
+   "Then 130 + 50 = 180.",
+   "So 5 + 50 = 55. 180° − 125° = 55°."
+  ],
+  "why": "Count on to find the difference between 125 and 180.",
+  "say": [
+   "Count on from 125.",
+   "5, then 50."
+  ],
+  "answer": "180° − 125° = 55°.",
+  "pic": {
+   "fp": "hsj2ak",
+   "see": [
+    [
+     "180° is a straight line. 125° is one part. The other part is missing.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        125,
+        "125°",
+        "o"
+       ],
+       [
+        55,
+        "?",
+        "g"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Count on from 125 to 180. Jump 5 to 130. Then jump 50 to 180.",
+     {
+      "k": "open",
+      "stops": [
+       "125",
+       "130",
+       "180"
+      ],
+      "at": [
+       0,
+       5,
+       55
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 50"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the missing angle.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "125",
+        "130",
+        "180"
+       ],
+       "at": [
+        0,
+        5,
+        55
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 5"
+        ],
+        [
+         1,
+         2,
+         "+ 50"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 50 = ?°"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: the best scale for 15, 35, 50 and 75.",
+  "steps": [
+   "The biggest number is 75.",
+   "1s: 75 jumps. That is too many.",
+   "100s and 1,000s: the first jump goes past 75. They are too big.",
+   "10s: 8 jumps reach 80. All the data fits.",
+   "So circle b) 10s."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 75.",
+   "1s are too many.",
+   "100s are too big."
+  ],
+  "answer": "The best scale is b) 10s.",
+  "pic": {
+   "fp": "1c5id1n",
+   "make": [
+    [
+     "Take a paper strip. Mark it in 10s from 0 to 80.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 80,
+      "step": 10,
+      "lab": 10
+     }
+    ],
+    [
+     "Put a counter on 15, 35, 50 and 75. They all fit.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 80,
+      "step": 10,
+      "pts": [
+       [
+        15,
+        ""
+       ],
+       [
+        35,
+        ""
+       ],
+       [
+        50,
+        ""
+       ],
+       [
+        75,
+        ""
+       ]
+      ],
+      "lab": 10
+     }
+    ],
+    [
+     "Make a strip in 1s. Count the marks to 75. How long does it take?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 80,
+      "step": 1,
+      "pts": [
+       [
+        15,
+        ""
+       ],
+       [
+        35,
+        ""
+       ],
+       [
+        50,
+        ""
+       ],
+       [
+        75,
+        ""
+       ]
+      ],
+      "lab": "ends"
+     }
+    ],
+    [
+     "Make a strip in 100s. All the counters are inside 1 jump.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 100,
+      "pts": [
+       [
+        15,
+        ""
+       ],
+       [
+        35,
+        ""
+       ],
+       [
+        50,
+        ""
+       ],
+       [
+        75,
+        ""
+       ]
+      ],
+      "lab": [
+       0,
+       100
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find the biggest number: 75. The scale must reach it.",
+     {
+      "k": "cards",
+      "items": [
+       "15",
+       "35",
+       "50",
+       "75"
+      ],
+      "now": [
+       3
+      ]
+     }
+    ],
+    [
+     "Try 1,000s. All the points sit near 0. Can you read them?",
+     {
+      "k": "chart",
+      "as": "line",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       15,
+       35,
+       50,
+       75
+      ],
+      "max": 1000,
+      "step": 1000
+     }
+    ],
+    [
+     "Try 100s. There are only 2 lines. Can you read 35 and 50?",
+     {
+      "k": "chart",
+      "as": "line",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       15,
+       35,
+       50,
+       75
+      ],
+      "max": 100,
+      "step": 100
+     }
+    ],
+    [
+     "Try 10s. Count up: 10, 20, 30 ... 80. Can you read the points now?",
+     {
+      "k": "chart",
+      "as": "line",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       15,
+       35,
+       50,
+       75
+      ],
+      "max": 80,
+      "step": 10
+     }
+    ],
+    [
+     "So circle the scale that is easy to read. Remember: 1s need 75 jumps.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "15",
+        "35",
+        "50",
+        "75"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s",
+        "d) 1,000s"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: True or False for each sentence.",
+  "steps": [
+   "Time goes across, on the horizontal axis. False.",
+   "A scale can go up in 2s, 5s, 10s or 100s. False.",
+   "We join the points with straight lines. We use a ruler. True.",
+   "So circle False, False, True."
+  ],
+  "why": "Time goes across. The scale goes up in equal jumps of any size.",
+  "say": [
+   "Time goes across.",
+   "Jumps can be any size.",
+   "Join with a ruler."
+  ],
+  "answer": "False, False, True.",
+  "pic": {
+   "fp": "gaohtp",
+   "make": [
+    [
+     "Trace the 2 axes with a finger. Horizontal goes across. Vertical goes up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "arrows": [
+       [
+        0,
+        0,
+        6,
+        0,
+        "horizontal"
+       ],
+       [
+        0,
+        0,
+        0,
+        4,
+        "vertical"
+       ]
+      ]
+     }
+    ],
+    [
+     "Lay number cards for a scale: 0, 10, 20, 30. The jumps are equal. Are they 1s?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 10,
+      "jumps": [
+       [
+        0,
+        10,
+        "+ 10"
+       ],
+       [
+        10,
+        20,
+        "+ 10"
+       ],
+       [
+        20,
+        30,
+        "+ 10"
+       ]
+      ],
+      "lab": 10
+     }
+    ],
+    [
+     "Put a ruler from one point to the next. Draw along it.",
+     {
+      "k": "chart",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       4,
+       8,
+       6,
+       10
+      ],
+      "max": 10,
+      "step": 2,
+      "xl": "Time (days)",
+      "yl": "Cookies",
+      "as": "line"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at a line graph. Find the word Time. Does it go across or up?",
+     {
+      "k": "chart",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       4,
+       8,
+       6,
+       10
+      ],
+      "max": 10,
+      "step": 2,
+      "xl": "Time (days)",
+      "yl": "Cookies",
+      "as": "line"
+     }
+    ],
+    [
+     "Look at 2 scales. One goes up in 2s. One goes up in 10s.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 10,
+       "step": 2,
+       "jumps": [
+        [
+         0,
+         2,
+         "+ 2"
+        ],
+        [
+         2,
+         4,
+         "+ 2"
+        ],
+        [
+         4,
+         6,
+         "+ 2"
+        ],
+        [
+         6,
+         8,
+         "+ 2"
+        ],
+        [
+         8,
+         10,
+         "+ 2"
+        ]
+       ],
+       "lab": 2
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 50,
+       "step": 10,
+       "jumps": [
+        [
+         0,
+         10,
+         "+ 10"
+        ],
+        [
+         10,
+         20,
+         "+ 10"
+        ],
+        [
+         20,
+         30,
+         "+ 10"
+        ],
+        [
+         30,
+         40,
+         "+ 10"
+        ],
+        [
+         40,
+         50,
+         "+ 10"
+        ]
+       ],
+       "lab": 10
+      }
+     ]
+    ],
+    [
+     "Look at the lines from point to point. Are they straight or wavy?",
+     {
+      "k": "chart",
+      "cats": [
+       "Mon",
+       "Tue",
+       "Wed",
+       "Thu"
+      ],
+      "vals": [
+       4,
+       8,
+       6,
+       10
+      ],
+      "max": 10,
+      "step": 2,
+      "xl": "Time (days)",
+      "yl": "Cookies",
+      "as": "line"
+     }
+    ],
+    [
+     "So circle True or False for each sentence.",
+     {
+      "k": "tab",
+      "head": [
+       "Statement",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "Time is on the vertical axis.",
+        "?"
+       ],
+       [
+        "A scale always goes up in 1s.",
+        "?"
+       ],
+       [
+        "Join the points with a ruler.",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: which axis is for time.",
+  "steps": [
+   "A graph has 2 axes. One goes across and one goes up.",
+   "The amount goes up.",
+   "Time moves along from left to right.",
+   "So circle a) horizontal (across)."
+  ],
+  "why": "We read time from left to right, like words on a page.",
+  "say": [
+   "The amount goes up.",
+   "Time goes across."
+  ],
+  "answer": "Time goes on the a) horizontal axis.",
+  "pic": {
+   "fp": "181aj4f",
+   "make": [
+    [
+     "Lay a ruler flat on the table. It goes across: horizontal.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "arrows": [
+       [
+        0,
+        0,
+        6,
+        0,
+        "a) horizontal"
+       ]
+      ]
+     }
+    ],
+    [
+     "Hold another ruler standing up. It goes up: vertical.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "arrows": [
+       [
+        0,
+        0,
+        6,
+        0,
+        "a) horizontal"
+       ],
+       [
+        0,
+        0,
+        0,
+        4,
+        "b) vertical"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the time cards in order. We read them left to right. Which ruler do they follow?",
+     {
+      "k": "cards",
+      "items": [
+       "1:00",
+       "2:00",
+       "3:00",
+       "4:00"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 2 axes. One goes across. One goes up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ],
+      "noax": true,
+      "arrows": [
+       [
+        0,
+        0,
+        6,
+        0,
+        "a) horizontal"
+       ],
+       [
+        0,
+        0,
+        0,
+        4,
+        "b) vertical"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at a real line graph. Read the numbers going up. They are temperatures.",
+     {
+      "k": "chart",
+      "cats": [
+       "1:00",
+       "2:00",
+       "3:00",
+       "4:00"
+      ],
+      "vals": [
+       20,
+       24,
+       26,
+       22
+      ],
+      "max": 30,
+      "step": 5,
+      "yl": "°C",
+      "as": "line"
+     }
+    ],
+    [
+     "Now read under the graph: 1:00, 2:00, 3:00, 4:00. What do these tell?",
+     {
+      "k": "chart",
+      "cats": [
+       "1:00",
+       "2:00",
+       "3:00",
+       "4:00"
+      ],
+      "vals": [
+       20,
+       24,
+       26,
+       22
+      ],
+      "max": 30,
+      "step": 5,
+      "yl": "°C",
+      "as": "line",
+      "xl": "?"
+     }
+    ],
+    [
+     "So circle the axis where you see the times.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        6
+       ],
+       "y": [
+        0,
+        4
+       ],
+       "noax": true,
+       "arrows": [
+        [
+         0,
+         0,
+         6,
+         0,
+         "a) horizontal"
+        ],
+        [
+         0,
+         0,
+         0,
+         4,
+         "b) vertical"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) horizontal (across)",
+        "b) vertical (up)"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 missing numbers on the scale.",
+  "steps": [
+   "The jump is 20 − 0 = 20. Check: 40 − 20 = 20.",
+   "Add 20 to 40. Then add 20 again.",
+   "So 40 + 20 = 60 and 60 + 20 = 80. Write 60, 80."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 20.",
+  "say": [
+   "Find the jump.",
+   "Each jump is 20.",
+   "Keep the jumps equal."
+  ],
+  "answer": "The missing numbers are 60 and 80.",
+  "pic": {
+   "fp": "1u7vewq",
+   "make": [
+    [
+     "Lay the number cards in a row. Put 2 empty cards.",
+     {
+      "k": "cards",
+      "items": [
+       "0",
+       "20",
+       "40",
+       "?",
+       "?",
+       "100"
+      ],
+      "w": 6
+     }
+    ],
+    [
+     "Put a strip of 20 for each jump. 2 strips reach 40.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          20,
+          "20",
+          "o"
+         ],
+         [
+          20,
+          "20",
+          "o"
+         ],
+         [
+          60,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "40"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add more strips of 20 until you reach 100. Count along the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100",
+        "n": [
+         5,
+         20,
+         "20",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "40"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the scale. Leave 2 empty places.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 20,
+      "ask": [
+       60,
+       80
+      ],
+      "jumps": [],
+      "lab": [
+       0,
+       20,
+       40,
+       100
+      ]
+     }
+    ],
+    [
+     "Find the jump: 0 to 20 is 20. 20 to 40 is 20.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 20,
+      "ask": [
+       60,
+       80
+      ],
+      "jumps": [
+       [
+        0,
+        20,
+        "+ 20"
+       ],
+       [
+        20,
+        40,
+        "+ 20"
+       ]
+      ],
+      "lab": [
+       0,
+       20,
+       40,
+       100
+      ]
+     }
+    ],
+    [
+     "Keep the same jump. Do 5 jumps reach 100? Yes.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 20,
+      "ask": [
+       60,
+       80
+      ],
+      "jumps": [
+       [
+        0,
+        20,
+        "+ 20"
+       ],
+       [
+        20,
+        40,
+        "+ 20"
+       ],
+       [
+        40,
+        60,
+        "+ 20"
+       ],
+       [
+        60,
+        80,
+        "+ 20"
+       ],
+       [
+        80,
+        100,
+        "+ 20"
+       ]
+      ],
+      "lab": [
+       0,
+       20,
+       40,
+       100
+      ]
+     }
+    ],
+    [
+     "So add 20 to 40. Add 20 again. Write the 2 numbers.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 20,
+       "ask": [
+        60,
+        80
+       ],
+       "jumps": [
+        [
+         0,
+         20,
+         "+ 20"
+        ],
+        [
+         20,
+         40,
+         "+ 20"
+        ],
+        [
+         40,
+         60,
+         "+ 20"
+        ],
+        [
+         60,
+         80,
+         "+ 20"
+        ],
+        [
+         80,
+         100,
+         "+ 20"
+        ]
+       ],
+       "lab": [
+        0,
+        20,
+        40,
+        100
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "40 + 20 = ?",
+        "? + 20 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: the best scale for 200, 450, 700 and 900.",
+  "steps": [
+   "The biggest number is 900.",
+   "1s: 900 jumps. That is far too many.",
+   "10s: 900 ÷ 10 = 90 jumps. Still too many.",
+   "100s: 900 ÷ 100 = 9 jumps. All the data fits.",
+   "So circle c) 100s."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 900.",
+   "1s and 10s are too many.",
+   "100s fit."
+  ],
+  "answer": "The best scale is c) 100s.",
+  "pic": {
+   "fp": "1hknwf1",
+   "make": [
+    [
+     "Take a paper strip. Mark it in 10s. It is slow. You need 90 marks to get to 900.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 900,
+      "step": 10,
+      "lab": "ends"
+     }
+    ],
+    [
+     "Take a new strip. Mark it in 100s. Count: 100, 200, 300 ... 900.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1000,
+      "step": 100,
+      "lab": [
+       0,
+       200,
+       400,
+       600,
+       800,
+       1000
+      ]
+     }
+    ],
+    [
+     "Put a counter on 200, 450, 700 and 900. They all fit.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1000,
+      "step": 100,
+      "pts": [
+       [
+        200,
+        ""
+       ],
+       [
+        450,
+        ""
+       ],
+       [
+        700,
+        ""
+       ],
+       [
+        900,
+        ""
+       ]
+      ],
+      "lab": [
+       0,
+       200,
+       400,
+       600,
+       800,
+       1000
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find the biggest number: 900. The scale must reach it.",
+     {
+      "k": "cards",
+      "items": [
+       "200",
+       "450",
+       "700",
+       "900"
+      ],
+      "now": [
+       3
+      ]
+     }
+    ],
+    [
+     "Try 1s. Each jump is 1. You need 900 jumps to reach 900.",
+     {
+      "k": "tab",
+      "head": [
+       "Scale",
+       "Jumps to 900"
+      ],
+      "rows": [
+       [
+        "1s",
+        "900"
+       ],
+       [
+        "10s",
+        ""
+       ],
+       [
+        "100s",
+        ""
+       ]
+      ],
+      "hr": [
+       0
+      ]
+     }
+    ],
+    [
+     "Try 10s. 900 ÷ 10 = 90 jumps. Is that easy to draw?",
+     {
+      "k": "tab",
+      "head": [
+       "Scale",
+       "Jumps to 900"
+      ],
+      "rows": [
+       [
+        "1s",
+        "900"
+       ],
+       [
+        "10s",
+        "90"
+       ],
+       [
+        "100s",
+        ""
+       ]
+      ],
+      "hr": [
+       1
+      ]
+     }
+    ],
+    [
+     "Try 100s. 900 ÷ 100 = 9 jumps. Can you read the points?",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Scale",
+        "Jumps to 900"
+       ],
+       "rows": [
+        [
+         "1s",
+         "900"
+        ],
+        [
+         "10s",
+         "90"
+        ],
+        [
+         "100s",
+         "9"
+        ]
+       ],
+       "hr": [
+        2
+       ]
+      },
+      {
+       "k": "chart",
+       "as": "line",
+       "cats": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+       ],
+       "vals": [
+        200,
+        450,
+        700,
+        900
+       ],
+       "max": 1000,
+       "step": 100
+      }
+     ]
+    ],
+    [
+     "So circle the scale that reaches 900 in a few jumps.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Scale",
+        "Jumps to 900"
+       ],
+       "rows": [
+        [
+         "1s",
+         "900"
+        ],
+        [
+         "10s",
+         "90"
+        ],
+        [
+         "100s",
+         "9"
+        ]
+       ],
+       "hr": []
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the mistake in Ali's scale.",
+  "steps": [
+   "0 to 10 is 10. 10 to 20 is 10.",
+   "20 to 40 is 20. This jump is too big.",
+   "The number after 20 must be 10 more.",
+   "So 20 + 10 = 30. Ali missed 30. All the jumps must be 10."
+  ],
+  "why": "On a scale, every jump must be the same size.",
+  "say": [
+   "Check each jump.",
+   "The jumps must be equal."
+  ],
+  "answer": "Ali missed 30. The jumps must all be the same: 10s.",
+  "pic": {
+   "fp": "4lh3x0",
+   "make": [
+    [
+     "Lay Ali's number cards in a row.",
+     {
+      "k": "cards",
+      "items": [
+       "0",
+       "10",
+       "20",
+       "40",
+       "50"
+      ]
+     }
+    ],
+    [
+     "Put a strip of 10 for each jump. Go from 20 to 40. How many strips fit there?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "o"
+         ],
+         [
+          10,
+          "10",
+          "o"
+         ],
+         [
+          20,
+          "?",
+          "w"
+         ],
+         [
+          10,
+          "10",
+          "o"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "20"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "2 strips fit. A number card is missing between them. Put an empty card there.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           10,
+           "10",
+           "o"
+          ],
+          [
+           10,
+           "10",
+           "o"
+          ],
+          [
+           10,
+           "10",
+           "g"
+          ],
+          [
+           10,
+           "10",
+           "g"
+          ],
+          [
+           10,
+           "10",
+           "o"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "20"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "0",
+        "10",
+        "20",
+        "?",
+        "40",
+        "50"
+       ],
+       "w": 6
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Draw Ali's scale. The marks are equally spaced.",
+     {
+      "k": "open",
+      "stops": [
+       "0",
+       "10",
+       "20",
+       "40",
+       "50"
+      ],
+      "jumps": []
+     }
+    ],
+    [
+     "Write each jump: + 10, + 10, + 20, + 10. Are the jumps all the same?",
+     {
+      "k": "open",
+      "stops": [
+       "0",
+       "10",
+       "20",
+       "40",
+       "50"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 10"
+       ],
+       [
+        1,
+        2,
+        "+ 10"
+       ],
+       [
+        2,
+        3,
+        "+ 20"
+       ],
+       [
+        3,
+        4,
+        "+ 10"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a scale with every jump 10. One mark has no number on Ali's scale.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "0",
+        "10",
+        "20",
+        "40",
+        "50"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 10"
+        ],
+        [
+         1,
+         2,
+         "+ 10"
+        ],
+        [
+         2,
+         3,
+         "+ 20"
+        ],
+        [
+         3,
+         4,
+         "+ 10"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 50,
+       "step": 10,
+       "ask": [
+        30
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "+ 10"
+        ],
+        [
+         10,
+         20,
+         "+ 10"
+        ],
+        [
+         20,
+         30,
+         "+ 10"
+        ],
+        [
+         30,
+         40,
+         "+ 10"
+        ],
+        [
+         40,
+         50,
+         "+ 10"
+        ]
+       ],
+       "lab": [
+        0,
+        10,
+        20,
+        40,
+        50
+       ]
+      }
+     ]
+    ],
+    [
+     "So write the number that Ali missed. Then write what a scale needs.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 50,
+       "step": 10,
+       "ask": [
+        30
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "+ 10"
+        ],
+        [
+         10,
+         20,
+         "+ 10"
+        ],
+        [
+         20,
+         30,
+         "+ 10"
+        ],
+        [
+         30,
+         40,
+         "+ 10"
+        ],
+        [
+         40,
+         50,
+         "+ 10"
+        ]
+       ],
+       "lab": [
+        0,
+        10,
+        20,
+        40,
+        50
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 + 10 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the water at hours 1, 2 and 3, and when the tank is empty.",
+  "steps": [
+   "Hour 1: 50 − 10 = 40 liters.",
+   "Hour 2: 40 − 10 = 30 liters.",
+   "Hour 3: 30 − 10 = 20 liters.",
+   "Empty: how many 10s are in 50? Divide.",
+   "So 50 ÷ 10 = 5. The water is 40, 30, 20 liters. The tank is empty at hour 5."
+  ],
+  "why": "The same amount leaks out each hour. We take 10 away again and again.",
+  "say": [
+   "Take away 10 each hour.",
+   "Stop at 0.",
+   "Count the hours."
+  ],
+  "answer": "The water is 40, 30 and 20 liters. The tank is empty at hour 5.",
+  "pic": {
+   "fp": "1d4mexz",
+   "make": [
+    [
+     "Fill a tank with 50 liters. Each mark is 10 liters.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 50,
+        "t": "start"
+       }
+      ]
+     }
+    ],
+    [
+     "Hour 1: let 10 liters out. The water goes down 1 mark.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 50,
+        "t": "start"
+       },
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 40,
+        "t": "hour 1"
+       }
+      ]
+     }
+    ],
+    [
+     "Hours 2 and 3: let 10 out each time. Read the marks.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 50,
+        "t": "start"
+       },
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 40,
+        "t": "hour 1"
+       },
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 30,
+        "t": "hour 2"
+       },
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 20,
+        "t": "hour 3"
+       }
+      ]
+     }
+    ],
+    [
+     "Keep going until the tank is empty. Count the hours.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 20,
+        "t": "hour 3"
+       },
+       {
+        "max": 50,
+        "step": 10,
+        "lab": 50,
+        "lev": 0,
+        "t": "empty"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 50 liters and 10 liters each hour.",
+     {
+      "k": "story",
+      "nums": [
+       "50 liters",
+       "10 liters each hour"
+      ],
+      "q": "How much water at hours 1, 2 and 3? When is it empty?"
+     }
+    ],
+    [
+     "Start at 50. Hour 1: jump back 10.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "ask": [
+       40
+      ],
+      "jumps": [
+       [
+        50,
+        40,
+        "hour 1"
+       ]
+      ],
+      "lab": [
+       0,
+       50
+      ]
+     }
+    ],
+    [
+     "Hour 2: jump back 10 more. Hour 3: jump back 10 more.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "ask": [
+       40,
+       30,
+       20
+      ],
+      "jumps": [
+       [
+        50,
+        40,
+        "hour 1"
+       ],
+       [
+        40,
+        30,
+        "hour 2"
+       ],
+       [
+        30,
+        20,
+        "hour 3"
+       ]
+      ],
+      "lab": [
+       0,
+       50
+      ]
+     }
+    ],
+    [
+     "Keep jumping back 10 until 0. The tank is empty at 0. Count all the jumps.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 50,
+      "step": 10,
+      "ask": [
+       40,
+       30,
+       20
+      ],
+      "jumps": [
+       [
+        50,
+        40,
+        "hour 1"
+       ],
+       [
+        40,
+        30,
+        "hour 2"
+       ],
+       [
+        30,
+        20,
+        "hour 3"
+       ],
+       [
+        20,
+        10,
+        "?"
+       ],
+       [
+        10,
+        0,
+        "?"
+       ]
+      ],
+      "lab": [
+       0,
+       50
+      ]
+     }
+    ],
+    [
+     "So write the water at each hour. Then write the hour when it is empty.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 50,
+       "step": 10,
+       "ask": [
+        40,
+        30,
+        20
+       ],
+       "jumps": [
+        [
+         50,
+         40,
+         "hour 1"
+        ],
+        [
+         40,
+         30,
+         "hour 2"
+        ],
+        [
+         30,
+         20,
+         "hour 3"
+        ],
+        [
+         20,
+         10,
+         "?"
+        ],
+        [
+         10,
+         0,
+         "?"
+        ]
+       ],
+       "lab": [
+        0,
+        50
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Hour",
+        "0",
+        "1",
+        "2",
+        "3",
+        "?"
+       ],
+       "rows": [
+        [
+         "Liters",
+         "50",
+         "?",
+         "?",
+         "?",
+         "0"
+        ]
+       ],
+       "first": true
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

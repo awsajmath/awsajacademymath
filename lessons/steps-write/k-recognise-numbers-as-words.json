@@ -76,5 +76,108 @@
    "10 is bigger."
   ],
   "answer": "10 is bigger than 6. Circle 10."
+ },
+ "exit-1": {
+  "goal": "We find: the word for 5.",
+  "steps": [
+   "Four is the word for 4.",
+   "Nine is the word for 9.",
+   "Five is the word for 5.",
+   "So circle five."
+  ],
+  "why": "We say five when we count 5 things.",
+  "say": [
+   "Four is 4.",
+   "Five is 5.",
+   "Nine is 9."
+  ],
+  "answer": "The word for 5 is five."
+ },
+ "pre-1": {
+  "goal": "We find: the number 9.",
+  "steps": [
+   "Look at the shape of each number.",
+   "9 has a loop at the top.",
+   "6 has a loop at the bottom.",
+   "So circle the 9."
+  ],
+  "why": "9 is how we write the number nine.",
+  "say": [
+   "9 has a loop on top.",
+   "This is nine."
+  ],
+  "answer": "The number is 9, nine."
+ },
+ "wedo-2": {
+  "goal": "We find: the number for seven and for zero.",
+  "steps": [
+   "Count seven dots: 1, 2, 3, 4, 5, 6, 7.",
+   "Zero means no dots.",
+   "So write 7 for seven and 0 for zero."
+  ],
+  "why": "Seven is 5 and 2 more. Zero is none.",
+  "say": [
+   "Seven is 7.",
+   "Zero is 0."
+  ],
+  "answer": "Seven is 7. Zero is 0."
+ },
+ "youdo-0": {
+  "goal": "We find: the number for one and for ten.",
+  "steps": [
+   "One is just 1 dot.",
+   "Ten fills the frame. It is a 1 and a 0.",
+   "So write 1 for one and 10 for ten."
+  ],
+  "why": "One is 1 dot. Ten fills a ten frame.",
+  "say": [
+   "One is 1.",
+   "Ten is 10."
+  ],
+  "answer": "One is 1. Ten is 10."
+ },
+ "youdo-1": {
+  "goal": "We find: the number for four and for six.",
+  "steps": [
+   "Count four dots: 1, 2, 3, 4.",
+   "Count six dots: 1, 2, 3, 4, 5, 6.",
+   "So write 4 for four and 6 for six."
+  ],
+  "why": "Four is 1 less than 5. Six is 1 more than 5.",
+  "say": [
+   "Four is 4.",
+   "Six is 6."
+  ],
+  "answer": "Four is 4. Six is 6."
+ },
+ "youdo-2": {
+  "goal": "We find: the number for two and for nine.",
+  "steps": [
+   "Count two dots: 1, 2.",
+   "Nine is 1 less than 10. Count: 7, 8, 9.",
+   "So write 2 for two and 9 for nine."
+  ],
+  "why": "Two is 2 dots. Nine is 1 less than 10.",
+  "say": [
+   "Two is 2.",
+   "Nine is 9."
+  ],
+  "answer": "Two is 2. Nine is 9."
+ },
+ "youdo-7": {
+  "goal": "We find: the word for 7.",
+  "steps": [
+   "Six is the word for 6.",
+   "Ten is the word for 10.",
+   "Seven is the word for 7.",
+   "So circle seven."
+  ],
+  "why": "We say seven when we count 7 things.",
+  "say": [
+   "Six is 6.",
+   "Seven is 7.",
+   "Ten is 10."
+  ],
+  "answer": "The word for 7 is seven."
  }
 }

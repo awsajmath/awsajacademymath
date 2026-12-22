@@ -416,5 +416,34 @@
    "The missing outputs are 8 and 11."
   ],
   "answer": "The missing outputs are 8 and 11."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 386.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "8 tens and 1 more is 9 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 386 is 396."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 386 + 10.",
+   "10 more than 386 is 396."
+  ],
+  "answer": "10 more than 386 is 396."
+ },
+ "pre-0": {
+  "goal": "We find: 8 + ? = 12",
+  "steps": [
+   "Start at 8. Count up to 12.",
+   "8, 9, 10, 11, 12. That is 4 jumps.",
+   "So 8 + 4 = 12."
+  ],
+  "why": "8 and 4 are the 2 parts of 12.",
+  "say": [
+   "The missing number is 4.",
+   "8 + 4 = 12."
+  ],
+  "answer": "8 + 4 = 12."
  }
 }

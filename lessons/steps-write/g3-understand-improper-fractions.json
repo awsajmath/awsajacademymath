@@ -48,5 +48,20 @@
   ],
   "answer": "5/6 is the greater fraction.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-0": {
+  "goal": "We find: 57 + 26 = ?",
+  "steps": [
+   "Add the tens: 50 + 20 = 70.",
+   "Add the ones: 7 + 6 = 13.",
+   "Put them together: 70 + 13 = 83.",
+   "So 57 + 26 = 83."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "57 + 26 = 83."
+  ],
+  "answer": "57 + 26 = 83."
  }
 }

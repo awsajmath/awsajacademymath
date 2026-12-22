@@ -391,5 +391,19 @@
    "63 − 28 = 35."
   ],
   "answer": "63 − 28 = 35."
+ },
+ "pre-2": {
+  "goal": "We find: what the 3 is worth in 38.",
+  "steps": [
+   "The 3 is in the tens column.",
+   "3 tens: 10, 20, 30.",
+   "So the 3 is worth 30."
+  ],
+  "why": "3 tens is 30.",
+  "say": [
+   "The 3 is 3 tens.",
+   "3 tens is 30."
+  ],
+  "answer": "The 3 in 38 is worth 30."
  }
 }

@@ -105,5 +105,1222 @@
    "24 ÷ 6 = 4."
   ],
   "answer": "24 ÷ 2 = 12, 12 ÷ 3 = 4, 24 ÷ 6 = 4."
+ },
+ "pre-0": {
+  "goal": "We find: 60 ÷ 3.",
+  "steps": [
+   "6 ÷ 3 = 2.",
+   "60 is 6 tens. 6 tens ÷ 3 = 2 tens.",
+   "So 60 ÷ 3 = 20."
+  ],
+  "why": "60 is 10 times 6. The answer is 10 times bigger too.",
+  "say": [
+   "60 is 6 tens.",
+   "6 tens ÷ 3 is 2 tens."
+  ],
+  "answer": "60 ÷ 3 = 20.",
+  "pic": {
+   "fp": "a991j6",
+   "see": [
+    [
+     "Share 6 ones into 3 equal rows. Each row has 2 ones.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "O": 2
+       },
+       {
+        "O": 2
+       },
+       {
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "60 is 6 tens. Share 6 tens into 3 equal rows. Each row has 2 tens.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       }
+      ]
+     }
+    ],
+    [
+     "So write how much 1 row of 2 tens is worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O",
+       "cnt": [
+        {
+         "T": 2
+        },
+        {
+         "T": 2
+        },
+        {
+         "T": 2
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "60 ÷ 3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the missing number in 8 = 2 × ?.",
+  "steps": [
+   "Share 8 into 2 equal rows. Put 1 in each row, then 1 more in each row.",
+   "Count in 2s until you reach 8: 2, 4, 6, 8.",
+   "So each row has 4. 8 = 2 × 4."
+  ],
+  "why": "2 equal rows of 4 make 8.",
+  "say": [
+   "8 is 2 equal rows.",
+   "Each row has 4."
+  ],
+  "answer": "8 = 2 × 4.",
+  "pic": {
+   "fp": "3hmzz",
+   "see": [
+    [
+     "Draw 8 dots.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "top": "8"
+     }
+    ],
+    [
+     "Put the 8 dots in 2 equal rows.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 4,
+      "side": "2",
+      "top": "?"
+     }
+    ],
+    [
+     "So count the dots in 1 row. Write the number.",
+     {
+      "+": 1,
+      "hr": [
+       0
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 150 ÷ 5, 1,500 ÷ 5 and 1,515 ÷ 5.",
+  "steps": [
+   "15 ÷ 5 = 3.",
+   "15 tens ÷ 5 = 3 tens. 150 ÷ 5 = 30.",
+   "15 hundreds ÷ 5 = 3 hundreds. 1,500 ÷ 5 = 300.",
+   "1,515 is 1,500 and 15.",
+   "So 1,515 ÷ 5 = 300 + 3 = 303. The answers are 30, 300 and 303."
+  ],
+  "why": "The fact 15 ÷ 5 = 3 also works for tens and hundreds.",
+  "say": [
+   "15 tens ÷ 5 is 3 tens.",
+   "15 hundreds ÷ 5 is 3 hundreds.",
+   "1,515 is 1,500 and 15."
+  ],
+  "answer": "150 ÷ 5 = 30, 1,500 ÷ 5 = 300 and 1,515 ÷ 5 = 303.",
+  "pic": {
+   "fp": "1p18s7",
+   "make": [
+    [
+     "Take 15 ones. Share them into 5 rows. Each row gets 3 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "O": 3
+       },
+       {
+        "O": 3
+       },
+       {
+        "O": 3
+       },
+       {
+        "O": 3
+       },
+       {
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Take 15 tens. Share them into 5 rows. Each row gets 3 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 3
+       },
+       {
+        "T": 3
+       },
+       {
+        "T": 3
+       },
+       {
+        "T": 3
+       },
+       {
+        "T": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Take 15 hundreds. Share them into 5 rows. Each row gets 3 hundreds.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3
+       },
+       {
+        "H": 3
+       },
+       {
+        "H": 3
+       },
+       {
+        "H": 3
+       },
+       {
+        "H": 3
+       }
+      ]
+     }
+    ],
+    [
+     "1,515 is 15 hundreds and 15 ones. Share both. Look at 1 row.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "O": 3
+       },
+       {
+        "H": 3,
+        "O": 3
+       },
+       {
+        "H": 3,
+        "O": 3
+       },
+       {
+        "H": 3,
+        "O": 3
+       },
+       {
+        "H": 3,
+        "O": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "We know 15 ÷ 5 = 3. Draw 15 ones in 5 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "15 ones",
+        "n": [
+         5,
+         3,
+         "3 ones",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "150 is 15 tens. The parts are the same, but we count tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "15 tens",
+        "n": [
+         5,
+         3,
+         "3 tens",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1,500 is 15 hundreds. Now we count hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "15 hundreds",
+        "n": [
+         5,
+         3,
+         "3 hundreds",
+         "p"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Split 1,515 into 1,500 and 15. Divide each one by 5.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "1,515",
+        "1,515"
+       ],
+       [
+        "1,500",
+        "1,500"
+       ],
+       [
+        "15",
+        "15"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write each answer. For the last one, put the 2 parts together.",
+     {
+      "k": "eq",
+      "rows": [
+       "150 ÷ 5 = ?",
+       "1,500 ÷ 5 = ?",
+       "1,515 ÷ 5 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: which way is the same as ÷ 8?",
+  "steps": [
+   "Multiply the two divisors. We need 8.",
+   "4 × 4 = 16. No.",
+   "2 × 4 = 8. Yes.",
+   "6 × 2 = 12. No.",
+   "So circle ÷ 2, then ÷ 4."
+  ],
+  "why": "2 parts, each cut into 4, make 8 equal parts.",
+  "say": [
+   "Multiply the two divisors.",
+   "2 times 4 is 8."
+  ],
+  "answer": "÷ 2, then ÷ 4 is the same as ÷ 8.",
+  "pic": {
+   "fp": "1q39hf3",
+   "make": [
+    [
+     "Take a paper strip. Mark 8 equal parts. This is ÷ 8.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        8,
+        null,
+        "o",
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Take a new strip. Mark 4 parts. Then cut each part into 4. Count the parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        4,
+        null,
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Take a new strip. Mark 2 parts. Then cut each part into 4. Count the parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        2,
+        null,
+        "o",
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "Take a new strip. Mark 6 parts. Then cut each part into 2. Count the parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        0,
+        6,
+        null,
+        "o",
+        2
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Test with one number: 48. 48 ÷ 8 = 6. The right way must also give 6.",
+     {
+      "k": "mach",
+      "in": "48",
+      "ops": [
+       "÷ 8"
+      ],
+      "out": "6"
+     }
+    ],
+    [
+     "÷ 4, then ÷ 4: 48, 12, 3. Is it 6?",
+     [
+      {
+       "k": "mach",
+       "in": "48",
+       "ops": [
+        "÷ 8"
+       ],
+       "out": "6"
+      },
+      {
+       "k": "mach",
+       "in": "48",
+       "ops": [
+        "÷ 4",
+        "÷ 4"
+       ],
+       "mid": [
+        "12"
+       ],
+       "out": "3"
+      }
+     ]
+    ],
+    [
+     "÷ 2, then ÷ 4: 48, 24, 6. Is it 6?",
+     [
+      {
+       "k": "mach",
+       "in": "48",
+       "ops": [
+        "÷ 8"
+       ],
+       "out": "6"
+      },
+      {
+       "k": "mach",
+       "in": "48",
+       "ops": [
+        "÷ 2",
+        "÷ 4"
+       ],
+       "mid": [
+        "24"
+       ],
+       "out": "6"
+      }
+     ]
+    ],
+    [
+     "÷ 6, then ÷ 2: 48, 8, 4. Is it 6?",
+     [
+      {
+       "k": "mach",
+       "in": "48",
+       "ops": [
+        "÷ 8"
+       ],
+       "out": "6"
+      },
+      {
+       "k": "mach",
+       "in": "48",
+       "ops": [
+        "÷ 6",
+        "÷ 2"
+       ],
+       "mid": [
+        "8"
+       ],
+       "out": "4"
+      }
+     ]
+    ],
+    [
+     "So circle the way that gives the same number as ÷ 8.",
+     {
+      "k": "cards",
+      "items": [
+       "÷ 4, then ÷ 4",
+       "÷ 2, then ÷ 4",
+       "÷ 6, then ÷ 2"
+      ],
+      "w": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 180 ÷ 3, 1,800 ÷ 3 and 1,818 ÷ 3.",
+  "steps": [
+   "18 ÷ 3 = 6.",
+   "18 tens ÷ 3 = 6 tens. 180 ÷ 3 = 60.",
+   "18 hundreds ÷ 3 = 6 hundreds. 1,800 ÷ 3 = 600.",
+   "1,818 is 1,800 and 18.",
+   "So 1,818 ÷ 3 = 600 + 6 = 606. The answers are 60, 600 and 606."
+  ],
+  "why": "The fact 18 ÷ 3 = 6 also works for tens and hundreds.",
+  "say": [
+   "18 tens ÷ 3 is 6 tens.",
+   "18 hundreds ÷ 3 is 6 hundreds.",
+   "1,818 is 1,800 and 18."
+  ],
+  "answer": "180 ÷ 3 = 60, 1,800 ÷ 3 = 600 and 1,818 ÷ 3 = 606.",
+  "pic": {
+   "fp": "1g0uagk",
+   "make": [
+    [
+     "Take 18 ones. Share them into 3 rows. Each row gets 6 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "O": 6
+       },
+       {
+        "O": 6
+       },
+       {
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Take 18 tens. Share them into 3 rows. Each row gets 6 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 6
+       },
+       {
+        "T": 6
+       },
+       {
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Take 18 hundreds. Share them into 3 rows. Each row gets 6 hundreds.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6
+       },
+       {
+        "H": 6
+       },
+       {
+        "H": 6
+       }
+      ]
+     }
+    ],
+    [
+     "1,818 is 18 hundreds and 18 ones. Share both. Look at 1 row.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "O": 6
+       },
+       {
+        "H": 6,
+        "O": 6
+       },
+       {
+        "H": 6,
+        "O": 6
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "We know 18 ÷ 3 = 6. Draw 18 ones in 3 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "18 ones",
+        "n": [
+         3,
+         6,
+         "6 ones",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "180 is 18 tens. The parts are the same, but we count tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "18 tens",
+        "n": [
+         3,
+         6,
+         "6 tens",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1,800 is 18 hundreds. Now we count hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "18 hundreds",
+        "n": [
+         3,
+         6,
+         "6 hundreds",
+         "p"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Split 1,818 into 1,800 and 18. Divide each one by 3.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "1,818",
+        "1,818"
+       ],
+       [
+        "1,800",
+        "1,800"
+       ],
+       [
+        "18",
+        "18"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write each answer. For the last one, put the 2 parts together.",
+     {
+      "k": "eq",
+      "rows": [
+       "180 ÷ 3 = ?",
+       "1,800 ÷ 3 = ?",
+       "1,818 ÷ 3 = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 3,224 ÷ 4 and 567 ÷ 9 in an efficient way.",
+  "steps": [
+   "4 = 2 × 2. Halve two times: 3,224 ÷ 2 = 1,612.",
+   "1,612 ÷ 2 = 806. This is 3,224 ÷ 4.",
+   "9 = 3 × 3. Divide by 3 two times: 567 ÷ 3 = 189.",
+   "So 189 ÷ 3 = 63. The answers are 806 and 63."
+  ],
+  "why": "Two small divisions are easier than one big division.",
+  "say": [
+   "÷ 4 is halve, then halve.",
+   "For ÷ 9, use ÷ 3 twice."
+  ],
+  "answer": "3,224 ÷ 4 = 806 and 567 ÷ 9 = 63.",
+  "pic": {
+   "fp": "1cabyjj",
+   "make": [
+    [
+     "Make 3,224: 3 thousands, 2 hundreds, 2 tens, 4 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 2,
+        "T": 2,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "4 = 2 × 2. Share into 2 rows. Exchange 1 thousand for 10 hundreds. Each row is 1,612.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 6,
+        "T": 1,
+        "O": 2
+       },
+       {
+        "Th": 1,
+        "H": 6,
+        "T": 1,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "9 = 3 × 3. Make 567. Share it into 3 rows. Exchange when you need to. Each row is 189.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 8,
+        "O": 9
+       },
+       {
+        "H": 1,
+        "T": 8,
+        "O": 9
+       },
+       {
+        "H": 1,
+        "T": 8,
+        "O": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 row of each. Share 1,612 into 2 again. Share 189 into 3 again.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 1,
+         "H": 6,
+         "T": 1,
+         "O": 2
+        }
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "H": 1,
+         "T": 8,
+         "O": 9
+        }
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "3,224 ÷ 4: cut the bar in half. Each half is 1,612.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,224",
+        "n": [
+         2,
+         1612,
+         "1,612",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 = 2 × 2. Cut each half in half again. That is 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,224",
+        "n": [
+         4,
+         806,
+         [
+          "",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 4,
+        "under": [
+         [
+          0,
+          1,
+          "1,612"
+         ],
+         [
+          2,
+          3,
+          "1,612"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "567 ÷ 9: cut the bar into 3 parts. Each part is 189.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "567",
+        "n": [
+         3,
+         189,
+         "189",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "9 = 3 × 3. Cut each part into 3 again. That is 9 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "567",
+        "n": [
+         9,
+         63,
+         [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "g"
+        ],
+        "shade": 9,
+        "under": [
+         [
+          0,
+          2,
+          "189"
+         ],
+         [
+          3,
+          5,
+          "189"
+         ],
+         [
+          6,
+          8,
+          "189"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how much 1 small part is in each bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3,224",
+        "n": [
+         4,
+         806,
+         [
+          "?",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          1,
+          "1,612"
+         ],
+         [
+          2,
+          3,
+          "1,612"
+         ]
+        ]
+       },
+       {
+        "top": "567",
+        "n": [
+         9,
+         63,
+         [
+          "?",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "g"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          2,
+          "189"
+         ],
+         [
+          3,
+          5,
+          "189"
+         ],
+         [
+          6,
+          8,
+          "189"
+         ]
+        ]
+       }
+      ],
+      "fit": true
+     }
+    ]
+   ]
+  },
+  "note": "Other efficient ways are fine, for example 3,200 ÷ 4 and 24 ÷ 4, or 540 ÷ 9 and 27 ÷ 9."
+ },
+ "youdo-7": {
+  "goal": "We find: the digits from 2 to 9 that divide 2,436 with no remainder.",
+  "steps": [
+   "2,436 is 2,400 and 36. 2, 3, 4 and 6 divide both parts.",
+   "5: 2,435 is in the 5s. The remainder is 1. No.",
+   "7: 7 × 348 = 2,436. Yes.",
+   "8: 2,432 is in the 8s. The remainder is 4. No.",
+   "9: 2,430 is in the 9s. The remainder is 6. No.",
+   "So the digits are 2, 3, 4, 6 and 7."
+  ],
+  "why": "A digit works when nothing is left over.",
+  "say": [
+   "Test each digit from 2 to 9.",
+   "5, 8 and 9 leave a remainder."
+  ],
+  "answer": "2, 3, 4, 6 and 7 can go in the box.",
+  "pic": {
+   "fp": "hmp7a6",
+   "make": [
+    [
+     "Make 2,436: 2 thousands, 4 hundreds, 3 tens, 6 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 4,
+        "T": 3,
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Test 2. Share into 2 rows. Exchange 1 ten for 10 ones. Nothing is left over.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 2,
+        "T": 1,
+        "O": 8
+       },
+       {
+        "Th": 1,
+        "H": 2,
+        "T": 1,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Test 3. Exchange the thousands for hundreds. Share into 3 rows. Is any left over?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 8,
+        "T": 1,
+        "O": 2
+       },
+       {
+        "H": 8,
+        "T": 1,
+        "O": 2
+       },
+       {
+        "H": 8,
+        "T": 1,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Put out cards 2 to 9. Test each one. Turn a card over if some are left over.",
+     {
+      "k": "cards",
+      "items": [
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "w": 8
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Split 2,436 into 2,400 and 36. Test 2, 3, 4 and 6 on each part.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "2,400",
+       "36",
+       "Left over"
+      ],
+      "rows": [
+       [
+        "÷ 2",
+        "1,200",
+        "18",
+        "0"
+       ],
+       [
+        "÷ 3",
+        "800",
+        "12",
+        "0"
+       ],
+       [
+        "÷ 4",
+        "600",
+        "9",
+        "0"
+       ],
+       [
+        "÷ 6",
+        "400",
+        "6",
+        "0"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "Test 5, 8 and 9. Find the last number before 2,436 in the 5s, 8s and 9s. Some are left over.",
+     {
+      "k": "line",
+      "lo": 2428,
+      "hi": 2438,
+      "step": 1,
+      "lab": 2,
+      "pts": [
+       [
+        2430,
+        "in the 9s"
+       ],
+       [
+        2432,
+        "in the 8s"
+       ],
+       [
+        2435,
+        "in the 5s"
+       ],
+       [
+        2436,
+        "2,436",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Test 7. 2,415 is 345 sevens. Jump on in 7s. Do we land on 2,436?",
+     {
+      "k": "line",
+      "lo": 2415,
+      "hi": 2443,
+      "step": 1,
+      "lab": 7,
+      "jumps": [
+       [
+        2415,
+        2422,
+        "7"
+       ],
+       [
+        2422,
+        2429,
+        "7"
+       ],
+       [
+        2429,
+        2436,
+        "7"
+       ]
+      ],
+      "pts": [
+       [
+        2436,
+        "2,436",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every digit that leaves 0 left over.",
+     {
+      "k": "cards",
+      "items": [
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      "w": 8
+     }
+    ]
+   ]
+  }
  }
 }

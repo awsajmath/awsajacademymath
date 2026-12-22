@@ -263,5 +263,35 @@
    "Circle QR 3."
   ],
   "answer": "QR 3"
+ },
+ "warm-1": {
+  "goal": "We decide: which is more, 384 or 348?",
+  "steps": [
+   "The hundreds are the same: 3.",
+   "Look at the tens: 8 and 4. 8 is more.",
+   "So 384 > 348."
+  ],
+  "why": "384 is greater than 348.",
+  "say": [
+   "Start with the greatest place.",
+   "384 is greater than 348."
+  ],
+  "answer": "384 > 348."
+ },
+ "youdo-5": {
+  "goal": "We decide: is the total QR 3 and 90 dh?",
+  "steps": [
+   "Riyals: 2 + 1 = 3.",
+   "Dirhams: 60 + 30 = 90.",
+   "90 dh is less than 100 dh. There is no new riyal.",
+   "So the sentence is True."
+  ],
+  "why": "We add riyals to riyals and dirhams to dirhams.",
+  "say": [
+   "2 + 1 = 3 riyals.",
+   "60 + 30 = 90 dirhams.",
+   "It is true."
+  ],
+  "answer": "True. The total is QR 3 and 90 dh."
  }
 }

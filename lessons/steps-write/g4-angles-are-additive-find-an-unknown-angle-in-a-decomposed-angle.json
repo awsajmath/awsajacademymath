@@ -322,5 +322,150 @@
    "456 + 278 = 734."
   ],
   "answer": "456 + 278 = 734."
+ },
+ "pre-1": {
+  "goal": "We find: 45 + 30.",
+  "steps": [
+   "30 is 3 tens.",
+   "4 tens + 3 tens = 7 tens. The 5 ones stay.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "Adding tens changes the tens digit. The ones stay the same.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same."
+  ],
+  "answer": "45 + 30 = 75.",
+  "pic": {
+   "fp": "yjdp4m",
+   "see": [
+    [
+     "Start at 45. 30 is 3 tens.",
+     [
+      {
+       "k": "line",
+       "lo": 40,
+       "hi": 80,
+       "step": 5,
+       "lab": 5,
+       "pts": [
+        [
+         45,
+         ""
+        ]
+       ],
+       "hide": [
+        75
+       ],
+       "ask": []
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           10,
+           "10"
+          ],
+          [
+           10,
+           "10"
+          ],
+          [
+           10,
+           "10"
+          ]
+         ],
+         "top": "30"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Make 3 jumps of 10. Say each number you land on.",
+     {
+      "k": "line",
+      "lo": 40,
+      "hi": 80,
+      "step": 5,
+      "lab": 5,
+      "pts": [
+       [
+        45,
+        ""
+       ]
+      ],
+      "hide": [],
+      "ask": [
+       75
+      ],
+      "jumps": [
+       [
+        45,
+        55,
+        "+ 10"
+       ],
+       [
+        55,
+        65,
+        "+ 10"
+       ],
+       [
+        65,
+        75,
+        "+ 10"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number where the last jump lands.",
+     [
+      {
+       "k": "line",
+       "lo": 40,
+       "hi": 80,
+       "step": 5,
+       "lab": 5,
+       "pts": [
+        [
+         45,
+         ""
+        ]
+       ],
+       "hide": [],
+       "ask": [
+        75
+       ],
+       "jumps": [
+        [
+         45,
+         55,
+         "+ 10"
+        ],
+        [
+         55,
+         65,
+         "+ 10"
+        ],
+        [
+         65,
+         75,
+         "+ 10"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "45 + 30 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

@@ -356,5 +356,22 @@
    "The higher tower is taller."
   ],
   "answer": "The 1st tower is taller."
+ },
+ "pre-2": {
+  "goal": "We find: which number is fourteen?",
+  "steps": [
+   "Say four-TEEN.",
+   "Fourteen is 1 ten and 4 ones.",
+   "41 has 4 tens. No.",
+   "14 has 1 ten and 4 ones. Yes.",
+   "So fourteen is 14. Circle 14."
+  ],
+  "why": "The tens come first: 1 ten and 4 ones is 14.",
+  "say": [
+   "Fourteen is 1 ten, 4 ones.",
+   "Fourteen is 14.",
+   "41 is forty-one."
+  ],
+  "answer": "Fourteen is 14."
  }
 }

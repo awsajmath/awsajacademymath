@@ -134,7 +134,184 @@
    "Each step adds 1 hundred.",
    "45,520, then 45,620."
   ],
-  "answer": "The next numbers are 45,520 and 45,620."
+  "answer": "The next numbers are 45,520 and 45,620.",
+  "pic": {
+   "fp": "jztizc",
+   "make": [
+    [
+     "Build 45,320 with counters.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 4,
+        "Th": 5,
+        "H": 3,
+        "T": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Add 1 hundred. Now it is 45,420. Only the hundreds change.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 4,
+        "Th": 5,
+        "H": 4,
+        "T": 2
+       }
+      ],
+      "add": {
+       "H": 1
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Add 1 more hundred. Say the new number. Do it one more time.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "cnt": [
+        {
+         "TTh": 4,
+         "Th": 5,
+         "H": 4,
+         "T": 2
+        }
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "45,420",
+        "?",
+        "?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Compare the first 2 numbers. Which digit changes? The hundreds: 3, then 4.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "45,320",
+       "45,420"
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put them on a number line. The jump is 100.",
+     {
+      "k": "line",
+      "lo": 45320,
+      "hi": 45620,
+      "step": 100,
+      "lab": [
+       45320,
+       45420
+      ],
+      "jumps": [
+       [
+        45320,
+        45420,
+        "+ 100"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 100 more. Jump 100 again. Each jump adds 1 hundred.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        45320,
+        45420,
+        "+ 100"
+       ],
+       [
+        45420,
+        45520,
+        "+ 100"
+       ],
+       [
+        45520,
+        45620,
+        "+ 100"
+       ]
+      ],
+      "ask": [
+       45520,
+       45620
+      ]
+     }
+    ],
+    [
+     "So write the 2 numbers where the jumps land.",
+     [
+      {
+       "k": "line",
+       "lo": 45320,
+       "hi": 45620,
+       "step": 100,
+       "lab": [
+        45320,
+        45420
+       ],
+       "jumps": [
+        [
+         45320,
+         45420,
+         "+ 100"
+        ],
+        [
+         45420,
+         45520,
+         "+ 100"
+        ],
+        [
+         45520,
+         45620,
+         "+ 100"
+        ]
+       ],
+       "ask": [
+        45520,
+        45620
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "45,320",
+        "45,420",
+        "?",
+        "?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: 100,000 more than 274,815.",
@@ -312,7 +489,217 @@
    "10 hundreds make 1 thousand.",
    "3,950, 6,920 and 12,980."
   ],
-  "answer": "Circle 3,950, 6,920 and 12,980."
+  "answer": "Circle 3,950, 6,920 and 12,980.",
+  "pic": {
+   "fp": "16cuhhk",
+   "make": [
+    [
+     "Build 3,950. It has 9 hundreds.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 9,
+        "T": 5
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Add 1 hundred. Now there are 10 hundreds.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 10,
+        "T": 5
+       }
+      ],
+      "add": {
+       "H": 1
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Exchange 10 hundreds for 1 thousand. The thousands change from 3 to 4.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "T": 5
+       }
+      ],
+      "add": {
+       "Th": 1
+      },
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Build 5,450, 6,920 and 12,980. Add 1 hundred to each. Which ones make 10 hundreds?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 4,
+        "T": 5
+       },
+       {
+        "Th": 6,
+        "H": 9,
+        "T": 2
+       },
+       {
+        "TTh": 1,
+        "Th": 2,
+        "H": 9,
+        "T": 8
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Jump 100 from 3,950. Look at the next thousand, 4,000. Does the jump pass it?",
+     {
+      "k": "line",
+      "lo": 3500,
+      "hi": 4500,
+      "step": 100,
+      "lab": [
+       4000
+      ],
+      "pts": [
+       [
+        3950,
+        "3,950"
+       ]
+      ],
+      "jumps": [
+       [
+        3950,
+        4050,
+        "+ 100"
+       ]
+      ],
+      "ring": [
+       4000
+      ]
+     }
+    ],
+    [
+     "Jump 100 from 5,450. It stays between 5,000 and 6,000.",
+     {
+      "k": "line",
+      "lo": 5000,
+      "hi": 6000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        5450,
+        "5,450"
+       ]
+      ],
+      "jumps": [
+       [
+        5450,
+        5550,
+        "+ 100"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 100 from 6,920. Does it pass 7,000?",
+     {
+      "k": "line",
+      "lo": 6500,
+      "hi": 7500,
+      "step": 100,
+      "lab": [
+       7000
+      ],
+      "pts": [
+       [
+        6920,
+        "6,920"
+       ]
+      ],
+      "jumps": [
+       [
+        6920,
+        7020,
+        "+ 100"
+       ]
+      ],
+      "ring": [
+       7000
+      ]
+     }
+    ],
+    [
+     "Jump 100 from 12,980. Does it pass 13,000?",
+     {
+      "k": "line",
+      "lo": 12500,
+      "hi": 13500,
+      "step": 100,
+      "lab": [
+       13000
+      ],
+      "pts": [
+       [
+        12980,
+        "12,980"
+       ]
+      ],
+      "jumps": [
+       [
+        12980,
+        13080,
+        "+ 100"
+       ]
+      ],
+      "ring": [
+       13000
+      ]
+     }
+    ],
+    [
+     "So circle every number whose jump passes a new thousand.",
+     {
+      "k": "cards",
+      "items": [
+       "3,950",
+       "5,450",
+       "6,920",
+       "12,980"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: do 9,492, 9,502, 9,512 go up by 100?",
@@ -328,7 +715,215 @@
    "The step is 10.",
    "It is False."
   ],
-  "answer": "False. The numbers go up by 10."
+  "answer": "False. The numbers go up by 10.",
+  "pic": {
+   "fp": "1i59rd1",
+   "make": [
+    [
+     "Build 9,492 with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 9,
+        "H": 4,
+        "T": 9,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Add 1 ten. Now there are 10 tens. Exchange them for 1 hundred.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 9,
+        "H": 4,
+        "T": 10,
+        "O": 2
+       }
+      ],
+      "add": {
+       "T": 1
+      },
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Now it is 9,502. Which counter did you add to get here?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 9,
+        "H": 5,
+        "O": 2
+       }
+      ],
+      "add": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "Add 1 ten again. It is 9,512. Did you add tens or hundreds?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 9,
+        "H": 5,
+        "T": 1,
+        "O": 2
+       }
+      ],
+      "add": {
+       "T": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write the numbers in a chart. Look at the tens: 9, then 0, then 1.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "9,492",
+       "9,502",
+       "9,512"
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Mark the 3 numbers on a line. How big is each jump?",
+     {
+      "k": "line",
+      "lo": 9492,
+      "hi": 9592,
+      "step": 10,
+      "lab": [
+       9492,
+       9502,
+       9512,
+       9592
+      ],
+      "pts": [
+       [
+        9492,
+        null
+       ],
+       [
+        9502,
+        null
+       ],
+       [
+        9512,
+        null
+       ]
+      ],
+      "jumps": [
+       [
+        9492,
+        9502,
+        "?"
+       ],
+       [
+        9502,
+        9512,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now draw a jump of 100 under the line. Is it the same size as the small jumps?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        9492,
+        9502,
+        ""
+       ],
+       [
+        9502,
+        9512,
+        ""
+       ],
+       [
+        9492,
+        9592,
+        "100",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write how much the numbers go up by.",
+     [
+      {
+       "k": "line",
+       "lo": 9492,
+       "hi": 9592,
+       "step": 10,
+       "lab": [
+        9492,
+        9502,
+        9512,
+        9592
+       ],
+       "pts": [
+        [
+         9492,
+         null
+        ],
+        [
+         9502,
+         null
+        ],
+        [
+         9512,
+         null
+        ]
+       ],
+       "jumps": [
+        [
+         9492,
+         9502,
+         "?"
+        ],
+        [
+         9502,
+         9512,
+         "?"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is 10 more than 312,368 equal to 3,123,680?",
@@ -383,8 +978,8 @@
   "steps": [
    "Write 352,410 in a place value chart.",
    "The 5 is in the ten thousands place.",
-   "5 ten thousands is 50,000.",
-   "So the 5 is worth 50,000."
+   "It counts 5 groups of 10,000.",
+   "So 5 × 10,000 = 50,000. The 5 is worth 50,000."
   ],
   "why": "The 5 is in the ten thousands place, so it is worth 5 ten thousands.",
   "say": [
@@ -392,6 +987,63 @@
    "It is in the ten thousands.",
    "It is worth 50,000."
   ],
-  "answer": "The 5 in 352,410 is worth 50,000."
+  "answer": "The 5 in 352,410 is worth 50,000.",
+  "pic": {
+   "fp": "1o28105",
+   "see": [
+    [
+     "Write 352,410 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "352,410"
+      ]
+     }
+    ],
+    [
+     "Find the 5. Read the name at the top of its column: TTh, ten thousands.",
+     {
+      "+": 1,
+      "hl": [
+       "TTh"
+      ],
+      "ring": [
+       [
+        0,
+        "TTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how much 5 ten thousands are worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "HTh TTh Th H T O",
+       "rows": [
+        "352,410"
+       ],
+       "hl": [
+        "TTh"
+       ],
+       "ring": [
+        [
+         0,
+         "TTh"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 ten thousands = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

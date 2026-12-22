@@ -122,5 +122,37 @@
   ],
   "answer": "There are 4 tens and 2 ones. The number is 42.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the number with 8 tens and 5 ones.",
+  "steps": [
+   "8 tens is 80.",
+   "5 ones is 5.",
+   "80 + 5 = 85.",
+   "So circle b) 85."
+  ],
+  "why": "8 tens is 80, and 5 more is 85.",
+  "say": [
+   "8 tens is 80.",
+   "80 and 5 is 85.",
+   "Circle b, 85."
+  ],
+  "answer": "The number is b) 85."
+ },
+ "youdo-7": {
+  "goal": "We find: the smallest 2-digit number with 7, 0 and 2.",
+  "steps": [
+   "0 cannot be the tens digit. 02 is just 2.",
+   "The next smallest card is 2. Put 2 in the tens.",
+   "0 is the smallest card left. Put 0 in the ones.",
+   "So the number is 20."
+  ],
+  "why": "A 2-digit number cannot start with 0, and 2 tens is less than 7 tens.",
+  "say": [
+   "0 cannot go in the tens.",
+   "2 goes in the tens.",
+   "The number is 20."
+  ],
+  "answer": "The smallest 2-digit number is 20."
  }
 }

@@ -298,5 +298,37 @@
    "120 + 9 = 129."
   ],
   "answer": "43 × 3 = 129."
+ },
+ "youdo-4": {
+  "goal": "We decide: True or False for each one.",
+  "steps": [
+   "7 + 3 adds only 2 sides. False.",
+   "2 × (7 + 3) adds all 4 sides. True.",
+   "7 + 3 = 10 and 2 × 10 = 20 cm. True.",
+   "So circle False, True, True."
+  ],
+  "why": "The perimeter goes around all 4 sides.",
+  "say": [
+   "7 + 3 is only 2 sides.",
+   "2 × 10 = 20.",
+   "False, True, True."
+  ],
+  "answer": "7 + 3 is False. 2 × (7 + 3) is True. 20 cm is True."
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeters of A and B, and why they are the same.",
+  "steps": [
+   "A: 6 + 4 = 10. 2 × 10 = 20 cm.",
+   "B: 8 + 2 = 10. 2 × 10 = 20 cm.",
+   "The shapes are different. Both have 10 + 10.",
+   "So A is 20 cm and B is 20 cm. Jaber is right."
+  ],
+  "why": "6 + 4 and 8 + 2 are both 10, and 2 × 10 = 20.",
+  "say": [
+   "A is 20 cm.",
+   "B is 20 cm.",
+   "The perimeters are the same."
+  ],
+  "answer": "A is 20 cm and B is 20 cm. The perimeters are the same."
  }
 }

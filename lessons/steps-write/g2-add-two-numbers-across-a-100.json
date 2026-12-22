@@ -222,5 +222,68 @@
    "392 + 144 = 536."
   ],
   "answer": "392 + 144 = 536."
+ },
+ "exit-1": {
+  "goal": "We decide: does 245 + 356 have no exchange in the tens?",
+  "steps": [
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 5 + 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 3 + 1 = 6.",
+   "So it is False. 245 + 356 = 601."
+  ],
+  "why": "The new ten from the ones makes 10 tens.",
+  "say": [
+   "11 ones: exchange.",
+   "10 tens: exchange.",
+   "245 + 356 = 601."
+  ],
+  "answer": "False. There is an exchange in the tens. 245 + 356 = 601."
+ },
+ "pre-0": {
+  "goal": "We find: 7 tens + 6 tens = ? tens",
+  "steps": [
+   "We know 7 + 6 = 13.",
+   "Tens add in the same way as ones.",
+   "So 7 tens + 6 tens = 13 tens."
+  ],
+  "why": "We count tens like we count ones.",
+  "say": [
+   "7 + 6 = 13.",
+   "13 tens."
+  ],
+  "answer": "7 tens + 6 tens = 13 tens."
+ },
+ "youdo-4": {
+  "goal": "We decide: is there only an exchange in the ones?",
+  "steps": [
+   "Ones: 5 + 8 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 5 + 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "So No. There are 2 exchanges. 345 + 258 = 603."
+  ],
+  "why": "The new ten from the ones makes 10 tens.",
+  "say": [
+   "13 ones: exchange.",
+   "10 tens: exchange.",
+   "345 + 258 = 603."
+  ],
+  "answer": "No. There are 2 exchanges. 345 + 258 = 603."
+ },
+ "youdo-7": {
+  "goal": "We find: how many points Noora scores in total.",
+  "steps": [
+   "Step 1: turn 2 is 277 + 114 = 391.",
+   "Step 2: add both turns: 277 + 391.",
+   "Ones: 7 + 1 = 8. Tens: 7 + 9 = 16. Write 6 and exchange.",
+   "Hundreds: 2 + 3 + 1 = 6.",
+   "So Noora scores 668 points in total."
+  ],
+  "why": "The total is turn 1 and turn 2 together.",
+  "say": [
+   "277 + 114 = 391.",
+   "277 + 391 = 668.",
+   "668 points in total."
+  ],
+  "answer": "Turn 2 is 391. Noora scores 668 points in total."
  }
 }

@@ -223,5 +223,380 @@
    "1 third is greater than 1 fifth."
   ],
   "answer": "1 third > 1 fifth (1 third is greater than 1 fifth)."
+ },
+ "wedo-1": {
+  "goal": "We find: how many hundredths go with 7 tenths to make 0.83.",
+  "steps": [
+   "0.83 is 8 tenths and 3 hundredths.",
+   "We want 7 tenths. Exchange 1 tenth for 10 hundredths.",
+   "Put the 10 hundredths with the 3 hundredths.",
+   "So 10 + 3 = 13. 0.83 = 7 tenths and 13 hundredths."
+  ],
+  "why": "1 tenth is the same as 10 hundredths. The total does not change.",
+  "say": [
+   "Exchange 1 tenth.",
+   "It makes 10 hundredths.",
+   "Now there are 13 hundredths."
+  ],
+  "answer": "83 hundredths = 70 hundredths + 13 hundredths. 0.83 = 7 tenths and 13 hundredths.",
+  "pic": {
+   "fp": "8qsz7o",
+   "make": [
+    [
+     "Build 0.83: 8 tenths and 3 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 8,
+        "h": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 tenth away. Now there are 7 tenths.",
+     {
+      "+": 1,
+      "gone": {
+       "t": 1
+      }
+     }
+    ],
+    [
+     "Exchange it for 10 hundredths. Put them in the last column. Count all the hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 7,
+        "h": 13
+       }
+      ],
+      "add": {
+       "h": 10
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Shade 0.83. It is 83 squares: 8 full columns and 3 more.",
+     {
+      "k": "sq100",
+      "n": 83,
+      "names": [
+       "0.83"
+      ]
+     }
+    ],
+    [
+     "Keep 7 columns orange. That is 7 tenths, or 70 hundredths. Color the rest green.",
+     {
+      "k": "sq100",
+      "n": 70,
+      "n2": 13,
+      "names": [
+       "0.83"
+      ]
+     }
+    ],
+    [
+     "So count the green squares. Write that number in both boxes.",
+     [
+      {
+       "k": "sq100",
+       "n": 70,
+       "n2": 13,
+       "names": [
+        "0.83"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "83 hundredths = 70 hundredths + ? hundredths",
+        "0.83 = 7 tenths and ? hundredths"
+       ],
+       "size": 22
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "0.5 is 5 tenths. 0.50 is 50 hundredths. Same: True.",
+   "3 tenths is 0.3. 0.03 is 3 hundredths. Not the same: False.",
+   "1.07 has 1 one, 0 tenths and 7 hundredths: True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "The place of a digit tells how much it is worth.",
+  "say": [
+   "5 tenths is 50 hundredths.",
+   "3 tenths is 0.3.",
+   "7 is in the hundredths."
+  ],
+  "answer": "0.5 = 0.50 is True. 3 tenths = 0.03 is False. 1.07 = 1 one and 7 hundredths is True.",
+  "pic": {
+   "fp": "znbcii",
+   "make": [
+    [
+     "Shade 0.5: 5 columns. Shade 0.50: 50 squares. Compare them.",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       50
+      ],
+      "names": [
+       "0.5",
+       "0.50"
+      ]
+     }
+    ],
+    [
+     "Shade 3 tenths: 3 columns. Shade 0.03: 3 small squares. Compare them.",
+     {
+      "k": "sq100",
+      "n": [
+       30,
+       3
+      ],
+      "names": [
+       "3 tenths",
+       "0.03"
+      ]
+     }
+    ],
+    [
+     "Shade 1 full square. Then shade 7 small squares: 7 hundredths. Is it 1.07?",
+     {
+      "k": "sq100",
+      "n": [
+       100,
+       7
+      ],
+      "names": [
+       "1",
+       "7 hundredths"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 0.5 and 0.50 in the chart. Does the 0 at the end add anything?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.5",
+       "0.50"
+      ],
+      "hl": [
+       "h"
+      ]
+     }
+    ],
+    [
+     "Put 3 tenths in the chart. Put 0.03 under it. Is the 3 in the same place?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "3 tenths",
+        "0.3"
+       ],
+       [
+        "0.03",
+        "0.03"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Write 1.07 in the chart. Look at the place of the 1 and the place of the 7.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "1.07"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ],
+       [
+        0,
+        "h"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "cards",
+      "items": [
+       "0.5 = 0.50",
+       "3 tenths = 0.03",
+       "1.07 = 1 one and 7 hundredths"
+      ],
+      "w": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: does 5.08 have 8 tenths?",
+  "steps": [
+   "Write 5.08 in a chart: 5 ones, 0 tenths, 8 hundredths.",
+   "The 8 is in the hundredths column.",
+   "A number with 5 ones and 8 tenths is 5.8.",
+   "So Hamad is not right. Circle No. 5.08 has 0 tenths and 8 hundredths."
+  ],
+  "why": "The 0 holds the tenths place. The 8 is worth 8 hundredths.",
+  "say": [
+   "The 8 is in the hundredths.",
+   "There are 0 tenths.",
+   "Hamad is not right."
+  ],
+  "answer": "No. The 8 is in the hundredths column. 5.08 has 0 tenths.",
+  "pic": {
+   "fp": "ddxbws",
+   "make": [
+    [
+     "Build 5.08. First put 5 ones.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Put 8 hundredths. Look at the tenths column. How many counters are there?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 5,
+        "h": 8
+       }
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Under it build Hamad's idea: 5 ones and 8 tenths. Do the 2 rows match?",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 5,
+        "h": 8
+       },
+       {
+        "O": 5,
+        "t": 8
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 5.08 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "5.08"
+      ]
+     }
+    ],
+    [
+     "Find the 8. Read the name of its column.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "h"
+       ]
+      ],
+      "hl": [
+       "h"
+      ]
+     }
+    ],
+    [
+     "Look at the tenths column. Which digit is there?",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "t"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "5 ones and 8 tenths is 5.8. Compare it with 5.08.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "5.08",
+       "5.8"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Say which column the 8 is in.",
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        "5.08"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "Yes",
+        "No"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

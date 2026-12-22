@@ -49,10 +49,10 @@
   const HOME = null, TRACK = { p: 'track' }, ASSESS = { p: 'assess' };
   const GUIDES = {
     groups: { n: 1, title: 'Keep your groups working', tab: 'Maintaining groups', note: 'Groups and pathways can be changed any time. These are recommendations: use your judgment.', steps: [
-      ['Write your name', 'Type your name and tap your grade or grades. Your name greets you on Home.', 'name', HOME, 'Home \u00b7 Your path step 1'],
+      ['Write your name', 'Type your name and tap your grade or grades. Your name greets you on Home.', 'name', HOME, 'Home \u00b7 Set up my groups, step 1'],
       ['Give the assessment', 'Give the strand assessment before the strand is first taught. It is required. It shows where each student starts.', 'assess', ASSESS, 'Assessments'],
       ['Make your groups', 'Look at the results for natural groups. Think about class dynamics. 1 to 3 groups is best. Whole class is fine when it works.', 'groups', TRACK, 'My Teaching'],
-      ['Choose their pathway', 'Grade level for most groups. Intervention only for students more than 2 years behind AND who cannot access grade level.', 'pathway', HOME, 'Home \u00b7 Your path step 4'],
+      ['Choose their pathway', 'Grade level for most groups. Intervention only for students more than 2 years behind AND who cannot access grade level.', 'pathway', HOME, 'Home \u00b7 Set up my groups, step 4'],
       ['Follow to the end', 'Grade level: teach to the end of the unit. Intervention: teach until the grade level group finishes, then retake the strand assessment. If every group is on Intervention, teach until the Intervention schedule for that strand ends.', 'follow', TRACK, 'My Teaching'],
       ['Reassess', 'Give the domain assessment (required). Give the strand assessment again. Look at your groups again and change them if needed.', 'reassess', ASSESS, 'Assessments']] },
     units: { n: 2, title: 'Move through a unit', tab: 'Moving through units', note: 'Intervention groups: teach the lessons in order, first to last. Teach until the grade level group finishes, then retake the strand assessment. If every group is on Intervention, teach until the Intervention schedule ends.', steps: [
@@ -62,7 +62,7 @@
       ['Weekly quiz', 'On the review day. It catches gaps early. It is suggested.', 'quiz', TRACK, 'My Teaching \u00b7 Upcoming assessment'],
       ['End of the unit', 'Give the unit post assessment on the last lesson day. It is suggested.', 'unitend', TRACK, 'My Teaching \u00b7 Upcoming assessment'],
       ['End of the domain', 'Give the domain assessment. It is required. Then start the next domain at step 2 of Your path.', 'domend', TRACK, 'My Teaching \u00b7 Upcoming assessment']] },
-    assess: { n: 3, title: 'When to give assessments', tab: 'When to take assessments', note: 'Your Upcoming assessment shows on Home and in My Teaching. Every assessment has Paper, On the board and Key.', req: [1, 0, 0, 0, 1, 0], steps: [
+    assess: { n: 3, title: 'When to give assessments', tab: 'When to take assessments', note: 'Your Upcoming assessment shows in My Teaching. Every assessment has Paper, On the board and Key.', req: [1, 0, 0, 0, 1, 0], steps: [
       ['Strand assessment', 'Before the strand is first taught. Often day 1 of a domain.', 'assess', ASSESS, 'Assessments'],
       ['Unit pre assessment', 'On the first day of the unit.', 'unitpre', ASSESS, 'Assessments'],
       ['Weekly quiz', 'On the review day. Skipped in an assessment week.', 'quiz', ASSESS, 'Assessments'],

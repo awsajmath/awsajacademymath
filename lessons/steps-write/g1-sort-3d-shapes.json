@@ -94,5 +94,36 @@
    "A square-based pyramid has 5 vertices."
   ],
   "answer": "A square-based pyramid has 5 vertices."
+ },
+ "youdo-0": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "A, B and C are pyramids. Their faces are all flat.",
+   "D is a cone. It has a curved surface.",
+   "So D, the cone, is the odd one out."
+  ],
+  "why": "Only the cone has a curved surface.",
+  "say": [
+   "A, B and C are pyramids.",
+   "The cone has a curved surface.",
+   "D is the odd one out."
+  ],
+  "answer": "D, the cone, is the odd one out."
+ },
+ "youdo-3": {
+  "goal": "We find: the rule for the set.",
+  "steps": [
+   "The set has a cylinder, a sphere and a cone.",
+   "None of them has 8 vertices.",
+   "None of them has 6 faces.",
+   "All 3 have a curved surface.",
+   "So the rule is curved surface."
+  ],
+  "why": "The rule must fit every shape in the set.",
+  "say": [
+   "The rule fits every shape.",
+   "They all have a curved surface."
+  ],
+  "answer": "The rule is curved surface."
  }
 }

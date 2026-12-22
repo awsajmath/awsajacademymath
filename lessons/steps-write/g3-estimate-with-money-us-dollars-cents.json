@@ -237,5 +237,116 @@
    "1,000 − 350 = 650."
   ],
   "answer": "1,000 − 350 = 650."
+ },
+ "pre-1": {
+  "goal": "We find: what is halfway between QR 6 and QR 7?",
+  "steps": [
+   "QR 6 to QR 7 is 100 dh.",
+   "Half of 100 dh is 50 dh.",
+   "So halfway is QR 6 and 50 dh."
+  ],
+  "why": "50 dh is the same distance from QR 6 and from QR 7.",
+  "say": [
+   "100 dh apart.",
+   "Half is 50 dh.",
+   "QR 6 and 50 dh."
+  ],
+  "answer": "QR 6 and 50 dh is halfway."
+ },
+ "wedo-3": {
+  "goal": "We find: the best estimate of QR 4 and 12 dh + QR 5 and 89 dh.",
+  "steps": [
+   "QR 4 and 12 dh is about QR 4.",
+   "QR 5 and 89 dh is about QR 6.",
+   "4 + 6 = 10.",
+   "So circle b) QR 10."
+  ],
+  "why": "12 dh is less than 50 dh: rest. 89 dh is more than 50 dh: up.",
+  "say": [
+   "Round to QR 4 and QR 6.",
+   "4 + 6 = 10.",
+   "Circle QR 10."
+  ],
+  "answer": "The best estimate is b) QR 10."
+ },
+ "youdo-3": {
+  "goal": "We find: about how much is QR 3 and 10 dh + QR 4 and 95 dh?",
+  "steps": [
+   "QR 3 and 10 dh is about QR 3.",
+   "QR 4 and 95 dh is about QR 5.",
+   "So 3 + 5 = 8. The total is about QR 8."
+  ],
+  "why": "10 dh is less than 50 dh: rest. 95 dh is more than 50 dh: up.",
+  "say": [
+   "Round to QR 3 and QR 5.",
+   "3 + 5 = 8.",
+   "About QR 8."
+  ],
+  "answer": "The total is about QR 8."
+ },
+ "youdo-4": {
+  "goal": "We decide: does QR 6 and 50 dh round to QR 6?",
+  "steps": [
+   "QR 6 and 50 dh is between QR 6 and QR 7.",
+   "It is halfway. Halfway rounds up.",
+   "It rounds to QR 7, not QR 6.",
+   "So circle False."
+  ],
+  "why": "50 dh is halfway, and the rule is: 5 or more, up.",
+  "say": [
+   "50 dh is halfway.",
+   "Halfway rounds up.",
+   "It rounds to QR 7."
+  ],
+  "answer": "False. QR 6 and 50 dh is halfway, and halfway rounds up to QR 7."
+ },
+ "youdo-5": {
+  "goal": "We decide: which amounts round to QR 4?",
+  "steps": [
+   "QR 3 and 60 dh is past halfway: up to QR 4. Yes.",
+   "QR 4 and 45 dh is before halfway: QR 4. Yes.",
+   "QR 4 and 50 dh is halfway: up to QR 5. No.",
+   "QR 3 and 49 dh is before halfway: QR 3. No.",
+   "So circle QR 3 and 60 dh and QR 4 and 45 dh."
+  ],
+  "why": "50 dh or more rounds up. Less than 50 dh rests.",
+  "say": [
+   "50 dh or more: up.",
+   "Less than 50 dh: rest.",
+   "Circle 2 amounts."
+  ],
+  "answer": "QR 3 and 60 dh and QR 4 and 45 dh round to QR 4."
+ },
+ "youdo-6": {
+  "goal": "We decide: is QR 12 enough for the 3 things?",
+  "steps": [
+   "The book is about QR 6.",
+   "The juice is about QR 2. The cap is about QR 4.",
+   "6 + 2 + 4 = 12.",
+   "The exact total is QR 11 and 85 dh. It is less than QR 12.",
+   "So the total is about QR 12. Circle yes."
+  ],
+  "why": "The exact total, QR 11 and 85 dh, is less than QR 12.",
+  "say": [
+   "Round each price.",
+   "6 + 2 + 4 = 12.",
+   "Yes, it is enough."
+  ],
+  "answer": "The total is about QR 12. Yes, QR 12 is enough."
+ },
+ "youdo-7": {
+  "goal": "We find: about how much change does Huda get?",
+  "steps": [
+   "QR 8 and 95 dh is about QR 9.",
+   "Change is the part that is left: 20 − 9.",
+   "So 20 − 9 = 11. Huda gets about QR 11."
+  ],
+  "why": "The bag is about QR 9, and 9 + 11 = 20.",
+  "say": [
+   "The bag is about QR 9.",
+   "20 − 9 = 11.",
+   "About QR 11 change."
+  ],
+  "answer": "Huda gets about QR 11 change."
  }
 }

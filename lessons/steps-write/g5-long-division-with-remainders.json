@@ -57,5 +57,1475 @@
    "It is worth 40,000."
   ],
   "answer": "The 4 in 2,048,300 is worth 40,000."
+ },
+ "exit-1": {
+  "goal": "We find: how many boxes are needed for all the cookies.",
+  "steps": [
+   "50 tens hold two 18s. 50 − 36 = 14 tens left.",
+   "Bring down the 0: 140. 7 × 18 = 126. 140 − 126 = 14.",
+   "500 ÷ 18 = 27 r 14. 14 cookies need a box too.",
+   "So 27 + 1 = 28. The baker needs 28 boxes."
+  ],
+  "why": "All the cookies need a box. The cookies left over need 1 more box.",
+  "say": [
+   "27 boxes are full.",
+   "14 cookies are left.",
+   "We need 1 more box."
+  ],
+  "answer": "28 boxes are needed.",
+  "pic": {
+   "fp": "1sonbch",
+   "make": [
+    [
+     "Make 500 cookies with counters. Exchange 1 hundred for 10 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 10
+       }
+      ]
+     }
+    ],
+    [
+     "20 boxes hold 20 × 18 = 360 cookies. Take 360 away. 140 are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 10
+       }
+      ],
+      "gone": {
+       "H": 3,
+       "T": 6
+      }
+     }
+    ],
+    [
+     "Exchange again. 7 boxes hold 7 × 18 = 126. Take 126 away.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 13,
+        "O": 10
+       }
+      ],
+      "gone": {
+       "T": 12,
+       "O": 6
+      }
+     }
+    ],
+    [
+     "14 cookies are left. Put them in a new box with 18 spaces. Is it full? Do we still need it?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 6,
+      "on": 14
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 500 cookies and 18 cookies.",
+     {
+      "k": "story",
+      "nums": [
+       "500 cookies",
+       "18 cookies"
+      ],
+      "q": "How many boxes are needed for all the cookies?"
+     }
+    ],
+    [
+     "Draw a bar for 500. 20 boxes hold 360. 140 cookies are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "500",
+        "parts": [
+         [
+          360,
+          "20 boxes: 360",
+          "o"
+         ],
+         [
+          140,
+          "140",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Zoom in on 140. 7 more boxes hold 126. 14 are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "500",
+        "parts": [
+         [
+          360,
+          "20 boxes: 360",
+          "o"
+         ],
+         [
+          140,
+          "140",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          126,
+          "7 boxes: 126",
+          "g"
+         ],
+         [
+          14,
+          "14",
+          "y"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "27 boxes are full. Look at the 14 cookies. They do not fill a box.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 6,
+      "on": 14,
+      "top": "14 of 18 spaces"
+     }
+    ],
+    [
+     "So count the full boxes and the box for the last cookies. Write the number.",
+     {
+      "k": "eq",
+      "rows": [
+       "27 full boxes + ? for the 14 left"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: about how much 834 ÷ 18 is.",
+  "steps": [
+   "834 is about 800. 18 is about 20.",
+   "800 is 80 tens. 20 is 2 tens.",
+   "So 80 ÷ 2 = 40. 800 ÷ 20 = 40, and 834 ÷ 18 is about 40."
+  ],
+  "why": "We round to numbers that are easy to divide.",
+  "say": [
+   "834 is about 800.",
+   "18 is about 20.",
+   "The answer is about 40."
+  ],
+  "answer": "800 ÷ 20 = 40.",
+  "pic": {
+   "fp": "1rulpb",
+   "see": [
+    [
+     "834 is between 800 and 900. It is closer to 800.",
+     {
+      "k": "line",
+      "lo": 800,
+      "hi": 900,
+      "step": 10,
+      "lab": 50,
+      "pts": [
+       [
+        834,
+        "834"
+       ]
+      ],
+      "half": 850
+     }
+    ],
+    [
+     "18 is between 10 and 20. It is closer to 20.",
+     {
+      "k": "line",
+      "lo": 10,
+      "hi": 20,
+      "step": 1,
+      "pts": [
+       [
+        18,
+        "18"
+       ]
+      ],
+      "half": 15
+     }
+    ],
+    [
+     "So find how many 20s are in 800. Use 80 tens ÷ 2 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "800",
+        "parts": [
+         [
+          800,
+          "? groups of 20",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is 835 ÷ 17 = 48 r 19?",
+  "steps": [
+   "A remainder must be less than 17.",
+   "19 is greater than 17. 1 more group of 17 fits.",
+   "Make 1 more group. Take 17 from the 19.",
+   "So 48 + 1 = 49 and 19 − 17 = 2. It is False. 835 ÷ 17 = 49 r 2."
+  ],
+  "why": "If the remainder is as big as a group, we can make 1 more group.",
+  "say": [
+   "19 is greater than 17.",
+   "One more group fits.",
+   "It is 49 remainder 2."
+  ],
+  "answer": "False: 19 is greater than 17. 835 ÷ 17 = 49 r 2.",
+  "pic": {
+   "fp": "rc8hyx",
+   "make": [
+    [
+     "Reem has 19 left over. Take 19 cubes.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 19,
+      "as": "cube"
+     }
+    ],
+    [
+     "1 group is 17 cubes. Put 17 cubes in a row under the 19.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 19,
+       "as": "cube"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 19,
+       "on": 17,
+       "c1": "g",
+       "as": "cube"
+      }
+     ]
+    ],
+    [
+     "Try to take 1 more group of 17 out of the 19. Is it possible?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 19,
+      "cuts": [
+       17
+      ],
+      "as": "cube"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw Reem's work: 48 groups of 17 is 816. The thin part is 19 left over.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "835",
+        "parts": [
+         [
+          816,
+          "48 × 17 = 816",
+          "o"
+         ],
+         [
+          19,
+          "",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Zoom in on the 19. Draw 1 group of 17 under it. Which is longer?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "left over",
+        "parts": [
+         [
+          19,
+          "19",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "1 group",
+        "parts": [
+         [
+          17,
+          "17",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "A remainder is smaller than 1 group. For ÷ 17 it can be 0 to 16. Look at 19.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       0,
+       5,
+       10,
+       17
+      ],
+      "shade": [
+       [
+        0,
+        16,
+        "y"
+       ]
+      ],
+      "pts": [
+       [
+        19,
+        "19"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle greater or less. Circle True or False. Write the right answer.",
+     {
+      "k": "eq",
+      "rows": [
+       "835 ÷ 17 = ? r ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: how many boxes are needed for all the cupcakes.",
+  "steps": [
+   "38 tens hold two 15s. 38 − 30 = 8 tens left.",
+   "Bring down the 0: 80. 5 × 15 = 75. 80 − 75 = 5.",
+   "380 ÷ 15 = 25 r 5. 5 cupcakes need a box too.",
+   "So 25 + 1 = 26. Circle c) 26."
+  ],
+  "why": "Every cupcake needs a box. The 5 left over need 1 more box.",
+  "say": [
+   "25 boxes are full.",
+   "5 cupcakes are left.",
+   "We need 1 more box."
+  ],
+  "answer": "c) 26 boxes are needed.",
+  "pic": {
+   "fp": "1wej6rm",
+   "make": [
+    [
+     "Make 380 cupcakes with counters.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 8
+       }
+      ]
+     }
+    ],
+    [
+     "20 boxes hold 20 × 15 = 300. Take 300 away. 80 are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 8
+       }
+      ],
+      "gone": {
+       "H": 3
+      }
+     }
+    ],
+    [
+     "Exchange 1 ten for 10 ones. 5 boxes hold 5 × 15 = 75. Take 75 away.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 7,
+        "O": 10
+       }
+      ],
+      "gone": {
+       "T": 7,
+       "O": 5
+      }
+     }
+    ],
+    [
+     "5 cupcakes are left. Put them in a new box with 15 spaces. Is it full? Do we still need it?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 5,
+      "on": 5
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 380 cupcakes and 15.",
+     {
+      "k": "story",
+      "nums": [
+       "380 cupcakes",
+       "15 in 1 box"
+      ],
+      "q": "How many boxes are needed for all the cupcakes?"
+     }
+    ],
+    [
+     "Draw a bar for 380. 20 boxes hold 300. 80 cupcakes are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "380",
+        "parts": [
+         [
+          300,
+          "20 boxes: 300",
+          "o"
+         ],
+         [
+          80,
+          "80",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Zoom in on 80. 5 more boxes hold 75. 5 cupcakes are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "380",
+        "parts": [
+         [
+          300,
+          "20 boxes: 300",
+          "o"
+         ],
+         [
+          80,
+          "80",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          75,
+          "5 boxes: 75",
+          "g"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "25 boxes are full. Look at the 5 cupcakes. They do not fill a box.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 5,
+      "on": 5,
+      "top": "5 of 15 spaces"
+     }
+    ],
+    [
+     "So count the full boxes and the box for the last cupcakes. Circle a), b) or c).",
+     {
+      "k": "cards",
+      "items": [
+       "a) 25",
+       "b) 25 r 5",
+       "c) 26"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which remainders are possible when we divide by 12?",
+  "steps": [
+   "A remainder must be less than 12.",
+   "5 is less than 12. Yes. 11 is less than 12. Yes.",
+   "12 makes 1 full group. No. 15 makes 1 group and 3 left. No.",
+   "So circle a) 5 and b) 11."
+  ],
+  "why": "If 12 or more are left, we can make 1 more group.",
+  "say": [
+   "A remainder is less than 12.",
+   "5 and 11 are possible."
+  ],
+  "answer": "The possible remainders are a) 5 and b) 11.",
+  "pic": {
+   "fp": "g5h7o9",
+   "make": [
+    [
+     "1 group is 12. Make a row with 12 places. Fill it with 12 counters.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 12
+     }
+    ],
+    [
+     "Take 5 counters. Then take 11 counters. Can you fill a row?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 12,
+       "on": 5
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 12,
+       "on": 11
+      }
+     ]
+    ],
+    [
+     "Take 12 counters. Then take 15 counters. Can you fill a row now?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 12,
+       "on": 12
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 12,
+       "on": 15
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line to 24. Every 12 makes 1 full group.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": 12,
+      "jumps": [
+       [
+        0,
+        12,
+        "1 group of 12",
+        "b"
+       ],
+       [
+        12,
+        24,
+        "1 group of 12",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark 5 and 11. Are they before the first full group?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": 12,
+      "pts": [
+       [
+        5,
+        "5"
+       ],
+       [
+        11,
+        "11"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 group of 12",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark 12 and 15. Do they have a full group in them?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": 12,
+      "pts": [
+       [
+        12,
+        "12"
+       ],
+       [
+        15,
+        "15"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 group of 12",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle each number that is too small to make a group of 12.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 5",
+       "b) 11",
+       "c) 12",
+       "d) 15"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many tables are needed.",
+  "steps": [
+   "All the people: 380 + 24 = 404.",
+   "30 × 12 = 360. 404 − 360 = 44.",
+   "3 × 12 = 36. 44 − 36 = 8. 404 ÷ 12 = 33 r 8.",
+   "8 people need a table too.",
+   "So 33 + 1 = 34. 34 tables are needed."
+  ],
+  "why": "Everyone needs a seat. The 8 people left over need 1 more table.",
+  "say": [
+   "404 people come.",
+   "33 tables are full.",
+   "We need 1 more table."
+  ],
+  "answer": "34 tables are needed.",
+  "pic": {
+   "fp": "bk1wzl",
+   "make": [
+    [
+     "Make 380 students and 24 teachers with counters. All of them need a seat.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 8
+       },
+       {
+        "T": 2,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Put them together: 404 people. 30 tables seat 360. Take 360 away. 44 are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 10,
+        "O": 4
+       }
+      ],
+      "gone": {
+       "H": 3,
+       "T": 6
+      }
+     }
+    ],
+    [
+     "Exchange 1 ten for 10 ones. 3 tables seat 36. Take 36 away.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 14
+       }
+      ],
+      "gone": {
+       "T": 3,
+       "O": 6
+      }
+     }
+    ],
+    [
+     "8 people are left. Put them at a new table with 12 seats. Is it full? Do we still need it?",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "on": 8
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 380 students, 24 teachers and 12 people.",
+     {
+      "k": "story",
+      "nums": [
+       "380 students",
+       "24 teachers",
+       "12 people"
+      ],
+      "q": "How many tables are needed?"
+     }
+    ],
+    [
+     "Add all the people first: 380 + 24 = 404.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "404",
+        "parts": [
+         [
+          380,
+          "380 students",
+          "o"
+         ],
+         [
+          24,
+          "24",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "30 tables seat 360. Zoom in on 44. 3 tables seat 36. 8 are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "404",
+        "parts": [
+         [
+          360,
+          "30 tables: 360",
+          "o"
+         ],
+         [
+          44,
+          "44",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          36,
+          "3 tables: 36",
+          "g"
+         ],
+         [
+          8,
+          "8",
+          "y"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "33 tables are full. Look at the 8 people. They do not fill a table.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "on": 8,
+      "top": "8 of 12 seats"
+     }
+    ],
+    [
+     "So count the full tables and the table for the last people. Write the number.",
+     {
+      "k": "eq",
+      "rows": [
+       "33 full tables + ? for the 8 left"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many full bags the shop can make.",
+  "steps": [
+   "65 tens hold two 24s. 65 − 48 = 17 tens left.",
+   "Bring down the 0: 170. 7 × 24 = 168. 170 − 168 = 2.",
+   "2 balloons do not fill a bag. Do not count them.",
+   "So 650 ÷ 24 = 27 r 2. The shop can make 27 full bags."
+  ],
+  "why": "The question asks for full bags. The 2 balloons left over do not make a full bag.",
+  "say": [
+   "2 balloons are left.",
+   "They do not fill a bag.",
+   "27 full bags."
+  ],
+  "answer": "The shop can make 27 full bags.",
+  "pic": {
+   "fp": "1i6wdsy",
+   "make": [
+    [
+     "Make 650 balloons with counters. Exchange 1 hundred for 10 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 15
+       }
+      ]
+     }
+    ],
+    [
+     "20 bags hold 20 × 24 = 480. Take 480 away. 170 are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 15
+       }
+      ],
+      "gone": {
+       "H": 4,
+       "T": 8
+      }
+     }
+    ],
+    [
+     "Exchange again. 7 bags hold 7 × 24 = 168. Take 168 away.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 16,
+        "O": 10
+       }
+      ],
+      "gone": {
+       "T": 16,
+       "O": 8
+      }
+     }
+    ],
+    [
+     "2 balloons are left. Put them in a bag for 24. Is this bag full?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 8,
+      "on": 2
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 650 balloons and 24 balloons.",
+     {
+      "k": "story",
+      "nums": [
+       "650 balloons",
+       "24 balloons"
+      ],
+      "q": "How many full bags can it make?"
+     }
+    ],
+    [
+     "Draw a bar for 650. 20 bags hold 480. 170 balloons are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "650",
+        "parts": [
+         [
+          480,
+          "20 bags: 480",
+          "o"
+         ],
+         [
+          170,
+          "170",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Zoom in on 170. 7 more bags hold 168. The thin part is 2 balloons.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "650",
+        "parts": [
+         [
+          480,
+          "20 bags: 480",
+          "o"
+         ],
+         [
+          170,
+          "170",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          168,
+          "7 bags: 168",
+          "g"
+         ],
+         [
+          2,
+          "",
+          "r"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "Look at the 2 balloons. A full bag has 24. This bag is not full.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 8,
+      "on": 2,
+      "top": "2 of 24 balloons"
+     }
+    ],
+    [
+     "So count only the full bags. Write the number.",
+     {
+      "k": "eq",
+      "rows": [
+       "20 bags + 7 bags = ?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much Mona pays.",
+  "steps": [
+   "Packs: 650 ÷ 15 = 43 r 5.",
+   "43 packs are 5 balloons short. Mona buys 44 packs.",
+   "1 pack costs QR 12. 40 × 12 = 480 and 4 × 12 = 48.",
+   "So 44 × 12 = 528. Mona pays QR 528."
+  ],
+  "why": "Mona cannot buy part of a pack. The last 5 balloons need 1 more whole pack.",
+  "say": [
+   "43 packs are not enough.",
+   "Mona buys 44 packs.",
+   "Mona pays 528 riyals."
+  ],
+  "answer": "Mona pays QR 528.",
+  "pic": {
+   "fp": "cf6d9n",
+   "make": [
+    [
+     "Make 650 balloons with counters.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "40 packs hold 40 × 15 = 600. Take 600 away. 50 are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 5
+       }
+      ],
+      "gone": {
+       "H": 6
+      }
+     }
+    ],
+    [
+     "Exchange 1 ten for 10 ones. 3 packs hold 45. Take 45 away. Mona needs 5 more.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 10
+       }
+      ],
+      "gone": {
+       "T": 4,
+       "O": 5
+      }
+     }
+    ],
+    [
+     "Mona buys 1 more pack to get 5 balloons. Pay QR 12 for every pack.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 5,
+       "on": 5
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 10",
+        "QR 1",
+        "QR 1"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 15, QR 12 and 650 balloons.",
+     {
+      "k": "story",
+      "nums": [
+       "packs of 15",
+       "QR 12",
+       "650 balloons"
+      ],
+      "q": "How much does Mona pay?"
+     }
+    ],
+    [
+     "Draw a bar for 650. 40 packs hold 600. 50 balloons are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "650",
+        "parts": [
+         [
+          600,
+          "40 packs: 600",
+          "o"
+         ],
+         [
+          50,
+          "50",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Zoom in on 50. 3 more packs hold 45. Mona still needs 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "650",
+        "parts": [
+         [
+          600,
+          "40 packs: 600",
+          "o"
+         ],
+         [
+          50,
+          "50",
+          "w"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          45,
+          "3 packs: 45",
+          "g"
+         ],
+         [
+          5,
+          "5",
+          "y"
+         ]
+        ]
+       }
+      ],
+      "fit": 1
+     }
+    ],
+    [
+     "43 packs are not enough. Mona buys 1 more: 44 packs. Each pack is QR 12.",
+     {
+      "k": "area",
+      "w": [
+       40,
+       4
+      ],
+      "h": [
+       12
+      ],
+      "wl": [
+       "40 packs",
+       "4 packs"
+      ],
+      "hl": [
+       "QR 12"
+      ],
+      "cells": [
+       [
+        "480",
+        "48"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write how much Mona pays.",
+     {
+      "k": "area",
+      "w": [
+       40,
+       4
+      ],
+      "h": [
+       12
+      ],
+      "wl": [
+       "40 packs",
+       "4 packs"
+      ],
+      "hl": [
+       "QR 12"
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "cells": [
+       [
+        "480",
+        "48"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the value of ★.",
+  "steps": [
+   "Take away the remainder: 1,571 − 3 = 1,568.",
+   "1,568 is 49 equal groups of ★.",
+   "49 × 30 = 1,470. 1,568 − 1,470 = 98. 49 × 2 = 98.",
+   "So 30 + 2 = 32. ★ = 32."
+  ],
+  "why": "Without the remainder, the number makes equal groups. Then we can divide.",
+  "say": [
+   "First take away the remainder.",
+   "1,568 is 49 equal groups.",
+   "The star is 32."
+  ],
+  "answer": "★ = 32.",
+  "pic": {
+   "fp": "r08ava",
+   "make": [
+    [
+     "Make 1,571 with counters. Exchange 1 ten. Take away the 3 left over: 1,568.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 5,
+        "T": 6,
+        "O": 11
+       }
+      ],
+      "gone": {
+       "O": 3
+      }
+     }
+    ],
+    [
+     "1,568 is 49 equal groups. Put 30 in each group: 49 × 30 = 1,470. Exchange, then take it away.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 1,
+        "H": 4,
+        "T": 16,
+        "O": 8
+       }
+      ],
+      "gone": {
+       "Th": 1,
+       "H": 4,
+       "T": 7
+      }
+     }
+    ],
+    [
+     "98 is left. Share it by the 49 groups. How many more in each group?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 9,
+        "O": 8
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 1,571: 49 equal groups. The very thin end is the remainder, 3.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "1,571",
+         "parts": [
+          [
+           1568,
+           "49 groups of ?",
+           "o"
+          ],
+          [
+           3,
+           "",
+           "r"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,571 = 49 × ? + 3"
+       ]
+      }
+     ]
+    ],
+    [
+     "Take away the remainder: 1,571 − 3 = 1,568. This part is 49 equal groups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,568",
+        "parts": [
+         [
+          1568,
+          "49 groups of ?",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "49 × 30 = 1,470. Cut off 1,470. 98 is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,568",
+        "parts": [
+         [
+          1470,
+          "49 × 30 = 1,470",
+          "o"
+         ],
+         [
+          98,
+          "98",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So find how many 49s make 98. Add them to 30. Write the value of the star.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1,568",
+        "parts": [
+         [
+          1470,
+          "1,470",
+          "o"
+         ],
+         [
+          98,
+          "98",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "49 × 30"
+         ],
+         [
+          1,
+          1,
+          "49 × ?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

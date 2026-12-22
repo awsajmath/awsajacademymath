@@ -238,5 +238,85 @@
    "35 ends in 5: false."
   ],
   "answer": "True, True, False."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "30 and 10 more is 40.",
+   "So the missing number is 40."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The missing number is 40."
+ },
+ "youdo-2": {
+  "goal": "We find: which numbers are multiples of 10.",
+  "steps": [
+   "Count in 10s: 10, 20, 30, 40, 50, 60.",
+   "15, 35 and 55 end in 5. We skip them.",
+   "20, 40 and 60 end in 0. We say them.",
+   "So circle 20, 40 and 60."
+  ],
+  "why": "Multiples of 10 end in 0.",
+  "say": [
+   "Count in 10s.",
+   "Multiples of 10 end in 0.",
+   "20, 40 and 60."
+  ],
+  "answer": "The multiples of 10 are 20, 40 and 60."
+ },
+ "youdo-3": {
+  "goal": "We find: which numbers are multiples of 5.",
+  "steps": [
+   "Count in 5s to 50.",
+   "12 and 41 do not end in 0 or 5. We skip them.",
+   "25 and 45 end in 5. 30 and 50 end in 0.",
+   "So circle 25, 30, 45 and 50."
+  ],
+  "why": "Multiples of 5 end in 0 or 5.",
+  "say": [
+   "Count in 5s.",
+   "They end in 0 or 5.",
+   "25, 30, 45 and 50."
+  ],
+  "answer": "The multiples of 5 are 25, 30, 45 and 50."
+ },
+ "youdo-5": {
+  "goal": "We find: the number in the 5 and the 10 times tables.",
+  "steps": [
+   "Numbers in the 5 times table end in 0 or 5.",
+   "Numbers in the 10 times table end in 0.",
+   "25 and 45 end in 5. They are only in the 5s.",
+   "40 ends in 0. It is in both.",
+   "So circle b) 40."
+  ],
+  "why": "A number in both tables ends in 0.",
+  "say": [
+   "The 10s end in 0.",
+   "40 ends in 0.",
+   "40 is in both tables."
+  ],
+  "answer": "b) 40 is in both tables."
+ },
+ "youdo-6": {
+  "goal": "We find: how much Ali spends.",
+  "steps": [
+   "Pens: 3 × 5 = 15 dh.",
+   "Books: 2 × 10 = 20 dh.",
+   "Add the 2 totals: 15 + 20 = 35.",
+   "So Ali spends 35 dh."
+  ],
+  "why": "First find each total. Then put them together.",
+  "say": [
+   "3 × 5 = 15.",
+   "2 × 10 = 20.",
+   "15 + 20 = 35 dh."
+  ],
+  "answer": "Ali spends 35 dh."
  }
 }

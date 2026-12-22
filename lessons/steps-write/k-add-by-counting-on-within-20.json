@@ -274,5 +274,68 @@
    "6 + 3 = 9."
   ],
   "answer": "6 + 3 = 9. Circle 9."
+ },
+ "warm-2": {
+  "goal": "We find: 7 + ? = 10",
+  "steps": [
+   "Start at 7. Count up to 10.",
+   "7, 8, 9, 10. That is 3 jumps.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 are the 2 parts of 10.",
+  "say": [
+   "The missing number is 3.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 + 7 = ? Who makes fewer jumps?",
+  "steps": [
+   "Joud starts at 2 and makes 7 jumps.",
+   "Khadija starts at 7 and makes 2 jumps: 8, 9.",
+   "Both land on 9.",
+   "2 jumps is fewer than 7 jumps.",
+   "So 2 + 7 = 9. Circle Khadija."
+  ],
+  "why": "It is the same total, but starting at 7 needs only 2 jumps.",
+  "say": [
+   "Start at 7.",
+   "Count on 2: 8, 9.",
+   "Khadija makes fewer jumps."
+  ],
+  "answer": "2 + 7 = 9. Khadija makes fewer jumps."
+ },
+ "youdo-5": {
+  "goal": "We find: 2 + 5 = ? Start at the greater number.",
+  "steps": [
+   "5 is greater than 2. Circle 5.",
+   "Start at 5.",
+   "Count on 2: 6, 7.",
+   "So 2 + 5 = 7."
+  ],
+  "why": "Starting at 5 needs only 2 jumps.",
+  "say": [
+   "5 is greater.",
+   "Start at 5.",
+   "Count on 2: 6, 7."
+  ],
+  "answer": "5 is the greater number. 2 + 5 = 7."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Ali correct? 6 + 3 = ?",
+  "steps": [
+   "Start at 6. 6 is not a jump.",
+   "Count on 3: 7, 8, 9.",
+   "Ali made only 2 jumps and stopped at 8.",
+   "So Ali is not correct. Circle No. 6 + 3 = 9."
+  ],
+  "why": "The first jump from 6 lands on 7, so 3 jumps land on 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "Ali is not correct."
+  ],
+  "answer": "No, Ali is not correct. 6 + 3 = 9."
  }
 }

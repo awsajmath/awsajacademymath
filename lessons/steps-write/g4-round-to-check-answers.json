@@ -78,7 +78,191 @@
    "4,600 + 7,500 = 12,100.",
    "12,100 is closer."
   ],
-  "answer": "b) 12,100 is closer to 12,091."
+  "answer": "b) 12,100 is closer to 12,091.",
+  "pic": {
+   "fp": "1ehno4a",
+   "make": [
+    [
+     "Take a strip from 4,600 to 4,700. Put 4,616 on it. The nearest 100 is 4,600.",
+     {
+      "k": "line",
+      "lo": 4600,
+      "hi": 4700,
+      "step": 10,
+      "lab": 100,
+      "pts": [
+       [
+        4616,
+        "4,616"
+       ]
+      ],
+      "half": 4650,
+      "ring": [
+       4600
+      ]
+     }
+    ],
+    [
+     "Take a strip from 7,400 to 7,500. Put 7,475 on it. The nearest 100 is 7,500.",
+     {
+      "k": "line",
+      "lo": 7400,
+      "hi": 7500,
+      "step": 10,
+      "lab": 100,
+      "pts": [
+       [
+        7475,
+        "7,475"
+       ]
+      ],
+      "half": 7450,
+      "ring": [
+       7500
+      ]
+     }
+    ],
+    [
+     "Build 4,600 and 7,500. Put them together: 11 thousands and 11 hundreds. What is the total?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 6
+       },
+       {
+        "Th": 7,
+        "H": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mark a) 12,000 and b) 12,100. Which one is 4,600 + 7,500?",
+     {
+      "k": "line",
+      "lo": 11980,
+      "hi": 12120,
+      "step": 10,
+      "lab": [
+       12000,
+       12100
+      ],
+      "pts": [
+       [
+        12000
+       ],
+       [
+        12100
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark the exact answer, 12,091. It is between them.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        12000
+       ],
+       [
+        12100
+       ],
+       [
+        12091,
+        "12,091",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find how far 12,091 is from 12,000. The gap is 91.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        12000
+       ],
+       [
+        12100
+       ],
+       [
+        12091,
+        null,
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        12091,
+        12000,
+        "91",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find how far 12,091 is from 12,100. The gap is 9.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        12000
+       ],
+       [
+        12100
+       ],
+       [
+        12091,
+        null,
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        12091,
+        12000,
+        "91",
+        "b"
+       ],
+       [
+        12091,
+        12100,
+        "9",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the estimate with the smaller gap.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        12091,
+        12000,
+        "91",
+        "b"
+       ],
+       [
+        12091,
+        12100,
+        "9",
+        "b"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: an estimate of 2,937 + 1,870.",
@@ -114,15 +298,185 @@
    "Mo is wrong."
   ],
   "answer": "31,000 + 7,000 = 38,000. No, Mo's answer is wrong.",
-  "note": "Card frame and key round to different places (30,000 + 7,000 = 37,000). Review 18 Dec: round both to the nearest 1,000 (31,000 + 7,000 = 38,000); the verdict No is the same."
+  "note": "Card frame and key round to different places (30,000 + 7,000 = 37,000). Review 18 Dec: round both to the nearest 1,000 (31,000 + 7,000 = 38,000); the verdict No is the same.",
+  "pic": {
+   "fp": "1xeny89",
+   "make": [
+    [
+     "Build 31,207 and 6,529 with counters. Put ones under ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 1,
+        "H": 2,
+        "O": 7
+       },
+       {
+        "Th": 6,
+        "H": 5,
+        "T": 2,
+        "O": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Round to thousands. 2 hundreds: stay at 31 thousands. 5 hundreds: go up to 7 thousands.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 1
+       },
+       {
+        "Th": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Build Mo's answer, 96,497, in a new chart. Count the ten thousands. Is it near your estimate?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 9,
+        "Th": 6,
+        "H": 4,
+        "T": 9,
+        "O": 7
+       }
+      ],
+      "hl": [
+       "TTh"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find 31,207 on a line. Which thousand is nearer? 31,000.",
+     {
+      "k": "line",
+      "lo": 31000,
+      "hi": 32000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        31207,
+        "31,207"
+       ]
+      ],
+      "half": 31500
+     }
+    ],
+    [
+     "Find 6,529. 6,500 is halfway. 6,529 is past it. It rounds up to 7,000.",
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       6500,
+       7000
+      ],
+      "pts": [
+       [
+        6529,
+        "6,529"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 31,000. Then jump 7,000 more. The estimate is here.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100000,
+      "step": 10000,
+      "lab": [
+       0,
+       100000
+      ],
+      "jumps": [
+       [
+        0,
+        31000,
+        "31,000"
+       ],
+       [
+        31000,
+        38000,
+        ""
+       ]
+      ],
+      "ask": [
+       38000
+      ]
+     }
+    ],
+    [
+     "Mark Mo's answer on the same line. Is it near the estimate?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        96497,
+        "Mo: 96,497"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the estimate. Circle Yes if Mo's answer is near it. Circle No if it is far.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "31,000 + 7,000 = ?"
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100000,
+       "step": 10000,
+       "lab": [
+        0,
+        100000
+       ],
+       "pts": [
+        [
+         96497,
+         "Mo"
+        ]
+       ],
+       "ask": [
+        38000
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is 2,000 a good estimate for 7,151 − 5,957?",
   "steps": [
    "7,151 rounds to 7,000.",
    "5,957 rounds to 6,000, not 5,000.",
-   "7,000 − 6,000 = 1,000.",
-   "So 7,000 − 6,000 = 1,000. Circle False."
+   "Take 6,000 away from 7,000. Compare with 2,000.",
+   "So 7,000 − 6,000 = 1,000, not 2,000. Circle False."
   ],
   "why": "5,957 is nearer 6,000, so the estimate is 1,000. The actual answer is 1,194.",
   "say": [
@@ -130,7 +484,196 @@
    "7,000 − 6,000 = 1,000.",
    "It is False."
   ],
-  "answer": "False. 7,000 − 6,000 = 1,000."
+  "answer": "False. 7,000 − 6,000 = 1,000.",
+  "pic": {
+   "fp": "1gykije",
+   "make": [
+    [
+     "Build 7,151. It has 1 hundred. 4 or less stays: 7 thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 7,
+        "H": 1,
+        "T": 5,
+        "O": 1
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Build 5,957. Count the hundreds: 9. 5 or more rounds up.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 9,
+        "T": 5,
+        "O": 7
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put 1 more thousand. Take the small counters off. Now it is 6 thousands, not 5.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6
+       }
+      ],
+      "add": {
+       "Th": 1
+      }
+     }
+    ],
+    [
+     "Take 7 thousands. Move 6 away. Count what is left. Is it 2,000?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 7
+       }
+      ],
+      "gone": {
+       "Th": 6
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find 7,151 on a line. It is nearer 7,000.",
+     {
+      "k": "line",
+      "lo": 7000,
+      "hi": 8000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        7151,
+        "7,151"
+       ]
+      ],
+      "half": 7500
+     }
+    ],
+    [
+     "Find 5,957. Is it nearer 5,000 or 6,000?",
+     {
+      "k": "line",
+      "lo": 5000,
+      "hi": 6000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        5957,
+        "5,957"
+       ]
+      ],
+      "half": 5500
+     }
+    ],
+    [
+     "5,957 is almost 6,000. Draw a bar of 7,000. Take 6,000 away.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "7,000",
+        "parts": [
+         [
+          6000,
+          "6,000",
+          "o",
+          "x"
+         ],
+         [
+          1000,
+          "?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The card takes 5,000 away. Compare the 2 parts that are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "rounded",
+        "parts": [
+         [
+          6000,
+          "6,000",
+          "o",
+          "x"
+         ],
+         [
+          1000,
+          "?",
+          "w"
+         ]
+        ]
+       },
+       {
+        "lab": "card",
+        "parts": [
+         [
+          5000,
+          "5,000",
+          "o",
+          "x"
+         ],
+         [
+          2000,
+          "2,000",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So finish the estimate. Then circle True or False.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "7,000 − 6,000 = ?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: which shop made the most money?",
@@ -180,7 +723,160 @@
    "5,000 + 3,000 = 8,000.",
    "It is True."
   ],
-  "answer": "True. 5,000 + 3,000 = 8,000."
+  "answer": "True. 5,000 + 3,000 = 8,000.",
+  "pic": {
+   "fp": "1m2ra23",
+   "make": [
+    [
+     "Build 4,821. Count the hundreds: 8. 5 or more rounds up.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 8,
+        "T": 2,
+        "O": 1
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put 1 more thousand. Take the small counters off. Now it is 5 thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5
+       }
+      ],
+      "add": {
+       "Th": 1
+      }
+     }
+    ],
+    [
+     "Build 3,109. Count the hundreds: 1. It stays at 3 thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 1,
+        "O": 9
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put the 5 thousands and the 3 thousands together. Are there 8?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5
+       },
+       {
+        "Th": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find 4,821. It is past halfway. It rounds up to 5,000.",
+     {
+      "k": "line",
+      "lo": 4000,
+      "hi": 5000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        4821,
+        "4,821"
+       ]
+      ],
+      "half": 4500
+     }
+    ],
+    [
+     "Find 3,109. It is before halfway. It rounds to 3,000.",
+     {
+      "k": "line",
+      "lo": 3000,
+      "hi": 4000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        3109,
+        "3,109"
+       ]
+      ],
+      "half": 3500
+     }
+    ],
+    [
+     "Jump 5,000. Then jump 3,000 more. Where do you land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10000,
+      "step": 1000,
+      "lab": [
+       0,
+       5000,
+       10000
+      ],
+      "jumps": [
+       [
+        0,
+        5000,
+        "5,000"
+       ],
+       [
+        5000,
+        8000,
+        "3,000"
+       ]
+      ],
+      "ask": [
+       8000
+      ]
+     }
+    ],
+    [
+     "So circle True if you land on 8,000. Circle False if you do not.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "5,000 + 3,000 = ?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: can all the children fit on the bus for sure?",
@@ -198,7 +894,175 @@
    "34 + 44 = 78.",
    "They may not fit."
   ],
-  "answer": "No. Class A could have 34 and class B 44: 78 is more than 75."
+  "answer": "No. Class A could have 34 and class B 44: 78 is more than 75.",
+  "pic": {
+   "fp": "vxh3vo",
+   "make": [
+    [
+     "Class A is about 30. Make 34: 3 tens and 4 ones. It still rounds to 30.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Class B is about 40. Make 44: 4 tens and 4 ones. It still rounds to 40.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 4
+       },
+       {
+        "T": 4,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Put both classes together. Count the tens. Count the ones. Are 75 seats enough?",
+     [
+      {
+       "k": "pv",
+       "cols": "T O",
+       "cnt": [
+        {
+         "T": 7,
+         "O": 8
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "75 seats"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 30, 40 and 75.",
+     {
+      "k": "story",
+      "nums": [
+       "about 30",
+       "about 40",
+       "75 seats"
+      ],
+      "q": "Can all the children fit for sure?"
+     }
+    ],
+    [
+     "Class A: these numbers all round to 30. The greatest is 34.",
+     {
+      "k": "line",
+      "lo": 20,
+      "hi": 40,
+      "step": 1,
+      "lab": [
+       20,
+       25,
+       30,
+       34,
+       40
+      ],
+      "shade": [
+       [
+        25,
+        34,
+        "y"
+       ]
+      ],
+      "pts": [
+       [
+        34,
+        "most"
+       ]
+      ]
+     }
+    ],
+    [
+     "Class B: these numbers all round to 40. The greatest is 44.",
+     {
+      "k": "line",
+      "lo": 30,
+      "hi": 50,
+      "step": 1,
+      "lab": [
+       30,
+       35,
+       40,
+       44,
+       50
+      ],
+      "shade": [
+       [
+        35,
+        44,
+        "y"
+       ]
+      ],
+      "pts": [
+       [
+        44,
+        "most"
+       ]
+      ]
+     }
+    ],
+    [
+     "Think of the most children: 34 and 44. Draw a bar for the 75 seats under them.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "children",
+        "top": "?",
+        "parts": [
+         [
+          34,
+          "34",
+          "o"
+         ],
+         [
+          44,
+          "44",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "seats",
+        "parts": [
+         [
+          75,
+          "75",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So decide: is there always a seat for every child? Circle Yes or No. Write why.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: an estimate of 6,789 + 2,870.",
@@ -257,8 +1121,8 @@
   "steps": [
    "6,489 rounds to 6,000.",
    "3,320 rounds to 3,000.",
-   "6,000 + 3,000 = 9,000.",
-   "So circle b) 9,000."
+   "Add the 2 rounded numbers.",
+   "So 6,000 + 3,000 = 9,000. Circle b) 9,000."
   ],
   "why": "6,489 is before halfway 6,500, so it rounds to 6,000, and 6,000 + 3,000 = 9,000.",
   "say": [
@@ -266,7 +1130,170 @@
    "6,000 + 3,000 = 9,000.",
    "Circle 9,000."
   ],
-  "answer": "The best estimate is b) 9,000."
+  "answer": "The best estimate is b) 9,000.",
+  "pic": {
+   "fp": "v91zos",
+   "make": [
+    [
+     "Build 6,489. Count the hundreds: 4. 4 or less stays: 6 thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6,
+        "H": 4,
+        "T": 8,
+        "O": 9
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Build 3,320. Count the hundreds: 3. It stays at 3 thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 3,
+        "T": 2
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Keep only the thousands. Put them together. Count them.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6
+       },
+       {
+        "Th": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find 6,489. 6,500 is halfway. 6,489 is just before it. It rounds to 6,000.",
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       6500,
+       7000
+      ],
+      "pts": [
+       [
+        6489,
+        "6,489"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 3,320. It is before halfway. It rounds to 3,000.",
+     {
+      "k": "line",
+      "lo": 3000,
+      "hi": 4000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        3320,
+        "3,320"
+       ]
+      ],
+      "half": 3500
+     }
+    ],
+    [
+     "Jump 6,000. Then jump 3,000 more.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 11000,
+      "step": 1000,
+      "lab": [
+       0,
+       6000,
+       11000
+      ],
+      "jumps": [
+       [
+        0,
+        6000,
+        "6,000"
+       ],
+       [
+        6000,
+        9000,
+        "3,000"
+       ]
+      ],
+      "ask": [
+       9000
+      ]
+     }
+    ],
+    [
+     "So circle the number where the jumps land.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 11000,
+       "step": 1000,
+       "lab": [
+        0,
+        6000,
+        11000
+       ],
+       "jumps": [
+        [
+         0,
+         6000,
+         "6,000"
+        ],
+        [
+         6000,
+         9000,
+         "3,000"
+        ]
+       ],
+       "ask": [
+        9000
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 8,000",
+        "b) 9,000",
+        "c) 10,000",
+        "d) 11,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is Amna right that 6,821 + 1,245 = 18,066?",
@@ -282,7 +1309,175 @@
    "18,066 is much too big.",
    "Amna is wrong."
   ],
-  "answer": "7,000 + 1,000 = 8,000. No, Amna's answer is wrong."
+  "answer": "7,000 + 1,000 = 8,000. No, Amna's answer is wrong.",
+  "pic": {
+   "fp": "61031a",
+   "make": [
+    [
+     "Build 6,821 and 1,245 with counters.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 6,
+        "H": 8,
+        "T": 2,
+        "O": 1
+       },
+       {
+        "Th": 1,
+        "H": 2,
+        "T": 4,
+        "O": 5
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Round to thousands. 8 hundreds: go up to 7 thousands. 2 hundreds: stay at 1 thousand.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 7
+       },
+       {
+        "Th": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Build Amna's answer, 18,066, in a new chart. It has 1 ten thousand. Does your estimate have one?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 1,
+        "Th": 8,
+        "T": 6,
+        "O": 6
+       }
+      ],
+      "hl": [
+       "TTh"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find 6,821. It is past halfway. It rounds up to 7,000.",
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        6821,
+        "6,821"
+       ]
+      ],
+      "half": 6500
+     }
+    ],
+    [
+     "Find 1,245. It is before halfway. It rounds to 1,000.",
+     {
+      "k": "line",
+      "lo": 1000,
+      "hi": 2000,
+      "step": 100,
+      "lab": "ends",
+      "pts": [
+       [
+        1245,
+        "1,245"
+       ]
+      ],
+      "half": 1500
+     }
+    ],
+    [
+     "Jump 7,000. Then jump 1,000 more. The estimate is here.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 20000,
+      "step": 1000,
+      "lab": [
+       0,
+       20000
+      ],
+      "jumps": [
+       [
+        0,
+        7000,
+        "7,000"
+       ],
+       [
+        7000,
+        8000,
+        ""
+       ]
+      ],
+      "ask": [
+       8000
+      ]
+     }
+    ],
+    [
+     "Mark Amna's answer on the same line. Is it near the estimate?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        18066,
+        "Amna: 18,066"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the estimate. Circle Yes if Amna's answer is near it. Circle No if it is far.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "7,000 + 1,000 = ?"
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20000,
+       "step": 1000,
+       "lab": [
+        0,
+        20000
+       ],
+       "pts": [
+        [
+         18066,
+         "Amna"
+        ]
+       ],
+       "ask": [
+        8000
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: 2,348 + 3,519, then an estimate to check it.",
@@ -315,7 +1510,193 @@
    "Wafa gets 6,600.",
    "Wafa is closer."
   ],
-  "answer": "Dhiyab: 6,000. Wafa: 6,600. Wafa's estimate is closer."
+  "answer": "Dhiyab: 6,000. Wafa: 6,600. Wafa's estimate is closer.",
+  "pic": {
+   "fp": "142y1eb",
+   "make": [
+    [
+     "Dhiyab keeps only the thousands. Build 2,000 and 4,000.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2
+       },
+       {
+        "Th": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Wafa keeps the thousands and the hundreds. Build 2,300 and 4,300.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 3
+       },
+       {
+        "Th": 4,
+        "H": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Build the real answer, 6,684. Which estimate is nearer to it?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6,
+        "H": 6,
+        "T": 8,
+        "O": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Dhiyab rounds to the nearest 1,000. Jump 2,000, then 4,000.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 9000,
+      "step": 1000,
+      "lab": [
+       0,
+       9000
+      ],
+      "jumps": [
+       [
+        0,
+        2000,
+        "2,000"
+       ],
+       [
+        2000,
+        6000,
+        "4,000"
+       ]
+      ],
+      "ask": [
+       6000
+      ]
+     }
+    ],
+    [
+     "Wafa rounds to the nearest 100. Jump 2,300, then 4,300.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 9000,
+      "step": 1000,
+      "lab": [
+       0,
+       9000
+      ],
+      "jumps": [
+       [
+        0,
+        2300,
+        "2,300"
+       ],
+       [
+        2300,
+        6600,
+        "4,300"
+       ]
+      ],
+      "ask": [
+       6600
+      ]
+     }
+    ],
+    [
+     "Look closer: 6,000 to 7,000. The real answer is 6,684.",
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       6500,
+       7000
+      ],
+      "pts": [
+       [
+        6684,
+        "6,684"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark both estimates. D is Dhiyab. W is Wafa. Look at the 2 gaps.",
+     {
+      "k": "line",
+      "lo": 6000,
+      "hi": 7000,
+      "step": 100,
+      "lab": [
+       6000,
+       6500,
+       7000
+      ],
+      "pts": [
+       [
+        6684,
+        "6,684"
+       ],
+       [
+        6000,
+        "D",
+        "b"
+       ],
+       [
+        6600,
+        "W",
+        "g"
+       ]
+      ],
+      "jumps": [
+       [
+        6000,
+        6684,
+        "gap for D",
+        "b"
+       ],
+       [
+        6600,
+        6684,
+        "",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write both estimates. Circle the name with the smaller gap.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "Dhiyab: 2,000 + 4,000 = ?",
+        "Wafa: 2,300 + 4,300 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We decide: which numbers are multiples of 3?",
@@ -333,7 +1714,156 @@
    "12 and 21 are in the count.",
    "Circle 12 and 21."
   ],
-  "answer": "12 and 21 are multiples of 3."
+  "answer": "12 and 21 are multiples of 3.",
+  "pic": {
+   "fp": "22esho",
+   "see": [
+    [
+     "Count in 3s on a number line. Every landing is a multiple of 3.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 27,
+      "step": 1,
+      "lab": 3,
+      "jumps": [
+       [
+        0,
+        3,
+        ""
+       ],
+       [
+        3,
+        6,
+        ""
+       ],
+       [
+        6,
+        9,
+        ""
+       ],
+       [
+        9,
+        12,
+        ""
+       ],
+       [
+        12,
+        15,
+        ""
+       ],
+       [
+        15,
+        18,
+        ""
+       ],
+       [
+        18,
+        21,
+        ""
+       ],
+       [
+        21,
+        24,
+        ""
+       ],
+       [
+        24,
+        27,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 12, 14, 21 and 25 on the line. Which dots are at the end of a jump?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 27,
+      "step": 1,
+      "lab": 3,
+      "jumps": [
+       [
+        0,
+        3,
+        ""
+       ],
+       [
+        3,
+        6,
+        ""
+       ],
+       [
+        6,
+        9,
+        ""
+       ],
+       [
+        9,
+        12,
+        ""
+       ],
+       [
+        12,
+        15,
+        ""
+       ],
+       [
+        15,
+        18,
+        ""
+       ],
+       [
+        18,
+        21,
+        ""
+       ],
+       [
+        21,
+        24,
+        ""
+       ],
+       [
+        24,
+        27,
+        ""
+       ]
+      ],
+      "pts": [
+       [
+        12,
+        "12"
+       ],
+       [
+        14,
+        "14"
+       ],
+       [
+        21,
+        "21"
+       ],
+       [
+        25,
+        "25"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every number where a jump lands.",
+     {
+      "k": "cards",
+      "items": [
+       "12",
+       "14",
+       "21",
+       "25"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
@@ -367,5 +1897,180 @@
    "538 + 274 = 812."
   ],
   "answer": "538 + 274 = 812."
+ },
+ "pre-2": {
+  "goal": "We find: 5,000 + 7,000.",
+  "steps": [
+   "5,000 is 5 thousands. 7,000 is 7 thousands.",
+   "5 + 7 = 12. That is 12 thousands.",
+   "So 5,000 + 7,000 = 12,000."
+  ],
+  "why": "The unit is thousands. We add 5 and 7 thousands like 5 and 7 ones.",
+  "say": [
+   "5 + 7 = 12.",
+   "It is 12 thousands."
+  ],
+  "answer": "5,000 + 7,000 = 12,000.",
+  "pic": {
+   "fp": "ua2qc8",
+   "see": [
+    [
+     "Think of thousands. Draw 5 thousands and 7 thousands.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 5
+       },
+       {
+        "Th": 7
+       }
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "5 + 7 = 12. There are 12 thousands. Ten of them make 1 ten thousand.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "5 thousands",
+          "o"
+         ],
+         [
+          7,
+          "7 thousands",
+          "g"
+         ]
+        ],
+        "top": "12 thousands"
+       }
+      ]
+     }
+    ],
+    [
+     "So write 12 thousands as a number.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "5 thousands",
+           "o"
+          ],
+          [
+           7,
+           "7 thousands",
+           "g"
+          ]
+         ],
+         "top": "12 thousands"
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1,200",
+        "12,000",
+        "120,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the time 15 minutes after 3:50.",
+  "steps": [
+   "Cut 15 minutes into 10 minutes and 5 minutes.",
+   "3:50 and 10 minutes more is 4:00.",
+   "Now go 5 minutes past 4:00.",
+   "So the time is 4:05."
+  ],
+  "why": "3:50 is 10 minutes before 4 o'clock. Jump there first, then jump the rest.",
+  "say": [
+   "10 minutes to 4:00.",
+   "5 more minutes.",
+   "It is 4:05."
+  ],
+  "answer": "15 minutes after 3:50 is 4:05.",
+  "pic": {
+   "fp": "1b1791w",
+   "see": [
+    [
+     "Start at 3:50.",
+     {
+      "k": "clock",
+      "times": [
+       "3:50"
+      ],
+      "names": [
+       "start"
+      ]
+     }
+    ],
+    [
+     "Jump 10 minutes to the next o'clock: 4:00.",
+     {
+      "k": "open",
+      "stops": [
+       "3:50",
+       "4:00"
+      ],
+      "at": [
+       0,
+       10
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 10 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump the 5 minutes that are left. Write the time.",
+     {
+      "k": "open",
+      "stops": [
+       "3:50",
+       "4:00",
+       "?"
+      ],
+      "at": [
+       0,
+       10,
+       15
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 10 min"
+       ],
+       [
+        1,
+        2,
+        "+ 5 min"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

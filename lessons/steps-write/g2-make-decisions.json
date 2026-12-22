@@ -59,5 +59,144 @@
    "5 × 4 = 20."
   ],
   "answer": "5 × 4 = 20."
+ },
+ "pre-2": {
+  "goal": "We find: 52 + ? = 60",
+  "steps": [
+   "Start at 52. Count up to 60.",
+   "52, 53, 54, 55, 56, 57, 58, 59, 60. That is 8 jumps.",
+   "So 52 + 8 = 60."
+  ],
+  "why": "52 and 8 are the 2 parts of 60.",
+  "say": [
+   "The missing number is 8.",
+   "52 + 8 = 60."
+  ],
+  "answer": "52 + 8 = 60."
+ },
+ "exit-1": {
+  "goal": "We find: 65 − 19 = ?",
+  "steps": [
+   "19 is 1 less than 20.",
+   "Take away 20: 65 − 20 = 45.",
+   "We took 1 too many. Put 1 back.",
+   "So 45 + 1 = 46, and 65 − 19 = 46."
+  ],
+  "why": "Taking away 20 takes 1 more than 19.",
+  "say": [
+   "65 − 20 = 45.",
+   "Put 1 back: 46.",
+   "65 − 19 = 46."
+  ],
+  "answer": "65 − 20 = 45, then 45 + 1 = 46."
+ },
+ "pre-0": {
+  "goal": "We decide: add or subtract?",
+  "steps": [
+   "“Altogether” asks for the whole.",
+   "We know the parts.",
+   "We put parts together to find the whole.",
+   "So we add."
+  ],
+  "why": "Adding puts parts together to make the whole.",
+  "say": [
+   "The ? is the whole.",
+   "Put parts together: add."
+  ],
+  "answer": "We add."
+ },
+ "pre-1": {
+  "goal": "We decide: add or subtract?",
+  "steps": [
+   "The difference is the gap between 2 numbers.",
+   "Line up the 2 bars. The gap is the extra part.",
+   "Take the smaller number from the bigger number.",
+   "So we subtract."
+  ],
+  "why": "The gap is what is left after we take away the smaller number.",
+  "say": [
+   "The ? is the gap.",
+   "To find the gap: subtract."
+  ],
+  "answer": "We subtract."
+ },
+ "wedo-1": {
+  "goal": "We decide: + or − for each story.",
+  "steps": [
+   "A: the ? is the whole. Put 34 and 25 together: add.",
+   "B: 50 is the whole. Take away the 20 spent: subtract.",
+   "C: the ? is the gap. Take 43 from 72: subtract.",
+   "So circle + for A, − for B and − for C."
+  ],
+  "why": "Add to find the whole. Subtract to find a part or a gap.",
+  "say": [
+   "A: whole, add.",
+   "B: part, subtract.",
+   "C: gap, subtract."
+  ],
+  "answer": "A is add. B is subtract. C is subtract."
+ },
+ "youdo-2": {
+  "goal": "We decide: which number sentence finds how much more?",
+  "steps": [
+   "Sara has 52 and Bilal has 24.",
+   "The ? is the gap between the 2 bars.",
+   "Take the smaller number from the bigger number.",
+   "Start with 52, not with 24.",
+   "So circle 52 − 24. It is 28 dirhams more."
+  ],
+  "why": "The gap is what is left after we take 24 from 52.",
+  "say": [
+   "The ? is the gap.",
+   "52 − 24 finds the gap."
+  ],
+  "answer": "The number sentence is 52 − 24."
+ },
+ "youdo-5": {
+  "goal": "We find: 58 + 19 = ?",
+  "steps": [
+   "19 is 1 less than 20.",
+   "Add 20: 58 + 20 = 78.",
+   "We added 1 too many. Take 1 away.",
+   "So 78 − 1 = 77, and 58 + 19 = 77."
+  ],
+  "why": "Adding 20 adds 1 more than 19.",
+  "say": [
+   "58 + 20 = 78.",
+   "Take 1 away: 77.",
+   "58 + 19 = 77."
+  ],
+  "answer": "58 + 20 = 78, then 78 − 1 = 77."
+ },
+ "youdo-6": {
+  "goal": "We find: 24 + 50 = ?, then − 15 = ?",
+  "steps": [
+   "Step 1: 24 + 50 = 74.",
+   "Step 2: 74 − 10 = 64.",
+   "Then 64 − 5 = 59.",
+   "So Tamim ends with 59."
+  ],
+  "why": "We do the steps in the order of the story.",
+  "say": [
+   "24 + 50 = 74.",
+   "74 − 15 = 59."
+  ],
+  "answer": "24 + 50 = 74, then 74 − 15 = 59."
+ },
+ "youdo-7": {
+  "goal": "We find: 31 + 46 = ?, then − 20 = ?",
+  "steps": [
+   "Green and blue: 31 + 46 = 77.",
+   "Yellow is 20 fewer than 77.",
+   "Take 2 tens from 7 tens: 5 tens.",
+   "So 77 − 20 = 57 yellow marbles."
+  ],
+  "why": "The yellow bar is 20 shorter than green and blue together.",
+  "say": [
+   "31 + 46 = 77.",
+   "77 − 20 = 57.",
+   "57 yellow marbles."
+  ],
+  "answer": "There are 57 yellow marbles."
  }
 }

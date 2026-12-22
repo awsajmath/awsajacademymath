@@ -387,6 +387,100 @@
    "Exchange what is left over.",
    "Write each answer on top."
   ],
-  "answer": "80 ÷ 4 = 20."
+  "answer": "80 ÷ 4 = 20.",
+  "pic": {
+   "fp": "3762yp",
+   "see": [
+    [
+     "Draw one bar for 80. Cut it into 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "80",
+        "n": [
+         4,
+         20,
+         "",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "80 is 8 tens. Share the tens into 4 equal rows, one at a time.",
+     {
+      "k": "pv",
+      "cols": "T O",
+      "cnt": [
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       },
+       {
+        "T": 2
+       }
+      ]
+     }
+    ],
+    [
+     "So look at the tens in 1 row. Write how much 1 part is worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O",
+       "cnt": [
+        {
+         "T": 2
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "80",
+         "parts": [
+          [
+           20,
+           "",
+           "y"
+          ],
+          [
+           20,
+           "",
+           "w"
+          ],
+          [
+           20,
+           "",
+           "w"
+          ],
+          [
+           20,
+           "",
+           "w"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "?"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

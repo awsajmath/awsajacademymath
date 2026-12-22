@@ -130,7 +130,156 @@
    "1,000: 3 places.",
    "70, 700, 7,000."
   ],
-  "answer": "7 × 10 = 70. 7 × 100 = 700. 7 × 1,000 = 7,000."
+  "answer": "7 × 10 = 70. 7 × 100 = 700. 7 × 1,000 = 7,000.",
+  "pic": {
+   "fp": "qg4xo9",
+   "make": [
+    [
+     "Put 7 one counters in the ones column.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       }
+      ]
+     }
+    ],
+    [
+     "× 10: exchange each one for a ten. The counters go 1 column left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       },
+       {
+        "T": 7
+       }
+      ]
+     }
+    ],
+    [
+     "× 100: exchange each one for a hundred. The counters go 2 columns left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       },
+       {
+        "T": 7
+       },
+       {
+        "H": 7
+       }
+      ]
+     }
+    ],
+    [
+     "× 1,000: they go 3 columns left. Read each row with your partner.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       },
+       {
+        "T": 7
+       },
+       {
+        "H": 7
+       },
+       {
+        "Th": 7
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 7 in the chart. It is 7 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "7"
+      ]
+     }
+    ],
+    [
+     "× 10: the 7 moves 1 place left, to the tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "7",
+       "7_"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 100: the 7 moves 2 places left, to the hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "7",
+       "7__"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 1,000: the 7 moves 3 places left, to the thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "7",
+       "7___"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So fill the empty places with 0. Write the 3 answers.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "7 × 10",
+        "7?"
+       ],
+       [
+        "7 × 100",
+        "7??"
+       ],
+       [
+        "7 × 1,000",
+        "7???"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: 62 × 100.",
@@ -248,7 +397,131 @@
    "58 becomes 5,800.",
    "It is true."
   ],
-  "answer": "True: every digit moves 2 places to the left."
+  "answer": "True: every digit moves 2 places to the left.",
+  "pic": {
+   "fp": "fz78of",
+   "make": [
+    [
+     "Take counters for 58: 5 tens and 8 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 5,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "× 100: slide every counter 2 columns left. Tens become thousands. Ones become hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 5,
+        "O": 8
+       },
+       {
+        "Th": 5,
+        "H": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Now make 5,800, the card's number, with new counters. Do the 2 rows match?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 8
+       },
+       {
+        "Th": 5,
+        "H": 8
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 58 in the chart.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "58"
+      ]
+     }
+    ],
+    [
+     "× 100: every digit moves 2 places left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "58",
+       "58__"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "The tens and the ones are empty. Fill them with 0.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "58",
+       "5800"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    [
+     "So compare your number with the card. Circle True or False.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "58 × 100",
+         "5,800"
+        ],
+        [
+         "card",
+         "5,800"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: all that equal 6,500.",
@@ -265,15 +538,175 @@
    "650 × 10 = 6,500.",
    "Two of them match."
   ],
-  "answer": "65 × 100 and 650 × 10."
+  "answer": "65 × 100 and 650 × 10.",
+  "pic": {
+   "fp": "pworbe",
+   "make": [
+    [
+     "Make 6,500 with counters. Every match must look like this row.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 6,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "65 × 100: put 6 tens and 5 ones. Slide them 2 columns left. Compare with 6,500.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 6,
+        "O": 5
+       },
+       {
+        "Th": 6,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "650 × 10: put 6 hundreds and 5 tens. Slide them 1 column left. Compare.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 5
+       },
+       {
+        "Th": 6,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Start with 65 again. Slide 1 column for × 10. Slide 3 columns for × 1,000. Compare.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 6,
+        "O": 5
+       },
+       {
+        "H": 6,
+        "T": 5
+       },
+       {
+        "TTh": 6,
+        "Th": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "65 × 100: digits move 2 places left. In 6,500 the 6 is in the thousands. Check the 6.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "65",
+       "6500"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "650 × 10: digits move 1 place left. Check the 6.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "650",
+       "6500"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "65 × 10: digits move 1 place left. Check the 6.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "65",
+       "650"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "65 × 1,000: digits move 3 places left. Check the 6.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "65",
+       "65000"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "So circle every card that makes 6,500.",
+     {
+      "k": "cards",
+      "items": [
+       "65 × 100",
+       "650 × 10",
+       "65 × 10",
+       "65 × 1,000"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the height of the tree.",
   "steps": [
    "100 times as tall: 15 × 100.",
    "× 100: every digit moves 2 places left.",
-   "Write 0 in each empty place up to the ones: 1,500.",
-   "So the tree is 1,500 cm tall."
+   "1 ten becomes 1 thousand. 5 ones become 5 hundreds.",
+   "So 15 × 100 = 1,500. The tree is 1,500 cm tall."
   ],
   "why": "Check: 1,500 ÷ 100 = 15.",
   "say": [
@@ -281,7 +714,149 @@
    "2 places left.",
    "The tree is 1,500 cm."
   ],
-  "answer": "The tree is 1,500 cm tall (15 × 100)."
+  "answer": "The tree is 1,500 cm tall (15 × 100).",
+  "pic": {
+   "fp": "yd8l9p",
+   "make": [
+    [
+     "Put 15 cubes in a row. Each cube is 1 cm. This is the plant.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 15,
+      "as": "cube",
+      "top": "15 cm"
+     }
+    ],
+    [
+     "Make 10 rows of 15. Joined end to end, they are 150 cm: 10 times as tall.",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 15,
+      "as": "cube",
+      "top": "15 cm",
+      "side": "10"
+     }
+    ],
+    [
+     "100 times as tall is 10 of these blocks. Put out 10 cards of 150 cm.",
+     {
+      "k": "grp",
+      "n": 10,
+      "as": "txt",
+      "t": "150 cm"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 15 cm and 100 times.",
+     {
+      "k": "story",
+      "nums": [
+       "15 cm",
+       "100 times"
+      ],
+      "q": "Find the height of the tree."
+     }
+    ],
+    [
+     "Draw a tiny bar for the plant. The tree is 100 times as long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "plant",
+        "parts": [
+         [
+          15,
+          "",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "tree",
+        "parts": [
+         [
+          1500,
+          "",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The tree bar is 100 plant bars: 100 × 15 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "plant",
+        "parts": [
+         [
+          15,
+          "",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "tree",
+        "parts": [
+         [
+          1500,
+          "100 × 15 cm",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "15 × 100: every digit moves 2 places left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "15",
+       "????"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the height of the tree in cm.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "15",
+        "????"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15 × 100 = ? cm"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: 1 ten = ? ones.",
@@ -374,6 +949,58 @@
    "4,506 is the greater."
   ],
   "answer": "4,506 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "voz8r4",
+   "see": [
+    [
+     "Write both numbers in the chart. Start at the greatest place: thousands. They are the same.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,056",
+       "4,506"
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Go to the next place: hundreds. Compare 0 hundreds and 5 hundreds.",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ],
+       [
+        1,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number that has more hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,056",
+       "4,506"
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

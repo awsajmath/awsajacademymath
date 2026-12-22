@@ -33,7 +33,56 @@
    "12 and 20 are in the count.",
    "Circle 12 and 20."
   ],
-  "answer": "12 and 20 are multiples of 4."
+  "answer": "12 and 20 are multiples of 4.",
+  "pic": {
+   "fp": "ygs6bj",
+   "see": [
+    [
+     "Count in 4s. Shade each number you say: 4, 8, 12 ...",
+     {
+      "k": "sq100",
+      "nums": true,
+      "upto": 40,
+      "shade": [
+       4,
+       8,
+       12,
+       16,
+       20,
+       24,
+       28,
+       32,
+       36,
+       40
+      ]
+     }
+    ],
+    [
+     "Find 12, 18, 20 and 30. Is each one shaded?",
+     {
+      "+": 1,
+      "ring": [
+       12,
+       18,
+       20,
+       30
+      ]
+     }
+    ],
+    [
+     "So circle the numbers that are in the 4s count.",
+     {
+      "k": "cards",
+      "items": [
+       "12",
+       "18",
+       "20",
+       "30"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: all the factors of 12.",
@@ -119,5 +168,1238 @@
    "Add the 2 rows."
   ],
   "answer": "14,970 + 2,994 = 17,964. The plane flies 17,964 miles."
+ },
+ "pre-2": {
+  "goal": "We decide: which operation finds all the miles?",
+  "steps": [
+   "Each flight is the same: 1,497 miles.",
+   "There are 12 equal groups.",
+   "We want the total of the equal groups.",
+   "So the operation is ×: 12 × 1,497."
+  ],
+  "why": "Equal groups to a total: multiply.",
+  "say": [
+   "12 equal groups.",
+   "We want the total.",
+   "We multiply."
+  ],
+  "answer": "The operation is ×.",
+  "pic": {
+   "fp": "jcax18",
+   "see": [
+    [
+     "Read the story two times. Circle 1,497 miles and 12 flights.",
+     {
+      "k": "story",
+      "nums": [
+       "1,497 miles",
+       "12 flights"
+      ],
+      "q": "Which operation?"
+     }
+    ],
+    [
+     "Draw 1 part for each flight. All 12 parts are equal.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "n": [
+         12,
+         1497,
+         "1,497",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the sign that joins equal groups to find all the miles.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "all the miles",
+         "n": [
+          12,
+          1497,
+          "",
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 ? 1,497"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the time Ali stops.",
+  "steps": [
+   "Start at 5:05.",
+   "40 minutes is 4 jumps of 10 minutes.",
+   "Count on 3 jumps: 5:15, 5:25, 5:35.",
+   "So the last jump lands on 5:45. Ali stops at 5:45."
+  ],
+  "why": "5 minutes and 40 minutes make 45 minutes, still in the same hour.",
+  "say": [
+   "Start at 5:05.",
+   "Count on 40 minutes.",
+   "Count in tens."
+  ],
+  "answer": "Ali stops at 5:45.",
+  "pic": {
+   "fp": "l52f74",
+   "see": [
+    [
+     "Start at 5:05. The minute hand points to 1.",
+     {
+      "k": "clock",
+      "times": [
+       "5:05"
+      ]
+     }
+    ],
+    [
+     "40 minutes is 4 jumps of 10 minutes. Draw them on a time line.",
+     {
+      "k": "line",
+      "lo": 300,
+      "hi": 360,
+      "step": 5,
+      "fmt": "t",
+      "lab": [
+       305,
+       360
+      ],
+      "jumps": [
+       [
+        305,
+        315,
+        "10 min"
+       ],
+       [
+        315,
+        325,
+        "10 min"
+       ],
+       [
+        325,
+        335,
+        "10 min"
+       ],
+       [
+        335,
+        345,
+        "10 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count on 5:15, 5:25, 5:35 and write the last time.",
+     {
+      "k": "line",
+      "lo": 300,
+      "hi": 360,
+      "step": 5,
+      "fmt": "t",
+      "lab": [
+       305,
+       315,
+       325,
+       335,
+       360
+      ],
+      "ask": [
+       345
+      ],
+      "jumps": [
+       [
+        305,
+        315,
+        "10 min"
+       ],
+       [
+        315,
+        325,
+        "10 min"
+       ],
+       [
+        325,
+        335,
+        "10 min"
+       ],
+       [
+        335,
+        345,
+        "10 min"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how much all the children raise.",
+  "steps": [
+   "12 children: 12 × 85 = 1,020.",
+   "8 children: 8 × 40 = 320.",
+   "Add the two amounts.",
+   "So 1,020 + 320 = 1,340. They raise QR 1,340."
+  ],
+  "why": "Each group of children has equal amounts. Multiply each group, then add.",
+  "say": [
+   "12 groups of 85.",
+   "8 groups of 40.",
+   "Then add the two totals."
+  ],
+  "answer": "They raise QR 1,340 altogether.",
+  "pic": {
+   "fp": "suj87e",
+   "make": [
+    [
+     "Make QR 85 for 1 child: 50 + 10 + 10 + 10 + 5.",
+     {
+      "k": "money",
+      "items": [
+       "QR 50",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 5"
+      ]
+     }
+    ],
+    [
+     "Make 12 piles of QR 85. 10 piles are 850. 2 piles are 170. Altogether 1,020.",
+     {
+      "k": "grp",
+      "n": 12,
+      "each": 1,
+      "as": "txt",
+      "t": "QR 85"
+     }
+    ],
+    [
+     "Make 8 piles of QR 40. Count in 40s to 320.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "QR 40"
+     }
+    ],
+    [
+     "Push the two amounts together. How much is there?",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 1,
+      "as": "txt",
+      "t": [
+       "QR 1,020",
+       "QR 320"
+      ],
+      "names": [
+       "12 children",
+       "8 children"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle all 4 numbers.",
+     {
+      "k": "story",
+      "nums": [
+       "12 children",
+       "QR 85",
+       "8 children",
+       "QR 40"
+      ],
+      "q": "How much do they raise altogether?"
+     }
+    ],
+    [
+     "Draw 12 parts of 85. Draw 8 parts of 40.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "12 children",
+        "n": [
+         12,
+         85,
+         "85",
+         "o"
+        ]
+       },
+       {
+        "lab": "8 children",
+        "n": [
+         8,
+         40,
+         "",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "8 parts of 40"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find 12 × 85. Cut it up: 800 + 50 + 160 + 10 = 1,020.",
+     {
+      "k": "area",
+      "w": [
+       80,
+       5
+      ],
+      "h": [
+       10,
+       2
+      ],
+      "cells": [
+       [
+        "800",
+        "50"
+       ],
+       [
+        "160",
+        "10"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 8 × 40 = 320. Write both totals.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "12 children",
+        "n": [
+         12,
+         85,
+         "85",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          11,
+          "1,020"
+         ]
+        ]
+       },
+       {
+        "lab": "8 children",
+        "n": [
+         8,
+         40,
+         "",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "320"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So put the two totals in one bar. Add to find the money altogether.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          1020,
+          "1,020",
+          "o"
+         ],
+         [
+          320,
+          "320",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 21 × 999.",
+  "steps": [
+   "Use an easy number: 21 × 1,000 = 21,000.",
+   "999 is 1 less than 1,000.",
+   "21 groups have 1 too many each. Take away 21.",
+   "So 21,000 − 21 = 20,979. 21 × 999 = 20,979."
+  ],
+  "why": "999 is 1 less than 1,000. We counted 1 extra group of 21.",
+  "say": [
+   "21 groups of 1,000.",
+   "That is 21 too many.",
+   "Take away 21."
+  ],
+  "answer": "21 × 999 = 21,000 − 21 = 20,979.",
+  "pic": {
+   "fp": "mxr81g",
+   "make": [
+    [
+     "Put digit cards 2 and 1 in the chart. Multiply by 1,000: each digit moves 3 places to the left.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "21",
+       "21,000"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "999 is 1 less than 1,000. We made 21 groups of 1,000. Each group has 1 too many.",
+     {
+      "k": "grp",
+      "n": 21,
+      "each": 1,
+      "as": "txt",
+      "t": "999 + 1"
+     }
+    ],
+    [
+     "We must take 21 away. Exchange 1 thousand for 9 hundreds, 9 tens and 10 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "H": 9,
+        "T": 9,
+        "O": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 2 tens and 1 one. Read the number that is left.",
+     {
+      "+": 1,
+      "gone": {
+       "T": 2,
+       "O": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 21 rows of 1,000. 21 × 1,000 = 21,000.",
+     {
+      "k": "area",
+      "w": [
+       1000
+      ],
+      "h": [
+       21
+      ],
+      "cells": [
+       [
+        "21,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "We want only 999 in each row. Cut off a strip that is 1 wide.",
+     {
+      "k": "area",
+      "w": [
+       999,
+       1
+      ],
+      "h": [
+       21
+      ],
+      "cells": [
+       [
+        "21 × 999",
+        "21 × 1"
+       ]
+      ]
+     }
+    ],
+    [
+     "The strip has 21 rows of 1. That is 21 too many.",
+     {
+      "k": "area",
+      "w": [
+       999,
+       1
+      ],
+      "h": [
+       21
+      ],
+      "cells": [
+       [
+        "?",
+        "21"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump back 21 from 21,000 and write where you land.",
+     {
+      "k": "line",
+      "lo": 20970,
+      "hi": 21000,
+      "step": 1,
+      "lab": [
+       20970,
+       21000
+      ],
+      "ask": [
+       20979
+      ],
+      "jumps": [
+       [
+        21000,
+        20979,
+        "− 21"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 235 × 8 with a factor pair.",
+  "steps": [
+   "8 = 2 × 4. Multiply by 2, then by 4.",
+   "235 × 2 = 470.",
+   "470 × 4: 400 × 4 = 1,600 and 70 × 4 = 280.",
+   "So 1,600 + 280 = 1,880. 235 × 8 = 1,880."
+  ],
+  "why": "8 groups are the same as 4 pairs of groups.",
+  "say": [
+   "8 is 2 × 4.",
+   "First multiply by 2.",
+   "Then multiply by 4."
+  ],
+  "answer": "235 × 2 = 470 and 470 × 4 = 1,880.",
+  "pic": {
+   "fp": "mz14xm",
+   "make": [
+    [
+     "Make 235: 2 hundreds, 3 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 3,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make it 2 times. Exchange the 10 ones for 1 ten. 235 × 2 = 470.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 3,
+        "O": 5
+       },
+       {
+        "H": 2,
+        "T": 3,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Now make 470 four times.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 7
+       },
+       {
+        "H": 4,
+        "T": 7
+       },
+       {
+        "H": 4,
+        "T": 7
+       },
+       {
+        "H": 4,
+        "T": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Count 16 hundreds and 28 tens. Exchange each 10 for 1 of the next place. Read the number.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 16,
+        "T": 28
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 8 groups of 235.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "235 × 8",
+        "n": [
+         8,
+         235,
+         "235",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "8 is 2 × 4. Put the groups in pairs. Each pair is 235 × 2 = 470.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "235 × 8",
+        "n": [
+         8,
+         235,
+         "235",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "470"
+         ],
+         [
+          2,
+          3,
+          "470"
+         ],
+         [
+          4,
+          5,
+          "470"
+         ],
+         [
+          6,
+          7,
+          "470"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now there are 4 groups of 470. It is the same bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "470 × 4",
+        "n": [
+         4,
+         470,
+         "470",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find 470 × 4. Cut 470 into 400 and 70.",
+     {
+      "k": "area",
+      "w": [
+       400,
+       70
+      ],
+      "h": [
+       4
+      ],
+      "cells": [
+       [
+        "1,600",
+        "280"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts and write the total.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "470 × 4",
+         "n": [
+          4,
+          470,
+          "470",
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,600 + 280 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is 45 × 99 = 4,500 − 1 true?",
+  "steps": [
+   "45 × 100 = 4,500.",
+   "99 groups is 1 group less than 100 groups.",
+   "1 group is 45. Take away 45, not 1.",
+   "So circle False. 45 × 99 = 4,500 − 45 = 4,455."
+  ],
+  "why": "Each group is 45. When we take away 1 group, we take away 45.",
+  "say": [
+   "99 groups is 1 group less.",
+   "1 group is 45.",
+   "Take away 45, not 1."
+  ],
+  "answer": "False. 45 × 99 = 4,500 − 45 = 4,455.",
+  "pic": {
+   "fp": "1bxzwow",
+   "make": [
+    [
+     "Make 1 group of 45: 4 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make 100 groups of 45. Each counter moves 2 places to the left. That is 4,500.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "99 groups is 1 group less. We must take away 1 group of 45.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 5
+       },
+       {
+        "T": 4,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "The card takes away only 1 counter. Is that the same as 1 group of 45?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 5
+       },
+       {
+        "O": 1
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 100 groups of 45. 45 × 100 = 4,500.",
+     {
+      "k": "area",
+      "w": [
+       100
+      ],
+      "h": [
+       45
+      ],
+      "cells": [
+       [
+        "4,500"
+       ]
+      ]
+     }
+    ],
+    [
+     "We want only 99 groups. Cut off 1 group.",
+     {
+      "k": "area",
+      "w": [
+       99,
+       1
+      ],
+      "h": [
+       45
+      ],
+      "cells": [
+       [
+        "45 × 99",
+        "?"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "The strip is 1 group of 45. How much must we take away?",
+     {
+      "k": "area",
+      "w": [
+       99,
+       1
+      ],
+      "h": [
+       45
+      ],
+      "cells": [
+       [
+        "45 × 99",
+        "45 × 1"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the card. It takes away 1. Put it next to the strip: 1 and 45.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 group",
+        "parts": [
+         [
+          45,
+          "45",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "the card",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True if both sides are equal. Circle False if they are not.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "45 × 99 = 4,500 − 1"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which goes farther, the truck or the train?",
+  "steps": [
+   "Truck: 123 × 43 = 5,289 km.",
+   "Train: 132 × 34 = 4,488 km.",
+   "Compare: 5,289 > 4,488. Take away to find the gap.",
+   "So 5,289 − 4,488 = 801. The truck goes 801 km further."
+  ],
+  "why": "Find each distance first. Then compare and take away.",
+  "say": [
+   "Truck: 43 groups of 123.",
+   "Train: 34 groups of 132.",
+   "Then compare and take away."
+  ],
+  "answer": "The truck goes 801 km further than the train.",
+  "pic": {
+   "fp": "s58lgz",
+   "make": [
+    [
+     "Truck cards: 40 days and 3 days. 40 × 123 = 4,920 and 3 × 123 = 369. Together 5,289.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "40 days",
+        "4,920"
+       ],
+       [
+        "3 days",
+        "369"
+       ],
+       [
+        "43 days",
+        "5,289"
+       ]
+      ],
+      "head": [
+       "Truck",
+       "km"
+      ],
+      "hr": [
+       2
+      ]
+     }
+    ],
+    [
+     "Train cards: 30 days and 4 days. 30 × 132 = 3,960 and 4 × 132 = 528. Together 4,488.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "30 days",
+        "3,960"
+       ],
+       [
+        "4 days",
+        "528"
+       ],
+       [
+        "34 days",
+        "4,488"
+       ]
+      ],
+      "head": [
+       "Train",
+       "km"
+      ],
+      "hr": [
+       2
+      ]
+     }
+    ],
+    [
+     "Cut 2 paper strips. 1 cm is 100 km. Truck: about 53 cm. Train: about 45 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "truck",
+        "parts": [
+         [
+          52.89,
+          "5,289 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "train",
+        "parts": [
+         [
+          44.88,
+          "4,488 km",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the strips together at the left. Find the longer strip. Look at the gap.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "truck",
+        "parts": [
+         [
+          52.89,
+          "5,289 km",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "train",
+        "parts": [
+         [
+          44.88,
+          "4,488 km",
+          "g"
+         ],
+         [
+          8.01,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle all 4 numbers.",
+     {
+      "k": "story",
+      "nums": [
+       "123 km",
+       "43 days",
+       "132 km",
+       "34 days"
+      ],
+      "q": "Which goes further? How much further?"
+     }
+    ],
+    [
+     "Truck: find 123 × 43. Add the 6 parts: 5,289 km.",
+     {
+      "k": "area",
+      "w": [
+       100,
+       20,
+       3
+      ],
+      "h": [
+       40,
+       3
+      ],
+      "cells": [
+       [
+        "4,000",
+        "800",
+        "120"
+       ],
+       [
+        "300",
+        "60",
+        "9"
+       ]
+      ]
+     }
+    ],
+    [
+     "Train: find 132 × 34. Add the 6 parts: 4,488 km.",
+     {
+      "k": "area",
+      "w": [
+       100,
+       30,
+       2
+      ],
+      "h": [
+       30,
+       4
+      ],
+      "cells": [
+       [
+        "3,000",
+        "900",
+        "60"
+       ],
+       [
+        "400",
+        "120",
+        "8"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 2 bars to compare. The gap is how much further.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "truck",
+        "parts": [
+         [
+          5289,
+          "5,289",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "train",
+        "parts": [
+         [
+          4488,
+          "4,488",
+          "g"
+         ],
+         [
+          801,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the name of the longer bar. Take away to find the gap.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "truck",
+         "parts": [
+          [
+           5289,
+           "5,289",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "train",
+         "parts": [
+          [
+           4488,
+           "4,488",
+           "g"
+          ],
+          [
+           801,
+           "?",
+           "y",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5,289 − 4,488 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

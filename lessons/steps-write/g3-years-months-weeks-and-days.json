@@ -290,7 +290,7 @@
    "31 + 31 = 62.",
    "It is sometimes true."
   ],
-  "answer": "B) sometimes true. 31 days + 30 days = 61 days."
+  "answer": "b) sometimes true. For example, 31 days + 30 days = 61 days."
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -370,5 +370,18 @@
    "54 − 28 = 26."
   ],
   "answer": "54 − 28 = 26."
+ },
+ "pre-0": {
+  "goal": "We find: the month between February and April.",
+  "steps": [
+   "Say the months: January, February, March, April.",
+   "So the missing month is March."
+  ],
+  "why": "The months always come in the same order.",
+  "say": [
+   "January, February,",
+   "March, April."
+  ],
+  "answer": "The missing month is March."
  }
 }

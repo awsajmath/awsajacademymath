@@ -306,5 +306,183 @@
    "5/8 is greater."
   ],
   "answer": "5/8 is greater."
+ },
+ "pre-2": {
+  "goal": "We find: 5 + 2 + 3 + 4 + 8 + 6.",
+  "steps": [
+   "Add 2 numbers at a time: 5 + 2 = 7, 3 + 4 = 7, 8 + 6 = 14.",
+   "Add the first 2 totals: 7 + 7 = 14.",
+   "So 14 + 14 = 28. The total is 28."
+  ],
+  "why": "We can add in any order. Small steps are easier.",
+  "say": [
+   "Add 2 numbers at a time.",
+   "Tick each number.",
+   "Then add the totals."
+  ],
+  "answer": "5 + 2 + 3 + 4 + 8 + 6 = 28.",
+  "pic": {
+   "fp": "11hyuaj",
+   "see": [
+    [
+     "Draw one bar with all 6 numbers.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "g"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ],
+         [
+          8,
+          "8",
+          "p"
+         ],
+         [
+          6,
+          "6",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add 2 numbers at a time. 5 + 2 = 7. 3 + 4 = 7. 8 + 6 = 14.",
+     {
+      "+": 1,
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "g"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ],
+         [
+          8,
+          "8",
+          "p"
+         ],
+         [
+          6,
+          "6",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "7"
+         ],
+         [
+          2,
+          3,
+          "7"
+         ],
+         [
+          4,
+          5,
+          "14"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the parts: 7 and 7 is 14. Then add 14 more. Write the total.",
+     {
+      "+": 1,
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "g"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ],
+         [
+          8,
+          "8",
+          "p"
+         ],
+         [
+          6,
+          "6",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "14"
+         ],
+         [
+          4,
+          5,
+          "14"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -356,5 +356,34 @@
    "Both still make 352."
   ],
   "answer": "For example 200 + 150 + 2 · 300 + 40 + 12"
+ },
+ "warm-3": {
+  "goal": "We find: 75 − 40 = ?",
+  "steps": [
+   "Take away the tens: 7 − 4 = 3 tens.",
+   "The ones stay the same: 5.",
+   "So 75 − 40 = 35."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "75 − 40 = 35."
+  ],
+  "answer": "75 − 40 = 35."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones",
+  "steps": [
+   "1 ten is 1 rod.",
+   "Count the small cubes in the rod: 1, 2, 3 ... 10.",
+   "So 1 ten is the same as 10 ones."
+  ],
+  "why": "A ten rod is 10 ones snapped together.",
+  "say": [
+   "1 ten is 1 rod.",
+   "1 ten is 10 ones."
+  ],
+  "answer": "1 ten is the same as 10 ones."
  }
 }

@@ -330,9 +330,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "90",
+       "answer": "18",
        "accept": [
-        "90"
+        "18"
        ],
        "paper_answer": "a = 90° − 72° = 18°",
        "answer_full": "a = 90° − 72° = 18°",
@@ -381,9 +381,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "90",
+       "answer": "38",
        "accept": [
-        "90"
+        "38"
        ],
        "paper_answer": "a = 90° − 52° = 38°",
        "answer_full": "a = 90° − 52° = 38°",

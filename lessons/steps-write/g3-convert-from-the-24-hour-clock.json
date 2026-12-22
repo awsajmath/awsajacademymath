@@ -357,5 +357,35 @@
    "QR 1 and 60 dh."
   ],
   "answer": "QR 1 and 60 dh"
+ },
+ "pre-2": {
+  "goal": "We decide: is 8:00 p.m. in the morning or the evening?",
+  "steps": [
+   "p.m. is after 12 noon.",
+   "8:00 p.m. is 8 hours after noon.",
+   "So 8:00 p.m. is in the evening."
+  ],
+  "why": "Morning times are a.m.",
+  "say": [
+   "p.m. is after noon.",
+   "8:00 p.m. is evening."
+  ],
+  "answer": "8:00 p.m. is in the evening."
+ },
+ "warm-1": {
+  "goal": "We find: 3:15 p.m. on the 24-hour clock.",
+  "steps": [
+   "3:15 p.m. is after noon.",
+   "Add 12 to the hour: 3 + 12 = 15.",
+   "Keep the minutes: 15.",
+   "So 3:15 p.m. is 15:15."
+  ],
+  "why": "3 hours after 12 is 15.",
+  "say": [
+   "It is p.m. Add 12.",
+   "3 + 12 = 15.",
+   "3:15 p.m. is 15:15."
+  ],
+  "answer": "3:15 p.m. is 15:15 on the 24-hour clock."
  }
 }

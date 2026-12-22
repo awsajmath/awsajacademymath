@@ -46,5 +46,22 @@
    "QR 7."
   ],
   "answer": "QR 7"
+ },
+ "warm-3": {
+  "goal": "We find: how many dates are left?",
+  "steps": [
+   "Find all the dates: 3 bags of 8.",
+   "3 × 8 = 24.",
+   "Ali eats 5. Take 5 away.",
+   "24 − 5 = 19.",
+   "So 19 dates are left."
+  ],
+  "why": "3 bags of 8 is 24 dates, and 24 − 5 = 19.",
+  "say": [
+   "3 × 8 = 24.",
+   "24 − 5 = 19.",
+   "19 dates are left."
+  ],
+  "answer": "19 dates are left."
  }
 }

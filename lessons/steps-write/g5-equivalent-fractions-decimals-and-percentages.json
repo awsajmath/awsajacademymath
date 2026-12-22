@@ -111,9 +111,9 @@
   "goal": "We decide: is Amir right that 14% is greater than 0.4?",
   "steps": [
    "Compare in the same form: percents.",
-   "0.4 is 4 tenths: 40 hundredths, 40%.",
-   "14% is less than 40%.",
-   "So circle No. 0.4 = 40%, more than 14%."
+   "0.4 is 4 tenths. That is 40 hundredths.",
+   "Percent means hundredths. Compare 40 hundredths and 14 hundredths.",
+   "So 0.4 = 40%. 14% is less than 40%. Circle No."
   ],
   "why": "0.4 is 40%, and 14% is less than 40%.",
   "say": [
@@ -121,7 +121,130 @@
    "0.4 is 40%.",
    "14% is less."
   ],
-  "answer": "No. 0.4 = 40%, and 14% is less than 40%."
+  "answer": "No. 0.4 = 40%, and 14% is less than 40%.",
+  "pic": {
+   "fp": "uo1ice",
+   "make": [
+    [
+     "Take a hundred square. 0.4 is 4 tenths. Shade 4 columns.",
+     {
+      "k": "sq100",
+      "n": 40,
+      "names": [
+       "0.4"
+      ]
+     }
+    ],
+    [
+     "Take a new hundred square. 14% is 14 out of 100. Shade 14 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       40,
+       14
+      ],
+      "names": [
+       "0.4",
+       "14%"
+      ]
+     }
+    ],
+    [
+     "Put them side by side. Which one has more shaded?",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Amir looks only at the digits: 14 and 4. But 0.4 and 14% are not in the same form.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "14%",
+        "hundredths"
+       ],
+       [
+        "0.4",
+        "tenths"
+       ]
+      ]
+     }
+    ],
+    [
+     "14% is 14 hundredths: 0.14. Write both in a chart. Compare the tenths first.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "0.4",
+        "0.4"
+       ],
+       [
+        "14%",
+        "0.14"
+       ]
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Mark both on a number line from 0 to 1.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1,
+      "step": 0.1,
+      "pts": [
+       [
+        0.4,
+        "0.4",
+        "o"
+       ],
+       [
+        0.14,
+        "14%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Write 0.4 as a percent to explain.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 1,
+       "step": 0.1,
+       "pts": [
+        [
+         0.4,
+         "0.4",
+         "o"
+        ],
+        [
+         0.14,
+         "14%",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.4 = ? %"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: which amounts are equal to 75%?",
@@ -137,7 +260,140 @@
    "75% is 75 hundredths.",
    "3/4 is 75 hundredths."
   ],
-  "answer": "0.75, 3/4 and 75/100 are equal to 75%."
+  "answer": "0.75, 3/4 and 75/100 are equal to 75%.",
+  "pic": {
+   "fp": "1tqugrm",
+   "make": [
+    [
+     "Take a hundred square. It is 1 whole: 100 small squares.",
+     {
+      "k": "sq100",
+      "n": 0
+     }
+    ],
+    [
+     "75% means 75 out of 100. Shade 75 squares.",
+     {
+      "k": "sq100",
+      "n": 75,
+      "names": [
+       "75%"
+      ]
+     }
+    ],
+    [
+     "Cut a hundred square into 4 equal parts of 25. Count the squares in 3 parts.",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 10,
+      "as": "sq",
+      "cuts": [
+       5
+      ],
+      "rcuts": [
+       5
+      ]
+     }
+    ],
+    [
+     "Make each of the other amounts on its own hundred square. Does it cover the same as 75%?",
+     {
+      "k": "sq100",
+      "n": [
+       75,
+       0
+      ],
+      "names": [
+       "75%",
+       "?"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "75% is 75 squares out of 100.",
+     {
+      "k": "sq100",
+      "n": 75,
+      "names": [
+       "75%"
+      ]
+     }
+    ],
+    [
+     "Look at 0.75 and 75/100. How many hundredths is each one?",
+     {
+      "k": "cards",
+      "items": [
+       "0.75",
+       "3/4",
+       "7.5",
+       "75/100",
+       "0.075"
+      ],
+      "now": [
+       0,
+       3
+      ]
+     }
+    ],
+    [
+     "Look at 3/4. Cut the hundred square into 4 equal parts of 25. Count 3 parts: 25, 50, 75.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100",
+        "n": [
+         4,
+         25,
+         "25",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "3/4"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 7.5 and 0.075. The 7 is in a new place. 0.75 has 7 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       "0.75",
+       "7.5",
+       "0.075"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "So circle every amount that covers 75 squares out of 100.",
+     {
+      "k": "cards",
+      "items": [
+       "0.75",
+       "3/4",
+       "7.5",
+       "75/100",
+       "0.075"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the shaded part 3 ways.",
@@ -186,7 +442,158 @@
    "Same form first.",
    "85% is the most."
   ],
-  "answer": "Ali scored the most: Ali 85%, Bea 84%, Cal 80%."
+  "answer": "Ali scored the most: Ali 85%, Bea 84%, Cal 80%.",
+  "pic": {
+   "fp": "1ctv41p",
+   "make": [
+    [
+     "Ali scored 85%. Shade 85 out of 100 squares.",
+     {
+      "k": "sq100",
+      "n": 85,
+      "names": [
+       "Ali"
+      ]
+     }
+    ],
+    [
+     "Bea scored 0.84: 84 hundredths. Shade 84 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       85,
+       84
+      ],
+      "names": [
+       "Ali",
+       "Bea"
+      ]
+     }
+    ],
+    [
+     "Cal scored 4/5. 1 fifth is 20 squares. Shade 4 × 20 = 80 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       85,
+       84,
+       80
+      ],
+      "names": [
+       "Ali",
+       "Bea",
+       "Cal"
+      ]
+     }
+    ],
+    [
+     "Compare the empty squares. Who has the fewest empty squares?",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 85%, 0.84 and 4/5.",
+     {
+      "k": "story",
+      "nums": [
+       "85%",
+       "0.84",
+       "4/5"
+      ],
+      "q": "Who scored the most?"
+     }
+    ],
+    [
+     "Percent means out of 100. Ali has 85. Bea has 84 hundredths.",
+     {
+      "k": "tab",
+      "head": [
+       "Name",
+       "Score",
+       "Out of 100"
+      ],
+      "rows": [
+       [
+        "Ali",
+        "85%",
+        "85%"
+       ],
+       [
+        "Bea",
+        "0.84",
+        "84%"
+       ],
+       [
+        "Cal",
+        "4/5",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Cal has 4 fifths. 100 ÷ 5 = 20, and 4 × 20 = 80.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "100%",
+        "n": [
+         5,
+         20,
+         "20%",
+         "p"
+        ],
+        "shade": 4,
+        "under": [
+         [
+          0,
+          3,
+          "Cal: 4/5 = 80%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Mark the 3 scores on a number line.",
+     {
+      "k": "line",
+      "lo": 79,
+      "hi": 86,
+      "step": 1,
+      "u": "%",
+      "pts": [
+       [
+        85,
+        "Ali",
+        "o"
+       ],
+       [
+        84,
+        "Bea",
+        "g"
+       ],
+       [
+        80,
+        "Cal",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the name that is farthest to the right.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 36% as a decimal and as a fraction out of 100.",
@@ -288,7 +695,7 @@
  "youdo-7": {
   "goal": "We find: 44% as a decimal and as a fraction in simplest form.",
   "steps": [
-   "44% is 44 hundredths: 0.44.",
+   "44% is 44 hundredths: 4 tenths and 4 hundredths.",
    "As a fraction: 44/100.",
    "Divide the top and the bottom by 4: 44 ÷ 4, 100 ÷ 4.",
    "So 44% = 0.44, and 44/100 = 11/25."
@@ -298,7 +705,1191 @@
    "44% is 0.44.",
    "44/100 is 11/25."
   ],
-  "answer": "44% = 0.44, and 44/100 = 11/25."
+  "answer": "44% = 0.44, and 44/100 = 11/25.",
+  "pic": {
+   "fp": "1f67s3f",
+   "make": [
+    [
+     "Take a hundred square. Shade 44 squares. Say it in hundredths.",
+     {
+      "k": "sq100",
+      "n": 44,
+      "names": [
+       "44%"
+      ]
+     }
+    ],
+    [
+     "Cut a new square into blocks of 4 small squares. It is still the same whole.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ],
+      "noax": true,
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          10
+         ],
+         [
+          2,
+          10
+         ],
+         [
+          2,
+          8
+         ],
+         [
+          0,
+          8
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          0,
+          8
+         ],
+         [
+          2,
+          8
+         ],
+         [
+          2,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          0,
+          6
+         ],
+         [
+          2,
+          6
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          0,
+          4
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          0,
+          2
+         ],
+         [
+          2,
+          2
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          0,
+          0
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          2,
+          10
+         ],
+         [
+          4,
+          10
+         ],
+         [
+          4,
+          8
+         ],
+         [
+          2,
+          8
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          2,
+          8
+         ],
+         [
+          4,
+          8
+         ],
+         [
+          4,
+          6
+         ],
+         [
+          2,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          2,
+          6
+         ],
+         [
+          4,
+          6
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          2,
+          4
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          2,
+          4
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          2,
+          2
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          2,
+          2
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          2,
+          0
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4,
+          10
+         ],
+         [
+          6,
+          10
+         ],
+         [
+          6,
+          8
+         ],
+         [
+          4,
+          8
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4,
+          8
+         ],
+         [
+          6,
+          8
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          4,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4,
+          6
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          4,
+          4
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4,
+          4
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          6,
+          2
+         ],
+         [
+          4,
+          2
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          4,
+          2
+         ],
+         [
+          6,
+          2
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          4,
+          0
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          6,
+          10
+         ],
+         [
+          8,
+          10
+         ],
+         [
+          8,
+          8
+         ],
+         [
+          6,
+          8
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          6,
+          8
+         ],
+         [
+          8,
+          8
+         ],
+         [
+          8,
+          6
+         ],
+         [
+          6,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          6,
+          6
+         ],
+         [
+          8,
+          6
+         ],
+         [
+          8,
+          4
+         ],
+         [
+          6,
+          4
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          6,
+          4
+         ],
+         [
+          8,
+          4
+         ],
+         [
+          8,
+          2
+         ],
+         [
+          6,
+          2
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          6,
+          2
+         ],
+         [
+          8,
+          2
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          6,
+          0
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          8,
+          10
+         ],
+         [
+          10,
+          10
+         ],
+         [
+          10,
+          8
+         ],
+         [
+          8,
+          8
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          8,
+          8
+         ],
+         [
+          10,
+          8
+         ],
+         [
+          10,
+          6
+         ],
+         [
+          8,
+          6
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          8,
+          6
+         ],
+         [
+          10,
+          6
+         ],
+         [
+          10,
+          4
+         ],
+         [
+          8,
+          4
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          8,
+          4
+         ],
+         [
+          10,
+          4
+         ],
+         [
+          10,
+          2
+         ],
+         [
+          8,
+          2
+         ]
+        ],
+        "c": "w"
+       },
+       {
+        "p": [
+         [
+          8,
+          2
+         ],
+         [
+          10,
+          2
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          8,
+          0
+         ]
+        ],
+        "c": "w"
+       }
+      ]
+     }
+    ],
+    [
+     "Color blocks until you have 44 small squares. Count the colored blocks and all the blocks.",
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        10
+       ],
+       "y": [
+        0,
+        10
+       ],
+       "noax": true,
+       "polys": [
+        {
+         "p": [
+          [
+           0,
+           10
+          ],
+          [
+           2,
+           10
+          ],
+          [
+           2,
+           8
+          ],
+          [
+           0,
+           8
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           0,
+           8
+          ],
+          [
+           2,
+           8
+          ],
+          [
+           2,
+           6
+          ],
+          [
+           0,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           0,
+           6
+          ],
+          [
+           2,
+           6
+          ],
+          [
+           2,
+           4
+          ],
+          [
+           0,
+           4
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           0,
+           4
+          ],
+          [
+           2,
+           4
+          ],
+          [
+           2,
+           2
+          ],
+          [
+           0,
+           2
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           0,
+           2
+          ],
+          [
+           2,
+           2
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2,
+           10
+          ],
+          [
+           4,
+           10
+          ],
+          [
+           4,
+           8
+          ],
+          [
+           2,
+           8
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2,
+           8
+          ],
+          [
+           4,
+           8
+          ],
+          [
+           4,
+           6
+          ],
+          [
+           2,
+           6
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2,
+           6
+          ],
+          [
+           4,
+           6
+          ],
+          [
+           4,
+           4
+          ],
+          [
+           2,
+           4
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2,
+           4
+          ],
+          [
+           4,
+           4
+          ],
+          [
+           4,
+           2
+          ],
+          [
+           2,
+           2
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           2,
+           2
+          ],
+          [
+           4,
+           2
+          ],
+          [
+           4,
+           0
+          ],
+          [
+           2,
+           0
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           4,
+           10
+          ],
+          [
+           6,
+           10
+          ],
+          [
+           6,
+           8
+          ],
+          [
+           4,
+           8
+          ]
+         ],
+         "c": "o"
+        },
+        {
+         "p": [
+          [
+           4,
+           8
+          ],
+          [
+           6,
+           8
+          ],
+          [
+           6,
+           6
+          ],
+          [
+           4,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           4,
+           6
+          ],
+          [
+           6,
+           6
+          ],
+          [
+           6,
+           4
+          ],
+          [
+           4,
+           4
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           4,
+           4
+          ],
+          [
+           6,
+           4
+          ],
+          [
+           6,
+           2
+          ],
+          [
+           4,
+           2
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           4,
+           2
+          ],
+          [
+           6,
+           2
+          ],
+          [
+           6,
+           0
+          ],
+          [
+           4,
+           0
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           6,
+           10
+          ],
+          [
+           8,
+           10
+          ],
+          [
+           8,
+           8
+          ],
+          [
+           6,
+           8
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           6,
+           8
+          ],
+          [
+           8,
+           8
+          ],
+          [
+           8,
+           6
+          ],
+          [
+           6,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           6,
+           6
+          ],
+          [
+           8,
+           6
+          ],
+          [
+           8,
+           4
+          ],
+          [
+           6,
+           4
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           6,
+           4
+          ],
+          [
+           8,
+           4
+          ],
+          [
+           8,
+           2
+          ],
+          [
+           6,
+           2
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           6,
+           2
+          ],
+          [
+           8,
+           2
+          ],
+          [
+           8,
+           0
+          ],
+          [
+           6,
+           0
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           8,
+           10
+          ],
+          [
+           10,
+           10
+          ],
+          [
+           10,
+           8
+          ],
+          [
+           8,
+           8
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           8,
+           8
+          ],
+          [
+           10,
+           8
+          ],
+          [
+           10,
+           6
+          ],
+          [
+           8,
+           6
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           8,
+           6
+          ],
+          [
+           10,
+           6
+          ],
+          [
+           10,
+           4
+          ],
+          [
+           8,
+           4
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           8,
+           4
+          ],
+          [
+           10,
+           4
+          ],
+          [
+           10,
+           2
+          ],
+          [
+           8,
+           2
+          ]
+         ],
+         "c": "w"
+        },
+        {
+         "p": [
+          [
+           8,
+           2
+          ],
+          [
+           10,
+           2
+          ],
+          [
+           10,
+           0
+          ],
+          [
+           8,
+           0
+          ]
+         ],
+         "c": "w"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/? of the blocks"
+       ],
+       "size": 28
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "44% is 44 hundredths. Show it as 4 tenths and 4 hundredths. Read the decimal.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 4,
+        "h": 4
+       }
+      ]
+     }
+    ],
+    [
+     "As a fraction, 44 of 100 equal parts are colored.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        44,
+        100,
+        "44/100"
+       ]
+      ]
+     }
+    ],
+    [
+     "4 divides 44 and 100. Join the small parts in 4s. The colored length stays the same.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        44,
+        100,
+        "44/100"
+       ],
+       [
+        11,
+        25,
+        "?/?",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write 44% as a decimal. Then divide the top and the bottom by 4.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         44,
+         100,
+         "44/100"
+        ],
+        [
+         11,
+         25,
+         "?/?",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "44 ÷ 4 = ?",
+        "100 ÷ 4 = ?"
+       ],
+       "size": 28
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 48 ÷ 6 = ?",
@@ -342,5 +1933,51 @@
    "5.2 − 1.7 = 3.5."
   ],
   "answer": "5.2 − 1.7 = 3.5."
+ },
+ "pre-0": {
+  "goal": "We find: what 31% means.",
+  "steps": [
+   "Percent tells how many small squares out of the whole square.",
+   "The whole has 10 columns with 10 small squares in each.",
+   "So 10 × 10 = 100. 31% means 31 out of 100."
+  ],
+  "why": "Percent always means out of 100.",
+  "say": [
+   "Percent means out of 100.",
+   "31% is 31 out of 100."
+  ],
+  "answer": "31% means 31 out of 100.",
+  "pic": {
+   "fp": "4axlli",
+   "see": [
+    [
+     "Draw 1 whole square. Cut it into 10 columns, with 10 small squares in each.",
+     {
+      "k": "sq100",
+      "n": 0
+     }
+    ],
+    [
+     "Shade 31 small squares: 3 columns and 1 more. This is 31%.",
+     {
+      "k": "sq100",
+      "n": 31,
+      "names": [
+       "31%"
+      ]
+     }
+    ],
+    [
+     "So write how many small squares are in the whole square.",
+     {
+      "k": "sq100",
+      "n": 31,
+      "names": [
+       "31 out of ?"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

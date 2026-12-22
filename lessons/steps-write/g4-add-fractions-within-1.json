@@ -15,7 +15,67 @@
    "1 and itself.",
    "17 is prime."
   ],
-  "answer": "17 is prime."
+  "answer": "17 is prime.",
+  "pic": {
+   "fp": "bn8f8c",
+   "see": [
+    [
+     "Put 9 dots and 15 dots in equal rows. Each one makes 3 equal rows.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 3
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 5
+      }
+     ]
+    ],
+    [
+     "21 dots make 3 equal rows. Try 17 dots in rows of 2, 3 and 4. The last row is never full.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7
+      },
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 4,
+       "on": 17
+      }
+     ]
+    ],
+    [
+     "So circle the number that makes only 1 row. It is prime.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "9",
+        "3 rows of 3"
+       ],
+       [
+        "15",
+        "3 rows of 5"
+       ],
+       [
+        "17",
+        "?"
+       ],
+       [
+        "21",
+        "3 rows of 7"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

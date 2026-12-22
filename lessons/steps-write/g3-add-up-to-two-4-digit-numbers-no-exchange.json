@@ -344,5 +344,35 @@
    "IV is 4. XIV is 14."
   ],
   "answer": "XIV = 14."
+ },
+ "warm-3": {
+  "goal": "We find: 30 minutes after 4:15.",
+  "steps": [
+   "Start at 4:15.",
+   "Count on 30 minutes in 5s.",
+   "The minute hand goes from the 3 to the 9.",
+   "So 30 minutes after 4:15 is 4:45."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 4:45."
+  ],
+  "answer": "30 minutes after 4:15 is 4:45."
+ },
+ "pre-1": {
+  "goal": "We find: the 5 in 2,532 is in which place?",
+  "steps": [
+   "Start at the right. 2 is in the ones.",
+   "3 is in the tens.",
+   "The next digit to the left is 5.",
+   "So the 5 is in the hundreds place."
+  ],
+  "why": "From the right the places are ones, tens, hundreds, thousands.",
+  "say": [
+   "Ones, tens, hundreds, thousands.",
+   "The 5 is in the hundreds."
+  ],
+  "answer": "The 5 is in the hundreds place."
  }
 }

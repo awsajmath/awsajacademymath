@@ -355,9 +355,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 part colored",
+       "answer": "4",
        "accept": [
-        "1 part colored"
+        "4"
        ],
        "paper_answer": "1 part colored",
        "answer_full": "1 part colored. 1 quarter.",

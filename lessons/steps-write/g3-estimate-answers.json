@@ -361,5 +361,35 @@
    "531 − 215 = 316."
   ],
   "answer": "531 − 215 = 316."
+ },
+ "warm-1": {
+  "goal": "We find: 1,000 more than 3,450.",
+  "steps": [
+   "1,000 more changes the thousands digit.",
+   "3 thousands and 1 more is 4 thousands.",
+   "The other digits stay the same.",
+   "So 1,000 more than 3,450 is 4,450."
+  ],
+  "why": "1,000 is 1 thousand.",
+  "say": [
+   "1,000 more: 3,450 + 1,000.",
+   "1,000 more than 3,450 is 4,450."
+  ],
+  "answer": "1,000 more than 3,450 is 4,450."
+ },
+ "warm-3": {
+  "goal": "We decide: which is bigger, 3 fourths or 2 fourths?",
+  "steps": [
+   "Both are fourths. The parts are the same size.",
+   "3 parts are more than 2 parts.",
+   "So circle 3 fourths."
+  ],
+  "why": "The parts are the same size, and 3 parts are more than 2.",
+  "say": [
+   "Same size parts.",
+   "3 is more than 2.",
+   "3 fourths is bigger."
+  ],
+  "answer": "3 fourths is bigger."
  }
 }

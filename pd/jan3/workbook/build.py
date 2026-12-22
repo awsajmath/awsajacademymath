@@ -129,19 +129,18 @@ page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, wi
 
 # ------------------------------------------------------------------------------------------------ part 1 (page 3: the deck says "workbook, page 3")
 page(head('Part 1 · The curriculum', 'One site, <i>everything in one place</i>',
-          'Every lesson, sheet and assessment for PK4 to Grade 5 is on one site. Home opens on your groups and their lessons.') +
+          'Every lesson, sheet and assessment for PK4 to Grade 5 is on one site. Home shows your groups today, then every grade and strand.') +
      talk(['What do <b>you</b> want from a math curriculum?', 'What gets in the way of teaching math well here at Awsaj?', 'What do your students need most in math?']) +
      '<div style="display:grid;grid-template-columns:60% 1fr;gap:12px;align-items:start">' +
-     shotp('v2-home.png', (0, 0, 1600, 900), [(1, 184, 34), (2, 30, 109), (3, 30, 232), (4, 30, 532), (5, 30, 748), (6, 1340, 108)]) +
+     '<div>' + shotp('v2-home.png', (0, 0, 1600, 620), [(1, 1370, 38), (2, 480, 108), (3, 1562, 164), (4, 1346, 245), (5, 560, 245), (5, 330, 452)]) + '<div style="height:5px"></div>' + shotp('v2-lessonpop.png', (446, 192, 1406, 446), [(3, 690, 424)]) + '</div>' +
      '<div><div class="lab" style="margin-top:0">On the screen</div>' +
      onscreen([(1, 'Top bar', 'My Teaching, Assessments, Number Fluency, the Grade level | Intervention switch, the grade pills, More.'),
-               (2, 'Your path', 'Six steps, from set-up to assessments.'),
-               (3, 'Current groups', 'Today\'s lesson for each group: PDF or Slides.'),
-               (4, 'Upcoming assessment', 'Required or Suggested, with its day and the Paper.'),
-               (5, 'Lessons', 'Both pathways: grade cards and 8 strand cards.'),
-               (6, 'Guides and How this works', 'Three short guides, and a tour of each page.')]) + '</div></div>' +
+               (2, 'Your groups today', 'Each group and its lesson. <b>Open all groups</b> shows the steps and the Upcoming assessment.'),
+               (3, 'Lesson', 'Opens the PDF, Slides, practice and help.'),
+               (4, 'Guides and How this works', 'Three short guides, and a tour of each page.'),
+               (5, 'Two pathways', 'Grade level: the grade cards. Intervention: 8 strand cards.')]) + '</div></div>' +
      '<div class="cols"><div><div class="lab" style="margin-top:0">What it is</div><p>The site follows the school calendar: this is Week 15. Each grade has its own color.</p>'
-     '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>First time? Your path step 1, <b>Who you are</b>: type your name, tap your grades. No password.</li><li>Tap a grade pill in the top bar to open that grade.</li></ol>' +
+     '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>First time? On Home, tap <b>Start</b> beside Set up my groups. Type your name, tap your grades. No password.</li><li>Tap a grade pill in the top bar to open that grade.</li></ol>' +
      tip('Your set-up stays on this computer. There is no student data on the site.') + TRIED + '</div>'
      '<div class="ph"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px"><b style="font-size:13.5px">Log in from Ma3loomat</b></div>'
      '<ol style="margin-top:5px;font-size:12px"><li>Sign in to your school Google account.</li><li>Open Ma3loomat, Elementary:<br><b style="font-size:11px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b></li><li>Top menu: <b>Elementary</b>, then <b>Elementary Math</b>. Our site opens inside Ma3loomat.</li></ol><img src="../img/ma3loomat.png" style="width:100%;border:1px solid var(--line2);border-radius:5px;display:block;margin-top:6px" alt=""></div></div>' +
@@ -160,7 +159,7 @@ page(head('Part 2 · Pathways', 'Two pathways',
                (4, 'This week', 'The year strip. The unit you teach now is marked.')]) +
      '<p style="margin-top:4px">All three paces finish each domain together.</p></div><div>'
      '<h2 style="margin-top:0"><span class="sq">B</span>Intervention pathway</h2>' +
-     shotp('v2-home-start.png', (45, 672, 612, 805), [(5, 64, 690)]) +
+     shotp('v2-home-start.png', (45, 436, 612, 562), [(5, 214, 496)]) +
      onscreen([(5, '8 strands', 'Counting and Place Value to Operations and Algebra. Each one has steps from PK4 to Grade 5, a short path and a full path.')]) +
      '<p>The strand assessment shows each student\'s starting grade. An Intervention group is taught until the grade level group finishes its domain. Then everyone retakes the strand assessment.</p></div></div>' +
      why('Students who need more time get the same domain, with fewer new lessons.') + TRIED +
@@ -182,7 +181,7 @@ page(head('Part 2 · Pathways', 'Deciding on groups, <i>then sort the students</
      '<p style="margin:0"><b>Intervention is a good fit</b> for students more than 2 years behind <b>and</b> who cannot access the grade level curriculum. Low but can access it? Generally stay on grade level.</p></div>'
      '<h2 style="margin-top:10px"><span class="sq">S</span>Sort the students</h2><p class="sub" style="margin-top:-3px">Four made-up students. Circle one for each. Then compare with your table.</p>' +
      f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:9px">{cards}</div>' +
-     '<div class="cols"><div><div class="lab">Where to set it</div><p>Home, Your path step 4: <b>Make 1 to 3 groups and choose pathways</b>. Later: My Teaching, <b>My groups</b>. You do this in Part 7.</p></div>'
+     '<div class="cols"><div><div class="lab">Where to set it</div><p>Home, <b>Set up my groups</b>, step 4: <b>Make 1 to 3 groups and choose pathways</b>. Later: My Teaching, <b>My groups</b>. You do this in Part 7.</p></div>'
      '<div>' + tip('Language is not a math gap. An English learner with grade level math stays on grade level, with the ELL supports.') + '</div></div>' +
      '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Turn and talk</b> (end of Part 4). A student in your class is two grades behind in fractions. Which pathway, and why?</div><div class="tag">PAIRS · 3 MIN</div></div>' + lines(2) + '</div>' +
      notes(3), 'p2b')
@@ -215,7 +214,7 @@ page(head('Part 3 · Assessments', 'When to <i>assess</i>',
                          (2, 'Assessment names', 'Every name on one list.'),
                          (3, 'One page per grade', 'Every grade level assessment, in order.'),
                          (4, 'One page per strand', 'Below: the Intervention pathway.')]) +
-     tip('Home and My Teaching show each group\'s <b>Upcoming assessment</b>: Print Paper, Show On the board, Check Key. Then press <b>Mark given</b>.') + '</div></div>' +
+     tip('My Teaching shows each group\'s <b>Upcoming assessment</b>: Print Paper, Show On the board, Check Key. Then press <b>Mark given</b>.') + '</div></div>' +
      find(3, 'Find it race. On your printed strand assessment: find the first Grade 2 question. What is its number?', 'RACE · 2 MIN'), 'p3')
 
 # ------------------------------------------------------------------------------------------------ part 4
@@ -278,7 +277,7 @@ page(head('Part 6 · The player and tools', 'The lesson player',
      truefalse(['The Guide changes with every slide.', 'The Support tab is for students to read.', 'You can write on the slide with the pen.']) +
      shotp('v2-player.png', None, [(1, 232, 36), (2, 838, 36), (3, 40, 98), (4, 1228, 100), (5, 36, 168), (6, 1165, 152), (7, 1345, 36), (8, 262, 872)]) +
      '<div class="cols"><div><div class="lab">What it is</div><p>The slide is big on the left. The Guide on the right tells you what to say for this problem.</p>'
-     '<div class="lab">How to use it</div><ol><li>On Home or My Teaching, tap <b>Slides</b> for today\'s lesson.</li><li>Use <b>Next</b> (or the arrow key) to move one slide.</li><li>Read the Guide as you teach.</li><li>Tap <b>Show answer</b> after students try.</li><li>At the end, tap <b>Finish lesson</b>.</li></ol>'
+     '<div class="lab">How to use it</div><ol><li>On Home, tap <b>Lesson</b> beside your group, then <b>Slides</b>. (Or Slides on My Teaching.)</li><li>Use <b>Next</b> (or the arrow key) to move one slide.</li><li>Read the Guide as you teach.</li><li>Tap <b>Show answer</b> after students try.</li><li>At the end, tap <b>Finish lesson</b>.</li></ol>'
      '<p>The first time you open a lesson, a 4-step tour shows the screen.</p>' + why('The same screen every day means less to learn and more time to teach.') + TRIED + '</div><div><div class="lab">On the screen</div>' +
      onscreen([(1, 'Lesson | Number Fluency', 'Switch any time. Both keep their place.'),
                (2, 'Slides · PDF · Both', 'The slides, the student sheet, or both side by side.'),
@@ -321,15 +320,15 @@ page(head('Part 6 · The player and tools', 'Six tools, <i>one try each</i>', f'
 
 # ------------------------------------------------------------------------------------------------ part 7 (two pages)
 page(head('Part 7 · Groups and My Teaching', 'Make your groups, <i>then My Teaching</i>',
-          'Pairs do the real set-up on a laptop: Your path steps 1 to 4. Then open My Teaching.') +
+          'Pairs do the real set-up on a laptop: Set up my groups, steps 1 to 4. Then open My Teaching.') +
      guess('Where does My Teaching save your groups?', [('A', 'on this computer'), ('B', 'in Ma3loomat'), ('C', 'on paper')]) +
-     '<h2><span class="sq">A</span>Make your groups: Your path on Home</h2>' +
-     shotp('v2-home-start.png', (38, 80, 800, 215), [(1, 62, 153), (2, 662, 145)]) + '<div style="height:4px"></div>' + shotp('v2-home-start.png', (800, 80, 1562, 215), [(3, 845, 145), (4, 1028, 145), (5, 1310, 104)]) +
+     '<h2><span class="sq">A</span>Make your groups: tap Start on Home</h2>' +
+     shotp('v2-home-start.png', (30, 84, 1570, 172), [(5, 1300, 128)]) + '<div style="height:4px"></div>' + shotp('v2-setup1.png', (0, 48, 1600, 318), [(1, 260, 200), (2, 499, 200), (3, 740, 200), (4, 979, 200)]) +
      '<div class="cols" style="margin-top:6px"><div>' +
      onscreen([(1, 'Who you are', 'Your name, the grades you teach.'), (2, 'Where we are in the year', 'The week, from the school calendar.'),
                (3, 'Give the strand assessment', 'Before you make groups.'), (4, 'Make 1 to 3 groups and choose pathways', 'Name each group. Pick its pathway and pace.'),
-               (5, 'Guides', 'Stuck? The three guides walk you through it.')]) + '</div><div>'
-     '<div class="find" style="margin-top:0"><div class="fh">' + m('P') + '<div class="ft"><b>Pairs.</b> Do steps 1 to 4 on your laptop. Then open <b>My Teaching</b> in the top bar.</div><div class="tag">PAIRS · 6 MIN</div></div>'
+               (5, 'Start', 'Opens step 1. Stuck? Tap <b>Guides</b> on Home.')]) + '</div><div>'
+     '<div class="find" style="margin-top:0"><div class="fh">' + m('P') + '<div class="ft"><b>Pairs.</b> Tap <b>Start</b>. Do steps 1 to 4 on your laptop. Then open <b>My Teaching</b> in the top bar.</div><div class="tag">PAIRS · 6 MIN</div></div>'
      '<p style="margin:4px 0 0 35px;font-size:12.5px">Group names, not student names. Steps 5 and 6 (Teach the unit, Unit and domain assessments) come later.</p>' + lines(1) + '</div>' +
      tip('Groups and pathways can change any time: My Teaching, <b>My groups</b>.') + '</div></div>'
      '<h2 style="margin-top:6px"><span class="sq">B</span>My Teaching</h2>'
@@ -413,7 +412,7 @@ gpage('guide-lesson', 'Lesson structure', 'Every lesson, every grade: the same f
       '<tr><td>1-2</td><td>5</td><td>8</td><td>10</td><td>12</td><td>5</td><td>40</td></tr><tr><td>3-5</td><td>5</td><td>10</td><td>10</td><td>15</td><td>5</td><td>45</td></tr></table>'
       '<p class="cap">The Lesson clock\'s plan. Tap the clock (end of the lesson parts row) for Pause and Plan.</p></div>'
       '<div class="gsec"><h3>' + m(2) + 'The extras</h3><ul><li><b>Extra Practice:</b> more problems for early finishers or another day. After the Exit in the lesson parts row.</li><li><b>Homework:</b> its own slides (lesson parts row), and a sheet to take home.</li><li><b>More resources:</b> White Rose files, pre-teach for the instructional assistant, Twinkl, MW4K, IXL, PD videos (Resources, top bar).</li></ul></div></div>'
-      '<div class="gsec"><h3>' + m(3) + 'Printing</h3><p><b>Home and My Teaching:</b> PDF beside today\'s lesson for each group, and Print Paper for each Upcoming assessment. <b>In the player:</b> Print (top bar) opens the print checklist: for students (student sheet, cards and manipulatives) or for the teacher (teacher wording, materials list). Print what is ticked opens one document.</p></div>' +
+      '<div class="gsec"><h3>' + m(3) + 'Printing</h3><p><b>Home:</b> Lesson, then PDF or Print, for each group today. <b>My Teaching:</b> the same, and Print Paper for each Upcoming assessment. <b>In the player:</b> Print (top bar) opens the print checklist: for students (student sheet, cards and manipulatives) or for the teacher (teacher wording, materials list). Print what is ticked opens one document.</p></div>' +
       tip('Keep the Exit, every day. If time is short, cut You Do problems, not the Exit.'))
 
 gpage('guide-player', 'The player', 'The screen you teach from. Every button, by place.',
@@ -495,17 +494,17 @@ gpage('guide-start', 'Getting started and feedback', 'Get to the site, set up on
       '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(1) + 'Get to the site</h3><ol>'
       '<li>Sign in to your school Google account.</li><li>Open Ma3loomat: <b>sites.google.com/edi.qfschools.qa/ma3loomat/elementary</b></li>'
       '<li>Top menu: <b>Elementary</b>, then <b>Elementary Math</b>.</li></ol></div>'
-      '<div class="gsec"><h3>' + m(2) + 'Set up once: Your path</h3><ol>'
+      '<div class="gsec"><h3>' + m(2) + 'Set up once: tap Start on Home</h3><ol>'
       '<li><b>Who you are:</b> your name, the grades you teach. No password.</li><li><b>Where we are in the year.</b></li>'
       '<li><b>Give the strand assessment.</b></li><li><b>Make 1 to 3 groups and choose pathways.</b></li></ol>'
       '<p style="margin:0">Saved on this computer only. No student names. My Teaching, <b>Use on another computer</b> makes a link.</p></div></div>'
       '<div class="cols"><div class="gsec"><h3>' + m(3) + 'Teach today</h3><ol>'
-      '<li><b>Home</b>, Current groups: today\'s lesson for each group.</li><li>Tap <b>Slides</b> to open it in the player, or <b>PDF</b> for the student sheet.</li>'
+      '<li><b>Home</b>, Your groups today: tap <b>Lesson</b> beside your group.</li><li>Tap <b>Slides</b> to open it in the player, or <b>PDF</b> for the student sheet.</li>'
       '<li>At the end: <b>Finish lesson</b>, or <b>Taught</b> on My Teaching.</li><li>Full screen (left rail, or F) for the board.</li></ol></div>'
       '<div class="gsec"><h3>' + m(4) + 'Feedback</h3><ul>'
       '<li><b>On a problem:</b> the speech bubble at its corner.</li><li><b>In a lesson:</b> More, then Feedback.</li>'
       '<li><b>On any other page:</b> Feedback, bottom right.</li><li>Your name is optional. Be specific: what should change?</li></ul></div></div>'
-      '<div class="gsec"><h3>' + m(5) + 'Stuck?</h3><p><b>Guides</b> (Home, beside Your path): Keep your groups working, Move through a unit, When to give assessments. <b>How this works</b> on every page lights up each part in turn.</p></div>'
+      '<div class="gsec"><h3>' + m(5) + 'Stuck?</h3><p><b>Guides</b> (on Home): Keep your groups working, Move through a unit, When to give assessments. <b>How this works</b> on every page lights up each part in turn.</p></div>'
       '<div class="gsec"><h3>' + m(6) + 'This is a pilot</h3><p>Expect errors and problems. Every note helps: the curriculum grows with your feedback. '
       'The player has many more features than we showed today, so experiment as you teach: try one new button each week.</p></div>' +
       tip('Keep this sheet by your computer for the first weeks.'))
@@ -557,7 +556,7 @@ page('<div class="kick">Last page · tear off · hand in at the door</div><h1>Ex
      ''.join(f'<div style="border:2px solid var(--ink);border-radius:10px;padding:12px 6px;text-align:center;font:600 15px Archivo"><span style="font:700 22px Fraunces;display:block">{n}</span>{t}</div>' for n, t in [(1, 'Not yet'), (2, 'A little'), (3, 'Mostly'), (4, 'Ready')]) +
      '</div></div></div>'
      '<div class="msg" style="margin-top:18px;background:var(--blue-t);color:var(--ink)"><b style="color:var(--blue);font-size:15px">Next step, before your first lesson:</b><br>'
-     '<span style="font-size:15px">With your instructional assistant: finish Your path steps 1 to 4, open your first lesson from My Teaching, and play the I Do once.</span></div>'
+     '<span style="font-size:15px">With your instructional assistant: finish Set up my groups, steps 1 to 4, open your first lesson from My Teaching, and play the I Do once.</span></div>'
      '<div class="tried" style="margin-top:12px;font-size:14px"><i></i>Done with my instructional assistant on: ________________</div>'
      '<div style="margin-top:auto;text-align:center;font:400 italic 22px Fraunces;color:var(--blue)">Thank you. Have a great first week.</div>', 'exit')
 
