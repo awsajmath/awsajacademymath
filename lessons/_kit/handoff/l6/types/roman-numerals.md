@@ -10,6 +10,12 @@
 - New claims (7): I to VI, VII to XII, 2/3/10, II/V/X, 300 and 500, "What number is IV? 4 or 6?" and IX. A card where every number is one letter is left out.
 - Not claimed: g3-roman-numerals wedo-0 (the value of each letter: the key is the answer).
 
+## Write it (22 Dec)
+- 35 of 35 written: 28 changed, 7 new (g2 ido-0, wedo-0, wedo-1, youdo-0; g3 pre-0, pre-1; g4 youdo-1). The answer is only in the So line.
+- A part that subtracts says "write the smaller letter first". "Biggest part first" is only for joining parts.
+- G2 says "take away", G3 and G4 say "subtract".
+- Each part stops at the key values ("90 is 100 − 10."). Every blank is filled in the So line.
+
 ## Card faults
 None found.
 
