@@ -3045,17 +3045,39 @@
     if (pl) { const t = pieceTool(pl); return { tool: t, title: toolName(t.k) }; }
     return null;
   }
+  /* Two groups on every form (Tim, 22 Dec, mockup feedback-check/contextual, option B): "Something wrong?" with the
+     problems most likely for THIS surface, then "What works, or an idea" (the same four everywhere). */
   const FB_TAGS = {
-    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem', 'Love it'],
+    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem'],
     // tool: keep the same as TOOL_FB_TAGS in tk/tk.js (the kit tools' own form when there is no player)
     tool: ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
-      'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'],
-    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it', 'Love it'],
-    general: ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'] };
+      'Too small or too big', 'Wrong numbers', 'Need a feature'],
+    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it'],
+    general: ['Bug', 'Hard to find', 'Slow', 'Other'] };
+  const FB_GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this'];
+  // a panel's own "Something wrong?" chips, by the start of its part name (panelfb.js, guide3.js, numfluency.js, stepsfb)
+  const FB_PART_TAGS = [
+    [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
+    [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
+    [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
+    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
+    [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
+    [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
+    [/timer/i, ['Time is wrong', 'Sound problem', 'Hard to set up', 'Groups are wrong']],
+    [/^Settings/, ["Setting doesn't stay", "Can't find a setting", 'Confusing words', 'Need a setting']],
+    [/^Short lesson/, ['Too short or too long', 'Wrong problems picked', 'Homework problem', 'Print problem']],
+    [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
+    [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
+  function fbBad(s) {
+    if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
+    return FB_TAGS[s] || FB_TAGS.general;
+  }
+  const fbAll = s => fbBad(s).concat(FB_GOOD);
   // the words over the tags and in the empty note, per scope
   const FB_ASK = { tool: 'What is it about? Pick any that fit.', problem: 'What kind? Pick any that fit.', slide: 'What kind? Pick any that fit.', general: 'What kind? Pick any that fit.' };
-  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: 'What should change? Be as specific as you can.',
-    slide: 'What should change? Be as specific as you can.', general: 'What should change? Be as specific as you can.' };
+  const FB_NOTE = "What's wrong, what you like, or an idea to make it better.";
+  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: FB_NOTE, slide: FB_NOTE, general: FB_NOTE };
   let fb = null;                              // the open dialog: { where, prob, tool, scope, planned, title }
   function fbScope(s, pre) {
     if (!fb) return; fb.scope = s;
@@ -3068,7 +3090,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
-    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
+    else if (fb.part) { lab = fb.part; txt = /^Steps\b/.test(fb.part) && P && P.text ? P.text : 'Problems, likes or ideas about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -3076,7 +3098,9 @@
     $('fbAsk').textContent = FB_ASK[s] || ''; $('fbText').placeholder = FB_HINT[s] || FB_HINT.general;
     $('fbm').dataset.scope = s;
     const keep = pre || [];
-    $('fbTags').innerHTML = FB_TAGS[s].map(t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`).join('');
+    const chip = t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`;
+    $('fbTags').innerHTML = `<div class="fbg fbg-bad">Something wrong?</div>` + fbBad(s).map(chip).join('') +
+      `<div class="fbg fbg-good">What works, or an idea</div>` + FB_GOOD.map(chip).join('');
   }
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
@@ -3102,14 +3126,14 @@
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
   $('fbScope').addEventListener('click', e => { const b = e.target.closest('button'); if (b && !b.hidden) fbScope(b.dataset.s,
-    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => FB_TAGS[b.dataset.s].includes(t))); });
-  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
+    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => fbAll(b.dataset.s).includes(t))); });
+  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
   $('fbBtn').onclick = () => openFb();
   $('fbCancel').onclick = () => $('fbm').classList.remove('open');
   // one note, ready to send (the tracker's columns: TRACKER_FEEDBACK.md)
   function fbItem(note, tags) {
     const a = trkAuth(), s = fb.scope, w = fb.where, U = uaShort(), T = a.teacher || null;
-    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : null;
+    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : s === 'general' && /^Steps\b/.test(fb.part) ? fb.prob || null : null;   // Steps: the note names its problem too
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
