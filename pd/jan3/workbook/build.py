@@ -285,7 +285,7 @@ page(head('Part 6 · The player and tools', 'The lesson player',
                (3, 'Lesson parts row', 'Warm-up to Exit, then the extras.'),
                (4, 'Finish lesson', 'Marks it Taught for your group in My Teaching.'),
                (5, 'Pens (left rail)', 'Pointer, Pen, Magic, Board, Zoom, Focus, Undo, Redo, Full screen.'),
-               (6, 'Guide and Support', 'What to say, Best tools, and the supports.'),
+               (6, 'Guide, Support, Tools', 'What to say, the supports, and every tool.'),
                (7, 'How this works', 'A map of every button. More: Looks, Print, Settings, Feedback.'),
                (8, 'Bottom bar', 'Unit button, Back, Next, Clear, Show answer.')]) + '</div></div>' +
      find(6, 'Find it race. In your own lesson: find the Lesson clock. How many minutes is one lesson?', 'RACE · 2 MIN'), 'p6')
@@ -296,9 +296,9 @@ def tool(n, name, what, tryit, img):
             f'<p class="try">Try it: {tryit}</p><div class="wl"></div><div class="tried" style="margin-top:5px"><i></i>Done</div></div></div>')
 page(head('Part 6 · The player and tools', 'Six tools, <i>one try each</i>',
           'Tim shows a tool on the board. You try it in your own lesson. About 2 minutes each. There are many more features than we can show today: as you teach, try one new button each week.') +
-     tool(1, 'Best tools', 'The tools picked for this problem, at the top of the Guide. One tap opens the tool, already set up.',
+     tool(1, 'Best tools', 'The tools picked for this problem: top of the Guide, or the Tools tab. One tap opens the tool, already set up.',
           'open Best tool 1 on a We Do problem. What opened?',
-          shotp('v2-wedo.png', (1150, 255, 1600, 568), [(1, 1168, 300)])) +
+          shotp('v2-wedo.png', (1140, 255, 1600, 575), [(1, 1158, 300)])) +
      tool(2, 'Steps', 'In the Guide, under STEPS. Tap the arrows: it walks the problem one step at a time.',
           'tap the arrows. How many steps?',
           shotp('v2-steps.png', (1160, 395, 1600, 707), [(2, 1340, 457)])) +
@@ -312,11 +312,11 @@ page(head('Part 6 · The player and tools', 'Six tools, <i>one try each</i>', f'
           shotp('v2-echo.png', (100, 470, 700, 775), [(4, 120, 700)])) +
      tool(5, 'Support tab', 'Next to the Guide. Concrete first, then ELL access, Tier 2-3 access and No writing access, for the problem on screen.',
           'what does Concrete say for this slide?',
-          shotp('v2-support.png', (1155, 120, 1600, 432), [(5, 1400, 150)])) +
+          shotp('v2-support.png', (1155, 120, 1600, 432), [(5, 1240, 150)])) +
      tool(6, 'Stations timer', 'The timer chip in the lesson parts row. 1, 2 or 3 groups rotate: lesson with the teacher, independent practice, small group with the instructional assistant.',
           'set 3 groups, 15 minutes each.',
           shotp('v2-timer.png', (1150, 60, 1600, 400), [(6, 1238, 86)])) +
-     '<div class="find">' + '<div class="fh">' + m('+') + '<div class="ft"><b>Try it.</b> Open <b>More</b> (top right). Pick a Look: Light, Dark or Soft lavender. Name two buttons you can pin to the toolbar.</div><div class="tag">PAIRS · 2 MIN</div></div>' + lines(1) + '</div>' +
+     '<div class="find">' + '<div class="fh">' + m('+') + '<div class="ft"><b>Try it.</b> Open <b>More</b> (top right). Pick a Look: Light, Dark or Soft lavender. Name two buttons you can pin to the left rail.</div><div class="tag">PAIRS · 2 MIN</div></div>' + lines(1) + '</div>' +
      notes(2), 'p7b')
 
 # ------------------------------------------------------------------------------------------------ part 7 (two pages)
@@ -422,9 +422,9 @@ gpage('guide-player', 'The player', 'The screen you teach from. Every button, by
       '<div class="gsec"><h3>' + m(1) + 'Top bar</h3><p>Back to the website · SHOW <b>Lesson | Number Fluency</b> · the lesson title · VIEW <b>Slides / PDF / Both</b> · TOOLS <b>Resources</b>, <b>Print</b>, <b>How this works</b>, <b>More</b>.</p></div>'
       '<div class="gsec"><h3>' + m(2) + 'Lesson parts row</h3><p>Warm-up, I Do, We Do, You Do, Exit, Extra Practice, one dot for each slide. Then <b>Homework</b>, <b>Finish lesson</b>, the <b>Stations timer</b> and the <b>Lesson clock</b>. Tap a name to jump.</p></div>'
       '<div class="gsec"><h3>' + m(3) + 'Left rail</h3><p>PENS: Pointer, Pen, Magic, Board · ZOOM: In, Out, Focus · UNDO: Undo, Redo · Full screen.</p></div></div><div>'
-      '<div class="gsec"><h3>' + m(4) + 'Guide and Support</h3><p><b>Guide:</b> Best tools, Materials, Teach it (This problem, Point, Say, Ask, Steps, Look for, Watch for, Class echo). <b>Support:</b> Concrete/visual, ELL access, Tier 2-3 access, No writing access. <b>Aa</b> text size. Fold the panel with the arrow.</p></div>'
+      '<div class="gsec"><h3>' + m(4) + 'Guide, Support, Tools</h3><p><b>Guide:</b> Best tools, Materials, Teach it (This problem, Point, Say, Ask, Steps, Look for, Watch for, Class echo). <b>Support:</b> Concrete/visual, ELL access, Tier 2-3 access, No writing access. <b>Tools:</b> the best tools, then All tools. <b>Aa</b> text size. Fold the panel with the arrow.</p></div>'
       '<div class="gsec"><h3>' + m(5) + 'Bottom bar</h3><p><b>Unit</b> button (every lesson in the unit) · Back · Next · Clear · Show answer.</p></div>'
-      '<div class="gsec"><h3>' + m(6) + 'More</h3><p>Looks: Light, Dark, Soft lavender · Highlight, Color and size, Magic answer · Show problem big, Extra Practice, No writing access, <b>Lesson menu</b> (Short lesson, Whole guide, Print checklist), Tools, "I can" line, Class echo always on, Stations timer · Print, Settings, Feedback, Replay the tour. Pin any button to the toolbar.</p></div></div></div>' +
+      '<div class="gsec"><h3>' + m(6) + 'More</h3><p>Looks: Light, Dark, Soft lavender · Highlight, Color and size, Magic answer · Show problem big, Extra Practice, No writing access, <b>Lesson menu</b> (Short lesson, Whole guide, Print checklist), Tools, "I can" line, Class echo always on, Stations timer · Print, Settings, Feedback, Replay the tour. Pin any button to the left rail.</p></div></div></div>' +
       tip('There is more than this sheet shows. Tap How this works for a map of every button. Feedback: the speech bubble at the corner of any problem.'))
 
 gpage('guide-tools', 'Tools', 'The six tools from today, and the rest. All tools are set up for the problem on screen.',
@@ -444,14 +444,14 @@ gpage('guide-tools', 'Tools', 'The six tools from today, and the rest. All tools
           ('Board', 'Left rail: a blank whiteboard with the same pens.'),
           ('Highlight, Color and size', 'In More, under Writing.'),
           ('Zoom and Focus', 'Left rail. Focus zooms to the problem; tap again for the whole slide.'),
-          ('Tools', 'In More: every tool for this problem: rulers, number lines, ten frames, counters and more.'),
+          ('All tools', 'Tools tab, next to Support: rulers, number lines, ten frames, counters and more.'),
           ('No writing access', 'In More. Answer cards and the no-pencil way to answer.'),
           ('"I can" line', 'In More. The lesson goal under the slide title.'),
-          ('Text size (Aa)', 'Makes the Guide and Support text bigger or smaller.'),
+          ('Text size (Aa)', 'Makes the side panel text bigger or smaller.'),
           ('Slides / PDF / Both', 'Top bar: the student sheet in the player, with the same pens, or both side by side.'),
           ('Looks', 'In More: Light, Dark, Soft lavender. Number Fluency follows it.'),
           ('Resources', 'Top bar: White Rose files, Twinkl, MW4K, IXL, PD videos, standards.')]) + '</table>' +
-      tip('Rest the pointer on any button for a short explanation. Pin the tools you use most from More.'))
+      tip('Rest the pointer on any button for a short explanation. Pin the buttons you use most from More to the left rail.'))
 
 gpage('guide-run', 'Running groups', 'Three ways to run a lesson. When you use groups, the Short lesson sets them up for you.',
       '<div class="gsec"><h3>' + m(1) + 'Whole class</h3><p>The full lesson, everyone together. '
