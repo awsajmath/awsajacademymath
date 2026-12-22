@@ -397,5 +397,35 @@
    "6 + 3 = 9."
   ],
   "answer": "6 + 3 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "2 to 4 is 2 more.",
+   "Every number goes up 2.",
+   "6 and 2 more is 8.",
+   "So the missing number is 8."
+  ],
+  "why": "We count on in 2s. Every jump is the same size.",
+  "say": [
+   "Count on in 2s.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing number is 8."
+ },
+ "warm-1": {
+  "goal": "We find: 2 tens and 7 ones.",
+  "steps": [
+   "2 tens is 20.",
+   "7 ones is 7.",
+   "20 and 7 is 27.",
+   "So circle 27."
+  ],
+  "why": "The tens digit comes first: 2 tens, then 7 ones.",
+  "say": [
+   "2 tens is 20.",
+   "20 and 7 is 27."
+  ],
+  "answer": "2 tens and 7 ones is 27."
  }
 }

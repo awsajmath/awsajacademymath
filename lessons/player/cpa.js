@@ -73,10 +73,10 @@
     return t.replace(/^Draw (a |an |the )?/i, 'Point to the ')
       .replace(/^Make a drawing of /i, 'Point to ').replace(/^Sketch (a |an |the )?/i, 'Point to the ');
   }
-  function get(i, box) {
+  function get(i, box, own) {   // own: the problem's own card, when the slide holds several problems but one guide note
     if (!ON) return null;
     const m = mode(i); if (!m) return null;
-    const b = boxes(i)[box || 0]; if (!b || !(b.make.length || b.see.length)) return null;
+    const b = own || boxes(i)[box || 0]; if (!b || !(b.make.length || b.see.length)) return null;
     const see = GRADE === 'K' ? b.see.map(kSee) : b.see.slice();
     return { mode: m, head: b.head, tp: b.tp || '', make: m === 'quick' ? [] : b.make.slice(), see, mat: b.mat.slice(), tools: b.tools, grade: GRADE };
   }
@@ -85,7 +85,15 @@
     const i = slides.indexOf(sec); if (i < 0) return null;
     const cells = [...sec.querySelectorAll('.wcell, .ccell, .ecell, .cell')];
     const c = el.closest('.wcell, .ccell, .ecell, .cell'), k = c ? Math.max(0, cells.indexOf(c)) : 0;
-    return get(i, k);
+    return get(i, k, c ? null : ownCard(el));
+  }
+  // a You Do list shows 3 or 4 problems on one slide and its guide note is the first one's: each problem's own note is in guideProblems
+  const own = {};
+  function ownCard(el) {
+    const S = window.AwsajSteps; if (el.tagName !== 'LI' || !S || !S.list) return null;
+    const x = S.list().find(y => { const it = S._item(y.q); return it && it.el === el; }), q = x && x.q, g = q && (L.guideProblems || {})[q]; if (!g || !g.html) return null;
+    if (!(q in own)) { const d = document.createElement('div'); d.innerHTML = g.html; own[q] = readCard(d); }
+    return own[q].make.length || own[q].see.length ? own[q] : null;
   }
 
   /* ---------------------------------------------------------------- slide layer */

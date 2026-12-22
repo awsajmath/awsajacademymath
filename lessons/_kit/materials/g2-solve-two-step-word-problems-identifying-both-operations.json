@@ -4,33 +4,16 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
   "bead_string",
   "coins_notes",
   "objects",
+  "counters",
   "paper_to_fold"
  ],
  "materials": [
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "45 counters per student (495 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 45,
-   "class_total": 495,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put 41 counters on a roof picture.",
-   "sources": [
-    "Check 6",
-    "You Do (slide 21)",
-    "Support line (Student sheet note)"
-   ]
-  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -41,57 +24,58 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 90 seats with 9 rods.",
+   "example": "Make 90 with 9 rods for the seats.",
    "sources": [
     "Warm-up 2",
     "Check 5",
     "Check 7",
-    "You Do (slide 15)",
-    "You Do (slide 17)",
-    "2 · ★",
-    "4 · ★★★"
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 10 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 46 with 4 rods and 6 cubes.",
+   "example": "Make 38 and 27 with rods and cubes for the people.",
    "sources": [
     "Warm-up 2",
     "Check 5",
     "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "... 2 more"
+    "You Do (slide 16)",
+    "... 7 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "35 cubes per student (385 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 35,
-   "class_total": 385,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build Sara: a tower of 34 cubes.",
+   "example": "Take away 9 cubes: 34.",
    "sources": [
     "Warm-up 1",
-    "We Do (slide 12)",
+    "I Do (slide 8)",
     "You Do (slide 16)",
-    "3 · ★★",
-    "You Do (slide 22)"
+    "3 · ★★"
    ]
   },
   {
@@ -104,9 +88,10 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Make 32 beads with base 10 (or cubes).",
+   "example": "Build 32 with 3 rods and 2 cubes. They are the red beads.",
    "sources": [
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -119,7 +104,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out play coins 50, 10, 10, 5.",
+   "example": "Give Maha 50 dh: four 10 dh coins and two 5 dh coins.",
    "sources": [
     "Warm-up 3",
     "I Do (slide 9)",
@@ -129,16 +114,32 @@
   {
    "id": "objects",
    "item": "Small toys or objects to count and sort",
-   "amount": "20 objects per student (220 for the class with the teacher set)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "Make 36 shells with base 10 (or cubes).",
+   "example": "Build 36 with 3 rods and 6 cubes. They are the shells.",
    "sources": [
     "We Do (slide 13)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out a group of counters.",
+   "sources": [
+    "Check 6",
+    "Support line (Student sheet note)"
    ]
   },
   {

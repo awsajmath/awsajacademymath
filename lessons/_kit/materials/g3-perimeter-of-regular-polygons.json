@@ -9,6 +9,9 @@
   "mult_chart",
   "word_cards",
   "paper_to_fold",
+  "ruler",
+  "cubes",
+  "number_line",
   "plates",
   "tiles"
  ],
@@ -16,24 +19,23 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "35 counters per student (385 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 35,
-   "class_total": 385,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 35 counters: the perimeter.",
+   "example": "Take 30 counters: the perimeter.",
    "sources": [
-    "Warm-up 1",
     "Warm-up 3",
+    "Warm-up 4",
     "Check 5",
     "Check 6",
     "We Do (slide 13)",
     "You Do (slide 17)",
     "3 · ★★★",
-    "Exit 2",
-    "... 1 more"
+    "Exit 2"
    ]
   },
   {
@@ -103,6 +105,51 @@
    "example": "Measure each side of the 4 shape cards with a paper strip.",
    "sources": [
     "We Do (slide 12)"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Measure 1 part with a ruler.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 7 cube sticks of 8.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 846 on your desk number line, 840 to 850.",
+   "sources": [
+    "Warm-up 4"
    ]
   },
   {

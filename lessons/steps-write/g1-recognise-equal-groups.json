@@ -93,5 +93,20 @@
   ],
   "answer": "3 equal groups of 5 · 15 altogether",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how many in 2 equal groups of 5.",
+  "steps": [
+   "There are 2 groups.",
+   "Each group has 5.",
+   "5 + 5 = 10.",
+   "So there are 10 altogether."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "2 equal groups of 5.",
+   "5 and 5 is 10."
+  ],
+  "answer": "2 groups of 5 is 10 altogether."
  }
 }

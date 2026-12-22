@@ -7,6 +7,7 @@
   "cubes",
   "mult_chart",
   "plates",
+  "grid_paper",
   "counters",
   "base10_rods",
   "base10_units"
@@ -15,14 +16,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "amount": "25 cubes per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 8 cubes in each of the 6: count in 8s, 48.",
+   "example": "Put 8 cubes in each of 3 cups. They are the boxes.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -32,7 +33,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 15 more"
+    "... 12 more"
    ]
   },
   {
@@ -53,18 +54,38 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "amount": "10 plates per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 5 counters on each of 4 plates.",
+   "example": "Put out 10 cups. They are Ali's packets.",
    "sources": [
     "Warm-up 1",
     "Check 6",
-    "We Do (slide 14)"
+    "We Do (slide 14)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut out 2 rows, 3 rows and 6 rows of 8 from grid paper.",
+   "sources": [
+    "You Do (slide 18)",
+    "4 · ★★★",
+    "Exit 1",
+    "You Do (slide 23)",
+    "You Do (slide 25)"
    ]
   },
   {

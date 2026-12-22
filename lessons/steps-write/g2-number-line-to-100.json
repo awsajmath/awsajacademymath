@@ -390,5 +390,20 @@
    "It is 3:45."
   ],
   "answer": "The time is 3:45 (quarter to 4)."
+ },
+ "warm-0": {
+  "goal": "We find: 48 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 8.",
+   "So 48 + 30 = 78."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "48 + 30 = 78."
+  ],
+  "answer": "48 + 30 = 78."
  }
 }

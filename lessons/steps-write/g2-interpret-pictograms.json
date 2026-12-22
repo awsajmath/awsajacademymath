@@ -185,5 +185,49 @@
    "60 dh."
   ],
   "answer": "60 dh"
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 6 = ?",
+  "steps": [
+   "5 × 6 is 5 groups of 6.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "So 5 × 6 = 30."
+  ],
+  "why": "5 × 6 is the same as 6 × 5.",
+  "say": [
+   "5 groups of 6.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: 1 hour after 3:15.",
+  "steps": [
+   "Start at 3:15.",
+   "Move the hour hand on 1 hour.",
+   "The minutes stay the same.",
+   "So 1 hour after 3:15 is 4:15."
+  ],
+  "why": "After means later. The clock moves on.",
+  "say": [
+   "After means later.",
+   "Now it is 4:15."
+  ],
+  "answer": "1 hour after 3:15 is 4:15."
+ },
+ "warm-2": {
+  "goal": "We find: 45 + 30 = ?",
+  "steps": [
+   "Add the tens: 4 + 3 = 7 tens.",
+   "The ones stay the same: 5.",
+   "So 45 + 30 = 75."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "45 + 30 = 75."
+  ],
+  "answer": "45 + 30 = 75."
  }
 }

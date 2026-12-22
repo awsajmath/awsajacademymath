@@ -265,18 +265,19 @@
   "note": "Answers vary: each student measures a real book."
  },
  "youdo-6": {
-  "goal": "We decide: who is right, 9 cm or 85 mm?",
+  "goal": "We decide: which is longer, 9 cm or 85 mm?",
   "steps": [
-   "Huda compares 9 and 85, but the units are not the same.",
    "1 cm = 10 mm.",
    "9 cm is 9 groups of 10 mm: 90 mm.",
-   "Compare the tens: 9 and 8. 90 is greater than 85.",
+   "Compare in mm: 90 is greater than 85.",
+   "Huda picks the longer length, but the reason is wrong.",
    "So circle 9 cm is longer. 9 cm = 90 mm, and 90 > 85."
   ],
-  "why": "Use the same unit first, then compare the numbers.",
+  "why": "Huda compares 9 and 85, but one is cm and one is mm. Use the same unit first.",
   "say": [
    "Same unit first.",
-   "Then compare the numbers."
+   "9 cm is 90 mm.",
+   "90 is greater than 85."
   ],
   "answer": "9 cm is longer, because 9 cm = 90 mm and 90 > 85."
  },

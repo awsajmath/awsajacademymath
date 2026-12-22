@@ -4,9 +4,11 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "paper_to_fold",
   "counters",
   "base10_flats",
+  "number_line",
+  "paper_to_fold",
+  "pv_counters",
   "base10_rods",
   "cubes",
   "ten_frames",
@@ -14,29 +16,6 @@
   "coins_notes"
  ],
  "materials": [
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold a paper strip in half to find halfway. The fold is 25.",
-   "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "1 · ★",
-    "... 9 more"
-   ]
-  },
   {
    "id": "counters",
    "item": "Two-color counters",
@@ -46,11 +25,18 @@
    "class_total": 165,
    "type": "print",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 15 counters in 2 ten frames. Take away 5, then 1 more.",
+   "used_in": "lesson",
+   "example": "Put 15 counters in 2 ten frames.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 3"
+    "Warm-up 3",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 18 more"
    ]
   },
   {
@@ -62,24 +48,77 @@
    "class_total": 22,
    "type": "print",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Share 10 flats onto 2 plates: 5 flats each, 500.",
+   "used_in": "lesson",
+   "example": "Keep a big 0 to 1,000 line with 500 in red, and 100 flats, on display.",
    "sources": [
-    "Check 7",
     "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 2 desk number lines: 0 to 1,000 and 0 to 500.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fold a paper strip into 4 equal parts.",
+   "sources": [
+    "You Do (slide 23)",
+    "You Do (slide 27)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Share 10 rods onto 2 plates: 5 rods each, 50.",
+   "example": "Exchange it for 10 hundreds counters.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 10 rods: 100.",
    "sources": [
     "Check 6"
    ]
@@ -94,7 +133,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Share 10 cubes onto 2 plates: 5 each.",
+   "example": "Put 10 cubes in a pile.",
    "sources": [
     "Check 5"
    ]
@@ -109,7 +148,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 15 counters in 2 ten frames. Take away 5, then 1 more.",
+   "example": "Put 15 counters in 2 ten frames.",
    "sources": [
     "Warm-up 1"
    ]
@@ -124,7 +163,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Share 10 cubes onto 2 plates: 5 each.",
+   "example": "Share them onto 2 plates, one at a time.",
    "sources": [
     "Check 5",
     "Check 6",

@@ -329,5 +329,36 @@
    "56 − 23 = 33."
   ],
   "answer": "56 − 23 = 33."
+ },
+ "pre-0": {
+  "goal": "We find: 3/5 of 15 = ?",
+  "steps": [
+   "Share 15 into 5 equal parts: 15 ÷ 5 = 3.",
+   "3/5 is 3 parts: 3 + 3 + 3 = 9.",
+   "So 3/5 of 15 is 9."
+  ],
+  "why": "1 part is 3, and 3 parts are 9.",
+  "say": [
+   "1 part: 15 ÷ 5 = 3.",
+   "3 parts: 9.",
+   "3/5 of 15 is 9."
+  ],
+  "answer": "3/5 of 15 is 9."
+ },
+ "pre-2": {
+  "goal": "We find: 100 ÷ 2 = ?",
+  "steps": [
+   "100 is 10 tens.",
+   "Share 10 tens into 2 equal groups: 5 tens each.",
+   "5 tens is 50.",
+   "So 100 ÷ 2 = 50."
+  ],
+  "why": "50 + 50 = 100.",
+  "say": [
+   "Half of 10 tens is 5 tens.",
+   "5 tens is 50.",
+   "100 ÷ 2 = 50."
+  ],
+  "answer": "100 ÷ 2 = 50."
  }
 }

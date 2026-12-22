@@ -5,12 +5,12 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "cubes",
-  "word_cards",
-  "calendar",
   "base10_rods",
   "base10_units",
+  "cubes",
+  "calendar",
   "plates",
+  "word_cards",
   "clock"
  ],
  "materials": [
@@ -27,7 +27,49 @@
    "example": "Share 8 counters into 2 cups.",
    "sources": [
     "Warm-up 4",
-    "We Do (slide 12)"
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 72: 7 rods, 2 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "You Do (slide 19)",
+    "5 · ★★★",
+    "Exit 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 72: 7 rods, 2 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Exit 2"
    ]
   },
   {
@@ -40,40 +82,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 5 weeks with trains of 7 cubes: 35 cubes.",
+   "example": "Make 1 train of 31 cubes: March.",
    "sources": [
-    "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 13)",
-    "You Do (slide 17)",
     "You Do (slide 19)",
-    "3 · ★",
-    "... 3 more"
-   ]
-  },
-  {
-   "id": "word_cards",
-   "item": "Word or picture cards",
-   "amount": "1 set per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put 12 month cards in a circle.",
-   "sources": [
-    "Check 5",
-    "Check 6",
-    "I Do (slide 9)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "You Do (slide 18)",
-    "1 · ★",
-    "2 · ★",
-    "... 3 more"
+    "5 · ★★★",
+    "Exit 2",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -86,43 +102,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Find the Mon column on the calendar.",
+   "example": "Look at the top row of a calendar: the days in order.",
    "sources": [
+    "Check 5",
+    "I Do (slide 9)",
     "We Do (slide 12)",
     "We Do (slide 14)",
-    "Exit 1",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 72: 7 rods, 2 cubes.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 3"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 72: 7 rods, 2 cubes.",
-   "sources": [
-    "Warm-up 3"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "... 7 more"
    ]
   },
   {
@@ -138,6 +128,22 @@
    "example": "Share 8 counters into 2 cups.",
    "sources": [
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "word_cards",
+   "item": "Word or picture cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 12 month cards in a circle.",
+   "sources": [
+    "Check 6",
+    "Support line (Student sheet note)"
    ]
   },
   {

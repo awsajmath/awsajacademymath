@@ -44,17 +44,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut a paper circle into 4 equal parts.",
+   "example": "Cut a paper circle to match the circle.",
    "sources": [
     "Check 5",
+    "Check 6",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 9 more"
+    "You Do (slide 20)",
+    "... 4 more"
    ]
   },
   {
@@ -82,7 +82,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a 3 by 3 square with 9 tiles.",
+   "example": "Make the grid with square tiles.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★"
@@ -173,7 +173,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 3:25.",
+   "example": "Set a clock to 3:00.",
    "sources": [
     "Warm-up 4"
    ]

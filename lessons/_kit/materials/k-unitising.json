@@ -5,12 +5,15 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "base10_rods",
+  "base10_units",
   "cubes",
+  "number_track",
   "hundred_chart",
   "coins_notes",
   "straws",
   "ten_frames",
-  "number_track"
+  "digit_cards"
  ],
  "materials": [
   {
@@ -23,7 +26,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 1 cube on each of the 3 counters.",
+   "example": "Put 7 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -34,6 +37,36 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "... 13 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 4 rods of 10, one for each coin.",
+   "sources": [
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 4 rods of 10, one for each coin.",
+   "sources": [
+    "You Do (slide 23)"
    ]
   },
   {
@@ -56,7 +89,22 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 13 more"
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "number_track",
+   "item": "Number track",
+   "amount": "1 track per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Dot counters, play dirham coins, a hundred square and a number track on the tables.",
+   "sources": [
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -125,19 +173,18 @@
    ]
   },
   {
-   "id": "number_track",
-   "item": "Number track",
-   "amount": "1 track per student (11 for the class with the teacher set)",
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Step along a floor number track: 17, 18, 19.",
+   "example": "Lay number cards 17, 18 and 19 in a line.",
    "sources": [
-    "Warm-up 3",
-    "Support line (Student sheet note)"
+    "Warm-up 3"
    ]
   }
  ],

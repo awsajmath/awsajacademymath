@@ -295,5 +295,23 @@
    "The dot is 1 up, 3 right."
   ],
   "answer": "A dot 1 square up and 3 squares to the right of the start."
+ },
+ "youdo-6": {
+  "goal": "We decide: who is right, Saad or Rashid?",
+  "steps": [
+   "The counter moves 2 squares.",
+   "It moves to the top of the grid. That is up.",
+   "It faces up. Forwards is the way it faces.",
+   "Up and forwards are the same way here.",
+   "So circle c) both."
+  ],
+  "why": "The counter faces up, and it moves up. That is forwards, too.",
+  "say": [
+   "It moves 2 squares up.",
+   "It faces up.",
+   "Forwards is up here.",
+   "Both are right."
+  ],
+  "answer": "c) both. The counter faces up, so 2 squares up is 2 squares forwards."
  }
 }

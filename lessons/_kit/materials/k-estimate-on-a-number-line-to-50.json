@@ -5,10 +5,10 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
-  "digit_cards",
-  "paper_to_fold",
+  "number_line",
   "ten_frames",
-  "number_line"
+  "digit_cards",
+  "paper_to_fold"
  ],
  "materials": [
   {
@@ -26,22 +26,27 @@
     "Warm-up 1",
     "Warm-up 3",
     "Warm-up 4",
-    "I Do (slide 8)"
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 18 more"
    ]
   },
   {
-   "id": "digit_cards",
-   "item": "Digit or number cards",
-   "amount": "1 set per student (11 for the class with the teacher set)",
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay number cards 41 to 46; turn 44 face down.",
+   "example": "Put a counter on 5 on a printed 0 to 10 number line.",
    "sources": [
-    "Check 5",
+    "Check 7",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
@@ -50,29 +55,6 @@
     "We Do (slide 14)",
     "You Do (slide 15)",
     "... 15 more"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a 0 to 10 paper strip.",
-   "sources": [
-    "Check 6",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
-    "... 14 more"
    ]
   },
   {
@@ -87,25 +69,39 @@
    "used_in": "warm-up or check only",
    "example": "Show 1 full ten frame and 9 counters: 19.",
    "sources": [
-    "Warm-up 1",
     "Warm-up 3",
     "Warm-up 4"
    ]
   },
   {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Stand on 5 on a floor number line.",
+   "example": "Lay number cards 41 to 46 in a line.",
    "sources": [
-    "Check 7",
+    "Check 5",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take a printed 0 to 10 paper strip.",
+   "sources": [
+    "Check 6"
    ]
   }
  ],

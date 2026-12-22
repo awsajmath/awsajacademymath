@@ -7,10 +7,11 @@
   "counters",
   "base10_rods",
   "base10_units",
+  "cubes",
   "straws",
   "ten_frames",
+  "number_line",
   "plates",
-  "cubes",
   "dice",
   "paper_to_fold"
  ],
@@ -18,24 +19,24 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 counters in each of 5 cups.",
+   "example": "Tip 30 counters on the table: hard to count.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 4",
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
-    "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "... 5 more"
+    "We Do (slide 13)",
+    "You Do (slide 21)",
+    "... 2 more"
    ]
   },
   {
@@ -48,15 +49,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each row with tens rods: 2 rods, 3 rods, 5 rods.",
+   "example": "Lay 5 ten rods in a row.",
    "sources": [
+    "We Do (slide 10)",
     "We Do (slide 12)",
+    "Exit 1",
     "You Do (slide 19)",
     "You Do (slide 22)",
     "You Do (slide 23)",
     "You Do (slide 24)",
-    "You Do (slide 26)",
-    "Support line (Student sheet note)"
+    "You Do (slide 25)",
+    "... 3 more"
    ]
   },
   {
@@ -69,8 +72,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build each picture with rods, cubes or ten frames.",
+   "example": "Count the rods in tens, then count on the cubes.",
    "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lift 1 cube off 8: 7.",
+   "sources": [
+    "Warm-up 3",
     "You Do (slide 24)"
    ]
   },
@@ -94,24 +113,41 @@
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "5 frames per student (55 for the class with the teacher set)",
+   "amount": "3 frames per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill 5 ten frames with counters.",
+   "example": "Fill 3 ten frames with counters.",
    "sources": [
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
-    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 14)",
     "You Do (slide 15)",
     "1 · ★",
-    "... 7 more"
+    "Exit 1",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 10 on your desk number line, 10 to 20.",
+   "sources": [
+    "Warm-up 4",
+    "We Do (slide 13)",
+    "You Do (slide 28)"
    ]
   },
   {
@@ -124,26 +160,9 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 10 counters in each of 5 cups.",
+   "example": "Put 1 ten rod in each of 5 cups: 10 dates each.",
    "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 25)",
-    "You Do (slide 28)"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lift 1 cube off 8: 7.",
-   "sources": [
-    "Warm-up 3"
+    "You Do (slide 25)"
    ]
   },
   {

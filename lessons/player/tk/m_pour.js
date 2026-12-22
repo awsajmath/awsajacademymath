@@ -392,6 +392,13 @@
     coach: [HELPBTN],
     parse, plan,
   };
-  TK.define(def);
+  TK.define(def); if (window.AwsajTask) window.AwsajTask.hook(def);   // the set-up's own task (tk/scale.js)
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { pour: ['🫗 Pour and compare', c => TK.open('pour', c)] });
+})();
+/* picture cards by name (match and compare, sort circles): a thing that only the scale draws (melon, can, bucket, bag, balloon) shows its
+   picture, not a word card */
+(function () {
+  'use strict';
+  const T = window.AwsajThing, A = window.AwsajThings; if (!T || !A || T._things) return; T._things = 1; const f0 = T.svg;
+  T.svg = function (n, x, y, z) { const h = f0(n, x, y, z), g = /<text/.test(h) && A[String(n).toLowerCase()]; if (!g) return h; if (typeof g === 'string') return `<svg x="${x - z / 2}" y="${y - z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${g}</svg>`; const q = z / Math.max(g[0], g[1]); return `<g transform="translate(${x - g[0] * q / 2} ${y - g[1] * q / 2}) scale(${q})">${g[2]}</g>`; };
 })();

@@ -4,15 +4,36 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "number_line",
   "plates",
   "digit_cards",
-  "counters",
   "base10_rods",
   "base10_units"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count out 18 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 5",
+    "We Do (slide 11)",
+    "You Do (slide 23)",
+    "You Do (slide 25)",
+    "Support line (Student sheet note)"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -23,7 +44,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 18 cubes into 2 equal towers: 9 and 9.",
+   "example": "Split 20 cubes into 2 equal towers.",
    "sources": [
     "Check 7",
     "I Do (slide 8)",
@@ -46,24 +67,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Jump a counter on a number line in 2s: 2, 4, 6, 8.",
+   "example": "Put a counter on 0 on a desk number line.",
    "sources": [
-    "Check 5",
     "We Do (slide 11)"
    ]
   },
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Keep cubes, counters and 2 paper cups (for sharing) on the tables.",
+   "example": "Share them onto 2 plates, 1 at a time.",
    "sources": [
+    "You Do (slide 25)",
     "Support line (Student sheet note)"
    ]
   },
@@ -80,24 +101,6 @@
    "example": "Lay number cards 11 to 15 in a row.",
    "sources": [
     "You Do (slide 24)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 3 groups of 5 counters.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 3",
-    "Check 5",
-    "Support line (Student sheet note)"
    ]
   },
   {

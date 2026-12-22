@@ -497,5 +497,6 @@
       HELPBTN],
     val, total,
   };
+  if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
   TK.define(def);
 })();

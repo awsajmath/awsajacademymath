@@ -8,7 +8,7 @@
   "ten_frames",
   "number_track",
   "part_whole_mat",
-  "cubes",
+  "straws",
   "tiles"
  ],
  "materials": [
@@ -30,9 +30,9 @@
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
-    "You Do (slide 14)",
-    "1 · ★",
-    "... 1 more"
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "... 19 more"
    ]
   },
   {
@@ -89,16 +89,16 @@
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Take 1 cube off.",
+   "example": "Build 16: 1 bundle of 10 sticks and 6 sticks.",
    "sources": [
     "Warm-up 3"
    ]

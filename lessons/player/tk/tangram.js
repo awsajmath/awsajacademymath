@@ -782,6 +782,7 @@
     coach: [HELPBTN],
     readProb, planOf, scene, layout,
   };
+  if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     tangram: (window.LESSON_TOOLS_EXTRA && window.LESSON_TOOLS_EXTRA.tangram) || ['◩ Tangram', c => TK.open('tangram', c)],

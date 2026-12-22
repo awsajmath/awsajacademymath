@@ -5,11 +5,11 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
-  "counters",
   "base10_flats",
   "base10_rods",
   "base10_units",
   "pv_chart",
+  "counters",
   "ten_frames",
   "plates",
   "coins_notes",
@@ -31,43 +31,22 @@
     "Check 7",
     "We Do (slide 12)",
     "You Do (slide 14)",
-    "1 · ★"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "15 counters per student (165 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put 13 counters on two ten frames.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 4",
-    "Check 5",
-    "Check 7",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
-    "1 · ★"
+    "1 · ★",
+    "You Do (slide 20)"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "8 flats per student (88 for the class with the teacher set)",
+   "amount": "9 flats per student (99 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 8,
-   "class_total": 88,
+   "per_amount": 9,
+   "class_total": 99,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 845. Take away 8 flats: 45.",
+   "example": "Build 963: 9 flats, 6 rods, 3 cubes.",
    "sources": [
-    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
@@ -75,7 +54,8 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "... 9 more"
+    "2 · ★★",
+    "... 8 more"
    ]
   },
   {
@@ -88,15 +68,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take away 572: 5 flats, 7 rods, 2 cubes.",
+   "example": "Build 295: 2 flats, 9 rods, 5 cubes.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
     "2 · ★★",
-    "You Do (slide 19)",
-    "You Do (slide 22)"
+    "... 5 more"
    ]
   },
   {
@@ -109,15 +91,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 726 with flats, rods and cubes.",
+   "example": "Build 148: 1 flat, 4 rods, 8 cubes.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
     "2 · ★★",
-    "You Do (slide 19)",
-    "You Do (slide 22)"
+    "... 5 more"
    ]
   },
   {
@@ -133,6 +117,24 @@
    "example": "Base 10 flats, 100 counters and a place value chart on the tables.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 13 counters on two ten frames.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5",
+    "Check 7"
    ]
   },
   {

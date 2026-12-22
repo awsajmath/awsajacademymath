@@ -10,6 +10,7 @@
   "number_track",
   "digit_cards",
   "word_cards",
+  "number_line",
   "sign_cards"
  ],
  "materials": [
@@ -27,6 +28,7 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
+    "Warm-up 4",
     "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 23)",
@@ -54,7 +56,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 13)",
-    "... 8 more"
+    "... 14 more"
    ]
   },
   {
@@ -85,8 +87,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cubes, 2 ten frames and a 0 to 10 number track on the tables.",
+   "example": "Put a counter on 1 and a counter on 2 on a number track.",
    "sources": [
+    "You Do (slide 25)",
     "Support line (Student sheet note)"
    ]
   },
@@ -102,8 +105,7 @@
    "used_in": "lesson",
    "example": "Match the word cards five and two to number cards 5 and 2.",
    "sources": [
-    "I Do (slide 9)",
-    "You Do (slide 26)"
+    "I Do (slide 9)"
    ]
   },
   {
@@ -123,6 +125,21 @@
    ]
   },
   {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 10 on your desk number line, 10 to 20.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
    "id": "sign_cards",
    "item": "Sign cards (<, >, =, +, -)",
    "amount": "1 set per student (11 for the class with the teacher set)",
@@ -132,7 +149,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Hold up the 3 sign cards: <, >, =.",
+   "example": "Hold up the sign card that fits.",
    "sources": [
     "Check 7"
    ]

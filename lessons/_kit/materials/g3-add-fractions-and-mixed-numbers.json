@@ -7,8 +7,8 @@
   "number_line",
   "fraction_pieces",
   "counters",
-  "plates",
-  "coins_notes"
+  "cubes",
+  "plates"
  ],
  "materials": [
   {
@@ -44,48 +44,46 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "45 counters per student (495 for the class with the teacher set)",
+   "amount": "25 counters per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 45,
-   "class_total": 495,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 7 cups with 6 counters in each.",
+   "example": "Put 8 counters in each of 3 cups.",
    "sources": [
-    "Warm-up 2",
     "Warm-up 4"
    ]
   },
   {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "7 plates per student (77 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 7,
-   "class_total": 77,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Make 7 cups with 6 counters in each.",
-   "sources": [
-    "Warm-up 2",
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put down play notes: QR 5, QR 1, QR 1.",
+   "example": "Make 7 cube sticks of 6.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 8 counters in each of 3 cups.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

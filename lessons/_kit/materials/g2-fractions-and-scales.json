@@ -11,6 +11,7 @@
   "string",
   "balance",
   "containers",
+  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
@@ -27,8 +28,11 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Paper strips to fold, a 0 to 1 number line, a meter stick, measuring jugs, a kitchen scale.",
+   "example": "Count the equal parts on the number line.",
    "sources": [
+    "You Do (slide 14)",
+    "1 · ★",
+    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },
@@ -42,8 +46,10 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Pour each into the same cup. Compare.",
+   "example": "Pour each into the same size cup.",
    "sources": [
+    "You Do (slide 16)",
+    "3 · ★★★",
     "You Do (slide 24)"
    ]
   },
@@ -57,7 +63,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a strip into 4. Color 1 part.",
+   "example": "Fold 3 paper strips into 4 equal parts.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -80,8 +86,9 @@
    "type": "real",
    "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "lesson",
-   "example": "Paper strips to fold, a 0 to 1 number line, a meter stick, measuring jugs, a kitchen scale.",
+   "example": "Count the equal parts on the meter stick.",
    "sources": [
+    "You Do (slide 19)",
     "Support line (Student sheet note)"
    ]
   },
@@ -95,7 +102,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay it on the scale. Shade the parts up to the end of the ribbon: 1.",
+   "example": "Shade the parts up to the end of the ribbon: 1.",
    "sources": [
     "I Do (slide 9)",
     "You Do (slide 19)"
@@ -111,30 +118,25 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "lesson",
-   "example": "Lay it on the scale. Shade the parts up to the arrow: 3.",
+   "example": "Count the equal parts on the scale.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
     "You Do (slide 15)",
-    "1 · ★",
-    "... 6 more"
+    "2 · ★★",
+    "Exit 1",
+    "Support line (Student sheet note)"
    ]
   },
   {
    "id": "containers",
    "item": "Jugs, cups and containers with water or rice",
-   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
    "per": "group",
-   "per_amount": 2,
-   "class_total": 8,
+   "per_amount": 1,
+   "class_total": 4,
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Fill 2 different jugs with half a liter each.",
+   "example": "Pour half a liter into a tall 1 liter jug.",
    "sources": [
     "We Do (slide 11)",
     "You Do (slide 16)",
@@ -142,6 +144,21 @@
     "You Do (slide 20)",
     "You Do (slide 24)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 0 on a printed 0 to 5 number track.",
+   "sources": [
+    "Check 7"
    ]
   },
   {
@@ -201,7 +218,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Walk a finger along a 0 to 5 number track, 1 step a mark.",
+   "example": "Put a counter on 0 on a printed 0 to 5 number track.",
    "sources": [
     "Check 7"
    ]

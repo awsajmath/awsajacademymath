@@ -255,5 +255,20 @@
    "The denominator stays 7."
   ],
   "answer": "5/7"
+ },
+ "pre-1": {
+  "goal": "We find: the difference between 9 and 3.",
+  "steps": [
+   "The difference is the gap from 3 to 9.",
+   "Start at 3. Count on: 4, 5, 6, 7, 8, 9. That is 6 jumps.",
+   "So the difference is 6."
+  ],
+  "why": "9 is 6 more than 3: 9 − 3 = 6.",
+  "say": [
+   "Start at 3.",
+   "Count on to 9.",
+   "6 jumps. The difference is 6."
+  ],
+  "answer": "The difference between 9 and 3 is 6."
  }
 }

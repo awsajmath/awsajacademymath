@@ -323,5 +323,37 @@
    "1,000 ÷ 5 = 200."
   ],
   "answer": "Each interval is 200 mL."
+ },
+ "pre-2": {
+  "goal": "We find: 50, 100, 150, ?",
+  "steps": [
+   "50 to 100 is 50 more.",
+   "Every number goes up 50.",
+   "150 and 50 more is 200.",
+   "So the missing number is 200."
+  ],
+  "why": "We count on in 50s. Every jump is the same size.",
+  "say": [
+   "Count on in 50s.",
+   "50, 100, 150, 200."
+  ],
+  "answer": "The missing number is 200."
+ },
+ "youdo-5": {
+  "goal": "We find: 1,000 ÷ 4 = ?",
+  "steps": [
+   "The jug has 4 equal parts. Together they make 1,000 mL.",
+   "Half of 1,000 is 500.",
+   "Half of 500 is 250.",
+   "Check: 250 + 250 + 250 + 250 = 1,000.",
+   "So 1,000 ÷ 4 = 250. Circle b) 250 mL."
+  ],
+  "why": "4 equal parts of 250 mL make 1,000 mL.",
+  "say": [
+   "4 equal parts make 1,000.",
+   "Half of 1,000 is 500.",
+   "Half of 500 is 250."
+  ],
+  "answer": "Each interval is worth b) 250 mL."
  }
 }

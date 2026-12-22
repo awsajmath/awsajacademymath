@@ -269,5 +269,37 @@
    "7 groups of 5."
   ],
   "answer": "b) 7"
+ },
+ "wedo-3": {
+  "goal": "We decide: do 40 counters only make groups of 4 and 10?",
+  "steps": [
+   "Test groups of 5: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "We land on 40. None are left. Groups of 5 work.",
+   "Groups of 2 work too.",
+   "So Saad is not right. Circle No."
+  ],
+  "why": "40 also makes equal groups of 2, 5, 8 and 20.",
+  "say": [
+   "Count in 5s to 40.",
+   "None are left.",
+   "Groups of 5 work too."
+  ],
+  "answer": "No. 40 also makes groups of 2, 5, 8 and 20."
+ },
+ "youdo-7": {
+  "goal": "We find: how many towers of 5.",
+  "steps": [
+   "Step 1: 10 + 10 = 20 cubes.",
+   "Step 2: Count in 5s to 20: 5, 10, 15, 20.",
+   "That is 4 groups of 5.",
+   "So Ali makes 4 towers."
+  ],
+  "why": "20 cubes make 4 equal groups of 5.",
+  "say": [
+   "10 + 10 = 20.",
+   "5, 10, 15, 20.",
+   "4 towers of 5."
+  ],
+  "answer": "Ali makes 4 towers."
  }
 }

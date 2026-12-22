@@ -297,5 +297,21 @@
    "2 tens in each group."
   ],
   "answer": "40 ÷ 2 = 20 (2 tens in each group)."
+ },
+ "youdo-7": {
+  "goal": "We find: how many cookies on each plate.",
+  "steps": [
+   "Step 1: 10 + 10 = 20 cookies.",
+   "Step 2: Share 20 onto 4 plates.",
+   "5 on each plate: 5 + 5 + 5 + 5 = 20.",
+   "So there are 5 cookies on each plate."
+  ],
+  "why": "20 shared into 4 equal parts is 5 in each part.",
+  "say": [
+   "10 + 10 = 20.",
+   "Share 20 onto 4 plates.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "There are 5 cookies on each plate."
  }
 }

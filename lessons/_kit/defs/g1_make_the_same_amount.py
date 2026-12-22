@@ -44,7 +44,7 @@ L = dict(
     intro=dict(
         vocab=[("value", "how much it is worth"), ("worth the same as", "the same value"), ("way", "how we make it")],
         svg=labeled([C(25, per=1, k=1.5), C(5, 5, 5, 5, 5, per=3, k=1.5)], gap=60),
-        rule="Swap coins, keep the value. One 25 dh coin is worth the same as 5 coins of 5 dh.",
+        rule="Exchange coins, keep the value. One 25 dh coin is worth the same as 5 coins of 5 dh.",
         stem="One ___ is worth the same as ___. I know the amount is the same because ___.",
     ),
     ido=[
@@ -69,7 +69,7 @@ L = dict(
              notes="A: 5 coins, 5 dh. B: 2 coins, 50 dh. Count the value, not the coins."),
     ],
     youdo=[
-        dict(stars=1, prompt="One 10 dh coin is worth the same as how many 5 dh coins?", svg=labeled([C(10, per=1, k=2), C(5, 5, per=2, k=2)], gap=60),
+        dict(stars=1, prompt="One 10 dh coin is worth the same as how many 5 dh coins?", svg=labeled([C(10, per=1, k=2), C(5, per=1, k=2)], gap=60),
              work=fr("{B} coins"), a="2"),
         dict(stars=1, wide=True, prompt="Circle the set worth 20 dh.", svg=sets((10, 5, 5), (10, 5, 1), (5, 5, 5)), work=choices(["A", "B", "C"]), a="A"),
         dict(stars=1, prompt="QR 50 is worth the same as how many QR 10 notes?", svg=labeled([C(5000, per=1), C(1000, 1000, 1000, 1000, 1000, per=3)], gap=50), work=fr("{B} notes"), a="5"),

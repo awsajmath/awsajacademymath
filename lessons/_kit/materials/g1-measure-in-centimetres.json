@@ -5,13 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "cubes",
-  "straws",
   "string",
   "containers",
   "objects",
   "counters",
   "base10_rods",
   "base10_units",
+  "straws",
   "ten_frames",
   "shapes_2d"
  ],
@@ -26,7 +26,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a real straw over a row of 12 cubes, starting over cube 3.",
+   "example": "Put 12 cubes in a row.",
    "sources": [
     "Warm-up 3",
     "Check 5",
@@ -40,22 +40,6 @@
    ]
   },
   {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "lesson",
-   "example": "Put a straw on each side.",
-   "sources": [
-    "Warm-up 2",
-    "We Do (slide 14)"
-   ]
-  },
-  {
    "id": "string",
    "item": "String or ribbon",
    "amount": "1 piece per student (11 for the class with the teacher set)",
@@ -65,7 +49,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Measure one real ribbon with small cubes, then with big cubes.",
+   "example": "Snap 8 cubes into a train. It is the ribbon.",
    "sources": [
     "I Do (slide 8)"
    ]
@@ -80,7 +64,7 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Hold a bottle. Run a finger from the bottom to the top: height.",
+   "example": "Stand a bottle on the table.",
    "sources": [
     "Check 6",
     "2 · ★"
@@ -145,6 +129,21 @@
    "example": "Build 5 ten rods and 7 cubes.",
    "sources": [
     "Warm-up 3"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Put a straw on each side.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {

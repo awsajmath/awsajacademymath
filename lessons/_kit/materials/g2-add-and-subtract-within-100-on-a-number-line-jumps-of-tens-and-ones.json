@@ -4,17 +4,34 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
-  "hundred_chart",
-  "coins_notes",
   "number_line",
+  "hundred_chart",
   "plates",
   "paper_to_fold",
   "clock"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 37 on your desk number line, 35 to 40.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 17)",
+    "4 · ★★★"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -25,7 +42,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 86. Take 3 rods, then 4 cubes: 52.",
+   "example": "Build 86: 8 rods and 6 cubes.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -48,7 +65,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 49. Take 2 rods, then 1 cube.",
+   "example": "Build 49: 4 rods and 9 cubes.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -75,9 +92,30 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
+    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)"
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 37 on your desk number line, 35 to 40.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 17)",
+    "4 · ★★★"
    ]
   },
   {
@@ -93,37 +131,6 @@
    "example": "Rods and cubes on the tables; a hundred square to check each jump of 10.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Use play coins: 52 dirhams. Add 2 ten coins.",
-   "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 25)"
-   ]
-  },
-  {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Walk on a floor number line: stand on 37.",
-   "sources": [
-    "Check 7"
    ]
   },
   {
@@ -152,7 +159,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Fold a paper strip in 4 parts.",
+   "example": "Fold a paper strip in half.",
    "sources": [
     "Warm-up 3"
    ]

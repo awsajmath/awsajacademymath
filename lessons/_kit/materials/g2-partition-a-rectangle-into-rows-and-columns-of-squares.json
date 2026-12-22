@@ -4,17 +4,35 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "plates",
   "paper_to_fold",
   "ruler",
   "tiles",
   "grid_paper",
+  "counters",
   "base10_rods",
   "base10_units",
-  "cubes",
   "clock",
   "objects"
  ],
  "materials": [
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "3 plates per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put out 3 plates.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 17)",
+    "4 · ★★★"
+   ]
+  },
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
@@ -25,17 +43,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a paper rectangle 2 times across and 2 times down.",
+   "example": "Cut a paper strip into 3 parts like the picture.",
    "sources": [
+    "Check 7",
     "I Do (slide 9)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 16)",
     "2 · ★",
-    "3 · ★★",
-    "Exit 1",
-    "... 1 more"
+    "... 3 more"
    ]
   },
   {
@@ -67,13 +85,13 @@
    "sources": [
     "Check 5",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "You Do (slide 14)",
+    "You Do (slide 16)",
     "You Do (slide 17)",
     "1 · ★",
-    "4 · ★★★",
-    "You Do (slide 20)",
-    "... 3 more"
+    "... 8 more"
    ]
   },
   {
@@ -92,6 +110,21 @@
    ]
   },
   {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 4 counters on each plate.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
    "amount": "5 rods per student (55 for the class with the teacher set)",
@@ -101,7 +134,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 45. Add 3 rods. Count in 10s: 55, 65, 75.",
+   "example": "Build 45 with 4 rods and 5 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -116,24 +149,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 45. Add 3 rods. Count in 10s: 55, 65, 75.",
+   "example": "Build 45 with 4 rods and 5 cubes.",
    "sources": [
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 3 towers of 4 cubes.",
-   "sources": [
-    "Check 6"
    ]
   },
   {
@@ -146,7 +164,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a toy clock: long hand on 12, short hand on 4.",
+   "example": "Set a toy clock.",
    "sources": [
     "Warm-up 1"
    ]
@@ -161,7 +179,7 @@
    "type": "real",
    "print_instead": "card counters",
    "used_in": "warm-up or check only",
-   "example": "Set a toy clock: long hand on 12, short hand on 4.",
+   "example": "Set a toy clock.",
    "sources": [
     "Warm-up 1"
    ]
