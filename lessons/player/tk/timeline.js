@@ -47,7 +47,7 @@
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="timeline"] .wy-mrow { flex-wrap: wrap; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="timeline"] .wy-eqn { flex-basis: auto; min-width: 0; }
 .wyt[data-tool="timeline"] .wy-eqn .eq-op { white-space: nowrap; }
-.wyt[data-tool="timeline"] .tl-eq { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: calc(var(--k, 1) * 1em); }
+.wyt[data-tool="timeline"] .tl-eq { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; font-size: calc(var(--k, 1) * 1em); }
 .wyt.narrow[data-tool="timeline"] .tl-eq { font-size: calc(var(--kn, 1) * 1em); }
 `;
     document.head.appendChild(st);
@@ -569,13 +569,35 @@
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;
     return { say: dd(x.say), run: S => { S.dm = JSON.parse(j); }, anim: prev ? ctx => { const H = ctx._dmH || 500; ctx._tlRe = { until: performance.now() + 1500, key: j, sig: sigOf(renderDemo(prev, H)) }; return animate(ctx, ctx._tlRe.sig); } : null };
   });
+/*DM*/
+  /* ---------------- Show me for the other time problems (22 Dec): who is first, is it later, a claim about how long, every 25
+     minutes. D: a, b (the line, in minutes), tick, pts [{ m, t, n (a name over it), c }], hops [{ a, b, t, c }], foot. */
+  const SM = window.AwsajSM, dq = () => window.AwsajDataQ;
+  function plan2(I) {
+    if (!I) return null; const { y, o, g, a } = SM, E = TK.EQ, Q = I.low, near = SM.lower(I.exact ? I.answer : [I.answer].concat(I.how).join(' ; ')), nums = TK.numsIn(near), op = t => `<span class="eq-op">${t}</span>`, out = (kind, L, eq) => ({ kind, eq, L }), foot = t => ({ t, c: 'a' }), tm = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; }, tf = (near.match(/(?:^|circle |: )(true|false)\b/) || [])[1], W = tf && tf[0].toUpperCase() + tf.slice(1); let m;
+    const two = [...I.text.matchAll(/([A-Z][a-z]+) (wakes up|goes to bed) at (half past )?(\d+)(?: o.clock)?/g)];
+    if (two.length === 2 && /first\?/.test(Q)) { const T = two.map(z => ({ n: z[1], m: +z[4] * 60 + (z[3] ? 30 : 0), t: z[3] ? 'half past ' + z[4] : z[4] + " o'clock" })), f = T[0].m < T[1].m ? T[0] : T[1], v = two[0][2]; if (T[0].m === T[1].m || !near.includes(f.n.toLowerCase())) return null; const near2 = Math.abs(T[0].m - T[1].m) < 60, pad = near2 ? 15 : 60, lo = f.m - pad, hi = Math.max(T[0].m, T[1].m) + pad, D = (k, X) => Object.assign({ a: lo, b: hi, tick: near2 ? 30 : 60, pts: T.slice(0, k).map((z, i) => ({ m: z.m, t: z.t, n: z.n, c: X && z === f ? 'a' : i ? 'g' : 'o' })) }, X); return out('first', [{ say: `${T[0].n} ${v} at ${o(T[0].t)}.`, D: D(1) }, { say: `${T[1].n} ${v} at ${g(T[1].t)}.`, D: D(2) }, { say: `The time on the left comes first. ${a(f.n)} ${v} first.` + SM.end(`${T[0] === f ? T[0].t : T[1].t} is before ${T[0] === f ? T[1].t : T[0].t}.`, `<b>${f.n}</b> is first.`), D: D(2, { foot: foot(f.n + ' is first') }) }], d => `${op('First =')}${E.a(f.n, d)}`); }
+    if ((m = Q.match(/"(\d+:\d\d) p\.m\. is (later|earlier) than (\d+:\d\d) p\.m\."/)) && W) { const f = t => { const v = tm(t); return v >= 720 ? v : v + 720; }, A = f(m[1]), B = f(m[3]), ok = m[2] === 'later' ? A > B : A < B; if (ok !== (W === 'True')) return null; const lo = 720, hi = Math.ceil(Math.max(A, B) / 60) * 60 + 60, D = (k, X) => Object.assign({ a: lo, b: hi, tick: 60, noon: 1, pts: [{ m: A, t: m[1], c: 'o' }, { m: B, t: m[3], c: 'g' }].slice(0, k) }, X), e = A < B ? m[1] : m[3], l = A < B ? m[3] : m[1]; return out('later', [{ say: `Both times are p.m. The p.m. times start at ${y('12 noon')}.`, D: D(0) }, { say: `${o(m[1] + ' p.m.')} is ${A - 720} minutes after noon.`, D: D(1) }, { say: `${g(m[3] + ' p.m.')} is ${Math.floor((B - 720) / 60)} hours after noon.`, D: D(2) }, { say: `${m[1]} comes ${A < B ? 'before' : 'after'} ${m[3]}. ${a(W)}.` + SM.end('After 12 noon, the next hours are 1, 2, 3 and 4.', `${e} p.m. is <b>${'earlier'}</b> than ${l} p.m.`), D: D(2, { foot: foot(W) }) }], d => `${op('Is it true?')}${E.a(W, d)}`); }
+    if ((m = Q.match(/"(\d\d:\d\d) to (\d\d:\d\d) is (\d+) minutes/)) && W) { const A = tm(m[1]), B = tm(m[2]), c = +m[3], h = Math.ceil(A / 60) * 60, d = B - A; if ((d === c) !== (W === 'True') || !(h > A && h < B)) return null; const f = t => `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`, D = (k, X) => Object.assign({ a: A - 10, b: B + 10, tick: 10, pts: [{ m: A, t: m[1], c: 'y' }, { m: B, t: m[2], c: 'y' }].concat(k ? [{ m: h, t: f(h), c: 'n' }] : []), hops: [{ a: A, b: h, t: `${h - A} min`, c: 'o' }, { a: h, b: B, t: `${B - h} min`, c: 'g' }].slice(0, k) }, X); return out('claim', [{ say: `Start at ${y(m[1])}. End at ${y(m[2])}.`, D: D(0) }, { say: `Jump to ${f(h)}: ${o(h - A + ' minutes')}.`, D: D(1) }, { say: `Then to ${m[2]}: ${g(B - h + ' minutes')}.`, D: D(2) }, { say: `${h - A} + ${B - h} = ${d} minutes${d === c ? '' : `, not ${c}`}. ${a(W)}.` + SM.end('An hour has 60 minutes, not 100.', `It is <b>${d} minutes</b>.`), D: D(2, { foot: foot(`${h - A} + ${B - h} = ${d} minutes: ${W}`) }) }], d1 => `${op('Is it true?')}${E.a(W, d1)}`); }
+    if ((m = Q.match(/leaves every (\d+) minutes\. the first \w+ is at (\d\d:\d\d)\. write the times of the next (\d)/))) { const st = +m[1], A = tm(m[2]), n = +m[3], f = t => `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`, T = Array.from({ length: n + 1 }, (_, i) => A + i * st); if (n > 4 || !T.slice(1).every(t => near.includes(f(t)))) return null; const D = (k, X) => Object.assign({ a: A - 10, b: T[n] + 10, tick: 5, pts: T.slice(0, k + 1).map((t, i) => ({ m: t, t: f(t), c: i ? 'a' : 'y' })), hops: T.slice(0, k).map((t, i) => ({ a: t, b: t + st, t: `+${st} min`, c: i % 2 ? 'g' : 'o' })) }, X), L = [{ say: `The first bus is at ${y(m[2])}. Add ${o(st + ' minutes')} each time.`, D: D(0) }]; for (let i = 1; i <= n; i++) { const p = T[i - 1], h = Math.ceil(p / 60) * 60; L.push({ say: `${f(p)} + ${st} minutes = ${a(f(T[i]))}.` + (h > p && h < T[i] ? ` (${h - p} minutes to ${f(h)}, then ${T[i] - h} more.)` : '') + (i === n ? SM.end(`Each time is ${st} minutes after the last one.`, `The times are <b>${T.slice(1).map(f).join(', ')}</b>.`) : ''), D: D(i, i === n ? { foot: foot(T.slice(1).map(f).join(', ')) } : null) }); } return out('every', L, d => `${op('Next buses:')}${E.a(T.slice(1).map(f).join(', '), d)}`); }
+    return null;
+  }
+  function draw2(ctx, D) {
+    const { PAL, txt, foot, box } = dq(), W = 620, H = 300, Y0 = 150, X = m => 30 + (m - D.a) / (D.b - D.a) * 560, col = c => c === 'n' ? '#1d2733' : PAL[c][1]; let g = `<path d="M14 ${Y0}H606" stroke="#1d2733" stroke-width="6" stroke-linecap="round"/>`;
+    for (let t = Math.ceil(D.a / D.tick) * D.tick; t <= D.b; t += D.tick) { const hr = t % 60 === 0; g += `<path d="M${X(t).toFixed(1)} ${Y0 - (hr ? 14 : 8)}V${Y0 + (hr ? 14 : 8)}" stroke="#1d2733" stroke-width="${hr ? 5 : 3}"/>`; if (D.tick === 60 && !D.pts.some(p => Math.abs(X(p.m) - X(t)) < 70)) g += txt(Math.max(46, X(t)), Y0 + 36, D.noon && t === 720 ? '12 noon' : t > 720 ? t / 60 - 12 : t / 60, 22, '#4a5563'); }
+    (D.hops || []).forEach((h, i) => { const x1 = X(h.a), x2 = X(h.b), c = PAL[h.c][1]; g += `<path data-hop="${i}" d="M${x1.toFixed(1)} ${Y0 - 14}Q${((x1 + x2) / 2).toFixed(1)} ${Y0 - 124} ${x2.toFixed(1)} ${Y0 - 14}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path data-hd="${i}" d="M${x2 - 17} ${Y0 - 24}L${x2} ${Y0 - 13}L${x2 + 1} ${Y0 - 33}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>` + box((x1 + x2) / 2, Y0 - 88, 96, 36, h.t, 21, h.c, `data-hd="${i}"`); });
+    D.pts.forEach(p => { const x = X(p.m), w = p.t.length * 13 + 20, cx = Math.max(w / 2 + 4, Math.min(W - w / 2 - 4, x)); g += `<g data-p="${p.m}"><circle cx="${x.toFixed(1)}" cy="${Y0}" r="12" fill="${col(p.c)}" stroke="#fff" stroke-width="3"/>${box(cx, Y0 + 42, w, 38, p.t, 23, p.c)}${p.n ? txt(cx, Y0 - 34, p.n, 28, col(p.c)) : ''}</g>`; });
+    dq().put(ctx, `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Time line">${g}${foot(D, W, H)}</svg>`, W, H);
+  }
+  const move2 = (D, P) => (q, svg) => { const all = k => [...svg.querySelectorAll(`[data-${k}]`)], ph = (P && P.hops || []).length; if (!P) q.fade([...svg.querySelectorAll('path, text')], { ms: 400 }); (D.hops || []).forEach((h, i) => { if (i < ph) return; q.hop(all('hop').filter(e => +e.dataset.hop === i)); q.fade(all('hd').filter(e => +e.dataset.hd === i), { ms: 250 }); }); const np = all('p').filter(e => !(P && P.pts.some(p => p.m === +e.dataset.p))); if (np.length) q.appear(np, { gap: 350 }); if (D.foot && !(P && P.foot)) { q.ring(all('p').filter(e => D.pts.some(p => p.c === 'a' && p.m === +e.dataset.p)).slice(0, 1)); q.fade(all('foot'), { ms: 500 }); } return q; };
+/*DM*/
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
     const p = planOf(S0, P);
     try { ctx._tl = p; } catch (e) { /* */ }
-    if (!p || p.steps.length < 2 || p.steps.length > 6 || p.steps.some(x => /NaN|undefined/.test(x.say))) { try { ctx._tl = null; } catch (e) { /* */ } return null; }
+    if (!p || p.steps.length < 2 || p.steps.length > 6 || p.steps.some(x => /NaN|undefined/.test(x.say))) { try { ctx._tl = null; } catch (e) { /* */ } return SM && dq() ? dq().demo(ctx, plan2(dq().info(P)), (D, P0) => move2(D, P0)) : null; }
     return {
       kind: p.kind, look: p.look, steps: frameSteps(p.steps), tr: p.tr,
       eq: done => {
@@ -697,6 +719,7 @@
     draw(ctx) {
       const s = ctx.s;
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
+      if (s.dm && s.dm.pts) return draw2(ctx, s.dm);
       if (s.dm) {
         const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }; setDW(rm);
         const H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.5)), 150, 900);

@@ -2,8 +2,7 @@
    mockup: mockups/tangram_mock.html (panels A, B1, B, C, D, E, F), 38-tangram-rebuild-before-after.png. The mockup's draw
    functions are here as they were: the classic bright tangram colours (2 large triangles red and blue, the medium triangle
    purple, the small triangles green and orange, the square yellow, the parallelogram teal: "the blue-green piece" in the
-   lessons), each piece a flat fill with a darker band bottom-right, a white shine near the top-left corner and a thick dark
-   outline; the dashed target outline with a soft fill, round tick / cross badges, numbered dots, slide / turn / flip chips,
+   lessons), each piece a flat fill and a thick dark outline; the dashed target outline with a soft fill, round tick / cross badges, numbered dots, slide / turn / flip chips,
    a readout bubble, arrows whose heads follow the curve (a straight-ish one for a slide, an arc for a turn), the hand.
    window.AwsajTanArt is used by tk/tangram.js. Every draw function returns an SVG string; clip and pattern ids come from a
    counter that restarts with each picture (A.ids()), so the same picture draws the same text.
@@ -122,28 +121,11 @@
   }
 
   /* ---------- pieces ---------- */
-  // a piece: the flat fill, a darker band bottom-right, a white shine at the top-left corner, a thick outline
-  function shapeArt(pts, col, { sh = 8, shine = true, w = LW } = {}) {
-    const d = P(pts), id = uid('k');
-    let o = `<clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="${col.d}"/><g clip-path="url(#${id})"><path d="${d}" transform="translate(${-sh} ${-sh})" fill="${col.f}"/></g>`;
-    if (shine && pts.length >= 3) {
-      let k = 0, best = 1e9; pts.forEach((p, i) => { const v = p[0] + p[1]; if (v < best) { best = v; k = i; } });
-      const n = pts.length, a = pts[(k - 1 + n) % n], v = pts[k], b = pts[(k + 1) % n];
-      const la = Math.hypot(a[0] - v[0], a[1] - v[1]) || 1, lb = Math.hypot(b[0] - v[0], b[1] - v[1]) || 1;
-      const bis = [(a[0] - v[0]) / la + (b[0] - v[0]) / lb, (a[1] - v[1]) / la + (b[1] - v[1]) / lb];
-      const bl = Math.hypot(...bis) || 1, inset = Math.min(20, Math.min(la, lb) * 0.22), V = [v[0] + bis[0] / bl * inset, v[1] + bis[1] / bl * inset];
-      const ln = (q, t) => { const L = Math.hypot(q[0] - v[0], q[1] - v[1]) || 1; return [V[0] + (q[0] - v[0]) / L * t, V[1] + (q[1] - v[1]) / L * t]; };
-      const ta = Math.min(46, la * 0.3), tb = Math.min(46, lb * 0.3), A2 = ln(a, ta), B2 = ln(b, tb);
-      o += `<path d="M${f2(A2[0])} ${f2(A2[1])}L${f2(V[0])} ${f2(V[1])}L${f2(B2[0])} ${f2(B2[1])}" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>`;
-      if (la > 60) { const D2 = ln(a, ta + 16); o += `<circle cx="${f2(D2[0])}" cy="${f2(D2[1])}" r="4" fill="#fff" opacity=".9"/>`; }
-    }
-    o += `<path d="${d}" fill="none" ${SK(1, w)}/>`;
-    return o;
-  }
+  // a piece: a flat fill and a thick outline
+  const shapeArt = (pts, col, { w = LW } = {}) => `<path d="${P(pts)}" fill="${col.f}" ${SK(1, w)}/>`;
   const piece = (pts, c, o) => shapeArt(pts, TC[c] || TC.blue, o);
   /* the target outline: thick dashed with a soft fill */
   const slot = (pts, { fill = '#FFFFFF', c = C.slot, w = 5, dash = '14 10' } = {}) => `<path d="${P(pts)}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-dasharray="${dash}" stroke-linejoin="round"/>`;
-  const soft = (pts, dy = 14) => { const b = bbox(pts); return `<ellipse cx="${f2((b.x0 + b.x1) / 2 + 6)}" cy="${f2(b.y1 + dy)}" rx="${f2((b.x1 - b.x0) * 0.5)}" ry="10" fill="#3A2A1A" opacity=".13"/>`; };
   /* a glow ring round a piece (the one that fits) */
   const glow = (pts, c = C.glow) => `<path d="${P(pts)}" fill="none" stroke="${c}" stroke-width="26" stroke-linejoin="round" opacity=".85"/><path d="${P(pts)}" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>`;
   const hatchDef = (id, c) => `<pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#FFF1E2"/><rect width="5" height="12" fill="${c}" opacity=".55"/></pattern>`;
@@ -154,6 +136,6 @@
 
   window.AwsajTanArt = {
     C, TC, OL, LW, R2, BASE, NAME, SIDES, ids, uid, f2, esc, P, G, SK, RR, TX, wOf, cen, bbox, inside, mat, app, mul, inv, polyOf, poseOf, same,
-    arrow, arcArrow, readout, chip, moveChip, hand, tick, cross, numDot, turnBadge, shapeArt, piece, slot, soft, glow, hatchDef, gapSlot, waves, pill,
+    arrow, arcArrow, readout, chip, moveChip, hand, tick, cross, numDot, turnBadge, shapeArt, piece, slot, glow, hatchDef, gapSlot, waves, pill,
   };
 })();

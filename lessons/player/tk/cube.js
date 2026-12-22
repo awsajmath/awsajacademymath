@@ -99,7 +99,7 @@
     const n = D.T.length, lab = D.T.some(t => t.cs.some(c => c.l)) ? 1 : 0;
     const hm = Math.max(3, ...D.T.map(t => t.cs.length + (t.cs.some(c => c.s === 'off') ? 0.9 : 0)));
     const q = Math.min(100, (H - top - bot) / (hm * 1.06), W / (n * (2.3 + lab) + 0.8)), gap = q * 0.06;
-    const pc = n > 1 ? Math.min((W - 3.2 * q) / (n - 1), q * (n > 2 ? 3.1 : 4.4)) : 0, base = H - bot;
+    const pc = n > 1 ? Math.min((W - 3.2 * q) / (n - 1), Math.max(q * (n > 2 ? 3.1 : 4.4), 96, 30 * Math.max(...D.T.map(t => String(t.b || '').length)))) : 0, base = H - bot;
     const cx = i => W / 2 + (i - (n - 1) / 2) * pc;
     D.T.forEach((t, i) => t.cs.forEach((c, j) => {
       const x = cx(i) - q / 2, y = base - 4 - (j + 1) * q - j * gap;
@@ -243,9 +243,9 @@
   // 1 more / 1 less (k more or less): count up the tower, the new cube drops on top, or the top cube lifts off
   function shiftPlan(N, k, more) {
     const K = bag(), st = [], R = more ? N + k : N - k, big = N > 10 || R > 10;
-    let D = { T: tensOf(K, N, 2) }; D.T.forEach(t => { t.side = big ? 'r' : 'l'; if (!big) t.b = null; });
+    let D = { T: N ? tensOf(K, N, 2) : [tower([], { b: '0' })] }; D.T.forEach(t => { t.side = big ? 'r' : 'l'; if (!big) t.b = null; });
     labelUp(D.T, big ? 11 : 1, -1);
-    st.push({ say: big ? `A ten, then count on: ${Bb(runOn(11, N))}.` : `Count the tower: ${Bb(runOn(1, N))}.`, D });
+    st.push({ say: big ? `A ten, then count on: ${Bb(runOn(11, N))}.` : N ? `Count the tower: ${Bb(runOn(1, N))}.` : `Start with ${Bb(0)} cubes.`, D });
     D = cl(D);
     if (more) {
       const nw = K.C(k, 2, 'new'); D.from = {};
@@ -460,15 +460,202 @@
     }
     return null;
   }
+  /* ---------------- more kinds of problems (Tim, 22 Dec: every Best tool works through its own problems). Read after readProb
+     says no: { kind, st, eq } or null. The numbers come from the set-up and the words; each plan must land on the answer.
+       order   3 or 4 towers put in order         stairs  count on / back, the missing tower      groups  k equal groups of v, some left
+       equal   are the groups equal / halves / one for each?          same2   the 2 towers that match    names  tall / short, long / short
+       times   how many times as long, k times as many                split   half of N, N ÷ k           joined  k groups of v = ?
+       rods    small rods that match a long rod   whole   parts and whole    fill   15 and __ make 20    mean, two unknowns, block diagram */
+  function moreProb(P, S0) {
+    const SM = window.AwsajSM; if (!SM) return null;
+    const I = SM.info(P), q = I.low, h = S0.tw.map(x => x.length), n = h.length, E = TK.EQ, W = x => `<span class="eq-w">${x}</span>`, is = '<span class="eq-op">=</span>', K = bag();
+    const Aa = I.exact ? SM.lower(I.answer) : '', first = Aa.split(/[.(:;]/)[0], nums = TK.numsIn(first), hit = v => SM.agrees(I, v), top = Math.max(...h), low = Math.min(...h), sum = h.reduce((a, b) => a + b, 0), flat = h.every(v => v === h[0]), cm = /\d ?cm\b/.test(q) ? ' cm' : '';
+    const no = /^\W*(no|false|unequal)\b/.test(Aa), yes = /^\W*(yes|true|equal)\b/.test(Aa), claim = /\bsays\b|true or false|\btrue ?false\b|is .* right/.test(q), and = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
+    const make = (o) => ({ T: h.map((v, i) => tower(K.C(v, i % 8), Object.assign({ b: String(v) }, o && o(i)))) }), out = (kind, eq, st) => ({ kind, eq, st }), fin = (w, e) => E.end(w, e);
+    const plan2 = (D, f) => { const x = cl(D); delete x.from; f(x); return x; };
+    if (!h.length || h.some(v => v > 30) || !sum) return null;
+
+    /* a missing part: 15 and __ make 20 */
+    { const m = q.match(/(?:^|\s)(\d{1,2}) and (?:_+ )?make (\d{1,2})\b/), r = m || q.match(/\band (\d{1,2}) make (\d{1,2})\b/); if (r) { const p = +r[1], w = +r[2], d = w - p; if (d < 1 || w > 30 || w % 10 || !hit(d)) return null;
+      const T = tensOf(K, w, 0), all = T.flatMap(t => t.cs), D = { T: cl(T) }; all.forEach(c => { c.b = 0; }); T.forEach(t => { t.t = null; }); D.T = cl(T); D.T.forEach(t => { t.cs = t.cs.filter(c => all.findIndex(x => x.id === c.id) < p); t.b = String(t.cs.length); });
+      const D1 = { T: cl(T), from: {} }; let k = 0; D1.T.forEach(t => { t.b = '10'; t.cs.forEach(c => { if (all.findIndex(x => x.id === c.id) >= p) { k++; c.b = 2; c.l = String(k); if (k === d) c.lc = 'b'; if (d < 11) D1.from[c.id] = '@above'; } }); });
+      return out('fill', dn => `${m ? E.g(p) + W('and') + E.a(d, dn) : E.a(d, dn) + W('and') + E.g(p)}${W('make')}${E.g(w)}`, [{ say: `Make ${Y(p)}. We need ${Y(w)}: ${w / 10} full towers of 10.`, D }, { say: `Fill the towers to 10. Count the new cubes: ${Bb(runOn(1, d))}.`, D: D1 }, { say: `${m ? `${p} and ${A(d)}` : `${A(d)} and ${p}`} make ${w}.` + fin(`${p} + ${d} = ${w}.`, `${Bb(p)} and ${Bb(d)} make ${Bb(w)}.`), D: plan2(D1, x => { x.ring = null; x.note = { t: `${p} + ${d} = ${w}`, c: 'b' }; }) }]); } }
+
+    /* the mean: move cubes until every tower is the same */
+    if (/\bmean of\b/.test(q) && n >= 2 && n <= 5) { if (sum % n) return null; const v = sum / n; if (!hit(v)) return null; const D = make(), D1 = cl(D), sp = []; D1.T.forEach(t => { while (t.cs.length > v) sp.push(t.cs.pop()); }); D1.T.forEach(t => { while (t.cs.length < v) t.cs.push(sp.shift()); t.b = null; });
+      return out('mean', dn => W('Mean of') + h.map(x => E.g(x)).join(W(',')) + is + E.a(v, dn), [{ say: `Make a tower for each number: ${h.map(Y).join(', ')}. That is ${sum} cubes.`, D }, { say: 'Move cubes from the tall towers to the short towers. Make them all the same.', D: D1 }, { say: `Each tower has ${A(v)}. ${sum} ÷ ${n} = ${A(v)}, so the mean is ${A(v)}.` + fin('The mean shares the total equally.', `Add. Then ${Bb('share equally')}.`), D: plan2(D1, x => { x.T.forEach(t => { t.b = String(v); }); x.line = { j: v, i0: 0, i1: n - 1 }; }) }]); }
+
+    /* two unknowns: a + b = 30, a is 4 more than b */
+    { const m = q.match(/([a-z]) \+ ([a-z]) = (\d+)\. ([a-z]) is (\d+) (more|less) than ([a-z])/); if (m && n === 2) { const t = +m[3], d = +m[5], s = (t - d) / 2, b = s + d, big = m[6] === 'more' ? m[4] : m[7], sm = big === m[4] ? m[7] : m[4]; if (top !== b || low !== s || !hit([t - d, s, b])) return null;
+      const D = { T: [tower(K.C(b, 0), { b: big }), tower(K.C(s, 1), { b: sm })], line: { j: s, i0: 1, i1: 0 } }; D.ring = { ids: D.T[0].cs.slice(s).map(c => c.id), c: 'g' }; D.more = { t: `${d} more`, c: 'g', up: true }; const D1 = plan2(D, x => { x.T[0].cs = x.T[0].cs.slice(0, s); x.ring = x.more = null; x.note = { t: `${t} − ${d} = ${t - d}` }; }), D2 = plan2(D1, x => { x.note = null; x.T[1].b = `${sm} = ${s}`; });
+      return out('two', dn => `${E.g(m[1])}${E.op('+')}${E.g(m[2])}${is}${E.g(t)}${dn ? W(`${big} = ${b}, ${sm} = ${s}`) : ''}`, [{ say: `${big} and ${sm} make ${Y(t)}. ${big} has ${Y(d)} more than ${sm}.`, D }, { say: `Take the extra ${d} away: ${t} − ${d} = ${Bb(t - d)}. Now the towers are the same.`, D: D1 }, { say: `2 equal towers: ${t - d} ÷ 2 = ${A(s)}. So ${sm} = ${A(s)}.`, D: D2 }, { say: `Put the ${d} back: ${s} + ${d} = ${A(b)}. So ${big} = ${A(b)}.` + fin(`Check: ${b} + ${s} = ${t}.`, `Take off the extra. ${Bb('Halve')}. Put it back.`), D: plan2(D, x => { x.T[0].b = `${big} = ${b}`; x.T[1].b = `${sm} = ${s}`; }) }]); } }
+
+    /* k times as long / as many, twice, double */
+    { const tw = /times as (?:long|many|tall|much)|\btwice\b|is double the/.test(q); if (tw && n === 2 && low > 0 && top % low === 0 && top > low && top <= 20) { const i = h[0] > h[1] ? 0 : 1, k = top / low, asksK = /is (?:_+ )?times as|is double the/.test(q), saysNo = no && claim; if (!asksK && !hit(top) || asksK && I.exact && !/double/.test(q) && !hit(k)) return null; if (claim && !no) return null; const cN = claim ? +(q.match(/ is (\d+)/) || [])[1] : 0; if (saysNo && (!cN || cN === top)) return null;
+      const D = asksK ? make() : { T: h.map((v, j) => tower(K.C(j === i ? low : v, j === i ? 0 : 1), { b: j === i ? '?' : String(v) })) }, full = { T: h.map((v, j) => tower(Array.from({ length: v }, (_, c) => ({ id: j === i && c < low && !asksK ? D.T[j].cs[c].id : asksK ? D.T[j].cs[c].id : j !== i ? D.T[j].cs[c].id : 'x' + c, b: j === i ? (Math.floor(c / low) % 2 ? 4 : 0) : 1, s: '' })), { b: asksK || j !== i ? String(v) : null })) }; if (!asksK && top - low < 13) { full.from = {}; full.T[i].cs.slice(low).forEach(c => { full.from[c.id] = '@above'; }); } full.T[i].cs.forEach((c, j) => { if ((j + 1) % low === 0) c.l = String((j + 1) / low); });
+      return out('times', dn => asksK ? E.g(top) + is + E.a(k, dn) + E.op('×') + E.g(low) : E.g(k) + E.op('×') + E.g(low) + is + E.a(top, dn), [{ say: asksK ? `The long one is ${Y(top)}. The short one is ${Y(low)}.` : `Start with ${Y(low)}. We need ${Y(k + (k === 2 && /twice/.test(q) ? ' times (twice)' : ' times'))} as many.`, D }, { say: asksK ? `Cut the long tower into parts of ${low}. Count the parts: ${Bb(runOn(1, k))}.` : `Make ${k} parts of ${low}.`, D: full }, { say: `${asksK ? `${top} = ${A(k)} × ${low}. It is ${A(k === 2 && /double/.test(q) ? 'double' : k + ' times')} as long.` : `${k} × ${low} = ${A(top)}.`}${saysNo ? ` ${A('No')}, it is not ${cN}.` : ''}` + fin(saysNo ? 'Times means equal parts, not add.' : `Each part is ${low}.`, `${Bb(k + ' parts')} of ${low} is ${top}.`), D: plan2(full, x => { x.T[i].b = String(top); x.more = null; x.note = { t: `${k} × ${low} = ${top}`, c: 'b' }; }) }]); } }
+
+    /* small rods that match a long rod */
+    if (/\brods?\b/.test(q) && /match/.test(q) && flat && !/circle the rod/.test(q)) { const v = h[0], k = n === 1 ? v : n, u = n === 1 ? 1 : v, tot = k * u; if (!hit(k) || tot > 12 || k < 2) return null; const nm = u === 1 ? 'small' : 'red', D = { T: [tower(K.C(tot, /purple/.test(q + Aa) ? 5 : /brown/.test(q + Aa) ? 7 : 2), { b: 'long' }), tower([], { b: nm })] }, D1 = cl(D); D1.from = {}; for (let i = 0; i < k; i++) K.C(u, u === 1 ? 4 : i % 2 ? 6 : 1).forEach((c, j) => { D1.T[1].cs.push(c); D1.from[c.id] = '@above'; if (j === u - 1) c.l = String(i + 1); });
+      return out('rods', dn => E.a(k, dn) + W(`${nm} rods match 1 long rod`), [{ say: 'Look at the long rod. Start the short rods level with it.', D }, { say: `Put ${nm} rods end to end. No gaps. Count: ${Bb(runOn(1, k))}.`, D: D1 }, { say: `The ends are level. ${A(k)} ${nm} rods are as long as 1 long rod.` + fin('Same start, same end: the same length.', `${Bb(k + ' ' + nm)} rods match the long rod.`), D: plan2(D1, x => { x.line = { j: tot, i0: 0, i1: 1 }; }) }]); }
+
+    /* put them in order */
+    if (/\border\b|in order|start with the|longest to shortest|shortest to longest|smallest first|greatest first/.test(q) && n >= 3 && n <= 4 && new Set(h).size === n && !claim && !/missing|could|between/.test(q)) {
+      const dn = /start with the (?:greatest|tallest|longest)|longest to shortest|greatest first|greatest to|tallest to/.test(q), ix = h.map((_, i) => i).sort((a, b) => dn ? h[b] - h[a] : h[a] - h[b]), v = ix.map(i => h[i]), len = /long|short|tall|height|length|ribbon|line|bar/.test(q), let1 = 'abcd', lt = /letters|\ba\d? ?\d* ?cm|abc\b/.test(q) || /^\W*[a-d], [a-d]/.test(Aa) || (!I.exact && /\bthen [a-d]\b/.test(SM.lower(I.how.join(' ')))), L = ix.map(i => let1[i].toUpperCase());
+      if (I.exact) { const t = lt ? (Aa.match(/\b[a-d]\b/g) || []).join() : nums.join(); if (!lt && /longest|tallest|shortest/.test(q) && !nums.length) { /* colors on the slide: the towers go in order */ } else if (t !== (lt ? L.join().toLowerCase() : v.join())) return null; } else if (lt) { const m = SM.lower(I.how.join(' ')).match(/then ([a-d])\W*$/); if (m && m[1] !== L[n - 1].toLowerCase()) return null; }
+      const D = make(i => ({ t: lt ? { t: let1[i].toUpperCase(), c: 'k' } : null })), D1 = plan2(D, x => { x.ring = { ids: (x.T[ix[0]].cs.length ? x.T[ix[0]].cs : []).map(c => c.id), c: 'b' }; }), D2 = plan2(D, x => { x.T = ix.map(i => x.T[i]); }), w1 = dn ? (len ? 'longest' : 'greatest') : (len ? 'shortest' : 'smallest'), w2 = dn ? (len ? 'shortest' : 'smallest') : (len ? 'longest' : 'greatest'), nm = i => lt ? L[i] : v[i] + cm, tall = t => /tall|height|tower/.test(q) ? t.replace('longest', 'tallest') : t;
+      return out('order', d => v.map((x, i) => E.a(lt ? L[i] : x, d)).join(W(',')), [{ say: `Make a tower for each one: ${h.map((x, i) => (lt ? let1[i].toUpperCase() + ' ' : '') + Y(x)).join(', ')}.`, D }, { say: `The ${tall(w1)} goes first: ${A(nm(0))}.`, D: D1 }, { say: `Then the next one. The ${tall(w2)} is last: ${ix.map((_, i) => A(nm(i))).join(', ')}.` + fin(`Each tower is ${dn ? 'shorter' : 'taller'} than the one before.`, `${Bb(tall(w1))} first, ${Bb(tall(w2))} last.`), D: D2 }]);
+    }
+
+    /* stairs: count on, count back, the missing tower */
+    { const so = h.slice().sort((a, b) => a - b), step = n >= 3 && so.every((v, i) => !i || v === so[i - 1] + 1); if (step && !/how many squares|greater than|between green/.test(q)) {
+      let miss = null, m; const list = [...q.matchAll(/(\d+)(?=\s*,)|(?<=,\s*)(\d+)/g)].map(x => +x[0]), dn = /back|1 less/.test(q) || (list.length > 1 ? list[1] < list[0] : !!(m = q.match(/(?:^|\s)(\d)(\d)\d*\s*$/)) && +m[2] < +m[1]), cN = claim ? list : null;
+      if (claim) { const gone = so.filter(v => !list.includes(v)); if (!no || gone.length !== 1) return null; miss = gone; }
+      else if ((m = q.match(/(\d*)\s*\?\?+\s*(\d*)/))) miss = so.filter(v => m[1].endsWith(String(v - 1)) && (!m[2] || m[2].startsWith(String(v + 1)) || I.exact));
+      else if (I.exact) miss = so.filter(v => nums.includes(v));
+      else if (list.length || /track/.test(q)) { const g = list.length ? list : (q.match(/\d+/g) || []).map(Number); miss = so.filter(v => !g.includes(v)); }
+      if (miss && miss.length && miss.length < n && miss.every(v => hit(v))) { let win = so; if (n > 6) { const a = Math.max(so[0], miss[0] - 2), b = Math.min(so[n - 1], miss[miss.length - 1] + 2); win = so.filter(v => v >= a && v <= b); } if (win.length > 7) return null; const seq = dn ? win.slice().reverse() : win, ms = seq.filter(v => miss.includes(v));
+        const D = { T: seq.map(v => ms.includes(v) ? tower([], { b: '?' }) : tower(K.C(v, 0), { b: String(v) })) }, D2 = plan2(D, x => { seq.forEach((v, i) => { if (ms.includes(v)) { x.T[i] = tower(K.C(v, 2), { b: String(v), t: { t: String(v), c: 'b' } }); } }); }), kn = seq.filter(v => !ms.includes(v)), D1 = plan2(D, x => { const i = seq.findIndex((v, j) => j && !ms.includes(v) && !ms.includes(seq[j - 1])); if (i > 0) { const b = dn ? i - 1 : i; x.ring = { ids: [x.T[b].cs[x.T[b].cs.length - 1].id], c: 'g', dash: true }; x.line = { j: Math.min(seq[i], seq[i - 1]), i0: i - 1, i1: i }; } });
+        if (kn.length < 1) return null; const each = dn ? '1 cube less' : '1 more cube', who = claim ? (I.text.match(/([A-Z][a-z]+) counts/) || I.text.match(/([A-Z][a-z]+)/) || [])[1] : '';
+        return out('stairs', d => seq.map(v => ms.includes(v) ? E.a(v, d) : E.g(v)).join(W(',')), [{ say: `Read the numbers we ${claim ? 'hear' : 'know'}: ${kn.map(Y).join(', ')}.`, D }, { say: `Look at the towers. Each tower has ${each}.`, D: D1 }, { say: (claim ? `${who} missed ${A(ms[0])}. Circle ${A('False')}. Count: ${seq.join(', ')}.` : `Count ${dn ? 'back' : 'on'}: ${seq.map(v => ms.includes(v) ? A(v) : v).join(', ')}.`) + fin(dn ? 'Counting back is 1 less each time.' : 'Counting on is 1 more each time.', `${Bb(seq.slice(0, 5).join(', '))}${seq.length > 5 ? ' ...' : '.'}`), D: D2 }]); } } }
+
+    /* "1 more than __ is 5", the next tower */
+    { let m; if ((m = q.match(/(?:^|\s)1 more than (?:_+ )?is (\d+)/)) && top === +m[1] && hit(top - 1)) { const st = shiftPlan(top, 1, false); st[0].say = `${Y(top)} is 1 more than our number. ` + st[0].say; return out('shift', dn => W('1 more than') + E.a(top - 1, dn) + W('is') + E.g(top), st); }
+      if (/(?:^|\s)1 more\b/.test(q + ' ' + Aa) && n === 2 && h[1] === h[0] + 1 && nums.length) { const N = nums[0] === top + 1 ? top : nums[0] === top ? h[0] : null; if (N) return out('shift', dn => W('1 more than') + E.g(N) + is + E.a(N + 1, dn), shiftPlan(N, 1, true)); }
+      if (/comes? next|comes after/.test(q) && n === 2 && h[0] === 10 && nums[0] === sum + 1) return out('shift', dn => W('After') + E.g(sum) + W('comes') + E.a(sum + 1, dn), shiftPlan(sum, 1, true)); }
+
+    /* the 2 that match; tall and short */
+    if (n === 3 && new Set(h).size === 2 && /\b2 (?:\w+ )?(?:towers|rods|ribbons).*(?:same|equal)/.test(q)) { const odd = h.findIndex((v, i) => h.filter(x => x === v).length === 1), pr = [0, 1, 2].filter(i => i !== odd), D = make(), len = /long|length|ribbon|rod/.test(q), w = len ? 'length' : 'height';
+      return out('same', dn => W('The same') + is + E.a(`${h[pr[0]]} and ${h[pr[1]]}`, dn), [{ say: `Line up the bottoms. Count: ${h.map(Y).join(', ')}.`, D }, { say: 'Look across the top of the first tower. Which one stops at the same line?', D: plan2(D, x => { x.line = { j: h[pr[0]], i0: 0, i1: 2 }; }) }, { say: `${A(h[pr[0]])} and ${A(h[pr[1]])} are the same. The tower of ${h[odd]} is ${h[odd] > h[pr[0]] ? (len ? 'longer' : 'taller') : 'shorter'}.` + fin('The tops stop at the same line.', `They are ${Bb('the same ' + w)}.`), D: plan2(D, x => { x.line = { j: h[pr[0]], i0: 0, i1: 2 }; x.T[odd].dim = true; pr.forEach(i => { x.T[i].t = { t: 'same', c: 'b' }; }); }) }]); }
+    if (n === 2 && flat && /compare the 2/.test(q) && /same/.test(Aa)) { const w = /ribbon|length/.test(q) ? 'length' : 'height', D = make(); return out('same', dn => E.a(`the same ${w}`, dn), [{ say: `Line up the bottoms. Count: ${h.map(Y).join(' and ')}.`, D }, { say: `Look across the tops. They are level. Both are ${A('the same ' + w)}.` + fin('No tower has extra cubes.', `They are ${Bb('the same ' + w)}.`), D: plan2(D, x => { x.line = { j: h[0], i0: 0, i1: 1 }; }) }]); }
+    { const long = /\blong\b/.test(q) && /\bshort\b/.test(q), tall = /\btall\b/.test(q) && /\bshort\b/.test(q), sup = /tallest/.test(q) && /shortest/.test(q); if ((long || tall || sup) && n >= 2 && n <= 3 && top !== low && !/taller than|circle|sort/.test(q)) { const a = h.indexOf(top), b = h.indexOf(low), wa = sup ? 'tallest' : long ? 'long' : 'tall', wb = sup ? 'shortest' : 'short', D = make(() => ({ b: null })), D1 = plan2(D, x => { x.line = { j: low, i0: 0, i1: n - 1 }; });
+      return out('names', dn => W(wa + ' and ' + wb), [{ say: 'Line up the bottoms. Then look at the tops.', D }, { say: `This one goes ${sup ? 'the ' : ''}${long ? 'further' : sup ? 'highest' : 'higher'}: it is ${sup ? 'the ' : ''}${A(wa)}.`, D: plan2(D1, x => { x.T[a].t = { t: wa, c: 'b' }; }) }, { say: `This one stops first: it is ${sup ? 'the ' : ''}${A(wb)}.` + fin('We compare from the same start.', sup ? `The ${Bb('tallest')} and the ${Bb('shortest')}.` : `One is ${Bb(wa)}. One is ${Bb(wb)}.`), D: plan2(D1, x => { x.T[a].t = { t: wa, c: 'b' }; x.T[b].t = { t: wb, c: 'b' }; }) }]); } }
+
+    /* one for each */
+    if (n === 2 && /can each|for each|can the .* each/.test(q) && low > 0) { const [p, r] = h, ok = r >= p, dw = /draw 1 (\w+) for each (\w+)/.exec(q); if (dw ? !hit(p) || p !== r : I.exact ? !(ok ? yes : no) : false) return null; const m = q.match(/can each (\w+) (?:have|sit)(?: an? (\w+))?/) || q.match(/is there a (\w+) for each (\w+)/), who = dw ? dw[2] : /is there/.test(q) ? m && m[2] : m && m[1], what = dw ? dw[1] : /is there/.test(q) ? m && m[1] : (m && m[2]) || 'seat'; if (!who) return null; const D = make(), d = Math.abs(p - r);
+      const pw = x => `${x} ${x === 1 ? what : /y$/.test(what) ? what.slice(0, -1) + 'ies' : what + 's'}`, wp = x => `${x} ${x === 1 ? who : who === 'child' ? 'children' : who + 's'}`, D1 = plan2(D, x => { x.line = { j: low, i0: 0, i1: 1 }; }), D2 = plan2(D1, x => { if (d) { const t = r > p ? 1 : 0; x.ring = { ids: x.T[t].cs.slice(low).map(c => c.id), c: ok ? 'g' : 'r' }; x.more = { t: `${d} left`, c: ok ? 'g' : 'r', up: true }; } });
+      return out('each', dn => dw ? E.g(p) + W(`${who}s:`) + E.a(pw(p), dn) : W(`1 ${what} for each ${who}?`) + E.a(ok ? 'Yes' : 'No', dn), [{ say: `Blue is ${Y(wp(p))}. Red is ${dw ? 'the ' + what + 's we need' : Y(pw(r))}.`, D: dw ? plan2(D, x => { x.T[1] = tower([], { b: '?' }); }) : D }, { say: `Match them: 1 ${what} for 1 ${who}, then the next.`, D: D1 }, { say: dw ? `${wp(p)} need ${A(pw(p))}.` + fin('Each one has a partner.', `${Bb('One')} for ${Bb('each')} ${who}.`) : `${ok ? (d ? `Each ${who} has one. ${pw(d)} left over.` : 'Every cube has a partner.') : `${wp(d)} ${d === 1 ? 'has' : 'have'} no ${what}.`} ${A(ok ? 'Yes' : 'No')}.` + fin(ok ? `There are enough: ${r} for ${p}.` : `${r} is less than ${p}.`, ok ? `${Bb('Yes')}, one for each.` : `${Bb('No')}, not enough.`), D: D2 }]); }
+
+    /* equal groups? halves? shared equally? */
+    if (n >= 2 && n <= 5 && low > 0 && (/\bequal(?:ly)?\b|\bhalf\b|\bhalves\b/.test(q)) && (yes || no || !I.exact) && /yes ?no|true ?false|equal or unequal|are they equal/.test(q) && !/ of (?:_+ )?$|equal parts|=/.test(q)) {
+      const says = /not equal/.test(q) && claim, ok = says ? !flat : flat; if (I.exact ? ok !== yes : !flat && !/no\b|not/.test(SM.lower(I.how.join(' ')))) return null; const half = /half|halves/.test(q); if (half && n !== 2) return null; const w = /true ?false/.test(q) ? (ok ? 'True' : 'False') : /equal or unequal/.test(q) ? (ok ? 'Equal' : 'Unequal') : ok ? 'Yes' : 'No';
+      const cnt0 = {}; h.forEach(v => { cnt0[v] = (cnt0[v] || 0) + 1; }); const oddI = n > 2 && !flat ? h.findIndex(v => cnt0[v] === 1) : -1, D = make(), D1 = plan2(D, x => { x.line = { j: low, i0: 0, i1: n - 1 }; }), D2 = plan2(D1, x => { if (oddI >= 0) { x.T[oddI].t = { t: 'not the same', c: 'r' }; } });
+      return out('equal', dn => W(half ? 'Halves?' : 'Equal groups?') + E.a(w, dn), [{ say: `Count each group: ${h.map(Y).join(', ')}.`, D }, { say: 'Line them up. Look across the tops.', D: D1 }, { say: `${flat ? `Each group has ${h[0]}. The groups ${A('are equal')}.` : `${and([...new Set(h)].map(String))} are not the same. The groups ${A('are not equal')}.`} Circle ${A(w)}.` + fin(half ? 'Halves are 2 equal groups.' : 'Equal groups have the same number.', flat ? (half ? `${Bb(h[0])} is half of ${Bb(sum)}.` : `${Bb(n)} equal groups of ${Bb(h[0])}.`) : `${Bb('Not the same')}, so not equal.`), D: D2 }]); }
+    if (n === 2 && flat && /each group is half of/.test(q) && hit(sum)) { const D = make(); return out('equal', dn => E.g(h[0]) + W('is half of') + E.a(sum, dn), [{ say: `The groups are equal: ${Y(h[0])} and ${Y(h[1])}.`, D }, { say: `Put them together. Count them all: ${Bb(sum)}.`, D: plan2(D, x => { x.T[0].cs.push(...x.T[1].cs); x.T = [x.T[0]]; x.T[0].b = String(sum); }) }, { say: `Each group is half of ${A(sum)}.` + fin(`${h[0]} + ${h[0]} = ${sum}.`, `${Bb(h[0])} is half of ${Bb(sum)}.`), D }]); }
+
+    /* k groups of v (and some left over): how many groups? */
+    { const k = h.filter(v => v === h[0]).length, left = n > k ? h[n - 1] : 0, v = h[0], ask = /equal groups of|count the (?:cookies|teams|towers)|how many cookies|find what is left|groups of \d|draw \d dots on each/.test(q); if (ask && k >= 2 && k + (left ? 1 : 0) === n && left < v && !claim && !/which|circle/.test(q)) { if (!hit(k) || (/equal groups of/.test(q) && !hit(v))) return null; const D = make(), D1 = plan2(D, x => { x.T.slice(0, k).forEach((t, i) => { t.t = { t: String(i + 1), c: 'b' }; }); });
+      return out('groups', dn => E.a(k, dn) + W('groups of') + (/equal groups of/.test(q) ? E.a(v, dn) : E.g(v)), [{ say: `Look at 1 group. It has ${Y(v)}.`, D: plan2(D, x => { x.T.slice(1).forEach(t => { t.dim = true; }); }) }, { say: `Count the groups of ${v}: ${Bb(runOn(1, k))}.${left ? ` ${left} is left over.` : ''}`, D: D1 }, { say: `There are ${A(k)} groups of ${A(v)}.${left ? ` ${A(left)} left over.` : ''}` + fin(left ? `${left} is not enough for a group of ${v}.` : 'Every group has the same number.', `${Bb(k)} groups of ${Bb(v)}.`), D: plan2(D1, x => { x.note = { t: `${k} groups of ${v}`, c: 'b' }; }) }]); } }
+
+    /* k groups of v in all: 3 × 5, count in 2s, cups that fill 2 jugs */
+    { let k = 0, v = 0, m; if ((m = q.match(/^(\d+) × (\d+) =\s*$/)) && n === 1) { k = +m[1]; v = +m[2]; } else if ((m = q.match(/(\d+) cubes of (\d+) cm make (\d+)/)) && yes) { k = +m[1]; v = +m[2]; if (k * v !== +m[3]) return null; } else if ((m = q.match(/tower has (\d+) cubes\. each cube is (\d+) cm/))) { k = +m[1]; v = +m[2]; } else if ((m = q.match(/(\d+) \w+ fills? 1 \w+\. how many \w+ fill (\d+)/)) && flat && +m[1] === h[0]) { v = h[0]; k = +m[2]; } else if ((m = q.match(/count in (\d)s/)) && flat && n > 1 && sum % m[1] === 0) { v = +m[1]; k = sum / v; }
+      if (k > 1 && k < 7 && v && k * v <= 30 && hit(yes ? k * v : k * v)) { const t = k * v, D = { T: Array.from({ length: k }, (_, i) => tower(K.C(v, i % 8), { b: String(v) })) }; return out('joined', dn => (yes ? E.g(k) + W('of') + E.g(v) : E.g(k) + E.op('×') + E.g(v)) + is + E.a(t, dn), [{ say: `Make 1 group of ${Y(v)}.`, D: { T: [cl(D.T[0])] } }, { say: `Make ${Y(k)} groups of ${v}.`, D }, { say: `Count in ${v}s: ${Array.from({ length: k }, (_, i) => i === k - 1 ? A(t) : (i + 1) * v).join(', ')}.${yes ? ` ${A('True')}.` : ''}` + fin(`${k} groups of ${v} is ${t}.`, `${Bb(k)} × ${Bb(v)} is ${Bb(t)}.`), D: plan2(D, x => { x.T.forEach((c, i) => { c.t = { t: String((i + 1) * v), c: i === k - 1 ? 'b' : 'k' }; }); }) }]); } }
+
+    /* half of N, N ÷ k, the number that was doubled */
+    { let N = 0, k = 2, m; if ((m = q.match(/half of (\d+)/)) && !claim) N = +m[1]; else if (/half as (?:tall|long)/.test(q) && n === 1) N = h[0]; else if ((m = q.match(/(\d+) ÷ (\d+)/)) && n === 1) { N = +m[1]; k = +m[2]; } else if (n === 2 && flat && (m = q.match(/doubled to make (\d+)|double (?:_+ )?is (\d+)|put (\d+) counters in 2 equal rows|share (\d+) \w+ between 2/))) N = +(m[1] || m[2] || m[3] || m[4]);
+      if (N && N <= 20 && N % k === 0 && k >= 2 && k <= 6 && (n > 1 ? sum === N : h[0] === N) && hit(N / k)) { const v = N / k, cs = K.C(N, 0), D = { T: [tower(cs, { b: String(N) })] }, D1 = { T: Array.from({ length: k }, (_, i) => tower(cs.slice(i * v, i * v + v).map(c => Object.assign({}, c, { b: i % 2 ? 1 : 0 })), { b: null })) }, dbl = /doubl/.test(q);
+        return out('split', dn => dbl ? W('Double') + E.a(v, dn) + is + E.g(N) : k === 2 ? W('Half of') + E.g(N) + is + E.a(v, dn) : E.g(N) + E.op('÷') + E.g(k) + is + E.a(v, dn), [{ say: `Make 1 tower of ${Y(N)}.`, D }, { say: `Share it into ${Y(k)} equal towers.`, D: D1 }, { say: `Each tower has ${A(v + cm)}. ${dbl ? `Double ${v} is ${N}.` : k === 2 ? `Half of ${N} is ${A(v)}.` : `${N} ÷ ${k} = ${A(v)}.`}` + fin(`${k} towers of ${v} make ${N}.`, dbl ? `Double ${Bb(v)} is ${Bb(N)}.` : k === 2 ? `Half of ${Bb(N)} is ${Bb(v)}.` : `${Bb(N)} shared by ${Bb(k)} is ${Bb(v)}.`), D: plan2(D1, x => { x.T.forEach(t => { t.b = String(v); }); x.line = { j: v, i0: 0, i1: k - 1 }; }) }]); } }
+    { const m = q.match(/double (\d+) cm/) || (/double the height/.test(q) && q.match(/(\d+) cm tall/)); if (m && n === 1 && +m[1] <= 10 && h[0] === 2 * m[1] && hit(h[0])) return out('add', dn => W('Double') + E.g(m[1]) + is + E.a(h[0], dn), addPlan(+m[1], +m[1], false)); }
+
+    /* parts and whole: "Which number is the whole? 1064" */
+    if (n === 1 && /whole|greater part/.test(q)) { const t = (q.match(/\d{3,}/) || [])[0], w = h[0], ws = String(w); if (!t) return null; let pr = null; [t.startsWith(ws) ? t.slice(ws.length) : null, t.endsWith(ws) ? t.slice(0, -ws.length) : null].forEach(r => { if (r) for (let i = 1; i < r.length; i++) if (+r.slice(0, i) + +r.slice(i) === w && r[i] !== '0') pr = pr || [+r.slice(0, i), +r.slice(i)]; }); if (!pr) return null; const gp = /greater part/.test(q), nw = no && (q.match(/says (\d+) is the whole/) || [])[1]; if (!hit(gp ? Math.max(...pr) : w) || (claim && !nw)) return null;
+      const D = { T: pr.map((v, i) => tower(K.C(v, i), { b: String(v), t: { t: 'part', c: 'k' } })) }, D1 = plan2(D, x => { x.T[0].cs.push(...x.T[1].cs); x.T = [x.T[0]]; x.T[0].b = ws; x.T[0].t = { t: 'whole', c: 'b' }; });
+      if (gp) return out('whole', dn => W('The greater part') + is + E.a(Math.max(...pr), dn), [{ say: `${Y(w)} is the whole. The parts are ${Y(pr[0])} and ${Y(pr[1])}.`, D }, { say: 'Look across from the top of the short tower.', D: plan2(D, x => { x.line = { j: Math.min(...pr), i0: 0, i1: 1 }; }) }, { say: `${A(Math.max(...pr))} is the greater part. It has more cubes.` + fin('The whole is not a part.', `${Bb(Math.max(...pr))} is greater than ${Bb(Math.min(...pr))}.`), D: plan2(D, x => { x.ring = { ids: x.T[pr[0] > pr[1] ? 0 : 1].cs.map(c => c.id), c: 'b' }; }) }]);
+      return out('whole', dn => E.g(pr[0]) + W('and') + E.g(pr[1]) + W('make') + E.a(w, dn), [{ say: `The 2 small numbers are parts: ${Y(pr[0])} and ${Y(pr[1])}.`, D }, { say: 'Put the parts together. This is the whole.', D: plan2(D1, x => { x.T[0].b = null; x.T[0].t = null; }) }, { say: `The whole is ${A(w)}.${nw ? ` ${A('No')}, ${nw} is a part.` : ''}` + fin(`${pr[0]} + ${pr[1]} = ${w}.`, `The ${Bb('whole')} is the greatest number.`), D: D1 }]); }
+
+    /* add the 2 towers: parts, a bond, "how many in all?", 13 is 10 and 3 */
+    { let p = 0, r = 0; const m = q.match(/^(\d) cubes and (\d) cubes\. how many/); if (m) { p = +m[1]; r = +m[2]; } else if (n === 2 && !claim && low > 0 && (/\+|in all|whole|bond|in total|number sentence|\bparts?\b/.test(q) || (h[0] === 10 && /draw|build|make|show|fill/.test(q))) && !/\d \+ \d|how many more/.test(q)) [p, r] = h; if (p && r && p <= 10 && r <= 10 && hit(p + r) && !/ordered|staircase/.test(q)) return out('add', dn => E.g(p) + E.op('+') + E.g(r) + is + E.a(p + r, dn), addPlan(p, r, false)); }
+
+    /* a block diagram: read one bar, or compare two by name */
+    if (/chose/.test(q) && n >= 3) { const V = ['strawberry', 'mint', 'lemon', 'vanilla', 'chocolate', 'cat', 'dog', 'fish', 'bird'], g = (q.match(/[a-z]+(?=0123)/) || [])[0] || '', L = V.filter(w => g.includes(w)).sort((a, b) => g.indexOf(a) - g.indexOf(b)), D = make(i => ({ b: L[i] ? L[i].slice(0, 6) : '' })), one = q.match(/how many children chose (?:an? )?(\w+)\./), two = q.match(/how many more chose (?:an? )?(\w+) than (?:an? )?(\w+)/), zero = /flavor 0 children/.test(q); if (L.length < n) return null; D.T.forEach((t, i) => { t.b = L.some(w => w.length > 6) ? L[i][0].toUpperCase() : L[i]; });
+      if (one && L.includes(one[1]) && L.indexOf(one[1]) < n) { const i = L.indexOf(one[1]), v = h[i]; if (!v || !hit(v)) return null; return out('block', dn => W(one[1]) + is + E.a(v, dn), [{ say: `Find ${Y(one[1])}. It is block tower ${i + 1}.`, D: plan2(D, x => { x.T.forEach((t, j) => { if (j !== i) t.dim = true; }); }) }, { say: `1 block is 1 child. Count up: ${Bb(runOn(1, v))}. ${A(v)} children chose ${one[1]}.` + fin('The top of the tower tells how many.', `${Bb(v)} children chose ${one[1]}.`), D: plan2(D, x => { x.T.forEach((t, j) => { if (j !== i) t.dim = true; }); x.T[i].cs.forEach((c, j) => { c.l = String(j + 1); if (j === v - 1) c.lc = 'b'; }); }) }]); }
+      if (two) { const i = L.indexOf(two[1]), j = L.indexOf(two[2]); if (i < 0 || j < 0 || i >= n || j >= n || h[i] <= h[j] || !hit(h[i] - h[j])) return null; return out('block', dn => E.g(h[i]) + E.op('-') + E.g(h[j]) + is + E.a(h[i] - h[j], dn), cmpPlan(h, { kind: 'diff', pair: [i, j], dim: true })); } return null; }
+
+    /* count one tower: a length in cubes, tens on ten frames, "draw 5 cubes" */
+    if (n === 1 && h[0] >= 2 && /how (?:tall|long) is|find the length|what number is on|how many tens\? what number|\d cubes long\. start|draw \d+ cubes on the scale/.test(q) && !/ruler|inches/.test(q) && !/yes ?no|and shorter|frames\. how many full/.test(q) && hit(h[0])) return out('count', dn => W('How many cubes?') + E.a(h[0], dn), countPlan(h[0], false));
+
+    /* lengths in cm: the cubes stand for the centimeters; a problem whose title or unit stopped the first reading */
+    if (n === 2 && (cm || !/[×÷]|times/.test(q))) { const Q2 = readProb(Object.assign({}, P, { text: I.text.replace(/0123456789\d*|\d{5,}/g, ' ').replace(/(\d)\s*cm\b/g, '$1').replace(/\bcm\b/g, ' ') }), S0); if (Q2) return { again: Q2 }; if (/^\d+ \d+$/.test(q) && /write [<>=]/.test(SM.lower(I.how.join(' ')))) return { again: { kind: 'cmp', h, Q: { kind: 'sign', pair: h[0] >= h[1] ? [0, 1] : [1, 0] }, sign: true } }; }
+    return null;
+  }
+  /* kinds that need a set-up read from the words: number runs ("9, 8, 7, "), 2 number sentences, near doubles, between, totals */
+  const twOf = L => ({ tw: L.map(v => Array.from({ length: v }, () => 0)) }), runs = (a, b) => Array.from({ length: Math.abs(b - a) + 1 }, (_, i) => a + (b < a ? -i : i));
+  function runProb(P) {
+    const SM = window.AwsajSM; if (!SM) return null; const I = SM.info(P), q = I.low.trim(); let m;
+    if (/\bnotes? are worth\b/.test(q)) return 'no';
+    if ((m = q.match(/^(?:count back(?:wards)?[.:]? )?(\d+), (\d+), (\d+),? *\d{0,6}$/)) || (m = q.match(/^(?:count back(?:wards)?[.:]? )?(\d+), (\d+), , (\d+)/))) {
+      const L = m.slice(1).map(Number), d = L[1] - L[0], gap = /, , /.test(q); if (Math.abs(d) !== 1 || L[2] !== L[1] + (gap ? 2 : 1) * d || Math.max(...L) > 20) return null; const end = gap ? L[2] : L[2] + d; if (end < 1) return null;
+      return moreProb(Object.assign({}, P, { text: `${L.join(', ')},` }), twOf(runs(L[0], end))); }
+    if ((m = q.match(/count on 1 counter at a time\. (\d+), (?:(\d+), )?/)) && I.exact) { const a = +m[1], v = TK.numsIn(I.answer); if (v.length !== 2 || v[1] !== v[0] + 1 || v[0] !== +(m[2] || a) + 1) return null; return moreProb(Object.assign({}, P, { text: m[2] ? `${a}, ${m[2]},` : `track ${a}` }), twOf(runs(a, v[1]))); }
+    return null;
+  }
+  function moreProb2(P, S0) {
+    const SM = window.AwsajSM; if (!SM) return null;
+    const I = SM.info(P), q = I.low, h = S0.tw.map(x => x.length), n = h.length, E = TK.EQ, W = x => `<span class="eq-w">${x}</span>`, is = '<span class="eq-op">=</span>', K = bag(), Aa = I.exact ? SM.lower(I.answer) : '', nums = TK.numsIn(Aa), hit = v => SM.agrees(I, v), sum = h.reduce((a, b) => a + b, 0), top = Math.max(...h), low = Math.min(...h);
+    const no = /^\W*(no|false|not)\b/.test(Aa), yes = /^\W*(yes|true)\b/.test(Aa), tf = /true ?false|true or false/.test(q), out = (kind, eq, st) => ({ kind, eq, st }), fin = (w, e) => E.end(w, e), plan2 = (D, f) => { const x = cl(D); delete x.from; f(x); return x; };
+    const mk = (L, o) => ({ T: L.map((v, i) => tower(K.C(v, i % 8), Object.assign({ b: String(v) }, o && o(i)))) }), across = D => plan2(D, x => { x.line = { j: Math.min(...x.T.map(t => t.cs.length)), i0: 0, i1: x.T.length - 1 }; }); let m;
+    if (top > 30) return null;
+
+    /* 2 number sentences: 20 − 5 and 20 − 6 */
+    if (n === 2 && (m = q.match(/(\d+) ([+−-]) (\d+) (= )?(\d+) ([+−-]) (\d+)/))) { const mn = x => x.replace('-', '−'), v = (a, o, b) => o === '+' ? +a + +b : a - b, a = v(m[1], m[2], m[3]), b = v(m[5], m[6], m[7]), L = mn(`${m[1]} ${m[2]} ${m[3]}`), R = mn(`${m[5]} ${m[6]} ${m[7]}`); if (a !== h[0] || b !== h[1]) return null;
+      const sg = a > b ? '>' : a < b ? '<' : '=', D = mk(h); if (I.exact ? (tf ? (yes ? a !== b : a === b) : !Aa.includes(sg)) : !m[4]) return null; const w = m[4] ? (a === b ? 'True' : 'False') : null;
+      return out('sentence', dn => w ? E.g(L) + is + E.g(R) + E.a(w, dn) : E.g(L) + E.a(sg, dn) + E.g(R), [{ say: `Work out each side. ${L} = ${Y(a)}. ${R} = ${Y(b)}.`, D }, { say: 'Look across the tops.', D: across(D) }, { say: `${a === b ? 'The towers are level' : `${Math.max(a, b)} is taller`}: ${a} ${A(sg)} ${b}. ${w ? `Circle ${A(w)}.` : `So ${L} ${A(sg)} ${R}.`}` + fin(a === b ? 'Both sides have the same value.' : 'The taller tower is the greater number.', a === b ? 'The 2 sides are the same.' : `${Bb(a)} is ${a > b ? 'greater' : 'less'} than ${Bb(b)}.`), D: across(D) }]); }
+
+    /* near doubles; double or not; is 3 the same as 3 */
+    if (n === 2 && Math.abs(h[0] - h[1]) === 1 && low > 0 && /near double|double \d+ and 1 more/.test(q)) { m = q.match(/(\d+) is double (\d+) and 1 more/); if (m ? +m[2] !== low || !(m[1] == sum ? yes : no) : !new RegExp(`${h[0]} \\+ ${h[1]}`).test(Aa)) return null;
+      const D = mk(h), i = h[0] > h[1] ? 0 : 1, D1 = plan2(across(D), x => { x.T[i].cs[top - 1].b = 2; }), w = m ? (yes ? 'True' : 'False') : null;
+      return out('near', dn => m ? W(`Double ${low} and 1 more`) + is + E.a(sum, dn) : E.a(`${h[0]} + ${h[1]}`, dn) + W('is a near double'), [{ say: `Make ${Y(h[0])} and ${Y(h[1])}.`, D }, { say: `Look across. ${top} is ${low} and <span class="dm-g">1</span> more.`, D: D1 }, { say: `Double ${low} is ${low * 2}. 1 more is ${A(sum)}. ${m ? `Circle ${A(w)}.` : `${A(`${h[0]} + ${h[1]}`)} is a near double.`}` + fin('A near double is a double and 1 more.', `Double ${Bb(low)}, and 1 more.`), D: D1 }]); }
+    if (n === 2 && low > 0 && (/double or not|circle the (?:\w+ )?(?:that (?:is|shows) a )?double/.test(q) || ((m = q.match(/is (\d+) the same as (\d+)/)) && +m[1] === h[0] && +m[2] === h[1]))) { const ok = h[0] === h[1]; if (Aa ? /\bnot\b/.test(Aa) === ok : !ok) return null; if (Aa && !hit(h[0])) return null; const D = mk(h), sm = /the same as/.test(q);
+      return out('double', dn => E.g(h[0]) + W('and') + E.g(h[1]) + E.a(sm ? 'the same' : ok ? 'a double' : 'not a double', dn), [{ say: `Count each part: ${Y(h[0])} and ${Y(h[1])}.`, D }, { say: 'Look across the tops.', D: across(D) }, { say: `${ok ? `The tops are level. ${h[0]} and ${h[1]} are the same` : `${h[0]} and ${h[1]} are not the same`}: ${A(sm ? 'yes, the same' : ok ? 'a double' : 'not a double')}.` + fin(sm ? 'The tops stop at the same line.' : 'A double is two the same.', ok ? `${Bb(h[0])} and ${Bb(h[1])}: the same.` : 'Not the same, not a double.'), D: across(D) }]); }
+
+    /* fourths: 4 equal groups */
+    if (n === 4 && low > 0 && /fourths/.test(q)) { const ok = low === top; if (I.exact ? (yes || /^a\b/.test(Aa)) !== ok : ok) return null; const D = mk(h), w = ok ? 'Yes' : 'No';
+      return out('equal', dn => W('Fourths?') + E.a(w, dn), [{ say: `Count each group: ${h.map(Y).join(', ')}.`, D }, { say: 'There are 4 groups. Look across the tops.', D: across(D) }, { say: ok ? `Each group has ${h[0]}. 4 equal groups are ${A('fourths')}. ${A('Yes')}.` + fin('Fourths are 4 equal groups.', `4 equal groups of ${Bb(h[0])}.`) : `The groups are not the same: ${A('not fourths')}. ${A('No')}.` + fin('Fourths are 4 equal groups.', `${Bb('Not the same')}, so not fourths.`), D: across(D) }]); }
+
+    /* a number between 2 numbers: every answer */
+    { let a, b; if ((m = q.match(/longer than (\d+) cubes and shorter than (\d+)/)) || (m = q.match(/between (\d+) and (\d+) cubes/)) || (m = q.match(/greater than (\d+)\. it is less than (\d+)/))) { a = +m[1]; b = +m[2]; } else if ((m = q.match(/missing number be\? (\d+)\?(\d+)/))) { a = Math.min(m[1], m[2]); b = Math.max(m[1], m[2]); }
+      if (a && b - a > 1 && b - a < 6 && b <= 20) { const L = runs(a + 1, b - 1); if (!L.every(v => nums.includes(v))) return null; const len = /longer|long/.test(q), D = mk([a, b], () => ({})), D1 = { T: [cl(D.T[0]), ...L.map(v => tower(K.C(v, 2), { b: String(v) })), cl(D.T[1])] };
+        return out('between', dn => E.g(a) + W('<') + E.a(L.join(' or '), dn) + W('<') + E.g(b), [{ say: `Make ${Y(a)} and ${Y(b)}. Our tower goes between them.`, D }, { say: `It is ${len ? 'longer' : 'more'} than ${a} and ${len ? 'shorter' : 'less'} than ${b}.`, D: plan2(D, x => { x.line = { j: a, i0: 0, i1: 1 }; }) }, { say: `${A(L.join(' or '))} ${L.length > 1 ? 'can work' : 'works'}. ${L.length > 1 ? 'Any one is right.' : ''}` + fin(`After ${a} and before ${b}.`, `Between ${Bb(a)} and ${Bb(b)}.`), D: D1 }]); } }
+
+    /* how many in all: 3 or more parts, by name or the whole table */
+    if (n >= 3 && nums.length && /in all\b|chose a \w+, a \w+ or a/.test(q) && !/chose .*\bmore\b/.test(q)) { const t = nums[nums.length - 1], N = nums.slice(0, -1); if (N.length < 2 || N.length > 3 || !N.every(v => h.includes(v)) || N.reduce((a, b) => a + b, 0) !== t || !hit(t) || t > 20) return null;
+      const D = mk(N), all = D.T.flatMap(x => x.cs), D1 = { T: [tower(cl(all), { b: String(t) })] };
+      return out('total', dn => N.map(v => E.g(v)).join(E.op('+')) + is + E.a(t, dn), [{ say: `Read the parts: ${N.map(Y).join(', ')}.`, D }, { say: 'Put all the parts together in 1 tower.', D: D1 }, { say: `Add: ${N[0]} + ${N[1]} = ${N[0] + N[1]}${N[2] ? `. ${N[0] + N[1]} + ${N[2]} = ${A(t)}` : ''}. ${A(t)} in all.` + fin('In all means put the parts together.', `${N.map(v => Bb(v)).join(' and ')} is ${Bb(t)}.`), D: D1 }]); }
+
+    /* add 0; the row of 5 and 2 more */
+    { let a, b; if ((m = q.match(/(\d+) \+ (\d+) =/)) && (m[1] === '0' || m[2] === '0')) { a = +m[1]; b = +m[2]; } else if ((m = q.match(/^0(\d)\s?\+/)) && n === 2 && !h[0]) { a = 0; b = +m[1]; }
+      if (a !== undefined && a + b > 0 && a + b <= 20 && hit(a + b)) { const t = a + b, D = mk([a, b]); return out('add', dn => E.g(a) + E.op('+') + E.g(b) + is + E.a(t, dn), [{ say: `Make ${Y(a)} and ${Y(b)}. 0 is no cubes.`, D }, { say: `Put them together. We still have ${A(t)}: ${a} + ${b} = ${A(t)}.` + fin('Adding 0 changes nothing.', `${Bb(t)} and 0 is ${Bb(t)}.`), D: { T: [tower(cl(D.T[b ? 1 : 0].cs), { b: String(t) })] } }]); }
+      if ((m = q.match(/^(\d) on the top row and (\d) more\. how many/)) && hit(+m[1] + +m[2])) return out('add', dn => E.g(m[1]) + W('and') + E.g(m[2]) + is + E.a(+m[1] + +m[2], dn), addPlan(+m[1], +m[2], false)); }
+    /* 6 and 0 */
+    if (n === 2 && low === 0 && top > 0 && /<, > or =/.test(q) && I.exact) { const sg = h[0] > h[1] ? '>' : '<', D = mk(h); if (Aa.replace(/\s/g, '') !== `${h[0]}${sg}${h[1]}`) return null; return out('cmp', dn => E.g(h[0]) + E.a(sg, dn) + E.g(h[1]), [{ say: `Make ${Y(h[0])} and ${Y(h[1])}. 0 is no cubes.`, D }, { say: `${top} is more than none: ${h[0]} ${A(sg)} ${h[1]}.` + fin('Any cubes are more than 0.', `${Bb(h[0])} is ${sg === '>' ? 'greater' : 'less'} than ${Bb(h[1])}.`), D }]); }
+
+    /* count one tower: "The ball is __ cubes", "How many tens?" */
+    if (n === 1 && h[0] > 1 && (/^the \w+ is (?:_+ )?cubes|^1 full ten frame and \d more|count the small rods|ones tens|^\d tens? is|tens is equal to/.test(q) || (/draw \d+\. fill the first ten/.test(q) && q.includes('draw ' + h[0]))) && hit(h[0])) return out('count', dn => W('How many cubes?') + E.a(h[0], dn), countPlan(h[0], false));
+    if (n === 2 && h[0] === h[1] && /^how many (?:apples|\w+)\?$/.test(q.trim()) && hit(h[0])) return out('count', dn => W('How many?') + E.a(h[0], dn), countPlan(h[0], false));
+    return null;
+  }
+  /* the answer word of a "Circle True or False" / "Is Ali right?" problem ends the last step when the plan did not say it */
+  function verdict(P, st) {
+    const SM = window.AwsajSM; if (!SM || !st) return st; const I = SM.info(P); if (!I.exact) return st; const L = st[st.length - 1], q = I.low, m = /^\W*(True|False|Yes|No)\b/.exec(I.answer); if (!m) {
+      /* "The can balances 4 cubes": 4 is the can. pearcrayon with 4 cubes A, 1 cube B: A is the pear */
+      const w = (SM.lower(I.answer).match(/^\W*(?:the )?([a-z]{3,})/) || [])[1], n = (L.say.match(/So <[^>]*>(\d+)<\/[a-z]+> is/) || [])[1]; if (!w || !n) return st; const bal = [...q.matchAll(/the (\w+) balances (\d+) cubes?/g)].find(x => x[2] === n && x[1] === w), ab = q.match(/(\d+) cubes?a ?(\d+) cubes?b ([a-z]+)/), i = ab ? (ab[1] === n ? 0 : ab[2] === n ? 1 : -1) : -1;
+      if (bal || (ab && ab[1] !== ab[2] && (i === 0 ? ab[3].startsWith(w) : i === 1 && ab[3].endsWith(w)))) L.say = L.say.replace(/(So <[^>]*>\d+<\/[a-z]+>) is/, `$1, the ${A(w)}, is`); return st; }
+    if (new RegExp(`\\b${m[1]}\\b`, 'i').test(L.say.split(/<div|<p/)[0].replace(/<[^>]*>/g, ''))) return st;
+    const i = L.say.search(/<(?:div|p|span) class="dm-why/), c = `${/true|false/i.test(m[1]) ? ' Circle' : ''} ${A(m[1])}.`; L.say = i < 0 ? L.say + c : L.say.slice(0, i) + c + L.say.slice(i); return st;
+  }
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
     if (!Array.isArray(S0.tw) || !S0.tw.length) return null;
-    const Q = readProb(P, S0); if (!Q) return null;
+    let Q = null, M = null; const SMi = window.AwsajSM && window.AwsajSM.info(P), more = f => { try { return f(P, S0); } catch (e) { return null; } };
+    M = more(runProb); if (M === 'no') return null;
+    if (!M) { Q = readProb(/the word is longer/i.test(P.text || '') ? Object.assign({}, P, { text: P.text.replace(/the word is longer/i, '') }) : P, S0); if (Q && Q.kind === 'count' && SMi && (/length of a and b/.test(SMi.low) || (!SMi.exact && !window.AwsajSM.agrees(SMi, Q.N)))) return null; }
+    if (!Q && !M) { M = more(moreProb) || more(moreProb2); if (M && M.again) { Q = M.again; M = null; } if (!Q && !M) return null; }
     const E = TK.EQ, W = x => `<span class="eq-w">${x}</span>`, eqOp = '<span class="eq-op">=</span>';
     let st = null, eq = null;
-    if (Q.kind === 'cmp') {
+    if (M) { st = M.st; eq = M.eq; const Z = st[st.length - 1].D; /* the last step has more words: a bigger picture without the note they repeat */ if (Z.note && /=/.test(Z.note.t)) Z.note = null; if (M.kind === 'fill') Z.T.forEach(t => t.cs.forEach(c => { if (c.lc !== 'b') c.l = ''; })); }
+    else if (Q.kind === 'cmp') {
       st = cmpPlan(Q.h, Q.Q); const q = Q.Q, h = Q.h, F = FAM[q.fam || 'count'];
       if (q.kind === 'diff' || q.kind === 'tf') { const [a, b, r] = Q.eq; eq = done => `${E.g(a)}${E.op('-')}${E.g(b)}${eqOp}${E.a(r, done)}`; }
       else if (q.kind === 'which') { const a = q.big ? q.pair[0] : q.pair[1], o = q.big ? q.pair[1] : q.pair[0]; eq = done => `${E.a(h[a], done)}${W(`is ${q.big ? F.big : F.small} than`)}${E.g(h[o])}`; }
@@ -493,7 +680,9 @@
       eq = N > 10 && r ? done => `${E.g(N - r)}${W('and')}${E.g(r)}${W('more')}${eqOp}${E.a(N, done)}` : done => `${W('How many cubes?')}${E.a(N, done)}`;
     }
     if (!st || st.length < 2 || st.length > 6) return null;
-    return { eq, steps: frameSteps(st) };
+    if (st.some(x => /NaN|undefined|null/.test(x.say))) return null;
+    verdict(P, st);
+    return { kind: M ? M.kind : Q.kind, eq, steps: frameSteps(st) };
   }
   // Try it: a picture made from the plan's last picture (a tap in Show me goes on from it)
   const fromDm = (s, D) => { let id = 0; s.tw = D.T.map(t => t.cs.filter(c => c.s !== 'off').map(c => ({ id: id++, b: c.s === 'left' ? 3 : c.b }))).filter((t, i, a) => t.length || a.length === 1); if (!s.tw.length) s.tw = [[]]; s.nid = id; s.col = {}; };

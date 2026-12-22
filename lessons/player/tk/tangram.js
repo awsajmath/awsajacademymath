@@ -50,7 +50,7 @@
 .wyt[data-tool="tangram"] [data-ck="pick"] .wy-seg button[aria-pressed="true"] { color: ${C.bl}; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="tangram"] .wy-mrow { flex-wrap: wrap; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="tangram"] .wy-eqn { flex-basis: auto; min-width: 0; }
-.wyt[data-tool="tangram"] .tg-eq { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: calc(var(--k, 1) * 1em); }
+.wyt[data-tool="tangram"] .tg-eq { display: inline-flex; flex-wrap: wrap; justify-content: center; max-width: 100%; align-items: center; gap: 4px 8px; font-size: calc(var(--k, 1) * 1em); }
 .wyt.narrow[data-tool="tangram"] .tg-eq { font-size: calc(var(--kn, 1) * 1em); }
 `;
     document.head.appendChild(st);
@@ -264,8 +264,7 @@
     // the outline: the slots (dashed, a soft fill); a slot that a piece does not fit yet: orange stripes
     const slots = S.pcs.filter(p => p.slot && !V.noSlots && !(p.fixed && !V.slotFixed));
     if (slots.length) {
-      const all = slots.map(p => p.slot.map(M)).flat();
-      let o = A.soft(all);
+      let o = '';
       slots.forEach(p => { const q = p.slot.map(M); o += V.gap === p.id ? A.gapSlot(q) : A.slot(q, V.hiSlot === p.id ? { fill: '#FFF1E2', c: C.ord } : {}); });
       g += `<g pointer-events="none">${o}</g>`;
     }
@@ -289,8 +288,8 @@
       if (a.k === 'turn') { const c = a.id ? near(L, V, a.id) : M(a.u), r = Math.max(34, L.s * (a.r || 0.85)); g += grp('arr' + i, A.arcArrow(c[0], c[1], r, a.a0, a.a1, { w: 6, head: 18 }), { now: true, seq: a.seq }); }
       else { const p0 = M(a.from), p1 = M(a.to); g += grp('arr' + i, A.arrow(p0[0], p0[1], p1[0], p1[1], { w: 6, head: 18, bend: a.bend == null ? 40 : a.bend, c: a.c || C.bl }), { now: true, seq: a.seq }); }
     });
-    (V.chips || []).forEach((c, i) => { const q = ptOf(L, V, c); g += grp('chip' + i, A.moveChip(clamp(q[0], 48, W - 48), clamp(q[1], 22, H - 22), c.mv), { pop: true, seq: c.seq }); });
-    (V.labels || []).forEach((c, i) => { const q = ptOf(L, V, c); g += grp('lab' + i, TX(q[0], q[1], c.t, { sz: c.sz || 18, c: c.c || C.mut, w: c.w || 800, halo: '#fff' }), { seq: c.seq }); });
+    (V.chips || []).forEach((c, i) => { const q = ptOf(L, V, c); g += grp('chip' + i, A.moveChip(clamp(q[0], 48, W - 48), clamp(q[1], 24, H - 24), c.mv, W > 620 ? { sz: 27, h: 44 } : {}), { pop: true, seq: c.seq }); });
+    (V.labels || []).forEach((c, i) => { const q = ptOf(L, V, c); g += grp('lab' + i, TX(q[0], q[1], c.t, { sz: c.sz || (W > 620 ? 23 : 18), c: c.c || C.mut, w: c.w || 800, halo: '#fff' }), { seq: c.seq }); });
     (V.nums || []).forEach((n, i) => { const q = ptOf(L, V, n); g += grp('num' + i, A.numDot(q[0], q[1], String(n.n), n.c || C.bl, n.r || 19), { pop: true, seq: n.seq != null ? n.seq : i }); });
     (V.crosses || []).forEach((c, i) => { const q = ptOf(L, V, c); g += grp('x' + i, A.cross(q[0], q[1], 17), { pop: true, seq: c.seq }); });
     (V.ticks || []).forEach((id, i) => { const q = near(L, V, id, 0, 0); g += grp('tk-' + id, A.tick(q[0], q[1], Math.min(22, Math.max(15, L.s * 0.17))), { pop: true, seq: (V.tickSeq || {})[id] != null ? V.tickSeq[id] : i }); });
@@ -311,8 +310,8 @@
       const mw = (R2 + b) * k, ox = X + 98 - mw / 2, oy = top + 16 + (hh - 52 - b * k) / 2, Mm = p => [ox + p[0] * k, oy + p[1] * k];
       const sl = HULL.map(Mm);
       if (!ok) { const pp = HULL2.map(Mm); s += A.gapSlot(sl) + `<path d="${PTH(pp)}" fill="${TC.teal.f}" fill-opacity=".9"/><path d="${PTH(pp)}" fill="none" ${A.SK(1, 4)}/>`; s += A.cross(X + 176, top + 18, 15); }
-      else { s += A.piece(sl, 'teal', { shine: false, sh: 5, w: 4 }) + A.tick(X + 176, top + 18, 15); }
-      s += TX(X + 98, top + hh - 18, lab, { sz: 19, c: ok ? C.gnd : C.ord, w: 800 });
+      else { s += A.piece(sl, 'teal', { w: 4 }) + A.tick(X + 176, top + 18, 15); }
+      s += TX(X + 98, top + hh - 18, lab, { sz: W > 620 ? 26 : 19, c: ok ? C.gnd : C.ord, w: 800 });
       return s;
     };
     o += one(x0 + 18, 'turn: no', false) + one(x0 + 226, 'flip: yes', true);
@@ -457,7 +456,7 @@
     return { kind: 'count', steps: st, eq: on => `How many pieces?${TK.EQ.a('2', on)}`, tr: { mode: 'build', pick: { k: 'n', label: 'Pieces', ans: '2', choices: ['1', '2', '3'] }, ask: 'How many pieces?' } };
   }
   function planTurnSq() {
-    const sc = 'turnsq', V = { sc }, st = [], s0 = startPose(sc, 'u'), turned = mv(s0, 0, 0, 180), to = slotPose(sc, 'u');
+    const sc = 'turnsq', V = { sc }, st = [], s0 = startPose(sc, 'u'), turned = mv(s0, 0.3, 0.3, 180), to = slotPose(sc, 'u');
     st.push({ say: `One triangle is in. The space has its ${Oo('square corner')} at the bottom right.`, D: cp(V, { hiSlot: 'u', labels: [{ u: [2, 2], dx: -24, dy: -24, t: '◢', c: C.ord, sz: 26 }] }) });
     st.push({ say: `Turn the ${Gg('blue')} triangle a half turn. Its square corner goes to the bottom right.`, D: cp(V, { hiSlot: 'u', pos: { u: turned }, mv: { u: ['turn'] }, arrows: [{ k: 'turn', id: 'u', r: 1.05, a0: -120, a1: 60, seq: 0 }], chips: [{ id: 'u', dx: 0, dy: -110, mv: 'turn', seq: 0 }] }) });
     st.push({ say: `Slide it in. It fits: a square. ${Aa('Turn it')}.` + TK.EQ.end('A turn moves the square corner round.', 'I turn it. Now it fits.'),
@@ -466,7 +465,7 @@
   }
   function planHouse() {
     const sc = 'house', V = { sc }, st = [], q1 = slotPose(sc, 'q'), t0 = startPose(sc, 't'), tUp = mv(t0, 0, 0, -180), t1 = slotPose(sc, 't');
-    st.push({ say: `${Gg('Slide')} the square into the bottom space.`, D: cp(V, { pos: { q: q1 }, mv: { q: ['slide'] }, ticks: ['q'], arrows: [{ k: 'slide', from: cOf(sc, 'q', 'start'), to: cOf(sc, 'q'), bend: 30, seq: 0 }], chips: [{ id: 'q', dx: 0, dy: 0, mv: 'slide', seq: 0, under: true }] }), first: true });
+    st.push({ say: `${Gg('Slide')} the square into the bottom space.`, D: cp(V, { pos: { q: q1 }, mv: { q: ['slide'] }, ticks: ['q'], arrows: [{ k: 'slide', from: cOf(sc, 'q', 'start'), to: cOf(sc, 'q'), bend: 30, seq: 0 }], chips: [{ id: 'q', dx: 0, dy: 48, mv: 'slide', seq: 0, under: true }] }), first: true });
     // the first step shows the square in already: start Show me from the pieces where they start
     st[0].D0 = cp(V);
     st.push({ say: `${Oo('Turn')} the triangle until it points up.`, D: cp(V, { pos: { q: q1, t: tUp }, mv: { t: ['turn'] }, ticks: ['q'], arrows: [{ k: 'turn', id: 't', r: 0.85, a0: 70, a1: -60, seq: 0 }], chips: [{ id: 't', dx: 10, dy: -96, mv: 'turn', seq: 0 }] }) });
@@ -725,7 +724,14 @@
       if (s.dm) {
         const H = roomWH(ctx, 0); ctx._dmH = H;
         const svg = svgOf(s.dm, H);
-        if (ctx._dmSvg !== svg || !ctx.svg()) { ctx.v.box.innerHTML = svg; ctx._dmSvg = svg; }
+        // longer words make the panel change height, and the kit draws again: the same step starts its motion again in the new size
+        const key = JSON.stringify(s.dm), now = performance.now(), late = ctx._dmKey === key && ctx.hop && now - ctx._dmAt < 700;
+        if (ctx._dmKey !== key) { ctx._dmKey = key; ctx._dmAt = now; }
+        if (ctx._dmSvg !== svg || !ctx.svg()) {
+          ctx.v.box.innerHTML = svg; ctx._dmSvg = svg;
+          const st = late && ctx.stp, step = st && st.list && st.list[st.i - 1];
+          if (step && step.anim) { try { ctx.hop.stop(); } catch (e) { /* */ } ctx.hop = step.anim(ctx) || null; }
+        }
         ctx.minFs = minFsOf(); size(ctx, W, H); return;
       }
       ctx._dmSvg = null;
@@ -746,7 +752,7 @@
       ctx.v.box.addEventListener('pointerdown', e => { try { if (ctx.svg()) ctx._p0 = svgPt(ctx.svg(), e); } catch (er) { ctx._p0 = null; } });
       W1.gestures(ctx, {
         grab: el => { const g = el && el.closest && el.closest('[data-pc].tg-drag'); if (!g || ctx.s.dm || ctx.mode === 'show' || ctx.s.tr.done || ctx.s.all) return null; return { id: g.dataset.pc, p0: ctx._p0, el: g }; },
-        lift: (ref, on) => { if (ref.el && ref.el.isConnected) { ref.el.style.filter = on ? 'drop-shadow(0 8px 6px rgba(58,42,26,.28))' : ''; if (on && ref.el.parentNode) ref.el.parentNode.appendChild(ref.el); } },
+        lift: (ref, on) => { if (ref.el && ref.el.isConnected) { if (on && ref.el.parentNode) ref.el.parentNode.appendChild(ref.el); } },
         over: (ref, p) => { if (!ref.p0 || !ref.el || !ref.el.isConnected) return { text: '' }; ref.el.style.transform = `translate(${f2(p[0] - ref.p0[0])}px, ${f2(p[1] - ref.p0[1])}px)`; return { text: '' }; },
         drop: (ref, p) => {
           if (ref.el) ref.el.style.transform = '';

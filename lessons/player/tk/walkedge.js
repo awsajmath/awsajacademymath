@@ -84,35 +84,72 @@
     return { P, E, sx, sy, ox, oy, x0, y0 };
   }
 
+  /* ---------------- the problem's own sides: a grid's size is often the paper, not the shape ("12 cm by 5 cm" on 14 by 7) */
+  function wordSides(t) {
+    t = String(t || '').replace(/\s+/g, ' '); const um = t.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/), units = um ? um[1] : ''; let m, S = null;
+    if ((m = t.match(/(\d+(?:\.\d+)?(?:\s*\+\s*\d+(?:\.\d+)?){2,11})\s*=/))) S = m[1].split('+').map(Number);
+    else if (/perimeter/i.test(t) && !/perimeter (?:of a rectangle )?(?:is|of) \d/i.test(t)) {
+      if ((m = t.match(/(\d+(?:\.\d+)?) ?(?:cm|mm|km|m) by (\d+(?:\.\d+)?) ?(?:cm|mm|km|m)\b/))) S = [+m[1], +m[2], +m[1], +m[2]];
+      else if ((m = t.match(/(\d+) ?(cm|m) ?\1 ?\2 ?(\d+) ?\2 ?\3 ?\2(?! ?\d)/))) S = [+m[1], +m[3], +m[1], +m[3]];
+    }
+    return S && { sides: S, units };
+  }
+  // a side of a right-angle shape that the words do not give: the sides across (or down) one way add up to the other way
+  function missing(s, P) {
+    const t = String(P && P.text || '').replace(/“[^”]*”/g, ' ').replace(/\s+/g, ' '); if (s.kind !== 'rl' || s.unk >= 0 || !/perimeter/i.test(t)) return [];
+    // the lengths in the words go round the shape in the same order ("?" for the missing one)
+    const g = (t.match(/\d+(?:\.\d+)? ?(?:cm|mm|km|m|inches|feet)(?![a-z])|\?/g) || []).map(x => x === '?' ? '?' : parseFloat(x)), k = s.sides.length - g.filter(x => x !== '?').length; if (k < 1 || k > 2) return [];
+    const got = [], pick = (i, j, out) => { if (i === s.sides.length) { if (j === g.length && out.length === k) got.push(out); return; } if (g[j] === s.sides[i]) pick(i + 1, j + 1, out); if (g[j] === '?') pick(i + 1, j + 1, out.concat(i)); else if (out.length < k) pick(i + 1, j, out.concat(i)); };
+    pick(0, 0, []); const q = g.includes('?') ? got.filter(o => o.length === k) : got; if (q.length !== 1) return []; const miss = q[0];
+    const n = s.sides.length, dir = s.pts.map((p, i) => { const b = s.pts[(i + 1) % n]; return Math.abs(b[0] - p[0]) > 1e-9 ? ['x', Math.sign(b[0] - p[0])] : ['y', Math.sign(b[1] - p[1])]; });
+    const out = miss.map(i => { const [ax, sg] = dir[i], L = s.sides.map((_, k) => k).filter(k => k !== i && dir[k][0] === ax), plus = L.filter(k => dir[k][1] !== sg), minus = L.filter(k => dir[k][1] === sg); return L.some(k => miss.includes(k)) || !plus.length ? null : { i, t: `${plus.map(k => fmt(s.sides[k])).join(' + ')}${minus.map(k => ` − ${fmt(s.sides[k])}`).join('')} = ${fmt(s.sides[i])}` }; });
+    return out.every(Boolean) ? out : [];
+  }
+
   /* ---------------- Show me */
-  function plan(s) {
+  function plan(s, P) {
+    // the words' own sides; a drawing task ("Draw a square ...") or another problem's sides: no plan
+    const SM = window.AwsajSM, I = SM && P && P.text ? SM.info(P) : null, w = I ? wordSides(P.text) : null;
+    if (SM && P && P.text === '') return null;
+    if (I) {
+      const um = (P.text.match(/\d ?(cm|mm|km|m|inches|feet|yards|miles)\b/) || [])[1], same = !w || (w.sides.length === s.sides.length && w.sides.slice().sort().join() === s.sides.slice().sort().join());
+      if (!same) s = parse({ sides: w.sides, units: w.units }); else if (um && (!s.u || s.u === 'units')) s.u = um;
+      if (!/perimeter|\d \+ \d+ \+ /.test(I.low) || /^\W*draw\b/.test(I.low)) return null;
+      const v = s.unk >= 0 ? s.sides[s.unk] : total(s); if ((I.exact || (I.how.length && !w)) && !SM.agrees(I, v)) return null;
+    }
+    const own = { sides: s.sides, u: s.u, pts: s.pts, kind: s.kind, unk: s.unk }, mis = I ? missing(s, P) : [], mi = mis.map(x => x.i);
+    const p = plan0(s, mis); if (p) { const f = p.steps[0].run; p.steps[0].run = X => { Object.assign(X, own); X.miss = mi; f(X); }; if (mi.length) p.steps.slice(1).forEach(st => { const g = st.run; st.run = X => { X.miss = []; g(X); }; }); }
+    return p;
+  }
+  function plan0(s, mis) {
     const S = s.sides, n = S.length, T = total(s), u = U(s);
     if (s.unk >= 0) {
       const v = S[s.unk], opp = s.kind === 'rect' ? (s.unk + 2) % 4 : -1, known = S.map((x, i) => i).filter(i => i !== s.unk && i !== opp);
       const rest = T - known.reduce((a, i) => a + S[i], 0);
       const steps = [{ say: `All the way round is ${B(fmt(T) + u)}.`, run: X => { X.walked = []; X.lit = 'all'; } },
         { say: `Take away the sides we know: ${fmt(T)} − ${known.map(i => fmt(S[i])).join(' − ')} = ${B(fmt(rest))}.`, run: X => { X.lit = null; X.walked = known.slice(); } }];
-      if (opp >= 0) steps.push({ say: `The 2 sides left share ${fmt(rest)}${u}. Each is ${A(fmt(v) + u)}.` + TK.EQ.end(`Opposite sides of a rectangle are equal, so ${fmt(rest)} is split into 2 equal parts: ${fmt(rest)} ÷ 2 = ${fmt(v)}.`, `Take away the ${known.length} sides we know. / Share the rest.`),
+      if (opp >= 0) steps.push({ say: `The 2 sides left share ${fmt(rest)}${u}. Each is ${A(fmt(v) + u)}.` + TK.EQ.end(`Opposite sides are equal: ${fmt(rest)} ÷ 2 = ${fmt(v)}.`, `Take away the ${known.length} sides we know. Share the rest.`),
         run: X => { X.walked = S.map((_, i) => i); X.fin = true; X.seen = {}; } });
-      else steps.push({ say: `The missing side is ${A(fmt(v) + u)}.` + TK.EQ.end(`The sides add up to ${fmt(T)}, so the missing side is what is left.`, `Take away the sides we know. / What is left is the missing side.`),
+      else steps.push({ say: `The missing side is ${A(fmt(v) + u)}.` + TK.EQ.end(`The sides add up to ${fmt(T)}, so the missing side is what is left.`, `Take away the sides we know. What is left is the missing side.`),
         run: X => { X.walked = S.map((_, i) => i); X.fin = true; } });
-      const eq = opp >= 0 ? d => `<span class="eq-op">${fmt(T)} − ${known.map(i => fmt(S[i])).join(' − ')} = ${fmt(rest)}, &nbsp;${fmt(rest)} ÷ 2 =</span>${TK.EQ.a(fmt(v), d)}<span class="eq-op">${esc(s.u)}</span>`
+      const eq = opp >= 0 ? d => `<span class="eq-op">Missing side =</span>${TK.EQ.a(fmt(v), d)}<span class="eq-op">${esc(s.u)}</span>`
         : d => `<span class="eq-op">${fmt(T)} − ${known.map(i => fmt(S[i])).join(' − ')} =</span>${TK.EQ.a(fmt(v), d)}<span class="eq-op">${esc(s.u)}</span>`;
       return { eq, steps, hint: 'Tap each side you know. What is left?', hidden: true };
     }
     // 2 to 5 steps: the walk in up to 4 steps (1 side a step for up to 4 sides, else 2 or 3 sides a step), then the answer
     const per = Math.ceil(n / 4), steps = [];
+    if (mis.length) steps.push({ say: `First find the missing side${mis.length > 1 ? 's' : ''}: ${mis.map(x => x.t.replace(/= (.*)$/, (_, v) => `= <span class="dm-g">${v}${esc(u)}</span>`)).join(' and ')}.`, run: X => { X.walked = []; X.lit = null; } });
     for (let i = 0; i < n; i += per) {
       const ids = S.map((_, k) => k).slice(i, i + per), upto = i + ids.length, so = S.slice(0, upto).reduce((x, y) => x + y, 0);
       const these = ids.map(k => B(fmt(S[k]) + u)).join(' and ');
       const say = i === 0 ? `Start at the green dot. Walk ${these}.` + (ids.length > 1 ? ` So far ${S.slice(0, upto).map(fmt).join(' + ')} = ${B(fmt(so) + u)}.` : '')
         : `Walk on: ${these}. So far ${S.slice(0, upto).map(fmt).join(' + ')} = ${B(fmt(so) + u)}.`;
-      steps.push({ say, run: X => { X.walked = S.slice(0, upto).map((_, k) => k); X.fin = false; } });
+      steps.push({ say, run: X => { X.walked = S.slice(0, upto).map((_, k) => k); X.fin = false; }, mo: (q, svg) => { q.draw(ids.map(k => svg.querySelector(`[data-wk="${k}"]`)).filter(Boolean), { gap: 700 }); } });
     }
     const why = s.kind === 'rect' ? `Opposite sides are equal: 2 × ${fmt(S[0])} + 2 × ${fmt(S[1])} = ${fmt(T)}.` : 'We add every side once, all the way around.';
-    steps.push({ say: `Back at the start. The perimeter is ${A(fmt(T) + u)}.` + TK.EQ.end(why, `Walk all the way around. / The perimeter is ${B(fmt(T))}${esc(u)}.`),
+    steps.push({ say: `Back at the start. The perimeter is ${A(fmt(T) + u)}.` + TK.EQ.end(why, `Walk all the way around. The perimeter is ${B(fmt(T))}${esc(u)}.`),
       run: X => { X.walked = S.map((_, k) => k); X.fin = true; } });
-    return { eq: d => `<span class="eq-op">${S.map(fmt).join(' + ')} =</span>${TK.EQ.a(fmt(T), d)}<span class="eq-op">${esc(s.u)}</span>`, steps, hint: 'Start at the green dot. Tap each side once.', hidden: true };
+    return { eq: d => `<span class="eq-op">${mis.length ? 'Perimeter' : S.map(fmt).join(' + ')} =</span>${TK.EQ.a(fmt(T), d)}<span class="eq-op">${esc(s.u)}</span>`, steps, hint: 'Start at the green dot. Tap each side once.', hidden: true };
   }
 
   /* ---------------- the tool */
@@ -122,8 +159,7 @@
     // the problem's own sum wins when it lists the sides ("8 + 5 + 8 + 5 ="; some set-ups carry another problem's sides)
     init(cfg) {
       let c = cfg || {};
-      try { if (c.unknown == null) { const t = TK.textOf(TK.probEl()), m = String(t || '').match(/(\d+(?:\.\d+)?(?:\s*\+\s*\d+(?:\.\d+)?){2,11})\s*=/);
-        if (m) { const S = m[1].split('+').map(Number); if (S.length >= 3 && (S.length !== (c.sides || []).length || S.some((x, i) => x !== +c.sides[i]))) { const um = String(t).match(/\b(cm|mm|km|m|inches|feet|yards|miles|units)\b/); c = Object.assign({}, c, { sides: S, units: um ? um[1] : '' }); } } } } catch (e) { /* the set-up as written */ }
+      try { if (c.unknown == null) { const w = wordSides(TK.textOf(TK.probEl())), S = w && w.sides; if (S && S.length >= 3 && (S.length !== (c.sides || []).length || S.slice().sort().join() !== c.sides.slice().map(Number).sort().join())) c = Object.assign({}, c, w); } } catch (e) { /* the set-up as written */ }
       return parse(c);
     },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; ctx.s.walked = ctx.s.walked || []; ctx.s.seen = ctx.s.seen || {}; },
@@ -141,7 +177,7 @@
     },
     shows(ctx) { const s = ctx.s; return s.sides.map((v, i) => i === s.unk && !s.fin && !s.all ? '?' : fmt(v)); },
     steps(ctx) { const p = def.demo(ctx); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
-    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    demo(ctx, P) { const s0 = JSON.parse(ctx.start || 'null'); const p = s0 ? plan(s0, P) : null, SM = window.AwsajSM; if (!p || !SM) return p; const d = SM.demo(ctx, Object.assign(p, { kind: s0.unk >= 0 ? 'side' : 'walk' })); return d && Object.assign(d, { hidden: true }); },
     answer(ctx, on) { ctx.s.all = !!on; },
     draw(ctx) {
       const s = ctx.s, G = geo(s), n = s.sides.length, done = s.fin || s.all, walked = done ? s.sides.map((_, i) => i) : s.walked, u = s.u;
@@ -154,19 +190,19 @@
       }
       G.E.forEach((e, i) => {
         const on = walked.includes(i), k = walked.indexOf(i);
-        if (on && !done) g += `<line x1="${e.a[0]}" y1="${e.a[1]}" x2="${e.b[0]}" y2="${e.b[1]}" stroke="${OR}" stroke-width="11" stroke-linecap="round" pointer-events="none"/>`;
+        if (on && !done) g += `<line x1="${e.a[0]}" y1="${e.a[1]}" x2="${e.b[0]}" y2="${e.b[1]}" data-wk="${k}" stroke="${OR}" stroke-width="11" stroke-linecap="round" pointer-events="none"/>`;
         // the side's number (the walk order), just inside the edge
         if (on && !done && k >= 0) { const bx = e.mx - e.nx * 26, by = e.my - e.ny * 26; g += `<g pointer-events="none"><circle cx="${bx}" cy="${by}" r="15" fill="${OR}"/><text x="${bx}" y="${by + 6}" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">${k + 1}</text></g>`; }
         // the length, just outside the edge ("?" for the missing side, and a rectangle's far sides in Try it until tapped)
-        const hid = (i === s.unk && !done) || (ctx.mode === 'try' && s.kind === 'rect' && s.unk < 0 && i >= 2 && !s.seen[i] && !on && !done);
+        const hid = (s.unk >= 0 && !done && (i === s.unk || (s.kind === 'rect' && i === (s.unk + 2) % 4))) || (ctx.mode === 'try' && s.kind === 'rect' && s.unk < 0 && i >= 2 && !s.seen[i] && !on && !done);
         const t = hid ? '?' + (u ? ' ' + u : '') : fmt(s.sides[i]) + (u ? ' ' + u : ''), lx = e.mx + e.nx * 30, ly = e.my + e.ny * 30 + 9;
         const anc = Math.abs(e.nx) > 0.7 ? (e.nx > 0 ? 'start' : 'end') : 'middle';
-        g += `<text x="${Math.abs(e.nx) > 0.7 ? e.mx + e.nx * 16 : lx}" y="${ly}" text-anchor="${anc}" font-size="26" font-weight="800" fill="${done ? BLUE : hid ? GREY : on ? ORT : INK}" pointer-events="none">${esc(t)}</text>`;
+        g += `<text x="${Math.abs(e.nx) > 0.7 ? e.mx + e.nx * 16 : lx}" y="${ly}" text-anchor="${anc}" font-size="26" font-weight="800" fill="${done ? BLUE : hid ? GREY : s.miss && s.miss.includes(i) ? GREEN : on ? ORT : INK}" pointer-events="none">${esc(t)}</text>`;
         // the tap target: a thick invisible line along the side
         g += `<line data-sd="${i}" x1="${e.a[0]}" y1="${e.a[1]}" x2="${e.b[0]}" y2="${e.b[1]}" stroke="transparent" stroke-width="40" stroke-linecap="round"/>`;
       });
       // start dot, and the walker at the end of the last side walked
-      const st = G.P[0]; g += `<circle cx="${st[0]}" cy="${st[1]}" r="12" fill="${GREEN}" pointer-events="none"/><text x="${st[0] - 14}" y="${st[1] - 18}" text-anchor="end" font-size="17" font-weight="700" fill="${GREEN}" pointer-events="none">start</text>`;
+      const st = G.P[0]; g += `<circle cx="${st[0]}" cy="${st[1]}" r="12" fill="${GREEN}" pointer-events="none"/><text x="${st[0] - 14}" y="${st[1] - 18}" text-anchor="end" font-size="21" font-weight="700" fill="${GREEN}" pointer-events="none">start</text>`;
       if (!done && walked.length && ctx.mode !== 'try') { const e = G.E[walked[walked.length - 1]]; g += `<circle cx="${e.b[0]}" cy="${e.b[1]}" r="13" fill="${OR}" stroke="#fff" stroke-width="3" pointer-events="none"/>`; }
       if (done && s.unk < 0 && !s.area) {
         // the total in the middle: the area centre of the shape, moved to the middle of the widest band of the shape there
@@ -174,7 +210,7 @@
         const xs = []; G.P.forEach((a, i) => { const b = G.P[(i + 1) % n]; if ((a[1] - cy) * (b[1] - cy) < 0) xs.push(a[0] + (cy - a[1]) * (b[0] - a[0]) / (b[1] - a[1])); }); xs.sort((p, q) => p - q);
         let best = null; for (let k = 0; k + 1 < xs.length; k += 2) if (!best || xs[k + 1] - xs[k] > best[1] - best[0]) best = [xs[k], xs[k + 1]]; if (best) cx = (best[0] + best[1]) / 2;
         g += `<text x="${cx}" y="${cy + 12}" text-anchor="middle" font-size="34" font-weight="800" fill="${BLUE}" pointer-events="none">${fmt(total(s))}${u ? ' ' + esc(u) : ''}</text>`; }
-      if (s.kind === 'poly') g += `<text x="${W - 12}" y="${H - 10}" text-anchor="end" font-size="15" fill="${GREY}" pointer-events="none">not to scale</text>`;
+      if (s.kind === 'poly' || Math.max(G.sx / G.sy, G.sy / G.sx) > 1.3) g += `<text x="${W - 12}" y="${H - 8}" text-anchor="end" font-size="19" fill="${GREY}" pointer-events="none">not to scale</text>`;
       // Try it: the sum so far, on the picture
       if (ctx.mode === 'try' && s.walked.length && !done) g += `<text x="${W / 2}" y="${H - 10}" text-anchor="middle" font-size="24" font-weight="800" fill="${INK}" pointer-events="none">${s.walked.map(i => fmt(s.sides[i])).join(' + ')} = ${fmt(s.walked.reduce((a, i) => a + s.sides[i], 0))}${s.walked.length === n ? (u ? ' ' + esc(u) : '') : ' …'}</text>`;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Walk the edge">${g}</svg>`;

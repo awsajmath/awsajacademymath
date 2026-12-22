@@ -6,7 +6,7 @@
    tap a left number = pick its row (tap again to let go); drag a left number across to its ? (the × arrow) = show it.
    Under the picture: Rows − / + and, for the picked row, its number − / + (hold to go faster; a changed number hides its
    answer again). Behind the gear: Units (the pairs of tools2.js), Times − / + (your own factor), Hide every answer.
-   Show steps: the factor (when it is the "?"), then each row times the factor. */
+   Show me: the problem worked in steps (see planOf). Show steps: the factor (when it is the "?"), then each row times the factor. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -22,7 +22,475 @@
   const out = (s, i) => Math.round(num(s.rows[i]) * s.f * 1000) / 1000;
   const one = w => String(w).replace(/s$/, '');
   const ROWS = 8;
+  /* ---------------- Show me (Tim, 22 Dec: works through the problem's own measures, step by step, animated)
+     conv   1 or more conversions: a block for each big unit, traded for its small units and counted (or a long bar cut into
+            big units). More than 10 blocks: a 2-row table with the × or ÷ arrow
+     fact   1 big unit = ? small units: one bar cut into equal parts, counted
+     bars   compare, order, "which is the same", claims: every measure in the same unit, then bars drawn to scale
+     tf     true or false for some equations: work out the left side, then look at the right side
+     join   add or take away measures: change to one unit first, then one bar
+     tab    a rate, a recipe, a ratio: a table; the same × or ÷ on both sides
+     No plan when the words ask for something else (which unit, read a ruler) or the result is not the problem's answer. */
+  const SM = window.AwsajSM;
+  const mk = (id, fam, v, sg, pl, ab) => ({ id, fam, v, sg, pl, ab });
+  const UL = [mk('mm', 'L', 1, 'millimeter', 0, 'mm'), mk('cm', 'L', 10, 'centimeter', 0, 'cm'), mk('m', 'L', 1000, 'meter', 0, 'm'), mk('km', 'L', 1e6, 'kilometer', 0, 'km'),
+    mk('g', 'M', 1, 'gram', 0, 'g'), mk('kg', 'M', 1000, 'kilogram', 0, 'kg'), mk('t', 'M', 1e6, 'metric ton', 0, 't'), mk('ml', 'V', 1, 'milliliter', 0, 'mL'), mk('l', 'V', 1000, 'liter', 0, 'L'),
+    mk('s', 'T', 1, 'second'), mk('min', 'T', 60, 'minute'), mk('h', 'T', 3600, 'hour'), mk('d', 'T', 86400, 'day'), mk('wk', 'T', 604800, 'week'), mk('mo', 'Y', 1, 'month'), mk('yr', 'Y', 12, 'year'),
+    mk('in', 'CL', 1, 'inch', 'inches', 'in.'), mk('ft', 'CL', 12, 'foot', 'feet', 'ft'), mk('yd', 'CL', 36, 'yard', 0, 'yd'), mk('mi', 'CL', 63360, 'mile', 0, 'mi'),
+    mk('oz', 'CW', 1, 'ounce', 0, 'oz'), mk('lb', 'CW', 16, 'pound', 0, 'lb'), mk('ton', 'CW', 32000, 'ton'),
+    mk('c', 'CV', 1, 'cup'), mk('pt', 'CV', 2, 'pint'), mk('qt', 'CV', 4, 'quart'), mk('gal', 'CV', 16, 'gallon'), mk('dh', 'Q', 1, 'dirham', 0, 'dh'), mk('qr', 'Q', 100, 'riyal', 0, 'QR')];
+  const WU = {}; UL.forEach(u => { u.pl = u.pl || u.sg + 's'; [u.sg, u.pl, u.ab ? u.ab.toLowerCase().replace('.', '') : u.sg].forEach(w => { WU[w] = u; }); }); delete WU['in']; WU['tonne'] = WU['tonnes'] = WU.t;
+  const UR = '(?:' + Object.keys(WU).sort((a, b) => b.length - a.length).join('|') + ')(?![a-z])', NR = '\\d[\\d,]*(?:\\.\\d+)?', MR = `${NR} ${UR}(?:(?: and | )${NR} ${UR})?`;
+  const R3 = x => Math.round(x * 1000) / 1000, F = x => W3.nice(R3(x)), nOf = t => +String(t).replace(/,/g, '');
+  // the measures in some words: { n, u } or 2 parts ("7 km 350 m"); v: the size in the family's smallest unit
+  function msIn(t, split) {
+    const out = [], re = new RegExp(`(?<![\\d.,])()(${NR}) (${UR})(?:( and | )(${NR}) (${UR}))?`, 'g'); let m;
+    while ((m = re.exec(t))) {
+      if (m[2].replace(/\D/g, '').length > 7) continue;
+      const a = { n: nOf(m[2]), u: WU[m[3]] }, b = m[5] ? { n: nOf(m[5]), u: WU[m[6]] } : null, i = m.index + m[1].length;
+      const two = b && b.u.fam === a.u.fam && b.u.v < a.u.v && b.n < a.u.v / b.u.v && Number.isInteger(a.n) && !split;
+      if (two) out.push({ p: [a, b], v: a.n * a.u.v + b.n * b.u.v, fam: a.u.fam, i }); else { out.push({ p: [a], v: a.n * a.u.v, fam: a.u.fam, i }); if (b) re.lastIndex = m.index + m[0].length - m[5].length - m[6].length - 2; }
+    }
+    return out;
+  }
+  // words of a measure, in the words the problem uses (cm or centimeters)
+  const namer = I => u => { if (!u.ab) return 0; const w = new RegExp(`(^|[^a-z])(${u.sg}|${u.pl})(?![a-z])`).test(I.low), a = new RegExp(`(^|[^a-z])${u.ab.toLowerCase().replace('.', '\\.')}(?![a-z])`).test(I.low); return a || !w && (/^(L|M|V|Q)$/.test(u.fam)); };
+  const wd = (n, u, ab) => u.id === 'qr' ? `QR ${F(n)}` : `${F(n)} ${ab ? u.ab : n === 1 ? u.sg : u.pl}`;
+  const list = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
+  const upto = (q, n) => { const L = []; for (let i = 1; i <= n; i++) L.push(F(q * i)); return L.length > 6 ? `${L.slice(0, 3).join(', ')} ... ${L[L.length - 1]}` : L.join(', '); };
+
+  // how many small units in 1 big unit: a fact in the words first (1 inch ≈ 2.5 cm), then the units, then the set-up
+  function factOf(A, B, I, s) {
+    if (A.fam === B.fam) return A.v > B.v ? { big: A, sm: B, p: 1, q: A.v / B.v } : A.v < B.v ? { big: B, sm: A, p: 1, q: B.v / A.v } : null;
+    const m = [...I.low.matchAll(new RegExp(`(${NR}) (${UR}) ?(?:≈|=|is about) ?(${NR}) (${UR})`, 'g'))].map(x => ({ p: nOf(x[1]), a: WU[x[2]], q: nOf(x[3]), b: WU[x[4]] })).find(x => (x.a === A && x.b === B) || (x.a === B && x.b === A));
+    const ids = [A.id, B.id].sort().join(), K = { 'cm,in': ['in', 'cm', 1, 2.5], 'kg,lb': ['kg', 'lb', 1, 2.2], 'km,mi': ['mi', 'km', 5, 8] }[ids]; if (!K) return null;
+    const g = x => UL.find(u => u.id === x), f = { big: g(K[0]), sm: g(K[1]), p: K[2], q: K[3], ab: 1 };
+    if (m && m.a === f.big && !I.claim && !/true or false/.test(I.low)) { f.p = m.p; f.q = m.q; } else if (ids === 'km,mi' && s.f === 1.6 && /1\.6/.test(I.low)) { f.p = 1; f.q = 1.6; }
+    return f;
+  }
+  // one conversion as pictures. from: [{n,u}, {n,u}?], to: [u, u?]. Gives { n big, tot small, txt answer, pics }
+  function conv(from, to, I, s) {
+    const nm = namer(I), W = (n, u) => wd(n, u, nm(u)), A = from[0].u, B = to[0], up = A.v > B.v && A.fam === B.fam || A.fam !== B.fam && /^(in|kg|mi)$/.test(A.id), f = factOf(A, B, I, s); if (!f) return null;
+    if (from[1] && !up || to[1] && up) return null;
+    const eq = f.ab ? 'is about' : '=', e2 = f.ab ? '≈' : '=';
+    let n, tot, rem = 0;
+    if (up) { n = from[0].n; if (from[1]) { rem = from[1].n * from[1].u.v / B.v; } tot = R3(n / f.p * f.q + rem); }
+    else { tot = from[0].n; n = tot / f.q * f.p; if (to[1]) { if (to[1] !== f.sm) return null; n = Math.floor(n + 1e-9); rem = R3(tot - n * f.q); } n = R3(n); }
+    const k = n / f.p, ans = up ? W(tot, B) : to[1] ? `${W(n, to[0])} and ${W(rem, to[1])}` : W(n, B), sL = from.map(x => W(x.n, x.u)), src = sL[1] && (from[0].u.id === 'qr' || I.low.includes(SM.lower(sL.join(' and ')))) ? sL.join(' and ') : sL.join(' ');
+    return { up, f, n, tot, rem, k, src, ans, e2, eq, vals: up ? [tot] : to[1] ? [n, rem] : [n], W, two: !!to[1], small: up ? B : A, sum: up ? `${src} ${e2} ${ans}` : `${src} ${e2} ${ans}` };
+  }
+  const { y, o, g, a } = SM, UN = c => `${c.W(c.f.p, c.f.big)} ${c.eq} ${c.W(c.f.q, c.f.sm)}`;
+  const blkable = c => c.k > 0 && Math.ceil(c.k - 1e-9) + (c.rem ? 1 : 0) <= 10 && c.k >= 0.05;
+  const pic = (c, st, x) => blkable(c) ? Object.assign({ t: 'blk', k: c.k, p: c.f.p, q: c.f.q, rem: c.rem, up: c.up, big: c.f.big, sm: c.f.sm, bw: c.W(c.f.p, c.f.big), sw: c.W(c.f.q, c.f.sm), rw: c.rem ? c.W(c.rem, c.f.sm) : '', cap: c.src, st, tot: c.tot, n: c.n, frac: c.k % 1 ? [c.W(R3((c.k % 1) * c.f.p), c.f.big), c.W(R3((c.k % 1) * c.f.q), c.f.sm)] : null }, x)
+    : Object.assign({ t: 'tab', h: [cap(c.W(2, c.f.big).replace(/^(QR )?2 ?/, '$1')), cap(c.W(2, c.f.sm).replace(/^(QR )?2 ?/, '$1'))], rows: [[F(c.f.p), F(c.f.q)], c.up ? [F(c.n), st < 3 ? '?' : F(c.tot)] : [st < 3 ? '?' : F(c.n), F(c.tot)]].slice(0, st < 1 ? 1 : 2),
+      ar: st < 2 || c.f.p !== 1 ? null : { x: (c.up ? '× ' : '÷ ') + F(c.f.q), back: !c.up }, side: c.f.p === 1 ? null : { a: 0, b: 1, l: st > 1 && (c.up || st > 2) ? `× ${F(c.k)}` : '', r: st > 1 && (!c.up || st > 2) ? `× ${F(c.k)}` : '' }, hot: [1, c.up ? 1 : 0], st }, x);
+  const cap = t => t.replace(/^\s+|\s+$/g, '');
+  // the words of the trade: blocks counted, or the times / divide
+  function trade(c, short) {
+    const w = Math.floor(c.k + 1e-9), fr = R3(c.k - w), B = c.f.big, S = c.f.sm;
+    if (!blkable(c)) return c.f.p !== 1 ? `${F(c.f[c.up ? 'p' : 'q'])} × ${F(c.k)} = ${F(c.up ? c.n : c.tot)}. Do the same × ${F(c.k)} on the other side.` : c.up ? `Big unit to small unit: multiply. ${o(F(c.n))} × ${g(F(c.f.q))}.` : `Small unit to big unit: divide. ${g(F(c.tot))} ÷ ${o(F(c.f.q))}.`;
+    if (c.up) return w >= 1 ? `Trade each ${c.f.p === 1 ? B.sg : c.W(c.f.p, B)} for ${g(c.W(c.f.q, S))}.${w > 1 && !short ? ` Count: ${upto(c.f.q, w)}.` : ''}${fr ? ` ${c.W(R3(fr * c.f.p), B)} ${c.e2 === '=' ? 'is' : 'is about'} ${g(c.W(R3(fr * c.f.q), S))}.` : ''}` : `${c.W(c.n, B)} is a part of ${c.W(c.f.p, B)}. ${F(c.n / c.f.p)} × ${F(c.f.q)} = ${g(c.W(R3(fr * c.f.q), S))}.`;
+    return w >= 1 ? `Cut off ${g(c.W(c.f.q, S))} each time. Each piece is ${o(c.W(c.f.p, B))}. ${w > 1 ? short ? `There are ${w}.` : `Count: ${upto(c.f.p, w)}.` : 'That is 1 piece.'}${c.rem ? ` ${c.W(c.rem, S)} are left.` : fr ? ` ${c.W(R3(fr * c.f.q), S)} is ${o(c.W(R3(fr * c.f.p), B))}.` : ''}` : `${c.W(c.tot, S)} is less than ${c.W(c.f.q, S)}. ${F(c.tot)} ÷ ${F(c.f.q)} = ${F(c.n)}.`;
+  }
+  const whyOf = c => c.f.p !== 1 ? 'Both sides change in the same way.' : c.up ? 'Small units: we need more of them.' : 'Big units: we need fewer of them.';
+  const calc = c => c.f.p !== 1 ? '' : c.up ? (c.rem ? `${F(c.n)} × ${F(c.f.q)} = ${F(c.n * c.f.q)}. ${F(c.n * c.f.q)} + ${F(c.rem)} = ${a(F(c.tot))}. ` : `${F(c.n)} × ${F(c.f.q)} = ${a(F(c.tot))}. `) : c.two ? '' : `${F(c.tot)} ÷ ${F(c.f.q)} = ${a(F(c.n))}. `;
+  const steps1 = (c, tail) => [
+    { say: `${cap1(UN(c))}.`, D: c.f.p === 1 && c.f.q > 1 && c.f.q <= 1000 && Number.isInteger(c.f.q) && partsOf(c.f.q) ? cutPic(c, 2) : pic(Object.assign({}, c, { k: 1, n: c.f.p, tot: c.f.q, rem: 0, src: '', up: 1 }), 2, { cap: '' }) },
+    { say: blkable(c) ? `We have ${y(c.src)}.${c.up ? ` Draw ${c.k < 1 ? 'it' : Math.ceil(c.k) === 1 ? 'a block' : `a block for each ${c.f.p === 1 ? c.f.big.sg : c.W(c.f.p, c.f.big)}`}.` : ' Draw one long bar.'}` : `Now we have ${y(c.src)}.`, D: pic(c, 1) },
+    { say: trade(c), D: pic(c, 2) },
+    { say: calc(c) + `So ${c.src} ${c.eq} ${a(c.ans)}.` + (tail || SM.end(whyOf(c), `<b>${c.src}</b> ${c.eq} <b>${c.ans}</b>.`)), D: pic(c, 3) }];
+  const cap1 = t => t[0].toUpperCase() + t.slice(1);
+  // 1 big unit cut into equal parts: 12 inches one by one; 60 minutes in 10s; 24 hours in 2 halves; 1,000 in 100s
+  const partsOf = q => q <= 12 ? [q, 1] : q === 24 ? [2, 12] : q === 16 ? [8, 2] : q === 36 ? [3, 12] : q % 10 === 0 && q <= 120 ? [q / 10, 10] : q % 100 === 0 && q <= 1200 ? [q / 100, 100] : null;
+  const cutPic = (c, st) => { const [k, e] = partsOf(c.f.q); return { t: 'cut', k, e, top: c.W(1, c.f.big), each: c.W(e, c.f.sm), un: c.W(2, c.f.sm).replace(/^2 /, ''), st, tot: c.W(c.f.q, c.f.sm) }; };
+  function factPlan(c, down) {
+    const P = partsOf(c.f.q); if (!P || c.f.p !== 1) return null; const [k, e] = P;
+    return { kind: 'fact', eq: d => EQL(down ? c.W(c.f.q, c.f.sm) : c.W(1, c.f.big), down ? c.W(1, c.f.big) : c.W(c.f.q, c.f.sm), d), steps: [
+      { say: `This bar is ${o(c.W(1, c.f.big))} long.`.replace(' long.', /L$/.test(c.f.big.fam) ? ' long.' : '.'), D: cutPic(c, 1) },
+      { say: `${c.f.q === 24 ? 'Midnight to noon is 12 hours. Noon to midnight is 12 more' : `Cut it into ${k} equal parts. Each part is ${g(c.W(e, c.f.sm))}`}. Count: ${upto(e, k)}.`, D: cutPic(c, 2) },
+      { say: `${c.f.q === 24 ? '12 + 12 = 24. ' : e > 1 ? `${k} × ${e} = ${F(c.f.q)}. ` : ''}${down ? `${c.W(c.f.q, c.f.sm)} = ${a(c.W(1, c.f.big))}` : `${c.W(1, c.f.big)} = ${a(c.W(c.f.q, c.f.sm))}`}.` + SM.end(`${cap1(c.f.sm.pl)} are smaller, so we need more of them.`, `<b>1</b> ${nameOf(c, c.f.big, 1)} is <b>${F(c.f.q)}</b> ${nameOf(c, c.f.sm, 2)}.`), D: cutPic(c, 3) }] };
+  }
+  const nameOf = (c, u, n) => c.W(n, u).replace(/^(\d+) /, '');
+  const EQL = (l, r, d, op) => `${TK.EQ.g(l)}${TK.EQ.op(op || '=')}${TK.EQ.a(r, d)}`;
+
+  function planOf(s, I, cfg) {
+    // the slide's words run together ("A1 minuteB90 seconds", "5 cmb) 3 m"): put the spaces back
+    const spaced = SM.lower(I.text.replace(/([a-z])([A-KM-Z])/g, '$1 $2').replace(/([a-z])L(?=[a-z]{2})/g, '$1 L').replace(/([A-Z])(\d)/g, '$1 $2').replace(/(?<=[a-zL.\d])([a-f])\) ?(?=\S)/g, ' ; $1) '));
+    let Q = ` ${spaced} `.replace(/qr ?(\d[\d,.]*\d|\d)(?! ?dh)/g, '$1 qr').replace(/qr ?(\d+) and/g, '$1 qr and').replace(/(\d)(st|nd|rd|th)\b/g, '$1$2').replace(/(?:1 half of a|half a|1 half of 1) liter/g, '0.5 l').replace(/1 fourth of a liter/g, '0.25 l').replace(/a quarter of an hour|quarter of ?an hour/g, '15 minutes').replace(/½/g, '0.5')
+      .replace(/(\d)[–-](foot|inch|cm)/g, '$1 $2').replace(/_+/g, ' ').replace(/\s+/g, ' ');
+    const nm = namer(I), W = (n, u) => wd(n, u, nm(u)), mt = x => { const L = x.p.map(z => W(z.n, z.u)), t = L.join(' and '); return L[1] && (x.p[0].u.id === 'qr' || I.low.includes(SM.lower(t))) ? t : L.join(' '); };
+    const nums = SM.agrees.bind(null, I), free = !I.exact, said = SM.lower([I.answer].concat(I.how, [I.tp]).join(' ; ')), has = v => nums(v) || free && [].concat(v).every(x => new RegExp(`(^|[^\\d,])${F(x)}(?![\\d]|[.,]\\d)`).test(said)), hasT = m => I.answer && msIn(SM.lower(I.answer).replace(/qr ?(\d+)/g, '$1 qr')).some(z => z.fam === m.fam && Math.abs(z.v - m.v) < 1e-6);
+    const TF = /true or false|truefalse|true false|yes ?no|yes or no|who is (right|correct)|\bright\?|correct\?|is wrong/.test(Q);
+    if (/best (unit|estimate|estimat)|better (unit|estimate)|circle the unit|about how (long|tall|heavy)|unit of|units? (in the right|for)|in the right column|draw a |draw the|cm or m\?|all the imperial units|is metric|tool to|to change .* (multiply|divide)|multiply by \.|to convert .* multiply|every month|always 4|farther than|starts? at|per hour|stopwatch|1 month|which has more/.test(Q)) return null;
+    if (cfg.ratio) return ratio(s, I, Q, cfg);
+    // equations: the blank is a unit with no number ("3 km = m", "m = 900 cm", "75 minutes = hour and minutes")
+    const eqs = [], re = new RegExp(`(?:(?<![\\d.,]|[+×÷-] ?)(${MR}) ?(?:=|≈|is about|are) ?(?:about )?(?:\\? ?)?(${UR})(?: (?:and )?(${UR}))?(?! ?\\d+ ?(?:-|\\+)))|(?<!\\d ?)(?<=[ .])(${UR}) ?(?:=|≈) ?(${MR})`, 'g'); let m;
+    while ((m = re.exec(Q))) {
+      if (m[1]) { const M = msIn(m[1]).pop(); let t = [WU[m[2]]]; if (!M || M.p[0].u === t[0]) continue; if (m[3]) { const u2 = WU[m[3]]; if (u2.fam === t[0].fam && u2.v < t[0].v && M.p[0].u.v <= u2.v) t.push(u2); else re.lastIndex = m.index + m[0].length - m[3].length - 1; } eqs.push({ M, t }); }
+      else { const M = msIn(m[5])[0]; if (M && WU[m[4]] !== M.p[0].u) eqs.push({ M, t: [WU[m[4]]], rev: 1 }); }
+    }
+    { const ch = [...Q.matchAll(new RegExp(`(?<=[ .])(?<!\\d )(${UR}) = (${UR})(?! ?\\d)`, 'g'))]; ch.forEach(x => { const e = eqs[eqs.length - 1]; if (!e || e.rev || e.t.length > 1 || e.M.p.length > 1 || e.t[0] !== WU[x[1]] || WU[x[2]].fam !== e.t[0].fam) return; const v = R3(e.M.v / e.t[0].v); eqs.push({ M: { p: [{ n: v, u: e.t[0] }], v: e.M.v, fam: e.M.fam, i: 0 }, t: [WU[x[2]]] }); }); }
+    const ops = /[+-] ?\d|\d ?[+-]|\d (cm|mm|m|kg|g|ml|l) ?-/.test(Q.replace(/\d+ [+×÷-] [\d +×÷-]*=/g, ''));
+    const T = [() => claims(), () => compare(), () => order(), () => same(), () => multPlan(), () => opsPlan(), () => convs(), () => table()];
+    for (const f of T) { const r = f(); if (r) return r === 'no' ? null : r; }
+    return null;
+
+    /* ---- the kinds ---- */
+    function fact(L) { const c = conv(L.p, [L.u], I, s); return c; }
+    // every measure in one unit (the smallest one used)
+    function oneUnit(L) {
+      if (L.some(x => x.fam !== L[0].fam)) return null;
+      const us = [...new Set(L.flatMap(x => x.p.map(z => z.u)))].sort((p, q) => p.v - q.v), sm = us[0], big = us.filter(u => u !== sm);
+      return { sm, big, n: x => R3(x.v / sm.v), chg: L.filter(x => x.p.length > 1 || x.p[0].u !== sm), facts: big.map(b => `${W(1, b)} = ${W(b.v / sm.v, sm)}`) };
+    }
+    // bars drawn to scale: the shared steps of compare, order and "which is the same"
+    function barSteps(L, U, order2) {
+      const row = (x, st) => ({ id: x.id, st, w: st >= 1 && (x.p.length > 1 || x.p[0].u !== U.sm) ? `${mt(x)} = ${W(U.n(x), U.sm)}` : mt(x), who: x.who || '', v: st >= 2 ? U.n(x) : 0 }), rows = st => L.map(x => row(x, st));
+      const S = [];
+      if (U.chg.length) {
+        S.push({ say: `The units are not the same. ${cap1(U.facts.join('. '))}.`, D: { t: 'bars', rows: rows(0) } });
+        S.push({ say: U.chg.length > 2 ? `Change each one to ${U.sm.pl}. Now the units are the same.` : `Change ${U.chg.length > 1 ? 'these' : y(mt(U.chg[0]))} to ${U.sm.pl}: ${U.chg.map(x => { const z = x.p[0], k = z.u.v / U.sm.v; return x.p.length > 1 ? `${F(z.n * k)} + ${F(x.p[1].n * x.p[1].u.v / U.sm.v)} = ${g(W(U.n(x), U.sm))}` : z.n === 1 ? g(W(U.n(x), U.sm)) : `${F(z.n)} × ${F(k)} = ${g(W(U.n(x), U.sm))}`; }).join('; ')}.`, D: { t: 'bars', rows: rows(1), chg: U.chg.map(x => x.id) } });
+      } else S.push({ say: `The unit is the same: ${U.sm.pl}. Look at the numbers.`, D: { t: 'bars', rows: rows(0) } });
+      const vs = L.map(x => x.v), flat = L.length > 2 && Math.max(...vs) / Math.min(...vs) > 25;
+      if (flat) return { S, rows: st => rows(Math.min(st, 1)) };
+      S.push({ say: 'Draw a bar for each one. Now we can see the size.', D: { t: 'bars', rows: rows(2) } });
+      return { S, rows };
+    }
+    function claims() {
+      if (!TF) return 0;
+      const st = [];
+      const full = new RegExp(`((?:${MR})(?: ?[+-] ?${MR})?) ?(=|<|>|is|are|(?:is )?(?:longer|shorter|more|less|heavier|lighter|greater|the same(?: length)?) (?:than|as))(?: exactly)? ?(${MR})`, 'g'); let c;
+      const src = I.claim && !/true false.*true false/.test(Q) ? SM.lower(I.claim.say).replace(/qr ?(\d+)/g, '$1 qr') + ' ' : Q;
+      while ((c = full.exec(src))) { const l = msIn(c[1]), r = msIn(c[3])[0], op = (/[+-]/.exec(c[1]) || [])[0]; if (!l.length || !r || l.some(x => x.fam !== r.fam) || l.length > 1 && !op) continue;
+        const rel = /longer|more|heavier|greater|>/.test(c[2]) ? '>' : /shorter|less|lighter|</.test(c[2]) ? '<' : '=';
+        const v = op ? l[0].v + (op === '+' ? 1 : -1) * l[1].v : l[0].v; st.push({ l, r, op, rel, v, ok: Math.abs(v - r.v) < 1e-6 ? rel === '=' : v > r.v ? rel === '>' : rel === '<', cmp: rel !== '=' }); }
+      if (!st.length && (c = new RegExp(`is (${MR}) (${MR})\\?`).exec(Q))) { const l = msIn(c[1]), r = msIn(c[2])[0]; st.push({ l, r, rel: '=', v: l[0].v, ok: l[0].v === r.v }); }
+      if (!st.length && I.claim && (c = /the (\w+) is (\d+ \w+)\. the (\w+) is (\d+ \w+)\. the (\w+) is (longer|shorter|heavier)/.exec(src))) { const l = msIn(c[2]), r = msIn(c[4])[0]; if (l[0] && r) { const f1 = c[5] === c[1], rel = (c[6] === 'shorter') === f1 ? '<' : '>'; st.push({ l, r, rel, v: l[0].v, cmp: 1, ok: rel === '>' ? l[0].v > r.v : l[0].v < r.v }); } }
+      if (!st.length || st.length > 4) return 'no';
+      const A = SM.lower(I.answer), want = [...A.matchAll(/\b(true|false|yes|no)\b/g)].map(x => /true|yes/.test(x[1])), wrong = /is wrong|mistake/.test(Q);
+      if (I.exact && !want.length && st.length === 1 && st[0].cmp && st[0].ok && SM.lower(I.answer).startsWith(mt(st[0].l[0]) + ' is ')) { /* the first one is right */ } else if (free && st.length === 1 && !wrong) { const z = I.how.join(' ').match(/circle (yes|no|true|false)/i); if (!z || /yes|true/i.test(z[1]) !== st[0].ok) return 'no'; } else if (wrong ? st[0].ok || st.length > 1 : want.length ? want.slice(0, st.length).join() !== st.map(x => x.ok).join() : true) return 'no';
+      const w = x => /yes ?no|yes or no|\bright\?/.test(Q) ? (x ? 'Yes' : 'No') : wrong ? 'Wrong' : x ? 'True' : 'False';
+      const hard = x => { if (x.op) return 1; if (x.cmp) return 0; const z = conv(x.l[0].p, x.r.p.map(k => k.u), I, s); return !z || !blkable(z); };
+      if (st.length === 1 && !hard(st[0])) {
+        const x = st[0];
+        if (x.cmp) { const L = [x.l[0], x.r].map((z, i) => Object.assign(z, { id: i })), U = oneUnit(L); if (!U) return 'no'; const B = barSteps(L, U), op = x.v > x.r.v ? '>' : x.v < x.r.v ? '<' : '=';
+          B.S.push({ say: `${W(U.n(x.l[0]), U.sm)} ${op} ${W(U.n(x.r), U.sm)}. So ${a(`${mt(x.l[0])} ${op} ${mt(x.r)}`)}. ${a(w(x.ok))}.` + SM.end('Look at the unit, not only at the number.', `Same <b>unit</b> first. Then <b>compare</b>.`), D: { t: 'bars', rows: B.rows(2), win: op === '=' ? [0, 1] : [op === '>' ? 0 : 1], tag: w(x.ok), good: x.ok } });
+          return { kind: 'claim', eq: d => `${EQT(`${mt(x.l[0])} ${x.rel} ${mt(x.r)}?`)}${TK.EQ.a(w(x.ok), d)}`, steps: B.S }; }
+        // an equation: change the big unit, then look at the claim
+        const rb = x.r.p[0].u.v > x.l[0].p[0].u.v && x.l[0].p.length === 1 ? conv(x.r.p, [x.l[0].p[0].u], I, s) : null, rv = rb && blkable(rb), c1 = rv ? rb : conv(x.l[0].p, x.r.p.map(z => z.u), I, s), other = rv ? x.l[0] : x.r; if (!c1 || !blkable(c1)) return 'no';
+        let S = steps1(c1); S[3] = { say: `${c1.src} ${c1.eq} ${a(c1.ans)}, ${x.ok ? 'the same as' : 'not'} ${mt(other)}. ${a(w(x.ok))}.` + SM.end(whyOf(c1), `<b>${c1.src}</b> ${c1.eq} <b>${c1.ans}</b>.`), D: pic(c1, 3, { tag: `${mt(x.l[0])} = ${mt(x.r)}`, good: x.ok }) };
+        if (c1.k === 1 && !c1.rem) S = [S[0], S[3]];
+        return { kind: 'claim', eq: d => `${EQT(`${mt(x.l[0])} = ${mt(x.r)}?`)}${TK.EQ.a(w(x.ok), d)}`, steps: S };
+      }
+      // some equations: one step each, a card for each one
+      const S = [], cards = [], n = st.length; let bad = 0;
+      st.forEach((x, i) => {
+        const sm = x.l.concat([x.r]).flatMap(z => z.p.map(q => q.u)).sort((p, q) => p.v - q.v)[0], big = x.l.concat([x.r]).flatMap(z => z.p.map(q => q.u)).sort((p, q) => q.v - p.v)[0], v = z => F(z / sm.v);
+        const txt = `${x.l.map(mt).join(` ${x.op === '-' ? '−' : x.op} `)} ${x.rel} ${mt(x.r)}`, L1 = x.op ? `${x.l.map(z => v(z.v)).join(` ${x.op === '-' ? '−' : x.op} `)} = ${v(x.v)} ${unitW(sm)}` : `${mt(x.l[0])} = ${W(R3(x.v / sm.v), sm)}`;
+        const R1 = `${mt(x.r)} = ${W(R3(x.r.v / sm.v), sm)}`, lSm = !x.op && x.l[0].p.length === 1 && x.l[0].p[0].u === sm, work = lSm ? R1 : L1 + (x.op && x.r.p[0].u !== sm ? `. ${R1}` : '');
+        if (big === sm) bad = 1;
+        cards.push({ txt, work, ok: x.ok, w: w(x.ok) });
+        S.push({ say: `${W(1, big)} = ${W(big.v / sm.v, sm)}. ${work === `${W(1, big)} = ${W(big.v / sm.v, sm)}` ? '' : `So ${g(work)}. `}${a(w(x.ok))}.`, D: { t: 'tf', cards: st.map((_, j) => j <= i ? cards[j] : { txt: `${st[j].l.map(mt).join(` ${st[j].op === '-' ? '−' : st[j].op} `)} ${st[j].rel} ${mt(st[j].r)}` }), at: i } });
+      });
+      if (bad) return 'no';
+      S.unshift({ say: n === 1 ? 'Change the bigger unit to the smaller unit. Then check.' : 'Read each line. Change the bigger unit to the smaller unit. Then check.', D: { t: 'tf', cards: st.map((_, j) => ({ txt: cards[j].txt })), at: -1 } });
+      const l = S[S.length - 1]; l.say += SM.end('Both sides must be the same size.', 'Same <b>unit</b> first. Then <b>check</b>.');
+      return { kind: 'tf', eq: d => `${EQT(/yes ?no|yes or no|\bright\?/.test(Q) ? 'Yes or no?' : 'True or False?')}${TK.EQ.a(st.map(x => w(x.ok)).join(', '), d)}`, steps: S };
+    }
+    function listed(q) { // the measures in the choices: not in the helper lines ("3 L = mL")
+      let t = q.replace(new RegExp(`(${MR}) ?(?:=|≈) ?(?:${UR})`, 'g'), (z, x) => { const M = msIn(x); return M.length > 1 ? ` ${F(M[0].p[0].n)} ${M[0].p[0].u.sg} ; ` : ' ; '; }).replace(new RegExp(`\\(?${MR} ?= ?${MR}\\)?`, 'g'), ' ; ').replace(/\ba is longer.*|\bcircle (all )?the (lengths?|amounts?|measures?|masses|times?)/g, ' ');
+      return t;
+    }
+    function compare() {
+      const sign = /<, >|>, <|< *> *=|> *< *=/.test(Q), w = (Q.match(/which (?:one )?(?:is|line is|holds) (?:the )?(longer|longest|shorter|shortest|heavier|heaviest|lighter|greater|greatest|more|farther)|circle the (longer|longest|shorter|shortest|heavier|heaviest|lighter|greater|greatest)(?![a-z])|place is (farther)|(longer) ride|(faster)\?|(they are the same)|(?:who|which) is (faster)/) || []).slice(1).find(Boolean);
+      if (!sign && !w || TF) return 0;
+      if (/how much longer|how many .* (longer|more|left)/.test(Q)) return 0;
+      let t = listed(Q), L = msIn(t); if (L.length === 1 && L[0].p.length > 1) L = msIn(t, true); if (L.length < 2) L = msIn(Q, true).slice(0, 2); { const Z = msIn(t, true); if (!sign && Z.length === 4 && Z[0].v === Z[2].v && Z[1].v === Z[3].v) L = Z; }
+      const seen = new Set(); if (!sign) L = L.filter(x => { const k = x.fam + x.v; if (seen.has(k) && L.length > 2) return 0; seen.add(k); return 1; });
+      if (sign && L.length > 2 && L.length % 2 === 0 && L.length <= 6) {   // some pairs: a card for each
+        const S = [], cards = []; for (let i = 0; i < L.length; i += 2) { const p = L[i], q = L[i + 1]; if (p.fam !== q.fam) return 'no'; const U = oneUnit([p, q]), op = p.v > q.v ? '>' : p.v < q.v ? '<' : '='; if (!U || !U.chg.length) return 'no'; const wk = U.chg.map(x => `${mt(x)} = ${W(U.n(x), U.sm)}`).join('. '); cards.push({ l: mt(p), r: mt(q), op, work: wk, fact: U.facts.join('. ') }); }
+        const A = (I.answer.match(/[<>=]/g) || []); if (A.slice(0, cards.length).join() !== cards.map(x => x.op).join() && !/;/.test(I.answer) && A.length === cards.length) return 'no';
+        S.push({ say: 'Read each pair. The units are not the same. Change them first.', D: { t: 'tf', cards: cards.map(x => ({ txt: `${x.l} ? ${x.r}` })), at: -1 } });
+        cards.forEach((x, i) => S.push({ say: `${x.fact}. ${x.fact === x.work ? '' : `So ${g(x.work)}. `}${a(`${x.l} ${x.op} ${x.r}`)}.`, D: { t: 'tf', cards: cards.map((z, j) => j <= i ? { txt: `${z.l} ${z.op} ${z.r}`, work: z.work, ok: 1 } : { txt: `${z.l} ? ${z.r}` }), at: i } }));
+        S[S.length - 1].say += SM.end('With the same unit, we compare the numbers.', 'Same <b>unit</b> first. Then <b>compare</b>.');
+        return { kind: 'compare', eq: d => `${EQT('Compare')}${TK.EQ.op(':')}${TK.EQ.a(cards.map(x => x.op).join(' , '), d)}`, steps: S };
+      }
+      if (L.length < 2 || L.length > 5) return 0; L.forEach((x, i) => { x.id = i; });
+      const U = oneUnit(L); if (!U) return 0; const B = barSteps(L, U), S = B.S;
+      if (L.length === 2 && !/longest|heaviest|greatest/.test(w || '')) {
+        const [p, q] = L, op = p.v > q.v ? '>' : p.v < q.v ? '<' : '=', less = /shorter|lighter|faster/.test(w || ''), win = op === '=' ? [0, 1] : [(op === '>') !== less ? 0 : 1], A = I.answer.match(/[<>=]/);
+        if (I.exact && sign && A && A[0] !== op && !msIn(SM.lower(I.answer).slice(0, I.answer.indexOf(A[0]))).length) return 'no';
+        if (I.exact && !sign && op === '=' && !/same|equal/.test(SM.lower(I.answer))) return 'no';
+        S.push({ say: `${op === '=' ? 'The bars are the same.' : `${F(U.n(p))} ${op} ${F(U.n(q))}.`} ${sign ? `So ${a(`${mt(p)} ${op} ${mt(q)}`)}` : op === '=' ? a('They are the same') : `So ${a(mt(L[win[0]]))} is ${w}`}.${op !== '=' && /how many \w+ (faster|longer|shorter|heavier)/.test(Q) ? ` ${F(Math.max(U.n(p), U.n(q)))} − ${F(Math.min(U.n(p), U.n(q)))} = ${a(W(Math.abs(U.n(p) - U.n(q)), U.sm))} ${w}.` : ''}` + SM.end(U.chg.length ? 'With the same unit, we compare the numbers.' : 'The bigger number is more.', sign ? `<b>${mt(p)}</b> ${{ '>': 'is more than', '<': 'is less than', '=': 'is the same as' }[op]} <b>${mt(q)}</b>.` : op === '=' ? 'They are <b>the same</b>.' : `<b>${mt(L[win[0]])}</b> is ${w}.`), D: { t: 'bars', rows: B.rows(2), win, sign: op } });
+        return { kind: 'compare', eq: d => sign ? `${TK.EQ.g(mt(p))}${TK.EQ.a(op, d)}${TK.EQ.g(mt(q))}` : `${EQT(cap1(w === 'they are the same' ? 'longer' : w))}${TK.EQ.op(':')}${TK.EQ.a(op === '=' ? 'the same' : mt(L[win[0]]), d)}`, steps: S };
+      }
+      const less = /short|light/.test(w || ''), v = Math[less ? 'min' : 'max'](...L.map(x => x.v)), k = L.findIndex(x => x.v === v); if (!w || !hasT(L[k]) && !msIn(SM.lower(I.how.join(' '))).some(z => z.v === v)) return 'no';
+      S.push({ say: `The ${less ? 'least' : 'most'} is ${W(U.n(L[k]), U.sm)}. So ${a(mt(L[k]))} is the ${w}.` + SM.end('With the same unit, we compare the numbers.', `<b>${mt(L[k])}</b> is the ${w}.`), D: { t: 'bars', rows: B.rows(2), win: [k] } });
+      return { kind: 'compare', eq: d => `${EQT(cap1(w))}${TK.EQ.op(':')}${TK.EQ.a(mt(L[k]), d)}`, steps: S };
+    }
+    function order() {
+      if (!/\border\b/.test(Q) || TF) return 0;
+      const down = /greatest\. |start with the (greatest|longest|largest|heaviest)|longest to|greatest to|largest to/.test(Q); let L = msIn(listed(Q)); if (L.length < 3) L = msIn(listed(Q), true); if (L.length < 3 || L.length > 5) return 'no';
+      L.forEach((x, i) => { x.id = i; const pre = I.text.slice(0, 1e4), t = mt(x); const m2 = new RegExp(`([A-Z][a-z]+|[A-D]) ?${t.replace('.', '\\.')}`).exec(pre); if (m2 && /^([A-D]|[A-Z][a-z]{2,})$/.test(m2[1]) && !/^(Start|Order|Shortest|Write|Letters)$/.test(m2[1])) x.who = m2[1]; });
+      if (!L.every(x => x.who)) L.forEach(x => { x.who = ''; });
+      const U = oneUnit(L); if (!U) return 'no'; const S = L.slice().sort((p, q) => down ? q.v - p.v : p.v - q.v), nm2 = x => x.who || mt(x);
+      if (I.exact) { const A = SM.lower(I.answer); let at = -1; for (const x of S) { const j = A.indexOf(SM.lower(nm2(x)), at + 1); if (j < 0) return 'no'; at = j; } }
+      const B = barSteps(L, U), rows = B.rows(2), res = S.map(nm2).join(', ');
+      B.S.push({ say: `Put them in order, ${down ? 'greatest' : 'least'} first: ${a(res)}.` + SM.end('With the same unit, we order the numbers.', `First: <b>${nm2(S[0])}</b>. Last: <b>${nm2(S[S.length - 1])}</b>.`), D: { t: 'bars', rows: S.map(x => rows.find(r => r.id === x.id)), win: S.map(x => x.id), num: 1, was: L.map(x => x.id) } });
+      return { kind: 'order', eq: d => `${EQT('In order')}${TK.EQ.op(':')}${TK.EQ.a(res, d)}`, steps: B.S };
+    }
+    function same() {
+      let m2 = new RegExp(`(?:equal to|the same as|equals?|equal to all) (${MR})`).exec(Q); const th = new RegExp(`all the \\w+ (longer|shorter|heavier|more|less) than (${MR})`).exec(Q); if (!th && !m2 || TF || !/circle|which/.test(Q)) return 0; if (th) m2 = Object.assign([th[0], th[2]], { index: th.index });
+      const T0 = msIn(m2[1])[0], rest = Q.slice(m2.index + m2[0].length).replace(/[a-d]\) /g, ' ; '), L = msIn(rest).filter(x => x.fam === T0.fam).slice(0, 4); if (L.length < 2 || /\d [a-z]+ \+ \d/.test(rest)) return 'no';
+      [T0, ...L].forEach((x, i) => { x.id = i; }); const U = oneUnit([T0, ...L]); if (!U) return 'no'; const cmpT = th && (/longer|heavier|more/.test(th[1]) ? 1 : -1), hit = L.filter(x => th ? (x.v - T0.v) * cmpT > 0 : Math.abs(x.v - T0.v) < 1e-6); if (!hit.length || I.exact && !hit.every(x => hasT(x))) return 'no';
+      const B = barSteps([T0, ...L], U);
+      B.S.push({ say: `Find the one${hit.length > 1 ? 's' : ''} ${th ? `${th[1]} than` : 'the same as'} ${y(mt(T0))}: ${a(list(hit.map(mt)))}.` + (th ? SM.end('With the same unit, we compare the numbers.', `Same <b>unit</b> first. Then <b>compare</b>.`) : SM.end(`${hit.length > 1 ? 'They are' : 'It is'} ${W(U.n(T0), U.sm)} too.`, `<b>${mt(T0)}</b> is <b>${mt(hit[0])}</b>.`)), D: { t: 'bars', rows: B.rows(2), win: hit.map(x => x.id), base: 0 } });
+      return { kind: 'same', eq: d => th ? `${EQT(`${cap1(th[1])} than ${mt(T0)}`)}${TK.EQ.op(':')}${TK.EQ.a(hit.map(mt).join(', '), d)}` : EQL(mt(T0), hit.map(mt).join(', '), d), steps: B.S };
+    }
+    function opsPlan() {
+      // A + B or A − B with units, or a short story: the whole and the parts taken away / put together
+      let L = null, op = '', askU = null; const q0 = listed(Q);
+      const mE = new RegExp(`(${MR}) ?([+-]) ?(${MR})`).exec(Q);
+      if (mE) { L = [msIn(mE[1]).pop(), msIn(mE[3])[0]]; op = mE[2] === '+' ? '+' : '−'; }
+      else if (/\b(cut off|cuts? off|uses?|pours? out|left|how (many|much) .*(longer|more)|difference|more meters)\b/.test(Q) && !/equal pieces|glasses|each |parcels|per |laps/.test(Q)) { L = msIn(q0.replace(/[a-d]\) .*/, '')); op = '−'; if (/how many more meters make 1 km/.test(Q)) L = [msIn('1 km')[0], L[0]]; L = L.filter((x, i) => x && L.findIndex(z => z && z.v === x.v) === i); if (/longer|difference/.test(Q)) L.sort((p, q) => q.v - p.v); }
+      else if (/total|altogether|in all|\badd\b/.test(Q) && !/each |parcels|per |days/.test(Q)) { L = msIn(q0.replace(/[a-d]\) .*/, '')); op = '+'; }
+      if (L && L.length > 2 && L.length % 2 === 0 && L.slice(0, L.length / 2).every((x, i) => x && x.v === L[i + L.length / 2].v)) L = L.slice(0, L.length / 2);
+      const toM = /m and cm|a\) \d+ m \d+/.test(Q);
+      if (!L || L.length < 2 || L.length > 3 || L.some(x => !x || x.fam !== L[0].fam)) return ops && !new RegExp(` \\+ \\d+ = ${UR}`).test(Q) ? 'no' : 0;
+      const U = oneUnit(L); if (!U || !U.chg.length && !eqs.length && !toM) return 'no';
+      const tot = op === '+' ? L.reduce((t, x) => t + x.v, 0) : L[0].v - L.slice(1).reduce((t, x) => t + x.v, 0); if (tot <= 0) return 'no';
+      // the unit of the work: the unit the answer is in
+      const tail = Q.match(new RegExp(`(?:in|many|much in) (${UR})(?=[ ?.])`, 'g')), un = I.answer ? msIn(SM.lower(I.answer)) : [], cand = U.big.concat([U.sm]).filter(u => (tail || []).some(t => WU[t.split(' ').pop()] === u));
+      let wu = cand[0] || U.sm; const blank = new RegExp(`[+-] ?${MR} ?= ?(${UR})`).exec(Q); if (blank) wu = WU[blank[1]];
+      if (L.some(x => (x.v / wu.v) % 1 && wu !== U.sm) || (tot / wu.v) % 1 && !(wu.fam.length === 1)) wu = U.sm;
+      const v = x => R3(x.v / wu.v), r = R3(tot / wu.v), big = U.big[0] || (U.sm.id === 'cm' ? WU.m : null); if (!has(r) && !(hasT({ fam: L[0].fam, v: tot }))) return 'no';
+      const chg = L.filter(x => x.p.length > 1 || x.p[0].u !== wu), S = [], bt = v(L[0]) + (op === '+' ? L.slice(1).reduce((t, x) => t + v(x), 0) : 0), part = x => ({ v: v(x), w: W(v(x), wu) });
+      const cs = chg.map(x => conv(x.p, [wu], I, s)); if (cs.some(c => !c)) return 'no';
+      if (cs.length) { const c = cs[0]; S.push({ say: `The units are not the same. ${UN(c)}.`, D: pic(c, 1) }); S.push({ say: `${trade(c)} ${c.src} ${c.eq} ${g(c.ans)}.${cs[1] ? ` ${cs[1].src} = ${g(cs[1].ans)}.` : ''}`, D: pic(c, 2) }); }
+      if (op === '+') S.push({ say: `Put the parts in one bar: ${L.map((x, i) => (i ? g : o)(W(v(x), wu))).join(' and ')}.`, D: { t: 'join', tot: bt, parts: L.map(part), lab: '?' } });
+      else { S.push({ say: `Start with the whole bar: ${o(W(v(L[0]), wu))}.`, D: { t: 'join', tot: bt, whole: W(v(L[0]), wu), parts: [] } }); S.push({ say: `Take away ${L.slice(1).map(x => g(W(v(x), wu))).join(' and ')}. Find what is left.`, D: { t: 'join', tot: bt, whole: W(v(L[0]), wu), parts: L.slice(1).map(part), rest: '?', rv: r } }); }
+      let mix = ''; if (wu === U.sm && op === '+' && big && r >= big.v / wu.v && r % (big.v / wu.v) && toM) { const k = big.v / wu.v; mix = `${W(Math.floor(r / k), big)} and ${W(r % k, wu)}`; }
+      const sums = L.map(x => F(v(x))).join(` ${op} `); let extra = ''; const a0 = un[0]; if (a0 && a0.fam === L[0].fam && a0.p.length === 1 && Math.abs(a0.v - tot) < 1e-6 && a0.p[0].u !== wu && a0.p[0].u.v > wu.v && /circle/.test(Q)) extra = `${W(r, wu)} = ${mt(a0)}`; else if (!has(r) || !mix && hasT({ fam: L[0].fam, v: tot }) && I.exact && !new RegExp(`(^|[^\\d])${F(r)} `).test(I.answer)) { const u2 = U.big[0]; if (R3(tot / u2.v) && has(R3(tot / u2.v))) extra = `${W(r, wu)} = ${W(R3(tot / u2.v), u2)}`; }
+      const fin = mix || (extra ? extra.split(' = ')[1] : W(r, wu));
+      S.push({ say: `${sums} = ${a(F(r))}. ${mix || extra ? `${W(r, wu)} = ${a(fin)}.` : `${op === '+' ? 'The total' : /left|cut|use|pour|take/.test(Q) ? 'What is left' : 'The difference'} is ${a(fin)}.`}` + SM.end('We can only add or take away the same unit.', `${sums} is <b>${F(r)}</b>.`), D: op === '+' ? { t: 'join', tot: bt, parts: L.map(part), lab: fin, ans: 1 } : { t: 'join', tot: bt, whole: W(v(L[0]), wu), parts: L.slice(1).map(part), rest: fin, rv: r, ans: 1 } });
+      return { kind: 'join', eq: d => `${L.map(x => TK.EQ.g(mt(x))).join(TK.EQ.op(op))}${TK.EQ.op('=')}${TK.EQ.a(fin, d)}`, steps: S };
+    }
+    // some equal parts: 4 parcels of 426 g, a track 3 times, 6 equal pieces, how many cups fill a jug
+    function multPlan() {
+      const q1 = Q.replace(new RegExp(`${MR} ?= ?${MR}`, 'g'), ' '), M = msIn(q1).filter(x => !(/\d days/.test(q1) && x.p[0].u.id === 'd')).filter((x, i, L2) => L2.findIndex(z => z.v === x.v) === i), tail = [...Q.matchAll(new RegExp(`(?:in|many) (${UR})(?=[ ?.]|$)`, 'g'))].map(x => WU[x[1]]);
+      let N = (/(\d+) (?:laps|parcels|times|jugs|glasses|days|equal pieces|equal parts)/.exec(q1) || [])[1]; N = N ? +N : 0; if (/each side is/.test(Q) && I.ans.includes(12)) N = 4;
+      const cups = M.length === 2 && /how many (cups|glasses|bottles|bags|jugs) can/.exec(Q), u = tail[tail.length - 1];
+      if (cups) { const [T0, p] = M.sort((x, z) => z.v - x.v); if (T0.fam !== p.fam || T0.p[0].u === p.p[0].u) return 0; const wu = p.p[0].u, c = conv(T0.p, [wu], I, s), k = R3(T0.v / p.v), wn = cups[1]; if (!c || !blkable(c) || !Number.isInteger(k) || k > 12 || !has(k)) return 0; const P = Array.from({ length: k }, () => ({ v: p.p[0].n, w: W(p.p[0].n, wu) }));
+        return { kind: 'equal parts', eq: d => `${TK.EQ.g(mt(T0))}${TK.EQ.op('÷')}${TK.EQ.g(mt(p))}${TK.EQ.op('=')}${TK.EQ.a(`${k} ${wn}`, d)}`, steps: [{ say: `The units are not the same. ${UN(c)}.`, D: pic(c, 1) }, { say: `${trade(c)} ${c.src} = ${g(c.ans)}.`, D: pic(c, 2) }, { say: `How many ${g(mt(p))} are in ${F(c.tot)}? Fill 1 at a time and count.`, D: { t: 'join', tot: c.tot, parts: P, eq: 1, lab: c.ans } }, { say: `${F(c.tot)} ÷ ${F(p.p[0].n)} = ${a(F(k))}. We can fill ${a(`${k} ${wn}`)}.` + SM.end(`${k} × ${F(p.p[0].n)} = ${F(c.tot)}.`, `Same <b>unit</b> first. Then <b>divide</b>.`), D: { t: 'join', tot: c.tot, parts: P, eq: 1, ans: 1, lab: `${k} ${wn}` } }] }; }
+      if (N < 2 || N > 12 || M.length !== 1 || M[0].p.length > 1) return 0; const A0 = M[0], u0 = A0.p[0].u, n0 = A0.p[0].n;
+      if (/equal pieces|equal parts/.test(Q)) { if (!u || u === u0 || u.fam !== u0.fam) return 0; const c = conv(A0.p, [u], I, s), e = c && R3(c.tot / N); if (!c || !blkable(c) || !has(e)) return 0; const P = t => Array.from({ length: N }, () => ({ v: e, w: t }));
+        return { kind: 'equal parts', eq: d => `${TK.EQ.g(mt(A0))}${TK.EQ.op('÷')}${TK.EQ.g(String(N))}${TK.EQ.op('=')}${TK.EQ.a(W(e, u), d)}`, steps: [{ say: `We want ${u.pl}. ${UN(c)}.`, D: pic(c, 1) }, { say: `${trade(c)} ${c.src} = ${g(c.ans)}.`, D: pic(c, 2) }, { say: `Cut it into ${N} equal parts.`, D: { t: 'join', tot: c.tot, parts: P('?'), eq: 1, lab: c.ans } }, { say: `${F(c.tot)} ÷ ${N} = ${a(F(e))}. Each part is ${a(W(e, u))}.` + SM.end(`${N} × ${F(e)} = ${F(c.tot)}.`, `Same <b>unit</b> first. Then <b>divide</b>.`), D: { t: 'join', tot: c.tot, parts: P(F(e)), eq: 1, lab: c.ans, hot: 1 } }] }; }
+      if (/how much .* is left|then|cost|share/.test(Q)) return 0;
+      const tot = R3(n0 * N), ch = u && u !== u0 && u.fam === u0.fam ? u : null; if (!has(tot) && !(ch && has(R3(tot * u0.v / ch.v)))) return 0;
+      const P = Array.from({ length: N }, () => ({ v: n0, w: F(n0) })), c = ch && conv([{ n: tot, u: u0 }], [ch], I, s); if (ch && (!c || !has(c.vals))) return 0;
+      const S = [{ say: `${N === 4 && /side/.test(Q) ? '4 equal sides' : `${N} equal parts`}. Each one is ${y(mt(A0))}.`, D: { t: 'join', tot, parts: P, eq: 1, lab: '?' } }, { say: `${N} × ${F(n0)} = ${ch ? g(W(tot, u0)) : a(W(tot, u0))}.` + (ch ? '' : SM.end(`${N} equal parts: multiply.`, `<b>${N}</b> times <b>${F(n0)}</b> is <b>${F(tot)}</b>.`)), D: { t: 'join', tot, parts: P, eq: 1, lab: W(tot, u0), ans: 1 } }];
+      if (c) S.push({ say: `Now change to ${ch.pl}. ${UN(c)}.`, D: { t: 'tab', h: [c.f.big.pl, c.f.sm.pl], rows: [[F(1), F(c.f.q)], c.up ? [F(c.n), '?'] : ['?', F(c.tot)]], st: 1 } }, { say: `${F(tot)} ${c.up ? '×' : '÷'} ${F(c.f.q)} = ${a(F(c.vals[0]))}. So ${W(tot, u0)} = ${a(c.ans)}.` + SM.end(whyOf(c), `<b>${W(tot, u0)}</b> is <b>${c.ans}</b>.`), D: { t: 'tab', h: [c.f.big.pl, c.f.sm.pl], rows: [[F(1), F(c.f.q)], [F(c.n), F(c.tot)]], ar: { x: (c.up ? '× ' : '÷ ') + F(c.f.q), back: !c.up }, hot: [1, c.up ? 1 : 0], st: 3 } });
+      return { kind: 'equal parts', eq: d => `${TK.EQ.g(String(N))}${TK.EQ.op('×')}${TK.EQ.g(mt(A0))}${TK.EQ.op('=')}${TK.EQ.a(c ? c.ans : W(tot, u0), d)}`, steps: S };
+    }
+    function convs() {
+      let out = 0; for (const k of [0, 1, 2]) { if (k === 0 && !eqs.length) continue; const r = convs1(k); if (r && r !== 'no') return r; out = out || r; } return out;
+    }
+    function convs1(kind) {
+      let L = kind ? [] : eqs.map(e => ({ from: e.M.p, to: e.t })), m3;
+      const add = (f, t) => { const M = msIn(f)[0]; if (M && WU[t[0]] && M.p[0].u !== WU[t[0]]) L = [{ from: M.p, to: t.map(x => WU[x]) }]; };
+      const q1 = Q.replace(/(?<![\d.,])1 [a-z]+ (?:=|≈) [\d,.]+ [a-z]+/g, ' ').replace(/[\d,.]+ [a-z]+ (?:=|≈) 1 [a-z]+/g, ' ');
+      if (!L.length) {
+        if (kind === 2) { const M = msIn(q1).find(x => x.p.length > 1), t = [...Q.matchAll(new RegExp(`(?:in|to|=) (${UR})(?=[ ?.]|$)`, 'g'))].map(x => WU[x[1]]).find(u => M && u.fam === M.fam && u.v <= M.p[1].u.v); if (M && t) L = [{ from: M.p, to: [t] }]; }
+        else if ((m3 = new RegExp(`(?:convert|change) (${MR}) to (${UR})(?: and (${UR}))?`).exec(Q))) add(m3[1], [m3[2], m3[3]].filter(Boolean));
+        else if ((m3 = new RegExp(`convert (${UR}) to (${UR})`).exec(Q))) { const u1 = WU[m3[1]], k = (Q.match(new RegExp(`1 (?:${u1.sg}|${u1.pl})(?![a-z])`, 'g')) || []).length, u2 = WU[m3[2]], k2 = (Q.match(new RegExp(`1 (?:${u2.sg}|${u2.pl})(?![a-z])`, 'g')) || []).length; const M = msIn(q1).filter(x => x.p[0].u === u1 && x.p[0].n > 1)[0]; if (M) L = [{ from: M.p, to: [u2] }]; else if (k > 0) L = [{ from: [{ n: k, u: u1 }], to: [u2] }]; void k2; }
+        else if ((m3 = new RegExp(`(?:how many|find the|circle the|write the|write how many) (${UR})(?: are in| are| in| make| is) (?:a |an )?(${MR}|${UR})`).exec(Q))) add(/^\d/.test(m3[2]) ? m3[2] : '1 ' + m3[2], [m3[1]]);
+        else if ((m3 = new RegExp(`(${MR}) (?:is|are) how many (${UR})`).exec(Q))) add(m3[1], [m3[2]]);
+        else if ((m3 = new RegExp(`there are (${UR}) in (${MR}|1 ${UR})`).exec(Q))) add(m3[2], [m3[1]]);
+        else if ((m3 = new RegExp(`(${MR}) (${UR}) ?$`).exec(Q))) add(m3[1], [m3[2]]);
+        else if ((m3 = new RegExp(`(?:how many|how long is it in|in|about how many) (${UR})(?=[ ?.])`).exec(q1)) || (m3 = new RegExp(`\\? (${UR}) ?$`).exec(q1))) { const M = msIn(q1); if (M.length === 1) add(q1.slice(M[0].i).match(new RegExp(MR))[0], [m3[1]]); }
+        else if ((m3 = new RegExp(`(${MR}) is the same as`).exec(Q))) { const M = msIn(Q)[0]; const t = I.answer && msIn(SM.lower(I.answer).replace(/^circle /, ''))[0] || msIn(SM.lower(I.how.join(' ; ')))[1]; const U0 = M && M.p[0].u; const cand = [...Q.matchAll(new RegExp(`\\d+ (${UR})`, 'g'))].map(x => WU[x[1]]).filter(u => u !== U0 && u.fam === U0.fam); if (cand.length) add(m3[1], [cand[0].v > U0.v && cand.find(u => u.v === U0.v * M.p[0].n) ? cand.find(u => u.v === U0.v * M.p[0].n).sg : cand[0].sg]); void t; }
+      }
+      if (!L.length || TF && !/how many/.test(Q) && !/^\d/.test(I.answer)) return 0;
+      const seen = new Set(); L = L.filter(x => { const k = x.from.map(z => z.n + z.u.id).join() + x.to.map(z => z.id).join(); if (seen.has(k)) return 0; seen.add(k); return 1; });
+      if (L.length > 4) return 'no';
+      const C = L.map(x => { const F0 = x.from; if (F0[1] && F0[1].u !== x.to[0] && F0[0].u.v > x.to[0].v && F0[1].u.v < x.to[0].v) return null; return conv(F0, x.to, I, s); });
+      if (C.some(c => !c) || !C.every(c => free && eqs.length || has(c.vals.filter(v => v)))) return 'no';
+      // the problem goes on after the change (a story with more numbers): only when the last number of the answer is ours
+      if (I.exact && I.ans.length && !new RegExp('table|number line').test(Q)) { const mul = v => C.some(c => { const z = v / c.f.q; return v < c.tot && Math.abs(z - Math.round(z)) < 1e-6; }), ours = C.flatMap(c => c.vals.concat([c.n, c.tot, c.f.q, c.f.p, c.rem, c.k, c.n * c.f.q])).concat(TK.numsIn(Q)); if (I.ans.some(v => !mul(v) && !ours.some(z => Math.abs(z - v) < 1e-6))) return 'no'; }
+      if (C.length === 1) {
+        const c = C[0]; if (c.k === 1 && !c.rem && c.f.p === 1) { const f1 = factPlan(c, !c.up); if (f1) return f1; if (c.f.q > 1200) return 'no'; }
+        return { kind: 'conv', eq: d => EQL(c.src, c.ans, d, c.e2), steps: steps1(c) };
+      }
+      const S = [], sameF = C.every(c => c.f.big === C[0].f.big && c.f.sm === C[0].f.sm), done = [];
+      if (C.length < 5) S.push({ say: sameF ? `${UN(C[0])}.` : `Say the fact first. ${C.slice(0, 2).map(UN).filter((t, i, L2) => L2.indexOf(t) === i).join('. ')}.`, D: C[0].f.q <= 1000 && C[0].f.p === 1 && partsOf(C[0].f.q) ? cutPic(C[0], 2) : pic(Object.assign({}, C[0], { k: 1, n: C[0].f.p, tot: C[0].f.q, rem: 0, up: 1, src: '' }), 2, { cap: '' }) });
+      C.forEach((c, i) => { const one1 = c.k === 1 && !c.rem && c.f.p === 1; done.push(c.sum); S.push({ say: `${y(c.src)}: ${one1 ? '' : trade(c, 1) + ' '}${c.src} ${c.eq} ${a(c.ans)}.` + (i === C.length - 1 ? SM.end(whyOf(c), `<b>${c.src}</b> ${c.eq} <b>${c.ans}</b>.`) : ''), D: pic(c, blkable(c) ? 2 : 3, { done: done.slice() }) }); });
+      return { kind: 'conv', eq: () => EQT(`Convert ${C.length} measures`), steps: S };
+    }
+    function table() {
+      if (!/complete the table|double number line/.test(Q)) return 0;
+      const A = [s.big, s.small].map(w => WU[SM.lower(w).replace('riyal', 'qr')]), n = s.rows.map(num).filter(x => x > 0); if (!A[0] || !A[1] || n.length < 2) return 0;
+      const f = factOf(A[0], A[1], I, s); if (!f || f.p !== 1 || f.big !== A[0]) return 0; const ask = n.filter(x => x !== 1 && I.ans.includes(R3(x * f.q))); if (!ask.length || ask.length > 4) return 'no';
+      const extra = I.ans.filter(v => !n.includes(v) && !n.some(x => R3(x * f.q) === v)); if (extra.length) return 'no';
+      const hd = [f.big.pl, f.sm.pl], rows = st => [['1', F(f.q)], ...ask.map((x, i) => [F(x), i < st ? F(x * f.q) : '?'])], S = [{ say: `1 ${f.big.sg} = ${W(f.q, f.sm)}. So we multiply by ${o(F(f.q))}.`, D: { t: 'tab', h: hd, rows: rows(0).slice(0, 1), ar: { x: `× ${F(f.q)}` }, st: 0 } }, { say: `Now ${ask.length > 1 ? 'the other rows' : 'the other row'}. We need the ${f.sm.pl}.`, D: { t: 'tab', h: hd, rows: rows(0), st: 1 } }];
+      ask.forEach((x, i) => S.push({ say: `${y(F(x))} × ${F(f.q)} = ${a(F(x * f.q))}. ${cap1(W(x, f.big))} = ${a(W(x * f.q, f.sm))}.` + (i === ask.length - 1 ? SM.end('Every row uses the same rule.', `Times <b>${F(f.q)}</b> each time.`) : ''), D: { t: 'tab', h: hd, rows: rows(i + 1), ar: { x: `× ${F(f.q)}`, at: i + 1 }, hot: [i + 1, 1], st: 3 } }));
+      return { kind: 'table', eq: d => `${EQT(`1 ${f.big.sg}`)}${TK.EQ.op('=')}${TK.EQ.g(W(f.q, f.sm))}`, steps: S };
+    }
+    function unitW(u) { return nm(u) ? u.ab : u.pl; }
+  }
+  const EQT = t => `<span class="eq-op">${esc(t)}</span>`;
+  // a rate, a recipe, a ratio (the set-up's own words): a table with the same × or ÷ on both sides
+  function ratio(s, I, Q, cfg) {
+    const NQ = TK.numsIn(I.text), f = cfg.factor, rs = cfg.rows, L = w => String(w), A = L(cfg.from), B = L(cfg.to), Al = A.toLowerCase(), Bl = B.toLowerCase();
+    if (!f || /th$|ths$|thirds|quarters|halves|fifths|parts|original|first/.test(Al)) return null;
+    const TF = /true or false|true false|truefalse/.test(Q); const one = w => ({ boxes: 'box', children: 'child', people: 'person' }[w] || w.replace(/s$/, ''));
+    const wA = n => /^(kg|g|qr)$/i.test(A) ? (A === 'QR' ? `QR ${money(n)}` : `${F(n)} ${A}`) : `${F(n)} ${n === 1 ? one(A) : A}`, unitB = (B.match(/\((.*)\)/) || [])[1], nB = B.replace(/ ?\(.*\)/, '');
+    const wB = n => B === 'QR' ? `QR ${money(n)}` : unitB ? `${F(n)} ${unitB} ${nB}` : /^(kg|g|cm|m|degrees)$/.test(B) ? `${F(n)} ${B}` : `${F(n)} ${n === 1 ? one(B) : B}`;
+    if (A === 'makes') return ratioRun('people');
+    return ratioRun(A);
+    function money(n) { return Number.isInteger(R3(n)) ? F(n) : R3(n).toFixed(2); }
+    function ratioRun(A0) {
+      const wa = n => A0 === A ? wA(n) : `${F(n)} ${A0}`, inQ = x => NQ.some(z => Math.abs(z - x) < 1e-6);
+      // how many groups: the length is cut into equal parts (squares on a plan, pizzas for the money)
+      if (rs.some(x => typeof x !== 'number' || !Number.isFinite(x))) {
+        if (f < 1) return null;
+        const T = NQ.filter(x => x > f && Math.abs(x / f - Math.round(x / f)) < 1e-9).filter(x => SM.agrees(I, x / f))[0]; if (!T || T / f > 10) return null;
+        if (I.exact && /altogether/.test(Q)) return null;
+        const c = { up: 0, k: T / f, n: T / f, tot: T, rem: 0, f: { p: 1, q: f, big: { sg: one(A) }, sm: { sg: B } }, src: wB(T), e2: '=', W: (n, u) => u === c.f.big ? wA(n) : wB(n) };
+        return { kind: 'groups', eq: d => `${TK.EQ.g(F(T))}${TK.EQ.op('÷')}${TK.EQ.g(F(f))}${TK.EQ.op('=')}${TK.EQ.a(F(T / f), d)}`, steps: [
+          { say: `1 ${one(A)} is ${y(wB(f))}.`, D: pic(Object.assign({}, c, { k: 1, n: 1, tot: f, up: 1 }), 2, { cap: '' }) }, { say: `We have ${y(wB(T))}. Draw one long bar.`, D: pic(c, 1) },
+          { say: `Cut off ${g(wB(f))} each time. Each piece is ${o('1 ' + one(A))}. Count: ${upto(1, T / f)}.`, D: pic(c, 2) }, { say: `${F(T)} ÷ ${F(f)} = ${a(F(T / f))}. So it is ${a(wA(T / f))}.` + SM.end(`${F(T / f)} groups of ${F(f)} make ${F(T)}.`, `<b>${F(T / f)}</b> groups of <b>${F(f)}</b>.`), D: pic(c, 3) }] };
+      }
+      let X = rs.slice(); const nB2 = x => R3(x * f);
+      if (!(inQ(X[0]) && inQ(nB2(X[0])))) { const ok17 = I.exact && X.length > 1 && X.slice(1).every(x => x === 1 || inQ(nB2(x)) || I.ans.some(z => Math.abs(z - nB2(x)) < 1e-6)); const b = NQ.find(x => !X.includes(x) && inQ(nB2(x)) && x !== nB2(x)); if (b) X.unshift(b); else if (!ok17 && !(X[0] === 1 && inQ(nB2(1)))) return null; }
+      if (X.length < 2 || X.length > 6) return null;
+      if (/degrees/.test(B) && inQ(360)) { /* 36 children are 360 degrees */ }
+      // the parts of a recipe: every amount named with the first number
+      let cols = [{ h: cap1(A0), n: x => x, w: wa }, { h: cap1(B), n: nB2, w: wB }];
+      const rc = [...I.low.matchAll(/(\d[\d,.]*) (?:(g|ml) )?(flour|eggs?|milk|butter|oats|water|rice|onions?|tea|chickpeas|sugar|tomatoes|carrots)/g)].map(m => ({ v: nOf(m[1]), u: m[2] === 'ml' ? 'mL' : m[2] || '', w: m[3] })), sn = new Set(), rec = rc.filter(z => { if (sn.has(z.w.replace(/s$/, ''))) return 0; sn.add(z.w.replace(/s$/, '')); return 1; });
+      if (/people|cups|makes/.test(A) && rec.length > 1 && rec.length < 4 && !TF) cols = [cols[0]].concat(rec.map(z => ({ h: cap1(z.w) + (z.u ? ` (${z.u})` : ''), n: x => R3(x * z.v / X[0]), w: n => `${F(n)}${z.u ? ' ' + z.u : ''} ${n === 1 ? z.w.replace(/s$/, '') : z.w}` })));
+      const ask = X.slice(1), step = [], known = X.map((x, i) => i ? inQ(x) : true); let flip = false;
+      if (cols.length === 2 && !ask.every(inQ) && ask.every(x => inQ(nB2(x)))) flip = true;       // the second column is given: find the first
+      const src = flip ? 1 : 0, dst = flip ? 0 : 1; void known;
+      const last = X[X.length - 1], fin = cols.slice(1).map(c => c.n(last));
+      if (TF ? I.tf == null : !SM.agrees(I, flip ? last : fin) && !SM.agrees(I, ask.map(nB2)) && !(I.ans.length && ask.some(x => I.ans.includes(nB2(x))) && !TF)) return null;
+      const via = i => { for (let j = i - 1; j >= 0; j--) { const k = X[i] / X[j]; if (Math.abs(k - Math.round(k)) < 1e-9) return { j, op: '×', k: Math.round(k) }; if (Math.abs(1 / k - Math.round(1 / k)) < 1e-9) return { j, op: '÷', k: Math.round(1 / k) }; } return null; };
+      const V = X.map((_, i) => i ? via(i) : null); if (V.slice(1).some(v => !v)) return null;
+      const cell = (i, c, open) => { const n = cols[c].n(X[i]); return !open && i && (flip ? c === 0 : c > 0) ? '?' : /QR/.test(cols[c].h) ? money(n) : F(n); };
+      const rows = (upTo, vis) => X.slice(0, vis).map((_, i) => cols.map((_2, c) => cell(i, c, i < upTo))), hd = cols.map(c => c.h);
+      const kg = B === 'g' && inQ(R3(nB2(X[0]) / 1000)) && !inQ(nB2(X[0])) ? `${F(nB2(X[0]) / 1000)} kg = ${F(nB2(X[0]))} g. ` : '';
+      const S = [{ say: `${kg}${cap1(cols[0].w(X[0]))} ${/degrees/.test(B) ? 'are' : 'go with'} ${list(cols.slice(1).map(c => c.w(c.n(X[0]))))}.`, D: { t: 'tab', h: hd, rows: rows(1, 1), st: 0 } }];
+      const many = X.length > 4;
+      for (let i = 1; i < X.length; i++) {
+        const v = V[i], u = `${v.op} ${v.k}`, P0 = cols[src].n(X[v.j]), P1 = cols[src].n(X[i]), D = (o2, st) => ({ t: 'tab', h: hd, rows: rows(o2, i + 1), side: { a: v.j, b: i, l: src === 0 || o2 > i ? u : '', r: src === 1 || o2 > i ? u : '' }, hot: st === 3 ? [i, flip ? 0 : -1] : null, st });
+        if (many && i > 1) { if (i === 2) S.push({ say: `Now use 1 ${one(A)} for the other rows. Multiply each time by ${o(F(f))}.`, D: { t: 'tab', h: hd, rows: rows(X.length, X.length), st: 3, hot: [2, -2] } }); continue; }
+        if (X.length <= 3) S.push({ say: `Look at ${y(cols[src].w(P1))}. ${F(P0)} ${v.op} ${v.k} = ${F(P1)}.`, D: D(i, 1) });
+        S.push({ say: `Do the same on the other side: ${flip ? `${F(X[v.j])} ${u} = ${a(cols[0].w(X[i]))}` : cols.slice(1).map(c => `${/QR/.test(c.h) ? money(c.n(X[v.j])) : F(c.n(X[v.j]))} ${u} = ${a(c.w(c.n(X[i])))}`).join('. ')}.`, D: D(i + 1, 3) });
+      }
+      if (S.length > 6) return null;
+      const res = flip ? cols[0].w(last) : (ask.length > 1 && !many && ask.every(x => I.ans.includes(nB2(x))) && V.slice(1).every(v => v.j === 0) ? ask : [last]).map(x => cols.slice(1).map(c => c.w(c.n(x))).join(', ')).join('; ');
+      let v = ''; if (TF) { const cl = I.claim ? TK.numsIn(I.claim.say) : []; const ok = cl.length === 2 && Math.abs(nB2(cl[0]) - cl[1]) < 1e-6; if (cl.length !== 2 || !X.includes(cl[0]) || ok !== I.tf) return null; v = ` ${I.claim.who} says ${wB(cl[1])}. ${a(ok ? 'True' : 'False')}.`; }
+      S[S.length - 1].say += v + SM.end('Both sides change in the same way.', `Do the <b>same</b> to both sides.`);
+      return { kind: 'ratio', eq: d => `${TK.EQ.g(flip ? cols[1].w(cols[1].n(last)) : cols[0].w(last))}<span class="eq-op">:</span>${TK.EQ.a(res, d)}`, steps: S };
+    }
+  }
+  /* the step's picture. Orange = the big unit, green = the small unit, yellow = given, blue = the answer */
+  const CO = { o: ['#ffd8b5', '#e07a1f'], g: ['#cdeedb', '#1e8a4c'], p: ['#e6d9fb', '#7b4fd1'], y: ['#fde68a', '#d4a514'], b: ['#dbe8fb', '#1857b8'], w: ['#fff', '#7b8896'] }, INK = '#1d2733', DW = 600;
+  const fit = (t, w, max) => Math.max(15, Math.min(max, w / (String(t).length * 0.56 + 0.4)));
+  const tx = (t, x, yy, fs, o2) => { o2 = o2 || {}; return `<text x="${x.toFixed(1)}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" font-weight="800" fill="${o2.c || INK}" text-anchor="${o2.a || 'middle'}" dominant-baseline="middle"${o2.d || ''}>${esc(t)}</text>`; };
+  const bx = (x, yy, w, h, c, d, o2) => `<rect${d || ''} x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${Math.max(2, w).toFixed(1)}" height="${h}" rx="${Math.min(8, w / 3).toFixed(1)}" fill="${CO[c][0]}" stroke="${CO[c][1]}" stroke-width="4"${o2 || ''}/>`;
+  const pill = (t, cx, yy, c, d, max) => { const fs = fit(t, 540, max || 34), w = t.length * fs * 0.58 + 36; return `<g${d || ''}>${bx(cx - w / 2, yy - fs * 0.78, w, +(fs * 1.56).toFixed(1), c)}${tx(t, cx, yy, fs, { c: c === 'b' ? CO.b[1] : INK })}</g>`; };
+  function drawDm(ctx, D) {
+    let g = '', H = 300;
+    if (D.t === 'cut') {
+      const w = 560 / D.k, x0 = 20; g += `<g data-top="1">${bx(x0, 20, 560, 92, 'o')}${tx(D.top, 300, 66, 44)}</g>`;
+      if (D.st >= 2) { for (let i = 0; i < D.k; i++) { const t = F((i + 1) * D.e); g += `<g data-part="${i}">${bx(x0 + i * w, 124, w, 92, 'g')}${tx(t, x0 + (i + 0.5) * w, 170, fit(t, w - 6, 40), { c: D.st === 3 && i === D.k - 1 ? CO.b[1] : INK })}</g>`; } g += D.st === 3 ? pill(`${D.top} = ${D.tot}`, 300, 268, 'b', ' data-ans="1"', 38) : tx(`Each part: ${D.each}`, 300, 262, 32); }
+      H = D.st >= 2 ? 304 : 304;
+    } else if (D.t === 'blk') {
+      const whole = Math.floor(D.k + 1e-9), fr = D.k - whole, C = []; for (let i = 0; i < whole; i++) C.push({ f: 1, o: D.bw, g: D.sw, c: i + 1 });
+      if (fr > 1e-6) C.push({ f: fr, o: D.frac[0], g: D.frac[1], c: D.k }); if (D.rem) C.push({ f: D.rem / D.q, g: D.rw, r: 1 });
+      const per = C.length <= 5 ? C.length : Math.ceil(C.length / 2), R = []; for (let i = 0; i < C.length; i += per) R.push(C.slice(i, i + per));
+      const vw = c => Math.max(0.52, c.f), units = Math.max(...R.map(r => r.reduce((t, c) => t + vw(c), 0)), whole ? 0 : 1), cw = Math.min(whole ? 210 : 440, 568 / units), h = R.length > 1 ? 50 : 72, tH = R.length > 1 ? 34 : 42; let yy = 8, i = 0;
+      const cp = D.st >= 3 ? (D.src2 || '') : D.cap; void cp;
+      if (D.cap) { g += pill(D.st === 3 && D.sum ? D.sum : D.cap, 300, yy + 28, D.st === 3 && D.sum ? 'b' : 'y', D.st === 3 ? ' data-ans="1"' : ' data-cap="1"'); yy += 66; }
+      const showO = D.up || D.st >= 2, showG = !D.up || D.st >= 2;
+      if (!whole && fr) g += `<rect x="${300 - cw / 2}" y="${yy}" width="${cw}" height="${2 * h}" rx="8" fill="none" stroke="#7b8896" stroke-width="3" stroke-dasharray="9 7"/>`;
+      R.forEach(r => { let x = whole ? (R.length > 1 ? 300 - cw * per / 2 : 300 - r.reduce((t, c) => t + vw(c), 0) * cw / 2) : 300 - cw / 2;
+        if (showG && !showO) { const w0 = r.reduce((t, c) => t + vw(c), 0) * cw; g += `<g data-bar="1">${bx(x, yy + h, w0, h, 'g')}${R.length === 1 && D.cap ? tx(D.cap, x + w0 / 2, yy + h * 1.5, fit(D.cap, w0 - 10, 40)) : ''}</g>`; }
+        r.forEach(c => { const w = cw * vw(c), lab = (t, y0) => { const p = /^(QR )?([\d.,]+) (.+)$/.exec(t); if (w < 92 && p && t.length > 7) { const f1 = Math.min(h * 0.4, fit(p[2], w - 6, 26)); return tx(p[2], x + w / 2, y0 + h * 0.3, f1) + tx(p[3], x + w / 2, y0 + h * 0.72, fit(p[3], w - 4, h * 0.36)); } return tx(t, x + w / 2, y0 + h / 2, fit(t, w - 8, 32)); };
+          if (showO && c.o) g += `<g data-o="${i}">${bx(x, yy, w, h, 'o')}${lab(c.o, yy)}</g>`;
+          if (showG && showO || showG && c.r && showO) g += `<g data-g="${i}">${bx(x, yy + h, w, h, 'g')}${lab(c.g, yy + h)}</g>`;
+          if (D.st >= 2) { const last = i === C.length - 1, t = D.up ? F(c.r ? D.tot : c.c * D.q) : c.r ? '+ ' + F(D.rem) : F(c.c * D.p); if (D.st === 3 || !last || whole > 1 || c.f < 1 || C.length === 1) g += tx(t, x + w / 2, yy + 2 * h + tH / 2, Math.min(30, fit(t, w, 30)), { c: last && D.st === 3 ? CO.b[1] : INK, d: ` data-n="${i}"` }); }
+          x += w; i++; }); yy += 2 * h + (D.st >= 2 || R.length > 1 ? tH : tH) + 6; });
+      if (D.tag) { g += `<g data-tag="1">${bx(30, yy + 4, 540, 58, D.good ? 'b' : 'w')}${tx(D.tag, 50, yy + 33, 30, { a: 'start' })}${tx(D.good ? 'True' : 'False', 550, yy + 33, 32, { a: 'end', c: CO.b[1] })}</g>`; yy += 70; }
+      if (D.done) { D.done.forEach((t, j) => { const L = j === D.done.length - 1, c2 = D.done.length > 1, x = c2 ? 152 + (j % 2) * 296 : 300, f = fit(t, 270, 27); g += `<g${L ? ' data-ans="1"' : ''}>${bx(x - 142, yy + 2 + Math.floor(j / 2) * 52, 284, 46, L ? 'b' : 'w')}${tx(t, x, yy + 25 + Math.floor(j / 2) * 52, f, { c: CO.b[1] })}</g>`; }); yy += Math.ceil(D.done.length / 2) * 52 + 4; }
+      H = Math.max(yy, 250);
+    } else if (D.t === 'tab') {
+      const nc = D.h.length, sd = D.side ? 96 : 6, ax = nc === 2 && !D.side ? 150 : 0, cw = (DW - 2 * sd - ax) / nc, rh = D.rows.length > 4 ? 52 : 68, X = c => sd + c * (cw + ax), y0 = 8;
+      const cl = c => c === 0 ? 'o' : c === 1 ? 'g' : 'p';
+      D.h.forEach((t, c) => { g += `<g>${bx(X(c), y0, cw, rh - 6, cl(c))}${tx(t, X(c) + cw / 2, y0 + rh / 2 - 3, fit(t, cw - 10, 30))}</g>`; });
+      D.rows.forEach((r, i) => { const yy = y0 + (i + 1) * rh; r.forEach((t, c) => { const q = t === '?', hot = D.st === 3 && D.hot && (D.hot[1] === -2 ? i >= D.hot[0] && c > 0 : D.hot[0] === i && (D.hot[1] === c || D.hot[1] === -1 && c > 0)); g += `<g data-r="${i}" data-c="${c}"${hot ? ' data-ans="1"' : ''}><rect x="${X(c)}" y="${yy}" width="${cw}" height="${rh - 6}" rx="8" fill="${hot ? CO.b[0] : '#fff'}" stroke="${hot ? CO.b[1] : q ? '#7b8896' : INK}" stroke-width="${hot ? 5 : 3}"${q ? ' stroke-dasharray="9 7"' : ''}/>${tx(t, X(c) + cw / 2, yy + rh / 2 - 3, fit(t, cw - 10, 40), { c: hot ? CO.b[1] : INK })}</g>`; }); });
+      if (D.ar && D.ar.x) D.rows.forEach((r, i) => { if (D.ar.at != null ? i !== D.ar.at : i === 0 && D.rows.length > 1) return; const yy = y0 + (i + 1) * rh + rh / 2 + 10, x1 = X(0) + cw + 12, x2 = X(1) - 12; g += `<g data-ar="1">` + W3.arrow(D.ar.back ? x2 : x1, yy, D.ar.back ? x1 : x2, yy, { head: 16, w: 5, cls: 'cv-xa' }) + tx(D.ar.x, (x1 + x2) / 2, yy - 26, fit(D.ar.x, ax - 14, 30)) + '</g>'; });
+      const S = D.side || (D.ar && D.ar.l ? null : null); if (S) { const ya = y0 + (S.a + 1) * rh + rh / 2 - 3, yb = y0 + (S.b + 1) * rh + rh / 2 - 3, arr = (x, dir, t, k) => t ? `<g data-side="${k}"><path d="M${x} ${ya} C${x + dir * 44} ${ya} ${x + dir * 44} ${yb} ${x + dir * 6} ${yb}" fill="none" stroke="#5b6b7c" stroke-width="5"/><path d="M${x + dir * 2} ${yb} l${dir * 16} -10 v20 z" fill="#5b6b7c"/><g><rect x="${x + dir * 50 - 40}" y="${(ya + yb) / 2 - 20}" width="80" height="40" rx="8" fill="#fff" stroke="#5b6b7c" stroke-width="3"/>${tx(t, x + dir * 50, (ya + yb) / 2, 27)}</g></g>` : ''; g += arr(sd - 2, -1, S.l, 'l') + arr(DW - sd + 2, 1, S.r, 'r'); }
+      H = y0 + (D.rows.length + 1) * rh + 6; if (H < 220) { H = 220; }
+    } else if (D.t === 'bars') {
+      const n = D.rows.length, rh = n <= 2 ? 118 : n === 3 ? 96 : 76, bh = n <= 2 ? 52 : n === 3 ? 40 : 30, fs = n <= 3 ? 32 : 27, x0 = D.num ? 66 : 14, bw = DW - x0 - 16, mx = Math.max(...D.rows.map(r => r.v), 1), C3 = ['o', 'g', 'p', 'y', 'w'];
+      D.rows.forEach((r, i) => { const yy = 6 + i * rh, win = D.win && D.win.includes(r.id), c = C3[r.id % 5], t = (r.who ? r.who + ': ' : '') + r.w;
+        g += `<g data-row="${r.id}">`; if (D.num) g += `<circle cx="32" cy="${yy + rh / 2 - 4}" r="22" fill="${CO.b[0]}" stroke="${CO.b[1]}" stroke-width="4"/>${tx(String(i + 1), 32, yy + rh / 2 - 4, 28, { c: CO.b[1] })}`;
+        if (r.v) g += tx(t, x0, yy + fs * 0.62, fit(t, bw, fs), { a: 'start', c: win && !D.num ? CO.b[1] : INK, d: ` data-lab="${r.id}"` });
+        else { const f = fit(t, bw - 40, n <= 3 ? 42 : 34), ph = Math.min(rh - 12, 74), w = t.length * f * 0.56 + 44; g += bx(300 - w / 2, yy + 2, w, ph, win && !D.num ? 'b' : r.w.includes('=') ? 'g' : 'y') + tx(t, 300, yy + 2 + ph / 2, f, { d: ` data-lab="${r.id}"` }); }
+        g += r.v ? `<rect data-vb="${r.id}" x="${x0}" y="${yy + fs * 1.25}" width="${Math.max(5, r.v / mx * bw).toFixed(1)}" height="${bh}" rx="4" fill="${CO[c][0]}" stroke="${win && !D.num ? CO.b[1] : CO[c][1]}" stroke-width="${win && !D.num ? 7 : 4}"/>` : ''; g += '</g>'; });
+      H = 6 + n * rh; if (D.tag) { g += pill(D.tag, 300, H + 26, 'b', ' data-ans="1"'); H += 58; } else if (D.sign) { const L = D.rows.map(r => r.w.split(' = ')[0]).join(` ${D.sign} `); g += pill(L, 300, H + 26, 'b', ' data-ans="1"'); H += 58; }
+    } else if (D.t === 'join') {
+      const x0 = 14, bw = 572, k = bw / D.tot, C3 = ['o', 'g', 'p'];
+      if (D.whole) {
+        g += `<g data-whole="1">${bx(x0, 14, bw, 84, 'o')}${tx(D.whole, 300, 56, 40)}</g>`;
+        if (D.parts.length) { let x = x0 + D.rv * k; g += `<g data-rest="1"><rect x="${x0}" y="126" width="${(D.rv * k).toFixed(1)}" height="84" rx="8" fill="${D.ans ? CO.b[0] : '#fff'}" stroke="${D.ans ? CO.b[1] : '#7b8896'}" stroke-width="5"${D.ans ? '' : ' stroke-dasharray="10 8"'}/>${tx(D.rest, x0 + D.rv * k / 2, 168, fit(D.rest, D.rv * k - 8, 38), { c: D.ans ? CO.b[1] : INK })}</g>`;
+          D.parts.forEach((p, i) => { const w = p.v * k; g += `<g data-cut="${i}">${bx(x, 126, w, 84, i ? 'p' : 'g')}${w > 60 ? tx(p.w, x + w / 2, 168, fit(p.w, w - 8, 34)) : ''}${w > 60 ? '' : tx('− ' + p.w, Math.min(x + w / 2, 580 - p.w.length * 9), 238 + (i ? 30 : 0), 27)}</g>`; x += w; }); }
+        H = D.parts.length > 1 ? 292 : 262;
+      } else { let x = x0; D.parts.forEach((p, i) => { const w = p.v * k; g += `<g data-pt="${i}">${bx(x, 30, w, 96, D.hot ? 'b' : C3[D.eq ? i % 2 : i])}${w > 66 || D.eq ? tx(D.eq && w < 100 ? p.w.replace(/ \D+$/, '') : p.w, x + w / 2, 78, fit(D.eq && w < 100 ? p.w.replace(/ \D+$/, '') : p.w, w - 8, 38)) : tx(p.w, Math.max(60, Math.min(540, x + w / 2)), 14, 26)}</g>`; x += w; });
+        g += `<path data-br="1" d="M${x0} 142 v18 h${bw} v-18" fill="none" stroke="${INK}" stroke-width="5"/>` + pill(D.lab, 300, 200, D.ans ? 'b' : 'w', D.ans ? ' data-ans="1"' : '', 38); H = 240; }
+    } else if (D.t === 'tf') {
+      const n = D.cards.length, h = n > 3 ? 76 : 92; D.cards.forEach((c, i) => { const yy = 6 + i * (h + 8), now = i === D.at;
+        g += `<g data-card="${i}"><rect x="6" y="${yy}" width="588" height="${h}" rx="10" fill="${now ? '#fffbea' : '#fff'}" stroke="${now ? CO.y[1] : '#7b8896'}" stroke-width="${now ? 6 : 3}"/>${tx(c.txt, 22, yy + (c.work ? h * 0.32 : h / 2), fit(c.txt, c.w ? 440 : 560, 34), { a: 'start' })}${c.work ? tx(c.work, 22, yy + h * 0.74, fit(c.work, c.w ? 440 : 560, 27), { a: 'start', c: '#176b3b', d: ` data-wk="${i}"` }) : ''}${c.w ? tx(c.w, 578, yy + h / 2, 36, { a: 'end', c: CO.b[1], d: ` data-tf="${i}"` }) : ''}</g>`; });
+      H = 6 + n * (h + 8);
+    }
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${DW} ${H.toFixed(0)}" xmlns="${NS}" role="img" aria-label="Convert units">${g}</svg>`; size(ctx, DW, H);
+  }
+  // what moves in a step: blocks come one by one, each is traded, bars grow, a row slides to its place
+  function moveDm(D) {
+    return (q, svg) => {
+      const A = s => [...svg.querySelectorAll(s)], one = s => svg.querySelector(s);
+      if (D.t === 'cut') { if (D.st === 1) q.grow(A('[data-top]')); else if (D.st === 2) q.appear(A('[data-part]'), { gap: Math.min(420, 3600 / D.k) }).fade(A('svg > text')); else q.light(A('[data-top] rect')).fade(A('[data-ans]')); }
+      else if (D.t === 'blk') {
+        const go = D.up ? A('[data-g]') : A('[data-o]');
+        if (D.st === 1) D.up ? q.fade(A('[data-cap]')).appear(A('[data-o]'), { gap: 260 }) : q.fade(A('[data-cap]')).grow(A('[data-bar]'), { ms: 900 });
+        else if (D.st === 2) { const ns = A('[data-n]'); if (D.cap) q.wait(150); go.forEach(e => { const i = e.dataset.g || e.dataset.o; q.grow(e, { from: D.up ? 'top' : 'bottom', ms: 420 }); const n = ns.find(z => z.dataset.n === i); if (n) q.fade(n, { ms: 220 }); }); if (!D.up && D.rem) q.light(A(`[data-g="${A('[data-g]').length - 1}"] rect`)); if (A('[data-ans]').length) q.fade(A('[data-ans]')); }
+        else { q.light(A('[data-g] rect')); q.fade(A('[data-ans]')); if (D.tag) q.fade(A('[data-tag]')); }
+      } else if (D.t === 'tab') {
+        const last = D.rows.length - 1;
+        if (D.st === 0) q.appear(A('[data-r]')); else if (D.st === 1) { q.appear(A(D.side || D.ar || D.rows.length < 3 ? `[data-r="${last}"]` : '[data-r]:not([data-r="0"])'), { gap: 250 }); if (D.side) q.fade(A('[data-side]')); }
+        else if (D.st === 2) q.fade(A('[data-ar], [data-side]'), { ms: 600 }); else { if (D.side && D.hot && D.hot[1] !== -2) q.fade(A(`[data-side="${D.hot[1] === 0 ? 'l' : 'r'}"]`), { ms: 600 }); else if (D.ar) q.fade(A('[data-ar]')); const h = A('[data-ans]'); h.forEach(e => q.move(e, D.hot && D.hot[1] === 0 ? { dx: 120, ms: 600 } : { dx: -120, ms: 600 })); }
+      } else if (D.t === 'bars') {
+        if (D.was) { const n = D.rows.length, rh = n <= 2 ? 118 : n === 3 ? 96 : 76; D.rows.forEach((r, i) => q.to(one(`[data-row="${r.id}"]`), [{ transform: `translate(0px,${(D.was.indexOf(r.id) - i) * rh}px)` }, { transform: 'translate(0px,0px)' }], { ms: 1100, with: i > 0 })); }
+        else if (D.win) { q.light(D.win.map(i => one(`[data-vb="${i}"]`) || one(`[data-row="${i}"] rect`))); if (D.base != null && one('[data-vb="0"]')) q.light(one('[data-vb="0"]'), { with: true }); q.fade(A('[data-ans]')); }
+        else if (D.chg) D.chg.forEach(i => { const e = one(`[data-lab="${i}"]`); q.swap(e, e.textContent.split(' = ')[0]).wait(300); });
+        else if (D.rows.some(r => r.v)) q.grow(A('[data-vb]'), { gap: 450, ms: 800 }); else q.appear(A('[data-row]'), { gap: 300 });
+      } else if (D.t === 'join') {
+        if (D.ans || D.hot) q.light(A(D.whole ? '[data-rest] rect' : '[data-pt] rect')).fade(A('[data-ans]')); else if (D.whole) D.parts.length ? q.move(A('[data-cut]'), { dy: -112, gap: 500 }).fade(A('[data-rest]')) : q.grow(A('[data-whole]'), { ms: 800 });
+        else { q.grow(A('[data-pt]'), { gap: D.eq ? 300 : 600 }).draw(A('[data-br]')); }
+      } else if (D.t === 'tf') { if (D.at < 0) q.appear(A('[data-card]')); else q.fade(one(`[data-wk="${D.at}"]`), { ms: 600 }).fade(one(`[data-tf="${D.at}"]`)); }
+      return q;
+    };
+  }
+  function demo(ctx, P) {
+    if (!ctx.start || !SM) return null;
+    const s = JSON.parse(ctx.start), c = s.raw || {}, u = w => w === 'in' ? WU.inch : WU[SM.lower(w || '')], A = u(c.from), B = u(c.to); let p = null;
+    if (c.from) c.ratio = !A || !B || A.fam !== B.fam && !{ 'CL,L': 1, 'CW,M': 1, 'L,CL': 1, 'M,CW': 1 }[A.fam + ',' + B.fam];
+    try { p = planOf(s, SM.info(P), c); } catch (e) { p = null; }
+    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+  }
   const def = {
+    demo,
     key: 'convert', title: 'Convert units', icon: '⇄', place: 'tab', kit: 'Table', headH: 0, winId: 'p-convert',
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg) {
@@ -30,7 +498,7 @@
       const guess = /capacity|cup|quart|gallon/i.test(title) ? 'gal-qt' : /weight|pound|ounce/i.test(title) ? 'lb-oz' : /mass|gram/i.test(title) ? 'kg-g' : /time|minute|hour/i.test(title) ? 'h-min' : /metric|meter|centimet/i.test(title) ? 'm-cm' : 'ft-in';
       const pair = CONV().some(c => c[0] === cfg.pair) ? cfg.pair : guess, p = CONV().find(c => c[0] === pair) || CONV()[0];
       const rows = (Array.isArray(cfg.rows) ? cfg.rows : [1, 2, 3, 4]).map(x => num(x)).filter(Number.isFinite).slice(0, ROWS);
-      return { pair: cfg.from || cfg.to || cfg.factor ? '' : pair, big: cfg.from || p[1], small: cfg.to || p[2], f: num(cfg.factor) || p[3], rows: rows.length ? rows : [1, 2, 3, 4], rev: cfg.hideF ? {} : { f: true } };
+      return { pair: cfg.from || cfg.to || cfg.factor ? '' : pair, big: cfg.from || p[1], small: cfg.to || p[2], f: num(cfg.factor) || p[3], rows: rows.length ? rows : [1, 2, 3, 4], rev: cfg.hideF ? {} : { f: true }, raw: cfg.factor ? { from: cfg.from, to: cfg.to, factor: num(cfg.factor), rows: cfg.rows || [] } : undefined };
     },
     // the numbers are on the picture (the rows, the × factor, the answers on show): no readings under it
     read: () => [],
@@ -78,6 +546,7 @@
     summary: ctx => { const s = ctx.s; return { pair: s.pair, big: s.big, small: s.small, factor: s.f, rows: s.rows.slice(), shown: s.rows.map((x, i) => ctx.shown('r' + i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     geoH: s => Y0 + (s.rows.length + 1) * RH + 8,
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, sel = ctx.sel || {}, H = this.geoH(s), fOn = ctx.shown('f');
       const fs = t => t.length > 9 ? 30 : t.length > 7 ? 36 : 44;
       const cell = (id, x, y, txt, cls, q) => { const c = s.col[id]; return `<g data-cell="${id}"${q ? ` data-q="${q}"` : ''}><rect class="cv-c ${cls}${sel.cell === id ? ' hi' : ''}" x="${x}" y="${y}" width="${CW}" height="${RH}"${c ? ` style="fill:${c}"` : ''}/>` +

@@ -21,6 +21,29 @@
   const pt = (deg, r) => [CX + r * Math.sin(deg * Math.PI / 180), CY - r * Math.cos(deg * Math.PI / 180)];
   // "1:30" or 1.5 (minutes) -> seconds
   const secs = v => { const m = String(v == null ? '' : v).match(/^\s*(\d+):(\d{1,2})\s*$/); if (m) return +m[1] * 60 + +m[2]; const x = num(v, NaN); return Number.isFinite(x) ? Math.round(x * 60) : NaN; };
+/*DM*/
+  /* ---------------- Show me (Tim, 22 Dec): minutes to seconds (one full turn of the dial is 60), and which time is longer or
+     shorter. D: dials [{ t under it, s in it, on (the ring is full), c }], ring (index), foot. */
+  const SM = window.AwsajSM, dq = () => window.AwsajDataQ, DW = 620;
+  function planOf(I) {
+    if (!I) return null; const { y, o, g, a } = SM, E = TK.EQ, Q = I.low, near = SM.lower(I.exact ? I.answer : [I.answer].concat(I.how).join(' ; ')), nums = TK.numsIn(near), op = t => `<span class="eq-op">${t}</span>`, out = (kind, L, eq) => ({ kind, eq, L });
+    const yn = (I.answer.match(/^\s*(?:circle )?(true|false)\b/i) || near.match(/circle (true|false)/) || [])[1], W = yn && yn[0].toUpperCase() + yn.slice(1).toLowerCase(), m = Q.match(/\b([1-5]) minutes? ?(?:=|is) ?(\d+)? ?seconds/), U = { second: 1, minute: 60, hour: 3600 };
+    if (m) { const n = +m[1], t = n * 60, cl = m[2] && /true or false/.test(Q); if (cl ? (!W || (+m[2] === t) !== (W === 'True')) : !nums.includes(t)) return null; const D = (k, X) => Object.assign({ dials: Array.from({ length: n }, (_, i) => ({ t: i < k ? '60 seconds' : '1 minute', s: i < k ? String((i + 1) * 60) : '', on: i < k, c: 'o' })) }, X), L = [{ say: n > 1 ? `There are ${y(n + ' minutes')}.` : `This is ${y('1 minute')}. It is 1 full turn of the dial.`, D: D(0) }];
+      for (let i = 1; i <= n; i++) L.push({ say: i === 1 ? `1 full turn is ${o('60 seconds')}.` : `Turn ${i}: ${(i - 1) * 60} + 60 = ${o(i * 60)}.`, D: D(i) }); if (L.length > 5) return null; L.push({ say: cl ? `1 minute is ${t} seconds. ${a(W)}.` + SM.end('The dial has 60 seconds in 1 full turn.', `1 minute is <b>60 seconds</b>.`) : `${n} minute${n > 1 ? 's' : ''} = ${a(t + ' seconds')}.` + SM.end(n > 1 ? `${n} × 60 = ${t}.` : 'The dial has 60 seconds in 1 full turn.', `${n} minute${n > 1 ? 's are' : ' is'} <b>${t} seconds</b>.`), D: D(n, { foot: { t: cl ? W : n > 1 ? `${n} × 60 = ${t} seconds` : '1 minute = 60 seconds', c: 'a' } }) }); return out('secs', L, d => cl ? `${op('Is it true?')}${E.a(W, d)}` : `${E.g(n + (n > 1 ? ' minutes' : ' minute'))}${op('=')}${E.a(t + ' seconds', d)}`); }
+    const c2 = [...new Set((Q.match(/1 (?:second|minute|hour)(?![a-z])/g) || []))], lg = /longer/.test(Q), sh = /shorter/.test(Q); if (c2.length !== 2 || lg === sh || /hand/.test(Q)) return null;
+    const v = c2.map(t => U[t.slice(2)]), big = v[0] > v[1] ? 0 : 1, tf = Q.match(/1 (second|minute|hour) is (longer|shorter) than 1 (second|minute|hour)/), win = tf ? null : c2[lg ? big : 1 - big]; if (tf ? !W || ((tf[2] === 'longer') === (U[tf[1]] > U[tf[3]])) !== (W === 'True') : !near.includes(win)) return null;
+    const S = c2.slice().sort((p, z) => U[p.slice(2)] - U[z.slice(2)]), B = S[1], small = S[0], how = B === '1 hour' ? (small === '1 minute' ? '60 minutes' : '3,600 seconds') : '60 seconds', D = X => Object.assign({ dials: [{ t: small, s: '1', on: 1, sm: 1, c: 'o' }, { t: B, s: how.split(' ')[0], u: how.split(' ')[1], c: 'g' }] }, X), D2 = X => { const z = D(X); z.dials[1].on = 1; return z; };
+    return out('compare', [{ say: `This is ${o(small)}. It is 1 small mark on the dial.`, D: D() }, { say: `${B} is ${g(how)}. That is 1 full turn.`, D: D2() }, { say: tf ? `${B} is longer than ${small}. ${a(W)}.` + SM.end(`${B} is ${how}.`, `${B} is <b>longer</b>.`) : `The ${lg ? 'longer' : 'shorter'} time is ${a(win)}.` + SM.end(`${B} is ${how}.`, `<b>${win}</b> is ${lg ? 'longer' : 'shorter'}.`), D: D2({ ring: tf ? null : lg ? 1 : 0, foot: { t: tf ? W : win, c: 'a' } }) }], d => tf ? `${op('Is it true?')}${E.a(W, d)}` : `${op(lg ? 'Longer =' : 'Shorter =')}${E.a(win, d)}`);
+  }
+  function drawDm(ctx, D) {
+    const { PAL, txt, foot } = dq(), n = D.dials.length, ft = D.foot ? 60 : 0, sw = DW / n, r = Math.min(104, sw * 0.4, (316 - ft - 52) / 2), H = 2 * r + 60 + ft, cy = r + 12;
+    let g = ''; D.dials.forEach((d, i) => { const cx = sw * (i + 0.5), P = PAL[d.c], rr = r - 14, tk = Array.from({ length: 60 }, (_, k) => { const q = k * Math.PI / 30, r1 = r - 3, r2 = r - (k % 5 ? 8 : 15); return `M${(cx + r1 * Math.sin(q)).toFixed(1)} ${(cy - r1 * Math.cos(q)).toFixed(1)}L${(cx + r2 * Math.sin(q)).toFixed(1)} ${(cy - r2 * Math.cos(q)).toFixed(1)}`; }).join('');
+      g += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="#1d2733" stroke-width="3"/>`; if (d.on) { const e = d.sm ? Math.PI / 30 : Math.PI * 1.9999, x = cx + (rr - 12) * Math.sin(e), y = cy - (rr - 12) * Math.cos(e); g += `<path data-turn="${i}" d="M${cx} ${(cy - rr + 12).toFixed(1)} A${(rr - 12).toFixed(1)} ${(rr - 12).toFixed(1)} 0 ${d.sm ? 0 : 1} 1 ${x.toFixed(2)} ${y.toFixed(2)}" fill="none" stroke="${P[0]}" stroke-width="22"/>`; } g += `<path d="${tk}" stroke="#1d2733" stroke-width="2"/>`;
+      if (d.s && d.on) g += txt(cx, cy + (d.u ? -10 : 0), d.s, r * 0.42, P[1], 'middle', `data-in="${i}"`) + (d.u ? txt(cx, cy + 22, d.u, 21, P[1], 'middle', `data-in="${i}"`) : ''); g += txt(cx, cy + r + 26, d.t, Math.min(28, sw / 7)); if (D.ring === i) g += `<circle data-rg="1" cx="${cx}" cy="${cy}" r="${r + 6}" fill="none" stroke="#1857b8" stroke-width="6"/>`; });
+    dq().put(ctx, `<svg viewBox="0 0 ${DW} ${H.toFixed(1)}" xmlns="${NS}" role="img" aria-label="Timer dials">${g}${foot(D, DW, H)}</svg>`, DW, H);
+  }
+  const moveDm = (D, P) => (q, svg) => { const all = k => [...svg.querySelectorAll(`[data-${k}]`)], was = i => P && P.dials[i] && P.dials[i].on; D.dials.forEach((d, i) => { if (d.on && !was(i)) { q.draw(svg.querySelector(`[data-turn="${i}"]`), { ms: d.sm ? 600 : 1800 }); q.appear(all('in').filter(e => +e.dataset.in === i)); } }); if (D.ring != null) q.draw(svg.querySelector('[data-rg]'), { ms: 800 }); if (D.foot) q.fade(all('foot'), { ms: 500 }); if (!P) q.fade(all('in'), { ms: 300 }); return q; };
+/*DM*/
   const def = {
     key: 'timer', title: 'Timer', icon: '⏱', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-timer', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.45, 560),
@@ -74,7 +97,9 @@
     note(ctx) { const s = ctx.s; return !s.run && left(s) === 0 ? '<span class="w2-big">Time is up!</span>' : ''; },
     summary: ctx => { const s = ctx.s; return { total: s.total, left: left(s), run: s.run, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     ang(s, t) { return Math.min(360, t / 3600 * 360 * (s.total > 600 ? 1 : 6)); },
+    demo(ctx, P) { return SM && dq() ? dq().demo(ctx, planOf(dq().info(P)), moveDm) : null; },
     draw(ctx) {
+      if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, t = left(s), c = s.col.d || '#e5484d', a = this.ang(s, t);
       // laid out for the room's shape (Tim, 4 Dec: the picture fills the tool area): a wide room has the time left (and the
       // time used) in big digits beside the dial, a square or tall room has them on the dial
