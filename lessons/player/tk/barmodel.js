@@ -184,7 +184,7 @@
   // problems a plain set-up can not say: read from the words
   function special(L, text, ans, P) {
     L = L.raw || L;
-    const BS = window.AwsajBarShow, F = v => fmtU(v, ''), n0 = t => num(String(t).replace(/,/g, '')), D = { text, grade: P.grade }, ps = Array.isArray(L.parts) ? L.parts : [], uw = L.unit ? W1.unitWord(L.unit) : '', U = v => uw ? F(v) + (uw === '°' ? '°' : ' ' + uw) : F(v);
+    const BS = window.AwsajBarShow, F = v => fmtU(v, ''), n0 = t => num(String(t).replace(/,/g, '')), D = { text, grade: P.grade }, ps = Array.isArray(L.parts) ? L.parts : [], uw = L.unit ? W1.unitWord(L.unit) : '', U = v => uw ? F(v) + (/^[°%]$/.test(uw) ? uw : ' ' + uw) : F(v);
     const has = v => !ans.length || ans.some(a => near(a, v));
     // 6,253 ÷ 4 = 1,563 r 1
     const rm = /^(\d[\d,]*) r (\d+)$/.exec(String(L.answer || '').trim()), g = num(L.groups), t = num(L.total);
@@ -192,6 +192,24 @@
     // write the equation, or the expression, of a bar
     const ls = (L.mode === 'partwhole' ? ps : L.mode === 'equal' && LET.test(L.each) ? Array(num(L.groups) || 0).fill(L.each) : []).filter(v => LET.test(v)), cs = L.mode === 'partwhole' ? ps.filter(v => !LET.test(v)).map(num) : [], T = L.mode === 'equal' ? L.total : L.whole;
     if (ls.length && ls.length < 9 && new Set(ls).size === 1 && cs.length < 2 && cs.every(v => v > 0) && (isQ(T) || T == null || fin(num(T))) && /\bwrite\b[^.?]*\b(equation|expression)|\bform\b/i.test(text.replace(/Form equations/g, '')) && !/\b(solve|find)\b/i.test(text) || ls.length > 1 && isQ(T) && new Set(ls).size === 1 && !cs.length && /=/.test(text)) return BS.equation(D, ls[0], ls.length, cs[0] || 0, isQ(T) || T == null ? null : num(T), F);
+    // "3y + 4 + 2y", "x, times 3, add 2": the same letters put together, then the numbers
+    if (L.mode === 'partwhole' && isQ(L.whole) && L.answer != null || /\bsimplify\b/i.test(text) && L.mode === 'partwhole') {
+      const tm = ps.map(v => /^(\d*)([a-z])$/.exec(String(v))), k = tm.filter(Boolean), c = ps.filter((v, i) => !tm[i]).map(num);
+      if (k.length && new Set(k.map(m => m[2])).size === 1 && c.length < 2 && c.every(v => v > 0)) { const m = sum(k.map(z => +(z[1] || 1))); if (m > 1 && m < 9) return BS.equation(D, k[0][2], m, c[0] || 0, null, F); }
+    }
+    // ratios
+    const RN = '([A-Za-z]+)', r2 = new RegExp(`${RN} : ${RN}(?: : ${RN})? = (\\d+) : (\\d+)(?: : (\\d+))?`).exec(text), rw = /\bratio\b/i.test(text) && L.mode === 'partwhole' && ps.length < 4 && ps.map(num).every(v => Number.isInteger(v));
+    if (r2) {
+      const nm = [r2[1], r2[2], r2[3]].filter(Boolean), v = [r2[4], r2[5], r2[6]].filter(Boolean).map(Number), at = w => nm.findIndex(n => n.toLowerCase() === String(w || '').toLowerCase()), mo = /(\d+) more ([a-z]+) than ([a-z]+)/i.exec(text), wt = /find the (?:number of )?([a-z]+)\b/i.exec(text), fw = /fraction (?:that is|of|are) ([a-z]+)/i.exec(text);
+      if (nm.length === v.length) {
+        if (/fraction/i.test(text)) return BS.ratio(D, nm, v, 'part', { want: fw && at(fw[1]) >= 0 ? at(fw[1]) : null });
+        if (mo && nm.length === 2 && at(mo[2]) >= 0 && v[at(mo[2])] > v[1 - at(mo[2])]) return BS.ratio(D, nm, v, 'diff', { d: +mo[1], want: wt && at(wt[1]) >= 0 ? at(wt[1]) : null });
+      }
+    } else if (rw && /\bwrite\b|=\s*\?/i.test(text)) {
+      const q = new RegExp(`${RN} : ${RN}(?: : ${RN})?`).exec(text) || /\bratio of ([A-Za-z]+) to ([A-Za-z]+)(?: to ([A-Za-z]+))?/.exec(text), nm = q && [q[1], q[2], q[3]].filter(Boolean);
+      if (nm && nm.length === ps.length) return BS.ratio(D, nm, ps.map(num), 'write');
+    }
+    const ev = /for every/i.test(text) && /(\d+) ([a-z]+)(?: [a-z]+)? and (\d+) ([a-z]+)/i.exec(text); if (ev && +ev[1] !== +ev[3]) { const q = BS.forEvery(D, [ev[2], ev[4]], [+ev[1], +ev[3]]); if (q) return q; }
     // two unknowns: both together, and how they compare
     const N = '([A-Za-z]+)', tot = /\b([a-z]) \+ ([a-z]) = (\d[\d,]*)/.exec(text) || /\bsum of ([a-z]) and ([a-z]) is (\d[\d,]*)/.exec(text), inAll = /(?:they|there) (?:have|are|has|collect|score|read)\s+(\d[\d,]*) [a-z]+(?: [a-z]+)? ?(?:altogether|in total|in all|\.)/i.exec(text), df = new RegExp('\\b([a-z]) is (\\d[\\d,]*) (more|less|greater) than ([a-z])\\b').exec(text), tm = /\b([a-z]) is (double|twice|(\d+) times) ([a-z])\b/.exec(text), pl = /(\d[\d,]*) more ([a-z]+) than ([a-z]+)/.exec(text), as = /\b([A-Z][a-z]+) has (twice|double|(\d+) times) as many [a-z]+ as ([A-Z][a-z]+)/.exec(text);
     // "983 + 410 or 983 + 510, which is greater?": the set-up is the first sum, the second one is next to it
@@ -225,12 +243,28 @@
     const z = r.steps[r.steps.length - 1]; z.say = z.say.replace(/(?:The missing part|One part|The whole) is (<span class="dm-a">)/, `So <b>${x}</b> = $1`);
     return Object.assign(r, { pics, eq: done => eq(done).replace(/>\?</g, `>${x}<`) });
   }
+  /* a set-up can say, in the problem's own words, what the bar works out: fits: "3 packs of 16 cards. How many cards?".
+     It is for a problem whose words the tool can not read (a picture's numbers, a first step). The bar works that sentence,
+     its answer is the set-up's answer (gets: 60 when the
+     bar goes on past the "?", as in 20% of 300), and then: "Take away 9." says what comes next, on the last step. */
   function demo(ctx, P) {
     if (!ctx.start || !window.AwsajBarShow) return null;
+    const c0 = ctx.loaded || {}, own = c0.raw && c0.raw.fits ? c0.raw : c0.fits ? c0 : null;
+    if (!own) return plans(ctx, P);
+    const A = num(own.gets != null ? own.gets : own.answer), r = plans(Object.assign(Object.create(ctx), { loaded: Object.assign({}, own, { raw: undefined }) }), Object.assign({}, P, { text: String(own.fits), ex: null, exA: null, ans: fin(A) ? [A] : [], gives: numsOf(own.fits) }));
+    if (r && own.then) { const e = r.steps[r.steps.length - 1]; e.say = e.say.replace('<!--end-->', `<br><b>${W1.esc ? W1.esc(own.then) : String(own.then).replace(/[&<>]/g, '')}</b><!--end-->`); }
+    return r;
+  }
+  function plans(ctx, P) {
     const text = String(P.text || ''), { L, x, many } = ready(ctx.loaded || {}, text), ans = P.ans && P.ans.length ? P.ans : worked(text), raw = L.raw, sp = special(ctx.loaded || {}, text, ans, P); if (sp) return sp;
     for (const c of raw ? asks(raw, text, ans) : asks(L, text, ans)) {
       const S = def.init(c, ctx); S.st = S.st || {};
       const r = planFor(S, c, many ? Object.assign({}, P, { many }) : P); if (r) return x ? named(r, x, many) : r;
+    }
+    // a longer problem: the set-up works out one number the problem asks for on the way (Spent, then Left); its steps say so
+    if (!x) for (const c of raw ? asks(raw, text, ans) : asks(L, text, ans)) {
+      const S = def.init(c, ctx); S.st = S.st || {};
+      const r = planFor(S, c, Object.assign({}, P, { part: 1 })); if (r) return r;
     }
     return null;
   }
@@ -286,7 +320,7 @@
     const strQ = it.some(x => typeof x.v === 'string' && /^QR \d/.test(x.v)), money = strQ ? 'QR' : ['QR', '$', 'dh', '¢', 'c'].includes(unit) ? unit : '', uw = W1.unitWord(unit);
     // "78 min" asked for as "1 h 18 min" (4,300 m as 4 km 300 m)
     const BIG = { min: [60, 'h'], m: [1000, 'km'], g: [1000, 'kg'], mL: [1000, 'L'], cm: [100, 'm'], dh: [100, 'QR'] }[unit], hm = v => !!BIG && v > BIG[0] && ans.some((a, i) => i + 1 < ans.length && ans[i + 1] < BIG[0] && near(a * BIG[0] + ans[i + 1], v));
-    const F = v => mix ? mix(v) : fmtU(v, money), U = v => { const t = F(v); if (mix) return t; if (hm(v)) { const n = Math.floor(v / BIG[0]), g = v % BIG[0]; return unit === 'dh' ? `QR ${n} and ${g} dh` : `${n} ${BIG[1]} ${g} ${unit}`; } return !uw ? t : uw === '°' ? t + '°' : t + ' ' + uw; };
+    const F = v => mix ? mix(v) : fmtU(v, money), U = v => { const t = F(v); if (mix) return t; if (hm(v)) { const n = Math.floor(v / BIG[0]), g = v % BIG[0]; return unit === 'dh' ? `QR ${n} and ${g} dh` : `${n} ${BIG[1]} ${g} ${unit}`; } return !uw ? t : /^[°%]$/.test(uw) ? t + uw : t + ' ' + (v === 1 ? uw.replace(/([^s])s$/, '$1').replace(/(ch|sh)e$/, '$1') : uw); };
     const D = { text, grade: P.grade, many: P.many }, ang = unit === '°' || /angle|°/i.test(text), ns = numsOf(text);
     // algebra pairs ("3a + b = 12, find every pair"): many answers, no plan
     if (/\bpairs?\b/i.test(text) && (/\b\d*[a-z]\s*[+−-]\s*\d*[a-z]\b/i.test(text) || /\b(every|all|possible|find)\s+(the\s+)?pairs?\b/i.test(text))) return null;
@@ -297,12 +331,16 @@
     // a scale cut into equal parts: the set-up finds one part, the problem reads the arrow (3 parts along: 60)
     const one = S0.mode === 'share' && fin(A) && given && ans.length < 4 && /\b(scales?|arrows?|read the|interval|volume|jug|number line)\b/i.test(text) ? ans.filter(a => a >= A).map(a => rnd(a / A)) : null, gn0 = num((it.find(x => x.k === 'g') || {}).v), tn0 = num((it.find(x => x.k === 't') || {}).v);
     if (one && one.length && near(gn0 * A, tn0) && one.every(k => Number.isInteger(k) && k >= 1 && k <= gn0) && one[one.length - 1] > 1 && one[one.length - 1] < gn0) return window.AwsajBarShow.share(D, tn0, gn0, A, F, U, { a: one[one.length - 1], scale: one });
+    const pn = num((it.find(x => x.k === 'g') || {}).v), PT = P.part && given;
     if (fin(A) && given && ns.length && seen(A) && !near(z, A) && !giv.every(seen)) return null;
-    if (fin(A) && given && ns.length && !inAns(A) && giv.length && !giv.every(v => seen(v) || inAns(v))) return null;
+    if (fin(A) && given && ns.length && !inAns(A) && !fracOf(text, pn).length && giv.length && !giv.every(v => seen(v) || inAns(v))) return null;
+    const jump = v => S0.mode === 'share' && v > 1 && fin(A) && near(A, v) && /missing numbers?|number line|\barrows?\b|\bscales?\b|degrees/i.test(text) && ans.every(a => Number.isInteger(rnd(a / v)));
     // the plan's answer must be the problem's, when it says one (or the answer its author wrote in the set-up)
     let got = NaN;
     const ansOk = v => {
       got = v;
+      // one of the numbers on the way: in the answers, not in the question; or a jump all the answers are made of
+      if (PT) return giv.every(g => seen(g) || howOf(g, text) || S0.mode === 'share' && near(g, pn)) && !seen(v) && (!/\bpairs\b/i.test(text) && ans.length > 1 && inAns(v) && !near(z, v) || jump(v));
       if (fin(A) && near(A, v) || !ans.length) return true;
       if (mix || hm(v)) return inAns(v);
       if (!inAns(v)) return giv.every(g => seen(g) || howOf(g, text)) && !!next(v, z);
@@ -344,7 +382,7 @@
     // never find a number the question gives from one it does not
     const qx = text.lastIndexOf('?'), qn = qx > 0 ? numsOf(text.slice(0, qx)) : given ? ns : [], inQ = v => qn.some(n => near(n, v));
     if (qn.length && inQ(got) && !(ans.length && near(z, got)) && !fin(A) && giv.some(v => !inQ(v))) return null;
-    const nx = fin(z) && fin(got) && !(fin(A) && !inAns(A)) && !fracOf(text, num((it.find(x => x.k === 'g') || {}).v)).length ? next(got, z) : null;
+    const nx = !PT && fin(z) && fin(got) && !(fin(A) && !inAns(A)) && !fracOf(text, num((it.find(x => x.k === 'g') || {}).v)).length ? next(got, z) : null;
     if (nx) {
       D.mid = true; r = build();       // the first sum is not the answer: no "77 yellow"
       const BS = window.AwsajBarShow, D2 = { text: '', grade: P.grade }, [op, n] = nx;
@@ -359,6 +397,7 @@
     });
     // where a number the problem does not write comes from, said first
     if (how.length) { const f = how.join(', '), s0 = r.steps[0]; s0.say = `First: <b>${f}</b>. ` + s0.say; }
+    if (PT) { const e = r.steps[r.steps.length - 1], u = `<b>${F(got)}</b>`; e.say = e.say.replace('<!--end-->', (jump(got) ? ` Count in ${u}s to find the other numbers.` : /missing numbers|complete the/i.test(text) ? ' Now find the other numbers.' : /\b(circle|rows)\b/i.test(text) ? '' : ` Now use ${u} to finish the problem.`) + '<!--end-->'); }
     // never a number that is not a number: a NaN anywhere is no plan
     if (r.steps.some(s => /NaN|undefined/.test(s.say))) return null;
     // no answer to check against: every number the problem writes must be one the plan uses (6 cookies use 60 g, 240 g:
@@ -547,6 +586,7 @@
     hideAnswer(cfg, A) {
       // the set-up already asks for one value and says its answer: the other values are given (a step's answer is not a "?")
       if (cfg.answer != null && [cfg.whole, cfg.diff, cfg.total, cfg.groups, cfg.each].concat(cfg.parts || [], (cfg.bars || []).map(b => b && b.value)).some(isQ)) return cfg;
+      if (cfg.fits) return cfg;
       // the set-up as it came, for Show me: it hides the one value its plan finds (Try it hides every answer)
       if (!cfg.raw) { const raw = clone(cfg); cfg.raw = raw; }
       const q = v => v != null && !isQ(v) && A.hit(num(v));
