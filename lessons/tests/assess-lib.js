@@ -113,7 +113,7 @@
     const T = d.T || {}, W = d.W || {};
     let h = rule() + A().namesKey() + `<div class="al-lbl al-sec">GRADE LEVEL PATHWAY · ONE PAGE PER GRADE</div><div class="al-cards">`;
     GR.forEach(([g, l, n, c, t]) => { const B = gradeData(d, g, 'standard'), ex = B.filter(b => b.exam).length, u = B.reduce((m, b) => m + b.units.length, 0), q = B.reduce((m, b) => m + b.quizzes.length, 0);
-      h += `<button type="button" class="al-gc" data-al-grade="${g}" style="background:${c};color:${t}"><span class="al-gn">${esc(l)}</span><span class="al-gnm">${esc(n)}</span><span class="al-gsm">${ex ? plural(ex, 'domain assessment') + ' · ' : ''}${plural(u, 'unit assessment')} · ${q} weekly quizzes</span></button>`; });
+      h += `<button type="button" class="al-gc" data-al-grade="${g}" style="background:${c};color:#1A1614"><span class="al-gn">${esc(l)}</span><span class="al-gnm">${esc(n)}</span><span class="al-gsm">${ex ? plural(ex, 'domain assessment') + ' · ' : ''}${plural(u, 'unit assessment')} · ${q} weekly quizzes</span></button>`; });
     h += `<div class="al-gc al-gnote"><span class="al-gnm">Each grade page</span><span class="al-gsm">has three tabs: Standard, Priority and Essential. Pick the one your class or group follows.</span></div></div>`;
     h += `<div class="al-lbl al-sec">INTERVENTION PATHWAY · ONE PAGE PER STRAND</div><div class="al-cards">`;
     ST.forEach(([s, n, c]) => { const R = (((T.rung_tests || {}).rungs) || []).filter(r => r.strand === s), gs = GR.map(x => x[0]).filter(g => R.some(r => r.grade === g));

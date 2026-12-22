@@ -1,7 +1,7 @@
 /* One look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist). Loaded by assess.js.
    Strand assessment violet, unit and rung assessments teal, the last day (STOP) and the CCSS assessment red.
    Plain cards; the color is a stripe on the left and the filled buttons. */
-:root { --as-v: #6B4FBB; --as-v-bg: #F1EDFB; --as-t: #0F7C7A; --as-t-bg: #E6F4F3; --as-r: #B3261E; --as-r-bg: #FCEAE8;
+:root { --as-v: #6B4FBB; --as-v-bg: #F1EDFB; --as-t: #0E7270; --as-t-bg: #E6F4F3; --as-r: #B3261E; --as-r-bg: #FCEAE8;
   --as-card: #fff; --as-ink: #1A1614; --as-ink2: #4F473F; --as-line: #E0D8CC; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --as-v-bg: #2A2244; --as-t-bg: #123433; --as-r-bg: #3A1714;
   --as-card: #1C232B; --as-ink: #E8ECF0; --as-ink2: #AEB8C2; --as-line: #35404C; } }
@@ -167,7 +167,7 @@ button.as-b { font: inherit; font-weight: 700; font-size: 15px; cursor: pointer;
 .ab3-in { display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .ab3-blk { display: inline-grid; grid-template-columns: repeat(3, 150px); border: 3px solid #1A1614; border-radius: 4px; box-shadow: 5px 5px 0 #1A1614; overflow: hidden; background: #1A1614; }
 .ab3-p { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 52px; padding: 5px 12px; text-decoration: none; color: #fff !important; }
-.ab3-p small { font: 700 10px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
+.ab3-p small { font: 700 10px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; opacity: .95; }
 .ab3-p b { display: inline-flex; align-items: center; gap: 6px; font: 800 16.5px/1.1 Archivo, "Helvetica Neue", Arial, sans-serif; white-space: nowrap; }
 .ab3-paper { background: #2E7D32; } .ab3-board { background: #1A1614; border-left: 2px solid #3B322A; } .ab3-key { background: #5B3FA8; }
 a.ab3-p:hover { filter: brightness(1.15); } a.ab3-p:focus-visible { outline: 3px solid #F6C96A; outline-offset: -5px; }
