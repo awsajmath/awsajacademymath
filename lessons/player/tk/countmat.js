@@ -67,6 +67,14 @@
   }
   const label = (s, n) => P1.kindWord(s.kraw, n);
   const def = {
+    // Show me with the set-up's own things (one-to-one: touch each once, the last number tells how many)
+    demo(ctx, P) {
+      const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.target != null ? s0.target : s0.it.length + (s0.from || 0); if (s0.from || !s0.it.length && !/\b(0|zero|none|no|empty)\b/i.test(C.read(P).at)) return null;
+      const w = [label(s0, 1), label(s0, 2)], give = s0.target != null && !C.jobs(P).some(J => J.kind === 'count' && J.n === n);
+      if (give) { const J = { kind: 'count', n, give: 1 }, t = C.read(P).q; if (!new RegExp('(?<!\\d)' + n + '(?!\\d)').test(t) || !/\b(give|put|draw|color|colour|count|show|take|get|make|find|circle)\b/i.test(t)) return null; const sc = C.scenes(Object.assign({ out: s0.it.length }, J), w); return sc && C.fromScenes(J, sc, { hint: `Now you try: count out ${n}.` }); }
+      return C.things(ctx, P, w, J => /^(count|groups)$/.test(J.kind) ? n === J.n : J.kind === 'skip' ? !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : true, { set: { n } });
+    },
+    fromProb(c, P) { const C = window.AwsajCount, v = C && c.target == null && C.load(P, c, 'v'); return !v || v.b != null || v.a > 30 || v.a < 1 || +c.n === v.a ? null : Object.assign({}, c, { n: v.a }); },
     key: 'countmat', title: 'Counting mat', icon: '🍎', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-countmat', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.82, Math.max(760, geo(ctx.s).W * 1.1 + 60)),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
@@ -138,6 +146,7 @@
     },
     ra(s, rm) { Object.defineProperty(s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false }); },
     draw(ctx) {
+      const kr = ctx.s.kraw; if (window.AwsajCount.scene(ctx, { pic: () => P1.pic(kr, P1.kindCol(kr), -41, -41, 82) })) return;
       this.fit(ctx);
       const { s, v } = ctx, G = geo(s), pos = posOf(s, G), sel = new Set(ctx.sel && ctx.sel.ids || []), wig = ctx.wig; ctx.wig = null;
       let g = `<rect class="cm-mat" data-mat="1" x="4" y="4" width="${G.matW - 8}" height="${G.matH - 8}" rx="22"/>`;

@@ -39,9 +39,53 @@
     if (h.length >= 2 && h.every((x, i) => i === 0 || x < h[i - 1])) return true;
     try { const P = window.AwsajPlayer, pr = P && P.currentProblem ? P.currentProblem() : null; return !!(pr && /\bcount(s|ing)?\s+(back|down)\b|\bbackwards?\b/i.test([pr.text, pr.label].filter(Boolean).join(' '))); } catch (e) { return false; }
   }
+  /* Show me: the problem's own cards in a row. c.q: a card that is still a "?"; c.m: its part's colour; jumps between cards show 1 more */
+  const NCC = { o: ['#fbe3cf', '#e07a1f'], g: ['#d8efdf', '#1e8a4c'], a: ['#dbe8fb', '#1857b8'] };
+  function anim(ctx) {
+    const M = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), a = ctx._nc0, b = ctx._nc1; if (!M || !svg || !a || !b) return null; const q = M.seq(svg), el = v => svg.querySelector(`[data-ncv="${v}"]`);
+    const ks = Object.keys(b.at), mv = ks.filter(v => a.at[v] && Math.hypot(a.at[v][0] - b.at[v][0], a.at[v][1] - b.at[v][1]) > 1), nw = ks.filter(v => !a.at[v]), ch = ks.filter(v => a.at[v] && a.at[v][2] !== b.at[v][2] && !mv.includes(v));
+    mv.forEach((v, k) => q.move(el(v), { dx: a.at[v][0] - b.at[v][0], dy: a.at[v][1] - b.at[v][1], with: k > 0, ms: 800 })); if (b.jmp && !a.jmp) q.fade([...svg.querySelectorAll('[data-ncj]')], { gap: 260 });
+    if (nw.length) q.appear(nw.map(el), { gap: 240 }); if (ch.length) q.appear(ch.map(el), { gap: Math.min(520, 3600 / ch.length) }); return q.play();
+  }
+  const seqWords = t => t.replace(/\s+/g, ' ');
+  function plan(C, P, s0) {
+    const st = [], go = C.goer(st, anim), SP = C.SP, bl = x => SP('a', x), R = C.read(P), t = seqWords(R.q), Js = C.jobs(P), J = Js.find(x => /^(seq|nb|mid|inv|one)$/.test(x.kind)) || Js[0];
+    const has = v => new RegExp('(?<!\\d)' + v + '(?!\\d)').test(R.at + ' ' + (R.ans || []).join(' ')), known = /\d/.test(R.at + (R.ans || []).join(''));
+    const cards = (vs, hid) => S => { S.c = vs.map(v => ({ v, down: false, q: hid.includes(v) })); S.jmp = 0; S.sh = 1; }, open = (S, hs, m) => S.c.forEach(c => { if (hs.includes(c.v)) { c.q = false; c.m = m || 'a'; } }), jump = (S, d) => { S.jmp = d; };
+    const rng = (a, b) => Array.from({ length: Math.abs(b - a) + 1 }, (_, i) => a + (b < a ? -i : i));
+    // put the numbers in order
+    if (/\bin order\b|\border\b/i.test(t) && !/pictures?|days?|months?|\bfits?\b|circle all|which numbers?/i.test(t) && !(J && J.kind === 'seq')) {
+      const N = x => (x.match(/\d+/g) || []).map(Number), q = N(t.replace(/□/g, '')), A = N(R.at), dn = /(greatest|biggest|largest) first|start with the (greatest|biggest|largest)/i.test(t), srt = v => v.slice().sort((x, y) => dn ? y - x : x - y);
+      let v = q.length >= 3 && new Set(q).size === q.length ? q : A.length >= 3 && A.length <= 6 && srt(A).join() === A.join() ? null : null; if (!v && A.length >= 3 && A.length <= 6 && srt(A).join() === A.join() && new Set(A).size === A.length) { v = A.slice(1).concat(A[0]); }
+      if (!v || v.length > 6 || (A.length === v.length && srt(v).join() !== A.join())) return null; const o = srt(v), w = dn ? 'greatest' : 'smallest', J2 = { kind: 'order', o, dn };
+      go('Look at the numbers.', S => { cards(v, [])(S); }); const lift = (S, i) => { S.c = o.slice(0, i + 1).map(x => ({ v: x, down: false, m: 'a' })).concat(v.filter(x => !o.slice(0, i + 1).includes(x)).map(x => ({ v: x, down: false }))); };
+      go(`Find the ${w}: ${bl(o[0])}. Put it first.`, S => lift(S, 0)); go(`Find the ${w} of the rest: ${bl(o[1])}. Put it next.`, S => lift(S, 1)); if (o.length > 3) go(`Go on: ${o.slice(2, -1).map(bl).join(', ')}.`, S => lift(S, o.length - 2)); go(`${bl(o[o.length - 1])} is last. In order: ${o.map(bl).join(', ')}.`, S => lift(S, o.length - 1)); return [J2, st]; }
+    if (J && J.kind === 'mid') { const n = J.n; go(`Look: ${n} and ${n + 2}. One is missing.`, cards([n, J.r, n + 2], [J.r])); go(`1 more than ${n} comes next.`, S => jump(S, 1)); go(`${bl(J.r)} is between ${n} and ${n + 2}.`, S => open(S, [J.r])); return [J, st]; }
+    if (J && (J.kind === 'nb' || J.kind === 'inv' || J.kind === 'one')) { const n = J.n, w = J.kind === 'one' ? J.w : (J.kind === 'nb' ? J.dir > 0 : !J.up) ? 'more' : 'less', lo = Math.max(0, w === 'more' ? n - 2 : n - 1), hi = w === 'less' ? n + 2 : n + 1; if (n < 1 && w !== 'more') return null; const h = w === 'both' ? [n - 1, n + 1] : [w === 'more' ? n + 1 : n - 1];
+      go(`Find ${SP('o', n)}.`, S => { cards(rng(lo, hi), h)(S); S.c.find(c => c.v === n).m = 'o'; }); if (w !== 'more') { go('1 less is the card before.', S => { S.jv = [n, n - 1]; }); if (w === 'both') go(`1 less than ${n} is ${bl(n - 1)}.`, S => open(S, [n - 1])); } if (w !== 'less') go('1 more is the card after.', S => { S.jv = [n, n + 1]; });
+      go(J.kind === 'nb' ? `${bl(J.r)} comes ${J.dir > 0 ? 'after' : 'before'} ${n}.` : J.kind === 'inv' ? `1 ${J.up ? 'more' : 'less'} than ${bl(J.r)} is ${n}.` : `1 ${w === 'less' ? 'less' : 'more'} than ${n} is ${bl(w === 'less' ? n - 1 : n + 1)}.`, S => open(S, h)); return [J, st]; }
+    let v = null, hid = null, d = 1;
+    if (J && J.kind === 'seq' && J.v.length <= 10) { v = J.v; hid = v.filter((x, i) => J.hid[i]); d = J.d; }
+    else if (!J || J.kind === 'nb') { const h = s0.c.filter(c => c.down).map(c => c.v); if (h.length && s0.c.length <= 12 && h.length < s0.c.length && !s0.mix && /track|missing|count|complete|fill/i.test(t) && (!known || h.every(has))) { v = s0.c.map(c => c.v); hid = h; d = s0.desc ? -1 : 1; if (!s0.desc && /back/i.test(t) && !/count on|forward/i.test(t)) { v = v.slice().reverse(); d = -1; } } }
+    if (v) { const i0 = v.findIndex(x => !hid.includes(x)), m = Math.abs(d), J2 = J && J.kind === 'seq' ? J : { kind: 'seq', v, d, hid: v.map(x => hid.includes(x)) }; if (i0 < 0) return null; const kn = v.filter(x => !hid.includes(x)), fw = hid.filter(x => v.indexOf(x) > i0), bk = hid.filter(x => v.indexOf(x) < i0);
+      go(`Read the cards: ${kn.join(', ')}.`, cards(v, hid)); go(d > 0 ? `Count on. Each card is ${m} more.` : `Count back. Each card is ${m} less.`, S => { jump(S, d); const f = v.findIndex((x, i) => i > i0 && hid.includes(x)), c = S.c.find(q => q.v === (f > 0 ? v[f - 1] : v[i0])); if (c && !c.q) c.m = 'o'; }); const L = x => x.map(bl).join(', ');
+      if (fw.length) go(fw.length === 1 ? `After ${fw[0] - d} comes ${bl(fw[0])}.` : `Count ${d > 0 ? 'on' : 'back'}. The missing cards are ${L(fw)}.`, S => open(S, fw)); if (bk.length) go(`Look at the start. Before ${v[i0]} ${bk.length === 1 ? 'is' : 'are'} ${L(bk)}.`, S => open(S, bk)); return [J2, st]; }
+    if (J && J.kind === 'ord' && J.n <= 10) { const n = J.n; go('Start at the front.', S => { cards(rng(1, Math.max(n, Math.min(10, s0.c.length))), [])(S); }); go(`Count: ${rng(1, n).map(C.ordn).join(', ')}.`, S => { S.c.forEach(c => { if (c.v < n) c.m = 'g'; }); }); go(`Card ${n} is the ${bl(C.ordn(n))}.`, S => { S.c[n - 1].m = 'a'; }); return [J, st]; }
+    if (J && J.kind === 'count' && J.n <= 12 && J.n === s0.c.length && s0.a === 1) { const n = J.n; go('Look at the cards. Start at 1.', S => { cards(rng(1, n), [])(S); }); go(`Count each card: ${C.upto(1, n, 1)}.`, S => { S.jmp = 1; S.c.forEach(c => { c.m = 'g'; }); }); go(`The last card is ${bl(n)}. There are ${bl(n)}.`, S => { S.c[n - 1].m = 'a'; }); return [J, st]; }
+    if (J && J.kind === 'sum' && J.role === 'r' && !J.same && J.tf == null && J.b >= 1 && J.b <= 9) { const { a, b, r, op } = J, u = op === '+'; go(`Start at ${SP('o', a)}.`, S => { cards(rng(a, r), rng(a, r).slice(1))(S); S.c[0].m = 'o'; }); go(`Count ${u ? 'on' : 'back'} ${b}. Jump 1 card each time.`, S => jump(S, u ? 1 : -1)); go(`${rng(a, r).slice(1, -1).concat(bl(r)).join(', ')}.<br>${C.so(J)}`, S => { open(S, rng(a, r).slice(1, -1), 'g'); open(S, [r]); }); return [J, st]; }
+    return null;
+  }
   const inOrder = s => s.c.every((c, i) => i === 0 || (s.desc ? c.v < s.c[i - 1].v : c.v > s.c[i - 1].v));
   const bySize = s => (x, y) => s.desc ? y.v - x.v : x.v - y.v;
   const def = {
+    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const r = plan(C, P, ctx.start ? JSON.parse(ctx.start) : ctx.s); return r && C.plan(r[0], r[1], { hint: r[0].kind === 'order' ? 'Now you try. Drag the cards in order.' : 'Say the number. Then tap the ? card.' }); },
+    // the problem's own numbers when the set-up's cards do not have them
+    fromProb(c, P) {
+      const C = window.AwsajCount, J = C && C.jobs(P)[0]; if (!J) return null; let a = int(c.from, 1), z = int(c.to, 5); const lo = Math.min(a, z), hi = Math.max(a, z), hd = (Array.isArray(c.hide) ? c.hide : c.hide != null ? [c.hide] : []).map(Number); let v = null, h = null;
+      if (J.kind === 'seq' && Math.abs(J.d) === 1) { v = J.v; h = v.filter((x, i) => J.hid[i]); } else if (J.kind === 'nb' || J.kind === 'inv') { v = [J.n, J.r]; h = [J.r]; } else if (J.kind === 'one') { v = [J.n - 1, J.n + 1]; h = J.w === 'both' ? v : [J.r]; } else if (J.kind === 'mid') { v = [J.n, J.n + 2]; h = [J.r]; }
+      if (!v) return null; const x = Math.max(0, Math.min(...v)), y = Math.max(...v); if (x >= lo && y <= hi && h.every(q => hd.includes(q))) return null; if (x >= lo && y <= hi) return Object.assign({}, c, { hide: [...new Set(hd.concat(h))], order: undefined });
+      return { from: x, to: Math.max(y, x + 2), hide: h, order: J.kind === 'seq' && J.d < 0 ? 'desc' : undefined };
+    },
     key: 'numcards', title: 'Number cards', icon: '🃏', place: 'band', kit: 'Cards', ctrlAt: 'under', headH: 0, winId: 'p-numcards', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) {
@@ -105,10 +149,21 @@
       set(best);
     },
     draw(ctx) {
+      const show = ctx.mode === 'show' && ctx.stp && ctx.stp.demo && ctx.s.sh; if (!show) ctx._nc0 = ctx._nc1 = null;
       const rm = ctx.room(); Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
       this.fit(ctx);
       const { s, v } = ctx, G = geo(s.c.length, s._per, s._ra), sel = ctx.sel || {}, H = G.H, W = G.W;
       let g = '';
+      // Show me's cards, with a jump over the gap between cards that are side by side
+      if (show) {
+        const one = G.rows === 1, top = one ? G.w * 0.42 : 0, H1 = H + top, now = { at: {}, jmp: s.jmp || (s.jv ? 1 : 0) }, y00 = one ? G.y0 + top * 0.6 : G.y0;
+        s.c.forEach((c, i) => { const [x, y1] = pos(G, i), y = y1 - G.y0 + y00, m = NCC[c.m], cx = x + G.w / 2; now.at[c.v] = [x, y, (c.q ? 'q' : '') + (c.m || '')];
+          g += `<g data-ncv="${c.v}"><rect x="${x}" y="${y}" width="${G.w}" height="${G.h}" rx="12" fill="${c.q ? '#3d5a80' : m ? m[0] : '#fff'}" stroke="${m ? m[1] : '#1d2733'}" stroke-width="${m ? 6 : 3.5}"/><text x="${cx}" y="${y + G.h / 2 + 2}" font-size="${c.q ? G.w * 0.5 : Math.min(G.w * 0.55, G.w * 1.5 / Math.max(2, String(c.v).length))}" font-weight="800" fill="${c.q ? '#fff' : m ? m[1] : '#1d2733'}" text-anchor="middle" dominant-baseline="central">${c.q ? '?' : c.v}</text></g>`; });
+        const J = []; if (one && s.jv) { const a = s.c.findIndex(c => c.v === s.jv[0]), b = s.c.findIndex(c => c.v === s.jv[1]); if (a >= 0 && b >= 0) J.push([a, b, b > a ? '+1' : '−1']); } else if (one && s.jmp) for (let i = 1; i < s.c.length; i++) J.push([i - 1, i, (s.jmp > 0 ? '+' : '−') + Math.abs(s.jmp)]);
+        J.forEach(([a, b, t]) => { const xa = pos(G, a)[0] + G.w / 2 + (b > a ? 8 : -8), xb = pos(G, b)[0] + G.w / 2 + (b > a ? -8 : 8), y = y00 - 6, u = G.w * 0.3, s1 = b > a ? -1 : 1; g += `<g data-ncj="${a}"><path d="M${xa} ${y}Q${(xa + xb) / 2} ${y - u * 1.5} ${xb} ${y}" fill="none" stroke="#1e8a4c" stroke-width="5"/><path d="M${xb + s1 * 14} ${y - 13}L${xb} ${y}L${xb + s1 * -3} ${y - 19}" fill="none" stroke="#1e8a4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="${(xa + xb) / 2}" y="${y - u * 0.75 - G.w * 0.13}" font-size="${G.w * (s.c.length > 6 ? 0.32 : 0.24)}" font-weight="800" fill="#1e8a4c" text-anchor="middle" stroke="#fff" stroke-width="6" paint-order="stroke">${t}</text></g>`; });
+        const j = JSON.stringify(now); if (!ctx._nc1 || ctx._nc1.j !== j) { ctx._nc0 = ctx._nc1; ctx._nc1 = Object.assign(now, { j }); }
+        v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H1}" xmlns="${NS}" role="img" aria-label="Number cards">${g}</svg>`; size(ctx, W, H1); return;
+      }
       s.c.forEach((c, i) => {
         const [x, y] = pos(G, i), col = s.col['v' + c.v], dn = this.hidden(ctx, c);
         g += `<g data-card="${i}"><rect class="nc-card${dn ? ' down' : ''}${sel.card === i ? ' hi' : ''}" x="${x}" y="${y}" width="${G.w}" height="${G.h}" rx="12"${col && !dn ? ` style="fill:${col}"` : ''}/>` +

@@ -27,16 +27,54 @@
     4: [[26.2, 24], [51.2, 16.4], [75.1, 22.7], [94, 37.9]], 5: [[32, 24.5], [58.6, 16.4], [84.1, 23], [104, 38.9], [14, 67]] };
   // the count numbers (Show steps): the first s.cnt fingers that are up, in counting order
   const cntOf = (s, k) => { if (!s.cnt || !s.up[k]) return 0; const n = s.up.slice(0, k + 1).filter(Boolean).length; return n <= s.cnt ? n : 0; };
+  // Show me: s.bd = { finger 0-9: [number, colour] } (a number on a raised finger, in its part's colour), s.hb = { hand: [text, colour] }
+  const FC = { o: '#e07a1f', g: '#1e8a4c', p: '#7b4fd1', a: '#1857b8', '': '#1f2a37' };
+  const badge2 = (x, y, n, c, k) => `<g data-bd="${k}" pointer-events="none"><circle cx="${x}" cy="${y}" r="9.5" fill="${FC[c] || FC['']}" stroke="#fff" stroke-width="1.5"/>${n ? `<text x="${x}" y="${y + 0.5}" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="central">${n}</text>` : ''}</g>`;
+  function anim(ctx) {
+    const M = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), a = ctx._fg0, b = ctx._fg1; if (!M || !svg || !a || !b) return null; const q = M.seq(svg);
+    const hs = [0, 1].filter(h => a.up.slice(h * 5, h * 5 + 5).join() !== b.up.slice(h * 5, h * 5 + 5).join()); if (hs.length) q.fade(hs.map(h => svg.querySelector(`[data-hand="${h}"]`)), { gap: 500 });
+    const nw = Object.keys(b.bd).filter(k => JSON.stringify(a.bd[k]) !== JSON.stringify(b.bd[k])).sort((x, y) => (b.bd[x][0] || +x) - (b.bd[y][0] || +y)); if (nw.length) q.appear(nw.map(k => svg.querySelector(`[data-bd="${k}"]`)), { gap: 480 });
+    const lb = Object.keys(b.hb).filter(k => JSON.stringify(a.hb[k]) !== JSON.stringify(b.hb[k])); if (lb.length) q.fade(lb.map(k => svg.querySelector(`[data-hb="${k}"]`)), { gap: 400 });
+    return q.play();
+  }
+  function plan(C, J) {
+    const st = [], go = C.goer(st, anim), SP = C.SP, k = J.kind, up = C.upto, bl = x => SP('a', x), F = n => `${n} finger${n === 1 ? '' : 's'}`;
+    const hands = (l, r) => S => { S.up = new Array(10).fill(false); setH(S, 0, l); setH(S, 1, r); }, put = (S, n) => { S.up = new Array(10).fill(false); setN(S, n); }, clr = S => { S.bd = {}; S.hb = {}; S.cnt = 0; };
+    const num = (S, a, b, c, n0) => { let q = 0; for (let i = 0; i < 10; i++) if (S.up[i]) { if (q >= a && q < b) S.bd[i] = [n0 == null ? 0 : q - n0 + 1, c]; q++; } };
+    const h2 = (S, l, r, c1, c2) => { S.hb = {}; if (l != null) S.hb[0] = [l, c1]; if (r != null) S.hb[1] = [r, c2]; };
+    if (k === 'count') { const n = J.n; if (n === 0) { go('Look at the fingers. Is any finger up?', S => { clr(S); put(S, 0); }); go(`No fingers are up. That is ${bl('0')}. We say zero.`); return st; } if (n < 1 || n > 10) return null; if (J.give) { go(`We need ${SP('o', n)}.`, S => { clr(S); put(S, 0); }); go(`Put up 1 at a time: ${up(1, n, 1)}.`, S => { put(S, n); num(S, 0, n, 'o', 0); }); go(`Stop at ${n}. That is ${bl(n)}.`); return st; }
+      if (n <= 5) { go('Look at the fingers that are up.', S => { clr(S); put(S, n); }); go(`Count: ${up(1, n, 1)}.`, S => num(S, 0, n, 'o', 0)); go(`There ${n === 1 ? 'is' : 'are'} ${bl(n)}.`); }
+      else { go(`1 full hand is ${SP('o', 5)}.`, S => { clr(S); put(S, n); h2(S, 5, null, 'o'); }); go(`Count on: ${up(6, n, 1)}.`, S => num(S, 5, n, 'g', 0)); go(`5 and ${n - 5} make ${bl(n)}.`, S => h2(S, 5, n - 5, 'o', 'g')); } return st; }
+    if (k === 'sum' || k === 'double') { let { a, b, r, op } = J; if (k === 'double') { b = a; op = '+'; } const so = k === 'double' ? `So double ${a} is ${bl(r)}.` : C.so(J); if (Math.max(a, r) > 10) return null;
+      if (J.role === 'a') { if (op === '+') [a, b] = [b, a]; else { if (r < 1) return null; go(`${F(r)} ${r === 1 ? 'is' : 'are'} left.`, S => { clr(S); put(S, r); num(S, 0, r, 'o'); }); go(`Put the ${SP('g', b)} back up.`, S => { put(S, a); num(S, r, a, 'g'); }); go(`${r} and ${b} make ${bl(a)}.<br>${so}`); return st; } }
+      if (op === '-') { if (a < 1) return null; go(`Put up ${SP('y', a)}.`, S => { clr(S); put(S, a); }); go(J.role === 'b' ? `Put some down. Leave ${SP('y', r)}.` : `Put ${SP('g', b)} down.`, S => put(S, r)); go(J.role === 'b' ? `${bl(b)} went down.<br>${so}` : `${r ? `Count what is left: ${up(1, r, 1, 1)}.` : 'No fingers are up.'}<br>${so}`, S => num(S, 0, r, 'o', 0)); return st; }
+      if (J.role !== 'r' && k === 'sum') { if (a < 1) return null; go(`Put up ${SP('o', a)}.`, S => { clr(S); put(S, a); num(S, 0, a, 'o'); }); go(`Put up more to make ${SP('y', r)}.`, S => { put(S, r); num(S, a, r, 'g'); }); go(`Count the green: ${up(1, b, 1, 1)}.<br>${so}`, S => num(S, a, r, 'g', a)); return st; }
+      if (a < 1 || r < 1) return null; const two = a <= 5 && b <= 5 && b > 0;
+      go(`Put up ${SP('o', a)}.`, S => { clr(S); if (two) hands(a, 0)(S); else put(S, a); num(S, 0, a, 'o'); if (two) h2(S, a, null, 'o'); }); go(k === 'double' ? `Double: the same on the other hand. Put up ${SP('g', b)}.` : `Put up ${SP('g', b)} more.`, S => { if (two) hands(a, b)(S); else put(S, r); num(S, a, r, 'g'); if (two) h2(S, a, b, 'o', 'g'); }); go(`${b ? `Count on from ${a}: ${up(a + 1, r, 1, 1)}.` : `0 more is still ${bl(r)}.`}<br>${so}`, S => num(S, a, r, 'g', 0)); return st; }
+    if (k === 'part' || k === 'bond') { const w = J.w, p = k === 'part' ? J.p : J.a, o = w - p; if (w < 1 || w > 10) return null; go(`The whole is ${SP('y', w)}.`, S => { clr(S); put(S, w); }); go(`One part ${k === 'part' ? 'is' : 'can be'} ${SP(k === 'part' ? 'o' : 'a', p)}.`, S => num(S, 0, p, 'o', 0)); go(`Count the other part: ${o ? up(1, o, 1, 1) : bl(0)}.<br>${p} and ${bl(o)} make ${w}.`, S => num(S, p, w, 'g', p)); return st; }
+    if (k === 'one' || k === 'nb' || k === 'inv') { const n = J.n, w = k === 'one' ? J.w : (k === 'nb' ? J.dir > 0 : !J.up) ? 'more' : 'less'; if (n < 1 || n > 10 || (w !== 'less' && n > 9)) return null; go(`Put up ${SP('y', n)}.`, S => { clr(S); put(S, n); }); if (w !== 'more') { go('1 less: put 1 down.', S => put(S, n - 1)); if (w === 'both') go(`1 less than ${n} is ${bl(n - 1)}.`); } if (w !== 'less') go(w === 'both' ? `Back to ${n}. 1 more: put 1 up.` : '1 more: put 1 up.', S => { clr(S); put(S, n + 1); num(S, n, n + 1, 'g'); });
+      go(k === 'nb' ? `${bl(J.r)} comes ${J.dir > 0 ? 'after' : 'before'} ${n}.` : k === 'inv' ? `The number is ${bl(J.r)}.` : `1 ${w === 'less' ? 'less' : 'more'} than ${n} is ${bl(w === 'less' ? n - 1 : n + 1)}.`, S => num(S, 0, w === 'less' ? n - 1 : n + 1, 'o', 0)); return st; }
+    if (k === 'seq') { const { v, d } = J, i0 = J.hid.indexOf(true); if (Math.abs(d) !== 1 || i0 < 1 || J.hid.slice(i0).some(x => !x) || Math.max(...v) > 10 || Math.min(...v) < 0) return null; const p = v[i0 - 1], L = v[v.length - 1]; go(`Put up ${SP('y', p)}.`, S => { clr(S); put(S, p); }); go(d > 0 ? 'Each time put 1 more up.' : 'Each time put 1 down.', S => put(S, L)); go(`Count ${d > 0 ? 'on' : 'back'}: ${p}, ${v.slice(i0).map(bl).join(', ')}.`, S => num(S, 0, L, 'o', 0)); return st; }
+    // counting in 5s: full hands (up to 10 on one child's 2 hands)
+    if ((k === 'times' && J.m === 5 && J.role === 'r' || k === 'groups' && J.m === 5 || k === 'skip' && J.d === 5) && (k === 'skip' ? (J.n = J.last) : J.k * 5) <= 10) { const g = k === 'skip' ? J.last / 5 : J.k; go(`1 hand is ${SP('o', 5)}.`, S => { clr(S); hands(5, 0)(S); h2(S, 5, null, 'o'); }); go(`Put up ${g} ${g === 1 ? 'hand' : 'hands'}.`, S => { hands(5, g > 1 ? 5 : 0)(S); }); go(`Count in 5s: ${up(5, g * 5, 5, 1)}.`, S => h2(S, 5, g > 1 ? 10 : null, 'o', 'a')); return st; }
+    if (k === 'more' && Math.max(J.a, J.b) <= 5 && J.a !== J.b) { const { a, b, r } = J; go(`Put up ${SP('o', a)} and ${SP('g', b)}.`, S => { clr(S); hands(a, b)(S); h2(S, a, b, 'o', 'g'); }); go(`${Math.max(a, b)} has ${Math.abs(a - b)} more.`, S => { num(S, 0, a, 'o', 0); num(S, a, a + b, 'g', a); }); go(`So ${bl(J.sg ? a : r)} is ${J.sg ? (J.sg === '<' ? 'less' : 'greater') : J.lo ? 'less' : 'greater'}${J.sg ? ` than ${b}` : ''}.`); return st; }
+    if (k === 'share' && !J.grp && J.k === 2 && J.r <= 5 && J.r >= 1 && J.role === 'r') { const { w, r } = J; go(`Put up ${SP('y', w)}.`, S => { clr(S); put(S, w); }); go(`${J.dq ? 'Double' : J.unit === 'half' ? 'Half' : 'Shared by 2'} means the same on each hand.`, S => hands(r, r)(S)); go(`Each hand has ${bl(r)}.`, S => h2(S, r, r, 'a', 'a')); return st; }
+    return null;
+  }
   const badge = (x, y, n) => `<g data-fn="${n}" pointer-events="none"><circle cx="${x}" cy="${y}" r="9" fill="#1f2a37" stroke="#fff" stroke-width="1.5"/><text x="${x}" y="${y + 0.5}" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="middle">${n}</text></g>`;
   function hand(ctx, h) {
     const s = ctx.s, c = cntH(s, h), x0 = HX[h], side = h ? 'R' : 'L';
     let g = `<g class="fg-hand" data-hand="${h}"><rect class="w2-hit" x="${x0}" y="0" width="${HW}" height="${HH}" rx="12"/>` +
       HANDS.hand(c, { tone: s.tone, side, attrs: `x="${x0}" y="0" width="${HW}" height="${HH}" pointer-events="none"` });
-    (TIP[c] || []).forEach(([tx, ty], i) => { const n = cntOf(s, h * 5 + i); if (n) g += badge(x0 + (h ? HW - tx : tx), ty + 3, n); });
+    (TIP[c] || []).forEach(([tx, ty], i) => { const n = cntOf(s, h * 5 + i); if (n) g += badge(x0 + (h ? HW - tx : tx), ty + 3, n); const b = s.bd && s.bd[h * 5 + i]; if (b) g += badge2(x0 + (h ? HW - tx : tx), ty + 3, b[0], b[1], h * 5 + i); });
+    if (s.hb && s.hb[h]) g += `<g data-hb="${h}" pointer-events="none"><rect x="${x0 + HW / 2 - 17}" y="98" width="34" height="30" rx="8" fill="#fff" stroke="${FC[s.hb[h][1]]}" stroke-width="3"/><text x="${x0 + HW / 2}" y="113.5" font-size="22" font-weight="800" fill="${FC[s.hb[h][1]]}" text-anchor="middle" dominant-baseline="central">${s.hb[h][0]}</text></g>`;
     return g + '</g>';
   }
   const handName = h => h ? 'The right hand' : 'The left hand';
   const def = {
+    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const S0 = ctx.start ? JSON.parse(ctx.start) : ctx.s; for (const J of C.jobs(P, { n: N(S0) })) { const st = plan(C, J); if (st) return C.plan(J, st, { hint: J.kind === 'count' ? 'Touch each finger once. Count.' : 'Now you try. Tap the hands.' }); } return null; },
+    // the problem's first number on the hands (never the answer): 7 - 3 opens with 7 up, 4 + 3 with 4 up
+    fromProb(c, P) { const C = window.AwsajCount, J = C && C.jobs(P)[0], v = J && C.given(J); return !v || J.kind === 'count' || J.kind === 'tens' || v.a > 10 || v.a < 0 || int(c.n, -1) === v.a ? null : { n: v.a, flash: c.flash }; },
     key: 'fingers', title: 'Fingers', icon: '✋', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-fingers',
     winW: (ctx, AW) => Math.min(AW * 0.5, 640),
     init(cfg) { const s = { up: new Array(10).fill(false), five: true, tone: 'brown', flash: clamp(num(cfg.flash, 2), 0.5, 10), cnt: 0 }; setN(s, int(cfg.n, 3)); s.rev = cfg.hide ? {} : { n: true }; return s; },
@@ -44,7 +82,7 @@
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.up)) s.up = new Array(10).fill(false); const a = cntH(s, 0), b = cntH(s, 1); setH(s, 0, a); setH(s, 1, b); s.cnt = s.cnt || 0; if (!HANDS.TONES[s.tone]) s.tone = 'brown'; },
     // how many is the Fingers − / + value (a "?" until shown): no readings row, so the picture keeps its room
     read: () => [],
-    note(ctx) { const s = ctx.s, n = N(s), l = cntH(s, 0); return s.five && ctx.shown('n') && n > 5 && l === 5 ? `<span class="w2-big">5 and ${n - 5}</span>` : ''; },
+    note(ctx) { if (ctx.mode === 'show') return ''; const s = ctx.s, n = N(s), l = cntH(s, 0); return s.five && ctx.shown('n') && n > 5 && l === 5 ? `<span class="w2-big">5 and ${n - 5}</span>` : ''; },
     controls(ctx) {
       const s = ctx.s, n = N(s), on = ctx.shown('n');
       const set = d => () => { const m = n + d; if (m < 0 || m > 10) { ctx.toast(m < 0 ? 'Every finger is down' : 'Every finger is up'); return false; } s.cnt = 0; setN(s, m); };
@@ -83,6 +121,8 @@
     summary: ctx => { const s = ctx.s; return { n: N(s), up: s.up.map(x => x ? 1 : 0).join(''), left: cntH(s, 0), right: cntH(s, 1), tone: s.tone, covered: !!ctx.cov, ink: s.ink.length }; },
     draw(ctx) {
       const { v } = ctx;
+      if (!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo)) { delete ctx.s.bd; delete ctx.s.hb; ctx._fg0 = ctx._fg1 = null; }
+      else { const k = { up: ctx.s.up.map(x => x ? 1 : 0), bd: Object.assign({}, ctx.s.bd), hb: Object.assign({}, ctx.s.hb) }, j = JSON.stringify(k); if (!ctx._fg1 || ctx._fg1.j !== j) { ctx._fg0 = ctx._fg1; ctx._fg1 = Object.assign(k, { j }); } }
       let g = hand(ctx, 0) + hand(ctx, 1);
       if (ctx.cov) g += `<g data-cover="1"><rect class="w2-cover" x="2" y="2" width="${W - 4}" height="${H - 4}" rx="12"/><text class="w2-cover-t" x="${W / 2}" y="70" font-size="20" text-anchor="middle" dominant-baseline="middle">How many fingers?</text><text class="w2-cover-t" x="${W / 2}" y="98" font-size="12" text-anchor="middle" dominant-baseline="middle">Tap to see them again</text></g>`;
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Two hands: the left hand shows ${cntH(ctx.s, 0)}, the right hand shows ${cntH(ctx.s, 1)}">${g}</svg>`;

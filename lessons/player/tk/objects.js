@@ -25,6 +25,36 @@
   const inHoop = (s, it) => { if (!s.hoops) return 0; for (const [hx, h] of HOOPS) if (((it.x - hx) / HRX) ** 2 + ((it.y - HY) / HRY) ** 2 <= 1) return h; return 0; };
   function layout(s) { let x = 20, y = TRAY + 20, rowH = 0; s.it.forEach(it => { if (x + it.z > W - 20) { x = 20; y += rowH + 12; rowH = 0; } it.x = x + it.z / 2; it.y = y + it.z / 2; x += it.z + 12; rowH = Math.max(rowH, it.z); }); }
   const def = {
+    // Show me with the set-up's own picture (apples stay apples); each part gets a coloured tile
+    demo(ctx, P) {
+      const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.it.length, i0 = s0.it[0]; if (!n) return null;
+      const gr = []; s0.it.forEach(x => { const k = x.k + x.c, g = gr.find(y => y.id === k); if (g) g.n++; else gr.push({ id: k, k: x.k, c: x.c, n: 1 }); });
+      const R = C.read(P), t = R.q.replace(/\s+/g, ' '), one = gr.length === 1, w = one ? [i0.k, nameP(i0.k).toLowerCase()] : ['one', 'things'], yes = /\byes\b/i.test(R.at), no = /\bno\b/i.test(R.at);
+      ctx._obk = s0.it.map(x => [x.k, x.c]); ctx._obg = null;
+      // "Can each dog have a bone?": 1 to 1
+      const ea = t.match(/\b(?:can|for) each ([a-z]+)/i);
+      if (ea && gr.length === 2) { const x = ea[1].toLowerCase(), y = (t.match(/\bhave (?:a|an|1|the) ([a-z]+)/i) || t.match(/\b(seat|hat|cup)s?\b/i) || [0, gr[1].k])[1].toLowerCase(), a = gr[0].n, b = gr[1].n, ok = b >= a;
+        if ((yes || no) && yes !== ok) return null; const J = { kind: 'match', a, b, x, y, yes: ok }, sc = C.scenes(J, w); ctx._obg = gr.map(g => [g.k, g.c]); return sc && C.fromScenes(J, sc); }
+      // "Circle the greatest group": count each group, then look for the number
+      const mo = t.match(/\b(greatest|most|smallest|fewest)\b/i);
+      if (mo && gr.length > 1 && gr.length < 5 && gr.every(g => g.n <= 10)) { const lo = /^[sf]/i.test(mo[1]), v = gr.map(g => g.n), r = lo ? Math.min(...v) : Math.max(...v), i = v.indexOf(r), L = 'ABCD'[i];
+        if (v.lastIndexOf(r) !== i || (R.at && !new RegExp('^' + L + '\\b|\\b' + r + '\\b').test(R.at))) return null; ctx._obg = gr.map(g => [g.k, g.c]);
+        const abc = /\b[AB]\b/.test(R.at + ' ' + t), it = []; gr.forEach((g, q) => { for (let e = 0; e < g.n; e++) it.push({ id: q * 20 + e, at: e, g: q, c: '' }); }); const D0 = { lay: 'rows', k: gr.length, m: Math.max(...v), it, lab: {} }, D1 = Object.assign({}, D0, { lab: Object.assign({}, v.map(x => [x, ''])) }), D2 = Object.assign({}, D1, { it: it.map(x => Object.assign({}, x, x.g === i ? { c: 'a' } : null)), lab: Object.assign({}, v.map((x, q) => [x, q === i ? 'a' : ''])) }), wd = lo ? 'smallest' : 'greatest';
+        return C.fromScenes({ kind: 'most', v, r, sup: wd }, [{ say: 'Look at each group. Touch and count.', D: D0 }, { say: `The groups have ${v.slice(0, -1).join(', ')} and ${v[v.length - 1]}.`, D: D1 }, { say: `The ${wd} number is ${C.SP('a', r)}.${abc ? ` It is group ${C.SP('a', L)}.` : ''}`, D: D2 }]); }
+      // "Count each group. Find the total."
+      if (/\b(?:each group|total|tally|how many (?:of )?each)\b/i.test(t) && gr.length > 1 && gr.length < 5 && gr.every(g => g.n <= 10) && gr.every(g => new RegExp('\\b' + g.n + '\\b').test(R.at))) { const v = gr.map(g => g.n), tot = v.reduce((x, y) => x + y, 0), wt = /total|in all/i.test(t); if (/\b(?:more|fewer)\b/i.test(t) || (R.at.match(/\d+/g) || []).length > v.length + 1) return null; if (wt && !new RegExp('\\b' + tot + '\\b').test(R.at)) return null; ctx._obg = gr.map(g => [g.k, g.c]);
+        const it = []; gr.forEach((g, q) => { for (let e = 0; e < g.n; e++) it.push({ id: q * 20 + e, at: e, g: q, c: '' }); }); const D0 = { lay: 'rows', k: gr.length, m: Math.max(...v), it, lab: {} }, S = [{ say: 'Look at each group.', D: D0 }];
+        v.forEach((x, q) => { const L = {}; v.slice(0, q + 1).forEach((y, e) => { L[e] = [y, 'a']; }); if (q === v.length - 1 || v.length < 4) S.push({ say: `Count group ${q + 1}: ${C.SP('a', x)}.`, D: Object.assign({}, D0, { lab: L, it: it.map(z => z.g <= q ? Object.assign({}, z, z.g === q ? { n: z.at + 1 } : null) : z) }) }); });
+        if (wt) S.push({ say: `Add: ${v.join(' + ')} = ${C.SP('a', tot)}.`, D: Object.assign({}, S[S.length - 1].D, { it }) });
+        return C.fromScenes({ kind: 'each', v, r: tot, wt }, S); }
+      if (gr.length === 2 && (C.jobs(P, { a: gr[0].n, b: gr[1].n })[0] || {}).kind === 'more') ctx._obg = gr.map(g => [g.k, g.c]);
+      const inG = C.jobs(P).find(J => J.kind === 'count' && J.n !== n), g1 = inG && gr.find(g => g.n === inG.n && new RegExp(g.k === 'ball' ? 'ball|circle' : g.k === 'cube' ? 'cube|square' : g.k, 'i').test(t));
+      if (g1) { ctx._obk = [[g1.k, g1.c]]; return C.fromScenes(inG, C.scenes(inG, w)); }
+      return C.things(ctx, P, w, J => /^(count|groups)$/.test(J.kind) ? n === J.n : J.kind === 'skip' ? !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : J.kind === 'ord' || J.kind === 'more' || one || n === J.r || n === J.a || n === J.w, { set: gr.length === 2 ? { a: gr[0].n, b: gr[1].n } : { n } });
+    },
+    fromProb(c, P) { const C = window.AwsajCount, v = C && C.load(P, c, 'v'); if (!v || v.b != null || v.a > 30 || v.a < 1) return null;
+      const one = Array.isArray(c.items) ? (c.items.length === 1 ? c.items[0] : null) : c; if (!one || one.n == null || +one.n === v.a) return null;
+      return { k: 'objects', kind: one.kind, color: one.color, size: one.size, n: v.a }; },
     key: 'objects', title: 'Picture counters', icon: '🍎', place: 'split', kit: 'Counting', headH: 0, winId: 'p-objects', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.58, 900),
     init(cfg) {
@@ -89,6 +119,8 @@
     },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, kinds: s.it.map(x => x.k), hoops: s.hoops, inHoops: s.it.map(x => inHoop(s, x)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      const PK = ctx._obk || [['apple', colOf('apple')]];
+      if (window.AwsajCount.scene(ctx, { pic: (c, t) => { const [k, col] = (ctx._obg && t.g != null && ctx._obg[t.g]) || PK[t.id % PK.length]; return W2.pic(k, col, -39, -39, 78); } })) return;
       const { s, v } = ctx, sel = new Set(ctx.sel && ctx.sel.ids || []), hh = ctx._hh = H(s, ctx.room ? ctx.room() : null);
       let g = `<rect class="w2-tray" x="6" y="6" width="${W - 12}" height="${TRAY - 12}" rx="18"/>` +
         `<rect class="w2-mat" data-mat="1" x="6" y="${TRAY + 6}" width="${W - 12}" height="${hh - TRAY - 12}" rx="18"/>`;

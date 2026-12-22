@@ -1,3 +1,545 @@
+/* The counting kit (window.AwsajCount): what the counting tools share for Show me (ten frame, dot cards, counters, picture
+   counters, counting mat, rekenrek, fingers, number cards, dice), so they read a problem the same way and say the same words.
+     C.read(P)            the problem on screen: its words with a □ for each answer box, and the lesson's own answers
+     C.jobs(P)            what it asks, as jobs ({ kind: 'sum', a, op, b, r, role } ...); only jobs whose answer is the lesson's
+     C.eq(job)            the equation strip            C.end(job)   the Why line and the Class echo
+     C.plan(job, steps)   { eq, steps, hint } with the end lines on the last step
+     C.things(ctx, job, G)   Show me with things (counters, dots, pictures): the steps' scenes; C.draw(ctx, D, G) draws one,
+                          C.anim(ctx) moves what changed from the scene before (tk/motion.js) */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK; if (!TK || window.AwsajCount) return;
+  const { NS, size } = TK.util;
+  /* ---------------------------------------------------------------- the problem reader (jobs)
+     jobsOf(R) -> the jobs the problem asks, in order; R: { q: the problem's words with □ for each answer box, ans: the
+     lesson's own answer of each box, at: the lesson's answer line }. A job is only given when its answer is the lesson's
+     answer, so a plan can never show another one. Kinds:
+       sum    a op b = r (op + or −; role: the number to find 'r' | 'b' | 'a')      add3   n[0] + n[1] + n[2] = r
+       times  k groups of m = r (role 'r' | 'k' | 'm')                              share  w into k equal parts, r in each (unit: 'half' | 'fourth' | '')
+       double a and a = r          one   1 more / 1 less than n                     part   whole w, one part p, other part r
+       bond   w = a + b (both to find)     count  how many (n)                      seq    count on or back in steps of d
+       more   which is greater / fewer: a, b                                                                              */
+  const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+  const numsOf = t => (String(t || '').match(/\d+(?:[.,]\d+)*/g) || []).map(x => +x.replace(/,(?=\d{3}\b)/g, '')).filter(Number.isFinite);
+  const UN = [[/\b(?:half|1\/2)\b/i, 2, 'half'], [/\b(?:(?:1|a|one) (?:fourth|quarter)|1\/4)\b/i, 4, 'fourth'], [/\b(?:(?:1|a|one) third|1\/3)\b/i, 3, 'third']];
+  // "1. Circle groups of 2. 2. Count.": the numbers of the steps are not the problem's numbers
+  const noNo = t => /^[^\w□]*1\. ?[A-Z]/.test(t) ? t.replace(/(^|\s)\d\. ?(?=[A-Z])/g, '$1') : t;
+  function jobsOf(R) {
+    const out = [], A = (R.ans || []).map(x => String(x).trim()), at = String(R.at || '');
+    const q0 = String(R.q || '').replace(/[−–]/g, '-').replace(/QR\s*/g, '').replace(/[“”"]/g, ' ').replace(/[_]+/g, ' □ ').replace(/\s+/g, ' ').replace(/^[\s\S]*$/, noNo);
+    const said = v => numsOf(at).includes(v) || A.some(x => +x === v), known = A.length > 0 || numsOf(at).length > 0;
+    if (/\bI can share\b|\bblue\b.*\bmake \d|\b3 parts\b/i.test(q0) || /\d ?[+\-×÷] ?\d+ ?□ ?\d+ ?[+\-×÷] ?\d/.test(q0)) return out;     // a claim to explain; two sums to compare
+    let bi = 0; const q = q0.replace(/□/g, () => `□${bi++}#`);           // each box gets its number
+    const box = i => { const v = A[i]; return v != null && /^\d+$/.test(v) ? +v : NaN; };
+    const tf = /\btrue\b.*\bfalse\b|\byes\b.*\bno\b|\bis [a-z]+ right\b/i.test(q);
+    const push = j => { if (j && !out.some(x => JSON.stringify(x) === JSON.stringify(j))) out.push(j); };
+    // 1  number sentences with one box (or nothing after "=")
+    // ("8 + = 10": a gap with no box of its own is box 99)
+    const Q = q.replace(/\bis the same as\b/gi, '=').replace(/([+\-×÷]) =/g, '$1 □99# =').replace(/\b(\d+) is (\d+) and (□\d+#)/g, '$2 + $3 = $1').replace(/\b(\d+) and (□\d+#) makes? (\d+)/gi, '$1 + $2 = $3').replace(/\b(\d+) and (\d+) makes? (□\d+#)/gi, '$1 + $2 = $3')
+      .replace(/\b(\d+) is made of (\d+) and (□\d+#)/gi, '$2 + $3 = $1').replace(/\b(\d+) plus what (?:is equal to|makes|is) (\d+)\??(?: *□\d+#)?/gi, '$1 + □99# = $2').replace(/\bbond to (10|20) for (\d+) is (□\d+#)/gi, '$2 + $3 = $1'), T = '(?:□\\d+#|\\d+(?![\\d.,]*\\d|/\\d))';
+    const re = new RegExp(`(?<![\\d./]|[+\\-×÷=] ?)${T}(?:\\s*[+\\-×÷]\\s*${T})+(?:\\s*=\\s*(?:${T}(?:\\s*[+\\-×÷]\\s*${T})*)?)?`, 'g');
+    const re2 = new RegExp(`(?<![\\d./]|[+\\-×÷=] ?)${T}\\s*=\\s*${T}(?:\\s*[+\\-×÷]\\s*${T})+`, 'g');
+    const tok = s => s.match(/□\d+#|\d+|[+\-×÷]/g) || [];
+    const val = t => /^□/.test(t) ? box(+t.match(/\d+/)[0]) : +t;
+    const sen = []; let m;
+    while ((m = re.exec(Q))) sen.push([m.index, m[0]]);
+    while ((m = re2.exec(Q))) sen.push([m.index, m[0]]);
+    sen.sort((x, y) => x[0] - y[0]).forEach(([, s]) => {
+      let [L, Rt] = s.split('='); L = tok(L); Rt = Rt == null ? null : tok(Rt);
+      if (Rt && Rt.length > 1 && L.length === 1) [L, Rt] = [Rt, L];
+      const isB = t => /^□/.test(t), blanks = L.concat(Rt || []).filter(isB).length;
+      if (L.length > 1 && !L.every((t, i) => i % 2 ? /[+\-×÷]/.test(t) : !/^[+\-×÷]$/.test(t))) return;
+      const ad = L.filter((t, i) => !(i % 2)).map(val);
+      if (L.length >= 5 && L.every((t, i) => !(i % 2) || t === '+') && ad.every(x => x === ad[0] && x > 0) && (L.length > 5 || ad[0] !== 0) && (ad.length > 3 || /group|each|equal|in 2s|in 5s|in 10s|hands?|pairs?/i.test(q) || L.some(isB))) { const f = ad[0] * ad.length; if (!known || said(f)) push({ kind: 'times', k: ad.length, m: ad[0], r: f, role: 'r', w: '+' }); return; }
+      if (L.length === 5) {
+        const n = [L[0], L[2], L[4]].map(val);
+        if (L[1] === '+' && L[3] === '+' && n.every(Number.isFinite) && !L.some(isB)) { const r = n[0] + n[1] + n[2]; if (known ? said(r) : Rt && !Rt.length) push({ kind: 'add3', n, r }); }
+        return;
+      }
+      if (L.length !== 3) return;
+      const op = L[1]; let a = val(L[0]), b = val(L[2]);
+      if (Rt && Rt.length === 1 && blanks === 1) { const r0 = val(Rt[0]);        // a gap with no answer of its own: work it out
+        if (isB(L[2]) && !Number.isFinite(b)) b = op === '+' ? r0 - a : op === '-' ? a - r0 : op === '×' ? r0 / a : a / r0;
+        if (isB(L[0]) && !Number.isFinite(a)) a = op === '+' ? r0 - b : op === '-' ? r0 + b : op === '×' ? r0 / b : r0 * b; }
+      if (!Rt || !Rt.length || Number.isFinite(val(Rt[0]))) { /* */ } if (!Number.isInteger(a) || !Number.isInteger(b)) return;
+      const f = op === '+' ? a + b : op === '-' ? a - b : op === '×' ? a * b : b ? a / b : NaN; if (!Number.isInteger(f) || f < 0) return;
+      const mk = role => op === '+' || op === '-' ? { kind: 'sum', a, op, b, r: f, role } : op === '×' ? { kind: 'times', k: a, m: b, r: f, role: role === 'a' ? 'k' : role === 'b' ? 'm' : 'r', w: 'x' } : { kind: 'share', w: a, k: b, r: f, role: role === 'a' ? 'w' : role === 'b' ? 'k' : 'r', unit: '', w0: '÷' };
+      if (Rt && Rt.length === 3) {                                   // 9 + 7 = 10 + □
+        if (!blanks && !tf && known && said(f)) return push(mk('r'));      // "8 + 6 = 6 + 8 = 14 - 6 =": a fact family's first fact
+        if (blanks === 1 && !L.some(isB) && Rt[1] === '+') { const c = val(Rt[0]), d = val(Rt[2]); if (c + d === f) push(Object.assign(mk('r'), { same: [c, d, isB(Rt[2]) ? 1 : 0] })); }
+        return;
+      }
+      if (Rt && Rt.length === 1 && !blanks && tf) {                    // True or false? the sum is worked out, then compared
+        const w1 = (at.match(/\b(true|false|yes|no)\b/i) || [])[1], c = val(Rt[0]); if (!w1 || /^(true|yes)$/i.test(w1) !== (c === f) || out.length) return;
+        return push(Object.assign(mk('r'), { tf: c, w1: /^(true|false)$/i.test(w1) ? ['true', 'false'] : ['right', 'not right'] })); }
+      if (Rt && Rt.length === 1 && Number.isFinite(val(Rt[0])) && val(Rt[0]) !== f) return;          // false number sentences: not worked through
+      if (blanks === 2 && isB(L[0]) && isB(L[2]) && op === '+') { push({ kind: 'bond', w: f, a, b }); return; }
+      if (blanks > 1) { if (isB(L[2]) && isB(Rt && Rt[0]) && !isB(L[0])) push(mk('r')); else if (blanks === 3 && (!Rt || !Number.isFinite(val(Rt[0])) || val(Rt[0]) === f)) push(Object.assign(mk('r'), { all: 1 })); return; }
+      if (blanks === 0) { if (Rt && Rt.length) return; if (known && !said(f)) return; push(mk('r')); return; }
+      push(mk(isB(L[0]) ? 'a' : isB(L[2]) ? 'b' : 'r'));
+    });
+    // 2  words
+    const w = q.replace(/□\d+#/g, '□'), ok = v => Number.isInteger(v) && v >= 0 && (!known || said(v));
+    if ((m = w.match(/\bdouble (\d+)\b/i)) && ok(2 * +m[1])) push({ kind: 'double', a: +m[1], r: 2 * +m[1] });
+    if ((m = w.match(/\bdouble □ (?:is|=) (\d+)/i)) && !(+m[1] % 2) && ok(+m[1] / 2)) push({ kind: 'share', w: +m[1], k: 2, r: +m[1] / 2, role: 'r', unit: '', dq: 1 });
+    // tens and ones: "□ tens and □ ones", "3 ones and 4 tens = □", "□ tens = □", "5 tens. What is the number?"
+    { let t = NaN, o = 0, n = NaN; const i0 = (w.split(/□ tens?\b/i)[0].match(/□/g) || []).length;
+      if (/□ tens?[,.]? (?:and )?□ ones?/i.test(w)) { t = box(i0); o = box(i0 + 1); n = 10 * t + o; } else if ((m = w.match(/(\d+) tens?,? and (\d+) (?:ones?|more)\b/i))) { t = +m[1]; o = +m[2]; n = 10 * t + o; if (!ok(n) || !known) n = NaN; }
+      else if ((m = w.match(/(\d+) ones? and (\d+) tens?/i))) { t = +m[2]; o = +m[1]; n = 10 * t + o; if (!ok(n)) n = NaN; } else if (/□ tens? = □/i.test(w)) { t = box(i0); n = box(i0 + 1); } else if ((m = w.match(/\b(\d+) tens?\. what (?:is the )?number/i))) { t = +m[1]; n = 10 * t; }
+      if (!/true|false|right\b/i.test(w) && t >= 1 && t <= 10 && o >= 0 && o <= 10 && n === 10 * t + o) push({ kind: 'tens', t, o, n, tf: undefined, ask: /□ tens?/i.test(w) ? 't' : 'n', o0: /□ ones?/i.test(w) ? 1 : undefined }); }
+    // groups of a size: "Circle groups of 10. □ groups of 10", "16 counters. How many groups of 2?"
+    if ((m = w.match(/□ groups? of (\d+)\b/i)) && box((w.split(/□ groups? of/i)[0].match(/□/g) || []).length) >= 1) { const g = box((w.split(/□ groups? of/i)[0].match(/□/g) || []).length), d = +m[1]; if (d > 1 && g * d <= 100) push({ kind: 'share', w: g * d, k: d, r: g, role: 'r', unit: '', grp: true }); }
+    if ((m = w.match(/\b(\d+) (?:[a-z]+ )?in groups of (\d+)/i)) && !(+m[1] % +m[2]) && ok(+m[1] / +m[2])) push({ kind: 'share', w: +m[1], k: +m[2], r: +m[1] / +m[2], role: 'r', unit: '', grp: true });
+    UN.forEach(([rx, k, unit]) => { if ((m = w.match(new RegExp(rx.source + ' (?:of )(?:the |these )?(\\d+)\\b', 'i')))) { const n = +m[1]; if (n % k === 0 && ok(n / k)) push({ kind: 'share', w: n, k, r: n / k, role: 'r', unit }); }
+      if ((m = w.match(new RegExp(rx.source + ' of a number is (\\d+)', 'i')))) { const r = +m[1]; if (ok(r * k)) push({ kind: 'share', w: r * k, k, r, role: 'w', unit }); } });
+    if ((m = w.match(/is (\d+) (?:an )?(?:odd or even|even or odd|odd|even)\b/i) || w.match(/(?:odd|even) number\D*$/i))) { const n = +m[1], od = (at.match(/\b(odd|even)\b/i) || [])[1]; if (n > 0 && n <= 20 && (!od || (n % 2 ? 'odd' : 'even') === od.toLowerCase())) push({ kind: 'even', n, r: n % 2 ? 'odd' : 'even' }); }
+    if ((m = w.match(/tally marks for (\d+)/i) || w.match(/\bshow (\d+) with tally/i))) push({ kind: 'tally', n: +m[1] });
+    if ((m = w.match(/□ (?:equal )?(?:groups?|rows?|columns?|teams?)\b/i)) && !/□ (?:groups?|rows?|teams?) of \d/i.test(w) && (A.length === 2 || (A.length === 3 && box(0) * box(1) === box(2))) && box(0) > 1 && box(1) > 0) push({ kind: 'groups', k: box(0), m: box(1), n: box(0) * box(1) });
+    if ((m = w.match(/count\b[^.]*\bin (2|3|5|10)s\b/i)) && !/□.*,/.test(w)) push({ kind: 'skip', d: +m[1], last: Math.max(...numsOf(at), ...A.map(Number).filter(Number.isFinite), 0) });
+    if ((m = w.match(/whole is (\d+)\D{1,4}one part is (\d+)/i) || w.match(/(\d+) is the whole\. (\d+) is a part/i)) && ok(+m[1] - +m[2])) push({ kind: 'part', w: +m[1], p: +m[2], r: +m[1] - +m[2] });
+    if (/\b1 (more|less) and 1 (more|less)\b(?! than \d)/i.test(w)) { const ns = numsOf(at); if (ns.length === 2 && Math.abs(ns[0] - ns[1]) === 2) push({ kind: 'one', n: (ns[0] + ns[1]) / 2, w: 'both', r: Math.max(...ns) }); }
+    if (/\b1 (more|less) and 1 (more|less) than \d+/i.test(w)) { const n = +w.match(/than (\d+)/)[1]; if (ok(n - 1) && ok(n + 1)) push({ kind: 'one', n, w: 'both', r: n + 1 }); }
+    else if ((m = w.match(/\b(\d+|one) (more|less|fewer) than (\d+)\b/i)) || ((m = w.match(/\b(\d+) [a-z ]+\. *(?:add |then |now |draw |put in |and |take )*(1) (more|less)\b/i)) && (m = [0, m[2], m[3], m[1]]))) {
+      const k = m[1] === 'one' ? 1 : +m[1], n = +m[3], up = /more/i.test(m[2]), r = up ? n + k : n - k;
+      if (ok(r)) push(k === 1 ? { kind: 'one', n, w: up ? 'more' : 'less', r } : { kind: 'sum', a: n, op: up ? '+' : '-', b: k, r, role: 'r', words: `${k} ${up ? 'more' : 'less'} than ${n} is ` }); }
+    // the number before / after; "1 more than my number is 14"
+    if ((m = w.match(/\b(before|after)\b(?: the number)? (\d+)/i)) && /\b(what|which|write|find|circle|number|comes?)\b/i.test(w)) { const n = +m[2], r = /before/i.test(m[1]) ? n - 1 : n + 1; if (ok(r)) push({ kind: 'nb', n, dir: r - n, r }); }
+    if ((m = w.match(/\bbetween (\d+) and (\d+)/i)) && +m[2] - +m[1] === 2 && ok(+m[1] + 1)) push({ kind: 'mid', n: +m[1], r: +m[1] + 1 });
+    if ((m = w.match(/\b1 (more|less) than (?:□|my number|the number|a number) is (\d+)/i)) || (m = w.match(/\b(\d+) is 1 (more|less) than (?:□|my number|the number)/i)) && (m = [0, m[2], m[1]])) { const n = +m[2], up = /more/i.test(m[1]), r = up ? n - 1 : n + 1; if (ok(r)) push({ kind: 'inv', n, up, r }); }
+    if ((m = w.match(/\b(\d+) tens? (?:=|is equal to|is the same as|is|are|makes?) □/i)) && ok(10 * +m[1])) push({ kind: 'tens', t: +m[1], o: 0, n: 10 * +m[1], ask: 'n' });
+    if ((m = w.match(/(?:start at|from) (\d+)\D{1,6}count (on|back) (\d+)/i)) || ((m = w.match(/count (on|back) (\d+) from (\d+)/i)) && (m = [0, m[3], m[1], m[2]]))) { const a = +m[1], b = +m[3], up = /on/i.test(m[2]), r = up ? a + b : a - b; if (ok(r)) push({ kind: 'sum', a, op: up ? '+' : '-', b, r, role: 'r', count: 1 }); }
+    if ((m = w.match(/(?:start at|start with) (\d+)\.? *(?:then )?(add|put in|take away|subtract) (\d+)/i))) { const a = +m[1], b = +m[3], up = /add|put/i.test(m[2]), r = up ? a + b : a - b; if (ok(r)) push({ kind: 'sum', a, op: up ? '+' : '-', b, r, role: 'r' }); }
+    if ((m = w.match(/how many more\b[^.?]*\bmakes? (5|10|20)\b/i) || w.match(/how many more to make (5|10|20)\b/i))) { const r = +m[1], b = R.ans && R.ans.length === 1 ? box(0) : numsOf(at)[0]; if (Number.isInteger(b) && b > 0 && b < r) push({ kind: 'sum', a: r - b, op: '+', b, r, role: 'b' }); }
+    if ((m = w.match(/\b(\d+) (?:equal )?(?:groups|rows|bags|boxes|plates|packs|hands|pairs|towers|nests|vases|fields|jars) (?:of|with) (\d+)\b/i)) && ok(+m[1] * +m[2])) push({ kind: 'times', k: +m[1], m: +m[2], r: +m[1] * +m[2], role: 'r', w: 'of' });
+    // a list to go on with: "Count on: 12, 13, □, □"   "Count in 2s: 2, 4, □"   "20, 19, □"
+    if ((m = w.match(/(?:□|\d+)(?: ?, ?(?:□|\d+)){2,}/g))) m.forEach(s => {
+      const T0 = s.split(/ ?, ?/); let i0 = (w.slice(0, w.indexOf(s)).match(/□/g) || []).length; const v = T0.map(t => t === '□' ? box(i0++) : +t);
+      if (!v.every(Number.isInteger) || !T0.includes('□')) return; const d = v[1] - v[0]; if (!d || !v.every((x, i) => !i || x - v[i - 1] === d)) return;
+      push({ kind: 'seq', v, d, hid: T0.map(t => t === '□') }); });
+    // "2, 3, 4, ... Find the next number."
+    if ((m = w.match(/((?:\d+, ?){2,})(?:\.\.\.|…|□)/)) && /next/i.test(w)) { const v = numsOf(m[1]), d = v[1] - v[0]; if (Math.abs(d) >= 1 && v.every((x, i) => !i || x - v[i - 1] === d)) { const x = v[v.length - 1] + d; if (ok(x)) push({ kind: 'seq', v: v.concat(x), d, hid: v.map(() => false).concat(true) }); } }
+    // which is more / fewer
+    if (/\b(greater|more|most|bigger|larger|fewer|less|smaller|fewest)\b/i.test(w) && !/how many|than|\b\d+ more\b|rule/i.test(w)) { const ns = numsOf(w.replace(/[★]/g, '')); if (ns.length === 2 && ns[0] !== ns[1]) { const lo = /\b(fewer|less|smaller|fewest)\b/i.test(w), r = lo ? Math.min(...ns) : Math.max(...ns); if (said(r) && !said(ns[0] + ns[1] - r)) push({ kind: 'more', a: ns[0], b: ns[1], lo, r }); } }
+    // which is more, with a sign or names: "13 □ 19", "Mona 14, Rami 19"
+    if (!out.length) { const cm = w.match(/(?<![\d+\-×÷] ?)\b(\d+) □ (\d+)\b(?! ?[+\-×÷\d])/), sg = at.match(/(?<![\d+\-×÷] ?)\b(\d+) ?([<>=]) ?(\d+)\b(?! ?[+\-×÷])/);
+      if (cm && /[<>]|compare/i.test(w)) { const a = +cm[1], b = +cm[2]; push({ kind: 'more', a, b, r: Math.max(a, b), sg: a < b ? '<' : a > b ? '>' : '=' }); }
+      else if ((m = at.match(/^\D*?(\d+)\b[^.]*?(\d+)\b/)) && /\b(greater|smaller|more|fewer) (?:number|than)\b/i.test(w) && !sg) { const a = +m[1], b = +m[2], lo = /\b(smaller|fewer|less) number/i.test(w); if (a !== b && /made|circle the (?:name|smaller|greater)/i.test(w)) push({ kind: 'more', a, b, lo, r: lo ? Math.min(a, b) : Math.max(a, b) }); }
+      else if ((m = w.match(/\b(\d+) is greater than less than (\d+)/i))) { const a = +m[1], b = +m[2]; if (a !== b) push({ kind: 'more', a, b, r: Math.max(a, b), sg: a < b ? '<' : '>' }); } }
+    // the parts and the whole in the answer: "5 is a part. 2 is a part. The whole is 7"
+    if (!out.length) { const pt = [...at.matchAll(/(\d+) is a part/gi)].map(x => +x[1]), wh = (at.match(/(?:the )?whole is (\d+)/i) || at.match(/(\d+) is the whole/i) || [])[1]; if (pt.length === 2 && wh != null && pt[0] + pt[1] === +wh && !/false|\bno\b/i.test(at)) push({ kind: 'sum', a: pt[0], op: '+', b: pt[1], r: +wh, role: 'r' }); }
+    // the number sentence in the answer: "2 + 4 = 6. 6 stickers in all"; "□ + □ = □" with the last box known
+    if (!out.length && /□ ?[+\-] ?□|how many/i.test(w)) { const g = [...at.matchAll(/(\d+) ?([+\-−–]) ?(\d+) ?= ?(\d+)/g)], ns = numsOf(w); if (g.length === 1) { const a = +g[0][1], b = +g[0][3], r = +g[0][4], op = g[0][2] === '+' ? '+' : '-'; if ((op === '+' ? a + b : a - b) === r) push({ kind: 'sum', a, op, b, r, role: 'r' }); }
+      else if (!g.length && ns.length === 2 && A.length >= 2 && /□ ?\+ ?□ ?= ?□/.test(w) && ns[0] + ns[1] === +A[A.length - 1]) push({ kind: 'sum', a: ns[0], op: '+', b: ns[1], r: ns[0] + ns[1], role: 'r' }); }
+    // are the 2 groups equal?
+    if (!out.length && /\b(?:groups|parts) equal\b|\bequal ?not equal\b/i.test(w)) { m = at.match(/\b(\d+) and (\d+)\b/) || w.match(/\b(\d+) [a-z]+ and (\d+) [a-z]+/i); if (m && +m[1] > 0) { const a = +m[1], b = +m[2], no = /\bno\b|\bnot\b/i.test(at); if (!at || no === (a !== b)) push({ kind: 'match', a, b, eq: 1, yes: a === b }); } }
+    // a story with 2 numbers and 1 answer box and no number sentence: 5 dates, 2 eaten
+    if (!out.length && known) {
+      let ns = numsOf(w.replace(/\b[a-c]\) ?/g, ' ')); if (ns.length === 3 && new Set(ns).size === 2) ns = [...new Set(ns)]; const r = A.length === 1 ? box(0) : A.length ? NaN : (numsOf(at).length === 1 || /^\W*\d/.test(at) || new Set(numsOf(at)).size === 1 ? numsOf(at)[0] : NaN);
+      if (ns.length === 2 && Number.isInteger(r) && ns.every(Number.isInteger) && ns.every(x => x > 0)) {
+        const [a, b] = ns, less = /\b(left|away|eats?|ate|fewer|less|gives?|gave|goes|go|fly|flew|leaves?|left|lost|loses|sells?|sold|spends?|uses?|difference|how many more|remain|breaks?|fall|drops?|taken|takes?|crosse[sd]|cross|pops?|other part|the rest)\b/i.test(w);
+        const div = /\b(shares?|shared|equal|equally|each|groups?|half)\b/i.test(w), mul = div && /\b(altogether|in all|total|how many)\b/i.test(w);
+        if (a + b === r && !less) push({ kind: 'sum', a, op: '+', b, r, role: 'r', story: 1 });
+        else if (a > b && a - b === r && less) push({ kind: 'sum', a, op: '-', b, r, role: 'r', story: 1 });
+        else if (div && b * r === a && a <= 60 && r > 1) push({ kind: 'share', w: a, k: b, r, role: 'r', unit: '', story: 1, grp: new RegExp('groups? of ' + b + '\\b|\\b' + b + ' (?:[a-z]+ )?(?:in|on) (?:each|1|a) |each [a-z]+ (?:has|holds|gets) ' + b, 'i').test(w) && !/how many (?:[a-z]+ )?(?:in|on|does|do|for) each/i.test(w) });
+        else if (mul && a * b === r) push({ kind: 'times', k: /^\W*each\b/i.test(w) ? b : a, m: /^\W*each\b/i.test(w) ? a : b, r, role: 'r', w: 'of', story: 1 });
+      }
+    }
+    // a story with 3 numbers to add
+    if (!out.length && known && /\b(in all|altogether|total|how many)\b/i.test(w) && !/\b(left|gives?|gave|than|away|each)\b/i.test(w)) { const n = numsOf(w), r = A.length === 1 ? box(0) : numsOf(at)[0]; if (n.length === 3 && n.every(x => x > 0 && x <= 10) && n[0] + n[1] + n[2] === r) push({ kind: 'add3', n, r }); }
+    if ((m = w.match(/parts are (\d+) and (\d+)/i)) && ok(+m[1] + +m[2])) push({ kind: 'sum', a: +m[1], op: '+', b: +m[2], r: +m[1] + +m[2], role: 'r' });
+    if ((m = w.match(/\bfull (?:ten frames?|frame|ten)(?: is 10)?\.?(?: and| \w+ has)? (\d+)\b|\b10 and (\d+) (?:more|make|is)|\b(?:1|one) ten and (\d+) ones?\b/i)) && !out.length) { const b = +(m[1] || m[2] || m[3]); if (b >= 1 && b <= 10 && ok(10 + b)) push({ kind: 'sum', a: 10, op: '+', b, r: 10 + b, role: 'r', teen: 1 }); }
+    // count how many: only when the set-up's picture has the lesson's number (the tool checks)
+    if (!out.length) { const wd = w.trim().toLowerCase().match(/^([a-z]+)\s*=?\s*□?$/), wn = wd ? WORDS.indexOf(wd[1]) : -1; if (wn >= 0 && ok(wn)) push({ kind: 'count', n: wn, word: 1 }); }
+    if (!out.length && /\bcount\b|\bhow many\b|\bhow long\b|\blength of\b|\bhow much\b|\bwrite (?:the|how) (?:number|many)\b|\bwhat number\b|\bwrite the answer\b|\bthere are □|\bthe last number i said was □|\bi need □/i.test(w) && !/[+×÷]|\bhow many more\b|\bleft\b|\bdifference\b|\bfewer\b|\bmissing\b|\barrow\b|halfway|\bestimate\b/i.test(w)) {
+      const c = A.length === 1 || (A.length === 2 && A[0] === A[1]) ? box(0) : A.length ? NaN : (numsOf(at).length === 1 ? numsOf(at)[0] : NaN);
+      const oth = numsOf(w.replace(/start at \d+|“[^”]*”/gi, ' ')).filter(x => x !== c); if (Number.isInteger(c) && c >= 0 && c <= 100 && (!oth.length || /\b(counted|done|already|groups? of (?:10|ten))\b/i.test(w) || /count/i.test(w) && !/\b(each|every|some|costs?|how many times)\b/i.test(w))) push({ kind: 'count', n: c }); }
+    // which place: "Circle the 4th shape."
+    if (!out.length && (m = w.match(/\b(\d+)(?:st|nd|rd|th)\b/g) || (/\bposition|\bplace\b/i.test(w) && at.match(/\b(\d+)(?:st|nd|rd|th)\b/g))) && !/right|month|day|back/i.test(w)) { const a1 = (at.match(/\b(\d+)(?:st|nd|rd|th)\b/) || [])[1], u = [...new Set(m.map(x => parseInt(x, 10)))], n = /\bposition|\bplace\b/i.test(w) && a1 ? +a1 : u.length === 1 ? u[0] : NaN; if (n >= 1 && n <= 10 && (!a1 || +a1 === n)) push({ kind: 'ord', n }); }
+    // show a number: "Draw 6 counters." "Circle four cubes."
+    if (!out.length && (m = w.match(/\b(?:draw|circle|color|colour|show|put out|make|take)\b (\d+|[a-z]+) (?:red |yellow |blue |green )?(?:counters?|cubes?|dots?|balls?|cars?|apples?|stars?|fingers?|beads?)\b/i))) { const n = /\d/.test(m[1]) ? +m[1] : WORDS.indexOf(m[1].toLowerCase()), o = numsOf(w).filter(x => x !== n); if (n >= 1 && n <= 20 && !o.length && (!numsOf(at).length || said(n)) && !/\b(more|fewer|groups?|share|equal|double|true|false)\b/i.test(w)) push({ kind: 'count', n, give: 1 }); }
+    return out;
+  }
+
+  // a job that has the lesson's numbers but not its question (a list to choose from, 3 parts, a comparison ...): no plan
+  function off(J, R) {
+    const q = String(R.q || '').replace(/[−–]/g, '-').replace(/\s+/g, ' '), at = String(R.at || ''), k = J.kind, u = /\b(?:odd|even|prime|bigger|smaller|greater|larger|fewer|always|order|arrow|tally chart|pictogram|value|numerators?|factors?|missing|fix|comes next|number line|number track|halv|not circled|jumps?|minutes|hundreds|greatest first|middle|spends?|which picture|what shapes|other field|fold|no partner|partner)\b/i;
+    if (/\bexchange\b|\b3 dice\b|\bthirds?\b.*remaining|\broman\b/i.test(q) || /\d there\b.*\d there\b/i.test(at)) return true;
+    if (k === 'count') return !J.word && (u.test(q.replace(/\blast number\b/i, '')) && !J.n0 || /how many (?:full )?tens|□ tens?\b|(?<!circle the )groups? of (?!10\b|ten\b)\d|groups of ten\. □ tens/i.test(q) || /\b(?:doubl|halv)/i.test(at) || J.give && (numsOf(q).length > 1 && !/draw \d+ counters?\.?$/i.test(q) || /for each/i.test(q)));
+    if (/\d ?[+\-] ?\d+ ?= ?\d+ ?[+\-] ?\d+.*\bright\b/i.test(q) && !J.same) return true;
+    if (k === 'sum' && !/[+\-] ?(?:\d|□)|(?:\d|□) ?[+\-]/.test(q)) return /\bfix\b|\bboth have\b|\d ?: ?\d.*\bcircle|counts (?:forwards?|back)|in order|arrow/i.test(q);
+    if (k === 'times') return J.w === 'of' && (J.m === 1 || J.k === 1) || /\bleft\b|\beats?\b|\b[a-z] = \d+\./i.test(q);
+    if (k === 'share') return /\bodd or even\b/i.test(q);
+    if (k === 'tens') return /\bless than\b|\bgreater than\b/i.test(q);
+    if (k === 'nb') return /\b2 numbers\b/i.test(q);
+    return false;
+  }
+
+  /* a PK or K problem whose words have no number sentence: the set-up's own numbers say what it is, when the lesson's words and answer
+     have the same numbers. H: { a, b } two groups, or { n } one group */
+  function setJobs(R, H) {
+    const at = String(R.at || ''), q = noNo(String(R.q || '').replace(/[_□]+/g, ' □ ').replace(/\s+/g, ' ')), A = (R.ans || []).map(Number).filter(Number.isFinite), an = numsOf(at).concat(A), al = an.concat(numsOf(q)), has = v => an.includes(v), any = v => al.includes(v), known = an.length > 0, tf = /\b(false|no|not)\b/i.test(at), wd = v => new RegExp('\\b' + WORDS[v] + '\\b', 'i').test(at);
+    let { a, b, n } = H; const J = []; if (/\bblue\b.*\bmake\b|\b3 parts\b|to make 10\. complete/i.test(q)) return J;      // three parts: these pictures have 2
+    if (/\brule\b|\bpattern|arrow|halfway|estimate|pictures|letters|dominoes|match|bonds? to .*(circle|color)|(circle|color).*bonds?|\bhalf\b|quarter|fraction|expression|ratio|order\b/i.test(q) || /[<>÷×]|\d\.\d/.test(q + at)) return J;
+    if (a > 0 && a === b && /\b(?:make|show) the double\b/i.test(q)) { J.push({ kind: 'double', a, r: a + b }); return J; }
+    if (a > 0 && b > 0 && /\bdouble\b/i.test(q) && !/\bnear\b|\d/i.test(q)) { const y = a === b, no = /\bnot?\b/i.test(at.replace(/\bnot count/i, '')); if ((/\byes\b|\bor not\b|is it/i.test(q) ? no !== y : y) && (!known || any(a))) J.push({ kind: 'match', a, b, dl: 1, eq: 1, yes: y }); return J; }
+    if (a > 0 && b > 0) { const r = a + b;
+      { const m = q.match(/\b(?:make|parts of|shows?) (\d+)\b/i); if (m && +m[1] === r && numsOf(q).every(x => x === r || x === 2) && (!known || has(a) && has(b) || a === 10) && !/arrow|match|say|\bdoes\b/i.test(q)) { J.push({ kind: 'sum', a, op: '+', b, r, role: 'r', set: 1 }); return J; } }
+      if (/\b(more|fewer|less|greater|most|fewest|bigger|smaller)\b/i.test(q) && /\b(circle|which|who|color|point)\b/i.test(q) && !/\b\d+ more\b|how many/i.test(q)) { const lo = /\b(fewer|less|fewest|smaller)\b/i.test(q), w = lo ? Math.min(a, b) : Math.max(a, b); if (a !== b && (known ? an[0] === w || an.length === 1 && has(w) : /group|frame|row|plate|set|box/i.test(q))) J.push({ kind: 'more', a, b, lo, r: w }); return J; }
+      if (/\b(same|equal)\b/i.test(q) && /\b(yes|no)\b/i.test(at)) { if ((a === b) === !tf) J.push({ kind: 'match', a, b, eq: 1, yes: a === b }); return J; }
+      if (a === 10 && b < 10 && /\b(tens?|ones?)\b/i.test(q) && any(r) || a === 10 && b === 10 && /\btens?\b/i.test(q) && any(20)) { J.push({ kind: 'tens', t: b === 10 ? 2 : 1, o: b === 10 ? 0 : b, n: r, ask: 't' }); return J; }
+      if (/\btrue\b/i.test(q) && tf && !has(r)) return J;
+      if (any(a) && any(b) && (any(r) || (!known || !tf) && /in all|whole|total|how many|altogether|see|part/i.test(q)) || has(r) && /in all|whole|total|how many|altogether|build|shows?|count/i.test(q)) J.push({ kind: 'sum', a, op: '+', b, r, role: 'r', set: 1 });
+      return J; }
+    if (n == null && a > 0) n = a;
+    if (n === 0) { if (/\b(0|zero|no|none|empty)\b/i.test(at) && /count|how many|show|zero|0/i.test(q)) J.push({ kind: 'count', n: 0 }); return J; }
+    if (!(n > 0)) return J;
+    if (/how many (?:full )?tens|□ tens?\b/i.test(q) && !/□ ones|\bones\b/i.test(q) && n >= 10 && an.length && new Set(an.concat(n)).size <= 2 && has(Math.floor(n / 10))) { J.push({ kind: 'tens', t: Math.floor(n / 10), o: n % 10, n, ask: 't' }); return J; }
+    { const m = q.match(/\b(?:shows?|find) (\d+)\b/i); if (m && +m[1] === n && numsOf(q).every(x => x === n) && /\b(circle|find|which)\b/i.test(q) && !/arrow|match|pairs?|tens?\b(?! frame)/i.test(q) && n <= 20) { J.push({ kind: 'count', n }); return J; } }
+    if (/odd|even|pairs?|partner/i.test(q) && n <= 20 && (!/\beach (?:group|number)|circle the|sort\b/i.test(q) || new RegExp('\\b' + n + ' is (?:odd|even)', 'i').test(at))) { const o = n % 2 ? 'odd' : 'even'; if (at ? new RegExp('\\b' + o + '\\b', 'i').test(at) && !new RegExp('\\b' + (n % 2 ? 'even' : 'odd') + '\\b', 'i').test(at) : /odd|even/i.test(q) && numsOf(q).every(x => x === n)) J.push({ kind: 'even', n, r: o }); return J; }
+    { const m = q.match(/\b(?:teams|groups) of (\d+)\b/i); if (m && +m[1] > 1 && !(n % +m[1]) && has(n / +m[1])) { J.push({ kind: 'share', w: n, k: +m[1], r: n / +m[1], role: 'r', unit: '', grp: true }); return J; } }
+    if (/\bshare\b/i.test(q) && any(n) && an.length && an[0] > 0 && !(n % an[0]) && an[0] < n && !/left over/i.test(at + q)) { J.push({ kind: 'share', w: n, k: n / an[0], r: an[0], role: 'r', unit: '' }); return J; }
+    if (/\bfull\b/i.test(q) && /\byes\b.*\bno\b/i.test(q) && n <= 10 || /does the (?:ten )?frame show 10/i.test(q)) { const yes = n === 10; if (!at || /\byes\b/i.test(at) === yes) J.push({ kind: 'full', n, yes }); return J; }
+    if (/\b1 (?:[a-z]+ )?(?:is |was |flies |goes |hops |rolls |swims )?(?:taken away|away|eaten|gone|off|less)\b|take 1/i.test(q)) { if (known ? has(n - 1) : any(n)) J.push({ kind: 'one', n, w: 'less', r: n - 1 }); return J; }
+    if (/\b1 more\b|\badd 1\b/i.test(q)) { if (known ? has(n + 1) : any(n)) J.push({ kind: 'one', n, w: 'more', r: n + 1 }); return J; }
+    { const m = q.match(/\bmakes? (5|10)\b/i) || at.match(/\bmake (5|10)\b/i); if (m && +m[1] > n && has(+m[1] - n)) { J.push({ kind: 'sum', a: n, op: '+', b: +m[1] - n, r: +m[1], role: 'b' }); return J; } }
+    if (n <= 20 && new RegExp('^\\W*(?:build|make|color|show|draw counters to show|build a tower to (?:match|show)) ' + n + '\\b', 'i').test(q) && numsOf(q).length === 1) { J.push({ kind: 'count', n, give: 1 }); return J; }
+    if (/\b(more|fewer|less|left|taken|compare|same|equal|double|next|after|before|parts?)\b/i.test(q)) return J;
+    if (!known && /\bcount\b|\bhow many\b/i.test(q) && !/how many (?:more|groups|sides)|gaps|sides|corners|each (?:group|one)|2 pictures|\bback\b/i.test(q) && numsOf(q.replace(/(^|\s)\d\. /g, ' ')).every(x => x === n)) { J.push({ kind: 'count', n }); return J; }
+    if (an[0] === n && any(n) && numsOf(q).every(x => x === n) && /\b(show|draw|color|count|find|circle)\b/i.test(q) && !/pattern|match|cards|pictures/i.test(q)) { J.push({ kind: 'count', n }); return J; }
+    if ((has(n) && new Set(an).size <= 2 && an[an.length - 1] === n || !at && any(n) && numsOf(q).length === 1) && /how many|count|draw|show|build|fill|number|numeral|see|circle|find|make/i.test(q)) J.push({ kind: 'count', n });
+    else if (n <= 20 && wd(n) && !/\b(false|no)\b/i.test(at) && /\bword\b/i.test(q)) J.push({ kind: 'count', n, wd: WORDS[n] });
+    return J;
+  }
+
+  /* ---------------- the problem on screen. The slide's own box is read in both views (the PDF page has shorter words): it
+     holds each answer box with its answer. A P that is not the problem on screen (a test, an old caller) is read from P. */
+  const PROB = '.wcell, .acell, .ccell, .ylist > li, .ecell';
+  function slideEl() {
+    try {
+      const cp = window.AwsajPlayer && window.AwsajPlayer.currentProblem && window.AwsajPlayer.currentProblem(); if (!cp || !cp.key) return null;
+      const nv = window.AwsajNav, toc = (nv && (typeof nv.toc === 'function' ? nv.toc() : nv.toc)) || [];
+      for (const t of toc) for (const it of t.items) if (it.key === cp.key && it.label === cp.label && it.slide != null) {
+        const sec = document.querySelectorAll('#stage > section')[it.slide]; if (!sec) return null;
+        return it.pick != null ? sec.querySelectorAll(PROB)[it.pick] || null : sec; }
+    } catch (e) { /* no player */ }
+    return null;
+  }
+  function clean(el) {
+    const c = el.cloneNode(true), A = [], J = [], tx = document.createTextNode.bind(document);
+    c.querySelectorAll('.wansv, .answer, .a.stephide, li > .a, .aval').forEach(x => { A.push(x.textContent.replace(/^\s*(Answer:?|=)\s*/i, '').trim()); x.remove(); });
+    c.querySelectorAll('.bar, .st').forEach(x => x.remove());
+    c.querySelectorAll('.yw, .opt').forEach(x => x.before(tx(' ')));
+    c.querySelectorAll('.jbox, .dstrip').forEach(j => { J.push(j.getAttribute('data-an') || ''); j.replaceWith(tx(' □ ')); });
+    return { q: TK.textOf(c, false, true), at: A.join(' | '), ans: J };
+  }
+  function read(P) {
+    const el = TK.probEl(), t = String((P && P.text) || '');
+    if (el && TK.textOf(el) === t) { const s = slideEl() || el; return clean(s); }
+    return { q: t.replace(/Feedback[\s\S]*$/, ''), at: ((P && P.ans) || []).join(' | '), ans: [] };
+  }
+  const jobs = (P, H) => { try { const R = window.AwsajCount.read(P), L = jobsOf(R); const M = L.length || !H ? L : setJobs(R, H); return M.filter(J => !off(J, R)); } catch (e) { return []; } };
+
+  /* ---------------- words */
+  const E = TK.EQ, B = E.b, SP = (c, x) => `<span class="dm-${c}">${x}</span>`, W = x => `<span class="eq-w">${x}</span>`, EO = '<span class="eq-op">=</span>';
+  const upto = (a, b, by, last) => { const L = []; for (let x = a; by > 0 ? x <= b : x >= b; x += by) L.push(x === b && last ? SP('a', x) : x); return L.join(', '); };
+  const SG = { '+': '+', '-': '−' }, OF = { half: 'Half of', fourth: '1 fourth of', third: '1 third of' };
+  const two = (x, w) => `${x} ${w}${x === 1 ? '' : 's'}`;
+  const ordn = n => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th');
+  function eq(J) {
+    const g = E.g, k = J.kind;
+    if (k === 'sum') {
+      if (J.words) return d => `${W(J.words.trim())}${E.a(J.r, d)}`;
+      const l = `${J.role === 'a' ? '@' : g(J.a)}${E.op(J.op)}${J.role === 'b' ? '@' : g(J.b)}${EO}`;
+      if (J.same) return d => `${g(J.a)}${E.op('+')}${g(J.b)}${EO}${J.same[2] ? g(J.same[0]) + E.op('+') + E.a(J.same[1], d) : E.a(J.same[0], d) + E.op('+') + g(J.same[1])}`;
+      return d => l.replace('@', E.a(J[J.role], d)) + (J.role === 'r' ? E.a(J.r, d) : g(J.r));
+    }
+    if (k === 'add3') return d => J.n.map(g).join(E.op('+')) + EO + E.a(J.r, d);
+    if (k === 'times' && J.w === '+') return d => Array(J.k).fill(g(J.m)).join(E.op('+')) + EO + E.a(J.r, d);
+    if (k === 'times') return J.w === 'x' ? d => `${J.role === 'k' ? E.a(J.k, d) : g(J.k)}${E.op('*')}${J.role === 'm' ? E.a(J.m, d) : g(J.m)}${EO}${J.role === 'r' ? E.a(J.r, d) : g(J.r)}` : d => `${g(J.k)}${W('groups of')}${g(J.m)}${EO}${E.a(J.r, d)}`;
+    if (k === 'tens' && !J.o && !J.o0) return d => `${J.ask === 't' ? E.a(J.t, d) : g(J.t)}${W(J.t === 1 ? 'ten' : 'tens')}${EO}${E.a(J.n, d)}`;
+    if (k === 'tens') return J.ask === 't' ? d => `${E.a(J.t, d)}${W(J.t === 1 ? 'ten' : 'tens')}${E.a(J.o, d)}${W(J.o === 1 ? 'one' : 'ones')}${EO}${E.a(J.n, d)}` : d => `${g(J.t)}${W(J.t === 1 ? 'ten' : 'tens')}${g(J.o)}${W(J.o === 1 ? 'one' : 'ones')}${EO}${E.a(J.n, d)}`;
+    if (k === 'match') return d => `${W(J.dl ? 'Is it a double?' : J.eq ? 'Are the groups equal?' : `Can each ${J.x} have 1 ${J.y}?`)}${d ? E.a(J.yes ? 'Yes' : 'No', 1) : ''}`;
+    if (k === 'order') return d => d ? J.o.map(x => E.a(x, 1)).join('<span class="eq-op">,</span>') : W(`Put them in order, ${J.dn ? 'greatest' : 'smallest'} first.`);
+    if (k === 'ord') return d => `${W('Which one is the')}${E.g(ordn(J.n))}`;
+    if (k === 'full') return d => `${W('Is the ten frame full?')}${d ? E.a(J.yes ? 'Yes' : 'No', 1) : ''}`;
+    if (k === 'each') return d => J.wt ? J.v.map(x => E.a(x, d)).join(E.op('+')) + EO + E.a(J.r, d) : `${W('How many in each group?')}${J.v.map(x => E.a(x, d)).join('')}`;
+    if (k === 'most') return d => `${W(`Which is the ${J.sup}?`)}${d ? E.a(J.r, 1) : J.v.map(g).join('')}`;
+    if (k === 'nb') return d => J.dir < 0 ? `${E.a(J.r, d)}${W('comes before')}${g(J.n)}` : `${E.a(J.r, d)}${W('comes after')}${g(J.n)}`;
+    if (k === 'mid') return d => `${g(J.n)}<span class="eq-op">,</span>${E.a(J.r, d)}<span class="eq-op">,</span>${g(J.n + 2)}`;
+    if (k === 'inv') return d => `${W(`1 ${J.up ? 'more' : 'less'} than`)}${E.a(J.r, d)}${W('is')}${g(J.n)}`;
+    if (k === 'share' && J.dq) return d => `${W('Double')}${E.a(J.r, d)}${EO}${g(J.w)}`;
+    if (k === 'share' && J.grp) return d => `${E.a(J.r, d)}${W('groups of')}${g(J.k)}${EO}${g(J.w)}`;
+    if (k === 'share') return J.unit ? d => `${W(OF[J.unit])}${J.role === 'w' ? E.a(J.w, d) : g(J.w)}${EO}${J.role === 'w' ? g(J.r) : E.a(J.r, d)}` : d => `${J.role === 'w' ? E.a(J.w, d) : g(J.w)}${E.op('/')}${J.role === 'k' ? E.a(J.k, d) : g(J.k)}${EO}${J.role === 'r' ? E.a(J.r, d) : g(J.r)}`;
+    if (k === 'double') return d => `${W('Double')}${g(J.a)}${EO}${E.a(J.r, d)}`;
+    if (k === 'part') return d => `${g(J.p)}${E.op('+')}${E.a(J.r, d)}${EO}${g(J.w)}`;
+    if (k === 'bond') return d => `${E.a(J.a, d)}${E.op('+')}${E.a(J.b, d)}${EO}${g(J.w)}`;
+    if (k === 'one') return J.w === 'both' ? d => `${W('1 less')}${E.a(J.n - 1, d)}${g(J.n)}${E.a(J.n + 1, d)}${W('1 more')}` : d => `${W(`1 ${J.w} than`)}${g(J.n)}${W('is')}${E.a(J.r, d)}`;
+    if (k === 'seq') return d => J.v.map((v, i) => J.hid[i] ? E.a(v, d) : g(v)).join('<span class="eq-op">,</span>');
+    if (k === 'even') return d => `${g(J.n)}${W('is')}${d ? E.a(J.r, 1) : W('odd or even?')}`;
+    if (k === 'more' && J.sg) return d => `${g(J.a)}${E.a(J.sg, d)}${g(J.b)}`;
+    if (k === 'more') return d => `${W(J.lo ? 'Which is less?' : 'Which is more?')}${d ? E.a(J.r, 1) : g(J.a) + g(J.b)}`;
+    if (k === 'tally') return () => `${W('Tally marks for')}${g(J.n)}`;
+    if (k === 'skip') return d => `${W(`Count in ${J.d}s`)}${E.a(J.n, d)}`;
+    if (k === 'groups') return d => `${E.a(J.k, d)}${W('groups of')}${E.a(J.m, d)}`;
+    if (J.give) return d => `${W('Show')}${d ? E.a(J.n, 1) : g(J.n)}`;
+    return d => `${W('How many?')}${E.a(J.n, d)}`;
+  }
+  // [why, class echo]
+  function end(J) {
+    const k = J.kind, ans = (x, r) => J.role === r ? B(x) : x;
+    if (k === 'sum') {
+      if (J.tf != null) return [J.tf === J.r ? `${J.a} ${SG[J.op]} ${J.b} is ${J.r}.` : `${J.a} ${SG[J.op]} ${J.b} is ${J.r}, not ${J.tf}.`, `${J.a} ${SG[J.op]} ${J.b} is ${B(J.r)}.`];
+      if (J.same) return [`Both sides make ${J.r}.`, `${J.a} + ${J.b} is ${J.same[2] ? J.same[0] : B(J.same[0])} + ${J.same[2] ? B(J.same[1]) : J.same[1]}.`];
+      if (J.op === '+') return [J.role === 'a' ? `Check: ${J.r} − ${J.b} = ${J.a}.` : `Check: ${J.r} − ${J.role === 'b' ? J.a : J.b} = ${J.role === 'b' ? J.b : J.a}.`, `${ans(J.a, 'a')} and ${ans(J.b, 'b')} make ${ans(J.r, 'r')}.`];
+      return [`Check: ${J.r} + ${J.b} = ${J.a}.`, `${ans(J.a, 'a')} take away ${ans(J.b, 'b')} is ${ans(J.r, 'r')}.`];
+    }
+    if (k === 'add3') return ['We can add in any order.', `${J.n[0]}, ${J.n[1]} and ${J.n[2]} make ${B(J.r)}.`];
+    if (k === 'times') return ['Every group has the same number.', `${ans(J.k, 'k')} groups of ${ans(J.m, 'm')} make ${ans(J.r, 'r')}.`];
+    if (k === 'share' && J.dq) return [`Check: ${J.r} + ${J.r} = ${J.w}.`, `Double ${B(J.r)} is ${J.w}.`];
+    if (k === 'share' && J.grp) return [`Check: ${J.r} × ${J.k} = ${J.w}.`, `${B(J.r)} groups of ${J.k} make ${J.w}.`];
+    if (k === 'share') { const c = `${J.k} × ${J.r} = ${J.w}.`; return J.unit ? [`Check: ${c}`, `${OF[J.unit]} ${ans(J.w, 'w')} is ${ans(J.r, 'r')}.`] : [`Check: ${c}`, `${ans(J.w, 'w')} shared by ${ans(J.k, 'k')} is ${ans(J.r, 'r')}.`]; }
+    if (k === 'double') return ['Double is the number 2 times.', `Double ${J.a} is ${B(J.r)}.`];
+    if (k === 'part') return [`The parts make the whole: ${J.p} + ${J.r} = ${J.w}.`, `${J.p} and ${B(J.r)} make ${J.w}.`];
+    if (k === 'bond') return ['The 2 parts make the whole. Other parts work too.', `${B(J.a)} and ${B(J.b)} make ${J.w}.`];
+    if (k === 'one') return J.w === 'both' ? ['1 less is the number before. 1 more is the number after.', `${B(J.n - 1)}, ${J.n}, ${B(J.n + 1)}.`] : J.w === 'more' ? [`1 more is the next number: ${J.n}, ${J.r}.`, `1 more than ${J.n} is ${B(J.r)}.`] : [`1 less is the number before: ${J.r}, ${J.n}.`, `1 less than ${J.n} is ${B(J.r)}.`];
+    if (k === 'seq') return [`Each number is ${Math.abs(J.d)} ${J.d > 0 ? 'more' : 'less'}.`, `${J.v.map((v, i) => J.hid[i] ? B(v) : v).join(', ')}.`];
+    if (k === 'tens') return [`${J.t} ${J.t === 1 ? 'ten is' : 'tens are'} ${J.t * 10}.`, `${J.ask === 't' ? B(J.t) : J.t} ${J.t === 1 ? 'ten' : 'tens'}${J.o || J.o0 ? ` and ${J.ask === 't' ? B(J.o) : J.o} ${J.o === 1 ? 'one' : 'ones'}` : ''} ${J.t === 1 && !J.o ? 'makes' : 'make'} ${B(J.n)}.`];
+    if (k === 'match') { const m = Math.abs(J.a - J.b); if (J.dl) return [J.yes ? 'The 2 parts are the same.' : 'The 2 parts are not the same.', J.yes ? `${J.a} and ${J.b}: a ${B('double')}.` : `${J.a} and ${J.b}: ${B('not a double')}.`]; return J.eq ? [J.yes ? 'Every one has a partner.' : `${m} ${m === 1 ? 'has' : 'have'} no partner.`, J.yes ? `${J.a} and ${J.b} are ${B('equal')}.` : `${J.a} and ${J.b} are ${B('not equal')}.`] : [J.yes ? (m ? `There ${m === 1 ? 'is' : 'are'} ${m} left over.` : 'Every one has a partner.') : `There are not enough. ${m} more ${m === 1 ? 'is' : 'are'} needed.`, J.yes ? `${B('Yes')}. Each ${J.x} can have 1.` : `${B('No')}. ${J.b} is fewer than ${J.a}.`]; }
+    if (k === 'order') return [`Each number is ${J.dn ? 'less' : 'greater'} than the one before.`, `${J.o.map(B).join(', ')}.`];
+    if (k === 'ord') return ['We count from the front.', `${Array.from({ length: J.n }, (_, i) => i + 1 === J.n ? B(ordn(i + 1)) : ordn(i + 1)).join(', ')}.`];
+    if (k === 'full') return ['A full ten frame is 10.', J.yes ? `10 is a ${B('full')} ten frame.` : `${J.n} is ${B('not full')}. ${10 - J.n} more make 10.`];
+    if (k === 'each') return ['The last number tells how many.', J.wt ? `${B(J.r)} in total.` : `The groups have ${J.v.slice(0, -1).map(B).join(', ')} and ${B(J.v[J.v.length - 1])}.`];
+    if (k === 'most') return [`In order: ${J.v.slice().sort((x, y) => x - y).join(', ')}.`, `${B(J.r)} is the ${J.sup}.`];
+    if (k === 'nb') return ['We count in order: 1 more each time.', J.dir < 0 ? `${B(J.r)} comes before ${J.n}.` : `${B(J.r)} comes after ${J.n}.`];
+    if (k === 'mid') return ['We count in order: 1 more each time.', `${J.n}, ${B(J.r)}, ${J.n + 2}.`];
+    if (k === 'inv') return [`Count: ${J.up ? `${J.r}, ${J.n}` : `${J.n}, ${J.r}`}.`, `1 ${J.up ? 'more' : 'less'} than ${B(J.r)} is ${J.n}.`];
+    if (k === 'even') return [J.r === 'even' ? 'Every counter has a partner.' : '1 has no partner.', `${J.n} is ${B(J.r)}.`];
+    if (k === 'more' && J.a === J.b) return ['They have the same number.', `${J.a} is ${B('equal')} to ${J.b}.`];
+    if (k === 'more' && J.sg) return [`${Math.max(J.a, J.b)} has ${Math.abs(J.a - J.b)} more.`, `${J.a} is ${B(J.sg === '<' ? 'less' : 'greater')} than ${J.b}.`];
+    if (k === 'more') { const o = J.a + J.b - J.r; return [`${Math.max(J.a, J.b)} has ${Math.abs(J.a - J.b)} more.`, `${B(J.r)} is ${J.lo ? 'less' : 'more'} than ${o}.`]; }
+    if (k === 'tally') return ['5 marks make 1 gate.', `${J.n < 5 ? '' : `${two(Math.floor(J.n / 5), 'gate')}${J.n % 5 ? ' and ' : ''}`}${J.n % 5 ? two(J.n % 5, 'mark') : ''}: ${B(J.n)}.`];
+    if (k === 'skip') return [`Each group has ${J.d}.`, `${upto(J.d, J.n, J.d).replace(/(\d+)$/, '<b>$1</b>')}.`];
+    if (k === 'groups') return [`Every group has ${J.m}.`, `${B(J.k)} groups of ${B(J.m)}.`];
+    if (J.give) return ['Stop when you say the number.', `There ${J.n === 1 ? 'is' : 'are'} ${B(J.n)}.`];
+    if (J.n === 0) return ['Zero means none.', `Zero. ${B('0')}.`];
+    return J.n > 10 && J.n < 20 ? [`A full ten and ${J.n - 10} make ${J.n}.`, `10 and ${J.n - 10} make ${B(J.n)}.`] : ['The last number we say tells how many.', `There ${J.n === 1 ? 'is' : 'are'} ${B(J.n)}.`];
+  }
+  const HINT = { count: 'Touch each one once. Count.', sum: 'Now you try: make both numbers.', share: 'Now you try: make equal groups.', one: 'Now you try.' };
+  function plan(J, steps, o) {
+    if (!steps || steps.length < 2 || steps.length > 6) return null;
+    if (J.wd) steps[steps.length - 1] = Object.assign({}, steps[steps.length - 1], { say: steps[steps.length - 1].say + `<br>The word is ${SP('a', J.wd)}.` });
+    const en = (o && o.end) || end(J), n = steps.length - 1;
+    steps[n] = Object.assign({}, steps[n], { say: steps[n].say + E.end(en[0], en[1]) });
+    return { eq: eq(J), steps, hint: (o && o.hint) || HINT[J.kind] || 'Now you try it.', job: J };
+  }
+  // "So 7 + □ = 10" with the answer in blue
+  const so = J => J.tf != null ? `So it is ${SP('a', J.tf === J.r ? J.w1[0] : J.w1[1])}.` : J.words ? `So ${J.words}${SP('a', J.r)}.` : J.same ? `So ${J.a} + ${J.b} = ${J.same[2] ? J.same[0] : SP('a', J.same[0])} + ${J.same[2] ? SP('a', J.same[1]) : J.same[1]}.`
+    : `So ${J.role === 'a' ? SP('a', J.a) : J.a} ${SG[J.op]} ${J.role === 'b' ? SP('a', J.b) : J.b} = ${J.role === 'r' ? SP('a', J.r) : J.r}.`;
+
+  /* ---------------- things (counters, dots, pictures). A scene D: { lay: 'tens' | 'pairs' | 'groups' | 'rows', cap (the
+     places drawn, the same on every step so nothing jumps), it: [{ id, at (its place), c: 'o' | 'g' | 'p' | 'a' | '' (part
+     colour), x (crossed out), n (the number it gets as it is counted), g (its group) }], k, m (groups and places in each), pile,
+     lab: { group or row index: [text, colour] }, box: [from, to, colour] (a box round places) } */
+  const COL = { o: '#e07a1f', g: '#1e8a4c', p: '#7b4fd1', a: '#1857b8' }, SOFT = { o: '#fbe3cf', g: '#d8efdf', p: '#e6dcfa', a: '#dbe8fb' };
+  const Q = 100;                       // one place
+  function lays(D, rm) {
+    const ra = rm && rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 1.5, best = (ns, f) => { let b = null; ns.forEach(c => { const g = f(c), k = Math.min(ra / g.W, 1 / g.H); if (!b || k > b[0] * 1.02) b = [k, g]; }); return b[1]; };
+    const span = n => Array.from({ length: n }, (_, i) => i + 1);
+    if (D.lay === 'pairs') { const n = Math.ceil(D.cap / 2); return best([5, 10].filter(p => p === 5 || n > 5), per => { const cols = Math.min(per, n), rows = Math.ceil(n / per); return { W: cols * (Q + 14) + 20, H: rows * (2 * Q + 50) + 10, at: i => { const p = Math.floor(i / 2); return [10 + (p % per) * (Q + 14) + Q / 2 + 7, 20 + Math.floor(p / per) * (2 * Q + 50) + (i % 2) * Q + Q / 2]; } }; }); }
+    if (D.lay === 'free') return { W: D.W, H: D.H, at: i => D.pts[i] };
+    if (D.lay === 'rows') { const LW = 110, n = D.m; return { W: LW + n * Q + (n > 5 ? 24 : 0) + 20, H: D.k * (Q + 40) + 10, at: (i, r) => [LW + i * Q + Q / 2 + (i >= 5 ? 24 : 0), 20 + r * (Q + 40) + Q / 2], row: r => [10, 20 + r * (Q + 40) + Q / 2], LW }; }
+    if (D.lay === 'groups') {
+      const m = Math.max(1, D.m), per = m <= 3 ? m : m === 4 ? 2 : m <= 6 ? 3 : m <= 8 ? 4 : 5, rw = Math.ceil(m / per), gw = per * Q + 40, gh = rw * Q + 40, LH = 62, pp = 10, pr = D.pile ? Math.ceil(D.cap / pp) : 0, ph = pr ? pr * Q + 30 : 0;
+      return best(span(Math.min(D.k, 10)), c => { const rows = Math.ceil(D.k / c), gW = c * gw + (c - 1) * 30, pw = pr ? Math.min(pp, D.cap) * Q : 0, W = Math.max(gW, pw) + 20, x0 = (W - gW) / 2, px = (W - pw) / 2;
+        const F = g => { const r = Math.floor(g / c), inR = Math.min(c, D.k - r * c), xo = (gW - inR * gw - (inR - 1) * 30) / 2; return [x0 + xo + (g % c) * (gw + 30), 10 + ph + r * (gh + LH), gw, gh]; };
+        return { W, H: 10 + ph + rows * (gh + LH) + 4, F, at: (i, g) => { if (g == null) return [px + (i % pp) * Q + Q / 2, 10 + Math.floor(i / pp) * Q + Q / 2]; const [x, y] = F(g), rr = Math.floor(i / per), n = Math.min(per, m - rr * per); return [x + 20 + (per - n) * Q / 2 + (i % per) * Q + Q / 2, y + 20 + rr * Q + Q / 2]; } }; });
+    }
+    const nb = Math.max(1, Math.ceil(D.cap / 10)), bw = Math.min(5, D.cap) * Q, bh = (D.cap <= 5 ? 1 : 2) * Q, gx = 50, gy = 44;
+    return best(D.cols ? [D.cols] : span(Math.min(nb, 5)), c => ({ W: c * bw + (c - 1) * gx + 24, H: Math.ceil(nb / c) * (bh + gy) - gy + 24, bw, bh, nb, blk: b => [12 + (b % c) * (bw + gx), 12 + Math.floor(b / c) * (bh + gy)],
+      at: i => { const b = Math.floor(i / 10), j = i % 10; return [12 + (b % c) * (bw + gx) + (j % 5) * Q + Q / 2, 12 + Math.floor(b / c) * (bh + gy) + Math.floor(j / 5) * Q + Q / 2]; } }));
+  }
+  const txt = (x, y, t, fs, fill, o) => `<text x="${x}" y="${y}" text-anchor="${(o && o.a) || 'middle'}" dominant-baseline="central" font-size="${fs}" font-weight="800" fill="${fill}"${o && o.h ? ' stroke="#fff" stroke-width="7" paint-order="stroke"' : ''} style="pointer-events:none">${t}</text>`;
+  // G: { pic(c, it) -> the thing drawn round (0, 0), about 80 wide; plain: true (counters, dots: the part colour fills it) }
+  function draw(ctx, D, G) {
+    const L = lays(D, ctx.room ? ctx.room() : null), now = { it: {}, el: {} }; let g = '';
+    const mark = (id, h) => { now.el[id] = 1; return `<g data-x="${id}">${h}</g>`; };
+    if (D.lay === 'tens') {
+      for (let b = 0; b < L.nb; b++) { const [x, y] = L.blk(b), n = Math.min(10, D.cap - b * 10), rows = L.bh / Q; let s = '';
+        if (G.grid) { for (let r = 0; r < rows; r++) for (let c = 0; c < L.bw / Q; c++) s += `<rect x="${x + c * Q}" y="${y + r * Q}" width="${Q}" height="${Q}" fill="#fff" stroke="#1d2733" stroke-width="4"/>`; s += `<rect x="${x}" y="${y}" width="${L.bw}" height="${L.bh}" fill="none" stroke="#1d2733" stroke-width="7"/>`; }
+        else for (let r = 0; r < rows; r++) for (let c = 0; c < L.bw / Q; c++) s += `<circle cx="${x + c * Q + Q / 2}" cy="${y + r * Q + Q / 2}" r="7" fill="#d9d2c4"/>`;
+        void n; g += s; }
+    }
+    if (D.bg) g += D.bg;
+    if (D.lay === 'groups') for (let i = 0; i < D.k; i++) { if (D.gs != null && i >= D.gs) continue; const [x, y, w, h] = L.F(i), hot = D.hot != null && i <= D.hot;
+      g += mark('f' + i, `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="34" fill="#fff" stroke="${hot ? COL.g : '#8b8272'}" stroke-width="${hot ? 7 : 4.5}"/>`);
+      const l = D.lab && D.lab[i]; if (l) g += mark(`l${i}:${l[0]}`, txt(x + w / 2, y + h + 32, l[0], 46, COL[l[1]] || '#1d2733')); }
+    if (D.lay === 'rows') for (let r = 0; r < D.k; r++) { const l = D.lab && D.lab[r], [x, y] = L.row(r); if (l) g += mark(`l${r}:${l[0]}`, txt(x + 40, y, l[0], 60, COL[l[1]] || '#1d2733')); }
+    if (D.lines) for (let i = 0; i < D.lines; i++) { const [x, y] = L.at(i, 0), [, y2] = L.at(i, 1); g += mark('ln' + i, `<line x1="${x}" x2="${x}" y1="${y + 45}" y2="${y2 - 45}" stroke="#8b8272" stroke-width="5" stroke-linecap="round"/>`); }
+    if (D.lay === 'pairs') { const n = D.it.length; for (let p = 0; p * 2 < n; p++) { const [x, y] = L.at(p * 2), full = p * 2 + 1 < n; g += mark('p' + p, `<rect x="${x - 54}" y="${y - 58}" width="108" height="${full ? 216 : 116}" rx="50" fill="none" stroke="${full ? '#8b8272' : COL.o}" stroke-width="${full ? 4.5 : 8}"${full ? '' : ' stroke-dasharray="14 9"'}/>`); } }
+    (D.box || []).forEach(([a, b, c]) => { const [x1, y1] = L.at(a), [x2, y2] = L.at(b), rows = Math.floor((b % 10) / 5) !== Math.floor((a % 10) / 5), xa = rows ? L.at(a - a % 5)[0] : x1, xb = rows ? L.at(a - a % 5 + 4)[0] : x2; g += mark(`b${a}-${b}`, `<rect x="${xa - 49}" y="${y1 - 49}" width="${xb - xa + 98}" height="${y2 - y1 + 98}" rx="22" fill="none" stroke="${COL[c]}" stroke-width="7"/>`); });
+    D.it.forEach(t => {
+      const [x, y] = L.at(t.at, t.g); now.it[t.id] = [x, y, t.x ? 1 : 0, t.c || '', t.n || 0];
+      g += `<g class="cn-it" data-cnit="${t.id}"${t.x ? ' opacity="1"' : ''}>` + (!G.plain && t.c ? `<rect x="${x - 46}" y="${y - 46}" width="92" height="92" rx="16" fill="${SOFT[t.c]}" stroke="${COL[t.c]}" stroke-width="5"/>` : '') +
+        `<g transform="translate(${x} ${y})"${t.x ? ' opacity=".38"' : ''}>${G.pic(G.plain && t.c ? COL[t.c] : null, t, D)}</g></g>`;
+      if (t.x) g += `<path class="cn-x" data-cx="${t.id}" d="M${x - 30} ${y - 30}L${x + 30} ${y + 30}M${x + 30} ${y - 30}L${x - 30} ${y + 30}" stroke="${COL[t.xc || 'g']}" stroke-width="10" stroke-linecap="round" fill="none"/>`;
+      if (t.n) g += `<g class="cn-n" data-cn="${t.id}">` + (G.plain ? txt(x, y + 1, t.n, (G.fs && G.fs(D)) || (t.n > 9 ? 40 : 46), '#fff') : `<circle cx="${x + 26}" cy="${y + 26}" r="25" fill="#1d2733" stroke="#fff" stroke-width="3"/>${txt(x + 26, y + 27, t.n, t.n > 9 ? 27 : 32, '#fff')}`) + '</g>';
+    });
+    now.key = JSON.stringify(D); if (!ctx._cn1 || ctx._cn1.key !== now.key) ctx._cn0 = ctx._cn1 || null; ctx._cn1 = now;
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${L.W} ${L.H}" xmlns="${NS}" role="img" aria-label="${D.it.filter(t => !t.x).length}">${g}</svg>`;
+    size(ctx, L.W, L.H);
+  }
+  // the moves from the scene before to this one: frames, things that move, new things one at a time, cross-outs, the count
+  function anim(ctx) {
+    const M = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), a = ctx._cn0, b = ctx._cn1; if (!M || !svg || !a || !b) return null;
+    const q = M.seq(svg), el = id => svg.querySelector(`[data-cnit="${id}"]`), ids = Object.keys(b.it), gap = (n, x, t) => Math.min(x, t / Math.max(1, n));
+    const fr = Object.keys(b.el).filter(k => !a.el[k]), lab = fr.filter(k => k[0] === 'l' && k[1] !== 'n'), oth = fr.filter(k => !lab.includes(k)), E1 = L => L.map(k => svg.querySelector(`[data-x="${k}"]`));
+    const mv = ids.filter(i => a.it[i] && Math.hypot(a.it[i][0] - b.it[i][0], a.it[i][1] - b.it[i][1]) > 1), nw = ids.filter(i => !a.it[i]), cr = ids.filter(i => b.it[i][2] && !(a.it[i] && a.it[i][2])), num = ids.filter(i => b.it[i][4] && !(a.it[i] && a.it[i][4] === b.it[i][4])).sort((x, y) => b.it[x][4] - b.it[y][4]);
+    const re = ids.filter(i => a.it[i] && a.it[i][3] !== b.it[i][3]);
+    if (oth.length && !mv.length) q.fade(E1(oth.filter(k => k[0] === 'f')), { gap: 120 });
+    else if (oth.length) q.fade(E1(oth.filter(k => k[0] === 'f')));
+    if (mv.length) { const g0 = gap(mv.length, 260, 3000); mv.forEach((i, j) => { q.move(el(i), { dx: a.it[i][0] - b.it[i][0], dy: a.it[i][1] - b.it[i][1], with: j > 0, ms: 700 }); void g0; }); }
+    if (nw.length) q.appear(nw.map(el), { gap: gap(nw.length, 260, 2400) });
+    if (re.length && !mv.length) q.fade(re.map(el), { gap: gap(re.length, 120, 900) });
+    if (cr.length) q.draw(cr.map(i => svg.querySelector(`[data-cx="${i}"]`)), { gap: gap(cr.length, 320, 2400) });
+    if (num.length) q.appear(num.map(i => svg.querySelector(`[data-cn="${i}"]`)), { gap: gap(num.length, 520, 5200) });
+    const rest = oth.filter(k => k[0] !== 'f'); if (rest.length) q.fade(E1(rest), { gap: 200 });
+    if (lab.length) q.fade(E1(lab), { gap: gap(lab.length, 600, 4000) });
+    return q.play();
+  }
+  // the scenes of a job; w: the word for the things ("counter", "apple"); null: things do not fit this job
+  function scenes(J, w) {
+    const st = [], cp = x => JSON.parse(JSON.stringify(x)), pl = n => `${n} ${w[n === 1 ? 0 : 1]}`;
+    let D = null; const go = (say, f) => { D = D ? cp(D) : null; const r = f && f(D); if (r) D = r; st.push({ say, D: cp(D) }); };
+    const mk = (n, c, from, id0) => Array.from({ length: n }, (_, i) => ({ id: (id0 || 0) + i, at: (from || 0) + i, c: c || '' }));
+    const num = (D1, a, b) => D1.it.forEach(t => { if (t.at >= a && t.at < b && !t.x && t.g == null) t.n = t.at + 1; });
+    const k = J.kind;
+    if (k === 'count') {
+      const n = J.n; if (n === 0) { go('Look. Is there anything to count?', () => ({ lay: 'tens', cap: 5, it: [] })); go(`There are none. That is ${SP('a', '0')}. We say zero.`); return st; } if (n < 1 || n > 100) return null;
+      if (J.give && n <= 20) { const cap = n <= 5 ? 5 : n <= 10 ? 10 : 20; go(`We need ${SP('o', n)}.`, () => ({ lay: 'tens', cap, it: [] })); go(`Put out 1 at a time. Count: ${upto(1, n, 1)}.`, d => { d.it = mk(n, 'o'); num(d, 0, n); }); go(`Stop at ${n}. Now there ${n === 1 ? 'is' : 'are'} ${SP('a', n)}.`); return st; }
+      if (n <= 5) { go('Touch each one once.', () => ({ lay: 'tens', cap: 5, it: mk(n) })); go(`Count: ${upto(1, n, 1)}.`, d => { num(d, 0, n); }); go(`The last number is ${n}. There ${n === 1 ? 'is' : 'are'} ${SP('a', n)}.`); }
+      else if (n <= 10) { go(`The top row is ${SP('o', 5)}.`, () => ({ lay: 'tens', cap: 10, it: mk(5, 'o').concat(mk(n - 5, '', 5, 5)) })); go(`Count on: ${upto(6, n, 1)}.`, d => { d.it.forEach(t => { if (t.at >= 5) t.c = 'g'; }); num(d, 5, n); }); go(`5 and ${n - 5} make ${SP('a', n)}.`); }
+      else if (n <= 20) { go(`Here ${n - 10 === 1 ? 'is' : 'are'} 10 and some more. A full group is ${SP('o', 10)}.`.replace(/^Here (is|are) 10 and some more\. /, ''), () => ({ lay: 'tens', cap: 20, it: mk(10, 'o').concat(mk(n - 10, '', 10, 10)) })); go(`Count on: ${upto(11, n, 1)}.`, d => { d.it.forEach(t => { if (t.at >= 10) t.c = 'g'; }); num(d, 10, n); }); go(`10 and ${SP('g', n - 10)} make ${SP('a', n)}.`); }
+      else { const t = Math.floor(n / 10), o = n % 10; go('Make groups of 10.', () => ({ lay: 'tens', cap: n, it: mk(n) })); go(`Count the tens: ${upto(10, t * 10, 10)}.`, d => { d.it.forEach(x => { if (x.at < t * 10) { x.c = 'o'; if (x.at % 10 === 9) x.n = x.at + 1; } }); }); if (o) go(`Count on the ones: ${upto(t * 10 + 1, n, 1)}.`, d => { d.it.forEach(x => { if (x.at >= t * 10) x.c = 'g'; }); num(d, t * 10, n); }); go(`There are ${SP('a', n)}.`); }
+      return st;
+    }
+    if (k === 'ord') { const n = J.n, N = Math.max(J.of || 0, n); if (N > 10) return null; go('Start at the front.', () => ({ lay: 'rows', k: 1, m: N, it: mk(N).map(t => Object.assign(t, { g: 0 })), lab: {} })); go(`Count: ${Array.from({ length: n }, (_, i) => ordn(i + 1)).join(', ')}.`, d => { d.it.forEach(t => { if (t.at < n) t.n = t.at + 1; }); }); go(`This one is the ${SP('a', ordn(n))}.`, d => { d.it[n - 1].c = 'a'; }); return st; }
+    if (k === 'full') { const n = J.n; go(`Count: ${upto(1, n, 1)}.`, () => ({ lay: 'tens', cap: 10, it: mk(n, 'o').map(t => Object.assign(t, { n: t.at + 1 })) })); go(n < 10 ? `${10 - n} ${n === 9 ? 'place is' : 'places are'} empty.` : 'No place is empty.', d => { d.box = n < 10 ? [[Math.max(n, n < 5 ? n : n), n < 5 ? 4 : 9, 'g']] : [[0, 4, 'g'], [5, 9, 'g']]; }); go(J.yes ? `The frame is full. The answer is ${SP('a', 'Yes')}.` : `The frame is not full. The answer is ${SP('a', 'No')}.`); return st; }
+    if (k === 'tens') { const { t, o, n } = J; if (n > 100) return null; const tn = x => `${x} ${x === 1 ? 'ten' : 'tens'}`;
+      go('Look for full tens.', () => ({ lay: 'tens', cap: Math.ceil(n / 10) * 10, it: mk(n) })); go(`Count the tens: ${upto(1, t, 1)}.${J.ask === 't' ? '' : ` That is ${SP('o', tn(t))}.`}`, d => { d.it.forEach(x => { if (x.at < t * 10) { x.c = 'o'; if (x.at % 10 === 9) x.n = (x.at + 1) / 10; } }); });
+      if (o) go(`Count the ones: ${upto(1, o, 1)}.${J.ask === 't' ? '' : ` That is ${SP('g', `${o} ${o === 1 ? 'one' : 'ones'}`)}.`}`, d => { d.it.forEach(x => { if (x.at >= t * 10) { x.c = 'g'; x.n = x.at - t * 10 + 1; } }); });
+      go(o === 10 ? `10 ones make 1 more ten. The number is ${SP('a', n)}.` : `${J.ask === 't' ? `${SP('a', t)} ${t === 1 ? 'ten' : 'tens'}` : tn(t)}${o ? ` and ${J.ask === 't' ? SP('a', o) : o} ${o === 1 ? 'one' : 'ones'}` : ''} ${t === 1 && !o ? 'makes' : 'make'} ${SP('a', n)}.`); return st; }
+    if (k === 'match') { const { a, b } = J, m = Math.min(a, b), M = Math.max(a, b), df = M - m; if (M > 10 || m < 1) return null; const pp = (x, n) => n === 1 ? x : x === 'child' ? 'children' : x === 'fish' ? 'fish' : x + 's', X = J.eq ? ['', ''] : [' ' + pp(J.x, a), ' ' + pp(J.y, b)];
+      go(`Here ${a === 1 ? 'is' : 'are'} ${SP('o', a + X[0])} and ${SP('g', b + X[1])}.`, () => ({ lay: 'rows', k: 2, m: M, it: mk(a, 'o').map(t => Object.assign(t, { g: 0 })).concat(mk(b, 'g', 0, 50).map(t => Object.assign(t, { g: 1 }))), lab: { 0: [a, 'o'], 1: [b, 'g'] } })); go('Match them, 1 to 1.', d => { d.lines = m; });
+      go(J.dl ? (df ? `${a} and ${b} are not the same. The answer is ${SP('a', 'No')}.` : `${a} and ${b} are the same. The answer is ${SP('a', 'Yes')}.`) : J.eq ? (df ? `${df} ${df === 1 ? 'has' : 'have'} no partner. They are ${SP('a', 'not equal')}.` : `Every one has a partner. They are ${SP('a', 'equal')}.`) : J.yes ? `Each ${J.x} has 1. The answer is ${SP('a', 'Yes')}.` : `${df} ${pp(J.x, df)} ${df === 1 ? 'has' : 'have'} no ${J.y}. The answer is ${SP('a', 'No')}.`, d => { if (df) d.it.forEach(t => { if (t.at >= m) t.c = 'a'; }); }); return st; }
+    if (k === 'sum') {
+      let { a, b, r, op } = J; const S = so(J);
+      if (J.role === 'a') { if (op === '+') { [a, b] = [b, a]; } else { op = 'back'; } }
+      if (Math.max(a, r) > (b <= 10 || !(b % 10) || J.role !== 'r' ? 100 : 40) || (op === '-' ? a : r) < 1) return null;
+      const cap = n => n <= 5 ? 5 : n <= 10 ? 10 : Math.ceil(n / 10) * 10;
+      if (op === 'back') { go(`${SP('o', r)} ${r === 1 ? 'is' : 'are'} left.`, () => ({ lay: 'tens', cap: cap(a), it: mk(r, 'o') })); go(`Put back the ${SP('g', b)}.`, d => { d.it.push(...mk(b, 'g', r, r)); }); go(`${r} and ${b} make ${SP('a', a)}.<br>${S}`); return st; }
+      if (op === '-') {
+        const t = a % 10 || 10, cross = (d, i0, n, c) => d.it.forEach(x => { if (x.at >= i0 && x.at < i0 + n) { x.x = 1; x.xc = c; } });
+        go(`Put out ${SP('y', a)}.`, () => ({ lay: 'tens', cap: cap(a), it: mk(a) }));
+        if (J.role === 'b') { go(`Take some away. Leave ${SP('y', r)}.`, d => cross(d, r, b, 'g')); go(`Count what is gone: ${b <= 10 ? upto(1, b, 1, 1) : SP('a', b)}.<br>${S}`); return st; }
+        if (a > 10 && b > t && t < 10) { go(`Take away ${SP('o', t)}. Now there are ${a - t}.`, d => cross(d, a - t, t, 'o')); go(`${b} is ${t} and ${b - t}. Take away ${SP('g', b - t)} more.`, d => cross(d, r, b - t, 'g')); }
+        else go(`Take away ${SP('g', b)}.`, d => cross(d, r, b, 'g'));
+        go(r === 0 ? `None are left.<br>${S}` : r <= 10 ? `Count what is left: ${upto(1, r, 1, 1)}.<br>${S}` : r <= 20 ? `10 and ${r - 10} are left.<br>${S}` : `${SP('a', r)} are left.<br>${S}`, d => { if (r && r <= 10) num(d, 0, r); }); return st;
+      }
+      go(`Put out ${SP('o', a)}.`, () => ({ lay: 'tens', cap: cap(r), it: mk(a, 'o') }));
+      if (J.role !== 'r') { if (b > 20) return null; go(`Put in more to make ${SP('y', r)}.`, d => { d.it.push(...mk(b, 'g', a, a)); }); go(`Count the green: ${b <= 10 ? upto(1, b, 1, 1) : SP('a', b)}.<br>${S}`, d => { if (b <= 10) d.it.forEach(t => { if (t.c === 'g') t.n = t.at - a + 1; }); }); return st; }
+      if (a % 10 && b < 10 && a % 10 + b > 10) {      // make the next ten: the first number's frame is filled from the second number
+        const T = Math.ceil(a / 10) * 10, f = T - a, e = b - f;
+        go(`Put out ${SP('g', b)} more.`, d => { d.it.push(...mk(b, 'g', T, a)); });
+        go(`${SP('o', a)} needs ${SP('p', f)} more to make ${T}. Split ${b} into ${SP('p', f)} and ${SP('g', e)}.`, d => { d.it.forEach(t => { if (t.at >= T + e) t.c = 'p'; }); });
+        go(`Move ${SP('p', f)}. Now there are ${T}.`, d => { d.it.forEach(t => { if (t.at >= T + e) t.at = a + (t.at - T - e); }); });
+        go(`${T} and ${SP('g', e)} make ${SP('a', r)}.<br>${S}`); return st;
+      }
+      go(`Put out ${SP('g', b)} more.`, d => { d.it.push(...mk(b, 'g', a, a)); });
+      go(b <= 10 && r <= 20 ? `Count on from ${a}: ${upto(a + 1, r, 1, 1)}.<br>${S}` : b > 10 && r % 10 && r > 20 ? `Count the tens and ones: ${Math.floor(r / 10)} tens and ${r % 10} ${r % 10 === 1 ? 'one' : 'ones'}. That is ${SP('a', r)}.<br>${S}`: `${a} and ${b} make ${SP('a', r)}.<br>${S}`, d => { if (b <= 10 && r <= 20) num(d, a, r); }); return st;
+    }
+    if (k === 'add3') {
+      const { n, r } = J; if (r > 30 || r < 3) return null; let ix = [0, 1, 2]; const P2 = [[0, 1], [1, 2], [0, 2]], t = P2.find(([i, j]) => n[i] + n[j] === 10) || P2.find(([i, j]) => n[i] === n[j]) || [0, 1]; ix = t.concat(3 - t[0] - t[1]);
+      const c = ['o', 'g', 'p'], [x, y, z] = ix.map(i => n[i]), s = x + y, cap = r <= 10 ? 10 : r <= 20 ? 20 : 30;
+      go(`Put out ${SP('o', x)}.`, () => ({ lay: 'tens', cap, it: mk(x, 'o') })); go(`Add ${SP('g', y)} first. ${x} + ${y} = ${s}.`, d => { d.it.push(...mk(y, 'g', x, x)); }); go(`Put out ${SP('p', z)} more.`, d => { d.it.push(...mk(z, 'p', s, s)); }); go(`${s} and ${z} make ${SP('a', r)}.`); void c; return st;
+    }
+    if (k === 'double') { const { a, r } = J; if (a < 1 || a > 10) return null; go(`Put out ${SP('o', a)}.`, () => ({ lay: 'rows', k: 2, m: a, it: mk(a, 'o').map(t => Object.assign(t, { g: 0 })), lab: { 0: [a, 'o'] } })); go(`Double means the same again. Put out ${SP('g', a)} more.`, d => { d.it.push(...mk(a, 'g', 0, a).map(t => Object.assign(t, { g: 1 }))); d.lab[1] = [a, 'g']; }); go(`${a} + ${a} = ${SP('a', r)}.`); return st; }
+    if (k === 'one') { const { n, w: o } = J, hi = n + 1; if (n > 99 || n < (o === 'more' ? 0 : 1)) return null; const top = o === 'less' ? n : hi, cap = top <= 5 ? 5 : Math.ceil(top / 10) * 10;
+      go(`Here ${n === 1 ? 'is' : 'are'} ${SP('y', n)}.`, () => ({ lay: 'tens', cap, it: mk(n) }));
+      if (o !== 'more') { go('1 less: take 1 away.', d => { const t = d.it[n - 1]; t.x = 1; }); go(`1 less than ${n} is ${SP('a', n - 1)}.`); }
+      if (o === 'both') go(`Back to ${n}. 1 more: put in 1.`, d => { d.it[n - 1].x = 0; d.it.push(...mk(1, 'g', n, n)); }); else if (o === 'more') go('1 more: put in 1.', d => { d.it.push(...mk(1, 'g', n, n)); });
+      if (o !== 'less') go(`1 more than ${n} is ${SP('a', hi)}.`); return st; }
+    if (k === 'part' || k === 'bond') { const wh = J.w, p = k === 'part' ? J.p : J.a, o = wh - p; if (wh < 1 || wh > 20 || p < 0) return null;
+      go(`The whole is ${SP('y', wh)}.`, () => ({ lay: 'tens', cap: wh <= 5 ? 5 : wh <= 10 ? 10 : 20, it: mk(wh) })); go(k === 'part' ? `One part is ${SP('o', p)}.` : `Make 2 parts. One part can be ${SP(k === 'bond' ? 'o' : 'a', p)}.`, d => { d.it.forEach(t => { if (t.at < p) t.c = 'o'; }); }); go(o && o <= 10 ? `Count the other part: ${upto(1, o, 1, 1)}.<br>${p} and ${SP('a', o)} make ${wh}.` : `The other part is ${SP('a', o)}.`, d => { d.it.forEach(t => { if (t.at >= p) { t.c = 'g'; if (o <= 10) t.n = t.at - p + 1; } }); }); return st; }
+    if (k === 'share') { const { w: wh, k: g, r } = J; if (!J.grp && (wh > 40 || g > 10 || r > 10 || r < 1 || g < 2)) return null; const u = { half: 'Half means 2 equal groups.', fourth: '1 fourth means 4 equal groups.', third: '1 third means 3 equal groups.' }[J.unit] || (J.dq ? 'Double means 2 equal groups.' : `Make ${SP('g', g)} equal groups.`);
+      if (J.grp) { if (wh > 100 || J.r > 10 || J.k > 10) return null; const z = J.k, ng = J.r;
+        go(`Put out ${SP('y', wh)}.`, () => ({ lay: 'groups', k: ng, m: z, cap: wh, pile: wh <= 40 ? 1 : 0, gs: wh <= 40 ? 0 : ng, it: mk(wh).map((t, i) => wh <= 40 ? t : Object.assign(t, { g: Math.floor(i / z), at: i % z })) }));
+        go(`Make groups of ${SP('o', z)}.`, d => { d.gs = ng; d.it.forEach((t, i) => { t.g = Math.floor(i / z); t.at = i % z; t.c = 'o'; }); });
+        go(`Count the groups: ${upto(1, ng, 1, 1)}.<br>${wh} is ${SP('a', ng)} groups of ${z}.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < ng; i++) d.lab[i] = [i + 1, i === ng - 1 ? 'a' : 'g']; }); return st; }
+      if (J.role === 'w') { go(`${u} 1 group has ${SP('o', r)}.`, () => ({ lay: 'groups', k: g, m: r, cap: wh, it: mk(r, 'o').map(t => Object.assign(t, { g: 0 })) })); go(`Every group has ${SP('o', r)}.`, d => { for (let i = 1; i < g; i++) d.it.push(...mk(r, 'o', 0, i * r).map(t => Object.assign(t, { g: i }))); }); go(`${g} groups of ${r} make ${SP('a', wh)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [(i + 1) * r, i === g - 1 ? 'a' : 'g']; }); return st; }
+      go(`Put out ${SP('y', wh)}.`, () => ({ lay: 'groups', k: g, m: r, cap: wh, pile: 1, gs: 0, it: mk(wh) })); go(u, d => { d.gs = g; });
+      go('Share: 1 to each group, again and again.', d => { d.it.forEach((t, i) => { t.g = i % g; t.at = Math.floor(i / g); t.c = 'o'; }); });
+      go(J.dq ? `Every group has ${SP('a', r)}.<br>So double ${SP('a', r)} is ${wh}.` : J.role === 'k' ? `There are ${SP('a', g)} groups of ${r}.` : `Every group has ${SP('a', r)}.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [r, 'a']; }); return st; }
+    if (k === 'times' || k === 'groups' || k === 'skip') {
+      let g = J.k, m = J.m, n = J.r; if (k === 'skip') { m = J.d; n = J.n; g = n / m; } if (k === 'groups') n = g * m;
+      if (!(g >= 1 && g <= 10 && m >= 1 && m <= 10 && n <= 100)) return null;
+      const all = c => { const l = []; for (let i = 0; i < g; i++) l.push(...mk(m, c, 0, i * m).map(t => Object.assign(t, { g: i }))); return l; };
+      if (k === 'groups') { go('Look at the groups.', () => ({ lay: 'groups', k: g, m, cap: n, it: all('') })); go(`Count the groups: ${upto(1, g, 1)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [i + 1, 'o']; }); go(`Count 1 group: ${upto(1, m, 1)}. They all have ${m}.`, d => { d.it.forEach(t => { if (t.g === 0) { t.c = 'g'; t.n = t.at + 1; } }); }); go(`There are ${SP('a', g)} groups of ${SP('a', m)}.`); return st; }
+      if (k === 'skip') { go(`Make groups of ${SP('o', m)}.`, () => ({ lay: 'groups', k: g, m, cap: n, it: all('o') })); if (g > 1) go(`Count in ${m}s: ${upto(m, n - m, m)}${g > 2 ? '' : ' ...'}`.replace(/$/, g > 2 ? ', ...' : ''), d => { d.lab = {}; for (let i = 0; i < g - 1; i++) d.lab[i] = [(i + 1) * m, 'g']; }); go(`The last number is ${SP('a', n)}.`, d => { d.lab = d.lab || {}; d.lab[g - 1] = [n, 'a']; }); return st; }
+      go(`Make 1 group of ${SP('o', m)}.`, () => ({ lay: 'groups', k: g, m, cap: n, gs: 1, it: mk(m, 'o').map(t => Object.assign(t, { g: 0 })) }));
+      go(`Make ${SP('g', g)} groups. Each has ${SP('o', m)}.`, d => { d.gs = g; d.it = all('o'); });
+      go(J.role === 'r' ? `Count in ${m}s: ${upto(m, n, m, 1)}.` : J.role === 'k' ? `Count in ${m}s to ${n}: ${upto(m, n, m)}. That is ${SP('a', g)} groups.` : `${g} groups make ${n}. Each group has ${SP('a', m)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [(i + 1) * m, i === g - 1 && J.role === 'r' ? 'a' : 'g']; }); return J.role === 'r' ? st : null; }
+    if (k === 'nb' || k === 'inv') { const up = k === 'nb' ? J.dir > 0 : !J.up, n = J.n; if (n < 1 || n > 99) return null; const cap = n + 1 <= 5 ? 5 : Math.ceil((n + 1) / 10) * 10;
+      go(`Here ${n === 1 ? 'is' : 'are'} ${SP('y', n)}.`, () => ({ lay: 'tens', cap, it: mk(n) })); go(up ? 'The next number is 1 more.' : 'The number before is 1 less.', d => { if (up) d.it.push(...mk(1, 'g', n, n)); else d.it[n - 1].x = 1; }); go(k === 'nb' ? `${SP('a', J.r)} comes ${up ? 'after' : 'before'} ${n}.` : `The number is ${SP('a', J.r)}.`); return st; }
+    if (k === 'even') { const n = J.n; if (n < 1 || n > 20) return null; go(`Put out ${SP('y', n)}.`, () => ({ lay: 'tens', cap: n <= 10 ? 10 : 20, it: mk(n) })); go('Give each one a partner. Make pairs.', d => { d.lay = 'pairs'; d.cap = n + n % 2; d.it.forEach((t, i) => { t.c = i === n - 1 && n % 2 ? 'o' : 'g'; }); }); go(n % 2 ? `1 has no partner. So ${n} is ${SP('a', 'odd')}.` : `Every one has a partner. So ${n} is ${SP('a', 'even')}.`); return st; }
+    if (k === 'more') { const { a, b, r } = J, m = Math.min(a, b), M = Math.max(a, b); if (m < 1 || M > 50) return null;
+      const fin = M === m ? `They are the same. ${a} is ${SP('a', 'equal')} to ${b}.` : J.sg ? `So ${a} is ${SP('a', J.sg === '<' ? 'less' : 'greater')} than ${b}.` : `So ${SP('a', r)} is ${J.lo ? 'less' : 'greater'}.`;
+      if (M > 10) { const w1 = Math.ceil(M / 10) * 10, tO = n => n < 10 ? `${n} has no ten.` : n % 10 ? `${n} is ${Math.floor(n / 10)} ${n < 20 ? 'ten' : 'tens'} and ${n % 10}.` : `${n} is ${n / 10} ${n < 20 ? 'ten' : 'tens'}.`;
+        go(`Put out ${SP('o', a)} and ${SP('g', b)}.`, () => ({ lay: 'tens', cols: w1 / 10, cap: 2 * w1, it: mk(a, 'o').concat(mk(b, 'g', w1, 100)) })); go(`Look at the tens. ${tO(a)} ${tO(b)}`, d => { d.it.forEach(t => { if (t.at % w1 % 10 === 9) t.n = 10; }); }); go(M === m ? fin : `${M} has ${M - m} more. ${fin}`, d => { d.it.forEach(t => { if (t.at % w1 >= m) t.c = 'a'; }); }); return st; } go(`Put out ${SP('o', a)} and ${SP('g', b)}.`, () => ({ lay: 'rows', k: 2, m: M, it: mk(a, 'o').map(t => Object.assign(t, { g: 0 })).concat(mk(b, 'g', 0, 50).map(t => Object.assign(t, { g: 1 }))), lab: { 0: [a, 'o'], 1: [b, 'g'] } })); go('Match them, 1 to 1.', d => { d.lines = m; }); go(M === m ? fin : `${M} has ${M - m} with no partner. ${fin}`, d => { d.it.forEach(t => { if (t.at >= m) t.c = 'a'; }); }); return st; }
+    if (k === 'tally') { const n = J.n, f = Math.floor(n / 5), o = n % 5; if (n < 1 || n > 30) return null; go(`Put out ${SP('y', n)}.`, () => ({ lay: 'tens', cap: n <= 5 ? 5 : Math.ceil(n / 10) * 10, it: mk(n) })); if (f) go(`Each full row is 5. 5 is 1 gate: ${two(f, 'gate')}.`, d => { d.it.forEach(t => { if (t.at < f * 5) t.c = 'o'; }); d.box = []; for (let i = 0; i < f; i++) d.box.push([i * 5, i * 5 + 4, 'o']); }); if (o) go(`${o} ${o === 1 ? 'is' : 'are'} left: ${two(o, 'mark')}.`, d => { d.it.forEach(t => { if (t.at >= f * 5) t.c = 'g'; }); }); go(`Draw ${f ? SP('a', two(f, 'gate')) : ''}${f && o ? ' and ' : ''}${o ? SP('a', two(o, 'mark')) : ''}.`); return st; }
+    if (k === 'seq') { const { v, d: by } = J, hid = J.hid.slice(); let i0 = hid.indexOf(true); const last = v[v.length - 1], up = by > 0;
+      if (Math.abs(by) > 1) { if (!up || v[0] % by || last / by > 10 || last > 60 || hid.lastIndexOf(true) !== v.length - 1) return null; const g = last / by, l = []; for (let i = 0; i < g; i++) l.push(...mk(by, 'o', 0, i * by).map(t => Object.assign(t, { g: i }))); const L1 = (d, to) => { d.lab = {}; for (let i = 0; i < g; i++) if ((i + 1) * by <= to) d.lab[i] = [(i + 1) * by, v.includes((i + 1) * by) && hid[v.indexOf((i + 1) * by)] ? 'a' : 'g']; };
+        const p = v[i0 - 1]; if (p == null) return null; const nx = hid.map((h, i) => h ? SP('a', v[i]) : 0).filter(Boolean).join(', '); go(`Each group has ${SP('o', by)}.`, () => ({ lay: 'groups', k: g, m: by, cap: last, it: l })); go(`Count in ${by}s to ${p}.`, d => L1(d, p)); go(`${by} more each time: ${nx}.`, d => L1(d, last)); return st; }
+      const top = Math.max(...v), all = hid.every(Boolean); if (all) { hid.splice(0, hid.length, ...v.map((x, i) => i > 0)); i0 = 1; } if (top > 60 || i0 < 1 || hid.slice(i0).some(h => !h) && hid.lastIndexOf(true) !== i0) return null; const p = v[i0 - 1], hs = v.filter((x, i) => hid[i]), cap = top <= 5 ? 5 : Math.ceil(top / 10) * 10;
+      if (Math.min(...v) < 0) return null;
+      go(`Here ${p === 1 ? 'is' : 'are'} ${SP(all ? 'a' : 'y', p)}.`, () => ({ lay: 'tens', cap, it: mk(p) })); go(up ? 'Each time put in 1 more.' : 'Each time take 1 away.', d => { hs.forEach((h, i) => { if (up) d.it.push(...mk(1, 'g', p + i, p + i)); else d.it[p - 1 - i].x = 1; }); }); go(`Count ${up ? 'on' : 'back'}: ${all ? SP('a', p) : p}, ${hs.map(h => SP('a', h)).join(', ')}.`, d => { if (up) num(d, p, last); }); return st; }
+    return null;
+  }
+  const fromScenes = (J, sc, o) => plan(J, sc.map((x, i) => { const j = JSON.stringify(x.D); return { say: x.say, run: S => { S.cn = JSON.parse(j); }, anim: i ? anim : null }; }), o);
+  // steps one after another for a tool's own picture: const st = [], go = C.goer(st, anim); go(say, S => {...})
+  const goer = (st, an) => (say, run) => { st.push({ say, run: run || (() => {}), anim: st.length ? an : null }); };
+  // a plan with things for the first job that fits; ok(job): the tool's own check (the set-up's numbers)
+  function things(ctx, P, w, ok, o) {
+    for (const J of jobs(P, o && o.set)) { if (ok && !ok(J)) continue; if (J.kind === 'ord' && o && o.set) { const N = (o.set.n || 0) + (o.set.a || 0) + (o.set.b || 0); if (N < J.n) continue; J.of = N; } const sc = scenes(J, w); if (!sc) continue; if (o && o.put) sc.forEach(x => { x.say = x.say.replace(/Put out/g, o.put); }); return fromScenes(J, sc); }
+    return null;
+  }
+  // Show me's scene, when the tool is in Show me (true: drawn)
+  function scene(ctx, G) {
+    const s = ctx.s; if (!s.cn) { ctx._cn1 = null; return false; }
+    if (!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo)) { delete s.cn; ctx._cn1 = null; return false; }
+    draw(ctx, s.cn, G); return true;
+  }
+  /* the set-up with the problem's own numbers: { a, b } (b: the second number of a sum, when it is given). how 'things': a
+     counters set-up. A set-up that has them already, or a problem with no job, stays as it is (null) */
+  function given(J) {
+    const k = J.kind;
+    if (k === 'sum') return J.op === '+' ? (J.role === 'r' ? { a: J.a, b: J.b } : { a: J.role === 'b' ? J.a : J.b }) : { a: J.role === 'a' ? J.r : J.a };
+    if (k === 'share') return J.role === 'w' ? { a: J.r } : { a: J.w };
+    if (k === 'part' || k === 'bond') return { a: J.w }; if (k === 'one' || k === 'nb' || k === 'inv' || k === 'even' || k === 'tally' || k === 'count' || k === 'tens') return { a: J.n, hide: k === 'count' || k === 'tens' };
+    if (k === 'double') return { a: J.a, b: J.a }; if (k === 'more') return { a: J.a, b: J.b };
+    return null;
+  }
+  function load(P, c, how) {
+    const J = jobs(P)[0], v = J && given(J); if (!v || v.a > 100 || (v.b || 0) + v.a > 100) return null;
+    if (how === 'things') {
+      const o = { k: c.k || 'counters', color: c.color, rows: c.rows };
+      if (v.b != null) return +c.red === v.a && +c.yellow === v.b ? null : { k: o.k, red: v.a, yellow: v.b, rows: v.a + v.b <= 10 ? 5 : 10 };
+      const n = c.red != null || c.yellow != null ? (+c.red || 0) + (+c.yellow || 0) : +c.n; if (n === v.a) return null;
+      return Object.assign(o, { n: v.a, hide: v.hide || undefined, rows: v.a <= 10 ? 5 : 10 });
+    }
+    return v;
+  }
+  window.AwsajCount = { scene, given, load, jobsOf, off, jobs, read, clean, eq, end, plan, so, SP, W, upto, two, COL, SOFT, draw, anim, scenes, fromScenes, things, WORDS, goer, ordn };
+})();
 /* Kit tool: counters (Two-colour counters). Key and set-up keys as before: { k: 'counters', n, color: 'red' | 'yellow', rows, red, yellow }
    (+ n: "?" with answer: that many counters, "How many?" hidden until shown). n counters (1 to 100) in rows of `rows`
    (old default: n up to 5 in one row, up to 10 in rows of 5, more in rows of 10), all `color`; red / yellow (numbers) give
@@ -37,6 +579,8 @@
     return Math.min(r * G.per + c, s.it.length - 1);
   }
   const word = c => c === 2 ? 'yellow' : 'red';
+  // Show me draws its own scenes (the kit's), a counter in the part's colour; a move on the picture goes back to the counters
+  const CNT = { plain: true, pic: c => `<circle r="41" class="ct-c1"${c ? ` style="fill:${c};stroke:rgba(0,0,0,.35)"` : ''}/>` };
   const DOT = c => `<i class="wy-sh" style="--sw:${c};border-radius:50%"></i>`;
   const def = {
     // a ÷ problem's counters open Share and group (tool audit merge, Tim 11 Dec): share the total between the plates
@@ -48,6 +592,12 @@
     key: 'counters', title: 'Counters', icon: '🔴', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-counters',
     winW: (ctx, AW) => Math.min(AW * 0.55, Math.max(640, geo(ctx.s).W * 0.8 + 60)),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
+    demo(ctx, P) {
+      const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.it.length, r = NC(s0, 1), y = NC(s0, 2);
+      return C.things(ctx, P, ['counter', 'counters'], J => J.kind === 'count' ? n === J.n : J.kind === 'groups' ? n === J.n : J.kind === 'skip' ? n && !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : r + y > 0, { set: y && r ? { a: r, b: y } : { n } });
+    },
+    // the problem's own numbers on the mat (the answer stays off it): 7 + 3 is 7 red and 3 yellow, 9 - 4 is 9, half of 8 is 8
+    fromProb(c, P) { const C = window.AwsajCount; return C && C.load(P, c, 'things'); },
     init(cfg) {
       const red = num(cfg.red, NaN), yel = num(cfg.yellow, NaN), tw = Number.isFinite(red) || Number.isFinite(yel);
       const c0 = String(cfg.color || '').toLowerCase() === 'yellow' ? 2 : 1, nq = isQ(cfg.n);
@@ -112,9 +662,10 @@
         return { say: head + body + end, run: S => { if (tw) S.it.sort((p, q) => p.c - q.c); if (last) S.rev.n = true; }, hi: u.map(x => `[data-ctr="${x.id}"] > circle`) };
       });
     },
-    note(ctx) { const s = ctx.s, r = NC(s, 1), y = NC(s, 2); return (r && y && ctx.shown('n')) ? `<span class="w2-big">${r} red and ${y} yellow make ${r + y}</span>` : ''; },
+    note(ctx) { if (ctx.mode === 'show') return ''; const s = ctx.s, r = NC(s, 1), y = NC(s, 2); return (r && y && ctx.shown('n')) ? `<span class="w2-big">${r} red and ${y} yellow make ${r + y}</span>` : ''; },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, red: NC(s, 1), yellow: NC(s, 2), per: s.per, order: s.it.map(x => x.c).join(''), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (window.AwsajCount.scene(ctx, CNT)) return;
       const { s, v } = ctx, G = geo(s), sel = new Set(ctx.sel && ctx.sel.ids || []);
       let g = `<rect class="w2-mat" data-mat="1" x="4" y="4" width="${G.W - 8}" height="${G.H - 8}" rx="18"/>`;
       for (let i = 0; i < G.per * G.rows; i++) { const [x, y] = G.at(i); g += `<circle class="ct-slot" data-mat="1" cx="${x}" cy="${y}" r="${RR}"/>`; }
