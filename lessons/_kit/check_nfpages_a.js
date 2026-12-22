@@ -109,7 +109,8 @@ function measure(arg) {
       res.items.forEach((it, si) => {
         if (want && it.list.length !== want) fail(label, 'count', it.list.length);
         if (type === 'hwhalf' && (res.short ? it.list.length !== res.pn : ![10, 12].includes(it.list.length))) fail(label, 'hw count', it.list.length);
-        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || (it.list.length < 20 && !res.short))) fail(label, 'sprint count', it.list.length, opt.count);
+        // facts that name the form of the answer ("Decimal: 7/100") are wide: 2 columns, so 16 fill the page
+        if (type === 'sprint' && (it.list.length !== res.pn || (opt.count !== 'fit' && it.list.length > opt.count) || (it.list.length < (it.list.some(f => /^(Decimal|Mixed number): /.test(f.t)) ? 16 : 20) && !res.short))) fail(label, 'sprint count', it.list.length, opt.count);
         it.list.forEach(f => { stats.facts++; const ok = right(f); if (ok === null) stats.mathSkipped++; else { stats.mathChecked++; if (!ok) fail(label, 'wrong answer', f.t, f.a); } });
         if (si === 1) { const a = res.items[0].list.map(f => f.k || 0), b = it.list.map(f => f.k || 0); if (a.join() !== b.join() && !res.short) fail(label, 'twin set skills differ'); }
       });

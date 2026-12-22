@@ -13,7 +13,7 @@ Run from the repo root:  python3 lessons/_kit/build_nf_ccss.py [G3 ...]   (then 
 How to write a spec for another grade (lessons/papers/fluency/ccss/<grade>.json):
   skills        id -> {name, ccss, strand, review?, gen: {kind, ...}, lessons?: [calendar slugs that teach it]}
                 Only that grade's CCSS fluency facts (plus a small share of last year's, marked review: true).
-                gen kinds: addsub20, skip {steps}, mul / div / muldiv {tables, from}, onezero, missing {tables},
+                gen kinds: addsub20, skip {steps}, mul / div / muldiv {tables, from, to}, onezero, missing {tables},
                 and for topic skills: round, addsub1000, area, units1000 {units}. Add a kind in GEN below.
                 PK, K, Grade 1 (nfa): count {lo, hi, pics} and parts {totals} / dblpic {to} (pictures, "How many?"),
                 moreless {lo, hi, by}, countseq {lo, hi, by, both}, which {lo, hi, word}, addsub {max, ops}, partseq,
@@ -102,7 +102,7 @@ def g_skip(g):
 def g_mul(g):
     out, seen = [], set()
     for t in g['tables']:
-        for n in range(g.get('from', 1), 11):
+        for n in range(g.get('from', 1), g.get('to', 10) + 1):
             for a, b in ((t, n), (n, t)):
                 if (a, b) not in seen:
                     seen.add((a, b)); out.append(mul(a, b))
@@ -112,7 +112,7 @@ def g_mul(g):
 def g_div(g):
     out, seen = [], set()
     for t in g['tables']:
-        for n in range(max(1, g.get('from', 1)), 11):
+        for n in range(max(1, g.get('from', 1)), g.get('to', 10) + 1):
             for a, b in ((t * n, t), (t * n, n)):
                 if (a, b) not in seen:
                     seen.add((a, b)); out.append(div(a, b))
@@ -770,11 +770,11 @@ def g_nb_tenths(g):
                 out.append(nf(f'{a}/10 + {b}/100 = □/100', str(10 * a + b), [(f'Change {a}/10 to hundredths: {10 * a}/100.', f'{a}/10 = {10 * a}/100'), (f'{10 * a} + {b} = {10 * a + b} hundredths.', str(10 * a + b))], 'mental'))
     else:   # decimals
         for a in range(1, 10):
-            out.append(nf(f'{a}/10 = □', f'0.{a}', [(f'{a} tenths: write {a} in the tenths place.', f'0.{a}')], 'mental'))
+            out.append(nf(f'Decimal: {a}/10 = □', f'0.{a}', [(f'{a} tenths: write {a} in the tenths place.', f'0.{a}')], 'mental'))
             out.append(nf(f'0.{a} = □/10', str(a), [(f'The {a} is in the tenths place.', f'0.{a} = {a}/10')], 'mental'))
         for b in list(range(1, 10)) + list(range(11, 100, 4)):
             d = f'0.{b:02d}'
-            out.append(nf(f'{b}/100 = □', d, [(f'{b} hundredths: the last digit goes in the hundredths place.', d)], 'mental'))
+            out.append(nf(f'Decimal: {b}/100 = □', d, [(f'{b} hundredths: the last digit goes in the hundredths place.', d)], 'mental'))
             out.append(nf(f'{d} = □/100', str(b), [(f'{d} is {b} hundredths.', f'{b}/100')], 'mental'))
     return out
 
@@ -855,7 +855,8 @@ def g_nb_dcr(g):
                 s = nb_dec(a); i, _, f = s.partition('.'); f = (f + '00')[:3]
                 b = Fr(int(i)) + Fr(int(f[1] + f[0] + f[2]), 1000)
             else: b = a + Fr(rng.choice([-1, 1]) * rng.choice([1, 10, 100]), 1000)
-            if b <= 0 or a == b or (a, b) in seen: continue
+            if rng.random() < 0.5: a, b = b, a
+            if min(a, b) <= 0 or a == b or (a, b) in seen: continue
             seen.add((a, b)); r = '<' if a < b else '>'
             out.append(nf(f'{nb_dec(a)} □ {nb_dec(b)}', r, [('Line up the decimal points. Compare tenths, then hundredths, then thousandths.', f'{nb_dec(a)} and {nb_dec(b)}'), (f'{nb_dec(a)} {r} {nb_dec(b)}', r)], 'mental'))
         else:
@@ -868,7 +869,7 @@ def g_nb_dcr(g):
 
 
 def g_nb_fadd(g):
-    """Add and subtract fractions with unlike denominators (1/2 + 1/4, 3/4 − 1/3): 5.NF.A.1. Answers in lowest terms, less than 1."""
+    """Add and subtract fractions with unlike denominators (1/2 + 1/4, 3/4 − 1/3): 5.NF.A.1. Answers less than 1; one that can be simplified is asked as □/6."""
     out, seen = [], set()
     dens = [2, 3, 4, 5, 6, 8, 10, 12]
     for b in dens:
@@ -884,8 +885,11 @@ def g_nb_fadd(g):
                     for e, r, op in ((f'{a}/{b} + {c}/{d}', x + y, '+'), (f'{a}/{b} − {c}/{d}', x - y, '−'), (f'{c}/{d} + {a}/{b}', x + y, '+')):
                         if not 0 < r < 1 or e in seen: continue
                         seen.add(e)
-                        out.append(nf(e, nb_frac(r), [(f'Make the denominators the same: {L}ths.', f'{a}/{b} = {a * L // b}/{L}, {c}/{d} = {c * L // d}/{L}'),
-                                                      (f'{"Add" if op == "+" else "Subtract"} the numerators, then simplify.', nb_frac(r))]))
+                        top = r.numerator * L // r.denominator
+                        way = [(f'Make the denominators the same: {L}ths.', f'{a}/{b} = {a * L // b}/{L}, {c}/{d} = {c * L // d}/{L}'),
+                               (f'{"Add" if op == "+" else "Subtract"} the numerators.', f'{top}/{L}')]
+                        # 1/6 + 1/3 is 3/6 or 1/2: the bottom number is given, so there is one answer (22 Dec audit)
+                        out.append(nf(f'{e} = □/{L}', str(top), way, 'mental') if r.denominator != L else nf(e, nb_frac(r), way))
     return out
 
 
@@ -905,7 +909,7 @@ def g_nb_fxw(g):
 
 
 def g_nb_fxf(g):
-    """Fraction × fraction (1/2 × 1/3 = 1/6; 2/3 × 3/4 = 1/2): 5.NF.B.4. Answers in lowest terms."""
+    """Fraction × fraction (1/2 × 1/3 = 1/6; 2/3 × 3/4 = □/12): 5.NF.B.4."""
     out, seen = [], set()
     for b in range(2, 7):
         for d in range(2, 7):
@@ -916,14 +920,14 @@ def g_nb_fxf(g):
                     if e in seen: continue
                     seen.add(e); r = Fr(a * c, b * d)
                     st = [(f'Multiply the numerators and the denominators.', f'{a} × {c} = {a * c}, {b} × {d} = {b * d}')]
-                    if r != Fr(a * c, b * d) or gcd(a * c, b * d) > 1: st.append((f'Simplify {a * c}/{b * d}.', nb_frac(r)))
-                    else: st.append((f'= {nb_frac(r)}', nb_frac(r)))
-                    out.append(nf(e, nb_frac(r), st))
+                    st.append((f'= {a * c}/{b * d}', f'{a * c}/{b * d}'))
+                    # 3/4 × 1/3 is 3/12 or 1/4: the bottom number is given, so there is one answer (22 Dec audit)
+                    out.append(nf(f'{e} = □/{b * d}', str(a * c), st, 'mental') if r.denominator != b * d else nf(e, nb_frac(r), st))
     return out
 
 
 def g_nb_fdiv(g):
-    """Fractions as division (3 ÷ 4 = 3/4; 7 ÷ 2 = 3 1/2): 5.NF.B.3."""
+    """Fractions as division (3 ÷ 4 = 3/4; 7 ÷ 2 = 3 □/2): 5.NF.B.3."""
     out = []
     for b in range(2, 11):
         for a in range(1, 2 * b + 1):
@@ -932,7 +936,7 @@ def g_nb_fdiv(g):
             ans = nb_frac(r, mixed=True)
             st = [(f'{a} shared by {b}: each gets {a}/{b}.', f'{a} ÷ {b} = {a}/{b}')]
             if a > b: st.append((f'{a}/{b} is {a // b} whole{"s" * (a // b > 1)} and {a % b}/{b}.', ans))
-            out.append(nf(f'{a} ÷ {b}', ans, st))
+            out.append(nf(f'{a} ÷ {b}', ans, st) if a < b else nf(f'{a} ÷ {b} = {a // b} □/{b}', str(a % b), st, 'mental'))   # 19 ÷ 10 is 1 9/10, 19/10 or 1.9: the form is given
             if a < b: out.append(nf(f'{a}/{b} = □ ÷ {b}', str(a), [(f'A fraction is a division: {a}/{b} = {a} ÷ {b}.', str(a))], 'mental'))
     return out
 
@@ -961,7 +965,7 @@ def t_nb_units100(g, rng):
 
 def t_nb_rows(g, rng):
     out = [{'t': ' + '.join([str(c)] * r) + ' = □', 'a': str(r * c)} for r in range(2, 6) for c in range(2, 6)]
-    out += [{'t': ' + '.join([str(c)] * r) + ' = □', 'a': str(r * c)} for r in (2, 3) for c in (10, 5)]
+    out += [{'t': ' + '.join([str(c)] * r) + ' = □', 'a': str(r * c)} for r in (2, 3) for c in (10,)]
     rng.shuffle(out)
     return out
 
@@ -1006,6 +1010,11 @@ def t_nb_dcmp4(g, rng):
     out, seen = [], set()
     while len(out) < 40:
         a = Fr(rng.randint(1, 99), 100); b = Fr(rng.randint(1, 9), 10) if rng.random() < 0.6 else Fr(rng.randint(1, 99), 100)
+        if len(out) % 10 == 9:   # the same size: 0.5 and 0.50
+            x = f'0.{rng.randint(1, 9)}'; x, y = (x, x + '0') if rng.random() < 0.5 else (x + '0', x)
+            if (x[:3], '=') in seen: continue
+            seen.add((x[:3], '=')); out.append({'t': f'{x} □ {y}', 'a': '='}); continue
+        if rng.random() < 0.5: a, b = b, a
         if a == b or (a, b) in seen: continue
         seen.add((a, b)); out.append({'t': f'{nb_dec(a)} □ {nb_dec(b)}', 'a': '<' if a < b else '>'})
     return out
@@ -1070,8 +1079,9 @@ def t_nb_mixed(g, rng):
     out, seen = [], set()
     while len(out) < 40:
         b = rng.randint(2, 8); w = rng.randint(1, 4); a = rng.randint(1, b - 1)
+        if gcd(a, b) > 1: continue               # 14/6 is 2 2/6 or 2 1/3: only fractions with one answer
         n = w * b + a
-        t, ans = (f'{n}/{b} = □', f'{w} {a}/{b}') if len(out) % 2 == 0 else (f'{w} {a}/{b} = □/{b}', str(n))
+        t, ans = (f'Mixed number: {n}/{b} = □', f'{w} {a}/{b}') if len(out) % 2 == 0 else (f'{w} {a}/{b} = □/{b}', str(n))
         if t in seen: continue
         seen.add(t); out.append({'t': t, 'a': ans})
     return out
