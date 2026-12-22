@@ -138,3 +138,5 @@ html[data-tk-theme="dark"] .wy { --pw-w: #1f3550; --pw-p0: #4a3420; --pw-p1: #1e
 .wyt[data-tool="pvchart"] .wy-head { position: absolute; left: 0; top: 0; width: 100%; height: 100% !important; pointer-events: none; z-index: 2; }
 .wyt[data-tool="pvchart"] .wy-colh { justify-content: space-between; padding: 0 6px; box-sizing: border-box; }
 .wyt[data-tool="pvchart"] .wy-colh .wy-step { pointer-events: auto; }
+/* Bar model, Show me: the "?" named in a step's words looks like the "?" box in the bar */
+.dm-q { background: #fff4e8; border: 2px dashed #b4530a; color: #b4530a; font-weight: 800; border-radius: 8px; padding: 0 8px; white-space: nowrap; }
