@@ -37,8 +37,8 @@ const CASES = [
   ['sub (built)', '400 − 125 =', [275], { digits: '400', cols: ['H', 'T', 'O'] }, { n: 4, last: '400 − 125 = 275.', val: 275 }],
   ['column subtraction', '★Complete the column subtraction.HTO514241−4 − 1 = 3 · 11 − 4 = 7 · 4 − 2 = 2 · 273', [], { digits: 514 }, { n: 4, last: '514 − 241 = 273.', val: 273 }],
   ['difference A B', 'A is 2,000,000. B is 5,500,000. Find the difference. 010,000,000AB A = B = B − A =', [], { digits: 1000000, cols: ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O'] }, { n: 3, last: '5,500,000 − 2,000,000 = 3,500,000.', val: 3500000 }],
-  ['round', 'Round 4,682 to the nearest thousand.', [5000], { digits: '4,682', cols: ['Th', 'H', 'T', 'O'] }, null],
-  ['round 46', 'Round 46 to the nearest 10.', [50], { digits: '46' }, null],
+  ['round', 'Round 4,682 to the nearest thousand.', [5000], { digits: '4,682', cols: ['Th', 'H', 'T', 'O'] }, { n: 4, rows: 1, says: [[1, '4,682 is between 4,000 and 5,000. Halfway is 4,500.']], last: '4,682 rounds to 5,000.', val: 5000 }],
+  ['round 46', 'Round 46 to the nearest 10.', [50], { digits: '46' }, { n: 4, rows: 1, last: '46 rounds to 50.', val: 50 }],
   ['other ×', 'Work out. 25 × 5 =', [], { digits: 125 }, null],
   ['other × facts', 'I know 8 × 6 = 48. Complete. 80 × 6 = 8 × 600 =', [], { digits: '480', cols: ['Th', 'H', 'T', 'O'] }, null],
 ];
