@@ -307,6 +307,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
 .ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
 .ps-layer .ps-q .ps-abox>.jd{width:.62em}
+.ps-layer .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:.62em;padding:0 .12em}   /* a word or a long answer (CMLXXIV, 18 m): the box grows with it */
 .ps-layer .ps-q .ps-abox{padding:0 .18em}
 .ps-layer .ps-q .ps-abox.ps-fill-now{box-shadow:none;border-color:var(--res)}
 .ps-layer .ps-q .ps-abox.ps-filled{border-color:var(--res)}
