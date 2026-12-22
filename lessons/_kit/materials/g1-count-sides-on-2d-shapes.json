@@ -13,6 +13,7 @@
   "base10_rods",
   "base10_units",
   "ten_frames",
+  "hundred_chart",
   "ruler",
   "tiles"
  ],
@@ -29,6 +30,7 @@
    "used_in": "lesson",
    "example": "Put shapes with 6 counters in a hoop.",
    "sources": [
+    "Warm-up 2",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
@@ -36,8 +38,7 @@
     "You Do (slide 15)",
     "2 · ★",
     "Exit 1",
-    "You Do (slide 20)",
-    "... 3 more"
+    "... 4 more"
    ]
   },
   {
@@ -50,9 +51,8 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 6 hands of 5 cubes.",
+   "example": "Make a cube tower for each: 1 cube for 1 side.",
    "sources": [
-    "Warm-up 2",
     "You Do (slide 17)",
     "4 · ★★★"
    ]
@@ -90,7 +90,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Run a finger round a plate: curved.",
+   "example": "Run a finger around a plate: curved.",
    "sources": [
     "Check 6",
     "You Do (slide 21)",
@@ -173,6 +173,21 @@
    "example": "Show 14 in 2 ten frames: 10 and 4.",
    "sources": [
     "Warm-up 1"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 15 on a 100 chart.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {

@@ -4,40 +4,21 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "base10_flats",
   "straws",
   "paper_to_fold",
   "ruler",
   "string",
   "weights",
+  "grid_paper",
   "mirror",
   "counters",
   "base10_rods",
   "base10_units",
+  "cubes",
   "clock",
   "geoboard"
  ],
  "materials": [
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Hold a ruler flat (horizontal) beside each line.",
-   "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "3 · ★★"
-   ]
-  },
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
@@ -59,14 +40,14 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Open it: 1 fold across, 1 fold up and down.",
+   "example": "Fold a paper to make a square corner.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -94,7 +75,7 @@
     "You Do (slide 16)",
     "1 · ★",
     "3 · ★★",
-    "... 4 more"
+    "... 5 more"
    ]
   },
   {
@@ -132,6 +113,24 @@
     "You Do (slide 15)",
     "2 · ★",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Copy it on grid paper.",
+   "sources": [
+    "You Do (slide 17)",
+    "4 · ★★★",
+    "You Do (slide 20)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -190,6 +189,21 @@
    "print_instead": null,
    "used_in": "warm-up or check only",
    "example": "Build 34 and 25 with rods and cubes.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Push the cubes together: 9 ones.",
    "sources": [
     "Warm-up 3"
    ]

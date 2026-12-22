@@ -4,14 +4,38 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
   "number_line",
   "hundred_chart",
-  "counters"
+  "fraction_pieces"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 groups of 4 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 17 more"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -22,7 +46,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 73 with 7 ten rods and 3 ones cubes.",
+   "example": "Build 73 with ten rods and ones cubes.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -40,7 +64,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 73 with 7 ten rods and 3 ones cubes.",
+   "example": "Build 73 with ten rods and ones cubes.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -58,9 +82,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "The loose cubes are the ones: 3.",
+   "example": "Count the loose cubes.",
    "sources": [
     "Check 5",
+    "Check 7",
     "You Do (slide 23)"
    ]
   },
@@ -74,9 +99,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A 0 to 100 number line and a hundred square.",
+   "example": "Put a counter on 73 on your desk number line, 70 to 80.",
    "sources": [
-    "Support line (Student sheet note)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "We Do (slide 15)",
+    "... 16 more"
    ]
   },
   {
@@ -95,19 +128,18 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "id": "fraction_pieces",
+   "item": "Fraction strips or pieces",
+   "amount": "1 set per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 7 groups of 4 counters.",
+   "example": "Take 2 printed sevenths fraction strips.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 2"
+    "Warm-up 3"
    ]
   }
  ],

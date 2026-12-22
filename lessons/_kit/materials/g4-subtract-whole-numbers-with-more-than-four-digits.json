@@ -7,7 +7,6 @@
   "pv_counters",
   "counters",
   "grid_paper",
-  "objects",
   "pv_chart",
   "clock"
  ],
@@ -45,7 +44,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Teddy: 55,890 counters as a strip.",
+   "example": "Talal: 55,890 counters as a strip.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
@@ -71,22 +70,6 @@
    "example": "Place value chart and counters, squared paper, the column method tool, a bar model.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "Teddy: 55,890 counters as a strip.",
-   "sources": [
-    "You Do (slide 20)",
-    "6 · ★★★"
    ]
   },
   {

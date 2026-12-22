@@ -7,10 +7,10 @@
   "counters",
   "base10_rods",
   "cubes",
-  "ten_frames",
   "number_line",
   "hundred_chart",
-  "plates"
+  "plates",
+  "ten_frames"
  ],
  "materials": [
   {
@@ -23,32 +23,34 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill 4 ten frames with 10 counters.",
+   "example": "Put 7 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
     "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 17)",
-    "4 · ★★",
-    "You Do (slide 20)",
-    "You Do (slide 22)",
-    "... 1 more"
+    "You Do (slide 14)",
+    "... 10 more"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay each tower next to a rod.",
+   "example": "Lay 4 ten rods in a row.",
    "sources": [
-    "We Do (slide 10)"
+    "We Do (slide 10)",
+    "You Do (slide 17)",
+    "4 · ★★"
    ]
   },
   {
@@ -67,23 +69,6 @@
     "We Do (slide 10)",
     "You Do (slide 23)",
     "You Do (slide 24)"
-   ]
-  },
-  {
-   "id": "ten_frames",
-   "item": "Ten frames",
-   "amount": "4 frames per student (44 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fill 4 ten frames with 10 counters.",
-   "sources": [
-    "Warm-up 4",
-    "You Do (slide 17)",
-    "4 · ★★"
    ]
   },
   {
@@ -137,6 +122,21 @@
     "We Do (slide 13)",
     "You Do (slide 14)",
     "... 10 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put 7 counters on a ten frame.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

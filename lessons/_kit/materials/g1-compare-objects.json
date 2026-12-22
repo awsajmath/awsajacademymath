@@ -39,14 +39,14 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 34: 3 rods and 4 cubes.",
+   "example": "Line up the 7 cubes next to the rod.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -69,14 +69,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count on the cubes: 31, 32, 33, 34.",
+   "example": "Build 40 ones as sticks of 10 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 10)",
     "We Do (slide 15)",
-    "You Do (slide 18)",
-    "3 · ★",
-    "You Do (slide 26)"
+    "You Do (slide 16)",
+    "1 · ★",
+    "You Do (slide 26)",
+    "You Do (slide 30)"
    ]
   },
   {
@@ -99,14 +99,14 @@
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "2 frames per student (22 for the class with the teacher set)",
+   "amount": "3 frames per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Fill 2 ten frames with counters: 10, 20.",
+   "example": "Copy the 3 ten frames on the slide with counters.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",

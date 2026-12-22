@@ -4,34 +4,50 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
-  "cm_cubes",
+  "cubes",
+  "paper_to_fold",
   "ruler",
   "meter_stick",
+  "whiteboard",
   "counters",
   "base10_rods",
   "base10_units",
-  "cubes",
   "ten_frames",
-  "paper_to_fold",
   "coins_notes",
   "shapes_2d"
  ],
  "materials": [
   {
-   "id": "cm_cubes",
-   "item": "Centimeter cubes",
-   "amount": "6 cubes per student (66 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
-   "type": "real",
-   "print_instead": "cube nets or 1 cm squares",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
    "used_in": "lesson",
-   "example": "Hold up a meter stick and a 1 cm cube.",
+   "example": "Use 1 cube for each meter.",
    "sources": [
-    "We Do (slide 13)",
-    "3 · ★",
-    "Exit 2"
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a paper strip from 0 as long as the crayon on the slide.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "We Do (slide 12)",
+    "5 · ★★"
    ]
   },
   {
@@ -44,7 +60,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a real crayon on a cm ruler.",
+   "example": "Lay a cm ruler on the table.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -62,17 +78,32 @@
    "type": "real",
    "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "lesson",
-   "example": "Stand 4 meter sticks up a wall, one on top of the other (teacher holds them).",
+   "example": "Lay a 3 m tape measure on the floor.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
     "1 · ★",
-    "2 · ★",
-    "... 8 more"
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "item": "Mini whiteboard and pen",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "laminated blank card",
+   "used_in": "lesson",
+   "example": "Lay a paper strip from 0 m to the mark where the whiteboard ends.",
+   "sources": [
+    "5 · ★★"
    ]
   },
   {
@@ -122,21 +153,6 @@
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Cut 2 paper strips: 8 and 5 cubes long.",
-   "sources": [
-    "Check 7"
-   ]
-  },
-  {
    "id": "ten_frames",
    "item": "Ten frames",
    "amount": "1 frame per student (11 for the class with the teacher set)",
@@ -149,21 +165,6 @@
    "example": "Put 9 counters on a ten frame and 6 on another.",
    "sources": [
     "Warm-up 2"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "2 pieces per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Cut 2 paper strips: 8 and 5 cubes long.",
-   "sources": [
-    "Check 7"
    ]
   },
   {

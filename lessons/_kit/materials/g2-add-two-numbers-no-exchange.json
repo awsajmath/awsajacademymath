@@ -6,11 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "base10_flats",
   "base10_rods",
   "base10_units",
-  "pv_chart",
-  "base10_flats",
+  "cubes",
   "ten_frames",
+  "pv_chart",
   "coins_notes"
  ],
  "materials": [
@@ -24,8 +25,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Base 10, place value counters and a place value chart.",
+   "example": "Build 351 and 213 with place value counters.",
    "sources": [
+    "I Do (slide 9)",
     "Support line (Student sheet note)"
    ]
   },
@@ -39,15 +41,31 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters, then 3 more.",
+   "example": "Put 6 counters in a ten frame.",
    "sources": [
     "Warm-up 1",
     "Check 6",
     "I Do (slide 9)",
-    "We Do (slide 13)",
     "You Do (slide 16)",
-    "3 · ★★★",
-    "You Do (slide 23)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 2 flats, 4 rods and 3 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 25)"
    ]
   },
@@ -61,13 +79,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count: 3 flats, 6 rods: 360.",
+   "example": "Build 230 and 169 with flats, rods and cubes.",
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
     "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
     "We Do (slide 10)",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 14 more"
    ]
   },
   {
@@ -80,11 +102,54 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 425. Build 32 under it: 3 rods, 2 cubes.",
+   "example": "Build 206 and 503 with flats and cubes.",
    "sources": [
     "Warm-up 3",
     "We Do (slide 10)",
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "2 · ★★",
+    "... 8 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Push the cubes together.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 13)",
+    "Exit 1",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 6 counters in a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "Check 6",
+    "You Do (slide 16)",
+    "3 · ★★★"
    ]
   },
   {
@@ -100,37 +165,6 @@
    "example": "Base 10, place value counters and a place value chart.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Build 2 flats, 4 rods, 3 cubes.",
-   "sources": [
-    "Warm-up 3",
-    "Warm-up 4"
-   ]
-  },
-  {
-   "id": "ten_frames",
-   "item": "Ten frames",
-   "amount": "1 frame per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 4 counters in a ten frame.",
-   "sources": [
-    "Check 6"
    ]
   },
   {

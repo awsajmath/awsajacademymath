@@ -4,20 +4,42 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
-  "cubes",
   "number_line",
   "hundred_chart",
-  "paper_to_fold",
   "coins_notes",
   "stickers",
-  "counters",
+  "cubes",
   "ten_frames",
   "clock",
   "tiles"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill a ten frame with 10 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "... 18 more"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -28,17 +50,12 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay 10 ten rods in a line.",
+   "example": "Build 84: 8 rods and 4 cubes.",
    "sources": [
     "Warm-up 4",
-    "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 14)",
-    "... 13 more"
+    "You Do (slide 23)",
+    "You Do (slide 28)"
    ]
   },
   {
@@ -51,33 +68,12 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "For each number build it with rods and cubes: 4 rods 3 cubes, 9 rods 7 cubes, 6 rods 1 cube.",
+   "example": "Build 36: 3 rods and 6 cubes.",
    "sources": [
     "Warm-up 4",
     "We Do (slide 12)",
     "You Do (slide 23)",
     "You Do (slide 28)"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a 0 to 10 line with 10 cubes in a row.",
-   "sources": [
-    "Check 5",
-    "Check 6",
-    "We Do (slide 13)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "You Do (slide 21)",
-    "You Do (slide 27)"
    ]
   },
   {
@@ -90,17 +86,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a 0 to 10 line with 10 cubes in a row.",
+   "example": "Put a counter on 9 on a printed 0 to 10 number line.",
    "sources": [
     "Check 5",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 10 more"
+    "... 18 more"
    ]
   },
   {
@@ -119,29 +115,6 @@
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Lay a 1 m paper strip as a 0 to 100 line. Put ten rods along it: 10, 20, 30 ...",
-   "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "2 · ★",
-    "... 8 more"
-   ]
-  },
-  {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
    "amount": "10 coins and notes per student (110 for the class with the teacher set)",
@@ -151,7 +124,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cover part of a 0 to 100 strip with a sticky note.",
+   "example": "Cover the same part as the paint with a sticky note.",
    "sources": [
     "You Do (slide 24)"
    ]
@@ -166,25 +139,24 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cover part of a 0 to 100 strip with a sticky note.",
+   "example": "Cover the same part as the paint with a sticky note.",
    "sources": [
     "You Do (slide 24)"
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Fill a ten frame with 10 counters.",
+   "example": "Make a tower of 10 cubes.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 2"
+    "Check 6"
    ]
   },
   {

@@ -24,14 +24,14 @@
    "example": "Put 10 counters on the whole of a part-whole mat.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 3",
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 15 more"
+    "... 16 more"
    ]
   },
   {
@@ -66,14 +66,14 @@
    "example": "Put 6 counters on the whole of a part-whole mat.",
    "sources": [
     "Check 5",
+    "Check 6",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 9 more"
+    "... 11 more"
    ]
   },
   {
@@ -86,7 +86,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 11: a ten frame full and 1. Build 14: a ten frame full and 4.",
+   "example": "Build 11: a full ten frame and 1 counter.",
    "sources": [
     "Warm-up 3",
     "Support line (Student sheet note)"

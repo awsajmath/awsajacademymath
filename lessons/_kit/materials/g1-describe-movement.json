@@ -4,9 +4,9 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "plates",
   "stickers",
-  "counters",
   "base10_rods",
   "base10_units",
   "cubes",
@@ -14,6 +14,29 @@
   "paper_to_fold"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 9 counters in a ten frame.",
+   "sources": [
+    "Warm-up 1",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "1 · ★",
+    "2 · ★",
+    "... 10 more"
+   ]
+  },
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
@@ -24,17 +47,9 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Make the grid on the floor with tape or hoops.",
+   "example": "Floor grid or hoops, counters with an arrow sticker, a 6 by 4 grid on each table.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "1 · ★",
-    "2 · ★",
-    "3 · ★",
-    "... 6 more"
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -49,22 +64,6 @@
    "used_in": "lesson",
    "example": "Floor grid or hoops, counters with an arrow sticker, a 6 by 4 grid on each table.",
    "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 9 counters in a ten frame.",
-   "sources": [
-    "Warm-up 1",
     "Support line (Student sheet note)"
    ]
   },
@@ -108,7 +107,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put a cube in each square of a 6-square track.",
+   "example": "Put a cube in each square of the track.",
    "sources": [
     "Check 6"
    ]

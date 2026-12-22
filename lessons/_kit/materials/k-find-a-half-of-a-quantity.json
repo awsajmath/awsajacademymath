@@ -21,7 +21,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 2 counters on each of 2 plates.",
+   "example": "Deal 1 counter to each plate, again and again, until none are left.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -37,14 +37,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 2 rows of 10 cubes.",
+   "example": "Make 2 equal rows with 20 cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
@@ -67,7 +67,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 2 counters on each of 2 plates.",
+   "example": "Give 2 paper plates and 8 counters.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",

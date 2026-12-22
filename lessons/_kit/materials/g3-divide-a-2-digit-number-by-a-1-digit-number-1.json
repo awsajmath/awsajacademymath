@@ -6,11 +6,12 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "bead_string",
   "mult_chart",
   "plates",
-  "base10_rods",
-  "base10_units",
   "pv_chart",
   "coins_notes"
  ],
@@ -33,18 +34,70 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 27 one counters. Deal them into the 3 rows: 9 each.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "We Do (slide 13)",
+    "You Do (slide 20)",
+    "6 · ★★★",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 84 with 8 ten counters and 4 one counters.",
+   "example": "Make 84 beads: 8 ten rods and 4 cubes.",
    "sources": [
-    "Check 5",
-    "Check 6",
-    "We Do (slide 13)",
+    "Check 7",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "20 units per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Try 60 and 18: deal 6 rods, then 18 cubes onto 6 plates.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count the cubes.",
+   "sources": [
+    "Check 7",
     "You Do (slide 23)"
    ]
   },
@@ -58,7 +111,7 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Use 84 beads or counters.",
+   "example": "Make 84 beads: 8 ten rods and 4 cubes.",
    "sources": [
     "You Do (slide 23)"
    ]
@@ -88,39 +141,10 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share them onto 6 plates, 10 each first.",
+   "example": "Share the rods equally onto 6 plates.",
    "sources": [
-    "You Do (slide 23)"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put 1 ten rod next to 10 one cubes.",
-   "sources": [
-    "Check 7"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Exchange the rod for the 10 cubes.",
-   "sources": [
-    "Check 7"
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {

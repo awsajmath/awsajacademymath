@@ -31,24 +31,24 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "amount": "4 pieces per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold a strip into 4. Write 0 at the start, then count the folds: 1, 2, 3, 4 fourths.",
+   "example": "Cut 4 paper strips the same length.",
    "sources": [
     "Check 5",
     "Check 6",
-    "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 16 more"
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "... 7 more"
    ]
   },
   {
@@ -69,14 +69,14 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 45 and 38. Exchange 10 cubes for a rod: 83.",
+   "example": "Build 45: 4 rods and 5 cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3"
@@ -85,14 +85,14 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "15 units per student (165 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 45 and 38. Exchange 10 cubes for a rod: 83.",
+   "example": "Exchange 10 cubes for 1 rod.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3"
@@ -108,7 +108,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Make a hexagon with 6 straws.",
+   "example": "Lay 6 straws to make a hexagon.",
    "sources": [
     "Warm-up 4"
    ]
@@ -123,7 +123,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 4:00. Move the long hand to 6.",
+   "example": "Set a clock to 4:00.",
    "sources": [
     "Warm-up 2"
    ]

@@ -4,6 +4,7 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "digit_cards",
   "fraction_pieces",
   "paper_to_fold",
   "counters",
@@ -13,6 +14,21 @@
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "digit_cards",
+   "item": "Digit or number cards",
+   "amount": "1 set per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count parts from the start for each digit card.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
   {
    "id": "fraction_pieces",
    "item": "Fraction strips or pieces",
@@ -31,24 +47,24 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "amount": "4 pieces per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fold 2 paper strips of the same length into 7 equal parts.",
+   "example": "Fold 4 paper strips of the same length: 2 in sixths, 2 in eighths.",
    "sources": [
-    "Check 5",
     "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 16 more"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "2 · ★",
+    "... 3 more"
    ]
   },
   {

@@ -9,7 +9,8 @@
   "ten_frames",
   "plates",
   "objects",
-  "number_track"
+  "number_track",
+  "balance"
  ],
  "materials": [
   {
@@ -22,30 +23,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 9 counters (or toy cars) in a line.",
+   "example": "Put 9 counters in a line. They are the cars.",
    "sources": [
+    "Check 5",
+    "Check 6",
     "I Do (slide 9)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
     "Exit 1",
-    "You Do (slide 19)",
     "You Do (slide 20)",
-    "You Do (slide 21)",
-    "You Do (slide 22)",
-    "You Do (slide 23)",
-    "... 1 more"
+    "... 7 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make the row with real yellow and red cubes (9 cubes).",
+   "example": "Make a row of 5 red cubes and 3 yellow cubes.",
    "sources": [
     "Warm-up 1",
     "Check 7",
@@ -68,7 +69,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill a ten frame: 6 red and 3 yellow counters.",
+   "example": "Fill a ten frame like the slide.",
    "sources": [
     "You Do (slide 19)",
     "Support line (Student sheet note)"
@@ -107,17 +108,10 @@
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "Put 6 real bears in a line.",
+   "example": "Put out 1 counter for each bear on the slide.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 12)",
     "We Do (slide 14)",
-    "Exit 1",
-    "You Do (slide 20)",
-    "You Do (slide 21)",
-    "You Do (slide 22)",
-    "You Do (slide 23)",
-    "... 1 more"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -130,9 +124,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Stand on a floor number track at 3.",
+   "example": "Put a counter on 3 on a number track.",
    "sources": [
     "Check 6"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "warm-up or check only",
+   "example": "Put a cup on one pan of a balance.",
+   "sources": [
+    "Warm-up 4"
    ]
   }
  ],

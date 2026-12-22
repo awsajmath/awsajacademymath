@@ -8,6 +8,8 @@
   "straws",
   "ten_frames",
   "number_line",
+  "base10_rods",
+  "base10_units",
   "paper_to_fold",
   "coins_notes",
   "clock"
@@ -23,25 +25,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters in a ten frame.",
+   "example": "Put 10 counters. They are the flowers.",
    "sources": [
     "Warm-up 4",
+    "I Do (slide 8)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
+    "We Do (slide 14)",
     "You Do (slide 16)",
-    "2 · ★"
+    "You Do (slide 19)",
+    "2 · ★",
+    "... 2 more"
    ]
   },
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Take 10 straws: 1 whole.",
+   "example": "Put 10 counters. They are Jassim's straws.",
    "sources": [
     "We Do (slide 14)"
    ]
@@ -74,9 +81,44 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Strips of 10 equal parts, a ten frame and a 0 to 1 number line in tenths.",
+   "example": "Move a counter on your desk number line, 1 tenth at a time, to 1.",
    "sources": [
+    "I Do (slide 10)",
+    "You Do (slide 18)",
+    "4 · ★★",
+    "You Do (slide 22)",
+    "You Do (slide 25)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 36 and 47 with base 10 blocks: rods and cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 36 and 47 with base 10 blocks: rods and cubes.",
+   "sources": [
+    "Warm-up 1"
    ]
   },
   {
@@ -88,18 +130,11 @@
    "class_total": 33,
    "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fold a strip into 8 parts. Shade 4.",
+   "used_in": "warm-up or check only",
+   "example": "Fold a strip into 8 parts.",
    "sources": [
     "Check 5",
-    "Check 6",
-    "Check 7",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 15)",
-    "You Do (slide 17)",
-    "... 5 more"
+    "Check 7"
    ]
   },
   {

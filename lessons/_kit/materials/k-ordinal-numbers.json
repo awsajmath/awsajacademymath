@@ -4,16 +4,36 @@
  "grade": "K",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "cubes",
   "word_cards",
-  "shapes_2d",
+  "paper_to_fold",
   "tiles",
   "objects",
-  "counters",
   "number_track",
-  "paper_to_fold"
+  "balance"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Line up 6 counters behind a flag. They are the balls.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 20)",
+    "You Do (slide 24)"
+   ]
+  },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
@@ -24,17 +44,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Line up 6 real cubes.",
+   "example": "Line up 6 cubes behind a flag.",
    "sources": [
     "Warm-up 1",
     "Check 5",
+    "Check 7",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 15)",
-    "You Do (slide 17)",
-    "2 · ★",
-    "... 5 more"
+    "... 7 more"
    ]
   },
   {
@@ -47,27 +67,29 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give word cards first, second, third.",
+   "example": "Line up 5 shape cards behind a flag: circle, square, triangle, star, heart.",
    "sources": [
     "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "3 · ★",
     "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "shapes_2d",
-   "item": "2D shapes (pattern blocks, shape cut-outs)",
-   "amount": "6 shapes per student (66 for the class with the teacher set)",
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Line up real shape tiles with a flag at the front (left).",
+   "example": "Lay 3 paper squares in a line behind a flag.",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 16)",
-    "3 · ★"
+    "Warm-up 4",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -80,44 +102,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Line up real shape tiles with a flag at the front (left).",
+   "example": "Put a circle tile on the 1st square.",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 16)",
-    "3 · ★",
     "You Do (slide 22)"
    ]
   },
   {
    "id": "objects",
    "item": "Small toys or objects to count and sort",
-   "amount": "5 objects per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "Line up 4 toy cars behind a flag.",
-   "sources": [
-    "Check 7",
-    "I Do (slide 9)",
-    "Exit 1"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Put a counter on 5 on a number track.",
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "Line up 4 counters behind a flag. They are the teddy, ball, apple, car.",
    "sources": [
-    "Check 6"
+    "Exit 1"
    ]
   },
   {
@@ -136,18 +138,18 @@
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "warm-up or check only",
-   "example": "Fold down 4.",
+   "example": "Put a book on one side of a balance.",
    "sources": [
-    "Warm-up 4"
+    "Warm-up 3"
    ]
   }
  ],

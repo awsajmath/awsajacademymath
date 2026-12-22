@@ -8,6 +8,7 @@
   "number_track",
   "whiteboard",
   "counters",
+  "straws",
   "ten_frames",
   "tiles"
  ],
@@ -22,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build a tower of 12 cubes (crayons) and a tower of 15.",
+   "example": "Build a tower of 12 cubes for Tariq's crayons and a tower of 15 for Majid.",
    "sources": [
     "Warm-up 1",
     "Check 6",
@@ -77,8 +78,24 @@
    "used_in": "warm-up or check only",
    "example": "Put 6 counters in a row.",
    "sources": [
+    "Warm-up 3",
     "Check 5",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Show 59: 5 bundles of 10 sticks and 9 sticks.",
+   "sources": [
+    "Warm-up 4"
    ]
   },
   {
@@ -91,7 +108,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 12: a full ten frame and 2. Build 17: a full ten frame and 7.",
+   "example": "Build 12: a full ten frame and 2 counters.",
    "sources": [
     "Warm-up 3"
    ]

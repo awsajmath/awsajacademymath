@@ -28,6 +28,7 @@
    "example": "Put 6 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
+    "Warm-up 4",
     "We Do (slide 12)",
     "Exit 2",
     "You Do (slide 22)",
@@ -44,17 +45,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 65: 6 rods and 5 cubes.",
+   "example": "Build 71 with rods and cubes. Add 1 cube. Count.",
    "sources": [
     "Check 5",
+    "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "1 · ★",
-    "You Do (slide 20)",
-    "... 1 more"
+    "... 7 more"
    ]
   },
   {
@@ -70,13 +71,14 @@
    "example": "Build 38: 3 rods and 8 cubes.",
    "sources": [
     "Check 5",
+    "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
-    "1 · ★",
-    "You Do (slide 20)",
-    "You Do (slide 23)"
+    "... 7 more"
    ]
   },
   {
@@ -92,14 +94,14 @@
    "example": "Make a tower of 9 cubes.",
    "sources": [
     "Warm-up 2",
-    "Warm-up 4",
     "Check 5",
     "Check 6",
     "Check 7",
     "We Do (slide 11)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 6 more"
+    "You Do (slide 16)",
+    "... 5 more"
    ]
   },
   {
@@ -127,8 +129,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a counter on 19 on a 0 to 20 number track.",
+   "example": "Put a counter on 48 on a number track.",
    "sources": [
+    "Warm-up 4",
     "We Do (slide 12)",
     "Exit 2",
     "You Do (slide 22)",

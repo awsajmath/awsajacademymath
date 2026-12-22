@@ -18,15 +18,16 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk a counter 3 parts, then 4 more.",
+   "example": "Put out 4 more counters.",
    "sources": [
+    "Check 5",
     "We Do (slide 12)",
     "You Do (slide 22)"
    ]
@@ -44,13 +45,13 @@
    "example": "Put the cubes together: 13.",
    "sources": [
     "Warm-up 2",
-    "Check 5",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 13)",
     "You Do (slide 14)",
+    "1 · ★",
     "... 5 more"
    ]
   },
@@ -90,7 +91,7 @@
     "Exit 1",
     "You Do (slide 19)",
     "You Do (slide 20)",
-    "... 2 more"
+    "... 3 more"
    ]
   },
   {

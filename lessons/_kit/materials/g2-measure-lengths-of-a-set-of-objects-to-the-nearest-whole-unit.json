@@ -5,6 +5,7 @@
  "class_size": 10,
  "manipulatives": [
   "straws",
+  "paper_to_fold",
   "ruler",
   "string",
   "counters",
@@ -32,6 +33,29 @@
    ]
   },
   {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut 3 paper strips to match A, B and C on the slide.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 16 more"
+   ]
+  },
+  {
    "id": "ruler",
    "item": "Ruler (cm)",
    "amount": "1 ruler per student (11 for the class with the teacher set)",
@@ -41,17 +65,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a pencil on a ruler. One end on 0.",
+   "example": "Lay it on your ruler with one end on 0.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 11 more"
+    "... 17 more"
    ]
   },
   {
@@ -64,7 +88,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a real ribbon on a ruler. One end on 0.",
+   "example": "Cut a paper strip to match the ribbon on the slide.",
    "sources": [
     "We Do (slide 12)",
     "Exit 1"
@@ -96,7 +120,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 52 with 5 rods and 2 cubes.",
+   "example": "Build 52: 5 rods and 2 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -111,7 +135,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange 1 rod for 10 cubes. Take away 2 rods and 8 cubes.",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -126,7 +150,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put a counter on the arrow on a number line from 3 to 4.",
+   "example": "Put a counter just past 3 on a printed number line, like the arrow.",
    "sources": [
     "Check 6"
    ]

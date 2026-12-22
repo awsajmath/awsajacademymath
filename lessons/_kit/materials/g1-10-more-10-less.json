@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Row 2: build 90. Take 1 rod: 80. Take 1 more rod: 70.",
+   "example": "Row 2: build 90 with 9 rods. It is 10 more.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -106,7 +106,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 15 on a tens and ones mat.",
+   "example": "Build 15 on a tens and ones mat: 1 rod and 5 cubes.",
    "sources": [
     "You Do (slide 15)",
     "2 · ★★"
@@ -122,11 +122,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 15 dh with a 10 dh coin and 5 dh coins.",
+   "example": "Make 15 dh with a 10 dh coin and a 5 dh coin.",
    "sources": [
     "We Do (slide 13)",
-    "You Do (slide 16)",
-    "3 · ★★★",
     "You Do (slide 24)"
    ]
   },
@@ -140,7 +138,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 12 counters on two ten frames.",
+   "example": "Put 12 counters on two ten frames: 10 and 2.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4"
@@ -156,7 +154,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 12 counters on two ten frames.",
+   "example": "Put 12 counters on two ten frames: 10 and 2.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4"
