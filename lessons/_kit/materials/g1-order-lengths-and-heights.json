@@ -10,23 +10,21 @@
   "meter_stick",
   "counters",
   "ten_frames",
-  "shapes_2d",
-  "grid_paper"
+  "shapes_2d"
  ],
  "materials": [
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "25 cubes per student (275 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 25,
-   "class_total": 275,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build A with 22 cubes.",
+   "example": "Make cube trains: A = 7 cubes, B = 10 cubes, C = 3 cubes.",
    "sources": [
-    "Warm-up 2",
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
@@ -34,30 +32,29 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "1 · ★",
-    "... 5 more"
+    "2 · ★",
+    "... 3 more"
    ]
   },
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "6 pieces per student (66 for the class with the teacher set)",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
+   "per_amount": 3,
+   "class_total": 33,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a 6 cm paper strip on a real ruler.",
+   "example": "Fold a paper circle in half.",
    "sources": [
     "Warm-up 4",
     "Check 5",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
     "We Do (slide 13)",
-    "1 · ★",
     "3 · ★★",
-    "... 4 more"
+    "4 · ★★★",
+    "You Do (slide 22)",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -70,7 +67,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a 6 cm paper strip on a real ruler.",
+   "example": "Lay the strip on a real ruler.",
    "sources": [
     "Check 5",
     "We Do (slide 12)",
@@ -111,7 +108,8 @@
    "used_in": "warm-up or check only",
    "example": "Put 7 counters on a ten frame.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Warm-up 2"
    ]
   },
   {
@@ -142,21 +140,6 @@
    "example": "Hold a pattern block hexagon.",
    "sources": [
     "Warm-up 3"
-   ]
-  },
-  {
-   "id": "grid_paper",
-   "item": "Grid or dot paper",
-   "amount": "1 sheet per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay a 6 cm paper strip on a real ruler.",
-   "sources": [
-    "Check 5"
    ]
   }
  ],

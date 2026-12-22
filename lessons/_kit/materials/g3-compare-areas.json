@@ -8,20 +8,21 @@
   "grid_paper",
   "counters",
   "base10_rods",
+  "base10_units",
   "cubes"
  ],
  "materials": [
   {
    "id": "tiles",
    "item": "Square tiles",
-   "amount": "30 tiles per student (330 for the class with the teacher set)",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 12,
+   "class_total": 132,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make each school with 25 tiles: 5 rows of 5.",
+   "example": "Build A: 7 tiles in a line.",
    "sources": [
     "Check 6",
     "I Do (slide 8)",
@@ -52,17 +53,16 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take 56 counters.",
+   "example": "Make 8 groups of 4 counters.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 3"
+    "Warm-up 1"
    ]
   },
   {
@@ -77,22 +77,37 @@
    "used_in": "warm-up or check only",
    "example": "Make 40 with 4 ten rods.",
    "sources": [
-    "Warm-up 2"
+    "Warm-up 2",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 24 and 18 with ten rods and cubes.",
+   "sources": [
+    "Check 5"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "25 cubes per student (275 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 25,
-   "class_total": 275,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a tower of 24 cubes and a tower of 18 cubes.",
+   "example": "Make towers of 15, 9 and 12 cubes.",
    "sources": [
-    "Check 5",
     "Check 7"
    ]
   }

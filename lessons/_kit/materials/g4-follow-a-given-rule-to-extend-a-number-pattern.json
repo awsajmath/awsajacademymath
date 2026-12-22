@@ -8,6 +8,7 @@
   "number_line",
   "hundred_chart",
   "mult_chart",
+  "coins_notes",
   "pv_counters",
   "clock"
  ],
@@ -32,7 +33,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 19 more"
+    "... 24 more"
    ]
   },
   {
@@ -55,7 +56,7 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "... 13 more"
+    "... 16 more"
    ]
   },
   {
@@ -86,6 +87,21 @@
    "example": "Number lines, a hundred square and a multiplication chart.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put QR 6 in coins down each week: 6, 12, 18, 24, 30, 36, 42.",
+   "sources": [
+    "You Do (slide 29)"
    ]
   },
   {
@@ -124,6 +140,11 @@
    "item": "Student sheet",
    "file": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -145,5 +166,5 @@
   }
  ],
  "support_line": "Number lines, a hundred square and a multiplication chart.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

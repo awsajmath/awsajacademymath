@@ -8,9 +8,7 @@
   "counters",
   "number_line",
   "pv_chart",
-  "meter_stick",
   "base10_flats",
-  "plates",
   "tiles"
  ],
  "materials": [
@@ -24,32 +22,40 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 4 thousands counters on a place value chart.",
+   "example": "Share 10 hundreds counters into 4 groups.",
    "sources": [
+    "Check 6",
     "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 13)",
-    "Exit 2",
-    "You Do (slide 23)",
-    "You Do (slide 25)"
+    "We Do (slide 14)",
+    "... 15 more"
    ]
   },
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "5 counters per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 1,000 counters as 10 hundreds.",
+   "example": "Add 1 more counter.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 3",
-    "We Do (slide 14)",
-    "You Do (slide 21)",
-    "You Do (slide 25)"
+    "Check 6",
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "2 · ★",
+    "3 · ★★",
+    "4 · ★★★",
+    "... 2 more"
    ]
   },
   {
@@ -62,8 +68,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A double number line, a place value chart, a bar of 1 km in 4 parts of 250 m.",
+   "example": "Put a thousands counter under each km on your desk number line.",
    "sources": [
+    "I Do (slide 8)",
     "Support line (Student sheet note)"
    ]
   },
@@ -85,21 +92,6 @@
    ]
   },
   {
-   "id": "meter_stick",
-   "item": "Meter stick or tape measure",
-   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 1,
-   "class_total": 4,
-   "type": "real",
-   "print_instead": "paper meter strip (4 joined 25 cm strips)",
-   "used_in": "lesson",
-   "example": "Lay 4 meter sticks end to end on the floor: “each is 1 km” for a model.",
-   "sources": [
-    "I Do (slide 8)"
-   ]
-  },
-  {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
    "amount": "4 flats per student (44 for the class with the teacher set)",
@@ -112,21 +104,6 @@
    "example": "Take 4 hundred flats.",
    "sources": [
     "Check 5"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
-   "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
-   "used_in": "warm-up or check only",
-   "example": "Share them into 4 cups, 1 at a time.",
-   "sources": [
-    "Warm-up 3"
    ]
   },
   {

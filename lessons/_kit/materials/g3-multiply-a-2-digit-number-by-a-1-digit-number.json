@@ -6,10 +6,13 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "straws",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "mult_chart",
   "pv_chart",
   "grid_paper",
+  "number_line",
   "coins_notes"
  ],
  "materials": [
@@ -23,9 +26,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Place value counters, an H T O chart, grid paper, a multiplication chart.",
+   "example": "Build 4 rows of 21 with place value counters: 2 tens and 1 one in each row.",
    "sources": [
-    "Support line (Student sheet note)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Exit 2",
+    "You Do (slide 22)",
+    "... 3 more"
    ]
   },
   {
@@ -38,31 +49,66 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 71 with 7 ten counters and 1 one counters.",
+   "example": "Make 4 groups of 6 counters.",
    "sources": [
-    "Warm-up 1",
+    "Warm-up 2",
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "... 16 more"
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "... 5 more"
    ]
   },
   {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
    "used_in": "lesson",
-   "example": "Give away 20 straws. Count what is left: 116.",
+   "example": "Build 6 rows of 28: 2 ten rods and 1 stick of 8 cubes in each.",
    "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 bunches: 1 ten rod and 1 stick of 7 cubes in each.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 9 cube sticks of 6 cubes.",
+   "sources": [
+    "Warm-up 1",
     "You Do (slide 17)",
     "3 · ★★★"
    ]
@@ -113,16 +159,31 @@
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange 100 dh for a QR 1 note.",
+   "example": "Put a counter on 462 on your desk number line, 400 to 500.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put down play coins: 50 dh, 25 dh, 25 dh, 10 dh.",
    "sources": [
     "Warm-up 4"
    ]

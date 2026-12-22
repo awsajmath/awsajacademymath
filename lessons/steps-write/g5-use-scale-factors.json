@@ -162,15 +162,14 @@
   "goal": "We find: the number 3 times as big as 5.",
   "steps": [
    "Draw a bar for 5. Under it, draw 3 bars of 5.",
-   "3 times as big means multiply by 3.",
-   "3 × 5 = 15.",
-   "So 15 is 3 times as big as 5."
+   "3 bars of 5 is 3 × 5.",
+   "So 3 × 5 = 15. 15 is 3 times as big as 5."
   ],
-  "why": "3 bars of 5 make 15.",
+  "why": "3 times as big means 3 equal bars of 5.",
   "say": [
-   "3 times as big",
-   "means multiply by 3.",
-   "3 × 5 = 15."
+   "3 bars of 5.",
+   "3 × 5 = 15.",
+   "15 is 3 times as big."
   ],
   "answer": "15 is 3 times as big as 5."
  },

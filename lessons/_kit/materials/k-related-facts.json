@@ -15,14 +15,14 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 17 and 12 with a full ten frame and loose counters.",
+   "example": "Take 4 away from 13 counters.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
@@ -65,12 +65,9 @@
     "Warm-up 1",
     "Warm-up 3",
     "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
     "You Do (slide 13)",
-    "... 9 more"
+    "1 · ★",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -83,7 +80,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 red and 4 yellow counters on a part-whole mat (or ten frames).",
+   "example": "Put 10 red and 4 yellow counters on a part-whole mat.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 9)",

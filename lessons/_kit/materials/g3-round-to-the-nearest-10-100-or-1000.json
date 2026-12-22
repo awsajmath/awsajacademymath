@@ -6,11 +6,15 @@
  "manipulatives": [
   "pv_counters",
   "counters",
-  "pv_chart",
+  "number_line",
   "digit_cards",
-  "coins_notes",
-  "stickers",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "straws",
+  "pv_chart",
+  "coins_notes",
   "clock"
  ],
  "materials": [
@@ -27,7 +31,14 @@
    "example": "Build 2,478 with place value counters: 2 thousands, 4 hundreds, 7 tens, 8 ones.",
    "sources": [
     "Check 5",
-    "We Do (slide 11)"
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "We Do (slide 15)",
+    "You Do (slide 16)",
+    "... 11 more"
    ]
   },
   {
@@ -40,38 +51,35 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use 10 counters in a row from 9,510 to 9,520.",
+   "example": "Put a counter on 2,478 on your desk number line, 2,400 to 2,500.",
    "sources": [
-    "Warm-up 1",
-    "I Do (slide 8)",
-    "We Do (slide 12)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
     "We Do (slide 13)",
-    "We Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "You Do (slide 18)",
-    "... 8 more"
+    "Exit 2",
+    "You Do (slide 23)",
+    "You Do (slide 29)"
    ]
   },
   {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Write 3,851 on cards in a place value chart.",
+   "example": "Put a counter on 2,478 on your desk number line, 2,400 to 2,500.",
    "sources": [
-    "Check 7",
-    "We Do (slide 15)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 13)",
     "Exit 2",
-    "You Do (slide 22)",
     "You Do (slide 23)",
-    "You Do (slide 27)",
-    "Support line (Student sheet note)"
+    "You Do (slide 24)",
+    "You Do (slide 29)"
    ]
   },
   {
@@ -84,40 +92,70 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Write number cards 2,500 to 2,700 in 50s.",
+   "example": "Write number cards from 2,500 to 2,700 in 50s.",
    "sources": [
     "You Do (slide 26)"
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "6 flats per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 628 with base 10: 6 flats, 2 rods and 8 cubes.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 628 with base 10: 6 flats, 2 rods and 8 cubes.",
+   "sources": [
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Show 2,478 on a 2,400 to 2,500 line made of 10 sticky notes (each 10).",
+   "used_in": "warm-up or check only",
+   "example": "Build 628 with base 10: 6 flats, 2 rods and 8 cubes.",
    "sources": [
-    "Warm-up 4",
-    "I Do (slide 9)"
+    "Check 6"
    ]
   },
   {
-   "id": "stickers",
-   "item": "Stickers or sticky notes",
-   "amount": "10 stickers per student (110 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
-   "type": "real",
+   "type": "print",
    "print_instead": null,
-   "used_in": "lesson",
-   "example": "Show 2,478 on a 2,400 to 2,500 line made of 10 sticky notes (each 10).",
+   "used_in": "warm-up or check only",
+   "example": "Make 6 cube sticks of 8 cubes.",
    "sources": [
-    "I Do (slide 9)"
+    "Warm-up 1",
+    "Check 6"
    ]
   },
   {
@@ -133,6 +171,37 @@
    "example": "Build each shape with straws.",
    "sources": [
     "Warm-up 3"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Write 3,851 on cards in a place value chart.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay out a QR 1 bill and 50 dh, 25 dh and 5 dh coins.",
+   "sources": [
+    "Warm-up 4"
    ]
   },
   {

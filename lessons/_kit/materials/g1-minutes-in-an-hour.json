@@ -7,11 +7,11 @@
   "base10_rods",
   "base10_units",
   "cubes",
-  "number_line",
   "clock",
   "objects",
   "counters",
   "ten_frames",
+  "number_line",
   "timer"
  ],
  "materials": [
@@ -25,7 +25,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 85 with rods and cubes: 8 rods and 5 cubes.",
+   "example": "Build 85: 8 rods and 5 cubes.",
    "sources": [
     "Warm-up 4",
     "I Do (slide 10)",
@@ -67,21 +67,6 @@
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "A teaching clock, clocks with 5s written round, cubes in 5s, number lines to 100.",
-   "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
@@ -148,7 +133,9 @@
    "used_in": "warm-up or check only",
    "example": "Put 9 counters on each ten frame.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 6"
    ]
   },
   {
@@ -167,6 +154,23 @@
    ]
   },
   {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 20 on a printed number line.",
+   "sources": [
+    "Warm-up 3",
+    "Check 6",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
    "id": "timer",
    "item": "Sand timer or stopwatch",
    "amount": "1 for the class",
@@ -176,7 +180,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Use a timer: wait 1 minute.",
+   "example": "Set a timer for 1 minute.",
    "sources": [
     "Check 7"
    ]

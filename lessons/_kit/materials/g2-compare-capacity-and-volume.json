@@ -14,7 +14,7 @@
   "cubes",
   "plates",
   "ruler",
-  "string"
+  "grid_paper"
  ],
  "materials": [
   {
@@ -48,7 +48,6 @@
     "We Do (slide 11)",
     "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },
@@ -72,7 +71,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 13 more"
+    "... 14 more"
    ]
   },
   {
@@ -91,7 +90,6 @@
     "We Do (slide 11)",
     "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },
@@ -153,8 +151,7 @@
    "used_in": "warm-up or check only",
    "example": "Put the cubes together: 8.",
    "sources": [
-    "Warm-up 2",
-    "Warm-up 3"
+    "Warm-up 2"
    ]
   },
   {
@@ -167,7 +164,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "warm-up or check only",
-   "example": "Fill a 1 liter jug from a 100 mL cup: count the cups, 10.",
+   "example": "Fill a 1 liter jug with a 100 mL cup.",
    "sources": [
     "Warm-up 1",
     "Check 6"
@@ -189,16 +186,16 @@
    ]
   },
   {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
-   "type": "real",
+   "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make the rectangle with a string or cubes: 5 by 3.",
+   "example": "Make a 5 cm by 3 cm rectangle on cm grid paper.",
    "sources": [
     "Warm-up 3"
    ]

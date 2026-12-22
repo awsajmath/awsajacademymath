@@ -4,37 +4,15 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
-  "counters",
   "base10_units",
   "cubes",
   "straws",
   "hundred_chart",
+  "counters",
   "base10_rods",
   "ten_frames"
  ],
  "materials": [
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Fill a ten frame with 10 counters.",
-   "sources": [
-    "Warm-up 1",
-    "Warm-up 3",
-    "Check 6",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "3 · ★",
-    "You Do (slide 18)",
-    "You Do (slide 23)"
-   ]
-  },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
@@ -60,11 +38,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 4 bundles of 10 cubes with bands.",
+   "example": "Put down 1 bundle of 10 straws for each 10 cubes.",
    "sources": [
     "We Do (slide 12)",
     "You Do (slide 17)",
-    "You Do (slide 19)",
     "You Do (slide 20)",
     "You Do (slide 22)",
     "You Do (slide 26)"
@@ -106,6 +83,23 @@
    "example": "Straws and bands, cubes in rods of 10, ten frames, a hundred square.",
    "sources": [
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Fill a ten frame with 10 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 6"
    ]
   },
   {

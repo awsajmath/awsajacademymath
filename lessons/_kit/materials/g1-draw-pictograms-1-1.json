@@ -6,11 +6,9 @@
  "manipulatives": [
   "counters",
   "cubes",
-  "ruler",
   "stickers",
   "base10_rods",
   "base10_units",
-  "straws",
   "ten_frames",
   "plates",
   "balance"
@@ -29,14 +27,14 @@
    "example": "Put 8 counters in a ten frame.",
    "sources": [
     "Warm-up 1",
+    "Check 5",
+    "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
-    "You Do (slide 14)",
-    "... 10 more"
+    "... 12 more"
    ]
   },
   {
@@ -56,22 +54,6 @@
     "You Do (slide 18)",
     "6 · ★★★",
     "You Do (slide 22)"
-   ]
-  },
-  {
-   "id": "ruler",
-   "item": "Ruler (cm)",
-   "amount": "1 ruler per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Count each tally first (the gate is 5). Put 1 counter in a line for each one: pencil 4, eraser 7, ruler 6.",
-   "sources": [
-    "You Do (slide 16)",
-    "4 · ★★"
    ]
   },
   {
@@ -120,21 +102,6 @@
    ]
   },
   {
-   "id": "straws",
-   "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "10 straws per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "base 10 rod cards",
-   "used_in": "warm-up or check only",
-   "example": "Make 1 bundle of 5 sticks and 4 more sticks.",
-   "sources": [
-    "Check 5"
-   ]
-  },
-  {
    "id": "ten_frames",
    "item": "Ten frames",
    "amount": "1 frame per student (11 for the class with the teacher set)",
@@ -146,7 +113,8 @@
    "used_in": "warm-up or check only",
    "example": "Put 8 counters in a ten frame.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Check 6"
    ]
   },
   {

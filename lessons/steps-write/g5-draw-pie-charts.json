@@ -18,10 +18,10 @@
  "warm-3": {
   "goal": "We find: the mean of 4, 6 and 11.",
   "steps": [
-   "Add the 3 numbers: 4 + 6 + 11 = 21.",
-   "There are 3 numbers, so share 21 into 3 equal parts.",
-   "21 ÷ 3 = 7.",
-   "So the mean is 7."
+   "Add all the numbers: 4 + 6 + 11 = 21.",
+   "There are 3 numbers.",
+   "Share the total equally into 3 parts: 21 ÷ 3.",
+   "So 21 ÷ 3 = 7. The mean is 7."
   ],
   "why": "The mean shares the total equally between all the numbers.",
   "say": [
@@ -35,8 +35,8 @@
  "exit-0": {
   "goal": "We find: the degrees for each color.",
   "steps": [
-   "A full turn is 360°. 24 children share it.",
-   "360 ÷ 24 = 15. Each child gets 15°.",
+   "A full turn is 360°. There are 24 children. Each child gets the same angle.",
+   "Find the angle for 1 child: 360 ÷ 24 = 15. That is 15°.",
    "Red: 8 × 15 = 120°. Blue: 10 × 15 = 150°.",
    "Green: 6 × 15 = 90°.",
    "Check: 120 + 150 + 90 = 360.",
@@ -54,8 +54,8 @@
  "ido-0": {
   "goal": "We find: the degrees for each fruit.",
   "steps": [
-   "A full turn is 360°. 36 children share it.",
-   "360 ÷ 36 = 10. Each child gets 10°.",
+   "A full turn is 360°. There are 36 children. Each child gets the same angle.",
+   "Find the angle for 1 child: 360 ÷ 36 = 10. That is 10°.",
    "Apple is done: 100°. Banana: 5 × 10 = 50°.",
    "Grapes: 3 × 10 = 30°. Orange: 18 × 10 = 180°.",
    "Check: 100 + 50 + 30 + 180 = 360.",
@@ -74,11 +74,11 @@
   "goal": "We find: how to draw the 4 sectors.",
   "steps": [
    "Check: 100 + 50 + 30 + 180 = 360, a full turn.",
-   "Put the protractor center on the dot, 0 on the line.",
-   "Mark 100°. Draw a line from the center: apple.",
-   "From the new line, measure 50° for banana.",
-   "From the next line, measure 30° for grapes. The part left is orange.",
-   "So draw apple 100°, banana 50°, grapes 30°, orange 180°, and label them."
+   "Put the center of the protractor on the dot. Put 0 on the line.",
+   "Mark 100°. Draw a line from the center. This is the apple sector.",
+   "Turn the protractor to the new line. Measure 50° for banana.",
+   "Turn it again. Measure 30° for grapes. The part left is orange.",
+   "So draw and label each sector: apple 100°, banana 50°, grapes 30°, orange 180°."
   ],
   "why": "Each sector starts where the last one ends, so the 4 angles fill the 360° circle.",
   "say": [
@@ -92,12 +92,12 @@
   "goal": "We find: 1/4 of 40.",
   "steps": [
    "The colored part is 1 of 4 equal parts.",
-   "Share 40 into 4 equal parts: 40 ÷ 4 = 10.",
-   "So 1/4 of 40 = 10."
+   "Share 40 into 4 equal parts: 40 ÷ 4.",
+   "So 40 ÷ 4 = 10. 1/4 of 40 = 10."
   ],
   "why": "4 equal parts of 10 make 40.",
   "say": [
-   "1 part of 4.",
+   "It is 1 of 4 parts.",
    "40 ÷ 4 = 10.",
    "1/4 of 40 is 10."
   ],
@@ -106,12 +106,12 @@
  "wedo-0": {
   "goal": "We find: the parts and angle for each sport.",
   "steps": [
-   "The circle has 8 equal parts. 1 part is 1/8.",
-   "1/2 = 4/8 and 1/4 = 2/8.",
-   "1 part is 360° ÷ 8 = 45°.",
-   "Running: 4 × 45 = 180°. Swimming: 1 part, 45°.",
-   "Cycling: 2 × 45 = 90°. Rowing: 1 part, 45°.",
-   "So running 180°, swimming 45°, cycling 90°, rowing 45°."
+   "The circle has 8 equal parts. Each part is 1/8.",
+   "Write each fraction in eighths: 1/2 = 4/8 and 1/4 = 2/8.",
+   "Start at the line to the top. Color 4 parts running, 1 swimming, 2 cycling and 1 rowing.",
+   "1 part is 360 ÷ 8. That is 45°.",
+   "Running: 4 × 45 = 180°. Cycling: 2 × 45 = 90°. Swimming and rowing: 1 part each, 45°.",
+   "So running is 180°, swimming is 45°, cycling is 90° and rowing is 45°."
   ],
   "why": "The 8 equal parts share the full turn of 360°, so each part is 45°.",
   "say": [
@@ -124,11 +124,12 @@
  "youdo-2": {
   "goal": "We find: how many parts to color for each fruit.",
   "steps": [
-   "The circle has 8 equal parts. 1 part is 1/8.",
+   "The circle has 8 equal parts. Each part is 1/8.",
    "Apple 1/4 = 2/8: 2 parts. Banana 1/8: 1 part.",
    "Orange 3/8: 3 parts. Pear 1/4 = 2/8: 2 parts.",
    "Check: 2 + 1 + 3 + 2 = 8.",
-   "So color apple 2 parts, banana 1, orange 3, pear 2, and write the key."
+   "Start at the line to the top. Color one fruit at a time.",
+   "So color apple 2 parts, banana 1, orange 3 and pear 2. Write the key."
   ],
   "why": "1/4 is the same as 2/8, so a fourth of the circle is 2 of the 8 parts.",
   "say": [
@@ -141,12 +142,12 @@
  "youdo-3": {
   "goal": "We find: the degrees for each sport.",
   "steps": [
-   "A full turn is 360°. 36 children share it.",
-   "360 ÷ 36 = 10. Each child gets 10°.",
+   "A full turn is 360°. There are 36 children. Each child gets the same angle.",
+   "Find the angle for 1 child: 360 ÷ 36 = 10. That is 10°.",
    "Football is done: 120°. Swimming: 9 × 10 = 90°.",
    "Running: 8 × 10 = 80°. Basketball: 7 × 10 = 70°.",
    "Check: 120 + 90 + 80 + 70 = 360.",
-   "So swimming 90°, running 80°, basketball 70°."
+   "So swimming is 90°, running is 80° and basketball is 70°."
   ],
   "why": "36 children share the full turn, so each child gets 360° ÷ 36 = 10°.",
   "say": [
@@ -161,11 +162,11 @@
   "goal": "We find: how to draw the 4 sectors.",
   "steps": [
    "Check: 120 + 90 + 80 + 70 = 360, a full turn.",
-   "Put the protractor center on the dot, 0 on the line.",
-   "Mark 120°. Draw a line from the center: football.",
-   "From the new line, measure 90° for swimming.",
-   "From the next line, measure 80° for running. The part left is basketball.",
-   "So draw football 120°, swimming 90°, running 80°, basketball 70°, and label them."
+   "Put the center of the protractor on the dot. Put 0 on the line.",
+   "Mark 120°. Draw a line from the center. This is the football sector.",
+   "Turn the protractor to the new line. Measure 90° for swimming.",
+   "Turn it again. Measure 80° for running. The part left is basketball.",
+   "So draw and label each sector: football 120°, swimming 90°, running 80°, basketball 70°."
   ],
   "why": "Each sector starts where the last one ends, so the 4 angles fill the 360° circle.",
   "say": [

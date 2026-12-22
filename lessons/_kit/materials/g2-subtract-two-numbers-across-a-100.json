@@ -18,24 +18,19 @@
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 451 with place value counters (only 451).",
+   "example": "Exchange 1 hundred counter for 10 ten counters.",
    "sources": [
-    "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "... 7 more"
+    "You Do (slide 20)",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -48,30 +43,34 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 537 with counters.",
+   "example": "Exchange 1 hundred counter for 10 ten counters.",
    "sources": [
-    "Check 6",
-    "We Do (slide 12)",
-    "You Do (slide 17)",
-    "3 · ★★★",
-    "You Do (slide 22)",
-    "You Do (slide 23)"
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 20)"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "amount": "8 flats per student (88 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 8,
+   "class_total": 88,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 2 cube towers: Hamad 528 (5 flats, 2 rods, 8 cubes) and Ali shorter.",
+   "example": "Build 834: 8 flats, 3 rods and 4 cubes.",
    "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 25)"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 9 more"
    ]
   },
   {
@@ -89,24 +88,35 @@
     "Warm-up 1",
     "Warm-up 2",
     "Check 5",
-    "We Do (slide 14)",
-    "You Do (slide 25)"
+    "Check 6",
+    "Check 7",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
+    "... 15 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 2 cube towers: Hamad 528 (5 flats, 2 rods, 8 cubes) and Ali shorter.",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 25)"
+    "You Do (slide 15)",
+    "... 12 more"
    ]
   },
   {

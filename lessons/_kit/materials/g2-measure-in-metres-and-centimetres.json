@@ -4,6 +4,8 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "straws",
+  "paper_to_fold",
   "ruler",
   "meter_stick",
   "counters",
@@ -15,6 +17,44 @@
   "objects"
  ],
  "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Lay a paper strip on a cm ruler from 4 to 13. It is the straw.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay a paper strip on it like the pencil on the slide.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "... 3 more"
+   ]
+  },
   {
    "id": "ruler",
    "item": "Ruler (cm)",
@@ -28,14 +68,14 @@
    "example": "Hold a 15 cm ruler by a bookcase.",
    "sources": [
     "Check 5",
-    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 14 more"
+    "We Do (slide 14)",
+    "... 12 more"
    ]
   },
   {
@@ -48,7 +88,7 @@
    "type": "real",
    "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "lesson",
-   "example": "Hold up a meter stick and a 1 cm cube.",
+   "example": "Hold up a meter stick.",
    "sources": [
     "Check 6",
     "Check 7",
@@ -86,7 +126,7 @@
    "type": "real",
    "print_instead": "cube nets or 1 cm squares",
    "used_in": "warm-up or check only",
-   "example": "Hold up a meter stick and a 1 cm cube.",
+   "example": "Hold up a 1 cm cube.",
    "sources": [
     "Check 6"
    ]
@@ -94,16 +134,17 @@
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 54 with 5 rods and 4 cubes.",
+   "example": "Lay base 10 rods along it, end to end.",
    "sources": [
-    "Warm-up 4"
+    "Warm-up 4",
+    "Check 7"
    ]
   },
   {
@@ -116,7 +157,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Exchange 1 rod for 10 cubes. Take away 2 rods and 7 cubes.",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Warm-up 4"
    ]

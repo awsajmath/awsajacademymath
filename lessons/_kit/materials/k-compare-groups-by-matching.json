@@ -61,14 +61,14 @@
   {
    "id": "objects",
    "item": "Small toys or objects to count and sort",
-   "amount": "5 objects per student (55 for the class with the teacher set)",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "card counters",
    "used_in": "lesson",
-   "example": "2 bears left over: not enough.",
+   "example": "Put out 3 cubes for the bears and 3 counters for the cookies.",
    "sources": [
     "You Do (slide 15)",
     "1 · ★",

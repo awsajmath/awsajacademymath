@@ -10,6 +10,7 @@
   "base10_rods",
   "base10_units",
   "cubes",
+  "ten_frames",
   "straws",
   "pv_chart",
   "coins_notes"
@@ -18,15 +19,19 @@
   {
    "id": "pv_counters",
    "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Base 10, place value counters and a place value chart on the tables.",
+   "example": "Exchange 10 ten counters for 1 hundred counter.",
    "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 16)",
+    "2 · ★",
     "Support line (Student sheet note)"
    ]
   },
@@ -40,34 +45,38 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 371 and 263 with counters.",
+   "example": "Exchange 10 ten counters for 1 hundred counter.",
    "sources": [
+    "Warm-up 2",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 18)",
-    "4 · ★★★",
-    "You Do (slide 27)",
-    "You Do (slide 28)"
+    "You Do (slide 16)",
+    "2 · ★",
+    "You Do (slide 27)"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 4,
+   "class_total": 44,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 257 and 161. 11 tens: exchange for 1 flat.",
+   "example": "Put it with 4 flats and 2 flats. Count the flats.",
    "sources": [
-    "Check 6",
     "I Do (slide 8)",
     "We Do (slide 14)",
-    "You Do (slide 26)"
+    "You Do (slide 15)",
+    "You Do (slide 17)",
+    "You Do (slide 18)",
+    "1 · ★",
+    "3 · ★★",
+    "4 · ★★★",
+    "... 3 more"
    ]
   },
   {
@@ -85,39 +94,67 @@
     "Warm-up 1",
     "Check 5",
     "Check 6",
-    "I Do (slide 8)"
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 16 more"
    ]
   },
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 345 and 258 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 9 rods and 4 rods.",
+   "example": "Count the cubes.",
    "sources": [
-    "Warm-up 1",
-    "Check 5",
-    "I Do (slide 8)"
+    "We Do (slide 11)",
+    "You Do (slide 23)"
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 6 towers of 5 cubes.",
+   "used_in": "lesson",
+   "example": "Put 6 counters in a ten frame.",
    "sources": [
-    "Warm-up 2"
+    "We Do (slide 13)",
+    "You Do (slide 27)"
    ]
   },
   {

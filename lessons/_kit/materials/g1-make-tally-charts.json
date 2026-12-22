@@ -64,7 +64,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use shape tiles: 4 circles and 3 squares mixed up.",
+   "example": "Use shape tiles to copy the circles and squares on the slide.",
    "sources": [
     "Check 7",
     "I Do (slide 10)",
@@ -77,14 +77,14 @@
   {
    "id": "tiles",
    "item": "Square tiles",
-   "amount": "6 tiles per student (66 for the class with the teacher set)",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
+   "per_amount": 12,
+   "class_total": 132,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 1 tile at a time and draw 1 mark for it.",
+   "example": "Sort the tiles into piles, one pile for each shape.",
    "sources": [
     "I Do (slide 10)",
     "We Do (slide 13)",

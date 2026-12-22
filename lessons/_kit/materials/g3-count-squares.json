@@ -4,15 +4,34 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "paper_to_fold",
   "tiles",
   "grid_paper",
   "stickers",
   "counters",
-  "cubes",
-  "paper_to_fold",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "coins_notes"
  ],
  "materials": [
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut 1 paper square corner to corner: 2 halves.",
+   "sources": [
+    "Warm-up 2",
+    "Check 7",
+    "I Do (slide 10)"
+   ]
+  },
   {
    "id": "tiles",
    "item": "Square tiles",
@@ -23,7 +42,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 2 rows of 6 square tiles.",
+   "example": "Cover shape A with 6 small tiles.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -76,40 +95,55 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 6 rows of 3 counters.",
+   "example": "Make 3 rows of 5 counters.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 1",
+    "Warm-up 3"
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 456: 4 flats, 5 rods and 6 cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
    "per_amount": 5,
    "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 3 towers of 5 cubes.",
+   "example": "Build 456: 4 flats, 5 rods and 6 cubes.",
    "sources": [
-    "Warm-up 3"
+    "Warm-up 4"
    ]
   },
   {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Cut a paper circle in half.",
+   "example": "Build 456: 4 flats, 5 rods and 6 cubes.",
    "sources": [
-    "Warm-up 2",
-    "Check 7"
+    "Warm-up 4"
    ]
   },
   {
@@ -122,7 +156,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Try to cover a rectangle with coins, then with square tiles.",
+   "example": "Try to cover a rectangle with coins.",
    "sources": [
     "Check 6",
     "Support line (Student sheet note)"

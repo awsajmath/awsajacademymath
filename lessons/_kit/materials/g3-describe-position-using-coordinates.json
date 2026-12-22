@@ -6,6 +6,8 @@
  "manipulatives": [
   "counters",
   "ruler",
+  "base10_rods",
+  "base10_units",
   "straws",
   "number_line"
  ],
@@ -23,14 +25,14 @@
    "example": "Make 9 groups of 3 counters.",
    "sources": [
     "Warm-up 1",
+    "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 14)",
-    "You Do (slide 16)",
-    "2 · ★★",
-    "You Do (slide 20)",
-    "You Do (slide 22)",
-    "... 2 more"
+    "We Do (slide 13)",
+    "... 14 more"
    ]
   },
   {
@@ -48,6 +50,36 @@
     "Warm-up 4",
     "I Do (slide 9)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 62: 6 rods and 2 cubes.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {
@@ -75,7 +107,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Walk a floor number line from 0.",
+   "example": "Put a counter on 0 on your desk number line, 0 to 8.",
    "sources": [
     "Check 7"
    ]

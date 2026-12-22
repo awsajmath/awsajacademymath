@@ -49,13 +49,12 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 14)",
-    "... 7 more"
+    "1 · ★",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -130,7 +129,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 5 cubes and 2 cubes on a balance (1 cube = 1 kg).",
+   "example": "Put 5 cubes for 5 kg on one side of a balance.",
    "sources": [
     "Check 6"
    ]
@@ -175,7 +174,7 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "warm-up or check only",
-   "example": "Put 5 cubes and 2 cubes on a balance (1 cube = 1 kg).",
+   "example": "Put 5 cubes for 5 kg on one side of a balance.",
    "sources": [
     "Check 6"
    ]

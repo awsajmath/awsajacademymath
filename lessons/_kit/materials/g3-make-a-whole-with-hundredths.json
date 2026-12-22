@@ -4,15 +4,67 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "bead_string",
   "hundred_chart",
   "coins_notes",
+  "ruler",
   "string",
   "counters",
-  "paper_to_fold",
   "clock"
  ],
  "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 45 and 38 with rods and cubes.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 10)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 45 and 38 with rods and cubes.",
+   "sources": [
+    "Warm-up 1",
+    "We Do (slide 10)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 1 cube for each extra red bead.",
+   "sources": [
+    "You Do (slide 22)"
+   ]
+  },
   {
    "id": "bead_string",
    "item": "Bead string or rekenrek",
@@ -23,9 +75,8 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Use a 100-bead string. Push 52 beads left.",
+   "example": "Put 1 cube for each extra red bead.",
    "sources": [
-    "We Do (slide 10)",
     "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
@@ -40,7 +91,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Check: do the 2 parts fill all 100 squares?",
+   "example": "Shade 60 on a hundred square.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -50,7 +101,7 @@
     "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "... 7 more"
+    "... 9 more"
    ]
   },
   {
@@ -71,6 +122,22 @@
    ]
   },
   {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Measure what is left with a ruler.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 20)"
+   ]
+  },
+  {
    "id": "string",
    "item": "String or ribbon",
    "amount": "1 piece per student (11 for the class with the teacher set)",
@@ -80,7 +147,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut 1 m of string (100 cm). Cut off 36 cm and 22 cm.",
+   "example": "Cut 1 m of string: 100 cm.",
    "sources": [
     "We Do (slide 13)",
     "You Do (slide 20)"
@@ -99,21 +166,6 @@
    "example": "Share 15 counters into 3 rows, one at a time.",
    "sources": [
     "Warm-up 4"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fold a strip into 10 tenths. Shade 7.",
-   "sources": [
-    "Check 6"
    ]
   },
   {

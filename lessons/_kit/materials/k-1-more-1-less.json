@@ -8,22 +8,20 @@
   "cubes",
   "ten_frames",
   "number_track",
-  "digit_cards",
-  "shapes_2d",
-  "objects"
+  "word_cards"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Add 1 more counter.",
+   "example": "Put 6 counters in a line. They are the cars.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
@@ -39,14 +37,14 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "30 cubes per student (330 for the class with the teacher set)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Show 29 cubes as 2 sticks and 9 cubes; add 1 cube: 10 cubes make a new stick, 3 tens.",
+   "example": "Build 34 with ten sticks and cubes.",
    "sources": [
     "Warm-up 3",
     "Check 6",
@@ -100,8 +98,8 @@
    ]
   },
   {
-   "id": "digit_cards",
-   "item": "Digit or number cards",
+   "id": "word_cards",
+   "item": "Word or picture cards",
    "amount": "1 set per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
@@ -109,39 +107,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay number cards 27, 28, 29 in a line.",
-   "sources": [
-    "Check 7"
-   ]
-  },
-  {
-   "id": "shapes_2d",
-   "item": "2D shapes (pattern blocks, shape cut-outs)",
-   "amount": "6 shapes per student (66 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Lay out real shapes: triangle, circle, triangle, circle.",
+   "example": "Lay out shape cards: triangle, circle, triangle, circle.",
    "sources": [
     "Warm-up 2"
-   ]
-  },
-  {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "warm-up or check only",
-   "example": "Put 6 toy cars or counters in a line.",
-   "sources": [
-    "Warm-up 1"
    ]
   }
  ],

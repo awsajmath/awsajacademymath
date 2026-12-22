@@ -36,7 +36,7 @@
     "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 17)",
-    "... 7 more"
+    "... 8 more"
    ]
   },
   {
@@ -89,12 +89,12 @@
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "... 15 more"
+    "We Do (slide 14)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "... 5 more"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Jump a counter along a number track in 2s.",
+   "example": "Jump a counter along a number track in 2s from 4.",
    "sources": [
     "Check 7"
    ]

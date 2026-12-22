@@ -5,7 +5,9 @@
  "class_size": 10,
  "manipulatives": [
   "cubes",
+  "paper_to_fold",
   "ruler",
+  "balance",
   "grid_paper",
   "counters",
   "base10_rods",
@@ -35,7 +37,22 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 14 more"
+    "... 13 more"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut 2 paper strips as tall as 5 on the scale: one thin, one wide.",
+   "sources": [
+    "We Do (slide 14)"
    ]
   },
   {
@@ -54,6 +71,21 @@
    ]
   },
   {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "lesson",
+   "example": "Cut 2 paper strips as tall as 5 on the scale: one thin, one wide.",
+   "sources": [
+    "We Do (slide 14)"
+   ]
+  },
+  {
    "id": "grid_paper",
    "item": "Grid or dot paper",
    "amount": "1 sheet per student (11 for the class with the teacher set)",
@@ -65,15 +97,13 @@
    "used_in": "lesson",
    "example": "Stand the towers side by side on the graph paper.",
    "sources": [
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
     "You Do (slide 17)",
     "You Do (slide 18)",
-    "1 · ★",
-    "... 5 more"
+    "3 · ★★",
+    "4 · ★★★",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -126,14 +156,14 @@
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Put a straw or stick for each mark.",
+   "example": "Put a band around the first 5 straws.",
    "sources": [
     "Check 6"
    ]

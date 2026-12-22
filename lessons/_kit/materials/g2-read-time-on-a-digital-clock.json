@@ -4,29 +4,15 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "number_line",
   "clock",
   "objects",
   "counters",
   "base10_rods",
-  "base10_units"
+  "base10_units",
+  "cubes",
+  "number_line"
  ],
  "materials": [
-  {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Teaching clocks, a digital clock or frame card, a number line from 0 to 60.",
-   "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
   {
    "id": "clock",
    "item": "Geared or paper clock",
@@ -70,7 +56,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 15 more"
+    "... 16 more"
    ]
   },
   {
@@ -99,7 +85,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 60 cubes in 6 rods. Take away 5 cubes.",
+   "example": "Build 60 with 6 rods.",
    "sources": [
     "Warm-up 4",
     "Check 7"
@@ -108,17 +94,48 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "30 units per student (330 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 60 cubes in 6 rods. Take away 5 cubes.",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Warm-up 4",
     "Check 7"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take away 5 cubes.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 45 on a desk number line.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
    ]
   }
  ],
