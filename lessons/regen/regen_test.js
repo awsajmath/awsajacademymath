@@ -493,8 +493,8 @@ for (const type of Object.keys(R.TYPES)) {
         // the same seed remakes the same problem and key
         if (seed <= 5) ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(s), what + ': same code, same problem');
         // easier < same < harder
-        // (a type with def.ownTier can sit on the lowest or the highest level: "Draw an arrow at 550,000" is the top for G4)
-        const own = R.TYPES[type].ownTier;
+        // (a type with def.ownTier or def.namedTier can sit on the lowest or the highest level: "Draw an arrow at 550,000" is the top for G4)
+        const own = R.TYPES[type].ownTier || R.TYPES[type].namedTier;
         if (!(own && e.tier === s.tier)) ok(lt(se.score, ss.score), what + ': easier is easier than same');
         if (!(own && h.tier === s.tier)) ok(lt(ss.score, sh.score), what + ': harder is harder than same');
       }
@@ -522,7 +522,7 @@ for (const type of Object.keys(R.TYPES)) {
       if (params.grades && params.grades.split(' ').indexOf(grade) < 0) continue;
       const P = Object.assign({ grade }, params), what = 'canEasier ' + type + ' ' + grade + ' ' + JSON.stringify(params); delete P.grades;
       const n = R.tiers(type, P).length;
-      if (!(R.TYPES[type].ownTier && P.tier == null)) ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
+      if (!((R.TYPES[type].ownTier || R.TYPES[type].namedTier) && P.tier == null)) ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
       ok(R.canEasier(type, Object.assign({}, P, { tier: 0 })) === false, what + ': the lowest tier hides Easier');
       for (const tier of [0, 1, n - 1]) {
         const Q = Object.assign({}, P, { tier }), s = R.generate(type, Q, 'same', tier + 3), e = R.generate(type, Q, 'easier', tier + 3);

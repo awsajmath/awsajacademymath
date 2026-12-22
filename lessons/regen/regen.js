@@ -1159,8 +1159,8 @@
   function tiersFor(type, P) { return T[type].tiers(P); }
   function sameTier(type, P, list) {
     if (P.tier != null) return Math.max(0, Math.min(list.length - 1, P.tier));
-    // def.ownTier: the lesson names its level (nl_draw lv: "Draw an arrow at 550,000"), also when it is the lowest or the highest
-    var ot = T[type].ownTier ? T[type].ownTier(P, list) : -1;
+    // def.namedTier: the lesson names its level (nl_draw lv: "Draw an arrow at 550,000"), also when it is the lowest or the highest
+    var ot = T[type].namedTier ? T[type].namedTier(P, list) : -1;
     if (ot >= 0) return ot;
     var d = T[type].defaultTier ? T[type].defaultTier(P, list) : (T[type].defaults[P.grade] != null ? T[type].defaults[P.grade] : 1);
     if (d && typeof d === 'object') {

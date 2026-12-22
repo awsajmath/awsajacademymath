@@ -122,7 +122,7 @@
   Regen.register('nl_draw', {
     label: 'Draw arrows on a number line', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'], defaults: {},
     tiers: function (P) { return drawTiers(P); },
-    ownTier: function (P, list) { return list.map(function (t) { return t.id; }).indexOf(P.lv); },
+    namedTier: function (P, list) { return list.map(function (t) { return t.id; }).indexOf(P.lv); },
     defaultTier: function (P, list) {
       for (var i = 0; i < list.length; i++) if (list[i].id === P.lv) return i;
       return Math.floor(list.length / 2);

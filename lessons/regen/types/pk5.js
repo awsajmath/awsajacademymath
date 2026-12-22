@@ -484,7 +484,7 @@
   Regen.register('pk_turn', {
     label: 'Turns: which way does the arrow face?', grades: ['G2'], defaults: {},
     tiers: function () { return TU_TIERS.map(function (t) { return Object.assign({}, t); }); },
-    ownTier: function (P, list) { return P.q == null ? -1 : list.findIndex(function (t) { return t.q === P.q && t.dir === (P.dir || 1); }); },
+    namedTier: function (P, list) { return P.q == null ? -1 : list.findIndex(function (t) { return t.q === P.q && t.dir === (P.dir || 1); }); },
     defaultTier: function () { return 1; },
     pick: function (r, t) { return { from: ri(r, 0, 3), q: t.q, dir: t.dir }; },
     build: function (v) {
