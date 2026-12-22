@@ -134,7 +134,65 @@ def wording(t, text, answer="", pic=(), P=None):
                 Q.update(order="xk", kind="mixed")
             else:
                 Q.update(order="kx", kind="mixed")
+    Q.update(decimal_level(t, text, Q))
     return Q
+
+
+# ---------------------------------------------------------------- the 22 Dec audit: decimal levels the size key gets wrong
+# "Write 3 tenths as a decimal." has only the number 3, so its size key fitted 16/25; "How many tenths make 1 whole?" fitted
+# the hundredths; 0.3 × 4 fitted 0.2 × 0.2; 135.40 and 135.4 fitted 0.1 and 0.9. Read the level from the words instead.
+_UNIT_DEN = {"tenth": 10, "hundredth": 100, "thousandth": 1000}
+
+
+def decimal_level(t, text, Q):
+    def dp(x):
+        return len(x.split(".")[1]) if "." in x else 0
+    if t == "fractions_dec_convert" and Q.get("form") != "choices" and "fraction" not in text:
+        m = re.search(r"\b(\d+) (tenth|hundredth|thousandth)s?\b(?! and)", text)
+        two = re.search(r"\b(\d) tenths? and (\d) hundredths?\b", text)
+        if two or m:  # the words stay words: "Write 7 hundredths as a decimal."
+            n, d = (int(two.group(1) + two.group(2)), 100) if two else (int(m.group(1)), _UNIT_DEN[m.group(2)])
+            return dict(form="words", tier=0 if d == 10 else 3 if d == 1000 else 2 if n < 10 else 1, key=None)
+        f = re.search(r"\| (\d) (2|4|5|8) =", text)
+        if f:
+            return dict(tier=5 if f.group(2) == "8" else 3, key=None)
+    if t == "fractions_dec_muldiv":
+        m = re.search(r"(?<![\d.])(\d+(?:\.\d+)?) × (\d+(?:\.\d+)?)(?![\d.])", text)
+        if m and (dp(m.group(1)) or dp(m.group(2))):
+            a, b = m.groups()
+            if dp(a) and dp(b):
+                return dict(tier=4 if float(a) < 1 and float(b) < 1 else 5, key=None)
+            a, b = (a, b) if dp(a) else (b, a)
+            if len(b) == 1:
+                return dict(tier=3 if dp(a) == 2 else 2 if float(a) > 1 else 1 if int(a[-1]) * int(b) >= 10 else 0, key=None)
+    if t == "fractions_dec_compare":
+        nums = re.findall(r"(?<![\d.])\d+\.\d+(?![\d.])", text)
+        if len(nums) in (2, 4):
+            lv = []
+            for x, y in zip(nums[::2], nums[1::2]):
+                (wx, fx), (wy, fy) = x.split("."), y.split(".")
+                diff = len(fx) != len(fy)
+                pos = 0 if wx != wy else next((i + 1 for i, (p, q) in enumerate(zip(fx.ljust(3, "0"), fy.ljust(3, "0"))) if p != q), 9)
+                lv.append(0 if pos == 0 else (3 if pos == 1 else 4) if diff else (1 if pos == 1 else 2))
+            return dict(tier=max(lv), key=None)
+    if t == "fractions_dec_units" and re.search(r"\bHow many tenths make 1 (?:one|whole)\b|\bHow many ones do 10 tenths make\b|\| 1 one = tenths|\| 10 tenths = one", text):
+        return dict(tier=0, key=None)
+    if t == "fractions_dec_round":
+        m = re.search(r"\bHow many decimal places does (\d+\.\d+) have\?", text)
+        if m:
+            return dict(ask="dps", tier=1, key=None)
+        m = re.match(r"^Round [\d,]+\.(\d+) to the nearest tenth\.", text)
+        if m and len(m.group(1)) == 3:  # 3,086.157 to the nearest tenth: never the hundredths level
+            return dict(tier=4, key=None)
+    if t == "check_decimal":
+        m = re.search(r"\d ([+−×÷]) \d", text)
+        if m:
+            k = {"op": m.group(1)}
+            f = re.search(r"(\d+(?:\.\d+)?) [×÷] (10|100|1,000) = ", text)
+            if f:
+                k.update(tier=len(f.group(2).replace(",", "")) - 2, key=None)
+            return k
+    return {}
 
 
 # ---------------------------------------------------------------- round 5 (18 Dec): fractions_claim (Tiny says ...)
