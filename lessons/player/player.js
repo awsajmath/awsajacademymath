@@ -2183,10 +2183,10 @@
     }, 60, 40, c);
   }
   const TOOLS = {
-    hundred: ['🔢 100 square', cfg => {
+    hundred: ['🔢 1 to 100 chart', cfg => {
       if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
-      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '1 to 100 chart';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
         const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
         let pick = COLS[0], down = false, mode = null;
