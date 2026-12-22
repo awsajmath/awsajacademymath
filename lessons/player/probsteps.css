@@ -208,6 +208,10 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-scroll{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;column-gap:1.2em}
 .ps-layer.ps-new:not(.ps-all) .ps-q,.ps-layer.ps-new:not(.ps-all) .ps-cardpic{grid-column:1 / -1}
 .ps-layer.ps-new:not(.ps-all) .ps-parts{grid-column:1;grid-row:2 / span 2;align-self:center}
+/* the card's own picture sits under the model, in the picture's column: never behind the step card */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic{grid-column:1;grid-row:3;min-width:0;overflow:hidden}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic .ps-qpic{max-width:100%}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-cardpic ~ .ps-parts{grid-row:2}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav{grid-column:2;grid-row:2;align-self:center;display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"big big big" "back . next";row-gap:.8em;margin:0}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-back{grid-area:back}
 .ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{grid-area:next}

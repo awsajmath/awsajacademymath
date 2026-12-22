@@ -1925,9 +1925,12 @@
   }
   // L5 Q2/Q3 (Ana, 13 Dec): a Write it run that skip counts ("Count in 5s, 6 times", "Count up in 4s to 24") draws the
   // jumps on a number line, not equal groups; SKIP is the size it counts in, set while that run's model is built
-  let SKIPN = 0;
+  let SKIPN = 0, SHARES = false;   // SHARES: the written steps deal or share, so the parts are the people or plates, not groups of that size
   function skipOf(src) { if (!src || src.from !== 'write') return 0; if (src.pic || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '')))) return 0;   // an array, a bar or sharing keeps its own picture
     for (const x of src.steps || []) { const m = /\bcount (?:up )?in (\d+)s\b/i.exec(String(x.text || '')); if (m) return +m[1]; } return 0; }
+  // "10 × 3 =" with nothing else to look at (no picture, or a picture of the sum itself), and steps that count in jumps
+  function bareFact(it, src) { if (!/^\s*\d+\s*×\s*\d+\s*=?\s*□?\s*$/.test(String(src.prompt || '')) || !skipOf(src) || !/\bjumps?\b|\bcount in \d+s, \d+ times/i.test(src.steps.map(x => x.text).join(' '))) return false;
+    const t = String(cardPicHTML(it) || ''); return !t || (!/<(circle|image|img|ellipse)\b/.test(t) && /^[\d\s×=□?]*$/.test(t.replace(/<[^>]*>/g, ' '))); }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
     const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
@@ -1937,7 +1940,7 @@
       if (col && a >= 10 && b >= 10) return { vis: 'column', a, op, b, r, blank: e.blank };
       return hopsPart(e);
     }
-    if (op === '*' && int && SKIPN && (SKIPN === b || SKIPN === a) && r <= 144 && ![10, 100, 1000].includes(a) && ![10, 100, 1000].includes(b)) { const sz = SKIPN, n = r / sz;
+    if (op === '*' && int && SKIPN && (SKIPN === b || SKIPN === a) && r <= 144 && (SKIPN === 10 || ![10, 100, 1000].includes(a) && ![10, 100, 1000].includes(b))) { const sz = SKIPN, n = r / sz;
       if (Number.isInteger(n) && n >= 1 && n <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: n }, (_, i) => ({ from: i * sz, to: (i + 1) * sz, size: sz })), ans: r, op: '+', skip: true, groups: true, wskip: true, a: n, b: sz }; }
     if (op === '/' && int && SKIPN === b && r >= 1 && r <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: r }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, wskip: true, a, b, div: true };
     if (op === '*' && int) {
@@ -1947,6 +1950,7 @@
       return { vis: 'column', a, op, b, r };
     }
     if (op === '/' && int) {
+      if (SHARES && a <= 60 && b <= 12) return { vis: 'groups', g: b, each: r, r, op, total: a, blank: e.blank };
       if (a <= 60 && b <= 12) return { vis: 'groups', g: r, each: b, r, op, total: a, blank: e.blank };
       if (r <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: r }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, a, b, div: true };
     }
@@ -3471,7 +3475,12 @@
     // a number pattern, "10 o'clock" a clock, "count" numbered the shaded squares, "look across from the top" ringed the title)
     const own = src.from === 'write' && !src.example ? ownPicOf(it, src) : null;
     if (own && own.all) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
-    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; }
+    // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
+    if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
+    SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
+    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
+    // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
+    if (src.from === 'write' && !src.example && modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
     if (own && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
     if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
