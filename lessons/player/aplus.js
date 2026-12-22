@@ -57,7 +57,7 @@
   // a tool's line icon (the catalogue has emoji; the bar keeps to the one icon set): by its key and name
   const toolIc = (k, nm) => { const t = (k + ' ' + (nm || '')).toLowerCase();
     return /times|mult/.test(t) ? 'grid' : /flat|rod|bundle|base.?ten|hundreds, tens/.test(t) ? 'base' : /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
-      : /line|jump/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
+      : /line|jump|rounding/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
       : /grid|square|array|frame|place|base|dien|block|chart|table|area/.test(t) ? 'grid' : 'tools'; };
   A.ic = ic;
   const LS = {
@@ -67,7 +67,7 @@
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, DUR = RM ? 0 : 220;
   // HDR and BAR: the top and bottom bars' heights; the Coach layout (coach.js) changes them with A.frame()
   let HDR = 64, BAR = 92, PENW = 48; const RAIL = 76, CAMW = 80, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
-  const PINNED = ['guide', 'support', 'contents'];
+  const PINNED = ['guide', 'support', 'contents', 'tools'];
   const SLIDE_W = 1600, SLIDE_H = 900;
 
   /* ------------------------------------------------------------------ theme (before the rest: no flash) */
@@ -577,6 +577,7 @@
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
       if (id === 'support') return { icon: '🤝', name: 'Support', full: 'Support (ELL access, Tier 2-3 access, No writing access, Concrete/visual, If stuck), always open' };
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
+      if (id === 'tools') return { icon: '🧰', name: 'Tools', full: 'Tools (the open tools, and the best tools for this problem)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
       const lab = t ? t[0] : full, m = lab.match(/^([^\sA-Za-z0-9(]+)\s*(.*)$/);
@@ -591,15 +592,16 @@
       if (!p && make) {
         p = h('div', 'appane'); p.dataset.id = id; p.setAttribute('role', 'tabpanel');
         if (isTool(id)) p.innerHTML = '<div class="appane-tool ap-host"></div>';
-        else if (id !== 'guide') { p.innerHTML = `<div class="apdoc" id="${id === 'support' ? 'apSupport' : 'apContents'}"><div class="doc"></div></div>`; }
+        else if (id !== 'guide') { p.innerHTML = `<div class="apdoc" id="${id === 'support' ? 'apSupport' : id === 'tools' ? 'apToolsHome' : 'apContents'}"><div class="doc"></div></div>`; }
         deckBody.insertBefore(p, $('#apOut'));
       }
       return p;
     }
+    const addEl = h('button', 'ap-add', `${ic('plus')}<span>Add</span>`); addEl.type = 'button'; addEl.title = 'Open another tool'; addEl.setAttribute('aria-label', 'Open another tool');
     const tabEl = id => $$('.ap-tab', tabsEl).find(e => e.dataset.id === id && !e.classList.contains('closing'));
     function makeTab(id) {
       const m = meta(id), pin = PINNED.includes(id);
-      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">${ic('out')}</span>` +
+      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : id === 'tools' ? 'tools' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">${ic('out')}</span>` +
         (isTool(id) ? `<button class="tpl" data-pl="1" type="button">${ic('big')}</button>` : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">${ic('x')}</button>`));
       el.dataset.id = id; el.setAttribute('role', 'tab'); el.tabIndex = 0;
       return el;
@@ -643,6 +645,14 @@
         if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
           pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
       });
+      // Guide | Support | Tools (Tim, 22 Dec): the open tools sit on a second row, shown while Tools is chosen
+      const nTools = S.tabs.filter(t => isTool(t.id)).length, tt = tabEl('tools'), inTools = S.active === 'tools' || isTool(S.active);
+      scrollEl.appendChild(addEl);
+      deck.classList.toggle('tb-row', inTools && nTools > 0); deck.classList.toggle('tb-one', nTools === 1);
+      if (tt) { let b = $('.tbadge', tt); if (!b) { b = h('span', 'tbadge'); b.setAttribute('aria-hidden', 'true'); tt.appendChild(b); }
+        b.textContent = nTools || ''; b.hidden = !nTools; tt.classList.toggle('here', inTools);
+        tt.setAttribute('aria-selected', inTools ? 'true' : 'false'); tt.setAttribute('aria-label', 'Tools' + (nTools ? `: ${nTools} open` : '')); }
+      addEl.classList.toggle('on', S.active === 'tools');
       const act = tab(S.active), actOut = act && tabOut(act.id);
       $$('.appane', deckBody).forEach(p => { const a = p.dataset.id === S.active && !actOut, b = !!S.two && p.dataset.id === S.two;
         p.classList.toggle('on', a || b); p.classList.toggle('p1', a && !!S.two); p.classList.toggle('p2', b); });
@@ -673,11 +683,17 @@
       if (folded() && o.expand !== false) { unfold(); schedule(); }
       else schedule();                         // a wide tool's tab widens the deck; another tab gives the width back (tools-frame)
       render(); save();
-      if (id === 'support') renderSupport(); if (id === 'contents') renderContents();
+      if (id === 'support') renderSupport(); if (id === 'contents') renderContents(); if (id === 'tools') renderToolsHome();
       if (isTool(id)) setTimeout(fitHosted, 30);
       setTimeout(() => { const el = tabEl(id); if (el && el.parentNode === scrollEl) el.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' }); }, 30);
     }
     function tapTab(id) {
+      // Tools: back to the tool used last; with none in the panel, the page of tools to pick from
+      if (id === 'tools') {
+        if (isTool(S.active) && !folded()) { activate('tools'); return; }     // tapped again: pick another tool
+        const last = S.tabs.filter(t => isTool(t.id) && !tabOut(t.id)).map(t => W[kOf(t.id)]).filter(Boolean).sort((a, b) => (b.used || 0) - (a.used || 0))[0];
+        activate(last && S.active !== 'tools' ? 'tool:' + last.id : 'tools'); return;
+      }
       const w = isTool(id) ? W[kOf(id)] : null;
       if (w && isOut(w)) bringIn(w.id);
       else if (w && w.tucked && S.active === id) sendOut(w.id);
@@ -948,7 +964,7 @@
       el.querySelector('.ph .x') && el.querySelector('.ph .x').addEventListener('click', () => setTimeout(reconcile, 0));
       mount(w, { fly: fresh && !restoring });
       chromeBtns(w);
-      if (fresh) capTools(id);
+      if (fresh) { capTools(id); if (!restoring && !quiet && performance.now() >= bootQuiet && !/^p-pc-/.test(id)) countUse(k); }
       // opened again with a problem's numbers while it was tucked in its tab: back out to its place
       // a tool restored after a reload mounts a moment later (its panel is adopted after restore ends): it keeps its tab
       // without taking the active one, so the tab that was open comes back (tools-frame: every tool opens as a tab)
@@ -1203,8 +1219,9 @@
     tabsEl.addEventListener('pointercancel', e => tabEnd(e, true));
     tabsEl.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
+      if (b === addEl) { activate('tools'); return; }
       const id = b.closest('.ap-tab').dataset.id, w = isTool(id) ? W[kOf(id)] : null; if (!w) return;
-      if (b.classList.contains('tx')) { w.el.remove(); reconcile(); }
+      if (b.classList.contains('tx')) { const was = S.active === id; w.el.remove(); reconcile(); if (was && S.active === 'guide') tapTab('tools'); }   // the last tool closed: pick another
       else if (b.dataset.pl) togglePlace(w.id);
     });
     tabsEl.addEventListener('keydown', e => {
@@ -1255,7 +1272,7 @@
       if (show) {
         const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
         const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL, Tier 2-3, No writing access, Concrete/visual, If stuck', contents: 'parts and problems' })[t.id] || '';
-          const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : toolIc(w ? w.k : t.id, mm.full);
+          const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : t.id === 'tools' ? 'tools' : toolIc(w ? w.k : t.id, mm.full);
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
         const slides = view === 'slides', ans = $('#stage section.on .answer');
@@ -1312,7 +1329,7 @@
       if (c === 'settings') settings(true);
       if (c === 'feedback') $('#fbBtn').click();
     });
-    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson')) lessonMenu(false); });
+    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson,#sbMore,#sbMoreBtn')) lessonMenu(false); });
 
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {
@@ -1358,6 +1375,8 @@
       openTool(Object.keys(cfg).length > 1 ? cfg : cfg.k);
     });
     const PLACE_LBL = { tab: 'in a tab', band: 'band', split: 'split', overlay: 'on the problem' };
+    const NOT_ALL = new Set(['bar', 'money', 'bargraph', 'pictogram', 'pv1', 'pv10', 'pv100', 'grid', 'dots', 'rod', 'flat']);
+    const allKeys = () => Object.keys(TOOLS).filter(k => !NOT_ALL.has(k));
     function showTools(show) {
       if (show) {
         const best = bestList(), host = hostNote();
@@ -1371,15 +1390,46 @@
         const used = new Set(best.concat(sup).map(c => c.k));
         // All tools lists each tool once (tool audit C11, B9, B10): second names of one tool, the place value pieces and the old
         // whole-slide grid / dot paper / rod / flat stay out of the list; lessons' Best tools and support cards still open them
-        const NOT_ALL = new Set(['bar', 'money', 'bargraph', 'pictogram', 'pv1', 'pv10', 'pv100', 'grid', 'dots', 'rod', 'flat']);
         toolsPop.innerHTML = `<h6>★ Best for ${esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
           (sup.length ? `<h6>Support card</h6>${sup.map(btn).join('')}` : '') +
           (mine.filter(k => !used.has(k)).length ? `<h6>This lesson</h6>${mine.filter(k => !used.has(k)).map(k => btn({ k })).join('')}` : '') +
-          `<h6>All tools</h6>${Object.keys(TOOLS).filter(k => !used.has(k) && !mine.includes(k) && !NOT_ALL.has(k)).map(k => btn({ k })).join('')}`;
+          `<h6>All tools</h6>${allKeys().filter(k => !used.has(k) && !mine.includes(k)).map(k => btn({ k })).join('')}`;
         toolsPop.scrollTop = 0;
       }
       toolsPop.classList.toggle('on', !!show);
     }
+    /* ---------------- Tools with nothing chosen (Tim, 22 Dec): the problem's best tools, the same ones as the Guide's row;
+       with no problem picked, the tools used most on this device and the whole tool menu under them */
+    const COMMON = ['numberline', 'pvchart', 'barmodel', 'array', 'tenframe'];   // the tools the lessons' best tools name most (22 Dec count)
+    function countUse(k) { const u = LS.get('toolUse', {}) || {}; u[k] = (u[k] || 0) + 1; LS.set('toolUse', u); }
+    function topUsed() {
+      const u = LS.get('toolUse', {}) || {};
+      return Object.keys(u).filter(k => TOOLS[k]).sort((a, b) => u[b] - u[a]).concat(COMMON.filter(k => TOOLS[k])).filter((k, i, a) => a.indexOf(k) === i).slice(0, 5);
+    }
+    const guideBtns = () => $$('#guideBody .gbest-top .gbb:not(.gbecho):not(.planned)');
+    let homeKey = '';
+    function renderToolsHome() {
+      const p = pane('tools', false), doc = p && $('.doc', p); if (!doc) return;
+      const cp = P.currentProblem(), gb = cp ? guideBtns() : [], bl = cp && !gb.length ? bestList().filter(c => TOOLS[c.k]) : [];
+      const name = b => ($('.gbt', b) || b).textContent.replace(/^[^A-Za-z]+/, '').trim();
+      const n = S.tabs.filter(t => isTool(t.id)).length, best = gb.length || bl.length;
+      const isOpen = (k, nm) => Object.values(W).some(w => w.el.isConnected && (w.k === k || (nm && meta('tool:' + w.id).name === nm)));       // an open tool has its tab above: not offered again
+      const row = (attr, i, nm) => `<button class="th-b" type="button" ${attr}><i>${i + 1}</i><span>${esc(nm)}</span></button>`;
+      const rows = gb.length ? gb.map((b, at) => ({ b, at })).filter(x => !isOpen(x.b.dataset.k, name(x.b))).map((x, i) => row(`data-gb="${x.at}"`, i, name(x.b))) : bl.length ? bl.filter(c => !isOpen(c.k, nameOf(c.k))).map((c, i) => row(`data-th='${esc(JSON.stringify(c))}'`, i, c.label || nameOf(c.k)))
+        : topUsed().filter(k => !isOpen(k, nameOf(k))).map((k, i) => row(`data-th='${esc(JSON.stringify({ k }))}'`, i, nameOf(k)));
+      const html = `<h3>${n ? 'Open another tool' : 'No tool is open'}</h3><p>${best ? `Best tools for this problem${curLabel() ? ' · ' + esc(curLabel()) : ''}` : 'Most used tools'}</p>${rows.join('')}` +
+        (best ? `<button class="th-b th-all" type="button" data-thall>${ic('tools')}<span>All tools</span></button>` : `<p class="th-h">All tools</p><div class="th-menu">${allKeys().map(k => `<button class="th-m" type="button" data-th='${esc(JSON.stringify({ k }))}'>${ic(toolIc(k, nameOf(k)))}<span>${esc(nameOf(k))}</span></button>`).join('')}</div>`);
+      if (html === homeKey) return; homeKey = html; doc.innerHTML = html;
+    }
+    let homeT = 0;
+    if ($('#guideBody')) new MutationObserver(() => { if (S.active !== 'tools') return; clearTimeout(homeT); homeT = setTimeout(renderToolsHome, 60); }).observe($('#guideBody'), { childList: true, subtree: true });
+    deckBody.addEventListener('click', e => {
+      const b = e.target.closest('#apToolsHome button'); if (!b) return;
+      if ('thall' in b.dataset) { e.stopPropagation(); showTools(true); return; }
+      if (b.dataset.gb != null) { const g = guideBtns()[+b.dataset.gb]; if (g) g.click(); return; }
+      let cfg = null; try { cfg = JSON.parse(b.dataset.th); } catch (x) { }
+      if (cfg) openTool(Object.keys(cfg).length > 1 ? cfg : cfg.k);
+    });
     $('#apAll').onclick = e => { e.stopPropagation(); showTools(!toolsPop.classList.contains('on')); };
     document.addEventListener('click', e => { if (!e.target.closest('#apTools, #apAll, [data-mm=tools], [data-sb=tools]')) showTools(false); });
 
@@ -1461,8 +1511,8 @@
           (isMg ? `<span class="hint">Tap part of a picture, a number, a box or a word to color it in.</span><button class="ap-lk" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span>Feedback on the magic pen</span></button>` : '');
       }
       const html = rg('Pens') + rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
-        rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
-        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+        rb('pen', 'Pen (P). Tap again for its colors, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
+        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colors, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
         // the Board (M21, Tim 11 Dec): a blank whiteboard over the stage, same pens (board.js)
         (window.AwsajBoard ? rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"') : '') +
         '<hr>' + rg('Zoom') + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +

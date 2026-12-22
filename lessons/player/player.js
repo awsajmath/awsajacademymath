@@ -1648,6 +1648,8 @@
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
   const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
   window.AwsajFullscreen = () => {
+    // inside PD mode (pd-mode.html) the PD mode page goes full screen, so its bar stays (fullscreen-link.js pdHost)
+    try { const t = window.top; if (t !== window && t.AwsajPD && typeof t.AwsajPD.fullscreen === 'function') return t.AwsajPD.fullscreen(); } catch (e) { }
     if (document.fullscreenElement) return document.exitFullscreen();
     const el = document.documentElement;
     if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
@@ -2183,10 +2185,10 @@
     }, 60, 40, c);
   }
   const TOOLS = {
-    hundred: ['🔢 100 square', cfg => {
+    hundred: ['🔢 1 to 100 chart', cfg => {
       if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
-      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '1 to 100 chart';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
         const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
         let pick = COLS[0], down = false, mode = null;
@@ -2708,7 +2710,8 @@
     // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
     perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
       if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null) return Object.assign({}, c, { k: 'walkedge' });
-      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
+      const a = S[0], b = S[1], u = typeof c.units === 'string' ? c.units : typeof c.unit === 'string' ? c.unit : null;
+      return Object.assign({ k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }, u ? { unit: u } : {}); },
     // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)
     venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
       return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
@@ -2740,11 +2743,16 @@
     if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
     if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
     return c; };
-  const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+  const bestParse = el => { let list = [], meta = {}, rd = null; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
     if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
       const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
+    // a rounding or an estimating problem: the Rounding tool first (Tim 22 Dec), when it can work through this very problem
+    // (tk/rounding.js reads the numbers on screen and its answer is the lesson's). It reads the screen, so nothing is saved
+    // in the lessons; a number line stays in the row, the last of more than three tools goes
+    if (!guideWhole && !el.closest('.gsupport') && !el.classList.contains('gstool') && TOOLS.rounding && !list.some(c => c.k === 'rounding') && window.AwsajRounding && (rd = window.AwsajRounding.setup(el))) {
+      list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };
@@ -3044,17 +3052,39 @@
     if (pl) { const t = pieceTool(pl); return { tool: t, title: toolName(t.k) }; }
     return null;
   }
+  /* Two groups on every form (Tim, 22 Dec, mockup feedback-check/contextual, option B): "Something wrong?" with the
+     problems most likely for THIS surface, then "What works, or an idea" (the same four everywhere). */
   const FB_TAGS = {
-    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem', 'Love it'],
+    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem'],
     // tool: keep the same as TOOL_FB_TAGS in tk/tk.js (the kit tools' own form when there is no player)
     tool: ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
-      'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'],
-    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it', 'Love it'],
-    general: ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'] };
+      'Too small or too big', 'Wrong numbers', 'Need a feature'],
+    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it'],
+    general: ['Bug', 'Hard to find', 'Slow', 'Other'] };
+  const FB_GOOD = ['Love it', 'Students got it', 'Idea to improve', 'Add more like this'];
+  // a panel's own "Something wrong?" chips, by the start of its part name (panelfb.js, guide3.js, numfluency.js, stepsfb)
+  const FB_PART_TAGS = [
+    [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
+    [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
+    [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
+    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
+    [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
+    [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
+    [/timer/i, ['Time is wrong', 'Sound problem', 'Hard to set up', 'Groups are wrong']],
+    [/^Settings/, ["Setting doesn't stay", "Can't find a setting", 'Confusing words', 'Need a setting']],
+    [/^Short lesson/, ['Too short or too long', 'Wrong problems picked', 'Homework problem', 'Print problem']],
+    [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
+    [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
+  function fbBad(s) {
+    if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
+    return FB_TAGS[s] || FB_TAGS.general;
+  }
+  const fbAll = s => fbBad(s).concat(FB_GOOD);
   // the words over the tags and in the empty note, per scope
   const FB_ASK = { tool: 'What is it about? Pick any that fit.', problem: 'What kind? Pick any that fit.', slide: 'What kind? Pick any that fit.', general: 'What kind? Pick any that fit.' };
-  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: 'What should change? Be as specific as you can.',
-    slide: 'What should change? Be as specific as you can.', general: 'What should change? Be as specific as you can.' };
+  const FB_NOTE = "What's wrong, what you like, or an idea to make it better.";
+  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: FB_NOTE, slide: FB_NOTE, general: FB_NOTE };
   let fb = null;                              // the open dialog: { where, prob, tool, scope, planned, title }
   function fbScope(s, pre) {
     if (!fb) return; fb.scope = s;
@@ -3067,7 +3097,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
-    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
+    else if (fb.part) { lab = fb.part; txt = /^Steps\b/.test(fb.part) && P && P.text ? P.text : 'Problems, likes or ideas about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -3075,7 +3105,9 @@
     $('fbAsk').textContent = FB_ASK[s] || ''; $('fbText').placeholder = FB_HINT[s] || FB_HINT.general;
     $('fbm').dataset.scope = s;
     const keep = pre || [];
-    $('fbTags').innerHTML = FB_TAGS[s].map(t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`).join('');
+    const chip = t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`;
+    $('fbTags').innerHTML = `<div class="fbg fbg-bad">Something wrong?</div>` + fbBad(s).map(chip).join('') +
+      `<div class="fbg fbg-good">What works, or an idea</div>` + FB_GOOD.map(chip).join('');
   }
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
@@ -3101,14 +3133,14 @@
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
   $('fbScope').addEventListener('click', e => { const b = e.target.closest('button'); if (b && !b.hidden) fbScope(b.dataset.s,
-    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => FB_TAGS[b.dataset.s].includes(t))); });
-  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
+    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => fbAll(b.dataset.s).includes(t))); });
+  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) b.classList.toggle('on'); });
   $('fbBtn').onclick = () => openFb();
   $('fbCancel').onclick = () => $('fbm').classList.remove('open');
   // one note, ready to send (the tracker's columns: TRACKER_FEEDBACK.md)
   function fbItem(note, tags) {
     const a = trkAuth(), s = fb.scope, w = fb.where, U = uaShort(), T = a.teacher || null;
-    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : null;
+    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : s === 'general' && /^Steps\b/.test(fb.part) ? fb.prob || null : null;   // Steps: the note names its problem too
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
