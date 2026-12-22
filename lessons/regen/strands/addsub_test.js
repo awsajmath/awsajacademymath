@@ -743,7 +743,7 @@ S.addsub_pk = function (p, H) {
   H.ok(xs === 0 && !/data-key=/.test(pic), 'addsub_pk: nothing is drawn yet');
   let m, ans, w, key = p.meta.keyPicture;
   if ((m = /^Draw an X on (\d+) \w+\. Circle how many are left\.$/.exec(q))) { w = objs; ans = w - +m[1]; if (key) H.ok(H.countFill(key, XS) === +m[1], 'addsub_pk: the key crosses out'); }
-  else if ((m = /^Draw (\d+) more counters\. Circle how many now\.$/.exec(q))) { H.ok(yel === 0, 'addsub_pk: only the first counters'); ans = w = red + +m[1]; }
+  else if ((m = /^Draw (1 more counter|\d+ more counters)\. Circle how many now\.$/.exec(q))) { H.ok(yel === 0, 'addsub_pk: only the first counters'); ans = w = red + parseInt(m[1], 10); }
   else if ((m = /^Start with (\d+)\. Add (\d+) more\. Circle how many now\.$/.exec(q))) { H.ok(red === +m[1] && yel === 0, 'addsub_pk: the frame shows the start'); ans = w = red + +m[2]; }
   else if (/^Count the yellow counters\. Circle how many were added\.$/.test(q)) { ans = yel; w = red + yel; }
   else if (/^Count the empty circles\. Circle how many were taken away\.$/.test(q)) { ans = empty; w = red + empty; }

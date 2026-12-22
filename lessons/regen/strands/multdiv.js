@@ -122,7 +122,7 @@
   // counters to share (on top) and n empty plates (below)
   function sharePic(total, n) {
     var b = rowsBlock(total, C.red, 4), R = 32, gap = 18, y = b.h + 30 + R, body = b.body;
-    var pw = n * 2 * R + (n - 1) * gap, W = Math.max(b.w, pw + 8), x0 = (W - pw) / 2;
+    var pw = n * 2 * R + (n - 1) * gap, W = Math.max(b.w + 12, pw + 8), x0 = (W - pw) / 2;
     for (var i = 0; i < n; i++) body += '<circle cx="' + (x0 + R + i * (2 * R + gap)) + '" cy="' + y + '" r="' + R + '" fill="' + C.plate + '" stroke="#222" stroke-width="2"/>';
     return svgWrap(W, y + R + 4, body, 'counters and plates');
   }
@@ -1529,11 +1529,11 @@
   // between 2 teddies. Find the left over."). params.kind: each (default) or left. Picture: the things to share as red
   // counters on top, the teddies below (head and two ears, data-teddy). Tiers (c): 2 to 5 things between 2 teddies; 6 or 7
   // between 2 to 4; 8 to 10 between 2 to 4; 11 or 12 (Harder, past 10).
-  var PK_THINGS = ['shells', 'buttons', 'dates', 'strawberries', 'cookies', 'apples'];
+  var PK_THINGS = ['shells', 'buttons', 'dates', 'strawberries', 'cookies', 'apples'], PK_KIND = ['shell', 'button', 'date', 'strawberry', 'cookie', 'apple'];
   var PKS_TIERS = [{ c: 0, lo: 2, hi: 5, g: [2], simple: 1 }, { c: 1, lo: 6, hi: 7, g: [2, 3, 4], simple: 1 }, { c: 2, lo: 8, hi: 10, g: [2, 3, 4], simple: 1 }, { c: 3, lo: 11, hi: 12, g: [2, 3, 4], simple: 1 }];
-  function teddiesPic(total, n) {
-    var b = rowsBlock(total, C.red, 4), R = 26, gap = 30, y = b.h + 34 + R, body = b.body;
-    var pw = n * 2 * (R + 8) + (n - 1) * gap, W = Math.max(b.w, pw + 8), x0 = (W - pw) / 2;
+  function teddiesPic(total, n, kind) {   // the things are the ones in the words (shells, dates ...), not counters
+    var b = thingRows4(kind, total, 6, 42, 6, 4), R = 26, gap = 30, y = b.h + 34 + R, body = b.body;
+    var pw = n * 2 * (R + 8) + (n - 1) * gap, W = Math.max(b.w + 12, pw + 8), x0 = (W - pw) / 2;
     for (var i = 0; i < n; i++) {
       var cx = x0 + R + 8 + i * (2 * (R + 8) + gap);
       body += '<g data-teddy="1"><circle cx="' + (cx - R * 0.75) + '" cy="' + (y - R * 0.8) + '" r="10" fill="#c58b4a" stroke="#222" stroke-width="1.5"/>' +
@@ -1560,7 +1560,7 @@
       var th = PK_THINGS[v.th], each = Math.floor(v.tot / v.g), rem = v.tot % v.g, left = v.kind === 'left';
       return {
         prompt: 'Share ' + v.tot + ' ' + th + ' between ' + v.g + ' teddies. ' + (left ? 'Find the left over.' : 'Find how many each.'),
-        frame: left ? '[] left over' : '[] each', picture: teddiesPic(v.tot, v.g), ans: [String(left ? rem : each)],
+        frame: left ? '[] left over' : '[] each', picture: teddiesPic(v.tot, v.g, PK_KIND[v.th]), ans: [String(left ? rem : each)],
         steps: [{ text: 'Give one to each teddy.', change: '1 each', say: 'One for you, one for you.' },
           { text: 'Keep going round the teddies.', change: each + ' each', say: 'Stop when there are not enough for every teddy.' },
           left ? { text: 'Count what is left.', change: rem + ' left over', say: rem + ' left over. It is not fair to give it to one teddy.' }
@@ -2108,10 +2108,10 @@
         core.mistake = '';
       } else {
         core.ans = []; core.meta.check = 'teacher';
-        core.meta.answerText = ask === 'left' ? rem + ' left over' : each + ' on each ' + one;
-        core.meta.checkNote = 'Teacher check: ' + core.meta.answerText + (ask === 'left' ? ' (' + each + ' on each ' + one + ').' : '.');
+        core.meta.answerText = ask === 'left' ? rem + ' left over' : each + (one === 'teddy' ? ' for each ' : ' on each ') + one;
+        core.meta.checkNote = 'Teacher check: ' + core.meta.answerText + (ask === 'left' ? ' (' + each + (one === 'teddy' ? ' for each ' : ' on each ') + one + ').' : '.');
         steps.push(ask === 'left' ? { text: 'Circle the left over.', change: core.meta.answerText, say: 'It is not fair to give it to one ' + one + '.' }
-          : { text: 'Draw them on the ' + holder + '.', change: core.meta.answerText, say: 'Each ' + one + ' has ' + each + '. It is fair.' });
+          : { text: 'Draw them on the plates.', change: core.meta.answerText, say: 'Each ' + one + ' has ' + each + '. It is fair.' });
         core.mistake = ask === 'left' ? 'Giving the left over to one ' + one + ': then it is not fair.' : 'Unequal plates: one plate has more.';
       }
       return core;
@@ -2157,7 +2157,7 @@
       } else {
         core.frame = P.unit ? '[] groups' : left ? '[] left over' : '[]'; core.ans = [String(ans)];
         core.steps.push({ text: left ? 'Count the ones left over.' : 'Count the groups.', change: left ? rem + ' left over' : q + ' groups', say: left ? rem + ' left over.' : 'There are ' + q + ' groups.' });
-        core.mistake = left ? (q === rem ? '' : q + ' = counted the groups, not the left over.') : n + ' = counted all the things, not the groups.';
+        core.mistake = left ? (q === rem ? n + ' = counted all the things, not the left over.' : q + ' = counted the groups, not the left over.') : n + ' = counted all the things, not the groups.';
       }
       return core;
     }

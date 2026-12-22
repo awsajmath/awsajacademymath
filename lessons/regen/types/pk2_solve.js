@@ -217,9 +217,10 @@ module.exports = {
       const lines = [...key.matchAll(/<line data-key="1" data-l="(\d+)" data-r="(\d+)"/g)].map((m) => [+m[1], +m[2]]);
       H.ok(lines.length === k && lines.every(([i, j]) => R[j] === want(L[i])), 'pk_matchlines: the key draws a line from each card to its match');
       H.ok(!lines.every(([i, j]) => i === j), 'pk_matchlines: the lines are not all straight across');
-      const frameR = /ten frame/.test(pr), sideL = all.slice(0, k), sideR = all.slice(k);
+      const frameR = /^Match the plate to the ten frame\.$/.test(pr), sideL = all.slice(0, k), sideR = all.slice(k);
       const name = (s, x) => (H.svgTexts(s).length ? String(x) : x > 10 ? '10 and ' + (x - 10) : (() => { const o = H.lessonObjs(s); return x + ' ' + (o.length ? H.OBJ[o[0].kind][x === 1 ? 'one' : 'many'] : /<rect x="[^"]*" y="[^"]*" width="[\d.]+" height="[\d.]+" fill="#fff" stroke="#333"/.test(s) ? (x === 1 ? 'counter' : 'counters') : (x === 1 ? 'dot' : 'dots')); })());
       const txt = lines.slice().sort((a, b) => a[0] - b[0]).map(([i, j]) => (frameR ? 'the plate of ' + L[i] + ' to the ten frame of ' + R[j] : name(sideL[i], L[i]) + ' to ' + name(sideR[j], R[j]))).join('; ');
+      H.ok(!/plate/.test(pr) || L.every((x) => x <= 10) && sideL.every((s) => /<circle[^>]*fill="#fff"/.test(s)), 'pk_matchlines: the words say plate only when plates are drawn');
       H.ok(p.meta.check === 'teacher', 'pk_matchlines: a teacher check');
       return { answer: [txt], key: txt, score: [bond ? +bond[1] : Math.max(...L, ...R), k] };
     },
@@ -281,7 +282,7 @@ module.exports = {
     pk_shows: [{}, { q: 'circle' }, { q: 'every' }, { q: 'plates' }, { q: 'two' }, { lt: 1, grades: 'K' }, { lt: 1, hw: 'sets', grades: 'K' }],
     pk_toframe: [{}],
     pk_tower: [{}, { q: 'which' }],
-    pk_matchlines: [{}, { say: 'Match the numbers to the dot plates.', look: 'plate', k: 3 }, { say: 'Match each picture to its number.' }, { to: 'frame' }, { to: 'less', obj: 'frogs' }, { to: 'bond' }, { k: 3, d: 3 }],
+    pk_matchlines: [{}, { say: 'Match the numbers to the dot plates.', look: 'plate', k: 3 }, { say: 'Match each picture to its number.' }, { say: 'Match the plates to the numbers.', look: 'plate', d: 12 }, { to: 'frame' }, { to: 'less', obj: 'frogs' }, { to: 'bond' }, { k: 3, d: 3 }],
     pv_shows: [{ q: 'which', grades: 'K' }, { q: 'models', grades: 'G1' }, { q: 'all', k: 3, grades: 'G2' }, { q: 'models', flex: 1, d: 45, grades: 'G1' }, { q: 'models', flex: 1, r3: 1, d: 45, grades: 'G1' }],
     pk_drawpv: [{}, { how: 'counters' }, { how: 'lines' }, { how: 'tens', box: 1 }, { how: 'lines', box: 1 }, { how: 'tens', box: 'plus', q: 'with' }, { how: 'tens', box: 'and', q: 'parts' }]
   }

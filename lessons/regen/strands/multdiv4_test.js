@@ -112,7 +112,7 @@ const solve = {
     if (p.meta.check === 'teacher') {
       const left = /left over/.test(p.prompt);
       H.ok(left ? rem > 0 : rem === 0, 'multdiv_pkdraw: fair share, or some left over');
-      return { answer: [], key: left ? rem + ' left over' : each + ' on each ' + one, score };
+      return { answer: [], key: left ? rem + ' left over' : each + (one === 'teddy' ? ' for each ' : ' on each ') + one, score };
     }
     H.ok(rem === 0, 'multdiv_pkdraw: equal groups');
     return { answer: [String(each)], score };

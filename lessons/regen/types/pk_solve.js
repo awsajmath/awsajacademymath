@@ -71,7 +71,7 @@ module.exports = {
       } else if ((m = /^Draw 1 counter for each ([a-z ]+)\.$/.exec(pr))) {
         n = blank('given');
         H.ok(H.lessonObjs(part(p.picture, 'given')).every((o) => H.OBJ[o.kind].one === m[1]) && drawn('drawn') === n, 'pk_draw: one counter for each thing drawn');
-        if (p.frame) { H.ok(p.frame === 'I need [] counters.', 'pk_draw: the frame asks how many counters'); ans = String(n); } else txt = n + ' counters';
+        if (p.frame) { H.ok(p.frame === 'I need [] counters.', 'pk_draw: the frame asks how many counters'); ans = String(n); } else txt = n + (n === 1 ? ' counter' : ' counters');
         score = [n];
       } else if ((m = /^Draw 1 more ([a-z ]+)\.$/.exec(pr))) {
         n = blank('given');

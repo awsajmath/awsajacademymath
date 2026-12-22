@@ -52,7 +52,7 @@
       story: base.story || ('Tiny says: \u201c' + claim.charAt(0).toUpperCase() + claim.slice(1) + '.\u201d'),
       prompt: base.askPrompt || (yn ? 'Is Tiny right?' : 'True or False?'), frame: '',
       picture: base.picture || '', focus: '', ans: [it], choices: { items: items.slice(), right: right, why: whys }, steps: steps,
-      mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + '.' : said(claim, why) + ' Right: ' + rightText + '.',
+      mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + (/^the count \d/.test(rightText) ? ' is right.' : '.') : said(claim, why) + ' Right: ' + rightText + '.',
       meta: Object.assign({ truth: !!v.truth }, base.meta)
     };
   }
@@ -350,7 +350,9 @@
   var CAP = { PK: 20, K: 100, G1: 120, G2: 1000 }, OK = {};
   function unitOf(s) { return s < 10 ? 10 : s < 100 ? 100 : 1000; }
   function crossAt(m, s) { return m % unitOf(s) < s; }
-  var COUNT_TIERS = [{ small: true, back: false, cross: false, simple: 1 }, { small: false, back: false, cross: false, simple: 1 },
+  // params.back: the lesson counts back ("Tiny counts back: 6, 5, 3, 2."), so every level does
+  var BACK_TIERS = [{ small: true, back: true, cross: false, simple: 1 }, { small: false, back: true, cross: false, simple: 1 }, { back: true, cross: true }];
+  var FORTH_TIERS = [{ small: true, back: false, cross: false, simple: 1 }, { small: false, back: false, cross: false, simple: 1 },
     { back: false, cross: true }, { back: true, cross: false }, { back: true, cross: true }];
   Regen.register('tiny_count', {
     label: "Find the mistake: the missing number", grades: ['PK', 'K', 'G1', 'G2'],
@@ -362,7 +364,7 @@
       return 1;
     },
     tiers: function (P) {
-      var key = P.grade + '|' + (P.step || 1), def = Regen.TYPES.tiny_count;
+      var key = P.grade + '|' + (P.step || 1) + (P.back ? '|back' : ''), def = Regen.TYPES.tiny_count, COUNT_TIERS = P.back ? BACK_TIERS : FORTH_TIERS;
       if (!OK[key]) OK[key] = COUNT_TIERS.map(function (t) { try { def.pick(K.mulberry(7), t, P); return true; } catch (e) { return false; } });
       return COUNT_TIERS.filter(function (t, i) { return OK[key][i]; });
     },
@@ -400,7 +402,7 @@
           lead('Check every jump.', 'all ' + sgn + fmt(s), 'No number is missing.')] : steps.slice(1);
         return askForm(P, v, { story: 'Tiny ' + how + '.', picture: K.track(v.truth ? v.seq : shown), askPrompt: P.ask === 'yesno' ? 'Is Tiny right?' : 'Is Tiny right? True or False?',
           meta: { seq: v.seq, m: m, back: v.back, cross: cross, max: Math.max.apply(null, v.seq) } },
-          (v.truth ? v.seq : shown).map(fmt).join(', '), cw, 'the count is ' + all, 'missed ' + fmt(m) + '.');
+          (v.truth ? v.seq : shown).map(fmt).join(', '), cw, 'the count ' + all, 'missed ' + fmt(m) + '.');
       }
       return {
         story: 'Tiny ' + how + '.', prompt: 'Tiny missed a number. What number did Tiny miss?',

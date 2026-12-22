@@ -494,7 +494,7 @@
       else { left = v.wordLeft ? cap(W(v.a)) : String(v.a); right = v.wordLeft ? String(v.b) : W(v.b); }
       var items = v.first ? [REL[v.rel], REL[v.other]] : [REL[v.other], REL[v.rel]], ri0 = items.indexOf(REL[v.rel]);
       var why = ['', ''];
-      why[1 - ri0] = REL[v.other] === 'equal to' ? 'they are not the same number' : REL[v.other] === 'greater than' ? 'mixed up greater and less' : 'mixed up less and greater';
+      why[1 - ri0] = v.a === v.b ? 'they are the same number' : REL[v.other] === 'equal to' ? 'they are not the same number' : REL[v.other] === 'greater than' ? 'mixed up greater and less' : 'mixed up less and greater';
       return { prompt: 'Circle the words that fit.', frame: left + (v.tens ? '\n' : ' ') + 'is ___ ' + right + '.', picture: '', ans: [REL[v.rel]], choices: { style: 'circle', items: items, right: ri0, why: why },
         steps: [st('Read both numbers: ' + v.a + ' and ' + v.b + '.', v.a + ', ' + v.b, 'A word can show a number.'),
           st(v.a === v.b ? 'They are the same number.' : v.a + (v.a > v.b ? ' is more than ' : ' is less than ') + v.b + '.', REL[v.rel], 'Compare them.'),

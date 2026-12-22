@@ -490,6 +490,7 @@
     // kd 0: different first digits; 1: one number has fewer digits but the biggest first digit; 2: all share the first digit
     pick: function (r, t, P) {
       var max = GMAX[P.grade] === 1000 ? 999 : GMAX[P.grade], count = P.form === 'list' ? 4 : 3, lo = t.D === 1 ? 1 : P10(t.D - 1), hi = Math.min(P10(t.D) - 1, max);
+      if (P.grade === 'K' && t.D === 2 && t.kd === 1) hi = 20;   // K: 12, 7, 15 (numbers to 20)
       if (lo > hi || (t.kd && t.D < 2)) throw new Error('cmp_most: too big');
       for (var tries = 0; tries < 400; tries++) {
         var ns = [], lead = +String(randIn(r, lo, hi))[0];
@@ -517,7 +518,7 @@
         return great ? 'compare the ' + PLACE[a.length - 1 - j] + ': ' + a[j] + ' is less than ' + b[j] : 'compare the ' + PLACE[a.length - 1 - j] + ': ' + a[j] + ' is greater than ' + b[j];
       });
       var steps = [];
-      steps.push({ text: 'Count the digits in each number.', change: mixed ? 'not all the same' : 'all ' + D + ' digits', say: mixed ? 'More digits means a greater number.' : 'They all have ' + D + (D === 1 ? ' digit.' : ' digits.') });
+      steps.push({ text: 'Count the digits in each number.', change: mixed ? 'not all the same' : 'all ' + D + (D === 1 ? ' digit' : ' digits'), say: mixed ? 'More digits means a greater number.' : 'They all have ' + D + (D === 1 ? ' digit.' : ' digits.') });
       if (D > 1) steps.push({ text: 'Compare the biggest place first.', change: ns.map(function (x) { return String(x)[0]; }).join(', '), say: 'Start with the ' + PLACE[D - 1] + '. If they match, go to the next place.' });
       steps.push({ text: 'The ' + word + ' is ' + fmt(best) + '.', change: fmt(best), say: fmt(best) + ' is the ' + word + ' number.' });
       var out = { prompt: 'Circle the ' + word + ' number.', frame: '', picture: '', ans: [fmt(best)], steps: steps, mistake: '', meta: { ns: ns, max: Math.max.apply(null, ns) } };

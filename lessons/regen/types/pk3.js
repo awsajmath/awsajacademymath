@@ -180,6 +180,7 @@
   Regen.register('pk_circlen', {
     label: 'Count out a number from a group', grades: ['K'], defaults: {},
     tiers: function () { return CN_TIERS; },
+    ownTier: true,
     defaultTier: function (P, list) {
       for (var i = 0; i < list.length; i++) if (P.d != null && list[i].dlo <= P.d && P.d <= list[i].dhi) return i;
       return 1;
@@ -197,7 +198,7 @@
       var n = v.n, m = v.m, many = Regen.objNoun(v.kind, 2), nn = Regen.objNoun(v.kind, n), steps;
       if (P.q === 'not') {
         steps = [{ text: 'Count ' + n + ' ' + nn + '. Circle them.', change: n + ' circled', say: 'Stop at ' + n + '.' },
-          { text: 'Count the ' + many + ' not circled.', change: String(m - n), say: (m - n) + ' are not circled.' },
+          { text: 'Count the ' + many + ' not circled.', change: String(m - n), say: (m - n) + (m - n === 1 ? ' is' : ' are') + ' not circled.' },
           { text: 'Check: ' + n + ' and ' + (m - n) + ' make ' + m + '.', change: String(m - n), say: 'There are ' + m + ' in all.' }];
         return { prompt: 'Circle ' + n + ' ' + nn + '. How many ' + many + ' are not circled?', frame: '[] are not circled.', picture: cnPic(m, n, v.kind, false), ans: [String(m - n)], steps: steps,
           mistake: m + ' = counted them all, not only the ones not circled.', meta: { keyPicture: cnPic(m, n, v.kind, true), max: m } };
@@ -205,7 +206,7 @@
       var txt = n + ' ' + nn + ' circled; the last number said is ' + n;
       steps = [{ text: 'Touch and count: 1, 2, 3 ...', change: 'count', say: 'Say one number for each ' + Regen.objNoun(v.kind, 1) + '.' },
         { text: 'Stop at ' + n + '. Circle them.', change: n + ' circled', say: 'The last number I said was ' + n + '.' },
-        { text: 'Check the group.', change: txt, say: 'There are ' + n + ' in the circle.' }];
+        { text: 'Check the group.', change: txt, say: 'There ' + (n === 1 ? 'is ' : 'are ') + n + ' in the circle.' }];
       return { prompt: 'Circle ' + n + ' ' + nn + '.', frame: 'The last number I said was ___.', picture: cnPic(m, n, v.kind, false), ans: [], steps: steps,
         mistake: 'Circling all of them: count and stop at ' + n + '.', meta: { keyPicture: cnPic(m, n, v.kind, true), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: m } };
     }

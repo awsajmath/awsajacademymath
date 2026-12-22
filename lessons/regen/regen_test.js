@@ -359,7 +359,18 @@ function checkBoth(p, s, what) {
   });
   ok(p.answerDigits.length === p.boxes.length, what + ': answerDigits matches boxes');
 }
+// the PK and K families' words (22 Dec audit): "1 counter", never "1 counters"; "There is 1"; no double full stop; every
+// problem has a mistake line on the key
+const ONE_MANY = /(^|[^\d.,\/+−×=-] ?)\b1 (?:more |fewer |red |blue |yellow |big )?(?:apples|balls|birds|boxes|cars|cats|circles|counters|cubes|digits|dots|fingers|frogs|groups|pairs|plates|spots|stars|tens|ones|worms|candles|candies|cookies)\b/;
+function checkWords(p, what) {
+  if (!/^(pk_|count$|cmp_most$|match_|tiny_count$)/.test(p.type)) return;
+  const t = [p.story, p.prompt, p.key.mistake, p.key.answer, ...p.steps.map((x) => [x.text, x.change, x.say].join(' | '))];
+  ok(!t.some((x) => ONE_MANY.test(x || '') || /\bare 1\b(?! (?:more|less))/.test(x || '')), what + ': 1 of a thing is singular');
+  ok(!t.some((x) => /[^.]\.\.(?!\.)|\.;/.test(x || '')), what + ': no double full stop');
+  ok(!!(p.key.mistake || '').replace(/[.\s]/g, ''), what + ': the key names a mistake');
+}
 function checkProblem(p, what) {
+  checkWords(p, what);
   const s = solve[p.type](p);
   if (p.choices) {
     if (p.choices.boxes) checkBoth(p, s, what); else checkChoices(p, s, what);
@@ -521,6 +532,10 @@ ok(threw, 'practice: count under 4 is refused');
 
 // each family's own extra checks (banks, demo entries ...)
 for (const fn of EXTRA) fn(H, R, RUNS);
+
+// def.ownTier (regen.js sameTier): Same holds the lesson's own number, params.d, also at the ends of the ladder
+for (const [t, P, lo, hi] of [['pk_shows', { grade: 'PK', d: 2 }, 1, 3], ['pk_shows', { grade: 'K', d: 20, lt: 1 }, 16, 20], ['pk_words', { grade: 'G1', ask: 'lgt', d: 41 }, 18, 99], ['pk_fingers', { grade: 'PK', ask: 'count', d: 2 }, 1, 3], ['pk_setpick', { grade: 'K', which: 'n', d: 10 }, 9, 10]])
+  for (let s = 1; s <= 10; s++) { const p = R.generate(t, P, 'same', s); ok(p.meta.max >= lo && p.meta.max <= hi, t + ' d ' + P.d + ': Same keeps the lesson\'s own number size'); }
 
 // speed: one problem in well under a second
 const t1 = Date.now(); for (let i = 0; i < 200; i++) R.generate('moreless', { grade: 'G4', delta: 1000, dir: 'less' }, 'harder', i);
