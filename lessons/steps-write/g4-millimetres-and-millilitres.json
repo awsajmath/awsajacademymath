@@ -206,7 +206,190 @@
    "1,500 is more.",
    "Circle 1.5 L."
   ],
-  "answer": "1.5 L = 1,500 mL. Circle 1.5 L. It is greater."
+  "answer": "1.5 L = 1,500 mL. Circle 1.5 L. It is greater.",
+  "pic": {
+   "fp": "1hfys3u",
+   "make": [
+    [
+     "Take 1 L jugs. Pour 1.5 L: 1 full jug and half a jug. 1 L is 1,000 mL.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "unit": "mL",
+        "lev": 1000,
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "unit": "mL",
+        "lev": 500,
+        "t": "half a liter"
+       }
+      ]
+     }
+    ],
+    [
+     "Now pour 1,400 mL: 1 full jug and 400 mL.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "unit": "mL",
+        "lev": 1000,
+        "t": "1,000 mL"
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "unit": "mL",
+        "lev": 400,
+        "t": "400 mL"
+       }
+      ]
+     }
+    ],
+    [
+     "Both have 1 full jug. Put the other 2 jugs side by side. Which has more water?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "unit": "mL",
+        "lev": 500,
+        "t": "from 1.5 L"
+       },
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "unit": "mL",
+        "lev": 400,
+        "t": "from 1,400 mL"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 L is 1,000 mL. Jump 1 L.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1600,
+      "step": 100,
+      "lab": [
+       0,
+       1000
+      ],
+      "jumps": [
+       [
+        0,
+        1000,
+        "1 L"
+       ]
+      ]
+     }
+    ],
+    [
+     "1.5 L is 1 L and half a liter more. Half a liter is 500 mL. Jump 500 more.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1600,
+      "step": 100,
+      "lab": [
+       0,
+       500,
+       1000
+      ],
+      "jumps": [
+       [
+        0,
+        1000,
+        "1 L"
+       ],
+       [
+        1000,
+        1500,
+        "0.5 L"
+       ]
+      ],
+      "ask": [
+       1500
+      ]
+     }
+    ],
+    [
+     "Shade 1,400 mL on the same line. Which is farther from 0?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1600,
+      "step": 100,
+      "lab": [
+       0,
+       500,
+       1000
+      ],
+      "jumps": [
+       [
+        0,
+        1000,
+        "1 L"
+       ],
+       [
+        1000,
+        1500,
+        "0.5 L"
+       ]
+      ],
+      "ask": [
+       1500
+      ],
+      "shade": [
+       [
+        0,
+        1400,
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write 1.5 L in mL. Then circle the greater capacity.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 + 500 = ?",
+        "1.5 L = ? mL"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1.5 L",
+        "1,400 mL"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is 1 m = 100 mm true?",
@@ -221,7 +404,210 @@
    "100 is cm.",
    "Circle False."
   ],
-  "answer": "Circle False. 1 m = 1,000 mm."
+  "answer": "Circle False. 1 m = 1,000 mm.",
+  "pic": {
+   "fp": "11bvr74",
+   "make": [
+    [
+     "Look at 1 cm on a ruler. Count the small spaces. There are 10 mm.",
+     {
+      "k": "rule",
+      "hi": 3,
+      "unit": "cm",
+      "mm": true,
+      "mark": [
+       [
+        1,
+        "10 mm"
+       ]
+      ]
+     }
+    ],
+    [
+     "Make 1 m on the floor. Put 10 strips of 10 cm end to end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 m",
+        "n": [
+         10,
+         100,
+         "10",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Each strip is 10 × 10 = 100 mm. Write 100 on each. Is 1 strip as long as 1 m?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 m",
+        "n": [
+         10,
+         100,
+         "100",
+         "o"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 m. It is 100 cm.",
+     {
+      "k": "dline",
+      "top": [
+       "cm",
+       0,
+       10,
+       20,
+       30,
+       40,
+       50,
+       60,
+       70,
+       80,
+       90,
+       100
+      ],
+      "bot": [
+       "mm",
+       0,
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    ],
+    [
+     "Each cm is 10 mm. 10 cm is 10 × 10 = 100 mm.",
+     {
+      "k": "dline",
+      "top": [
+       "cm",
+       0,
+       10,
+       20,
+       30,
+       40,
+       50,
+       60,
+       70,
+       80,
+       90,
+       100
+      ],
+      "bot": [
+       "mm",
+       0,
+       100,
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    ],
+    [
+     "Count on in 100s. Go all the way to 1 m.",
+     {
+      "k": "dline",
+      "top": [
+       "cm",
+       0,
+       10,
+       20,
+       30,
+       40,
+       50,
+       60,
+       70,
+       80,
+       90,
+       100
+      ],
+      "bot": [
+       "mm",
+       0,
+       100,
+       200,
+       300,
+       400,
+       500,
+       600,
+       700,
+       800,
+       "",
+       "?"
+      ]
+     }
+    ],
+    [
+     "Draw Ahmed's 100 mm under 1 m. Is it as long as 1 m?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 m",
+        "n": [
+         10,
+         100,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "100 mm",
+        "parts": [
+         [
+          100,
+          "",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "1 m = 100 mm"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: True or False for each.",
@@ -237,7 +623,213 @@
    "Check each one.",
    "False, True, True."
   ],
-  "answer": "Circle False, True, True."
+  "answer": "Circle False, True, True.",
+  "pic": {
+   "fp": "91y57q",
+   "make": [
+    [
+     "Fill 5 jugs. Each one holds 1 L: 1,000 mL. Is that 500 mL?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 500,
+        "lab": 1000,
+        "lev": 1000,
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 500,
+        "lab": 1000,
+        "lev": 1000,
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 500,
+        "lab": 1000,
+        "lev": 1000,
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 500,
+        "lab": 1000,
+        "lev": 1000,
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 500,
+        "lab": 1000,
+        "lev": 1000,
+        "t": "1 L"
+       }
+      ]
+     }
+    ],
+    [
+     "Put 2 meter sticks end to end. Each one is 1,000 mm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         1000,
+         "1,000 mm",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1 m"
+         ],
+         [
+          1,
+          1,
+          "1 m"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Fill 1 jug. Pour 250 mL into another jug. Count all the mL.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 500,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "1 L"
+       },
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 500,
+        "lev": 250,
+        "unit": "mL",
+        "t": "250 mL"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Check 5 L = 500 mL. Each 1 L is 1,000 mL. Draw 500 mL under 5 L.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "5 L",
+        "n": [
+         5,
+         1000,
+         "1,000 mL",
+         "o"
+        ]
+       },
+       {
+        "lab": "500 mL",
+        "parts": [
+         [
+          500,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Check 2,000 mm = 2 m. Each 1 m is 1,000 mm. Count the meters.",
+     {
+      "k": "dline",
+      "top": [
+       "m",
+       0,
+       1,
+       2
+      ],
+      "bot": [
+       "mm",
+       0,
+       "1,000",
+       "2,000"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "1 m"
+       ],
+       [
+        1,
+        2,
+        "1 m"
+       ]
+      ]
+     }
+    ],
+    [
+     "Check 1 L 250 mL = 1,250 mL. 1 L is 1,000 mL. Count on 250 mL.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1500,
+      "step": 250,
+      "u": "",
+      "jumps": [
+       [
+        0,
+        1000,
+        "1 L"
+       ],
+       [
+        1000,
+        1250,
+        "250 mL"
+       ]
+      ],
+      "lab": 250
+     }
+    ],
+    [
+     "So look at each picture again. Circle True or False on each line.",
+     {
+      "k": "tab",
+      "head": [
+       "Statement",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "5 L = 500 mL",
+        "?"
+       ],
+       [
+        "2,000 mm = 2 m",
+        "?"
+       ],
+       [
+        "1 L 250 mL = 1,250 mL",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how much juice is left.",
@@ -269,7 +861,206 @@
    "A cup is a fourth.",
    "Circle 250 mL."
   ],
-  "answer": "Circle b) 250 mL."
+  "answer": "Circle b) 250 mL.",
+  "pic": {
+   "fp": "1iittwd",
+   "make": [
+    [
+     "Take an empty 1 L jug. It holds 1,000 mL.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 0,
+        "unit": "mL",
+        "t": "empty"
+       }
+      ]
+     }
+    ],
+    [
+     "Fill a cup with water. Pour it into the jug. Look how high the water is.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 0,
+        "unit": "mL",
+        "t": "empty"
+       },
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 250,
+        "unit": "mL",
+        "t": "1 cup"
+       }
+      ]
+     }
+    ],
+    [
+     "Pour more cups until the jug is full. Count the cups. It takes about 4.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 250,
+        "unit": "mL",
+        "t": "1 cup"
+       },
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 500,
+        "unit": "mL",
+        "t": "2 cups"
+       },
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 750,
+        "unit": "mL",
+        "t": "3 cups"
+       },
+       {
+        "max": 1000,
+        "step": 250,
+        "lab": 1000,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "4 cups"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 L. It is a big bottle: 1,000 mL.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 L",
+        "parts": [
+         [
+          1000,
+          "1,000 mL",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 cups fill 1 L. Cut the bar into 4 equal parts. 1 part is 1 cup.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 L",
+        "top": "1,000 mL",
+        "n": [
+         4,
+         250,
+         "1 cup",
+         "o"
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 25 mL. It is a spoonful. Does it fill the cup?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 L",
+        "top": "1,000 mL",
+        "n": [
+         4,
+         250,
+         "1 cup",
+         "o"
+        ],
+        "shade": 1
+       },
+       {
+        "lab": "25 mL",
+        "parts": [
+         [
+          25,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 25 L. It is 25 big bottles. 250 L is even more. Do they fit in a cup?",
+     {
+      "k": "grp",
+      "n": 25,
+      "as": "txt",
+      "t": "1 L"
+     }
+    ],
+    [
+     "So circle the amount that is about a fourth of 1 L.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1 L",
+         "top": "1,000 mL",
+         "n": [
+          4,
+          250,
+          "",
+          "o"
+         ],
+         "shade": 1,
+         "under": [
+          [
+           0,
+           0,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 25 mL",
+        "b) 250 mL",
+        "c) 25 L",
+        "d) 250 L"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: why 4,500 mm = 45 m is wrong.",
@@ -284,7 +1075,260 @@
    "4 m and a half.",
    "4,500 mm = 4.5 m."
   ],
-  "answer": "4,500 mm = 4.5 m. 4,500 ÷ 1,000 = 4.5, not 45."
+  "answer": "4,500 mm = 4.5 m. 4,500 ÷ 1,000 = 4.5, not 45.",
+  "pic": {
+   "fp": "1ayldp1",
+   "make": [
+    [
+     "Take a meter stick. It is 1,000 mm long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1000,
+          "1,000 mm",
+          "o"
+         ],
+         [
+          3500,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1 m"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put down 4 sticks: 4,000 mm. Add half a stick: 500 mm. Now you have 4,500 mm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "4,500 mm",
+        "parts": [
+         [
+          1000,
+          "1,000 mm",
+          "o"
+         ],
+         [
+          1000,
+          "1,000 mm",
+          "o"
+         ],
+         [
+          1000,
+          "1,000 mm",
+          "o"
+         ],
+         [
+          1000,
+          "1,000 mm",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 sticks"
+         ],
+         [
+          4,
+          4,
+          "half"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Dalal says 45 m. That is 45 sticks. Compare the 2 rows.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Yours",
+        "parts": [
+         [
+          1000,
+          "",
+          "o"
+         ],
+         [
+          1000,
+          "",
+          "o"
+         ],
+         [
+          1000,
+          "",
+          "o"
+         ],
+         [
+          1000,
+          "",
+          "o"
+         ],
+         [
+          500,
+          "",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "Dalal",
+        "parts": [
+         [
+          45000,
+          "45 sticks",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1,000 mm is 1 m. Draw both units on one line.",
+     {
+      "k": "dline",
+      "top": [
+       "mm",
+       "0",
+       "1,000",
+       "2,000",
+       "3,000",
+       "4,000",
+       "5,000"
+      ],
+      "bot": [
+       "m",
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ],
+    [
+     "Find 4,500 mm. It is halfway from 4,000 mm to 5,000 mm.",
+     {
+      "k": "dline",
+      "top": [
+       "mm",
+       "0",
+       "1,000",
+       "2,000",
+       "3,000",
+       "4,000",
+       "4,500",
+       "5,000"
+      ],
+      "bot": [
+       "m",
+       0,
+       1,
+       2,
+       3,
+       4,
+       "?",
+       5
+      ],
+      "at": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       45,
+       50
+      ]
+     }
+    ],
+    [
+     "Look at Dalal's 45 m in mm: 45 × 1,000 = 45,000 mm. Is it the same as 4,500 mm?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "45 m",
+        "45,000"
+       ],
+       [
+        "Card",
+        "4,500"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how many meters 4,500 mm is. Then write why Dalal is wrong.",
+     [
+      {
+       "k": "dline",
+       "top": [
+        "mm",
+        "0",
+        "1,000",
+        "2,000",
+        "3,000",
+        "4,000",
+        "4,500",
+        "5,000"
+       ],
+       "bot": [
+        "m",
+        0,
+        1,
+        2,
+        3,
+        4,
+        "?",
+        5
+       ],
+       "at": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        45,
+        50
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4,500 ÷ 1,000 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-1": {
   "goal": "We find: 0.25 = ? hundredths.",
@@ -361,5 +1405,75 @@
    "635 − 248 = 387."
   ],
   "answer": "635 − 248 = 387."
+ },
+ "warm-2": {
+  "goal": "We decide: <, > or = for 0.4 and 0.40.",
+  "steps": [
+   "0.4 is 4 tenths.",
+   "0.40 is 40 hundredths. 40 hundredths make 4 tenths.",
+   "So 0.4 = 0.40. Write =."
+  ],
+  "why": "The 0 at the end adds no tenths and no hundredths.",
+  "say": [
+   "0.4 is 4 tenths.",
+   "0.40 is 40 hundredths.",
+   "They are equal."
+  ],
+  "answer": "0.4 = 0.40.",
+  "pic": {
+   "fp": "1o7msc2",
+   "see": [
+    [
+     "Shade 0.4. That is 4 tenths: 4 full columns.",
+     {
+      "k": "sq100",
+      "n": [
+       40,
+       0
+      ],
+      "names": [
+       "0.4",
+       "0.40"
+      ]
+     }
+    ],
+    [
+     "Shade 0.40. That is 40 hundredths: 40 small squares.",
+     {
+      "k": "sq100",
+      "n": [
+       40,
+       40
+      ],
+      "names": [
+       "0.4",
+       "0.40"
+      ]
+     }
+    ],
+    [
+     "So compare the shaded parts. Write <, > or =.",
+     [
+      {
+       "k": "sq100",
+       "n": [
+        40,
+        40
+       ],
+       "names": [
+        "0.4",
+        "0.40"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.4 ? 0.40"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

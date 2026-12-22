@@ -188,5 +188,477 @@
    "The denominator stays 5."
   ],
   "answer": "3/5"
+ },
+ "warm-1": {
+  "goal": "We find: the time from 3:25 to 4:10.",
+  "steps": [
+   "3:25 to 4:00 is 35 minutes.",
+   "4:00 to 4:10 is 10 minutes.",
+   "So 35 + 10 = 45 minutes."
+  ],
+  "why": "Jump to the next o'clock first. Then add the jumps.",
+  "say": [
+   "Jump to the next o'clock.",
+   "Jump to the end time.",
+   "Add the 2 jumps."
+  ],
+  "answer": "The time from 3:25 to 4:10 is 45 minutes.",
+  "pic": {
+   "fp": "1dboi9n",
+   "see": [
+    [
+     "Draw a time line from 3:25 to 4:10.",
+     {
+      "k": "open",
+      "stops": [
+       "3:25",
+       "4:10"
+      ],
+      "at": [
+       0,
+       45
+      ]
+     }
+    ],
+    [
+     "Jump to the next o'clock: 3:25 to 4:00 is 35 minutes.",
+     {
+      "k": "open",
+      "stops": [
+       "3:25",
+       "4:00",
+       "4:10"
+      ],
+      "at": [
+       0,
+       35,
+       45
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "35 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump on to 4:10. Add the 2 jumps. Write the minutes.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "3:25",
+        "4:00",
+        "4:10"
+       ],
+       "at": [
+        0,
+        35,
+        45
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "35 min"
+        ],
+        [
+         1,
+         2,
+         "10 min"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "35 + 10 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many groups of 3.",
+  "steps": [
+   "Look at 3 + 3 + 3 + 3.",
+   "Each 3 is 1 group. Count the 3s.",
+   "So 3 + 3 + 3 + 3 = 4 × 3. Write 4."
+  ],
+  "why": "Adding the same number again and again is multiplying.",
+  "say": [
+   "Count the 3s.",
+   "4 groups of 3."
+  ],
+  "answer": "3 + 3 + 3 + 3 = 4 × 3.",
+  "pic": {
+   "fp": "3907a1",
+   "see": [
+    [
+     "Draw a row of 3 dots for the first 3.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 3,
+      "top": "3",
+      "on": 3
+     }
+    ],
+    [
+     "Draw a new row for each 3 in 3 + 3 + 3 + 3.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 3,
+      "top": "3"
+     }
+    ],
+    [
+     "So count the rows of 3. Write the number in the box.",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 3,
+       "top": "3",
+       "side": "?"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 3 + 3 + 3 = ? × 3"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how long the pieces left are in total.",
+  "steps": [
+   "Find the pieces left: 9 − 5 = 4.",
+   "Each piece is 1/4 m: 4 × 1/4 = 4/4.",
+   "Change the fourths to whole meters.",
+   "So 4/4 = 1. The pieces left are 1 m long in total."
+  ],
+  "why": "4 fourths of a meter make 1 whole meter.",
+  "say": [
+   "4 pieces are left.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "The pieces left are 1 m long in total.",
+  "pic": {
+   "fp": "q55fr0",
+   "make": [
+    [
+     "Cut 9 paper strips. Each strip is 1/4 of a meter long.",
+     {
+      "k": "cards",
+      "items": [
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m"
+      ],
+      "w": 5
+     }
+    ],
+    [
+     "Sara uses 5 pieces. Move 5 strips away.",
+     {
+      "k": "cards",
+      "items": [
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m",
+       "1/4 m"
+      ],
+      "w": 5,
+      "dim": [
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     }
+    ],
+    [
+     "Lay the strips that are left end to end. Measure them with a meter stick.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1/4 m",
+          "o"
+         ],
+         [
+          1,
+          "1/4 m",
+          "o"
+         ],
+         [
+          1,
+          "1/4 m",
+          "o"
+         ],
+         [
+          1,
+          "1/4 m",
+          "o"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1/4 m, 9 and 5.",
+     {
+      "k": "story",
+      "nums": [
+       "1/4 m",
+       "9 pieces",
+       "5 pieces"
+      ],
+      "q": "How long are the pieces left in total?"
+     }
+    ],
+    [
+     "Draw 9 equal pieces. Each one is 1/4 m.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          8,
+          "9 pieces"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Sara uses 5 pieces. Cross out 5. 9 − 5 = 4 pieces are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o"
+         ],
+         [
+          1,
+          "1/4",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "1/4",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "1/4",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "1/4",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "1/4",
+          "o",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 left"
+         ],
+         [
+          4,
+          8,
+          "5 used"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Start at 0. Make 4 jumps of 1/4 m.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.25,
+      "fmt": "f4",
+      "lab": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1.25,
+       1.5,
+       1.75,
+       2
+      ],
+      "ask": [
+       1
+      ],
+      "jumps": [
+       [
+        0.0,
+        0.25,
+        "1/4"
+       ],
+       [
+        0.25,
+        0.5,
+        "1/4"
+       ],
+       [
+        0.5,
+        0.75,
+        "1/4"
+       ],
+       [
+        0.75,
+        1.0,
+        "1/4"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write where the last jump lands. That is the length in meters.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.25,
+      "fmt": "f4",
+      "lab": [
+       0,
+       0.25,
+       0.5,
+       0.75,
+       1.25,
+       1.5,
+       1.75,
+       2
+      ],
+      "ask": [
+       1
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "4 × 1/4"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

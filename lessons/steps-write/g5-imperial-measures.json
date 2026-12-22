@@ -194,7 +194,244 @@
    "Imperial: pound, ounce, inch.",
    "Circle the imperial units."
   ],
-  "answer": "Circle pound, ounce and inch."
+  "answer": "Circle pound, ounce and inch.",
+  "pic": {
+   "fp": "1299mkm",
+   "make": [
+    [
+     "Fill a 1-liter jug. Read the scale. 1 liter is 1,000 milliliters.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1000,
+        "step": 100,
+        "lab": 500,
+        "lev": 1000,
+        "unit": "mL",
+        "t": "1 liter"
+       }
+      ]
+     }
+    ],
+    [
+     "Take a 1-foot ruler. Count the inches. 1 foot is 12 inches, not 10.",
+     {
+      "k": "rule",
+      "hi": 12,
+      "unit": "in"
+     }
+    ],
+    [
+     "Look at a scale in ounces. Once around is 1 pound: 16 ounces, not 10.",
+     {
+      "k": "dial",
+      "max": 16,
+      "step": 1,
+      "lab": 4,
+      "unit": "ounces"
+     }
+    ],
+    [
+     "Put the 6 word cards on the table. Make 2 groups: metric and imperial.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "gram",
+        "pound",
+        "ounce",
+        "liter",
+        "inch",
+        "kilometer"
+       ],
+       "w": 3
+      },
+      {
+       "k": "tab",
+       "head": [
+        "metric",
+        "imperial"
+       ],
+       "rows": [
+        [
+         "?",
+         "?"
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "How many small units make 1 big unit? Read the table.",
+     {
+      "k": "tab",
+      "head": [
+       "1 big unit",
+       "small units"
+      ],
+      "rows": [
+       [
+        "1 kilometer",
+        "1,000 meters"
+       ],
+       [
+        "1 liter",
+        "1,000 milliliters"
+       ],
+       [
+        "1 kilogram",
+        "1,000 grams"
+       ],
+       [
+        "1 foot",
+        "12 inches"
+       ],
+       [
+        "1 pound",
+        "16 ounces"
+       ]
+      ]
+     }
+    ],
+    [
+     "Metric units go in 10s, 100s and 1,000s. Look at the top 3 rows.",
+     {
+      "k": "tab",
+      "head": [
+       "1 big unit",
+       "small units"
+      ],
+      "rows": [
+       [
+        "1 kilometer",
+        "1,000 meters"
+       ],
+       [
+        "1 liter",
+        "1,000 milliliters"
+       ],
+       [
+        "1 kilogram",
+        "1,000 grams"
+       ],
+       [
+        "1 foot",
+        "12 inches"
+       ],
+       [
+        "1 pound",
+        "16 ounces"
+       ]
+      ],
+      "hr": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "Imperial units use other numbers, like 12 and 16. Look at the last 2 rows.",
+     {
+      "k": "tab",
+      "head": [
+       "1 big unit",
+       "small units"
+      ],
+      "rows": [
+       [
+        "1 kilometer",
+        "1,000 meters"
+       ],
+       [
+        "1 liter",
+        "1,000 milliliters"
+       ],
+       [
+        "1 kilogram",
+        "1,000 grams"
+       ],
+       [
+        "1 foot",
+        "12 inches"
+       ],
+       [
+        "1 pound",
+        "16 ounces"
+       ]
+      ],
+      "hr": [
+       3,
+       4
+      ]
+     }
+    ],
+    [
+     "Read each card. Find its unit in the table. Is its number 1,000?",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "1 big unit",
+        "small units"
+       ],
+       "rows": [
+        [
+         "1 kilometer",
+         "1,000 meters"
+        ],
+        [
+         "1 liter",
+         "1,000 milliliters"
+        ],
+        [
+         "1 kilogram",
+         "1,000 grams"
+        ],
+        [
+         "1 foot",
+         "12 inches"
+        ],
+        [
+         "1 pound",
+         "16 ounces"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "gram",
+        "pound",
+        "ounce",
+        "liter",
+        "inch",
+        "kilometer"
+       ],
+       "w": 3
+      }
+     ]
+    ],
+    [
+     "So circle every unit that does not go in 10s, 100s or 1,000s.",
+     {
+      "k": "cards",
+      "items": [
+       "gram",
+       "pound",
+       "ounce",
+       "liter",
+       "inch",
+       "kilometer"
+      ],
+      "w": 3
+     }
+    ]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: 240 ounces in pounds.",
@@ -226,7 +463,149 @@
    "96 ounces = 6 pounds.",
    "Write >."
   ],
-  "answer": "14 pounds > 96 ounces. Write >."
+  "answer": "14 pounds > 96 ounces. Write >.",
+  "pic": {
+   "fp": "1iaxy8v",
+   "make": [
+    [
+     "1 cube is 1 ounce. Put 16 cubes in a bag. That is 1 pound.",
+     {
+      "k": "grp",
+      "n": 1,
+      "as": "cube",
+      "names": "1 pound",
+      "each": 16
+     }
+    ],
+    [
+     "Take 96 cubes. Put 16 in each bag. You fill 6 bags.",
+     {
+      "k": "grp",
+      "n": 6,
+      "as": "cube",
+      "names": "1 pound",
+      "each": 16
+     }
+    ],
+    [
+     "Put 14 bags in one row. Put your 6 bags in a row under them. Look at the rows.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 14,
+       "as": "sq",
+       "top": "14 pounds"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 14,
+       "on": 6,
+       "as": "sq",
+       "top": "96 ounces"
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 pound is 16 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 pound",
+        "n": [
+         16,
+         1,
+         "1",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut 96 ounces into groups of 16: 96 ÷ 16 = 6. That is 6 pounds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "6 pounds",
+        "n": [
+         6,
+         16,
+         "16",
+         "o"
+        ],
+        "top": "96 ounces"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 14 pounds on the same scale. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "14 pounds",
+        "n": [
+         14,
+         16,
+         "16",
+         "g"
+        ]
+       },
+       {
+        "lab": "96 ounces",
+        "n": [
+         6,
+         16,
+         "16",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the sign: <, > or =.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "14 pounds",
+         "n": [
+          14,
+          16,
+          "16",
+          "g"
+         ]
+        },
+        {
+         "lab": "96 ounces",
+         "n": [
+          6,
+          16,
+          "16",
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 pounds ? 96 ounces"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is 1 inch exactly 2.5 cm?",
@@ -241,7 +620,145 @@
    "≈ means about.",
    "Circle False."
   ],
-  "answer": "False. 1 inch ≈ 2.5 cm (about, not exactly)."
+  "answer": "False. 1 inch ≈ 2.5 cm (about, not exactly).",
+  "pic": {
+   "fp": "tl4vrv",
+   "make": [
+    [
+     "Take a ruler with inches and centimeters. Find 1 inch.",
+     {
+      "k": "rule",
+      "hi": 3,
+      "unit": "in",
+      "mark": [
+       [
+        1,
+        "1 inch"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut a strip 1 inch long. Put it on the centimeter side.",
+     {
+      "k": "rule",
+      "hi": 4,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       2.54,
+       "1 inch strip"
+      ]
+     }
+    ],
+    [
+     "Find 2.5 cm: 2 cm and 5 small marks. Look closely. Does the strip end exactly there?",
+     {
+      "k": "rule",
+      "hi": 3,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       2.54,
+       "1 inch strip"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 inch and 2.5 cm, one under the other. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 inch",
+        "parts": [
+         [
+          2.54,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "2.5 cm",
+        "parts": [
+         [
+          2.5,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look much closer. Exactly, 1 inch is 2.54 cm.",
+     {
+      "k": "line",
+      "lo": 2.4,
+      "hi": 2.6,
+      "step": 0.01,
+      "lab": [
+       2.4,
+       2.5,
+       2.6
+      ],
+      "fmt": "d2",
+      "pts": [
+       [
+        2.5,
+        "2.5 cm",
+        "g"
+       ],
+       [
+        2.54,
+        "1 inch",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Read the signs. = means exactly. ≈ means about.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "=",
+        "exactly the same"
+       ],
+       [
+        "≈",
+        "about the same"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then write why.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 inch ≈ 2.5 cm"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: 20 feet in inches.",
@@ -256,7 +773,165 @@
    "Big to small: multiply.",
    "20 feet = 240 inches."
   ],
-  "answer": "20 feet = 20 × 12 = 240 inches."
+  "answer": "20 feet = 20 × 12 = 240 inches.",
+  "pic": {
+   "fp": "xuu8uq",
+   "make": [
+    [
+     "Take a 1-foot ruler. Look at the end: 1 foot is 12 inches.",
+     {
+      "k": "rule",
+      "hi": 12,
+      "unit": "in"
+     }
+    ],
+    [
+     "Put 10 rulers end to end. 10 × 12 = 120 inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "10 feet = 120 inches",
+        "n": [
+         10,
+         12,
+         "12",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 10 more rulers. Now you have 20 feet. Join the 2 rows.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "10 feet",
+        "n": [
+         10,
+         12,
+         "12",
+         "o"
+        ]
+       },
+       {
+        "lab": "10 feet",
+        "n": [
+         10,
+         12,
+         "12",
+         "g"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 foot. It is 12 inches long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 foot",
+        "n": [
+         12,
+         1,
+         "1",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 20 feet: 20 equal parts. Write 12 in each part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20 feet",
+        "n": [
+         20,
+         12,
+         "12",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count 10 parts: 10 × 12 = 120. The other 10 parts are the same.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20 feet",
+        "n": [
+         20,
+         12,
+         "12",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "120"
+         ],
+         [
+          10,
+          19,
+          "120"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many inches are in all 20 parts.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "20 feet",
+         "n": [
+          20,
+          12,
+          "12",
+          "o"
+         ],
+         "under": [
+          [
+           0,
+           9,
+           "120"
+          ],
+          [
+           10,
+           19,
+           "120"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 × 12 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: <, > or = for 26 gallons and 200 pints.",
@@ -272,7 +947,164 @@
    "26 gallons = 208 pints.",
    "Write >."
   ],
-  "answer": "26 gallons > 200 pints. Write >."
+  "answer": "26 gallons > 200 pints. Write >.",
+  "pic": {
+   "fp": "19mu7xj",
+   "make": [
+    [
+     "Take a 1-gallon jug. Fill it with a 1-pint cup. It takes 8 cups.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 8,
+        "step": 1,
+        "lev": 8,
+        "unit": "pt",
+        "t": "1 gallon"
+       }
+      ]
+     }
+    ],
+    [
+     "Make 25 cards. Each card is 1 gallon: 8 pints. 25 × 8 = 200 pints.",
+     {
+      "k": "grp",
+      "n": 25,
+      "as": "txt",
+      "t": "8"
+     }
+    ],
+    [
+     "You need 26 gallons. Put 1 more card. Is it more or less than 200 pints now?",
+     {
+      "k": "grp",
+      "n": 26,
+      "as": "txt",
+      "t": "8",
+      "ring": [
+       25
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 gallon is 8 pints.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 gallon",
+        "n": [
+         8,
+         1,
+         "1 pt",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "26 gallons is 25 gallons and 1 more. 25 × 8 = 200, and 1 × 8 = 8.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "26 gallons",
+        "parts": [
+         [
+          200,
+          "25 × 8 = 200",
+          "o"
+         ],
+         [
+          8,
+          "8",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 200 pints on the same scale. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "26 gallons",
+        "parts": [
+         [
+          200,
+          "25 × 8 = 200",
+          "o"
+         ],
+         [
+          8,
+          "8",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "200 pints",
+        "parts": [
+         [
+          200,
+          "200",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the sign: <, > or =.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "26 gallons",
+         "parts": [
+          [
+           200,
+           "25 × 8 = 200",
+           "o"
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "200 pints",
+         "parts": [
+          [
+           200,
+           "200",
+           "p"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "26 gallons ? 200 pints"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: the gallons in the tank, then the pints.",
@@ -287,7 +1119,178 @@
    "Multiply by 8.",
    "4 gallons = 32 pints."
   ],
-  "answer": "4 gallons = 4 × 8 = 32 pints."
+  "answer": "4 gallons = 4 × 8 = 32 pints.",
+  "pic": {
+   "fp": "17fuqwc",
+   "make": [
+    [
+     "Take a paper strip. It is the full tank: 16 gallons.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "16 gallons",
+        "parts": [
+         [
+          16,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Fold it into 4 equal parts. Color 1 part: one quarter has water.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "16 gallons",
+        "n": [
+         4,
+         4,
+         "",
+         "b"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "water"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "One part is 4 gallons. Take 4 gallon jugs. Put 8 cubes in each: 1 cube is 1 pint. Count the pints.",
+     {
+      "k": "grp",
+      "n": 4,
+      "as": "cube",
+      "names": "1 gallon",
+      "c": "b",
+      "each": 8
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 16 gallons and one quarter.",
+     {
+      "k": "story",
+      "nums": [
+       "16 gallons",
+       "one quarter"
+      ],
+      "q": "How much is in the tank? Write gallons, then pints."
+     }
+    ],
+    [
+     "Draw the tank as a bar. Cut it into 4 equal parts. One quarter has water.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "16 gallons",
+        "n": [
+         4,
+         4,
+         "",
+         "b"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "water"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share 16 into the 4 parts. Each part is 16 ÷ 4 = 4 gallons.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "16 gallons",
+        "n": [
+         4,
+         4,
+         "4",
+         "b"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "water"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the 4 gallons bigger. Each gallon is 8 pints.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "4 gallons",
+        "n": [
+         4,
+         8,
+         "8 pints",
+         "b"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the gallons. Then write 4 groups of 8 pints.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "4 gallons",
+         "n": [
+          4,
+          8,
+          "8 pints",
+          "b"
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 8 = ? pints"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: <, > or = for 3 feet and 40 inches.",
@@ -303,7 +1306,198 @@
    "3 feet = 36 inches.",
    "Write <."
   ],
-  "answer": "3 feet < 40 inches. Write <."
+  "answer": "3 feet < 40 inches. Write <.",
+  "pic": {
+   "fp": "1kus0b2",
+   "make": [
+    [
+     "Take a 1-foot ruler. Look at the end: 1 foot is 12 inches.",
+     {
+      "k": "rule",
+      "hi": 12,
+      "unit": "in"
+     }
+    ],
+    [
+     "Put 3 rulers end to end: 3 feet.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 feet",
+        "n": [
+         3,
+         12,
+         "12 inches",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut a strip 40 inches long. Put it under the rulers. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 feet",
+        "n": [
+         3,
+         12,
+         "12 inches",
+         "o"
+        ]
+       },
+       {
+        "lab": "strip",
+        "parts": [
+         [
+          40,
+          "40 inches",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 foot is 12 inches: jump 12.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 42,
+      "step": 2,
+      "lab": [
+       0,
+       12
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 foot"
+       ]
+      ]
+     }
+    ],
+    [
+     "3 feet is 3 jumps of 12: 3 × 12 = 36 inches.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 42,
+      "step": 2,
+      "lab": [
+       0,
+       12,
+       24,
+       36
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 foot"
+       ],
+       [
+        12,
+        24,
+        "1 foot"
+       ],
+       [
+        24,
+        36,
+        "1 foot"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark 40 inches on the same line. Which is farther from 0?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 42,
+      "step": 2,
+      "lab": [
+       0,
+       12,
+       24,
+       36,
+       40
+      ],
+      "jumps": [
+       [
+        0,
+        12,
+        "1 foot"
+       ],
+       [
+        12,
+        24,
+        "1 foot"
+       ],
+       [
+        24,
+        36,
+        "1 foot"
+       ]
+      ],
+      "ring": [
+       40
+      ]
+     }
+    ],
+    [
+     "So write the sign: <, > or =.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 42,
+       "step": 2,
+       "lab": [
+        0,
+        12,
+        24,
+        36,
+        40
+       ],
+       "jumps": [
+        [
+         0,
+         12,
+         "1 foot"
+        ],
+        [
+         12,
+         24,
+         "1 foot"
+        ],
+        [
+         24,
+         36,
+         "1 foot"
+        ]
+       ],
+       "ring": [
+        40
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 feet ? 40 inches"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We find: Sara's height in inches, then about how many cm.",
@@ -319,7 +1513,312 @@
    "Each inch is about 2.5 cm.",
    "About 155 cm."
   ],
-  "answer": "Sara is 62 inches tall. That is about 155 cm."
+  "answer": "Sara is 62 inches tall. That is about 155 cm.",
+  "pic": {
+   "fp": "14hq8jq",
+   "make": [
+    [
+     "Put 5 rulers end to end: 5 feet. Each ruler is 12 inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          2,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "5 feet"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put a 2-inch strip at the end. Now you have Sara's height. Count the inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "5 feet"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put a 1-inch strip on the cm side of a ruler. It is about 2.5 cm long.",
+     {
+      "k": "rule",
+      "hi": 6,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       2.54,
+       "1 inch"
+      ]
+     }
+    ],
+    [
+     "Put a 2-inch strip on the cm side. It is about 5 cm long.",
+     {
+      "k": "rule",
+      "hi": 6,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       5.08,
+       "2 inches"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 5 feet, 2 inches and 2.5 cm.",
+     {
+      "k": "story",
+      "nums": [
+       "5 feet",
+       "2 inches",
+       "1 inch ≈ 2.5 cm"
+      ],
+      "q": "How tall is Sara in inches? About how many cm?"
+     }
+    ],
+    [
+     "Draw 5 feet: 5 × 12 = 60 inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          2,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "60 inches"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the 2 inches more. Add: 60 + 2 = 62 inches.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "62 inches",
+        "parts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "60 inches"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Each inch is about 2.5 cm. Multiply 60 inches first, then 2 inches.",
+     {
+      "k": "area",
+      "w": [
+       60,
+       2
+      ],
+      "h": [
+       2.5
+      ],
+      "wl": [
+       "60 inches",
+       "2 inches"
+      ],
+      "hl": [
+       "2.5 cm"
+      ],
+      "cells": [
+       [
+        "150",
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the inches. Then add 150 and 5 to find about how many cm.",
+     [
+      {
+       "k": "area",
+       "w": [
+        60,
+        2
+       ],
+       "h": [
+        2.5
+       ],
+       "wl": [
+        "60 inches",
+        "2 inches"
+       ],
+       "hl": [
+        "2.5 cm"
+       ],
+       "cells": [
+        [
+         "150",
+         "5"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "150 + 5 = ? cm"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-10": {
   "goal": "We find: 2 pounds 4 ounces in ounces.",
@@ -334,7 +1833,174 @@
    "2 pounds = 32 ounces.",
    "Join: 36 ounces."
   ],
-  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces."
+  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces.",
+  "pic": {
+   "fp": "pxggry",
+   "make": [
+    [
+     "1 cube is 1 ounce. Put 16 cubes in a bag. That is 1 pound.",
+     {
+      "k": "grp",
+      "n": 1,
+      "as": "cube",
+      "names": "1 pound",
+      "each": 16
+     }
+    ],
+    [
+     "Make 2 bags: 2 pounds.",
+     {
+      "k": "grp",
+      "n": 2,
+      "as": "cube",
+      "names": "1 pound",
+      "each": 16
+     }
+    ],
+    [
+     "Put 4 more cubes beside the bags. Count all the cubes.",
+     {
+      "k": "grp",
+      "n": 3,
+      "as": "cube",
+      "names": [
+       "1 pound",
+       "1 pound",
+       "4 ounces"
+      ],
+      "each": [
+       16,
+       16,
+       4
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2 pounds and 4 ounces.",
+     {
+      "k": "story",
+      "nums": [
+       "2 pounds",
+       "4 ounces"
+      ],
+      "q": "How many ounces is that?"
+     }
+    ],
+    [
+     "Draw 2 pounds. Each pound is 16 ounces: 2 × 16 = 32.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16,
+          "16 oz",
+          "o"
+         ],
+         [
+          16,
+          "16 oz",
+          "o"
+         ],
+         [
+          4,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "2 pounds"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the 4 ounces at the end.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16,
+          "16 oz",
+          "o"
+         ],
+         [
+          16,
+          "16 oz",
+          "o"
+         ],
+         [
+          4,
+          "4 oz",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "2 pounds"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the parts and write the ounces.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           16,
+           "16 oz",
+           "o"
+          ],
+          [
+           16,
+           "16 oz",
+           "o"
+          ],
+          [
+           4,
+           "4 oz",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "2 pounds"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 + 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 2,450 ÷ 5 = ?",
@@ -395,5 +2061,88 @@
    "16 × 3 = 48."
   ],
   "answer": "16 × 3 = 48."
+ },
+ "pre-2": {
+  "goal": "We decide: which unit is metric.",
+  "steps": [
+   "Metric units go in 10s, 100s and 1,000s.",
+   "1 foot is 12 inches. 1 pound is 16 ounces. These are imperial.",
+   "1 meter is 100 centimeters.",
+   "So centimeters go in 100s. They are metric. Circle centimeter."
+  ],
+  "why": "Metric units are based on 10s. 100 centimeters make 1 meter.",
+  "say": [
+   "Metric units go in 10s.",
+   "100 centimeters make 1 meter.",
+   "Circle centimeter."
+  ],
+  "answer": "Centimeter is metric.",
+  "pic": {
+   "fp": "x7lm19",
+   "see": [
+    [
+     "Look at how many small units make 1 big unit.",
+     {
+      "k": "tab",
+      "head": [
+       "1 big unit",
+       "small units"
+      ],
+      "rows": [
+       [
+        "1 foot",
+        "12 inches"
+       ],
+       [
+        "1 meter",
+        "100 centimeters"
+       ],
+       [
+        "1 pound",
+        "16 ounces"
+       ]
+      ]
+     }
+    ],
+    [
+     "Metric units go in 10s, 100s and 1,000s. Read the numbers: 12, 100, 16.",
+     {
+      "k": "tab",
+      "head": [
+       "1 big unit",
+       "small units"
+      ],
+      "rows": [
+       [
+        "1 foot",
+        "12 inches"
+       ],
+       [
+        "1 meter",
+        "100 centimeters"
+       ],
+       [
+        "1 pound",
+        "16 ounces"
+       ]
+      ],
+      "hc": [
+       1
+      ]
+     }
+    ],
+    [
+     "So circle the word from the row that goes in 100s.",
+     {
+      "k": "cards",
+      "items": [
+       "foot",
+       "centimeter",
+       "pound"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

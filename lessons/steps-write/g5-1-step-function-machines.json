@@ -276,5 +276,400 @@
   ],
   "answer": "The rule is × 5.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: what undoes + 9.",
+  "steps": [
+   "Start with 5: 5 + 9 = 14.",
+   "We want to go back from 14 to 5.",
+   "The jump back is the same size, the other way.",
+   "So − 9 undoes + 9: 14 − 9 = 5."
+  ],
+  "why": "Subtracting undoes adding. We are back at the start.",
+  "say": [
+   "Add 9, then go back.",
+   "Same size, other way.",
+   "Subtracting undoes adding."
+  ],
+  "answer": "− 9 undoes + 9.",
+  "pic": {
+   "fp": "1fhf991",
+   "see": [
+    [
+     "Start at 5. Do + 9. We land on 14.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "lab": [
+       0,
+       5,
+       14
+      ],
+      "jumps": [
+       [
+        5,
+        14,
+        "+ 9"
+       ]
+      ]
+     }
+    ],
+    [
+     "Go back from 14 to 5. The jump back is the same size.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 1,
+      "lab": [
+       0,
+       5,
+       14
+      ],
+      "jumps": [
+       [
+        5,
+        14,
+        "+ 9"
+       ],
+       [
+        14,
+        5,
+        "?",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the operation that takes us back to the start.",
+     {
+      "k": "mach",
+      "in": "5",
+      "ops": [
+       "+ 9"
+      ],
+      "out": "14",
+      "back": [
+       "?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing number in 12 × ? = 84.",
+  "steps": [
+   "Ask: how many 12s make 84?",
+   "Count in 12s: 12, 24, 36, 48, 60, 72, 84.",
+   "Count the 12s you said.",
+   "So 84 ÷ 12 = 7, and 12 × 7 = 84. The missing number is 7."
+  ],
+  "why": "× and ÷ undo each other. 84 ÷ 12 tells how many 12s are in 84.",
+  "say": [
+   "How many 12s make 84?",
+   "84 ÷ 12 is 7."
+  ],
+  "answer": "The missing number is 7.",
+  "pic": {
+   "fp": "yjbbjt",
+   "see": [
+    [
+     "12 × ? = 84 asks: how many 12s make 84? Draw a line from 0 to 84.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 84,
+      "step": 12,
+      "lab": 12
+     }
+    ],
+    [
+     "Count in 12s. Draw one jump for each 12 until you land on 84.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        12,
+        "12"
+       ],
+       [
+        12,
+        24,
+        "12"
+       ],
+       [
+        24,
+        36,
+        "12"
+       ],
+       [
+        36,
+        48,
+        "12"
+       ],
+       [
+        48,
+        60,
+        "12"
+       ],
+       [
+        60,
+        72,
+        "12"
+       ],
+       [
+        72,
+        84,
+        "12"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Write how many 12s make 84.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 84,
+       "step": 12,
+       "lab": 12,
+       "jumps": [
+        [
+         0,
+         12,
+         "12"
+        ],
+        [
+         12,
+         24,
+         "12"
+        ],
+        [
+         24,
+         36,
+         "12"
+        ],
+        [
+         36,
+         48,
+         "12"
+        ],
+        [
+         48,
+         60,
+         "12"
+        ],
+        [
+         60,
+         72,
+         "12"
+        ],
+        [
+         72,
+         84,
+         "12"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 × ? = 84"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: which of 9, 13, 21 and 29 are prime?",
+  "steps": [
+   "9 = 3 × 3. It has more than 2 factors. Not prime.",
+   "13 has only the factors 1 and 13. Prime.",
+   "21 = 3 × 7. Not prime.",
+   "29 has only the factors 1 and 29. Prime.",
+   "So circle 13 and 29."
+  ],
+  "why": "A prime number has exactly 2 factors: 1 and itself.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "1 and itself.",
+   "13 and 29 are prime."
+  ],
+  "answer": "13 and 29 are prime numbers.",
+  "pic": {
+   "fp": "1j22jci",
+   "see": [
+    [
+     "Make rows of dots. 9 makes 3 rows of 3. 21 makes 3 rows of 7. Nothing is left over.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 3,
+       "top": "9"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "top": "21"
+      }
+     ]
+    ],
+    [
+     "Try 13 and 29. Rows of 2, 3 or 5 always leave some over. Only 1 long row works.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Dots",
+        "rows of 2",
+        "rows of 3",
+        "rows of 5"
+       ],
+       "rows": [
+        [
+         "13",
+         "1 left",
+         "1 left",
+         "3 left"
+        ],
+        [
+         "29",
+         "1 left",
+         "2 left",
+         "4 left"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 13,
+       "top": "13 in 1 row"
+      }
+     ]
+    ],
+    [
+     "So circle each number of dots that makes only 1 row.",
+     {
+      "k": "cards",
+      "items": [
+       "9",
+       "13",
+       "21",
+       "29"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We decide: which of 2, 4, 6 and 9 are common factors of 12 and 18?",
+  "steps": [
+   "Factors of 12: 1, 2, 3, 4, 6, 12.",
+   "Factors of 18: 1, 2, 3, 6, 9, 18.",
+   "4 is only a factor of 12. 9 is only a factor of 18.",
+   "So circle 2 and 6. They are in both lists."
+  ],
+  "why": "A common factor divides both numbers with nothing left over.",
+  "say": [
+   "A common factor is in both lists.",
+   "2 and 6 divide 12.",
+   "2 and 6 divide 18."
+  ],
+  "answer": "2 and 6 are common factors of 12 and 18.",
+  "pic": {
+   "fp": "n6cnwv",
+   "see": [
+    [
+     "12 dots make 1 × 12, 2 × 6 and 3 × 4. The factors of 12 are 1, 2, 3, 4, 6, 12.",
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 6,
+       "side": "2",
+       "top": "6"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 4,
+       "side": "3",
+       "top": "4"
+      }
+     ]
+    ],
+    [
+     "18 dots make 1 × 18, 2 × 9 and 3 × 6. The factors of 18 are 1, 2, 3, 6, 9, 18.",
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 9,
+       "side": "2",
+       "top": "9"
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 6,
+       "side": "3",
+       "top": "6"
+      }
+     ]
+    ],
+    [
+     "So circle each number that is in both lists.",
+     [
+      {
+       "k": "tab",
+       "head": null,
+       "rows": [
+        [
+         "12",
+         "1",
+         "2",
+         "3",
+         "4",
+         "6",
+         "12"
+        ],
+        [
+         "18",
+         "1",
+         "2",
+         "3",
+         "6",
+         "9",
+         "18"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "cards",
+       "items": [
+        "2",
+        "4",
+        "6",
+        "9"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

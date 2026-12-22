@@ -335,5 +335,283 @@
    "180° − 25° = 155°."
   ],
   "answer": "b) 155°"
+ },
+ "youdo-6": {
+  "goal": "We find: the 2 angles on the straight line.",
+  "steps": [
+   "The small angle is 1 part. The big angle is 3 parts. That is 4 equal parts.",
+   "4 parts make 180°.",
+   "Find 1 part: 180 ÷ 4 = 45.",
+   "The big angle is 3 parts.",
+   "So 3 × 45 = 135. The angles are 45° and 135°."
+  ],
+  "why": "3 times as big means 3 equal parts next to 1 part.",
+  "say": [
+   "1 part and 3 parts.",
+   "4 parts make 180 degrees.",
+   "I divide 180 by 4."
+  ],
+  "answer": "The angles are 45° and 135°.",
+  "pic": {
+   "fp": "zt2cpt",
+   "make": [
+    [
+     "Cut a paper half circle. The straight edge is a straight line: 180°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        180,
+        "180°",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold it in half. Fold it in half again. Open it. You have 4 equal angles.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        45,
+        "",
+        "y"
+       ],
+       [
+        45,
+        "",
+        "y"
+       ],
+       [
+        45,
+        "",
+        "y"
+       ],
+       [
+        45,
+        "",
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Color 1 angle orange. Color the other 3 green. The green angle is 3 times the orange one.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        45,
+        "1",
+        "o"
+       ],
+       [
+        45,
+        "1",
+        "g"
+       ],
+       [
+        45,
+        "1",
+        "g"
+       ],
+       [
+        45,
+        "1",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "The 4 equal angles share 180°. Find how big 1 of them is.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        45,
+        "?",
+        "o"
+       ],
+       [
+        45,
+        "",
+        "g"
+       ],
+       [
+        45,
+        "",
+        "g"
+       ],
+       [
+        45,
+        "",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle straight line and 3 times.",
+     {
+      "k": "story",
+      "nums": [
+       "straight line",
+       "3 times"
+      ],
+      "q": "Find both angles."
+     }
+    ],
+    [
+     "Draw 1 part for the small angle. The big angle is 3 times as big: 3 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "small",
+        "parts": [
+         [
+          1,
+          "1 part",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "big",
+        "parts": [
+         [
+          1,
+          "1 part",
+          "g"
+         ],
+         [
+          1,
+          "1 part",
+          "g"
+         ],
+         [
+          1,
+          "1 part",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the parts together on 1 bar. A straight line is 180°. There are 4 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180°",
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "small"
+         ],
+         [
+          1,
+          3,
+          "big"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find 1 part first: 180 ÷ 4. Put that number in every part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180°",
+        "parts": [
+         [
+          1,
+          "?",
+          "o"
+         ],
+         [
+          1,
+          "?",
+          "g"
+         ],
+         [
+          1,
+          "?",
+          "g"
+         ],
+         [
+          1,
+          "?",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "small"
+         ],
+         [
+          1,
+          3,
+          "big"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the small angle, 1 part, and the big angle, 3 parts.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        45,
+        "?",
+        "o"
+       ],
+       [
+        135,
+        "?",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

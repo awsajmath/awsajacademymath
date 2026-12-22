@@ -162,7 +162,75 @@
    "4 × 9 = 36.",
    "9 × 4 = 36."
   ],
-  "answer": "Yes. 4 × 9 = 36 and 9 × 4 = 36."
+  "answer": "Yes. 4 × 9 = 36 and 9 × 4 = 36.",
+  "pic": {
+   "fp": "1dbowur",
+   "make": [
+    [
+     "Take 36 cubes.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 12,
+      "as": "cube"
+     }
+    ],
+    [
+     "Make groups of 4. Use all the cubes. Is any cube left over?",
+     {
+      "k": "grp",
+      "n": 9,
+      "each": 4,
+      "as": "cube",
+      "c": "b"
+     }
+    ],
+    [
+     "Put the cubes together again. Now make groups of 9. Is any cube left over?",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 9,
+      "as": "cube",
+      "c": "b"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 36 squares in rows of 4. How many rows are there?",
+     {
+      "k": "arr",
+      "r": 9,
+      "c": 4,
+      "as": "sq",
+      "top": "4",
+      "side": "?"
+     }
+    ],
+    [
+     "Draw 36 squares in rows of 9. How many rows are there?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 9,
+      "as": "sq",
+      "top": "9",
+      "side": "?"
+     }
+    ],
+    [
+     "So write the missing numbers. Circle Yes if both facts make 36.",
+     {
+      "k": "eq",
+      "rows": [
+       "4 × ? = 36",
+       "9 × ? = 36"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the first five common multiples of 3 and 12.",
@@ -195,7 +263,280 @@
    "24, 48, 72, 96.",
    "The towers are 72 or 96 cm."
   ],
-  "answer": "The towers are 72 cm or 96 cm tall."
+  "answer": "The towers are 72 cm or 96 cm tall.",
+  "pic": {
+   "fp": "w32h15",
+   "make": [
+    [
+     "Scott uses 3 cm blocks. Dana uses 8 cm blocks. Lay one of each side by side.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Scott",
+        "n": [
+         1,
+         3,
+         "3",
+         "g"
+        ]
+       },
+       {
+        "lab": "Dana",
+        "n": [
+         1,
+         8,
+         "8",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add one block at a time to the shorter tower.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Scott",
+        "n": [
+         5,
+         3,
+         "3",
+         "g"
+        ]
+       },
+       {
+        "lab": "Dana",
+        "n": [
+         2,
+         8,
+         "8",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The towers first match at 24 cm: 8 blocks of 3 cm and 3 blocks of 8 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Scott",
+        "n": [
+         8,
+         3,
+         "3",
+         "g"
+        ],
+        "top": "24 cm"
+       },
+       {
+        "lab": "Dana",
+        "n": [
+         3,
+         8,
+         "8",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add 24 cm more to both. They match again, at 48 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Scott",
+        "n": [
+         16,
+         3,
+         "3",
+         "g"
+        ],
+        "top": "48 cm"
+       },
+       {
+        "lab": "Dana",
+        "n": [
+         6,
+         8,
+         "8",
+         "o"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3 cm, 8 cm, 50 cm and 100 cm.",
+     {
+      "k": "story",
+      "nums": [
+       "3 cm",
+       "8 cm",
+       "50 cm",
+       "100 cm"
+      ],
+      "q": "How tall are the towers?"
+     }
+    ],
+    [
+     "Jump in 3s above the line and in 8s under it. They first land together at 24.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       3,
+       6,
+       8,
+       12,
+       16,
+       21,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        3,
+        "3"
+       ],
+       [
+        3,
+        6,
+        "3"
+       ],
+       [
+        6,
+        9,
+        "3"
+       ],
+       [
+        9,
+        12,
+        "3"
+       ],
+       [
+        12,
+        15,
+        "3"
+       ],
+       [
+        15,
+        18,
+        "3"
+       ],
+       [
+        18,
+        21,
+        "3"
+       ],
+       [
+        21,
+        24,
+        "3"
+       ],
+       [
+        0,
+        8,
+        "8",
+        "b"
+       ],
+       [
+        8,
+        16,
+        "8",
+        "b"
+       ],
+       [
+        16,
+        24,
+        "8",
+        "b"
+       ]
+      ],
+      "ring": [
+       24
+      ]
+     }
+    ],
+    [
+     "Every 24 cm the towers match again. Jump in 24s.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 100,
+      "step": 2,
+      "lab": [
+       0,
+       24,
+       48,
+       100
+      ],
+      "jumps": [
+       [
+        0,
+        24,
+        "24"
+       ],
+       [
+        24,
+        48,
+        "24"
+       ],
+       [
+        48,
+        72,
+        "24"
+       ],
+       [
+        72,
+        96,
+        "24"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade the part taller than 50 cm and shorter than 100 cm.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        50,
+        100,
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the heights where the jumps land in the shaded part.",
+     {
+      "+": 1,
+      "ask": [
+       72,
+       96
+      ],
+      "lab": [
+       0,
+       24,
+       48
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the first 3 common multiples of 4 and 8.",
@@ -289,9 +630,9 @@
   "steps": [
    "The same number is the first common multiple of 10 and 8.",
    "Count in 10s: 10, 20, 30, 40.",
-   "Check each in the 8s: 8, 16, 24, 32, 40.",
-   "Packs: 40 ÷ 10 = 4. 40 ÷ 8 = 5.",
-   "So the same number is 40: 4 packs of hot dogs and 5 packs of buns."
+   "Count in 8s: 8, 16, 24, 32, 40.",
+   "Find the first number in both lists. Divide it by 10 and by 8 for the packs.",
+   "So the same number is 40. 40 ÷ 10 = 4 packs of hot dogs and 40 ÷ 8 = 5 packs of buns."
   ],
   "why": "40 is the first common multiple of 10 and 8.",
   "say": [
@@ -299,7 +640,219 @@
    "It is 40.",
    "4 hot dog packs, 5 bun packs."
   ],
-  "answer": "The same number is 40: 4 packs of hot dogs and 5 packs of buns."
+  "answer": "The same number is 40: 4 packs of hot dogs and 5 packs of buns.",
+  "pic": {
+   "fp": "1pdrkkw",
+   "make": [
+    [
+     "Lay a pack of 10 hot dogs. Lay a pack of 8 buns under it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Hot dogs",
+        "n": [
+         1,
+         10,
+         "10",
+         "o"
+        ]
+       },
+       {
+        "lab": "Buns",
+        "n": [
+         1,
+         8,
+         "8",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "There are fewer buns. Add 1 pack of buns. Now there are fewer hot dogs.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Hot dogs",
+        "n": [
+         1,
+         10,
+         "10",
+         "o"
+        ]
+       },
+       {
+        "lab": "Buns",
+        "n": [
+         2,
+         8,
+         "8",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add packs to the shorter row. 3 packs make 30 hot dogs. 4 packs make 32 buns.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Hot dogs",
+        "n": [
+         3,
+         10,
+         "10",
+         "o"
+        ]
+       },
+       {
+        "lab": "Buns",
+        "n": [
+         4,
+         8,
+         "8",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Keep adding a pack to the shorter row. Stop when the rows are the same length.",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle packs of 10 and packs of 8.",
+     {
+      "k": "story",
+      "nums": [
+       "packs of 10",
+       "packs of 8"
+      ],
+      "q": "What is the smallest same number?"
+     }
+    ],
+    [
+     "Each pack of hot dogs is a jump of 10. Jump above the line.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 44,
+      "step": 2,
+      "lab": [
+       0,
+       10,
+       20,
+       30
+      ],
+      "jumps": [
+       [
+        0,
+        10,
+        "10"
+       ],
+       [
+        10,
+        20,
+        "10"
+       ],
+       [
+        20,
+        30,
+        "10"
+       ],
+       [
+        30,
+        40,
+        "10"
+       ]
+      ]
+     }
+    ],
+    [
+     "Each pack of buns is a jump of 8. Jump under the line.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        10,
+        "10"
+       ],
+       [
+        10,
+        20,
+        "10"
+       ],
+       [
+        20,
+        30,
+        "10"
+       ],
+       [
+        30,
+        40,
+        "10"
+       ],
+       [
+        0,
+        8,
+        "8",
+        "b"
+       ],
+       [
+        8,
+        16,
+        "8",
+        "b"
+       ],
+       [
+        16,
+        24,
+        "8",
+        "b"
+       ],
+       [
+        24,
+        32,
+        "8",
+        "b"
+       ],
+       [
+        32,
+        40,
+        "8",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the first place where both jumps land. That is the same number.",
+     {
+      "+": 1,
+      "ask": [
+       40
+      ]
+     }
+    ],
+    [
+     "So write that number. Count the jumps above and the jumps under for the packs.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
@@ -333,5 +886,312 @@
    "4,350 + 2,775 = 7,125."
   ],
   "answer": "4,350 + 2,775 = 7,125."
+ },
+ "pre-0": {
+  "goal": "We find: the missing number in the 7s.",
+  "steps": [
+   "The numbers go up by 7: 7, 14.",
+   "The missing number is 7 more than 14.",
+   "So 14 + 7 = 21. The missing number is 21. Check: 21 + 7 = 28."
+  ],
+  "why": "Each multiple of 7 is 7 more than the one before.",
+  "say": [
+   "We count in 7s.",
+   "14 and 7 more is 21."
+  ],
+  "answer": "The missing number is 21.",
+  "pic": {
+   "fp": "1034sn",
+   "see": [
+    [
+     "Start at 0. Jump in 7s: 7, 14.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 35,
+      "step": 1,
+      "lab": [
+       0,
+       7,
+       14,
+       28,
+       35
+      ],
+      "jumps": [
+       [
+        0,
+        7,
+        "7"
+       ],
+       [
+        7,
+        14,
+        "7"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 7 more from 14.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        7,
+        "7"
+       ],
+       [
+        7,
+        14,
+        "7"
+       ],
+       [
+        14,
+        21,
+        "7"
+       ]
+      ],
+      "ask": [
+       21
+      ]
+     }
+    ],
+    [
+     "So write the number where this jump lands. The next jump must land on 28.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        7,
+        "7"
+       ],
+       [
+        7,
+        14,
+        "7"
+       ],
+       [
+        14,
+        21,
+        "7"
+       ],
+       [
+        21,
+        28,
+        "7"
+       ],
+       [
+        28,
+        35,
+        "7"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is 12 a factor or a multiple of 3?",
+  "steps": [
+   "Count in 3s: 3, 6, 9, 12.",
+   "12 is in the 3 times table: 4 × 3 = 12.",
+   "A number in the 3 times table is a multiple of 3.",
+   "So 12 is a multiple of 3."
+  ],
+  "why": "A factor goes into a number. A multiple is in its times table.",
+  "say": [
+   "4 × 3 = 12.",
+   "3 is a factor of 12.",
+   "12 is a multiple of 3."
+  ],
+  "answer": "12 is a multiple of 3.",
+  "pic": {
+   "fp": "1aebrcu",
+   "see": [
+    [
+     "Draw rows of 3 dots. Count in 3s: 3, 6, 9, 12.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 3,
+      "as": "dot",
+      "side": "4",
+      "top": "3"
+     }
+    ],
+    [
+     "3 goes into 12: it is a factor. What is 12?",
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 3,
+       "as": "dot",
+       "side": "4",
+       "top": "3"
+      },
+      {
+       "k": "cards",
+       "items": [
+        [
+         "factor",
+         "goes into a number"
+        ],
+        [
+         "multiple",
+         "is in the times table"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the word that tells what 12 is.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 3 = 12",
+        "12 is a ? of 3"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        [
+         "factor",
+         "goes into a number"
+        ],
+        [
+         "multiple",
+         "is in the times table"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the larger decimal, 0.6 or 0.45.",
+  "steps": [
+   "0.6 is 6 tenths. That is 60 hundredths.",
+   "0.45 is 45 hundredths.",
+   "60 hundredths is more than 45 hundredths.",
+   "So circle a) 0.6."
+  ],
+  "why": "Compare the same size parts: 60 hundredths and 45 hundredths.",
+  "say": [
+   "0.6 is 60 hundredths.",
+   "0.45 is 45 hundredths.",
+   "0.6 is larger."
+  ],
+  "answer": "0.6 is larger than 0.45.",
+  "pic": {
+   "fp": "1p0umtv",
+   "see": [
+    [
+     "0.6 is 6 tenths. Shade 6 columns. That is 60 small squares.",
+     {
+      "k": "sq100",
+      "n": [
+       60,
+       0
+      ],
+      "names": [
+       "0.6",
+       "0.45"
+      ]
+     }
+    ],
+    [
+     "0.45 is 45 hundredths. Shade 45 small squares.",
+     {
+      "+": 1,
+      "n": [
+       60,
+       45
+      ]
+     }
+    ],
+    [
+     "So circle the decimal that covers more of its square.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the fraction equal to 1 half.",
+  "steps": [
+   "Half of 3 is 1 and a half. 2 thirds is more than 1 half.",
+   "Half of 6 is 3. 3 sixths is 1 half.",
+   "Half of 5 is 2 and a half. 3 fifths is more than 1 half.",
+   "So circle b) 3 sixths."
+  ],
+  "why": "3 is half of 6, and 3 sixths cover the same part as 1 half.",
+  "say": [
+   "Half of 6 is 3.",
+   "3 sixths is equal to 1 half."
+  ],
+  "answer": "3 sixths is equal to 1 half.",
+  "pic": {
+   "fp": "v69lrq",
+   "see": [
+    [
+     "Draw a bar. Cut it into 2 equal parts. Shade 1 half.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw the other bars the same length. Shade 2 thirds, 3 sixths and 3 fifths.",
+     {
+      "+": 1,
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ],
+       [
+        2,
+        3,
+        "2/3"
+       ],
+       [
+        3,
+        6,
+        "3/6"
+       ],
+       [
+        3,
+        5,
+        "3/5"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fraction that ends at the same place as 1 half.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  }
 }
