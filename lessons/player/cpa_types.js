@@ -21385,6 +21385,9 @@
      draw-line (Draw the (vertical) line of symmetry), all-lines (Draw all the lines of symmetry. Write how many.),
      complete (Complete the shape on a grid), shade (Shade squares to make the pattern symmetrical), distance (How many squares
      from the dot to the line?), reflect-axis (G5: a shape's vertices reflected in the x-axis or y-axis, no picture).
+     warm-up (How many lines of symmetry does a square have?).
+     Every step has a picture in the same view (one pad for all the steps of a problem); marks are sized from the shape they sit
+     on; 1 fold arrow at a time; "?" stands beside the shape, never on it. The last step only says to write, circle or check.
      No step or picture shows where a line of symmetry is, a new vertex, a shaded square, a count, or Yes / No. */
   let syN = 0;
   const SY_GRID = /^#(aab6c2|8a9bb0|c9d3de)$/i;
@@ -21437,16 +21440,43 @@
   const syItem = it => `<g transform="translate(${+it.tf.x.toFixed(2)},${+it.tf.y.toFixed(2)}) scale(${+it.tf.s.toFixed(4)})">${it.html}</g>`;
   // the card's picture redrawn with marks on top (in the picture's own units); o.pad widens the view
   function syPic(R, over, o) {
-    o = o || {}; const p = o.pad || 0, v = [R.vb[0] - p, R.vb[1] - p, R.vb[2] + 2 * p, R.vb[3] + 2 * p];
+    o = o || {}; const p = Array.isArray(o.pad) ? o.pad : Array(4).fill(o.pad || 0), v = [R.vb[0] - p[0], R.vb[1] - p[1], R.vb[2] + p[0] + p[2], R.vb[3] + p[1] + p[3]];   // pad: one number, or left, top, right, bottom
     const k = Math.min(1, 560 / v[2], 300 / v[3]), W = Math.round(v[2] * k), H = Math.round(v[3] * k);
     const body = R.items.filter(it => !(o.hideDash && R.dashed.includes(it))).map(syItem).join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${v.map(n => +n.toFixed(2)).join(' ')}" width="${W}" height="${H}" class="cpa-svg" role="img">${defs}${body}${over || ''}</svg>`;
   }
   const syU = R => Math.max(1, Math.max(R.vb[2], R.vb[3]) / 300);   // marks grow with the picture
   const syQ = (R, x, y, sz) => txt(+x.toFixed(1), +y.toFixed(1), '?', { size: Math.round(Math.max(30, (sz || 40) * syU(R))), fill: '#6E4300' });
-  // a ? outside the grid, on the side still to draw (never on a square or a vertex the child marks)
-  const syQOut = (R, dir, M, sg, s) => { const u = syU(R); return dir === 'v' ? syQ(R, M - sg * 1.5 * s, R.vb[1] - 19 * u, 34) : syQ(R, R.vb[0] + R.vb[2] + 19 * u, M - sg * 1.5 * s, 34); };
-  const syArc = (R, a, b, c) => `<path d="M${a.map(n => n.toFixed(1)).join(' ')}Q${c.map(n => n.toFixed(1)).join(' ')} ${b.map(n => n.toFixed(1)).join(' ')}" fill="none" stroke="${GOLD}" stroke-width="${(4.5 * syU(R)).toFixed(1)}" marker-end="url(#cpaAh)"/>`;
+  // marks on a small shape are smaller: sized from the shape's own box
+  const syUs = (R, sh) => { const b = syBB(sh.pts); return Math.min(syU(R), Math.max(.45 * syU(R), Math.min(b.w, b.h) / 200)); };
+  const syQB = (R, sz) => txt(+(R.vb[0] + R.vb[2] + 24 * syU(R)).toFixed(1), +(R.vb[1] + R.vb[3] / 2).toFixed(1), '?', { size: Math.round((sz || 44) * syU(R)), fill: '#6E4300' });   // beside the picture, on the right
+  const syEdge = (R, sh, col, w) => syItem(Object.assign({}, sh, { html: sh.html.replace(/\sfill="[^"]*"/, '').replace(/\sstroke(-width)?="[^"]*"/g, '').replace(/^<(\w+)/, `<$1 fill="none" stroke="${col}" stroke-width="${(w / sh.tf.s).toFixed(1)}"`) }));
+  // 1 fold arrow on a shape: 'v' left over right, 'h' top over bottom, 'd' corner over corner
+  function syFold1(R, sh, k) {
+    const b = syBB(sh.pts), u = syUs(R, sh), a = b.w * .3, c = b.h * .3;
+    return k === 'v' ? syArc(R, [b.cx - a, b.cy], [b.cx + a, b.cy], [b.cx, b.cy - b.h * .36], u) : k === 'h' ? syArc(R, [b.cx, b.cy - c], [b.cx, b.cy + c], [b.cx + b.w * .36, b.cy], u)
+      : syArc(R, [b.cx + a * .75, b.cy - c * .75], [b.cx - a * .75, b.cy + c * .75], [b.cx - b.w * .2, b.cy - b.h * .2], u);
+  }
+  // how many lines of symmetry a polygon has (lines through the center and each corner or middle of a side)
+  function syLines(P) {
+    const n = P.length, c = [P.reduce((s, p) => s + p[0], 0) / n, P.reduce((s, p) => s + p[1], 0) / n], b = syBB(P), tol = Math.max(b.w, b.h) * .045, seen = [];
+    P.forEach((p, i) => { const q = P[(i + 1) % n]; [p, [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]].forEach(z => { const L = Math.hypot(z[0] - c[0], z[1] - c[1]); if (L < tol) return;
+      const d = [(z[0] - c[0]) / L, (z[1] - c[1]) / L], an = (Math.atan2(d[1], d[0]) + Math.PI) % Math.PI;
+      if (seen.some(t => Math.min(Math.abs(t - an), Math.PI - Math.abs(t - an)) < .05)) return;
+      if (P.every(v => { const t = (v[0] - c[0]) * d[0] + (v[1] - c[1]) * d[1], m = [c[0] + 2 * t * d[0] - (v[0] - c[0]) - 0, c[1] + 2 * t * d[1] - (v[1] - c[1])]; return P.some(w => Math.hypot(w[0] - m[0], w[1] - m[1]) < tol); })) seen.push(an); }); });
+    return seen.length;
+  }
+  // past the line: a dashed guide to the edge of the grid and a ? there (it does not show where to stop)
+  function sySide(R, p, ax, M) {
+    const u = syU(R), sg = Math.sign(M - p[ax]), G = ax ? R.gy : R.gx, end = sg > 0 ? G[G.length - 1] : G[0], a = p.slice(), b = p.slice(), q = p.slice(); a[ax] = M + sg * 3 * u; b[ax] = end; q[ax] = end + sg * 20 * u;
+    return `<path d="M${a.map(n => n.toFixed(1)).join(' ')}L${b.map(n => n.toFixed(1)).join(' ')}" fill="none" stroke="${GOLD}" stroke-width="${(4 * u).toFixed(1)}" stroke-dasharray="${8 * u} ${7 * u}"/>` + txt(+q[0].toFixed(1), +q[1].toFixed(1), '?', { size: Math.round(30 * u), fill: '#6E4300' });
+  }
+  // the paper folds over the line: an arrow from the drawn half to the empty side
+  function syOver(R, ln, dir, M, sg, s) {
+    const c = dir === 'v' ? (R.gy[0] + R.gy[R.gy.length - 1]) / 2 : (R.gx[0] + R.gx[R.gx.length - 1]) / 2, e = s * 1.4, h = s * 1.3, A = d => dir === 'v' ? [M + d, c] : [c, M + d];
+    return syArc(R, A(sg * e), A(-sg * e), dir === 'v' ? [M, c - h] : [c + h, M]);
+  }
+  const syArc = (R, a, b, c, u) => `<path d="M${a.map(n => n.toFixed(1)).join(' ')}Q${c.map(n => n.toFixed(1)).join(' ')} ${b.map(n => n.toFixed(1)).join(' ')}" fill="none" stroke="${GOLD}" stroke-width="${(4.5 * (u || syU(R))).toFixed(1)}" marker-end="url(#cpaAh)"/>`;
   // one side of a line, tinted gold, clipped to the shape: the part that folds over
   function syTint(R, sh, ln) {
     const [a, b] = [ln.a, ln.b], L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L]; let n = [-d[1], d[0]];
@@ -21462,7 +21492,7 @@
     if (n[0] > .01 || (Math.abs(n[0]) <= .01 && n[1] > 0)) n = [-n[0], -n[1]];
     const t = (bb.cx - a[0]) * d[0] + (bb.cy - a[1]) * d[1], Q = [a[0] + d[0] * t, a[1] + d[1] * t], k = Math.max(18 * syU(R), Math.min(bb.w, bb.h) * .3);
     const u = d[1] <= 0 ? d : [-d[0], -d[1]];
-    return syArc(R, [Q[0] + n[0] * k, Q[1] + n[1] * k], [Q[0] - n[0] * k, Q[1] - n[1] * k], [Q[0] + u[0] * k * 1.4, Q[1] + u[1] * k * 1.4]);
+    return syArc(R, [Q[0] + n[0] * k, Q[1] + n[1] * k], [Q[0] - n[0] * k, Q[1] - n[1] * k], [Q[0] + u[0] * k * 1.4, Q[1] + u[1] * k * 1.4], syUs(R, sh));
   }
   const syDot = (R, p, col, r) => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${((r || 7) * syU(R)).toFixed(1)}" fill="${col}" stroke="#fff" stroke-width="${(1.5 * syU(R)).toFixed(1)}"/>`;
   // a straight gold arrow with a dot on each square it crosses (no number)
@@ -21472,25 +21502,31 @@
     return s;
   }
   const syConvex = P => { let sg = 0; for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length], c = P[(i + 2) % P.length], z = (b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]); if (Math.abs(z) < 1e-6) continue; if (sg && Math.sign(z) !== sg) return false; sg = Math.sign(z); } return true; };
-  // a small coordinate grid (G5) with a shape, for reflect-axis
-  function syAxes(P, ax, step2) {
-    const c = 21, N = 6, O = [24 + N * c, 16 + N * c], X = x => O[0] + x * c, Y = y => O[1] - y * c, W = 48 + 2 * N * c, H = 32 + 2 * N * c;
+  // a small coordinate grid (G5) with a shape, for reflect-axis; o.ax = the axis that is the fold line, o.run = count from
+  // these vertices to it, o.past = the dashed guide on the other side with a ? at the edge, o.q = a ? where a new shape goes
+  function syAxes(P, o) {
+    o = o || {}; const c = 24, N = 6, O = [40 + N * c, 34 + N * c], X = x => +(O[0] + x * c).toFixed(1), Y = y => +(O[1] - y * c).toFixed(1), W = 80 + 2 * N * c, H = 68 + 2 * N * c;
     let s = defs;
     for (let i = -N; i <= N; i++) s += `<line x1="${X(i)}" y1="${Y(-N)}" x2="${X(i)}" y2="${Y(N)}" stroke="#dde3ea" stroke-width="1.2"/><line x1="${X(-N)}" y1="${Y(i)}" x2="${X(N)}" y2="${Y(i)}" stroke="#dde3ea" stroke-width="1.2"/>`;
     s += `<line x1="${X(-N)}" y1="${O[1]}" x2="${X(N)}" y2="${O[1]}" stroke="${INK}" stroke-width="2.4"/><line x1="${O[0]}" y1="${Y(-N)}" x2="${O[0]}" y2="${Y(N)}" stroke="${INK}" stroke-width="2.4"/>`;
-    s += txt(X(N) + 2, O[1] - 12, 'x', { size: 18, fill: BLUE }) + txt(O[0] + 12, Y(N) + 2, 'y', { size: 18, fill: RED });
-    for (const a of ax) s += a === 'y' ? `<line x1="${O[0]}" y1="${Y(-N)}" x2="${O[0]}" y2="${Y(N)}" stroke="${GOLD}" stroke-width="5" stroke-dasharray="10 6"/>` : `<line x1="${X(-N)}" y1="${O[1]}" x2="${X(N)}" y2="${O[1]}" stroke="${GOLD}" stroke-width="5" stroke-dasharray="10 6"/>`;
+    s += txt(X(N) + 14, O[1], 'x', { size: 20, fill: INK }) + txt(O[0], Y(N) - 15, 'y', { size: 20, fill: INK });
+    if (o.ax) s += o.ax === 'y' ? `<line x1="${O[0]}" y1="${Y(-N)}" x2="${O[0]}" y2="${Y(N)}" stroke="${GOLD}" stroke-width="5" stroke-dasharray="10 6"/>` : `<line x1="${X(-N)}" y1="${O[1]}" x2="${X(N)}" y2="${O[1]}" stroke="${GOLD}" stroke-width="5" stroke-dasharray="10 6"/>`;
     s += `<polygon points="${P.map(p => X(p[0]) + ',' + Y(p[1])).join(' ')}" fill="#cfe3f7" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>`;
+    for (const p of o.run || []) { const n = o.ax === 'y' ? p[0] : p[1], at = k => o.ax === 'y' ? [X(k), Y(p[1])] : [X(p[0]), Y(k)], a = at(n), b = at(.12);
+      s += `<path d="M${a.join(' ')}L${b.join(' ')}" stroke="${GOLD}" stroke-width="3.6" marker-end="url(#cpaAh)"/>`; for (let k = 1; k < n; k++) { const d = at(k); s += `<circle cx="${d[0]}" cy="${d[1]}" r="3.6" fill="${GOLD}"/>`; }
+      if (o.past) { const e = at(-N), z = at(0), q = at(-N - .75); s += `<path d="M${z.join(' ')}L${e.join(' ')}" stroke="${GOLD}" stroke-width="3.4" stroke-dasharray="7 6"/>` + txt(q[0], q[1], '?', { size: 24, fill: '#6E4300' }); } }
     P.forEach(p => { s += `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4.5" fill="${INK}"/>`; });
-    const bb = syBB(P), q = (x, y) => txt(X(x), Y(y), '?', { size: 30, fill: '#6E4300' });
-    if (!ax.length) return svg(W, H, s);
-    if (ax[0] === 'y') s += q(-bb.cx, bb.cy); else s += q(bb.cx, -bb.cy);
-    if (step2) s += q(-bb.cx, -bb.cy);
+    if (o.ring) s += `<circle cx="${X(P[0][0])}" cy="${Y(P[0][1])}" r="11" fill="none" stroke="${GOLD}" stroke-width="3.6"/>`;
+    for (const q of o.q || []) s += txt(X(3.5 * q[0]), Y(3.5 * q[1]), '?', { size: 40, fill: '#6E4300' });
     return svg(W, H, s);
   }
   T.push({ id: 'symmetry', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (quick && /^G[1-5]$/.test(G) && /^(?:Symmetry|Shapes?|Geometry)?\s*(?:How many lines of symmetry does a square have\?|A square has lines? of symmetry\.)$/.test(t.replace(/\s+/g, ' ').trim())) {   // a warm-up in any lesson, no picture on the card
+      const pts = [[200, 40], [400, 40], [400, 240], [200, 240]], md = [[300, 40], [400, 140], [300, 240], [200, 140]], d = (q, r, f) => `<circle cx="${q[0]}" cy="${q[1]}" r="${r}" fill="${f}" stroke="#fff" stroke-width="1.5"/>`;
+      return { type: 'symmetry', kind: 'warm-up', make: [], see: [{ text: 'Picture folding the square straight down, straight across and corner to corner. Count each fold where the 2 halves fit.', pic: () => svg(640, 280, `<polygon points="${pts.map(q => q.join(',')).join(' ')}" fill="#cfe3f7" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` + pts.map(q => d(q, 9, GOLD)).join('') + md.map(q => d(q, 7, INK)).join('') + txt(470, 140, '?', { size: 48, fill: '#6E4300' })) }] };
+    }
     if (!/^G[1-5]$/.test(G) || !/symmetr|reflection/.test(L)) return null;
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★]*/, '').replace(/^\d+\.\s+(?=Complete)/, '').replace(/^★+\s*/, '').replace(/\s+/g, ' ').trim();
@@ -21511,14 +21547,17 @@
         extra = `<line x1="${bb.cx}" y1="${ln.a[1]}" x2="${bb.cx}" y2="${ln.b[1]}" stroke="${MUTE}" stroke-width="${4 * u}" stroke-dasharray="${10 * u} ${7 * u}"/>`; }
       else if (!ln) return null;
       const bb = syBB(sh.pts), side = Math.abs(ln.a[0] - ln.b[0]) < .5 ? 'left' : Math.abs(ln.a[1] - ln.b[1]) < .5 ? 'top' : 'one';
-      const p0 = () => syPic(R, extra, { pad: 6 }), pT = () => syPic(R, syTint(R, sh, ln) + extra + syFold(R, sh, ln), { pad: 6 });
-      const pQ = () => syPic(R, extra + syQ(R, bb.x1 + 6 * syU(R), bb.y0 + 10 * syU(R)), { pad: 18 * syU(R) });
+      const u = syU(R), PD = [8 * u, 8 * u, 48 * u, 8 * u], V = over => () => syPic(R, over, { pad: PD });
+      const p0 = V(extra), pT = V(syTint(R, sh, ln) + extra + syFold(R, sh, ln)), pE = V(syTint(R, sh, ln) + extra + (sh.curve ? syEdge(R, sh, GOLD, 6 * u) : sh.pts.map(p => syDot(R, p, GOLD, 8)).join(''))), pQ = V(extra + syQB(R)), p00 = V('');
+      const edge = sh.curve ? 'all around the edge' : 'each corner and each edge', gp = side === 'one' ? 'gold part' : `gold ${side} part`;
       kind = 'fold-check'; const lnW = fv ? 'that line' : 'the dashed line';
-      make = [{ text: `Trace the ${name} on paper and cut it out. ${fv ? 'Fold it straight down the middle.' : 'Draw the line on it too.'}`, pic: p0 },
-        { text: `${fv ? 'Look' : 'Fold it on the line. Look'}: do the 2 parts fit exactly on top of each other?`, pic: pT }];
-      see = [fv ? { text: `Picture a line straight down the middle of the ${name}. It cuts the ${name} into 2 parts.`, pic: p0 } : { text: 'The dashed line cuts the shape into 2 parts.', pic: p0 },
-        { text: `Picture the gold ${side === 'one' ? '' : side + ' '}part folding over ${lnW}. Check ${sh.curve ? 'all around the edge' : 'each corner and each edge'}.`, pic: pT },
-        { text: `So circle Yes if the 2 parts fit exactly. Circle No if they do not.${ftail ? ' Then finish the sentence.' : ''}`, pic: pQ }];
+      const tl = ftail ? ' Then finish the sentence.' : '';
+      make = [{ text: g1 ? `Trace the ${name}. Cut it out.` : `Trace the ${name} on paper and cut it out.`, pic: fv ? p00 : p0 },
+        fv ? { text: 'Fold it straight down the middle.', pic: pT } : { text: 'Draw the dashed line on it.', pic: p0 }].concat(fv ? [] : [{ text: 'Fold it on the line.', pic: pT }], [{ text: g1 ? 'Look: do the 2 parts fit exactly?' : 'Look: do the 2 parts fit exactly on top of each other?', pic: pE }]);
+      see = g1 ? [{ text: fv ? `Picture a line straight down the ${name}.` : 'The line cuts the shape into 2 parts.', pic: p0 },
+        { text: `Picture the ${gp} folding over.`, pic: pT }, { text: `Check ${edge}.`, pic: pE }, { text: `So circle Yes or No.${tl}`, pic: pQ }]
+        : [{ text: 'The dashed line cuts the shape into 2 parts.', pic: p0 }, { text: `Picture the ${gp} folding over the dashed line.`, pic: pT },
+          { text: `Check ${edge}. Do the 2 parts fit exactly?`, pic: pE }, { text: `So circle Yes or No.${tl}`, pic: pQ }];
       qk = { text: `Fold the ${name} on ${lnW} in your mind. Check ${sh.curve ? 'all around the edge' : 'each corner'}: do the 2 parts fit exactly?`, pic: pT };
     }
     // ---- halves: 2 shapes side by side, no line
@@ -21526,10 +21565,11 @@
       if (!R || R.odd || R.dashed.length || R.cells.length || R.dots.length || R.texts.length || R.shapes.length !== 2 || R.shapes.some(s => s.tag !== 'polygon')) return null;
       const [A1, B1] = R.shapes.slice().sort((p, q) => syBB(p.pts).cx - syBB(q.pts).cx), a = syBB(A1.pts), b = syBB(B1.pts), u = syU(R);
       if (a.x1 > b.x0) return null;
-      const pic = () => syPic(R, syArc(R, [a.cx, a.y0 + a.h * .25], [b.cx, b.y0 + b.h * .25], [(a.cx + b.cx) / 2, Math.min(a.y0, b.y0) - 14 * u]), { pad: 16 * u });
+      const pic = () => syPic(R, syArc(R, [a.cx, a.y0 + a.h * .25], [b.cx, b.y0 + b.h * .25], [(a.cx + b.cx) / 2, Math.min(a.y0, b.y0) - 14 * u], .6 * u), { pad: 16 * u });
       kind = 'halves';
-      make = [{ text: 'Cut out the left half. Flip it over like a page.', pic }, { text: 'Put it on top of the right half. Do they fit exactly?' }];
-      see = [{ text: 'Picture the left half flipping over onto the right half.', pic }, { text: 'Check each corner and each edge.' }, { text: 'So say Yes if they fit exactly, or No if they do not.' }];
+      const dots = () => syPic(R, R.shapes.map(q => q.pts.map(p => syDot(R, p, GOLD, 5)).join('')).join(''), { pad: 16 * u });
+      make = [{ text: 'Cut out the left half.', pic: dots }, { text: 'Flip it over like a page.', pic }, { text: 'Put it on the right half. Do they fit?', pic }];
+      see = [{ text: 'Picture the left half flipping over.', pic }, { text: 'Check each corner and each edge.', pic: dots }, { text: 'So say Yes or No.', pic: dots }];
       qk = { text: 'Flip the left half over in your mind. Put it on the right half. Do they fit exactly?', pic };
     }
     // ---- draw-line: shapes with no line yet
@@ -21537,18 +21577,20 @@
       if (!R || R.odd || R.dashed.length || R.cells.length || R.gx.length || R.dots.length) return null;
       const shs = R.shapes.filter(s => s.tag === 'polygon' || s.curve); if (!shs.length || shs.length !== R.shapes.length || (m[2] ? shs.length < 2 : !m[1] && shs.length !== 1)) return null;
       if (R.texts.some(x => !/^[A-F]$/.test(x.s))) return null;
-      const vert = !!m[1], u = syU(R), many = shs.length > 1, it = many ? 'each shape' : 'the shape';
-      const arcs = both => shs.map(s => { const b = syBB(s.pts); let o = syArc(R, [b.cx - b.w * .28, b.cy], [b.cx + b.w * .28, b.cy], [b.cx, b.cy - b.h * .32]);
-        if (both) o += syArc(R, [b.cx, b.cy - b.h * .28], [b.cx, b.cy + b.h * .28], [b.cx + b.w * .32, b.cy]); return o; }).join('');
-      const corners = () => syPic(R, shs.filter(s => !s.curve).map(s => s.pts.map(p => syDot(R, p, GOLD, 6)).join('')).join(''), { pad: 8 * u });
-      const qs = () => syPic(R, shs.map(s => { const b = syBB(s.pts); return syQ(R, b.cx, b.cy); }).join(''), { pad: 8 * u });
+      const vert = !!m[1], u = syU(R), many = shs.length > 1, it = many ? 'each shape' : 'the shape', PD = [10 * u, 30 * u, 48 * u, 10 * u], V = over => () => syPic(R, over, { pad: PD });
+      const plain = V(''), fold = k => V(shs.map(s => syFold1(R, s, k)).join(''));
+      const check = V(shs.map(s => s.curve ? syEdge(R, s, GOLD, 5 * u) : s.pts.map(p => syDot(R, p, GOLD, Math.max(5.5, Math.max(syBB(s.pts).w, syBB(s.pts).h) * .035 / u))).join('')).join('')), qs = V(syQB(R));
+      const more = shs.some(s => s.curve ? (s.tag === 'circle' || s.tag === 'ellipse') : syLines(s.pts) > 1), crv = shs.some(s => s.curve), tl = m[3] ? ' Then finish the sentence.' : '';
       kind = 'draw-line';
-      make = [{ text: `Trace ${it} on paper and cut it out.`, pic: () => syPic(R, '', { pad: 8 * u }) },
-        { text: `Fold ${many ? 'each one' : 'it'} ${vert ? 'from left to right' : 'in half'}, so the 2 halves fit exactly. Open it and draw on the fold.`, pic: () => syPic(R, arcs(!vert), { pad: 8 * u }) }];
-      see = [vert ? { text: `A vertical line goes straight down. Picture folding the left half of ${it} onto the right half.`, pic: () => syPic(R, arcs(false), { pad: 8 * u }) }
-        : { text: `A line of symmetry can go straight down, straight across or from corner to corner. Try each fold on ${it} in your mind.`, pic: () => syPic(R, arcs(true), { pad: 8 * u }) },
-        { text: shs.some(s => s.curve) ? 'Check: the 2 halves must fit exactly, edge on edge.' : 'Check: the 2 halves must fit exactly, corner on corner.', pic: shs.some(s => !s.curve) ? corners : null },
-        { text: `So draw the line on ${it}.${m[3] ? ' Then finish the sentence.' : ''}`, pic: qs }];
+      make = [{ text: g1 ? `Trace ${it}. Cut it out.` : `Trace ${it} on paper and cut it out.`, pic: plain },
+        { text: vert ? `Fold ${many ? 'each one' : 'it'} from left to right.` : `Fold ${many ? 'each one' : 'it'} in half. Do the 2 halves fit exactly?`, pic: fold('v') }];
+      if (!vert) make.push({ text: 'If they do not fit, open it. Try another fold.', pic: fold('h') });
+      make.push({ text: 'Open it. Draw a line on the fold.', pic: qs });
+      see = vert ? [{ text: 'A vertical line goes straight down.', pic: plain }, { text: 'Picture the left half folding over the right half.', pic: fold('v') }]
+        : [{ text: `Look at ${it}. Where can it fold in half?`, pic: plain }, { text: 'Try straight down: fold left over right.', pic: fold('v') }, { text: 'Try straight across: fold top over bottom.', pic: fold('h') }, { text: 'Try corner to corner.', pic: fold('d') }];
+      see.push({ text: crv ? 'Check: do the 2 halves fit, edge on edge?' : 'Check: do the 2 halves fit, corner on corner?', pic: check });
+      if (!vert && more) see.push({ text: many ? 'Some shapes have more than 1 line. Draw 1.' : 'The shape has more than 1 line. Draw 1.', pic: plain });
+      see.push({ text: `So draw the line on ${it}.${tl}`, pic: qs });
     }
     // ---- all-lines: one convex polygon
     else if ((m = /^(?:A regular (\w+) has (\d+) sides\. )?Draw (?:all )?(?:the |its )?lines of symmetry(?: on the (square|rectangle|triangle|pentagon|hexagon|octagon))?\. Write how many\.(?: lines)?$/.exec(w))) {
@@ -21560,11 +21602,16 @@
       const marks = () => P.map(p => syDot(R, p, GOLD, 8)).join('') + mid.map(p => syDot(R, p, BLUE, 6.5)).join('');
       const nm = m[3] || (m[1] ? m[1] : 'shape');
       kind = 'all-lines';
-      make = [{ text: `Trace the ${nm} on paper and cut it out.`, pic: () => syPic(R, '', { pad: 8 * u }) },
-        { text: 'Fold it in half in as many ways as you can. Each fold where the 2 halves fit exactly is a line of symmetry. Draw along each fold.' }];
-      see = [{ text: `Find the center of the ${nm}. Every line of symmetry goes through the center.`, pic: () => syPic(R, ctr(), { pad: 8 * u }) },
-        { text: 'Mark each corner and the middle of each side. Try a line from each mark through the center. Check: do the 2 halves fit exactly?', pic: () => syPic(R, ctr() + marks(), { pad: 8 * u }) },
-        { text: 'So draw each line that fits. Count the lines and write how many.', pic: () => syPic(R, marks() + syQ(R, R.vb[0] + R.vb[2] - 18 * u, R.vb[1] + 18 * u), { pad: 8 * u }) }];
+      const PD = [10 * u, 10 * u, 48 * u, 10 * u], V = over => () => syPic(R, over, { pad: PD });
+      const rays = () => P.concat(mid).map(p => { const f = .62; return `<path d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}L${(c[0] + (p[0] - c[0]) * f).toFixed(1)} ${(c[1] + (p[1] - c[1]) * f).toFixed(1)}" stroke="${GOLD}" stroke-width="${(3.4 * u).toFixed(1)}" marker-end="url(#cpaAh)"/>`; }).join('');   // a start from every mark: which ones fit is the child's work
+      make = [{ text: `Trace the ${nm} on paper and cut it out.`, pic: V('') }, { text: 'Fold it in half. Do the 2 halves fit exactly?', pic: V(syFold1(R, sh, 'v')) }, { text: 'If they fit, open it. Draw a line on the fold.', pic: V('') },
+        { text: 'Turn the shape. Try every other fold.', pic: V(syFold1(R, sh, 'd')) }, { text: 'Count the lines you drew.', pic: V(syQB(R)) }];
+      see = [{ text: `Find the center of the ${nm}. Every line of symmetry goes through the center.`, pic: V(ctr()) },
+        { text: 'Mark each corner and the middle of each side.', pic: V(ctr() + marks()) },
+        { text: 'Try a line from each mark through the center.', pic: V(ctr() + rays() + marks()) },
+        { text: 'Check each line: do the 2 halves fit exactly?', pic: V(ctr() + rays() + marks()) },
+        { text: 'Draw each line that fits. Count them.', pic: V(ctr() + marks()) },
+        { text: 'So write how many lines.', pic: V(ctr() + marks() + syQB(R)) }];
     }
     // ---- complete: half a shape on a grid, a vertical or horizontal mirror line
     else if ((m = /^(?:Complete the (rectangle|triangle|shape|arrow|square)\.(?: (Count the squares from the line\.|Count the squares\.|Mark the vertex\. Then join\.|Name it\. It is an? ?\.?|Count\. sides and vertices))?)$/.exec(w))
@@ -21584,18 +21631,21 @@
       const foot = p => ax === 0 ? [M, p[1]] : [p[0], M];
       const vts = () => uniq.map(p => syDot(R, p, GOLD, 6)).join('') + on.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="${10 * u}" fill="none" stroke="${BLUE}" stroke-width="${3.5 * u}"/>`).join('');
       const runs = () => rowsF.map(p => syRun(R, p, foot(p), s)).join('');
-      const QO = () => syQOut(R, dir, M, sg, s), PD = 38 * u;
-      kind = 'complete'; const nm = m[1] === 'shape' ? 'shape' : m[1], vxs = g1 ? 'vertices (corners)' : 'vertices';
-      make = [{ text: 'Stand a small mirror on the dashed line. Look in the mirror: you see the other half.', pic: () => syPic(R, `<line x1="${ln.a[0]}" y1="${ln.a[1]}" x2="${ln.b[0]}" y2="${ln.b[1]}" stroke="#8ecae6" stroke-width="${12 * u}" stroke-opacity="0.7"/>`, { pad: 4 * u }) },
-        { text: 'Or fold the paper on the line. Trace the half through the paper, then open it.' }];
-      see = [{ text: `Find each ${vx} of the half. A vertex on the line stays where it is.`, pic: () => syPic(R, vts(), { pad: 4 * u }) },
-        { text: `Count the squares from each gold vertex straight ${dir === 'v' ? 'across' : sg < 0 ? 'down' : 'up'} to the line.`, pic: () => syPic(R, vts() + runs(), { pad: 4 * u }) },
-        { text: `Count the same number of squares on the other side of the line. Mark a new vertex there.`, pic: () => syPic(R, vts() + runs() + QO(), { pad: PD }) }];
-      const tail = m[2] || '';
-      const so = /^Name/.test(tail) ? 'So join the new vertices to finish the shape. Name it.' : /^Count\. sides/.test(tail) ? `So join the new ${vxs} to finish the shape. Count its sides and ${vxs}.`
-        : /^Mark the vertex/.test(tail) ? 'So mark the new vertex. Then join it to finish the triangle.' : /^Write the distances/.test(tail) ? `So finish the shape. Then write how many squares ${m[3]} and its reflection are from the line.`
-        : `So join the new ${vxs} to finish the ${nm}.`;
-      see.push({ text: so, pic: () => syPic(R, QO(), { pad: PD }) });
+      const PD = 40 * u, V = over => () => syPic(R, over, { pad: PD }), f0 = rowsF.slice().sort((a, b) => Math.abs(b[ax] - M) - Math.abs(a[ax] - M))[0], many = uniq.length > 1, how = dir === 'v' ? 'across' : sg < 0 ? 'down' : 'up';
+      kind = 'complete'; const nm = m[1] === 'shape' ? 'shape' : m[1], tail = m[2] || '';
+      const mir = V(`<line x1="${ln.a[0]}" y1="${ln.a[1]}" x2="${ln.b[0]}" y2="${ln.b[1]}" stroke="#8ecae6" stroke-width="${12 * u}" stroke-opacity="0.7"/>`), over = V(syOver(R, ln, dir, M, sg, s));
+      const one1 = syRun(R, f0, foot(f0), s), allPast = rowsF.map(p => sySide(R, p, ax, M)).join('');
+      make = [{ text: `Stand a small mirror on the ${g1 ? '' : 'dashed '}line.`, pic: mir }, { text: 'Look in the mirror: see the other half.', pic: mir }, { text: 'Fold the paper on the line.', pic: over }, { text: g1 ? 'Trace the half through the paper. Open it.' : 'Trace the half through the paper. Then open it.', pic: over }];
+      see = [{ text: `Find each ${vx} of the half.`, pic: V(vts()) }, { text: `A ${vx} on the line stays there.`, pic: V(vts()) },
+        { text: many ? `Take 1 gold vertex. Count the squares ${how} to the line.` : `Count the squares from the gold vertex ${how} to the line.`, pic: V(one1 + vts()) },
+        { text: 'Go past the line. Count the same number.', pic: V(one1 + sySide(R, f0, ax, M) + vts()) }, { text: 'Mark a new vertex there.', pic: V(one1 + sySide(R, f0, ax, M) + vts()) }];
+      if (many) see.push({ text: 'Do the same for each gold vertex.', pic: V(runs() + allPast + vts()) });
+      const end = V(allPast + vts());
+      see.push({ text: `Join the new ${many ? 'vertices' : 'vertex to the half'} with a ruler.`, pic: end });
+      if (/^Name/.test(tail)) see.push({ text: 'Look at the sides and corners of the whole shape.', pic: end }, { text: 'So write its name.', pic: end });
+      else if (/^Count\. sides/.test(tail)) see.push({ text: 'Count the sides. Then count the vertices.', pic: end }, { text: 'So write both numbers.', pic: end });
+      else if (/^Write the distances/.test(tail)) see.push({ text: `Look at ${m[3]} and its reflection. Count the squares from each to the line.`, pic: end }, { text: 'So write both distances.', pic: end });
+      else see.push({ text: `So check the ${nm}: do both sides match?`, pic: end });
     }
     // ---- shade: shaded squares on a grid, a vertical or horizontal mirror line
     else if ((m = /^Shade squares to make the (pattern|shape) symmetrical\.$/.exec(w))) {
@@ -21614,12 +21664,14 @@
       const run = c => { const p = ctr(c); return syRun(R, p, foot(p), s); };
       const row = ax === 0 ? 'row' : 'column';
       kind = 'shade';
-      make = [{ text: 'Stand a small mirror on the dashed line. Look at the blue squares in the mirror.', pic: () => syPic(R, `<line x1="${ln.a[0]}" y1="${ln.a[1]}" x2="${ln.b[0]}" y2="${ln.b[1]}" stroke="#8ecae6" stroke-width="${12 * u}" stroke-opacity="0.7"/>`, { pad: 4 * u }) },
-        { text: 'Or fold the paper on the line and press hard. Shade where each blue square lands.' }];
-      see = [{ text: `Take one blue square. Count the squares from it straight ${dir === 'v' ? 'across' : sg < 0 ? 'down' : 'up'} to the line.`, pic: () => syPic(R, ring(c0) + run(c0), { pad: 4 * u }) },
-        { text: `On the other side, count the same number of squares from the line, in the same ${row}. Shade that square.` },
-        { text: 'Do this for every blue square. A square next to the line gets a partner next to the line.', pic: () => syPic(R, R.cells.map(run).join(''), { pad: 4 * u }) },
-        { text: `So shade the new squares to finish the ${m[1]}.`, pic: () => syPic(R, syQOut(R, dir, M, sg, s), { pad: 38 * u }) }];
+      const PD = 40 * u, V = over => () => syPic(R, over, { pad: PD }), how = dir === 'v' ? 'across' : sg < 0 ? 'down' : 'up', near = R.cells.filter(c => Math.abs(ctr(c)[ax] - M) < s * .6), p1 = ring(c0) + run(c0), p2 = p1 + sySide(R, ctr(c0), ax, M);
+      const mir = V(`<line x1="${ln.a[0]}" y1="${ln.a[1]}" x2="${ln.b[0]}" y2="${ln.b[1]}" stroke="#8ecae6" stroke-width="${12 * u}" stroke-opacity="0.7"/>`), over = V(syOver(R, ln, dir, M, sg, s));
+      const seenR = [], sides2 = R.cells.filter(c => { const k = Math.round(ctr(c)[1 - ax]); if (seenR.includes(k)) return false; seenR.push(k); return true; }).map(c => sySide(R, ctr(c), ax, M)).join('');
+      make = [{ text: 'Stand a small mirror on the dashed line.', pic: mir }, { text: 'Look at the shaded squares in the mirror.', pic: mir }, { text: 'Fold the paper on the line. Press hard on each shaded square.', pic: over }, { text: 'Open it. Shade where each square lands.', pic: over }];
+      see = [{ text: `Take 1 shaded square. Count from it ${how} to the line: count every square, the shaded one too.`, pic: V(p1) },
+        { text: `Go past the line in the same ${row}. Count the same number of squares.`, pic: V(p2) }, { text: 'Shade the square where you stop.', pic: V(p2) }];
+      if (near.length && R.cells.length > 1) see.push({ text: 'A square next to the line gets a partner next to the line.', pic: V(near.map(ring).join('')) });
+      see.push({ text: 'Do the same for each shaded square.', pic: V(R.cells.map(ring).join('') + sides2) }, { text: `So check the ${m[1]}: do both sides match?`, pic: V(sides2) });
     }
     // ---- distance: squares from a dot (or point A) to the line
     else if ((m = /^How many squares from (?:the (line|dot)|([A-Z])) to (?:the (line|dot)|([A-Z]))\?$/.exec(w))) {
@@ -21640,8 +21692,7 @@
       const pic = () => syPic(R, lnFirst ? syRun(R, foot, d.c, s) : syRun(R, d.c, foot, s), { pad: 4 * syU(R) });
       kind = 'distance';
       const st = lnFirst ? `Start at the line. Count the squares straight across to ${nm}.` : `Start at ${nm}. Count the squares straight across to the line.`;
-      make = [{ text: 'Put your finger on the line. Move it one square at a time and count.' }];
-      see = [{ text: st, pic }, { text: 'So write how many squares.' }];
+      make = []; see = [{ text: st, pic }, { text: 'So write how many squares.', pic }];
       qk = { text: st, pic };
     }
     // ---- reflect-axis (G5): the vertices are given in the words
@@ -21649,14 +21700,19 @@
       if (G !== 'G5' || (m[4] && (m[4] === m[3] || m[5] !== 'last')) || (!m[4] && m[5] !== 'new')) return null;
       const P = [...m[2].matchAll(/\((\d+), (\d+)\)/g)].map(z => [+z[1], +z[2]]); if (P.length !== { square: 4, rectangle: 4, triangle: 3 }[m[1]] || P.some(p => p[0] > 6 || p[1] > 6 || !p[0] || !p[1])) return null;
       if (R && R.items.length) return null;
-      const a1 = m[3], a2 = m[4], stays = a => a === 'y' ? 'y' : 'x', flips = a => a === 'y' ? 'x' : 'y';
+      const a1 = m[3], a2 = m[4];
       kind = 'reflect-axis';
-      make = [{ text: `Draw axes on squared paper. Plot the ${m[1]}.`, pic: () => syAxes(P, [], false) },
-        { text: `Fold the paper on the ${a1}-axis. Mark where each vertex lands.${a2 ? ` Then fold on the ${a2}-axis.` : ''}` }];
-      see = [{ text: `In the ${a1}-axis, each vertex flips to the other side. It stays the same distance from the axis.`, pic: () => syAxes(P, [a1], false) },
-        { text: `The ${stays(a1)}-coordinate stays the same. The ${flips(a1)}-coordinate gets the opposite sign: 7 becomes −7, and −7 becomes 7.` }];
-      if (a2) see.push({ text: `Then reflect the new ${m[1]} in the ${a2}-axis. Now the ${stays(a2)}-coordinate stays and the ${flips(a2)}-coordinate gets the opposite sign.`, pic: () => syAxes(P, [a1, a2], true) });
-      see.push({ text: `So write the ${m[5]} vertices, in the same order.` });
+      const A = o => () => syAxes(P, o), v0 = `(${P[0][0]}, ${P[0][1]})`, dn = a => a === 'y' ? 'across' : 'down', ends = [...P].filter((p, i) => a1 === 'y' ? !P.some(q => q[1] === p[1] && q[0] > p[0]) : !P.some(q => q[0] === p[0] && q[1] > p[1]));
+      const q1 = a1 === 'y' ? [-1, 1] : [1, -1], fin = A({ ax: a2 || a1, q: a2 ? [q1, [-1, -1]] : [q1] });
+      make = [{ text: `Draw axes on squared paper. Plot the ${m[1]}.`, pic: A({}) }, { text: `Fold the paper on the ${a1}-axis.`, pic: A({ ax: a1 }) }, { text: 'Mark where each vertex lands. Join the marks.', pic: A({ ax: a1, q: [q1] }) }];
+      if (a2) make.push({ text: `Open it. Now fold on the ${a2}-axis. Mark where each new vertex lands.`, pic: fin });
+      see = [{ text: `Plot the ${m[1]} on a grid.`, pic: A({}) }, { text: `The ${a1}-axis is the mirror line.`, pic: A({ ax: a1 }) },
+        { text: `Start at ${v0}. Count the squares from the vertex ${dn(a1)} to the ${a1}-axis.`, pic: A({ ax: a1, ring: true, run: [P[0]] }) },
+        { text: 'Count the same number on the other side. Mark the new vertex.', pic: A({ ax: a1, ring: true, run: [P[0]], past: true }) },
+        { text: 'Do the same for each vertex. Join the new vertices.', pic: A({ ax: a1, run: ends, past: true }) }];
+      if (a2) see.push({ text: `Now the ${a2}-axis is the mirror line. Take the new ${m[1]}.`, pic: A({ ax: a2, q: [q1] }) },
+        { text: `Count from each new vertex to the ${a2}-axis. Count the same number on the other side.`, pic: fin });
+      see.push({ text: 'Read each new vertex: x first, then y.', pic: fin }, { text: `So write the ${m[5]} vertices in the same order.`, pic: fin });
     }
     if (!kind) return null;
     if (quick) { if (!qk) return null; return { type: 'symmetry', kind, make: [], see: [qk] }; }
