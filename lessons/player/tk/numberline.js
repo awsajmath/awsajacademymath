@@ -209,7 +209,7 @@
     if (!ans) { const m = /^warm-(\d+)$/.exec(key), w = m && Array.isArray(L.warm4) && L.warm4[+m[1]]; if (w && w.a) ans = txt(w.a); }
     if (!ans) { const h = String(((L.guideProblems || {})[key] || {}).html || ''); let m = h.match(/data-np="([^"]*)"/);
       if (m) { try { const a = JSON.parse(txt(m[1])).answer; if (a != null && a !== '') ans = String(a); } catch (e) { /* */ } }
-      if (!ans) { m = h.match(/Students say: ([\s\S]*?)<\/p>/i); if (m) ans = [...m[1].matchAll(/\[([^\]]+)\]/g)].map(x => txt(x[1])).join(' ; '); } }
+      if (!ans) { m = h.match(/Students say: ([\s\S]*?)<\/p>/i); if (m) ans = [...new Set([...m[1].split('|').pop().matchAll(/\[([^\]]+)\]/g)].map(x => txt(x[1])))].join(' ; '); } }   // the answer line only, each once: a blank can repeat
     const c = el.cloneNode(true);
     c.querySelectorAll('.answer, .a, .aval, .bar, .badge, .st, small').forEach(x => x.remove());
     c.querySelectorAll('.jbox, .sbox').forEach(x => { x.textContent = ' □ '; });

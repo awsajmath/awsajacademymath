@@ -1,12 +1,12 @@
 {
  "slug": "pk-grouping",
  "scripts": {
-  "71b6994670": "Touch each dot / *once*. | 1, 2, 3, 4. / [4] dots.",
+  "71b6994670": "Touch each dot / *once*. | 1, 2, 3, [4]. / [4] dots.",
   "8a22e62bbd": "A *triangle* / has 3 corners. | I circle / the [triangle].",
   "f82efe0360": "Line up the ends. / The *longer* one / goes further. | The [pink] ribbon / is longer.",
   "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
   "6bdd8f15ff": "Touch each raisin / *once*. | 1, 2, 3, 4, 5, [6]. / [6] raisins.",
-  "9b910864d3": "*Equal* means / the same. | 3 and 3. / The [first] picture.",
+  "9b910864d3": "*Equal* means / the same. | [3] and [3]. / The [first] picture.",
   "efd968e851": "The *same number* / in each group. | Then we count / the [groups].",
   "0247dd4b0e": "*3 on each* cookie. / Count the cookies. | 1, [2]. / [2] groups of 3.",
   "74bcf1f09c": "*3 on each* cookie. / Count the cookies. | 1, 2, [3]. / [3] groups of 3.",

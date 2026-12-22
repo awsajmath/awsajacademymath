@@ -281,13 +281,15 @@
        "review": false,
        "ccss_label": "K.OA.A.3",
        "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “1 is a part and 4 is a part",
+       "answer": "4",
        "accept": [
-        "4. “1 is a part and 4 is a part"
+        "4",
+        "four",
+        "4 beanbags"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
@@ -540,13 +542,13 @@
        "review": false,
        "ccss_label": "K.CC.B.4 · K.CC.B.5",
        "prompt": "Color 4 balls.",
-       "form_prompt": "Color 4 balls. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color 4 balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "4 balls colored, 1 ball left white",
        "answer_full": "4 balls colored, 1 ball left white",
@@ -661,13 +663,13 @@
        "review": false,
        "ccss_label": "K.OA.A.3",
        "prompt": "The whole is 4. Color 2 parts.",
-       "form_prompt": "The whole is 4. Color 2 parts.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The whole is 4. Color 2 parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "any 2 parts of 4 in 2 colors, e.g",
+       "answer": "1",
        "accept": [
-        "any 2 parts of 4 in 2 colors, e.g"
+        "1"
        ],
        "paper_answer": "any 2 parts of 4 in 2 colors, e.g",
        "answer_full": "any 2 parts of 4 in 2 colors, e.g. 1 and 3 or 2 and 2",
@@ -789,13 +791,13 @@
        "review": false,
        "ccss_label": "K.CC.B.5 · K.NBT.A.1",
        "prompt": "Color 10 cubes yellow. Color 9 cubes blue.",
-       "form_prompt": "Color 10 cubes yellow. Color 9 cubes blue. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color 10 cubes yellow. Color 9 cubes blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the first row of 10 yellow and 9 blue: 19",
        "answer_full": "the first row of 10 yellow and 9 blue: 19",
@@ -961,13 +963,15 @@
        "review": false,
        "ccss_label": "K.OA.A.3",
        "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “1 is a part and 4 is a part",
+       "answer": "4",
        "accept": [
-        "4. “1 is a part and 4 is a part"
+        "4",
+        "four",
+        "4 beanbags"
        ],
        "paper_answer": "4. “1 is a part and 4 is a part",
        "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",

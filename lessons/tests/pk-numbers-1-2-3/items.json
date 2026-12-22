@@ -297,7 +297,7 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. Type the number you point to.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -305,8 +305,8 @@
        "accept": [
         "4"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+       "paper_answer": "4. 1 more than 3 is 4.",
+       "answer_full": "4. 1 more than 3 is 4.",
        "points": 1,
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -335,13 +335,13 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -459,13 +459,19 @@
        "review": false,
        "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates with 2 dots.",
-       "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
+       "form_prompt": "Circle the plates with 2 dots. Choose the 2 plates.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
+       "kind": "choice",
+       "choices": [
+        "first",
+        "second",
+        "third",
+        "fourth"
+       ],
+       "answer": "first; third",
        "accept": [
-        "first"
+        "first",
+        "third"
        ],
        "paper_answer": "the first and third plates",
        "answer_full": "the first and third plates (2 dots)",
@@ -486,7 +492,8 @@
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "PK_CC_2-standard-post-3",
@@ -918,7 +925,7 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. Type the number you point to.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -926,8 +933,8 @@
        "accept": [
         "4"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+       "paper_answer": "4. 1 more than 3 is 4.",
+       "answer_full": "4. 1 more than 3 is 4.",
        "points": 1,
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -956,13 +963,13 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -1080,13 +1087,19 @@
        "review": false,
        "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates with 2 dots.",
-       "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
+       "form_prompt": "Circle the plates with 2 dots. Choose the 2 plates.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
+       "kind": "choice",
+       "choices": [
+        "first",
+        "second",
+        "third",
+        "fourth"
+       ],
+       "answer": "first; third",
        "accept": [
-        "first"
+        "first",
+        "third"
        ],
        "paper_answer": "the first and third plates",
        "answer_full": "the first and third plates (2 dots)",
@@ -1107,7 +1120,8 @@
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "PK_CC_2-priority-post-3",
@@ -1539,7 +1553,7 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. Type the number you point to.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1547,8 +1561,8 @@
        "accept": [
         "4"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+       "paper_answer": "4. 1 more than 3 is 4.",
+       "answer_full": "4. 1 more than 3 is 4.",
        "points": 1,
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1577,13 +1591,13 @@
        "review": false,
        "ccss_label": "K.CC.B.4",
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -1701,13 +1715,19 @@
        "review": false,
        "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates with 2 dots.",
-       "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
+       "form_prompt": "Circle the plates with 2 dots. Choose the 2 plates.",
        "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
+       "kind": "choice",
+       "choices": [
+        "first",
+        "second",
+        "third",
+        "fourth"
+       ],
+       "answer": "first; third",
        "accept": [
-        "first"
+        "first",
+        "third"
        ],
        "paper_answer": "the first and third plates",
        "answer_full": "the first and third plates (2 dots)",
@@ -1728,7 +1748,8 @@
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "PK_CC_2-essential-post-3",

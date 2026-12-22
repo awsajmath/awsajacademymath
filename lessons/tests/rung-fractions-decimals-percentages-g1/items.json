@@ -187,13 +187,13 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "A line down the middle, across the middle or corner to corner",
        "answer_full": "A line down the middle, across the middle or corner to corner.",
@@ -351,16 +351,17 @@
        "review": false,
        "ccss_label": "1.G.A.3",
        "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
+       "form_prompt": "Color 1 quarter. Write the fraction: 1/___ . Type the bottom number.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "4",
        "accept": [
-        "4"
+        "4",
+        "1/4"
        ],
-       "paper_answer": "1 part colored",
-       "answer_full": "1 part colored. 1 quarter.",
+       "paper_answer": "1 part colored. The fraction is 1/4.",
+       "answer_full": "1 part colored. The fraction is 1/4.",
        "points": 1,
        "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -565,7 +566,7 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "two quarters",
+        "three quarters",
         "one quarter",
         "one whole",
         "one half"

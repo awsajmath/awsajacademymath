@@ -2,7 +2,7 @@
  "slug": "g4-problem-solving-with-coordinates",
  "scripts": {
   "0905ba1fb1": "9 × 6 is 10 sixes / *take away 1 six*. | 60 − 6 = [54]. / 9 × 6 = [54].",
-  "fe4bdd6345": "Halfway is 4,850. / 4,862 is *past halfway*. | 4,862 rounds / to [4,900].",
+  "fe4bdd6345": "Halfway is 4,850. / 4,862 is [past halfway]. | 4,862 rounds / to [4,900].",
   "949797f708": "*Perimeter* is all the way around. / A square has 4 equal sides. | 4 × 5 = [20]. / The perimeter is [20] cm.",
   "7fa4ef4632": "Ones under ones. / I *exchange* 10 ones for 1 ten, / 10 tens for 1 hundred. | 567 + 285 = [852].",
   "c36f6ca687": "The *second* number is y: / how far up. | In (6, 8), y = [8].",
@@ -20,11 +20,12 @@
   "032e1019db": "Each vertex *shares* / 1 coordinate / with each known vertex. | The other vertices / are [(6, 7)] and [(2, 3)].",
   "d9e193f88f": "Each vertex *shares* / 1 coordinate / with each known vertex. | P is [(12, 3)]. / Q is [(5, 5)].",
   "6cd91fc6b6": "Vertical side: *same x*. / Horizontal side: *same y*. | A is [(2, 14)]. / B is [(12, 2)]. / C is [(7, 5)].",
-  "23f0e83cfd": "The 2 sides are *equal*. / 16 − 4 = 12. | 18 − 12 = [6]. / M is [(6, 4)].",
+  "23f0e83cfd": "The 2 sides are *equal*. / 16 − 4 = [12]. | 18 − [12] = [6]. / M is [(6, 4)].",
   "6d7f17dd72": "Perimeter 20, / so length + width = *10*. / For example, 6 and 4. | The vertices are [(7, 1)], / [(7, 5)] and [(1, 5)].",
   "c60b4db95d": "Vertical side: *same x*. / Horizontal side: *same y*. | The 4th vertex / is [(1, 5)].",
-  "aede27cc4c": "Width: 3 − 1 = 2. / *Area* 18 ÷ 2 = 9. | 3 + 9 = [12]. / X is [(12, 3)]. / Y is [(12, 1)].",
-  "e7dd698b85": "C is *level* with (2, 8), / so y = 8. | Only one card has y = 8. / C is [(8, 8)].",
-  "1f2217090a": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = 6. / The vertex is [(6, 6)]."
+  "aede27cc4c": "Width: 3 − 1 = [2]. / *Area* 18 ÷ [2] = [9]. | 3 + [9] = [12]. / X is [(12, 3)]. / Y is [(12, 1)].",
+  "e7dd698b85": "C is *level* with (2, 8), / so y = [8]. | Only one card has y = [8]. / C is [(8, 8)].",
+  "1f2217090a": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = 6. / The vertex is [(6, 6)].",
+  "1690a61c35": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = [6]. / The vertex is [(6, 6)]."
  }
 }

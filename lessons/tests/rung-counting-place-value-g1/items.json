@@ -314,13 +314,16 @@
        "review": false,
        "ccss_label": "1.NBT.B.2",
        "prompt": "Dawood says the number is 14. Is Dawood right? What is the number?",
-       "form_prompt": "Dawood says the number is 14. Is Dawood right? What is the number? Yes No The number is ___ .",
+       "form_prompt": "Dawood says the number is 14. Is Dawood right? Type Yes or No: (a) ___ What is the number? The number is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "86",
+       "answer": "No; 86",
        "accept": [
-        "86"
+        "No; 86",
+        "no; 86",
+        "No, 86",
+        "no, 86"
        ],
        "paper_answer": "No",
        "answer_full": "No. 86 (8 tens and 6 ones)",
@@ -398,13 +401,16 @@
        "review": false,
        "ccss_label": "1.NBT.B.2",
        "prompt": "Dana says the whole is 59. Is Dana right? Circle.",
-       "form_prompt": "Dana says the whole is 59. Is Dana right? Circle. Yes No The whole is ___ .",
+       "form_prompt": "Dana says the whole is 59. Is Dana right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "63",
+       "answer": "No; 63",
        "accept": [
-        "63"
+        "No; 63",
+        "no; 63",
+        "No, 63",
+        "no, 63"
        ],
        "paper_answer": "No",
        "answer_full": "No. 60 + 3 = 63",
@@ -487,13 +493,17 @@
        "review": false,
        "ccss_label": "1.NBT.B.3",
        "prompt": "Find 27 and 23 on the number line. Compare them.",
-       "form_prompt": "Find 27 and 23 on the number line. Compare them.",
+       "form_prompt": "Find 27 and 23 on the number line. Compare them. 27 is ___ 23.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "27 is greater than 23",
+       "kind": "choice",
+       "choices": [
+        "less than",
+        "greater than",
+        "equal to"
+       ],
+       "answer": "greater than",
        "accept": [
-        "27 is greater than 23"
+        "greater than"
        ],
        "paper_answer": "27 is greater than 23",
        "answer_full": "27 is greater than 23.",
@@ -827,13 +837,16 @@
        "review": false,
        "ccss_label": "1.NBT.B.2",
        "prompt": "Dana says the whole is 49. Is Dana right? Circle.",
-       "form_prompt": "Dana says the whole is 49. Is Dana right? Circle. Yes No The whole is ___ .",
+       "form_prompt": "Dana says the whole is 49. Is Dana right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "No; 83",
        "accept": [
-        "83"
+        "No; 83",
+        "no; 83",
+        "No, 83",
+        "no, 83"
        ],
        "paper_answer": "No",
        "answer_full": "No. 80 + 3 = 83",
@@ -1260,13 +1273,16 @@
        "review": false,
        "ccss_label": "1.NBT.B.2",
        "prompt": "Dana says the whole is 69. Is Dana right? Circle.",
-       "form_prompt": "Dana says the whole is 69. Is Dana right? Circle. Yes No The whole is ___ .",
+       "form_prompt": "Dana says the whole is 69. Is Dana right? Type Yes or No: (a) ___ The whole is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "No; 83",
        "accept": [
-        "83"
+        "No; 83",
+        "no; 83",
+        "No, 83",
+        "no, 83"
        ],
        "paper_answer": "No",
        "answer_full": "No. 80 + 3 = 83",

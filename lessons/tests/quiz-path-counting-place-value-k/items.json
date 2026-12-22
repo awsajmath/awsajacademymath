@@ -71,14 +71,16 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "1 space is empty. How many counters?",
-       "form_prompt": "1 space is empty. How many counters? There are ___ counters.",
+       "prompt": "2 spaces are empty. How many counters?",
+       "form_prompt": "2 spaces are empty in the ten frame. How many counters? There are ___ counters.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "8",
        "accept": [
-        "8"
+        "8",
+        "eight",
+        "8 counters"
        ],
        "paper_answer": "8",
        "answer_full": "8",
@@ -1282,9 +1284,10 @@
         "8",
         "2"
        ],
-       "answer": "7 and 2",
+       "answer": "7; 2",
        "accept": [
-        "7 and 2"
+        "7",
+        "2"
        ],
        "paper_answer": "7 and 2",
        "answer_full": "7 and 2",
@@ -1312,7 +1315,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-counting-place-value-k-w04-4",
@@ -1324,13 +1328,15 @@
         "K.CC.A.2"
        ],
        "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks. 10, 11, 12, (a) ___, (b) ___. 20, 19, (c) ___, (d) ___, (e) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "13, 14",
+       "answer": "13; 14; 18; 17; 16",
        "accept": [
-        "13, 14"
+        "13; 14; 18; 17; 16",
+        "13, 14, 18, 17, 16",
+        "13, 14; 18, 17, 16"
        ],
        "paper_answer": "13, 14",
        "answer_full": "13, 14. 18, 17, 16.",
@@ -3062,13 +3068,16 @@
         "K.NBT.A.1"
        ],
        "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. How many counters are in the next frame? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "8",
        "accept": [
-        "first"
+        "8",
+        "eight",
+        "8 counters",
+        "8 ones"
        ],
        "paper_answer": "10 counters in the first frame and 8 in the second frame",
        "answer_full": "10 counters in the first frame and 8 in the second frame",

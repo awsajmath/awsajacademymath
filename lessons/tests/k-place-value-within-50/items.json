@@ -348,7 +348,10 @@
        "choices": [],
        "answer": "31",
        "accept": [
-        "31"
+        "31",
+        "32",
+        "33",
+        "34"
        ],
        "paper_answer": "31, 32, 33 or 34",
        "answer_full": "31, 32, 33 or 34",
@@ -2320,13 +2323,13 @@
     "review": false,
     "ccss_label": "K.CC.B.4",
     "prompt": "Cross out 1 balloon.",
-    "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-    "form": "rephrased",
-    "kind": "text",
+    "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "left",
+    "answer": "1",
     "accept": [
-     "left"
+     "1"
     ],
     "paper_answer": "1 balloon crossed out; 2 balloons left",
     "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -2362,13 +2365,14 @@
     "review": false,
     "ccss_label": "K.CC.A.1 · K.CC.A.2",
     "prompt": "Circle what comes next.",
-    "form_prompt": "Circle what comes next. How many do you circle? Type the number.",
+    "form_prompt": "Circle what comes next. 17, 18, 19, (a) ___ Circle 20 or 10. 27, 28, 29, (b) ___ Circle 20 or 30. Type the answers in order, with a ; between them.",
     "form": "rephrased",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "20",
+    "answer": "20; 30",
     "accept": [
-     "20"
+     "20; 30",
+     "20, 30"
     ],
     "paper_answer": "20",
     "answer_full": "20 (after 19), then 30 (after 29)",

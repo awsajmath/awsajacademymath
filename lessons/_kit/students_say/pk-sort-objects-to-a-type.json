@@ -2,10 +2,10 @@
  "slug": "pk-sort-objects-to-a-type",
  "scripts": {
   "d043c28292": "*Color* makes / things different. | I circle / the [green] crayon.",
-  "af83e0a2c3": "Count the fingers / that are *up*. | 1, 2. / [2] fingers.",
-  "55e1ac31e7": "Do we eat it? / The ball does *not belong*. | The [ball] / is not food.",
+  "af83e0a2c3": "Count the fingers / that are *up*. | 1, [2]. / [2] fingers.",
+  "55e1ac31e7": "Do we eat it? / The [ball] does *not belong*. | The [ball] / is not food.",
   "c94116ce24": "A *match* / is the same. | I circle / the [frog].",
-  "de436e4148": "They do not match. / They are *different*. | They are / [different].",
+  "de436e4148": "They do [not] match. / They are [different]. | They are / [different].",
   "be109d42e4": "The *color* word / is the rule. | Green, red. / I circle / the [red] leaf.",
   "979ca29e4d": "We *sort* / things that are the same / into a group. | These are leaves. / These are [not] leaves.",
   "48c0ef1f04": "*One rule*. / Is it a leaf? | [Leaves] / and [not leaves].",

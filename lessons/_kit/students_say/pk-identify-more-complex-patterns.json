@@ -1,9 +1,9 @@
 {
  "slug": "pk-identify-more-complex-patterns",
  "scripts": {
-  "d7d9b36415": "Touch each dot / *once*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "d7d9b36415": "Touch each dot / *once*. | 1, 2, 3, 4, 5, [6]. / [6] dots.",
   "d6819274c1": "*Flat* faces stack. / Round shapes roll. | The [cube] / stacks.",
-  "83cf097324": "The last number / is *how many*. | 1, 2, 3 ... 9. / [9] apples.",
+  "83cf097324": "The last number / is *how many*. | 1, 2, 3 ... [9]. / [9] apples.",
   "c9a51c6a40": "*Under* means / below. | The ball is under / in the [second] picture.",
   "2b91e30200": "Red, blue / *repeats*. | Red, blue, red, blue, / [red].",
   "e07935f5a7": "A *pattern* / has a part / that repeats. | The part is / [apple, banana].",

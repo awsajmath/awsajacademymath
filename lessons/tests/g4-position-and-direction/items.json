@@ -425,10 +425,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "a triangle: 3; 3",
+    "answer": "3; 3",
     "accept": [
-     "a triangle: 3; 3",
-     "a triangle: 3, 3"
+     "3; 3",
+     "3, 3"
     ],
     "paper_answer": "a triangle: 3 sides and 3 vertices",
     "answer_full": "a triangle: 3 sides and 3 vertices",
@@ -467,9 +467,14 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "hexagon, 6",
+    "answer": "hexagon; 6",
     "accept": [
-     "hexagon, 6"
+     "hexagon; 6",
+     "Hexagon; 6",
+     "hexagon; six",
+     "hexagon, 6",
+     "Hexagon, 6",
+     "hexagon, six"
     ],
     "paper_answer": "hexagon, 6",
     "answer_full": "hexagon, 6",

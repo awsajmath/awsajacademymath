@@ -199,8 +199,8 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
+       "prompt": "How long is the pencil?",
+       "form_prompt": "How long is the pencil? ___ cm",
        "help": "Look at the ruler. How long is the crayon in centimeters?",
        "kind": "measure",
        "choices": [],
@@ -216,7 +216,8 @@
        "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 9",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-and-heights",
+       "scoring": "auto"
       },
       {
        "id": "MEA-G1-A2",
@@ -804,8 +805,8 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
+       "prompt": "How long is the pencil?",
+       "form_prompt": "How long is the pencil? ___ cm",
        "help": "Look at the ruler. How long is the crayon in centimeters?",
        "kind": "measure",
        "choices": [],
@@ -821,7 +822,8 @@
        "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 8",
        "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "source_lesson": "g1-compare-lengths-and-heights",
+       "scoring": "auto"
       },
       {
        "id": "MEA-G1-B2",
