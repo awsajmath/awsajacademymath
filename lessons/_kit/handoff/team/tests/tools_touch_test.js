@@ -53,7 +53,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'array', 'column', 'partwhole', 'equalgroups', 'multchart',
   'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
-  'geoboard', 'clock', 'timeline', 'paperfold', 'coins', 'barbuilder', 'convert',
+  'geoboard', 'clock', 'timeline', 'rounding', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
@@ -71,6 +71,7 @@ const PROB = {
   hundred: { k: 'hundred', window: [1, 40], hide: [20], answer: 20 }, decimalgrid: { k: 'decimalgrid', grid: 100, shaded: 75, show: 'hidden', answer: 0.75 },
   countingstick: { k: 'countingstick', step: 11, ask: [2, 4], answer: 44 }, arrowcards: { k: 'arrowcards', n: '?', answer: 67, split: true },
   geoboard: { k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [2, 3]]], show: ['sides'], answer: 3 }, clock: { k: 'clock', time: '8:45', to: '?', answer: '10:10' },
+  rounding: { k: 'rounding', n: '6,482', to: 100, answer: '6,500' },
   timeline: { k: 'timeline', start: '3:25', end: '4:10', ticks: 5, answer: '45 minutes' },
   paperfold: { k: 'paperfold', shape: 'strip', parts: 4, shade: 3, answer: '3/4' }, coins: { k: 'coins', coins: [50, 25, 10], answer: 85 },
   barbuilder: { k: 'barbuilder', story: 'Ali has 386 marbles. Sam has 125 fewer marbles than Ali. How many marbles does Sam have?', target: { mode: 'compare', bars: [{ label: 'Ali', value: 386 }, { label: 'Sam', value: '?' }], diff: 125 }, answer: 261 },
@@ -1926,6 +1927,75 @@ async function picturegraphDemo(b) {
   }
 }
 
+async function roundingDemo(b) {
+  if (!KEYS.includes('rounding')) return;
+  console.log('22. Rounding: reads the problem (one number, lists, tables, round then + − × ÷), the lesson\'s answer is the judge, Show me plans, Try it by tapping, the rows of the guide, the steps animate');
+  const { ctx, p } = await open(b); await tool(p, 'rounding');
+  // [text, answer, want: { kind, ans: what each number rounds to, n steps, last words } or null: not a rounding problem, or an answer that does not fit]
+  const CASES = [
+    ['Round 6,482 to the nearest 100.', '6,500', { kind: 'one', ans: '6,500', n: 6, last: '6,482 rounds to 6,500.' }],
+    ['Round 6,432 to the nearest 100.', '6,400', { kind: 'one', ans: '6,400', n: 6, last: '6,432 rounds to 6,400.' }],
+    ['Round 6,982 to the nearest 100.', '7,000', { kind: 'one', ans: '7,000', n: 6, last: 'nearer 7,000 than 6,900' }],
+    ['Round 4,650 to the nearest 100.', '4,700', { kind: 'one', ans: '4,700', n: 6, last: 'exactly halfway. 5 goes up.' }],
+    ['Round 67 to the nearest 100.', '100', { kind: 'one', ans: '100', n: 6, last: '67 rounds to 100.' }],
+    ['Round 37 to the nearest 100.', '0', { kind: 'one', ans: '0', n: 6, last: '37 rounds to 0.' }],
+    ['Round 3.96 to the nearest tenth.', '4.0', { kind: 'one', ans: '4.0', n: 6, last: '3.96 rounds to 4.0.' }],
+    ['Round 86 to the nearest 10. 86 is between 80 and 90. It is after halfway. 86 rounds to □', '90', { kind: 'one', ans: '90', n: 6, last: '86 rounds to 90.' }],
+    ['Which hundred is each number closer to? Circle it. 486 is closer to 400 500 219 is closer to 200 300 651 is closer to 600 700', '500 · 200 · 700', { kind: 'list', ans: '500 200 700', n: 3, last: '700.' }],
+    ['Estimate 34 + 44.', '70', { kind: 'est', ans: '30 40', n: 3, last: 'Now add: 30 + 40 = 70.' }],
+    ['Estimate 812 − 389.', '400', { kind: 'est', ans: '800 400', n: 3, last: 'Now subtract: 800 − 400 = 400.' }],
+    ['Estimate 4,812 × 2.', '10,000', { kind: 'est', ans: '5,000 2', n: 3, last: 'the exact answer is less than 10,000' }],
+    ['Round 6,482 to the nearest 100.', '6,400', null],
+    ['Measure the pencil to the nearest centimetre.', '7 cm', null],
+    ['Work out 34 + 44.', '78', null],
+  ];
+  for (const [text, answer, want] of CASES) {
+    const r = await p.evaluate(([text, answer]) => {
+      const TK = window.AwsajTK, d = TK.defs.rounding, rd = window.AwsajRoundRead.read(text, answer); if (!rd) return null;
+      const P = { text, answer, ex: null, ans: [], gives: [] }, S0 = d.init({ k: 'rounding' }, {}), plan = d.demo({ start: JSON.stringify(S0), s: S0, mode: 'show' }, P); if (!plan) return { plan: null };
+      const says = plan.steps.map(st => { const e = document.createElement('div'); e.innerHTML = st.say; return e.textContent.replace(/\s+/g, ' ').trim(); });
+      return { plan: true, kind: plan.kind, ans: plan.rd.items.map(x => x.ansS).join(' '), says, last: says[says.length - 1], anim: plan.steps.every(st => typeof st.anim === 'function') };
+    }, [text, answer]);
+    const tag = `rounding "${text.slice(0, 50)}" (${answer})`;
+    if (!want) { ok(!r, `${tag}: not offered`); continue; }
+    ok(r && r.plan, `${tag}: Show me has a plan`); if (!r || !r.plan) continue;
+    ok(r.kind === want.kind && r.ans === want.ans, `${tag}: ${want.kind}, rounds to ${want.ans} (${r.kind}, ${r.ans})`);
+    ok(r.says.length === want.n, `${tag}: ${want.n} steps (${r.says.length}: ${r.says.join(' / ').slice(0, 260)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!r.says.some(x => /\.\.|NaN|undefined/.test(x)) && r.anim, `${tag}: clean words, every step animates (${r.says.join(' / ').slice(0, 200)})`);
+  }
+  // the table: every digit right of the circle is 0, each place in turn
+  const tb = await p.evaluate(() => { const R = window.AwsajRoundRead; return ['3476.258', '62', '999'].map(n => R.places(n).map(e => R.item(n, e).ansS).join(' ')); });
+  ok(tb[0] === '3,476.26 3,476.3 3,476 3,480 3,500 3,000' && tb[1] === '60 100' && tb[2] === '1,000 1,000', `rounding table: every place (${tb.join(' | ')})`);
+  // Try it: a wrong tap gives a hint and stays; right taps finish
+  const go = await p.evaluate(async () => {
+    const TK = window.AwsajTK, zz = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    window.AwsajAplus.openTool({ k: 'rounding', n: '6,482', to: 100 }); await zz(500); const c = TK.last, d = c.def, msgs = []; const t0 = c.toast; c.toast = m => { msgs.push(m); t0(m); };
+    const try1 = c.v.mrow.querySelector('[data-mode="try"]'); if (c.mode === 'show') try1.click(); await zz(80);
+    const tap = async el => { d.tap(c, el, el.getBoundingClientRect()); await zz(60); };
+    out.big = [...c.v.box.querySelectorAll('[data-hit="d"]')].every(x => x.getBoundingClientRect().width >= 40);
+    const bad = [...c.v.box.querySelectorAll('[data-hit="d"]')].find(x => x !== d.tryTarget(c)); await tap(bad); out.wrong = [d.summary(c).st, msgs.length];
+    for (let i = 0; i < 3; i++) await tap(d.tryTarget(c)); out.done = d.summary(c).done; out.svg = /6,500/.test(c.v.box.textContent);
+    c.toast = t0; return out;
+  });
+  ok(go.big, 'rounding Try it: every digit is a big target');
+  ok(go.wrong[0] === 1 && go.wrong[1] === 1, `rounding Try it: a wrong digit gets one hint and stays (${go.wrong.join(', ')})`);
+  ok(go.done && go.svg, 'rounding Try it: place, neighbor, up the score: 6,500');
+  ok(!p.errs.length, `rounding: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+  // on the lesson: the slide of four problems gives Rounding only to the one that rounds; its chip opens that problem
+  const o = await open(b); await o.p.goto(BASE + 'lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/index.html'); await o.p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && window.AwsajRounding, null, { timeout: 30000 }); await o.p.waitForTimeout(600);
+  await o.p.keyboard.press('ArrowRight'); await o.p.waitForTimeout(400);
+  const rows = await o.p.evaluate(() => [...document.querySelectorAll('#guideBody .gbest:not(.gbest-top)')].map(r => [...r.querySelectorAll('.gbb')].map(x => x.dataset.k).includes('rounding')));
+  ok(rows.join() === 'false,false,false,true', `rounding: only the rounding problem of a warm-up offers it (${rows.join()})`);
+  // the steps move, and with reduced motion nothing does
+  const mv = async rm => { const q = await open(b, { rm }); const v = await q.p.evaluate(async () => { const zz = ms => new Promise(r => setTimeout(r, ms)); localStorage.setItem('awsajTK:mode', '"show"'); window.AwsajAplus.openTool({ k: 'rounding', n: '6,482', to: 100 }); await zz(700); const c = window.AwsajTK.last; if (c.mode !== 'show') c.v.mrow.querySelector('[data-mode="show"]').click(); const n = [];
+    for (let i = 0; i < 5; i++) { c.v.dm.querySelector('[data-dm="next"]').click(); let m = 0; for (let k = 0; k < 5; k++) { await zz(40); m = Math.max(m, c.v.box.querySelector('svg').getAnimations({ subtree: true }).length); } n.push(m); await zz(1300); } return n; }); await q.ctx.close(); return v; };
+  const [a1, a2] = await Promise.all([mv(false), mv(true)]);
+  ok(a1.every(x => x > 0), `rounding: every step moves (${a1.join(', ')})`); ok(a2.every(x => !x), `rounding: reduced motion, nothing moves (${a2.join(', ')})`);
+  ok(!o.p.errs.length, `rounding on a lesson: no console errors (${o.p.errs.join(' | ').slice(0, 200)})`); await o.ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function geoboardDemo(b) {
   if (!KEYS.includes('geoboard')) return;
@@ -2178,7 +2248,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await roundingDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
