@@ -2808,5 +2808,235 @@
 "k": "actionpattern",
 "l": "pk-build-numbers-beyond-10-10-13",
 "q": "warm-0"
+},
+{
+"k": "datatable",
+"l": "g2-minutes-and-seconds",
+"q": "warm-3"
+},
+{
+"k": "partwhole",
+"l": "g2-multiples-of-5-and-10",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g2-multiplication-equal-groups",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g2-tell-the-time-to-the-minute",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g2-the-8-times-table",
+"q": "youdo-0"
+},
+{
+"k": "datatable",
+"l": "g3-11-times-table-and-division-facts",
+"q": "wedo-3"
+},
+{
+"k": "tally",
+"l": "g3-comparison-sum-and-difference",
+"q": "youdo-0"
+},
+{
+"k": "datatable",
+"l": "g3-divide-a-2-digit-number-by-10",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g3-divide-a-2-digit-number-by-10",
+"q": "youdo-2"
+},
+{
+"k": "datatable",
+"l": "g3-divide-a-number-by-1-and-itself",
+"q": "youdo-4"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "ido-0"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-0"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-3"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-1"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "ido-1"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-4"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-4"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-11"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "exit-1"
+},
+{
+"k": "datatable",
+"l": "g3-years-months-weeks-and-days",
+"q": "ido-2"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "wedo-3"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "youdo-5"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g4-read-and-write-numbers-to-1000000",
+"q": "youdo-0"
+},
+{
+"k": "datatable",
+"l": "g4-read-and-write-numbers-to-1000000",
+"q": "youdo-9"
+},
+{
+"k": "datatable",
+"l": "g5-add-or-multiply",
+"q": "pre-1"
+},
+{
+"k": "datatable",
+"l": "g5-angles-in-a-triangle",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g5-convert-customary-units-of-weight-and-capacity",
+"q": "pre-0"
+},
+{
+"k": "datatable",
+"l": "g5-convert-customary-units-of-weight-and-capacity",
+"q": "pre-1"
+},
+{
+"k": "datatable",
+"l": "g5-divide-a-fraction-by-an-integer",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g5-divide-any-fraction-by-an-integer",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+"q": "exit-1"
+},
+{
+"k": "partwhole",
+"l": "g5-find-pairs-of-values",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g5-formulae",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g5-pie-charts-with-percentages",
+"q": "youdo-5"
+},
+{
+"k": "datatable",
+"l": "g5-primes-to-100",
+"q": "youdo-1"
+},
+{
+"k": "datatable",
+"l": "g5-ratio-and-fractions",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g5-ratio-problems",
+"q": "wedo-3"
+},
+{
+"k": "datatable",
+"l": "g5-solve-multi-step-problems",
+"q": "youdo-9"
+},
+{
+"k": "datatable",
+"l": "g5-solve-problems-with-division",
+"q": "wedo-1"
+},
+{
+"k": "datatable",
+"l": "g5-solve-problems-with-division",
+"q": "youdo-4"
+},
+{
+"k": "datatable",
+"l": "g5-use-ratio-language",
+"q": "wedo-2"
 }
 ]
