@@ -664,7 +664,7 @@ async function barBuilderDemo(b) {
     // two steps: 13 × 5 is only the first, the answer is the pots
     ['Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', [13, 5, 65, 65, 8, 8, 1, 9], { story: 'Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?', target: { mode: 'equal', groups: 13, each: 5, total: '?', unit: 'crayons', answer: 65 } }, null],
     ['The whole is 8. It has 4 equal parts. Find 1 part.', [5], { story: 'The whole is 8. It has 4 equal parts. Find 1 part.', target: { mode: 'equal', groups: 4, each: 2, total: '?', answer: 8 } }, null],
-    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, null],
+    ['5 bags of 4 oranges. 6 are eaten. Find how many are left.', [14], { story: '5 bags of 4 oranges. 6 are eaten. Find how many are left.', target: { mode: 'equal', groups: 5, each: 4, total: '?', answer: 20 } }, { n: 4, last: '= 14', ans: '14' }],   // two steps: 20, then 6 are eaten
     ['Huda carries 2 boxes: 2 kg 400 g and 1 kg 300 g. She takes out 500 g of apples. How much is left?', [], { target: { mode: 'partwhole', whole: '3 kg 700 g', parts: ['500 g', '?'], unit: 'kg' } }, null],
   ];
   for (const [text, ans, cfg, want] of CASES) {
@@ -695,7 +695,7 @@ async function barBuilderDemo(b) {
     ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
     ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
     ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`) && r.firstNoAns, `${tag}: the answer is hidden (box empty) until the last step, then ${want.ans} in blue`);
-    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    if (want.pic) ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
     ok(r.anim, `${tag}: each step after the first glides from the step before`);
   }
   // Try it on the live tool, 45 + 32: 1 pick the bar (a wrong pick: a hint), 2 drop the chips (a wrong box: the chip goes
@@ -2022,11 +2022,11 @@ async function geoboardDemo(b) {
     ['Draw a horizontal line 4 squares long', '', GB(6), { kind: 'line', n: 3, last: 'The band goes across: 1, 2, 3, 4. A horizontal line.', eq: ['horizontal'], hops: true }],
     ['Draw a vertical line.', '', GB(5), { kind: 'line', n: 3, last: 'A vertical line.', eq: ['vertical'] }],
     ['Draw 1 horizontal line and 1 vertical line.', '', GB(5), { kind: 'hv', n: 3, last: '1 horizontal line and 1 vertical line.', eq: ['1', '1'] }],
-    // no plan: the answer is not the band's (14 cm), a slanted side with no length, a claim, area, a set-up from another problem
+    ['Find the area.', '8 square units', R42, { kind: 'count', n: 3, last: 'The area is 8 squares.', eq: ['8'] }],
+    // no plan: the answer is not the band's (14 cm), a slanted side with no length, a claim, a set-up from another problem
     ['Find the perimeter.', '14 cm', R42, null],
     ['Find the perimeter of the triangle.', '12', TRI, null],
     ['Esraa says: “Only shape A is a hexagon.” Circle True or False.', 'True', HEX, null],
-    ['Find the area.', '8 square units', R42, null],
     ['4 × 5 cm = 20 cm', '', GB(6), null],
     ['What is the best name for this shape?', 'rhombus', GB(5, [[2, 0], [4, 2], [2, 4], [0, 2]]), null],
     ['Make a rectangle with a perimeter of 10 units.', '', GB(5), null],

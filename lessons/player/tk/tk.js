@@ -346,6 +346,8 @@
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
+    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && ctx.mode === 'show' && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
     eqFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
@@ -879,7 +881,9 @@
     // exA: a missing FIRST number ("? × 2 = 14", "□ + 5 = 9"); kept apart from ex so the tools that read ex stay as they are
     const ma = String(words).replace(/[□_]+/g, ' ? ').match(/(?<![\d.,])\?\s*([+\-−–×÷x])\s*(\d[\d,]*(?:\.\d+)?)\s*=\s*(\d[\d,]*(?:\.\d+)?)(?![\d.,]\d|\s*[+\-−–×÷])/);
     const exA = ma ? { a: null, op: OPS[ma[1]], b: parseNum(ma[2]), r: parseNum(ma[3]), miss: 'a' } : null;
-    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
+    // the printed working ("6 × 2 = 12; 5 × 1 = 5; 12 + 5 = 17"): never shown, a plan reads the order of its steps from it
+    const an = el && [...el.querySelectorAll(ANSQ)].map(x => textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim();
+    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), work: an || '', gives: givensOf(rec), grade: grade() };
   }
   function replan(ctx, keep) {
     stopAnim(ctx);

@@ -738,3 +738,12 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(21px * var(--z, 1)); }
 .wyt.dmstack .wy-dm .dm-whyl, .wyt.dmstack .wy-dm .dm-echo { font-size: .86em; line-height: 1.25; margin-top: 5px; padding-top: 5px; }
 .wyt.dmstack .wy-dm .dm-whyl + .dm-echo { margin-top: 2px; padding-top: 0; }
+/* a tall picture in a side panel (def.dmBeside): the step card, the buttons and Play steps in a column beside it */
+.wyt.dmstack.wy-dmside.wy-dmon > .wy-main { flex-direction: row; gap: 10px; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm, .wyt.dmstack.wy-dmside.wy-dmon .wy-dm:has(.dm-card) { display: flex; flex-direction: column; align-items: stretch; width: 47%; max-width: 47%; gap: 8px; padding: 4px 8px 6px 0; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card { flex: 0 1 auto; order: 0; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-nav { order: 1; margin-top: auto; flex-direction: row; justify-content: space-between; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-next { flex: 1; justify-content: center; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card .dm-t { font-size: calc(23px * var(--z, 1)); line-height: 1.35; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card { padding: 12px 14px; }
+.wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-play { order: 2; }

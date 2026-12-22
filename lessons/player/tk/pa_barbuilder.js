@@ -638,7 +638,7 @@
   }
   function moreModel(S0, P) {
     const T = S0 && S0.T; if (!T) return null;
-    const pt = String((P && P.text) || '').replace(/MMake it.*?KKnow it/, ' '), story = S0.story || '', st = (/\d/.test(story) ? story : pt).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/\s+/g, ' '), all = (pt + ' ' + story).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/\s+/g, ' ');
+    const pt = String((P && P.text) || '').replace(/MMake it.*?KKnow it/, ' '), story = S0.story || '', st = (/\d/.test(story) ? story : pt).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/\s+/g, ' '), all = (pt + ' ' + story + (P && P.work ? ' ' + P.work : '')).replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/\s+/g, ' ');
     const A = ((P && P.ans) || []).map(Number).filter(Number.isFinite), hasA = v => A.some(a => near(a, v)), lands = v => !A.length || hasA(v);
     const kind = kindOf(T.mode), V = {}, Q = {}; T.items.forEach(x => { V[x.k] = num(x.v); Q[x.k] = !!x.q || isQ(x.v); });
     const body = /\?/.test(st) ? st.slice(0, st.lastIndexOf('?') + 1) : st.replace(/((?:Find|Work out)[^.]*\.).*$/, '$1'), said = v => fin(v) && new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}(?![\\d]|\\.\\d)`).test(body), unit = S0.unit || T.unit || '';
