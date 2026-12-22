@@ -366,9 +366,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 3 = 3",
+       "answer": "3",
        "accept": [
-        "6 − 3 = 3"
+        "3"
        ],
        "paper_answer": "6 − 3 = 3 more",
        "answer_full": "6 − 3 = 3 more",
@@ -714,9 +714,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 4 = 2",
+       "answer": "2",
        "accept": [
-        "6 − 4 = 2"
+        "2"
        ],
        "paper_answer": "6 − 4 = 2 more",
        "answer_full": "6 − 4 = 2 more",
@@ -879,9 +879,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5 − 2 = 3",
+       "answer": "3",
        "accept": [
-        "5 − 2 = 3"
+        "3"
        ],
        "paper_answer": "5 − 2 = 3 more",
        "answer_full": "5 − 2 = 3 more",

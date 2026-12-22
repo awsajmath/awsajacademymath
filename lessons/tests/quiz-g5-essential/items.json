@@ -6636,9 +6636,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (5 + 6)",
        "accept": [
-        "4"
+        "4 × (5 + 6)",
+        "4 x (5 + 6)",
+        "(5 + 6) × 4",
+        "(5 + 6) x 4",
+        "4(5 + 6)"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (5 + 6)",

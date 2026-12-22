@@ -1186,9 +1186,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
        "paper_answer": "No",
        "answer_full": "No. It has 4 sides. A triangle has 3 sides.",
@@ -1346,9 +1346,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
        "paper_answer": "No",
        "answer_full": "No. The kite has 4 sides, so it is not in the 3 sides group.",

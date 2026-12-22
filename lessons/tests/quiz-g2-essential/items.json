@@ -2431,10 +2431,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 47,; 59",
+       "answer": "2; 2; 59",
        "accept": [
-        "2; 47,; 59",
-        "2, 47,, 59"
+        "2; 2; 59",
+        "2, 2, 59"
        ],
        "paper_answer": "59",
        "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",
@@ -2715,10 +2715,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 39,; 28",
+       "answer": "2; 1; 28",
        "accept": [
-        "2; 39,; 28",
-        "2, 39,, 28"
+        "2; 1; 28",
+        "2, 1, 28"
        ],
        "paper_answer": "28",
        "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
@@ -2991,10 +2991,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 39,; 28",
+       "answer": "2; 1; 28",
        "accept": [
-        "2; 39,; 28",
-        "2, 39,, 28"
+        "2; 1; 28",
+        "2, 1, 28"
        ],
        "paper_answer": "28",
        "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
@@ -3654,10 +3654,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 47,; 59",
+       "answer": "2; 2; 59",
        "accept": [
-        "2; 47,; 59",
-        "2, 47,, 59"
+        "2; 2; 59",
+        "2, 2, 59"
        ],
        "paper_answer": "59",
        "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",

@@ -3862,10 +3862,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 47,; 59",
+       "answer": "2; 2; 59",
        "accept": [
-        "2; 47,; 59",
-        "2, 47,, 59"
+        "2; 2; 59",
+        "2, 2, 59"
        ],
        "paper_answer": "59",
        "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",
