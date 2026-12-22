@@ -45,6 +45,7 @@
     let best = null;
     for (const under of [false, true]) for (let i = 0; i <= 16; i++) {
       const dy = R + 50 + (D - R - 50) * i / 16, dx = Math.sqrt(D * D - dy * dy);
+      if (dx < R + 12) continue;      // a tall room (a 1920 board): the two parts stay side by side, never one on the other
       const W = (under ? Math.max(dx + R, R + BX) * 2 : (dx + R + BX) * 2) + 2 * P, BH = 2 * R + dy + 2 * P + (under ? 92 : 0);
       const k = Math.min(ra / W, 1 / (BH + fh));
       if (!best || k > best.k * 1.001) best = { k, under, dx, dy, W, BH };

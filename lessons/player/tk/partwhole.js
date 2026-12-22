@@ -70,7 +70,9 @@
     const k = f => { const G = geo(s, f); return Math.min(rm.w / G.VW, rm.h / G.VH); };
     let best = null, bk = 0;
     // the box of working and the facts keep their place from step to step: beside the model in a wide room, under it in a tall one
-    const wide = rm.w / rm.h > 1.05;
+    // (the last step's card is taller, so the room gets a little wider: the picture keeps its place, nothing jumps)
+    const rr = rm.w / rm.h; let wide = rr > 1.05;
+    if (s.dm) { if (ctx._pwWide != null && rr > 0.8 && rr < 1.4) wide = ctx._pwWide; else ctx._pwWide = wide; }
     ((s.dm && s.dm.pan) || s.facts ? [wide] : [false, true]).forEach(beside => {
       const G0 = geo(s, { beside, sp: 1, dy: 1 }), f = { beside, sp: G0.sp0, dy: G0.dy0 }, k0 = k(f);
       // then the spare width spreads the parts, the spare height drops them lower (the circles stay as big)
