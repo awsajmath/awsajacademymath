@@ -234,5 +234,179 @@
   ],
   "answer": "9 − 4 = 5. The plant grew 5 cm.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the mean of 10, 20 and 30.",
+  "steps": [
+   "Add the numbers: 10 + 20 + 30 = 60.",
+   "There are 3 numbers. Share 60 into 3 equal parts.",
+   "So 60 ÷ 3 = 20. The mean is 20."
+  ],
+  "why": "The mean shares the total equally between the numbers.",
+  "say": [
+   "Add them all.",
+   "Share equally by 3."
+  ],
+  "answer": "The mean is 20.",
+  "pic": {
+   "fp": "1mf1oal",
+   "see": [
+    [
+     "Draw 10, 20 and 30 with strips of 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "10",
+        "parts": [
+         [
+          10,
+          "10",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "20",
+        "parts": [
+         [
+          10,
+          "10",
+          "g"
+         ],
+         [
+          10,
+          "10",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "30",
+        "parts": [
+         [
+          10,
+          "10",
+          "p"
+         ],
+         [
+          10,
+          "10",
+          "p"
+         ],
+         [
+          10,
+          "10",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put all the strips in 1 row. Add: 10 + 20 + 30 = 60.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "60",
+        "parts": [
+         [
+          10,
+          "10",
+          "o"
+         ],
+         [
+          10,
+          "10",
+          "g"
+         ],
+         [
+          10,
+          "10",
+          "g"
+         ],
+         [
+          10,
+          "10",
+          "p"
+         ],
+         [
+          10,
+          "10",
+          "p"
+         ],
+         [
+          10,
+          "10",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So share 60 into 3 equal parts. Write how much is in 1 part.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "60",
+         "parts": [
+          [
+           10,
+           "10",
+           "o"
+          ],
+          [
+           10,
+           "10",
+           "g"
+          ],
+          [
+           10,
+           "10",
+           "g"
+          ],
+          [
+           10,
+           "10",
+           "p"
+          ],
+          [
+           10,
+           "10",
+           "p"
+          ],
+          [
+           10,
+           "10",
+           "p"
+          ]
+         ]
+        },
+        {
+         "n": [
+          3,
+          20,
+          "?",
+          "w"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "60 ÷ 3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

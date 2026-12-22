@@ -209,5 +209,1209 @@
   ],
   "answer": "M (−5, −2); N (4, 4)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: 3 − 5.",
+  "steps": [
+   "Start at 3. Go back 3 to 0.",
+   "5 is 3 and 2. Go back 2 more, past 0.",
+   "So 3 − 5 = −2."
+  ],
+  "why": "We can go past 0. Numbers to the left of 0 are negative.",
+  "say": [
+   "3 back to 0.",
+   "2 more past 0.",
+   "Left of 0 is negative."
+  ],
+  "answer": "3 − 5 = −2.",
+  "pic": {
+   "fp": "3hmvh",
+   "see": [
+    [
+     "Start at 3 on the number line.",
+     {
+      "k": "line",
+      "lo": -4,
+      "hi": 5,
+      "step": 1,
+      "lab": [
+       -4,
+       -3,
+       -1,
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "pts": [
+       [
+        3,
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump back 3 to get to 0. 5 is 3 and 2. There are 2 more to go.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        3,
+        0,
+        "−3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump back 2 more, past 0. Write the number where you land.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        3,
+        0,
+        "−3"
+       ],
+       [
+        0,
+        -2,
+        "−2"
+       ]
+      ],
+      "ask": [
+       -2
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how far the bike goes in 3 hours.",
+  "steps": [
+   "The bike goes 4 km each hour.",
+   "3 hours is 3 groups of 4 km. Multiply.",
+   "So 3 × 4 = 12. The bike goes 12 km in 3 hours."
+  ],
+  "why": "Every hour adds the same distance. We multiply.",
+  "say": [
+   "4 km each hour.",
+   "3 groups of 4 is 12."
+  ],
+  "answer": "The bike goes 12 km in 3 hours.",
+  "pic": {
+   "fp": "7pefmz",
+   "see": [
+    [
+     "Read the story two times. Circle 4 km and 3 hours.",
+     {
+      "k": "story",
+      "nums": [
+       "4 km each hour",
+       "3 hours"
+      ],
+      "q": "How far does the bike go?"
+     }
+    ],
+    [
+     "Each hour the bike goes 4 km. Draw 1 jump of 4 for each hour.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 14,
+      "step": 1,
+      "lab": [
+       0,
+       4,
+       8
+      ],
+      "u": " km",
+      "jumps": [
+       [
+        0,
+        4,
+        "hour 1"
+       ],
+       [
+        4,
+        8,
+        "hour 2"
+       ],
+       [
+        8,
+        12,
+        "hour 3"
+       ]
+      ],
+      "ask": [
+       12
+      ]
+     }
+    ],
+    [
+     "So find 3 jumps of 4. Write how many km.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the 3rd angle of the triangle.",
+  "steps": [
+   "The 3 angles of a triangle make 180°.",
+   "Add the 2 angles you know: 50 + 60 = 110.",
+   "So 180 − 110 = 70. The 3rd angle is 70°."
+  ],
+  "why": "The 3 corners of any triangle fit on a straight line. That is 180°.",
+  "say": [
+   "3 angles make 180°.",
+   "50 and 60 is 110.",
+   "180 take away 110 is 70."
+  ],
+  "answer": "The 3rd angle is 70°.",
+  "pic": {
+   "fp": "wv2xtq",
+   "see": [
+    [
+     "Draw the triangle. Write the 2 angles you know: 50° and 60°.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          5.923968807715986,
+          7.059889826595527
+         ]
+        ],
+        "ang": [
+         "50°",
+         "60°",
+         "?"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 corners together. They make a straight line: 180°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        50,
+        "50°",
+        "o"
+       ],
+       [
+        60,
+        "60°",
+        "g"
+       ],
+       [
+        70,
+        "?",
+        "w"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "So add 50 and 60. Take that away from 180. Write the 3rd angle.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "180°",
+        "parts": [
+         [
+          50,
+          "50°",
+          "o"
+         ],
+         [
+          60,
+          "60°",
+          "g"
+         ],
+         [
+          70,
+          "?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the quadrant of the point (−4, 5).",
+  "steps": [
+   "x is −4. Negative x is left.",
+   "y is 5. Positive y is up.",
+   "The quadrants go: 1st right and up, 2nd left and up, 3rd left and down, 4th right and down.",
+   "So (−4, 5) is in b) the 2nd quadrant."
+  ],
+  "why": "The signs of x and y tell which way to go from 0. That gives the quadrant.",
+  "say": [
+   "x tells left or right.",
+   "y tells up or down.",
+   "Left and up is the 2nd."
+  ],
+  "answer": "(−4, 5) is in b) the 2nd quadrant.",
+  "pic": {
+   "fp": "1p7smih",
+   "make": [
+    [
+     "Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "pts": [
+       [
+        0,
+        0,
+        "you"
+       ]
+      ]
+     }
+    ],
+    [
+     "The first number is −4. Walk 4 steps left.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -4,
+        0,
+        "4 left"
+       ]
+      ],
+      "pts": [
+       [
+        -4,
+        0,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "The second number is 5. Walk 5 steps up. Which part of the grid are you in?",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -4,
+        0,
+        "4 left"
+       ],
+       [
+        -4,
+        0,
+        -4,
+        5,
+        "5 up"
+       ]
+      ],
+      "pts": [
+       [
+        -4,
+        5,
+        "you"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "o",
+        "t": "1st"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          -6,
+          0
+         ],
+         [
+          -6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "g",
+        "t": "2nd"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          -6,
+          0
+         ],
+         [
+          -6,
+          -6
+         ],
+         [
+          0,
+          -6
+         ]
+        ],
+        "c": "p",
+        "t": "3rd"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          -6
+         ],
+         [
+          0,
+          -6
+         ]
+        ],
+        "c": "y",
+        "t": "4th"
+       }
+      ]
+     }
+    ],
+    [
+     "Now find (−4, 5). x is −4. Negative x is left of 0. Go 4 left.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -4,
+        0,
+        "4 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "y is 5. Positive y is up. Go 5 up and mark the point.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -4,
+        0,
+        "4 left"
+       ],
+       [
+        -4,
+        0,
+        -4,
+        5,
+        "5 up"
+       ]
+      ],
+      "pts": [
+       [
+        -4,
+        5,
+        "(−4, 5)"
+       ]
+      ]
+     }
+    ],
+    [
+     "So find this part on the first grid. Circle the name of the quadrant.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the quadrant of the point (−3, −2).",
+  "steps": [
+   "x is −3. Negative x is left.",
+   "y is −2. Negative y is down.",
+   "The quadrants go: 1st right and up, 2nd left and up, 3rd left and down, 4th right and down.",
+   "So (−3, −2) is in c) the 3rd quadrant."
+  ],
+  "why": "The signs of x and y tell which way to go from 0. That gives the quadrant.",
+  "say": [
+   "x tells left or right.",
+   "y tells up or down.",
+   "Left and down is the 3rd."
+  ],
+  "answer": "(−3, −2) is in c) the 3rd quadrant.",
+  "pic": {
+   "fp": "10lo0by",
+   "make": [
+    [
+     "Stand at 0 on a floor grid. The x-axis goes across. The y-axis goes up and down.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "pts": [
+       [
+        0,
+        0,
+        "you"
+       ]
+      ]
+     }
+    ],
+    [
+     "The first number is −3. Walk 3 steps left.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -3,
+        0,
+        "3 left"
+       ]
+      ],
+      "pts": [
+       [
+        -3,
+        0,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "The second number is −2. Walk 2 steps down. Which part of the grid are you in?",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -3,
+        0,
+        "3 left"
+       ],
+       [
+        -3,
+        0,
+        -3,
+        -2,
+        ""
+       ]
+      ],
+      "pts": [
+       [
+        -3,
+        -2,
+        "you"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The axes cut the grid into 4 quadrants. The 1st is right and up. Count round to the left.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "o",
+        "t": "1st"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          -6,
+          0
+         ],
+         [
+          -6,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "g",
+        "t": "2nd"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          -6,
+          0
+         ],
+         [
+          -6,
+          -4
+         ],
+         [
+          0,
+          -4
+         ]
+        ],
+        "c": "p",
+        "t": "3rd"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          -4
+         ],
+         [
+          0,
+          -4
+         ]
+        ],
+        "c": "y",
+        "t": "4th"
+       }
+      ]
+     }
+    ],
+    [
+     "Now find (−3, −2). x is −3. Negative x is left of 0. Go 3 left.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -3,
+        0,
+        "3 left"
+       ]
+      ]
+     }
+    ],
+    [
+     "y is −2. Negative y is down. Go 2 down and mark the point.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -3,
+        0,
+        "3 left"
+       ],
+       [
+        -3,
+        0,
+        -3,
+        -2,
+        ""
+       ]
+      ],
+      "pts": [
+       [
+        -3,
+        -2,
+        "(−3, −2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "So find this part on the first grid. Circle the name of the quadrant.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: all the points in the 4th quadrant.",
+  "steps": [
+   "The 4th quadrant is right and down. x is positive and y is negative.",
+   "(3, −2): right and down. Yes. (−3, 2): left and up. No.",
+   "(5, −1): right and down. Yes. (−1, −1): left and down. No.",
+   "So the points are (3, −2) and (5, −1)."
+  ],
+  "why": "The signs tell the quadrant. In the 4th quadrant x is positive and y is negative.",
+  "say": [
+   "The 4th is right and down.",
+   "x is positive.",
+   "y is negative."
+  ],
+  "answer": "(3, −2) and (5, −1) are in the 4th quadrant.",
+  "pic": {
+   "fp": "10htz0n",
+   "make": [
+    [
+     "Use a floor grid. Start at 0. For (3, −2) walk 3 right and 2 down. Leave a counter.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       7
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        3,
+        0
+       ],
+       [
+        3,
+        0,
+        3,
+        -2
+       ]
+      ],
+      "pts": [
+       [
+        3,
+        -2,
+        "(3, −2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Go back to 0. For (−3, 2) walk 3 left and 2 up. Leave a counter.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       7
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -3,
+        0
+       ],
+       [
+        -3,
+        0,
+        -3,
+        2
+       ]
+      ],
+      "pts": [
+       [
+        3,
+        -2,
+        "(3, −2)"
+       ],
+       [
+        -3,
+        2,
+        "(−3, 2)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Go back to 0. For (5, −1) walk 5 right and 1 down. Leave a counter.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       7
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        5,
+        0
+       ],
+       [
+        5,
+        0,
+        5,
+        -1
+       ]
+      ],
+      "pts": [
+       [
+        3,
+        -2,
+        "(3, −2)"
+       ],
+       [
+        -3,
+        2,
+        "(−3, 2)"
+       ],
+       [
+        5,
+        -1,
+        "(5, −1)"
+       ]
+      ]
+     }
+    ],
+    [
+     "Go back to 0. For (−1, −1) walk 1 left and 1 down. Which counters are right and down?",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       7
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        -1,
+        0
+       ],
+       [
+        -1,
+        0,
+        -1,
+        -1
+       ]
+      ],
+      "pts": [
+       [
+        3,
+        -2,
+        "(3, −2)"
+       ],
+       [
+        -3,
+        2,
+        "(−3, 2)"
+       ],
+       [
+        5,
+        -1,
+        "(5, −1)"
+       ],
+       [
+        -1,
+        -1,
+        ""
+       ]
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          -2.3,
+          -1.5
+         ],
+         [
+          -2.3,
+          -1.5
+         ],
+         [
+          -2.3,
+          -1.5
+         ]
+        ],
+        "c": "r",
+        "t": "(−1, −1)",
+        "dash": 1
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the 4 quadrants. The 4th is right and down: x is positive, y is negative.",
+     {
+      "k": "grid",
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "polys": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "o",
+        "t": "1st"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          -6,
+          0
+         ],
+         [
+          -6,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "g",
+        "t": "2nd"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          -6,
+          0
+         ],
+         [
+          -6,
+          -6
+         ],
+         [
+          0,
+          -6
+         ]
+        ],
+        "c": "p",
+        "t": "3rd"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          -6
+         ],
+         [
+          0,
+          -6
+         ]
+        ],
+        "c": "y",
+        "t": "4th"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the first 2 points. Does x go right or left? Does y go up or down?",
+     {
+      "k": "tab",
+      "head": [
+       "point",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "(3, −2)",
+        "right",
+        "down"
+       ],
+       [
+        "(−3, 2)",
+        "left",
+        "up"
+       ],
+       [
+        "(5, −1)",
+        "",
+        ""
+       ],
+       [
+        "(−1, −1)",
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Do the same for the last 2 points. A negative x is left. A negative y is down.",
+     {
+      "k": "tab",
+      "head": [
+       "point",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "(3, −2)",
+        "right",
+        "down"
+       ],
+       [
+        "(−3, 2)",
+        "left",
+        "up"
+       ],
+       [
+        "(5, −1)",
+        "right",
+        "down"
+       ],
+       [
+        "(−1, −1)",
+        "left",
+        "down"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every point that goes the same way as the 4th quadrant.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  }
 }

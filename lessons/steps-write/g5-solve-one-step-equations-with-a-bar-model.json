@@ -352,5 +352,88 @@
    "n = 8."
   ],
   "answer": "5 × n = 40, n = 8. Check: 5 × 8 = 40."
+ },
+ "pre-1": {
+  "goal": "We find: the inverse of × 4.",
+  "steps": [
+   "× 4 makes 4 equal groups: 3 × 4 = 12.",
+   "We must go back from 12 to 3.",
+   "12 − 4 = 8 and 12 + 4 = 16. They do not go back to 3.",
+   "So 12 ÷ 4 = 3 goes back. The inverse of × 4 is ÷ 4."
+  ],
+  "why": "Division undoes multiplication.",
+  "say": [
+   "Times 4 makes 4 groups.",
+   "Divide by 4 goes back."
+  ],
+  "answer": "The inverse of × 4 is ÷ 4.",
+  "pic": {
+   "fp": "1azv2ba",
+   "see": [
+    [
+     "Start with 3. × 4 makes 4 groups of 3. That is 12.",
+     [
+      {
+       "k": "mach",
+       "in": "3",
+       "ops": [
+        "× 4"
+       ],
+       "out": "12"
+      },
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 3
+      }
+     ]
+    ],
+    [
+     "Now go back from 12 to 3. What do you do with the 4 groups?",
+     [
+      {
+       "k": "mach",
+       "in": "3",
+       "ops": [
+        "× 4"
+       ],
+       "out": "12",
+       "back": [
+        "?"
+       ]
+      },
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 3
+      }
+     ]
+    ],
+    [
+     "So try each card on 12. Circle the one that takes you back to 3.",
+     [
+      {
+       "k": "mach",
+       "in": "3",
+       "ops": [
+        "× 4"
+       ],
+       "out": "12",
+       "back": [
+        "?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "÷ 4",
+        "− 4",
+        "+ 4"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

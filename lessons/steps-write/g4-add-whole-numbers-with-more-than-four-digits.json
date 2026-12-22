@@ -269,5 +269,982 @@
    "There are 66,570 fans in total."
   ],
   "answer": "66,570 fans."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens and ones are in 12 ones.",
+  "steps": [
+   "10 ones make 1 ten.",
+   "Take 10 ones out of 12. Count the ones that are left: 12 − 10.",
+   "So 12 ones = 1 ten and 2 ones."
+  ],
+  "why": "10 ones can be exchanged for 1 ten.",
+  "say": [
+   "10 ones make 1 ten.",
+   "2 ones are left."
+  ],
+  "answer": "12 ones = 1 ten and 2 ones.",
+  "pic": {
+   "fp": "he9n6b",
+   "see": [
+    [
+     "Draw 12 ones. Put 10 in the first row.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 10,
+      "on": 12
+     }
+    ],
+    [
+     "Ring the full row of 10. 10 ones make 1 ten.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 10,
+      "on": 12,
+      "hr": [
+       0
+      ]
+     }
+    ],
+    [
+     "So write how many rows of ten there are and how many ones are left.",
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 10,
+       "on": 12,
+       "hr": [
+        0
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 ones = ? ten and ? ones"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 1,000 more than 23,456.",
+  "steps": [
+   "The thousands digit is 3.",
+   "1,000 more is 1 more thousand: 3 + 1 = 4.",
+   "So 23,456 + 1,000 = 24,456."
+  ],
+  "why": "Adding 1,000 changes the thousands digit. Here the others stay the same.",
+  "say": [
+   "Find the thousands digit.",
+   "3 thousands and 1 more is 4."
+  ],
+  "answer": "1,000 more than 23,456 is 24,456.",
+  "pic": {
+   "fp": "1djkxmq",
+   "see": [
+    [
+     "Write 23,456 in the chart.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "23,456"
+      ]
+     }
+    ],
+    [
+     "1,000 is 1 thousand. Find the thousands digit: 3.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "23,456"
+      ],
+      "hl": [
+       "Th"
+      ],
+      "ring": [
+       [
+        0,
+        "Th"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write 1 more in the thousands. The other digits stay the same.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "23,456",
+       "2?,456"
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the number that goes with 5,368 to make 10,000.",
+  "steps": [
+   "5,368 + 2 = 5,370. 5,370 + 30 = 5,400.",
+   "5,400 + 600 = 6,000. 6,000 + 4,000 = 10,000.",
+   "Add the jumps to find the missing number.",
+   "So 2 + 30 + 600 + 4,000 = 4,632. Circle a)."
+  ],
+  "why": "Count up to the next ten, hundred and thousand. The jumps make the missing part.",
+  "say": [
+   "Count up to 10,000.",
+   "Add all the jumps."
+  ],
+  "answer": "a) 5,368 + 4,632 = 10,000.",
+  "pic": {
+   "fp": "13ga5wk",
+   "make": [
+    [
+     "Make 5,368. Add 2 ones to make 10 ones. Exchange them for 1 ten.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 3,
+        "T": 6,
+        "O": 10
+       }
+      ],
+      "add": {
+       "O": 2
+      }
+     }
+    ],
+    [
+     "Now there are 7 tens. Add 3 tens to make 10 tens. Exchange them for 1 hundred.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 3,
+        "T": 10
+       }
+      ],
+      "add": {
+       "T": 3
+      }
+     }
+    ],
+    [
+     "Now there are 4 hundreds. Add 6 hundreds to make 10. Exchange them for 1 thousand.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 10
+       }
+      ],
+      "add": {
+       "H": 6
+      }
+     }
+    ],
+    [
+     "Now there are 6 thousands. Add 4 thousands to make 10,000. How much did you add in all?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 10
+       }
+      ],
+      "add": {
+       "Th": 4
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Start at 5,368. Jump 2 to the next ten: 5,370. Then jump 30 to 5,400.",
+     {
+      "k": "open",
+      "stops": [
+       "5,368",
+       "5,370",
+       "5,400",
+       "",
+       ""
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "2"
+       ],
+       [
+        1,
+        2,
+        "30"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 600 to the next thousand: 6,000.",
+     {
+      "k": "open",
+      "stops": [
+       "5,368",
+       "5,370",
+       "5,400",
+       "6,000",
+       ""
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "2"
+       ],
+       [
+        1,
+        2,
+        "30"
+       ],
+       [
+        2,
+        3,
+        "600"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 4,000 to 10,000. Now you are there.",
+     {
+      "k": "open",
+      "stops": [
+       "5,368",
+       "5,370",
+       "5,400",
+       "6,000",
+       "10,000"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "2"
+       ],
+       [
+        1,
+        2,
+        "30"
+       ],
+       [
+        2,
+        3,
+        "600"
+       ],
+       [
+        3,
+        4,
+        "4,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 4 jumps. Circle the total.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "5,368",
+        "5,370",
+        "5,400",
+        "6,000",
+        "10,000"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "2"
+        ],
+        [
+         1,
+         2,
+         "30"
+        ],
+        [
+         2,
+         3,
+         "600"
+        ],
+        [
+         3,
+         4,
+         "4,000"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 30 + 600 + 4,000 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "note": "The jumps on the line are not to scale. They are a sketch."
+ },
+ "youdo-4": {
+  "goal": "We decide: which sums are greater than 50,000?",
+  "steps": [
+   "a) 23,000 + 26,500 = 49,500. Less. No.",
+   "b) 31,250 + 19,800 = 51,050. Greater. Yes.",
+   "c) 40,009 + 9,991 = 50,000. Equal, not greater. No.",
+   "d) 28,600 + 22,500 = 51,100. Greater. Yes.",
+   "So circle b) and d)."
+  ],
+  "why": "Greater than 50,000 does not include 50,000.",
+  "say": [
+   "Add, then compare with 50,000.",
+   "Equal is not greater."
+  ],
+  "answer": "b) 51,050 and d) 51,100 are greater than 50,000.",
+  "pic": {
+   "fp": "1j32kis",
+   "make": [
+    [
+     "Make a) 23,000 + 26,500. 50,000 is 5 ten thousands. Do you have 5 ten thousands?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 3
+       },
+       {
+        "TTh": 2,
+        "Th": 6,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Make b) 31,250 + 19,800. Exchange 10 thousands for 1 ten thousand. Is there more than 50,000?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 1,
+        "H": 2,
+        "T": 5
+       },
+       {
+        "TTh": 1,
+        "Th": 9,
+        "H": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Make c) 40,009 + 9,991. Start with the ones. Exchange every 10. Is there more than 50,000?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 4,
+        "O": 9
+       },
+       {
+        "Th": 9,
+        "H": 9,
+        "T": 9,
+        "O": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Make d) 28,600 + 22,500. Exchange 10 thousands. Is there more than 50,000?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 8,
+        "H": 6
+       },
+       {
+        "TTh": 2,
+        "Th": 2,
+        "H": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a) 23,000 + 26,500 = 49,500. Put it on the line. Which side of 50,000 is it?",
+     {
+      "k": "line",
+      "lo": 49000,
+      "hi": 52000,
+      "step": 250,
+      "lab": 1000,
+      "ring": [
+       50000
+      ],
+      "pts": [
+       [
+        49500,
+        "a"
+       ]
+      ]
+     }
+    ],
+    [
+     "b) 31,250 + 19,800 = 51,050. Which side of 50,000 is it?",
+     {
+      "k": "line",
+      "lo": 49000,
+      "hi": 52000,
+      "step": 250,
+      "lab": 1000,
+      "ring": [
+       50000
+      ],
+      "pts": [
+       [
+        51050,
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "c) 40,009 + 9,991 = 50,000. Look where it lands.",
+     {
+      "k": "line",
+      "lo": 49000,
+      "hi": 52000,
+      "step": 250,
+      "lab": 1000,
+      "ring": [
+       50000
+      ],
+      "pts": [
+       [
+        50000,
+        "c"
+       ]
+      ]
+     }
+    ],
+    [
+     "d) 28,600 + 22,500 = 51,100. Which side of 50,000 is it?",
+     {
+      "k": "line",
+      "lo": 49000,
+      "hi": 52000,
+      "step": 250,
+      "lab": 1000,
+      "ring": [
+       50000
+      ],
+      "pts": [
+       [
+        51100,
+        "d"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every sum that is to the right of 50,000 on the line.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 23,000 + 26,500",
+       "b) 31,250 + 19,800",
+       "c) 40,009 + 9,991",
+       "d) 28,600 + 22,500"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how much the school spends in total.",
+  "steps": [
+   "Ones: 0 + 5 = 5. Tens: 5 + 7 = 12. Write 2, exchange 10 tens.",
+   "Hundreds: 4 + 6 + 1 = 11. Write 1, exchange 10 hundreds.",
+   "Thousands: 3 + 8 + 1 = 12. Write 2, exchange 10 thousands.",
+   "So 23,450 + 8,675 = 32,125. The school spends QR 32,125."
+  ],
+  "why": "The laptops and the tablets are 2 parts of one total.",
+  "say": [
+   "Line up the ones.",
+   "Exchange 10 for 1.",
+   "Add the exchanged 1."
+  ],
+  "answer": "The school spends QR 32,125 in total.",
+  "pic": {
+   "fp": "l10h4e",
+   "make": [
+    [
+     "Make 23,450 and 8,675 with counters, one row for each.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 3,
+        "H": 4,
+        "T": 5
+       },
+       {
+        "Th": 8,
+        "H": 6,
+        "T": 7,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Push the rows together. There are 12 tens. Exchange 10 tens for 1 hundred.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 11,
+        "H": 10,
+        "T": 12,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Now there are 11 hundreds. Exchange 10 hundreds for 1 thousand.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 11,
+        "H": 11,
+        "T": 2,
+        "O": 5
+       }
+      ],
+      "add": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "Now there are 12 thousands. Exchange 10 of them for 1 ten thousand. Read the total.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 2,
+        "Th": 12,
+        "H": 1,
+        "T": 2,
+        "O": 5
+       }
+      ],
+      "add": {
+       "Th": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 23,450 and QR 8,675.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 23,450",
+       "QR 8,675"
+      ],
+      "q": "How much does the school spend in total?"
+     }
+    ],
+    [
+     "Draw the 2 parts in one bar. The total is the whole bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          23450,
+          "23,450"
+         ],
+         [
+          8675,
+          "8,675",
+          "g"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          0,
+          "laptops"
+         ],
+         [
+          1,
+          1,
+          "tablets"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add in columns from the ones. 5 + 7 = 12 tens. Write 2 and exchange 10 tens for 1 hundred.",
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "23,450",
+       "8,675"
+      ],
+      "heads": true,
+      "ans": "___25",
+      "carry": {
+       "2": "1"
+      },
+      "hi": [
+       1
+      ]
+     }
+    ],
+    [
+     "4 + 6 + 1 = 11 hundreds. Write 1 and exchange 10 hundreds for 1 thousand.",
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "23,450",
+       "8,675"
+      ],
+      "heads": true,
+      "ans": "__125",
+      "carry": {
+       "2": "1",
+       "3": "1"
+      },
+      "hi": [
+       2
+      ]
+     }
+    ],
+    [
+     "So add the thousands and the ten thousands. Write the total.",
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "23,450",
+       "8,675"
+      ],
+      "heads": true,
+      "ans": "??125",
+      "carry": {
+       "2": "1",
+       "3": "1"
+      },
+      "hi": [
+       3,
+       4
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many fans come in total.",
+  "steps": [
+   "Add match 1 and match 2: 35,480 + 32,490 = 67,970.",
+   "Then add match 3.",
+   "So 67,970 + 42,630 = 110,600. 110,600 fans come in total."
+  ],
+  "why": "Add 2 numbers first. Then add the third.",
+  "say": [
+   "Add match 1 and match 2.",
+   "Then add match 3."
+  ],
+  "answer": "110,600 fans come in total.",
+  "pic": {
+   "fp": "18tiqlh",
+   "make": [
+    [
+     "Make match 1 and match 2 with counters: 35,480 and 32,490.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 5,
+        "H": 4,
+        "T": 8
+       },
+       {
+        "TTh": 3,
+        "Th": 2,
+        "H": 4,
+        "T": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Push them together. Exchange 10 tens for 1 hundred. You have 67,970.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 7,
+        "H": 9,
+        "T": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Make match 3 under it: 42,630.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 7,
+        "H": 9,
+        "T": 7
+       },
+       {
+        "TTh": 4,
+        "Th": 2,
+        "H": 6,
+        "T": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Push them together. Start with the tens. Exchange every 10 for 1. Read the total.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 10,
+        "Th": 9,
+        "H": 15,
+        "T": 10
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 35,480, 32,490 and 42,630.",
+     {
+      "k": "story",
+      "nums": [
+       "35,480",
+       "32,490",
+       "42,630"
+      ],
+      "q": "How many fans come in total?"
+     }
+    ],
+    [
+     "Draw one bar with 3 parts, one for each match.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          35480,
+          "35,480"
+         ],
+         [
+          32490,
+          "32,490",
+          "g"
+         ],
+         [
+          42630,
+          "42,630",
+          "p"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          0,
+          "match 1"
+         ],
+         [
+          1,
+          1,
+          "match 2"
+         ],
+         [
+          2,
+          2,
+          "match 3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Add match 1 and match 2 first: 35,480 + 32,490 = 67,970.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           35480,
+           "35,480"
+          ],
+          [
+           32490,
+           "32,490",
+           "g"
+          ],
+          [
+           42630,
+           "42,630",
+           "p"
+          ]
+         ],
+         "top": "?",
+         "under": [
+          [
+           0,
+           1,
+           "67,970"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "35,480",
+        "32,490"
+       ],
+       "ans": "67,970",
+       "carry": {
+        "2": "1"
+       }
+      }
+     ]
+    ],
+    [
+     "So add match 3 to 67,970. Write the total.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           35480,
+           "35,480"
+          ],
+          [
+           32490,
+           "32,490",
+           "g"
+          ],
+          [
+           42630,
+           "42,630",
+           "p"
+          ]
+         ],
+         "top": "?",
+         "under": [
+          [
+           0,
+           1,
+           "67,970"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "67,970",
+        "42,630"
+       ],
+       "ans": "?"
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

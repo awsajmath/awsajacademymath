@@ -31,7 +31,195 @@
    "12 and 24 are in the count.",
    "Circle 12 and 24."
   ],
-  "answer": "12 and 24 are multiples of 6."
+  "answer": "12 and 24 are multiples of 6.",
+  "pic": {
+   "fp": "1re3rhz",
+   "see": [
+    [
+     "Draw a number line. Jump in 6s from 0 to 36. Each landing number is a multiple of 6.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 36,
+      "step": 1,
+      "lab": 6,
+      "jumps": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        12
+       ],
+       [
+        12,
+        18
+       ],
+       [
+        18,
+        24
+       ],
+       [
+        24,
+        30
+       ],
+       [
+        30,
+        36
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a dot on 12, 16, 24 and 33. Does a jump of 6 land there?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 36,
+      "step": 1,
+      "lab": [
+       0,
+       6,
+       12,
+       16,
+       18,
+       24,
+       30,
+       33,
+       36
+      ],
+      "jumps": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        12
+       ],
+       [
+        12,
+        18
+       ],
+       [
+        18,
+        24
+       ],
+       [
+        24,
+        30
+       ],
+       [
+        30,
+        36
+       ]
+      ],
+      "pts": [
+       [
+        12,
+        null,
+        "r"
+       ],
+       [
+        16,
+        null,
+        "r"
+       ],
+       [
+        24,
+        null,
+        "r"
+       ],
+       [
+        33,
+        null,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the numbers where a jump lands.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 36,
+       "step": 1,
+       "lab": [
+        0,
+        6,
+        12,
+        16,
+        18,
+        24,
+        30,
+        33,
+        36
+       ],
+       "jumps": [
+        [
+         0,
+         6
+        ],
+        [
+         6,
+         12
+        ],
+        [
+         12,
+         18
+        ],
+        [
+         18,
+         24
+        ],
+        [
+         24,
+         30
+        ],
+        [
+         30,
+         36
+        ]
+       ],
+       "pts": [
+        [
+         12,
+         null,
+         "r"
+        ],
+        [
+         16,
+         null,
+         "r"
+        ],
+        [
+         24,
+         null,
+         "r"
+        ],
+        [
+         33,
+         null,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "12",
+        "16",
+        "24",
+        "33"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

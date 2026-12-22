@@ -129,7 +129,137 @@
    "1,000: 3 places.",
    "2.9, 0.614, 0.075."
   ],
-  "answer": "29 ÷ 10 = 2.9. 614 ÷ 1,000 = 0.614. 7.5 ÷ 100 = 0.075."
+  "answer": "29 ÷ 10 = 2.9. 614 ÷ 1,000 = 0.614. 7.5 ÷ 100 = 0.075.",
+  "pic": {
+   "fp": "1cnlskb",
+   "make": [
+    [
+     "29 ÷ 10: move every counter 1 place right. Start with the 2 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "T": 2,
+        "O": 9
+       },
+       {
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "614 ÷ 1,000: move every counter 3 places right. Start with the 6 hundreds.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 1,
+        "O": 4
+       },
+       {
+        "t": 6
+       }
+      ]
+     }
+    ],
+    [
+     "7.5 ÷ 100: move every counter 2 places right. Start with the 7 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "O": 7,
+        "t": 5
+       },
+       {
+        "h": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Move the other counters the same way each time. Read the new numbers.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "O": 7,
+        "t": 5
+       },
+       {
+        "h": 7
+       }
+      ],
+      "hl": [
+       "th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "29 ÷ 10: every digit moves 1 place right.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "29",
+       "2.?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "614 ÷ 1,000: every digit moves 3 places right. Write 0 in the ones.",
+     {
+      "+": 1,
+      "rows": [
+       "614",
+       "0.61?"
+      ]
+     }
+    ],
+    [
+     "7.5 ÷ 100: every digit moves 2 places right. Write 0 in the ones and tenths.",
+     {
+      "+": 1,
+      "rows": [
+       "7.5",
+       "0.07?"
+      ]
+     }
+    ],
+    [
+     "So write the 3 answers. Count the places for each one.",
+     {
+      "k": "eq",
+      "rows": [
+       [
+        "29 ÷ 10 = ?",
+        "1 place"
+       ],
+       [
+        "614 ÷ 1,000 = ?",
+        "3 places"
+       ],
+       [
+        "7.5 ÷ 100 = ?",
+        "2 places"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 506 ÷ 100 and 2.4 ÷ 100.",
@@ -242,7 +372,136 @@
    "57 ÷ 100 = 0.57.",
    "Circle =."
   ],
-  "answer": "= (both are 0.57)."
+  "answer": "= (both are 0.57).",
+  "pic": {
+   "fp": "16tl3xa",
+   "make": [
+    [
+     "Make 5.7 with counters. ÷ 10: move every counter 1 place right.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "O": 5,
+        "t": 7
+       },
+       {
+        "t": 5,
+        "h": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Make 57 with counters. ÷ 100: move every counter 2 places right.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "T": 5,
+        "O": 7
+       },
+       {
+        "t": 5,
+        "h": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 new rows under each other. Compare the counters.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "t": 5,
+        "h": 7
+       },
+       {
+        "t": 5,
+        "h": 7
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "5.7 ÷ 10: every digit moves 1 place right.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "rows": [
+       "5.7",
+       "0.57"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "57 ÷ 100: every digit moves 2 places right.",
+     {
+      "+": 1,
+      "rows": [
+       "57",
+       "0.57"
+      ]
+     }
+    ],
+    [
+     "Write the 2 new numbers under each other. Compare each column.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "rows": [
+       [
+        "5.7 ÷ 10",
+        "0.57"
+       ],
+       [
+        "57 ÷ 100",
+        "0.57"
+       ]
+      ],
+      "hl": [
+       "t",
+       "h"
+      ]
+     }
+    ],
+    [
+     "So circle <, > or =.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t h",
+       "rows": [
+        [
+         "5.7 ÷ 10",
+         "0.57"
+        ],
+        [
+         "57 ÷ 100",
+         "0.57"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5.7 ÷ 10 ? 57 ÷ 100"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: true or false for each one.",
@@ -258,15 +517,156 @@
    "5,400 ÷ 100 = 54.",
    "True, false, true."
   ],
-  "answer": "True. False (5,400 ÷ 100 = 54). True."
+  "answer": "True. False (5,400 ÷ 100 = 54). True.",
+  "pic": {
+   "fp": "tdlf1e",
+   "make": [
+    [
+     "64 ÷ 10: move every counter 1 place right. Is the new number 6.4?",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "cnt": [
+       {
+        "T": 6,
+        "O": 4
+       },
+       {
+        "O": 6,
+        "t": 4
+       }
+      ]
+     }
+    ],
+    [
+     "5,400 ÷ 100: move every counter 2 places right. Is the new number 540?",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 4
+       },
+       {
+        "T": 5,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "7 ÷ 1,000: move every counter 3 places right. Is the new number 0.007?",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "cnt": [
+       {
+        "O": 7
+       },
+       {
+        "th": 7
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "64 ÷ 10: move 1 place right. Write 6.4 from the card under it. Compare.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h th",
+      "rows": [
+       [
+        "64",
+        "64"
+       ],
+       [
+        "÷ 10",
+        "6.4"
+       ],
+       [
+        "card",
+        "6.4"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "5,400 ÷ 100: move 2 places right. Write 540 from the card under it. Compare.",
+     {
+      "+": 1,
+      "rows": [
+       [
+        "5,400",
+        "5,400"
+       ],
+       [
+        "÷ 100",
+        "54"
+       ],
+       [
+        "card",
+        "540"
+       ]
+      ]
+     }
+    ],
+    [
+     "7 ÷ 1,000: move 3 places right. Write 0.007 from the card under it. Compare.",
+     {
+      "+": 1,
+      "rows": [
+       [
+        "7",
+        "7"
+       ],
+       [
+        "÷ 1,000",
+        "0.007"
+       ],
+       [
+        "card",
+        "0.007"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True when the 2 numbers are the same. Circle False when they are not.",
+     {
+      "k": "eq",
+      "rows": [
+       [
+        "64 ÷ 10 = 6.4",
+        "True or False?"
+       ],
+       [
+        "5,400 ÷ 100 = 540",
+        "True or False?"
+       ],
+       [
+        "7 ÷ 1,000 = 0.007",
+        "True or False?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: the one equal to 48 ÷ 100.",
   "steps": [
    "÷ 100: every digit moves 2 places right.",
    "4 tens become 4 tenths. 8 ones become 8 hundredths.",
-   "Write 0 in the ones: 0.48.",
-   "So circle b) 0.48."
+   "There are no ones. Write 0 in the ones.",
+   "So 48 ÷ 100 = 0.48. Circle b)."
   ],
   "why": "Check: 0.48 × 100 = 48.",
   "say": [
@@ -274,7 +674,115 @@
    "48 becomes 0.48.",
    "Circle b."
   ],
-  "answer": "Circle b) 0.48."
+  "answer": "Circle b) 0.48.",
+  "pic": {
+   "fp": "p1dy6i",
+   "make": [
+    [
+     "Make 48 with counters: 4 tens and 8 ones.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "÷ 100: move every counter 2 places right. The 4 tens become 4 tenths.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 8
+       },
+       {
+        "t": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Now move the 8 ones 2 places right. Read the new number.",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 48 in the chart.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "rows": [
+       "48"
+      ]
+     }
+    ],
+    [
+     "÷ 100: every digit moves 2 places right. The 4 goes to the tenths. Write 0 in the ones.",
+     {
+      "k": "pv",
+      "cols": "T O . t h",
+      "rows": [
+       "48",
+       "0.4?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Now find the place of the 8.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ],
+      "hl": [
+       "h"
+      ]
+     }
+    ],
+    [
+     "So circle the choice with each digit in the right place.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t h",
+       "rows": [
+        "48",
+        "0.4?"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 4.8",
+        "b) 0.48",
+        "c) 0.048",
+        "d) 4,800"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the missing numbers.",
@@ -290,7 +798,142 @@
    "3 places: 1,000.",
    "50.9 and 0.207."
   ],
-  "answer": "1,000. 50.9. 0.207."
+  "answer": "1,000. 50.9. 0.207.",
+  "pic": {
+   "fp": "1n5q5bb",
+   "make": [
+    [
+     "Make 332. Under it make 0.332. How many places right did each counter move?",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 3,
+        "O": 2
+       },
+       {
+        "t": 3,
+        "h": 3,
+        "th": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Something ÷ 10 = 5.09. Make 5.09. Move the counters back 1 place left. Start with the 5.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "O": 5,
+        "h": 9
+       },
+       {
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "20.7 ÷ 100: move every counter 2 places right. Start with the 2 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "cnt": [
+       {
+        "T": 2,
+        "t": 7
+       },
+       {
+        "t": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "332 ÷ ? = 0.332. Count how many places each digit moves right: 3 places.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "332",
+       "0.332"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "÷ 10 is 1 place right. ÷ 100 is 2 places right. What is 3 places right?",
+     {
+      "k": "tab",
+      "head": [
+       "Places right",
+       "1",
+       "2",
+       "3"
+      ],
+      "rows": [
+       [
+        "÷",
+        "10",
+        "100",
+        "?"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "? ÷ 10 = 5.09. Go back: move every digit of 5.09 1 place left.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "5.09",
+       "50.?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "20.7 ÷ 100: every digit moves 2 places right. Write 0 in the ones.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h th",
+      "rows": [
+       "20.7",
+       "0.20?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the 3 missing numbers.",
+     {
+      "k": "eq",
+      "rows": [
+       "332 ÷ ? = 0.332",
+       "? ÷ 10 = 5.09",
+       "20.7 ÷ 100 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We decide: what is the 6 in 5.06 worth?",
@@ -341,5 +984,267 @@
    "1,000 − 368 = 632."
   ],
   "answer": "1,000 − 368 = 632."
+ },
+ "pre-0": {
+  "goal": "We find: 3.2 × 100.",
+  "steps": [
+   "× 100: every digit moves 2 places to the left.",
+   "3 ones become 3 hundreds. 2 tenths become 2 tens.",
+   "The ones are empty. Write 0.",
+   "So 3.2 × 100 = 320."
+  ],
+  "why": "× 100 makes the number 100 times greater: 3 ones become 3 hundreds.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "It is 320."
+  ],
+  "answer": "3.2 × 100 = 320.",
+  "pic": {
+   "fp": "18qs68j",
+   "see": [
+    [
+     "Write 3.2 in the chart.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "rows": [
+       "3.2"
+      ]
+     }
+    ],
+    [
+     "× 100: every digit moves 2 places left. The 3 goes to H. The 2 goes to T.",
+     {
+      "k": "pv",
+      "cols": "H T O . t",
+      "rows": [
+       "3.2",
+       "32?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write a digit in the empty ones place. Circle the number.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O . t",
+       "rows": [
+        "3.2",
+        "32?"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "32",
+        "320",
+        "3,200"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 4,200 ÷ 100.",
+  "steps": [
+   "÷ 100: every digit moves 2 places to the right.",
+   "4 thousands become 4 tens.",
+   "2 hundreds become 2 ones.",
+   "So the answer is 42: 4,200 ÷ 100 = 42."
+  ],
+  "why": "÷ 100 makes the number 100 times smaller. Check: 42 × 100 = 4,200.",
+  "say": [
+   "÷ 100: 2 places right.",
+   "4,200 ÷ 100 = 42."
+  ],
+  "answer": "4,200 ÷ 100 = 42.",
+  "pic": {
+   "fp": "1e1yxl2",
+   "see": [
+    [
+     "Write 4,200 in the chart.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "4,200"
+      ]
+     }
+    ],
+    [
+     "÷ 100: every digit moves 2 places right. The 4 goes to T.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "4,200",
+       "4?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So write the 2 in its new place. Circle the number.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O . t",
+       "rows": [
+        "4,200",
+        "4?"
+       ],
+       "move": [
+        0,
+        1
+       ],
+       "ring": [
+        [
+         0,
+         "H"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "42",
+        "420",
+        "4.2"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We decide: is the triangle right, acute or obtuse?",
+  "steps": [
+   "A triangle takes the name of its biggest angle.",
+   "This triangle has one right angle. It is a square corner.",
+   "The other 2 angles are smaller.",
+   "So it is a right triangle."
+  ],
+  "why": "One right angle uses 90° of the 180°. The other 2 angles share 90°, and each one is smaller.",
+  "say": [
+   "It has a square corner.",
+   "A square corner is right.",
+   "It is a right triangle."
+  ],
+  "answer": "It is a right triangle.",
+  "pic": {
+   "fp": "1l41psi",
+   "see": [
+    [
+     "Draw a triangle with one square corner. The square corner is bigger than the other 2 angles.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "right": [
+         0
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ],
+    [
+     "These are the names of angles. A triangle takes the name of its biggest angle.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          50,
+          "",
+          "g"
+         ]
+        ],
+        "t": "acute"
+       },
+       {
+        "parts": [
+         [
+          90,
+          "",
+          "o"
+         ]
+        ],
+        "t": "right"
+       },
+       {
+        "parts": [
+         [
+          130,
+          "",
+          "p"
+         ]
+        ],
+        "t": "obtuse"
+       }
+      ]
+     }
+    ],
+    [
+     "So write the name of the biggest angle in this triangle.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "right": [
+         0
+        ],
+        "c": "o"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

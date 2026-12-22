@@ -118,15 +118,165 @@
   "steps": [
    "The difference is 500,000 − 400,000 = 100,000.",
    "Half of 100,000 is 50,000.",
-   "400,000 + 50,000 = 450,000.",
-   "So circle b) 450,000."
+   "The midpoint is 50,000 past the start.",
+   "So 400,000 + 50,000 = 450,000. Circle b) 450,000."
   ],
   "why": "The midpoint is half the difference past the start.",
   "say": [
    "The midpoint is halfway.",
    "Half of 100,000 is 50,000."
   ],
-  "answer": "Circle b) 450,000."
+  "answer": "Circle b) 450,000.",
+  "pic": {
+   "fp": "1wikxnp",
+   "make": [
+    [
+     "Make a floor number line. Put 400,000 at the start and 500,000 at the end.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends"
+     }
+    ],
+    [
+     "Stand at the 2 ends with a partner. Walk to each other, 1 mark at a time.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        400000,
+        410000
+       ],
+       [
+        500000,
+        490000
+       ]
+      ]
+     }
+    ],
+    [
+     "Stop where you meet. It is 5 marks from each end. That is the midpoint.",
+     {
+      "+": 1,
+      "jumps": [],
+      "half": 450000,
+      "ask": [
+       450000
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the line. The whole gap is 500,000 − 400,000 = 100,000.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends",
+      "jumps": [
+       [
+        400000,
+        500000,
+        "100,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "The midpoint cuts the gap in half. Each half is 50,000.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends",
+      "jumps": [
+       [
+        400000,
+        450000,
+        "50,000"
+       ],
+       [
+        450000,
+        500000,
+        "50,000"
+       ]
+      ],
+      "half": 450000,
+      "ask": [
+       450000
+      ]
+     }
+    ],
+    [
+     "Put a) 400,500 on the line. Is it in the middle?",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends",
+      "half": 450000,
+      "ask": [
+       450000
+      ],
+      "pts": [
+       [
+        400500,
+        "a",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put c) 405,000 on the line. Is it in the middle?",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends",
+      "half": 450000,
+      "ask": [
+       450000
+      ],
+      "pts": [
+       [
+        405000,
+        "c",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add 50,000 to 400,000. Circle the midpoint.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends",
+      "jumps": [
+       [
+        400000,
+        450000,
+        "50,000"
+       ]
+      ],
+      "half": 450000,
+      "ask": [
+       450000
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: what each interval is worth, and the number the arrow points to.",
@@ -263,8 +413,8 @@
   "steps": [
    "The difference is 2,000 − 1,000 = 1,000.",
    "Half of 1,000 is 500.",
-   "1,000 + 500 = 1,500.",
-   "So circle False. The midpoint is 1,500."
+   "Noor added 5, not 500.",
+   "So circle False. 1,000 + 500 = 1,500. The midpoint is 1,500."
   ],
   "why": "Half of the difference is 500, not 5.",
   "say": [
@@ -272,7 +422,132 @@
    "Half is 500.",
    "Circle False."
   ],
-  "answer": "Circle False. The midpoint is 1,500."
+  "answer": "Circle False. The midpoint is 1,500.",
+  "pic": {
+   "fp": "cvqc0j",
+   "make": [
+    [
+     "Cut a paper strip. Write 1,000 at one end and 2,000 at the other end.",
+     {
+      "k": "line",
+      "lo": 1000,
+      "hi": 2000,
+      "step": 100,
+      "lab": "ends"
+     }
+    ],
+    [
+     "Fold it end to end. The fold is the midpoint.",
+     {
+      "+": 1,
+      "half": 1500,
+      "ask": [
+       1500
+      ]
+     }
+    ],
+    [
+     "Put a counter at Noor's number, 1,005. Is it on the fold?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        1005,
+        "Noor",
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the line. The whole gap is 2,000 − 1,000 = 1,000.",
+     {
+      "k": "line",
+      "lo": 1000,
+      "hi": 2000,
+      "step": 100,
+      "lab": "ends",
+      "jumps": [
+       [
+        1000,
+        2000,
+        "1,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "The midpoint cuts the gap in half. Each half is 500.",
+     {
+      "k": "line",
+      "lo": 1000,
+      "hi": 2000,
+      "step": 100,
+      "lab": "ends",
+      "jumps": [
+       [
+        1000,
+        1500,
+        "500"
+       ],
+       [
+        1500,
+        2000,
+        "500"
+       ]
+      ],
+      "half": 1500,
+      "ask": [
+       1500
+      ]
+     }
+    ],
+    [
+     "Noor says 1,005. That is only 5 past 1,000. Put it on the line.",
+     {
+      "k": "line",
+      "lo": 1000,
+      "hi": 2000,
+      "step": 100,
+      "lab": "ends",
+      "half": 1500,
+      "ask": [
+       1500
+      ],
+      "pts": [
+       [
+        1005,
+        "Noor",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Add 500 to 1,000 and write the midpoint.",
+     {
+      "k": "line",
+      "lo": 1000,
+      "hi": 2000,
+      "step": 100,
+      "lab": "ends",
+      "jumps": [
+       [
+        1000,
+        1500,
+        "500"
+       ]
+      ],
+      "half": 1500,
+      "ask": [
+       1500
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: the end point of the line.",
@@ -376,5 +651,153 @@
    "1,000,000 ÷ 10 = 100,000."
   ],
   "answer": "1,000,000 ÷ 10 = 100,000."
+ },
+ "warm-1": {
+  "goal": "We find: 100 more than 83,950.",
+  "steps": [
+   "83,950 has 9 hundreds.",
+   "1 more hundred makes 10 hundreds.",
+   "Exchange 10 hundreds for 1 thousand. 3 thousands become 4 thousands.",
+   "So 83,950 + 100 = 84,050."
+  ],
+  "why": "10 hundreds are the same as 1 thousand.",
+  "say": [
+   "9 hundreds and 1 more is 10.",
+   "10 hundreds make 1 thousand."
+  ],
+  "answer": "100 more than 83,950 is 84,050.",
+  "pic": {
+   "fp": "vehtmw",
+   "see": [
+    [
+     "Make 83,950 with counters. Look at the hundreds: there are 9.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 8,
+        "Th": 3,
+        "H": 9,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Add 1 more hundred. Now there are 10 hundreds.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 8,
+        "Th": 3,
+        "H": 10,
+        "T": 5
+       }
+      ],
+      "add": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "So exchange 10 hundreds for 1 thousand. Write the new number.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "cnt": [
+        {
+         "TTh": 8,
+         "Th": 3,
+         "H": 10,
+         "T": 5
+        }
+       ],
+       "gone": {
+        "H": 10
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 hundreds = 1 thousand"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 600 + 350 = ?",
+  "steps": [
+   "Split 350 into 300 and 50.",
+   "600 + 300 = 900.",
+   "Add the 50 last.",
+   "So 900 + 50 = 950. 600 + 350 = 950."
+  ],
+  "why": "Add hundreds to hundreds first, then add the tens.",
+  "say": [
+   "6 hundreds and 3 hundreds: 9 hundreds.",
+   "Then add 50."
+  ],
+  "answer": "600 + 350 = 950.",
+  "pic": {
+   "fp": "cs41dw",
+   "see": [
+    [
+     "Split 350 into 300 and 50. Start at 600 on a number line.",
+     {
+      "k": "line",
+      "lo": 600,
+      "hi": 1000,
+      "step": 50,
+      "lab": 100,
+      "pts": [
+       [
+        600
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 300: 600 + 300 = 900.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        600,
+        900,
+        "+ 300"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump 50 more. Write where you land.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        600,
+        900,
+        "+ 300"
+       ],
+       [
+        900,
+        950,
+        "+ 50"
+       ]
+      ],
+      "ask": [
+       950
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

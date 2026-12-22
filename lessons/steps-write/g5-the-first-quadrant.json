@@ -144,5 +144,300 @@
   ],
   "answer": "A (2, 4)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the axis that goes up.",
+  "steps": [
+   "The x-axis goes across.",
+   "The other axis goes up from 0.",
+   "So the axis that goes up is the y-axis."
+  ],
+  "why": "x tells how far across. y tells how far up.",
+  "say": [
+   "x goes across.",
+   "y goes up."
+  ],
+  "answer": "The y-axis goes up.",
+  "pic": {
+   "fp": "1do4p17",
+   "see": [
+    [
+     "Look at a grid. It has 2 axes. Each axis has its letter at the end.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       6
+      ]
+     }
+    ],
+    [
+     "Put your finger on 0. Move along each axis. One goes across, one goes up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        5,
+        0,
+        "across"
+       ],
+       [
+        0,
+        0,
+        0,
+        4,
+        "up"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the letter at the end of the axis that goes up. Circle its name.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       6
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        0,
+        4,
+        "up"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the first number in (5, 7).",
+  "steps": [
+   "Read the pair from left to right.",
+   "The number on the left comes first.",
+   "So in (5, 7), the first number is 5."
+  ],
+  "why": "The order matters: first across, then up.",
+  "say": [
+   "Read from the left.",
+   "The first number is on the left."
+  ],
+  "answer": "In (5, 7), 5 comes first.",
+  "pic": {
+   "fp": "s098d6",
+   "see": [
+    [
+     "This is an ordered pair. Read it from left to right, like a word.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "3",
+        "first"
+       ],
+       [
+        "2",
+        "second"
+       ]
+      ],
+      "now": [
+       0
+      ]
+     }
+    ],
+    [
+     "In (3, 2), the first number tells how far across. The second number tells how far up.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "pts": [
+       [
+        3,
+        2,
+        "(3, 2)"
+       ]
+      ],
+      "arrows": [
+       [
+        0,
+        0,
+        3,
+        0,
+        "first: 3"
+       ],
+       [
+        3,
+        0,
+        3,
+        1.8,
+        "second: 2"
+       ]
+      ]
+     }
+    ],
+    [
+     "So read (5, 7) from left to right. Write the number you read first.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "(5, 7)"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "first number: ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the numbers that divide by 3.",
+  "steps": [
+   "42: 4 + 2 = 6. 6 is in the 3 times table. Yes.",
+   "58: 5 + 8 = 13. 13 is not. No.",
+   "75: 7 + 5 = 12. 12 is in the 3 times table. Yes.",
+   "91: 9 + 1 = 10. 10 is not. No.",
+   "So 42 and 75 divide by 3."
+  ],
+  "why": "A number divides by 3 when the sum of its digits divides by 3.",
+  "say": [
+   "Add the digits.",
+   "Is the sum in the 3s?"
+  ],
+  "answer": "42 and 75 divide by 3.",
+  "pic": {
+   "fp": "1yxubjc",
+   "see": [
+    [
+     "Add the digits of each number. Is the sum a number in the 3 times table?",
+     {
+      "k": "tab",
+      "head": [
+       "Number",
+       "Add the digits",
+       "Sum"
+      ],
+      "rows": [
+       [
+        "42",
+        "4 + 2",
+        "6"
+       ],
+       [
+        "58",
+        "5 + 8",
+        "13"
+       ],
+       [
+        "75",
+        "7 + 5",
+        "12"
+       ],
+       [
+        "91",
+        "9 + 1",
+        "10"
+       ]
+      ],
+      "hc": [
+       2
+      ]
+     }
+    ],
+    [
+     "Check on a hundred square. The 3 times table is shaded. Find 42, 58, 75 and 91.",
+     {
+      "k": "sq100",
+      "nums": true,
+      "shade": [
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21,
+       24,
+       27,
+       30,
+       33,
+       36,
+       39,
+       42,
+       45,
+       48,
+       51,
+       54,
+       57,
+       60,
+       63,
+       66,
+       69,
+       72,
+       75,
+       78,
+       81,
+       84,
+       87,
+       90,
+       93,
+       96,
+       99
+      ],
+      "ring": [
+       42,
+       58,
+       75,
+       91
+      ]
+     }
+    ],
+    [
+     "So circle every number whose digits add to a number in the 3 times table.",
+     {
+      "k": "cards",
+      "items": [
+       "42",
+       "58",
+       "75",
+       "91"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

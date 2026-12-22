@@ -229,5 +229,92 @@
    "Find it in the list."
   ],
   "answer": "b) 13 (4, 7, 10, 13)."
+ },
+ "warm-1": {
+  "goal": "We find: the time 25 minutes after 6:30.",
+  "steps": [
+   "Start at 6:30.",
+   "25 minutes is 5 jumps of 5 minutes: 6:35, 6:40, 6:45, 6:50 ...",
+   "So the 5th jump lands on 6:55. The time is 6:55."
+  ],
+  "why": "6:30 is 30 minutes past 6. 25 more minutes make 55 minutes past 6.",
+  "say": [
+   "Start at 6:30.",
+   "Count on in 5s.",
+   "30 + 25 = 55."
+  ],
+  "answer": "The time is 6:55.",
+  "pic": {
+   "fp": "e6aj7h",
+   "see": [
+    [
+     "Start at 6:30. The minute hand points to the 6.",
+     {
+      "k": "clock",
+      "times": [
+       "6:30"
+      ]
+     }
+    ],
+    [
+     "Count on 25 minutes. That is 5 jumps of 5 minutes.",
+     {
+      "k": "line",
+      "lo": 390,
+      "hi": 420,
+      "step": 5,
+      "lab": [
+       390,
+       420
+      ],
+      "fmt": "t",
+      "jumps": [
+       [
+        390,
+        395,
+        "+5"
+       ],
+       [
+        395,
+        400,
+        "+5"
+       ],
+       [
+        400,
+        405,
+        "+5"
+       ],
+       [
+        405,
+        410,
+        "+5"
+       ],
+       [
+        410,
+        415,
+        "+5"
+       ]
+      ],
+      "ask": [
+       415
+      ]
+     }
+    ],
+    [
+     "So count the times under the jumps. Write the time where you land.",
+     {
+      "+": 1,
+      "lab": [
+       390,
+       395,
+       400,
+       405,
+       410,
+       420
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

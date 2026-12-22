@@ -2707,9 +2707,9 @@
     // thermometer: the Thermometer tool now (tk/thermometer.js, tools audit 18 Dec), no longer the number line
     ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
       if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
-    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
+    // a rectangle with sides up to 10: the geoboard; any other perimeter set-up, or walk: true: Walk the edge (tk/walkedge.js, Tim 18 Dec)
     perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
-      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null) return Object.assign({}, c, { k: 'walkedge' });
+      if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null || c.walk) return Object.assign({}, c, { k: 'walkedge' });
       const a = S[0], b = S[1], u = typeof c.units === 'string' ? c.units : typeof c.unit === 'string' ? c.unit : null;
       return Object.assign({ k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }, u ? { unit: u } : {}); },
     // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)

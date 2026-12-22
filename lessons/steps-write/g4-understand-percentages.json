@@ -201,7 +201,143 @@
    "15 are empty.",
    "85 are full."
   ],
-  "answer": "85 seats are full (85%)."
+  "answer": "85 seats are full (85%).",
+  "pic": {
+   "fp": "vjadpv",
+   "make": [
+    [
+     "Put out 100 counters. They are the seats on the plane.",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 10
+     }
+    ],
+    [
+     "15% means 15 out of 100. Take away 15 counters. These seats are empty.",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 10,
+      "xo": 15
+     }
+    ],
+    [
+     "Count the counters that are left. Count the rows of 10 first.",
+     {
+      "k": "arr",
+      "r": 10,
+      "c": 10,
+      "xo": 15,
+      "hr": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 100 seats and 15%.",
+     {
+      "k": "story",
+      "nums": [
+       "100 seats",
+       "15%"
+      ],
+      "q": "How many seats are full?"
+     }
+    ],
+    [
+     "Draw one bar for the whole plane. 100 seats is 100%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          100,
+          "100%",
+          "w"
+         ]
+        ],
+        "top": "100 seats"
+       }
+      ]
+     }
+    ],
+    [
+     "Mark 15 empty seats. The rest of the bar is the full seats.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          15,
+          "15",
+          "w"
+         ],
+         [
+          85,
+          "?"
+         ]
+        ],
+        "top": "100 seats",
+        "under": [
+         [
+          0,
+          0,
+          "empty"
+         ],
+         [
+          1,
+          1,
+          "full"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take 15 from 100. Jump back 10, then 5. Write how many seats are full.",
+     {
+      "k": "line",
+      "lo": 70,
+      "hi": 100,
+      "step": 5,
+      "lab": [
+       70,
+       80,
+       90,
+       100
+      ],
+      "jumps": [
+       [
+        100,
+        90,
+        "− 10"
+       ],
+       [
+        90,
+        85,
+        "− 5"
+       ]
+      ],
+      "ask": [
+       85
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the percent shaded when 24 squares are shaded.",
@@ -280,7 +416,171 @@
    "50% is half.",
    "3 tenths is 30%."
   ],
-  "answer": "100% is the whole is true; 50% is half is true; 3 tenths is 3% is false (3 tenths = 30%)."
+  "answer": "100% is the whole is true; 50% is half is true; 3 tenths is 3% is false (3 tenths = 30%).",
+  "pic": {
+   "fp": "yakcv",
+   "make": [
+    [
+     "Take a hundred square. Cover all 100 small squares. How much of it is covered?",
+     {
+      "k": "sq100",
+      "n": 100,
+      "names": [
+       "100 out of 100"
+      ]
+     }
+    ],
+    [
+     "Now cover only 50 small squares. How much of it is covered?",
+     {
+      "k": "sq100",
+      "n": 50,
+      "names": [
+       "50 out of 100"
+      ]
+     }
+    ],
+    [
+     "Fold a paper strip into 10 equal parts. Color 3 tenths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        10,
+        "3/10"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cover 3 tenths of the hundred square: 3 columns of 10. Count the small squares.",
+     {
+      "k": "sq100",
+      "n": 30,
+      "names": [
+       "3 columns"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at sentence 1. Draw a bar with 10 parts of 10%. All the parts make 100%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         10,
+         "10%",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "100%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at sentence 2. Shade 50%. Compare the shaded part and the white part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         10,
+         "10%",
+         "o"
+        ],
+        "shade": 5,
+        "under": [
+         [
+          0,
+          4,
+          "50%"
+         ],
+         [
+          5,
+          9,
+          "50%"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at sentence 3. Shade 3 tenths. Count: 10%, 20%, 30%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         10,
+         "10%",
+         "o"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "3 tenths"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now look at 3%. It is only 3 small squares. Compare it with 3 tenths.",
+     {
+      "k": "sq100",
+      "n": [
+       30,
+       3
+      ],
+      "names": [
+       "3 tenths",
+       "3%"
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "True or false?"
+      ],
+      "rows": [
+       [
+        "100% is the whole",
+        "?"
+       ],
+       [
+        "50% is half",
+        "?"
+       ],
+       [
+        "3 tenths is 3%",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which pictures show 25%?",

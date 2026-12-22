@@ -42,7 +42,8 @@
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="topview"] .wy-mrow { flex-wrap: wrap; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="topview"] .wy-eqn { flex-basis: auto; min-width: 0; }
 .wyt[data-tool="topview"] .wy-eqn .eq-op { white-space: nowrap; }
-.wyt[data-tool="topview"] .tv-eq { display: inline-flex; align-items: center; gap: 8px; flex-wrap: nowrap; white-space: nowrap; font-size: calc(var(--k, 1) * 1em); }
+.wyt[data-tool="topview"] .tv-eq { display: inline-flex; align-items: center; justify-content: center; gap: 4px 8px; flex-wrap: wrap; font-size: calc(var(--k, 1) * 1em); }
+.wyt.dmstack[data-tool="topview"] .tv-eq,
 .wyt.narrow[data-tool="topview"] .tv-eq { font-size: calc(var(--kn, 1) * 1em); }
 `;
     document.head.appendChild(st);
@@ -254,7 +255,8 @@
       }
       if (bl) {
         const Y = resolve(s, bl[2]); if (!Y) return null;
-        const n = neighbours(s, Y, bl[1]); return n.length === 1 ? { kind: 'map', mode: bl[1], x: n[0], y: Y } : null;
+        let n = neighbours(s, Y, bl[1]); if (!n.length && Aw) n = s.items.filter(it => (bl[1] === 'below' ? it.y < Y.y : it.y > Y.y) && lc(Aw).startsWith('the ' + lc(it.k)));
+        return n.length === 1 ? { kind: 'map', mode: bl[1], x: n[0], y: Y } : null;
       }
       const fm = q.match(/\b(?:find|circle) the ([a-z' ]+?)(?: on the map)?(?:[.?]|$)/);
       if (fm && !/\bthings?\b/.test(fm[1])) { const X = resolve(s, fm[1]); return X ? { kind: 'map', mode: 'find', x: X } : null; }

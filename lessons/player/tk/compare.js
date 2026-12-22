@@ -258,16 +258,18 @@
     const g = `<rect class="cp-mat" x="6" y="4" width="${DW - 12}" height="${H - 8}" rx="18"/>` + r.g + noteT(nt, DW / 2, H - 52, DW - 80, 30);
     return { svg: `<svg viewBox="0 0 ${DW} ${H}" xmlns="${NS}" role="img" aria-label="Compare ${esc(show(V.a))} and ${esc(show(V.b))}">${g}</svg>` };
   }
+  // one move of the Show me, on the shared motion kit (tk/motion.js): it waits `delay`, then plays
+  const mover = (q, base) => (el, kf, o) => { o = Object.assign({ delay: 0 }, base, o); const T = o.delay + o.duration, n = kf.length - 1;
+    q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: o.easing }, k, { offset: (o.delay + o.duration * (k.offset != null ? k.offset : i / n)) / T }))), { ms: T, with: true }); };
   // one step to the next: a new part fades in (one after another in data-o order: the match lines left to right, the
   // columns from the greatest place), a part that changed (a column gone grey or boxed blue) fades in again; the blue ring,
   // marks and words come last
-  function morph(ctx, V0, V1, again) {
+  function morph(ctx, V0, V1) {
     const svg = ctx.svg(), H = ctx._dmH; if (!svg || !H || !Element.prototype.animate || RMQ()) return null;
     // the last step's card is taller, so the picture is drawn again for its new room: the glide starts again on it
-    if (!again) ctx._dmRe = { until: performance.now() + 1200, key: JSON.stringify(V1), A: V0, B: V1 };
     const sig = {}; const tmp = document.createElement('div'); tmp.innerHTML = renderDemo(V0, H).svg;
     tmp.querySelectorAll('[data-id]').forEach(el => { sig[el.dataset.id] = el.outerHTML; });
-    const an = [], go = (el, kf, o) => { try { an.push(el.animate(kf, Object.assign({ duration: 450, easing: 'cubic-bezier(.3,.7,.25,1)', fill: 'backwards' }, o))); } catch (e) { /* no animation */ } };
+    const mq = window.AwsajMotion.seq(svg), go = mover(mq, { duration: 450, easing: 'cubic-bezier(.3,.7,.25,1)' });
     const late = /^(lo|note|hi|w\d|wl|k[ab])/;
     const per = V1.look === 'A' ? 110 : 170; let last = -1;
     svg.querySelectorAll('[data-id]').forEach(el => {
@@ -280,7 +282,7 @@
       const id = el.dataset.id; if (sig[id] === el.outerHTML || !late.test(id)) return;
       go(el, [{ opacity: 0 }, { opacity: el.getAttribute('opacity') || 1 }], { delay: after + (/^(note|lot|wl)/.test(id) ? 250 : 0), duration: 450 });
     });
-    return { stop: () => an.forEach(x => { try { x.finish(); } catch (e) { /* */ } }) };
+    return mq.play();
   }
   const frameSteps = list => list.map((x, i) => {
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;
@@ -557,8 +559,6 @@
         // the same picture is not drawn again (a glide in flight keeps going)
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           ctx.v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
-          const re = ctx._dmRe;
-          if (re && !ctx._anim && !RMQ() && performance.now() < re.until && re.key === JSON.stringify(s.dm)) ctx._anim = () => { ctx.hop = morph(ctx, re.A, re.B, true); };
         }
         ctx.minFs = 24; size(ctx, DW, H); return;
       }

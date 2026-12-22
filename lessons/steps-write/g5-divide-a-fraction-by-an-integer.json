@@ -274,5 +274,1176 @@
    "Each piece is 5/27."
   ],
   "answer": "Each piece is 5/27 of the pizza."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Asma right that 8/16 ÷ 4 = 2/4?",
+  "steps": [
+   "Share 8 sixteenths into 4 equal shares: 8 ÷ 4 = 2.",
+   "The parts are still sixteenths. The bottom number stays 16.",
+   "Asma divided the bottom number too. 2/4 is a half, as much as 8/16.",
+   "So circle No. 8/16 ÷ 4 = 2/16."
+  ],
+  "why": "Sharing changes how many parts we have. It does not change the size of the parts.",
+  "say": [
+   "8 sixteenths shared by 4.",
+   "2 sixteenths in each share.",
+   "The bottom number stays 16."
+  ],
+  "answer": "No, Asma is not right. 8/16 ÷ 4 = 2/16.",
+  "pic": {
+   "fp": "t4tf5k",
+   "make": [
+    [
+     "Lay out 8 strips of 1/16.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        16,
+        "8/16"
+       ]
+      ]
+     }
+    ],
+    [
+     "Share them into 4 equal groups.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "as": "txt",
+      "t": "1/16 + 1/16",
+      "names": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ]
+     }
+    ],
+    [
+     "Put 1 group next to 2/4. Are they the same length?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        16,
+        "1 group"
+       ],
+       [
+        2,
+        4,
+        "2/4",
+        "p"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 8/16: a bar with 16 equal parts. Shade 8 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        16,
+        "8/16"
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 4 means 4 equal shares. Put the 8 shaded parts into 4 shares.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "1"
+         ],
+         [
+          2,
+          3,
+          "2"
+         ],
+         [
+          4,
+          5,
+          "3"
+         ],
+         [
+          6,
+          7,
+          "4"
+         ]
+        ],
+        "lab": "8/16"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 1 share. The parts are the same size as before. They are still sixteenths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        16,
+        "8/16"
+       ],
+       [
+        2,
+        16,
+        "1 share"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw Asma's 2/4 under it. Is it as long as 1 share?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        16,
+        "8/16"
+       ],
+       [
+        2,
+        16,
+        "1 share"
+       ],
+       [
+        2,
+        4,
+        "2/4",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Then write how many sixteenths are in 1 share.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        16,
+        "8/16"
+       ],
+       [
+        2,
+        16,
+        "1 share"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 8/9 ÷ 2, and circle it.",
+  "steps": [
+   "8/9 is 8 ninths.",
+   "Share 8 ninths into 2 equal shares: 8 ÷ 2 = 4.",
+   "The parts are still ninths. The bottom number stays 9.",
+   "So circle a) 4/9."
+  ],
+  "why": "We share the parts. The size of the parts stays the same.",
+  "say": [
+   "8 ninths shared by 2.",
+   "4 ninths in each share."
+  ],
+  "answer": "8/9 ÷ 2 is a) 4/9.",
+  "pic": {
+   "fp": "u7hbhi",
+   "make": [
+    [
+     "Lay out 8 strips of 1/9.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        9,
+        "8/9"
+       ]
+      ]
+     }
+    ],
+    [
+     "Share them into 2 equal groups.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        9,
+        "group 1"
+       ],
+       [
+        4,
+        9,
+        "group 2",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 1 group. How many ninths are in it?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        9,
+        "8/9"
+       ],
+       [
+        4,
+        9,
+        "1 group"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 8/9: a bar with 9 equal parts. Shade 8 parts.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        9,
+        "8/9"
+       ]
+      ]
+     }
+    ],
+    [
+     "÷ 2 means 2 equal shares. Put the 8 shaded parts into 2 shares.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "share 1"
+         ],
+         [
+          4,
+          7,
+          "share 2"
+         ]
+        ],
+        "lab": "8/9"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 1 share. The parts are the same size. They are still ninths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        9,
+        "8/9"
+       ],
+       [
+        4,
+        9,
+        "1 share"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 4/18 and 6/9 under it. Is each one as long as 1 share? 16/9 is longer than 1 whole.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        8,
+        9,
+        "8/9"
+       ],
+       [
+        4,
+        9,
+        "1 share"
+       ],
+       [
+        4,
+        18,
+        "4/18",
+        "p"
+       ],
+       [
+        6,
+        9,
+        "6/9",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the ninths in 1 share. Circle that fraction.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         4,
+         9,
+         "1 share"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 4/9",
+        "b) 4/18",
+        "c) 16/9",
+        "d) 6/9"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "6/7 ÷ 3: 6 ÷ 3 = 2. The answer is 2/7. True.",
+   "8/12 ÷ 4: 8 ÷ 4 = 2. The answer is 2/12, not 2/3. False.",
+   "1/3 ÷ 2: cut every third into 2. The answer is 1/6. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Share the parts and keep their size. If there are not enough parts, cut each part smaller.",
+  "say": [
+   "Share the top number.",
+   "Keep the bottom number.",
+   "2/12 is not 2/3."
+  ],
+  "answer": "6/7 ÷ 3 = 2/7 is true; 8/12 ÷ 4 = 2/3 is false (it is 2/12); 1/3 ÷ 2 = 1/6 is true.",
+  "pic": {
+   "fp": "nlkm78",
+   "make": [
+    [
+     "Take 6 strips of 1/7. Share them into 3 groups. How many sevenths are in 1 group?",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "1/7 + 1/7",
+      "names": [
+       "1",
+       "2",
+       "3"
+      ]
+     }
+    ],
+    [
+     "Take 8 strips of 1/12. Share them into 4 groups. How many twelfths are in 1 group?",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "as": "txt",
+      "t": "1/12 + 1/12",
+      "names": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ]
+     }
+    ],
+    [
+     "Put 1 group of twelfths next to 2/3. Are they the same length?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        12,
+        "1 group"
+       ],
+       [
+        2,
+        3,
+        "2/3",
+        "p"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold a strip into thirds. Color 1/3. Fold every third in 2. Is 1 small part as long as 1/6?",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        3,
+        "1/3",
+        null,
+        2
+       ],
+       [
+        1,
+        6,
+        "1/6",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "6/7 ÷ 3: put the 6 shaded parts into 3 equal shares. Is 1 share as long as 2/7?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "1"
+         ],
+         [
+          2,
+          3,
+          "2"
+         ],
+         [
+          4,
+          5,
+          "3"
+         ]
+        ],
+        "lab": "6/7"
+       },
+       {
+        "n": [
+         7,
+         1,
+         "",
+         "y"
+        ],
+        "lab": "2/7",
+        "shade": 2
+       }
+      ]
+     }
+    ],
+    [
+     "8/12 ÷ 4: put the 8 shaded parts into 4 equal shares. Is 1 share as long as 2/3?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "1"
+         ],
+         [
+          2,
+          3,
+          "2"
+         ],
+         [
+          4,
+          5,
+          "3"
+         ],
+         [
+          6,
+          7,
+          "4"
+         ]
+        ],
+        "lab": "8/12"
+       },
+       {
+        "n": [
+         3,
+         4,
+         "",
+         "y"
+        ],
+        "lab": "2/3",
+        "shade": 2
+       }
+      ]
+     }
+    ],
+    [
+     "1/3 ÷ 2: cut each third into 2 equal parts. 1 share is 1 small part. Is it as long as 1/6?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         3,
+         2,
+         "",
+         "o"
+        ],
+        "lab": "1/3",
+        "shade": 1
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1"
+         ],
+         [
+          1,
+          1,
+          "2"
+         ]
+        ],
+        "lab": "÷ 2"
+       },
+       {
+        "n": [
+         6,
+         1,
+         "",
+         "y"
+        ],
+        "lab": "1/6",
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "cards",
+      "items": [
+       "6/7 ÷ 3 = 2/7",
+       "8/12 ÷ 4 = 2/3",
+       "1/3 ÷ 2 = 1/6"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much juice is in each cup.",
+  "steps": [
+   "Omar drinks some: 8/10 − 2/10 = 6/10 of a liter is left.",
+   "Share 6 tenths into 3 cups: 6 ÷ 3 = 2.",
+   "The parts are still tenths.",
+   "So there is 2/10 of a liter in each cup."
+  ],
+  "why": "First find what is left. Then share it equally.",
+  "say": [
+   "6/10 is left.",
+   "Share it into 3 cups.",
+   "2/10 of a liter in each."
+  ],
+  "answer": "There is 2/10 of a liter of juice in each cup.",
+  "pic": {
+   "fp": "1umgyep",
+   "make": [
+    [
+     "Pour 8/10 of a liter of water into a jug. Each mark is 1/10 of a liter.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1,
+        "step": 0.1,
+        "lev": 0.8,
+        "unit": "L",
+        "lab": 0.5
+       }
+      ]
+     }
+    ],
+    [
+     "Omar drinks 2/10. Pour 2/10 out. How much is left?",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 1,
+        "step": 0.1,
+        "lev": 0.6,
+        "unit": "L",
+        "lab": 0.5
+       }
+      ]
+     }
+    ],
+    [
+     "6 tenths are left. Share them into 3 equal cups.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "1/10 + 1/10",
+      "names": "cup"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 8/10, 2/10 and 3 cups.",
+     {
+      "k": "story",
+      "nums": [
+       "8/10 liter",
+       "2/10 liter",
+       "3 cups"
+      ],
+      "q": "How much juice is in each cup?"
+     }
+    ],
+    [
+     "Draw a bar for 1 liter in 10 equal parts. Shade 8 parts for the juice.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         10,
+         1,
+         "",
+         "o"
+        ],
+        "top": "1 liter",
+        "shade": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Omar drinks 2 parts. Cross them out. 6 parts are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 liter",
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "left"
+         ],
+         [
+          6,
+          7,
+          "drinks"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share the 6 parts that are left into 3 equal cups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 liter",
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "cup 1"
+         ],
+         [
+          2,
+          3,
+          "cup 2"
+         ],
+         [
+          4,
+          5,
+          "cup 3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many tenths of a liter are in 1 cup.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 liter",
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "",
+          "o",
+          "x"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

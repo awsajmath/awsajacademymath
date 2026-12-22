@@ -283,7 +283,125 @@
    "2 hundreds become 1.",
    "Circle hundreds."
   ],
-  "answer": "1,156; the hundreds"
+  "answer": "1,156; the hundreds",
+  "pic": {
+   "fp": "150msjw",
+   "make": [
+    [
+     "Build 1,256 with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6,
+        "T": 5,
+        "H": 2,
+        "Th": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 100. That is 1 counter. Cross it out.",
+     {
+      "+": 1,
+      "gone": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "Count each column again. Which column has fewer counters now?",
+     "="
+    ]
+   ],
+   "see": [
+    [
+     "Write 1,256 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "1,256"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write 100 under it. Look at the column with the 1.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "1,256"
+       ],
+       [
+        "−",
+        "100"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take that 1 away in its column. The digits in the other columns stay the same.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "1,256"
+       ],
+       [
+        "−",
+        "100"
+       ],
+       [
+        "=",
+        "1,?56"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the new number. Circle the name of the place that changes.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "",
+         "1,256"
+        ],
+        [
+         "−",
+         "100"
+        ],
+        [
+         "=",
+         "1,?56"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "thousands",
+        "hundreds",
+        "tens",
+        "ones"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 3,741 + 100 and 3,711 − 10.",
@@ -319,32 +437,340 @@
  "wedo-4": {
   "goal": "We decide: is 6,510 − 10 = 650?",
   "steps": [
-   "Build 6,510. Take 1 ten.",
-   "No tens are left: the tens place is empty, so write 0.",
-   "So 6,510 − 10 = 6,500: circle False."
+   "6,510 has 6 thousands, 5 hundreds and 1 ten.",
+   "Take 1 ten away. The tens place is empty. Write 0 there.",
+   "The 6 stays in the thousands. In 650 the 6 is only 6 hundreds.",
+   "So 6,510 − 10 = 6,500, not 650. Circle False."
   ],
-  "why": "The 0 holds the tens place, so the other digits stay put.",
+  "why": "The 0 holds the tens place. The other digits stay in their places.",
   "say": [
-   "Take 1 ten.",
+   "Take 1 ten away.",
    "Write 0 for no tens.",
-   "6,500: circle False."
+   "The 6 stays in the thousands."
   ],
-  "answer": "False. The tens place is empty, so write 0: 6,500."
+  "answer": "False. The tens place is empty, so write 0: 6,510 − 10 = 6,500.",
+  "pic": {
+   "fp": "12whp18",
+   "make": [
+    [
+     "Build 6,510 with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 1,
+        "H": 5,
+        "Th": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 10. That is 1 ten counter.",
+     {
+      "+": 1,
+      "gone": {
+       "T": 1
+      }
+     }
+    ],
+    [
+     "The ten is gone. Build Yousef's 650 in the row under it. How many thousands does 650 have?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "Th": 6
+       },
+       {
+        "T": 5,
+        "H": 6
+       }
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 6,510 in the chart. It has 1 ten.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "6,510"
+       ]
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Take away 1 ten. The 6 and the 5 stay in their columns.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "6,510"
+       ],
+       [
+        "−",
+        "10"
+       ],
+       [
+        "=",
+        "6,5??"
+       ]
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Write Yousef's 650 under it. Look at the 6. Is it in the same column?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "6,510"
+       ],
+       [
+        "−",
+        "10"
+       ],
+       [
+        "=",
+        "6,5??"
+       ],
+       [
+        "Yousef",
+        "650"
+       ]
+      ],
+      "ring": [
+       [
+        2,
+        "Th"
+       ],
+       [
+        3,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write what goes in the empty places. Then circle True or False.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "",
+         "6,510"
+        ],
+        [
+         "−",
+         "10"
+        ],
+        [
+         "=",
+         "6,5??"
+        ],
+        [
+         "Yousef",
+         "650"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: 4,382 + 1,000 and 4,382 + 10.",
   "steps": [
-   "Add 1,000: the thousands go from 4 to 5. 4,382 + 1,000 = 5,382.",
-   "Add 10: the tens go from 8 to 9. 4,382 + 10 = 4,392.",
-   "So the answers are 5,382 and 4,392."
+   "Add 1,000: the thousands go from 4 to 5.",
+   "Add 10: the tens go from 8 to 9.",
+   "All the other digits stay the same.",
+   "So 4,382 + 1,000 = 5,382 and 4,382 + 10 = 4,392."
   ],
   "why": "Adding 1 of a place changes only that digit here.",
   "say": [
-   "Add 1 thousand: 5,382.",
-   "Add 1 ten: 4,392.",
-   "One digit changes."
+   "4 thousands and 1 more.",
+   "8 tens and 1 more.",
+   "Only one digit changes."
   ],
-  "answer": "5,382; 4,392"
+  "answer": "4,382 + 1,000 = 5,382 and 4,382 + 10 = 4,392.",
+  "pic": {
+   "fp": "10qg1oe",
+   "make": [
+    [
+     "Build 4,382 with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 2,
+        "T": 8,
+        "H": 3,
+        "Th": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 more thousand counter. Read the thousands column.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 2,
+        "T": 8,
+        "H": 3,
+        "Th": 5
+       }
+      ],
+      "add": {
+       "Th": 1
+      }
+     }
+    ],
+    [
+     "Take that counter away again. Now put 1 more ten counter. Read the tens column.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 2,
+        "T": 9,
+        "H": 3,
+        "Th": 4
+       }
+      ],
+      "add": {
+       "T": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 4,382. Write 1,000 under it. The 1 is in the thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "4,382"
+       ],
+       [
+        "+",
+        "1,000"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Only the thousands get 1 more. The other digits stay.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "4,382"
+       ],
+       [
+        "+",
+        "1,000"
+       ],
+       [
+        "=",
+        "?,382"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Now write 10 under 4,382. The 1 is in the tens. Only the tens get 1 more.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "4,382"
+       ],
+       [
+        "+",
+        "10"
+       ],
+       [
+        "=",
+        "4,3?2"
+       ]
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "So write both new numbers.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "4,382",
+        "4,382"
+       ],
+       [
+        "+ 1,000",
+        "?,382"
+       ],
+       [
+        "+ 10",
+        "4,3?2"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which numbers have a 2 in the hundreds place?",
@@ -361,7 +787,140 @@
    "295, 8,216, 1,207."
   ],
   "answer": "295, 8,216 and 1,207 (2,095 has 2 thousands).",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {
+   "fp": "189lj1v",
+   "make": [
+    [
+     "Build 295 and 2,095 with counters. Look at the hundreds column. Is there a 2?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 5,
+        "T": 9,
+        "H": 2
+       },
+       {
+        "O": 5,
+        "T": 9,
+        "Th": 2
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Build 8,216 and 1,207. Look at the hundreds column again.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6,
+        "T": 1,
+        "H": 2,
+        "Th": 8
+       },
+       {
+        "O": 7,
+        "H": 2,
+        "Th": 1
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put the number cards on the table. Point to the hundreds digit on each card.",
+     {
+      "k": "cards",
+      "items": [
+       "295",
+       "2,095",
+       "8,216",
+       "1,207"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write the numbers in the chart. Put the ones under O.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "295",
+       "2,095",
+       "8,216",
+       "1,207"
+      ]
+     }
+    ],
+    [
+     "Count from the right: ones, tens, hundreds. Shade the hundreds.",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Look at 2,095. It has a 2, but in which column? What is in the hundreds?",
+     {
+      "+": 1,
+      "ring": [
+       [
+        1,
+        "Th"
+       ],
+       [
+        1,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now go down the shaded column. Read the hundreds digit of each number. Is it a 2?",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "H"
+       ],
+       [
+        1,
+        "H"
+       ],
+       [
+        2,
+        "H"
+       ],
+       [
+        3,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle all the numbers with a 2 in the shaded column.",
+     {
+      "+": 1,
+      "ring": []
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: 6,904 + 100.",
@@ -377,7 +936,193 @@
    "10 hundreds is 1 thousand.",
    "7,004."
   ],
-  "answer": "7,004"
+  "answer": "7,004",
+  "pic": {
+   "fp": "1265n9z",
+   "make": [
+    [
+     "Build 6,904 with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 4,
+        "H": 9,
+        "Th": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 more hundred. Count the hundreds: there are 10.",
+     {
+      "+": 1,
+      "cnt": [
+       {
+        "O": 4,
+        "H": 10,
+        "Th": 6
+       }
+      ],
+      "add": {
+       "H": 1
+      }
+     }
+    ],
+    [
+     "Exchange the 10 hundreds for 1 thousand. Put it in the thousands column.",
+     {
+      "+": 1,
+      "cnt": [
+       {
+        "O": 4,
+        "H": 10,
+        "Th": 7
+       }
+      ],
+      "add": {
+       "Th": 1
+      },
+      "gone": {
+       "H": 10
+      }
+     }
+    ],
+    [
+     "Take the 10 hundreds off. Read the chart. Say 0 for each empty column.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 4,
+        "Th": 7
+       }
+      ],
+      "hl": [
+       "H",
+       "T"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 6,900 to 7,100. Put a dot on 6,904, a little after 6,900.",
+     {
+      "k": "line",
+      "lo": 6900,
+      "hi": 7100,
+      "step": 10,
+      "lab": [
+       6900,
+       7000,
+       7100
+      ],
+      "pts": [
+       [
+        6904,
+        "6,904"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try 6,900 first. 100 more than 6,900 is 7,000.",
+     {
+      "k": "line",
+      "lo": 6900,
+      "hi": 7100,
+      "step": 10,
+      "lab": [
+       6900,
+       7000,
+       7100
+      ],
+      "jumps": [
+       [
+        6900,
+        7000,
+        "+ 100"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now jump 100 from 6,904. It starts a little after 6,900. Where does it land?",
+     {
+      "k": "line",
+      "lo": 6900,
+      "hi": 7100,
+      "step": 10,
+      "lab": [
+       6900,
+       7000,
+       7100
+      ],
+      "pts": [
+       [
+        6904,
+        "6,904"
+       ],
+       [
+        7004,
+        "?"
+       ]
+      ],
+      "jumps": [
+       [
+        6904,
+        7004,
+        "+ 100",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number where the jump lands.",
+     [
+      {
+       "k": "line",
+       "lo": 6900,
+       "hi": 7100,
+       "step": 10,
+       "lab": [
+        6900,
+        7000,
+        7100
+       ],
+       "pts": [
+        [
+         6904,
+         "6,904"
+        ],
+        [
+         7004,
+         "?"
+        ]
+       ],
+       "jumps": [
+        [
+         6904,
+         7004,
+         "+ 100",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6,904 + 100 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how many books are left after 100 more come and 1,000 go.",
@@ -398,18 +1143,147 @@
   "answer": "4,350; 3,350 books"
  },
  "youdo-9": {
-  "goal": "We decide: why does 3,050 have a 0 in the hundreds place?",
+  "goal": "We find: why 3,050 has a 0 in the hundreds place.",
   "steps": [
    "Write 3,050 in a chart: Th 3, H 0, T 5, O 0.",
-   "There are no hundreds.",
-   "So the 0 holds the place and keeps the 3 in the thousands."
+   "Without the first 0 we read 350. The 3 is worth only 300.",
+   "The 0 holds the place. The 3 stays in the thousands.",
+   "So the 0 shows there are no hundreds."
   ],
-  "why": "Without the 0, the number would be 350.",
+  "why": "A 0 holds an empty place. Each digit stays where it belongs.",
   "say": [
-   "No hundreds.",
    "The 0 holds the place.",
-   "The 3 stays 3,000."
+   "The 3 is worth 3,000.",
+   "There are no hundreds."
   ],
-  "answer": "There are no hundreds. The 0 holds the place, so the 3 stays in the thousands (3,000)."
+  "answer": "The 0 shows there are no hundreds. It holds the place, and the 3 stays in the thousands (3,000).",
+  "pic": {
+   "fp": "tikq23",
+   "make": [
+    [
+     "Build 3,050 with counters. Put 3 thousands and 5 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 5,
+        "Th": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Which column between the 3 and the 5 has no counters? Point to it.",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Build 350 in the next row. Are the 3 counters in the same column?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 5,
+        "Th": 3
+       },
+       {
+        "T": 5,
+        "H": 3
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 3,050 in the chart. The 3 is worth 3,000.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "3,050"
+      ],
+      "ring": [
+       [
+        0,
+        "Th"
+       ]
+      ]
+     }
+    ],
+    [
+     "Leave out the first 0. Now it is 350. The 3 moves.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "3,050",
+       "350"
+      ],
+      "ring": [
+       [
+        0,
+        "Th"
+       ],
+       [
+        1,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "In 350 the 3 is worth only 300. The numbers are not the same.",
+     {
+      "k": "tab",
+      "head": [
+       "Number",
+       "The 3 is worth"
+      ],
+      "rows": [
+       [
+        "3,050",
+        "3,000"
+       ],
+       [
+        "350",
+        "300"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look at the first 0. Write the name of its place.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "3,050"
+       ],
+       "ring": [
+        [
+         0,
+         "H"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "The 0 shows there are no ?."
+       ],
+       "size": 30
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

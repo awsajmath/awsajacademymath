@@ -264,18 +264,168 @@
  "wedo-4": {
   "goal": "We decide: is Dana right that 7,489 > 74,890?",
   "steps": [
-   "Dana compared the first digits. Count the digits first.",
+   "Dana compared the thousands, 7 and 4. Start at the greatest place.",
+   "74,890 has 7 ten thousands. 7,489 has none.",
    "7,489 has 4 digits. 74,890 has 5 digits.",
-   "More digits means a greater whole number.",
    "So circle False. 7,489 < 74,890."
   ],
-  "why": "74,890 has more digits, so it is greater.",
+  "why": "7 ten thousands is more than 7 thousands. More digits means a greater whole number.",
   "say": [
-   "Count the digits first.",
+   "Start at the greatest place.",
    "74,890 has 5 digits.",
    "It is False."
   ],
-  "answer": "False. 74,890 has 5 digits and 7,489 has 4, so 7,489 < 74,890."
+  "answer": "False. 74,890 has 5 digits and 7,489 has 4, so 7,489 < 74,890.",
+  "pic": {
+   "fp": "1otzuyg",
+   "make": [
+    [
+     "Build 7,489 with counters.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 7,
+        "H": 4,
+        "T": 8,
+        "O": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Build 74,890 under it. Put ones under ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 7,
+        "H": 4,
+        "T": 8,
+        "O": 9
+       },
+       {
+        "TTh": 7,
+        "Th": 4,
+        "H": 8,
+        "T": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the ten thousands. 1 ten thousand counter is worth 10 thousands. Which row has them?",
+     {
+      "+": 1,
+      "hl": [
+       "TTh"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Line up the ones. Dana compared the thousands: 7 and 4. That is not the first column.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "7,489",
+       "74,890"
+      ],
+      "ring": [
+       [
+        0,
+        "Th"
+       ],
+       [
+        1,
+        "Th"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look to the left of the 4. 74,890 has one more digit. Its 7 is 7 ten thousands.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "7,489",
+       "74,890"
+      ],
+      "ring": [
+       [
+        1,
+        "TTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "Compare the greatest place. 74,890 has 7 ten thousands. 7,489 has none.",
+     {
+      "+": 1,
+      "ring": [],
+      "hl": [
+       "TTh"
+      ]
+     }
+    ],
+    [
+     "Check on a number line. Which number is further right?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 80000,
+      "step": 10000,
+      "lab": 20000,
+      "pts": [
+       [
+        7489,
+        "7,489"
+       ],
+       [
+        74890,
+        "74,890",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So check: does the > sign open to the greater number? Circle True or False.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 80000,
+       "step": 10000,
+       "lab": 20000,
+       "pts": [
+        [
+         7489,
+         "7,489"
+        ],
+        [
+         74890,
+         "74,890",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7,489 > 74,890"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: <, > or = for each pair.",
@@ -292,15 +442,173 @@
    "Work out 40,000 + 6.",
    "Then write the signs."
   ],
-  "answer": "600,000 > 599,999 and 40,000 + 6 = 40,006."
+  "answer": "600,000 > 599,999 and 40,000 + 6 = 40,006.",
+  "pic": {
+   "fp": "y94qml",
+   "make": [
+    [
+     "Build 599,999 with counters. Add 1 more to the ones.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "HTh": 5,
+        "TTh": 9,
+        "Th": 9,
+        "H": 9,
+        "T": 9,
+        "O": 10
+       }
+      ],
+      "add": {
+       "O": 1
+      },
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "Exchange 10 for 1 in every column. Now you have 6 hundred thousands. Which number came after?",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "HTh": 6
+       }
+      ],
+      "add": {
+       "HTh": 1
+      },
+      "hl": [
+       "HTh"
+      ]
+     }
+    ],
+    [
+     "Second pair. Take 4 ten thousands and 6 ones. This is 40,000 + 6.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 4,
+        "O": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Build 40,006 under it. Is any column different?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 4,
+        "O": 6
+       },
+       {
+        "TTh": 4,
+        "O": 6
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "First pair. Line up the ones. Compare hundred thousands: 6 and 5.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "600,000",
+       "599,999"
+      ],
+      "hl": [
+       "HTh"
+      ]
+     }
+    ],
+    [
+     "Check on a number line. Which number is further right?",
+     {
+      "k": "line",
+      "lo": 599995,
+      "hi": 600005,
+      "step": 1,
+      "lab": [
+       599995,
+       600005
+      ],
+      "pts": [
+       [
+        599999,
+        "599,999",
+        "b"
+       ],
+       [
+        600000,
+        "600,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "Second pair. Write 40,000 and 6 in one chart. The 6 goes in the ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "40,000",
+       "6"
+      ],
+      "hl": [
+       "TTh",
+       "O"
+      ]
+     }
+    ],
+    [
+     "Now write the 2 sides of the second pair, one under the other. Compare every column.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       [
+        "left side",
+        "40,006"
+       ],
+       [
+        "right side",
+        "40,006"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write <, > or = in each box.",
+     {
+      "k": "eq",
+      "rows": [
+       "600,000 ? 599,999",
+       "40,000 + 6 ? 40,006"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: a digit for 43?,500 > 438,500 and for 9?5,000 < 915,000.",
   "steps": [
    "43?,500 > 438,500: the thousands decide.",
-   "The digit must be more than 8: 9.",
+   "The digit must be more than 8.",
    "9?5,000 < 915,000: the ten thousands decide.",
-   "The digit must be less than 1: 0.",
+   "The digit must be less than 1.",
    "So write 9 in the first box and 0 in the second."
   ],
   "why": "439,500 > 438,500 and 905,000 < 915,000.",
@@ -309,7 +617,177 @@
    "Choose a digit that works.",
    "9, then 0."
   ],
-  "answer": "9 (439,500 > 438,500) and 0 (905,000 < 915,000)."
+  "answer": "9 (439,500 > 438,500) and 0 (905,000 < 915,000).",
+  "pic": {
+   "fp": "43oarf",
+   "make": [
+    [
+     "Make 438,500 with number cards. Make 43?,500 over it. Leave a space.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "43?,500",
+       "438,500"
+      ]
+     }
+    ],
+    [
+     "Try 8. The numbers are the same. 8 does not work. Try a greater digit.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "438,500",
+       "438,500"
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Make 915,000 with cards. Make 9?5,000 over it. Leave a space.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "9?5,000",
+       "915,000"
+      ]
+     }
+    ],
+    [
+     "Try 1. The numbers are the same. 1 does not work. Try a smaller digit.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "915,000",
+       "915,000"
+      ],
+      "hl": [
+       "TTh"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "First box. 4 and 3 are the same. The thousands decide. The bottom number has 8.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "43?,500",
+       "438,500"
+      ],
+      "hl": [
+       "Th"
+      ],
+      "ring": [
+       [
+        1,
+        "Th"
+       ]
+      ]
+     }
+    ],
+    [
+     "The top number must be right of 438,500. The yellow part is small.",
+     {
+      "k": "line",
+      "lo": 429000,
+      "hi": 441000,
+      "step": 1000,
+      "lab": [
+       430000,
+       435000,
+       440000
+      ],
+      "shade": [
+       [
+        438500,
+        440000,
+        "y"
+       ]
+      ],
+      "pts": [
+       [
+        438500,
+        "438,500"
+       ]
+      ]
+     }
+    ],
+    [
+     "Second box. 9 is the same. The ten thousands decide. The bottom number has 1.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "9?5,000",
+       "915,000"
+      ],
+      "hl": [
+       "TTh"
+      ],
+      "ring": [
+       [
+        1,
+        "TTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "The top number must be left of 915,000. It must be in the yellow part.",
+     {
+      "k": "line",
+      "lo": 890000,
+      "hi": 970000,
+      "step": 5000,
+      "lab": [
+       900000,
+       930000,
+       960000
+      ],
+      "shade": [
+       [
+        900000,
+        915000,
+        "y"
+       ]
+      ],
+      "pts": [
+       [
+        915000,
+        "915,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write a digit greater than 8 in the first box. Write a digit less than 1 in the second box.",
+     [
+      {
+       "k": "pv",
+       "cols": "HTh TTh Th H T O",
+       "rows": [
+        "43?,500"
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "HTh TTh Th H T O",
+       "rows": [
+        "9?5,000"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Mariam right that 318,240 is less than 318,420?",
@@ -325,15 +803,164 @@
    "The hundreds are different.",
    "Mariam is right."
   ],
-  "answer": "The first different column is the hundreds (2 < 4). Mariam is right."
+  "answer": "The first different column is the hundreds (2 < 4). Mariam is right.",
+  "pic": {
+   "fp": "1uz2okm",
+   "make": [
+    [
+     "Build 318,240 with counters.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "HTh": 3,
+        "TTh": 1,
+        "Th": 8,
+        "H": 2,
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Build 318,420 under it. Put ones under ones.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "cnt": [
+       {
+        "HTh": 3,
+        "TTh": 1,
+        "Th": 8,
+        "H": 2,
+        "T": 4
+       },
+       {
+        "HTh": 3,
+        "TTh": 1,
+        "Th": 8,
+        "H": 4,
+        "T": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Start at the left. Touch both rows in each column. Stop when the counters are different.",
+     {
+      "+": 1,
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Compare the counters in the next column. Which row has fewer?",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Line up the 2 numbers, ones under ones.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "318,240",
+       "318,420"
+      ]
+     }
+    ],
+    [
+     "Start at the left. 3, 1 and 8 are the same in both numbers.",
+     {
+      "+": 1,
+      "hl": [
+       "HTh",
+       "TTh",
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Move 1 column right. The digits are 2 and 4. This column is different.",
+     {
+      "+": 1,
+      "hl": [],
+      "ring": [
+       [
+        0,
+        "H"
+       ],
+       [
+        1,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "Check on a number line. Which number is further left?",
+     {
+      "k": "line",
+      "lo": 318200,
+      "hi": 318500,
+      "step": 20,
+      "lab": 100,
+      "pts": [
+       [
+        318240,
+        "318,240"
+       ],
+       [
+        318420,
+        "318,420",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the name of the first different column. Then write if Mariam is right or wrong.",
+     [
+      {
+       "k": "pv",
+       "cols": "HTh TTh Th H T O",
+       "rows": [
+        "318,240",
+        "318,420"
+       ],
+       "ring": [
+        [
+         0,
+         "H"
+        ],
+        [
+         1,
+         "H"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "pre-1": {
   "goal": "We find: the value of the 4 in 345,120.",
   "steps": [
    "Write 345,120 in a place value chart.",
    "The 4 is in the ten thousands place.",
-   "4 ten thousands is 40,000.",
-   "So the 4 is worth 40,000."
+   "It counts 4 groups of 10,000.",
+   "So 4 × 10,000 = 40,000. The 4 is worth 40,000."
   ],
   "why": "The 4 is in the ten thousands place, so it is worth 4 ten thousands.",
   "say": [
@@ -341,7 +968,64 @@
    "It is in the ten thousands.",
    "It is worth 40,000."
   ],
-  "answer": "The 4 in 345,120 is worth 40,000."
+  "answer": "The 4 in 345,120 is worth 40,000.",
+  "pic": {
+   "fp": "13gahbf",
+   "see": [
+    [
+     "Write 345,120 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "345,120"
+      ]
+     }
+    ],
+    [
+     "Find the 4. Read the name at the top of its column: TTh, ten thousands.",
+     {
+      "+": 1,
+      "hl": [
+       "TTh"
+      ],
+      "ring": [
+       [
+        0,
+        "TTh"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how much 4 ten thousands are worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "HTh TTh Th H T O",
+       "rows": [
+        "345,120"
+       ],
+       "hl": [
+        "TTh"
+       ],
+       "ring": [
+        [
+         0,
+         "TTh"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 ten thousands = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 612 − 348 = .",
@@ -360,5 +1044,144 @@
    "612 − 348 = 264."
   ],
   "answer": "612 − 348 = 264."
+ },
+ "pre-0": {
+  "goal": "We find: < or > for 1,003 and 978.",
+  "steps": [
+   "Count the digits. 1,003 has 4 digits. 978 has 3 digits.",
+   "1,003 has 1 thousand. 978 has no thousands.",
+   "So 1,003 > 978."
+  ],
+  "why": "1 thousand is more than 9 hundreds. The greatest place decides.",
+  "say": [
+   "Count the digits.",
+   "4 digits is more than 3.",
+   "1,003 is greater."
+  ],
+  "answer": "1,003 > 978.",
+  "pic": {
+   "fp": "e6rpq3",
+   "see": [
+    [
+     "Line up the ones. Look at the first column. Only one number has a thousand.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "1,003",
+       "978"
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Check on a number line. 978 is before 1,000. 1,003 is after 1,000.",
+     {
+      "k": "line",
+      "lo": 970,
+      "hi": 1010,
+      "step": 1,
+      "lab": 10,
+      "pts": [
+       [
+        978,
+        "978",
+        "b"
+       ],
+       [
+        1003,
+        "1,003"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write < or >. The open side looks at the greater number.",
+     {
+      "k": "eq",
+      "rows": [
+       "1,003 ? 978"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: 10,000 + 5,000 + 120.",
+  "steps": [
+   "1 ten thousand and 5 thousands: 10,000 + 5,000 = 15,000.",
+   "120 is 1 hundred and 2 tens. They fill the H and T columns.",
+   "So the sum is 15,120."
+  ],
+  "why": "Each part fills its own columns. We put the digits together.",
+  "say": [
+   "1 ten thousand, 5 thousands.",
+   "1 hundred, 2 tens.",
+   "15,120."
+  ],
+  "answer": "10,000 + 5,000 + 120 = 15,120.",
+  "pic": {
+   "fp": "p2lu99",
+   "see": [
+    [
+     "Write each part in the chart. Put ones under ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "10,000",
+       "5,000",
+       "120"
+      ]
+     }
+    ],
+    [
+     "Look down each yellow column. It has only 1 digit that is not 0.",
+     {
+      "+": 1,
+      "hl": [
+       "TTh",
+       "Th",
+       "H",
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "TTh"
+       ],
+       [
+        1,
+        "Th"
+       ],
+       [
+        2,
+        "H"
+       ],
+       [
+        2,
+        "T"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the digit of each column in the last row. Read the number.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "10,000",
+       "5,000",
+       "120",
+       "??,???"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }
