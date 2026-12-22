@@ -22046,17 +22046,17 @@
       if (!r.f || r.f === 'white' || r.f === '#fff' || r.f === '#ffffff') return null;
       const on0 = V ? Math.abs(r.y + r.h - base) < 1.5 : Math.abs(r.x - base) < 1.5; if (!on0) return null;
       const raw = V ? (r.h) / -pp : r.w / pp; if (!(raw > 0) || raw > top + .01) return null;
-      const q = raw / (d / 2), k = Math.round(q); if (Math.abs(q - k) > .06) return null;
-      const v = k * d / 2; if (v !== Math.round(v)) return null;
-      bars.push({ v, half: k % 2 === 1, col: r.f, c: V ? r.x + r.w / 2 : r.y + r.h / 2, size: V ? r.w : r.h }); }
+      let q = raw / (d / 2), k = Math.round(q), v = k * d / 2, qtr = false; if (Math.abs(q - k) > .06) { q = raw / (d / 4); k = Math.round(q); if (d % 4 || Math.abs(q - k) > .06) return null; v = k * d / 4; qtr = true; }   // on a line, halfway, or 1 fourth of the way
+      if (v !== Math.round(v)) return null;
+      bars.push({ v, qtr, half: !qtr && k % 2 === 1, col: r.f, c: V ? r.x + r.w / 2 : r.y + r.h / 2, size: V ? r.w : r.h }); }
     // the names along the bottom (or down the left), the unit on the side, a title at the top
     const names = others.filter(t => !t.leg && !t.rot && (V ? t.y > base + 8 && t.y < base + 60 && t.an === 'middle' : t.x < base && t.an === 'end'));
     const rest = others.filter(t => !t.leg && !names.includes(t));
     const topP = sc[sc.length - 1].p;
-    let unit = null;
+    let unit = null, title = null;
     for (const t of rest) { if (t.rot && V) { unit = t.s; continue; }
       if (!V && t.y > ns[0].y + 10 && t.an === 'middle') { unit = t.s; continue; }
-      if ((V ? t.y < topP - 4 : t.y < Math.min(...names.map(n => n.y)) - 20) && t.an === 'middle') continue;   // a title
+      if ((V ? t.y < topP - 4 : t.y < Math.min(...names.map(n => n.y)) - 20) && t.an === 'middle') { title = t.s; continue; }   // a title
       return null; }
     if (!names.length || new Set(names.map(n => n.s.toLowerCase())).size !== names.length || names.some(n => isNum(n.s))) return null;
     names.sort((a, b) => V ? a.x - b.x : a.y - b.y);
@@ -22070,84 +22070,105 @@
         if (new Set(c.bars.map(b => b.si)).size !== c.bars.length) return null;
         c.bars.sort((a, b) => a.si - b.si); }
     } else { for (const c of cats) { if (c.bars.length > 1) return null; c.bars.forEach(b => { if (Math.abs(b.c - c.p) > 3) bad = true; b.si = 0; }); } if (bad) return null; }
-    return { dir, d, top, labels: sc.map(x => x.v), series: legend.length ? legend.map(l => ({ name: l.name, col: l.col })) : null, cats: cats.map(c => ({ lab: c.lab, bars: c.bars.map(b => ({ v: b.v, half: b.half, col: b.col, si: b.si })) })), table, unit };
+    return { dir, d, top, labels: sc.map(x => x.v), series: legend.length ? legend.map(l => ({ name: l.name, col: l.col })) : null, cats: cats.map(c => ({ lab: c.lab, bars: c.bars.map(b => ({ v: b.v, half: b.half, qtr: b.qtr, col: b.col, si: b.si })) })), table, unit, title };
   }
   const bcBar = (C, ci, si) => C.cats[ci].bars.find(b => b.si === (si || 0));
-  // the chart drawn again. o.ring: bars ['ci:si'] ringed in gold; o.read: a gold line from the top of these bars across to the scale;
-  // o.val {key: number} in a box at the end of the bar; o.cubes: these bars drawn as cube towers (o.u each cube); o.slot: names
-  // (ci) ringed for a bar to draw; o.sRing: numbers on the scale ringed; o.only: draw only these bars; o.ghost: bars [{ci, si, v}]
-  // drawn as dashed outlines (the cube towers of Make it)
+  // a cube color for a name: a color name gives its own color ("Green" is green), else the next tower color
+  const BC_NM = { red: '#e8574f', blue: '#5fb5ee', green: '#8fd18a', yellow: '#ffd84d', orange: '#f6a04d', pink: '#f7a8cb', purple: '#c59be6', white: '#ffffff', black: '#6b7280', brown: '#b08968', gray: '#c4cad2', grey: '#c4cad2' };
+  const bcCol = (nm, i) => BC_NM[String(nm || '').toLowerCase().trim()] || BC_TOW[(i || 0) % BC_TOW.length];
+  // the chart drawn again, the same size and place in every step (C.grid: half lines (2) or quarter lines (4) in every step; C.title,
+  // C.unit and the card's table as on the card). o.ring: bars ['ci:si'] ringed in gold; o.read: a gold line from the top of these bars across
+  // to the scale; o.val {key: number} in a box at the end of the bar (drawn last, over the lines); o.cubes: these bars drawn as cube
+  // towers (o.u each cube); o.slot: names (ci) ringed for a bar to draw; o.sRing: numbers on the scale ringed; o.sTick: places between two
+  // numbers marked; o.go [{ci, si, v}]: a gold line from the scale to the place for this bar; o.stand {v, col}: a cube tower standing next
+  // to the scale; o.keyRing [si]: names in the key ringed; o.tab: rows of the table ringed
   function bcChart(C, o) {
     o = o || {}; const V = C.dir === 'v', nS = C.series ? C.series.length : 1, nC = C.cats.length;
     const ring = new Set(o.ring || []), read = new Set(o.read || []), cubes = new Set(o.cubes || []), slot = new Set(o.slot || []);
-    const bw = V ? (nS > 1 ? 40 : 66) : (nS > 1 ? 30 : 44), cw = V ? Math.max(nS > 1 ? nS * bw + 64 : 104, Math.max(...C.cats.map(c => c.lab.length)) * 11 + 22) : (nS > 1 ? nS * bw + 26 : 62);
-    const L = V ? 250 : 340, pp = L / C.top, legH = C.series ? 44 : 0;
-    const longNum = Math.max(...C.labels.map(v => fmt(v).length)), longLab = Math.max(...C.cats.map(c => c.lab.length));
-    const LW = V ? longNum * 15 + 26 : longLab * 13 + 30;
-    let x0, y0, W, H;
-    if (V) { x0 = LW + 8; y0 = legH + 34 + L; W = x0 + cw * nC + 24; H = y0 + 48; }
-    else { x0 = LW + 8; y0 = legH + 16; W = x0 + L + 46; H = y0 + cw * nC + 48; }
-    W = Math.max(W, C.series ? 40 + C.series.reduce((a, s) => a + s.name.length * 13 + 52, 0) : 0);
+    const bw = V ? (nS > 1 ? 40 : 60) : (nS > 1 ? 30 : 44), pad = V ? 62 : 48, cw = V ? Math.max(nS > 1 ? nS * bw + 50 : 94, Math.max(...C.cats.map(c => c.lab.length)) * 11 + 22) : (nS > 1 ? nS * bw + 26 : 62);
+    const L = V ? 250 : 340, pp = L / C.top, legH = (C.title ? 34 : 0) + (C.series ? 46 : 0), hi = C.cats.some(c => c.bars.some(b => b.v > C.top * .8));
+    const longNum = Math.max(...C.labels.map(v => fmt(v).length)), longLab = Math.max(...C.cats.map(c => c.lab.length)), UW = C.unit && V ? 32 : 0;
+    const LW = (V ? longNum * 15 + 26 : longLab * 13 + 30) + UW, TB = C.table ? Math.max(100, ...C.table.rows.map(r => r.lab.length * 13 + 24), C.table.head[0].length * 13 + 24) : 0, TV = C.table ? Math.max(80, C.table.head[1].length * 12 + 20) : 0, TW = C.table ? TB + TV + 30 : 0;
+    let x0, y0, W, H; const len = V ? pad + cw * nC - 14 : pad + cw * nC - 6;
+    if (V) { x0 = TW + LW + 8; y0 = legH + (hi ? 74 : 40) + L; W = x0 + len + 24; H = y0 + 48; }
+    else { x0 = TW + LW + 8; y0 = legH + 12; W = x0 + L + 70; H = y0 + len + 46 + (C.unit ? 26 : 0); }
+    W = Math.max(W, C.series ? TW + 40 + C.series.reduce((a, s) => a + s.name.length * 13 + 56, 0) : 0);
+    if (C.table) H = Math.max(H, 60 + (C.table.rows.length + 1) * 42);
     const vp = v => V ? y0 - v * pp : x0 + v * pp;   // where a number is on the value axis
-    const cc = ci => V ? x0 + cw * ci + cw / 2 : y0 + cw * ci + cw / 2;
+    const cc = ci => (V ? x0 : y0) + pad - (V ? 12 : 10) + cw * ci + cw / 2 - (V ? 8 : 0);
     const bc = (ci, si) => cc(ci) + (si - (nS - 1) / 2) * bw;
     const R = (c0, c1, v0, v1, at) => V ? `<rect x="${c0}" y="${Math.min(v0, v1)}" width="${c1 - c0}" height="${Math.abs(v1 - v0)}"${at}/>` : `<rect x="${Math.min(v0, v1)}" y="${c0}" width="${Math.abs(v1 - v0)}" height="${c1 - c0}"${at}/>`;
-    let s = defs;
-    if (C.series) { let lx = 20; C.series.forEach(se => { s += `<rect x="${lx}" y="12" width="26" height="20" fill="${se.col}" stroke="${INK}" stroke-width="1.6"/>` + txt(lx + 34, 23, se.name, { size: 20, anchor: 'start' }); lx += se.name.length * 13 + 52; }); }
+    const G1 = (p, c, w, dash) => V ? `<line x1="${x0}" x2="${x0 + len}" y1="${p}" y2="${p}" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>` : `<line x1="${p}" x2="${p}" y1="${y0}" y2="${y0 + len}" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
+    const cube = (c0, c1, a, u, col) => R(c0, c1, vp(a), vp(a + u), ` fill="${col}" stroke="${INK}" stroke-width="1.6"`);
+    let s = defs, late = '';
+    if (C.title) s += txt(x0 + (V ? len : L) / 2, 18, C.title, { size: 21 });
+    if (C.table) { const tb = C.table, tr = new Set(o.tab || []); let y = 26;
+      [[tb.head[0], tb.head[1], true]].concat(tb.rows.map(r => [r.lab, fmt(r.v), false])).forEach(([a, b, h], i) => { s += `<rect x="6" y="${y}" width="${TB}" height="42" fill="${h ? '#dcebfa' : tr.has(i - 1) ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/><rect x="${6 + TB}" y="${y}" width="${TV}" height="42" fill="${h ? '#dcebfa' : tr.has(i - 1) ? '#FFF4CC' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + txt(6 + TB / 2, y + 22, a, { size: 19, w: h ? 700 : 600 }) + txt(6 + TB + TV / 2, y + 22, b, { size: 19, w: h ? 700 : 600 }); y += 42; }); }
+    if (C.series) { let lx = TW + 20; const ly = C.title ? 46 : 12; C.series.forEach((se, si) => { if ((o.keyRing || []).includes(si)) s += `<rect x="${lx - 9}" y="${ly - 8}" width="${se.name.length * 12 + 52}" height="36" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3.5"/>`; s += `<rect x="${lx}" y="${ly}" width="26" height="20" fill="${se.col}" stroke="${INK}" stroke-width="1.6"/>` + txt(lx + 34, ly + 11, se.name, { size: 20, anchor: 'start' }); lx += se.name.length * 13 + 56; }); }
+    if (C.unit) s += V ? `<g transform="translate(${TW + 16},${y0 - L / 2}) rotate(-90)">${txt(0, 0, C.unit, { size: 18, fill: '#444' })}</g>` : txt(x0 + L / 2, y0 + len + 54, C.unit, { size: 18, fill: '#444' });
     const vEnd = V ? y0 - L - 10 : x0 + L + 14, base = V ? y0 : x0;
-    if (o.half) C.labels.slice(1).forEach(v => { const p = vp(v - C.d / 2);
-      s += V ? `<line x1="${x0}" x2="${x0 + cw * nC + 10}" y1="${p}" y2="${p}" stroke="#d5dbe3" stroke-width="1.2" stroke-dasharray="5 5"/>` : `<line x1="${p}" x2="${p}" y1="${y0}" y2="${y0 + cw * nC + 6}" stroke="#d5dbe3" stroke-width="1.2" stroke-dasharray="5 5"/>`; });
+    if (C.grid) C.labels.slice(1).forEach(v => { for (let q = 1; q < C.grid; q++) s += G1(vp(v - C.d * q / C.grid), '#d5dbe3', 1.3, '5 5'); });
     C.labels.forEach(v => { const p = vp(v);
-      s += V ? `<line x1="${x0}" x2="${x0 + cw * nC + 10}" y1="${p}" y2="${p}" stroke="#c9d1da" stroke-width="1.4"/>` : `<line x1="${p}" x2="${p}" y1="${y0}" y2="${y0 + cw * nC + 6}" stroke="#c9d1da" stroke-width="1.4"/>`;
-      const sr = (o.sRing || []).includes(v);
-      if (sr) s += V ? `<rect x="${x0 - 12 - fmt(v).length * 14 - 8}" y="${p - 18}" width="${fmt(v).length * 14 + 16}" height="36" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>` : `<rect x="${p - fmt(v).length * 7 - 8}" y="${y0 + cw * nC + 10}" width="${fmt(v).length * 14 + 16}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
-      s += V ? txt(x0 - 12, p + 1, fmt(v), { size: 21, w: 600, anchor: 'end' }) : txt(p, y0 + cw * nC + 28, fmt(v), { size: 21, w: 600 }); });
+      s += G1(p, '#c9d1da', 1.4);
+      if ((o.sRing || []).includes(v)) s += V ? `<rect x="${x0 - 12 - fmt(v).length * 14 - 8}" y="${p - 17}" width="${fmt(v).length * 14 + 16}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>` : `<rect x="${p - fmt(v).length * 7 - 8}" y="${y0 + len + 6}" width="${fmt(v).length * 14 + 16}" height="34" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`;
+      s += V ? txt(x0 - 12, p + 1, fmt(v), { size: 21, w: 600, anchor: 'end' }) : txt(p, y0 + len + 24, fmt(v), { size: 21, w: 600 }); });
+    (o.sTick || []).forEach(v => { const p = vp(v); s += V ? `<path d="M${x0 - 12} ${p}H${x0 + 12}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>` : `<path d="M${p} ${y0 + len - 12}V${y0 + len + 10}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
+    if (o.stand) { const u = o.u || 1; for (let q = 0; q < o.stand.v / u; q++) s += V ? cube(x0 + 6, x0 + 46, q * u, u, o.stand.col) : cube(y0 + 6, y0 + 38, q * u, u, o.stand.col); }
     C.cats.forEach((c, ci) => {
-      if (slot.has(ci)) s += V ? `<rect x="${cc(ci) - cw / 2 + 6}" y="${y0 - L}" width="${cw - 12}" height="${L + 42}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`
-        : `<rect x="${x0 - LW + 2}" y="${cc(ci) - cw / 2 + 4}" width="${LW + L + 6}" height="${cw - 8}" rx="10" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`;
-      const bs = o.only ? c.bars.filter(b => o.only.includes(`${ci}:${b.si}`)) : c.bars;
-      bs.forEach(b => { const k = `${ci}:${b.si}`, m = bc(ci, b.si), c0 = m - bw / 2 + 4, c1 = m + bw / 2 - 4;
-        if (cubes.has(k)) { const u = o.u || 1, n = b.v / u;
-          for (let q = 0; q < n; q++) s += R(c0 + 2, c1 - 2, vp(q * u), vp((q + 1) * u), ` fill="#FFE08A" stroke="${GOLD}" stroke-width="1.6"`);
-        } else s += R(c0, c1, base, vp(b.v), ` fill="${b.col}" stroke="${INK}" stroke-width="2"`);
+      if (slot.has(ci)) s += V ? `<rect x="${cc(ci) - cw / 2 + 5}" y="${y0 - L}" width="${cw - 10}" height="${L + 42}" rx="10" fill="#FFF8E1" fill-opacity=".75" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`
+        : `<rect x="${x0 - LW + 2}" y="${cc(ci) - cw / 2 + 4}" width="${LW + L + 6}" height="${cw - 8}" rx="10" fill="#FFF8E1" fill-opacity=".75" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="9 6"/>`;
+      c.bars.forEach(b => { const k = `${ci}:${b.si}`, m = bc(ci, b.si), c0 = m - bw / 2 + 4, c1 = m + bw / 2 - 4;
+        if (cubes.has(k)) { const u = o.u || 1; for (let q = 0; q < b.v / u; q++) s += cube(c0, c1, q * u, u, b.col); }
+        else s += R(c0, c1, base, vp(b.v), ` fill="${b.col}" stroke="${INK}" stroke-width="2"`);
         if (read.has(k)) { const e = vp(b.v);
-          s += V ? `<path d="M${c0 - 2} ${e}H${x0 + 8}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>` : `<path d="M${e} ${c0 - 8}V${y0 + cw * nC - 4}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>`; }
-        if (o.val && o.val[k] != null) { const vc = o.vcol && o.vcol[k] || INK;
-          if (nS > 1) s += V ? txt(m, vp(b.v) - (ring.has(k) ? 24 : 14), o.val[k], { size: 19, w: 800, fill: vc }) : txt(vp(b.v) + 24, m + 1, o.val[k], { size: 19, w: 800, fill: vc });
-          else s += V ? box(m, vp(b.v) - (ring.has(k) ? 38 : 28), o.val[k], vc, 22) : box(vp(b.v) + 40, m, o.val[k], vc, 22); } });
-      (o.ghost || []).filter(g => g.ci === ci).forEach(g => { const m = bc(ci, g.si || 0), c0 = m - bw / 2 + 6, c1 = m + bw / 2 - 6, u = o.u || 1;
-        for (let q = 0; q < g.v / u; q++) s += R(c0, c1, vp(q * u), vp((q + 1) * u), ` fill="#FFE08A" stroke="${GOLD}" stroke-width="1.6"`); });
-      s += V ? txt(cc(ci), y0 + 26, c.lab, { size: c.lab.length > 8 ? 17 : 20 }) : txt(x0 - 12, cc(ci) + 1, c.lab, { size: 20, anchor: 'end' });
-      const rk = c.bars.filter(b => ring.has(`${ci}:${b.si}`));
-      if (ring.has(`${ci}:x`) || rk.length) { const ms = rk.length ? rk.map(b => bc(ci, b.si)) : [cc(ci)], half = V ? Math.max((Math.max(...ms) - Math.min(...ms)) / 2 + bw / 2 + 2, c.lab.length * 5.6 + 8) : 0, mid = (Math.max(...ms) + Math.min(...ms)) / 2, c0 = V ? mid - half : Math.min(...ms) - bw / 2 - 2, c1 = V ? mid + half : Math.max(...ms) + bw / 2 + 2, vt = rk.length ? Math.max(...rk.map(b => b.v)) : 0;
-        s += V ? `<rect x="${c0}" y="${vp(vt) - 10}" width="${c1 - c0}" height="${y0 - vp(vt) + 50}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`
-          : `<rect x="${x0 - LW + 4}" y="${c0}" width="${vp(vt) - x0 + LW + 6}" height="${c1 - c0}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; } });
-    s += V ? `<path d="M${x0} ${vEnd}V${y0}H${x0 + cw * nC + 12}" fill="none" stroke="${INK}" stroke-width="3"/>` : `<path d="M${x0} ${y0 - 6}V${y0 + cw * nC + 4}H${vEnd}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+          late += V ? `<path d="M${c0 - 2} ${e}H${x0 + 8}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>` : `<path d="M${e} ${c1 + 2}V${y0 + len - 4}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>`; } });
+      const lw = c.lab.length * (c.lab.length > 8 ? 10 : 12) + 14, rk = c.bars.filter(b => ring.has(`${ci}:${b.si}`));
+      if (rk.length) { if (C.series) { rk.forEach(b => { const m = bc(ci, b.si); s += R(m - bw / 2 - 1, m + bw / 2 + 1, base, vp(b.v) + (V ? -5 : 5), ` rx="6" fill="none" stroke="${GOLD}" stroke-width="4.5"`); });
+          s += V ? `<rect x="${cc(ci) - lw / 2}" y="${y0 + 9}" width="${lw}" height="33" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>` : `<rect x="${x0 - 12 - lw + 6}" y="${cc(ci) - 16}" width="${lw}" height="33" rx="10" fill="#FFF4CC" stroke="${GOLD}" stroke-width="3"/>`; }
+        else { const m = cc(ci), hw = V ? Math.max(bw / 2 + 2, lw / 2) : bw / 2 + 2, vt = rk[0].v; s += V ? `<rect x="${m - hw}" y="${vp(vt) - 9}" width="${2 * hw}" height="${y0 - vp(vt) + 50}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>` : `<rect x="${x0 - LW + 4}" y="${m - hw}" width="${vp(vt) - x0 + LW + 6}" height="${2 * hw}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`; } }
+      s += V ? txt(cc(ci), y0 + 26, c.lab, { size: c.lab.length > 8 ? 17 : 20 }) : txt(x0 - 12, cc(ci) + 1, c.lab, { size: 20, anchor: 'end' }); });
+    (o.go || []).forEach(g => { const e = vp(g.v), m = bc(g.ci, g.si || 0); late += V ? `<path d="M${x0 + 2} ${e}H${m}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>` : `<path d="M${e} ${y0 + len}V${m}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#cpaAh)"/>`; });
+    s += V ? `<path d="M${x0} ${vEnd}V${y0}H${x0 + len + 4}" fill="none" stroke="${INK}" stroke-width="3"/>` : `<path d="M${x0} ${y0 - 6}V${y0 + len}H${vEnd}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+    s += late;
+    // the numbers last, on a white box above (or right of) the bar: no line crosses them
+    if (o.val) C.cats.forEach((c, ci) => c.bars.forEach(b => { const v = o.val[`${ci}:${b.si}`]; if (v == null) return; const m = bc(ci, b.si), w = String(v).length * 13 + (nS > 1 ? 8 : 18), col = o.vcol && o.vcol[`${ci}:${b.si}`] || INK, x = V ? m : vp(b.v) + 14 + w / 2, y = V ? vp(b.v) - 29 : m;
+      s += `<rect x="${x - w / 2}" y="${y - 16}" width="${w}" height="32" rx="6" fill="#fff" stroke="${col}" stroke-width="2.5"/>` + txt(x, y + 1, v, { size: nS > 1 ? 18 : 21, w: 800, fill: col }); }));
+    if (o.stand || cubes.size) s += txt(W - 10, C.title && W - x0 < 420 ? 40 : 16, `1 cube = ${fmt(o.u || 1)}`, { size: 17, w: 600, fill: '#5F6B7A', anchor: 'end' });
     return svg(Math.round(W), Math.round(H), s);
   }
-  // cube towers for the mean: nums (cubes of u), o.labs under each; o.plus: + between the numbers; o.q: n dashed towers with a ? each;
-  // o.eq: towers all the same (labeled); o.ghost: index of a tower drawn dashed with a ?
+  // cube towers, the same size and place in every step: nums (cubes of u); o.all: the numbers that set the size (default nums);
+  // o.labs under each; o.cols: a color for each; o.plus: + between; o.q: these towers dashed with a ? (true: all); o.move [[from, to]]: an
+  // arrow from a tall tower to a short one; o.extra: the cubes above the shortest tower outlined; o.unit: "1 cube = 50 mL"
   function bcTowers(nums, o) {
-    o = o || {}; const u = o.u || 1, n = o.q ? o.q : nums.length, mx = o.q ? Math.max(...nums) : Math.max(...nums.map(v => v / u)), cs = Math.max(12, Math.min(30, Math.floor(260 / Math.max(mx, 1))));
-    const QH = 110, tw = Math.max(58, ...(o.labs || []).map(l => String(l).length * 12 + 4)), W = 30 + n * (tw + 24), top = 20, base = top + (o.q ? QH : Math.max(mx * cs, o.ghost != null ? QH : 0)) + 8, H = base + 52 + (u > 1 ? 30 : 0);
-    let s = '';
-    for (let i = 0; i < n; i++) { const x = 24 + i * (tw + 24);
-      if (o.q || o.ghost === i) { const hh = QH;
-        s += `<rect x="${x + 6}" y="${base - hh}" width="${tw - 12}" height="${hh}" rx="4" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3" stroke-dasharray="8 5"/>` + txt(x + tw / 2, base - hh / 2, '?', { size: 30, w: 800, fill: GOLD });
-        if (o.ghost === i) s += txt(x + tw / 2, base + 26, '?', { size: 24, fill: GOLD });
-        continue; }
-      const k = nums[i] / u, col = BC_TOW[i % BC_TOW.length];
-      for (let q = 0; q < k; q++) s += `<rect x="${x + 8}" y="${base - (q + 1) * cs}" width="${tw - 16}" height="${cs}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`;
-      s += txt(x + tw / 2, base + 26, o.labs ? o.labs[i] : fmt(nums[i]), { size: 24 });
-      if (o.plus && i < n - 1) s += txt(x + tw + 12, base + 26, '+', { size: 24, fill: GOLD }); }
-    s += `<line x1="14" x2="${W - 6}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
-    if (u > 1) s += txt(W / 2, base + 64, `1 cube = ${fmt(u)}${o.unit ? (o.unit === 'QR' ? '' : ' ' + o.unit) : ''}`, { size: 20, w: 600, fill: '#5F6B7A' });
-    return svg(Math.max(W, 200), H, s);
+    o = o || {}; const u = o.u || 1, n = nums.length, mx = Math.max(...(o.all || nums).map(v => v / u), 1), cs = Math.max(13, Math.min(30, Math.floor(270 / mx)));
+    const tw = Math.max(58, ...(o.labs || []).concat(o.labs2 || []).map(l => String(l).length * 12 + 4), ...nums.map(v => fmt(v).length * 14)), g = 26, W = Math.max(210, 24 + n * (tw + g)), top = 44, area = Math.max(mx * cs, 96), base = top + area, H = base + 48 + (u > 1 ? 28 : 0), mn = Math.min(...nums) / u;
+    const X = i => 20 + i * (tw + g); let s = defs, late = '';
+    for (let i = 0; i < n; i++) { const x = X(i), ask = o.q === true || (o.q || []).includes(i);
+      if (ask) { s += `<rect x="${x + 6}" y="${top}" width="${tw - 12}" height="${area}" rx="4" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3" stroke-dasharray="8 5"/>` + txt(x + tw / 2, top + area / 2, '?', { size: 30, w: 800, fill: GOLD }) + txt(x + tw / 2, base + 26, o.labsQ ? o.labsQ[i] : '?', { size: 22, fill: GOLD }); continue; }
+      const col = o.cols ? o.cols[i] : BC_TOW[i % BC_TOW.length];
+      for (let q = 0; q < nums[i] / u; q++) { const ex = o.extra && q >= mn; s += `<rect x="${x + 8}" y="${base - (q + 1) * cs}" width="${tw - 16}" height="${cs}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>` + (ex ? `<rect x="${x + 8}" y="${base - (q + 1) * cs}" width="${tw - 16}" height="${cs}" fill="#fff" fill-opacity=".55" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>` : ''); }
+      s += txt(x + tw / 2, base + 26, o.labs ? o.labs[i] : fmt(nums[i]), { size: 22 });
+      if (o.plus && i < n - 1) s += txt(x + tw + g / 2, base + 26, '+', { size: 24, fill: GOLD }); }
+    (o.move || []).forEach(([a, b]) => { const xa = X(a) + tw / 2, xb = X(b) + tw / 2, ya = base - nums[a] / u * cs - 6, yb = base - nums[b] / u * cs - 10, my = Math.min(ya, yb) - 34; late += `<path d="M${xa} ${ya}C${xa} ${my} ${xb} ${my} ${xb} ${yb}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>`; });
+    s += `<line x1="10" x2="${W - 6}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>` + late;
+    if (u > 1) s += txt(W / 2, base + 60, `1 cube = ${o.unit === 'QR' ? `QR ${fmt(u)}` : `${fmt(u)}${o.unit ? ' ' + o.unit : ''}`}`, { size: 20, w: 600, fill: '#5F6B7A' });
+    return svg(W, H, s);
   }
-  // the cube a tower uses: 1, or a step so that every number is a whole number of cubes (at most mx cubes)
-  const bcU = (vs, mx, d) => { mx = mx || 15; const top = Math.max(...vs);
+  // cubes joined in rows: rows [{lab, parts [{n, col}]}] (n cubes, 10 in a line when o.wrap); o.extra: the cubes past the shorter row outlined
+  function bcRows(rows, o) {
+    o = o || {}; const LW = rows.some(r => r.lab) ? Math.max(70, ...rows.map(r => (r.lab || '').length * 12 + 20)) : 14, tot = rows.map(r => r.parts.reduce((a, p) => a + p.n, 0)), per = o.wrap ? 10 : Math.max(...tot), z = Math.min(36, Math.floor(560 / per)), mn = Math.min(...tot); let s = '', y = 10;
+    rows.forEach((r, i) => { const it = r.parts.flatMap(p => Array(p.n).fill(p.col)); if (r.lab) s += txt(LW - 10, y + z / 2 + 1, r.lab, { size: 20, anchor: 'end' });
+      it.forEach((c, q) => { const x = LW + (q % per) * z, yy = y + Math.floor(q / per) * (z + 6); s += `<rect x="${x}" y="${yy}" width="${z}" height="${z}" fill="${c}" stroke="${INK}" stroke-width="1.6"/>` + (o.extra && q >= mn ? `<rect x="${x}" y="${yy}" width="${z}" height="${z}" fill="#fff" fill-opacity=".55" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>` : ''); });
+      y += Math.max(1, Math.ceil(it.length / per)) * (z + 6) + 14; });
+    if (o.u > 1) { s += txt(LW, y + 8, `1 cube = ${fmt(o.u)}`, { size: 18, w: 600, fill: '#5F6B7A', anchor: 'start' }); y += 24; }
+    return svg(Math.max(180, LW + per * z + 14), y, s);
+  }
+  // the cube for a chart: the scale's step, or half of it (or a fourth of it) when a bar stops between 2 lines
+  const bcUc = (vs, d) => [d, d / 2, d / 4].find(u => u === Math.round(u) && u > 0 && vs.every(v => v % u === 0)) || 0;
+  // the cube for the mean: 1, or a step so that every number is a whole number of cubes (at most mx cubes)
+  const bcU = (vs, mx) => { mx = mx || 15; const top = Math.max(...vs);
     if (top <= mx) return 1;
-    return (d ? [d, d / 2] : []).concat([10, 5, 50, 25, 100, 250, 500, 1000, 2]).find(u => u === Math.round(u) && vs.every(v => v % u === 0) && top / u <= mx) || (top <= 20 ? 1 : 0); };
+    return [10, 5, 50, 25, 100, 250, 500, 1000, 2].find(u => vs.every(v => v % u === 0) && top / u <= mx) || (top <= 20 ? 1 : 0); };
   T.push({ id: 'bar-chart', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -22155,50 +22176,56 @@
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/^(?:The mean|Statistics|Data|Charts?|Bar charts?)(?=[A-Z])/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|Explain|Which|which|choose|Choose|Yes|No|wrong|mistake|correct|right\?|best|key|missing|Complete|Order|order|estimate|Estimate|picture graph|pictogram|tally|line graph|pie)\b|\bsays?\b|\b1\.|[a-d]\)/.test(w)) return null;
-    const ret = (kind, make, see, qk) => quick ? { type: 'bar-chart', kind, make: [], see: [qk || see[0]] } : { type: 'bar-chart', kind, make, see };
+    const ret = (kind, make, see, qk) => quick ? { type: 'bar-chart', kind, make: [], see: gdFill([].concat(qk || see[0])) } : { type: 'bar-chart', kind, make: gdFill(make), see: gdFill(see) };
+    const DONE = { text: 'So write the number.' }, read2 = L => [{ text: 'Read the story two times.' }, { text: `Circle ${cmdList(L)}.` }];
     const blanks = /=/.test(w);
     /* ---- the mean */
     const LIST = String.raw`(QR )?(\d+)((?: [a-zA-Z]+)?)`;
     const listOf = s => { const parts = s.split(/, | and /); if (parts.length < 2 || parts.length > 6) return null; let unit = null; const vs = [];
       for (const p of parts) { const m = new RegExp(`^${LIST}$`).exec(p); if (!m) return null; const u = m[1] ? 'QR' : m[3].trim() || '';
         if (unit === null) unit = u; else if (u !== unit) return null; vs.push(+m[2]); } return { vs, unit }; };
-    const meanSteps = (vs, unit, kind) => {
-      const n = vs.length, sum = vs.reduce((a, b) => a + b, 0); if (sum % n) return null;
-      const u = bcU(vs.concat([sum / n]), 15); if (!u) return null;
-      const un = unit ? (unit === 'QR' ? '' : ` ${unit}`) : '', lab = v => unit === 'QR' ? `QR ${fmt(v)}` : `${fmt(v)}${un}`;
-      const make = [{ text: u === 1 ? `Build a cube tower for each number: ${cmdList(vs.map(String))} cubes.` : `Build a cube tower for each number. Each cube is ${lab(u)}: ${cmdList(vs.map(v => String(v / u)))} cubes.`, pic: () => bcTowers(vs, { u, unit, labs: vs.map(lab) }) },
-        { text: `Move cubes from the tall towers to the short towers. Stop when all ${n} towers are the same height.` }];
-      const see = [{ text: `Add all the numbers to find the total: ${vs.map(v => fmt(v)).join(' + ')}.`, pic: () => bcTowers(vs, { u, unit, labs: vs.map(lab), plus: true }) },
-        { text: `There are ${n} numbers. Share the total equally into ${n} towers: the total ÷ ${n}.`, pic: () => bcTowers(vs, { u, q: n }) },
-        { text: `So write the mean${unit ? ` in ${unit === 'QR' ? 'QR' : unit}` : ''}.` }];
-      return ret(kind, make, see, { text: `Add ${vs.map(v => fmt(v)).join(' + ')}. Then share the total equally into ${n} parts: divide by ${n}.` });
+    const meanSteps = (vs, unit, kind, things) => {
+      const n = vs.length, sum = vs.reduce((a, b) => a + b, 0), mu = sum / n; if (sum % n) return null;
+      const u = bcU(vs.concat([mu]), 15); if (!u) return null;
+      const un = unit ? (unit === 'QR' ? '' : ` ${unit}`) : '', lab = v => unit === 'QR' ? `QR ${fmt(v)}` : `${fmt(v)}${un}`, tw = Object.assign({ u, unit, labs: vs.map(lab) });
+      // the tall towers give cubes to the short ones
+      const up = vs.map((v, i) => ({ i, d: v - mu })).filter(x => x.d > 0).sort((a, b) => b.d - a.d), dn = vs.map((v, i) => ({ i, d: mu - v })).filter(x => x.d > 0).sort((a, b) => b.d - a.d), move = [];
+      { let a = 0, b = 0; while (a < up.length && b < dn.length) { move.push([up[a].i, dn[b].i]); const t = Math.min(up[a].d, dn[b].d); up[a].d -= t; dn[b].d -= t; if (!up[a].d) a++; if (!dn[b].d) b++; } }
+      const T0 = () => bcTowers(vs, tw), sumT = vs.map(v => fmt(v)).join(' + '), W = things || 'numbers';
+      const make = [{ text: u === 1 ? `Build a cube tower for each number: ${cmdList(vs.map(String))} cubes.` : `Build a cube tower for each number. Each cube is ${lab(u)}: ${cmdList(vs.map(v => String(v / u)))} cubes.`, pic: T0 },
+        { text: 'Move cubes from the tall towers to the short towers.', pic: () => bcTowers(vs, Object.assign({ move }, tw)) },
+        { text: `Stop when all ${n} towers are the same height. Count the cubes in 1 tower.`, pic: () => bcTowers(vs, Object.assign({}, tw, { q: true, labsQ: vs.map(() => 'same') })) }];
+      const see = (things ? read2(vs.map(lab)).map(x => Object.assign(x, { pic: T0 })) : []).concat([{ text: `Add all the numbers to find the total: ${sumT}.`, pic: () => bcTowers(vs, Object.assign({ plus: true }, tw)) },
+        { text: `There are ${n} ${W}. Share the total equally into ${n} towers. Divide the total by ${n}.`, pic: () => bcTowers(vs, Object.assign({}, tw, { q: true, labs: null })) },
+        { text: `So write the mean${unit ? ` in ${unit}` : ''}.` }]);
+      return ret(kind, make, see, [{ text: `Add ${sumT}.`, pic: see[things ? 2 : 0].pic }, { text: `There are ${n} numbers. Divide the total by ${n}.`, pic: see[things ? 3 : 1].pic }]);
     };
     let m = /^(?:Level the towers\. )?(?:Find the mean of|The mean of) ([\d, and]+?)(?:\.| =)(?: (?:Total =|Mean =|÷ \d =|The mean is\.?)\s*)*$/.exec(w);
     if (m) { const L = listOf(m[1]); if (!L || L.unit) return null;
       const tm = /÷ (\d) =/.exec(w); if (tm && +tm[1] !== L.vs.length) return null;
       return meanSteps(L.vs, '', 'mean'); }
     m = /^(\d+) ([a-z]+) (?:hold|weigh|have|cost) (.+?)(?: of [a-z]+)?\. Find the mean\.$/.exec(w);
-    if (m) { const L = listOf(m[3]); if (!L || !L.unit || L.vs.length !== +m[1]) return null; return meanSteps(L.vs, L.unit, 'mean-story'); }
+    if (m) { const L = listOf(m[3]); if (!L || !L.unit || L.vs.length !== +m[1]) return null; return meanSteps(L.vs, L.unit, 'mean-story', m[2]); }
     m = /^([A-Z][a-z]+) (?:saves|scores|reads|runs|sells) (.+?) in (\d+) (days|weeks|games|months)\. Find the mean(?: each (day|week|game|month))?\.$/.exec(w);
-    if (m) { const L = listOf(m[2]); if (!L || !L.unit || L.vs.length !== +m[3] || (m[5] && m[5] + 's' !== m[4])) return null; return meanSteps(L.vs, L.unit, 'mean-story'); }
+    if (m) { const L = listOf(m[2]); if (!L || !L.unit || L.vs.length !== +m[3] || (m[5] && m[5] + 's' !== m[4])) return null; return meanSteps(L.vs, L.unit, 'mean-story', m[4]); }
     m = /^The mean of (\d+) numbers is (\d+)\. What is (?:the total of the (\d+) numbers|their total)\?(?: Total =)?$/.exec(w);
     if (m) { const n = +m[1], mu = +m[2]; if ((m[3] && +m[3] !== n) || n < 2 || n > 8) return null; const u = bcU([mu], 12); if (!u) return null;
-      return ret('mean-total', [{ text: `Build ${n} cube towers, all the same height: ${u === 1 ? `${mu} cubes` : `${mu} in cubes of ${u}`} in each.`, pic: () => bcTowers(Array(n).fill(mu), { u }) }, { text: 'Put all the cubes together and count them.' }],
-        [{ text: `The mean is ${mu}. Make the ${n} numbers level: each one is ${mu}.`, pic: () => bcTowers(Array(n).fill(mu), { u }) }, { text: `The total is the same as ${n} towers of ${mu}: ${n} lots of ${mu}.` }, { text: `So multiply ${n} × ${mu} and write the total.` }],
-        { text: `Make the ${n} numbers level: each one is ${mu}. The total is ${n} lots of ${mu}.` }); }
+      const T1 = () => bcTowers(Array(n).fill(mu), { u }), i10 = Array(n).fill(0).map((_, i) => ({ n: mu / u, col: BC_TOW[i % 6] }));
+      return ret('mean-total', [{ text: `Build ${n} cube towers, all the same height: ${u === 1 ? `${mu} cubes` : `${mu} in cubes of ${u}`} in each.`, pic: T1 }, { text: 'Put all the cubes together and count them.', pic: () => bcRows([{ parts: i10 }], { wrap: true, u }) }],
+        [{ text: `The mean is ${mu}. Make the ${n} numbers level: each one is ${mu}.`, pic: T1 }, { text: `The total is the same as ${n} towers of ${mu}. Multiply: ${n} × ${mu}.` }, DONE],
+        { text: `Make the ${n} numbers level: each one is ${mu}. The total is ${n} groups of ${mu}.`, pic: T1 }); }
     m = /^The mean of (\d+) numbers is (\d+)\. (?:Two|2) of the numbers are (\d+) and (\d+)\. Find the third number\.$/.exec(w);
     let mm = null;
     if (m) mm = { n: +m[1], mu: +m[2], known: [+m[3], +m[4]], what: 'the third number' };
     m = /^A team scored a mean of (\d+) goals in (\d+) games\. The first (\d+) games: (.+?) goals\. How many goals in game (\d+)\?$/.exec(w);
-    if (m) { const L = listOf(m[4]); if (!L || L.unit || L.vs.length !== +m[3] || +m[3] !== +m[2] - 1 || +m[5] !== +m[2]) return null; mm = { n: +m[2], mu: +m[1], known: L.vs, what: `the goals in game ${m[5]}` }; }
+    if (m) { const L = listOf(m[4]); if (!L || L.unit || L.vs.length !== +m[3] || +m[3] !== +m[2] - 1 || +m[5] !== +m[2]) return null; mm = { n: +m[2], mu: +m[1], known: L.vs, what: `the number of goals in game ${m[5]}`, game: true }; }
     if (mm) { const { n, mu, known } = mm; if (known.length !== n - 1) return null; const rest = n * mu - known.reduce((a, b) => a + b, 0); if (rest < 0) return null;
       const u = bcU(known.concat([mu, rest || mu]), 15); if (!u) return null;
-      return ret('mean-missing', [{ text: `Build ${n} cube towers of ${mu}: the mean makes them level.`, pic: () => bcTowers(Array(n).fill(mu), { u }) },
-        { text: `Take all the cubes. Make towers of ${cmdList(known.map(String))}. The cubes left over make the last tower.` }],
-        [{ text: `The mean is ${mu} for ${n} numbers: the total is ${n} × ${mu}.`, pic: () => bcTowers(Array(n).fill(mu), { u }) },
-          { text: `The numbers you know: ${cmdList(known.map(String))}. Add them: ${known.join(' + ')}.`, pic: () => bcTowers(known.concat([0]), { u, ghost: n - 1 }) },
-          { text: `So take that away from the total and write ${mm.what}.` }],
-        { text: `The total is ${n} × ${mu}. Take away ${known.join(' + ')}.` }); }
+      const all = known.concat([mu]), T1 = () => bcTowers(Array(n).fill(mu), { u, all }), K1 = () => bcTowers(known.concat([mu]), { u, all, q: [n - 1] }), game = !!mm.game;
+      const see = [{ text: `The mean is ${mu} for ${n} ${game ? 'games' : 'numbers'}. All ${n} ${game ? 'games' : 'numbers'} make a total of ${n} × ${mu}.`, pic: T1 },
+        { text: `Add the numbers you know: ${known.join(' + ')}.`, pic: K1 }, { text: `Take that sum away from the total. What is left is ${mm.what}.` }, { text: `So write ${mm.what}.` }];
+      return ret('mean-missing', [{ text: `Build ${n} cube towers of ${mu}: the mean makes them level.`, pic: T1 }, { text: `Take all the cubes. Make towers of ${cmdList(known.map(String))}.`, pic: K1 }, { text: 'Use the cubes left over to make the last tower. Count its cubes.' }],
+        game ? read2([String(mu), `${n} games`, ...known.map(String)]).map(x => Object.assign(x, { pic: T1 })).concat(see) : see, { text: `The total is ${n} × ${mu}. Take away ${known.join(' + ')}.`, pic: T1 }); }
     if (/\bmean\b|\baverage\b/.test(w)) return null;
     /* ---- the card's bar chart */
     const C = bcRead(ctx.el); if (!C) return null;
@@ -22234,24 +22261,28 @@
         for (const q of (dm[3] || '').match(/[A-Za-z]+(?=: the bar)/g) || []) if (!pick.some(l => l.toLowerCase() === q.toLowerCase())) return null;
       } else return null;
       if (!want.length || want.some(x => x.ci < 0 || !(x.v > 0) || x.v > C.top || x.v % (C.d / 2) || bcBar(C, x.ci, si))) return null;
+      if (want.some(x => (x.v / C.d) % 1) || C.cats.some(c => c.bars.some(b => b.half))) C.grid = 2;
       if (new Set(want.map(x => x.ci)).size !== want.length) return null;
       if (C.cats.some((c, i) => !c.bars.some(b => b.si === si) && !want.some(x => x.ci === i)) && !series) return null;   // every other name has its bar
-      const half = x => (x.v / C.d) % 1 !== 0, u = bcU(want.map(x => x.v), 12, C.d); if (!u) return null;
-      const L = x => C.cats[x.ci].lab, sn = series ? `${series[si].name} ` : '';
-      const ghost = want.map(x => ({ ci: x.ci, si, v: x.v }));
-      const x0v = x => `${x.v / u} cube${x.v / u === 1 ? '' : 's'}`, each = u === 1 ? '' : ` Each cube is ${fmt(u)}.`;
-      const mk = [{ text: want.length === 1 ? `Lay out a paper strip with the names. Build a tower of ${x0v(want[0])} on ${L(want[0])}.${each}` : `Lay out a paper strip with the names. Build a cube tower for each ${sn}bar: ${cmdList(want.map(x => `${x0v(x)} on ${L(x)}`))}.${each}`, pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L) }) },
-        { text: `Stand ${want.length === 1 ? 'the tower' : 'each tower'} next to the scale. The top of the tower shows where the bar stops.` }];
-      const blankS = / bar stops at/.test(w);
-      if (want.length === 1) { const x = want[0], lab = L(x);
-        const s1 = { text: `Find ${lab} along the ${C.dir === 'v' ? 'bottom' : 'side'}. ${dS}`, pic: () => bcChart(C, { slot: [x.ci], sRing: half(x) ? [] : [x.v] }) };
-        const s2 = half(x) ? { text: `${x.v} is not a number on the scale. Count in ${fmt(C.d)}s to find the 2 numbers it is between.` } : { text: `Find ${fmt(x.v)} on the scale. Go ${C.dir === 'v' ? 'across' : 'up'} from ${fmt(x.v)} to the place for the ${lab} bar.` };
-        const so = half(x) ? { text: `So draw the ${lab} bar from 0 up to halfway between those 2 numbers.` } : { text: `So draw the ${lab} bar from 0 up to ${fmt(x.v)}${blankS ? ' and write where it stops' : ''}.` };
-        return ret('draw', mk, [s1, s2, so], { text: `${dS} Find ${fmt(x.v)} on the scale for the ${lab} bar.`, pic: s1.pic }); }
-      const anyHalf = want.some(half);
-      const s1 = { text: `${want.some(x => x.tab) ? 'Read the table' : 'Read the numbers'}: ${cmdList(want.map(x => `${L(x)} ${fmt(x.v)}`))}. ${dS}`, pic: () => bcChart(C, { slot: want.map(x => x.ci) }) };
-      const s2 = { text: `For each ${sn}bar, find its number on the scale.${anyHalf ? ` A number that is not on the scale is halfway between 2 numbers that are.` : ''}` };
-      return ret('draw', mk, [s1, s2, { text: `So draw each ${sn}bar from 0 up to its number${blankS ? ' and write where the bars stop' : ''}.` }], s1);
+      const half = x => (x.v / C.d) % 1 !== 0, u = bcUc(want.map(x => x.v), C.d); if (!u) return null;
+      const L = x => C.cats[x.ci].lab, sn = series ? `${series[si].name} ` : '', V = C.dir === 'v', lo = x => Math.floor(x.v / C.d) * C.d;
+      const x0v = x => `${x.v / u} cube${x.v / u === 1 ? '' : 's'}`, each = u === 1 ? '' : ` Each cube is ${fmt(u)}.`, col = x => series ? series[si].col : bcCol(L(x), x.ci), one = want.length === 1;
+      const ts = want.some(x => x.tab) ? want.map(x => C.table.rows.findIndex(r => r.lab.toLowerCase() === L(x).toLowerCase())) : [], S0 = want.map(x => x.ci), key = series ? { keyRing: [si] } : {};
+      const mk = [{ text: one ? `Build a tower of ${x0v(want[0])} for ${L(want[0])}.${each}` : `Build a cube tower for each ${sn}bar: ${cmdList(want.map(x => `${x0v(x)} for ${L(x)}`))}.${each}`, pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L), cols: want.map(col) }) },
+        { text: `Stand ${one ? 'the tower' : `the ${L(want[0])} tower`} next to the scale. The top of the tower shows where the bar stops.`, pic: () => bcChart(C, Object.assign({ stand: { v: want[0].v, col: col(want[0]) }, u, slot: [want[0].ci] }, key)) }];
+      if (!one) mk.push({ text: 'Do the same with each tower.', pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L), cols: want.map(col) }) });
+      const k0 = series ? [{ text: `Look at the key. ${sn.trim()} is ${pcColName(series[si].col)}.`, pic: () => bcChart(C, key) }] : [], blankS = / bar stops at/.test(w);
+      if (one) { const x = want[0], lab = L(x), H = half(x);
+        const s1 = { text: `Find ${lab} along the ${V ? 'bottom' : 'side'}. ${dS}`, pic: () => bcChart(C, { slot: S0 }) };
+        const see = [s1, H ? { text: `${fmt(x.v)} is not a number on the scale. It is halfway between ${fmt(lo(x))} and ${fmt(lo(x) + C.d)}.`, pic: () => bcChart(C, { slot: S0, sRing: [lo(x), lo(x) + C.d], sTick: [x.v] }) } : { text: `Find ${fmt(x.v)} on the scale.`, pic: () => bcChart(C, { slot: S0, sRing: [x.v] }) },
+          { text: `Go ${V ? 'across' : 'up'} to the place for the ${lab} bar. The ${V ? 'top' : 'end'} of the bar goes here.`, pic: () => bcChart(C, { slot: S0, sRing: H ? [lo(x), lo(x) + C.d] : [x.v], sTick: H ? [x.v] : [], go: [{ ci: x.ci, v: x.v }] }) },
+          { text: `So draw the ${lab} bar${blankS ? ' and write where it stops' : ''}.` }];
+        return ret('draw', mk, see, { text: `${dS} Find ${fmt(x.v)} on the scale for the ${lab} bar.`, pic: see[1].pic }); }
+      const anyHalf = want.some(half), sR = [...new Set(want.filter(x => !half(x)).map(x => x.v))], sT = want.filter(half).map(x => x.v);
+      const s1 = { text: `${ts.length ? 'Read the table' : 'Read the numbers'}: ${cmdList(want.map(x => `${L(x)} ${fmt(x.v)}`))}. ${dS}`, pic: () => bcChart(C, Object.assign({ slot: S0, tab: ts }, key)) };
+      const go = () => bcChart(C, Object.assign({ slot: S0, tab: ts, sRing: sR, sTick: sT, go: want.map(x => ({ ci: x.ci, si, v: x.v })) }, key));
+      return ret('draw', mk, k0.concat([s1, { text: `Find each number on the scale.${anyHalf ? ` ${cmdList(want.filter(half).map(x => `${fmt(x.v)} is halfway between ${fmt(lo(x))} and ${fmt(lo(x) + C.d)}`))}.` : ''}`, pic: () => bcChart(C, Object.assign({ slot: S0, tab: ts, sRing: sR, sTick: sT }, key)) },
+        { text: `Go ${V ? 'across' : 'up'} from each number to the place for its bar. The ${V ? 'top' : 'end'} of the bar goes there.`, pic: go }, { text: `So draw each ${sn}bar${blankS ? ' and write where the bars stop' : ''}.` }]), s1);
     }
     /* ---- reading bars: one question sentence, unit words after it */
     const qi = S2.findIndex(s => /^(Find|How many|Read)\b/.test(s)); if (qi !== 0) return null;
@@ -22263,8 +22294,9 @@
     if (!C.cats) {
       if (!useTable || !/^How many [a-z]+ in all\?$/.test(q)) return null;
       const rs = C.table.rows, u = bcU(rs.map(r => r.v), 12); if (!u) return null;
-      return ret('total', [{ text: `Build a cube tower for each row of the table: ${cmdList(rs.map(r => `${r.lab} ${u === 1 ? r.v : r.v / u}`))}${u > 1 ? ` (each cube is ${u})` : ''}.`, pic: () => bcTowers(rs.map(r => r.v), { u, labs: rs.map(r => r.lab) }) }, { text: 'Put all the towers together. Count all the cubes.' }],
-        [{ text: `Read the table: ${cmdList(rs.map(r => `${r.lab} ${r.v}`))}.`, pic: () => bcTowers(rs.map(r => r.v), { u, labs: rs.map(r => r.lab), plus: true }) }, { text: `So add ${rs.map(r => r.v).join(' + ')} and write the total.` }]);
+      const T1 = p => () => bcTowers(rs.map(r => r.v), { u, labs: rs.map(r => r.lab), plus: p });
+      return ret('total', [{ text: `Build a cube tower for each row of the table: ${cmdList(rs.map(r => `${r.lab} ${u === 1 ? r.v : r.v / u}`))}${u > 1 ? ` (each cube is ${u})` : ''}.`, pic: T1(false) }, { text: 'Put all the cubes together. Count them all.', pic: () => bcRows([{ parts: rs.map((r, i) => ({ n: r.v / u, col: BC_TOW[i % 6] })) }], { wrap: true, u }) }],
+        [{ text: `Read the table: ${cmdList(rs.map(r => `${r.lab} ${r.v}`))}.`, pic: T1(false) }, { text: `Add: ${rs.map(r => r.v).join(' + ')}.`, pic: T1(true) }, DONE]);
     }
     const hits = C.cats.map((c, i) => ({ i, p: at(q, c.lab) })).filter(h => h.p >= 0).sort((a, b) => a.p - b.p);
     const sHits = (C.series || []).map((s, i) => ({ i, p: at(q, s.name) })).filter(h => h.p >= 0).sort((a, b) => a.p - b.p);
@@ -22277,10 +22309,19 @@
     const bName = k => { const [ci, si] = k.split(':').map(Number); return C.series ? `${sName(si)} bar for ${lab(ci)}` : `${lab(ci)} bar`; };
     const bVal = k => { const [ci, si] = k.split(':').map(Number), b = bcBar(C, ci, si); return b ? b.v : 0; };
     const Cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-    const towers = ks => { const vs = ks.map(bVal).filter(v => v > 0); return vs.length ? bcU(vs, 12, C.d) : 1; };
-    const mkTow = (ks, last) => { const u = towers(ks); if (!u) return null;
-      return [{ text: `Build a cube tower as tall as ${ks.length === 1 ? 'the ' + bName(ks[0]) : ks.length === 2 ? `the ${bName(ks[0])} and one as tall as the ${bName(ks[1])}` : `each ${thing}`}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: ks, u, ring: ks }) },
-        { text: last(u) }]; };
+    const towers = ks => { const vs = ks.map(bVal).filter(v => v > 0); return vs.length ? bcUc(vs, C.d) : 1; };
+    const barOf = k => bcBar(C, ...k.split(':').map(Number)), V0 = C.dir === 'v', kLab = k => C.series ? `${sName(+k.split(':')[1])}` : lab(+k.split(':')[0]);
+    if (C.cats.some(c => c.bars.some(b => b.qtr))) C.grid = 4; else if (C.cats.some(c => c.bars.some(b => b.half))) C.grid = 2;
+    const like = k => `the ${bName(k)}`, MK = V0 ? ['Build a cube tower as tall as', 'one as tall as', 'towers', 'taller tower'] : ['Make a row of cubes as long as', 'one as long as', 'rows', 'longer row'];
+    // Make it: a tower for each bar, then o.last (its picture: the towers together)
+    const mkTow = (ks, last, pic) => { const u = towers(ks); if (!u) return null;
+      return [{ text: `${MK[0]} ${ks.length === 1 ? like(ks[0]) : ks.length === 2 ? `${like(ks[0])} and ${MK[1]} ${like(ks[1])}` : `each ${thing}`}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: ks, u, ring: ks.length > 4 ? [] : ks }) },
+        { text: last(u), pic: () => pic(u) }]; };
+    const col = k => (barOf(k) || {}).col || BC_TOW[0], cnt = (k, u) => bVal(k) / u, by10 = u => u > 1 ? ` in ${fmt(u)}s` : '';
+    // a dual chart: the key first
+    const keyStep = sis => C.series ? [{ text: `Look at the key. ${sis.map(si => { const nm = pcColName(C.series[si].col); return `${Cap(nm)} is ${sName(si)}`; }).join('. ')}.`, pic: () => bcChart(C, { keyRing: sis }) }] : [];
+    const kOf = ks => C.series ? { keyRing: [...new Set(ks.map(k => +k.split(':')[1]))] } : {};
+    const sideNote = ks => { const z = ks.find(k => (barOf(k) || {}).qtr); if (!z) return ''; return ` From ${fmt(Math.floor(bVal(z) / C.d) * C.d)} to ${fmt(Math.floor(bVal(z) / C.d) * C.d + C.d)} there are 4 small steps of ${fmt(C.d / 4)}.`; };
     const readTxt = ks => ks.map(k => `${bName(k).replace(/ bar$/, '').replace(/ bar for /, ' for ')} is ${fmt(bVal(k))}`);
     const findTxt = ks => { const cis = [...new Set(ks.map(k => +k.split(':')[0]))], sis = [...new Set(ks.map(k => +k.split(':')[1]))];
       if (!C.series) return `the ${cmdList(cis.map(lab))} bar${cis.length > 1 ? 's' : ''}`;
@@ -22304,20 +22345,22 @@
       if (isDiff ? va === vb : fewer ? va >= vb : va <= vb) return null;
       const word = isDiff ? 'the difference' : fewer ? 'how many fewer' : 'how many more', ks = A.concat(B);
       const multi = ks.length > 2;
-      const make = mkTow(ks, u => multi ? `Put the towers of each side together. Stand the 2 sides next to each other and count the extra cubes${u > 1 ? ` in ${fmt(u)}s` : ''}.` : `Stand the 2 towers next to each other. Count the extra cubes on the taller tower${u > 1 ? ` in ${fmt(u)}s` : ''}.`); if (!make) return null;
+      const side = K => cmdList([...new Set(K.map(k => multi ? lab(+k.split(':')[0]) : kLab(k)))]);
+      const together = u => multi || !V0 ? bcRows([A, B].map(K => ({ lab: side(K), parts: K.map(k => ({ n: cnt(k, u), col: col(k) })) })), { extra: true, u }) : bcTowers(ks.map(bVal), { u, labs: ks.map(kLab), cols: ks.map(col), extra: true });
+      const make = mkTow(ks, u => multi ? `Put the towers of each side together. Put the 2 sides next to each other. Count the extra cubes${by10(u)}.` : `${V0 ? 'Stand' : 'Put'} the 2 ${MK[2]} next to each other. Count the extra cubes on the ${MK[3]}${by10(u)}.`, together); if (!make) return null;
       if (multi && !findTxt(ks)) return null;
-      const s1 = { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${dS}`, pic: () => bcChart(C, { ring: ks }) };
+      const kr = kOf(ks), s1 = { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${dS}`, pic: () => bcChart(C, Object.assign({ ring: ks }, kr)) };
       const val = {}; ks.forEach(k => { val[k] = fmt(bVal(k)); });
-      const hf = ks.some(k => bcBar(C, ...k.split(':').map(Number)).half);
       const vcol = {}; (va > vb ? A : B).forEach(k => { vcol[k] = RED; }); (va > vb ? B : A).forEach(k => { vcol[k] = BLUE; });
+      const rd = () => bcChart(C, Object.assign({ ring: ks, read: ks }, kr)), rv = () => bcChart(C, Object.assign({ ring: ks, read: ks, val, vcol }, kr)), key = keyStep([...new Set(ks.map(k => +k.split(':')[1]))]);
       let see;
-      if (blanks) see = [s1, { text: `${look(2)}.`, pic: () => bcChart(C, { ring: ks, read: ks, half: hf }) }, { text: `So write the 2 numbers, the bigger one first. Subtract and write ${word}.` }];
+      if (blanks) see = [s1, { text: `${look(2)}. Read the 2 numbers.${sideNote(ks)}`, pic: rd }, { text: 'Write the 2 numbers, the bigger one first.' }, { text: 'Subtract.' }, DONE];
       else if (!multi) { const [big, sm] = va > vb ? [va, vb] : [vb, va];
-        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: () => bcChart(C, { ring: ks, read: ks, val, vcol, half: hf }) }, { text: `So subtract ${fmt(big)} − ${fmt(sm)} and write ${word}.` }]; }
+        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.${sideNote(ks)}`, pic: rv }, { text: `Subtract: ${fmt(big)} − ${fmt(sm)}.` }, DONE]; }
       else { const sideName = K => cmdList([...new Set(K.map(k => lab(+k.split(':')[0])))]), sideTxt = K => K.length > 1 ? K.map(k => fmt(bVal(k))).join(' + ') : fmt(bVal(K[0]));
-        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: () => bcChart(C, { ring: ks, read: ks, val, vcol, half: hf }) },
-          { text: `Add the bars on each side. ${Cap(sideName(A))}: ${sideTxt(A)}. ${Cap(sideName(B))}: ${sideTxt(B)}.` }, { text: `So subtract the smaller total from the bigger one and write ${word}.` }]; }
-      return ret(multi ? 'more-total' : 'more', make, see, { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${look(2)}. Then subtract.`, pic: () => bcChart(C, { ring: ks, read: ks, half: hf }) });
+        see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: rv },
+          { text: `Add the bars on each side. ${Cap(sideName(A))}: ${sideTxt(A)}. ${Cap(sideName(B))}: ${sideTxt(B)}.` }, { text: 'Subtract the smaller total from the bigger total.' }, DONE]; }
+      return ret(multi ? 'more-total' : 'more', make, key.concat(see), { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${look(2)}. Then subtract.`, pic: rd });
     }
     if (allW || (hits.length >= 2 && /\band\b/.test(ql))) {
       let ks;
@@ -22326,14 +22369,14 @@
       if (hits.length && hits.some(h => C.series ? false : !bcBar(C, h.i, 0))) return null;
       const all = !hits.length, vs = ks.map(bVal);
       if (!C.series && all && C.cats.length > 6) return null;
-      const make = mkTow(ks.filter(k => bVal(k)), u => `Put all the towers together. Count all the cubes${u > 1 ? ` in ${fmt(u)}s` : ''}.`); if (!make) return null;
+      const kz = ks.filter(k => bVal(k)), make = mkTow(kz, u => `Put all the cubes together. Count them all${by10(u)}.`, u => bcRows([{ parts: kz.map(k => ({ n: cnt(k, u), col: col(k) })) }], { wrap: true, u })); if (!make) return null;
       if (!all && !findTxt(ks)) return null;
-      const hf = ks.some(k => { const b = bcBar(C, ...k.split(':').map(Number)); return b && b.half; }), rg = all ? [] : ks;
-      const s1 = { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${dS}${zeroNote(ks)}`, pic: () => bcChart(C, { ring: rg }) };
-      const val = {}; ks.forEach(k => { if (bVal(k)) val[k] = fmt(bVal(k)); });
+      const rg = all ? [] : ks, kr = kOf(ks);
+      const s1 = { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${dS}${zeroNote(ks)}`, pic: () => bcChart(C, Object.assign({ ring: rg }, kr)) };
+      const val = {}; kz.forEach(k => { val[k] = fmt(bVal(k)); });
       if (blanks) return null;
-      return ret('total', make, [s1, { text: `${look(2)}: ${cmdList(readTxt(ks.filter(k => bVal(k))))}.`, pic: () => bcChart(C, { ring: rg, read: ks.filter(k => bVal(k)), val, half: hf }) },
-        { text: `So add ${vs.map(fmt).join(' + ')} and write the total.` }], { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${look(2)}. Then add.`, pic: () => bcChart(C, { ring: rg, read: ks.filter(k => bVal(k)), half: hf }) });
+      return ret('total', make, keyStep([...new Set(ks.map(k => +k.split(':')[1]))]).concat([s1, { text: `${look(2)}: ${cmdList(readTxt(kz))}.${sideNote(kz)}`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz, val }, kr)) },
+        { text: `Add: ${vs.map(fmt).join(' + ')}.` }, DONE]), { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${look(2)}. Then add.`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz }, kr)) });
     }
     // one bar
     let k = null;
@@ -22351,13 +22394,14 @@
     else if (dm2) so = `So write how many ${dm2[1]}.`;
     else if ((so = /^How many (chose|like) ([A-Za-z]+)\?$/.exec(q))) so = `So write how many ${so[1]} ${so[2]}.`;
     else return null;
-    const u = bcU([b.v], 12, C.d); if (!u) return null;
-    const BN = /^Read the bar/.test(q) ? 'bar' : bName(k);
-    const s1 = { text: `Find the ${BN}. ${dS}`, pic: () => bcChart(C, { ring: [k] }) };
+    if (b.qtr) return null;
+    const u = bcUc([b.v], C.d); if (!u) return null;
+    const BN = /^Read the bar/.test(q) ? 'bar' : bName(k), kr = kOf([k]);
+    const s1 = { text: `Find the ${BN}. ${dS}`, pic: () => bcChart(C, Object.assign({ ring: [k] }, kr)) };
     const end = C.dir === 'v' ? 'top' : 'end';
-    const s2 = { text: `${look(1)}. ${b.half ? `The ${end} is halfway between 2 numbers on the scale: halfway is ${fmt(C.d / 2)} more than the number ${C.dir === 'v' ? 'below' : 'before'}.` : `The ${end} is right on a number of the scale.`}`, pic: () => bcChart(C, { ring: [k], read: [k], half: b.half }) };
-    return ret('read', [{ text: `Build a cube tower as tall as the ${BN}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: [k], u, ring: [k] }) }, { text: u === 1 ? 'Count the cubes.' : `Count the cubes in ${fmt(u)}s.` }],
-      [s1, s2, { text: so }], { text: `Find the ${BN}. ${look(1)}. ${dS}${b.half ? ` The ${end} is halfway between 2 numbers.` : ''}`, pic: s2.pic });
+    const s2 = { text: `${look(1)}. ${b.half ? `The ${end} is halfway between 2 numbers. Halfway is ${fmt(C.d / 2)} more than the number ${C.dir === 'v' ? 'below' : 'before'}.` : `The ${end} is right on a number. Read it.`}`, pic: () => bcChart(C, Object.assign({ ring: [k], read: [k] }, kr)) };
+    return ret('read', [{ text: `${MK[0]} the ${BN}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: [k], u, ring: [k] }) }, { text: u === 1 ? 'Count the cubes.' : `Count the cubes in ${fmt(u)}s.`, pic: () => V0 ? bcTowers([b.v], { u, labs: [kLab(k)], cols: [b.col] }) : bcRows([{ lab: kLab(k), parts: [{ n: b.v / u, col: b.col }] }], { u }) }],
+      keyStep([ks0]).concat([s1, s2, { text: so }]), { text: `Find the ${BN}. ${look(1)}. ${dS}${b.half ? ` The ${end} is halfway between 2 numbers.` : ''}`, pic: s2.pic });
   } });
 
   /* ---------------------------------------------------------------- line-graph: read line graphs (G3, G4, G5)
