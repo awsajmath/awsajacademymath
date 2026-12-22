@@ -73,14 +73,19 @@
     const inT = v => new RegExp(String(+v).replace('.', '\\.') + '(?!\\d|\\.\\d)').test(T) || (P.gives || []).some(x => eqN(x, v)) || (own && (T.includes(String(own.a) + String(own.b)) || T.includes(run(c.a) + run(c.b))));      // "HTO10045−": the columns run together
     const run = v => String(v).replace(/[.,]/g, ''), same = (x, y) => numV(x) === numV(y);
     // the answer is the first or the last number of the answer line ("35 + 65 = 100, so 65"); r: the remainder stays out of it
+    // the multiplication in the words that an adjust sum works out (5,100 − 51 for 51 × 99)
+    const T2 = z => { const q = (z.op === '-' || z.op === '+') && [...T.matchAll(/(\d+) × (\d+)/g)].find(q => q[1] * q[2] === z.r && [z.a, z.b].includes(+q[1])); return q ? [q[1], q[2]] : null; };
     const okA = z => !ans.length || ans.some(x => eqN(x, z.find != null ? z.find : z.r)) ? z : null;
     if (c.a == null || c.b == null || /\?/.test(String(c.a) + c.b)) return missing() || null;
     own = mk(op, c.a, c.b); if (own && op !== 'x') { own.a = numV(c.a); own.b = numV(c.b); }
     const m = missing(); if (m) return m;
+    // "5 × 3 = 15. Use it to work out 0.5 × 3 and 0.05 × 3": the first one asked
+    if (op === 'x') { const u = T.match(/use (?:it|this|that)[^?]*?(\d*\.\d+) × (\d)(?!\d|\.)/i), z = u && mk('x', u[1], u[2]); if (z) return z; }
+    if (own && !ans.length && T2(own)) return Object.assign(own, { adj: T2(own) });
     if (ex && ex.a != null && ex.b != null) {
       const o2 = OPQ[ex.op], hit = own && o2 === op && (same(c.a, ex.a) && same(c.b, ex.b) || (op !== '-' && op !== '÷' && same(c.a, ex.b) && same(c.b, ex.a)));
       if (hit) return okA(own) || (ex.r != null && !eqN(ex.r, own.r) ? own : null);           // "65 − 29 = 44. What mistake?" is worked out: 36
-      if (own && ans.length && okA(own) && [own.a, own.b].every(v => inT(v) || ans.some(x => eqN(x, v)))) return own;      // "37 × 99 = 3,700 − 37 = 3,663"
+      if (own && ans.length && okA(own) && [own.a, own.b].every(v => inT(v) || ans.some(x => eqN(x, v)))) return Object.assign(own, { adj: T2(own) });      // "37 × 99 = 3,700 − 37 = 3,663"
       const e2 = mk(o2, ex.a, ex.b); if (e2 && ex.r == null && (T.match(/=/g) || []).length <= 1 && okA(e2)) return e2;
       if (!own || !(inT(own.a) && inT(own.b))) return null;
     }
@@ -212,7 +217,7 @@
     if (op === '+') return `Check: ${f(r)} − ${f(b)} = ${f(a)}.`;
     if (op === '-') return `Check: ${f(r)} + ${f(b)} = ${f(a)}.`;
     if (op === '÷') { const re = a % b; return `Check: ${b} × ${f(r)}${re ? ` + ${re}` : ''} = ${f(a)}.`; }
-    if (/\./.test(String(a))) { const F = String(a).split('.')[1].length, w = Math.round(a), p = PV[-F][1]; return w && w !== a ? `Check: ${f(a)} is close to ${w}. ${w} × ${b} = ${w * b}, close to ${f(r)}.` : `${f(Math.round(a * Math.pow(10, F)))} ${p} × ${b} = ${f(Math.round(r * Math.pow(10, F)))} ${p}.`; }
+    if (/\./.test(String(a))) { const F = String(a).split('.')[1].length, w = Math.round(a), p = PV[-F][1]; return a > 1 && w !== a ? `Check: ${f(a)} is close to ${w}. ${w} × ${b} = ${w * b}, close to ${f(r)}.` : `${f(Math.round(a * Math.pow(10, F)))} ${p} × ${b} = ${f(Math.round(r * Math.pow(10, F)))} ${p}.`; }
     const n = +s0.a, k = +s0.b, big = String(k).length > 1 ? k : n, sm = big === k && String(k).length > 1 ? n : k, P = [...String(big)].map((d, i, A) => +d * Math.pow(10, A.length - 1 - i)).filter(Boolean);
     return P.length > 1 ? `${andL(P.map(x => `${f(x)} × ${f(sm)}`))}: ${P.map(x => f(x * sm)).join(' + ')} = ${f(r)}.` : `Check: ${f(r)} ÷ ${f(b)} = ${f(a)}.`;
   }
@@ -226,7 +231,7 @@
     if (String(m.answer).replace(/,/g, '') !== R.replace(/,/g, '') && numV(String(m.answer).split(' ')[0]) !== +z.r) return null;
     if (z.line) L[0].say = `The missing number is ${a} ${sg} ${b}.<br>` + L[0].say.split('<br>')[0];
     const ln = z.line && z.line.map(x => typeof x === 'number' ? sh(clean(x)) : x);
-    const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (m.dec && /0$/.test(m.answer) ? `${m.answer} is the same as ${R}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.`) +
+    const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (m.dec && /0$/.test(m.answer) ? `${m.answer} is the same as ${R}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.` + (z.adj ? `<br>${sh(z.adj[0])} × ${sh(z.adj[1])} = ${AN(R)}.` : '')) +
       E.end(whyOf(z, S0), `${a} ${WORD[z.op]} ${b} is ${E.b(re ? `${sh(clean(z.r))}, remainder ${re}` : R)}.`);
     const steps = L.map((st, i) => ({ say: st.say, run: S => { S.mode = 'steps'; S.k = st.k; S.vals = {}; S.sel = null; S.hid = {}; }, anim: c => animate(c, i ? L[i - 1].k : -1, st) }));
     steps.push({ say: fin, run: S => { S.k = last; }, anim: c => animate(c, L[L.length - 1].k, { k: last, fin: true }) });

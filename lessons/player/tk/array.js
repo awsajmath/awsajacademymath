@@ -283,19 +283,21 @@
     if (D.look === 'two') return listScene(D, w, h);
     const R = D.R, C = D.C, tiles = D.look === 'tiles', fs = clamp(Math.min(w / 22, h / 9), 19, 32), pad = 8, ax = D.ax === 'c';
     const sp = D.sp > 0 && D.sp < C ? D.sp : 0, sr = D.sr > 0 && D.sr < R ? D.sr : 0, gap = (sp || sr) && !D.join ? fs * 0.9 : 0;
-    const L = D.rl ? chipW(D.rl.t, fs, D.rl.k) + 26 : 0, top = D.cl ? fs * 1.35 + 20 : 4;
+    const mp = tiles ? 0 : Math.max(R, C) <= 5 ? 14 : 8;      // the soft mat the dots sit on, with room around it (Tim, 22 Dec)
+    const L = mp + (D.rl ? chipW(D.rl.t, fs, D.rl.k) + 26 : 0), top = mp + (D.cl ? fs * 1.35 + 20 : 4);
     const tf = clamp(fs * 0.95, 17, 30), totW = D.tot && !ax ? Math.max(...D.tot.map(t => t ? chipW(t.t, tf, t.k) : 0)) + 18 : 0;
     const facts = D.parts || [], fr = facts.length && sr ? Math.max(...facts.map(p => p ? chipW(p.t, fs, p.k) : 0)) + 20 : 0, fb = facts.length && !sr ? fs * 1.35 + 14 : 0;
     const totB = D.tot && ax ? tf * 1.35 + 10 : 0, capH = D.cap ? fs * 1.35 + 12 : 0, exR = D.ex ? 1 : 0, addR = D.add ? Math.ceil(D.add / C) : 0;
-    const room = [w - 2 * pad - L - totW - fr - (sp ? gap : 0), h - 2 * pad - top - fb - totB - capH - (sr ? gap : 0) - (exR || addR ? 10 : 0)];
-    const cell = Math.max(5, Math.min(room[0] / Math.max(C, D.trk ? C : C, D.ex || 0), room[1] / (R + exR + addR), 74)), aw = cell * C + (sp ? gap : 0), ah = cell * R + (sr ? gap : 0);
-    const rgt = Math.max(totW, fr), allW = L + aw + rgt, x0 = clamp((w - aw) / 2, pad + L, Math.max(pad + L, w - pad - aw - rgt)), allH = top + ah + totB + fb + capH + (exR + addR) * cell + (exR || addR ? 10 : 0), y0 = Math.max(pad, (h - allH) / 2) + top;
+    const room = [w - 2 * pad - L - mp - totW - fr - (sp ? gap : 0), h - 2 * pad - top - mp - fb - totB - capH - (sr ? gap : 0) - (exR || addR ? 10 : 0)];
+    const cell = Math.max(5, Math.min(room[0] / Math.max(C, D.trk ? C : C, D.ex || 0), room[1] / (R + exR + addR), 74) * (mp > 8 ? 0.92 : 1)), aw = cell * C + (sp ? gap : 0), ah = cell * R + (sr ? gap : 0);
+    const rgt = mp + Math.max(totW, fr), allW = L + aw + rgt, x0 = clamp((w - aw) / 2, pad + L, Math.max(pad + L, w - pad - aw - rgt)), allH = top + ah + mp + totB + fb + capH + (exR + addR) * cell + (exR || addR ? 10 : 0), y0 = Math.max(pad, (h - allH) / 2) + top;
     void allW;
     const cx = j => x0 + (j + 0.5) * cell + (sp && j >= sp ? gap : 0), cy = i => y0 + (i + 0.5) * cell + (sr && i >= sr ? gap : 0), r = tiles ? cell / 2 : cell * 0.4;
     const show = D.show == null ? R : D.show, fil = D.fill == null ? C : D.fill, lit = D.lit == null ? null : D.lit;
     const hue = (i, j) => lit != null && (ax ? j : i) >= lit ? 'p' : D.col === 'row' ? (i % 2 ? 'g' : 'o') : D.col === 'colm' ? (j % 2 ? 'g' : 'o') : D.col === 'split' ? ((sp ? j >= sp : i >= sr) ? 'g' : 'o') : 'o';
     let g = '', n = 0; const crossed = D.x ? R * C - D.x : Infinity;
     if (tiles && !D.nob) g += `<g data-m="edge" pointer-events="none">${(sp ? [[0, sp], [sp, C]] : [[0, C]]).map(([a, b]) => (sr ? [[0, sr], [sr, R]] : [[0, R]]).map(([p, q]) => `<rect x="${e1(cx(a) - cell / 2 - 2)}" y="${e1(cy(p) - cell / 2 - 2)}" width="${e1((b - a) * cell + 4)}" height="${e1((q - p) * cell + 4)}" fill="none" stroke="#1d2733" stroke-width="4"/>`).join('')).join('')}</g>`;
+    if (mp) g += `<rect data-m="mat" x="${e1(x0 - mp)}" y="${e1(y0 - mp)}" width="${e1(aw + 2 * mp)}" height="${e1(ah + 2 * mp)}" rx="16" fill="#f7f5f1" stroke="#e5ded1" stroke-width="2" pointer-events="none"/>`;
     if (D.trk) for (let i = 0; i < Math.min(R, show); i++) g += `<rect data-m="trk${i}" x="${e1(x0 - 4)}" y="${e1(cy(i) - cell * 0.47)}" width="${e1(aw + 8)}" height="${e1(cell * 0.94)}" rx="${e1(cell * 0.47)}" fill="#fbf8f2" stroke="#b9afa2" stroke-width="2.5"/>`;
     for (let i = 0; i < R; i++) {
       if (i >= show && !D.ghost) continue;
@@ -304,21 +306,21 @@
       for (let j = 0; j < C; j++) { n = i * C + j; if (j >= fil && !D.ghost) continue; seg[sp && j >= sp ? 1 : 0].push(dotAt(cx(j), cy(i), r, i >= show || j >= fil ? '-' : hue(i, j), tiles, i + '_' + j) + (n >= crossed ? `<path data-m="x${n - crossed}" d="M${e1(cx(j) - r * 0.8)} ${e1(cy(i) - r * 0.8)} L${e1(cx(j) + r * 0.8)} ${e1(cy(i) + r * 0.8)} M${e1(cx(j) + r * 0.8)} ${e1(cy(i) - r * 0.8)} L${e1(cx(j) - r * 0.8)} ${e1(cy(i) + r * 0.8)}" fill="none" stroke="#1d2733" stroke-width="${e1(Math.max(2.5, cell * 0.09))}" stroke-linecap="round"/>` : '')); }
       g += `<g data-part="0">${seg[0].join('')}</g>` + (sp ? `<g data-part="1">${seg[1].join('')}</g>` : '') + '</g>';
     }
-    const yb = y0 + ah + ((exR || addR) ? 10 : 0);
+    const yb = y0 + ah + mp + ((exR || addR) ? 10 : 0);
     const exF = Math.min(fs, Math.max(17, cell * 0.8)), exX = D.ex && D.exl ? Math.max(4, Math.min(x0, w - 6 - chipW(D.exl, exF, 'n') - 12 - D.ex * cell)) : x0;
     if (D.ex) { for (let j = 0; j < D.ex; j++) g += `<g data-m="ex${j}">${dotAt(exX + (j + 0.5) * cell, yb + cell / 2, r, 'x', tiles, 'e' + j)}</g>`; }
     if (D.add) for (let k = 0; k < D.add; k++) g += `<g data-m="ad${k}">${dotAt(cx(k % C), yb + (Math.floor(k / C) + 0.5) * cell, r, 'g', tiles, 'a' + k)}</g>`;
     if (D.ex && D.exl) g += chip('exl', exX + D.ex * cell + 12, yb + cell / 2, D.exl, exF, 'n', { a: 'start' });
     // the labels: a bracket along the side they count
-    if (D.rl) { const bx = x0 - 13, a = y0 + 2, b = y0 + ah - 2; g += `<path data-m="rb" d="M${e1(bx + 6)} ${e1(a)} H${e1(bx)} V${e1(b)} H${e1(bx + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>` + chip('rl', bx - 8, (a + b) / 2, D.rl.t, fs, D.rl.k, { a: 'end' }); }
-    if (D.cl) { const by = y0 - 12, a = x0 + 2, b = x0 + aw - 2, cw = chipW(D.cl.t, fs, D.cl.k); g += `<path data-m="cb" d="M${e1(a)} ${e1(by + 6)} V${e1(by)} H${e1(b)} V${e1(by + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>` + chip('cl', clamp((a + b) / 2, cw / 2 + 4, w - cw / 2 - 4), by - 8 - fs * 0.67, D.cl.t, fs, D.cl.k); }
-    if (D.tot) D.tot.forEach((t, i) => { if (!t) return; const f = ax ? Math.min(tf, Math.max(14, cell * 0.5)) : Math.min(tf, Math.max(14, cell * 0.66)), tk = cell < 21 && t.k === 'n' ? 't' : t.k; g += ax ? chip('tot' + i, cx(i), y0 + ah + 8 + tf * 0.67, t.t, f, tk) : chip('tot' + i, x0 + aw + 14 + (tk === 't' ? 5 : 0), cy(i), t.t, f, tk, { a: 'start' }); });
+    if (D.rl) { const bx = x0 - 13 - mp, a = y0 + 2, b = y0 + ah - 2; g += `<path data-m="rb" d="M${e1(bx + 6)} ${e1(a)} H${e1(bx)} V${e1(b)} H${e1(bx + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>` + chip('rl', bx - 8, (a + b) / 2, D.rl.t, fs, D.rl.k, { a: 'end' }); }
+    if (D.cl) { const by = y0 - 12 - mp, a = x0 + 2, b = x0 + aw - 2, cw = chipW(D.cl.t, fs, D.cl.k); g += `<path data-m="cb" d="M${e1(a)} ${e1(by + 6)} V${e1(by)} H${e1(b)} V${e1(by + 6)}" fill="none" stroke="#6B6158" stroke-width="3"/>` + chip('cl', clamp((a + b) / 2, cw / 2 + 4, w - cw / 2 - 4), by - 8 - fs * 0.67, D.cl.t, fs, D.cl.k); }
+    if (D.tot) D.tot.forEach((t, i) => { if (!t) return; const f = ax ? Math.min(tf, Math.max(14, cell * 0.5)) : Math.min(tf, Math.max(14, cell * 0.66)), tk = cell < 21 && t.k === 'n' ? 't' : t.k; g += ax ? chip('tot' + i, cx(i), y0 + ah + mp + 8 + tf * 0.67, t.t, f, tk) : chip('tot' + i, x0 + aw + mp + 14 + (tk === 't' ? 5 : 0), cy(i), t.t, f, tk, { a: 'start' }); });
     if (facts.length) {
-      if (sr) facts.forEach((p, i) => { if (p) g += chip('pt' + i, x0 + aw + 16, y0 + (i ? sr * cell + gap + (R - sr) * cell / 2 : sr * cell / 2), p.t, fs, p.k, { a: 'start' }); });
+      if (sr) facts.forEach((p, i) => { if (p) g += chip('pt' + i, x0 + aw + mp + 16, y0 + (i ? sr * cell + gap + (R - sr) * cell / 2 : sr * cell / 2), p.t, fs, p.k, { a: 'start' }); });
       else { const W2 = facts.map(p => p ? chipW(p.t, fs, p.k) : 0), m = sp ? [x0 + sp * cell / 2, x0 + gap + sp * cell + (C - sp) * cell / 2] : [x0 + aw / 2];
         if (sp && W2[0] && W2[1]) { const over = m[0] + W2[0] / 2 + 14 - (m[1] - W2[1] / 2); if (over > 0) { m[0] -= over / 2; m[1] += over / 2; } }
         const lo = m[0] - W2[0] / 2, hi = m[m.length - 1] + W2[W2.length - 1] / 2, sh = lo < 4 ? 4 - lo : hi > w - 4 ? w - 4 - hi : 0;
-        facts.forEach((p, i) => { if (p) g += chip('pt' + i, m[i] + sh, y0 + ah + totB + 12 + fs * 0.67, p.t, fs, p.k); }); }
+        facts.forEach((p, i) => { if (p) g += chip('pt' + i, m[i] + sh, y0 + ah + mp + totB + 12 + fs * 0.67, p.t, fs, p.k); }); }
     }
     if (D.cap) g += chip('cap', clamp(x0 + aw / 2, chipW(D.cap.t, fs, D.cap.k) / 2 + 4, w - chipW(D.cap.t, fs, D.cap.k) / 2 - 4), yb + (exR + addR) * cell + totB + fb + 10 + fs * 0.67, D.cap.t, fs, D.cap.k);
     if (D.pile) { /* the counters to share, loose, on the tracks' right */
@@ -750,6 +752,8 @@
     // the controls always under the picture (M18, Tim's 4th example: the side column of buttons was messy and squeezed
     // the array): one row of Rows and Columns steppers, the array above it as big as the room lets it be
     ctrlAt: 'under',
+    // a tall array: the step card beside it, so the dots keep their size
+    dmBeside: ctx => { const D = ctx.s.D || {}, R = D.R || ctx.s.r, C = D.C || ctx.s.c; return (!D.look || D.look === 'dots' || D.look === 'tiles') && R >= 6 && C <= R * 1.05; },
     winId: 'p-array',
     // the problem's own kind first (AwsajArr: the sums, stories, shares, fractions of an amount ...); else the older reading of
     // a plain sum on this array
