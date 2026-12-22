@@ -4041,7 +4041,7 @@
   function seeOf(it, src) { if (src.from !== 'write' || src.example) return ''; try { const cp = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; return cp ? seePicHTML(src, cp) : ''; } catch (e) { return ''; } }
   function seePicHTML(src, cp) {
     const key = nums(ansCore(src.answer || '')), plain = h => { const d = document.createElement('div'); d.innerHTML = h; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()); };
-    const L = (cp.lines || []).concat(cp.fold || []).filter(x => x.pic && x.stage === 'see');
+    const S = (cp.lines || []).concat(cp.fold || []).filter(x => x.stage === 'see'), P = S.filter(x => x.pic), L = P.length ? P : S.filter(x => x.fall).map(x => ({ pic: x.fall }));
     if (cp.type === 'bar-chart' && /\bmean\b/i.test(src.prompt || '')) for (const x of L) { let h = ''; try { h = x.pic(); } catch (e) { } if (/<svg/.test(h) && !plain(h).some(t => /\?/.test(t))) return h; }
     for (let i = L.length - 1; i >= 0; i--) { let h = ''; try { h = L[i].pic(); } catch (e) { } if (h && /<svg/.test(h) && !plain(h).some(t => key.some(x => nums(t).some(y => near(x, y))))) return h; }
     try { return L.length ? L[0].pic() || '' : ''; } catch (e) { return ''; }   // every one has the answer's number in it (4 + 4): the first, it shows the problem only
