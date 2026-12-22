@@ -24364,7 +24364,7 @@
       const mk1 = { text: `Build the pie chart with ${n} ${PC_PL[n]} in the colors of the chart.`, pic: () => pcPieces(n, { col }) }, mk2 = { text: kz === 1 ? `Put ${v} on the ${z.name} piece${pvT}.` : `Share ${v} equally onto the ${kz} ${z.name} pieces${pvT}.`, pic: () => pcPieces(n, { col, ctr: q => isZ(z)(q) ? each : 0 }) };
       if (m) {
         const make = [mk1, mk2, { text: 'Every piece gets the same. Put the same on all the other pieces. Count all the counters.', pic: () => pcPieces(n, { col, ctr: () => each }) }];
-        const see = start.concat([{ text: 'Every part is worth the same.', pic: () => base({ hit: Array(n).fill(0).map((_, q) => ({ a0: q * 360 / n, span: 360 / n })), labs: { [i]: String(v) } }) }, { text: one ? `Multiply 1 part by ${n}.` : `Multiply ${v} × ${n}.` }, { text: `So write how many ${thing} there are ${mm[5]}.` }]);
+        const see = start.concat([{ text: 'Every part is worth the same.', pic: () => base({ hit: Array(n).fill(0).map((_, q) => ({ a0: q * 360 / n, span: 360 / n })), labs: { [i]: String(v) } }) }, { text: one ? `Multiply 1 part by ${n}.` : `Multiply ${n} × ${v}.` }, { text: `So write how many ${thing} there are ${mm[5]}.` }]);
         return ret('whole', make, see, { text: `${z.name} is ${kz} of ${n} equal parts: ${v}. Every part is worth the same.`, pic: S1 });
       }
       const j = hitOf(mm[4]); if (j < 0 || j === i) return null; const zj = secs[j];
@@ -24448,7 +24448,7 @@
         { text: 'Put the same on each of the other pieces. Count all the counters: that is the whole.', pic: () => pcPieces(k, { col: cl, ctr: () => v }) }];
       const see = [{ text: `${nm} 1 of ${k} equal parts. ${k} × ${p} = 100%, the whole.`, pic: () => pcEq(k, { fill: [0], col: c, ring: [0], lab: i => i ? '' : v }) },
         { text: `Each part is worth the same: ${v}.`, pic: () => pcEq(k, { fill: [0], col: c, lab: () => v }) },
-        { text: `Multiply ${v} × ${k}.` }, { text: `So write ${what}.` }];
+        { text: `Multiply ${k} × ${v}.` }, { text: `So write ${what}.` }];
       return ret('whole', make, see, { text: `${p} is 1 of ${k} equal parts. Each part is worth ${v}.`, pic: see[1].pic });
     }
     // another part from a part: the p% part is worth v; find the q% part (k = 100 / p equal parts)
@@ -24459,7 +24459,7 @@
         { text: `${q}% is ${r} pieces. Put ${v} on each of the ${r} pieces. Count them all.`, pic: () => pcPieces(k, { col: cl, ctr: i => i < r ? v : 0 }) }];
       const see = [{ text: `The ${p}% part is worth ${v}.`, pic: () => pcEq(k, { fill: [0], ring: [0], lab: i => i ? '' : v }) },
         { text: `${q}% is ${r} times ${p}%. Each of those ${r} parts is worth ${v}.`, pic: () => pcEq(k, { fill: ring, ring, lab: i => i < r ? v : '' }) },
-        { text: `Multiply ${v} × ${r}.` }, { text: `So write the number in the ${q}% part.` }];
+        { text: `Multiply ${r} × ${v}.` }, { text: `So write the number in the ${q}% part.` }];
       return ret('part-from-part', make, see, { text: `${q}% is ${r} times ${p}%. Each one is worth ${v}.`, pic: see[1].pic });
     }
   } });

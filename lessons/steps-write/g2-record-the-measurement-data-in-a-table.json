@@ -167,7 +167,7 @@
   "steps": [
    "Each row is one child.",
    "Look down the Length column: 24, 25, 24, 24, 23.",
-   "Count how many times each length is there.",
+   "Tick the same lengths together. How many times is one there?",
    "Find the length that is there the most times.",
    "So 24 is there 3 times. Most children write 24 inches."
   ],

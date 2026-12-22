@@ -85,7 +85,7 @@
   "goal": "We find: the difference between adults and children in April.",
   "steps": [
    "Look at the key. Blue is Adults. Orange is Children.",
-   "Find the 2 Apr bars. The scale goes up in 200s.",
+   "Find the 2 Apr bars. The scale goes up in 200s. Halfway is 200 ÷ 2 = 100 more.",
    "Look across from the top of each bar: Adults is 900 and Children is 600.",
    "The Adults bar is taller. Find the gap between the 2 bars.",
    "Subtract: 900 − 600.",
@@ -178,7 +178,7 @@
   "goal": "We find: the difference between adults and children in March.",
   "steps": [
    "Look at the key. Blue is Adults. Orange is Children.",
-   "Find the 2 Mar bars. The scale goes up in 200s.",
+   "Find the 2 Mar bars. The scale goes up in 200s. Halfway is 200 ÷ 2 = 100 more.",
    "Look across from the top of each bar: Adults is 700 and Children is 500.",
    "The Adults bar is taller. Find the gap between the 2 bars.",
    "Subtract: 700 − 500.",
@@ -254,7 +254,7 @@
    "Look across from the top of each bar: Grade 4 is 10 and Grade 5 is 6.",
    "The Grade 4 bar is taller. Find the extra part.",
    "Subtract: 10 − 6.",
-   "So 10 − 6 = 4. 4 more Grade 4 than Grade 5 students chose swimming."
+   "So 10 − 6 = 4. Grade 4 has 4 more students for swimming."
   ],
   "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
