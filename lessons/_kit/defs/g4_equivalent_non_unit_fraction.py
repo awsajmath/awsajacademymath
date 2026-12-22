@@ -83,7 +83,7 @@ L = dict(
         dict(stars=3, prompt="Circle the fractions equivalent to 6/9.", svg=cards([(12, 18), (8, 11), (2, 3), (9, 12)]),
              a="12/18 and 2/3"),
         dict(stars=3, prompt="Is 2/7 = 10/30 correct? Check both arrows.", svg=arrows((2, 7), (10, 30), ("×", 5), ("×", None)),
-             a="No. 7 × 5 = 35, not 30. 2/7 = 10/35."),
+             a="No. The bottom arrow must be × 5 too. 7 × 5 = 35, not 30. 2/7 = 10/35."),
     ],
     exit=[
         dict(wide=True, prompt="Complete the equivalent fractions.",

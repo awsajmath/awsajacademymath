@@ -159,21 +159,21 @@
   "answer": "Total = 120"
  },
  "wedo-0": {
-  "goal": "We find: how many chose apple and banana.",
+  "goal": "We find: how many chose each fruit.",
   "steps": [
    "The whole circle is 100%: all 40 children.",
    "Find 1 fourth first: 40 ÷ 4 = 10.",
    "Banana is 25%, 1 fourth: 10.",
    "Apple is 50%, 2 fourths: 2 × 10 = 20.",
-   "So 20 chose apple and 10 chose banana."
+   "Orange is 25% too: 10. So 20 chose apple, 10 chose banana and 10 chose orange."
   ],
   "why": "25% is 1 fourth of the circle, and 50% is 2 fourths.",
   "say": [
    "1 fourth of 40 is 10.",
-   "Apple 20, banana 10.",
-   "Orange is 10 too."
+   "Apple 20, banana 10, orange 10.",
+   "20 + 10 + 10 = 40."
   ],
-  "answer": "Apple 20, banana 10 (orange is also 10).",
+  "answer": "Apple 20, banana 10, orange 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {

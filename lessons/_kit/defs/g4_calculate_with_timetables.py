@@ -94,7 +94,7 @@ L = dict(
         dict(stars=2, prompt="A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.", work=fr("The lesson is {B} minutes."),
              a="25 + 20 = 45 minutes"),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="Use the metro timetable. Sara must be at the Stadium by 11:10. 1. Find the latest train she can take. 2. Find how long her journey is.", svg=METRO,
+             prompt="Use the metro timetable. Sara is at Al Wakra. Sara must be at the Stadium by 11:10. 1. Find the latest train she can take. 2. Find how long her journey is.", svg=METRO,
              a="Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes."),
         dict(stars=3, wide=True, work=True, multistep=True,
              prompt="A bus leaves every 25 minutes. The first bus is at 07:50. Write the times of the next 3 buses.",

@@ -84,16 +84,16 @@
   "steps": [
    "The arrow is between 35,000 and 40,000.",
    "Halfway is 37,500.",
-   "The arrow is before halfway, near 35,000.",
-   "So the arrow is about 35,000."
+   "The arrow is a little more than 35,000.",
+   "So the arrow is about 35,500."
   ],
-  "why": "The arrow is before halfway, 37,500, so it is a little more than 35,000.",
+  "why": "The arrow is just past 35,000, so the number is a little more than 35,000.",
   "say": [
    "It is between 35,000 and 40,000.",
-   "It is before halfway.",
-   "It is about 35,000."
+   "It is a little more than 35,000.",
+   "It is about 35,500."
   ],
-  "answer": "The arrow is about 35,000.",
+  "answer": "The arrow is about 35,500.",
   "note": "Card note: the arrow in the picture sits near 35,500, but the key says about 35,000."
  },
  "wedo-3": {
