@@ -285,7 +285,7 @@
   // number words: "sixty-one and sixty-eight" → "61 and 68"
   const N1 = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), N10 = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
   const wordNums = t => String(t || '').replace(new RegExp(`\\b(${N10.join('|')})(?:[- ](${N1.slice(0, 9).join('|')}))?\\b`, 'gi'), (m, a, b) => String((N10.indexOf(a.toLowerCase()) + 2) * 10 + (b ? N1.indexOf(b.toLowerCase()) + 1 : 0))).replace(new RegExp(`\\b(${N1.slice(1).join('|')})\\b`, 'gi'), (m, a) => String(N1.indexOf(a.toLowerCase()) + 1));
-  window.AwsajNL = { problem, sums, patterns, numsOf, near, has, rnd, pic: picOf, wordNums };
+  window.AwsajNL = { problem, sums, patterns, numsOf, near, has, rnd, pic: picOf, wordNums, raw: rawOf };
   /* ---------------- Show me (M18, Tim 11 Dec; all kinds 22 Dec): the line works through the problem on screen. think() finds
      what the line has to do (its kind, the jumps) from the problem's own words and numbers, and gives a plan only when it
      lands on the problem's answer; no plan is better than a wrong one. Kinds:
@@ -524,9 +524,9 @@
   const FAC = { mm: ['len', 1], cm: ['len', 10], m: ['len', 1000], km: ['len', 1e6], g: ['mass', 1], kg: ['mass', 1000], mL: ['cap', 1], L: ['cap', 1000], second: ['time', 1], minute: ['time', 60], hour: ['time', 3600], day: ['time', 86400], dh: ['qr', 1], QR: ['qr', 100] };
   const UR = 'mm|cm|km|kg|mL|m|g|L|seconds?|minutes?|hours?|days?|dh';
   // every word and number on the problem, the picture's too, one space between them
-  function rawOf(el) {
+  function rawOf(el, sep) {
     if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('style, script, .answer, .a, .aval, .bar, .badge, .st, small, .jbox, .sbox, .wtag, .ps-btn, .psb, .pm, .np-strip, button').forEach(x => x.remove());
-    const w = document.createTreeWalker(c, 4), o = []; while (w.nextNode()) { const t = w.currentNode.nodeValue.trim(); if (t) o.push(t); } return plainT(o.join(' ').replace(/[★]+/g, ' '));
+    const w = document.createTreeWalker(c, 4), o = []; while (w.nextNode()) { const t = w.currentNode.nodeValue.trim(); if (t) o.push(t); } return plainT(o.join(typeof sep === 'string' ? sep : ' ').replace(/[★]+/g, ' '));
   }
   function amts(t) {
     const out = [], P = x => parseFloat(String(x).replace(/,/g, '')), RE = new RegExp(`(?:\\b([A-F]) ?\\)? )?(?:QR ?(\\d[\\d,]*)(?: ?and (\\d+) dh)?(?!\\d|\\.\\d)|(?<![\\d.,/])(\\d[\\d,]*(?:\\.\\d+)?) ?(${UR})\\b(?:(?: and)? (\\d+) (${UR})\\b)?)`, 'g'); let m;
