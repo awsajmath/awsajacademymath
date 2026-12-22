@@ -60,7 +60,8 @@
   const MANY = { child: 'children', sheep: 'sheep', strawberry: 'strawberries', cherry: 'cherries', candy: 'candies', half: 'halves' };
   function nameOf(cfg) { const k = String(cfg.item || cfg.kind || 'counter').toLowerCase().replace(/^red cubes$/, 'red cube').replace(/^ten rods$|^ten$/, 'ten').replace(/^flat$|^hundreds$/, 'hundred').replace(/^thousands$/, 'thousand').replace(/^sweets?$/, 'counter'), one = ONE[k] || (/s$/.test(k) ? k.slice(0, -1) : k); return [one, MANY[one] || one + 's']; }
   const pick = at => { const m = String(at || '').trim().match(/^(yes|no|true|false)\b/i); return m ? m[1].toLowerCase() : null; };
-  function demoSM(ctx, P) {
+  function demoSM(ctx, P) { const p = demoSM0(ctx, P); return p || !window.AwsajArr || !ctx.start || def.redirect(ctx.cfg || {}, P) ? p : window.AwsajArr.more(P, { look: 'plates', G: JSON.parse(ctx.start).G }); }
+  function demoSM0(ctx, P) {
     if (!ctx.start || def.redirect(ctx.cfg || {}, P)) return null; const cfg = ctx.cfg || {}, S0 = JSON.parse(ctx.start), ARR = window.AwsajArr, W = ARR ? ARR.words(P || {}) : { t: '', at: '' }, t = W.t, E = TK.EQ, V = ARR ? ARR.vals(P || {}) : [];
     const [one, many] = nameOf(cfg), nm = n => `${n} ${n === 1 ? one : many}`, PL = PLN[S0.plate], pl = n => `${n} ${S0.mode === 'share' || S0.mode === 'fair' ? (S0.plate === 'hoop' ? (n === 1 ? 'group' : 'groups') : n === 1 ? PL[0] : PL[1]) : n === 1 ? 'group' : 'groups'}`, p1 = S0.plate === 'hoop' ? 'group' : PL[0];
     const go = (a, eq, kind) => ({ kind, eq, steps: a.map((x, i) => ({ say: x.say, run: x.run || (() => {}), anim: c => def.moves(c, i, x.mv) })) }), T = S0.T, G = S0.G, U = { ten: 10, hundred: 100, thousand: 1000 }[one] || 0;
@@ -294,6 +295,7 @@
     },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, total: s.mode === 'build' ? onPlates(s) : s.T, pile: s.mode === 'build' ? null : pileN(s), plates: counts(s), G: s.G, E: s.E, hoops: s.hoops, plate: s.plate, kind: s.kind, pairs: s.pairs, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (ctx.s.D && window.AwsajArr && window.AwsajArr.draw(ctx, 'Equal groups on plates')) return;
       const s = ctx.s, rm = ctx.room(), plan = !!(ctx.mode === 'show' && ctx.dplan && ctx.stp && ctx.stp.demo); let best = null;
       Object.defineProperty(s, '_pl', { value: plan, writable: true, configurable: true, enumerable: false });
       const setW = w => Object.defineProperty(s, '_w', { value: w, writable: true, configurable: true, enumerable: false });

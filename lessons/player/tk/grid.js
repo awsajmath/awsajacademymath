@@ -1196,7 +1196,7 @@
     function regP(n, r) { const a0 = -Math.PI / 2 + (n % 2 ? 0 : Math.PI / n); return rn(n).map(i => [r * Math.cos(a0 + i * 2 * Math.PI / n), r * Math.sin(a0 + i * 2 * Math.PI / n)]); }
     return { plan, now, figs, scene };
   })();
-  POLY.geo = (P, o) => { try { return GEO.plan(P, o); } catch (e) { if (window.__geoErr) window.__geoErr(e); return null; } };
+  POLY.figScene = GEO.scene; POLY.geo = (P, o) => { try { return GEO.plan(P, o); } catch (e) { if (window.__geoErr) window.__geoErr(e); return null; } };
 
   const def = {
     key: 'grid', aliases: ['areatiles'], title: 'Grid paper', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-grid',
@@ -1228,6 +1228,9 @@
     // own rectangle (tool audit grid_0 loaded a 6 by 4 grid and gave 24 for 15). Not for perimeter.
     // Round 2 (Fable spec 12 Dec): a perimeter question on one rectangle or square loads that rectangle from its words
     // (per: 'rect' | 'sq'), whatever size the set-up gives (grid_perimeter_0 loaded 9 by 9 for a 7 cm square).
+    // a 2-digit number times a 2-digit number needs the area model; a prime number or all the factors, the factor pairs
+    redirect(c, P) { const t = P && P.text || '', p = t.match(/\bis (\d+) (?:a )?prime/i) || t.match(/(?:list|find) all (?:the )?factors of (\d+)(?!\d| and)/i); if (p && +p[1] <= 100) return { k: 'factorpairs', n: +p[1] };
+      const A = window.AwsajArr, w = A && P ? A.words(P) : null; if (!w || /which part|only 30|missing number|circle|\bthen (?:it|he|she|they)\b/i.test(w.t) || /says .*=/i.test(w.t)) return null; const e = A.sums(w.t).concat(A.sums(w.at)).filter(q => q.op === '*' && q.a > 10 && q.b > 4 && q.a < 100 && q.b < 100 && (q.a > 12 || q.b > 12) && (q.a % 10 || q.b % 10)); return e.length && (e[0].a > 20 || e[0].b > 20 || /area model|split/i.test(w.t)) && !/perimeter|square units|shape|rectangle/i.test(w.t) ? { k: 'areamodel', a: e[0].a, b: e[0].b } : null; },
     fromProb(c, P) {
       const t = lab(P && P.text), one = /perimeter|\barea\b|squares|rows? of/i.test(t) && !/draw|shade|scale|enlarg/i.test(t) ? oneShape() : null;
       // a shape that is not a rectangle, or its area: it opens on the grid as it is drawn, shaded
@@ -1266,7 +1269,7 @@
       if (q && !no && (!shapesNow().length || one && one.s.rect && !(one.s.fl && one.s.fl.length > 1) && !/\bA \+ B|each part|split/i.test(t))) { q.steps.forEach((x, i) => { x.anim = c => this.moves(c, i); }); return q; }
       let pl = null; try { pl = POLY.plan(P); } catch (e) { pl = null; } if (pl) return pl;
       // a plain fact ("5 × 4 ="): rows of squares
-      try { const A = window.AwsajArr, m = t.trim().match(/^\W*(\d+) × (\d+) =?\s*$/); if (A && m && +m[1] <= 10 && +m[2] <= 12) { const G = A.goal(P, +m[1], +m[2], m[1] * m[2]); const r = G ? A.plan(G, { look: 'tiles' }) : null; if (r) return r; } } catch (e) { /* no plan */ } return POLY.geo(P);
+      try { const A = window.AwsajArr, m = t.trim().match(/^\W*(\d+) × (\d+) =?\s*$/); if (A && m && +m[1] <= 10 && +m[2] <= 12) { const G = A.goal(P, +m[1], +m[2], m[1] * m[2]); const r = G ? A.plan(G, { look: 'tiles' }) : null; if (r) return r; } } catch (e) { /* no plan */ } return POLY.geo(P) || (window.AwsajArr ? window.AwsajArr.more(P, { look: 'tiles' }) : null);
     },
     // the moves of the two older plans: the squares of the new rows come in, the sides are walked
     moves(ctx, i) {

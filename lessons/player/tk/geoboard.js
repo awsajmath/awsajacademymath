@@ -748,7 +748,7 @@
     if (p && p.steps.some(x => /NaN|undefined|Infinity/.test(x.say))) p = null;
     ctx._gb = p;
     // the kinds that need the problem's own picture (22 Dec, round 2: grid.js, AwsajPoly.geo): lines, symmetry, polygons, equal parts, drawing on pegs
-    if (!p) { const G = window.AwsajPoly; try { const q = G && G.plan && /perimeter|\barea\b/i.test(P && P.text || '') ? G.plan(P) : null; if (q) return q; } catch (e) { /* no plan */ } return G && G.geo ? G.geo(P, { pegs: true }) : null; }
+    if (!p) { const G = window.AwsajPoly; try { const q = G && G.plan && /perimeter|\barea\b/i.test(P && P.text || '') ? G.plan(P) : null; if (q) return q; } catch (e) { /* no plan */ } return (G && G.geo ? G.geo(P, { pegs: true }) : null) || (window.AwsajArr && !/triangle|circle/i.test(P && P.text || '') ? window.AwsajArr.more(P, { look: 'tiles' }) : null); }
     const Dz = p.steps.map(x => x.D).concat(p.final ? [p.final] : []), crop = cropOf(Dz); if (crop) Dz.forEach(D => { D.crop = crop; });
     const steps = p.steps.map((x, i) => { const j = JSON.stringify(x.D), prev = i ? p.steps[i - 1].D : { n: x.D.n, bands: x.D.bands.filter(b => !b.open) };
       return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: ctx2 => animate(ctx2, prev) }; });
