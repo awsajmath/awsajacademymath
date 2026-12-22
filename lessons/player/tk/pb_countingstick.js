@@ -97,14 +97,20 @@
     const vals = D.L.map((x, i) => valText(D, i));
     const wide = Math.max(...vals.map(digits));
     const x0 = clamp(wide * 13 + 24, 44, 110), x1 = DW - x0, sp = (x1 - x0) / D.N;
-    const fs = Math.round(clamp(Math.min(...vals.map(t => W1.fitSize(t, Math.min(sp - 6, 260), 46))), 18, 46)), frac = D.frac;
+    let fs = Math.round(clamp(Math.min(...vals.map(t => W1.fitSize(t, Math.min(sp - 6, 260), 46))), 18, 46)), show = null; const frac = D.frac;
+    // a long stick or wide numbers (18 tens, 1,000 to 2,000): fewer numbers, big enough to read. First the "?", the answers and the
+    // number the count is on, then the ends, every fifth mark, and the others where they fit
+    if (fs < 30 && !frac) {
+      fs = 34; show = new Set(); const last = D.H.length ? D.H[D.H.length - 1].b : -1, w = i => digits(vals[i]) * fs * 0.6 + 16, put = i => { if (D.L[i] && ![...show].some(k => k !== i && Math.abs(k - i) * sp < (w(i) + w(k)) / 2)) show.add(i); };
+      const all = D.L.map((x, i) => i); all.filter(i => D.L[i] === 'q' || D.L[i] === 'a').forEach(put); if (last >= 0) put(last); put(0); put(D.N); all.filter(i => i % 5 === 0).forEach(put); all.filter(i => i % 2 === 0).forEach(put); all.forEach(put);
+    }
     const hl = D.H.some(h => h.t), ah = clamp(sp * 0.42, 26, 86);
     const top = 14 + (hl ? 44 : 0) + ah * 1.05, sh0 = clamp(sp * 0.55, 64, 96);
     const rest = 30 + fs * (frac ? 1.1 : 0.62) + fs * (frac ? 1.2 : 0.8) + 22;
     // a taller room: a thicker stick (up to 140), the rest of the room shared above and below
     const sh = clamp(sh0 + (H - (top + sh0 + rest)) * 0.35, sh0, Math.max(sh0, 140));
     const ly = top + sh + 30 + fs * (frac ? 1.1 : 0.62), cont = ly + fs * (frac ? 1.2 : 0.8) + 22;
-    return { x0, x1, sp, fs, ah, sy: top, sh, ly, cont, dy: Math.max(0, (H - cont) / 2), vals };
+    return { x0, x1, sp, fs, ah, sy: top, sh, ly, cont, dy: Math.max(0, (H - cont) / 2), vals, show };
   }
   function renderDemo(D, H) {
     const G = dmLay(D, H), xs = i => G.x0 + G.sp * i; let g = '';
@@ -112,8 +118,8 @@
     g += `<rect x="${G.x0}" y="${G.sy.toFixed(1)}" width="${(G.x1 - G.x0).toFixed(1)}" height="${G.sh.toFixed(1)}" rx="6" fill="none" stroke="var(--pb-edge)" stroke-width="4" pointer-events="none"/>`;
     for (let i = 0; i <= D.N; i++) g += `<line class="cs-tick" x1="${xs(i).toFixed(1)}" x2="${xs(i).toFixed(1)}" y1="${(G.sy - 9).toFixed(1)}" y2="${(G.sy + G.sh + 10).toFixed(1)}"/>`;
     D.L.forEach((st, i) => {
-      if (!st) return;
-      const x = xs(i), t = G.vals[i], fs = G.fs, bw = Math.min(G.sp - 4, Math.max(digits(t) * fs * 0.62 + 26, fs * 1.5)), bh = fs * (D.frac ? 2.2 : 1.45);
+      if (!st || G.show && !G.show.has(i)) return;
+      const x = xs(i), t = G.vals[i], fs = G.fs, bw = Math.min(G.show ? 999 : G.sp - 4, Math.max(digits(t) * fs * 0.62 + 26, fs * 1.5)), bh = fs * (D.frac ? 2.2 : 1.45);
       let inner = '';
       if (st === 'q') inner = `<rect class="cs-qb" x="${(x - bw / 2).toFixed(1)}" y="${(G.ly - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="10"/><text class="cs-qt" x="${x.toFixed(1)}" y="${(G.ly + 1).toFixed(1)}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="middle">?</text>`;
       else if (st === 'a') inner = `<rect class="cs-ab" x="${(x - bw / 2).toFixed(1)}" y="${(G.ly - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="10"/><g class="cs-bt">${PB.textSVG(x, G.ly, t, fs, 'cs-bt')}</g>`;
@@ -394,8 +400,8 @@
         st.push({ say: dr ? `Show ${say}. Each number on the clock is 5 minutes.` : `The long hand is on ${B(hand)}. Each number on the clock is 5 minutes.`, D: D0 });
         const mid = n > 6 ? 6 : n > 2 ? Math.ceil(n / 2) : 0, D1 = cl(D0); if (mid) { J(D1, 0, mid, '', lb); st.push({ say: `Start at 12. ${to ? 'Go back' : 'Count'} in 5s, one jump for each number: ${list(5, 0, mid)}.`, D: D1 }); }
         const D2 = cl(D1); D2.L[n] = 'a'; J(D2, mid, n, '', lb);
-        st.push({ say: `${mid ? mj(n - mid) : `Start at 12. ${jn(n)}${to ? ' back' : ''}`}: ${list(5, mid, n)}. ${dr ? `The long hand is on ${A(hand)}. The short hand is ${to ? (mi > 30 ? 'after ' + ((h + 10) % 12 + 1) : 'just before ' + h) : mi < 30 ? 'just after ' + h : 'past ' + h}.` : `The time is ${dg ? A(dg) : A(say)}.`}${tail}` + E.end(`Each number on the clock is 5 minutes. ${jn(n)} of 5 is ${mi}.`, `${ofW(n, 5)} is ${B(mi)}. ${dg ? `The time is ${B(dg)}.` : `It is ${B(say)}.`}`), D: D2 });
-        return { st, G, clk: 1, eq: done => `${E.g(n)}${wd(`jump${n === 1 ? '' : 's'} of 5`)}${eqO}${E.a(mi, done)}${wd('minutes')}` };
+        st.push({ say: `${mid ? mj(n - mid) : `Start at 12. ${jn(n)}${to ? ' back' : ''}`}: ${list(5, mid, n)}. ${dr ? `The long hand is on ${A(hand)}. The short hand is ${to ? (mi > 30 ? 'after ' + ((h + 10) % 12 + 1) : 'just before ' + h) : mi < 30 ? 'just after ' + h : 'past ' + h}.` : `The time is ${dg ? A(dg) : A(say)}.`}${tail}` + E.end(`${jn(n)} of 5 is ${mi}.`, `${ofW(n, 5)} is ${B(mi)}. ${dg ? `The time is ${B(dg)}.` : `It is ${B(say)}.`}`), D: D2 });
+        return { st, G, clk: 1, eq: done => dr ? `${wd('Long hand on')}${E.a(hand, done)}` : `${E.a(mi, done)}${wd(`minutes ${to ? 'to' : 'past'} ${h}`)}` };
       }
       if (pc.clocks.length) return null;
     }
@@ -435,7 +441,7 @@
       if (s < 2 || v.length < 3 || N > 12 || N < 3 || !ok.length || new Set(v).size !== v.length || Aw.length && !(ok.every(has) && !no.some(has))) return null;
       const G = geo(s, 0, N), D0 = Object.assign(cl(G), { L: blank(N), H: [] }), h = N > 5 ? 5 : Math.ceil(N / 2), D1 = cl(D0); J(D1, 0, h); const D2 = cl(D1); J(D2, h, N); const D3 = cl(D2); ok.forEach(x => { D3.L[x / s] = 'a'; });
       const st = [{ say: `A multiple of ${s} is a number we say when we count in ${s}s.`, D: D0 }, { say: `Count in ${s}s. ${jn(h)}: ${list(s, 0, h)}.`, D: D1 }, { say: `${mj(N - h)}: ${list(s, h, N)}.${no.length ? ` ${no.length > 1 ? `We do not say ${no.join(', ')}.` : `${no[0]} is between ${Math.floor(no[0] / s) * s} and ${Math.ceil(no[0] / s) * s}. We do not say ${no[0]}.`}` : ''}`, D: D2 }, { say: `Circle ${ok.map(A).join(', ')}.` + E.end(`Each one is a number of ${NW[s] || F(s) + 's'}: ${ok.map(x => `${x / s} × ${s} = ${x}`).join(', ')}.`, `Multiples of ${s}: ${ok.map(x => B(x)).join(', ')}.`), D: D3 }];
-      return { st, G, eq: done => `${wd(`Multiples of ${s}:`)}${ok.map(x => E.a(x, done)).join(wd(','))}` }; }
+      return { st, G, eq: done => `${wd(`Multiples of ${s}:`)}${ok.map(x => E.a(x, done)).join(' ')}` }; }
     /* start at 23, keep counting */
     if ((m = /start at (\d+)\.? keep counting/i.exec(W)) && Aw.length >= 4 && Aw.length <= 12) { const f = +m[1], v = Aw.slice().sort((x, y) => x - y); if (v.every((x, i) => x === f + i)) return { kind: 'seq', d: 1, a0: f, len: v.length, blank: v.map((x, i) => i > 0) }; }
     /* facts with one step */
@@ -455,16 +461,16 @@
     const tx = f => `${F(f.a)} ${f.o} ${F(f.b)}`, sv = F(s), ns = [...new Set(fs.map(f => f.n))].sort((x, y) => x - y), N = ns[ns.length - 1], G = geo(s, 0, N), D0 = Object.assign(cl(G), { L: blank(N), H: [] });
     if (fs.length === 1) { const f = fs[0]; if (N < 1 || !f.q) return null; if (f.o === '×' && f.q === 'r') return { kind: 'times', a: f.a, b: f.b, s, n: f.n, R: f.r }; if (f.b === s || f.o === '×') return { kind: 'div', R: f.p, s, q: f.n, eq: f.o === '÷' ? 'div' : f.q === 'a' ? 'missA' : 'missB' }; return null; }
     if (ns.length > 4 || N > 12 && !(fs.length === 3 && fs[0].n + fs[1].n === N)) return null;
-    const eqL = fs.length <= 3 && !tf ? done => fs.map(f => `${f.q === 'a' ? E.a(F(f.a), done) : E.g(F(f.a))}<span class="eq-op">${f.o}</span>${f.q === 'b' ? E.a(F(f.b), done) : E.g(F(f.b))}${eqO}${f.q === 'r' ? E.a(F(f.r), done) : E.g(F(f.r))}`).join(wd('&nbsp; ')) : () => wd(`Count in ${sv}s`);
+    const eqL = fs.length <= 2 && !tf ? done => fs.map(f => `${f.q === 'a' ? E.a(F(f.a), done) : E.g(F(f.a))}<span class="eq-op">${f.o}</span>${f.q === 'b' ? E.a(F(f.b), done) : E.g(F(f.b))}${eqO}${f.q === 'r' ? E.a(F(f.r), done) : E.g(F(f.r))}`).join(wd('&nbsp; ')) : () => wd(`Count in ${sv}s`);
     // 5 sixes and 2 sixes is 7 sixes
     if (fs.length === 3 && fs.every(f => f.o === '×') && fs[0].n + fs[1].n === fs[2].n) { const [p, r, t] = fs, a = p.n, D = cl(D0); D.L[N] = 'q'; const D1 = cl(D); J(D1, 0, a, 'o'); const D2 = cl(D1); J(D2, a, N, 'g'); D2.L[N] = 'q'; const D3 = cl(D2); D3.L[N] = 'a'; D3.L[a] = 'on';
-      return { G, eq: eqL, st: [{ say: `${tx(t)} is ${ofW(N, s)}. Split ${N} into ${a} and ${r.n}.`, D }, { say: `${jn(a)} of ${sv}: ${list(s, 0, a)}. ${B(`${tx(p)} = ${F(p.r)}`)}.`, D: D1 }, { say: `${mj(r.n)} of ${sv}. ${B(`${tx(r)} = ${F(r.r)}`)}.`, D: D2 }, { say: `Put the parts together: ${F(p.r)} + ${F(r.r)} = ${A(F(t.r))}. So ${tx(t)} = ${A(F(t.r))}.` + E.end(`${ofW(a, s)} and ${ofW(r.n, s)} make ${ofW(N, s)}.`, `${F(p.r)} plus ${F(r.r)} is ${B(F(t.r))}.`), D: D3 }] }; }
+      return { G, eq: done => `${E.g(F(t.a))}<span class="eq-op">×</span>${E.g(F(t.b))}${eqO}${E.a(F(t.r), done)}`, st: [{ say: `${tx(t)} is ${ofW(N, s)}. Split ${N} into ${a} and ${r.n}.`, D }, { say: `${jn(a)} of ${sv}: ${list(s, 0, a)}. ${B(`${tx(p)} = ${F(p.r)}`)}.`, D: D1 }, { say: `${mj(r.n)} of ${sv}. ${B(`${tx(r)} = ${F(r.r)}`)}.`, D: D2 }, { say: `Put the parts together: ${F(p.r)} + ${F(r.r)} = ${A(F(t.r))}. So ${tx(t)} = ${A(F(t.r))}.` + E.end(`${ofW(a, s)} and ${ofW(r.n, s)} make ${ofW(N, s)}.`, `${F(p.r)} plus ${F(r.r)} is ${B(F(t.r))}.`), D: D3 }] }; }
     const wL = tf ? (An.match(/\b(true|false)\b/gi) || []) : null; if (tf && (wL.length !== fs.length && An || fs.some((f, i) => An && /true/i.test(wL[i]) !== (f.c === f.r)))) return null;
     const st = []; let D = cl(D0), pv = 0; if (!tf) fs.forEach(f => { if (f.o === '×' && f.q === 'r') D.L[f.n] = 'q'; else if (!D.L[f.n]) D.L[f.n] = 'on'; });
     const dv = fs.some(f => f.o === '÷' || f.q !== 'r'), res = f => tf ? (f.c === f.r ? `${tx(f)} = ${F(f.r)}: ${B('true')}` : `${tx(f)} = ${F(f.r)}, not ${F(f.c)}: ${B('false')}`) : B(`${tx(f)} = ${F(f.r)}`);
     st.push({ say: `Count in ${sv}s. One stick shows all the facts.`, D: cl(D) });
     ns.forEach((n, k) => { D = cl(D); const l = fs.filter(f => f.n === n); if (D.L[n] === 'q') D.L[n] = 'a'; J(D, pv, n, '', dv ? i => i : null); const last = k === ns.length - 1;
-      st.push({ say: `${pv ? mj(n - pv) : jn(n)}: ${list(s, pv, n)}. ${pv && dv ? `That is ${jn(n)}. ` : ''}${l.map(res).join('. ')}.` + (last ? ` ${tf ? `The answers are ${fs.map(f => A(f.c === f.r ? 'True' : 'False')).join(', ')}.` : `The answers are ${fs.filter(f => f.q).map(f => A(F(f[f.q]))).join(', ')}.`}` + E.end(dv ? `Count the jumps of ${sv}. The jumps say how many ${NW[s] || sv + 's'}.` : `Each jump is one more ${sv}.`, `${ns.slice(-2).map(x => `${ofW(x, s)} is ${B(F(x * s))}.`).join(' ')}`) : ''), D: cl(D) }); pv = n; });
+      st.push({ say: `${pv ? mj(n - pv) : jn(n)}: ${list(s, pv, n)}. ${pv && dv ? `That is ${jn(n)}. ` : ''}${l.map(res).join('. ')}.` + (last ? ` ${tf ? `The answers are ${fs.map(f => A(f.c === f.r ? 'True' : 'False')).join(', ')}.` : `The answers are ${fs.filter(f => f.q).map(f => A(F(f[f.q]))).join(', ')}.`}` + E.end(dv ? `The jumps say how many ${NW[s] || sv + 's'}.` : `Each jump is one more ${sv}.`, `${ns.slice(-1).map(x => `${ofW(x, s)} is ${B(F(x * s))}.`).join(' ')}`) : ''), D: cl(D) }); pv = n; });
     return { st, G, eq: eqL };
   }
 
@@ -535,10 +541,10 @@
       st = countPlan(G, { k0, dir, targets: tg, given: giv, startB: dir < 0,
         intro: dir > 0 ? `Count in ${sv}s${zero ? ' from 0' : ''}. Each jump is ${sv} more.` : `Count back in ${sv}s from ${F(hi)}. Each jump is ${sv} less.`,
         lead: `The missing number${bl.length > 1 ? 's are' : ' is'} ${bl.map(A).join(', ')}.`, why: `Each number is ${sv} ${dir > 0 ? 'more' : 'less'} than the one before.`,
-        echo: `${vals.map(v => F(v)).map((x, i) => blank[i] ? `<b>${x}</b>` : x).join(', ')}.`, listEnd: false });
+        echo: `${vals.map(v => F(v)).map((x, i) => blank[i] ? `<b>${x}</b>` : x).slice(...(vals.length > 6 ? [Math.min(Math.max(0, blank.indexOf(true) - 1), vals.length - 4), Math.min(Math.max(0, blank.indexOf(true) - 1), vals.length - 4) + 4] : [0])).join(', ')}.`, listEnd: false });
       if (st && blank[0] && idx(vals[0]) === k0 && !zero) {       // the first number is a gap: count from the first number we know, then go one step the other way
         const f0 = blank.indexOf(false), k1 = idx(vals[f0]), t2 = tg.filter(i => (i - k1) * dir > 0), st2 = t2.length && f0 === 1 ? countPlan(G, { k0: k1, dir, targets: t2, given: giv, startB: true, listEnd: false, why: `Each number is ${sv} ${dir > 0 ? 'more' : 'less'} than the one before.`,
-          intro: `Start at ${F(vals[1])}, a number we know. Count ${dir > 0 ? 'on' : 'back'} in ${sv}s.`, lead: `Before ${F(vals[1])} comes ${F(vals[0])}. The missing numbers are ${bl.map(A).join(', ')}.`, echo: `${vals.map((v, i) => blank[i] ? `<b>${F(v)}</b>` : F(v)).join(', ')}.` }) : null;
+          intro: `Start at ${F(vals[1])}, a number we know. Count ${dir > 0 ? 'on' : 'back'} in ${sv}s.`, lead: `${F(vals[0])} comes before ${F(vals[1])}. The missing numbers are ${bl.map(A).join(', ')}.`, echo: `${vals.slice(0, 4).map((v, i) => blank[i] ? `<b>${F(v)}</b>` : F(v)).join(', ')}.` }) : null;
         if (!st2) return null; st2.forEach((x, i) => { x.D.L[k0] = i === st2.length - 1 ? 'a' : 'q'; }); st = st2;
       }
       setT(G, st, dir, k0);
