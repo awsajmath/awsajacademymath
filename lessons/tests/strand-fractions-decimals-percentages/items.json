@@ -60,7 +60,7 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "How many buttons does each teddy get?",
+       "prompt": "Share the buttons equally. How many does each teddy get?",
        "form_prompt": "Share 12 buttons equally between 2 teddies. How many buttons does each teddy get?",
        "help": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
        "kind": "number",
@@ -69,13 +69,13 @@
        "accept": [
         "6",
         "six",
-        "6 buttons",
-        "6buttons"
+        "6 buttons"
        ],
        "read_aloud": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
        "picture": "A pile of 12 buttons (rows of 5) above 2 teddies, each teddy with an empty plate; answer box: each teddy gets",
        "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-A2.png",
-       "source_lesson": "pk-sharing"
+       "source_lesson": "pk-sharing",
+       "scoring": "auto"
       },
       {
        "id": "FDP-PK-A3",
@@ -613,7 +613,7 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "How many cookies does each teddy get?",
+       "prompt": "Share the cookies equally. How many does each teddy get?",
        "form_prompt": "Share 12 cookies equally between 3 teddies. How many cookies does each teddy get?",
        "help": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
        "kind": "number",
@@ -622,13 +622,13 @@
        "accept": [
         "4",
         "four",
-        "4 cookies",
-        "4cookies"
+        "4 cookies"
        ],
        "read_aloud": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
        "picture": "A pile of 12 cookies (rows of 5) above 3 teddies, each teddy with an empty plate; answer box: each teddy gets",
        "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-B2.png",
-       "source_lesson": "pk-sharing"
+       "source_lesson": "pk-sharing",
+       "scoring": "auto"
       },
       {
        "id": "FDP-PK-B3",

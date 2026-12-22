@@ -2,10 +2,10 @@
  "slug": "pk-match-pictures-and-objects",
  "scripts": {
   "e41fa9bcfe": "I look / at the *color*. | The [right] duck / is yellow.",
-  "2031dae57f": "The last number / is *how many*. | 1, 2. / [2] fingers.",
+  "2031dae57f": "The last number / is *how many*. | 1, [2]. / [2] fingers.",
   "5fabd46f9a": "*Small* takes up / less space. | The ball / on the [right] / is small.",
-  "3223c0e7c8": "Same color, / same shape. / They *match*. | The ball [matches] / the ball.",
-  "709d8350ae": "Same color, / same shape. / They *match*. | The spoon [matches] / the spoon.",
+  "3223c0e7c8": "Same color, / same shape. / They [match]. | The ball [matches] / the ball.",
+  "709d8350ae": "Same color, / same shape. / They [match]. | The spoon [matches] / the spoon.",
   "41c42dd890": "I *name* it first. | I can see / a [pear].",
   "458333d85c": "An object / can *match* / its picture. | The [pear] matches / the picture.",
   "7fcbe2b1e3": "The picture / shows the *same* thing. | The pear [matches] / the picture.",

@@ -113,9 +113,11 @@
         "385",
         "395"
        ],
-       "answer": "389, 391, 385",
+       "answer": "389; 391; 385",
        "accept": [
-        "389, 391, 385"
+        "389",
+        "391",
+        "385"
        ],
        "paper_answer": "389, 391, 385",
        "answer_full": "389, 391, 385",
@@ -151,7 +153,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-standard-w01-2",
@@ -276,10 +279,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 509 + 416 = 925",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -322,10 +328,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 476 + 259 = 735",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -383,9 +392,11 @@
         "475",
         "485"
        ],
-       "answer": "479, 481, 475",
+       "answer": "479; 481; 475",
        "accept": [
-        "479, 481, 475"
+        "479",
+        "481",
+        "475"
        ],
        "paper_answer": "479, 481, 475",
        "answer_full": "479, 481, 475",
@@ -421,7 +432,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-standard-w02-4",
@@ -1029,10 +1041,13 @@
         "3.NBT.A.2"
        ],
        "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? 509 + 416 = 925",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
        "answer": "True",
        "accept": [
         "True",
@@ -1195,13 +1210,14 @@
         "3.OA.A.1"
        ],
        "prompt": "Match the words to the pictures.",
-       "form_prompt": "Match the words to the pictures. Which one? Type left, middle or right.",
+       "form_prompt": "Match the words to the pictures. Type top, middle or bottom for each one. 3 equal groups of 4: (a) ___ 3 equal groups of 3: (b) ___ 4 equal groups of 3: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "middle",
+       "answer": "middle; bottom; top",
        "accept": [
-        "middle"
+        "middle; bottom; top",
+        "middle, bottom, top"
        ],
        "paper_answer": "3 groups of 4: middle",
        "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
@@ -2113,10 +2129,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 7; 2; 8 · 28; 4; 7",
+       "answer": "4; 7; 28; 28; 4; 7",
        "accept": [
-        "4; 7; 2; 8 · 28; 4; 7",
-        "4, 7, 2, 8 · 28, 4, 7"
+        "4; 7; 28; 28; 4; 7",
+        "7; 4; 28; 28; 4; 7",
+        "4; 7; 28; 28; 7; 4",
+        "7; 4; 28; 28; 7; 4",
+        "4, 7, 28, 28, 4, 7",
+        "7, 4, 28, 28, 4, 7",
+        "4, 7, 28, 28, 7, 4",
+        "7, 4, 28, 28, 7, 4"
        ],
        "paper_answer": "4 × 7 = 28",
        "answer_full": "4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)",
@@ -2125,7 +2147,7 @@
        "read_aloud": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2504,10 +2526,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 1; 8, 18; 3; 6",
+       "answer": "6; 3; 18; 18; 3; 6",
        "accept": [
-        "6; 3; 1; 8, 18; 3; 6",
-        "6, 3, 1, 8, 18, 3, 6"
+        "6; 3; 18; 18; 3; 6",
+        "3; 6; 18; 18; 3; 6",
+        "6; 3; 18; 18; 6; 3",
+        "3; 6; 18; 18; 6; 3",
+        "6, 3, 18, 18, 3, 6",
+        "3, 6, 18, 18, 3, 6",
+        "6, 3, 18, 18, 6, 3",
+        "3, 6, 18, 18, 6, 3"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -3312,7 +3340,7 @@
         "3.OA.B.5"
        ],
        "prompt": "Work out.",
-       "form_prompt": "Work out.",
+       "form_prompt": "Work out. 2 × 3 × 6 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -3361,7 +3389,7 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle all the multiples of 3.",
-       "form_prompt": "Circle all the multiples of 3.",
+       "form_prompt": "Choose all the multiples of 3.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -3371,9 +3399,11 @@
         "20",
         "18"
        ],
-       "answer": "9, 15 and 18",
+       "answer": "9; 15; 18",
        "accept": [
-        "9, 15 and 18"
+        "9",
+        "15",
+        "18"
        ],
        "paper_answer": "9, 15 and 18",
        "answer_full": "9, 15 and 18",
@@ -3401,7 +3431,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-standard-w10-5",
@@ -3536,7 +3567,9 @@
        "answer": "3; 1; 3",
        "accept": [
         "3; 1; 3",
-        "3, 1, 3"
+        "1; 3; 3",
+        "3, 1, 3",
+        "1, 3, 3"
        ],
        "paper_answer": "3 × 1 = 3",
        "answer_full": "3 × 1 = 3",
@@ -3583,11 +3616,11 @@
        "prompt": "3 cookies. Put 1 cookie on each plate. How many plates?",
        "form_prompt": "3 cookies. Put 1 cookie on each plate. How many plates? 3 ÷ 1 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3)",
+       "answer": "3",
        "accept": [
-        "3)"
+        "3"
        ],
        "paper_answer": "3 plates",
        "answer_full": "3 plates (3 ÷ 1 = 3)",
@@ -3635,18 +3668,25 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 4 = ?",
+       "answer": "3; 4; 12; 12",
        "accept": [
-        "3 × 4 = ?"
+        "3; 4; 12; 12",
+        "4; 3; 12; 12",
+        "3; 4; ?; 12",
+        "4; 3; ?; 12",
+        "3, 4, 12, 12",
+        "4, 3, 12, 12",
+        "3, 4, ?, 12",
+        "4, 3, ?, 12"
        ],
-       "paper_answer": "3 × 4 = ?",
-       "answer_full": "3 × 4 = ? · ? = 12 chairs",
+       "paper_answer": "Bar: 3 equal parts, 4 in each part. 3 × 4 = 12. There are 12 chairs.",
+       "answer_full": "Bar: 3 equal parts, 4 in each part. 3 × 4 = 12. There are 12 chairs.",
        "points": 1,
        "help": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
        "read_aloud": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
        "model_boxes": false,
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -3878,7 +3918,9 @@
        "answer": "3; 4",
        "accept": [
         "3; 4",
-        "3, 4"
+        "4; 3",
+        "3, 4",
+        "4, 3"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12 (or 4 × 3)",
@@ -3924,10 +3966,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 4; 24; 48",
+       "answer": "24; 24; 48",
        "accept": [
-        "2; 4; 24; 48",
-        "2, 4, 24, 48"
+        "24; 24; 48",
+        "24, 24, 48"
        ],
        "paper_answer": "48",
        "answer_full": "8 × 3 = 24; 24 × 2 = 48, so 8 × 6 = 48",
@@ -4020,12 +4062,15 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "40 + 32 = 72",
+       "answer": "40; 32; 40; 32; 72",
        "accept": [
-        "40 + 32 = 72"
+        "40; 32; 40; 32; 72",
+        "40; 32; 32; 40; 72",
+        "40, 32, 40, 32, 72",
+        "40, 32, 32, 40, 72"
        ],
-       "paper_answer": "40 + 32 = 72",
-       "answer_full": "40 + 32 = 72",
+       "paper_answer": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
+       "answer_full": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
        "points": 1,
        "help": "Work out 18 × 4. Partition 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "read_aloud": "Work out 18 × 4. Partition 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
@@ -4068,7 +4113,7 @@
         "3.OA.B.5"
        ],
        "prompt": "Work out.",
-       "form_prompt": "Work out.",
+       "form_prompt": "Work out. 3 × 6 × 10 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -4509,19 +4554,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Circle even or odd.",
+       "form_prompt": "Even or odd? 3 × 7 is (a) ___ 4 × 7 is (b) ___ 2 × 9 is (c) ___ Type even or odd. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd",
-        "even",
-        "odd",
-        "even",
-        "odd"
-       ],
-       "answer": "odd, even, even",
+       "kind": "text",
+       "choices": [],
+       "answer": "odd; even; even",
        "accept": [
+        "odd; even; even",
         "odd, even, even"
        ],
        "paper_answer": "odd, even, even",
@@ -4550,7 +4589,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-standard-w14-3",
@@ -4740,13 +4780,26 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
-       "form_prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output. In: 10, 9, 8, 7. Out: 8, 7, 6, ___. (a) ___ is the rule. (b) ___ is the missing output. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "subtract 2",
+       "answer": "subtract 2; 5",
        "accept": [
-        "subtract 2"
+        "subtract 2; 5",
+        "−2; 5",
+        "- 2; 5",
+        "-2; 5",
+        "− 2; 5",
+        "minus 2; 5",
+        "take away 2; 5",
+        "subtract 2, 5",
+        "−2, 5",
+        "- 2, 5",
+        "-2, 5",
+        "− 2, 5",
+        "minus 2, 5",
+        "take away 2, 5"
        ],
        "paper_answer": "subtract 2",
        "answer_full": "subtract 2. 5",
@@ -5337,13 +5390,14 @@
         "3.NF.A.1"
        ],
        "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6; 1/6",
        "accept": [
-        "6 equal"
+        "6; 1/6",
+        "6, 1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -5749,11 +5803,11 @@
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -5892,13 +5946,16 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10 = 3/15",
+       "answer": "2; 3",
        "accept": [
-        "1/5 = 2/10 = 3/15"
+        "2; 3",
+        "2/10; 3/15",
+        "2, 3",
+        "2/10, 3/15"
        ],
        "paper_answer": "1/5 = 2/10 = 3/15",
        "answer_full": "1/5 = 2/10 = 3/15",
@@ -5944,13 +6001,13 @@
         "3.NF.A.1"
        ],
        "prompt": "Draw a circle. Split it into 4 equal parts (fourths).",
-       "form_prompt": "Draw a circle. Split it into 4 equal parts (fourths). How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a circle. Split it into 4 equal parts (fourths). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "A circle cut by 2 lines through the middle",
        "answer_full": "A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
@@ -6126,13 +6183,19 @@
         "3.MD.C.5"
        ],
        "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle all the shapes with an area of 6 square units.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": "a; c",
        "accept": [
-        "1"
+        "a",
+        "c"
        ],
        "paper_answer": "a and c",
        "answer_full": "a and c (b is 5, d is 7)",
@@ -6163,7 +6226,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-standard-w20-2",
@@ -6272,9 +6336,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10 and 12",
+       "answer": "10; 12; <",
        "accept": [
-        "10 and 12"
+        "10; 12; <",
+        "10, 12, <"
        ],
        "paper_answer": "10 and 12",
        "answer_full": "10 and 12. A < B.",
@@ -6283,7 +6348,7 @@
        "read_aloud": "Find each area. Then write <, > or =.",
        "model_boxes": false,
        "answer_line": "A = ___ B = ___ A ___ B",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -6372,13 +6437,16 @@
         "3.NF.A.1"
        ],
        "prompt": "Complete the sentences.",
-       "form_prompt": "Complete the sentences. denominator: (a) ___ shaded: 1/ Type the answers in order, with a ; between them.",
+       "form_prompt": "Complete the sentences. denominator: (a) ___ shaded: 1/(b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1 sixth",
+       "answer": "6; 6",
        "accept": [
-        "1 sixth"
+        "6; 6",
+        "6; 1/6",
+        "6, 6",
+        "6, 1/6"
        ],
        "paper_answer": "1 sixth",
        "answer_full": "Denominator 6. 1 sixth",
@@ -6506,14 +6574,16 @@
         "3.MD.C.7.A"
        ],
        "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the area. The rectangle is 7 cm long and 2 cm wide. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "2; 7; 14",
        "accept": [
         "2; 7; 14",
-        "2, 7, 14"
+        "7; 2; 14",
+        "2, 7, 14",
+        "7, 2, 14"
        ],
        "paper_answer": "2 × 7 = 14 square cm",
        "answer_full": "2 × 7 = 14 square cm",
@@ -6872,7 +6942,17 @@
        "answer": "6; 2; 6; 2; 16",
        "accept": [
         "6; 2; 6; 2; 16",
-        "6, 2, 6, 2, 16"
+        "2; 2; 6; 6; 16",
+        "2; 6; 2; 6; 16",
+        "2; 6; 6; 2; 16",
+        "6; 2; 2; 6; 16",
+        "6; 6; 2; 2; 16",
+        "6, 2, 6, 2, 16",
+        "2, 2, 6, 6, 16",
+        "2, 6, 2, 6, 16",
+        "2, 6, 6, 2, 16",
+        "6, 2, 2, 6, 16",
+        "6, 6, 2, 2, 16"
        ],
        "paper_answer": "6 + 2 + 6 + 2 = 16 cm",
        "answer_full": "6 + 2 + 6 + 2 = 16 cm",
@@ -7110,14 +7190,18 @@
         "3.MD.C.5"
        ],
        "prompt": "Look at shapes A and B. Circle True or False for each one.",
-       "form_prompt": "Look at shapes A and B. Circle True or False for each one.",
+       "form_prompt": "Look at shapes A and B. True or False? A has an area of 8 square units. (a) ___ B has an area of 6 square units. (b) ___ A has a greater area than B. (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "True; False; True",
        "accept": [
-        "True",
-        "true"
+        "True; False; True",
+        "true; false; true",
+        "T; F; T",
+        "True, False, True",
+        "true, false, true",
+        "T, F, T"
        ],
        "paper_answer": "True",
        "answer_full": "True. False (B is 5). True.",
@@ -7825,13 +7909,19 @@
         "3.MD.C.5"
        ],
        "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form_prompt": "Circle all the shapes with an area of 6 square units.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": "a; c",
        "accept": [
-        "1"
+        "a",
+        "c"
        ],
        "paper_answer": "a and c",
        "answer_full": "a and c (b is 5, d is 7)",
@@ -7862,7 +7952,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -8150,12 +8241,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "730",
+       "answer": "750",
        "accept": [
-        "730"
+        "750"
        ],
-       "paper_answer": "730 g",
-       "answer_full": "730 g",
+       "paper_answer": "750 g",
+       "answer_full": "750 g",
        "points": 1,
        "help": "Read the mass. How many g?",
        "read_aloud": "Read the mass. How many g?",
@@ -9384,9 +9475,10 @@
         "red",
         "blue"
        ],
-       "answer": "red and white",
+       "answer": "white; red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
        "paper_answer": "red and white",
        "answer_full": "red and white",
@@ -9417,7 +9509,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g3-standard-w29-3",
@@ -9758,17 +9851,16 @@
         "3.G.A.2"
        ],
        "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
-       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
+       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part? (a) ___ (type equal or not equal) (b) ___ (type a fraction with a /) Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "not equal",
-        "equal"
-       ],
-       "answer": "Equal: 4 squares each",
+       "kind": "text",
+       "choices": [],
+       "answer": "equal; 1/3",
        "accept": [
-        "Equal: 4 squares each",
-        "equal: 4 squares each"
+        "equal; 1/3",
+        "yes; 1/3",
+        "equal, 1/3",
+        "yes, 1/3"
        ],
        "paper_answer": "Equal: 4 squares each",
        "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",

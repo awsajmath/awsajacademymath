@@ -1,8 +1,8 @@
 {
  "slug": "pk-combine-shapes-with-4-sides",
  "scripts": {
-  "901f2202c5": "The last number / is *how many*. | 1, 2, 3, 4, 5. / [5] dots.",
-  "c8201b03f4": "The last number / is *how many*. | 1, 2, 3, 4. / [4] ducks.",
+  "901f2202c5": "The last number / is *how many*. | 1, 2, 3, 4, [5]. / [5] dots.",
+  "c8201b03f4": "The last number / is *how many*. | 1, 2, 3, [4]. / [4] ducks.",
   "2fc4969cb7": "*Under* means / below. | The ball is under / in picture [2].",
   "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
   "d5b501350f": "A *square* has / 4 sides, all the same. | I circle / the [square].",

@@ -17,14 +17,14 @@
   "2258747e76": "*Color and shape* / both match the box. | [3] blue circles, [3] blue triangles, / [2] red circles.",
   "17767fdb81": "I check *one rule* / at a time. | Not color, not shape. / 2 holes and 4 holes. / The rule is [holes].",
   "f9fa6affc9": "I check *each rule*, / one at a time. | Big here, small here. / The rule is [size].",
-  "048b778d4f": "Each hoop has *1 kind*. | Dogs and cats. / The rule is [kind].",
+  "048b778d4f": "Each hoop has 1 [kind]. | Dogs and cats. / The rule is [kind].",
   "be157e1d60": "I check *each rule*, / one at a time. | Stars here, circles here. / The rule is [shape].",
-  "0ded00647d": "All are cars. / I look at the *color*. | Red here, blue here. / The rule is [color].",
+  "0ded00647d": "All are cars. / I look at the [color]. | Red here, blue here. / The rule is [color].",
   "713d7fc8ef": "*One ring*, one group. | A ring round the [3] apples. / A ring round the [4] pears.",
   "c2b3863bcf": "Every ball / in the red hoop / must be *red*. | The [blue ball] is / in the wrong hoop.",
   "0bc5922c05": "I sort by *shape*. | [2] triangles, [3] circles.",
   "1612af3700": "The same shapes / can be sorted / *more than one way*. | Red and blue. / The rule is [color].",
-  "60ce4ca758": "I check the rule / in *every* hoop. | All red, all blue. / I circle [True].",
+  "60ce4ca758": "I check the rule / in *every* hoop. | [All] red, [all] blue. / I circle [True].",
   "dba1d32157": "After we sort, / we *count* each group. | Green [4], orange [3].",
   "0cd7205e2e": "The same things sort / *more than 1 way*. | Big and small. / The rule is [size]."
  }

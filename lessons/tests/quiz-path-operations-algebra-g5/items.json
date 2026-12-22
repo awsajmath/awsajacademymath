@@ -108,15 +108,15 @@
         "5.OA.A.1"
        ],
        "prompt": "Work from the inside out.",
-       "form_prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out. 2 × [12 − (4 + 5)] Value of ( ): (a) ___ Value of [ ]: (b) ___ Answer: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 9; [ ] = 3; Answer 6",
+       "answer": "9; 3; 6",
        "accept": [
-        "( ) = 9; [ ] = 3; Answer 6",
-        "( ) = 9, [ ] = 3, Answer 6",
-        "( ) = 9; [ ] = 3; answer 6"
+        "9; 3; 6",
+        "9, 3, 6",
+        "( ) = 9; [ ] = 3; Answer 6"
        ],
        "paper_answer": "( ) = 9; [ ] = 3; Answer 6",
        "answer_full": "( ) = 9; [ ] = 3; Answer 6",
@@ -158,15 +158,15 @@
         "5.OA.A.1"
        ],
        "prompt": "Work from the inside out.",
-       "form_prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out. [(9 − 3) × 5] ÷ 3 Value of ( ): (a) ___ Value of [ ]: (b) ___ Answer: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 6; [ ] = 30; Answer 10",
+       "answer": "6; 30; 10",
        "accept": [
-        "( ) = 6; [ ] = 30; Answer 10",
-        "( ) = 6, [ ] = 30, Answer 10",
-        "( ) = 6; [ ] = 30; answer 10"
+        "6; 30; 10",
+        "6, 30, 10",
+        "( ) = 6; [ ] = 30; Answer 10"
        ],
        "paper_answer": "( ) = 6; [ ] = 30; Answer 10",
        "answer_full": "( ) = 6; [ ] = 30; Answer 10",
@@ -208,12 +208,13 @@
         "5.OA.A.1"
        ],
        "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13",
+       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -256,12 +257,13 @@
         "5.OA.A.1"
        ],
        "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -639,14 +641,13 @@
         "5.OA.B.3"
        ],
        "prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
-       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x.",
+       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x. Type the number for the last blank.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+       "answer": "5",
        "accept": [
-        "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
-        "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20)"
+        "5"
        ],
        "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
        "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",

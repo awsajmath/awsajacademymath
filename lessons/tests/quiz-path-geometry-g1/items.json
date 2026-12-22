@@ -299,15 +299,21 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Order by number of sides. Fewest first.",
-       "form_prompt": "Order by number of sides. Fewest first. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order by number of sides. Fewest first. Write the letters.",
+       "form_prompt": "Order by number of sides. Fewest first. Write the letters. fewest: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 3; 4; 5; 8",
+       "answer": "E; D; B; A; C",
        "accept": [
-        "0; 3; 4; 5; 8",
-        "0, 3, 4, 5, 8"
+        "E; D; B; A; C",
+        "e; d; b; a; c",
+        "E, D, B, A, C",
+        "e, d, b, a, c",
+        "E D B A C",
+        "e d b a c",
+        "EDBAC",
+        "edbac"
        ],
        "paper_answer": "E",
        "answer_full": "E (0), D (3), B (4), A (5), C (8)",
@@ -1045,13 +1051,17 @@
         "K.G.A.1"
        ],
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after. Which way does it point after the turn? Type left, right, up or down.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the arrow points right",
+       "answer": "right",
        "accept": [
-        "the arrow points right"
+        "right",
+        "to the right",
+        "the right",
+        "it points right",
+        "it points to the right"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",

@@ -1,10 +1,10 @@
 {
  "slug": "pk-compare-mass",
  "scripts": {
-  "e47893efee": "One number / for *each* dot. | 1, 2. / [2] dots.",
+  "e47893efee": "One number / for *each* dot. | 1, [2]. / [2] dots.",
   "a32be6db33": "*Same* means it looks / just like it. | It is [the duck].",
   "5920e3fd68": "*Big* takes up / more space. | This ball / is [big].",
-  "d089051389": "*Fewer* means / not as many. | 4 and 2. / [2] fish is fewer.",
+  "d089051389": "*Fewer* means / not as many. | [4] and [2]. / [2] fish is fewer.",
   "401f5ca1b8": "*Bigger* takes up / more space. | The teddy / on the [right] / is bigger.",
   "87c9dc4fb9": "*Heavy* is hard / to lift. | The suitcase is [heavy]. / The feather is [light].",
   "0eddadaf44": "The *heavier* side / goes down. | The heavier side / goes [down].",

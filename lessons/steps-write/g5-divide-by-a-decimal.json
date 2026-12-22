@@ -442,7 +442,7 @@
      }
     ],
     [
-     "So circle the number that covers more squares.",
+     "So circle the greater number.",
      {
       "k": "cards",
       "items": [
@@ -1668,7 +1668,7 @@
      }
     ],
     [
-     "So write the money left. Then count the jumps and write how many stickers.",
+     "So write the money left. Then divide it by 0.35. Write how many stickers.",
      {
       "k": "eq",
       "rows": [

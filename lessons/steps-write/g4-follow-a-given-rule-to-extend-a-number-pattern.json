@@ -651,7 +651,7 @@
      }
     ],
     [
-     "So circle True when every jump follows the rule. One wrong jump makes it False.",
+     "So circle True when every number follows the rule. One wrong number makes it False.",
      {
       "k": "tab",
       "head": [

@@ -1,11 +1,11 @@
 {
  "slug": "pk-order-and-sequence-time",
  "scripts": {
-  "c8b3ed91da": "Touch each dot / *once*. | 1, 2, 3, 4. / [4] dots.",
+  "c8b3ed91da": "Touch each dot / *once*. | 1, 2, 3, [4]. / [4] dots.",
   "be8742f989": "A *triangle* has / 3 sides, 3 corners. | I circle / the [triangle].",
   "8dbf6825df": "*Taller* / goes higher. | The [orange] tower / is taller.",
-  "734c4a6d6a": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6. / [6] ducks.",
-  "d52f342184": "The flower grows / from the seed. / The seed is *first*. | I circle / the [seed].",
+  "734c4a6d6a": "The last number / is *how many*. | 1, 2, 3, 4, 5, [6]. / [6] ducks.",
+  "d52f342184": "The flower grows / from the [seed]. / The [seed] is *first*. | I circle / the [seed].",
   "3330e17751": "All the sand / at the bottom / means *finished*. | I circle / the [left] timer.",
   "afff23ee05": "Things happen / in *order*. | First the [bread]. / Then the [cheese]. / Finally the [sandwich].",
   "a50a2b5706": "Steps go / in *order*. | First the [bread]. / Then the [cheese]. / Finally the [sandwich].",

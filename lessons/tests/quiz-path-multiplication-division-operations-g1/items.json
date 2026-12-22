@@ -188,13 +188,16 @@
         "1.OA.C.6"
        ],
        "prompt": "Max says half of 12 is 10. Is Max correct? Circle Yes or No.",
-       "form_prompt": "Max says half of 12 is 10. Is Max correct? Circle Yes or No. Yes No 12 ÷ 2 = ___",
+       "form_prompt": "Max says half of 12 is 10. Is Max correct? Type Yes or No: (a) ___ 12 ÷ 2 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "No; 6",
        "accept": [
-        "6"
+        "No; 6",
+        "no; 6",
+        "No, 6",
+        "no, 6"
        ],
        "paper_answer": "No",
        "answer_full": "No. Max took away 2. Half of 12 = 6",

@@ -573,7 +573,7 @@
      }
     ],
     [
-     "So circle every pair that lands on 1.",
+     "So circle every pair that makes 1.",
      {
       "k": "cards",
       "items": [

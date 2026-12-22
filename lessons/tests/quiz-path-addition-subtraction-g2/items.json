@@ -195,13 +195,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "463 · 463; 423",
+       "answer": "463; 423",
        "accept": [
-        "463 · 463; 423",
-        "463 · 463, 423"
+        "463; 423",
+        "463, 423"
        ],
-       "paper_answer": "423",
-       "answer_full": "463 · 463 − 40 = 423",
+       "paper_answer": "463 − 40 = 423",
+       "answer_full": "463 − 40 = 423",
        "points": 1,
        "help": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
        "read_aloud": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
@@ -288,7 +288,7 @@
         "2.NBT.B.8"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -341,7 +341,7 @@
         "2.NBT.B.8"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 972. One part is 772. What is the other part? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -562,11 +562,11 @@
        "prompt": "Use 2 jumps: 452 − 6.",
        "form_prompt": "Use 2 jumps: 452 − 6. 452 − 6 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−2 to 450, −4 to 446",
+       "answer": "446",
        "accept": [
-        "−2 to 450, −4 to 446"
+        "446"
        ],
        "paper_answer": "−2 to 450, −4 to 446",
        "answer_full": "−2 to 450, −4 to 446. 446.",
@@ -707,7 +707,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 680 + 209 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -814,7 +814,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 744 − 221 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -866,7 +866,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 985 − 805 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -967,7 +967,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 379 + 115 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1369,17 +1369,23 @@
         "2.NBT.B.7"
        ],
        "prompt": "Mo scores 65 points, then 22 points. Find Mo's total.",
-       "form_prompt": "Mo scores 65 points, then 22 points. Find Mo's total. I need to add / subtract 65 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Mo scores 65 points, then 22 points. Find Mo's total. Do you add or subtract? Type + or − for (a). 65 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Add: 87",
+       "answer": "+; 87",
        "accept": [
-        "Add: 87",
-        "add: 87"
+        "+; 87",
+        "add; 87",
+        "Add; 87",
+        "plus; 87",
+        "+, 87",
+        "add, 87",
+        "Add, 87",
+        "plus, 87"
        ],
-       "paper_answer": "Add: 87",
-       "answer_full": "Add: 87",
+       "paper_answer": "Add. 65 + 22 = 87",
+       "answer_full": "Add. 65 + 22 = 87",
        "points": 1,
        "help": "Mo scores 65 points, then 22 points. Find Mo's total. What numbers are missing in the number sentence?",
        "read_aloud": "Mo scores 65 points, then 22 points. Find Mo's total. What numbers are missing in the number sentence?",
@@ -1423,17 +1429,27 @@
         "2.NBT.B.7"
        ],
        "prompt": "There are 90 cookies. 15 are eaten. Find how many are left.",
-       "form_prompt": "There are 90 cookies. 15 are eaten. Find how many are left. I need to add / subtract 90 (a) ___ 15 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 90 cookies. 15 are eaten. Find how many are left. Do you add or subtract? Type + or − for (a). 90 (a) ___ 15 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Subtract: 75",
+       "answer": "−; 75",
        "accept": [
-        "Subtract: 75",
-        "subtract: 75"
+        "−; 75",
+        "-; 75",
+        "–; 75",
+        "subtract; 75",
+        "Subtract; 75",
+        "minus; 75",
+        "−, 75",
+        "-, 75",
+        "–, 75",
+        "subtract, 75",
+        "Subtract, 75",
+        "minus, 75"
        ],
-       "paper_answer": "Subtract: 75",
-       "answer_full": "Subtract: 75",
+       "paper_answer": "Subtract. 90 − 15 = 75",
+       "answer_full": "Subtract. 90 − 15 = 75",
        "points": 1,
        "help": "There are 90 cookies. 15 are eaten. Find how many are left. What numbers are missing in the number sentence?",
        "read_aloud": "There are 90 cookies. 15 are eaten. Find how many are left. What numbers are missing in the number sentence?",

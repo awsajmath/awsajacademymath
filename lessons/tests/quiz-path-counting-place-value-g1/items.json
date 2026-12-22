@@ -519,14 +519,14 @@
         "1.NBT.B.2"
        ],
        "prompt": "Write 60 in the chart.",
-       "form_prompt": "Write 60 in the chart.",
+       "form_prompt": "Write 60 in the chart. Tens: (a) ___, Ones: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 in Tens, 0 in Ones",
+       "answer": "6; 0",
        "accept": [
-        "6 in Tens, 0 in Ones",
-        "6 in tens, 0 in ones"
+        "6; 0",
+        "6, 0"
        ],
        "paper_answer": "6 in Tens, 0 in Ones",
        "answer_full": "6 in Tens, 0 in Ones.",
@@ -568,13 +568,18 @@
         "1.NBT.B.2"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 34. The parts are (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "30",
+       "answer": "30; 4",
        "accept": [
-        "30"
+        "30; 4",
+        "30, 4",
+        "4; 30",
+        "4, 30",
+        "30 and 4",
+        "4 and 30"
        ],
        "paper_answer": "30",
        "answer_full": "30 · 4",

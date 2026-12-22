@@ -476,13 +476,15 @@
        "review": false,
        "ccss_label": "K.OA.A.1",
        "prompt": "1. Circle groups of 3. 2. Color the one left over.",
-       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right.",
+       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. How many groups of 3 are there? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "2",
        "accept": [
-        "left"
+        "2",
+        "two",
+        "2 groups"
        ],
        "paper_answer": "2 loops of 3 seeds; 1 seed left over, colored",
        "answer_full": "2 loops of 3 seeds; 1 seed left over, colored",
@@ -766,13 +768,15 @@
        "review": false,
        "ccss_label": "K.OA.A.1",
        "prompt": "1. Circle groups of 3. 2. Color the one left over.",
-       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right.",
+       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. How many groups of 3 are there? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "2",
        "accept": [
-        "left"
+        "2",
+        "two",
+        "2 groups"
        ],
        "paper_answer": "2 loops of 3 seeds; 1 seed left over, colored",
        "answer_full": "2 loops of 3 seeds; 1 seed left over, colored",

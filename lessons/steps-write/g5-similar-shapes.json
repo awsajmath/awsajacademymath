@@ -280,7 +280,7 @@
    "a) 2 × 2 = 4, 3 × 2 = 6, 4 × 2 = 8. Every side is × 2. Yes.",
    "b) 2 × 2 = 4, but 3 × 2 is 6, not 5. No.",
    "c) Each side is 1 more. That is adding, not multiplying. No.",
-   "d) 2 stays 2, but 3 becomes 6. Not the same ×. No.",
+   "d) 2 becomes 3, but 3 becomes 6. Not the same ×. No.",
    "So a) 4, 6, 8 cm is similar to A."
   ],
   "why": "Similar shapes grow by the same × on every side. The corners stay the same.",
@@ -291,7 +291,7 @@
   ],
   "answer": "a) 4, 6, 8 cm is similar to A.",
   "pic": {
-   "fp": "r75upy",
+   "fp": "r7v9s7",
    "make": [
     [
      "Cut paper strips of 2 cm, 3 cm and 4 cm. Join the ends to make triangle A.",
@@ -550,7 +550,7 @@
         ""
        ],
        [
-        "d) 2, 6, 8",
+        "d) 3, 6, 8",
         "",
         "",
         ""
@@ -589,7 +589,7 @@
         ""
        ],
        [
-        "d) 2, 6, 8",
+        "d) 3, 6, 8",
         "",
         "",
         ""
@@ -628,8 +628,8 @@
         "5 = 4 + 1"
        ],
        [
-        "d) 2, 6, 8",
-        "2 = 2 × 1",
+        "d) 3, 6, 8",
+        "3 = 2 + 1",
         "6 = 3 × 2",
         "8 = 4 × 2"
        ]
@@ -643,8 +643,7 @@
      }
     ]
    ]
-  },
-  "note": "Choice d) is not a real triangle: 2 + 6 = 8, so the sides lie flat. It is wrong for that reason too. Pupils who try to build it will find this."
+  }
  },
  "youdo-4": {
   "goal": "We find: all the rectangles similar to A.",

@@ -114,12 +114,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Use the bars. Complete.",
-       "form_prompt": "Use the bars. Complete.",
+       "form_prompt": "Use the bars. Complete. 1/4 = ___ /16",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/4 = 4/16",
+       "answer": "4",
        "accept": [
+        "4",
+        "4/16",
         "1/4 = 4/16"
        ],
        "paper_answer": "1/4 = 4/16",
@@ -162,12 +164,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Use the bars. Complete.",
-       "form_prompt": "Use the bars. Complete.",
+       "form_prompt": "Use the bars. Complete. 1/5 = ___ /10",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 2/10",
+       "answer": "2",
        "accept": [
+        "2",
+        "2/10",
         "1/5 = 2/10"
        ],
        "paper_answer": "1/5 = 2/10",
@@ -259,12 +263,14 @@
         "4.NF.A.1"
        ],
        "prompt": "Use the bars. Complete 2/3 = ?/9.",
-       "form_prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form_prompt": "Use the bars. Complete. 2/3 = ___ /9",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6",
        "accept": [
+        "6",
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -307,12 +313,14 @@
         "4.NF.B.3"
        ],
        "prompt": "Write the improper fraction. Then convert it.",
-       "form_prompt": "Write the improper fraction. Then convert it.",
+       "form_prompt": "Write the improper fraction. Then convert it. improper fraction = (a) ___ mixed number = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12/5 = 2 2/5",
+       "answer": "12/5; 2 2/5",
        "accept": [
+        "12/5; 2 2/5",
+        "12/5, 2 2/5",
         "12/5 = 2 2/5"
        ],
        "paper_answer": "12/5 = 2 2/5",
@@ -687,12 +695,20 @@
         "4.NF.B.3.B"
        ],
        "prompt": "Look at the colors. Complete the sum.",
-       "form_prompt": "Look at the colors. Complete the sum.",
+       "form_prompt": "Look at the colors. Complete the sum. 5/8 = (a) ___ /8 (blue) + (b) ___ /8 (orange) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/8 = 2/8 + 3/8",
+       "answer": "2; 3",
        "accept": [
+        "2; 3",
+        "2, 3",
+        "2; 3/8",
+        "2, 3/8",
+        "2/8; 3",
+        "2/8, 3",
+        "2/8; 3/8",
+        "2/8, 3/8",
         "5/8 = 2/8 + 3/8"
        ],
        "paper_answer": "5/8 = 2/8 + 3/8",
@@ -736,12 +752,16 @@
         "4.NF.B.3.B"
        ],
        "prompt": "Look at the colors. Complete the sum.",
-       "form_prompt": "Look at the colors. Complete the sum.",
+       "form_prompt": "Look at the colors. Complete the sum. 6/7 = (a) ___ /7 (blue) + (b) ___ /7 (orange) + (c) ___ /7 (green) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/7 = 1/7 + 2/7 + 3/7",
+       "answer": "1; 2; 3",
        "accept": [
+        "1; 2; 3",
+        "1, 2, 3",
+        "1/7; 2/7; 3/7",
+        "1/7, 2/7, 3/7",
         "6/7 = 1/7 + 2/7 + 3/7"
        ],
        "paper_answer": "6/7 = 1/7 + 2/7 + 3/7",
@@ -912,13 +932,15 @@
         "4.NF.A.2"
        ],
        "prompt": "Write the fractions in ascending order.",
-       "form_prompt": "Write the fractions in ascending order.",
+       "form_prompt": "Write the fractions in ascending order: 4/9, 1/9, 7/9, 2/9. Type the fractions in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/9, 2/9, 4/9, 7/9",
+       "answer": "1/9; 2/9; 4/9; 7/9",
        "accept": [
-        "1/9, 2/9, 4/9, 7/9"
+        "1/9; 2/9; 4/9; 7/9",
+        "1/9, 2/9, 4/9, 7/9",
+        "1/9 < 2/9 < 4/9 < 7/9"
        ],
        "paper_answer": "1/9, 2/9, 4/9, 7/9",
        "answer_full": "1/9, 2/9, 4/9, 7/9",
@@ -960,13 +982,15 @@
         "4.NF.A.2"
        ],
        "prompt": "Write the fractions in descending order.",
-       "form_prompt": "Write the fractions in descending order.",
+       "form_prompt": "Write the fractions in descending order: 4/7, 4/5, 4/9, 4/11. Type the fractions in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/5, 4/7, 4/9, 4/11",
+       "answer": "4/5; 4/7; 4/9; 4/11",
        "accept": [
-        "4/5, 4/7, 4/9, 4/11"
+        "4/5; 4/7; 4/9; 4/11",
+        "4/5, 4/7, 4/9, 4/11",
+        "4/5 > 4/7 > 4/9 > 4/11"
        ],
        "paper_answer": "4/5, 4/7, 4/9, 4/11",
        "answer_full": "4/5, 4/7, 4/9, 4/11",
@@ -1008,13 +1032,16 @@
         "4.NF.B.3"
        ],
        "prompt": "Find the missing numerators.",
-       "form_prompt": "Find the missing numerators.",
+       "form_prompt": "Find the missing numerators. 3/8 + (a) ___/8 = 13/8 and 13/8 − (b) ___/8 = 7/8 Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 6",
        "accept": [
-        "10"
+        "10; 6",
+        "10/8; 6/8",
+        "10, 6",
+        "10/8, 6/8"
        ],
        "paper_answer": "10",
        "answer_full": "10 (3/8 + 10/8 = 13/8) and 6 (13/8 − 6/8 = 7/8)",
@@ -1056,13 +1083,14 @@
         "4.NF.B.3"
        ],
        "prompt": "Find the answers. Write them as mixed numbers.",
-       "form_prompt": "Find the answers. Write them as mixed numbers.",
+       "form_prompt": "Find the answers. Write them as mixed numbers. 7/9 + 2/9 + 8/9 = (a) ___ and 21/5 − 2/5 − 3/5 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "17/9 = 1 8/9 and 16/5 = 3 1/5",
+       "answer": "1 8/9; 3 1/5",
        "accept": [
-        "17/9 = 1 8/9 and 16/5 = 3 1/5"
+        "1 8/9; 3 1/5",
+        "1 8/9, 3 1/5"
        ],
        "paper_answer": "17/9 = 1 8/9 and 16/5 = 3 1/5",
        "answer_full": "17/9 = 1 8/9 and 16/5 = 3 1/5",
@@ -1108,9 +1136,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
-        "15/9 = 1 6/9"
+        "1 6/9",
+        "1 2/3",
+        "15/9 = 1 6/9",
+        "15/9 = 1 2/3",
+        "1 and 6/9",
+        "1 and 2/3"
        ],
        "paper_answer": "15/9 = 1 6/9",
        "answer_full": "15/9 = 1 6/9",
@@ -1340,7 +1373,7 @@
         "4.NF.B.4"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form_prompt": "Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1388,12 +1421,16 @@
         "4.NF.B.4"
        ],
        "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways. 1/2 × 9 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/2 = 4 1/2",
+       "answer": "9/2; 4 1/2",
        "accept": [
+        "9/2; 4 1/2",
+        "9/2, 4 1/2",
+        "9/2; 4; 1/2",
+        "9/2, 4, 1/2",
         "9/2 = 4 1/2"
        ],
        "paper_answer": "9/2 = 4 1/2",
@@ -1436,12 +1473,16 @@
         "4.NF.B.4"
        ],
        "prompt": "Multiply. Write a mixed number.",
-       "form_prompt": "Multiply. Write a mixed number. 3 × 5/8 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Multiply. Write a mixed number. 3 × 5/8 = (a) ___ = (b) ___ For (a), type a fraction. For (b), type a mixed number. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15/8 = 1 7/8",
+       "answer": "15/8; 1 7/8",
        "accept": [
+        "15/8; 1 7/8",
+        "15/8, 1 7/8",
+        "15/8; 1; 7/8",
+        "15/8, 1, 7/8",
         "15/8 = 1 7/8"
        ],
        "paper_answer": "15/8 = 1 7/8",
@@ -1574,17 +1615,16 @@
         "4.NF.B.4"
        ],
        "prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
-       "form_prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
+       "form_prompt": "True or false? 3/5 of 15 = 5. Type True or False. (a) ___ Then find 3/5 of 15. 3/5 of 15 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "False",
-        "True"
-       ],
-       "answer": "False",
+       "kind": "text",
+       "choices": [],
+       "answer": "False; 9",
        "accept": [
-        "False",
-        "false"
+        "False; 9",
+        "False, 9",
+        "false; 9",
+        "false, 9"
        ],
        "paper_answer": "False",
        "answer_full": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
@@ -1883,13 +1923,24 @@
         "4.NF.C.6"
        ],
        "prompt": "Write the shaded part as a fraction and as a decimal.",
-       "form_prompt": "Write the shaded part as a fraction and as a decimal. fraction = (a) ___ / decimal = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the shaded part as a fraction and as a decimal. fraction = (a) ___ decimal = (b) ___ Type the fraction like this: 3/4. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.5",
+       "answer": "5/10; 0.5",
        "accept": [
-        "0.5"
+        "5/10; 0.5",
+        "5/10, 0.5",
+        "5/10; .5",
+        "5/10, .5",
+        "5/10; 0.50",
+        "5/10, 0.50",
+        "1/2; 0.5",
+        "1/2, 0.5",
+        "1/2; .5",
+        "1/2, .5",
+        "1/2; 0.50",
+        "1/2, 0.50"
        ],
        "paper_answer": "0.5",
        "answer_full": "5/10. 0.5.",
@@ -2149,12 +2200,15 @@
         "4.NF.C.5"
        ],
        "prompt": "Find 15/100 + 6/10.",
-       "form_prompt": "Find 15/100 + 6/10.",
+       "form_prompt": "Find 15/100 + 6/10. 15/100 + 6/10 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "15/100 + 60/100 = 75/100",
+       "answer": "75/100",
        "accept": [
+        "75/100",
+        "3/4",
+        "0.75",
         "15/100 + 60/100 = 75/100"
        ],
        "paper_answer": "15/100 + 60/100 = 75/100",
@@ -2197,12 +2251,13 @@
         "4.NF.C.5"
        ],
        "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3/10 + ___ /100 = 52/100",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
-       "answer": "22/100",
+       "answer": "22",
        "accept": [
+        "22",
         "22/100"
        ],
        "paper_answer": "22/100",
@@ -2245,12 +2300,30 @@
         "4.NF.C.6"
        ],
        "prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
-       "form_prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
+       "form_prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark. fraction = (a) ___ decimal = (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/5 = 0.2",
+       "answer": "1/5; 0.2",
        "accept": [
+        "1/5; 0.2",
+        "1/5, 0.2",
+        "1/5; 0.20",
+        "1/5, 0.20",
+        "1/5; .2",
+        "1/5, .2",
+        "2/10; 0.2",
+        "2/10, 0.2",
+        "2/10; 0.20",
+        "2/10, 0.20",
+        "2/10; .2",
+        "2/10, .2",
+        "20/100; 0.2",
+        "20/100, 0.2",
+        "20/100; 0.20",
+        "20/100, 0.20",
+        "20/100; .2",
+        "20/100, .2",
         "1/5 = 0.2"
        ],
        "paper_answer": "1/5 = 0.2",
@@ -2293,12 +2366,20 @@
         "4.NF.C.6"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 9/20 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Complete. 9/20 = (a) ___ /100 = (b) ___ (a decimal) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45/100 = 0.45",
+       "answer": "45; 0.45",
        "accept": [
+        "45; 0.45",
+        "45, 0.45",
+        "45; .45",
+        "45, .45",
+        "45/100; 0.45",
+        "45/100, 0.45",
+        "45/100; .45",
+        "45/100, .45",
         "45/100 = 0.45"
        ],
        "paper_answer": "45/100 = 0.45",

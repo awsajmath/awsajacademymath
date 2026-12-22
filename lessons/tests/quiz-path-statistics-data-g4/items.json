@@ -108,13 +108,14 @@
         "4.MD.A.2"
        ],
        "prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
-       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. The bus at ___",
+       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. What time does this bus leave the Sports Club? The bus at ___",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:12",
        "accept": [
-        "07:12"
+        "07:12",
+        "7:12"
        ],
        "paper_answer": "07:12",
        "answer_full": "07:12 (it arrives at 07:35)",

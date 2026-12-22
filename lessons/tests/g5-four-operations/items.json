@@ -259,15 +259,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -586,15 +586,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -788,11 +788,11 @@
         "c) 6,001 − 2,001",
         "d) 6,000 − 1,999"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6,000 − 2,000; b) 5,999 − 1,999; c) 6,001 − 2,001",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
@@ -813,7 +813,8 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "G5_NBT_2-standard-post-7",
@@ -1142,15 +1143,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -1465,15 +1466,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -1744,11 +1745,11 @@
         "c) 6,001 − 2,001",
         "d) 6,000 − 1,999"
        ],
-       "answer": "a), b) and c)",
+       "answer": "a) 6,000 − 2,000; b) 5,999 − 1,999; c) 6,001 − 2,001",
        "accept": [
-        "a), b) and c)",
-        "a",
-        ", b) and c)"
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001"
        ],
        "paper_answer": "a), b) and c)",
        "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
@@ -1769,7 +1770,8 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ]
     }
@@ -1977,15 +1979,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -2260,15 +2262,15 @@
        "review": false,
        "ccss_label": "5.NBT.B.5",
        "prompt": "Find 4,036 × 24. Complete the column method.",
-       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method on paper. 4,036 × 24 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16,144; 80,720; 96,864",
+       "answer": "96864",
        "accept": [
-        "16,144; 80,720; 96,864",
-        "16144; 80720; 96864",
-        "16,144, 80,720, 96,864"
+        "96864",
+        "96,864",
+        "16144; 80720; 96864"
        ],
        "paper_answer": "16,144; 80,720; 96,864",
        "answer_full": "16,144; 80,720; 96,864",
@@ -2840,13 +2842,13 @@
     "review": false,
     "ccss_label": "3.OA.B.5",
     "prompt": "Partition 63. Then divide by 3.",
-    "form_prompt": "Partition 63. Then divide by 3.",
+    "form_prompt": "Partition 63. Then divide by 3. 63 ÷ 3 = ___",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "60 and 3",
+    "answer": "21",
     "accept": [
-     "60 and 3"
+     "21"
     ],
     "paper_answer": "60 and 3",
     "answer_full": "60 and 3. 20 + 1 = 21",
@@ -2923,13 +2925,14 @@
     "review": false,
     "ccss_label": "4.NBT.B.5",
     "prompt": "Work out 23 × 14. Use the column method.",
-    "form_prompt": "Work out 23 × 14. Use the column method.",
+    "form_prompt": "Work out 23 × 14. Use the column method. 23 × 14 = ___",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+    "answer": "322",
     "accept": [
-     "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
+     "322",
+     "92 + 230 = 322"
     ],
     "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
     "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",

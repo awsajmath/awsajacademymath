@@ -30,7 +30,7 @@ L = dict(
     wrm="WRM Year 5 · Autumn Block 1 · Step 5",
     prereq=[
         Q("Write 384 in words.", "three hundred eighty-four", "Say 384 in words.", None, None),
-        Q("What is the value of the 2 in 214,254?", "200,000", "The value of the 2 in 214,254 is ___.", None, bx("200,000")),
+        Q("What is the value of the first 2 in 214,254?", "200,000", "The value of the first 2 in 214,254 is ___.", None, bx("200,000")),
         Q("Complete.", "4,010", "4,000 + 10 = ___", None, "4,000 + 10 = {B}"),
     ],
     intro=dict(
@@ -93,7 +93,7 @@ L["guide"] = guide(
     model="A part-whole model split at the comma (481,384 = 481,000 and 384); a grouped place value chart.",
     avoid="Spelling drills; reading straight across without stopping at the comma; “and” between the parts.",
     strands=["multiply (fluency)", "money (last term)", "length (last term)", "fractions (last term)"],
-    checks=["384 in words.", "The 2 in 214,254 is 200,000.", "4,000 + 10 = 4,010."],
+    checks=["384 in words.", "The first 2 in 214,254 is 200,000.", "4,000 + 10 = 4,010."],
     gate="if students cannot say a 3-digit number in words, practice hundreds, tens and ones words first.",
     vocab=[("standard form", "digits: 481,384"), ("word form", "words"), ("expanded form", "the sum of the place values")],
     words=["“What is before the comma? What is after?”", "“Read the thousands part first, then the ones part.”", "“Which places hold 0? We do not say them.”"],
@@ -123,7 +123,7 @@ NOTES = {
         N("In this problem we write a 3-digit number in words.", "384 = 3 hundreds, 8 tens, 4 ones: three hundred eighty-four.", ["Say the hundreds.", "Say the tens and ones.", "Write it."],
           "Word card with number words.", "Say it first, then write.", "Writing “three eight four”. Response: “Say the place words.”", tools=[PVT(384, ["H", "T", "O"])],
           stuck="Gate: if 3-digit words are not secure, practice them first."),
-        N("In this problem we find a value.", "The 2 is in the hundred thousands place: 200,000.", ["Find the 2.", "Count its place.", "Write the value."],
+        N("In this problem we find a value.", "The first 2 is in the hundred thousands place: 200,000.", ["Find the 2.", "Count its place.", "Write the value."],
           "Frame: “The 2 is worth ___.”", "Grouped chart.", "Writing 2,000. Response: “Count the places from the right.”", tools=[PVT(214254, C6)]),
         N("In this problem we join 2 parts.", "4 thousands and 1 ten: 4,010. 0s hold the hundreds and ones.", ["Write the thousands.", "Put 10 in the tens and ones."],
           "Frame: “4,000 + 10 = ___.”", "Chart.", "Writing 4,10 or 40,010. Response: “One digit in each place.”", tools=[PVT(4010, ["Th", "H", "T", "O"])]),

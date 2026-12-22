@@ -6,7 +6,8 @@ change to the assessments (hops_swap_straight.py, answer_boxes.py --nodec, ...).
                                                           of the pages it changed
     python3 lessons/_kit/assessment_wording.py --no-pdf   wording only
     python3 lessons/_kit/assessment_wording.py --names    only the names (Tim, 19 and 22 Dec): "Strand assessment" and "Domain
-                                                          assessment" on every strand and domain page, Measurement too
+                                                          assessment" on every strand and domain page, Measurement too,
+                                                          and when to give it (Tim, 22 Dec: before the strand is first taught)
     python3 lessons/_kit/assessment_wording.py --pdf files...   re-print only (lessons/tests/<folder>/<page>.html)
 
 Wording: text between tags and <title> (file names, ids, classes and links are left alone): Pre-test, Post-test,
@@ -39,7 +40,8 @@ NAMES = [(r'\b([Ss])trand placement test(s?)\b', lambda m: m.group(1) + 'trand a
          (r'\b([Ss])trand test(s?)\b', lambda m: m.group(1) + 'trand assessment' + m.group(2)),
          (r'\b([Dd])omain exam(s?)\b', lambda m: m.group(1) + 'omain assessment' + m.group(2)),
          (r'\bOne exam for all pacings\b', lambda m: 'One assessment for all pacings'),
-         (r'\bon this exam\b', lambda m: 'on this assessment')]
+         (r'\bon this exam\b', lambda m: 'on this assessment'),
+         (r'\bGive the strand assessment on Day 1 of each unit;', lambda m: 'Give the strand assessment before the strand is first taught;')]
 JS = re.compile(r'("(?:name|about|msg)": ")((?:[^"\\\n]|\\.)*)(")')
 RULES = R
 TIGHT = '<style>table.kt td { padding-top: .8mm; padding-bottom: .8mm; } p.lead { margin-bottom: 1mm; }</style>'
