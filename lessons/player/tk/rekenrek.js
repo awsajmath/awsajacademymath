@@ -162,5 +162,6 @@
       '100 beads (the gear): each row is 10; slide whole rows to count in tens.'],
     total,
   };
+  (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);
 })();

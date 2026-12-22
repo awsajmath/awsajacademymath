@@ -260,6 +260,11 @@
     g += `<path class="b10-o" d="${top}${sd}M${x} ${fy}h${fw}v${fh}h${-fw}Z"/>`;
     return `<g class="b10-p k${clamp(k, 0, 3)}${cls}" data-p="${id}">${g}</g>`;
   }
+  // a flat block for the equal groups picture: k 0 small cube, 1 rod, 2 flat; u the side of a small cube
+  function flatBlock(k, x, y, u, [w, h]) {
+    let p = ''; if (k >= 1) for (let j = 1; j < 10; j++) p += `M${x} ${y + j * u}h${w * u}`; if (k >= 2) for (let j = 1; j < 10; j++) p += `M${x + j * u} ${y}v${h * u}`;
+    return `<g class="b10-p k${k}">${k > 1 ? `<rect x="${x - 2}" y="${y - 1}" width="${w * u + 4}" height="${h * u + 2}" fill="none" stroke="#fff" stroke-width="7"/>` : ''}<rect class="b10-b front" x="${x}" y="${y}" width="${w * u}" height="${h * u}"/>${p ? `<path class="b10-gl" d="${p}"/>` : ''}<path class="b10-o" d="M${x} ${y}h${w * u}v${h * u}h${-w * u}Z"/></g>`;
+  }
   const sideW = ctx => !!(ctx.root && (ctx.root.classList.contains('wy-side') || (ctx.root.closest && ctx.root.closest('.appane-tool'))));
   // the written column on its own, for the empty space under the buttons
   function sideWritten(s, G, sel) {
@@ -379,7 +384,7 @@
   function demo(ctx, P) {
     if (!ctx.start || !PV() || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
     const pl = plan(ctx, P || {}); if (!pl) return null;
-    return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveBlocks(i) })) });
+    return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.pmAnim || moveBlocks(i) })) });
   }
   function plan(ctx, P) {
     const S0 = JSON.parse(ctx.start); S0.col = S0.col || {}; S0.rev = S0.rev || {};
@@ -410,8 +415,10 @@
         return { say: i ? st.say : `Make ${SP('y', PV().numTxt(A))} and ${SP('y', PV().numTxt(B))}.<br>${st.say}`, run: S => { S.lit = lit; exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); }, hi: lit.flatMap(p => [`[data-cell="0:${p}"]`, `[data-cell="1:${p}"]`]) }; }) };
     }
     const K = PV().placeRead(P, A); if (K) { const p = placeDemo(S0, K); if (p) return p; }
-    if (P.ex) return null;                                     // a sum in the problem, but the mat shows numbers
-    return oneDemo(S0, A, ans, txt, inText, sp, P);
+    // equal groups (84 ÷ 4, 23 × 4): blocks shared the biggest first, or put together (sharePlan in pvchart.js)
+    const z = PV().groupsFor(P, A), zp = z && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
+    const one = P.ex ? null : oneDemo(S0, A, ans, txt, inText, sp, P); if (one) return one;      // a sum in the problem, but the mat shows numbers
+    const Km = PV().placeMore(P, A); return Km ? placeDemo(S0, Km) : null;
   }
   // one placeRead plan in blocks: the row holds the step's number, its places lit; a digit box fills in when it is said
   function placeDemo(S0, K) {
@@ -604,6 +611,8 @@
       if (z) { const r = +(z.op === '+' ? z.a + z.b : z.a - z.b).toFixed(6); if (r >= 0 && z.b && fits([z.a, z.b, r]) && !(two0 && near(a, z.a) && near(n(c.b), z.b) && c.op === z.op)) {
         const o = Object.assign({}, c, { a: z.a, b: z.b, op: z.op }); delete o.answer; delete o.cols; if (!/\./.test(String(z.a) + z.b)) delete o.whole; return o; } return null; }
       if (!two0 && c.b == null && a != null) { const L = PV().cmpNums(t, a); if (L && L.length === 2 && fits(L)) return Object.assign({}, c, { a: L[0], b: L[1], op: 'show' }); }
+      // 844 ÷ 4 with only its answer (or a part) loaded: the number to share
+      if (!two0 && c.b == null && a != null) { const g = PV().groupsFor(P, a); if (g && !near(g.a, a) && fits([g.a]) && PV().sharePlan(g, 'blocks', 60)) { const o = Object.assign({}, c, { a: g.a, op: 'show' }); delete o.answer; delete o.cols; return o; } }
       return null;
     },
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },
@@ -676,7 +685,8 @@
     },
     summary: ctx => { const s = ctx.s; return { op: s.op, off: s.off, places: exps(s), rows: [0, 1].map(r => Object.fromEntries(exps(s).map(e => [e, N(s, r, e)]))), value: [rowU(s, 0), two(s) ? rowU(s, 1) : null].map(u => u == null ? null : fmtU(s, u)), a: fmtU(s, s.aU), b: s.bU == null ? null : fmtU(s, s.bU), steps: s.log.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      roomStyle(); const { s, v } = ctx; s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
+      roomStyle(); const { s, v } = ctx; if (s.pm && PV().shareDraw(ctx, flatBlock)) { const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
+       s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
       fitRoom(ctx);
       const R = render(ctx); v.box.innerHTML = R.svg; size(ctx, R.G.W, R.G.H); s.fresh = [];
       let wb = ctx.root.querySelector(':scope > .b10-wside');
@@ -792,6 +802,7 @@
       HELPBTN],
     geo, N, exps, rowU, fmtU, nextStep, digitsOf,
   };
+  (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     base10: ['🧱 Base-ten blocks', c => TK.open('base10', c)],

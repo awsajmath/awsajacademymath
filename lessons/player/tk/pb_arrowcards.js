@@ -134,7 +134,7 @@
   const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.big = null; return P; };
   function demo(ctx, P) {
     if (!ctx.start || !PV()) return null;
-    const pl = plan(JSON.parse(ctx.start), P || {}); if (!pl) return null;
+    const S0 = JSON.parse(ctx.start); let pl = plan(S0, P || {}); if (!pl && !S0.note && S0.target == null) { const K = PV().placeMore(P, numStr(S0)); pl = K && !PV().placeRead(P, numStr(S0)) ? cardPlan(K.kind === 'places' ? Object.assign({}, K, { kind: 'parts' }) : K) : null; } if (!pl) return null;
     return { eq: PV().fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveCards(i) })) };
   }
   function plan(S0, P) {
@@ -420,5 +420,6 @@
       HELPBTN],
     parse, numStr,
   };
+  (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);
 })();
