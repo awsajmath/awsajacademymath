@@ -245,8 +245,8 @@
     const giv = it.filter(x => !x.q).map(x => num(x.v)).filter(fin);
     const z = ans.length ? ans[ans.length - 1] : NaN;
     // a scale cut into equal parts: the set-up finds one part, the problem reads the arrow (3 parts along: 60)
-    const one = S0.mode === 'share' && fin(A) && given && ans.length < 4 && /\b(scales?|arrows?|read the|interval)\b/i.test(text) ? ans.map(a => rnd(a / A)) : null, gn0 = num((it.find(x => x.k === 'g') || {}).v), tn0 = num((it.find(x => x.k === 't') || {}).v);
-    if (one && near(gn0 * A, tn0) && one.every(k => Number.isInteger(k) && k >= 1 && k <= gn0) && one[one.length - 1] > 1 && one[one.length - 1] < gn0) return window.AwsajBarShow.share(D, tn0, gn0, A, F, U, { a: one[one.length - 1], scale: one });
+    const one = S0.mode === 'share' && fin(A) && given && ans.length < 4 && /\b(scales?|arrows?|read the|interval|volume|jug|number line)\b/i.test(text) ? ans.filter(a => a >= A).map(a => rnd(a / A)) : null, gn0 = num((it.find(x => x.k === 'g') || {}).v), tn0 = num((it.find(x => x.k === 't') || {}).v);
+    if (one && one.length && near(gn0 * A, tn0) && one.every(k => Number.isInteger(k) && k >= 1 && k <= gn0) && one[one.length - 1] > 1 && one[one.length - 1] < gn0) return window.AwsajBarShow.share(D, tn0, gn0, A, F, U, { a: one[one.length - 1], scale: one });
     if (fin(A) && given && ns.length && seen(A) && !near(z, A) && !giv.every(seen)) return null;
     if (fin(A) && given && ns.length && !inAns(A) && giv.length && !giv.every(v => seen(v) || inAns(v))) return null;
     // the plan's answer must be the problem's, when it says one (or the answer its author wrote in the set-up)
@@ -265,7 +265,7 @@
     const inProb = x => {
       if (x.q || fin(A) || mix || x.k[0] === 'b' && /\d/.test(x.label) && text.includes(x.label)) return true;
       const v = num(x.v); if (!fin(v)) return false;
-      if (ang && (v === 180 || v === 360) || WN[v] && WN[v].test(text) || !ns.length) return true;
+      if (ang && [90, 180, 360].includes(v) || WN[v] && WN[v].test(text) || !ns.length) return true;
       const forms = [String(x.v).replace(/^[^\d]+|[^\d]+$/g, ''), String(v), fmtU(v, ''), Number.isInteger(v) ? '' : v.toFixed(2)].filter(f => f && /\d/.test(f));
       // written only after the question (a worked answer): said where it comes from too
       const h = howOf(v, text), qx = text.lastIndexOf('?'), inQ = qx < 0 || ans.length || seen(v) && numsOf(text.slice(0, qx)).some(n => near(n, v));
@@ -327,6 +327,11 @@
   }
   function partPlan(D, S0, it, F, U, ansOk, qr, P) {
     const BS = window.AwsajBarShow, w = it[0], ps = it.slice(1), qp = ps.filter(p => p.q), lab = Array.isArray(S0.m.labels) ? S0.m.labels : null;
+    // two equal parts not known (an isosceles triangle): take away the part we know, then share what is left by 2
+    if (qp.length === 2 && ps.length === 3 && fin(num(w.v)) && /isosceles|equal/i.test(D.text)) {
+      const k = num(ps.find(p => !p.q).v), rest = rnd(num(w.v) - k), x = rnd(rest / 2); if (!(k > 0 && rest > 0) || !ansOk(x)) return null;
+      D.mid = true; const one = BS.missing(D, num(w.v), [{ v: k }, { v: rest, q: true }], null, F, U), two = BS.share({ text: '', grade: D.grade }, rest, 2, x, F, U, null); return BS.chain(one, two, F(rest));
+    }
     if (ps.some(p => !fin(num(p.v)) || !(num(p.v) > 0)) || !fin(num(w.v))) return null;
     const strs = ps.concat([w]).filter(x => !x.q && typeof x.v === 'string' && /[a-z]/i.test(x.v)); if (strs.length && !qr) return null;
     const vals = ps.map(p => num(p.v)), W = num(w.v); if (!near(rnd(sum(vals)), W)) return null;
@@ -396,7 +401,7 @@
     const tn = num(t.v), gn = num(g.v), en = num(e.v);
     // some left over (26 children, 4 in each car; "6 r 2")
     const rem = (T, E) => Number.isInteger(T) && Number.isInteger(E) && E > 1 && T % E ? BS.groups(D, T, E, T / E, F, U, null) : null;
-    if (fin(tn) && fin(en) && !t.q && !e.q && (g.q ? !Number.isInteger(gn) : !near(gn * en, tn) && Math.floor(tn / en) === gn)) { const q = Math.floor(tn / en), lf = tn - q * en; return !ans.length || [q, q + 1, lf].includes(ans[ans.length - 1]) ? rem(tn, en) : null; }
+    if (fin(tn) && fin(en) && !t.q && !e.q && (g.q ? !Number.isInteger(gn) || near(gn, Math.floor(tn / en) + 1) && !near(gn * en, tn) : !near(gn * en, tn) && Math.floor(tn / en) === gn)) { const q = Math.floor(tn / en), lf = tn - q * en; return !ans.length || [q, q + 1, lf].includes(ans[ans.length - 1]) ? rem(tn, en) : null; }
     // "a third of 6" set up as 3 equal parts of 2 with the total hidden: the total is given, one part is asked for
     if (t.q && fracOf(D.text, gn).some(f => f.a === 1) && new RegExp('\\bof\\s+' + tn + '\\b').test(D.text) && ansOk(en)) return BS.share(D, tn, gn, en, F, U, { a: 1 });
     if (![tn, gn, en].every(fin) || !Number.isInteger(gn) || gn < 1 || gn > 1e5 || !(en > 0) || !near(gn * en, tn)) return null;

@@ -337,7 +337,7 @@
     const last = p => `${p}${ord[0]} × ${ord[1]} = ${chip('a', F(tot))}. The whole is ${chip('a', ansT)}.` + END(why, echo);
     if (cells) {
       const hops = (k, a) => W => { const x = xs(W), y = yy + 82; let s = `<line x1="${LX}" x2="${W - X0}" y1="${y}" y2="${y}" stroke="${DK}" stroke-width="3" stroke-linecap="round"/>` + `<line x1="${LX}" x2="${LX}" y1="${y - 8}" y2="${y + 8}" stroke="${DK}" stroke-width="3"/>` + tx(LX, y + 25, '0', { sz: 20, c: MUT }); const wd = one(W), sk = Math.max(1, Math.ceil((Math.max(...x.slice(1).map((_, i) => wOf(F(r6((i + 1) * e)), 20))) + 6) / wd));
-        for (let i = 1; i <= k; i++) { const p = x[i - 1], b = x[i], h = Math.min(26, wd * 0.42), end = i === n, tw = v => wOf(F(r6(v)), 21) / 2, sh2 = end || (i % sk === 0 && n - i >= sk && b + tw(i * e) + 6 < Math.min(W - X0, W - 6 - tw(tot)) - tw(tot)); s += `<path data-m="hop" d="M${f2(p)} ${y - 4} Q${f2((p + b) / 2)} ${f2(y - 4 - 2 * h)} ${f2(b)} ${y - 4}" fill="none" stroke="${C.o[1]}" stroke-width="3.5" stroke-linecap="round"/>` + M('land', `<line x1="${f2(b)}" x2="${f2(b)}" y1="${y - 8}" y2="${y + 8}" stroke="${DK}" stroke-width="3"/>` + (wd >= 40 ? tx((p + b) / 2, y - h - 17, '+' + E, { sz: fitSize('+' + E, wd + 6, 19), c: C.o[1] }) : '') + (sh2 ? tx(Math.min(b, W - 6 - wOf(F(tot), 21) / 2), y + 25, end && !a ? '?' : F(r6(i * e)), { sz: 21, c: end ? (a ? BL : C.q[1]) : OUT }) : '')); }
+        for (let i = 1; i <= k; i++) { const p = x[i - 1], b = x[i], h = Math.min(26, wd * 0.42), end = i === n, tw = v => wOf(F(r6(v)), 21) / 2, sh2 = end || (i % sk === 0 && n - i >= sk && b + tw(i * e) + 6 < Math.min(W - X0, W - 6 - tw(tot)) - tw(tot)); s += `<path data-m="hop" d="M${f2(p)} ${y - 4} Q${f2((p + b) / 2)} ${f2(y - 4 - 2 * h)} ${f2(b)} ${y - 4}" fill="none" stroke="${C.o[1]}" stroke-width="3.5" stroke-linecap="round"/>` + M('land', `<line x1="${f2(b)}" x2="${f2(b)}" y1="${y - 8}" y2="${y + 8}" stroke="${DK}" stroke-width="3"/>` + (wd >= 40 && (i === 1 || wOf('+' + E, 13) < wd) ? tx((p + b) / 2, y - h - 17, '+' + E, { sz: fitSize('+' + E, wd + 6, 19), c: C.o[1] }) : '') + (sh2 ? tx(Math.min(b, W - 6 - wOf(F(tot), 21) / 2), y + 25, end && !a ? '?' : F(r6(i * e)), { sz: 21, c: end ? (a ? BL : C.q[1]) : OUT }) : '')); }
         return s; };
       st.push([`Count by ${E}: ${countT(n, e, F)}.`, pic({ k: n, w: 'q', low: hops(n, 0) }), hopMo(0)]);
       st.push([last(''), pic({ k: n, w: 'a', low: hops(n, 1) }), pop('ans'), 't']);
@@ -446,23 +446,25 @@
 
   // equal groups with some left over ("26 children, 4 in each car"): the full groups, the part left, then what the story asks
   function remain(D, tot, e, F, U) {
-    const n = Math.floor(tot / e + 1e-9), left = r6(tot - n * e); if (!isI(tot) || !isI(e) || n < 1 || n > 14 || left <= 0) return null;
+    const n = Math.floor(tot / e + 1e-9), left = r6(tot - n * e); if (!isI(tot) || !isI(e) || n < 1 || left <= 0) return null;
+    // more than 14 groups: the first 3, dots, and the last one are drawn
+    const nos = n <= 14 ? Array.from({ length: n }, (_, i) => i + 1) : [1, 2, 3, 0, n], N = nos.length;
     const BY = 92, yy = BY + BH, H = 306, t = D.text, E = F(e), wn = nounAfter(t, tot), wT = wn && U(tot) === F(tot) ? `${F(tot)} ${wn.noun}` : U(tot), an = askNoun(t), nn = an && !/^full$/i.test(an) ? ' ' + an : (/how many full ([a-z]+)/i.exec(t) || [])[1] ? ' ' + /how many full ([a-z]+)/i.exec(t)[1] : '';
     const ask = /left ?over|are left|remain/i.test(t.split('?')[0]) ? 'left' : /\bneed(?:ed|s)?\b/i.test(t) ? 'up' : /\bfull\b|\bcan\b/i.test(t) ? 'down' : '';
     if (!ask && /\beach\b[^?]*\?/i.test(t) && /share/i.test(t)) return null;   // 7 cakes for 2 children: a fraction, not a remainder
-    const xs = W => { const w = fitW(Array(n).fill(e).concat(left), W - 2 * X0, 30), x = [X0]; w.forEach((z, i) => x.push(x[i] + z)); return x; };
+    const xs = W => { const w = fitW(Array(N).fill(e).concat(left), W - 2 * X0, 30), x = [X0]; w.forEach((z, i) => x.push(x[i] + z)); return x; };
     const pic = o => W => { const x = xs(W); let s = cell('w', X0, BY, W - 2 * X0, o.k ? '' : F(tot), 'w') + over(X0, W - X0, BY, wT);
-      for (let i = 0; i < Math.min(o.k, n); i++) s += cell('e' + i, x[i], BY, x[i + 1] - x[i], E, i % 2 ? 'g' : 'o');
-      if (o.k > n) s += cell('lf', x[n], BY, x[n + 1] - x[n], F(left), 'y');
-      if (o.c) { for (let i = 0; i < n; i++) s += M('nm', `<circle cx="${f2((x[i] + x[i + 1]) / 2)}" cy="${yy + 28}" r="14" fill="${BL}"/>` + tx((x[i] + x[i + 1]) / 2, yy + 29, i + 1, { sz: 18, c: '#fff' })); s += M('nl', tx((x[n] + x[n + 1]) / 2, yy + 28, 'left', { sz: 20, c: C.y[1] })) + M('ans', tx(W / 2, yy + 84, o.c, { sz: 28, c: BL })); }
+      for (let i = 0; i < Math.min(o.k, N); i++) s += nos[i] ? cell('e' + i, x[i], BY, x[i + 1] - x[i], E, i % 2 ? 'g' : 'o') : M('e' + i, tx((x[i] + x[i + 1]) / 2, BY + BH / 2 - 4, '…', { sz: 34, c: OUT }));
+      if (o.k > N) s += cell('lf', x[N], BY, x[N + 1] - x[N], F(left), 'y');
+      if (o.c) { for (let i = 0; i < N; i++) if (nos[i]) s += M('nm', `<circle cx="${f2((x[i] + x[i + 1]) / 2)}" cy="${yy + 28}" r="14" fill="${BL}"/>` + tx((x[i] + x[i + 1]) / 2, yy + 29, nos[i], { sz: nos[i] > 99 ? 14 : 18, c: '#fff' })); s += M('nl', tx((x[N] + x[N + 1]) / 2, yy + 28, 'left', { sz: 20, c: C.y[1] })) + M('ans', tx(W / 2, yy + 84, o.c, { sz: 28, c: BL })); }
       return s + (o.low ? o.low(W) : ''); };
     const res = `${F(n)} r ${F(left)}`, fin2 = ask === 'left' ? `${F(left)} left over` : ask === 'up' ? `${F(n + 1)}${nn}` : ask === 'down' ? `${F(n)}${nn}` : res;
     const tail = ask === 'left' ? ` ${chip('a', fin2)}.` : ask === 'up' ? ` The ${F(left)} left need one more: ${n} + 1 = ${chip('a', fin2)}.` : ask === 'down' ? ` Only full groups count: ${chip('a', fin2)}.` : ` ${F(n)} groups and ${F(left)} left.`;
     return plan(eqOf([F(tot), E], '/', res), H, [[`We know the whole: ${B(esc(wT))}.`, pic({ k: 0 }), (q, $) => q.grow($('w').map(g => g.querySelector('rect')), { from: 'left' }).fade($('wt'), { ms: 200 })],
       [`One group is ${chip('o', U(e))}. Mark one group.`, pic({ k: 1 }), (q, $) => q.grow($('e0').map(g => g.querySelector('rect')), { from: 'left' }).fade($('e0t'), { ms: 200 })],
       [`We know the whole and one group. How many groups is ${Q}. How many ${E}s fit in ${F(tot)}? <b>Divide</b>.`, pic({ k: 1, low: W => logic(W, yy + 62, 'Whole, one part', 'How many', '/') }), logicMo],
-      [`Fit in ${E}s until no more fit. ${F(n)} × ${E} = ${B(F(n * e))}.${br}${F(tot)} − ${F(n * e)} = ${chip('y', F(left))} left.`, pic({ k: n + 1 }), (q, $) => { q.appear(Array.from({ length: n }, (_, i) => $('e' + i)[0]).slice(1), { gap: Math.min(420, 2400 / n) }); q.appear($('lf')); }],
-      [`${F(tot)} ÷ ${E} = ${chip('a', res)}.${tail}` + END(`${F(n)} × ${E} = ${F(n * e)}, and ${F(n * e)} + ${F(left)} = ${F(tot)}.`, `${B(F(tot))} is ${B(F(n))} groups of ${B(E)} and ${B(F(left))} left.`), pic({ k: n + 1, c: fin2 }), (q, $) => { q.appear($('nm'), { gap: Math.min(260, 1800 / n) }).appear($('nl')).appear($('ans')); }, 'g']]);
+      [`Fit in ${E}s until no more fit. ${F(n)} × ${E} = ${B(F(n * e))}.${br}${F(tot)} − ${F(n * e)} = ${chip('y', F(left))} left.`, pic({ k: N + 1 }), (q, $) => { q.appear(Array.from({ length: N }, (_, i) => $('e' + i)[0]).slice(1), { gap: Math.min(420, 2400 / N) }); q.appear($('lf')); }],
+      [`${F(tot)} ÷ ${E} = ${chip('a', res)}.${tail}` + END(`${F(n)} × ${E} = ${F(n * e)}, and ${F(n * e)} + ${F(left)} = ${F(tot)}.`, `${B(F(tot))} is ${B(F(n))} groups of ${B(E)} and ${B(F(left))} left.`), pic({ k: N + 1, c: fin2 }), (q, $) => { q.appear($('nm'), { gap: Math.min(260, 1800 / n) }).appear($('nl')).appear($('ans')); }, 'g']]);
   }
 
   /* ================================================================ compare two bars */
