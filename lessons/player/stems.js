@@ -98,7 +98,9 @@
   // the first Next on a problem whose script still has blanks reveals them; the next Next moves on
   let revealedAt = '';
   const where = () => { try { const m = P.nav.mode(); if (m === 'sheet') { const q = P.nav.sheetQ(); return 'sheet:' + (q ? q.q : ''); } return 'slide:' + cur() + ':' + (P.pick ? P.pick() : ''); } catch (e) { return ''; } };
-  const ansShown = () => ansOn() || (revealedAt && revealedAt === where());
+  // a warm-up box shows its answer in the box itself (warmans.js .wshow), so Show answer there fills that box's script
+  const boxOn = () => { try { if (P.nav.mode() !== 'slides') return false; const c = P.slides[cur()].querySelectorAll('.wcell')[Math.max(0, P.pick ? P.pick() : 0)]; return !!c && c.classList.contains('wshow'); } catch (e) { return false; } };
+  const ansShown = () => ansOn() || boxOn() || (revealedAt && revealedAt === where());
   const echoOn = () => sayOn || (!!echoAt && echoAt === where());     // the strip shows: always on, or opened for this problem
 
   let layer, P;
