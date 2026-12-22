@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Teaching in groups · January 3 PD insert</title>
+<!-- Teaching in groups: a 4-page insert for the January 3 PD (version 2, 21 Dec 2026: the new site).
+     Look: option B "visual flow" (blue band, question boxes with arrows, cards). Pictures: gi/*.jpg, crops of ../img/v2-*.png
+     and two captures of My Teaching (My groups; the new-domain pop-up). Render: node render-teaching-in-groups.js -->
+<style>
+@font-face{font-family:Archivo;font-weight:100 900;src:url(../../fonts/Archivo-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:100 900;font-style:normal;src:url(../../fonts/Fraunces-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:100 900;font-style:italic;src:url(../../fonts/Fraunces-italic.woff2) format("woff2")}
+@font-face{font-family:JBM;font-weight:100 900;src:url(../../fonts/JetBrainsMono-normal.woff2) format("woff2")}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;background:#ddd;font-family:Archivo;color:#1d1b18}
+:root{--blue:#1F4E8C;--gold:#F4C76A;--cream:#FBF6EC;--rev:#C2571A;--tea:#1F5FA8;--pra:#6C4BC1;--ink:#1d1b18;--mut:#5c574f;--line:#e4dccb;--grn:#2E7D32}
+.page{width:210mm;height:297mm;background:var(--cream);margin:0 auto 20px;position:relative;overflow:hidden;padding:40px 44px 50px;page-break-after:always}
+.lab{font:700 11px/1 JBM;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
+h1{font:400 36px/1.05 Fraunces;margin:6px 0 4px}h1 i{font-style:italic;color:var(--blue)}
+h2{font:500 19px/1.15 Fraunces;margin:0 0 6px}
+.sub{font-size:13.5px;color:var(--mut);margin:0 0 14px;line-height:1.4}
+p,li{font-size:12px;line-height:1.42}
+.num{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--blue);color:#fff;font:700 11px/1 Archivo;flex:none;vertical-align:-3px}
+.foot{position:absolute;left:44px;right:44px;bottom:20px;display:flex;justify-content:space-between;font:600 9.5px JBM;color:#8a8478;letter-spacing:.08em;border-top:1px solid var(--line);padding-top:7px}
+.tip{background:#FDF3DC;border-left:5px solid var(--gold);border-radius:6px;padding:9px 12px;font-size:12px;line-height:1.4}
+.tip b:first-child{font:700 10px JBM;letter-spacing:.12em;color:#9a6a00;display:block;margin-bottom:2px}
+.shot{position:relative;border:1px solid #cfc6b4;border-radius:8px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.08);background:#fff}
+.shot img{display:block;width:100%}
+.mk{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font:700 14px/21px Archivo;text-align:center;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.rev{background:var(--rev)}.tea{background:var(--tea)}.pra{background:var(--pra)}
+.tick{display:inline-block;width:12px;height:12px;border:1.6px solid var(--ink);border-radius:3px;vertical-align:-2px;margin-right:6px}
+.rq{display:inline-block;font:700 8.5px JBM;letter-spacing:.1em;text-transform:uppercase;border:1.3px solid var(--ink);border-radius:3px;padding:1px 5px;background:#fff;vertical-align:1px}
+.rq.req{background:var(--ink);color:#fff}
+.hero{background:var(--blue);color:#fff;margin:-40px -44px 18px;padding:30px 44px 22px}
+.hero .lab{color:var(--gold)}.hero h1{color:#fff}.hero h1 i{color:var(--gold)}.hero .sub{color:#dfe7f3;margin:0}
+.flow{display:grid;grid-template-columns:1fr 26px 1fr 26px 1fr;align-items:stretch;margin-bottom:10px}
+.fq{background:#fff;border:2px solid var(--blue);border-radius:12px;padding:9px 11px;font-size:12px;line-height:1.36}
+.fq .q{font:600 15px/1.2 Fraunces;color:var(--blue);margin-bottom:3px}
+.arr{display:flex;align-items:center;justify-content:center;font:700 20px Archivo;color:var(--blue)}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.yn div{border-radius:12px;padding:10px 14px;font-size:12px;line-height:1.38;color:#fff}
+.yn b{font:600 16px Fraunces;display:block;margin-bottom:2px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{background:#fff;border-radius:12px;padding:11px 12px;border:1.5px solid var(--line)}
+.card h3{font:600 17px Fraunces;margin:0}.card .t{font:700 10.5px JBM;color:var(--mut);letter-spacing:.08em}
+.tl{display:flex;height:42px;border-radius:7px;overflow:hidden;margin:8px 0 6px;font:700 10px/1.1 Archivo;color:#fff}
+.tl span{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2px;border-right:2px solid #fff}
+.card p{margin:0;font-size:11.5px}
+.wheel{display:grid;grid-template-columns:120px repeat(3,1fr);gap:6px;margin:8px 0 6px}
+.wheel .h{font:700 11px JBM;color:var(--mut);text-align:center;letter-spacing:.08em;align-self:end}
+.wheel .g{font:600 17px Fraunces;display:flex;align-items:center;gap:8px}
+.wheel .g i{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
+.wheel .c{border-radius:10px;color:#fff;padding:7px 10px;font:700 14px Archivo}
+.wheel .c small{display:block;font:500 10.5px Archivo;opacity:.92;margin-top:2px}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pp{border-radius:12px;padding:10px 12px;color:#fff}.pp b{font:600 16px Fraunces;display:block}.pp p{margin:3px 0 0;font-size:11.5px;color:#fff}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.steps6{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.s6{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;font-size:11.5px;line-height:1.35}
+.s6 b{display:flex;gap:6px;align-items:center;font:600 14px Fraunces;margin-bottom:2px}
+.s6.now{border:2px solid var(--blue)}
+.legend{margin:6px 0 0;font-size:11.5px;line-height:1.7}
+.rule{background:var(--ink);color:#fff;border-radius:10px;padding:9px 12px;font-size:12px;line-height:1.4}
+.rule b{color:var(--gold)}
+</style></head><body>
+
+<!-- ============================================================ 1 -->
+<section class="page">
+ <div class="hero"><div class="lab">Teaching in groups · 1 of 4</div><h1>Your path, then the <i>strand assessment</i></h1><p class="sub">Set up once on Home. Give the strand assessment before you make groups: it shows where each student starts.</p></div>
+ <h2>Your path: six steps on Home</h2>
+ <div class="shot" style="margin-bottom:8px"><img src="gi/yourpath.jpg" alt="">
+  <span class="mk" style="left:1.8%;top:46%">1</span><span class="mk" style="left:41%;top:41%">2</span><span class="mk" style="left:53%;top:41%">3</span><span class="mk" style="left:65%;top:41%">4</span><span class="mk" style="left:76.6%;top:41%">5</span><span class="mk" style="left:89%;top:41%">6</span></div>
+ <div class="steps6">
+  <div class="s6"><b><span class="num">1</span>Who you are</b>Your name, the grades you teach. No password.</div>
+  <div class="s6"><b><span class="num">2</span>Where we are in the year</b>The week and the domain, from the school calendar.</div>
+  <div class="s6 now"><b><span class="num">3</span>Give the strand assessment</b><span class="rq req">Required</span> before a strand is first taught.</div>
+  <div class="s6 now"><b><span class="num">4</span>Make 1 to 3 groups</b>and choose each group's pathway (page 2).</div>
+  <div class="s6"><b><span class="num">5</span>Teach the unit</b>Today's lesson for each group, Taught or Skip (page 3).</div>
+  <div class="s6"><b><span class="num">6</span>Unit and domain assessments</b>Then check pathways for the next domain (page 4).</div>
+ </div>
+ <h2 style="margin-top:6px">Strand assessment first, then decide</h2>
+ <div class="flow">
+  <div class="fq"><div class="q">1 · Give it</div>Often day 1 of a domain, before the strand is first taught. PK4 to Grade 5 on one paper, 3 questions for each grade. Its own day.</div>
+  <div class="arr">→</div>
+  <div class="fq"><div class="q">2 · Look at the class</div>Look for <b>natural groups</b>. Think about <b>class dynamics</b>: behavior, language, who works well together.</div>
+  <div class="arr">→</div>
+  <div class="fq"><div class="q">3 · Can they access it?</div>Is a student more than 2 years behind <b>and</b> unable to access grade level, even with support?</div>
+ </div>
+ <div class="yn">
+  <div style="background:var(--grn)"><b>No → Grade level</b>Low but can access it? Generally stay on grade level, maybe a shorter pace (Priority or Essential), with the Support tab.</div>
+  <div style="background:var(--rev)"><b>Yes → Intervention</b>An Intervention group on that strand, from the starting grade the strand assessment shows.</div>
+ </div>
+ <div class="strip" style="margin-top:0">
+  <div class="card"><div class="t">WHERE TO FIND IT</div><h3>Upcoming assessment</h3><p style="margin-top:4px">Home and My Teaching show it for each group, with a <span class="rq req">Required</span> or <span class="rq">Suggested</span> tag. <b>Print</b> the Paper, <b>Show</b> it on the board, <b>Check</b> with the Key.</p></div>
+  <div class="tip"><b>GUIDANCE, NOT A RULE</b>1 to 3 groups is generally best. Whole class is fine when it works. Groups and pathways can change any time. Language is not a math gap: English learners use the ELL supports.</div>
+ </div>
+ <div class="shot" style="margin-top:10px"><img src="gi/upcoming.jpg" alt=""><span class="mk" style="left:8%;top:62%">P</span></div>
+ <div class="foot"><span>WRM: AWSAJ EDITION · JANUARY PD</span><span>TEACHING IN GROUPS · 1</span></div>
+</section>
+
+<!-- ============================================================ 2 -->
+<section class="page">
+ <div class="hero"><div class="lab">Teaching in groups · 2 of 4</div><h1>Make 1 to 3 groups, <i>choose pathways</i></h1><p class="sub">Your path step 4. Each group gets a name and one pathway. The site then plans each group's lessons and assessment days.</p></div>
+ <div class="flow">
+  <div class="fq"><div class="q">1 · Open My Teaching</div>Tap <b>My Teaching</b> in the top bar, then <b>My groups</b>.</div>
+  <div class="arr">→</div>
+  <div class="fq"><div class="q">2 · Name and grades</div>Type a name for your class and tap <b>every grade you teach</b>.</div>
+  <div class="arr">→</div>
+  <div class="fq"><div class="q">3 · Add each group</div>A group name and a pathway. <b>+ Add a group</b> for the next one. Then <b>Save</b>.</div>
+ </div>
+ <div class="shot"><img src="gi/mygroups.jpg" alt="">
+  <span class="mk" style="left:33.5%;top:29.5%">1</span><span class="mk" style="left:2.6%;top:44%">2</span><span class="mk" style="left:26%;top:44%">3</span><span class="mk" style="left:48.4%;top:44%">4</span><span class="mk" style="left:39.5%;top:77%">5</span><span class="mk" style="left:2.6%;top:92.5%">6</span></div>
+ <p class="legend"><span class="num">1</span> Grades I teach &nbsp; <span class="num">2</span> Group name (not a student's name) &nbsp; <span class="num">3</span> Pathway &nbsp; <span class="num">4</span> Grade and pacing &nbsp; <span class="num">5</span> Intervention: strand, starting place, calendar &nbsp; <span class="num">6</span> Save</p>
+ <div class="three" style="margin-top:10px">
+  <div class="card" style="border-top:5px solid var(--tea)"><div class="t">GRADE LEVEL PATHWAY</div><h3>Grade + pacing</h3><p style="margin-top:4px">Pick the grade, then <b>Standard</b> (every lesson), <b>Priority</b> (a shorter path) or <b>Essential</b> (the shortest path). All three finish each domain together.</p></div>
+  <div class="card" style="border-top:5px solid var(--grn)"><div class="t">INTERVENTION PATHWAY</div><h3>Strand + start</h3><p style="margin-top:4px">Pick the <b>strand</b>, the <b>starting place</b> (from the strand assessment) and whose <b>calendar it follows</b>, so the strand stops with that grade's domain.</p></div>
+  <div class="card" style="border-top:5px solid var(--gold)"><div class="t">GOOD TO KNOW</div><h3>Private and simple</h3><p style="margin-top:4px">Saved on this computer only. No student names. <b>Use on another computer</b> makes a link to move it.</p></div>
+ </div>
+ <div class="rule" style="margin-top:12px"><b>How long an Intervention group runs.</b> It is taught until the grade level group finishes its domain. Then everyone retakes the strand assessment and you check the groups again (page 4). If all your groups are on Intervention, follow the Intervention pathway's own schedule for that strand.</div>
+ <div class="strip">
+  <div class="card"><div class="t">AFTER SAVE</div><h3>One band for each group</h3><p style="margin-top:4px">My Teaching shows each group: its Your path step, the Upcoming assessment, Coming up, This week, and the lessons to the end of the domain. Fold or pin a band.</p></div>
+  <div class="tip"><b>CHANGE ANY TIME</b>Open <b>My Teaching → My groups</b> whenever a group needs a different pathway or pace. It helps to check these settings at every new unit, strand or domain.</div>
+ </div>
+ <div class="foot"><span>WRM: AWSAJ EDITION · JANUARY PD</span><span>TEACHING IN GROUPS · 2</span></div>
+</section>
+
+<!-- ============================================================ 3 -->
+<section class="page">
+ <div class="hero"><div class="lab">Teaching in groups · 3 of 4</div><h1>Run the lesson with <i>your groups</i></h1><p class="sub">The Short lesson cuts today's lesson to fit your groups. In the lesson: <b>More</b>, <b>Lesson menu</b>, then <b>Short lesson</b>.</p></div>
+ <div class="three">
+  <div class="card"><div class="t">WHOLE CLASS · FULL LESSON</div><h3>Full lesson</h3>
+   <div class="tl"><span style="flex:5;background:#D9731A">Warm</span><span style="flex:10;background:var(--tea)">I Do</span><span style="flex:10;background:var(--grn)">We Do</span><span style="flex:15;background:#B23A2E">You Do</span><span style="flex:5;background:#555;border:0">Exit</span></div>
+   <p>Everyone together. The instructional assistant sits with students who need it.</p></div>
+  <div class="card"><div class="t">2 GROUPS · ABOUT 20 MIN EACH</div><h3>Two groups</h3>
+   <div class="tl"><span style="flex:1;background:var(--rev)">Review</span><span style="flex:1;background:var(--tea);border:0">Teach</span></div>
+   <p>Teacher: Teach at the board. Instructional assistant: Review at a table. Swap at about 20 minutes.</p></div>
+  <div class="card"><div class="t">3 GROUPS · 15 MIN EACH</div><h3>Three groups</h3>
+   <div class="tl"><span style="flex:1;background:var(--rev)">Review</span><span style="flex:1;background:var(--tea)">Teach</span><span style="flex:1;background:var(--pra);border:0">Practice</span></div>
+   <p>Each group visits all three. Everyone meets you once.</p></div>
+ </div>
+ <h2 style="margin-top:12px">Set it up</h2>
+ <div style="display:grid;grid-template-columns:52mm 1fr;gap:10px;align-items:start">
+  <div class="shot"><img src="gi/lessonmenu.jpg" alt=""><span class="mk" style="left:5.5%;top:85%">1</span></div>
+  <div class="shot"><img src="gi/short.jpg" alt=""><span class="mk" style="left:51%;top:24%">2</span><span class="mk" style="left:2.5%;top:60%">3</span></div>
+ </div>
+ <p class="legend"><span class="num">1</span> More, Lesson menu, <b>Short lesson</b> &nbsp; <span class="num">2</span> Pick 2 groups or 3 groups &nbsp; <span class="num">3</span> Pick what Review does: A Review + Teach (default), B Get ready, C Mixed, D Teach + Practice, or My setup. Then <b>Print</b>.</p>
+ <h2 style="margin-top:10px">Three groups: the rotation</h2>
+ <div class="wheel">
+  <div></div><div class="h">ROUND 1 · 0 TO 15</div><div class="h">ROUND 2 · 15 TO 30</div><div class="h">ROUND 3 · 30 TO 45</div>
+  <div class="g"><i style="background:#E8897D"></i><span>Tigers<br><span style="font:600 10.5px Archivo;color:var(--mut)">Grade level · Standard</span></span></div><div class="c tea">Teach<small>with you</small></div><div class="c pra">Practice<small>on their own</small></div><div class="c rev">Review<small>with the instructional assistant</small></div>
+  <div class="g"><i style="background:#1F5FA8"></i><span>Lions<br><span style="font:600 10.5px Archivo;color:var(--mut)">Grade level · Priority</span></span></div><div class="c rev">Review<small>with the instructional assistant</small></div><div class="c tea">Teach<small>with you</small></div><div class="c pra">Practice<small>on their own</small></div>
+  <div class="g"><i style="background:var(--grn)"></i><span>Falcons<br><span style="font:600 10.5px Archivo;color:var(--mut)">Intervention · Fractions</span></span></div><div class="c pra">Practice<small>on their own</small></div><div class="c rev">Review<small>with the instructional assistant</small></div><div class="c tea">Teach<small>with you</small></div>
+ </div>
+ <p style="margin:0;font-size:11px;color:var(--mut)">Example names. Your groups come from My Teaching → My groups, and each group is taught its own pathway lesson.</p>
+ <div class="people" style="margin-top:8px">
+  <div class="pp tea"><b>Teacher · Teach</b><p>At the board. 9 slides in 15 minutes: Learn + I Do, We Do, You Do, Exit ticket.</p></div>
+  <div class="pp rev"><b>Instructional assistant · Review</b><p>At a table with the folded pages: warm-up, yesterday's practice.</p></div>
+  <div class="pp pra"><b>Students · Practice</b><p>The practice sheet. Nothing new: only what was taught.</p></div>
+ </div>
+ <div class="strip" style="margin-top:7px">
+  <div style="display:grid;grid-template-columns:34mm 1fr;gap:8px;align-items:start"><div class="shot"><img src="gi/timer.jpg" alt=""><span class="mk" style="left:19.5%;top:6%">T</span></div>
+   <p style="margin:0"><b>Stations timer:</b> the timer chip in the lesson parts row. Set 3 groups, 15 minutes, Repeat on. It shows where each group goes and calls the change with a sound.</p></div>
+  <div><div class="card"><div class="t" style="color:var(--blue)">PRINT BEFORE CLASS</div>
+    <p style="margin:5px 0 0"><span class="tick"></span>One student packet<br><span class="tick"></span>One adult set with the folded Review pages<br><span class="tick"></span>Homework paper</p>
+    <p style="margin:6px 0 0"><b>Not finished?</b> It goes home as homework and comes back in tomorrow's Review. After the lesson: <b>Taught</b> (or <b>Finish lesson</b>) for each group.</p></div></div>
+ </div>
+ <div class="foot"><span>WRM: AWSAJ EDITION · JANUARY PD</span><span>TEACHING IN GROUPS · 3</span></div>
+</section>
+
+<!-- ============================================================ 4 -->
+<section class="page">
+ <div class="hero"><div class="lab">Teaching in groups · 4 of 4</div><h1>Check pathways after each <i>strand assessment</i></h1><p class="sub">Each new domain starts with the strand assessment. Use it, with your class, to check each group's pathway. The site fills in a suggestion. You decide.</p></div>
+ <div class="flow">
+  <div class="fq"><div class="q">1 · Give it</div>The strand assessment before the new strand is first taught. Everyone, including any Intervention group.</div>
+  <div class="arr">→</div>
+  <div class="fq"><div class="q">2 · Weigh it up</div>The results with <b>class dynamics</b>. Who moved forward? Who still cannot access grade level?</div>
+  <div class="arr">→</div>
+  <div class="fq"><div class="q">3 · Keep or change</div>Answer the pop-up. Change a pathway, or open <b>My groups</b> to add or merge a group.</div>
+ </div>
+ <h2>When a new domain starts, one pop-up asks about every group</h2>
+ <div class="shot"><img src="gi/nextpop.jpg" alt="">
+  <span class="mk" style="left:2.5%;top:43.5%">1</span><span class="mk" style="left:36.5%;top:43.5%">2</span><span class="mk" style="left:2.5%;top:72.5%">1</span><span class="mk" style="left:34.4%;top:72.7%">2</span><span class="mk" style="left:2.2%;top:90%">3</span></div>
+ <p class="legend"><span class="num">1</span> <b>Continue</b>, or switch: grade level ↔ intervention &nbsp; <span class="num">2</span> Check the grade and pacing, or the strand and start grade &nbsp; <span class="num">3</span> <b>Confirm all groups</b> (or Ask me later)</p>
+ <div class="yn" style="margin-top:10px">
+  <div style="background:var(--grn)"><b>Groups still fit → Confirm</b>Each group continues on its pathway into the new domain.</div>
+  <div style="background:var(--rev)"><b>Something changed → Switch</b>Switch a group in the pop-up, or change it any time in <strong>My groups</strong>.</div>
+ </div>
+ <div class="strip" style="margin-top:0">
+  <div class="card"><div class="t" style="color:var(--blue)">THE CYCLE FOR EACH DOMAIN</div>
+   <p style="margin:6px 0 0"><b>Start</b> Strand assessment <span class="rq req">Required</span> → make or check groups<br><b>Each unit</b> Unit pre and post assessments, weekly quizzes <span class="rq">Suggested</span><br><b>End</b> Domain assessment <span class="rq req">Required</span> · strand assessment again <span class="rq">Suggested</span><br><b>Next domain</b> The pop-up → Confirm. Back to Your path step 2.</p>
+   <p style="margin:6px 0 0;color:var(--mut)">Each assessment has its own day. It does not count as a lesson day.</p></div>
+  <div><div class="rule"><b>Intervention groups.</b> Teach the lessons in order until the grade level group finishes its domain. Then everyone retakes the strand assessment, and you check again. All groups on Intervention? Follow that strand's Intervention schedule.</div>
+   <div class="tip" style="margin-top:8px"><b>STUCK?</b>Home: <b>Guides</b> (Keep your groups working, Move through a unit, When to give assessments). Every page: <b>How this works</b>.</div></div>
+ </div>
+ <div class="foot"><span>WRM: AWSAJ EDITION · JANUARY PD</span><span>TEACHING IN GROUPS · 4</span></div>
+</section>
+</body></html>

@@ -1648,6 +1648,8 @@
   // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
   const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
   window.AwsajFullscreen = () => {
+    // inside PD mode (pd-mode.html) the PD mode page goes full screen, so its bar stays (fullscreen-link.js pdHost)
+    try { const t = window.top; if (t !== window && t.AwsajPD && typeof t.AwsajPD.fullscreen === 'function') return t.AwsajPD.fullscreen(); } catch (e) { }
     if (document.fullscreenElement) return document.exitFullscreen();
     const el = document.documentElement;
     if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
@@ -2183,10 +2185,10 @@
     }, 60, 40, c);
   }
   const TOOLS = {
-    hundred: ['🔢 100 square', cfg => {
+    hundred: ['🔢 1 to 100 chart', cfg => {
       if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
-      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '1 to 100 chart';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
         const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
         let pick = COLS[0], down = false, mode = null;
@@ -2708,7 +2710,8 @@
     // a rectangle with sides up to 10: the geoboard; any other perimeter set-up: Walk the edge (tk/walkedge.js, Tim 18 Dec)
     perimeter: c => { const S = (c.sides || []).map(Number); if (S.length < 3 || !S.every(x => x > 0)) return null;
       if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || c.unknown != null) return Object.assign({}, c, { k: 'walkedge' });
-      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
+      const a = S[0], b = S[1], u = typeof c.units === 'string' ? c.units : typeof c.unit === 'string' ? c.unit : null;
+      return Object.assign({ k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }, u ? { unit: u } : {}); },
     // one rule: the Sorter (rule / not rule); 2 or 3 rules or a 2 × 2 grid: Sort circles (tk/sortcircles.js, Tim 17 Dec)
     venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
       return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
@@ -2740,11 +2743,16 @@
     if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
     if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
     return c; };
-  const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+  const bestParse = el => { let list = [], meta = {}, rd = null; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
     list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
     if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
       const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
+    // a rounding or an estimating problem: the Rounding tool first (Tim 22 Dec), when it can work through this very problem
+    // (tk/rounding.js reads the numbers on screen and its answer is the lesson's). It reads the screen, so nothing is saved
+    // in the lessons; a number line stays in the row, the last of more than three tools goes
+    if (!guideWhole && !el.closest('.gsupport') && !el.classList.contains('gstool') && TOOLS.rounding && !list.some(c => c.k === 'rounding') && window.AwsajRounding && (rd = window.AwsajRounding.setup(el))) {
+      list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     return { list, meta, src: el.dataset.src || 'best' }; };

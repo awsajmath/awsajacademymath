@@ -2774,10 +2774,10 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "5; 2; 0. 5; 20",
+    "answer": "5; 20; 5; 20",
     "accept": [
-     "5; 2; 0. 5; 20",
-     "5, 2, 0. 5, 20"
+     "5; 20; 5; 20",
+     "5, 20, 5, 20"
     ],
     "paper_answer": "20",
     "answer_full": "5 groups of 4 = 20. 5 × 4 = 20",
