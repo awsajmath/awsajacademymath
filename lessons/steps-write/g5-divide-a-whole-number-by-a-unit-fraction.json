@@ -149,17 +149,17 @@
   "answer": "3 ÷ 1/4 = 12. Check: 12 × 1/4 = 3."
  },
  "ido-2": {
-  "goal": "We find: how many hops of 1/5 from 0 to 2.",
+  "goal": "We find: how many jumps of 1/5 from 0 to 2.",
   "steps": [
    "Draw a number line from 0 to 2. Split each whole into 5 equal parts.",
    "Each part is 1/5. Hop 1/5 at a time from 0.",
-   "Each whole has 5 hops.",
+   "Each whole has 5 jumps.",
    "There are 2 wholes: 2 × 5.",
-   "So 2 × 5 = 10 hops, and 2 ÷ 1/5 = 10."
+   "So 2 × 5 = 10 jumps, and 2 ÷ 1/5 = 10."
   ],
-  "why": "Each whole has 5 hops of 1/5, so we count 2 groups of 5 hops.",
+  "why": "Each whole has 5 jumps of 1/5, so we count 2 groups of 5 jumps.",
   "say": [
-   "5 hops make 1 whole.",
+   "5 jumps make 1 whole.",
    "There are 2 wholes: 2 × 5.",
    "2 ÷ 1/5 = 10."
   ],
@@ -269,17 +269,17 @@
   "answer": "2 ÷ 1/4 = 8."
  },
  "youdo-3": {
-  "goal": "We find: how many hops of 1/3 from 0 to 4.",
+  "goal": "We find: how many jumps of 1/3 from 0 to 4.",
   "steps": [
    "Draw a number line from 0 to 4. Split each whole into 3 equal parts.",
    "Each part is 1/3. Hop 1/3 at a time from 0.",
-   "Each whole has 3 hops.",
+   "Each whole has 3 jumps.",
    "There are 4 wholes: 4 × 3.",
-   "So 4 × 3 = 12 hops, and 4 ÷ 1/3 = 12."
+   "So 4 × 3 = 12 jumps, and 4 ÷ 1/3 = 12."
   ],
-  "why": "Each whole has 3 hops of 1/3, so we count 4 groups of 3 hops.",
+  "why": "Each whole has 3 jumps of 1/3, so we count 4 groups of 3 jumps.",
   "say": [
-   "3 hops make 1 whole.",
+   "3 jumps make 1 whole.",
    "There are 4 wholes: 4 × 3.",
    "4 ÷ 1/3 = 12."
   ],
@@ -356,17 +356,17 @@
   "answer": "3 ÷ 1/5 = 15. There are 15 pieces."
  },
  "youdo-8": {
-  "goal": "We find: how many hops of 1/8 from 0 to 2.",
+  "goal": "We find: how many jumps of 1/8 from 0 to 2.",
   "steps": [
    "Draw a number line from 0 to 2. Split each whole into 8 equal parts.",
    "Each part is 1/8. Hop 1/8 at a time from 0.",
-   "Each whole has 8 hops.",
+   "Each whole has 8 jumps.",
    "There are 2 wholes: 2 × 8.",
-   "So 2 × 8 = 16 hops, and 2 ÷ 1/8 = 16."
+   "So 2 × 8 = 16 jumps, and 2 ÷ 1/8 = 16."
   ],
-  "why": "Each whole has 8 hops of 1/8, so we count 2 groups of 8 hops.",
+  "why": "Each whole has 8 jumps of 1/8, so we count 2 groups of 8 jumps.",
   "say": [
-   "8 hops make 1 whole.",
+   "8 jumps make 1 whole.",
    "There are 2 wholes: 2 × 8.",
    "2 ÷ 1/8 = 16."
   ],

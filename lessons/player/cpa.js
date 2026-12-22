@@ -183,7 +183,7 @@
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
-    const card = cardPicShown(box);   // multi-part look: its own picture stays, the step keeps its column
+    box.classList.toggle('cpa-ownpic', !!pic); const card = !pic && cardPicShown(box);   // multi-part look: the card's picture stays when the step has none of its own
     pic = card ? '' : pic || slidePic(st);
     box.querySelector('.ps-parts').innerHTML = pic;
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
@@ -206,7 +206,7 @@
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know');
-    box.classList.remove('cpa-nopic');
+    box.classList.remove('cpa-nopic', 'cpa-ownpic');
     if (!P0 && !st.pre.fold.length) return;
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
@@ -259,7 +259,7 @@
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
-    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
+    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
       + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${esc(x)}</span>`).join('')}` : '')

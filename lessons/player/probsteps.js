@@ -3467,7 +3467,13 @@
     // M12: a missing addend or subtrahend is found with the inverse (or counted on in jumps of 1 when the gap is 8 or less)
     let inv = null; if (!dcm) { try { inv = invModel(src); } catch (e) { } if (inv) { words = false; delete S.words[it.q]; S.inv = S.inv || {}; S.inv[it.q] = inv.inv; } }
     if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
-    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src)); } finally { SKIPN = 0; }
+    // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
+    // a number pattern, "10 o'clock" a clock, "count" numbered the shaded squares, "look across from the top" ringed the title)
+    const own = src.from === 'write' && !src.example ? ownPicOf(it, src) : null;
+    if (own && own.all) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
+    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; }
+    if (own && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
+    if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
     // the card's own picture
@@ -3490,7 +3496,7 @@
         // L5: a skip count line that does not fit goes back to the picture the problem had without it (groups, the card's own)
         const back = model.parts.some(p => p && p.wskip) ? (() => { try { return buildModel(src); } catch (e) { return null; } })() : null;
         if (back && !(back.kind === 'parts' && back.parts.some(p => p && p.vis === 'hops'))) model = back;
-        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || '' }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
+        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || seeOf(it, src) }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
     } } catch (e) { }
     // draw what the words say (quality check, 11 Dec): "Count on 9, 10, 11, 12" is four jumps of 1, not one +4; "Get to
     // 10" breaks a jump across the ten at 10 (8 + 7: +2 to 10, then +5)
@@ -3543,12 +3549,12 @@
           if (keyN.length === 1 && !near(keyN[0], wp.end) && near(keyN[0], tot)) { wp.blank = 'b'; wp.ans = tot; }   // the answer is the jump ("how many more")
           const m2 = { kind: 'parts', parts: [wp] }, d2 = { src, model: m2, plan: plan(m2, src.steps), it };
           if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
-      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
+      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src) }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
       const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
-      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
@@ -3586,7 +3592,7 @@
     if (src.example) return;
     if (src.prompt === text) src.prompt = shownText;
     const a0 = ansShow(src.answer);
-    if (src.from === 'guide' || src.from === 'own') { const a = shownAns.replace(/^\s*answer:\s*/i, ''); if (src.answer === ans.replace(/^\s*answer:\s*/i, '')) src.answer = a; }
+    if (src.from === 'guide' || src.from === 'own' || (src.from === 'write' && /\u2044/.test(shownAns))) { const a = shownAns.replace(/^\s*answer:\s*/i, ''); if (src.answer === ans.replace(/^\s*answer:\s*/i, '')) src.answer = a; }
     const a1 = ansShow(src.answer);
     if (src.from === 'guide' && !src.lesson) {
       const g = guideSteps(it.q, true);
@@ -3986,7 +3992,7 @@
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
     const vis0 = data.model.kind === 'parts' ? (data.model.parts[0] || {}).vis : data.model.vis || data.model.kind, ownPic = !/^(chips|eq|count|groups|b10|pv|column|shift)$/.test(vis0 || '');
-    if (!data.src.example && !ownPic) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
+    if (!data.src.example && !ownPic && !data.model.noCard) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
       // a column problem drawn in its own place value grid (H T O): the steps draw that same column big, so not twice
       // (quality check, 11 Dec: the grid took the room and the column shrank)
       if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O|^O\s*(Tth|t\s*h(?![a-z]))/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
@@ -4011,6 +4017,23 @@
   }
   // the answer box of the problem line: the slide's own joined digit box (its digits empty until the step that fills it),
   // never a "□" glyph; a problem with no box of its own gets one like it (one cell per digit of the answer)
+  // the picture for a Write it that reads the card: the card's own, else the type's See it picture (never one that shows the answer);
+  // all: no other drawing at all, for a table or a chart
+  const OWN_ALL = /^(tables-data|bar-chart|line-graph|pie-chart)$/, OWN_PIC = /^(symmetry|measure-angles|roman-numerals|times-as-many|mult-div-decimals|divide-fractions)$/;
+  const modelVis = m => !m ? '' : m.kind === 'parts' ? (m.parts[0] || {}).vis || '' : m.vis || m.kind;
+  function ownPicOf(it, src) {
+    let cp = null; try { cp = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; } catch (e) { }
+    if (!cp || !(OWN_ALL.test(cp.type || '') || OWN_PIC.test(cp.type || ''))) return null;
+    return { all: OWN_ALL.test(cp.type), html: cardPicHTML(it) || seePicHTML(src, cp) };
+  }
+  // no card picture at all: the type's See it picture stays beside the written words, so the half is never empty
+  function seeOf(it, src) { if (src.from !== 'write' || src.example) return ''; try { const cp = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; return cp ? seePicHTML(src, cp) : ''; } catch (e) { return ''; } }
+  function seePicHTML(src, cp) {
+    const key = nums(ansCore(src.answer || '')), plain = h => { const d = document.createElement('div'); d.innerHTML = h; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()); };
+    const L = (cp.lines || []).concat(cp.fold || []).filter(x => x.pic && x.stage === 'see');
+    for (let i = L.length - 1; i >= 0; i--) { let h = ''; try { h = L[i].pic(); } catch (e) { } if (h && /<svg/.test(h) && !plain(h).some(t => key.some(x => nums(t).some(y => near(x, y))))) return h; }
+    try { return L.length ? L[0].pic() || '' : ''; } catch (e) { return ''; }   // every one has the answer's number in it (4 + 4): the first, it shows the problem only
+  }
   function ansVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
@@ -4029,6 +4052,8 @@
     if (fa && bm) { const P = data.src.prompt, bf = P.slice(0, bm.index), af = P.slice(bm.index + 1);
       if (/^\s*\u2044/.test(af) && !/\u2044\s*$/.test(bf)) return fa[1];
       if (/\u2044\s*$/.test(bf) && !/^\s*\u2044/.test(af)) return fa[2]; }
+    // two or more fractions, two boxes each (□⁄□ and □⁄□ keyed "1⁄10. 1⁄27.")
+    const fs = [...String(a).matchAll(/(\d+)\s*\u2044\s*(\d+)/g)].flatMap(m => [m[1], m[2]]); if (fs.length > 2 && fs.length === (data.it.boxes || []).length && (String(data.src.prompt || '').match(/□\s*\u2044\s*□/g) || []).length * 2 === fs.length) return fs[i];
     // one answer per box ("□ × □ = □" keyed "4, 3, 12"): box i gets its own part, never the whole list
     const nb = (String(data.src.prompt || '').match(/□/g) || []).length, parts = String(a).split(/\s*[,;]\s+/);
     if (nb > 1 && parts.length === nb) return parts[i];
@@ -4038,6 +4063,9 @@
     const sgn = (s, k) => { const b2 = [...String(data.src.prompt || '').matchAll(/□/g)][k], af = b2 ? String(data.src.prompt).slice(b2.index + 1) : '';
       return /[<>]/.test(s) && !/^\s*=/.test(af) ? /[<>]/.exec(s)[0] : ''; };
     if (nbx > 1 && seg.length === nbx && seg.every((s, k) => sgn(s, k) || /^[\d,.]+$/.test(ansCore(s)))) return sgn(seg[i], i) || ansCore(seg[i]);
+    // several boxes, each after its own "300 = □": what the written last step says it equals ("So 300 = CCC and 500 = D.")
+    if (nbx > 1 && data.src.from === 'write' && bm) { const pre = /([A-Za-z\d,.]+)\s*=\s*$/.exec(String(data.src.prompt).slice(0, bm.index)), L = String((data.src.steps[data.src.steps.length - 1] || {}).text || '');
+      if (pre) { const m2 = new RegExp('(?:^|[^\\w,.])' + pre[1].replace(/[.]/g, '\\.') + '\\s*=\\s*([A-Za-z\\d][\\w,.]*?)[.,;]?(?=\\s|$)(?!\\s*[×÷+−])').exec(L); if (m2) return m2[1]; } }
     if (i === 0 && !(/\u2044/.test(a) && (data.it.boxes || []).length > 1)) return a;   // a mixed number over its boxes (□ □⁄□): 3, 3, 4
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
   }
@@ -4184,6 +4212,7 @@
     return out;
   }
   // what a step does, short, for its label in the picture: its change ("= 12", "4 tens") or the last number phrase of its words
+  const HALF = /\s(?:a|all|an|and|are|as|at|back|between|by|can|do|does|each|equal|fit|fits|for|from|go|goes|has|have|if|in|into|is|it|long|make|makes|means|more|less|must|not|of|on|or|other|over|so|stays?|than|that|the|then|times|to|under|up|was|were|will|with)$/i;
   function calloutOf(s0) {
     const c = clean(s0.change || ''); if (c && c.length <= 28) return c;
     const t0 = clean(s0.text || ''), ft = /\bfrom\s+(\d+)\s+to\s+(\d+)\b/i.exec(t0);
@@ -4196,10 +4225,22 @@
     const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
     if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
     if (eq && eq[0].trim().length <= 28) return eq[0].trim();
-    const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1];
-    return t.length <= 28 ? t : t.split(/\s+/).slice(0, 4).join(' ') + ' ...';
+    // its last number with its unit ("5 students"), never half a phrase ("1 for", "2 and", "3 are"); a long step in words only: no label
+    const ns = (t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')) || []).filter(x => !HALF.test(x)); if (ns.length) return ns[ns.length - 1];
+    return t.length <= 28 ? t : '';
   }
   // a label in a band added under the drawing (the viewBox grows, nothing moves)
+  // the last step beside the card's own picture: the answer, when it is one short thing with no fraction (a label cannot stack one)
+  // and the picture does not show it already
+  function ownLabel(data, c) {
+    const t = ansCore(data.src.answer).split(/\.\s/)[0].replace(/\.$/, '').trim(), last = String((data.src.steps[data.src.steps.length - 1] || {}).text || '');
+    if (!t || t.length > 28 || /[\u2044\/]/.test(t + last)) return '';
+    const ends = [...last.matchAll(/=\s*(QR\s*)?([^\s=,;]+?)[.,;]?(?=\s|$)(\s*[×÷+−])?/g)];
+    if (ends.some(m => m[3]) || new Set(ends.map(m => m[2])).size > 1) return '';   // 2 answers, or an equation as the answer: the words say it
+    const d = document.createElement('div'); d.innerHTML = c ? c.svg : '';
+    const n = nums(t), tx = [...d.querySelectorAll('text')].map(e => e.textContent.trim());
+    return tx.includes('?') && n.length === 1 || tx.some(x => x === t) ? '' : t;
+  }
   function callout(svg, lab, role) {
     const m = /viewBox="([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+)"/.exec(svg); if (!m) return svg;
     const [x, y, w, h] = m.slice(1).map(Number), sz = Math.max(w, h * 1.6) * 0.034, band = sz * 2.2;
@@ -4219,7 +4260,7 @@
     // every step changes the picture (Tim, 5 Dec, night): a step whose drawing is the same as the step before shows what it
     // does in the picture itself (its number or words in a gold label under the drawing)
     if (prev && prev.map(x => x.svg).join('') === now.map(x => x.svg).join('')) {
-      const c = now.find(x => x.cur) || now[now.length - 1], s0 = data.src.steps[k] || {}, lab = calloutOf(s0);
+      const c = now.find(x => x.cur) || now[now.length - 1], s0 = data.src.steps[k] || {}, lab = data.model.own ? (k === M - 1 ? ownLabel(data, c) : /[=<>]/.test(s0.text || '') ? calloutOf(s0) : '') : calloutOf(s0);
       if (c && lab) c.svg = callout(c.svg, lab, k === M - 1 ? 'res' : 'now');
     }
     let h = now.map(x => x.head + x.svg + x.tail).join('');
@@ -4231,7 +4272,9 @@
     const mg = MGC[st.it.q] || {};
     const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
     // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
-    try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null;
+    // (more than one "?" beside written steps: 2 answers or a fraction's 2 parts, so they stay "?", the answer is in the words)
+    const manyQ = data.src.from === 'write' && data.model.kind === 'words' && [...box.querySelectorAll('.ps-parts svg text')].filter(t => t.dataset.psQ != null || t.textContent.trim() === '?').length > 1;
+    try { const qa = ansNums.length === 1 && !manyQ && !/\u2044/.test(ansCore(data.src.answer)) ? fmt(ansNums[0]) : null;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
