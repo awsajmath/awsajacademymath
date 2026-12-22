@@ -1,5 +1,5 @@
 {
- "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "about": "CCSS domain assessment items for the Forms generator: blank items and keys only, no student data. One assessment for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
  "unit": "DOMAIN.G4.OA",
  "name": "Operations and Algebraic Thinking",
  "grade": "G4",
@@ -25,7 +25,7 @@
  ],
  "versions": {
   "domain": {
-   "name": "Domain exam (all pacings)",
+   "name": "Domain assessment (all pacings)",
    "lessons_per_week": null,
    "lessons": [
     {
@@ -584,10 +584,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24; 168",
+       "answer": "168; 168",
        "accept": [
-        "24; 168",
-        "24, 168"
+        "168; 168",
+        "168, 168"
        ],
        "paper_answer": "24 × 7 = 168 eggs",
        "answer_full": "24 × 7 = 168 eggs",
@@ -636,10 +636,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "96; 24",
+       "answer": "24; 24",
        "accept": [
-        "96; 24",
-        "96, 24"
+        "24; 24",
+        "24, 24"
        ],
        "paper_answer": "96 ÷ 4 = 24 stickers",
        "answer_full": "96 ÷ 4 = 24 stickers",

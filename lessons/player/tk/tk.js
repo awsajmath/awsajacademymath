@@ -346,13 +346,16 @@
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
+    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && ctx.mode === 'show' && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
+    eqFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
     if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
     // a tool laid out for its room (def.fluid): drawn again when the room's width changes (never for a height change)
     if (def.fluid && ctx._rw != null && (Math.abs(aw - ctx._rw) > 1 || (def.fluid === 'both' && Math.abs(ah - ctx._rh) > 8)) && !ctx._rq) {
-      ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (LIVE.has(ctx) && ctx.root.isConnected) ctx.draw(); });
+      ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (!LIVE.has(ctx) || !ctx.root.isConnected) return; animAgain(ctx); ctx.draw(); });
     }
     let w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
     // A+ grows the picture by growing its room (tool audit A8): the window, tab, band or split is z times bigger
@@ -666,6 +669,10 @@
     // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
     // 9 cm by 4 cm rectangle, no Show me)
     if (pick && pick.classList.contains('sfocus')) { const el = sheetProb(pick); if (el) return el; }
+    // a line of the You Do answers page has the words only: its own slide also has the picture ("75°"), so it is read from there
+    if (pick && pick.closest('.ylist.ans')) {
+      try { const q = window.AwsajPlayer.currentProblem(), m = q && document.querySelector('#stage section .pm[data-q="' + q.key + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; } catch (e) { /* the line itself */ }
+    }
     if (pick) return pick;
     const sec = document.querySelector('#stage section.on'); if (!sec) return null;
     const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell');
@@ -680,6 +687,8 @@
     } catch (e) { return null; }
   }
   // text with stacked fractions written a/b (nav.js cleanText loses the slash)
+  // where a problem's answer is written: the slide's answer line, the end of a You do line, a warm-up's answer (never the problem's words)
+  const ANSQ = '.answer, .ylist .a, .wansv';
   function textOf(el, keepAns, noPic) {
     if (!el) return '';
     const c = el.cloneNode(true);
@@ -687,7 +696,10 @@
     if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
     // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
     c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip').forEach(x => x.remove());
-    if (!keepAns) c.querySelectorAll('.answer').forEach(x => x.remove());
+    // the slide's color bar (I Do, the lesson's title) is not the problem's words
+    [...c.children].forEach(x => { if (x.classList.contains('bar')) x.remove(); });
+    if (!keepAns) c.querySelectorAll('.answer, .a.stephide, .ylist .a, li > .q ~ .a, .wansv').forEach(x => x.remove());
+    c.querySelectorAll('.st, .yw, .sch, svg').forEach(x => { x.before(document.createTextNode(' ')); x.after(document.createTextNode(' ')); });
     // blocks are separate lines ("Find 7 + 3." then "7 + 3 =" is not 3.7 + 3)
     c.querySelectorAll('div, p, li, td, th, h1, h2, h3, h4, br, button').forEach(x => x.after(document.createTextNode(' ')));
     c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
@@ -698,10 +710,14 @@
     const out = []; String(t || '').replace(/(\d+\s+\d+\/\d+|\d+\/\d+|\d[\d,]*(?:\.\d+)?|\.\d+)/g, m => { const v = parseNum(m.replace(/\s+/, ' ')); if (Number.isFinite(v)) out.push(v); return m; });
     return out;
   }
+  // the printed answer with its working ("6 × 2 = 12; 5 × 1 = 5; 12 + 5 = 17"): never shown, a plan reads the order of its steps from it
+  function probWork(el) {
+    el = el || probEl(); return el ? [...el.querySelectorAll(ANSQ)].map(x => textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim() : '';
+  }
   function answersOf(rec, cfg) {
     const a = [];
     if (rec && rec.answer != null) (Array.isArray(rec.answer) ? rec.answer : [rec.answer]).forEach(x => a.push(...numsIn(String(x))));
-    if (!a.length) { const el = probEl(), an = el && (el.querySelector('.answer') || (el.matches && el.matches('.answer') ? el : null)); if (an) a.push(...numsIn(textOf(an, true).replace(/^\s*Answer\s*:?/i, ''))); }
+    if (!a.length) { const el = probEl(), an = el && (el.querySelector(ANSQ) || (el.matches && el.matches('.answer') ? el : null)); if (an) a.push(...numsIn(textOf(an, true).replace(/^\s*Answer\s*:?/i, ''))); }
     void cfg; return a;
   }
   function givensOf(rec) {
@@ -717,8 +733,10 @@
   const near = (a, b) => Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(a));
   function prepare(key, cfg, rec) {
     const def = DEFS[key]; if (!def || !def.hideAnswer) return cfg;
-    const ans = answersOf(rec, cfg), giv = givensOf(rec);
+    let ans = answersOf(rec, cfg); const giv = givensOf(rec);
     if (!ans.length) return cfg;
+    // "50 cm (3 m = 300 cm; 300 ÷ 6 = 50)": the working in brackets is not the answer, its numbers stay in the set-up
+    if (!(rec && rec.answer != null)) { const w = probWork(), out = numsIn(w.replace(/\([^()]*=[^()]*\)/g, ' ')); if (/\([^()]*=/.test(w) && out.length === 1) ans = out; }
     // A.hit(v): v is the problem's answer and not a number the problem gives
     const A = { vals: ans, gives: giv, hit: v => { const x = typeof v === 'number' ? v : parseNum(v); return Number.isFinite(x) && ans.some(a => near(a, x)) && !giv.some(g => near(g, x)); } };
     try { return def.hideAnswer(norm(cfg), A) || cfg; } catch (e) { return cfg; }
@@ -869,7 +887,7 @@
     // exA: a missing FIRST number ("? × 2 = 14", "□ + 5 = 9"); kept apart from ex so the tools that read ex stay as they are
     const ma = String(words).replace(/[□_]+/g, ' ? ').match(/(?<![\d.,])\?\s*([+\-−–×÷x])\s*(\d[\d,]*(?:\.\d+)?)\s*=\s*(\d[\d,]*(?:\.\d+)?)(?![\d.,]\d|\s*[+\-−–×÷])/);
     const exA = ma ? { a: null, op: OPS[ma[1]], b: parseNum(ma[2]), r: parseNum(ma[3]), miss: 'a' } : null;
-    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
+    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), work: probWork(el), gives: givensOf(rec), grade: grade() };
   }
   function replan(ctx, keep) {
     stopAnim(ctx);
@@ -899,7 +917,7 @@
     const st = ctx.stp; if (!st) return;
     stopAnim(ctx);
     const fwd = i === st.i + 1, step = st.list[i - 1];
-    if (fwd && step && step.anim && !RM()) ctx._anim = () => { ctx.hop = step.anim(ctx) || null; };
+    if (fwd && step && step.anim && !RM()) ctx._anim = ctx._animF = () => { ctx._animT = performance.now(); ctx.hop = step.anim(ctx) || null; };
     goStep(ctx, i);
   }
   // Play steps in Show me (Tim, 12 Dec): the steps go on by themselves, a step with a hop gets time to finish; it stops at
@@ -912,9 +930,15 @@
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
       goDemo(ctx, st.i + 1);
       if (st.i >= st.list.length) { st.play = false; return paintDemo(ctx); }
-      const nx = st.list[st.i]; st.t = setTimeout(tick, nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs);
+      const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
+      st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
     if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }
+  }
+  // the room changed while a step was moving (its words made the step card taller): the new drawing moves from the start too
+  function animAgain(ctx) {
+    const h = ctx.hop, f = ctx._animF; if (!h || !f || performance.now() - ctx._animT > (h.ms || 1200)) return;
+    if (h.stop) { try { h.stop(); } catch (e) { /* */ } } ctx.hop = null; ctx._anim = f;
   }
   function stopAnim(ctx) { ctx._anim = null; if (ctx.hop && ctx.hop.stop) { try { ctx.hop.stop(); } catch (e) { /* */ } } ctx.hop = null; }
   function setMode(ctx, m) {
@@ -960,6 +984,14 @@
       (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+  }
+  // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
+  function eqFit(ctx) {
+    const e = ctx.v.mrow.querySelector('.wy-eqn'); if (!e) return;
+    e.style.removeProperty('--eqs'); const r = ctx.root.classList;
+    if (!e.firstChild || !r.contains('wy-dmon') || !r.contains('dmstack') || r.contains('narrow') || !e.clientWidth) return;
+    e.style.justifyContent = 'flex-start'; const w = e.scrollWidth, c = e.clientWidth; e.style.justifyContent = '';
+    if (w > c) e.style.setProperty('--eqs', Math.max(0.55, c / w * 0.94).toFixed(3));
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
      own tool?"): def.swap(ctx) -> { k, label, title, ic, cfg } or null. One small button in the switch row; it opens that

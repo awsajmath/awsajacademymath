@@ -1515,10 +1515,31 @@ def _line_answers(w, a):
     return ans if len(ans) == len(re.findall(r'<span class="box( sm| dgt)?"></span>', w)) else []
 
 
+def _sums_ok(w, ans):
+    """True when no number sentence of w is false with ans in its boxes ("1 + 7 = 7")."""
+    from fix_box_sums import false_sums, page_lines
+    it = iter(ans)
+    h = re.sub(r'<span class="box( sm| dgt)?"></span>', lambda m: f'<span class="box" data-an="{next(it)}"></span>', w)
+    return not any(false_sums(ln) for ln in page_lines(h))
+
+
+def _true_answers(w, a, ans):
+    """ans, when it makes every number sentence of w true. Else the numbers next to each other in the answer that do
+    ("6 + 1 = 7. 7 marbles." and three boxes: 6, 1, 7). Else [] and the boxes stay plain: a wrong number never shows."""
+    if _sums_ok(w, ans): return ans
+    toks, n = _an_tokens(a), len(ans)
+    tries = [_line_answers(w, a)] + [toks[i:i + n] for i in range(len(toks) - n + 1)]
+    if re.search(r'Answer:', w): tries += [[t] * n for t in reversed(toks)]          # "24 × 7 = [ ]  Answer: [ ] eggs"
+    for c in tries:
+        if len(c) == n and _sums_ok(w, c): return c
+    return []
+
+
 def annotate_answers(p):
     """Mark each answer box in p['work'] / p['q'] with its answer (data-an), read from p['a'] (numbers only; fractions,
     words and expressions are left as they are). One box: the real answer (_one_answer). Several boxes: only when the
-    answer has exactly one new number per box (in order)."""
+    answer has exactly one new number per box (in order). A number sentence is never filled so that it is false
+    (_true_answers)."""
     p = dict(p)
     for key in ('work', 'q'):                     # boxes the defs sized by hand are sized by the renderer (it can then see them)
         if isinstance(p.get(key), str) and 'class="box' in p[key]:
@@ -1558,7 +1579,7 @@ def annotate_answers(p):
         if len(boxes) == 1: ans = [_one_answer(w, a, seen, new)] if new else []
         elif len(new) == len(boxes): ans = new
         else: ans = _line_answers(w, a)           # "7,000 − [ ] = [ ]": the answer's own "7,000 − 6,000 = 1,000"
-        if not ans: continue
+        ans = ans and _true_answers(w, a, ans)
         if not ans: continue
         it = iter(ans)
         out[key] = re.sub(r'<span class="box( sm| dgt)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-an="{next(it)}"></span>', w)
