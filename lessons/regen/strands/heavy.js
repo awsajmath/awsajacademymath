@@ -15,7 +15,7 @@
  *    letter beside each), 'pk' (PK_Compare_mass: _pk_a.side, the things side by side, no boxes); hv_hands copies
  *    _pk_b1.held (the arms, the red arrow beside the heavy hand, the _pk_a.pkpic drawings hanging from the hands).
  *  - How the answer is known: a fixed heavy-to-light list. K (Tim's list): car, melon, bucket of water, book, can,
- *    apple, crayon, clip, balloon. PK (the PK lessons' own things): brick, stone, suitcase, melon, bucket of apples,
+ *    apple, crayon, clip, balloon. PK (the PK lessons' own things; real weights, 22 Dec): suitcase, melon, bucket of apples, brick, stone,
  *    book, apple, teddy, key, (an empty box), letter, leaf, feather, balloon. Pairs are only drawn far apart on the
  *    list (3 places or more: never "book or can?"). In the hands picture the heavy thing's hand is down.
  *  - The ladder lives in the pictures:
@@ -101,7 +101,7 @@
   // the heavy-to-light lists (rank 0 is the heaviest). 'gift' (an empty box) is only drawn as Harder A's big light thing
   var LIST = {
     k: ['car', 'melon', 'bucket', 'book', 'can', 'apple', 'crayon', 'clip', 'balloon'],
-    pk: ['brick', 'stone', 'suitcase', 'melon', 'bucket', 'book', 'apple', 'teddy', 'key', 'gift', 'letter', 'leaf', 'feather', 'balloon']
+    pk: ['suitcase', 'melon', 'bucket', 'brick', 'stone', 'book', 'apple', 'teddy', 'key', 'gift', 'letter', 'leaf', 'feather', 'balloon']
   };
   var EASY = { k: 5, pk: 7 }, NEAR = { k: [3, 4], pk: [3, 5] };
   // Harder A: a big light thing beside a small heavy thing

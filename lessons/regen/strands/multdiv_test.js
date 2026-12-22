@@ -450,7 +450,8 @@ const raw = {
     const q = /^Share (\d+) ([a-z]+) between (\d+) teddies\. Find (how many each|the left over)\.$/.exec(p.prompt);
     check(!!q, 'multdiv_pkshare: the prompt reads as expected');
     const tot = +q[1], g = +q[3], left = q[4] !== 'how many each';
-    check(counters(p.picture, RED) === tot && count(p.picture, /data-teddy="1"/g) === g, 'multdiv_pkshare: the picture shows the things and the teddies');
+    const DRAWN = { shells: 'shell', buttons: 'button', dates: 'date', strawberries: 'strawberry', cookies: 'cookie', apples: 'apple' };
+    check(count(p.picture, new RegExp('data-obj="' + DRAWN[q[2]] + '"', 'g')) === tot && count(p.picture, /data-teddy="1"/g) === g, 'multdiv_pkshare: the picture shows the things and the teddies');
     check(p.frame === (left ? '[] left over' : '[] each') && (left ? tot % g > 0 : tot % g === 0), 'multdiv_pkshare: fair share, or some left over');
     return { answer: [String(left ? tot % g : tot / g)], score: [tot <= 5 ? 0 : tot <= 7 ? 1 : tot <= 10 ? 2 : 3] };
   },

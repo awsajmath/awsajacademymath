@@ -566,6 +566,8 @@ def ask_params(t, text, P):
             P["ask"] = "tf"
         elif YN_RX.search(text):
             P["ask"] = "yesno"
+        if t == "tiny_count" and re.search(r"\bcounts back\b", text):
+            P["back"] = True  # the lesson counts back, so every level does
     elif t.startswith("tf_") and YN_RX.search(text) and not TF_RX.search(text):
         P["ask"] = "yesno"
     elif t == "yn_equiv":

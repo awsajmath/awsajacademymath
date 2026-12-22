@@ -1233,7 +1233,7 @@
             : { text: 'Count the ones not crossed out.', change: v.b + ' crossed out', say: 'Do not count the crossed out ones.' })
             : { text: add ? 'Count on with your fingers.' : 'Count back with your fingers.', change: (add ? 'count on ' : 'count back ') + v.b, say: 'One finger for each.' },
           { text: 'Write the answer under the line.', change: v.a + ' ' + sym(v.op) + ' ' + v.b + ' = ' + ans, say: v.a + (add ? ' add ' : ' take away ') + v.b + ' is ' + ans + '.' }],
-        mistake: add ? (v.a + v.b + 1 <= 6 ? (ans + 1) + ' = counted one object twice.' : (ans - 1) + ' = missed one object.') : (v.a + v.b) + ' = added, not taken away.',
+        mistake: add ? (v.a + v.b + 1 <= 6 ? (ans + 1) + ' = counted 1 too many.' : (ans - 1) + ' = counted 1 too few.') : (v.a + v.b) + ' = added, not taken away.',
         meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans), pic: pic }
       };
     }
@@ -2216,9 +2216,9 @@
     if (kind === 'counter') return counter(x, y, s, k ? YEL : RED);
     return Regen.drawObj(kind, x, y, s);
   }
-  function kpGroup(kind, n, cx, cy, w, h, s, k, name) {
+  function kpGroup(kind, n, cx, cy, w, h, s, k, name, cols) {
     // n objects in rows of up to 4 (5 in a long row), centered in a w x h box
-    var per = Math.max(1, Math.min(n, w / s >= 5.5 ? 6 : 4)), rows = Math.ceil(n / per) || 1, out = '<g data-part="' + name + '">';
+    var per = Math.max(1, Math.min(n, cols || (w / s >= 5.5 ? 6 : 4))), rows = Math.ceil(n / per) || 1, out = '<g data-part="' + name + '">';
     for (var i = 0; i < n; i++) {
       var inRow = Math.min(per, n - Math.floor(i / per) * per), col = i % per, row = Math.floor(i / per);
       out += kpObj(kind, cx + (col - (inRow - 1) / 2) * s * 1.1, cy + (row - (rows - 1) / 2) * s * 1.1, s, k);
@@ -2256,7 +2256,7 @@
       var n = k === 1 ? v.a : v.b;
       body += '<circle cx="' + C[k][0] + '" cy="' + C[k][1] + '" r="' + R + '" fill="#fff" stroke="#222" stroke-width="3"/>';
       if (P.show === 'numbers') body += '<g data-part="part' + k + '"><text x="' + C[k][0] + '" y="' + (C[k][1] + 17) + '" text-anchor="middle" font-size="48" font-weight="700" ' + F + '>' + n + '</text></g>';
-      else body += kpGroup(set[0][k - 1], n, C[k][0], C[k][1], 110, 110, n > 6 ? 26 : n > 4 ? 30 : 36, k - 1, 'part' + k);
+      else body += kpGroup(set[0][k - 1], n, C[k][0], C[k][1], 110, 110, n > 9 ? 22 : n > 6 ? 26 : n > 4 ? 30 : 36, k - 1, 'part' + k, n > 9 ? 4 : n > 4 ? 3 : 2);   // inside the circle
     });
     return svgWrap(W, Hh, body, 'part-whole model');
   }
@@ -2389,7 +2389,7 @@
       var f = P.form || 'xleft', obj = P.obj || 'apple', w = v.w, k = v.k, rest = w - k, noun = function (n) { return Regen.objNoun(obj, n); };
       var Q = {
         xleft: ['Draw an X on ' + k + ' ' + noun(k) + '. Circle how many are left.', rest, 'Draw ' + k + ' X.', 'Count the ones with no X.'],
-        more: ['Draw ' + k + ' more counters. Circle how many now.', w, 'Draw ' + k + ' more.', 'Count them all.'],
+        more: ['Draw ' + k + ' more counter' + (k === 1 ? '' : 's') + '. Circle how many now.', w, 'Draw ' + k + ' more.', 'Count them all.'],
         start: ['Start with ' + rest + '. Add ' + k + ' more. Circle how many now.', w, 'Add ' + k + ' more.', 'Count them all.'],
         added: ['Count the yellow counters. Circle how many were added.', k, 'Find the yellow ones.', 'Count only the yellow.'],
         taken: ['Count the empty circles. Circle how many were taken away.', k, 'Find the empty circles.', 'Count only the empty circles.'],
@@ -2397,7 +2397,7 @@
         tomake: ['There ' + (rest === 1 ? 'is 1 ' : 'are ' + rest + ' ') + noun(rest) + '. Draw more ' + noun(2) + ' to make ' + w + '.', k, 'Count on from ' + rest + ' to ' + w + '.', 'Count what you drew.'],
         objmore: ['There ' + (rest === 1 ? 'is 1 ' : 'are ' + rest + ' ') + noun(rest) + '. Draw ' + k + ' more.', w, 'Draw ' + k + ' more.', 'Count them all.'],
         color: ['First ' + rest + '. Now ' + w + '. Color yellow counters to make ' + w + '.', k, 'Count on from ' + rest + ' to ' + w + '.', 'Count the yellow ones.'],
-        xtaken: ['First ' + w + '. Now there are ' + rest + '. Draw an X on the ones taken away.', k, 'Count back from ' + w + ' to ' + rest + '.', 'Count the X.']
+        xtaken: ['First ' + w + '. Now there ' + (rest === 1 ? 'is' : 'are') + ' ' + rest + '. Draw an X on the ones taken away.', k, 'Count back from ' + w + ' to ' + rest + '.', 'Count the X.']
       }[f];
       var ansN = Q[1], cards = !!v.cards, meta = { w: w, k: k, max: w };
       var why = {}; why[w] = 'counted them all'; why[k] = f === 'xleft' ? 'counted the ones with an X' : 'counted the ones added or taken'; why[rest] = 'counted the first ones only';
@@ -2410,7 +2410,7 @@
       };
       if (cards) {
         core.ans = [String(ansN)];
-        core.choices = { style: 'circle', items: v.cards.map(String), right: v.cards.indexOf(ansN), why: v.cards.map(function (x) { return x === ansN ? '' : (why[x] || 'counted wrong') + '.'; }) };
+        core.choices = { style: 'circle', items: v.cards.map(String), right: v.cards.indexOf(ansN), why: v.cards.map(function (x) { return x === ansN ? '' : (why[x] || 'counted wrong'); }) };
         core.picture = pkScene(Object.assign({}, v, { cards: null }), P, false);
       } else core.ans = [String(ansN)];
       if (['more', 'start', 'xleft', 'tomake', 'objmore', 'color', 'xtaken'].indexOf(f) >= 0) meta.keyPicture = pkScene(Object.assign({}, v, { cards: null }), P, true);

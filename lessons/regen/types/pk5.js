@@ -27,6 +27,7 @@
   var Regen = (typeof module !== 'undefined' && module.exports) ? require('../regen.js') : root.Regen;
   var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, svgWrap = K.svgWrap, fmt = K.fmt;
   var RED = '#e04a3a', BLUE = '#2f6fbd', INK = '#222', SKIN = '#f4c59b', SKIN_LINE = '#8a5a3a';
+  function thereAre(n) { return 'There ' + (n === 1 ? 'is ' : 'are ') + n; }
   function r1(x) { return Math.round(x * 10) / 10; }
   function tierOfD(list, d, dflt) {
     if (d == null) return dflt;
@@ -129,19 +130,21 @@
   var OBJ_WORD = { dots: 'dots', candles: 'candles', cars: 'cars', cubes: 'cubes' };
 
   // ======================================================================== pk_fingers
-  var FG_TIERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (d) { return { dlo: d, dhi: d }; });
+  // the steps of the PK lessons (1, 2 and 3; 4 and 5; 6, 7 and 8; 9 and 10): more than one number on each, so Same is not
+  // always the same answer
+  var FG_TIERS = [{ dlo: 1, dhi: 3 }, { dlo: 4, dhi: 5 }, { dlo: 6, dhi: 8 }, { dlo: 9, dhi: 10 }];
   function fgTiers(P) {
     var obj = P.obj || 'dots';
-    return FG_TIERS.filter(function (t) {
-      if (P.ask === 'fold' && t.dhi < 2) return false;
-      if (P.ask === 'show' && obj === 'candles' && t.dlo > 7) return false;   // a cake holds 7 candles
-      return true;
+    var candles = P.ask === 'show' && obj === 'candles';   // a cake holds 7 candles
+    return FG_TIERS.filter(function (t) { return !candles || t.dlo <= 7; }).map(function (t) {
+      return { dlo: P.ask === 'fold' ? Math.max(2, t.dlo) : t.dlo, dhi: candles ? Math.min(7, t.dhi) : t.dhi };
     });
   }
   Regen.register('pk_fingers', {
     label: 'Fingers: show how many, count the fingers', grades: ['PK'], defaults: {},
     tiers: function (P) { return fgTiers(P); },
-    defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
+    ownTier: true,
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 1); },
     pick: function (r, t, P) { var lay = pick(r, ['dice', 'line', 'frame']); return { n: ri(r, t.dlo, t.dhi), look: { tone: ri(r, 0, 2), mir: ri(r, 0, 1), col: ri(r, 0, 2), lay: P.lay || lay, row: ri(r, 0, 2) } }; },
     build: function (v, P) {
       var n = v.n, ask = P.ask || 'show', steps, out;
@@ -160,15 +163,15 @@
           n + ' ' + pl(n, 'finger', 'fingers') + ' up' + (n > 5 ? ': 5 on one hand and ' + (n - 5) + ' on the other' : '');
         if (flash) steps = [{ text: 'Look at the ' + w + ' for 2 seconds.', change: 'look', say: 'Do not count. What do you see?' },
           { text: n > 5 ? 'See 5 and ' + (n - 5) + ' more.' : 'See the shape of the ' + w + '.', change: n > 5 ? '5 and ' + (n - 5) : String(n), say: 'I can see ' + n + '.' },
-          { text: 'Say the number. Show it on your fingers.', change: txt, say: 'There are ' + n + '.' }];
+          { text: 'Say the number. Show it on your fingers.', change: txt, say: thereAre(n) + '.' }];
         else steps = [{ text: 'Look at the ' + w + '. How many?', change: String(n), say: n <= 5 && obj === 'dots' ? 'Can you see it without counting?' : 'Touch and count each one.' },
           { text: n > 5 ? 'Show 5 on one hand. Show ' + (n - 5) + ' more.' : 'Hold up ' + n + ' ' + pl(n, 'finger', 'fingers') + '.', change: n + ' ' + pl(n, 'finger', 'fingers'), say: 'Count your fingers to check.' },
-          { text: 'Check: the same number.', change: txt, say: 'There are ' + n + ' ' + w + '. I show ' + n + ' fingers.' }];
+          { text: 'Check: the same number.', change: txt, say: thereAre(n) + ' ' + (n === 1 ? w.replace(/s$/, '') : w) + '. I show ' + n + ' ' + pl(n, 'finger', 'fingers') + '.' }];
         return { prompt: prompt, frame: '', picture: pic, ans: [], steps: steps, mistake: flash ? 'Counting one by one: look at the shape of the ' + w + '.' : 'Showing one finger too many or too few: count the ' + w + ' again.',
           meta: { keyPicture: key, check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: n } };
       }
       // count / fold: the picture is the hands
-      var hp = hands(n, 0, 0, v.look), hpic = svgWrap(hp.w + 8, 178, '<g data-part="hands" transform="translate(4 4)">' + hp.body + '</g>', n + ' fingers up');
+      var hp = hands(n, 0, 0, v.look), hpic = svgWrap(hp.w + 8, 178, '<g data-part="hands" transform="translate(4 4)">' + hp.body + '</g>', n + ' ' + pl(n, 'finger', 'fingers') + ' up');
       var ansN = ask === 'fold' ? n - 1 : n;
       if (ask === 'fold') {
         steps = [{ text: 'Count the fingers: ' + n + '.', change: String(n), say: 'Show me ' + n + ' fingers.' },
@@ -176,8 +179,8 @@
           { text: 'Count the fingers up now.', change: String(ansN), say: '1 less than ' + n + ' is ' + ansN + '.' }];
       } else {
         steps = [{ text: n > 5 ? 'One hand is full: 5.' : 'Touch each finger that is up.', change: n > 5 ? '5' : 'count', say: n > 5 ? 'A full hand is 5.' : 'Say one number for each finger.' },
-          { text: n > 5 ? 'Count on the other hand.' : 'The last number is how many.', change: n > 5 ? '6 ... ' + n : String(n), say: 'Count on to ' + n + '.' },
-          { text: 'There are ' + n + ' ' + pl(n, 'finger', 'fingers') + '.', change: String(n), say: n + ' fingers up.' }];
+          { text: n > 5 ? 'Count on the other hand.' : 'The last number is how many.', change: n > 7 ? '6 ... ' + n : n === 7 ? '6, 7' : String(n), say: 'Count on to ' + n + '.' },
+          { text: 'There are ' + n + ' ' + pl(n, 'finger', 'fingers') + '.', change: String(n), say: n + ' ' + pl(n, 'finger', 'fingers') + ' up.' }];
       }
       var prompt2 = ask === 'fold' ? 'Show me ' + n + ' fingers. Fold 1 down. How many now? Circle the number.' :
         P.q === 'all' ? 'Count all the fingers. Circle the number.' : P.q === 'how' ? 'How many fingers? Circle the number.' : P.q === 'howmany' ? 'Count the fingers. How many?' :
@@ -191,7 +194,7 @@
         });
         out.choices = { style: 'circle', items: items.map(String), right: items.indexOf(ansN), why: why };
         out.mistake = items.filter(function (x) { return x !== ansN; }).map(function (x) { return x + ' = ' + why[items.indexOf(x)]; }).join('; ') + '.';
-        steps[steps.length - 1] = { text: 'Circle ' + ansN + '.', change: 'circle ' + ansN, say: ansN + ' fingers.' };
+        steps[steps.length - 1] = { text: 'Circle ' + ansN + '.', change: 'circle ' + ansN, say: ansN + ' ' + pl(ansN, 'finger', 'fingers') + '.' };
         out.ans = [];
       } else out.mistake = (n + 1) + ' = counted a finger twice.';
       return out;
@@ -199,15 +202,12 @@
   });
 
   // ======================================================================== pk_drawcmp
-  var DC_TIERS = [{ dlo: 1, dhi: 2 }, { dlo: 3, dhi: 3 }, { dlo: 4, dhi: 4 }, { dlo: 5, dhi: 5 }, { dlo: 6, dhi: 7 }, { dlo: 8, dhi: 8 }, { dlo: 9, dhi: 9 }];
+  var DC_TIERS = [{ dlo: 1, dhi: 3 }, { dlo: 4, dhi: 5 }, { dlo: 6, dhi: 7 }, { dlo: 8, dhi: 9 }];
   function dcTiers(P) {
     var q = P.q || 'more';
-    return DC_TIERS.filter(function (t) {
-      if (q === 'fewer' && t.dlo < 3) return false;          // fewer than 2: only 1 is right
-      if (q === 'dice' && t.dhi > 6) return false;
-      if (q === 'moredots' && t.dlo < 2) return false;
-      return true;
-    });
+    if (q === 'dice') return [{ dlo: 1, dhi: 2 }, { dlo: 3, dhi: 4 }, { dlo: 5, dhi: 6 }];
+    if (q === 'fewer') return [{ dlo: 3, dhi: 5 }].concat(DC_TIERS.slice(2));   // fewer than 2: only 1 is right
+    return DC_TIERS.map(function (t) { return { dlo: q === 'moredots' ? Math.max(2, t.dlo) : t.dlo, dhi: t.dhi }; });
   }
   var DC_KIND = { cubes: 'cube', counters: 'counter', balls: 'ball', dots: 'counter', apples: 'apple', candies: 'sweet' };
   var DC_COLS = { counter: [RED, '#f2b705', '#3f9b3a'], cube: ['#3f9b3a', '#f2b705', RED] };
@@ -235,7 +235,8 @@
   Regen.register('pk_drawcmp', {
     label: 'Draw more, fewer or the same', grades: ['PK', 'K'], defaults: {},
     tiers: function (P) { return dcTiers(P); },
-    defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
+    ownTier: true,
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 1); },
     pick: function (r, t, P) {
       var n = ri(r, t.dlo, t.dhi), q = P.q || 'more', names = shuffle(r, K.NAMES).slice(0, 2);
       var m = q === 'fewer' ? n - ri(r, 1, Math.min(2, n - 1)) : q === 'more' || q === 'you' || q === 'moredots' ? n + ri(r, 1, n >= 9 ? 1 : 2) : n;
@@ -253,9 +254,9 @@
       var many = q === 'same' || q === 'dice' ? false : true;
       txt = many ? rule + ' ' + w(n) + ', for example ' + m + ' ' + w(m) : n + ' ' + w(n) + ' drawn';
       var steps = [{ text: 'Count the ' + (q === 'dice' ? 'dots on the dice' : obj) + ': ' + n + '.', change: String(n), say: 'Touch and count.' },
-        { text: q === 'fewer' ? 'Fewer: draw less than ' + n + '.' : many ? 'More: draw more than ' + n + '.' : 'The same: draw ' + n + '.', change: rule, say: q === 'fewer' ? 'Draw one and count. Stop before ' + n + '.' : many ? 'Draw one and count. Go past ' + n + '.' : 'Draw one and count. Stop at ' + n + '.' },
+        { text: q === 'fewer' ? 'Fewer: draw fewer than ' + n + '.' : many ? 'More: draw more than ' + n + '.' : 'The same: draw ' + n + '.', change: rule, say: q === 'fewer' ? 'Draw one and count. Stop before ' + n + '.' : many ? 'Draw one and count. Go past ' + n + '.' : 'Draw one and count. Stop at ' + n + '.' },
         { text: 'Check: count both groups.', change: txt, say: many ? 'Many numbers are right. ' + m + ' is one.' : 'Both groups have ' + n + '.' }];
-      var mistake = q === 'fewer' ? 'Drawing ' + n + ' or more: fewer means less than ' + n + '.' : many ? 'Drawing ' + n + ' (the same) or fewer: more means past ' + n + '.' : 'Drawing one too many or too few: count again.';
+      var mistake = q === 'fewer' ? 'Drawing ' + n + ' or more: that is not fewer than ' + n + '.' : many ? 'Drawing ' + n + ' (the same) or fewer: more means past ' + n + '.' : 'Drawing one too many or too few: count again.';
       return { prompt: prompt, frame: '', picture: dcPic(n, m, kind, labA, labB, false, q === 'dice', v), ans: [], steps: steps, mistake: mistake,
         meta: { keyPicture: dcPic(n, m, kind, labA, labB, true, q === 'dice', v), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.' + (many ? ' Any ' + rule + ' is right.' : ''), max: Math.max(n, m) } };
     }
@@ -264,9 +265,9 @@
   // ======================================================================== pk_drawfor
   // 'cake': an empty cake, the key draws the candles. 'each': a row of birds or cats, the key draws a worm or a ball
   // under each one. 'story': There are 7 cars. Draw 7 counters. (an empty ten frame; the key fills the top row first)
-  var DF_TIERS = { cake: [{ dlo: 1, dhi: 1 }, { dlo: 2, dhi: 2 }, { dlo: 3, dhi: 3 }, { dlo: 4, dhi: 4 }, { dlo: 5, dhi: 5 }, { dlo: 6, dhi: 7 }],
-    each: [{ dlo: 2, dhi: 2 }, { dlo: 3, dhi: 3 }, { dlo: 4, dhi: 4 }, { dlo: 5, dhi: 6 }, { dlo: 7, dhi: 8 }],
-    story: [{ dlo: 2, dhi: 4 }, { dlo: 5, dhi: 5 }, { dlo: 6, dhi: 6 }, { dlo: 7, dhi: 7 }, { dlo: 8, dhi: 9 }, { dlo: 10, dhi: 10 }] };
+  var DF_TIERS = { cake: [{ dlo: 1, dhi: 2 }, { dlo: 3, dhi: 5 }, { dlo: 6, dhi: 7 }],
+    each: [{ dlo: 2, dhi: 3 }, { dlo: 4, dhi: 6 }, { dlo: 7, dhi: 8 }],
+    story: [{ dlo: 2, dhi: 4 }, { dlo: 5, dhi: 7 }, { dlo: 8, dhi: 10 }] };
   function cat(cx, cy, look) {
     var c = ['#f0a040', '#b0b0b0', '#8d6e63'][look || 0], st = ' stroke="' + INK + '" stroke-width="2"';
     return '<g data-thing="1"><polygon points="' + (cx - 24) + ',' + (cy - 6) + ' ' + (cx - 20) + ',' + (cy - 34) + ' ' + (cx - 4) + ',' + (cy - 18) + '" fill="' + c + '"' + st + '/>' +
@@ -313,7 +314,8 @@
   Regen.register('pk_drawfor', {
     label: 'Draw it: candles, 1 for each, counters for a set', grades: ['PK', 'K'], defaults: {},
     tiers: function (P) { return DF_TIERS[P.q || 'cake'] || DF_TIERS.cake; },
-    defaultTier: function (P, list) { return tierOfD(list, P.d, 2); },
+    ownTier: true,
+    defaultTier: function (P, list) { return tierOfD(list, P.d, 1); },
     pick: function (r, t, P) {
       return { n: ri(r, t.dlo, t.dhi), name: pick(r, K.NAMES), kind: STORY_KIND[P.obj] || 'car', look: ri(r, 0, 2) };
     },
@@ -389,6 +391,7 @@
     if (dbl) return 'it has 2 ' + (dbl === 'sandwich' ? 'sandwiches' : dbl + 's') + ' and no ' + missing[0];
     return 'it has no ' + missing[0];
   }
+  var LUNCH_SAY = 'A lunch set has a sandwich, an apple and a drink.';
   Regen.register('pk_lunch', {
     label: 'A lunch set: circle the set, is it a set?', grades: ['PK'], defaults: {},
     tiers: function () { return LS_TIERS; },
@@ -414,7 +417,7 @@
           { text: 'Look in the lunch box.', change: isSet ? 'one of each' : why, say: isSet ? 'It has a sandwich, an apple and a drink.' : 'Look: ' + why + '.' },
           { text: 'So the answer is ' + items[v.right] + '.', change: items[v.right], say: 'Circle ' + items[v.right] + '.' }];
         var whyc = isSet ? ['', 'it has a sandwich, an apple and a drink'] : [why, ''];
-        return { prompt: 'Is this a lunch set? Circle Yes or No.', frame: '', picture: pic, ans: [items[v.right]], steps: steps,
+        return { prompt: 'Is this a lunch set? Circle Yes or No.', story: LUNCH_SAY, frame: '', picture: pic, ans: [items[v.right]], steps: steps,
           mistake: items.map(function (x, i) { return i === v.right ? '' : x + ' = ' + whyc[i]; }).filter(Boolean).join('; ') + '.',
           choices: { style: 'circle', items: items, right: v.right, why: whyc }, meta: { max: 3 } };
       }
@@ -423,7 +426,7 @@
         { text: 'Check each lunch box.', change: whys.filter(Boolean).join('; '), say: 'Is something missing? Is something not food?' },
         { text: 'Circle the lunch set.', change: 'circle ' + names[v.right], say: 'Circle ' + names[v.right] + '.' }];
       var ka = at(v.right), key = svgWrap(W, H, body + '<rect data-key="1" x="' + (ka[0] - 3) + '" y="' + (ka[1] + 2) + '" width="256" height="140" rx="22" fill="none" stroke="#d62828" stroke-width="5"/>', 'lunch boxes');
-      return { prompt: 'Circle the lunch box that is a set.', frame: '', picture: pic, ans: [names[v.right]], steps: steps,
+      return { prompt: 'Circle the lunch box that is a set.', story: LUNCH_SAY, frame: '', picture: pic, ans: [names[v.right]], steps: steps,
         mistake: whys.map(function (w, i) { return w ? names[i] + ': ' + w : ''; }).filter(Boolean).join('; ') + '.',
         choices: { style: 'picture', items: names, right: v.right, why: whys }, meta: { keyPicture: key, max: k } };
     }

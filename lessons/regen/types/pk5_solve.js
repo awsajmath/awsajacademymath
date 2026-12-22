@@ -63,6 +63,7 @@ module.exports = {
       const SET = ['sandwich', 'apple', 'drink'];
       const isSet = (b) => b.length === 3 && SET.every((x) => b.filter((y) => y === x).length === 1);
       H.ok(boxes.length >= 1 && boxes.every((b) => b.length >= 2 && b.length <= 3), 'pk_lunch: lunch boxes with 2 or 3 things');
+      H.ok(p.story === 'A lunch set has a sandwich, an apple and a drink.', 'pk_lunch: the words say what a set is');
       if (/^Is this a lunch set\? Circle Yes or No\.$/.test(p.prompt)) {
         H.ok(boxes.length === 1, 'pk_lunch: one lunch box');
         const want = isSet(boxes[0]) ? 'Yes' : 'No';

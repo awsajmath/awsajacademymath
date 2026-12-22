@@ -1167,6 +1167,10 @@
       var want = d; d = 1;
       for (var i = 0; i < list.length; i++) if (Object.keys(want).every(function (k) { return list[i][k] === want[k]; })) { d = i; break; }
     }
+    // def.ownTier (the PK and K types that read the lesson's own number, params.d): Same is the tier that holds that number,
+    // also when it is the lowest or the highest one ("Find the cards that show 2." stays within 1 to 3); the ladder's
+    // Prerequisite and Enrichment levels are below and above it. Not on a tier with one number only.
+    if (T[type].ownTier && P.d != null && list[d] && !(list[d].dlo != null && list[d].dlo === list[d].dhi) && !(list[d].hlo != null && list[d].hlo === list[d].hhi)) return d;
     // a default Same tier is never the lowest, so Easier is always a real step down
     return Math.max(list.length > 2 ? 1 : 0, Math.min(list.length - 2, d));
   }
