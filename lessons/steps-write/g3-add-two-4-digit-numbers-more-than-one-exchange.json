@@ -115,15 +115,16 @@
   "goal": "We find: 268 + 457.",
   "steps": [
    "Write 268 and 457 in columns, ones under ones.",
-   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. Write 5.",
-   "Tens: 6 + 5 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 2 + 4 + the exchanged 1 = 7. 268 + 457 = 725."
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 5 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 4 + the exchanged 1 = 7. Write 7.",
+   "So 268 + 457 = 725."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "268 + 457 = 725."
   ],
   "answer": "268 + 457 = 725.",
@@ -133,15 +134,16 @@
   "goal": "We find: 348 + 275.",
   "steps": [
    "Write 348 and 275 in columns, ones under ones.",
-   "Ones: 8 + 5 = 13. Exchange 10 ones for 1 ten. Write 3.",
-   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 3 + 2 + the exchanged 1 = 6. 348 + 275 = 623."
+   "Ones: 8 + 5 = 13. Write 3. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + the exchanged 1 = 6. Write 6.",
+   "So 348 + 275 = 623."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "348 + 275 = 623."
   ],
   "answer": "348 + 275 = 623."
@@ -150,15 +152,16 @@
   "goal": "We find: 735 + 86.",
   "steps": [
    "Write 735 and 86 in columns, ones under ones.",
-   "Ones: 5 + 6 = 11. Exchange 10 ones for 1 ten. Write 1.",
-   "Tens: 3 + 8 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 7 + the exchanged 1 = 8. 735 + 86 = 821."
+   "Ones: 5 + 6 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 3 + 8 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + the exchanged 1 = 8. Write 8.",
+   "So 735 + 86 = 821."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "735 + 86 = 821."
   ],
   "answer": "735 + 86 = 821."
@@ -167,15 +170,16 @@
   "goal": "We find: 357 + 465.",
   "steps": [
    "Write 357 and 465 in columns, ones under ones.",
-   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. Write 2.",
-   "Tens: 5 + 6 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 3 + 4 + the exchanged 1 = 8. 357 + 465 = 822."
+   "Ones: 7 + 5 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 6 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 4 + the exchanged 1 = 8. Write 8.",
+   "So 357 + 465 = 822."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "357 + 465 = 822."
   ],
   "answer": "357 + 465 = 822."
@@ -184,15 +188,16 @@
   "goal": "We find: 345 + 437.",
   "steps": [
    "Write 345 and 437 in columns, ones under ones.",
-   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. Write 2.",
-   "Tens: 4 + 3 + the exchanged 1 = 8.",
-   "So hundreds: 3 + 4 = 7. 345 + 437 = 782."
+   "Ones: 5 + 7 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 3 + 4 = 7. Write 7.",
+   "So 345 + 437 = 782."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "345 + 437 = 782."
   ],
   "answer": "345 + 437 = 782."
@@ -201,15 +206,16 @@
   "goal": "We find: 345 + 57.",
   "steps": [
    "Write 345 and 57 in columns, ones under ones.",
-   "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. Write 2.",
-   "Tens: 4 + 5 + 1 = 10. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 3 + the exchanged 1 = 4. 345 + 57 = 402."
+   "Ones: 5 + 7 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 5 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + the exchanged 1 = 4. Write 4.",
+   "So 345 + 57 = 402."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "345 + 57 = 402."
   ],
   "answer": "345 + 57 = 402."
@@ -218,15 +224,16 @@
   "goal": "We find: 248 + 376.",
   "steps": [
    "Write 248 and 376 in columns, ones under ones.",
-   "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten. Write 4.",
-   "Tens: 4 + 7 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 2 + 3 + the exchanged 1 = 6. 248 + 376 = 624."
+   "Ones: 8 + 6 = 14. Write 4. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 7 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 2 + 3 + the exchanged 1 = 6. Write 6.",
+   "So 248 + 376 = 624."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "248 + 376 = 624."
   ],
   "answer": "248 + 376 = 624."
@@ -235,51 +242,52 @@
   "goal": "We find: 457 + 365.",
   "steps": [
    "Write 457 and 365 in columns, ones under ones.",
-   "Ones: 7 + 5 = 12. Exchange 10 ones for 1 ten. Write 2.",
-   "Tens: 5 + 6 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 4 + 3 + the exchanged 1 = 8. 457 + 365 = 822."
+   "Ones: 7 + 5 = 12. Write 2. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 6 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "So 457 + 365 = 822."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "457 + 365 = 822."
   ],
-  "answer": "457 + 365 = 822.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "457 + 365 = 822."
  },
  "youdo-1": {
   "goal": "We find: 679 + 248.",
   "steps": [
    "Write 679 and 248 in columns, ones under ones.",
-   "Ones: 9 + 8 = 17. Exchange 10 ones for 1 ten. Write 7.",
-   "Tens: 7 + 4 + 1 = 12. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 6 + 2 + the exchanged 1 = 9. 679 + 248 = 927."
+   "Ones: 9 + 8 = 17. Write 7. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 7 + 4 + the exchanged 1 = 12. Write 2. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 2 + the exchanged 1 = 9. Write 9.",
+   "So 679 + 248 = 927."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "679 + 248 = 927."
   ],
-  "answer": "679 + 248 = 927.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "679 + 248 = 927."
  },
  "youdo-2": {
   "goal": "We find: 586 + 245.",
   "steps": [
    "Write 586 and 245 in columns, ones under ones.",
-   "Ones: 6 + 5 = 11. Exchange 10 ones for 1 ten. Write 1.",
-   "Tens: 8 + 4 + 1 = 13. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 5 + 2 + the exchanged 1 = 8. 586 + 245 = 831."
+   "Ones: 6 + 5 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 8 + 4 + the exchanged 1 = 13. Write 3. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 2 + the exchanged 1 = 8. Write 8.",
+   "So 586 + 245 = 831."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "586 + 245 = 831."
   ],
   "answer": "586 + 245 = 831."
@@ -288,15 +296,16 @@
   "goal": "We find: 658 + 247.",
   "steps": [
    "Write 658 and 247 in columns, ones under ones.",
-   "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten. Write 5.",
-   "Tens: 5 + 4 + 1 = 10. Exchange 10 tens for 1 hundred.",
-   "So hundreds: 6 + 2 + the exchanged 1 = 9. 658 + 247 = 905."
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 5 + 4 + the exchanged 1 = 10. Write 0. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 6 + 2 + the exchanged 1 = 9. Write 9.",
+   "So 658 + 247 = 905."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "2 exchanges.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "658 + 247 = 905."
   ],
   "answer": "658 + 247 = 905."

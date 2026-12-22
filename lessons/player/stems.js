@@ -208,22 +208,26 @@
   // the problem's tools (at most 3), so it is 4th when the row is full. Only on problems that have a script.
   const ICON = '<svg class="gbe-i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>';
   const hasScript = () => { try { return !!curStem(); } catch (e) { return false; } };
+  // the numbers after the best tools: Class echo, then the problem's other tools (.g3xt, guide3.js joinTools)
+  function numTools(row) {
+    let n = row.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)').length;
+    row.querySelectorAll('.gbecho, .g3xt').forEach(b => { const num = b.querySelector('.gbn'); n++; if (num && num.textContent !== String(n)) num.textContent = n; });
+  }
   function chip() {
     const top = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
     document.querySelectorAll('.gbecho').forEach(b => { if (!top || !top.contains(b)) b.remove(); });
     if (!top) return;
     const row = top.querySelector('.gbrow'); if (!row) return;
     let b = row.querySelector('.gbecho');
-    if (!hasScript()) { if (b) b.remove(); return; }
+    if (!hasScript()) { if (b) b.remove(); numTools(row); return; }
     if (!b) {
       b = document.createElement('button'); b.type = 'button'; b.className = 'gbb gbecho';
       b.title = 'Class echo: the teacher says it, the class echoes it. Tap to show or hide it for this problem.';
       b.innerHTML = '<span class="gbn"></span>' + ICON + '<span class="gbt">Class echo</span>';
       b.onclick = e => { e.stopPropagation(); toggleEcho(); };
-      const np = row.querySelector('.gbnp'); np ? row.insertBefore(b, np) : row.appendChild(b);
+      const np = row.querySelector('.g3xt, .gbnp'); np ? row.insertBefore(b, np) : row.appendChild(b);
     }
-    const n = row.querySelectorAll('.gbb:not(.gbecho)').length + 1;
-    const num = b.querySelector('.gbn'); if (num.textContent !== String(n)) num.textContent = n;
+    numTools(row);
     const v = echoOn();
     if (b.classList.contains('on') !== v) b.classList.toggle('on', v);
     if (b.getAttribute('aria-pressed') !== String(v)) b.setAttribute('aria-pressed', String(v));
@@ -234,7 +238,7 @@
     try { P.refit(); } catch (e) { }
     draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched();
   }
-  Object.assign(S, { set, chip, toggleEcho, echoOn: () => echoOn(), hasScript, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
+  Object.assign(S, { set, chip, numTools, toggleEcho, echoOn: () => echoOn(), hasScript, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
 
   let tries = 0;
   (function wait() {

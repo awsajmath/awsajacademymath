@@ -198,7 +198,7 @@
    "Count on the dots: 11, 12, 13, 14, 15.",
    "So 10 + 5 = 15."
   ],
-  "why": "1 full ten frame is 10, and 5 more ones make 15.",
+  "why": "A full ten frame is 10. 10 and 5 more ones make 15.",
   "say": [
    "The full frame is 1 ten.",
    "5 more ones.",
@@ -243,12 +243,14 @@
  "youdo-7": {
   "goal": "We find: Rami's number.",
   "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 1 full ten frame and 2.",
    "Draw 2 ten frames. Fill the first. Draw 2 dots in the next.",
    "The full frame is 1 ten: 10.",
    "Count on the dots: 11, 12.",
    "So Rami's number is 12."
   ],
-  "why": "1 full ten frame is 10, and 2 more make 12.",
+  "why": "A full ten frame is 10. 10 and 2 more make 12.",
   "say": [
    "A full ten frame",
    "is 1 ten.",

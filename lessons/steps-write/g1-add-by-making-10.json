@@ -235,17 +235,16 @@
  "youdo-2": {
   "goal": "We find: 8 + 7 = ?",
   "steps": [
-   "Read the first jump: +2 to 10.",
-   "Read the next jump: +5 to 15.",
-   "2 and 5 make 7.",
-   "So 8 + 7 = 15."
+   "7 is 2 and 5.",
+   "Start at 8 on the number track. Jump 2 to 10.",
+   "Then jump 5 more from 10.",
+   "So 10 + 5 = 15. 8 + 7 = 15."
   ],
-  "why": "The jumps add up to 7. They stop at 15.",
+  "why": "8 needs 2 to make 10. The other 5 of the 7 go on from 10.",
   "say": [
+   "7 is 2 and 5.",
    "First jump: 2 to 10.",
-   "Next jump: 5 to 15.",
-   "2 and 5 make 7.",
-   "8 + 7 = 15."
+   "Then jump 5 more."
   ],
   "answer": "8 + 7 = 15."
  },

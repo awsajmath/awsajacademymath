@@ -98,16 +98,15 @@
   "answer": "605 − 248 = 357."
  },
  "exit-0": {
-  "goal": "We find: about how many cm³ is the volume.",
+  "goal": "We find: about how many cm³ the volume is.",
   "steps": [
-   "1 layer is about 6 cubes.",
-   "There are about 4 layers.",
-   "Multiply: 6 × 4 = 24.",
-   "So the volume is about 24 cm³."
+   "1 layer is 6 cubes.",
+   "There are about 4 layers. Multiply: 6 × 4.",
+   "So 6 × 4 = 24. The volume is about 24 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "6 × 4 = 24.",
    "About 24 cm³."
   ],
@@ -119,66 +118,63 @@
   "steps": [
    "Look at the top layer: 3 rows of 4 cubes.",
    "1 layer: 4 × 3 = 12 cubes.",
-   "Count the layers: 2. Every layer is the same, even hidden ones.",
-   "2 layers: 12 × 2 = 24.",
-   "So the volume is 24 cm³."
+   "Count the layers: 2. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 2: 12 × 2.",
+   "So 12 × 2 = 24. The volume is 24 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 4 × 3.",
-   "4 × 3 = 12.",
-   "12 × 2 = 24.",
-   "The volume is 24 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "12 × 2 = 24 cm³."
   ],
   "answer": "The volume is 24 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "goal": "We find: about how big is the volume of the prism.",
+  "goal": "We find: about how big the volume of the prism is.",
   "steps": [
    "1 layer is about 8 cubes.",
-   "There are about 7 layers.",
-   "Multiply: 8 × 7 = 56.",
-   "The cubes only roughly fit, so we say about.",
-   "So the volume is about 56 cm³."
+   "There are about 7 layers. Multiply: 8 × 7.",
+   "So 8 × 7 = 56. The volume is about 56 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "8 × 7 = 56.",
    "About 56 cm³."
   ],
   "answer": "About 56 cm³."
  },
  "pre-0": {
-  "goal": "We find: how many cubes are there.",
+  "goal": "We find: how many cubes there are.",
   "steps": [
-   "1 layer: 2 rows of 3 cubes.",
-   "Count the front row: 3. Count the back row too: 3.",
-   "2 rows of 3: 2 × 3 = 6.",
-   "So there are 6 cubes."
+   "Touch each cube once as you count it. Count the back row too.",
+   "Say one number for each cube.",
+   "So 1, 2, 3, 4, 5, 6. There are 6 cubes."
   ],
-  "why": "Touching each cube once counts every cube, even the ones at the back.",
+  "why": "Each cube gets one number. Then every cube is counted one time.",
   "say": [
-   "2 rows of 3 cubes.",
-   "2 × 3 = 6.",
+   "I touch each cube once.",
+   "One number for each cube.",
    "There are 6 cubes."
   ],
   "answer": "6 cubes.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
-  "goal": "We find: about how big is the volume of the box.",
+  "goal": "We find: about how big the volume of the box is.",
   "steps": [
+   "Read the story two times.",
+   "Circle 14 and 8.",
    "1 layer is about 14 cubes.",
-   "There are about 8 layers.",
-   "Multiply: 10 × 8 = 80 and 4 × 8 = 32.",
-   "80 + 32 = 112, so 14 × 8 = 112.",
-   "So the volume is about 112 cm³."
+   "There are about 8 layers. Multiply: 14 × 8. Split 14 into 10 and 4.",
+   "10 × 8 = 80. 4 × 8 = 32.",
+   "So 80 + 32 = 112. The volume is about 112 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "14 × 8 = 112.",
    "About 112 cm³."
   ],
@@ -189,49 +185,47 @@
   "steps": [
    "Look at the top layer: 2 rows of 5 cubes.",
    "1 layer: 5 × 2 = 10 cubes.",
-   "There are 3 layers.",
-   "3 layers: 10 × 3 = 30.",
-   "So the volume is 30 cm³."
+   "Count the layers: 3. Every layer is the same, even the hidden ones.",
+   "Multiply the cubes in 1 layer by 3: 10 × 3.",
+   "So 10 × 3 = 30. The volume is 30 cm³."
   ],
-  "why": "Every layer has the same cubes, so cubes in 1 layer × layers counts them all.",
+  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
   "say": [
-   "1 layer is 5 × 2.",
-   "5 × 2 = 10.",
-   "10 × 3 = 30.",
-   "The volume is 30 cm³."
+   "I count 1 layer.",
+   "Then I count the layers.",
+   "10 × 3 = 30 cm³."
   ],
   "answer": "The volume is 30 cm³.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: about how big is the volume of the can.",
+  "goal": "We find: about how big the volume of the can is.",
   "steps": [
    "1 layer is about 6 cubes.",
-   "There are about 5 layers.",
-   "Multiply: 6 × 5 = 30.",
-   "The cubes only roughly fit, so we say about.",
-   "So the volume is about 30 cm³."
+   "There are about 5 layers. Multiply: 6 × 5.",
+   "So 6 × 5 = 30. The volume is about 30 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "6 × 5 = 30.",
    "About 30 cm³."
   ],
   "answer": "About 30 cm³."
  },
  "youdo-3": {
-  "goal": "We find: about how big is the volume of the tissue box.",
+  "goal": "We find: about how big the volume of the tissue box is.",
   "steps": [
+   "Read the story two times.",
+   "Circle 12 and 9.",
    "1 layer is about 12 cubes.",
-   "There are about 9 layers.",
-   "Multiply: 10 × 9 = 90 and 2 × 9 = 18.",
-   "90 + 18 = 108, so 12 × 9 = 108.",
-   "So the volume is about 108 cm³."
+   "There are about 9 layers. Multiply: 12 × 9. Split 12 into 10 and 2.",
+   "10 × 9 = 90. 2 × 9 = 18.",
+   "So 90 + 18 = 108. The volume is about 108 cm³."
   ],
-  "why": "Every layer has about the same cubes, so we multiply by the layers.",
+  "why": "Every layer has about the same cubes. We multiply 1 layer by the layers. The cubes only roughly fit, and we say about.",
   "say": [
-   "1 layer × the layers.",
+   "1 layer times the layers.",
    "12 × 9 = 108.",
    "About 108 cm³."
   ],

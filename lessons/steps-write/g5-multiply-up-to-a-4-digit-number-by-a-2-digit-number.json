@@ -48,8 +48,7 @@
   "goal": "We find: the value of the 6 in 365,021.",
   "steps": [
    "Write 365,021 in a place value chart.",
-   "The 6 is in the ten thousands place.",
-   "6 ten thousands is 60,000.",
+   "Ring the 6. It is in the ten thousands place.",
    "So the 6 is worth 60,000."
   ],
   "why": "The 6 is in the ten thousands place, so it is worth 6 ten thousands.",
@@ -80,18 +79,18 @@
  "pre-2": {
   "goal": "We find: 7,242 + 36,210.",
   "steps": [
-   "Write 7,242 and 36,210 in a chart, ones under ones.",
-   "Ones: 2 + 0 = 2. Tens: 4 + 1 = 5.",
-   "Hundreds: 2 + 2 = 4.",
-   "Thousands: 7 + 6 = 13. Write 3, exchange 10 thousands for 1 ten thousand.",
-   "Ten thousands: 3 + the exchanged 1 = 4.",
+   "Write 7,242 and 36,210 in columns, ones under ones.",
+   "Ones: 2 + 0 = 2. Write 2. Tens: 4 + 1 = 5. Write 5.",
+   "Hundreds: 2 + 2 = 4. Write 4.",
+   "Thousands: 7 + 6 = 13. Write 3. Exchange 10 thousands for 1 ten thousand: a small 1 under the ten thousands.",
+   "Ten thousands: 3 + the exchanged 1 = 4. Write 4.",
    "So 7,242 + 36,210 = 43,452."
   ],
-  "why": "10 thousands make 1 ten thousand, so the exchange keeps the total the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 thousands make 1 ten thousand.",
-   "I exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "7,242 + 36,210 = 43,452."
   ],
   "answer": "7,242 + 36,210 = 43,452."
@@ -99,18 +98,18 @@
  "warm-3": {
   "goal": "We find: 4,562 + 3,819.",
   "steps": [
-   "Write 4,562 and 3,819 in a chart, ones under ones.",
-   "Ones: 2 + 9 = 11. Write 1, exchange 10 ones for 1 ten.",
-   "Tens: 6 + 1 + the exchanged 1 = 8.",
-   "Hundreds: 5 + 8 = 13. Write 3, exchange 10 hundreds for 1 thousand.",
-   "Thousands: 4 + 3 + the exchanged 1 = 8.",
+   "Write 4,562 and 3,819 in columns, ones under ones.",
+   "Ones: 2 + 9 = 11. Write 1. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 6 + 1 + the exchanged 1 = 8. Write 8.",
+   "Hundreds: 5 + 8 = 13. Write 3. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
    "So 4,562 + 3,819 = 8,381."
   ],
-  "why": "10 in one column make 1 in the next column, so the total stays the same.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 ones make 1 ten.",
-   "I exchange two times.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "4,562 + 3,819 = 8,381."
   ],
   "answer": "4,562 + 3,819 = 8,381."
@@ -120,72 +119,68 @@
   "steps": [
    "Write 312 with 23 under it. Line up the ones.",
    "Ones row: 312 × 3 = 936.",
-   "Tens row: write 0 in the ones first. 312 × 20 = 6,240.",
-   "Add the 2 rows: 936 + 6,240 = 7,176.",
-   "So 312 × 23 = 7,176."
+   "Tens row: write 0 first. 312 × 20 = 6,240.",
+   "Add the 2 rows: 936 + 6,240.",
+   "So 936 + 6,240 = 7,176. 312 × 23 = 7,176."
   ],
-  "why": "23 is 3 and 20, so 312 × 23 is 312 × 3 plus 312 × 20.",
+  "why": "23 is 20 and 3. 312 × 23 is 312 × 3 plus 312 × 20.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "312 × 23 = 7,176."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "936 + 6,240 = 7,176, so 312 × 23 = 7,176.",
+  "answer": "936 + 6,240 = 7,176. 312 × 23 = 7,176.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
   "goal": "We find: 1,207 × 36.",
   "steps": [
    "Write 1,207 with 36 under it. Line up the ones.",
-   "Ones row: 1,207 × 6 = 7,242. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 1,207 × 30 = 36,210.",
-   "Add the 2 rows: 7,242 + 36,210 = 43,452.",
-   "So 1,207 × 36 = 43,452."
+   "Ones row: 1,207 × 6 = 7,242. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 1,207 × 30 = 36,210. Exchange when you get 10 or more.",
+   "Add the 2 rows: 7,242 + 36,210.",
+   "So 7,242 + 36,210 = 43,452. 1,207 × 36 = 43,452."
   ],
-  "why": "36 is 6 and 30, so 1,207 × 36 is 1,207 × 6 plus 1,207 × 30.",
+  "why": "36 is 30 and 6. 1,207 × 36 is 1,207 × 6 plus 1,207 × 30.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "1,207 × 36 = 43,452."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "7,242 + 36,210 = 43,452, so 1,207 × 36 = 43,452."
+  "answer": "7,242 + 36,210 = 43,452. 1,207 × 36 = 43,452."
  },
  "ido-1": {
-  "goal": "We find: the estimate 4,000 × 30, then 4,267 × 34.",
+  "goal": "We find: an estimate, then 4,267 × 34.",
   "steps": [
-   "Estimate: 4,000 × 30 = 120,000.",
+   "Estimate first: work out 4,000 × 30.",
    "Write 4,267 with 34 under it. Line up the ones.",
-   "Ones row: 4,267 × 4 = 17,068. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 4,267 × 30 = 128,010.",
-   "Add the 2 rows: 17,068 + 128,010 = 145,078.",
-   "So 4,267 × 34 = 145,078. It is close to 120,000."
+   "Ones row: 4,267 × 4 = 17,068. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 4,267 × 30 = 128,010. Exchange when you get 10 or more.",
+   "Add the 2 rows: 17,068 + 128,010.",
+   "So 4,000 × 30 = 120,000. 17,068 + 128,010 = 145,078. 4,267 × 34 = 145,078. It is close to the estimate."
   ],
-  "why": "34 is 4 and 30, so 4,267 × 34 is 4,267 × 4 plus 4,267 × 30.",
+  "why": "34 is 30 and 4. 4,267 × 34 is 4,267 × 4 plus 4,267 × 30.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "4,267 × 34 = 145,078."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "Estimate: 4,000 × 30 = 120,000. 17,068 + 128,010 = 145,078, so 4,267 × 34 = 145,078."
+  "answer": "Estimate: 4,000 × 30 = 120,000. 17,068 + 128,010 = 145,078. 4,267 × 34 = 145,078."
  },
  "wedo-0": {
   "goal": "We find: 356 × 47.",
   "steps": [
    "Write 356 with 47 under it. Line up the ones.",
-   "Ones row: 356 × 7 = 2,492. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 356 × 40 = 14,240.",
-   "Add the 2 rows: 2,492 + 14,240 = 16,732.",
-   "So 356 × 47 = 16,732."
+   "Ones row: 356 × 7 = 2,492. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 356 × 40 = 14,240. Exchange when you get 10 or more.",
+   "Add the 2 rows: 2,492 + 14,240.",
+   "So 2,492 + 14,240 = 16,732. 356 × 47 = 16,732."
   ],
-  "why": "47 is 7 and 40, so 356 × 47 is 356 × 7 plus 356 × 40.",
+  "why": "47 is 40 and 7. 356 × 47 is 356 × 7 plus 356 × 40.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "356 × 47 = 16,732."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 2,492. Tens row: 14,240. 356 × 47 = 16,732."
  },
@@ -193,17 +188,16 @@
   "goal": "We find: 1,235 × 53.",
   "steps": [
    "Write 1,235 with 53 under it. Line up the ones.",
-   "Ones row: 1,235 × 3 = 3,705. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 1,235 × 50 = 61,750.",
-   "Add the 2 rows: 3,705 + 61,750 = 65,455.",
-   "So 1,235 × 53 = 65,455."
+   "Ones row: 1,235 × 3 = 3,705. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 1,235 × 50 = 61,750. Exchange when you get 10 or more.",
+   "Add the 2 rows: 3,705 + 61,750.",
+   "So 3,705 + 61,750 = 65,455. 1,235 × 53 = 65,455."
   ],
-  "why": "53 is 3 and 50, so 1,235 × 53 is 1,235 × 3 plus 1,235 × 50.",
+  "why": "53 is 50 and 3. 1,235 × 53 is 1,235 × 3 plus 1,235 × 50.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "1,235 × 53 = 65,455."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 3,705. Tens row: 61,750. 1,235 × 53 = 65,455."
  },
@@ -211,17 +205,16 @@
   "goal": "We find: 4,036 × 24.",
   "steps": [
    "Write 4,036 with 24 under it. Line up the ones.",
-   "Ones row: 4,036 × 4 = 16,144. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 4,036 × 20 = 80,720.",
-   "Add the 2 rows: 16,144 + 80,720 = 96,864.",
-   "So 4,036 × 24 = 96,864."
+   "Ones row: 4,036 × 4 = 16,144. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 4,036 × 20 = 80,720. Exchange when you get 10 or more.",
+   "Add the 2 rows: 16,144 + 80,720.",
+   "So 16,144 + 80,720 = 96,864. 4,036 × 24 = 96,864."
   ],
-  "why": "24 is 4 and 20, so 4,036 × 24 is 4,036 × 4 plus 4,036 × 20.",
+  "why": "24 is 20 and 4. 4,036 × 24 is 4,036 × 4 plus 4,036 × 20.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "4,036 × 24 = 96,864."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 16,144. Tens row: 80,720. 4,036 × 24 = 96,864."
  },
@@ -229,17 +222,16 @@
   "goal": "We find: 2,413 × 23.",
   "steps": [
    "Write 2,413 with 23 under it. Line up the ones.",
-   "Ones row: 2,413 × 3 = 7,239. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 2,413 × 20 = 48,260.",
-   "Add the 2 rows: 7,239 + 48,260 = 55,499.",
-   "So 2,413 × 23 = 55,499."
+   "Ones row: 2,413 × 3 = 7,239. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 2,413 × 20 = 48,260.",
+   "Add the 2 rows: 7,239 + 48,260.",
+   "So 7,239 + 48,260 = 55,499. 2,413 × 23 = 55,499."
   ],
-  "why": "23 is 3 and 20, so 2,413 × 23 is 2,413 × 3 plus 2,413 × 20.",
+  "why": "23 is 20 and 3. 2,413 × 23 is 2,413 × 3 plus 2,413 × 20.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "2,413 × 23 = 55,499."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
   "answer": "Ones row: 7,239. Tens row: 48,260. 2,413 × 23 = 55,499."
  },
@@ -247,18 +239,17 @@
   "goal": "We find: 4,958 × 26.",
   "steps": [
    "Write 4,958 with 26 under it. Line up the ones.",
-   "Ones row: 4,958 × 6 = 29,748. Exchange 10 for 1 of the next place.",
-   "Tens row: write 0 in the ones first. 4,958 × 20 = 99,160.",
-   "Add the 2 rows: 29,748 + 99,160 = 128,908.",
-   "So 4,958 × 26 = 128,908."
+   "Ones row: 4,958 × 6 = 29,748. Exchange when you get 10 or more.",
+   "Tens row: write 0 first. 4,958 × 20 = 99,160. Exchange when you get 10 or more.",
+   "Add the 2 rows: 29,748 + 99,160.",
+   "So 29,748 + 99,160 = 128,908. 4,958 × 26 = 128,908."
   ],
-  "why": "26 is 6 and 20, so 4,958 × 26 is 4,958 × 6 plus 4,958 × 20.",
+  "why": "26 is 20 and 6. 4,958 × 26 is 4,958 × 6 plus 4,958 × 20.",
   "say": [
-   "I multiply by the ones,",
-   "then by the tens.",
-   "A 0 holds the ones.",
-   "4,958 × 26 = 128,908."
+   "Ones row first.",
+   "Then a 0 and the tens.",
+   "Add the 2 rows."
   ],
-  "answer": "29,748 + 99,160 = 128,908, so 4,958 × 26 = 128,908."
+  "answer": "29,748 + 99,160 = 128,908. 4,958 × 26 = 128,908."
  }
 }

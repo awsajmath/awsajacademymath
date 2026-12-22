@@ -34,8 +34,7 @@
   "goal": "We find: the value of the 4 in 472,692.",
   "steps": [
    "Write 472,692 in a place value chart.",
-   "The 4 is in the hundred thousands place.",
-   "4 hundred thousands is 400,000.",
+   "Ring the 4. It is in the hundred thousands place.",
    "So the 4 is worth 400,000."
   ],
   "why": "The 4 is in the hundred thousands place, so it is worth 4 hundred thousands.",
@@ -84,9 +83,9 @@
  "ido-1": {
   "goal": "We find: the missing part of 503,962.",
   "steps": [
-   "Write 503,962 in a place value chart.",
-   "The 3 is in the thousands: 3 thousands is 3,000.",
-   "So 503,962 = 500,000 + 3,000 + 900 + 60 + 2."
+   "Write 503,962 in a place value chart. The given parts are gray.",
+   "The 3 has no part given. It is in the thousands place.",
+   "So the missing part is 3,000: 503,962 = 500,000 + 3,000 + 900 + 60 + 2."
   ],
   "why": "Each digit is worth its place: 3 thousands.",
   "say": [
@@ -99,9 +98,9 @@
  "pre-1": {
   "goal": "We find: the missing part of 42,305.",
   "steps": [
-   "Write 42,305 in a place value chart.",
-   "The 2 is in the thousands: 2 thousands is 2,000.",
-   "So 42,305 = 40,000 + 2,000 + 300 + 5."
+   "Write 42,305 in a place value chart. The given parts are gray.",
+   "The 2 has no part given. It is in the thousands place.",
+   "So the missing part is 2,000: 42,305 = 40,000 + 2,000 + 300 + 5."
   ],
   "why": "Each digit is worth its place: 2 thousands.",
   "say": [
@@ -115,8 +114,7 @@
   "goal": "We find: the value of the 3 in 42,305.",
   "steps": [
    "Write 42,305 in a place value chart.",
-   "The 3 is in the hundreds place.",
-   "3 hundreds is 300.",
+   "Ring the 3. It is in the hundreds place.",
    "So the 3 is worth 300."
   ],
   "why": "The 3 is in the hundreds place, so it is worth 3 hundreds.",
@@ -178,7 +176,8 @@
  "wedo-3": {
   "goal": "We find: the total of the parts.",
   "steps": [
-   "Put each part in its place: 7 HTh, 6 TTh, 2 Th, 5 H.",
+   "Put each part in its place: 7 hundred thousands, 6 ten thousands.",
+   "2 thousands, 5 hundreds.",
    "No tens: write 0. 8 ones.",
    "So the total is 762,508."
   ],
@@ -210,8 +209,8 @@
  "youdo-0": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Thousands group: 4, 3, 0: 430.",
-   "Ones group: 5, 6, 2: 562.",
+   "Thousands group: 4, 3, 0. Write 430.",
+   "Ones group: 5, 6, 2. Write 562.",
    "So the number is 430,562."
   ],
   "why": "Read in 2 groups of 3.",
@@ -226,8 +225,8 @@
  "youdo-1": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Thousands group: 2, 7, 4: 274.",
-   "Ones group: 0, 3, 1: 031.",
+   "Thousands group: 2, 7, 4. Write 274.",
+   "Ones group: 0, 3, 1. Write 031.",
    "So the number is 274,031."
   ],
   "why": "Read in 2 groups of 3; 0 holds the empty hundreds.",
@@ -242,8 +241,8 @@
  "youdo-2": {
   "goal": "We find: the number shown.",
   "steps": [
-   "Thousands group: 6, 0, 5: 605.",
-   "Ones group: 2, 8, 0: 280.",
+   "Thousands group: 6, 0, 5. Write 605.",
+   "Ones group: 2, 8, 0. Write 280.",
    "So the number is 605,280."
   ],
   "why": "Read in 2 groups of 3; 0 holds the empty places.",
@@ -259,8 +258,7 @@
   "goal": "We find: the value of the 9 in 591,036.",
   "steps": [
    "Write 591,036 in a place value chart.",
-   "The 9 is in the ten thousands place.",
-   "9 ten thousands is 90,000.",
+   "Ring the 9. It is in the ten thousands place.",
    "So the 9 is worth 90,000."
   ],
   "why": "The 9 is in the ten thousands place, so it is worth 9 ten thousands.",
@@ -278,7 +276,7 @@
    "3 hundred thousands is 300,000. 5 ten thousands is 50,000.",
    "2 thousands is 2,000. 1 hundred is 100.",
    "4 tens is 40.",
-   "A 0 digit gets no part: ones.",
+   "The ones digit is 0: it gets no part.",
    "So 352,140 = 300,000 + 50,000 + 2,000 + 100 + 40."
   ],
   "why": "Each digit is worth its place, so the parts add up to 352,140.",

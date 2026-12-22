@@ -1,135 +1,273 @@
 # place-value-large: problem list for L5 (Write it pass)
 
-64 problems in 9 lessons (by grade: G4 37, G5 27). Template: lessons/player/cpa_types.js, place-value-large. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
+99 problems in 13 lessons after the Fable design check fixes of 21 Dec (by grade: G4 54, G5 45; modes: line 54, full 18, quick 14, pill 13). Built as 64; 3 g4-numbers-to-10000 problems went to place-value-3-4-digit before the check (61); the fix pass claimed 38 clean untyped problems. Template: lessons/player/cpa_types.js, place-value-large. Each line: lesson, problem id, mode, problem text, then the Make it (M) and See it (S) steps.
 
+## Rules
+- G4-G5, numbers 1,000 to 9,999,999. Kinds: read (the card's counter chart, or the counts in words "2 ten thousands, 1 thousand, ... is ."), words, digits, commas, value, standard (the parts in the card's picture or in the text "80,000 + 2,000 + 100 + 60 + 3 ="), parts (part-whole model), expanded ("Partition 21,067. 21,067 = + + +", "Complete. 65,048 = 60,000 + + 40 + 8", "Write 362,519 in expanded form."), chart ("Write 690,018 in the chart.").
+- Lesson-name filter (round, compare, add, multiply, divide ...) is skipped for a "Place value" Warm-up box: those boxes are claimed in any lesson (5: g4-round-to-the-nearest-10-100-or-1000 warm-1, g5-long-division-with-remainders warm-2, g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number warm-1, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number warm-2, g5-add-and-subtract-integers warm-1).
+- Make it: place value counters on a place value mat with comma groups. Read kind: "Take a place value mat with comma groups." (empty mat), "Put place value counters on, one place at a time, from the left, the same as the chart.", "Count the counters in each place. The tens place is empty." (empty places gray; no repeated picture). Standard: "Make each part with place value counters. Start with the biggest part: 80,000 is 8 ten-thousand counters." Commas: digit cards (as the cards): "Put the digit cards 4 1 0 4 0 5 3 in a place value chart, one card in each place." / "Start at the ones. Count 3 cards. Put a comma card to the left of them."
+- See it, one idea per step: a place value chart with Millions / Thousands / Ones heads and a thick line where each comma goes. Empty places: "No tens: write 0 there." / "No hundred thousands, thousands or tens: write 0 in each." Read kind with an empty place: "Write each count in its place in a place value chart." / "No tens: write 0 there. Each group of 3 places is one part of the number." (the empty places gray); the quick line keeps both in one step.
+- Read with words: the read steps, then "Read the thousands group. Say it, then say "thousand"." / "Then read the ones group." (group shaded), "So write the number. Then write it in words."
+- Words: "Write 481,384 in a place value chart. The comma splits it into groups." then one step per group (shaded), then the So line. Digits: one step per group with the words over it: "Write the thousands part in the thousands group." / "Write the ones part. This group needs 3 digits: write 0 in an empty place." (the 0 sentence only when the part is under 100) / "So write the number. Put a comma between the groups." Quick: "Write each part in its group in a place value chart. A group after a comma has 3 digits: write 0 in an empty place."
+- Commas: "Count 3 places from the right. A comma goes to the left of them." then (millions) "Count 3 more places. A comma goes to the left of them too." and "So write the number with the commas."
+- Standard: the chart with a dashed empty box in every place and each part written over its place; "Write the digit of each part in its place." (empty places gray); no digit of the answer is drawn.
+- Expanded: "Write 65,048 in a place value chart. The given parts are gray." / "Under each other digit, write what it is worth. A 0 is worth nothing: leave it out." (dashed boxes under the digits) / "So write the missing part." or "So write the parts with + between them."
+- Value: "Write 245,812 in a place value chart." / "Ring the 4. Which place is it in?" / "So write the value of the 4."; several numbers: then "Do the same for 47,964 and 23,671: write it in the chart and ring the 7." / "So write the value of each 7." Parts (part-whole model): "Write 204,539 in a place value chart." / "Under each digit, write what it is worth. A 0 is worth nothing: leave it out." / So. Quick lines keep one step. Chart: "690,018 has 6 digits. The chart has 6 places." / "Each group of digits goes in its own group: 690 in the thousands and 018 in the ones. A 0 still gets its own place." / "So write each digit in its place."
+- The gold ring no longer cuts the group head (8 px gap). No step gives the number, its words, a value or a part; only the last step starts with So. US spelling, no em dashes.
+
+## Left out
+- Claims (True or False, says), "Circle all the numbers with ...", Explain, flexible partition (g4-partition-numbers-to-1000000 youdo-6), half a million, + or − 100 and 1,000, comparing and ordering.
+- Possible later: choices for a digit value (g4-numbers-to-100000 youdo-3, g4-numbers-to-1000000 youdo-3, g5-numbers-to-1000000 wedo-4, g5-numbers-to-10000000 youdo-3), "Add 3 counters to the ten thousands" (g4-numbers-to-1000000 ido-1, youdo-7; g5-numbers-to-1000000 wedo-2), g5-numbers-to-10000000 ido-1 (commas in a story), g5-read-and-write-numbers-to-10000000 exit-0 and wedo-1 (two tasks).
+
+## Fable design check fixes (21 Dec)
+From /tmp/review-place-value-large/REPORT.md, L6 faults 1 to 9 fixed (no answer digits in the standard chart; So steps only say what to write; words-to-digits one step per group; read Make it in 3 steps; "write 0 in each"; words step 1 split; ring gap; no "and so on"). Fault 10 (g4-read-and-write-numbers-to-1000000 ido-1: "☐" drawn in a serif bold font in the jsdom render) is left for a browser check: the ☐ box is used by many types. Recommendations taken: digit cards for commas, words-to-digits Make it starts with the mat. 38 claims: 6 digit values, 5 "Place value" Warm-up boxes (the 4 listed plus g5-add-and-subtract-integers warm-1), 3 standard form from the text, the CATALOG example g4-numbers-to-100000 wedo-0, 21 expanded form, 2 "in the chart".
+
+## Spot check fixes (21 Dec)
+From /tmp/review-place-value-large/SPOTCHECK.md, L6 faults 1 to 4 fixed: the several-numbers value card ends "Do the same for ..." and "So write the value of each 7."; the read kind's empty-place step (15), the value kind (6, and the several-numbers card) and the part-whole kind (2) split into one idea per step. Fault 10 of the design check (the ☐ line in a serif bold font) checked in Chrome with the player's own CSS (player.css, probsteps.css, cpa.css): the line is in Andika like every other step, only the ☐ glyph comes from a fallback font; the serif bold is the resvg mockup renderer's font fallback, not the player. Screenshot: wrm-l6-l5/mockups/place-value-large/browser-check_box-line.png. Not changed. Claims unchanged (99).
+
+## Card faults for Tim (lesson data, not changed)
+- g4-read-and-write-numbers-to-1000000 pre-1 "The value of the 2 in 214,254 is ." The digit 2 is there twice (key 200,000): change the number or say "the first 2". Left untyped.
+
+## Problems
 
 ## g4-extend-growing-shape-patterns
 - **warm-3** (quick): Place valueWrite in digits: forty thousand, seventy-five.
-  - S: Write each part in its group in a place value chart. Every group has 3 places (the first group can have fewer): write 0 in an empty place.
+  - S: Write each part in its group in a place value chart. A group after a comma has 3 digits: write 0 in an empty place.
 
-## g4-numbers-to-10000
-- **ido-0** (full): What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
-  - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
-  - S: So read the digits from the left and write the number. Put a comma between the groups.
-- **wedo-1** (line): What is the value of the 7 in each number? 7,692: 1,074: 1,711:
-  - M: Make 7,692 with place value counters on a place value mat with comma groups.
-  - M: Find the 7 counters. Which counters are they? What are they worth together?
-  - S: Write 7,692 in a place value chart. Ring the 7. Which place is it in?
-  - S: So write the value of the 7. Do 1,074 and 1,711 the same way.
-- **youdo-0** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
-  - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
-  - S: So read the digits from the left and write the number. Put a comma between the groups.
-- **youdo-1** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The tens place is empty.
-  - S: Write each count in its place in a place value chart. No tens: write 0 there. Each group of 3 places is one part of the number.
-  - S: So read the digits from the left and write the number. Put a comma between the groups.
-- **youdo-2** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
-  - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
-  - S: So read the digits from the left and write the number. Put a comma between the groups.
+## g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number
+- **warm-2** (quick): Place valueWrite 34,605 in expanded form.
+  - S: Write 34,605 in a place value chart. Under each digit, write what it is worth. A 0 is worth nothing.
 
 ## g4-numbers-to-100000
-- **pre-0** (quick): What number is shown?
-  - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
 - **ido-0** (full): What number is shown? Write it in words.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place.
   - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
-  - S: So read the digits from the left and write the number. Put a comma between the groups. Then write it in words: read each group, then say its group name.
+  - S: Read the thousands group. Say it, then say "thousand".
+  - S: Then read the ones group.
+  - S: So write the number. Then write it in words.
+- **wedo-0** (full): What number is shown? 2 ten thousands, 1 thousand, 3 hundreds, 1 ten, 4 ones is .
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the words.
+  - M: Count the counters in each place.
+  - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
+  - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **wedo-1** (line): Complete. 65,048 = 60,000 + + 40 + 8
+  - M: Make 65,048 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 65,048 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the missing part.
 - **youdo-0** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place.
   - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-1** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The tens place is empty.
-  - S: Write each count in its place in a place value chart. No tens: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The tens place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No tens: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-2** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place.
   - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **exit-0** (pill): Write 58,036 in words. Write the value of the 5. The 5 is worth .
   - M: Make 58,036 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 58,036 in a place value chart. Read the thousands group: 58. Say it, then say "thousand".
+  - S: Write 58,036 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 58. Say it, then say "thousand".
   - S: Then read the ones group: 036, read as 36.
   - S: Ring the 5. Which place is it in?
   - S: So write the words, a comma between the groups. Then write the value of the 5.
+- **exit-1** (pill): Complete. 70,300 = +
+  - M: Make 70,300 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 70,300 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
+- **youdo-4** (line): ★ Complete. 52,306 = 50,000 + 2,000 + + 6
+  - M: Make 52,306 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 52,306 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the missing part.
 - **youdo-6** (line): ★★ Write the numeral. forty-one thousand, two hundred six
-  - M: Read the words in parts. Each part goes in its own group: the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places (the first group can have fewer): write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the thousands part in the thousands group.
+  - S: Write the ones part.
   - S: So write the number. Put a comma between the groups.
 
 ## g4-numbers-to-1000000
 - **pre-0** (quick): What number is shown?
   - S: Write each count in its place in a place value chart. No tens: write 0 there. Each group of 3 places is one part of the number.
 - **ido-0** (full): What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The ten thousands and ones places are empty.
-  - S: Write each count in its place in a place value chart. No ten thousands or ones: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The ten thousands and ones places are empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No ten thousands or ones: write 0 in each. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **wedo-0** (full): What number is shown? Thousands: 325. Ones: 140. The number is .
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The ones place is empty.
-  - S: Write each count in its place in a place value chart. No ones: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The ones place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No ones: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **wedo-2** (line): What is the value of the 7 in each number? 472,692: 47,964: 23,671:
   - M: Make 472,692 with place value counters on a place value mat with comma groups.
   - M: Find the 7 counters. Which counters are they? What are they worth together?
-  - S: Write 472,692 in a place value chart. Ring the 7. Which place is it in?
-  - S: So write the value of the 7. Do 47,964 and 23,671 the same way.
+  - S: Write 472,692 in a place value chart.
+  - S: Ring the 7. Which place is it in?
+  - S: Do the same for 47,964 and 23,671: write each in the chart and ring the 7.
+  - S: So write the value of each 7.
+- **wedo-4** (line): Complete. 124,306 = 100,000 + + 4,000 + 300 + 6
+  - M: Make 124,306 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 124,306 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the missing part.
 - **youdo-0** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The tens place is empty.
-  - S: Write each count in its place in a place value chart. No tens: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The tens place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No tens: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-1** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The hundreds place is empty.
-  - S: Write each count in its place in a place value chart. No hundreds: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The hundreds place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No hundreds: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-2** (line): ★ What number is shown?
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The ones place is empty.
-  - S: Write each count in its place in a place value chart. No ones: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The ones place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No ones: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **exit-0** (pill): What is the value of the 4 in 245,812?
+  - M: Make 245,812 with place value counters on a place value mat with comma groups.
+  - M: Find the 4 counters. Which counters are they? What are they worth together?
+  - S: Write 245,812 in a place value chart.
+  - S: Ring the 4. Which place is it in?
+  - S: So write the value of the 4.
 - **exit-1** (pill): Write the numeral for three hundred thousand, forty-two.
-  - M: Read the words in parts. Each part goes in its own group: the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places: write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the thousands part in the thousands group.
+  - S: Write the ones part. This group needs 3 digits: write 0 in an empty place.
   - S: So write the number. Put a comma between the groups.
+- **youdo-4** (line): ★ Write 690,018 in the chart.
+  - M: Make 690,018 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
+  - M: Count the counters in each place, from the left. The thousands and hundreds places are empty.
+  - S: 690,018 has 6 digits. The chart has 6 places.
+  - S: Each group of digits goes in its own group: 690 in the thousands and 018 in the ones. A 0 still gets its own place.
+  - S: So write each digit in its place.
 
 ## g4-partition-numbers-to-1000000
+- **pre-0** (quick): In 231,465, what is the 3 worth?
+  - S: Write 231,465 in a place value chart. Ring the 3. Which place is it in?
+- **ido-0** (full): Partition 21,067. 21,067 = + + +
+  - M: Make 21,067 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 21,067 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
 - **ido-1** (full): Complete the part-whole model.
   - M: Make 204,539 with place value counters on a place value mat with comma groups.
   - M: Each place is one part. What is each group of counters worth?
-  - S: Write 204,539 in a place value chart. Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: Write 204,539 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
   - S: So write the missing parts in the part-whole model.
+- **wedo-0** (full): Partition 37,254. 37,254 = 30,000 + 7,000 + 200 + +
+  - M: Make 37,254 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 37,254 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth.
+  - S: So write the missing parts.
+- **wedo-1** (line): Write 134,923 in expanded form. 134,923 = + + + + +
+  - M: Make 134,923 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 134,923 in a place value chart.
+  - S: Under each digit, write what it is worth.
+  - S: So write the parts with + between them.
 - **wedo-2** (line): Write 134,923 in words. ___ thousand, ___
   - M: Make 134,923 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 134,923 in a place value chart. Read the thousands group: 134. Say it, then say "thousand".
+  - S: Write 134,923 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 134. Say it, then say "thousand".
   - S: Then read the ones group: 923.
   - S: So write the words. Put a comma after "thousand".
+- **wedo-3** (line): Write the number in standard form. 80,000 + 2,000 + 100 + 60 + 3 =
+  - M: Make each part with place value counters. Start with the biggest part: 80,000 is 8 ten-thousand counters.
+  - M: Count the counters in each place, from the left.
+  - S: Write each part over its place in a place value chart, biggest place on the left.
+  - S: Write the digit of each part in its place.
+  - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **youdo-0** (line): ★ Partition 74,182. 74,182 = + + + +
+  - M: Make 74,182 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 74,182 in a place value chart.
+  - S: Under each digit, write what it is worth.
+  - S: So write the parts with + between them.
+- **youdo-1** (line): ★ Partition 351,640. 351,640 = + + + +
+  - M: Make 351,640 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 351,640 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
+- **youdo-2** (line): ★ Complete. 52,318 = 50,000 + + 300 + + 8
+  - M: Make 52,318 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 52,318 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth.
+  - S: So write the missing parts.
+- **exit-0** (pill): Partition 438,390. 438,390 = + + + +
+  - M: Make 438,390 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 438,390 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
+- **exit-1** (pill): Write the number in standard form. 70,000 + 500 + 9 =
+  - M: Make each part with place value counters. Start with the biggest part: 70,000 is 7 ten-thousand counters.
+  - M: Count the counters in each place, from the left. The thousands and tens places are empty.
+  - S: Write each part over its place in a place value chart, biggest place on the left.
+  - S: Write the digit of each part in its place. No thousands or tens: write 0 in each.
+  - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **youdo-3** (line): ★ Write the number in standard form. 600,000 + 40,000 + 5,000 + 200 + 7 =
+  - M: Make each part with place value counters. Start with the biggest part: 600,000 is 6 hundred-thousand counters.
+  - M: Count the counters in each place, from the left. The tens place is empty.
+  - S: Write each part over its place in a place value chart, biggest place on the left.
+  - S: Write the digit of each part in its place. No tens: write 0 there.
+  - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-4** (line): ★ Complete. In 45,627 the 4 is worth .
   - M: Make 45,627 with place value counters on a place value mat with comma groups.
   - M: Find the 4 counters. Which counters are they? What are they worth together?
-  - S: Write 45,627 in a place value chart. Ring the 4. Which place is it in?
+  - S: Write 45,627 in a place value chart.
+  - S: Ring the 4. Which place is it in?
   - S: So write the value of the 4.
+- **youdo-7** (line): ★★ Write 408,056 in expanded form. 408,056 = + + +
+  - M: Make 408,056 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 408,056 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
 - **youdo-9** (line): ★★★ Write 26,045 in words. ___ thousand, ___
   - M: Make 26,045 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 26,045 in a place value chart. Read the thousands group: 26. Say it, then say "thousand".
+  - S: Write 26,045 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 26. Say it, then say "thousand".
   - S: Then read the ones group: 045, read as 45.
   - S: So write the words. Put a comma after "thousand".
 
@@ -137,219 +275,371 @@
 - **ido-0** (full): Write 481,384 in words.
   - M: Make 481,384 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 481,384 in a place value chart. Read the thousands group: 481. Say it, then say "thousand".
+  - S: Write 481,384 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 481. Say it, then say "thousand".
   - S: Then read the ones group: 384.
   - S: So write the words. Put a comma after "thousand".
 - **ido-1** (full): Write 506,101 in words. Then write it in expanded form. 506,101 = 500,000 + + 100 + 1
   - M: Make 506,101 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 506,101 in a place value chart. Read the thousands group: 506. Say it, then say "thousand".
+  - S: Write 506,101 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 506. Say it, then say "thousand".
   - S: Then read the ones group: 101.
   - S: The given parts are gray. Under each other digit that is not 0, write what it is worth.
   - S: So write the words. Then write the missing part: 506,101 = 500,000 + ☐ + 100 + 1.
 - **wedo-0** (full): Write 352,619 in words. three hundred fifty-two thousand,
   - M: Make 352,619 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 352,619 in a place value chart. Read the thousands group: 352. Say it, then say "thousand".
+  - S: Write 352,619 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 352. Say it, then say "thousand".
   - S: Then read the ones group: 619.
   - S: So write the words. Put a comma after "thousand".
+- **wedo-1** (line): Write 134,923 in expanded form.
+  - M: Make 134,923 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 134,923 in a place value chart.
+  - S: Under each digit, write what it is worth.
+  - S: So write the parts with + between them.
 - **wedo-2** (line): Write in standard form.
-  - M: Make each part with place value counters: 80,000 is 8 ten thousands, 2,000 is 2 thousands, 100 is 1 hundred, and so on.
+  - M: Make each part with place value counters. Start with the biggest part: 80,000 is 8 ten-thousand counters.
   - M: Count the counters in each place, from the left.
-  - S: Write each digit in its place in a place value chart, biggest place on the left.
+  - S: Write each part over its place in a place value chart, biggest place on the left.
+  - S: Write the digit of each part in its place.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **wedo-4** (line): Write the number in standard form. three hundred seventeen thousand, four hundred thirteen
-  - M: Read the words in parts. Each part goes in its own group: the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places: write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the thousands part in the thousands group.
+  - S: Write the ones part.
   - S: So write the number. Put a comma between the groups.
 - **youdo-0** (line): ★ Write 426,281 in words.
   - M: Make 426,281 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 426,281 in a place value chart. Read the thousands group: 426. Say it, then say "thousand".
+  - S: Write 426,281 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 426. Say it, then say "thousand".
   - S: Then read the ones group: 281.
   - S: So write the words. Put a comma after "thousand".
 - **youdo-1** (line): ★ Write 735,148 in words.
   - M: Make 735,148 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 735,148 in a place value chart. Read the thousands group: 735. Say it, then say "thousand".
+  - S: Write 735,148 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 735. Say it, then say "thousand".
   - S: Then read the ones group: 148.
   - S: So write the words. Put a comma after "thousand".
 - **youdo-2** (line): ★ Write 219,563 in words.
   - M: Make 219,563 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 219,563 in a place value chart. Read the thousands group: 219. Say it, then say "thousand".
+  - S: Write 219,563 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 219. Say it, then say "thousand".
   - S: Then read the ones group: 563.
   - S: So write the words. Put a comma after "thousand".
 - **exit-0** (pill): Write 207,045 in expanded form and in words.
   - M: Make 207,045 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 207,045 in a place value chart. Read the thousands group: 207. Say it, then say "thousand".
+  - S: Write 207,045 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 207. Say it, then say "thousand".
   - S: Then read the ones group: 045, read as 45.
   - S: Under each digit that is not 0, write what it is worth.
   - S: So write 207,045 = ☐ + ☐ + ☐ + ☐. Then write it in words.
 - **exit-1** (pill): Write three hundred six thousand, fifteen in standard form.
-  - M: Read the words in parts. Each part goes in its own group: the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places: write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the thousands part in the thousands group.
+  - S: Write the ones part. This group needs 3 digits: write 0 in an empty place.
   - S: So write the number. Put a comma between the groups.
 - **youdo-3** (line): ★ Write in standard form.
-  - M: Make each part with place value counters: 200,000 is 2 hundred thousands, 50,000 is 5 ten thousands, 3,000 is 3 thousands, and so on.
+  - M: Make each part with place value counters. Start with the biggest part: 200,000 is 2 hundred-thousand counters.
   - M: Count the counters in each place, from the left.
-  - S: Write each digit in its place in a place value chart, biggest place on the left.
+  - S: Write each part over its place in a place value chart, biggest place on the left.
+  - S: Write the digit of each part in its place.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **youdo-4** (line): ★ Write 362,519 in expanded form.
+  - M: Make 362,519 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 362,519 in a place value chart.
+  - S: Under each digit, write what it is worth.
+  - S: So write the parts with + between them.
 - **youdo-7** (line): ★★ Write 608,030 in words.
   - M: Make 608,030 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 608,030 in a place value chart. Read the thousands group: 608. Say it, then say "thousand".
+  - S: Write 608,030 in a place value chart. The comma splits it into groups.
+  - S: Read the thousands group: 608. Say it, then say "thousand".
   - S: Then read the ones group: 030, read as 30.
   - S: So write the words. Put a comma after "thousand".
+
+## g4-round-to-the-nearest-10-100-or-1000
+- **warm-1** (quick): Place valueThe value of the 6 in 46,213 is .
+  - S: Write 46,213 in a place value chart. Ring the 6. Which place is it in?
+
+## g5-add-and-subtract-integers
+- **warm-1** (quick): Place valueIn 3,460,821, what is the 4 worth?
+  - S: Write 3,460,821 in a place value chart. Ring the 4. Which place is it in?
+
+## g5-long-division-with-remainders
+- **warm-2** (quick): Place valueThe value of the 4 in 2,048,300 is .
+  - S: Write 2,048,300 in a place value chart. Ring the 4. Which place is it in?
+
+## g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number
+- **warm-1** (quick): Place valueWrite the value of the 6 in 365,021.
+  - S: Write 365,021 in a place value chart. Ring the 6. Which place is it in?
 
 ## g5-numbers-to-1000000
 - **pre-0** (quick): Write the number shown:
   - S: Write each count in its place in a place value chart. No hundreds: write 0 there. Each group of 3 places is one part of the number.
+- **pre-1** (quick): 42,305 = 40,000 + + 300 + 5
+  - S: Write 42,305 in a place value chart. Under each digit with no part given, write what it is worth. A 0 is worth nothing.
+- **pre-2** (quick): The value of the 3 in 42,305 is .
+  - S: Write 42,305 in a place value chart. Ring the 3. Which place is it in?
 - **ido-0** (full): Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The tens place is empty.
-  - S: Write each count in its place in a place value chart. No tens: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The tens place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No tens: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **ido-1** (full): Partition 503,962. 503,962 = 500,000 + + 900 + 60 + 2
+  - M: Make 503,962 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 503,962 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the missing part.
 - **wedo-0** (full): Write the number shown. Thousands group: 326. Ones group: 158.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place.
   - S: Write each count in its place in a place value chart. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **wedo-3** (line): Find the total.
-  - M: Make each part with place value counters: 2,000 is 2 thousands, 8 is 8 ones, 60,000 is 6 ten thousands, and so on.
+  - M: Make each part with place value counters. Start with the biggest part: 700,000 is 7 hundred-thousand counters.
   - M: Count the counters in each place, from the left. The tens place is empty.
-  - S: The parts are not in order. Write each digit in its place in a place value chart, biggest place on the left. No tens: write 0 there.
+  - S: The parts are not in order. Write each part over its place in a place value chart, biggest place on the left.
+  - S: Write the digit of each part in its place. No tens: write 0 there.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-0** (line): ★ Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The thousands place is empty.
-  - S: Write each count in its place in a place value chart. No thousands: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The thousands place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No thousands: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-1** (line): ★ Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The hundreds place is empty.
-  - S: Write each count in its place in a place value chart. No hundreds: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The hundreds place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No hundreds: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-2** (line): ★ Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The ten thousands and ones places are empty.
-  - S: Write each count in its place in a place value chart. No ten thousands or ones: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The ten thousands and ones places are empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No ten thousands or ones: write 0 in each. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **exit-0** (pill): Write the value of the 4 in 472,692.
+  - M: Make 472,692 with place value counters on a place value mat with comma groups.
+  - M: Find the 4 counters. Which counters are they? What are they worth together?
+  - S: Write 472,692 in a place value chart.
+  - S: Ring the 4. Which place is it in?
+  - S: So write the value of the 4.
+- **exit-1** (pill): Complete. 604,821 = 600,000 + + + 20 + 1
+  - M: Make 604,821 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 604,821 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the missing parts.
+- **youdo-3** (line): ★★ Write the value of the 9 in 591,036.
+  - M: Make 591,036 with place value counters on a place value mat with comma groups.
+  - M: Find the 9 counters. Which counters are they? What are they worth together?
+  - S: Write 591,036 in a place value chart.
+  - S: Ring the 9. Which place is it in?
+  - S: So write the value of the 9.
+- **youdo-4** (line): ★★ Partition 352,140.
+  - M: Make 352,140 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 352,140 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
 
 ## g5-numbers-to-10000000
+- **pre-0** (quick): The value of the 4 in 415,208 is .
+  - S: Write 415,208 in a place value chart. Ring the 4. Which place is it in?
 - **ido-0** (full): Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The hundred thousands, thousands and tens places are empty.
-  - S: Write each count in its place in a place value chart. No hundred thousands or thousands or tens: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The hundred thousands, thousands and tens places are empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No hundred thousands, thousands or tens: write 0 in each. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **wedo-0** (full): Write the number shown. Millions: 4. Thousands group: 317. Ones group: 052.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The hundreds place is empty.
-  - S: Write each count in its place in a place value chart. No hundreds: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The hundreds place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No hundreds: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
+- **wedo-1** (line): Write the value of the 4 in 1,432,310.
+  - M: Make 1,432,310 with place value counters on a place value mat with comma groups.
+  - M: Find the 4 counters. Which counters are they? What are they worth together?
+  - S: Write 1,432,310 in a place value chart.
+  - S: Ring the 4. Which place is it in?
+  - S: So write the value of the 4.
 - **wedo-2** (line): Complete. The missing part is .
   - M: Make 4,260,800 with place value counters on a place value mat with comma groups.
   - M: Each place is one part. What is each group of counters worth? The given parts are gray.
-  - S: Write 4,260,800 in a place value chart. Under each digit with no part given, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: Write 4,260,800 in a place value chart.
+  - S: Under each digit with no part given, write what it is worth. A 0 is worth nothing: leave it out.
   - S: So write the missing part in the part-whole model.
 - **wedo-3** (line): Write the number with commas. 4104053 =
-  - M: Make 4104053 with place value counters, one column for each digit.
-  - M: Start at the ones. Ring the ones, tens and hundreds: that is one group of 3.
+  - M: Put the digit cards 4 1 0 4 0 5 3 in a place value chart, one card in each place.
+  - M: Start at the ones. Count 3 cards. Put a comma card to the left of them.
   - S: Write 4104053 in a place value chart. Count 3 places from the right. A comma goes to the left of them.
-  - S: So count 3 more places for the thousands, then put the millions on the left. Write the number with a comma between the groups.
+  - S: Count 3 more places. A comma goes to the left of them too.
+  - S: So write the number with the commas.
 - **youdo-0** (line): ★ Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The tens place is empty.
-  - S: Write each count in its place in a place value chart. No tens: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The tens place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No tens: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-1** (line): ★ Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The ten thousands place is empty.
-  - S: Write each count in its place in a place value chart. No ten thousands: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The ten thousands place is empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No ten thousands: write 0 there. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **youdo-2** (line): ★ Write the number shown.
-  - M: Put place value counters on a place value mat with comma groups, the same as the chart.
-  - M: Count the counters in each place, from the left. The hundred thousands and ones places are empty.
-  - S: Write each count in its place in a place value chart. No hundred thousands or ones: write 0 there. Each group of 3 places is one part of the number.
+  - M: Take a place value mat with comma groups.
+  - M: Put place value counters on, one place at a time, from the left, the same as the chart.
+  - M: Count the counters in each place. The hundred thousands and ones places are empty.
+  - S: Write each count in its place in a place value chart.
+  - S: No hundred thousands or ones: write 0 in each. Each group of 3 places is one part of the number.
   - S: So read the digits from the left and write the number. Put a comma between the groups.
 - **exit-0** (pill): Write the numeral: three million, twenty thousand, five hundred three.
-  - M: Read the words in parts. Each part goes in its own group: the millions, the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places (the first group can have fewer): write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the millions, the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the millions part in the millions group.
+  - S: Write the thousands part. This group needs 3 digits: write 0 in an empty place.
+  - S: Write the ones part.
   - S: So write the number. Put a comma between the groups.
+- **exit-1** (pill): Write the value of the 4 in 2,741,906.
+  - M: Make 2,741,906 with place value counters on a place value mat with comma groups.
+  - M: Find the 4 counters. Which counters are they? What are they worth together?
+  - S: Write 2,741,906 in a place value chart.
+  - S: Ring the 4. Which place is it in?
+  - S: So write the value of the 4.
 - **youdo-4** (line): ★★ Write the number with commas. 1360325 =
-  - M: Make 1360325 with place value counters, one column for each digit.
-  - M: Start at the ones. Ring the ones, tens and hundreds: that is one group of 3.
+  - M: Put the digit cards 1 3 6 0 3 2 5 in a place value chart, one card in each place.
+  - M: Start at the ones. Count 3 cards. Put a comma card to the left of them.
   - S: Write 1360325 in a place value chart. Count 3 places from the right. A comma goes to the left of them.
-  - S: So count 3 more places for the thousands, then put the millions on the left. Write the number with a comma between the groups.
+  - S: Count 3 more places. A comma goes to the left of them too.
+  - S: So write the number with the commas.
+- **youdo-5** (line): ★★ Write 1,204,514 in the chart.
+  - M: Make 1,204,514 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
+  - M: Count the counters in each place, from the left. The ten thousands place is empty.
+  - S: 1,204,514 has 7 digits. The chart has 7 places.
+  - S: Each group of digits goes in its own group: 1 in the millions, 204 in the thousands and 514 in the ones. A 0 still gets its own place.
+  - S: So write each digit in its place.
+- **youdo-7** (line): ★★ Complete. 6,040,300 = + 40,000 +
+  - M: Make 6,040,300 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth? The given parts are gray.
+  - S: Write 6,040,300 in a place value chart. The given parts are gray.
+  - S: Under each other digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the missing parts.
+- **youdo-8** (line): ★★★ Partition 7,305,062.
+  - M: Make 7,305,062 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 7,305,062 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
 
 ## g5-read-and-write-numbers-to-10000000
 - **pre-1** (quick): Put commas in 4326509.
   - S: Write 4326509 in a place value chart. Count 3 places from the right. A comma goes to the left of them.
+- **pre-2** (quick): The value of the 2 in 2,046,143 is .
+  - S: Write 2,046,143 in a place value chart. Ring the 2. Which place is it in?
 - **ido-0** (full): Write 1,250,341 in words.
   - M: Make 1,250,341 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 1,250,341 in a place value chart. Read the millions group: 1. Say it, then say "million".
+  - S: Write 1,250,341 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 1. Say it, then say "million".
   - S: Read the thousands group: 250. Say it, then say "thousand".
   - S: Then read the ones group: 341.
   - S: So write the words. Put a comma after "million" and after "thousand".
 - **ido-1** (full): Write two million, forty-six thousand, one hundred forty-three in digits.
-  - M: Read the words in parts. Each part goes in its own group: the millions, the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places (the first group can have fewer): write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the millions, the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the millions part in the millions group.
+  - S: Write the thousands part. This group needs 3 digits: write 0 in an empty place.
+  - S: Write the ones part.
   - S: So write the number. Put a comma between the groups.
 - **wedo-0** (full): Write 3,140,256 in words. three million, one hundred forty thousand,
   - M: Make 3,140,256 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 3,140,256 in a place value chart. Read the millions group: 3. Say it, then say "million".
+  - S: Write 3,140,256 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 3. Say it, then say "million".
   - S: Read the thousands group: 140. Say it, then say "thousand".
   - S: Then read the ones group: 256.
   - S: So write the words. Put a comma after "million" and after "thousand".
 - **wedo-2** (line): Write in digits. five million, three hundred seventeen thousand, four hundred eighteen
-  - M: Read the words in parts. Each part goes in its own group: the millions, the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places (the first group can have fewer): write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the millions, the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the millions part in the millions group.
+  - S: Write the thousands part.
+  - S: Write the ones part.
   - S: So write the number. Put a comma between the groups.
 - **youdo-0** (line): ★ Write 2,615,307 in words.
   - M: Make 2,615,307 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 2,615,307 in a place value chart. Read the millions group: 2. Say it, then say "million".
+  - S: Write 2,615,307 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 2. Say it, then say "million".
   - S: Read the thousands group: 615. Say it, then say "thousand".
   - S: Then read the ones group: 307.
   - S: So write the words. Put a comma after "million" and after "thousand".
 - **youdo-1** (line): ★ Write 5,408,190 in words.
   - M: Make 5,408,190 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 5,408,190 in a place value chart. Read the millions group: 5. Say it, then say "million".
+  - S: Write 5,408,190 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 5. Say it, then say "million".
   - S: Read the thousands group: 408. Say it, then say "thousand".
   - S: Then read the ones group: 190.
   - S: So write the words. Put a comma after "million" and after "thousand".
 - **youdo-2** (line): ★ Write 7,362,045 in words.
   - M: Make 7,362,045 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 7,362,045 in a place value chart. Read the millions group: 7. Say it, then say "million".
+  - S: Write 7,362,045 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 7. Say it, then say "million".
   - S: Read the thousands group: 362. Say it, then say "thousand".
   - S: Then read the ones group: 045, read as 45.
   - S: So write the words. Put a comma after "million" and after "thousand".
 - **exit-1** (pill): Write 4,505,604 in words.
   - M: Make 4,505,604 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 4,505,604 in a place value chart. Read the millions group: 4. Say it, then say "million".
+  - S: Write 4,505,604 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 4. Say it, then say "million".
   - S: Read the thousands group: 505. Say it, then say "thousand".
   - S: Then read the ones group: 604.
   - S: So write the words. Put a comma after "million" and after "thousand".
 - **youdo-3** (line): ★★ Write in digits. four million, two hundred thousand, sixty
-  - M: Read the words in parts. Each part goes in its own group: the millions, the thousands and the ones.
-  - M: Make each part with place value counters in its own group on a place value mat. Each group has hundreds, tens and ones.
-  - S: Write each part in its group in a place value chart. Every group has 3 places (the first group can have fewer): write 0 in an empty place.
+  - M: Take a place value mat with comma groups. Each part of the words goes in its own group: the millions, the thousands and the ones.
+  - M: Make each part with place value counters in its own group. Each group has hundreds, tens and ones.
+  - S: Write the millions part in the millions group.
+  - S: Write the thousands part.
+  - S: Write the ones part. This group needs 3 digits: write 0 in an empty place.
   - S: So write the number. Put a comma between the groups.
+- **youdo-4** (line): ★★ Write 3,704,215 in expanded form.
+  - M: Make 3,704,215 with place value counters on a place value mat with comma groups.
+  - M: Each place is one part. What is each group of counters worth?
+  - S: Write 3,704,215 in a place value chart.
+  - S: Under each digit, write what it is worth. A 0 is worth nothing: leave it out.
+  - S: So write the parts with + between them.
 - **youdo-7** (line): ★★ Write 9,080,800 in words.
   - M: Make 9,080,800 with place value counters on a place value mat with comma groups. The comma splits the number into groups.
   - M: Count the counters in the millions, then the thousands, then the ones group. Each group has hundreds, tens and ones.
-  - S: Write 9,080,800 in a place value chart. Read the millions group: 9. Say it, then say "million".
+  - S: Write 9,080,800 in a place value chart. The comma splits it into groups.
+  - S: Read the millions group: 9. Say it, then say "million".
   - S: Read the thousands group: 080, read as 80. Say it, then say "thousand".
   - S: Then read the ones group: 800.
   - S: So write the words. Put a comma after "million" and after "thousand".

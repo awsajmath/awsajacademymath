@@ -67,13 +67,12 @@
  "pre-2": {
   "goal": "We find: 15 + 3.",
   "steps": [
-   "We know 5 + 3 = 8.",
-   "15 is 10 and 5. The ten stays.",
-   "The ones: 5 + 3 = 8.",
-   "10 and 8 make 18.",
+   "We know 5 + 3 = 8. 15 is 1 ten and 5 ones.",
+   "Add the ones: 5 + 3 = 8.",
+   "The ten stays. Put 10 and 8 together.",
    "So 15 + 3 = 18."
   ],
-  "why": "The ten stays the same. Only the ones change, and 5 + 3 = 8.",
+  "why": "5 + 3 = 8. The ten stays the same. Only the ones change.",
   "say": [
    "5 + 3 = 8.",
    "The ten stays.",
@@ -86,7 +85,7 @@
   "steps": [
    "The parts are 4 and 8.",
    "Draw 4 red dots and 8 blue dots.",
-   "Start at 4. Count on 8: 5, 6, 7, 8, 9, 10, 11, 12.",
+   "Count the red dots. Count on the blue. Say each number.",
    "So 4 + 8 = 12. Write 12 after the =."
   ],
   "why": "The whole is both parts together: 4 and 8 make 12.",
@@ -96,5 +95,21 @@
    "The whole is 12."
   ],
   "answer": "4 + 8 = 12. The whole is 12."
+ },
+ "youdo-0": {
+  "goal": "We find: 14 + 3. Then we circle it.",
+  "steps": [
+   "You know 4 + 3 = 7. 14 is 1 ten and 4 ones.",
+   "Add the ones: 4 + 3 = 7.",
+   "The ten stays. Put 10 and 7 together.",
+   "So 14 + 3 = 17. Circle 17."
+  ],
+  "why": "4 + 3 = 7. The ten stays the same. Only the ones change.",
+  "say": [
+   "4 + 3 = 7.",
+   "The ten stays.",
+   "I circle 17."
+  ],
+  "answer": "14 + 3 = 17. Circle 17."
  }
 }

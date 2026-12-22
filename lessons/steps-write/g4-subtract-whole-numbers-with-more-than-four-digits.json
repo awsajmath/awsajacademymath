@@ -247,15 +247,16 @@
   "goal": "We find: 472 + 365.",
   "steps": [
    "Write 472 and 365 in columns, ones under ones.",
-   "Ones: 2 + 5 = 7.",
-   "Tens: 7 + 6 = 13. Exchange 10 tens for 1 hundred. Write 3.",
-   "So hundreds: 4 + 3 + the exchanged 1 = 8. 472 + 365 = 837."
+   "Ones: 2 + 5 = 7. Write 7.",
+   "Tens: 7 + 6 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "So 472 + 365 = 837."
   ],
-  "why": "10 in one column makes 1 in the next column, so we exchange.",
+  "why": "10 in one column makes 1 in the next column. We exchange.",
   "say": [
-   "Ones under ones.",
-   "10 or more? I exchange.",
-   "1 exchange.",
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
    "472 + 365 = 837."
   ],
   "answer": "472 + 365 = 837."

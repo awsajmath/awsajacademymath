@@ -50,8 +50,8 @@
   "goal": "We find: double 2.",
   "steps": [
    "Count the group in the picture: 2. Draw 2 more, the same again.",
-   "Draw a double ten frame: 2 on top, 2 below.",
-   "Count all the dots: 4.",
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "Count the top row: 2. Count on along the bottom row: 3, 4.",
    "So double 2 is 4."
   ],
   "why": "Double 2 is 2 and the same 2 again.",
@@ -67,8 +67,8 @@
   "goal": "We find: 5 + 5 and double 5.",
   "steps": [
    "Count the group in the picture: 5. Draw 5 more, the same again.",
-   "Draw a double ten frame: 5 on top, 5 below.",
-   "Count all the dots: 10.",
+   "Draw a ten frame. Draw 5 dots on top and 5 below.",
+   "Count the top row: 5. Count on along the bottom row: 6, 7, 8, 9, 10.",
    "So 5 + 5 = 10. Double 5 is 10."
   ],
   "why": "Double 5 is 5 and the same 5 again.",
@@ -82,8 +82,9 @@
  "ido-0": {
   "goal": "We find: double 3.",
   "steps": [
-   "Draw a double ten frame: 3 on top, 3 below.",
-   "Count all the dots: 6.",
+   "Double 3 means 3 and 3 more.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
    "So double 3 is 6."
   ],
   "why": "Double 3 is 3 and the same 3 again.",
@@ -98,8 +99,8 @@
   "goal": "We find: 4 + 4 and double 4.",
   "steps": [
    "Count the group in the picture: 4. Draw 4 more, the same again.",
-   "Draw a double ten frame: 4 on top, 4 below.",
-   "Count all the dots: 8.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
    "So 4 + 4 = 8. Double 4 is 8."
   ],
   "why": "Double 4 is 4 and the same 4 again.",
@@ -114,8 +115,8 @@
   "goal": "We find: double 2.",
   "steps": [
    "Count the group in the picture: 2. Draw 2 more, the same again.",
-   "Draw a double ten frame: 2 on top, 2 below.",
-   "Count all the dots: 4.",
+   "Draw a ten frame. Draw 2 dots on top and 2 below.",
+   "Count the top row: 2. Count on along the bottom row: 3, 4.",
    "So double 2 is 4."
   ],
   "why": "Double 2 is 2 and the same 2 again.",
@@ -129,8 +130,9 @@
  "youdo-1": {
   "goal": "We find: double 4.",
   "steps": [
-   "Draw a double ten frame: 4 on top, 4 below.",
-   "Count all the dots: 8.",
+   "Double 4 means 4 and 4 more.",
+   "Draw a ten frame. Draw 4 dots on top and 4 below.",
+   "Count the top row: 4. Count on along the bottom row: 5, 6, 7, 8.",
    "So double 4 is 8."
   ],
   "why": "Double 4 is 4 and the same 4 again.",
@@ -145,8 +147,8 @@
   "goal": "We find: double 3.",
   "steps": [
    "Count the group in the picture: 3. Draw 3 more, the same again.",
-   "Draw a double ten frame: 3 on top, 3 below.",
-   "Count all the dots: 6.",
+   "Draw a ten frame. Draw 3 dots on top and 3 below.",
+   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
    "So double 3 is 6."
   ],
   "why": "Double 3 is 3 and the same 3 again.",
@@ -161,8 +163,8 @@
   "goal": "We find: double 7.",
   "steps": [
    "Count the group in the picture: 7. Draw 7 more, the same again.",
-   "Draw a double ten frame: 7 on top, 7 below.",
-   "Count all the dots: 14.",
+   "Draw 2 ten frames, one under the other. Draw 7 dots in each.",
+   "Count the top frame: 7. Count on in the bottom frame: 8, 9, 10, 11, 12, 13, 14.",
    "So double 7 is 14."
   ],
   "why": "Double 7 is 7 and the same 7 again.",
@@ -176,14 +178,14 @@
  "youdo-5": {
   "goal": "We find: the same number twice that makes 8.",
   "steps": [
-   "Draw a bar for 8. Split it into 2 equal parts.",
-   "Share 8 into 2 equal parts. 4 in each part.",
-   "Check: double 4 is 4 + 4 = 8.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 8 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
    "So write 4 in both boxes: 4 + 4 = 8."
   ],
-  "why": "Double means 2 equal parts, so 1 part of 8 is the number.",
+  "why": "Double means 2 equal parts, and 1 part of 8 is the number. Check: double 4 is 4 + 4 = 8.",
   "say": [
-   "Split 8 into 2 equal parts.",
+   "Share 8 into 2 parts.",
    "4 in each part.",
    "Double 4 is 8."
   ],
@@ -192,14 +194,14 @@
  "youdo-6": {
   "goal": "We find: double 10.",
   "steps": [
-   "Draw a double ten frame: 10 on top, 10 below.",
-   "Count all the dots: 20.",
+   "Draw 1 stick for 10. Draw the same again.",
+   "Count in tens: 10, 20.",
    "So double 10 is 20."
   ],
-  "why": "Double 10 is 10 and the same 10 again.",
+  "why": "Double means the same again: 1 ten and 1 ten more is 2 tens.",
   "say": [
-   "Double is the same again.",
    "10 and 10 more.",
+   "I count in tens.",
    "Double 10 is 20."
   ],
   "answer": "Double 10 is 20."
@@ -207,14 +209,16 @@
  "youdo-7": {
   "goal": "We find: how many cookies there were first.",
   "steps": [
-   "Draw a bar for 10. Split it into 2 equal parts.",
-   "Share 10 into 2 equal parts. 5 in each part.",
-   "Check: double 5 is 5 + 5 = 10.",
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10.",
+   "Draw a box with 2 equal parts.",
+   "Draw the 10 dots, 1 in each part in turn.",
+   "Count the dots in 1 part.",
    "So there were 5 cookies first. Double 5 is 10."
   ],
-  "why": "Double means 2 equal parts, so 1 part of 10 is the number.",
+  "why": "Double means 2 equal parts, and 1 part of 10 is the number. Check: double 5 is 5 + 5 = 10.",
   "say": [
-   "Split 10 into 2 equal parts.",
+   "Share 10 into 2 parts.",
    "5 in each part.",
    "Double 5 is 10."
   ],

@@ -48,9 +48,9 @@
  "warm-3": {
   "goal": "We decide: is 7 odd or even?",
   "steps": [
-   "Make pairs with the 7 dots.",
-   "3 pairs use 6 dots.",
-   "1 dot has no pair.",
+   "Put 7 dots in pairs: 2 in each column.",
+   "Count the pairs: 3 pairs.",
+   "1 dot is left over.",
    "So 7 is odd."
   ],
   "why": "Even numbers make pairs with none left over. 7 has 1 left over.",
