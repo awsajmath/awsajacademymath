@@ -203,16 +203,18 @@
     g += note(D.nt, DTW / 2) + note(D.no, DOX + DOW / 2);
     return { svg: `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Tens and ones">${g}</svg>`, W, H, L };
   }
+  // one move of the Show me, on the shared motion kit (tk/motion.js): it waits `delay`, then plays
+  const mover = (q, base) => (el, kf, o) => { o = Object.assign({ delay: 0 }, base, o); const T = o.delay + o.duration, n = kf.length - 1;
+    q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: o.easing }, k, { offset: (o.delay + o.duration * (k.offset != null ? k.offset : i / n)) / T }))), { ms: T, with: true }); };
   // one step to the next: what moved glides from where it was (a new ten from the ring, untied ones from their ten, a
   // ten that slides in from the right), what is new fades in (labels one after another), a ring draws first
-  function morph(ctx, D0, D1, again) {
+  function morph(ctx, D0, D1) {
     const svg = ctx.svg(), H = ctx._dmH; if (!svg || !H || !Element.prototype.animate) return null;
-    if (!again) ctx._dmRe = { until: performance.now() + 1500, key: JSON.stringify(D1), A: D0, B: D1 };
-    const G0 = lay(D0, H), G1 = lay(D1, H), an = [], ring = D1.ring && !D0.ring ? 480 : 0;
+    const G0 = lay(D0, H), G1 = lay(D1, H), ring = D1.ring && !D0.ring ? 480 : 0;
     const had = new Set((renderDemo(D0, H).svg.match(/data-id="[^"]+"/g) || []).map(x => x.slice(9, -1)));
     const st0 = {}; D0.T.concat(D0.O).forEach(it => { st0[it.id] = it.s; });
-    const go = (el, kf, o) => { try { an.push(el.animate(kf, Object.assign({ duration: 550, easing: 'cubic-bezier(.3,.7,.25,1)', fill: 'backwards' }, o))); } catch (e) { /* no animation */ } };
-    let k = 0, kl = 0;
+    const mq = window.AwsajMotion.seq(svg), go0 = mover(mq, { duration: 550, easing: 'cubic-bezier(.3,.7,.25,1)' });
+    let k = 0, kl = 0, moves = 0; const go = (...x) => { moves++; go0(...x); };
     svg.querySelectorAll('[data-id]').forEach(el => {
       const id = el.dataset.id, op = +(el.getAttribute('opacity') || 1);
       if (id === 'ring') { if (ring) go(el, [{ strokeDasharray: '0 100' }, { strokeDasharray: '100 0' }], { duration: ring - 40, easing: 'ease-out' }); return; }
@@ -233,7 +235,9 @@
       if (id[0] === 'L') go(el, [{ opacity: 0, transform: 'translate(0px,12px)' }, { opacity: 1, transform: 'translate(0px,0px)' }], { delay: (kl++) * 170, duration: 300 });
       else go(el, [{ opacity: 0 }, { opacity: 1 }], { delay: ring + 350 + (/x$/.test(id) ? (k++) * 45 : 0), duration: 380 });
     });
-    return { stop: () => an.forEach(x => { try { x.finish(); } catch (e) { /* */ } }) };
+    // nothing new in the picture (the answer step): what is there lights up one after another, read tens first
+    if (!moves) svg.querySelectorAll('.dm-it').forEach((el, i) => { const op = +(el.getAttribute('opacity') || 1); go(el, [{ opacity: op }, { opacity: op * 0.25, offset: 0.4 }, { opacity: op }], { delay: Math.min(i, 24) * 70, duration: 420 }); });
+    return mq.play();
   }
   // the plan's steps for the frame: each sets the picture (s.dm); going forward it glides from the step before
   const frameSteps = list => list.map((x, i) => {
@@ -255,6 +259,7 @@
       D = cl(D2); D.O = D.O.slice(10); D.T.forEach(x => { x.s = ''; }); D.ring = null; D.arrow = null; D.nt = null; D.from = null;
       t += 1; o -= 10;
     }
+    if (!st.length && !(t && o)) st.push({ say: t ? 'Each bundle is 1 ten. It has 10 sticks.' : 'Each stick is 1 one.', D });
     if (t) { D = cl(D); D.T.forEach((x, i) => { x.l = String((i + 1) * 10); }); st.push({ say: `Count the tens: ${Bb(list(1, t).map(v => v * 10).join(', '))}.${make ? ` That is ${Bb(tw(t))}.` : ''}`, D }); }
     if (o) { D = cl(D); D.O.forEach((x, i) => { x.l = String(t * 10 + i + 1); }); st.push({ say: `${t ? 'Count on the ones' : 'Count the ones'}: ${Bb(runOn(t * 10 + 1, n))}.${make ? ` That is ${Bb(ow(o))}.` : ''}`, D }); }
     const echo = t && o ? `${Bb(tw(t))} is ${Bb(t * 10)}. ${Bb(o)} more is ${Bb(n)}.` : t ? `${Bb(tw(t))} is ${Bb(n)}.` : `${Bb(ow(o))} is ${Bb(n)}.`;
@@ -280,7 +285,7 @@
     st.push({ say: tb || x ? `Add the tens: ${ta}${tb ? ' + ' + tb : ''}${x ? ' + 1' : ''} = ${Bb(tt)}.` : `The tens stay ${Bb(ta)}.`, D });
     D = cl(D); D.lit = null;
     if (tensOnly) st.push({ say: `${ta} tens + ${tb} tens = ${A(tt)} tens. That is ${R}.` + TK.EQ.end(`${ta} + ${tb} = ${tt}, so ${tt} tens.`, `${Bb(ta)} tens and ${Bb(tb)} tens is ${Bb(tt)} tens.`), D });
-    else st.push({ say: `${lead ? lead(A(R)) : `${a} + ${b} = ${A(R)}`}.` + TK.EQ.end(`${tw(tt)}${oo ? ' and ' + ow(oo) : ''} is ${R}.`, x ? `Ones first. Tie a ten. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D });
+    else st.push({ say: `${lead ? lead(A(R)) : `${a} + ${b} = ${A(R)}`}.` + TK.EQ.end(`${tw(tt)}${oo ? ' and ' + ow(oo) : ''} is ${R}.`, x ? `Ones first. Tie a ten. ${Bb(R)}.` : !os ? `Add the tens. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D });
     return st;
   }
   // take away: make the number, untie a ten when there are not enough ones, cross out the ones, then the tens
@@ -298,7 +303,7 @@
     if (ob) { D = cl(D); D.O.slice(oh - ob).forEach(i => { i.s = 'x'; }); D.no = { t: `${oh - ob} left`, c: 'k' }; st.push({ say: `Take away ${ow(ob)}: ${oh} − ${ob} = ${Bb(oh - ob)}.`, D }); }
     if (tb) { D = cl(D); D.T.slice(th - tb).forEach(i => { i.s = 'x'; }); D.nt = { t: `${th - tb} left`, c: 'k' }; st.push({ say: `Take away ${tw(tb)}: ${th} − ${tb} = ${Bb(th - tb)}.`, D }); }
     else if (ob) { D = cl(D); D.nt = { t: `${th} left`, c: 'k' }; }
-    st.push({ say: `${lead ? lead(A(R)) : `${a} − ${b} = ${A(R)}`}.` + TK.EQ.end(`Check: ${R} + ${b} = ${a}.`, x ? `Untie a ten. Take away. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D: cl(D) });
+    st.push({ say: `${lead ? lead(A(R)) : `${a} − ${b} = ${A(R)}`}.` + TK.EQ.end(`Check: ${R} + ${b} = ${a}.`, x ? `Untie a ten. Take away. ${Bb(R)}.` : !ob ? `Take away the tens. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D: cl(D) });
     return st;
   }
   // 10 more / 10 less (1 more / 1 less, not across a ten): one ten (one) slides in or out, only that place changes
@@ -312,8 +317,27 @@
     else D[P][D[P].length - 1].s = 'ghost';
     D[ten ? 'nt' : 'no'] = { t: `${more ? '+' : '−'}1 ${w}`, c: more ? 'g' : 'r' };
     const stay = ten ? `The ones stay ${o}.` : `The tens stay ${t}.`;
-    st.push({ say: `${Bb(pl(has, w) + ' → ' + pl(now, w))}. Only the ${w}s change: ${lead(A(R))}.` +
+    st.push({ say: `${more ? 'Add' : 'Take away'} ${Bb('1 ' + w)}. ${Bb(pl(has, w) + ' → ' + pl(now, w))}.`, D });
+    D = cl(D); D.from = null; D[P].forEach(x => { if (x.s === 'new') x.s = ''; }); D[P] = D[P].filter(x => x.s !== 'ghost');
+    D.nt = { t: pl(ten ? now : t, 'ten'), c: ten ? 'g' : 'k' }; D.no = { t: pl(ten ? o : now, 'one'), c: ten ? 'k' : 'g' };
+    st.push({ say: `Read it: ${pl(ten ? now : t, 'ten')} and ${pl(ten ? o : now, 'one')}. ${lead(A(R))}.` +
       TK.EQ.end(`${k} ${more ? 'more' : 'less'} is 1 ${more ? 'more' : 'less'} ${w}. ${stay}`, `${k} ${more ? 'more' : 'less'}. One ${more ? 'more' : 'less'} ${w}. ${Bb(R)}.`), D });
+    return st;
+  }
+  // round to the nearest 10: the two tens it is between, then the ones decide (5 or more: 1 more ten; 4 or less: the tens stay)
+  function roundPlan(N) {
+    const K = bag(), st = [], t = tensOf(N), o = onesOf(N), up = o >= 5, R = (t + (up ? 1 : 0)) * 10;
+    let D = K.D(false); D.T = K.T(t); D.O = K.O(o);
+    st.push({ say: `Make ${Y(N)}: ${tw(t)} and ${ow(o)}.`, D });
+    D = cl(D); D.lit = 't'; D.nt = { t: `${t * 10} or ${t * 10 + 10}?`, c: 'k' };
+    st.push({ say: `Look at the tens. ${N} is between ${Bb(t * 10)} and ${Bb(t * 10 + 10)}.`, D });
+    D = cl(D); D.lit = 'o'; D.no = { t: up ? '5 or more' : '4 or less', c: up ? 'g' : 'r' };
+    st.push({ say: `Look at the ones: ${Bb(o)}. That is ${up ? '5 or more, so round up' : '4 or less, so round down'}.`, D });
+    D = cl(D); D.lit = null; D.no = null; D.O.forEach(x => { x.s = 'dim'; });
+    if (up) { const nw = K.T(1, 0, 'new'); D.T = D.T.concat(nw); D.from = { [nw[0].id]: '@right' }; }
+    D.nt = { t: tw(R / 10), c: 'k' };
+    const far = o === 5 ? `5 is in the middle. We round 5 up.` : `${N} is ${up ? 10 - o : o} away from ${R}, but ${up ? o : 10 - o} away from ${up ? t * 10 : t * 10 + 10}.`;
+    st.push({ say: `${N} rounds to ${A(R)}.` + TK.EQ.end(far, `${Bb(N)} to the nearest 10 is ${Bb(R)}.`), D });
     return st;
   }
   function bothPlan(N) {
@@ -324,6 +348,16 @@
     st.push({ say: `10 more: 1 more ten. ${tw(t + 1)} and ${ow(o)} is ${A(N + 10)}.`, D: D1 });
     const D2 = cl(D); D2.T[t - 1].s = 'ghost'; D2.nt = { t: '−1 ten', c: 'r' };
     st.push({ say: `10 less: 1 less ten. ${tw(t - 1)} and ${ow(o)} is ${A(N - 10)}.` + TK.EQ.end(`Only the tens change. The ones stay ${o}.`, `10 more is ${Bb(N + 10)}. 10 less is ${Bb(N - 10)}.`), D: D2 });
+    return st;
+  }
+  function both1Plan(N) {
+    const K = bag(), st = [], t = tensOf(N), o = onesOf(N), T = v => `${t ? tw(t) + ' and ' : ''}${ow(v)}`;
+    const D = K.D(false); D.T = K.T(t); D.O = K.O(o);
+    st.push({ say: `Make ${Y(N)}: ${T(o)}.`, D });
+    const D1 = cl(D), nw = K.O(1, 0, 'new'); D1.O = D1.O.concat(nw); D1.from = { [nw[0].id]: '@right' }; D1.no = { t: '+1 one', c: 'g' };
+    st.push({ say: `1 more: 1 more one. ${T(o + 1)} is ${A(N + 1)}.`, D: D1 });
+    const D2 = cl(D); D2.O[o - 1].s = 'x'; D2.no = { t: '−1 one', c: 'r' };
+    st.push({ say: `1 less: 1 less one. ${T(o - 1)} is ${A(N - 1)}.` + TK.EQ.end(t ? `Only the ones change. The tens stay ${t}.` : 'Only the ones change.', `1 more is ${Bb(N + 1)}. 1 less is ${Bb(N - 1)}.`), D: D2 });
     return st;
   }
   // 1 ten = 10 ones: the tens untie into ones
@@ -361,7 +395,8 @@
 
   // read the problem: which plan, with which numbers (null: no plan)
   function readProb(P, S0) {
-    const text = String(P.text || '').replace(/Feedback[\s\S]*$/, '').replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+    const text = String(P.text || '').replace(/Feedback[\s\S]*$/, '').replace(/([a-z★])\.(?=\d)/gi, '$1. ').replace(/(\d),(?=\d{3}(?!\d))/g, '$1')
+      .replace(/(\d) (cm|mm|km|m|kg|g|ml|AED|dirhams?|fils|cents?|¢)(?= [+−–=-] )/g, '$1').replace(/([+−–-] \d+) (?:cm|mm|km|m|kg|g|ml|AED|dirhams?|fils|cents?|¢)(?= =)/g, '$1');      // 36 cm + 20 cm = 36 + 20
     const ans = (P.ans || []).map(Number).filter(Number.isFinite), has = v => ans.some(x => Math.abs(x - v) < 1e-9);
     const t0 = S0.t, o0 = S0.o, n0 = t0 * 10 + o0, ok = n => Number.isInteger(n) && n >= 0 && n <= 99;
     const lands = (...v) => !ans.length || v.every(has);
@@ -370,6 +405,7 @@
     // 10 more / 10 less (1 more / 1 less)
     const both = N => ok(N) && N >= 10 && [N, N + 10, N - 10].includes(n0) && lands(N + 10, N - 10) ? { kind: 'both', N } : null;
     if ((m = text.match(/\b10 (?:less|more) and 10 (?:more|less) than (\d+)(?!\d)/i))) return both(+m[1]);
+    if ((m = text.match(/\b1 (?:less|more) and 1 (?:more|less) than (\d+)(?!\d)/i)) && ok(+m[1]) && onesOf(+m[1]) % 9 && [+m[1] - 1, +m[1], +m[1] + 1].includes(n0)) return lands(+m[1] + 1, +m[1] - 1) ? { kind: 'both', N: +m[1], k: 1 } : null;
     const mm = text.match(/\b10 more than (\d+)(?!\d)/i), ml = text.match(/\b10 less than (\d+)(?!\d)/i);
     if (mm && ml && mm[1] === ml[1]) return both(+mm[1]);
     if (/10 less\s*\d*\s*Number\s*\d*\s*10 more/i.test(text) && text.includes(String(n0))) return both(n0);
@@ -391,11 +427,12 @@
     const re = /(?<![\d.])(\d{1,3})\s*([+−–-])\s*(\d{1,3})(?!\d|\.\d|\s*[×÷])(?:\s*=\s*(\d{1,3})(?!\d|\.\d))?/g;
     // overlapping sums too ("8 + 9 = 28 + 19 =": the 28 starts the next one)
     while ((m = re.exec(text))) { cand.push({ a: +m[1], op: m[2] === '+' ? '+' : '-', b: +m[3], r: m[4] != null ? +m[4] : null }); re.lastIndex = m.index + m[1].length; }
-    const tre = /(?<![\d.])(\d) tens? ([+−–-]) (\d) tens?/g;
+    const tre = /(?<![\d.])(\d\d?) tens? ([+−–-]) (\d) tens?/g;
     while ((m = tre.exec(text))) cand.push({ a: 10 * m[1], op: m[2] === '+' ? '+' : '-', b: 10 * m[3], r: null, tensOnly: true });
     for (const c of (/[<>]|compare/i.test(text) ? [] : cand)) {
       const R = c.op === '+' ? c.a + c.b : c.a - c.b;
-      if (!ok(c.a) || !ok(c.b) || c.b < 1 || R < 0 || R > 199 || (c.r != null && c.r !== R)) continue;
+      const big10 = c.op === '-' && c.a >= 100 && c.a < 200 && c.a % 10 === 0 && c.b % 10 === 0;      // 100 − 30: 10 tens take away 3 tens
+      if (!(ok(c.a) || big10) || !ok(c.b) || c.b < 1 || R < 0 || R > 199 || (c.r != null && c.r !== R)) continue;
       if (![c.a, c.b, R].includes(n0) && !(c.tensOnly && [c.a, c.b, R].includes(t0 * 10))) continue;
       if (c.tensOnly ? !(lands(R) || lands(R / 10)) : !lands(R)) return null;
       // 43 + 10, 43 − 10, 42 + 1: the shift (one ten / one slides in or out)
@@ -404,6 +441,19 @@
       return { kind: c.op === '+' ? 'add' : 'sub', a: c.a, b: c.b, R, tensOnly: !!c.tensOnly, sum: c };
     }
     if (/\d\s*[+−–]\s*\d/.test(text)) return null;      // a sum that does not fit the set-up
+    if ((m = text.match(/\bdouble (\d{2})(?!\d|\.\d)/i))) { const N = +m[1]; return [N, 2 * N].includes(n0) && lands(2 * N) ? { kind: 'add', a: N, b: N, R: 2 * N, sum: { a: N, op: '+', b: N } } : null; }
+    // 40 × 2: two rows of 4 tens; 130 ÷ 10: the tens in 130
+    if ((m = text.match(/(?<![\d.])(\d{2}) × 2\s*=/)) || (m = text.match(/(?<![\d.])2 × (\d{2})\s*=/))) { const N = +m[1]; return [N, 2 * N].includes(n0) && lands(2 * N) ? { kind: 'add', a: N, b: N, R: 2 * N, sum: { a: N, op: '+', b: N }, twice: m[0].replace(/\s*=$/, '') } : null; }
+    if ((m = text.match(/(?<![\d.])(\d{2,3}) ÷ 10\s*=/)) && +m[1] === n0 && o0 === 0) return lands(t0) ? { kind: 'tens', t: t0 } : null;
+    // round 36 to the nearest 10
+    if ((m = text.match(/\bround (\d{2})(?!\d|\.\d)[^.?]*\bnearest (?:10|ten)(?!\d|s?ths?)/i)) || (m = text.match(/(?<![\d.])(\d{2}) (?:to|rounded to) the nearest (?:10|ten)(?!\d|s?ths?)/i))) {
+      const N = +m[1], R = Math.floor((N + 5) / 10) * 10; return N === n0 && N % 10 && lands(R) ? { kind: 'round', N, R } : null;
+    }
+    // "Count forwards: 27, 28, 29, __", "Count in 10s: 20, 30, 40, __": the next number
+    if ((m = text.match(/(?<![\d.])(\d{1,2}),\s*(\d{1,2}),\s*(\d{1,2})(?:,|\s*\.\.\.|\s*$|\s*_)/)) && (/count|next|sequence|pattern|missing|continue|complete/i.test(text) || /^\s*\d+, \d+, \d+,/.test(text))) {
+      const [a, b, c] = [+m[1], +m[2], +m[3]], d = b - a, k = Math.abs(d);
+      if (c - b === d && [1, 2, 5, 10].includes(k)) { const sh = shift(c, k, d > 0, d > 0 ? 'more' : 'less'); if (sh) return sh; return null; }
+    }
     // compare two numbers
     if (/greater|smaller|bigger|larger|fewer|compare|[<>]|more than|less than/i.test(text)) {
       const sA = String(n0), C = new Set();
@@ -421,9 +471,9 @@
       }
     }
     // untie: "1 ten = __ ones" (each ten unties into 10 ones)
-    if (o0 === 0 && t0 >= 1 && t0 <= 3 && (new RegExp(`(?<![\\d.])${t0} tens? (?:=|is|makes?) (?:\\d+ )?ones`, 'i').test(text) || new RegExp(`how many ones (?:make|are in|in) ${t0} tens?\\b`, 'i').test(text))) return lands(n0) ? { kind: 'untie', t: t0 } : null;
+    if (o0 === 0 && t0 >= 1 && t0 <= 3 && (new RegExp(`(?<![\\d.])${t0} tens? (?:=|is|makes?) (?:\\d+ )?ones`, 'i').test(text) || new RegExp(`\\bones in ${t0} tens?\\b`, 'i').test(text) || new RegExp(`how many ones (?:make|are in|in) ${t0} tens?\\b`, 'i').test(text))) return lands(n0) ? { kind: 'untie', t: t0 } : null;
     // make: "56 = __ tens __ ones", "Make 34", "How many tens are in 67?"
-    if (new RegExp(`how many (?:tens|ones)(?: are)? in ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*(?:=|is)\\s*(?:\\d+\\s*)?tens?\\b`, 'i').test(text) || new RegExp(`\\b(?:make|build|show|partition)\\s+${n0}(?!\\d|\\.\\d)`, 'i').test(text)) {
+    if (new RegExp(`how many (?:tens|ones)(?: are)? in ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*(?:=|is)\\s*(?:\\d+\\s*)?tens?\\b`, 'i').test(text) || new RegExp(`(?<![\\d.])${n0}\\s*=\\s*${t0 * 10}\\s*\\+`).test(text) || new RegExp(`how many tens (?:make|are in|in) ${n0}(?![\\d.])`, 'i').test(text) || new RegExp(`\\b(?:make|build|show|partition)\\s+${n0}(?!\\d|\\.\\d)`, 'i').test(text)) {
       return !ans.length || ans.every(v => [t0, o0, n0, t0 * 10].includes(v)) ? { kind: 'make', t: t0, o: o0 } : null;
     }
     // count: "2 tens 6 ones", "Write the number", or nothing else to read (14 ones: the answer can be the 1 ten 4 ones)
@@ -432,6 +482,12 @@
     if (ans.length && !has(n0) && !(o0 >= 10 && ans.every(v => [n0, t0 + tensOf(o0), onesOf(o0)].includes(v)))) return null;
     if (/\b(after|before|count in|in 10s|odd|even|round|nearest|between|order|pattern|skip)\b/i.test(text)) return null;
     if (n0 === 0) return null;
+    // only a problem that asks for this number: said in tens and ones, "Write the number", "How many", 7 × 10. Any other
+    // words (34 × 10, 23 ÷ 5, "in Roman numerals") would get a count that does not answer them: no plan
+    const x10 = (m = text.match(/(?<![\d.])(\d+) × (\d+)\s*=/)) && (+m[1] === 10 || +m[2] === 10) && m[1] * m[2] === n0 && n0 <= 100 && o0 === 0;
+    if (!x10 && /[×÷]|roman|arrow|convert|solve|explain|compare|total|altogether|\bleft\b/i.test(text)) return null;
+    if (!(said || x10 || (o0 === 0 && new RegExp(`(?<![\\d.])${t0} tens?\\b`, 'i').test(text)) || (t0 === 0 && new RegExp(`(?<![\\d.])${o0} ones?\\b`, 'i').test(text)) ||
+      /write the number|what (?:number|is the number)|how many|count the|tens and ones|there are|ten tens/i.test(text))) return null;
     return { kind: 'count', t: t0, o: o0 };
   }
   function demo(ctx, P) {
@@ -455,7 +511,8 @@
       if (Q.kind === 'sub' && Q.b > Q.a) return null;
       const wl = Q.words ? r => `${Q.b} ${Q.words === 'after' ? 'more' : Q.words === 'before' ? 'less' : Q.words} than ${Q.a} is ${r}` : null;
       st = Q.kind === 'add' ? addPlan(Q.a, Q.b, Q.tensOnly, wl) : subPlan(Q.a, Q.b, wl);
-      if (Q.tensOnly) eq = done => `${E.g(Q.a / 10)}${W('tens')}${E.op(Q.kind === 'add' ? '+' : '-')}${E.g(Q.b / 10)}${W('tens')}${eqOp}${E.a(Q.R / 10, done)}${W('tens')}`;
+      if (Q.twice) { const f = Q.twice.split(' × '); st[st.length - 1].say = st[st.length - 1].say.replace(`${Q.a} + ${Q.b} =`, `${Q.twice} =`); eq = done => `${E.g(+f[0])}${E.op('×')}${E.g(+f[1])}${eqOp}${E.a(Q.R, done)}`; }
+      else if (Q.tensOnly) eq = done => `${E.g(Q.a / 10)}${W('tens')}${E.op(Q.kind === 'add' ? '+' : '-')}${E.g(Q.b / 10)}${W('tens')}${eqOp}${E.a(Q.R / 10, done)}${W('tens')}`;
       else if (Q.words) eq = done => `${W(`${Q.b} ${Q.words === 'after' ? 'more' : Q.words === 'before' ? 'less' : Q.words} than`)}${E.g(Q.a)}${W('is')}${E.a(Q.R, done)}`;
       else eq = done => `${E.g(Q.a)}${E.op(Q.kind === 'add' ? '+' : '-')}${E.g(Q.b)}${eqOp}${E.a(Q.R, done)}`;
     } else if (Q.kind === 'shift') {
@@ -463,9 +520,16 @@
       const lead = c ? r => `${c.a} ${c.op === '+' ? '+' : '−'} ${c.b} = ${r}` : r => `${Q.k} ${word} than ${Q.N} is ${r}`;
       st = shiftPlan(Q.N, Q.k, Q.more, lead);
       eq = c ? done => `${E.g(c.a)}${E.op(c.op)}${E.g(c.b)}${eqOp}${E.a(Q.R, done)}` : done => `${W(`${Q.k} ${word} than`)}${E.g(Q.N)}${W('is')}${E.a(Q.R, done)}`;
+    } else if (Q.kind === 'tens') {
+      st = countPlan(Q.t, 0, false); const n = Q.t * 10, z = st[st.length - 1];
+      z.say = `There are ${Q.t} tens. ${n} ÷ 10 = ${A(Q.t)}.` + TK.EQ.end('÷ 10 asks: how many tens?', `${Bb(n)} is ${Bb(tw(Q.t))}.`);
+      eq = done => `${E.g(n)}${E.op('÷')}${E.g(10)}${eqOp}${E.a(Q.t, done)}`;
+    } else if (Q.kind === 'round') {
+      st = roundPlan(Q.N);
+      eq = done => `${E.g(Q.N)}${W('to the nearest 10')}${eqOp}${E.a(Q.R, done)}`;
     } else if (Q.kind === 'both') {
-      st = bothPlan(Q.N);
-      eq = done => `${E.g(Q.N)}${E.op('+')}${E.g(10)}${eqOp}${E.a(Q.N + 10, done)}<span style="flex-basis:100%;height:0"></span>${E.g(Q.N)}${E.op('-')}${E.g(10)}${eqOp}${E.a(Q.N - 10, done)}`;
+      const k = Q.k || 10; st = k === 1 ? both1Plan(Q.N) : bothPlan(Q.N);
+      eq = done => `${E.g(Q.N)}${E.op('+')}${E.g(k)}${eqOp}${E.a(Q.N + k, done)}<span style="flex-basis:100%;height:0"></span>${E.g(Q.N)}${E.op('-')}${E.g(k)}${eqOp}${E.a(Q.N - k, done)}`;
     } else if (Q.kind === 'untie') {
       st = untiePlan(Q.t);
       eq = done => `${E.g(Q.t)}${W(Q.t === 1 ? 'ten' : 'tens')}${eqOp}${E.a(Q.t * 10, done)}${W('ones')}`;
@@ -612,8 +676,6 @@
         // glide, e.g. the step card grew) starts the glide again on the new picture
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
-          const re = ctx._dmRe;
-          if (re && !ctx._anim && performance.now() < re.until && re.key === JSON.stringify(s.dm)) ctx._anim = () => { ctx.hop = morph(ctx, re.A, re.B, true); };
         }
         size(ctx, out.W, out.H); return;
       }
