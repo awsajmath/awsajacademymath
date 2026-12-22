@@ -346,6 +346,7 @@
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    eqFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -966,6 +967,14 @@
       (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+  }
+  // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
+  function eqFit(ctx) {
+    const e = ctx.v.mrow.querySelector('.wy-eqn'); if (!e) return;
+    e.style.removeProperty('--eqs'); const r = ctx.root.classList;
+    if (!e.firstChild || !r.contains('wy-dmon') || !r.contains('dmstack') || r.contains('narrow') || !e.clientWidth) return;
+    e.style.justifyContent = 'flex-start'; const w = e.scrollWidth, c = e.clientWidth; e.style.justifyContent = '';
+    if (w > c) e.style.setProperty('--eqs', Math.max(0.55, c / w * 0.94).toFixed(3));
   }
   /* the same number in a sister tool (Tim, 21 Dec: Base-ten blocks <-> Place value chart counters, "maybe it should be its
      own tool?"): def.swap(ctx) -> { k, label, title, ic, cfg } or null. One small button in the switch row; it opens that

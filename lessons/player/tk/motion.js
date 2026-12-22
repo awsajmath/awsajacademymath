@@ -67,24 +67,64 @@
   const solid = f => f && !/^(none|transparent|#fff(fff)?|white)$/i.test(f);
   // a counter: a small filled circle, one of 2 or more the same size (never a part-whole circle or a clock face)
   function countersIn(list) {
-    const c = list.filter(o => o.tag === 'circle' && solid(o.fill) && +attr(o.e, 'r') >= 7 && +attr(o.e, 'r') <= 32), n = {};
+    const c = list.filter(o => o.tag === 'circle' && solid(o.fill) && +attr(o.e, 'r') >= 4 && +attr(o.e, 'r') <= 32), n = {};
     c.forEach(o => { const r = Math.round(+attr(o.e, 'r')); n[r] = (n[r] || 0) + 1; });
     const sq = list.filter(o => o.tag === 'rect' && solid(o.fill) && o.b.width >= 10 && o.b.width <= 60 && Math.abs(o.b.width - o.b.height) < 3 && !list.some(t => t.tag === 'text' && t.b.x >= o.b.x - 2 && t.b.x + t.b.width <= o.b.x + o.b.width + 2 && t.b.y >= o.b.y - 6 && t.b.y + t.b.height <= o.b.y + o.b.height + 6)), m = {};   // a cube, never a number card
     sq.forEach(o => { const k = o.fill + Math.round(o.b.width); m[k] = (m[k] || 0) + 1; });
-    return list.filter(o => (c.includes(o) && (n[Math.round(+attr(o.e, 'r'))] > 1 || c.length === 1)) || (sq.includes(o) && (m[o.fill + Math.round(o.b.width)] > 1 || sq.length === 1)));
+    return list.filter(o => (c.includes(o) && (+attr(o.e, 'r') >= 7 ? n[Math.round(+attr(o.e, 'r'))] > 1 || c.length === 1 : n[Math.round(+attr(o.e, 'r'))] >= 12)) || (sq.includes(o) && (m[o.fill + Math.round(o.b.width)] > 1 || sq.length === 1)));
   }
   // a number line jump: one open curve bending up that starts and lands at about the same height, with an arrowhead
-  // (a marker, or a small filled triangle at its end)
-  function jumpOf(o, all) {
+  // (a marker, or a small triangle or open V at its end); plain: the step talks about jumps, so an arc needs no arrowhead
+  function jumpOf(o, all, plain) {
     if (o.tag !== 'path' || !/^(none|)$/.test(o.fill) || !solid(o.stroke) || attr(o.e, 'stroke-dasharray') || !/^\s*M[^MmZzLlHhVv]*$/.test(attr(o.e, 'd'))) return null;
     let L = 0; try { L = o.e.getTotalLength(); } catch (e) { /* */ } if (L < 12) return null;
     const p = o.e.getPointAtLength(0), q = o.e.getPointAtLength(L), m = o.e.getPointAtLength(L / 2), w = Math.abs(q.x - p.x);
     if (Math.abs(q.y - p.y) > w * .35 || m.y > Math.min(p.y, q.y) - w * .08) return null;
-    const near = z => /^(path|polygon)$/.test(z.tag) && solid(z.fill) && z.b.width < 40 && z.b.height < 40 && Math.hypot(z.b.x + z.b.width / 2 - q.x, z.b.y + z.b.height / 2 - q.y) < 24;
-    const heads = all.filter(near); if (!o.e.hasAttribute('marker-end') && !heads.length) return null;
+    const near = z => /^(path|polygon)$/.test(z.tag) && (solid(z.fill) || /^\s*M[^A-Za-z]+L[^A-Za-z]+L[^A-Za-z]+$/.test(attr(z.e, 'd') || '')) && z.b.width < 40 && z.b.height < 40 && Math.hypot(z.b.x + z.b.width / 2 - q.x, z.b.y + z.b.height / 2 - q.y) < 24;
+    const heads = all.filter(near); if (!plain && !o.e.hasAttribute('marker-end') && !heads.length) return null;
     return { x1: Math.min(p.x, q.x), x2: Math.max(p.x, q.x), y: Math.max(p.y, q.y), top: m.y, heads };
   }
 
+  // a shape's box on the screen (shapes can sit in groups that are moved or scaled)
+  const scr = n => { const m = n.m, b = n.b; return m ? { x: b.x * m.a + m.e, y: b.y * m.d + m.f, width: b.width * m.a, height: b.height * m.d } : b; };
+  const around = g => { const a = g.map(scr), x = Math.min(...a.map(b => b.x)), y = Math.min(...a.map(b => b.y)); return { x, y, x2: Math.max(...a.map(b => b.x + b.width)), y2: Math.max(...a.map(b => b.y + b.height)) }; };
+  const hold = (h, n) => { const a = scr(h), b = scr(n), x = b.x + b.width / 2, y = b.y + b.height / 2; return x > a.x && x < a.x + a.width && y > a.y && y < a.y + a.height; };
+  const area = n => { const b = scr(n); return b.width * b.height; };
+  // the plates, rings or hoops that hold the counters: the smallest shape round each counter
+  function homesOf(now, cn) {
+    const c = now.filter(n => /^(ellipse|rect|circle)$/.test(n.tag) && !cn.includes(n) && n.b.width > 12), m = new Map();
+    cn.forEach(n => { let h = null; c.forEach(z => { if (area(z) > area(n) * 1.2 && hold(z, n) && (!h || area(z) < area(h))) h = z; }); if (h) (m.get(h) || m.set(h, []).get(h)).push(n); });
+    return [...m].map(([h, list]) => ({ h, in: list }));
+  }
+  const round = homes => { const out = [], most = Math.max(...homes.map(h => h.in.length)); for (let i = 0; i < most; i++) homes.forEach(h => { if (h.in[i]) out.push(h.in[i]); }); return out; };
+  // counters in runs of k, only when the runs do not lie over each other
+  function chunks(cn, k) {
+    const g = []; for (let i = 0; i < cn.length; i += k) g.push(cn.slice(i, i + k));
+    const bx = g.map(around);
+    return bx.some((a, i) => bx.some((b, j) => j > i && a.x < b.x2 - 1 && b.x < a.x2 - 1 && a.y < b.y2 - 1 && b.y < a.y2 - 1)) ? null : g;
+  }
+  // numbers that count the counters: 5, 10, 15 ... up to all of them (or 1, 2, 3 ...)
+  function totalsOf(rest, cn) {
+    const t = rest.filter(n => n.tag === 'text' && /^\d+$/.test(n.text)), all = cn.length; if (all < 2) return null;
+    for (let i = 0; i < t.length; i++) { const u = +t[i].text; if (!u || all % u || all / u < 2) continue; let k = 1; while (t[i + k] && +t[i + k].text === u * (k + 1)) k++; if (k * u === all) return { u, t: t.slice(i, i + k) }; }
+    return null;
+  }
+  // the equal parts of a bar: the same boxes side by side
+  function partsOf(list, text) {
+    if (!/\b(split|equal parts?|bar)\b/i.test(text)) return [];
+    const r = list.filter(n => n.tag === 'rect' && !/^(none|)$/.test(n.stroke)), g = r.filter(n => r.filter(z => Math.abs(z.b.y - n.b.y) < 2 && Math.abs(z.b.width - n.b.width) < 2 && Math.abs(z.b.height - n.b.height) < 2).length > 1).sort((x, y) => x.b.x - y.b.x);
+    return g.length > 1 && g.every((n, i) => !i || Math.abs(n.b.x - g[i - 1].b.x - n.b.width) < 4) ? g : [];
+  }
+  // "Count in 5s: 5, 10, 15" with no counters: the 5, 10, 15 on a number line, or the three boxes that each say 5, or the
+  // three equal boxes of a bar. Nothing when the picture shows another number of parts than the words count.
+  function stopsOf(now, by, text) {
+    const said = [...text.matchAll(/\d+(?:, \d+)+/g)].map(m => m[0].split(', ').map(Number)).find(q => q[0] === by && q.every((v, i) => v === by * (i + 1))); if (!said) return [];
+    const k = said.length, txt = now.filter(n => n.tag === 'text'), row = g => g.length === k && g.every(n => Math.abs(n.b.y - g[0].b.y) < 2) ? g.sort((x, y) => x.b.x - y.b.x) : [];
+    const line = row(said.map(v => txt.find(n => n.text === String(v))).filter(Boolean)); if (line.length) return line;
+    const same = txt.filter(n => n.text === String(by)), ys = [...new Set(same.map(n => Math.round(n.b.y)))].map(y => row(same.filter(n => Math.abs(n.b.y - y) < 2))).find(g => g.length);
+    const parts = partsOf(now, 'bar'), on = ys && ys.map(n => now.filter(r => r.tag === 'rect' && hold(r, n)).sort((x, y) => area(x) - area(y))[0]);
+    return ys ? (on.every(Boolean) && new Set(on).size === k ? on : ys) : parts.length === k ? parts : [];
+  }
   function play(host, was, o) {
     o = o || {};
     if (host._mo) host._mo.stop();
@@ -94,10 +134,12 @@
     const go = (e, kf, opt) => { const a = e.animate(kf, Object.assign({ fill: 'backwards', easing: EASE }, opt)); anims.push(a); return (opt.delay || 0) + opt.duration; };
     let end = 0;
     const done = t => { if (t > end) end = t; };
+    const flash = (c, at, ms) => done(go(c, [{ opacity: 0 }, { opacity: 1, offset: .12 }, { opacity: 1, offset: .88 }, { opacity: 0 }], { duration: ms, delay: at, fill: 'none', easing: 'linear' }));
     const countStep = /\bcount\b|\bone at a time\b|\bone by one\b/i.test(text);
     if (!svgs.length || RM() || !svgs[0].animate) { if (btn0) btn0.hidden = true; return { ms: 0, kinds, stop() {} }; }
 
-    svgs.forEach((svg, si) => {
+    const arcs = /\b(jumps?|hops?|skip|count (?:up |on |back )?in)\b/i.test(text);
+    try { svgs.forEach((svg, si) => {
       const old = !o.fresh && was && was[si], now = read(svg), M = svg.getScreenCTM(); if (!M) return;
       const left = old ? old.list.slice() : [], take = i => left.splice(i, 1)[0];
       // 1 the same shape at the same place   2 the same shape, new color
@@ -115,6 +157,8 @@
         now.forEach(n => { if (n.was) return; const e = ends(n); if (!e) return; const i = oldE.findIndex(x => Math.abs(x[1][0] - e[0]) < 3 && Math.abs(x[1][1] - e[1]) < 3); if (i < 0) return; const p = oldE.splice(i, 1)[0][0]; n.was = take(left.indexOf(p)); n.redrawn = true; });
         now.forEach(n => { if (n.was || !/^(text|path|polygon)$/.test(n.tag)) return; const c = n.b.x + n.b.width / 2, i = left.findIndex(p => p.tag === n.tag && p.text === n.text && Math.abs(p.b.x + p.b.width / 2 - c) < 3 && Math.abs(p.b.width - n.b.width) < 6 && Math.abs(p.b.y - n.b.y) < 60); if (i >= 0) { n.was = take(i); n.redrawn = true; } }); }
 
+      const boxRound = g => { const I = M.inverse(), r = around(g), a = new DOMPoint(r.x, r.y).matrixTransform(I), b = new DOMPoint(r.x2, r.y2).matrixTransform(I), c = document.createElementNS(NS, 'rect');
+        Object.entries({ x: a.x - 6, y: a.y - 6, width: b.x - a.x + 12, height: b.y - a.y + 12, rx: 10, fill: 'none', stroke: GOLD, 'stroke-width': 5, class: 'mo-x' }).forEach(([k, v]) => c.setAttribute(k, v)); c.style.opacity = '0'; return c; };
       // what is gone fades out, under the new picture
       if (left.length) { const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'mo-x');
         left.forEach(p => { if (!p.m) return; const m = M.inverse().multiply(p.m), w = document.createElementNS(NS, 'g'); w.setAttribute('transform', `matrix(${[m.a, m.b, m.c, m.d, m.e, m.f].map(v => v.toFixed(4)).join(' ')})`);
@@ -123,20 +167,24 @@
 
       // what stays keeps its place on the screen while the drawing changes size; what moved slides, one after another
       const movers = now.filter(n => n.was && n.moved && n.tag !== 'text'), GAP = movers.length ? Math.min(260, 2600 / movers.length) : 0;
-      let t = 0, k = 0;
+      const homes = homesOf(now, cn), deal = /\b(deal|dealt|share)\b/i.test(text) && homes.length > 1, turn = deal ? round(homes) : cn;   // dealt: one to each plate, then round again
+      const order = new Map(movers.slice().sort((x, y) => turn.indexOf(x) - turn.indexOf(y)).map((n, i) => [n, i]));
+      let t = 0;
       now.forEach(n => { if (!n.was || !n.was.m || n.redrawn || n.e.hasAttribute('transform')) return;
         const pm = n.e.parentNode.getScreenCTM(), a = inv(pm, ...at(n.was)), b = inv(pm, ...at(n)), dx = a[0] - b[0], dy = a[1] - b[1], s = (n.was.m.a || 1) / (n.m.a || 1) * (n.b.width > 1 && n.was.b.width > 1 ? n.was.b.width / n.b.width : 1);
         if (Math.abs(dx) < .6 && Math.abs(dy) < .6 && Math.abs(s - 1) < .01) return;
-        const mover = n.moved && n.tag !== 'text', delay = mover ? 350 + GAP * k++ : 0, st = n.e.style, box = { transformBox: 'fill-box', transformOrigin: 'center' };
+        const mover = n.moved && n.tag !== 'text', delay = mover ? 350 + GAP * order.get(n) : 0, st = n.e.style, box = { transformBox: 'fill-box', transformOrigin: 'center' };
         void st; const f = go(n.e, [Object.assign({ transform: `translate(${dx.toFixed(2)}px,${dy.toFixed(2)}px) scale(${s.toFixed(4)})` }, box), Object.assign({ transform: 'translate(0,0) scale(1)' }, box)], { duration: mover ? 750 : 350, delay });
         done(f); if (mover) { note('move'); t = Math.max(t, f); } });
+      // the plates are see-through while the counters are dealt, so no counter goes behind one
+      if (deal && t) homes.forEach(h => go(h.h.e, [{ fill: 'none' }, { fill: 'none' }], { duration: t }));
       if (t) t += 150;
       now.forEach(n => { if (!n.repaint) return; const p = n.was; done(go(n.e, [{ fill: p.fill || 'none', stroke: p.stroke || 'none' }, { fill: n.fill || 'none', stroke: n.stroke || 'none' }], { duration: 400, delay: t })); note('color'); });
 
       // what is new
       const fresh = now.filter(n => !n.was), jumps = [], pops = [], rest = [];
       const isC = new Set(cn);
-      const isJ = new Map(); fresh.forEach(n => { const j = jumpOf(n, fresh); if (j) isJ.set(n, j); });
+      const isJ = new Map(); fresh.forEach(n => { const j = jumpOf(n, fresh, arcs); if (j) isJ.set(n, j); });
       const own = new Set();                            // arrowheads and labels that belong to a jump
       isJ.forEach((j, n) => { const mid = (j.x1 + j.x2) / 2, w = j.x2 - j.x1, cx = z => z.b.x + z.b.width / 2, cy = z => z.b.y + z.b.height / 2;
         j.heads = j.heads.filter(z => !own.has(z)); j.heads.forEach(z => own.add(z));
@@ -150,12 +198,16 @@
       const lastJ = !scene && jumps.length ? jumps[jumps.length - 1] : null, landing = n => { if (!lastJ) return false; const L = lastJ.n.e.getTotalLength(), q = lastJ.n.e.getPointAtLength(L); return n.b.width < 120 && Math.abs(n.b.x + n.b.width / 2 - q.x) < (lastJ.j.x2 - lastJ.j.x1) * .4; };
       const lines = scene ? [] : rest.filter(n => !landing(n) && /^(path|line|polyline)$/.test(n.tag) && /^(none|)$/.test(n.fill) && solid(n.stroke) && !attr(n.e, 'stroke-dasharray'));
       const late = rest.filter(n => !lines.includes(n) && landing(n)), soft = rest.filter(n => !lines.includes(n) && !late.includes(n));
-      const t0 = t;
-      soft.forEach(n => { done(go(n.e, [{ opacity: 0 }, { opacity: +attr(n.e, 'opacity') || 1 }], { duration: 350, delay: t0 })); });
+      const totals = o.still ? null : totalsOf(rest, cn), parts = o.still ? [] : partsOf(soft, text), held = new Set((totals ? totals.t : []).concat(parts));
+      const t0 = t, say = (i, at) => { if (totals && (i + 1) % totals.u === 0) { const z = totals.t[(i + 1) / totals.u - 1]; if (z) { done(go(z.e, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: at })); totals.said = true; } } };
+      soft.forEach(n => { if (held.has(n)) return; const early = deal && movers.length && homes.some(h => h.h === n); done(go(n.e, [{ opacity: 0 }, { opacity: +attr(n.e, 'opacity') || 1 }], { duration: 350, delay: early ? 0 : t0 })); });
       if (soft.length) { note('fade'); t = t0 + (scene ? 450 : 250); }
+      // a bar is split: its equal parts come one after another
+      if (parts.length) { const gap = Math.min(350, 2400 / parts.length); parts.forEach((n, i) => { done(go(n.e, [{ opacity: 0 }, { opacity: 1 }], { duration: 250, delay: t + i * gap })); note('part'); }); t += parts.length * gap + 200; }
       // counters, one at a time: slow enough to say each number when the step counts (the first group is placed quickly)
       if (pops.length) { const slow = countStep && !(scene && jumps.length), gap = slow ? Math.min(750, 9000 / pops.length) : Math.min(170, 2600 / pops.length);
-        pops.forEach((n, i) => { done(go(n.e, [{ opacity: 0, transform: 'translateY(-14px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 260, delay: t + i * gap })); note('appear'); });
+        if (deal) pops.sort((x, y) => turn.indexOf(x) - turn.indexOf(y));
+        pops.forEach((n, i) => { say(cn.indexOf(n), t + i * gap + 120); done(go(n.e, [{ opacity: 0, transform: 'translateY(-14px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 260, delay: t + i * gap })); note('appear'); });
         t += pops.length * gap + 200; }
       // lines, arrows and cross-outs draw themselves
       if (lines.length) { const gap = Math.min(350, 2400 / lines.length); lines.forEach((n, i) => { let L = 0; try { L = n.e.getTotalLength(); } catch (e) { /* */ } if (!L) return; const d = t + i * gap;
@@ -171,19 +223,30 @@
           lab.forEach(z => go(z.e, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: d + MS })); note('jump'); });
         done(go(ball, kf, { duration: T, delay: t, fill: 'none', easing: 'linear' })); t += T; }
       late.forEach(n => { done(go(n.e, [{ opacity: 0 }, { opacity: +attr(n.e, 'opacity') || 1 }], { duration: 300, delay: Math.max(0, t - 400) })); note('land'); });
-      // the step counts what is already there: a gold ring goes round each counter in turn
-      const onesStep = /\badd the (?:\d+ cubes to the )?ones\b/i.test(text) && cn.length <= 20, tour = onesStep && cn.length > 10 ? cn.slice(10) : cn;   // "Add the ones: 5 + 3 = 8": the ones are counted, the full ten rests
-      if ((countStep || onesStep) && !o.still && !pops.length && !jumps.length && !movers.length && tour.length > 1) { const gap = Math.min(750, 12000 / tour.length); t += 400;
-        tour.forEach((n, i) => { const c = document.createElementNS(NS, n.tag), r = +attr(n.e, 'r'); c.setAttribute('class', 'mo-x'); ['cx', 'cy', 'x', 'y', 'width', 'height', 'rx', 'transform'].forEach(k => { if (n.e.hasAttribute(k)) c.setAttribute(k, attr(n.e, k)); });
-          if (r) c.setAttribute('r', r + 3.5); c.setAttribute('fill', 'none'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', 5); c.style.opacity = '0'; n.e.parentNode.appendChild(c); extra.push(c);
-          done(go(c, [{ opacity: 0 }, { opacity: 1, offset: .12 }, { opacity: 1, offset: .88 }, { opacity: 0 }], { duration: gap, delay: t + i * gap, fill: 'none', easing: 'linear' })); note('count'); }); }
+      // the step counts what is already there: a gold ring goes round each thing it counts, in turn. "Count in 5s": each row or
+      // group of 5; "Count the groups": each group; "Count 1 plate": the counters on one plate; "Count the jumps": each jump
+      const still = !o.still && !pops.length && !jumps.length && !movers.length;
+      const onesStep = /\badd the (?:\d+ cubes to the )?ones\b/i.test(text) && cn.length <= 20;   // "Add the ones: 5 + 3 = 8": the ones are counted, the full ten rests
+      const old2 = arcs && still && /\b(count the jumps|that is \d+ jumps?|how many jumps)\b/i.test(text) ? now.filter(n => jumpOf(n, now, true)) : [];
+      if (old2.length) { const gap = Math.min(700, 8000 / old2.length); t += 300; old2.sort((x, y) => x.b.x - y.b.x).forEach((n, i) => { const c = n.e.cloneNode(false); ['class', 'id', 'marker-end'].forEach(z => c.removeAttribute(z)); c.setAttribute('class', 'mo-x'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', (+attr(n.e, 'stroke-width') || 3) * 2.6); c.style.opacity = '0'; n.e.parentNode.insertBefore(c, n.e); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += old2.length * gap; }
+      else if (still && (countStep || onesStep)) { const by = +(/\bcount (?:up )?(?:in|by) (\d+)s\b/i.exec(text) || [])[1] || 0, sets = by > 1 && cn.length > by && cn.length % by === 0 ? chunks(cn, by) : null;
+        const one = /\bcount (?:the \w+ (?:on|in) )?(?:1|one) (?:plate|group|bag|box|row|team|hoop)\b/i.test(text), many = /\bcount the (?:groups|plates|bags|boxes|teams|hoops|rings)\b/i.test(text);
+        let steps; const round1 = sets || (many && homes.length > 1 ? homes.map(h => h.in) : null);
+        if (round1) { const gap = Math.min(900, 10000 / round1.length); t += 300; round1.forEach((g, i) => { const c = boxRound(g); svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); if (sets) say((i + 1) * by - 1, t + i * gap + gap * .3); note('count'); }); t += round1.length * gap; }
+        else if (by > 1 && (steps = stopsOf(now, by, text)).length > 1) { const gap = Math.min(900, 10000 / steps.length); t += 300; steps.forEach((g, i) => { const c = boxRound([g]); svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += steps.length * gap; }
+        else { const tour = onesStep && cn.length > 10 ? cn.slice(10) : one && homes.length > 1 ? homes[0].in : cn;
+          if (tour.length > 1 || (one && tour.length)) { const gap = Math.min(750, 12000 / tour.length); t += 400;
+            tour.forEach((n, i) => { const c = document.createElementNS(NS, n.tag), r = +attr(n.e, 'r'); c.setAttribute('class', 'mo-x'); ['cx', 'cy', 'x', 'y', 'width', 'height', 'rx', 'transform'].forEach(k => { if (n.e.hasAttribute(k)) c.setAttribute(k, attr(n.e, k)); });
+              if (r) c.setAttribute('r', r + 3.5); c.setAttribute('fill', 'none'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', 5); c.style.opacity = '0'; n.e.parentNode.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); if (tour === cn) say(i, t + i * gap + gap * .3); note('count'); }); t += tour.length * gap; } } }
+      if (totals && !totals.said) totals.t.forEach(n => done(go(n.e, [{ opacity: 0 }, { opacity: 1 }], { duration: 350, delay: t0 })));
       // "Put 10 and 8 together": a gold box round the full ten, then round the ones, then round both
       const ten = cn.length > 10 ? cn.slice(0, 10) : now.filter(n => n.tag === 'rect' && n.b.width > n.b.height * 5 || n.tag === 'rect' && n.b.height > n.b.width * 4).slice(0, 1), one = cn.length > 10 ? cn.slice(10) : cn;
       if (/\btogether\b/i.test(text) && !/^push/i.test(text) && ten.length && one.length && cn.length < 20 && !pops.length && !jumps.length && !movers.length && !o.still) { t += 300;
         const bb = g => { const x = Math.min(...g.map(n => n.b.x)), y = Math.min(...g.map(n => n.b.y)); return { x: x - 7, y: y - 7, width: Math.max(...g.map(n => n.b.x + n.b.width)) - x + 14, height: Math.max(...g.map(n => n.b.y + n.b.height)) - y + 14 }; };
         [ten, one, ten.concat(one)].forEach((g, i) => { const c = document.createElementNS(NS, 'rect'); Object.entries(Object.assign(bb(g), { rx: 10, fill: 'none', stroke: GOLD, 'stroke-width': 5 })).forEach(([k, v]) => c.setAttribute(k, v)); c.setAttribute('class', 'mo-x'); c.style.opacity = '0'; svg.appendChild(c); extra.push(c);
           done(go(c, [{ opacity: 0 }, { opacity: 1, offset: .15 }, { opacity: 1, offset: .85 }, { opacity: 0 }], { duration: i < 2 ? 1000 : 1500, delay: t + i * 1000, fill: 'none', easing: 'linear' })); }); note('group'); }
-    });
+    }); } catch (e) {   // a move that fails must never leave a half-drawn picture: show the finished one
+      console.warn('motion: shown still', e); anims.forEach(a => { try { a.cancel(); } catch (x) { /* */ } }); extra.forEach(x => x.remove()); anims.length = extra.length = 0; end = 0; Object.keys(kinds).forEach(k => delete kinds[k]); }
 
     let over = false;
     const stop = () => { if (over) return; over = true; clearTimeout(tm); anims.forEach(a => { try { a.cancel(); } catch (e) { /* */ } }); extra.forEach(x => x.remove()); if (host._mo === ctl) host._mo = null; };
@@ -206,7 +269,7 @@
   const arr = x => x == null ? [] : (Array.isArray(x) || (typeof NodeList !== 'undefined' && x instanceof NodeList)) ? [...x].filter(Boolean) : [x];
   const len = e => { try { return e.getTotalLength(); } catch (x) { return 0; } };
   // the hop's path in keyframes: along the arc, then two bounces (tk/hop.js timing)
-  function hopKF(e, r, MS, BO, GP, T, s) { const L = len(e), N = 16, kf = [], dash = [], key = (ms, x, y) => kf.push({ offset: Math.min(1, ms / T), transform: `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`, opacity: 1, easing: 'linear' });
+  function hopKF(e, r, MS, BO, GP, T, s) { const L = len(e), N = 16, kf = [], dash = [], key = (ms, x, y) => kf.push({ offset: Math.min(1, +(ms / T).toFixed(5)), transform: `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`, opacity: 1, easing: 'linear' });
     for (let u = 0; u <= N; u++) { const w = ease(u / N), p = e.getPointAtLength(L * w); key(s + MS * u / N, p.x, p.y); dash.push({ offset: u / N, strokeDasharray: `${L} ${L}`, strokeDashoffset: L * (1 - w), easing: 'linear' }); }
     const p = e.getPointAtLength(L);
     [[0, .58, r * 3], [.58, 1, r * 1.1]].forEach(([a, b, h]) => { for (let u = 1; u <= 8; u++) { const v = u / 8; key(s + MS + BO * (a + (b - a) * v), p.x, p.y - h * 4 * v * (1 - v)); } });

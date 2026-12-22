@@ -720,3 +720,18 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
    when the answer comes (22 Dec; the full-width card with a row under it took half the picture at 1366 x 768) */
 .wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-card { padding: 6px 12px; line-height: 1.25; gap: 10px; }
 .wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(19px * var(--z, 1)); }
+/* side panel, Show me: the equation, the switch, Feedback and More share one row (More used to drop to a row of its own, and
+   the picture lost that height); a long equation is written smaller instead of on two lines (tk.js eqFit) */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow { flex-wrap: nowrap; gap: 8px; padding: 6px 10px 2px 12px; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn { font-size: calc(32px * var(--z, 1) * var(--eqs, 1)); gap: 8px; flex-wrap: nowrap; white-space: nowrap; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn > * { flex: none; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mode button { padding: 6px 12px; }
+/* the step dots give way first: Next step is never cut off at the side */
+.wy-dm .dm-dots { flex: 0 1 auto; min-width: 0; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.wy-dm .dm-next { flex: none; }
+.wyt:not(.dmstack) .wy-dm .dm-next { padding: 0 16px 0 10px; }
+.wyt:not(.dmstack) .wy-dm .dm-next .ic { width: 26px; height: 26px; }
+/* the last step: Why and Class echo big enough to read from a seat */
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(21px * var(--z, 1)); }
+.wyt.dmstack .wy-dm .dm-whyl, .wyt.dmstack .wy-dm .dm-echo { font-size: .86em; line-height: 1.25; margin-top: 5px; padding-top: 5px; }
+.wyt.dmstack .wy-dm .dm-whyl + .dm-echo { margin-top: 2px; padding-top: 0; }
