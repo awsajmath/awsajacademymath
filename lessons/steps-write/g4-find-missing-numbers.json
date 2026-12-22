@@ -303,5 +303,285 @@
    "Sara has 12 pens."
   ],
   "answer": "3 × 4 = 12. Sara has 12 pens."
+ },
+ "pre-0": {
+  "goal": "We find: 120 − 80. We use the fact.",
+  "steps": [
+   "80 + 40 = 120. The parts are 80 and 40. The whole is 120.",
+   "Take one part away. The other part is left.",
+   "So 120 − 80 = 40."
+  ],
+  "why": "Subtraction undoes addition. Take one part away, and the other part is left.",
+  "say": [
+   "The whole is 120.",
+   "Take away 80.",
+   "40 is left."
+  ],
+  "answer": "120 − 80 = 40.",
+  "pic": {
+   "fp": "196d7kc",
+   "see": [
+    [
+     "Draw the fact as a bar. The parts are 80 and 40. The whole is 120.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80",
+          "o"
+         ],
+         [
+          40,
+          "40",
+          "g"
+         ]
+        ],
+        "top": "120"
+       }
+      ]
+     }
+    ],
+    [
+     "Take the part 80 away from 120. Cross it out.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80",
+          "o",
+          "x"
+         ],
+         [
+          40,
+          "",
+          "g"
+         ]
+        ],
+        "top": "120"
+       }
+      ]
+     }
+    ],
+    [
+     "So write the part that is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80",
+          "o",
+          "x"
+         ],
+         [
+          40,
+          "?",
+          "g"
+         ]
+        ],
+        "top": "120"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is 5,238 − 199 = 5,237 − 200 true?",
+  "steps": [
+   "The start goes down 1: 5,238 to 5,237. That makes 1 less left.",
+   "The number taken away goes up 1: 199 to 200. That makes 1 less left again.",
+   "5,238 − 199 = 5,039, but 5,237 − 200 = 5,037.",
+   "For the same difference, both numbers go up 1: 5,239 − 200.",
+   "So circle False."
+  ],
+  "why": "The difference stays the same only when both numbers move the same way.",
+  "say": [
+   "The numbers moved opposite ways.",
+   "The difference is not the same.",
+   "Move both up 1."
+  ],
+  "answer": "False. The same difference is 5,239 − 200.",
+  "pic": {
+   "fp": "1skuqcl",
+   "make": [
+    [
+     "Try small numbers first. Put 8 cubes. Take away 3. Count what is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "b"
+        ],
+        "gone": 3,
+        "lab": "8 − 3"
+       }
+      ]
+     }
+    ],
+    [
+     "Now start with 1 less: 7 cubes. Take away 1 more: 4. Compare what is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "b"
+        ],
+        "gone": 3,
+        "lab": "8 − 3"
+       },
+       {
+        "n": [
+         7,
+         1,
+         "",
+         "b"
+        ],
+        "gone": 4,
+        "lab": "7 − 4"
+       }
+      ]
+     }
+    ],
+    [
+     "Now start with 1 more: 9 cubes. Take away 1 more: 4. Compare with 8 − 3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         8,
+         1,
+         "",
+         "b"
+        ],
+        "gone": 3,
+        "lab": "8 − 3"
+       },
+       {
+        "n": [
+         9,
+         1,
+         "",
+         "b"
+        ],
+        "gone": 4,
+        "lab": "9 − 4"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Compare the 2 sides. What happens to each number?",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "start",
+       "take away"
+      ],
+      "rows": [
+       [
+        "left side",
+        "5,238",
+        "199"
+       ],
+       [
+        "right side",
+        "5,237",
+        "200"
+       ],
+       [
+        "change",
+        "1 less",
+        "1 more"
+       ]
+      ],
+      "first": true,
+      "hr": [
+       2
+      ]
+     }
+    ],
+    [
+     "Mark what is left on the left side: 5,238 − 199 = 5,039.",
+     {
+      "k": "line",
+      "lo": 5035,
+      "hi": 5041,
+      "step": 1,
+      "pts": [
+       [
+        5039,
+        "left side"
+       ]
+      ]
+     }
+    ],
+    [
+     "The right side starts with 1 less. Jump back 1.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        5039,
+        5038,
+        "1 less",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "The right side also takes away 1 more. Jump back 1 again.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        5039,
+        5038,
+        "1 less",
+        "b"
+       ],
+       [
+        5038,
+        5037,
+        "1 more",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "So look: do both sides land on the same number? Circle True or False.",
+     {
+      "+": 1,
+      "ring": [
+       5037,
+       5039
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

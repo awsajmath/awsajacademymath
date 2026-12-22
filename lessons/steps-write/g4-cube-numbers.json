@@ -142,7 +142,145 @@
    "2 cubed is 8.",
    "9 is greater than 8."
   ],
-  "answer": "3² > 2³ (9 > 8)."
+  "answer": "3² > 2³ (9 > 8).",
+  "pic": {
+   "fp": "6feaiz",
+   "make": [
+    [
+     "3² is 3 × 3. Make a flat square: 3 rows of 3 tiles.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 3,
+      "as": "sq"
+     }
+    ],
+    [
+     "2³ is 2 × 2 × 2. Make a cube: 2 layers. Each layer is 2 rows of 2.",
+     {
+      "k": "box",
+      "l": 2,
+      "w": 2,
+      "h": 2,
+      "cubes": true
+     }
+    ],
+    [
+     "Take both apart. Lay the tiles in one row and the cubes in one row.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3²",
+        "n": [
+         9,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "2³",
+        "n": [
+         8,
+         1,
+         "",
+         "g"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 3²: 3 rows of 3. 3 × 3 = 9.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 3,
+      "as": "sq",
+      "side": "3",
+      "top": "3"
+     }
+    ],
+    [
+     "Draw 2³: a layer is 2 × 2 = 4. 2 layers: 4 × 2 = 8.",
+     {
+      "k": "box",
+      "l": 2,
+      "w": 2,
+      "h": 2,
+      "cubes": true,
+      "labs": [
+       "2",
+       "2",
+       "2"
+      ]
+     }
+    ],
+    [
+     "Draw both as bars to the same scale: 9 and 8. Which bar is longer?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3²",
+        "n": [
+         9,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "2³",
+        "n": [
+         8,
+         1,
+         "",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write <, > or = between them.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "3²",
+         "n": [
+          9,
+          1,
+          "",
+          "o"
+         ]
+        },
+        {
+         "lab": "2³",
+         "n": [
+          8,
+          1,
+          "",
+          "g"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3² ? 2³"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the cubes in 1 layer, then in all 3 layers.",
@@ -223,7 +361,133 @@
    "× itself × itself.",
    "Circle 8 and 27."
   ],
-  "answer": "a) 8 and c) 27 are cube numbers."
+  "answer": "a) 8 and c) 27 are cube numbers.",
+  "pic": {
+   "fp": "4id3xa",
+   "make": [
+    [
+     "Take 8 cubes. Make 2 rows of 2. Make 2 layers. Are all the edges the same?",
+     {
+      "k": "box",
+      "l": 2,
+      "w": 2,
+      "h": 2,
+      "cubes": true
+     }
+    ],
+    [
+     "Take 9 cubes. 3 rows of 3 is only 1 layer. Can you make a cube with no cubes left?",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 1,
+      "cubes": true
+     }
+    ],
+    [
+     "Take 27 cubes. Make 3 rows of 3. Make 3 layers. Are all the edges the same?",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 3,
+      "cubes": true
+     }
+    ],
+    [
+     "Take 36 cubes. 3 rows of 3 make 4 layers. Are all the edges the same?",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 4,
+      "cubes": true
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a cube with edges of 2. It has 2 × 2 × 2 = 8 small cubes.",
+     {
+      "k": "box",
+      "l": 2,
+      "w": 2,
+      "h": 2,
+      "cubes": true,
+      "labs": [
+       "2",
+       "2",
+       "2"
+      ]
+     }
+    ],
+    [
+     "Draw a cube with edges of 3. It has 3 × 3 × 3 = 27 small cubes.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 3,
+      "cubes": true,
+      "labs": [
+       "3",
+       "3",
+       "3"
+      ]
+     }
+    ],
+    [
+     "Draw a cube with edges of 4. It has 4 × 4 × 4 = 64 small cubes. That is more than 36.",
+     {
+      "k": "box",
+      "l": 4,
+      "w": 4,
+      "h": 4,
+      "cubes": true,
+      "labs": [
+       "4",
+       "4",
+       "4"
+      ]
+     }
+    ],
+    [
+     "So circle each number that is in the list of cubes.",
+     [
+      {
+       "k": "tab",
+       "head": [
+        "Edge",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "rows": [
+        [
+         "Cubes",
+         "1",
+         "8",
+         "27",
+         "64"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 8",
+        "b) 9",
+        "c) 27",
+        "d) 36"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: is Khadija right that 1³ is 1 and 3³ is 9?",
@@ -239,7 +503,116 @@
    "1 cubed is 1.",
    "3 cubed is 27."
   ],
-  "answer": "False. 1³ = 1, but 3³ = 27."
+  "answer": "False. 1³ = 1, but 3³ = 27.",
+  "pic": {
+   "fp": "oqdsph",
+   "make": [
+    [
+     "Take 1 cube. 1³ is 1 × 1 × 1. It is 1 cube.",
+     {
+      "k": "box",
+      "l": 1,
+      "w": 1,
+      "h": 1,
+      "cubes": true
+     }
+    ],
+    [
+     "Make 3 rows of 3 cubes. It is flat: only 1 layer. It has 9 cubes.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 1,
+      "cubes": true
+     }
+    ],
+    [
+     "3³ needs 3 layers. Put 2 more layers on top. Count all the cubes.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 3,
+      "cubes": true
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read what Khadija says. There are 2 parts to check.",
+     {
+      "k": "cards",
+      "items": [
+       "1³ is 1",
+       "3³ is 9"
+      ]
+     }
+    ],
+    [
+     "Check 1³. 1 × 1 × 1 is one small cube.",
+     [
+      {
+       "k": "box",
+       "l": 1,
+       "w": 1,
+       "h": 1,
+       "cubes": true,
+       "labs": [
+        "1",
+        "1",
+        "1"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 × 1 × 1 = 1"
+       ]
+      }
+     ]
+    ],
+    [
+     "Check 3³. 3 × 3 is only 1 layer: 9 cubes.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 3,
+      "h": 3,
+      "cubes": true,
+      "fill": 1,
+      "labs": [
+       "3",
+       "3",
+       "3"
+      ]
+     }
+    ],
+    [
+     "3 × 3 × 3 is 3 layers. Each layer has 9 cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3³ = ?",
+        "n": [
+         3,
+         9,
+         "9",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many cubes are in 3³. Is it 9? Circle True or False.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 7³ in 2 steps.",
@@ -289,23 +662,251 @@
    "There are 5 layers.",
    "125 small cubes."
   ],
-  "answer": "There are 125 small cubes in the box."
+  "answer": "There are 125 small cubes in the box.",
+  "pic": {
+   "fp": "codgbi",
+   "make": [
+    [
+     "Make 1 layer: 5 rows of 5 small cubes.",
+     {
+      "k": "box",
+      "l": 5,
+      "w": 5,
+      "h": 1,
+      "cubes": true
+     }
+    ],
+    [
+     "Put 1 more layer on top. Count in 25s: 25, 50.",
+     {
+      "k": "box",
+      "l": 5,
+      "w": 5,
+      "h": 2,
+      "cubes": true
+     }
+    ],
+    [
+     "Keep going until there are 5 layers. Count one 25 for each layer.",
+     {
+      "k": "box",
+      "l": 5,
+      "w": 5,
+      "h": 5,
+      "cubes": true
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 5 rows of 5 and 5 layers.",
+     {
+      "k": "story",
+      "nums": [
+       "5 rows of 5",
+       "5 layers"
+      ],
+      "q": "How many small cubes are in the box?"
+     }
+    ],
+    [
+     "Draw 1 layer from the top. 5 rows of 5: 5 × 5 = 25.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 5,
+      "as": "sq",
+      "side": "5",
+      "top": "5"
+     }
+    ],
+    [
+     "Draw the box. Every layer has 25 small cubes. There are 5 layers.",
+     {
+      "k": "box",
+      "l": 5,
+      "w": 5,
+      "h": 5,
+      "cubes": true,
+      "labs": [
+       "5",
+       "5",
+       "5 layers"
+      ]
+     }
+    ],
+    [
+     "Draw a bar with 1 part for each layer.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "n": [
+         5,
+         25,
+         "25",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many small cubes are in all 5 layers.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the number that cubed makes 1,000.",
   "steps": [
    "Guess a number, then check it.",
-   "Try 10: 10 × 10 = 100.",
-   "Then 100 × 10 = 1,000. It works.",
-   "So 10³ = 1,000."
+   "Try 5: 5 × 5 × 5 = 125. It is too small.",
+   "Try 8: 8 × 8 × 8 = 512. It is still too small.",
+   "So try 10: 10 × 10 × 10 = 1,000. The missing number is 10."
   ],
-  "why": "10 × 10 × 10 = 1,000.",
+  "why": "Cubed means the number is used 3 times: 10 × 10 × 10 = 1,000.",
   "say": [
    "I guess a number, then check.",
    "10 × 10 = 100.",
-   "10 cubed is 1,000."
+   "100 × 10 = 1,000."
   ],
-  "answer": "The missing number is 10."
+  "answer": "The missing number is 10.",
+  "pic": {
+   "fp": "1kahf2r",
+   "make": [
+    [
+     "Take a big 1,000 cube. All its edges are the same length.",
+     {
+      "k": "box",
+      "l": 10,
+      "w": 10,
+      "h": 10,
+      "cubes": true,
+      "labs": [
+       "?",
+       "?",
+       "?"
+      ]
+     }
+    ],
+    [
+     "Take off 1 flat layer. Count the small cubes along one edge.",
+     {
+      "k": "box",
+      "l": 10,
+      "w": 10,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "?",
+       "?",
+       ""
+      ]
+     }
+    ],
+    [
+     "Put flat layers on top until the big cube is made again. Count the layers.",
+     {
+      "k": "box",
+      "l": 10,
+      "w": 10,
+      "h": 10,
+      "cubes": true,
+      "labs": [
+       "?",
+       "?",
+       "?"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Something³ means the same number 3 times: length, width and height.",
+     [
+      {
+       "k": "box",
+       "l": 10,
+       "w": 10,
+       "h": 10,
+       "labs": [
+        "?",
+        "?",
+        "?"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "? × ? × ? = 1,000"
+       ]
+      }
+     ]
+    ],
+    [
+     "Guess and check. Try 5: 5 × 5 × 5 = 125. It is too small.",
+     {
+      "k": "tab",
+      "head": [
+       "Edge",
+       "Edge × edge × edge",
+       "Small cubes"
+      ],
+      "rows": [
+       [
+        "5",
+        "5 × 5 × 5",
+        "125"
+       ],
+       [
+        "?",
+        "? × ? × ?",
+        "1,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try 8: 8 × 8 × 8 = 512. It is still too small.",
+     {
+      "k": "tab",
+      "head": [
+       "Edge",
+       "Edge × edge × edge",
+       "Small cubes"
+      ],
+      "rows": [
+       [
+        "5",
+        "5 × 5 × 5",
+        "125"
+       ],
+       [
+        "8",
+        "8 × 8 × 8",
+        "512"
+       ],
+       [
+        "?",
+        "? × ? × ?",
+        "1,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So try greater numbers. Write the one that makes 1,000.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

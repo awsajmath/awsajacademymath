@@ -765,10 +765,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "63; 63",
+       "answer": "63; 100",
        "accept": [
-        "63; 63",
-        "63, 63"
+        "63; 100",
+        "63, 100"
        ],
        "paper_answer": "63",
        "answer_full": "63. 63 rounds to 100.",

@@ -231,5 +231,91 @@
    "The change is QR 7."
   ],
   "answer": "QR 7"
+ },
+ "pre-2": {
+  "goal": "We decide: what comes first in ascending order?",
+  "steps": [
+   "Ascending means going up, like stairs.",
+   "When you climb up, you start low.",
+   "1, 5, 9 is ascending order. Look at the first number: 1.",
+   "So ascending order starts with the smallest."
+  ],
+  "why": "The numbers get bigger and bigger in ascending order.",
+  "say": [
+   "Ascending goes up.",
+   "Start with the smallest."
+  ],
+  "answer": "Ascending order starts with the smallest.",
+  "pic": {
+   "fp": "ugnfyb",
+   "see": [
+    [
+     "Ascending means going up, like climbing stairs. Draw stairs that go up: 1, 5, 9.",
+     {
+      "k": "chart",
+      "as": "bar",
+      "cats": [
+       "1",
+       "5",
+       "9"
+      ],
+      "vals": [
+       1,
+       5,
+       9
+      ],
+      "max": 10,
+      "step": 1,
+      "xl": "number card"
+     }
+    ],
+    [
+     "Where do you start to climb? Look at the first stair.",
+     {
+      "k": "chart",
+      "as": "bar",
+      "cats": [
+       "1",
+       "5",
+       "9"
+      ],
+      "vals": [
+       1,
+       5,
+       9
+      ],
+      "max": 10,
+      "step": 1,
+      "xl": "number card",
+      "hl": [
+       0
+      ]
+     }
+    ],
+    [
+     "So look at the first number. Circle the word: smallest or greatest.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "1",
+        "5",
+        "9"
+       ],
+       "now": [
+        0
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "smallest",
+        "greatest"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

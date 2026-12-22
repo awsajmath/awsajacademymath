@@ -1339,10 +1339,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6,000",
+       "answer": "6,000; 6",
        "accept": [
-        "6,000",
-        "6000"
+        "6,000; 6",
+        "6,000, 6"
        ],
        "paper_answer": "6,000",
        "answer_full": "6,000 · six thousand",
@@ -5981,20 +5981,20 @@
        "ccss": [
         "4.NF.C.6"
        ],
-       "prompt": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box.",
-       "form_prompt": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box. Each interval is ___ .",
+       "prompt": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box.",
+       "form_prompt": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box. Each interval is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "0.3",
+       "answer": "0.2",
        "accept": [
-        "0.3"
+        "0.2"
        ],
-       "paper_answer": "0.3; 2.4",
-       "answer_full": "0.3; 2.4",
+       "paper_answer": "0.2; 2.4",
+       "answer_full": "0.2; 2.4",
        "points": 1,
-       "help": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
-       "read_aloud": "The line goes from 2 to 3 in 3 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
+       "help": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
+       "read_aloud": "The line goes from 2 to 3 in 5 equal intervals. Find what each interval is worth. Then complete the box. What is each interval?",
        "model_boxes": true,
        "answer_line": "Each interval is ___ .",
        "scoring": "auto",
@@ -6018,7 +6018,6 @@
        "numbers_changed": {
         "4": "2",
         "5": "3",
-        "0.2": "0.3",
         "4.4": "2.4"
        },
        "next": {
@@ -10848,9 +10847,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "subtract 4",
        "accept": [
-        "14"
+        "subtract 4",
+        "− 4",
+        "-4",
+        "- 4",
+        "take away 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",

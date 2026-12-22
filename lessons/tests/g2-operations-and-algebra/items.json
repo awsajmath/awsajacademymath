@@ -159,10 +159,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53, −, 18, 35"
        ],
        "paper_answer": "35",
        "answer_full": "Bar: 53 on top, 18 and ? below. 53 − 18 = ? · ? = 35",
@@ -329,10 +329,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43, −, 18, 25"
        ],
        "paper_answer": "25",
        "answer_full": "Bar: 43 on top, 18 and ? below. 43 − 18 = ? · ? = 25",
@@ -574,10 +574,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53, −, 18, 35"
        ],
        "paper_answer": "35",
        "answer_full": "Bar: 53 on top, 18 and ? below. 53 − 18 = ? · ? = 35",
@@ -744,10 +744,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43, −, 18, 25"
        ],
        "paper_answer": "25",
        "answer_full": "Bar: 43 on top, 18 and ? below. 43 − 18 = ? · ? = 25",
@@ -989,10 +989,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53, −, 18, 35"
        ],
        "paper_answer": "35",
        "answer_full": "Bar: 53 on top, 18 and ? below. 53 − 18 = ? · ? = 35",
@@ -1159,10 +1159,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43, −, 18, 25"
        ],
        "paper_answer": "25",
        "answer_full": "Bar: 43 on top, 18 and ? below. 43 − 18 = ? · ? = 25",

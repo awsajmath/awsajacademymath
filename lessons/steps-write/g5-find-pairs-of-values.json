@@ -123,5 +123,906 @@
    "a = 7."
   ],
   "answer": "a = 7."
+ },
+ "pre-2": {
+  "goal": "We decide: which one is a factor pair of 12?",
+  "steps": [
+   "3 × 4 = 12. Yes.",
+   "5 × 2 = 10. No, not 12.",
+   "6 + 6 = 12, but it adds. Factors multiply. No.",
+   "So the factor pair of 12 is 3 × 4."
+  ],
+  "why": "The 2 numbers in a factor pair multiply to make the number.",
+  "say": [
+   "A factor pair multiplies.",
+   "3 × 4 makes 12."
+  ],
+  "answer": "3 × 4 is a factor pair of 12.",
+  "pic": {
+   "fp": "166pzq9",
+   "see": [
+    [
+     "A factor pair of 12 multiplies to make 12. Look at 3 × 4. Count the dots in 3 rows of 4.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 4,
+      "side": "3",
+      "top": "4"
+     }
+    ],
+    [
+     "Look at 5 × 2. Count the dots in 5 rows of 2. Then look at 6 + 6: it adds, it does not multiply.",
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 2,
+       "side": "5",
+       "top": "2"
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6"
+          ],
+          [
+           6,
+           "6"
+          ]
+         ],
+         "top": "6 + 6"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the pair that multiplies to make 12.",
+     {
+      "k": "cards",
+      "items": [
+       "3 × 4",
+       "5 × 2",
+       "6 + 6"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the other angle in the right angle.",
+  "steps": [
+   "A right angle is 90°.",
+   "The 2 angles fill the right angle: 35° + ? = 90°.",
+   "Take 35 away from 90.",
+   "So 90 − 35 = 55. The other angle is 55°."
+  ],
+  "why": "The 2 parts add up to the whole right angle.",
+  "say": [
+   "A right angle is 90°.",
+   "Take 35 away from 90."
+  ],
+  "answer": "The other angle is 55°.",
+  "pic": {
+   "fp": "hs7p66",
+   "see": [
+    [
+     "A right angle is 90°. It looks like the corner of a paper.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°",
+        "w"
+       ]
+      ]
+     }
+    ],
+    [
+     "Split it into 2 angles. One is 35°. The other is not known yet.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        35,
+        "35°"
+       ],
+       [
+        55,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "So take 35 away from 90. Write how many degrees are left.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         35,
+         "35°"
+        ],
+        [
+         55,
+         "?"
+        ]
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           35,
+           "35°",
+           "o"
+          ],
+          [
+           55,
+           "?",
+           "g"
+          ]
+         ],
+         "top": "90°"
+        }
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which pair makes 2a + b = 10?",
+  "steps": [
+   "a) 2 × 2 + 5 = 9. No.",
+   "b) 2 × 3 + 4 = 10. Yes.",
+   "c) 2 × 4 + 3 = 11. No.",
+   "d) 2 × 1 + 7 = 9. No.",
+   "So circle b) a = 3, b = 4."
+  ],
+  "why": "2a means 2 × a. A pair is right when both sides are equal.",
+  "say": [
+   "2a means 2 × a.",
+   "Put in a, then b.",
+   "Is the total 10?"
+  ],
+  "answer": "b) a = 3, b = 4 makes 2a + b = 10.",
+  "pic": {
+   "fp": "1q6n3kv",
+   "make": [
+    [
+     "2a means 2 groups of a. Test a): make 2 groups of 2 and 1 group of 5. Count them all.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": [
+       2,
+       2,
+       5
+      ],
+      "names": [
+       "a",
+       "a",
+       "b"
+      ]
+     }
+    ],
+    [
+     "Test b): make 2 groups of 3 and 1 group of 4. Count them all.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": [
+       3,
+       3,
+       4
+      ],
+      "names": [
+       "a",
+       "a",
+       "b"
+      ]
+     }
+    ],
+    [
+     "Test c): make 2 groups of 4 and 1 group of 3. Count them all.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": [
+       4,
+       4,
+       3
+      ],
+      "names": [
+       "a",
+       "a",
+       "b"
+      ]
+     }
+    ],
+    [
+     "Test d): make 2 groups of 1 and 1 group of 7. Which test has 10 counters?",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": [
+       1,
+       1,
+       7
+      ],
+      "names": [
+       "a",
+       "a",
+       "b"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "2a + b = 10 means: 2 parts of a and 1 part of b are 10 long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "a",
+          "o"
+         ],
+         [
+          3,
+          "a",
+          "o"
+         ],
+         [
+          4,
+          "b",
+          "g"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "Test a) a = 2, b = 5 and b) a = 3, b = 4. Draw a, a, b under a bar of 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "n"
+         ]
+        ],
+        "lab": "total"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          5,
+          "5",
+          "g"
+         ]
+        ],
+        "lab": "a)"
+       },
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ],
+        "lab": "b)"
+       }
+      ]
+     }
+    ],
+    [
+     "Test c) a = 4, b = 3 and d) a = 1, b = 7 the same way.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          10,
+          "10",
+          "n"
+         ]
+        ],
+        "lab": "total"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          5,
+          "5",
+          "g"
+         ]
+        ],
+        "lab": "a)"
+       },
+       {
+        "parts": [
+         [
+          3,
+          "3",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ],
+        "lab": "b)"
+       },
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "g"
+         ]
+        ],
+        "lab": "c)"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "1",
+          "o"
+         ],
+         [
+          1,
+          "1",
+          "o"
+         ],
+         [
+          7,
+          "7",
+          "g"
+         ]
+        ],
+        "lab": "d)"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the pair whose bar is just as long as the bar of 10.",
+     {
+      "k": "cards",
+      "items": [
+       "a) a = 2, b = 5",
+       "b) a = 3, b = 4",
+       "c) a = 4, b = 3",
+       "d) a = 1, b = 7"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: y when x + y = 10.",
+  "steps": [
+   "x and y make 10. Take x away from 10 to find y.",
+   "First line: x = 3. Take 3 away from 10.",
+   "Second line: x = 7. Take 7 away from 10.",
+   "So 10 − 3 = 7 and 10 − 7 = 3. First y = 7, then y = 3."
+  ],
+  "why": "x and y are 2 parts of 10. Take one part away to find the other.",
+  "say": [
+   "The whole is 10.",
+   "Take x away to find y."
+  ],
+  "answer": "x = 3, y = 7. x = 7, y = 3.",
+  "pic": {
+   "fp": "o6duin",
+   "make": [
+    [
+     "Take 10 counters. Put them in a line. This is x + y.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 10
+     }
+    ],
+    [
+     "x = 3: slide 3 counters to the left. Count the rest. That is y.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 10,
+      "cuts": [
+       3
+      ]
+     }
+    ],
+    [
+     "Put them back. x = 7: slide 7 counters to the left. Count the rest.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 10,
+      "cuts": [
+       7
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "x + y = 10. The whole is 10. x and y are the 2 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          5,
+          "x",
+          "o"
+         ],
+         [
+          5,
+          "y",
+          "g"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "Put 3 in for x. The other part is y. Count on from 3 to 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3,
+          "x = 3",
+          "o"
+         ],
+         [
+          7,
+          "y = ?",
+          "g"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "Now put 7 in for x. The part for x is longer. What happens to y?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "x = 7",
+          "o"
+         ],
+         [
+          3,
+          "y = ?",
+          "g"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     }
+    ],
+    [
+     "So write y for each line: 10 take away x.",
+     {
+      "k": "tab",
+      "head": [
+       "x",
+       "y",
+       "x + y"
+      ],
+      "rows": [
+       [
+        "3",
+        "?",
+        "10"
+       ],
+       [
+        "7",
+        "?",
+        "10"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We decide: which pairs make p − q = 5?",
+  "steps": [
+   "a) 9 − 4 = 5. Yes.",
+   "b) 5 − 0 = 5. Yes.",
+   "c) 4 − 9 is less than 0. No.",
+   "d) 12 − 7 = 5. Yes.",
+   "So circle a), b) and d)."
+  ],
+  "why": "p comes first. Take q away from p, not p from q.",
+  "say": [
+   "Start with p.",
+   "Take q away.",
+   "Is it 5?"
+  ],
+  "answer": "a), b) and d) make p − q = 5.",
+  "pic": {
+   "fp": "11em514",
+   "make": [
+    [
+     "a) Take 9 counters. Take 4 away. Count what is left.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 9,
+      "xo": 4
+     }
+    ],
+    [
+     "b) Take 5 counters. Take 0 away. Count what is left.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 5
+     }
+    ],
+    [
+     "c) Take 4 counters. Can you take 9 away and have 5 left?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 4
+     }
+    ],
+    [
+     "d) Take 12 counters. Take 7 away. Count what is left.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 12,
+      "xo": 7
+     }
+    ]
+   ],
+   "see": [
+    [
+     "p − q is how far it is from q up to p. a) Start at q = 4. Jump to p = 9. Count the steps.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        4,
+        "q"
+       ],
+       [
+        9,
+        "p"
+       ]
+      ],
+      "jumps": [
+       [
+        4,
+        9,
+        "? steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "b) Start at q = 0. Jump to p = 5. Count the steps.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        0,
+        "q"
+       ],
+       [
+        5,
+        "p"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "? steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "c) Start at q = 9. p = 4 is behind it. We must go back, not up.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        9,
+        "q"
+       ],
+       [
+        4,
+        "p"
+       ]
+      ],
+      "jumps": [
+       [
+        9,
+        4,
+        "back"
+       ]
+      ]
+     }
+    ],
+    [
+     "d) Start at q = 7. Jump to p = 12. Count the steps.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        7,
+        "q"
+       ],
+       [
+        12,
+        "p"
+       ]
+      ],
+      "jumps": [
+       [
+        7,
+        12,
+        "? steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every pair where the jump up from q to p is 5 steps.",
+     {
+      "k": "cards",
+      "items": [
+       "a) p = 9, q = 4",
+       "b) p = 5, q = 0",
+       "c) p = 4, q = 9",
+       "d) p = 12, q = 7"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is each line true or false?",
+  "steps": [
+   "a + b: 4 + 5 = 9. True.",
+   "ab means a × b: 3 × 3 = 9, not 6. False.",
+   "a ÷ b: 6 ÷ 2 = 3. True.",
+   "So circle True, False, True."
+  ],
+  "why": "ab means a times b. It does not mean a add b.",
+  "say": [
+   "Put the numbers in.",
+   "ab means a × b."
+  ],
+  "answer": "True, False (3 × 3 = 9), True.",
+  "pic": {
+   "fp": "rxza82",
+   "make": [
+    [
+     "a + b with a = 4, b = 5: put 4 counters and 5 counters together. Count them all.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 9,
+      "cuts": [
+       4
+      ]
+     }
+    ],
+    [
+     "ab with a = 3, b = 3: make 3 rows of 3. Count them all. Is it 6?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 3
+     }
+    ],
+    [
+     "a ÷ b with a = 6, b = 2: share 6 counters into 2 groups. Count 1 group.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 3
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a = 4, b = 5. Start at 4 and jump 5 on. The card says 9. Where do you land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "pts": [
+       [
+        4,
+        "a"
+       ]
+      ],
+      "jumps": [
+       [
+        4,
+        9,
+        "+ 5"
+       ]
+      ]
+     }
+    ],
+    [
+     "a = 3, b = 3. ab means a × b: 3 rows of 3. The card says 6. Count the squares.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 3,
+      "as": "sq",
+      "side": "3",
+      "top": "3"
+     }
+    ],
+    [
+     "a = 6, b = 2. a ÷ b: cut 6 into 2 equal parts. The card says 3. Look at 1 part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "6",
+        "n": [
+         6,
+         1,
+         "1",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "1 part"
+         ],
+         [
+          3,
+          5,
+          "1 part"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True when the card and your picture show the same number.",
+     {
+      "k": "tab",
+      "head": [
+       "Line",
+       "The card says"
+      ],
+      "rows": [
+       [
+        "a = 4, b = 5",
+        "a + b = 9"
+       ],
+       [
+        "a = 3, b = 3",
+        "ab = 6"
+       ],
+       [
+        "a = 6, b = 2",
+        "a ÷ b = 3"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

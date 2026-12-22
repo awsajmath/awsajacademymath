@@ -288,7 +288,155 @@
    "3 pints = 6 cups.",
    "Circle >."
   ],
-  "answer": "3 pints > 5 cups. Circle >."
+  "answer": "3 pints > 5 cups. Circle >.",
+  "pic": {
+   "fp": "148lhc3",
+   "make": [
+    [
+     "Fill 3 pint jars. 1 pint is 2 cups.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 2,
+        "step": 1,
+        "lev": 2,
+        "t": "1 pint"
+       },
+       {
+        "max": 2,
+        "step": 1,
+        "lev": 2,
+        "t": "1 pint"
+       },
+       {
+        "max": 2,
+        "step": 1,
+        "lev": 2,
+        "t": "1 pint"
+       }
+      ]
+     }
+    ],
+    [
+     "Pour each pint into 2 cups. Put the cups in a row.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 2,
+      "names": "1 pint",
+      "c": "o"
+     }
+    ],
+    [
+     "Put 5 more cups in a row under them. Match them 1 to 1. Which row is longer?",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 6,
+      "on": 11,
+      "top": "3 pints on top, 5 cups under",
+      "c1": "o"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Use the same unit. 1 pint is 2 cups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 pints",
+        "n": [
+         3,
+         2,
+         "1 pint",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each pint into 2 cups: 3 × 2 = 6 cups.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 pints",
+        "n": [
+         6,
+         1,
+         "1 cup",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 5 cups under it. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "3 pints",
+        "n": [
+         6,
+         1,
+         "1 cup",
+         "o"
+        ]
+       },
+       {
+        "lab": "5 cups",
+        "n": [
+         5,
+         1,
+         "1 cup",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So compare 6 cups and 5 cups. Circle the sign.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "3 pints",
+         "n": [
+          6,
+          1,
+          "1 cup",
+          "o"
+         ]
+        },
+        {
+         "lab": "5 cups",
+         "n": [
+          5,
+          1,
+          "1 cup",
+          "g"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 pints ? 5 cups"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: 2 gallons in pints.",
@@ -303,7 +451,185 @@
    "Quarts to pints: × 2.",
    "It is 16 pints."
   ],
-  "answer": "2 gallons = 8 quarts = 16 pints."
+  "answer": "2 gallons = 8 quarts = 16 pints.",
+  "pic": {
+   "fp": "1iepan5",
+   "make": [
+    [
+     "Take 2 gallon jugs of juice. 1 gallon is 4 quarts.",
+     {
+      "k": "jug",
+      "jugs": [
+       {
+        "max": 4,
+        "step": 1,
+        "lev": 4,
+        "t": "1 gallon = 4 quarts"
+       },
+       {
+        "max": 4,
+        "step": 1,
+        "lev": 4,
+        "t": "1 gallon = 4 quarts"
+       }
+      ]
+     }
+    ],
+    [
+     "Pour each gallon into 4 quart jars. That is 8 quarts.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "1 quart"
+     }
+    ],
+    [
+     "Pour each quart into 2 pint jars. Count the pints in 2s.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 2,
+      "names": "1 quart",
+      "c": "g"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2 gallons and pints.",
+     {
+      "k": "story",
+      "nums": [
+       "2 gallons",
+       "pints"
+      ],
+      "q": "How many pints is that?"
+     }
+    ],
+    [
+     "Draw 2 gallons.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "gallons",
+        "n": [
+         2,
+         8,
+         "1 gallon",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each gallon into 4 quarts: 2 × 4 = 8 quarts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "gallons",
+        "n": [
+         2,
+         8,
+         "1 gallon",
+         "o"
+        ]
+       },
+       {
+        "lab": "quarts",
+        "n": [
+         8,
+         2,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each quart into 2 pints. Each quart has 2 pints under it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "gallons",
+        "n": [
+         2,
+         8,
+         "1 gallon",
+         "o"
+        ]
+       },
+       {
+        "lab": "quarts",
+        "n": [
+         8,
+         2,
+         "1",
+         "g"
+        ]
+       },
+       {
+        "lab": "pints",
+        "n": [
+         16,
+         1,
+         "",
+         "p"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many pints are in 8 quarts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "gallons",
+        "n": [
+         2,
+         8,
+         "1 gallon",
+         "o"
+        ]
+       },
+       {
+        "lab": "quarts",
+        "n": [
+         8,
+         2,
+         "1",
+         "g"
+        ]
+       },
+       {
+        "lab": "pints",
+        "n": [
+         16,
+         1,
+         "",
+         "p"
+        ],
+        "under": [
+         [
+          0,
+          15,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: 2 pounds 4 ounces in ounces.",
@@ -318,7 +644,176 @@
    "2 pounds = 32 ounces.",
    "Join: 36 ounces."
   ],
-  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces."
+  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces.",
+  "pic": {
+   "fp": "75n979",
+   "make": [
+    [
+     "Put 1 pound of rice on a scale. It goes once around: 16 ounces.",
+     {
+      "k": "dial",
+      "max": 16,
+      "step": 1,
+      "lab": 4,
+      "val": 16,
+      "unit": "ounces"
+     }
+    ],
+    [
+     "Make the bag: 2 bags of 1 pound and 4 ounces more.",
+     {
+      "k": "cards",
+      "items": [
+       "1 pound",
+       "1 pound",
+       "4 oz"
+      ]
+     }
+    ],
+    [
+     "Write the ounces under each one. Add them.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        [
+         "1 pound",
+         "16 oz"
+        ],
+        [
+         "1 pound",
+         "16 oz"
+        ],
+        [
+         "4 oz",
+         "4 oz"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 + 16 + 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2 pounds and 4 ounces.",
+     {
+      "k": "story",
+      "nums": [
+       "2 pounds",
+       "4 ounces"
+      ],
+      "q": "How many ounces is that?"
+     }
+    ],
+    [
+     "Draw 2 pounds and 4 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16,
+          "1 pound",
+          "o"
+         ],
+         [
+          16,
+          "1 pound",
+          "o"
+         ],
+         [
+          4,
+          "4 oz",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 pound is 16 ounces. Write 16 in each pound: 2 × 16 = 32 ounces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "o"
+         ],
+         [
+          16,
+          "16",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "32"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 4 ounces. Write how many ounces in all.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          16,
+          "16",
+          "o"
+         ],
+         [
+          16,
+          "16",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "32"
+         ],
+         [
+          2,
+          2,
+          "4"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 48 ÷ 4 = ?",

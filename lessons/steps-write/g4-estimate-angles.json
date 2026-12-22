@@ -43,7 +43,87 @@
    "Exchange what is left over.",
    "Write each answer on top."
   ],
-  "answer": "90 ÷ 2 = 45."
+  "answer": "90 ÷ 2 = 45.",
+  "pic": {
+   "fp": "3763sw",
+   "see": [
+    [
+     "Draw a right angle. It is 90°.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        90,
+        "90°"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold it through the middle. Now there are 2 equal angles.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        45,
+        "?",
+        "o"
+       ],
+       [
+        45,
+        "?",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So halve 90. Half of 80 is 40. Half of 10 is 5. Write 1 half.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "90",
+        "parts": [
+         [
+          40,
+          "40",
+          "o"
+         ],
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          5,
+          "5",
+          "g"
+         ],
+         [
+          40,
+          "40",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "?"
+         ],
+         [
+          2,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We find: about how big the angle is.",
@@ -187,5 +267,83 @@
    "90 + 45 = 135."
   ],
   "answer": "90 + 45 = 135."
+ },
+ "warm-1": {
+  "goal": "We find: the fraction equal to 1/2.",
+  "steps": [
+   "The whole is 6 sixths.",
+   "Half of 6 parts: 6 ÷ 2 = 3 parts.",
+   "So 3/6 is equal to 1/2. Circle 3/6."
+  ],
+  "why": "Equal fractions cover the same length of the bar.",
+  "say": [
+   "6 sixths make 1 whole.",
+   "I find half of 6."
+  ],
+  "answer": "3/6 is equal to 1/2.",
+  "pic": {
+   "fp": "qxmqe8",
+   "see": [
+    [
+     "Draw a bar. Shade 1/2 of it.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw a bar of the same length under it. Cut it into 6 equal parts: sixths.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ],
+       [
+        0,
+        6,
+        "?/6"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the sixths that fit under 1/2. Circle that fraction.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         1,
+         2,
+         "1/2"
+        ],
+        [
+         0,
+         6,
+         "?/6"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "2/6",
+        "3/6",
+        "4/6"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

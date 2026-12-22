@@ -140,7 +140,7 @@
     if (Element.prototype.animate) changed.forEach(i => { const el = lab(i); if (el) { try { an.push(el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, delay: 120, easing: 'ease-out', fill: 'backwards' })); } catch (e) { /* */ } } });
     const hp = hopIt(ctx, root, gs);
     if (!hp && Element.prototype.animate) gs.forEach((x, k) => { try { an.push(x.el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: k * 120, fill: 'backwards' })); } catch (e) { /* */ } });
-    return { stop: () => { if (hp) hp.stop(); an.forEach(a => { try { a.finish(); } catch (e) { /* */ } }); } };
+    return { ms: Math.max((hp && hp.ms) || 0, 540, hp ? 0 : gs.length * 120 + 300), stop: () => { if (hp) hp.stop(); an.forEach(a => { try { a.finish(); } catch (e) { /* */ } }); } };
   }
   const frameSteps = list => list.map((x, i) => {
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;

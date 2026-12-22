@@ -64,5 +64,155 @@
    "23 × 4 = 92."
   ],
   "answer": "23 × 4 = 92."
+ },
+ "pre-0": {
+  "goal": "We find: 23 × 40.",
+  "steps": [
+   "Split 23 into 20 and 3.",
+   "20 × 40 = 800.",
+   "3 × 40 = 120.",
+   "So 23 × 40 = 800 + 120 = 920."
+  ],
+  "why": "40 groups of 23 is the same as 40 groups of 20 and 40 groups of 3.",
+  "say": [
+   "20 × 40 = 800.",
+   "3 × 40 = 120.",
+   "Together: 920."
+  ],
+  "answer": "23 × 40 = 920.",
+  "pic": {
+   "fp": "yjc40j",
+   "see": [
+    [
+     "Split 23 into 20 and 3. Draw an area model with 40 on the side.",
+     {
+      "k": "area",
+      "w": [
+       20,
+       3
+      ],
+      "h": [
+       40
+      ],
+      "cells": [
+       [
+        "20 × 40",
+        "3 × 40"
+       ]
+      ]
+     }
+    ],
+    [
+     "20 × 40 = 800. 3 × 40 = 120. Write them in the parts.",
+     {
+      "+": 1,
+      "cells": [
+       [
+        "800",
+        "120"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts.",
+     [
+      {
+       "k": "area",
+       "w": [
+        20,
+        3
+       ],
+       "h": [
+        40
+       ],
+       "cells": [
+        [
+         "800",
+         "120"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "800 + 120 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: which fact is not more than 288?",
+  "steps": [
+   "12 × 20 = 240. 240 is less than 288. It fits.",
+   "12 × 30 = 360. 360 is more than 288. It is too big.",
+   "So circle 12 × 20 = 240."
+  ],
+  "why": "A part must fit inside the number we divide.",
+  "say": [
+   "240 is less than 288.",
+   "360 is too big.",
+   "Circle 12 × 20."
+  ],
+  "answer": "12 × 20 = 240 is not more than 288.",
+  "pic": {
+   "fp": "13g011w",
+   "see": [
+    [
+     "Mark 288 on a number line. The part must stop in the green, at 288 or before.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 400,
+      "step": 20,
+      "lab": 100,
+      "shade": [
+       [
+        0,
+        288,
+        "g"
+       ]
+      ],
+      "pts": [
+       [
+        288,
+        "288",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "12 × 20 = 240 and 12 × 30 = 360. Mark both numbers.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        240,
+        "12 × 20",
+        "r"
+       ],
+       [
+        288,
+        "288",
+        "g"
+       ],
+       [
+        360,
+        "12 × 30",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fact that stays in the green.",
+     "="
+    ]
+   ]
+  }
  }
 }

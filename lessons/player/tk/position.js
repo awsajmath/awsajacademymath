@@ -19,20 +19,54 @@
   const ORDER = ['on', 'under', 'next', 'front', 'behind', 'above', 'far'];
   const OBJS = ['teddy', 'ball', 'cat', 'car', 'apple', 'cup', 'fish', 'flower', 'star'];
   const nm = o => o === 'teddy' ? 'teddy' : String(o);
+  /* the two things and the word that the problem itself is about ("Circle the cat under the table.", "The star is to the _ of the
+     circle."): the scene opens with those, never with a teddy and a table that are not in the question; null = not sure */
+  const PW = 'in front of|next to|on top of|on the top of|inside|behind|under|below|above|beside|on|in', WD = { 'on top of': 'on', 'on the top of': 'on', inside: 'in', beside: 'next to' };
+  const NO = /^(word|shape|shapes|animal|thing|things|fruit|picture|one|place|words|model|map|same|copy|seat|other|back|front|left|right|middle|top|bottom|dashed|slide|whole|path|end)$/;
+  function fromWords(P) {
+    const SM = window.AwsajSM; if (!SM || !P) return null;
+    const two = x => String(x || '').replace(/(parking) (lot)|(soccer) (field)|(palm) (trees?)/g, z => z.replace(' ', '_')), I = SM.info(P), Q = two(I.low.replace(/[←→★]/g, ' ').replace(/\s+/g, ' ')), how = (I.how || []).join(' ').toLowerCase().replace(/l-hand side: ?/g, ''), A = two(String(I.answer || '').toLowerCase().replace(/[“”]/g, '')), n1 = '(?:the |a |an |my |your )?(?:blue |red |purple |green |yellow )?([a-z_]+)';
+    if (/draw where|compare|sees|can see|see it|from each side|which seat|circle the seat|different|same|find where each|circle all/.test(Q)) return null;
+    const mk = (a, w, b, b2) => { if (!a || !b || a === b || NO.test(a) || NO.test(b)) return null; w = WD[w] || w; [a, b, b2] = [a, b, b2].map(x => x && x.replace('_', ' ')); return /left|right/.test(w) ? { it: [a, w + ' of', b], ask: w } : { it: b2 ? [a, 'between', b, b2] : [a, w, b], ask: w }; }; let m;
+    // left or right: the answer says which side
+    if ((m = Q.match(/(?:draw|put|show) an? (\w+) to the (left|right) of the (\w+)/))) return mk(m[1], m[2], m[3]);
+    if ((m = A.match(/the (\w+) is to the (left|right) of the (\w+)/))) return mk(m[1], m[2], m[3]);
+    if ((m = Q.match(/the (\w+) is to the (left|right) of the (\w+)/)) && /^true/.test(A)) return mk(m[1], m[2], m[3]);
+    if ((m = Q.match(/(?:is )?the (\w+) (?:is )?(?:to the )?(?:left (?:of )?or right of|left or right of|to the of) (?:the )?(\w+)/)) || (m = Q.match(/the (\w+) is to the of the (\w+)/))) { const s = A || how, l = /\bleft\b/.test(s), r = /\bright\b/.test(s); return l !== r ? mk(m[1], l ? 'left' : 'right', m[2]) : null; }
+    if ((m = Q.match(/circle the \w+ to the (left|right) of the (\w+)/))) { const t = (A.match(/the (\w+)/) || how.match(/circle (?:the )?(\w+)\.?\s*$/) || [])[1]; return mk(t, m[1], m[2]); }
+    // between two things
+    if ((m = Q.match(/circle the \w+ between the (\w+) and the (\w+)/)) && A) return mk((A.match(/(?:the )?(\w+)/) || [])[1], 'between', m[1], m[2]);
+    if ((m = Q.match(/the (\w+) is between the and the/)) && A) { const z = A.match(/(\w+) and (?:the )?(\w+)/); return z ? mk(m[1], 'between', z[1], z[2]) : null; }
+    // two words to choose from: the answer is one of them
+    if ((m = Q.match(/the (\w+) (?:is )?(on|under|above|below|behind|in) (?:or )?(on|under|above|below|behind|in) the (\w+)/))) { const s = A || how, h = [m[2], m[3]].filter(w => new RegExp('\\b' + w + '\\b').test(s)); return h.length === 1 ? mk(m[1], h[0], m[4]) : null; }
+    if ((m = Q.match(new RegExp(`(?:which|circle the) \\w+ (?:is )?(above|below|under|next to) the (\\w+)`))) && NO.test((Q.match(/(?:which|circle the) (\w+)/) || [])[1])) { const t = ((A || (Q.match(/\? (.*)$/) || [])[1] || '').match(/the (\w+)/) || [])[1]; return mk(t, m[1], m[2]); }
+    if ((m = Q.match(/(?:place for|draw) the (\w+)/)) && !/next to|above|below/.test(Q)) { const z = A.match(new RegExp(`(${PW}) the (\\w+)`)); return z ? mk(m[1], z[1], z[2]) : null; }
+    // no words in the question (a picture): the steps of the answer name the two things
+    if ((m = how.match(/find the (\w+)\. (?:look at )?the (\w+)(?: is (?:higher|lower|further \w+))?\. circle (above|below|under|left|right|on)\b(?! or)/))) return mk(m[2], m[3], m[1]);
+    if ((m = how.match(/find the (\w+)\. look at the (\w+)\. circle (above|below|under|left|right|on)\b(?! or)/))) return mk(m[2], m[3], m[1]);
+    if ((m = how.match(/look at the (\w+) and the (\w+)\. the \1 is (?:higher|lower)\. circle (above|below|under)/))) return mk(m[1], m[3], m[2]);
+    if ((m = how.match(/find the (\w+)\. go (up|down)\. draw an? (\w+)/))) return mk(m[3], m[2] === 'up' ? 'above' : 'below', m[1]);
+    // the words say it: circle, draw, show or find a thing in its place; else the answer's own sentence
+    if ((m = Q.match(new RegExp(`(?:circle|draw|show|color|put|find|point to|which) ${n1} (?:is |goes )?(${PW}) (?:the |a )?(\\w+)`)))) return mk(m[1], m[2], m[3]);
+    if ((m = A.match(new RegExp(`${n1} (?:is|are|goes) (?:only )?(${PW}) (?:the |a )(\\w+)`)))) return mk(m[1], m[2], m[3]);
+    return null;
+  }
   const def = {
     key: 'position', title: 'Position', icon: '🧸', place: 'tab', kit: 'Shapes', headH: 0, winId: 'p-position',
     winW: (ctx, AW) => Math.min(AW * 0.5, 680),
     // Tim, 13 Dec: one tool. Position opens Position scene (tk/placescene.js) with the same thing and place
-    redirect(c) {
+    redirect(c, P) {
       if (!(window.AwsajTK.defs || {}).placescene) return null;
+      const own = fromWords(P); if (own) return { k: 'placescene', scene: 'table', items: [own.it], ask: own.ask, hide: true };
+      const said = P && (P.text || P.note) ? 0 : 1;   // a problem about other things: the scene is there to use, with no answer of its own
       // the word: spot / at, else the first position word in the label ("Position word: in front of"); with no word at all the
       // thing starts next to the table with no answer asked (18 Dec audit: every set-up without a spot opened as "next to")
       let w = String(c.spot || c.at || '').toLowerCase().trim();
       if (!w && c.label) { const m = String(c.label).toLowerCase().replace(/^[^:]*:/, '').match(/\b(in front of|next to|behind|under|below|above|on|in)\b/); if (m) w = m[0]; }
       if (w === 'below') w = 'under';
-      if (w === 'in') return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), 'in', 'box']], ask: 'in', hide: c.hide !== false };
+      if (w === 'in') return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), 'in', 'box']], ask: said ? 'in' : '', hide: c.hide !== false };
       const k = SPOTS[w] ? w : ORDER.find(x => SPOTS[x].w === w) || null, word = k ? SPOTS[k].w : 'next to';
-      return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), word, 'table']], ask: k ? word : '', hide: c.hide !== false };
+      return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), word, 'table']], ask: k && said ? word : '', hide: c.hide !== false };
     },
     init(cfg) {
       const I = (window.AwsajTools2 || {}).ICON || {}, obj = I[String(cfg.obj || 'teddy').toLowerCase()] ? String(cfg.obj || 'teddy').toLowerCase() : 'teddy';

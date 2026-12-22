@@ -196,7 +196,124 @@
    "Change to hundredths.",
    "Then compare."
   ],
-  "answer": "50% > 5/100, 25% < 50/100 and 40/100 = 40%."
+  "answer": "50% > 5/100, 25% < 50/100 and 40/100 = 40%.",
+  "pic": {
+   "fp": "auj5n",
+   "make": [
+    [
+     "Shade 50% on one hundred square. Shade 5/100 on another. Which has more?",
+     {
+      "k": "sq100",
+      "n": [
+       50,
+       5
+      ],
+      "names": [
+       "50%",
+       "5 hundredths"
+      ]
+     }
+    ],
+    [
+     "Shade 25% and 50/100. Which has more?",
+     {
+      "k": "sq100",
+      "n": [
+       25,
+       50
+      ],
+      "names": [
+       "25%",
+       "50 hundredths"
+      ]
+     }
+    ],
+    [
+     "Shade 40/100 and 40%. Which has more?",
+     {
+      "k": "sq100",
+      "n": [
+       40,
+       40
+      ],
+      "names": [
+       "40 hundredths",
+       "40%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Percent means out of 100. 50% is 50/100. Compare it with 5/100.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        50,
+        100,
+        "50%"
+       ],
+       [
+        5,
+        100,
+        "5/100",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "25% is 25/100. Compare it with 50/100.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        25,
+        100,
+        "25%"
+       ],
+       [
+        50,
+        100,
+        "50/100",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "40/100 is 40 out of 100. 40% is out of 100 too. Compare them.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        40,
+        100,
+        "40/100"
+       ],
+       [
+        40,
+        100,
+        "40%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write <, > or = in each box.",
+     {
+      "k": "eq",
+      "rows": [
+       "50% ? 5/100",
+       "25% ? 50/100",
+       "40/100 ? 40%"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We decide: who spends more, Jassim or Dana?",
@@ -212,7 +329,173 @@
    "30% is more.",
    "Dana spends more."
   ],
-  "answer": "Dana spends more: 1/5 = 20%, and 30% > 20%."
+  "answer": "Dana spends more: 1/5 = 20%, and 30% > 20%.",
+  "pic": {
+   "fp": "1km1j6e",
+   "make": [
+    [
+     "Take 2 hundred squares, one for each person. They have the same amount of money.",
+     {
+      "k": "sq100",
+      "n": [
+       0,
+       0
+      ],
+      "names": [
+       "Jassim",
+       "Dana"
+      ]
+     }
+    ],
+    [
+     "Fold the first square into 5 equal parts of 20 squares. Shade 1 part: Jassim spends 1/5.",
+     {
+      "k": "sq100",
+      "n": [
+       20,
+       0
+      ],
+      "names": [
+       "Jassim",
+       "Dana"
+      ]
+     }
+    ],
+    [
+     "Shade 30 squares on the second one: Dana spends 30%. Compare the shaded squares.",
+     {
+      "k": "sq100",
+      "n": [
+       20,
+       30
+      ],
+      "names": [
+       "Jassim",
+       "Dana"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1/5 and 30%.",
+     {
+      "k": "story",
+      "nums": [
+       "1/5",
+       "30%"
+      ],
+      "q": "Who spends more?"
+     }
+    ],
+    [
+     "Draw a bar for Jassim's money: 100%. Cut it into 5 equal parts. Color 1 part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Jassim",
+        "n": [
+         5,
+         20,
+         "",
+         "o"
+        ],
+        "shade": 1,
+        "top": "100%"
+       }
+      ]
+     }
+    ],
+    [
+     "Each part is 100 ÷ 5 = 20. 1/5 is 20%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Jassim",
+        "n": [
+         5,
+         20,
+         "20%",
+         "o"
+        ],
+        "shade": 1,
+        "top": "100%"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a bar of the same length for Dana. Color 30%.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Jassim",
+        "n": [
+         5,
+         20,
+         "20%",
+         "o"
+        ],
+        "shade": 1,
+        "top": "100%"
+       },
+       {
+        "lab": "Dana",
+        "parts": [
+         [
+          30,
+          "30%",
+          "g"
+         ],
+         [
+          70,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So look for the longer colored part. Write the name.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Jassim",
+        "n": [
+         5,
+         20,
+         "20%",
+         "o"
+        ],
+        "shade": 1,
+        "top": "100%"
+       },
+       {
+        "lab": "Dana",
+        "parts": [
+         [
+          30,
+          "30%",
+          "g"
+         ],
+         [
+          70,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 24% as a fraction.",
@@ -323,7 +606,133 @@
    "Make the denominator 100 first.",
    "3/10 is 30%."
   ],
-  "answer": "No. It works only when the denominator is 100: 3/10 is 30%, not 3%."
+  "answer": "No. It works only when the denominator is 100: 3/10 is 30%, not 3%.",
+  "pic": {
+   "fp": "1ycp42v",
+   "make": [
+    [
+     "Try 37/100. Shade 37 squares out of 100. Hamad's rule says 37%. Is it right?",
+     {
+      "k": "sq100",
+      "n": [
+       37
+      ],
+      "names": [
+       "37 hundredths"
+      ]
+     }
+    ],
+    [
+     "Try 3/10. Shade 3 tenths: 3 full columns.",
+     {
+      "k": "sq100",
+      "n": [
+       30
+      ],
+      "names": [
+       "3 tenths"
+      ]
+     }
+    ],
+    [
+     "Hamad's rule says 3/10 is 3%. Shade 3% beside it. Do they match?",
+     {
+      "k": "sq100",
+      "n": [
+       30,
+       3
+      ],
+      "names": [
+       "3 tenths",
+       "3%"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "37/100 is 37 out of 100. Percent means out of 100. The rule works here.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        37,
+        100,
+        "37/100"
+       ],
+       [
+        37,
+        100,
+        "37%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now draw 3/10 and 3% on bars of the same length. They are not the same.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        10,
+        "3/10"
+       ],
+       [
+        3,
+        100,
+        "3%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut each tenth into 10. Now the bar has 100 parts: 3/10 = 30/100.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        10,
+        "3/10"
+       ],
+       [
+        30,
+        100,
+        "30/100"
+       ],
+       [
+        3,
+        100,
+        "3%",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So does the rule work for every fraction? Circle Yes or No. Explain with 3/10.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        3,
+        10,
+        "3/10"
+       ],
+       [
+        3,
+        100,
+        "3%",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

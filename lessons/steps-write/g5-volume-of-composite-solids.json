@@ -360,5 +360,74 @@
    "24 + 20 = 44 cm³."
   ],
   "answer": "A = 24 cm³, B = 20 cm³. Total = 44 cm³."
+ },
+ "warm-2": {
+  "goal": "We decide: how 0.9 and 0.85 compare.",
+  "steps": [
+   "0.9 has 9 tenths.",
+   "0.85 has 8 tenths.",
+   "So 9 tenths is more than 8 tenths. 0.9 > 0.85."
+  ],
+  "why": "Compare the biggest place first. More digits does not mean a greater number.",
+  "say": [
+   "Compare the tenths first.",
+   "9 tenths is more than 8 tenths."
+  ],
+  "answer": "0.9 > 0.85.",
+  "pic": {
+   "fp": "1qof42s",
+   "see": [
+    [
+     "Write both numbers in the chart. 0.9 is the same as 0.90.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.90",
+       "0.85"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Shade both on hundred squares. Look at the full columns: 9 tenths and 8 tenths.",
+     {
+      "k": "sq100",
+      "n": [
+       90,
+       85
+      ],
+      "names": [
+       "0.9",
+       "0.85"
+      ]
+     }
+    ],
+    [
+     "So see which one covers more. Write <, > or =.",
+     [
+      {
+       "k": "sq100",
+       "n": [
+        90,
+        85
+       ],
+       "names": [
+        "0.9",
+        "0.85"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.9 ? 0.85"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

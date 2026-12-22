@@ -314,6 +314,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
 .ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
 .ps-layer .ps-q .ps-abox>.jd{width:.62em}
+.ps-layer .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:.62em;padding:0 .1em}
+.ps-layer .ps-q .ps-abox>.jd.ps-wide>.kd{width:auto;height:auto;min-height:var(--js)}
 .ps-layer .ps-q .ps-abox{padding:0 .18em}
 /* the comma and the decimal point have their own room between the digits (they lay on top of them, 22 Dec) */
 .ps-layer .ps-q .ps-abox>.js,.ps-layer .ps-q .ps-abox>.jp{width:.26em}
@@ -325,6 +327,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer .ps-q .ps-abox.ps-filled>.jp:not(.ps-sep):has(+.jd+.jp+.jd+.jp+.jd+.jp.ps-sep)::after{content:',';width:auto;height:auto;left:0;bottom:.08em;border-radius:0;background:none!important;color:var(--res);font-size:1em}
 .ps-layer .ps-q .ps-abox.ps-filled>.js::after{color:var(--res)}
 .ps-layer .ps-q .ps-abox.ps-filled>.jp::after{background:var(--res)!important}
+.ps-q .ps-abox:has(.ps-fr),.ps-q .ps-abox:has(.ps-fr)>.jd.ps-wide,.ps-q .ps-abox:has(.ps-fr)>.jd.ps-wide>.kd{height:auto;align-items:center}
+.ps-q .ps-abox .ps-fr{font-size:.74em;margin:.08em .1em}
 .ps-layer .ps-q .ps-abox.ps-fill-now{box-shadow:none;border-color:var(--res)}
 .ps-layer .ps-q .ps-abox.ps-filled{border-color:var(--res)}
 /* many steps (6+): one tidy column of short rows, like a checklist (Tim 11 Dec: the two-column cards wrapped and spilled) */

@@ -32,7 +32,7 @@
         ['Intervention pathway', 'One page per strand: the Strand assessment, then a step check and pathway quizzes for each grade step.'],
         ['The three-part button', 'PRINT Paper (green), SHOW On the board (black), CHECK Key (purple).'],
         ['Skills tracker', 'Paper books and Excel sheets to record the skills each student can do on their own.']],
-      next: 'Pick your grade or strand. Your Upcoming assessment also shows on Home and in My Teaching.' },
+      next: 'Pick your grade or strand. Your Upcoming assessment also shows in My Teaching.' },
     'assess-grade': { title: 'Assessments for one grade', sub: 'In teaching order',
       steps: [['Pacing', 'Pick Standard, Priority or Essential: the pacing your class or group follows.'],
         ['Strand assessment', 'Before each strand\u2019s first unit. It shows where each student starts.'],

@@ -112,5 +112,756 @@
    "6 × 9 = 54."
   ],
   "answer": "6 × 9 = 54."
+ },
+ "warm-2": {
+  "goal": "We find: the fraction equal to 1/2.",
+  "steps": [
+   "1/2 is half of the whole.",
+   "1/3 is less than half. 3/4 is more than half.",
+   "So 2 of 4 equal parts is half: 2/4 = 1/2. Circle 2/4."
+  ],
+  "why": "Equal fractions cover the same amount of the whole.",
+  "say": [
+   "Compare each one with half.",
+   "2 fourths make 1 half."
+  ],
+  "answer": "2/4 is equal to 1/2.",
+  "pic": {
+   "fp": "x6ag5l",
+   "see": [
+    [
+     "Shade 1/2 of a bar.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw bars of the same length. Shade 2/4, 1/3 and 3/4.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        2,
+        "1/2"
+       ],
+       [
+        2,
+        4,
+        "2/4",
+        "g"
+       ],
+       [
+        1,
+        3,
+        "1/3",
+        "g"
+       ],
+       [
+        3,
+        4,
+        "3/4",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the fraction that covers the same length as 1/2.",
+     [
+      {
+       "k": "frac",
+       "items": [
+        [
+         1,
+         2,
+         "1/2"
+        ],
+        [
+         2,
+         4,
+         "2/4",
+         "g"
+        ],
+        [
+         1,
+         3,
+         "1/3",
+         "g"
+        ],
+        [
+         3,
+         4,
+         "3/4",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/2 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a 5 worth 10 times the 5 in 345.29.",
+  "steps": [
+   "The 5 in 345.29 is in the ones. It is worth 5.",
+   "10 × 5 = 50. We need a 5 in the tens place.",
+   "a) 5 ones. c) 5 thousands. d) 5 tenths. No.",
+   "So the 5 in 851.36 is worth 50. Circle b)."
+  ],
+  "why": "Each place is worth 10 times the place to its right.",
+  "say": [
+   "This 5 is worth 5.",
+   "10 times 5 is 50.",
+   "Find a 5 in the tens."
+  ],
+  "answer": "b) 851.36: its 5 is worth 50, and 50 is 10 times 5.",
+  "pic": {
+   "fp": "xn5d74",
+   "make": [
+    [
+     "Put 345.29 on a chart with number cards. Find the 5: 5 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "345.29"
+      ],
+      "hl": [
+       "O"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 5 ones counters. Exchange each 1 for a 10. Now it is 10 times as much.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "O": 5
+       },
+       {
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 4 choices on the table. Find the 5 on each card.",
+     {
+      "k": "cards",
+      "items": [
+       "4,645.71",
+       "851.36",
+       "5,102.4",
+       "93.58"
+      ],
+      "w": 2
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find the 5 in 345.29. It is in the ones: it is worth 5.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       "345.29"
+      ],
+      "hl": [
+       "O"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "10 times 5 is 50. That is 1 place to the left: the tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       "5",
+       "50"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Write each choice in the chart. Line up the decimal points.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       [
+        "a)",
+        "4,645.71"
+       ],
+       [
+        "b)",
+        "851.36"
+       ],
+       [
+        "c)",
+        "5,102.4"
+       ],
+       [
+        "d)",
+        "93.58"
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the 5 in each number. Read the name of its column.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "O"
+       ],
+       [
+        1,
+        "T"
+       ],
+       [
+        2,
+        "Th"
+       ],
+       [
+        3,
+        "t"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number with a 5 worth 50.",
+     {
+      "+": 1,
+      "ring": []
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 1/10 of 600.",
+  "steps": [
+   "1/10 is 1 of 10 equal parts. Divide by 10.",
+   "÷ 10: each digit moves 1 place right.",
+   "6 hundreds become 6 tens.",
+   "So 600 ÷ 10 = 60. 1/10 of 600 is 60."
+  ],
+  "why": "1/10 of 1 hundred is 1 ten.",
+  "say": [
+   "1/10 means divide by 10.",
+   "Digits move 1 place right.",
+   "1/10 of 600 is 60."
+  ],
+  "answer": "1/10 of 600 = 60.",
+  "pic": {
+   "fp": "c3v71d",
+   "make": [
+    [
+     "Build 600 with 6 hundreds counters.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 hundred. Exchange it for 10 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1
+       },
+       {
+        "T": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Share the 10 tens into 10 equal groups. Each group gets 1 ten.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "10"
+     }
+    ],
+    [
+     "Do this for all 6 hundreds. How many tens are in 1 group?",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "H": 6
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/10 of 6 hundreds = ? tens"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 600.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "600",
+        "parts": [
+         [
+          600,
+          "",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1/10 means 1 of 10 equal parts. Cut the bar into 10.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "600",
+        "n": [
+         10,
+         60,
+         "",
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Finding 1/10 is dividing by 10. The 6 moves 1 place right, from H to T.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "600",
+        "600"
+       ],
+       [
+        "÷ 10",
+        "?0"
+       ]
+      ],
+      "hl": [
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how much is in 1 part.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "600",
+         "n": [
+          10,
+          60,
+          "",
+          "o"
+         ],
+         "shade": 1,
+         "under": [
+          [
+           0,
+           0,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "600 ÷ 10 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 1/10 of 0.5.",
+  "steps": [
+   "1/10 is 1 of 10 equal parts. Divide by 10.",
+   "÷ 10: each digit moves 1 place right.",
+   "5 tenths become 5 hundredths.",
+   "So 0.5 ÷ 10 = 0.05. 1/10 of 0.5 is 0.05."
+  ],
+  "why": "1/10 of 1 tenth is 1 hundredth.",
+  "say": [
+   "1/10 means divide by 10.",
+   "5 tenths become 5 hundredths.",
+   "1/10 of 0.5 is 0.05."
+  ],
+  "answer": "1/10 of 0.5 = 0.05.",
+  "pic": {
+   "fp": "2ip2az",
+   "make": [
+    [
+     "Build 0.5 with 5 tenths counters.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 tenth. Exchange it for 10 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 1
+       },
+       {
+        "h": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Share the 10 hundredths into 10 equal groups. Each group gets 1 hundredth.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "0.01"
+     }
+    ],
+    [
+     "Do this for all 5 tenths. How many hundredths are in 1 group?",
+     [
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "cnt": [
+        {
+         "t": 5
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/10 of 5 tenths = ? hundredths"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "This hundred square is 1 whole. Shade 0.5: 50 small squares.",
+     {
+      "k": "sq100",
+      "n": 50,
+      "names": [
+       "0.5"
+      ]
+     }
+    ],
+    [
+     "Look at only the 50 shaded squares. They are 50 hundredths.",
+     {
+      "k": "arr",
+      "r": 5,
+      "c": 10,
+      "c1": "o",
+      "as": "sq",
+      "top": "0.5 = 50 hundredths"
+     }
+    ],
+    [
+     "Cut them into 10 equal columns. 1 column is 1/10 of 0.5.",
+     {
+      "+": 1,
+      "hc": [
+       0
+      ]
+     }
+    ],
+    [
+     "1/10 is ÷ 10: the 5 moves 1 place right, from tenths to hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       [
+        "",
+        "0.5"
+       ],
+       [
+        "÷ 10",
+        "0.0?"
+       ]
+      ],
+      "hl": [
+       "h"
+      ],
+      "ring": [
+       [
+        0,
+        "t"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write how much 1 column is.",
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 10,
+       "c1": "o",
+       "as": "sq",
+       "hc": [
+        0
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1/10 of 0.5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a 6 worth 1/10 of the 6 in 236.45.",
+  "steps": [
+   "The 6 in 236.45 is in the ones. It is worth 6.",
+   "1/10 of 6 is 6 ÷ 10 = 0.6. We need 6 tenths.",
+   "The 6 in 6.14 is 6 ones. No.",
+   "So the 6 in 41.67 is worth 0.6. Circle 41.67."
+  ],
+  "why": "Each place is worth 1/10 of the place to its left.",
+  "say": [
+   "This 6 is worth 6.",
+   "1/10 of 6 is 0.6.",
+   "Find a 6 in the tenths."
+  ],
+  "answer": "41.67: its 6 is worth 0.6, and 0.6 is 1/10 of 6.",
+  "pic": {
+   "fp": "p6chj0",
+   "make": [
+    [
+     "Put 236.45 on a chart with number cards. Find the 6: 6 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "236.45"
+      ],
+      "hl": [
+       "O"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 1 one. Exchange it for 10 tenths. 1/10 of 1 is 1 tenth.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 1
+       },
+       {
+        "t": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Take 6 ones. 1/10 of each one is 1 tenth. That makes 6 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 6
+       },
+       {
+        "t": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 choices on the table. Touch the 6 on each card.",
+     {
+      "k": "cards",
+      "items": [
+       "41.67",
+       "6.14"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Find the 6 in 236.45. It is in the ones: it is worth 6.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "236.45"
+      ],
+      "hl": [
+       "O"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "1/10 of 6 is 6 ÷ 10 = 0.6. That is 1 place to the right: the tenths.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "6",
+       "0.6"
+      ],
+      "move": [
+       0,
+       1
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "Write each choice in the chart. Ring its 6. Read the name of the column.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "41.67",
+       "6.14"
+      ],
+      "ring": [
+       [
+        0,
+        "t"
+       ],
+       [
+        1,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number with a 6 worth 0.6.",
+     {
+      "+": 1,
+      "ring": []
+     }
+    ]
+   ]
+  }
  }
 }

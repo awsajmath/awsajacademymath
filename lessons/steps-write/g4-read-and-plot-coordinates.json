@@ -142,5 +142,186 @@
   ],
   "answer": "(2, 4)",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the origin.",
+  "steps": [
+   "The origin is where the 2 axes meet.",
+   "(1, 1) is 1 across and 1 up. It is not where the axes meet.",
+   "So the origin is 0 across and 0 up: (0, 0)."
+  ],
+  "why": "Every point is counted from the origin. We have not moved yet, and both numbers are 0.",
+  "say": [
+   "The axes meet at the origin.",
+   "0 across and 0 up."
+  ],
+  "answer": "The origin is (0, 0).",
+  "pic": {
+   "fp": "1sn01i6",
+   "see": [
+    [
+     "Look at the 2 axes. Find the corner where they meet. That corner is the origin.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       5
+      ],
+      "y": [
+       0,
+       5
+      ],
+      "pts": [
+       [
+        0,
+        0,
+        "origin",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Test (1, 1). Go 1 across and 1 up. Is this the corner?",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        0,
+        0,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1,
+        1
+       ]
+      ],
+      "pts": [
+       [
+        1,
+        1,
+        "(1, 1)"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the numbers of the corner. How far across and up is it?",
+     {
+      "+": 1,
+      "arrows": [],
+      "pts": [
+       [
+        0,
+        0,
+        "origin",
+        "g"
+       ],
+       [
+        1,
+        1,
+        "(1, 1)"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many eighths are in 1 whole.",
+  "steps": [
+   "Cut 1 whole into eighths. All the parts are equal.",
+   "Count the parts: 1, 2, 3 ... up to the last part.",
+   "So there are 8 parts. 1 whole = 8 eighths."
+  ],
+  "why": "The bottom number tells how many equal parts make 1 whole.",
+  "say": [
+   "Eighths are 8 equal parts.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "1 whole = 8 eighths.",
+  "pic": {
+   "fp": "1uwnblq",
+   "see": [
+    [
+     "Draw a bar. This is 1 whole.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "1 whole",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a bar the same length. Cut it into eighths. Eighths are equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "1 whole",
+          "w"
+         ]
+        ]
+       },
+       {
+        "n": [
+         8,
+         1,
+         "1/8",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the eighths in 1 whole. Write how many.",
+     {
+      "+": 1,
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "1 whole",
+          "w"
+         ]
+        ]
+       },
+       {
+        "n": [
+         8,
+         1,
+         "1/8",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

@@ -72,9 +72,10 @@
   }
   function cardSVG(s, G, p, dx, y, o = {}) {
     const d = D(s, p), b = cardBox(s, G, p), l = b.l + dx, r = b.r + dx, fill = s.col['c' + p] || FILL[p], ink = PB.inkOn(fill);
+    const edge = (s.win || []).includes(p) ? ';stroke:#1857b8;stroke-width:7' : (s.lit || []).includes(p) ? ';stroke:#e8820c;stroke-width:7' : '';
     const path = b.tabR ? `M${l} ${y}H${r}L${r + TAB} ${y + CH / 2}L${r} ${y + CH}H${l}Z` : `M${l} ${y}H${r}V${y + CH}H${l}Z`;
-    let g = `<g class="pb-card${o.sel ? ' sel' : ''}" data-card="${p}"><path class="pb-cardb" d="${path}" style="fill:${fill}"/>`;
-    const ask = s.ask === p && !o.shown;
+    let g = `<g class="pb-card${o.sel ? ' sel' : ''}" data-card="${p}"><path class="pb-cardb" d="${path}" style="fill:${fill}${edge}"/>`;
+    const ask = (s.ask === p && !o.shown) || (s.hide || []).includes(p);
     if (ask) g += `<text x="${(l + r) / 2}" y="${y + CH / 2 + 2}" font-size="${FS}" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="pb-qt">?</text>`;
     else {
       const glyph = (x, c) => `<text x="${x + dx}" y="${y + CH / 2 + 2}" font-size="${FS}" text-anchor="middle" dominant-baseline="middle" font-weight="700" fill="${ink}">${c}</text>`;
@@ -85,12 +86,15 @@
   }
   // pulled-apart layout: cards in place order, in rows, each row centred
   const cardW = (s, G, p) => { const b = cardBox(s, G, p); return b.r - b.l + (b.tabR ? TAB : 0); };
+  // in Show me a zero place has no slot, except when the step is about it
+  const slotLit = s => !!s.plain && (s.lit || []).some(p => !D(s, p) && places(s).includes(p));
   function apartLayout(s, G, W) {
+    if (s.one) { const p = places(s).find(q => D(s, q) ? s.out[q] : (s.lit || []).includes(q)), y = STY + CH + 52; if (p == null) return { cards: [], bottom: y + CH + 56 }; const b = cardBox(s, G, p), sx = (W - G.w) / 2; return { cards: [{ p, dx: sx, x: sx + b.l, y, w: cardW(s, G, p) }], bottom: y + CH + 56 }; }
     const rowsA = [[]], rowH = CH + 56 + (blocksOn(s) ? 70 : 0); let x = 40;
     // all pushed together: no pulled-apart places (the stack draws as big as the room allows); one card out: every place
     // keeps its spot (so the cards do not jump about), a zero place as a "0 tens" slot
     const anyOut = places(s).some(p => D(s, p) && s.out[p]);
-    (anyOut ? places(s) : []).forEach(p => { const w = cardW(s, G, p); if (x + w > W - 30 && x > 40) { rowsA.push([]); x = 40; } rowsA[rowsA.length - 1].push([p, w]); x += w + 34; });
+    (anyOut || slotLit(s) ? places(s).filter(p => !s.plain || D(s, p) || (s.lit || []).includes(p)) : []).forEach(p => { const w = cardW(s, G, p); if (x + w > W - 30 && x > 40) { rowsA.push([]); x = 40; } rowsA[rowsA.length - 1].push([p, w]); x += w + 34; });
     const out = []; let y = STY + CH + 52 + (blocksOn(s) ? 70 : 0);
     rowsA.forEach((r, i) => {
       const tot = r.reduce((a, c) => a + c[1], 0) + 34 * (r.length - 1); let xx = Math.max(40, (W - tot) / 2);
@@ -121,8 +125,83 @@
   const CAP = p => { const w = ONE[p] + 's'; return w[0].toUpperCase() + w.slice(1); };
   // the place the − / + is for: the picked card or slot, else the "?" card, else the ones (or the lowest place)
   const curP = (ctx) => { const s = ctx.s, sp = ctx.sel && ctx.sel.p; if (sp != null && sp <= s.hi && sp >= -s.dp) return sp; return s.ask != null ? s.ask : 0; };
-  const askHid = (ctx, p) => ctx.s.ask === p && !ctx.shown('a');
+  const askHid = (ctx, p) => (ctx.s.ask === p && !ctx.shown('a')) || (ctx.s.hide || []).includes(p);
+  const PV = () => TK.defs.pvchart, topOf = s => { for (let p = s.hi; p > 0; p--) if (D(s, p)) return p; return 0; };
+  /* ---------------- Show me (22 Dec): the value of a digit, the parts of a number, the parts put together, what number?,
+     more and less, × and ÷ by 10, rounding, words: PV.placeRead, the same words as the place value chart and the blocks.
+     One card a step comes out of the stack; the card that is the answer keeps its "?" until the last step, then it is
+     outlined blue. s.hide: cards with "?"; s.lit: outlined orange; s.win: outlined blue; s.plain: no expanded form box */
+  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.big = null; return P; };
+  function demo(ctx, P) {
+    if (!ctx.start || !PV()) return null;
+    const pl = plan(JSON.parse(ctx.start), P || {}); if (!pl) return null;
+    return { eq: PV().fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveCards(i) })) };
+  }
+  function plan(S0, P) {
+    if (S0.note || S0.target != null) return null;
+    const n = numStr(S0), K = PV().placeRead(P, n); if (K) return ['ten', 'mul', 'pct'].includes(K.kind) ? null : cardPlan(K);
+    const val = +n.replace(/,/g, ''), nz = places(S0).filter(p => D(S0, p)); if (P.ex || !nz.length || nz.length > 7 || !PV().canRead(P, val)) return null;
+    // what number?: one card a step (5 or more: 2 or 3 cards a step), then push them together
+    const E = TK.EQ, gs = nz.length <= 4 ? nz.map(p => [p]) : [nz.slice(0, Math.ceil(nz.length / 2)), nz.slice(Math.ceil(nz.length / 2))], z = places(S0).filter(p => !D(S0, p) && p < topOf(S0));
+    const ways = nz.map(p => `${D(S0, p)} ${name(p, D(S0, p))}`), join = L => L.length < 3 ? L.join(' and ') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
+    const steps = gs.map((g, i) => ({ say: g.map(p => `${SPY(D(S0, p))} ${name(p, D(S0, p))} is ${valStr(p, D(S0, p))}.`).join('<br>'), run: S => { setNum(S, n); const seen = gs.slice(0, i + 1).flat(); nz.forEach(p => { S.out[p] = true; }); S.hide = nz.filter(p => nz.length === 1 || !seen.includes(p)); S.lit = g; } }));
+    // one card (6,000): its place first, its value is the answer
+    if (nz.length === 1) steps[0].say = `${SPY(D(S0, nz[0]))} is in the ${ONE[nz[0]]}s place.`;
+    steps.push({ say: `${nz.length > 1 ? 'Push the cards together.' : ''}${z.length ? ` ${nz.length > 1 ? 'The 0 holds the' : 'Write 0 for the'} ${join(z.map(p => ONE[p] + 's'))} place${z.length > 1 ? 's' : ''}.` : ''}<br>The number is ${SPA(n)}.` + E.end('Each digit tells how many are in its place.', `${join(ways)} is ${E.b(n)}.`), run: S => { setNum(S, n); S.win = nz; } });
+    return { eq: done => nz.length === 1 ? `${E.g(D(S0, nz[0]))}<span class="eq-w">${name(nz[0], D(S0, nz[0]))}</span><span class="eq-op">=</span>${E.a(n, done)}` : nz.map(p => E.g(valStr(p, D(S0, p)))).join(E.op('+')) + `<span class="eq-op">=</span>${E.a(n, done)}`, steps };
+  }
+  const SPY = x => `<span class="dm-y">${x}</span>`, SPA = x => `<span class="dm-a">${x}</span>`;
+  // one card out, the others in the stack: it stands under its own place
+  const lay1 = S => { const o = places(S).filter(p => D(S, p) ? S.out[p] : S.lit.includes(p)); return o.length === 1 && places(S).filter(p => D(S, p)).length > 1; };
+  // one placeRead plan in cards
+  function cardPlan(K) {
+    if (K.kind === 'where' && K.steps.length > 2 && K.steps[1].lit.length > 1) K = Object.assign({}, K, { steps: [K.steps[0], K.steps[K.steps.length - 1]] });      // the cards already show how big each place is
+    let now = K.v; const N = K.steps.length;
+    if (K.steps.some(d => d.v && (!parse(d.v) || parse(d.v).big)) || !parse(K.v) || parse(K.v).big) return null;
+    const steps = K.steps.map((d, i) => {
+      const was = parse(now), v = now = d.v || now, last = i === N - 1, all = K.kind;
+      return { say: d.say, run: S => {
+        const w = setNum(S, v), ps = places(S).filter(p => D(S, p)), lit = (d.lit || []).filter(p => p <= S.hi && p >= -S.dp), ch = ps.filter(p => w.di[p] !== (was.di[p] || 0));
+        if (all === 'join') { ps.forEach(p => { S.out[p] = !last; }); S.lit = lit; S.win = last ? ps : []; }
+        else if (all === 'parts' || all === 'value') { const miss = K.steps[N - 1].blue === 'all' ? ps : K.steps[N - 1].blue || []; if (all === 'parts') { const seen = K.steps.slice(0, i + 1).flatMap(x => x.lit || []); ps.forEach(p => { S.out[p] = last || seen.includes(p); }); } else [].concat(lit, miss.length > 1 && last ? miss : []).forEach(p => { S.out[p] = true; });
+          S.lit = last ? [] : lit; S.hide = last ? [] : miss.filter(p => S.out[p]); if (last) { S.win = miss; if (all === 'value') miss.forEach(p => { S.out[p] = true; }); } }
+        else if (all === 'count' || all === 'words') { const seen = last ? ps : K.steps.slice(0, i + 1).flatMap(x => x.lit || []); seen.forEach(p => { S.out[p] = !(last && all === 'words'); }); S.lit = last ? [] : lit; S.win = last && all === 'count' ? ps : []; }
+        else if (all === 'many') { if (last) S.win = ps; else if (i) { lit.forEach(p => { S.out[p] = true; }); S.lit = lit; } }
+        else if (all === 'round' && i === 1) S.lit = [];
+        else if (last) S.win = all === 'times' || all === 'name' ? [] : (d.blue === 'all' ? ps : d.blue || []).filter(p => D(S, p));
+        else if (d.hideNew) { S.lit = lit; (all === 'change' ? ch : ps).forEach(p => { S.out[p] = true; }); S.hide = all === 'change' && ch.length ? ch : ps; }
+        else { lit.forEach(p => { S.out[p] = true; }); S.lit = lit; if (all === 'shift' || all === 'tens') ps.forEach(p => { S.out[p] = true; }); }
+        S.one = lay1(S);
+      } };
+    });
+    return { eq: K.eq || (() => ''), steps };
+  }
+  /* what moved in a step (tk/motion.js on the end picture): a card slides from where it was (out of the stack, or back into
+     it), a new card comes in, a card that stays and is asked about is ringed */
+  function moveCards(i) {
+    return ctx => {
+      const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), st = ctx.stp; if (!Mo || !svg || !st) return null;
+      const A = JSON.parse(st.base); A.out = A.out || {}; A.col = A.col || {}; for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) f(A); }
+      const at = s => { const g = def.geo({ s, room: ctx.room ? () => ctx.room() : null, z: ctx.z }), o = {}; places(s).filter(p => D(s, p)).forEach(p => { const c = s.out[p] && g.A.cards.find(x => x.p === p); o[p] = c ? [c.dx, c.y] : [g.sx, STY]; }); return o; };
+      const a = at(A), b = at(ctx.s), q = Mo.seq(svg), el = p => svg.querySelector(`[data-card="${p}"]`), B = ctx.s; let n = 0;
+      const fresh = [], mv = []; Object.keys(b).sort((x, y) => y - x).forEach(p => { if (!el(p)) return; if (!i || a[p] == null || D(A, p) !== D(B, p)) fresh.push(p); else if (Math.abs(a[p][0] - b[p][0]) + Math.abs(a[p][1] - b[p][1]) > 3) mv.push(p); });
+      if (!i && fresh.length) { q.fade(fresh.map(el)); const o = fresh.filter(p => B.out[p]); if (o.length < fresh.length) { q.wait(150); } }
+      const down = mv.filter(p => Math.abs(a[p][1] - b[p][1]) > 3); mv.forEach(p => { q.move(el(p), { dx: a[p][0] - b[p][0], dy: a[p][1] - b[p][1], ms: 800, with: n++ > 0 }); });
+      if (i && fresh.length) { q.appear(fresh.map(el), { gap: 260 }); n++; }
+      const lit = (B.lit || []).map(p => svg.querySelector(`[data-card="${p}"] .pb-cardb, [data-slot="${p}"] rect`)).filter(Boolean); if (lit.length && !down.length) q.ring(lit, { gap: 600, pad: 5, sw: 7 });
+      const win = (B.win || []).map(p => svg.querySelector(`[data-card="${p}"] .pb-cardb`)).filter(Boolean); if (win.length && !fresh.length) q.fade(win);
+      return q.play();
+    };
+  }
   const def = {
+    demo,
+    // the set-up holds the answer of 9 × 40, 7,000 ÷ 10 or 10 more than 46: open with the number to start from
+    fromProb(cfg, P) {
+      if (!cfg || cfg.n == null || cfg.n === '?' || cfg.target != null || !PV()) return null;
+      const w = parse(cfg.n); if (!w || w.big) return null;
+      const n = numStr(Object.assign({}, w)), K = PV().placeRead(P, n); if (!K || !['shift', 'tens', 'change'].includes(K.kind) || K.v === n) return null;
+      const o = Object.assign({}, cfg, { n: K.v }); delete o.ask; return o;
+    },
     key: 'arrowcards', title: 'Place value arrow cards', icon: '🃏', place: 'tab', kit: 'Place value', headH: 0, fluid: 'both', winId: 'p-arrowcards',
     winW: (ctx, AW) => Math.min(AW * 0.6, 1000),
     init(cfg) {
@@ -144,7 +223,7 @@
     },
     fix(ctx) { const s = ctx.s; s.di = s.di || {}; s.out = s.out || {}; },
     // the cards and the steppers show the digits: the only reading is the Number when it is the problem's "?"
-    read(ctx) { const s = ctx.s; return s.q && s.target == null ? [{ k: 'n', label: 'Number', val: numStr(s), big: true }] : []; },
+    read(ctx) { const s = ctx.s; return s.q && !(ctx.dplan && ctx.mode === 'show') && s.target == null ? [{ k: 'n', label: 'Number', val: numStr(s), big: true }] : []; },
     controls(ctx) {
       const s = ctx.s, p = curP(ctx), d = D(s, p), ps = places(s).filter(q => D(s, q)), apart = ps.length && ps.every(q => s.out[q]);
       return [
@@ -189,6 +268,7 @@
     // Show steps (Tim, 4 Dec): one card a step (pulled apart), lit, with its value and the running total; then the
     // expanded form and the number
     steps(ctx) {
+      if (ctx.loaded && ctx.dplan) return ctx.dplan.steps;
       const s = ctx.s, out = [];
       const sofar = (di, ps) => numStr(Object.assign({}, s, { di: Object.fromEntries(ps.map(p => [p, di[p]])) }));
       const cardHi = g => g.map(p => `[data-card="${p}"] .pb-cardb`);
@@ -212,7 +292,7 @@
     },
     note: ctx => { const s = ctx.s; return s.note ? `<span>${esc(s.note)}</span>` : s.target != null ? `<span class="w2-big">Make ${esc(s.target)}</span>` : ''; },
     answer(ctx, on) {
-      const s = ctx.s;
+      const s = ctx.s; if (s.plain) return;      // Show me: its last step is the end picture
       if (on) { s.ansB = JSON.stringify({ di: s.di, out: s.out }); if (s.target != null) { const w = parse(s.target); s.di = w.di; s.out = {}; } else places(s).forEach(p => { s.out[p] = true; }); }
       else if (s.ansB) { const b = JSON.parse(s.ansB); s.di = b.di; s.out = b.out; delete s.ansB; }
     },
@@ -223,16 +303,16 @@
     // (Tim, 4 Dec: the picture fills the tool area)
     geo(ctx) {
       const s = ctx.s, G = grid(s), ps = places(s), apW = ps.reduce((a, p) => a + cardW(s, G, p), 0) + 34 * (ps.length - 1) + 80;
-      const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(s.plain ? 1500 : W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
       const ex = expanded(s), exW = clamp(ex.length * 46 * 0.6 + 80, 260, 480);
       const lay = (W, exB) => { const A = apartLayout(s, G, exB ? W - exW : W), y0 = A.cards.length ? A.cards[0].y : STY + CH + 52;
-        return { A, bottom: exB ? Math.max(A.bottom, y0 + CH / 2 + 14 + 38 + 20) : A.bottom + 4 + 110 }; };
+        return { A, bottom: exB ? Math.max(A.bottom, y0 + CH / 2 + 14 + 38 + 20) : A.bottom + 4 + (s.plain ? 0 : 110) }; };
       const hOf = (W, exB) => lay(W, exB).bottom + (s.words ? 90 : 0) + 10;
       let W = hi, exB = false;
       if (rm.w > 60 && rm.h > 60) {
         let best = 0;
         const loB = Math.max(G.w + 2 * PAD + 2 * TAB + 60, Math.max(...ps.map(p => cardW(s, G, p))) + 80 + exW);
-        [false, true].forEach(b => { for (let w = (b ? hi + exW : hi); w >= (b ? loB : lo); w -= 10) { const k = Math.min(rm.w / w, rm.h / hOf(w, b)); if (k > best * 1.02) { best = k; W = w; exB = b; } } });
+        (s.plain ? [false] : [false, true]).forEach(b => { for (let w = (b ? hi + exW : hi); w >= (b ? loB : lo); w -= 10) { const k = Math.min(rm.w / w, rm.h / hOf(w, b)); if (k > best * 1.02) { best = k; W = w; exB = b; } } });
       }
       const sx = (W - G.w) / 2, L = lay(W, exB);
       // the scale the picture draws at (room px per drawing unit), for labels 16 px on screen (audit: 14 px or more)
@@ -245,26 +325,27 @@
       let y = A.bottom + 4;
       let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
       const inS = places(s).filter(p => D(s, p) && !s.out[p]);
-      if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">Drag cards here to stack them</text>`;
+      if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">${s.plain ? '' : 'Drag cards here to stack them'}</text>`;
       inS.filter(p => p >= 0).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
       inS.filter(p => p < 0).sort((a, b) => a - b).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
-      g += `<text class="w2-lab" x="${W - 26}" y="${CH + 64}" font-size="${Math.round(LF * 0.9)}" text-anchor="end">${inS.length ? 'Stacked' : ''}</text>`;
+      g += `<text class="w2-lab" x="${W - 26}" y="${CH + 64}" font-size="${Math.round(LF * 0.9)}" text-anchor="end">${inS.length && !s.plain ? 'Stacked' : ''}</text>`;
       A.cards.forEach(c => {
         const d = D(s, c.p);
         if (d && s.out[c.p]) {
           if (blocksOn(s)) g += `<g pointer-events="none">${blocksSVG(c.p, d, c.x + 6, c.y - 8)}</g>`;
           g += cardSVG(s, G, c.p, c.dx, c.y, { sel: sel === c.p, shown: ctx.shown('a') });
-          const lt = askHid(ctx, c.p) ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d);
+          const lt = askHid(ctx, c.p) && !(s.hide || []).includes(c.p) ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d);
           g += `<text class="w2-lab" x="${c.x + c.w / 2}" y="${c.y + CH + 10 + LF * 0.7}" font-size="${Math.round(Math.min(LF, W1.fitSize(lt, c.w + 28, LF)))}" text-anchor="middle">${lt}</text>`;
         } else if (!d) {
-          g += `<g class="pb-slot${sel === c.p ? ' sel' : ''}" data-slot="${c.p}"><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${CH}" rx="12"/>` +
+          g += `<g class="pb-slot${sel === c.p || (s.lit || []).includes(c.p) ? ' sel' : ''}" data-slot="${c.p}"><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${CH}" rx="12"/>` +
             `<text x="${c.x + c.w / 2}" y="${c.y + CH / 2}" font-size="${Math.round(Math.min(Math.max(24, LF), W1.fitSize('0 ' + ONE[c.p] + 's', c.w - 16, Math.max(24, LF))))}" text-anchor="middle" dominant-baseline="middle" font-weight="700">0 ${ONE[c.p]}s</text></g>`;
         }
       });
-      if (!A.cards.length && inS.length) g += `<text class="w2-lab" x="${exB ? (W - exW) / 2 : W / 2}" y="${STY + CH + 52 + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">Tap a card to pull it out</text>`;
+      if (!A.cards.length && inS.length) g += `<text class="w2-lab" x="${exB ? (W - exW) / 2 : W / 2}" y="${STY + CH + 52 + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">${s.plain ? '' : 'Tap a card to pull it out'}</text>`;
       // the expanded form and the words, written from the cards ("?" until tapped)
       const ex = expanded(s);
-      if (exB) {      // beside the cards: its label over it
+      if (s.plain) y = bot;
+      else if (exB) {      // beside the cards: its label over it
         const cx = W - exW / 2, cy = (A.cards.length ? A.cards[0].y : STY + CH + 52) + CH / 2 + 14, exS = W1.fitSize(ex, exW - 50, 46);
         g += `<text class="w2-lab" x="${cx}" y="${cy - 50}" font-size="${Math.round(LF)}" text-anchor="middle">Expanded form</text>`;
         g += W2.qbox(cx, cy, Math.min(exW - 20, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
