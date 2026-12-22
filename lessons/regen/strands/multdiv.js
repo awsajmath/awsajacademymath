@@ -4235,7 +4235,7 @@
         steps = [{ text: v.m + ' = ' + v.x + ' × ' + y + '.', change: a + ' × ' + v.x + ' × ' + y, say: 'Split ' + v.m + ' into a factor pair.' },
           { text: 'Double first: ' + a + ' × 2 = ' + ax + '.', change: ax + ' × ' + y, say: 'Then multiply by ' + y + '.' },
           { text: 'Multiply.', change: ax + ' × ' + y + ' = ' + fmt(a * v.m) + '; ' + ans.join(', '), say: 'There are ' + fmt(a * v.m) + ' ' + s[2] + '.' }];
-        return { story: story, prompt: prompt, frame: frame, picture: '', ans: ans, join: ', ', leak: 'joined', steps: steps, mistake: fmt(a * (v.x + y)) + ' = added the factors, not multiplied.', meta: { max: a * v.m } };
+        return { story: story, prompt: prompt, frame: frame, picture: '', ans: ans, join: ', ', leak: 'joined', steps: steps, mistake: v.x + y === v.m ? fmt(ax) + ' = stopped after the first step.' : fmt(a * (v.x + y)) + ' = added the factors, not multiplied.', meta: { max: a * v.m } };
       }
       var p = v.p, q = v.q, b = v.b, tot = a * b;
       if (f === 'whole') {

@@ -145,7 +145,7 @@ function checkProblem(mod, p, what) {
   // audit (Dec 22), multiplication and division: the mistake is really wrong, its line ends once, and 1 of a thing is singular
   if (/^(multdiv_|g6_)/.test(p.type)) {
     const mk = String(p.key.mistake || ''), mn = /^([\d,]+(?:\.\d+)?)(?::| =) /.exec(mk);
-    if (mn && !p.choices) ok(!(s.answer.length === 1 && s.answer[0] === mn[1]), what + ': the mistake is not the right answer');
+    if (mn && !p.choices) ok(!((s.answer.length === 1 || p.type === 'multdiv_usefactors') && s.answer[s.answer.length - 1] === mn[1]), what + ': the mistake is not the right answer');
     ok(!/[^.]\.\.(?!\.)/.test(mk), what + ': the mistake line ends with one full stop');
     ok(!/(?:^|[^\d,.×÷+−=] )1 (?:groups|pairs|boxes|bags|packs|trays|people|sticks|eggs|bottles|pencils|cookies|cupcakes|plates|rows|hundreds|thousands)\b/.test(visible), what + ': 1 of a thing is singular');
   }

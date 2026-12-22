@@ -791,6 +791,8 @@ def _lines(text):
     _links5(M, head)
     blk = ",".join(("i" if b.denominator == 1 else "d") + str(-1 if b == 0 or _lvl5(b)[0] is None else _lvl5(b)[0]) for b in boxes)
     out = {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "c": 0}
+    if "Add 1 row of" in head:
+        out["blk"] = "i"  # the answer is one more than the fact's: any 1-digit answer, or only 4 problems fit
     if know:
         out["know"] = 1
     return out
@@ -1623,7 +1625,7 @@ ROUND3.update({"multdiv_derive": _derive, "multdiv_cmp10": _cmp10})
 # 260 ÷ 20 from 13 × 20, so Same was often another kind of problem. For these types the tier is read here from the digits of
 # the lesson's own two numbers and its own sign. It is given as the tier (not as a tier field), so the ladder keeps all its
 # core levels. coverage_strands.params_for then uses no size key.
-_OP = re.compile(r"(?<![\d,.])(\d[\d,]*) ([×÷]) (\d[\d,]*)(?![\d.]|,\d)")
+_OP = re.compile(r"(?<![\d,.])(\d[\d,]*) ([×÷]) (\d[\d,]*)(?!\d|[.,]\d)")
 MD_KINDS = [("f25", "G2 G3"), ("fact", "G2 G3 G4"), ("div", "G2 G3 G4 G5"), ("x10", "G3 G4 G5"), ("d10", "G4 G5"), ("m2", "G3 G4 G5"), ("d0", "G4 G5")]
 
 
