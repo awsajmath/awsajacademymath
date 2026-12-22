@@ -8,6 +8,9 @@
   "part_whole_mat",
   "coins_notes",
   "counters",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "plates"
  ],
  "materials": [
@@ -51,7 +54,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build QR 5 and 42 dh with a QR 5 note and coins.",
+   "example": "Build QR 5 and 42 dh with a QR 5 bill and coins.",
    "sources": [
     "Check 5",
     "Check 6",
@@ -59,25 +62,68 @@
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 15 more"
+    "We Do (slide 14)",
+    "... 14 more"
    ]
   },
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 55 counters in a row.",
+   "example": "Share 20 counters onto 4 plates, one at a time.",
    "sources": [
-    "Warm-up 1",
-    "Warm-up 4",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Add rods and cubes to make 82.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 55: 5 ten rods and 5 cubes.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Add cubes to make 60.",
+   "sources": [
     "Check 7"
    ]
   },

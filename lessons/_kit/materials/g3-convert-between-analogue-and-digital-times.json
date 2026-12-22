@@ -5,7 +5,9 @@
  "class_size": 10,
  "manipulatives": [
   "clock",
-  "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "cubes"
  ],
  "materials": [
@@ -19,32 +21,65 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Set a real clock to 2:25.",
+   "example": "Set a real clock to match the slide clock.",
    "sources": [
     "Check 5",
+    "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "... 18 more"
+    "... 19 more"
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "7 flats per student (77 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 7,
+   "class_total": 77,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 706: 7 flats and 6 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 8 rows of 6 counters.",
+   "example": "Break 1 flat into 10 rods. Break 1 rod into 10 cubes.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 3",
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break 1 flat into 10 rods. Break 1 rod into 10 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Warm-up 4"
    ]
   },
   {
@@ -59,6 +94,7 @@
    "used_in": "warm-up or check only",
    "example": "Lay out 2 rows of 7 cubes: one row for each week.",
    "sources": [
+    "Warm-up 1",
     "Warm-up 2"
    ]
   }

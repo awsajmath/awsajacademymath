@@ -5,35 +5,59 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "cubes",
   "number_track",
   "hundred_chart",
   "mult_chart",
   "ruler",
   "base10_rods",
+  "base10_units",
   "coins_notes"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 72 counters: make groups of 9 (8 groups).",
+   "example": "Take 18 counters.",
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 13 more"
+    "You Do (slide 14)",
+    "1 · ★",
+    "Exit 2",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Break off 12 cubes.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 19)",
+    "You Do (slide 20)",
+    "2 · ★",
+    "3 · ★",
+    "... 4 more"
    ]
   },
   {
@@ -106,10 +130,30 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count 7 ten rods: 10, 20 ... 70.",
+   "example": "Take 7 ten rods.",
    "sources": [
     "Warm-up 1",
-    "Warm-up 4"
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 6"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Trade 1 rod for 10 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
+    "Warm-up 4",
+    "Check 6"
    ]
   },
   {
@@ -122,7 +166,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out a QR 1 note, a 25 dh coin and a 10 dh coin.",
+   "example": "Put out a QR 1 bill, a 25 dh coin and a 10 dh coin.",
    "sources": [
     "Warm-up 3"
    ]

@@ -8,45 +8,50 @@
   "base10_rods",
   "base10_units",
   "cubes",
+  "ten_frames",
   "number_line",
   "mult_chart",
-  "coins_notes",
+  "paper_to_fold",
+  "base10_flats",
   "clock"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "25 counters per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Try add 4 on 2: 6 counters, not 10.",
+   "example": "Put 6 counters in each of 4 boxes.",
    "sources": [
+    "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "You Do (slide 15)",
     "You Do (slide 18)",
     "1 · ★",
     "4 · ★★",
-    "Support line (Student sheet note)"
+    "You Do (slide 25)",
+    "... 3 more"
    ]
   },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 4 ten rods: 40.",
+   "example": "Build 386: 3 flats, 8 rods and 6 cubes.",
    "sources": [
+    "Warm-up 1",
     "Warm-up 2",
     "We Do (slide 11)",
     "Exit 2"
@@ -55,15 +60,17 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 3 with cubes. Add a ten rod: 13.",
+   "example": "Build 386: 3 flats, 8 rods and 6 cubes.",
    "sources": [
+    "Warm-up 1",
+    "Warm-up 2",
     "We Do (slide 11)",
     "Exit 2"
    ]
@@ -78,17 +85,35 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 20 cubes. Take away 6: 14.",
+   "example": "Make a tower of 13 cubes and a tower of 20 cubes.",
    "sources": [
     "Check 5",
-    "Check 6",
     "Check 7",
     "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 16)",
-    "... 10 more"
+    "You Do (slide 17)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 7 counters in a ten frame.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 15)",
+    "1 · ★",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -122,19 +147,33 @@
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use QR 1 notes: 3 notes for each book.",
+   "example": "Put 1 paper square. It is a table.",
    "sources": [
-    "You Do (slide 22)",
-    "8 · ★★★"
+    "We Do (slide 14)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 386: 3 flats, 8 rods and 6 cubes.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {
@@ -158,6 +197,11 @@
    "item": "Student sheet",
    "file": "lessons/g3-find-the-rule-in-an-input-output-table/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-find-the-rule-in-an-input-output-table/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -179,5 +223,5 @@
   }
  ],
  "support_line": "Number line 0 to 30, multiplication chart, counters.",
- "problems_scanned": 39
+ "problems_scanned": 44
 }

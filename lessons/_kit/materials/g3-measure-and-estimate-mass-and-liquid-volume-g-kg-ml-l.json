@@ -11,8 +11,9 @@
   "weights",
   "containers",
   "base10_flats",
-  "coins_notes",
-  "string",
+  "base10_rods",
+  "cubes",
+  "paper_to_fold",
   "tiles"
  ],
  "materials": [
@@ -26,9 +27,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Share 20 counters (liters) into 4 cups.",
+   "example": "Count out 20 counters for the 20 L.",
    "sources": [
-    "Warm-up 4",
+    "You Do (slide 17)",
+    "3 · ★★★",
     "You Do (slide 24)"
    ]
   },
@@ -42,8 +44,10 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share 20 counters (liters) into 4 cups.",
+   "example": "Put 4 cups with 2 counters in each. They are the bags of flour.",
    "sources": [
+    "You Do (slide 17)",
+    "3 · ★★★",
     "You Do (slide 23)",
     "You Do (slide 24)"
    ]
@@ -78,10 +82,15 @@
    "used_in": "lesson",
    "example": "Put a 5 kg bag and a 3 kg bag on a scale together.",
    "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 17)",
-    "3 · ★★★",
-    "Support line (Student sheet note)"
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "1 · ★",
+    "2 · ★★",
+    "... 3 more"
    ]
   },
   {
@@ -94,10 +103,11 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a 5 kg bag and a 3 kg bag on a scale together.",
+   "example": "Put four 100 g masses on a kitchen scale.",
    "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 11)",
     "We Do (slide 14)",
-    "Exit 2",
     "Support line (Student sheet note)"
    ]
   },
@@ -111,60 +121,76 @@
    "type": "real",
    "print_instead": "picture card of the jug scale",
    "used_in": "lesson",
-   "example": "Pour a cup of water into a 1 L bottle: it fills only a part.",
+   "example": "Pour water into a 1 liter measuring jug up to the 600 line.",
    "sources": [
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 7 more"
+    "You Do (slide 20)",
+    "You Do (slide 21)",
+    "You Do (slide 23)",
+    "... 1 more"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "amount": "1 flat per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 2,
-   "class_total": 22,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Count hundred flats: 100, 200, 300.",
+   "example": "Put down 1 hundred flat: 100.",
    "sources": [
-    "Check 5"
+    "Check 5",
+    "Check 6"
    ]
   },
   {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Add a 50 dh coin.",
+   "example": "Add 5 ten rods.",
    "sources": [
     "Check 6"
    ]
   },
   {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "real",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay a string all around the rectangle.",
+   "example": "Make 7 cube sticks of 10 cubes: 70.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "4 pieces per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cut 4 paper strips: 6 cm, 2 cm, 6 cm and 2 cm.",
    "sources": [
     "Warm-up 3"
    ]
@@ -172,14 +198,14 @@
   {
    "id": "tiles",
    "item": "Square tiles",
-   "amount": "24 tiles per student (264 for the class with the teacher set)",
+   "amount": "6 tiles per student (66 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 24,
-   "class_total": 264,
+   "per_amount": 6,
+   "class_total": 66,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Cover the rectangle with 20 square tiles: 4 rows of 5.",
+   "example": "Build a rectangle with square tiles: 5 tiles in each row.",
    "sources": [
     "Warm-up 2"
    ]

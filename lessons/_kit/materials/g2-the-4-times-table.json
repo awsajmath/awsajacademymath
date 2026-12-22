@@ -6,6 +6,7 @@
  "manipulatives": [
   "counters",
   "cubes",
+  "number_line",
   "plates",
   "base10_rods",
   "base10_units",
@@ -17,24 +18,24 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "25 counters per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 4 rows of 8 counters.",
+   "example": "Share 24 counters into 4 cups.",
    "sources": [
     "Warm-up 1",
+    "Check 5",
+    "Check 6",
     "Check 7",
     "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 16)",
-    "3 · ★★",
-    "Exit 1",
-    "You Do (slide 26)",
-    "... 1 more"
+    "... 10 more"
    ]
   },
   {
@@ -49,15 +50,28 @@
    "used_in": "lesson",
    "example": "Put 4 cubes in each cup.",
    "sources": [
-    "Check 5",
-    "Check 6",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
+    "Warm-up 4",
     "We Do (slide 11)",
-    "We Do (slide 13)",
     "You Do (slide 14)",
-    "You Do (slide 15)",
-    "... 8 more"
+    "1 · ★",
+    "You Do (slide 22)",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 0 on a desk number line from 0 to 48.",
+   "sources": [
+    "We Do (slide 10)"
    ]
   },
   {
@@ -88,7 +102,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 92: 9 rods, 2 cubes.",
+   "example": "Build 92: 9 rods and 2 cubes.",
    "sources": [
     "Warm-up 4"
    ]
@@ -103,7 +117,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take away 4 rods. Exchange 1 rod for 10 cubes.",
+   "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Warm-up 4"
    ]

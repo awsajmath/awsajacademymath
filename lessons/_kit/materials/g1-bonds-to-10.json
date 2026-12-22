@@ -15,14 +15,14 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Fill a ten frame with 10 red counters.",
+   "example": "Put 14 counters on 2 ten frames. Take away 8. Count what is left.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -38,14 +38,14 @@
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "1 frame per student (11 for the class with the teacher set)",
+   "amount": "2 frames per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters on a ten frame.",
+   "example": "Put 14 counters on 2 ten frames. Take away 8. Count what is left.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -55,7 +55,7 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "... 13 more"
+    "... 14 more"
    ]
   },
   {

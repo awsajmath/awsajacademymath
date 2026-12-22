@@ -7,7 +7,7 @@
   "number_track",
   "word_cards",
   "counters",
-  "cubes",
+  "straws",
   "ten_frames",
   "plates",
   "digit_cards",
@@ -39,7 +39,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Give 2 picture cards: wake up and go to bed.",
+   "example": "Give 3 picture cards: wake up, eat breakfast and go to school.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -69,16 +69,16 @@
    ]
   },
   {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
-   "type": "print",
-   "print_instead": null,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Add 1 cube: 10 cubes make a new stick.",
+   "example": "Show 29: 2 bundles of 10 sticks and 9 sticks.",
    "sources": [
     "Warm-up 3"
    ]

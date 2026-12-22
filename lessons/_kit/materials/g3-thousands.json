@@ -5,12 +5,11 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
+  "counters",
   "cubes",
   "ten_frames",
-  "pv_chart",
-  "plates",
+  "bags_boxes",
   "stickers",
-  "counters",
   "base10_flats",
   "base10_rods",
   "coins_notes",
@@ -29,15 +28,38 @@
    "used_in": "lesson",
    "example": "Keep 100 place value counters, ten frames and a thousand cube on the tables.",
    "sources": [
+    "I Do (slide 9)",
     "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 9 counters for Dhiyab's stickers.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "2 · ★★",
+    "Exit 1",
     "Exit 2",
-    "You Do (slide 22)",
-    "You Do (slide 24)",
-    "You Do (slide 25)",
-    "You Do (slide 26)",
-    "... 1 more"
+    "You Do (slide 20)",
+    "... 2 more"
    ]
   },
   {
@@ -50,66 +72,45 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 10 thousand cubes.",
+   "example": "Make B with thousands cubes.",
    "sources": [
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 10 more"
+    "1 · ★",
+    "You Do (slide 24)",
+    "Support line (Student sheet note)"
    ]
   },
   {
    "id": "ten_frames",
    "item": "Ten frames",
-   "amount": "7 frames per student (77 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 7,
-   "class_total": 77,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make 7 ten frames of hundred counters.",
-   "sources": [
-    "I Do (slide 10)",
-    "We Do (slide 13)",
-    "Exit 2",
-    "You Do (slide 22)",
-    "You Do (slide 25)",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "pv_chart",
-   "item": "Place value chart or mat",
-   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "amount": "1 frame per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put each in a place value chart.",
+   "example": "Fill a ten frame with 10 hundreds counters.",
    "sources": [
-    "We Do (slide 14)",
-    "You Do (slide 24)"
+    "I Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 22)",
+    "You Do (slide 25)",
+    "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "7 plates per student (77 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 7,
-   "class_total": 77,
+   "id": "bags_boxes",
+   "item": "Bags or boxes to sort into",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
    "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
+   "print_instead": "sorting mat (2 or 3 squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put 7 cups in a row; each cup holds a card “1,000”.",
+   "example": "Put 7 counters in a row. They are the jars.",
    "sources": [
     "I Do (slide 8)",
     "You Do (slide 20)"
@@ -118,31 +119,16 @@
   {
    "id": "stickers",
    "item": "Stickers or sticky notes",
-   "amount": "10 stickers per student (110 for the class with the teacher set)",
+   "amount": "5 stickers per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put out 9 stickers; each is 1,000 points.",
+   "example": "Put out 9 counters for Dhiyab's stickers.",
    "sources": [
     "You Do (slide 23)"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 6 rows of 8 counters.",
-   "sources": [
-    "Warm-up 1"
    ]
   },
   {
@@ -171,7 +157,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 100 with 10 ten rods.",
+   "example": "Lay rods of 10 in a row, one at a time.",
    "sources": [
     "Check 5"
    ]
@@ -186,7 +172,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put out 250 dh: 2 notes and a 50 dh coin.",
+   "example": "Put out 250 dh: 2 bills of QR 1 and a 50 dh coin.",
    "sources": [
     "Warm-up 2"
    ]

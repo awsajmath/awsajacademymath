@@ -100,24 +100,16 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Add the QR 50 note.",
+   "example": "Plain riyal notes, value cards, number tracks in 5s and 10s, a hundred square.",
    "sources": [
-    "Check 6",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
-    "... 14 more"
+    "Support line (Student sheet note)"
    ]
   },
   {

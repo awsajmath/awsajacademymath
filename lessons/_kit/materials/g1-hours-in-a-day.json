@@ -9,8 +9,10 @@
   "clock",
   "timer",
   "objects",
+  "counters",
   "base10_rods",
-  "base10_units"
+  "base10_units",
+  "number_line"
  ],
  "materials": [
   {
@@ -25,7 +27,6 @@
    "used_in": "lesson",
    "example": "Make a train of 24 cubes: 1 day.",
    "sources": [
-    "Warm-up 3",
     "We Do (slide 12)",
     "You Do (slide 16)",
     "You Do (slide 17)",
@@ -68,7 +69,7 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 14)",
-    "... 5 more"
+    "... 8 more"
    ]
   },
   {
@@ -81,7 +82,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Clap 1 time. Use a timer: 1 second.",
+   "example": "Watch the timer as you clap.",
    "sources": [
     "You Do (slide 22)"
    ]
@@ -106,7 +107,22 @@
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 14)",
-    "... 4 more"
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 18 on a desk number line.",
+   "sources": [
+    "Warm-up 3"
    ]
   },
   {
@@ -139,6 +155,21 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 18 on a desk number line.",
+   "sources": [
+    "Warm-up 3"
    ]
   }
  ],

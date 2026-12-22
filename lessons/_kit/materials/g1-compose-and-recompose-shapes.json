@@ -39,24 +39,24 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Cut a paper circle in half along a fold.",
+   "example": "Cut 2 paper squares corner to corner: 4 triangles.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 15)",
     "You Do (slide 17)",
     "You Do (slide 18)",
+    "You Do (slide 19)",
     "2 · ★",
     "3 · ★★",
-    "Exit 1",
-    "You Do (slide 22)",
-    "... 3 more"
+    "4 · ★★★",
+    "... 4 more"
    ]
   },
   {

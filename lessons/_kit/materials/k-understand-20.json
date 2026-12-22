@@ -12,6 +12,7 @@
   "ten_frames",
   "bead_string",
   "number_track",
+  "pv_chart",
   "plates",
   "tiles"
  ],
@@ -34,9 +35,9 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
-    "... 10 more"
+    "... 14 more"
    ]
   },
   {
@@ -53,6 +54,7 @@
    "sources": [
     "We Do (slide 11)",
     "We Do (slide 14)",
+    "You Do (slide 16)",
     "You Do (slide 23)",
     "You Do (slide 25)",
     "You Do (slide 26)",
@@ -62,33 +64,36 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "20 units per student (220 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make 20 single cubes (Amir) and 2 ten rods (Noor).",
-   "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 26)",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "cubes",
-   "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count the cubes: 20.",
+   "example": "Lay 10 cubes beside each rod.",
    "sources": [
-    "We Do (slide 11)"
+    "We Do (slide 11)",
+    "You Do (slide 16)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "20 cubes per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Snap 20 cubes into a long tower for Amir.",
+   "sources": [
+    "We Do (slide 11)",
+    "We Do (slide 14)",
+    "You Do (slide 25)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -101,7 +106,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Give 2 bundles of 10 straws.",
+   "example": "Put out bundles of 10 straws, like the slide.",
    "sources": [
     "You Do (slide 15)",
     "1 · ★"
@@ -124,10 +129,10 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 16)",
     "You Do (slide 17)",
     "2 · ★",
-    "... 7 more"
+    "3 · ★",
+    "... 8 more"
    ]
   },
   {
@@ -140,7 +145,7 @@
    "type": "real",
    "print_instead": "bead strip card with a paper clip marker",
    "used_in": "lesson",
-   "example": "Slide 10 red beads, then 10 white beads, on a bead string.",
+   "example": "Slide 10 red beads on a bead string.",
    "sources": [
     "You Do (slide 21)",
     "Support line (Student sheet note)"
@@ -156,9 +161,27 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Two ten frames, counters, ten rods and cubes, a bead string and a number track to 20.",
+   "example": "Put a counter on 16 on your desk number track.",
    "sources": [
+    "Check 7",
+    "We Do (slide 13)",
     "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put rods of 10 on a place value mat, like the slide.",
+   "sources": [
+    "We Do (slide 14)",
+    "You Do (slide 25)"
    ]
   },
   {

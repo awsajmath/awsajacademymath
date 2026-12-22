@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 50 with 5 rods.",
+   "example": "Build 50 with 5 rods in the whole of a part-whole mat.",
    "sources": [
     "Warm-up 2",
     "Check 7",
@@ -49,14 +49,14 @@
    "example": "Add 1 cube: 10 cubes. Snap them into a rod.",
    "sources": [
     "Warm-up 2",
-    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 12 more"
+    "You Do (slide 15)",
+    "... 11 more"
    ]
   },
   {
@@ -69,8 +69,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Slide the cubes to the other part: 7.",
+   "example": "Line up single cubes along it until they match.",
    "sources": [
+    "Check 7",
     "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 11)",
@@ -78,8 +79,7 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 15)",
-    "1 · ★",
-    "... 8 more"
+    "... 11 more"
    ]
   },
   {
@@ -97,12 +97,12 @@
     "I Do (slide 8)",
     "We Do (slide 10)",
     "We Do (slide 12)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
     "1 · ★",
     "Exit 1",
     "You Do (slide 18)",
-    "You Do (slide 19)",
-    "... 3 more"
+    "... 5 more"
    ]
   },
   {

@@ -4,16 +4,32 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
-  "base10_units",
   "cubes",
-  "number_line",
   "paper_to_fold",
-  "meter_stick",
+  "base10_units",
   "straws",
+  "number_line",
   "clock"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 0.",
+   "sources": [
+    "We Do (slide 13)",
+    "You Do (slide 29)"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -24,76 +40,40 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 100 with 10 rods.",
+   "example": "Lay 10 rods along the line: each rod is 10.",
    "sources": [
     "Warm-up 1",
     "Check 5",
     "Check 6",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 21 more"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "30 units per student (330 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 30,
-   "class_total": 330,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Share 100 cubes (or 10 rods) onto the 10 parts: 10 each.",
-   "sources": [
-    "Warm-up 1",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 16)",
-    "... 12 more"
+    "We Do (slide 15)",
+    "... 13 more"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "amount": "25 cubes per student (275 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 25,
+   "class_total": 275,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a cube in each space between the marks.",
+   "example": "Share 25 cubes onto the parts from 0 to 25.",
    "sources": [
     "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 15)",
-    "You Do (slide 24)",
-    "You Do (slide 25)",
-    "You Do (slide 26)",
-    "You Do (slide 27)"
-   ]
-  },
-  {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Keep a large 0 to 100 number line visible, and 10 rods to show each interval is 10.",
-   "sources": [
-    "Support line (Student sheet note)"
+    "You Do (slide 17)",
+    "2 · ★",
+    "You Do (slide 22)",
+    "... 5 more"
    ]
   },
   {
@@ -106,52 +86,58 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay a paper strip from 0 to 20. Fold it into 10 equal parts.",
+   "example": "Lay a paper strip from 20 to 40. Fold it into 4 equal parts.",
    "sources": [
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 11 more"
+    "You Do (slide 30)"
    ]
   },
   {
-   "id": "meter_stick",
-   "item": "Meter stick or tape measure",
-   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 1,
-   "class_total": 4,
-   "type": "real",
-   "print_instead": "paper meter strip (4 joined 25 cm strips)",
-   "used_in": "lesson",
-   "example": "Lay a meter stick or 10 rods along the line: each rod is 10.",
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 48: 4 rods, 8 cubes.",
    "sources": [
-    "I Do (slide 10)",
-    "We Do (slide 15)",
-    "You Do (slide 24)",
-    "You Do (slide 25)",
-    "You Do (slide 26)",
-    "You Do (slide 27)"
+    "Warm-up 1"
    ]
   },
   {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
-   "amount": "20 straws per student (220 for the class with the teacher set)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Put a straw on each side. Count the straws.",
+   "example": "Make a pentagon with 5 straws.",
    "sources": [
     "Warm-up 2"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take a printed 0 to 20 line like the one on the slide.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
    ]
   },
   {

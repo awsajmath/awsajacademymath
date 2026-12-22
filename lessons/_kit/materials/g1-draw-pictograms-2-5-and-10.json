@@ -4,12 +4,12 @@
  "grade": "G1",
  "class_size": 10,
  "manipulatives": [
-  "counters",
+  "base10_rods",
+  "base10_units",
   "cubes",
   "number_track",
   "paper_to_fold",
-  "base10_rods",
-  "base10_units",
+  "counters",
   "ten_frames",
   "plates",
   "clock",
@@ -17,34 +17,49 @@
  ],
  "materials": [
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 5,
+   "class_total": 55,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Show 40 counters in a long line.",
+   "example": "Take 4 ten rods and 3 cubes.",
    "sources": [
-    "Warm-up 1",
-    "We Do (slide 13)",
-    "You Do (slide 22)",
-    "Support line (Student sheet note)"
+    "Warm-up 4",
+    "Check 5",
+    "We Do (slide 12)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "5 cubes is half a rod, so draw half a circle.",
+   "sources": [
+    "Warm-up 4",
+    "We Do (slide 12)"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "35 cubes per student (385 for the class with the teacher set)",
+   "amount": "30 cubes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 35,
-   "class_total": 385,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build towers until you have 35 cubes.",
+   "example": "Build towers until you have 30 cubes.",
    "sources": [
     "Warm-up 4",
     "Check 7",
@@ -53,8 +68,8 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
-    "... 13 more"
+    "We Do (slide 13)",
+    "... 14 more"
    ]
   },
   {
@@ -75,47 +90,33 @@
   {
    "id": "paper_to_fold",
    "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "amount": "10 pieces per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Number tracks in 2s, 5s and 10s, counters, paper circles to fold in half.",
+   "example": "Cut a strip of 40 paper squares. 1 square is 1 vote.",
    "sources": [
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Take 4 ten rods and 3 cubes.",
+   "example": "Put 7 counters in a ten frame.",
    "sources": [
-    "Warm-up 4",
-    "Check 5"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 4 ten rods and 3 cubes.",
-   "sources": [
-    "Warm-up 4"
+    "Warm-up 1",
+    "Support line (Student sheet note)"
    ]
   },
   {

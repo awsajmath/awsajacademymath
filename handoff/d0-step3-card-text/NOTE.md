@@ -1,6 +1,6 @@
 # K-3 card text (D0 step 3): note for the next session
 
-Branch `claude/project-thread-hcq62n`, 22 December 2026. It replaces PR 86. Going live needs Tim's yes.
+Branch `claude/project-thread-hcq62n`, 22 December 2026. It replaces PR 86. Live since 22 December (PR 245).
 
 ## What changed
 - The "Concrete (hands-on)" and "Visual" step lists, and the tool button under each, on the Concrete/visual cards
@@ -33,7 +33,7 @@ instead.
 - Helper notes and edit lists: `/mnt/project-files/d0/step3/review-22dec/`.
 
 ## Left
-- The materials lists (`lessons/_kit/materials/`) copy the Concrete steps. Once this is live, run
-  `python3 -I lessons/_kit/materials_build.py`.
+- After changing cards, run `python3 -I lessons/_kit/materials_build.py`: the materials lists copy the Concrete steps.
+  Done on 22 December for this text.
 - Most warm-up cards state the answer, as they did before.
 - Some cards name a planned tool that is not built; the player opens its closest built tool.
