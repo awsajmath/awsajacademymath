@@ -24065,7 +24065,22 @@
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
   const nb = t => t.replace(/(\d) (?=[a-z])/g, '$1\u00a0').replace(/([ \u00a0])(to|from|the|back) (?=\d)/g, '$1$2\u00a0').replace(/(\d)\s(?=\d+\.$)/, '$1\u00a0');
+  // the player adds its own controls inside each problem (the problem menu: Feedback, More, Show me, with icon drawings;
+  // the warm-up answer line, warmans.js).
+  // They are not the card's picture, so the templates must not see them: take them out while the templates read the
+  // problem and draw its pictures, then put them back (same nodes, so their clicks still work).
+  const RUNTIME_UI = '.pm, .ps-layer, .cpa-pill, .cpa-chips, .fbb, .ps-btn, .wansv';
   function forProblem(el, ctx) {
+    const out = [];
+    if (el && el.querySelectorAll) el.querySelectorAll(RUNTIME_UI).forEach(n => { if (!out.some(o => o.n.contains(n))) out.push({ n, p: n.parentNode, s: n.nextSibling }); });
+    out.forEach(o => o.n.remove());
+    try {
+      const r = forProblemClean(el, ctx);
+      if (r) r.make.concat(r.see).forEach(x => { if (typeof x.pic === 'function') { let v = ''; try { v = x.pic(); } catch (e) { console.warn('cpa pic', e); } x.pic = () => v; } });   // drawn now, while the problem is clean
+      return r;
+    } finally { for (let i = out.length - 1; i >= 0; i--) { const o = out[i]; try { o.p.insertBefore(o.n, o.s && o.s.parentNode === o.p ? o.s : null); } catch (e) { } } }
+  }
+  function forProblemClean(el, ctx) {
     const t = words(el);
     ctx = Object.assign({}, ctx || {}, { el });
     for (const tp of T) { try { let r = tp.match(t, ctx); if (r) {
