@@ -633,3 +633,5 @@ html.aplus #apTszPop input[type=range]{display:block;flex:none;height:28px;margi
 /* short screens: the rail keeps every button, Slides | Sheet and Full screen in view (no scrolling) */
 @media (max-height:800px){html.aplus #apPen .ap-rb{height:41px}html.aplus #apPen hr{margin:1px 0}}
 @media (max-height:740px){html.aplus #apPen .ap-rb{height:38px}html.aplus #apPen .ap-rviews button{height:36px}}
+/* a tool's Show me / Try it: the chosen one keeps its white words on blue (the .ap-ui button rule above made them dark) */
+html.aplus .ap-ui .wy-mode button[aria-pressed="true"]{color:#fff}
