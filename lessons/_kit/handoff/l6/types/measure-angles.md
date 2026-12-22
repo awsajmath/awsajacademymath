@@ -12,6 +12,13 @@ STATUS: audit fixes done. A protractor or ruler picture on every step, 1 action 
 - Triangles: "Work out 180 − 50 − 60." is a check step before the So line.
 - The 2 new claims need Write it entries.
 
+## Write it (L5, 22 Dec)
+- 38 of 38 problems have a Write it entry (2 new: g4-draw-lines-and-angles-accurately ido-0, g5-draw-shapes-accurately youdo-6).
+- Measure: count up to the other arm; on half tens count 5 more. The degrees are only in the So line.
+- Draw: the join is its own step, then the check with 90°, then "So it is a 100° angle."
+- g4-draw-lines-and-angles-accurately ido-0: acute is only in the So line.
+- Triangles: the check step says "Work out 180 − 50 − 60"; the result is only in the So line.
+
 ## Card faults (lesson data, for Tim)
 - None.
 
